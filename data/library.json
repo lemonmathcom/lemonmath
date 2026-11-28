@@ -2354,5 +2354,2605 @@
     "tieu_de": "Đề cương Toán 12 · Ôn thi tốt nghiệp THPT · 05 · Phương sai và độ lệch chuẩn và khoảng biến thiên và khoảng tứ phân vị",
     "tep_pdf": "tai-lieu/lop-12/de-cuong/2026-2027/xt3i3i/lemonmath_L12_xt3i3i_de-cuong.pdf",
     "tep_loi_giai": "tai-lieu/lop-12/de-cuong/2026-2027/xt3i3i/lemonmath_L12_xt3i3i_loi-giai.pdf"
+  },
+  {
+    "ma": "2cuqvq",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 16",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/2cuqvq/lemonmath_L10_2cuqvq_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/2cuqvq/lemonmath_L10_2cuqvq_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "5s2r7q",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 06",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/5s2r7q/lemonmath_L10_5s2r7q_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/5s2r7q/lemonmath_L10_5s2r7q_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "6hatzd",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 08",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/6hatzd/lemonmath_L10_6hatzd_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/6hatzd/lemonmath_L10_6hatzd_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "bbtjde",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 03",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/bbtjde/lemonmath_L10_bbtjde_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/bbtjde/lemonmath_L10_bbtjde_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "bev2ml",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 19",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/bev2ml/lemonmath_L10_bev2ml_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/bev2ml/lemonmath_L10_bev2ml_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "cgj6x6",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 09",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/cgj6x6/lemonmath_L10_cgj6x6_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/cgj6x6/lemonmath_L10_cgj6x6_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "edkiuk",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 14",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/edkiuk/lemonmath_L10_edkiuk_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/edkiuk/lemonmath_L10_edkiuk_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "elfmdu",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 05",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/elfmdu/lemonmath_L10_elfmdu_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/elfmdu/lemonmath_L10_elfmdu_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "fgh4g2",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 20",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/fgh4g2/lemonmath_L10_fgh4g2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/fgh4g2/lemonmath_L10_fgh4g2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "gkkjwt",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 18",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/gkkjwt/lemonmath_L10_gkkjwt_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/gkkjwt/lemonmath_L10_gkkjwt_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "iezafc",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 15",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/iezafc/lemonmath_L10_iezafc_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/iezafc/lemonmath_L10_iezafc_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "jb2eb5",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 02",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/jb2eb5/lemonmath_L10_jb2eb5_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/jb2eb5/lemonmath_L10_jb2eb5_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "nioluf",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 13",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/nioluf/lemonmath_L10_nioluf_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/nioluf/lemonmath_L10_nioluf_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "py3url",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 12",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/py3url/lemonmath_L10_py3url_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/py3url/lemonmath_L10_py3url_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "sdmyt2",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 17",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/sdmyt2/lemonmath_L10_sdmyt2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/sdmyt2/lemonmath_L10_sdmyt2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "wubyij",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 11",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/wubyij/lemonmath_L10_wubyij_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/wubyij/lemonmath_L10_wubyij_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "x6mf3b",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 07",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/x6mf3b/lemonmath_L10_x6mf3b_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/x6mf3b/lemonmath_L10_x6mf3b_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "xglbfn",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 04",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/xglbfn/lemonmath_L10_xglbfn_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/xglbfn/lemonmath_L10_xglbfn_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ytunjb",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 10",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ytunjb/lemonmath_L10_ytunjb_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ytunjb/lemonmath_L10_ytunjb_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "zoxjsm",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 01",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/zoxjsm/lemonmath_L10_zoxjsm_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/zoxjsm/lemonmath_L10_zoxjsm_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "2hynwm",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 04",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/2hynwm/lemonmath_L10_2hynwm_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/2hynwm/lemonmath_L10_2hynwm_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "4ksvtf",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 18",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/4ksvtf/lemonmath_L10_4ksvtf_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/4ksvtf/lemonmath_L10_4ksvtf_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "4qzrc6",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 16",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/4qzrc6/lemonmath_L10_4qzrc6_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/4qzrc6/lemonmath_L10_4qzrc6_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "4vshvf",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 12",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/4vshvf/lemonmath_L10_4vshvf_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/4vshvf/lemonmath_L10_4vshvf_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "6pt7ur",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 03",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/6pt7ur/lemonmath_L10_6pt7ur_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/6pt7ur/lemonmath_L10_6pt7ur_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "aeo2jg",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 08",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/aeo2jg/lemonmath_L10_aeo2jg_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/aeo2jg/lemonmath_L10_aeo2jg_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "cseybh",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 06",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/cseybh/lemonmath_L10_cseybh_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/cseybh/lemonmath_L10_cseybh_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "e3fvjx",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 02",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/e3fvjx/lemonmath_L10_e3fvjx_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/e3fvjx/lemonmath_L10_e3fvjx_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "hfrh5g",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 15",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/hfrh5g/lemonmath_L10_hfrh5g_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/hfrh5g/lemonmath_L10_hfrh5g_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "jggj45",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 01",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/jggj45/lemonmath_L10_jggj45_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/jggj45/lemonmath_L10_jggj45_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "n6y52e",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 11",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/n6y52e/lemonmath_L10_n6y52e_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/n6y52e/lemonmath_L10_n6y52e_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "oz7pzd",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 10",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/oz7pzd/lemonmath_L10_oz7pzd_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/oz7pzd/lemonmath_L10_oz7pzd_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "pzod55",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 07",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/pzod55/lemonmath_L10_pzod55_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/pzod55/lemonmath_L10_pzod55_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "rdjvsx",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 05",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/rdjvsx/lemonmath_L10_rdjvsx_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/rdjvsx/lemonmath_L10_rdjvsx_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "tln3u4",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 09",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/tln3u4/lemonmath_L10_tln3u4_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/tln3u4/lemonmath_L10_tln3u4_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "u3gjrv",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 17",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/u3gjrv/lemonmath_L10_u3gjrv_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/u3gjrv/lemonmath_L10_u3gjrv_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ueduur",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 14",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ueduur/lemonmath_L10_ueduur_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ueduur/lemonmath_L10_ueduur_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ufr53m",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 13",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ufr53m/lemonmath_L10_ufr53m_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ufr53m/lemonmath_L10_ufr53m_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "v6xfzu",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 19",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/v6xfzu/lemonmath_L10_v6xfzu_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/v6xfzu/lemonmath_L10_v6xfzu_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "xky74m",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 20",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/xky74m/lemonmath_L10_xky74m_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/xky74m/lemonmath_L10_xky74m_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "2a7l4k",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 01",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/2a7l4k/lemonmath_L10_2a7l4k_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/2a7l4k/lemonmath_L10_2a7l4k_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "2f3q4y",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 09",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/2f3q4y/lemonmath_L10_2f3q4y_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/2f3q4y/lemonmath_L10_2f3q4y_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "5oyknj",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 18",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/5oyknj/lemonmath_L10_5oyknj_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/5oyknj/lemonmath_L10_5oyknj_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "7r77om",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 17",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/7r77om/lemonmath_L10_7r77om_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/7r77om/lemonmath_L10_7r77om_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "7zunpv",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 19",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/7zunpv/lemonmath_L10_7zunpv_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/7zunpv/lemonmath_L10_7zunpv_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "elexmi",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 04",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/elexmi/lemonmath_L10_elexmi_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/elexmi/lemonmath_L10_elexmi_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "fyr5cv",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 07",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/fyr5cv/lemonmath_L10_fyr5cv_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/fyr5cv/lemonmath_L10_fyr5cv_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "l5ub3d",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 05",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/l5ub3d/lemonmath_L10_l5ub3d_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/l5ub3d/lemonmath_L10_l5ub3d_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "lg3cq2",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 15",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/lg3cq2/lemonmath_L10_lg3cq2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/lg3cq2/lemonmath_L10_lg3cq2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "lgno7o",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 14",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/lgno7o/lemonmath_L10_lgno7o_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/lgno7o/lemonmath_L10_lgno7o_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ll44xv",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 03",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ll44xv/lemonmath_L10_ll44xv_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ll44xv/lemonmath_L10_ll44xv_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "pbhmx6",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 13",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/pbhmx6/lemonmath_L10_pbhmx6_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/pbhmx6/lemonmath_L10_pbhmx6_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "qlg7l5",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 06",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/qlg7l5/lemonmath_L10_qlg7l5_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/qlg7l5/lemonmath_L10_qlg7l5_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ri6mro",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 12",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ri6mro/lemonmath_L10_ri6mro_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ri6mro/lemonmath_L10_ri6mro_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "sgajxj",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 10",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/sgajxj/lemonmath_L10_sgajxj_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/sgajxj/lemonmath_L10_sgajxj_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "vwz7gw",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 11",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/vwz7gw/lemonmath_L10_vwz7gw_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/vwz7gw/lemonmath_L10_vwz7gw_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "x47x4l",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 20",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/x47x4l/lemonmath_L10_x47x4l_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/x47x4l/lemonmath_L10_x47x4l_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ybzy3n",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 02",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ybzy3n/lemonmath_L10_ybzy3n_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ybzy3n/lemonmath_L10_ybzy3n_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "yqsryj",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 16",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/yqsryj/lemonmath_L10_yqsryj_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/yqsryj/lemonmath_L10_yqsryj_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "zdhblb",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 08",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/zdhblb/lemonmath_L10_zdhblb_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/zdhblb/lemonmath_L10_zdhblb_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "2mwc4m",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 20",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/2mwc4m/lemonmath_L10_2mwc4m_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/2mwc4m/lemonmath_L10_2mwc4m_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "3lxuxz",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 13",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/3lxuxz/lemonmath_L10_3lxuxz_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/3lxuxz/lemonmath_L10_3lxuxz_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "3yjziq",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 05",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/3yjziq/lemonmath_L10_3yjziq_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/3yjziq/lemonmath_L10_3yjziq_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "4lddd4",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 01",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/4lddd4/lemonmath_L10_4lddd4_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/4lddd4/lemonmath_L10_4lddd4_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "4xot7l",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 10",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/4xot7l/lemonmath_L10_4xot7l_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/4xot7l/lemonmath_L10_4xot7l_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "5ryg3h",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 16",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/5ryg3h/lemonmath_L10_5ryg3h_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/5ryg3h/lemonmath_L10_5ryg3h_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "6opmin",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 07",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/6opmin/lemonmath_L10_6opmin_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/6opmin/lemonmath_L10_6opmin_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "7lh7oy",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 17",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/7lh7oy/lemonmath_L10_7lh7oy_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/7lh7oy/lemonmath_L10_7lh7oy_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "botseq",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 14",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/botseq/lemonmath_L10_botseq_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/botseq/lemonmath_L10_botseq_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ezsewi",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 06",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ezsewi/lemonmath_L10_ezsewi_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/ezsewi/lemonmath_L10_ezsewi_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "hxrxdn",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 15",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/hxrxdn/lemonmath_L10_hxrxdn_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/hxrxdn/lemonmath_L10_hxrxdn_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "keiqxh",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 08",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/keiqxh/lemonmath_L10_keiqxh_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/keiqxh/lemonmath_L10_keiqxh_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "mfx5qv",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 12",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/mfx5qv/lemonmath_L10_mfx5qv_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/mfx5qv/lemonmath_L10_mfx5qv_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "pdpqkz",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 04",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/pdpqkz/lemonmath_L10_pdpqkz_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/pdpqkz/lemonmath_L10_pdpqkz_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "pvk34j",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 02",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/pvk34j/lemonmath_L10_pvk34j_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/pvk34j/lemonmath_L10_pvk34j_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "q5ysuh",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 03",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/q5ysuh/lemonmath_L10_q5ysuh_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/q5ysuh/lemonmath_L10_q5ysuh_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "r74isg",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 19",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/r74isg/lemonmath_L10_r74isg_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/r74isg/lemonmath_L10_r74isg_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "tdeph3",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 09",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/tdeph3/lemonmath_L10_tdeph3_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/tdeph3/lemonmath_L10_tdeph3_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "tqg5bb",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 11",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/tqg5bb/lemonmath_L10_tqg5bb_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/tqg5bb/lemonmath_L10_tqg5bb_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "uvvm3a",
+    "lop": 10,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 18",
+    "tep_pdf": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/uvvm3a/lemonmath_L10_uvvm3a_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/uvvm3a/lemonmath_L10_uvvm3a_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "54eay3",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 15",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/54eay3/lemonmath_L11_54eay3_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/54eay3/lemonmath_L11_54eay3_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "5dzeji",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 03",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/5dzeji/lemonmath_L11_5dzeji_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/5dzeji/lemonmath_L11_5dzeji_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "5hnyfl",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 01",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/5hnyfl/lemonmath_L11_5hnyfl_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/5hnyfl/lemonmath_L11_5hnyfl_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "6dcrwi",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 16",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/6dcrwi/lemonmath_L11_6dcrwi_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/6dcrwi/lemonmath_L11_6dcrwi_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "7zima2",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 19",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/7zima2/lemonmath_L11_7zima2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/7zima2/lemonmath_L11_7zima2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "clqj6h",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 05",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/clqj6h/lemonmath_L11_clqj6h_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/clqj6h/lemonmath_L11_clqj6h_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ctczlb",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 09",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ctczlb/lemonmath_L11_ctczlb_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ctczlb/lemonmath_L11_ctczlb_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "culkba",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 11",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/culkba/lemonmath_L11_culkba_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/culkba/lemonmath_L11_culkba_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "fa7ww2",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 08",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/fa7ww2/lemonmath_L11_fa7ww2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/fa7ww2/lemonmath_L11_fa7ww2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "h4mfbc",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 18",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/h4mfbc/lemonmath_L11_h4mfbc_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/h4mfbc/lemonmath_L11_h4mfbc_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "hvfrpz",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 02",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/hvfrpz/lemonmath_L11_hvfrpz_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/hvfrpz/lemonmath_L11_hvfrpz_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "iudrg2",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 17",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/iudrg2/lemonmath_L11_iudrg2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/iudrg2/lemonmath_L11_iudrg2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "kjdb7s",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 13",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/kjdb7s/lemonmath_L11_kjdb7s_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/kjdb7s/lemonmath_L11_kjdb7s_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "mjlyj7",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 10",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/mjlyj7/lemonmath_L11_mjlyj7_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/mjlyj7/lemonmath_L11_mjlyj7_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "p2beyn",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 04",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/p2beyn/lemonmath_L11_p2beyn_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/p2beyn/lemonmath_L11_p2beyn_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "qc3toe",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 20",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/qc3toe/lemonmath_L11_qc3toe_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/qc3toe/lemonmath_L11_qc3toe_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "sgb7k5",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 06",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/sgb7k5/lemonmath_L11_sgb7k5_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/sgb7k5/lemonmath_L11_sgb7k5_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "v36hnp",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 07",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/v36hnp/lemonmath_L11_v36hnp_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/v36hnp/lemonmath_L11_v36hnp_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "xfdd4a",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 14",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/xfdd4a/lemonmath_L11_xfdd4a_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/xfdd4a/lemonmath_L11_xfdd4a_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ztpfd4",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 12",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ztpfd4/lemonmath_L11_ztpfd4_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ztpfd4/lemonmath_L11_ztpfd4_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "3gmlos",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 20",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/3gmlos/lemonmath_L11_3gmlos_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/3gmlos/lemonmath_L11_3gmlos_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "3mgxax",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 15",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/3mgxax/lemonmath_L11_3mgxax_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/3mgxax/lemonmath_L11_3mgxax_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "4ex5yw",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 10",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/4ex5yw/lemonmath_L11_4ex5yw_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/4ex5yw/lemonmath_L11_4ex5yw_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "5isimb",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 09",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/5isimb/lemonmath_L11_5isimb_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/5isimb/lemonmath_L11_5isimb_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "apt5pi",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 18",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/apt5pi/lemonmath_L11_apt5pi_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/apt5pi/lemonmath_L11_apt5pi_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "bb26t5",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 03",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/bb26t5/lemonmath_L11_bb26t5_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/bb26t5/lemonmath_L11_bb26t5_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "btv55v",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 05",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/btv55v/lemonmath_L11_btv55v_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/btv55v/lemonmath_L11_btv55v_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "cwhizv",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 19",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/cwhizv/lemonmath_L11_cwhizv_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/cwhizv/lemonmath_L11_cwhizv_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "hlxnkn",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 08",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/hlxnkn/lemonmath_L11_hlxnkn_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/hlxnkn/lemonmath_L11_hlxnkn_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "jqhhy7",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 11",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/jqhhy7/lemonmath_L11_jqhhy7_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/jqhhy7/lemonmath_L11_jqhhy7_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "kciyrc",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 06",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/kciyrc/lemonmath_L11_kciyrc_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/kciyrc/lemonmath_L11_kciyrc_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "kevjsm",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 14",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/kevjsm/lemonmath_L11_kevjsm_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/kevjsm/lemonmath_L11_kevjsm_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "kvjoqx",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 02",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/kvjoqx/lemonmath_L11_kvjoqx_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/kvjoqx/lemonmath_L11_kvjoqx_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "m3chyn",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 17",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/m3chyn/lemonmath_L11_m3chyn_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/m3chyn/lemonmath_L11_m3chyn_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "oygpw2",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 01",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/oygpw2/lemonmath_L11_oygpw2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/oygpw2/lemonmath_L11_oygpw2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "qlvz3g",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 12",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/qlvz3g/lemonmath_L11_qlvz3g_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/qlvz3g/lemonmath_L11_qlvz3g_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "t4xdoj",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 13",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/t4xdoj/lemonmath_L11_t4xdoj_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/t4xdoj/lemonmath_L11_t4xdoj_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "v2uwyj",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 07",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/v2uwyj/lemonmath_L11_v2uwyj_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/v2uwyj/lemonmath_L11_v2uwyj_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "zayu4f",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 04",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/zayu4f/lemonmath_L11_zayu4f_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/zayu4f/lemonmath_L11_zayu4f_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "zjs2k2",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 16",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/zjs2k2/lemonmath_L11_zjs2k2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/zjs2k2/lemonmath_L11_zjs2k2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "2xaoce",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 16",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/2xaoce/lemonmath_L11_2xaoce_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/2xaoce/lemonmath_L11_2xaoce_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "3aheyv",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 14",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/3aheyv/lemonmath_L11_3aheyv_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/3aheyv/lemonmath_L11_3aheyv_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "4z4jgi",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 06",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/4z4jgi/lemonmath_L11_4z4jgi_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/4z4jgi/lemonmath_L11_4z4jgi_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "7edl6o",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 15",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/7edl6o/lemonmath_L11_7edl6o_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/7edl6o/lemonmath_L11_7edl6o_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "7jdzxb",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 20",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/7jdzxb/lemonmath_L11_7jdzxb_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/7jdzxb/lemonmath_L11_7jdzxb_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "7kuwi5",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 02",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/7kuwi5/lemonmath_L11_7kuwi5_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/7kuwi5/lemonmath_L11_7kuwi5_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "cfmivx",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 03",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/cfmivx/lemonmath_L11_cfmivx_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/cfmivx/lemonmath_L11_cfmivx_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "cjgay4",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 11",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/cjgay4/lemonmath_L11_cjgay4_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/cjgay4/lemonmath_L11_cjgay4_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "eruq4p",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 19",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/eruq4p/lemonmath_L11_eruq4p_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/eruq4p/lemonmath_L11_eruq4p_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ew6wgk",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 01",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ew6wgk/lemonmath_L11_ew6wgk_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ew6wgk/lemonmath_L11_ew6wgk_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "fjlnzc",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 18",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/fjlnzc/lemonmath_L11_fjlnzc_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/fjlnzc/lemonmath_L11_fjlnzc_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ie432u",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 17",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ie432u/lemonmath_L11_ie432u_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ie432u/lemonmath_L11_ie432u_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "lzfxta",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 08",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/lzfxta/lemonmath_L11_lzfxta_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/lzfxta/lemonmath_L11_lzfxta_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "nv74kf",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 09",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/nv74kf/lemonmath_L11_nv74kf_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/nv74kf/lemonmath_L11_nv74kf_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ovb2b2",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 12",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ovb2b2/lemonmath_L11_ovb2b2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ovb2b2/lemonmath_L11_ovb2b2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "p3lrod",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 05",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/p3lrod/lemonmath_L11_p3lrod_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/p3lrod/lemonmath_L11_p3lrod_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "vgfsf7",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 10",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/vgfsf7/lemonmath_L11_vgfsf7_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/vgfsf7/lemonmath_L11_vgfsf7_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "vrgtll",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 07",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/vrgtll/lemonmath_L11_vrgtll_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/vrgtll/lemonmath_L11_vrgtll_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "vwsue4",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 13",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/vwsue4/lemonmath_L11_vwsue4_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/vwsue4/lemonmath_L11_vwsue4_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "xkj7m7",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 04",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/xkj7m7/lemonmath_L11_xkj7m7_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/xkj7m7/lemonmath_L11_xkj7m7_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "2r2y6n",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 16",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/2r2y6n/lemonmath_L11_2r2y6n_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/2r2y6n/lemonmath_L11_2r2y6n_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "2wjpks",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 03",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/2wjpks/lemonmath_L11_2wjpks_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/2wjpks/lemonmath_L11_2wjpks_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "3nbtd4",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 08",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/3nbtd4/lemonmath_L11_3nbtd4_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/3nbtd4/lemonmath_L11_3nbtd4_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "7isu62",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 09",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/7isu62/lemonmath_L11_7isu62_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/7isu62/lemonmath_L11_7isu62_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "cmhbxx",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 11",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/cmhbxx/lemonmath_L11_cmhbxx_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/cmhbxx/lemonmath_L11_cmhbxx_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "datpxo",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 17",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/datpxo/lemonmath_L11_datpxo_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/datpxo/lemonmath_L11_datpxo_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "djmxsq",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 13",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/djmxsq/lemonmath_L11_djmxsq_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/djmxsq/lemonmath_L11_djmxsq_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ezzjsv",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 06",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ezzjsv/lemonmath_L11_ezzjsv_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ezzjsv/lemonmath_L11_ezzjsv_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "foz5xz",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 01",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/foz5xz/lemonmath_L11_foz5xz_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/foz5xz/lemonmath_L11_foz5xz_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "hyuw54",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 05",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/hyuw54/lemonmath_L11_hyuw54_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/hyuw54/lemonmath_L11_hyuw54_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "jtwjrl",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 15",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/jtwjrl/lemonmath_L11_jtwjrl_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/jtwjrl/lemonmath_L11_jtwjrl_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "k3cvar",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 14",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/k3cvar/lemonmath_L11_k3cvar_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/k3cvar/lemonmath_L11_k3cvar_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "lcltf7",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 02",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/lcltf7/lemonmath_L11_lcltf7_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/lcltf7/lemonmath_L11_lcltf7_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "lgyfuw",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 10",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/lgyfuw/lemonmath_L11_lgyfuw_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/lgyfuw/lemonmath_L11_lgyfuw_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "qjavtc",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 20",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/qjavtc/lemonmath_L11_qjavtc_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/qjavtc/lemonmath_L11_qjavtc_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "qzkyeq",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 07",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/qzkyeq/lemonmath_L11_qzkyeq_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/qzkyeq/lemonmath_L11_qzkyeq_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "rmlmtb",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 18",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/rmlmtb/lemonmath_L11_rmlmtb_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/rmlmtb/lemonmath_L11_rmlmtb_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "vpscqz",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 19",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/vpscqz/lemonmath_L11_vpscqz_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/vpscqz/lemonmath_L11_vpscqz_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "vr6r7k",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 04",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/vr6r7k/lemonmath_L11_vr6r7k_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/vr6r7k/lemonmath_L11_vr6r7k_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ztnyhs",
+    "lop": 11,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 12",
+    "tep_pdf": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ztnyhs/lemonmath_L11_ztnyhs_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/ztnyhs/lemonmath_L11_ztnyhs_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "4kjjh3",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 19",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/4kjjh3/lemonmath_L12_4kjjh3_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/4kjjh3/lemonmath_L12_4kjjh3_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "aonuop",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 03",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/aonuop/lemonmath_L12_aonuop_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/aonuop/lemonmath_L12_aonuop_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "cn6c4w",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 07",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/cn6c4w/lemonmath_L12_cn6c4w_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/cn6c4w/lemonmath_L12_cn6c4w_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "cw724g",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 01",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/cw724g/lemonmath_L12_cw724g_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/cw724g/lemonmath_L12_cw724g_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "dmdttj",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 18",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/dmdttj/lemonmath_L12_dmdttj_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/dmdttj/lemonmath_L12_dmdttj_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "dunwgg",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 14",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/dunwgg/lemonmath_L12_dunwgg_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/dunwgg/lemonmath_L12_dunwgg_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "epk5el",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 13",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/epk5el/lemonmath_L12_epk5el_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/epk5el/lemonmath_L12_epk5el_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ghilki",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 15",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ghilki/lemonmath_L12_ghilki_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ghilki/lemonmath_L12_ghilki_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "hribjz",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 10",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/hribjz/lemonmath_L12_hribjz_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/hribjz/lemonmath_L12_hribjz_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "iclv3q",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 04",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/iclv3q/lemonmath_L12_iclv3q_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/iclv3q/lemonmath_L12_iclv3q_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ierga6",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 12",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ierga6/lemonmath_L12_ierga6_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ierga6/lemonmath_L12_ierga6_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "iew2da",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 16",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/iew2da/lemonmath_L12_iew2da_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/iew2da/lemonmath_L12_iew2da_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "kqf6dd",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 09",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/kqf6dd/lemonmath_L12_kqf6dd_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/kqf6dd/lemonmath_L12_kqf6dd_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "lfs6m2",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 20",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/lfs6m2/lemonmath_L12_lfs6m2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/lfs6m2/lemonmath_L12_lfs6m2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "lh2hnu",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 02",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/lh2hnu/lemonmath_L12_lh2hnu_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/lh2hnu/lemonmath_L12_lh2hnu_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "pjv3hu",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 08",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/pjv3hu/lemonmath_L12_pjv3hu_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/pjv3hu/lemonmath_L12_pjv3hu_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "po2fah",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 17",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/po2fah/lemonmath_L12_po2fah_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/po2fah/lemonmath_L12_po2fah_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "splxki",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 11",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/splxki/lemonmath_L12_splxki_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/splxki/lemonmath_L12_splxki_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "xaisaf",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 05",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/xaisaf/lemonmath_L12_xaisaf_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/xaisaf/lemonmath_L12_xaisaf_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ypeyxd",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 06",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ypeyxd/lemonmath_L12_ypeyxd_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ypeyxd/lemonmath_L12_ypeyxd_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "5tk5ob",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 05",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/5tk5ob/lemonmath_L12_5tk5ob_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/5tk5ob/lemonmath_L12_5tk5ob_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "7wygup",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 19",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/7wygup/lemonmath_L12_7wygup_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/7wygup/lemonmath_L12_7wygup_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ag3xu3",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 03",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ag3xu3/lemonmath_L12_ag3xu3_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ag3xu3/lemonmath_L12_ag3xu3_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ebfs3f",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 08",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ebfs3f/lemonmath_L12_ebfs3f_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ebfs3f/lemonmath_L12_ebfs3f_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "fqczsp",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 20",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/fqczsp/lemonmath_L12_fqczsp_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/fqczsp/lemonmath_L12_fqczsp_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "gjrmx4",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 06",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/gjrmx4/lemonmath_L12_gjrmx4_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/gjrmx4/lemonmath_L12_gjrmx4_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "gwyypw",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 18",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/gwyypw/lemonmath_L12_gwyypw_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/gwyypw/lemonmath_L12_gwyypw_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "hbbrta",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 10",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/hbbrta/lemonmath_L12_hbbrta_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/hbbrta/lemonmath_L12_hbbrta_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "jkpt7j",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 01",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/jkpt7j/lemonmath_L12_jkpt7j_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/jkpt7j/lemonmath_L12_jkpt7j_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "lxbv5j",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 02",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/lxbv5j/lemonmath_L12_lxbv5j_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/lxbv5j/lemonmath_L12_lxbv5j_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "mianuc",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 14",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/mianuc/lemonmath_L12_mianuc_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/mianuc/lemonmath_L12_mianuc_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ntpqr4",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 04",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ntpqr4/lemonmath_L12_ntpqr4_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ntpqr4/lemonmath_L12_ntpqr4_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "nu22l7",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 12",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/nu22l7/lemonmath_L12_nu22l7_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/nu22l7/lemonmath_L12_nu22l7_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ohwjnh",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 07",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ohwjnh/lemonmath_L12_ohwjnh_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ohwjnh/lemonmath_L12_ohwjnh_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "osp3sm",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 15",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/osp3sm/lemonmath_L12_osp3sm_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/osp3sm/lemonmath_L12_osp3sm_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "pejclf",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 09",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/pejclf/lemonmath_L12_pejclf_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/pejclf/lemonmath_L12_pejclf_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "qc4yku",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 11",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/qc4yku/lemonmath_L12_qc4yku_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/qc4yku/lemonmath_L12_qc4yku_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "r5l73r",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 16",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/r5l73r/lemonmath_L12_r5l73r_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/r5l73r/lemonmath_L12_r5l73r_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "umti6k",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 17",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/umti6k/lemonmath_L12_umti6k_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/umti6k/lemonmath_L12_umti6k_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "zemmae",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 13",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/zemmae/lemonmath_L12_zemmae_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/zemmae/lemonmath_L12_zemmae_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "2r6vzh",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 19",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/2r6vzh/lemonmath_L12_2r6vzh_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/2r6vzh/lemonmath_L12_2r6vzh_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "5c5ovg",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 02",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/5c5ovg/lemonmath_L12_5c5ovg_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/5c5ovg/lemonmath_L12_5c5ovg_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "5jp42j",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 17",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/5jp42j/lemonmath_L12_5jp42j_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/5jp42j/lemonmath_L12_5jp42j_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "5slhhl",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 04",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/5slhhl/lemonmath_L12_5slhhl_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/5slhhl/lemonmath_L12_5slhhl_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "63otnr",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 06",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/63otnr/lemonmath_L12_63otnr_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/63otnr/lemonmath_L12_63otnr_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "6fwdbq",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 03",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/6fwdbq/lemonmath_L12_6fwdbq_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/6fwdbq/lemonmath_L12_6fwdbq_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "djk3fi",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 18",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/djk3fi/lemonmath_L12_djk3fi_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/djk3fi/lemonmath_L12_djk3fi_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "fsq7uk",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 09",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/fsq7uk/lemonmath_L12_fsq7uk_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/fsq7uk/lemonmath_L12_fsq7uk_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "jb34jb",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 05",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/jb34jb/lemonmath_L12_jb34jb_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/jb34jb/lemonmath_L12_jb34jb_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "knglnn",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 08",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/knglnn/lemonmath_L12_knglnn_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/knglnn/lemonmath_L12_knglnn_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "meetg6",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 15",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/meetg6/lemonmath_L12_meetg6_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/meetg6/lemonmath_L12_meetg6_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "msjz4m",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 11",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/msjz4m/lemonmath_L12_msjz4m_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/msjz4m/lemonmath_L12_msjz4m_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "p6ilve",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 12",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/p6ilve/lemonmath_L12_p6ilve_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/p6ilve/lemonmath_L12_p6ilve_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "pmmjs3",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 13",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/pmmjs3/lemonmath_L12_pmmjs3_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/pmmjs3/lemonmath_L12_pmmjs3_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "rrpu5g",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 14",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/rrpu5g/lemonmath_L12_rrpu5g_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/rrpu5g/lemonmath_L12_rrpu5g_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "vr7wjm",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 20",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/vr7wjm/lemonmath_L12_vr7wjm_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/vr7wjm/lemonmath_L12_vr7wjm_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "x7ubie",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 07",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/x7ubie/lemonmath_L12_x7ubie_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/x7ubie/lemonmath_L12_x7ubie_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "xqfizd",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 01",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/xqfizd/lemonmath_L12_xqfizd_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/xqfizd/lemonmath_L12_xqfizd_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ysqsqp",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 16",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ysqsqp/lemonmath_L12_ysqsqp_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ysqsqp/lemonmath_L12_ysqsqp_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "zem6k4",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 10",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/zem6k4/lemonmath_L12_zem6k4_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/zem6k4/lemonmath_L12_zem6k4_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "7q56kz",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 17",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/7q56kz/lemonmath_L12_7q56kz_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/7q56kz/lemonmath_L12_7q56kz_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "7trbq6",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 19",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/7trbq6/lemonmath_L12_7trbq6_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/7trbq6/lemonmath_L12_7trbq6_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "b35gur",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 14",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/b35gur/lemonmath_L12_b35gur_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/b35gur/lemonmath_L12_b35gur_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "blghqo",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 07",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/blghqo/lemonmath_L12_blghqo_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/blghqo/lemonmath_L12_blghqo_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "dpe4mu",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 11",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/dpe4mu/lemonmath_L12_dpe4mu_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/dpe4mu/lemonmath_L12_dpe4mu_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "e2434x",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 04",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/e2434x/lemonmath_L12_e2434x_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/e2434x/lemonmath_L12_e2434x_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "eyklih",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 03",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/eyklih/lemonmath_L12_eyklih_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/eyklih/lemonmath_L12_eyklih_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "igbo72",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 05",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/igbo72/lemonmath_L12_igbo72_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/igbo72/lemonmath_L12_igbo72_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "l2cp3u",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 02",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/l2cp3u/lemonmath_L12_l2cp3u_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/l2cp3u/lemonmath_L12_l2cp3u_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "lwlvfd",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 01",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/lwlvfd/lemonmath_L12_lwlvfd_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/lwlvfd/lemonmath_L12_lwlvfd_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "mfxctx",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 09",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/mfxctx/lemonmath_L12_mfxctx_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/mfxctx/lemonmath_L12_mfxctx_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "oiltc2",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 06",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/oiltc2/lemonmath_L12_oiltc2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/oiltc2/lemonmath_L12_oiltc2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "py72ve",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 08",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/py72ve/lemonmath_L12_py72ve_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/py72ve/lemonmath_L12_py72ve_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "qdkt5x",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 13",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/qdkt5x/lemonmath_L12_qdkt5x_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/qdkt5x/lemonmath_L12_qdkt5x_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "qkwfk2",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 18",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/qkwfk2/lemonmath_L12_qkwfk2_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/qkwfk2/lemonmath_L12_qkwfk2_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "r3qicc",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 10",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/r3qicc/lemonmath_L12_r3qicc_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/r3qicc/lemonmath_L12_r3qicc_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "rcvocl",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 12",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/rcvocl/lemonmath_L12_rcvocl_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/rcvocl/lemonmath_L12_rcvocl_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "sww7qm",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 20",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/sww7qm/lemonmath_L12_sww7qm_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/sww7qm/lemonmath_L12_sww7qm_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "uewlyq",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 16",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/uewlyq/lemonmath_L12_uewlyq_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/uewlyq/lemonmath_L12_uewlyq_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "ywuksc",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 15",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ywuksc/lemonmath_L12_ywuksc_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/ywuksc/lemonmath_L12_ywuksc_loi-giai.pdf",
+    "phut": 60,
+    "tom_tat": "8 câu nhiều lựa chọn, 2 câu đúng sai, 4 câu trả lời ngắn và 2 bài tự luận."
+  },
+  {
+    "ma": "2sqwbx",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 19",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/2sqwbx/lemonmath_L12_2sqwbx_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/2sqwbx/lemonmath_L12_2sqwbx_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "2yi4sx",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 11",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/2yi4sx/lemonmath_L12_2yi4sx_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/2yi4sx/lemonmath_L12_2yi4sx_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "3bbkq5",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 05",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/3bbkq5/lemonmath_L12_3bbkq5_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/3bbkq5/lemonmath_L12_3bbkq5_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "5rvebw",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 06",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/5rvebw/lemonmath_L12_5rvebw_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/5rvebw/lemonmath_L12_5rvebw_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "6bu2nx",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 17",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/6bu2nx/lemonmath_L12_6bu2nx_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/6bu2nx/lemonmath_L12_6bu2nx_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "6bzv6x",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 02",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/6bzv6x/lemonmath_L12_6bzv6x_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/6bzv6x/lemonmath_L12_6bzv6x_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "6nfgv3",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 12",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/6nfgv3/lemonmath_L12_6nfgv3_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/6nfgv3/lemonmath_L12_6nfgv3_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "adxupn",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 08",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/adxupn/lemonmath_L12_adxupn_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/adxupn/lemonmath_L12_adxupn_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "dskb3f",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 07",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/dskb3f/lemonmath_L12_dskb3f_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/dskb3f/lemonmath_L12_dskb3f_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "dsqeld",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 01",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/dsqeld/lemonmath_L12_dsqeld_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/dsqeld/lemonmath_L12_dsqeld_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "eyorbc",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 14",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/eyorbc/lemonmath_L12_eyorbc_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/eyorbc/lemonmath_L12_eyorbc_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "fu4zrn",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 16",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/fu4zrn/lemonmath_L12_fu4zrn_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/fu4zrn/lemonmath_L12_fu4zrn_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "kvz6zd",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 09",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/kvz6zd/lemonmath_L12_kvz6zd_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/kvz6zd/lemonmath_L12_kvz6zd_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "nk77t3",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 10",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/nk77t3/lemonmath_L12_nk77t3_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/nk77t3/lemonmath_L12_nk77t3_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "nqjzun",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 04",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/nqjzun/lemonmath_L12_nqjzun_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/nqjzun/lemonmath_L12_nqjzun_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "pvvylq",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 20",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/pvvylq/lemonmath_L12_pvvylq_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/pvvylq/lemonmath_L12_pvvylq_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "sqkmjl",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 13",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/sqkmjl/lemonmath_L12_sqkmjl_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/sqkmjl/lemonmath_L12_sqkmjl_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "t5lwpc",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 03",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/t5lwpc/lemonmath_L12_t5lwpc_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/t5lwpc/lemonmath_L12_t5lwpc_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "uoumzm",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 15",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/uoumzm/lemonmath_L12_uoumzm_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/uoumzm/lemonmath_L12_uoumzm_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
+  },
+  {
+    "ma": "vvgw62",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 18",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/vvgw62/lemonmath_L12_vvgw62_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/vvgw62/lemonmath_L12_vvgw62_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu trắc nghiệm, 4 câu đúng sai và 6 câu trả lời ngắn."
   }
 ]

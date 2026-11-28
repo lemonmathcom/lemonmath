@@ -17,7 +17,7 @@ const libraryText = {
     count: (shown, total) => `${shown} of ${total} resources`,
     empty: 'No resources match these filters.', pdf: 'Download PDF', solutions: 'Answers and solutions',
     practiceSolutions: 'Solutions for the related worksheet',
-    types: { 'de-thi': 'Exam papers', 'de-cuong': 'Revision guides', 'phieu-on-tap': 'Worksheets' }
+    types: { 'de-thi': 'Exam papers', 'de-cuong': 'Revision guides', 'phieu-on-tap': 'Worksheets', 'de-luyen': 'Practice tests' }
   },
   vi: {
     nav: 'Thư viện', title: 'Thư viện tài liệu Toán',
@@ -27,7 +27,7 @@ const libraryText = {
     count: (shown, total) => `${shown} trên ${total} tài liệu`,
     empty: 'Không có tài liệu phù hợp với bộ lọc.', pdf: 'Tải PDF', solutions: 'Xem đáp án và lời giải',
     practiceSolutions: 'Xem lời giải phiếu ôn tập',
-    types: { 'de-thi': 'Đề thi', 'de-cuong': 'Đề cương', 'phieu-on-tap': 'Phiếu ôn tập' }
+    types: { 'de-thi': 'Đề thi', 'de-cuong': 'Đề cương', 'phieu-on-tap': 'Phiếu ôn tập', 'de-luyen': 'Đề luyện' }
   }
 };
 
