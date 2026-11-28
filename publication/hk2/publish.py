@@ -320,10 +320,14 @@ def publish_attachment_library(counts):
     items, codes = attachment_manifest(counts)
     pages = unpack_qr(counts["total_qr_count"], codes)
     require(len(pages) - len(codes) == counts["previous_qr_count"], "Previous QR page count changed")
+    previous = counts.get("previous_page_sha256", {})
+    require(previous.keys() <= pages.keys() - codes and
+            all(re.fullmatch(r"[a-f0-9]{64}", digest) for digest in previous.values()),
+            "Invalid digest for a revised attachment page")
     if "--check" in sys.argv:
         print(f"Verified {len(items)} attachments and {len(codes)} new QR pages locally", flush=True)
         return
-    verify_pages(pages, exclude=codes)
+    verify_pages(pages, exclude=codes, previous=previous)
     verify_bucket()
     retryable = {408, 425, 429, 500, 502, 503, 504}
 
