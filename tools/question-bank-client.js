@@ -26,6 +26,10 @@
   const previewSubmit = printForm?.querySelector('button[type="submit"]');
   const preview = printDialog?.querySelector('[data-qb-preview]');
   const previewContent = preview?.querySelector('[data-qb-preview-sheet]');
+  const previewPrintButton = preview?.querySelector('[data-qb-preview-print]');
+  const previewVariants = preview?.querySelector('[data-qb-preview-variants]');
+  const previewVariantButtons = previewVariants?.querySelectorAll('[data-qb-preview-variant]') || [];
+  const previewVariantStatus = preview?.querySelector('[data-qb-preview-variant-status]');
   const pdfExportButtons = preview?.querySelectorAll('[data-qb-export-pdf], [data-qb-export-pdf-pair]') || [];
   const studentView = root.querySelector('[data-qb-student-solutions]');
   const bankView = root.querySelector('[data-qb-bank-view]');
@@ -394,12 +398,15 @@
     return null;
   }
 
-  function draftFeedback(panel, text) {
-    const message = panel?.querySelector('[data-qb-draft-feedback]');
+  function setFeedback(message, text) {
     if (message) {
       message.textContent = text;
       message.hidden = !text;
     }
+  }
+
+  function draftFeedback(panel, text) {
+    setFeedback(panel?.querySelector('[data-qb-draft-feedback]'), text);
   }
 
   function updateDraftActions() {
@@ -869,6 +876,13 @@
     </article>`).join('');
   }
 
+  function makeWorksheetSolutions(questions) {
+    const solutions = document.createElement('section');
+    solutions.className = 'qb-sheet-solutions';
+    solutions.innerHTML = `<h2>${esc(T.print.answersHeading)}</h2>${worksheetAnswers(questions)}`;
+    return solutions;
+  }
+
   function makeSheet(questions, draft) {
     const source = new URL(location.href);
     if (source.hash.startsWith(shareHash) || source.hash.startsWith(studentHash)) source.hash = '';
@@ -881,10 +895,6 @@
       ${question.type === 'sa' ? '<div class="qb-sheet-short-line" aria-hidden="true"></div>' : ''}
       ${question.type === 'tl' ? '<div class="qb-sheet-writing-lines" aria-hidden="true"><i></i><i></i></div>' : ''}
     </article>`).join('');
-    const solutions = draft.solutions ? `<section class="qb-sheet-solutions">
-      <h2>${esc(T.print.answersHeading)}</h2>
-      ${worksheetAnswers(questions)}
-    </section>` : '';
     const sheet = document.createElement('section');
     sheet.className = 'qb-print';
     sheet.innerHTML = `<header class="qb-sheet-head">
@@ -895,7 +905,8 @@
         <span>${esc(T.print.name)} <i></i></span><span>${esc(T.print.className)} <i></i></span><span>${esc(T.print.date)} <i></i></span>
       </div>
     </header>
-    ${items}${solutions}`;
+    ${items}`;
+    if (draft.solutions) sheet.append(makeWorksheetSolutions(questions));
     return sheet;
   }
 
@@ -958,13 +969,72 @@
     return true;
   }
 
+  function studentWorksheetQr(worksheet) {
+    if (!worksheet.studentQr) {
+      const { draft } = worksheet;
+      if (!validDraft(draft) || !draftQuestions(draft)) throw new Error('The worksheet questions could not be identified');
+      worksheet.studentQr = worksheetQrFigure({ ...draft, solutions: false }, studentHash).catch((error) => {
+        worksheet.studentQr = null;
+        throw error;
+      });
+    }
+    return worksheet.studentQr;
+  }
+
+  function selectPreviewVariant(variant) {
+    for (const button of previewVariantButtons) {
+      button.setAttribute('aria-pressed', String(button.dataset.qbPreviewVariant === variant));
+    }
+  }
+
+  async function switchPreviewVariant(variant) {
+    const worksheet = previewedWorksheet;
+    if (!worksheet) return;
+    const request = Symbol();
+    worksheet.previewRequest = request;
+    let qr = variant === 'configured' ? worksheet.configuredQr : null;
+    if (variant === 'student' && variant !== worksheet.variant) {
+      previewPrintButton.disabled = true;
+      setFeedback(previewVariantStatus, T.draft.qrCreating);
+      let error = T.print.exportQrTooLarge;
+      try {
+        qr = await studentWorksheetQr(worksheet);
+      } catch {
+        error = T.draft.qrError;
+      }
+      if (previewedWorksheet !== worksheet || worksheet.previewRequest !== request) return;
+      previewPrintButton.disabled = false;
+      if (!qr) {
+        setFeedback(previewVariantStatus, error);
+        return;
+      }
+    }
+    previewPrintButton.disabled = false;
+    setFeedback(previewVariantStatus, '');
+    if (variant === worksheet.variant) return;
+
+    const { sheet, draft, questions } = worksheet;
+    worksheet.solutions?.remove();
+    sheet.querySelector(':scope > .qb-sheet-qr')?.remove();
+    if (variant === 'teacher' || (variant === 'configured' && draft.solutions)) {
+      worksheet.solutions ||= makeWorksheetSolutions(questions);
+      sheet.append(worksheet.solutions);
+      drawMath(worksheet.solutions);
+    }
+    if (qr) sheet.append(qr);
+    worksheet.variant = variant;
+    selectPreviewVariant(variant);
+  }
+
   function showPrintForm() {
     cancelQrPreview();
     pendingPdf?.abort();
     previewedWorksheet = null;
     draftFeedback(printForm, '');
     draftFeedback(preview, '');
+    setFeedback(previewVariantStatus, '');
     if (!preview) return;
+    if (previewPrintButton) previewPrintButton.disabled = false;
     preview.hidden = true;
     previewContent.replaceChildren();
     printForm.hidden = false;
@@ -985,7 +1055,19 @@
       printSheet(sheet);
       return;
     }
-    previewedWorksheet = { questions, draft };
+    const originalQr = sheet.querySelector(':scope > .qb-sheet-qr');
+    const variant = qrHash === studentHash ? 'student' : draft.solutions && !qrHash ? 'teacher' : 'configured';
+    previewedWorksheet = {
+      questions, draft, sheet, variant,
+      configuredQr: originalQr,
+      solutions: sheet.querySelector(':scope > .qb-sheet-solutions'),
+      studentQr: variant === 'student' ? Promise.resolve(originalQr) : null
+    };
+    if (previewVariants) {
+      previewVariants.hidden = false;
+      previewVariants.querySelector('[data-qb-preview-variant="configured"]').hidden = variant !== 'configured';
+      selectPreviewVariant(variant);
+    }
     previewContent.replaceChildren(sheet);
     printForm.hidden = true;
     preview.hidden = false;
@@ -998,18 +1080,15 @@
 
   async function exportWorksheet(mode) {
     if (!previewedWorksheet || pendingPdf) return;
-    const { questions, draft } = previewedWorksheet;
+    const worksheet = previewedWorksheet;
+    const { questions, draft } = worksheet;
     const includeQr = mode !== 'teacher';
-    if (includeQr && (!validDraft(draft) || !draftQuestions(draft))) {
-      draftFeedback(preview, T.draft.qrError);
-      return;
-    }
     const run = new AbortController();
     pendingPdf = run;
     for (const button of pdfExportButtons) button.disabled = true;
     draftFeedback(preview, T.print.exportPreparing);
     try {
-      const qr = includeQr ? await worksheetQrFigure({ ...draft, solutions: false }, studentHash) : null;
+      const qr = includeQr ? await studentWorksheetQr(worksheet) : null;
       run.signal.throwIfAborted();
       if (includeQr && !qr) {
         draftFeedback(preview, T.print.exportQrTooLarge);
@@ -1024,7 +1103,8 @@
       };
       const options = {
         sheet: makeSheet(questions, { ...draft, solutions: mode !== 'student' }),
-        qr, title: draft.title, styleMath: drawMath, signal: run.signal, imageProxy: root.dataset.pdfImageProxy,
+        qr: qr?.cloneNode(true), title: draft.title, styleMath: drawMath, signal: run.signal,
+        imageProxy: root.dataset.pdfImageProxy,
         onStage: (stage) => draftFeedback(preview, stage === 'questions' ? T.print.exportQuestions : T.print.exportAnswers)
       };
       const pair = mode === 'pair';
@@ -1266,7 +1346,10 @@
     showPrintForm();
     printFields.namedItem('title').focus();
   });
-  preview?.querySelector('[data-qb-preview-print]').addEventListener('click', () => printSheet(previewContent.firstElementChild));
+  previewPrintButton?.addEventListener('click', () => printSheet(previewContent.firstElementChild));
+  for (const button of previewVariantButtons) {
+    button.addEventListener('click', () => switchPreviewVariant(button.dataset.qbPreviewVariant));
+  }
   for (const button of pdfExportButtons) {
     button.addEventListener('click', () => exportWorksheet(button.dataset.qbExportPdf || 'pair'));
   }

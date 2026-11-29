@@ -78,6 +78,8 @@ const questionBankText = {
       includeQr: 'Chèn mã QR chia sẻ ở cuối phiếu', qrCaption: 'Quét mã QR để mở lại phiếu trên Lemonmath',
       qrTooLarge: 'Phiếu này vượt dung lượng một mã QR. Hãy rút ngắn thông tin phiếu hoặc bỏ chọn chèn mã để tiếp tục.',
       preview: 'Xem trước phiếu', edit: 'Chỉnh sửa phiếu',
+      previewVariants: 'Phiên bản xem trước',
+      previewStudent: 'Bản học sinh', previewTeacher: 'Bản giáo viên', previewConfigured: 'Theo cài đặt',
       pdfDownloads: 'Tải bản in',
       exportStudent: 'Tải PDF học sinh',
       exportTeacher: 'Tải PDF giáo viên',
@@ -88,7 +90,7 @@ const questionBankText = {
       exportDone: 'Đã tạo tệp ZIP chứa PDF học sinh và PDF giáo viên.',
       exportPdfDone: 'Đã tạo tệp PDF.',
       exportError: 'Chưa tải được tệp. Hãy thử lại.',
-      exportQrTooLarge: 'Phiếu vượt dung lượng mã QR dành cho học sinh. Hãy rút ngắn thông tin phiếu rồi xuất lại.',
+      exportQrTooLarge: 'Phiếu vượt dung lượng mã QR dành cho học sinh. Hãy rút ngắn thông tin phiếu rồi thử lại.',
       defaultTitle: 'Phiếu ôn tập Toán', afterLesson: 'Sau khi học bài {lesson}', defaultTime: 'Trong buổi ôn tập',
       review: 'Củng cố kiến thức bài {lesson}', defaultPurpose: 'Ôn lại kiến thức qua các câu đã lọc',
       lessonCount: '{count} bài học', afterLessons: 'Sau khi học các bài đã chọn',
@@ -155,6 +157,8 @@ const questionBankText = {
       includeQr: 'Add a sharing QR code at the end', qrCaption: 'Scan the QR code to reopen this worksheet on Lemonmath',
       qrTooLarge: 'This worksheet exceeds the capacity of one QR code. Shorten its details or clear the QR option to continue.',
       preview: 'Preview worksheet', edit: 'Edit worksheet',
+      previewVariants: 'Preview version',
+      previewStudent: 'Student copy', previewTeacher: 'Teacher copy', previewConfigured: 'Use print settings',
       pdfDownloads: 'Worksheet downloads',
       exportStudent: 'Download student PDF',
       exportTeacher: 'Download teacher PDF',
@@ -165,7 +169,7 @@ const questionBankText = {
       exportDone: 'The ZIP file contains the student and teacher PDFs.',
       exportPdfDone: 'The PDF is ready.',
       exportError: 'Could not download the file. Try again.',
-      exportQrTooLarge: 'The worksheet exceeds the student QR code capacity. Shorten its details and export again.',
+      exportQrTooLarge: 'The worksheet exceeds the student QR code capacity. Shorten its details and try again.',
       defaultTitle: 'Maths revision worksheet', afterLesson: 'After the lesson on {lesson}', defaultTime: 'During a revision session',
       review: 'Consolidate understanding of {lesson}', defaultPurpose: 'Review the material in the filtered questions',
       lessonCount: '{count} lessons', afterLessons: 'After the selected lessons',
@@ -579,6 +583,12 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
             <button class="btn btn-ghost" type="button" data-qb-save-draft>${esc(T.draft.save)}</button>
             <button class="btn" type="button" data-qb-preview-print>${esc(T.print.submit)}</button>
           </div>
+          <div class="qb-preview-variants" role="group" aria-label="${esc(T.print.previewVariants)}" data-qb-preview-variants hidden>
+            <button class="btn btn-ghost" type="button" data-qb-preview-variant="student" aria-controls="qb-preview-sheet" aria-pressed="false">${esc(T.print.previewStudent)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-preview-variant="teacher" aria-controls="qb-preview-sheet" aria-pressed="false">${esc(T.print.previewTeacher)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-preview-variant="configured" aria-controls="qb-preview-sheet" aria-pressed="false">${esc(T.print.previewConfigured)}</button>
+          </div>
+          <p class="qb-status" role="status" data-qb-preview-variant-status hidden></p>
           <div class="qb-print-actions qb-preview-exports" role="group" aria-label="${esc(T.print.pdfDownloads)}">
             <button class="btn btn-ghost" type="button" data-qb-export-pdf="student">${esc(T.print.exportStudent)}</button>
             <button class="btn btn-ghost" type="button" data-qb-export-pdf="teacher">${esc(T.print.exportTeacher)}</button>
@@ -586,7 +596,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
           </div>
           <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
         </header>
-        <div class="qb-preview-content" data-qb-preview-sheet tabindex="0" role="region" aria-labelledby="qb-preview-title"></div>
+        <div class="qb-preview-content" id="qb-preview-sheet" data-qb-preview-sheet tabindex="0" role="region" aria-labelledby="qb-preview-title"></div>
       </section>
     </dialog>
     <dialog class="qb-drafts-dialog" aria-labelledby="qb-drafts-title">
