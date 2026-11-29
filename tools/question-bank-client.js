@@ -27,10 +27,15 @@
   const previewContent = preview?.querySelector('[data-qb-preview-sheet]');
   const draftsDialog = root.querySelector('.qb-drafts-dialog');
   const draftList = draftsDialog?.querySelector('[data-qb-draft-list]');
+  const importDraftButton = draftsDialog?.querySelector('[data-qb-import-draft]');
+  const draftFile = draftsDialog?.querySelector('[data-qb-draft-file]');
   const saveDraftButtons = printDialog?.querySelectorAll('[data-qb-save-draft]') || [];
   const printLimit = Number(root.dataset.printLimit);
   const pageSize = 20;
   const draftPrefix = 'lm-qb-draft-v1:';
+  const draftFormat = 'lemonmath-worksheet-draft';
+  const draftVersion = 1;
+  const maxDraftFileBytes = 256 * 1024;
   const sheetFields = ['title', 'time', 'purpose'];
   const picked = new Set();
   let reviewing = false;
@@ -334,15 +339,33 @@
   const newDraftId = () => window.crypto?.randomUUID?.() ||
     `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
 
+  function validDraft(draft) {
+    return draft && Array.isArray(draft.questions) && canPrint(draft.questions.length) &&
+      draft.questions.every((key) => typeof key === 'string') &&
+      new Set(draft.questions).size === draft.questions.length &&
+      sheetFields.every((name) => typeof draft[name] === 'string') &&
+      typeof draft.solutions === 'boolean';
+  }
+
+  function draftContent(draft) {
+    const info = Object.fromEntries(sheetFields.map((name) => [name, draft[name]]));
+    return { ...info, questions: draft.questions, solutions: draft.solutions };
+  }
+
+  function writeDraft(draft, id) {
+    const revision = newDraftId();
+    const key = id || revision;
+    localStorage.setItem(draftPrefix + key, JSON.stringify({
+      ...draftContent(draft), revision, updated: Date.now()
+    }));
+    return { id: key, revision };
+  }
+
   function readDraft(id) {
     const saved = localStorage.getItem(draftPrefix + id);
     try {
       const draft = JSON.parse(saved);
-      if (draft && Array.isArray(draft.questions) && canPrint(draft.questions.length) &&
-          draft.questions.every((key) => typeof key === 'string') &&
-          new Set(draft.questions).size === draft.questions.length &&
-          sheetFields.every((name) => typeof draft[name] === 'string') &&
-          typeof draft.solutions === 'boolean' && typeof draft.revision === 'string' &&
+      if (validDraft(draft) && typeof draft.revision === 'string' &&
           Number.isFinite(draft.updated) && Number.isFinite(new Date(draft.updated).getTime())) return draft;
     } catch {
       // A malformed record can be left in storage without preventing other drafts from opening.
@@ -376,8 +399,7 @@
     const button = event.currentTarget;
     const panel = button.closest('form, [data-qb-preview]');
     const updating = Boolean(activeDraft && button.dataset.qbSaveDraft !== 'copy');
-    const revision = newDraftId();
-    const id = updating ? activeDraft.id : revision;
+    const id = updating ? activeDraft.id : undefined;
     const info = Object.fromEntries(sheetFields.map((name) => [name, printFields.namedItem(name).value]));
     const keys = questions.map(questionKey);
     if (new Set(keys).size !== keys.length) {
@@ -389,14 +411,11 @@
         draftFeedback(panel, T.draft.conflict);
         return;
       }
-      localStorage.setItem(draftPrefix + id, JSON.stringify({
-        ...info, questions: keys, solutions: printFields.solutions.checked, revision, updated: Date.now()
-      }));
+      activeDraft = writeDraft({ ...info, questions: keys, solutions: printFields.solutions.checked }, id);
     } catch {
       draftFeedback(panel, T.draft.saveError);
       return;
     }
-    activeDraft = { id, revision };
     if (!picked.size) {
       for (const question of questions) picked.add(question);
       renderResults();
@@ -417,9 +436,12 @@
       const timestamp = new Intl.DateTimeFormat(lang, { dateStyle: 'short', timeStyle: 'short' });
       draftList.innerHTML = drafts.map(([id, draft]) => {
         const meta = [countLabel(draft.questions.length), draft.time.trim(), timestamp.format(draft.updated)].filter(Boolean);
+        const title = draft.title.trim() || T.draft.untitled;
+        const exportButton = draftFile ? `<button class="btn btn-ghost qb-draft-export" type="button"
+          data-qb-export-draft="${esc(id)}" aria-label="${esc(T.draft.exportFile + ' · ' + title)}">${esc(T.draft.exportFile)}</button>` : '';
         return `<li><button type="button" data-qb-draft-id="${esc(id)}">
-          <strong>${esc(draft.title.trim() || T.draft.untitled)}</strong><span>${esc(meta.join(' · '))}</span>
-        </button></li>`;
+          <strong>${esc(title)}</strong><span>${esc(meta.join(' · '))}</span>
+        </button>${exportButton}</li>`;
       }).join('');
       if (!drafts.length) draftFeedback(draftsDialog, T.draft.empty);
     } catch {
@@ -428,40 +450,110 @@
     draftsDialog.showModal();
   }
 
-  function restoreDraft(event) {
-    const button = event.target.closest('[data-qb-draft-id]');
-    if (!button) return;
-    const id = button.dataset.qbDraftId;
+  function getSavedDraft(id) {
     let draft;
     try {
       draft = readDraft(id);
     } catch {
       draftFeedback(draftsDialog, T.draft.unavailable);
-      return;
+      return null;
     }
-    if (!draft) {
-      draftFeedback(draftsDialog, T.draft.invalid);
-      return;
-    }
+    if (!draft) draftFeedback(draftsDialog, T.draft.invalid);
+    return draft;
+  }
+
+  function draftQuestions(draft) {
     const questionsById = new Map();
     for (const question of bank.questions) {
       const key = questionKey(question);
       questionsById.set(key, questionsById.has(key) ? null : question);
     }
     const questions = draft.questions.map((key) => questionsById.get(key));
-    if (questions.some((question) => !question)) {
-      draftFeedback(draftsDialog, T.draft.missing);
-      return;
-    }
+    return questions.every(Boolean) ? questions : null;
+  }
+
+  function openWorksheetDraft(draft, questions, saved, message) {
     picked.clear();
     for (const question of questions) picked.add(question);
-    activeDraft = { id, revision: draft.revision };
+    activeDraft = saved;
     fillWorksheet(draft);
     reviewing = true;
     renderResults();
     draftsDialog.close();
     openPrint();
-    draftFeedback(printForm, T.draft.opened);
+    draftFeedback(printForm, message);
+  }
+
+  function restoreDraft(id) {
+    const draft = getSavedDraft(id);
+    if (!draft) return;
+    const questions = draftQuestions(draft);
+    if (!questions) {
+      draftFeedback(draftsDialog, T.draft.missing);
+      return;
+    }
+    openWorksheetDraft(draft, questions, { id, revision: draft.revision }, T.draft.opened);
+  }
+
+  function exportDraft(id) {
+    const draft = getSavedDraft(id);
+    if (!draft) return;
+    const file = JSON.stringify({ format: draftFormat, version: draftVersion, draft: draftContent(draft) }, null, 2) + '\n';
+    const suffix = draft.title.normalize('NFD').replace(/\p{M}/gu, '').replace(/[đĐ]/g, 'd').toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-').slice(0, 72).replace(/^-+|-+$/g, '');
+    const link = document.createElement('a');
+    const url = URL.createObjectURL(new Blob([file], { type: 'application/json;charset=utf-8' }));
+    link.href = url;
+    link.download = `lemonmath-phieu-nhap${suffix ? '-' + suffix : ''}.json`;
+    link.hidden = true;
+    draftsDialog.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
+    draftFeedback(draftsDialog, T.draft.exported);
+  }
+
+  async function importDraft() {
+    const file = draftFile.files[0];
+    draftFile.value = '';
+    if (!file || importDraftButton.disabled) return;
+    importDraftButton.disabled = true;
+    draftFeedback(draftsDialog, '');
+    let payload;
+    try {
+      payload = file.size <= maxDraftFileBytes ? JSON.parse((await file.text()).replace(/^\uFEFF/, '')) : null;
+    } catch {
+      payload = null;
+    } finally {
+      importDraftButton.disabled = false;
+    }
+    if (!draftsDialog.open) return;
+    if (payload?.format !== draftFormat) {
+      draftFeedback(draftsDialog, T.draft.fileInvalid);
+      return;
+    }
+    if (payload.version !== draftVersion) {
+      draftFeedback(draftsDialog, T.draft.fileVersion);
+      return;
+    }
+    const draft = payload.draft;
+    if (!validDraft(draft)) {
+      draftFeedback(draftsDialog, T.draft.fileInvalid);
+      return;
+    }
+    const questions = draftQuestions(draft);
+    if (!questions) {
+      draftFeedback(draftsDialog, T.draft.fileMissing);
+      return;
+    }
+    let saved;
+    try {
+      saved = writeDraft(draft);
+    } catch {
+      draftFeedback(draftsDialog, T.draft.saveError);
+      return;
+    }
+    openWorksheetDraft(draft, questions, saved, T.draft.imported);
   }
 
   function updateWorksheetControls() {
@@ -759,7 +851,14 @@
   if (draftsDialog) {
     root.querySelector('[data-qb-open-drafts]').addEventListener('click', openDrafts);
     draftsDialog.querySelector('[data-qb-close-drafts]').addEventListener('click', () => draftsDialog.close());
-    draftList.addEventListener('click', restoreDraft);
+    draftList.addEventListener('click', (event) => {
+      const exporting = event.target.closest('[data-qb-export-draft]');
+      const opening = event.target.closest('[data-qb-draft-id]');
+      if (exporting) exportDraft(exporting.dataset.qbExportDraft);
+      else if (opening) restoreDraft(opening.dataset.qbDraftId);
+    });
+    importDraftButton?.addEventListener('click', () => draftFile.click());
+    draftFile?.addEventListener('change', importDraft);
     for (const button of saveDraftButtons) button.addEventListener('click', saveDraft);
   }
   printDialog?.querySelector('[data-qb-print-cancel]').addEventListener('click', () => printDialog.close());

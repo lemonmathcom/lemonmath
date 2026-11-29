@@ -184,9 +184,11 @@
 }
 .qb-print-dialog::backdrop, .qb-drafts-dialog::backdrop { background: #17161c99; }
 .qb-drafts-dialog h2 { margin: 0; }
+.qb-drafts-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
 .qb-draft-list { display: grid; gap: 8px; list-style: none; margin: 12px 0; padding: 0; }
 .qb-draft-list:empty { display: none; }
-.qb-draft-list button {
+.qb-draft-list > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px; }
+.qb-draft-list [data-qb-draft-id] {
   display: grid;
   gap: 4px;
   width: 100%;
@@ -201,8 +203,14 @@
   overflow-wrap: anywhere;
   cursor: pointer;
 }
-.qb-draft-list button:hover, .qb-draft-list button:focus-visible { background: var(--surface2); }
-.qb-draft-list button span { color: var(--muted); font-size: .88rem; }
+.qb-draft-list [data-qb-draft-id]:is(:hover, :focus-visible) { background: var(--surface2); }
+.qb-draft-list [data-qb-draft-id] span { color: var(--muted); font-size: .88rem; }
+.qb-drafts-head .btn, .qb-draft-export { min-height: 44px; padding: 6px 12px; font-size: .9rem; }
+.qb-drafts-head .btn:disabled { cursor: default; transform: none; }
+@media (max-width: 520px) {
+  .qb-draft-list > li { grid-template-columns: minmax(0, 1fr); }
+  .qb-draft-export { justify-self: end; }
+}
 .qb-print-form { display: grid; gap: 12px; }
 .qb-print-form h2, .qb-print-form p { margin: 0; }
 .qb-print-form p { color: var(--muted); }

@@ -32,6 +32,11 @@ const questionBankText = {
     draft: {
       open: 'Mở phiếu nháp', title: 'Phiếu nháp', save: 'Lưu phiếu nháp', update: 'Lưu thay đổi',
       copy: 'Lưu bản mới', close: 'Đóng', onBrowser: 'Phiếu nháp được lưu trên trình duyệt này.',
+      exportFile: 'Xuất phiếu nháp', importFile: 'Nhập phiếu nháp',
+      exported: 'Đã tạo tệp phiếu nháp.', imported: 'Đã nhập và lưu phiếu nháp mới.',
+      fileInvalid: 'Tệp này chưa đúng định dạng phiếu nháp Lemonmath.',
+      fileVersion: 'Phiên bản tệp phiếu nháp này chưa được hỗ trợ.',
+      fileMissing: 'Tệp có câu chưa có trong Ngân hàng câu hỏi hiện tại.',
       empty: 'Bạn chưa lưu phiếu nháp nào.', untitled: 'Phiếu chưa đặt tên',
       saved: 'Đã lưu phiếu nháp.', updated: 'Đã lưu thay đổi cho phiếu nháp.', opened: 'Đã mở phiếu nháp.',
       unavailable: 'Trình duyệt chưa cho phép truy cập phiếu nháp đã lưu.',
@@ -75,6 +80,11 @@ const questionBankText = {
     draft: {
       open: 'Open a draft', title: 'Worksheet drafts', save: 'Save draft', update: 'Save changes',
       copy: 'Save as new draft', close: 'Close', onBrowser: 'Drafts are stored in this browser.',
+      exportFile: 'Export draft', importFile: 'Import draft',
+      exported: 'Worksheet draft file created.', imported: 'Imported and saved a new worksheet draft.',
+      fileInvalid: 'This file does not match the Lemonmath worksheet draft format.',
+      fileVersion: 'This worksheet draft file version is not supported.',
+      fileMissing: 'Some questions in this file are unavailable in the current question bank.',
       empty: 'You have no saved drafts yet.', untitled: 'Untitled worksheet',
       saved: 'Worksheet draft saved.', updated: 'Changes saved to the draft.', opened: 'Worksheet draft opened.',
       unavailable: 'This browser could not access saved drafts.',
@@ -504,7 +514,11 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
       </section>
     </dialog>
     <dialog class="qb-drafts-dialog" aria-labelledby="qb-drafts-title">
-      <h2 id="qb-drafts-title">${esc(T.draft.title)}</h2>
+      <div class="qb-drafts-head">
+        <h2 id="qb-drafts-title">${esc(T.draft.title)}</h2>
+        <button class="btn btn-ghost" type="button" data-qb-import-draft>${esc(T.draft.importFile)}</button>
+        <input type="file" accept=".json,application/json" data-qb-draft-file aria-label="${esc(T.draft.importFile)}" hidden>
+      </div>
       <p class="qb-status">${esc(T.draft.onBrowser)}</p>
       <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
       <ul data-qb-draft-list class="qb-draft-list"></ul>
