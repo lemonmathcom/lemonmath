@@ -146,12 +146,9 @@ async function worksheetImage(req, env, url) {
   const path = url.searchParams.get('path') || '';
   const imagePath = /^\/(?:kho-de-thi|tai-lieu)\/(?:[a-z\d][a-z\d._-]*\/)+hinh\/[a-z\d][a-z\d._-]*\.(?:png|jpe?g)$/i;
   if (path.length > 512 || !imagePath.test(path)) fail(400, 'image_path');
-  const source = await fetch('https://tai-lieu.lemonmath.com' + path, {
-    redirect: 'error', signal: AbortSignal.timeout(15000)
-  });
-  if (!source.ok) fail(source.status === 404 ? 404 : 502, 'image_unavailable');
-  const type = source.headers.get('content-type')?.split(';')[0];
-  if (type !== 'image/png' && type !== 'image/jpeg') fail(502, 'image_type');
+  const source = await env.WORKSHEET_ASSETS.get(path.slice(1));
+  if (!source) fail(404, 'image_unavailable');
+  const type = path.toLowerCase().endsWith('.png') ? 'image/png' : 'image/jpeg';
   return new Response(source.body, {
     headers: { 'Content-Type': type, 'Cache-Control': 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff' }
   });

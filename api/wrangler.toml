@@ -15,6 +15,10 @@ database_name = "lemonmath"
 database_id = "__D1_ID__"
 migrations_dir = "migrations"
 
+[[r2_buckets]]
+binding = "WORKSHEET_ASSETS"
+bucket_name = "lemonmath-assets"
+
 # 19:17 UTC = 02:17 in Vietnam: remove assignments 30 days after they close, and expired sessions
 [triggers]
 crons = ["17 19 * * *"]
