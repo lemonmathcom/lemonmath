@@ -64,6 +64,7 @@ const questionBankText = {
     },
     print: {
       open: 'In phiếu / Lưu PDF', openAll: 'In tất cả / Lưu PDF',
+      selectGallery: 'Chọn câu làm phiếu', finishGallery: 'Xong chọn câu', createFromPicked: 'Tạo phiếu',
       pick: 'Chọn vào phiếu', picked: 'Đã chọn {count}/{limit} câu',
       reviewPicked: 'Câu đã chọn', clearPicked: 'Bỏ chọn tất cả',
       position: 'Vị trí {number}', moveUp: 'Đưa câu ở vị trí {number} lên', moveDown: 'Đưa câu ở vị trí {number} xuống',
@@ -78,6 +79,7 @@ const questionBankText = {
       includeQr: 'Chèn mã QR chia sẻ ở cuối phiếu', qrCaption: 'Quét mã QR để mở lại phiếu trên Lemonmath',
       qrTooLarge: 'Phiếu này vượt dung lượng một mã QR. Hãy rút ngắn thông tin phiếu hoặc bỏ chọn chèn mã để tiếp tục.',
       preview: 'Xem trước phiếu', edit: 'Chỉnh sửa phiếu',
+      editPreview: 'Sửa thông tin và thứ tự câu', questionOrder: 'Thứ tự câu',
       previewVariants: 'Phiên bản xem trước',
       previewStudent: 'Bản học sinh', previewTeacher: 'Bản giáo viên', previewConfigured: 'Theo cài đặt',
       pdfDownloads: 'Tải bản in',
@@ -143,6 +145,7 @@ const questionBankText = {
     },
     print: {
       open: 'Print worksheet / Save PDF', openAll: 'Print all / Save PDF',
+      selectGallery: 'Select worksheet questions', finishGallery: 'Done selecting', createFromPicked: 'Create worksheet',
       pick: 'Add to worksheet', picked: '{count}/{limit} questions selected',
       reviewPicked: 'Selected questions', clearPicked: 'Deselect all',
       position: 'Position {number}', moveUp: 'Move question at position {number} up', moveDown: 'Move question at position {number} down',
@@ -157,6 +160,7 @@ const questionBankText = {
       includeQr: 'Add a sharing QR code at the end', qrCaption: 'Scan the QR code to reopen this worksheet on Lemonmath',
       qrTooLarge: 'This worksheet exceeds the capacity of one QR code. Shorten its details or clear the QR option to continue.',
       preview: 'Preview worksheet', edit: 'Edit worksheet',
+      editPreview: 'Edit details and question order', questionOrder: 'Question order',
       previewVariants: 'Preview version',
       previewStudent: 'Student copy', previewTeacher: 'Teacher copy', previewConfigured: 'Use print settings',
       pdfDownloads: 'Worksheet downloads',
@@ -546,6 +550,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
       <p class="qb-status" role="status" data-qb-status hidden></p>
       <p class="qb-status" role="status" data-qb-shared-draft-status hidden></p>
       <p class="qb-pick-count" role="status" data-qb-picked-count hidden></p>
+      <button class="btn btn-ghost" type="button" data-qb-pick-gallery aria-pressed="false" aria-controls="qb-results" hidden>${esc(T.print.selectGallery)}</button>
       <button class="btn" type="button" data-qb-print aria-haspopup="dialog" hidden>${esc(T.print.open)}</button>
       <button class="btn btn-ghost" type="button" data-qb-review-picked aria-pressed="false" aria-controls="qb-results" hidden>${esc(T.print.reviewPicked)}</button>
       <button class="btn btn-ghost" type="button" data-qb-clear-picked hidden>${esc(T.print.clearPicked)}</button>
@@ -596,7 +601,19 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
           </div>
           <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
         </header>
-        <div class="qb-preview-content" id="qb-preview-sheet" data-qb-preview-sheet tabindex="0" role="region" aria-labelledby="qb-preview-title"></div>
+        <div class="qb-preview-content" data-qb-preview-scroll tabindex="0" role="region" aria-labelledby="qb-preview-title">
+          <details class="qb-preview-editor" data-qb-preview-editor hidden>
+            <summary>${esc(T.print.editPreview)}</summary>
+            <div class="qb-preview-info">
+              <label>${esc(T.print.title)} <input type="text" data-qb-preview-field="title" maxlength="180"></label>
+              <label>${esc(T.print.time)} <input type="text" data-qb-preview-field="time" maxlength="180"></label>
+              <label>${esc(T.print.purpose)} <input type="text" data-qb-preview-field="purpose" maxlength="220"></label>
+            </div>
+            <ol class="qb-preview-order" data-qb-preview-order aria-label="${esc(T.print.questionOrder)}"></ol>
+            <p class="sr" data-qb-preview-order-status role="status"></p>
+          </details>
+          <div id="qb-preview-sheet" data-qb-preview-sheet></div>
+        </div>
       </section>
     </dialog>
     <dialog class="qb-drafts-dialog" aria-labelledby="qb-drafts-title">

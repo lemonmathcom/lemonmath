@@ -150,10 +150,56 @@
 .qb-review-content { display: grid; gap: 10px; margin-top: 10px; }
 .qb-pick { display: inline-flex; align-items: center; min-height: 44px; gap: 7px; padding: 3px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); font-size: .9rem; font-weight: 700; cursor: pointer; }
 .qb-pick input { width: 17px; height: 17px; margin: 0; accent-color: var(--lvl); }
+.qb-pick-mark { display: none; }
 .qb-pick:focus-within, .qb-pick:has(input:checked) { background: var(--surface2); }
 .qb-pick:has(input:disabled) { color: var(--muted); cursor: default; }
 .qb-meta { display: flex; flex-wrap: wrap; gap: 6px 8px; }
 .qb-meta span { background: var(--surface2); border-radius: 999px; padding: 3px 9px; font-size: .83rem; font-weight: 700; }
+.qb-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 245px), 1fr)); gap: 12px; }
+.qb-gallery .qb-card { align-content: start; margin: 0; cursor: pointer; }
+.qb-gallery .qb-card:has(.qb-review-details[open]) { grid-column: 1 / -1; }
+.qb-gallery .qb-card:has([data-qb-pick]:checked) { border-color: var(--lvl); box-shadow: inset 0 0 0 1px var(--lvl); }
+.qb-gallery .qb-card-head { flex-wrap: nowrap; align-items: start; }
+.qb-gallery .qb-review-details:not([open]) h2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-size: 1.04rem;
+}
+.qb-gallery .qb-pick { position: relative; justify-content: center; width: 44px; padding: 0; border: 0; background: none; }
+.qb-gallery .qb-pick input {
+  appearance: none;
+  width: 29px;
+  height: 29px;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  cursor: pointer;
+}
+.qb-gallery .qb-pick input:checked { border-color: var(--lvl); background: var(--lemon); }
+.qb-gallery .qb-pick-caption { display: none; }
+.qb-gallery .qb-pick input:checked ~ .qb-pick-mark {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  inset: 0;
+  color: var(--lemon-ink);
+  pointer-events: none;
+}
+.qb-gallery .qb-card-snippet {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  margin: 0;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  font-size: .9rem;
+}
+.qb-gallery .qb-card-snippet :is(p, ul, ol) { margin: 0; }
+.qb-gallery .qb-card-snippet img { max-width: 100%; max-height: 72px; object-fit: contain; }
+.qb-gallery .qb-review-details[open] + .qb-card-snippet { display: none; }
+.qb-toolbar [data-qb-print]:disabled { opacity: .65; cursor: default; }
 .qb-card .qb-prompt p, .qb-card .qb-worked p, .qb-card .qb-worked li { color: var(--ink); font-size: 1rem; line-height: 1.6; }
 .qb-card .qb-prompt img, .qb-card .qb-worked img { max-width: min(100%, 660px); max-height: 480px; object-fit: contain; }
 .qb-card .katex-display { max-width: 100%; overflow: auto hidden; }
@@ -260,8 +306,8 @@
 .qb-print-form { display: grid; gap: 12px; }
 .qb-print-form h2, .qb-print-form p { margin: 0; }
 .qb-print-form p { color: var(--muted); }
-.qb-print-form label { display: grid; gap: 4px; font-weight: 700; }
-.qb-print-form input[type="text"] {
+:is(.qb-print-form, .qb-preview-info) label { display: grid; gap: 4px; font-weight: 700; }
+:is(.qb-print-form, .qb-preview-info) input[type="text"] {
   width: 100%;
   min-height: 44px;
   padding: 6px 10px;
@@ -276,7 +322,7 @@
 .qb-print-actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; }
 .qb-print-actions [hidden] { display: none; }
 .qb-print-form[hidden], .qb-preview[hidden] { display: none; }
-.qb-print-dialog[data-qb-previewing] { width: min(920px, calc(100% - 28px)); padding: 0; overflow: hidden; }
+.qb-print-dialog[data-qb-previewing] { width: min(920px, calc(100% - 28px)); padding: 0; overflow: clip; }
 .qb-preview { display: flex; flex-direction: column; max-height: min(880px, calc(100dvh - 32px)); }
 .qb-preview-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
 .qb-preview-bar h2 { margin: 0; font-size: 1.2rem; }
@@ -287,6 +333,45 @@
 .qb-preview-bar .btn:disabled { box-shadow: none; opacity: .65; cursor: wait; }
 .qb-preview-bar > .qb-status { flex-basis: 100%; margin: 0; }
 .qb-preview-content { min-height: 0; overflow: auto; padding: 12px; background: var(--surface2); }
+.qb-preview-editor {
+  width: min(100%, 210mm);
+  margin: 0 auto 10px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.qb-preview-editor summary { padding: 10px 0; font-weight: 800; cursor: pointer; }
+.qb-preview-info { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; margin-bottom: 10px; }
+.qb-preview-info label:first-child { grid-column: 1 / -1; }
+.qb-preview-order {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 10px;
+  padding: 8px;
+  max-height: min(36dvh, 290px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  list-style: none;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.qb-preview-order li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.qb-preview-order .qb-drag-handle, .qb-preview-order .qb-order { flex: none; }
+.qb-preview-order .qb-order button { min-width: 40px; }
+.qb-preview-order-text { flex: 1; min-width: 0; font-size: .9rem; }
+.qb-preview-order-text strong, .qb-preview-order-text span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; }
+.qb-preview-order-text span { color: var(--muted); }
 .qb-preview-content .qb-print {
   display: block;
   box-sizing: border-box;
@@ -319,6 +404,7 @@
 }
 @media (max-width: 520px) {
   .qb-options { grid-template-columns: minmax(0, 1fr); }
+  .qb-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .qb-card-compact .qb-pick { justify-content: center; min-width: 44px; }
   .qb-card-compact .qb-pick span { display: none; }
   .qb-preview-bar { padding: 10px; }
@@ -326,6 +412,7 @@
   .qb-preview-variants .btn { flex: 1 1 0; justify-content: center; padding-inline: 6px; text-align: center; }
   .qb-preview-exports .btn { flex: 1 1 auto; justify-content: center; }
   .qb-preview-content { padding: 8px; }
+  .qb-preview-info { grid-template-columns: minmax(0, 1fr); }
   .qb-preview-content .qb-print { padding: 12px; }
   .qb-preview-content .qb-sheet-head dl > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
 }
