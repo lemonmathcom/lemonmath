@@ -29,6 +29,9 @@
   const draftList = draftsDialog?.querySelector('[data-qb-draft-list]');
   const importDraftButton = draftsDialog?.querySelector('[data-qb-import-draft]');
   const draftFile = draftsDialog?.querySelector('[data-qb-draft-file]');
+  const shareField = draftsDialog?.querySelector('[data-qb-draft-share]');
+  const shareUrl = shareField?.querySelector('[data-qb-draft-share-url]');
+  const sharedDraftStatus = root.querySelector('[data-qb-shared-draft-status]');
   const saveDraftButtons = printDialog?.querySelectorAll('[data-qb-save-draft]') || [];
   const printLimit = Number(root.dataset.printLimit);
   const pageSize = 20;
@@ -36,6 +39,7 @@
   const draftFormat = 'lemonmath-worksheet-draft';
   const draftVersion = 1;
   const maxDraftFileBytes = 256 * 1024;
+  const shareHash = '#phieu-nhap=';
   const sheetFields = ['title', 'time', 'purpose'];
   const picked = new Set();
   let reviewing = false;
@@ -352,6 +356,8 @@
     return { ...info, questions: draft.questions, solutions: draft.solutions };
   }
 
+  const draftPayload = (draft) => ({ format: draftFormat, version: draftVersion, draft: draftContent(draft) });
+
   function writeDraft(draft, id) {
     const revision = newDraftId();
     const key = id || revision;
@@ -383,8 +389,8 @@
 
   function updateDraftActions() {
     for (const button of saveDraftButtons) {
-      if (button.dataset.qbSaveDraft === 'copy') button.hidden = !activeDraft;
-      else button.textContent = activeDraft ? T.draft.update : T.draft.save;
+      if (button.dataset.qbSaveDraft === 'copy') button.hidden = !activeDraft?.id;
+      else button.textContent = activeDraft?.id ? T.draft.update : T.draft.save;
     }
   }
 
@@ -398,7 +404,7 @@
     if (!questions.length) return;
     const button = event.currentTarget;
     const panel = button.closest('form, [data-qb-preview]');
-    const updating = Boolean(activeDraft && button.dataset.qbSaveDraft !== 'copy');
+    const updating = Boolean(activeDraft?.id && button.dataset.qbSaveDraft !== 'copy');
     const id = updating ? activeDraft.id : undefined;
     const info = Object.fromEntries(sheetFields.map((name) => [name, printFields.namedItem(name).value]));
     const keys = questions.map(questionKey);
@@ -427,6 +433,7 @@
   function openDrafts() {
     cancelDrag();
     draftList.replaceChildren();
+    if (shareField) shareField.hidden = true;
     draftFeedback(draftsDialog, '');
     try {
       const drafts = Object.keys(localStorage).filter((key) => key.startsWith(draftPrefix))
@@ -439,9 +446,11 @@
         const title = draft.title.trim() || T.draft.untitled;
         const exportButton = draftFile ? `<button class="btn btn-ghost qb-draft-export" type="button"
           data-qb-export-draft="${esc(id)}" aria-label="${esc(T.draft.exportFile + ' · ' + title)}">${esc(T.draft.exportFile)}</button>` : '';
+        const shareButton = shareField ? `<button class="btn btn-ghost" type="button"
+          data-qb-share-draft="${esc(id)}" aria-label="${esc(T.draft.share + ' · ' + title)}">${esc(T.draft.share)}</button>` : '';
         return `<li><button type="button" data-qb-draft-id="${esc(id)}">
           <strong>${esc(title)}</strong><span>${esc(meta.join(' · '))}</span>
-        </button>${exportButton}</li>`;
+        </button>${exportButton || shareButton ? `<div class="qb-draft-actions">${exportButton}${shareButton}</div>` : ''}</li>`;
       }).join('');
       if (!drafts.length) draftFeedback(draftsDialog, T.draft.empty);
     } catch {
@@ -473,13 +482,14 @@
   }
 
   function openWorksheetDraft(draft, questions, saved, message) {
+    if (printDialog.open) printDialog.close();
     picked.clear();
     for (const question of questions) picked.add(question);
-    activeDraft = saved;
+    activeDraft = saved || { id: null };
     fillWorksheet(draft);
     reviewing = true;
     renderResults();
-    draftsDialog.close();
+    if (draftsDialog.open) draftsDialog.close();
     openPrint();
     draftFeedback(printForm, message);
   }
@@ -498,7 +508,7 @@
   function exportDraft(id) {
     const draft = getSavedDraft(id);
     if (!draft) return;
-    const file = JSON.stringify({ format: draftFormat, version: draftVersion, draft: draftContent(draft) }, null, 2) + '\n';
+    const file = JSON.stringify(draftPayload(draft), null, 2) + '\n';
     const suffix = draft.title.normalize('NFD').replace(/\p{M}/gu, '').replace(/[đĐ]/g, 'd').toLowerCase()
       .replace(/[^a-z0-9]+/g, '-').slice(0, 72).replace(/^-+|-+$/g, '');
     const link = document.createElement('a');
@@ -511,6 +521,60 @@
     link.remove();
     setTimeout(() => URL.revokeObjectURL(url), 30000);
     draftFeedback(draftsDialog, T.draft.exported);
+  }
+
+  async function shareDraft(id) {
+    const draft = getSavedDraft(id);
+    if (!draft) return;
+    if (!draftQuestions(draft)) {
+      draftFeedback(draftsDialog, T.draft.missing);
+      return;
+    }
+    const bytes = new TextEncoder().encode(JSON.stringify(draftPayload(draft)));
+    const encoded = btoa(Array.from(bytes, (byte) => String.fromCharCode(byte)).join(''))
+      .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    const link = new URL(location.href);
+    link.search = '';
+    link.hash = shareHash + encoded;
+    shareField.hidden = true;
+    try {
+      await navigator.clipboard.writeText(link.href);
+      draftFeedback(draftsDialog, T.draft.shared);
+    } catch {
+      if (!draftsDialog.open) return;
+      shareUrl.value = link.href;
+      shareField.hidden = false;
+      shareUrl.focus();
+      shareUrl.select();
+      draftFeedback(draftsDialog, T.draft.copyManually);
+    }
+  }
+
+  function decodeSharedDraft(encoded) {
+    if (encoded.length > Math.ceil(maxDraftFileBytes * 4 / 3) || !/^[A-Za-z0-9_-]+$/.test(encoded)) return null;
+    try {
+      const data = atob(encoded.replace(/-/g, '+').replace(/_/g, '/'));
+      const bytes = Uint8Array.from(data, (byte) => byte.charCodeAt(0));
+      const payload = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+      if (payload?.format === draftFormat && payload.version === draftVersion && validDraft(payload.draft)) return payload.draft;
+    } catch {
+      // A truncated link can be rejected before it reaches the worksheet editor.
+    }
+    return null;
+  }
+
+  function openSharedDraft() {
+    if (!sharedDraftStatus) return;
+    sharedDraftStatus.hidden = true;
+    if (!location.hash.startsWith(shareHash)) return;
+    const draft = decodeSharedDraft(location.hash.slice(shareHash.length));
+    const questions = draft && draftQuestions(draft);
+    if (!questions) {
+      sharedDraftStatus.textContent = draft ? T.draft.linkMissing : T.draft.linkInvalid;
+      sharedDraftStatus.hidden = false;
+      return;
+    }
+    openWorksheetDraft(draft, questions, null, T.draft.linkOpened);
   }
 
   async function importDraft() {
@@ -619,6 +683,8 @@
 
   function makeSheet(questions) {
     const defaults = sheetDefaults(questions);
+    const source = new URL(location.href);
+    if (source.hash.startsWith(shareHash)) source.hash = '';
     const [title, time, purpose] = sheetFields
       .map((name) => printFields.namedItem(name).value.trim() || defaults[name]);
     const items = questions.map((question, i) => `<article class="qb-sheet-question">
@@ -643,7 +709,7 @@
     const sheet = document.createElement('section');
     sheet.className = 'qb-print';
     sheet.innerHTML = `<header class="qb-sheet-head">
-      <div class="qb-sheet-brand"><a href="${esc(location.href)}">Lemonmath</a><span>${esc(countLabel(questions.length))}</span></div>
+      <div class="qb-sheet-brand"><a href="${esc(source.href)}">Lemonmath</a><span>${esc(countLabel(questions.length))}</span></div>
       <h1>${esc(title)}</h1>
       <dl>
         <div><dt>${esc(T.print.time)}</dt><dd>${esc(time)}</dd></div>
@@ -804,6 +870,7 @@
     }
     readFilters();
     form.hidden = false;
+    openSharedDraft();
   }
 
   form.addEventListener('change', (event) => {
@@ -853,8 +920,10 @@
     draftsDialog.querySelector('[data-qb-close-drafts]').addEventListener('click', () => draftsDialog.close());
     draftList.addEventListener('click', (event) => {
       const exporting = event.target.closest('[data-qb-export-draft]');
+      const sharing = event.target.closest('[data-qb-share-draft]');
       const opening = event.target.closest('[data-qb-draft-id]');
       if (exporting) exportDraft(exporting.dataset.qbExportDraft);
+      else if (sharing) shareDraft(sharing.dataset.qbShareDraft);
       else if (opening) restoreDraft(opening.dataset.qbDraftId);
     });
     importDraftButton?.addEventListener('click', () => draftFile.click());
@@ -870,6 +939,7 @@
   });
   preview?.querySelector('[data-qb-preview-print]').addEventListener('click', () => printSheet(previewContent.firstElementChild));
   window.addEventListener('popstate', () => { if (bank) readFilters(); });
+  window.addEventListener('hashchange', () => { if (!form.hidden) openSharedDraft(); });
   results.addEventListener('toggle', (event) => {
     if (event.target.open && event.target.matches('.qb-solution, .qb-review-details')) drawMath(event.target);
   }, true);

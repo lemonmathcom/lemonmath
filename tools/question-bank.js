@@ -34,6 +34,11 @@ const questionBankText = {
       copy: 'Lưu bản mới', close: 'Đóng', onBrowser: 'Phiếu nháp được lưu trên trình duyệt này.',
       exportFile: 'Xuất phiếu nháp', importFile: 'Nhập phiếu nháp',
       exported: 'Đã tạo tệp phiếu nháp.', imported: 'Đã nhập và lưu phiếu nháp mới.',
+      share: 'Sao chép link chia sẻ', shareField: 'Link chia sẻ', shared: 'Đã sao chép link chia sẻ.',
+      copyManually: 'Bạn có thể sao chép link từ ô bên dưới.',
+      linkOpened: 'Đã mở phiếu từ link chia sẻ.',
+      linkInvalid: 'Chưa mở được phiếu từ link chia sẻ. Hãy kiểm tra lại link.',
+      linkMissing: 'Link chia sẻ có câu chưa có trong Ngân hàng câu hỏi hiện tại.',
       fileInvalid: 'Tệp này chưa đúng định dạng phiếu nháp Lemonmath.',
       fileVersion: 'Phiên bản tệp phiếu nháp này chưa được hỗ trợ.',
       fileMissing: 'Tệp có câu chưa có trong Ngân hàng câu hỏi hiện tại.',
@@ -82,6 +87,11 @@ const questionBankText = {
       copy: 'Save as new draft', close: 'Close', onBrowser: 'Drafts are stored in this browser.',
       exportFile: 'Export draft', importFile: 'Import draft',
       exported: 'Worksheet draft file created.', imported: 'Imported and saved a new worksheet draft.',
+      share: 'Copy share link', shareField: 'Share link', shared: 'Share link copied.',
+      copyManually: 'You can copy the link from the field below.',
+      linkOpened: 'Worksheet opened from a share link.',
+      linkInvalid: 'Could not open this worksheet. Check the share link and try again.',
+      linkMissing: 'Some questions in this share link are unavailable in the current question bank.',
       fileInvalid: 'This file does not match the Lemonmath worksheet draft format.',
       fileVersion: 'This worksheet draft file version is not supported.',
       fileMissing: 'Some questions in this file are unavailable in the current question bank.',
@@ -473,6 +483,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
     </form>
     <div class="qb-toolbar">
       <p class="qb-status" role="status" data-qb-status hidden></p>
+      <p class="qb-status" role="status" data-qb-shared-draft-status hidden></p>
       <p class="qb-pick-count" role="status" data-qb-picked-count hidden></p>
       <button class="btn" type="button" data-qb-print aria-haspopup="dialog" hidden>${esc(T.print.open)}</button>
       <button class="btn btn-ghost" type="button" data-qb-review-picked aria-pressed="false" aria-controls="qb-results" hidden>${esc(T.print.reviewPicked)}</button>
@@ -521,6 +532,10 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
       </div>
       <p class="qb-status">${esc(T.draft.onBrowser)}</p>
       <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
+      <label class="qb-draft-share" data-qb-draft-share hidden>
+        ${esc(T.draft.shareField)}
+        <input type="url" data-qb-draft-share-url readonly>
+      </label>
       <ul data-qb-draft-list class="qb-draft-list"></ul>
       <div class="qb-print-actions">
         <button class="btn btn-ghost" type="button" data-qb-close-drafts>${esc(T.draft.close)}</button>
