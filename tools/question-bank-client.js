@@ -21,6 +21,18 @@
   const orderStatus = root.querySelector('[data-qb-order-status]');
   const dragHint = window.PointerEvent && root.querySelector('[data-qb-drag-hint]');
   const toolbar = root.querySelector('.qb-toolbar');
+  const tray = root.querySelector('[data-qb-selection-tray]');
+  const trayList = tray?.querySelector('[data-qb-tray-list]');
+  const trayCount = tray?.querySelector('[data-qb-tray-count]');
+  const quickDialog = root.querySelector('.qb-quick-dialog');
+  const quickTitle = quickDialog?.querySelector('#qb-quick-title');
+  const quickBody = quickDialog?.querySelector('[data-qb-quick-body]');
+  const suggestButton = root.querySelector('[data-qb-suggest]');
+  const suggestDialog = root.querySelector('.qb-suggest-dialog');
+  const suggestForm = suggestDialog?.querySelector('form');
+  const suggestGrade = suggestForm?.elements.namedItem('grade');
+  const suggestOptions = suggestForm?.querySelectorAll('[name="preset"]') || [];
+  const suggestApply = suggestForm?.querySelector('[data-qb-suggest-apply]');
   const printDialog = root.querySelector('.qb-print-dialog');
   const printForm = printDialog?.querySelector('form');
   const printFields = printForm?.elements;
@@ -66,9 +78,10 @@
   const qrScale = 8;
   const sheetFields = ['title', 'time', 'purpose'];
   const picked = new Set();
+  const trayRows = new Map();
   let reviewing = false, selecting = false;
   let bank, matching, shown, configured, drag, activeDraft, pendingQr;
-  let previewedWorksheet, pendingPdf;
+  let previewedWorksheet, pendingPdf, suggestionPools;
 
   const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -168,8 +181,20 @@
     return text.length > 180 ? text.slice(0, 177).trimEnd() + '…' : text || question.title;
   }
 
+  function promptMarkup(question) {
+    return `<div class="qb-prompt prose" lang="vi">${question.prompt}${choices(question)}</div>`;
+  }
+
+  function solutionMarkup(question) {
+    return `<details class="qb-solution"><summary>${esc(T.reveal)}</summary>
+      <div class="qb-worked prose"><h3>${esc(T.answer)}</h3>
+        <div lang="vi">${answerMarkup(question)}</div>
+        <h3>${esc(T.solution)}</h3><div lang="vi">${question.explanation}</div></div>
+    </details>`;
+  }
+
   function card(question, tags) {
-    const { code, grade, type, title, anchor, prompt, explanation, sourceHref, sourceKind, originalSource } = question;
+    const { code, grade, type, title, anchor, sourceHref, sourceKind, originalSource } = question;
     const headingId = `${code}-${anchor}`;
     const classification = tags.map(({ marker, lesson, skill, levels }) => {
       const item = bank.lessons[lesson];
@@ -201,13 +226,9 @@
       <button class="btn btn-ghost" type="button" data-qb-move="1">↓</button>
     </div>` : '';
     const heading = `<h2 id="${headingId}" lang="vi" data-qb-order-title>${esc(title)}</h2>`;
-    const contents = `<div class="qb-prompt prose" lang="vi">${prompt}${choices(question)}</div>
+    const contents = `${promptMarkup(question)}
       <ul class="qb-tags" aria-label="${esc(T.lesson)}">${classification}</ul>
-      <details class="qb-solution"><summary>${esc(T.reveal)}</summary>
-        <div class="qb-worked prose"><h3>${esc(T.answer)}</h3>
-          <div lang="vi">${answerMarkup(question)}</div>
-          <h3>${esc(T.solution)}</h3><div lang="vi">${explanation}</div></div>
-      </details>
+      ${solutionMarkup(question)}
       <p class="qb-source"><a href="${esc(sourceUrl(question))}">${esc(sourceLabel)}</a><span lang="vi">${origin}</span></p>`;
     article.innerHTML = `<div class="qb-card-head">
       <div class="qb-meta"><span>${esc(T.grade)} ${grade}</span><span>${esc(T.types[type])}</span></div>
@@ -228,27 +249,7 @@
           input.click();
         });
       }
-      input.addEventListener('change', () => {
-        cancelDrag();
-        if (!input.checked) picked.delete(question);
-        else if (picked.size < printLimit) picked.add(question);
-        input.checked = picked.has(question);
-        configured = null;
-        if (!picked.size) activeDraft = null;
-        if (reviewing && !input.checked) {
-          const adjacent = article.nextElementSibling || article.previousElementSibling;
-          if (adjacent) {
-            article.remove();
-            adjacent.querySelector('[data-qb-pick]').focus();
-          } else {
-            reviewing = false;
-            renderResults();
-            focusResults();
-            return;
-          }
-        }
-        updateWorksheetControls();
-      });
+      input.addEventListener('change', () => changePicked(question, input.checked, article));
     }
     for (const button of article.querySelectorAll('[data-qb-move]')) {
       button.addEventListener('click', () => moveWithButton(results, article, button, moveQuestion));
@@ -256,14 +257,125 @@
     return article;
   }
 
+  function changePicked(question, checked, origin) {
+    cancelDrag();
+    const added = checked && !picked.has(question) && picked.size < printLimit;
+    if (added) picked.add(question);
+    if (!checked) picked.delete(question);
+    configured = null;
+    if (!picked.size) activeDraft = null;
+    if (reviewing && !checked) {
+      if (!picked.size) {
+        reviewing = false;
+        renderResults();
+        if (origin) focusResults();
+        return;
+      }
+      const headingId = `${question.code}-${question.anchor}`;
+      const article = origin || [...results.children].find((card) => card.dataset.question === headingId);
+      const adjacent = article?.nextElementSibling || article?.previousElementSibling;
+      article?.remove();
+      if (origin) adjacent?.querySelector('[data-qb-pick]').focus();
+    }
+    updateWorksheetControls();
+    if (added && tray && !tray.hidden) trayList.scrollLeft = trayList.scrollWidth;
+  }
+
+  function openQuickQuestion(question, label) {
+    cancelDrag();
+    quickTitle.textContent = label;
+    quickBody.innerHTML = `<p class="qb-quick-source" lang="vi">${esc(question.title)} · ${esc(question.originalSource || bank.papers[question.code])}</p>
+      ${promptMarkup(question)}${solutionMarkup(question)}`;
+    quickDialog.showModal();
+    quickDialog.scrollTop = 0;
+    drawMath(quickBody);
+  }
+
+  function makeTrayRow(question) {
+    const row = document.createElement('li');
+    row.className = 'qb-tray-item';
+    row.dataset.qbOrderItem = '';
+    row.dataset.qbQuestion = questionKey(question);
+    const paragraph = questionPromptFragment(question).querySelector('p');
+    const snippet = paragraph?.textContent.trim()
+      ? [...paragraph.childNodes].slice(0, 12).map((node) => node.nodeType === 1 && node.matches('.tex')
+        ? `<span class="tex">${esc(node.textContent)}</span>`
+        : esc(node.textContent.slice(0, 180))).join('')
+      : esc(questionPreviewText(question));
+    row.innerHTML = `<button class="qb-tray-preview" type="button" data-qb-tray-preview aria-haspopup="dialog">
+        <span class="sr" data-qb-tray-label></span>
+        <span class="qb-tray-number" data-qb-position aria-hidden="true"></span>
+      <span class="qb-tray-look" aria-hidden="true">${esc(T.print.quick)}</span>
+        <span class="qb-tray-snippet" lang="vi">${snippet}</span>
+      </button>
+      <span data-qb-order-title hidden>${esc(question.title)}</span>
+      <div class="qb-tray-actions">
+        ${dragHint ? '<span class="qb-drag-handle" data-qb-drag aria-hidden="true"></span>' : ''}
+        <button type="button" data-qb-move="-1">←</button>
+        <button type="button" data-qb-move="1">→</button>
+        <button type="button" data-qb-tray-remove>×</button>
+      </div>`;
+    const quick = row.querySelector('[data-qb-tray-preview]');
+    quick.addEventListener('click', () => openQuickQuestion(question, quick.title));
+    row.querySelector('[data-qb-tray-remove]').addEventListener('click', () => {
+      const adjacent = row.nextElementSibling || row.previousElementSibling;
+      changePicked(question, false);
+      if (adjacent) adjacent.querySelector('[data-qb-tray-remove]').focus();
+      else focusResults();
+    });
+    for (const button of row.querySelectorAll('[data-qb-move]')) {
+      button.addEventListener('click', () => moveWithButton(trayList, row, button, moveTrayQuestion));
+    }
+    drawMath(row);
+    return row;
+  }
+
+  function updateTray() {
+    if (!tray) return;
+    tray.hidden = !selecting || !picked.size;
+    if (tray.hidden) {
+      trayRows.clear();
+      trayList.replaceChildren();
+      return;
+    }
+    for (const [question, row] of trayRows) {
+      if (picked.has(question)) continue;
+      row.remove();
+      trayRows.delete(question);
+    }
+    trayCount.textContent = `${picked.size}/${printLimit}`;
+    let next = trayList.firstElementChild;
+    let number = 1;
+    for (const question of picked) {
+      let row = trayRows.get(question);
+      if (!row) {
+        row = makeTrayRow(question);
+        trayRows.set(question, row);
+      }
+      if (row !== next) trayList.insertBefore(row, next);
+      next = row.nextElementSibling;
+      const quick = row.querySelector('[data-qb-tray-preview]');
+      quick.title = T.print.quickQuestion.replace('{number}', number);
+      row.querySelector('[data-qb-tray-label]').textContent = quick.title + '. ';
+      const remove = row.querySelector('[data-qb-tray-remove]');
+      remove.title = T.print.removeQuestion.replace('{number}', number);
+      remove.setAttribute('aria-label', remove.title);
+      number += 1;
+    }
+    updateOrderControls(trayList);
+  }
+
   function updateOrderControls(list) {
     const cards = [...list.children];
+    const horizontal = list === trayList;
+    const { moveLeft, moveRight, moveUp, moveDown } = T.print;
     cards.forEach((article, index) => {
-      article.querySelector('[data-qb-position]').textContent = T.print.position.replace('{number}', index + 1);
+      article.querySelector('[data-qb-position]').textContent = horizontal ? index + 1 :
+        T.print.position.replace('{number}', index + 1);
       const [up, down] = article.querySelectorAll('[data-qb-move]');
       up.disabled = index === 0;
       down.disabled = index === cards.length - 1;
-      for (const [button, label] of [[up, T.print.moveUp], [down, T.print.moveDown]]) {
+      for (const [button, label] of [[up, horizontal ? moveLeft : moveUp], [down, horizontal ? moveRight : moveDown]]) {
         button.title = label.replace('{number}', index + 1);
         button.setAttribute('aria-label', button.title);
       }
@@ -278,6 +390,21 @@
   function setPicked(questions) {
     picked.clear();
     for (const question of questions) picked.add(question);
+  }
+
+  function syncPickedOrder(questions) {
+    setPicked(questions);
+    if (reviewing) {
+      const cards = new Map([...results.children].map((card) => [card.dataset.question, card]));
+      let next = results.firstElementChild;
+      for (const { code, anchor } of questions) {
+        const card = cards.get(`${code}-${anchor}`);
+        if (!card) continue;
+        if (card !== next) results.insertBefore(card, next);
+        next = card.nextElementSibling;
+      }
+    }
+    updateWorksheetControls();
   }
 
   function moveOrderedQuestion(list, article, to, questions, apply, notice) {
@@ -295,7 +422,11 @@
   }
 
   function moveQuestion(article, to) {
-    return reviewing && moveOrderedQuestion(results, article, to, [...picked], setPicked, orderStatus);
+    return reviewing && moveOrderedQuestion(results, article, to, [...picked], syncPickedOrder, orderStatus);
+  }
+
+  function moveTrayQuestion(row, to) {
+    return moveOrderedQuestion(trayList, row, to, [...picked], syncPickedOrder, orderStatus);
   }
 
   function moveWithButton(list, article, button, move) {
@@ -308,12 +439,12 @@
     }
   }
 
-  function startDrag(event, list, move, scrollElement) {
+  function startDrag(event, list, move, scrollElement, horizontal) {
     const handle = event.target.closest('[data-qb-drag]');
     const article = handle?.closest('[data-qb-order-item]');
     if (article?.parentElement !== list || drag || !event.isPrimary || event.button !== 0 || list.children.length < 2) return;
     const targets = [...list.children].filter((card) => card !== article);
-    drag = { list, move, scrollElement, handle, article, targets, pointerId: event.pointerId,
+    drag = { list, move, scrollElement, horizontal, handle, article, targets, pointerId: event.pointerId,
       startX: event.clientX, startY: event.clientY };
     handle.setPointerCapture(event.pointerId);
     event.preventDefault();
@@ -328,31 +459,38 @@
     drag.label.className = 'qb-drag-label';
     drag.label.textContent = drag.article.querySelector('[data-qb-order-title]').textContent;
     drag.label.setAttribute('aria-hidden', 'true');
-    (drag.scrollElement ? printDialog : document.body).append(drag.label);
+    (drag.scrollElement && !drag.horizontal ? printDialog : document.body).append(drag.label);
     drag.article.classList.add('qb-dragging');
     drag.list.classList.add('qb-dragging-list');
     paintDrag();
   }
 
-  function dropPosition(y) {
+  function dropPosition(x, y) {
     const index = drag.targets.findIndex((card) => {
       const bounds = card.getBoundingClientRect();
-      return y < bounds.top + bounds.height / 2;
+      return drag.horizontal ? x < bounds.left + bounds.width / 2 : y < bounds.top + bounds.height / 2;
     });
     return index < 0 ? drag.targets.length : index;
   }
 
-  function paintDrag() {
-    const height = document.documentElement.clientHeight;
-    const { list, scrollElement } = drag;
-    const bounds = list.getBoundingClientRect();
+  function dragEdgeSpeed(position, start, end) {
+    const edge = Math.max(1, Math.min(72, (end - start) / 3));
+    return position < start + edge ? Math.max(-1, (position - start - edge) / edge) :
+      Math.min(1, Math.max(0, (position - end + edge) / edge));
+  }
+
+  function scrollDrag(bounds, height) {
+    const { list, scrollElement, horizontal, x, y } = drag;
+    if (horizontal) {
+      const speed = dragEdgeSpeed(x, bounds.left, bounds.right);
+      if (speed && y >= bounds.top && y <= bounds.bottom) list.scrollBy({ left: speed * 28, behavior: 'instant' });
+      return;
+    }
     const clip = scrollElement && previewScroll.getBoundingClientRect();
     const top = clip ? Math.max(bounds.top, clip.top, 0) :
       Math.max(0, Math.min(height / 2, toolbar.getBoundingClientRect().bottom));
     const bottom = clip ? Math.min(bounds.bottom, clip.bottom, height) : height;
-    const edge = Math.max(1, Math.min(72, (bottom - top) / 3));
-    const scroll = drag.y < top + edge ? Math.max(-1, (drag.y - top - edge) / edge) :
-      Math.min(1, Math.max(0, (drag.y - bottom + edge) / edge));
+    const scroll = dragEdgeSpeed(y, top, bottom);
     if (scroll) {
       const remaining = scrollElement ?
         (scroll < 0 ? scrollElement.scrollTop : scrollElement.scrollHeight - scrollElement.clientHeight - scrollElement.scrollTop) :
@@ -365,7 +503,12 @@
         if (hidden > 0) previewScroll.scrollBy({ top: Math.sign(scroll) * Math.min(hidden, step), behavior: 'instant' });
       }
     }
-    const to = dropPosition(drag.y);
+  }
+
+  function paintDrag() {
+    const height = document.documentElement.clientHeight;
+    scrollDrag(drag.list.getBoundingClientRect(), height);
+    const to = dropPosition(drag.x, drag.y);
     if (to !== drag.to) {
       drag.marker?.classList.remove('qb-drop-before', 'qb-drop-after');
       const before = drag.targets[to];
@@ -382,9 +525,11 @@
 
   function dropDrag(event) {
     if (event.pointerId !== drag?.pointerId) return;
-    const { article, label, list, move } = drag;
-    const { left, right } = list.getBoundingClientRect();
-    const to = label && event.clientX >= left && event.clientX <= right ? dropPosition(event.clientY) : -1;
+    const { article, label, list, move, horizontal } = drag;
+    const { left, right, top, bottom } = list.getBoundingClientRect();
+    const { clientX: x, clientY: y } = event;
+    const within = horizontal ? y >= top && y <= bottom : x >= left && x <= right;
+    const to = label && within ? dropPosition(x, y) : -1;
     cancelDrag();
     if (to >= 0) move(article, to);
   }
@@ -844,8 +989,9 @@
   function updateWorksheetControls() {
     const count = picked.size;
     const full = count === printLimit;
+    const trayVisible = Boolean(tray && selecting && count);
     if (printButton) {
-      printButton.hidden = selecting ? !count && !matching.length : !canPrint(count || matching.length);
+      printButton.hidden = selecting ? trayVisible || (!count && !matching.length) : !canPrint(count || matching.length);
       printButton.disabled = selecting && !count;
       printButton.textContent = selecting ? T.print.createFromPicked :
         count ? T.print.open : (T.print.openAll || T.print.open);
@@ -855,25 +1001,120 @@
       galleryButton.textContent = selecting ? T.print.finishGallery : T.print.selectGallery;
       galleryButton.setAttribute('aria-pressed', String(selecting));
     }
+    if (suggestButton) suggestButton.hidden = !matching.length;
     if (printHint) {
       printHint.hidden = !full && (count > 0 || matching.length <= printLimit);
       printHint.textContent = (full ? T.print.full : T.print.limit).replace('{limit}', printLimit);
     }
     if (!pickedCount) return;
     pickedCount.hidden = !count && !matching.length;
+    pickedCount.classList.toggle('sr', trayVisible);
     pickedCount.textContent = T.print.picked.replace('{count}', count).replace('{limit}', printLimit);
     reviewPicked.hidden = clearPicked.hidden = count === 0;
     reviewPicked.setAttribute('aria-pressed', String(reviewing));
     status.hidden = reviewing;
     if (dragHint) dragHint.hidden = !reviewing || count < 2;
-    for (const input of results.querySelectorAll('[data-qb-pick]')) input.disabled = full && !input.checked;
-    if (selecting && !reviewing) {
-      const positions = new Map([...picked].map(({ code, anchor }, index) => [`${code}-${anchor}`, index + 1]));
-      for (const article of results.children) {
-        article.querySelector('.qb-pick-mark').textContent = positions.get(article.dataset.question) || '';
-      }
+    const positions = new Map([...picked].map(({ code, anchor }, index) => [`${code}-${anchor}`, index + 1]));
+    for (const article of results.children) {
+      const position = positions.get(article.dataset.question);
+      const input = article.querySelector('[data-qb-pick]');
+      input.checked = Boolean(position);
+      input.disabled = full && !position;
+      const mark = article.querySelector('.qb-pick-mark');
+      if (mark) mark.textContent = position || '';
     }
     if (orderStatus && reviewing) updateOrderControls(results);
+    updateTray();
+  }
+
+  function updateSuggestionChoices() {
+    const gradeNumber = suggestGrade.value;
+    const rows = matching.filter(({ question }) => String(question.grade) === gradeNumber);
+    const difficulty = Object.keys(T.levels);
+    const filteredLevels = filterValues(level);
+    suggestionPools = new Map();
+    for (const option of suggestOptions) {
+      const allowed = option.dataset.levels.split(',').filter((key) => !filteredLevels.length || filteredLevels.includes(key));
+      const candidates = [];
+      for (const { question, tags } of rows) {
+        const available = new Set(tags.flatMap(({ levels }) => levels));
+        const rank = difficulty.reduce((best, key, index) => allowed.includes(key) && available.has(key) ? index : best, -1);
+        if (rank >= 0) candidates.push({ question, rank });
+      }
+      suggestionPools.set(option.value, candidates);
+      option.disabled = Boolean(gradeNumber && !candidates.length);
+      const count = Math.min(Number(option.dataset.limit), candidates.length);
+      const label = option.closest('label').querySelector('[data-qb-suggest-count]');
+      label.hidden = !gradeNumber;
+      label.textContent = count ? T.suggest.count.replace('{count}', count).replace('{limit}', option.dataset.limit) : T.suggest.noQuestions;
+    }
+    const checked = suggestForm.querySelector('[name="preset"]:checked');
+    if (checked?.disabled) {
+      const first = suggestForm.querySelector('[name="preset"]:enabled');
+      if (first) first.checked = true;
+    }
+    suggestApply.disabled = !gradeNumber || !suggestForm.querySelector('[name="preset"]:checked:enabled');
+  }
+
+  function openSuggestions() {
+    cancelDrag();
+    const grades = [...new Set(matching.map(({ question }) => question.grade))].sort((a, b) => a - b);
+    suggestGrade.replaceChildren(new Option(T.suggest.chooseGrade, ''), ...grades.map((n) => new Option(`${T.grade} ${n}`, n)));
+    suggestGrade.value = grade.value || (grades.length === 1 ? String(grades[0]) : '');
+    setFeedback(suggestForm.querySelector('[data-qb-suggest-replace]'), picked.size
+      ? T.suggest.replace.replace('{count}', picked.size) : '');
+    updateSuggestionChoices();
+    suggestDialog.showModal();
+  }
+
+  function suggestQuestions(candidates, limit) {
+    const pools = new Map();
+    for (const row of candidates) {
+      const key = `${row.question.type}:${row.rank}`;
+      if (!pools.has(key)) pools.set(key, []);
+      pools.get(key).push(row);
+    }
+    const selected = [];
+    while (selected.length < limit && pools.size) {
+      for (const [key, pool] of pools) {
+        if (selected.length === limit) break;
+        const index = Math.floor(Math.random() * pool.length);
+        selected.push(pool[index]);
+        const last = pool.pop();
+        if (index < pool.length) pool[index] = last;
+        if (!pool.length) pools.delete(key);
+      }
+    }
+    return selected.sort((a, b) => a.rank - b.rank).map(({ question }) => question);
+  }
+
+  function useSuggestion(event) {
+    event.preventDefault();
+    const option = suggestForm.querySelector('[name="preset"]:checked:enabled');
+    if (!option || suggestApply.disabled) return;
+    const questions = suggestQuestions(suggestionPools.get(option.value), Math.min(Number(option.dataset.limit), printLimit));
+    if (!questions.length) return;
+    const preset = T.suggest[option.value];
+    setPicked(questions);
+    selecting = true;
+    reviewing = false;
+    activeDraft = { id: null };
+    const selectedGrade = suggestGrade.value;
+    fillWorksheet({
+      title: `${T.print.defaultTitle} · ${preset.name} · ${T.grade} ${selectedGrade}`,
+      time: preset.time,
+      purpose: preset.purpose
+    });
+    suggestDialog.close();
+    if (selectedGrade !== grade.value) {
+      grade.value = selectedGrade;
+      setLessonOptions(filterValues(lesson));
+      updateFilters();
+    } else {
+      renderResults();
+    }
+    trayList.scrollLeft = 0;
+    tray.querySelector('[data-qb-tray-create]').focus({ preventScroll: true });
   }
 
   function sheetDefaults(questions) {
@@ -905,6 +1146,8 @@
     cancelDrag();
     const questions = sheetQuestions();
     if (!questions.length) return;
+    if (quickDialog?.open) quickDialog.close();
+    if (suggestDialog?.open) suggestDialog.close();
     if (!activeDraft && configured !== matching) {
       fillWorksheet(sheetDefaults(questions));
       configured = matching;
@@ -1161,18 +1404,7 @@
   function movePreviewQuestion(row, to) {
     if (!previewedWorksheet) return false;
     return moveOrderedQuestion(previewOrder, row, to, previewedWorksheet.questions, (questions) => {
-      const wasPicked = picked.size > 0;
-      setPicked(questions);
-      if (reviewing) {
-        const cards = new Map([...results.children].map((card) => [card.dataset.question, card]));
-        for (const { code, anchor } of questions) {
-          const card = cards.get(`${code}-${anchor}`);
-          if (card) results.append(card);
-        }
-      } else if (!wasPicked) {
-        for (const checkbox of results.querySelectorAll('[data-qb-pick]')) checkbox.checked = true;
-      }
-      updateWorksheetControls();
+      syncPickedOrder(questions);
       updateEditedPreview(questions, true);
     }, previewOrderStatus);
   }
@@ -1321,6 +1553,7 @@
 
   function listQuestions() {
     if (printDialog?.open) printDialog.close();
+    if (suggestDialog?.open) suggestDialog.close();
     const lessons = new Set(filterValues(lesson));
     const types = new Set(filterValues(type));
     const levels = new Set(filterValues(level));
@@ -1381,6 +1614,8 @@
       if (entering) {
         if (printDialog?.open) printDialog.close();
         if (draftsDialog?.open) draftsDialog.close();
+        if (quickDialog?.open) quickDialog.close();
+        if (suggestDialog?.open) suggestDialog.close();
         studentView.querySelector('h1').focus();
       }
     }
@@ -1473,12 +1708,22 @@
       reviewing = false;
       renderResults();
     } else {
-      for (const input of results.querySelectorAll('[data-qb-pick]:checked')) input.checked = false;
+      cancelDrag();
       updateWorksheetControls();
     }
     focusResults();
   });
   printButton?.addEventListener('click', openPrint);
+  tray?.querySelector('[data-qb-tray-create]').addEventListener('click', openPrint);
+  if (tray && window.ResizeObserver) {
+    new ResizeObserver(() => document.body.style.setProperty('--qb-tray-height', `${tray.offsetHeight}px`)).observe(tray);
+  }
+  if (suggestDialog) {
+    suggestButton.addEventListener('click', openSuggestions);
+    suggestForm.addEventListener('change', updateSuggestionChoices);
+    suggestForm.addEventListener('submit', useSuggestion);
+    suggestForm.querySelector('[data-qb-suggest-close]').addEventListener('click', () => suggestDialog.close());
+  }
   if (draftsDialog) {
     root.querySelector('[data-qb-open-drafts]').addEventListener('click', openDrafts);
     draftsDialog.querySelector('[data-qb-close-drafts]').addEventListener('click', () => draftsDialog.close());
@@ -1537,14 +1782,17 @@
     if (bank && !form.hidden && !location.hash.startsWith(studentHash)) readFilters();
   });
   window.addEventListener('hashchange', syncSharedView);
-  results.addEventListener('toggle', (event) => {
+  function renderOpenedDetails(event) {
     if (event.target.open && event.target.matches('.qb-solution, .qb-review-details')) drawMath(event.target);
-  }, true);
+  }
+  results.addEventListener('toggle', renderOpenedDetails, true);
+  quickBody?.addEventListener('toggle', renderOpenedDetails, true);
+  quickDialog?.addEventListener('close', () => { if (!quickDialog.open) quickBody.replaceChildren(); });
   if (dragHint) {
     const cancelPointer = (event) => { if (drag?.pointerId === event.pointerId) cancelDrag(); };
-    function bindDrag(list, move, scrollElement) {
+    function bindDrag(list, move, scrollElement, horizontal = false) {
       if (!list) return;
-      list.addEventListener('pointerdown', (event) => startDrag(event, list, move, scrollElement));
+      list.addEventListener('pointerdown', (event) => startDrag(event, list, move, scrollElement, horizontal));
       list.addEventListener('pointermove', moveDrag);
       list.addEventListener('pointerup', dropDrag);
       list.addEventListener('pointercancel', cancelPointer);
@@ -1552,6 +1800,7 @@
     }
     bindDrag(results, moveQuestion);
     bindDrag(previewOrder, movePreviewQuestion, previewOrder);
+    bindDrag(trayList, moveTrayQuestion, trayList, true);
     window.addEventListener('blur', cancelDrag);
     document.addEventListener('keydown', (event) => {
       if (drag && event.key === 'Escape') {

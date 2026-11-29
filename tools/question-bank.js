@@ -19,6 +19,11 @@ const sections = { mc: 'I', tf: 'II', sa: 'III' };
 const roman = { I: '1', II: '2', III: '3', IV: '4', V: '5' };
 const printLimit = 50;
 const questionBankDir = (lang) => lang === 'vi' ? 'vi/ngan-hang-cau-hoi' : 'question-bank';
+const worksheetPresets = {
+  quick: { count: 10, levels: ['NB', 'TH'] },
+  review: { count: 20, levels: ['NB', 'TH', 'VD', 'VDC'] },
+  challenge: { count: 10, levels: ['VD', 'VDC'] }
+};
 const questionBankText = {
   vi: {
     title: 'Ngân hàng câu hỏi', lead: (count) => `Câu hỏi từ ${count} đề thi và tài liệu Toán lớp 6–12.`,
@@ -62,11 +67,31 @@ const questionBankText = {
       invalid: 'Chưa mở được đáp án của phiếu này. Hãy quét lại mã QR.',
       missing: 'Hiện có câu trong phiếu này chưa tìm thấy trong Ngân hàng câu hỏi.'
     },
+    suggest: {
+      open: 'Gợi ý phiếu', use: 'Dùng bộ này', chooseGrade: 'Chọn lớp', choosePreset: 'Chọn bộ câu hỏi',
+      filters: 'Gợi ý dùng các bài học, dạng câu và mức độ đang lọc.',
+      count: '{count}/{limit} câu theo bộ lọc', noQuestions: 'Không có câu phù hợp',
+      replace: 'Bộ mới sẽ thay {count} câu đang chọn.',
+      quick: {
+        name: 'Ôn nhanh', detail: 'Tối đa {limit} câu nhận biết và thông hiểu',
+        time: 'Đầu buổi ôn hoặc sau khi học xong một bài', purpose: 'Củng cố kiến thức cơ bản và nhận ra phần cần ôn lại'
+      },
+      review: {
+        name: 'Ôn tổng hợp', detail: 'Tối đa {limit} câu, trải đều theo dạng và mức độ',
+        time: 'Sau khi học xong một chủ đề hoặc trước bài kiểm tra', purpose: 'Luyện nhiều dạng câu từ cơ bản đến vận dụng'
+      },
+      challenge: {
+        name: 'Thử thách', detail: 'Tối đa {limit} câu vận dụng và vận dụng cao',
+        time: 'Sau khi đã ôn phần cơ bản', purpose: 'Luyện lập luận và vận dụng kiến thức trong các bài toán khó'
+      }
+    },
     print: {
       open: 'In phiếu / Lưu PDF', openAll: 'In tất cả / Lưu PDF',
       selectGallery: 'Chọn câu làm phiếu', finishGallery: 'Xong chọn câu', createFromPicked: 'Tạo phiếu',
       pick: 'Chọn vào phiếu', picked: 'Đã chọn {count}/{limit} câu',
       reviewPicked: 'Câu đã chọn', clearPicked: 'Bỏ chọn tất cả',
+      quick: 'Xem nhanh', quickQuestion: 'Xem nhanh câu {number}', removeQuestion: 'Bỏ chọn câu {number}',
+      moveLeft: 'Đưa câu ở vị trí {number} sang trái', moveRight: 'Đưa câu ở vị trí {number} sang phải',
       position: 'Vị trí {number}', moveUp: 'Đưa câu ở vị trí {number} lên', moveDown: 'Đưa câu ở vị trí {number} xuống',
       moved: 'Đã chuyển câu tới vị trí {number}/{count}.',
       drag: 'Kéo câu ở vị trí {number} để đổi thứ tự',
@@ -143,11 +168,31 @@ const questionBankText = {
       invalid: 'Could not open the solutions for this worksheet. Scan the QR code again.',
       missing: 'Some questions from this worksheet could not be found in the question bank.'
     },
+    suggest: {
+      open: 'Worksheet suggestions', use: 'Use this set', chooseGrade: 'Choose a grade', choosePreset: 'Choose a question set',
+      filters: 'Suggestions use the current lesson, question type, and difficulty filters.',
+      count: '{count}/{limit} questions match', noQuestions: 'No matching questions',
+      replace: 'This set will replace the {count} questions currently selected.',
+      quick: {
+        name: 'Quick review', detail: 'Up to {limit} recall and understanding questions',
+        time: 'At the start of a review session or after a lesson', purpose: 'Revisit the basics and identify what needs more practice'
+      },
+      review: {
+        name: 'Mixed review', detail: 'Up to {limit} questions across types and levels',
+        time: 'After completing a topic or before a test', purpose: 'Practise different question types, from recall to application'
+      },
+      challenge: {
+        name: 'Challenge', detail: 'Up to {limit} application and advanced application questions',
+        time: 'After reviewing the basics', purpose: 'Practise reasoning and apply concepts to demanding problems'
+      }
+    },
     print: {
       open: 'Print worksheet / Save PDF', openAll: 'Print all / Save PDF',
       selectGallery: 'Select worksheet questions', finishGallery: 'Done selecting', createFromPicked: 'Create worksheet',
       pick: 'Add to worksheet', picked: '{count}/{limit} questions selected',
       reviewPicked: 'Selected questions', clearPicked: 'Deselect all',
+      quick: 'Quick preview', quickQuestion: 'Preview question {number}', removeQuestion: 'Remove question {number}',
+      moveLeft: 'Move question at position {number} left', moveRight: 'Move question at position {number} right',
       position: 'Position {number}', moveUp: 'Move question at position {number} up', moveDown: 'Move question at position {number} down',
       moved: 'Question moved to position {number} of {count}.',
       drag: 'Drag question at position {number} to reorder',
@@ -529,6 +574,14 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
   const grades = [...new Set(bank.questions.map((row) => row.grade))].sort((a, b) => a - b);
   const option = (value, title) => `<option value="${esc(value)}">${esc(title)}</option>`;
   const options = (values) => option('', T.all) + values.map(([value, text]) => option(value, text)).join('');
+  const suggestOptions = Object.entries(worksheetPresets).map(([key, { count, levels }]) => {
+    const preset = T.suggest[key];
+    return `<label class="qb-suggest-option">
+      <input type="radio" name="preset" value="${key}" data-limit="${count}" data-levels="${levels.join(',')}"${key === 'review' ? ' checked' : ''}>
+      <span><strong>${esc(preset.name)}</strong><small>${esc(preset.detail.replace('{limit}', count))}</small>
+      <small data-qb-suggest-count hidden></small></span>
+    </label>`;
+  }).join('');
   return `<div data-question-bank="${esc(dataUrl)}" data-text="${esc(JSON.stringify(T))}" data-print-limit="${printLimit}" data-pdf-image-proxy="${esc(imageProxy)}">
   <div data-qb-bank-view>
   <header class="gradehead"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead(Object.keys(bank.papers).length))}</p>
@@ -551,6 +604,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
       <p class="qb-status" role="status" data-qb-shared-draft-status hidden></p>
       <p class="qb-pick-count" role="status" data-qb-picked-count hidden></p>
       <button class="btn btn-ghost" type="button" data-qb-pick-gallery aria-pressed="false" aria-controls="qb-results" hidden>${esc(T.print.selectGallery)}</button>
+      <button class="btn btn-ghost" type="button" data-qb-suggest aria-haspopup="dialog" hidden>${esc(T.suggest.open)}</button>
       <button class="btn" type="button" data-qb-print aria-haspopup="dialog" hidden>${esc(T.print.open)}</button>
       <button class="btn btn-ghost" type="button" data-qb-review-picked aria-pressed="false" aria-controls="qb-results" hidden>${esc(T.print.reviewPicked)}</button>
       <button class="btn btn-ghost" type="button" data-qb-clear-picked hidden>${esc(T.print.clearPicked)}</button>
@@ -561,6 +615,40 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
     <button class="btn btn-ghost" type="button" data-qb-retry hidden>${esc(T.retry)}</button>
     <div id="qb-results"></div>
     <button class="btn btn-ghost qb-more" type="button" data-qb-more aria-controls="qb-results" hidden>${esc(T.more)}</button>
+    <section class="qb-selection-tray" data-qb-selection-tray aria-labelledby="qb-tray-title" hidden>
+      <div class="qb-tray-inner">
+        <header class="qb-tray-head">
+          <h2 id="qb-tray-title">${esc(T.print.reviewPicked)} <span data-qb-tray-count></span></h2>
+          <button class="btn" type="button" data-qb-tray-create aria-haspopup="dialog">${esc(T.print.createFromPicked)}</button>
+        </header>
+        <ol class="qb-tray-list" data-qb-tray-list aria-labelledby="qb-tray-title"></ol>
+      </div>
+    </section>
+    <dialog class="qb-quick-dialog" aria-labelledby="qb-quick-title">
+      <header class="qb-quick-head">
+        <h2 id="qb-quick-title"></h2>
+        <form method="dialog"><button class="btn btn-ghost" type="submit" autofocus>${esc(T.draft.close)}</button></form>
+      </header>
+      <div class="qb-quick-body" data-qb-quick-body></div>
+    </dialog>
+    <dialog class="qb-suggest-dialog" aria-labelledby="qb-suggest-title">
+      <form>
+        <h2 id="qb-suggest-title">${esc(T.suggest.open)}</h2>
+        <p class="qb-status">${esc(T.suggest.filters)}</p>
+        <label class="qb-suggest-grade">${esc(T.grade)}
+          <select name="grade" required autofocus></select>
+        </label>
+        <fieldset>
+          <legend class="sr">${esc(T.suggest.choosePreset)}</legend>
+          ${suggestOptions}
+        </fieldset>
+        <p class="qb-status" data-qb-suggest-replace hidden></p>
+        <div class="qb-print-actions">
+          <button class="btn btn-ghost" type="button" data-qb-suggest-close>${esc(T.print.cancel)}</button>
+          <button class="btn" type="submit" data-qb-suggest-apply disabled>${esc(T.suggest.use)}</button>
+        </div>
+      </form>
+    </dialog>
     <dialog class="qb-print-dialog" aria-labelledby="qb-print-title">
       <form class="qb-print-form">
         <h2 id="qb-print-title">${esc(T.print.heading)}</h2>
