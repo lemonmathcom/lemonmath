@@ -40,6 +40,11 @@
   const typeQuotas = [...(suggestCustom?.querySelectorAll('[data-qb-quota-type]') || [])];
   const levelQuotas = [...(suggestCustom?.querySelectorAll('[data-qb-quota-level]') || [])];
   const suggestFeedback = suggestForm?.querySelector('[data-qb-suggest-feedback]');
+  const suggestTemplate = suggestForm?.querySelector('[data-qb-suggest-template]');
+  const templateSaveDetails = suggestCustom?.querySelector('[data-qb-suggest-template-save]');
+  const templateForm = suggestDialog?.querySelector('#qb-suggest-template-form');
+  const templateName = templateForm?.elements.namedItem('templateName');
+  const templateFeedback = suggestForm?.querySelector('[data-qb-suggest-template-feedback]');
   const printDialog = root.querySelector('.qb-print-dialog');
   const printForm = printDialog?.querySelector('form');
   const printFields = printForm?.elements;
@@ -74,6 +79,7 @@
   const printLimit = Number(root.dataset.printLimit);
   const pageSize = 20;
   const draftPrefix = 'lm-qb-draft-v1:';
+  const templatePrefix = 'lm-qb-suggestion-template-v1:';
   const draftFormat = 'lemonmath-worksheet-draft';
   const draftVersion = 1;
   const maxDraftFileBytes = 256 * 1024;
@@ -1037,7 +1043,7 @@
 
   const countTotal = (counts) => counts.reduce((sum, count) => sum + (count ?? 0), 0);
   const suggestionText = (key, values) => Object.entries(values).reduce((message, [field, value]) =>
-    message.replace(`{${field}}`, value), T.suggest[key]);
+    message.replace(`{${field}}`, () => value), T.suggest[key]);
 
   function suggestionCandidates(rows, allowed) {
     const difficulty = Object.keys(T.levels);
@@ -1116,7 +1122,7 @@
     }
   }
 
-  function customSuggestionError(total, typeCounts, levelCounts) {
+  function suggestionAllocationError(total, typeCounts, levelCounts) {
     if (!Number.isInteger(total) || total < 1 || total > printLimit) {
       return suggestionText('invalidTotal', { limit: printLimit });
     }
@@ -1124,14 +1130,22 @@
       count !== null && (!Number.isInteger(count) || count < 0 || count > printLimit))) {
       return suggestionText('invalidQuota', { limit: printLimit });
     }
-    for (const [name, counts, available, labels] of [
-      [T.type, typeCounts, customPool.typeCounts, Object.values(T.types)],
-      [T.level, levelCounts, customPool.levelCounts, Object.values(T.levels)]
-    ]) {
+    for (const [name, counts] of [[T.type, typeCounts], [T.level, levelCounts]]) {
       const count = countTotal(counts);
       const group = name.toLocaleLowerCase(lang);
       if (count > total) return suggestionText('sumOver', { group, count, total });
       if (count < total && !counts.includes(null)) return suggestionText('sumUnder', { group, count, total });
+    }
+    return '';
+  }
+
+  function customSuggestionError(total, typeCounts, levelCounts) {
+    const allocationError = suggestionAllocationError(total, typeCounts, levelCounts);
+    if (allocationError) return allocationError;
+    for (const [counts, available, labels] of [
+      [typeCounts, customPool.typeCounts, Object.values(T.types)],
+      [levelCounts, customPool.levelCounts, Object.values(T.levels)]
+    ]) {
       const missing = counts.findIndex((need, index) => need !== null && need > available[index]);
       if (missing >= 0) {
         return suggestionText('quotaGap', { label: labels[missing], count: available[missing], need: counts[missing] });
@@ -1140,11 +1154,17 @@
     return total > customPool.count ? suggestionText('gap', { count: customPool.count, total }) : '';
   }
 
-  function updateCustomSuggestion() {
+  function suggestionAllocation() {
     const quota = (input) => input.value || input.validity.badInput ? input.valueAsNumber : null;
-    const total = suggestTotal.valueAsNumber;
-    const types = typeQuotas.map(quota);
-    const levels = levelQuotas.map(quota);
+    return {
+      total: suggestTotal.valueAsNumber,
+      types: typeQuotas.map(quota),
+      levels: levelQuotas.map(quota)
+    };
+  }
+
+  function updateCustomSuggestion() {
+    const { total, types, levels } = suggestionAllocation();
     const hasGrade = Boolean(suggestGrade.value);
     const error = hasGrade ? customSuggestionError(total, types, levels) : '';
     customPlan = hasGrade && !error ? planQuestionCounts(customPool.pools, total, types, levels) : null;
@@ -1157,6 +1177,108 @@
     });
   }
 
+  const suggestionTemplateKey = (name) => templatePrefix + name.toLocaleLowerCase('vi').normalize('NFC');
+
+  function readSuggestionTemplate(key) {
+    const saved = localStorage.getItem(key);
+    if (saved === null) return null;
+    let template;
+    try {
+      template = JSON.parse(saved);
+    } catch {
+      return null;
+    }
+    const { name, total, types, levels } = template || {};
+    if (typeof name !== 'string' || !name.trim() || name.length > templateName.maxLength ||
+        suggestionTemplateKey(name) !== key ||
+        ![types, levels].every((counts) => counts && typeof counts === 'object' && !Array.isArray(counts))) return null;
+    const typeCounts = Object.keys(T.types).map((code) => types[code] ?? null);
+    const levelCounts = Object.keys(T.levels).map((code) => levels[code] ?? null);
+    if (suggestionAllocationError(total, typeCounts, levelCounts)) return null;
+    return { name, total, types: typeCounts, levels: levelCounts };
+  }
+
+  function refreshSuggestionTemplates(selected = suggestTemplate?.value) {
+    if (!suggestTemplate) return;
+    const templates = [];
+    try {
+      for (const key of Object.keys(localStorage)) {
+        if (!key.startsWith(templatePrefix)) continue;
+        const entry = readSuggestionTemplate(key);
+        if (entry) templates.push([key, entry.name]);
+      }
+    } catch {
+      suggestTemplate.closest('label').hidden = true;
+      return;
+    }
+    templates.sort((a, b) => a[1].localeCompare(b[1], lang));
+    suggestTemplate.replaceChildren(new Option(T.suggest.selectTemplate, ''),
+      ...templates.map(([key, name]) => new Option(name, key)));
+    suggestTemplate.value = templates.some(([key]) => key === selected) ? selected : '';
+    suggestTemplate.closest('label').hidden = !templates.length;
+  }
+
+  function saveSuggestionTemplate(event) {
+    event.preventDefault();
+    const name = templateName.value.trim().normalize('NFC');
+    if (!name || name.length > templateName.maxLength) {
+      setFeedback(templateFeedback, suggestionText('invalidTemplateName', { limit: templateName.maxLength }));
+      templateName.focus();
+      return;
+    }
+    const { total, types, levels } = suggestionAllocation();
+    const error = suggestionAllocationError(total, types, levels);
+    if (error) {
+      setFeedback(templateFeedback, error);
+      return;
+    }
+    const key = suggestionTemplateKey(name);
+    try {
+      if (readSuggestionTemplate(key)) {
+        setFeedback(templateFeedback, T.suggest.templateExists);
+        templateName.focus();
+        return;
+      }
+      localStorage.setItem(key, JSON.stringify({
+        name, total,
+        types: Object.fromEntries(Object.keys(T.types).map((code, i) => [code, types[i]])),
+        levels: Object.fromEntries(Object.keys(T.levels).map((code, i) => [code, levels[i]]))
+      }));
+    } catch {
+      setFeedback(templateFeedback, T.suggest.templateUnavailable);
+      return;
+    }
+    refreshSuggestionTemplates(key);
+    templateName.value = '';
+    templateSaveDetails.open = false;
+    templateSaveDetails.querySelector('summary').focus({ preventScroll: true });
+    setFeedback(templateFeedback, suggestionText('templateSaved', { name }));
+  }
+
+  function loadSuggestionTemplate() {
+    setFeedback(templateFeedback, '');
+    if (!suggestTemplate.value) return;
+    let template;
+    try {
+      template = readSuggestionTemplate(suggestTemplate.value);
+    } catch {
+      setFeedback(templateFeedback, T.suggest.templateUnavailable);
+      return;
+    }
+    if (!template) {
+      refreshSuggestionTemplates('');
+      setFeedback(templateFeedback, T.suggest.templateMissing);
+      return;
+    }
+    suggestTotal.value = template.total;
+    typeQuotas.forEach((input, i) => { input.value = template.types[i] ?? ''; });
+    levelQuotas.forEach((input, i) => { input.value = template.levels[i] ?? ''; });
+    templateName.value = '';
+    templateSaveDetails.open = false;
+    suggestMode.value = 'custom';
+    updateSuggestionMode();
+  }
+
   function updateSuggestionMode() {
     const custom = suggestMode?.value === 'custom';
     if (suggestCustom) {
@@ -1167,6 +1289,8 @@
       updateCustomSuggestion();
       return;
     }
+    if (suggestTemplate) suggestTemplate.value = '';
+    setFeedback(templateFeedback, '');
     setFeedback(suggestFeedback, '');
     const checked = suggestForm.querySelector('[name="preset"]:checked');
     if (checked?.disabled) {
@@ -1202,8 +1326,12 @@
     suggestGrade.value = grade.value || (grades.length === 1 ? String(grades[0]) : '');
     setFeedback(suggestForm.querySelector('[data-qb-suggest-replace]'), picked.size
       ? T.suggest.replace.replace('{count}', picked.size) : '');
+    setFeedback(templateFeedback, '');
+    refreshSuggestionTemplates();
     updateSuggestionChoices();
     suggestDialog.showModal();
+    const body = suggestDialog.querySelector('.qb-suggest-body');
+    if (body) body.scrollTop = 0;
   }
 
   function takeRandomQuestion(pool) {
@@ -1885,9 +2013,19 @@
     suggestButton.addEventListener('click', openSuggestions);
     suggestForm.addEventListener('change', (event) => {
       if (event.target === suggestGrade) updateSuggestionChoices();
+      else if (event.target === suggestTemplate) loadSuggestionTemplate();
       else if (event.target.name === 'suggestMode' || event.target.name === 'preset') updateSuggestionMode();
     });
-    suggestCustom?.addEventListener('input', updateCustomSuggestion);
+    suggestCustom?.addEventListener('input', (event) => {
+      setFeedback(templateFeedback, '');
+      if (event.target.type !== 'number') return;
+      if (suggestTemplate) suggestTemplate.value = '';
+      updateCustomSuggestion();
+    });
+    templateForm?.addEventListener('submit', saveSuggestionTemplate);
+    window.addEventListener('storage', (event) => {
+      if (suggestDialog.open && (event.key === null || event.key.startsWith(templatePrefix))) refreshSuggestionTemplates();
+    });
     suggestForm.addEventListener('submit', useSuggestion);
     suggestForm.querySelector('[data-qb-suggest-close]').addEventListener('click', () => suggestDialog.close());
   }

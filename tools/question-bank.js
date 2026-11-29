@@ -73,6 +73,13 @@ const questionBankText = {
       count: '{count}/{limit} câu theo bộ lọc', noQuestions: 'Không có câu phù hợp',
       replace: 'Bộ mới sẽ thay {count} câu đang chọn.',
       mode: 'Cách ghép phiếu', presets: 'Bộ có sẵn', custom: 'Tùy chỉnh', total: 'Tổng số câu',
+      templates: 'Mẫu đã lưu', selectTemplate: 'Chọn mẫu', saveAsTemplate: 'Lưu thành mẫu',
+      templateName: 'Tên mẫu', saveTemplate: 'Lưu mẫu',
+      invalidTemplateName: 'Nhập tên mẫu từ 1 đến {limit} ký tự.',
+      templateExists: 'Tên mẫu này đã có. Hãy nhập tên khác.',
+      templateSaved: 'Đã lưu mẫu “{name}” trên trình duyệt này.',
+      templateMissing: 'Không tìm thấy mẫu này trên trình duyệt.',
+      templateUnavailable: 'Không truy cập được bộ nhớ của trình duyệt để lưu hoặc mở mẫu.',
       customHint: 'Ô trống hiện số câu web dự kiến chọn. Nhập 0 để bỏ một dạng hoặc mức độ.',
       levelHint: 'Câu có nhiều mức được tính theo mức cao nhất trong bộ lọc.',
       available: 'Có {count}', maxTotal: 'Tối đa {limit} câu',
@@ -187,6 +194,13 @@ const questionBankText = {
       count: '{count}/{limit} questions match', noQuestions: 'No matching questions',
       replace: 'This set will replace the {count} questions currently selected.',
       mode: 'How to build the worksheet', presets: 'Presets', custom: 'Custom', total: 'Total questions',
+      templates: 'Saved templates', selectTemplate: 'Choose a template', saveAsTemplate: 'Save as a template',
+      templateName: 'Template name', saveTemplate: 'Save template',
+      invalidTemplateName: 'Enter a template name with 1 to {limit} characters.',
+      templateExists: 'That template name is already in use. Enter another name.',
+      templateSaved: 'Saved “{name}” in this browser.',
+      templateMissing: 'This template could not be found in this browser.',
+      templateUnavailable: 'Browser storage is unavailable for saving or opening templates.',
       customHint: 'Blank fields show how many questions Lemonmath will pick. Enter 0 to exclude a type or level.',
       levelHint: 'Questions with several levels count at the highest level within the current filters.',
       available: '{count} available', maxTotal: 'Up to {limit} questions',
@@ -670,36 +684,52 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
     </dialog>
     <dialog class="qb-suggest-dialog" aria-labelledby="qb-suggest-title">
       <form>
-        <h2 id="qb-suggest-title">${esc(T.suggest.open)}</h2>
-        <p class="qb-status">${esc(T.suggest.filters)}</p>
-        <label class="qb-suggest-grade">${esc(T.grade)}
-          <select name="grade" required autofocus></select>
-        </label>
-        <fieldset class="qb-suggest-modes">
-          <legend class="sr">${esc(T.suggest.mode)}</legend>
-          <label><input class="sr" type="radio" name="suggestMode" value="presets" checked>${esc(T.suggest.presets)}</label>
-          <label><input class="sr" type="radio" name="suggestMode" value="custom">${esc(T.suggest.custom)}</label>
-        </fieldset>
-        <fieldset data-qb-suggest-presets>
-          <legend class="sr">${esc(T.suggest.choosePreset)}</legend>
-          ${suggestOptions}
-        </fieldset>
-        <fieldset class="qb-suggest-custom" data-qb-suggest-custom hidden disabled>
-          <legend class="sr">${esc(T.suggest.custom)}</legend>
-          <label class="qb-suggest-total">
-            <span>${esc(T.suggest.total)} <small id="qb-suggest-pool-size" data-qb-suggest-pool-size hidden></small></span>
-            <input type="number" name="questionCount" inputmode="numeric" min="1" max="${printLimit}" step="1" value="${worksheetPresets.review.count}"
-              aria-describedby="qb-suggest-pool-size" required>
+        <div class="qb-suggest-body">
+          <h2 id="qb-suggest-title">${esc(T.suggest.open)}</h2>
+          <p class="qb-status">${esc(T.suggest.filters)}</p>
+          <label class="qb-suggest-grade">${esc(T.grade)}
+            <select name="grade" required autofocus></select>
           </label>
-          <p class="qb-suggest-hint">${esc(T.suggest.customHint)}</p>
-          <div class="qb-suggest-quotas">
-            ${quotaFields('type', T.type, T.types)}
-            ${quotaFields('level', T.level, T.levels)}
-          </div>
-          <p class="qb-suggest-hint">${esc(T.suggest.levelHint)}</p>
-        </fieldset>
+          <fieldset class="qb-suggest-modes">
+            <legend class="sr">${esc(T.suggest.mode)}</legend>
+            <label><input class="sr" type="radio" name="suggestMode" value="presets" checked>${esc(T.suggest.presets)}</label>
+            <label><input class="sr" type="radio" name="suggestMode" value="custom">${esc(T.suggest.custom)}</label>
+          </fieldset>
+          <label class="qb-suggest-template-picker" hidden>
+            <span id="qb-suggest-templates-label">${esc(T.suggest.templates)}</span>
+            <select data-qb-suggest-template aria-labelledby="qb-suggest-templates-label"></select>
+          </label>
+          <fieldset data-qb-suggest-presets>
+            <legend class="sr">${esc(T.suggest.choosePreset)}</legend>
+            ${suggestOptions}
+          </fieldset>
+          <fieldset class="qb-suggest-custom" data-qb-suggest-custom hidden disabled>
+            <legend class="sr">${esc(T.suggest.custom)}</legend>
+            <label class="qb-suggest-total">
+              <span>${esc(T.suggest.total)} <small id="qb-suggest-pool-size" data-qb-suggest-pool-size hidden></small></span>
+              <input type="number" name="questionCount" inputmode="numeric" min="1" max="${printLimit}" step="1" value="${worksheetPresets.review.count}"
+                aria-describedby="qb-suggest-pool-size" required>
+            </label>
+            <p class="qb-suggest-hint">${esc(T.suggest.customHint)}</p>
+            <div class="qb-suggest-quotas">
+              ${quotaFields('type', T.type, T.types)}
+              ${quotaFields('level', T.level, T.levels)}
+            </div>
+            <p class="qb-suggest-hint">${esc(T.suggest.levelHint)}</p>
+            <details class="qb-suggest-template-save" data-qb-suggest-template-save>
+              <summary>${esc(T.suggest.saveAsTemplate)}</summary>
+              <div class="qb-suggest-template-name">
+                <label>${esc(T.suggest.templateName)}
+                  <input type="text" form="qb-suggest-template-form" name="templateName" maxlength="80" autocomplete="off">
+                </label>
+                <button class="btn btn-ghost" type="submit" form="qb-suggest-template-form">${esc(T.suggest.saveTemplate)}</button>
+              </div>
+            </details>
+          </fieldset>
+        </div>
         <div class="qb-suggest-footer">
           <p class="qb-status" role="status" data-qb-suggest-feedback hidden></p>
+          <p class="qb-status" role="status" data-qb-suggest-template-feedback hidden></p>
           <p class="qb-status" data-qb-suggest-replace hidden></p>
           <div class="qb-print-actions">
             <button class="btn btn-ghost" type="button" data-qb-suggest-close>${esc(T.print.cancel)}</button>
@@ -707,6 +737,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
           </div>
         </div>
       </form>
+      <form id="qb-suggest-template-form" method="dialog" novalidate hidden></form>
     </dialog>
     <dialog class="qb-print-dialog" aria-labelledby="qb-print-title">
       <form class="qb-print-form">
