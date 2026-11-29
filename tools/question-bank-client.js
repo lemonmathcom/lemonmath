@@ -25,11 +25,16 @@
   const printFields = printForm?.elements;
   const preview = printDialog?.querySelector('[data-qb-preview]');
   const previewContent = preview?.querySelector('[data-qb-preview-sheet]');
+  const draftsDialog = root.querySelector('.qb-drafts-dialog');
+  const draftList = draftsDialog?.querySelector('[data-qb-draft-list]');
+  const saveDraftButtons = printDialog?.querySelectorAll('[data-qb-save-draft]') || [];
   const printLimit = Number(root.dataset.printLimit);
   const pageSize = 20;
+  const draftPrefix = 'lm-qb-draft-v1:';
+  const sheetFields = ['title', 'time', 'purpose'];
   const picked = new Set();
   let reviewing = false;
-  let bank, matching, shown, configured, drag;
+  let bank, matching, shown, configured, drag, activeDraft;
 
   const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -172,6 +177,7 @@
         else if (picked.size < printLimit) picked.add(question);
         input.checked = picked.has(question);
         configured = null;
+        if (!picked.size) activeDraft = null;
         if (reviewing && !input.checked) {
           const adjacent = article.nextElementSibling || article.previousElementSibling;
           if (adjacent) {
@@ -324,6 +330,140 @@
     return picked.size ? [...picked] : matching.map(({ question }) => question);
   }
 
+  const questionKey = ({ code, anchor }) => `${code}#${anchor}`;
+  const newDraftId = () => window.crypto?.randomUUID?.() ||
+    `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+
+  function readDraft(id) {
+    const saved = localStorage.getItem(draftPrefix + id);
+    try {
+      const draft = JSON.parse(saved);
+      if (draft && Array.isArray(draft.questions) && canPrint(draft.questions.length) &&
+          draft.questions.every((key) => typeof key === 'string') &&
+          new Set(draft.questions).size === draft.questions.length &&
+          sheetFields.every((name) => typeof draft[name] === 'string') &&
+          typeof draft.solutions === 'boolean' && typeof draft.revision === 'string' &&
+          Number.isFinite(draft.updated) && Number.isFinite(new Date(draft.updated).getTime())) return draft;
+    } catch {
+      // A malformed record can be left in storage without preventing other drafts from opening.
+    }
+    return null;
+  }
+
+  function draftFeedback(panel, text) {
+    const message = panel?.querySelector('[data-qb-draft-feedback]');
+    if (message) {
+      message.textContent = text;
+      message.hidden = !text;
+    }
+  }
+
+  function updateDraftActions() {
+    for (const button of saveDraftButtons) {
+      if (button.dataset.qbSaveDraft === 'copy') button.hidden = !activeDraft;
+      else button.textContent = activeDraft ? T.draft.update : T.draft.save;
+    }
+  }
+
+  function fillWorksheet(info) {
+    for (const name of sheetFields) printFields.namedItem(name).value = info[name];
+    printFields.solutions.checked = Boolean(info.solutions);
+  }
+
+  function saveDraft(event) {
+    const questions = sheetQuestions();
+    if (!questions.length) return;
+    const button = event.currentTarget;
+    const panel = button.closest('form, [data-qb-preview]');
+    const updating = Boolean(activeDraft && button.dataset.qbSaveDraft !== 'copy');
+    const revision = newDraftId();
+    const id = updating ? activeDraft.id : revision;
+    const info = Object.fromEntries(sheetFields.map((name) => [name, printFields.namedItem(name).value]));
+    const keys = questions.map(questionKey);
+    if (new Set(keys).size !== keys.length) {
+      draftFeedback(panel, T.draft.saveError);
+      return;
+    }
+    try {
+      if (updating && readDraft(id)?.revision !== activeDraft.revision) {
+        draftFeedback(panel, T.draft.conflict);
+        return;
+      }
+      localStorage.setItem(draftPrefix + id, JSON.stringify({
+        ...info, questions: keys, solutions: printFields.solutions.checked, revision, updated: Date.now()
+      }));
+    } catch {
+      draftFeedback(panel, T.draft.saveError);
+      return;
+    }
+    activeDraft = { id, revision };
+    if (!picked.size) {
+      for (const question of questions) picked.add(question);
+      renderResults();
+    }
+    updateDraftActions();
+    draftFeedback(panel, updating ? T.draft.updated : T.draft.saved);
+  }
+
+  function openDrafts() {
+    cancelDrag();
+    draftList.replaceChildren();
+    draftFeedback(draftsDialog, '');
+    try {
+      const drafts = Object.keys(localStorage).filter((key) => key.startsWith(draftPrefix))
+        .map((key) => key.slice(draftPrefix.length))
+        .map((id) => [id, readDraft(id)]).filter(([, draft]) => draft)
+        .sort((a, b) => b[1].updated - a[1].updated);
+      const timestamp = new Intl.DateTimeFormat(lang, { dateStyle: 'short', timeStyle: 'short' });
+      draftList.innerHTML = drafts.map(([id, draft]) => {
+        const meta = [countLabel(draft.questions.length), draft.time.trim(), timestamp.format(draft.updated)].filter(Boolean);
+        return `<li><button type="button" data-qb-draft-id="${esc(id)}">
+          <strong>${esc(draft.title.trim() || T.draft.untitled)}</strong><span>${esc(meta.join(' · '))}</span>
+        </button></li>`;
+      }).join('');
+      if (!drafts.length) draftFeedback(draftsDialog, T.draft.empty);
+    } catch {
+      draftFeedback(draftsDialog, T.draft.unavailable);
+    }
+    draftsDialog.showModal();
+  }
+
+  function restoreDraft(event) {
+    const button = event.target.closest('[data-qb-draft-id]');
+    if (!button) return;
+    const id = button.dataset.qbDraftId;
+    let draft;
+    try {
+      draft = readDraft(id);
+    } catch {
+      draftFeedback(draftsDialog, T.draft.unavailable);
+      return;
+    }
+    if (!draft) {
+      draftFeedback(draftsDialog, T.draft.invalid);
+      return;
+    }
+    const questionsById = new Map();
+    for (const question of bank.questions) {
+      const key = questionKey(question);
+      questionsById.set(key, questionsById.has(key) ? null : question);
+    }
+    const questions = draft.questions.map((key) => questionsById.get(key));
+    if (questions.some((question) => !question)) {
+      draftFeedback(draftsDialog, T.draft.missing);
+      return;
+    }
+    picked.clear();
+    for (const question of questions) picked.add(question);
+    activeDraft = { id, revision: draft.revision };
+    fillWorksheet(draft);
+    reviewing = true;
+    renderResults();
+    draftsDialog.close();
+    openPrint();
+    draftFeedback(printForm, T.draft.opened);
+  }
+
   function updateWorksheetControls() {
     const count = picked.size;
     const full = count === printLimit;
@@ -375,20 +515,19 @@
     cancelDrag();
     const questions = sheetQuestions();
     if (!questions.length) return;
-    if (configured !== matching) {
-      const defaults = sheetDefaults(questions);
-      for (const [name, value] of Object.entries(defaults)) printFields.namedItem(name).value = value;
-      printFields.solutions.checked = false;
+    if (!activeDraft && configured !== matching) {
+      fillWorksheet(sheetDefaults(questions));
       configured = matching;
     }
     printDialog.querySelector('[data-qb-print-count]').textContent = countLabel(questions.length);
     showPrintForm();
+    updateDraftActions();
     printDialog.showModal();
   }
 
   function makeSheet(questions) {
     const defaults = sheetDefaults(questions);
-    const [title, time, purpose] = ['title', 'time', 'purpose']
+    const [title, time, purpose] = sheetFields
       .map((name) => printFields.namedItem(name).value.trim() || defaults[name]);
     const items = questions.map((question, i) => `<article class="qb-sheet-question">
       <div class="qb-sheet-label">
@@ -427,6 +566,8 @@
   }
 
   function showPrintForm() {
+    draftFeedback(printForm, '');
+    draftFeedback(preview, '');
     if (!preview) return;
     preview.hidden = true;
     previewContent.replaceChildren();
@@ -604,6 +745,7 @@
   clearPicked?.addEventListener('click', () => {
     picked.clear();
     configured = null;
+    activeDraft = null;
     if (reviewing) {
       reviewing = false;
       renderResults();
@@ -614,6 +756,12 @@
     focusResults();
   });
   printButton?.addEventListener('click', openPrint);
+  if (draftsDialog) {
+    root.querySelector('[data-qb-open-drafts]').addEventListener('click', openDrafts);
+    draftsDialog.querySelector('[data-qb-close-drafts]').addEventListener('click', () => draftsDialog.close());
+    draftList.addEventListener('click', restoreDraft);
+    for (const button of saveDraftButtons) button.addEventListener('click', saveDraft);
+  }
   printDialog?.querySelector('[data-qb-print-cancel]').addEventListener('click', () => printDialog.close());
   printDialog?.addEventListener('close', () => { if (!printDialog.open) showPrintForm(); });
   printForm?.addEventListener('submit', previewWorksheet);

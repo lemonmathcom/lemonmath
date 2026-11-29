@@ -60,6 +60,7 @@
 .qb-filter-options input { flex: none; width: 16px; height: 16px; margin: 0; accent-color: var(--lvl); }
 .qb-filters .btn { justify-self: start; min-height: 44px; padding: 7px 13px; font-size: .9rem; }
 .qb-filters .btn:disabled { box-shadow: none; color: var(--muted); cursor: default; transform: none; }
+.qb-filter-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; }
 .qb-status { color: var(--muted); font-size: .95rem; font-weight: 700; margin: 12px 0; }
 .qb-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 8px 0 12px; }
 .qb-toolbar [hidden] { display: none; }
@@ -172,7 +173,7 @@
 .qb-source span { display: block; }
 .qb-more { margin-top: 5px; }
 
-.qb-print-dialog {
+.qb-print-dialog, .qb-drafts-dialog {
   width: min(530px, calc(100% - 28px));
   max-height: calc(100% - 28px);
   padding: 22px;
@@ -181,7 +182,27 @@
   background: var(--surface);
   color: var(--ink);
 }
-.qb-print-dialog::backdrop { background: #17161c99; }
+.qb-print-dialog::backdrop, .qb-drafts-dialog::backdrop { background: #17161c99; }
+.qb-drafts-dialog h2 { margin: 0; }
+.qb-draft-list { display: grid; gap: 8px; list-style: none; margin: 12px 0; padding: 0; }
+.qb-draft-list:empty { display: none; }
+.qb-draft-list button {
+  display: grid;
+  gap: 4px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  text-align: start;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.qb-draft-list button:hover, .qb-draft-list button:focus-visible { background: var(--surface2); }
+.qb-draft-list button span { color: var(--muted); font-size: .88rem; }
 .qb-print-form { display: grid; gap: 12px; }
 .qb-print-form h2, .qb-print-form p { margin: 0; }
 .qb-print-form p { color: var(--muted); }
@@ -198,11 +219,13 @@
 }
 .qb-print-form .qb-print-include { display: flex; align-items: center; gap: 8px; min-height: 44px; }
 .qb-print-actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; }
+.qb-print-actions [hidden] { display: none; }
 .qb-print-form[hidden], .qb-preview[hidden] { display: none; }
 .qb-print-dialog[data-qb-previewing] { width: min(920px, calc(100% - 28px)); padding: 0; overflow: hidden; }
 .qb-preview { display: flex; flex-direction: column; max-height: min(880px, calc(100dvh - 32px)); }
 .qb-preview-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
 .qb-preview-bar h2 { margin: 0; font-size: 1.2rem; }
+.qb-preview-bar > .qb-status { flex-basis: 100%; margin: 0; }
 .qb-preview-content { min-height: 0; overflow: auto; padding: 12px; background: var(--surface2); }
 .qb-preview-content .qb-print {
   display: block;
@@ -288,7 +311,7 @@
   html:has(body.qb-printing), body.qb-printing { margin: 0; background: #fff; }
   body.qb-printing > :not(.qb-print) { display: none !important; }
   body.qb-printing > .qb-print { display: block; page: qb-worksheet; }
-  .qb-print-dialog { display: none; }
+  .qb-print-dialog, .qb-drafts-dialog { display: none; }
   .qb-print :is(h1, h2, h3, .qb-sheet-label) { break-after: avoid; }
   .qb-print :is(.qb-sheet-head, .qb-sheet-question, .qb-sheet-answer, img) { break-inside: avoid; }
   .qb-sheet-solutions { break-before: page; }

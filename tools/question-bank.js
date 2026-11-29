@@ -29,6 +29,17 @@ const questionBankText = {
     count: '{count} câu/bài', empty: 'Không có câu phù hợp với bộ lọc.', more: 'Xem thêm câu',
     source: 'Xem đề gốc', sourceDocument: 'Xem tài liệu gốc', sourceWorksheet: 'Xem phiếu gốc',
     reveal: 'Xem đáp án và lời giải', answer: 'Đáp án', solution: 'Lời giải',
+    draft: {
+      open: 'Mở phiếu nháp', title: 'Phiếu nháp', save: 'Lưu phiếu nháp', update: 'Lưu thay đổi',
+      copy: 'Lưu bản mới', close: 'Đóng', onBrowser: 'Phiếu nháp được lưu trên trình duyệt này.',
+      empty: 'Bạn chưa lưu phiếu nháp nào.', untitled: 'Phiếu chưa đặt tên',
+      saved: 'Đã lưu phiếu nháp.', updated: 'Đã lưu thay đổi cho phiếu nháp.', opened: 'Đã mở phiếu nháp.',
+      unavailable: 'Trình duyệt chưa cho phép truy cập phiếu nháp đã lưu.',
+      saveError: 'Chưa lưu được phiếu nháp. Hãy thử lại.',
+      missing: 'Một số câu trong phiếu hiện không còn trong Ngân hàng câu hỏi. Phiếu nháp vẫn được giữ.',
+      invalid: 'Chưa đọc được phiếu nháp này.',
+      conflict: 'Phiếu nháp đã được cập nhật ở thẻ khác. Bạn có thể dùng Lưu bản mới để giữ nội dung đang sửa.'
+    },
     print: {
       open: 'In phiếu / Lưu PDF', openAll: 'In tất cả / Lưu PDF',
       pick: 'Chọn vào phiếu', picked: 'Đã chọn {count}/{limit} câu',
@@ -61,6 +72,17 @@ const questionBankText = {
     count: '{count} questions', empty: 'No questions match these filters.', more: 'Show more questions',
     source: 'Original paper', sourceDocument: 'Original document', sourceWorksheet: 'Original worksheet',
     reveal: 'Show answer and solution', answer: 'Answer', solution: 'Solution',
+    draft: {
+      open: 'Open a draft', title: 'Worksheet drafts', save: 'Save draft', update: 'Save changes',
+      copy: 'Save as new draft', close: 'Close', onBrowser: 'Drafts are stored in this browser.',
+      empty: 'You have no saved drafts yet.', untitled: 'Untitled worksheet',
+      saved: 'Worksheet draft saved.', updated: 'Changes saved to the draft.', opened: 'Worksheet draft opened.',
+      unavailable: 'This browser could not access saved drafts.',
+      saveError: 'Could not save the draft. Try again.',
+      missing: 'Some questions in this draft are no longer in the question bank. The draft is still saved.',
+      invalid: 'Could not read this draft.',
+      conflict: 'This draft was updated in another tab. You can use Save as new draft to keep your edits.'
+    },
     print: {
       open: 'Print worksheet / Save PDF', openAll: 'Print all / Save PDF',
       pick: 'Add to worksheet', picked: '{count}/{limit} questions selected',
@@ -434,7 +456,10 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
       <label class="qb-lesson">${esc(T.lesson)} <select name="bai" aria-controls="qb-results">${option('', T.all)}</select></label>
       <label>${esc(T.type)} <select name="dang" aria-controls="qb-results">${options(Object.entries(T.types))}</select></label>
       <label>${esc(T.level)} <select name="muc" aria-controls="qb-results">${options(Object.entries(T.levels))}</select></label>
-      <button class="btn btn-ghost" type="button" data-qb-clear>${esc(T.clear)}</button>
+      <div class="qb-filter-actions">
+        <button class="btn btn-ghost" type="button" data-qb-clear>${esc(T.clear)}</button>
+        <button class="btn btn-ghost" type="button" data-qb-open-drafts aria-haspopup="dialog">${esc(T.draft.open)}</button>
+      </div>
     </form>
     <div class="qb-toolbar">
       <p class="qb-status" role="status" data-qb-status hidden></p>
@@ -457,8 +482,11 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
         <label>${esc(T.print.time)} <input name="time" type="text" maxlength="180" placeholder="${esc(T.print.timeExample)}" required></label>
         <label>${esc(T.print.purpose)} <input name="purpose" type="text" maxlength="220" required></label>
         <label class="qb-print-include"><input name="solutions" type="checkbox"> ${esc(T.print.include)}</label>
+        <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
         <div class="qb-print-actions">
           <button class="btn btn-ghost" type="button" data-qb-print-cancel>${esc(T.print.cancel)}</button>
+          <button class="btn btn-ghost" type="button" data-qb-save-draft>${esc(T.draft.save)}</button>
+          <button class="btn btn-ghost" type="button" data-qb-save-draft="copy" hidden>${esc(T.draft.copy)}</button>
           <button class="btn" type="submit">${esc(T.print.preview)}</button>
         </div>
       </form>
@@ -467,11 +495,22 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
           <h2 id="qb-preview-title" tabindex="-1">${esc(T.print.preview)}</h2>
           <div class="qb-print-actions">
             <button class="btn btn-ghost" type="button" data-qb-preview-back>${esc(T.print.edit)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-save-draft>${esc(T.draft.save)}</button>
             <button class="btn" type="button" data-qb-preview-print>${esc(T.print.submit)}</button>
           </div>
+          <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
         </header>
         <div class="qb-preview-content" data-qb-preview-sheet tabindex="0" role="region" aria-labelledby="qb-preview-title"></div>
       </section>
+    </dialog>
+    <dialog class="qb-drafts-dialog" aria-labelledby="qb-drafts-title">
+      <h2 id="qb-drafts-title">${esc(T.draft.title)}</h2>
+      <p class="qb-status">${esc(T.draft.onBrowser)}</p>
+      <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
+      <ul data-qb-draft-list class="qb-draft-list"></ul>
+      <div class="qb-print-actions">
+        <button class="btn btn-ghost" type="button" data-qb-close-drafts>${esc(T.draft.close)}</button>
+      </div>
     </dialog>
   </section>`;
 }
