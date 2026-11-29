@@ -54,6 +54,14 @@ const questionBankText = {
       invalid: 'Chưa đọc được phiếu nháp này.',
       conflict: 'Phiếu nháp đã được cập nhật ở thẻ khác. Bạn có thể dùng Lưu bản mới để giữ nội dung đang sửa.'
     },
+    student: {
+      includeQr: 'Chèn mã QR tra đáp án, lời giải cho học sinh',
+      printHint: 'Bản in dành cho học sinh gồm câu hỏi và mã QR tra cứu.',
+      qrCaption: 'Quét mã QR để xem đáp án và lời giải',
+      jump: 'Đến câu',
+      invalid: 'Chưa mở được đáp án của phiếu này. Hãy quét lại mã QR.',
+      missing: 'Hiện có câu trong phiếu này chưa tìm thấy trong Ngân hàng câu hỏi.'
+    },
     print: {
       open: 'In phiếu / Lưu PDF', openAll: 'In tất cả / Lưu PDF',
       pick: 'Chọn vào phiếu', picked: 'Đã chọn {count}/{limit} câu',
@@ -111,6 +119,14 @@ const questionBankText = {
       missing: 'Some questions in this draft are no longer in the question bank. The draft is still saved.',
       invalid: 'Could not read this draft.',
       conflict: 'This draft was updated in another tab. You can use Save as new draft to keep your edits.'
+    },
+    student: {
+      includeQr: 'Add an answers and solutions QR code for students',
+      printHint: 'The student copy contains the questions and a QR code for their solutions.',
+      qrCaption: 'Scan the QR code to see answers and solutions',
+      jump: 'Go to question',
+      invalid: 'Could not open the solutions for this worksheet. Scan the QR code again.',
+      missing: 'Some questions from this worksheet could not be found in the question bank.'
     },
     print: {
       open: 'Print worksheet / Save PDF', openAll: 'Print all / Save PDF',
@@ -478,11 +494,13 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
   const grades = [...new Set(bank.questions.map((row) => row.grade))].sort((a, b) => a - b);
   const option = (value, title) => `<option value="${esc(value)}">${esc(title)}</option>`;
   const options = (values) => option('', T.all) + values.map(([value, text]) => option(value, text)).join('');
-  return `<header class="gradehead"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead(Object.keys(bank.papers).length))}</p>
+  return `<div data-question-bank="${esc(dataUrl)}" data-text="${esc(JSON.stringify(T))}" data-print-limit="${printLimit}">
+  <div data-qb-bank-view>
+  <header class="gradehead"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead(Object.keys(bank.papers).length))}</p>
   <p class="hero-actions"><a class="btn btn-ghost" href="${esc(libraryUrl + '?loai=phieu-on-tap')}">${esc(T.worksheets)}</a></p></div>
   ${mascot({ cls: 'grade-mascot', mood: 'happy' })}</header>
   <noscript><p class="soon-note">${esc(T.noScript)} <a href="${esc(libraryUrl)}">${esc(T.library)}</a></p></noscript>
-  <section class="qb" data-question-bank="${esc(dataUrl)}" data-text="${esc(JSON.stringify(T))}" data-print-limit="${printLimit}">
+  <section class="qb">
     <form class="qb-filters tool" hidden>
       <label>${esc(T.grade)} <select name="lop" aria-controls="qb-results">${options(grades.map((n) => [n, `${T.grade} ${n}`]))}</select></label>
       <label class="qb-lesson">${esc(T.lesson)} <select name="bai" aria-controls="qb-results">${option('', T.all)}</select></label>
@@ -516,6 +534,8 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
         <label>${esc(T.print.purpose)} <input name="purpose" type="text" maxlength="220" required></label>
         <label class="qb-print-include"><input name="solutions" type="checkbox"> ${esc(T.print.include)}</label>
         <label class="qb-print-include"><input name="shareQr" type="checkbox"> ${esc(T.print.includeQr)}</label>
+        <label class="qb-print-include"><input name="studentQr" type="checkbox" aria-describedby="qb-student-print-hint"> ${esc(T.student.includeQr)}</label>
+        <p id="qb-student-print-hint" class="qb-status" hidden>${esc(T.student.printHint)}</p>
         <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
         <div class="qb-print-actions">
           <button class="btn btn-ghost" type="button" data-qb-print-cancel>${esc(T.print.cancel)}</button>
@@ -554,7 +574,19 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
         <button class="btn btn-ghost" type="button" data-qb-close-drafts>${esc(T.draft.close)}</button>
       </div>
     </dialog>
-  </section>`;
+  </section>
+  </div>
+  <section class="qb-student-solutions" data-qb-student-solutions aria-labelledby="qb-student-title" hidden>
+    <header class="gradehead qb-student-head">
+      <h1 id="qb-student-title" tabindex="-1">${esc(T.print.answersHeading)}</h1>
+      <div data-qb-student-info></div>
+    </header>
+    <p class="qb-status" role="status" data-qb-student-status hidden></p>
+    <button class="btn btn-ghost" type="button" data-qb-student-retry hidden>${esc(T.retry)}</button>
+    <div data-qb-student-answers></div>
+    <a class="btn btn-ghost qb-student-back" href="./">${esc(T.title)}</a>
+  </section>
+</div>`;
 }
 
 module.exports = { questionBankDir, questionBankText, buildQuestionBank, writeQuestionBank, renderQuestionBank };

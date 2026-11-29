@@ -26,6 +26,13 @@
   const previewSubmit = printForm?.querySelector('button[type="submit"]');
   const preview = printDialog?.querySelector('[data-qb-preview]');
   const previewContent = preview?.querySelector('[data-qb-preview-sheet]');
+  const studentView = root.querySelector('[data-qb-student-solutions]');
+  const bankView = root.querySelector('[data-qb-bank-view]');
+  const studentInfo = studentView?.querySelector('[data-qb-student-info]');
+  const studentStatus = studentView?.querySelector('[data-qb-student-status]');
+  const studentRetry = studentView?.querySelector('[data-qb-student-retry]');
+  const studentAnswers = studentView?.querySelector('[data-qb-student-answers]');
+  const studentPrintHint = printForm?.querySelector('#qb-student-print-hint');
   const draftsDialog = root.querySelector('.qb-drafts-dialog');
   const draftList = draftsDialog?.querySelector('[data-qb-draft-list]');
   const importDraftButton = draftsDialog?.querySelector('[data-qb-import-draft]');
@@ -41,6 +48,7 @@
   const draftVersion = 1;
   const maxDraftFileBytes = 256 * 1024;
   const shareHash = '#phieu-nhap=';
+  const studentHash = '#dap-an-phieu=';
   const compressedShare = 'z1.';
   const qrMediumCapacity = 2331;
   const qrLowCapacity = 2953;
@@ -403,6 +411,19 @@
     for (const name of sheetFields) printFields.namedItem(name).value = info[name];
     printFields.solutions.checked = Boolean(info.solutions);
     if (printFields.shareQr) printFields.shareQr.checked = false;
+    if (printFields.studentQr) {
+      printFields.studentQr.checked = false;
+      updateStudentPrintOptions();
+    }
+  }
+
+  function updateStudentPrintOptions() {
+    const enabled = printFields.studentQr.checked;
+    for (const field of [printFields.solutions, printFields.shareQr]) {
+      field.disabled = enabled;
+      if (enabled) field.checked = false;
+    }
+    studentPrintHint.hidden = !enabled;
   }
 
   function saveDraft(event) {
@@ -541,12 +562,12 @@
 
   const draftBytes = (draft) => new TextEncoder().encode(JSON.stringify(draftPayload(draft)));
 
-  function shareLink(bytes, prefix = '') {
+  function shareLink(bytes, hash = shareHash, prefix = '') {
     const encoded = btoa(Array.from(bytes, (byte) => String.fromCharCode(byte)).join(''))
       .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
     const link = new URL(location.href);
     link.search = '';
-    link.hash = shareHash + prefix + encoded;
+    link.hash = hash + prefix + encoded;
     return link.href;
   }
 
@@ -572,29 +593,30 @@
     }
   }
 
-  async function qrShareLink(draft) {
+  async function qrShareLink(draft, hash) {
     const bytes = draftBytes(draft);
-    const plain = shareLink(bytes);
+    const plain = shareLink(bytes, hash);
     if (!window.CompressionStream || !window.DecompressionStream || bytes.length > maxDraftFileBytes) return plain;
     try {
       const stream = new Blob([bytes]).stream().pipeThrough(new CompressionStream('deflate'));
       const compressed = new Uint8Array(await new Response(stream).arrayBuffer());
-      const compact = shareLink(compressed, compressedShare);
+      const compact = shareLink(compressed, hash, compressedShare);
       return compact.length < plain.length ? compact : plain;
     } catch {
       return plain;
     }
   }
 
-  async function draftQrImage(draft) {
-    const url = await qrShareLink(draft);
+  async function draftQr(draft, hash = shareHash) {
+    const url = await qrShareLink(draft, hash);
     if (url.length > qrLowCapacity) return null;
     const moduleUrl = new URL('question-bank-qr.js', new URL(root.dataset.questionBank, location.href));
     const { default: QRCode } = await import(moduleUrl.href);
     const level = url.length <= qrMediumCapacity ? 'M' : 'L';
-    return QRCode.toDataURL([{ data: url, mode: 'byte' }], {
+    const png = await QRCode.toDataURL([{ data: url, mode: 'byte' }], {
       errorCorrectionLevel: level, margin: 4, scale: qrScale
     });
+    return { png, url };
   }
 
   async function downloadDraftQr(button) {
@@ -607,13 +629,13 @@
     button.disabled = true;
     draftFeedback(draftsDialog, T.draft.qrCreating);
     try {
-      const png = await draftQrImage(draft);
+      const qr = await draftQr(draft);
       if (!draftsDialog.open) return;
-      if (!png) {
+      if (!qr) {
         draftFeedback(draftsDialog, T.draft.qrTooLarge);
         return;
       }
-      downloadDraftAsset(png, draftFilename(draft, 'lemonmath-qr-phieu-nhap', 'png'));
+      downloadDraftAsset(qr.png, draftFilename(draft, 'lemonmath-qr-phieu-nhap', 'png'));
       draftFeedback(draftsDialog, T.draft.qrReady);
     } catch {
       draftFeedback(draftsDialog, T.draft.qrError);
@@ -669,6 +691,46 @@
       return;
     }
     openWorksheetDraft(draft, questions, null, T.draft.linkOpened);
+  }
+
+  function renderStudentAnswers(draft, questions) {
+    studentInfo.innerHTML = `<h2>${esc(draft.title)}</h2>${worksheetDetails(draft)}`;
+    const options = questions.map((_, i) =>
+      `<option value="${i + 1}">${esc(T.print.question)} ${i + 1}</option>`).join('');
+    studentAnswers.innerHTML = `<div class="qb-student-nav">
+      <span>${esc(countLabel(questions.length))}</span>
+      <div class="qb-student-jump">
+        <label for="qb-student-question">${esc(T.student.jump)}</label>
+        <select id="qb-student-question"><option value="">—</option>${options}</select>
+      </div>
+    </div>
+    <div class="qb-student-answers prose">${worksheetAnswers(questions)}</div>`;
+    const jump = studentAnswers.querySelector('select');
+    const headings = studentAnswers.querySelectorAll('.qb-sheet-answer > h3');
+    jump.addEventListener('change', () => {
+      const heading = headings[Number(jump.value) - 1];
+      if (!heading) return;
+      heading.tabIndex = -1;
+      heading.focus();
+    });
+    drawMath(studentAnswers);
+  }
+
+  async function openStudentAnswers() {
+    const hash = location.hash;
+    studentInfo.replaceChildren();
+    studentAnswers.replaceChildren();
+    studentStatus.textContent = T.loading;
+    studentStatus.hidden = false;
+    const draft = await decodeSharedDraft(hash.slice(studentHash.length));
+    if (location.hash !== hash) return;
+    const questions = draft && draftQuestions(draft);
+    if (!questions) {
+      studentStatus.textContent = draft ? T.student.missing : T.student.invalid;
+      return;
+    }
+    renderStudentAnswers(draft, questions);
+    studentStatus.hidden = true;
   }
 
   async function importDraft() {
@@ -779,12 +841,30 @@
     const defaults = sheetDefaults(questions);
     const info = Object.fromEntries(sheetFields.map((name) =>
       [name, printFields.namedItem(name).value.trim() || defaults[name]]));
-    return { ...info, questions: questions.map(questionKey), solutions: printFields.solutions.checked };
+    const solutions = printFields.solutions.checked && !printFields.studentQr?.checked;
+    return { ...info, questions: questions.map(questionKey), solutions };
   }
 
-  function makeSheet(questions, { title, time, purpose, solutions: includeSolutions }) {
+  function worksheetDetails({ time, purpose }) {
+    return `<dl>
+      <div><dt>${esc(T.print.time)}</dt><dd>${esc(time)}</dd></div>
+      <div><dt>${esc(T.print.purpose)}</dt><dd>${esc(purpose)}</dd></div>
+    </dl>`;
+  }
+
+  function worksheetAnswers(questions) {
+    return questions.map((question, i) => `<article class="qb-sheet-answer">
+      <h3>${esc(T.print.question)} ${i + 1}</h3>
+      <b>${esc(T.answer)}</b>
+      <div lang="vi">${answerMarkup(question)}</div>
+      <b>${esc(T.solution)}</b>
+      <div lang="vi">${question.explanation}</div>
+    </article>`).join('');
+  }
+
+  function makeSheet(questions, draft) {
     const source = new URL(location.href);
-    if (source.hash.startsWith(shareHash)) source.hash = '';
+    if (source.hash.startsWith(shareHash) || source.hash.startsWith(studentHash)) source.hash = '';
     const items = questions.map((question, i) => `<article class="qb-sheet-question">
       <div class="qb-sheet-label">
         <h2>${esc(T.print.question)} ${i + 1} · ${esc(T.types[question.type])}</h2>
@@ -794,25 +874,16 @@
       ${question.type === 'sa' ? '<div class="qb-sheet-short-line" aria-hidden="true"></div>' : ''}
       ${question.type === 'tl' ? '<div class="qb-sheet-writing-lines" aria-hidden="true"><i></i><i></i></div>' : ''}
     </article>`).join('');
-    const solutions = includeSolutions ? `<section class="qb-sheet-solutions">
+    const solutions = draft.solutions ? `<section class="qb-sheet-solutions">
       <h2>${esc(T.print.answersHeading)}</h2>
-      ${questions.map((question, i) => `<article class="qb-sheet-answer">
-        <h3>${esc(T.print.question)} ${i + 1}</h3>
-        <b>${esc(T.answer)}</b>
-        <div lang="vi">${answerMarkup(question)}</div>
-        <b>${esc(T.solution)}</b>
-        <div lang="vi">${question.explanation}</div>
-      </article>`).join('')}
+      ${worksheetAnswers(questions)}
     </section>` : '';
     const sheet = document.createElement('section');
     sheet.className = 'qb-print';
     sheet.innerHTML = `<header class="qb-sheet-head">
       <div class="qb-sheet-brand"><a href="${esc(source.href)}">Lemonmath</a><span>${esc(countLabel(questions.length))}</span></div>
-      <h1>${esc(title)}</h1>
-      <dl>
-        <div><dt>${esc(T.print.time)}</dt><dd>${esc(time)}</dd></div>
-        <div><dt>${esc(T.print.purpose)}</dt><dd>${esc(purpose)}</dd></div>
-      </dl>
+      <h1>${esc(draft.title)}</h1>
+      ${worksheetDetails(draft)}
       <div class="qb-sheet-student">
         <span>${esc(T.print.name)} <i></i></span><span>${esc(T.print.className)} <i></i></span><span>${esc(T.print.date)} <i></i></span>
       </div>
@@ -828,7 +899,7 @@
     draftFeedback(printForm, '');
   }
 
-  async function appendWorksheetQr(sheet, draft) {
+  async function appendWorksheetQr(sheet, draft, hash) {
     if (!validDraft(draft) || !draftQuestions(draft)) {
       draftFeedback(printForm, T.draft.qrError);
       return false;
@@ -840,18 +911,25 @@
     let figure;
     let error = T.draft.qrError;
     try {
-      const png = await draftQrImage(draft);
-      if (png) {
+      const qr = await draftQr(draft, hash);
+      if (qr) {
         const image = new Image();
         image.alt = '';
-        image.src = png;
+        image.src = qr.png;
         await image.decode();
         // Give dense codes more room on paper while keeping a quiet margin around each code.
         image.style.width = Math.max(36, image.naturalWidth / qrScale * 0.46) + 'mm';
         figure = document.createElement('figure');
         figure.className = 'qb-sheet-qr';
         const caption = document.createElement('figcaption');
-        caption.textContent = T.print.qrCaption;
+        if (hash === studentHash) {
+          const link = document.createElement('a');
+          link.href = qr.url;
+          link.textContent = T.student.qrCaption;
+          caption.append(link);
+        } else {
+          caption.textContent = T.print.qrCaption;
+        }
         figure.append(image, caption);
       } else {
         error = T.print.qrTooLarge;
@@ -889,7 +967,8 @@
     if (pendingQr || !questions.length || document.body.classList.contains('qb-printing')) return;
     const draft = worksheetSnapshot(questions);
     const sheet = makeSheet(questions, draft);
-    if (printFields.shareQr?.checked && !(await appendWorksheetQr(sheet, draft))) return;
+    const qrHash = printFields.studentQr?.checked ? studentHash : printFields.shareQr?.checked ? shareHash : '';
+    if (qrHash && !(await appendWorksheetQr(sheet, draft, qrHash))) return;
     if (!preview) {
       printSheet(sheet);
       return;
@@ -997,30 +1076,63 @@
     listQuestions();
   }
 
+  function syncSharedView() {
+    const showStudent = studentView && location.hash.startsWith(studentHash);
+    if (studentView) {
+      const entering = showStudent && studentView.hidden;
+      bankView.hidden = showStudent;
+      studentView.hidden = !showStudent;
+      if (entering) {
+        if (printDialog?.open) printDialog.close();
+        if (draftsDialog?.open) draftsDialog.close();
+        studentView.querySelector('h1').focus();
+      }
+    }
+    if (!bank) return;
+    if (showStudent) {
+      openStudentAnswers();
+      return;
+    }
+    if (form.hidden) {
+      readFilters();
+      form.hidden = false;
+    }
+    openSharedDraft();
+  }
+
   async function loadBank() {
     retry.hidden = true;
     status.hidden = false;
     status.textContent = T.loading;
+    if (studentStatus) {
+      studentRetry.hidden = true;
+      studentStatus.hidden = false;
+      studentStatus.textContent = T.loading;
+    }
+    syncSharedView();
     try {
       const response = await fetch(root.dataset.questionBank);
       if (!response.ok) throw new Error(response.status);
-      bank = await response.json();
-      if (bank.questionFiles) {
-        const groups = await Promise.all(bank.questionFiles.map(async (filename) => {
+      const data = await response.json();
+      if (data.questionFiles) {
+        const groups = await Promise.all(data.questionFiles.map(async (filename) => {
           const group = await fetch(new URL(filename, response.url));
           if (!group.ok) throw new Error(group.status);
           return group.json();
         }));
-        bank.questions = groups.flat();
+        data.questions = groups.flat();
       }
+      bank = data;
     } catch {
       status.textContent = T.error;
       retry.hidden = false;
+      if (studentStatus) {
+        studentStatus.textContent = T.error;
+        studentRetry.hidden = false;
+      }
       return;
     }
-    readFilters();
-    form.hidden = false;
-    openSharedDraft();
+    syncSharedView();
   }
 
   form.addEventListener('change', (event) => {
@@ -1046,6 +1158,7 @@
   });
   more.addEventListener('click', addPage);
   retry.addEventListener('click', loadBank);
+  studentRetry?.addEventListener('click', loadBank);
   reviewPicked?.addEventListener('click', () => {
     reviewing = !reviewing;
     renderResults();
@@ -1084,15 +1197,20 @@
   }
   printDialog?.querySelector('[data-qb-print-cancel]').addEventListener('click', () => printDialog.close());
   printDialog?.addEventListener('close', () => { if (!printDialog.open) showPrintForm(); });
-  printForm?.addEventListener('input', cancelQrPreview);
+  printForm?.addEventListener('input', (event) => {
+    cancelQrPreview();
+    if (event.target === printFields.studentQr) updateStudentPrintOptions();
+  });
   printForm?.addEventListener('submit', previewWorksheet);
   preview?.querySelector('[data-qb-preview-back]').addEventListener('click', () => {
     showPrintForm();
     printFields.namedItem('title').focus();
   });
   preview?.querySelector('[data-qb-preview-print]').addEventListener('click', () => printSheet(previewContent.firstElementChild));
-  window.addEventListener('popstate', () => { if (bank) readFilters(); });
-  window.addEventListener('hashchange', () => { if (!form.hidden) openSharedDraft(); });
+  window.addEventListener('popstate', () => {
+    if (bank && !form.hidden && !location.hash.startsWith(studentHash)) readFilters();
+  });
+  window.addEventListener('hashchange', syncSharedView);
   results.addEventListener('toggle', (event) => {
     if (event.target.open && event.target.matches('.qb-solution, .qb-review-details')) drawMath(event.target);
   }, true);

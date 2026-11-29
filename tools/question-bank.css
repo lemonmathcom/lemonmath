@@ -173,6 +173,38 @@
 .qb-source span { display: block; }
 .qb-more { margin-top: 5px; }
 
+.qb-student-solutions { max-width: 49rem; margin: 0 auto 24px; }
+.qb-student-head { display: block; overflow-wrap: anywhere; }
+.qb-student-head h2 { margin: .5em 0; font-size: 1.2rem; }
+.qb-student-head dl { margin: .5em 0 0; }
+.qb-student-head dl > div { display: flex; flex-wrap: wrap; gap: 0 .6em; }
+.qb-student-head dt { font-weight: 800; }
+.qb-student-head dd { min-width: 0; margin: 0; }
+.qb-student-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 14px 0; }
+.qb-student-jump { display: flex; align-items: center; gap: 8px; font-weight: 700; }
+.qb-student-jump select {
+  min-height: 44px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+.qb-student-answers .qb-sheet-answer {
+  min-width: 0;
+  margin: 0 0 12px;
+  padding: clamp(12px, 3vw, 20px);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--surface);
+}
+.qb-student-answers h3 { margin: 0 0 8px; font-size: 1.15rem; scroll-margin-top: calc(var(--topbar) + 16px); }
+.qb-student-answers .qb-sheet-answer > div { overflow-x: auto; overflow-wrap: anywhere; }
+.qb-student-answers .qb-sheet-answer :is(p, ul, ol) { margin-block: .4em .75em; }
+.qb-student-answers img { max-width: 100%; height: auto; }
+.qb-student-back { margin-top: 8px; }
+
 .qb-print-dialog, .qb-drafts-dialog {
   width: min(530px, calc(100% - 28px));
   max-height: calc(100% - 28px);
@@ -240,6 +272,7 @@
   font: 1rem var(--font);
 }
 .qb-print-form .qb-print-include { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.qb-print-include:has(input:disabled) { color: var(--muted); }
 .qb-print-actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; }
 .qb-print-actions [hidden] { display: none; }
 .qb-print-form[hidden], .qb-preview[hidden] { display: none; }
