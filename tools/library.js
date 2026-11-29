@@ -8,12 +8,31 @@ const PDF_ORIGIN = 'https://tai-lieu.lemonmath.com';
 const validPdf = /^(kho-de-thi|tai-lieu)\/[A-Za-z0-9_/-]+\.pdf$/;
 const libraryDir = (lang) => lang === 'vi' ? 'vi/tai-lieu' : 'resources';
 const lookupUrl = (code) => '/d/' + code;
+const termPaths = { 'giua-hk1': 'gk1', 'cuoi-hk1': 'ck1', 'giua-hk2': 'gk2', 'cuoi-hk2': 'ck2', 'tn-thpt': 'tn' };
 const libraryText = {
   en: {
     nav: 'Library', title: 'Maths resource library',
     lead: 'Vietnamese first- and second-semester maths papers, revision guides and practice worksheets for grades 6–12.',
     filters: 'Filter the library', grade: 'Grade', gradeName: (n) => 'Grade ' + n,
     allGrades: 'All grades', type: 'Resource type', allTypes: 'All types', clear: 'Clear filters',
+    period: 'When to revise', allPeriods: 'Any time', purpose: 'Revision goal',
+    periods: {
+      gk1: 'Before the first-semester midterm', ck1: 'Before the first-semester final',
+      gk2: 'Before the second-semester midterm', ck2: 'Before the second-semester final',
+      tn: 'Before the high school graduation exam', topic: 'By lesson or topic'
+    },
+    afterTopic: 'After learning the topic', afterBasics: 'After practising the basics',
+    duringReview: 'During a mixed-topic revision session',
+    goals: {
+      exam: 'Try a previously administered exam and use the answers to identify areas to revise.',
+      practice: (minutes) => `Practise a complete test in ${minutes} minutes and work on time management.`,
+      graduation: (minutes) => `Practise the graduation exam format in ${minutes} minutes.`,
+      guide: (topic) => topic ? `Review key ideas and practise questions on “${topic}”.` : 'Summarise key ideas and practise the main question types before trying a full paper.',
+      review: (topic) => topic ? `Consolidate understanding of “${topic}” through practice.` : 'Work through the main question types and check your understanding.',
+      applied: (topic) => `Use maths to solve practical problems on “${topic}”.`,
+      advanced: (topic) => `Practise multi-step reasoning in “${topic}”.`,
+      mixed: (topic, minutes) => `Check your understanding of “${topic}” in ${minutes} minutes.`
+    },
     count: (shown, total) => `${shown} of ${total} resources`,
     empty: 'No resources match these filters.', pdf: 'Download PDF', solutions: 'Answers and solutions',
     practiceSolutions: 'Solutions for the related worksheet',
@@ -21,9 +40,27 @@ const libraryText = {
   },
   vi: {
     nav: 'Thư viện', title: 'Thư viện tài liệu Toán',
-    lead: 'Đề thi cuối học kì I và II, đề cương và phiếu ôn tập Toán lớp 6–12.',
+    lead: 'Đề thi, đề luyện, đề cương và phiếu bài tập Toán lớp 6–12 theo từng giai đoạn ôn tập.',
     filters: 'Lọc tài liệu', grade: 'Lớp', gradeName: (n) => 'Lớp ' + n,
     allGrades: 'Tất cả', type: 'Loại tài liệu', allTypes: 'Tất cả', clear: 'Xóa bộ lọc',
+    period: 'Thời điểm luyện tập', allPeriods: 'Tất cả', purpose: 'Mục đích ôn tập',
+    periods: {
+      gk1: 'Trước kiểm tra giữa học kì I', ck1: 'Trước kiểm tra cuối học kì I',
+      gk2: 'Trước kiểm tra giữa học kì II', ck2: 'Trước kiểm tra cuối học kì II',
+      tn: 'Trước kì thi tốt nghiệp THPT', topic: 'Theo bài học hoặc chuyên đề'
+    },
+    afterTopic: 'Sau khi học chủ đề', afterBasics: 'Sau khi làm được bài cơ bản',
+    duringReview: 'Trong buổi ôn tập tổng hợp',
+    goals: {
+      exam: 'Làm thử đề đã ra và đối chiếu đáp án để tìm phần cần ôn thêm.',
+      practice: (minutes) => `Làm đề tổng hợp trong ${minutes} phút để tự kiểm tra kiến thức và luyện phân bổ thời gian.`,
+      graduation: (minutes) => `Luyện làm đề theo cấu trúc thi tốt nghiệp THPT trong ${minutes} phút.`,
+      guide: (topic) => topic ? `Hệ thống kiến thức và luyện các dạng bài về “${topic}”.` : 'Hệ thống lại kiến thức và luyện các dạng bài trọng tâm trước khi làm đề.',
+      review: (topic) => topic ? `Củng cố kiến thức và luyện các dạng bài về “${topic}”.` : 'Luyện các dạng bài trọng tâm và tự kiểm tra mức độ nắm bài.',
+      applied: (topic) => `Vận dụng Toán vào các tình huống thực tế về “${topic}”.`,
+      advanced: (topic) => `Luyện suy luận qua các bài nhiều bước về “${topic}”.`,
+      mixed: (topic, minutes) => `Tự kiểm tra kiến thức về “${topic}” trong ${minutes} phút.`
+    },
     count: (shown, total) => `${shown} trên ${total} tài liệu`,
     empty: 'Không có tài liệu phù hợp với bộ lọc.', pdf: 'Tải PDF', solutions: 'Xem đáp án và lời giải',
     practiceSolutions: 'Xem lời giải phiếu ôn tập',
@@ -49,7 +86,35 @@ for (const row of documents) {
   }
 }
 
-function libraryCard(row, lang) {
+function studyPeriod(row) {
+  const folder = row.tep_pdf.split('/')[2];
+  if (Object.hasOwn(termPaths, folder)) return termPaths[folder];
+  if (/tốt nghiệp THPT/i.test(row.tieu_de)) return 'tn';
+  const term = /\b(giữa|cuối)\s+học\s+k[ìỳ]\s+(II|I|[12])\b/i.exec(row.tieu_de);
+  if (!term) return 'topic';
+  const half = term[1].toLowerCase() === 'giữa' ? 'gk' : 'ck';
+  return half + (/^(II|2)$/i.test(term[2]) ? '2' : '1');
+}
+
+function studyUse(row, T, period) {
+  const term = T.periods[period];
+  const parts = row.tieu_de.split(' · ');
+  const goals = T.goals;
+  if (row.loai === 'de-thi') return [term, goals.exam];
+  if (row.loai === 'de-luyen') return [term, (period === 'tn' ? goals.graduation : goals.practice)(row.phut)];
+  if (row.loai === 'de-cuong') return [term, goals.guide(parts[3])];
+  if (period !== 'topic') return [term, goals.review()];
+
+  const topic = parts[1] || row.tieu_de.split(' - ').at(-1);
+  if (/^Đề ôn tập Toán/.test(row.tieu_de)) return [T.duringReview, goals.mixed(topic, row.phut)];
+  if (/^Phiếu bài toán thực tế/.test(row.tieu_de)) return [T.afterBasics, goals.applied(topic)];
+  if (/^Phiếu vận dụng cao/.test(row.tieu_de)) return [T.afterBasics, goals.advanced(topic)];
+  return [T.afterTopic, goals.review(topic)];
+}
+
+const periods = documents.map(studyPeriod);
+
+function libraryCard(row, lang, period) {
   const T = libraryText[lang];
   const titleId = 'library-' + row.ma;
   const lookup = lookupUrl(row.ma);
@@ -58,10 +123,15 @@ function libraryCard(row, lang) {
     ? lookupUrl(row.phieu_on_cung_lop) + '#loi-giai'
     : lookup + (row.tep_loi_giai ? '#loi-giai' : '');
   const pdf = PDF_ORIGIN + '/' + row.tep_pdf + '?download=1';
+  const [time, purpose] = studyUse(row, T, period);
 
-  return `<article class="card library-card" data-library-grade="${esc(row.lop)}" data-library-type="${esc(row.loai)}" aria-labelledby="${titleId}">
+  return `<article class="card library-card" data-library-grade="${esc(row.lop)}" data-library-type="${esc(row.loai)}" data-library-period="${esc(period)}" aria-labelledby="${titleId}">
     <p class="library-meta"><span>${esc(T.gradeName(row.lop))}</span><span>${esc(T.types[row.loai])}</span></p>
     <h2 id="${titleId}" lang="vi"><a href="${lookup}">${esc(row.tieu_de)}</a></h2>
+    <dl class="library-study">
+      <div><dt>${esc(T.period)}</dt><dd>${esc(time)}</dd></div>
+      <div><dt>${esc(T.purpose)}</dt><dd>${esc(purpose)}</dd></div>
+    </dl>
     <div class="library-actions">
       <a class="btn" href="${esc(pdf)}" download aria-describedby="${titleId}">${esc(T.pdf)}</a>
       <a class="btn btn-ghost" href="${solutions}" aria-describedby="${titleId}">${esc(related ? T.practiceSolutions : T.solutions)}</a>
@@ -83,12 +153,15 @@ function renderLibrary(lang, bankUrl, bankTitle) {
     <label>${esc(T.type)} <select name="loai" aria-controls="library-results">
       ${option('', T.allTypes)}${types.map((type) => option(type, T.types[type])).join('')}
     </select></label>
+    <label class="library-period">${esc(T.period)} <select name="dot" aria-controls="library-results">
+      ${option('', T.allPeriods)}${Object.entries(T.periods).filter(([key]) => periods.includes(key)).map(([key, label]) => option(key, label)).join('')}
+    </select></label>
     <button class="btn btn-ghost" type="button" data-library-clear>${esc(T.clear)}</button>
   </form>
   <p class="library-count" role="status" data-library-count="${esc(T.count('{shown}', documents.length))}">${esc(T.count(documents.length, documents.length))}</p>
   <p class="library-empty" data-library-empty hidden>${esc(T.empty)}</p>
   <div class="cards library-grid" id="library-results">
-    ${documents.map((row) => libraryCard(row, lang)).join('\n')}
+    ${documents.map((row, i) => libraryCard(row, lang, periods[i])).join('\n')}
   </div>`;
 }
 

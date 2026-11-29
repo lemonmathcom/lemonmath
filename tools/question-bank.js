@@ -16,28 +16,53 @@ const worksheetSupplement = require('../data/question-bank-supplement.json');
 
 const sections = { mc: 'I', tf: 'II', sa: 'III' };
 const roman = { I: '1', II: '2', III: '3', IV: '4', V: '5' };
+const printLimit = 50;
 const questionBankDir = (lang) => lang === 'vi' ? 'vi/ngan-hang-cau-hoi' : 'question-bank';
 const questionBankText = {
   vi: {
     title: 'Ngân hàng câu hỏi', lead: (count) => `Câu hỏi từ ${count} đề thi và tài liệu Toán lớp 6–12.`,
     grade: 'Lớp', lesson: 'Bài học', type: 'Dạng câu', level: 'Mức độ', all: 'Tất cả',
+    selected: '{count} mục đã chọn', clearChoices: 'Bỏ chọn trong nhóm',
     types: { mc: 'Trắc nghiệm', tf: 'Đúng/sai', sa: 'Trả lời ngắn', tl: 'Tự luận' },
     levels: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao' },
     clear: 'Xóa bộ lọc', loading: 'Đang tải câu hỏi…', error: 'Chưa tải được câu hỏi. Hãy thử lại.', retry: 'Thử lại',
     count: '{count} câu/bài', empty: 'Không có câu phù hợp với bộ lọc.', more: 'Xem thêm câu',
     source: 'Xem đề gốc', sourceDocument: 'Xem tài liệu gốc', sourceWorksheet: 'Xem phiếu gốc',
     reveal: 'Xem đáp án và lời giải', answer: 'Đáp án', solution: 'Lời giải',
+    print: {
+      open: 'In phiếu / Lưu PDF', limit: 'Thu hẹp bộ lọc còn tối đa {limit} câu để in phiếu.',
+      heading: 'Tạo phiếu ôn tập', title: 'Tên phiếu', time: 'Thời điểm luyện tập', purpose: 'Mục đích ôn tập',
+      timeExample: 'Tuần ôn trước kiểm tra cuối học kì I',
+      include: 'Kèm đáp án và lời giải', answersHeading: 'Đáp án và lời giải', cancel: 'Quay lại', submit: 'In hoặc lưu PDF',
+      defaultTitle: 'Phiếu ôn tập Toán', afterLesson: 'Sau khi học bài {lesson}', defaultTime: 'Trong buổi ôn tập',
+      review: 'Củng cố kiến thức bài {lesson}', defaultPurpose: 'Ôn lại kiến thức qua các câu đã lọc',
+      lessonCount: '{count} bài học', afterLessons: 'Sau khi học các bài đã chọn',
+      reviewLessons: 'Củng cố kiến thức và luyện bài tập tổng hợp về {lessons}',
+      name: 'Họ và tên', className: 'Lớp', date: 'Ngày', question: 'Câu', source: 'Nguồn'
+    },
     noScript: 'Bật JavaScript để dùng bộ lọc câu hỏi.', library: 'Mở Thư viện', worksheets: 'Phiếu ôn tập'
   },
   en: {
     title: 'Question bank', lead: (count) => `Vietnamese questions from ${count} maths papers and resources for grades 6–12.`,
     grade: 'Grade', lesson: 'Lesson', type: 'Question type', level: 'Difficulty', all: 'All',
+    selected: '{count} selected', clearChoices: 'Clear these selections',
     types: { mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written response' },
     levels: { NB: 'Recall', TH: 'Understanding', VD: 'Application', VDC: 'Advanced application' },
     clear: 'Clear filters', loading: 'Loading questions…', error: 'The questions could not load. Try again.', retry: 'Try again',
     count: '{count} questions', empty: 'No questions match these filters.', more: 'Show more questions',
     source: 'Original paper', sourceDocument: 'Original document', sourceWorksheet: 'Original worksheet',
     reveal: 'Show answer and solution', answer: 'Answer', solution: 'Solution',
+    print: {
+      open: 'Print worksheet / Save PDF', limit: 'Narrow your filters to {limit} questions or fewer to print.',
+      heading: 'Create a revision worksheet', title: 'Worksheet title', time: 'When to use it', purpose: 'Revision goal',
+      timeExample: 'The week before the end-of-term test',
+      include: 'Include answers and solutions', answersHeading: 'Answers and solutions', cancel: 'Back', submit: 'Print or save PDF',
+      defaultTitle: 'Maths revision worksheet', afterLesson: 'After the lesson on {lesson}', defaultTime: 'During a revision session',
+      review: 'Consolidate understanding of {lesson}', defaultPurpose: 'Review the material in the filtered questions',
+      lessonCount: '{count} lessons', afterLessons: 'After the selected lessons',
+      reviewLessons: 'Consolidate understanding and practise problems on {lessons}',
+      name: 'Name', className: 'Class', date: 'Date', question: 'Question', source: 'Source'
+    },
     noScript: 'Enable JavaScript to filter questions.', library: 'Browse the library', worksheets: 'Worksheets'
   }
 };
@@ -335,6 +360,12 @@ function buildQuestionBank(grades) {
     .sort((a, b) => a.grade - b.grade);
   const lessons = {};
   for (const question of questions) {
+    if (!question.answerHtml && question.answers.some((answer) => answer.includes('$'))) {
+      const answers = question.answers.map((answer) => optionMarkup(answer, question.code));
+      question.answerHtml = answers.length > 1
+        ? `<ul>${answers.map((answer) => `<li>${answer}</li>`).join('')}</ul>`
+        : answers[0];
+    }
     for (const tag of question.tags) {
       const lesson = publishedLessons.get(tag.lesson);
       if (!lesson) throw new Error(`Mã bài học chưa xuất bản ${question.code}/${tag.lesson}`);
@@ -379,7 +410,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
   <p class="hero-actions"><a class="btn btn-ghost" href="${esc(libraryUrl + '?loai=phieu-on-tap')}">${esc(T.worksheets)}</a></p></div>
   ${mascot({ cls: 'grade-mascot', mood: 'happy' })}</header>
   <noscript><p class="soon-note">${esc(T.noScript)} <a href="${esc(libraryUrl)}">${esc(T.library)}</a></p></noscript>
-  <section class="qb" data-question-bank="${esc(dataUrl)}" data-text="${esc(JSON.stringify(T))}">
+  <section class="qb" data-question-bank="${esc(dataUrl)}" data-text="${esc(JSON.stringify(T))}" data-print-limit="${printLimit}">
     <form class="qb-filters tool" hidden>
       <label>${esc(T.grade)} <select name="lop" aria-controls="qb-results">${options(grades.map((n) => [n, `${T.grade} ${n}`]))}</select></label>
       <label class="qb-lesson">${esc(T.lesson)} <select name="bai" aria-controls="qb-results">${option('', T.all)}</select></label>
@@ -387,10 +418,28 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
       <label>${esc(T.level)} <select name="muc" aria-controls="qb-results">${options(Object.entries(T.levels))}</select></label>
       <button class="btn btn-ghost" type="button" data-qb-clear>${esc(T.clear)}</button>
     </form>
-    <p class="qb-status" role="status" data-qb-status hidden></p>
+    <div class="qb-toolbar">
+      <p class="qb-status" role="status" data-qb-status hidden></p>
+      <button class="btn" type="button" data-qb-print aria-haspopup="dialog" hidden>${esc(T.print.open)}</button>
+      <p class="qb-status" data-qb-print-limit hidden>${esc(T.print.limit.replace('{limit}', printLimit))}</p>
+    </div>
     <button class="btn btn-ghost" type="button" data-qb-retry hidden>${esc(T.retry)}</button>
     <div id="qb-results"></div>
     <button class="btn btn-ghost qb-more" type="button" data-qb-more aria-controls="qb-results" hidden>${esc(T.more)}</button>
+    <dialog class="qb-print-dialog" aria-labelledby="qb-print-title">
+      <form class="qb-print-form">
+        <h2 id="qb-print-title">${esc(T.print.heading)}</h2>
+        <p data-qb-print-count></p>
+        <label>${esc(T.print.title)} <input name="title" type="text" maxlength="180" required autofocus></label>
+        <label>${esc(T.print.time)} <input name="time" type="text" maxlength="180" placeholder="${esc(T.print.timeExample)}" required></label>
+        <label>${esc(T.print.purpose)} <input name="purpose" type="text" maxlength="220" required></label>
+        <label class="qb-print-include"><input name="solutions" type="checkbox"> ${esc(T.print.include)}</label>
+        <div class="qb-print-actions">
+          <button class="btn btn-ghost" type="button" data-qb-print-cancel>${esc(T.print.cancel)}</button>
+          <button class="btn" type="submit">${esc(T.print.submit)}</button>
+        </div>
+      </form>
+    </dialog>
   </section>`;
 }
 

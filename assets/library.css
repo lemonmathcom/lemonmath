@@ -1,7 +1,7 @@
 .library-head { margin-bottom: 20px; }
 .library-filters {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 2fr) auto;
   align-items: end;
   gap: 12px;
   padding: 16px;
@@ -9,7 +9,7 @@
   border-radius: var(--r);
   background: var(--surface);
 }
-.library-filters label { display: grid; gap: 4px; font-weight: 700; }
+.library-filters label { display: grid; min-width: 0; gap: 4px; font-weight: 700; }
 .library-filters select {
   width: 100%;
   min-height: 44px;
@@ -31,11 +31,17 @@
 .library-card h2 { margin: 0; font-size: 1.16rem; line-height: 1.32; }
 .library-card h2 a { color: inherit; text-decoration: none; }
 .library-card h2 a:hover, .library-card h2 a:focus-visible { text-decoration: underline; }
+.library-study { display: grid; gap: 7px; margin: 0; font-size: .93rem; line-height: 1.42; }
+.library-study dt { font-weight: 800; }
+.library-study dd { margin: 0; color: var(--muted); }
 .library-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }
 .library-actions .btn, .library-filters .btn { min-height: 44px; padding: 7px 13px; font-size: .9rem; }
 .library-filters[hidden], .library-card[hidden] { display: none; }
 
-@media (max-width: 600px) {
+@media (max-width: 760px) {
   .library-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .library-filters button { grid-column: 1 / -1; justify-self: start; }
+  .library-filters button { justify-self: start; }
+}
+@media (max-width: 520px) {
+  .library-period { grid-column: 1 / -1; }
 }

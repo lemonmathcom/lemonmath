@@ -7,11 +7,63 @@
   margin: 18px 0 12px;
 }
 .qb-filters[hidden] { display: none; }
-.qb-filters label { display: grid; min-width: 0; gap: 4px; font-weight: 700; }
+.qb-filters > label, .qb-multi-filter { display: grid; min-width: 0; gap: 4px; font-weight: 700; }
 .qb-filters select { min-width: 0; width: 100%; min-height: 44px; }
+.qb-filter-menu { min-width: 0; position: relative; }
+.qb-filter-menu summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--ink);
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+.qb-filter-menu summary::-webkit-details-marker { display: none; }
+.qb-filter-menu summary::after { content: ''; flex: none; width: 7px; height: 7px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
+.qb-filter-menu[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.qb-filter-menu summary span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qb-filter-popup {
+  position: absolute;
+  z-index: 4;
+  inset-inline: 0;
+  top: calc(100% + 4px);
+  max-height: min(330px, 55vh);
+  overflow-y: auto;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: 0 4px 14px #18181826;
+}
+.qb-filter-popup button {
+  min-height: 40px;
+  width: 100%;
+  padding: 6px 8px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font: 700 .88rem var(--font);
+  text-align: start;
+  cursor: pointer;
+}
+.qb-filter-popup button:disabled { color: var(--muted); cursor: default; }
+.qb-filter-options label { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 8px; border-radius: 6px; font-size: .93rem; line-height: 1.35; cursor: pointer; }
+.qb-filter-options label:hover, .qb-filter-options label:focus-within { background: var(--surface2); }
+.qb-filter-options input { flex: none; width: 16px; height: 16px; margin: 0; accent-color: var(--lvl); }
 .qb-filters .btn { justify-self: start; min-height: 44px; padding: 7px 13px; font-size: .9rem; }
 .qb-filters .btn:disabled { box-shadow: none; color: var(--muted); cursor: default; transform: none; }
 .qb-status { color: var(--muted); font-size: .95rem; font-weight: 700; margin: 12px 0; }
+.qb-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 8px 0 12px; }
+.qb-toolbar [hidden] { display: none; }
+.qb-toolbar [data-qb-print-limit] { font-weight: 600; }
 .qb-card { align-items: stretch; min-width: 0; gap: 12px; margin: 0 0 16px; }
 .qb-card h2 { margin: 0; font-size: 1.19rem; }
 .qb-meta { display: flex; flex-wrap: wrap; gap: 6px 8px; }
@@ -35,10 +87,85 @@
 .qb-source span { display: block; }
 .qb-more { margin-top: 5px; }
 
+.qb-print-dialog {
+  width: min(530px, calc(100% - 28px));
+  max-height: calc(100% - 28px);
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--surface);
+  color: var(--ink);
+}
+.qb-print-dialog::backdrop { background: #17161c99; }
+.qb-print-form { display: grid; gap: 12px; }
+.qb-print-form h2, .qb-print-form p { margin: 0; }
+.qb-print-form p { color: var(--muted); }
+.qb-print-form label { display: grid; gap: 4px; font-weight: 700; }
+.qb-print-form input[type="text"] {
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 1rem var(--font);
+}
+.qb-print-form .qb-print-include { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.qb-print-actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; }
+.qb-print { display: none; }
+
 @media (max-width: 740px) {
   .qb-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .qb-filters .qb-lesson { grid-column: 1 / -1; }
 }
 @media (max-width: 520px) {
   .qb-options { grid-template-columns: minmax(0, 1fr); }
+}
+
+@page qb-worksheet { size: A4; margin: 14mm 14mm 16mm; }
+@media print {
+  html:has(body.qb-printing), body.qb-printing { margin: 0; background: #fff; }
+  body.qb-printing > :not(.qb-print) { display: none !important; }
+  .qb-print {
+    display: block;
+    page: qb-worksheet;
+    color: #181818;
+    font: 11.5pt/1.44 var(--font);
+    overflow-wrap: anywhere;
+  }
+  .qb-print :is(h1, h2, h3, a, p, td, th) { color: inherit; }
+  .qb-print :is(h1, h2, h3) { break-after: avoid; }
+  .qb-print h1 { margin: 3mm 0; font-size: 19pt; line-height: 1.2; }
+  .qb-print h2 { margin: 0; font-size: 12pt; line-height: 1.3; }
+  .qb-print h3 { margin: 0 0 1mm; font-size: 11.5pt; }
+  .qb-print p { margin: 1mm 0; }
+  .qb-print a { text-decoration: underline; }
+  .qb-sheet-head { padding-bottom: 3mm; border-bottom: 1pt solid; margin-bottom: 3mm; break-inside: avoid; }
+  .qb-sheet-brand, .qb-sheet-label { display: flex; align-items: baseline; justify-content: space-between; gap: 4mm; }
+  .qb-sheet-brand { font-size: 10pt; font-weight: 700; }
+  .qb-sheet-label { break-after: avoid; }
+  .qb-sheet-label a { flex: none; font-size: 9pt; }
+  .qb-sheet-head dl { margin: 2mm 0 4mm; }
+  .qb-sheet-head dl > div { display: grid; grid-template-columns: 42mm 1fr; gap: 2mm; }
+  .qb-sheet-head dt { font-weight: 700; }
+  .qb-sheet-head dd { margin: 0; }
+  .qb-sheet-student { display: flex; flex-wrap: wrap; gap: 2mm 5mm; }
+  .qb-sheet-student i { display: inline-block; width: 28mm; border-bottom: .7pt dotted; }
+  .qb-sheet-student span:first-child i { width: 57mm; }
+  .qb-sheet-question, .qb-sheet-answer { margin: 0 0 3.5mm; break-inside: avoid; }
+  .qb-print .qb-options { display: block; margin: 1mm 0 0; }
+  .qb-print .qb-options li { gap: 2.5mm; padding: 0; border-radius: 0; background: none; }
+  .qb-print .qb-options li + li { margin-top: 1mm; }
+  .qb-print .qb-options li div { overflow: visible; }
+  .qb-sheet-short-line, .qb-sheet-writing-lines i { display: block; height: 6mm; border-bottom: .6pt dotted #888; }
+  .qb-sheet-short-line { width: 58mm; }
+  .qb-print img { max-width: 100%; max-height: 84mm; width: auto; height: auto; object-fit: contain; break-inside: avoid; }
+  .qb-print table { width: 100%; border-collapse: collapse; }
+  .qb-print :is(td, th) { border: .6pt solid; padding: 1mm 2mm; }
+  .qb-print .katex { font-size: 1.04em; }
+  .qb-print .katex-display { margin: 2mm 0; }
+  .qb-sheet-solutions { break-before: page; }
+  .qb-sheet-solutions > h2 { margin-bottom: 3mm; font-size: 16pt; }
+  .qb-sheet-answer ul { margin: 1mm 0 2mm; }
 }

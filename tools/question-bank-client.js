@@ -7,19 +7,82 @@
   const lang = document.documentElement.lang === 'vi' ? 'vi' : 'en';
   const form = root.querySelector('.qb-filters');
   const grade = form.elements.lop;
-  const lesson = form.elements.bai;
-  const type = form.elements.dang;
-  const level = form.elements.muc;
-  const fields = [grade, lesson, type, level];
   const clear = root.querySelector('[data-qb-clear]');
   const status = root.querySelector('[data-qb-status]');
   const results = root.querySelector('#qb-results');
   const more = root.querySelector('[data-qb-more]');
   const retry = root.querySelector('[data-qb-retry]');
+  const printButton = root.querySelector('[data-qb-print]');
+  const printHint = root.querySelector('[data-qb-print-limit]');
+  const printDialog = root.querySelector('.qb-print-dialog');
+  const printForm = printDialog?.querySelector('form');
+  const printFields = printForm?.elements;
+  const printLimit = Number(root.dataset.printLimit);
   const pageSize = 20;
-  let bank, matching, shown;
+  let bank, matching, shown, configured;
 
   const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  function multiFilter(name, caption) {
+    const select = form.elements.namedItem(name);
+    const label = select.closest('label');
+    const id = 'qb-filter-' + name;
+    const field = document.createElement('div');
+    field.className = label.className;
+    field.classList.add('qb-multi-filter');
+    field.dataset.qbFilter = name;
+    field.innerHTML = `<span class="qb-filter-label" id="${id}">${esc(caption)}</span>
+      <details class="qb-filter-menu">
+        <summary aria-labelledby="${id} ${id}-selection"><span id="${id}-selection">${esc(T.all)}</span></summary>
+        <div class="qb-filter-popup">
+          <button type="button" data-qb-clear-choices disabled>${esc(T.clearChoices || T.clear)}</button>
+          <div class="qb-filter-options" role="group" aria-labelledby="${id}"></div>
+        </div>
+      </details>`;
+    const filter = {
+      name,
+      menu: field.querySelector('details'),
+      summary: field.querySelector('summary span'),
+      options: field.querySelector('.qb-filter-options'),
+      clear: field.querySelector('[data-qb-clear-choices]')
+    };
+    setChoices(filter, [...select.options].filter(({ value }) => value).map(({ value, text }) => [value, text]));
+    label.replaceWith(field);
+    filter.clear.addEventListener('click', () => {
+      selectChoices(filter, []);
+      updateFilters();
+      filter.menu.querySelector('summary').focus();
+    });
+    return filter;
+  }
+
+  const lesson = multiFilter('bai', T.lesson);
+  const type = multiFilter('dang', T.type);
+  const level = multiFilter('muc', T.level);
+  const multiFilters = [lesson, type, level];
+
+  function setChoices(filter, items) {
+    filter.options.innerHTML = items.map(([value, label]) => `<label><input type="checkbox" name="${filter.name}"
+      value="${esc(value)}" aria-controls="qb-results"><span>${esc(label)}</span></label>`).join('');
+  }
+
+  function selectChoices(filter, values) {
+    const selected = new Set(values);
+    for (const input of filter.options.querySelectorAll('input')) input.checked = selected.has(input.value);
+  }
+
+  const chosen = (filter) => [...filter.options.querySelectorAll('input:checked')];
+  const filterValues = (filter) => chosen(filter).map(({ value }) => value);
+
+  function summarize(filter) {
+    const options = chosen(filter);
+    const count = options.length;
+    const labels = options.map((input) => input.nextElementSibling.textContent);
+    filter.summary.textContent = count === 0 ? T.all : count === 1 ? labels[0] :
+      (T.selected || '{count}').replace('{count}', count);
+    filter.summary.title = labels.join(', ');
+    filter.clear.disabled = count === 0;
+  }
 
   function drawMath(scope) {
     if (!window.katex) return;
@@ -30,39 +93,135 @@
     }
   }
 
-  function card(question, tags) {
-    const { code, grade, type, title, anchor, prompt, options, answers, answerHtml, explanation, sourceHref, sourceKind, originalSource } = question;
-    const headingId = `${code}-${anchor}`;
+  function choices({ type, options }) {
+    if (!options.length) return '';
     const choiceLabels = type === 'tf' ? ['a)', 'b)', 'c)', 'd)'] : ['A.', 'B.', 'C.', 'D.'];
     const optionList = options.map((option, i) => `<li><b>${choiceLabels[i]}</b><div>${option}</div></li>`).join('');
+    return `<ul class="qb-options">${optionList}</ul>`;
+  }
+
+  function answerMarkup({ answers, answerHtml }) {
+    return answerHtml || (answers.length > 1
+      ? `<ul lang="vi">${answers.map((value) => `<li>${esc(value)}</li>`).join('')}</ul>`
+      : `<p lang="vi">${esc(answers[0])}</p>`);
+  }
+
+  const sourceUrl = ({ code, anchor, sourceHref }) => sourceHref || `/d/${code}#${anchor}`;
+
+  function card(question, tags) {
+    const { code, grade, type, title, anchor, prompt, explanation, sourceHref, sourceKind, originalSource } = question;
+    const headingId = `${code}-${anchor}`;
     const classification = tags.map(({ marker, lesson, skill, levels }) => {
       const item = bank.lessons[lesson];
       const labels = [...new Set(levels)].map((key) => `<abbr title="${esc(T.levels[key])}">${key}</abbr>`).join(' ');
       return `<li><a href="${esc(item.links[lang])}">${esc(item.title[lang])}</a> ${labels}
         <span lang="vi">${esc(marker)} · ${esc(skill)}</span></li>`;
     }).join('');
-    const sourceUrl = sourceHref || `/d/${code}#${anchor}`;
     const sourceLabel = sourceKind === 'worksheet' && T.sourceWorksheet
       ? T.sourceWorksheet
       : (sourceHref && T.sourceDocument) || T.source;
-    const answer = answerHtml || (answers.length > 1
-      ? `<ul lang="vi">${answers.map((value) => `<li>${esc(value)}</li>`).join('')}</ul>`
-      : `<p lang="vi">${esc(answers[0])}</p>`);
     const article = document.createElement('article');
     article.className = 'card qb-card';
     article.setAttribute('aria-labelledby', headingId);
     article.dataset.question = headingId;
     article.innerHTML = `<div class="qb-meta"><span>${esc(T.grade)} ${grade}</span><span>${esc(T.types[type])}</span></div>
       <h2 id="${headingId}" lang="vi">${esc(title)}</h2>
-      <div class="qb-prompt prose" lang="vi">${prompt}${optionList ? `<ul class="qb-options">${optionList}</ul>` : ''}</div>
+      <div class="qb-prompt prose" lang="vi">${prompt}${choices(question)}</div>
       <ul class="qb-tags" aria-label="${esc(T.lesson)}">${classification}</ul>
       <details class="qb-solution"><summary>${esc(T.reveal)}</summary>
         <div class="qb-worked prose"><h3>${esc(T.answer)}</h3>
-          <div lang="vi">${answer}</div>
+          <div lang="vi">${answerMarkup(question)}</div>
           <h3>${esc(T.solution)}</h3><div lang="vi">${explanation}</div></div>
       </details>
-      <p class="qb-source"><a href="${esc(sourceUrl)}">${esc(sourceLabel)}</a><span lang="vi">${esc(originalSource || bank.papers[code])}</span></p>`;
+      <p class="qb-source"><a href="${esc(sourceUrl(question))}">${esc(sourceLabel)}</a><span lang="vi">${esc(originalSource || bank.papers[code])}</span></p>`;
     return article;
+  }
+
+  function sheetDefaults() {
+    const subjects = filterValues(lesson).map((key) => bank.lessons[key].title[lang]);
+    const lessonList = subjects.join(' / ');
+    const subject = lessonList.length <= 115 ? lessonList : T.print.lessonCount.replace('{count}', subjects.length);
+    const grades = new Set(matching.map(({ question }) => question.grade));
+    const gradeName = grades.size === 1 ? `${T.grade} ${matching[0].question.grade}` : '';
+    const kinds = filterValues(type);
+    const levels = filterValues(level);
+    const focus = subject || (kinds.length === 1 ? T.types[kinds[0]] : '') ||
+      (levels.length === 1 ? T.levels[levels[0]] : '');
+    const oneLesson = subjects.length === 1;
+    return {
+      title: [T.print.defaultTitle, gradeName, focus].filter(Boolean).join(' · '),
+      time: oneLesson ? T.print.afterLesson.replace('{lesson}', subjects[0]) :
+        subject ? T.print.afterLessons : T.print.defaultTime,
+      purpose: oneLesson ? T.print.review.replace('{lesson}', subjects[0]) :
+        subject ? T.print.reviewLessons.replace('{lessons}', subject) : T.print.defaultPurpose
+    };
+  }
+
+  function openPrint() {
+    if (configured !== matching) {
+      const defaults = sheetDefaults();
+      for (const [name, value] of Object.entries(defaults)) printFields.namedItem(name).value = value;
+      printFields.solutions.checked = false;
+      configured = matching;
+    }
+    printDialog.querySelector('[data-qb-print-count]').textContent = status.textContent;
+    printDialog.showModal();
+  }
+
+  function printSheet(event) {
+    event.preventDefault();
+    if (!matching.length || matching.length > printLimit || document.body.classList.contains('qb-printing')) return;
+    const defaults = sheetDefaults();
+    const [title, time, purpose] = ['title', 'time', 'purpose']
+      .map((name) => printFields.namedItem(name).value.trim() || defaults[name]);
+    const questions = matching.map(({ question }) => question);
+    const items = questions.map((question, i) => `<article class="qb-sheet-question">
+      <div class="qb-sheet-label">
+        <h2>${esc(T.print.question)} ${i + 1} · ${esc(T.types[question.type])}</h2>
+        <a href="${esc(sourceUrl(question))}">${esc(T.print.source)}</a>
+      </div>
+      <div class="qb-sheet-content" lang="vi">${question.prompt}${choices(question)}</div>
+      ${question.type === 'sa' ? '<div class="qb-sheet-short-line" aria-hidden="true"></div>' : ''}
+      ${question.type === 'tl' ? '<div class="qb-sheet-writing-lines" aria-hidden="true"><i></i><i></i></div>' : ''}
+    </article>`).join('');
+    const solutions = printFields.solutions.checked ? `<section class="qb-sheet-solutions">
+      <h2>${esc(T.print.answersHeading)}</h2>
+      ${questions.map((question, i) => `<article class="qb-sheet-answer">
+        <h3>${esc(T.print.question)} ${i + 1}</h3>
+        <b>${esc(T.answer)}</b>
+        <div lang="vi">${answerMarkup(question)}</div>
+        <b>${esc(T.solution)}</b>
+        <div lang="vi">${question.explanation}</div>
+      </article>`).join('')}
+    </section>` : '';
+    const sheet = document.createElement('section');
+    sheet.className = 'qb-print';
+    sheet.innerHTML = `<header class="qb-sheet-head">
+      <div class="qb-sheet-brand"><a href="${esc(location.href)}">Lemonmath</a><span>${esc(status.textContent)}</span></div>
+      <h1>${esc(title)}</h1>
+      <dl>
+        <div><dt>${esc(T.print.time)}</dt><dd>${esc(time)}</dd></div>
+        <div><dt>${esc(T.print.purpose)}</dt><dd>${esc(purpose)}</dd></div>
+      </dl>
+      <div class="qb-sheet-student">
+        <span>${esc(T.print.name)} <i></i></span><span>${esc(T.print.className)} <i></i></span><span>${esc(T.print.date)} <i></i></span>
+      </div>
+    </header>
+    ${items}${solutions}`;
+    printDialog.close();
+    printButton.disabled = true;
+    const previousTitle = document.title;
+    document.title = title;
+    document.body.append(sheet);
+    document.body.classList.add('qb-printing');
+    drawMath(sheet);
+    window.addEventListener('afterprint', () => {
+      sheet.remove();
+      document.body.classList.remove('qb-printing');
+      document.title = previousTitle;
+      printButton.disabled = false;
+    }, { once: true });
+    (window.lmPrint || window.print)();
   }
 
   function addPage() {
@@ -75,26 +234,28 @@
   }
 
   function listQuestions() {
+    if (printDialog?.open) printDialog.close();
+    const lessons = new Set(filterValues(lesson));
+    const types = new Set(filterValues(type));
+    const levels = new Set(filterValues(level));
     matching = [];
     for (const question of bank.questions) {
-      if ((grade.value && String(question.grade) !== grade.value) || (type.value && question.type !== type.value)) continue;
-      const tags = question.tags.filter((tag) => (!lesson.value || tag.lesson === lesson.value) &&
-        (!level.value || tag.levels.includes(level.value)));
+      if ((grade.value && String(question.grade) !== grade.value) || (types.size && !types.has(question.type))) continue;
+      const tags = question.tags.filter((tag) => (!lessons.size || lessons.has(tag.lesson)) &&
+        (!levels.size || tag.levels.some((key) => levels.has(key))));
       if (tags.length) matching.push({ question, tags });
     }
     shown = 0;
     results.replaceChildren();
     status.textContent = matching.length ? T.count.replace('{count}', matching.length) : T.empty;
-    clear.disabled = !fields.some((field) => field.value);
+    if (printButton) printButton.hidden = !matching.length || matching.length > printLimit;
+    if (printHint) printHint.hidden = matching.length <= printLimit;
+    clear.disabled = !grade.value && !lessons.size && !types.size && !levels.size;
+    multiFilters.forEach(summarize);
     addPage();
   }
 
-  function selectValue(field, value) {
-    field.value = value || '';
-    if (field.selectedIndex < 0) field.value = '';
-  }
-
-  function setLessonOptions(value) {
+  function setLessonOptions(values) {
     const keys = new Set();
     for (const question of bank.questions) {
       if (!grade.value || String(question.grade) === grade.value) {
@@ -103,22 +264,26 @@
     }
     const items = [...keys].map((key) => [key, bank.lessons[key].title[lang]]);
     items.sort((a, b) => a[1].localeCompare(b[1], lang));
-    lesson.replaceChildren(new Option(T.all, ''), ...items.map(([key, title]) => new Option(title, key)));
-    selectValue(lesson, value);
+    setChoices(lesson, items);
+    selectChoices(lesson, values);
   }
 
   function readFilters() {
     const query = new URLSearchParams(location.search);
-    for (const field of [grade, type, level]) selectValue(field, query.get(field.name));
-    setLessonOptions(query.get(lesson.name));
+    grade.value = query.get(grade.name) || '';
+    if (grade.selectedIndex < 0) grade.value = '';
+    for (const filter of [type, level]) selectChoices(filter, query.getAll(filter.name));
+    setLessonOptions(query.getAll(lesson.name));
     listQuestions();
   }
 
   function updateFilters() {
     const url = new URL(location.href);
-    for (const field of fields) {
-      if (field.value) url.searchParams.set(field.name, field.value);
-      else url.searchParams.delete(field.name);
+    if (grade.value) url.searchParams.set(grade.name, grade.value);
+    else url.searchParams.delete(grade.name);
+    for (const filter of multiFilters) {
+      url.searchParams.delete(filter.name);
+      for (const value of filterValues(filter)) url.searchParams.append(filter.name, value);
     }
     history.replaceState(history.state, '', url);
     listQuestions();
@@ -150,17 +315,31 @@
   }
 
   form.addEventListener('change', (event) => {
-    if (event.target === grade) setLessonOptions(lesson.value);
+    if (event.target === grade) setLessonOptions(filterValues(lesson));
     updateFilters();
   });
   clear.addEventListener('click', () => {
     form.reset();
-    setLessonOptions('');
+    setLessonOptions([]);
     updateFilters();
     grade.focus();
   });
+  document.addEventListener('click', (event) => {
+    for (const { menu } of multiFilters) {
+      if (menu.open && !menu.contains(event.target)) menu.open = false;
+    }
+  });
+  form.addEventListener('keydown', (event) => {
+    const menu = event.target.closest('.qb-filter-menu[open]');
+    if (event.key !== 'Escape' || !menu) return;
+    menu.open = false;
+    menu.querySelector('summary').focus();
+  });
   more.addEventListener('click', addPage);
   retry.addEventListener('click', loadBank);
+  printButton?.addEventListener('click', openPrint);
+  printDialog?.querySelector('[data-qb-print-cancel]').addEventListener('click', () => printDialog.close());
+  printForm?.addEventListener('submit', printSheet);
   window.addEventListener('popstate', () => { if (bank) readFilters(); });
   results.addEventListener('toggle', (event) => {
     if (event.target.open && event.target.classList.contains('qb-solution')) drawMath(event.target);

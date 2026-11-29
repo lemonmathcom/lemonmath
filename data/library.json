@@ -887,7 +887,8 @@
     "ma": "suymum",
     "lop": 6,
     "loai": "phieu-on-tap",
-    "tieu_de": "Toán 6 · Đề ôn tập Toán 6",
+    "tieu_de": "Đề ôn tập Toán 6 · Phân số, chia hết và đếm đường thẳng",
+    "phut": 25,
     "tep_pdf": "tai-lieu/lop-06/phieu-bai-tap/2026-2027/suymum/lemonmath_L06_suymum_de.pdf",
     "tep_loi_giai": "tai-lieu/lop-06/phieu-bai-tap/2026-2027/suymum/lemonmath_L06_suymum_loi-giai.pdf"
   },
@@ -919,7 +920,8 @@
     "ma": "ayqgyy",
     "lop": 7,
     "loai": "phieu-on-tap",
-    "tieu_de": "Toán 7 · Đề ôn tập Toán 7",
+    "tieu_de": "Đề ôn tập Toán 7 · Lũy thừa, tỉ lệ thức, xác suất và số nguyên",
+    "phut": 25,
     "tep_pdf": "tai-lieu/lop-07/phieu-bai-tap/2026-2027/ayqgyy/lemonmath_L07_ayqgyy_de.pdf",
     "tep_loi_giai": "tai-lieu/lop-07/phieu-bai-tap/2026-2027/ayqgyy/lemonmath_L07_ayqgyy_loi-giai.pdf"
   },
@@ -967,7 +969,8 @@
     "ma": "qfqxz4",
     "lop": 8,
     "loai": "phieu-on-tap",
-    "tieu_de": "Toán 8 · Đề ôn tập Toán 8",
+    "tieu_de": "Đề ôn tập Toán 8 · Phân thức, hình học và lập phương trình",
+    "phut": 25,
     "tep_pdf": "tai-lieu/lop-08/phieu-bai-tap/2026-2027/qfqxz4/lemonmath_L08_qfqxz4_de.pdf",
     "tep_loi_giai": "tai-lieu/lop-08/phieu-bai-tap/2026-2027/qfqxz4/lemonmath_L08_qfqxz4_loi-giai.pdf"
   },
@@ -1031,7 +1034,8 @@
     "ma": "5jbtlp",
     "lop": 9,
     "loai": "phieu-on-tap",
-    "tieu_de": "Toán 9 · Đề ôn tập Toán 9",
+    "tieu_de": "Đề ôn tập Toán 9 · Phương trình, căn thức và hình học",
+    "phut": 25,
     "tep_pdf": "tai-lieu/lop-09/phieu-bai-tap/2026-2027/5jbtlp/lemonmath_L09_5jbtlp_de.pdf",
     "tep_loi_giai": "tai-lieu/lop-09/phieu-bai-tap/2026-2027/5jbtlp/lemonmath_L09_5jbtlp_loi-giai.pdf"
   },
