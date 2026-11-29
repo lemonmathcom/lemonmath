@@ -17,9 +17,12 @@
   const pickedCount = root.querySelector('[data-qb-picked-count]');
   const reviewPicked = root.querySelector('[data-qb-review-picked]');
   const clearPicked = root.querySelector('[data-qb-clear-picked]');
+  const orderStatus = root.querySelector('[data-qb-order-status]');
   const printDialog = root.querySelector('.qb-print-dialog');
   const printForm = printDialog?.querySelector('form');
   const printFields = printForm?.elements;
+  const preview = printDialog?.querySelector('[data-qb-preview]');
+  const previewContent = preview?.querySelector('[data-qb-preview-sheet]');
   const printLimit = Number(root.dataset.printLimit);
   const pageSize = 20;
   const picked = new Set();
@@ -133,9 +136,14 @@
       <input type="checkbox" data-qb-pick aria-label="${esc(T.print.pick + ' · ' + title)}">
       <span>${esc(T.print.pick)}</span>
     </label>` : '';
+    const order = orderStatus && reviewing ? `<div class="qb-order">
+      <span data-qb-position></span>
+      <button class="btn btn-ghost" type="button" data-qb-move="-1">↑</button>
+      <button class="btn btn-ghost" type="button" data-qb-move="1">↓</button>
+    </div>` : '';
     article.innerHTML = `<div class="qb-card-head">
       <div class="qb-meta"><span>${esc(T.grade)} ${grade}</span><span>${esc(T.types[type])}</span></div>
-      ${pick}
+      <div class="qb-card-actions">${order}${pick}</div>
       </div>
       <h2 id="${headingId}" lang="vi">${esc(title)}</h2>
       <div class="qb-prompt prose" lang="vi">${prompt}${choices(question)}</div>
@@ -169,7 +177,41 @@
         updateWorksheetControls();
       });
     }
+    for (const button of article.querySelectorAll('[data-qb-move]')) {
+      button.addEventListener('click', () => moveQuestion(question, article, Number(button.dataset.qbMove)));
+    }
     return article;
+  }
+
+  function updateOrderControls() {
+    if (!orderStatus || !reviewing) return;
+    const cards = [...results.children];
+    cards.forEach((article, index) => {
+      article.querySelector('[data-qb-position]').textContent = T.print.position.replace('{number}', index + 1);
+      const [up, down] = article.querySelectorAll('[data-qb-move]');
+      up.disabled = index === 0;
+      down.disabled = index === cards.length - 1;
+      for (const [button, label] of [[up, T.print.moveUp], [down, T.print.moveDown]]) {
+        button.title = label.replace('{number}', index + 1);
+        button.setAttribute('aria-label', button.title);
+      }
+    });
+  }
+
+  function moveQuestion(question, article, offset) {
+    const ordered = [...picked];
+    const from = ordered.indexOf(question);
+    const to = from + offset;
+    if (!reviewing || from < 0 || to < 0 || to >= ordered.length) return;
+    [ordered[from], ordered[to]] = [ordered[to], ordered[from]];
+    picked.clear();
+    for (const item of ordered) picked.add(item);
+    results.insertBefore(article, offset < 0 ? article.previousElementSibling : article.nextElementSibling.nextElementSibling);
+    updateOrderControls();
+    const button = article.querySelector(`[data-qb-move="${offset}"]:enabled`) ||
+      article.querySelector('[data-qb-move]:enabled');
+    button.focus();
+    orderStatus.textContent = T.print.moved.replace('{number}', to + 1).replace('{count}', ordered.length);
   }
 
   const canPrint = (count) => count > 0 && count <= printLimit;
@@ -198,6 +240,7 @@
     reviewPicked.setAttribute('aria-pressed', String(reviewing));
     status.hidden = reviewing;
     for (const input of results.querySelectorAll('[data-qb-pick]')) input.disabled = full && !input.checked;
+    updateOrderControls();
   }
 
   function sheetDefaults(questions) {
@@ -235,13 +278,11 @@
       configured = matching;
     }
     printDialog.querySelector('[data-qb-print-count]').textContent = countLabel(questions.length);
+    showPrintForm();
     printDialog.showModal();
   }
 
-  function printSheet(event) {
-    event.preventDefault();
-    const questions = sheetQuestions();
-    if (!questions.length || document.body.classList.contains('qb-printing')) return;
+  function makeSheet(questions) {
     const defaults = sheetDefaults(questions);
     const [title, time, purpose] = ['title', 'time', 'purpose']
       .map((name) => printFields.namedItem(name).value.trim() || defaults[name]);
@@ -278,10 +319,44 @@
       </div>
     </header>
     ${items}${solutions}`;
+    return sheet;
+  }
+
+  function showPrintForm() {
+    if (!preview) return;
+    preview.hidden = true;
+    previewContent.replaceChildren();
+    printForm.hidden = false;
+    printDialog.removeAttribute('data-qb-previewing');
+    printDialog.setAttribute('aria-labelledby', 'qb-print-title');
+    printDialog.scrollTop = 0;
+  }
+
+  function previewWorksheet(event) {
+    event.preventDefault();
+    const questions = sheetQuestions();
+    if (!questions.length || document.body.classList.contains('qb-printing')) return;
+    const sheet = makeSheet(questions);
+    if (!preview) {
+      printSheet(sheet);
+      return;
+    }
+    previewContent.replaceChildren(sheet);
+    printForm.hidden = true;
+    preview.hidden = false;
+    printDialog.setAttribute('data-qb-previewing', '');
+    printDialog.setAttribute('aria-labelledby', 'qb-preview-title');
+    previewContent.scrollTop = 0;
+    preview.querySelector('h2').focus();
+    drawMath(sheet);
+  }
+
+  function printSheet(sheet) {
+    if (!sheet || document.body.classList.contains('qb-printing')) return;
     printDialog.close();
     printButton.disabled = true;
     const previousTitle = document.title;
-    document.title = title;
+    document.title = sheet.querySelector('h1').textContent;
     document.body.append(sheet);
     document.body.classList.add('qb-printing');
     drawMath(sheet);
@@ -435,7 +510,13 @@
   });
   printButton?.addEventListener('click', openPrint);
   printDialog?.querySelector('[data-qb-print-cancel]').addEventListener('click', () => printDialog.close());
-  printForm?.addEventListener('submit', printSheet);
+  printDialog?.addEventListener('close', () => { if (!printDialog.open) showPrintForm(); });
+  printForm?.addEventListener('submit', previewWorksheet);
+  preview?.querySelector('[data-qb-preview-back]').addEventListener('click', () => {
+    showPrintForm();
+    printFields.namedItem('title').focus();
+  });
+  preview?.querySelector('[data-qb-preview-print]').addEventListener('click', () => printSheet(previewContent.firstElementChild));
   window.addEventListener('popstate', () => { if (bank) readFilters(); });
   results.addEventListener('toggle', (event) => {
     if (event.target.open && event.target.classList.contains('qb-solution')) drawMath(event.target);

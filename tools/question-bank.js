@@ -33,11 +33,14 @@ const questionBankText = {
       open: 'In phiếu / Lưu PDF', openAll: 'In tất cả / Lưu PDF',
       pick: 'Chọn vào phiếu', picked: 'Đã chọn {count}/{limit} câu',
       reviewPicked: 'Câu đã chọn', clearPicked: 'Bỏ chọn tất cả',
+      position: 'Vị trí {number}', moveUp: 'Đưa câu ở vị trí {number} lên', moveDown: 'Đưa câu ở vị trí {number} xuống',
+      moved: 'Đã chuyển câu tới vị trí {number}/{count}.',
       limit: 'Chọn tối đa {limit} câu từ kết quả để in phiếu.',
       full: 'Đã chọn đủ {limit} câu. Bỏ chọn một câu để thêm câu khác.',
       heading: 'Tạo phiếu ôn tập', title: 'Tên phiếu', time: 'Thời điểm luyện tập', purpose: 'Mục đích ôn tập',
       timeExample: 'Tuần ôn trước kiểm tra cuối học kì I',
       include: 'Kèm đáp án và lời giải', answersHeading: 'Đáp án và lời giải', cancel: 'Quay lại', submit: 'In hoặc lưu PDF',
+      preview: 'Xem trước phiếu', edit: 'Chỉnh sửa phiếu',
       defaultTitle: 'Phiếu ôn tập Toán', afterLesson: 'Sau khi học bài {lesson}', defaultTime: 'Trong buổi ôn tập',
       review: 'Củng cố kiến thức bài {lesson}', defaultPurpose: 'Ôn lại kiến thức qua các câu đã lọc',
       lessonCount: '{count} bài học', afterLessons: 'Sau khi học các bài đã chọn',
@@ -60,11 +63,14 @@ const questionBankText = {
       open: 'Print worksheet / Save PDF', openAll: 'Print all / Save PDF',
       pick: 'Add to worksheet', picked: '{count}/{limit} questions selected',
       reviewPicked: 'Selected questions', clearPicked: 'Deselect all',
+      position: 'Position {number}', moveUp: 'Move question at position {number} up', moveDown: 'Move question at position {number} down',
+      moved: 'Question moved to position {number} of {count}.',
       limit: 'Choose up to {limit} questions from the results to print.',
       full: 'You have selected {limit} questions. Deselect one to add another.',
       heading: 'Create a revision worksheet', title: 'Worksheet title', time: 'When to use it', purpose: 'Revision goal',
       timeExample: 'The week before the end-of-term test',
       include: 'Include answers and solutions', answersHeading: 'Answers and solutions', cancel: 'Back', submit: 'Print or save PDF',
+      preview: 'Preview worksheet', edit: 'Edit worksheet',
       defaultTitle: 'Maths revision worksheet', afterLesson: 'After the lesson on {lesson}', defaultTime: 'During a revision session',
       review: 'Consolidate understanding of {lesson}', defaultPurpose: 'Review the material in the filtered questions',
       lessonCount: '{count} lessons', afterLessons: 'After the selected lessons',
@@ -434,6 +440,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
       <button class="btn btn-ghost" type="button" data-qb-clear-picked hidden>${esc(T.print.clearPicked)}</button>
       <p class="qb-status" data-qb-print-limit hidden>${esc(T.print.limit.replace('{limit}', printLimit))}</p>
     </div>
+    <p class="sr" role="status" data-qb-order-status></p>
     <button class="btn btn-ghost" type="button" data-qb-retry hidden>${esc(T.retry)}</button>
     <div id="qb-results"></div>
     <button class="btn btn-ghost qb-more" type="button" data-qb-more aria-controls="qb-results" hidden>${esc(T.more)}</button>
@@ -447,9 +454,19 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
         <label class="qb-print-include"><input name="solutions" type="checkbox"> ${esc(T.print.include)}</label>
         <div class="qb-print-actions">
           <button class="btn btn-ghost" type="button" data-qb-print-cancel>${esc(T.print.cancel)}</button>
-          <button class="btn" type="submit">${esc(T.print.submit)}</button>
+          <button class="btn" type="submit">${esc(T.print.preview)}</button>
         </div>
       </form>
+      <section class="qb-preview" data-qb-preview hidden>
+        <header class="qb-preview-bar">
+          <h2 id="qb-preview-title" tabindex="-1">${esc(T.print.preview)}</h2>
+          <div class="qb-print-actions">
+            <button class="btn btn-ghost" type="button" data-qb-preview-back>${esc(T.print.edit)}</button>
+            <button class="btn" type="button" data-qb-preview-print>${esc(T.print.submit)}</button>
+          </div>
+        </header>
+        <div class="qb-preview-content" data-qb-preview-sheet tabindex="0" role="region" aria-labelledby="qb-preview-title"></div>
+      </section>
     </dialog>
   </section>`;
 }
