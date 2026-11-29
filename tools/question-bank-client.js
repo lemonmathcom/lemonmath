@@ -26,6 +26,7 @@
   const previewSubmit = printForm?.querySelector('button[type="submit"]');
   const preview = printDialog?.querySelector('[data-qb-preview]');
   const previewContent = preview?.querySelector('[data-qb-preview-sheet]');
+  const exportPairButton = preview?.querySelector('[data-qb-export-pdf-pair]');
   const studentView = root.querySelector('[data-qb-student-solutions]');
   const bankView = root.querySelector('[data-qb-bank-view]');
   const studentInfo = studentView?.querySelector('[data-qb-student-info]');
@@ -57,6 +58,7 @@
   const picked = new Set();
   let reviewing = false;
   let bank, matching, shown, configured, drag, activeDraft, pendingQr;
+  let previewedWorksheet, pendingPdf;
 
   const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -540,23 +542,28 @@
     return `${prefix}${suffix ? '-' + suffix : ''}.${extension}`;
   }
 
-  function downloadDraftAsset(url, filename) {
+  function downloadAsset(url, filename, panel) {
     const link = document.createElement('a');
     link.href = url;
     link.download = filename;
     link.hidden = true;
-    draftsDialog.append(link);
+    panel.append(link);
     link.click();
     link.remove();
+  }
+
+  function downloadFile(file, filename, panel) {
+    const url = URL.createObjectURL(file);
+    downloadAsset(url, filename, panel);
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
   }
 
   function exportDraft(id) {
     const draft = getSavedDraft(id);
     if (!draft) return;
     const file = JSON.stringify(draftPayload(draft), null, 2) + '\n';
-    const url = URL.createObjectURL(new Blob([file], { type: 'application/json;charset=utf-8' }));
-    downloadDraftAsset(url, draftFilename(draft, 'lemonmath-phieu-nhap', 'json'));
-    setTimeout(() => URL.revokeObjectURL(url), 30000);
+    downloadFile(new Blob([file], { type: 'application/json;charset=utf-8' }),
+      draftFilename(draft, 'lemonmath-phieu-nhap', 'json'), draftsDialog);
     draftFeedback(draftsDialog, T.draft.exported);
   }
 
@@ -635,7 +642,7 @@
         draftFeedback(draftsDialog, T.draft.qrTooLarge);
         return;
       }
-      downloadDraftAsset(qr.png, draftFilename(draft, 'lemonmath-qr-phieu-nhap', 'png'));
+      downloadAsset(qr.png, draftFilename(draft, 'lemonmath-qr-phieu-nhap', 'png'), draftsDialog);
       draftFeedback(draftsDialog, T.draft.qrReady);
     } catch {
       draftFeedback(draftsDialog, T.draft.qrError);
@@ -899,6 +906,30 @@
     draftFeedback(printForm, '');
   }
 
+  async function worksheetQrFigure(draft, hash) {
+    const qr = await draftQr(draft, hash);
+    if (!qr) return null;
+    const image = new Image();
+    image.alt = '';
+    image.src = qr.png;
+    await image.decode();
+    // Give dense codes more room on paper while keeping a quiet margin around each code.
+    image.style.width = Math.max(36, image.naturalWidth / qrScale * 0.46) + 'mm';
+    const figure = document.createElement('figure');
+    figure.className = 'qb-sheet-qr';
+    const caption = document.createElement('figcaption');
+    if (hash === studentHash) {
+      const link = document.createElement('a');
+      link.href = qr.url;
+      link.textContent = T.student.qrCaption;
+      caption.append(link);
+    } else {
+      caption.textContent = T.print.qrCaption;
+    }
+    figure.append(image, caption);
+    return figure;
+  }
+
   async function appendWorksheetQr(sheet, draft, hash) {
     if (!validDraft(draft) || !draftQuestions(draft)) {
       draftFeedback(printForm, T.draft.qrError);
@@ -911,29 +942,8 @@
     let figure;
     let error = T.draft.qrError;
     try {
-      const qr = await draftQr(draft, hash);
-      if (qr) {
-        const image = new Image();
-        image.alt = '';
-        image.src = qr.png;
-        await image.decode();
-        // Give dense codes more room on paper while keeping a quiet margin around each code.
-        image.style.width = Math.max(36, image.naturalWidth / qrScale * 0.46) + 'mm';
-        figure = document.createElement('figure');
-        figure.className = 'qb-sheet-qr';
-        const caption = document.createElement('figcaption');
-        if (hash === studentHash) {
-          const link = document.createElement('a');
-          link.href = qr.url;
-          link.textContent = T.student.qrCaption;
-          caption.append(link);
-        } else {
-          caption.textContent = T.print.qrCaption;
-        }
-        figure.append(image, caption);
-      } else {
-        error = T.print.qrTooLarge;
-      }
+      figure = await worksheetQrFigure(draft, hash);
+      if (!figure) error = T.print.qrTooLarge;
     } catch {
       // Keep the form open when generating the requested QR code fails.
     }
@@ -950,6 +960,8 @@
 
   function showPrintForm() {
     cancelQrPreview();
+    pendingPdf?.abort();
+    previewedWorksheet = null;
     draftFeedback(printForm, '');
     draftFeedback(preview, '');
     if (!preview) return;
@@ -973,6 +985,7 @@
       printSheet(sheet);
       return;
     }
+    previewedWorksheet = { questions, draft };
     previewContent.replaceChildren(sheet);
     printForm.hidden = true;
     preview.hidden = false;
@@ -981,6 +994,50 @@
     previewContent.scrollTop = 0;
     preview.querySelector('h2').focus();
     drawMath(sheet);
+  }
+
+  async function exportWorksheetPair() {
+    if (!previewedWorksheet || pendingPdf) return;
+    const { questions, draft } = previewedWorksheet;
+    if (!validDraft(draft) || !draftQuestions(draft)) {
+      draftFeedback(preview, T.draft.qrError);
+      return;
+    }
+    const run = new AbortController();
+    pendingPdf = run;
+    exportPairButton.disabled = true;
+    draftFeedback(preview, T.print.exportPreparing);
+    try {
+      const qr = await worksheetQrFigure({ ...draft, solutions: false }, studentHash);
+      run.signal.throwIfAborted();
+      if (!qr) {
+        draftFeedback(preview, T.print.exportQrTooLarge);
+        return;
+      }
+      const moduleUrl = new URL('question-bank-pdf.js', new URL(root.dataset.questionBank, location.href));
+      const { worksheetPdfPair } = await import(moduleUrl.href);
+      run.signal.throwIfAborted();
+      const file = await worksheetPdfPair({
+        sheet: makeSheet(questions, { ...draft, solutions: true }),
+        qr, title: draft.title, styleMath: drawMath, signal: run.signal, imageProxy: root.dataset.pdfImageProxy,
+        names: {
+          student: draftFilename(draft, 'lemonmath-hoc-sinh', 'pdf'),
+          teacher: draftFilename(draft, 'lemonmath-giao-vien', 'pdf')
+        },
+        onStage: (stage) => draftFeedback(preview, stage === 'questions' ? T.print.exportQuestions : T.print.exportAnswers)
+      });
+      run.signal.throwIfAborted();
+      downloadFile(file, draftFilename(draft, 'lemonmath-hai-ban', 'zip'), preview);
+      draftFeedback(preview, T.print.exportDone);
+    } catch (error) {
+      if (!run.signal.aborted) {
+        console.error('Worksheet PDF export failed', error);
+        draftFeedback(preview, T.print.exportError);
+      }
+    } finally {
+      pendingPdf = null;
+      exportPairButton.disabled = false;
+    }
   }
 
   function printSheet(sheet) {
@@ -1207,6 +1264,7 @@
     printFields.namedItem('title').focus();
   });
   preview?.querySelector('[data-qb-preview-print]').addEventListener('click', () => printSheet(previewContent.firstElementChild));
+  exportPairButton?.addEventListener('click', exportWorksheetPair);
   window.addEventListener('popstate', () => {
     if (bank && !form.hidden && !location.hash.startsWith(studentHash)) readFilters();
   });

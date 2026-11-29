@@ -561,7 +561,8 @@ function questionBankPage(lang, bank) {
   const T = UI[lang], Q = questionBankText[lang], d = questionBankDir(lang), alt = questionBankDir(other(lang));
   const library = relDir(d, libraryDir(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + library + '">' + esc(libraryText[lang].nav) + '</a></nav>\n' +
-    renderQuestionBank(lang, bank, relFile(d, 'assets/question-bank-data.json'), library);
+    renderQuestionBank(lang, bank, relFile(d, 'assets/question-bank-data.json'), library,
+      API_URL && API_URL + '/v1/worksheet-image');
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(Q.title), description: Q.lead(Object.keys(bank.papers).length), body, wide: true, level: 'middle', math: true,
     scripts: ['assets/katex/katex.min.js', 'assets/question-bank.js'], styles: ['assets/question-bank.css'],

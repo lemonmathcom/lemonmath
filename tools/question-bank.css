@@ -329,6 +329,8 @@
   font: 11.5pt/1.44 var(--font);
   overflow-wrap: anywhere;
 }
+.qb-pdf-render { position: fixed; top: 0; left: -10000px; pointer-events: none; }
+.qb-pdf-render .qb-print { display: flow-root; background: #fff; }
 .qb-print :is(h1, h2, h3, a, p, td, th) { color: inherit; }
 .qb-print h1 { margin: 3mm 0; font-size: 19pt; line-height: 1.2; }
 .qb-print h2 { margin: 0; font-size: 12pt; line-height: 1.3; }

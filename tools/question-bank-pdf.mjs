@@ -1,0 +1,161 @@
+import html2canvas from 'html2canvas-pro';
+import { jsPDF } from 'jspdf';
+import { zipSync } from 'fflate';
+
+const mmPerPixel = 25.4 / 96;
+const margin = { top: 14, side: 14, bottom: 16 };
+const contentWidth = 210 - 2 * margin.side;
+const contentHeight = 297 - margin.top - margin.bottom;
+
+async function prepareSheet(sheet, styleMath, imageProxy, imageBlobs, signal) {
+  styleMath(sheet);
+  const images = [...sheet.querySelectorAll('img')];
+  const requestSignal = AbortSignal.any?.([signal, AbortSignal.timeout(25000)]) || signal;
+  const loads = images.map(async (image) => {
+    image.loading = 'eager';
+    const url = new URL(image.currentSrc || image.src);
+    if (url.protocol === 'https:' && url.origin !== location.origin) {
+      const key = url.href;
+      if (!imageBlobs.has(key)) {
+        const asset = url.origin === 'https://tai-lieu.lemonmath.com' && imageProxy ?
+          new URL(imageProxy, document.baseURI) : url;
+        if (asset !== url) asset.searchParams.set('path', url.pathname);
+        imageBlobs.set(key, fetch(asset, { credentials: 'omit', signal: requestSignal }).then(async (response) => {
+          if (!response.ok) throw new Error('Could not load a worksheet image');
+          return URL.createObjectURL(await response.blob());
+        }));
+      }
+      image.removeAttribute('srcset');
+      image.src = await imageBlobs.get(key);
+    }
+    await image.decode();
+  });
+  sheet.getBoundingClientRect();
+  await Promise.all([document.fonts.ready, ...loads]);
+  signal.throwIfAborted();
+}
+
+function pdfFile(title) {
+  const pdf = new jsPDF({ unit: 'mm', format: 'a4', compress: true });
+  pdf.setProperties({ title });
+  return { pdf, pages: 0 };
+}
+
+function elementBox(rect, page, factor) {
+  const unit = mmPerPixel * factor;
+  return {
+    x: margin.side + (contentWidth * (1 - factor)) / 2 + (rect.left - page.left) * unit,
+    y: margin.top + (rect.top - page.top) * unit,
+    width: rect.width * unit,
+    height: rect.height * unit
+  };
+}
+
+async function capturePage(page, stage, signal) {
+  signal.throwIfAborted();
+  const box = page.getBoundingClientRect();
+  const height = Math.ceil(box.height);
+  // Keep an oversized question together and fit it to the available paper.
+  const factor = Math.min(1, contentHeight / (height * mmPerPixel));
+  const width = Math.ceil(box.width);
+  const links = [...page.querySelectorAll('a[href]')].flatMap((anchor) =>
+    [...anchor.getClientRects()].map((rect) => ({ ...elementBox(rect, box, factor), url: anchor.href }))
+  );
+  const qr = page.querySelector('.qb-sheet-qr img');
+  const canvas = await html2canvas(page, {
+    backgroundColor: '#fff', scale: 2 * factor, width, height,
+    logging: false, useCORS: true, imageTimeout: 20000,
+    ignoreElements: (element) => element.parentElement === document.body && element !== stage
+  });
+  try {
+    signal.throwIfAborted();
+    const image = canvas.toDataURL('image/jpeg', .96);
+    if (!image.startsWith('data:image/jpeg;')) throw new Error('Could not render the page');
+    return {
+      image, ...elementBox({ left: box.left, top: box.top, width, height }, box, factor),
+      links, qr: qr && { ...elementBox(qr.getBoundingClientRect(), box, factor), src: qr.src }
+    };
+  } finally {
+    canvas.width = 0;
+    canvas.height = 0;
+  }
+}
+
+function writePage(file, shot) {
+  const { pdf } = file;
+  if (file.pages) pdf.addPage();
+  file.pages += 1;
+  pdf.addImage(shot.image, 'JPEG', shot.x, shot.y, shot.width, shot.height);
+  if (shot.qr) {
+    const { src, x, y, width, height } = shot.qr;
+    pdf.addImage(src, 'PNG', x, y, width, height);
+  }
+  for (const { x, y, width, height, url } of shot.links) pdf.link(x, y, width, height, { url });
+}
+
+const pageIsFull = (page) => Math.ceil(page.getBoundingClientRect().height) * mmPerPixel > contentHeight;
+
+async function fillPages(page, blocks, flush) {
+  for (const block of blocks) {
+    page.append(block);
+    if (page.childElementCount > 1 && pageIsFull(page)) {
+      block.remove();
+      await flush();
+      page.replaceChildren(block);
+    }
+  }
+}
+
+export async function worksheetPdfPair({ sheet, qr, title, names, styleMath, signal, imageProxy, onStage }) {
+  const stage = document.createElement('div');
+  stage.className = 'qb-pdf-render';
+  stage.setAttribute('aria-hidden', 'true');
+  stage.inert = true;
+  const page = document.createElement('section');
+  page.className = 'qb-print';
+  page.style.width = contentWidth + 'mm';
+  sheet.style.width = page.style.width;
+  stage.append(sheet);
+  document.body.append(stage);
+  const imageBlobs = new Map();
+  try {
+    sheet.append(qr);
+    await prepareSheet(sheet, styleMath, imageProxy, imageBlobs, signal);
+    qr.remove();
+    const solutions = sheet.querySelector('.qb-sheet-solutions');
+    const questions = [...sheet.children].filter((block) => block !== solutions);
+    const [heading, first, ...answers] = solutions.children;
+    solutions.replaceChildren(heading, first);
+    stage.replaceChildren(page);
+    const student = pdfFile(title);
+    const teacher = pdfFile(title);
+    onStage('questions');
+    await fillPages(page, questions, async () => {
+      const shot = await capturePage(page, stage, signal);
+      writePage(student, shot);
+      writePage(teacher, shot);
+    });
+    const lastQuestions = await capturePage(page, stage, signal);
+    writePage(teacher, lastQuestions);
+    page.append(qr);
+    if (pageIsFull(page)) {
+      writePage(student, lastQuestions);
+      page.replaceChildren(qr);
+    }
+    writePage(student, await capturePage(page, stage, signal));
+    onStage('answers');
+    page.replaceChildren();
+    const finishAnswers = async () => writePage(teacher, await capturePage(page, stage, signal));
+    await fillPages(page, [solutions, ...answers], finishAnswers);
+    await finishAnswers();
+
+    const files = {
+      [names.student]: new Uint8Array(student.pdf.output('arraybuffer')),
+      [names.teacher]: new Uint8Array(teacher.pdf.output('arraybuffer'))
+    };
+    return new Blob([zipSync(files, { level: 0 })], { type: 'application/zip' });
+  } finally {
+    stage.remove();
+    for (const url of imageBlobs.values()) url.then((address) => URL.revokeObjectURL(address), () => {});
+  }
+}
