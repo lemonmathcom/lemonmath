@@ -23,6 +23,7 @@
   const printDialog = root.querySelector('.qb-print-dialog');
   const printForm = printDialog?.querySelector('form');
   const printFields = printForm?.elements;
+  const previewSubmit = printForm?.querySelector('button[type="submit"]');
   const preview = printDialog?.querySelector('[data-qb-preview]');
   const previewContent = preview?.querySelector('[data-qb-preview-sheet]');
   const draftsDialog = root.querySelector('.qb-drafts-dialog');
@@ -43,10 +44,11 @@
   const compressedShare = 'z1.';
   const qrMediumCapacity = 2331;
   const qrLowCapacity = 2953;
+  const qrScale = 8;
   const sheetFields = ['title', 'time', 'purpose'];
   const picked = new Set();
   let reviewing = false;
-  let bank, matching, shown, configured, drag, activeDraft;
+  let bank, matching, shown, configured, drag, activeDraft, pendingQr;
 
   const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -400,6 +402,7 @@
   function fillWorksheet(info) {
     for (const name of sheetFields) printFields.namedItem(name).value = info[name];
     printFields.solutions.checked = Boolean(info.solutions);
+    if (printFields.shareQr) printFields.shareQr.checked = false;
   }
 
   function saveDraft(event) {
@@ -583,6 +586,17 @@
     }
   }
 
+  async function draftQrImage(draft) {
+    const url = await qrShareLink(draft);
+    if (url.length > qrLowCapacity) return null;
+    const moduleUrl = new URL('question-bank-qr.js', new URL(root.dataset.questionBank, location.href));
+    const { default: QRCode } = await import(moduleUrl.href);
+    const level = url.length <= qrMediumCapacity ? 'M' : 'L';
+    return QRCode.toDataURL([{ data: url, mode: 'byte' }], {
+      errorCorrectionLevel: level, margin: 4, scale: qrScale
+    });
+  }
+
   async function downloadDraftQr(button) {
     const draft = getSavedDraft(button.dataset.qbDraftQr);
     if (!draft) return;
@@ -593,19 +607,12 @@
     button.disabled = true;
     draftFeedback(draftsDialog, T.draft.qrCreating);
     try {
-      const url = await qrShareLink(draft);
+      const png = await draftQrImage(draft);
       if (!draftsDialog.open) return;
-      if (url.length > qrLowCapacity) {
+      if (!png) {
         draftFeedback(draftsDialog, T.draft.qrTooLarge);
         return;
       }
-      const moduleUrl = new URL('question-bank-qr.js', new URL(root.dataset.questionBank, location.href));
-      const { default: QRCode } = await import(moduleUrl.href);
-      const level = url.length <= qrMediumCapacity ? 'M' : 'L';
-      const png = await QRCode.toDataURL([{ data: url, mode: 'byte' }], {
-        errorCorrectionLevel: level, margin: 4, scale: 8
-      });
-      if (!draftsDialog.open) return;
       downloadDraftAsset(png, draftFilename(draft, 'lemonmath-qr-phieu-nhap', 'png'));
       draftFeedback(draftsDialog, T.draft.qrReady);
     } catch {
@@ -768,12 +775,16 @@
     printDialog.showModal();
   }
 
-  function makeSheet(questions) {
+  function worksheetSnapshot(questions) {
     const defaults = sheetDefaults(questions);
+    const info = Object.fromEntries(sheetFields.map((name) =>
+      [name, printFields.namedItem(name).value.trim() || defaults[name]]));
+    return { ...info, questions: questions.map(questionKey), solutions: printFields.solutions.checked };
+  }
+
+  function makeSheet(questions, { title, time, purpose, solutions: includeSolutions }) {
     const source = new URL(location.href);
     if (source.hash.startsWith(shareHash)) source.hash = '';
-    const [title, time, purpose] = sheetFields
-      .map((name) => printFields.namedItem(name).value.trim() || defaults[name]);
     const items = questions.map((question, i) => `<article class="qb-sheet-question">
       <div class="qb-sheet-label">
         <h2>${esc(T.print.question)} ${i + 1} · ${esc(T.types[question.type])}</h2>
@@ -783,7 +794,7 @@
       ${question.type === 'sa' ? '<div class="qb-sheet-short-line" aria-hidden="true"></div>' : ''}
       ${question.type === 'tl' ? '<div class="qb-sheet-writing-lines" aria-hidden="true"><i></i><i></i></div>' : ''}
     </article>`).join('');
-    const solutions = printFields.solutions.checked ? `<section class="qb-sheet-solutions">
+    const solutions = includeSolutions ? `<section class="qb-sheet-solutions">
       <h2>${esc(T.print.answersHeading)}</h2>
       ${questions.map((question, i) => `<article class="qb-sheet-answer">
         <h3>${esc(T.print.question)} ${i + 1}</h3>
@@ -810,7 +821,57 @@
     return sheet;
   }
 
+  function cancelQrPreview() {
+    if (!pendingQr) return;
+    pendingQr = null;
+    previewSubmit.disabled = false;
+    draftFeedback(printForm, '');
+  }
+
+  async function appendWorksheetQr(sheet, draft) {
+    if (!validDraft(draft) || !draftQuestions(draft)) {
+      draftFeedback(printForm, T.draft.qrError);
+      return false;
+    }
+    const request = Symbol();
+    pendingQr = request;
+    previewSubmit.disabled = true;
+    draftFeedback(printForm, T.draft.qrCreating);
+    let figure;
+    let error = T.draft.qrError;
+    try {
+      const png = await draftQrImage(draft);
+      if (png) {
+        const image = new Image();
+        image.alt = '';
+        image.src = png;
+        await image.decode();
+        // Give dense codes more room on paper while keeping a quiet margin around each code.
+        image.style.width = Math.max(36, image.naturalWidth / qrScale * 0.46) + 'mm';
+        figure = document.createElement('figure');
+        figure.className = 'qb-sheet-qr';
+        const caption = document.createElement('figcaption');
+        caption.textContent = T.print.qrCaption;
+        figure.append(image, caption);
+      } else {
+        error = T.print.qrTooLarge;
+      }
+    } catch {
+      // Keep the form open when generating the requested QR code fails.
+    }
+    if (pendingQr !== request) return false;
+    cancelQrPreview();
+    if (!printDialog.open) return false;
+    if (!figure) {
+      draftFeedback(printForm, error);
+      return false;
+    }
+    sheet.append(figure);
+    return true;
+  }
+
   function showPrintForm() {
+    cancelQrPreview();
     draftFeedback(printForm, '');
     draftFeedback(preview, '');
     if (!preview) return;
@@ -822,11 +883,13 @@
     printDialog.scrollTop = 0;
   }
 
-  function previewWorksheet(event) {
+  async function previewWorksheet(event) {
     event.preventDefault();
     const questions = sheetQuestions();
-    if (!questions.length || document.body.classList.contains('qb-printing')) return;
-    const sheet = makeSheet(questions);
+    if (pendingQr || !questions.length || document.body.classList.contains('qb-printing')) return;
+    const draft = worksheetSnapshot(questions);
+    const sheet = makeSheet(questions, draft);
+    if (printFields.shareQr?.checked && !(await appendWorksheetQr(sheet, draft))) return;
     if (!preview) {
       printSheet(sheet);
       return;
@@ -1021,6 +1084,7 @@
   }
   printDialog?.querySelector('[data-qb-print-cancel]').addEventListener('click', () => printDialog.close());
   printDialog?.addEventListener('close', () => { if (!printDialog.open) showPrintForm(); });
+  printForm?.addEventListener('input', cancelQrPreview);
   printForm?.addEventListener('submit', previewWorksheet);
   preview?.querySelector('[data-qb-preview-back]').addEventListener('click', () => {
     showPrintForm();

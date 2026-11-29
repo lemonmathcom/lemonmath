@@ -67,6 +67,8 @@ const questionBankText = {
       heading: 'Tạo phiếu ôn tập', title: 'Tên phiếu', time: 'Thời điểm luyện tập', purpose: 'Mục đích ôn tập',
       timeExample: 'Tuần ôn trước kiểm tra cuối học kì I',
       include: 'Kèm đáp án và lời giải', answersHeading: 'Đáp án và lời giải', cancel: 'Quay lại', submit: 'In hoặc lưu PDF',
+      includeQr: 'Chèn mã QR chia sẻ ở cuối phiếu', qrCaption: 'Quét mã QR để mở lại phiếu trên Lemonmath',
+      qrTooLarge: 'Phiếu này vượt dung lượng một mã QR. Hãy rút ngắn thông tin phiếu hoặc bỏ chọn chèn mã để tiếp tục.',
       preview: 'Xem trước phiếu', edit: 'Chỉnh sửa phiếu',
       defaultTitle: 'Phiếu ôn tập Toán', afterLesson: 'Sau khi học bài {lesson}', defaultTime: 'Trong buổi ôn tập',
       review: 'Củng cố kiến thức bài {lesson}', defaultPurpose: 'Ôn lại kiến thức qua các câu đã lọc',
@@ -123,6 +125,8 @@ const questionBankText = {
       heading: 'Create a revision worksheet', title: 'Worksheet title', time: 'When to use it', purpose: 'Revision goal',
       timeExample: 'The week before the end-of-term test',
       include: 'Include answers and solutions', answersHeading: 'Answers and solutions', cancel: 'Back', submit: 'Print or save PDF',
+      includeQr: 'Add a sharing QR code at the end', qrCaption: 'Scan the QR code to reopen this worksheet on Lemonmath',
+      qrTooLarge: 'This worksheet exceeds the capacity of one QR code. Shorten its details or clear the QR option to continue.',
       preview: 'Preview worksheet', edit: 'Edit worksheet',
       defaultTitle: 'Maths revision worksheet', afterLesson: 'After the lesson on {lesson}', defaultTime: 'During a revision session',
       review: 'Consolidate understanding of {lesson}', defaultPurpose: 'Review the material in the filtered questions',
@@ -511,6 +515,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
         <label>${esc(T.print.time)} <input name="time" type="text" maxlength="180" placeholder="${esc(T.print.timeExample)}" required></label>
         <label>${esc(T.print.purpose)} <input name="purpose" type="text" maxlength="220" required></label>
         <label class="qb-print-include"><input name="solutions" type="checkbox"> ${esc(T.print.include)}</label>
+        <label class="qb-print-include"><input name="shareQr" type="checkbox"> ${esc(T.print.includeQr)}</label>
         <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
         <div class="qb-print-actions">
           <button class="btn btn-ghost" type="button" data-qb-print-cancel>${esc(T.print.cancel)}</button>
