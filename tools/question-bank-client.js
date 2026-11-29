@@ -14,11 +14,16 @@
   const retry = root.querySelector('[data-qb-retry]');
   const printButton = root.querySelector('[data-qb-print]');
   const printHint = root.querySelector('[data-qb-print-limit]');
+  const pickedCount = root.querySelector('[data-qb-picked-count]');
+  const reviewPicked = root.querySelector('[data-qb-review-picked]');
+  const clearPicked = root.querySelector('[data-qb-clear-picked]');
   const printDialog = root.querySelector('.qb-print-dialog');
   const printForm = printDialog?.querySelector('form');
   const printFields = printForm?.elements;
   const printLimit = Number(root.dataset.printLimit);
   const pageSize = 20;
+  const picked = new Set();
+  let reviewing = false;
   let bank, matching, shown, configured;
 
   const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -124,7 +129,14 @@
     article.className = 'card qb-card';
     article.setAttribute('aria-labelledby', headingId);
     article.dataset.question = headingId;
-    article.innerHTML = `<div class="qb-meta"><span>${esc(T.grade)} ${grade}</span><span>${esc(T.types[type])}</span></div>
+    const pick = pickedCount ? `<label class="qb-pick">
+      <input type="checkbox" data-qb-pick aria-label="${esc(T.print.pick + ' · ' + title)}">
+      <span>${esc(T.print.pick)}</span>
+    </label>` : '';
+    article.innerHTML = `<div class="qb-card-head">
+      <div class="qb-meta"><span>${esc(T.grade)} ${grade}</span><span>${esc(T.types[type])}</span></div>
+      ${pick}
+      </div>
       <h2 id="${headingId}" lang="vi">${esc(title)}</h2>
       <div class="qb-prompt prose" lang="vi">${prompt}${choices(question)}</div>
       <ul class="qb-tags" aria-label="${esc(T.lesson)}">${classification}</ul>
@@ -134,18 +146,74 @@
           <h3>${esc(T.solution)}</h3><div lang="vi">${explanation}</div></div>
       </details>
       <p class="qb-source"><a href="${esc(sourceUrl(question))}">${esc(sourceLabel)}</a><span lang="vi">${esc(originalSource || bank.papers[code])}</span></p>`;
+    if (pickedCount) {
+      const input = article.querySelector('[data-qb-pick]');
+      input.checked = picked.has(question);
+      input.addEventListener('change', () => {
+        if (!input.checked) picked.delete(question);
+        else if (picked.size < printLimit) picked.add(question);
+        input.checked = picked.has(question);
+        configured = null;
+        if (reviewing && !input.checked) {
+          const adjacent = article.nextElementSibling || article.previousElementSibling;
+          if (adjacent) {
+            article.remove();
+            adjacent.querySelector('[data-qb-pick]').focus();
+          } else {
+            reviewing = false;
+            renderResults();
+            focusResults();
+            return;
+          }
+        }
+        updateWorksheetControls();
+      });
+    }
     return article;
   }
 
-  function sheetDefaults() {
-    const subjects = filterValues(lesson).map((key) => bank.lessons[key].title[lang]);
+  const canPrint = (count) => count > 0 && count <= printLimit;
+  const countLabel = (count) => T.count.replace('{count}', count);
+
+  function sheetQuestions() {
+    if (!canPrint(picked.size || matching.length)) return [];
+    return picked.size ? [...picked] : matching.map(({ question }) => question);
+  }
+
+  function updateWorksheetControls() {
+    const count = picked.size;
+    const full = count === printLimit;
+    if (printButton) {
+      printButton.hidden = !canPrint(count || matching.length);
+      printButton.textContent = count ? T.print.open : (T.print.openAll || T.print.open);
+    }
+    if (printHint) {
+      printHint.hidden = !full && (count > 0 || matching.length <= printLimit);
+      printHint.textContent = (full ? T.print.full : T.print.limit).replace('{limit}', printLimit);
+    }
+    if (!pickedCount) return;
+    pickedCount.hidden = !count && !matching.length;
+    pickedCount.textContent = T.print.picked.replace('{count}', count).replace('{limit}', printLimit);
+    reviewPicked.hidden = clearPicked.hidden = count === 0;
+    reviewPicked.setAttribute('aria-pressed', String(reviewing));
+    status.hidden = reviewing;
+    for (const input of results.querySelectorAll('[data-qb-pick]')) input.disabled = full && !input.checked;
+  }
+
+  function sheetDefaults(questions) {
+    const lessonKeys = new Set(filterValues(lesson));
+    const includesAll = questions.every(({ tags }) => tags.some((tag) => lessonKeys.has(tag.lesson)));
+    const subjects = includesAll ? [...lessonKeys]
+      .filter((key) => questions.some(({ tags }) => tags.some((tag) => tag.lesson === key)))
+      .map((key) => bank.lessons[key].title[lang]) : [];
     const lessonList = subjects.join(' / ');
     const subject = lessonList.length <= 115 ? lessonList : T.print.lessonCount.replace('{count}', subjects.length);
-    const grades = new Set(matching.map(({ question }) => question.grade));
-    const gradeName = grades.size === 1 ? `${T.grade} ${matching[0].question.grade}` : '';
-    const kinds = filterValues(type);
-    const levels = filterValues(level);
-    const focus = subject || (kinds.length === 1 ? T.types[kinds[0]] : '') ||
+    const grades = new Set(questions.map((question) => question.grade));
+    const gradeName = grades.size === 1 ? `${T.grade} ${questions[0].grade}` : '';
+    const kinds = new Set(questions.map((question) => question.type));
+    const levels = filterValues(level).filter((key) => questions.every(({ tags }) =>
+      tags.some((tag) => tag.levels.includes(key))));
+    const focus = subject || (kinds.size === 1 ? T.types[questions[0].type] : '') ||
       (levels.length === 1 ? T.levels[levels[0]] : '');
     const oneLesson = subjects.length === 1;
     return {
@@ -158,23 +226,25 @@
   }
 
   function openPrint() {
+    const questions = sheetQuestions();
+    if (!questions.length) return;
     if (configured !== matching) {
-      const defaults = sheetDefaults();
+      const defaults = sheetDefaults(questions);
       for (const [name, value] of Object.entries(defaults)) printFields.namedItem(name).value = value;
       printFields.solutions.checked = false;
       configured = matching;
     }
-    printDialog.querySelector('[data-qb-print-count]').textContent = status.textContent;
+    printDialog.querySelector('[data-qb-print-count]').textContent = countLabel(questions.length);
     printDialog.showModal();
   }
 
   function printSheet(event) {
     event.preventDefault();
-    if (!matching.length || matching.length > printLimit || document.body.classList.contains('qb-printing')) return;
-    const defaults = sheetDefaults();
+    const questions = sheetQuestions();
+    if (!questions.length || document.body.classList.contains('qb-printing')) return;
+    const defaults = sheetDefaults(questions);
     const [title, time, purpose] = ['title', 'time', 'purpose']
       .map((name) => printFields.namedItem(name).value.trim() || defaults[name]);
-    const questions = matching.map(({ question }) => question);
     const items = questions.map((question, i) => `<article class="qb-sheet-question">
       <div class="qb-sheet-label">
         <h2>${esc(T.print.question)} ${i + 1} · ${esc(T.types[question.type])}</h2>
@@ -197,7 +267,7 @@
     const sheet = document.createElement('section');
     sheet.className = 'qb-print';
     sheet.innerHTML = `<header class="qb-sheet-head">
-      <div class="qb-sheet-brand"><a href="${esc(location.href)}">Lemonmath</a><span>${esc(status.textContent)}</span></div>
+      <div class="qb-sheet-brand"><a href="${esc(location.href)}">Lemonmath</a><span>${esc(countLabel(questions.length))}</span></div>
       <h1>${esc(title)}</h1>
       <dl>
         <div><dt>${esc(T.print.time)}</dt><dd>${esc(time)}</dd></div>
@@ -225,12 +295,24 @@
   }
 
   function addPage() {
+    const rows = reviewing ? [...picked].map((question) => ({ question, tags: question.tags })) : matching;
     const page = document.createDocumentFragment();
-    for (const { question, tags } of matching.slice(shown, shown + pageSize)) page.append(card(question, tags));
+    for (const { question, tags } of rows.slice(shown, reviewing ? rows.length : shown + pageSize)) page.append(card(question, tags));
     shown += page.childElementCount;
     drawMath(page);
     results.append(page);
-    more.hidden = shown >= matching.length;
+    more.hidden = shown >= rows.length;
+    updateWorksheetControls();
+  }
+
+  function renderResults() {
+    shown = 0;
+    results.replaceChildren();
+    addPage();
+  }
+
+  function focusResults() {
+    (results.querySelector('[data-qb-pick]') || grade).focus();
   }
 
   function listQuestions() {
@@ -245,14 +327,11 @@
         (!levels.size || tag.levels.some((key) => levels.has(key))));
       if (tags.length) matching.push({ question, tags });
     }
-    shown = 0;
-    results.replaceChildren();
-    status.textContent = matching.length ? T.count.replace('{count}', matching.length) : T.empty;
-    if (printButton) printButton.hidden = !matching.length || matching.length > printLimit;
-    if (printHint) printHint.hidden = matching.length <= printLimit;
+    reviewing = false;
+    status.textContent = matching.length ? countLabel(matching.length) : T.empty;
     clear.disabled = !grade.value && !lessons.size && !types.size && !levels.size;
     multiFilters.forEach(summarize);
-    addPage();
+    renderResults();
   }
 
   function setLessonOptions(values) {
@@ -337,6 +416,23 @@
   });
   more.addEventListener('click', addPage);
   retry.addEventListener('click', loadBank);
+  reviewPicked?.addEventListener('click', () => {
+    reviewing = !reviewing;
+    renderResults();
+    results.scrollIntoView({ block: 'start' });
+  });
+  clearPicked?.addEventListener('click', () => {
+    picked.clear();
+    configured = null;
+    if (reviewing) {
+      reviewing = false;
+      renderResults();
+    } else {
+      for (const input of results.querySelectorAll('[data-qb-pick]:checked')) input.checked = false;
+      updateWorksheetControls();
+    }
+    focusResults();
+  });
   printButton?.addEventListener('click', openPrint);
   printDialog?.querySelector('[data-qb-print-cancel]').addEventListener('click', () => printDialog.close());
   printForm?.addEventListener('submit', printSheet);

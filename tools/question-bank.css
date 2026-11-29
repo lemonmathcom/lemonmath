@@ -61,11 +61,20 @@
 .qb-filters .btn { justify-self: start; min-height: 44px; padding: 7px 13px; font-size: .9rem; }
 .qb-filters .btn:disabled { box-shadow: none; color: var(--muted); cursor: default; transform: none; }
 .qb-status { color: var(--muted); font-size: .95rem; font-weight: 700; margin: 12px 0; }
-.qb-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 8px 0 12px; }
+.qb-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 8px 0 12px; }
 .qb-toolbar [hidden] { display: none; }
-.qb-toolbar [data-qb-print-limit] { font-weight: 600; }
+.qb-toolbar .qb-status, .qb-pick-count { margin: 0; }
+.qb-pick-count { font-size: .95rem; font-weight: 800; }
+.qb-toolbar .btn { min-height: 40px; padding: 6px 12px; font-size: .9rem; }
+.qb-toolbar .btn[aria-pressed="true"] { background: var(--surface2); }
+.qb-toolbar [data-qb-print-limit] { flex: 1 0 100%; font-weight: 600; }
 .qb-card { align-items: stretch; min-width: 0; gap: 12px; margin: 0 0 16px; }
 .qb-card h2 { margin: 0; font-size: 1.19rem; }
+.qb-card-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; }
+.qb-pick { display: inline-flex; align-items: center; min-height: 44px; gap: 7px; padding: 3px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); font-size: .9rem; font-weight: 700; cursor: pointer; }
+.qb-pick input { width: 17px; height: 17px; margin: 0; accent-color: var(--lvl); }
+.qb-pick:focus-within, .qb-pick:has(input:checked) { background: var(--surface2); }
+.qb-pick:has(input:disabled) { color: var(--muted); cursor: default; }
 .qb-meta { display: flex; flex-wrap: wrap; gap: 6px 8px; }
 .qb-meta span { background: var(--surface2); border-radius: 999px; padding: 3px 9px; font-size: .83rem; font-weight: 700; }
 .qb-card .qb-prompt p, .qb-card .qb-worked p, .qb-card .qb-worked li { color: var(--ink); font-size: 1rem; line-height: 1.6; }
@@ -114,6 +123,19 @@
 .qb-print-form .qb-print-include { display: flex; align-items: center; gap: 8px; min-height: 44px; }
 .qb-print-actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; }
 .qb-print { display: none; }
+
+@media screen and (min-height: 600px) {
+  .qb-toolbar:has([data-qb-review-picked]:not([hidden])) {
+    position: sticky;
+    top: var(--topbar);
+    z-index: 3;
+    padding: 8px 10px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+  }
+  .qb:has([data-qb-review-picked]:not([hidden])) :is(#qb-results, .qb-pick input) { scroll-margin-top: 120px; }
+}
 
 @media (max-width: 740px) {
   .qb-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }

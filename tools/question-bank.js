@@ -30,7 +30,11 @@ const questionBankText = {
     source: 'Xem đề gốc', sourceDocument: 'Xem tài liệu gốc', sourceWorksheet: 'Xem phiếu gốc',
     reveal: 'Xem đáp án và lời giải', answer: 'Đáp án', solution: 'Lời giải',
     print: {
-      open: 'In phiếu / Lưu PDF', limit: 'Thu hẹp bộ lọc còn tối đa {limit} câu để in phiếu.',
+      open: 'In phiếu / Lưu PDF', openAll: 'In tất cả / Lưu PDF',
+      pick: 'Chọn vào phiếu', picked: 'Đã chọn {count}/{limit} câu',
+      reviewPicked: 'Câu đã chọn', clearPicked: 'Bỏ chọn tất cả',
+      limit: 'Chọn tối đa {limit} câu từ kết quả để in phiếu.',
+      full: 'Đã chọn đủ {limit} câu. Bỏ chọn một câu để thêm câu khác.',
       heading: 'Tạo phiếu ôn tập', title: 'Tên phiếu', time: 'Thời điểm luyện tập', purpose: 'Mục đích ôn tập',
       timeExample: 'Tuần ôn trước kiểm tra cuối học kì I',
       include: 'Kèm đáp án và lời giải', answersHeading: 'Đáp án và lời giải', cancel: 'Quay lại', submit: 'In hoặc lưu PDF',
@@ -53,7 +57,11 @@ const questionBankText = {
     source: 'Original paper', sourceDocument: 'Original document', sourceWorksheet: 'Original worksheet',
     reveal: 'Show answer and solution', answer: 'Answer', solution: 'Solution',
     print: {
-      open: 'Print worksheet / Save PDF', limit: 'Narrow your filters to {limit} questions or fewer to print.',
+      open: 'Print worksheet / Save PDF', openAll: 'Print all / Save PDF',
+      pick: 'Add to worksheet', picked: '{count}/{limit} questions selected',
+      reviewPicked: 'Selected questions', clearPicked: 'Deselect all',
+      limit: 'Choose up to {limit} questions from the results to print.',
+      full: 'You have selected {limit} questions. Deselect one to add another.',
       heading: 'Create a revision worksheet', title: 'Worksheet title', time: 'When to use it', purpose: 'Revision goal',
       timeExample: 'The week before the end-of-term test',
       include: 'Include answers and solutions', answersHeading: 'Answers and solutions', cancel: 'Back', submit: 'Print or save PDF',
@@ -420,7 +428,10 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
     </form>
     <div class="qb-toolbar">
       <p class="qb-status" role="status" data-qb-status hidden></p>
+      <p class="qb-pick-count" role="status" data-qb-picked-count hidden></p>
       <button class="btn" type="button" data-qb-print aria-haspopup="dialog" hidden>${esc(T.print.open)}</button>
+      <button class="btn btn-ghost" type="button" data-qb-review-picked aria-pressed="false" aria-controls="qb-results" hidden>${esc(T.print.reviewPicked)}</button>
+      <button class="btn btn-ghost" type="button" data-qb-clear-picked hidden>${esc(T.print.clearPicked)}</button>
       <p class="qb-status" data-qb-print-limit hidden>${esc(T.print.limit.replace('{limit}', printLimit))}</p>
     </div>
     <button class="btn btn-ghost" type="button" data-qb-retry hidden>${esc(T.retry)}</button>
