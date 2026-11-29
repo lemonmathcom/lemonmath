@@ -26,7 +26,7 @@
   const previewSubmit = printForm?.querySelector('button[type="submit"]');
   const preview = printDialog?.querySelector('[data-qb-preview]');
   const previewContent = preview?.querySelector('[data-qb-preview-sheet]');
-  const exportPairButton = preview?.querySelector('[data-qb-export-pdf-pair]');
+  const pdfExportButtons = preview?.querySelectorAll('[data-qb-export-pdf], [data-qb-export-pdf-pair]') || [];
   const studentView = root.querySelector('[data-qb-student-solutions]');
   const bankView = root.querySelector('[data-qb-bank-view]');
   const studentInfo = studentView?.querySelector('[data-qb-student-info]');
@@ -996,39 +996,42 @@
     drawMath(sheet);
   }
 
-  async function exportWorksheetPair() {
+  async function exportWorksheet(mode) {
     if (!previewedWorksheet || pendingPdf) return;
     const { questions, draft } = previewedWorksheet;
-    if (!validDraft(draft) || !draftQuestions(draft)) {
+    const includeQr = mode !== 'teacher';
+    if (includeQr && (!validDraft(draft) || !draftQuestions(draft))) {
       draftFeedback(preview, T.draft.qrError);
       return;
     }
     const run = new AbortController();
     pendingPdf = run;
-    exportPairButton.disabled = true;
+    for (const button of pdfExportButtons) button.disabled = true;
     draftFeedback(preview, T.print.exportPreparing);
     try {
-      const qr = await worksheetQrFigure({ ...draft, solutions: false }, studentHash);
+      const qr = includeQr ? await worksheetQrFigure({ ...draft, solutions: false }, studentHash) : null;
       run.signal.throwIfAborted();
-      if (!qr) {
+      if (includeQr && !qr) {
         draftFeedback(preview, T.print.exportQrTooLarge);
         return;
       }
-      const moduleUrl = new URL('question-bank-pdf.js', new URL(root.dataset.questionBank, location.href));
-      const { worksheetPdfPair } = await import(moduleUrl.href);
+      const moduleUrl = new URL('question-bank-pdf.js?v=2', new URL(root.dataset.questionBank, location.href));
+      const { worksheetPdfFile, worksheetPdfPair } = await import(moduleUrl.href);
       run.signal.throwIfAborted();
-      const file = await worksheetPdfPair({
-        sheet: makeSheet(questions, { ...draft, solutions: true }),
+      const names = {
+        student: draftFilename(draft, 'lemonmath-hoc-sinh', 'pdf'),
+        teacher: draftFilename(draft, 'lemonmath-giao-vien', 'pdf')
+      };
+      const options = {
+        sheet: makeSheet(questions, { ...draft, solutions: mode !== 'student' }),
         qr, title: draft.title, styleMath: drawMath, signal: run.signal, imageProxy: root.dataset.pdfImageProxy,
-        names: {
-          student: draftFilename(draft, 'lemonmath-hoc-sinh', 'pdf'),
-          teacher: draftFilename(draft, 'lemonmath-giao-vien', 'pdf')
-        },
         onStage: (stage) => draftFeedback(preview, stage === 'questions' ? T.print.exportQuestions : T.print.exportAnswers)
-      });
+      };
+      const pair = mode === 'pair';
+      const file = pair ? await worksheetPdfPair({ ...options, names }) : await worksheetPdfFile(options);
       run.signal.throwIfAborted();
-      downloadFile(file, draftFilename(draft, 'lemonmath-hai-ban', 'zip'), preview);
-      draftFeedback(preview, T.print.exportDone);
+      downloadFile(file, pair ? draftFilename(draft, 'lemonmath-hai-ban', 'zip') : names[mode], preview);
+      draftFeedback(preview, pair ? T.print.exportDone : T.print.exportPdfDone);
     } catch (error) {
       if (!run.signal.aborted) {
         console.error('Worksheet PDF export failed', error);
@@ -1036,7 +1039,7 @@
       }
     } finally {
       pendingPdf = null;
-      exportPairButton.disabled = false;
+      for (const button of pdfExportButtons) button.disabled = false;
     }
   }
 
@@ -1264,7 +1267,9 @@
     printFields.namedItem('title').focus();
   });
   preview?.querySelector('[data-qb-preview-print]').addEventListener('click', () => printSheet(previewContent.firstElementChild));
-  exportPairButton?.addEventListener('click', exportWorksheetPair);
+  for (const button of pdfExportButtons) {
+    button.addEventListener('click', () => exportWorksheet(button.dataset.qbExportPdf || 'pair'));
+  }
   window.addEventListener('popstate', () => {
     if (bank && !form.hidden && !location.hash.startsWith(studentHash)) readFilters();
   });

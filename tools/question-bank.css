@@ -280,6 +280,8 @@
 .qb-preview { display: flex; flex-direction: column; max-height: min(880px, calc(100dvh - 32px)); }
 .qb-preview-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
 .qb-preview-bar h2 { margin: 0; font-size: 1.2rem; }
+.qb-preview-exports { flex: 1 0 100%; }
+.qb-preview-exports .btn:disabled { box-shadow: none; opacity: .65; cursor: wait; }
 .qb-preview-bar > .qb-status { flex-basis: 100%; margin: 0; }
 .qb-preview-content { min-height: 0; overflow: auto; padding: 12px; background: var(--surface2); }
 .qb-preview-content .qb-print {
@@ -318,6 +320,7 @@
   .qb-card-compact .qb-pick span { display: none; }
   .qb-preview-bar { padding: 10px; }
   .qb-preview-bar .btn { min-height: 44px; padding: 6px 10px; font-size: .91rem; }
+  .qb-preview-exports .btn { flex: 1 1 auto; justify-content: center; }
   .qb-preview-content { padding: 8px; }
   .qb-preview-content .qb-print { padding: 12px; }
   .qb-preview-content .qb-sheet-head dl > div { grid-template-columns: minmax(0, 1fr); gap: 0; }

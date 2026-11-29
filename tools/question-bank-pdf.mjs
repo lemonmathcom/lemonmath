@@ -106,7 +106,7 @@ async function fillPages(page, blocks, flush) {
   }
 }
 
-export async function worksheetPdfPair({ sheet, qr, title, names, styleMath, signal, imageProxy, onStage }) {
+async function renderWorksheetPdfs({ sheet, qr, title, styleMath, signal, imageProxy, onStage }) {
   const stage = document.createElement('div');
   stage.className = 'qb-pdf-render';
   stage.setAttribute('aria-hidden', 'true');
@@ -119,43 +119,58 @@ export async function worksheetPdfPair({ sheet, qr, title, names, styleMath, sig
   document.body.append(stage);
   const imageBlobs = new Map();
   try {
-    sheet.append(qr);
+    if (qr) sheet.append(qr);
     await prepareSheet(sheet, styleMath, imageProxy, imageBlobs, signal);
-    qr.remove();
-    const solutions = sheet.querySelector('.qb-sheet-solutions');
+    qr?.remove();
+    const solutions = sheet.querySelector(':scope > .qb-sheet-solutions');
     const questions = [...sheet.children].filter((block) => block !== solutions);
-    const [heading, first, ...answers] = solutions.children;
-    solutions.replaceChildren(heading, first);
     stage.replaceChildren(page);
-    const student = pdfFile(title);
-    const teacher = pdfFile(title);
+    const student = qr && pdfFile(title);
+    const teacher = solutions && pdfFile(title);
     onStage('questions');
     await fillPages(page, questions, async () => {
       const shot = await capturePage(page, stage, signal);
-      writePage(student, shot);
-      writePage(teacher, shot);
+      if (student) writePage(student, shot);
+      if (teacher) writePage(teacher, shot);
     });
-    const lastQuestions = await capturePage(page, stage, signal);
-    writePage(teacher, lastQuestions);
-    page.append(qr);
-    if (pageIsFull(page)) {
-      writePage(student, lastQuestions);
-      page.replaceChildren(qr);
+    const lastQuestions = teacher && await capturePage(page, stage, signal);
+    if (teacher) writePage(teacher, lastQuestions);
+    if (student) {
+      page.append(qr);
+      if (pageIsFull(page)) {
+        qr.remove();
+        writePage(student, lastQuestions || await capturePage(page, stage, signal));
+        page.replaceChildren(qr);
+      }
+      writePage(student, await capturePage(page, stage, signal));
     }
-    writePage(student, await capturePage(page, stage, signal));
-    onStage('answers');
-    page.replaceChildren();
-    const finishAnswers = async () => writePage(teacher, await capturePage(page, stage, signal));
-    await fillPages(page, [solutions, ...answers], finishAnswers);
-    await finishAnswers();
-
-    const files = {
-      [names.student]: new Uint8Array(student.pdf.output('arraybuffer')),
-      [names.teacher]: new Uint8Array(teacher.pdf.output('arraybuffer'))
-    };
-    return new Blob([zipSync(files, { level: 0 })], { type: 'application/zip' });
+    if (teacher) {
+      onStage('answers');
+      const [heading, first, ...answers] = solutions.children;
+      solutions.replaceChildren(heading, first);
+      page.replaceChildren();
+      const finishAnswers = async () => writePage(teacher, await capturePage(page, stage, signal));
+      await fillPages(page, [solutions, ...answers], finishAnswers);
+      await finishAnswers();
+    }
+    return { student, teacher };
   } finally {
     stage.remove();
     for (const url of imageBlobs.values()) url.then((address) => URL.revokeObjectURL(address), () => {});
   }
+}
+
+export async function worksheetPdfFile(options) {
+  const { student, teacher } = await renderWorksheetPdfs(options);
+  const pdf = (student || teacher).pdf;
+  return new Blob([pdf.output('arraybuffer')], { type: 'application/pdf' });
+}
+
+export async function worksheetPdfPair(options) {
+  const { student, teacher } = await renderWorksheetPdfs(options);
+  const files = {
+    [options.names.student]: new Uint8Array(student.pdf.output('arraybuffer')),
+    [options.names.teacher]: new Uint8Array(teacher.pdf.output('arraybuffer'))
+  };
+  return new Blob([zipSync(files, { level: 0 })], { type: 'application/zip' });
 }
