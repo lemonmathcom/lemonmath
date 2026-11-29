@@ -18,6 +18,8 @@
   const reviewPicked = root.querySelector('[data-qb-review-picked]');
   const clearPicked = root.querySelector('[data-qb-clear-picked]');
   const orderStatus = root.querySelector('[data-qb-order-status]');
+  const dragHint = window.PointerEvent && root.querySelector('[data-qb-drag-hint]');
+  const toolbar = root.querySelector('.qb-toolbar');
   const printDialog = root.querySelector('.qb-print-dialog');
   const printForm = printDialog?.querySelector('form');
   const printFields = printForm?.elements;
@@ -27,7 +29,7 @@
   const pageSize = 20;
   const picked = new Set();
   let reviewing = false;
-  let bank, matching, shown, configured;
+  let bank, matching, shown, configured, drag;
 
   const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -128,8 +130,11 @@
     const sourceLabel = sourceKind === 'worksheet' && T.sourceWorksheet
       ? T.sourceWorksheet
       : (sourceHref && T.sourceDocument) || T.source;
+    const origin = esc(originalSource || bank.papers[code]);
+    const compact = reviewing && Boolean(dragHint);
     const article = document.createElement('article');
     article.className = 'card qb-card';
+    if (compact) article.classList.add('qb-card-compact');
     article.setAttribute('aria-labelledby', headingId);
     article.dataset.question = headingId;
     const pick = pickedCount ? `<label class="qb-pick">
@@ -138,26 +143,31 @@
     </label>` : '';
     const order = orderStatus && reviewing ? `<div class="qb-order">
       <span data-qb-position></span>
+      ${compact ? '<span class="qb-drag-handle" data-qb-drag aria-hidden="true"></span>' : ''}
       <button class="btn btn-ghost" type="button" data-qb-move="-1">↑</button>
       <button class="btn btn-ghost" type="button" data-qb-move="1">↓</button>
     </div>` : '';
-    article.innerHTML = `<div class="qb-card-head">
-      <div class="qb-meta"><span>${esc(T.grade)} ${grade}</span><span>${esc(T.types[type])}</span></div>
-      <div class="qb-card-actions">${order}${pick}</div>
-      </div>
-      <h2 id="${headingId}" lang="vi">${esc(title)}</h2>
-      <div class="qb-prompt prose" lang="vi">${prompt}${choices(question)}</div>
+    const heading = `<h2 id="${headingId}" lang="vi">${esc(title)}</h2>`;
+    const contents = `<div class="qb-prompt prose" lang="vi">${prompt}${choices(question)}</div>
       <ul class="qb-tags" aria-label="${esc(T.lesson)}">${classification}</ul>
       <details class="qb-solution"><summary>${esc(T.reveal)}</summary>
         <div class="qb-worked prose"><h3>${esc(T.answer)}</h3>
           <div lang="vi">${answerMarkup(question)}</div>
           <h3>${esc(T.solution)}</h3><div lang="vi">${explanation}</div></div>
       </details>
-      <p class="qb-source"><a href="${esc(sourceUrl(question))}">${esc(sourceLabel)}</a><span lang="vi">${esc(originalSource || bank.papers[code])}</span></p>`;
+      <p class="qb-source"><a href="${esc(sourceUrl(question))}">${esc(sourceLabel)}</a><span lang="vi">${origin}</span></p>`;
+    article.innerHTML = `<div class="qb-card-head">
+      <div class="qb-meta"><span>${esc(T.grade)} ${grade}</span><span>${esc(T.types[type])}</span></div>
+      <div class="qb-card-actions">${order}${pick}</div>
+      </div>${compact ? `<details class="qb-review-details">
+        <summary>${heading}<span class="qb-review-source" lang="vi">${origin}</span></summary>
+        <div class="qb-review-content">${contents}</div>
+      </details>` : heading + contents}`;
     if (pickedCount) {
       const input = article.querySelector('[data-qb-pick]');
       input.checked = picked.has(question);
       input.addEventListener('change', () => {
+        cancelDrag();
         if (!input.checked) picked.delete(question);
         else if (picked.size < printLimit) picked.add(question);
         input.checked = picked.has(question);
@@ -178,7 +188,15 @@
       });
     }
     for (const button of article.querySelectorAll('[data-qb-move]')) {
-      button.addEventListener('click', () => moveQuestion(question, article, Number(button.dataset.qbMove)));
+      button.addEventListener('click', () => {
+        cancelDrag();
+        const to = [...results.children].indexOf(article) + Number(button.dataset.qbMove);
+        if (moveQuestion(article, to)) {
+          const focus = article.querySelector(`[data-qb-move="${button.dataset.qbMove}"]:enabled`) ||
+            article.querySelector('[data-qb-move]:enabled');
+          focus.focus();
+        }
+      });
     }
     return article;
   }
@@ -195,23 +213,107 @@
         button.title = label.replace('{number}', index + 1);
         button.setAttribute('aria-label', button.title);
       }
+      const handle = article.querySelector('[data-qb-drag]');
+      if (handle) {
+        handle.hidden = cards.length < 2;
+        handle.title = T.print.drag.replace('{number}', index + 1);
+      }
     });
   }
 
-  function moveQuestion(question, article, offset) {
+  function moveQuestion(article, to) {
+    const cards = [...results.children];
     const ordered = [...picked];
-    const from = ordered.indexOf(question);
-    const to = from + offset;
-    if (!reviewing || from < 0 || to < 0 || to >= ordered.length) return;
-    [ordered[from], ordered[to]] = [ordered[to], ordered[from]];
+    const from = cards.indexOf(article);
+    if (!reviewing || from < 0 || to < 0 || to >= ordered.length || to === from) return false;
+    const [question] = ordered.splice(from, 1);
+    ordered.splice(to, 0, question);
     picked.clear();
     for (const item of ordered) picked.add(item);
-    results.insertBefore(article, offset < 0 ? article.previousElementSibling : article.nextElementSibling.nextElementSibling);
+    results.insertBefore(article, cards[to + (to > from ? 1 : 0)] || null);
     updateOrderControls();
-    const button = article.querySelector(`[data-qb-move="${offset}"]:enabled`) ||
-      article.querySelector('[data-qb-move]:enabled');
-    button.focus();
     orderStatus.textContent = T.print.moved.replace('{number}', to + 1).replace('{count}', ordered.length);
+    return true;
+  }
+
+  function startDrag(event) {
+    const handle = event.target.closest('[data-qb-drag]');
+    if (!handle || !reviewing || drag || !event.isPrimary || event.button !== 0 || picked.size < 2) return;
+    const article = handle.closest('article');
+    const targets = [...results.children].filter((card) => card !== article);
+    drag = { handle, article, targets, pointerId: event.pointerId, startX: event.clientX, startY: event.clientY };
+    handle.setPointerCapture(event.pointerId);
+    event.preventDefault();
+  }
+
+  function moveDrag(event) {
+    if (event.pointerId !== drag?.pointerId) return;
+    drag.x = event.clientX;
+    drag.y = event.clientY;
+    if (drag.label || Math.hypot(drag.x - drag.startX, drag.y - drag.startY) < 6) return;
+    drag.label = document.createElement('div');
+    drag.label.className = 'qb-drag-label';
+    drag.label.textContent = drag.article.querySelector('h2').textContent;
+    drag.label.setAttribute('aria-hidden', 'true');
+    document.body.append(drag.label);
+    drag.article.classList.add('qb-dragging');
+    results.classList.add('qb-dragging-list');
+    paintDrag();
+  }
+
+  function dropPosition(y) {
+    const index = drag.targets.findIndex((card) => {
+      const bounds = card.getBoundingClientRect();
+      return y < bounds.top + bounds.height / 2;
+    });
+    return index < 0 ? drag.targets.length : index;
+  }
+
+  function paintDrag() {
+    const height = document.documentElement.clientHeight;
+    const top = Math.max(0, Math.min(height / 2, toolbar.getBoundingClientRect().bottom));
+    const edge = 72;
+    const scroll = drag.y < top + edge ? Math.max(-1, (drag.y - top - edge) / edge) :
+      Math.min(1, Math.max(0, (drag.y - height + edge) / edge));
+    if (scroll) {
+      const bounds = results.getBoundingClientRect();
+      const remaining = scroll < 0 ? top - bounds.top : bounds.bottom - height;
+      if (remaining > 0) window.scrollBy({ top: Math.sign(scroll) * Math.min(remaining, Math.abs(scroll) * 42), behavior: 'instant' });
+    }
+    const to = dropPosition(drag.y);
+    if (to !== drag.to) {
+      drag.marker?.classList.remove('qb-drop-before', 'qb-drop-after');
+      const before = drag.targets[to];
+      drag.marker = before || drag.targets.at(-1);
+      drag.marker.classList.add(before ? 'qb-drop-before' : 'qb-drop-after');
+      drag.to = to;
+    }
+    const width = document.documentElement.clientWidth;
+    const left = Math.max(8, Math.min(drag.x + 12, width - drag.label.offsetWidth - 8));
+    const labelTop = Math.max(4, Math.min(drag.y + 12, height - drag.label.offsetHeight - 8));
+    drag.label.style.transform = `translate(${left}px, ${labelTop}px)`;
+    drag.frame = requestAnimationFrame(paintDrag);
+  }
+
+  function dropDrag(event) {
+    if (event.pointerId !== drag?.pointerId) return;
+    const { article, label } = drag;
+    const { left, right } = results.getBoundingClientRect();
+    const to = label && event.clientX >= left && event.clientX <= right ? dropPosition(event.clientY) : -1;
+    cancelDrag();
+    if (to >= 0) moveQuestion(article, to);
+  }
+
+  function cancelDrag() {
+    if (!drag) return;
+    const { frame, marker, label, article, handle, pointerId } = drag;
+    drag = null;
+    cancelAnimationFrame(frame);
+    marker?.classList.remove('qb-drop-before', 'qb-drop-after');
+    label?.remove();
+    article.classList.remove('qb-dragging');
+    results.classList.remove('qb-dragging-list');
+    if (handle.hasPointerCapture(pointerId)) handle.releasePointerCapture(pointerId);
   }
 
   const canPrint = (count) => count > 0 && count <= printLimit;
@@ -239,6 +341,7 @@
     reviewPicked.hidden = clearPicked.hidden = count === 0;
     reviewPicked.setAttribute('aria-pressed', String(reviewing));
     status.hidden = reviewing;
+    if (dragHint) dragHint.hidden = !reviewing || count < 2;
     for (const input of results.querySelectorAll('[data-qb-pick]')) input.disabled = full && !input.checked;
     updateOrderControls();
   }
@@ -269,6 +372,7 @@
   }
 
   function openPrint() {
+    cancelDrag();
     const questions = sheetQuestions();
     if (!questions.length) return;
     if (configured !== matching) {
@@ -381,6 +485,7 @@
   }
 
   function renderResults() {
+    cancelDrag();
     shown = 0;
     results.replaceChildren();
     addPage();
@@ -519,7 +624,22 @@
   preview?.querySelector('[data-qb-preview-print]').addEventListener('click', () => printSheet(previewContent.firstElementChild));
   window.addEventListener('popstate', () => { if (bank) readFilters(); });
   results.addEventListener('toggle', (event) => {
-    if (event.target.open && event.target.classList.contains('qb-solution')) drawMath(event.target);
+    if (event.target.open && event.target.matches('.qb-solution, .qb-review-details')) drawMath(event.target);
   }, true);
+  if (dragHint) {
+    results.addEventListener('pointerdown', startDrag);
+    results.addEventListener('pointermove', moveDrag);
+    results.addEventListener('pointerup', dropDrag);
+    const cancelPointer = (event) => { if (drag?.pointerId === event.pointerId) cancelDrag(); };
+    results.addEventListener('pointercancel', cancelPointer);
+    results.addEventListener('lostpointercapture', cancelPointer);
+    window.addEventListener('blur', cancelDrag);
+    document.addEventListener('keydown', (event) => {
+      if (drag && event.key === 'Escape') {
+        event.preventDefault();
+        cancelDrag();
+      }
+    });
+  }
   loadBank();
 })();

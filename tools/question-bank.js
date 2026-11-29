@@ -35,6 +35,8 @@ const questionBankText = {
       reviewPicked: 'Câu đã chọn', clearPicked: 'Bỏ chọn tất cả',
       position: 'Vị trí {number}', moveUp: 'Đưa câu ở vị trí {number} lên', moveDown: 'Đưa câu ở vị trí {number} xuống',
       moved: 'Đã chuyển câu tới vị trí {number}/{count}.',
+      drag: 'Kéo câu ở vị trí {number} để đổi thứ tự',
+      dragHint: 'Giữ và kéo biểu tượng sáu chấm để đổi thứ tự.',
       limit: 'Chọn tối đa {limit} câu từ kết quả để in phiếu.',
       full: 'Đã chọn đủ {limit} câu. Bỏ chọn một câu để thêm câu khác.',
       heading: 'Tạo phiếu ôn tập', title: 'Tên phiếu', time: 'Thời điểm luyện tập', purpose: 'Mục đích ôn tập',
@@ -65,6 +67,8 @@ const questionBankText = {
       reviewPicked: 'Selected questions', clearPicked: 'Deselect all',
       position: 'Position {number}', moveUp: 'Move question at position {number} up', moveDown: 'Move question at position {number} down',
       moved: 'Question moved to position {number} of {count}.',
+      drag: 'Drag question at position {number} to reorder',
+      dragHint: 'Hold and drag the six-dot handle to change the order.',
       limit: 'Choose up to {limit} questions from the results to print.',
       full: 'You have selected {limit} questions. Deselect one to add another.',
       heading: 'Create a revision worksheet', title: 'Worksheet title', time: 'When to use it', purpose: 'Revision goal',
@@ -439,6 +443,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl) {
       <button class="btn btn-ghost" type="button" data-qb-review-picked aria-pressed="false" aria-controls="qb-results" hidden>${esc(T.print.reviewPicked)}</button>
       <button class="btn btn-ghost" type="button" data-qb-clear-picked hidden>${esc(T.print.clearPicked)}</button>
       <p class="qb-status" data-qb-print-limit hidden>${esc(T.print.limit.replace('{limit}', printLimit))}</p>
+      <p class="qb-status" data-qb-drag-hint hidden>${esc(T.print.dragHint)}</p>
     </div>
     <p class="sr" role="status" data-qb-order-status></p>
     <button class="btn btn-ghost" type="button" data-qb-retry hidden>${esc(T.retry)}</button>
