@@ -33,6 +33,13 @@
   const suggestGrade = suggestForm?.elements.namedItem('grade');
   const suggestOptions = suggestForm?.querySelectorAll('[name="preset"]') || [];
   const suggestApply = suggestForm?.querySelector('[data-qb-suggest-apply]');
+  const suggestMode = suggestForm?.elements.namedItem('suggestMode');
+  const suggestPresets = suggestForm?.querySelector('[data-qb-suggest-presets]');
+  const suggestCustom = suggestForm?.querySelector('[data-qb-suggest-custom]');
+  const suggestTotal = suggestCustom?.querySelector('[name="questionCount"]');
+  const typeQuotas = [...(suggestCustom?.querySelectorAll('[data-qb-quota-type]') || [])];
+  const levelQuotas = [...(suggestCustom?.querySelectorAll('[data-qb-quota-level]') || [])];
+  const suggestFeedback = suggestForm?.querySelector('[data-qb-suggest-feedback]');
   const printDialog = root.querySelector('.qb-print-dialog');
   const printForm = printDialog?.querySelector('form');
   const printFields = printForm?.elements;
@@ -82,6 +89,7 @@
   let reviewing = false, selecting = false;
   let bank, matching, shown, configured, drag, activeDraft, pendingQr;
   let previewedWorksheet, pendingPdf, suggestionPools;
+  let customPool, customPlan;
 
   const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -1027,20 +1035,155 @@
     updateTray();
   }
 
+  const countTotal = (counts) => counts.reduce((sum, count) => sum + (count ?? 0), 0);
+  const suggestionText = (key, values) => Object.entries(values).reduce((message, [field, value]) =>
+    message.replace(`{${field}}`, value), T.suggest[key]);
+
+  function suggestionCandidates(rows, allowed) {
+    const difficulty = Object.keys(T.levels);
+    return rows.flatMap(({ question, tags }) => {
+      const rank = difficulty.reduce((best, key, index) =>
+        allowed.includes(key) && tags.some(({ levels }) => levels.includes(key)) ? index : best, -1);
+      return rank >= 0 ? [{ question, rank }] : [];
+    });
+  }
+
+  function planQuestionCounts(pools, total, typeCounts, levelCounts) {
+    const graph = [];
+    const node = () => graph.push([]) - 1;
+    const source = node();
+    const sink = node();
+    const autoTypes = node();
+    const autoLevels = node();
+    const types = typeCounts.map(node);
+    const levels = levelCounts.map(node);
+    function connect(from, to, remaining) {
+      const edge = { to, remaining };
+      const reverse = { to: from, remaining: 0, reverse: edge };
+      edge.reverse = reverse;
+      graph[from].push(edge);
+      graph[to].push(reverse);
+      return edge;
+    }
+
+    // A full allocation must use every specified quota and exactly the remaining automatic slots on each side.
+    connect(source, autoTypes, total - countTotal(typeCounts));
+    connect(autoLevels, sink, total - countTotal(levelCounts));
+    typeCounts.forEach((count, i) => connect(count === null ? autoTypes : source, types[i], count ?? total));
+    levelCounts.forEach((count, i) => connect(levels[i], count === null ? autoLevels : sink, count ?? total));
+    const cells = pools.map((row, i) => row.map((pool, j) => connect(types[i], levels[j], pool.length)));
+
+    for (let selected = 0; selected < total; selected++) {
+      const path = Array(graph.length).fill(null);
+      const queue = [source];
+      for (const from of queue) {
+        // Prefer less-used groups. Reverse edges allow earlier allocations to move when a quota needs them.
+        const available = graph[from].filter((edge) => edge.remaining > 0)
+          .sort((a, b) => a.reverse.remaining - b.reverse.remaining);
+        for (const edge of available) {
+          if (edge.to === source || path[edge.to]) continue;
+          path[edge.to] = edge;
+          queue.push(edge.to);
+        }
+        if (path[sink]) break;
+      }
+      if (!path[sink]) return null;
+      for (let to = sink; to !== source;) {
+        const edge = path[to];
+        edge.remaining--;
+        edge.reverse.remaining++;
+        to = edge.reverse.to;
+      }
+    }
+    return cells.map((row) => row.map((edge) => edge.reverse.remaining));
+  }
+
+  function prepareCustomPool(rows) {
+    const byType = new Map(typeQuotas.map((input) => [input.dataset.qbQuotaType, levelQuotas.map(() => [])]));
+    for (const row of rows) byType.get(row.question.type)?.[row.rank].push(row);
+    const pools = [...byType.values()];
+    const typeCounts = pools.map((row) => countTotal(row.map((pool) => pool.length)));
+    const levelCounts = levelQuotas.map((_, i) => countTotal(pools.map((row) => row[i].length)));
+    customPool = { pools, typeCounts, levelCounts, count: countTotal(typeCounts) };
+    const summary = suggestGrade.value ? suggestionText('poolSize', { count: customPool.count, limit: printLimit }) :
+      suggestionText('maxTotal', { limit: printLimit });
+    setFeedback(suggestCustom.querySelector('[data-qb-suggest-pool-size]'), summary);
+    for (const [inputs, counts] of [[typeQuotas, typeCounts], [levelQuotas, levelCounts]]) {
+      inputs.forEach((input, index) => {
+        const hint = input.parentElement.querySelector('[data-qb-quota-available]');
+        setFeedback(hint, suggestGrade.value ? suggestionText('available', { count: counts[index] }) : '');
+      });
+    }
+  }
+
+  function customSuggestionError(total, typeCounts, levelCounts) {
+    if (!Number.isInteger(total) || total < 1 || total > printLimit) {
+      return suggestionText('invalidTotal', { limit: printLimit });
+    }
+    if ([...typeCounts, ...levelCounts].some((count) =>
+      count !== null && (!Number.isInteger(count) || count < 0 || count > printLimit))) {
+      return suggestionText('invalidQuota', { limit: printLimit });
+    }
+    for (const [name, counts, available, labels] of [
+      [T.type, typeCounts, customPool.typeCounts, Object.values(T.types)],
+      [T.level, levelCounts, customPool.levelCounts, Object.values(T.levels)]
+    ]) {
+      const count = countTotal(counts);
+      const group = name.toLocaleLowerCase(lang);
+      if (count > total) return suggestionText('sumOver', { group, count, total });
+      if (count < total && !counts.includes(null)) return suggestionText('sumUnder', { group, count, total });
+      const missing = counts.findIndex((need, index) => need !== null && need > available[index]);
+      if (missing >= 0) {
+        return suggestionText('quotaGap', { label: labels[missing], count: available[missing], need: counts[missing] });
+      }
+    }
+    return total > customPool.count ? suggestionText('gap', { count: customPool.count, total }) : '';
+  }
+
+  function updateCustomSuggestion() {
+    const quota = (input) => input.value || input.validity.badInput ? input.valueAsNumber : null;
+    const total = suggestTotal.valueAsNumber;
+    const types = typeQuotas.map(quota);
+    const levels = levelQuotas.map(quota);
+    const hasGrade = Boolean(suggestGrade.value);
+    const error = hasGrade ? customSuggestionError(total, types, levels) : '';
+    customPlan = hasGrade && !error ? planQuestionCounts(customPool.pools, total, types, levels) : null;
+    suggestApply.disabled = !customPlan;
+    const message = customPlan ? suggestionText('ready', { count: total }) : (error || T.suggest.incompatible);
+    setFeedback(suggestFeedback, hasGrade ? message : '');
+    typeQuotas.forEach((input, index) => { input.placeholder = customPlan ? countTotal(customPlan[index]) : '–'; });
+    levelQuotas.forEach((input, index) => {
+      input.placeholder = customPlan ? countTotal(customPlan.map((row) => row[index])) : '–';
+    });
+  }
+
+  function updateSuggestionMode() {
+    const custom = suggestMode?.value === 'custom';
+    if (suggestCustom) {
+      suggestCustom.hidden = suggestCustom.disabled = !custom;
+      suggestPresets.hidden = suggestPresets.disabled = custom;
+    }
+    if (custom) {
+      updateCustomSuggestion();
+      return;
+    }
+    setFeedback(suggestFeedback, '');
+    const checked = suggestForm.querySelector('[name="preset"]:checked');
+    if (checked?.disabled) {
+      const first = suggestForm.querySelector('[name="preset"]:enabled');
+      if (first) first.checked = true;
+    }
+    suggestApply.disabled = !suggestGrade.value || !suggestForm.querySelector('[name="preset"]:checked:enabled');
+  }
+
   function updateSuggestionChoices() {
     const gradeNumber = suggestGrade.value;
     const rows = matching.filter(({ question }) => String(question.grade) === gradeNumber);
-    const difficulty = Object.keys(T.levels);
     const filteredLevels = filterValues(level);
+    const allowed = filteredLevels.length ? filteredLevels : Object.keys(T.levels);
     suggestionPools = new Map();
     for (const option of suggestOptions) {
-      const allowed = option.dataset.levels.split(',').filter((key) => !filteredLevels.length || filteredLevels.includes(key));
-      const candidates = [];
-      for (const { question, tags } of rows) {
-        const available = new Set(tags.flatMap(({ levels }) => levels));
-        const rank = difficulty.reduce((best, key, index) => allowed.includes(key) && available.has(key) ? index : best, -1);
-        if (rank >= 0) candidates.push({ question, rank });
-      }
+      const candidates = suggestionCandidates(rows, option.dataset.levels.split(',').filter((key) => allowed.includes(key)));
       suggestionPools.set(option.value, candidates);
       option.disabled = Boolean(gradeNumber && !candidates.length);
       const count = Math.min(Number(option.dataset.limit), candidates.length);
@@ -1048,12 +1191,8 @@
       label.hidden = !gradeNumber;
       label.textContent = count ? T.suggest.count.replace('{count}', count).replace('{limit}', option.dataset.limit) : T.suggest.noQuestions;
     }
-    const checked = suggestForm.querySelector('[name="preset"]:checked');
-    if (checked?.disabled) {
-      const first = suggestForm.querySelector('[name="preset"]:enabled');
-      if (first) first.checked = true;
-    }
-    suggestApply.disabled = !gradeNumber || !suggestForm.querySelector('[name="preset"]:checked:enabled');
+    if (suggestCustom) prepareCustomPool(suggestionCandidates(rows, allowed));
+    updateSuggestionMode();
   }
 
   function openSuggestions() {
@@ -1067,6 +1206,16 @@
     suggestDialog.showModal();
   }
 
+  function takeRandomQuestion(pool) {
+    const index = Math.floor(Math.random() * pool.length);
+    const selected = pool[index];
+    const last = pool.pop();
+    if (index < pool.length) pool[index] = last;
+    return selected;
+  }
+
+  const orderSuggestions = (rows) => rows.sort((a, b) => a.rank - b.rank).map(({ question }) => question);
+
   function suggestQuestions(candidates, limit) {
     const pools = new Map();
     for (const row of candidates) {
@@ -1078,33 +1227,47 @@
     while (selected.length < limit && pools.size) {
       for (const [key, pool] of pools) {
         if (selected.length === limit) break;
-        const index = Math.floor(Math.random() * pool.length);
-        selected.push(pool[index]);
-        const last = pool.pop();
-        if (index < pool.length) pool[index] = last;
+        selected.push(takeRandomQuestion(pool));
         if (!pool.length) pools.delete(key);
       }
     }
-    return selected.sort((a, b) => a.rank - b.rank).map(({ question }) => question);
+    return orderSuggestions(selected);
+  }
+
+  function customSuggestionQuestions() {
+    const selected = [];
+    customPlan.forEach((row, i) => row.forEach((count, j) => {
+      if (!count) return;
+      const pool = customPool.pools[i][j].slice();
+      for (let n = 0; n < count; n++) selected.push(takeRandomQuestion(pool));
+    }));
+    return orderSuggestions(selected);
   }
 
   function useSuggestion(event) {
     event.preventDefault();
+    if (suggestApply.disabled) return;
+    const custom = suggestMode?.value === 'custom';
     const option = suggestForm.querySelector('[name="preset"]:checked:enabled');
-    if (!option || suggestApply.disabled) return;
-    const questions = suggestQuestions(suggestionPools.get(option.value), Math.min(Number(option.dataset.limit), printLimit));
+    if (custom ? !customPlan : !option) return;
+    const questions = custom ? customSuggestionQuestions() :
+      suggestQuestions(suggestionPools.get(option.value), Math.min(Number(option.dataset.limit), printLimit));
     if (!questions.length) return;
-    const preset = T.suggest[option.value];
     setPicked(questions);
     selecting = true;
     reviewing = false;
     activeDraft = { id: null };
     const selectedGrade = suggestGrade.value;
-    fillWorksheet({
-      title: `${T.print.defaultTitle} · ${preset.name} · ${T.grade} ${selectedGrade}`,
-      time: preset.time,
-      purpose: preset.purpose
-    });
+    if (custom) {
+      fillWorksheet(sheetDefaults(questions));
+    } else {
+      const preset = T.suggest[option.value];
+      fillWorksheet({
+        title: `${T.print.defaultTitle} · ${preset.name} · ${T.grade} ${selectedGrade}`,
+        time: preset.time,
+        purpose: preset.purpose
+      });
+    }
     suggestDialog.close();
     if (selectedGrade !== grade.value) {
       grade.value = selectedGrade;
@@ -1720,7 +1883,11 @@
   }
   if (suggestDialog) {
     suggestButton.addEventListener('click', openSuggestions);
-    suggestForm.addEventListener('change', updateSuggestionChoices);
+    suggestForm.addEventListener('change', (event) => {
+      if (event.target === suggestGrade) updateSuggestionChoices();
+      else if (event.target.name === 'suggestMode' || event.target.name === 'preset') updateSuggestionMode();
+    });
+    suggestCustom?.addEventListener('input', updateCustomSuggestion);
     suggestForm.addEventListener('submit', useSuggestion);
     suggestForm.querySelector('[data-qb-suggest-close]').addEventListener('click', () => suggestDialog.close());
   }

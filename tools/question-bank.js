@@ -72,6 +72,19 @@ const questionBankText = {
       filters: 'Gợi ý dùng các bài học, dạng câu và mức độ đang lọc.',
       count: '{count}/{limit} câu theo bộ lọc', noQuestions: 'Không có câu phù hợp',
       replace: 'Bộ mới sẽ thay {count} câu đang chọn.',
+      mode: 'Cách ghép phiếu', presets: 'Bộ có sẵn', custom: 'Tùy chỉnh', total: 'Tổng số câu',
+      customHint: 'Ô trống hiện số câu web dự kiến chọn. Nhập 0 để bỏ một dạng hoặc mức độ.',
+      levelHint: 'Câu có nhiều mức được tính theo mức cao nhất trong bộ lọc.',
+      available: 'Có {count}', maxTotal: 'Tối đa {limit} câu',
+      poolSize: 'Có {count} câu theo bộ lọc · Tối đa {limit} câu mỗi phiếu',
+      invalidTotal: 'Nhập tổng số câu là số nguyên từ 1 đến {limit}.',
+      invalidQuota: 'Nhập số nguyên từ 0 đến {limit} trong các ô phân bổ.',
+      sumOver: 'Tổng theo {group} là {count}, vượt tổng số câu ({total}).',
+      sumUnder: 'Tổng theo {group} là {count}. Hãy nhập đủ {total} hoặc để trống một ô để web tự chọn.',
+      gap: 'Bộ lọc hiện có {count} câu phù hợp, cần {total} câu.',
+      quotaGap: '{label} có {count} câu theo bộ lọc, cần {need} câu.',
+      incompatible: 'Các câu đang lọc chưa đáp ứng đồng thời hai phân bổ. Hãy điều chỉnh số câu theo dạng, mức độ hoặc đổi bộ lọc.',
+      ready: 'Có thể ghép đủ {count} câu theo phân bổ này.',
       quick: {
         name: 'Ôn nhanh', detail: 'Tối đa {limit} câu nhận biết và thông hiểu',
         time: 'Đầu buổi ôn hoặc sau khi học xong một bài', purpose: 'Củng cố kiến thức cơ bản và nhận ra phần cần ôn lại'
@@ -173,6 +186,19 @@ const questionBankText = {
       filters: 'Suggestions use the current lesson, question type, and difficulty filters.',
       count: '{count}/{limit} questions match', noQuestions: 'No matching questions',
       replace: 'This set will replace the {count} questions currently selected.',
+      mode: 'How to build the worksheet', presets: 'Presets', custom: 'Custom', total: 'Total questions',
+      customHint: 'Blank fields show how many questions Lemonmath will pick. Enter 0 to exclude a type or level.',
+      levelHint: 'Questions with several levels count at the highest level within the current filters.',
+      available: '{count} available', maxTotal: 'Up to {limit} questions',
+      poolSize: '{count} questions match the filters · Up to {limit} per worksheet',
+      invalidTotal: 'Enter a whole number from 1 to {limit} for the total.',
+      invalidQuota: 'Enter whole numbers from 0 to {limit} in the allocation fields.',
+      sumOver: 'The {group} allocation adds up to {count}, above the total of {total}.',
+      sumUnder: 'The {group} allocation adds up to {count}. Enter a total of {total} or leave a field blank for automatic allocation.',
+      gap: 'The filters match {count} questions and the worksheet needs {total}.',
+      quotaGap: '{label} has {count} matching questions and the worksheet needs {need}.',
+      incompatible: 'The filtered questions cannot meet both allocations. Adjust the type or level counts or change the filters.',
+      ready: 'All {count} questions can be selected with this allocation.',
       quick: {
         name: 'Quick review', detail: 'Up to {limit} recall and understanding questions',
         time: 'At the start of a review session or after a lesson', purpose: 'Revisit the basics and identify what needs more practice'
@@ -582,6 +608,17 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
       <small data-qb-suggest-count hidden></small></span>
     </label>`;
   }).join('');
+  const quotaFields = (dimension, label, entries) => `<fieldset class="qb-suggest-quota">
+    <legend>${esc(label)}</legend>
+    ${Object.entries(entries).map(([key, caption]) => {
+      const hintId = `qb-quota-${dimension}-${key}-available`;
+      return `<label>
+        <span>${esc(caption)}<small id="${hintId}" data-qb-quota-available hidden></small></span>
+        <input type="number" inputmode="numeric" min="0" max="${printLimit}" step="1" placeholder="–"
+          data-qb-quota-${dimension}="${key}" aria-label="${esc(caption)}" aria-describedby="${hintId}">
+      </label>`;
+    }).join('')}
+  </fieldset>`;
   return `<div data-question-bank="${esc(dataUrl)}" data-text="${esc(JSON.stringify(T))}" data-print-limit="${printLimit}" data-pdf-image-proxy="${esc(imageProxy)}">
   <div data-qb-bank-view>
   <header class="gradehead"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead(Object.keys(bank.papers).length))}</p>
@@ -638,14 +675,36 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
         <label class="qb-suggest-grade">${esc(T.grade)}
           <select name="grade" required autofocus></select>
         </label>
-        <fieldset>
+        <fieldset class="qb-suggest-modes">
+          <legend class="sr">${esc(T.suggest.mode)}</legend>
+          <label><input class="sr" type="radio" name="suggestMode" value="presets" checked>${esc(T.suggest.presets)}</label>
+          <label><input class="sr" type="radio" name="suggestMode" value="custom">${esc(T.suggest.custom)}</label>
+        </fieldset>
+        <fieldset data-qb-suggest-presets>
           <legend class="sr">${esc(T.suggest.choosePreset)}</legend>
           ${suggestOptions}
         </fieldset>
-        <p class="qb-status" data-qb-suggest-replace hidden></p>
-        <div class="qb-print-actions">
-          <button class="btn btn-ghost" type="button" data-qb-suggest-close>${esc(T.print.cancel)}</button>
-          <button class="btn" type="submit" data-qb-suggest-apply disabled>${esc(T.suggest.use)}</button>
+        <fieldset class="qb-suggest-custom" data-qb-suggest-custom hidden disabled>
+          <legend class="sr">${esc(T.suggest.custom)}</legend>
+          <label class="qb-suggest-total">
+            <span>${esc(T.suggest.total)} <small id="qb-suggest-pool-size" data-qb-suggest-pool-size hidden></small></span>
+            <input type="number" name="questionCount" inputmode="numeric" min="1" max="${printLimit}" step="1" value="${worksheetPresets.review.count}"
+              aria-describedby="qb-suggest-pool-size" required>
+          </label>
+          <p class="qb-suggest-hint">${esc(T.suggest.customHint)}</p>
+          <div class="qb-suggest-quotas">
+            ${quotaFields('type', T.type, T.types)}
+            ${quotaFields('level', T.level, T.levels)}
+          </div>
+          <p class="qb-suggest-hint">${esc(T.suggest.levelHint)}</p>
+        </fieldset>
+        <div class="qb-suggest-footer">
+          <p class="qb-status" role="status" data-qb-suggest-feedback hidden></p>
+          <p class="qb-status" data-qb-suggest-replace hidden></p>
+          <div class="qb-print-actions">
+            <button class="btn btn-ghost" type="button" data-qb-suggest-close>${esc(T.print.cancel)}</button>
+            <button class="btn" type="submit" data-qb-suggest-apply disabled>${esc(T.suggest.use)}</button>
+          </div>
         </div>
       </form>
     </dialog>
