@@ -40,6 +40,9 @@
   const draftVersion = 1;
   const maxDraftFileBytes = 256 * 1024;
   const shareHash = '#phieu-nhap=';
+  const compressedShare = 'z1.';
+  const qrMediumCapacity = 2331;
+  const qrLowCapacity = 2953;
   const sheetFields = ['title', 'time', 'purpose'];
   const picked = new Set();
   let reviewing = false;
@@ -448,9 +451,11 @@
           data-qb-export-draft="${esc(id)}" aria-label="${esc(T.draft.exportFile + ' · ' + title)}">${esc(T.draft.exportFile)}</button>` : '';
         const shareButton = shareField ? `<button class="btn btn-ghost" type="button"
           data-qb-share-draft="${esc(id)}" aria-label="${esc(T.draft.share + ' · ' + title)}">${esc(T.draft.share)}</button>` : '';
+        const qrButton = T.draft.qrDownload ? `<button class="btn btn-ghost" type="button"
+          data-qb-draft-qr="${esc(id)}" aria-label="${esc(T.draft.qrDownload + ' · ' + title)}">${esc(T.draft.qrDownload)}</button>` : '';
         return `<li><button type="button" data-qb-draft-id="${esc(id)}">
           <strong>${esc(title)}</strong><span>${esc(meta.join(' · '))}</span>
-        </button>${exportButton || shareButton ? `<div class="qb-draft-actions">${exportButton}${shareButton}</div>` : ''}</li>`;
+        </button>${exportButton || shareButton || qrButton ? `<div class="qb-draft-actions">${exportButton}${shareButton}${qrButton}</div>` : ''}</li>`;
       }).join('');
       if (!drafts.length) draftFeedback(draftsDialog, T.draft.empty);
     } catch {
@@ -505,22 +510,41 @@
     openWorksheetDraft(draft, questions, { id, revision: draft.revision }, T.draft.opened);
   }
 
-  function exportDraft(id) {
-    const draft = getSavedDraft(id);
-    if (!draft) return;
-    const file = JSON.stringify(draftPayload(draft), null, 2) + '\n';
+  function draftFilename(draft, prefix, extension) {
     const suffix = draft.title.normalize('NFD').replace(/\p{M}/gu, '').replace(/[đĐ]/g, 'd').toLowerCase()
       .replace(/[^a-z0-9]+/g, '-').slice(0, 72).replace(/^-+|-+$/g, '');
+    return `${prefix}${suffix ? '-' + suffix : ''}.${extension}`;
+  }
+
+  function downloadDraftAsset(url, filename) {
     const link = document.createElement('a');
-    const url = URL.createObjectURL(new Blob([file], { type: 'application/json;charset=utf-8' }));
     link.href = url;
-    link.download = `lemonmath-phieu-nhap${suffix ? '-' + suffix : ''}.json`;
+    link.download = filename;
     link.hidden = true;
     draftsDialog.append(link);
     link.click();
     link.remove();
+  }
+
+  function exportDraft(id) {
+    const draft = getSavedDraft(id);
+    if (!draft) return;
+    const file = JSON.stringify(draftPayload(draft), null, 2) + '\n';
+    const url = URL.createObjectURL(new Blob([file], { type: 'application/json;charset=utf-8' }));
+    downloadDraftAsset(url, draftFilename(draft, 'lemonmath-phieu-nhap', 'json'));
     setTimeout(() => URL.revokeObjectURL(url), 30000);
     draftFeedback(draftsDialog, T.draft.exported);
+  }
+
+  const draftBytes = (draft) => new TextEncoder().encode(JSON.stringify(draftPayload(draft)));
+
+  function shareLink(bytes, prefix = '') {
+    const encoded = btoa(Array.from(bytes, (byte) => String.fromCharCode(byte)).join(''))
+      .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    const link = new URL(location.href);
+    link.search = '';
+    link.hash = shareHash + prefix + encoded;
+    return link.href;
   }
 
   async function shareDraft(id) {
@@ -530,19 +554,14 @@
       draftFeedback(draftsDialog, T.draft.missing);
       return;
     }
-    const bytes = new TextEncoder().encode(JSON.stringify(draftPayload(draft)));
-    const encoded = btoa(Array.from(bytes, (byte) => String.fromCharCode(byte)).join(''))
-      .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-    const link = new URL(location.href);
-    link.search = '';
-    link.hash = shareHash + encoded;
+    const link = shareLink(draftBytes(draft));
     shareField.hidden = true;
     try {
-      await navigator.clipboard.writeText(link.href);
+      await navigator.clipboard.writeText(link);
       draftFeedback(draftsDialog, T.draft.shared);
     } catch {
       if (!draftsDialog.open) return;
-      shareUrl.value = link.href;
+      shareUrl.value = link;
       shareField.hidden = false;
       shareUrl.focus();
       shareUrl.select();
@@ -550,12 +569,78 @@
     }
   }
 
-  function decodeSharedDraft(encoded) {
+  async function qrShareLink(draft) {
+    const bytes = draftBytes(draft);
+    const plain = shareLink(bytes);
+    if (!window.CompressionStream || !window.DecompressionStream || bytes.length > maxDraftFileBytes) return plain;
+    try {
+      const stream = new Blob([bytes]).stream().pipeThrough(new CompressionStream('deflate'));
+      const compressed = new Uint8Array(await new Response(stream).arrayBuffer());
+      const compact = shareLink(compressed, compressedShare);
+      return compact.length < plain.length ? compact : plain;
+    } catch {
+      return plain;
+    }
+  }
+
+  async function downloadDraftQr(button) {
+    const draft = getSavedDraft(button.dataset.qbDraftQr);
+    if (!draft) return;
+    if (!draftQuestions(draft)) {
+      draftFeedback(draftsDialog, T.draft.missing);
+      return;
+    }
+    button.disabled = true;
+    draftFeedback(draftsDialog, T.draft.qrCreating);
+    try {
+      const url = await qrShareLink(draft);
+      if (!draftsDialog.open) return;
+      if (url.length > qrLowCapacity) {
+        draftFeedback(draftsDialog, T.draft.qrTooLarge);
+        return;
+      }
+      const moduleUrl = new URL('question-bank-qr.js', new URL(root.dataset.questionBank, location.href));
+      const { default: QRCode } = await import(moduleUrl.href);
+      const level = url.length <= qrMediumCapacity ? 'M' : 'L';
+      const png = await QRCode.toDataURL([{ data: url, mode: 'byte' }], {
+        errorCorrectionLevel: level, margin: 4, scale: 8
+      });
+      if (!draftsDialog.open) return;
+      downloadDraftAsset(png, draftFilename(draft, 'lemonmath-qr-phieu-nhap', 'png'));
+      draftFeedback(draftsDialog, T.draft.qrReady);
+    } catch {
+      draftFeedback(draftsDialog, T.draft.qrError);
+    } finally {
+      button.disabled = false;
+    }
+  }
+
+  async function readCompressedDraft(bytes) {
+    const reader = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate')).getReader();
+    const decoder = new TextDecoder('utf-8', { fatal: true });
+    let size = 0;
+    let text = '';
+    try {
+      for (let next = await reader.read(); !next.done; next = await reader.read()) {
+        size += next.value.byteLength;
+        if (size > maxDraftFileBytes) return null;
+        text += decoder.decode(next.value, { stream: true });
+      }
+      return text + decoder.decode();
+    } finally {
+      await reader.cancel().catch(() => {});
+    }
+  }
+
+  async function decodeSharedDraft(value) {
+    const compressed = value.startsWith(compressedShare);
+    const encoded = compressed ? value.slice(compressedShare.length) : value;
     if (encoded.length > Math.ceil(maxDraftFileBytes * 4 / 3) || !/^[A-Za-z0-9_-]+$/.test(encoded)) return null;
     try {
       const data = atob(encoded.replace(/-/g, '+').replace(/_/g, '/'));
       const bytes = Uint8Array.from(data, (byte) => byte.charCodeAt(0));
-      const payload = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+      const json = compressed ? await readCompressedDraft(bytes) : new TextDecoder('utf-8', { fatal: true }).decode(bytes);
+      const payload = JSON.parse(json);
       if (payload?.format === draftFormat && payload.version === draftVersion && validDraft(payload.draft)) return payload.draft;
     } catch {
       // A truncated link can be rejected before it reaches the worksheet editor.
@@ -563,11 +648,13 @@
     return null;
   }
 
-  function openSharedDraft() {
+  async function openSharedDraft() {
     if (!sharedDraftStatus) return;
     sharedDraftStatus.hidden = true;
-    if (!location.hash.startsWith(shareHash)) return;
-    const draft = decodeSharedDraft(location.hash.slice(shareHash.length));
+    const hash = location.hash;
+    if (!hash.startsWith(shareHash)) return;
+    const draft = await decodeSharedDraft(hash.slice(shareHash.length));
+    if (location.hash !== hash) return;
     const questions = draft && draftQuestions(draft);
     if (!questions) {
       sharedDraftStatus.textContent = draft ? T.draft.linkMissing : T.draft.linkInvalid;
@@ -921,9 +1008,11 @@
     draftList.addEventListener('click', (event) => {
       const exporting = event.target.closest('[data-qb-export-draft]');
       const sharing = event.target.closest('[data-qb-share-draft]');
+      const qr = event.target.closest('[data-qb-draft-qr]');
       const opening = event.target.closest('[data-qb-draft-id]');
       if (exporting) exportDraft(exporting.dataset.qbExportDraft);
       else if (sharing) shareDraft(sharing.dataset.qbShareDraft);
+      else if (qr) downloadDraftQr(qr);
       else if (opening) restoreDraft(opening.dataset.qbDraftId);
     });
     importDraftButton?.addEventListener('click', () => draftFile.click());

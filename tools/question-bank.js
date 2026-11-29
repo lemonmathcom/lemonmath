@@ -6,6 +6,7 @@ const { createHash } = require('node:crypto');
 const { marked } = require('marked');
 const { esc, LEVELS, parseQuiz, render } = require('./render.js');
 const { mascot } = require('./art.js');
+const { browserQrcode } = require('./browser-qrcode.js');
 const library = require('../data/library.json');
 const sources = require('./question-bank-sources.json');
 const review = require('./question-bank-review.json');
@@ -35,6 +36,9 @@ const questionBankText = {
       exportFile: 'Xuất phiếu nháp', importFile: 'Nhập phiếu nháp',
       exported: 'Đã tạo tệp phiếu nháp.', imported: 'Đã nhập và lưu phiếu nháp mới.',
       share: 'Sao chép link chia sẻ', shareField: 'Link chia sẻ', shared: 'Đã sao chép link chia sẻ.',
+      qrDownload: 'Tải mã QR', qrCreating: 'Đang tạo mã QR…', qrReady: 'Đã tạo ảnh PNG mã QR.',
+      qrError: 'Chưa tạo được mã QR. Hãy thử lại.',
+      qrTooLarge: 'Phiếu nháp này vượt dung lượng một mã QR. Bạn có thể dùng link chia sẻ để gửi phiếu.',
       copyManually: 'Bạn có thể sao chép link từ ô bên dưới.',
       linkOpened: 'Đã mở phiếu từ link chia sẻ.',
       linkInvalid: 'Chưa mở được phiếu từ link chia sẻ. Hãy kiểm tra lại link.',
@@ -88,6 +92,9 @@ const questionBankText = {
       exportFile: 'Export draft', importFile: 'Import draft',
       exported: 'Worksheet draft file created.', imported: 'Imported and saved a new worksheet draft.',
       share: 'Copy share link', shareField: 'Share link', shared: 'Share link copied.',
+      qrDownload: 'Download QR code', qrCreating: 'Creating QR code…', qrReady: 'QR code PNG created.',
+      qrError: 'Could not create the QR code. Try again.',
+      qrTooLarge: 'This draft exceeds the capacity of one QR code. You can send the share link to open it.',
       copyManually: 'You can copy the link from the field below.',
       linkOpened: 'Worksheet opened from a share link.',
       linkInvalid: 'Could not open this worksheet. Check the share link and try again.',
@@ -458,6 +465,7 @@ function writeQuestionBank(out, grades) {
   }
   fs.copyFileSync(path.join(__dirname, 'question-bank-client.js'), path.join(assets, 'question-bank.js'));
   fs.copyFileSync(path.join(__dirname, 'question-bank.css'), path.join(assets, 'question-bank.css'));
+  fs.writeFileSync(path.join(assets, 'question-bank-qr.js'), browserQrcode());
   return bank;
 }
 

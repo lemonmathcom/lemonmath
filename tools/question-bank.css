@@ -207,7 +207,7 @@
 .qb-draft-list [data-qb-draft-id] span { color: var(--muted); font-size: .88rem; }
 .qb-draft-actions { display: grid; gap: 6px; }
 .qb-drafts-head .btn, .qb-draft-actions .btn, .qb-draft-export { min-height: 44px; padding: 6px 12px; font-size: .9rem; }
-.qb-drafts-head .btn:disabled { cursor: default; transform: none; }
+.qb-drafts-head .btn:disabled, .qb-draft-actions .btn:disabled { cursor: default; transform: none; }
 .qb-draft-share { display: grid; gap: 4px; font-weight: 700; }
 .qb-draft-share[hidden] { display: none; }
 .qb-draft-share input {
