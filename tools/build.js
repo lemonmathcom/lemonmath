@@ -425,7 +425,6 @@ function shell(o) {
     '<link rel="stylesheet" href="' + A('assets/style.css') + '">',
     ...(o.styles || []).map((file) => '<link rel="stylesheet" href="' + A(file) + '">'),
     o.math ? '<link rel="stylesheet" href="' + A('assets/katex/katex.min.css') + '">' : '',
-    (o.styles || []).map((f) => '<link rel="stylesheet" href="' + A(f) + '">').join('\n'),   // extra CSS only some pages need (the maths tools)
     o.side ? '<style>@page :right { @bottom-center { content: "Step by step"; font: italic 600 9pt "Nunito Variable", "Nunito", sans-serif; color: #555; } } @page :left { @bottom-center { content: "' + T.motto + '"; font: italic 600 9pt "Nunito Variable", "Nunito", sans-serif; color: #555; } }</style>' : '',
     '<script>(function(){var r=document.documentElement;r.classList.add("js");try{var t=localStorage.getItem("lm-theme");if(t)r.setAttribute("data-theme",t)}catch(e){}})()</script>'
   ].concat((o.jsonld || []).map(ldTag)).filter(Boolean).join('\n');
@@ -711,6 +710,8 @@ function lessonPage(lang, ls) {
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(meta.title + ' | ' + (g.exam ? g[lang] : (lang === 'vi' ? 'Toán lớp ' + g.n : 'Grade ' + g.n + ' Maths'))), description: meta.description, ogType: 'article', body,
     math: r.math > 0, level: g.level, side: { grade: g, lesson: ls.id, chapter: ch.id },
+    // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
+    scripts: [].concat(r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
   }), C.modified);
 }
@@ -918,6 +919,7 @@ const TOOLS = (function () {
     LANGS.forEach((l) => { if (!t.slug || !ID_RE.test(t.slug[l] || '')) fail(who + ': thiếu "slug" bản ' + l + ' (chữ thường, số, gạch ngang).'); });
     if (!fs.existsSync(path.join(ROOT, 'assets', 'tools', t.id + '.js'))) fail(who + ': thiếu file assets/tools/' + t.id + '.js.');
     (t.related || []).forEach((r) => { if (!all.some((x) => x.id === r)) fail(who + ': "related" trỏ tới tiện ích không có "' + r + '".'); });
+    (t.deps || []).forEach((f) => { if (!/^assets\/[\w\/.-]+\.js$/.test(f) || !fs.existsSync(path.join(ROOT, f))) fail(who + ': "deps" có file không tồn tại "' + f + '".'); });
   });
   return { cats, all, live: all.filter((t) => t.status === 'live') };
 })();
@@ -971,7 +973,7 @@ function toolPage(lang, t) {
     '<p class="tl-privacy">🔒 ' + esc(T.tlPrivacy) + ' <button type="button" class="tl-clear" data-scope="' + t.id + '" hidden>' + esc(T.tlClear) + '</button></p>\n</article>';
   const title = (guide && guide.meta.title) || t.name[lang];
   const description = (guide && guide.meta.description) || t.short[lang];
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, wide: true, styles: ['assets/tools/tools.css'], scripts: ['assets/tools/core.js', 'assets/tools/' + t.id + '.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, wide: true, math: !!(guide && guide.rendered.html.indexOf('class="katex') >= 0), styles: ['assets/tools/tools.css'], scripts: ['assets/tools/core.js'].concat(t.deps || [], ['assets/tools/' + t.id + '.js']),   // deps: shared scripts a tool needs first (e.g. assets/graph.js)
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.tlTitle, url: abs(toolsDir(lang)) }, { name: t.name[lang], url: abs(d) }])] }),
   maxDay([isoDay(gitDate('assets/tools/' + t.id + '.js')), guide && guide.modified]));
 }
@@ -1033,6 +1035,27 @@ function copyAssets() {
   fs.readdirSync(fontsDir).filter((f) => f.endsWith('.woff2')).forEach((f) => fs.copyFileSync(path.join(fontsDir, f), path.join(dest, 'fonts', f)));
   const lic = path.join(dist, '..', 'LICENSE');
   if (fs.existsSync(lic)) fs.copyFileSync(lic, path.join(dest, 'LICENSE.txt'));
+
+  // JSXGraph (interactive graphs), MathLive (typing maths) and MathJax (formula -> SVG/PNG in the Equation Editor):
+  // served from this site, never from a CDN, and loaded only by the pages that use them.
+  const vendor = (pkg, files, dir) => {   // files: 'same/path' or ['from/path', 'to/path']
+    const base = path.join(ROOT, 'node_modules', pkg);
+    if (!fs.existsSync(base)) { fail('thiếu thư viện ' + pkg + ' (chạy "npm ci" trước).'); return; }
+    const to = path.join(OUT, 'assets', 'vendor', dir);
+    files.forEach((f) => {
+      const from = Array.isArray(f) ? f[0] : f, dest = path.join(to, Array.isArray(f) ? f[1] : f), src = path.join(base, from);
+      if (!fs.existsSync(src)) { fail('thiếu ' + pkg + '/' + from); return; }
+      if (fs.statSync(src).isDirectory()) {
+        fs.mkdirSync(dest, { recursive: true });
+        fs.readdirSync(src).filter((x) => /\.(js|woff2)$/.test(x)).forEach((x) => fs.copyFileSync(path.join(src, x), path.join(dest, x)));
+      } else { fs.mkdirSync(path.dirname(dest), { recursive: true }); fs.copyFileSync(src, dest); }
+    });
+  };
+  vendor('jsxgraph', [['distrib/jsxgraphcore.js', 'jsxgraphcore.js'], ['distrib/jsxgraph.css', 'jsxgraph.css'], 'LICENSE.MIT'], 'jsxgraph');
+  vendor('mathlive', ['mathlive.min.js', 'fonts', 'LICENSE.txt'], 'mathlive');
+  // MathJax piece by piece (core, TeX input, SVG output): the ready-made "tex-svg" bundle also starts a speech worker we do not need
+  vendor('mathjax', ['startup.js', 'core.js', 'input/tex.js', 'input/tex/extensions', 'output/svg.js', 'LICENSE'], 'mathjax');
+  vendor('@mathjax/mathjax-newcm-font', ['svg.js', 'svg/dynamic', 'package.json'], 'mathjax-newcm-font');   // licence (Apache-2.0) is in package.json
 
   // Site fonts (Nunito for text, Baloo 2 for headings): Latin + Vietnamese only, self-hosted.
   const fdest = path.join(OUT, 'assets', 'fonts');

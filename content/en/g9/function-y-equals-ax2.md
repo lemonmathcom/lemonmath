@@ -107,6 +107,18 @@ point: (-4, 8) "(-4, 8)" left
 point: (4, 8) "(4, 8)" right
 :::
 
+Check it for yourself: on a computer or phone, press **Explore this graph** under the picture below and drag the slider $a$. When $a>0$ the parabola lies above the $x$-axis, when $a<0$ it flips below; the larger $|a|$, the narrower the two arms. The point $M$ with $x$-coordinate $2$ always stays on the graph, with $y$-coordinate $4a$.
+
+:::graph Drag the slider $a$ to see how the graph of $y=ax^2$ changes
+alt: The parabola y=x^2 with vertex O and the point M(2, 4) on the graph; on the website a slider changes a from -3 to 3 and the point M, with y-coordinate 4a, moves with it
+x: -4..4
+y: -6..6
+slider: a = 1 ; -3..3 ; 0.25
+plot: a*x^2
+point: (0, 0) "O" below-right
+point: (2, 4a) "M" right
+:::
+
 ## Points on the graph and real-life problems
 
 The point $M(x_0, y_0)$ lies on the graph of $y=ax^2$ exactly when $y_0=ax_0^2$. So we only need one point of the graph to find the coefficient $a$.

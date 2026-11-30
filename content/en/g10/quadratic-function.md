@@ -49,6 +49,19 @@ plot: -x^2
 plot: 0.5*x^2
 :::
 
+To see with your own eyes what each coefficient does, try the graph below. On a computer or phone, press **Explore this graph** and drag the three sliders: $a$ turns the arms up or down and opens or closes them, $c$ moves the whole graph up and down, and the vertex $I$ always follows the formula $x_I=-\frac{b}{2a}$. Drag $a$ to $0$ and the graph is no longer a parabola but the straight line $y=bx+c$, and the vertex disappears.
+
+:::graph Drag the sliders $a$, $b$, $c$ to see how the parabola $y=ax^2+bx+c$ changes
+alt: The parabola y=x^2-2x-3 opening upwards with vertex I(1, -4); on the website, sliders change a, b and c and the vertex I moves with them
+x: -5..5
+y: -6..6
+slider: a = 1 ; -3..3 ; 0.25
+slider: b = -2 ; -6..6 ; 0.5
+slider: c = -3 ; -5..5 ; 0.5
+plot: a*x^2 + b*x + c
+point: (-b/(2a), c - b^2/(4a)) "I" below
+:::
+
 ## Sketching a parabola
 
 Drawing a parabola does not need lots of points. A few well-chosen ones are enough, and symmetry gives you the rest. To sketch $y=ax^2+bx+c$: (1) find the vertex; (2) draw the axis of symmetry; (3) find where the graph meets the axes ($x=0$ gives $y=c$; $y=0$ gives the roots, if any); (4) use the symmetry about the axis.
