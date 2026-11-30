@@ -174,6 +174,38 @@ So the average cost per leaflet is $7\,000$ dong for $100$ leaflets and $5\,500$
 - **Forgetting when the fraction is defined.** Wrong: saying $\dfrac{x^2-4}{x+2}=x-2$ for every $x$. Why it is wrong: the fraction on the left is not defined when $x=-2$. Right: $\dfrac{x^2-4}{x+2}=x-2$ for $x\neq-2$.
 :::
 
+Now it is your turn. Type your answer in the box, for example `(x - 3)/3`, or press **Maths keyboard** to write fractions as you would on paper, then press **Check**. The page checks the value, so $\dfrac{x-3}{3}$ and $\dfrac{x}{3}-1$ both count as correct; if the expression can still be simplified, the page will tell you.
+
+:::answer Simplify the fraction
+Simplify $\dfrac{x^2-9}{3x+9}$ (for $x\neq-3$).
+::key (x - 3)/3
+::simplest
+::solution
+Factorise the numerator and the denominator: $x^2-9=(x-3)(x+3)$ (difference of two squares) and $3x+9=3(x+3)$ (common factor $3$). The common factor of the numerator and the denominator is $x+3$; divide both by it:
+$$\frac{x^2-9}{3x+9}=\frac{(x-3)(x+3)}{3(x+3)}=\frac{x-3}{3}.$$
+So $\dfrac{x^2-9}{3x+9}=\dfrac{x-3}{3}$.
+:::
+
+:::answer Simplify with a special product
+Simplify $\dfrac{x^2+2x+1}{x^2+x}$ (for $x\neq0$ and $x\neq-1$).
+::key (x + 1)/x
+::simplest
+::solution
+We have $x^2+2x+1=(x+1)^2$ (the square of a sum) and $x^2+x=x(x+1)$ (common factor $x$). Divide the numerator and the denominator by the common factor $x+1$:
+$$\frac{x^2+2x+1}{x^2+x}=\frac{(x+1)^2}{x(x+1)}=\frac{x+1}{x}.$$
+So $\dfrac{x^2+2x+1}{x^2+x}=\dfrac{x+1}{x}$.
+:::
+
+:::answer Simplify by changing a sign
+Simplify $\dfrac{2-x}{x^2-4}$ (for $x\neq2$ and $x\neq-2$).
+::key -1/(x + 2)
+::simplest
+::solution
+We have $x^2-4=(x-2)(x+2)$. The numerator $2-x$ differs from the factor $x-2$ only in sign, so we change the sign first: $2-x=-(x-2)$. Therefore
+$$\frac{2-x}{x^2-4}=\frac{-(x-2)}{(x-2)(x+2)}=\frac{-1}{x+2}=-\frac{1}{x+2}.$$
+So $\dfrac{2-x}{x^2-4}=-\dfrac{1}{x+2}$.
+:::
+
 **Connections.** Algebraic fractions extend numerical fractions to expressions with letters: the basic property is exactly that of numerical fractions, so all your factorising skills (special products, taking out a common factor) are used again. The next lesson, [adding and subtracting algebraic fractions](lesson:add-subtract-algebraic-fractions), uses the basic property to write fractions over a common denominator.
 
 ## Key terms

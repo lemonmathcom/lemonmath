@@ -10,91 +10,16 @@
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const f = (n) => (Math.round(n * 100) / 100).toString();
 
-/* ---------------- tiny expression parser ---------------- */
-function compile(src) {
-  const s = String(src).replace(/\s+/g, '').replace(/²/g, '^2').replace(/³/g, '^3').replace(/π/g, 'pi');
-  let i = 0;
-  const FN = {
-    sqrt: Math.sqrt, abs: Math.abs, sin: Math.sin, cos: Math.cos, tan: Math.tan,
-    ln: Math.log, log: Math.log10, exp: Math.exp, cbrt: Math.cbrt
-  };
-  const peek = () => s[i];
-  function num() {
-    const m = /^\d+(?:\.\d+)?/.exec(s.slice(i));
-    if (!m) throw new Error('không đọc được biểu thức "' + src + '" tại "' + s.slice(i, i + 6) + '"');
-    i += m[0].length;
-    return { k: 'n', v: parseFloat(m[0]) };
-  }
-  function atom() {
-    const c = peek();
-    if (c === '(') { i++; const e = add(); if (peek() !== ')') throw new Error('thiếu ")" trong "' + src + '"'); i++; return e; }
-    if (/\d/.test(c || '')) return num();
-    const m = /^[a-z]+/.exec(s.slice(i));
-    if (m) {
-      const name = m[0];
-      if (FN[name] && s[i + name.length] === '(') {
-        i += name.length + 1; const e = add();
-        if (peek() !== ')') throw new Error('thiếu ")" trong "' + src + '"'); i++;
-        return { k: 'f', f: FN[name], a: e };
-      }
-      if (name === 'pi') { i += 2; return { k: 'n', v: Math.PI }; }
-      if (name === 'e' ) { i += 1; return { k: 'n', v: Math.E }; }
-      if (name === 'x' || name === 'y') { i += 1; return { k: 'v', n: name }; }
-    }
-    throw new Error('không đọc được biểu thức "' + src + '" tại "' + s.slice(i, i + 6) + '"');
-  }
-  function pow() {
-    const b = atom();
-    if (peek() === '^') { i++; return { k: 'b', o: '^', l: b, r: expo() }; }
-    return b;
-  }
-  function expo() {
-    if (peek() === '-') { i++; return { k: 'u', e: expo() }; }
-    if (peek() === '+') { i++; return expo(); }
-    return pow();
-  }
-  function neg() {
-    if (peek() === '-') { i++; return { k: 'u', e: neg() }; }
-    if (peek() === '+') { i++; return neg(); }
-    return pow();
-  }
-  function mul() {
-    let l = neg();
-    for (;;) {
-      const c = peek();
-      if (c === '*' || c === '/') { i++; l = { k: 'b', o: c, l, r: neg() }; }
-      else if (c === '(' || (c && /[a-z]/.test(c)) ) { l = { k: 'b', o: '*', l, r: pow() }; } // implicit: 2x, 3(x+1)
-      else break;
-    }
-    return l;
-  }
-  function add() {
-    let l = mul();
-    for (;;) {
-      const c = peek();
-      if (c === '+' || c === '-') { i++; l = { k: 'b', o: c, l, r: mul() }; } else break;
-    }
-    return l;
-  }
-  const tree = add();
-  if (i < s.length) throw new Error('không đọc được biểu thức "' + src + '" tại "' + s.slice(i, i + 6) + '"');
-  const ev = (t, x, y) => {
-    switch (t.k) {
-      case 'n': return t.v;
-      case 'v': return t.n === 'x' ? x : y;
-      case 'u': return -ev(t.e, x, y);
-      case 'f': return t.f(ev(t.a, x, y));
-      default: {
-        const a = ev(t.l, x, y), b = ev(t.r, x, y);
-        if (t.o === '+') return a + b;
-        if (t.o === '-') return a - b;
-        if (t.o === '*') return a * b;
-        if (t.o === '/') return a / b;
-        return Math.pow(a, b);
-      }
-    }
-  };
-  return (x, y) => ev(tree, x, y);
+/* ---------------- expressions: the same reader as the browser (assets/tools/expr.js) ---------------- */
+const X = require('../assets/tools/expr.js');
+let PARAMS = {};   // slider values of the graph being drawn (static picture = the default values)
+function compile(src, allowed) {
+  let fn;
+  try { fn = X.compile(src); } catch (e) { throw new Error('không đọc được biểu thức "' + src + '" (' + e.message + ')'); }
+  const ok = ['x', 'y'].concat(allowed || Object.keys(PARAMS));
+  const bad = fn.vars.filter((v) => ok.indexOf(v) < 0);
+  if (bad.length) throw new Error('biểu thức "' + src + '" dùng chữ ' + bad.join(', ') + ' chưa khai báo (thêm dòng "slider: ' + bad[0] + ' = 1 ; -5..5")');
+  return (x, y) => fn(Object.assign({}, PARAMS, { x, y }));
 }
 
 /* ---------------- shared drawing helpers ---------------- */
@@ -145,21 +70,57 @@ function niceStep(span, target) {
   return (r < 1.5 ? 1 : r < 3.5 ? 2 : r < 7.5 ? 5 : 10) * p;
 }
 
-function wrap(svg, o) {
+function wrap(svg, o, data) {
   const cap = o.caption ? '<figcaption>' + o.captionHtml + '</figcaption>' : '';
-  return '<figure class="figure ' + o.cls + '">' + svg + cap + '</figure>';
+  return '<figure class="figure ' + o.cls + '"' + (data ? ' data-graph="' + esc(JSON.stringify(data)) + '"' : '') + '>' + svg + cap + '</figure>';
 }
 
 /* ---------------- :::graph ---------------- */
+/** "(-b/(2a), c - 1) \"S\" above" -> ['-b/(2a)', 'c - 1']: the first bracket and its partner, split at the comma between them */
+function splitPoint(s) {
+  const i = s.indexOf('(');
+  if (i < 0) return null;
+  let d = 0, comma = -1;
+  for (let k = i; k < s.length; k++) {
+    if (s[k] === '(') d++;
+    else if (s[k] === ')') { d--; if (!d) return comma > 0 ? [s.slice(i + 1, comma).trim(), s.slice(comma + 1, k).trim()] : null; }
+    else if (s[k] === ',' && d === 1) comma = k;
+  }
+  return null;
+}
 function graph(body, o) {
-  const cfg = { plots: [], points: [], hlines: [], vlines: [], segs: [], regions: [], fills: [], labels: [], alt: '' };
+  const cfg = { plots: [], points: [], hlines: [], vlines: [], segs: [], regions: [], fills: [], labels: [], sliders: [], alt: '' };
   let xr = null, yr = null;
-  body.split('\n').map((l) => l.trim()).filter(Boolean).forEach((line) => {
+  const lines = body.split('\n').map((l) => l.trim()).filter(Boolean);
+  // sliders first: "slider: a = 1 ; -3..3 ; 0.5" (name = start value ; range ; step). The printed picture uses the start values;
+  // the interactive picture (assets/graph.js) lets the reader move them.
+  PARAMS = {};
+  lines.forEach((line) => {
+    const m = /^slider:\s*([a-df-wz])\s*=\s*(-?[\d.]+)\s*;\s*(-?[\d.]+)\s*\.\.\s*(-?[\d.]+)\s*(?:;\s*([\d.]+))?\s*$/.exec(line);
+    if (/^slider:/.test(line) && !m) throw new Error('slider phải có dạng "slider: a = 1 ; -3..3" hoặc "slider: a = 1 ; -3..3 ; 0.5" (một chữ cái, không dùng x, y, e): "' + line + '"');
+    if (!m) return;
+    const sl = { n: m[1], v: parseFloat(m[2]), min: parseFloat(m[3]), max: parseFloat(m[4]), step: m[5] ? parseFloat(m[5]) : 0 };
+    if (!(sl.min < sl.max) || sl.v < sl.min || sl.v > sl.max) throw new Error('slider ' + sl.n + ': giá trị đầu phải nằm trong khoảng: "' + line + '"');
+    if (!sl.step) sl.step = niceStep(sl.max - sl.min, 40);
+    cfg.sliders.push(sl); PARAMS[sl.n] = sl.v;
+  });
+  lines.forEach((line) => {
     const m = /^([a-z]+):\s*(.*)$/.exec(line);
     if (!m) throw new Error('dòng không hiểu trong :::graph: "' + line + '"');
     const key = m[1], val = m[2];
+    if (key === 'slider') return;
     const rng = () => { const r = /^(-?[\d.]+)\s*\.\.\s*(-?[\d.]+)$/.exec(val); if (!r) throw new Error('khoảng phải có dạng "-4..4": "' + line + '"'); return [parseFloat(r[1]), parseFloat(r[2])]; };
-    const pt = (s) => { const r = /\(\s*(-?[\d.]+)\s*,\s*(-?[\d.]+)\s*\)/.exec(s); if (!r) throw new Error('toạ độ điểm phải có dạng (1, 2): "' + line + '"'); return [parseFloat(r[1]), parseFloat(r[2])]; };
+    const pt = (s) => {
+      const r = /\(\s*(-?[\d.]+)\s*,\s*(-?[\d.]+)\s*\)/.exec(s);
+      if (r) return [parseFloat(r[1]), parseFloat(r[2])];
+      // with sliders a point may follow them: point: (-b/(2a), c - b^2/(4a)) "S"
+      const xy = cfg.sliders.length ? splitPoint(s) : null;
+      if (!xy) throw new Error('toạ độ điểm phải có dạng (1, 2): "' + line + '"');
+      const fx = compile(xy[0]), fy = compile(xy[1]), p = [fx(0, 0), fy(0, 0)];
+      if (!isFinite(p[0]) || !isFinite(p[1])) throw new Error('điểm không xác định với giá trị đầu của slider: "' + line + '"');
+      p.src = xy;
+      return p;
+    };
     const dashed = /;\s*dashed\s*$/.test(val);
     const clean = val.replace(/;\s*dashed\s*$/, '');
     if (key === 'alt') cfg.alt = val;
@@ -169,7 +130,7 @@ function graph(body, o) {
       const parts = clean.split(';').map((t) => t.trim());
       let dom = null;
       if (parts[1] && /\.\./.test(parts[1])) { const r = /^(-?[\d.]+)\s*\.\.\s*(-?[\d.]+)$/.exec(parts[1]); if (r) dom = [parseFloat(r[1]), parseFloat(r[2])]; }
-      cfg.plots.push({ fn: compile(parts[0]), dom, dashed: dashed || parts.indexOf('dashed') > 0 });
+      cfg.plots.push({ fn: compile(parts[0]), src: parts[0], dom, dashed: dashed || parts.indexOf('dashed') > 0 });
     }
     else if (key === 'point' || key === 'open') cfg.points.push({ p: pt(val), text: parseLabelText(val), open: key === 'open', pos: (/"\s+([a-z-]+)\s*$/.exec(val) || [])[1] });
     else if (key === 'vline') cfg.vlines.push({ v: parseFloat(clean), dashed });
@@ -309,7 +270,21 @@ function graph(body, o) {
 
   const fit = fitViewBox(W, H);
   const svg = '<svg class="fsvg" viewBox="' + fit.vb + '" style="max-width:' + fit.w + 'px" role="img" aria-label="' + esc(cfg.alt) + '">' + s + '</svg>';
-  return wrap(svg, o);
+  // function graphs can also be opened as an interactive picture (assets/graph.js + JSXGraph): zoom, move, read off points,
+  // move the sliders. Shaded regions and areas stay printed pictures only.
+  const live = cfg.plots.length && !cfg.regions.length && !cfg.fills.length && !nline;
+  const data = live ? {
+    x: xr, y: yr, free: cfg.shape === 'free' || undefined, alt: cfg.alt,
+    plots: cfg.plots.map((p) => ({ f: p.src, dom: p.dom || undefined, dash: p.dashed || undefined })),
+    points: cfg.points.length ? cfg.points.map((p) => ({ p: p.p.src || p.p, t: p.text || undefined, open: p.open || undefined, pos: p.pos || undefined })) : undefined,
+    segs: cfg.segs.length ? cfg.segs.map((g) => [g.a, g.b, g.dashed ? 1 : 0]) : undefined,
+    vl: cfg.vlines.length ? cfg.vlines.map((l) => [l.v, l.dashed ? 1 : 0]) : undefined,
+    hl: cfg.hlines.length ? cfg.hlines.map((l) => [l.v, l.dashed ? 1 : 0]) : undefined,
+    labels: cfg.labels.length ? cfg.labels.map((l) => ({ p: l.p.src || l.p, t: l.text })) : undefined,
+    sliders: cfg.sliders.length ? cfg.sliders : undefined
+  } : null;
+  PARAMS = {};
+  return wrap(svg, o, data);
 }
 
 /* ---------------- :::diagram ---------------- */

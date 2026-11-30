@@ -49,6 +49,19 @@ plot: -x^2
 plot: 0.5*x^2
 :::
 
+Muốn thấy tận mắt từng hệ số làm gì với parabol, bạn hãy thử với hình dưới đây. Trên máy tính hay điện thoại, bấm **Mở hình tương tác** rồi kéo ba thanh trượt: $a$ đổi hướng và độ mở của hai nhánh, $c$ dời cả đồ thị lên xuống, còn đỉnh $I$ luôn chạy theo công thức $x_I=-\frac{b}{2a}$. Khi kéo $a$ về $0$, đồ thị không còn là parabol nữa mà thành đường thẳng $y=bx+c$, và đỉnh biến mất.
+
+:::graph Kéo các thanh trượt $a$, $b$, $c$ để xem parabol $y=ax^2+bx+c$ thay đổi
+alt: Parabol y=x^2-2x-3 bề lõm hướng lên, đỉnh I(1; -4); trên trang web có thanh trượt để đổi a, b, c và đỉnh I di chuyển theo
+x: -5..5
+y: -6..6
+slider: a = 1 ; -3..3 ; 0.25
+slider: b = -2 ; -6..6 ; 0.5
+slider: c = -3 ; -5..5 ; 0.5
+plot: a*x^2 + b*x + c
+point: (-b/(2a), c - b^2/(4a)) "I" below
+:::
+
 ## Vẽ phác parabol
 
 Vẽ parabol không cần thật nhiều điểm. Chỉ vài điểm "đắt giá" là đủ, phần còn lại nhờ tính đối xứng. Để vẽ phác $y=ax^2+bx+c$: (1) tìm đỉnh; (2) vẽ trục đối xứng; (3) tìm giao điểm của đồ thị với các trục ($x=0$ cho $y=c$; $y=0$ cho các nghiệm, nếu có); (4) dùng tính đối xứng qua trục.

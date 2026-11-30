@@ -107,6 +107,18 @@ point: (-4, 8) "(-4; 8)" left
 point: (4, 8) "(4; 8)" right
 :::
 
+Bạn hãy tự kiểm chứng: trên máy tính hay điện thoại, bấm **Mở hình tương tác** ở hình dưới rồi kéo thanh trượt $a$. Khi $a>0$ parabol nằm phía trên trục hoành, khi $a<0$ nó lật xuống phía dưới; $|a|$ càng lớn thì hai nhánh càng hẹp. Điểm $M$ có hoành độ $2$ luôn nằm trên đồ thị, với tung độ $4a$.
+
+:::graph Kéo thanh trượt $a$ để xem đồ thị $y=ax^2$ thay đổi
+alt: Parabol y=x^2 đỉnh O và điểm M(2; 4) trên đồ thị; trên trang web có thanh trượt để đổi a từ -3 đến 3 và điểm M có tung độ 4a di chuyển theo
+x: -4..4
+y: -6..6
+slider: a = 1 ; -3..3 ; 0.25
+plot: a*x^2
+point: (0, 0) "O" below-right
+point: (2, 4a) "M" right
+:::
+
 ## Điểm thuộc đồ thị và bài toán thực tế
 
 Điểm $M(x_0; y_0)$ thuộc đồ thị của hàm số $y=ax^2$ khi và chỉ khi $y_0=ax_0^2$. Nhờ vậy, chỉ cần biết một điểm của đồ thị là ta tìm được hệ số $a$.
