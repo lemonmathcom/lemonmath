@@ -1,30 +1,30 @@
 [
   {
-    "key": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/zga4uh/lemonmath_L10_zga4uh_de.pdf",
-    "code": "zga4uh",
+    "key": "tai-lieu/lop-09/phieu-bai-tap/2026-2027/pf7o25/lemonmath_L09_pf7o25_de.pdf",
+    "code": "pf7o25",
     "contentType": "application/pdf",
-    "bytes": 151020,
-    "sha256": "7570391c8007c697976b2796513ddfcc4517d08277015ca167e812c8f9d049aa"
+    "bytes": 132305,
+    "sha256": "edeeef5b231f0dfc0c6861351a8d5b61a12557affad599ebc243698dcaa0ea40"
   },
   {
-    "key": "tai-lieu/lop-10/phieu-bai-tap/2026-2027/zga4uh/lemonmath_L10_zga4uh_loi-giai.pdf",
-    "code": "zga4uh",
+    "key": "tai-lieu/lop-09/phieu-bai-tap/2026-2027/pf7o25/lemonmath_L09_pf7o25_loi-giai.pdf",
+    "code": "pf7o25",
     "contentType": "application/pdf",
-    "bytes": 184681,
-    "sha256": "d0fba2e11a263f0f0349a6edb2515d0dd95d33964df4ca51d3f142894379d8fe"
+    "bytes": 186436,
+    "sha256": "8f7694d38e7a1102f1954b5b414d3f67098dc54481bdebb2825ca9c2429f8721"
   },
   {
-    "key": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/c4xk5y/lemonmath_L11_c4xk5y_de.pdf",
-    "code": "c4xk5y",
+    "key": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/nvf2hp/lemonmath_L12_nvf2hp_de.pdf",
+    "code": "nvf2hp",
     "contentType": "application/pdf",
-    "bytes": 153762,
-    "sha256": "4305751b46d6c2a0bb0404db748852b426bfe62e301a5085074e0ab892104473"
+    "bytes": 175186,
+    "sha256": "711594d893c0ab5bb5a24c4238185564cf02daf9560d5559b53f1a59538b3cd0"
   },
   {
-    "key": "tai-lieu/lop-11/phieu-bai-tap/2026-2027/c4xk5y/lemonmath_L11_c4xk5y_loi-giai.pdf",
-    "code": "c4xk5y",
+    "key": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/nvf2hp/lemonmath_L12_nvf2hp_loi-giai.pdf",
+    "code": "nvf2hp",
     "contentType": "application/pdf",
-    "bytes": 215893,
-    "sha256": "31383cb02b3199630f635f7dd2f1044162d0883b3752de5d828f328992328400"
+    "bytes": 239157,
+    "sha256": "160d3a9e8cd58e1432ab9e5511c674c59e10060f96051543e4d6163b0c9eeb12"
   }
 ]

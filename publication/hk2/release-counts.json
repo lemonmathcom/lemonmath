@@ -4,6 +4,10 @@
   "objects": 4,
   "pdfs": 4,
   "words": 0,
-  "previous_qr_count": 569,
-  "total_qr_count": 571
+  "previous_qr_count": 571,
+  "total_qr_count": 573,
+  "previous_page_sha256": {
+    "zga4uh": "2dc353d79029467f00fe952e9a71b3f67310f3286c6693e07eb99292a1387a1c",
+    "c4xk5y": "cb0abb4ad8020c5d8ca15a0fc218e25507145da0254a3c57ad0afa7e49d8a12d"
+  }
 }
