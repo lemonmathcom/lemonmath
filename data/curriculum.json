@@ -7,7 +7,8 @@
     "verify": { "google": "uasMEvj5Mx2JKhXh_ibckxpB1MWIHRTAvvNPT0LKwj0" },
     "live": { "firebase": "https://lemonmathlive-default-rtdb.asia-southeast1.firebasedatabase.app" },
     "api": "https://lemonmath-api.chanh101.workers.dev",
-    "math": { "mode": "hybrid", "keep": 25 }
+    "math": { "mode": "hybrid", "keep": 25 },
+    "hosting": { "pages": false, "maxFiles": 20000 }
   },
   "grades": [
     {

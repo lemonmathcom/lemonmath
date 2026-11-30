@@ -36,17 +36,20 @@ jobs:
       - name: Build the website
         run: npm run build
 
+      # GitHub Pages: only a warm backup since 26/11/2026 (lemonmath.com is served by Cloudflare). Never blocks.
       - name: Setup Pages
+        continue-on-error: true
         uses: actions/configure-pages@v5
 
       - name: Upload the website
+        continue-on-error: true
         uses: actions/upload-pages-artifact@v4
         with:
           path: dist
 
-      # Stage 2 of the hosting plan (26/11/2026): the same dist/ also goes to Cloudflare Workers as static files
-      # (site/wrangler.jsonc, wrangler pinned in api/package.json). Until lemonmath.com points to Cloudflare this copy
-      # only answers at lemonmath-site.<account>.workers.dev. A failure here never stops the GitHub Pages deploy.
+      # lemonmath.com is served by Cloudflare Workers since 26/11/2026 (site/wrangler.jsonc, wrangler pinned in
+      # api/package.json, giao-viec/CLOUDFLARE.md). A failure here fails the run, so the live site never silently
+      # stays on an old version.
       - name: Cloudflare secrets
         id: cf
         env:
@@ -63,13 +66,19 @@ jobs:
 
       - name: Deploy to Cloudflare Workers
         if: steps.cf.outputs.ok == 'true'
-        continue-on-error: true
         run: |
           cd api && npm ci --silent
-          npx wrangler deploy --config ../site/wrangler.jsonc || { echo "::warning::Chưa đăng được bản web lên Cloudflare Workers (GitHub Pages vẫn đăng bình thường)."; exit 1; }
+          npx wrangler deploy --config ../site/wrangler.jsonc || { echo "::error::Chưa đăng được bản web lên Cloudflare Workers: lemonmath.com vẫn là bản trước."; exit 1; }
+
+      - name: No Cloudflare secrets
+        if: steps.cf.outputs.ok != 'true'
+        run: |
+          echo "::error::Thiếu CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID, lemonmath.com không được cập nhật."
+          exit 1
 
   deploy:
     needs: build
+    continue-on-error: true
     runs-on: ubuntu-latest
     environment:
       name: github-pages

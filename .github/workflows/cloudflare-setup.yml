@@ -88,6 +88,11 @@ jobs:
             done
             curl -s "$B/vi/" | grep -o '<title>[^<]*</title>' | head -1
           fi
+          echo "== Trang thật (hỏi thẳng 1.1.1.1)"
+          for U in "$ZONE/" "$ZONE/vi/" "$ZONE/vi/lop-10/" "www.$ZONE/vi/" "$DOCS_HOST/"; do
+            H=${U%%/*}; IP=$(curl -s -H 'accept: application/dns-json' "https://1.1.1.1/dns-query?name=$H&type=A" | jq -r '[.Answer[]? | select(.type==1) | .data][0] // empty')
+            echo "  $(curl -s -o /dev/null -w '%{http_code} %header{server} %{redirect_url}' --resolve "$H:443:$IP" "https://$U")  https://$U ($IP)"
+          done
           echo "== Tên miền gắn với Worker"; cf GET "/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains" | jq -r '.result[] | "\(.hostname) -> \(.service)"' || echo "(không đọc được)"
           echo "== R2"; R=$(cf GET "/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets") && echo "$R" | jq -r '.result.buckets[]?.name' || { echo -n "chưa dùng được R2: "; echo "$R" | errors; }
 

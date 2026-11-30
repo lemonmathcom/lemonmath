@@ -102,8 +102,8 @@ if (!/^https:\/\/[^\s/]+$/.test(site.url)) fail('data/curriculum.json: "url" ph�
 
 const LANGS = ['en', 'vi'];
 const LANG = {
-  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', contact: 'contact', paper: 'learn-on-paper', parents: 'parents', week: 'this-week', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
-  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', contact: 'lien-he', paper: 'hoc-tren-giay', parents: 'phu-huynh', week: 'bai-cua-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
+  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', contact: 'contact', paper: 'learn-on-paper', parents: 'parents', week: 'this-week', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
+  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', contact: 'lien-he', paper: 'hoc-tren-giay', parents: 'phu-huynh', week: 'bai-cua-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
 };
 const LEVEL = (n) => (n <= 5 ? 'primary' : n <= 9 ? 'middle' : 'high');
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -176,6 +176,12 @@ const arenaDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].arena);
 const groupsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].groups);
 const toolsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].tools);
 const toolDir = (lang, t) => px.join(toolsDir(lang), t.slug[lang]);
+/* Lemon Calculator (assets/calc.js, loaded by the small assets/calc-btn.js): the round button on lesson, chapter and grade pages from grade 8 up and on exam pages
+   (owner's decision 26/11/2026: only students from grade 8 up get it), and the full-size page /vi/may-tinh/, /calculator/.
+   "site" → "calc": false in data/curriculum.json turns the button off everywhere (the page stays). */
+const calcDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].calc);
+const CALC_FROM = 8;
+const calcOn = (o) => cfg.site.calc !== false && !o.noCalc && (o.level === 'exam' || !!(o.side && o.side.grade && (o.side.grade.exam || o.side.grade.n >= CALC_FROM)));
 const abs = (dir) => site.url + '/' + (dir ? dir + '/' : '');
 const other = (lang) => (lang === 'en' ? 'vi' : 'en');
 
@@ -465,7 +471,7 @@ function shell(o) {
     spreadHtml(lang, canonical, o.title) +
     '<footer class="footer">\n  ' + mascot({ cls: 'foot-mark' }) + '\n  <p>© ' + YEAR + ' ' + esc(site.name) + ' · ' + esc(T.footer) + '</p>\n' +
     '  <nav aria-label="' + esc(T.aboutNav) + '"><a href="' + relDir(d, aboutDir(lang)) + '">' + esc(T.about) + '</a> · <a href="' + relDir(d, contactDir(lang)) + '">' + esc(T.contact) + '</a> · <a href="' + relDir(d, privacyDir(lang)) + '">' + esc(T.privacy) + '</a> · <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>' + (TOOLS ? ' · <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a>' : '') + ' · <a href="https://github.com/lemonmathcom/lemonmath/issues">' + esc(T.report) + '</a> · <button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></nav>\n</footer>\n' +
-    '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
+    '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
 }
 
 function put(lang, dir, altDir, html, lastmod, noindex) {
@@ -887,6 +893,15 @@ function arenaPage(lang) {
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.arTitle, url: abs(d) }])] }), null);
 }
 
+/* Lemon Calculator, full size: the same calculator as the round button, mounted in the page (assets/calc.js finds #lmc-page). */
+function calcPage(lang) {
+  const T = UI[lang], d = calcDir(lang), alt = calcDir(other(lang));
+  const body = '<article class="lesson about calc-page"><h1>' + esc(T.calcTitle) + '</h1>\n<p class="lead">' + esc(T.calcLead) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
+    '<div id="lmc-page" hidden></div>\n<h2>' + esc(T.calcAboutH) + '</h2>\n<p>' + esc(T.calcAbout) + '</p>\n<h2>' + esc(T.calcHowH) + '</h2>\n<ul>' + T.calcHow.map((x) => '<li>' + x + '</li>').join('') + '</ul>\n<p class="soon-note">' + esc(T.calcNote) + '</p></article>';
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.calcTitle + ' | ' + site.name, description: T.calcDesc, body, scripts: ['assets/calc.js'],
+    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.calcTitle, url: abs(d) }])] }), null);
+}
+
 /* Study groups: a weekly goal for a group of friends, cheers, today's challenge (assets/groups.js, API /v1/groups/*). */
 function groupsPage(lang) {
   const T = UI[lang], d = groupsDir(lang), alt = groupsDir(other(lang));
@@ -1170,7 +1185,7 @@ function writePwa() {
   const core = ['/', '/vi/', '/offline.html', '/' + offlineDir('en') + '/', '/' + offlineDir('vi') + '/', '/' + journeyDir('en') + '/', '/' + journeyDir('vi') + '/', '/' + journeyDir('en') + '/lessons.json', '/' + journeyDir('vi') + '/lessons.json', '/assets/journey.js', '/offline-data/packs.json', '/assets/style.css', '/assets/print.css', '/assets/site.js', '/assets/fonts.css', '/assets/katex/katex.min.css',
     '/assets/fonts/nunito-latin-wght-normal.woff2', '/assets/fonts/nunito-vietnamese-wght-normal.woff2',
     '/assets/fonts/baloo-2-latin-800-normal.woff2', '/assets/fonts/baloo-2-vietnamese-800-normal.woff2',
-    '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json'];
+    '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];
   if (HYBRID) core.push('/assets/katex/katex.min.js', '/assets/math.js'); // pages draw part of their formulas in the browser, also offline
   const h = crypto.createHash('sha1');
   const tpl = fs.readFileSync(path.join(__dirname, 'sw.template.js'), 'utf8');
@@ -1347,6 +1362,7 @@ async function main() {
     if (teach[lang] && API_URL) { classroomPage(lang); homeworkPage(lang); }
     journeyPage(lang);
     arenaPage(lang);
+    calcPage(lang);
     if (API_URL) groupsPage(lang);
     formulasPage(lang);
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
