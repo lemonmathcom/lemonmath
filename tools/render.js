@@ -5,7 +5,7 @@
  *
  * Turns a Markdown lesson into HTML, with:
  *   - $inline$ and $$display$$ math drawn by KaTeX
- *   - ::: boxes (definition, theorem, example, note, tip, warning, practice, solution)
+ *   - ::: boxes (definition, theorem, example, note, tip, warning, practice, solution; answer = "check yourself" box with a typed answer)
  *   - ids on ## and ### headings, plus a list of the ## headings for a table of contents
  *
  * Order matters:
@@ -37,6 +37,12 @@ const SOLUTION = { en: 'Show solution', vi: 'Xem lời giải' };
 const APPENDIX = { en: 'Solutions and answers', vi: 'Lời giải và đáp án', note: { en: 'Try each exercise on your own first, then check here.', vi: 'Hãy tự làm từng bài trước, rồi mới đối chiếu ở đây.' }, quiz: { en: 'Mini test: answers', vi: 'Kiểm tra mini: đáp án' } };
 const EXERCISE = { en: 'Exercise', vi: 'Bài' };
 const HINTS = { en: 'What you need and how to start', vi: 'Kiến thức và gợi ý cách làm' };
+// :::answer — a question the reader answers by typing an expression; the page checks it (assets/answer.js, MathLive optional)
+const ANSWER = {
+  en: { kind: 'Check yourself', check: 'Check', ph: 'Type your answer, e.g. (x - 3)/3', kb: '⌨ Maths keyboard', label: 'Your answer', key: 'Answer' },
+  vi: { kind: 'Tự kiểm tra', check: 'Kiểm tra', ph: 'Gõ đáp án, ví dụ (x - 3)/3', kb: '⌨ Bàn phím toán', label: 'Đáp án của bạn', key: 'Đáp án' }
+};
+const LMX = require('../assets/tools/expr.js');
 const QZ = {
   vi: { kind: 'Kiểm tra mini', examKind: 'Đề luyện thi', parts: ['Phần I. Trắc nghiệm nhiều phương án lựa chọn', 'Phần II. Trắc nghiệm đúng sai', 'Phần III. Trắc nghiệm trả lời ngắn'],
     q: 'Câu', T: 'Đúng', F: 'Sai', claim: 'Ý', answer: 'Đáp án', submit: 'Nộp bài và chấm điểm', retry: 'Làm lại', keys: 'Xem đáp án và giải thích',
@@ -141,7 +147,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid) {
   let out = '';
   let last = 0;
   let m;
-  let exNo = 0, egNo = 0, qzNo = 0, apx = '';
+  let exNo = 0, egNo = 0, qzNo = 0, anNo = 0, apx = '';
   while ((m = re.exec(text))) {
     out += parse(text.slice(last, m.index));
     let type = m[1];
@@ -157,6 +163,33 @@ function blocks(text, parse, restoreCode, warn, lang, uid) {
       } catch (e) {
         throw new Error(':::' + type + ': ' + e.message);
       }
+    } else if (type === 'answer') {
+      // :::answer [title]  question  ::key <expression>  [::tol 0.01]  [::simplest]  [::solution  worked solution]  :::
+      anNo++;
+      const A = ANSWER[lang];
+      let q = '', key = '', tol = '', simplest = false, sol = '', inSol = false;
+      body.split('\n').forEach((l) => {
+        const k = /^::(key|tol|simplest|solution)[ \t]*(.*)$/.exec(l);
+        if (k && k[1] === 'key') key = k[2].trim();
+        else if (k && k[1] === 'tol') tol = k[2].trim().replace(',', '.');
+        else if (k && k[1] === 'simplest') simplest = true;
+        else if (k && k[1] === 'solution') inSol = true;
+        else if (inSol) sol += l + '\n'; else q += l + '\n';
+      });
+      if (!key) throw new Error(':::answer số ' + anNo + ' thiếu dòng "::key <đáp án>"');
+      try { LMX.compile(key, { decimalComma: true }); } catch (e) {
+        try { LMX.compile(key); } catch (e2) { throw new Error(':::answer số ' + anNo + ': không đọc được đáp án "' + key + '" (' + e2.message + ')'); }
+      }
+      if (tol && !(parseFloat(tol) > 0)) throw new Error(':::answer số ' + anNo + ': ::tol phải là số dương');
+      const id = 'an-' + anNo;
+      out += '<section class="box box-answer" id="' + id + '" data-key="' + esc(key) + '"' + (tol ? ' data-tol="' + esc(tol) + '"' : '') + (simplest ? ' data-simplest' : '') + '><div class="box-title"><span class="box-kind">' + A.kind + '</span>' + (title ? ' ' + esc(title) : '') + '</div><div class="box-body">' +
+        '<div class="an-q">' + parse(q) + '</div>' +
+        '<form class="an-form" novalidate><label class="sr" for="' + id + '-in">' + A.label + '</label><span class="an-field"><input type="text" id="' + id + '-in" class="an-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="' + esc(A.ph) + '"></span>' +
+        '<button type="submit" class="btn an-check">' + A.check + '</button><button type="button" class="btn btn-outline an-kb" hidden>' + A.kb + '</button></form>' +
+        '<p class="an-msg" aria-live="polite"></p>' +
+        (sol.trim() ? '<details class="ex-sol"><summary>' + SOLUTION[lang] + '</summary><div class="ex-sol-b">' + parse(sol) + '</div></details>' : '') +
+        '<div class="ex-write" aria-hidden="true"></div></div></section>';
+      apx += '<div class="pa-item"><b>' + A.kind + ' ' + anNo + '.</b> ' + A.key + ': ' + esc(key) + '.' + (sol.trim() ? parse(sol) : '') + '</div>';
     } else if (type === 'quiz') {
       qzNo++;
       const L = QZ[lang], items = parseQuiz(body);

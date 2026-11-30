@@ -174,6 +174,38 @@ Vậy chi phí trung bình mỗi tờ là $7\,000$ đồng khi in $100$ tờ và
 - **Quên điều kiện xác định.** Sai: nói $\dfrac{x^2-4}{x+2}=x-2$ với mọi $x$. Lí do sai: phân thức bên trái không xác định khi $x=-2$. Đúng: $\dfrac{x^2-4}{x+2}=x-2$ với $x\neq-2$.
 :::
 
+Bây giờ đến lượt bạn. Gõ đáp án vào ô, ví dụ `(x - 3)/3`, hoặc bấm **Bàn phím toán** để gõ phân số như viết trên giấy, rồi bấm **Kiểm tra**. Trang chấm theo giá trị nên $\dfrac{x-3}{3}$ hay $\dfrac{x}{3}-1$ đều được tính là đúng; còn nếu biểu thức vẫn rút gọn tiếp được, trang sẽ nhắc bạn.
+
+:::answer Rút gọn phân thức
+Rút gọn phân thức $\dfrac{x^2-9}{3x+9}$ (với $x\neq-3$).
+::key (x - 3)/3
+::simplest
+::solution
+Phân tích tử và mẫu thành nhân tử: $x^2-9=(x-3)(x+3)$ (hiệu hai bình phương) và $3x+9=3(x+3)$ (đặt nhân tử chung $3$). Tử và mẫu có nhân tử chung $x+3$, chia cả tử và mẫu cho nhân tử chung đó:
+$$\frac{x^2-9}{3x+9}=\frac{(x-3)(x+3)}{3(x+3)}=\frac{x-3}{3}.$$
+Vậy $\dfrac{x^2-9}{3x+9}=\dfrac{x-3}{3}$.
+:::
+
+:::answer Rút gọn nhờ hằng đẳng thức
+Rút gọn phân thức $\dfrac{x^2+2x+1}{x^2+x}$ (với $x\neq0$ và $x\neq-1$).
+::key (x + 1)/x
+::simplest
+::solution
+Ta có $x^2+2x+1=(x+1)^2$ (bình phương của một tổng) và $x^2+x=x(x+1)$ (đặt nhân tử chung $x$). Chia cả tử và mẫu cho nhân tử chung $x+1$:
+$$\frac{x^2+2x+1}{x^2+x}=\frac{(x+1)^2}{x(x+1)}=\frac{x+1}{x}.$$
+Vậy $\dfrac{x^2+2x+1}{x^2+x}=\dfrac{x+1}{x}$.
+:::
+
+:::answer Rút gọn có đổi dấu
+Rút gọn phân thức $\dfrac{2-x}{x^2-4}$ (với $x\neq2$ và $x\neq-2$).
+::key -1/(x + 2)
+::simplest
+::solution
+Ta có $x^2-4=(x-2)(x+2)$. Tử $2-x$ chỉ khác nhân tử $x-2$ về dấu, nên ta đổi dấu trước: $2-x=-(x-2)$. Do đó
+$$\frac{2-x}{x^2-4}=\frac{-(x-2)}{(x-2)(x+2)}=\frac{-1}{x+2}=-\frac{1}{x+2}.$$
+Vậy $\dfrac{2-x}{x^2-4}=-\dfrac{1}{x+2}$.
+:::
+
 **Kết nối.** Phân thức đại số là phân số mở rộng cho biểu thức chứa chữ: tính chất cơ bản giống hệt tính chất của phân số, nên mọi kĩ năng phân tích đa thức thành nhân tử (hằng đẳng thức, đặt nhân tử chung) được dùng lại. Bài tiếp theo, [phép cộng và phép trừ phân thức đại số](lesson:add-subtract-algebraic-fractions), dùng tính chất cơ bản để quy đồng mẫu thức.
 
 ## Thuật ngữ
