@@ -1637,8 +1637,10 @@
   var BASEKEY = { neg: 'HA', inv: 'HB', abs: 'HC', sin: 'HD', cos: 'HE', tan: 'HF' }; // hexadecimal digits in base-n
   function keyHtml(k) {
     var lab = T.key[k.id] || (k.id.length === 1 ? null : k.id), face = k.sep ? '<span class="sepf">' + esc(sepm()) + '</span>' : k.dot ? '<span class="dotf">' + esc(decm()) + '</span>' : k.l;
-    return '<div class="lmc-k ' + (k.c || '') + '"><div class="kl"><span class="s">' + (k.sl || '') + '</span><span class="a">' + (k.al || '') + '</span></div>' +
-      '<button type="button" data-k="' + esc(k.id) + '"' + (lab ? ' aria-label="' + esc(lab) + '"' : '') + ' class="' + (k.s ? 'hs ' : '') + (k.a ? 'ha' : '') + '"><span class="fm">' + face + '</span>' +
+    // the SHIFT (orange) and ALPHA (purple) labels sit in the top corners of the key, so no row of space goes to them
+    var small = (k.sl ? '<span class="ls" aria-hidden="true">' + k.sl + '</span>' : '') + (k.al ? '<span class="la" aria-hidden="true">' + k.al + '</span>' : '');
+    return '<div class="lmc-k ' + (k.c || '') + '">' +
+      '<button type="button" data-k="' + esc(k.id) + '"' + (lab ? ' aria-label="' + esc(lab) + '"' : '') + ' class="' + (k.s ? 'hs ' : '') + (k.a ? 'ha ' : '') + (small ? 'lb' : '') + '">' + small + '<span class="fm">' + face + '</span>' +
       (k.s ? '<span class="fs">' + k.sl + '</span>' : '') + (k.a ? '<span class="fa">' + k.al + '</span>' : '') + '</button></div>';
   }
 
@@ -2363,7 +2365,7 @@
     stEl.innerHTML = status();
     var keep = scr.scrollTop, same = scr.getAttribute('data-v') === S.view + S.mode, x = screen();
     scr.innerHTML = x.h; scr.setAttribute('data-v', S.view + S.mode);
-    if (same && (S.view === 'out' || S.view === 'menu' || S.view === 'cells')) scr.scrollTop = keep; else scr.scrollTop = 0;
+    if (same && (S.view === 'out' || S.view === 'menu' || S.view === 'cells')) scr.scrollTop = keep; else scr.scrollTop = S.view === 'result' ? scr.scrollHeight : 0; // the answer stays in sight
     if (scrollReq) { scr.scrollTop += scrollReq * 34; scrollReq = 0; }
     var on = scr.querySelector('.ml .on, .cg .on');
     if (on) {
@@ -2458,8 +2460,24 @@
     '.lmc-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}',
     '.lmc-page{width:100%;max-width:400px;margin:18px auto 26px}.lmc-page .lmc-lcd{height:170px}.lmc-page .lmc-k button{height:36px}.lmc-page .lmc-k.n button,.lmc-page .lmc-k.op button,.lmc-page .lmc-k.dl button,.lmc-page .lmc-k.eq button{height:46px}',
     '@media (max-width:560px){.lmc-float{left:0;right:0!important;bottom:0!important;top:auto!important;width:auto;border-radius:22px 22px 0 0;border-bottom:0;box-shadow:0 -6px 30px rgba(0,0,0,.3);padding-bottom:env(safe-area-inset-bottom,0px)}.lmc-float .lmc-bar{cursor:default}}',
-    '@media (max-height:700px){.lmc-float .lmc-lcd{height:118px}.lmc-float .lmc-k button{height:27px}.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button,.lmc-float .lmc-k.dl button,.lmc-float .lmc-k.eq button{height:34px}.lmc-float .lmc-k .kl{height:11px;font-size:9px;line-height:11px}}',
-    '@media (max-height:600px){.lmc-float .lmc-lcd{height:96px}.lmc-float .lmc-bar{padding-top:4px}.lmc-float .lmc-k button{height:25px}.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button,.lmc-float .lmc-k.dl button,.lmc-float .lmc-k.eq button{height:31px}}',
+    /* labels inside the keys */
+    '.lmc-k button{position:relative}.lmc-k button .ls,.lmc-k button .la{position:absolute;top:2px;font:800 8px/1 var(--lf);white-space:nowrap;pointer-events:none}',
+    '.lmc-k button .ls{left:4px;color:#FDBA74}.lmc-k button .la{right:4px;color:#A5B4FC}.lmc-k button.lb>.fm,.lmc-k button.lb>.fs,.lmc-k button.lb>.fa{margin-top:8px}',
+    '.lmc-k.n button .ls,.lmc-k.op button .ls,.lmc-k.ar button .ls,.lmc-k.xk button .ls,.lmc-k.op2 button .ls{color:#C2410C}.lmc-k.n button .la,.lmc-k.op button .la,.lmc-k.xk button .la{color:#4338CA}',
+    '.lmc-k.dl button .ls{color:#FFEDD5}.lmc-k.dl button .la{color:#E0E7FF}.lmc-k.eq button .ls{color:#D1FAE5}.lmc.sh .lmc-k button .ls,.lmc.al .lmc-k button .la{visibility:hidden}',
+    '.lmc-k button .ls sup,.lmc-k button .la sup{vertical-align:.35em}.lmc-k button .ls .kb{width:.6em;height:.7em}',
+    /* compact window on lesson pages (owner's request 01/12/2026: take less room from the page) */
+    '.lmc-float{width:292px}.lmc-float .lmc-bar{padding:5px 7px 0 11px;gap:4px}.lmc-float .lmc-ttl{font-size:13px}.lmc-float .lmc-bar button,.lmc-float .lmc-bar a{width:25px;height:25px;font-size:12px;border-width:1px}',
+    '.lmc-float .lmc-lcd{height:100px;margin:4px 8px 6px;border-width:1.5px;border-radius:10px}.lmc-float .lmc-st{padding-top:3px;min-height:14px}',
+    '.lmc-float .lmc-scr .xin{font-size:18px;min-height:30px;padding-top:2px}.lmc-float .lmc-scr .xout{font-size:21px;padding-top:2px}.lmc-float .lmc-scr .pl{font-size:17px}.lmc-float .lmc-scr .ol{font-size:17px}',
+    '.lmc-float .lmc-keys{padding:0 8px 8px}.lmc-float .lmc-g7,.lmc-float .lmc-g6,.lmc-float .lmc-g5{gap:4px}.lmc-float .lmc-g7{margin-bottom:4px}.lmc-float .lmc-g5{margin-top:5px;column-gap:5px}',
+    '.lmc-float .lmc-k button{height:30px;font-size:11.5px;border-radius:8px;border-width:1px}.lmc-float .lmc-k button .ls,.lmc-float .lmc-k button .la{font-size:7.5px}',
+    '.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button,.lmc-float .lmc-k.dl button,.lmc-float .lmc-k.eq button{height:33px}.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button{font-size:17px}.lmc-float .lmc-k.n.sm button{font-size:12px}.lmc-float .lmc-k.eq button{font-size:20px}.lmc-float .lmc-k.dl button{font-size:13px}',
+    '.lmc-float.min .lmc-lcd{height:78px;margin-bottom:8px}',
+    '.lmc-float .lmc-scr .rv .xin{font-size:15px;min-height:0;opacity:.8}.lmc-float .lmc-scr .xout{font-size:20px}.lmc-float .lmc-g7 .lmc-k button{font-size:9.5px;letter-spacing:-.02em}.lmc-float .lmc-g7 .lmc-k.ar button{font-size:11px}',
+    '@media (max-width:560px){.lmc-float{width:auto}.lmc-float .lmc-lcd{height:100px}.lmc-float .lmc-k button{height:clamp(25px,4vh,30px)}.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button,.lmc-float .lmc-k.dl button,.lmc-float .lmc-k.eq button{height:clamp(28px,4.6vh,34px)}.lmc-float .lmc-g6,.lmc-float .lmc-g5{row-gap:3px}}',
+    '@media (max-height:620px){.lmc-float .lmc-lcd{height:78px}.lmc-float .lmc-k button{height:25px}.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button,.lmc-float .lmc-k.dl button,.lmc-float .lmc-k.eq button{height:28px}}',
+    '.lmc-page .lmc-k button .ls,.lmc-page .lmc-k button .la{font-size:9px;top:3px}.lmc-page .lmc-k button.lb>.fm,.lmc-page .lmc-k button.lb>.fs,.lmc-page .lmc-k button.lb>.fa{margin-top:10px}',
     '@media print{.lmc-fab,.lmc-float{display:none!important}}'
   ].join('\n');
   var ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="3" fill="#fff" stroke="currentColor" stroke-width="1.8"/><rect x="7.6" y="5" width="8.8" height="3.8" rx="1" fill="currentColor"/><g fill="currentColor"><circle cx="9" cy="12.2" r="1.1"/><circle cx="12" cy="12.2" r="1.1"/><circle cx="15" cy="12.2" r="1.1"/><circle cx="9" cy="15.6" r="1.1"/><circle cx="12" cy="15.6" r="1.1"/><circle cx="15" cy="15.6" r="1.1"/><circle cx="9" cy="19" r="1.1"/><circle cx="12" cy="19" r="1.1"/><rect x="14" y="17.9" width="2.2" height="2.2" rx=".5"/></g></svg>';
