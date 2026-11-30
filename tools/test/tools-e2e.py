@@ -8,7 +8,7 @@
 Needs Python Playwright and Chrome (CHROME=/path/to/chrome to choose one). Prints one line per check and exits 1
 when any check fails. With --shots it also saves screenshots (desktop, phone, dark) to look at.
 """
-import os, re, sys, time
+import json, os, re, sys, time
 from playwright.sync_api import sync_playwright
 
 BASE = next((a for a in sys.argv[1:] if a.startswith('http')), 'http://localhost:8123').rstrip('/')
@@ -45,10 +45,14 @@ with sync_playwright() as p:
     page.on('console', lambda m: errors.append(m.text) if m.type == 'error' and 'Failed to load resource' not in m.text else None)   # outside requests (fonts, analytics) may be blocked where this runs
 
     print('Hub')
+    REG = json.load(open(os.path.join(os.path.dirname(__file__), '..', '..', 'data', 'tools.json'), encoding='utf8'))
+    REG = REG['tools'] if isinstance(REG, dict) else REG
+    LIVE = [t for t in REG if t.get('status') == 'live']
+    NCLASS = len([t for t in LIVE if t.get('cat') == 'classroom'])
     for path, word, expect in [('/tools/', 'group', 'random-group-maker'), ('/vi/tien-ich/', 'nhom', 'random-group-maker')]:
         page.goto(BASE + path)
         cards = page.locator('#tl-all .tl-card:visible')
-        check(cards.count() == 3, path + ': 3 live tools listed (' + str(cards.count()) + ')')
+        check(cards.count() == len(LIVE), path + ': ' + str(len(LIVE)) + ' live tools listed (' + str(cards.count()) + ')')
         check(page.locator('.tl-find').is_visible() and page.locator('.tl-chips').is_visible(), path + ': search and filters shown')
         page.fill('#tl-q', word)
         vis = page.locator('#tl-all .tl-card:visible')
@@ -57,7 +61,7 @@ with sync_playwright() as p:
         check(page.locator('#tl-none').is_visible(), path + ': "no tool matches" shown')
         page.fill('#tl-q', '')
         page.locator('.tl-chip[data-cat="classroom"]').click()
-        check(page.locator('#tl-all .tl-card:visible').count() == 3, path + ': category filter')
+        check(page.locator('#tl-all .tl-card:visible').count() == NCLASS, path + ': category filter (' + str(NCLASS) + ' classroom tools)')
         page.locator('.tl-chip[data-cat=""]').click()
         shot(page, 'hub' + ('-vi' if 'vi' in path else ''))
     page.locator('#tl-all .tl-card[data-id="classroom-timer"] .tl-star').click()
