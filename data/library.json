@@ -1,5 +1,25 @@
 [
   {
+    "ma": "pf7o25",
+    "lop": 9,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện cuối học kỳ I Toán 9 - Kết nối tri thức",
+    "tep_pdf": "tai-lieu/lop-09/phieu-bai-tap/2026-2027/pf7o25/lemonmath_L09_pf7o25_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-09/phieu-bai-tap/2026-2027/pf7o25/lemonmath_L09_pf7o25_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "8 câu chọn đáp án, 4 câu trả lời ngắn và 3 bài tự luận."
+  },
+  {
+    "ma": "nvf2hp",
+    "lop": 12,
+    "loai": "de-luyen",
+    "tieu_de": "Đề luyện cuối học kỳ I Toán 12 - Kết nối tri thức",
+    "tep_pdf": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/nvf2hp/lemonmath_L12_nvf2hp_de.pdf",
+    "tep_loi_giai": "tai-lieu/lop-12/phieu-bai-tap/2026-2027/nvf2hp/lemonmath_L12_nvf2hp_loi-giai.pdf",
+    "phut": 90,
+    "tom_tat": "12 câu chọn đáp án, 2 câu đúng/sai, 4 câu trả lời ngắn và 3 bài tự luận."
+  },
+  {
     "ma": "zga4uh",
     "lop": 10,
     "loai": "de-luyen",
