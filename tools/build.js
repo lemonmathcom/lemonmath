@@ -26,6 +26,8 @@ const { render, esc, parseQuiz, optCols } = require('./render.js');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
+const { libraryDir, libraryText, renderLibrary } = require('./library.js');
+const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank } = require('./question-bank.js');
 const { slim, addScripts } = require('./slim-math.js');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -189,6 +191,16 @@ const MATH = Object.assign({ mode: 'prerender', keep: 25, pilot: [] }, cfg.site.
 const HYBRID = MATH.mode === 'hybrid';
 /* Size fuse: GitHub Pages officially takes sites up to 1 GB. Warn from 800 MB; stop at 950 MB (the site online stays as it was). */
 const SIZE_WARN_MB = 800, SIZE_STOP_MB = 950;
+/*
+ * Hosting ("site" → "hosting" in data/curriculum.json, 26/11/2026). The same dist/ goes to GitHub Pages and to
+ * Cloudflare Workers (site/wrangler.jsonc). "pages": false once lemonmath.com is served by Cloudflare and GitHub
+ * Pages is switched off: the 1 GB fuse above then no longer applies. Cloudflare Workers takes "maxFiles" files per
+ * version (20,000 on the free plan, 100,000 on Workers Paid, 5 USD/month) and 25 MiB per file. Stage 3 starts when the
+ * build warns at 75% of maxFiles: switch to Workers Paid (set maxFiles to 100000) or build the exam pages from data on
+ * request instead of as files.
+ */
+const HOST = Object.assign({ pages: true, maxFiles: 20000 }, cfg.site.hosting || {});
+const FILE_MAX_BYTES = 25 * 1048576;
 
 const missing = [];
 function loadLessons() {
@@ -411,6 +423,7 @@ function shell(o) {
     '<link rel="preload" as="font" type="font/woff2" crossorigin href="' + A('assets/fonts/nunito-latin-wght-normal.woff2') + '">',
     '<link rel="stylesheet" href="' + A('assets/fonts.css') + '">',
     '<link rel="stylesheet" href="' + A('assets/style.css') + '">',
+    ...(o.styles || []).map((file) => '<link rel="stylesheet" href="' + A(file) + '">'),
     o.math ? '<link rel="stylesheet" href="' + A('assets/katex/katex.min.css') + '">' : '',
     (o.styles || []).map((f) => '<link rel="stylesheet" href="' + A(f) + '">').join('\n'),   // extra CSS only some pages need (the maths tools)
     o.side ? '<style>@page :right { @bottom-center { content: "Step by step"; font: italic 600 9pt "Nunito Variable", "Nunito", sans-serif; color: #555; } } @page :left { @bottom-center { content: "' + T.motto + '"; font: italic 600 9pt "Nunito Variable", "Nunito", sans-serif; color: #555; } }</style>' : '',
@@ -421,10 +434,12 @@ function shell(o) {
 
   // the top menu shows the main places and keeps the rest under "More"; the drawer (phones, tablets) lists everything
   const NL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
-  const more = [TOOLS ? NL(toolsDir(lang), T.tlNav) : '', NL(paperDir(lang), T.paper), NL(offlineDir(lang), T.offlineNav), API_URL ? NL(groupsDir(lang), T.grNav) : '', NL(formulasDir(lang), T.fcTitle)].filter(Boolean);
-  const topLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + NL(arenaDir(lang), T.arNav) + NL(parentsDir(lang), T.parents) + NL(teachersDir(lang), T.teachers) + NL(journeyDir(lang), T.jrNav) +
+  const questionBankLink = NL(questionBankDir(lang), questionBankText[lang].title);
+  const more = [questionBankLink, TOOLS ? NL(toolsDir(lang), T.tlNav) : '', NL(paperDir(lang), T.paper), NL(offlineDir(lang), T.offlineNav), API_URL ? NL(groupsDir(lang), T.grNav) : '', NL(formulasDir(lang), T.fcTitle)].filter(Boolean);
+  const libraryLink = NL(libraryDir(lang), libraryText[lang].nav);
+  const topLinks = NL(homeDir(lang), T.allGrades, '#grades') + libraryLink + NL(examsDir(lang), T.examsNav) + NL(arenaDir(lang), T.arNav) + NL(parentsDir(lang), T.parents) + NL(teachersDir(lang), T.teachers) + NL(journeyDir(lang), T.jrNav) +
     '<details class="nav-more"><summary>' + esc(T.navMore) + '</summary><div class="nav-pop">' + more.join('') + '</div></details>';   // "About" stays in the footer
-  const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) : '') + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) + NL(parentsDir(lang), T.parents) + NL(teachersDir(lang), T.teachers) + NL(journeyDir(lang), T.jrNav);
+  const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + libraryLink + questionBankLink + NL(examsDir(lang), T.examsNav) + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) : '') + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) + NL(parentsDir(lang), T.parents) + NL(teachersDir(lang), T.teachers) + NL(journeyDir(lang), T.jrNav);
   // the drawer (phones, tablets held upright): the main menu first, then the lessons of this grade
   const drawerTop = '<div class="side-top"><span>Menu</span><button id="menu-close" class="icon-btn side-close" type="button" aria-label="' + esc(T.closeMenu) + '" hidden>✕</button></div>\n<nav class="side-main" aria-label="' + esc(T.mainNav) + '">' + mainLinks + '</nav>\n';
   const side = (o.side
@@ -534,6 +549,30 @@ function examsPage(lang, intro) {
   }), intro.modified);
 }
 
+function libraryPage(lang) {
+  const T = UI[lang], L = libraryText[lang], d = libraryDir(lang), alt = libraryDir(other(lang));
+  const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
+    renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title);
+  put(lang, d, alt, shell({
+    lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
+    scripts: ['assets/library.js'], styles: ['assets/library.css'],
+    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: L.nav, url: abs(d) }])]
+  }), isoDay(gitDate('data/library.json')));
+}
+
+function questionBankPage(lang, bank) {
+  const T = UI[lang], Q = questionBankText[lang], d = questionBankDir(lang), alt = questionBankDir(other(lang));
+  const library = relDir(d, libraryDir(lang));
+  const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + library + '">' + esc(libraryText[lang].nav) + '</a></nav>\n' +
+    renderQuestionBank(lang, bank, relFile(d, 'assets/question-bank-data.json'), library,
+      API_URL && API_URL + '/v1/worksheet-image');
+  put(lang, d, alt, shell({
+    lang, dir: d, altDir: alt, title: seoTitle(Q.title), description: Q.lead(Object.keys(bank.papers).length), body, wide: true, level: 'middle', math: true,
+    scripts: ['assets/katex/katex.min.js', 'assets/question-bank.js'], styles: ['assets/question-bank.css'],
+    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: libraryText[lang].nav, url: abs(libraryDir(lang)) }, { name: Q.title, url: abs(d) }])]
+  }), isoDay(gitDate('tools/question-bank-sources.json')));
+}
+
 function homePage(lang) {
   const T = UI[lang], d = homeDir(lang), alt = homeDir(other(lang));
   const g10 = grades.find((g) => g.n === 10);
@@ -543,7 +582,7 @@ function homePage(lang) {
       '<div class="gtiles">' + gs.map((g) => gradeTile(lang, d, g)).join('') + '</div></section>';
   };
   const body = '<section class="hero">\n<div class="hero-text">\n<h1 class="sr">' + esc(T.h1) + '</h1>\n' +
-    '<p class="hero-actions"><a class="btn" href="#grades">' + esc(T.pickGrade) + '</a></p>\n<nav class="level-jump" aria-label="' + esc(T.pickGrade) + '">' + ['primary', 'middle', 'high'].map((l) => '<a class="btn btn-ghost" href="' + relDir(d, levelDir(lang, l)) + '">' + esc(T.levels[l][0]) + '</a>').join('') + '</nav>\n</div>\n' +
+    '<p class="hero-actions"><a class="btn" href="#grades">' + esc(T.pickGrade) + '</a> <a class="btn btn-ghost" href="' + relDir(d, libraryDir(lang)) + '">' + esc(libraryText[lang].nav) + '</a></p>\n<nav class="level-jump" aria-label="' + esc(T.pickGrade) + '">' + ['primary', 'middle', 'high'].map((l) => '<a class="btn btn-ghost" href="' + relDir(d, levelDir(lang, l)) + '">' + esc(T.levels[l][0]) + '</a>').join('') + '</nav>\n</div>\n' +
     '<div class="hero-art" aria-hidden="true">' + mascot({ cls: 'hero-mascot', mood: 'wow' }) + '<span class="float f1">x²</span><span class="float f2">π</span><span class="float f3">∑</span><span class="float f4">√</span></div>\n</section>\n' +
     '<section class="off-promo" aria-labelledby="off-h"><div class="off-promo-text"><p class="eyebrow">' + esc(T.offEyebrow) + '</p><h2 id="off-h">' + esc(T.offH) + '</h2><p>' + esc(T.offLead) + '</p>' +
     '<ul>' + T.offPoints.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>' +
@@ -1194,22 +1233,32 @@ async function fullTextSearch() {
 
 /* Size fuse: returns the size of the built site in MB. */
 function sizeFuse() {
-  let bytes = 0;
+  let bytes = 0, files = 0;
+  const big = [];
   (function walk(d) {
     fs.readdirSync(d, { withFileTypes: true }).forEach((e) => {
       const p = path.join(d, e.name);
-      if (e.isDirectory()) walk(p); else bytes += fs.statSync(p).size;
+      if (e.isDirectory()) return walk(p);
+      const n = fs.statSync(p).size;
+      bytes += n; files++;
+      if (n > FILE_MAX_BYTES) big.push(path.relative(OUT, p) + ' (' + (n / 1048576).toFixed(1) + ' MB)');
     });
   })(OUT);
   const mb = bytes / 1048576;
-  if (mb > SIZE_STOP_MB) {
+  const note = (m) => { warn(m); if (process.env.GITHUB_ACTIONS) console.log('::warning::' + m); };
+  if (HOST.pages && mb > SIZE_STOP_MB) {
     fail('website nặng ' + mb.toFixed(0) + ' MB, vượt ngưỡng dừng ' + SIZE_STOP_MB + ' MB (GitHub Pages nhận tối đa 1 GB). Bản đang chạy trên mạng được giữ nguyên. Bật "math": { "mode": "hybrid" } hoặc chuyển file lớn ra ngoài trước khi đăng tiếp.');
-  } else if (mb > SIZE_WARN_MB) {
-    const m = 'website nặng ' + mb.toFixed(0) + ' MB, đã quá ngưỡng cảnh báo ' + SIZE_WARN_MB + ' MB (GitHub Pages nhận tối đa 1 GB). Cần chuyển sang giai đoạn 2 (Cloudflare) sớm.';
-    warn(m);
-    if (process.env.GITHUB_ACTIONS) console.log('::warning::' + m);
+  } else if (HOST.pages && mb > SIZE_WARN_MB) {
+    note('website nặng ' + mb.toFixed(0) + ' MB, đã quá ngưỡng cảnh báo ' + SIZE_WARN_MB + ' MB (GitHub Pages nhận tối đa 1 GB). Cần chuyển hẳn sang Cloudflare ("hosting": { "pages": false }).');
   }
-  return mb;
+  // Cloudflare Workers: number of files per version, size of one file
+  if (big.length) fail('file quá 25 MB (Cloudflare Workers không nhận): ' + big.join(', ') + '. Đưa file lớn lên R2 (tai-lieu.lemonmath.com).');
+  if (files > HOST.maxFiles * 0.975) {
+    fail('website có ' + files + ' file, sát giới hạn ' + HOST.maxFiles + ' file mỗi phiên bản của Cloudflare Workers. Bản đang chạy được giữ nguyên. Giai đoạn 3: nâng Workers Paid rồi đặt "hosting": { "maxFiles": 100000 }, hoặc sinh trang đề từ dữ liệu.');
+  } else if (files > HOST.maxFiles * 0.75) {
+    note('website có ' + files + ' file (giới hạn ' + HOST.maxFiles + ' file của Cloudflare Workers): đã đến lúc chuẩn bị giai đoạn 3.');
+  }
+  return { mb, files };
 }
 
 function writeSitemap() {
@@ -1251,9 +1300,12 @@ async function main() {
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
   copyAssets();
+  const questionBank = writeQuestionBank(OUT, grades);
 
   LANGS.forEach((lang) => {
     homePage(lang);
+    libraryPage(lang);
+    questionBankPage(lang, questionBank);
     examsPage(lang, examsIntro[lang]);
     ['primary', 'middle', 'high'].forEach((l) => levelPage(lang, l));
     tracks.forEach((g) => {
@@ -1284,9 +1336,9 @@ async function main() {
   await fullTextSearch();
   writePwa();
   writeSitemap();
-  const sizeMb = sizeFuse();
+  const size = sizeFuse();
   report();
-  console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + sizeMb.toFixed(0) + ' MB)');
+  console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file)');
 }
 
 main().catch((e) => { console.error('LỖI: ' + (e && e.stack || e)); process.exit(1); });

@@ -82,6 +82,7 @@ async function route(req, env, ctx) {
   const url = new URL(req.url), p = url.pathname.replace(/\/+$/, '').split('/').slice(1), m = req.method;
   if (p[0] !== 'v1') return !p.length ? json({ ok: true, service: 'lemonmath-api' }) : fail(404, 'not_found');
   const [, a, b, c] = p;
+  if (a === 'worksheet-image' && !b && m === 'GET') return worksheetImage(req, env, url);
   if (a === 'auth') {
     if (m === 'POST' && b === 'signup') return signup(req, env, ctx);
     if (m === 'POST' && b === 'reset-request') return resetRequest(req, env, ctx);
@@ -138,6 +139,19 @@ async function route(req, env, ctx) {
     if (c === 'result' && m === 'POST') return hwResult(req, env, code);
   }
   fail(404, 'not_found');
+}
+
+async function worksheetImage(req, env, url) {
+  if (!corsHeaders(env, req.headers.get('origin') || '')['Access-Control-Allow-Origin']) fail(403, 'origin');
+  const path = url.searchParams.get('path') || '';
+  const imagePath = /^\/(?:kho-de-thi|tai-lieu)\/(?:[a-z\d][a-z\d._-]*\/)+hinh\/[a-z\d][a-z\d._-]*\.(?:png|jpe?g)$/i;
+  if (path.length > 512 || !imagePath.test(path)) fail(400, 'image_path');
+  const source = await env.WORKSHEET_ASSETS.get(path.slice(1));
+  if (!source) fail(404, 'image_unavailable');
+  const type = path.toLowerCase().endsWith('.png') ? 'image/png' : 'image/jpeg';
+  return new Response(source.body, {
+    headers: { 'Content-Type': type, 'Cache-Control': 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff' }
+  });
 }
 
 /* ------------------------------------------------------------------ crypto helpers */

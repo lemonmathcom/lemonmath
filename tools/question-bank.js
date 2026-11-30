@@ -1,0 +1,829 @@
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const { createHash } = require('node:crypto');
+const { marked } = require('marked');
+const { esc, LEVELS, parseQuiz, render } = require('./render.js');
+const { mascot } = require('./art.js');
+const { browserQrcode } = require('./browser-qrcode.js');
+const library = require('../data/library.json');
+const sources = require('./question-bank-sources.json');
+const review = require('./question-bank-review.json');
+const practicalWorksheets = require('./question-bank-practical-worksheets.json');
+const archive = require('../data/question-bank-archive.json');
+const package1300 = require('../data/question-bank-package.json');
+const worksheetSupplement = require('../data/question-bank-supplement.json');
+
+const sections = { mc: 'I', tf: 'II', sa: 'III' };
+const roman = { I: '1', II: '2', III: '3', IV: '4', V: '5' };
+const printLimit = 50;
+const questionBankDir = (lang) => lang === 'vi' ? 'vi/ngan-hang-cau-hoi' : 'question-bank';
+const worksheetPresets = {
+  quick: { count: 10, levels: ['NB', 'TH'] },
+  review: { count: 20, levels: ['NB', 'TH', 'VD', 'VDC'] },
+  challenge: { count: 10, levels: ['VD', 'VDC'] }
+};
+const questionBankText = {
+  vi: {
+    title: 'Ngân hàng câu hỏi', lead: (count) => `Câu hỏi từ ${count} đề thi và tài liệu Toán lớp 6–12.`,
+    grade: 'Lớp', lesson: 'Bài học', type: 'Dạng câu', level: 'Mức độ', all: 'Tất cả',
+    selected: '{count} mục đã chọn', clearChoices: 'Bỏ chọn trong nhóm',
+    types: { mc: 'Trắc nghiệm', tf: 'Đúng/sai', sa: 'Trả lời ngắn', tl: 'Tự luận' },
+    levels: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao' },
+    clear: 'Xóa bộ lọc', loading: 'Đang tải câu hỏi…', error: 'Chưa tải được câu hỏi. Hãy thử lại.', retry: 'Thử lại',
+    count: '{count} câu/bài', empty: 'Không có câu phù hợp với bộ lọc.', more: 'Xem thêm câu',
+    source: 'Xem đề gốc', sourceDocument: 'Xem tài liệu gốc', sourceWorksheet: 'Xem phiếu gốc',
+    reveal: 'Xem đáp án và lời giải', answer: 'Đáp án', solution: 'Lời giải',
+    draft: {
+      open: 'Mở phiếu nháp', title: 'Phiếu nháp', save: 'Lưu phiếu nháp', update: 'Lưu thay đổi',
+      copy: 'Lưu bản mới', close: 'Đóng', onBrowser: 'Phiếu nháp được lưu trên trình duyệt này.',
+      exportFile: 'Xuất phiếu nháp', importFile: 'Nhập phiếu nháp',
+      exported: 'Đã tạo tệp phiếu nháp.', imported: 'Đã nhập và lưu phiếu nháp mới.',
+      share: 'Sao chép link chia sẻ', shareField: 'Link chia sẻ', shared: 'Đã sao chép link chia sẻ.',
+      qrDownload: 'Tải mã QR', qrCreating: 'Đang tạo mã QR…', qrReady: 'Đã tạo ảnh PNG mã QR.',
+      qrError: 'Chưa tạo được mã QR. Hãy thử lại.',
+      qrTooLarge: 'Phiếu nháp này vượt dung lượng một mã QR. Bạn có thể dùng link chia sẻ để gửi phiếu.',
+      copyManually: 'Bạn có thể sao chép link từ ô bên dưới.',
+      linkOpened: 'Đã mở phiếu từ link chia sẻ.',
+      linkInvalid: 'Chưa mở được phiếu từ link chia sẻ. Hãy kiểm tra lại link.',
+      linkMissing: 'Link chia sẻ có câu chưa có trong Ngân hàng câu hỏi hiện tại.',
+      fileInvalid: 'Tệp này chưa đúng định dạng phiếu nháp Lemonmath.',
+      fileVersion: 'Phiên bản tệp phiếu nháp này chưa được hỗ trợ.',
+      fileMissing: 'Tệp có câu chưa có trong Ngân hàng câu hỏi hiện tại.',
+      empty: 'Bạn chưa lưu phiếu nháp nào.', untitled: 'Phiếu chưa đặt tên',
+      saved: 'Đã lưu phiếu nháp.', updated: 'Đã lưu thay đổi cho phiếu nháp.', opened: 'Đã mở phiếu nháp.',
+      unavailable: 'Trình duyệt chưa cho phép truy cập phiếu nháp đã lưu.',
+      saveError: 'Chưa lưu được phiếu nháp. Hãy thử lại.',
+      missing: 'Một số câu trong phiếu hiện không còn trong Ngân hàng câu hỏi. Phiếu nháp vẫn được giữ.',
+      invalid: 'Chưa đọc được phiếu nháp này.',
+      conflict: 'Phiếu nháp đã được cập nhật ở thẻ khác. Bạn có thể dùng Lưu bản mới để giữ nội dung đang sửa.'
+    },
+    student: {
+      includeQr: 'Chèn mã QR tra đáp án, lời giải cho học sinh',
+      printHint: 'Bản in dành cho học sinh gồm câu hỏi và mã QR tra cứu.',
+      qrCaption: 'Quét mã QR để xem đáp án và lời giải',
+      jump: 'Đến câu',
+      invalid: 'Chưa mở được đáp án của phiếu này. Hãy quét lại mã QR.',
+      missing: 'Hiện có câu trong phiếu này chưa tìm thấy trong Ngân hàng câu hỏi.'
+    },
+    suggest: {
+      open: 'Gợi ý phiếu', use: 'Dùng bộ này', chooseGrade: 'Chọn lớp', choosePreset: 'Chọn bộ câu hỏi',
+      filters: 'Gợi ý dùng các bài học, dạng câu và mức độ đang lọc.',
+      count: '{count}/{limit} câu theo bộ lọc', noQuestions: 'Không có câu phù hợp',
+      replace: 'Bộ mới sẽ thay {count} câu đang chọn.',
+      mode: 'Cách ghép phiếu', presets: 'Bộ có sẵn', custom: 'Tùy chỉnh', total: 'Tổng số câu',
+      templates: 'Mẫu đã lưu', selectTemplate: 'Chọn mẫu', saveAsTemplate: 'Lưu thành mẫu',
+      templateName: 'Tên mẫu', saveTemplate: 'Lưu mẫu',
+      invalidTemplateName: 'Nhập tên mẫu từ 1 đến {limit} ký tự.',
+      templateExists: 'Tên mẫu này đã có. Hãy nhập tên khác.',
+      templateSaved: 'Đã lưu mẫu “{name}” trên trình duyệt này.',
+      templateMissing: 'Không tìm thấy mẫu này trên trình duyệt.',
+      templateUnavailable: 'Không truy cập được bộ nhớ của trình duyệt để lưu hoặc mở mẫu.',
+      customHint: 'Ô trống hiện số câu web dự kiến chọn. Nhập 0 để bỏ một dạng hoặc mức độ.',
+      levelHint: 'Câu có nhiều mức được tính theo mức cao nhất trong bộ lọc.',
+      available: 'Có {count}', maxTotal: 'Tối đa {limit} câu',
+      poolSize: 'Có {count} câu theo bộ lọc · Tối đa {limit} câu mỗi phiếu',
+      invalidTotal: 'Nhập tổng số câu là số nguyên từ 1 đến {limit}.',
+      invalidQuota: 'Nhập số nguyên từ 0 đến {limit} trong các ô phân bổ.',
+      sumOver: 'Tổng theo {group} là {count}, vượt tổng số câu ({total}).',
+      sumUnder: 'Tổng theo {group} là {count}. Hãy nhập đủ {total} hoặc để trống một ô để web tự chọn.',
+      gap: 'Bộ lọc hiện có {count} câu phù hợp, cần {total} câu.',
+      quotaGap: '{label} có {count} câu theo bộ lọc, cần {need} câu.',
+      incompatible: 'Các câu đang lọc chưa đáp ứng đồng thời hai phân bổ. Hãy điều chỉnh số câu theo dạng, mức độ hoặc đổi bộ lọc.',
+      ready: 'Có thể ghép đủ {count} câu theo phân bổ này.',
+      quick: {
+        name: 'Ôn nhanh', detail: 'Tối đa {limit} câu nhận biết và thông hiểu',
+        time: 'Đầu buổi ôn hoặc sau khi học xong một bài', purpose: 'Củng cố kiến thức cơ bản và nhận ra phần cần ôn lại'
+      },
+      review: {
+        name: 'Ôn tổng hợp', detail: 'Tối đa {limit} câu, trải đều theo dạng và mức độ',
+        time: 'Sau khi học xong một chủ đề hoặc trước bài kiểm tra', purpose: 'Luyện nhiều dạng câu từ cơ bản đến vận dụng'
+      },
+      challenge: {
+        name: 'Thử thách', detail: 'Tối đa {limit} câu vận dụng và vận dụng cao',
+        time: 'Sau khi đã ôn phần cơ bản', purpose: 'Luyện lập luận và vận dụng kiến thức trong các bài toán khó'
+      }
+    },
+    print: {
+      open: 'In phiếu / Lưu PDF', openAll: 'In tất cả / Lưu PDF',
+      selectGallery: 'Chọn câu làm phiếu', finishGallery: 'Xong chọn câu', createFromPicked: 'Tạo phiếu',
+      pick: 'Chọn vào phiếu', picked: 'Đã chọn {count}/{limit} câu',
+      reviewPicked: 'Câu đã chọn', clearPicked: 'Bỏ chọn tất cả',
+      quick: 'Xem nhanh', quickQuestion: 'Xem nhanh câu {number}', removeQuestion: 'Bỏ chọn câu {number}',
+      moveLeft: 'Đưa câu ở vị trí {number} sang trái', moveRight: 'Đưa câu ở vị trí {number} sang phải',
+      position: 'Vị trí {number}', moveUp: 'Đưa câu ở vị trí {number} lên', moveDown: 'Đưa câu ở vị trí {number} xuống',
+      moved: 'Đã chuyển câu tới vị trí {number}/{count}.',
+      drag: 'Kéo câu ở vị trí {number} để đổi thứ tự',
+      dragHint: 'Giữ và kéo biểu tượng sáu chấm để đổi thứ tự.',
+      limit: 'Chọn tối đa {limit} câu từ kết quả để in phiếu.',
+      full: 'Đã chọn đủ {limit} câu. Bỏ chọn một câu để thêm câu khác.',
+      heading: 'Tạo phiếu ôn tập', title: 'Tên phiếu', time: 'Thời điểm luyện tập', purpose: 'Mục đích ôn tập',
+      timeExample: 'Tuần ôn trước kiểm tra cuối học kì I',
+      include: 'Kèm đáp án và lời giải', answersHeading: 'Đáp án và lời giải', cancel: 'Quay lại', submit: 'In hoặc lưu PDF',
+      includeQr: 'Chèn mã QR chia sẻ ở cuối phiếu', qrCaption: 'Quét mã QR để mở lại phiếu trên Lemonmath',
+      qrTooLarge: 'Phiếu này vượt dung lượng một mã QR. Hãy rút ngắn thông tin phiếu hoặc bỏ chọn chèn mã để tiếp tục.',
+      preview: 'Xem trước phiếu', edit: 'Chỉnh sửa phiếu',
+      editPreview: 'Sửa thông tin và thứ tự câu', questionOrder: 'Thứ tự câu',
+      previewVariants: 'Phiên bản xem trước',
+      previewStudent: 'Bản học sinh', previewTeacher: 'Bản giáo viên', previewConfigured: 'Theo cài đặt',
+      pdfDownloads: 'Tải bản in',
+      exportStudent: 'Tải PDF học sinh',
+      exportTeacher: 'Tải PDF giáo viên',
+      exportPair: 'Xuất 2 PDF (ZIP)',
+      exportPreparing: 'Đang chuẩn bị tệp tải xuống…',
+      exportQuestions: 'Đang tạo các trang câu hỏi…',
+      exportAnswers: 'Đang tạo các trang đáp án và lời giải…',
+      exportDone: 'Đã tạo tệp ZIP chứa PDF học sinh và PDF giáo viên.',
+      exportPdfDone: 'Đã tạo tệp PDF.',
+      exportError: 'Chưa tải được tệp. Hãy thử lại.',
+      exportQrTooLarge: 'Phiếu vượt dung lượng mã QR dành cho học sinh. Hãy rút ngắn thông tin phiếu rồi thử lại.',
+      defaultTitle: 'Phiếu ôn tập Toán', afterLesson: 'Sau khi học bài {lesson}', defaultTime: 'Trong buổi ôn tập',
+      review: 'Củng cố kiến thức bài {lesson}', defaultPurpose: 'Ôn lại kiến thức qua các câu đã lọc',
+      lessonCount: '{count} bài học', afterLessons: 'Sau khi học các bài đã chọn',
+      reviewLessons: 'Củng cố kiến thức và luyện bài tập tổng hợp về {lessons}',
+      name: 'Họ và tên', className: 'Lớp', date: 'Ngày', question: 'Câu', source: 'Nguồn'
+    },
+    noScript: 'Bật JavaScript để dùng bộ lọc câu hỏi.', library: 'Mở Thư viện', worksheets: 'Phiếu ôn tập'
+  },
+  en: {
+    title: 'Question bank', lead: (count) => `Vietnamese questions from ${count} maths papers and resources for grades 6–12.`,
+    grade: 'Grade', lesson: 'Lesson', type: 'Question type', level: 'Difficulty', all: 'All',
+    selected: '{count} selected', clearChoices: 'Clear these selections',
+    types: { mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written response' },
+    levels: { NB: 'Recall', TH: 'Understanding', VD: 'Application', VDC: 'Advanced application' },
+    clear: 'Clear filters', loading: 'Loading questions…', error: 'The questions could not load. Try again.', retry: 'Try again',
+    count: '{count} questions', empty: 'No questions match these filters.', more: 'Show more questions',
+    source: 'Original paper', sourceDocument: 'Original document', sourceWorksheet: 'Original worksheet',
+    reveal: 'Show answer and solution', answer: 'Answer', solution: 'Solution',
+    draft: {
+      open: 'Open a draft', title: 'Worksheet drafts', save: 'Save draft', update: 'Save changes',
+      copy: 'Save as new draft', close: 'Close', onBrowser: 'Drafts are stored in this browser.',
+      exportFile: 'Export draft', importFile: 'Import draft',
+      exported: 'Worksheet draft file created.', imported: 'Imported and saved a new worksheet draft.',
+      share: 'Copy share link', shareField: 'Share link', shared: 'Share link copied.',
+      qrDownload: 'Download QR code', qrCreating: 'Creating QR code…', qrReady: 'QR code PNG created.',
+      qrError: 'Could not create the QR code. Try again.',
+      qrTooLarge: 'This draft exceeds the capacity of one QR code. You can send the share link to open it.',
+      copyManually: 'You can copy the link from the field below.',
+      linkOpened: 'Worksheet opened from a share link.',
+      linkInvalid: 'Could not open this worksheet. Check the share link and try again.',
+      linkMissing: 'Some questions in this share link are unavailable in the current question bank.',
+      fileInvalid: 'This file does not match the Lemonmath worksheet draft format.',
+      fileVersion: 'This worksheet draft file version is not supported.',
+      fileMissing: 'Some questions in this file are unavailable in the current question bank.',
+      empty: 'You have no saved drafts yet.', untitled: 'Untitled worksheet',
+      saved: 'Worksheet draft saved.', updated: 'Changes saved to the draft.', opened: 'Worksheet draft opened.',
+      unavailable: 'This browser could not access saved drafts.',
+      saveError: 'Could not save the draft. Try again.',
+      missing: 'Some questions in this draft are no longer in the question bank. The draft is still saved.',
+      invalid: 'Could not read this draft.',
+      conflict: 'This draft was updated in another tab. You can use Save as new draft to keep your edits.'
+    },
+    student: {
+      includeQr: 'Add an answers and solutions QR code for students',
+      printHint: 'The student copy contains the questions and a QR code for their solutions.',
+      qrCaption: 'Scan the QR code to see answers and solutions',
+      jump: 'Go to question',
+      invalid: 'Could not open the solutions for this worksheet. Scan the QR code again.',
+      missing: 'Some questions from this worksheet could not be found in the question bank.'
+    },
+    suggest: {
+      open: 'Worksheet suggestions', use: 'Use this set', chooseGrade: 'Choose a grade', choosePreset: 'Choose a question set',
+      filters: 'Suggestions use the current lesson, question type, and difficulty filters.',
+      count: '{count}/{limit} questions match', noQuestions: 'No matching questions',
+      replace: 'This set will replace the {count} questions currently selected.',
+      mode: 'How to build the worksheet', presets: 'Presets', custom: 'Custom', total: 'Total questions',
+      templates: 'Saved templates', selectTemplate: 'Choose a template', saveAsTemplate: 'Save as a template',
+      templateName: 'Template name', saveTemplate: 'Save template',
+      invalidTemplateName: 'Enter a template name with 1 to {limit} characters.',
+      templateExists: 'That template name is already in use. Enter another name.',
+      templateSaved: 'Saved “{name}” in this browser.',
+      templateMissing: 'This template could not be found in this browser.',
+      templateUnavailable: 'Browser storage is unavailable for saving or opening templates.',
+      customHint: 'Blank fields show how many questions Lemonmath will pick. Enter 0 to exclude a type or level.',
+      levelHint: 'Questions with several levels count at the highest level within the current filters.',
+      available: '{count} available', maxTotal: 'Up to {limit} questions',
+      poolSize: '{count} questions match the filters · Up to {limit} per worksheet',
+      invalidTotal: 'Enter a whole number from 1 to {limit} for the total.',
+      invalidQuota: 'Enter whole numbers from 0 to {limit} in the allocation fields.',
+      sumOver: 'The {group} allocation adds up to {count}, above the total of {total}.',
+      sumUnder: 'The {group} allocation adds up to {count}. Enter a total of {total} or leave a field blank for automatic allocation.',
+      gap: 'The filters match {count} questions and the worksheet needs {total}.',
+      quotaGap: '{label} has {count} matching questions and the worksheet needs {need}.',
+      incompatible: 'The filtered questions cannot meet both allocations. Adjust the type or level counts or change the filters.',
+      ready: 'All {count} questions can be selected with this allocation.',
+      quick: {
+        name: 'Quick review', detail: 'Up to {limit} recall and understanding questions',
+        time: 'At the start of a review session or after a lesson', purpose: 'Revisit the basics and identify what needs more practice'
+      },
+      review: {
+        name: 'Mixed review', detail: 'Up to {limit} questions across types and levels',
+        time: 'After completing a topic or before a test', purpose: 'Practise different question types, from recall to application'
+      },
+      challenge: {
+        name: 'Challenge', detail: 'Up to {limit} application and advanced application questions',
+        time: 'After reviewing the basics', purpose: 'Practise reasoning and apply concepts to demanding problems'
+      }
+    },
+    print: {
+      open: 'Print worksheet / Save PDF', openAll: 'Print all / Save PDF',
+      selectGallery: 'Select worksheet questions', finishGallery: 'Done selecting', createFromPicked: 'Create worksheet',
+      pick: 'Add to worksheet', picked: '{count}/{limit} questions selected',
+      reviewPicked: 'Selected questions', clearPicked: 'Deselect all',
+      quick: 'Quick preview', quickQuestion: 'Preview question {number}', removeQuestion: 'Remove question {number}',
+      moveLeft: 'Move question at position {number} left', moveRight: 'Move question at position {number} right',
+      position: 'Position {number}', moveUp: 'Move question at position {number} up', moveDown: 'Move question at position {number} down',
+      moved: 'Question moved to position {number} of {count}.',
+      drag: 'Drag question at position {number} to reorder',
+      dragHint: 'Hold and drag the six-dot handle to change the order.',
+      limit: 'Choose up to {limit} questions from the results to print.',
+      full: 'You have selected {limit} questions. Deselect one to add another.',
+      heading: 'Create a revision worksheet', title: 'Worksheet title', time: 'When to use it', purpose: 'Revision goal',
+      timeExample: 'The week before the end-of-term test',
+      include: 'Include answers and solutions', answersHeading: 'Answers and solutions', cancel: 'Back', submit: 'Print or save PDF',
+      includeQr: 'Add a sharing QR code at the end', qrCaption: 'Scan the QR code to reopen this worksheet on Lemonmath',
+      qrTooLarge: 'This worksheet exceeds the capacity of one QR code. Shorten its details or clear the QR option to continue.',
+      preview: 'Preview worksheet', edit: 'Edit worksheet',
+      editPreview: 'Edit details and question order', questionOrder: 'Question order',
+      previewVariants: 'Preview version',
+      previewStudent: 'Student copy', previewTeacher: 'Teacher copy', previewConfigured: 'Use print settings',
+      pdfDownloads: 'Worksheet downloads',
+      exportStudent: 'Download student PDF',
+      exportTeacher: 'Download teacher PDF',
+      exportPair: 'Export both PDFs (ZIP)',
+      exportPreparing: 'Preparing the download…',
+      exportQuestions: 'Creating the question pages…',
+      exportAnswers: 'Creating the answer and solution pages…',
+      exportDone: 'The ZIP file contains the student and teacher PDFs.',
+      exportPdfDone: 'The PDF is ready.',
+      exportError: 'Could not download the file. Try again.',
+      exportQrTooLarge: 'The worksheet exceeds the student QR code capacity. Shorten its details and try again.',
+      defaultTitle: 'Maths revision worksheet', afterLesson: 'After the lesson on {lesson}', defaultTime: 'During a revision session',
+      review: 'Consolidate understanding of {lesson}', defaultPurpose: 'Review the material in the filtered questions',
+      lessonCount: '{count} lessons', afterLessons: 'After the selected lessons',
+      reviewLessons: 'Consolidate understanding and practise problems on {lessons}',
+      name: 'Name', className: 'Class', date: 'Date', question: 'Question', source: 'Source'
+    },
+    noScript: 'Enable JavaScript to filter questions.', library: 'Browse the library', worksheets: 'Worksheets'
+  }
+};
+
+function essayNumber(label) {
+  const match = /^(?:Bài|Câu)\s+(\d+|[IVX]+)(?:\.(\d+))?/.exec(label);
+  if (!match) return '';
+  return [roman[match[1]] || match[1], match[2]].filter(Boolean).join('.');
+}
+
+const tex = {
+  renderToString(value, { displayMode }) {
+    const formula = value.replaceAll('\\mathrm{ƯCLN}', '\\text{ƯCLN}');
+    return '<span class="tex"' + (displayMode ? ' data-d="1"' : '') + '>' + esc(formula) + '</span>';
+  }
+};
+
+function markup(value, code) {
+  const html = render(value, { marked, katex: tex, lang: 'vi', paper: true,
+    warn: (message) => { throw new Error(code + ' ' + message); }
+  }).html.replace(/src="hinh\/([^"]+)"/g, (_, file) => {
+    if (!/^[a-zA-Z0-9-]+\.(png|jpe?g|webp)$/.test(file)) throw new Error(`Tên hình không hợp lệ ${code}/${file}`);
+    return `src="/d/assets/hinh/${code}/${file}"`;
+  });
+  if (/<(?:script|style|iframe|object|embed|link|meta|form|base)\b|<[^>]*\son[a-z]+\s*=|(?:href|src)\s*=\s*["']\s*(?:javascript|data):/i.test(html)) {
+    throw new Error('Nội dung HTML cần kiểm tra trong ' + code);
+  }
+  return html;
+}
+
+function optionMarkup(value, code) {
+  // A bare option such as "500." is a number with punctuation, which Markdown reads as an empty list.
+  return markup(value.replace(/^(\s*\d+)([.)])(?=\s*$)/, '$1\\$2'), code);
+}
+
+function parseLabels(source) {
+  const labels = new Map();
+  for (const line of source.labels.trim().split('\n')) {
+    const [marker, lesson, skill, rawLevels, extra] = line.split(' | ');
+    const levels = rawLevels?.split(/\s+/);
+    if (extra !== undefined || !marker || !lesson || !skill || !levels?.every((level) => LEVELS.includes(level)) || labels.has(marker)) {
+      throw new Error(`Nhãn câu hỏi không hợp lệ ${source.code}/${line}`);
+    }
+    labels.set(marker, { marker, lesson, skill, levels });
+  }
+  return labels;
+}
+
+function paperQuestions(source, paper) {
+  const { code } = source;
+  const labels = parseLabels(source);
+  const blocks = [...source.body.matchAll(/^:::(quiz|exercise)[ \t]*([^\n]*)\n([\s\S]*?)^:::[ \t]*$/gm)];
+  const quiz = blocks.filter((block) => block[1] === 'quiz').flatMap((block) => parseQuiz(block[3]));
+  const essays = blocks.filter((block) => block[1] === 'exercise');
+  const questions = [];
+  for (const [type, section] of Object.entries(sections)) {
+    const items = quiz.filter((item) => item.type === type);
+    const numbers = source.numbering?.[type] || items.map((_, index) => index + 1);
+    if (numbers.length !== items.length) throw new Error(`Sai số câu in ${code}/${section}`);
+    const printedMarkers = numbers.map((number) => `${section}.${number}`);
+    const usesPrintedNumbers = printedMarkers.every((marker) => labels.has(marker));
+    for (const [index, item] of items.entries()) {
+      const marker = usesPrintedNumbers ? printedMarkers[index] : `${section}.${index + 1}`;
+      const label = labels.get(marker);
+      const number = numbers[index];
+      if (!label || !item.q || !item.key || !item.expl || (type !== 'sa' && item.opts.length !== 4) ||
+          !/^\d+[a-z]?$/.test(number) || (type === 'mc' && !/^[A-D]$/.test(item.key)) ||
+          (type === 'tf' && !/^[TF]{4}$/.test(item.key))) {
+        throw new Error(`Thiếu nội dung hoặc nhãn ${code}/${marker}`);
+      }
+      const answer = type === 'tf' ? [...item.key].map((value, i) => 'abcd'[i] + ') ' + (value === 'T' ? 'Đúng' : 'Sai')).join(' · ') : item.key;
+      questions.push({ code, grade: paper.lop, type, title: `Câu ${number} · Phần ${section}`,
+        anchor: `cau-${section.toLowerCase()}-${number}`, tags: [label], prompt: markup(item.q, code),
+        options: item.opts.map((option) => optionMarkup(option, code)), answers: [answer], explanation: markup(item.expl, code) });
+      labels.delete(marker);
+    }
+  }
+
+  const groups = new Map(essays.map((block) => [essayNumber(block[2].trim()), { tags: [], answers: [] }]));
+  if (groups.has('') || groups.size !== essays.length) throw new Error('Trùng hoặc thiếu tên bài tự luận trong ' + code);
+  const findGroup = (marker) => {
+    const key = essayNumber(marker);
+    const group = groups.get(key) || groups.get(key.split('.')[0]);
+    if (!group) throw new Error(`Không tìm thấy bài tự luận ${code}/${marker}`);
+    return group;
+  };
+  for (const label of labels.values()) findGroup(label.marker).tags.push(label);
+  for (const value of (source.writtenAnswers || '').split('\n').map((line) => line.trim()).filter(Boolean)) {
+    findGroup(value).answers.push(value);
+  }
+  for (const [index, block] of essays.entries()) {
+    const title = block[2].trim();
+    const { tags, answers } = findGroup(title);
+    const pieces = block[3].split(/^::(hint|solution)[ \t]*$/m);
+    const solution = pieces.indexOf('solution');
+    if (!tags.length || !answers.length || !pieces[0].trim() || solution < 0 || !pieces[solution + 1]?.trim()) {
+      throw new Error(`Thiếu đề bài, đáp số hoặc lời giải ${code}/${title}`);
+    }
+    // Some printed short answers require a symbolic expression and are self-checked in the source.
+    const shortNumber = /^Câu III\.(\d+)\b/.exec(title)?.[1];
+    questions.push({ code, grade: paper.lop, type: shortNumber ? 'sa' : 'tl',
+      title: shortNumber ? `Câu ${shortNumber} · Phần III` : title, anchor: `tu-luan-${index + 1}`,
+      tags: shortNumber ? tags.map((tag) => ({ ...tag, marker: `III.${shortNumber}` })) : tags,
+      prompt: markup(pieces[0], code), options: [], answers, explanation: markup(pieces[solution + 1], code) });
+  }
+  return questions;
+}
+
+function solvedReview(question, { answer, solution }) {
+  const { code } = question;
+  if (!answer?.trim() || !solution?.trim()) {
+    throw new Error(`Thiếu đáp án hoặc lời giải ${code}/${question.title}`);
+  }
+  return { ...question, answers: [answer], answerHtml: markup(answer, code), explanation: markup(solution, code) };
+}
+
+function reviewQuestions(exams, libraryByCode) {
+  const outlines = [];
+  for (const [code, entries] of Object.entries(review.outlines)) {
+    const document = libraryByCode.get(code);
+    if (document?.loai !== 'de-cuong' || !entries.length) throw new Error('Đề cương chưa khớp Thư viện: ' + code);
+
+    const anchors = new Set();
+    for (const entry of entries) {
+      const { anchor, page, title, type, prompt, options = [], labels } = entry;
+      const tags = [...parseLabels({ code, labels }).values()];
+      const optionCount = options.length;
+      const validOptions = type === 'tf' ? optionCount >= 1 && optionCount <= 4 : optionCount === (type === 'mc' ? 4 : 0);
+      if (!/^[a-z0-9-]+$/.test(anchor) || anchors.has(anchor) || !Number.isInteger(page) || page < 1 ||
+          ![...Object.keys(sections), 'tl'].includes(type) || !title?.trim() || !prompt?.trim() ||
+          !validOptions || options.some((option) => !option.trim()) || !tags.length) {
+        throw new Error(`Câu đề cương chưa hợp lệ ${code}/${anchor}`);
+      }
+      anchors.add(anchor);
+      outlines.push(solvedReview({ code, grade: document.lop, type, title: `${title} · Trang ${page}`, anchor, tags,
+        sourceHref: `/d/${code}#muc-luc`, prompt: markup(prompt, code), options: options.map((option) => optionMarkup(option, code)) }, entry));
+    }
+  }
+
+  const byReference = new Map([...exams, ...outlines].map((row) => [`${row.code}#${row.anchor}`, row]));
+  const worksheets = [];
+  for (const [code, entries] of Object.entries(review.worksheets)) {
+    const document = libraryByCode.get(code);
+    if (document?.loai !== 'phieu-on-tap' || !entries.length) throw new Error('Phiếu ôn tập chưa khớp Thư viện: ' + code);
+
+    for (const [index, entry] of entries.entries()) {
+      const original = byReference.get(entry.ref);
+      if (original?.grade !== document.lop) throw new Error(`Chưa khớp câu nguồn ${code}/${entry.ref}`);
+      const number = index + 1;
+      const anchor = `cau-${number}`;
+      const { grade, type, tags, prompt, options } = original;
+      worksheets.push(solvedReview({ code, grade, type, title: `Câu ${number} · Phiếu ôn tập`, anchor, tags,
+        sourceHref: `/d/${code}#${anchor}`, prompt, options }, entry));
+    }
+  }
+  return [...outlines, ...worksheets];
+}
+
+function challengeQuestions(libraryByCode) {
+  const questions = [];
+  for (const [code, entries] of Object.entries(review.challenges)) {
+    const document = libraryByCode.get(code);
+    if (document?.loai !== 'phieu-on-tap' || !entries.length) {
+      throw new Error('Phiếu thử thách chưa khớp Thư viện: ' + code);
+    }
+    const grade = document.lop;
+    const numbers = new Set();
+    for (const entry of entries) {
+      const { number, lesson, skill, title, prompt } = entry;
+      if (!Number.isInteger(number) || number < 1 || numbers.has(number) || !lesson?.startsWith(`g${grade}/`) ||
+          !skill?.trim() || !title?.trim() || !prompt?.trim()) {
+        throw new Error(`Câu thử thách chưa hợp lệ ${code}/${number}`);
+      }
+      numbers.add(number);
+      const tags = [{ marker: `Câu ${number} · Thử thách`, lesson, skill, levels: ['VDC'] }];
+      questions.push(solvedReview({
+        code, grade, type: 'tl', title, anchor: `thu-thach-${number}`, tags,
+        prompt: markup(prompt, code), options: [],
+        sourceHref: `/d/${code}#cau-${number}`, sourceKind: 'worksheet',
+      }, entry));
+    }
+  }
+  return questions;
+}
+
+function practicalQuestions(exams, libraryByCode) {
+  const originalByRef = new Map(exams.map((q) => [`${q.code}#${q.anchor}`, q]));
+  return Object.entries(practicalWorksheets).flatMap(([code, entries]) => {
+    const worksheet = libraryByCode.get(code);
+    if (worksheet?.loai !== 'phieu-on-tap' || !entries.length) {
+      throw new Error('Phiếu bài toán thực tế chưa khớp Thư viện: ' + code);
+    }
+    return entries.map(({ ref, title, prompt, answer, solution, markers }, index) => {
+      const original = originalByRef.get(ref);
+      if (original?.grade !== worksheet.lop || !title?.trim()) {
+        throw new Error(`Chưa khớp câu nguồn của phiếu thực tế ${code}/${ref}`);
+      }
+      const tags = markers ? original.tags.filter((tag) => markers.includes(tag.marker)) : original.tags;
+      if (markers && (!tags.length || tags.length !== markers.length || !prompt?.trim() || !answer?.trim() || !solution?.trim())) {
+        throw new Error(`Thiếu nội dung hoặc nhãn của ý đã chọn ${code}/${ref}`);
+      }
+      const anchor = `cau-${index + 1}`;
+      const writtenAnswers = original.answers.map((value) =>
+        value.replace(/^Bài (?:\d+|[IVX]+)(?:\.(\d+))?([a-z])?:\s*/, (_, part, letter) => {
+          const marker = (part || '') + (letter || '');
+          return marker ? marker + ') ' : '';
+        }));
+      return {
+        ...original, code, anchor, title, tags, sourceHref: `/d/${code}#${anchor}`, sourceKind: 'worksheet',
+        prompt: prompt ? markup(prompt, original.code) : original.prompt
+          .replace(/^(<p>)(?:Câu \d+[a-z]?\. |Bài [IVX]+ trong đề in\. )/, '$1'),
+        answers: answer ? [answer] : writtenAnswers,
+        explanation: solution ? markup(solution, original.code) : original.explanation
+          .replace(/\s*\([\d,]+ điểm\)/g, ''),
+      };
+    });
+  });
+}
+
+function sourceQuestions({ documents, questions }, sourceKind) {
+  const used = new Set();
+  return questions.map((entry) => {
+    const { code, type, title, anchor, prompt, options, answer, solution, lesson, skill, levels, originalSource } = entry;
+    const source = documents[code];
+    const ref = code + '#' + anchor;
+    const expectedOptions = type === 'mc' || type === 'tf' ? 4 : 0;
+    const root = 'https://tai-lieu.lemonmath.com/';
+    const gradeDir = source && 'lop-' + String(source.grade).padStart(2, '0') + '/';
+    const sourcePath = sourceKind === 'archive'
+      ? root + 'kho-de-thi/nguon-ngan-hang/' + gradeDir + code + '/de-goc.docx'
+      : root + 'tai-lieu/' + gradeDir + 'phieu-bai-tap/2025-2026/' + code + '/lemonmath_L' + source?.grade + '_' + code + '_de.pdf';
+    if (!source?.title?.trim() || !/^[a-z2-7]{6}$/.test(code) || source.href !== sourcePath ||
+        !/^[a-z0-9-]+$/.test(anchor) || used.has(ref) || !title?.trim() ||
+        !['mc', 'tf', 'sa', 'tl'].includes(type) || options.length !== expectedOptions ||
+        options.some((item) => !item.trim()) || !prompt?.trim() || !solution?.trim() || !answer?.trim() ||
+        !lesson.startsWith('g' + source.grade + '/') || !skill?.trim() ||
+        !levels.length || levels.some((level) => !LEVELS.includes(level)) ||
+        (type === 'mc' && !/^[A-D]$/.test(answer)) || (type === 'tf' && !/^[TF]{4}$/.test(answer))) {
+      throw new Error('Câu trích từ tài liệu gốc chưa hợp lệ ' + ref);
+    }
+    used.add(ref);
+    const response = type === 'tf'
+      ? [...answer].map((value, i) => 'abcd'[i] + ') ' + (value === 'T' ? 'Đúng' : 'Sai')).join(' · ')
+      : answer;
+    return {
+      code, grade: source.grade, type, title, anchor, tags: [{ marker: title, lesson, skill, levels }],
+      prompt: markup(prompt, code), options: options.map((option) => optionMarkup(option, code)),
+      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, code) : undefined,
+      explanation: markup(solution, code), sourceHref: source.href, sourceKind, originalSource
+    };
+  });
+}
+
+function supplementQuestions(libraryByCode) {
+  const refs = new Set();
+  return worksheetSupplement.map((question) => {
+    const { code, anchor, grade, sourceHref, prompt, explanation, answers, type, options, tags } = question;
+    const ref = code + '#' + anchor;
+    const source = libraryByCode.get(code);
+    if (source?.loai !== 'phieu-on-tap' || grade !== source.lop || refs.has(ref) ||
+        !/^(?:L[6-9]|PT8)-\d{2}$/.test(anchor) || sourceHref !== '/d/' + ref ||
+        type !== 'tl' || options.length || !prompt?.trim() || !explanation?.trim() ||
+        !answers.length || answers.some((answer) => !answer.trim()) ||
+        !tags.length || tags.some((tag) => !tag.skill || !tag.lesson.startsWith('g' + grade + '/') ||
+          !tag.levels.length || tag.levels.some((level) => !LEVELS.includes(level)))) {
+      throw new Error('Câu hỏi bổ sung chưa khớp phiếu nguồn ' + ref);
+    }
+    refs.add(ref);
+    return { ...question, prompt: markup(prompt, code), explanation: markup(explanation, code) };
+  });
+}
+
+function buildQuestionBank(grades) {
+  const papers = Object.fromEntries(library.filter((row) => row.loai === 'de-thi').map((paper) => [paper.ma, paper]));
+  const codes = new Set(sources.map((source) => source.code));
+  if (sources.length !== codes.size || codes.size !== Object.keys(papers).length ||
+      [...codes].some((code) => !/^[a-z2-7]{6}$/.test(code) || !Object.hasOwn(papers, code))) {
+    throw new Error('Các đề trong Ngân hàng câu hỏi chưa khớp Thư viện');
+  }
+  const publishedLessons = new Map();
+  for (const grade of grades) {
+    for (const chapter of grade.chapters) {
+      for (const lesson of chapter.lessons) {
+        publishedLessons.set(`g${grade.n}/${lesson.id}`, { title: { vi: lesson.vi, en: lesson.en },
+          links: { vi: `/vi/lop-${grade.n}/${chapter.id}/${lesson.id}/`, en: `/grade-${grade.n}/${chapter.id}/${lesson.id}/` } });
+      }
+    }
+  }
+  const exams = sources.flatMap((source) => paperQuestions(source, papers[source.code]));
+  const libraryByCode = new Map(library.map((row) => [row.ma, row]));
+  const questions = [...practicalQuestions(exams, libraryByCode), ...challengeQuestions(libraryByCode),
+    ...exams, ...reviewQuestions(exams, libraryByCode),
+    ...sourceQuestions(archive, 'archive'), ...sourceQuestions(package1300, 'worksheet'),
+    ...supplementQuestions(libraryByCode)]
+    .sort((a, b) => a.grade - b.grade);
+  const lessons = {};
+  for (const question of questions) {
+    if (!question.answerHtml && question.answers.some((answer) => answer.includes('$'))) {
+      const answers = question.answers.map((answer) => optionMarkup(answer, question.code));
+      question.answerHtml = answers.length > 1
+        ? `<ul>${answers.map((answer) => `<li>${answer}</li>`).join('')}</ul>`
+        : answers[0];
+    }
+    for (const tag of question.tags) {
+      const lesson = publishedLessons.get(tag.lesson);
+      if (!lesson) throw new Error(`Mã bài học chưa xuất bản ${question.code}/${tag.lesson}`);
+      lessons[tag.lesson] = lesson;
+    }
+  }
+  const titles = Object.fromEntries([...new Set(questions.map((row) => row.code))]
+    .map((code) => [code, libraryByCode.get(code)?.tieu_de ||
+      archive.documents[code]?.title || package1300.documents[code].title]));
+  return { papers: titles, questions, lessons };
+}
+
+function writeQuestionBank(out, grades) {
+  const bank = buildQuestionBank(grades);
+  const assets = path.join(out, 'assets');
+  const data = JSON.stringify(bank);
+  if (Buffer.byteLength(data) <= 8 * 1024 * 1024) {
+    fs.writeFileSync(path.join(assets, 'question-bank-data.json'), data);
+  } else {
+    const { questions, ...index } = bank;
+    const questionFiles = [];
+    for (let i = 0; i < questions.length; i += 500) {
+      const group = JSON.stringify(questions.slice(i, i + 500));
+      const digest = createHash('sha256').update(group).digest('hex').slice(0, 16);
+      const filename = 'question-bank-data-' + digest + '.json';
+      fs.writeFileSync(path.join(assets, filename), group);
+      questionFiles.push(filename);
+    }
+    fs.writeFileSync(path.join(assets, 'question-bank-data.json'), JSON.stringify({ ...index, questionFiles }));
+  }
+  fs.copyFileSync(path.join(__dirname, 'question-bank-client.js'), path.join(assets, 'question-bank.js'));
+  fs.copyFileSync(path.join(__dirname, 'question-bank.css'), path.join(assets, 'question-bank.css'));
+  fs.writeFileSync(path.join(assets, 'question-bank-qr.js'), browserQrcode());
+  require('esbuild').buildSync({
+    entryPoints: [path.join(__dirname, 'question-bank-pdf.mjs')],
+    outfile: path.join(assets, 'question-bank-pdf.js'),
+    platform: 'browser', bundle: true, format: 'esm', minify: true, legalComments: 'eof'
+  });
+  return bank;
+}
+
+function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
+  const T = questionBankText[lang];
+  const grades = [...new Set(bank.questions.map((row) => row.grade))].sort((a, b) => a - b);
+  const option = (value, title) => `<option value="${esc(value)}">${esc(title)}</option>`;
+  const options = (values) => option('', T.all) + values.map(([value, text]) => option(value, text)).join('');
+  const suggestOptions = Object.entries(worksheetPresets).map(([key, { count, levels }]) => {
+    const preset = T.suggest[key];
+    return `<label class="qb-suggest-option">
+      <input type="radio" name="preset" value="${key}" data-limit="${count}" data-levels="${levels.join(',')}"${key === 'review' ? ' checked' : ''}>
+      <span><strong>${esc(preset.name)}</strong><small>${esc(preset.detail.replace('{limit}', count))}</small>
+      <small data-qb-suggest-count hidden></small></span>
+    </label>`;
+  }).join('');
+  const quotaFields = (dimension, label, entries) => `<fieldset class="qb-suggest-quota">
+    <legend>${esc(label)}</legend>
+    ${Object.entries(entries).map(([key, caption]) => {
+      const hintId = `qb-quota-${dimension}-${key}-available`;
+      return `<label>
+        <span>${esc(caption)}<small id="${hintId}" data-qb-quota-available hidden></small></span>
+        <input type="number" inputmode="numeric" min="0" max="${printLimit}" step="1" placeholder="–"
+          data-qb-quota-${dimension}="${key}" aria-label="${esc(caption)}" aria-describedby="${hintId}">
+      </label>`;
+    }).join('')}
+  </fieldset>`;
+  return `<div data-question-bank="${esc(dataUrl)}" data-text="${esc(JSON.stringify(T))}" data-print-limit="${printLimit}" data-pdf-image-proxy="${esc(imageProxy)}">
+  <div data-qb-bank-view>
+  <header class="gradehead"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead(Object.keys(bank.papers).length))}</p>
+  <p class="hero-actions"><a class="btn btn-ghost" href="${esc(libraryUrl + '?loai=phieu-on-tap')}">${esc(T.worksheets)}</a></p></div>
+  ${mascot({ cls: 'grade-mascot', mood: 'happy' })}</header>
+  <noscript><p class="soon-note">${esc(T.noScript)} <a href="${esc(libraryUrl)}">${esc(T.library)}</a></p></noscript>
+  <section class="qb">
+    <form class="qb-filters tool" hidden>
+      <label>${esc(T.grade)} <select name="lop" aria-controls="qb-results">${options(grades.map((n) => [n, `${T.grade} ${n}`]))}</select></label>
+      <label class="qb-lesson">${esc(T.lesson)} <select name="bai" aria-controls="qb-results">${option('', T.all)}</select></label>
+      <label>${esc(T.type)} <select name="dang" aria-controls="qb-results">${options(Object.entries(T.types))}</select></label>
+      <label>${esc(T.level)} <select name="muc" aria-controls="qb-results">${options(Object.entries(T.levels))}</select></label>
+      <div class="qb-filter-actions">
+        <button class="btn btn-ghost" type="button" data-qb-clear>${esc(T.clear)}</button>
+        <button class="btn btn-ghost" type="button" data-qb-open-drafts aria-haspopup="dialog">${esc(T.draft.open)}</button>
+      </div>
+    </form>
+    <div class="qb-toolbar">
+      <p class="qb-status" role="status" data-qb-status hidden></p>
+      <p class="qb-status" role="status" data-qb-shared-draft-status hidden></p>
+      <p class="qb-pick-count" role="status" data-qb-picked-count hidden></p>
+      <button class="btn btn-ghost" type="button" data-qb-pick-gallery aria-pressed="false" aria-controls="qb-results" hidden>${esc(T.print.selectGallery)}</button>
+      <button class="btn btn-ghost" type="button" data-qb-suggest aria-haspopup="dialog" hidden>${esc(T.suggest.open)}</button>
+      <button class="btn" type="button" data-qb-print aria-haspopup="dialog" hidden>${esc(T.print.open)}</button>
+      <button class="btn btn-ghost" type="button" data-qb-review-picked aria-pressed="false" aria-controls="qb-results" hidden>${esc(T.print.reviewPicked)}</button>
+      <button class="btn btn-ghost" type="button" data-qb-clear-picked hidden>${esc(T.print.clearPicked)}</button>
+      <p class="qb-status" data-qb-print-limit hidden>${esc(T.print.limit.replace('{limit}', printLimit))}</p>
+      <p class="qb-status" data-qb-drag-hint hidden>${esc(T.print.dragHint)}</p>
+    </div>
+    <p class="sr" role="status" data-qb-order-status></p>
+    <button class="btn btn-ghost" type="button" data-qb-retry hidden>${esc(T.retry)}</button>
+    <div id="qb-results"></div>
+    <button class="btn btn-ghost qb-more" type="button" data-qb-more aria-controls="qb-results" hidden>${esc(T.more)}</button>
+    <section class="qb-selection-tray" data-qb-selection-tray aria-labelledby="qb-tray-title" hidden>
+      <div class="qb-tray-inner">
+        <header class="qb-tray-head">
+          <h2 id="qb-tray-title">${esc(T.print.reviewPicked)} <span data-qb-tray-count></span></h2>
+          <button class="btn" type="button" data-qb-tray-create aria-haspopup="dialog">${esc(T.print.createFromPicked)}</button>
+        </header>
+        <ol class="qb-tray-list" data-qb-tray-list aria-labelledby="qb-tray-title"></ol>
+      </div>
+    </section>
+    <dialog class="qb-quick-dialog" aria-labelledby="qb-quick-title">
+      <header class="qb-quick-head">
+        <h2 id="qb-quick-title"></h2>
+        <form method="dialog"><button class="btn btn-ghost" type="submit" autofocus>${esc(T.draft.close)}</button></form>
+      </header>
+      <div class="qb-quick-body" data-qb-quick-body></div>
+    </dialog>
+    <dialog class="qb-suggest-dialog" aria-labelledby="qb-suggest-title">
+      <form>
+        <div class="qb-suggest-body">
+          <h2 id="qb-suggest-title">${esc(T.suggest.open)}</h2>
+          <p class="qb-status">${esc(T.suggest.filters)}</p>
+          <label class="qb-suggest-grade">${esc(T.grade)}
+            <select name="grade" required autofocus></select>
+          </label>
+          <fieldset class="qb-suggest-modes">
+            <legend class="sr">${esc(T.suggest.mode)}</legend>
+            <label><input class="sr" type="radio" name="suggestMode" value="presets" checked>${esc(T.suggest.presets)}</label>
+            <label><input class="sr" type="radio" name="suggestMode" value="custom">${esc(T.suggest.custom)}</label>
+          </fieldset>
+          <label class="qb-suggest-template-picker" hidden>
+            <span id="qb-suggest-templates-label">${esc(T.suggest.templates)}</span>
+            <select data-qb-suggest-template aria-labelledby="qb-suggest-templates-label"></select>
+          </label>
+          <fieldset data-qb-suggest-presets>
+            <legend class="sr">${esc(T.suggest.choosePreset)}</legend>
+            ${suggestOptions}
+          </fieldset>
+          <fieldset class="qb-suggest-custom" data-qb-suggest-custom hidden disabled>
+            <legend class="sr">${esc(T.suggest.custom)}</legend>
+            <label class="qb-suggest-total">
+              <span>${esc(T.suggest.total)} <small id="qb-suggest-pool-size" data-qb-suggest-pool-size hidden></small></span>
+              <input type="number" name="questionCount" inputmode="numeric" min="1" max="${printLimit}" step="1" value="${worksheetPresets.review.count}"
+                aria-describedby="qb-suggest-pool-size" required>
+            </label>
+            <p class="qb-suggest-hint">${esc(T.suggest.customHint)}</p>
+            <div class="qb-suggest-quotas">
+              ${quotaFields('type', T.type, T.types)}
+              ${quotaFields('level', T.level, T.levels)}
+            </div>
+            <p class="qb-suggest-hint">${esc(T.suggest.levelHint)}</p>
+            <details class="qb-suggest-template-save" data-qb-suggest-template-save>
+              <summary>${esc(T.suggest.saveAsTemplate)}</summary>
+              <div class="qb-suggest-template-name">
+                <label>${esc(T.suggest.templateName)}
+                  <input type="text" form="qb-suggest-template-form" name="templateName" maxlength="80" autocomplete="off">
+                </label>
+                <button class="btn btn-ghost" type="submit" form="qb-suggest-template-form">${esc(T.suggest.saveTemplate)}</button>
+              </div>
+            </details>
+          </fieldset>
+        </div>
+        <div class="qb-suggest-footer">
+          <p class="qb-status" role="status" data-qb-suggest-feedback hidden></p>
+          <p class="qb-status" role="status" data-qb-suggest-template-feedback hidden></p>
+          <p class="qb-status" data-qb-suggest-replace hidden></p>
+          <div class="qb-print-actions">
+            <button class="btn btn-ghost" type="button" data-qb-suggest-close>${esc(T.print.cancel)}</button>
+            <button class="btn" type="submit" data-qb-suggest-apply disabled>${esc(T.suggest.use)}</button>
+          </div>
+        </div>
+      </form>
+      <form id="qb-suggest-template-form" method="dialog" novalidate hidden></form>
+    </dialog>
+    <dialog class="qb-print-dialog" aria-labelledby="qb-print-title">
+      <form class="qb-print-form">
+        <h2 id="qb-print-title">${esc(T.print.heading)}</h2>
+        <p data-qb-print-count></p>
+        <label>${esc(T.print.title)} <input name="title" type="text" maxlength="180" required autofocus></label>
+        <label>${esc(T.print.time)} <input name="time" type="text" maxlength="180" placeholder="${esc(T.print.timeExample)}" required></label>
+        <label>${esc(T.print.purpose)} <input name="purpose" type="text" maxlength="220" required></label>
+        <label class="qb-print-include"><input name="solutions" type="checkbox"> ${esc(T.print.include)}</label>
+        <label class="qb-print-include"><input name="shareQr" type="checkbox"> ${esc(T.print.includeQr)}</label>
+        <label class="qb-print-include"><input name="studentQr" type="checkbox" aria-describedby="qb-student-print-hint"> ${esc(T.student.includeQr)}</label>
+        <p id="qb-student-print-hint" class="qb-status" hidden>${esc(T.student.printHint)}</p>
+        <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
+        <div class="qb-print-actions">
+          <button class="btn btn-ghost" type="button" data-qb-print-cancel>${esc(T.print.cancel)}</button>
+          <button class="btn btn-ghost" type="button" data-qb-save-draft>${esc(T.draft.save)}</button>
+          <button class="btn btn-ghost" type="button" data-qb-save-draft="copy" hidden>${esc(T.draft.copy)}</button>
+          <button class="btn" type="submit">${esc(T.print.preview)}</button>
+        </div>
+      </form>
+      <section class="qb-preview" data-qb-preview hidden>
+        <header class="qb-preview-bar">
+          <h2 id="qb-preview-title" tabindex="-1">${esc(T.print.preview)}</h2>
+          <div class="qb-print-actions">
+            <button class="btn btn-ghost" type="button" data-qb-preview-back>${esc(T.print.edit)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-save-draft>${esc(T.draft.save)}</button>
+            <button class="btn" type="button" data-qb-preview-print>${esc(T.print.submit)}</button>
+          </div>
+          <div class="qb-preview-variants" role="group" aria-label="${esc(T.print.previewVariants)}" data-qb-preview-variants hidden>
+            <button class="btn btn-ghost" type="button" data-qb-preview-variant="student" aria-controls="qb-preview-sheet" aria-pressed="false">${esc(T.print.previewStudent)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-preview-variant="teacher" aria-controls="qb-preview-sheet" aria-pressed="false">${esc(T.print.previewTeacher)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-preview-variant="configured" aria-controls="qb-preview-sheet" aria-pressed="false">${esc(T.print.previewConfigured)}</button>
+          </div>
+          <p class="qb-status" role="status" data-qb-preview-variant-status hidden></p>
+          <div class="qb-print-actions qb-preview-exports" role="group" aria-label="${esc(T.print.pdfDownloads)}">
+            <button class="btn btn-ghost" type="button" data-qb-export-pdf="student">${esc(T.print.exportStudent)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-export-pdf="teacher">${esc(T.print.exportTeacher)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-export-pdf-pair>${esc(T.print.exportPair)}</button>
+          </div>
+          <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
+        </header>
+        <div class="qb-preview-content" data-qb-preview-scroll tabindex="0" role="region" aria-labelledby="qb-preview-title">
+          <details class="qb-preview-editor" data-qb-preview-editor hidden>
+            <summary>${esc(T.print.editPreview)}</summary>
+            <div class="qb-preview-info">
+              <label>${esc(T.print.title)} <input type="text" data-qb-preview-field="title" maxlength="180"></label>
+              <label>${esc(T.print.time)} <input type="text" data-qb-preview-field="time" maxlength="180"></label>
+              <label>${esc(T.print.purpose)} <input type="text" data-qb-preview-field="purpose" maxlength="220"></label>
+            </div>
+            <ol class="qb-preview-order" data-qb-preview-order aria-label="${esc(T.print.questionOrder)}"></ol>
+            <p class="sr" data-qb-preview-order-status role="status"></p>
+          </details>
+          <div id="qb-preview-sheet" data-qb-preview-sheet></div>
+        </div>
+      </section>
+    </dialog>
+    <dialog class="qb-drafts-dialog" aria-labelledby="qb-drafts-title">
+      <div class="qb-drafts-head">
+        <h2 id="qb-drafts-title">${esc(T.draft.title)}</h2>
+        <button class="btn btn-ghost" type="button" data-qb-import-draft>${esc(T.draft.importFile)}</button>
+        <input type="file" accept=".json,application/json" data-qb-draft-file aria-label="${esc(T.draft.importFile)}" hidden>
+      </div>
+      <p class="qb-status">${esc(T.draft.onBrowser)}</p>
+      <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
+      <label class="qb-draft-share" data-qb-draft-share hidden>
+        ${esc(T.draft.shareField)}
+        <input type="url" data-qb-draft-share-url readonly>
+      </label>
+      <ul data-qb-draft-list class="qb-draft-list"></ul>
+      <div class="qb-print-actions">
+        <button class="btn btn-ghost" type="button" data-qb-close-drafts>${esc(T.draft.close)}</button>
+      </div>
+    </dialog>
+  </section>
+  </div>
+  <section class="qb-student-solutions" data-qb-student-solutions aria-labelledby="qb-student-title" hidden>
+    <header class="gradehead qb-student-head">
+      <h1 id="qb-student-title" tabindex="-1">${esc(T.print.answersHeading)}</h1>
+      <div data-qb-student-info></div>
+    </header>
+    <p class="qb-status" role="status" data-qb-student-status hidden></p>
+    <button class="btn btn-ghost" type="button" data-qb-student-retry hidden>${esc(T.retry)}</button>
+    <div data-qb-student-answers></div>
+    <a class="btn btn-ghost qb-student-back" href="./">${esc(T.title)}</a>
+  </section>
+</div>`;
+}
+
+module.exports = { questionBankDir, questionBankText, buildQuestionBank, writeQuestionBank, renderQuestionBank };
