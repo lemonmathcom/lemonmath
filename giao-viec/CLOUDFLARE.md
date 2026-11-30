@@ -7,15 +7,17 @@ Chủ dự án duyệt 26/11/2026. Mục tiêu: web không còn bị giới hạ
 
 | Việc | Ai làm | Trạng thái |
 |---|---|---|
-| Web chạy song song trên Cloudflare Workers (`lemonmath-site`, chỉ file tĩnh, cùng `dist/`) | Claude | đăng tự động mỗi lần build (deploy.yml) |
-| Thêm `lemonmath.com` vào Cloudflare (gói Free), để các bản ghi A/CNAME ở chế độ **DNS only** | chủ dự án | |
-| Đổi nameserver ở Nhân Hòa sang 2 nameserver Cloudflare | chủ dự án | |
-| Thêm thẻ thanh toán, bật R2 | chủ dự án | |
-| Bổ sung quyền cho token Cloudflare (xem dưới) | chủ dự án | |
-| `cloudflare-setup.yml` bước `r2`: bucket `lemonmath-tailieu` + `tai-lieu.lemonmath.com` | Claude | |
-| `cloudflare-setup.yml` bước `ten-mien`: lemonmath.com → Worker, www → chuyển về lemonmath.com | Claude | |
-| Kiểm tra web, email (support@ chuyển tiếp qua ImprovMX, mã khôi phục qua Resend) | Claude + chủ dự án | |
-| Sau vài ngày ổn định: `"hosting": { "pages": false }`, tắt GitHub Pages | Claude | |
+| Web chạy trên Cloudflare Workers (`lemonmath-site`, chỉ file tĩnh, cùng `dist/`) | Claude | ✅ đăng tự động mỗi lần build (deploy.yml); lỗi ở bước này làm hỏng lượt đăng để không im lặng |
+| Thêm `lemonmath.com` vào Cloudflare (gói Free), bản ghi để **DNS only** | chủ dự án | ✅ 26/11/2026, đủ 12 bản ghi |
+| Đổi nameserver ở Nhân Hòa → `kristina.ns.cloudflare.com`, `zahir.ns.cloudflare.com` | chủ dự án | ✅ 26/11/2026, vùng active |
+| Thêm thẻ thanh toán, bật R2 | chủ dự án | ✅ |
+| Bổ sung quyền token (R2 Write, Zone Read, DNS Write, Workers Routes Write) | chủ dự án | ✅ 26/11/2026 |
+| Bước `r2`: bucket `lemonmath-tailieu` (APAC) + `tai-lieu.lemonmath.com` | Claude | ✅ 26/11/2026 (bucket còn trống) |
+| Bước `ten-mien`: lemonmath.com → `lemonmath-site`, www → `lemonmath-www` (301 về lemonmath.com) | Claude | ✅ 26/11/2026 23:3x |
+| Kiểm tra lại (1/12/2026): lemonmath.com 200 qua Cloudflare, www 301, bản ghi email còn đủ | Claude | ✅ |
+| Thư thử tới support@lemonmath.com (ImprovMX) | chủ dự án | chờ |
+| `"hosting": { "pages": false }`: GitHub Pages chỉ còn là bản dự phòng, không chặn lượt đăng, bỏ cầu chì 1 GB | Claude | ✅ 1/12/2026 |
+| Bucket `lemonmath-assets` (có sẵn trong tài khoản, không dùng) | chủ dự án | để nguyên hoặc xoá tuỳ ý |
 
 ## Bản ghi DNS phải giữ nguyên (đọc ngày 26/11/2026)
 
@@ -27,8 +29,8 @@ Chủ dự án duyệt 26/11/2026. Mục tiêu: web không còn bị giới hạ
 | TXT | resend._domainkey | `p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQ…2oPcdaK79hjjzwIDAQAB` (218 kí tự) | DKIM của Resend |
 | CNAME | send | send.forge.rmta.net | Resend, **DNS only** |
 | CNAME | rsend | rsend-apne1.forge.rmta.net | Resend, **DNS only** |
-| A ×4 | lemonmath.com | 185.199.108–111.153 | GitHub Pages; bước `ten-mien` thay bằng Worker |
-| CNAME | www | lemonmathcom.github.io | bước `ten-mien` thay bằng Worker chuyển hướng |
+| A ×4 | lemonmath.com | 185.199.108–111.153 | GitHub Pages; đã thay bằng Worker 26/11 (bản ghi AAAA 100:: do Cloudflare tạo) |
+| CNAME | www | lemonmathcom.github.io | đã thay bằng Worker chuyển hướng 26/11 |
 
 Không có DNSSEC (không có bản ghi DS), nên đổi nameserver không cần tắt gì trước.
 
@@ -62,3 +64,9 @@ Cloudflare Workers nhận 20.000 file mỗi phiên bản ở gói miễn phí (1
 chạy giữ nguyên), báo lỗi nếu có file quá 25 MiB. Khi có cảnh báo: nâng Workers Paid rồi đặt `"maxFiles": 100000`,
 hoặc sinh trang đề từ dữ liệu khi có người mở (Worker + D1/R2). Ngân hàng câu hỏi chuyển vào D1 khi build cảnh báo
 một file vượt 1 MB.
+
+## Nếu cần quay lại GitHub Pages
+
+Workers & Pages → `lemonmath-site` → Settings → Domains: gỡ lemonmath.com (và www ở `lemonmath-www`), rồi thêm lại 4 bản
+ghi A GitHub (185.199.108.153, .109, .110, .111, DNS only) và CNAME `www` → `lemonmathcom.github.io`. GitHub Pages vẫn
+nhận bản mới mỗi lần đăng (khi web còn dưới 1 GB), nên bản dự phòng luôn mới.
