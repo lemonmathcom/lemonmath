@@ -1270,10 +1270,13 @@
       '<b>SOLVE</b> (SHIFT CALC): gõ phương trình (ALPHA CALC để gõ dấu =), bấm SHIFT CALC, nhập giá trị đầu cho x, bấm =.',
       '<b>MENU</b>: phương trình và hệ, bất phương trình, bảng giá trị f(x), g(x), thống kê và hồi quy, phân phối, số phức, ma trận, véc-tơ, tỉ lệ thức, kiểm tra đúng sai, cơ số n. <b>OPTN</b> mở các hàm riêng của từng chế độ; ở Tính toán có hằng số khoa học, đổi đơn vị, Pol, Rec, Int, Intg, Rnd, RanInt#.',
       '<b>SHIFT MENU</b> (SETUP): dạng nhập/xuất, độ/radian/grad, Fix/Sci/Norm, hỗn số, a+bi hay r∠θ, bảng f và g, dấu thập phân. <b>STO</b> rồi phím có chữ A, B, …, x, y, z để lưu; <b>M+</b>; <b>SHIFT DEL</b> xoá nhớ; <b>ALPHA DEL</b> hoàn tác.',
-      'Gõ bằng bàn phím máy tính: số, + − * : ^ ( ), / để gõ phân số, x cho x, Enter (=), Backspace (DEL), Esc (AC), các phím mũi tên.'
+      'Gõ bằng bàn phím máy tính: số, + − * : ^ ( ), / để gõ phân số, x cho x, Enter (=), Backspace (DEL), Esc (AC), các phím mũi tên.',
+      '<b>Đổi cỡ máy</b>: kéo góc trên bên trái ra ngoài để phóng to, vào trong để thu nhỏ; kéo vạch giữa mép trên lên để màn hình dài ra, xuống để ngắn lại; bấm đúp để về cỡ ban đầu. Trong SETUP cũng có Cỡ máy tính và Độ dài màn hình.'
     ],
     helpNote: 'Máy tính Lemon là máy tính riêng của Lemonmath, cách bấm giống máy tính khoa học các bạn dùng ở trường. Mọi số liệu chỉ lưu trên máy của bạn. Khi đi thi, nhớ mang máy tính cầm tay được phép mang vào phòng thi nhé.',
-    helpClose: 'Quay lại bàn phím'
+    helpClose: 'Quay lại bàn phím',
+    rsSize: 'Kéo để phóng to, thu nhỏ máy tính (bấm đúp: cỡ ban đầu)', rsLen: 'Kéo để màn hình dài ra, ngắn lại (bấm đúp: cỡ ban đầu)',
+    sizeT: 'Cỡ máy tính', lenT: 'Độ dài màn hình', lens: { '-20': 'ngắn', '0': 'vừa', '80': 'dài', '180': 'rất dài' }
   } : {
     title: 'Lemon Calculator', open: 'Open the calculator', close: 'Close the calculator', min: 'Collapse', max: 'Expand', page: 'Open the calculator page', help: 'How to use',
     err: { SYNTAX: 'Syntax ERROR', MATH: 'Math ERROR', SOLVE: "Can't Solve", RANGE: 'Too many rows (100 at most)', DIM: 'Dimension ERROR', TIME: 'Time Out', VAR: 'Variable ERROR' },
@@ -1313,10 +1316,13 @@
       '<b>SOLVE</b> (SHIFT CALC): type an equation (ALPHA CALC types =), press SHIFT CALC, type a starting value for x and press =.',
       '<b>MENU</b>: equations, inequalities, tables of f(x) and g(x), statistics and regression, distributions, complex numbers, matrices, vectors, ratios, verify, base-n. <b>OPTN</b> opens the functions of each mode; in Calculate: scientific constants, unit conversions, Pol, Rec, Int, Intg, Rnd, RanInt#.',
       '<b>SHIFT MENU</b> (SETUP): input/output, degrees/radians/gradians, Fix/Sci/Norm, mixed numbers, a+bi or r∠θ, tables of f and g, decimal mark. <b>STO</b> then a key with A, B, …, x, y, z stores; <b>M+</b>; <b>SHIFT DEL</b> clears memory; <b>ALPHA DEL</b> undoes.',
-      'From a computer keyboard: digits, + − * : ^ ( ), / for a fraction, x for x, Enter (=), Backspace (DEL), Esc (AC), arrow keys.'
+      'From a computer keyboard: digits, + − * : ^ ( ), / for a fraction, x for x, Enter (=), Backspace (DEL), Esc (AC), arrow keys.',
+      '<b>Resize</b>: drag the top-left corner out to make the calculator bigger, in to make it smaller; drag the bar in the middle of the top edge up for a longer screen, down for a shorter one; double-click to go back to the original size. SETUP also has Calculator size and Screen length.'
     ],
     helpNote: 'Lemon Calculator is Lemonmath’s own calculator; its keys work like the scientific calculator you use at school. Everything stays on your device. For exams, bring the handheld calculator your exam allows.',
-    helpClose: 'Back to the keys'
+    helpClose: 'Back to the keys',
+    rsSize: 'Drag to make the calculator bigger or smaller (double-click: original size)', rsLen: 'Drag to make the screen longer or shorter (double-click: original size)',
+    sizeT: 'Calculator size', lenT: 'Screen length', lens: { '-20': 'short', '0': 'medium', '80': 'long', '180': 'very long' }
   };
 
   /* ---------------------------------------------------------------- state kept on the device */
@@ -1950,7 +1956,10 @@
       { t: T.tblT + ': ' + T.tbl[s.tg ? 1 : 0], run: tog('tg') },
       { t: T.dmT + ': ' + T.dm[s.dm], run: function () { s.dm = s.dm === 'comma' ? 'dot' : 'comma'; relabel(); openSetup(); } },
       { t: T.sepT + ': ' + onOff(s.sep), run: tog('sep') }
-    ] });
+    ].concat(floating ? [
+      { t: T.sizeT + ': ' + Math.round(SZ.z * 100) + '%', run: function (m) { openMenu({ title: T.sizeT, items: [0.8, 0.9, 1, 1.15, 1.3, 1.5].map(function (z) { return { t: Math.round(z * 100) + '%', run: function () { SZ.z = Math.min(z, zMax()); applySize(true); saveSize(); } }; }) }, m); } },
+      { t: T.lenT + ': ' + (T.lens[String(SZ.lx)] || Math.round(SZ.lx) + ' px'), run: function (m) { openMenu({ title: T.lenT, items: Object.keys(T.lens).map(function (k) { return { t: T.lens[k], run: function () { SZ.lx = Number(k); applySize(true); saveSize(); } }; }) }, m); } }
+    ] : []) });
   }
   function openClr() {
     openMenu({ title: T.clrT, items: [
@@ -2370,13 +2379,15 @@
     var on = scr.querySelector('.ml .on, .cg .on');
     if (on) {
       var a = on.getBoundingClientRect(), b = scr.getBoundingClientRect(), pl = scr.querySelector('.pl'), bot = b.bottom - (pl ? pl.offsetHeight : 0);
-      if (a.top < b.top + 2) scr.scrollTop -= b.top + 2 - a.top; else if (a.bottom > bot) scr.scrollTop += a.bottom - bot + 2;
-      if (a.left < b.left) scr.scrollLeft -= b.left - a.left + 4; else if (a.right > b.right) scr.scrollLeft += a.right - b.right + 4;
+      var zz = floating ? SZ.z : 1;
+      if (a.top < b.top + 2) scr.scrollTop -= (b.top + 2 - a.top) / zz; else if (a.bottom > bot) scr.scrollTop += (a.bottom - bot + 2) / zz;
+      if (a.left < b.left) scr.scrollLeft -= (b.left - a.left + 4) / zz; else if (a.right > b.right) scr.scrollLeft += (a.right - b.right + 4) / zz;
     }
     scr.querySelectorAll('.xin, .pl').forEach(function (box) { // keep the cursor in sight on long lines
       var cu = box.querySelector('.cu'); if (!cu) { box.scrollLeft = box.scrollWidth; return; }
       var c = cu.getBoundingClientRect(), r = box.getBoundingClientRect();
-      if (c.right > r.right - 6) box.scrollLeft += c.right - r.right + 16; else if (c.left < r.left + 6) box.scrollLeft -= r.left - c.left + 16;
+      var z2 = floating ? SZ.z : 1;
+      if (c.right > r.right - 6) box.scrollLeft += (c.right - r.right + 16) / z2; else if (c.left < r.left + 6) box.scrollLeft -= (r.left - c.left + 16) / z2;
     });
     if (x.say && live.textContent !== x.say) live.textContent = x.say;
   }
@@ -2467,16 +2478,19 @@
     '.lmc-k.dl button .ls{color:#FFEDD5}.lmc-k.dl button .la{color:#E0E7FF}.lmc-k.eq button .ls{color:#D1FAE5}.lmc.sh .lmc-k button .ls,.lmc.al .lmc-k button .la{visibility:hidden}',
     '.lmc-k button .ls sup,.lmc-k button .la sup{vertical-align:.35em}.lmc-k button .ls .kb{width:.6em;height:.7em}',
     /* compact window on lesson pages (owner's request 01/12/2026: take less room from the page) */
-    '.lmc-float{width:292px}.lmc-float .lmc-bar{padding:5px 7px 0 11px;gap:4px}.lmc-float .lmc-ttl{font-size:13px}.lmc-float .lmc-bar button,.lmc-float .lmc-bar a{width:25px;height:25px;font-size:12px;border-width:1px}',
-    '.lmc-float .lmc-lcd{height:100px;margin:4px 8px 6px;border-width:1.5px;border-radius:10px}.lmc-float .lmc-st{padding-top:3px;min-height:14px}',
+    '.lmc-float{width:auto}.lmc-float .lmc-z{width:292px}.lmc-float .lmc-bar{padding:5px 7px 0 11px;gap:4px}.lmc-float .lmc-ttl{font-size:13px}.lmc-float .lmc-bar button,.lmc-float .lmc-bar a{width:25px;height:25px;font-size:12px;border-width:1px}',
+    '.lmc-float .lmc-lcd{height:calc(100px + var(--lx, 0px));margin:4px 8px 2px;border-width:1.5px;border-radius:10px}.lmc-float .lmc-st{padding-top:3px;min-height:14px}',
     '.lmc-float .lmc-scr .xin{font-size:18px;min-height:30px;padding-top:2px}.lmc-float .lmc-scr .xout{font-size:21px;padding-top:2px}.lmc-float .lmc-scr .pl{font-size:17px}.lmc-float .lmc-scr .ol{font-size:17px}',
     '.lmc-float .lmc-keys{padding:0 8px 8px}.lmc-float .lmc-g7,.lmc-float .lmc-g6,.lmc-float .lmc-g5{gap:4px}.lmc-float .lmc-g7{margin-bottom:4px}.lmc-float .lmc-g5{margin-top:5px;column-gap:5px}',
     '.lmc-float .lmc-k button{height:30px;font-size:11.5px;border-radius:8px;border-width:1px}.lmc-float .lmc-k button .ls,.lmc-float .lmc-k button .la{font-size:7.5px}',
     '.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button,.lmc-float .lmc-k.dl button,.lmc-float .lmc-k.eq button{height:33px}.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button{font-size:17px}.lmc-float .lmc-k.n.sm button{font-size:12px}.lmc-float .lmc-k.eq button{font-size:20px}.lmc-float .lmc-k.dl button{font-size:13px}',
-    '.lmc-float.min .lmc-lcd{height:78px;margin-bottom:8px}',
+    '.lmc-float.min .lmc-lcd{height:78px;margin-bottom:8px}.lmc-float.min .lmc-grab{display:none}',
+    '.lmc-rs{position:absolute;left:0;top:0;width:22px;height:22px;z-index:3;cursor:nwse-resize;touch-action:none;border-top-left-radius:22px;background:linear-gradient(135deg,transparent 5px,#2B2A33 5px 7px,transparent 7px 10px,#2B2A33 10px 12px,transparent 12px);opacity:.7}.lmc-rs:hover{opacity:1}',
+    '.lmc-grab{position:absolute;left:50%;top:0;width:80px;height:16px;margin-left:-40px;z-index:3;cursor:ns-resize;touch-action:none}.lmc-grab::after{content:"";position:absolute;left:22px;right:22px;top:4px;height:4px;border-radius:2px;background:#2B2A33;opacity:.4}.lmc-grab:hover::after{opacity:.8}',
+    '.lmc-float .lmc-bar{padding-top:9px}.lmc.rsz,.lmc.rsz *{user-select:none;-webkit-user-select:none}',
     '.lmc-float .lmc-scr .rv .xin{font-size:15px;min-height:0;opacity:.8}.lmc-float .lmc-scr .xout{font-size:20px}.lmc-float .lmc-g7 .lmc-k button{font-size:9.5px;letter-spacing:-.02em}.lmc-float .lmc-g7 .lmc-k.ar button{font-size:11px}',
-    '@media (max-width:560px){.lmc-float{width:auto}.lmc-float .lmc-lcd{height:100px}.lmc-float .lmc-k button{height:clamp(25px,4vh,30px)}.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button,.lmc-float .lmc-k.dl button,.lmc-float .lmc-k.eq button{height:clamp(28px,4.6vh,34px)}.lmc-float .lmc-g6,.lmc-float .lmc-g5{row-gap:3px}}',
-    '@media (max-height:620px){.lmc-float .lmc-lcd{height:78px}.lmc-float .lmc-k button{height:25px}.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button,.lmc-float .lmc-k.dl button,.lmc-float .lmc-k.eq button{height:28px}}',
+    '@media (max-width:560px){.lmc-float{width:auto}.lmc-float .lmc-z{width:auto}.lmc-float .lmc-lcd{height:calc(100px + var(--lx, 0px))}.lmc-float .lmc-k button{height:clamp(25px,4vh,30px)}.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button,.lmc-float .lmc-k.dl button,.lmc-float .lmc-k.eq button{height:clamp(28px,4.6vh,34px)}.lmc-float .lmc-g6,.lmc-float .lmc-g5{row-gap:3px}}',
+    '@media (max-height:620px){.lmc-float .lmc-lcd{height:calc(78px + var(--lx, 0px))}.lmc-float .lmc-k button{height:25px}.lmc-float .lmc-k.n button,.lmc-float .lmc-k.op button,.lmc-float .lmc-k.dl button,.lmc-float .lmc-k.eq button{height:28px}}',
     '.lmc-page .lmc-k button .ls,.lmc-page .lmc-k button .la{font-size:9px;top:3px}.lmc-page .lmc-k button.lb>.fm,.lmc-page .lmc-k button.lb>.fs,.lmc-page .lmc-k button.lb>.fa{margin-top:10px}',
     '@media print{.lmc-fab,.lmc-float{display:none!important}}'
   ].join('\n');
@@ -2496,13 +2510,15 @@
     root.setAttribute('aria-label', T.title);
     root.tabIndex = -1;
     var url = floating ? pageUrl() : '';
-    root.innerHTML = '<div class="lmc-bar"><span class="lmc-ttl">🍋 <i>' + esc(T.title) + '</i></span>' +
+    root.innerHTML = (floating ? '<span class="lmc-rs" data-rs="size" title="' + esc(T.rsSize) + '" aria-hidden="true"></span><span class="lmc-grab" data-rs="len" title="' + esc(T.rsLen) + '" aria-hidden="true"></span>' : '') +
+      '<div class="lmc-z"><div class="lmc-bar"><span class="lmc-ttl">🍋 <i>' + esc(T.title) + '</i></span>' +
       '<button type="button" data-b="help" aria-pressed="false" title="' + esc(T.help) + '" aria-label="' + esc(T.help) + '">?</button>' +
       (url ? '<a href="' + esc(url) + '" title="' + esc(T.page) + '" aria-label="' + esc(T.page) + '">⤢</a>' : '') +
       (floating ? '<button type="button" data-b="min" title="' + esc(T.min) + '" aria-label="' + esc(T.min) + '">▾</button><button type="button" data-b="close" title="' + esc(T.close) + '" aria-label="' + esc(T.close) + '">✕</button>' : '') +
       '</div><div class="lmc-lcd"><div class="lmc-st" aria-hidden="true"></div><div class="lmc-scr"></div></div><div class="lmc-live" aria-live="polite"></div>' +
       '<div class="lmc-keys"><div class="lmc-g7">' + CTRL.map(keyHtml).join('') + '</div><div class="lmc-g6">' + FUNC.map(keyHtml).join('') + '</div><div class="lmc-g5">' + NUM.map(keyHtml).join('') + '</div></div>' +
-      '<div class="lmc-help" hidden><h3>' + esc(T.helpH) + '</h3><ul>' + T.helpL.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul><p>' + esc(T.helpNote) + '</p><button type="button" data-b="help">' + esc(T.helpClose) + '</button></div>';
+      '<div class="lmc-help" hidden><h3>' + esc(T.helpH) + '</h3><ul>' + T.helpL.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul><p>' + esc(T.helpNote) + '</p><button type="button" data-b="help">' + esc(T.helpClose) + '</button></div></div>';
+    zEl = root.querySelector('.lmc-z');
     stEl = root.querySelector('.lmc-st'); scr = root.querySelector('.lmc-scr'); live = root.querySelector('.lmc-live');
     keysEl = root.querySelector('.lmc-keys'); helpEl = root.querySelector('.lmc-help');
     root.addEventListener('click', function (e) {
@@ -2515,9 +2531,65 @@
     });
     scr.addEventListener('click', onScreenTap);
     root.addEventListener('keydown', onKey);
-    if (floating) drag();
+    if (floating) { drag(); resizers(); loadSize(); }
     (host || d.body).appendChild(root);
-    if (floating) place();
+    if (floating) { applySize(); place(); }
+  }
+  /* size: the whole window scales (CSS zoom on .lmc-z) and the screen gets longer or shorter (--lx); kept per phone/computer */
+  var SIZE = 'lm-calc-size', SZ = { z: 1, lx: 0 }, zEl = null;
+  function phone() { return window.innerWidth <= 560; }
+  function clampN(v, a, b) { return Math.max(a, Math.min(b, v)); }
+  function zMax() { return phone() ? 1.3 : 1.7; }
+  function zMin() { return phone() ? 0.85 : 0.7; }
+  function loadSize() {
+    var all = {}; try { all = JSON.parse(localStorage.getItem(SIZE) || '{}') || {}; } catch (e) { all = {}; }
+    var s = all[phone() ? 'm' : 'd'] || {};
+    SZ = { z: clampN(Number(s.z) || 1, zMin(), zMax()), lx: clampN(Number(s.lx) || 0, -22, 320) };
+  }
+  function saveSize() {
+    try { var all = JSON.parse(localStorage.getItem(SIZE) || '{}') || {}; all[phone() ? 'm' : 'd'] = SZ; localStorage.setItem(SIZE, JSON.stringify(all)); } catch (e) { /* */ }
+  }
+  function applySize(fit) {
+    if (!floating || !zEl) return;
+    zEl.style.zoom = SZ.z === 1 ? '' : String(SZ.z);
+    zEl.style.setProperty('--lx', SZ.lx + 'px');
+    zEl.style.width = phone() ? (root.clientWidth / SZ.z) + 'px' : '';
+    if (fit && !phone() && root.style.top) { // a window placed by hand stays whole on the screen after a size change
+      var r = root.getBoundingClientRect();
+      if (r.bottom > window.innerHeight - 4 || r.right > window.innerWidth - 4) setPos(Math.min(r.left, window.innerWidth - r.width - 4), Math.min(r.top, window.innerHeight - r.height - 4));
+    }
+  }
+  function resizers() {
+    root.querySelectorAll('[data-rs]').forEach(function (h) {
+      var kind = h.getAttribute('data-rs'), on = false, sx = 0, sy = 0, r0 = null, z0 = 1, lx0 = 0;
+      h.addEventListener('pointerdown', function (e) {
+        if (e.pointerType === 'mouse' && e.button !== 0) return;
+        on = true; sx = e.clientX; sy = e.clientY; r0 = root.getBoundingClientRect(); z0 = SZ.z; lx0 = SZ.lx;
+        if (!phone()) setPos(r0.left, r0.top); // from now on the window is placed by its top-left corner
+        try { h.setPointerCapture(e.pointerId); } catch (x) { /* */ }
+        root.classList.add('rsz'); e.preventDefault(); e.stopPropagation();
+      });
+      h.addEventListener('pointermove', function (e) {
+        if (!on) return;
+        var dx = e.clientX - sx, dy = e.clientY - sy, base = r0.height - lx0 * z0; // height without the extra screen length
+        if (kind === 'len') { // the top edge: up makes the screen longer, down shorter; the bottom edge stays put
+          SZ.lx = clampN(lx0 - dy / z0, -22, Math.max(0, Math.min(320, (r0.bottom - 8 - base) / z0)));
+        } else { // the top-left corner: out makes everything bigger, in smaller
+          var t = !phone() && Math.abs(dx) > Math.abs(dy) ? z0 * (r0.width - dx) / r0.width : z0 * (r0.height - dy) / r0.height;
+          SZ.z = clampN(t, zMin(), Math.min(zMax(), z0 * (r0.bottom - 8) / r0.height));
+        }
+        applySize();
+        if (!phone()) { var r = root.getBoundingClientRect(); setPos(kind === 'size' ? r0.right - r.width : r0.left, r0.bottom - r.height); } // the bottom (and right) edge stays put
+      });
+      var end = function () {
+        if (!on) return; on = false; root.classList.remove('rsz'); saveSize();
+        if (!phone()) { var r = root.getBoundingClientRect(); try { localStorage.setItem(POS, JSON.stringify({ x: r.left, y: r.top })); } catch (x) { /* */ } }
+      };
+      h.addEventListener('pointerup', end); h.addEventListener('pointercancel', end);
+      h.addEventListener('dblclick', function () { SZ = { z: 1, lx: 0 }; applySize(true); saveSize(); });
+    });
+    var wasPhone = phone();
+    window.addEventListener('resize', function () { if (phone() !== wasPhone) { wasPhone = phone(); loadSize(); } applySize(true); });
   }
   function toggleHelp() {
     S.help = !S.help; helpEl.hidden = !S.help; keysEl.hidden = S.help;
@@ -2564,6 +2636,7 @@
   function open() {
     if (!root) build(null);
     root.hidden = false; if (fab) fab.hidden = true;
+    if (floating) applySize();
     draw();
     try { root.focus({ preventScroll: true }); } catch (e) { root.focus(); }
     try { sessionStorage.setItem('lm-calc-open', '1'); } catch (e) { /* */ }
