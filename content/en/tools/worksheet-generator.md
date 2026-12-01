@@ -8,7 +8,7 @@ description: Printable maths worksheets with answers and explanations: questions
 The worksheet takes its questions from one of two places, chosen under **Take the questions from**:
 
 - **Question bank**: questions with answers and explanations from Lemonmath's lessons and question bank, the same source as the test builder.
-- **Generated practice**: calculation practice made by the computer for a topic (the four operations, fractions, decimals, integers, powers, percentages, equations), which never runs out.
+- **Generated practice**: practice made by the computer for a topic, from grade 1 to grade 12 (the four operations, fractions, decimals, integers, powers, percentages, linear and quadratic equations; grade 11: arithmetic and geometric sequences, logarithms, exponential and logarithmic equations, derivatives; grade 12: maximum and minimum on an interval, definite integrals), which never runs out.
 
 With the **question bank**:
 
@@ -29,6 +29,6 @@ Your last settings are kept on this device.
 
 Questions from the bank all come with their answer and explanation, and a level following Vietnam's 2018 curriculum; the answer page says which test or document each one comes from, with the school and author names kept.
 
-In generated practice, every answer is worked out with exact arithmetic (fractions and decimals are exact to the last digit, never rounded), so there are no broken questions or wrong answers. There is never a division by $0$, whole-number divisions always come out exactly, whole-number subtractions never go below zero, and quadratic equations at the easy and medium levels always have nice solutions. Questions on one sheet are all different when the range allows; if the range is too narrow (say 60 times-table questions), the page tells you how many repeat.
+In generated practice, every answer is worked out with exact arithmetic (fractions and decimals are exact to the last digit, never rounded), so there are no broken questions or wrong answers. There is never a division by $0$, whole-number divisions always come out exactly, whole-number subtractions never go below zero, and quadratic equations at the easy and medium levels always have nice solutions. Questions on one sheet are all different when the range allows; if the range is too narrow (say 60 times-table questions), the page tells you how many repeat. In grades 11 and 12, the solution of a logarithmic equation always meets its condition, and the working for a maximum or minimum always compares the turning points inside the interval with both ends.
 
 For practice on screen with every answer marked, use **Math Practice**: it shares the same question generator.

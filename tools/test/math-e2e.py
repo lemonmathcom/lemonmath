@@ -36,7 +36,7 @@ with sync_playwright() as p:
     page.on('console', lambda m: errors.append(m.text) if m.type == 'error' and 'Failed to load resource' not in m.text else None)
     def req(r):
         h = urlparse(r.url).netloc
-        if h and h != HOST and not r.url.startswith('data:') and 'cloudflareinsights' not in h: outside.add(h)
+        if h and h != HOST and not r.url.startswith('data:') and 'cloudflareinsights' not in h and not h.endswith('.lemonmath.com'): outside.add(h)   # pictures of bank questions are on our own tai-lieu.lemonmath.com
     page.on('request', req)
 
     print('Interactive lesson graphs')
@@ -218,6 +218,13 @@ with sync_playwright() as p:
     page.select_option('#ws-versions', '1'); page.uncheck('#ws-expl'); page.wait_for_timeout(1500)
     page.click('#ws-src [data-s="gen"]'); page.wait_for_selector('.lp-pages .lp-page .ws-q', timeout=20000); page.wait_for_timeout(800)
     check(page.locator('#ws-bg').is_hidden() and page.locator('#ws-topic').is_visible(), 'generated practice: its own settings')
+    page.select_option('#ws-grade', '12'); page.wait_for_timeout(300)
+    check(page.locator('#ws-topic option').evaluate_all("o => o.map(x => x.value).join()") == 'ext,integ', 'grade 12: maximum and minimum, integrals')
+    page.select_option('#ws-topic', 'integ'); page.wait_for_timeout(2500)
+    check(page.locator('.lp-page .ws-q').count() >= 20 and page.locator('.lp-pages .katex-error').count() == 0, 'a grade 12 sheet of integrals, every formula drawn')
+    page.select_option('#ws-grade', '11'); page.wait_for_timeout(300)
+    check(page.locator('#ws-topic option').evaluate_all("o => o.map(x => x.value).join()") == 'seq,log,expeq,deriv', 'grade 11: sequences, logarithms, equations, derivatives')
+    page.select_option('#ws-grade', '0'); page.wait_for_timeout(200); page.select_option('#ws-topic', 'add'); page.wait_for_timeout(2500)
     check(page.locator('.lp-pages .lp-page').count() >= 2 and page.locator('.lp-page .ws-q .katex').count() >= 20, 'worksheet and answer page laid out with formulas')
     seed = page.input_value('#ws-seed'); first = page.locator('.lp-page .ws-q').first.inner_text()
     page.select_option('#ws-grade', '6'); page.wait_for_timeout(200); page.select_option('#ws-topic', 'frac'); page.select_option('#ws-versions', '2'); page.wait_for_timeout(2500)

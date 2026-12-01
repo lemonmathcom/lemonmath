@@ -572,7 +572,13 @@
           "by lesson",
           "multiple choice",
           "true or false",
-          "short answer"
+          "short answer",
+          "sequences",
+          "logarithms",
+          "derivatives",
+          "integrals",
+          "grade 11",
+          "grade 12"
         ],
         "vi": [
           "phiếu bài tập",
@@ -594,7 +600,14 @@
           "trắc nghiệm",
           "đúng sai",
           "trả lời ngắn",
-          "tự luận"
+          "tự luận",
+          "cấp số cộng",
+          "cấp số nhân",
+          "logarit",
+          "đạo hàm",
+          "tích phân",
+          "lớp 11",
+          "lớp 12"
         ]
       },
       "related": [
@@ -638,7 +651,12 @@
           "quadratic",
           "challenge",
           "timed",
-          "hints"
+          "hints",
+          "sequences",
+          "logarithms",
+          "derivatives",
+          "integrals",
+          "grade 12"
         ],
         "vi": [
           "luyện toán",
@@ -652,7 +670,12 @@
           "thử thách",
           "bấm giờ",
           "gợi ý",
-          "lời giải"
+          "lời giải",
+          "cấp số cộng",
+          "logarit",
+          "đạo hàm",
+          "tích phân",
+          "lớp 12"
         ]
       },
       "related": [
