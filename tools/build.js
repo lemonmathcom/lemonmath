@@ -886,7 +886,7 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
 
 // a few maths tools on the home page, so they are easy to find (owner's request, 01/12/2026)
 const HOME_TOOLS = ['math-practice', 'graphing-calculator', 'fraction-calculator', 'worksheet-generator', 'variation-table', 'probability-simulator'];
-const TEACH_TOOLS = ['worksheet-generator', 'graph-paper-generator', 'variation-table', 'equation-editor', 'classroom-timer', 'random-name-picker', 'random-group-maker'];
+const TEACH_TOOLS = ['whiteboard', 'worksheet-generator', 'graph-paper-generator', 'variation-table', 'equation-editor', 'classroom-timer', 'random-name-picker', 'random-group-maker'];
 function toolsHome(lang, d) {
   if (!TOOLS || !TOOLS.live.length) return '';
   const T = UI[lang], list = HOME_TOOLS.map((id) => TOOLS.live.find((t) => t.id === id)).filter(Boolean);
@@ -1155,6 +1155,18 @@ function copyAssets() {
   // jsPDF + html2canvas-pro (both MIT): the teacher's "Download PDF" of a test (assets/paper.js loads them only when asked)
   vendor('jspdf', [['dist/jspdf.umd.min.js', 'jspdf.umd.min.js'], ['LICENSE', 'LICENSE-jspdf.txt']], 'pdf');
   vendor('html2canvas-pro', [['dist/html2canvas-pro.min.js', 'html2canvas-pro.min.js'], ['LICENSE', 'LICENSE-html2canvas-pro.txt']], 'pdf');
+  // Whiteboard: Fabric.js (objects, selection, zoom; MIT) and perfect-freehand (pen strokes with pressure; MIT).
+  // perfect-freehand ships only as a module, so it is wrapped here into one global, window.PerfectFreehand.
+  vendor('fabric', [['dist/index.min.js', 'fabric.min.js'], ['LICENSE', 'LICENSE.txt']], 'fabric');
+  vendor('perfect-freehand', [['LICENSE', 'LICENSE.txt']], 'freehand');
+  (() => {
+    const src = path.join(ROOT, 'node_modules', 'perfect-freehand', 'dist', 'cjs', 'index.js');
+    if (!fs.existsSync(src)) { fail('thiếu perfect-freehand/dist/cjs/index.js'); return; }
+    const code = fs.readFileSync(src, 'utf8').replace(/\n\/\/# sourceMappingURL=.*$/m, '');
+    if (/\brequire\(/.test(code)) { fail('perfect-freehand cần thư viện khác, không bọc được'); return; }
+    fs.writeFileSync(path.join(OUT, 'assets', 'vendor', 'freehand', 'perfect-freehand.js'),
+      '/* perfect-freehand ' + require(path.join(ROOT, 'node_modules', 'perfect-freehand', 'package.json')).version + ' (MIT, Steve Ruiz), wrapped by Lemonmath */\n(function () {\nvar exports = {};\n' + code + '\nwindow.PerfectFreehand = exports;\n})();\n');
+  })();
 
   // Site fonts (Nunito for text, Baloo 2 for headings): Latin + Vietnamese only, self-hosted.
   const fdest = path.join(OUT, 'assets', 'fonts');

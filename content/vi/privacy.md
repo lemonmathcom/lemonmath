@@ -26,7 +26,7 @@ Lemonmath (lemonmath.com) do cá nhân **Nguyễn Văn Chanh** thiết lập và
 - **Chơi ở Đấu trường Lemon một mình hoặc làm Thử thách hôm nay:** điểm, kỷ lục, các trận đã chơi, biệt danh và hình đại diện. Dùng để hiện kỷ lục và sao của từng bộ câu.
 - **Tạo đề, phân tích điểm ở Trợ lý Giảng dạy Toán:** danh sách tên và điểm thầy cô dán vào chỉ được tính ngay trên máy của thầy cô.
 - **Dùng Máy tính Lemon:** các biến đã lưu (A–F, x, y, z, M, Ans), lịch sử phép tính, số liệu thống kê, ma trận, véc-tơ và cài đặt của máy. Dùng để lần sau mở máy vẫn còn nguyên; máy tính không gửi gì đi.
-- **Tiện ích toán (đồng hồ bấm giờ, gọi tên ngẫu nhiên, chia nhóm, vẽ đồ thị, soạn công thức…):** danh sách lớp, lịch sử gọi tên, các nhóm đã chia, các hàm số và công thức đã gõ, cài đặt, tiện ích yêu thích. Dùng để lần sau mở ra là có sẵn. Xoá bằng nút “Xoá dữ liệu” ngay trong từng tiện ích.
+- **Tiện ích toán (đồng hồ bấm giờ, gọi tên ngẫu nhiên, chia nhóm, vẽ đồ thị, soạn công thức, bảng viết…):** danh sách lớp, lịch sử gọi tên, các nhóm đã chia, các hàm số và công thức đã gõ, nội dung bảng viết (nét viết, chữ, công thức, ảnh bạn chèn vào bảng), cài đặt, tiện ích yêu thích. Ảnh chèn vào bảng viết không được tải lên đâu cả. Dùng để lần sau mở ra là có sẵn. Xoá bằng nút “Xoá dữ liệu” ngay trong từng tiện ích.
 
 ### Lưu trên máy chủ Lemonmath
 

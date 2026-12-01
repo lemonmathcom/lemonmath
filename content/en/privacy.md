@@ -26,7 +26,7 @@ Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private i
 - **Playing Lemon Arena on your own or taking today's challenge:** scores, best scores, games played, your nickname and picture. Used to show your best score and stars for each deck.
 - **Building a test or analysing class scores in the Maths Teaching Assistant:** the names and scores the teacher pastes in are worked out on the teacher's own device.
 - **Using Lemon Calculator:** stored variables (A–F, x, y, z, M, Ans), calculation history, statistics data, matrices, vectors and the calculator's setup. Used so that everything is still there next time; the calculator sends nothing anywhere.
-- **Maths tools (classroom timer, random name picker, group maker, graphing calculator, equation editor and others):** class lists, who has been picked, the groups you made, the functions and formulas you typed, settings and favourite tools. Used so they are ready next time. Delete them with the “Delete what this tool saved” button in each tool.
+- **Maths tools (classroom timer, random name picker, group maker, graphing calculator, equation editor, whiteboard and others):** class lists, who has been picked, the groups you made, the functions and formulas you typed, what is on the whiteboard (strokes, text, formulas, pictures you put on it), settings and favourite tools. Pictures put on the whiteboard are not uploaded anywhere. Used so they are ready next time. Delete them with the “Delete what this tool saved” button in each tool.
 
 ### On Lemonmath's server
 

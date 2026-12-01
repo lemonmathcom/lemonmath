@@ -652,6 +652,68 @@
         "assets/katex/katex.min.js",
         "assets/tools/exgen.js"
       ]
+    },
+    {
+      "id": "whiteboard",
+      "cat": "classroom",
+      "icon": "🖊️",
+      "status": "live",
+      "name": {
+        "en": "Whiteboard",
+        "vi": "Bảng viết"
+      },
+      "short": {
+        "en": "A board for the lesson: pen with pressure, shapes, formulas, coordinate grids with graphs, pictures, several pages; save, PDF and print.",
+        "vi": "Bảng viết cho tiết học: bút có lực nhấn, hình vẽ, công thức, hệ trục và đồ thị, chèn ảnh, nhiều trang; lưu, xuất PDF, in."
+      },
+      "added": "2026-12-01",
+      "slug": {
+        "en": "whiteboard",
+        "vi": "bang-viet"
+      },
+      "kw": {
+        "en": [
+          "whiteboard",
+          "online whiteboard",
+          "blackboard",
+          "chalkboard",
+          "interactive whiteboard",
+          "drawing",
+          "pen",
+          "stylus",
+          "annotate",
+          "formula",
+          "coordinate grid",
+          "graph",
+          "projector",
+          "pdf"
+        ],
+        "vi": [
+          "bảng viết",
+          "bảng trắng",
+          "bảng đen",
+          "bảng tương tác",
+          "bảng điện tử",
+          "vẽ",
+          "bút",
+          "bút cảm ứng",
+          "viết bảng",
+          "công thức",
+          "hệ trục",
+          "đồ thị",
+          "máy chiếu",
+          "ô li",
+          "pdf"
+        ]
+      },
+      "related": [
+        "equation-editor",
+        "graph-paper-generator",
+        "classroom-timer"
+      ],
+      "deps": [
+        "assets/tools/expr.js"
+      ]
     }
   ]
 }
