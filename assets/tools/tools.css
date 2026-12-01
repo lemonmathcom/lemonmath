@@ -358,6 +358,19 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .lp-page .ws-row { display: grid; gap: 2mm 6mm; margin: 0 0 1.5mm; break-inside: avoid; }
 .lp-page .ws-q { padding: 1mm 0; line-height: 1.7; }
 .lp-page .ws-q b { margin-right: 1mm; }
+.ws-f[hidden], .ws-set .tl-check[hidden] { display: none; }
+.ws-src { width: 100%; } .ws-src button { flex: 1 1 auto; }
+.ws-lessons { margin: 0; padding: 8px 10px 10px; border: 1px solid var(--line); border-radius: 14px; }
+.ws-lessons legend { padding: 0 4px; font-weight: 800; }
+.ws-tree { max-height: 340px; overflow: auto; font-weight: 600; font-size: .92rem; }
+.ws-tree details { margin: 0 0 4px; } .ws-tree summary { cursor: pointer; } .ws-tree ul { margin: 4px 0 6px; padding-left: 1.4em; list-style: none; }
+.ws-tree li { margin: 2px 0; } .ws-tree small { color: var(--muted); font-weight: 600; }
+.ws-kinds { display: grid; gap: 6px; }
+.ws-kn { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-weight: 600; }
+.ws-kn small { color: var(--muted); font-weight: 600; } .tl-page .ws-kn input { width: 5em; flex: none; }
+.ws-lv { display: flex; flex-wrap: wrap; gap: 4px 12px; font-weight: 700; } .ws-lv small { color: var(--muted); font-weight: 600; }
+.ws-empty { color: var(--muted); }
+.lp-page .ws-space { border-bottom: 1px dotted #bbb; margin: 1mm 0 2mm; }
 .lp-page .ws-line { display: inline-block; width: 18mm; border-bottom: 1px dotted #555; }
 .lp-page .ws-keyrow { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 
@@ -490,3 +503,6 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
   .wb-sel select { padding: 5px 4px; font-size: .9rem; }
   .wb-zoom { top: 10px; bottom: auto; }
 }
+.ws-tree .tq-ch summary { flex-wrap: nowrap; align-items: flex-start; }
+.ws-tree .tq-ch summary label { flex: 1 1 auto; min-width: 0; }
+.ws-tree .tq-ch summary small { flex: none; padding-top: 2px; }

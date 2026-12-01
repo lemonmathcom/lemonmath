@@ -1079,7 +1079,7 @@ function toolPage(lang, t) {
     '<header class="tl-head"><span class="tl-ico" aria-hidden="true">' + esc(t.icon) + '</span><div><h1>' + esc(t.name[lang]) + '</h1><p class="lead">' + esc(t.short[lang]) + '</p></div>' +
     '<button type="button" id="tl-fav" class="btn btn-outline tl-favbtn" aria-pressed="false" data-on="' + esc(T.tlFavOn) + '" data-off="' + esc(T.tlFavAdd) + '" hidden>☆ ' + esc(T.tlFavAdd) + '</button></header>\n' +
     '<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
-    '<section id="tl-app" class="tl-app" data-tool="' + t.id + '" aria-label="' + esc(t.name[lang]) + '" hidden></section>\n' +
+    '<section id="tl-app" class="tl-app" data-tool="' + t.id + '"' + (t.id === 'worksheet-generator' ? ' data-bank="' + relDir(d, teachersDir(lang)) + 'bank/"' : '') + ' aria-label="' + esc(t.name[lang]) + '" hidden></section>\n' +   // the worksheet takes its questions from the test builder's bank
     (guide ? '<div class="prose tl-guide">\n' + resolveLinks(guide.rendered.html, d, lang, guideRel) + '\n</div>\n' : '') +
     (related.length ? '<section class="tl-sec tl-related"><h2>' + esc(T.tlRelated) + '</h2><div class="tl-grid">' + related.map((x) => toolCard(lang, d, x)).join('') + '</div>' +
       '<p><a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlAllLink) + ' →</a></p></section>\n' : '') +
