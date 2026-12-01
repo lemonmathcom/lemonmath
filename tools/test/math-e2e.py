@@ -206,6 +206,28 @@ with sync_playwright() as p:
     page.emulate_media(media='screen')
     b.screenshot(path=os.path.join(SHOTS, 'answer-box.png')) if SHOTS else None
 
+    print('More lessons with sliders and Check yourself')
+    for path, n in [('/vi/lop-8/g8-linear-equations-functions/linear-functions-graphs/', 2), ('/vi/lop-11/trig-functions/trig-function-graphs/', 2), ('/vi/lop-11/exp-log/exp-log-functions/', 1),
+                    ('/vi/lop-12/derivative-applications/monotonicity-extrema/', 1), ('/vi/lop-12/derivative-applications/asymptotes/', 2)]:
+        page.goto(BASE + path)
+        fig = page.locator('figure[data-graph*="slider"]').first
+        fig.scroll_into_view_if_needed(); fig.locator('.lmg-btn').click()
+        page.wait_for_selector('.lmg-live .lmg-board svg', timeout=15000); page.wait_for_timeout(300)
+        rng = fig.locator('.lmg-sliders input[type=range]')
+        before_d = fig.evaluate("(f) => [...f.querySelectorAll('.lmg-board svg path')].map((p) => p.getAttribute('d')).join('|')")
+        rng.first.focus(); page.keyboard.press('ArrowRight'); page.keyboard.press('ArrowRight'); page.wait_for_timeout(300)
+        after_d = fig.evaluate("(f) => [...f.querySelectorAll('.lmg-board svg path')].map((p) => p.getAttribute('d')).join('|')")
+        check(rng.count() == n and before_d != after_d, path.split('/')[-2] + ': %d slider(s), the curve moves' % rng.count())
+    def answer2(box, text):
+        box.locator('.an-input').fill(text); box.locator('.an-check').click(); page.wait_for_timeout(120)
+        return box.locator('.an-msg').get_attribute('class').replace('an-msg', '').strip()
+    page.goto(BASE + '/vi/lop-11/derivatives/differentiation-rules/')
+    bx = page.locator('.box-answer')
+    if bx.count() == 3:
+        got = [answer2(bx.nth(0), '3x^2 - 4x + 5'), answer2(bx.nth(0), '3x^2 - 4x'), answer2(bx.nth(1), '2(x^2-3)+(2x+1)*2x'), answer2(bx.nth(1), '6x^2+2x-6'), answer2(bx.nth(2), '-3/(x-1)^2')]
+        check(got == ['ok', 'no', 'half', 'ok', 'ok'], 'derivatives: right, wrong, not yet simplified, right, right (' + ', '.join(got) + ')')
+    else: check(False, 'derivative lesson has 3 Check yourself boxes (%d)' % bx.count())
+
     print('Phone')
     ph = br.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, is_mobile=True, has_touch=True).new_page()
     ph.on('pageerror', lambda e: errors.append(str(e)))

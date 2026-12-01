@@ -69,6 +69,18 @@ point: (-3.1416, -1) "-π" below
 point: (6.2832, 1) "2π" above
 :::
 
+The two numbers in $y=a\sin bx$ change the graph in two different ways. Open the picture and try them: $a$ stretches the graph up and down (its largest value is $\lvert a\rvert$), while $b$ squeezes or stretches it sideways (the period is $\dfrac{2\pi}{b}$).
+
+:::graph The graph of $y=a\sin bx$ as $a$ and $b$ change
+alt: The sine curve y = a sin(bx) with sliders a (amplitude) and b (frequency); the dashed curve is y = sin x.
+x: -7..7
+y: -3.5..3.5
+slider: a = 1 ; -3..3 ; 0.5
+slider: b = 1 ; 0.5..3 ; 0.5
+plot: sin(x) ; dashed
+plot: a*sin(b*x)
+:::
+
 The graph of $\cos$ is the graph of $\sin$ translated $\dfrac{\pi}{2}$ units to the left, because $\cos x=\sin\left(x+\dfrac{\pi}{2}\right)$. We only need to draw one period of length $2\pi$ carefully and repeat it in both directions.
 
 ## The functions $y=\tan x$ and $y=\cot x$

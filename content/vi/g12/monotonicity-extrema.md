@@ -144,6 +144,16 @@ point: (0, 3) "(0; 3)" above
 point: (1, 2) "(1; 2)" below
 :::
 
+Không phải hàm số nào cũng có cực trị. Với $y=x^3+ax$ ta có $y'=3x^2+a$. Bạn mở hình và kéo $a$: khi $a<0$, đạo hàm đổi dấu hai lần nên đồ thị có một điểm cực đại và một điểm cực tiểu; khi $a\ge0$, $y'\ge0$ với mọi $x$ nên hàm số luôn đồng biến, không có cực trị.
+
+:::graph Đồ thị $y=x^3+ax$ khi thay đổi $a$
+alt: Đồ thị y = x^3 + ax với thanh trượt a từ −6 đến 6; khi a âm có hai điểm cực trị, khi a không âm hàm số luôn đồng biến.
+x: -3..3
+y: -8..8
+slider: a = -3 ; -6..6 ; 0.5
+plot: x^3 + a*x
+:::
+
 Với phân thức có một chỗ hay bị quên: điểm làm mẫu bằng $0$ không thuộc tập xác định, nhưng ta vẫn phải ghi nó vào bảng biến thiên, vì đó là chỗ chia khoảng.
 
 :::example Hàm phân thức

@@ -144,6 +144,16 @@ point: (0, 3) "(0, 3)" above
 point: (1, 2) "(1, 2)" below
 :::
 
+Not every function has turning points. For $y=x^3+ax$ we have $y'=3x^2+a$. Open the picture and drag $a$: when $a<0$, the derivative changes sign twice, so the graph has a maximum and a minimum; when $a\ge0$, $y'\ge0$ for every $x$, so the function always increases and has no turning point.
+
+:::graph The graph of $y=x^3+ax$ as $a$ changes
+alt: The graph of y = x^3 + ax with a slider for a from −6 to 6; for negative a there are two turning points, otherwise the function always increases.
+x: -3..3
+y: -8..8
+slider: a = -3 ; -6..6 ; 0.5
+plot: x^3 + a*x
+:::
+
 A rational function has one easily forgotten detail: a value that makes the denominator zero is not in the domain, but we must still write it in the table of variations, because it splits the intervals.
 
 :::example A rational function

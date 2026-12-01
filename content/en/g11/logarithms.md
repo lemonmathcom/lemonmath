@@ -203,6 +203,25 @@ So a) $\mathrm{pH}\approx4.52$; b) $100$ times greater.
 - **An invalid base.** Wrong: $\log_1 5=5$. Why it is wrong: $1^{\alpha}=1\neq5$ for every $\alpha$. Right: the base must satisfy $a>0$, $a\neq1$.
 :::
 
+Your turn. Type your answer and press **Check**. Answers are marked by value, so any equal way of writing it counts as correct; press **Maths keyboard** to type fractions and powers as on paper.
+
+:::answer Evaluating logarithms
+Work out $\log_2 32-\log_3\dfrac19$.
+::key 7
+::solution
+Since $2^5=32$, $\log_2 32=5$. Since $3^{-2}=\dfrac19$, $\log_3\dfrac19=-2$. So
+$$\log_2 32-\log_3\frac19=5-(-2)=7.$$
+:::
+
+:::answer Using the product rule
+Work out $\log_6 4+\log_6 9$.
+::key 2
+::solution
+Both logarithms have base $6$, so combine them into the logarithm of a product:
+$$\log_6 4+\log_6 9=\log_6(4\cdot9)=\log_6 36=2,$$
+because $6^2=36$.
+:::
+
 **Connections.** Logarithms rest on powers with real exponents from the lesson [powers with real exponents](lesson:real-exponents): the rules above are properties of powers read in reverse. They prepare for the lesson on [exponential and logarithmic functions](lesson:exp-log-functions) and the lesson on [exponential and logarithmic equations and inequalities](lesson:exp-log-equations), where we solve equations with the unknown in the exponent, such as $1.06^t=2$. In practice, logarithms turn quantities spread over many orders of magnitude (acid concentration, sound intensity) into readable numbers such as $\mathrm{pH}=4.52$.
 
 ## Key terms

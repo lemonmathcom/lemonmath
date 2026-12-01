@@ -140,6 +140,18 @@ point: (0, 0) "O" above-left
 point: (1, -3) "M" below-right
 :::
 
+To see how $a$ and $b$ change the graph, open the picture below and drag the two sliders. Drag $a$: the line turns about the point $B(0, b)$, rising when $a>0$ and falling when $a<0$. Drag $b$: the line slides up and down and keeps its slope.
+
+:::graph The graph of $y=ax+b$ as $a$ and $b$ change
+alt: The line y = ax + b on Oxy axes with two sliders a and b; B is where it crosses the y-axis.
+x: -5..5
+y: -6..6
+slider: a = 2 ; -4..4 ; 0.5
+slider: b = 1 ; -5..5 ; 0.5
+plot: a*x + b
+point: (0, b) "B" left
+:::
+
 In real life, quantities have limits: time cannot be negative, and neither can the water left in a tank. So sometimes we use only part of the straight line. The next example shows this.
 
 :::example A water tank being emptied

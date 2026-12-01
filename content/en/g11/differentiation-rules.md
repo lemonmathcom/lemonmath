@@ -162,6 +162,34 @@ label: (0.2, 5.5) "s(t)"
 - **Confusing the derivative of an exponential with that of a power.** Wrong: $\left(2^x\right)'=x\cdot2^{x-1}$. Why it is wrong: $2^x$ has a fixed base and a variable exponent; it is not a power of $x$. Right: $\left(2^x\right)'=2^x\ln2$.
 :::
 
+Your turn. Type your answer and press **Check**. Answers are marked by value, so any equal way of writing it counts as correct; press **Maths keyboard** to type fractions and powers as on paper.
+
+:::answer The derivative of a polynomial
+Differentiate $y=x^3-2x^2+5x-7$.
+::key 3x^2 - 4x + 5
+::solution
+Differentiate term by term: $(x^3)'=3x^2$, $(2x^2)'=2\cdot2x=4x$, $(5x)'=5$, and the derivative of the constant $7$ is $0$. So
+$$y'=3x^2-4x+5.$$
+:::
+
+:::answer The derivative of a product
+Differentiate $y=(2x+1)(x^2-3)$.
+::key 6x^2 + 2x - 6
+::simplest
+::solution
+Let $u=2x+1$ and $v=x^2-3$, so $u'=2$ and $v'=2x$. By the product rule $(uv)'=u'v+uv'$:
+$$y'=2(x^2-3)+(2x+1)\cdot2x=2x^2-6+4x^2+2x=6x^2+2x-6.$$
+:::
+
+:::answer The derivative of a quotient
+Differentiate $y=\dfrac{x+2}{x-1}$ (for $x\neq1$).
+::key -3/(x - 1)^2
+::simplest
+::solution
+Let $u=x+2$ and $v=x-1$, so $u'=1$ and $v'=1$. By the quotient rule $\left(\dfrac uv\right)'=\dfrac{u'v-uv'}{v^2}$:
+$$y'=\frac{1\cdot(x-1)-(x+2)\cdot1}{(x-1)^2}=\frac{x-1-x-2}{(x-1)^2}=\frac{-3}{(x-1)^2}.$$
+:::
+
 **Connections.** These rules rest on the [definition of the derivative](lesson:derivative-definition) and apply at once to [exponential and logarithmic functions](lesson:exp-log-functions). The lesson on the [second derivative](lesson:second-derivative) will differentiate the derivative itself, as acceleration is the derivative of velocity. In practice, these rules give the rate of change of distance, of a bacteria count or of profit without setting up a limit each time.
 
 ## Key terms

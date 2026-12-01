@@ -185,6 +185,24 @@ Vậy xe đi được $15$ m, không phải $19{,}5$ m như cách đoán bằng 
 Lỗi thứ ba là chỗ dễ sai nhất trong cả bài. Khi gặp dấu giá trị tuyệt đối, bạn nhớ: tách đoạn trước, tính sau.
 :::
 
+Đến lượt bạn. Gõ đáp án vào ô rồi bấm **Kiểm tra**. Trang chấm theo giá trị, nên mọi cách viết bằng nhau đều được tính là đúng; bấm **Bàn phím toán** nếu muốn gõ phân số, luỹ thừa như viết trên giấy.
+
+:::answer Tích phân của đa thức
+Tính $\displaystyle\int_0^2(3x^2-2x+1)\,\mathrm dx$.
+::key 6
+::solution
+Một nguyên hàm của $3x^2-2x+1$ là $F(x)=x^3-x^2+x$. Theo công thức Newton – Leibniz:
+$$\int_0^2(3x^2-2x+1)\,\mathrm dx=F(2)-F(0)=(8-4+2)-0=6.$$
+:::
+
+:::answer Tích phân của hàm $\dfrac1x$
+Tính $\displaystyle\int_1^{\mathrm e}\frac2x\,\mathrm dx$.
+::key 2
+::solution
+Trên đoạn $[1;\mathrm e]$ ta có $x>0$, nên một nguyên hàm của $\dfrac2x$ là $2\ln x$. Do đó
+$$\int_1^{\mathrm e}\frac2x\,\mathrm dx=2\ln\mathrm e-2\ln1=2\cdot1-2\cdot0=2.$$
+:::
+
 ## Thuật ngữ
 
 :::terms

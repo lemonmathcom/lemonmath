@@ -170,6 +170,22 @@ Vậy $t\ge5{,}99$ và số năm nguyên nhỏ nhất là $6$.
 - **Tách tổng thành tổng lôgarit.** Sai: $\log_2(x+4)=\log_2x+\log_24$. Lí do sai: quy tắc chỉ biến tổng lôgarit thành lôgarit của tích, không biến tổng đối số thành tổng lôgarit. Đúng: $\log_2x+\log_24=\log_2(4x)$.
 :::
 
+Đến lượt bạn. Gõ đáp án vào ô rồi bấm **Kiểm tra**. Trang chấm theo giá trị, nên mọi cách viết bằng nhau đều được tính là đúng; bấm **Bàn phím toán** nếu muốn gõ phân số, luỹ thừa như viết trên giấy.
+
+:::answer Phương trình mũ
+Giải phương trình $2^{x+1}=32$. Gõ giá trị của $x$.
+::key 4
+::solution
+Viết vế phải dưới dạng luỹ thừa cơ số $2$: $32=2^5$. Phương trình trở thành $2^{x+1}=2^5$. Hai luỹ thừa cùng cơ số $2$ bằng nhau khi số mũ bằng nhau, nên $x+1=5$, tức là $x=4$.
+:::
+
+:::answer Phương trình lôgarit
+Giải phương trình $\log_3(2x-1)=2$. Gõ giá trị của $x$.
+::key 5
+::solution
+Điều kiện: $2x-1>0$, tức là $x>\dfrac12$. Theo định nghĩa lôgarit, $\log_3(2x-1)=2$ nghĩa là $2x-1=3^2=9$, nên $2x=10$ và $x=5$. Giá trị này thoả mãn điều kiện $x>\dfrac12$, vậy nghiệm của phương trình là $x=5$.
+:::
+
 **Kết nối.** Bài này dùng định nghĩa và quy tắc của [lôgarit](lesson:logarithms) và tính đơn điệu của [hàm số mũ và hàm số lôgarit](lesson:exp-log-functions). Tính liên tục từ bài [hàm số liên tục](lesson:continuity) đảm bảo đồ thị liền nét, nên khi hai vế lệch dấu thì phương trình có nghiệm. Trong thực tế, các phương trình này trả lời câu hỏi "bao lâu thì đạt mức nào", như bài gửi tiền ở trên.
 
 ## Thuật ngữ

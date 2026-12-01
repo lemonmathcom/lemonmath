@@ -185,6 +185,24 @@ So the motorbike travels $15$ m, not the $19.5$ m from the averaging guess.
 The third one is the easiest to get wrong in the whole lesson. When you meet an absolute value, remember: split first, then calculate.
 :::
 
+Your turn. Type your answer and press **Check**. Answers are marked by value, so any equal way of writing it counts as correct; press **Maths keyboard** to type fractions and powers as on paper.
+
+:::answer The integral of a polynomial
+Work out $\displaystyle\int_0^2(3x^2-2x+1)\,\mathrm dx$.
+::key 6
+::solution
+An antiderivative of $3x^2-2x+1$ is $F(x)=x^3-x^2+x$. By the Newton–Leibniz formula:
+$$\int_0^2(3x^2-2x+1)\,\mathrm dx=F(2)-F(0)=(8-4+2)-0=6.$$
+:::
+
+:::answer The integral of $\dfrac1x$
+Work out $\displaystyle\int_1^{\mathrm e}\frac2x\,\mathrm dx$.
+::key 2
+::solution
+On $[1, \mathrm e]$ we have $x>0$, so an antiderivative of $\dfrac2x$ is $2\ln x$. Hence
+$$\int_1^{\mathrm e}\frac2x\,\mathrm dx=2\ln\mathrm e-2\ln1=2\cdot1-2\cdot0=2.$$
+:::
+
 ## Key terms
 
 :::terms

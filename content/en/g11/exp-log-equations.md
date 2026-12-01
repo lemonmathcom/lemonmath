@@ -170,6 +170,22 @@ So $t\ge5.99$ and the smallest whole number of years is $6$.
 - **Splitting a sum into a sum of logarithms.** Wrong: $\log_2(x+4)=\log_2x+\log_24$. Why it is wrong: the rule turns a sum of logarithms into the logarithm of a product, not a sum of arguments into a sum of logarithms. Right: $\log_2x+\log_24=\log_2(4x)$.
 :::
 
+Your turn. Type your answer and press **Check**. Answers are marked by value, so any equal way of writing it counts as correct; press **Maths keyboard** to type fractions and powers as on paper.
+
+:::answer An exponential equation
+Solve $2^{x+1}=32$. Type the value of $x$.
+::key 4
+::solution
+Write the right-hand side as a power of $2$: $32=2^5$. The equation becomes $2^{x+1}=2^5$. Two powers of $2$ are equal when their exponents are equal, so $x+1=5$, that is $x=4$.
+:::
+
+:::answer A logarithmic equation
+Solve $\log_3(2x-1)=2$. Type the value of $x$.
+::key 5
+::solution
+Condition: $2x-1>0$, that is $x>\dfrac12$. By the definition of the logarithm, $\log_3(2x-1)=2$ means $2x-1=3^2=9$, so $2x=10$ and $x=5$. This value satisfies $x>\dfrac12$, so the solution is $x=5$.
+:::
+
 **Connections.** This lesson uses the definition and rules of [logarithms](lesson:logarithms) and the monotonicity of [exponential and logarithmic functions](lesson:exp-log-functions). Continuity from the lesson on [continuous functions](lesson:continuity) guarantees an unbroken graph, so when two sides differ in sign an equation has a solution. In practice these equations answer the question "how long until we reach a given level?", as in the savings problem above.
 
 ## Key terms
