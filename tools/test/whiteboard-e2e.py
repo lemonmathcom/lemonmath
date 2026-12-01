@@ -164,8 +164,10 @@ with sync_playwright() as p:
     check('O' in ax['labels'] and '−2' in ax['labels'] and '4' in ax['labels'], 'axes numbered, Vietnamese minus sign, origin O')
     page.click('[data-tool="axes"]'); page.wait_for_selector('.wb-dlg:not([hidden]) .wb-fns')
     page.fill('.wb-fns', 'x^2 + k'); page.click('.wb-ok')
-    check('biến x' in page.locator('.wb-dlg-err').inner_text(), 'a function with another letter is refused, with the reason')
-    page.click('.wb-cancel')
+    try: page.wait_for_function("document.querySelector('.wb-dlg-err').textContent.includes('biến x')", timeout=5000); refused = True
+    except Exception: refused = False; print('     dialog:', page.evaluate("[document.querySelector('.wb-dlg').hidden, (document.querySelector('.wb-fns') || {}).value, document.querySelector('.wb-dlg-err').textContent, __lmWB.fc.getObjects().filter(o => o.lmK === 'axes').length]"))
+    check(refused, 'a function with another letter is refused, with the reason')
+    if not page.locator('.wb-dlg').is_hidden(): page.click('.wb-cancel')
     page.click('[data-tool="eraser"]')
     page.evaluate("(() => { const v = __lmWB.fc.viewportTransform, g = __lmWB.fc.getObjects().find(o => o.lmK === 'axes'); g.set({ left: (950 - v[4]) / v[0], top: (430 - v[5]) / v[0] }); g.setCoords(); __lmWB.fc.requestRenderAll(); })()")   # an empty corner of the board
     g = screen_of("__lmWB.fc.getObjects().find(o => o.lmK === 'axes')")
