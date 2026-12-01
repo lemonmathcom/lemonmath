@@ -726,7 +726,16 @@
           "compass",
           "midpoint",
           "perpendicular",
-          "angle"
+          "angle",
+          "transformations",
+          "reflection",
+          "rotation",
+          "translation",
+          "enlargement",
+          "vector",
+          "locus",
+          "trace",
+          "coordinates"
         ],
         "vi": [
           "bảng viết",
@@ -749,7 +758,17 @@
           "com-pa",
           "trung điểm",
           "đường vuông góc",
-          "đo góc"
+          "đo góc",
+          "phép biến hình",
+          "đối xứng trục",
+          "đối xứng tâm",
+          "phép quay",
+          "tịnh tiến",
+          "vị tự",
+          "vectơ",
+          "quỹ tích",
+          "vết",
+          "toạ độ"
         ]
       },
       "related": [

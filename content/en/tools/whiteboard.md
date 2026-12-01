@@ -22,7 +22,12 @@ Press the **compass** button on the toolbar to open the **Geometry** toolbox at 
 - **Point**: tap an empty place to put a point; points are named $A, B, C, \ldots$ by themselves. Tap a line to put a point on it, or tap where two lines cross to take their intersection. On a squared board, points land on the nearest corner.
 - **Segment, line, ray, circle, polygon**: tap the points one after another (existing ones or empty places). A polygon closes when you tap its first corner again or press Enter.
 - **Midpoint, perpendicular, parallel, angle bisector**: tap the segment or line and the point to use.
+- **Vector**: tap where it starts, then where it ends; it has an arrowhead.
+- **Transformations**: reflection in a line, reflection in a point, translation, rotation, enlargement. Tap the figure (a point, segment, line, circle, or inside a polygon), then the mirror line, the centre, or the vector. For a rotation type the angle (positive is anticlockwise); for an enlargement type the scale factor $k$, such as $2$, $-1$ or $\dfrac{1}{2}$. Images are named $A', B', C'$ and follow when you drag the figure, the line or the centre.
 - **Measure a length, an angle, an area**: the value appears next to the figure and changes as you drag; the unit is the side of one square of the board.
+- **Oxy axes** and **coordinates of a point**: tap where the origin $O$ goes (one unit = one square), then tap a point to show its coordinates, such as $B(3, 3)$. Drag the point and they change; drag $O$ to move the axes.
+- **Locus, moving points, traces**: put a point on a line or circle and build another point from it (a midpoint, an image…). **Locus** draws the whole path of the built point as the first point runs along its line or circle. **Make a point move** sends a point along its line or circle (tap it again or press Esc to stop); turn on a point's **trace** and it leaves a trail as it moves. Traces are only on screen; to keep one, make a locus.
+- **Hide an object**: tap what you want out of the way (a construction line, a measure…); what was built on it keeps working. The eye button shows everything again.
 - Use **Select** to drag: filled points can be dragged, hollow points are built from other objects (midpoints, intersections). Double-tap a point to rename it, drag a value somewhere clearer. Select something and press **Delete** and what was built on it goes too; press Undo if that was a mistake.
 
 Geometry sits under the pen, so you can still write, highlight and mark the work on top of it.
@@ -44,6 +49,8 @@ Geometry sits under the pen, so you can still write, highlight and mark the work
 - Go **full screen** on a projector or TV: the toolbars stay, and the writing is big enough for the back row.
 - Prepare at home (paste the question on page 1, leave page 2 empty), then just work through it in class. Save the file to teach the next class.
 - Build triangle $ABC$ with its three altitudes (a perpendicular from each vertex), take their intersection, then drag a vertex: the class sees the altitudes always meet at one point, even when the triangle is obtuse.
+- Rotate a triangle through $90^\circ$, then drag the centre: students see that the image is always congruent to the original, with matching vertices the same distance from the centre.
+- Let a point $M$ run round a circle, build the midpoint $I$ of $AM$, then trace $I$ or make its locus: the class guesses first, then checks that it is a circle.
 - Insert a coordinate grid with $y = x^2 - 2x - 3$ already drawn, and ask students to mark the vertex and the x-intercepts in another colour.
 - Use the **highlighter** to pick out the key step of a solution without hiding the writing.
 

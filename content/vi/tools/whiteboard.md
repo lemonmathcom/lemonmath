@@ -22,7 +22,12 @@ Bấm nút **com-pa** trên thanh công cụ để mở hộp **Hình học** d�
 - **Điểm**: bấm chỗ trống để đặt điểm, điểm tự có tên $A, B, C, \ldots$ Bấm lên một đường để lấy điểm nằm trên đường đó, bấm đúng chỗ hai đường cắt nhau để lấy giao điểm. Khi nền kẻ ô, điểm tự rơi vào góc ô gần nhất.
 - **Đoạn thẳng, đường thẳng, tia, đường tròn, đa giác**: bấm lần lượt các điểm (điểm có sẵn hoặc chỗ trống). Đa giác khép lại khi bấm lại đỉnh đầu hoặc nhấn Enter.
 - **Trung điểm, đường vuông góc, đường song song, tia phân giác**: bấm vào đoạn thẳng hay đường thẳng và điểm cần dùng.
+- **Vectơ**: bấm điểm đầu rồi điểm cuối, vectơ có mũi tên.
+- **Phép biến hình**: đối xứng trục, đối xứng tâm, tịnh tiến, quay, vị tự. Bấm hình cần biến đổi (một điểm, đoạn, đường, đường tròn, hay bên trong một đa giác), rồi bấm trục đối xứng, tâm, hoặc vectơ tịnh tiến. Với phép quay, gõ góc quay (dương là ngược chiều kim đồng hồ); với phép vị tự, gõ tỉ số $k$ như $2$, $-1$, $\dfrac{1}{2}$. Ảnh tự có tên $A', B', C'$ và đổi theo khi kéo hình gốc, trục hay tâm.
 - **Đo độ dài, đo góc, đo diện tích**: số đo hiện ngay cạnh hình và tự đổi khi kéo; đơn vị là cạnh một ô vuông của bảng.
+- **Hệ trục toạ độ $Oxy$** và **toạ độ của điểm**: bấm chỗ đặt gốc $O$ (mỗi đơn vị là một ô vuông), rồi bấm vào một điểm để hiện toạ độ như $B(3; 3)$. Kéo điểm, toạ độ đổi theo; kéo $O$ để dời hệ trục.
+- **Quỹ tích, cho điểm chuyển động, vết**: đặt một điểm trên đường thẳng hay đường tròn, dựng một điểm khác từ nó (trung điểm, ảnh qua phép biến hình…). Công cụ **Quỹ tích** vẽ cả đường mà điểm dựng ra đi qua khi điểm kia chạy hết đường. **Cho điểm chuyển động** làm điểm tự chạy dọc theo đường (bấm lại hoặc nhấn Esc để dừng); bật **vết** cho một điểm thì nó để lại vết khi di chuyển. Vết chỉ hiện trên màn hình, muốn giữ lại thì dựng quỹ tích.
+- **Ẩn đối tượng**: bấm vào thứ cần ẩn (đường phụ, số đo…); hình dựng từ nó vẫn đổi theo như cũ. Nút con mắt hiện lại tất cả.
 - Dùng công cụ **Chọn** để kéo: điểm tô đặc kéo được, điểm rỗng là điểm dựng từ hình khác (trung điểm, giao điểm). Bấm đúp vào điểm để đổi tên, kéo chữ số đo ra chỗ thoáng. Chọn rồi bấm **Xoá** thì những gì dựng từ nó cũng đi theo; bấm Hoàn tác nếu xoá nhầm.
 
 Hình học nằm dưới nét bút, nên thầy cô vẫn viết, tô sáng, chữa bài lên trên như thường.
@@ -44,6 +49,8 @@ Hình học nằm dưới nét bút, nên thầy cô vẫn viết, tô sáng, ch
 - Bật **toàn màn hình** khi chiếu lên máy chiếu hay ti vi: thanh công cụ vẫn còn, chữ to rõ đến cuối lớp.
 - Soạn sẵn đề ở nhà (chụp đề, dán vào trang 1; trang 2 để trống), lên lớp chỉ việc chữa. Lưu file sau tiết học để dạy lại lớp khác.
 - Dựng tam giác $ABC$ với ba đường cao (đường vuông góc từ mỗi đỉnh), lấy giao điểm, rồi kéo một đỉnh: cả lớp thấy ba đường cao luôn đi qua một điểm, kể cả khi tam giác tù.
+- Lấy ảnh của tam giác qua phép quay $90^\circ$ rồi kéo tâm quay: học sinh thấy ảnh luôn bằng hình gốc và các đỉnh tương ứng cách đều tâm.
+- Cho điểm $M$ chạy trên đường tròn, dựng trung điểm $I$ của $AM$ rồi bật vết hoặc dựng quỹ tích của $I$: cả lớp đoán trước, rồi kiểm tra quỹ tích là một đường tròn.
 - Vẽ hệ trục có sẵn đồ thị $y = x^2 - 2x - 3$, rồi cho học sinh lên bảng đánh dấu đỉnh, giao điểm với trục hoành bằng bút màu khác.
 - Dùng **bút dạ quang** để tô bước quan trọng trong lời giải mà không che chữ.
 

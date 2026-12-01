@@ -271,7 +271,7 @@ with sync_playwright() as p:
         page.click('.wb-geo [data-tool="%s"]' % k); page.wait_for_timeout(50)
     GEO = '__lmWB.geo()'
     page.click('.wb-geo-btn')
-    check(page.locator('.wb-geo').is_visible() and page.locator('.wb-geo [data-tool]').count() == 14, 'the geometry toolbox opens beside the board (14 tools)')
+    check(page.locator('.wb-geo').is_visible() and page.locator('.wb-geo [data-tool]').count() == 26, 'the geometry toolbox opens beside the board (26 tools)')
     gtool('gpoly')
     for q in [(200, 400), (520, 400), (280, 160), (200, 400)]: page.mouse.click(*gat(*q))
     g = page.evaluate(GEO)['o']
@@ -324,6 +324,66 @@ with sync_playwright() as p:
     page.reload(); page.wait_for_function('window.__lmWB')
     page.wait_for_function("(p) => document.querySelector('.wb-pno').textContent === p && __lmWB.geo().o.length === 14", arg=gpage)
     check(page.locator('.wb-geo').is_visible(), 'after a reload: the figure, and the toolbox still open')
+
+    print('Geometry: transformations, vectors, axes, loci, moving points, traces, hiding')
+    page.click('.wb-padd'); page.wait_for_function("__lmWB.geo().o.length === 0")
+    page.select_option('.wb-grid', 'square')
+    gtool('gpoly')
+    for q in [(200, 400), (360, 400), (240, 280), (200, 400)]: page.mouse.click(*gat(*q))
+    gtool('gline'); page.mouse.click(*gat(520, 120)); page.mouse.click(*gat(520, 480))
+    gtool('gref'); page.mouse.click(*gat(250, 370)); page.mouse.click(*gat(520, 300))
+    G = page.evaluate(GEO); g, V = G['o'], G['v']
+    img = {o['lb']: V[o['id']] for o in g if o['t'] == 'X'}
+    check(sorted(img) == ["A'", "B'", "C'"] and (img["A'"]['x'], img["A'"]['y'], img["C'"]['x']) == (840, 400, 800) and [o['t'] for o in g].count('G') == 2, "reflection in the line x = 520: triangle A'B'C', A' at (840, 400)")
+    gtool('grot'); page.mouse.click(*gat(200, 400)); page.mouse.click(*gat(240, 280)); page.wait_for_selector('.wb-dlg:not([hidden]) .wb-gnum')
+    page.fill('.wb-gnum', '90'); page.press('.wb-gnum', 'Enter'); page.wait_for_timeout(200)
+    G = page.evaluate(GEO); a2 = [o for o in G['o'] if o.get('lb') == "A''"]
+    check(len(a2) == 1 and (round(G['v'][a2[0]['id']]['x']), round(G['v'][a2[0]['id']]['y'])) == (360, 320) and a2[0]['ang'] == 90, "a quarter turn of A about C (anticlockwise): A'' at (360, 320)")
+    gtool('ghom'); page.mouse.click(*gat(300, 400)); page.mouse.click(*gat(280, 480)); page.wait_for_selector('.wb-dlg:not([hidden]) .wb-gq')
+    page.click('.wb-gq[data-v="1/2"]'); page.wait_for_timeout(200)
+    G = page.evaluate(GEO); g, V = G['o'], G['v']; seg = g[-1]
+    check(seg['t'] == 'S' and sorted([V[seg['a']]['x'], V[seg['b']]['x']]) == [240, 320] and V[seg['a']]['y'] == 440 and [o.get('k') for o in g if o['t'] == 'X'][-1] == 0.5, 'dilation of AB with centre (280, 480) and k = 1/2: from (240, 440) to (320, 440)')
+    gtool('gvec'); page.mouse.click(*gat(280, 120)); page.mouse.click(*gat(360, 80))
+    gtool('gtr'); page.mouse.click(*gat(240, 280)); page.mouse.click(*gat(320, 100))
+    G = page.evaluate(GEO); g, V = G['o'], G['v']; c2 = g[-1]
+    check(any(o['t'] == 'V' for o in g) and c2['t'] == 'X' and c2['f'] == 'tr' and (V[c2['id']]['x'], V[c2['id']]['y']) == (320, 240), 'a vector, and C moved by it to (320, 240)')
+    gtool('gaxes'); page.mouse.click(*gat(240, 520))
+    gtool('gxy'); page.mouse.click(*gat(360, 400))
+    G = page.evaluate(GEO); xy = [o for o in G['o'] if o['t'] == 'D' and o.get('m') == 'xy']
+    check(len(xy) == 1 and G['v'][xy[0]['id']]['val'] == {'x': 3, 'y': 3} and any(o['t'] == 'AX' and o.get('lb') == 'O' for o in G['o']), 'axes with origin O at (240, 520): B has coordinates (3; 3)')
+    gtool('gcirc'); page.mouse.click(*gat(680, 240)); page.mouse.click(*gat(760, 240))
+    gtool('gpt'); page.mouse.click(*gat(680, 161))
+    gtool('gmid'); page.mouse.click(*gat(680, 160)); page.mouse.click(*gat(200, 400))
+    G = page.evaluate(GEO); g = G['o']; drv, mid = g[-2], g[-1]
+    check(drv['t'] == 'O' and mid['t'] == 'M', 'a point on the circle and the midpoint of it and A')
+    gtool('gloc'); page.mouse.click(*gat(440, 280)); page.mouse.click(*gat(680, 160))
+    G = page.evaluate(GEO); q = G['o'][-1]; qv = G['v'].get(q['id'])
+    check(q['t'] == 'Q' and q['p'] == mid['id'] and q['d'] == drv['id'] and qv and qv['closed'] and len(qv['path']) > 100, 'the locus of the midpoint while the point runs round the circle: a closed curve')
+    cx = sum(pt['x'] for pt in qv['path'][:-1]) / (len(qv['path']) - 1); rr = [math.hypot(pt['x'] - 440, pt['y'] - 320) for pt in qv['path']]
+    check(abs(cx - 440) < 1 and max(rr) - min(rr) < 1e-6 and abs(rr[0] - 40) < 1e-6, 'it is the circle of radius 1 square about the midpoint of A and the centre')
+    s0 = drv['s']
+    gtool('gtrc'); page.mouse.click(*gat(440, 280))
+    gtool('gani'); page.mouse.click(*gat(680, 160)); page.wait_for_timeout(900)
+    G = page.evaluate(GEO); s1 = [o for o in G['o'] if o['id'] == drv['id']][0]['s']
+    tr = dict(G['traces'])
+    check(G['anim'] == [drv['id']] and s1 != s0 and tr.get(mid['id'], 0) > 5, 'the point runs round the circle and the midpoint leaves a trace (%s points)' % tr.get(mid['id']))
+    page.keyboard.press('Escape'); page.wait_for_timeout(200)
+    G = page.evaluate(GEO); s2 = [o for o in G['o'] if o['id'] == drv['id']][0]['s']; page.wait_for_timeout(300)
+    check(G['anim'] == [] and [o for o in page.evaluate(GEO)['o'] if o['id'] == drv['id']][0]['s'] == s2, 'Escape stops it')
+    page.click('.wb-gclr'); page.wait_for_timeout(100)
+    check(dict(page.evaluate(GEO)['traces']).get(mid['id']) in (0, 1), 'the traces can be cleared')
+    gtool('ghide'); page.mouse.click(*gat(520, 200))
+    G = page.evaluate(GEO); line = [o for o in G['o'] if o['t'] == 'L'][0]
+    check(line.get('h') == 1 and G['v'].get([o for o in G['o'] if o.get('lb') == "A'"][0]['id']), 'hide the mirror line: the reflection still follows it')
+    page.click('.wb-gshow'); page.wait_for_timeout(100)
+    check('h' not in [o for o in page.evaluate(GEO)['o'] if o['t'] == 'L'][0] and 'Đã hiện lại 1' in page.locator('.wb-status').inner_text(), 'the eye button shows it again')
+    n2 = len(page.evaluate(GEO)['o'])
+    shot(page, 'wb-7-geometry-2')
+    page.wait_for_timeout(900)
+    page.reload(); page.wait_for_function('window.__lmWB')
+    page.wait_for_function("(n) => __lmWB.geo().o.length === n", arg=n2)
+    G = page.evaluate(GEO)
+    check(any(o['t'] == 'Q' for o in G['o']) and any(o.get('tr') == 1 for o in G['o']) and G['anim'] == [], 'after a reload: images, vector, axes, locus and the traced point are all back (%d objects)' % n2)
     page.click('.wb-geo-btn')
     check(page.locator('.wb-geo').is_hidden() and page.locator('[data-tool="select"].wb-b[aria-pressed="true"]').count() >= 1, 'closing the toolbox goes back to Select')
     shot(page, 'wb-6-geometry')
