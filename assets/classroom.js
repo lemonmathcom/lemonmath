@@ -100,7 +100,13 @@
     freeHide: 'Hình thức tự nguyện: bảng chỉ hiện em nào đã luyện tập, không hiện điểm từng em.', waitOpen: 'Bài chưa mở. Bảng sẽ có số liệu khi học sinh bắt đầu làm.', mins: 'phút',
     delAcc: 'Xóa tài khoản', delAccLead: 'Xóa tài khoản sẽ xóa luôn mọi lớp, danh sách học sinh, bài đã giao và bài làm. Gõ email của thầy cô để xác nhận.', delAccGo: 'Xóa vĩnh viễn', sureDelAcc: 'Thầy cô chắc chắn muốn xóa tài khoản?',
     gName: function (n) { return 'Lớp ' + n; }, loading: 'Đang tải…',
-    noAcc: 'Chỉ cần ra đề in giấy, hoặc cho cả lớp làm bài trực tiếp trên lớp? Không cần tài khoản:', noAccLink: 'tạo đề ngay ở Góc giáo viên →'
+    noAcc: 'Chỉ cần ra đề in giấy, hoặc cho cả lớp làm bài trực tiếp trên lớp? Không cần tài khoản:', noAccLink: 'tạo đề ngay ở Góc giáo viên →',
+    // the test as a PDF (assets/paper.js)
+    paperH: '📄 Đề bài đã giao', paperShow: '📄 Xem đề (PDF)', paperHide: 'Ẩn đề', paperLead: 'Đề và đáp án đúng như file PDF. Thầy cô đọc lại một lượt, tải PDF để lưu hoặc in cho em nào cần làm trên giấy.',
+    paperShuf: ' Số câu ở đây trùng với số câu trên bảng kết quả; khi làm bài, mỗi em nhận câu và phương án A, B, C, D theo thứ tự trộn riêng.',
+    parts: ['PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn', 'PHẦN II. Câu trắc nghiệm đúng sai', 'PHẦN III. Câu trắc nghiệm trả lời ngắn'], partNote: ['Mỗi câu hỏi chỉ chọn một phương án.', 'Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.', 'Viết đáp số vào chỗ trống.'],
+    pName: 'Họ và tên', tT: 'Đúng', tF: 'Sai', ansF: 'Đáp số', nQ: function (n) { return n + ' câu'; }, minsT: function (m) { return 'Thời gian làm bài: ' + m + ' phút'; },
+    keyH: 'ĐÁP ÁN VÀ LỜI GIẢI', keyLbl: 'Đáp án', exH: 'Lời giải từng câu', ansIs: 'Đáp án', mxLine: 'Mức độ', lvN: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao' }
   } : {
     login: 'Log in', signup: 'Create a teacher account', forgot: 'Forgot password', logout: 'Log out', account: 'Account',
     email: 'Email', pw: 'Password', pw2: 'Password again', pwNew: 'New password', name: 'Display name', nameHint: 'Students and parents will see it. For example: Ms Lan Nguyen', pwHint: 'At least 8 characters', newAcc: 'Create an account', forgotQ: 'Forgot your password?', backLogin: '← Back to log in', resetH: 'Reset your password', school: 'School (optional)', rc: 'Recovery code (12 characters)',
@@ -161,7 +167,12 @@
     freeHide: 'Optional practice: the board shows who has practised, not each child’s score.', waitOpen: 'Not open yet. The board fills in when students start.', mins: 'min',
     delAcc: 'Delete account', delAccLead: 'Deleting the account deletes every class, class list, assignment and all students’ work. Type your email to confirm.', delAccGo: 'Delete for good', sureDelAcc: 'Are you sure you want to delete the account?',
     gName: function (n) { return 'Grade ' + n; }, loading: 'Loading…',
-    noAcc: 'Just need a printed test, or a live test in class? No account needed:', noAccLink: 'make a test now in the Teachers’ corner →'
+    noAcc: 'Just need a printed test, or a live test in class? No account needed:', noAccLink: 'make a test now in the Teachers’ corner →',
+    paperH: '📄 The test you have set', paperShow: '📄 See the test (PDF)', paperHide: 'Hide the test', paperLead: 'The test and its answers, exactly as in the PDF. Read it through, then download the PDF to keep it or to print it for anyone who works on paper.',
+    paperShuf: ' Question numbers here match the results board; each student gets the questions and the options A, B, C, D in their own shuffled order.',
+    parts: ['PART I. Multiple choice', 'PART II. True or false', 'PART III. Short answer'], partNote: ['Choose one option for each question.', 'For each statement a), b), c), d), decide whether it is true or false.', 'Write your answer in the space.'],
+    pName: 'Name', tT: 'True', tF: 'False', ansF: 'Answer', nQ: function (n) { return n + (n === 1 ? ' question' : ' questions'); }, minsT: function (m) { return 'Time allowed: ' + m + ' minutes'; },
+    keyH: 'ANSWERS AND EXPLANATIONS', keyLbl: 'Answers', exH: 'Each question explained', ansIs: 'Answer', mxLine: 'Levels', lvN: { NB: 'Recall', TH: 'Understanding', VD: 'Application', VDC: 'Advanced application' }
   };
 
   /* ------------------------------------------------------------ session and API */
@@ -620,8 +631,40 @@
     if (!isNaN(v) && !isNaN(w)) return Math.abs(v - w) < 1e-9 ? 0.5 : 0;
     return a.toLowerCase().replace(/\s/g, '').replace(/,/g, '.') === String(it.k).toLowerCase().replace(/\s/g, '').replace(/,/g, '.') ? 0.5 : 0;
   }
+  /* the assignment as a paper test + answers and explanations, for lmPaper (assets/paper.js). Questions keep the teacher's order and
+     numbers, the same as on the results board; everything that came from the server goes through safe(). */
+  var LVS = ['NB', 'TH', 'VD', 'VDC'];
+  function lvOf(it) { var v = it.v; if (!v) return ''; if (typeof v === 'string') return LVS.indexOf(v) >= 0 ? v : ''; var b = ''; v.forEach(function (x) { if (LVS.indexOf(x) > LVS.indexOf(b)) b = x; }); return b; }
+  function paperDocs(a, items, cls) {
+    var sub = [esc(cls), esc(T.modes[a.mode] || ''), T.nQ(items.length)].concat(a.mode === 'test' && a.duration_min ? [T.minsT(a.duration_min)] : []).filter(Boolean).join(' · ');
+    var test = ['<header class="tq-head"><h2>' + esc(a.title) + '</h2><p>' + sub + '</p><p class="tq-fields"><span>' + T.pName + ': <i></i></span><b class="tq-code">' + T.code + ' ' + esc(a.code) + '</b></p></header>'];
+    var key = ['<header class="tq-head"><h2>' + T.keyH + '</h2><p>' + esc(a.title) + ' · ' + esc(cls) + ' · ' + T.code + ' ' + esc(a.code) + '</p></header>'], ex = [], lvc = {};
+    ['mc', 'tf', 'sa'].forEach(function (y, pi) {
+      var idx = []; items.forEach(function (it, i) { if (it.y === y) idx.push(i); });
+      if (!idx.length) return;
+      test.push('<h3 class="tq-part">' + T.parts[pi] + ' <small>' + T.partNote[pi] + '</small></h3>');
+      var cells = [];
+      idx.forEach(function (i) {
+        var it = items[i], ans = String(it.k), lv = lvOf(it), body = '<div class="tq-stem"><b>' + T.q + ' ' + (i + 1) + '.</b> ' + safe(it.q) + '</div>';
+        if (y === 'mc') body += '<div class="tq-opts c' + (it.c || 1) + '">' + (it.o || []).map(function (o, n) { return '<span><b>' + 'ABCD'[n] + '.</b> ' + safe(o) + '</span>'; }).join('') + '</div>';
+        else if (y === 'tf') {
+          body += '<table class="tq-tf"><thead><tr><th></th><th>' + T.tT + '</th><th>' + T.tF + '</th></tr></thead><tbody>' + (it.o || []).map(function (o, n) { return '<tr><td><b>' + 'abcd'[n] + ')</b> ' + safe(o) + '</td><td><i></i></td><td><i></i></td></tr>'; }).join('') + '</tbody></table>';
+          ans = ans.split('').map(function (x, n) { return 'abcd'[n] + ') ' + (x === 'T' ? T.tT : T.tF); }).join('; ');
+        } else body += '<p class="tq-ans">' + T.ansF + ': <i></i></p>';
+        test.push('<div class="tq-q">' + body + '</div>');
+        if (lv) lvc[lv] = (lvc[lv] || 0) + 1;
+        cells.push('<span><b>' + (i + 1) + '.</b> ' + esc(ans) + (lv ? ' <small class="tq-kv">' + lv + '</small>' : '') + '</span>');
+        ex.push('<div class="lp-ex"><p class="lp-exh">' + T.q + ' ' + (i + 1) + '. ' + T.ansIs + ': ' + esc(ans) + (it.lt || lv ? ' <small>(' + [it.lt ? esc(it.lt) : '', lv ? T.lvN[lv] : ''].filter(Boolean).join(' · ') + ')</small>' : '') + '</p>' + (it.e ? '<div class="lp-exb">' + safe(it.e) + '</div>' : '') + '</div>');
+      });
+      key.push('<div><p class="tq-kt"><b>' + T.parts[pi] + '</b></p><div class="tq-kg' + (y === 'mc' ? '' : ' wide') + '">' + cells.join('') + '</div></div>');
+    });
+    var lvs = LVS.filter(function (l) { return lvc[l]; });
+    if (lvs.length) key.push('<p class="tq-src"><b>' + T.mxLine + ':</b> ' + lvs.map(function (l) { return T.lvN[l] + ' ' + lvc[l]; }).join(' · ') + '.</p>');
+    if (ex.length) key = key.concat(['<h3 class="lp-h" data-kwn>' + T.exH + '</h3>'], ex);
+    return [{ blocks: test }, { blocks: key, key: true, label: T.keyLbl }];
+  }
   function hwView(code) {
-    var share = /\/gui$/.test(location.hash);
+    var share = /\/gui$/.test(location.hash), paperOn = share, paperEl = null;   // straight after setting it, the teacher sees the test as a PDF
     app.innerHTML = top() + '<p>' + T.loading + '</p>';
     var load = function () {
       return api('GET', '/v1/assignments/' + code).then(function (r) { if (location.hash.indexOf('#/bai/' + code) === 0) draw(r); return r; }).catch(function (e) { app.innerHTML = top() + '<p class="tool-msg">' + errText(e) + '</p>'; });
@@ -666,10 +709,10 @@
         '<p class="cr-meta"><span class="cr-kb k-' + esc(a.mode) + '">' + esc(T.modes[a.mode] || '') + '</span> <span class="cr-badge cr-' + s + '">' + T.st[s] + '</span> <span>' + esc(r.class.name) + ' · ' + T.code + ' <b>' + a.code + '</b></span></p>' +
         (test ? '<div class="cr-tl cr-tlb">' + timeline(a.open_at, a.close_at - a.duration_min * 60e3, a.close_at, a.duration_min) + '</div>'
           : '<p class="cr-when">' + T.opens + ' <b>' + esc(fmtDT(a.open_at, true)) + '</b> → ' + T.due + ' <b>' + esc(fmtDT(a.close_at, true)) + '</b>' + (a.duration_min ? ' · ' + esc(T.perMax(a.duration_min)) : '') + '</p>') +
-        '<div class="cr-bar2">' + (s !== 'closed' && !share ? '<button type="button" class="btn" id="cr-sh">' + T.reshare + '</button>' : '') + '<button type="button" class="btn btn-outline" id="cr-rf">↻ ' + T.refresh + '</button></div>' +
+        '<div class="cr-bar2">' + (s !== 'closed' && !share ? '<button type="button" class="btn" id="cr-sh">' + T.reshare + '</button>' : '') + (window.lmPaper ? '<button type="button" class="btn btn-outline" id="cr-pp" aria-expanded="' + paperOn + '">' + (paperOn ? T.paperHide : T.paperShow) + '</button>' : '') + '<button type="button" class="btn btn-outline" id="cr-rf">↻ ' + T.refresh + '</button></div>' +
         (s !== 'closed' ? '<details class="cr-more"><summary>' + T.adjust + '</summary><p class="cr-chips"><span class="cr-ext-l">' + T.extend + ':</span> ' + (test ? T.extT : T.extH).map(function (t, i) { return '<button type="button" class="cr-chip" data-ext="' + (test ? ['5', '15'][i] : ['60', '1440'][i]) + '">' + t + '</button>'; }).join('') + '</p>' +
           '<p><button type="button" class="btn btn-outline" id="cr-close">' + T.closeNow + '</button></p></details>' : '') +
-        (share ? shareHtml(a, r.class.name, r.class.self_join) : '<div id="cr-sharebox"></div>') +
+        (share ? shareHtml(a, r.class.name, r.class.self_join) : '<div id="cr-sharebox"></div>') + '<div id="cr-paperbox"></div>' +
         '<h3>' + T.board + '</h3><p class="tool-mini cr-focus">' + (T.focus[a.mode] || T.focus.home) + '</p>' + (s === 'soon' && !r.attempts.length ? '<p>' + T.waitOpen + '</p>' : '') +
         // four numbers at most; who is still working or has not started is one short line under them
         '<div class="sc-stats cr-stats">' + stat(T.sum.n, n + '/' + active) + (test
@@ -692,7 +735,17 @@
         '<details class="cr-dz"><summary>' + T.delHwH + '</summary><p class="tool-mini">' + T.sureDelHw + '</p><p><button type="button" class="btn btn-outline cr-danger" id="cr-delhw">' + T.delHw + '</button></p></details>' + msgBox('cr-msg');
       drawMath(app);
       if (share) bindShare(a);
+      // the test itself, as A4 pages + PDF: made once, then moved back in each time the board refreshes
+      if (paperOn && window.lmPaper && $('#cr-paperbox')) {
+        if (!paperEl) {
+          var pp = window.lmPaper.make({ docs: paperDocs(a, items, r.class.name), file: 'lemonmath-' + (window.lmPaper.slug(a.title) || 'bai') + '-' + a.code, title: a.title });
+          paperEl = el('section', 'cr-paper', '<h3>' + T.paperH + '</h3><p class="tool-mini">' + T.paperLead + (a.shuffle ? T.paperShuf : '') + '</p>');
+          paperEl.appendChild(pp.el);
+        }
+        $('#cr-paperbox').appendChild(paperEl);
+      }
       var on = function (id, fn) { var b = $('#' + id); if (b) b.addEventListener('click', fn); };
+      on('cr-pp', function () { paperOn = !paperOn; draw(r); var b = $('#cr-paperbox'); if (paperOn && b) b.scrollIntoView({ block: 'start' }); });
       on('cr-rf', load);
       on('cr-rcp', function () { copyText($('#cr-rmsg').value, $('#cr-rcp'), T.remindCopy); });
       on('cr-sh', function () { share = true; draw(r); $('#cr-share').scrollIntoView({ block: 'start' }); });

@@ -1,6 +1,7 @@
 /*
  * Lemonmath, teachers' corner (loaded on that page only):
- *   1. test builder: pick lessons, how many questions of each kind and how many versions; print the test and its answer key;
+ *   1. test builder: pick lessons, how many questions of each kind and how many versions; the test and its answer key appear as
+ *      A4 pages, exactly as their PDF, to download or print (assets/paper.js);
  *   2. class scores: paste a list of names and scores; get the statistics and a short comment for every student.
  * Everything runs in the browser. Nothing is sent anywhere.
  */
@@ -24,10 +25,10 @@
     grade: 'Lớp hoặc kì thi', pick: 'Chọn…', lessons: 'Chọn bài học', all: 'Chọn tất cả', none: 'Bỏ chọn', count: 'Số câu hỏi', mc: 'Phần I. Nhiều lựa chọn', tf: 'Phần II. Đúng sai', sa: 'Phần III. Trả lời ngắn',
     have: 'có', codes: 'Số mã đề', shuf: 'Trộn thứ tự các phương án A, B, C, D ở mỗi mã đề', expl: 'In kèm lời giải thích trong phần đáp án (khi đó không trộn phương án, vì lời giải thích có nhắc tới các chữ A, B, C, D)',
     title: 'Tên bài kiểm tra', titleV: 'ĐỀ KIỂM TRA', sub: 'Dòng phụ (môn, lớp, thời gian)', subV: function (g) { return 'Môn Toán · ' + g + ' · Thời gian làm bài: 45 phút'; },
-    make: 'Tạo đề', again: 'Đổi câu khác', print: '🖨 In đề và đáp án', printQ: '🖨 Chỉ in đề', needLesson: 'Thầy cô hãy chọn ít nhất một bài học.', needCount: 'Hãy nhập số câu cho ít nhất một phần.', loading: 'Đang tải câu hỏi…', loadErr: 'Chưa tải được ngân hàng câu hỏi. Thầy cô kiểm tra mạng rồi thử lại.',
+    make: 'Tạo đề', again: 'Đổi câu khác', needLesson: 'Thầy cô hãy chọn ít nhất một bài học.', needCount: 'Hãy nhập số câu cho ít nhất một phần.', loading: 'Đang tải câu hỏi…', loadErr: 'Chưa tải được ngân hàng câu hỏi. Thầy cô kiểm tra mạng rồi thử lại.',
     short: function (k, w, h) { return k + ': chỉ có ' + h + ' câu trong các bài đã chọn (cần ' + w + '), đề sẽ dùng cả ' + h + ' câu.'; },
     code: 'Mã đề', name: 'Họ và tên', cls: 'Lớp', q: 'Câu', T: 'Đúng', F: 'Sai', ans: 'Đáp số', key: 'ĐÁP ÁN', keyOf: 'Đáp án mã đề', from: 'Nguồn câu hỏi', parts: ['PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn', 'PHẦN II. Câu trắc nghiệm đúng sai', 'PHẦN III. Câu trắc nghiệm trả lời ngắn'],
-    partNote: ['Mỗi câu hỏi chỉ chọn một phương án.', 'Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.', 'Viết đáp số vào chỗ trống.'], foot: 'tự học toán từng bước', ready: function (n, c) { return 'Đã tạo ' + c + ' mã đề, mỗi mã ' + n + ' câu. Xem trước ở dưới, rồi bấm in.'; },
+    partNote: ['Mỗi câu hỏi chỉ chọn một phương án.', 'Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.', 'Viết đáp số vào chỗ trống.'], ready: function (n, c) { return 'Đã tạo ' + c + ' mã đề, mỗi mã ' + n + ' câu. Các trang của đề ở ngay dưới, đúng như file PDF: tải PDF về hoặc in.'; }, keyLbl: 'Đáp án',
     scH: 'Phân tích điểm của lớp', scLead: 'Dán danh sách điểm vào ô dưới đây, mỗi học sinh một dòng (tên rồi đến điểm, hoặc chỉ điểm). Điểm chỉ được tính ngay trên máy của thầy cô.',
     scPh: 'Nguyễn Văn An 7,5\nTrần Thị Bình 4\nLê Minh Châu 9,25', max: 'Thang điểm', run: 'Phân tích', none2: 'Chưa đọc được điểm nào. Mỗi dòng cần kết thúc bằng một con số.',
     n: 'Sĩ số', mean: 'Điểm trung bình', med: 'Trung vị', hi: 'Cao nhất', lo: 'Thấp nhất', pass: 'Từ 5 trở lên', good: 'Từ 8 trở lên', dist: 'Phân bố theo mức', notes: 'Gợi ý cho thầy cô', each: 'Nhận xét gửi phụ huynh từng học sinh', copy: 'Sao chép tất cả nhận xét', copied: 'Đã sao chép', student: 'Học sinh', pts: 'điểm', outOf: 'quy ra thang 10',
@@ -40,10 +41,10 @@
     grade: 'Grade or exam', pick: 'Choose…', lessons: 'Choose lessons', all: 'Select all', none: 'Clear', count: 'Number of questions', mc: 'Part I. Multiple choice', tf: 'Part II. True or false', sa: 'Part III. Short answer',
     have: 'available', codes: 'Versions', shuf: 'Shuffle options A, B, C, D in each version', expl: 'Print explanations with the answer key (options are then not shuffled, because explanations refer to the letters A, B, C, D)',
     title: 'Test title', titleV: 'MATHS TEST', sub: 'Subtitle (subject, class, time)', subV: function (g) { return 'Mathematics · ' + g + ' · Time allowed: 45 minutes'; },
-    make: 'Build the test', again: 'Pick different questions', print: '🖨 Print test and answer key', printQ: '🖨 Print the test only', needLesson: 'Please choose at least one lesson.', needCount: 'Enter a number of questions for at least one part.', loading: 'Loading questions…', loadErr: 'The question bank could not be loaded. Check your connection and try again.',
+    make: 'Build the test', again: 'Pick different questions', needLesson: 'Please choose at least one lesson.', needCount: 'Enter a number of questions for at least one part.', loading: 'Loading questions…', loadErr: 'The question bank could not be loaded. Check your connection and try again.',
     short: function (k, w, h) { return k + ': only ' + h + ' questions in the chosen lessons (you asked for ' + w + '), so all ' + h + ' are used.'; },
     code: 'Version', name: 'Name', cls: 'Class', q: 'Question', T: 'True', F: 'False', ans: 'Answer', key: 'ANSWER KEY', keyOf: 'Answers, version', from: 'Questions from', parts: ['PART I. Multiple choice', 'PART II. True or false', 'PART III. Short answer'],
-    partNote: ['Choose one option for each question.', 'For each statement a), b), c), d), decide whether it is true or false.', 'Write your answer in the space.'], foot: 'teach yourself maths, step by step', ready: function (n, c) { return c + (c === 1 ? ' version' : ' versions') + ' built, ' + n + ' questions each. Preview below, then print.'; },
+    partNote: ['Choose one option for each question.', 'For each statement a), b), c), d), decide whether it is true or false.', 'Write your answer in the space.'], ready: function (n, c) { return c + (c === 1 ? ' version' : ' versions') + ' built, ' + n + ' questions each. The pages are just below, exactly as in the PDF: download the PDF or print.'; }, keyLbl: 'Answers',
     scH: 'Analyse class scores', scLead: 'Paste the scores below, one student per line (name then score, or just the score). The scores are processed on your device only.',
     scPh: 'Anna Nguyen 7.5\nBinh Tran 4\nChau Le 9.25', max: 'Maximum score', run: 'Analyse', none2: 'No scores could be read. Each line should end with a number.',
     n: 'Students', mean: 'Mean', med: 'Median', hi: 'Highest', lo: 'Lowest', pass: '5 or above', good: '8 or above', dist: 'Distribution by level', notes: 'Suggestions for the teacher', each: 'A note to each student’s parents', copy: 'Copy all comments', copied: 'Copied', student: 'Student', pts: 'points', outOf: 'on the 10-point scale',
@@ -72,7 +73,7 @@
       '<div class="tool-row"><label>' + T.codes + ' <select id="tq-codes"><option>1</option><option>2</option><option>3</option><option>4</option></select></label></div>' +
       '<p><label class="tool-check"><input type="checkbox" id="tq-shuf" checked> ' + T.shuf + '</label><br><label class="tool-check"><input type="checkbox" id="tq-expl"> ' + T.expl + '</label></p>' +
       '<div class="tool-row"><label class="grow">' + T.title + ' <input type="text" id="tq-title" maxlength="80" value="' + T.titleV + '"></label><label class="grow">' + T.sub + ' <input type="text" id="tq-sub" maxlength="120"></label></div>' +
-      '<p class="tool-actions"><button type="button" class="btn" id="tq-make">' + T.make + '</button> <button type="button" class="btn btn-outline" id="tq-print" hidden>' + T.print + '</button> <button type="button" class="btn btn-outline" id="tq-printq" hidden>' + T.printQ + '</button></p>' +
+      '<p class="tool-actions"><button type="button" class="btn" id="tq-make">' + T.make + '</button></p>' +
       '<p id="tq-msg" class="tool-msg" aria-live="polite"></p></fieldset>';
     var gradeSel = $('#tq-grade'), tree = $('#tq-tree'), msg = $('#tq-msg');
     fetch(bankUrl + 'index.json').then(function (r) { return r.json(); }).then(function (list) {
@@ -117,7 +118,7 @@
     $('#tq-mx').addEventListener('change', function () { var on = mxOn(); $('#tq-mxbox').hidden = !on; ['mc', 'tf', 'sa'].forEach(function (k) { $('#tq-n-' + k).readOnly = on; }); if (on) mxSync(); });
     app.addEventListener('input', function (e) { if (e.target.hasAttribute('data-mk')) mxSync(); });
     gradeSel.addEventListener('change', function () {
-      var id = gradeSel.value; bank = null; out.hidden = true; out.innerHTML = ''; $('#tq-print').hidden = true; $('#tq-printq').hidden = true; msg.textContent = '';
+      var id = gradeSel.value; bank = null; out.hidden = true; out.innerHTML = ''; msg.textContent = '';
       $('#tq-lessons').hidden = $('#tq-opts').hidden = !id;
       if (!id) return;
       tree.textContent = T.loading;
@@ -160,19 +161,18 @@
       if (!total) { msg.textContent = notes.length ? notes.join(' ') : T.needCount; return; }
       var codes = +$('#tq-codes').value, withExpl = $('#tq-expl').checked, shuf = $('#tq-shuf').checked && !withExpl;
       var title = $('#tq-title').value.trim() || T.titleV, sub = $('#tq-sub').value.trim();
-      out.innerHTML = '';
-      var keys = [];
+      var docs = [], keys = [];
       for (var c = 0; c < codes; c++) {
-        var code = codes > 1 ? String(101 + c) : '', sheet = el('section', 'tq-sheet'), key = { code: code, parts: [] };
-        sheet.appendChild(el('header', 'tq-head', '<h2>' + esc(title) + '</h2>' + (sub ? '<p>' + esc(sub) + '</p>' : '') +
-          '<p class="tq-fields"><span>' + T.name + ': <i></i></span><span>' + T.cls + ': <i class="s"></i></span>' + (code ? '<b class="tq-code">' + T.code + ' ' + code + '</b>' : '') + '</p>'));
+        var code = codes > 1 ? String(101 + c) : '', blocks = [], key = { code: code, parts: [] };
+        blocks.push('<header class="tq-head"><h2>' + esc(title) + '</h2>' + (sub ? '<p>' + esc(sub) + '</p>' : '') +
+          '<p class="tq-fields"><span>' + T.name + ': <i></i></span><span>' + T.cls + ': <i class="s"></i></span>' + (code ? '<b class="tq-code">' + T.code + ' ' + code + '</b>' : '') + '</p></header>');
         ['mc', 'tf', 'sa'].forEach(function (k, pi) {
           var list = picked[k]; if (!list.length) return;
           if (c > 0) list = shuffle(list);
-          sheet.appendChild(el('h3', 'tq-part', T.parts[pi] + ' <small>' + T.partNote[pi] + '</small>'));
+          blocks.push('<h3 class="tq-part">' + T.parts[pi] + ' <small>' + T.partNote[pi] + '</small></h3>');
           var kp = { title: T.parts[pi], rows: [] };
           list.forEach(function (it, qi) {
-            var box = el('div', 'tq-q'), body = '<div class="tq-stem"><b>' + T.q + ' ' + (qi + 1) + '.</b> ' + it.q + '</div>', ans = it.k;
+            var body = '<div class="tq-stem"><b>' + T.q + ' ' + (qi + 1) + '.</b> ' + it.q + '</div>', ans = it.k;
             if (k === 'mc') {
               var idx = [0, 1, 2, 3];
               if (shuf && !it.x && (c > 0 || codes === 1)) idx = shuffle(idx);
@@ -182,47 +182,40 @@
               body += '<table class="tq-tf"><thead><tr><th></th><th>' + T.T + '</th><th>' + T.F + '</th></tr></thead><tbody>' + it.o.map(function (o, n) { return '<tr><td><b>' + 'abcd'[n] + ')</b> ' + o + '</td><td><i></i></td><td><i></i></td></tr>'; }).join('') + '</tbody></table>';
               ans = it.k.split('').map(function (x, n) { return 'abcd'[n] + ') ' + (x === 'T' ? T.T : T.F); }).join('; ');
             } else body += '<p class="tq-ans">' + T.ans + ': <i></i></p>';
-            box.innerHTML = body; sheet.appendChild(box);
+            blocks.push('<div class="tq-q">' + body + '</div>');
             kp.rows.push({ n: qi + 1, a: ans, e: it.e, from: lessonTitle(it.l), wide: k !== 'mc', v: lvOf(it) });
           });
           key.parts.push(kp);
         });
-        sheet.appendChild(el('p', 'tq-foot', siteName + '.com · ' + T.foot));
-        out.appendChild(sheet); keys.push(key);
+        docs.push({ blocks: blocks, label: code ? T.code + ' ' + code : '' });
+        keys.push(key);
       }
-      var ks = el('section', 'tq-sheet tq-keys');
-      ks.appendChild(el('header', 'tq-head', '<h2>' + T.key + '</h2><p>' + esc(title) + (sub ? ' · ' + esc(sub) : '') + '</p>'));
+      // the answer key starts on a new page; with explanations, one block per question so the pages break between questions
+      var kb = ['<header class="tq-head"><h2>' + T.key + '</h2><p>' + esc(title) + (sub ? ' · ' + esc(sub) : '') + '</p></header>'];
       keys.forEach(function (key) {
-        if (key.code) ks.appendChild(el('h3', 'tq-part', T.keyOf + ' ' + key.code));
+        if (key.code) kb.push('<h3 class="tq-part">' + T.keyOf + ' ' + key.code + '</h3>');
         key.parts.forEach(function (kp) {
-          ks.appendChild(el('p', 'tq-kt', '<b>' + kp.title + '</b>'));
-          if (withExpl) ks.appendChild(el('ol', 'tq-kx', kp.rows.map(function (r) { return '<li><b>' + r.a + '.</b> ' + (r.e || '') + '</li>'; }).join('')));
-          else ks.appendChild(el('div', 'tq-kg' + (kp.rows[0].wide ? ' wide' : ''), kp.rows.map(function (r) { return '<span><b>' + r.n + '.</b> ' + r.a + (r.v ? ' <small class="tq-kv">' + r.v + '</small>' : '') + '</span>'; }).join('')));
+          if (withExpl) kb = kb.concat(['<p class="tq-kt" data-kwn><b>' + kp.title + '</b></p>'], kp.rows.map(function (r) { return '<ol class="tq-kx" start="' + r.n + '"><li><b>' + r.a + '.</b> ' + (r.e || '') + '</li></ol>'; }));
+          else kb.push('<div><p class="tq-kt"><b>' + kp.title + '</b></p><div class="tq-kg' + (kp.rows[0].wide ? ' wide' : '') + '">' + kp.rows.map(function (r) { return '<span><b>' + r.n + '.</b> ' + r.a + (r.v ? ' <small class="tq-kv">' + r.v + '</small>' : '') + '</span>'; }).join('') + '</div></div>');
         });
       });
       var mxc = {}; keys[0].parts.forEach(function (kp) { kp.rows.forEach(function (r) { if (r.v) mxc[r.v] = (mxc[r.v] || 0) + 1; }); });
-      if (Object.keys(mxc).length) ks.appendChild(el('p', 'tq-src', '<b>' + T.mxLine + ':</b> ' + LV.filter(function (l) { return mxc[l]; }).map(function (l) { return T.lvN[l] + ' ' + mxc[l]; }).join(' · ') + '.'));
+      if (Object.keys(mxc).length) kb.push('<p class="tq-src"><b>' + T.mxLine + ':</b> ' + LV.filter(function (l) { return mxc[l]; }).map(function (l) { return T.lvN[l] + ' ' + mxc[l]; }).join(' · ') + '.</p>');
       var src = [];
       keys[0].parts.forEach(function (kp) { kp.rows.forEach(function (r) { if (src.indexOf(r.from) === -1) src.push(r.from); }); });
-      ks.appendChild(el('p', 'tq-src', '<b>' + T.from + ':</b> ' + src.map(esc).join('; ') + '.'));
-      ks.appendChild(el('p', 'tq-foot', siteName + '.com · ' + T.foot));
-      out.appendChild(ks);
-      drawMath(out);
+      kb.push('<p class="tq-src"><b>' + T.from + ':</b> ' + src.map(esc).join('; ') + '.</p>');
+      docs.push({ blocks: kb, key: true, label: T.keyLbl });
+      // shown as A4 pages, exactly as the PDF; download or print from the bar above the pages (assets/paper.js)
+      out.innerHTML = '';
+      if (!window.lmPaper) { msg.textContent = T.loadErr; return; }
+      var paper = window.lmPaper.make({ docs: docs, file: 'lemonmath-' + (window.lmPaper.slug(title) || 'de'), title: title, site: siteName.toLowerCase() + '.com' });
+      out.appendChild(paper.el);
       out.hidden = false;
-      $('#tq-print').hidden = false; $('#tq-printq').hidden = false; $('#tq-make').textContent = T.again;
+      $('#tq-make').textContent = T.again;
       msg.textContent = (notes.length ? notes.join(' ') + ' ' : '') + T.ready(total, codes);
       out.scrollIntoView({ block: 'start' });
     }
     $('#tq-make').addEventListener('click', build);
-    var doPrint = function (onlyTest) {
-      var r = d.documentElement;
-      r.classList.add('print-test'); r.classList.toggle('print-nokey', onlyTest);
-      var done = function () { r.classList.remove('print-test', 'print-nokey'); window.removeEventListener('afterprint', done); };
-      window.addEventListener('afterprint', done);
-      window.print();
-    };
-    $('#tq-print').addEventListener('click', function () { doPrint(false); });
-    $('#tq-printq').addEventListener('click', function () { doPrint(true); });
 
     /* ---------- live class test: the whole class answers on their phones, this screen (on the projector) fills in as they go ----------
      * Data lives for the length of the lesson in a small realtime database (Firebase REST API):
