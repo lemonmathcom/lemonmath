@@ -1,6 +1,6 @@
 ---
 title: Luyện toán trực tuyến miễn phí, chấm ngay, có lời giải
-description: Luyện toán không giới hạn từ lớp 1 đến lớp 10, không cần đăng nhập: cộng trừ nhân chia, phân số, số thập phân, số nguyên, luỹ thừa, phần trăm, phương trình. Chấm ngay, có gợi ý, lời giải từng bước và thử thách 3 phút.
+description: Luyện toán miễn phí lớp 1 đến lớp 12, không cần đăng nhập: từ cộng trừ, phân số đến logarit, đạo hàm, tích phân. Chấm ngay, có gợi ý và lời giải từng bước.
 ---
 
 ## Cách dùng
@@ -12,7 +12,7 @@ description: Luyện toán không giới hạn từ lớp 1 đến lớp 10, kh�
    - **Thử thách 3 phút:** làm được bao nhiêu câu đúng trong 3 phút, không có gợi ý. Hết giờ, trang liệt kê các câu chưa đúng kèm lời giải, và giữ lại kỉ lục của bạn.
 3. Gõ đáp án rồi nhấn **Enter** hoặc bấm **Kiểm tra**. Nhấn **Enter** lần nữa để sang câu tiếp.
 
-Cách gõ đáp án: số như `12`, `-3`, `2,5`; phân số như `3/4`; phương trình bậc hai gõ các nghiệm cách nhau bởi dấu chấm phẩy, như `2; -3`, hoặc gõ `vô nghiệm`; luỹ thừa gõ bằng dấu mũ, như `2^8`. Với phân số, đáp án đúng giá trị nhưng chưa tối giản sẽ được nhắc rút gọn tiếp.
+Cách gõ đáp án: số như `12`, `-3`, `2,5`; phân số như `3/4`; phương trình mũ, logarit gõ `x = 2` hoặc chỉ `2`; phương trình bậc hai gõ các nghiệm cách nhau bởi dấu chấm phẩy, như `2; -3`, hoặc gõ `vô nghiệm`; luỹ thừa gõ bằng dấu mũ, như `2^8`. Với phân số, đáp án đúng giá trị nhưng chưa tối giản sẽ được nhắc rút gọn tiếp.
 
 ## Luyện lại dạng hay sai
 

@@ -36,7 +36,7 @@ with sync_playwright() as p:
     page.on('console', lambda m: errors.append(m.text) if m.type == 'error' and 'Failed to load resource' not in m.text else None)
     def req(r):
         h = urlparse(r.url).netloc
-        if h and h != HOST and not r.url.startswith('data:') and 'cloudflareinsights' not in h: outside.add(h)
+        if h and h != HOST and not r.url.startswith('data:') and 'cloudflareinsights' not in h and not h.endswith('.lemonmath.com'): outside.add(h)   # pictures of bank questions are on our own tai-lieu.lemonmath.com
     page.on('request', req)
 
     print('Interactive lesson graphs')
@@ -201,7 +201,30 @@ with sync_playwright() as p:
     page.evaluate("() => localStorage.clear()")
 
     print('Worksheet Generator')
-    page.goto(BASE + '/vi/tien-ich/tao-phieu-bai-tap/'); page.wait_for_selector('.lp-pages .lp-page', timeout=20000); page.wait_for_timeout(800)
+    page.goto(BASE + '/vi/tien-ich/tao-phieu-bai-tap/'); page.wait_for_selector('#ws-bg option[value="g10"]', state='attached', timeout=20000)
+    check(page.locator('#ws-src [data-s="bank"]').get_attribute('aria-pressed') == 'true' and page.locator('.ws-empty').is_visible(), 'the question bank is the first source; an empty sheet says what to do')
+    page.select_option('#ws-bg', 'g10'); page.wait_for_selector('#ws-tree input[data-ch]', timeout=20000)
+    page.locator('#ws-tree input[data-ch="0"]').check(); page.wait_for_selector('.lp-pages .lp-page', timeout=20000); page.wait_for_timeout(1200)
+    have = [page.locator('#ws-h-' + k).inner_text() for k in ['mc', 'tf', 'sa', 'tl']]
+    check(page.locator('.lp-page .tq-q').count() == 10 and all(h.startswith('(có ') for h in have), 'grade 10, chapter 1 ticked: 10 multiple-choice questions, the counts of each kind shown (%s)' % ' '.join(have))
+    page.fill('#ws-n-tf', '2'); page.fill('#ws-n-sa', '3'); page.fill('#ws-n-tl', '1'); page.check('#ws-expl'); page.select_option('#ws-versions', '2'); page.wait_for_timeout(2500)
+    wt = page.locator('.lp-pages').inner_text()
+    check(all(x in wt for x in ['Phần I.', 'Phần II.', 'Phần III.', 'Phần IV.', 'Mã đề 101', 'Mã đề 102', 'Đáp án mã đề 102']), 'four parts like a test, two versions, the answers of each')
+    check('Câu hỏi trích từ' in wt and 'Bài học:' in wt and 'Mức độ:' in wt, 'the key names the lessons and the documents the questions come from')
+    check(page.locator('.lp-page .tq-kx').count() >= 32, 'answers with explanations, question by question')
+    bfirst = page.locator('.lp-page .tq-q').first.inner_text()
+    page.reload(); page.wait_for_selector('.lp-pages .lp-page', timeout=20000); page.wait_for_timeout(1500)
+    check(page.locator('.lp-page .tq-q').first.inner_text() == bfirst and page.locator('#ws-tree input[data-l]:checked').count() >= 1, 'after a reload: same lessons ticked, same questions')
+    page.select_option('#ws-versions', '1'); page.uncheck('#ws-expl'); page.wait_for_timeout(1500)
+    page.click('#ws-src [data-s="gen"]'); page.wait_for_selector('.lp-pages .lp-page .ws-q', timeout=20000); page.wait_for_timeout(800)
+    check(page.locator('#ws-bg').is_hidden() and page.locator('#ws-topic').is_visible(), 'generated practice: its own settings')
+    page.select_option('#ws-grade', '12'); page.wait_for_timeout(300)
+    check(page.locator('#ws-topic option').evaluate_all("o => o.map(x => x.value).join()") == 'ext,integ', 'grade 12: maximum and minimum, integrals')
+    page.select_option('#ws-topic', 'integ'); page.wait_for_timeout(2500)
+    check(page.locator('.lp-page .ws-q').count() >= 20 and page.locator('.lp-pages .katex-error').count() == 0, 'a grade 12 sheet of integrals, every formula drawn')
+    page.select_option('#ws-grade', '11'); page.wait_for_timeout(300)
+    check(page.locator('#ws-topic option').evaluate_all("o => o.map(x => x.value).join()") == 'seq,log,expeq,deriv', 'grade 11: sequences, logarithms, equations, derivatives')
+    page.select_option('#ws-grade', '0'); page.wait_for_timeout(200); page.select_option('#ws-topic', 'add'); page.wait_for_timeout(2500)
     check(page.locator('.lp-pages .lp-page').count() >= 2 and page.locator('.lp-page .ws-q .katex').count() >= 20, 'worksheet and answer page laid out with formulas')
     seed = page.input_value('#ws-seed'); first = page.locator('.lp-page .ws-q').first.inner_text()
     page.select_option('#ws-grade', '6'); page.wait_for_timeout(200); page.select_option('#ws-topic', 'frac'); page.select_option('#ws-versions', '2'); page.wait_for_timeout(2500)
@@ -211,6 +234,11 @@ with sync_playwright() as p:
     with page.expect_download(timeout=60000) as d12: page.locator('.lp-bar [data-lp="pdf"]').first.click()
     check(open(d12.value.path(), 'rb').read()[:5] == b'%PDF-', 'worksheet PDF download')
     shot(page, 'worksheet-generator')
+    page.goto(BASE + '/tools/worksheet-generator/'); page.wait_for_selector('#ws-src [data-s="bank"]', timeout=20000)
+    page.click('#ws-src [data-s="bank"]'); page.wait_for_selector('#ws-bg option[value="g7"]', state='attached', timeout=20000); page.select_option('#ws-bg', 'g7'); page.wait_for_selector('#ws-tree input[data-ch]', timeout=20000)
+    page.click('#ws-lall'); page.wait_for_selector('.lp-pages .lp-page .tq-q', timeout=20000); page.wait_for_timeout(1200)
+    et = page.locator('.lp-pages').inner_text()
+    check('Part I. Multiple choice' in et and page.locator('.lp-page .tq-q').count() >= 10, 'English page: questions from the English bank')
     page.evaluate("() => localStorage.clear()")
 
     print('Math Practice')

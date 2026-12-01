@@ -91,3 +91,64 @@ test('generated answers always pass their own checker', () => {
     assert.equal(E.check(p, typed, lang).ok, true, p.q + ' typed ' + typed);
   }
 });
+
+/* ---------- grades 11 and 12: each answer worked out again in a different way ---------- */
+const texNum = (s) => { s = s.trim(); const m = /^(-?)\\dfrac\{(\d+)\}\{(\d+)\}$/.exec(s); return m ? (m[1] ? -1 : 1) * m[2] / m[3] : Number(s.replace(/\\,/g, '')); };
+const fOf = (tex) => X.compile(texToExpr(tex));
+const close = (a, b, e = 1e-9) => Math.abs(a - b) <= e * Math.max(1, Math.abs(b));
+test('grades 11 and 12: sequences, logarithms, equations, derivatives, max/min and integrals are right', () => {
+  let n = 0;
+  for (const tp of ['seq', 'log', 'expeq', 'deriv', 'ext', 'integ']) for (const k of E.topic(tp).kinds) for (const level of [1, 2, 3]) for (const lang of LANGS) {
+    for (const p of E.set({ topic: tp, kind: k, level, lang }, 40, 300 + level)) {
+      n++;
+      const ans = val(p.a.v), q = p.q.replace(/\$/g, ' ');
+      assert.ok(p.steps.length && p.hint && !/undefined|NaN/.test(JSON.stringify(p)), p.q);
+      if (tp === 'seq') {
+        const N = +[...q.matchAll(/_\{(\d+)\}/g)].pop()[1];   // the term or sum asked for is the last one named
+        const u = (i) => texNum(new RegExp('u_\\{?' + i + '\\}? = (\\S+(?:\\{\\d+\\}\\{\\d+\\})?)').exec(q)[1]);
+        const r = /[dq] = (-?\\dfrac\{\d+\}\{\d+\}|-?\d+)/.exec(q);
+        let want;
+        if (/u_1 =/.test(q)) {
+          const u1 = u(1), step = texNum(r[1]);
+          if (/cộng|arithmetic/.test(q)) want = /S_/.test(q) ? N * (2 * u1 + (N - 1) * step) / 2 : u1 + (N - 1) * step;
+          else if (/S_/.test(q)) { let s = 0; for (let i = 0; i < N; i++) s += u1 * step ** i; want = s; }
+          else want = u1 * step ** (N - 1);
+        } else {
+          const [i, j] = [...q.matchAll(/u_\{(\d+)\} = /g)].map((m) => +m[1]), d = (u(j) - u(i)) / (j - i);
+          want = u(i) + (N - i) * d;
+        }
+        assert.ok(close(ans, want), p.q + ' -> ' + ans + ' vs ' + want);
+      } else if (tp === 'log') {
+        const terms = [...q.matchAll(/([+-]?)\s*\\log_\{(\d+)\} (\\dfrac\{\d+\}\{\d+\}|\d+(?:\\,\d{3})*)/g)];
+        const want = terms.reduce((s, m) => s + (m[1] === '-' ? -1 : 1) * Math.log(texNum(m[3])) / Math.log(+m[2]), 0);
+        assert.ok(close(ans, want, 1e-9), p.q + ' -> ' + ans + ' vs ' + want);
+      } else if (tp === 'expeq') {
+        const [l, r] = q.trim().split(' = ');
+        if (k === 'exp') { const m = /^(\d+)\^\{(.+)\}$/.exec(l); assert.ok(close((+m[1]) ** fOf(m[2])({ x: ans }), texNum(r)), p.q); }
+        else {
+          const a = +/\\log_\{(\d+)\}/.exec(l)[1], L = fOf(l.replace(/\\log_\{\d+\}/, '').trim())({ x: ans });
+          assert.ok(L > 0, 'inside the domain: ' + p.q);
+          if (/\\log/.test(r)) assert.ok(close(L, fOf(r.replace(/\\log_\{\d+\}/, '').trim())({ x: ans })), p.q);
+          else assert.ok(close(L, a ** Number(r)), p.q);
+        }
+      } else if (tp === 'deriv') {
+        const f = fOf(/f\(x\) = (.+?)\s*[.,] /.exec(q)[1].trim()), x0 = +/f'\((-?\d+)\)/.exec(q)[1], h = 1e-5;
+        const want = (f({ x: x0 + h }) - f({ x: x0 - h })) / (2 * h);
+        assert.ok(Math.abs(ans - want) < 1e-4 * Math.max(1, Math.abs(want)), p.q + ' -> ' + ans + ' vs ' + want);
+      } else if (tp === 'ext') {
+        const f = fOf(/f\(x\) = (.+?) (trên|on)/.exec(q)[1].trim()), [lo, hi] = /\[(-?\d+)[;,] (-?\d+)\]/.exec(q).slice(1).map(Number);
+        let best = k === 'max' ? -Infinity : Infinity;
+        for (let i = 0; i <= (hi - lo) * 1000; i++) { const v = f({ x: lo + i / 1000 }); best = k === 'max' ? Math.max(best, v) : Math.min(best, v); }
+        assert.ok(close(ans, best, 1e-9), p.q + ' -> ' + ans + ' vs ' + best);
+        assert.ok(Number.isInteger(ans));
+      } else {
+        const m = /\\int_\{(-?\d+)\}\^\{(-?\d+)\} \((.+)\)\\,\\mathrm\{d\}x/.exec(q), [a, b] = [+m[1], +m[2]], f = fOf(m[3]);
+        let s = 0; const N = 600, hh = (b - a) / N;
+        for (let i = 0; i <= N; i++) s += (i === 0 || i === N ? 1 : i % 2 ? 4 : 2) * f({ x: a + i * hh });
+        assert.ok(close(ans, s * hh / 3, 1e-9), p.q + ' -> ' + ans + ' vs ' + s * hh / 3);   // Simpson's rule is exact for cubics
+      }
+    }
+  }
+  assert.ok(n > 1500);
+  assert.deepEqual(E.TOPICS.filter((t) => t.grades[1] >= 11).map((t) => t.id).sort(), ['deriv', 'expeq', 'ext', 'integ', 'log', 'seq']);
+});

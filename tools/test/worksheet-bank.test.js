@@ -1,0 +1,72 @@
+/* Tests for the Worksheet Generator's question bank part (assets/tools/worksheet-generator.js). Run: node --test tools/test/*.test.js */
+'use strict';
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const W = require('../../assets/tools/worksheet-generator.js');
+const E = require('../../assets/tools/exgen.js');
+
+const base = {
+  name: 'Lớp 7',
+  chapters: [{ t: 'Số hữu tỉ', lessons: [{ i: 0, t: 'Tập hợp Q' }, { i: 1, t: 'Cộng trừ' }] }],
+  items: [
+    { l: 1, y: 'mc', q: 'q-a', o: ['A', 'B', 'C', 'D'], k: 'C', v: 'TH' },
+    { l: 0, y: 'sa', q: 'q-b', k: '7', v: 'NB' },
+    { l: 0, y: 'mc', q: 'q-c', o: ['1', '2', '3', '4'], k: 'A', v: 'VD' },
+    { l: 0, y: 'tf', q: 'q-d', o: ['a', 'b', 'c', 'd'], k: 'TFFT', v: 'NB TH VD VDC' }
+  ]
+};
+const nh = {
+  idx: { name: 'Lớp 7', src: ['Đề thi HK1 trường A'], chapters: [
+    { t: 'Số hữu tỉ', f: 1, lessons: [{ i: 0, t: 'Tập hợp Q', b: 0 }, { i: 1, t: 'Cộng trừ', b: 1 }, { i: 2, t: 'Ôn tập', b: -1 }] }
+  ] },
+  files: [{ items: [{ l: 2, y: 'tl', q: 'q-e', a: '<p>lời giải</p>', v: 'VD', s: 0 }, { l: 2, y: 'mc', q: 'q-f', o: ['w', 'x', 'y', 'z'], k: 'D', s: 0, m: 1 }, { l: 9, y: 'mc', q: 'lost' }] }]
+};
+
+test('the two sources are merged on one tree, lesson by lesson, kind by kind, easy to hard', () => {
+  const g = W.merge(base, nh);
+  assert.equal(g.items.length, 6, 'a question of a lesson that is not in the tree is left out');
+  assert.deepEqual(g.items.map((it) => it.q), ['q-c', 'q-d', 'q-b', 'q-a', 'q-f', 'q-e']);
+  assert.deepEqual(g.cnt, { 0: 3, 1: 1, 2: 2 });
+  assert.equal(g.lt[2], 'Ôn tập');
+  assert.equal(g.items.find((it) => it.q === 'q-e').ref, 'n0.0');
+  assert.equal(base.items[0].ref, undefined, 'the files read are not changed');
+  const only = W.merge(base, null);
+  assert.equal(only.items.length, 4); assert.deepEqual(only.src, []);
+});
+
+test('levels: a true/false question counts at its hardest statement', () => {
+  assert.equal(W.lvOf({ v: 'NB TH VD VDC' }), 'VDC');
+  assert.equal(W.lvOf({ v: ['TH', 'NB'] }), 'TH');
+  assert.equal(W.lvOf({}), '');
+});
+
+test('choosing lessons and levels, counting what is there', () => {
+  const g = W.merge(base, nh);
+  assert.deepEqual(W.counts(W.pool(g, [0], W.LV)), { mc: 1, tf: 1, sa: 1, tl: 0 });
+  assert.deepEqual(W.counts(W.pool(g, [0, 1, 2], ['NB', 'TH'])), { mc: 2, tf: 0, sa: 1, tl: 0 }, 'an unlabelled question (q-f) is never filtered out');
+  assert.equal(W.pool(g, [], W.LV).length, 0);
+});
+
+test('picking: as many as asked or as there are, the same code gives the same worksheet', () => {
+  const items = [];
+  for (let i = 0; i < 40; i++) items.push({ l: i % 4, y: i % 3 ? 'mc' : 'sa', q: 'q' + i });
+  const a = W.pick(items, { mc: 5, sa: 3, tl: 2 }, E.rng(42)), b = W.pick(items, { mc: 5, sa: 3, tl: 2 }, E.rng(42)), c = W.pick(items, { mc: 5, sa: 3 }, E.rng(43));
+  assert.equal(a.mc.length, 5); assert.equal(a.sa.length, 3); assert.equal(a.tl.length, 0); assert.equal(a.tf.length, 0);
+  assert.deepEqual(a.mc.map((x) => x.q), b.mc.map((x) => x.q));
+  assert.notDeepEqual(a.mc.map((x) => x.q).join(), c.mc.map((x) => x.q).join());
+  const pos = a.mc.map((x) => items.indexOf(x));
+  assert.deepEqual(pos, pos.slice().sort((x, y) => x - y), 'kept in the order of the lessons');
+  assert.equal(new Set(a.mc).size, 5, 'no question twice');
+  assert.equal(W.pick(items, { mc: 500 }, E.rng(1)).mc.length, 26, 'never more than there are');
+  const s = W.shuffled([1, 2, 3, 4, 5], E.rng(7));
+  assert.deepEqual(s.slice().sort(), [1, 2, 3, 4, 5]);
+});
+
+test('answers, also after the options were shuffled', () => {
+  const T = { T: 'Đúng', F: 'Sai' };
+  assert.equal(W.answerOf({ y: 'mc', k: 'C' }, null, T), 'C');
+  assert.equal(W.answerOf({ y: 'mc', k: 'C' }, [2, 0, 1, 3], T), 'A', 'option C was moved to the first place');
+  assert.equal(W.answerOf({ y: 'tf', k: 'TFFT' }, null, T), 'a) Đúng; b) Sai; c) Sai; d) Đúng');
+  assert.equal(W.answerOf({ y: 'sa', k: '<3' }, null, T), '&lt;3');
+  assert.equal(W.answerOf({ y: 'tl', a: '<p>x</p>' }, null, T), '<p>x</p>');
+});

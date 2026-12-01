@@ -1,6 +1,6 @@
 ---
 title: Free Online Maths Practice with Instant Marking
-description: Unlimited maths practice for grades 1 to 10, no sign-in: the four operations, fractions, decimals, integers, powers, percentages and equations. Instant marking, hints, step-by-step working and a 3-minute challenge.
+description: Free maths practice for grades 1 to 12, no sign-in: from adding and fractions to logarithms, derivatives and integrals. Instant marking, hints and worked steps.
 ---
 
 ## How to use it
@@ -12,7 +12,7 @@ description: Unlimited maths practice for grades 1 to 10, no sign-in: the four o
    - **3-minute challenge:** how many can you get right in 3 minutes, with no hints? At the end you see the ones you missed with their working, and your record is kept.
 3. Type your answer and press **Enter** or **Check**. Press **Enter** again for the next question.
 
-How to type answers: numbers like `12`, `-3`, `2.5`; fractions like `3/4`; for quadratic equations type the solutions separated by semicolons, like `2; -3`, or `no solution`; powers with a caret, like `2^8`. A fraction with the right value that is not fully simplified gets a reminder to simplify.
+How to type answers: numbers like `12`, `-3`, `2.5`; fractions like `3/4`; for exponential and logarithmic equations type `x = 2` or just `2`; for quadratic equations type the solutions separated by semicolons, like `2; -3`, or `no solution`; powers with a caret, like `2^8`. A fraction with the right value that is not fully simplified gets a reminder to simplify.
 
 ## Practising what goes wrong
 

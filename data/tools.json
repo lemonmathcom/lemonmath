@@ -544,8 +544,8 @@
         "vi": "Tạo phiếu bài tập"
       },
       "short": {
-        "en": "Printable maths worksheets with answer keys: choose the topic, level, number range and layout; several versions; PDF or print.",
-        "vi": "Phiếu bài tập in được, kèm đáp án: chọn chủ đề, mức độ, phạm vi số, cách trình bày; nhiều mã đề; tải PDF hoặc in."
+        "en": "Printable maths worksheets with answer keys: questions from the question bank by grade, chapter and lesson, or generated practice; several versions; PDF or print.",
+        "vi": "Phiếu bài tập in được, kèm đáp án: lấy câu từ ngân hàng câu hỏi theo lớp, chương, bài, hoặc bài tự sinh; nhiều mã đề; tải PDF hoặc in."
       },
       "added": "2026-12-01",
       "slug": {
@@ -567,7 +567,18 @@
           "integers",
           "percentages",
           "equations",
-          "pdf"
+          "pdf",
+          "question bank",
+          "by lesson",
+          "multiple choice",
+          "true or false",
+          "short answer",
+          "sequences",
+          "logarithms",
+          "derivatives",
+          "integrals",
+          "grade 11",
+          "grade 12"
         ],
         "vi": [
           "phiếu bài tập",
@@ -583,7 +594,20 @@
           "phần trăm",
           "phương trình",
           "mã đề",
-          "pdf"
+          "pdf",
+          "ngân hàng câu hỏi",
+          "phiếu theo bài",
+          "trắc nghiệm",
+          "đúng sai",
+          "trả lời ngắn",
+          "tự luận",
+          "cấp số cộng",
+          "cấp số nhân",
+          "logarit",
+          "đạo hàm",
+          "tích phân",
+          "lớp 11",
+          "lớp 12"
         ]
       },
       "related": [
@@ -627,7 +651,12 @@
           "quadratic",
           "challenge",
           "timed",
-          "hints"
+          "hints",
+          "sequences",
+          "logarithms",
+          "derivatives",
+          "integrals",
+          "grade 12"
         ],
         "vi": [
           "luyện toán",
@@ -641,7 +670,12 @@
           "thử thách",
           "bấm giờ",
           "gợi ý",
-          "lời giải"
+          "lời giải",
+          "cấp số cộng",
+          "logarit",
+          "đạo hàm",
+          "tích phân",
+          "lớp 12"
         ]
       },
       "related": [
@@ -651,6 +685,80 @@
       "deps": [
         "assets/katex/katex.min.js",
         "assets/tools/exgen.js"
+      ]
+    },
+    {
+      "id": "whiteboard",
+      "cat": "classroom",
+      "icon": "🖊️",
+      "status": "live",
+      "name": {
+        "en": "Whiteboard",
+        "vi": "Bảng viết"
+      },
+      "short": {
+        "en": "A board for the lesson: pen with pressure, dynamic geometry you can drag (measures update), formulas, graphs, pictures, several pages; save, PDF, print.",
+        "vi": "Bảng viết cho tiết học: bút có lực nhấn, dựng hình học kéo được (số đo tự đổi), công thức, đồ thị, chèn ảnh, nhiều trang; lưu, xuất PDF, in."
+      },
+      "added": "2026-12-01",
+      "slug": {
+        "en": "whiteboard",
+        "vi": "bang-viet"
+      },
+      "kw": {
+        "en": [
+          "whiteboard",
+          "online whiteboard",
+          "blackboard",
+          "chalkboard",
+          "interactive whiteboard",
+          "drawing",
+          "pen",
+          "stylus",
+          "annotate",
+          "formula",
+          "coordinate grid",
+          "graph",
+          "projector",
+          "pdf",
+          "dynamic geometry",
+          "construction",
+          "compass",
+          "midpoint",
+          "perpendicular",
+          "angle"
+        ],
+        "vi": [
+          "bảng viết",
+          "bảng trắng",
+          "bảng đen",
+          "bảng tương tác",
+          "bảng điện tử",
+          "vẽ",
+          "bút",
+          "bút cảm ứng",
+          "viết bảng",
+          "công thức",
+          "hệ trục",
+          "đồ thị",
+          "máy chiếu",
+          "ô li",
+          "pdf",
+          "hình học động",
+          "dựng hình",
+          "com-pa",
+          "trung điểm",
+          "đường vuông góc",
+          "đo góc"
+        ]
+      },
+      "related": [
+        "equation-editor",
+        "graph-paper-generator",
+        "classroom-timer"
+      ],
+      "deps": [
+        "assets/tools/expr.js"
       ]
     }
   ]

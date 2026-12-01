@@ -447,18 +447,19 @@ function shell(o) {
   // The drawer (phones, tablets) lists the same groups with small headings.
   const practiceTool = TOOLS && TOOLS.live.filter((t) => t.id === 'math-practice')[0];
   const D = T.navDesc;
-  const item = (dir, text, desc) => '<a href="' + relDir(d, dir) + '"><b>' + esc(text) + '</b><small>' + esc(desc) + '</small></a>';
+  const item = (dir, text, desc, hash) => '<a href="' + relDir(d, dir) + (hash || '') + '"><b>' + esc(text) + '</b><small>' + esc(desc) + '</small></a>';
   const practiceItems = [item(journeyDir(lang), T.jrNav, D.journey), practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '', item(arenaDir(lang), T.arNav, D.arena),
     API_URL ? item(groupsDir(lang), T.grNav, D.groups) : '', item(questionBankDir(lang), questionBankText[lang].title, D.bank)].filter(Boolean);
   const resourceItems = [item(libraryDir(lang), libraryText[lang].nav, D.library), item(formulasDir(lang), T.fcTitle, D.formulas), item(paperDir(lang), T.paper, D.paper), item(offlineDir(lang), T.offlineNav, D.offline)];
-  const group = (label, items) => '<details class="nav-more"><summary>' + esc(label) + '</summary><div class="nav-pop">' + items.join('') + '</div></details>';
+  const group = (label, items, right) => '<details class="nav-more"><summary>' + esc(label) + '</summary><div class="nav-pop' + (right ? ' nav-pop-r' : '') + '">' + items.join('') + '</div></details>';
+  const teach = teachParts(lang);
   const topLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + group(T.navPractice, practiceItems) + group(T.navResources, resourceItems) +
-    (TOOLS ? NL(toolsDir(lang), T.tlTop) : '') + NL(parentsDir(lang), T.parents) + NL(teachersDir(lang), T.teachers);   // "About" stays in the footer
+    (TOOLS ? NL(toolsDir(lang), T.tlTop) : '') + NL(parentsDir(lang), T.parents) + group(T.teachMenuH, teach.map((x) => item(x.dir, x.name, x.desc, x.hash)), true);   // "About" stays in the footer
   const sideHead = (text) => '<p class="side-h">' + esc(text) + '</p>';
   const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') +
     sideHead(T.navPractice) + NL(journeyDir(lang), T.jrNav) + (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) : '') + questionBankLink +
     sideHead(T.navResources) + libraryLink + NL(formulasDir(lang), T.fcTitle) + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
-    sideHead(T.navFor) + NL(parentsDir(lang), T.parents) + NL(teachersDir(lang), T.teachers);
+    sideHead(T.navFor) + NL(parentsDir(lang), T.parents) + teach.map((x) => x.k === 'home' ? NL(x.dir, x.name) : '<a class="side-sub" href="' + relDir(d, x.dir) + x.hash + '">' + esc(x.name) + '</a>').join('');
   // the drawer (phones, tablets held upright): the main menu first, then the lessons of this grade
   const drawerTop = '<div class="side-top"><span>Menu</span><button id="menu-close" class="icon-btn side-close" type="button" aria-label="' + esc(T.closeMenu) + '" hidden>✕</button></div>\n<nav class="side-main" aria-label="' + esc(T.mainNav) + '">' + mainLinks + '</nav>\n';
   const side = (o.side
@@ -886,7 +887,7 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
 
 // a few maths tools on the home page, so they are easy to find (owner's request, 01/12/2026)
 const HOME_TOOLS = ['math-practice', 'graphing-calculator', 'fraction-calculator', 'worksheet-generator', 'variation-table', 'probability-simulator'];
-const TEACH_TOOLS = ['worksheet-generator', 'graph-paper-generator', 'variation-table', 'equation-editor', 'classroom-timer', 'random-name-picker', 'random-group-maker'];
+const TEACH_TOOLS = ['whiteboard', 'worksheet-generator', 'graph-paper-generator', 'variation-table', 'equation-editor', 'classroom-timer', 'random-name-picker', 'random-group-maker'];
 function toolsHome(lang, d) {
   if (!TOOLS || !TOOLS.live.length) return '';
   const T = UI[lang], list = HOME_TOOLS.map((id) => TOOLS.live.find((t) => t.id === id)).filter(Boolean);
@@ -894,10 +895,25 @@ function toolsHome(lang, d) {
     list.map((t) => '<a class="tl-home-tile" href="' + relDir(d, toolDir(lang, t)) + '"><span aria-hidden="true">' + esc(t.icon) + '</span><b>' + esc((t.nameShort || t.name)[lang]) + '</b></a>').join('') +
     '</div><p class="tl-home-all"><a class="btn btn-outline" href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlHomeAll(TOOLS.live.length)) + ' →</a></p></section>\n';
 }
-function toolsChips(lang, d, ids, label) {
+/* The parts of the Maths Teaching Assistant (owner's request, 01/12/2026: the teachers' page and the "Teachers" menu must
+   show its parts). Same list for the top menu, the phone menu and the cards at the top of the page; hash = a place on the page. */
+const TEACH_LIVE = {};   // id of the "run a test live" heading in content/<lang>/teachers.md (filled in main)
+function teachParts(lang) {
+  const P = UI[lang].teachParts, td = teachersDir(lang);
+  return [
+    { k: 'home', icon: '🧑‍🏫', dir: td, hash: '' },
+    { k: 'test', icon: '📝', dir: td, hash: '#tq-app' },
+    LIVE_DB ? { k: 'live', icon: '📲', dir: td, hash: '#' + (TEACH_LIVE[lang] || 'tq-app') } : null,
+    { k: 'scores', icon: '📊', dir: td, hash: '#sc-app' },
+    API_URL ? { k: 'classes', icon: '🏫', dir: classroomDir(lang), hash: '' } : null,
+    { k: 'bank', icon: '🗂️', dir: questionBankDir(lang), hash: '' },
+    TOOLS ? { k: 'tools', icon: '🧰', dir: td, hash: '#teach-tools' } : null
+  ].filter(Boolean).map((x) => Object.assign(x, { name: P[x.k][0], desc: P[x.k][1], badge: P[x.k][2] || '' }));
+}
+function toolsChips(lang, d, ids, label, id) {
   if (!TOOLS) return '';
   const list = ids.map((id) => TOOLS.live.find((t) => t.id === id)).filter(Boolean);
-  return list.length ? '<p class="tl-chips"><b>' + esc(label) + '</b> ' + list.map((t) => '<a href="' + relDir(d, toolDir(lang, t)) + '"><span aria-hidden="true">' + esc(t.icon) + '</span> ' + esc((t.nameShort || t.name)[lang]) + '</a>').join('') + '</p>\n' : '';
+  return list.length ? '<p class="tl-chips"' + (id ? ' id="' + id + '"' : '') + '><b>' + esc(label) + '</b> ' + list.map((t) => '<a href="' + relDir(d, toolDir(lang, t)) + '"><span aria-hidden="true">' + esc(t.icon) + '</span> ' + esc((t.nameShort || t.name)[lang]) + '</a>').join('') + '</p>\n' : '';
 }
 
 function teachersPage(lang, page, questionBank) {
@@ -906,10 +922,11 @@ function teachersPage(lang, page, questionBank) {
   const body = '<article class="lesson about teach"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' +
     (page.meta.subtitle ? '<p class="teach-sub">' + esc(page.meta.subtitle) + '</p>\n' : '') +   // the line under the title (owner's wording, 01/12/2026: "Trợ lý Giảng dạy Toán")
     '<p class="lead">' + esc(page.meta.description) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
-    toolsChips(lang, d, TEACH_TOOLS, T.tlTeach) +
-    // two ways: the test builder below needs no account; "My classes" does
-    (API_URL ? '<section class="cr-ways2" aria-label="' + esc(T.waysH) + '"><div class="tool cr-way1"><h2>' + esc(T.way1H) + '</h2><p>' + esc(T.way1P) + '</p><p><a class="btn" href="#tq-app">' + esc(T.way1Btn) + '</a></p></div>' +
-      '<div class="tool cr-cta"><h2>' + esc(T.crCtaH) + '</h2><p>' + esc(T.crCtaP) + '</p><p><a class="btn btn-outline" href="' + relDir(d, classroomDir(lang)) + '">' + esc(T.crCtaBtn) + '</a></p></div></section>\n' : '') +
+    // the parts of the assistant, each a card that leads to it (the test builder needs no account; "My classes" does)
+    '<section class="teach-parts" aria-labelledby="tp-h"><h2 id="tp-h">' + esc(T.teachPartsH) + '</h2><div class="tp-grid">' +
+      teachParts(lang).filter((x) => x.k !== 'home').map((x) => '<a class="tp-card' + (x.k === 'test' ? ' tp-main' : '') + '" href="' + (x.dir === d ? '' : relDir(d, x.dir)) + (x.hash || (x.dir === d ? '#' : '')) + '"><span class="tp-ic" aria-hidden="true">' + x.icon + '</span><span class="tp-t"><b>' + esc(x.name) + '</b><small>' + esc(x.desc) + '</small>' + (x.badge ? '<em>' + esc(x.badge) + '</em>' : '') + '</span></a>').join('') +
+    '</div></section>\n' +
+    toolsChips(lang, d, TEACH_TOOLS, T.tlTeach, 'teach-tools') +
     '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '" data-site="' + esc(site.name) + '"' +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang)).replace(/^https?:\/\//, '').replace(/\/$/, '')) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
@@ -1062,7 +1079,7 @@ function toolPage(lang, t) {
     '<header class="tl-head"><span class="tl-ico" aria-hidden="true">' + esc(t.icon) + '</span><div><h1>' + esc(t.name[lang]) + '</h1><p class="lead">' + esc(t.short[lang]) + '</p></div>' +
     '<button type="button" id="tl-fav" class="btn btn-outline tl-favbtn" aria-pressed="false" data-on="' + esc(T.tlFavOn) + '" data-off="' + esc(T.tlFavAdd) + '" hidden>☆ ' + esc(T.tlFavAdd) + '</button></header>\n' +
     '<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
-    '<section id="tl-app" class="tl-app" data-tool="' + t.id + '" aria-label="' + esc(t.name[lang]) + '" hidden></section>\n' +
+    '<section id="tl-app" class="tl-app" data-tool="' + t.id + '"' + (t.id === 'worksheet-generator' ? ' data-bank="' + relDir(d, teachersDir(lang)) + 'bank/"' : '') + ' aria-label="' + esc(t.name[lang]) + '" hidden></section>\n' +   // the worksheet takes its questions from the test builder's bank
     (guide ? '<div class="prose tl-guide">\n' + resolveLinks(guide.rendered.html, d, lang, guideRel) + '\n</div>\n' : '') +
     (related.length ? '<section class="tl-sec tl-related"><h2>' + esc(T.tlRelated) + '</h2><div class="tl-grid">' + related.map((x) => toolCard(lang, d, x)).join('') + '</div>' +
       '<p><a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlAllLink) + ' →</a></p></section>\n' : '') +
@@ -1155,6 +1172,18 @@ function copyAssets() {
   // jsPDF + html2canvas-pro (both MIT): the teacher's "Download PDF" of a test (assets/paper.js loads them only when asked)
   vendor('jspdf', [['dist/jspdf.umd.min.js', 'jspdf.umd.min.js'], ['LICENSE', 'LICENSE-jspdf.txt']], 'pdf');
   vendor('html2canvas-pro', [['dist/html2canvas-pro.min.js', 'html2canvas-pro.min.js'], ['LICENSE', 'LICENSE-html2canvas-pro.txt']], 'pdf');
+  // Whiteboard: Fabric.js (objects, selection, zoom; MIT) and perfect-freehand (pen strokes with pressure; MIT).
+  // perfect-freehand ships only as a module, so it is wrapped here into one global, window.PerfectFreehand.
+  vendor('fabric', [['dist/index.min.js', 'fabric.min.js'], ['LICENSE', 'LICENSE.txt']], 'fabric');
+  vendor('perfect-freehand', [['LICENSE', 'LICENSE.txt']], 'freehand');
+  (() => {
+    const src = path.join(ROOT, 'node_modules', 'perfect-freehand', 'dist', 'cjs', 'index.js');
+    if (!fs.existsSync(src)) { fail('thiếu perfect-freehand/dist/cjs/index.js'); return; }
+    const code = fs.readFileSync(src, 'utf8').replace(/\n\/\/# sourceMappingURL=.*$/m, '');
+    if (/\brequire\(/.test(code)) { fail('perfect-freehand cần thư viện khác, không bọc được'); return; }
+    fs.writeFileSync(path.join(OUT, 'assets', 'vendor', 'freehand', 'perfect-freehand.js'),
+      '/* perfect-freehand ' + require(path.join(ROOT, 'node_modules', 'perfect-freehand', 'package.json')).version + ' (MIT, Steve Ruiz), wrapped by Lemonmath */\n(function () {\nvar exports = {};\n' + code + '\nwindow.PerfectFreehand = exports;\n})();\n');
+  })();
 
   // Site fonts (Nunito for text, Baloo 2 for headings): Latin + Vietnamese only, self-hosted.
   const fdest = path.join(OUT, 'assets', 'fonts');
@@ -1417,6 +1446,7 @@ async function main() {
   LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); contact[l] = loadPage(l, 'contact'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
   const examsIntro = {};
   LANGS.forEach((l) => { examsIntro[l] = loadPage(l, 'exams'); });
+  LANGS.forEach((l) => { const m = teach[l] && /<h2 id="([^"]+)"[^>]*>[^<]*(trực tiếp|live)/i.exec(teach[l].rendered.html); TEACH_LIVE[l] = m ? m[1] : 'tq-app'; });
   if (errors.length) report();
 
   fs.rmSync(OUT, { recursive: true, force: true });

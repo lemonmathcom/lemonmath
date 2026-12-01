@@ -32,9 +32,13 @@ Khai báo đúng phiên bản trong `package.json`; `copyAssets` trong build.js 
 | --- | --- | --- | --- |
 | JSXGraph | 1.14.3 | MIT / LGPL | Đồ thị tương tác trong bài, Vẽ đồ thị hàm số |
 | MathLive | 0.111.4 | MIT | Soạn công thức toán, bàn phím toán của ô "Tự kiểm tra" |
-| MathJax | 4.1.3 (+ font newcm) | Apache-2.0 | Soạn công thức toán: vẽ ảnh SVG/PNG |
+| MathJax | 4.1.3 (+ font newcm) | Apache-2.0 | Soạn công thức toán: vẽ ảnh SVG/PNG; Bảng viết, Bảng biến thiên: vẽ công thức |
+| Fabric.js | 7.4.0 | MIT | Bảng viết: đối tượng, chọn, kéo, phóng to, lưu JSON (dist/index.min.js → vendor/fabric/) |
+| perfect-freehand | 1.2.3 | MIT | Bảng viết: nét bút có lực nhấn. Chỉ có bản CommonJS, build.js bọc thành `window.PerfectFreehand` (vendor/freehand/) |
 
 MathJax nạp từng phần (`startup.js` + `input/tex` + `output/svg`), không dùng bản gộp `tex-svg.js`: bản gộp luôn tải bộ đọc thành tiếng (speech worker) và treo khi file đó không có.
+
+Fabric khai báo `canvas` và `jsdom` là phụ thuộc tuỳ chọn (chỉ để chạy Fabric trong Node): `npm ci` cài bản dựng sẵn, bước dựng web không dùng tới. Fabric 7: đối tượng đang chạy có `type` chữ thường (`path`, `i-text`), bản lưu JSON thì `Path`, `IText`; trong trình duyệt so bằng `instanceof`, gốc toạ độ mặc định là tâm. Bảng viết lưu ảnh một lần trong `imgs`, đối tượng trỏ `lmimg:<id>`; file mở vào qua `cleanBoard` (chỉ nhận loại đối tượng bảng tự tạo, không nhận ảnh/mẫu tô trỏ ra ngoài).
 
 Giấy kẻ ô viết PDF bằng tay (assets/tools/graph-paper-generator.js, hàm pdf): nét kẻ vector, số dùng font Helvetica/Symbol có sẵn trong mọi trình đọc PDF; chữ font đó không có (tiếng Việt) được chèn thành ảnh JPEG nhỏ vẽ từ canvas. Máy tính phân số vẽ công thức bằng KaTeX (`deps`: assets/katex/katex.min.js, file được chép lúc build).
 
@@ -67,8 +71,8 @@ Lời giải chi tiết…
 
 ## Kiểm thử (phải chạy thật trước khi báo xong)
 
-- `node --test tools/test/tools-core.test.js tools/test/expr.test.js tools/test/graph-paper.test.js tools/test/fraction.test.js` (hoặc `node --test tools/test/*.test.js`): thuật toán (ngẫu nhiên công bằng, chia nhóm, đọc danh sách lớp, CSV, đồng hồ; bộ đọc biểu thức, tiệm cận, nghiệm, so tương đương, LaTeX; dựng giấy kẻ, tệp PDF; phân số, ƯCLN, BCNN, số thập phân tuần hoàn). 55 phép thử.
-- `npm run build`, rồi `python3 -m http.server 8123 --directory dist` và `python3 tools/test/tools-e2e.py http://localhost:8123 --shots <thư mục>` (tiện ích lớp học) và `python3 tools/test/math-e2e.py http://localhost:8123 --shots <thư mục>` (đồ thị trong bài, Vẽ đồ thị, Soạn công thức, Tự kiểm tra, không tải gì từ trang khác): mở trang thật bằng Chrome, bấm thử từng chức năng, đo tràn ngang trên điện thoại, chụp màn hình sáng/tối. Cần Python Playwright và Chrome (không chạy trên GitHub Actions).
+- `node --test tools/test/tools-core.test.js tools/test/expr.test.js tools/test/graph-paper.test.js tools/test/fraction.test.js` (hoặc `node --test tools/test/*.test.js`; Node 22 không nhận tên thư mục): thuật toán (ngẫu nhiên công bằng, chia nhóm, đọc danh sách lớp, CSV, đồng hồ; bộ đọc biểu thức, tiệm cận, nghiệm, so tương đương, LaTeX; dựng giấy kẻ, tệp PDF; phân số, ƯCLN, BCNN, số thập phân tuần hoàn; bảng viết: hình, tẩy, lưới, hệ trục, hình học động, kiểm file mở vào). 83 phép thử.
+- `npm run build`, rồi `python3 -m http.server 8123 --directory dist` và `python3 tools/test/tools-e2e.py http://localhost:8123 --shots <thư mục>` (tiện ích lớp học) và `python3 tools/test/math-e2e.py http://localhost:8123 --shots <thư mục>` (đồ thị trong bài, Vẽ đồ thị, Soạn công thức, Tự kiểm tra, không tải gì từ trang khác) và `python3 tools/test/whiteboard-e2e.py http://localhost:8123 --shots <thư mục>` (Bảng viết: bút chuột, bút cảm ứng có lực nhấn và ngón tay qua CDP, chụm hai ngón, hình, chữ tiếng Việt, tẩy, công thức, hệ trục, ảnh, đổi nền, trang, tải lại trang, file .json, PNG, PDF, toàn màn hình, điện thoại, hộp Hình học: dựng, kéo, số đo, xoá kéo theo, đổi tên, tải lại): mở trang thật bằng Chrome, bấm thử từng chức năng, đo tràn ngang trên điện thoại, chụp màn hình sáng/tối. Cần Python Playwright và Chrome (không chạy trên GitHub Actions).
 - `node tools/check.js --all` để chắc không ảnh hưởng bài học.
 
 ## Tiến độ
@@ -80,13 +84,14 @@ Lời giải chi tiết…
 | 1B Nhanh | Soạn công thức toán (MathLive + MathJax: LaTeX, MathML cho Word, ảnh SVG/PNG) | Xong, đăng 01/12/2026 |
 | 1B Nhanh | Giấy kẻ ô, hệ trục (7 loại giấy, A4/A5/Letter, in, PDF viết tay nét vector, SVG, PNG) | Xong, đăng 01/12/2026 |
 | 1B Nhanh | Máy tính phân số (tính, rút gọn, quy đồng, so sánh, hỗn số, thập phân; lời giải từng bước, BigInt) | Xong, đăng 01/12/2026 |
-| 1C Bộ máy bài tập | Exercise Generator dùng chung; Worksheet Generator; Math Practice (Answer Validator đã có: `LMX.equivalent`) | Chưa làm |
+| 1C Bộ máy bài tập | Bộ sinh bài tập dùng chung (assets/tools/exgen.js, 17 chủ đề từ lớp 1 đến lớp 12, 3 mức; 02/12/2026 thêm lớp 11: cấp số cộng/nhân `seq`, logarit `log`, phương trình mũ/logarit `expeq`, đạo hàm `deriv`; lớp 12: GTLN/GTNN trên đoạn `ext`, tích phân `integ`, theo phản hồi của chủ dự án "chưa thấy có 11, 12"; đáp án kiểm lại độc lập trong exgen.test.js); Tạo phiếu bài tập (nhiều mã đề, trang đáp án, PDF, in); Luyện toán (3 chế độ, gợi ý, lời giải, dạng hay sai) | Xong, đăng 01/12/2026 |
+| 1C Bộ máy bài tập | Tạo phiếu bài tập lấy câu từ **ngân hàng câu hỏi** (chủ dự án yêu cầu 01/12/2026: "khai thác và các thư mục con lựa chọn giống tạo đề"): ô "Lấy câu hỏi từ" Ngân hàng câu hỏi (mặc định) / Bài tự sinh. Đọc đúng các file của công cụ Tạo đề (`<trang giáo viên>/bank/index.json`, `<lớp>.json`, `nh/<lớp>.json`, `nh/<lớp>-<chương>.json`; đường dẫn ở `data-bank` của #tl-app, do toolPage trong build.js ghi); cây lớp → chương → bài có số câu; số câu từng dạng (nhiều lựa chọn, đúng sai, trả lời ngắn, tự luận, cạnh mỗi dạng có số câu đang có); lọc mức NB/TH/VD/VDC; phiếu chia phần I–IV như đề kiểm tra; 2–4 mã đề cùng câu, đảo thứ tự câu và phương án; trang đáp án có mức độ, "Bài học:", "Câu hỏi trích từ:" (giữ tên trường, tác giả), tuỳ chọn kèm lời giải. Phần thuần (merge, pool, pick, answerOf) kiểm thử ở tools/test/worksheet-bank.test.js; trình duyệt ở math-e2e.py | Xong, đăng 02/12/2026 |
 | 1D Nâng cao | Vẽ đồ thị hàm số (JSXGraph, thanh trượt, nghiệm và giao điểm, bảng giá trị, lưu ảnh) | Xong, đăng 01/12/2026 |
 | 1D Nâng cao | Mô phỏng xác suất (5 thí nghiệm, tới 10 000 lần/lượt, tối đa 100 000; bảng tần số, biểu đồ cột và đường hội tụ thang log, CSV, câu hỏi khám phá) | Xong, đăng 01/12/2026 |
 | 1D Nâng cao | Bảng biến thiên, bảng xét dấu (soạn tay; dòng dấu, dòng biến thiên, mũi tên tự vẽ, ‖ không xác định; 6 mẫu; MathJax; chép ảnh vào Word, PNG, SVG, PDF, in). Chế độ tự phân tích hàm số: chưa làm, theo yêu cầu gốc chỉ làm khi có bộ máy tính đáng tin | Xong, đăng 01/12/2026 |
-| 1D Nâng cao | Bảng viết | Chưa làm |
+| 1D Nâng cao | Bảng viết (assets/tools/whiteboard.js): bút có lực nhấn (perfect-freehand), bút dạ quang, tẩy cả nét, 6 hình (Shift, Alt, nét đứt, tô), chữ, công thức (MathJax → ảnh PNG), hệ trục có tối đa 3 đồ thị (expr.js), ảnh (chọn file, dán, kéo thả), nhiều trang, nền trắng/bảng xanh/bảng đen × ô vuông/chấm/ô li/dòng kẻ (màu tự đổi theo nền), phóng to/kéo (lăn chuột, Space, hai ngón tay; có bút cảm ứng thì ngón tay chỉ kéo bảng), hoàn tác, toàn màn hình, tự lưu trên máy, lưu/mở file .json, PNG, PDF, in. Hộp **Hình học** (chủ dự án yêu cầu 01/12/2026: lấy cái đơn giản, tập trung vào toán của phần mềm hình học động): điểm (tự đặt tên, giao điểm, điểm trên đường, bắt vào góc ô), đoạn, đường thẳng, tia, đường tròn, đa giác, trung điểm, vuông góc, song song, phân giác, đo độ dài/góc/diện tích (đơn vị = cạnh một ô); kéo điểm bằng công cụ Chọn, mọi thứ dựng từ nó đổi theo; xoá kéo theo phần phụ thuộc; đổi tên điểm, kéo chữ số đo. Mô hình ở `geo` của từng trang (danh sách đối tượng theo thứ tự dựng; màu là `ci`, KHÔNG dùng `c` vì `c` là tâm đường tròn), tính bằng `geoCompute` (phần thuần, kiểm thử), vẽ dưới nét bút trong `before:render` | Xong, đăng 02/12/2026 |
 | Trong bài học | Đồ thị tương tác tải lười + `slider:`; khối Tự kiểm tra `:::answer` (MathLive) | Xong, đăng 01/12/2026 |
 | Trong bài học | Đợt 2 (01/12/2026, nhánh `tien-ich`): `slider:` ở g8/linear-functions-graphs, g11/trig-function-graphs, g11/exp-log-functions, g12/monotonicity-extrema, g12/asymptotes; `:::answer` ở g11/differentiation-rules (3), g11/logarithms (2), g11/exp-log-equations (2), g12/definite-integrals (2) | Xong, đăng 01/12/2026 |
 | Trong bài học | Thêm nữa ở các lớp khác; bảng nháp nhỏ khi làm bài | Chưa làm |
 
-Ngày hiệu lực hai trang Bảo mật: 01/12/2026 (đã thêm Vẽ đồ thị, Soạn công thức).
+Ngày hiệu lực hai trang Bảo mật: 01/12/2026 (đã thêm Vẽ đồ thị, Soạn công thức, Bảng viết).

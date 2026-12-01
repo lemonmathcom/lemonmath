@@ -1,21 +1,34 @@
 ---
 title: Free Printable Maths Worksheet Generator with Answers
-description: Make maths worksheets for grades 1 to 10: the four operations, decimals, fractions, integers, powers, percentages and equations. Choose the level, number of questions and range, several versions and an answer key; download a PDF or print.
+description: Printable maths worksheets with answers and explanations: questions from the bank by grade, chapter, lesson and level, or generated practice. Versions, PDF.
 ---
 
 ## How to use it
 
-1. Pick a **grade** so the topic list only shows topics for that grade, then choose the **topic**, **question type** and **level**.
-2. Choose the number of questions, columns and working space. For adding and subtracting whole numbers or integers, also set **numbers up to**.
-3. Type a title, and choose whether to add a **Name, Class and Date** line and an **answer page**. The worksheet itself can be in English or Vietnamese.
-4. Check each A4 page in the preview, then press **Download PDF** or **Print**. With an answer page you can print the test and answers, or the test only.
+The worksheet takes its questions from one of two places, chosen under **Take the questions from**:
 
-For different questions press **New questions**. Every set has a **code**: type the same code again to make exactly the same worksheet, handy when another class needs copies. Set **versions** to 2–4 for equivalent versions (same types and level, different numbers) for students sitting side by side.
+- **Question bank**: questions with answers and explanations from Lemonmath's lessons and question bank, the same source as the test builder.
+- **Generated practice**: practice made by the computer for a topic, from grade 1 to grade 12 (the four operations, fractions, decimals, integers, powers, percentages, linear and quadratic equations; grade 11: arithmetic and geometric sequences, logarithms, exponential and logarithmic equations, derivatives; grade 12: maximum and minimum on an interval, definite integrals), which never runs out.
+
+With the **question bank**:
+
+1. Pick a **grade** (or an exam track). The **chapters and lessons** tree appears: tick a whole chapter or single lessons; the number in brackets is how many questions there are.
+2. Type **how many questions of each kind**: multiple choice, true or false, short answer, written answer. Next to each kind you see how many the chosen lessons have. Untick the **levels** you do not want.
+3. The worksheet is split into parts like a test. Short and written answers get working space (set it with **Working space**).
+4. The **answer page** gives each answer, its level, the lessons, and the test or document each question was taken from. Tick **Answers with explanations** for a worked solution to every question.
+
+With **generated practice**: pick a **grade** so the topic list only shows topics for that grade, then the **topic**, **question type**, **level**, number of questions and columns; for adding and subtracting whole numbers or integers, also set **numbers up to**. Generated worksheets can be in English or Vietnamese.
+
+Either way, check each A4 page in the preview, then press **Download PDF** or **Print** (test and answers, or the test only).
+
+For different questions press **New questions**. Every set has a **code**: type the same code again to make exactly the same worksheet, handy when another class needs copies. Set **versions** to 2–4 for students sitting side by side: generated worksheets get equivalent versions (same types and level, different numbers); question-bank worksheets keep the same questions in another order, with the options shuffled.
 
 Your last settings are kept on this device.
 
 ## Can I trust the questions?
 
-Every answer is worked out with exact arithmetic (fractions and decimals are exact to the last digit, never rounded), so there are no broken questions or wrong answers. There is never a division by $0$, whole-number divisions always come out exactly, whole-number subtractions never go below zero, and quadratic equations at the easy and medium levels always have nice solutions. Questions on one sheet are all different when the range allows; if the range is too narrow (say 60 times-table questions), the page tells you how many repeat.
+Questions from the bank all come with their answer and explanation, and a level following Vietnam's 2018 curriculum; the answer page says which test or document each one comes from, with the school and author names kept.
+
+In generated practice, every answer is worked out with exact arithmetic (fractions and decimals are exact to the last digit, never rounded), so there are no broken questions or wrong answers. There is never a division by $0$, whole-number divisions always come out exactly, whole-number subtractions never go below zero, and quadratic equations at the easy and medium levels always have nice solutions. Questions on one sheet are all different when the range allows; if the range is too narrow (say 60 times-table questions), the page tells you how many repeat. In grades 11 and 12, the solution of a logarithmic equation always meets its condition, and the working for a maximum or minimum always compares the turning points inside the interval with both ends.
 
 For practice on screen with every answer marked, use **Math Practice**: it shares the same question generator.
