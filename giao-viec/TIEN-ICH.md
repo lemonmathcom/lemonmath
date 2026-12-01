@@ -67,7 +67,7 @@ Lời giải chi tiết…
 
 ## Kiểm thử (phải chạy thật trước khi báo xong)
 
-- `node --test tools/test/tools-core.test.js tools/test/expr.test.js tools/test/graph-paper.test.js tools/test/fraction.test.js` (hoặc `node --test tools/test/`): thuật toán (ngẫu nhiên công bằng, chia nhóm, đọc danh sách lớp, CSV, đồng hồ; bộ đọc biểu thức, tiệm cận, nghiệm, so tương đương, LaTeX; dựng giấy kẻ, tệp PDF; phân số, ƯCLN, BCNN, số thập phân tuần hoàn). 43 phép thử.
+- `node --test tools/test/tools-core.test.js tools/test/expr.test.js tools/test/graph-paper.test.js tools/test/fraction.test.js` (hoặc `node --test tools/test/*.test.js`): thuật toán (ngẫu nhiên công bằng, chia nhóm, đọc danh sách lớp, CSV, đồng hồ; bộ đọc biểu thức, tiệm cận, nghiệm, so tương đương, LaTeX; dựng giấy kẻ, tệp PDF; phân số, ƯCLN, BCNN, số thập phân tuần hoàn). 43 phép thử.
 - `npm run build`, rồi `python3 -m http.server 8123 --directory dist` và `python3 tools/test/tools-e2e.py http://localhost:8123 --shots <thư mục>` (tiện ích lớp học) và `python3 tools/test/math-e2e.py http://localhost:8123 --shots <thư mục>` (đồ thị trong bài, Vẽ đồ thị, Soạn công thức, Tự kiểm tra, không tải gì từ trang khác): mở trang thật bằng Chrome, bấm thử từng chức năng, đo tràn ngang trên điện thoại, chụp màn hình sáng/tối. Cần Python Playwright và Chrome (không chạy trên GitHub Actions).
 - `node tools/check.js --all` để chắc không ảnh hưởng bài học.
 
@@ -78,13 +78,13 @@ Lời giải chi tiết…
 | 1A Nền tảng | Sổ đăng kí, trang trung tâm (tìm kiếm, lọc, yêu thích, dùng gần đây), trang tiện ích, core.js, tools.css, song ngữ, lưu trên máy, kiểm thử | Xong, đăng 01/12/2026 |
 | 1B Nhanh | Đồng hồ bấm giờ, Gọi tên ngẫu nhiên, Chia nhóm ngẫu nhiên | Xong, đăng 01/12/2026 |
 | 1B Nhanh | Soạn công thức toán (MathLive + MathJax: LaTeX, MathML cho Word, ảnh SVG/PNG) | Xong, đăng 01/12/2026 |
-| 1B Nhanh | Giấy kẻ ô, hệ trục (7 loại giấy, A4/A5/Letter, in, PDF viết tay nét vector, SVG, PNG) | Xong 01/12/2026 trên nhánh `tien-ich`, chờ duyệt |
-| 1B Nhanh | Máy tính phân số (tính, rút gọn, quy đồng, so sánh, hỗn số, thập phân; lời giải từng bước, BigInt) | Xong 01/12/2026 trên nhánh `tien-ich`, chờ duyệt |
+| 1B Nhanh | Giấy kẻ ô, hệ trục (7 loại giấy, A4/A5/Letter, in, PDF viết tay nét vector, SVG, PNG) | Xong, đăng 01/12/2026 |
+| 1B Nhanh | Máy tính phân số (tính, rút gọn, quy đồng, so sánh, hỗn số, thập phân; lời giải từng bước, BigInt) | Xong, đăng 01/12/2026 |
 | 1C Bộ máy bài tập | Exercise Generator dùng chung; Worksheet Generator; Math Practice (Answer Validator đã có: `LMX.equivalent`) | Chưa làm |
 | 1D Nâng cao | Vẽ đồ thị hàm số (JSXGraph, thanh trượt, nghiệm và giao điểm, bảng giá trị, lưu ảnh) | Xong, đăng 01/12/2026 |
 | 1D Nâng cao | Mô phỏng xác suất; Bảng biến thiên, bảng xét dấu; Bảng viết | Chưa làm |
 | Trong bài học | Đồ thị tương tác tải lười + `slider:`; khối Tự kiểm tra `:::answer` (MathLive) | Xong, đăng 01/12/2026 |
-| Trong bài học | Đợt 2 (01/12/2026, nhánh `tien-ich`): `slider:` ở g8/linear-functions-graphs, g11/trig-function-graphs, g11/exp-log-functions, g12/monotonicity-extrema, g12/asymptotes; `:::answer` ở g11/differentiation-rules (3), g11/logarithms (2), g11/exp-log-equations (2), g12/definite-integrals (2) | Xong, chờ duyệt |
+| Trong bài học | Đợt 2 (01/12/2026, nhánh `tien-ich`): `slider:` ở g8/linear-functions-graphs, g11/trig-function-graphs, g11/exp-log-functions, g12/monotonicity-extrema, g12/asymptotes; `:::answer` ở g11/differentiation-rules (3), g11/logarithms (2), g11/exp-log-equations (2), g12/definite-integrals (2) | Xong, đăng 01/12/2026 |
 | Trong bài học | Thêm nữa ở các lớp khác; bảng nháp nhỏ khi làm bài | Chưa làm |
 
 Ngày hiệu lực hai trang Bảo mật: 01/12/2026 (đã thêm Vẽ đồ thị, Soạn công thức).
