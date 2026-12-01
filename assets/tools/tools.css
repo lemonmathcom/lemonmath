@@ -239,3 +239,28 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .gp-paper { margin: 0 auto; background: #fff; border-radius: 2px; box-shadow: 0 1px 3px rgba(0, 0, 0, .2), 0 6px 18px rgba(0, 0, 0, .12); }
 .gp-paper svg { display: block; width: 100%; height: 100%; }
 .gp-view .tl-help { text-align: center; }
+
+/* Fraction Calculator */
+.fc-modes { margin: 0 0 12px; }
+.fc-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 12px; }
+.fc-f { display: flex; flex-direction: column; gap: 4px; font-weight: 700; font-size: .95rem; }
+.fc-f[hidden] { display: none; }
+.tl-page .fc-f input[type="text"] { width: 11em; font: 700 1.25rem var(--font); letter-spacing: .02em; }
+.tl-page .fc-opf select { font-size: 1.25rem; padding: 6px 10px; }
+.fc-ex { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .6em 0 0; color: var(--muted); font-size: .95rem; }
+.fc-exb { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: 700 .92rem var(--font); cursor: pointer; }
+.fc-out { display: grid; gap: 12px; margin: 12px 0 0; }
+.fc-out .tl-panel + .tl-panel { margin-top: 0; }
+.fc-ans { font-size: 1.35rem; overflow-x: auto; }
+.fc-ans .katex-display { margin: .3em 0; text-align: left; } .fc-ans .katex-display > .katex { text-align: left; }
+.fc-steps { margin: 0; padding-left: 1.4em; }
+.fc-steps li { margin: 0 0 .9em; } .fc-steps li p { margin: 0 0 .3em; }
+.fc-m { overflow-x: auto; overflow-y: hidden; }
+.fc-m .katex-display { margin: .25em 0; text-align: left; } .fc-m .katex-display > .katex { text-align: left; }
+.fc-pics { display: flex; flex-wrap: wrap; gap: 14px 28px; margin: 10px 0 0; }
+.fc-fig { margin: 0; text-align: center; }
+.fc-figs { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.fc-pie { width: 92px; height: 92px; } .fc-bar { width: 220px; height: 30px; }
+.fc-figs.fc-k-bar { flex-direction: column; }
+.fc-fig figcaption { margin: 4px 0 0; font-size: 1.1rem; }
+@media (max-width: 520px) { .tl-page .fc-f input[type="text"] { width: 9.5em; } .fc-bar { width: 180px; } }

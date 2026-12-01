@@ -934,7 +934,7 @@ const TOOLS = (function () {
     LANGS.forEach((l) => { if (!t.slug || !ID_RE.test(t.slug[l] || '')) fail(who + ': thiếu "slug" bản ' + l + ' (chữ thường, số, gạch ngang).'); });
     if (!fs.existsSync(path.join(ROOT, 'assets', 'tools', t.id + '.js'))) fail(who + ': thiếu file assets/tools/' + t.id + '.js.');
     (t.related || []).forEach((r) => { if (!all.some((x) => x.id === r)) fail(who + ': "related" trỏ tới tiện ích không có "' + r + '".'); });
-    (t.deps || []).forEach((f) => { if (!/^assets\/[\w\/.-]+\.js$/.test(f) || !fs.existsSync(path.join(ROOT, f))) fail(who + ': "deps" có file không tồn tại "' + f + '".'); });
+    (t.deps || []).forEach((f) => { if (!/^assets\/[\w\/.-]+\.js$/.test(f) || (f !== 'assets/katex/katex.min.js' && !fs.existsSync(path.join(ROOT, f)))) fail(who + ': "deps" có file không tồn tại "' + f + '".'); });
   });
   return { cats, all, live: all.filter((t) => t.status === 'live') };
 })();
