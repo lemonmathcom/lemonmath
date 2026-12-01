@@ -529,6 +529,125 @@
         "graphing-calculator",
         "equation-editor"
       ]
+    },
+    {
+      "id": "worksheet-generator",
+      "cat": "teach",
+      "icon": "🧾",
+      "status": "live",
+      "name": {
+        "en": "Worksheet Generator",
+        "vi": "Tạo phiếu bài tập"
+      },
+      "short": {
+        "en": "Printable maths worksheets with answer keys: choose the topic, level, number range and layout; several versions; PDF or print.",
+        "vi": "Phiếu bài tập in được, kèm đáp án: chọn chủ đề, mức độ, phạm vi số, cách trình bày; nhiều mã đề; tải PDF hoặc in."
+      },
+      "added": "2026-12-01",
+      "slug": {
+        "en": "worksheet-generator",
+        "vi": "tao-phieu-bai-tap"
+      },
+      "kw": {
+        "en": [
+          "worksheet",
+          "printable",
+          "maths worksheet",
+          "answer key",
+          "addition",
+          "subtraction",
+          "multiplication",
+          "division",
+          "fractions",
+          "decimals",
+          "integers",
+          "percentages",
+          "equations",
+          "pdf"
+        ],
+        "vi": [
+          "phiếu bài tập",
+          "phiếu học tập",
+          "đề luyện tập",
+          "in",
+          "đáp án",
+          "cộng trừ",
+          "nhân chia",
+          "phân số",
+          "số thập phân",
+          "số nguyên",
+          "phần trăm",
+          "phương trình",
+          "mã đề",
+          "pdf"
+        ]
+      },
+      "related": [
+        "math-practice",
+        "graph-paper-generator"
+      ],
+      "deps": [
+        "assets/katex/katex.min.js",
+        "assets/paper.js",
+        "assets/tools/exgen.js"
+      ]
+    },
+    {
+      "id": "math-practice",
+      "cat": "practice",
+      "icon": "🎯",
+      "status": "live",
+      "name": {
+        "en": "Math Practice",
+        "vi": "Luyện toán"
+      },
+      "short": {
+        "en": "Endless practice with instant marking, hints and step-by-step explanations, a 3-minute challenge, and a list of the types you get wrong.",
+        "vi": "Luyện toán không giới hạn: chấm ngay, có gợi ý và lời giải từng bước, thử thách 3 phút, nhắc lại dạng hay sai."
+      },
+      "added": "2026-12-01",
+      "slug": {
+        "en": "math-practice",
+        "vi": "luyen-toan"
+      },
+      "kw": {
+        "en": [
+          "practice",
+          "maths practice",
+          "drill",
+          "mental maths",
+          "fractions",
+          "decimals",
+          "integers",
+          "equations",
+          "quadratic",
+          "challenge",
+          "timed",
+          "hints"
+        ],
+        "vi": [
+          "luyện toán",
+          "luyện tập",
+          "tính nhẩm",
+          "phân số",
+          "số thập phân",
+          "số nguyên",
+          "phương trình",
+          "phương trình bậc hai",
+          "thử thách",
+          "bấm giờ",
+          "gợi ý",
+          "lời giải"
+        ]
+      },
+      "related": [
+        "worksheet-generator",
+        "fraction-calculator"
+      ],
+      "deps": [
+        "assets/katex/katex.min.js",
+        "assets/tools/exgen.js"
+      ]
     }
   ]
 }
