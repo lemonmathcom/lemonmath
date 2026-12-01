@@ -437,14 +437,28 @@ function shell(o) {
 
   const switchLink = '<a class="lang-btn" href="' + relDir(d, o.altDir) + '" hreflang="' + altLang + '" lang="' + altLang + '" data-lang="' + altLang + '" title="' + esc(T.switchTitle) + '">' + icon('globe', 18) + '<span>' + LANG[altLang].name + '</span><b class="lang-short" aria-hidden="true">' + altLang.toUpperCase() + '</b></a>';
 
-  // the top menu shows the main places and keeps the rest under "More"; the drawer (phones, tablets) lists everything
+  // the top menu shows the main places and keeps the rest under "More"; the drawer (phones, tablets) lists everything.
+  // The maths tools sit in the top menu itself (owner's request, 01/12/2026: under "More" they were hard to find).
   const NL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
   const questionBankLink = NL(questionBankDir(lang), questionBankText[lang].title);
-  const more = [questionBankLink, TOOLS ? NL(toolsDir(lang), T.tlNav) : '', NL(paperDir(lang), T.paper), NL(offlineDir(lang), T.offlineNav), API_URL ? NL(groupsDir(lang), T.grNav) : '', NL(formulasDir(lang), T.fcTitle)].filter(Boolean);
   const libraryLink = NL(libraryDir(lang), libraryText[lang].nav);
-  const topLinks = NL(homeDir(lang), T.allGrades, '#grades') + libraryLink + NL(examsDir(lang), T.examsNav) + NL(arenaDir(lang), T.arNav) + NL(parentsDir(lang), T.parents) + NL(teachersDir(lang), T.teachers) + NL(journeyDir(lang), T.jrNav) +
-    '<details class="nav-more"><summary>' + esc(T.navMore) + '</summary><div class="nav-pop">' + more.join('') + '</div></details>';   // "About" stays in the footer
-  const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + libraryLink + questionBankLink + NL(examsDir(lang), T.examsNav) + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) : '') + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) + NL(parentsDir(lang), T.parents) + NL(teachersDir(lang), T.teachers) + NL(journeyDir(lang), T.jrNav);
+  // The top menu is grouped by what people want to do, each group with a plain name (owner's request, 01/12/2026: no "More",
+  // and the maths tools must be easy to find): Grades · Exams · Practice ▾ · Resources ▾ · Tools · Parents · Teachers.
+  // The drawer (phones, tablets) lists the same groups with small headings.
+  const practiceTool = TOOLS && TOOLS.live.filter((t) => t.id === 'math-practice')[0];
+  const D = T.navDesc;
+  const item = (dir, text, desc) => '<a href="' + relDir(d, dir) + '"><b>' + esc(text) + '</b><small>' + esc(desc) + '</small></a>';
+  const practiceItems = [item(journeyDir(lang), T.jrNav, D.journey), practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '', item(arenaDir(lang), T.arNav, D.arena),
+    API_URL ? item(groupsDir(lang), T.grNav, D.groups) : '', item(questionBankDir(lang), questionBankText[lang].title, D.bank)].filter(Boolean);
+  const resourceItems = [item(libraryDir(lang), libraryText[lang].nav, D.library), item(formulasDir(lang), T.fcTitle, D.formulas), item(paperDir(lang), T.paper, D.paper), item(offlineDir(lang), T.offlineNav, D.offline)];
+  const group = (label, items) => '<details class="nav-more"><summary>' + esc(label) + '</summary><div class="nav-pop">' + items.join('') + '</div></details>';
+  const topLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + group(T.navPractice, practiceItems) + group(T.navResources, resourceItems) +
+    (TOOLS ? NL(toolsDir(lang), T.tlTop) : '') + NL(parentsDir(lang), T.parents) + NL(teachersDir(lang), T.teachers);   // "About" stays in the footer
+  const sideHead = (text) => '<p class="side-h">' + esc(text) + '</p>';
+  const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') +
+    sideHead(T.navPractice) + NL(journeyDir(lang), T.jrNav) + (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) : '') + questionBankLink +
+    sideHead(T.navResources) + libraryLink + NL(formulasDir(lang), T.fcTitle) + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
+    sideHead(T.navFor) + NL(parentsDir(lang), T.parents) + NL(teachersDir(lang), T.teachers);
   // the drawer (phones, tablets held upright): the main menu first, then the lessons of this grade
   const drawerTop = '<div class="side-top"><span>Menu</span><button id="menu-close" class="icon-btn side-close" type="button" aria-label="' + esc(T.closeMenu) + '" hidden>✕</button></div>\n<nav class="side-main" aria-label="' + esc(T.mainNav) + '">' + mainLinks + '</nav>\n';
   const side = (o.side
@@ -593,6 +607,7 @@ function homePage(lang) {
     '<ul>' + T.offPoints.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>' +
     '<p><a class="btn" href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offCta) + '</a></p></div></section>\n' +
     '<section id="grades" class="grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.pickGrade) + '</h2>\n' + ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p></section>\n' +
+    toolsHome(lang, d) +
     '<section class="features pillars" aria-labelledby="pillars-h"><h2 id="pillars-h">' + esc(T.pillarsH) + '</h2><div class="feat-grid">' +
     T.pillars.map((f, i) => '<div class="feat"><span class="feat-ico loop-n">' + (i + 1) + '</span><h3>' + esc(f[1]) + '</h3><p>' + esc(f[2]) + '</p></div>').join('') + '</div></section>\n' +
     '<section class="features together" aria-labelledby="tg-h"><h2 id="tg-h">' + esc(T.togetherH) + '</h2><p class="lead">' + esc(T.togetherLead) + '</p><div class="cards tg-cards">' +
@@ -869,11 +884,28 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
   return total;
 }
 
+// a few maths tools on the home page, so they are easy to find (owner's request, 01/12/2026)
+const HOME_TOOLS = ['math-practice', 'graphing-calculator', 'fraction-calculator', 'worksheet-generator', 'variation-table', 'probability-simulator'];
+const TEACH_TOOLS = ['worksheet-generator', 'graph-paper-generator', 'variation-table', 'equation-editor', 'classroom-timer', 'random-name-picker', 'random-group-maker'];
+function toolsHome(lang, d) {
+  if (!TOOLS || !TOOLS.live.length) return '';
+  const T = UI[lang], list = HOME_TOOLS.map((id) => TOOLS.live.find((t) => t.id === id)).filter(Boolean);
+  return '<section class="tl-home" aria-labelledby="tlh-h"><h2 id="tlh-h">' + esc(T.tlHomeH) + '</h2><p class="lead">' + esc(T.tlHomeLead) + '</p><div class="tl-home-grid">' +
+    list.map((t) => '<a class="tl-home-tile" href="' + relDir(d, toolDir(lang, t)) + '"><span aria-hidden="true">' + esc(t.icon) + '</span><b>' + esc((t.nameShort || t.name)[lang]) + '</b></a>').join('') +
+    '</div><p class="tl-home-all"><a class="btn btn-outline" href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlHomeAll(TOOLS.live.length)) + ' →</a></p></section>\n';
+}
+function toolsChips(lang, d, ids, label) {
+  if (!TOOLS) return '';
+  const list = ids.map((id) => TOOLS.live.find((t) => t.id === id)).filter(Boolean);
+  return list.length ? '<p class="tl-chips"><b>' + esc(label) + '</b> ' + list.map((t) => '<a href="' + relDir(d, toolDir(lang, t)) + '"><span aria-hidden="true">' + esc(t.icon) + '</span> ' + esc((t.nameShort || t.name)[lang]) + '</a>').join('') + '</p>\n' : '';
+}
+
 function teachersPage(lang, page, questionBank) {
   const T = UI[lang], d = teachersDir(lang), alt = teachersDir(other(lang));
   const total = writeBank(lang, questionBank);
   const body = '<article class="lesson about teach"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' +
     '<p class="lead">' + esc(page.meta.description) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
+    toolsChips(lang, d, TEACH_TOOLS, T.tlTeach) +
     // two ways: the test builder below needs no account; "My classes" does
     (API_URL ? '<section class="cr-ways2" aria-label="' + esc(T.waysH) + '"><div class="tool cr-way1"><h2>' + esc(T.way1H) + '</h2><p>' + esc(T.way1P) + '</p><p><a class="btn" href="#tq-app">' + esc(T.way1Btn) + '</a></p></div>' +
       '<div class="tool cr-cta"><h2>' + esc(T.crCtaH) + '</h2><p>' + esc(T.crCtaP) + '</p><p><a class="btn btn-outline" href="' + relDir(d, classroomDir(lang)) + '">' + esc(T.crCtaBtn) + '</a></p></div></section>\n' : '') +

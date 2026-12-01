@@ -218,11 +218,12 @@
   })();
   window.lmGroups = groups;
 
-  /* the "More" menu closes when you click elsewhere or press Escape */
-  var moreMenu = $('.nav-more');
-  if (moreMenu) {
-    d.addEventListener('click', function (e) { if (moreMenu.open && !moreMenu.contains(e.target)) moreMenu.open = false; });
-    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && moreMenu.open) { moreMenu.open = false; $('summary', moreMenu).focus(); } });
+  /* the menu groups (Practice, Resources) close when you click elsewhere or press Escape; opening one closes the other */
+  var menus = $$('.nav-more');
+  if (menus.length) {
+    menus.forEach(function (m) { m.addEventListener('toggle', function () { if (m.open) menus.forEach(function (o) { if (o !== m) o.open = false; }); }); });
+    d.addEventListener('click', function (e) { menus.forEach(function (m) { if (m.open && !m.contains(e.target)) m.open = false; }); });
+    d.addEventListener('keydown', function (e) { if (e.key !== 'Escape') return; menus.forEach(function (m) { if (m.open) { m.open = false; $('summary', m).focus(); } }); });
   }
 
   function paint() {

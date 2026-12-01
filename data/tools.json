@@ -528,7 +528,11 @@
       "related": [
         "graphing-calculator",
         "equation-editor"
-      ]
+      ],
+      "nameShort": {
+        "en": "Variation tables",
+        "vi": "Bảng biến thiên, xét dấu"
+      }
     },
     {
       "id": "worksheet-generator",
