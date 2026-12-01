@@ -1,6 +1,6 @@
 ---
 title: Free Online Whiteboard for Maths Lessons – Stylus, Formulas, Graphs
-description: A free whiteboard for maths teachers: pressure-sensitive pen, shapes, formulas, coordinate grids with graphs, pictures, squared paper, several pages. Save, PDF, print. No account.
+description: Free whiteboard for maths teachers: pressure-sensitive pen, dynamic geometry you can drag, formulas, graphs, pictures, several pages. Save, PDF, print.
 ---
 
 ## How to use it
@@ -14,6 +14,18 @@ description: A free whiteboard for maths teachers: pressure-sensitive pen, shape
 7. **Insert a picture** from your device, paste a screenshot (Ctrl+V) or drag a picture onto the board, then mark the work right on top of it.
 
 Move the board with the **Move** tool, or hold Space and drag. Scroll to pan, **Ctrl + scroll** to zoom; on a tablet use two fingers. Once you have used a stylus, a hand resting on the screen only moves the board and leaves no marks.
+
+## Geometry: build a figure, drag a point and it all follows
+
+Press the **compass** button on the toolbar to open the **Geometry** toolbox at the left of the board. Figures built here are not drawings: each object remembers what it was built from, so when you drag a vertex its properties stay true.
+
+- **Point**: tap an empty place to put a point; points are named $A, B, C, \ldots$ by themselves. Tap a line to put a point on it, or tap where two lines cross to take their intersection. On a squared board, points land on the nearest corner.
+- **Segment, line, ray, circle, polygon**: tap the points one after another (existing ones or empty places). A polygon closes when you tap its first corner again or press Enter.
+- **Midpoint, perpendicular, parallel, angle bisector**: tap the segment or line and the point to use.
+- **Measure a length, an angle, an area**: the value appears next to the figure and changes as you drag; the unit is the side of one square of the board.
+- Use **Select** to drag: filled points can be dragged, hollow points are built from other objects (midpoints, intersections). Double-tap a point to rename it, drag a value somewhere clearer. Select something and press **Delete** and what was built on it goes too; press Undo if that was a mistake.
+
+Geometry sits under the pen, so you can still write, highlight and mark the work on top of it.
 
 ## Board colours and pages
 
@@ -31,6 +43,7 @@ Move the board with the **Move** tool, or hold Space and drag. Scroll to pan, **
 
 - Go **full screen** on a projector or TV: the toolbars stay, and the writing is big enough for the back row.
 - Prepare at home (paste the question on page 1, leave page 2 empty), then just work through it in class. Save the file to teach the next class.
+- Build triangle $ABC$ with its three altitudes (a perpendicular from each vertex), take their intersection, then drag a vertex: the class sees the altitudes always meet at one point, even when the triangle is obtuse.
 - Insert a coordinate grid with $y = x^2 - 2x - 3$ already drawn, and ask students to mark the vertex and the x-intercepts in another colour.
 - Use the **highlighter** to pick out the key step of a solution without hiding the writing.
 

@@ -309,7 +309,7 @@
     var imgs = {};
     if (o.imgs && typeof o.imgs === 'object') Object.keys(o.imgs).forEach(function (k) { var v = o.imgs[k]; if (/^[\w-]{1,40}$/.test(k) && typeof v === 'string' && IMG_DATA.test(v)) imgs[k] = v; });
     var pages = o.pages.map(function (p) {
-      return { objects: (p && Array.isArray(p.objects) ? p.objects : []).slice(0, 20000).map(function (x) { return cleanObj(x, 0); }).filter(Boolean), vpt: cleanVpt(p && p.vpt) };
+      return { objects: (p && Array.isArray(p.objects) ? p.objects : []).slice(0, 20000).map(function (x) { return cleanObj(x, 0); }).filter(Boolean), vpt: cleanVpt(p && p.vpt), geo: cleanGeo(p && p.geo) };
     });
     return { app: 'lemonmath-whiteboard', v: 1, theme: THEMES[o.theme] ? o.theme : 'white', grid: GRIDS.indexOf(o.grid) >= 0 ? o.grid : 'none', cur: clamp(Math.floor(num(o.cur, 0)), 0, pages.length - 1), pages: pages, imgs: imgs };
   }
@@ -353,7 +353,258 @@
     return { w: Math.max(1, Math.round(w * s)), h: Math.max(1, Math.round(h * s)), scaled: s < 1 };
   }
 
+  /* ---------- dynamic geometry: figures built from points, that keep their properties when a point is dragged ----------
+   * A page's figure is a list of objects in the order they were made; each one only refers to objects made before it.
+   *   P free point {x, y}            O point on a line or circle {on, s}   I intersection {a, b, k}   M midpoint {a, b}
+   *   S segment, L line, R ray {a, b}   C circle {c (centre), p (a point on it)}   PL perpendicular, PA parallel {p, l}
+   *   B angle bisector (a ray) {a, o, b}   G polygon {ps: [points]}   D measure {m: 'len' {a, b} | 'ang' {a, o, b} | 'area' {of}}
+   * Every object may carry lb (a point's name), ci (palette colour; not "c", which is a circle's centre) or col (#rrggbb),
+   * w (line width 0-3), st (1 = dashed).
+   * Lengths and areas are given in squares of the board (CELL board units = 1).
+   */
+  var GT = { P: 1, O: 1, I: 1, M: 1, S: 1, L: 1, R: 1, C: 1, PL: 1, PA: 1, B: 1, G: 1, D: 1 };
+  var isPt = function (t) { return t === 'P' || t === 'O' || t === 'I' || t === 'M'; };
+  var isLine = function (t) { return t === 'S' || t === 'L' || t === 'R' || t === 'PL' || t === 'PA' || t === 'B'; };
+  var isCurve = function (t) { return isLine(t) || t === 'C'; };
+  var EPS = 1e-9;
+  /** the objects o depends on */
+  function geoDeps(o) {
+    switch (o.t) {
+      case 'O': return [o.on];
+      case 'I': return [o.a, o.b];
+      case 'M': case 'S': case 'L': case 'R': return [o.a, o.b];
+      case 'C': return [o.c, o.p];
+      case 'PL': case 'PA': return [o.p, o.l];
+      case 'B': return [o.a, o.o, o.b];
+      case 'G': return (o.ps || []).slice();
+      case 'D': return o.m === 'area' ? [o.of] : o.m === 'ang' ? [o.a, o.o, o.b] : [o.a, o.b];
+      default: return [];
+    }
+  }
+  /** where a parameter t lies on a line-like value: inside a segment [0, 1], a ray [0, ∞), a line everywhere */
+  function inExt(v, t) { return v.k === 'S' ? t >= -EPS && t <= 1 + EPS : v.k === 'R' ? t >= -EPS : true; }
+  function clampExt(v, t) { return v.k === 'S' ? clamp(t, 0, 1) : v.k === 'R' ? Math.max(0, t) : t; }
+  /**
+   * meet(A, B) -> up to 2 meeting points [{ x, y, ok }] of two line-like values / circles, always in the same order
+   * (along the first line; for two circles, to the left of the line of centres first), so a point keeps being "the same
+   * root" while the figure moves; ok = false when the root lies outside a segment or a ray.
+   */
+  function meet(A, B) {
+    if (!A || !B) return [];
+    if (A.r !== undefined && B.r === undefined) { var sw = A; A = B; B = sw; }
+    var out = [];
+    if (A.r === undefined && B.r === undefined) {   // two lines
+      var dx1 = A.x2 - A.x1, dy1 = A.y2 - A.y1, dx2 = B.x2 - B.x1, dy2 = B.y2 - B.y1, den = dx1 * dy2 - dy1 * dx2;
+      if (Math.abs(den) < EPS * (Math.abs(dx1 * dy2) + Math.abs(dy1 * dx2) + 1)) return [];
+      var qx = B.x1 - A.x1, qy = B.y1 - A.y1, t = (qx * dy2 - qy * dx2) / den, u = (qx * dy1 - qy * dx1) / den;
+      return [{ x: A.x1 + t * dx1, y: A.y1 + t * dy1, ok: inExt(A, t) && inExt(B, u) }];
+    }
+    if (A.r === undefined) {   // a line and a circle
+      var dx = A.x2 - A.x1, dy = A.y2 - A.y1, fx = A.x1 - B.cx, fy = A.y1 - B.cy, a = dx * dx + dy * dy, b = 2 * (fx * dx + fy * dy), c = fx * fx + fy * fy - B.r * B.r;
+      if (a < EPS) return [];
+      var disc = b * b - 4 * a * c;
+      if (disc < -EPS * a * B.r * B.r) return [];
+      var sq = Math.sqrt(Math.max(0, disc));
+      [(-b - sq) / (2 * a), (-b + sq) / (2 * a)].forEach(function (t) { out.push({ x: A.x1 + t * dx, y: A.y1 + t * dy, ok: inExt(A, t) }); });
+      return out;
+    }
+    var ddx = B.cx - A.cx, ddy = B.cy - A.cy, d = Math.sqrt(ddx * ddx + ddy * ddy);   // two circles
+    if (d < EPS || d > A.r + B.r + EPS * d || d < Math.abs(A.r - B.r) - EPS * d) return [];
+    var aa = (A.r * A.r - B.r * B.r + d * d) / (2 * d), h = Math.sqrt(Math.max(0, A.r * A.r - aa * aa)), bx = A.cx + aa * ddx / d, by = A.cy + aa * ddy / d;
+    return [{ x: bx + h * ddy / d, y: by - h * ddx / d, ok: true }, { x: bx - h * ddy / d, y: by + h * ddx / d, ok: true }];
+  }
+  /** the parameter of the place on a line-like value or circle closest to (x, y) */
+  function project(v, x, y) {
+    if (v.r !== undefined) return Math.atan2(y - v.cy, x - v.cx);
+    var dx = v.x2 - v.x1, dy = v.y2 - v.y1, l2 = dx * dx + dy * dy;
+    return l2 < EPS ? 0 : clampExt(v, ((x - v.x1) * dx + (y - v.y1) * dy) / l2);
+  }
+  /** distance from (x, y) to a line-like value (respecting its ends) or to a circle */
+  function curveDist(v, x, y) {
+    if (v.r !== undefined) return Math.abs(Math.sqrt((x - v.cx) * (x - v.cx) + (y - v.cy) * (y - v.cy)) - v.r);
+    var t = project(v, x, y), px = v.x1 + t * (v.x2 - v.x1), py = v.y1 + t * (v.y2 - v.y1);
+    return Math.sqrt((x - px) * (x - px) + (y - py) * (y - py));
+  }
+  function polyArea(pts) { var s = 0; for (var i = 0; i < pts.length; i++) { var a = pts[i], b = pts[(i + 1) % pts.length]; s += a.x * b.y - b.x * a.y; } return Math.abs(s) / 2; }
+  /** geoCompute(list) -> { id: value }: a point {x, y}, a line-like {x1, y1, x2, y2, k}, a circle {cx, cy, r}, a polygon
+   *  {pts}, a measure {val, kind}. Missing (a point that does not exist now, e.g. two circles apart) = not in the map. */
+  function geoCompute(list) {
+    var V = {};
+    (list || []).forEach(function (o) {
+      var P = function (id) { var v = V[id]; return v && v.x !== undefined ? v : null; }, C = function (id) { var v = V[id]; return v && (v.r !== undefined || v.k) ? v : null; };
+      var v = null, a, b, c;
+      switch (o.t) {
+        case 'P': if (isFinite(o.x) && isFinite(o.y)) v = { x: o.x, y: o.y }; break;
+        case 'O':
+          if ((c = C(o.on))) {
+            if (c.r !== undefined) v = { x: c.cx + c.r * Math.cos(o.s), y: c.cy + c.r * Math.sin(o.s) };
+            else { var t = clampExt(c, o.s); v = { x: c.x1 + t * (c.x2 - c.x1), y: c.y1 + t * (c.y2 - c.y1) }; }
+          }
+          break;
+        case 'I': { var m = meet(C(o.a), C(o.b))[o.k || 0]; if (m && m.ok) v = { x: m.x, y: m.y }; break; }
+        case 'M': if ((a = P(o.a)) && (b = P(o.b))) v = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }; break;
+        case 'S': case 'L': case 'R':
+          if ((a = P(o.a)) && (b = P(o.b)) && (a.x !== b.x || a.y !== b.y)) v = { x1: a.x, y1: a.y, x2: b.x, y2: b.y, k: o.t };
+          break;
+        case 'PL': case 'PA':
+          if ((a = P(o.p)) && (c = C(o.l)) && c.k) {
+            var dx = c.x2 - c.x1, dy = c.y2 - c.y1;
+            v = o.t === 'PL' ? { x1: a.x, y1: a.y, x2: a.x - dy, y2: a.y + dx, k: 'L' } : { x1: a.x, y1: a.y, x2: a.x + dx, y2: a.y + dy, k: 'L' };
+          }
+          break;
+        case 'B': {
+          var A = P(o.a), O = P(o.o), Bp = P(o.b);
+          if (A && O && Bp) {
+            var ux = A.x - O.x, uy = A.y - O.y, wx = Bp.x - O.x, wy = Bp.y - O.y, lu = Math.sqrt(ux * ux + uy * uy), lw = Math.sqrt(wx * wx + wy * wy);
+            if (lu > EPS && lw > EPS) {
+              var sx = ux / lu + wx / lw, sy = uy / lu + wy / lw;
+              if (Math.sqrt(sx * sx + sy * sy) < 1e-9) { sx = -uy / lu; sy = ux / lu; }   // a straight angle: the bisector is perpendicular
+              v = { x1: O.x, y1: O.y, x2: O.x + sx * 40, y2: O.y + sy * 40, k: 'R' };
+            }
+          }
+          break;
+        }
+        case 'C': if ((a = P(o.c)) && (b = P(o.p))) { var r = Math.sqrt((a.x - b.x) * (a.x - b.x) + (a.y - b.y) * (a.y - b.y)); if (r > EPS) v = { cx: a.x, cy: a.y, r: r }; } break;
+        case 'G': { var pts = (o.ps || []).map(P); if (pts.length >= 3 && pts.every(Boolean)) v = { pts: pts }; break; }
+        case 'D':
+          if (o.m === 'len' && (a = P(o.a)) && (b = P(o.b))) v = { kind: 'len', val: Math.sqrt((a.x - b.x) * (a.x - b.x) + (a.y - b.y) * (a.y - b.y)) / CELL, at: { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }, dir: { x: b.x - a.x, y: b.y - a.y } };
+          else if (o.m === 'ang') {
+            var A2 = P(o.a), O2 = P(o.o), B2 = P(o.b);
+            if (A2 && O2 && B2) {
+              var a1 = Math.atan2(A2.y - O2.y, A2.x - O2.x), a2 = Math.atan2(B2.y - O2.y, B2.x - O2.x), dd = Math.abs(a1 - a2);
+              if (dd > Math.PI) dd = 2 * Math.PI - dd;
+              if ((A2.x !== O2.x || A2.y !== O2.y) && (B2.x !== O2.x || B2.y !== O2.y)) v = { kind: 'ang', val: dd * 180 / Math.PI, at: O2, a1: a1, a2: a2 };
+            }
+          } else if (o.m === 'area') {
+            var f = V[o.of];
+            if (f && f.pts) { var gx = 0, gy = 0; f.pts.forEach(function (q) { gx += q.x; gy += q.y; }); v = { kind: 'area', val: polyArea(f.pts) / (CELL * CELL), at: { x: gx / f.pts.length, y: gy / f.pts.length } }; }
+            else if (f && f.r !== undefined) v = { kind: 'area', val: Math.PI * f.r * f.r / (CELL * CELL), at: { x: f.cx, y: f.cy } };
+          }
+          break;
+      }
+      if (v) V[o.id] = v;
+    });
+    return V;
+  }
+  /** the text of a measure, with the names of the points as they are now (Vietnamese: decimal comma) */
+  function geoText(list, o, v, lang) {
+    if (!v) return '';
+    var name = function (id) { var q = (list || []).filter(function (x) { return x.id === id; })[0]; return q && q.lb ? q.lb : ''; };
+    var n = function (x, dp) { var s = x.toFixed(dp); return lang === 'vi' ? s.replace('.', ',') : s; };
+    if (v.kind === 'len') return name(o.a) + name(o.b) + ' = ' + n(v.val, 2);
+    if (v.kind === 'ang') return '∠' + name(o.a) + name(o.o) + name(o.b) + ' = ' + n(v.val, 1) + '°';
+    if (v.kind === 'area') {
+      var f = (list || []).filter(function (x) { return x.id === o.of; })[0], nm = f && f.t === 'G' ? f.ps.map(name).join('') : f && f.t === 'C' ? '(' + name(f.c) + ')' : '';
+      return 'S' + (nm ? (f.t === 'G' ? '(' + nm + ')' : nm) : '') + ' = ' + n(v.val, 2);
+    }
+    return '';
+  }
+  /**
+   * geoHit(list, V, x, y, tol, want) -> id of what is under (x, y): want 'point' | 'curve' (lines, circles) | 'area'
+   * (inside a polygon or circle) | 'any' (points first, then lines and circles, then polygons). Newest first.
+   */
+  function geoHit(list, V, x, y, tol, want) {
+    var best = null, bd = Infinity, i, o, v, d;
+    var pass = function (test) { for (i = list.length - 1; i >= 0; i--) { o = list[i]; v = V[o.id]; if (v && (d = test(o, v)) !== null && d <= bd) { if (d < bd || !best) { bd = d; best = o.id; } } } return best; };
+    if (want === 'point' || want === 'any') {
+      pass(function (o, v) { if (!isPt(o.t)) return null; var e = Math.sqrt((x - v.x) * (x - v.x) + (y - v.y) * (y - v.y)); return e <= tol ? e : null; });
+      if (best || want === 'point') return best;
+    }
+    if (want === 'curve' || want === 'any') {
+      pass(function (o, v) { if (!isCurve(o.t)) return null; var e = curveDist(v, x, y); return e <= tol ? e : null; });
+      if (best || want === 'curve') return best;
+    }
+    if (want === 'area' || want === 'any') {
+      pass(function (o, v) {
+        if (o.t === 'G') return winding(v.pts.map(function (q) { return [q.x, q.y]; }), x, y) !== 0 ? 0 : null;
+        if (o.t === 'C' && want === 'area') return Math.sqrt((x - v.cx) * (x - v.cx) + (y - v.cy) * (y - v.cy)) <= v.r + tol ? 0 : null;
+        return null;
+      });
+    }
+    return best;
+  }
+  /** the lines and circles within tol of (x, y), nearest first */
+  function geoNear(list, V, x, y, tol) {
+    return (list || []).filter(function (o) { return isCurve(o.t) && V[o.id] && curveDist(V[o.id], x, y) <= tol; })
+      .sort(function (p, q) { return curveDist(V[p.id], x, y) - curveDist(V[q.id], x, y); }).map(function (o) { return o.id; });
+  }
+  /** take away an object and everything built on it; returns the new list */
+  function geoRemove(list, id) {
+    var gone = {}; gone[id] = 1;
+    return (list || []).filter(function (o) {
+      if (gone[o.id] || geoDeps(o).some(function (d) { return gone[d]; })) { gone[o.id] = 1; return false; }
+      return true;
+    });
+  }
+  /** can it be dragged, and which free points move with it */
+  function geoMovers(list, id) {
+    var o = (list || []).filter(function (x) { return x.id === id; })[0];
+    if (!o) return [];
+    if (o.t === 'P' || o.t === 'O') return [o.id];
+    if (o.t === 'S' || o.t === 'L' || o.t === 'R' || o.t === 'C' || o.t === 'G') {
+      var ps = geoDeps(o), all = ps.map(function (p) { return (list || []).filter(function (x) { return x.id === p; })[0]; });
+      return all.every(function (q) { return q && q.t === 'P'; }) ? ps.filter(function (p, i) { return ps.indexOf(p) === i; }) : [];
+    }
+    return [];
+  }
+  var LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  /** the next free point name: A … Z, then A1 … Z1, A2 … */
+  function nextLabel(list) {
+    var used = {};
+    (list || []).forEach(function (o) { if (o.lb) used[o.lb] = 1; });
+    for (var k = 0; k < 100; k++) for (var i = 0; i < 26; i++) { var nm = LETTERS[i] + (k ? k : ''); if (!used[nm]) return nm; }
+    return '';
+  }
+  /** a figure from a file or this device, made safe: known kinds only, numbers finite, references to earlier objects of the right kind */
+  function cleanGeo(g) {
+    var src = g && Array.isArray(g.o) ? g.o : [], out = [], kind = {}, maxN = 0;
+    var ok = function (id, test) { return typeof id === 'string' && kind[id] && test(kind[id]); };
+    src.slice(0, 3000).forEach(function (o) {
+      if (!o || typeof o !== 'object' || !GT[o.t] || typeof o.id !== 'string' || !/^g\d{1,7}$/.test(o.id) || kind[o.id]) return;
+      var y = { id: o.id, t: o.t }, good = true, F = function (k) { if (typeof o[k] === 'number' && isFinite(o[k])) y[k] = o[k]; else good = false; };
+      switch (o.t) {
+        case 'P': F('x'); F('y'); break;
+        case 'O': F('s'); good = good && ok(o.on, isCurve); y.on = o.on; break;
+        case 'I': good = ok(o.a, isCurve) && ok(o.b, isCurve) && (o.k === 0 || o.k === 1 || o.k === undefined); y.a = o.a; y.b = o.b; y.k = o.k || 0; break;
+        case 'M': case 'S': case 'L': case 'R': good = ok(o.a, isPt) && ok(o.b, isPt) && o.a !== o.b; y.a = o.a; y.b = o.b; break;
+        case 'C': good = ok(o.c, isPt) && ok(o.p, isPt) && o.c !== o.p; y.c = o.c; y.p = o.p; break;
+        case 'PL': case 'PA': good = ok(o.p, isPt) && ok(o.l, isLine); y.p = o.p; y.l = o.l; break;
+        case 'B': good = ok(o.a, isPt) && ok(o.o, isPt) && ok(o.b, isPt); y.a = o.a; y.o = o.o; y.b = o.b; break;
+        case 'G': good = Array.isArray(o.ps) && o.ps.length >= 3 && o.ps.length <= 40 && o.ps.every(function (p) { return ok(p, isPt); }); y.ps = good ? o.ps.slice() : []; break;
+        case 'D':
+          y.m = o.m;
+          if (o.m === 'len') { good = ok(o.a, isPt) && ok(o.b, isPt); y.a = o.a; y.b = o.b; }
+          else if (o.m === 'ang') { good = ok(o.a, isPt) && ok(o.o, isPt) && ok(o.b, isPt); y.a = o.a; y.o = o.o; y.b = o.b; }
+          else if (o.m === 'area') { good = ok(o.of, function (t) { return t === 'G' || t === 'C'; }); y.of = o.of; }
+          else good = false;
+          break;
+      }
+      if (!good) return;
+      if (typeof o.lb === 'string' && o.lb.trim()) y.lb = o.lb.trim().slice(0, 6);
+      if (typeof o.ci === 'number' && o.ci >= 0 && o.ci < 7) y.ci = Math.floor(o.ci);
+      if (typeof o.col === 'string' && /^#[0-9a-f]{6}$/i.test(o.col)) y.col = o.col;
+      if (typeof o.w === 'number' && o.w >= 0 && o.w < 4) y.w = Math.floor(o.w);
+      if (o.st === 1) y.st = 1;
+      if (y.t === 'D') ['dx', 'dy'].forEach(function (k) { if (typeof o[k] === 'number' && isFinite(o[k]) && o[k] !== 0) y[k] = clamp(o[k], -5000, 5000); });   // where its text was dragged to
+      kind[y.id] = y.t; out.push(y); maxN = Math.max(maxN, +y.id.slice(1));
+    });
+    return { n: maxN + 1, o: out };
+  }
+  /** the box around the points and circles of a figure (board units), or null */
+  function geoBox(list, V) {
+    var x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    (list || []).forEach(function (o) {
+      var v = V[o.id];
+      if (!v) return;
+      if (v.x !== undefined) { x0 = Math.min(x0, v.x); y0 = Math.min(y0, v.y); x1 = Math.max(x1, v.x); y1 = Math.max(y1, v.y); }
+      else if (v.r !== undefined) { x0 = Math.min(x0, v.cx - v.r); y0 = Math.min(y0, v.cy - v.r); x1 = Math.max(x1, v.cx + v.r); y1 = Math.max(y1, v.cy + v.r); }
+    });
+    return x0 <= x1 ? { left: x0, top: y0, width: x1 - x0, height: y1 - y0 } : null;
+  }
+
   return {
+    geoCompute: geoCompute, geoText: geoText, geoHit: geoHit, geoNear: geoNear, geoRemove: geoRemove, geoMovers: geoMovers, geoDeps: geoDeps,
+    meet: meet, project: project, curveDist: curveDist, nextLabel: nextLabel, cleanGeo: cleanGeo, geoBox: geoBox, isPt: isPt, isLine: isLine, isCurve: isCurve,
     THEMES: THEMES, GRIDS: GRIDS, PAL: PAL, GRID_COL: GRID_COL, CELL: CELL, SHAPES: SHAPES, hexRgba: hexRgba,
     shapePath: shapePath, strokeD: strokeD, flatten: flatten, segDist: segDist, winding: winding, hit: hit, grid: grid, fit: fit,
     axesOpts: axesOpts, axesModel: axesModel, tickStep: tickStep, clipSeg: clipSeg,
@@ -431,8 +682,23 @@ function wbUI(root, WB) {
     file: '<path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/>',
     fill: '<path d="M4 18l8-12 8 12z" fill="currentColor" fill-opacity=".35"/>',
     dash: '<path d="M3 12h4M10 12h4M17 12h4"/>',
-    caret: '<path d="M7 10l5 5 5-5"/>'
+    caret: '<path d="M7 10l5 5 5-5"/>',
+    compass: '<circle cx="12" cy="4.6" r="1.7"/><path d="M11.2 6.2L5.5 20.5M12.8 6.2l5.7 14.3M7.8 14.8h8.4"/>',
+    gpt: '<circle cx="12" cy="12" r="3.6" fill="currentColor"/><path d="M15.5 8.5L18 6" opacity=".55"/>',
+    gseg: '<path d="M5 18L19 6"/><circle cx="5" cy="18" r="2.2" fill="currentColor"/><circle cx="19" cy="6" r="2.2" fill="currentColor"/>',
+    gline: '<path d="M2 21L22 3"/><circle cx="8.5" cy="15.2" r="2.2" fill="currentColor"/><circle cx="15.5" cy="8.8" r="2.2" fill="currentColor"/>',
+    gray: '<path d="M5 18L22 3.5"/><circle cx="5" cy="18" r="2.2" fill="currentColor"/><circle cx="12.5" cy="11.5" r="2.2" fill="currentColor"/>',
+    gcirc: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><path d="M12 12l6 6"/>',
+    gpoly: '<path d="M5 18L7.5 6l11 3-2.5 9z" fill="currentColor" fill-opacity=".2"/><circle cx="5" cy="18" r="1.6" fill="currentColor"/><circle cx="7.5" cy="6" r="1.6" fill="currentColor"/><circle cx="18.5" cy="9" r="1.6" fill="currentColor"/><circle cx="16" cy="18" r="1.6" fill="currentColor"/>',
+    gmid: '<path d="M3.5 17.5l17-11"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/><path d="M6.6 12.6l1.6 2.4M15.8 7l1.6 2.4"/>',
+    gperp: '<path d="M3 19h18M12 19V4"/><path d="M12 15h4v4"/>',
+    gpar: '<path d="M3 15L15 3M9 21L21 9"/>',
+    gbis: '<path d="M4 19h16M4 19L15 5"/><path d="M4 19l15-7.5" stroke-dasharray="2.5 2.5"/>',
+    glen: '<path d="M4 15h16M4 11v8M20 11v8"/><path d="M8 7h8" stroke-width="1.6"/><path d="M8 5v4M16 5v4" stroke-width="1.6"/>',
+    gang: '<path d="M4 19h16M4 19L14 5"/><path d="M11 19a7 7 0 0 0-2.8-5.6"/>',
+    garea: '<path d="M4 18L9 5l11 4-3 9z"/><path d="M7.5 15.5l5-5M10.5 16.5l5.5-5.5M8.5 11.5l2.5-2.5" stroke-width="1.4" opacity=".6"/>'
   };
+  var GEO_TOOLS = ['gpt', 'gseg', 'gline', 'gray', 'gcirc', 'gpoly', 'gmid', 'gperp', 'gpar', 'gbis', 'glen', 'gang', 'garea'];
   var icon = function (k) { return '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + ICON[k] + '</svg>'; };
   var FONT = 'Arial, Helvetica, sans-serif', ZMIN = 0.1, ZMAX = 8;
   var SIZES = { ink: [2, 3.5, 6, 11], hl: [12, 18, 26, 40], shape: [1.5, 2.5, 4, 7], text: [20, 28, 40, 60], tex: [22, 30, 42, 60], eraser: [8, 14, 24, 40] };
@@ -451,14 +717,25 @@ function wbUI(root, WB) {
       page: function (i, n) { return 'Trang ' + i + '/' + n; }, prevP: 'Trang trước (PageUp)', nextP: 'Trang sau (PageDown)', addP: 'Thêm trang mới', delP: 'Xoá trang này', delSure: 'Bấm lần nữa để xoá trang', clearP: 'Xoá hết trang này',
       file: 'Lưu, xuất', saveF: '💾 Lưu bảng thành file (.json)', openF: '📂 Mở bảng đã lưu', png: '🖼 Tải ảnh PNG trang này', pdf: '📄 Tải PDF tất cả các trang', print: '🖨 In', full: 'Toàn màn hình', unfull: 'Thoát toàn màn hình',
       hint: {
-        select: 'Bấm vào nét, chữ hay hình để chọn; kéo để di chuyển, kéo các chấm tròn để phóng to, xoay. Bấm đúp vào chữ, công thức, hệ trục để sửa.',
+        select: 'Bấm vào nét, chữ hay hình để chọn; kéo để di chuyển, kéo các chấm tròn để phóng to, xoay. Kéo một điểm của hình học: mọi thứ dựng từ điểm đó đổi theo. Bấm đúp để sửa chữ, công thức, hệ trục hay tên điểm.',
         hand: 'Kéo để di chuyển bảng. Lăn chuột để cuộn; Ctrl + lăn chuột hoặc chụm hai ngón tay để phóng to, thu nhỏ.',
         pen: 'Viết, vẽ tự do. Bút cảm ứng nhấn mạnh thì nét đậm hơn. Dùng hai ngón tay để kéo và phóng to bảng.',
         hl: 'Tô sáng chữ, hình như bút dạ quang (nét trong, không che chữ bên dưới).',
-        eraser: 'Vuốt qua nét bút, hình, chữ, công thức để xoá. Ảnh và hệ trục không bị tẩy: chọn rồi bấm Xoá.',
+        eraser: 'Vuốt qua nét bút, hình, chữ, công thức để xoá. Ảnh, hệ trục và hình học không bị tẩy: chọn rồi bấm Xoá.',
         shape: 'Kéo để vẽ. Giữ Shift: đường ngang, dọc, chéo 45°, hình vuông, hình tròn, tam giác đều. Giữ Alt: vẽ từ tâm.',
-        text: 'Bấm vào chỗ muốn viết rồi gõ. Bấm ra ngoài là xong.'
+        text: 'Bấm vào chỗ muốn viết rồi gõ. Bấm ra ngoài là xong.',
+        gpt: 'Bấm để đặt điểm; điểm tự có tên A, B, C… Bấm lên một đường để lấy điểm nằm trên đường đó, bấm đúng chỗ hai đường cắt nhau để lấy giao điểm.',
+        gseg: 'Bấm hai điểm (điểm có sẵn hoặc chỗ trống), hoặc kéo từ điểm này sang điểm kia.', gline: 'Bấm hai điểm mà đường thẳng đi qua.', gray: 'Bấm gốc của tia, rồi một điểm trên tia.',
+        gcirc: 'Bấm tâm, rồi bấm một điểm nằm trên đường tròn.', gpoly: 'Bấm lần lượt các đỉnh; bấm lại đỉnh đầu tiên (hoặc nhấn Enter) để khép kín.',
+        gmid: 'Bấm vào một đoạn thẳng, hoặc bấm hai điểm.', gperp: 'Bấm một đường thẳng (đoạn thẳng, tia) và một điểm: đường vuông góc đi qua điểm đó.', gpar: 'Bấm một đường thẳng (đoạn thẳng, tia) và một điểm: đường song song đi qua điểm đó.',
+        gbis: 'Bấm ba điểm: một điểm trên cạnh thứ nhất, đỉnh góc, một điểm trên cạnh thứ hai.', glen: 'Bấm vào một đoạn thẳng, hoặc bấm hai điểm. Số đo tự đổi khi kéo hình (1 = cạnh một ô vuông).',
+        gang: 'Bấm ba điểm, đỉnh góc ở giữa. Số đo tự đổi khi kéo hình.', garea: 'Bấm vào bên trong một đa giác hoặc một đường tròn (đơn vị: ô vuông).'
       },
+      geo: 'Hình học: dựng hình từ điểm, đoạn, đường tròn…; kéo một điểm, cả hình đổi theo', geoBox: 'Hộp công cụ hình học',
+      g: { gpt: 'Điểm, giao điểm', gseg: 'Đoạn thẳng', gline: 'Đường thẳng', gray: 'Tia', gcirc: 'Đường tròn', gpoly: 'Đa giác', gmid: 'Trung điểm', gperp: 'Đường vuông góc', gpar: 'Đường song song', gbis: 'Tia phân giác', glen: 'Đo độ dài', gang: 'Đo góc', garea: 'Đo diện tích' },
+      gNoArea: 'Hãy bấm vào bên trong một đa giác hoặc một đường tròn.', gNeedLine: 'Hãy bấm vào một đường thẳng, đoạn thẳng hoặc tia.',
+      gRemoved: function (n) { return 'Đã xoá ' + n + ' đối tượng hình học (gồm cả những gì dựng từ nó). Bấm Hoàn tác nếu muốn lấy lại.'; },
+      renameH: 'Đặt tên điểm', renameL: 'Tên mới (tối đa 6 kí tự)', save: 'Lưu',
       loading: 'Đang tải bảng viết…', fail: 'Chưa tải được bảng viết. Kiểm tra mạng rồi tải lại trang.', empty: 'Chọn bút rồi viết lên bảng. Bảng tự lưu trên máy này.',
       saved: 'Đã lưu trên máy ✓', tooBig: 'Bảng lớn quá nên không tự lưu trên máy được. Hãy bấm "Lưu, xuất" → "Lưu bảng thành file".', opened: 'Đã mở bảng.', restore: 'Lấy lại bảng cũ', restored: 'Đã lấy lại bảng cũ.',
       badFile: 'File này không phải bảng viết của Lemonmath.', bigFile: 'File lớn quá (tối đa 60 MB).', badImg: 'Không đọc được ảnh này (dùng ảnh PNG, JPG, WEBP hoặc GIF).', bigImg: 'Ảnh lớn quá (tối đa 25 MB).',
@@ -479,14 +756,25 @@ function wbUI(root, WB) {
       page: function (i, n) { return 'Page ' + i + '/' + n; }, prevP: 'Previous page (PageUp)', nextP: 'Next page (PageDown)', addP: 'Add a page', delP: 'Delete this page', delSure: 'Press again to delete the page', clearP: 'Clear this page',
       file: 'Save, export', saveF: '💾 Save the board as a file (.json)', openF: '📂 Open a saved board', png: '🖼 Download this page as PNG', pdf: '📄 Download all pages as PDF', print: '🖨 Print', full: 'Full screen', unfull: 'Exit full screen',
       hint: {
-        select: 'Tap a stroke, text or shape to select it; drag to move it, drag the round handles to resize or turn it. Double-tap text, a formula or a grid to edit it.',
+        select: 'Tap a stroke, text or shape to select it; drag to move it, drag the round handles to resize or turn it. Drag a point of a geometry figure: everything built on it follows. Double-tap to edit text, a formula, a grid or a point’s name.',
         hand: 'Drag to move the board. Scroll to pan; Ctrl + scroll or pinch with two fingers to zoom.',
         pen: 'Write and draw freely. With a stylus, pressing harder gives a thicker line. Use two fingers to move and zoom the board.',
         hl: 'Highlight text and shapes like a marker (see-through, never hides what is underneath).',
-        eraser: 'Swipe over strokes, shapes, text and formulas to delete them. Pictures and grids are not erased: select them and press Delete.',
+        eraser: 'Swipe over strokes, shapes, text and formulas to delete them. Pictures, grids and geometry are not erased: select them and press Delete.',
         shape: 'Drag to draw. Hold Shift for level, upright or 45° lines, squares, circles and equilateral triangles. Hold Alt to draw from the centre.',
-        text: 'Tap where you want to write, then type. Tap outside when you are done.'
+        text: 'Tap where you want to write, then type. Tap outside when you are done.',
+        gpt: 'Tap to place a point; points are named A, B, C… by themselves. Tap a line to put a point on it, or tap where two lines cross to take their intersection.',
+        gseg: 'Tap two points (existing ones or empty places), or drag from one point to the other.', gline: 'Tap two points the line goes through.', gray: 'Tap where the ray starts, then a point on it.',
+        gcirc: 'Tap the centre, then a point on the circle.', gpoly: 'Tap the corners one after another; tap the first corner again (or press Enter) to close it.',
+        gmid: 'Tap a segment, or tap two points.', gperp: 'Tap a line (segment, ray) and a point: the perpendicular goes through that point.', gpar: 'Tap a line (segment, ray) and a point: the parallel goes through that point.',
+        gbis: 'Tap three points: one on the first arm, the vertex, one on the second arm.', glen: 'Tap a segment, or tap two points. The value changes as you drag the figure (1 = the side of one square).',
+        gang: 'Tap three points, the vertex in the middle. The value changes as you drag the figure.', garea: 'Tap inside a polygon or a circle (unit: one square).'
       },
+      geo: 'Geometry: build figures from points, segments, circles…; drag a point and the whole figure follows', geoBox: 'Geometry toolbox',
+      g: { gpt: 'Point, intersection', gseg: 'Segment', gline: 'Line', gray: 'Ray', gcirc: 'Circle', gpoly: 'Polygon', gmid: 'Midpoint', gperp: 'Perpendicular line', gpar: 'Parallel line', gbis: 'Angle bisector', glen: 'Measure a length', gang: 'Measure an angle', garea: 'Measure an area' },
+      gNoArea: 'Tap inside a polygon or a circle.', gNeedLine: 'Tap a line, segment or ray.',
+      gRemoved: function (n) { return n + ' geometry object(s) deleted, with what was built on them. Press Undo to bring them back.'; },
+      renameH: 'Name the point', renameL: 'New name (up to 6 characters)', save: 'Save',
       loading: 'Loading the whiteboard…', fail: 'The whiteboard could not load. Check the connection and reload the page.', empty: 'Pick the pen and write on the board. The board saves itself on this device.',
       saved: 'Saved on this device ✓', tooBig: 'The board is too big to save on this device. Use "Save, export" → "Save the board as a file".', opened: 'Board opened.', restore: 'Bring back the previous board', restored: 'The previous board is back.',
       badFile: 'This file is not a Lemonmath whiteboard.', bigFile: 'The file is too big (60 MB at most).', badImg: 'Could not read this picture (use PNG, JPG, WEBP or GIF).', bigImg: 'The picture is too big (25 MB at most).',
@@ -507,6 +795,7 @@ function wbUI(root, WB) {
       tb('select', S.t.select) + tb('hand', S.t.hand) + '<span class="wb-sep"></span>' + tb('pen', S.t.pen) + tb('hl', S.t.hl) + tb('eraser', S.t.eraser) +
       '<span class="wb-shp">' + tb('shape', S.t.shape, ' wb-shape') + '<button type="button" class="wb-b wb-caret" aria-haspopup="true" aria-expanded="false" title="' + esc(S.pickShape) + '" aria-label="' + esc(S.pickShape) + '">' + icon('caret') + '</button>' +
       '<span class="wb-pop wb-shapes" role="menu" hidden>' + WB.SHAPES.map(function (k) { return '<button type="button" class="wb-b" role="menuitem" data-shape="' + k + '" title="' + esc(S.shapes[k]) + '" aria-label="' + esc(S.shapes[k]) + '">' + icon(k) + '</button>'; }).join('') + '</span></span>' +
+      '<button type="button" class="wb-b wb-geo-btn" aria-pressed="false" title="' + esc(S.geo) + '" aria-label="' + esc(S.geo) + '">' + icon('compass') + '</button>' +
       tb('text', S.t.text) + tb('tex', S.t.tex) + tb('axes', S.t.axes) + tb('image', S.t.image) +
       '<span class="wb-sep"></span>' + ab('wb-undo', 'undo', S.undo) + ab('wb-redo', 'redo', S.redo) +
       '<span class="wb-gap"></span>' +
@@ -530,6 +819,8 @@ function wbUI(root, WB) {
       '<div class="wb-stage" aria-label="' + esc(S.board) + '">' +
       '<canvas class="wb-bgc" aria-hidden="true"></canvas><canvas class="wb-c"></canvas>' +
       '<p class="wb-empty" hidden>' + esc(S.empty) + '</p><p class="wb-load">' + esc(S.loading) + '</p>' +
+      '<div class="wb-float wb-geo" role="toolbar" aria-label="' + esc(S.geoBox) + '" hidden>' + tb('select', S.t.select) + '<span class="wb-gsep"></span>' +
+      [['gpt', 'gseg', 'gline', 'gray', 'gcirc', 'gpoly'], ['gmid', 'gperp', 'gpar', 'gbis'], ['glen', 'gang', 'garea']].map(function (grp) { return grp.map(function (k) { return tb(k, S.g[k]); }).join(''); }).join('<span class="wb-gsep"></span>') + '</div>' +
       '<div class="wb-float wb-pages">' + ab('wb-pprev', 'prev', S.prevP) + '<span class="wb-pno" aria-live="polite"></span>' + ab('wb-pnext', 'next', S.nextP) + ab('wb-padd', 'plus', S.addP) + ab('wb-pdel', 'trash', S.delP) + '</div>' +
       '<div class="wb-float wb-zoom">' + ab('wb-zout', 'zout', S.zout) + '<button type="button" class="wb-b wb-zl" title="' + esc(S.zreset) + '" aria-label="' + esc(S.zreset) + '">100%</button>' + ab('wb-zin', 'zin', S.zin) + ab('wb-fit', 'fit', S.fitAll) + '</div>' +
       '<div class="wb-dlg" hidden><div class="wb-dlg-in" role="dialog" aria-modal="true" aria-labelledby="wb-dlg-h"><h2 id="wb-dlg-h"></h2><div class="wb-dlg-b"></div><p class="tl-err wb-dlg-err" role="alert"></p>' +
@@ -551,7 +842,7 @@ function wbUI(root, WB) {
     /* ---------------- settings kept on this device ---------------- */
     var opt = store.get('opt', {});
     opt = {
-      tool: ['select', 'hand', 'pen', 'hl', 'eraser', 'shape', 'text'].indexOf(opt.tool) >= 0 ? opt.tool : 'pen', shape: WB.SHAPES.indexOf(opt.shape) >= 0 ? opt.shape : 'line',
+      tool: ['select', 'hand', 'pen', 'hl', 'eraser', 'shape', 'text'].indexOf(opt.tool) >= 0 || (opt.geo && GEO_TOOLS.indexOf(opt.tool) >= 0) ? opt.tool : 'pen', geo: !!opt.geo, gtool: GEO_TOOLS.indexOf(opt.gtool) >= 0 ? opt.gtool : 'gseg', shape: WB.SHAPES.indexOf(opt.shape) >= 0 ? opt.shape : 'line',
       c: typeof opt.c === 'number' && ((opt.c >= 0 && opt.c < 7) || (opt.c === -2 && /^#[0-9a-f]{6}$/i.test(opt.cust || ''))) ? opt.c : 0, cust: /^#[0-9a-f]{6}$/i.test(opt.cust || '') ? opt.cust : null,
       s: typeof opt.s === 'number' && opt.s >= 0 && opt.s < 4 ? opt.s : 1, fill: !!opt.fill, dash: !!opt.dash
     };
@@ -583,7 +874,7 @@ function wbUI(root, WB) {
       var board = saved || { app: 'lemonmath-whiteboard', v: 1, theme: 'white', grid: 'square', cur: 0, pages: [{ objects: [], vpt: [1, 0, 0, 1, 0, 0] }], imgs: {} };
       if (saved) { var used = WB.usedImgs(board.pages); Object.keys(board.imgs).forEach(function (k) { if (!used[k]) delete board.imgs[k]; }); }
       var th = function () { return WB.THEMES[board.theme]; }, tkey = function () { return th().dark ? 'D' : 'L'; };
-      var busy = false, lastSnap = '[]', hist = { u: [], r: [] }, tool = opt.tool, saveTimer = 0, dirty = false;
+      var busy = false, lastSnap = '{"o":[],"g":{"n":1,"o":[]}}', hist = { u: [], r: [] }, tool = opt.tool, saveTimer = 0, dirty = false;
 
       var colorOf = function (c, col) { return typeof c === 'number' && c >= 0 ? WB.PAL[tkey()][c] : c === -1 ? WB.GRID_COL[tkey()] : col || WB.PAL[tkey()][0]; };
       var curColor = function () { return opt.cust && opt.c === -2 ? opt.cust : WB.PAL[tkey()][opt.c]; };
@@ -645,7 +936,7 @@ function wbUI(root, WB) {
       fc.freeDrawingBrush = brush;
 
       /* ---------- history, autosave ---------- */
-      function snap() { return JSON.stringify(WB.refsOut(fc.toObject().objects, board.imgs)); }
+      function snap() { return JSON.stringify({ o: WB.refsOut(fc.toObject().objects, board.imgs), g: geo }); }
       function commit() {
         if (busy) return;
         var s = snap();
@@ -658,10 +949,10 @@ function wbUI(root, WB) {
       }
       function changed() { dirty = true; clearTimeout(saveTimer); saveTimer = setTimeout(persist, 700); syncUndo(); syncEmpty(); }
       function syncUndo() { $('.wb-undo').disabled = !hist.u.length || busy; $('.wb-redo').disabled = !hist.r.length || busy; }
-      function pageNow() { if (busy) return; board.pages[board.cur] = { objects: JSON.parse(lastSnap), vpt: fc.viewportTransform.slice(), h: hist }; }
+      function pageNow() { if (busy) return; var sn = JSON.parse(lastSnap); board.pages[board.cur] = { objects: sn.o, geo: sn.g, vpt: fc.viewportTransform.slice(), h: hist }; }
       function boardData(prune) {
         pageNow();
-        var pages = board.pages.map(function (p) { return { objects: p.objects, vpt: p.vpt }; }), imgs = board.imgs;
+        var pages = board.pages.map(function (p) { return { objects: p.objects, vpt: p.vpt, geo: p.geo || { n: 1, o: [] } }; }), imgs = board.imgs;
         if (prune) { var u = WB.usedImgs(pages); imgs = {}; Object.keys(board.imgs).forEach(function (k) { if (u[k]) imgs[k] = board.imgs[k]; }); }
         return { app: 'lemonmath-whiteboard', v: 1, theme: board.theme, grid: board.grid, cur: board.cur, pages: pages, imgs: imgs, at: new Date().toISOString() };
       }
@@ -686,16 +977,18 @@ function wbUI(root, WB) {
           busy = false; fc.discardActiveObject(); fc.requestRenderAll(); syncUndo(); syncEmpty(); syncSel();
         });
       }
+      /** a saved state of the page: Fabric objects + the figure */
+      function restore(sn) { geo = WB.cleanGeo(sn && sn.g); gcalc(); gsel = null; gpick = []; gdrag = null; return loadObjects(sn && sn.o); }
       function undo() {
         if (busy || !hist.u.length) return;
         brush.cancel();
         hist.r.push(lastSnap); lastSnap = hist.u.pop();
-        loadObjects(JSON.parse(lastSnap)).then(function () { lastSnap = snap(); changed(); });
+        restore(JSON.parse(lastSnap)).then(function () { lastSnap = snap(); changed(); });
       }
       function redo() {
         if (busy || !hist.r.length) return;
         hist.u.push(lastSnap); lastSnap = hist.r.pop();
-        loadObjects(JSON.parse(lastSnap)).then(function () { lastSnap = snap(); changed(); });
+        restore(JSON.parse(lastSnap)).then(function () { lastSnap = snap(); changed(); });
       }
 
       /* ---------- colours follow the board (black ink becomes white on a dark board) ---------- */
@@ -759,9 +1052,9 @@ function wbUI(root, WB) {
       function setVpt(v) { fc.setViewportTransform(v); fc.getObjects().forEach(function (o) { o.setCoords(); }); fc.requestRenderAll(); }
       function zoomAt(z, px, py) { z = Math.max(ZMIN, Math.min(ZMAX, z)); fc.zoomToPoint(new F.Point(px == null ? W / 2 : px, py == null ? H / 2 : py), z); fc.requestRenderAll(); }
       function fitAll() {
-        var objs = fc.getObjects();
-        if (!objs.length) { setVpt([1, 0, 0, 1, 0, 0]); return; }
-        var bb = null;
+        var objs = fc.getObjects(), gb = WB.geoBox(geo.o, gv);
+        if (!objs.length && !gb) { setVpt([1, 0, 0, 1, 0, 0]); return; }
+        var bb = gb ? { left: gb.left, top: gb.top, right: gb.left + gb.width, bottom: gb.top + gb.height } : null;
         objs.forEach(function (o) { var b = o.getBoundingRect(); bb = bb ? { left: Math.min(bb.left, b.left), top: Math.min(bb.top, b.top), right: Math.max(bb.right, b.left + b.width), bottom: Math.max(bb.bottom, b.top + b.height) } : { left: b.left, top: b.top, right: b.left + b.width, bottom: b.top + b.height }; });
         setVpt(WB.fit({ left: bb.left, top: bb.top, width: bb.right - bb.left, height: bb.bottom - bb.top }, W, H, 30, ZMIN, 2));
       }
@@ -780,7 +1073,7 @@ function wbUI(root, WB) {
       var local = function (e) { var r = stage.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
       var stop = function (e) { e.stopPropagation(); if (e.cancelable) e.preventDefault(); };
       function startGesture() {
-        brush.cancel(); draft = null; erasing = null; textAt0 = null; fc.clearContext(fc.contextTop);
+        brush.cancel(); draft = null; erasing = null; textAt0 = null; gdrag = null; fc.clearContext(fc.contextTop);
         var ids = Object.keys(touches), a = touches[ids[0]], b = touches[ids[1]] || a;
         gest = { v: fc.viewportTransform.slice(), mid: { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }, dist: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)), two: ids.length > 1 };
       }
@@ -826,16 +1119,18 @@ function wbUI(root, WB) {
       function setTool(t, keepSel) {
         if (fc.getActiveObject() && fc.getActiveObject().isEditing && t !== 'select') fc.getActiveObject().exitEditing();
         tool = t;
-        if (['select', 'hand', 'pen', 'hl', 'eraser', 'shape', 'text'].indexOf(t) >= 0) { opt.tool = t; saveOpt(); }
+        if (['select', 'hand', 'pen', 'hl', 'eraser', 'shape', 'text'].indexOf(t) >= 0 || isG(t)) { opt.tool = t; saveOpt(); }
+        if (isG(t)) { opt.gtool = t; saveOpt(); }
+        gpick = []; gdrag = null; if (t !== 'select') gsel = null;
         brush.cancel(); draft = null; erasing = null; fc.clearContext(fc.contextTop);
         fc.isDrawingMode = t === 'pen' || t === 'hl';
         var sel = t === 'select';
         fc.selection = sel; fc.skipTargetFind = !sel;
         if (!sel && !keepSel) fc.discardActiveObject();
-        fc.defaultCursor = t === 'hand' ? 'grab' : sel ? 'default' : t === 'text' ? 'text' : 'crosshair';
+        fc.defaultCursor = t === 'hand' ? 'grab' : sel ? 'default' : t === 'text' ? 'text' : 'crosshair';   // geometry tools: crosshair too
         fc.hoverCursor = sel ? 'move' : fc.defaultCursor;
         fc.freeDrawingCursor = 'crosshair';
-        $$('.wb-bar [data-tool]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-tool') === t ? 'true' : 'false'); });
+        $$('[data-tool]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-tool') === t ? 'true' : 'false'); });
         $('.wb-hint').textContent = S.hint[t] || '';
         syncProps(); fc.requestRenderAll();
       }
@@ -850,17 +1145,20 @@ function wbUI(root, WB) {
         var cu = $('.wb-cust'); cu.querySelector('i').style.background = opt.cust || '#E64980'; cu.classList.toggle('on', opt.c === -2);
         $$('.wb-sz').forEach(function (b) { b.setAttribute('aria-pressed', +b.getAttribute('data-s') === opt.s ? 'true' : 'false'); });
         $('.wb-fill').setAttribute('aria-pressed', opt.fill ? 'true' : 'false'); $('.wb-dash').setAttribute('aria-pressed', opt.dash ? 'true' : 'false');
+        var gs0 = tool === 'select' && gsel && gget(gsel);
         var shapeOpts = tool === 'shape' || (tool === 'select' && fc.getActiveObjects().some(function (o) { return o.lmK === 'shape'; }));
-        $('.wb-fill').hidden = $('.wb-dash').hidden = !shapeOpts;
+        $('.wb-dash').hidden = !(shapeOpts || isG(tool) || (gs0 && WB.isCurve(gs0.t)));
+        $('.wb-fill').hidden = !shapeOpts;
         brush.hl = tool === 'hl';
       }
       function syncSel() {
-        var objs = fc.getActiveObjects(), one = objs.length === 1 ? objs[0] : null;
-        $('.wb-selbar').hidden = !objs.length || tool !== 'select';
-        $('.wb-edit').hidden = !(one && (one.lmK === 'tex' || one.lmK === 'axes' || one.lmK === 'text'));
+        var objs = fc.getActiveObjects(), one = objs.length === 1 ? objs[0] : null, gs = gsel && gget(gsel);
+        $('.wb-selbar').hidden = !(objs.length || gs) || tool !== 'select';
+        $('.wb-dup').hidden = $('.wb-front').hidden = $('.wb-back').hidden = !!gs;
+        $('.wb-edit').hidden = gs ? !WB.isPt(gs.t) : !(one && (one.lmK === 'tex' || one.lmK === 'axes' || one.lmK === 'text'));
         syncProps();
       }
-      fc.on('selection:created', syncSel); fc.on('selection:updated', syncSel); fc.on('selection:cleared', syncSel);
+      fc.on('selection:created', function () { gsel = null; syncSel(); }); fc.on('selection:updated', syncSel); fc.on('selection:cleared', syncSel);
 
       /* drawing shapes: the outline follows the drag on the top layer, the object is made when the drag ends */
       var draft = null, erasing = null, textAt0 = null;
@@ -924,19 +1222,290 @@ function wbUI(root, WB) {
         c.fill(); c.stroke(); c.restore();
       }
 
+      /* ---------- geometry: a small toolbox of constructions; dragging a point moves everything built on it ----------
+       * The figure (geo) lives beside the Fabric objects: drawn under the writing in "before:render", kept in the undo
+       * steps and on each page. Its maths is in the plain part above (geoCompute and friends, unit-tested). */
+      var geo = { n: 1, o: [] }, gv = {}, gsel = null, gpick = [], gdrag = null, gdown = null, gtext = [];
+      var isG = function (t) { return GEO_TOOLS.indexOf(t) >= 0; };
+      var gget = function (id) { for (var i = 0; i < geo.o.length; i++) if (geo.o[i].id === id) return geo.o[i]; return null; };
+      function gcalc() { gv = WB.geoCompute(geo.o); return gv; }
+      var gtol = function () { return 11 / zoom(); };
+      function gnew(o) {
+        o.id = 'g' + geo.n++;
+        var t = colorTag();
+        if (t.lmCol) o.col = t.lmCol; else o.ci = t.lmC;
+        if (opt.s !== 1) o.w = opt.s;
+        if (opt.dash && WB.isCurve(o.t)) o.st = 1;
+        geo.o.push(o); gcalc();
+        return o.id;
+      }
+      /** a free point lands on a corner of the squares when it is close to one */
+      function gridSnap(p) {
+        if (['square', 'dots', 'oli'].indexOf(board.grid) < 0) return { x: p.x, y: p.y };
+        var q = { x: Math.round(p.x / WB.CELL) * WB.CELL, y: Math.round(p.y / WB.CELL) * WB.CELL };
+        return Math.hypot(q.x - p.x, q.y - p.y) <= 8 / zoom() ? q : { x: p.x, y: p.y };
+      }
+      /** the point a click means: one already there, where two lines cross, one on a line or circle, or a new free point */
+      function gpointAt(p) {
+        var tol = gtol(), id = WB.geoHit(geo.o, gv, p.x, p.y, tol, 'point');
+        if (id) return id;
+        var near = WB.geoNear(geo.o, gv, p.x, p.y, tol).slice(0, 4), i, j, k;
+        for (i = 0; i < near.length; i++) for (j = i + 1; j < near.length; j++) {
+          var m = WB.meet(gv[near[i]], gv[near[j]]);
+          for (k = 0; k < m.length; k++) if (m[k].ok && Math.hypot(m[k].x - p.x, m[k].y - p.y) <= tol) return gnew({ t: 'I', a: near[i], b: near[j], k: k, lb: WB.nextLabel(geo.o) });
+        }
+        if (near.length) return gnew({ t: 'O', on: near[0], s: WB.project(gv[near[0]], p.x, p.y), lb: WB.nextLabel(geo.o) });
+        var q = gridSnap(p);
+        return gnew({ t: 'P', x: q.x, y: q.y, lb: WB.nextLabel(geo.o) });
+      }
+      function gdone() { gpick = []; gcalc(); fc.clearContext(fc.contextTop); fc.requestRenderAll(); commit(); }
+      var NEED = { gseg: 2, gline: 2, gray: 2, gcirc: 2, gmid: 2, glen: 2, gbis: 3, gang: 3 };
+      /** one click of a geometry tool */
+      function gclick(p) {
+        var n0 = geo.n;
+        gclick1(p);
+        if (geo.n !== n0 && gpick.length) commit();   // a point made on the way (the first end of a segment…) is an undo step of its own
+      }
+      function gclick1(p) {
+        var t = tool, tol = gtol(), hp = WB.geoHit(geo.o, gv, p.x, p.y, tol, 'point'), hc = hp ? null : WB.geoHit(geo.o, gv, p.x, p.y, tol, 'curve'), ho = hc && gget(hc);
+        if (t === 'gpt') { gpointAt(p); gdone(); return; }
+        if (t === 'garea') { var f = WB.geoHit(geo.o, gv, p.x, p.y, tol, 'area'); if (f) { gnew({ t: 'D', m: 'area', of: f }); gdone(); } else status(S.gNoArea); return; }
+        if ((t === 'gmid' || t === 'glen') && !gpick.length && ho && ho.t === 'S') {   // a whole segment at once
+          gnew(t === 'gmid' ? { t: 'M', a: ho.a, b: ho.b, lb: WB.nextLabel(geo.o) } : { t: 'D', m: 'len', a: ho.a, b: ho.b });
+          gdone(); return;
+        }
+        if (t === 'gperp' || t === 'gpar') {   // one line and one point, either first
+          var line = gpick.filter(function (id) { return WB.isLine(gget(id).t); })[0], pt = gpick.filter(function (id) { return WB.isPt(gget(id).t); })[0];
+          if (!line && !hp && ho && WB.isLine(ho.t)) line = hc;
+          else if (!pt) pt = gpointAt(p);
+          else { status(S.gNeedLine); return; }
+          gpick = [line, pt].filter(Boolean);
+          if (line && pt) { gnew({ t: t === 'gperp' ? 'PL' : 'PA', p: pt, l: line }); gdone(); }
+          else { gcalc(); fc.requestRenderAll(); }
+          return;
+        }
+        if (t === 'gpoly') {
+          var v = gpointAt(p);
+          if (gpick.length >= 3 && v === gpick[0]) { gclose(); return; }
+          if (gpick.indexOf(v) < 0) gpick.push(v);
+          gcalc(); fc.requestRenderAll();
+          return;
+        }
+        var need = NEED[t];
+        if (!need) return;
+        var id = gpointAt(p);
+        if (gpick[gpick.length - 1] === id) return;   // the same point twice
+        gpick.push(id);
+        if (gpick.length < need) { gcalc(); fc.requestRenderAll(); return; }
+        var a = gpick[0], b = gpick[1], c = gpick[2];
+        if (t === 'gseg') gnew({ t: 'S', a: a, b: b });
+        else if (t === 'gline') gnew({ t: 'L', a: a, b: b });
+        else if (t === 'gray') gnew({ t: 'R', a: a, b: b });
+        else if (t === 'gcirc') gnew({ t: 'C', c: a, p: b });
+        else if (t === 'gmid') gnew({ t: 'M', a: a, b: b, lb: WB.nextLabel(geo.o) });
+        else if (t === 'glen') gnew({ t: 'D', m: 'len', a: a, b: b });
+        else if (t === 'gbis') gnew({ t: 'B', a: a, o: b, b: c });
+        else if (t === 'gang') gnew({ t: 'D', m: 'ang', a: a, o: b, b: c });
+        gdone();
+      }
+      /** close the polygon: its inside, and the sides that are not drawn yet */
+      function gclose() {
+        if (tool !== 'gpoly' || gpick.length < 3) return;
+        var ps = gpick.slice();
+        gnew({ t: 'G', ps: ps });
+        ps.forEach(function (a, i) {
+          var b = ps[(i + 1) % ps.length];
+          if (!geo.o.some(function (o) { return o.t === 'S' && ((o.a === a && o.b === b) || (o.a === b && o.b === a)); })) gnew({ t: 'S', a: a, b: b });
+        });
+        gdone();
+      }
+      /** the line-like value drawn across the view (a line both ways, a ray one way) */
+      function gends(v, view) {
+        var dx = v.x2 - v.x1, dy = v.y2 - v.y1, L = Math.sqrt(dx * dx + dy * dy) || 1, ux = dx / L, uy = dy / L;
+        if (v.k === 'S') return [v.x1, v.y1, v.x2, v.y2];
+        var cx = view.x + view.w / 2, cy = view.y + view.h / 2, t0 = (cx - v.x1) * ux + (cy - v.y1) * uy, R = view.w + view.h;
+        var a = v.k === 'R' ? 0 : t0 - R, b = v.k === 'R' ? Math.max(0, t0 + R) : t0 + R;
+        return [v.x1 + ux * a, v.y1 + uy * a, v.x1 + ux * b, v.y1 + uy * b];
+      }
+      function gtrace(c, o, v, view) {
+        c.beginPath();
+        if (v.r !== undefined) c.arc(v.cx, v.cy, v.r, 0, Math.PI * 2);
+        else if (v.pts) { v.pts.forEach(function (q, i) { if (i) c.lineTo(q.x, q.y); else c.moveTo(q.x, q.y); }); c.closePath(); }
+        else { var e = gends(v, view); c.moveTo(e[0], e[1]); c.lineTo(e[2], e[3]); }
+      }
+      /** draw a figure: polygons, lines and circles, angle marks, points, names, measures (sizes in screen pixels / z) */
+      function paintGeo(c, list, V, z, view, sel, boxes) {
+        var bg = th().bg, col = function (o) { return colorOf(o.ci === undefined && !o.col ? 0 : o.ci, o.col); };
+        var halo = function (txt, x, y) { c.lineWidth = 3.5 / z; c.strokeStyle = bg; c.lineJoin = 'round'; c.strokeText(txt, x, y); c.fillText(txt, x, y); };
+        c.save();
+        c.lineCap = 'round'; c.lineJoin = 'round';
+        list.forEach(function (o) {   // insides of polygons
+          var v = V[o.id];
+          if (o.t !== 'G' || !v) return;
+          gtrace(c, o, v, view); c.fillStyle = WB.hexRgba(col(o), o.id === sel ? 0.3 : 0.16); c.fill();
+        });
+        list.forEach(function (o) {   // lines and circles
+          var v = V[o.id];
+          if (!v || !WB.isCurve(o.t)) return;
+          var w = SIZES.shape[o.w === undefined ? 1 : o.w] / z;
+          if (o.id === sel) { gtrace(c, o, v, view); c.setLineDash([]); c.strokeStyle = WB.hexRgba(col(o), 0.3); c.lineWidth = w + 9 / z; c.stroke(); }
+          gtrace(c, o, v, view); c.setLineDash(o.st ? [w * 3.2, w * 2.6] : []); c.strokeStyle = col(o); c.lineWidth = w; c.stroke();
+        });
+        c.setLineDash([]);
+        list.forEach(function (o) {   // angle marks
+          var v = V[o.id];
+          if (o.t !== 'D' || o.m !== 'ang' || !v) return;
+          var d = v.a2 - v.a1;
+          while (d > Math.PI) d -= 2 * Math.PI;
+          while (d <= -Math.PI) d += 2 * Math.PI;
+          c.strokeStyle = col(o); c.lineWidth = 1.6 / z; c.beginPath();
+          if (Math.abs(v.val - 90) < 0.05) {
+            var r = 13 / z, u = [Math.cos(v.a1), Math.sin(v.a1)], w2 = [Math.cos(v.a2), Math.sin(v.a2)];
+            c.moveTo(v.at.x + r * u[0], v.at.y + r * u[1]); c.lineTo(v.at.x + r * (u[0] + w2[0]), v.at.y + r * (u[1] + w2[1])); c.lineTo(v.at.x + r * w2[0], v.at.y + r * w2[1]);
+          } else c.arc(v.at.x, v.at.y, 20 / z, v.a1, v.a1 + d, d < 0);
+          c.stroke();
+        });
+        list.forEach(function (o) {   // points: filled = can be dragged, hollow = built from others
+          var v = V[o.id];
+          if (!v || !WB.isPt(o.t)) return;
+          var free = o.t === 'P' || o.t === 'O', r = (free ? 4.8 : 4.2) / z;
+          if (o.id === sel) { c.beginPath(); c.arc(v.x, v.y, 10 / z, 0, Math.PI * 2); c.fillStyle = WB.hexRgba(col(o), 0.28); c.fill(); }
+          c.beginPath(); c.arc(v.x, v.y, r, 0, Math.PI * 2);
+          c.fillStyle = free ? col(o) : bg; c.fill(); c.lineWidth = (free ? 1.6 : 2) / z; c.strokeStyle = free ? bg : col(o); c.stroke();
+        });
+        c.textBaseline = 'alphabetic'; c.textAlign = 'left';
+        c.font = 'italic ' + (20 / z) + 'px "Times New Roman", Times, serif';
+        list.forEach(function (o) {   // names
+          var v = V[o.id];
+          if (!v || !o.lb || !WB.isPt(o.t)) return;
+          c.fillStyle = col(o); halo(o.lb, v.x + 7 / z, v.y - 8 / z);
+        });
+        c.font = (15 / z) + 'px Arial, Helvetica, sans-serif';
+        list.forEach(function (o) {   // measures, next to what they measure
+          var v = V[o.id];
+          if (o.t !== 'D' || !v) return;
+          var txt = WB.geoText(list, o, v, lang), x = v.at.x, y = v.at.y, tw = c.measureText(txt).width, fh = 15 / z;
+          if (v.kind === 'len') { var L = Math.hypot(v.dir.x, v.dir.y) || 1, nx = v.dir.y / L, ny = -v.dir.x / L; if (ny > 0) { nx = -nx; ny = -ny; } x += nx * 16 / z - tw / 2; y += ny * 16 / z + fh / 3; }
+          else if (v.kind === 'ang') { var mid = v.a1 + (function () { var d = v.a2 - v.a1; while (d > Math.PI) d -= 2 * Math.PI; while (d <= -Math.PI) d += 2 * Math.PI; return d / 2; })(); var cm = Math.cos(mid); x += cm * 32 / z - (Math.abs(cm) < 0.3 ? tw / 2 : cm > 0 ? 0 : tw); y += Math.sin(mid) * 32 / z + fh / 3; }   // the text starts out along the bisector, clear of the vertex and its name
+          else { x -= tw / 2; y += fh / 3; }
+          x += o.dx || 0; y += o.dy || 0;
+          if (o.id === sel) { c.fillStyle = WB.hexRgba(col(o), 0.25); c.fillRect(x - 4 / z, y - fh, tw + 8 / z, fh * 1.35); }
+          c.fillStyle = col(o); halo(txt, x, y);
+          if (boxes) boxes.push({ id: o.id, x: x - 4 / z, y: y - fh, w: tw + 8 / z, h: fh * 1.35 });
+        });
+        c.restore();
+      }
+      fc.on('before:render', function (ev) {
+        var c = ev.ctx, v = fc.viewportTransform, z = v[0];
+        gtext = [];
+        if (!geo.o.length) return;
+        c.save(); c.transform(v[0], v[1], v[2], v[3], v[4], v[5]);
+        paintGeo(c, geo.o, gv, z, { x: -v[4] / z, y: -v[5] / z, w: fc.width / z, h: fc.height / z }, tool === 'select' ? gsel : null, gtext);
+        c.restore();
+      });
+      function gtextHit(p) { for (var i = gtext.length - 1; i >= 0; i--) { var b = gtext[i]; if (p.x >= b.x && p.x <= b.x + b.w && p.y >= b.y && p.y <= b.y + b.h) return b.id; } return null; }
+      /** while a tool waits for its next point: the rubber band, and what a click would take */
+      function gpreview(p) {
+        var c = fc.contextTop, v = fc.viewportTransform, z = v[0];
+        fc.clearContext(c);
+        c.save(); c.transform(v[0], v[1], v[2], v[3], v[4], v[5]);
+        var col = curColor(), pts = gpick.map(function (id) { return gv[id]; }).filter(function (q) { return q && q.x !== undefined; }), last = pts[pts.length - 1];
+        c.strokeStyle = col; c.lineWidth = 1.5 / z; c.setLineDash([6 / z, 5 / z]);
+        if (last && p) {
+          c.beginPath();
+          if (tool === 'gcirc') c.arc(last.x, last.y, Math.hypot(p.x - last.x, p.y - last.y), 0, Math.PI * 2);
+          else if (tool === 'gpoly' || tool === 'gang' || tool === 'gbis') { c.moveTo(pts[0].x, pts[0].y); pts.forEach(function (q) { c.lineTo(q.x, q.y); }); c.lineTo(p.x, p.y); }
+          else if (tool !== 'gperp' && tool !== 'gpar') { c.moveTo(last.x, last.y); c.lineTo(p.x, p.y); }
+          c.stroke();
+        }
+        c.setLineDash([]);
+        var line = gpick.filter(function (id) { return gget(id) && WB.isCurve(gget(id).t); })[0];
+        if (line && gv[line]) { gtrace(c, gget(line), gv[line], { x: -v[4] / z, y: -v[5] / z, w: W / z, h: H / z }); c.strokeStyle = WB.hexRgba(col, 0.35); c.lineWidth = 9 / z; c.stroke(); }
+        if (p) {
+          var hp = WB.geoHit(geo.o, gv, p.x, p.y, gtol(), 'point');
+          if (hp) { var q = gv[hp]; c.beginPath(); c.arc(q.x, q.y, 10 / z, 0, Math.PI * 2); c.lineWidth = 2 / z; c.strokeStyle = col; c.stroke(); }
+          else {
+            var want = tool === 'garea' ? 'area' : 'curve', hc = WB.geoHit(geo.o, gv, p.x, p.y, gtol(), want);
+            if (hc && gv[hc]) { gtrace(c, gget(hc), gv[hc], { x: -v[4] / z, y: -v[5] / z, w: W / z, h: H / z }); if (want === 'area') { c.fillStyle = WB.hexRgba(col, 0.15); c.fill(); } else { c.strokeStyle = WB.hexRgba(col, 0.35); c.lineWidth = 7 / z; c.stroke(); } }
+          }
+        }
+        c.restore();
+      }
+      /* Select tool: a point (or a line, circle, polygon between free points) is dragged before Fabric sees the press. */
+      root.addEventListener('pointerdown', function (e) {
+        if (e.defaultPrevented || pan || gest || busy || tool !== 'select' || e.button > 0) return;
+        if (!stage.contains(e.target) || e.target.closest('.wb-float, .wb-dlg')) return;
+        var act = fc.getActiveObject();
+        if (act && act.isEditing) return;
+        var p = fc.getScenePoint(e);
+        if (act && act.containsPoint(p)) return;   // what Fabric has selected keeps working as usual
+        var tx = WB.geoHit(geo.o, gv, p.x, p.y, gtol(), 'point') ? null : gtextHit(p);
+        var id = tx || WB.geoHit(geo.o, gv, p.x, p.y, gtol(), 'any');
+        if (!id) { if (gsel) { gsel = null; syncSel(); fc.requestRenderAll(); } return; }
+        fc.discardActiveObject(); gsel = id; syncSel();
+        var movers = WB.geoMovers(geo.o, id), md = gget(id);
+        if (tx && md) gdrag = { id: id, text: true, start: { x: p.x, y: p.y }, ox: md.dx || 0, oy: md.dy || 0, moved: false };   // a measure's text: move it out of the way
+        else if (movers.length) gdrag = { id: id, start: { x: p.x, y: p.y }, orig: movers.map(function (m) { var o = gget(m); return { o: o, x: o.x, y: o.y }; }), moved: false };
+        fc.requestRenderAll(); stop(e);
+      }, true);
+      root.addEventListener('pointermove', function (e) {
+        if (!gdrag || gest) return;
+        var p = fc.getScenePoint(e), o0 = gget(gdrag.id);
+        if (!o0) { gdrag = null; return; }
+        if (gdrag.text) { o0.dx = gdrag.ox + p.x - gdrag.start.x; o0.dy = gdrag.oy + p.y - gdrag.start.y; }
+        else if (o0.t === 'O') { var on = gv[o0.on]; if (on) o0.s = WB.project(on, p.x, p.y); }
+        else if (o0.t === 'P') { var q = gridSnap(p); o0.x = q.x; o0.y = q.y; }
+        else { var dx = p.x - gdrag.start.x, dy = p.y - gdrag.start.y; gdrag.orig.forEach(function (m) { m.o.x = m.x + dx; m.o.y = m.y + dy; }); }
+        gdrag.moved = true; gcalc(); fc.requestRenderAll(); stop(e);
+      }, true);
+      var gup = function (e) { if (!gdrag) return; var moved = gdrag.moved; gdrag = null; if (moved) commit(); e.stopPropagation(); };
+      root.addEventListener('pointerup', gup, true); root.addEventListener('pointercancel', gup, true);
+      stage.addEventListener('dblclick', function (e) {   // double-click a point: give it another name
+        if (tool !== 'select' || e.target.closest('.wb-float, .wb-dlg')) return;
+        var id = WB.geoHit(geo.o, gv, fc.getScenePoint(e).x, fc.getScenePoint(e).y, gtol(), 'point');
+        if (id) { e.stopPropagation(); renamePoint(id); }
+      }, true);
+      function renamePoint(id) {
+        var o = gget(id);
+        if (!o) return;
+        openDlg(S.renameH, '<label class="wb-dlg-l">' + esc(S.renameL) + '<input type="text" class="wb-rn" maxlength="6" autocomplete="off" spellcheck="false" value="' + esc(o.lb || '') + '"></label>', S.save, function () {
+          var v = $('.wb-rn').value.trim().slice(0, 6);
+          if (v) o.lb = v; else delete o.lb;
+          closeDlg(); fc.requestRenderAll(); commit();
+        });
+        $('.wb-rn').focus(); $('.wb-rn').select();
+        $('.wb-rn').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); $('.wb-ok').click(); } });
+      }
+      function gdelete() {
+        if (!gsel) return false;
+        var before = geo.o.length;
+        geo.o = WB.geoRemove(geo.o, gsel); gsel = null; gcalc(); syncSel(); fc.requestRenderAll(); commit();
+        status(S.gRemoved(before - geo.o.length));
+        return true;
+      }
+      function gstyle(fn) { var o = gsel && gget(gsel); if (!o || tool !== 'select') return false; fn(o); fc.requestRenderAll(); commit(); return true; }
+
+
       fc.on('mouse:down', function (o) {
         if (busy || gest || pan) return;
         var p = o.scenePoint;
         if (tool === 'eraser') { erasing = { n: 0, last: null }; eraseAt(p); eraserRing(o.viewportPoint); }
         else if (tool === 'shape') { draft = { kind: opt.shape, a: { x: p.x, y: p.y }, b: { x: p.x, y: p.y }, shift: o.e.shiftKey, center: o.e.altKey }; }
         else if (tool === 'text') textAt0 = { x: p.x, y: p.y };
+        else if (isG(tool)) { gdown = { x: o.viewportPoint.x, y: o.viewportPoint.y, n: gpick.length }; gclick(p); }
       });
       fc.on('mouse:move', function (o) {
         if (gest || pan) return;
         if (tool === 'eraser') { if (erasing) eraseAt(o.scenePoint); eraserRing(o.viewportPoint); }
         else if (draft) { draft.b = { x: o.scenePoint.x, y: o.scenePoint.y }; draft.shift = o.e.shiftKey; draft.center = o.e.altKey; drawDraft(); }
+        else if (isG(tool)) gpreview(o.scenePoint);
+        else if (tool === 'select' && !gdrag) { var hg = WB.geoHit(geo.o, gv, o.scenePoint.x, o.scenePoint.y, gtol(), 'any'); if (hg && !o.target) fc.setCursor(WB.geoMovers(geo.o, hg).length ? 'move' : 'pointer'); }
       });
-      fc.on('mouse:up', function () {
+      fc.on('mouse:up', function (o) {
+        if (gdown && isG(tool)) {   // press on one point and let go on another: both points at once
+          var dn = gdown; gdown = null;
+          if (NEED[tool] === 2 && gpick.length === 1 && dn.n === 0 && Math.hypot(o.viewportPoint.x - dn.x, o.viewportPoint.y - dn.y) > 12) gclick(o.scenePoint);
+        }
         if (erasing) { var n = erasing.n; erasing = null; if (n) commit(); }
         if (draft) finishDraft();
         if (textAt0 && tool === 'text') { var q = textAt0; textAt0 = null; textAt(q); }
@@ -1027,7 +1596,7 @@ function wbUI(root, WB) {
           $('.wb-mf').innerHTML = ''; $('.wb-mf').appendChild(mf);
           mf.value = ta.value;
           mf.addEventListener('input', function () { ta.value = mf.value; });
-          setTimeout(function () { try { mf.focus(); } catch (e) {} }, 30);
+          if (!dlg.contains(d.activeElement) || d.activeElement === d.body) { try { mf.focus(); } catch (e) {} }   // only if the teacher is not typing in the LaTeX box already
         }).catch(function () { if ($('.wb-mf')) $('.wb-mf').innerHTML = '<p class="tl-help">' + esc(S.texFail) + '</p>'; ta.focus(); });
         ta.addEventListener('input', function () { if (mf) mf.value = ta.value; });
         $$('.wb-tpl button').forEach(function (b) {
@@ -1101,7 +1670,7 @@ function wbUI(root, WB) {
           }
           g.setCoords(); closeDlg(); setTool('select'); fc.setActiveObject(g); fc.requestRenderAll(); commit();
         }
-        setTimeout(function () { var f = $('.wb-x0'); if (f) f.focus(); }, 30);
+        $('.wb-x0').focus();   // at once: a delayed focus could pull typing out of the field the teacher is already in
       }
 
       /* ---------- pictures: file, paste, drag and drop ---------- */
@@ -1169,13 +1738,14 @@ function wbUI(root, WB) {
       }
       function duplicate() { var objs = fc.getActiveObjects(); if (!objs.length) return; Promise.all(objs.map(function (o) { return o.clone(PROPS); })).then(function (list) { clip = list; pasteClip(); }); }
       function deleteSel() {
+        if (gdelete()) return;
         var objs = fc.getActiveObjects();
         if (!objs.length || objs.some(function (o) { return o.isEditing; })) return;
         fc.discardActiveObject(); objs.forEach(function (o) { fc.remove(o); }); fc.requestRenderAll(); commit();
       }
 
       /* ---------- the toolbar ---------- */
-      $$('.wb-bar [data-tool]').forEach(function (b) {
+      $$('[data-tool]').forEach(function (b) {
         b.addEventListener('click', function () {
           var t = b.getAttribute('data-tool');
           if (t === 'image') { imgF.click(); return; }
@@ -1184,6 +1754,14 @@ function wbUI(root, WB) {
           setTool(t);
         });
       });
+      var gbox = $('.wb-geo'), gbtn = $('.wb-geo-btn');
+      function geoBoxOn(on) { gbox.hidden = !on; gbtn.setAttribute('aria-pressed', on ? 'true' : 'false'); opt.geo = !!on; saveOpt(); }
+      gbtn.addEventListener('click', function () {
+        var on = gbox.hidden;
+        geoBoxOn(on);
+        if (on) setTool(isG(opt.gtool) ? opt.gtool : 'gseg'); else if (isG(tool)) setTool('select');
+      });
+      if (opt.geo) geoBoxOn(true);
       var shp = $('.wb-shapes'), caret = $('.wb-caret');
       var shapesOpen = function (on) { shp.hidden = !on; caret.setAttribute('aria-expanded', on ? 'true' : 'false'); };
       caret.addEventListener('click', function (e) { e.stopPropagation(); shapesOpen(shp.hidden); });
@@ -1212,15 +1790,17 @@ function wbUI(root, WB) {
         return null;
       }
       $$('.wb-sw[data-c]').forEach(function (b) {
-        b.addEventListener('click', function () { opt.c = +b.getAttribute('data-c'); saveOpt(); syncProps(); applySel(setColorOn); });
+        b.addEventListener('click', function () { opt.c = +b.getAttribute('data-c'); saveOpt(); syncProps(); if (!gstyle(gcolor)) applySel(setColorOn); });
       });
       var cust = $('.wb-cust input');
       if (opt.cust) cust.value = opt.cust;
       cust.addEventListener('input', function () { opt.cust = cust.value; opt.c = -2; saveOpt(); syncProps(); });
-      cust.addEventListener('change', function () { opt.cust = cust.value; opt.c = -2; saveOpt(); syncProps(); applySel(setColorOn); });
+      cust.addEventListener('change', function () { opt.cust = cust.value; opt.c = -2; saveOpt(); syncProps(); if (!gstyle(gcolor)) applySel(setColorOn); });
+      function gcolor(o) { delete o.ci; delete o.col; var t = colorTag(); if (t.lmCol) o.col = t.lmCol; else o.ci = t.lmC; }
       $$('.wb-sz').forEach(function (b) {
         b.addEventListener('click', function () {
           opt.s = +b.getAttribute('data-s'); saveOpt(); syncProps();
+          if (gstyle(function (o) { if (opt.s === 1) delete o.w; else o.w = opt.s; })) return;
           applySel(function (o) {
             if (o.lmK === 'shape') { var w = SIZES.shape[opt.s] / zoom(); o.set({ strokeWidth: w, strokeDashArray: o.strokeDashArray ? [w * 3, w * 2.6] : null }); }
             else if (o.lmK === 'text') o.set('fontSize', SIZES.text[opt.s] / zoom() / (o.scaleY || 1));
@@ -1233,6 +1813,7 @@ function wbUI(root, WB) {
       });
       $('.wb-dash').addEventListener('click', function () {
         opt.dash = !opt.dash; saveOpt(); syncProps();
+        if (gstyle(function (o) { if (opt.dash) o.st = 1; else delete o.st; })) return;
         applySel(function (o) { if (o.lmK === 'shape') o.set('strokeDashArray', opt.dash ? [o.strokeWidth * 3, o.strokeWidth * 2.6] : null); });
       });
       $('.wb-undo').addEventListener('click', undo);
@@ -1243,7 +1824,9 @@ function wbUI(root, WB) {
       $('.wb-back').addEventListener('click', function () { fc.getActiveObjects().slice().reverse().forEach(function (o) { fc.sendObjectToBack(o); }); fc.requestRenderAll(); commit(); });
       $('.wb-edit').addEventListener('click', function () {
         var o = fc.getActiveObject();
-        if (!o) return;
+        if (!o && !gsel) return;
+        o = o || {};
+        if (gsel) { renamePoint(gsel); return; }
         if (o.lmK === 'tex') openTex(o); else if (o.lmK === 'axes') openAxes(o);
         else if (o.lmK === 'text' && o.enterEditing) { o.enterEditing(); o.selectAll(); if (o.hiddenTextarea) o.hiddenTextarea.focus(); fc.requestRenderAll(); }
       });
@@ -1280,7 +1863,7 @@ function wbUI(root, WB) {
         board.cur = i;
         var p = board.pages[i];
         hist = p.h || { u: [], r: [] };
-        return loadObjects(p.objects).then(function () { setVpt(p.vpt || [1, 0, 0, 1, 0, 0]); lastSnap = snap(); syncPages(); syncUndo(); drawBg(true); });
+        return restore({ o: p.objects, g: p.geo }).then(function () { setVpt(p.vpt || [1, 0, 0, 1, 0, 0]); lastSnap = snap(); syncPages(); syncUndo(); drawBg(true); });
       }
       function goPage(i) {
         if (busy || i < 0 || i >= board.pages.length || i === board.cur) return;
@@ -1292,7 +1875,7 @@ function wbUI(root, WB) {
       $('.wb-padd').addEventListener('click', function () {
         if (busy) return;
         fc.discardActiveObject(); pageNow();
-        board.pages.splice(board.cur + 1, 0, { objects: [], vpt: [1, 0, 0, 1, 0, 0] });
+        board.pages.splice(board.cur + 1, 0, { objects: [], vpt: [1, 0, 0, 1, 0, 0], geo: { n: 1, o: [] } });
         showPage(board.cur + 1).then(function () { dirty = true; persist(); });
       });
       var pdel = $('.wb-pdel'), delArmed = 0;
@@ -1300,16 +1883,17 @@ function wbUI(root, WB) {
         if (busy) return;
         if (!delArmed) { delArmed = setTimeout(function () { delArmed = 0; pdel.classList.remove('wb-armed'); status(''); }, 3500); pdel.classList.add('wb-armed'); status(S.delSure, true); return; }
         clearTimeout(delArmed); delArmed = 0; pdel.classList.remove('wb-armed'); status('');
-        if (board.pages.length === 1) { fc.discardActiveObject(); fc.remove.apply(fc, fc.getObjects()); fc.requestRenderAll(); commit(); return; }
+        if (board.pages.length === 1) { fc.discardActiveObject(); fc.remove.apply(fc, fc.getObjects()); geo.o = []; gsel = null; gcalc(); fc.requestRenderAll(); commit(); return; }
         board.pages.splice(board.cur, 1);
         showPage(Math.min(board.cur, board.pages.length - 1)).then(function () { dirty = true; persist(); });
       });
 
       /* ---------- files: save, open, PNG, PDF, print ---------- */
-      function pageCanvas(objs) {
+      function pageCanvas(objs, gm) {
+        var gl = gm && Array.isArray(gm.o) ? WB.cleanGeo(gm).o : [], gV = WB.geoCompute(gl), gb = WB.geoBox(gl, gV);
         var el = d.createElement('canvas'), sc = new F.StaticCanvas(el, { width: 10, height: 10, enableRetinaScaling: false, renderOnAddRemove: false });
         return sc.loadFromJSON({ objects: WB.refsIn(JSON.parse(JSON.stringify(objs || [])), board.imgs) }).then(function () { return recolor(sc.getObjects()); }).then(function () {
-          var bb = null;
+          var bb = gb ? { l: gb.left, t: gb.top, r: gb.left + gb.width, b: gb.top + gb.height } : null;
           sc.getObjects().forEach(function (o) { var b = o.getBoundingRect(); bb = bb ? { l: Math.min(bb.l, b.left), t: Math.min(bb.t, b.top), r: Math.max(bb.r, b.left + b.width), b: Math.max(bb.b, b.top + b.height) } : { l: b.left, t: b.top, r: b.left + b.width, b: b.top + b.height }; });
           var v = fc.viewportTransform, rect = bb ? { x: bb.l - 40, y: bb.t - 40, w: bb.r - bb.l + 80, h: bb.b - bb.t + 80 } : { x: -v[4] / v[0], y: -v[5] / v[0], w: W / v[0], h: H / v[0] };
           var s = Math.max(0.2, Math.min(2, 4000 / Math.max(rect.w, rect.h)));
@@ -1319,12 +1903,13 @@ function wbUI(root, WB) {
           var c = out.getContext('2d');
           c.fillStyle = th().bg; c.fillRect(0, 0, out.width, out.height);
           paintGrid(c, [s, 0, 0, s, -rect.x * s, -rect.y * s], rect, 1);
+          if (gl.length) { c.save(); c.setTransform(s, 0, 0, s, -rect.x * s, -rect.y * s); paintGeo(c, gl, gV, 1, rect, null, null); c.restore(); }   // the figure under the writing, as on screen
           c.drawImage(objsCanvas, 0, 0);
           sc.dispose();
           return out;
         });
       }
-      function allPages() { pageNow(); var list = board.pages.map(function (p) { return p.objects; }), out = []; return list.reduce(function (pr, objs) { return pr.then(function () { return pageCanvas(objs).then(function (c) { out.push(c); }); }); }, Promise.resolve()).then(function () { return out; }); }
+      function allPages() { pageNow(); var out = []; return board.pages.reduce(function (pr, pg) { return pr.then(function () { return pageCanvas(pg.objects, pg.geo).then(function (c) { out.push(c); }); }); }, Promise.resolve()).then(function () { return out; }); }
       function act(a) {
         $('.wb-file').open = false;
         if (busy) return;
@@ -1332,7 +1917,7 @@ function wbUI(root, WB) {
         else if (a === 'open') $('.wb-boardf').click();
         else if (a === 'png') {
           status(S.making, true); pageNow();
-          pageCanvas(board.pages[board.cur].objects).then(function (c) {
+          pageCanvas(board.pages[board.cur].objects, board.pages[board.cur].geo).then(function (c) {
             c.toBlob(function (b) {
               if (!b) { status(S.pdfFail); return; }
               var u = URL.createObjectURL(b), x = d.createElement('a'); x.href = u; x.download = WB.fileName(lang, null, 'png', board.pages.length > 1 ? board.cur + 1 : 0); d.body.appendChild(x); x.click();
@@ -1368,8 +1953,8 @@ function wbUI(root, WB) {
             if (!left) go(); else Array.prototype.forEach.call(imgs, function (im) { if (im.complete) { if (!--left) go(); } else im.onload = im.onerror = function () { if (!--left) go(); }; });
           }).catch(function () { status(S.pdfFail); });
         } else if (a === 'clear') {
-          if (!fc.getObjects().length) return;
-          fc.discardActiveObject(); fc.remove.apply(fc, fc.getObjects()); fc.requestRenderAll(); commit(); status(S.cleared);
+          if (!fc.getObjects().length && !geo.o.length) return;
+          fc.discardActiveObject(); fc.remove.apply(fc, fc.getObjects()); geo.o = []; gsel = null; gpick = []; gcalc(); fc.requestRenderAll(); commit(); status(S.cleared);
         }
       }
       $$('.wb-menu [data-act]').forEach(function (b) { b.addEventListener('click', function () { act(b.getAttribute('data-act')); }); });
@@ -1414,9 +1999,10 @@ function wbUI(root, WB) {
         if (mod && k === 'c') { if (fc.getActiveObjects().length) copySel(); return; }
         if (mod && k === 'a' && tool === 'select') { e.preventDefault(); var all = fc.getObjects(); if (all.length) { fc.setActiveObject(new F.ActiveSelection(all, { canvas: fc })); fc.requestRenderAll(); } return; }
         if (mod || e.altKey) return;
-        if ((k === 'delete' || k === 'backspace') && fc.getActiveObjects().length) { e.preventDefault(); deleteSel(); return; }
+        if ((k === 'delete' || k === 'backspace') && (fc.getActiveObjects().length || gsel)) { e.preventDefault(); deleteSel(); return; }
+        if (k === 'enter' && tool === 'gpoly') { e.preventDefault(); gclose(); return; }
         if (k === ' ') { e.preventDefault(); if (!spaceHeld) { spaceHeld = true; stage.classList.add('wb-space'); } return; }
-        if (k === 'escape') { fc.discardActiveObject(); fc.requestRenderAll(); shapesOpen(false); return; }
+        if (k === 'escape') { fc.discardActiveObject(); gsel = null; gpick = []; fc.clearContext(fc.contextTop); syncSel(); fc.requestRenderAll(); shapesOpen(false); return; }
         if (k === 'pagedown') { e.preventDefault(); goPage(board.cur + 1); return; }
         if (k === 'pageup') { e.preventDefault(); goPage(board.cur - 1); return; }
         if (k === '+' || k === '=') { zoomAt(zoom() * 1.25); return; }
@@ -1431,12 +2017,12 @@ function wbUI(root, WB) {
       });
       d.addEventListener('keyup', function (e) { if (e.key === ' ' && spaceHeld) { spaceHeld = false; stage.classList.remove('wb-space'); } });
 
-      function syncEmpty() { $('.wb-empty').hidden = !!fc.getObjects().length || board.pages.length > 1; }
+      function syncEmpty() { $('.wb-empty').hidden = !!fc.getObjects().length || geo.o.length > 0 || board.pages.length > 1; }
 
       /* ---------- go ---------- */
       syncShapeBtn(); setTool(tool); syncSel();
       showPage(board.cur).then(function () { drawBg(true); syncEmpty(); });
-      root.__lmWB = { fc: fc, board: function () { return boardData(false); }, setTool: setTool, undo: undo, redo: redo, page: goPage };   // for the automatic tests
+      root.__lmWB = { fc: fc, board: function () { return boardData(false); }, geo: function () { return { o: JSON.parse(JSON.stringify(geo.o)), v: gv }; }, setTool: setTool, undo: undo, redo: redo, page: goPage };   // for the automatic tests
     }
   });
 }

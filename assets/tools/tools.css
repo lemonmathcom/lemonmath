@@ -451,6 +451,10 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .wb-zl { min-width: 56px !important; font-variant-numeric: tabular-nums; }
 .wb-pno { padding: 0 6px; font: 800 .9rem var(--font); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .wb-pdel.wb-armed { background: #FEE2E2 !important; color: #B91C1C !important; }
+.wb-geo { top: 10px; bottom: auto; left: 10px; flex-direction: column; flex-wrap: wrap; align-content: flex-start; max-height: calc(100% - 76px); }
+.wb-geo[hidden] { display: none; }
+.wb-geo .wb-b[aria-pressed="true"] { background: var(--lemon); color: var(--lemon-ink); }
+.wb-gsep { flex: none; width: 26px; height: 1px; margin: 3px 5px; background: rgba(0, 0, 0, .14); }
 
 .wb-dlg { position: absolute; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center; padding: 12px; background: rgba(20, 20, 28, .38); user-select: text; -webkit-user-select: text; }
 .wb-dlg[hidden] { display: none; }

@@ -663,8 +663,8 @@
         "vi": "Bảng viết"
       },
       "short": {
-        "en": "A board for the lesson: pen with pressure, shapes, formulas, coordinate grids with graphs, pictures, several pages; save, PDF and print.",
-        "vi": "Bảng viết cho tiết học: bút có lực nhấn, hình vẽ, công thức, hệ trục và đồ thị, chèn ảnh, nhiều trang; lưu, xuất PDF, in."
+        "en": "A board for the lesson: pen with pressure, dynamic geometry you can drag (measures update), formulas, graphs, pictures, several pages; save, PDF, print.",
+        "vi": "Bảng viết cho tiết học: bút có lực nhấn, dựng hình học kéo được (số đo tự đổi), công thức, đồ thị, chèn ảnh, nhiều trang; lưu, xuất PDF, in."
       },
       "added": "2026-12-01",
       "slug": {
@@ -686,7 +686,13 @@
           "coordinate grid",
           "graph",
           "projector",
-          "pdf"
+          "pdf",
+          "dynamic geometry",
+          "construction",
+          "compass",
+          "midpoint",
+          "perpendicular",
+          "angle"
         ],
         "vi": [
           "bảng viết",
@@ -703,7 +709,13 @@
           "đồ thị",
           "máy chiếu",
           "ô li",
-          "pdf"
+          "pdf",
+          "hình học động",
+          "dựng hình",
+          "com-pa",
+          "trung điểm",
+          "đường vuông góc",
+          "đo góc"
         ]
       },
       "related": [

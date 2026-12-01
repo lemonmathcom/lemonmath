@@ -1,6 +1,6 @@
 ---
 title: Bảng viết trực tuyến cho giờ Toán: bút cảm ứng, công thức, đồ thị
-description: Bảng viết miễn phí cho giáo viên Toán: bút có lực nhấn, hình vẽ, công thức, hệ trục và đồ thị, chèn ảnh, nền ô li, nhiều trang. Lưu, xuất PDF, in. Không cần tài khoản.
+description: Bảng viết miễn phí cho giáo viên Toán: bút có lực nhấn, dựng hình học kéo được, công thức, hệ trục và đồ thị, chèn ảnh, nhiều trang. Lưu, xuất PDF, in.
 ---
 
 ## Cách dùng
@@ -14,6 +14,18 @@ description: Bảng viết miễn phí cho giáo viên Toán: bút có lực nh�
 7. **Chèn ảnh** từ máy, hoặc dán ảnh chụp màn hình (Ctrl+V), hoặc kéo thả ảnh vào bảng, rồi viết chữa bài ngay trên ảnh.
 
 Kéo bảng bằng công cụ **Kéo bảng**, hoặc giữ phím cách rồi kéo chuột. Lăn chuột để cuộn, **Ctrl + lăn chuột** để phóng to, thu nhỏ; trên máy tính bảng thì dùng hai ngón tay. Khi đã dùng bút cảm ứng, bàn tay tì lên màn hình chỉ kéo bảng chứ không để lại vết.
+
+## Hình học: dựng hình, kéo một điểm cả hình đổi theo
+
+Bấm nút **com-pa** trên thanh công cụ để mở hộp **Hình học** dọc bên trái bảng. Hình dựng ở đây khác hình vẽ tay: mỗi đối tượng nhớ mình được dựng từ đâu, nên khi kéo một đỉnh, các tính chất vẫn giữ nguyên.
+
+- **Điểm**: bấm chỗ trống để đặt điểm, điểm tự có tên $A, B, C, \ldots$ Bấm lên một đường để lấy điểm nằm trên đường đó, bấm đúng chỗ hai đường cắt nhau để lấy giao điểm. Khi nền kẻ ô, điểm tự rơi vào góc ô gần nhất.
+- **Đoạn thẳng, đường thẳng, tia, đường tròn, đa giác**: bấm lần lượt các điểm (điểm có sẵn hoặc chỗ trống). Đa giác khép lại khi bấm lại đỉnh đầu hoặc nhấn Enter.
+- **Trung điểm, đường vuông góc, đường song song, tia phân giác**: bấm vào đoạn thẳng hay đường thẳng và điểm cần dùng.
+- **Đo độ dài, đo góc, đo diện tích**: số đo hiện ngay cạnh hình và tự đổi khi kéo; đơn vị là cạnh một ô vuông của bảng.
+- Dùng công cụ **Chọn** để kéo: điểm tô đặc kéo được, điểm rỗng là điểm dựng từ hình khác (trung điểm, giao điểm). Bấm đúp vào điểm để đổi tên, kéo chữ số đo ra chỗ thoáng. Chọn rồi bấm **Xoá** thì những gì dựng từ nó cũng đi theo; bấm Hoàn tác nếu xoá nhầm.
+
+Hình học nằm dưới nét bút, nên thầy cô vẫn viết, tô sáng, chữa bài lên trên như thường.
 
 ## Nền bảng và trang
 
@@ -31,6 +43,7 @@ Kéo bảng bằng công cụ **Kéo bảng**, hoặc giữ phím cách rồi k�
 
 - Bật **toàn màn hình** khi chiếu lên máy chiếu hay ti vi: thanh công cụ vẫn còn, chữ to rõ đến cuối lớp.
 - Soạn sẵn đề ở nhà (chụp đề, dán vào trang 1; trang 2 để trống), lên lớp chỉ việc chữa. Lưu file sau tiết học để dạy lại lớp khác.
+- Dựng tam giác $ABC$ với ba đường cao (đường vuông góc từ mỗi đỉnh), lấy giao điểm, rồi kéo một đỉnh: cả lớp thấy ba đường cao luôn đi qua một điểm, kể cả khi tam giác tù.
 - Vẽ hệ trục có sẵn đồ thị $y = x^2 - 2x - 3$, rồi cho học sinh lên bảng đánh dấu đỉnh, giao điểm với trục hoành bằng bút màu khác.
 - Dùng **bút dạ quang** để tô bước quan trọng trong lời giải mà không che chữ.
 

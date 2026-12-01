@@ -194,3 +194,110 @@ test('file names, PDF page layout, picture size', () => {
   assert.equal(WB.hexRgba('#FF8000', 0.5), 'rgba(255,128,0,0.5)');
   assert.equal(WB.PAL.L.length, WB.PAL.D.length);
 });
+
+/* ---------- dynamic geometry ---------- */
+const C = WB.CELL;
+const near = (a, b, e = 1e-6) => Math.abs(a - b) <= e;
+function fig(...objs) { return objs.map((o, i) => Object.assign({ id: 'g' + (i + 1) }, o)); }
+
+test('geometry: midpoint, segment, perpendicular and parallel follow their points', () => {
+  const g = fig({ t: 'P', x: 0, y: 0, lb: 'A' }, { t: 'P', x: 4 * C, y: 0, lb: 'B' }, { t: 'S', a: 'g1', b: 'g2' }, { t: 'M', a: 'g1', b: 'g2', lb: 'M' },
+    { t: 'P', x: C, y: 3 * C, lb: 'C' }, { t: 'PL', p: 'g5', l: 'g3' }, { t: 'PA', p: 'g5', l: 'g3' }, { t: 'I', a: 'g6', b: 'g3', k: 0, lb: 'H' });
+  let V = WB.geoCompute(g);
+  assert.deepEqual([V.g4.x, V.g4.y], [2 * C, 0]);
+  assert.ok(near(V.g8.x, C) && near(V.g8.y, 0), 'H is the foot of the perpendicular from C');
+  assert.ok(near((V.g7.y2 - V.g7.y1), 0), 'the parallel through C is level like AB');
+  g[1].x = 6 * C; g[1].y = 6 * C;   // drag B
+  V = WB.geoCompute(g);
+  assert.deepEqual([V.g4.x, V.g4.y], [3 * C, 3 * C]);
+  const hx = V.g8.x, hy = V.g8.y;
+  assert.ok(near((hx - V.g5.x) * (V.g2.x - V.g1.x) + (hy - V.g5.y) * (V.g2.y - V.g1.y), 0, 1e-6), 'CH still perpendicular to AB after the drag');
+  g[1].x = 0.5 * C; g[1].y = -4 * C;   // the foot of the perpendicular now falls outside segment AB
+  V = WB.geoCompute(g);
+  assert.equal(V.g8, undefined, 'an intersection outside a segment does not exist');
+});
+
+test('geometry: line-circle and circle-circle intersections keep their order', () => {
+  const g = fig({ t: 'P', x: 0, y: 0 }, { t: 'P', x: 5 * C, y: 0 }, { t: 'C', c: 'g1', p: 'g2' }, { t: 'P', x: -8 * C, y: 3 * C }, { t: 'P', x: 8 * C, y: 3 * C },
+    { t: 'L', a: 'g4', b: 'g5' }, { t: 'I', a: 'g6', b: 'g3', k: 0 }, { t: 'I', a: 'g3', b: 'g6', k: 1 });
+  let V = WB.geoCompute(g);
+  assert.ok(near(V.g7.x, -4 * C) && near(V.g7.y, 3 * C) && near(V.g8.x, 4 * C), 'roots along the line, from its first point: (-4, 3) then (4, 3)');
+  g[3].y = g[4].y = 6 * C;
+  V = WB.geoCompute(g);
+  assert.equal(V.g7, undefined, 'the line misses the circle: no point');
+  const two = fig({ t: 'P', x: 0, y: 0 }, { t: 'P', x: 5 * C, y: 0 }, { t: 'C', c: 'g1', p: 'g2' }, { t: 'P', x: 6 * C, y: 0 }, { t: 'P', x: 11 * C, y: 0 }, { t: 'C', c: 'g4', p: 'g5' }, { t: 'I', a: 'g3', b: 'g6', k: 0 }, { t: 'I', a: 'g3', b: 'g6', k: 1 });
+  V = WB.geoCompute(two);
+  assert.ok(near(V.g7.x, 3 * C) && near(Math.abs(V.g7.y), 4 * C) && near(V.g7.y, -V.g8.y), 'circles meet at (3, ±4)');
+  assert.equal(WB.meet({ cx: 0, cy: 0, r: 1 }, { cx: 10, cy: 0, r: 1 }).length, 0);
+  assert.equal(WB.meet({ x1: 0, y1: 0, x2: 1, y2: 1, k: 'L' }, { x1: 0, y1: 1, x2: 1, y2: 2, k: 'L' }).length, 0, 'parallel lines do not meet');
+  const ray = WB.meet({ x1: 0, y1: 0, x2: 1, y2: 0, k: 'R' }, { x1: -5, y1: -1, x2: -5, y2: 1, k: 'L' });
+  assert.equal(ray[0].ok, false, 'behind the start of a ray');
+});
+
+test('geometry: a point on a circle or a segment stays on it', () => {
+  const g = fig({ t: 'P', x: 0, y: 0 }, { t: 'P', x: 2 * C, y: 0 }, { t: 'C', c: 'g1', p: 'g2' }, { t: 'O', on: 'g3', s: Math.PI / 2 }, { t: 'P', x: 0, y: 4 * C }, { t: 'S', a: 'g1', b: 'g5' }, { t: 'O', on: 'g6', s: 0.25 });
+  let V = WB.geoCompute(g);
+  assert.ok(near(V.g4.x, 0) && near(V.g4.y, 2 * C));
+  assert.ok(near(V.g7.y, C));
+  g[1].x = 3 * C; V = WB.geoCompute(g);
+  assert.ok(near(Math.hypot(V.g4.x, V.g4.y), 3 * C), 'the radius grew, the point follows the circle');
+  assert.ok(near(WB.project({ x1: 0, y1: 0, x2: 10, y2: 0, k: 'S' }, 30, 5), 1), 'dragging past the end of a segment stops at the end');
+  assert.ok(near(WB.project({ cx: 0, cy: 0, r: 5 }, 0, -9), -Math.PI / 2));
+});
+
+test('geometry: angle bisector and measures', () => {
+  const g = fig({ t: 'P', x: 4 * C, y: 0, lb: 'A' }, { t: 'P', x: 0, y: 0, lb: 'O' }, { t: 'P', x: 0, y: -4 * C, lb: 'B' }, { t: 'B', a: 'g1', o: 'g2', b: 'g3' },
+    { t: 'D', m: 'ang', a: 'g1', o: 'g2', b: 'g3' }, { t: 'D', m: 'len', a: 'g1', b: 'g3' }, { t: 'G', ps: ['g1', 'g2', 'g3'] }, { t: 'D', m: 'area', of: 'g7' });
+  const V = WB.geoCompute(g);
+  const dx = V.g4.x2 - V.g4.x1, dy = V.g4.y2 - V.g4.y1;
+  assert.ok(near(Math.atan2(-dy, dx) * 180 / Math.PI, 45, 1e-9), 'the bisector of a right angle makes 45°');
+  assert.ok(near(V.g5.val, 90) && near(V.g6.val, Math.sqrt(32)) && near(V.g8.val, 8));
+  assert.equal(WB.geoText(g, g[4], V.g5, 'vi'), '∠AOB = 90,0°');
+  assert.equal(WB.geoText(g, g[5], V.g6, 'en'), 'AB = 5.66');
+  assert.equal(WB.geoText(g, g[7], V.g8, 'vi'), 'S(AOB) = 8,00');
+  const flat = WB.geoCompute(fig({ t: 'P', x: C, y: 0 }, { t: 'P', x: 0, y: 0 }, { t: 'P', x: -C, y: 0 }, { t: 'B', a: 'g1', o: 'g2', b: 'g3' }));
+  assert.ok(near(flat.g4.x2 - flat.g4.x1, 0), 'a straight angle: the bisector stands upright');
+  const circ = WB.geoCompute(fig({ t: 'P', x: 0, y: 0 }, { t: 'P', x: C, y: 0 }, { t: 'C', c: 'g1', p: 'g2' }, { t: 'D', m: 'area', of: 'g3' }));
+  assert.ok(near(circ.g4.val, Math.PI));
+});
+
+test('geometry: picking, deleting with what was built on it, dragging, names', () => {
+  const g = fig({ t: 'P', x: 0, y: 0, lb: 'A' }, { t: 'P', x: 4 * C, y: 0, lb: 'B' }, { t: 'S', a: 'g1', b: 'g2' }, { t: 'M', a: 'g1', b: 'g2', lb: 'C' },
+    { t: 'P', x: 0, y: 3 * C, lb: 'D' }, { t: 'G', ps: ['g1', 'g2', 'g5'] }, { t: 'D', m: 'len', a: 'g4', b: 'g5' });
+  const V = WB.geoCompute(g);
+  assert.equal(WB.geoHit(g, V, 2 * C + 3, 2, 8, 'any'), 'g4', 'a point wins over the segment under it');
+  assert.equal(WB.geoHit(g, V, C, 3, 8, 'any'), 'g3', 'then the segment');
+  assert.equal(WB.geoHit(g, V, C, C, 8, 'any'), 'g6', 'then the inside of the polygon');
+  assert.equal(WB.geoHit(g, V, 9 * C, 9 * C, 8, 'any'), null);
+  assert.deepEqual(WB.geoNear(g, V, C, 2, 8), ['g3']);
+  assert.deepEqual(WB.geoRemove(g, 'g2').map((o) => o.id), ['g1', 'g5'], 'B goes with AB, its midpoint, the polygon and the measure');
+  assert.deepEqual(WB.geoMovers(g, 'g3'), ['g1', 'g2'], 'a segment between two free points can be dragged');
+  assert.deepEqual(WB.geoMovers(g, 'g4'), [], 'a midpoint cannot');
+  assert.equal(WB.nextLabel(g), 'E');
+  assert.equal(WB.nextLabel('ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map((l, i) => ({ id: 'g' + i, t: 'P', lb: l }))), 'A1');
+  const bb = WB.geoBox(g, V);
+  assert.deepEqual([bb.left, bb.top, bb.width, bb.height], [0, 0, 4 * C, 3 * C]);
+});
+
+test('geometry from a file is checked', () => {
+  const g = WB.cleanGeo({ o: [
+    { id: 'g1', t: 'P', x: 0, y: 0, lb: 'A<script>', ci: 2 }, { id: 'g2', t: 'P', x: 'x', y: 0 }, { id: 'g3', t: 'P', x: 40, y: 0, st: 1, col: 'red' },
+    { id: 'g4', t: 'S', a: 'g1', b: 'g2' }, { id: 'g5', t: 'S', a: 'g1', b: 'g3' }, { id: 'g6', t: 'S', a: 'g1', b: 'g9' }, { id: 'g7', t: 'PL', p: 'g1', l: 'g1' },
+    { id: 'g8', t: 'Z' }, { id: 'g9', t: 'D', m: 'area', of: 'g5' }, { id: 'g3', t: 'P', x: 1, y: 1 }, { id: 'g20', t: 'I', a: 'g5', b: 'g5', k: 1 }
+  ] });
+  assert.deepEqual(g.o.map((o) => o.id), ['g1', 'g3', 'g5', 'g20']);
+  assert.equal(g.o[0].lb, 'A<scri');   // cut to 6 letters; drawn on a canvas, never as HTML
+  assert.equal(g.o[1].col, undefined); assert.equal(g.o[1].st, 1);
+  assert.equal(g.n, 21);
+  assert.deepEqual(WB.cleanGeo(null), { n: 1, o: [] });
+  const b = WB.cleanBoard({ app: 'lemonmath-whiteboard', pages: [{ objects: [], geo: { o: [{ id: 'g1', t: 'P', x: 1, y: 2 }] } }] });
+  assert.equal(b.pages[0].geo.o.length, 1);
+});
+
+test('geometry: a coloured circle keeps its centre (colour is "ci", the centre is "c")', () => {
+  const g = WB.cleanGeo({ o: [{ id: 'g1', t: 'P', x: 0, y: 0 }, { id: 'g2', t: 'P', x: 3 * C, y: 4 * C }, { id: 'g3', t: 'C', c: 'g1', p: 'g2', ci: 4, col: '#123456', w: 2, st: 1 }] });
+  assert.deepEqual(g.o[2], { id: 'g3', t: 'C', c: 'g1', p: 'g2', ci: 4, col: '#123456', w: 2, st: 1 });
+  assert.ok(near(WB.geoCompute(g.o).g3.r, 5 * C));
+  const d = WB.cleanGeo({ o: [{ id: 'g1', t: 'P', x: 0, y: 0 }, { id: 'g2', t: 'P', x: 1, y: 0 }, { id: 'g3', t: 'D', m: 'len', a: 'g1', b: 'g2', dx: 12.5, dy: 'x' }, { id: 'g4', t: 'P', x: 0, y: 0, dx: 9 }] });
+  assert.equal(d.o[2].dx, 12.5); assert.equal(d.o[2].dy, undefined); assert.equal(d.o[3].dx, undefined, 'only measures keep a text offset');
+});

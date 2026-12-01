@@ -97,7 +97,7 @@ with sync_playwright() as p:
     page.mouse.click(*at(950, 560))
     txt = page.evaluate("__lmWB.fc.getObjects().filter(o => o.lmK === 'text').map(o => o.text)")
     check(txt == ['Tam giác ABC vuông tại A, đường cao AH'], 'Vietnamese text typed on the board')
-    check(page.locator('[data-tool="select"]').get_attribute('aria-pressed') == 'true', 'after the text, the Select tool is on')
+    check(page.locator('.wb-bar [data-tool="select"]').get_attribute('aria-pressed') == 'true', 'after the text, the Select tool is on')
     shot(page, 'wb-1-drawing')
 
     print('Eraser, select, undo')
@@ -115,7 +115,7 @@ with sync_playwright() as p:
     page.click('.wb-redo')
     page.wait_for_function('%s === %d' % (N, n0 - 1))
     check(True, 'redo takes it away again')
-    page.click('[data-tool="select"]')
+    page.click('.wb-bar [data-tool="select"]')
     page.mouse.click(*at(420, 130))   # left side of the rectangle
     check(page.evaluate("(__lmWB.fc.getActiveObject() || {}).lmK") == 'shape', 'clicking the edge of a rectangle selects it')
     check(page.locator('.wb-selbar').is_visible(), 'the selection buttons appear')
@@ -256,7 +256,77 @@ with sync_playwright() as p:
     check(page.locator('.wb-status .wb-link').count() == 1, 'with a way back to the board that was there')
     bogus = os.path.join(TMP, 'x.json'); open(bogus, 'w').write('{"pages": [1]}')
     page.set_input_files('.wb-boardf', bogus)
-    check('không phải bảng viết' in page.locator('.wb-status').inner_text(), 'a file that is not a board is refused')
+    try: page.wait_for_function("document.querySelector('.wb-status').textContent.includes('không phải bảng viết')", timeout=5000); refused = True
+    except Exception: refused = False
+    check(refused, 'a file that is not a board is refused')
+
+    print('Geometry')
+    page.click('.wb-padd'); page.wait_for_function("document.querySelector('.wb-pno').textContent.endsWith('/3')")
+    gpage = page.locator('.wb-pno').inner_text()
+    page.select_option('.wb-grid', 'square')
+    def gat(x, y):
+        page.evaluate("document.querySelector('.wb-stage').scrollIntoView({ block: 'start', behavior: 'instant' })")
+        b = page.locator('.wb-stage').bounding_box(); return b['x'] + 1 + x, b['y'] + 1 + y
+    def gtool(k):
+        page.click('.wb-geo [data-tool="%s"]' % k); page.wait_for_timeout(50)
+    GEO = '__lmWB.geo()'
+    page.click('.wb-geo-btn')
+    check(page.locator('.wb-geo').is_visible() and page.locator('.wb-geo [data-tool]').count() == 14, 'the geometry toolbox opens beside the board (14 tools)')
+    gtool('gpoly')
+    for q in [(200, 400), (520, 400), (280, 160), (200, 400)]: page.mouse.click(*gat(*q))
+    g = page.evaluate(GEO)['o']
+    check([o['t'] for o in g] == ['P', 'P', 'P', 'G', 'S', 'S', 'S'] and [o.get('lb') for o in g[:3]] == ['A', 'B', 'C'], 'a triangle: three named points, its inside and three sides')
+    check(all(o['x'] % 40 == 0 and o['y'] % 40 == 0 for o in g[:3]), 'points land on the corners of the squares')
+    gtool('gmid'); page.mouse.click(*gat(450, 400))
+    gtool('gperp'); page.mouse.click(*gat(480, 400)); page.mouse.click(*gat(280, 160))
+    gtool('gpt'); page.mouse.click(*gat(280, 400))
+    gtool('glen'); page.mouse.click(*gat(280, 160)); page.mouse.click(*gat(280, 400))
+    gtool('gang'); page.mouse.click(*gat(520, 400)); page.mouse.click(*gat(200, 400)); page.mouse.click(*gat(280, 160))
+    gtool('garea'); page.mouse.click(*gat(300, 340))
+    gtool('gcirc'); page.mouse.click(*gat(200, 400)); page.mouse.click(*gat(280, 160))
+    G = page.evaluate(GEO); g, V = G['o'], G['v']
+    kinds = [o['t'] for o in g]
+    check(kinds[7:] == ['M', 'PL', 'I', 'D', 'D', 'D', 'C'] and g[7]['lb'] == 'D' and g[9]['lb'] == 'E', 'midpoint D, perpendicular, its foot E, three measures, a circle')
+    meas = {o['m']: V[o['id']]['val'] for o in g if o['t'] == 'D'}
+    check(abs(meas['len'] - 6) < 1e-9 and abs(meas['area'] - 24) < 1e-9 and abs(meas['ang'] - 71.565) < 0.01, 'CE = 6, S(ABC) = 24, angle BAC = 71.6° (%s)' % meas)
+    gtool('select')
+    page.mouse.move(*gat(280, 160)); page.mouse.down(); page.mouse.move(*gat(440, 120), steps=8); page.mouse.up()
+    G = page.evaluate(GEO); g, V = G['o'], G['v']
+    A, B, C, E = (V[o['id']] for o in [g[0], g[1], g[2], g[9]])
+    dot = (E['x'] - C['x']) * (B['x'] - A['x']) + (E['y'] - C['y']) * (B['y'] - A['y'])
+    meas = {o['m']: V[o['id']]['val'] for o in g if o['t'] == 'D'}
+    check((C['x'], C['y']) == (440, 120) and abs(dot) < 1e-6 and abs(meas['len'] - 7) < 1e-9 and abs(meas['area'] - 28) < 1e-9, 'dragging C: E stays the foot of the perpendicular, the measures follow')
+    circ = [o for o in g if o['t'] == 'C'][0]
+    check(abs(V[circ['id']]['r'] - math.hypot(C['x'] - A['x'], C['y'] - A['y'])) < 1e-9, 'and the circle still goes through C')
+    page.click('.wb-undo'); page.wait_for_function("__lmWB.geo().o[2].x === 280")
+    check(True, 'undo puts C back')
+    page.mouse.click(*gat(200, 400)); page.keyboard.press('Delete')
+    left = [o['t'] for o in page.evaluate(GEO)['o']]
+    check(left == ['P', 'P', 'S'], 'deleting A takes away everything built on it, the perpendicular to AB included; B, C and BC stay (%s)' % left)
+    st = page.locator('.wb-status').inner_text()
+    check('Đã xoá 11 ' in st, 'and says how much went (%s)' % st[:40])
+    page.click('.wb-undo'); page.wait_for_function("__lmWB.geo().o.length === 14")
+    page.mouse.dblclick(*gat(520, 400)); page.wait_for_selector('.wb-dlg:not([hidden]) .wb-rn')
+    page.fill('.wb-rn', 'K'); page.press('.wb-rn', 'Enter')
+    check(page.evaluate(GEO)['o'][1]['lb'] == 'K' and page.locator('.wb-dlg').is_hidden(), 'double-click a point to rename it')
+    page.select_option('.wb-theme', 'black')
+    PX = "(() => { const c = __lmWB.fc.lowerCanvasEl, v = __lmWB.fc.viewportTransform, r = devicePixelRatio, d = c.getContext('2d').getImageData(Math.round((400 * v[0] + v[4]) * r), Math.round((400 * v[0] + v[5]) * r), 1, 1).data; return Math.min(d[0], d[1], d[2]); })()"
+    try: page.wait_for_function(PX + " > 180", timeout=5000)
+    except Exception: pass
+    px = page.evaluate("(() => { const c = __lmWB.fc.lowerCanvasEl, v = __lmWB.fc.viewportTransform, r = devicePixelRatio, d = c.getContext('2d').getImageData(Math.round((400 * v[0] + v[4]) * r), Math.round((400 * v[0] + v[5]) * r), 1, 1).data; return [d[0], d[1], d[2], d[3]]; })()")
+    check(px[3] > 200 and min(px[:3]) > 180, 'on the blackboard the figure is drawn in white (%s)' % px)
+    page.select_option('.wb-theme', 'white')
+    with page.expect_download(timeout=60000) as dl:
+        page.click('.wb-file summary'); page.click('[data-act="png"]')
+    gpng = os.path.join(TMP, 'g.png'); dl.value.save_as(gpng)
+    check(os.path.getsize(gpng) > 5000, 'PNG of a page with only geometry on it')
+    page.wait_for_timeout(900)
+    page.reload(); page.wait_for_function('window.__lmWB')
+    page.wait_for_function("(p) => document.querySelector('.wb-pno').textContent === p && __lmWB.geo().o.length === 14", arg=gpage)
+    check(page.locator('.wb-geo').is_visible(), 'after a reload: the figure, and the toolbox still open')
+    page.click('.wb-geo-btn')
+    check(page.locator('.wb-geo').is_hidden() and page.locator('[data-tool="select"].wb-b[aria-pressed="true"]').count() >= 1, 'closing the toolbox goes back to Select')
+    shot(page, 'wb-6-geometry')
 
     print('Full screen')
     page.click('.wb-full')
