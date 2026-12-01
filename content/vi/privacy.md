@@ -24,7 +24,7 @@ Lemonmath (lemonmath.com) do cá nhân **Nguyễn Văn Chanh** thiết lập và
 - **Đọc bài, làm bài test, đánh dấu đã học, xem Hành trình học:** bài đã học, điểm, ngày làm, mục tiêu tuần, biệt danh (nếu bạn đặt). Dùng để gợi ý nên học gì tiếp, nên ôn gì.
 - **Tải bài để học offline:** nội dung bài học, để đọc khi không có mạng.
 - **Chơi ở Đấu trường Lemon một mình hoặc làm Thử thách hôm nay:** điểm, kỷ lục, các trận đã chơi, biệt danh và hình đại diện. Dùng để hiện kỷ lục và sao của từng bộ câu.
-- **Tạo đề, phân tích điểm ở trang Dành cho Giáo viên Toán:** danh sách tên và điểm thầy cô dán vào chỉ được tính ngay trên máy của thầy cô.
+- **Tạo đề, phân tích điểm ở Trợ lý Giảng dạy Toán:** danh sách tên và điểm thầy cô dán vào chỉ được tính ngay trên máy của thầy cô.
 - **Dùng Máy tính Lemon:** các biến đã lưu (A–F, x, y, z, M, Ans), lịch sử phép tính, số liệu thống kê, ma trận, véc-tơ và cài đặt của máy. Dùng để lần sau mở máy vẫn còn nguyên; máy tính không gửi gì đi.
 - **Tiện ích toán (đồng hồ bấm giờ, gọi tên ngẫu nhiên, chia nhóm, vẽ đồ thị, soạn công thức…):** danh sách lớp, lịch sử gọi tên, các nhóm đã chia, các hàm số và công thức đã gõ, cài đặt, tiện ích yêu thích. Dùng để lần sau mở ra là có sẵn. Xoá bằng nút “Xoá dữ liệu” ngay trong từng tiện ích.
 

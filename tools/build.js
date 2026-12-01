@@ -904,7 +904,7 @@ function teachersPage(lang, page, questionBank) {
   const T = UI[lang], d = teachersDir(lang), alt = teachersDir(other(lang));
   const total = writeBank(lang, questionBank);
   const body = '<article class="lesson about teach"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' +
-    (page.meta.subtitle ? '<p class="teach-sub">' + esc(page.meta.subtitle) + '</p>\n' : '') +   // the line under the title (owner's wording, 01/12/2026)
+    (page.meta.subtitle ? '<p class="teach-sub">' + esc(page.meta.subtitle) + '</p>\n' : '') +   // the line under the title (owner's wording, 01/12/2026: "Trợ lý Giảng dạy Toán")
     '<p class="lead">' + esc(page.meta.description) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     toolsChips(lang, d, TEACH_TOOLS, T.tlTeach) +
     // two ways: the test builder below needs no account; "My classes" does

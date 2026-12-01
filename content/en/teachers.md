@@ -1,6 +1,6 @@
 ---
-title: For Maths Teachers
-subtitle: A complete set of tools and resources to support your teaching
+title: Maths Teaching Assistant
+subtitle: Tools and resources to support maths teaching
 description: Free tools for maths teachers. Build a test in several versions from our question bank, and analyse class scores with a short comment for every student.
 ---
 

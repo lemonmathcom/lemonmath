@@ -21,7 +21,7 @@ Lemonmath làm ba việc cùng lúc.
 
 **Giúp phụ huynh đồng hành cùng con.** Bố mẹ không cần giỏi toán. Mỗi bài có phiếu tự học để in, lời giải đầy đủ để đối chiếu, và lời nhận xét sau bài kiểm tra kèm gợi ý riêng cho bố mẹ. [Trang dành cho phụ huynh](/vi/phu-huynh/) chỉ cách kèm con 15 phút mỗi ngày.
 
-**Giúp thầy cô dẫn lối.** Trang [Dành cho Giáo viên Toán](/vi/giao-vien/) có công cụ tạo đề nhiều mã đề từ ngân hàng câu hỏi, cho cả lớp làm bài trực tiếp trên màn chiếu, giao bài về nhà có hẹn giờ và phân tích điểm của lớp. Tất cả đều miễn phí.
+**Giúp thầy cô dẫn lối.** [Trợ lý Giảng dạy Toán](/vi/giao-vien/) có công cụ tạo đề nhiều mã đề từ ngân hàng câu hỏi, cho cả lớp làm bài trực tiếp trên màn chiếu, giao bài về nhà có hẹn giờ và phân tích điểm của lớp. Tất cả đều miễn phí.
 
 Việc học là của con. Bố mẹ ở bên để hỏi han, khích lệ và giữ nếp, thầy cô chỉ đường. Lemonmath lo phần còn lại.
 
