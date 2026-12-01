@@ -648,6 +648,35 @@ function lemonmathQuestions(grades) {
   return { questions, titles };
 }
 
+// Câu tự sinh (tools/question-gen.js): mỗi bài tính toán ở tiểu học có GENERATED_PER câu, cùng mã luôn cùng đề
+const GENERATED_PER = 24;
+function generatedQuestions(grades) {
+  const { generateLesson } = require('./question-gen.js');
+  const questions = [];
+  const titles = {};
+  for (const grade of grades) {
+    for (const chapter of grade.chapters) {
+      for (const lesson of chapter.lessons) {
+        const rel = `g${grade.n}/${lesson.id}`;
+        const code = `bai-${grade.n}-${lesson.id}`;
+        const href = `/vi/lop-${grade.n}/${chapter.id}/${lesson.id}/`;
+        generateLesson(rel, GENERATED_PER).forEach((item, i) => {
+          const n = String(i + 1).padStart(2, '0');
+          questions.push({
+            code, grade: grade.n, type: item.type, title: `Câu tự sinh ${i + 1}`, anchor: `tu-sinh-${n}`,
+            tags: [{ marker: 'Tự sinh', lesson: rel, skill: item.dang, levels: [item.level] }],
+            prompt: markup(item.q, code), options: item.opts.map((option) => optionMarkup(option, code)),
+            answers: [item.key], answerHtml: item.type === 'sa' ? optionMarkup(item.key, code) : undefined,
+            explanation: markup(item.expl, code), sourceHref: href, sourceKind: 'generated'
+          });
+          titles[code] = `${lesson.vi} · Toán ${grade.n}`;
+        });
+      }
+    }
+  }
+  return { questions, titles };
+}
+
 function buildQuestionBank(grades) {
   const papers = Object.fromEntries(library.filter((row) => row.loai === 'de-thi').map((paper) => [paper.ma, paper]));
   const codes = new Set(sources.map((source) => source.code));
@@ -668,11 +697,12 @@ function buildQuestionBank(grades) {
   const libraryByCode = new Map(library.map((row) => [row.ma, row]));
   const fromLessons = lessonQuestions(grades);
   const fromLemonmath = lemonmathQuestions(grades);
-  Object.assign(fromLessons.titles, fromLemonmath.titles);
+  const fromGenerator = generatedQuestions(grades);
+  Object.assign(fromLessons.titles, fromLemonmath.titles, fromGenerator.titles);
   const questions = [...practicalQuestions(exams, libraryByCode), ...challengeQuestions(libraryByCode),
     ...exams, ...reviewQuestions(exams, libraryByCode),
     ...sourceQuestions(archive, 'archive'), ...sourceQuestions(package1300, 'worksheet'),
-    ...supplementQuestions(libraryByCode), ...fromLessons.questions, ...fromLemonmath.questions]
+    ...supplementQuestions(libraryByCode), ...fromLessons.questions, ...fromLemonmath.questions, ...fromGenerator.questions]
     .sort((a, b) => a.grade - b.grade);
   const lessons = {};
   for (const question of questions) {
@@ -692,8 +722,8 @@ function buildQuestionBank(grades) {
     .map((code) => [code, fromLessons.titles[code] || libraryByCode.get(code)?.tieu_de ||
       archive.documents[code]?.title || package1300.documents[code].title]));
   const counts = {
-    papers: new Set(questions.filter((row) => row.sourceKind !== 'lesson').map((row) => row.code)).size,
-    lessons: Object.keys(fromLessons.titles).length, questions: questions.length, lemonmath: fromLemonmath.questions.length, skippedLessonQuestions: fromLessons.skipped
+    papers: new Set(questions.filter((row) => !['lesson', 'generated'].includes(row.sourceKind)).map((row) => row.code)).size,
+    lessons: Object.keys(fromLessons.titles).length, questions: questions.length, lemonmath: fromLemonmath.questions.length, generated: fromGenerator.questions.length, skippedLessonQuestions: fromLessons.skipped
   };
   return { papers: titles, questions, lessons, counts };
 }

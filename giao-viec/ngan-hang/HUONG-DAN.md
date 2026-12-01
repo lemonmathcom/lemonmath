@@ -10,7 +10,7 @@ Mục tiêu trước mắt: 30 câu/bài (1/12/2026 sau khi gộp câu bài họ
 | Câu trong bài học | 1–12 | (có sẵn) | – | `lessonQuestions` trong tools/question-bank.js, tự động mỗi lần build (2.753 câu) |
 | Tách câu đề thật | 6–9 | Codex | `CODEX-L6-9-TACH-CAU.md` | Codex thêm vào data/question-bank-archive.json, tự build + push |
 | Câu Lemonmath soạn mới (gói NH) | 1–5 | 15 tài khoản Claude Free | `BANG-GIAO-NH-L1-5.md`, gói ở `goi/` | `python3 tools/qa/nganhang.py apply` → data/question-bank-lemonmath.json |
-| Bộ sinh câu tự động | bài tính toán | Pro (mã) | – | (đang làm) |
+| Bộ sinh câu tự động | 105 bài tính toán lớp 1–5 | Pro (mã) | – | tools/question-gen.js (`LESSONS`: bài → các dạng), 24 câu/bài, `generatedQuestions` trong tools/question-bank.js; thêm bài = thêm một dòng vào `LESSONS`; kiểm thử `node --test tools/test/question-gen.test.js`. Câu tự sinh không tính trong thieu-cau.js |
 
 ## Khi chủ dự án nhắn "nhận bài NH" (việc của Pro)
 1. Stage các file `*-NH-*-ketqua.md` trong Dropbox `Lemonmath.com/viec da lam`.
