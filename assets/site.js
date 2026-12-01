@@ -699,17 +699,26 @@
     d.addEventListener('lm-quiz-marked', function () { reveal(); total(); });
   })();
 
-  /* ---------- remember the chosen language; gently offer Vietnamese ---------- */
+  /* ---------- remember the chosen language; gently offer Vietnamese ----------
+     The choice is kept twice: in localStorage for this script, and in the cookie "lm-lang", which Cloudflare can read.
+     The Cloudflare redirect rule (lemonmath.com/ -> /vi/ for visitors in Vietnam, giao-viec/CLOUDFLARE.md) skips
+     anyone who has the cookie, so a choice made here is never overridden. */
+  function keepLang(v) {
+    lsSet('lm-lang', v);
+    try { d.cookie = 'lm-lang=' + v + '; Path=/; Max-Age=31536000; SameSite=Lax; Secure'; } catch (e) {}
+  }
+  var chosenLang = lsGet('lm-lang');
+  if (chosenLang && !/(?:^|;\s*)lm-lang=/.test(d.cookie)) keepLang(chosenLang); /* chosen before the cookie existed */
   var langBtn = $('.lang-btn');
-  if (langBtn) langBtn.addEventListener('click', function () { lsSet('lm-lang', langBtn.getAttribute('data-lang')); });
-  if (!isVi && $('.hero') && !lsGet('lm-lang') && /^vi/i.test(navigator.language || '')) {
+  if (langBtn) langBtn.addEventListener('click', function () { keepLang(langBtn.getAttribute('data-lang')); });
+  if (!isVi && $('.hero') && !chosenLang && /^vi/i.test(navigator.language || '')) {
     var bar = d.createElement('div');
     bar.className = 'langbar';
     bar.innerHTML = '<span>Bạn muốn xem website bằng tiếng Việt?</span>';
     var a = d.createElement('a'); a.href = langBtn ? langBtn.getAttribute('href') : 'vi/'; a.textContent = 'Xem bằng tiếng Việt';
-    a.addEventListener('click', function () { lsSet('lm-lang', 'vi'); });
+    a.addEventListener('click', function () { keepLang('vi'); });
     var x = d.createElement('button'); x.type = 'button'; x.textContent = 'Không, cảm ơn';
-    x.addEventListener('click', function () { lsSet('lm-lang', 'en'); bar.remove(); });
+    x.addEventListener('click', function () { keepLang('en'); bar.remove(); });
     bar.appendChild(a); bar.appendChild(x);
     d.body.insertBefore(bar, d.body.firstChild.nextSibling);
   }
