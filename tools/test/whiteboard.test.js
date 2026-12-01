@@ -301,3 +301,101 @@ test('geometry: a coloured circle keeps its centre (colour is "ci", the centre i
   const d = WB.cleanGeo({ o: [{ id: 'g1', t: 'P', x: 0, y: 0 }, { id: 'g2', t: 'P', x: 1, y: 0 }, { id: 'g3', t: 'D', m: 'len', a: 'g1', b: 'g2', dx: 12.5, dy: 'x' }, { id: 'g4', t: 'P', x: 0, y: 0, dx: 9 }] });
   assert.equal(d.o[2].dx, 12.5); assert.equal(d.o[2].dy, undefined); assert.equal(d.o[3].dx, undefined, 'only measures keep a text offset');
 });
+
+/* ---------- geometry, part 2: transformations, vectors, axes, loci, hiding ---------- */
+test('geometry: images of a point under the five transformations', () => {
+  const g = fig({ t: 'P', x: 2 * C, y: -C, lb: 'A' }, { t: 'P', x: 0, y: 0, lb: 'O' }, { t: 'P', x: 0, y: -4 * C }, { t: 'L', a: 'g2', b: 'g3' },
+    { t: 'P', x: C, y: 0 }, { t: 'P', x: 4 * C, y: 2 * C },
+    { t: 'X', p: 'g1', f: 'ref', l: 'g4' }, { t: 'X', p: 'g1', f: 'sym', c: 'g2' }, { t: 'X', p: 'g1', f: 'tr', a: 'g5', b: 'g6' },
+    { t: 'X', p: 'g1', f: 'rot', c: 'g2', ang: 90 }, { t: 'X', p: 'g1', f: 'hom', c: 'g2', k: -0.5 });
+  const V = WB.geoCompute(g), at = (id, x, y) => assert.ok(near(V[id].x, x * C) && near(V[id].y, y * C), id + ' at ' + x + ', ' + y + ' squares, got ' + V[id].x / C + ', ' + V[id].y / C);
+  at('g7', -2, -1);   // the y axis is the mirror
+  at('g8', -2, 1);
+  at('g9', 5, 1);
+  at('g10', -1, -2);  // A is 2 right and 1 up of O; a quarter turn anticlockwise: 1 left and 2 up (the board's y points down)
+  at('g11', -1, 0.5);
+  g[1].x = C; const W = WB.geoCompute(g);   // the images follow when the centre moves
+  assert.ok(near(W.g8.x, 0) && near(W.g8.y, C));
+});
+
+test('geometry: the image of a whole figure, with names A\', B\' and one image per point', () => {
+  let g = fig({ t: 'P', x: 0, y: 0, lb: 'A' }, { t: 'P', x: 3 * C, y: 0, lb: 'B' }, { t: 'P', x: 0, y: 2 * C, lb: 'C' }, { t: 'G', ps: ['g1', 'g2', 'g3'] },
+    { t: 'S', a: 'g1', b: 'g2' }, { t: 'S', a: 'g2', b: 'g3' }, { t: 'S', a: 'g3', b: 'g1' }, { t: 'P', x: -2 * C, y: -2 * C, lb: 'O' });
+  const r = WB.transformFig(g, 9, 'g4', { f: 'sym', c: 'g8' }, { ci: 2 });
+  const by = Object.fromEntries(r.list.map((o) => [o.id, o]));
+  assert.equal(by[r.img].t, 'G');
+  assert.deepEqual(by[r.img].ps.map((id) => by[id].lb), ["A'", "B'", "C'"]);
+  assert.equal(r.made.length, 3 + 1 + 3, 'three image points, the polygon and its three sides');
+  assert.ok(r.made.every((id) => by[id].ci === 2));
+  const V = WB.geoCompute(r.list), A1 = by[r.img].ps[0];
+  assert.ok(near(V[A1].x, -4 * C) && near(V[A1].y, -4 * C));
+  const r2 = WB.transformFig(r.list, r.n, 'g5', { f: 'sym', c: 'g8' }, {});
+  assert.equal(r2.made.length, 1, 'segment AB again: only the segment is new, A\' and B\' are used again');
+  const r3 = WB.transformFig(r2.list, r2.n, 'g1', { f: 'rot', c: 'g8', ang: 90 }, {});
+  assert.equal(r3.list.find((o) => o.id === r3.img).lb, "A''", 'A\' is taken');
+  assert.equal(WB.transformFig(g, 9, 'g99', { f: 'sym', c: 'g8' }, {}), null);
+  g = WB.cleanGeo({ o: r3.list }).o;
+  assert.equal(g.length, r3.list.length, 'everything made is accepted back from a file');
+});
+
+test('geometry: a perpendicular and a circle are transformed through hidden helper points', () => {
+  const g = fig({ t: 'P', x: 0, y: 0 }, { t: 'P', x: 4 * C, y: 0 }, { t: 'S', a: 'g1', b: 'g2' }, { t: 'P', x: C, y: C, lb: 'M' }, { t: 'PL', p: 'g4', l: 'g3' },
+    { t: 'P', x: 0, y: 3 * C, lb: 'I' }, { t: 'C', c: 'g6', p: 'g1' }, { t: 'P', x: 5 * C, y: 0 }, { t: 'V', a: 'g1', b: 'g8' });
+  const r = WB.transformFig(g, 10, 'g5', { f: 'tr', a: 'g1', b: 'g8' }, { st: 1 });
+  const by = Object.fromEntries(r.list.map((o) => [o.id, o]));
+  const help = r.list.filter((o) => o.aux);
+  assert.equal(help.length, 2, 'a hidden point on the perpendicular and its hidden image');
+  assert.ok(help.every((o) => o.h === 1 && !o.lb));
+  assert.equal(by[r.img].t, 'L'); assert.equal(by[r.img].st, 1);
+  const V = WB.geoCompute(r.list), L2 = V[r.img];
+  assert.ok(near(L2.x1, 6 * C) && near(L2.x2, 6 * C), 'the image of the perpendicular x = 1 moved by 5 squares is x = 6');
+  const c = WB.transformFig(r.list, r.n, 'g7', { f: 'hom', c: 'g1', k: 2 }, {});
+  const W = WB.geoCompute(c.list);
+  assert.ok(near(W[c.img].r, 6 * C) && near(W[c.img].cy, 6 * C), 'twice as big, centre twice as far');
+  assert.equal(V.g9.vec, 1); assert.equal(V.g9.k, 'S');
+  assert.equal(WB.transformFig(g, 10, 'g9', { f: 'ref', l: 'g3' }, {}).list.find((o) => o.t === 'V' && o.id !== 'g9').t, 'V', 'a vector stays a vector');
+});
+
+test('geometry: axes, coordinates of a point, hidden objects', () => {
+  const g = fig({ t: 'AX', x: 2 * C, y: 2 * C, lb: 'O' }, { t: 'P', x: 5 * C, y: 0, lb: 'A' }, { t: 'D', m: 'xy', a: 'g2', ax: 'g1' },
+    { t: 'P', x: 2.5 * C, y: 3.25 * C, lb: 'B' }, { t: 'D', m: 'xy', a: 'g4', ax: 'g1' }, { t: 'S', a: 'g1', b: 'g2', h: 1 });
+  const V = WB.geoCompute(g);
+  assert.equal(WB.geoText(g, g[2], V.g3, 'vi'), 'A(3; 2)');
+  assert.equal(WB.geoText(g, g[4], V.g5, 'vi'), 'B(0,5; −1,25)');
+  assert.equal(WB.geoText(g, g[4], V.g5, 'en'), 'B(0.5, −1.25)');
+  assert.deepEqual(WB.geoMovers(g, 'g1'), ['g1'], 'the origin can be dragged');
+  assert.equal(WB.geoHit(g, V, 3.5 * C, C, 8, 'any'), null, 'a hidden segment cannot be picked');
+  assert.deepEqual(WB.geoNear(g, V, 3.5 * C, C, 8), []);
+  assert.deepEqual(WB.geoRemove(g, 'g1').map((o) => o.id), ['g2', 'g4'], 'without the axes: no coordinates');
+  const h = WB.cleanGeo({ o: g.concat([{ id: 'g7', t: 'D', m: 'xy', a: 'g2', ax: 'g2' }, { id: 'g8', t: 'P', x: 0, y: 0, aux: 1, tr: 1 }]) });
+  assert.deepEqual(h.o.map((o) => o.id), ['g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g8'], 'coordinates need axes');
+  assert.equal(h.o[5].h, 1); assert.equal(h.o[6].h, 1, 'a helper is always hidden'); assert.equal(h.o[6].tr, 1);
+});
+
+test('geometry: locus of a point while another runs along a circle or a segment', () => {
+  // M is the midpoint of A and P, P runs on the circle (O, 2): M runs on a circle of radius 1 about the midpoint of A and O
+  const g = fig({ t: 'P', x: 0, y: 0 }, { t: 'P', x: 2 * C, y: 0 }, { t: 'C', c: 'g1', p: 'g2' }, { t: 'O', on: 'g3', s: 1 }, { t: 'P', x: 4 * C, y: 0 },
+    { t: 'M', a: 'g4', b: 'g5' }, { t: 'Q', p: 'g6', d: 'g4' });
+  const V = WB.geoCompute(g), q = V.g7;
+  assert.ok(q.closed && q.path.length > 100);
+  assert.ok(q.path.every((p) => near(Math.hypot(p.x - 2 * C, p.y), C, 1e-6)));
+  assert.ok(WB.dependsOn(g, 'g6', 'g4') && !WB.dependsOn(g, 'g5', 'g4') && !WB.dependsOn(g, 'g4', 'g4'));
+  assert.equal(WB.geoHit(g, V, 2 * C, C + 3, 6, 'curve'), 'g7', 'the locus can be picked');
+  const s = fig({ t: 'P', x: 0, y: 0 }, { t: 'P', x: 4 * C, y: 0 }, { t: 'S', a: 'g1', b: 'g2' }, { t: 'O', on: 'g3', s: 0.5 }, { t: 'P', x: 0, y: 2 * C },
+    { t: 'X', p: 'g4', f: 'rot', c: 'g5', ang: 90 }, { t: 'Q', p: 'g6', d: 'g4' });
+  const W = WB.geoCompute(s).g7;
+  assert.ok(!W.closed);
+  assert.ok(near(W.path[0].x, -2 * C) && near(W.path[0].y, 2 * C) && near(W.path[W.path.length - 1].x, -2 * C) && near(W.path[W.path.length - 1].y, -2 * C), 'the segment turned a quarter about (0, 2): the board points from (-2, 2) to (-2, -2)');
+  assert.equal(WB.geoCompute(s, true).g7, undefined, 'loci inside a locus are not worked out');
+  assert.equal(WB.cleanGeo({ o: s.concat([{ id: 'g8', t: 'Q', p: 'g6', d: 'g5' }]) }).o.length, 7, 'the point that runs must be a point on a line or circle');
+});
+
+test('geometry: numbers typed for a rotation or a dilation', () => {
+  assert.equal(WB.parseNum('90°'), 90);
+  assert.equal(WB.parseNum('−60'), -60);
+  assert.equal(WB.parseNum('1/2'), 0.5);
+  assert.equal(WB.parseNum('-3/4'), -0.75);
+  assert.equal(WB.parseNum('1,5'), 1.5);
+  assert.ok(Number.isNaN(WB.parseNum('2x')) && Number.isNaN(WB.parseNum('1/0')) && Number.isNaN(WB.parseNum('')));
+  assert.equal(WB.imageLabel([{ lb: "A'" }], 'A'), "A''");
+});
