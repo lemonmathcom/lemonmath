@@ -14,6 +14,9 @@ const practicalWorksheets = require('./question-bank-practical-worksheets.json')
 const archive = require('../data/question-bank-archive.json');
 const package1300 = require('../data/question-bank-package.json');
 const worksheetSupplement = require('../data/question-bank-supplement.json');
+// Câu Lemonmath soạn mới (gói NH, tools/qa/nganhang.py apply): VI + EN, gắn bài học, YCCĐ, dạng, mức
+const lemonmathFile = path.join(__dirname, '..', 'data', 'question-bank-lemonmath.json');
+const lemonmathBank = fs.existsSync(lemonmathFile) ? JSON.parse(fs.readFileSync(lemonmathFile, 'utf8')) : { questions: [] };
 
 const sections = { mc: 'I', tf: 'II', sa: 'III' };
 const roman = { I: '1', II: '2', III: '3', IV: '4', V: '5' };
@@ -605,6 +608,46 @@ function lessonQuestions(grades, contentDir = path.join(__dirname, '..', 'conten
   return { questions, titles, skipped };
 }
 
+function lemonmathQuestions(grades) {
+  const index = new Map();
+  for (const grade of grades) {
+    for (const chapter of grade.chapters) {
+      for (const lesson of chapter.lessons) index.set(`g${grade.n}/${lesson.id}`, { grade: grade.n, chapter, lesson,
+        href: `/vi/lop-${grade.n}/${chapter.id}/${lesson.id}/` });
+    }
+  }
+  const questions = [];
+  const titles = {};
+  const used = new Set();
+  for (const entry of lemonmathBank.questions) {
+    const { pack, lesson: rel, no, dang, type, levels, vi } = entry;
+    const where = index.get(rel);
+    const code = where && `bai-${where.grade}-${where.lesson.id}`;
+    const anchor = `nh-${String(pack).toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${String(no).padStart(2, '0')}`;
+    let key = vi?.key || '';
+    if (type === 'tf') key = key.replace(/Đ/g, 'T').replace(/S/g, 'F').replace(/[^TF]/g, '');
+    if (!where || used.has(code + '#' + anchor) || !['mc', 'tf', 'sa'].includes(type) || !vi?.q?.trim() || !vi.expl?.trim() ||
+        !dang?.trim() || !Array.isArray(levels) || levels.length !== (type === 'tf' ? 4 : 1) || levels.some((l) => !LEVELS.includes(l)) ||
+        (type !== 'sa' && vi.opts.length !== 4) || (type === 'mc' && !/^[A-D]$/.test(key)) || (type === 'tf' && !/^[TF]{4}$/.test(key))) {
+      throw new Error('Câu Lemonmath chưa hợp lệ ' + pack + ' ' + rel + ' câu ' + no);
+    }
+    used.add(code + '#' + anchor);
+    const answer = type === 'tf'
+      ? [...key].map((value, i) => 'abcd'[i] + ') ' + (value === 'T' ? 'Đúng' : 'Sai')).join(' · ')
+      : key;
+    questions.push({
+      code, grade: where.grade, type, title: `Câu ${no} · Lemonmath`, anchor,
+      tags: [{ marker: `Câu ${no}`, lesson: rel, skill: dang, levels }],
+      prompt: markup(vi.q, code),
+      options: vi.opts.map((option) => optionMarkup(type === 'mc' ? option.replace(/\.\s*$/, '') : option, code)),
+      answers: [answer], answerHtml: type === 'sa' ? optionMarkup(answer, code) : undefined,
+      explanation: markup(vi.expl, code), sourceHref: where.href, sourceKind: 'lesson'
+    });
+    titles[code] = `${where.lesson.vi} · Toán ${where.grade}`;
+  }
+  return { questions, titles };
+}
+
 function buildQuestionBank(grades) {
   const papers = Object.fromEntries(library.filter((row) => row.loai === 'de-thi').map((paper) => [paper.ma, paper]));
   const codes = new Set(sources.map((source) => source.code));
@@ -624,10 +667,12 @@ function buildQuestionBank(grades) {
   const exams = sources.flatMap((source) => paperQuestions(source, papers[source.code]));
   const libraryByCode = new Map(library.map((row) => [row.ma, row]));
   const fromLessons = lessonQuestions(grades);
+  const fromLemonmath = lemonmathQuestions(grades);
+  Object.assign(fromLessons.titles, fromLemonmath.titles);
   const questions = [...practicalQuestions(exams, libraryByCode), ...challengeQuestions(libraryByCode),
     ...exams, ...reviewQuestions(exams, libraryByCode),
     ...sourceQuestions(archive, 'archive'), ...sourceQuestions(package1300, 'worksheet'),
-    ...supplementQuestions(libraryByCode), ...fromLessons.questions]
+    ...supplementQuestions(libraryByCode), ...fromLessons.questions, ...fromLemonmath.questions]
     .sort((a, b) => a.grade - b.grade);
   const lessons = {};
   for (const question of questions) {
@@ -648,7 +693,7 @@ function buildQuestionBank(grades) {
       archive.documents[code]?.title || package1300.documents[code].title]));
   const counts = {
     papers: new Set(questions.filter((row) => row.sourceKind !== 'lesson').map((row) => row.code)).size,
-    lessons: Object.keys(fromLessons.titles).length, questions: questions.length, skippedLessonQuestions: fromLessons.skipped
+    lessons: Object.keys(fromLessons.titles).length, questions: questions.length, lemonmath: fromLemonmath.questions.length, skippedLessonQuestions: fromLessons.skipped
   };
   return { papers: titles, questions, lessons, counts };
 }

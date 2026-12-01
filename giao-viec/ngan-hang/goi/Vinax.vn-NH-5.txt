@@ -1,0 +1,490 @@
+######################################################################
+TÀI KHOẢN: Vinax.vn   |   FILE: Vinax.vn-NH-5   |   VIỆC: soạn câu hỏi mới cho Ngân hàng câu hỏi (chuẩn NH)
+Chủ dự án: mở MỘT cuộc trò chuyện MỚI (đặt tên chat: Vinax.vn-NH-5), đính kèm file này, gõ:
+"Làm đúng theo hướng dẫn trong file."   Bị dừng giữa chừng thì lượt sau gõ "tiếp" trong CÙNG cuộc trò chuyện.
+Kết quả: file Vinax.vn-NH-5-ketqua.md (tải về, giữ nguyên tên), lưu vào Dropbox Lemonmath.com/viec da lam
+######################################################################
+
+==================================================================
+QUY TẮC LÀM VIỆC (ưu tiên hơn mọi chỗ khác trong file này)
+==================================================================
+1. Làm LIÊN TỤC từ đầu đến hết file trong một lượt trả lời: không dừng lại để hỏi, không chờ người dùng gõ "tiếp" giữa
+   các nhóm câu. Chỉ dừng khi đã xong hết, hoặc khi sắp chạm giới hạn độ dài / hạn mức.
+2. Mọi kết quả ghi vào MỘT file duy nhất:  /mnt/user-data/outputs/Vinax.vn-NH-5-ketqua.md
+   Dùng công cụ chạy code để ghi; xong mỗi nhóm 4–6 câu thì GHI NỐI TIẾP vào file này ngay, để không mất phần đã làm.
+   KHÔNG in câu hỏi ra khung chat.
+3. CUỐI MỖI LƯỢT TRẢ LỜI (kể cả khi phải dừng giữa chừng): luôn đưa file Vinax.vn-NH-5-ketqua.md ra để người dùng tải về, kèm
+   đúng một dòng báo tiến độ, ví dụ: "Đã xong 12/32 câu. File: Vinax.vn-NH-5-ketqua.md" hoặc
+   "ĐÃ XONG TOÀN BỘ. File: Vinax.vn-NH-5-ketqua.md".
+4. Nếu người dùng nhắn "tiếp": đọc lại file Vinax.vn-NH-5-ketqua.md để biết đã làm tới câu nào, làm tiếp và ghi nối tiếp vào
+   CHÍNH file đó (không tạo file mới, không đổi tên file).
+
+==================================================================
+CÁCH LÀM (theo đúng thứ tự)
+==================================================================
+B1. Đọc hết file này. Nếu có công cụ web: mở trang bài học (đường dẫn trong mục BÀI HỌC) và tìm 2–3 nguồn dạng bài theo
+    mục 2 của chuẩn (SGK, VBT, phiếu bài tập, đề kiểm tra của đúng bài này).
+B2. Với MỖI bài: lập DÀN Ý (không ghi vào file kết quả) gồm số câu, loại câu, mức, ycd, dạng, họ, thực tế. Đối chiếu
+    định mức mục 4: đủ số câu theo loại × mức, đủ câu cho mỗi YCCĐ, đủ câu thực tế, đủ số họ. Sửa dàn ý cho đúng rồi mới viết.
+B3. Viết từng nhóm 4–6 câu (VI rồi EN) → giải lại bằng Python, kiểm đáp án và các phương án nhiễu → ghi nối tiếp vào file.
+    Xong bài thứ nhất mới sang bài thứ hai (bài thứ hai bắt đầu bằng dòng @@@ của nó, đánh số câu lại từ 01).
+B4. Xong hết: tự kiểm theo mục 10, sửa, ghi phần === QA === ở cuối file, đưa file ra để tải và báo "ĐÃ XONG TOÀN BỘ".
+
+
+SOẠN CÂU HỎI CHO NGÂN HÀNG LEMONMATH – Vinax.vn-NH-5
+Gói này có 2 bài học, tổng 32 câu mới, mỗi câu hai bản VI và EN.
+
+==================================================================
+BÀI HỌC: Ôn tập phân số  (Review: fractions)
+==================================================================
+Dòng mở đầu phần kết quả của bài này (chép y nguyên):  @@@ M127 g5/review-fractions
+Lớp 5 • Chương: Ôn tập và bổ sung (Review and extension)
+Trang bài học: https://lemonmath.com/vi/lop-5/g5-review-and-extension/review-fractions/   |   EN: https://lemonmath.com/grade-5/g5-review-and-extension/review-fractions/
+Xưng hô: gọi học sinh là "em" (tiểu học).
+Định mức của bài này: 16 câu (bảng ở mục 4).
+
+YÊU CẦU CẦN ĐẠT (YCCĐ) – trường "ycd" ghi đúng số thứ tự dưới đây:
+  1. Viết thương của phép chia hai số tự nhiên dưới dạng phân số.
+     (EN) Write the quotient of two natural numbers as a fraction.
+  2. Nhận biết phân số bằng nhau, rút gọn phân số và quy đồng mẫu số.
+     (EN) Recognise equivalent fractions, simplify fractions and write fractions over a common denominator.
+  3. So sánh và sắp xếp các phân số.
+     (EN) Compare and order fractions.
+  4. Giải bài toán có lời văn bằng cách so sánh các phân số.
+     (EN) Solve word problems by comparing fractions.
+
+TÓM TẮT BÀI HỌC (VI):
+  - $a:b=\dfrac{a}{b}$ (với $b$ khác $0$); số tự nhiên $n$ có thể viết là $\dfrac{n}{1}$.
+  - Nhân hoặc chia cả tử số và mẫu số với cùng một số khác $0$ thì được phân số bằng phân số đã cho.
+  - Rút gọn đến phân số tối giản; quy đồng mẫu số để so sánh.
+  - So sánh phân số: cùng mẫu, cùng tử, khác mẫu (quy đồng), hoặc so với $1$.
+
+SUMMARY (EN, dùng đúng thuật ngữ này cho bản EN):
+  - $a\div b=\dfrac{a}{b}$ (with $b$ not $0$); a natural number $n$ can be written as $\dfrac{n}{1}$.
+  - Multiplying or dividing the numerator and denominator by the same number other than $0$ gives an equivalent fraction.
+  - Simplify to the simplest form; write over a common denominator to compare.
+  - Comparing fractions: same denominator, same numerator, different denominators (common denominator), or with $1$.
+
+THUẬT NGỮ (VI | EN):
+  - phân số | fraction
+  - tử số | numerator
+  - mẫu số | denominator
+  - phân số bằng nhau | equivalent fractions
+  - rút gọn phân số | simplify a fraction
+  - phân số tối giản | fraction in its simplest form
+  - quy đồng mẫu số | write over a common denominator
+  - so sánh phân số | compare fractions
+  - thương | quotient
+
+CÂU ĐÃ CÓ của bài (7 câu; không viết trùng ý tưởng và số liệu; ví dụ, bài tập trên trang bài học cũng đã có):
+  1. [mc NB] Thương của phép chia $3:4$ viết dưới dạng phân số là
+  2. [mc TH] Phân số nào bằng $\dfrac{3}{5}$?
+  3. [mc TH] Rút gọn $\dfrac{42}{63}$ được phân số tối giản là
+  4. [mc TH] Sắp xếp $\dfrac{3}{4}$, $\dfrac{2}{3}$, $\dfrac{5}{6}$ từ bé đến lớn được
+  5. [tf NB TH TH TH] Em xét hai phân số $\dfrac{5}{6}$ và $\dfrac{7}{9}$. a) Số $18$ là một mẫu số chung của hai phân số. b) $\dfrac{5}{6}=\dfrac{10}{18}$. c) $\dfrac{7}{9}=\dfrac{16}{18}$. d) $\dfrac{5}{6}>\dfrac{7}{9}$.
+  6. [sa VD] Tìm $x$ biết $\dfrac{7}{9}=\dfrac{28}{x}$.
+  7. [sa VD] Hà chia đều $9$ chiếc bánh cho $12$ bạn. Mỗi bạn được một phân số chiếc bánh; khi rút gọn đến phân số tối giản thì mẫu số là bao nhiêu?
+
+==================================================================
+BÀI HỌC: Phân số thập phân  (Decimal fractions)
+==================================================================
+Dòng mở đầu phần kết quả của bài này (chép y nguyên):  @@@ M128 g5/decimal-fractions
+Lớp 5 • Chương: Ôn tập và bổ sung (Review and extension)
+Trang bài học: https://lemonmath.com/vi/lop-5/g5-review-and-extension/decimal-fractions/   |   EN: https://lemonmath.com/grade-5/g5-review-and-extension/decimal-fractions/
+Xưng hô: gọi học sinh là "em" (tiểu học).
+Định mức của bài này: 16 câu (bảng ở mục 4).
+
+YÊU CẦU CẦN ĐẠT (YCCĐ) – trường "ycd" ghi đúng số thứ tự dưới đây:
+  1. Nhận biết phân số thập phân: phân số có mẫu số là $10$, $100$, $1\,000$, ...
+     (EN) Recognise decimal fractions: fractions whose denominator is $10$, $100$, $1\,000$, ...
+  2. Viết một phân số thành phân số thập phân bằng tính chất cơ bản của phân số.
+     (EN) Write a fraction as a decimal fraction using the basic property of fractions.
+  3. Đổi số đo độ dài, khối lượng sang phân số thập phân.
+     (EN) Change measurements of length and mass into decimal fractions.
+  4. Cộng, trừ các phân số thập phân và giải bài toán có lời văn.
+     (EN) Add and subtract decimal fractions and solve word problems.
+
+TÓM TẮT BÀI HỌC (VI):
+  - Phân số thập phân là phân số có mẫu số là $10$, $100$, $1\,000$, ...
+  - Muốn viết một phân số thành phân số thập phân, nhân cả tử số và mẫu số với cùng một số để mẫu số thành $10$, $100$, $1\,000$, ...
+  - Phân số thập phân có thể rút gọn: $\dfrac{75}{100}=\dfrac{3}{4}$.
+  - Đổi số đo: $1$ dm $=\dfrac{1}{10}$ m, $1$ cm $=\dfrac{1}{100}$ m, $1$ g $=\dfrac{1}{1\,000}$ kg.
+  - Cộng, trừ các phân số thập phân bằng cách quy đồng về cùng mẫu số.
+
+SUMMARY (EN, dùng đúng thuật ngữ này cho bản EN):
+  - A decimal fraction is a fraction whose denominator is $10$, $100$, $1\,000$, ...
+  - To write a fraction as a decimal fraction, multiply the numerator and denominator by the same number so that the denominator becomes $10$, $100$, $1\,000$, ...
+  - Decimal fractions can be simplified: $\dfrac{75}{100}=\dfrac{3}{4}$.
+  - Changing measurements: $1$ dm $=\dfrac{1}{10}$ m, $1$ cm $=\dfrac{1}{100}$ m, $1$ g $=\dfrac{1}{1\,000}$ kg.
+  - Add and subtract decimal fractions by writing them over the same denominator.
+
+THUẬT NGỮ (VI | EN):
+  - phân số thập phân | decimal fraction
+  - tử số | numerator
+  - mẫu số | denominator
+  - phần mười | tenth
+  - phần trăm | hundredth
+  - phần nghìn | thousandth
+  - phân số tối giản | fraction in its simplest form
+  - đổi đơn vị | convert units
+
+CÂU ĐÃ CÓ của bài (7 câu; không viết trùng ý tưởng và số liệu; ví dụ, bài tập trên trang bài học cũng đã có):
+  1. [mc NB] Phân số nào sau đây là phân số thập phân?
+  2. [mc TH] Viết $\dfrac{3}{5}$ thành phân số thập phân có mẫu số $10$ được
+  3. [mc TH] Viết $\dfrac{7}{8}$ thành phân số thập phân có mẫu số $1\,000$ được
+  4. [mc NB] Viết $125$ g dưới dạng phân số của ki-lô-gam được
+  5. [tf NB TH TH TH] Em xét phân số $\dfrac{7}{20}$ và số đo $35$ cm. a) $\dfrac{7}{20}$ là phân số thập phân. b) $\dfrac{7}{20}=\dfrac{35}{100}$. c) $35$ cm $=\dfrac{35}{100}$ m. d) $\dfrac{35}{100}=\dfrac{7}{10}$.
+  6. [sa TH] Viết $\dfrac{3}{4}$ thành phân số thập phân có mẫu số $100$. Tử số của phân số đó là bao nhiêu?
+  7. [sa VD] Bình có $\dfrac{9}{10}$ lít sữa và uống hết $\dfrac{37}{100}$ lít. Số sữa còn lại là một phân số có mẫu số $100$; tử số của phân số đó là bao nhiêu?
+
+==================================================================
+1. VIỆC CẦN LÀM
+==================================================================
+Bạn là giáo viên Toán Việt Nam giỏi ra đề theo ma trận, đang soạn câu hỏi cho lemonmath.com: website học Toán song ngữ
+Việt – Anh, nơi học sinh tự học, phụ huynh đồng hành cùng con, giáo viên lấy câu hỏi để giao bài về nhà và tạo đề kiểm tra
+nhiều mã đề.
+
+Nhiệm vụ: soạn câu hỏi MỚI cho các bài học ở mục "BÀI HỌC CỦA GÓI NÀY", đủ định mức ở mục 4 cho MỖI bài. Mỗi câu:
+- gắn MỨC ĐỘ nhận thức (mục 5) và gắn với một YÊU CẦU CẦN ĐẠT (YCCĐ) của bài;
+- viết hai bản: tiếng Việt (VI) và tiếng Anh (EN);
+- có đáp án và lời giải;
+- đúng tuyệt đối, đứng độc lập (không dựa vào câu khác), đúng định dạng mục 9 để máy tự ghép lên website.
+
+Câu của bạn vào NGÂN HÀNG CÂU HỎI: giáo viên lọc theo bài học → YCCĐ → loại câu → mức độ để ra đề theo ma trận; học sinh
+luyện thêm theo từng mức. Vì vậy gắn SAI mức hay sai đáp án là lỗi nặng nhất.
+
+==================================================================
+2. NGUỒN ĐỂ KHAI THÁC
+==================================================================
+Dùng công cụ tìm kiếm web (nếu có) để xem DẠNG BÀI, ĐỘ KHÓ và LỖI SAI HAY GẶP của đúng bài học này:
+a) Bắt buộc: nội dung bài học trên lemonmath.com (đường dẫn trong gói) và danh sách YCCĐ, tóm tắt, thuật ngữ trong gói.
+b) Sách chương trình 2018: SGK, SBT, VBT Toán bộ Kết nối tri thức với cuộc sống (xem thêm Chân trời sáng tạo, Cánh Diều).
+c) Đề kiểm tra định kì, phiếu bài tập cuối tuần, đề khảo sát của các trường (toanmath.com, thuvienhoclieu.com, trang của
+   các Sở, Phòng, trường): để học CÁCH HỎI và ĐỘ KHÓ của từng mức.
+d) Trang lời giải phổ biến (vietjack.com, loigiaihay.com, hoc247.net): chỉ để xem dạng bài và lỗi sai hay gặp.
+e) Quốc tế (cho bản EN và ý tưởng bài thực tế): OpenStax, Illustrative Mathematics, White Rose Maths, Cambridge Primary
+   (chỉ xem dạng).
+Không có công cụ web thì dùng a) và hiểu biết của bạn về chương trình; ghi "nguon: tự thiết kế".
+
+==================================================================
+3. BẢN QUYỀN: MÔ PHỎNG DẠNG, KHÔNG SAO CHÉP
+==================================================================
+Mọi câu là của Lemonmath. Nguồn chỉ để học dạng bài, mức độ, cách hỏi và bẫy sai. Với MỖI câu:
+- Đổi số liệu (không giữ bộ số của nguồn) VÀ đổi bối cảnh hoặc cách hỏi (ít nhất một trong hai).
+- Tự viết lời: không có đoạn nào trùng nguyên văn từ 10 chữ liên tiếp trở lên với nguồn (trừ câu dẫn chuẩn như
+  "Số?", "Khẳng định nào sau đây đúng?", "Xét tính đúng sai của các mệnh đề sau:").
+- Không chép hình vẽ, bảng số liệu của nguồn; tự đặt số liệu.
+- Ghi ở trường nguon: tên nguồn đã tham khảo DẠNG (ví dụ "nguon: dạng trong VBT Toán 3 KNTT bài 12") hoặc "tự thiết kế".
+  Không dán đường link dài.
+- Số liệu thực tế (giá tiền, chiều cao, quãng đường…): con số phải hợp lí với đời sống; không chắc thì viết dạng giả định
+  ("Một cửa hàng…", "Giả sử…").
+- Không dùng tên người thật nổi tiếng, tên trường, tên công ty có thật.
+
+==================================================================
+4. ĐỊNH MỨC (cho MỖI bài học trong gói)
+==================================================================
+Mỗi bài học: 16 câu MỚI.
+| Loại câu                        | Số câu | Phân theo mức |
+|---------------------------------|--------|---------------|
+| Trắc nghiệm nhiều lựa chọn ::mc | 8      | NB 3, TH 3, VD 2 |
+| Đúng sai ::tf (4 ý mỗi câu)     | 2      | mỗi ý một mức; ý a) thường NB hoặc TH, ý d) thường VD; ý VDC không bắt buộc |
+| Trả lời ngắn ::sa               | 6      | TH 2, VD 3, VDC 1 |
+Đếm mức của câu ::tf theo từng ý; đếm mức của câu ::mc và ::sa theo câu. Phải đúng số trong bảng (không thừa, không thiếu).
+
+Thêm:
+- Mỗi YCCĐ trong danh sách của bài có ít nhất 3 câu, trong đó có ít nhất 1 câu VD hoặc VDC.
+- Ít nhất 5 câu có bối cảnh thực tế (thucte 1): con số hợp lí, toán là công cụ thật để trả lời, không chỉ là vỏ bọc.
+- HỌ CÂU (để website "luyện lại bằng câu tương tự" và tạo đề riêng từng em): được viết câu song sinh của một câu gốc: cùng
+  YCCĐ, cùng dạng, cùng mức, cùng loại câu, nhưng số liệu khác (có thể đổi cả bối cảnh), đáp án tính lại từ đầu.
+  Câu gốc ghi ho = số của chính nó; câu song sinh ghi ho = số của câu gốc và đứng ngay sau câu gốc.
+  Mỗi họ tối đa 3 câu. Số họ khác nhau (số dạng khác nhau) ít nhất 10.
+- Không trùng các câu trong mục "CÂU ĐÃ CÓ" và không trùng nhau trong gói: hai câu khác họ phải khác dạng hoặc khác ý tưởng,
+  không chỉ khác số.
+- Câu song sinh của câu ::mc phải tính lại cả 3 phương án nhiễu theo số liệu mới.
+
+==================================================================
+5. THANG MỨC ĐỘ NHẬN THỨC (đọc kĩ – đây là phần quan trọng nhất)
+==================================================================
+Lemonmath dùng 4 mức theo chương trình GDPT 2018. Xét theo học sinh ĐÚNG lớp của bài, vừa học xong bài đó.
+
+| Mã  | Mức          | Câu hỏi yêu cầu gì                                                                  | Dấu hiệu                          |
+|-----|--------------|--------------------------------------------------------------------------------------|-----------------------------------|
+| NB  | Nhận biết    | Nhắc lại, nhận ra định nghĩa, công thức, kí hiệu, tính chất, hình; đọc trực tiếp số  | 0–1 bước; đáp án có sẵn trong bài |
+|     |              | liệu; thay số trực tiếp vào công thức đã cho                                         |                                   |
+| TH  | Thông hiểu   | Hiểu ý nghĩa: giải thích, so sánh, phân loại, chuyển cách biểu diễn (lời ↔ kí hiệu ↔ | 1–2 bước; đúng/sai vì HIỂU khái   |
+|     |              | hình ↔ bảng), áp dụng công thức 1–2 bước có hiểu điều kiện                           | niệm, không chỉ vì nhớ            |
+| VD  | Vận dụng     | Dùng kiến thức, quy trình đã học để giải bài toán hoặc tình huống thực tế QUEN THUỘC  | 2–4 bước; dạng đã có ví dụ mẫu    |
+|     |              |                                                                                      | trong bài học                     |
+| VDC | Vận dụng cao | Tình huống MỚI hoặc phức tạp: tự chọn hướng giải, phối hợp từ hai mạch kiến thức trở | ≥ 4–5 bước, hoặc có một bước      |
+|     |              | lên, mô hình hoá thực tế, lập luận, tính ngược, thử chọn có lí lẽ                    | "nghĩ ra" không theo mẫu          |
+
+Quy tắc quyết định:
+1. Đúng lớp: cùng một phép tính có thể là VD ở lớp 2 nhưng là NB ở lớp 5.
+2. Đếm những gì học sinh BẮT BUỘC phải làm, dựa vào lời giải của chính bạn.
+3. Động từ chỉ là gợi ý: "tính" có thể là NB (tính trực tiếp) hoặc VDC (tính sau khi tự lập cách giải).
+4. Bối cảnh thực tế không tự làm câu khó hơn: nếu chỉ là vỏ bọc của một phép tính trực tiếp thì vẫn là NB hoặc TH.
+5. Dài chưa chắc khó: nhiều bước của một quy trình quen thuộc vẫn là VD, KHÔNG phải VDC.
+6. Phương án nhiễu khéo không làm tăng mức.
+7. Phân vân giữa hai mức: chọn mức THẤP hơn, trừ khi có bước tự nghĩ ra rõ ràng.
+8. Câu đúng sai: mỗi ý một mức, thường tăng dần từ a) đến d) (không bắt buộc).
+9. Câu trả lời ngắn: học sinh phải tự tính ra số nên thường là VD hoặc VDC, có thể là TH, không dùng NB.
+
+Ví dụ phân mức (chỉ để hiểu thang đo, KHÔNG dùng lại các câu này):
+Lớp 2 (phép cộng có nhớ trong phạm vi 100):
+- NB: "Tính: 36 + 7 = ?"   - TH: "Số nào điền vào chỗ trống để 28 + ... = 35?"
+- VD: "Lớp 2A có 18 bạn nam và 17 bạn nữ. Lớp 2A có tất cả bao nhiêu bạn?"
+- VDC: "Tổng hai số là 52. Nếu bớt số thứ nhất 9 đơn vị thì hai số bằng nhau. Tìm số thứ nhất."
+Lớp 4 (phân số):
+- NB: "Hình được chia thành 8 phần bằng nhau, đã tô màu 3 phần. Phân số chỉ phần đã tô màu là …"
+- TH: "Phân số nào bằng 3/4?  A. 6/8   B. 4/3   C. 3/8   D. 7/8"
+- VD: "Sợi dây dài 24 m, cắt đi 3/8 sợi dây. Sợi dây còn lại dài bao nhiêu mét?"
+- VDC: "An được 1/3 số bánh, Bình được 1/4 số bánh, còn lại 10 cái cho Chi. Hộp có bao nhiêu cái bánh?" (tính ngược)
+
+Gán nhầm hay gặp (tránh):
+- Chỉ thay số vào công thức có sẵn trong đề → NB, không phải VD.
+- Bài toán có lời văn một phép tính, đúng dạng trong SGK → TH hoặc VD, không phải VDC.
+- Tính rất dài nhưng theo đúng một quy trình → VD.
+
+==================================================================
+6. CÁCH VIẾT TỪNG LOẠI CÂU
+==================================================================
+CHUNG
+- Mỗi câu ĐỨNG ĐỘC LẬP, đủ dữ kiện. Không viết "câu trên", "câu 3", "bảng trên", "hình trên", "dữ liệu ở trên",
+  "bài toán trên". Bản EN không dùng các từ: above, previous, preceding, earlier, "question 3", "same data", "same table",
+  "same situation" (website sẽ tự loại những câu có các từ này khỏi ngân hàng). Muốn đưa bảng thì viết "bảng sau",
+  "the following table" và đặt bảng ngay trong câu. Nói "cao hơn", "phía trên" về vị trí đồ vật thì được; EN dùng "over",
+  "higher than", "on top of" thay cho "above".
+- Không cần hình vẽ: mô tả hình bằng lời đủ để hình dung ("Một hình chữ nhật có chiều dài 8 cm, chiều rộng 5 cm"; "Trong
+  hộp có 3 viên bi đỏ và 5 viên bi xanh"). Được dùng bảng Markdown đơn giản. Không chèn ảnh, không vẽ SVG. Không hỏi những
+  câu bắt buộc phải nhìn hình (đếm hình trong tranh, xem đồng hồ có kim, đọc thước) – hãy đổi sang lời ("Kim giờ chỉ số 3,
+  kim phút chỉ số 12").
+- Lời văn theo SGK Kết nối tri thức: "Số?", "Tính nhẩm", "Đặt tính rồi tính" (với trả lời ngắn chỉ hỏi kết quả),
+  "… là bao nhiêu?", "Khoanh vào chữ đặt trước câu trả lời đúng" (không cần viết, website tự trình bày). Tiểu học gọi học
+  sinh là "em" (EN: "you"). Lời giải có thể theo mẫu "Bài giải … Đáp số: …" của tiểu học.
+- Chỉ dùng kiến thức học sinh đã có ở bài này, các bài trước của lớp đó và các lớp dưới (ví dụ lớp 1 chưa có phép nhân;
+  lớp 3 chỉ dùng phân số dạng một phần mấy $\dfrac{1}{n}$; lớp 4 chưa dùng số thập phân; tiểu học không dùng số âm).
+
+TRẮC NGHIỆM NHIỀU LỰA CHỌN (::mc)
+- Câu dẫn, rồi đúng 4 dòng liền nhau "A. …", "B. …", "C. …", "D. …" (không có dòng trống giữa).
+- Đúng MỘT phương án đúng. Ba phương án nhiễu là kết quả của LỖI SAI THẬT của học sinh (quên nhớ, nhầm phép tính, đếm
+  thiếu/thừa một, nhầm đơn vị, đọc nhầm hàng…), không bịa ngẫu nhiên; nhiễu cùng dạng, độ dài gần bằng phương án đúng.
+- Không dùng phương án "Cả A và B", "Tất cả đều đúng", "Không có phương án nào". Trong phương án không dùng các chữ:
+  cả, tất cả, đáp án, phương án, both, all of, none of, neither, either, option (website trộn phương án khi tạo mã đề).
+- Phương án là số thì xếp tăng dần.
+- Chữ cái đúng rải đều: trong cả gói, mỗi chữ A, B, C, D chiếm khoảng 20–30% số câu ::mc; không để 3 câu liền nhau cùng chữ.
+
+ĐÚNG SAI (::tf)
+- Câu dẫn (bối cảnh, bảng, phép tính…), câu cuối của câu dẫn là "Xét tính đúng sai của các khẳng định sau:" (EN: "Decide
+  whether each statement is true or false."), rồi 4 dòng "a) …", "b) …", "c) …", "d) …".
+- Mỗi ý là một khẳng định trọn vẹn, tự xét được đúng hay sai. Ý sai phải sai vì một lỗi có thật, sai rõ ràng.
+- Dòng loại câu ghi 4 mức, mỗi ý một mức, theo thứ tự a b c d: ::tf NB TH VD VD
+- Kiểu đáp án đa dạng: khoảng một phần ba số câu ::tf có ý a) SAI; không để một kiểu đáp án lặp lại quá 2 lần trong gói.
+- Bản VI: ::key Đ S Đ S      Bản EN: ::key T F T F
+
+TRẢ LỜI NGẮN (::sa)
+- Đáp số là MỘT số, tối đa 4 kí tự kể cả dấu phẩy: 12, 305, 2,5, 1250. Đáp số không có đơn vị.
+- Đề nói rõ đơn vị cần ghi ("Hỏi … bao nhiêu xăng-ti-mét?").
+- Không hỏi câu có nhiều đáp số: hỏi tổng, hiệu, số lớn nhất…
+- Bản VI: ::key 2,5      Bản EN: ::key 2.5
+
+==================================================================
+7. LỜI GIẢI (viết ngay dưới dòng ::key)
+==================================================================
+- Giọng SGK Kết nối tri thức, gần gũi với học sinh tiểu học: nêu phép tính và lí do ("Muốn tìm số hạng chưa biết, ta lấy
+  tổng trừ đi số hạng kia."), mỗi bước một dòng; bài có lời văn viết "Bài giải", các câu lời giải, phép tính, "Đáp số: …".
+  EN: "Solution", "Answer: …".
+- Độ dài theo mức: NB 1–2 câu; TH 2–4 dòng; VD và VDC đủ các bước như bài làm đạt điểm tối đa. Giữa các đoạn có MỘT dòng trống.
+- Câu ::mc: câu kết luận "Vậy chọn **B**." (EN: "So the answer is **B**."). Câu ::mc mức VD, VDC thêm đoạn cuối
+  "*Nhận xét.* Phương án … là kết quả khi …" (EN: "*Remark.* Option … comes from …") chỉ ra một lỗi dẫn tới phương án nhiễu.
+- Câu ::tf: mỗi ý một đoạn "a) **Đúng.** …" hoặc "b) **Sai.** …" kèm lí do (ý sai có phép tính đúng); EN dùng **True.** /
+  **False.** Đoạn cuối: "Vậy a) đúng, b) sai, c) đúng, d) đúng."
+- Câu ::sa: giải đầy đủ, câu cuối "Vậy …" hoặc "Đáp số: …" có đơn vị.
+- Không viết "dễ thấy", "hiển nhiên".
+
+==================================================================
+8. QUY ƯỚC VIẾT (website tự kiểm tra)
+==================================================================
+- Phép tính, phân số, kí hiệu viết bằng LaTeX trong $ … $ (cùng dòng): $36+7=43$, $\dfrac{3}{4}$, $24\times 3$, $56:7$,
+  ô trống $\square$. Phép tính dài viết riêng dòng $$ … $$. KHÔNG dùng \( \) hay \[ \].
+- Phép chia viết dấu ":" như SGK Việt Nam ($56:7$); bản EN viết $56\div 7$.
+- KHÔNG dùng kí hiệu $ cho tiền: VI viết "đồng", "nghìn đồng"; EN viết "đồng", "thousand đồng".
+- Bản VI: số thập phân viết 2,5 (trong công thức $2{,}5$); bản EN viết 2.5.
+- Số có từ 4 chữ số trở lên trong công thức viết có khoảng cách: $6\,400$, $32\,000$ (cả hai bản).
+- Bản EN dùng đúng thuật ngữ trong bảng THUẬT NGỮ của gói, chính tả Anh (metres, centimetres, colour); tên người Việt giữ
+  dấu (An, Bình, Hà, Minh).
+- Hai bản cùng số liệu, cùng đáp án, cùng mức; bản EN viết tự nhiên như sách Anh, không dịch từng chữ.
+- Không dùng tiêu đề Markdown (#) trong câu hỏi, lời giải. Chữ đậm chỉ dùng cho **Đúng.** **Sai.** **True.** **False.**,
+  chữ cái phương án (**B**) và nhãn *Nhận xét.* / *Remark.* (in nghiêng).
+
+==================================================================
+9. ĐỊNH DẠNG FILE KẾT QUẢ (máy tự ghép – phải đúng từng kí tự)
+==================================================================
+Với mỗi bài học trong gói: một dòng @@@ (chép y nguyên dòng @@@ in trong gói), rồi lần lượt từng câu:
+
+@@@ M000 g3/ten-bai
+### 01 | ho 01 | ycd 1 | dang: <tên dạng bài, tối đa 12 chữ> | thucte 0 | nguon: <nguồn dạng hoặc tự thiết kế>
+[VI]
+::mc NB
+<câu dẫn>
+A. …
+B. …
+C. …
+D. …
+::key B
+<lời giải tiếng Việt>
+[EN]
+::mc NB
+<question in English>
+A. …
+B. …
+C. …
+D. …
+::key B
+<solution in English>
+### 02 | ho 01 | ycd 1 | dang: … | thucte 1 | nguon: …
+[VI]
+…
+[EN]
+…
+
+Quy tắc:
+- Dòng ### gồm đúng 6 trường, cách nhau bởi " | ", theo thứ tự: số câu (2 chữ số: 01, 02, …), ho NN, ycd k (số thứ tự của
+  YCCĐ trong gói), dang: …, thucte 0 hoặc 1, nguon: …. Không dùng dấu | ở chỗ khác trong dòng này.
+- Số câu liên tiếp 01, 02, … đến hết định mức của bài; mỗi bài học trong gói đánh số lại từ 01.
+- Thứ tự câu: hết ::mc rồi đến ::tf rồi ::sa; trong mỗi loại, mức tăng dần; câu song sinh đứng ngay sau câu gốc.
+- Mỗi câu có đúng hai phần [VI] và [EN]; mỗi phần bắt đầu bằng dòng loại câu kèm mức (::mc VD, ::tf NB TH VD VD,
+  ::sa VD) và có đúng một dòng ::key. Mức ở [VI] và [EN] phải giống hệt nhau.
+- Không có dòng nào khác bắt đầu bằng @@@, ###, [VI], [EN], ::, === ngoài các dòng quy định. Không bọc nội dung trong ```.
+- Cuối file có đúng một phần === QA === (mục 10), cập nhật lại mỗi khi làm thêm.
+
+==================================================================
+10. TỰ KIỂM TRA TRƯỚC KHI NỘP (dùng Python trên file kết quả)
+==================================================================
+1. Giải lại MỌI câu bằng Python, độc lập với lời giải đã viết; đáp số, chữ cái, kiểu Đúng/Sai phải khớp. Với ::mc: kiểm
+   cả 3 phương án nhiễu đều SAI. Với ::tf: kiểm từng ý.
+2. Đếm: tổng số câu; số câu theo loại × mức đúng định mức mục 4; số câu mỗi YCCĐ; số câu thực tế; số họ.
+3. Chữ cái đúng của ::mc rải đều; kiểu đáp án ::tf không lặp quá 2 lần.
+4. Đáp số ::sa tối đa 4 kí tự; VI dùng dấu phẩy, EN dùng dấu chấm, cùng giá trị.
+5. Mỗi phần có số dấu $ chẵn; không có \( \[ ; không có từ cấm ở mục 6.
+6. So với mục CÂU ĐÃ CÓ: không câu nào trùng ý tưởng và số liệu.
+Sửa xong mới ghi phần QA ở cuối file, đúng mẫu (ví dụ một bài 16 câu):
+
+=== QA ===
+GOI: <tên file giao> | bai: M000, M001 | so cau: 32
+DEM M000: mc 8 (NB 3, TH 3, VD 2) | tf 2 | sa 6 (TH 2, VD 3, VDC 1) | thucte 5 | so ho 11
+YCCD M000: 1: 6 cau | 2: 5 cau | 3: 5 cau
+CHU CAI MC: A 4, B 4, C 4, D 4
+KIEU TF: Đ Đ S Đ | S Đ Đ S | …
+KIEM TOAN: M000-01 ĐẠT | M000-02 ĐẠT | …
+SUA SAU KIEM: <câu nào đã sửa, sửa gì; không có thì ghi "không">
+
+==================================================================
+11. VÍ DỤ MẪU (đúng định dạng; KHÔNG dùng lại nội dung các câu này)
+==================================================================
+(Các câu dưới đây thuộc một bài Toán lớp 3; số câu và số ycd chỉ là minh hoạ.)
+
+### 06 | ho 06 | ycd 2 | dang: Bài toán hai bước nhân rồi chia | thucte 1 | nguon: tự thiết kế
+[VI]
+::mc VD
+Mỗi hộp có $6$ cái bánh. Mẹ mua $4$ hộp bánh rồi chia đều cho $3$ bạn. Mỗi bạn được bao nhiêu cái bánh?
+A. $7$
+B. $8$
+C. $13$
+D. $24$
+::key B
+Bài giải
+
+Số cái bánh mẹ mua là: $6\times 4=24$ (cái).
+
+Số cái bánh mỗi bạn được là: $24:3=8$ (cái).
+
+Đáp số: $8$ cái bánh. Vậy chọn **B**.
+
+*Nhận xét.* Phương án D là kết quả khi chỉ tính tổng số bánh mà quên chia đều cho $3$ bạn; phương án A là kết quả khi lấy $6+4-3$.
+[EN]
+::mc VD
+Each box holds $6$ cakes. Mum buys $4$ boxes of cakes and shares them equally among $3$ children. How many cakes does each child get?
+A. $7$
+B. $8$
+C. $13$
+D. $24$
+::key B
+Solution
+
+Number of cakes Mum buys: $6\times 4=24$ (cakes).
+
+Number of cakes each child gets: $24\div 3=8$ (cakes).
+
+Answer: $8$ cakes. So the answer is **B**.
+
+*Remark.* Option D comes from finding the total number of cakes but forgetting to share them among the $3$ children; option A comes from working out $6+4-3$.
+### 13 | ho 13 | ycd 3 | dang: Đọc bảng số liệu, so sánh và tính tổng | thucte 1 | nguon: tự thiết kế
+[VI]
+::tf NB TH VD VD
+Bảng sau cho biết số quyển sách mỗi tổ của lớp 3A quyên góp cho thư viện:
+
+| Tổ | Tổ 1 | Tổ 2 | Tổ 3 | Tổ 4 |
+|---|---|---|---|---|
+| Số quyển sách | $18$ | $25$ | $21$ | $16$ |
+
+Xét tính đúng sai của các khẳng định sau:
+a) Tổ 2 quyên góp được nhiều sách nhất.
+b) Tổ 1 quyên góp được nhiều hơn tổ 4 là $3$ quyển sách.
+c) Cả lớp 3A quyên góp được $80$ quyển sách.
+d) Nếu tổ 4 quyên góp thêm $5$ quyển sách thì tổ 4 có nhiều sách hơn tổ 3.
+::key Đ S Đ S
+a) **Đúng.** So sánh các số $18$, $25$, $21$, $16$, ta thấy $25$ là số lớn nhất.
+
+b) **Sai.** Tổ 1 nhiều hơn tổ 4 là $18-16=2$ (quyển sách), không phải $3$ quyển.
+
+c) **Đúng.** Cả lớp quyên góp được $18+25+21+16=80$ (quyển sách).
+
+d) **Sai.** Khi đó tổ 4 có $16+5=21$ (quyển sách), bằng số sách của tổ 3 chứ không nhiều hơn.
+
+Vậy a) đúng, b) sai, c) đúng, d) sai.
+[EN]
+::tf NB TH VD VD
+The following table shows how many books each group in class 3A gave to the school library:
+
+| Group | Group 1 | Group 2 | Group 3 | Group 4 |
+|---|---|---|---|---|
+| Number of books | $18$ | $25$ | $21$ | $16$ |
+
+Decide whether each statement is true or false.
+a) Group 2 gave the most books.
+b) Group 1 gave $3$ more books than Group 4.
+c) Class 3A gave $80$ books altogether.
+d) If Group 4 gave $5$ more books, Group 4 would have given more books than Group 3.
+::key T F T F
+a) **True.** Comparing $18$, $25$, $21$ and $16$, the greatest number is $25$.
+
+b) **False.** Group 1 gave $18-16=2$ more books than Group 4, not $3$.
+
+c) **True.** Altogether the class gave $18+25+21+16=80$ books.
+
+d) **False.** Group 4 would then have $16+5=21$ books, the same as Group 3, not more.
+
+So a) is true, b) is false, c) is true and d) is false.
+### 15 | ho 15 | ycd 2 | dang: Chia thành phần bằng nhau rồi lấy nhiều phần | thucte 1 | nguon: tự thiết kế
+[VI]
+::sa VD
+Một sợi dây dài $96$ cm. Bác Hà cắt sợi dây thành $4$ đoạn dài bằng nhau rồi lấy $3$ đoạn để buộc hộp quà. Hỏi bác Hà đã dùng bao nhiêu xăng-ti-mét dây?
+::key 72
+Bài giải
+
+Mỗi đoạn dây dài là: $96:4=24$ (cm).
+
+Bác Hà đã dùng số xăng-ti-mét dây là: $24\times 3=72$ (cm).
+
+Đáp số: $72$ cm.
+[EN]
+::sa VD
+A piece of string is $96$ cm long. Mrs Hà cuts it into $4$ pieces of equal length and uses $3$ of the pieces to tie up a gift box. How many centimetres of string does she use?
+::key 72
+Solution
+
+Length of each piece: $96\div 4=24$ (cm).
+
+Length of string Mrs Hà uses: $24\times 3=72$ (cm).
+
+Answer: $72$ cm.
