@@ -419,6 +419,116 @@
       "deps": [
         "assets/katex/katex.min.js"
       ]
+    },
+    {
+      "id": "probability-simulator",
+      "cat": "visualize",
+      "icon": "🎲",
+      "status": "live",
+      "name": {
+        "en": "Probability Simulator",
+        "vi": "Mô phỏng xác suất"
+      },
+      "short": {
+        "en": "Toss coins, roll dice, draw balls and spin a spinner up to 10,000 times, and watch relative frequency settle towards the probability.",
+        "vi": "Tung đồng xu, gieo xúc xắc, rút bóng, quay vòng quay tới 10 000 lần và xem tần số tương đối tiến dần về xác suất."
+      },
+      "added": "2026-12-01",
+      "slug": {
+        "en": "probability-simulator",
+        "vi": "mo-phong-xac-suat"
+      },
+      "kw": {
+        "en": [
+          "probability",
+          "simulation",
+          "coin",
+          "dice",
+          "two dice",
+          "spinner",
+          "balls",
+          "relative frequency",
+          "experimental probability",
+          "law of large numbers",
+          "csv"
+        ],
+        "vi": [
+          "xác suất",
+          "mô phỏng",
+          "tung đồng xu",
+          "gieo xúc xắc",
+          "hai xúc xắc",
+          "vòng quay",
+          "rút bóng",
+          "tần số",
+          "tần số tương đối",
+          "xác suất thực nghiệm",
+          "luật số lớn",
+          "csv"
+        ]
+      },
+      "related": [
+        "fraction-calculator",
+        "graphing-calculator"
+      ],
+      "deps": [
+        "assets/katex/katex.min.js"
+      ]
+    },
+    {
+      "id": "variation-table",
+      "cat": "teach",
+      "icon": "📊",
+      "status": "live",
+      "name": {
+        "en": "Variation Table & Sign Chart Maker",
+        "vi": "Tạo bảng biến thiên, bảng xét dấu"
+      },
+      "short": {
+        "en": "Build variation tables and sign charts the textbook way, with arrows, infinity and undefined points; copy into Word or save as PNG, SVG or PDF.",
+        "vi": "Lập bảng biến thiên, bảng xét dấu đúng kiểu sách giáo khoa, có mũi tên, vô cực, điểm không xác định; chép vào Word hoặc lưu PNG, SVG, PDF."
+      },
+      "added": "2026-12-01",
+      "slug": {
+        "en": "variation-table",
+        "vi": "bang-bien-thien-bang-xet-dau"
+      },
+      "kw": {
+        "en": [
+          "variation table",
+          "table of variations",
+          "sign chart",
+          "sign table",
+          "monotonicity",
+          "increasing",
+          "decreasing",
+          "derivative",
+          "turning point",
+          "infinity",
+          "word",
+          "png",
+          "pdf"
+        ],
+        "vi": [
+          "bảng biến thiên",
+          "bảng xét dấu",
+          "đồng biến",
+          "nghịch biến",
+          "đạo hàm",
+          "cực trị",
+          "vô cực",
+          "khảo sát hàm số",
+          "word",
+          "png",
+          "pdf",
+          "lớp 10",
+          "lớp 12"
+        ]
+      },
+      "related": [
+        "graphing-calculator",
+        "equation-editor"
+      ]
     }
   ]
 }
