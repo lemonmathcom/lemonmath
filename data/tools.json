@@ -199,15 +199,55 @@
       "id": "graph-paper-generator",
       "cat": "teach",
       "icon": "📐",
-      "status": "soon",
+      "status": "live",
       "name": {
         "en": "Graph Paper Generator",
         "vi": "Tạo giấy kẻ ô, hệ trục"
       },
       "short": {
-        "en": "Square, dot and coordinate grids to print, as sharp SVG.",
-        "vi": "Giấy kẻ ô, giấy chấm, hệ trục Oxy để in, nét sắc."
-      }
+        "en": "Square, dot, triangle and exercise-book paper, Oxy grids, polar grids and unit circles, ready to print or save as PDF.",
+        "vi": "Giấy ô vuông, ô li, chấm, tam giác, hệ trục Oxy, lưới cực, đường tròn lượng giác: in ngay hoặc lưu PDF."
+      },
+      "added": "2026-12-01",
+      "slug": {
+        "en": "graph-paper",
+        "vi": "giay-ke-o-he-truc"
+      },
+      "kw": {
+        "en": [
+          "graph paper",
+          "grid paper",
+          "squared paper",
+          "dot paper",
+          "isometric",
+          "triangle grid",
+          "coordinate plane",
+          "axes",
+          "polar grid",
+          "unit circle",
+          "printable",
+          "pdf",
+          "a4"
+        ],
+        "vi": [
+          "giấy kẻ ô",
+          "giấy ô li",
+          "vở ô li",
+          "giấy chấm",
+          "lưới tam giác",
+          "hệ trục toạ độ",
+          "oxy",
+          "lưới cực",
+          "đường tròn lượng giác",
+          "in",
+          "pdf",
+          "a4"
+        ]
+      },
+      "related": [
+        "graphing-calculator",
+        "equation-editor"
+      ]
     },
     {
       "id": "graphing-calculator",
