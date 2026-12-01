@@ -27,7 +27,9 @@ const jsonOut = opt('--json', '');
 const bank = buildQuestionBank(cur.grades);
 const count = {};
 const byLevel = {};
+let generated = 0;
 for (const q of bank.questions) {
+  if (q.sourceKind === 'generated') { generated++; continue; }
   for (const t of q.tags) {
     count[t.lesson] = (count[t.lesson] || 0) + 1;
     const lv = byLevel[t.lesson] || (byLevel[t.lesson] = { NB: 0, TH: 0, VD: 0, VDC: 0 });
@@ -49,7 +51,7 @@ for (const g of cur.grades) {
 }
 
 const grades = [...new Set(rows.map((r) => r.grade))].filter((g) => !onlyGrade || g === onlyGrade);
-console.log(`Ngân hàng câu hỏi: ${bank.questions.length} câu. Mục tiêu ${target} câu/bài.`);
+console.log(`Ngân hàng câu hỏi: ${bank.questions.length} câu (trong đó ${generated} câu tự sinh, không tính vào bảng dưới). Mục tiêu ${target} câu/bài.`);
 console.log('Lớp | Số bài | Số câu | Trung vị/bài | Bài dưới mục tiêu | Còn thiếu');
 let total = 0;
 for (const g of grades) {

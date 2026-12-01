@@ -57,6 +57,33 @@ Xem kết quả: `gh run view --log` (tìm các dòng "==").
 - Không đưa PDF, zip, video vào repo git.
 - Chi phí: 10 GB đầu miễn phí, phần vượt 0,015 USD/GB/tháng, tải xuống không mất phí.
 
+## Ngôn ngữ theo quốc gia (quy tắc chuyển hướng, 1/12/2026)
+
+Chỉ một quy tắc: người ở Việt Nam mở trang chủ `lemonmath.com/` thì sang `/vi/`. Web chỉ có hai bản (Anh ở `/`, Việt ở
+`/vi/`), nên không làm quy tắc cho tiếng Trung, tiếng Hàn (sẽ ra 404). Không làm kiểu "giữ nguyên đường dẫn" (`/vi` + đường
+dẫn) vì tên trang hai bản khác nhau (`/grade-10/` ↔ `/vi/lop-10/`), sẽ ra 404.
+
+Dashboard → lemonmath.com → Rules → Redirect Rules → Create rule → "Edit expression", dán:
+
+```
+(http.host in {"lemonmath.com" "www.lemonmath.com"} and http.request.uri.path eq "/" and (http.cookie contains "lm-lang=vi" or (ip.src.country eq "VN" and not (http.cookie contains "lm-lang="))))
+```
+
+Then: Static, `https://lemonmath.com/vi/`, 302, bật Preserve query string. Tên: `Trang chu VN -> /vi/`.
+
+ĐÃ BẬT 01/12/2026 (Pro tạo trên dashboard, quy tắc số 1/10). Đã thử thật từ Việt Nam: chưa chọn → `/vi/`; bấm English →
+cookie `lm-lang=en`, mở lại `/` vẫn tiếng Anh; bấm Tiếng Việt → `/` sang `/vi/`, giữ `?utm_source=…`; cache lõi của
+service worker mới không còn `/` bị chuyển hướng.
+
+- Cookie `lm-lang` do `assets/site.js` ghi khi bấm nút đổi ngôn ngữ hoặc thanh gợi ý tiếng Việt (và chép từ localStorage cho
+  người đã chọn trước đây). Có cookie thì quy tắc không đè lựa chọn; chọn tiếng Việt thì ở nước ngoài vẫn được đưa về `/vi/`.
+- Không loại trừ máy tìm kiếm: Redirect Rules gói Free không cho dùng trường `cf.client.bot` (Known Bots) ("the use of
+  field cf.client.bot is not allowed", 01/12/2026). Google khuyên đối xử với Googlebot ở một nước như người dùng nước đó;
+  quy tắc chỉ chạm trang chủ, hreflang en/vi/x-default đã có sẵn trên mọi trang và sitemap.
+- Service worker (`tools/sw.template.js`) không lưu câu trả lời bị chuyển hướng cho `/` và cho chuyển hướng đi qua khi
+  mở trang, để ứng dụng vẫn mở được khi mất mạng.
+- Bật quy tắc SAU khi bản có cookie và service worker mới đã lên web. Tắt: gạt công tắc của quy tắc, không cần sửa mã.
+
 ## Giai đoạn 3 (chưa cần, có cầu chì báo)
 
 Cloudflare Workers nhận 20.000 file mỗi phiên bản ở gói miễn phí (100.000 ở Workers Paid, 5 USD/tháng), mỗi file tối

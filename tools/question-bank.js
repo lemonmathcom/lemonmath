@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const { createHash } = require('node:crypto');
 const { marked } = require('marked');
-const { esc, LEVELS, parseQuiz, render } = require('./render.js');
+const { esc, LEVELS, parseQuiz, render, optCols } = require('./render.js');
 const { mascot } = require('./art.js');
 const { browserQrcode } = require('./browser-qrcode.js');
 const library = require('../data/library.json');
@@ -648,6 +648,35 @@ function lemonmathQuestions(grades) {
   return { questions, titles };
 }
 
+// Câu tự sinh (tools/question-gen.js): mỗi bài tính toán ở tiểu học có GENERATED_PER câu, cùng mã luôn cùng đề
+const GENERATED_PER = 24;
+function generatedQuestions(grades) {
+  const { generateLesson } = require('./question-gen.js');
+  const questions = [];
+  const titles = {};
+  for (const grade of grades) {
+    for (const chapter of grade.chapters) {
+      for (const lesson of chapter.lessons) {
+        const rel = `g${grade.n}/${lesson.id}`;
+        const code = `bai-${grade.n}-${lesson.id}`;
+        const href = `/vi/lop-${grade.n}/${chapter.id}/${lesson.id}/`;
+        generateLesson(rel, GENERATED_PER).forEach((item, i) => {
+          const n = String(i + 1).padStart(2, '0');
+          questions.push({
+            code, grade: grade.n, type: item.type, title: `Câu tự sinh ${i + 1}`, anchor: `tu-sinh-${n}`,
+            tags: [{ marker: 'Tự sinh', lesson: rel, skill: item.dang, levels: [item.level] }],
+            prompt: markup(item.q, code), options: item.opts.map((option) => optionMarkup(option, code)),
+            answers: [item.key], answerHtml: item.type === 'sa' ? optionMarkup(item.key, code) : undefined,
+            explanation: markup(item.expl, code), sourceHref: href, sourceKind: 'generated'
+          });
+          titles[code] = `${lesson.vi} · Toán ${grade.n}`;
+        });
+      }
+    }
+  }
+  return { questions, titles };
+}
+
 function buildQuestionBank(grades) {
   const papers = Object.fromEntries(library.filter((row) => row.loai === 'de-thi').map((paper) => [paper.ma, paper]));
   const codes = new Set(sources.map((source) => source.code));
@@ -668,11 +697,12 @@ function buildQuestionBank(grades) {
   const libraryByCode = new Map(library.map((row) => [row.ma, row]));
   const fromLessons = lessonQuestions(grades);
   const fromLemonmath = lemonmathQuestions(grades);
-  Object.assign(fromLessons.titles, fromLemonmath.titles);
+  const fromGenerator = generatedQuestions(grades);
+  Object.assign(fromLessons.titles, fromLemonmath.titles, fromGenerator.titles);
   const questions = [...practicalQuestions(exams, libraryByCode), ...challengeQuestions(libraryByCode),
     ...exams, ...reviewQuestions(exams, libraryByCode),
     ...sourceQuestions(archive, 'archive'), ...sourceQuestions(package1300, 'worksheet'),
-    ...supplementQuestions(libraryByCode), ...fromLessons.questions, ...fromLemonmath.questions]
+    ...supplementQuestions(libraryByCode), ...fromLessons.questions, ...fromLemonmath.questions, ...fromGenerator.questions]
     .sort((a, b) => a.grade - b.grade);
   const lessons = {};
   for (const question of questions) {
@@ -692,8 +722,8 @@ function buildQuestionBank(grades) {
     .map((code) => [code, fromLessons.titles[code] || libraryByCode.get(code)?.tieu_de ||
       archive.documents[code]?.title || package1300.documents[code].title]));
   const counts = {
-    papers: new Set(questions.filter((row) => row.sourceKind !== 'lesson').map((row) => row.code)).size,
-    lessons: Object.keys(fromLessons.titles).length, questions: questions.length, lemonmath: fromLemonmath.questions.length, skippedLessonQuestions: fromLessons.skipped
+    papers: new Set(questions.filter((row) => !['lesson', 'generated'].includes(row.sourceKind)).map((row) => row.code)).size,
+    lessons: Object.keys(fromLessons.titles).length, questions: questions.length, lemonmath: fromLemonmath.questions.length, generated: fromGenerator.questions.length, skippedLessonQuestions: fromLessons.skipped
   };
   return { papers: titles, questions, lessons, counts };
 }
@@ -944,4 +974,70 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
 </div>`;
 }
 
-module.exports = { questionBankDir, questionBankText, buildQuestionBank, writeQuestionBank, renderQuestionBank };
+/* The bank's questions for the teachers' test builder (Góc giáo viên, Vietnamese page; tools/build.js writeBank):
+   one compact item per question, grouped by the lesson of its first label, in the same shape as the lessons'
+   own questions (y type, q stem, o options, k key, e explanation, v level, c option columns, x keep A–D in place)
+   plus a = the answer as HTML (short answer, essay), t = a short title, sk = the skill, s = the source document code,
+   h = a link to the question in its document, m = 1 for Lemonmath's own questions (written for the bank or generated),
+   nl = 1 when a live class test cannot mark it (a short answer that is
+   not a number). A question met twice (an exam question copied into a revision sheet) is kept once; the lessons'
+   own :::quiz questions are left out, the builder reads them from bank/<grade>.json. */
+function teacherBankItems(bank, fixed) {
+  const untex = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
+  const plain = (html) => String(html)
+    .replace(/<span class="tex"[^>]*>([\s\S]*?)<\/span>/g, (_, t) => '$' + untex(t) + '$')
+    .replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+  const unwrap = (html) => {
+    const h = String(html).trim();
+    return /^<p>[\s\S]*<\/p>$/.test(h) && h.indexOf('<p>', 3) === -1 ? h.slice(3, -4).trim() : h;
+  };
+  const top = (levels) => levels.reduce((best, l) => LEVELS.indexOf(l) > LEVELS.indexOf(best) ? l : best, '');
+  const seen = new Set();
+  const byLesson = new Map();
+  let skipped = 0;
+  for (const q of bank.questions) {
+    // a lesson's own :::quiz question (lessonQuestions, anchor cau-N): the builder already has it from bank/<grade>.json;
+    // the questions Lemonmath writes for the bank (lemonmathQuestions, anchor nh-…) are not in the lessons, so they stay
+    if (q.sourceKind === 'lesson' && /^cau-\d+$/.test(q.anchor)) continue;
+    const opts = q.options.map((o) => plain(o));
+    const twin = [q.grade, q.type, plain(q.prompt).toLowerCase().replace(/\s+/g, ''), ...opts.map((o) => o.toLowerCase().replace(/\s+/g, ''))].join('|');
+    if (seen.has(twin)) continue;
+    const row = { y: q.type, q: q.prompt.trim(), e: (q.explanation || '').trim() };
+    const levels = q.tags.flatMap((tag) => tag.levels);
+    if (q.type === 'mc') {
+      const key = /^([A-D])(?:$|\s*[—–:.)-])/.exec(q.answers[0].trim());   // "C" or "C — Hình 3"
+      if (q.options.length !== 4 || !key) { skipped++; continue; }
+      row.o = q.options.map((o) => unwrap(o).replace(/\.\s*$/, ''));
+      row.k = key[1];
+      row.c = optCols(opts.map((o) => o.replace(/\.\s*$/, '')));
+      if (opts.some((o) => fixed.test(o))) row.x = 1;
+    } else if (q.type === 'tf') {
+      const said = q.answers.join(' '), marks = said.match(/Đúng|Sai/g) || (/^(?:[a-d]\)\s*[ĐS]\.?\s*){4}$/.test(said) ? said.match(/[ĐS](?=\.?(\s|$))/g).map((m) => m === 'Đ' ? 'Đúng' : 'Sai') : []);
+      if (q.options.length !== 4 || marks.length !== 4) { skipped++; continue; }
+      row.o = q.options.map(unwrap);
+      row.k = marks.map((m) => m === 'Đúng' ? 'T' : 'F').join('');
+    } else {
+      const raw = q.answers[0].trim().replace(/^\$([^$]*)\$\.?$/, '$1').replace(/\{,\}/g, ',').replace(/[−–]/g, '-')
+        .replace(/\.$/, '').replace(/\s+/g, '');
+      if (q.type === 'sa' && /^-?\d+(,\d+)?$/.test(raw)) row.k = raw;
+      else { row.k = ''; if (q.type === 'sa') row.nl = 1; }
+      row.a = q.answerHtml ? unwrap(q.answerHtml)
+        : q.answers.length > 1 ? '<ul>' + q.answers.map((a) => '<li>' + esc(a) + '</li>').join('') + '</ul>' : esc(q.answers[0]);
+    }
+    // a true/false question keeps one level per statement; any other question takes its hardest label
+    row.v = q.type === 'tf' && q.tags.length === 1 && levels.length === 4 ? levels : top(levels);
+    // a title that names the question ("Đếm cách chọn một quyển sách"), not one that only says where it sits ("Đề 2 · Câu 13 · Trang 10", "L6-01")
+    if (q.title && !/(^|·\s*)(Câu|Bài|Trang|Phần)\s|^[A-ZĐ]{1,5}\d*-\d+$/.test(q.title)) row.t = q.title;
+    if (q.tags[0].skill) row.sk = q.tags[0].skill;
+    row.s = q.code;
+    if (q.sourceKind === 'lesson' || q.sourceKind === 'generated') row.m = 1;   // written or generated by Lemonmath: no school to credit
+    row.h = q.sourceHref || '/d/' + q.code + '#' + q.anchor;
+    seen.add(twin);
+    const lesson = q.tags[0].lesson;
+    if (!byLesson.has(lesson)) byLesson.set(lesson, []);
+    byLesson.get(lesson).push(row);
+  }
+  return { byLesson, skipped };
+}
+
+module.exports = { questionBankDir, questionBankText, buildQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems };

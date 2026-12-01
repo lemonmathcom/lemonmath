@@ -216,7 +216,7 @@
       return `<li><a href="${esc(item.links[lang])}">${esc(item.title[lang])}</a> ${labels}
         <span lang="vi">${esc(marker)} · ${esc(skill)}</span></li>`;
     }).join('');
-    const sourceLabel = sourceKind === 'lesson' && T.sourceLesson
+    const sourceLabel = (sourceKind === 'lesson' || sourceKind === 'generated') && T.sourceLesson
       ? T.sourceLesson
       : sourceKind === 'worksheet' && T.sourceWorksheet
         ? T.sourceWorksheet

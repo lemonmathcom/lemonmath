@@ -56,9 +56,13 @@
       if (old) { A = old.a || {}; done = !!old.d; }
       return fb('PATCH', pin + '/p/' + me.id, old ? { n: n } : { n: n, t: { '.sv': 'timestamp' } }).then(function () {
         store(); form.hidden = true; box.hidden = false; msg.textContent = '';
-        var b = m.lang === 'en' ? app.getAttribute('data-bank-en') : app.getAttribute('data-bank-vi');
-        return fetch(b + m.bank + '.json').then(function (r) { return r.json(); }).then(function (bank) {
-          items = [].concat(m.ids).map(function (i) { return bank.items[i]; }).filter(Boolean);
+        var b = m.lang === 'en' ? app.getAttribute('data-bank-en') : app.getAttribute('data-bank-vi'), refs = [].concat(m.ids), files = {};
+        // a ref is an index in bank/<grade>.json, or "n<chapter>.<index>" for a question of the Ngân hàng câu hỏi (bank/nh/<grade>-<chapter>.json)
+        refs.forEach(function (r) { files[typeof r === 'string' ? r.split('.')[0] : ''] = null; });
+        return Promise.all(Object.keys(files).map(function (f) {
+          return fetch(b + (f ? 'nh/' + m.bank + '-' + f.slice(1) : m.bank) + '.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { files[f] = j.items; });
+        })).then(function () {
+          items = refs.map(function (r) { if (typeof r === 'string') { var p2 = r.split('.'); return files[p2[0]][+p2[1]]; } return files[''][r]; }).filter(Boolean);
           onMeta(m); poll();
         });
       });

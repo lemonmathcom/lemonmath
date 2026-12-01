@@ -16,7 +16,16 @@ var MAX_PAGES = 300, MAX_FILES = 400;
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(C_CORE).then(function (c) {
-    return c.addAll(CORE.map(function (u) { return new Request(u, { cache: 'reload' }); }));
+    return Promise.all(CORE.map(function (u) {
+      var req = new Request(u, { cache: 'reload' });
+      return fetch(req).then(function (res) {
+        /* "/" can be sent on to "/vi/" by the Cloudflare language rule (giao-viec/CLOUDFLARE.md). A redirected
+           answer must not be kept under "/": the browser refuses it for a page visit, so the app would not open offline. */
+        if (res.redirected) return;
+        if (!res.ok) throw new Error('precache ' + u + ': ' + res.status);
+        return c.put(req, res);
+      });
+    }));
   }).then(function () { return self.skipWaiting(); }));
 });
 
@@ -72,7 +81,7 @@ self.addEventListener('fetch', function (e) {
       return new Promise(function (resolve) {
         var done = false;
         var t = setTimeout(function () { if (!done) { done = true; resolve(hit); } }, SLOW);
-        net.then(function (res) { if (!done) { done = true; clearTimeout(t); resolve(res.ok ? res : hit); } },
+        net.then(function (res) { if (!done) { done = true; clearTimeout(t); resolve(res.ok || res.type === 'opaqueredirect' ? res : hit); } },
           function () { if (!done) { done = true; clearTimeout(t); resolve(hit); } });
       });
     }));

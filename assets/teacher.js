@@ -14,10 +14,10 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function fmt(x, n) { var t = (Math.round(x * Math.pow(10, n == null ? 2 : n)) / Math.pow(10, n == null ? 2 : n)).toString(); return vi ? t.replace('.', ',') : t; }
-  function drawMath(root) {
+  function drawMath(root, inline) {   // inline: a display formula is drawn in the line (the compact question list)
     if (!window.katex) return;
     $$('.tex', root).forEach(function (s) {
-      try { window.katex.render(s.textContent, s, { displayMode: s.hasAttribute('data-d'), throwOnError: false, strict: 'ignore' }); s.classList.remove('tex'); } catch (e) {}
+      try { window.katex.render(s.textContent, s, { displayMode: !inline && s.hasAttribute('data-d'), throwOnError: false, strict: 'ignore' }); s.classList.remove('tex'); } catch (e) {}
     });
   }
   var T = vi ? {
@@ -54,83 +54,352 @@
     mxShort: function (k, lv, w, h) { return k + ', ' + lv + ': only ' + h + ' available (you asked for ' + w + ').'; }, mxLine: 'Matrix', lvOf: 'level'
   };
 
+  /* words of the question picker and of the bank of the Ngân hàng câu hỏi page (added 01/12/2026) */
+  var T2 = vi ? {
+    tqLead: function (n, nh) {
+      return nh ? 'Ngân hàng có ' + fmtN(n + nh) + ' câu hỏi: ' + fmtN(n) + ' câu trong các bài học của Lemonmath và ' + fmtN(nh) + ' câu của mục Ngân hàng câu hỏi (đề thi, đề cương, phiếu ôn tập của các trường; câu Lemonmath soạn thêm), câu nào cũng có đáp án và lời giải. Thầy cô chọn bài, rồi tự tích chọn từng câu hoặc để máy chọn ngẫu nhiên theo số câu, theo ma trận 4 mức độ; in nhiều mã đề kèm đáp án.'
+        : 'Ngân hàng hiện có ' + fmtN(n) + ' câu hỏi lấy từ các bài kiểm tra mini của Lemonmath, câu nào cũng có đáp án và lời giải thích. Thầy cô chọn bài, rồi tự tích chọn từng câu hoặc để máy chọn ngẫu nhiên theo số câu, theo ma trận 4 mức độ; in nhiều mã đề kèm đáp án.';
+    },
+    tl: 'Phần IV. Tự luận', partNames: ['Câu trắc nghiệm nhiều phương án lựa chọn', 'Câu trắc nghiệm đúng sai', 'Câu trắc nghiệm trả lời ngắn', 'Tự luận'], partWord: 'PHẦN',
+    partNote: ['Mỗi câu hỏi chỉ chọn một phương án.', 'Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.', 'Viết đáp số vào chỗ trống.', 'Trình bày lời giải vào giấy làm bài.'],
+    way: 'Chọn câu cho đề', wayHand: '✋ Tự chọn từng câu', wayAuto: '🎲 Máy chọn ngẫu nhiên',
+    wayHandP: 'Tích chọn câu trong danh sách dưới đây. Muốn nhanh: nhập số câu ở trên, bấm “Máy chọn thêm cho đủ”, rồi bỏ những câu chưa ưng và tích câu khác.',
+    wayAutoP: 'Mỗi lần bấm Tạo đề, máy lấy ngẫu nhiên đủ số câu ở trên (hoặc theo ma trận), rải đều các bài đã chọn.',
+    fType: 'Phần', fLevel: 'Mức', fSrc: 'Nguồn', fAll: 'Tất cả', srcLesson: 'Câu trong bài học', srcNh: 'Đề thi, tài liệu, câu soạn thêm', find: 'Tìm trong câu hỏi, dạng bài…',
+    yShort: { mc: 'I', tf: 'II', sa: 'III', tl: 'IV' }, yName: { mc: 'Nhiều lựa chọn', tf: 'Đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' },
+    pickedN: function (n) { return 'Đã chọn ' + n + ' câu'; }, fill: '🎲 Máy chọn thêm cho đủ', clearPick: 'Bỏ chọn hết', only: 'Chỉ hiện câu đã chọn', showOpt: 'Hiện phương án',
+    makeN: function (n) { return 'Tạo đề' + (n ? ' (' + n + ' câu)' : ''); }, again2: 'Tạo lại đề',
+    shown: function (n, all) { return n === all ? fmtN(n) + ' câu.' : fmtN(n) + ' / ' + fmtN(all) + ' câu khớp bộ lọc.'; },
+    help: 'Bấm vào một dòng để chọn hoặc bỏ; giữ Shift rồi bấm để chọn liền một đoạn; bấm ▸ để xem đủ câu, đáp án và lời giải.',
+    more: 'Hiện thêm câu', none3: 'Không có câu nào khớp bộ lọc.', noLesson: 'Thầy cô chọn bài học ở trên để hiện câu hỏi.',
+    autoNote: 'Thầy cô chưa tích câu nào nên máy chọn ngẫu nhiên theo số câu ở trên.',
+    filled: function (n) { return n ? 'Máy đã chọn thêm ' + n + ' câu (đánh dấu ✓ trong danh sách).' : 'Số câu đã chọn đã đủ theo số câu ở trên, máy không chọn thêm.'; },
+    fig: 'có hình', tab: 'có bảng', expand: 'Xem đầy đủ', key2: 'Đáp án', sol: 'Lời giải', lesson: 'Bài', skill: 'Dạng', lvl: 'Mức', src: 'Nguồn',
+    fromNh: 'Câu hỏi trích từ', havePick: function (h, p) { return '(có ' + fmtN(h) + (p != null ? ' · đã chọn ' + p : '') + ')'; },
+    liveSkip: function (n) { return 'Đã bỏ ' + n + ' câu tự luận hoặc trả lời ngắn có đáp số không phải là một số (không chấm trực tiếp được).'; },
+    verH: 'Mã đề và cách in'
+  } : {
+    tqLead: function (n) { return 'The bank holds ' + fmtN(n) + ' questions from Lemonmath’s mini tests, each with its answer and an explanation. Choose lessons, then tick the questions yourself or let the computer pick at random by number or with a 4-level matrix; print several versions with the answer key.'; },
+    tl: 'Part IV. Written answers', partNames: ['Multiple choice', 'True or false', 'Short answer', 'Written answers'], partWord: 'PART',
+    partNote: ['Choose one option for each question.', 'For each statement a), b), c), d), decide whether it is true or false.', 'Write your answer in the space.', 'Show your working on your answer paper.'],
+    way: 'Choose the questions', wayHand: '✋ Pick them myself', wayAuto: '🎲 Pick at random',
+    wayHandP: 'Tick questions in the list below. For speed: enter the numbers of questions above, press “Fill up at random”, then untick any you do not like and tick others.',
+    wayAutoP: 'Each time you press Build the test, the computer takes the numbers of questions above (or the matrix) at random, spread over the chosen lessons.',
+    fType: 'Part', fLevel: 'Level', fSrc: 'Source', fAll: 'All', srcLesson: 'Lemonmath lessons', srcNh: 'School papers', find: 'Search questions…',
+    yShort: { mc: 'I', tf: 'II', sa: 'III', tl: 'IV' }, yName: { mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written' },
+    pickedN: function (n) { return n + (n === 1 ? ' question' : ' questions') + ' picked'; }, fill: '🎲 Fill up at random', clearPick: 'Untick all', only: 'Show picked only', showOpt: 'Show options',
+    makeN: function (n) { return 'Build the test' + (n ? ' (' + n + ')' : ''); }, again2: 'Build again',
+    shown: function (n, all) { return n === all ? fmtN(n) + ' questions.' : fmtN(n) + ' of ' + fmtN(all) + ' questions match.'; },
+    help: 'Click a row to tick or untick it; hold Shift and click to tick a run of rows; press ▸ to see the whole question, its answer and the explanation.',
+    more: 'Show more', none3: 'No question matches the filters.', noLesson: 'Choose lessons above to see their questions.',
+    autoNote: 'No question was ticked, so the computer picked at random by the numbers above.',
+    filled: function (n) { return n ? n + ' more ' + (n === 1 ? 'question' : 'questions') + ' ticked at random (marked ✓ in the list).' : 'You already have the numbers of questions set above; nothing was added.'; },
+    fig: 'has a figure', tab: 'has a table', expand: 'See it all', key2: 'Answer', sol: 'Explanation', lesson: 'Lesson', skill: 'Skill', lvl: 'Level', src: 'Source',
+    fromNh: 'Questions taken from', havePick: function (h, p) { return '(' + fmtN(h) + ' available' + (p != null ? ' · ' + p + ' picked' : '') + ')'; },
+    liveSkip: function (n) { return n + ' written or non-numeric short-answer ' + (n === 1 ? 'question was' : 'questions were') + ' left out (they cannot be marked live).'; },
+    verH: 'Versions and printing'
+  };
+  Object.keys(T2).forEach(function (k) { T[k] = T2[k]; });
+  function fmtN(n) { n = +n || 0; return vi ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+
   /* ================= 1. test builder ================= */
   var app = $('#tq-app'), out = $('#tq-out');
   if (app && out) (function () {
-    var LV = ['NB', 'TH', 'VD', 'VDC'];
-    var bankUrl = app.getAttribute('data-bank'), siteName = app.getAttribute('data-site') || 'Lemonmath', bank = null, cache = {};
+    var LV = ['NB', 'TH', 'VD', 'VDC'], KINDS = ['mc', 'tf', 'sa', 'tl'], ROMAN = ['I', 'II', 'III', 'IV'];
+    var bankUrl = app.getAttribute('data-bank'), siteName = app.getAttribute('data-site') || 'Lemonmath', bank = null, cache = {}, meta = {};
+    var F = { y: [], v: [], s: '', q: '', only: false, opt: false };
     app.hidden = false;
     if (location.hash === '#tq-app') setTimeout(function () { app.scrollIntoView({ block: 'start' }); }, 0);   // "create a test now" links
-    app.innerHTML = '<h2>' + T.tqH + '</h2><p>' + T.tqLead(app.getAttribute('data-total')) + '</p>' +
+    var mxRow = function (k) { return '<tr' + (k === 'tl' ? ' class="tq-tl" hidden' : '') + '><th>' + T[k] + '</th>' + LV.concat(['*']).map(function (l) { return '<td><input type="number" min="0" max="60" value="0" inputmode="numeric" data-mk="' + k + '" data-ml="' + l + '" aria-label="' + esc(T[k] + ' · ' + (l === '*' ? T.mxAny : T.lvN[l])) + '"><small data-mh="' + k + l + '"></small></td>'; }).join('') + '</tr>'; };
+    app.innerHTML = '<h2>' + T.tqH + '</h2><p>' + T.tqLead(+app.getAttribute('data-total') || 0, +app.getAttribute('data-nh') || 0) + '</p>' +
       '<div class="tool-row"><label>' + T.grade + ' <select id="tq-grade"><option value="">' + T.pick + '</option></select></label></div>' +
       '<fieldset id="tq-lessons" class="tool-set" hidden><legend>' + T.lessons + '</legend><p class="tool-mini"><button type="button" class="tool-link" id="tq-all">' + T.all + '</button> · <button type="button" class="tool-link" id="tq-none">' + T.none + '</button></p><div id="tq-tree"></div></fieldset>' +
       '<fieldset id="tq-opts" class="tool-set" hidden><legend>' + T.count + '</legend><div class="tool-row">' +
-      ['mc', 'tf', 'sa'].map(function (k, i) { return '<label>' + T[k] + ' <input type="number" id="tq-n-' + k + '" min="0" max="60" value="' + [10, 0, 0][i] + '" inputmode="numeric"> <small id="tq-h-' + k + '"></small></label>'; }).join('') + '</div>' +
+      KINDS.map(function (k, i) { return '<label' + (k === 'tl' ? ' class="tq-tl" hidden' : '') + '>' + T[k] + ' <input type="number" id="tq-n-' + k + '" min="0" max="60" value="' + [10, 0, 0, 0][i] + '" inputmode="numeric"> <small id="tq-h-' + k + '"></small></label>'; }).join('') + '</div>' +
       '<p class="tq-mxon"><label class="tool-check"><input type="checkbox" id="tq-mx"> ' + T.mxOn + '</label></p>' +
       '<div id="tq-mxbox" hidden><div class="tq-mxwrap"><table class="tq-mx"><thead><tr><th></th>' + LV.map(function (l) { return '<th>' + l + '<small>' + T.lvN[l] + '</small></th>'; }).join('') + '<th>' + T.mxAny + '</th></tr></thead><tbody>' +
-      ['mc', 'tf', 'sa'].map(function (k) { return '<tr><th>' + T[k] + '</th>' + LV.concat(['*']).map(function (l) { return '<td><input type="number" min="0" max="60" value="0" inputmode="numeric" data-mk="' + k + '" data-ml="' + l + '" aria-label="' + esc(T[k] + ' · ' + (l === '*' ? T.mxAny : T.lvN[l])) + '"><small data-mh="' + k + l + '"></small></td>'; }).join('') + '</tr>'; }).join('') +
-      '</tbody></table></div><p class="tool-mini">' + T.mxHint + '</p></div>' +
+      KINDS.map(mxRow).join('') + '</tbody></table></div><p class="tool-mini">' + T.mxHint + '</p></div></fieldset>' +
+      '<section id="tq-way" class="tq-way" hidden><h3>' + T.way + '</h3>' +
+      '<div class="tq-seg" role="radiogroup" aria-label="' + esc(T.way) + '"><label><input type="radio" name="tq-way" value="hand" checked><span>' + T.wayHand + '</span></label><label><input type="radio" name="tq-way" value="auto"><span>' + T.wayAuto + '</span></label></div>' +
+      '<p class="tool-mini" id="tq-wayp">' + T.wayHandP + '</p>' +
+      '<div id="tq-pick"><div class="tq-filt">' +
+      '<div class="tq-fg"><span class="tq-fl">' + T.fType + '</span><div class="tq-chips" id="tq-fy"></div></div>' +
+      '<div class="tq-fg"><span class="tq-fl">' + T.fLevel + '</span><div class="tq-chips" id="tq-fv"></div></div>' +
+      '<div class="tq-fg" id="tq-fsw" hidden><span class="tq-fl">' + T.fSrc + '</span><div class="tq-chips" id="tq-fs"></div></div>' +
+      '<label class="tq-find"><span class="sr">' + T.find + '</span><input type="search" id="tq-q" placeholder="' + esc(T.find) + '" autocomplete="off"></label>' +
+      '<span class="tq-view"><label class="tool-check"><input type="checkbox" id="tq-only"> ' + T.only + '</label><label class="tool-check"><input type="checkbox" id="tq-sopt"> ' + T.showOpt + '</label></span></div>' +
+      '<div class="tq-pbar"><b id="tq-pc"></b><span id="tq-pp" class="tq-pp"></span><span class="tq-pbtns">' +
+      '<button type="button" class="btn btn-outline" id="tq-fill">' + T.fill + '</button><button type="button" class="tool-link" id="tq-unpick">' + T.clearPick + '</button>' +
+      '<button type="button" class="btn" id="tq-make2">' + T.makeN(0) + '</button></span><p class="tq-pmsg" id="tq-pmsg" aria-live="polite"></p></div>' +
+      '<p class="tool-mini tq-pinfo" id="tq-pinfo"></p>' +
+      '<div class="tq-plist" id="tq-plist"></div><p class="tq-morep"><button type="button" class="btn btn-ghost" id="tq-more" hidden>' + T.more + '</button></p></div></section>' +
+      '<fieldset id="tq-ver" class="tool-set" hidden><legend>' + T.verH + '</legend>' +
       '<div class="tool-row"><label>' + T.codes + ' <select id="tq-codes"><option>1</option><option>2</option><option>3</option><option>4</option></select></label></div>' +
       '<p><label class="tool-check"><input type="checkbox" id="tq-shuf" checked> ' + T.shuf + '</label><br><label class="tool-check"><input type="checkbox" id="tq-expl"> ' + T.expl + '</label></p>' +
       '<div class="tool-row"><label class="grow">' + T.title + ' <input type="text" id="tq-title" maxlength="80" value="' + T.titleV + '"></label><label class="grow">' + T.sub + ' <input type="text" id="tq-sub" maxlength="120"></label></div>' +
       '<p class="tool-actions"><button type="button" class="btn" id="tq-make">' + T.make + '</button></p>' +
       '<p id="tq-msg" class="tool-msg" aria-live="polite"></p></fieldset>';
-    var gradeSel = $('#tq-grade'), tree = $('#tq-tree'), msg = $('#tq-msg');
-    fetch(bankUrl + 'index.json').then(function (r) { return r.json(); }).then(function (list) {
-      list.forEach(function (g) { var o = el('option', '', esc(g.name) + ' (' + g.n + ')'); o.value = g.id; gradeSel.appendChild(o); });
+    var gradeSel = $('#tq-grade'), tree = $('#tq-tree'), msg = $('#tq-msg'), list = $('#tq-plist'), moreBtn = $('#tq-more'), pmsg = $('#tq-pmsg');
+    function getJSON(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }); }
+    getJSON(bankUrl + 'index.json').then(function (list) {
+      list.forEach(function (g) { meta[g.id] = g; var o = el('option', '', esc(g.name) + ' (' + fmtN(g.n + (g.nh || 0)) + ')'); o.value = g.id; gradeSel.appendChild(o); });
     }).catch(function () { app.appendChild(el('p', 'tool-msg', T.loadErr)); });
+
+    /* a grade's questions: the lessons' own (bank/<id>.json) and, on the Vietnamese page, the Ngân hàng câu hỏi's (bank/nh/).
+       Every item keeps ref, its address for a live class test: its index in bank/<id>.json, or "n<chapter>.<index>". */
+    function loadGrade(id) {
+      if (cache[id]) return Promise.resolve(cache[id]);
+      var base = getJSON(bankUrl + id + '.json');
+      var nh = meta[id] && meta[id].nh ? getJSON(bankUrl + 'nh/' + id + '.json').then(function (idx) {
+        return Promise.all(idx.chapters.map(function (ch, ci) { return ch.f ? getJSON(bankUrl + 'nh/' + id + '-' + ci + '.json') : null; })).then(function (files) { return { idx: idx, files: files }; });
+      }) : Promise.resolve(null);
+      return Promise.all([base, nh]).then(function (v) {
+        var b = v[0], x = v[1], items = [], chapters = b.chapters, src = [];
+        b.items.forEach(function (it, i) { it.ref = i; items.push(it); });
+        if (x) {
+          var map = {};
+          x.idx.chapters.forEach(function (ch) { ch.lessons.forEach(function (ls) { if (ls.b >= 0) map[ls.b] = ls.i; }); });
+          items.forEach(function (it) { it.l = map[it.l]; });
+          x.files.forEach(function (f, ci) { if (f) f.items.forEach(function (it, j) { it.ref = 'n' + ci + '.' + j; it.nh = 1; items.push(it); }); });
+          chapters = x.idx.chapters; src = x.idx.src || [];
+        }
+        // the list reads lesson by lesson, part I to IV, easy to hard
+        items.forEach(function (it, i) { it.$o = i; });
+        items.sort(function (a, c) { return a.l - c.l || KINDS.indexOf(a.y) - KINDS.indexOf(c.y) || lvRank(a) - lvRank(c) || a.$o - c.$o; });
+        var g = { name: x ? x.idx.name : b.name, chapters: chapters, items: items, src: src, cnt: {}, lt: {}, tl: false };
+        items.forEach(function (it) { g.cnt[it.l] = (g.cnt[it.l] || 0) + 1; if (it.y === 'tl') g.tl = true; });
+        chapters.forEach(function (ch) { ch.lessons.forEach(function (ls) { g.lt[ls.i] = ls.t; }); });
+        return (cache[id] = g);
+      });
+    }
+    /* the questions of a live class test from their refs (also after a reload of the page) */
+    function loadRefs(id, refs) {
+      var files = {};
+      refs.forEach(function (r) { files[typeof r === 'string' ? r.split('.')[0] : ''] = null; });
+      return Promise.all(Object.keys(files).map(function (f) { return getJSON(bankUrl + (f ? 'nh/' + id + '-' + f.slice(1) : id) + '.json').then(function (j) { files[f] = j.items; }); })).then(function () {
+        return refs.map(function (r) { if (typeof r === 'string') { var p = r.split('.'); return files[p[0]][+p[1]]; } return files[''][r]; }).filter(Boolean);
+      });
+    }
 
     /* cognitive level of a bank item: NB, TH, VD, VDC; a true/false question counts at its hardest statement */
     function lvOf(it) { var v = it.v; if (!v) return ''; if (typeof v === 'string') return v; var b = ''; v.forEach(function (x) { if (LV.indexOf(x) > LV.indexOf(b)) b = x; }); return b; }
+    function lvRank(it) { var i = LV.indexOf(lvOf(it)); return i < 0 ? 9 : i; }
+    function hand() { return $('input[name="tq-way"]:checked', app).value === 'hand'; }
     function mxOn() { return $('#tq-mx').checked; }
+    function kinds() { return bank && bank.tl ? KINDS : KINDS.slice(0, 3); }
     function mxWant(k) { var w = {}; $$('input[data-mk="' + k + '"]', app).forEach(function (i) { w[i.getAttribute('data-ml')] = Math.max(0, Math.min(60, parseInt(i.value, 10) || 0)); }); return w; }
-    function mxSync() { ['mc', 'tf', 'sa'].forEach(function (k) { var w = mxWant(k), t = 0; Object.keys(w).forEach(function (l) { t += w[l]; }); $('#tq-n-' + k).value = t; }); }
+    function mxSync() { kinds().forEach(function (k) { var w = mxWant(k), t = 0; Object.keys(w).forEach(function (l) { t += w[l]; }); $('#tq-n-' + k).value = t; }); }
     function chosen() { return $$('input[data-l]:checked', tree).map(function (i) { return +i.getAttribute('data-l'); }); }
+    function onMap() { var m = {}; chosen().forEach(function (i) { m[i] = 1; }); return m; }
+    function pickedOf(k, on) { on = on || onMap(); return bank ? bank.items.filter(function (it) { return it.$p && on[it.l] && (!k || it.y === k); }) : []; }
+    function lessonTitle(i) { return bank.lt[i] || ''; }
     function avail() {
-      var ids = chosen(), n = { mc: 0, tf: 0, sa: 0 };
-      var nl = {};
-      if (bank) bank.items.forEach(function (it) { if (ids.indexOf(it.l) !== -1) { n[it.y]++; var key = it.y + (lvOf(it) || '?'); nl[key] = (nl[key] || 0) + 1; } });
-      ['mc', 'tf', 'sa'].forEach(function (k) { $('#tq-h-' + k).textContent = '(' + T.have + ' ' + n[k] + ')'; LV.forEach(function (l) { $('[data-mh="' + k + l + '"]', app).textContent = T.have + ' ' + (nl[k + l] || 0); }); $('[data-mh="' + k + '*"]', app).textContent = T.have + ' ' + n[k]; });
+      var on = onMap(), n = { mc: 0, tf: 0, sa: 0, tl: 0 }, nl = {}, p = { mc: 0, tf: 0, sa: 0, tl: 0 };
+      if (bank) bank.items.forEach(function (it) { if (on[it.l]) { n[it.y]++; var key = it.y + (lvOf(it) || '?'); nl[key] = (nl[key] || 0) + 1; if (it.$p) p[it.y]++; } });
+      var h = hand();
+      KINDS.forEach(function (k) { $('#tq-h-' + k).textContent = T.havePick(n[k], h ? p[k] : null); LV.forEach(function (l) { $('[data-mh="' + k + l + '"]', app).textContent = T.have + ' ' + (nl[k + l] || 0); }); $('[data-mh="' + k + '*"]', app).textContent = T.have + ' ' + n[k]; });
+      var total = p.mc + p.tf + p.sa + p.tl;
+      $('#tq-pc').textContent = T.pickedN(total);
+      $('#tq-pp').innerHTML = kinds().map(function (k) { var want = parseInt($('#tq-n-' + k).value, 10) || 0; return '<span class="' + (want && p[k] >= want ? 'ok' : '') + '" title="' + esc(T[k]) + '">' + T.yShort[k] + ' <b>' + p[k] + '</b>' + (want ? '/' + want : '') + '</span>'; }).join('');
+      $('#tq-make2').textContent = T.makeN(total);
       return n;
     }
     function drawTree() {
       tree.innerHTML = '';
       bank.chapters.forEach(function (ch, ci) {
-        var ls = ch.lessons.map(function (x) { return x.i; }), cnt = {};
-        bank.items.forEach(function (it) { if (ls.indexOf(it.l) !== -1) { var l = lvOf(it); if (l) cnt[l] = (cnt[l] || 0) + 1; } });
+        var ls = {}, cnt = {};
+        ch.lessons.forEach(function (x) { ls[x.i] = 1; });
+        bank.items.forEach(function (it) { if (ls[it.l]) { var l = lvOf(it); if (l) cnt[l] = (cnt[l] || 0) + 1; } });
         var det = el('details', 'tq-ch'), sum = el('summary', '', '<label class="tool-check"><input type="checkbox" data-ch="' + ci + '"> <b>' + esc(ch.t) + '</b></label> <small class="tq-lvc">' + LV.map(function (l) { return l + ' ' + (cnt[l] || 0); }).join(' · ') + '</small>');
         det.appendChild(sum);
         var ul = el('ul');
-        ch.lessons.forEach(function (ls) { ul.appendChild(el('li', '', '<label class="tool-check"><input type="checkbox" data-l="' + ls.i + '" data-c="' + ci + '"> ' + esc(ls.t) + ' <small>(' + (ls.n[0] + ls.n[1] + ls.n[2]) + ')</small></label>')); });
+        ch.lessons.forEach(function (x) { ul.appendChild(el('li', '', '<label class="tool-check"><input type="checkbox" data-l="' + x.i + '" data-c="' + ci + '"> ' + esc(x.t) + ' <small>(' + (bank.cnt[x.i] || 0) + ')</small></label>')); });
         det.appendChild(ul); tree.appendChild(det);
       });
       if (bank.chapters.length === 1) $('details', tree).open = true;
+    }
+    function lessonsChanged() {
+      var on = onMap();
+      bank.items.forEach(function (it) { if (it.$p && !on[it.l]) it.$p = 0; });   // a lesson taken off takes its ticked questions with it
+      avail(); drawChips(); drawList();
     }
     tree.addEventListener('change', function (e) {
       var t = e.target, ci;
       if (t.hasAttribute('data-ch')) { ci = t.getAttribute('data-ch'); $$('input[data-c="' + ci + '"]', tree).forEach(function (i) { i.checked = t.checked; }); }
       else if (t.hasAttribute('data-c')) { ci = t.getAttribute('data-c'); var all = $$('input[data-c="' + ci + '"]', tree); $('input[data-ch="' + ci + '"]', tree).checked = all.every(function (i) { return i.checked; }); }
-      avail();
+      lessonsChanged();
     });
-    var setAll = function (on) { $$('input[type=checkbox]', tree).forEach(function (i) { i.checked = on; }); avail(); };
+    var setAll = function (on) { $$('input[type=checkbox]', tree).forEach(function (i) { i.checked = on; }); lessonsChanged(); };
     $('#tq-all').addEventListener('click', function () { setAll(true); });
     $('#tq-none').addEventListener('click', function () { setAll(false); });
-    $('#tq-mx').addEventListener('change', function () { var on = mxOn(); $('#tq-mxbox').hidden = !on; ['mc', 'tf', 'sa'].forEach(function (k) { $('#tq-n-' + k).readOnly = on; }); if (on) mxSync(); });
-    app.addEventListener('input', function (e) { if (e.target.hasAttribute('data-mk')) mxSync(); });
+    $('#tq-mx').addEventListener('change', function () { var on = mxOn(); $('#tq-mxbox').hidden = !on; KINDS.forEach(function (k) { $('#tq-n-' + k).readOnly = on; }); if (on) mxSync(); avail(); });
+    app.addEventListener('input', function (e) { if (e.target.hasAttribute('data-mk')) mxSync(); if (e.target.hasAttribute('data-mk') || /^tq-n-/.test(e.target.id)) avail(); });
+    $$('input[name="tq-way"]', app).forEach(function (r) {
+      r.addEventListener('change', function () {
+        var h = hand();
+        $('#tq-pick').hidden = !h; $('#tq-wayp').textContent = h ? T.wayHandP : T.wayAutoP;
+        $('#tq-make').textContent = T.make; avail();
+        if (h) drawList();
+      });
+    });
     gradeSel.addEventListener('change', function () {
-      var id = gradeSel.value; bank = null; out.hidden = true; out.innerHTML = ''; msg.textContent = '';
-      $('#tq-lessons').hidden = $('#tq-opts').hidden = !id;
+      var id = gradeSel.value; bank = null; out.hidden = true; out.innerHTML = ''; msg.textContent = ''; pmsg.textContent = '';
+      $('#tq-lessons').hidden = $('#tq-opts').hidden = $('#tq-way').hidden = $('#tq-ver').hidden = !id;
       if (!id) return;
-      tree.textContent = T.loading;
-      var use = function (b) { bank = b; drawTree(); avail(); $('#tq-sub').value = T.subV(b.name); };
-      if (cache[id]) return use(cache[id]);
-      fetch(bankUrl + id + '.json').then(function (r) { return r.json(); }).then(function (b) { cache[id] = b; if (gradeSel.value === id) use(b); }).catch(function () { tree.textContent = T.loadErr; });
+      tree.textContent = T.loading; list.innerHTML = ''; moreBtn.hidden = true;
+      loadGrade(id).then(function (g) {
+        if (gradeSel.value !== id) return;
+        bank = g; g.items.forEach(function (it) { it.$p = 0; });
+        F.y = []; F.v = []; F.s = ''; F.q = ''; F.only = false; $('#tq-q').value = ''; $('#tq-only').checked = false;
+        $$('.tq-tl', app).forEach(function (x) { x.hidden = !g.tl; });
+        if (!g.tl) { $('#tq-n-tl').value = 0; $$('input[data-mk="tl"]', app).forEach(function (i) { i.value = 0; }); }
+        $('#tq-fsw').hidden = !g.src.length;
+        drawTree(); avail(); drawChips(); drawList(); $('#tq-sub').value = T.subV(g.name);
+      }).catch(function () { if (gradeSel.value === id) tree.textContent = T.loadErr; });
     });
 
+    /* ---------- the question list: filters, compact rows, tick, Shift + click for a run, ▸ for the whole question ---------- */
+    function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd'); }
+    function strip(h) { return String(h).replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&quot;/g, '"'); }
+    function hay(it) { if (it.$h == null) it.$h = norm((it.t || '') + ' ' + (it.sk || '') + ' ' + strip(it.q) + ' ' + (it.o ? it.o.map(strip).join(' ') : '')); return it.$h; }
+    function chip(group, value, label, n) { var on = group === 's' ? F.s === value : (value ? F[group].indexOf(value) !== -1 : !F[group].length); return '<button type="button" class="cr-chip' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-g="' + group + '" data-v="' + value + '">' + label + (n != null ? ' <small>' + fmtN(n) + '</small>' : '') + '</button>'; }
+    function drawChips() {
+      if (!bank) return;
+      var on = onMap(), ny = {}, nv = {}, ns = { '': 0, b: 0, nh: 0 };
+      bank.items.forEach(function (it) {
+        if (!on[it.l]) return;
+        ny[it.y] = (ny[it.y] || 0) + 1; ns[it.nh ? 'nh' : 'b']++;
+        if (!F.y.length || F.y.indexOf(it.y) !== -1) { var l = lvOf(it) || '?'; nv[l] = (nv[l] || 0) + 1; }
+      });
+      $('#tq-fy').innerHTML = chip('y', '', T.fAll) + kinds().map(function (k) { return chip('y', k, '<b>' + T.yShort[k] + '</b> ' + T.yName[k], ny[k] || 0); }).join('');
+      $('#tq-fv').innerHTML = chip('v', '', T.fAll) + LV.map(function (l) { return chip('v', l, '<span class="tq-lvd v-' + l + '">' + l + '</span>', nv[l] || 0); }).join('');
+      $('#tq-fs').innerHTML = chip('s', '', T.fAll) + chip('s', 'b', T.srcLesson, ns.b) + chip('s', 'nh', T.srcNh, ns.nh);
+    }
+    $('#tq-pick').addEventListener('click', function (e) {
+      var c = e.target.closest ? e.target.closest('.tq-chips .cr-chip') : null;
+      if (!c) return;
+      var g = c.getAttribute('data-g'), v = c.getAttribute('data-v');
+      if (g === 's') F.s = v;
+      else if (!v) F[g] = [];
+      else { var i = F[g].indexOf(v); if (i === -1) F[g].push(v); else F[g].splice(i, 1); }
+      drawChips(); drawList();
+    });
+    var qT = 0;
+    $('#tq-q').addEventListener('input', function () { clearTimeout(qT); qT = setTimeout(function () { F.q = $('#tq-q').value; drawList(); }, 250); });
+    $('#tq-only').addEventListener('change', function () { F.only = this.checked; drawList(); });
+    $('#tq-sopt').addEventListener('change', function () { F.opt = this.checked; drawList(); });
+
+    var shown = [], drawn = 0, lastPos = -1, inLessons = 0, BATCH = 120;
+    function filtered() {
+      var on = onMap(), words = norm(F.q).split(/\s+/).filter(Boolean);
+      inLessons = 0;
+      return bank.items.filter(function (it) {
+        if (!on[it.l]) return false;
+        inLessons++;
+        if (F.y.length && F.y.indexOf(it.y) === -1) return false;
+        if (F.v.length && F.v.indexOf(lvOf(it)) === -1) return false;
+        if (F.s && (F.s === 'nh') !== !!it.nh) return false;
+        if (F.only && !it.$p) return false;
+        if (words.length) { var h = hay(it); for (var i = 0; i < words.length; i++) if (h.indexOf(words[i]) === -1) return false; }
+        return true;
+      });
+    }
+    function drawList() {
+      if (!bank || !hand()) return;
+      shown = filtered(); drawn = 0; lastPos = -1; list.innerHTML = '';
+      if (!chosen().length) list.appendChild(el('p', 'tq-none', T.noLesson));
+      else if (!shown.length) list.appendChild(el('p', 'tq-none', T.none3));
+      $('#tq-pinfo').textContent = chosen().length ? T.shown(shown.length, inLessons) + ' ' + T.help : '';
+      more();
+    }
+    function optLine(it) {
+      // own classes only: a rule such as ".tq-ro span" would reach inside KaTeX and pull the formula apart
+      if (it.y === 'mc') return '<div class="tq-ro">' + it.o.map(function (o, k) { return '<span class="tq-o' + ('ABCD'[k] === it.k ? ' ok' : '') + '"><b class="tq-ol">' + 'ABCD'[k] + '.</b> ' + o + '</span>'; }).join('') + '</div>';
+      if (it.y === 'tf') return '<div class="tq-ro">' + it.o.map(function (o, k) { return '<span class="tq-o"><b class="tq-ol">' + 'abcd'[k] + ')</b> ' + o + ' <em class="tq-ok">(' + (it.k.charAt(k) === 'T' ? T.T : T.F) + ')</em></span>'; }).join('') + '</div>';
+      return '';
+    }
+    function row(it, i) {
+      var lv = lvOf(it), r = el('div', 'tq-r' + (it.$p ? ' on' : ''));
+      r.setAttribute('data-i', i);
+      var ic = (/<img\b/.test(it.q) ? '<span class="tq-ic" title="' + esc(T.fig) + '">🖼</span>' : '') + (/<table\b/.test(it.q) ? '<span class="tq-ic" title="' + esc(T.tab) + '">▦</span>' : '');
+      r.innerHTML = '<input type="checkbox"' + (it.$p ? ' checked' : '') + ' aria-label="' + esc(strip(it.t || it.q).replace(/\s+/g, ' ').trim().slice(0, 90)) + '">' +
+        '<span class="tq-bd"><b title="' + esc(T.yName[it.y]) + '">' + T.yShort[it.y] + '</b>' + (lv ? '<i class="v-' + lv + '" title="' + esc(T.lvN[lv]) + '">' + lv + '</i>' : '') + '</span>' +
+        '<div class="tq-rc"><div class="tq-rq">' + ic + (it.t ? '<b class="tq-rt">' + esc(it.t) + '.</b> ' : '') + it.q + '</div>' + (F.opt ? optLine(it) : '') + '</div>' +
+        '<button type="button" class="tq-rx" aria-expanded="false" aria-label="' + esc(T.expand) + '" title="' + esc(T.expand) + '">▸</button>';
+      return r;
+    }
+    function more() {
+      var end = Math.min(shown.length, drawn + BATCH), frag = d.createDocumentFragment(), add = [], prev = drawn ? shown[drawn - 1].l : -1;
+      for (var i = drawn; i < end; i++) {
+        var it = shown[i];
+        if (it.l !== prev) { frag.appendChild(el('h4', 'tq-plh', esc(lessonTitle(it.l)))); prev = it.l; }
+        var r = row(it, i); frag.appendChild(r); add.push(r);
+      }
+      list.appendChild(frag);
+      add.forEach(function (r) { drawMath(r, true); });
+      drawn = end; moreBtn.hidden = drawn >= shown.length;
+      if (near()) setTimeout(function () { if (near()) more(); }, 30);   // still near the screen (short rows): keep going
+    }
+    moreBtn.addEventListener('click', more);
+    // more rows as the list nears the bottom of the screen (also after a jump past it: End key, dragging the scroll bar)
+    var near = function () { return !moreBtn.hidden && moreBtn.offsetParent && moreBtn.getBoundingClientRect().top < innerHeight + 700; }, ticking = false;
+    window.addEventListener('scroll', function () { if (ticking) return; ticking = true; requestAnimationFrame(function () { ticking = false; if (near()) more(); }); }, { passive: true });
+    function keyHtml(it) {
+      if (it.y === 'mc') return it.k;
+      if (it.y === 'tf') return it.k.split('').map(function (x, n) { return 'abcd'[n] + ') ' + (x === 'T' ? T.T : T.F); }).join('; ');
+      if (it.y === 'sa' && it.k) return esc(it.k);
+      return it.a || '';
+    }
+    function detail(it) {
+      var lv = lvOf(it), body = '<div class="tq-stem">' + it.q + '</div>';
+      if (it.y === 'mc') body += '<div class="tq-opts c' + (it.c || 1) + '">' + it.o.map(function (o, k) { return '<span' + ('ABCD'[k] === it.k ? ' class="ok"' : '') + '><b>' + 'ABCD'[k] + '.</b> ' + o + '</span>'; }).join('') + '</div>';
+      else if (it.y === 'tf') body += '<ol class="tq-rdtf">' + it.o.map(function (o, k) { return '<li><b>' + 'abcd'[k] + ')</b> ' + o + ' <em>' + (it.k.charAt(k) === 'T' ? T.T : T.F) + '</em></li>'; }).join('') + '</ol>';
+      body += '<div class="tq-rda"><b>' + T.key2 + ':</b> ' + keyHtml(it) + '</div>';
+      if (it.e) body += '<details class="tq-rde"><summary>' + T.sol + '</summary>' + it.e + '</details>';
+      var m = [T.lesson + ': ' + esc(lessonTitle(it.l))];
+      if (it.sk) m.push(T.skill + ': ' + esc(it.sk));
+      if (lv) m.push(T.lvl + ': ' + esc(T.lvN[lv]));
+      if (it.nh) m.push(T.src + ': ' + (it.h ? '<a href="' + esc(it.h) + '" target="_blank" rel="noopener">' + esc(bank.src[it.s] || '') + '</a>' : esc(bank.src[it.s] || '')));
+      return el('div', 'tq-rd', body + '<p class="tq-rdm">' + m.join(' · ') + '</p>');
+    }
+    function syncRows() { $$('.tq-r', list).forEach(function (r) { var on = !!shown[+r.getAttribute('data-i')].$p; r.classList.toggle('on', on); $('input', r).checked = on; }); }
+    list.addEventListener('click', function (e) {
+      var t = e.target, r = t.closest ? t.closest('.tq-r') : null;
+      if (!r) return;
+      if (t.closest('.tq-rx')) {
+        var nx = r.nextElementSibling, x = $('.tq-rx', r);
+        if (nx && nx.classList.contains('tq-rd')) { nx.remove(); x.setAttribute('aria-expanded', 'false'); x.textContent = '▸'; r.classList.remove('open'); }
+        else { var dv = detail(shown[+r.getAttribute('data-i')]); r.parentNode.insertBefore(dv, r.nextSibling); drawMath(dv); x.setAttribute('aria-expanded', 'true'); x.textContent = '▾'; r.classList.add('open'); }
+        return;
+      }
+      if (t.closest('a')) return;
+      var cb = $('input', r), i = +r.getAttribute('data-i');
+      if (t !== cb) cb.checked = !cb.checked;
+      var on = cb.checked;
+      if (e.shiftKey && lastPos >= 0 && lastPos !== i) {
+        for (var j = Math.min(lastPos, i); j <= Math.max(lastPos, i); j++) shown[j].$p = on ? 1 : 0;
+        syncRows();
+        var sel = window.getSelection && window.getSelection(); if (sel && sel.removeAllRanges) sel.removeAllRanges();
+      } else { shown[i].$p = on ? 1 : 0; r.classList.toggle('on', on); }
+      lastPos = i; pmsg.textContent = ''; avail();
+    });
+    /* fill up: keep what is ticked, add at random until each part (or each matrix cell) has its number of questions */
+    $('#tq-fill').addEventListener('click', function () {
+      var ids = chosen(); if (!bank || !ids.length) { pmsg.textContent = T.needLesson; return; }
+      if (mxOn()) mxSync();
+      var notes = [], added = 0;
+      kinds().forEach(function (k) { pick(k, ids, 200, notes, pickedOf(k)).forEach(function (it) { if (!it.$p) { it.$p = 1; added++; } }); });
+      if (F.only) drawList(); else syncRows();
+      avail(); pmsg.textContent = T.filled(added) + (notes.length ? ' ' + notes.join(' ') : '');
+    });
+    $('#tq-unpick').addEventListener('click', function () { if (!bank) return; bank.items.forEach(function (it) { it.$p = 0; }); if (F.only) drawList(); else syncRows(); avail(); pmsg.textContent = ''; });
+    $('#tq-make2').addEventListener('click', build);
+
     /* take n questions of one kind, spread as evenly as possible over the chosen lessons */
-    function take(kind, n, ids, lv, skip) {
-      var by = {}, order = [], res = [];
-      bank.items.forEach(function (it) { if (it.y === kind && ids.indexOf(it.l) !== -1 && (!lv || lvOf(it) === lv) && !(skip && skip.indexOf(it) !== -1)) { if (!by[it.l]) { by[it.l] = []; order.push(it.l); } by[it.l].push(it); } });
+    function take(kind, n, ids, lv, skip, ok) {
+      var by = {}, order = [], res = [], on = {};
+      ids.forEach(function (i) { on[i] = 1; });
+      bank.items.forEach(function (it) { if (it.y === kind && on[it.l] && (!lv || lvOf(it) === lv) && !(skip && skip.indexOf(it) !== -1) && (!ok || ok(it))) { if (!by[it.l]) { by[it.l] = []; order.push(it.l); } by[it.l].push(it); } });
       order.forEach(function (l) { by[l] = shuffle(by[l]); });
       order = shuffle(order);
       while (res.length < n) {
@@ -138,41 +407,56 @@
         for (var i = 0; i < order.length && res.length < n; i++) { var x = by[order[i]].pop(); if (x) { res.push(x); took = true; } }
         if (!took) break;
       }
-      return res.sort(function (a, b) { return a.l - b.l; });
+      return res;
     }
-    /* the questions of one part: either n of any level, or the matrix row of this part (levels first, then "any level" from what is left) */
-    function pick(kind, ids, cap, notes) {
-      if (!mxOn()) { var n = Math.max(0, Math.min(cap, parseInt($('#tq-n-' + kind).value, 10) || 0)), r = n ? take(kind, n, ids) : []; if (notes && r.length < n) notes.push(T.short(T[kind], n, r.length)); return r; }
-      var w = mxWant(kind), res = [];
-      LV.forEach(function (l) { if (!w[l]) return; var r = take(kind, w[l], ids, l); if (notes && r.length < w[l]) notes.push(T.mxShort(T[kind], T.lvN[l], w[l], r.length)); res = res.concat(r); });
-      if (w['*']) { var r2 = take(kind, w['*'], ids, '', res); if (notes && r2.length < w['*']) notes.push(T.mxShort(T[kind], T.mxAny, w['*'], r2.length)); res = res.concat(r2); }
-      return res.slice(0, cap).sort(function (a, b) { return a.l - b.l || LV.indexOf(lvOf(a)) - LV.indexOf(lvOf(b)); });
+    function byLesson(a, b) { return a.l - b.l || lvRank(a) - lvRank(b) || a.$o - b.$o; }
+    /* the questions of one part: those already in hand (ticked), plus what the number of questions or the matrix row still
+       asks for (levels first, then "any level" from what is left) */
+    function pick(kind, ids, cap, notes, have, ok) {
+      have = have || [];
+      var res = have.slice(), r;
+      if (!mxOn()) {
+        var n = Math.max(0, Math.min(cap, parseInt($('#tq-n-' + kind).value, 10) || 0));
+        if (n > have.length) { r = take(kind, n - have.length, ids, '', res, ok); if (notes && have.length + r.length < n) notes.push(T.short(T[kind], n, have.length + r.length)); res = res.concat(r); }
+      } else {
+        var w = mxWant(kind), extra = 0;
+        LV.forEach(function (l) {
+          var h = have.filter(function (it) { return lvOf(it) === l; }).length;
+          if (h > w[l]) extra += h - w[l];
+          if (w[l] > h) { r = take(kind, w[l] - h, ids, l, res, ok); if (notes && h + r.length < w[l]) notes.push(T.mxShort(T[kind], T.lvN[l], w[l], h + r.length)); res = res.concat(r); }
+        });
+        extra += have.filter(function (it) { return !lvOf(it); }).length;
+        if (w['*'] > extra) { r = take(kind, w['*'] - extra, ids, '', res, ok); if (notes && extra + r.length < w['*']) notes.push(T.mxShort(T[kind], T.mxAny, w['*'], extra + r.length)); res = res.concat(r); }
+      }
+      return res.sort(byLesson).slice(0, cap);
     }
-    function lessonTitle(i) { var t = ''; bank.chapters.forEach(function (c) { c.lessons.forEach(function (l) { if (l.i === i) t = l.t; }); }); return t; }
 
     function build() {
-      var ids = chosen(), want = {}, picked = {}, notes = [], total = 0;
-      if (!bank || !ids.length) { msg.textContent = T.needLesson; return; }
+      var ids = chosen(), picked = {}, notes = [], total = 0, h = hand();
+      if (!bank || !ids.length) { msg.textContent = pmsg.textContent = T.needLesson; return; }
       if (mxOn()) mxSync();
-      ['mc', 'tf', 'sa'].forEach(function (k) {
-        picked[k] = pick(k, ids, 60, notes);
+      var mine = h && pickedOf().length > 0;   // nothing ticked yet: the computer picks by the numbers above, as before
+      kinds().forEach(function (k) {
+        picked[k] = mine ? pickedOf(k).sort(byLesson) : pick(k, ids, 60, notes);
         total += picked[k].length;
       });
-      if (!total) { msg.textContent = notes.length ? notes.join(' ') : T.needCount; return; }
+      if (h && !mine) notes.unshift(T.autoNote);
+      if (!total) { msg.textContent = pmsg.textContent = notes.length > (h ? 1 : 0) ? notes.slice(h ? 1 : 0).join(' ') : T.needCount; return; }
       var codes = +$('#tq-codes').value, withExpl = $('#tq-expl').checked, shuf = $('#tq-shuf').checked && !withExpl;
       var title = $('#tq-title').value.trim() || T.titleV, sub = $('#tq-sub').value.trim();
       var docs = [], keys = [];
       for (var c = 0; c < codes; c++) {
-        var code = codes > 1 ? String(101 + c) : '', blocks = [], key = { code: code, parts: [] };
+        var code = codes > 1 ? String(101 + c) : '', blocks = [], key = { code: code, parts: [] }, seq = 0;
         blocks.push('<header class="tq-head"><h2>' + esc(title) + '</h2>' + (sub ? '<p>' + esc(sub) + '</p>' : '') +
           '<p class="tq-fields"><span>' + T.name + ': <i></i></span><span>' + T.cls + ': <i class="s"></i></span>' + (code ? '<b class="tq-code">' + T.code + ' ' + code + '</b>' : '') + '</p></header>');
-        ['mc', 'tf', 'sa'].forEach(function (k, pi) {
-          var list = picked[k]; if (!list.length) return;
+        kinds().forEach(function (k) {
+          var list = picked[k], pi = KINDS.indexOf(k); if (!list.length) return;
           if (c > 0) list = shuffle(list);
-          blocks.push('<h3 class="tq-part">' + T.parts[pi] + ' <small>' + T.partNote[pi] + '</small></h3>');
-          var kp = { title: T.parts[pi], rows: [] };
+          var head = T.partWord + ' ' + ROMAN[seq++] + '. ' + T.partNames[pi];   // parts are numbered I, II, III… among those the test has
+          blocks.push('<h3 class="tq-part">' + head + ' <small>' + T.partNote[pi] + '</small></h3>');
+          var kp = { title: head, rows: [], y: k };
           list.forEach(function (it, qi) {
-            var body = '<div class="tq-stem"><b>' + T.q + ' ' + (qi + 1) + '.</b> ' + it.q + '</div>', ans = it.k;
+            var body = '<div class="tq-stem"><b>' + T.q + ' ' + (qi + 1) + '.</b> ' + it.q + '</div>', ans = keyHtml(it);
             if (k === 'mc') {
               var idx = [0, 1, 2, 3];
               if (shuf && !it.x && (c > 0 || codes === 1)) idx = shuffle(idx);
@@ -180,10 +464,9 @@
               body += '<div class="tq-opts c' + (it.c || 1) + '">' + idx.map(function (o, n) { return '<span><b>' + 'ABCD'[n] + '.</b> ' + it.o[o] + '</span>'; }).join('') + '</div>';
             } else if (k === 'tf') {
               body += '<table class="tq-tf"><thead><tr><th></th><th>' + T.T + '</th><th>' + T.F + '</th></tr></thead><tbody>' + it.o.map(function (o, n) { return '<tr><td><b>' + 'abcd'[n] + ')</b> ' + o + '</td><td><i></i></td><td><i></i></td></tr>'; }).join('') + '</tbody></table>';
-              ans = it.k.split('').map(function (x, n) { return 'abcd'[n] + ') ' + (x === 'T' ? T.T : T.F); }).join('; ');
-            } else body += '<p class="tq-ans">' + T.ans + ': <i></i></p>';
-            blocks.push('<div class="tq-q">' + body + '</div>');
-            kp.rows.push({ n: qi + 1, a: ans, e: it.e, from: lessonTitle(it.l), wide: k !== 'mc', v: lvOf(it) });
+            } else if (k === 'sa') body += '<p class="tq-ans">' + T.ans + ': <i></i></p>';
+            blocks.push('<div class="tq-q' + (k === 'tl' ? ' tq-tlq' : '') + '">' + body + '</div>');
+            kp.rows.push({ n: qi + 1, a: ans, e: it.e, from: lessonTitle(it.l), wide: k !== 'mc', v: lvOf(it), src: it.nh && !it.m ? bank.src[it.s] : '' });
           });
           key.parts.push(kp);
         });
@@ -195,15 +478,17 @@
       keys.forEach(function (key) {
         if (key.code) kb.push('<h3 class="tq-part">' + T.keyOf + ' ' + key.code + '</h3>');
         key.parts.forEach(function (kp) {
-          if (withExpl) kb = kb.concat(['<p class="tq-kt" data-kwn><b>' + kp.title + '</b></p>'], kp.rows.map(function (r) { return '<ol class="tq-kx" start="' + r.n + '"><li><b>' + r.a + '.</b> ' + (r.e || '') + '</li></ol>'; }));
+          var lead = function (r) { return kp.y === 'sa' || kp.y === 'tl' ? '<b>' + T.ans + ':</b> <span class="tq-ka">' + r.a + '</span>' : '<b>' + r.a + '.</b>'; };
+          if (withExpl || kp.y === 'tl') kb = kb.concat(['<p class="tq-kt" data-kwn><b>' + kp.title + '</b></p>'], kp.rows.map(function (r) { return '<ol class="tq-kx" start="' + r.n + '"><li>' + lead(r) + (withExpl && r.e ? ' ' + r.e : '') + '</li></ol>'; }));
           else kb.push('<div><p class="tq-kt"><b>' + kp.title + '</b></p><div class="tq-kg' + (kp.rows[0].wide ? ' wide' : '') + '">' + kp.rows.map(function (r) { return '<span><b>' + r.n + '.</b> ' + r.a + (r.v ? ' <small class="tq-kv">' + r.v + '</small>' : '') + '</span>'; }).join('') + '</div></div>');
         });
       });
       var mxc = {}; keys[0].parts.forEach(function (kp) { kp.rows.forEach(function (r) { if (r.v) mxc[r.v] = (mxc[r.v] || 0) + 1; }); });
       if (Object.keys(mxc).length) kb.push('<p class="tq-src"><b>' + T.mxLine + ':</b> ' + LV.filter(function (l) { return mxc[l]; }).map(function (l) { return T.lvN[l] + ' ' + mxc[l]; }).join(' · ') + '.</p>');
-      var src = [];
-      keys[0].parts.forEach(function (kp) { kp.rows.forEach(function (r) { if (src.indexOf(r.from) === -1) src.push(r.from); }); });
+      var src = [], from = [];   // lessons; documents of the Ngân hàng câu hỏi the questions come from (their schools and authors are named)
+      keys[0].parts.forEach(function (kp) { kp.rows.forEach(function (r) { if (src.indexOf(r.from) === -1) src.push(r.from); if (r.src && from.indexOf(r.src) === -1) from.push(r.src); }); });
       kb.push('<p class="tq-src"><b>' + T.from + ':</b> ' + src.map(esc).join('; ') + '.</p>');
+      if (from.length) kb.push('<p class="tq-src"><b>' + T.fromNh + ':</b> ' + from.map(esc).join('; ') + '.</p>');
       docs.push({ blocks: kb, key: true, label: T.keyLbl });
       // shown as A4 pages, exactly as the PDF; download or print from the bar above the pages (assets/paper.js)
       out.innerHTML = '';
@@ -211,8 +496,8 @@
       var paper = window.lmPaper.make({ docs: docs, file: 'lemonmath-' + (window.lmPaper.slug(title) || 'de'), title: title, site: siteName.toLowerCase() + '.com' });
       out.appendChild(paper.el);
       out.hidden = false;
-      $('#tq-make').textContent = T.again;
-      msg.textContent = (notes.length ? notes.join(' ') + ' ' : '') + T.ready(total, codes);
+      $('#tq-make').textContent = h ? T.again2 : T.again;
+      msg.textContent = (notes.length ? notes.join(' ') + ' ' : '') + T.ready(total, codes); pmsg.textContent = '';
       out.scrollIntoView({ block: 'start' });
     }
     $('#tq-make').addEventListener('click', build);
@@ -226,7 +511,7 @@
     if (DB) (function () {
       var L = vi ? {
         go: '📺 Cho cả lớp làm trực tiếp', back: '📺 Mở lại màn hình lớp', noMc: 'Thầy cô nhập số câu cho ít nhất một phần, và chọn bài có câu hỏi của phần đó nhé.', err: 'Chưa kết nối được máy chủ lớp học. Thầy cô kiểm tra mạng rồi thử lại.',
-        hint: 'Làm trực tiếp dùng đúng số câu của ba phần ở trên (tối đa 30 câu nhiều lựa chọn, 10 câu đúng sai, 12 câu trả lời ngắn). Điểm tính như đề thi tốt nghiệp rồi quy về thang 10.', parts: ['nhiều lựa chọn', 'đúng sai', 'trả lời ngắn'], stT: 'Đúng', stF: 'Sai', keyIs: 'Đáp số đúng',
+        hint: 'Làm trực tiếp dùng các câu thầy cô đã chọn (hoặc số câu ở trên nếu để máy chọn ngẫu nhiên), tối đa 30 câu nhiều lựa chọn, 10 câu đúng sai, 12 câu trả lời ngắn; câu tự luận không dùng được. Điểm tính như đề thi tốt nghiệp rồi quy về thang 10.', parts: ['nhiều lựa chọn', 'đúng sai', 'trả lời ngắn'], stT: 'Đúng', stF: 'Sai', keyIs: 'Đáp số đúng',
         at: 'Vào', pin: 'Mã lớp', scan: 'Quét mã hoặc mở địa chỉ trên, rồi nhập mã lớp', joined: 'đã vào lớp', nobody: 'Chưa có ai vào. Học sinh mở địa chỉ trên bằng điện thoại.', min: 'Thời gian (phút)', start: '▶ Bắt đầu', end: '■ Kết thúc', close: 'Đóng lớp', full: '⛶ Toàn màn hình',
         show: 'Hiện đúng sai', hide: 'Ẩn đúng sai', anon: 'Ẩn tên', named: 'Hiện tên', done: 'đã nộp', name: 'Học sinh', score: 'Điểm', right: '% đúng', q: 'Câu', stu: 'HS',
         sureEnd: 'Kết thúc bài làm của cả lớp ngay bây giờ?', sureClose: 'Đóng lớp sẽ xoá toàn bộ bài làm của lớp này. Thầy cô đã chép điểm chưa?', leave: 'Lớp đang mở.',
@@ -234,7 +519,7 @@
         copy: 'Chép bảng điểm', copied: 'Đã chép', toSc: 'Viết nhận xét gửi phụ huynh', toScDone: 'Đã đưa điểm xuống mục Phân tích điểm ở dưới.', chose: 'lượt chọn', blank: 'Chưa trả lời', x: 'Đóng', expl: 'Giải thích'
       } : {
         go: '📺 Run it live for the class', back: '📺 Back to the class screen', noMc: 'Enter a number of questions for at least one part, and choose lessons that have questions of that kind.', err: 'Could not reach the class server. Check your connection and try again.',
-        hint: 'The live test uses the numbers of questions set for the three parts above (up to 30 multiple choice, 10 true/false, 12 short answer). Marks follow the graduation exam and are scaled to 10.', parts: ['multiple choice', 'true/false', 'short answer'], stT: 'True', stF: 'False', keyIs: 'Correct answer',
+        hint: 'The live test uses the questions you picked (or the numbers above when the computer picks at random), up to 30 multiple choice, 10 true/false and 12 short answer; written questions cannot be used. Marks follow the graduation exam and are scaled to 10.', parts: ['multiple choice', 'true/false', 'short answer'], stT: 'True', stF: 'False', keyIs: 'Correct answer',
         at: 'Go to', pin: 'Class code', scan: 'Scan the code or open the address above, then enter the class code', joined: 'joined', nobody: 'Nobody yet. Students open the address above on their phones.', min: 'Time (minutes)', start: '▶ Start', end: '■ End', close: 'Close class', full: '⛶ Full screen',
         show: 'Show right/wrong', hide: 'Hide right/wrong', anon: 'Hide names', named: 'Show names', done: 'handed in', name: 'Student', score: 'Score', right: '% right', q: 'Q', stu: 'S',
         sureEnd: 'End the test for the whole class now?', sureClose: 'Closing the class deletes all of its answers. Have you copied the scores?', leave: 'The class is still open.',
@@ -253,15 +538,18 @@
       function create() {
         var ids = chosen();
         if (!bank || !ids.length) { msg.textContent = T.needLesson; return; }
-        var caps = { mc: 30, tf: 10, sa: 12 }, list = [];
+        var caps = { mc: 30, tf: 10, sa: 12 }, list = [], skip = 0, live = function (it) { return !it.nl; };   // nl: a short answer that is not a number
         if (mxOn()) mxSync();
-        ['mc', 'tf', 'sa'].forEach(function (k) { list = list.concat(pick(k, ids, caps[k])); });
+        if (hand() && pickedOf().length) {
+          ['mc', 'tf', 'sa'].forEach(function (k) { var mine = pickedOf(k).sort(byLesson), ok = mine.filter(live); skip += mine.length - ok.length; list = list.concat(ok.slice(0, caps[k])); });
+          skip += pickedOf('tl').length;
+        } else ['mc', 'tf', 'sa'].forEach(function (k) { list = list.concat(pick(k, ids, caps[k], null, null, live)); });
         if (!list.length) { msg.textContent = L.noMc; return; }
         var bankId = gradeSel.value, title = ($('#tq-title').value || '').trim().slice(0, 80);
         btn.disabled = true;
         newPin(0).then(function (pin) {
-          return fb('PUT', pin + '/meta', { state: 'lobby', bank: bankId, lang: vi ? 'vi' : 'en', ids: list.map(function (it) { return bank.items.indexOf(it); }), min: 15, left: 0, title: title, t: { '.sv': 'timestamp' } })
-            .then(function () { open({ pin: pin, bankId: bankId, items: list, min: 15, state: 'lobby', left: 0, title: title }); });
+          return fb('PUT', pin + '/meta', { state: 'lobby', bank: bankId, lang: vi ? 'vi' : 'en', ids: list.map(function (it) { return it.ref; }), min: 15, left: 0, title: title, t: { '.sv': 'timestamp' } })
+            .then(function () { open({ pin: pin, bankId: bankId, items: list, min: 15, state: 'lobby', left: 0, title: title }); if (skip) msg.textContent = T.liveSkip(skip); });
         }).catch(fail).then(function () { btn.disabled = false; });
       }
       btn.addEventListener('click', function () { if (room) { ov.hidden = false; d.documentElement.classList.add('lv-open'); } else create(); });
@@ -444,11 +732,11 @@
       /* the page was reloaded by mistake in the middle of a lesson: pick the class up again */
       try {
         var saved = JSON.parse(sessionStorage.getItem(KEY) || 'null');
-        if (saved && saved.pin) Promise.all([fb('GET', saved.pin + '/meta'), fetch(bankUrl + saved.bankId + '.json').then(function (r) { return r.json(); })]).then(function (v) {
-          var m = v[0], b = v[1];
+        if (saved && saved.pin) fb('GET', saved.pin + '/meta').then(function (m) {
           if (!m || !m.ids) { sessionStorage.removeItem(KEY); return; }
-          cache[saved.bankId] = b;
-          open({ pin: saved.pin, bankId: saved.bankId, items: [].concat(m.ids).map(function (i) { return b.items[i]; }).filter(Boolean), min: m.min || 15, state: m.state, left: m.left || 0, title: m.title || '' });
+          return loadRefs(saved.bankId, [].concat(m.ids)).then(function (items) {
+            open({ pin: saved.pin, bankId: saved.bankId, items: items, min: m.min || 15, state: m.state, left: m.left || 0, title: m.title || '' });
+          });
         }).catch(function () {});
       } catch (e) {}
     })();

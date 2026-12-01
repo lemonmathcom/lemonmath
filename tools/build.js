@@ -27,7 +27,7 @@ const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary } = require('./library.js');
-const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank } = require('./question-bank.js');
+const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems } = require('./question-bank.js');
 const { slim, addScripts } = require('./slim-math.js');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -769,18 +769,25 @@ function aboutPage(lang, page, dirFn) {
  * Teachers' corner: a test builder fed by a question bank, and a class score analyser (assets/teacher.js).
  * The bank is every :::quiz question of the lessons (real exam papers are left out: they belong to their schools).
  * Formulas stay as TeX inside <span class="tex"> and are drawn in the browser, which keeps the files small.
+ * bank/<grade>.json (lesson questions) is also read by My classes, the Arena and the live class page, so it keeps its
+ * shape and size. The Vietnamese test builder adds the questions of the Ngân hàng câu hỏi page (exam papers, outlines,
+ * revision sheets of grades 6–12; tools/question-bank.js teacherBankItems) from bank/nh/: <grade>.json lists every
+ * chapter and lesson with questions from either source (i = lesson number in the builder, b = its number in
+ * bank/<grade>.json or -1, f = 1 when the chapter has a file) and the source documents (src); bank/nh/<grade>-<chapter>.json
+ * holds that chapter's questions, so a live class test only makes students download the chapters it uses.
  */
 const BANK_FIXED = /\b(cả|both|all of|none of|neither|either|above)\b|[A-D]\s*(và|and|hoặc|or|,)\s*[A-D]\b|đáp án|phương án|(ý|câu|khẳng định) trên|option/i;
 const BANK_CONTEXT = /câu (hỏi )?(trên|trước|\d)|(ở|nói|kể|nêu) trên|(bảng|hình|mẫu số liệu|dữ liệu|đề bài|bài toán) (ở )?(trên|trước)|previous|preceding|above|earlier|question \d|same (data|table|situation)/i;
-function writeBank(lang) {
+function writeBank(lang, questionBank) {
   const dir = teachersDir(lang);
+  const extra = lang === 'vi' && questionBank ? { ...teacherBankItems(questionBank, BANK_FIXED), titles: questionBank.papers } : null, used = new Set();
   const fake = { renderToString: (tex, o) => '<span class="tex"' + (o && o.displayMode ? ' data-d="1"' : '') + '>' + esc(tex) + '</span>' };
   const uid = { n: 9000 };
   const md = (t, where) => resolveLinks(render(t, { marked, katex: fake, lang, uid, warn: () => {} }).html, dir, lang, where + ' (ngân hàng câu hỏi)').trim();
   const one = (t, where) => { const h = md(t, where); return /^<p>[\s\S]*<\/p>$/.test(h) && h.indexOf('<p>', 3) === -1 ? h.slice(3, -4) : h; };
   const index = [];
   tracks.forEach((g) => {
-    const out = { name: gName(lang, g), chapters: [], items: [] };
+    const out = { name: gName(lang, g), chapters: [], items: [] }, baseOf = new Map();
     let li = 0;
     g.chapters.forEach((ch) => {
       const rows = [];
@@ -803,33 +810,74 @@ function writeBank(lang) {
             } catch (e) { warn(C.rel + ': bỏ qua một câu khi lập ngân hàng câu hỏi (' + e.message + ').'); }
           });
         }
-        if (n.mc + n.tf + n.sa) { rows.push({ i: li, t: C.meta.title, n: [n.mc, n.tf, n.sa] }); li++; }
+        if (n.mc + n.tf + n.sa) { baseOf.set(ls.id, li); rows.push({ i: li, t: C.meta.title, n: [n.mc, n.tf, n.sa] }); li++; }
       });
       if (rows.length) out.chapters.push({ t: ch[lang], lessons: rows });
     });
-    if (!out.items.length) return;
     const key = g.exam ? g.id : 'g' + g.n;
+    const nh = extra && !g.exam ? bankExtra(g, key, out.name, baseOf, extra, used, lang, dir) : 0;
+    if (!out.items.length && !nh) return;
     fs.mkdirSync(path.join(OUT, dir, 'bank'), { recursive: true });
     const json = JSON.stringify(out);
     fs.writeFileSync(path.join(OUT, dir, 'bank', key + '.json'), json);
     // a teacher's tool downloads the whole file of a grade: past 1 MB it is time to split it by chapter or serve it from D1 (stage 2)
     if (lang === 'vi' && Buffer.byteLength(json) > 1048576) warn('ngân hàng câu hỏi ' + key + '.json nặng ' + (Buffer.byteLength(json) / 1048576).toFixed(1) + ' MB (trên 1 MB): nên chia theo chương hoặc đưa vào D1.');
-    index.push({ id: key, name: out.name, n: out.items.length });
+    index.push(nh ? { id: key, name: out.name, n: out.items.length, nh } : { id: key, name: out.name, n: out.items.length });
   });
+  if (extra) {
+    const left = [...extra.byLesson.keys()].filter((k) => !used.has(k));
+    if (left.length) warn('Ngân hàng câu hỏi: ' + left.length + ' bài học không có trong mục lục, câu của các bài này chưa vào công cụ tạo đề (' + left.slice(0, 5).join(', ') + ').');
+    if (extra.skipped) console.log('Công cụ tạo đề: bỏ qua ' + extra.skipped + ' câu của Ngân hàng câu hỏi thiếu phương án hoặc đáp án đọc được.');
+  }
   fs.mkdirSync(path.join(OUT, dir, 'bank'), { recursive: true });
   fs.writeFileSync(path.join(OUT, dir, 'bank', 'index.json'), JSON.stringify(index));
-  return index.reduce((a, b) => a + b.n, 0);
+  return { n: index.reduce((a, b) => a + b.n, 0), nh: index.reduce((a, b) => a + (b.nh || 0), 0) };
 }
 
-function teachersPage(lang, page) {
+/* bank/nh/ for one grade (see above); returns how many questions it holds */
+function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
+  const idx = { name, chapters: [], src: [] }, srcAt = new Map(), files = [];
+  let ui = 0, total = 0;
+  g.chapters.forEach((ch) => {
+    const lessons = [], items = [];
+    ch.lessons.forEach((ls) => {
+      const C = ls.content[lang], id = 'g' + g.n + '/' + ls.id;
+      const b = baseOf.has(ls.id) ? baseOf.get(ls.id) : -1, mine = extra.byLesson.get(id) || [];
+      if (b < 0 && !mine.length) return;
+      used.add(id);
+      mine.forEach((it) => {
+        if (!srcAt.has(it.s)) { srcAt.set(it.s, idx.src.length); idx.src.push(extra.titles[it.s] || it.s); }
+        items.push({ ...it, l: ui, s: srcAt.get(it.s) });
+      });
+      lessons.push({ i: ui, t: C.meta.title, b });
+      ui++;
+    });
+    if (!lessons.length) return;
+    const row = { t: ch[lang], lessons };
+    if (items.length) { row.f = 1; files.push([idx.chapters.length, items]); total += items.length; }
+    idx.chapters.push(row);
+  });
+  if (!total) return 0;
+  const nhDir = path.join(OUT, dir, 'bank', 'nh');
+  fs.mkdirSync(nhDir, { recursive: true });
+  files.forEach(([ci, items]) => {
+    const json = JSON.stringify({ items });
+    fs.writeFileSync(path.join(nhDir, key + '-' + ci + '.json'), json);
+    if (Buffer.byteLength(json) > 2 * 1048576) warn('ngân hàng câu hỏi nh/' + key + '-' + ci + '.json nặng ' + (Buffer.byteLength(json) / 1048576).toFixed(1) + ' MB: nên chia nhỏ chương này.');
+  });
+  fs.writeFileSync(path.join(nhDir, key + '.json'), JSON.stringify(idx));
+  return total;
+}
+
+function teachersPage(lang, page, questionBank) {
   const T = UI[lang], d = teachersDir(lang), alt = teachersDir(other(lang));
-  const total = writeBank(lang);
+  const total = writeBank(lang, questionBank);
   const body = '<article class="lesson about teach"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' +
     '<p class="lead">' + esc(page.meta.description) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     // two ways: the test builder below needs no account; "My classes" does
     (API_URL ? '<section class="cr-ways2" aria-label="' + esc(T.waysH) + '"><div class="tool cr-way1"><h2>' + esc(T.way1H) + '</h2><p>' + esc(T.way1P) + '</p><p><a class="btn" href="#tq-app">' + esc(T.way1Btn) + '</a></p></div>' +
       '<div class="tool cr-cta"><h2>' + esc(T.crCtaH) + '</h2><p>' + esc(T.crCtaP) + '</p><p><a class="btn btn-outline" href="' + relDir(d, classroomDir(lang)) + '">' + esc(T.crCtaBtn) + '</a></p></div></section>\n' : '') +
-    '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total + '" data-site="' + esc(site.name) + '"' +
+    '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '" data-site="' + esc(site.name) + '"' +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang)).replace(/^https?:\/\//, '').replace(/\/$/, '')) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
     '<section id="sc-app" class="tool" hidden></section>\n' +
@@ -1360,7 +1408,7 @@ async function main() {
     if (paper[lang]) aboutPage(lang, paper[lang], paperDir);
     if (parents[lang]) aboutPage(lang, parents[lang], parentsDir);
     if (week[lang]) aboutPage(lang, week[lang], weekDir);
-    if (teach[lang]) teachersPage(lang, teach[lang]);
+    if (teach[lang]) teachersPage(lang, teach[lang], questionBank);
     if (teach[lang] && LIVE_DB) joinPage(lang);
     if (teach[lang] && API_URL) { classroomPage(lang); homeworkPage(lang); }
     journeyPage(lang);
