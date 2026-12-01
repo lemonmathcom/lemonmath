@@ -26,14 +26,17 @@ const worksheetPresets = {
 };
 const questionBankText = {
   vi: {
-    title: 'Ngân hàng câu hỏi', lead: (count) => `Câu hỏi từ ${count} đề thi và tài liệu Toán lớp 6–12.`,
+    title: 'Ngân hàng câu hỏi',
+    lead: (count, lessons = 0) => lessons
+      ? `Câu hỏi từ ${count} đề thi, tài liệu và ${lessons} bài học Toán lớp 1–12.`
+      : `Câu hỏi từ ${count} đề thi và tài liệu Toán lớp 6–12.`,
     grade: 'Lớp', lesson: 'Bài học', type: 'Dạng câu', level: 'Mức độ', all: 'Tất cả',
     selected: '{count} mục đã chọn', clearChoices: 'Bỏ chọn trong nhóm',
     types: { mc: 'Trắc nghiệm', tf: 'Đúng/sai', sa: 'Trả lời ngắn', tl: 'Tự luận' },
     levels: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao' },
     clear: 'Xóa bộ lọc', loading: 'Đang tải câu hỏi…', error: 'Chưa tải được câu hỏi. Hãy thử lại.', retry: 'Thử lại',
     count: '{count} câu/bài', empty: 'Không có câu phù hợp với bộ lọc.', more: 'Xem thêm câu',
-    source: 'Xem đề gốc', sourceDocument: 'Xem tài liệu gốc', sourceWorksheet: 'Xem phiếu gốc',
+    source: 'Xem đề gốc', sourceDocument: 'Xem tài liệu gốc', sourceWorksheet: 'Xem phiếu gốc', sourceLesson: 'Xem bài học',
     reveal: 'Xem đáp án và lời giải', answer: 'Đáp án', solution: 'Lời giải',
     draft: {
       open: 'Mở phiếu nháp', title: 'Phiếu nháp', save: 'Lưu phiếu nháp', update: 'Lưu thay đổi',
@@ -147,14 +150,17 @@ const questionBankText = {
     noScript: 'Bật JavaScript để dùng bộ lọc câu hỏi.', library: 'Mở Thư viện', worksheets: 'Phiếu ôn tập'
   },
   en: {
-    title: 'Question bank', lead: (count) => `Vietnamese questions from ${count} maths papers and resources for grades 6–12.`,
+    title: 'Question bank',
+    lead: (count, lessons = 0) => lessons
+      ? `Vietnamese questions from ${count} maths papers and resources and ${lessons} lessons for grades 1–12.`
+      : `Vietnamese questions from ${count} maths papers and resources for grades 6–12.`,
     grade: 'Grade', lesson: 'Lesson', type: 'Question type', level: 'Difficulty', all: 'All',
     selected: '{count} selected', clearChoices: 'Clear these selections',
     types: { mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written response' },
     levels: { NB: 'Recall', TH: 'Understanding', VD: 'Application', VDC: 'Advanced application' },
     clear: 'Clear filters', loading: 'Loading questions…', error: 'The questions could not load. Try again.', retry: 'Try again',
     count: '{count} questions', empty: 'No questions match these filters.', more: 'Show more questions',
-    source: 'Original paper', sourceDocument: 'Original document', sourceWorksheet: 'Original worksheet',
+    source: 'Original paper', sourceDocument: 'Original document', sourceWorksheet: 'Original worksheet', sourceLesson: 'Open the lesson',
     reveal: 'Show answer and solution', answer: 'Answer', solution: 'Solution',
     draft: {
       open: 'Open a draft', title: 'Worksheet drafts', save: 'Save draft', update: 'Save changes',
@@ -537,6 +543,68 @@ function supplementQuestions(libraryByCode) {
   });
 }
 
+// Questions written inside lessons (:::quiz) also belong to the public bank (Thư viện plan, 26/11/2026: "trang Ngân hàng đọc gộp").
+// They stay where they are in the lesson files; the bank only reads them. Same exclusions as the teacher bank in build.js.
+const LESSON_CONTEXT = /câu (hỏi )?(trên|trước|\d)|(ở|nói|kể|nêu) trên|(bảng|hình|mẫu số liệu|dữ liệu|đề bài|bài toán) (ở )?(trên|trước)|previous|preceding|above|earlier|question \d|same (data|table|situation)/i;
+
+function lessonQuestions(grades, contentDir = path.join(__dirname, '..', 'content', 'vi')) {
+  const urls = new Map();
+  for (const grade of grades) {
+    for (const chapter of grade.chapters) {
+      for (const lesson of chapter.lessons) urls.set(`${grade.n}/${lesson.id}`, `/vi/lop-${grade.n}/${chapter.id}/${lesson.id}/`);
+    }
+  }
+  const questions = [];
+  const titles = {};
+  let skipped = 0;
+  for (const grade of grades) {
+    for (const chapter of grade.chapters) {
+      for (const lesson of chapter.lessons) {
+        const file = path.join(contentDir, `g${grade.n}`, lesson.id + '.md');
+        if (!fs.existsSync(file)) continue;
+        const text = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
+        const front = /^---\n([\s\S]*?)\n---\n/.exec(text);
+        if (front && /^type:\s*paper\s*$/m.test(front[1])) continue;
+        // [text](lesson:id) points at another lesson of the same grade; keep the words, link when the lesson exists
+        const links = (value) => value.replace(/\[([^\]]+)\]\(lesson:([a-z0-9-]+)\)/g, (_, words, id) =>
+          urls.has(`${grade.n}/${id}`) ? `[${words}](${urls.get(`${grade.n}/${id}`)})` : words);
+        const code = `bai-${grade.n}-${lesson.id}`;
+        const rel = `g${grade.n}/${lesson.id}`;
+        const href = urls.get(`${grade.n}/${lesson.id}`);
+        let number = 0;
+        for (const block of text.matchAll(/^:::quiz[ \t]*[^\n]*\n([\s\S]*?)^:::[ \t]*$/gm)) {
+          for (const item of parseQuiz(block[1])) {
+            number++;
+            const { type, q, opts, key, expl, lv } = item;
+            if (!key || !q || !expl || !lv.length || (type !== 'sa' && opts.length !== 4) || LESSON_CONTEXT.test(q) ||
+                (type === 'mc' && !/^[A-D]$/.test(key)) || (type === 'tf' && (!/^[TF]{4}$/.test(key) || lv.length !== 4))) {
+              skipped++;
+              continue;
+            }
+            try {
+              const answer = type === 'tf'
+                ? [...key].map((value, i) => 'abcd'[i] + ') ' + (value === 'T' ? 'Đúng' : 'Sai')).join(' · ')
+                : key;
+              questions.push({
+                code, grade: grade.n, type, title: `Câu ${number} · Bài học`, anchor: `cau-${number}`,
+                tags: [{ marker: `Câu ${number}`, lesson: rel, skill: chapter.vi, levels: lv }],
+                prompt: markup(links(q), code),
+                options: opts.map((option) => optionMarkup(links(type === 'mc' ? option.replace(/\.\s*$/, '') : option), code)),
+                answers: [answer], answerHtml: type === 'sa' ? optionMarkup(answer, code) : undefined,
+                explanation: markup(links(expl), code), sourceHref: href, sourceKind: 'lesson'
+              });
+              titles[code] = `${lesson.vi} · Toán ${grade.n}`;
+            } catch (error) {
+              skipped++;
+            }
+          }
+        }
+      }
+    }
+  }
+  return { questions, titles, skipped };
+}
+
 function buildQuestionBank(grades) {
   const papers = Object.fromEntries(library.filter((row) => row.loai === 'de-thi').map((paper) => [paper.ma, paper]));
   const codes = new Set(sources.map((source) => source.code));
@@ -555,10 +623,11 @@ function buildQuestionBank(grades) {
   }
   const exams = sources.flatMap((source) => paperQuestions(source, papers[source.code]));
   const libraryByCode = new Map(library.map((row) => [row.ma, row]));
+  const fromLessons = lessonQuestions(grades);
   const questions = [...practicalQuestions(exams, libraryByCode), ...challengeQuestions(libraryByCode),
     ...exams, ...reviewQuestions(exams, libraryByCode),
     ...sourceQuestions(archive, 'archive'), ...sourceQuestions(package1300, 'worksheet'),
-    ...supplementQuestions(libraryByCode)]
+    ...supplementQuestions(libraryByCode), ...fromLessons.questions]
     .sort((a, b) => a.grade - b.grade);
   const lessons = {};
   for (const question of questions) {
@@ -575,9 +644,13 @@ function buildQuestionBank(grades) {
     }
   }
   const titles = Object.fromEntries([...new Set(questions.map((row) => row.code))]
-    .map((code) => [code, libraryByCode.get(code)?.tieu_de ||
+    .map((code) => [code, fromLessons.titles[code] || libraryByCode.get(code)?.tieu_de ||
       archive.documents[code]?.title || package1300.documents[code].title]));
-  return { papers: titles, questions, lessons };
+  const counts = {
+    papers: new Set(questions.filter((row) => row.sourceKind !== 'lesson').map((row) => row.code)).size,
+    lessons: Object.keys(fromLessons.titles).length, questions: questions.length, skippedLessonQuestions: fromLessons.skipped
+  };
+  return { papers: titles, questions, lessons, counts };
 }
 
 function writeQuestionBank(out, grades) {
@@ -635,7 +708,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
   </fieldset>`;
   return `<div data-question-bank="${esc(dataUrl)}" data-text="${esc(JSON.stringify(T))}" data-print-limit="${printLimit}" data-pdf-image-proxy="${esc(imageProxy)}">
   <div data-qb-bank-view>
-  <header class="gradehead"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead(Object.keys(bank.papers).length))}</p>
+  <header class="gradehead"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead(bank.counts.papers, bank.counts.lessons))}</p>
   <p class="hero-actions"><a class="btn btn-ghost" href="${esc(libraryUrl + '?loai=phieu-on-tap')}">${esc(T.worksheets)}</a></p></div>
   ${mascot({ cls: 'grade-mascot', mood: 'happy' })}</header>
   <noscript><p class="soon-note">${esc(T.noScript)} <a href="${esc(libraryUrl)}">${esc(T.library)}</a></p></noscript>
