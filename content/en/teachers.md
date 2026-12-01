@@ -1,5 +1,6 @@
 ---
-title: Teachers’ corner
+title: Maths Teaching Assistant
+subtitle: Tools and resources to support maths teaching
 description: Free tools for maths teachers. Build a test in several versions from our question bank, and analyse class scores with a short comment for every student.
 ---
 
