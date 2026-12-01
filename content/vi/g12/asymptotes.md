@@ -76,6 +76,18 @@ point: (0.5, 0) "(0,5; 0)" below-right
 point: (0, -1) "(0; -1)" right
 :::
 
+Với hàm số $y=\dfrac{ax-1}{x+c}$, tiệm cận ngang là $y=a$ và tiệm cận đứng là $x=-c$. Bạn mở hình rồi kéo hai thanh trượt để thấy đồ thị bám theo hai đường ấy: kéo $a$ thì đường nét đứt nằm ngang dời lên xuống, kéo $c$ thì chỗ đồ thị "đứt" dời sang trái, sang phải.
+
+:::graph Đồ thị $y=\dfrac{ax-1}{x+c}$ khi thay đổi $a$ và $c$
+alt: Đồ thị hàm phân thức y = (ax − 1)/(x + c) với thanh trượt a và c; đường nét đứt nằm ngang là tiệm cận ngang y = a.
+x: -6..6
+y: -6..6
+slider: a = 2 ; -3..3 ; 0.5
+slider: c = 1 ; -3..3 ; 0.5
+plot: (a*x - 1)/(x + c)
+plot: a ; dashed
+:::
+
 Tổng quát, đồ thị $y=\dfrac{ax+b}{cx+d}$ (với $c\neq0$, $ad-bc\neq0$) có tiệm cận đứng $x=-\dfrac{d}{c}$ và tiệm cận ngang $y=\dfrac{a}{c}$. Ví dụ sau cho thấy vì sao phải kiểm tra giới hạn chứ không chỉ nhìn mẫu.
 
 :::example Mẫu bằng $0$ nhưng không có tiệm cận

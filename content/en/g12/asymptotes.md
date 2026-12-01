@@ -76,6 +76,18 @@ point: (0.5, 0) "(0.5, 0)" below-right
 point: (0, -1) "(0, -1)" right
 :::
 
+For $y=\dfrac{ax-1}{x+c}$ the horizontal asymptote is $y=a$ and the vertical asymptote is $x=-c$. Open the picture and drag the two sliders to watch the graph hug those lines: dragging $a$ moves the dashed horizontal line up and down, and dragging $c$ moves the place where the graph breaks to the left or right.
+
+:::graph The graph of $y=\dfrac{ax-1}{x+c}$ as $a$ and $c$ change
+alt: The graph of y = (ax − 1)/(x + c) with sliders a and c; the dashed horizontal line is the horizontal asymptote y = a.
+x: -6..6
+y: -6..6
+slider: a = 2 ; -3..3 ; 0.5
+slider: c = 1 ; -3..3 ; 0.5
+plot: (a*x - 1)/(x + c)
+plot: a ; dashed
+:::
+
 In general, the graph of $y=\dfrac{ax+b}{cx+d}$ (with $c\neq0$, $ad-bc\neq0$) has the vertical asymptote $x=-\dfrac{d}{c}$ and the horizontal asymptote $y=\dfrac{a}{c}$. The next example shows why we must check the limit and not just look at the denominator.
 
 :::example A zero denominator but no asymptote

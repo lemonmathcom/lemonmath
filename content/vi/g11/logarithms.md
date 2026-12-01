@@ -203,6 +203,25 @@ Vậy a) $\mathrm{pH}\approx4{,}52$; b) gấp $100$ lần.
 - **Cơ số không hợp lệ.** Sai: $\log_1 5=5$. Lí do sai: $1^{\alpha}=1\neq5$ với mọi $\alpha$. Đúng: cơ số phải thoả $a>0$, $a\neq1$.
 :::
 
+Đến lượt bạn. Gõ đáp án vào ô rồi bấm **Kiểm tra**. Trang chấm theo giá trị, nên mọi cách viết bằng nhau đều được tính là đúng; bấm **Bàn phím toán** nếu muốn gõ phân số, luỹ thừa như viết trên giấy.
+
+:::answer Tính giá trị lôgarit
+Tính $\log_2 32-\log_3\dfrac19$.
+::key 7
+::solution
+Vì $2^5=32$ nên $\log_2 32=5$. Vì $3^{-2}=\dfrac19$ nên $\log_3\dfrac19=-2$. Vậy
+$$\log_2 32-\log_3\frac19=5-(-2)=7.$$
+:::
+
+:::answer Dùng quy tắc lôgarit của một tích
+Tính $\log_6 4+\log_6 9$.
+::key 2
+::solution
+Hai lôgarit cùng cơ số $6$, nên ta gộp thành lôgarit của một tích:
+$$\log_6 4+\log_6 9=\log_6(4\cdot9)=\log_6 36=2,$$
+vì $6^2=36$.
+:::
+
 **Kết nối.** Lôgarit dựa trên luỹ thừa với số mũ thực ở bài [luỹ thừa với số mũ thực](lesson:real-exponents): các quy tắc ở trên là các tính chất của luỹ thừa đọc theo chiều ngược. Nó chuẩn bị cho bài [hàm số mũ và hàm số lôgarit](lesson:exp-log-functions) và bài [phương trình, bất phương trình mũ và lôgarit](lesson:exp-log-equations), nơi ta giải các phương trình có ẩn ở số mũ như $1{,}06^t=2$. Trong thực tế, lôgarit biến những đại lượng trải trên nhiều bậc độ lớn (nồng độ axit, cường độ âm) thành những số dễ đọc như $\mathrm{pH}=4{,}52$.
 
 ## Thuật ngữ

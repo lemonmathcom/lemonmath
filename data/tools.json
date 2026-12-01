@@ -199,15 +199,55 @@
       "id": "graph-paper-generator",
       "cat": "teach",
       "icon": "📐",
-      "status": "soon",
+      "status": "live",
       "name": {
         "en": "Graph Paper Generator",
         "vi": "Tạo giấy kẻ ô, hệ trục"
       },
       "short": {
-        "en": "Square, dot and coordinate grids to print, as sharp SVG.",
-        "vi": "Giấy kẻ ô, giấy chấm, hệ trục Oxy để in, nét sắc."
-      }
+        "en": "Square, dot, triangle and exercise-book paper, Oxy grids, polar grids and unit circles, ready to print or save as PDF.",
+        "vi": "Giấy ô vuông, ô li, chấm, tam giác, hệ trục Oxy, lưới cực, đường tròn lượng giác: in ngay hoặc lưu PDF."
+      },
+      "added": "2026-12-01",
+      "slug": {
+        "en": "graph-paper",
+        "vi": "giay-ke-o-he-truc"
+      },
+      "kw": {
+        "en": [
+          "graph paper",
+          "grid paper",
+          "squared paper",
+          "dot paper",
+          "isometric",
+          "triangle grid",
+          "coordinate plane",
+          "axes",
+          "polar grid",
+          "unit circle",
+          "printable",
+          "pdf",
+          "a4"
+        ],
+        "vi": [
+          "giấy kẻ ô",
+          "giấy ô li",
+          "vở ô li",
+          "giấy chấm",
+          "lưới tam giác",
+          "hệ trục toạ độ",
+          "oxy",
+          "lưới cực",
+          "đường tròn lượng giác",
+          "in",
+          "pdf",
+          "a4"
+        ]
+      },
+      "related": [
+        "graphing-calculator",
+        "equation-editor"
+      ]
     },
     {
       "id": "graphing-calculator",
@@ -325,15 +365,60 @@
       "id": "fraction-calculator",
       "cat": "calculate",
       "icon": "½",
-      "status": "soon",
+      "status": "live",
       "name": {
         "en": "Fraction Calculator",
         "vi": "Máy tính phân số"
       },
       "short": {
-        "en": "Add, subtract, multiply and divide fractions, step by step.",
-        "vi": "Cộng, trừ, nhân, chia phân số, có lời giải từng bước."
-      }
+        "en": "Add, subtract, multiply, divide, simplify and compare fractions, with every step explained and a picture.",
+        "vi": "Cộng, trừ, nhân, chia, rút gọn, quy đồng, so sánh phân số, có lời giải từng bước và hình minh hoạ."
+      },
+      "added": "2026-12-01",
+      "slug": {
+        "en": "fraction-calculator",
+        "vi": "may-tinh-phan-so"
+      },
+      "kw": {
+        "en": [
+          "fraction",
+          "fractions",
+          "simplify",
+          "common denominator",
+          "lcm",
+          "hcf",
+          "gcd",
+          "mixed number",
+          "improper fraction",
+          "decimal",
+          "recurring decimal",
+          "compare fractions",
+          "step by step"
+        ],
+        "vi": [
+          "phân số",
+          "rút gọn",
+          "quy đồng",
+          "mẫu số chung",
+          "bcnn",
+          "ưcln",
+          "hỗn số",
+          "số thập phân",
+          "vô hạn tuần hoàn",
+          "so sánh phân số",
+          "lời giải từng bước",
+          "lớp 4",
+          "lớp 5",
+          "lớp 6"
+        ]
+      },
+      "related": [
+        "graph-paper-generator",
+        "equation-editor"
+      ],
+      "deps": [
+        "assets/katex/katex.min.js"
+      ]
     }
   ]
 }

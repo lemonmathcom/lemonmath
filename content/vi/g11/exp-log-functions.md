@@ -51,6 +51,18 @@ label: (2.1, 6) "y = 2^x"
 label: (-2.9, 6) "y = (1/2)^x"
 :::
 
+Kéo thanh trượt để đổi cơ số $a$ của hàm số $y=a^x$. Bạn sẽ thấy đồ thị luôn đi qua điểm $A(0;1)$ và $B(1;a)$, đi lên khi $a>1$, đi xuống khi $0<a<1$, và thành đường thẳng nằm ngang $y=1$ đúng lúc $a=1$ (vì thế cơ số phải khác $1$).
+
+:::graph Đồ thị $y=a^x$ khi thay đổi cơ số $a$
+alt: Đồ thị hàm số mũ y = a^x với thanh trượt a từ 0,2 đến 4; điểm A(0; 1) và B(1; a) luôn nằm trên đồ thị.
+x: -3..3
+y: -1..8
+slider: a = 2 ; 0.2..4 ; 0.1
+plot: a^x
+point: (0, 1) "A" left
+point: (1, a) "B" right
+:::
+
 **Vì sao?** Với $a>1$, mỗi lần $x$ tăng thêm $1$ thì $a^x$ được nhân thêm với $a>1$, nên giá trị tăng. Với $0<a<1$ thì mỗi lần nhân với $a<1$ làm giá trị giảm. Giá trị $a^x$ không bao giờ bằng $0$ hay âm, nhưng tiến sát $0$ khi $x$ tiến ra phía "làm nhỏ", nên trục hoành là tiệm cận ngang. Hàm số mũ cơ số $e$ là $y=e^x$, với $e\approx2{,}718>1$ nên $y=e^x$ đồng biến.
 
 ## Hàm số lôgarit

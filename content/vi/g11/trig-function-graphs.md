@@ -69,6 +69,18 @@ point: (-3.1416, -1) "-π" below
 point: (6.2832, 1) "2π" above
 :::
 
+Hai hệ số trong $y=a\sin bx$ làm đồ thị đổi hình theo hai cách khác nhau. Bạn mở hình và kéo thử: $a$ kéo giãn đồ thị theo chiều dọc (giá trị lớn nhất là $\lvert a\rvert$), còn $b$ nén hay giãn theo chiều ngang (chu kì là $\dfrac{2\pi}{b}$).
+
+:::graph Đồ thị $y=a\sin bx$ khi thay đổi $a$ và $b$
+alt: Đồ thị hình sin y = a sin(bx) với thanh trượt a (biên độ) và b (tần số); đường nét đứt là y = sin x.
+x: -7..7
+y: -3.5..3.5
+slider: a = 1 ; -3..3 ; 0.5
+slider: b = 1 ; 0.5..3 ; 0.5
+plot: sin(x) ; dashed
+plot: a*sin(b*x)
+:::
+
 Đồ thị của $\cos$ chính là đồ thị của $\sin$ tịnh tiến sang trái $\dfrac{\pi}{2}$ đơn vị, vì $\cos x=\sin\left(x+\dfrac{\pi}{2}\right)$. Ta chỉ cần vẽ kĩ một chu kì dài $2\pi$ rồi lặp lại sang hai phía.
 
 ## Hàm số $y=\tan x$ và $y=\cot x$

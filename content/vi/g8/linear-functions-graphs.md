@@ -140,6 +140,18 @@ point: (0, 0) "O" above-left
 point: (1, -3) "M" below-right
 :::
 
+Muốn thấy hệ số $a$ và $b$ ảnh hưởng thế nào đến đồ thị, bạn hãy mở hình dưới đây và kéo hai thanh trượt. Kéo $a$: đường thẳng quay quanh điểm $B(0;b)$, dốc lên khi $a>0$, dốc xuống khi $a<0$. Kéo $b$: đường thẳng trượt lên xuống mà vẫn giữ nguyên độ dốc.
+
+:::graph Đồ thị $y=ax+b$ khi thay đổi $a$ và $b$
+alt: Đường thẳng y = ax + b trên hệ trục Oxy, có hai thanh trượt a và b; điểm B là giao điểm với trục tung.
+x: -5..5
+y: -6..6
+slider: a = 2 ; -4..4 ; 0.5
+slider: b = 1 ; -5..5 ; 0.5
+plot: a*x + b
+point: (0, b) "B" left
+:::
+
 Trong đời sống, các đại lượng thường có giới hạn: thời gian không thể âm, lượng nước trong bể cũng không thể âm. Vì thế đôi khi ta chỉ dùng một phần của đường thẳng. Ví dụ sau cho thấy điều đó.
 
 :::example Bể nước đang được xả

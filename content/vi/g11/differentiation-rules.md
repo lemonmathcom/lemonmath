@@ -162,6 +162,34 @@ label: (0.2, 5.5) "s(t)"
 - **Nhầm đạo hàm của hàm mũ với luỹ thừa.** Sai: $\left(2^x\right)'=x\cdot2^{x-1}$. Lí do sai: $2^x$ có cơ số cố định, số mũ thay đổi, không phải luỹ thừa của $x$. Đúng: $\left(2^x\right)'=2^x\ln2$.
 :::
 
+Đến lượt bạn. Gõ đáp án vào ô rồi bấm **Kiểm tra**. Trang chấm theo giá trị, nên mọi cách viết bằng nhau đều được tính là đúng; bấm **Bàn phím toán** nếu muốn gõ phân số, luỹ thừa như viết trên giấy.
+
+:::answer Đạo hàm của đa thức
+Tính đạo hàm của hàm số $y=x^3-2x^2+5x-7$.
+::key 3x^2 - 4x + 5
+::solution
+Đạo hàm từng hạng tử: $(x^3)'=3x^2$, $(2x^2)'=2\cdot2x=4x$, $(5x)'=5$ và đạo hàm của hằng số $7$ bằng $0$. Vậy
+$$y'=3x^2-4x+5.$$
+:::
+
+:::answer Đạo hàm của một tích
+Tính đạo hàm của hàm số $y=(2x+1)(x^2-3)$.
+::key 6x^2 + 2x - 6
+::simplest
+::solution
+Đặt $u=2x+1$ và $v=x^2-3$, ta có $u'=2$ và $v'=2x$. Theo quy tắc đạo hàm của một tích $(uv)'=u'v+uv'$:
+$$y'=2(x^2-3)+(2x+1)\cdot2x=2x^2-6+4x^2+2x=6x^2+2x-6.$$
+:::
+
+:::answer Đạo hàm của một thương
+Tính đạo hàm của hàm số $y=\dfrac{x+2}{x-1}$ (với $x\neq1$).
+::key -3/(x - 1)^2
+::simplest
+::solution
+Đặt $u=x+2$ và $v=x-1$, ta có $u'=1$ và $v'=1$. Theo quy tắc đạo hàm của một thương $\left(\dfrac uv\right)'=\dfrac{u'v-uv'}{v^2}$:
+$$y'=\frac{1\cdot(x-1)-(x+2)\cdot1}{(x-1)^2}=\frac{x-1-x-2}{(x-1)^2}=\frac{-3}{(x-1)^2}.$$
+:::
+
 **Kết nối.** Các quy tắc này dựa trên [định nghĩa đạo hàm](lesson:derivative-definition) và dùng được ngay cho [hàm số mũ và lôgarit](lesson:exp-log-functions). Bài [đạo hàm cấp hai](lesson:second-derivative) sẽ lấy đạo hàm của chính đạo hàm, như gia tốc là đạo hàm của vận tốc. Trong thực tế, các quy tắc này cho ta tốc độ thay đổi của quãng đường, số lượng vi khuẩn hay lợi nhuận mà không phải lập giới hạn mỗi lần.
 
 ## Thuật ngữ

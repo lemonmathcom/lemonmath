@@ -107,6 +107,51 @@ with sync_playwright() as p:
     check(page.locator('.gc-f').nth(0).input_value() == '0,5x + 1', 'formulas kept after reload')
     shot(page, 'graphing-calculator')
 
+    print('Graph Paper Generator')
+    page.goto(BASE + '/vi/tien-ich/giay-ke-o-he-truc/'); page.wait_for_selector('#gp-out svg', timeout=15000)
+    check(page.locator('#gp-out svg line').count() > 50, 'square grid preview: %d lines' % page.locator('#gp-out svg line').count())
+    page.select_option('#gp-kind', 'axes'); page.select_option('#gp-per', '4'); page.fill('#gp-xmin', '-5'); page.fill('#gp-xmax', '5'); page.wait_for_timeout(300)
+    check(page.locator('#gp-out svg path').count() == 8 and page.locator('#gp-out svg text', has_text='O').count() == 4, 'four Oxy grids with arrows on one page')
+    check(page.locator('#gp-rings').is_hidden() and page.locator('#gp-xmin').is_visible(), 'only the settings of the chosen paper are shown')
+    page.fill('#gp-title', 'Bài tập vẽ đồ thị'); page.check('#gp-header'); page.wait_for_timeout(200)
+    with page.expect_download() as d5: page.locator('#gp-pdf').click()
+    pdfb = open(d5.value.path(), 'rb').read()
+    check(pdfb[:8] == b'%PDF-1.4' and b'/DCTDecode' in pdfb and pdfb.rstrip().endswith(b'%%EOF'), 'PDF with the Vietnamese title as a picture (%d bytes, %s)' % (len(pdfb), d5.value.suggested_filename))
+    with page.expect_download() as d6: page.locator('#gp-svg').click()
+    check('Bài tập vẽ đồ thị' in open(d6.value.path(), encoding='utf8').read(), 'SVG download')
+    with page.expect_download() as d7: page.locator('#gp-png').click()
+    pngb = open(d7.value.path(), 'rb').read()
+    check(pngb[:4] == b'\x89PNG' and len(pngb) > 20000, 'PNG download (%d bytes)' % len(pngb))
+    page.select_option('#gp-kind', 'unit'); page.select_option('#gp-rad', '1'); page.wait_for_timeout(200)
+    labs = page.evaluate("() => [...document.querySelectorAll('#gp-out svg text')].map((t) => t.textContent)")
+    check(labs.count('π/6') == labs.count('O') == 4 and '11π/6' in labs and '3π/2' in labs, 'unit circle in radians')
+    page.reload(); page.wait_for_selector('#gp-out svg', timeout=15000)
+    check(page.locator('#gp-kind').input_value() == 'unit' and page.locator('#gp-title').input_value() == 'Bài tập vẽ đồ thị', 'settings kept after reload')
+    for kind in ['oli', 'iso', 'polar']:
+        page.select_option('#gp-kind', kind); page.wait_for_timeout(200); shot(page, 'gp-' + kind, False)
+    page.select_option('#gp-kind', 'axes'); page.wait_for_timeout(200); shot(page, 'graph-paper')
+    page.evaluate("() => localStorage.clear()")
+
+    print('Fraction Calculator')
+    page.goto(BASE + '/vi/tien-ich/may-tinh-phan-so/'); page.wait_for_selector('#fc-ans .katex', timeout=15000)
+    ann = lambda: page.evaluate("() => { const a = document.querySelector('#fc-ans annotation'); return a ? a.textContent : ''; }")
+    page.fill('#fc-a', '5/6'); page.select_option('#fc-op', '+'); page.fill('#fc-b', '1/4'); page.wait_for_timeout(500)
+    check(ann() == '\\dfrac{13}{12}', '5/6 + 1/4 = 13/12 (' + ann() + ')')
+    steps = page.locator('#fc-steps > li').count()
+    check(steps >= 4 and 'BCNN' in page.locator('#fc-steps').inner_text(), 'step-by-step solution with the common denominator (%d steps)' % steps)
+    check(page.locator('#fc-pics figure').count() == 3 and page.locator('#fc-pics .fc-pie').count() == 4, 'circle pictures of 5/6, 1/4 and 13/12')
+    page.locator('#fc-pk button[data-p="bar"]').click(); page.wait_for_timeout(200)
+    check(page.locator('#fc-pics .fc-bar').count() == 4, 'bar pictures')
+    page.fill('#fc-b', '1/0'); page.wait_for_timeout(500)
+    check('khác 0' in page.locator('#fc-err').inner_text(), 'denominator 0 is refused kindly')
+    page.locator('.fc-modes button[data-m="decimal"]').click(); page.fill('#fc-a', '0,8(3)'); page.wait_for_timeout(500)
+    check(ann() == '\\dfrac{5}{6}', 'recurring decimal 0,8(3) = 5/6')
+    page.locator('.fc-modes button[data-m="compare"]').click(); page.locator('.fc-exb').nth(1).click(); page.wait_for_timeout(300)
+    check('<' in ann(), 'compare example: ' + ann())
+    page.reload(); page.wait_for_selector('#fc-ans .katex', timeout=15000)
+    check(page.locator('.fc-modes button[data-m="compare"]').get_attribute('aria-pressed') == 'true', 'mode kept after reload')
+    shot(page, 'fraction-calculator')
+
     print('Equation Editor')
     page.goto(BASE + '/vi/tien-ich/soan-cong-thuc-toan/')
     page.wait_for_selector('math-field', timeout=20000)
@@ -161,10 +206,32 @@ with sync_playwright() as p:
     page.emulate_media(media='screen')
     b.screenshot(path=os.path.join(SHOTS, 'answer-box.png')) if SHOTS else None
 
+    print('More lessons with sliders and Check yourself')
+    for path, n in [('/vi/lop-8/g8-linear-equations-functions/linear-functions-graphs/', 2), ('/vi/lop-11/trig-functions/trig-function-graphs/', 2), ('/vi/lop-11/exp-log/exp-log-functions/', 1),
+                    ('/vi/lop-12/derivative-applications/monotonicity-extrema/', 1), ('/vi/lop-12/derivative-applications/asymptotes/', 2)]:
+        page.goto(BASE + path)
+        fig = page.locator('figure[data-graph*="slider"]').first
+        fig.scroll_into_view_if_needed(); fig.locator('.lmg-btn').click()
+        page.wait_for_selector('.lmg-live .lmg-board svg', timeout=15000); page.wait_for_timeout(300)
+        rng = fig.locator('.lmg-sliders input[type=range]')
+        before_d = fig.evaluate("(f) => [...f.querySelectorAll('.lmg-board svg path')].map((p) => p.getAttribute('d')).join('|')")
+        rng.first.focus(); page.keyboard.press('ArrowRight'); page.keyboard.press('ArrowRight'); page.wait_for_timeout(300)
+        after_d = fig.evaluate("(f) => [...f.querySelectorAll('.lmg-board svg path')].map((p) => p.getAttribute('d')).join('|')")
+        check(rng.count() == n and before_d != after_d, path.split('/')[-2] + ': %d slider(s), the curve moves' % rng.count())
+    def answer2(box, text):
+        box.locator('.an-input').fill(text); box.locator('.an-check').click(); page.wait_for_timeout(120)
+        return box.locator('.an-msg').get_attribute('class').replace('an-msg', '').strip()
+    page.goto(BASE + '/vi/lop-11/derivatives/differentiation-rules/')
+    bx = page.locator('.box-answer')
+    if bx.count() == 3:
+        got = [answer2(bx.nth(0), '3x^2 - 4x + 5'), answer2(bx.nth(0), '3x^2 - 4x'), answer2(bx.nth(1), '2(x^2-3)+(2x+1)*2x'), answer2(bx.nth(1), '6x^2+2x-6'), answer2(bx.nth(2), '-3/(x-1)^2')]
+        check(got == ['ok', 'no', 'half', 'ok', 'ok'], 'derivatives: right, wrong, not yet simplified, right, right (' + ', '.join(got) + ')')
+    else: check(False, 'derivative lesson has 3 Check yourself boxes (%d)' % bx.count())
+
     print('Phone')
     ph = br.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, is_mobile=True, has_touch=True).new_page()
     ph.on('pageerror', lambda e: errors.append(str(e)))
-    for path, name in [('/vi/tien-ich/ve-do-thi-ham-so/', 'gc-phone'), ('/vi/tien-ich/soan-cong-thuc-toan/', 'ee-phone'), ('/vi/lop-8/g8-algebraic-fractions/intro-algebraic-fractions/', None)]:
+    for path, name in [('/vi/tien-ich/may-tinh-phan-so/', 'fc-phone'), ('/vi/tien-ich/giay-ke-o-he-truc/', 'gp-phone'), ('/vi/tien-ich/ve-do-thi-ham-so/', 'gc-phone'), ('/vi/tien-ich/soan-cong-thuc-toan/', 'ee-phone'), ('/vi/lop-8/g8-algebraic-fractions/intro-algebraic-fractions/', None)]:
         ph.goto(BASE + path); ph.wait_for_timeout(2500)
         w = ph.evaluate('document.documentElement.scrollWidth')
         check(w <= 392, path + ': no sideways scrolling (%d px)' % w)

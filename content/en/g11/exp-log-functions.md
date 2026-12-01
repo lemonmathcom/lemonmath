@@ -51,6 +51,18 @@ label: (2.1, 6) "y = 2^x"
 label: (-2.9, 6) "y = (1/2)^x"
 :::
 
+Drag the slider to change the base $a$ of $y=a^x$. The graph always passes through $A(0, 1)$ and $B(1, a)$; it rises when $a>1$, falls when $0<a<1$, and becomes the flat line $y=1$ exactly when $a=1$ (which is why the base must not be $1$).
+
+:::graph The graph of $y=a^x$ as the base $a$ changes
+alt: The exponential graph y = a^x with a slider for a from 0.2 to 4; the points A(0, 1) and B(1, a) are always on it.
+x: -3..3
+y: -1..8
+slider: a = 2 ; 0.2..4 ; 0.1
+plot: a^x
+point: (0, 1) "A" left
+point: (1, a) "B" right
+:::
+
 **Why is this true?** When $a>1$, each time $x$ increases by $1$ the value $a^x$ is multiplied by $a>1$, so it grows. When $0<a<1$, each multiplication by $a<1$ makes the value smaller. The value $a^x$ is never $0$ or negative, but it gets as close to $0$ as we like as $x$ moves in the "shrinking" direction, so the $x$-axis is a horizontal asymptote. The exponential function to base $e$ is $y=e^x$; since $e\approx2.718>1$, $y=e^x$ is increasing.
 
 ## The logarithmic function
