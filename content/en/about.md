@@ -21,7 +21,7 @@ Lemonmath does three things at once.
 
 **It helps parents walk beside their child.** You do not need to be good at maths. Every lesson has a printable self-study sheet, full solutions to compare with, and feedback after each test with a suggestion just for parents. The [page for parents](/parents/) shows how to support your child in 15 minutes a day.
 
-**It helps teachers guide.** The [Teachers' corner](/teachers/) lets you build tests with several versions from the question bank, run a live test for the whole class on the projector, set homework with a time window and analyse your class's scores. All of it is free.
+**It helps teachers guide.** The [For Maths Teachers](/teachers/) page lets you build tests with several versions from the question bank, run a live test for the whole class on the projector, set homework with a time window and analyse your class's scores. All of it is free.
 
 The learning belongs to the child. Parents are there to ask, encourage and keep the routine; teachers show the way. Lemonmath takes care of the rest.
 

@@ -100,7 +100,7 @@
     freeHide: 'Hình thức tự nguyện: bảng chỉ hiện em nào đã luyện tập, không hiện điểm từng em.', waitOpen: 'Bài chưa mở. Bảng sẽ có số liệu khi học sinh bắt đầu làm.', mins: 'phút',
     delAcc: 'Xóa tài khoản', delAccLead: 'Xóa tài khoản sẽ xóa luôn mọi lớp, danh sách học sinh, bài đã giao và bài làm. Gõ email của thầy cô để xác nhận.', delAccGo: 'Xóa vĩnh viễn', sureDelAcc: 'Thầy cô chắc chắn muốn xóa tài khoản?',
     gName: function (n) { return 'Lớp ' + n; }, loading: 'Đang tải…',
-    noAcc: 'Chỉ cần ra đề in giấy, hoặc cho cả lớp làm bài trực tiếp trên lớp? Không cần tài khoản:', noAccLink: 'tạo đề ngay ở Góc giáo viên →',
+    noAcc: 'Chỉ cần ra đề in giấy, hoặc cho cả lớp làm bài trực tiếp trên lớp? Không cần tài khoản:', noAccLink: 'tạo đề ngay ở trang Dành cho Giáo viên Toán →',
     // the test as a PDF (assets/paper.js)
     paperH: '📄 Đề bài đã giao', paperShow: '📄 Xem đề (PDF)', paperHide: 'Ẩn đề', paperLead: 'Đề và đáp án đúng như file PDF. Thầy cô đọc lại một lượt, tải PDF để lưu hoặc in cho em nào cần làm trên giấy.',
     paperShuf: ' Số câu ở đây trùng với số câu trên bảng kết quả; khi làm bài, mỗi em nhận câu và phương án A, B, C, D theo thứ tự trộn riêng.',
@@ -167,7 +167,7 @@
     freeHide: 'Optional practice: the board shows who has practised, not each child’s score.', waitOpen: 'Not open yet. The board fills in when students start.', mins: 'min',
     delAcc: 'Delete account', delAccLead: 'Deleting the account deletes every class, class list, assignment and all students’ work. Type your email to confirm.', delAccGo: 'Delete for good', sureDelAcc: 'Are you sure you want to delete the account?',
     gName: function (n) { return 'Grade ' + n; }, loading: 'Loading…',
-    noAcc: 'Just need a printed test, or a live test in class? No account needed:', noAccLink: 'make a test now in the Teachers’ corner →',
+    noAcc: 'Just need a printed test, or a live test in class? No account needed:', noAccLink: 'make a test now on the For Maths Teachers page →',
     paperH: '📄 The test you have set', paperShow: '📄 See the test (PDF)', paperHide: 'Hide the test', paperLead: 'The test and its answers, exactly as in the PDF. Read it through, then download the PDF to keep it or to print it for anyone who works on paper.',
     paperShuf: ' Question numbers here match the results board; each student gets the questions and the options A, B, C, D in their own shuffled order.',
     parts: ['PART I. Multiple choice', 'PART II. True or false', 'PART III. Short answer'], partNote: ['Choose one option for each question.', 'For each statement a), b), c), d), decide whether it is true or false.', 'Write your answer in the space.'],

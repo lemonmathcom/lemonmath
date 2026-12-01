@@ -1271,3 +1271,8 @@ a.off-miss { opacity: .45; }
 .tl-chips a { display: inline-flex; align-items: center; gap: 4px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); text-decoration: none; font-weight: 700; font-size: .93rem; }
 .tl-chips a:hover { background: var(--bg); }
 @media print { .tl-home, .tl-chips { display: none; } }
+/* the brand name hides until the full menu has room beside it (measured 25/11/2026: 1061–1160px overflowed) */
+@media (min-width: 1061px) and (max-width: 1240px) { .brand span { display: none; } }
+
+/* the line under the title of the For Maths Teachers page */
+.teach .teach-sub { margin: -.1em 0 .7em; color: var(--ink); font-size: 1.25rem; font-weight: 800; line-height: 1.4; }

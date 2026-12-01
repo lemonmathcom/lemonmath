@@ -1,5 +1,6 @@
 ---
-title: Teachers’ corner
+title: For Maths Teachers
+subtitle: A complete set of tools and resources to support your teaching
 description: Free tools for maths teachers. Build a test in several versions from our question bank, and analyse class scores with a short comment for every student.
 ---
 
