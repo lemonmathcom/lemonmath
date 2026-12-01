@@ -216,9 +216,11 @@
       return `<li><a href="${esc(item.links[lang])}">${esc(item.title[lang])}</a> ${labels}
         <span lang="vi">${esc(marker)} · ${esc(skill)}</span></li>`;
     }).join('');
-    const sourceLabel = sourceKind === 'worksheet' && T.sourceWorksheet
-      ? T.sourceWorksheet
-      : (sourceHref && T.sourceDocument) || T.source;
+    const sourceLabel = sourceKind === 'lesson' && T.sourceLesson
+      ? T.sourceLesson
+      : sourceKind === 'worksheet' && T.sourceWorksheet
+        ? T.sourceWorksheet
+        : (sourceHref && T.sourceDocument) || T.source;
     const origin = esc(originalSource || bank.papers[code]);
     const inGallery = selecting && !reviewing;
     const compact = inGallery || (reviewing && Boolean(dragHint));

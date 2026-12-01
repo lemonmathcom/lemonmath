@@ -572,7 +572,7 @@ function questionBankPage(lang, bank) {
     renderQuestionBank(lang, bank, relFile(d, 'assets/question-bank-data.json'), library,
       API_URL && API_URL + '/v1/worksheet-image');
   put(lang, d, alt, shell({
-    lang, dir: d, altDir: alt, title: seoTitle(Q.title), description: Q.lead(Object.keys(bank.papers).length), body, wide: true, level: 'middle', math: true,
+    lang, dir: d, altDir: alt, title: seoTitle(Q.title), description: Q.lead(bank.counts.papers, bank.counts.lessons), body, wide: true, level: 'middle', math: true,
     scripts: ['assets/katex/katex.min.js', 'assets/question-bank.js'], styles: ['assets/question-bank.css'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: libraryText[lang].nav, url: abs(libraryDir(lang)) }, { name: Q.title, url: abs(d) }])]
   }), isoDay(gitDate('tools/question-bank-sources.json')));
