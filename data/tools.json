@@ -684,8 +684,7 @@
       ],
       "deps": [
         "assets/katex/katex.min.js",
-        "assets/tools/math-practice-bank.js",
-        "assets/tools/exgen.js"
+        "assets/tools/math-practice-bank.js"
       ]
     },
     {

@@ -3,6 +3,8 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const practiceBank = require('../practice-bank.js');
+const selectQuestions = require('../../assets/tools/math-practice-bank.js');
+const { sampleIndexes } = require('../../assets/tools/core.js');
 
 const chapters = [{ t: 'Numbers', lessons: [{ i: 0, t: 'Fractions' }] }];
 const question = { y: 'mc', l: 0, q: '<p>Half</p>', o: ['0.1', '0.2', '0.5', '1'], k: 'C', e: 'Divide one by two.', v: 'TH' };
@@ -30,7 +32,7 @@ test('uses the extended topic mapping, with one identity for a duplicate across 
       { ...question, l: 1 },
       { ...question, l: 2 },
       { ...question, l: 2, q: 'Use the previous question.' },
-      { ...question, l: 2, q: 'Tenths' }
+      { ...question, l: 2, q: 'Tenths', g: 1 }
     ]]]
   };
   const index = practiceBank(base, extra, /previous/i);
@@ -40,4 +42,14 @@ test('uses the extended topic mapping, with one identity for a duplicate across 
   assert.deepEqual(decimals.items.map(({ file, at }) => [file, at]), [['0', 1], ['0', 3]]);
   assert.equal(fractions.items[0].id, decimals.items[0].id);
   assert.notEqual(decimals.items[0].id, decimals.items[1].id);
+  assert.equal(decimals.items[1].generated, true);
+  assert.equal(fractions.items[0].generated, undefined);
+});
+
+test('selects matching questions without repeats, using fresh generated questions to make up a shortfall', () => {
+  const pool = [{ id: 1, generated: true }, { id: 2 }, { id: 3 }, { id: 4, generated: true }, { id: 5 }];
+  const draw = (count, previous = []) => selectQuestions(pool, count, new Set(previous), sampleIndexes).map((item) => item.id);
+  assert.ok(draw(3).every((id) => [2, 3, 5].includes(id)));
+  assert.deepEqual(draw(5, [3, 4]).map((id) => [2, 5].includes(id) ? 0 : id), [0, 0, 1, 3, 4]);
+  assert.equal(new Set(draw(5)).size, pool.length);
 });

@@ -242,27 +242,44 @@ with sync_playwright() as p:
     page.evaluate("() => localStorage.clear()")
 
     print('Math Practice')
-    page.goto(BASE + '/vi/tien-ich/luyen-toan/'); page.wait_for_selector('#mp-q .katex', timeout=20000)
-    def solve():
-        return page.evaluate(r"""() => { const a = document.querySelector('#mp-q annotation').textContent.replace(/\\,/g, '').replace(/= \?/, '');
-          const m = /^(\d+) \+ (\d+)/.exec(a.trim()); return m ? String(+m[1] + +m[2]) : ''; }""")
-    ans = solve(); page.fill('#mp-in', ans); page.keyboard.press('Enter'); page.wait_for_timeout(200)
-    check(ans != '' and 'mp-ok' in page.locator('#mp-fb').get_attribute('class') and page.locator('#mp-r').inner_text() == '1', 'right answer marked right (' + ans + ')')
-    page.keyboard.press('Enter'); page.wait_for_timeout(200); page.fill('#mp-in', '100000'); page.keyboard.press('Enter'); page.wait_for_timeout(200)
-    check('mp-no' in page.locator('#mp-fb').get_attribute('class') and page.locator('#mp-fb .mp-steps li').count() >= 1 and page.locator('#mp-w').inner_text() == '1', 'wrong answer: answer, usual slip and working shown')
-    page.locator('#mp-next').click(); page.fill('#mp-in', 'abc'); page.locator('#mp-check').click(); page.wait_for_timeout(150)
-    check('mp-warn' in page.locator('#mp-fb').get_attribute('class'), 'unreadable answer: a kind note, not marked wrong')
-    page.locator('.mp-mode[data-m="learn"]').click(); page.select_option('#mp-topic', 'frac'); page.wait_for_timeout(300)
-    page.fill('#mp-in', '999'); page.keyboard.press('Enter'); page.wait_for_timeout(200)
-    check('mp-retry' in page.locator('#mp-fb').get_attribute('class') and page.locator('#mp-hintbox').is_visible(), 'learning mode: a hint and a second try')
-    page.locator('.mp-mode[data-m="challenge"]').click(); page.wait_for_timeout(200)
-    check(page.locator('#mp-start').is_visible() and page.locator('#mp-hint').is_hidden(), 'challenge mode waits for Start, no hints')
-    page.locator('#mp-start').click(); page.wait_for_timeout(300)
-    check(page.locator('#mp-q .katex').count() >= 1 and ':' in page.locator('#mp-t').inner_text(), 'challenge running with a countdown')
-    page.reload(); page.wait_for_selector('.mp-mode', timeout=15000)
-    check(page.locator('.mp-mode[data-m="challenge"]').get_attribute('aria-pressed') == 'true' and page.locator('#mp-weak li').count() >= 0, 'mode kept after reload')
-    shot(page, 'math-practice')
-    page.evaluate("() => localStorage.clear()")
+    phone = br.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True)
+    practice = phone.new_page()
+    questions = [
+        {'y': 'mc', 'q': '<p>Câu trong bài học</p>', 'o': ['1', '2', '3', '4'], 'k': 'B', 'e': '<p>Đáp số là 2.</p>'},
+        {'y': 'sa', 'q': '<p>Câu bổ sung</p>', 'k': '2,5', 'e': '<p>Đáp số là 2,5.</p>'},
+        {'y': 'sa', 'q': '<p>Khác mức độ</p>', 'k': '4', 'e': '<p>Đáp số là 4.</p>'},
+    ]
+    refs = [
+        {'file': 'base', 'at': 0, 'level': 'NB', 'id': 0},
+        {'file': 'base', 'at': 1, 'level': 'NB', 'id': 1, 'generated': True},
+        {'file': 'base', 'at': 2, 'level': 'TH', 'id': 2, 'generated': True},
+    ]
+    practice.route('**/giao-vien/bank/practice/g1.json', lambda route: route.fulfill(json={
+        'sources': [], 'chapters': [{'title': 'Chương 1', 'lessons': [{'title': 'Phép cộng', 'items': refs}]}]
+    }))
+    practice.route('**/giao-vien/bank/g1.json', lambda route: route.fulfill(json={'items': questions}))
+    practice.goto(BASE + '/vi/tien-ich/luyen-toan/')
+    practice.wait_for_selector('#mpb-grade option[value="g1"]', state='attached')
+    practice.select_option('#mpb-grade', 'g1')
+    practice.select_option('#mpb-topic', '0-0')
+    practice.select_option('#mpb-level', 'NB')
+    practice.fill('#mpb-count', '2')
+    check(practice.get_by_role('button', name='Bài tự sinh').count() == 0, 'one practice form on mobile')
+    check('2 câu phù hợp' in practice.locator('#mpb-status').inner_text(), 'only matching questions are counted')
+    practice.tap('#mpb-start')
+    check('Câu trong bài học' in practice.locator('#mpb-question').inner_text(), 'uses the lesson question first')
+    practice.locator('input[name="mpb-pick"][value="B"]').check()
+    practice.tap('#mpb-next')
+    check('Câu bổ sung' in practice.locator('#mpb-question').inner_text(), 'fills the set with the matching generated question')
+    practice.fill('#mpb-answer', '2.50')
+    practice.tap('#mpb-submit')
+    check('10 / 10' in practice.locator('#mpb-score').inner_text(), 'marks both questions and accepts a decimal point')
+    for answer in practice.locator('.mpb-review').all():
+        if not answer.evaluate('item => item.open'):
+            answer.locator('summary').tap()
+        check(answer.locator('h4 + p').is_visible(), 'worked solution is available')
+    shot(practice, 'math-practice-mobile')
+    phone.close()
 
     print('Equation Editor')
     page.goto(BASE + '/vi/tien-ich/soan-cong-thuc-toan/')

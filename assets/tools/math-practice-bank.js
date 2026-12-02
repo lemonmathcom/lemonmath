@@ -5,6 +5,26 @@
   const levels = ['NB', 'TH', 'VD', 'VDC'];
   const maxCount = 30;
 
+  function selectQuestions(pool, count, previous, sampleIndexes) {
+    const tiers = [[], [], [], []];
+    for (const item of pool) {
+      const old = previous.has(item.id) ? 2 : 0;
+      tiers[old + Number(Boolean(item.generated))].push(item);
+    }
+    const selected = [];
+    for (const tier of tiers) {
+      if (selected.length === count) break;
+      const indexes = sampleIndexes(tier.length, count - selected.length);
+      selected.push(...indexes.map((i) => tier[i]));
+    }
+    return selected;
+  }
+
+  if (typeof module === 'object' && module.exports) {
+    module.exports = selectQuestions;
+    return;
+  }
+
   function numberAnswer(value) {
     const text = value.trim().replace(/−/g, '-').replace(',', '.');
     return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(text) ? Number(text) : NaN;
@@ -61,8 +81,8 @@
     panel.innerHTML = `
       <form class="tl-panel" id="mpb-setup" novalidate>
         <fieldset class="mpb-fields"><div class="mp-grid">
-          <label class="mp-f">${text.grade}<select id="mpb-grade" disabled><option value="">${text.pickGrade}</option></select></label>
-          <label class="mp-f">${text.topic}<select id="mpb-topic" disabled><option value="">${text.allTopics}</option></select></label>
+          <label class="mp-f mpb-grade-field">${text.grade}<select id="mpb-grade" disabled><option value="">${text.pickGrade}</option></select></label>
+          <label class="mp-f mpb-topic-field">${text.topic}<select id="mpb-topic" disabled><option value="">${text.allTopics}</option></select></label>
           <label class="mp-f">${text.level}<select id="mpb-level"><option value="">${text.allLevels}</option>
             ${levels.map((level, i) => '<option value="' + level + '">' + text.levels[i] + '</option>').join('')}</select></label>
           <label class="mp-f">${text.count}<input id="mpb-count" type="number" min="1" max="${maxCount}" step="1" inputmode="numeric" required></label>
@@ -190,7 +210,8 @@
       if (!index) return;
       const unique = new Map();
       for (const item of topics.get(topic.value)) {
-        if (!level.value || item.level === level.value) unique.set(item.id, item);
+      if (level.value && item.level !== level.value) continue;
+      if (!unique.has(item.id) || unique.get(item.id).generated) unique.set(item.id, item);
       }
       pool = Array.from(unique.values());
       const wanted = count.valueAsNumber;
@@ -206,9 +227,7 @@
       const selected = grade.value, wanted = count.valueAsNumber;
       const config = { grade: selected, topic: topic.value, level: level.value, count: wanted };
       const source = index.sources;
-      const fresh = pool.filter((item) => !previous.has(selected + '/' + item.id));
-      const candidates = fresh.length >= wanted ? fresh : pool;
-      const refs = sampleIndexes(candidates.length, wanted).map((i) => candidates[i]);
+      const refs = selectQuestions(pool, wanted, settings.grade === selected ? previous : new Set(), sampleIndexes);
       const formFields = setup.querySelector('fieldset');
       formFields.disabled = start.disabled = true;
       retry.hidden = true;
@@ -230,8 +249,8 @@
           return button;
         }));
         showQuestion(0);
-        previous = new Set(refs.map((item) => selected + '/' + item.id));
-        ctx.store.set('bank-settings', config);
+        previous = new Set(refs.map((item) => item.id));
+        ctx.store.set('bank-settings', Object.assign(settings, config));
         setup.hidden = result.hidden = true;
         work.hidden = false;
         focusQuestion();
@@ -378,4 +397,4 @@
     $('more').onclick = () => { showSetup(); startSet(); };
     loadGrades();
   };
-})(window);
+})(typeof window !== 'undefined' ? window : null);

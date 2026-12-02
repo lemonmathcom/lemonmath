@@ -31,7 +31,7 @@ function practiceBank(base, extra, needsContext) {
       const tags = Array.isArray(item.v) ? item.v : [item.v];
       const level = LEVELS.findLast((tag) => tags.includes(tag)) || '';
       if (!topicItems.has(lesson)) topicItems.set(lesson, []);
-      topicItems.get(lesson).push({ file, at, level, key });
+      topicItems.get(lesson).push({ file, at, level, key, generated: item.g === 1 });
     });
   }
 
@@ -48,9 +48,11 @@ function practiceBank(base, extra, needsContext) {
       title: ch.t,
       lessons: ch.lessons.filter((ls) => topicItems.has(ls.i)).map((ls) => ({
         title: ls.t,
-        items: topicItems.get(ls.i).map(({ file, at, level, key }) => {
+        items: topicItems.get(ls.i).map(({ file, at, level, key, generated }) => {
           if (!ids.has(key)) ids.set(key, ids.size);
-          return { file, at, level, id: ids.get(key) };
+          const ref = { file, at, level, id: ids.get(key) };
+          if (generated) ref.generated = true;
+          return ref;
         })
       }))
     })).filter((ch) => ch.lessons.length)
