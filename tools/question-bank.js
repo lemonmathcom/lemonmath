@@ -8,6 +8,7 @@ const { esc, LEVELS, parseQuiz, render, optCols } = require('./render.js');
 const { mascot } = require('./art.js');
 const { browserQrcode } = require('./browser-qrcode.js');
 const library = require('../data/library.json');
+const { onlineWorksheets, onlineWorksheetUrl } = require('./library.js');
 const sources = require('./question-bank-sources.json');
 const review = require('./question-bank-review.json');
 const practicalWorksheets = require('./question-bank-practical-worksheets.json');
@@ -291,8 +292,8 @@ const tex = {
   }
 };
 
-function markup(value, code) {
-  const html = render(value, { marked, katex: tex, lang: 'vi', paper: true,
+function markup(value, code, mathRenderer = tex) {
+  const html = render(value, { marked, katex: mathRenderer, lang: 'vi', paper: true,
     warn: (message) => { throw new Error(code + ' ' + message); }
   }).html.replace(/src="hinh\/([^"]+)"/g, (_, file) => {
     if (!/^[a-zA-Z0-9-]+\.(png|jpe?g|webp)$/.test(file)) throw new Error(`Tên hình không hợp lệ ${code}/${file}`);
@@ -304,9 +305,9 @@ function markup(value, code) {
   return html;
 }
 
-function optionMarkup(value, code) {
+function optionMarkup(value, code, mathRenderer) {
   // A bare option such as "500." is a number with punctuation, which Markdown reads as an empty list.
-  return markup(value.replace(/^(\s*\d+)([.)])(?=\s*$)/, '$1\\$2'), code);
+  return markup(value.replace(/^(\s*\d+)([.)])(?=\s*$)/, '$1\\$2'), code, mathRenderer);
 }
 
 function parseLabels(source) {
@@ -493,7 +494,7 @@ function practicalQuestions(exams, libraryByCode) {
   });
 }
 
-function sourceQuestions({ documents, questions }, sourceKind) {
+function sourceQuestions({ documents, questions }, sourceKind, mathRenderer) {
   const used = new Set();
   return questions.map((entry) => {
     const { code, type, title, anchor, prompt, options, answer, solution, lesson, skill, levels, originalSource } = entry;
@@ -502,7 +503,7 @@ function sourceQuestions({ documents, questions }, sourceKind) {
     const expectedOptions = type === 'mc' || type === 'tf' ? 4 : 0;
     const root = 'https://tai-lieu.lemonmath.com/';
     const gradeDir = source && 'lop-' + String(source.grade).padStart(2, '0') + '/';
-    const sourcePath = sourceKind === 'archive'
+    const sourcePath = source?.worksheet ? onlineWorksheetUrl('vi', source.worksheet) : sourceKind === 'archive'
       ? root + 'kho-de-thi/nguon-ngan-hang/' + gradeDir + code + '/de-goc.docx'
       : root + 'tai-lieu/' + gradeDir + 'phieu-bai-tap/2025-2026/' + code + '/lemonmath_L' + source?.grade + '_' + code + '_de.pdf';
     if (!source?.title?.trim() || !/^[a-z2-7]{6}$/.test(code) || source.href !== sourcePath ||
@@ -520,11 +521,34 @@ function sourceQuestions({ documents, questions }, sourceKind) {
       : answer;
     return {
       code, grade: source.grade, type, title, anchor, tags: [{ marker: title, lesson, skill, levels }],
-      prompt: markup(prompt, code), options: options.map((option) => optionMarkup(option, code)),
-      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, code) : undefined,
-      explanation: markup(solution, code), sourceHref: source.href, sourceKind, originalSource
+      prompt: markup(prompt, code, mathRenderer), options: options.map((option) => optionMarkup(option, code, mathRenderer)),
+      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, code, mathRenderer) : undefined,
+      explanation: markup(solution, code, mathRenderer), sourceHref: source.href + (source.worksheet ? '#' + anchor : ''), sourceKind, originalSource
     };
   });
+}
+
+function onlineWorksheetBank(sheet) {
+  const code = sheet.ma;
+  return {
+    documents: { [code]: { grade: sheet.lop, title: sheet.tieu_de, href: onlineWorksheetUrl('vi', sheet), worksheet: sheet } },
+    questions: sheet.questions.map((question, index) => ({
+      ...question, code, title: 'Câu ' + (index + 1), anchor: 'cau-' + (index + 1), originalSource: sheet.nguon
+    }))
+  };
+}
+
+function renderOnlineWorksheet(sheet) {
+  const questions = sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex'));
+  const types = { mc: 'Trắc nghiệm', tf: 'Đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' };
+  return `<div class="prose" lang="vi">
+    <p>Biên soạn và lời giải của Lemonmath. ${esc(sheet.nguon)}</p>
+    <h2>Đề bài</h2>
+    ${questions.map((q) => `<section aria-labelledby="${q.anchor}"><h3 id="${q.anchor}">${q.title} · ${types[q.type]}</h3>
+      ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}
+    <h2 id="loi-giai">Đáp án và lời giải</h2>
+    ${questions.map((q) => `<section><h3>${q.title}</h3><div><strong>Đáp án</strong> ${q.answerHtml || esc(q.answers[0])}</div>${q.explanation}</section>`).join('')}
+  </div>`;
 }
 
 function supplementQuestions(libraryByCode) {
@@ -694,15 +718,17 @@ function buildQuestionBank(grades) {
     }
   }
   const exams = sources.flatMap((source) => paperQuestions(source, papers[source.code]));
-  const libraryByCode = new Map(library.map((row) => [row.ma, row]));
+  const libraryByCode = new Map([...library, ...onlineWorksheets].map((row) => [row.ma, row]));
   const fromLessons = lessonQuestions(grades);
   const fromLemonmath = lemonmathQuestions(grades);
+  const online = onlineWorksheets.map(onlineWorksheetBank);
   const fromGenerator = generatedQuestions(grades);
   Object.assign(fromLessons.titles, fromLemonmath.titles, fromGenerator.titles);
   const questions = [...practicalQuestions(exams, libraryByCode), ...challengeQuestions(libraryByCode),
     ...exams, ...reviewQuestions(exams, libraryByCode),
     ...sourceQuestions(archive, 'archive'), ...sourceQuestions(package1300, 'worksheet'),
-    ...supplementQuestions(libraryByCode), ...fromLessons.questions, ...fromLemonmath.questions, ...fromGenerator.questions]
+    ...supplementQuestions(libraryByCode), ...online.flatMap((bank) => sourceQuestions(bank, 'worksheet')),
+    ...fromLessons.questions, ...fromLemonmath.questions, ...fromGenerator.questions]
     .sort((a, b) => a.grade - b.grade);
   const lessons = {};
   for (const question of questions) {
@@ -1040,4 +1066,4 @@ function teacherBankItems(bank, fixed) {
   return { byLesson, skipped };
 }
 
-module.exports = { questionBankDir, questionBankText, buildQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems };
+module.exports = { questionBankDir, questionBankText, buildQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };

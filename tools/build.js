@@ -26,8 +26,8 @@ const { render, esc, parseQuiz, optCols } = require('./render.js');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
-const { libraryDir, libraryText, renderLibrary } = require('./library.js');
-const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems } = require('./question-bank.js');
+const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir } = require('./library.js');
+const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const { slim, addScripts } = require('./slim-math.js');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -578,6 +578,19 @@ function libraryPage(lang) {
     scripts: ['assets/library.js'], styles: ['assets/library.css'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: L.nav, url: abs(d) }])]
   }), isoDay(gitDate('data/library.json')));
+}
+
+function onlineWorksheetPage(lang, sheet) {
+  const d = onlineWorksheetDir(lang, sheet), alt = onlineWorksheetDir(other(lang), sheet);
+  const library = relDir(d, libraryDir(lang));
+  const title = sheet.tieu_de;
+  const description = lang === 'vi' ? `Phiếu luyện Toán lớp ${sheet.lop} có đáp án và lời giải.`
+    : `Vietnamese grade ${sheet.lop} maths worksheet with answers and solutions.`;
+  const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${library}">${esc(libraryText[lang].nav)}</a></nav>
+    <header class="gradehead"><div><h1 lang="vi">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
+    ${pageActions(lang, d)}${renderOnlineWorksheet(sheet)}`;
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high' }),
+    isoDay(gitDate('data/library-online.json')));
 }
 
 function questionBankPage(lang, bank) {
@@ -1457,6 +1470,7 @@ async function main() {
   LANGS.forEach((lang) => {
     homePage(lang);
     libraryPage(lang);
+    onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet));
     questionBankPage(lang, questionBank);
     examsPage(lang, examsIntro[lang]);
     ['primary', 'middle', 'high'].forEach((l) => levelPage(lang, l));
