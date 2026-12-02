@@ -4554,5 +4554,81 @@
         "solution": "Đặt $u=b+c-a$, $v=a+c-b$, $w=a+b-c$, tất cả dương. Viết $P=(1/u+1/v)+2(1/u+1/w)+3(1/v+1/w)$. Dùng $1/x+1/y\\ge4/(x+y)$ cho ba cặp ta có $P\\ge2/c+4/b+6/a$. Điều kiện đầu cho $1/c+2/b=a$, nên $P\\ge2(a+3/a)\\ge4\\sqrt3$. Dấu bằng đạt khi $u=v=w$ và $a=\\sqrt3$, tức cả ba cạnh bằng $\\sqrt3$."
       }
     ]
+  },
+  {
+    "ma": "lmtqwz",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "toan-1-dem-so-so-sanh-cong-tru-qua-hinh",
+    "tieu_de": "Toán 1 · Đếm số, so sánh và cộng trừ qua hình",
+    "nguon": "Bài tập biên tập từ hình minh họa trong SGK Toán 1, các trang PDF 8, 29, 48 và 68. Đáp án được kiểm tra bằng cách đếm trực tiếp trên hình gốc.",
+    "sourcePath": "Lớp 01/SGK-toan-1.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g1/more-fewer-same",
+        "skill": "So sánh số lượng bằng ghép từng cặp",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": 1,
+        "prompt": "Ghép mỗi chiếc cốc với một chiếc thìa theo hình. Còn thừa gì?\n\n![Các cốc, thìa và các vạch nối từng cặp](/assets/img/dropbox/l1ocr-coc.png)",
+        "options": [
+          "Một chiếc cốc",
+          "Một chiếc thìa",
+          "Hai chiếc cốc",
+          "Hai chiếc thìa"
+        ],
+        "answer": "A",
+        "solution": "Có 5 cốc và 4 thìa. Ghép được 4 cặp, còn thừa 1 cốc."
+      },
+      {
+        "type": "sa",
+        "lesson": "g1/numbers-6-to-10",
+        "skill": "Đếm ô vuông trong một cột",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": 2,
+        "prompt": "Cột ngoài cùng bên phải có bao nhiêu ô vuông?\n\n![Các cột ô vuông xếp theo chiều cao tăng dần](/assets/img/dropbox/l1ocr-cot.png)",
+        "options": [],
+        "answer": "6",
+        "solution": "Đếm lần lượt từ dưới lên trên được 6 ô vuông."
+      },
+      {
+        "type": "tl",
+        "lesson": "g1/addition-within-10",
+        "skill": "Viết phép cộng từ hai nhóm bóng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 3,
+        "prompt": "Hãy viết phép cộng để tìm tổng số bóng bay trong hai nhóm. Nói rõ mỗi số trong phép tính chỉ gì.\n\n![Hai nhóm bóng bay ở hai phía](/assets/img/dropbox/l1ocr-bong.png)",
+        "options": [],
+        "answer": "$1+2=3$.",
+        "solution": "Nhóm trái có 1 quả bóng, nhóm phải có 2 quả. Gộp hai nhóm được 3 quả, nên viết $1+2=3$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Đọc phép trừ từ hình gồm hai nhóm",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": 4,
+        "prompt": "Quan sát hai nhóm hình tam giác ở hai bên nét gạch chéo.\n\n![Các hình tam giác ở hai bên nét gạch chéo](/assets/img/dropbox/l1ocr-hinh.png)",
+        "options": [
+          "Bên trái có 5 hình tam giác.",
+          "Bên phải có 2 hình tam giác.",
+          "Bỏ hình bên phải thì còn lại 5 hình.",
+          "Hai bên có số hình bằng nhau."
+        ],
+        "answer": "TFTF",
+        "solution": "Có 5 tam giác ở bên trái và 1 ở bên phải. Có tất cả 6 hình. Bớt 1 từ 6 thì còn 5. Bên trái nhiều hơn bên phải 4 hình."
+      }
+    ]
   }
 ]
