@@ -1067,6 +1067,80 @@ a.off-miss { opacity: .45; }
 .hw-wait { font-weight: 800; font-size: 1.1rem; }
 .hw-note { margin: 0 0 12px; padding: 8px 12px; border-radius: 10px; background: var(--surface2); font-size: .93rem; }
 .hw-sv { font-size: .82rem; color: var(--muted); white-space: nowrap; }
+
+/* The student's worksheet, from the start of an assignment through hand-in. */
+:root.hw-focus {
+  color-scheme: light dark;
+  --bg: light-dark(#F7F5EF, #20201E);
+  --surface: light-dark(#FFFEFA, #292927);
+  --surface2: light-dark(#EEEBE2, #30302D);
+  --ink: light-dark(#252422, #F2F0E9);
+  --muted: light-dark(#5E5A52, #BDBAB1);
+  --line: light-dark(#D5D1C7, #4D4C46);
+  --hw-edge: light-dark(#857F72, #918F86);
+  --lvl: var(--ink);
+  --lemon: var(--ink);
+  --lemon-ink: var(--bg);
+  --link: var(--ink);
+  scroll-behavior: auto;
+  scroll-padding-top: 6rem;
+}
+:root.hw-focus[data-theme="light"] { color-scheme: light; }
+:root.hw-focus[data-theme="dark"] { color-scheme: dark; }
+.hw-focus :is(.slogan-bar, .topbar, .sidebar, .scrim, .spread, .footer, .to-top, .install-bar, .langbar) { display: none; }
+.hw-focus .main { padding: clamp(20px, 5vw, 52px) clamp(16px, 5vw, 28px) 48px; }
+.hw-focus .page { max-width: 720px; }
+.hw-focus #hw-title {
+  margin: 0 0 .8em;
+  font: 700 clamp(1.65rem, 4vw, 2.25rem)/1.25 Georgia, "Times New Roman", serif;
+}
+.hw-focus #hw-title:focus { outline: none; }
+.hw-focus .jn-bar {
+  top: 0; flex-wrap: wrap; gap: 4px 14px;
+  margin: 0 0 16px; padding: 10px 0;
+  border: 0; border-block: 1px solid var(--line); border-radius: 0;
+  background: var(--bg); color: var(--ink);
+  font-size: .92rem; line-height: 1.35;
+}
+.hw-focus .jn-who { white-space: normal; }
+.hw-focus .jn-clock { font: 700 1rem/1.35 var(--font); font-variant-numeric: tabular-nums; }
+.hw-focus .jn-clock.low { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.hw-focus .jn-n { color: var(--muted); white-space: nowrap; }
+.hw-focus .jn-clock:empty { display: none; }
+.hw-focus .hw-sv:empty { position: absolute; }
+.hw-focus .hw-note { padding: 0; background: none; color: var(--muted); line-height: 1.5; }
+.hw-focus #hw-away:not(:empty) { margin-top: .35em; color: var(--ink); font-weight: 700; }
+.hw-focus .jn-lost {
+  border: 1px solid var(--hw-edge); border-radius: 4px;
+  background: var(--surface2); color: var(--ink);
+}
+.hw-focus .jn-part { padding-top: .6em; color: var(--muted); font-size: 1rem; }
+.hw-focus .jn-q {
+  margin: 0; padding: 20px 0;
+  border: 0; border-bottom: 1px solid var(--line); border-radius: 0;
+  background: none;
+}
+.hw-focus .jn-stem { overflow-x: auto; }
+.hw-focus .jn-opts button > span { min-width: 0; overflow-x: auto; }
+.hw-focus .jn-st { padding: 6px 0; border: 0; border-radius: 0; }
+.hw-focus :is(.jn-opts button, .jn-st button, .jn-sa input) {
+  border-color: var(--hw-edge); border-radius: 4px; background: var(--surface); box-shadow: none;
+}
+.hw-focus .jn-sa input::placeholder { color: var(--muted); opacity: 1; }
+.hw-focus :is(.jn-opts button, .jn-st button)[aria-pressed="true"] {
+  border-color: var(--ink); background: var(--ink); color: var(--bg); box-shadow: none;
+}
+.hw-focus .jn-end { margin: 24px 0 0; text-align: right; }
+.hw-focus .jn-end .btn { min-height: 44px; border-radius: 4px; box-shadow: none; transition: none; transform: none; }
+@media (max-width: 520px) {
+  .hw-focus .jn-opts { grid-template-columns: 1fr; }
+  .hw-focus .jn-who { flex-basis: 100%; }
+  .hw-focus .jn-end .btn { width: 100%; justify-content: center; }
+}
+@media (forced-colors: active) {
+  .hw-focus :is(.jn-opts button, .jn-st button)[aria-pressed="true"] { border: 3px double Highlight; }
+}
+
 .hw-flag { padding: 8px 12px; border-radius: 10px; background: #FEF3C7; color: #78350F; font-weight: 700; }
 .hw-small { font-size: .9rem; color: var(--muted); }
 .hw-keyat { margin: 1em 0; padding: 12px 14px; border: 2px dashed var(--line); border-radius: 14px; }

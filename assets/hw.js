@@ -11,6 +11,7 @@
   'use strict';
   var d = document, vi = d.documentElement.lang === 'vi', app = d.getElementById('hw-app');
   if (!app) return;
+  var title = d.getElementById('hw-title'), pageTitle = title ? title.textContent : '';
   var API = (app.getAttribute('data-api') || '').replace(/\/+$/, ''), LS = 'lm-hw:';
   function $(s, r) { return (r || d).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); }
@@ -150,7 +151,7 @@
   if (m0) open(m0[1].toUpperCase()); else codeForm('');
 
   function codeForm(msg) {
-    view = 'code'; stopAll();
+    setView('code');
     app.innerHTML = '<form class="jn-form" id="hw-code"><label>' + T.code + '<input id="hw-c" maxlength="7" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="A2B3C4"></label><button class="btn" type="submit">' + T.open + '</button><p class="tool-msg" id="hw-msg" aria-live="polite">' + esc(msg) + '</p></form>';
     $('#hw-code').addEventListener('submit', function (e) {
       e.preventDefault();
@@ -198,7 +199,7 @@
   function tracksAway() { return isTest() || (info && info.track_away); }
   function lastStart() { return info.close_at - info.duration_min * 60e3; }
   function who(msg, mode) {
-    view = 'who'; stopAll();
+    setView('who');
     var closed = now() >= info.close_at, empty = !info.roster.length;
     mode = mode || (empty && info.self_join ? 'name' : 'list');
     if (mode === 'name') return nameForm(msg);
@@ -299,7 +300,14 @@
     if (st.pending || now() >= deadline) { lockAndSend(); return; }
     work();
   }
-  function stopAll() { clearInterval(tickT); clearTimeout(tickT); clearTimeout(syncT); clearTimeout(retryT); clearTimeout(beatT); app.onclick = null; app.oninput = null; }
+  function setView(next) {
+    clearInterval(tickT); clearTimeout(tickT); clearTimeout(syncT); clearTimeout(retryT); clearTimeout(beatT);
+    app.onclick = null; app.oninput = null;
+    view = next;
+    var focused = next === 'work' || next === 'pending';
+    d.documentElement.classList.toggle('hw-focus', focused);
+    if (title) title.textContent = (focused && info && info.title) || pageTitle;
+  }
   function has(it, a) { a = a == null ? '' : String(a); return it.y === 'tf' ? /[TF]/.test(a) : a.trim() !== ''; }
   function count() { return items.filter(function (it, i) { return has(it, A[i]); }).length; }
   function partHead(i) { var j = ['mc', 'tf', 'sa'].indexOf(items[i].y), mixed = items.some(function (it) { return it.y !== items[0].y; }); return mixed && (i === 0 || items[i - 1].y !== items[i].y) ? '<h2 class="jn-part">' + T.parts[j] + '</h2>' : ''; }
@@ -313,12 +321,13 @@
     if (left <= 0 && view === 'work') lockAndSend();
   }
   function work() {
-    view = 'work'; stopAll();
-    app.innerHTML = bar('<span id="jn-clock" class="jn-clock"></span><span id="jn-n" class="jn-n"></span><span id="hw-sv" class="hw-sv"></span>') +
+    setView('work');
+    app.innerHTML = bar('<span id="jn-clock" class="jn-clock"></span><span id="jn-n" class="jn-n"></span><span id="hw-sv" class="hw-sv" role="status"></span>') +
       '<p class="hw-note">' + (isTest() ? T.tNote : T.note) + '</p>' +
       (tracksAway() ? '<div class="hw-note">' + T.tAway + '<div id="hw-away" role="status"></div></div>' : '') +
       items.map(function (it, i) { return qHtml(it, i, A); }).join('') + '<p class="jn-end"><button type="button" class="btn" id="hw-submit">' + T.submit + '</button></p>';
     drawMath(app);
+    if (title) title.focus();
     var upd = function () { $('#jn-n').textContent = count() + '/' + items.length + ' ' + T.answered; };
     upd();
     bindAnswers(function () { upd(); st.answers = A; st.dirty = true; keep(); sv(''); clearTimeout(syncT); syncT = setTimeout(sync, 4000); });
@@ -337,7 +346,7 @@
         else if (it.y === 'tf') inner = '<div class="jn-tf">' + it.o.map(function (o, k) {
           return '<div class="jn-st" data-k="' + k + '"><div class="jn-stx"><b>' + 'abcd'[k] + ')</b> ' + safe(o) + '</div><div class="jn-stb"><button type="button" data-t="T" aria-pressed="' + (a.charAt(k) === 'T') + '">' + T.stT + '</button><button type="button" data-t="F" aria-pressed="' + (a.charAt(k) === 'F') + '">' + T.stF + '</button></div></div>';
         }).join('') + '</div>';
-        else inner = '<p class="jn-sa"><input type="text" inputmode="decimal" maxlength="20" autocomplete="off" placeholder="' + T.ph + '" value="' + esc(a) + '"></p>';
+        else inner = '<p class="jn-sa"><input type="text" inputmode="decimal" maxlength="20" autocomplete="off" aria-label="' + T.q + ' ' + (i + 1) + ': ' + T.ph + '" placeholder="' + T.ph + '" value="' + esc(a) + '"></p>';
         return partHead(i) + '<section class="jn-q" data-i="' + i + '"><div class="jn-stem"><b>' + T.q + ' ' + (i + 1) + '.</b> ' + safe(it.q) + '</div>' + inner + '</section>';
   }
   /* taps and typing on the questions; A is the answers object of the view (work, or practice after a homework) */
@@ -420,9 +429,8 @@
 
   /* ------------------------------------------------------------ 4. hand in (by the student, or when time runs out) */
   function lockAndSend() {
-    stopAll();
+    setView('pending');
     if (!st.pending) { st.pending = true; st.locked_at = Math.min(now(), deadline || now()); st.answers = A; keep(); }
-    view = 'pending';
     app.innerHTML = bar('<span class="jn-clock">' + (now() >= deadline ? T.timeUp : '') + '</span>') + '<div class="jn-wait"><p><b>' + esc(T.locked(fmtDT(st.locked_at, false))) + '</b></p><p class="hw-small">' + T.keepOpen + '</p></div>';
     api('POST', '/v1/hw/' + code + '/submit', { token: st.token, answers: st.answers || {}, locked_at: st.locked_at, away: st.away || 0 }).then(function (r) {
       if (view !== 'pending') return;
@@ -448,7 +456,7 @@
 
   /* ------------------------------------------------------------ 5. the result */
   function result() {
-    view = 'result'; stopAll();
+    setView('result');
     var r = st.result, tfw = function (c) { return c === 'T' ? T.stT : c === 'F' ? T.stF : T.none; };
     var test = isTest(), canPractise = !test && r.review && r.review.length, keyLater = !r.review && r.key_at, keyReady = keyLater && now() >= r.key_at;
     app.innerHTML = bar() + (r.auto ? '<p class="hw-flag">' + T.auto + '</p>' : '') + (r.late ? '<p class="hw-flag">' + T.late + '</p>' : '') + '<h2 id="hw-res">' + T.result + '</h2>' +
@@ -479,7 +487,7 @@
 
   /* Homework only: answer the same questions again on this device, checked here, never sent or scored. */
   function practice() {
-    view = 'practice'; stopAll();
+    setView('practice');
     var rv = st.result.review; items = rv; A = {};
     app.innerHTML = bar('<span id="jn-n" class="jn-n"></span>') + '<p class="hw-note">' + T.pNote + '</p>' + rv.map(function (it, i) { return qHtml(it, i, A); }).join('') +
       '<p class="jn-end"><button type="button" class="btn" id="hw-pcheck">' + T.pCheck + '</button> <button type="button" class="btn btn-outline" id="hw-pback">' + T.pBack + '</button></p><p class="hw-pscore" id="hw-pscore" aria-live="polite"></p>';

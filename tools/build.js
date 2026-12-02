@@ -958,7 +958,7 @@ function classroomPage(lang) {
 /* Homework set in My classes, done on the students' phones (assets/hw.js). */
 function homeworkPage(lang) {
   const T = UI[lang], d = homeworkDir(lang), alt = homeworkDir(other(lang));
-  const body = '<article class="lesson about join"><h1>' + esc(T.hwTitle) + '</h1>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
+  const body = '<article class="lesson about join"><h1 id="hw-title" tabindex="-1">' + esc(T.hwTitle) + '</h1>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     '<div id="hw-app" data-api="' + esc(API_URL) + '" data-home="' + relDir(d, homeDir(lang)) + '" hidden></div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.hwTitle + ' | ' + site.name, description: T.hwDesc, body, math: true, noindex: true, scripts: ['assets/katex/katex.min.js', 'assets/hw.js'] }), null, true);
 }
