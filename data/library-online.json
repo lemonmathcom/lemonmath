@@ -2227,8 +2227,8 @@
     "loai": "de-luyen",
     "phut": 90,
     "slug": "thi-thu-tot-nghiep-toan-2026-gia-lai-0101",
-    "tieu_de": "Tuyển chọn đề thi thử tốt nghiệp THPT Toán 2026 · Gia Lai · Mã 0101",
-    "nguon": "Sở GD&ĐT tỉnh Gia Lai, kỳ thi thử trước kỳ thi tốt nghiệp THPT 2026. Bản số hóa giữ số thứ tự theo đề gốc và đối chiếu đáp án theo cột 0101. Câu III.5 tiếp tục được kiểm tra từ hình gốc.",
+    "tieu_de": "Đề thi thử tốt nghiệp THPT Toán 2026 · Gia Lai · Mã 0101",
+    "nguon": "Sở GD&ĐT tỉnh Gia Lai, kỳ thi thử trước kỳ thi tốt nghiệp THPT 2026. Số thứ tự lấy theo đề gốc và đáp án đối chiếu với cột 0101.",
     "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-nam-2026-mon-toan-so-gddt-gia-lai.pdf",
     "questions": [
       {
@@ -2595,6 +2595,19 @@
         "options": [],
         "answer": "180",
         "solution": "Chọn $k$ cửa thì xác suất tránh cửa mất tiền là $(6-k)/6$. Kỳ vọng bằng $120k(6-k)/6=180-20(k-3)^2$, lớn nhất bằng $180$ USD tại $k=3$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/integral-applications",
+        "skill": "Tính diện tích miền chung của năm parabol quay",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.5",
+        "options": [],
+        "answer": "3.23",
+        "prompt": "Trong hệ trục $Oxy$, cho ngũ giác đều $ABCDE$ có tâm $I$, $A(-2;-4)$, $B(2;-4)$. Năm parabol bằng nhau như hình. Parabol $(P_1)$ có đỉnh $O$ và đi qua $A,B$. Tính diện tích miền ở giữa do năm cung parabol bao kín, làm tròn kết quả cuối cùng đến hàng phần trăm.\n\n![Ngũ giác đều và năm cung parabol bao quanh tâm I](/assets/img/dropbox/gl0101-nam-parabol.png)",
+        "solution": "Theo hình, trục đối xứng của $(P_1)$ là đường trung trực của $AB$. Từ đỉnh $O$ và hai điểm $A,B$ suy ra $(P_1)$ có phương trình $y=-x^2$. Đường trung trực của $AB$ là trục tung. Khoảng cách từ tâm $I$ đến cạnh $AB$ bằng $2/\\tan36^\\circ$, nên $I=(0;-r)$ với $r=4-2/\\tan36^\\circ$. Trong hệ tọa độ tịnh tiến về $I$, miền phía chứa tâm của parabol có bất đẳng thức $v+u^2\\le r$.\n\nBốn parabol kia là ảnh qua các phép quay quanh $I$ với góc $2k\\pi/5$, $k=1,2,3,4$. Với tia hợp phương thẳng đứng góc $\\theta$, đặt $\\delta_k=\\theta-2k\\pi/5$. Điều kiện để một điểm trên tia cách $I$ một đoạn $t$ nằm trong phần chứa tâm của parabol thứ $k$ là $t^2\\sin^2\\delta_k+t\\cos\\delta_k\\le r$. Bán kính tới biên chung $R(\\theta)$ là điểm chạm biên đầu tiên, tức giá trị nhỏ nhất trong các nghiệm dương $t$ của phương trình tương ứng. Nếu phương trình không có nghiệm dương thì parabol đó không chặn tia.\n\nDiện tích miền giữa là $\\frac12\\int_0^{2\\pi}R(\\theta)^2\\,d\\theta$. Tính tích phân số bằng cách lấy giá trị tại trung điểm của $100000$ góc cách đều cho $3{,}234332\\ldots$. Làm tròn đến hàng phần trăm được $3{,}23$."
       }
     ]
   },
