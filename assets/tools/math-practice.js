@@ -10,6 +10,32 @@
   var L = root.LMT, d = root.document, E = root.EXG;
   if (!L || !E) return;
   L.tool('math-practice', function (app, ctx) {
+    if (!root.LMPracticeBank || !app.dataset.bank) {
+      generatedPractice(app, ctx);
+      return;
+    }
+    var bank = ctx.vi ? 'Ngân hàng câu hỏi' : 'Question bank';
+    var generated = ctx.vi ? 'Bài tự sinh' : 'Generated practice';
+    app.innerHTML =
+      '<div class="tl-seg mp-source" role="group" aria-label="' + (ctx.vi ? 'Nguồn câu hỏi' : 'Question source') + '">' +
+      '<button type="button" aria-pressed="true">' + bank + '</button>' +
+      '<button type="button" aria-pressed="false">' + generated + '</button></div>' +
+      '<div class="mp-bank"></div><div class="mp-generated" hidden></div>';
+    var buttons = app.querySelectorAll('.mp-source button');
+    var bankPanel = app.querySelector('.mp-bank');
+    var generatedPanel = app.querySelector('.mp-generated');
+    root.LMPracticeBank(bankPanel, ctx, app.dataset.bank);
+    buttons.forEach(function (button, index) {
+      button.onclick = function () {
+        bankPanel.hidden = Boolean(index);
+        generatedPanel.hidden = !index;
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === button); });
+        if (index && !generatedPanel.hasChildNodes()) generatedPractice(generatedPanel, ctx);
+      };
+    });
+  });
+
+  function generatedPractice(app, ctx) {
     var vi = ctx.vi, esc = L.esc, store = ctx.store, lang = vi ? 'vi' : 'en';
     var S = vi ? {
       grade: 'Lớp', all: 'Tất cả', topic: 'Chủ đề', kind: 'Dạng bài', level: 'Mức độ', levels: ['Dễ', 'Vừa', 'Khó'], mode: 'Chế độ',
@@ -177,5 +203,5 @@
     $('mp-weak').onclick = function (e) { var b = e.target.closest('[data-weak]'); if (!b) return; var p = b.getAttribute('data-weak').split('|'); o.grade = 0; $('mp-grade').value = '0'; o.topic = p[0]; o.kind = p[1]; fill(); if (o.mode === 'challenge') o.mode = 'learn'; setMode(o.mode); $('mp-card').scrollIntoView({ block: 'center', behavior: L.reduced() ? 'auto' : 'smooth' }); };
     setInterval(tick, 500);
     fill(); weak(); setMode(o.mode);
-  });
+  }
 })(window);

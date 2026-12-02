@@ -1,0 +1,60 @@
+'use strict';
+
+const { LEVELS } = require('./render.js');
+
+/*
+ * Publish only the topics, levels and positions of questions here. The student
+ * loads the existing question files after choosing a set.
+ */
+function practiceBank(base, extra, needsContext) {
+  const index = extra?.idx;
+  const chapters = index?.chapters || base.chapters;
+  const topicItems = new Map();
+  const seen = new Set();
+  const normalize = (html) => html.trim().replace(/\s+/g, ' ');
+
+  function add(items, file, lessonId) {
+    items.forEach((item, at) => {
+      if (!item.e?.trim() || !item.q?.trim() || (file !== 'base' && needsContext.test(item.q))) return;
+      if (item.y === 'mc' && (!/^[A-D]$/.test(item.k) || item.o?.length !== 4)) return;
+      if (item.y === 'tf' && (!/^[TF]{4}$/.test(item.k) || item.o?.length !== 4)) return;
+      if (item.y === 'sa' && (!/^[+-]?\d+(?:[,.]\d+)?$/.test(item.k) || !Number.isFinite(Number(item.k.replace(',', '.'))))) return;
+      if (!['mc', 'tf', 'sa'].includes(item.y)) return;
+
+      const lesson = lessonId(item.l);
+      if (lesson === undefined) return;
+      const key = JSON.stringify([item.y, normalize(item.q), ...(item.o || []).map(normalize)]);
+      const signature = JSON.stringify([lesson, key]);
+      if (seen.has(signature)) return;
+      seen.add(signature);
+
+      const tags = Array.isArray(item.v) ? item.v : [item.v];
+      const level = LEVELS.findLast((tag) => tags.includes(tag)) || '';
+      if (!topicItems.has(lesson)) topicItems.set(lesson, []);
+      topicItems.get(lesson).push({ file, at, level, key });
+    });
+  }
+
+  const baseIds = index && new Map(chapters.flatMap((ch) => ch.lessons.filter((ls) => ls.b >= 0).map((ls) => [ls.b, ls.i])));
+  add(base.items, 'base', (id) => baseIds ? baseIds.get(id) : id);
+  if (extra) extra.files.forEach(([chapter, items]) => add(items, String(chapter), (id) => id));
+
+  // Identical questions can be tagged to several topics. Reuse their ID so a
+  // set spanning those topics still contains each question just once.
+  const ids = new Map();
+  return {
+    sources: index?.src || [],
+    chapters: chapters.map((ch) => ({
+      title: ch.t,
+      lessons: ch.lessons.filter((ls) => topicItems.has(ls.i)).map((ls) => ({
+        title: ls.t,
+        items: topicItems.get(ls.i).map(({ file, at, level, key }) => {
+          if (!ids.has(key)) ids.set(key, ids.size);
+          return { file, at, level, id: ids.get(key) };
+        })
+      }))
+    })).filter((ch) => ch.lessons.length)
+  };
+}
+
+module.exports = practiceBank;

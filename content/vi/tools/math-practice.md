@@ -1,9 +1,17 @@
 ---
 title: Luyện toán trực tuyến miễn phí, chấm ngay, có lời giải
-description: Luyện toán miễn phí lớp 1 đến lớp 12, không cần đăng nhập: từ cộng trừ, phân số đến logarit, đạo hàm, tích phân. Chấm ngay, có gợi ý và lời giải từng bước.
+description: Tự luyện Toán lớp 1 đến lớp 12 miễn phí. Chọn chủ đề, độ khó và số câu từ ngân hàng câu hỏi, rồi xem điểm và lời giải từng câu sau khi nộp.
 ---
 
-## Cách dùng
+## Luyện từ ngân hàng câu hỏi
+
+1. Chọn **Lớp**, **Chủ đề**, **Độ khó** và **Số câu**. Bạn có thể luyện cả lớp, một chương hoặc một bài.
+2. Bấm **Bắt đầu luyện**. Dùng các nút số câu để quay lại câu đang bỏ dở.
+3. Bấm **Nộp bài** để xem điểm trên 10 và mở lời giải từng câu. Mỗi câu đúng được tính như nhau. Với câu đúng sai, cần đúng cả bốn ý.
+
+## Luyện với bài tự sinh
+
+Mở **Bài tự sinh** để luyện một dạng toán theo một trong ba chế độ dưới đây.
 
 1. Chọn lớp, chủ đề, dạng bài và mức độ.
 2. Chọn một trong ba chế độ:

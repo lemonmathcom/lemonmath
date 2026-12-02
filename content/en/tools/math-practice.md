@@ -1,9 +1,17 @@
 ---
 title: Free Online Maths Practice with Instant Marking
-description: Free maths practice for grades 1 to 12, no sign-in: from adding and fractions to logarithms, derivatives and integrals. Instant marking, hints and worked steps.
+description: Free maths practice for grades 1 to 12. Choose a topic, difficulty and number of questions from the question bank, then submit for a score and worked solutions.
 ---
 
-## How to use it
+## Practise from the question bank
+
+1. Choose a **Grade**, **Topic**, **Difficulty** and number of **Questions**. You can practise across a whole grade, a chapter or a single lesson.
+2. Select **Start practice**. Use the numbered buttons to return to any question.
+3. Select **Submit** for a score out of 10 and a worked solution for each question. Each correct answer is worth the same. For true or false questions, all four statements must be marked correctly.
+
+## Generated practice
+
+Open **Generated practice** to work on a question type in one of the three modes below.
 
 1. Pick the grade, topic, question type and level.
 2. Choose one of three modes:

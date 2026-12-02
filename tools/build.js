@@ -29,6 +29,7 @@ const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir } = require('./library.js');
 const { dropboxLibraryDir, dropboxExamDir, dropboxPages, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
+const practiceBank = require('./practice-bank.js');
 const { slim, addScripts } = require('./slim-math.js');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -875,11 +876,17 @@ function writeBank(lang, questionBank) {
       if (rows.length) out.chapters.push({ t: ch[lang], lessons: rows });
     });
     const key = g.exam ? g.id : 'g' + g.n;
-    const nh = extra && !g.exam ? bankExtra(g, key, out.name, baseOf, extra, used, lang, dir) : 0;
+    const extended = extra && !g.exam ? bankExtra(g, key, out.name, baseOf, extra, used, lang, dir) : null;
+    const nh = extended?.total || 0;
     if (!out.items.length && !nh) return;
     fs.mkdirSync(path.join(OUT, dir, 'bank'), { recursive: true });
     const json = JSON.stringify(out);
     fs.writeFileSync(path.join(OUT, dir, 'bank', key + '.json'), json);
+    if (!g.exam) {
+      const practiceDir = path.join(OUT, dir, 'bank', 'practice');
+      fs.mkdirSync(practiceDir, { recursive: true });
+      fs.writeFileSync(path.join(practiceDir, key + '.json'), JSON.stringify(practiceBank(out, extended, BANK_CONTEXT)));
+    }
     // a teacher's tool downloads the whole file of a grade: past 1 MB it is time to split it by chapter or serve it from D1 (stage 2)
     if (lang === 'vi' && Buffer.byteLength(json) > 1048576) warn('ngân hàng câu hỏi ' + key + '.json nặng ' + (Buffer.byteLength(json) / 1048576).toFixed(1) + ' MB (trên 1 MB): nên chia theo chương hoặc đưa vào D1.');
     index.push(nh ? { id: key, name: out.name, n: out.items.length, nh } : { id: key, name: out.name, n: out.items.length });
@@ -894,7 +901,7 @@ function writeBank(lang, questionBank) {
   return { n: index.reduce((a, b) => a + b.n, 0), nh: index.reduce((a, b) => a + (b.nh || 0), 0) };
 }
 
-/* bank/nh/ for one grade (see above); returns how many questions it holds */
+/* bank/nh/ for one grade (see above); keep the index and rows for the practice index */
 function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
   const idx = { name, chapters: [], src: [] }, srcAt = new Map(), files = [];
   let ui = 0, total = 0;
@@ -917,7 +924,7 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
     if (items.length) { row.f = 1; files.push([idx.chapters.length, items]); total += items.length; }
     idx.chapters.push(row);
   });
-  if (!total) return 0;
+  if (!total) return null;
   const nhDir = path.join(OUT, dir, 'bank', 'nh');
   fs.mkdirSync(nhDir, { recursive: true });
   files.forEach(([ci, items]) => {
@@ -926,7 +933,7 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
     if (Buffer.byteLength(json) > 2 * 1048576) warn('ngân hàng câu hỏi nh/' + key + '-' + ci + '.json nặng ' + (Buffer.byteLength(json) / 1048576).toFixed(1) + ' MB: nên chia nhỏ chương này.');
   });
   fs.writeFileSync(path.join(nhDir, key + '.json'), JSON.stringify(idx));
-  return total;
+  return { idx, files, total };
 }
 
 // a few maths tools on the home page, so they are easy to find (owner's request, 01/12/2026)
@@ -1119,11 +1126,12 @@ function toolPage(lang, t) {
   const guideRel = 'content/' + lang + '/tools/' + t.id + '.md';
   const guide = fs.existsSync(path.join(ROOT, guideRel)) ? loadPage(lang, 'tools/' + t.id) : null;
   const related = (t.related || []).map((id) => TOOLS.live.find((x) => x.id === id)).filter(Boolean);
+  const bank = ['worksheet-generator', 'math-practice'].includes(t.id) ? ' data-bank="' + relDir(d, teachersDir(lang)) + 'bank/"' : '';
   const body = '<article class="lesson about tl-page"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a></nav>\n' +
     '<header class="tl-head"><span class="tl-ico" aria-hidden="true">' + esc(t.icon) + '</span><div><h1>' + esc(t.name[lang]) + '</h1><p class="lead">' + esc(t.short[lang]) + '</p></div>' +
     '<button type="button" id="tl-fav" class="btn btn-outline tl-favbtn" aria-pressed="false" data-on="' + esc(T.tlFavOn) + '" data-off="' + esc(T.tlFavAdd) + '" hidden>☆ ' + esc(T.tlFavAdd) + '</button></header>\n' +
     '<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
-    '<section id="tl-app" class="tl-app" data-tool="' + t.id + '"' + (t.id === 'worksheet-generator' ? ' data-bank="' + relDir(d, teachersDir(lang)) + 'bank/"' : '') + ' aria-label="' + esc(t.name[lang]) + '" hidden></section>\n' +   // the worksheet takes its questions from the test builder's bank
+    '<section id="tl-app" class="tl-app" data-tool="' + t.id + '"' + bank + ' aria-label="' + esc(t.name[lang]) + '" hidden></section>\n' +
     (guide ? '<div class="prose tl-guide">\n' + resolveLinks(guide.rendered.html, d, lang, guideRel) + '\n</div>\n' : '') +
     (related.length ? '<section class="tl-sec tl-related"><h2>' + esc(T.tlRelated) + '</h2><div class="tl-grid">' + related.map((x) => toolCard(lang, d, x)).join('') + '</div>' +
       '<p><a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlAllLink) + ' →</a></p></section>\n' : '') +

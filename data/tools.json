@@ -630,8 +630,8 @@
         "vi": "Luyện toán"
       },
       "short": {
-        "en": "Endless practice with instant marking, hints and step-by-step explanations, a 3-minute challenge, and a list of the types you get wrong.",
-        "vi": "Luyện toán không giới hạn: chấm ngay, có gợi ý và lời giải từng bước, thử thách 3 phút, nhắc lại dạng hay sai."
+        "en": "Practise questions by grade, topic and difficulty. Submit to see your score and a worked solution for every question.",
+        "vi": "Tự luyện theo lớp, chủ đề và độ khó. Nộp bài để xem điểm và lời giải từng câu."
       },
       "added": "2026-12-01",
       "slug": {
@@ -684,6 +684,7 @@
       ],
       "deps": [
         "assets/katex/katex.min.js",
+        "assets/tools/math-practice-bank.js",
         "assets/tools/exgen.js"
       ]
     },

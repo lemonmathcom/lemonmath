@@ -1,0 +1,381 @@
+/* Self-paced practice using the automatically markable questions with worked solutions. */
+(function (root) {
+  'use strict';
+  const letters = 'ABCD';
+  const levels = ['NB', 'TH', 'VD', 'VDC'];
+  const maxCount = 30;
+
+  function numberAnswer(value) {
+    const text = value.trim().replace(/−/g, '-').replace(',', '.');
+    return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(text) ? Number(text) : NaN;
+  }
+
+  root.LMPracticeBank = function (panel, ctx, url) {
+    const { esc, sampleIndexes } = root.LMT;
+    const text = ctx.vi ? {
+      grade: 'Lớp', pickGrade: 'Chọn lớp', topic: 'Chủ đề', allTopics: 'Tất cả chủ đề',
+      level: 'Độ khó', allLevels: 'Tất cả mức độ', levels: ['Nhận biết', 'Thông hiểu', 'Vận dụng', 'Vận dụng cao'],
+      count: 'Số câu', start: 'Bắt đầu luyện', retry: 'Thử tải lại', selectFirst: 'Chọn lớp để xem các chủ đề có thể luyện.',
+      loading: 'Đang tải ngân hàng câu hỏi…', loadingSet: 'Đang lấy bộ câu hỏi…',
+      loadError: 'Chưa tải được ngân hàng câu hỏi. Kiểm tra kết nối rồi thử lại nhé.',
+      noMatch: 'Chưa có câu phù hợp. Bạn hãy đổi chủ đề hoặc độ khó.',
+      have: (n) => n + ' câu phù hợp có lời giải.', fewer: (n) => 'Chọn ' + n + ' câu',
+      countError: 'Hãy nhập số câu từ 1 đến ' + maxCount + '.',
+      missing: (n) => 'Bạn còn ' + n + ' câu chưa hoàn thành. Vẫn nộp bài chứ?',
+      abandon: 'Bạn muốn bỏ bài đang làm và đổi thiết lập?', change: 'Đổi thiết lập',
+      question: (i) => 'Câu ' + i, position: (i, n) => 'Câu ' + i + ' / ' + n,
+      answered: (n, total) => 'Đã trả lời ' + n + '/' + total + ' câu', jump: 'Chuyển câu',
+      back: 'Câu trước', next: 'Câu tiếp', submit: 'Nộp bài',
+      mc: 'Chọn một phương án', tf: 'Chọn Đúng hoặc Sai cho từng ý', sa: 'Nhập đáp số',
+      decimal: 'Ví dụ 12, −3 hoặc 2,5.', T: 'Đúng', F: 'Sai',
+      result: 'Kết quả luyện tập', score: 'Điểm', review: 'Lời giải từng câu',
+      correct: 'Đúng', wrong: 'Sai', incomplete: 'Chưa hoàn thành', blank: 'Chưa trả lời',
+      yours: 'Bạn trả lời', key: 'Đáp án đúng', solution: 'Lời giải', more: 'Luyện tiếp', source: 'Nguồn'
+    } : {
+      grade: 'Grade', pickGrade: 'Choose a grade', topic: 'Topic', allTopics: 'All topics',
+      level: 'Difficulty', allLevels: 'All levels', levels: ['Recall', 'Understanding', 'Application', 'Advanced application'],
+      count: 'Questions', start: 'Start practice', retry: 'Try loading again', selectFirst: 'Choose a grade to see available topics.',
+      loading: 'Loading the question bank…', loadingSet: 'Picking your questions…',
+      loadError: 'The question bank could not load. Check your connection and try again.',
+      noMatch: 'No questions match. Try changing the topic or difficulty.',
+      have: (n) => n + (n === 1 ? ' matching question with a solution.' : ' matching questions with solutions.'),
+      fewer: (n) => 'Choose ' + n, countError: 'Enter a number from 1 to ' + maxCount + '.',
+      missing: (n) => n === 1 ? 'You have 1 unfinished question. Submit anyway?' : 'You have ' + n + ' unfinished questions. Submit anyway?',
+      abandon: 'Leave this session and change your settings?', change: 'Change settings',
+      question: (i) => 'Question ' + i, position: (i, n) => 'Question ' + i + ' / ' + n,
+      answered: (n, total) => n + '/' + total + ' answered', jump: 'Jump to a question',
+      back: 'Previous', next: 'Next', submit: 'Submit',
+      mc: 'Choose one option', tf: 'Mark each statement true or false', sa: 'Enter your answer',
+      decimal: 'For example, 12, −3 or 2.5.', T: 'True', F: 'False',
+      result: 'Practice results', score: 'Score', review: 'Worked solutions',
+      correct: 'Correct', wrong: 'Incorrect', incomplete: 'Unfinished', blank: 'Unanswered',
+      yours: 'Your answer', key: 'Correct answer', solution: 'Solution', more: 'Practise again', source: 'Source'
+    };
+    const bankUrl = new URL(url, root.location.href);
+    const bankPage = new URL('../', bankUrl);
+    const settings = ctx.store.get('bank-settings', {}) || {};
+    const cache = new Map();
+    const fmt = new Intl.NumberFormat(ctx.vi ? 'vi' : 'en', { maximumFractionDigits: 2 });
+    let topics = new Map(), index, pool = [], questions = [], answers = [], previous = new Set(), current = 0, topicLoad = 0;
+
+    panel.innerHTML = `
+      <form class="tl-panel" id="mpb-setup" novalidate>
+        <fieldset class="mpb-fields"><div class="mp-grid">
+          <label class="mp-f">${text.grade}<select id="mpb-grade" disabled><option value="">${text.pickGrade}</option></select></label>
+          <label class="mp-f">${text.topic}<select id="mpb-topic" disabled><option value="">${text.allTopics}</option></select></label>
+          <label class="mp-f">${text.level}<select id="mpb-level"><option value="">${text.allLevels}</option>
+            ${levels.map((level, i) => '<option value="' + level + '">' + text.levels[i] + '</option>').join('')}</select></label>
+          <label class="mp-f">${text.count}<input id="mpb-count" type="number" min="1" max="${maxCount}" step="1" inputmode="numeric" required></label>
+        </div></fieldset>
+        <p class="tl-help" id="mpb-status" role="status"></p>
+        <div class="tl-row">
+          <button class="btn" id="mpb-start" disabled>${text.start}</button>
+          <button class="btn btn-outline" type="button" id="mpb-fewer" hidden></button>
+          <button class="btn btn-outline" type="button" id="mpb-retry" hidden>${text.retry}</button>
+        </div>
+      </form>
+      <section class="tl-panel" id="mpb-work" aria-labelledby="mpb-heading" hidden>
+        <div class="mpb-progress">
+          <h2 id="mpb-heading" tabindex="-1"></h2>
+          <p class="tl-help" id="mpb-progress" role="status"></p>
+        </div>
+        <div id="mpb-question"></div>
+        <div class="mpb-actions">
+          <div class="tl-row"><button type="button" class="btn btn-outline" id="mpb-back">${text.back}</button>
+          <button type="button" class="btn btn-outline" id="mpb-next">${text.next}</button></div>
+          <button type="button" class="btn" id="mpb-submit">${text.submit}</button>
+        </div>
+        <div class="mpb-jump" role="group" aria-label="${text.jump}"></div>
+        <button type="button" class="btn btn-outline btn-sm" id="mpb-change">${text.change}</button>
+      </section>
+      <section class="tl-panel" id="mpb-result" aria-labelledby="mpb-result-heading" hidden>
+        <h2 id="mpb-result-heading" tabindex="-1">${text.result}</h2>
+        <div id="mpb-score"></div>
+        <div class="tl-row">
+          <button type="button" class="btn" id="mpb-more">${text.more}</button>
+          <button type="button" class="btn btn-outline" id="mpb-settings">${text.change}</button>
+        </div>
+        <h3>${text.review}</h3><div id="mpb-review"></div>
+      </section>`;
+
+    const $ = (id) => panel.querySelector('#mpb-' + id);
+    const setup = $('setup'), grade = $('grade'), topic = $('topic'), level = $('level'), count = $('count');
+    const start = $('start'), fewer = $('fewer'), retry = $('retry'), work = $('work'), result = $('result');
+    const status = $('status'), question = $('question'), jump = work.querySelector('.mpb-jump');
+    level.value = levels.includes(settings.level) ? settings.level : '';
+    count.value = Number.isInteger(settings.count) && settings.count >= 1 && settings.count <= maxCount ? settings.count : 10;
+    const option = (label, value) => new Option(label, value);
+
+    function getJSON(file) {
+      if (!cache.has(file)) {
+        cache.set(file, fetch(new URL(file, bankUrl)).then((response) => {
+          if (!response.ok) throw new Error('HTTP ' + response.status);
+          return response.json();
+        }).catch((error) => {
+          cache.delete(file);
+          throw error;
+        }));
+      }
+      return cache.get(file);
+    }
+
+    function notice(message, error) {
+      status.textContent = message;
+      status.classList.toggle('tl-err', Boolean(error));
+    }
+
+    async function loadGrades() {
+      retry.hidden = true;
+      notice(text.loading);
+      try {
+        const grades = await getJSON('index.json');
+        const classes = grades.filter((item) => /^g(?:[1-9]|1[0-2])$/.test(item.id));
+        grade.append(...classes.map((item) => option(item.name, item.id)));
+        grade.disabled = !classes.length;
+        grade.value = classes.some((item) => item.id === settings.grade) ? settings.grade : '';
+        loadTopics(settings.topic);
+      } catch {
+        notice(text.loadError, true);
+        retry.hidden = false;
+        retry.onclick = loadGrades;
+      }
+    }
+
+    async function loadTopics(preferred = '') {
+      const selected = grade.value;
+      const version = ++topicLoad;
+      index = null;
+      pool = [];
+      topics = new Map();
+      retry.hidden = fewer.hidden = start.disabled = topic.disabled = true;
+      topic.replaceChildren(option(text.allTopics, ''));
+      if (!selected) {
+        notice(grade.disabled ? text.noMatch : text.selectFirst);
+        return;
+      }
+      notice(text.loading);
+      try {
+        const data = await getJSON('practice/' + selected + '.json');
+        if (version !== topicLoad) return;
+        index = data;
+        const all = [];
+        data.chapters.forEach((chapter, ci) => {
+          const block = document.createElement('optgroup');
+          block.label = chapter.title;
+          block.append(option(chapter.title, String(ci)));
+          const chapterItems = [];
+          chapter.lessons.forEach((lesson, li) => {
+            const id = ci + '-' + li;
+            block.append(option(lesson.title, id));
+            topics.set(id, lesson.items);
+            chapterItems.push(...lesson.items);
+          });
+          topic.append(block);
+          topics.set(String(ci), chapterItems);
+          all.push(...chapterItems);
+        });
+        topics.set('', all);
+        topic.value = topics.has(preferred) ? preferred : '';
+        topic.disabled = !all.length;
+        updatePool();
+      } catch {
+        if (version !== topicLoad) return;
+        notice(text.loadError, true);
+        retry.hidden = false;
+        retry.onclick = () => loadTopics(preferred);
+      }
+    }
+
+    function updatePool() {
+      if (!index) return;
+      const unique = new Map();
+      for (const item of topics.get(topic.value)) {
+        if (!level.value || item.level === level.value) unique.set(item.id, item);
+      }
+      pool = Array.from(unique.values());
+      const wanted = count.valueAsNumber;
+      const valid = Number.isInteger(wanted) && wanted >= 1 && wanted <= maxCount;
+      start.disabled = !valid || wanted > pool.length;
+      fewer.hidden = !(valid && pool.length && wanted > pool.length);
+      if (!fewer.hidden) fewer.textContent = text.fewer(pool.length);
+      notice(!pool.length ? text.noMatch : !valid && count.value ? text.countError : text.have(pool.length));
+    }
+
+    async function startSet() {
+      if (start.disabled) return;
+      const selected = grade.value, wanted = count.valueAsNumber;
+      const config = { grade: selected, topic: topic.value, level: level.value, count: wanted };
+      const source = index.sources;
+      const fresh = pool.filter((item) => !previous.has(selected + '/' + item.id));
+      const candidates = fresh.length >= wanted ? fresh : pool;
+      const refs = sampleIndexes(candidates.length, wanted).map((i) => candidates[i]);
+      const formFields = setup.querySelector('fieldset');
+      formFields.disabled = start.disabled = true;
+      retry.hidden = true;
+      notice(text.loadingSet);
+      try {
+        questions = await Promise.all(refs.map(async ({ file, at }) => {
+          const data = await getJSON(file === 'base' ? selected + '.json' : 'nh/' + selected + '-' + file + '.json');
+          const item = data.items[at];
+          if (!item?.e) throw new Error('Question unavailable');
+          return { ...item, source: file !== 'base' && !item.m ? source[item.s] : '' };
+        }));
+        answers = questions.map((item) => item.y === 'tf' ? ['-', '-', '-', '-'] : '');
+        jump.replaceChildren(...questions.map((_, i) => {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'mpb-jump-button';
+          button.textContent = i + 1;
+          button.onclick = () => showQuestion(i);
+          return button;
+        }));
+        showQuestion(0);
+        previous = new Set(refs.map((item) => selected + '/' + item.id));
+        ctx.store.set('bank-settings', config);
+        setup.hidden = result.hidden = true;
+        work.hidden = false;
+        focusQuestion();
+      } catch {
+        notice(text.loadError, true);
+      } finally {
+        formFields.disabled = false;
+        start.disabled = false;
+      }
+    }
+
+    function render(container, html) {
+      const template = document.createElement('template');
+      template.innerHTML = html;
+      template.content.querySelectorAll('img[src], a[href]').forEach((node) => {
+        const attr = node.matches('img') ? 'src' : 'href';
+        const value = node.getAttribute(attr);
+        if (value && !value.startsWith('#')) node.setAttribute(attr, new URL(value, bankPage).href);
+      });
+      if (root.katex) {
+        template.content.querySelectorAll('.tex').forEach((node) => {
+          try {
+            root.katex.render(node.textContent, node, { displayMode: node.hasAttribute('data-d'), throwOnError: false, strict: 'ignore' });
+          } catch {
+            // Keep the original TeX available if the renderer cannot run.
+          }
+        });
+      }
+      container.replaceChildren(template.content);
+    }
+
+    function isComplete(item, answer) {
+      return item.y === 'tf' ? answer.every((value) => value !== '-') : Boolean(answer.trim());
+    }
+
+    function radio(name, value, selected) {
+      return '<input type="radio" name="' + name + '" value="' + value + '"' + (selected ? ' checked' : '') + '>';
+    }
+
+    function choices(item, answer) {
+      if (item.y === 'sa') {
+        return '<label class="mpb-short">' + text.sa + '<input type="text" id="mpb-answer" autocomplete="off" spellcheck="false" maxlength="60" value="' +
+          esc(answer) + '" aria-describedby="mpb-decimal"></label><p class="tl-help" id="mpb-decimal">' + text.decimal + '</p>';
+      }
+      const rows = item.o.map((html, i) => item.y === 'mc'
+        ? '<label class="mpb-choice">' + radio('mpb-pick', letters[i], answer === letters[i]) +
+          '<b>' + letters[i] + '.</b><span class="mpb-option">' + html + '</span></label>'
+        : '<div class="mpb-statement" role="group" aria-labelledby="mpb-statement-' + i + '"><div id="mpb-statement-' + i + '"><b>' +
+          letters[i].toLowerCase() + ')</b> ' + html + '</div><div class="mpb-binary">' +
+          ['T', 'F'].map((value) => '<label class="mpb-choice">' + radio('mpb-tf-' + i, value, answer[i] === value) + text[value] + '</label>').join('') +
+          '</div></div>').join('');
+      return '<fieldset class="mpb-fields"><legend>' + text[item.y] + '</legend><div class="mpb-choices">' + rows + '</div></fieldset>';
+    }
+
+    function syncProgress() {
+      const complete = questions.map((item, i) => isComplete(item, answers[i]));
+      $('progress').textContent = text.answered(complete.filter(Boolean).length, questions.length);
+      Array.from(jump.children).forEach((button, i) => {
+        button.setAttribute('aria-current', i === current ? 'step' : 'false');
+        button.setAttribute('aria-label', text.question(i + 1) + ' · ' + text.answered(Number(complete[i]), 1));
+        button.classList.toggle('is-answered', complete[i]);
+      });
+    }
+
+    function showQuestion(i) {
+      current = i;
+      const item = questions[i];
+      $('heading').textContent = text.position(i + 1, questions.length);
+      render(question, '<div class="mpb-content">' + item.q + '</div>' + choices(item, answers[i]));
+      $('back').disabled = i === 0;
+      $('next').disabled = i === questions.length - 1;
+      syncProgress();
+      focusQuestion();
+    }
+
+    function focusQuestion() {
+      if (!work.hidden && !panel.hidden) {
+        $('heading').focus({ preventScroll: true });
+        work.scrollIntoView({ block: 'nearest' });
+      }
+    }
+
+    function mark(item, answer) {
+      if (!isComplete(item, answer)) return 'incomplete';
+      if (item.y === 'tf') return answer.join('') === item.k ? 'correct' : 'wrong';
+      if (item.y === 'mc') return answer === item.k ? 'correct' : 'wrong';
+      const value = numberAnswer(answer), key = numberAnswer(item.k);
+      return Number.isFinite(value) && Math.abs(value - key) < 1e-9 ? 'correct' : 'wrong';
+    }
+
+    function reviewAnswer(item, answer) {
+      if (item.y === 'mc') return answer ? '<b>' + answer + '.</b> ' + item.o[letters.indexOf(answer)] : esc(text.blank);
+      if (item.y === 'tf') return Array.from(answer, (value, i) => letters[i].toLowerCase() + ') ' + (text[value] || text.blank)).join(' · ');
+      return esc(answer.trim() || text.blank);
+    }
+
+    function submit() {
+      const marks = questions.map((item, i) => mark(item, answers[i]));
+      const right = marks.filter((label) => label === 'correct').length;
+      const unfinished = marks.filter((label) => label === 'incomplete').length;
+      if (unfinished && !root.confirm(text.missing(unfinished))) return;
+      work.hidden = true;
+      result.hidden = false;
+      $('score').innerHTML = '<p class="mpb-score">' + text.score + ' <strong>' + fmt.format(10 * right / questions.length) + ' / 10</strong></p>' +
+        '<p class="tl-help">' + text.correct + ' ' + right + '/' + questions.length + ' · ' +
+        text.wrong + ' ' + (questions.length - right - unfinished) + ' · ' + text.incomplete + ' ' + unfinished + '</p>';
+      const firstMiss = marks.findIndex((label) => label !== 'correct');
+      render($('review'), questions.map((item, i) => {
+        const statements = item.y === 'tf' ? '<ol type="a">' + item.o.map((html) => '<li>' + html + '</li>').join('') + '</ol>' : '';
+        const source = item.source ? '<p class="tl-help">' + text.source + ' · <a href="' + esc(item.h) + '">' + esc(item.source) + '</a></p>' : '';
+        return '<details class="mpb-review"' + (i === Math.max(firstMiss, 0) ? ' open' : '') + '><summary>' + text.question(i + 1) +
+          ' <span class="mpb-mark mpb-' + marks[i] + '">' + text[marks[i]] + '</span></summary><div class="mpb-content">' + item.q + statements +
+          '<div class="mpb-answer"><b>' + text.yours + '</b><div>' + reviewAnswer(item, answers[i]) + '</div></div>' +
+          '<div class="mpb-answer"><b>' + text.key + '</b><div>' + reviewAnswer(item, item.k) + '</div></div>' +
+          '<h4>' + text.solution + '</h4>' + item.e + source + '</div></details>';
+      }).join(''));
+      $('result-heading').focus({ preventScroll: true });
+      result.scrollIntoView({ block: 'start' });
+    }
+
+    function showSetup() {
+      work.hidden = result.hidden = true;
+      setup.hidden = false;
+      updatePool();
+      grade.focus({ preventScroll: true });
+      setup.scrollIntoView({ block: 'nearest' });
+    }
+
+    grade.onchange = () => loadTopics();
+    topic.onchange = level.onchange = count.oninput = updatePool;
+    fewer.onclick = () => { count.value = pool.length; updatePool(); start.focus(); };
+    setup.onsubmit = (event) => { event.preventDefault(); startSet(); };
+    question.oninput = ({ target }) => {
+      if (target.id === 'mpb-answer' || target.name === 'mpb-pick') answers[current] = target.value;
+      else if (target.name?.startsWith('mpb-tf-')) answers[current][Number(target.name.slice(-1))] = target.value;
+      else return;
+      syncProgress();
+    };
+    $('back').onclick = () => showQuestion(current - 1);
+    $('next').onclick = () => showQuestion(current + 1);
+    $('submit').onclick = submit;
+    $('change').onclick = () => { if (root.confirm(text.abandon)) showSetup(); };
+    $('settings').onclick = showSetup;
+    $('more').onclick = () => { showSetup(); startSet(); };
+    loadGrades();
+  };
+})(window);

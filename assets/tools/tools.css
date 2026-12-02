@@ -375,6 +375,7 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .lp-page .ws-keyrow { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 
 /* Math Practice */
+.mp-source { margin-bottom: 12px; }
 .mp-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 12px; }
 @media (max-width: 760px) { .mp-grid { grid-template-columns: 1fr 1fr; } }
 .mp-f { display: flex; flex-direction: column; gap: 4px; min-width: 0; font-weight: 700; font-size: .95rem; }
@@ -414,6 +415,39 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .mp-missed li { margin: 0 0 10px; }
 .mp-weak { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
 .mp-weak li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border-radius: 12px; background: var(--bg); }
+
+.mpb-fields { min-width: 0; border: 0; padding: 0; margin: 0; }
+.mpb-fields legend { padding: 0; margin-bottom: 8px; font-weight: 800; }
+.tl-page #mpb-count { width: 100%; }
+.mpb-progress, .mpb-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; }
+.mpb-progress h2 { margin: 0; }
+.mpb-content, .mpb-option, .mpb-statement { min-width: 0; overflow-wrap: break-word; }
+.mpb-content img, .mpb-content svg, .mpb-choices img, .mpb-choices svg { max-width: 100%; height: auto; }
+.mpb-content .katex-display, .mpb-choices .katex-display { overflow: auto; }
+.mpb-content table, .mpb-choices table { display: block; overflow-x: auto; border-collapse: collapse; }
+.mpb-content :is(th, td), .mpb-choices :is(th, td) { padding: .2em .5em; border: 1px solid var(--line); }
+.mpb-choices { display: grid; gap: 8px; }
+.mpb-choice { display: flex; align-items: baseline; gap: 8px; padding: 8px 12px; min-height: 44px; border: 1px solid var(--line); border-radius: 12px; cursor: pointer; }
+.mpb-choice:has(input:checked) { border-color: var(--lvl); background: var(--surface2); }
+.mpb-choice input { margin: 0; accent-color: var(--lvl-ink); }
+.mpb-statement { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.mpb-statement > div { min-width: 0; max-width: 100%; }
+.mpb-binary { display: flex; flex-wrap: wrap; gap: 8px; }
+.mpb-short { display: grid; gap: 4px; max-width: 18rem; font-weight: 800; }
+.mpb-actions { margin-top: 16px; }
+.mpb-jump { display: flex; flex-wrap: wrap; gap: 6px; padding: 14px 0; margin-bottom: 10px; border-bottom: 1px solid var(--line); }
+.mpb-jump-button { min-width: 40px; min-height: 40px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); font: 800 .95rem var(--font); cursor: pointer; }
+.mpb-jump-button.is-answered { background: var(--lemon); color: var(--lemon-ink); }
+.mpb-jump-button[aria-current="step"] { box-shadow: inset 0 0 0 2px var(--lvl-ink); }
+.mpb-score { margin: 0; font-weight: 800; }
+.mpb-score strong { font-size: 1.75rem; }
+#mpb-score { margin-bottom: 14px; }
+.mpb-review { padding: 10px 0; border-top: 1px solid var(--line); }
+.mpb-review summary { cursor: pointer; font-weight: 800; }
+.mpb-mark { margin-left: 8px; font-size: .9rem; color: var(--muted); }
+.mpb-correct { color: var(--lvl-ink); }
+.mpb-answer { display: grid; gap: 2px; margin: 8px 0; }
+.mpb-review h4 { margin: 12px 0 4px; }
 
 /* ---------- Whiteboard (Bảng viết) ---------- */
 .wb { --wb-ac: #1971C2; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; }
