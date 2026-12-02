@@ -41,29 +41,32 @@ function pdfFile(title) {
   return { pdf, pages: 0 };
 }
 
-function elementBox(rect, page, factor) {
-  const unit = mmPerPixel * factor;
+function elementBox(rect, page, unit, offsetX) {
   return {
-    x: margin.side + (contentWidth * (1 - factor)) / 2 + (rect.left - page.left) * unit,
+    x: offsetX + (rect.left - page.left) * unit,
     y: margin.top + (rect.top - page.top) * unit,
     width: rect.width * unit,
     height: rect.height * unit
   };
 }
 
+const renderedHeight = (page) => Math.max(Math.ceil(page.getBoundingClientRect().height), page.scrollHeight);
+
 async function capturePage(page, stage, signal) {
   signal.throwIfAborted();
   const box = page.getBoundingClientRect();
-  const height = Math.ceil(box.height);
-  // Keep an oversized question together and fit it to the available paper.
-  const factor = Math.min(1, contentHeight / (height * mmPerPixel));
-  const width = Math.ceil(box.width);
+  const height = renderedHeight(page);
+  const width = Math.max(Math.ceil(box.width), page.scrollWidth);
+  // Include overflowing math and fit an oversized question within the paper margins.
+  const unit = Math.min(mmPerPixel, contentHeight / height, contentWidth / width);
+  const x = margin.side + (contentWidth - width * unit) / 2;
   const links = [...page.querySelectorAll('a[href]')].flatMap((anchor) =>
-    [...anchor.getClientRects()].map((rect) => ({ ...elementBox(rect, box, factor), url: anchor.href }))
+    [...anchor.getClientRects()].map((rect) => ({ ...elementBox(rect, box, unit, x), url: anchor.href }))
   );
   const qr = page.querySelector('.qb-sheet-qr img');
   const canvas = await html2canvas(page, {
-    backgroundColor: '#fff', scale: 2 * factor, width, height,
+    backgroundColor: '#fff', scale: 2 * unit / mmPerPixel, width, height,
+    scrollX: 0, scrollY: 0, windowHeight: Math.max(window.innerHeight, height),
     logging: false, useCORS: true, imageTimeout: 20000,
     ignoreElements: (element) => element.parentElement === document.body && element !== stage
   });
@@ -72,8 +75,8 @@ async function capturePage(page, stage, signal) {
     const image = canvas.toDataURL('image/jpeg', .96);
     if (!image.startsWith('data:image/jpeg;')) throw new Error('Could not render the page');
     return {
-      image, ...elementBox({ left: box.left, top: box.top, width, height }, box, factor),
-      links, qr: qr && { ...elementBox(qr.getBoundingClientRect(), box, factor), src: qr.src }
+      image, x, y: margin.top, width: width * unit, height: height * unit,
+      links, qr: qr && { ...elementBox(qr.getBoundingClientRect(), box, unit, x), src: qr.src }
     };
   } finally {
     canvas.width = 0;
@@ -93,12 +96,12 @@ function writePage(file, shot) {
   for (const { x, y, width, height, url } of shot.links) pdf.link(x, y, width, height, { url });
 }
 
-const pageIsFull = (page) => Math.ceil(page.getBoundingClientRect().height) * mmPerPixel > contentHeight;
+const pageOverflows = (page) => renderedHeight(page) * mmPerPixel > contentHeight;
 
 async function fillPages(page, blocks, flush) {
   for (const block of blocks) {
     page.append(block);
-    if (page.childElementCount > 1 && pageIsFull(page)) {
+    if (page.childElementCount > 1 && pageOverflows(page)) {
       block.remove();
       await flush();
       page.replaceChildren(block);
@@ -106,7 +109,7 @@ async function fillPages(page, blocks, flush) {
   }
 }
 
-async function renderWorksheetPdfs({ sheet, qr, title, styleMath, signal, imageProxy, onStage }) {
+async function renderWorksheetPdfs({ sheet, qr, title, styleMath, layoutWorksheet, signal, imageProxy, onStage }) {
   const stage = document.createElement('div');
   stage.className = 'qb-pdf-render';
   stage.setAttribute('aria-hidden', 'true');
@@ -121,6 +124,7 @@ async function renderWorksheetPdfs({ sheet, qr, title, styleMath, signal, imageP
   try {
     if (qr) sheet.append(qr);
     await prepareSheet(sheet, styleMath, imageProxy, imageBlobs, signal);
+    layoutWorksheet?.(sheet);
     qr?.remove();
     const solutions = sheet.querySelector(':scope > .qb-sheet-solutions');
     const questions = [...sheet.children].filter((block) => block !== solutions);
@@ -137,7 +141,7 @@ async function renderWorksheetPdfs({ sheet, qr, title, styleMath, signal, imageP
     if (teacher) writePage(teacher, lastQuestions);
     if (student) {
       page.append(qr);
-      if (pageIsFull(page)) {
+      if (pageOverflows(page)) {
         qr.remove();
         writePage(student, lastQuestions || await capturePage(page, stage, signal));
         page.replaceChildren(qr);

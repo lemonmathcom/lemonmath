@@ -39,7 +39,7 @@ const questionBankText = {
     types: { mc: 'Trắc nghiệm', tf: 'Đúng/sai', sa: 'Trả lời ngắn', tl: 'Tự luận' },
     levels: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao' },
     clear: 'Xóa bộ lọc', loading: 'Đang tải câu hỏi…', error: 'Chưa tải được câu hỏi. Hãy thử lại.', retry: 'Thử lại',
-    count: '{count} câu/bài', empty: 'Không có câu phù hợp với bộ lọc.', more: 'Xem thêm câu',
+    count: '{count} câu', empty: 'Không có câu phù hợp với bộ lọc.', more: 'Xem thêm câu',
     source: 'Xem đề gốc', sourceDocument: 'Xem tài liệu gốc', sourceWorksheet: 'Xem phiếu gốc', sourceLesson: 'Xem bài học',
     reveal: 'Xem đáp án và lời giải', answer: 'Đáp án', solution: 'Lời giải',
     draft: {

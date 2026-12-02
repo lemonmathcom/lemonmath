@@ -1469,10 +1469,11 @@
   function worksheetAnswers(questions) {
     return questions.map((question, i) => `<article class="qb-sheet-answer">
       <h3>${esc(T.print.question)} ${i + 1}</h3>
-      <b>${esc(T.answer)}</b>
-      <div lang="vi">${answerMarkup(question)}</div>
-      <b>${esc(T.solution)}</b>
-      <div lang="vi">${question.explanation}</div>
+      <b class="qb-sheet-answer-label">${esc(T.answer)}</b>
+      <div class="qb-sheet-result" lang="vi">${answerMarkup(question)}</div>
+      <b class="qb-sheet-answer-label">${esc(T.solution)}</b>
+      <span class="qb-sheet-explanation-divider" aria-hidden="true">·</span>
+      <div class="qb-sheet-explanation" lang="vi">${question.explanation}</div>
     </article>`).join('');
   }
 
@@ -1481,6 +1482,31 @@
     solutions.className = 'qb-sheet-solutions';
     solutions.innerHTML = `<h2>${esc(T.print.answersHeading)}</h2>${worksheetAnswers(questions)}`;
     return solutions;
+  }
+
+  function layoutWorksheet(sheet) {
+    const figures = [...sheet.querySelectorAll(':is(.qb-sheet-question, .qb-sheet-answer) img')];
+    const sizes = figures.map((image) => image.getBoundingClientRect());
+    figures.forEach((image, index) => {
+      const { width, height } = sizes[index];
+      if (width && height) {
+        image.style.width = width * .9 + 'px';
+        image.style.height = 'auto';
+      }
+    });
+    const optionLists = [...sheet.querySelectorAll('.qb-sheet-content > .qb-options')]
+      .filter((list) => list.childElementCount === 4);
+    // Try the widest arrangement first, using the rendered text and math widths.
+    optionLists.forEach((list) => { list.dataset.columns = '4'; });
+    const needsTwo = optionLists.filter((list) => list.scrollWidth > list.clientWidth);
+    needsTwo.forEach((list) => { list.dataset.columns = '2'; });
+    const needsWrap = needsTwo.filter((list) => list.scrollWidth > list.clientWidth);
+    needsWrap.forEach((list) => { list.dataset.columns = 'wrap'; });
+    const wrappedHeights = needsWrap.map((list) => list.getBoundingClientRect().height);
+    needsWrap.forEach((list) => { list.dataset.columns = '2-wrap'; });
+    const preferWrap = needsWrap.filter((list, index) =>
+      list.scrollWidth > list.clientWidth || list.getBoundingClientRect().height >= wrappedHeights[index]);
+    preferWrap.forEach((list) => { list.dataset.columns = 'wrap'; });
   }
 
   function makeSheet(questions, draft) {
@@ -1772,7 +1798,7 @@
         draftFeedback(preview, T.print.exportQrTooLarge);
         return;
       }
-      const moduleUrl = new URL('question-bank-pdf.js?v=2', new URL(root.dataset.questionBank, location.href));
+      const moduleUrl = new URL('question-bank-pdf.js?v=3', new URL(root.dataset.questionBank, location.href));
       const { worksheetPdfFile, worksheetPdfPair } = await import(moduleUrl.href);
       run.signal.throwIfAborted();
       const names = {
@@ -1781,7 +1807,7 @@
       };
       const options = {
         sheet: makeSheet(questions, { ...draft, solutions: mode !== 'student' }),
-        qr: qr?.cloneNode(true), title: draft.title, styleMath: drawMath, signal: run.signal,
+        qr: qr?.cloneNode(true), title: draft.title, styleMath: drawMath, layoutWorksheet, signal: run.signal,
         imageProxy: root.dataset.pdfImageProxy,
         onStage: (stage) => {
           if (!run.signal.aborted) draftFeedback(preview, stage === 'questions' ? T.print.exportQuestions : T.print.exportAnswers);
@@ -1805,6 +1831,7 @@
 
   function printSheet(sheet) {
     if (!sheet || document.body.classList.contains('qb-printing')) return;
+    sheet = sheet.cloneNode(true);
     printDialog.close();
     printButton.disabled = true;
     const previousTitle = document.title;
@@ -1812,6 +1839,7 @@
     document.body.append(sheet);
     document.body.classList.add('qb-printing');
     drawMath(sheet);
+    window.addEventListener('beforeprint', () => layoutWorksheet(sheet), { once: true });
     window.addEventListener('afterprint', () => {
       sheet.remove();
       document.body.classList.remove('qb-printing');
