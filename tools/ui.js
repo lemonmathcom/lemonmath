@@ -121,11 +121,12 @@ const UI = {
       middle: ['Lower secondary', 'Grades 6–9 · THCS'],
       high: ['Upper secondary', 'Grades 10–12 · THPT']
     },
-    homeTitle: 'Lemonmath: self-study maths for students, a guide for parents | Grades 1–12',
-    homeDesc: 'Free maths for grades 1–12: students study on their own with step-by-step lessons, and parents can walk beside them.',
-    eyebrow: 'Grades 1–12 · Students study on their own · Parents beside them · Free',
+    homeTitle: 'Free maths for grades 1–12 | Lemonmath',
+    homeDesc: 'Learn Vietnam’s grade 1–12 maths in English or Vietnamese with step-by-step lessons, worked exercises and exam practice. Free to use at your own pace.',
+    eyebrow: 'Free maths for grades 1–12',
     h1: 'Study with passion and excitement',
-    lead: 'Lemonmath helps students study on their own and practise until they feel confident. Parents can support their child without being good at maths. Grades 1–12, Vietnam’s curriculum, in English and Vietnamese.',
+    lead: 'Study Vietnam’s maths curriculum in English or Vietnamese. Work through each lesson at your own pace, practise with worked solutions and prepare for exams.',
+    shareImageAlt: 'Lemonmath’s lemon mascot beside “Free maths for grades 1–12”.',
     pillarsH: 'Four things Lemonmath stands for',
     pillars: [
       ['tree', 'Stronger independent study', 'Every lesson is written so that a student can read it, understand it and do the work alone, at their own pace.'],
@@ -273,11 +274,12 @@ const UI = {
       middle: ['Trung học cơ sở', 'Lớp 6–9 · Lower secondary'],
       high: ['Trung học phổ thông', 'Lớp 10–12 · Upper secondary']
     },
-    homeTitle: 'Lemonmath: con tự học toán, bố mẹ đồng hành | Lớp 1–12, miễn phí',
-    homeDesc: 'Toán lớp 1–12 miễn phí: học sinh tự học với bài giảng từng bước và nhận xét ngay sau bài kiểm tra, phụ huynh có cách đơn giản để đồng hành cùng con.',
-    eyebrow: 'Lớp 1–12 · Con tự học · Bố mẹ đồng hành · Miễn phí',
+    homeTitle: 'Học Toán lớp 1–12 miễn phí | Lemonmath',
+    homeDesc: 'Tự học Toán lớp 1–12 theo chương trình Việt Nam với bài giảng song ngữ Việt – Anh, bài tập có lời giải từng bước và đề ôn thi miễn phí.',
+    eyebrow: 'Toán lớp 1–12 miễn phí',
     h1: 'Học với lòng hăng say và niềm phấn khởi',
-    lead: 'Lemonmath giúp con tự học toán từng bước và luyện đến khi vững. Bố mẹ không cần giỏi toán vẫn đồng hành được cùng con. Lớp 1–12, theo chương trình Việt Nam, song ngữ Việt – Anh.',
+    lead: 'Tự học theo chương trình Toán Việt Nam bằng tiếng Việt hoặc tiếng Anh. Học từng bước, luyện bài có lời giải và ôn thi theo nhịp của mình.',
+    shareImageAlt: 'Linh vật quả chanh Lemonmath bên cạnh dòng chữ “Học Toán lớp 1–12 miễn phí”.',
     pillarsH: 'Bốn điều Lemonmath theo đuổi',
     pillars: [
       ['tree', 'Tăng cường tự học', 'Mỗi bài được viết để học sinh tự đọc, tự hiểu và tự làm được, theo nhịp của riêng mình.'],

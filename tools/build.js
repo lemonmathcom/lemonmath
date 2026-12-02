@@ -305,7 +305,6 @@ function loadPage(lang, name) {
 
 const YEAR = new Date().getUTCFullYear();
 const THEME_ICON = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>';
-const FAVICON = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><path d="M6 62Q14 56 20 46C30 30 45 22 60 22 75 22 90 30 100 46Q106 56 114 62 106 68 100 78 90 94 75 102 60 102 45 102 30 94 20 78 14 68 6 62Z" fill="#FFD93B" stroke="#B8860B" stroke-width="6"/><path d="M60 23C58 10 68 3 84 5 85 17 76 25 60 23Z" fill="#4CAF50"/></svg>');
 
 /*
  * Visitor statistics (optional). In data/curriculum.json, under "site":
@@ -396,7 +395,7 @@ function shell(o) {
   const lang = o.lang, d = o.dir, T = UI[lang], L = LANG[lang];
   const A = (f) => relFile(d, f);
   const canonical = abs(d);
-  const ogImage = site.url + '/assets/og-image.png';
+  const ogImage = site.url + (lang === 'vi' ? '/assets/og-image-vi.png' : '/assets/og-image.png');
   const altLang = other(lang);
   const alternates = o.noindex ? '' : (lang === 'en'
     ? [['en', d], ['vi', o.altDir], ['x-default', d]]
@@ -415,14 +414,19 @@ function shell(o) {
     '<meta name="theme-color" content="#FFD43B">',
     '<meta property="og:site_name" content="' + esc(site.name) + '">',
     '<meta property="og:type" content="' + (o.ogType || 'website') + '">',
-    '<meta property="og:locale" content="' + (lang === 'vi' ? 'vi_VN' : 'en_US') + '">',
+    '<meta property="og:locale" content="' + L.locale.replace('-', '_') + '">',
+    o.noindex ? '' : '<meta property="og:locale:alternate" content="' + LANG[altLang].locale.replace('-', '_') + '">',
     '<meta property="og:title" content="' + esc(o.title) + '">',
     '<meta property="og:description" content="' + esc(o.description) + '">',
     '<meta property="og:url" content="' + esc(canonical) + '">',
     '<meta property="og:image" content="' + esc(ogImage) + '">',
+    '<meta property="og:image:type" content="image/png">',
+    '<meta property="og:image:width" content="1200">',
+    '<meta property="og:image:height" content="630">',
+    '<meta property="og:image:alt" content="' + esc(T.shareImageAlt) + '">',
     '<meta name="twitter:card" content="summary_large_image">',
     (d === L.prefix ? GVERIFY : ''),
-    '<link rel="icon" href="' + FAVICON + '">',
+    '<link rel="icon" type="image/png" sizes="192x192" href="' + A('assets/icons/icon-192.png') + '">',
     '<link rel="manifest" href="' + relFile(d, px.join(L.prefix, 'manifest.webmanifest')) + '">',
     '<link rel="apple-touch-icon" href="' + A('assets/icons/apple-touch-icon.png') + '">',
     '<meta name="apple-mobile-web-app-title" content="' + esc(site.name) + '">',
@@ -506,8 +510,9 @@ function gradeTile(lang, d, g) {
   const full = g.status === 'full' && g.chapters.some((c) => c.lessons.length);
   const ids = [].concat(...g.chapters.map((c) => c.lessons.map((l) => l.id)));
   return '<a class="gtile lvl-' + g.level + (full ? ' full' : '') + '" href="' + relDir(d, gradeDir(lang, g)) + '" data-lessons="' + ids.join(',') + '">' +
-    '<span class="gnum">' + g.n + '</span><span class="glabel">' + esc(T.gradeWord) + '</span>' +
-    '<span class="gbadge">' + esc(full ? T.fullBadge : T.roadmapBadge) + '</span></a>';
+    '<span class="sr">' + esc(gName(lang, g)) + '</span>' +
+    '<span class="gnum" aria-hidden="true">' + g.n + '</span><span class="glabel" aria-hidden="true">' + esc(T.gradeWord) + '</span>' +
+    ' <span class="gbadge">' + esc(full ? T.fullBadge : T.roadmapBadge) + '</span></a>';
 }
 
 function chapterCard(lang, d, ch, linkTo) {
@@ -639,7 +644,8 @@ function homePage(lang) {
     return '<section class="level lvl-' + lvl + '" id="cap-' + lvl + '" aria-labelledby="lv-' + lvl + '"><div class="level-head"><h3 id="lv-' + lvl + '">' + esc(T.levels[lvl][0]) + '</h3><p>' + esc(T.levels[lvl][1]) + '</p></div>' +
       '<div class="gtiles">' + gs.map((g) => gradeTile(lang, d, g)).join('') + '</div></section>';
   };
-  const body = '<section class="hero">\n<div class="hero-text">\n<h1 class="sr">' + esc(T.h1) + '</h1>\n' +
+  const body = '<section class="hero">\n<div class="hero-text">\n<p class="eyebrow">' + esc(T.eyebrow) + '</p>\n<h1>' + esc(T.h1) + '</h1>\n' +
+    '<p class="lead">' + esc(T.lead) + '</p>\n' +
     '<p class="hero-actions"><a class="btn" href="#grades">' + esc(T.pickGrade) + '</a> <a class="btn btn-ghost" href="' + relDir(d, libraryDir(lang)) + '">' + esc(libraryText[lang].nav) + '</a></p>\n<nav class="level-jump" aria-label="' + esc(T.pickGrade) + '">' + ['primary', 'middle', 'high'].map((l) => '<a class="btn btn-ghost" href="' + relDir(d, levelDir(lang, l)) + '">' + esc(T.levels[l][0]) + '</a>').join('') + '</nav>\n</div>\n' +
     '<div class="hero-art" aria-hidden="true">' + mascot({ cls: 'hero-mascot', mood: 'wow' }) + '<span class="float f1">x²</span><span class="float f2">π</span><span class="float f3">∑</span><span class="float f4">√</span></div>\n</section>\n' +
     '<section class="off-promo" aria-labelledby="off-h"><div class="off-promo-text"><p class="eyebrow">' + esc(T.offEyebrow) + '</p><h2 id="off-h">' + esc(T.offH) + '</h2><p>' + esc(T.offLead) + '</p>' +
@@ -662,7 +668,7 @@ function homePage(lang) {
     '<section class="featured" aria-labelledby="g10-h"><h2 id="g10-h">' + esc(T.featuredG10) + '</h2><div class="cards">' + g10.chapters.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div></section>';
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: T.homeTitle, description: T.homeDesc, body, wide: true,
-    jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(d), inLanguage: LANG[lang].htmlLang }]
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(homeDir('en')), inLanguage: LANGS }]
   }), maxDay(lessons.map((l) => l.content[lang].modified)));
 }
 
