@@ -12,6 +12,7 @@
   var d = document, vi = d.documentElement.lang === 'vi', app = d.getElementById('hw-app');
   if (!app) return;
   var title = d.getElementById('hw-title'), pageTitle = title ? title.textContent : '';
+  var themeButton = d.getElementById('theme-btn'), themeParent = themeButton && themeButton.parentNode;
   var API = (app.getAttribute('data-api') || '').replace(/\/+$/, ''), LS = 'lm-hw:';
   function $(s, r) { return (r || d).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); }
@@ -305,6 +306,7 @@
   function setView(next) {
     clearInterval(tickT); clearTimeout(tickT); clearTimeout(syncT); clearTimeout(retryT); clearTimeout(beatT);
     app.onclick = null; app.oninput = null;
+    if (themeButton && app.contains(themeButton)) themeParent.appendChild(themeButton);
     view = next;
     var focused = next === 'work' || next === 'pending';
     d.documentElement.classList.toggle('hw-focus', focused);
@@ -330,6 +332,7 @@
     app.innerHTML = bar('<span id="jn-clock" class="jn-clock"></span><span id="jn-n" class="jn-n"></span><span id="hw-sv" class="hw-sv" role="status"></span>') +
       guidance + (trackAway ? '<p class="hw-note" id="hw-away" role="status"></p>' : '') +
       items.map(function (it, i) { return qHtml(it, i, A); }).join('') + '<p class="jn-end"><button type="button" class="btn" id="hw-submit">' + T.submit + '</button></p>';
+    if (themeButton) $('.jn-bar', app).insertBefore(themeButton, $('#jn-clock', app));
     drawMath(app);
     if (title) title.focus();
     var upd = function () { $('#jn-n').textContent = count() + '/' + items.length + ' ' + T.answered; };
