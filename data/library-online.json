@@ -1109,5 +1109,458 @@
         "solution": "Trả lời: 0,44\nXác suất Công Phượng sút trượt là: $ 1-x $.\nXác suất Quang Hải sút trượt là: $ 1-y $.\nXác suất cả Công Phượng và Quang Hải cùng sút trượt là: $ \\left ( { 1-x } \\right )\\left ( { 1-y } \\right ) $.\nXác suất có ít nhất một cầu thủ sút phạt thành công là: $ 1-\\left ( { 1-x } \\right )\\left ( { 1-y } \\right )=x+y-xy $.\nXác suất cả hai cầu thủ sút phạt thành công là: $ xy $.\nTheo giả thiết ta có: $ x+y-xy=2xy\\Leftrightarrow x+y=3xy $.\nÁp dụng bđt AM − GM, ta có: $ x+y\\ge 2\\sqrt[] { xy } $. Dấu $ ''='' $ xảy ra khi $ x=y $.\nDo đó, từ $ \\left ( { 1 } \\right ) $ ta có: $ x+y=3xy\\ge 2\\sqrt[] { xy }\\Leftrightarrow xy\\ge \\frac { 4 } { 9 } $.\nVậy xác suất để cả hai cầu thủ sút phạt thành công có giá trị nhỏ nhất là $ \\frac { 4 } { 9 }\\simeq 0,44 $."
       }
     ]
+  },
+  {
+    "ma": "ctp6nw",
+    "lop": 12,
+    "loai": "de-luyen",
+    "slug": "thi-thu-tot-nghiep-toan-2026-can-tho-0116",
+    "tieu_de": "Đề thi thử tốt nghiệp THPT Toán 2026 · Cần Thơ · Mã 0116",
+    "nguon": "Sở GD&ĐT thành phố Cần Thơ, kỳ thi thử nghiệm tốt nghiệp THPT năm 2026. Đối chiếu đề ở trang 1–4 và cột 0116 của bảng đáp án ở trang cuối tệp.",
+    "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-nam-2026-mon-toan-so-gddt-can-tho.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/line-equation-space",
+        "skill": "Phương trình chính tắc của đường thẳng trong không gian",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.1",
+        "prompt": "Trong không gian $Oxyz$, đường thẳng đi qua $A(3;-2;1)$ và có vectơ chỉ phương $\\vec u=(4;-5;2)$ có phương trình nào?",
+        "options": [
+          "$\\dfrac{x-3}{4}=\\dfrac{y+2}{5}=\\dfrac{z-1}{2}$",
+          "$\\dfrac{x-4}{3}=\\dfrac{y+5}{-2}=\\dfrac{z-2}{1}$",
+          "$\\dfrac{x+3}{4}=\\dfrac{y-2}{-5}=\\dfrac{z+1}{2}$",
+          "$\\dfrac{x-3}{4}=\\dfrac{y+2}{-5}=\\dfrac{z-1}{2}$"
+        ],
+        "answer": "D",
+        "solution": "Trừ các tọa độ của $A$ ở tử và dùng các thành phần $4,-5,2$ của $\\vec u$ ở mẫu."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Nghiệm của phương trình lượng giác",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.2",
+        "prompt": "Tập nghiệm của phương trình $\\cos x=0$ là tập nào?",
+        "options": [
+          "$\\{\\tfrac{\\pi}{2}+2k\\pi\\mid k\\in\\mathbb Z\\}$",
+          "$\\{\\tfrac{\\pi}{2}+k\\pi\\mid k\\in\\mathbb Z\\}$",
+          "$\\{2k\\pi\\mid k\\in\\mathbb Z\\}$",
+          "$\\{k\\pi\\mid k\\in\\mathbb Z\\}$"
+        ],
+        "answer": "B",
+        "solution": "Các nghiệm cách nhau $\\pi$ và có một nghiệm bằng $\\pi/2$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/vector-coordinate-operations",
+        "skill": "Nhân vectơ với một số",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.3",
+        "prompt": "Trong không gian $Oxyz$, cho $\\vec a=(2;-1;3)$. Tọa độ của $3\\vec a$ là gì?",
+        "options": [
+          "$(6;-3;9)$",
+          "$(-6;3;-9)$",
+          "$(5;2;6)$",
+          "$(6;-1;3)$"
+        ],
+        "answer": "A",
+        "solution": "Nhân từng tọa độ với $3$ được $(6;-3;9)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/antiderivatives",
+        "skill": "Nguyên hàm của lũy thừa",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.4",
+        "prompt": "Họ nguyên hàm của $f(x)=x^4$ là gì?",
+        "options": [
+          "$\\tfrac15x^5+C$",
+          "$4x^5+C$",
+          "$5x^5+C$",
+          "$\\tfrac14x^5+C$"
+        ],
+        "answer": "A",
+        "solution": "Đạo hàm của $\\tfrac15x^5+C$ là $x^4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đọc giá trị cực đại từ bảng biến thiên",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.5",
+        "prompt": "Cho hàm số $y=f(x)$ có bảng biến thiên dưới đây. Giá trị cực đại của hàm số bằng bao nhiêu?\n\n![Bảng biến thiên có các điểm tới hạn x = −2 và x = 2](/assets/img/dropbox/ct0116-bang-bien-thien.png)",
+        "options": [
+          "$2$",
+          "$-2$",
+          "$-3$",
+          "$5$"
+        ],
+        "answer": "D",
+        "solution": "Hàm số chuyển từ tăng sang giảm tại $x=2$ nên giá trị cực đại là $f(2)=5$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/plane-equation",
+        "skill": "Vectơ pháp tuyến từ phương trình tổng quát",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.6",
+        "prompt": "Trong không gian $Oxyz$, mặt phẳng $(P)\\colon x-2y+3z-1=0$ có một vectơ pháp tuyến nào sau đây?",
+        "options": [
+          "$(1;-2;3)$",
+          "$(1;2;3)$",
+          "$(1;2;-1)$",
+          "$(1;-2;-1)$"
+        ],
+        "answer": "A",
+        "solution": "Một vectơ pháp tuyến có các tọa độ bằng hệ số của $x,y,z$, tức $(1;-2;3)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/conditional-probability-intro",
+        "skill": "Công thức xác suất có điều kiện",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.7",
+        "prompt": "Cho hai biến cố $A,B$ với $P(B)>0$. Phát biểu nào đúng?",
+        "options": [
+          "$P(A\\mid B)=P(A)P(B)$",
+          "$P(A\\mid B)=\\dfrac{P(A)}{P(B)}$",
+          "$P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(A)}$",
+          "$P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}$"
+        ],
+        "answer": "D",
+        "solution": "Theo định nghĩa, mẫu số là xác suất của biến cố điều kiện $B$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tìm số hạng của cấp số nhân",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.8",
+        "prompt": "Cấp số nhân $(u_n)$ có $u_1=5$ và công bội $q=2$. Tính $u_4$.",
+        "options": [
+          "$11$",
+          "$40$",
+          "$13$",
+          "$80$"
+        ],
+        "answer": "B",
+        "solution": "$u_4=u_1q^3=5\\cdot 2^3=40$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Tính tuyến tính của tích phân",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.9",
+        "prompt": "Cho $\\int_0^2 f(x)\\,dx=5$ và $\\int_0^2g(x)\\,dx=-2$. Tính $\\int_0^2[f(x)-g(x)]\\,dx$.",
+        "options": [
+          "$-7$",
+          "$7$",
+          "$14$",
+          "$3$"
+        ],
+        "answer": "B",
+        "solution": "Tích phân của hiệu bằng hiệu hai tích phân, nên giá trị cần tìm là $5-(-2)=7$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Đường thẳng song song với mặt phẳng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.10",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Đường thẳng $AB$ song song với mặt phẳng nào?\n\n![Hình chóp S.ABCD, các cạnh khuất AB, AD và SA được vẽ nét đứt](/assets/img/dropbox/ct0116-hinh-chop.png)",
+        "options": [
+          "$(SAD)$",
+          "$(SCD)$",
+          "$(SAB)$",
+          "$(SBC)$"
+        ],
+        "answer": "B",
+        "solution": "Vì đáy là hình bình hành nên $AB\\parallel CD$. Mặt phẳng $(SCD)$ cắt mặt đáy theo $CD$, do đó $AB$ không nằm trong $(SCD)$ và song song với mặt phẳng này."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/sphere-equation",
+        "skill": "Bán kính từ phương trình mặt cầu",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.11",
+        "prompt": "Trong không gian $Oxyz$, mặt cầu $(S)\\colon (x+2)^2+(y-1)^2+(z+4)^2=9$ có bán kính bằng bao nhiêu?",
+        "options": [
+          "$81$",
+          "$9$",
+          "$18$",
+          "$3$"
+        ],
+        "answer": "D",
+        "solution": "Vế phải bằng $R^2=9$ nên $R=3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Công thức nhân đôi của cosin",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.12",
+        "prompt": "Cho $\\sin x=-1$. Tính $\\cos 2x$.",
+        "options": [
+          "$-1$",
+          "$0$",
+          "$3$",
+          "$1$"
+        ],
+        "answer": "A",
+        "solution": "Dùng $\\cos 2x=1-2\\sin^2 x=1-2=-1$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/derivative-real-problems",
+        "skill": "Dùng đạo hàm phân tích lượng khách theo thời gian",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.1",
+        "prompt": "Lượng khách dự một lễ hội được mô hình hóa bởi $B(t)=6t^4-96t^3+384t^2+16$ với $0\\le t\\le12$, trong đó $t$ tính bằng giờ.",
+        "options": [
+          "Tốc độ thay đổi lượng khách tại $t=2$ là $576$ khách/giờ.",
+          "Lượng khách giảm trên khoảng $(4;8)$.",
+          "Tại $t=8$, lượng khách đạt giá trị nhỏ nhất.",
+          "Lượng khách nhiều nhất là $1552$ khách."
+        ],
+        "answer": "TTTF",
+        "solution": "a) Đúng. $B^{\\prime}(t)=24t(t-4)(t-8)$ nên $B^{\\prime}(2)=576$.\n\nb) Đúng. Đạo hàm âm trên $(4;8)$.\n\nc) Đúng. $B(t)=6t^2(t-8)^2+16\\ge16$ và $B(8)=16$.\n\nd) Sai. So sánh các giá trị tại $0,4,8,12$ cho giá trị lớn nhất $B(12)=13840$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/grouped-variance-sd",
+        "skill": "So sánh trung bình và độ lệch chuẩn của số liệu ghép nhóm",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.2",
+        "prompt": "Bảng sau cho biết số tháng có doanh thu trong từng khoảng ở hai năm 2024 và 2025.\n\n![Các nhóm doanh thu: 15 đến dưới 20, 20 đến dưới 25, 25 đến dưới 30 và 30 đến dưới 35 triệu đồng. Tần số 2024: 1, 5, 4, 2. Tần số 2025: 3, 4, 3, 2.](/assets/img/dropbox/ct0116-doanh-thu.png)",
+        "options": [
+          "Độ lệch chuẩn của năm 2024 nhỏ hơn $\\dfrac{43}{10}$ triệu đồng.",
+          "Trung bình tháng của năm 2024 bằng $\\dfrac{305}{12}$ triệu đồng.",
+          "Trung bình tháng của năm 2025 bằng $\\dfrac{145}{6}$ triệu đồng.",
+          "Nếu so theo độ lệch chuẩn, doanh thu năm 2025 ổn định hơn năm 2024."
+        ],
+        "answer": "FTTF",
+        "solution": "Dùng các giá trị đại diện $17{,}5;\\ 22{,}5;\\ 27{,}5;\\ 32{,}5$ và chia tổng có trọng số cho $12$. Hai trung bình lần lượt là $\\dfrac{305}{12}$ và $\\dfrac{145}{6}$, nên b), c) đúng. Từ công thức $s^2=\\overline{x^2}-\\bar x^2$, độ lệch chuẩn 2024 xấp xỉ $4{,}3100$ và 2025 xấp xỉ $5{,}1370$. Do đó a), d) sai."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Trung điểm, mặt phẳng trung trực, đường thẳng và mặt cầu",
+        "levels": [
+          "TH",
+          "NB",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.3",
+        "prompt": "Trong không gian $Oxyz$, cho hai điểm $A(1;2;1)$ và $B(2;-2;0)$.",
+        "options": [
+          "Mặt phẳng trung trực của $AB$ là $x-4y-z-1=0$.",
+          "Trung điểm của $AB$ là $(3;0;1)$.",
+          "Đường thẳng $AB$ có phương trình $\\begin{cases}x=1+t\\\\y=2-4t\\\\z=1-t\\end{cases}$, $t\\in\\mathbb R$.",
+          "Gọi $(S)$ là mặt cầu qua $A,B$ có tâm thuộc $Oz$. Giá trị lớn nhất của $OM$ với $M\\in(S)$ bằng $4$."
+        ],
+        "answer": "TFTT",
+        "solution": "Trung điểm là $I(\\tfrac32;0;\\tfrac12)$ và $\\overrightarrow{AB}=(1;-4;-1)$. Dùng $I$ và vectơ pháp tuyến $\\overrightarrow{AB}$ cho phương trình ở a), nên a) đúng và b) sai. Dùng $A$ và vectơ chỉ phương $\\overrightarrow{AB}$ cho c), nên c) đúng. Tâm $J(0;0;k)$ cách đều $A,B$ khi $5+(k-1)^2=8+k^2$, cho $k=-1$. Khi đó bán kính là $JA=3$, nên $\\max OM=OJ+3=4$. Ý d) đúng."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tập xác định, tiệm cận và xét dấu đạo hàm",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.4",
+        "prompt": "Cho hàm số $f(x)=\\log_2\\dfrac{8-x}{x}$.",
+        "options": [
+          "Tập nghiệm của $f(x)>0$ là $(-\\infty;4)$.",
+          "Đường thẳng $y=-1$ là tiệm cận ngang của đồ thị $f$.",
+          "Hàm số $f$ nghịch biến trên $(0;8)$.",
+          "Hàm số $g(x)=f(x)\\ln2+\\dfrac12x$ không có điểm cực trị."
+        ],
+        "answer": "FFTT",
+        "solution": "Hàm số có miền xác định $(0;8)$. Bất phương trình tương đương $(8-x)/x>1$, cho $(0;4)$, nên a) sai. Miền xác định bị chặn nên b) sai. Ta có $f^{\\prime}(x)=-8/[x(8-x)\\ln2]<0$, nên c) đúng. Vì $x(8-x)\\le16$, $g^{\\prime}(x)=\\tfrac12-8/[x(8-x)]\\le0$ và chỉ bằng $0$ tại $x=4$. Đạo hàm không đổi dấu tại $4$, nên d) đúng."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/plane-equation",
+        "skill": "Lập mặt phẳng từ hai phương và tính khoảng cách",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.1",
+        "prompt": "Trong không gian $Oxyz$, cho đường thẳng $\\Delta\\colon\\dfrac{x-2}{1}=\\dfrac{y-1}{2}=\\dfrac{z}{-1}$. Mặt phẳng $(P)$ chứa $\\Delta$, cắt $Ox,Oy$ lần lượt tại $A,B$ và $AB\\perp\\Delta$. Tính khoảng cách từ $O$ đến $(P)$, làm tròn đến hàng phần trăm.",
+        "options": [],
+        "answer": "0,73",
+        "solution": "Điểm $U(2;1;0)$ thuộc cả $\\Delta$ và $AB$. Đường $AB$ nằm trong $Oxy$ và có một vectơ chỉ phương $(-2;1;0)$ vuông góc với $(1;2;-1)$. Vectơ pháp tuyến của $(P)$ có thể lấy $(1;2;5)$, nên $(P)\\colon x+2y+5z-4=0$. Khoảng cách là $4/\\sqrt{30}\\approx0{,}73$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Thể tích hình chóp cụt và khối lượng đất",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "III.2",
+        "prompt": "Chậu cây có dạng hình chóp cụt tứ giác đều. Hai cạnh đáy lần lượt bằng $1{,}2$ m và $0{,}6$ m, chiều cao bằng $0{,}75$ m. Biết $1\\,\\mathrm{m}^3$ đất nặng $1{,}6$ tấn. Tính khối lượng đất khi đổ đầy chậu, làm tròn đến hàng phần trăm.\n\n![Chậu hình chóp cụt có miệng rộng 0,6 m, đáy rộng 1,2 m và cao 0,75 m](/assets/img/dropbox/ct0116-chau-cay.png)",
+        "options": [],
+        "answer": "1,01",
+        "solution": "Thể tích là $\\dfrac{0{,}75}{3}(1{,}2^2+1{,}2\\cdot0{,}6+0{,}6^2)=0{,}63\\,\\mathrm{m}^3$. Khối lượng là $0{,}63\\cdot1{,}6=1{,}008$ tấn, làm tròn được $1{,}01$ tấn."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Tối ưu diện tích vật liệu của bể nước",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.3",
+        "prompt": "Bể nước dạng hình hộp chữ nhật có thể tích $108\\,\\mathrm{m}^3$ và chiều dài gấp ba lần chiều rộng. Nắp để hở một hình tròn có bán kính bằng $\\tfrac13$ chiều rộng. Tính chiều rộng để chi phí vật liệu cho đáy, nắp và bốn mặt bên nhỏ nhất, với cùng giá vật liệu trên mỗi đơn vị diện tích. Làm tròn đến hàng phần trăm.",
+        "options": [],
+        "answer": "2,94",
+        "solution": "Gọi chiều rộng là $x>0$. Chiều cao là $36/x^2$. Tổng diện tích vật liệu là $S(x)=(6-\\pi/9)x^2+288/x$. Ta có $S^{\\prime}(x)=2(6-\\pi/9)x-288/x^2$, đổi dấu từ âm sang dương tại $x=\\sqrt[3]{144/(6-\\pi/9)}$. Chiều rộng tối ưu xấp xỉ $2{,}94$ m."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/total-probability-bayes",
+        "skill": "Tính xác suất qua hai lần loại bi",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.4",
+        "prompt": "Hộp thứ nhất có 9 bi trắng và 2 bi xanh. Hộp thứ hai có 4 bi trắng và 5 bi xanh. Lấy ngẫu nhiên một bi từ mỗi hộp, rồi chuyển toàn bộ bi còn lại vào hộp thứ ba đang rỗng. Rút ngẫu nhiên một bi từ hộp thứ ba. Tính xác suất rút bi xanh, làm tròn đến hàng phần trăm.",
+        "options": [],
+        "answer": "0,35",
+        "solution": "Hộp thứ ba có đúng 18 bi. Số bi xanh trung bình sau hai lần loại là $7-\\frac{2}{11}-\\frac59$. Lấy trung bình xác suất rút xanh theo các kết quả loại bi cho $\\dfrac{7-2/11-5/9}{18}\\approx0{,}35$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Dùng trung điểm để xác định giao điểm đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.5",
+        "prompt": "Trong không gian $Oxyz$, cho $A(1;2;-1)$, mặt phẳng $(P)\\colon x+3y-2z+3029=0$ và đường thẳng $d\\colon\\dfrac{x-1}{2}=\\dfrac{y+1}{-1}=\\dfrac{z-4}{1}$. Đường thẳng qua $A$ cắt $(P)$ tại $B$, cắt $d$ tại $C(a;b;c)$, và $C$ là trung điểm của $AB$. Tính $a+b+c$.",
+        "options": [],
+        "answer": "1004",
+        "solution": "Đặt $C=(1+2t;-1-t;4+t)$. Vì $C$ là trung điểm, $B=2C-A=(1+4t;-4-2t;9+2t)$. Điều kiện $B\\in(P)$ cho $3000-6t=0$ nên $t=500$. Tổng tọa độ của $C$ bằng $4+2t=1004$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/integral-applications",
+        "skill": "Tính thể tích khối tròn xoay quanh trục Ox",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.6",
+        "prompt": "Quay hình phẳng giới hạn bởi $y=3^x-1$, trục hoành và hai đường thẳng $x=0,x=2$ quanh trục $Ox$. Tính thể tích khối tròn xoay, làm tròn đến hàng phần mười.",
+        "options": [],
+        "answer": "74,9",
+        "solution": "Bán kính tiết diện là $3^x-1$. Tích phân $\\pi\\int_0^2(9^x-2\\cdot 3^x+1)\\,dx$ bằng $\\pi(24/\\ln3+2)\\approx74{,}9$."
+      }
+    ],
+    "phut": 90
+  },
+  {
+    "ma": "xnt5gv",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-the-tich-hinh-tru-hinh-non-mat-cau",
+    "tieu_de": "Toán 9 · Hình cầu, hình trụ và hình nón trong thực tế",
+    "nguon": "Tài liệu tổng hợp Bài toán thực tế, trang 2. Các bài dẫn nguồn đề tuyển sinh lớp 10 Hà Nội, đề khảo sát Sóc Sơn và đề thi thử THCS Xuân Giang.",
+    "sourcePath": "Dùng chung/BÀI TOÁN THỰC TẾ.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g9/spheres",
+        "skill": "Tính diện tích mặt cầu theo bán kính",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 1,
+        "prompt": "Một quả bóng bàn có dạng hình cầu bán kính $2\\,\\mathrm{cm}$. Tính diện tích bề mặt của quả bóng, lấy $\\pi\\approx3{,}14$.",
+        "options": [],
+        "answer": "$50{,}24\\,\\mathrm{cm}^2$.",
+        "solution": "Diện tích bề mặt là $4\\pi R^2=4\\cdot3{,}14\\cdot2^2=50{,}24\\,\\mathrm{cm}^2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính thể tích hình trụ khi biết diện tích đáy",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 2,
+        "prompt": "Một bồn nước dạng hình trụ cao $1{,}75$ m, có diện tích đáy $0{,}32\\,\\mathrm{m}^2$. Khi đầy, bồn chứa bao nhiêu mét khối nước? Bỏ qua bề dày của bồn.",
+        "options": [],
+        "answer": "$0{,}56\\,\\mathrm{m}^3$.",
+        "solution": "Thể tích hình trụ bằng diện tích đáy nhân chiều cao, tức $0{,}32\\cdot1{,}75=0{,}56\\,\\mathrm{m}^3$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g9/spheres",
+        "skill": "Tính diện tích mặt cầu theo đường kính",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 3,
+        "prompt": "Một quả bóng da dạng hình cầu có đường kính $22\\,\\mathrm{cm}$. Tính diện tích da cần dùng nếu bỏ qua hao hụt, lấy $\\pi=3{,}14$.",
+        "options": [],
+        "answer": "$1519{,}76\\,\\mathrm{cm}^2$.",
+        "solution": "Bán kính là $11\\,\\mathrm{cm}$. Diện tích là $4\\cdot3{,}14\\cdot11^2=1519{,}76\\,\\mathrm{cm}^2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính lượng cát cần bổ sung bằng thể tích hình nón",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 4,
+        "prompt": "Đống cát hình nón cao $2$ m và có đường kính đáy $6$ m. Để sửa nhà cần tổng cộng $30\\,\\mathrm{m}^3$ cát. Cần mua thêm bao nhiêu mét khối? Lấy $\\pi=3{,}14$ và làm tròn đến hàng phần trăm.",
+        "options": [],
+        "answer": "$11{,}16\\,\\mathrm{m}^3$.",
+        "solution": "Bán kính đáy là $3$ m. Thể tích đống cát là $\\tfrac13\\cdot3{,}14\\cdot 3^2\\cdot2=18{,}84\\,\\mathrm{m}^3$. Lượng cần bổ sung bằng $30-18{,}84=11{,}16\\,\\mathrm{m}^3$."
+      }
+    ]
   }
 ]

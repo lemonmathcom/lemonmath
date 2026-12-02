@@ -38,7 +38,7 @@ const libraryText = {
       mixed: (topic, minutes) => `Check your understanding of “${topic}” in ${minutes} minutes.`
     },
     count: (shown, total) => `${shown} of ${total} resources`,
-    empty: 'No resources match these filters.', pdf: 'Download PDF', online: 'Open worksheet', solutions: 'Answers and solutions',
+    empty: 'No resources match these filters.', pdf: 'Download PDF', online: 'Open worksheet', onlineExam: 'Open practice exam', solutions: 'Answers and solutions',
     practiceSolutions: 'Solutions for the related worksheet',
     types: { 'de-thi': 'Exam papers', 'de-cuong': 'Revision guides', 'phieu-on-tap': 'Worksheets', 'de-luyen': 'Practice tests' }
   },
@@ -66,7 +66,7 @@ const libraryText = {
       mixed: (topic, minutes) => `Tự kiểm tra kiến thức về “${topic}” trong ${minutes} phút.`
     },
     count: (shown, total) => `${shown} trên ${total} tài liệu`,
-    empty: 'Không có tài liệu phù hợp với bộ lọc.', pdf: 'Tải PDF', online: 'Mở phiếu', solutions: 'Xem đáp án và lời giải',
+    empty: 'Không có tài liệu phù hợp với bộ lọc.', pdf: 'Tải PDF', online: 'Mở phiếu', onlineExam: 'Mở đề luyện', solutions: 'Xem đáp án và lời giải',
     practiceSolutions: 'Xem lời giải phiếu ôn tập',
     types: { 'de-thi': 'Đề thi', 'de-cuong': 'Đề cương', 'phieu-on-tap': 'Phiếu ôn tập', 'de-luyen': 'Đề luyện' }
   }
@@ -82,7 +82,7 @@ if (new Set(onlineWorksheets.map((row) => row.slug)).size !== onlineWorksheets.l
 }
 for (const row of documents) {
   const validFile = row.slug
-    ? row.loai === 'phieu-on-tap' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)
+    ? (row.loai === 'phieu-on-tap' || row.loai === 'de-luyen' && Number.isInteger(row.phut) && row.phut > 0) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)
     : validPdf.test(row.tep_pdf) && (!row.tep_loi_giai || validPdf.test(row.tep_loi_giai));
   if (!/^[a-z2-7]{6}$/.test(row.ma) || !Object.hasOwn(libraryText.vi.types, row.loai) ||
       !validFile) {
@@ -97,7 +97,7 @@ for (const row of documents) {
 }
 
 function studyPeriod(row) {
-  if (row.slug) return 'topic';
+  if (row.slug) return /tốt nghiệp THPT/i.test(row.tieu_de) ? 'tn' : 'topic';
   const folder = row.tep_pdf.split('/')[2];
   if (Object.hasOwn(termPaths, folder)) return termPaths[folder];
   if (/tốt nghiệp THPT/i.test(row.tieu_de)) return 'tn';
@@ -134,7 +134,7 @@ function libraryCard(row, lang, period) {
     ? lookupUrl(row.phieu_on_cung_lop) + '#loi-giai'
     : lookup + (row.slug || row.tep_loi_giai ? '#loi-giai' : '');
   const primary = row.slug
-    ? `<a class="btn" href="${lookup}" aria-describedby="${titleId}">${esc(T.online)}</a>`
+    ? `<a class="btn" href="${lookup}" aria-describedby="${titleId}">${esc(row.loai === 'de-luyen' ? T.onlineExam : T.online)}</a>`
     : `<a class="btn" href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + '?download=1')}" download aria-describedby="${titleId}">${esc(T.pdf)}</a>`;
   const [time, purpose] = studyUse(row, T, period);
 
