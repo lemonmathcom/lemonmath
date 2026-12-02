@@ -1973,5 +1973,382 @@
         "solution": "Ta có $d\\colon y=2x$, $Q(1;2)$ và $R(3;0)$. Gọi $s\\in(1;2)$ là hoành độ giao điểm của đồ thị $f$ và $\\Delta$. Tách hai diện tích ở $s$ rồi lấy hiệu, các đoạn tích phân liền nhau ghép lại thành $\\int_0^2 f(x)\\,dx+\\int_1^3(3-x)\\,dx-\\int_1^2 2x\\,dx=3+2-3=2$."
       }
     ]
+  },
+  {
+    "ma": "glntsw",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 90,
+    "slug": "thi-thu-tot-nghiep-toan-2026-gia-lai-0101",
+    "tieu_de": "Tuyển chọn đề thi thử tốt nghiệp THPT Toán 2026 · Gia Lai · Mã 0101",
+    "nguon": "Sở GD&ĐT tỉnh Gia Lai, kỳ thi thử trước kỳ thi tốt nghiệp THPT 2026. Bản số hóa giữ số thứ tự theo đề gốc và đối chiếu đáp án theo cột 0101. Câu III.5 tiếp tục được kiểm tra từ hình gốc.",
+    "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-nam-2026-mon-toan-so-gddt-gia-lai.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/line-equation-space",
+        "skill": "Đọc vectơ chỉ phương",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.1",
+        "prompt": "Trong không gian $Oxyz$, cho đường thẳng $\\Delta\\colon \\frac{x+1}{-2}=\\frac{y-3}{3}=\\frac{z-2}{-2}$. Vectơ nào là một vectơ chỉ phương của $\\Delta$?",
+        "options": [
+          "$(2;-3;-2)$",
+          "$(-2;3;-2)$",
+          "$(-1;3;2)$",
+          "$(-1;-3;-2)$"
+        ],
+        "answer": "B",
+        "solution": "Đọc các mẫu số theo thứ tự ta được vectơ $(-2;3;-2)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tính khoảng tứ phân vị của mẫu ghép nhóm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.2",
+        "prompt": "Bảng dưới đây thống kê số tiền (nghìn đồng) của 60 khách hàng mua sữa trong một ngày. Tính khoảng tứ phân vị, làm tròn đến hàng phần trăm.\n\n![Bảng tần số và tần số tích lũy về số tiền mua sữa](/assets/img/dropbox/gl0101-tan-so.png)",
+        "options": [
+          "$70{,}87$",
+          "$50{,}00$",
+          "$14{,}23$",
+          "$40{,}00$"
+        ],
+        "answer": "C",
+        "solution": "Vị trí $15$ thuộc nhóm $[60;70)$ và vị trí $45$ thuộc nhóm $[70;80)$. Nội suy cho $Q_1=60+10(15-9)/19$ và $Q_3=70+10(45-28)/23$. Hiệu $Q_3-Q_1\\approx14{,}23$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đọc giá trị cực đại từ đồ thị",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.3",
+        "prompt": "Cho hàm số $y=f(x)$ có đồ thị dưới đây. Giá trị cực đại của hàm số bằng bao nhiêu?\n\n![Đồ thị có cực đại tại hoành độ âm 1 và cực tiểu tại hoành độ 1](/assets/img/dropbox/gl0101-cuc-tri.png)",
+        "options": [
+          "$4$",
+          "$2$",
+          "$-1$",
+          "$1$"
+        ],
+        "answer": "B",
+        "solution": "Điểm cực đại trên đồ thị là $(-1;2)$, nên giá trị cực đại bằng $2$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Tìm tiệm cận ngang của hàm phân thức",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.4",
+        "prompt": "Đồ thị của $y=\\frac{6x-4}{1-2x}$ có tiệm cận ngang nào?",
+        "options": [
+          "$y=-3$",
+          "$x=-3$",
+          "$y=6$",
+          "$y=2$"
+        ],
+        "answer": "A",
+        "solution": "Giới hạn tại vô cực là tỉ số hai hệ số bậc nhất $6/(-2)=-3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/vectors-in-space",
+        "skill": "Kiểm tra hệ thức vectơ của trọng tâm tứ diện",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.5",
+        "prompt": "Cho tứ diện $ABCD$ có trọng tâm $G$ và điểm $M$ tùy ý. Phát biểu nào sai?",
+        "options": [
+          "$\\overrightarrow{AG}=(\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD})/3$",
+          "$\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\vec 0$",
+          "$\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}+\\overrightarrow{MD}=4\\overrightarrow{MG}$",
+          "$\\overrightarrow{AG}=(\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD})/4$"
+        ],
+        "answer": "A",
+        "solution": "Vectơ vị trí của $G$ là trung bình của bốn vectơ vị trí đỉnh. Từ đó có C, rồi đặt $M=G$ và $M=A$ lần lượt thu được B, D. Hệ số $1/3$ trong A sai."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/coordinate-system-space",
+        "skill": "Đọc tọa độ điểm từ vectơ vị trí",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.6",
+        "prompt": "Trong không gian $Oxyz$, điểm $M$ thỏa mãn $\\overrightarrow{OM}=-2\\vec i+\\vec j+3\\vec k$. Tìm tọa độ $M$.",
+        "options": [
+          "$(-2;1;3)$",
+          "$(2;1;3)$",
+          "$(1;-2;3)$",
+          "$(1;2;3)$"
+        ],
+        "answer": "A",
+        "solution": "Các hệ số của $\\vec i,\\vec j,\\vec k$ lần lượt là $-2,1,3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tính số hạng của cấp số nhân",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.7",
+        "prompt": "Cho cấp số nhân $(u_n)$ có $u_1=-2$, $u_2=-4$. Tính $u_6$.",
+        "options": [
+          "$128$",
+          "$-64$",
+          "$64$",
+          "$-128$"
+        ],
+        "answer": "B",
+        "solution": "Công bội bằng $2$, nên $u_6=-2\\cdot2^5=-64$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/antiderivatives",
+        "skill": "Xác định hằng số của nguyên hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.8",
+        "prompt": "Biết $F$ là một nguyên hàm của $f(x)=\\sin x$ trên $\\mathbb R$ và $F(0)=6$. Công thức nào đúng?",
+        "options": [
+          "$F(x)=-\\cos x+7$",
+          "$F(x)=-\\cos x+6$",
+          "$F(x)=-\\cos x+5$",
+          "$F(x)=-\\cos x$"
+        ],
+        "answer": "A",
+        "solution": "$F(x)=-\\cos x+C$. Thay $x=0$ cho $-1+C=6$, nên $C=7$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải phương trình mũ",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.9",
+        "prompt": "Phương trình $3^{x-1}=8$ có nghiệm nào?",
+        "options": [
+          "$x=3$",
+          "$x=\\log_3 8$",
+          "$x=1+\\log_8 3$",
+          "$x=\\log_3 24$"
+        ],
+        "answer": "D",
+        "solution": "Nhân hai vế với $3$ cho $3^x=24$. Lấy lôgarit cơ số $3$ được $x=\\log_3 24$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Chứng minh đường thẳng vuông góc mặt phẳng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.10",
+        "prompt": "Cho hình chóp $S.ABC$ với đáy $ABC$ vuông tại $B$ và $SA\\perp(ABC)$. Gọi $I$ là trung điểm của $BC$. Mặt phẳng nào vuông góc với $BC$?",
+        "options": [
+          "$(SAB)$",
+          "$(SBI)$",
+          "$(SAC)$",
+          "$(SAI)$"
+        ],
+        "answer": "A",
+        "solution": "Đường $BC$ vuông góc với cả $AB$ và $SA$. Hai đường $AB,SA$ cắt nhau trong $(SAB)$, nên $BC\\perp(SAB)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bất phương trình lôgarit",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.11",
+        "prompt": "Tìm tập nghiệm của $\\log_{0{,}5}x>0$.",
+        "options": [
+          "$(1;+\\infty)$",
+          "$(0;+\\infty)$",
+          "$(-\\infty;1)$",
+          "$(0;1)$"
+        ],
+        "answer": "D",
+        "solution": "Với điều kiện $x>0$, do cơ số nhỏ hơn $1$, bất phương trình tương đương $x<1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/antiderivatives",
+        "skill": "Tìm nguyên hàm của lũy thừa",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.12",
+        "prompt": "Tìm họ nguyên hàm của $f(x)=x^{2026}$ trên $\\mathbb R$.",
+        "options": [
+          "$2027x^{2027}+C$",
+          "$\\frac{x^{2027}}{2026}+C$",
+          "$2026x^{2027}+C$",
+          "$\\frac{x^{2027}}{2027}+C$"
+        ],
+        "answer": "D",
+        "solution": "Ta có $\\int x^{2026}\\,dx=x^{2027}/2027+C$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/asymptotes",
+        "skill": "Suy dấu tham số từ đồ thị và tiệm cận",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "II.1",
+        "prompt": "Xét hàm số $y=\\frac{bx-c}{x-a}$ với $ab\\ne0$, có đồ thị dưới đây.\n\n![Hai nhánh đồ thị với hai đường tiệm cận nét đứt](/assets/img/dropbox/gl0101-tiem-can.png)",
+        "options": [
+          "$a>0$, $b>0$.",
+          "$c-ab>0$.",
+          "$a>0$, $b<0$, $c-ab<0$.",
+          "$a>0$, $b>0$, $c-ab<0$."
+        ],
+        "answer": "TFFT",
+        "solution": "Tiệm cận đứng $x=a$ nằm bên phải trục tung, còn tiệm cận ngang $y=b$ nằm trên trục hoành. Với $x>a$, nhánh bên phải nằm trên $y=b$. Từ $y-b=(ab-c)/(x-a)$ suy ra $ab-c>0$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/antiderivatives",
+        "skill": "Tìm số lượng từ tốc độ tăng",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "II.2",
+        "prompt": "Một quần thể vi khuẩn có 500 cá thể lúc bắt đầu và 600 cá thể sau một ngày. Số lượng $P(t)$ có đạo hàm $P^{\\prime}(t)=k\\sqrt t$ với $0\\le t\\le17$ và $k$ không đổi.",
+        "options": [
+          "$P^{\\prime}(t)$ là một nguyên hàm của $P(t)$.",
+          "$P(0)=500$.",
+          "$P(t)=\\frac23 kt\\sqrt t+C$ với $C$ là hằng số xác định.",
+          "$P(16)=9600$."
+        ],
+        "answer": "FTTF",
+        "solution": "Tích phân cho $P(t)=\\frac23 kt\\sqrt t+C$. Từ $P(0)=500$ và $P(1)=600$ được $C=500$, $k=150$. Vậy $P(16)=500+100\\cdot64=6900$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tính xác suất theo thứ tự rút không hoàn lại",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "II.3",
+        "prompt": "Một lớp có 35 học sinh. Giáo viên chuẩn bị 35 phong bì, trong đó 5 phong bì có tiền, rồi lần lượt cho mỗi học sinh chọn ngẫu nhiên một phong bì trong số còn lại.",
+        "options": [
+          "Học sinh đầu tiên có xác suất chọn trúng là $\\frac17$.",
+          "Học sinh đầu tiên có xác suất chọn trúng cao hơn hẳn mọi học sinh khác.",
+          "Học sinh cuối cùng có xác suất chọn trúng cao hơn hẳn mọi học sinh khác.",
+          "Xác suất chọn trúng của tất cả học sinh bằng nhau."
+        ],
+        "answer": "TFFT",
+        "solution": "Thứ tự chọn là một hoán vị ngẫu nhiên. Mỗi phong bì có cùng khả năng xuất hiện ở mỗi vị trí, nên xác suất chọn trúng ở mỗi lượt là $5/35=1/7$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/line-equation-space",
+        "skill": "Mô hình hóa chuyển động thẳng đều trong không gian",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "II.4",
+        "prompt": "Trong không gian $Oxyz$ với đơn vị mét, cabin cáp treo xuất phát từ $A(-1;2;6)$ và chạy thẳng đều theo hướng $\\vec u=(0;-3;4)$ với tốc độ 5 m/s. Sau 6 giây cabin đến $T(a;b;c)$.",
+        "options": [
+          "$\\overrightarrow{AT}$ và $\\vec u$ cùng hướng.",
+          "Đường $AT$ có phương trình $x=-1+t$, $y=2-3t$, $z=6+4t$ với $t\\in\\mathbb R$.",
+          "$AT=36$ m.",
+          "$12a-b+c=34$."
+        ],
+        "answer": "TFFT",
+        "solution": "Vì $\\|\\vec u\\|=5$ và cabin đi 30 m, $\\overrightarrow{AT}=6\\vec u$. Vậy $T=(-1;-16;30)$ và $12a-b+c=34$. Trên $AT$, hoành độ luôn bằng $-1$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Tính khoảng cách giữa hai đường thẳng chéo nhau",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.1",
+        "prompt": "Cho hình hộp chữ nhật $ABCD.A^{\\prime}B^{\\prime}C^{\\prime}D^{\\prime}$ có $AB=2$, $BC=3$, $CC^{\\prime}=6$. Gọi $I$ là trung điểm $AA^{\\prime}$ và $G$ là trọng tâm tam giác $BCD$. Tính khoảng cách giữa $B^{\\prime}D^{\\prime}$ và $IG$, làm tròn kết quả cuối cùng đến hàng phần trăm.",
+        "options": [],
+        "answer": "3.12",
+        "solution": "Chọn $A=(0;0;0)$, $B=(2;0;0)$, $D=(0;3;0)$, $A^{\\prime}=(0;0;6)$. Khi đó $I=(0;0;3)$, $G=(4/3;2;0)$ và $B^{\\prime}=(2;0;6)$. Tích có hướng của $(-2;3;0)$ và $(4/3;2;-3)$ là $(-9;-6;-8)$. Chiếu $\\overrightarrow{B^{\\prime}I}=(-2;0;-3)$ lên pháp tuyến chung được khoảng cách $42/\\sqrt{181}\\approx3{,}12$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Tìm chi phí thấp nhất theo ràng buộc dinh dưỡng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.2",
+        "prompt": "Giá mỗi bao thức ăn $X$ và $Y$ lần lượt là 260 và 210 nghìn đồng. Mỗi bao $X$ chứa 2 đơn vị mỗi chất $A,B,C$. Mỗi bao $Y$ chứa lần lượt 1, 9 và 3 đơn vị các chất đó. Cần ít nhất 12 đơn vị $A$, 36 đơn vị $B$ và 24 đơn vị $C$. Tính chi phí nhỏ nhất theo nghìn đồng.",
+        "options": [],
+        "answer": "2040",
+        "solution": "Gọi $x,y$ là số bao mỗi loại. Chi phí bằng $90(2x+y)+40(2x+3y)\\ge90\\cdot12+40\\cdot24=2040$. Chọn $x=3,y=6$ đạt cận này và cho $2x+9y=60$ đơn vị $B$, đủ cả ba chất."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Tối đa hóa lợi nhuận khi biết hàm chi phí",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.3",
+        "prompt": "Một hộ sản xuất $x$ kg sản phẩm mỗi ngày, với $0<x<14$. Chi phí là $C(x)=x^3-3x^2-19x+200$ nghìn đồng. Toàn bộ sản phẩm được bán với giá 170 nghìn đồng/kg. Tính lợi nhuận tối đa mỗi ngày theo nghìn đồng.",
+        "options": [],
+        "answer": "1015",
+        "solution": "Lợi nhuận là $L(x)=-x^3+3x^2+189x-200$. Đạo hàm $L^{\\prime}(x)=-3(x-9)(x+7)$ dương trước $9$ và âm sau $9$ trên miền xét. Giá trị lớn nhất là $L(9)=1015$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Tính diện tích từ ba hoành độ liên tiếp trên parabol",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.4",
+        "prompt": "Ba điểm $A,B,C$ trên parabol $y=x^2$ có hoành độ là ba số nguyên liên tiếp đều lớn hơn 2026. Tính diện tích tam giác $ABC$.",
+        "options": [],
+        "answer": "1",
+        "solution": "Gọi các hoành độ là $n,n+1,n+2$. Khi đó $\\overrightarrow{AB}=(1;2n+1)$ và $\\overrightarrow{AC}=(2;4n+4)$. Diện tích bằng nửa giá trị tuyệt đối của định thức, tức $\\left|(4n+4)-2(2n+1)\\right|/2=1$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tối đa hóa kỳ vọng khi chọn số cửa",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.6",
+        "prompt": "Có sáu cánh cửa. Năm cửa có 120 USD mỗi cửa và một cửa khiến người chơi mất toàn bộ tiền trong lượt chọn. Chọn một số cửa rồi mở cùng lúc. Nếu chọn số cửa tối ưu thì số tiền nhận được kỳ vọng là bao nhiêu USD?",
+        "options": [],
+        "answer": "180",
+        "solution": "Chọn $k$ cửa thì xác suất tránh cửa mất tiền là $(6-k)/6$. Kỳ vọng bằng $120k(6-k)/6=180-20(k-3)^2$, lớn nhất bằng $180$ USD tại $k=3$."
+      }
+    ]
   }
 ]
