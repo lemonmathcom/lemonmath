@@ -1,7 +1,7 @@
 'use strict';
 /*
  * Bộ sinh câu tự động cho Ngân hàng câu hỏi (chủ dự án chốt 1/12/2026).
- * Mỗi bài học tính toán ở tiểu học có một danh sách "dạng" (LESSONS bên dưới); mỗi dạng là một hàm sinh câu
+ * Mỗi bài học có hỗ trợ có một danh sách dạng; mỗi dạng là một hàm sinh câu
  * từ bộ số ngẫu nhiên có hạt giống cố định, nên cùng một mã câu luôn ra cùng một đề (link chia sẻ, phiếu đã lưu không đổi).
  * Mọi đáp án được TÍNH bằng mã, không viết tay; phương án nhiễu là kết quả của lỗi hay gặp.
  *
@@ -12,6 +12,7 @@
  */
 
 const GEN_VERSION = 1; // đổi số này thì toàn bộ câu tự sinh đổi đề
+const secondaryLessons = require('./question-gen-secondary.js');
 
 // ---------------------------------------------------------------- số ngẫu nhiên có hạt giống
 function hash(text) {
@@ -553,7 +554,7 @@ G.ratioPercent = (r) => {
 
 // ---------------------------------------------------------------- bài học → các dạng
 // [tên hàm sinh, tuỳ chọn, mức (nếu hàm không tự đặt)]
-const LESSONS = {
+const primaryLessons = {
   'g1/addition-within-10': [['add', { max: 10 }, 'NB'], ['missingAdd', { max: 10 }]],
   'g1/subtraction-within-10': [['sub', { max: 10 }, 'NB'], ['missingSub', { max: 10 }]],
   'g1/addition-subtraction-facts-to-10': [['add', { max: 10 }, 'NB'], ['sub', { max: 10 }, 'NB'], ['moreFewer', { max: 9 }]],
@@ -660,6 +661,7 @@ const LESSONS = {
   'g5/g5-review-decimals-percent': [['decimal', { op: 'add' }], ['decimal', { op: 'mul' }], ['percentOf', {}], ['ratioPercent', {}]],
   'g5/g5-review-motion-word-problems': [['speed', {}], ['meet', {}], ['sumRatio', {}], ['sumDiff', {}]]
 };
+const LESSONS = { ...primaryLessons, ...secondaryLessons };
 
 // ---------------------------------------------------------------- tạo câu
 const LETTERS = 'ABCD';
@@ -671,13 +673,13 @@ function finish(raw, r, wantSa) {
   const seen = new Set([fmt(raw.ans)]), wrong = [];
   const ds = (raw.ds || []).slice(0, 1).concat((raw.ds || []).slice(1).sort(() => r() - 0.5));
   for (const d of ds) {
-    if (numeric && (typeof d !== 'number' || !Number.isFinite(d) || d <= 0)) continue;
+    if (numeric && (typeof d !== 'number' || !Number.isFinite(d) || (!raw.signed && d <= 0))) continue;
     const s = fmt(numeric ? round(d) : d);
     if (!seen.has(s) && wrong.length < 3) { seen.add(s); wrong.push(numeric ? round(d) : d); }
   }
   for (let k = 1; numeric && wrong.length < 3 && k < 60; k++) {
     const step = Number.isInteger(raw.ans) ? 1 : 0.1, y = round(raw.ans + (k % 2 ? 1 : -1) * Math.ceil(k / 2) * step);
-    if (y > 0 && !seen.has(fmt(y))) { seen.add(fmt(y)); wrong.push(y); }
+    if ((raw.signed || y > 0) && !seen.has(fmt(y))) { seen.add(fmt(y)); wrong.push(y); }
   }
   if (wrong.length < 3) return null;
   let list = [raw.ans, ...wrong];
@@ -690,14 +692,15 @@ function finish(raw, r, wantSa) {
 function generateLesson(rel, count) {
   const specs = LESSONS[rel];
   if (!specs) return [];
+  const secondary = Object.hasOwn(secondaryLessons, rel);
   const out = [], seen = new Set();
   for (let i = 0, tries = 0; out.length < count && tries < count * 20; tries++) {
     const r = rng(hash(`${GEN_VERSION}|${rel}|${tries}`));
-    const [name, opt, level] = specs[tries % specs.length];
-    const raw = G[name](r, opt || {});
+    const spec = specs[tries % specs.length];
+    const raw = secondary ? spec[1](r) : G[spec[0]](r, spec[1] || {});
     if (!raw || seen.has(raw.q)) continue;
     // khoảng một phần ba là câu trả lời ngắn (không dùng cho mức NB)
-    const lv = raw.level || level || 'TH';
+    const lv = raw.level || spec[secondary ? 0 : 2] || 'TH';
     const item = finish(raw, r, lv !== 'NB' && out.length % 3 === 2);
     if (!item) continue;
     seen.add(raw.q);

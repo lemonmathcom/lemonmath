@@ -46,10 +46,11 @@ test('uses the extended topic mapping, with one identity for a duplicate across 
   assert.equal(fractions.items[0].generated, undefined);
 });
 
-test('selects matching questions without repeats, using fresh generated questions to make up a shortfall', () => {
+test('uses generated questions only when the matching authored questions cannot fill the set', () => {
   const pool = [{ id: 1, generated: true }, { id: 2 }, { id: 3 }, { id: 4, generated: true }, { id: 5 }];
   const draw = (count, previous = []) => selectQuestions(pool, count, new Set(previous), sampleIndexes).map((item) => item.id);
   assert.ok(draw(3).every((id) => [2, 3, 5].includes(id)));
-  assert.deepEqual(draw(5, [3, 4]).map((id) => [2, 5].includes(id) ? 0 : id), [0, 0, 1, 3, 4]);
+  assert.deepEqual(draw(3, [2, 3]).sort(), [2, 3, 5]);
+  assert.deepEqual(draw(5, [3, 4]).map((id) => [2, 5].includes(id) ? 0 : id), [0, 0, 3, 1, 4]);
   assert.equal(new Set(draw(5)).size, pool.length);
 });

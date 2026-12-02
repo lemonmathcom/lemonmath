@@ -8,8 +8,9 @@
   function selectQuestions(pool, count, previous, sampleIndexes) {
     const tiers = [[], [], [], []];
     for (const item of pool) {
-      const old = previous.has(item.id) ? 2 : 0;
-      tiers[old + Number(Boolean(item.generated))].push(item);
+      const generated = item.generated ? 2 : 0;
+      const repeated = previous.has(item.id) ? 1 : 0;
+      tiers[generated + repeated].push(item);
     }
     const selected = [];
     for (const tier of tiers) {

@@ -43,6 +43,31 @@ test('cùng hạt giống thì cùng đề', () => {
   assert.deepStrictEqual(a, b);
 });
 
+test('mỗi lớp 6–12 có câu theo bài ở mức thông hiểu và vận dụng', () => {
+  for (let grade = 6; grade <= 12; grade++) {
+    const ids = Object.keys(LESSONS).filter((id) => id.startsWith('g' + grade + '/'));
+    const levels = new Set(ids.flatMap((id) => generateLesson(id, PER).map((q) => q.level)));
+    assert.ok(levels.has('TH') && levels.has('VD'), 'Lớp ' + grade);
+  }
+});
+
+test('kiểm tra lại đáp số hình học và ứng dụng tích phân từ dữ kiện đề', () => {
+  const answer = (q) => q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)].replace(/\$|\\,/g, '');
+  for (const q of generateLesson('g7/triangle-angle-sum', PER)) {
+    const [a, b] = Array.from(q.q.matchAll(/(\d+)\^\\circ/g), (m) => Number(m[1]));
+    assert.strictEqual(Number(answer(q)), 180 - a - b, q.q);
+  }
+  for (const q of generateLesson('g12/integral-applications', PER)) {
+    const a = Number(/y=(\d*)x\^2/.exec(q.q)[1] || 1);
+    const b = Number(/y=(\d+)x(?!\^)/.exec(q.q)[1]);
+    const key = answer(q);
+    const fraction = /^\\dfrac\{(\d+)\}\{(\d+)\}$/.exec(key);
+    const [n, d] = fraction ? [Number(fraction[1]), Number(fraction[2])] : [Number(key), 1];
+    assert.strictEqual(n * 6 * a * a, d * b ** 3, q.q);
+    assert.ok(!q.expl.includes('${b}'), 'lời giải phải dùng hệ số trên đề');
+  }
+});
+
 test('đáp án trắc nghiệm nằm đúng chỗ (kiểm lại bằng phép tính)', () => {
   // bảng nhân / chia: đọc hai số trong đề, tính lại
   for (const rel of ['g3/six-times-table', 'g3/nine-times-table', 'g2/two-times-table']) {

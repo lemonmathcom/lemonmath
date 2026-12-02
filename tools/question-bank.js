@@ -675,7 +675,7 @@ function lemonmathQuestions(grades) {
   return { questions, titles };
 }
 
-// Câu tự sinh (tools/question-gen.js): mỗi bài tính toán ở tiểu học có GENERATED_PER câu, cùng mã luôn cùng đề
+// Câu tự sinh (tools/question-gen.js): mỗi bài được hỗ trợ có GENERATED_PER câu, cùng mã luôn cùng đề
 const GENERATED_PER = 24;
 function generatedQuestions(grades) {
   const { generateLesson } = require('./question-gen.js');
