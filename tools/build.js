@@ -27,7 +27,7 @@ const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir } = require('./library.js');
-const { dropboxLibraryDir, dropboxPages, renderDropboxPage } = require('./library-dropbox.js');
+const { dropboxLibraryDir, dropboxExamDir, dropboxPages, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const { slim, addScripts } = require('./slim-math.js');
 
@@ -562,6 +562,8 @@ function examsPage(lang, intro) {
   };
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     '<header class="gradehead"><div><p class="eyebrow">' + esc(T.examsEyebrow) + '</p><h1>' + esc(intro.meta.title) + '</h1><p class="lead">' + esc(intro.meta.description) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' + pageActions(lang, d) +
+    '<p class="hero-actions"><a class="btn btn-ghost" href="' + relDir(d, dropboxExamDir(lang)) + '">' +
+    esc(lang === 'vi' ? 'Đề học sinh giỏi từ kho gốc' : 'Original competition papers') + '</a></p>' +
     ['bank', 'vn', 'intl', 'skills'].map(block).join('\n') +
     '\n<div class="prose">\n' + resolveLinks(intro.rendered.html, d, lang, 'exams') + '\n</div>';
   put(lang, d, alt, shell({
@@ -602,12 +604,14 @@ function dropboxLibraryPages(lang) {
   for (const page of dropboxPages(lang)) {
     const d = page.dir;
     const alt = otherRoot + d.slice(root.length);
-    const title = page.root ? rootTitle : page.name;
+    const examTitle = vi ? 'Đề học sinh giỏi từ kho gốc' : 'Original competition papers';
+    const title = page.root ? rootTitle : page.examRoot ? examTitle : page.name;
     const pageNumber = page.page > 1 ? ` · ${vi ? 'Trang' : 'Page'} ${page.page}` : '';
     const description = vi ? 'Tải các tệp tài liệu gốc theo thư mục nguồn.' : 'Download the original files by source folder.';
     const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}">
       <a href="/${libraryDir(lang)}/">${esc(libraryText[lang].nav)}</a>
-      ${page.root ? '' : `<a href="/${root}/">${esc(rootTitle)}</a>`}</nav>
+      ${page.root ? '' : `<a href="/${root}/">${esc(rootTitle)}</a>`}
+      ${page.exam ? `<a href="/${dropboxExamDir(lang)}/">${esc(examTitle)}</a>` : ''}</nav>
       <header class="gradehead"><div><h1>${esc(title + pageNumber)}</h1></div></header>${renderDropboxPage(lang, page)}`;
     put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title + pageNumber), description, body }),
       isoDay(gitDate('data/library-dropbox.json')));

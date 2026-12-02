@@ -11,9 +11,16 @@
         "type": "mc",
         "lesson": "g12/asymptotes",
         "skill": "Xác định tham số từ các đường tiệm cận",
-        "levels": ["VD"],
+        "levels": [
+          "VD"
+        ],
         "prompt": "Đồ thị hàm số $y=\\dfrac{(3m-n)x^2+(m+1)x+2}{x^2+2x+n-9}$ nhận trục hoành làm tiệm cận ngang và trục tung làm tiệm cận đứng. Tính $m+n$.",
-        "options": ["$6$", "$9$", "$12$", "$15$"],
+        "options": [
+          "$6$",
+          "$9$",
+          "$12$",
+          "$15$"
+        ],
         "answer": "C",
         "solution": "Chia cả tử và mẫu cho $x^2$ rồi cho $x\\to+\\infty$, ta được giới hạn $3m-n$. Vì tiệm cận ngang là $y=0$ nên $n=3m$. Để $x=0$ là tiệm cận đứng, mẫu phải bằng $0$ tại $x=0$, tức $n=9$. Khi đó tử tại $0$ bằng $2$, nên hàm số thực sự có tiệm cận đứng ở đó. Suy ra $m=3$ và $m+n=12$."
       },
@@ -21,7 +28,12 @@
         "type": "tf",
         "lesson": "g12/graphing-functions",
         "skill": "Khảo sát hàm phân thức bậc hai trên bậc nhất",
-        "levels": ["NB", "TH", "VD", "TH"],
+        "levels": [
+          "NB",
+          "TH",
+          "VD",
+          "TH"
+        ],
         "prompt": "Xét hàm số $f(x)=\\dfrac{x^2+2x+3}{x+2}$. Xác định mỗi khẳng định sau đúng hay sai.",
         "options": [
           "Đồ thị có tiệm cận đứng $x=-2$.",
@@ -36,7 +48,9 @@
         "type": "sa",
         "lesson": "g12/vector-coordinate-operations",
         "skill": "Tọa độ của hai vectơ cùng hướng",
-        "levels": ["TH"],
+        "levels": [
+          "TH"
+        ],
         "prompt": "Trong không gian $Oxyz$, cho $\\vec a=(3,m+1,6)$ và $\\vec b=(1,2,n-2)$. Biết hai vectơ cùng hướng. Tính $m+n$.",
         "options": [],
         "answer": "9",
@@ -46,11 +60,617 @@
         "type": "tl",
         "lesson": "g12/line-equation-space",
         "skill": "Tìm hình chiếu và khoảng cách từ điểm đến đường thẳng",
-        "levels": ["VD"],
+        "levels": [
+          "VD"
+        ],
         "prompt": "Trong không gian $Oxyz$, cho điểm $P(6,2,7)$ và đường thẳng $d$ gồm các điểm $M(t)=(1+2t,-1+t,2+2t)$ với $t\\in\\mathbb{R}$. Tìm tọa độ hình chiếu vuông góc $H$ của $P$ lên $d$ và tính khoảng cách từ $P$ đến $d$.",
         "options": [],
         "answer": "$H=\\left(\\dfrac{55}{9},\\dfrac{14}{9},\\dfrac{64}{9}\\right)$ và $d(P,d)=\\dfrac{\\sqrt{2}}{3}$.",
         "solution": "Điểm $H$ là điểm trên $d$ gần $P$ nhất. Với $M(t)\\in d$, ta có\n\n$$PM(t)^2=(2t-5)^2+(t-3)^2+(2t-5)^2=9t^2-46t+59.$$\n\nHoàn thành bình phương được $PM(t)^2=9\\left(t-\\dfrac{23}{9}\\right)^2+\\dfrac29$. Giá trị nhỏ nhất là $\\dfrac29$, đạt tại $t=\\dfrac{23}{9}$. Thay vào tọa độ của $M(t)$ được $H=\\left(\\dfrac{55}{9},\\dfrac{14}{9},\\dfrac{64}{9}\\right)$ và $PH=\\dfrac{\\sqrt2}{3}$."
+      }
+    ]
+  },
+  {
+    "ma": "gkm3wx",
+    "lop": 10,
+    "loai": "phieu-on-tap",
+    "slug": "de-hsg-toan-10-trieu-son-4",
+    "tieu_de": "Tuyển chọn đề HSG Toán 10 · Triệu Sơn 4",
+    "nguon": "Đề HSG Toán 10, Triệu Sơn 4, Thanh Hóa, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "sourcePath": "Lớp 10/  G13-HSG10-24-25-TRIỆU SƠN 4, THANH HÓA_HDG_20-TN,6-DS,6-TLN,.docx",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g10/sets-and-set-operations",
+        "skill": "Tập hợp và các phép toán trên tập hợp",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 1,
+        "prompt": "Cho hai tập hợp $ A=(-3;4] $ và $ B=[2;6] $. Trong các mệnh đề sau, mệnh đề nào sai?",
+        "options": [
+          "$ A\\cap B=[2;4] $.",
+          "$ A\\cup B=(-3;6] $.",
+          "$ A\\setminus B=(-3;2] $.",
+          "$ B\\setminus A=(4;6] $."
+        ],
+        "answer": "C",
+        "solution": "Chọn C\nTa có: $ A\\cap B=[2;4] $; $ A\\cup B=(-3;6] $; $ A\\setminus B=(-3;2) $ và $ B\\setminus A=(4;6] $. Vậy C sai."
+      },
+      {
+        "type": "mc",
+        "lesson": "g10/linear-inequality-two-variables",
+        "skill": "Bất phương trình bậc nhất hai ẩn",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": 8,
+        "prompt": "Điểm nào dưới đây thuộc miền nghiệm của bất phương trình $ 2x-2y-1 < 0 $?",
+        "options": [
+          "$ Q(1;1) $.",
+          "$ P(2;-2) $.",
+          "$ N(1;0) $.",
+          "$ M(1;-2) $."
+        ],
+        "answer": "A",
+        "solution": "Chọn A\nTa có:\n$ Q(1;1):2-2-1 < 0\\Leftrightarrow -1 < 0 $ nên điểm $ Q(1;1) $ thuộc miền nghiệm của bất phương trình.\n$ P(2;-2):4+4-1 < 0\\Leftrightarrow 7 < 0 $ nên điểm $ P(2;-2) $ không thuộc miền nghiệm của bất phương trình.\n$ N(1;0):2-0-1 < 0\\Leftrightarrow 1 < 0 $ nên điểm $ N(1;0) $ không thuộc miền nghiệm của bất phương trình.\n$ M(1;-2):2+4-1 < 0\\Leftrightarrow 5 < 0 $ nên điểm $ M(1;-2) $ không thuộc miền nghiệm của bất phương trình."
+      },
+      {
+        "type": "mc",
+        "lesson": "g10/sets-and-set-operations",
+        "skill": "Tập hợp và các phép toán trên tập hợp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 14,
+        "prompt": "Cho hai tập hợp $ A=[-5;2] $ và $ B=[m-2;m+3] $. Số giá trị nguyên của tham số $ m $ để $ A\\cap B\\ne \\varnothing  $ là",
+        "options": [
+          "12.",
+          "11.",
+          "13.",
+          "10."
+        ],
+        "answer": "C",
+        "solution": "Hai khoảng đóng giao nhau khi đầu trái của mỗi khoảng không vượt quá đầu phải của khoảng kia. Do đó $m-2\\le 2$ và $m+3\\ge -5$, tương đương $-8\\le m\\le 4$. Có $4-(-8)+1=13$ giá trị nguyên, kể cả hai đầu mút. Chọn C."
+      },
+      {
+        "type": "mc",
+        "lesson": "g10/sets-and-set-operations",
+        "skill": "Tập hợp và các phép toán trên tập hợp",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 20,
+        "prompt": "Cho tập hợp $ M=\\{(x;y):x,y\\in \\mathbb{R},x ^ { 2 } +y ^ { 2 } \\le 0\\} $. Khi đó tập hợp M có bao nhiêu tập con?",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "Vô số"
+        ],
+        "answer": "C",
+        "solution": "Chọn C\n$ M=\\{(0;0)\\} $ chỉ có một phần tử nên $ M $ có hai tập con là $ \\varnothing  $ và chính nó."
+      },
+      {
+        "type": "tf",
+        "lesson": "g10/triangle-relations",
+        "skill": "Hệ thức lượng trong tam giác",
+        "levels": [
+          "TH",
+          "TH",
+          "VD",
+          "TH"
+        ],
+        "sourceNumber": 22,
+        "prompt": "Cho tam giác ABC với $ BC=\\sqrt[] { 6 },CA=2,AB=1+\\sqrt[] { 3 } $. Các mệnh đề sau đúng hay sai?",
+        "options": [
+          "$ A=45 ^ { {}^\\circ  }  $.",
+          "$ sinB=\\frac { \\sqrt[] { 2 } } { 2 } $.",
+          "Bán kính đường tròn ngoại tiếp $ \\vartriangle ABC $ là $ \\sqrt[] { 3 } $.",
+          "$ sinA=sinBcosC+sinCcosB $"
+        ],
+        "answer": "FTFT",
+        "solution": "Chọn (a) Sai; (b) Đúng; (c) Sai; (d) Đúng\n(a) Ta có: $ cosA=\\frac { AC ^ { 2 } +AB ^ { 2 } -BC ^ { 2 }  } { 2AC.AB }=\\frac { 1 } { 2 }\\Rightarrow  \\hat A=60 ^ { {}^\\circ  }  $; suy ra mệnh đề sai\n(b) Ta có: $ cosB=\\frac { AB ^ { 2 } +BC ^ { 2 } -AC ^ { 2 }  } { 2AB.BC }=\\frac { \\sqrt[] { 2 } } { 2 }\\Rightarrow  \\hat B=45 ^ { {}^\\circ  } \\Rightarrow sinB=\\frac { \\sqrt[] { 2 } } { 2 } $. Suy ra mệnh đề đúng\n(c) Bán kính đường tròn ngoại tiếp tam giác ABC: $ 2R=\\frac { AC } { sinB }=2\\sqrt[] { 2 }\\Rightarrow R=\\sqrt[] { 2 } $ suy ra mệnh đề sai\n(d) $ sinB=\\frac { b } { 2R },sinC=\\frac { c } { 2R } $, với R là bán kính đường tròn ngoại tiếp tam giác ABC.\n$ VP=sinBcosC+sinCcosB=\\frac { b } { 2R }\\cdot cosC+\\frac { c } { 2R }\\cdot cosB=\\frac { 1 } { 2R }(bcosC+ccosB) $\n$ =\\frac { 1 } { 2R }(b\\cdot \\frac { a ^ { 2 } +b ^ { 2 } -c ^ { 2 }  } { 2ab }+c\\cdot \\frac { a ^ { 2 } +c ^ { 2 } -b ^ { 2 }  } { 2ac })=\\frac { a } { 2R }=sinA $ suy ra mệnh đề đúng"
+      },
+      {
+        "type": "tf",
+        "lesson": "g10/statements",
+        "skill": "Mệnh đề",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": 24,
+        "prompt": "Trong mặt phẳng Oxy, cho điểm $ A(1;6),B(11;2) $. Các mệnh đề sau đúng hay sai?",
+        "options": [
+          "Độ dài $ AB=2\\sqrt[] { 29 } $.",
+          "Toạ độ trung điểm của đoạn AB là $ I(6;4) $.",
+          "Toạ độ trọng tâm tam giác OAB là $ G(2;\\frac { 4 } { 3 }) $.",
+          "Toạ độ điểm $ F(0;c) $ thuộc trục tung để vector $ \\overset\\rightarrow { FA }+\\overset\\rightarrow { FB } $ có độ dài ngắn nhất, khi đó $ c=4 $"
+        ],
+        "answer": "TTFT",
+        "solution": "Chọn (a) Đúng; (b) Đúng; (c) Sai; (d) Đúng.\n(a) Ta có $ AB=|\\overset\\rightarrow { AB }|=\\sqrt[] { 10 ^ { 2 } +(-4) ^ { 2 }  }=2\\sqrt[] { 29 } $. Mệnh đề đúng.\n(b) Ta có $ I(\\frac { 1+11 } { 2 },\\frac { 6+2 } { 2 })\\Rightarrow I(6;4) $. Mệnh đề đúng.\n(c) Ta có tọa độ trọng tâm $ G(\\frac { 1+11+0 } { 3 },\\frac { 6+2+0 } { 3 })\\Rightarrow G(4;\\frac { 8 } { 3 }) $. Suy ra mệnh đề sai.\n(d) Ta có tọa độ trung điểm đoàn thẳng AB là $ I(6;4) $.\nTheo quy tắc trung điểm $ \\overset\\rightarrow { FA }+\\overset\\rightarrow { FB }=2\\overset\\rightarrow { FI } $.\nDo đó $ |\\overset\\rightarrow { FA }+\\overset\\rightarrow { FB }|=2|\\overset\\rightarrow { FI }|=2\\sqrt[] { (6-c) ^ { 2 } +(4-c) ^ { 2 }  }\\ge 2\\sqrt[] { 2 }=12 $.\nVecto $ \\overset\\rightarrow { FA }+\\overset\\rightarrow { FB } $ có độ dài ngắn nhất khi $ 4-c=0\\Leftrightarrow c=4 $. Suy ra mệnh đề đúng."
+      }
+    ]
+  },
+  {
+    "ma": "mkv6sg",
+    "lop": 10,
+    "loai": "phieu-on-tap",
+    "slug": "de-hsg-toan-10-lien-cum-ha-noi",
+    "tieu_de": "Tuyển chọn đề HSG Toán 10 · Liên cụm THPT Hà Nội",
+    "nguon": "Đề HSG Toán 10, Liên cụm THPT Hà Nội, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "sourcePath": "Lớp 10/  G07-HSG10-24-25-LIÊN CỤM THPT, HÀ NỘI_HDG_10-TLN,3-TL,.docx",
+    "questions": [
+      {
+        "type": "sa",
+        "lesson": "g10/sets-and-set-operations",
+        "skill": "Tập hợp và các phép toán trên tập hợp",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 1,
+        "prompt": "Tập hợp tất cả các giá trị của tham số $ m $ để hàm số $ y=\\frac { x+2m+2 } { x-m } $ xác định trên $ (-1;0) $ có dạng $ T=(-\\infty ;a]\\cup [b;+\\infty ) $. Khi đó $ a.b $ có giá trị bằng bao nhiêu?",
+        "options": [],
+        "answer": "0",
+        "solution": "Trả lời: 0\nTập xác định $ D=\\mathbb{R}\\setminus \\{m\\} $. Hàm số xác định trên $ (-1;0) $ khi và chỉ khi $ m\\notin (-1;0)\\Leftrightarrow \\begin{cases} m\\ge 0 \\\\ m\\le -1 \\end{cases} $. Do đó $ T=(-\\infty ;-1]\\cup [0;+\\infty ) $, suy ra $ a=-1,b=0 $ và $ a\\cdot b=0 $."
+      },
+      {
+        "type": "sa",
+        "lesson": "g10/central-tendency",
+        "skill": "Các số đặc trưng đo xu thế trung tâm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 2,
+        "prompt": "Điểm kiểm tra môn Toán của một nhóm gồm 10 học sinh như sau\n$ 3\\quad 4\\quad 4,5\\quad 5\\quad 6\\quad 6,5\\quad 8\\quad 8,5\\quad 9\\quad 10 $\nKhi đó trung vị của mẫu số liệu trên bằng bao nhiêu?",
+        "options": [],
+        "answer": "6,25",
+        "solution": "Trả lời: 6,25\nSố trung vị của mẫu số liệu trên là: $ \\frac { 6+6,5 } { 2 }=6,25 $"
+      },
+      {
+        "type": "sa",
+        "lesson": "g10/quadratic-function",
+        "skill": "Hàm số bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 3,
+        "prompt": "Cho parabol $ (P):y=ax ^ { 2 } +bx+4 $ đi qua điểm $ A(1;7) $ và có trục đối xứng $ x=-1 $. Tích ab nhận giá trị bằng bao nhiêu?",
+        "options": [],
+        "answer": "2",
+        "solution": "Trả lời: 2\nParabol đi qua điểm $ A(1;7) $ nên ta có $ 7=a\\cdot 1 ^ { 2 } +b\\cdot 1+4\\Leftrightarrow a+b=3 $.\nTrục đối xứng $ x=-1 $ nên $ -\\frac { b } { 2a }=-1\\Leftrightarrow b=2a $. Từ đó ta có hệ $ \\begin{cases} a=1 \\\\ b=2 \\end{cases}\\Rightarrow ab=1\\cdot 2=2 $."
+      },
+      {
+        "type": "sa",
+        "lesson": "g10/quadratic-function",
+        "skill": "Tọa độ đỉnh của parabol",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 4,
+        "prompt": "Cho Parabol $ y=x ^ { 2 } +2mx+m $. Khi $ m $ thay đổi, tập hợp đỉnh của Parabol là một đường cong cắt đường thẳng $ y=x+1 $ tại điểm $ A(a,b) $. Tổng $ a+b $ bằng bao nhiêu?",
+        "options": [],
+        "answer": "-1",
+        "solution": "Trả lời: -1\nTọa độ đỉnh $ I $ của Parabol là $ \\begin{cases} x_{ I }  =-m \\\\ y_{ I }  =m ^ { 2 } -2m ^ { 2 } +m \\end{cases}\\Leftrightarrow \\begin{cases} x_{ I }  =-m \\\\ y_{ I }  =-m ^ { 2 } +m \\end{cases}\\Rightarrow y_{ I }  =-x_{ I }  ^{ 2 }-x_{ I }   $.\nSuy ra tập hợp đỉnh của Parabol là $ y=-x ^ { 2 } -x $.\nPhương trình hoành độ giao điểm: $ -x ^ { 2 } -x=x+1\\Leftrightarrow x=-1 $.\nSuy ra $ y=0 $. Vậy $ a=-1,b=0 $ và $ a+b=-1 $."
+      },
+      {
+        "type": "tl",
+        "lesson": "g10/quadratic-function",
+        "skill": "Hàm số bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 11,
+        "prompt": "Trong hệ toạ độ Oxy, cho parabol $ (P):y=x ^ { 2 } -3mx+2m ^ { 2 } +m+1 $ và đường thẳng $ (D):y=x+2 $. Tìm tất cả các giá trị của tham số $ m $ để $ (D) $ cắt $ (P) $ tại hai điểm phân biệt A, B sao cho diện tích tam giác OAB đạt giá trị nhỏ nhất.",
+        "options": [],
+        "answer": "$m=-1$. Diện tích nhỏ nhất bằng $2$.",
+        "solution": "Hoành độ hai giao điểm là nghiệm của $x^2-(3m+1)x+2m^2+m-1=0$. Biệt thức bằng $(m+1)^2+4>0$, nên hai giao điểm luôn phân biệt. Nếu hai hoành độ là $x_1,x_2$ thì $AB=\\sqrt{2}|x_2-x_1|=\\sqrt{2((m+1)^2+4)}$. Khoảng cách từ $O$ đến $(D)$ bằng $\\sqrt2$. Vì vậy $S_{OAB}=\\sqrt{(m+1)^2+4}\\ge 2$, với dấu bằng khi $m=-1$."
+      }
+    ]
+  },
+  {
+    "ma": "wtsk6p",
+    "lop": 11,
+    "loai": "phieu-on-tap",
+    "slug": "de-hsg-toan-11-le-hong-phong-nam-dinh",
+    "tieu_de": "Tuyển chọn đề HSG Toán 11 · Chuyên Lê Hồng Phong",
+    "nguon": "Đề HSG Toán 11, Chuyên Lê Hồng Phong, Nam Định, khối xã hội, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "sourcePath": "Lớp 11/  G38-HSG11-24-25-CHUYÊN LÊ HỒNG PHONG NAM ĐỊNH, KHỐI XÃ HỘI_HDG_12-TN,4-DS,6-TLN,.docx",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Phương trình lượng giác cơ bản",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 8,
+        "prompt": "Tìm số các giá trị nguyên của tham số $ m $ để phương trình $ \\left ( { m ^ { 2 } +1 } \\right )sinx-1=0 $ vô nghiệm?",
+        "options": [
+          "$ 1 $.",
+          "$ 2 $.",
+          "$ 3 $.",
+          "$ 0 $."
+        ],
+        "answer": "D",
+        "solution": "Chọn D\nDo $ m ^ { 2 } +1>0 $ với mọi $ m $ nên $ \\left ( { m ^ { 2 } +1 } \\right )sinx-1=0 $$ \\Leftrightarrow sinx=\\frac { 1 } { m ^ { 2 } +1 }. $\nMặt khác, $ 0 < \\frac { 1 } { m ^ { 2 } +1 }\\le 1, \\forall m $.\nSuy ra, không có giá trị nào của $ m $ để phương trình $ \\left ( { m ^ { 2 } +1 } \\right )sinx-1=0 $ vô nghiệm."
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Phương trình lượng giác cơ bản",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": 9,
+        "prompt": "Tìm nghiệm của phương trình $ sin2x=1 $.",
+        "options": [
+          "$ x=\\frac { \\pi  } { 4 }+k\\pi  $.",
+          "$ x=\\frac { \\pi  } { 4 }+k2\\pi  $.",
+          "$ x=\\frac { \\pi  } { 2 }+k2\\pi  $.",
+          "$ x=\\frac { k\\pi  } { 2 } $"
+        ],
+        "answer": "A",
+        "solution": "Chọn A\nTa có $ sin2x=1 $$ \\Leftrightarrow 2x=\\frac { \\pi  } { 2 }+k2\\pi \\ ,k\\in \\mathbb{Z} $$ \\Leftrightarrow x=\\frac { \\pi  } { 4 }+k\\pi ,k\\in \\mathbb{Z}\\  $."
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/lines-planes-space",
+        "skill": "Đường thẳng và mặt phẳng trong không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 12,
+        "prompt": "Cho hình chóp $ S.ABCD $ có $ AC\\cap BD=M $ và $ AB\\cap CD=N $. Tìm giao tuyến của mặt phẳng $ \\left ( { SAB } \\right ) $ và mặt phẳng $ \\left ( { SCD } \\right ) $.",
+        "options": [
+          "$ SB $.",
+          "$ SN $.",
+          "$ SC $.",
+          "$ SM $."
+        ],
+        "answer": "B",
+        "solution": "Chọn B\n$ S $là điểm chung thứ nhất của mặt phẳng $ \\left ( { SAB } \\right ) $ và mặt phẳng $ \\left ( { SCD } \\right ) $\nVì $ AB\\cap CD=N $ nên $ \\begin{cases} N\\in AB \\\\ N\\in CD \\end{cases} $$ \\Rightarrow \\begin{cases} N\\in \\left ( { SAB } \\right ) \\\\ N\\in \\left ( { SCD } \\right ) \\end{cases} $ nên $ S $là điểm chung thứ hai của mặt phẳng $ \\left ( { SAB } \\right ) $ và mặt phẳng $ \\left ( { SCD } \\right ) $.\nVậy $ \\left ( { SAB } \\right )\\cap \\left ( { SCD } \\right )=SN $."
+      },
+      {
+        "type": "tf",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Phương trình lượng giác cơ bản",
+        "levels": [
+          "NB",
+          "NB",
+          "NB",
+          "TH"
+        ],
+        "sourceNumber": 13,
+        "prompt": "Cho phương trình $ 2cosx=m-1 $, với $ m $ là tham số. Các mệnh đề sau đúng hay sai?",
+        "options": [
+          "Khi $ m=1 $, nghiệm của phương trình là $ x=\\frac { \\pi  } { 2 }+k2\\pi  $ $ \\left ( { k\\in \\mathbb{Z} } \\right ) $.",
+          "Khi $ m=3 $, nghiệm của phương trình là $ x=k2\\pi  $ $ \\left ( { k\\in \\mathbb{Z} } \\right ) $.",
+          "Khi $ m=-1 $, nghiệm của phương trình là $ x=\\pi +k2\\pi  $ $ \\left ( { k\\in \\mathbb{Z} } \\right ) $.",
+          "Tổng các giá trị nguyên của tham số $ m $ để phương trình có nghiệm là $ 5 $."
+        ],
+        "answer": "FTTT",
+        "solution": "Chọn (a) Sai | (b) Đúng | (c) Đúng | (d) Đúng.\n(a)Mệnh đề sai vì\nKhi $ m=1 $, ta có phương trình:\n$ 2cosx=0\\Leftrightarrow cosx=0\\Leftrightarrow x=\\frac { \\pi  } { 2 }+k\\pi  $ $ \\left ( { k\\in \\mathbb{Z} } \\right ) $.\n(b)Mệnh đề đúng, vì:\nKhi $ m=3 $, ta có phương trình:\n$ 2cosx=2\\Leftrightarrow cosx=1\\Leftrightarrow x=k2\\pi  $ $ \\left ( { k\\in \\mathbb{Z} } \\right ) $.\n(c)Mệnh đề đúng, vì\nKhi $ m=-1 $, ta có phương trình:\n$ 2cosx=-2\\Leftrightarrow cosx=-1\\Leftrightarrow x=\\pi +k2\\pi  $ $ \\left ( { k\\in \\mathbb{Z} } \\right ) $.\n(d)Mệnh đề đúng, vì\nTa có: $ 2cosx=m-1\\Leftrightarrow cosx=\\frac { m-1 } { 2 } $\nPhương trình đã cho có nghiệm\n$ \\Leftrightarrow \\left | { \\frac { m-1 } { 2 } } \\right  |\\le 1\\Leftrightarrow \\left | { m-1 } \\right  |\\le 2\\Leftrightarrow -2\\le m-1\\le 2\\Leftrightarrow -1\\le m\\le 3 $.\nMà $ m\\in \\mathbb{Z} $ nên ta có: $ m\\in \\left \\{ \\begin{array}{l} -1;0;1;2;3 \\end{array} \\right \\} $\nTổng các giá trị nguyên của $ m $ là: $ -1+0+1+2+3=5 $."
+      }
+    ]
+  },
+  {
+    "ma": "djs7r2",
+    "lop": 11,
+    "loai": "phieu-on-tap",
+    "slug": "de-hsg-toan-11-cum-viet-yen",
+    "tieu_de": "Tuyển chọn đề HSG Toán 11 · Cụm Việt Yên",
+    "nguon": "Đề HSG Toán 11, Cụm Việt Yên, Bắc Giang, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "sourcePath": "Lớp 11/  G39-HSG11-24-25-CỤM VIỆT YÊN, BẮC GIANG_HDG_20-TN,4-DS,6-TLN,5-TL,.docx",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g11/function-limits",
+        "skill": "Giới hạn của hàm số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 2,
+        "prompt": "biết $ a,b $ là các số thực thỏa mãn $ \\mathop { lim } \\limits_{ x\\to 3 } \\frac { x ^ { 2 } +ax+b } { x-3 }=3 $. Giá trị $ a+2b $ bằng bao nhiêu?",
+        "options": [
+          "$ 6 $.",
+          "$ -3 $.",
+          "$ -6 $.",
+          "$ 3 $."
+        ],
+        "answer": "B",
+        "solution": "Chọn B\nTheo giả thiết ta có nghiệm của tử số là 3 nên $ 9+3a+b=0 $\n$ x ^ { 2 } +ax+b=\\left ( { x-3 } \\right )\\left ( { x+3+a } \\right ) $\nVậy $ \\mathop { lim } \\limits_{ x\\to 3 } \\left ( { x+3+a } \\right )=3\\Leftrightarrow 6+a=3\\Rightarrow a=-3 $ và $ b=0 $ nên $ a+2b=-3 $"
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/sequence-limits",
+        "skill": "Giới hạn của dãy số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 11,
+        "prompt": "Cho dãy số $ \\left ( { u_{ n }   } \\right ) $ với $ u_{ n }  =\\frac { 1 } { 1.3 }+\\frac { 1 } { 3.5 }+...+\\frac { 1 } { \\left ( { 2n-1 } \\right )\\left ( { 2n+1 } \\right ) } $. Tính $ limu_{ n }   $.",
+        "options": [
+          "$ \\frac { 1 } { 4 } $.",
+          "$ 0 $.",
+          "$ \\frac { 1 } { 2 } $.",
+          "$ 1 $."
+        ],
+        "answer": "C",
+        "solution": "Chọn C\nTa có:\n$  \\begin{gathered} u_{ n }  =\\frac { 1 } { 2 }\\cdot \\frac { 3-1 } { 1.3 }+\\frac { 1 } { 2 }\\cdot \\frac { 5-3 } { 3.5 }+...+\\frac { 1 } { 2 }\\cdot \\frac { \\left ( { 2n+1 } \\right )-\\left ( { 2n-1 } \\right ) } { \\left ( { 2n+1 } \\right )\\left ( { 2n-1 } \\right ) } \\\\ \\,\\,\\,\\,\\,\\,=\\frac { 1 } { 2 }\\left ( { 1-\\frac { 1 } { 3 } } \\right )+\\frac { 1 } { 2 }\\left ( { \\frac { 1 } { 3 }-\\frac { 1 } { 5 } } \\right )+...+\\frac { 1 } { 2 }\\left ( { \\frac { 1 } { 2n-1 }-\\frac { 1 } { 2n+1 } } \\right )=\\frac { 1 } { 2 }-\\frac { 1 } { 2\\left ( { 2n+1 } \\right ) }. \\end{gathered}  $\nVậy $ limu_{ n }  =lim\\left ( { \\frac { 1 } { 2 }-\\frac { 1 } { 2\\left ( { 2n+1 } \\right ) } } \\right )=\\frac { 1 } { 2 } $."
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Phương trình lượng giác cơ bản",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 13,
+        "prompt": "Tìm số giá trị nguyên dương của tham số m để phương trình $ cos2x-4sinx+m=0 $ có nghiệm trên $ \\left[ 0;\\frac { \\pi  } { 2 } \\right] $.",
+        "options": [
+          "$ 5 $.",
+          "$ 6 $.",
+          "$ 3 $.",
+          "$ 4 $."
+        ],
+        "answer": "A",
+        "solution": "Chọn A\nTa có: $ cos2x-4sinx+m=0\\Rightarrow \\left ( { 1-2sin ^ { 2 } x } \\right )-4sinx+m=0 $\nSuy ra: $ m=2sin ^ { 2 } x+4sinx-1 $\nĐặt $ t=sinx $\nVới $ x\\in \\left[ 0;\\frac { \\pi  } { 2 } \\right] $ thì $ t\\in \\left[ 0;1 \\right] $ (vì hàm số $ t=sinx $ đồng biến trên $ \\left[ 0;\\frac { \\pi  } { 2 } \\right] $)\nKhi đó: $ m=2t ^ { 2 } +4t-1 $.\nXét hàm số $ f\\left ( { t } \\right )=2t ^ { 2 } +4t-1 $ trên đoạn $ \\left[ 0;1 \\right] $\n$ f'\\left ( { t } \\right )=4t+4=0\\Rightarrow t=-1 $, nên hàm số đơn điệu trên $ \\left[ 0;1 \\right] $.\n$ f\\left ( { 0 } \\right )=-1 $ và $ f\\left ( { 1 } \\right )=5 $. Suy ra $ -1\\le f\\left ( { t } \\right )\\le 5 $ với $ t\\in \\left[ 0;1 \\right] $.\nSuy ra: $ -1\\le m\\le 5 $\nMà m là các số nguyên dương nên $ m\\in \\left \\{ \\begin{array}{l} 1;2;3;4;5 \\end{array} \\right \\} $\nVậy có 5 giá trị tham số m thỏa yêu cầu bài toán."
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/function-limits",
+        "skill": "Giới hạn của hàm số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 14,
+        "prompt": "Cho hàm số $ f\\left ( { x } \\right ) $ xác định trên $ \\mathbb{R} $ thỏa mãn $ \\mathop { lim } \\limits_{ x\\to 2 } \\frac { f\\left ( { x } \\right )-16 } { x-2 }=12 $. Tính giới hạn $ \\mathop { lim } \\limits_{ x\\to 2 } \\frac { \\sqrt[3] { 5f\\left ( { x } \\right )-16 }-4 } { x ^ { 2 } +2x-8 } $.",
+        "options": [
+          "$ \\frac { 5 } { 12 } $.",
+          "$ \\frac { 1 } { 5 } $.",
+          "$ \\frac { 5 } { 24 } $.",
+          "$ \\frac { 1 } { 4 } $."
+        ],
+        "answer": "C",
+        "solution": "Chọn C\nVì $ \\mathop { lim } \\limits_{ x\\to 2 } \\frac { f\\left ( { x } \\right )-16 } { x-2 }=12 $ nên $ f\\left ( { 2 } \\right )=16 $.\nTa có: $ \\mathop { lim } \\limits_{ x\\to 2 } \\frac { \\sqrt[3] { 5f\\left ( { x } \\right )-16 }-4 } { x ^ { 2 } +2x-8 } $\n$ =\\mathop { lim } \\limits_{ x\\to 2 } \\frac { \\left ( { \\sqrt[3] { 5f\\left ( { x } \\right )-16 }-4 } \\right )\\left ( { \\sqrt[3] { \\left ( { 5f\\left ( { x } \\right )-16 } \\right ) ^ { 2 }  }+4.\\sqrt[3] { 5f\\left ( { x } \\right )-16 }+16 } \\right ) } { \\left ( { x+4 } \\right )\\left ( { x-2 } \\right )\\left ( { \\sqrt[3] { \\left ( { 5f\\left ( { x } \\right )-16 } \\right ) ^ { 2 }  }+4.\\sqrt[3] { 5f\\left ( { x } \\right )-16 }+16 } \\right ) } $\n$ =\\mathop { lim } \\limits_{ x\\to 2 } \\frac { 5\\left ( { f\\left ( { x } \\right )-16 } \\right ) } { \\left ( { x-2 } \\right )\\left ( { x+4 } \\right )\\left ( { \\sqrt[3] { \\left ( { 5f\\left ( { x } \\right )-16 } \\right ) ^ { 2 }  }+4.\\sqrt[3] { 5f\\left ( { x } \\right )-16 }+16 } \\right ) } $\n$ =\\mathop { lim } \\limits_{ x\\to 2 } \\frac { f\\left ( { x } \\right )-16 } { \\left ( { x-2 } \\right ) }.\\mathop { lim } \\limits_{ x\\to 2 } \\frac { 5 } { \\left ( { x+4 } \\right )\\left ( { \\sqrt[3] { \\left ( { 5f\\left ( { x } \\right )-16 } \\right ) ^ { 2 }  }+4.\\sqrt[3] { 5f\\left ( { x } \\right )-16 }+16 } \\right ) } $\n$ =12.\\frac { 5 } { 288 }=\\frac { 5 } { 24 } $."
+      },
+      {
+        "type": "sa",
+        "lesson": "g11/sequences-intro",
+        "skill": "Dãy số",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 28,
+        "prompt": "Cho dãy số $ \\left ( { u_{ n }   } \\right ) $ xác định bởi $ \\begin{cases} u_{ 1 }  =1 \\\\ u_{ n+1 }  =u_{ n }  +2n-3,\\,\\,\\,\\forall n\\in \\mathbb{N} ^ { * }  \\end{cases} $. Tìm $ u_{ 100 }   $.",
+        "options": [],
+        "answer": "9604",
+        "solution": "Trả lời: 9604\nTa có:\n$  \\begin{gathered} u_{ 1 }  =1 \\\\ u_{ 2 }  =u_{ 1 }  -1 \\\\ u_{ 3 }  =u_{ 2 }  +1 \\\\ u_{ 4 }  =u_{ 3 }  +3 \\\\ ............... \\\\ u_{ n }  =u_{ n-1 }  +2n-5 \\\\ \\Rightarrow u_{ n }  =1+3+5+...+\\left ( { 2n-5 } \\right ) \\end{gathered}  $\nVậy $ u_{ 100 }  =1+3+5+...+195=\\frac { 98 } { 2 }.\\left ( { 1+195 } \\right )=9604 $."
+      },
+      {
+        "type": "sa",
+        "lesson": "g11/arithmetic-progressions",
+        "skill": "Cấp số cộng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 29,
+        "prompt": "Cho cấp số cộng $ \\left ( { u_{ n }   } \\right ) $ với $ u_{ 1 }  =3 $, công sai bằng $ 2 $ và cấp số cộng $ \\left ( { v_{ n }   } \\right ) $ có $ v_{ 1 }  =2 $ và công sai bằng $ 3 $. Hỏi có tất cả bao nhiêu số có mặt đồng thời trong 2024 số hạng đầu tiên của cả hai cấp số cộng nói trên.",
+        "options": [],
+        "answer": "675",
+        "solution": "Trả lời: 675\n+) Từ giả thiết ta có $ u_{ m }  =2m+1 $, $ v_{ n }  =3n-1 $.\n+) Với $ 1\\le m\\le 2024,1\\le n\\le 2024 $, ta có\n$ u_{ m }  =v_{ n }  \\Leftrightarrow 2m+1=3n-1\\Leftrightarrow 2\\left ( { m+1 } \\right )=3n\\Rightarrow m=n+\\frac { n } { 2 }-1 $.\nĐặt $ t=\\frac { n } { 2 };t\\in \\mathbb{N} ^ { * }  $; suy ra: $ \\begin{cases} n=2t \\\\ m=3t-1 \\end{cases} $.\nDo $ m;n $ không lớn hơn $ 2024 $ nên $ \\begin{cases} 2t\\le 2024 \\\\ 3t-1\\le 2024 \\end{cases}\\Rightarrow \\begin{cases} t\\le 1012 \\\\ t\\le 675 \\end{cases} $.\nKết hợp với $ t\\in \\mathbb{N} ^ { * }  $ nên $ t\\in \\left \\{ \\begin{array}{l} 1;2;...;675 \\end{array} \\right \\} $.\nTương ứng với $ 675 $ giá trị của $ t $ ta được $ 675 $ số hạng chung của hai dãy $ \\left ( { u_{ n }   } \\right ) $ và $ \\left ( { v_{ n }   } \\right ) $."
+      }
+    ]
+  },
+  {
+    "ma": "mpx2rk",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "slug": "de-hsg-toan-12-cam-xuyen",
+    "tieu_de": "Tuyển chọn đề HSG Toán 12 · Cẩm Xuyên",
+    "nguon": "Đề HSG Toán 12, Cẩm Xuyên, Hà Tĩnh, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "sourcePath": "Lớp 12/  G52-HSG12-24-25-CẨM XUYÊN, HÀ TĨNH_HDG_18-TN,4-DS,6-TLN,6-TL,.docx",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Tính đơn điệu và cực trị của hàm số",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 2,
+        "prompt": "Cho bốn hàm số $ f\\left ( { x } \\right )=x ^ { 3 } +3x;g\\left ( { x } \\right )=\\frac { 1 } { x };h\\left ( { x } \\right )=x ^ { 4 } ;k\\left ( { x } \\right )=x-sin ^ { 2 } x $. Trong các hàm số đã cho có bao nhiêu hàm số có cực trị?",
+        "options": [
+          "$ 1 $.",
+          "$ 4 $.",
+          "$ 2 $.",
+          "$ 3 $."
+        ],
+        "answer": "A",
+        "solution": "Chọn A\nTa có\n$ f'\\left ( { x } \\right )=3x ^ { 2 } +3>0,\\forall x\\in \\mathbb{R} $\n$ g'\\left ( { x } \\right )=-\\frac { 1 } { x ^ { 2 }  } < 0,\\forall x\\ne 0 $\n$ k'\\left ( { x } \\right )=1-sin2x\\ge 0,\\forall x\\in \\mathbb{R} $\nCác hàm số có đạo hàm không đổi dấu nên hàm số không có cực trị\nTa có $ h'\\left ( { x } \\right )=4x ^ { 3 }  $; $ h'\\left ( { x } \\right )=0\\Leftrightarrow x=0 $ và đạo hàm đổi dấu qua nghiệm đó nên hàm số có 1 cực trị."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Ôn tập: hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 8,
+        "prompt": "Cho hình chóp tứ giác $ S.ABCD $ có đáy là hình vuông cạnh $ a $, $ SA\\bot \\left ( { ABCD } \\right ) $. Góc giữa $ \\left ( { SBD } \\right ) $và $ \\left ( { ABCD } \\right ) $bằng $ 60{}^\\circ  $. Thể tích khối chóp $ S.ABCD $bằng",
+        "options": [
+          "$ \\frac { a ^ { 3 } \\sqrt[] { 6 } } { 6 } $.",
+          "$ \\frac { a ^ { 3 } \\sqrt[] { 3 } } { 18 } $.",
+          "$ \\frac { a ^ { 3 } \\sqrt[] { 3 } } { 6 } $.",
+          "$ \\frac { a ^ { 3 } \\sqrt[] { 6 } } { 18 } $."
+        ],
+        "answer": "A",
+        "solution": "Chọn A\nTa có $ S_{ ABCD }  =a ^ { 2 }  $\nGọi $ O=AC\\cap BD $, vì $ ABCD $ là hình vuông cạnh $ a $ nên $ AC\\bot BD $, $ SA\\bot \\left ( { ABCD } \\right )\\Rightarrow SA\\bot BD $\n$ BD\\bot \\left ( { SAC } \\right ) $ nên góc giữa $ \\left ( { SBD } \\right ) $và $ \\left ( { ABCD } \\right ) $là $  \\widehat   { SOA }=60{}^\\circ  $\n$ OA=OB=OC=OD=\\frac { AC } { 2 }=\\frac { a\\sqrt[] { 2 } } { 2 } $.\nKhi đó $ SA=OA.tan \\widehat   { SOA }=\\frac { a\\sqrt[] { 6 } } { 2 } $.\nVậy $ V_{ S.ABCD }  =\\frac { 1 } { 3 }SA.S_{ ABCD }  = $$ \\frac { a ^ { 3 } \\sqrt[] { 6 } } { 6 } $"
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/vectors-in-space",
+        "skill": "Vectơ và các phép toán trong không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 9,
+        "prompt": "Cho tứ diện $ ABCD $ có $ M,I $ lần lượt là trung điểm của $ BC,DM $. Biểu diễn véc tơ $ \\overset\\rightarrow { AI } $ qua ba véc tơ $ \\overset\\rightarrow { AB },\\overset\\rightarrow { AC },\\overset\\rightarrow { AD } $ ta được",
+        "options": [
+          "$ \\overset\\rightarrow { AI }=\\frac { 1 } { 4 }\\left ( { \\overset\\rightarrow { AB }+\\overset\\rightarrow { AC }+2\\overset\\rightarrow { AD } } \\right ) $.",
+          "$ \\overset\\rightarrow { AI }=\\frac { 1 } { 2 }\\left ( { 2\\overset\\rightarrow { AB }+2\\overset\\rightarrow { AC }+\\overset\\rightarrow { AD } } \\right ) $.",
+          "$ \\overset\\rightarrow { AI }=\\frac { 1 } { 4 }\\left ( { 2\\overset\\rightarrow { AB }+2\\overset\\rightarrow { AC }+\\overset\\rightarrow { AD } } \\right ) $.",
+          "$ \\overset\\rightarrow { AI }=\\frac { 1 } { 2 }\\left ( { \\overset\\rightarrow { AB }+\\overset\\rightarrow { AC }+2\\overset\\rightarrow { AD } } \\right ) $"
+        ],
+        "answer": "D",
+        "solution": "Chọn D\nVì$ M $ là trung điểm của $ BC $ nên $ \\overset\\rightarrow { AM }=\\frac { 1 } { 2 }\\left ( { \\overset\\rightarrow { AB }+\\overset\\rightarrow { AC } } \\right ) $\n$ I $ là trung điểm của $ DM $ nên $ \\overset\\rightarrow { AI }=\\frac { 1 } { 2 }\\left ( { \\overset\\rightarrow { AM }+\\overset\\rightarrow { AD } } \\right )=\\frac { 1 } { 4 }\\left ( { \\overset\\rightarrow { AB }+\\overset\\rightarrow { AC }+2\\overset\\rightarrow { AD } } \\right ) $"
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Đường tiệm cận của đồ thị hàm số",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 11,
+        "prompt": "Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $ y=\\frac { \\sqrt[] { x ^ { 2 } -4 } } { x+5 } $ là",
+        "options": [
+          "$ 2 $.",
+          "$ 1 $.",
+          "$ 3 $.",
+          "$ 0 $."
+        ],
+        "answer": "C",
+        "solution": "Chọn C\nTập xác định $ D=\\left ( { -\\infty ;-2 } \\right ]\\cup \\left [ { 2;+\\infty  } \\right )\\backslash \\left \\{ \\begin{array}{l} -5 \\end{array} \\right \\} $.\nTa $ \\mathop { lim } \\limits_{ x\\to +\\infty  } y=\\mathop { lim } \\limits_{ x\\to +\\infty  } \\frac { \\sqrt[] { x ^ { 2 } -4 } } { x+5 }=\\mathop { lim } \\limits_{ x\\to +\\infty  } \\frac { x\\sqrt[] { 1-\\frac { 4 } { x ^ { 2 }  } } } { x+5 }=\\mathop { lim } \\limits_{ x\\to +\\infty  } \\frac { \\sqrt[] { 1-\\frac { 4 } { x ^ { 2 }  } } } { 1+\\frac { 5 } { x } }=1 $\nNên đồ thị hàm số có đường tiệm cận ngang là $ y=1 $\n$ \\mathop { lim } \\limits_{ x\\to -\\infty  } y=\\mathop { lim } \\limits_{ x\\to -\\infty  } \\frac { \\sqrt[] { x ^ { 2 } -4 } } { x+5 }=\\mathop { lim } \\limits_{ x\\to -\\infty  } \\frac { -x\\sqrt[] { 1-\\frac { 4 } { x ^ { 2 }  } } } { x+5 }=\\mathop { lim } \\limits_{ x\\to +\\infty  } \\frac { -\\sqrt[] { 1-\\frac { 4 } { x ^ { 2 }  } } } { 1+\\frac { 5 } { x } }=-1 $\nNên đồ thị hàm số có đường tiệm cận ngang là $ y=-1 $\n$ \\mathop { lim } \\limits_{ x\\to -5 ^ { + }  } y=\\mathop { lim } \\limits_{ x\\to -5 ^ { + }  } \\frac { \\sqrt[] { x ^ { 2 } -4 } } { x+5 }=+\\infty ; $\n$ \\mathop { lim } \\limits_{ x\\to -5 ^ { - }  } y=\\mathop { lim } \\limits_{ x\\to -5- } \\frac { \\sqrt[] { x ^ { 2 } -4 } } { x+5 }=-\\infty ; $\nNên đồ thị hàm số có đường tiệm cận đứng là $ x=-5 $\nVậy hàm số đã cho có 3 đường tiệm cận."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Đường tiệm cận của đồ thị hàm số",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": 14,
+        "prompt": "Đồ thị hàm số $ y=\\frac { x ^ { 2 } +x+3 } { x-2 } $ có tiệm cận xiên là đường thẳng có phương trình",
+        "options": [
+          "$ y=x-3 $.",
+          "$ y=x+2 $.",
+          "$ y=x+3 $.",
+          "$ y=x-2 $."
+        ],
+        "answer": "C",
+        "solution": "Chọn C\nTa có $ y=\\frac { x ^ { 2 } +x+3 } { x-2 }=x+3+\\frac { 9 } { x-2 } $\nTa có: $ \\mathop { lim } \\limits_{ x\\to +\\infty  } \\left[ y-\\left ( { x+3 } \\right ) \\right]=\\mathop { lim } \\limits_{ x\\to +\\infty  } \\frac { 9 } { x-2 }=0 $\n$ \\mathop { lim } \\limits_{ x\\to -\\infty  } \\left[ y-\\left ( { x+3 } \\right ) \\right]=\\mathop { lim } \\limits_{ x\\to -\\infty  } \\frac { 9 } { x-2 }=0 $\nVậy đồ thị hàm số $ y=\\frac { x ^ { 2 } +x+3 } { x-2 } $ có tiệm cận xiên là đường thẳng có phương trình$ y=x+3. $"
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/coordinate-system-space",
+        "skill": "Hệ trục toạ độ trong không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 16,
+        "prompt": "Trong không gian $ Oxyz $ cho hai điểm $ A\\left ( { 1;\\,2;\\,2 } \\right ),\\,B\\left ( { -2;\\,2;\\,-1 } \\right ) $ diện tích tam giác $ OAB $ là",
+        "options": [
+          "$ \\frac { 3\\sqrt[] { 2 } } { 2 } $.",
+          "$ \\frac { 9\\sqrt[] { 2 } } { 2 } $.",
+          "$ \\frac { 9 } { 2 } $.",
+          "$ 3\\sqrt[] { 2 } $."
+        ],
+        "answer": "C",
+        "solution": "Chọn C\nTa có: $ \\overset\\rightarrow { OA }=\\left ( { 1;\\,2;\\,2 } \\right ),\\,\\overset\\rightarrow { B }=\\left ( { -2;\\,2;\\,1 } \\right ) $; $ \\left[ \\overset\\rightarrow { OA }\\,;\\,\\overset\\rightarrow { OB } \\right]=\\left ( { -6\\,;\\,-3\\,;\\,6 } \\right ) $$ \\Rightarrow S_{ OAB }  =\\frac { 1 } { 2 }\\left | { \\left[ \\overset\\rightarrow { OA }\\,;\\,\\overset\\rightarrow { OB } \\right] } \\right  |=\\frac { 9 } { 2 } $"
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/coordinate-system-space",
+        "skill": "Hệ trục toạ độ trong không gian",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": 17,
+        "prompt": "Trong không gian $ Oxyz $ cho hai điểm $ A\\left ( { 1;\\,3;\\,0 } \\right ),\\,B\\left ( { -1;\\,2;\\,2 } \\right ) $. Độ dài đoạn thẳng $ AB $ là",
+        "options": [
+          "4.",
+          "$ \\sqrt[] { 29 } $.",
+          "1.",
+          "3."
+        ],
+        "answer": "D",
+        "solution": "Chọn D\n$ \\overset\\rightarrow { AB }=\\left ( { -2;\\,-1;\\,2 } \\right )\\Rightarrow \\left | { \\overset\\rightarrow { AB } } \\right  |=3 $"
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/coordinate-system-space",
+        "skill": "Hệ trục toạ độ trong không gian",
+        "levels": [
+          "TH",
+          "VD",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": 19,
+        "prompt": "Trong không gian $ Oxyz $, cho bốn điểm $ A\\left ( { 1;3;2 } \\right ),\\ B\\left ( { 1;6;6 } \\right ),\\ C\\left ( { 5;3;5 } \\right ) $, $ D\\left ( { 10;19;-10 } \\right ) $.",
+        "options": [
+          "$ cos \\widehat   { BAC }=\\frac { 14 } { 25 } $.",
+          "Gọi $ I $ là điểm thoả mãn $ \\overset\\rightarrow { IA }+\\overset\\rightarrow { IB }+\\overset\\rightarrow { IC }=\\overset\\rightarrow { ID } $. Khi đó $ I\\left ( { -\\frac { 3 } { 2 };\\ -\\frac { 7 } { 2 };\\ \\frac { 23 } { 2 } } \\right ) $.",
+          "Tam giác $ ABC $ cân.",
+          "Đường thẳng $ AD $ vuông góc với mặt phẳng $ \\left ( { ABC } \\right ) $."
+        ],
+        "answer": "FTTT",
+        "solution": "(a) Ta có: $ \\overset\\rightarrow { AB }=\\left ( { 0;\\ 3;\\ 4 } \\right ),\\ \\overset\\rightarrow { AC }=\\left ( { 4;\\ 0;\\ 3 } \\right ) $.\nKhi đó $ cos \\widehat   { BAC }=cos\\left ( { \\overset\\rightarrow { AB },\\overset\\rightarrow { AC } } \\right )=\\frac { \\overset\\rightarrow { AB }.\\overset\\rightarrow { AC } } { AB.AC }=\\frac { 0.4+3.0+4.3 } { \\sqrt[] { 0 ^ { 2 } +3 ^ { 2 } +4 ^ { 2 }  }.\\sqrt[] { 4 ^ { 2 } +0 ^ { 2 } +3 ^ { 2 }  } }=\\frac { 12 } { 25 } $.\nChọn SAI.\n(b) Giả sử $ I\\left ( { x;y;z } \\right ) $.\nGọi $ M $ là trung điểm đoạn $ AB $, ta có $ M\\left ( { 1;\\frac { 9 } { 2 };4 } \\right ) $.\nTừ giả thiết ta có: $ \\overset\\rightarrow { IA }+\\overset\\rightarrow { IB }=\\overset\\rightarrow { ID }-\\overset\\rightarrow { IC }\\Leftrightarrow 2\\overset\\rightarrow { IM }=\\overset\\rightarrow { CD } $\nMà $ \\overset\\rightarrow { CD }\\ =\\left ( { 5;16;-15 } \\right ),\\ \\overset\\rightarrow { IM }=\\left ( { 1-x;\\frac { 9 } { 2 }-y;4-z } \\right ) $.\nSuy ra: $ \\begin{cases} 2.\\left ( { 1-x } \\right )=5 \\\\ 2.\\left ( { \\frac { 9 } { 2 }-y } \\right )=16 \\\\ 2.\\left ( { 4-z } \\right )=-15 \\end{cases}\\Leftrightarrow \\begin{cases} x=-\\frac { 3 } { 2 } \\\\ y=-\\frac { 7 } { 2 } \\\\ z=\\frac { 23 } { 2 } \\end{cases}\\Rightarrow I\\left ( { -\\frac { 3 } { 2 };\\ -\\frac { 7 } { 2 };\\ \\frac { 23 } { 2 } } \\right ) $.\nChọn ĐÚNG.\n(c) Ta có $ AB=\\sqrt[] { 0 ^ { 2 } +3 ^ { 2 } +4 ^ { 2 }  }=5,\\ AC=\\sqrt[] { 4 ^ { 2 } +0 ^ { 2 } +3 ^ { 2 }  }=5 $ và $ BC=\\sqrt[] { 4 ^ { 2 } +\\left ( { -3 } \\right ) ^ { 2 } +\\left ( { -1 } \\right ) ^ { 2 }  }=\\sqrt[] { 26 } $.\nSuy ta tam giác $ ABC $ cân tại $ A $.\nChọn ĐÚNG.\n(d) Ta có: $ \\overset\\rightarrow { AD }=\\left ( { 9;16;-12 } \\right ) $.\n$ \\overset\\rightarrow { AB }.\\overset\\rightarrow { AD }=0.9+3.16+4.\\left ( { -12 } \\right )=0 $,\n$ \\overset\\rightarrow { AC }.\\overset\\rightarrow { AD }=4.9+0.16+3.\\left ( { -12 } \\right )=0 $\nTừ đó suy ra: $ \\begin{cases} AD\\bot AB \\\\ AD\\bot AC \\end{cases}\\Rightarrow AD\\bot \\left ( { ABC } \\right ) $.\nChọn ĐÚNG."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/coordinate-system-space",
+        "skill": "Khoảng cách trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 26,
+        "prompt": "Trong không gian $ Oxyz $, cho hai điểm $ A\\left ( { 1;2;3 } \\right ),\\,\\,B\\left ( { 0;-2;5 } \\right ) $. Điểm $ M $ thay đổi thuộc $ \\left ( { Oxy } \\right ) $. Giá trị nhỏ nhất của $ AM+BM $ bằng bao nhiêu?",
+        "options": [],
+        "answer": "9",
+        "solution": "Trả lời: 9\nVói hai điểm $ A\\left ( { 1;2;3 } \\right ),\\,\\,B\\left ( { 0;-2;5 } \\right ) $.\nTa có $ z_{ A }  .z_{ B }  >0 $ nên $ A,\\,\\,B $ nằm cùng phía so với mặt $ \\left ( { Oxy } \\right ) $.\nĐiểm đối xứng của $ A\\left ( { 1;2;3 } \\right ) $ qua mặt $ \\left ( { Oxy } \\right ) $ là $ A'\\left ( { 1;2;-3 } \\right ) $.\nTa có $ \\overset\\rightarrow { A'B }=\\left ( { -1;-4;8 } \\right )\\Rightarrow A'B=9 $\nĐiểm $ M $ thay đổi thuộc $ \\left ( { Oxy } \\right ) $, ta có $ AM+BM=A'M+BM\\ge A'B $\nDo đó giá trị nhỏ nhất của $ AM+BM $bằng $ A'B=9 $"
+      }
+    ]
+  },
+  {
+    "ma": "xet3vf",
+    "lop": 11,
+    "loai": "phieu-on-tap",
+    "slug": "cap-so-cong-bai-toan-thuc-te",
+    "tieu_de": "Cấp số cộng trong bài toán thực tế",
+    "nguon": "Tài liệu Bài toán thực tế cấp số cộng và cấp số nhân",
+    "sourcePath": "Dùng chung/BÀI TOÁN THỰC TẾ CẤP SỐ CỘNG - CẤP SỐ NHÂN.docx",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g11/arithmetic-progressions",
+        "skill": "Cấp số cộng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 1,
+        "prompt": "Một rạp hát có 30 dãy ghế, dãy đầu tiên có 25 ghế. Mỗi dãy sau có hơn dãy trước 3 ghế. Hỏi rạp hát có tất cả bao nhiêu ghế?",
+        "options": [],
+        "answer": "2055 ghế.",
+        "solution": "Số ghế của mỗi dãy (bắt đầu từ dãy đầu tiên) theo thứ tự đó lập thành một cấp số cộng có 30 số hạng có công sai $ d=3 $ và $ u_{ 1 }  =25. $\nTổng số ghế là $ S_{ 30 }  =u_{ 1 }  +u_{ 2 }  +\\cdots +u_{ 30 }  =30u_{ 1 }  +\\frac { 30.29 } { 2 }d=2055 $"
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/arithmetic-progressions",
+        "skill": "Cấp số cộng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 2,
+        "prompt": "Người ta trồng 3003 cây theo hàng. Hàng thứ nhất có một cây, hàng thứ hai có hai cây, hàng thứ ba có ba cây và mỗi hàng sau có thêm một cây. Hỏi có tất cả bao nhiêu hàng?",
+        "options": [],
+        "answer": "77 hàng.",
+        "solution": "Số cây mỗi hàng (bắt đầu từ hàng thứ nhất) lập thành một cấp số cộng $ \\left ( { u_{ n }   } \\right ) $ có $ u_{ 1 }  =1,\\,\\,d=1. $ Giả sử có $ n $ hàng cây thì $ u_{ 1 }  +u_{ 2 }  +\\cdots +u_{ n }  =3003=S_{ n }  . $\nTa có $ 3003=S_{ n }  =nu_{ 1 }  +\\frac { n\\left ( { n-1 } \\right ) } { 2 }d\\Leftrightarrow n ^ { 2 } +n-6006=0\\Leftrightarrow n=77 $."
       }
     ]
   }

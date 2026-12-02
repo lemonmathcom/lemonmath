@@ -9,6 +9,7 @@ const { mascot } = require('./art.js');
 const { browserQrcode } = require('./browser-qrcode.js');
 const library = require('../data/library.json');
 const { onlineWorksheets, onlineWorksheetUrl } = require('./library.js');
+const { dropboxSourceUrl } = require('./library-dropbox.js');
 const sources = require('./question-bank-sources.json');
 const review = require('./question-bank-review.json');
 const practicalWorksheets = require('./question-bank-practical-worksheets.json');
@@ -533,7 +534,8 @@ function onlineWorksheetBank(sheet) {
   return {
     documents: { [code]: { grade: sheet.lop, title: sheet.tieu_de, href: onlineWorksheetUrl('vi', sheet), worksheet: sheet } },
     questions: sheet.questions.map((question, index) => ({
-      ...question, code, title: 'Câu ' + (index + 1), anchor: 'cau-' + (index + 1), originalSource: sheet.nguon
+      ...question, code, title: 'Câu ' + (index + 1), anchor: 'cau-' + (index + 1),
+      originalSource: question.sourceNumber ? sheet.nguon + ' · Câu ' + question.sourceNumber : sheet.nguon
     }))
   };
 }
@@ -542,7 +544,8 @@ function renderOnlineWorksheet(sheet) {
   const questions = sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex'));
   const types = { mc: 'Trắc nghiệm', tf: 'Đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' };
   return `<div class="prose" lang="vi">
-    <p>Biên soạn và lời giải của Lemonmath. ${esc(sheet.nguon)}</p>
+    <p>${sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. '}${esc(sheet.nguon)}</p>
+    ${sheet.sourcePath ? `<p><a href="${esc(dropboxSourceUrl(sheet.sourcePath))}">Tải tài liệu gốc</a></p>` : ''}
     <h2>Đề bài</h2>
     ${questions.map((q) => `<section aria-labelledby="${q.anchor}"><h3 id="${q.anchor}">${q.title} · ${types[q.type]}</h3>
       ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}
