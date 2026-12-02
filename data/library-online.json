@@ -4630,5 +4630,42 @@
         "solution": "Có 5 tam giác ở bên trái và 1 ở bên phải. Có tất cả 6 hình. Bớt 1 từ 6 thì còn 5. Bên trái nhiều hơn bên phải 4 hình."
       }
     ]
+  },
+  {
+    "ma": "sqtvwz",
+    "lop": 6,
+    "loai": "phieu-on-tap",
+    "slug": "toan-6-do-dai-doan-thang-va-trung-diem-qua-hinh",
+    "tieu_de": "Toán 6 · Đo độ dài đoạn thẳng và xác định trung điểm",
+    "nguon": "Bài 4 và Bài 5 trong phần bài tập về nhà, trang PDF 95–96 của Bài tập Hình học 6 theo chủ đề. Hình ở trang 96 đi cùng lời dẫn Bài 5 ở trang 95.",
+    "sourcePath": "Lớp 06/bai-tap-hinh-hoc-6-theo-chu-de.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g6/line-segments",
+        "skill": "Dùng bán kính và khoảng cách để xác định trung điểm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 4,
+        "prompt": "Cho đoạn thẳng $CD=6$ cm. Trên đoạn $CD$, điểm $E$ thuộc đường tròn tâm $C$, bán kính $3$ cm, còn điểm $F$ thuộc đường tròn tâm $D$, bán kính $4$ cm. Hai đường tròn cắt nhau tại $M,N$.\n\na) Tính $CM,DN,CN,DM$. b) Chứng minh $E$ là trung điểm của $CD$. c) Tính $EF$.",
+        "options": [],
+        "answer": "a) $CM=CN=3$ cm và $DM=DN=4$ cm. b) $CE=ED=3$ cm. c) $EF=1$ cm.",
+        "solution": "a) Vì $M,N$ thuộc cả hai đường tròn, các khoảng cách đến $C$ bằng $3$ cm và các khoảng cách đến $D$ bằng $4$ cm.\n\nb) $CE=3$ cm và $ED=CD-CE=3$ cm. Vì $E$ nằm giữa $C,D$, đó là trung điểm của $CD$.\n\nc) $CF=CD-DF=6-4=2$ cm. Vì $CF<CE$, thứ tự trên đoạn là $C,F,E,D$, nên $EF=CE-CF=1$ cm."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/line-segments",
+        "skill": "Dùng compa để so sánh độ dài các đoạn thẳng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 5,
+        "prompt": "Dùng compa so sánh năm đoạn thẳng trong hình. Ghi lại các cặp đoạn thẳng bằng nhau.\n\n![Năm đoạn thẳng có các cặp đầu mút AB, MN, GH, IK, PQ](/assets/img/dropbox/l6ocr-doan-thang.png)",
+        "options": [],
+        "answer": "$AB=PQ$ và $MN=GH$.",
+        "solution": "Đặt hai đầu compa vào $A,B$, giữ nguyên độ mở rồi đặt đầu kim vào $P$ để so độ dài với $PQ$. Lặp lại với $M,N$ và $G,H$. Hai cặp có cùng độ dài theo hình. Khi đo trên ảnh quét, độ dài có thể lệch nhẹ do độ phân giải. Đoạn $IK$ ngắn hơn các đoạn còn lại."
+      }
+    ]
   }
 ]
