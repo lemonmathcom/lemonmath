@@ -69,7 +69,7 @@
     tooLate: 'Bài đã đóng trước khi máy gửi được những câu cuối. Những câu đã lưu trước giờ đóng vẫn được chấm; kết quả sẽ hiện ở đây sau ít phút. Nếu cần, bạn báo thầy cô nhé.',
     result: 'Kết quả của bạn', auto: 'Hết giờ nên bài được tự nộp với những câu bạn đã làm.', late: 'Bài đến muộn vì mất mạng, đã được đánh dấu để thầy cô xem xét.',
     keyAt: function (t) { return 'Đáp án và lời giải sẽ hiện ở đây sau khi bài đóng (' + t + '), để các bạn làm sau không thấy trước. Giữ trang này mở, hoặc quay lại sau giờ đó.'; }, showKey: 'Xem đáp án và lời giải', keyReady: 'Bài đã đóng: đáp án và lời giải đã có.', notYet: 'Chưa tới giờ xem đáp án.',
-    tGuide: 'Hướng dẫn làm bài',
+    guide: 'Hướng dẫn làm bài',
     tNote: 'Bài kiểm tra: làm nháp ra giấy, bài chỉ nộp một lần. Đáp án và lời giải hiện sau khi bài đóng. Câu trả lời được lưu ngay trên máy, mất mạng vẫn làm tiếp được.',
     tAway: 'Trong lúc làm, mỗi lần bạn rời khỏi trang (mở ứng dụng khác, chuyển thẻ, tải lại trang) đều được ghi lại để thầy cô biết.',
     awayNow: function (n) { return 'Bạn vừa rời trang (lần ' + n + '). Thầy cô sẽ thấy số lần này.'; },
@@ -109,7 +109,7 @@
     tooLate: 'The assignment closed before this device could send your last answers. Everything saved before the closing time is still marked; your result will appear here in a few minutes. Tell your teacher if you need to.',
     result: 'Your result', auto: 'Time ran out, so your work was handed in with the questions you had answered.', late: 'Your work arrived late because of the connection and is marked for your teacher.',
     keyAt: function (t) { return 'The answers and explanations appear here after it closes (' + t + '), so classmates who work later cannot see them first. Keep this page open, or come back after that time.'; }, showKey: 'See answers and explanations', keyReady: 'It has closed: the answers and explanations are ready.', notYet: 'Not time for the answers yet.',
-    tGuide: 'Test instructions',
+    guide: 'Instructions',
     tNote: 'This is a test: work on scrap paper, you can hand in only once. Answers and explanations appear after it closes. Your answers are saved on this device, so you can carry on without a connection.',
     tAway: 'While you work, each time you leave the page (another app, another tab, reloading) is recorded for your teacher.',
     awayNow: function (n) { return 'You left the page (time ' + n + '). Your teacher will see this count.'; },
@@ -324,11 +324,9 @@
   }
   function work() {
     setView('work');
-    var test = isTest(), trackAway = tracksAway();
+    var note = isTest() ? T.tNote : T.note, trackAway = tracksAway();
     var awayNote = trackAway ? '<p class="hw-note">' + T.tAway + '</p>' : '';
-    var guidance = test
-      ? '<details class="hw-guide"><summary>' + T.tGuide + '</summary><p class="hw-note">' + T.tNote + '</p>' + awayNote + '</details>'
-      : '<p class="hw-note">' + T.note + '</p>' + awayNote;
+    var guidance = '<details class="hw-guide"><summary>' + T.guide + '</summary><p class="hw-note">' + note + '</p>' + awayNote + '</details>';
     app.innerHTML = bar('<span id="jn-clock" class="jn-clock"></span><span id="jn-n" class="jn-n"></span><span id="hw-sv" class="hw-sv" role="status"></span>') +
       guidance + (trackAway ? '<p class="hw-note" id="hw-away" role="status"></p>' : '') +
       items.map(function (it, i) { return qHtml(it, i, A); }).join('') + '<p class="jn-end"><button type="button" class="btn" id="hw-submit">' + T.submit + '</button></p>';
