@@ -1506,7 +1506,7 @@
     "loai": "phieu-on-tap",
     "slug": "toan-9-the-tich-hinh-tru-hinh-non-mat-cau",
     "tieu_de": "Toán 9 · Hình cầu, hình trụ và hình nón trong thực tế",
-    "nguon": "Tài liệu tổng hợp Bài toán thực tế, trang 2–3. Các bài dẫn nguồn đề tuyển sinh Hà Nội, đề khảo sát Sóc Sơn và Trung Liệt, đề thi thử Xuân Giang, Hoàn Kiếm và Ái Mộ.",
+    "nguon": "Tài liệu tổng hợp Bài toán thực tế, trang 2–5. Các bài dẫn nguồn đề tuyển sinh Hà Nội và một số đề thi, đề khảo sát cấp THCS.",
     "sourcePath": "Dùng chung/BÀI TOÁN THỰC TẾ.pdf",
     "questions": [
       {
@@ -1599,6 +1599,84 @@
         "options": [],
         "answer": "$361\\,848\\,563\\,\\mathrm{km}^2$.",
         "solution": "Diện tích mặt cầu là $4\\cdot3{,}14\\cdot6370^2=509\\,645\\,864\\,\\mathrm{km}^2$. Nước phủ $71\\%$, tương ứng $361\\,848\\,563{,}44\\,\\mathrm{km}^2$. Làm tròn được $361\\,848\\,563\\,\\mathrm{km}^2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích xung quanh của ống hút",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 8,
+        "prompt": "Ống hút nhựa hình trụ hở hai đầu có đường kính $0{,}4$ cm và dài $18$ cm. Bỏ qua độ dày. Tính tổng diện tích nhựa dùng để làm $100$ ống hút, lấy $\\pi=3{,}14$.\n\n![Ống hút và sơ đồ hình trụ rỗng hai đầu](/assets/img/dropbox/thucte-ong-hut.png)",
+        "options": [],
+        "answer": "$2260{,}8\\,\\mathrm{cm}^2$.",
+        "solution": "Diện tích nhựa mỗi ống là diện tích xung quanh hình trụ, bằng $3{,}14\\cdot0{,}4\\cdot18=22{,}608\\,\\mathrm{cm}^2$. Nhân với $100$ được $2260{,}8\\,\\mathrm{cm}^2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính dung tích của hình nón",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 9,
+        "prompt": "Chiếc nón có bán kính đáy $15$ cm và chiều cao $20$ cm. Nếu coi lòng nón là hình nón, khi múc đầy chiếc nón chứa bao nhiêu $\\mathrm{cm}^3$ nước? Lấy $\\pi=3{,}14$.\n\n![Chiếc nón và sơ đồ bán kính đáy, chiều cao](/assets/img/dropbox/thucte-chiec-non.png)",
+        "options": [],
+        "answer": "$4710\\,\\mathrm{cm}^3$.",
+        "solution": "Thể tích hình nón là $\\frac13\\pi r^2h=\\frac13\\cdot3{,}14\\cdot15^2\\cdot20=4710\\,\\mathrm{cm}^3$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính thời gian làm đầy bể hình trụ",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 10,
+        "prompt": "Bể hình trụ cao $2{,}5$ m, diện tích đáy $4{,}8\\,\\mathrm m^2$. Khi bể đang cạn, mở vòi có lưu lượng $4800$ lít mỗi giờ. Hỏi sau bao lâu bể đầy? Bỏ qua bề dày của bể.",
+        "options": [],
+        "answer": "$2{,}5$ giờ, tức 2 giờ 30 phút.",
+        "solution": "Thể tích bể là $4{,}8\\cdot2{,}5=12\\,\\mathrm m^3=12000$ lít. Vì lưu lượng không đổi, thời gian là $12000/4800=2{,}5$ giờ."
+      },
+      {
+        "type": "tl",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích toàn phần và phần giấy dự phòng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 11,
+        "prompt": "Một hộp chè kín hình trụ có đường kính đáy $8$ cm, chiều cao $12$ cm. Lượng giấy carton dự phòng bằng $5\\%$ diện tích toàn phần của hộp. Tính diện tích giấy cần chuẩn bị, lấy $\\pi=3{,}14$.",
+        "options": [],
+        "answer": "$422{,}016\\,\\mathrm{cm}^2$.",
+        "solution": "Bán kính là $4$ cm. Diện tích toàn phần $2\\pi r(h+r)=2\\cdot3{,}14\\cdot4\\cdot(12+4)=401{,}92\\,\\mathrm{cm}^2$. Tính thêm phần dự phòng, lượng giấy là $1{,}05\\cdot401{,}92=422{,}016\\,\\mathrm{cm}^2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Suy ra diện tích tiết diện từ thể tích ống",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 12,
+        "prompt": "Một đoạn ống nước hình trụ dài $5$ m có dung tích $32\\,\\mathrm m^3$. Tính diện tích tiết diện vuông góc với trục ống.",
+        "options": [],
+        "answer": "$6{,}4\\,\\mathrm m^2$.",
+        "solution": "Theo công thức thể tích hình trụ, diện tích tiết diện bằng $32/5=6{,}4\\,\\mathrm m^2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g9/spheres",
+        "skill": "Tính lượng nước tràn khi một vật hình cầu ngập hoàn toàn",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 13,
+        "prompt": "Một cốc hình trụ đầy nước, cao $10$ cm và có dung tích $90\\pi\\,\\mathrm{cm}^3$. Thả vào cốc một viên bi sắt hình cầu có bán kính bằng bán kính đáy cốc. Viên bi ngập hoàn toàn. Tính lượng nước tràn ra.",
+        "options": [],
+        "answer": "$36\\pi\\,\\mathrm{cm}^3$.",
+        "solution": "Từ $\\pi r^2\\cdot10=90\\pi$ suy ra $r=3$ cm. Lượng nước tràn bằng thể tích viên bi, $\\frac43\\pi r^3=36\\pi\\,\\mathrm{cm}^3$. Lời giải trong PDF có một dòng ghi $160\\pi$, còn dữ kiện đề bài dùng $90\\pi$."
       }
     ]
   },
@@ -2348,6 +2426,378 @@
         "options": [],
         "answer": "180",
         "solution": "Chọn $k$ cửa thì xác suất tránh cửa mất tiền là $(6-k)/6$. Kỳ vọng bằng $120k(6-k)/6=180-20(k-3)^2$, lớn nhất bằng $180$ USD tại $k=3$."
+      }
+    ]
+  },
+  {
+    "ma": "huepqw",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 90,
+    "slug": "thi-thu-tot-nghiep-toan-2026-hue-1001",
+    "tieu_de": "Tuyển chọn đề thi thử tốt nghiệp THPT Toán 2026 · Huế · Mã 1001",
+    "nguon": "Sở GD&ĐT thành phố Huế, kỳ thi thử tốt nghiệp THPT năm học 2025–2026. Câu I.10 đã có trong ngân hàng. Câu II.2(c) được chấm theo luật rút bi ghi trong đề và có ghi chú về sai lệch với bảng đáp án.",
+    "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-nam-2026-mon-toan-so-gddt-hue.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đọc khoảng đồng biến từ bảng biến thiên",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.1",
+        "prompt": "Cho hàm số $y=f(x)$ có bảng biến thiên sau. Hàm số đồng biến trên khoảng nào?\n\n![Bảng biến thiên tại âm vô cực, 1, 3 và dương vô cực](/assets/img/dropbox/hue1001-bien-thien.png)",
+        "options": [
+          "$(2;3)$",
+          "$(0;3)$",
+          "$(-1;2)$",
+          "$(3;4)$"
+        ],
+        "answer": "A",
+        "solution": "Đạo hàm dương trên $(-\\infty;1)$ và $(1;3)$. Trong các lựa chọn, chỉ $(2;3)$ nằm trọn trong một khoảng đồng biến."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Nhận biết đường thẳng vuông góc mặt phẳng đáy",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.2",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật và $SA\\perp(ABCD)$. Đường thẳng $SA$ không vuông góc với đường thẳng nào?\n\n![Hình chóp có cạnh SA vuông góc với mặt đáy](/assets/img/dropbox/hue1001-hinh-chop.png)",
+        "options": [
+          "$SC$",
+          "$AB$",
+          "$AC$",
+          "$BD$"
+        ],
+        "answer": "A",
+        "solution": "Các đường $AB,AC,BD$ nằm trong mặt phẳng đáy. Trong tam giác vuông $SAC$, đường $SC$ là cạnh huyền nên không vuông góc với $SA$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Nhận biết tiệm cận đứng từ đồ thị",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.3",
+        "prompt": "Đồ thị của hàm số $y=\\frac{ax+b}{cx+d}$ có dạng như hình. Tiệm cận đứng là đường nào?\n\n![Đồ thị hai nhánh của hàm phân thức bậc nhất](/assets/img/dropbox/hue1001-tiem-can.png)",
+        "options": [
+          "$x=1$",
+          "$x=-1$",
+          "$y=1$",
+          "$y=-1$"
+        ],
+        "answer": "B",
+        "solution": "Hai nhánh áp sát đường thẳng đứng đi qua hoành độ $-1$, nên tiệm cận đứng là $x=-1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bất phương trình lôgarit",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.4",
+        "prompt": "Tìm tập nghiệm của bất phương trình $\\log_2(x-2)>2$.",
+        "options": [
+          "$(4;+\\infty)$",
+          "$(2;4)$",
+          "$(2;+\\infty)$",
+          "$(6;+\\infty)$"
+        ],
+        "answer": "D",
+        "solution": "Điều kiện là $x>2$. Do cơ số $2>1$, bất phương trình tương đương $x-2>2^2$, suy ra $x>6$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tìm công bội của cấp số nhân",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.5",
+        "prompt": "Cho cấp số nhân $(u_n)$ có $u_3=4$ và $u_4=2$. Tìm công bội $q$.",
+        "options": [
+          "$2$",
+          "$4$",
+          "$\\frac12$",
+          "$\\sqrt2$"
+        ],
+        "answer": "C",
+        "solution": "Ta có $q=u_4/u_3=2/4=1/2$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/antiderivatives",
+        "skill": "Tìm nguyên hàm của đơn thức",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.6",
+        "prompt": "Tìm họ nguyên hàm của $f(x)=2x^2$.",
+        "options": [
+          "$x^3+C$",
+          "$\\frac{2x^3}{3}+C$",
+          "$\\frac{x^3}{3}+C$",
+          "$6x^3+C$"
+        ],
+        "answer": "B",
+        "solution": "Áp dụng quy tắc lũy thừa, $\\int2x^2\\,dx=\\frac23x^3+C$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải phương trình lượng giác cơ bản",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.7",
+        "prompt": "Xác định tập nghiệm của phương trình $\\cos x=1$.",
+        "options": [
+          "$\\{2k\\pi:k\\in\\mathbb Z\\}$",
+          "$\\{\\pi+2k\\pi:k\\in\\mathbb Z\\}$",
+          "$\\{k\\pi:k\\in\\mathbb Z\\}$",
+          "$\\{\\pi+k\\pi:k\\in\\mathbb Z\\}$"
+        ],
+        "answer": "A",
+        "solution": "Giá trị cosin bằng $1$ khi góc là một bội nguyên của $2\\pi$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/coordinate-system-space",
+        "skill": "Tìm tọa độ trung điểm",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.8",
+        "prompt": "Trong không gian $Oxyz$, cho $A(2;1;-2)$ và $B(-4;3;4)$. Trung điểm $M$ của $AB$ có tọa độ nào?",
+        "options": [
+          "$(-1;2;1)$",
+          "$(-2;2;2)$",
+          "$(3;2;3)$",
+          "$(-2;-2;2)$"
+        ],
+        "answer": "A",
+        "solution": "Lấy trung bình cộng hai tọa độ tương ứng, ta được $M=(-1;2;1)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Đọc vectơ pháp tuyến của mặt phẳng",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.9",
+        "prompt": "Trong không gian $Oxyz$, mặt phẳng $(P)$ có phương trình $x-3y+5=0$. Vectơ nào là pháp tuyến của $(P)$?",
+        "options": [
+          "$(1;-3;0)$",
+          "$(1;0;-3)$",
+          "$(1;-3;5)$",
+          "$(1;0;5)$"
+        ],
+        "answer": "A",
+        "solution": "Các hệ số của $x,y,z$ lần lượt là $1,-3,0$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đọc giá trị nhỏ nhất trên một đoạn",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.11",
+        "prompt": "Từ đồ thị, hãy xác định giá trị nhỏ nhất của hàm số $y=f(x)$ trên $[-1;1]$.\n\n![Đồ thị hàm số với các mốc âm 1 và 1](/assets/img/dropbox/hue1001-cuc-tri.png)",
+        "options": [
+          "$-1$",
+          "$-4$",
+          "$0$",
+          "$-2$"
+        ],
+        "answer": "B",
+        "solution": "Trên đoạn $[-1;1]$, đồ thị đạt tung độ thấp nhất ở đầu mút $x=-1$, với $f(-1)=-4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tìm khoảng biến thiên của mẫu ghép nhóm",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.12",
+        "prompt": "Bảng dưới đây ghi quãng đường đi bộ mỗi ngày (km) trong 20 ngày. Tính khoảng biến thiên của mẫu số liệu ghép nhóm.\n\n![Bảng số ngày tương ứng với từng nhóm quãng đường đi bộ](/assets/img/dropbox/hue1001-di-bo.png)",
+        "options": [
+          "$7$",
+          "$6$",
+          "$1$",
+          "$5$"
+        ],
+        "answer": "D",
+        "solution": "Lấy cận trên của nhóm cuối trừ cận dưới của nhóm đầu, ta được $7-2=5$ km."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Kiểm tra đạo hàm, giao điểm và cực trị",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "II.1",
+        "prompt": "Cho $f(x)=\\frac{x^2-5x+4}{x-5}$ với $x\\ne5$.",
+        "options": [
+          "$f^{\\prime}(x)=1-\\frac4{(x-5)^2}$ với mọi $x\\ne5$.",
+          "Đồ thị cắt trục hoành tại hai điểm phân biệt.",
+          "Hàm số đạt cực đại tại $x=3$.",
+          "Giá trị cực tiểu bằng $3$."
+        ],
+        "answer": "TTTF",
+        "solution": "Chia đa thức được $f(x)=x+4/(x-5)$, suy ra đạo hàm đã cho. Tử số bằng $(x-1)(x-4)$ nên có hai giao điểm. Đạo hàm đổi dấu từ dương sang âm tại $3$, từ âm sang dương tại $7$. Giá trị cực tiểu là $f(7)=9$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tính xác suất có điều kiện khi rút bi",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.2",
+        "prompt": "Một hộp có 5 bi xanh, 6 bi đỏ và 1 bi vàng. Trọng tài rút ngẫu nhiên một viên. Nếu gặp bi vàng thì trọng tài rút thêm một viên. Các viên đã rút đều để ra ngoài. Sau đó người chơi có tên trùng với màu viên bi cuối cùng trọng tài rút, Xanh hoặc Đỏ, rút một viên và thắng nếu màu bi trùng tên mình.",
+        "options": [
+          "Xác suất trọng tài gặp bi vàng ở lần đầu là $\\frac1{12}$.",
+          "Nếu lần đầu trọng tài rút bi xanh, xác suất bạn Xanh thắng là $\\frac5{11}$.",
+          "Nếu trọng tài rút vàng rồi đỏ, xác suất bạn Xanh thắng là $\\frac12$.",
+          "Xác suất bạn Đỏ thắng là $\\frac6{11}$."
+        ],
+        "answer": "TFFF",
+        "solution": "Có một bi vàng trong 12 viên. Nếu trọng tài rút xanh ngay, hộp còn 4 bi xanh trong 11 viên. Nếu trọng tài rút vàng rồi đỏ thì chỉ bạn Đỏ được chơi, nên xác suất bạn Xanh thắng bằng $0$. Xác suất bạn Đỏ thắng là $\\frac6{12}\\frac5{11}+\\frac1{12}\\frac6{11}\\frac5{10}=\\frac14$. Theo luật chơi ghi trong đề, ý c là sai. Bảng đáp án gốc đánh dấu ý c là đúng."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/integral-applications",
+        "skill": "Dùng tích phân tính độ dài cung",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.3",
+        "prompt": "Giá đỡ có dạng đoạn cung $BDN$ của đồ thị $y=\\log_{10}x$, với trục tung sát tường, đơn vị mét. Các thanh ngang $AB,CD,MN$ vuông góc với tường, $A,C,M$ thẳng hàng và $M$ cao hơn $A$. Biết $AB=10$ cm và $AM=1{,}4$ m. Độ dài cung trên đoạn $[a;b]$ là $\\int_a^b\\sqrt{1+[f^{\\prime}(x)]^2}\\,dx$.\n\n![Hình giá đỡ cong với các thanh ngang AB, CD và MN](/assets/img/dropbox/hue1001-gia-do.png)",
+        "options": [
+          "Đạo hàm của $y=\\log_{10}x$ là $\\frac1{x\\ln10}$.",
+          "Điểm $B$ có hoành độ $0{,}1$.",
+          "Điểm $N$ có tung độ $1{,}4$.",
+          "Giá đỡ dài $2{,}97$ m khi làm tròn đến hàng phần trăm."
+        ],
+        "answer": "TTFT",
+        "solution": "Vì $AB=0{,}1$ m nên $x_B=0{,}1$ và $y_B=-1$. Do đó $y_N=-1+1{,}4=0{,}4$, $x_N=10^{0{,}4}$. Từ đạo hàm, độ dài là $\\int_{0{,}1}^{10^{0{,}4}}\\sqrt{1+1/(x^2\\ln^2 10)}\\,dx\\approx2{,}97324$ m."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Tính giao điểm và góc trong không gian",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.4",
+        "prompt": "Trong không gian $Oxyz$, cho $A(1;2;3)$, $B(2;3;4)$. Gọi $M$ là giao điểm của $AB$ với $(Oxy)$ và $N$ thuộc $Oz$ sao cho $AN\\perp AB$.",
+        "options": [
+          "$\\overrightarrow{AB}=(1;1;1)$.",
+          "Hoành độ của $M$ bằng $-1$.",
+          "$\\overrightarrow{MA}=-3\\overrightarrow{AB}$.",
+          "$\\tan\\angle NMB=\\frac{\\sqrt{42}}9$."
+        ],
+        "answer": "TFFT",
+        "solution": "Ta có $\\overrightarrow{AB}=(1;1;1)$ và $M=A-3\\overrightarrow{AB}=(-2;-1;0)$, nên $\\overrightarrow{MA}=3\\overrightarrow{AB}$. Điều kiện vuông góc cho $N=(0;0;6)$. Hai vectơ $\\overrightarrow{MN}=(2;1;6)$, $\\overrightarrow{MB}=(4;4;4)$ có tích vô hướng $36$ và độ lớn tích có hướng $4\\sqrt{42}$, cho tang của góc bằng $\\sqrt{42}/9$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm trường hợp tích phân nhận giá trị nguyên",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.1",
+        "prompt": "An bốc ngẫu nhiên một số $a$ từ $1$ đến $6$ và Bình bốc độc lập một số $b$ từ $1$ đến $4$, mỗi số trong một hộp có cùng xác suất. An thắng nếu $\\int_0^a x^b\\,dx$ là số nguyên. Tính xác suất An thắng, làm tròn đến hàng phần trăm.",
+        "options": [],
+        "answer": "0.38",
+        "solution": "Tích phân bằng $a^{b+1}/(b+1)$. Khi $b=1,2,3,4$, điều kiện lần lượt là $a$ chia hết cho $2,3,2,5$, cho $3,2,3,1$ cách. Trong $24$ cặp có $9$ cặp thuận lợi, xác suất $9/24=0{,}375$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tìm khoảng cách lớn nhất giữa hai vị trí quan sát",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.2",
+        "prompt": "Mô hình hóa hai bờ sông Hương bằng hai đường thẳng song song cách nhau 400 m. Cột cờ Phu Văn Lâu cao 54,5 m, chân cột cách bờ gần nhất 200 m. Bạn $A$ đứng ở bờ gần, bạn $B$ ở bờ xa. Tang của góc ngẩng đến đỉnh cột lần lượt là $0{,}1$ và $0{,}07$. Coi mắt hai bạn ở ngang mặt đất và mặt đất bằng phẳng. Hai bạn có thể cách nhau nhiều nhất bao nhiêu mét, làm tròn đến hàng đơn vị?\n\n![Cột cờ và sơ đồ hai vị trí quan sát ở hai bờ sông](/assets/img/dropbox/hue1001-song-huong.png)",
+        "options": [],
+        "answer": "1080",
+        "solution": "Gọi $H$ là chân cột. Ta có $HA=545$ và $HB=54{,}5/0{,}07$. Theo phương dọc bờ, khoảng cách lớn nhất đạt khi hai bạn ở hai phía của đường vuông góc qua $H$, bằng $d=\\sqrt{545^2-200^2}+\\sqrt{(54{,}5/0{,}07)^2-600^2}$. Theo phương ngang sông hai bạn cách nhau 400 m. Vậy khoảng cách lớn nhất là $\\sqrt{d^2+400^2}\\approx1080$ m."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tính tổng thể tích theo cấp số nhân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.3",
+        "prompt": "Từ $1000\\,\\mathrm{cm}^3$ đất sét, nặn một khối lập phương rồi khoét phía trên để tạo một chậu không nắp. Bốn thành bên và đáy đều dày bằng $1/10$ cạnh khối lập phương. Nặn toàn bộ phần đất vừa khoét thành một khối lập phương mới rồi lặp lại theo cùng tỉ lệ cho đến khi có năm chậu. Tính tổng dung tích năm chậu theo $\\mathrm{cm}^3$, làm tròn đến hàng đơn vị.",
+        "options": [],
+        "answer": "1272",
+        "solution": "Nếu khối ban đầu của một lượt có cạnh $a$, lòng chậu có kích thước $0{,}8a$, $0{,}8a$, $0{,}9a$, chiếm tỉ lệ $r=0{,}576$ thể tích. Phần ấy cũng là toàn bộ đất của lượt kế tiếp. Tổng dung tích là $1000(r+r^2+r^3+r^4+r^5)\\approx1272$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm hoán vị có thể sửa bằng một lần đổi chỗ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.4",
+        "prompt": "Có 5 học sinh nam và 5 học sinh nữ, tất cả khác nhau, đứng thành một hàng. Một cách xếp gọi là lỗi nếu chưa xen kẽ nam nữ nhưng chỉ cần đổi chỗ hai học sinh để được hàng xen kẽ. Gọi $D$ là số cách xếp lỗi. Tính $D/100$.",
+        "options": [],
+        "answer": "7200",
+        "solution": "Có hai mẫu giới tính xen kẽ. Với mỗi mẫu, chọn một vị trí nam và một vị trí nữ để đổi, có $25$ mẫu lỗi. Mỗi mẫu lỗi khác mẫu xen kẽ ban đầu đúng 2 vị trí và khác mẫu xen kẽ còn lại đúng 8 vị trí, nên không đếm hai lần. Điền học sinh vào các vị trí cùng giới có $(5!)^2$ cách. Vậy $D/100=2\\cdot25\\cdot(5!)^2/100=7200$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Tính sản lượng theo lợi nhuận mục tiêu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.5",
+        "prompt": "Sản xuất $x>0$ kg hàng tốn $\\frac{2x^2+x}{x+1}$ triệu đồng. Bán hết với giá 3 triệu đồng/kg. Cần sản xuất bao nhiêu kg để lợi nhuận đạt 15 triệu đồng? Làm tròn đến hàng phần mười.",
+        "options": [],
+        "answer": "14.1",
+        "solution": "Lợi nhuận là $(x^2+2x)/(x+1)$. Cho bằng $15$ được $x^2-13x-15=0$. Nghiệm dương là $(13+\\sqrt{229})/2\\approx14{,}1$ kg."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính khoảng cách giữa hai đường chéo nhau trong hình chóp cụt",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.6",
+        "prompt": "Cho hình chóp cụt tam giác đều $ABC.MNP$ có đáy lớn $ABC$ cạnh $6$ và chiều cao $8$. Gọi $G$ là trọng tâm tam giác $MNP$. Tính khoảng cách giữa $AG$ và $BC$, làm tròn đến hàng phần trăm.",
+        "options": [],
+        "answer": "4.77",
+        "solution": "Chọn trung điểm $BC$ làm gốc và $BC$ làm trục hoành. Khi đó $A=(0;3\\sqrt3;0)$ và $G=(0;\\sqrt3;8)$. Đường $AG$ nằm trong mặt phẳng vuông góc với $BC$ tại gốc. Trong mặt phẳng đó, khoảng cách từ gốc đến $AG$ là $24\\sqrt3/\\sqrt{(2\\sqrt3)^2+8^2}\\approx4{,}77$."
       }
     ]
   }
