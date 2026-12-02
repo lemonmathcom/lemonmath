@@ -4194,5 +4194,365 @@
         "solution": "Lấy $A=(0;0;0), B=(4;0;0), C=(4;4;0), D=(0;4;0)$. Từ $SA=SB$ suy ra $S=(2;y;z)$. Do $SA=4$ và $SC=4/\\sqrt2$, có $y^2+z^2=12$ và $(y-4)^2+z^2=4$. Trừ hai phương trình cho $y=3$, nên chiều cao $|z|=\\sqrt3$. Thể tích là $16\\sqrt3/3\\approx9{,}24$."
       }
     ]
+  },
+  {
+    "ma": "cbvtqw",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 90,
+    "slug": "thi-thu-tot-nghiep-toan-2020-cao-bang-001",
+    "tieu_de": "Tuyển chọn đề thi thử tốt nghiệp THPT Toán 2020 · Cao Bằng · Mã 001",
+    "nguon": "Sở GD&ĐT Cao Bằng, mã đề 001. Các câu được đối chiếu với bảng đáp án trang PDF 8. Câu 39 và 46 được biên tập sang trả lời ngắn và đúng sai.",
+    "sourcePath": "THPT/18. SỞ CAO BẰNG LẦN 1 - NĂM 2020.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đếm điểm cực trị từ dấu đạo hàm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 28,
+        "prompt": "Cho bảng xét dấu của đạo hàm như hình. Hàm số có bao nhiêu điểm cực trị?\n\n![Dấu đạo hàm trên các khoảng chia bởi âm 3, âm 1, 0 và 2](/assets/img/dropbox/cb001-bang-dao-ham.png)",
+        "options": [
+          "$2$",
+          "$3$",
+          "$4$",
+          "$1$"
+        ],
+        "answer": "B",
+        "solution": "Đạo hàm đổi dấu tại $-1,0,2$ và giữ dấu dương qua $-3$. Vậy có $3$ điểm cực trị."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/max-min-values",
+        "skill": "Tìm giá trị lớn nhất của phân thức trên đoạn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 29,
+        "prompt": "Tìm giá trị lớn nhất của $f(x)=\\frac{2x-1}{-x-1}$ trên $[0;2]$.",
+        "options": [
+          "$1$",
+          "$0$",
+          "$2$",
+          "$3$"
+        ],
+        "answer": "A",
+        "solution": "Viết $f(x)=-2+3/(x+1)$. Hàm nghịch biến trên đoạn đã cho, nên giá trị lớn nhất là $f(0)=1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính diện tích toàn phần của hình nón từ thiết diện trục",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 34,
+        "prompt": "Hình nón cao $3a/2$, với $a>0$. Thiết diện qua trục là tam giác vuông. Tính diện tích toàn phần.",
+        "options": [
+          "$\\frac{8\\pi a^2}{3}(1+2\\sqrt2)$",
+          "$\\frac{9\\pi a^2}{4}(1+\\sqrt2)$",
+          "$\\frac{4\\pi a^2}{3}(2+\\sqrt2)$",
+          "$\\frac{5\\pi a^2}{2}(2+\\sqrt2)$"
+        ],
+        "answer": "B",
+        "solution": "Thiết diện cân tại đỉnh nên góc vuông ở đỉnh và bán kính $r$ bằng chiều cao $3a/2$. Đường sinh bằng $r\\sqrt2$. Diện tích toàn phần là $\\pi r(r+r\\sqrt2)=9\\pi a^2(1+\\sqrt2)/4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/integral-applications",
+        "skill": "Tính diện tích giữa đồ thị hàm mũ và đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 35,
+        "prompt": "Tính diện tích miền phẳng giới hạn bởi $y=e^x$, $y=e$ và $x=0$.",
+        "options": [
+          "$\\frac{e^2}2$",
+          "$\\frac{e^2}3$",
+          "$1$",
+          "$\\frac12$"
+        ],
+        "answer": "C",
+        "solution": "Hai đồ thị gặp nhau tại $x=1$. Diện tích là $\\int_0^1(e-e^x)\\,dx=e-(e-1)=1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính côsin góc nhị diện trong chóp đều",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 36,
+        "prompt": "Cho hình chóp tứ giác đều $S.ABCD$ có tất cả các cạnh dài $a$. Tính côsin của góc giữa một mặt bên và mặt đáy.",
+        "options": [
+          "$30^\\circ$",
+          "$60^\\circ$",
+          "$\\frac1{\\sqrt3}$",
+          "$\\sqrt3$"
+        ],
+        "answer": "C",
+        "solution": "Gọi $O$ là tâm đáy, $M$ là trung điểm $AB$. Góc cần tìm là $\\angle SMO$. Ta có $OM=a/2$ và $SM=a\\sqrt3/2$ do $SAB$ đều. Côsin bằng $OM/SM=1/\\sqrt3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Viết phương trình mặt phẳng trung trực",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 37,
+        "prompt": "Trong $Oxyz$, cho $P(1;0;1)$ và $Q(-1;2;3)$. Phương trình nào là mặt phẳng trung trực của $PQ$?",
+        "options": [
+          "$2x-2y-2z+3=0$",
+          "$-x+y+z+3=0$",
+          "$x+y+z+3=0$",
+          "$x-y-z+3=0$"
+        ],
+        "answer": "D",
+        "solution": "Trung điểm là $(0;1;2)$ và một pháp tuyến là $(1;-1;-1)$. Phương trình qua trung điểm là $x-y-z+3=0$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đếm giá trị tham số để đa thức nghịch biến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 38,
+        "prompt": "Có bao nhiêu số nguyên $m\\in[-3;3]$ để $f(x)=mx^3-3x^2+(m-2)x+3$ nghịch biến trên $\\mathbb R$?",
+        "options": [
+          "$3$",
+          "$4$",
+          "$5$",
+          "$2$"
+        ],
+        "answer": "A",
+        "solution": "Với $m>0$, đạo hàm dương khi $|x|$ đủ lớn. Với $m=0$, $f^{\\prime}(x)=-6x-2$ đổi dấu. Với $m<0$, cần và đủ để $3mx^2-6x+m-2\\le0$ với mọi $x$, tức $36-12m(m-2)\\le0$. Suy ra $m\\le-1$. Ba giá trị là $-3,-2,-1$. Trường hợp $m=-1$ có đạo hàm chỉ triệt tiêu tại một điểm nên hàm vẫn nghịch biến."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Dùng điều kiện tiếp xúc để tìm tham số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 39,
+        "prompt": "Trong tập các cặp $(x;y)$ thỏa $\\log_2(x^2+y^2+2)\\le2+\\log_2(x+y-1)$, có đúng một cặp nằm trên $3x+4y=m$. Tính tổng mọi giá trị $m$ thỏa mãn.",
+        "options": [],
+        "answer": "28",
+        "solution": "Điều kiện $x+y>1$ cho bất phương trình tương đương $(x-2)^2+(y-2)^2\\le2$. Cả đĩa tròn nằm trong $x+y>1$ vì giá trị nhỏ nhất của $x+y$ trong đĩa bằng $2$. Đường thẳng có đúng một điểm chung nếu tiếp xúc, tức $|m-14|/5=\\sqrt2$. Hai giá trị có tổng $28$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tính xác suất từ ba vật thử độc lập",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 45,
+        "prompt": "Ba xúc xắc đều có sáu mặt bầu, cua, tôm, cá, gà, nai. Xúc xắc thứ nhất cân đối. Xúc xắc thứ hai có xác suất ra tôm là 0,2 và năm mặt còn lại đồng xác suất. Xúc xắc thứ ba có xác suất ra nai là 0,25 và năm mặt còn lại đồng xác suất. Gieo độc lập ba xúc xắc. Tính xác suất có đúng hai mặt cua và một mặt bầu.",
+        "options": [
+          "$\\frac1{120}$",
+          "$\\frac3{250}$",
+          "$\\frac1{250}$",
+          "$\\frac1{40}$"
+        ],
+        "answer": "B",
+        "solution": "Với mỗi xúc xắc, mặt cua và mặt bầu có cùng xác suất, lần lượt là $1/6$, $0{,}16$ và $0{,}15$. Chọn một trong ba xúc xắc ra bầu. Ba trường hợp rời nhau đều có xác suất $(1/6)\\cdot0{,}16\\cdot0{,}15$, nên tổng là $3/250$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Suy dấu hệ số từ bảng dấu đạo hàm",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": 46,
+        "prompt": "Hàm số $f(x)=ax^3+bx^2+cx+2$ có bảng dấu đạo hàm dưới đây.\n\n![Bảng dấu đạo hàm có hai nghiệm âm](/assets/img/dropbox/cb001-dau-bac-ba.png)",
+        "options": [
+          "$a>0$.",
+          "$b<0$.",
+          "$c>0$.",
+          "Hàm số đạt cực tiểu tại $x_2$."
+        ],
+        "answer": "TFTT",
+        "solution": "Dấu dương ở hai đầu cho $a>0$. Hai nghiệm của $f^{\\prime}(x)=3ax^2+2bx+c$ đều âm. Tổng âm cho $b>0$ và tích dương cho $c>0$. Từ bảng dấu, tại nghiệm thứ hai đạo hàm đổi từ âm sang dương nên đó là điểm đạt cực tiểu."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đếm nghiệm qua miền giá trị của hàm cosin",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 48,
+        "prompt": "Cho đồ thị $y=f(x)$ như hình. Phương trình $|f(\\cos 2x)|=2$ có bao nhiêu nghiệm trên $[-2\\pi;2\\pi]$?\n\n![Đồ thị trên đoạn từ âm 1 đến 1 có giá trị lớn nhất 2 ở hai đầu](/assets/img/dropbox/cb001-ham-hop.png)",
+        "options": [
+          "$7$",
+          "$9$",
+          "$11$",
+          "$8$"
+        ],
+        "answer": "B",
+        "solution": "Trên $[-1;1]$, đồ thị có $1\\le f(t)\\le2$ và đạt $2$ chỉ tại $t=\\pm1$. Do đó $\\cos 2x=\\pm1$, hay $x=k\\pi/2$. Có $9$ số nguyên $k$ từ $-4$ đến $4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Tối ưu biểu thức tuyến tính trên hình tròn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 49,
+        "prompt": "Cho $x^2+y^2>1$ và $\\log_{x^2+y^2}(2x+3y)\\ge1$. Tìm giá trị lớn nhất của $2x+y$.",
+        "options": [
+          "$\\frac{7+\\sqrt{65}}2$",
+          "$\\frac{11+10\\sqrt2}3$",
+          "$\\frac{19+\\sqrt{19}}2$",
+          "$\\frac{7-\\sqrt{10}}2$"
+        ],
+        "answer": "A",
+        "solution": "Vì cơ số lớn hơn $1$, ta có $2x+3y\\ge x^2+y^2$, tương đương $(x-1)^2+(y-3/2)^2\\le13/4$. Trên đĩa này, Cauchy–Schwarz cho $2x+y\\le7/2+\\sqrt{65}/2$. Điểm đạt cận là tâm cộng với vectơ bán kính theo hướng $(2;1)$, có $x>1$, nên cũng thỏa điều kiện ban đầu."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Dùng phép đổi biến đối xứng để tính tích phân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 50,
+        "prompt": "Cho $f$ liên tục trên $[0;1]$ và $2f(x)+3f(1-x)=\\sqrt{1-x^2}$. Tính $\\int_0^1f(x)\\,dx$.",
+        "options": [
+          "$\\frac\\pi6$",
+          "$\\frac\\pi4$",
+          "$\\frac\\pi{20}$",
+          "$\\frac\\pi{16}$"
+        ],
+        "answer": "C",
+        "solution": "Đặt $I=\\int_0^1 f(x)\\,dx$. Đổi biến $u=1-x$ cho $\\int_0^1 f(1-x)\\,dx=I$. Tích phân vế phải bằng diện tích một phần tư hình tròn đơn vị, nên $5I=\\pi/4$."
+      }
+    ]
+  },
+  {
+    "ma": "oltxqw",
+    "lop": 10,
+    "loai": "de-luyen",
+    "phut": 150,
+    "slug": "olympic-toan-10-thanh-xuan-cau-giay-2017-2018",
+    "tieu_de": "Đề Olympic Toán 10 · Thanh Xuân – Cầu Giấy · 2017–2018",
+    "nguon": "Đề chính thức và hướng dẫn chấm của cụm trường THPT Thanh Xuân – Cầu Giấy, trang PDF 28–32 trong tuyển tập.",
+    "sourcePath": "Lớp 10/9 đề thi hsg toán 10 năm 2017 -2018 có đáp án.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g10/quadratic-function",
+        "skill": "Lập bảng biến thiên và tìm giao điểm với trục hoành",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.1",
+        "prompt": "Cho parabol $(P)\\colon y=x^2-4x+3$. Lập bảng biến thiên và tìm các giao điểm của $(P)$ với $Ox$.",
+        "options": [],
+        "answer": "Đỉnh $(2;-1)$. Hai giao điểm là $(1;0)$ và $(3;0)$.",
+        "solution": "Viết $y=(x-2)^2-1$. Hàm giảm trên $(-\\infty;2)$ và tăng trên $(2;+\\infty)$. Phương trình $y=0$ cho $x=2\\pm1$.\n\n![Hàm bậc hai giảm đến x bằng 2 rồi tăng](/assets/img/dropbox/ol10tx-bien-thien.png)\n\n"
+      },
+      {
+        "type": "tl",
+        "lesson": "g10/quadratic-function",
+        "skill": "Xác định phương trình parabol từ đỉnh và một điểm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.2",
+        "prompt": "Tìm $a,b,c$ để đồ thị $y=ax^2+bx+c$ là parabol có đỉnh $I(2;9)$ và đi qua $A(-1;0)$.",
+        "options": [],
+        "answer": "$a=-1$, $b=4$, $c=5$.",
+        "solution": "Viết $y=a(x-2)^2+9$. Thay $A$ được $9a+9=0$, nên $a=-1$. Khai triển được $-x^2+4x+5$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g10/equations-reducible-quadratic",
+        "skill": "Giải phương trình chứa căn bằng ẩn phụ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.1",
+        "prompt": "Giải phương trình $x^2+2\\sqrt{2-2x}=2$.",
+        "options": [],
+        "answer": "$x=\\sqrt3-1$.",
+        "solution": "Đặt $y=\\sqrt{2-2x}\\ge0$. Hệ tương đương là $x^2+2y=2$ và $y^2+2x=2$. Trừ hai phương trình cho $(x-y)(x+y-2)=0$. Nếu $x=y$, nghiệm không âm duy nhất của $y^2+2y=2$ là $\\sqrt3-1$. Nếu $x+y=2$, thay vào phương trình hai được $(y-1)^2+1=0$, vô nghiệm."
+      },
+      {
+        "type": "tl",
+        "lesson": "g10/sign-of-quadratic",
+        "skill": "Tìm tham số để tam thức dương với mọi số thực",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.2",
+        "prompt": "Tìm mọi $m$ sao cho $x^2-2mx+4\\sqrt{m^2-1}-2>0$ với mọi $x\\in\\mathbb R$.",
+        "options": [],
+        "answer": "$m\\in(-\\sqrt{10};-\\sqrt2)\\cup(\\sqrt2;\\sqrt{10})$.",
+        "solution": "Điều kiện $|m|\\ge1$. Giá trị nhỏ nhất theo $x$ đạt tại $x=m$ và bằng $-m^2+4\\sqrt{m^2-1}-2$. Đặt $t=\\sqrt{m^2-1}$, bất đẳng thức cần là $-t^2+4t-3>0$, tương đương $1<t<3$. Suy ra $2<m^2<10$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g10/equations-reducible-quadratic",
+        "skill": "Giải hệ bằng hai đại lượng có tổng và tổng bình phương xác định",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 3,
+        "prompt": "Giải hệ $\\begin{cases}\\sqrt{x+1}(y-1)=2y-3\\\\x(y-1)^2=y^2-2y.\\end{cases}$",
+        "options": [],
+        "answer": "$(x;y)=(0;2)$.",
+        "solution": "Có $x\\ge-1$ và $y\\ne1$. Đặt $u=\\sqrt{x+1}$, $v=1/(y-1)$. Chia phương trình đầu cho $y-1$ và phương trình hai cho $(y-1)^2$, rồi cộng $1$ vào hai vế của phương trình hai, ta được $u+v=2$, $u^2+v^2=2$. Suy ra $(u-v)^2=0$, nên $u=v=1$ và $(x;y)=(0;2)$. Thay lại thỏa hệ."
+      },
+      {
+        "type": "tl",
+        "lesson": "g10/dot-product",
+        "skill": "Dùng vectơ và tích vô hướng để tìm góc, quỹ tích",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.1",
+        "prompt": "Cho tam giác $ABC$ vuông tại $A$, $\\angle ACB=30^\\circ$, $AB=a>0$. Gọi $D$ là trung điểm $AC$ và lấy $I$ sao cho $ABID$ là hình chữ nhật.\n\na) Chứng minh $\\overrightarrow{IA}=2\\overrightarrow{IB}+\\overrightarrow{IC}$.\n\nb) Gọi $K=AI\\cap BC$. Tính $\\cos\\angle AKC$.\n\nc) Tìm quỹ tích $M$ thỏa $2MB^2+MC^2-MA^2=2a^2$.\n\n![Tam giác ABC và hình chữ nhật ABID với giao điểm K](/assets/img/dropbox/ol10tx-hinh-chu-nhat.png)",
+        "options": [],
+        "answer": "a) Hệ thức đã nêu. b) $-\\sqrt7/14$. c) Đường tròn tâm $I$, bán kính $a/2$.",
+        "solution": "a) Vì $D$ là trung điểm $AC$, $\\overrightarrow{IA}+\\overrightarrow{IC}=2\\overrightarrow{ID}=2\\overrightarrow{BA}=2(\\overrightarrow{IA}-\\overrightarrow{IB})$. Sắp xếp lại được đẳng thức cần chứng minh.\n\nb) Ta có $AC=a\\sqrt3$, $BC=2a$ và $AI=a\\sqrt7/2$. Từ $BI\\parallel AC$ và $AC=2BI$ suy ra $AK=2AI/3$, $CK=2BC/3$. Định lí côsin trong tam giác $AKC$ cho $\\cos\\angle AKC=-\\sqrt7/14$.\n\nc) Khai triển mỗi khoảng cách bình phương theo $\\overrightarrow{MI}$ và vectơ từ $I$ đến đỉnh tương ứng. Hệ thức phần a triệt tiêu hạng tử tuyến tính. Vì $IC=IA$, vế trái còn $2MI^2+2IB^2$. Thay $IB=a\\sqrt3/2$ cho $MI=a/2$, tương đương với quỹ tích đã nêu."
+      },
+      {
+        "type": "tl",
+        "lesson": "g10/triangle-relations",
+        "skill": "Kết hợp công thức diện tích và định lí sin",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.2",
+        "prompt": "Tứ giác $ABCD$ nội tiếp đường tròn bán kính $1$ và có $AC\\perp BD$. Đặt $AB=a$, $BC=b$, $CD=c$, $DA=d$ và gọi diện tích là $S$. Chứng minh $(ab+cd)(ad+bc)=8S$.\n\n![Tứ giác ABCD nội tiếp với hai đường chéo vuông góc](/assets/img/dropbox/ol10tx-tu-giac.png)",
+        "options": [],
+        "answer": "$(ab+cd)(ad+bc)=8S$.",
+        "solution": "Chia tứ giác theo hai đường chéo và dùng góc đối bù nhau, có $S=\\frac12(ab+cd)\\sin B=\\frac12(ad+bc)\\sin A$. Mặt khác, định lí sin cho $\\sin A=BD/2$, $\\sin B=AC/2$. Vì $AC\\perp BD$ nên $S=AC\\cdot BD/2$ và $\\sin A\\sin B=S/2$. Nhân hai công thức diện tích rồi chia cho $S>0$ được kết quả."
+      },
+      {
+        "type": "tl",
+        "lesson": "g10/triangle-relations",
+        "skill": "Áp dụng bất đẳng thức nghịch đảo cho các cạnh tam giác",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 5,
+        "prompt": "Cho các cạnh $a,b,c$ của một tam giác thỏa $2c+b=abc$. Tìm giá trị nhỏ nhất của $P=\\frac3{b+c-a}+\\frac4{a+c-b}+\\frac5{a+b-c}$.",
+        "options": [],
+        "answer": "$4\\sqrt3$, đạt khi $a=b=c=\\sqrt3$.",
+        "solution": "Đặt $u=b+c-a$, $v=a+c-b$, $w=a+b-c$, tất cả dương. Viết $P=(1/u+1/v)+2(1/u+1/w)+3(1/v+1/w)$. Dùng $1/x+1/y\\ge4/(x+y)$ cho ba cặp ta có $P\\ge2/c+4/b+6/a$. Điều kiện đầu cho $1/c+2/b=a$, nên $P\\ge2(a+3/a)\\ge4\\sqrt3$. Dấu bằng đạt khi $u=v=w$ và $a=\\sqrt3$, tức cả ba cạnh bằng $\\sqrt3$."
+      }
+    ]
   }
 ]
