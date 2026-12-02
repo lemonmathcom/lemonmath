@@ -748,6 +748,11 @@
 .qb-sheet-qr { margin: 6mm 0 0; padding-top: 4mm; border-top: .7pt solid #aaa; text-align: center; }
 .qb-print .qb-sheet-qr img { display: block; max-height: none; margin: 0 auto 2mm; }
 .qb-sheet-qr figcaption { font-size: 10pt; }
+.qb-sheet-qr-tail { display: grid; align-items: end; column-gap: 4mm; }
+.qb-sheet-qr-tail > :first-child { align-self: start; }
+.qb-sheet-qr-tail .qb-sheet-qr { margin: 0 0 2.5mm; padding: 0; border: 0; }
+.qb-print .qb-sheet-qr-tail img { margin-bottom: .8mm; }
+.qb-sheet-qr-tail figcaption { font-size: 9pt; line-height: 1.2; }
 
 @page qb-worksheet { size: A4; margin: 14mm 14mm 16mm; }
 @media screen {

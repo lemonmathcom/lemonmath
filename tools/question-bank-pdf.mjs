@@ -98,6 +98,30 @@ function writePage(file, shot) {
 
 const pageOverflows = (page) => renderedHeight(page) * mmPerPixel > contentHeight;
 
+function placeStudentQr(page, questions, qr, layoutWorksheet) {
+  page.append(qr);
+  if (!pageOverflows(page)) return true;
+
+  const qrWidth = qr.querySelector('img').getBoundingClientRect().width;
+  const tail = document.createElement('div');
+  tail.className = 'qb-sheet-qr-tail';
+  tail.style.gridTemplateColumns = `minmax(0, 1fr) ${qrWidth}px`;
+  const tailQuestions = document.createElement('div');
+  tail.append(tailQuestions, qr);
+  page.append(tail);
+
+  // Keep the QR at its original print size and try it beside the last few questions.
+  for (const question of questions.toReversed()) {
+    if (!question.classList.contains('qb-sheet-question')) break;
+    question.remove();
+    tailQuestions.prepend(question.cloneNode(true));
+    layoutWorksheet?.(tailQuestions, { resizeFigures: false });
+    if (!pageOverflows(page) && tailQuestions.scrollWidth <= tailQuestions.clientWidth) return true;
+  }
+  page.replaceChildren(...questions);
+  return false;
+}
+
 async function fillPages(page, blocks, flush) {
   for (const block of blocks) {
     page.append(block);
@@ -139,9 +163,7 @@ async function renderWorksheetPdfs({ sheet, qr, title, styleMath, layoutWorkshee
     });
     if (student) {
       const lastQuestions = [...page.children];
-      page.append(qr);
-      if (pageOverflows(page)) {
-        qr.remove();
+      if (!placeStudentQr(page, lastQuestions, qr, layoutWorksheet)) {
         writePage(student, await capturePage(page, stage, signal));
         page.replaceChildren(qr);
       }

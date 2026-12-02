@@ -1484,16 +1484,18 @@
     return solutions;
   }
 
-  function layoutWorksheet(sheet) {
-    const figures = [...sheet.querySelectorAll(':is(.qb-sheet-question, .qb-sheet-answer) img')];
-    const sizes = figures.map((image) => image.getBoundingClientRect());
-    figures.forEach((image, index) => {
-      const { width, height } = sizes[index];
-      if (width && height) {
-        image.style.width = width * .9 + 'px';
-        image.style.height = 'auto';
-      }
-    });
+  function layoutWorksheet(sheet, { resizeFigures = true } = {}) {
+    if (resizeFigures) {
+      const figures = [...sheet.querySelectorAll(':is(.qb-sheet-question, .qb-sheet-answer) img')];
+      const sizes = figures.map((image) => image.getBoundingClientRect());
+      figures.forEach((image, index) => {
+        const { width, height } = sizes[index];
+        if (width && height) {
+          image.style.width = width * .9 + 'px';
+          image.style.height = 'auto';
+        }
+      });
+    }
     const optionLists = [...sheet.querySelectorAll('.qb-sheet-content > .qb-options')]
       .filter((list) => list.childElementCount === 4);
     // Try the widest arrangement first, using the rendered text and math widths.
@@ -1798,7 +1800,7 @@
         draftFeedback(preview, T.print.exportQrTooLarge);
         return;
       }
-      const moduleUrl = new URL('question-bank-pdf.js?v=4', new URL(root.dataset.questionBank, location.href));
+      const moduleUrl = new URL('question-bank-pdf.js?v=5', new URL(root.dataset.questionBank, location.href));
       const { worksheetPdfFile, worksheetPdfPair } = await import(moduleUrl.href);
       run.signal.throwIfAborted();
       const names = {
