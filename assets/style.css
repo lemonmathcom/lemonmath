@@ -1109,7 +1109,13 @@ a.off-miss { opacity: .45; }
 .hw-focus .jn-clock:empty { display: none; }
 .hw-focus .hw-sv:empty { position: absolute; }
 .hw-focus .hw-note { padding: 0; background: none; color: var(--muted); line-height: 1.5; }
-.hw-focus #hw-away:not(:empty) { margin-top: .35em; color: var(--ink); font-weight: 700; }
+.hw-focus .hw-guide > summary {
+  min-height: 44px; padding: 10px 0; cursor: pointer;
+  font-size: .95rem; line-height: 24px; font-weight: 700;
+}
+.hw-focus .hw-guide[open] > summary { margin-bottom: 4px; }
+.hw-focus #hw-away:empty { margin: 0; }
+.hw-focus #hw-away:not(:empty) { color: var(--ink); font-weight: 700; }
 .hw-focus .jn-lost {
   border: 1px solid var(--hw-edge); border-radius: 4px;
   background: var(--surface2); color: var(--ink);
