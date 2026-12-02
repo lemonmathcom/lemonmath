@@ -1,0 +1,57 @@
+[
+  {
+    "ma": "dqv6z3",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "slug": "luyen-dao-ham-va-toa-do-12",
+    "tieu_de": "Đường tiệm cận, đạo hàm và tọa độ không gian",
+    "nguon": "Đề học sinh giỏi Toán 12 năm học 2024–2025 của THPT Xuân Hòa, Vĩnh Phúc (G103). Tham khảo các dạng lập điều kiện tiệm cận, xét hàm phân thức, so sánh vectơ và tính khoảng cách.",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Xác định tham số từ các đường tiệm cận",
+        "levels": ["VD"],
+        "prompt": "Đồ thị hàm số $y=\\dfrac{(3m-n)x^2+(m+1)x+2}{x^2+2x+n-9}$ nhận trục hoành làm tiệm cận ngang và trục tung làm tiệm cận đứng. Tính $m+n$.",
+        "options": ["$6$", "$9$", "$12$", "$15$"],
+        "answer": "C",
+        "solution": "Chia cả tử và mẫu cho $x^2$ rồi cho $x\\to+\\infty$, ta được giới hạn $3m-n$. Vì tiệm cận ngang là $y=0$ nên $n=3m$. Để $x=0$ là tiệm cận đứng, mẫu phải bằng $0$ tại $x=0$, tức $n=9$. Khi đó tử tại $0$ bằng $2$, nên hàm số thực sự có tiệm cận đứng ở đó. Suy ra $m=3$ và $m+n=12$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/graphing-functions",
+        "skill": "Khảo sát hàm phân thức bậc hai trên bậc nhất",
+        "levels": ["NB", "TH", "VD", "TH"],
+        "prompt": "Xét hàm số $f(x)=\\dfrac{x^2+2x+3}{x+2}$. Xác định mỗi khẳng định sau đúng hay sai.",
+        "options": [
+          "Đồ thị có tiệm cận đứng $x=-2$.",
+          "Đồ thị có tiệm cận xiên $y=x+2$.",
+          "Hàm số nghịch biến trên khoảng $(-2,-2+\\sqrt{3})$.",
+          "$f'(0)=-\\dfrac14$."
+        ],
+        "answer": "TFTF",
+        "solution": "a) Đúng. Tử tại $x=-2$ bằng $3$, mẫu tiến tới $0$ khi $x$ tiến tới $-2$.\n\nb) Sai. Chia đa thức được $f(x)=x+\\dfrac{3}{x+2}$. Hiệu $f(x)-x$ tiến tới $0$ khi $x$ tiến tới vô cực, nên tiệm cận xiên là $y=x$.\n\nc) Đúng. Ta có $f'(x)=1-\\dfrac{3}{(x+2)^2}$. Trên khoảng đã cho, $0<(x+2)^2<3$ nên $f'(x)<0$.\n\nd) Sai. Thay $x=0$ vào đạo hàm được $f'(0)=1-\\dfrac34=\\dfrac14$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/vector-coordinate-operations",
+        "skill": "Tọa độ của hai vectơ cùng hướng",
+        "levels": ["TH"],
+        "prompt": "Trong không gian $Oxyz$, cho $\\vec a=(3,m+1,6)$ và $\\vec b=(1,2,n-2)$. Biết hai vectơ cùng hướng. Tính $m+n$.",
+        "options": [],
+        "answer": "9",
+        "solution": "Vì hai vectơ cùng hướng nên $\\vec a=k\\vec b$ với $k>0$. So sánh tọa độ thứ nhất được $k=3$. Hai tọa độ còn lại cho $m+1=3\\cdot 2=6$ và $6=3(n-2)$. Vậy $m=5$, $n=4$, suy ra $m+n=9$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/line-equation-space",
+        "skill": "Tìm hình chiếu và khoảng cách từ điểm đến đường thẳng",
+        "levels": ["VD"],
+        "prompt": "Trong không gian $Oxyz$, cho điểm $P(6,2,7)$ và đường thẳng $d$ gồm các điểm $M(t)=(1+2t,-1+t,2+2t)$ với $t\\in\\mathbb{R}$. Tìm tọa độ hình chiếu vuông góc $H$ của $P$ lên $d$ và tính khoảng cách từ $P$ đến $d$.",
+        "options": [],
+        "answer": "$H=\\left(\\dfrac{55}{9},\\dfrac{14}{9},\\dfrac{64}{9}\\right)$ và $d(P,d)=\\dfrac{\\sqrt{2}}{3}$.",
+        "solution": "Điểm $H$ là điểm trên $d$ gần $P$ nhất. Với $M(t)\\in d$, ta có\n\n$$PM(t)^2=(2t-5)^2+(t-3)^2+(2t-5)^2=9t^2-46t+59.$$\n\nHoàn thành bình phương được $PM(t)^2=9\\left(t-\\dfrac{23}{9}\\right)^2+\\dfrac29$. Giá trị nhỏ nhất là $\\dfrac29$, đạt tại $t=\\dfrac{23}{9}$. Thay vào tọa độ của $M(t)$ được $H=\\left(\\dfrac{55}{9},\\dfrac{14}{9},\\dfrac{64}{9}\\right)$ và $PH=\\dfrac{\\sqrt2}{3}$."
+      }
+    ]
+  }
+]
