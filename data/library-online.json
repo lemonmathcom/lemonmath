@@ -673,5 +673,441 @@
         "solution": "Số cây mỗi hàng (bắt đầu từ hàng thứ nhất) lập thành một cấp số cộng $ \\left ( { u_{ n }   } \\right ) $ có $ u_{ 1 }  =1,\\,\\,d=1. $ Giả sử có $ n $ hàng cây thì $ u_{ 1 }  +u_{ 2 }  +\\cdots +u_{ n }  =3003=S_{ n }  . $\nTa có $ 3003=S_{ n }  =nu_{ 1 }  +\\frac { n\\left ( { n-1 } \\right ) } { 2 }d\\Leftrightarrow n ^ { 2 } +n-6006=0\\Leftrightarrow n=77 $."
       }
     ]
+  },
+  {
+    "ma": "fbw7km",
+    "lop": 11,
+    "loai": "phieu-on-tap",
+    "slug": "de-hsg-toan-11-gia-lam-long-bien",
+    "tieu_de": "Tuyển chọn đề HSG Toán 11 · Gia Lâm và Long Biên",
+    "nguon": "Đề HSG Toán 11, cụm trường Gia Lâm và Long Biên, Hà Nội, năm học 2023–2024 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "sourcePath": "Lớp 11/  G18-HSG11-23-24-CỤM TRƯỜNG GIA LÂM, LONG BIÊN, HÀ NỘI_HDG_7-TL,.docx",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g11/sequence-limits",
+        "skill": "Giới hạn của tổng cấp số nhân",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 2,
+        "prompt": "Tính giới hạn sau: $ \\mathop { lim } \\limits_{ n\\to +\\infty  } \\left ( { 1+\\frac { 1 } { 3 }+\\frac { 1 } { 3 ^ { 2 }  }+\\ldots +\\frac { 1 } { 3 ^ { n }  } } \\right ) $.",
+        "options": [],
+        "answer": "$\\dfrac32$.",
+        "solution": "Ta có $ 1+\\frac { 1 } { 3 }+\\frac { 1 } { 3 ^ { 2 }  }+...+\\frac { 1 } { 3 ^ { n }  }=\\frac { 1-\\left ( { \\frac { 1 } { 3 } } \\right ) ^ { n+1 }  } { 1-\\frac { 1 } { 3 } }=\\frac { 3 } { 2 }\\left ( { 1-\\frac { 1 } { 3 ^ { n+1 }  } } \\right ) $\nDo đó $ \\mathop { lim } \\limits_{ n\\to +\\infty  } \\left ( { 1+\\frac { 1 } { 3 }+\\frac { 1 } { 3 ^ { 2 }  }+...+\\frac { 1 } { 3 ^ { n }  } } \\right )=\\mathop { lim } \\limits_{ n\\to +\\infty  } \\frac { 3 } { 2 }\\left ( { 1-\\frac { 1 } { 3 ^ { n+1 }  } } \\right )=\\frac { 3 } { 2 } $"
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/function-limits",
+        "skill": "Giới hạn của hàm số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 3,
+        "prompt": "Tính giới hạn sau: $ \\mathop { lim } \\limits_{ x\\to 1 } \\frac { \\sqrt[3] { x+7 }-\\sqrt[] { 3x+1 } } { x ^ { 2 } -1 } $.",
+        "options": [],
+        "answer": "$-\\dfrac13$.",
+        "solution": "Ta có $ \\mathop { lim } \\limits_{ x\\to 1 } \\frac { \\sqrt[3] { x+7 }-\\sqrt[] { 3x+1 } } { x ^ { 2 } -1 }=\\mathop { lim } \\limits_{ x\\to 1 } \\frac { \\sqrt[3] { x+7 }-2+2-\\sqrt[] { 3x+1 } } { x ^ { 2 } -1 } $\n$ =\\mathop { lim } \\limits_{ x\\to 1 } \\left[ \\frac { 1 } { \\left ( { x+1 } \\right )\\left ( { \\left ( { \\sqrt[3] { x+7 } } \\right ) ^ { 2 } +2\\sqrt[3] { x+7 }+4 } \\right ) }-\\frac { 3 } { \\left ( { x+1 } \\right )\\left ( { 2+\\sqrt[] { 3x+1 } } \\right ) } \\right] $\n$ =\\frac { 1 } { 24 }-\\frac { 3 } { 8 }=-\\frac { 1 } { 3 } $"
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/geometric-progressions",
+        "skill": "Cấp số nhân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 7,
+        "prompt": "Cho dãy số $ \\left ( { u_{ n }   } \\right ) $ được xác định như sau: $ \\begin{cases} u_{ 1 }  =1 \\\\ u_{ n+1 }  =3u_{ n }  +2 ^ { n }  \\end{cases} $.\n1) Đặt $ v_{ n }  =u_{ n }  +2 ^ { n }  $, $ \\forall n=1,2,3,... $ Chứng minh $ \\left ( { v_{ n }   } \\right ) $ là một cấp số nhân.\n2) Tìm $ \\mathop { lim } \\limits_{ n\\to +\\infty  } \\frac { u_{ 1 }  +u_{ 2 }  +...+u_{ n }   } { 3 ^ { n }  } $.",
+        "options": [],
+        "answer": "$v_n=3^n$ với mọi $n\\ge 1$. Giới hạn cần tìm là $\\dfrac32$.",
+        "solution": "Ta có: $ u_{ n+1 }  =3u_{ n }  +2 ^ { n } \\Rightarrow u_{ n+1 }  +2 ^ { n+1 } =3\\left ( { u_{ n }  +2 ^ { n }  } \\right ) $\n$ \\Rightarrow \\begin{cases} v_{ 1 }  =3 \\\\ v_{ n+1 }  =3v_{ n }  ,\\forall n=1,2,3... \\end{cases} $\nSuy ra $ \\left ( { v_{ n }   } \\right ) $ là một cấp số nhân.\nTa có $ v_{ n }  =3 ^ { n } ,\\forall n=1,2,3...\\Rightarrow u_{ n }  =3 ^ { n } -2 ^ { n } ,\\forall n=1,2,3... $\nDo đó $ u_{ 1 }  +u_{ 2 }  +...+u_{ n }  =\\left ( { 3 ^ { 1 } -2 ^ { 1 }  } \\right )+\\left ( { 3 ^ { 2 } -2 ^ { 2 }  } \\right )+...+\\left ( { 3 ^ { n } -2 ^ { n }  } \\right ) $\n$ =\\left ( { 1+3+3 ^ { 2 } +...+3 ^ { n }  } \\right )-\\left ( { 1+2+2 ^ { 2 } +...+2 ^ { n }  } \\right ) $\n$ =\\frac { 3 ^ { n+1 } -1 } { 2 }-\\left ( { 2 ^ { n+1 } -1 } \\right )=\\frac { 3 ^ { n+1 } -2 ^ { n+2 } +1 } { 2 },\\forall n\\in \\mathbb{N}* $\nSuy ra $ \\mathop { lim } \\limits_{ n\\to +\\infty  } \\frac { u_{ 1 }  +u_{ 2 }  +...+u_{ n }   } { 3 ^ { n }  }=\\mathop { lim } \\limits_{ n\\to +\\infty  } \\frac { 3 ^ { n+1 } -2 ^ { n+2 } +1 } { 2\\cdot 3 ^ { n }  }=\\frac { 3 } { 2 } $.\nPhạm Thành Luân-G18-HSG11-23-24-CỤM TRƯỜNG GIA LÂM, LONG BIÊN, HÀ NỘI_HDG_7-TL,"
+      }
+    ]
+  },
+  {
+    "ma": "qum7xg",
+    "lop": 11,
+    "loai": "phieu-on-tap",
+    "slug": "de-hsg-toan-11-bo-ha",
+    "tieu_de": "Tuyển chọn đề HSG Toán 11 · Bố Hạ",
+    "nguon": "Đề HSG Toán 11, Bố Hạ, Bắc Giang, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "sourcePath": "Lớp 11/  G37-HSG11-24-25-BỐ HẠ, BẮC GIANG_HDG_20-TN,4-DS,6-TLN,3-TL,.docx",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g11/exp-log-equations",
+        "skill": "Phương trình, bất phương trình mũ và lôgarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 1,
+        "prompt": "Tập nghiệm của bất phương trình $ log_{ 0,9 }  \\left ( { x ^ { 2 } -9 } \\right )>log_{ 0,9 }  \\left ( { 8x } \\right ) $ là",
+        "options": [
+          "$ \\left ( { 3;9 } \\right ) $.",
+          "$ \\left ( { 9;+\\infty  } \\right ) $.",
+          "$ \\left ( { -1;9 } \\right ) $.",
+          "$ \\left ( { -\\infty ;-1 } \\right )\\cup \\left ( { 9;+\\infty  } \\right ) $."
+        ],
+        "answer": "A",
+        "solution": "Điều kiện là $x^2-9>0$ và $8x>0$, tức $x>3$. Vì cơ số $0{,}9$ nhỏ hơn $1$, bất phương trình tương đương $x^2-9<8x$, hay $(x-9)(x+1)<0$. Giao với điều kiện cho $3<x<9$. Chọn A."
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/function-limits",
+        "skill": "Giới hạn của hàm số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 2,
+        "prompt": "Biết $ \\mathop { lim } \\limits_{ x\\to -\\infty  } \\left ( { \\sqrt[] { x ^ { 2 } +mx+1 }-px } \\right )=-3 $. Tính $ m+p $.",
+        "options": [
+          "$ -7 $.",
+          "$ -5 $.",
+          "$ -6 $.",
+          "$ 5 $"
+        ],
+        "answer": "D",
+        "solution": "Vì $x\\to-\\infty$ nên $\\sqrt{x^2+mx+1}/x\\to-1$. Giới hạn hữu hạn buộc $p=-1$. Khi đó, nhân với biểu thức liên hợp ta được $\\sqrt{x^2+mx+1}+x=(mx+1)/(\\sqrt{x^2+mx+1}-x)\\to -m/2$. Do vậy $m=6$ và $m+p=5$. Chọn D."
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/real-exponents",
+        "skill": "Luỹ thừa với số mũ thực",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 6,
+        "prompt": "Kết quả viết dưới dạng lũy thừa với số mũ hữu tỷ của biểu thức $ F=\\sqrt[] { a\\sqrt[] { a\\sqrt[] { a\\sqrt[] { a } } } }:a ^ { \\frac { 11 } { 16 } } (a>0) $là",
+        "options": [
+          "$ F=a ^ { \\frac { 1 } { 2 } }  $",
+          "$ F=a ^ { \\frac { 3 } { 4 } }  $",
+          "$ F=a ^ { \\frac { 1 } { 4 } }  $",
+          "$ F=a ^ { \\frac { 3 } { 8 } }  $"
+        ],
+        "answer": "C",
+        "solution": "Chọn C\n$ F=\\sqrt[] { a\\sqrt[] { a\\sqrt[] { a\\sqrt[] { a } } } }:a ^ { \\frac { 11 } { 16 } } =a ^ { \\frac { 1 } { 2 }+\\frac { 1 } { 4 }+\\frac { 1 } { 8 }+\\frac { 1 } { 16 }-\\frac { 11 } { 16 } } =a ^ { \\frac { 1 } { 4 } }  $."
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/arithmetic-progressions",
+        "skill": "Cấp số cộng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 7,
+        "prompt": "Cho cấp số cộng $ \\left ( { u_{ n }   } \\right ) $ có $ u_{ 2013 }  +u_{ 12 }  =50 $. Tổng $ 2024 $ số hạng đầu tiên của cấp số cộng đó là'",
+        "options": [
+          "$ 51499 $.",
+          "$ 50400 $.",
+          "$ 50600 $.",
+          "$ 50450 $."
+        ],
+        "answer": "C",
+        "solution": "Chọn C\nGiả sử cấp số cộng $ \\left ( { u_{ n }   } \\right ) $ có số hạng đầu $ u_{ 1 }   $ và công sai $ d $.\nTa có $ u_{ 2013 }  +u_{ 12 }  =50\\Rightarrow u_{ 1 }  +2012d+u_{ 1 }  +11d=50\\Rightarrow 2u_{ 1 }  +2023d=50 $.\nTổng $ 2024 $ số hạng đầu tiên của cấp số cộng đó là:\n$ S_{ 2024 }  =\\frac { 2024\\left ( { u_{ 1 }  +u_{ 2024 }   } \\right ) } { 2 }=\\frac { 2024\\left ( { u_{ 1 }  +u_{ 1 }  +2023d } \\right ) } { 2 }=\\frac { 2024\\cdot 50 } { 2 }=50600 $."
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/lines-planes-space",
+        "skill": "Đường thẳng và mặt phẳng trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 8,
+        "prompt": "Cho hình chóp $ S.ABCD $ có đáy $ ABCD $ là hình bình hành. $ G $ là trọng tâm tam giác $ SCD $, $ AG $ cắt mặt phẳng $ \\left ( { SBD } \\right ) $ tại $ I $. Tính tỉ số $ \\frac { IA } { IG } $.",
+        "options": [
+          "$ \\frac { IA } { IG }=2 $.",
+          "$ \\frac { IA } { IG }=3 $.",
+          "$ \\frac { IA } { IG }=4 $.",
+          "$ \\frac { IA } { IG }=1 $."
+        ],
+        "answer": "B",
+        "solution": "Chọn B\n\n\n![Hình chóp S.ABCD với trọng tâm G và giao điểm I](/assets/img/dropbox/qum7xg-82.png)\n\n\nGọi $ M $là trung điểm của đoạn $ CD $, $ O=AC\\cap BD $ và $ E=AM\\cap BD $\nKhi đó $ O $ là trung điểm của đoạn $ AC $ và $ E $ là trọng tâm của tam giác $ ACD $ $ \\Rightarrow \\frac { ME } { MA }=\\frac { 1 } { 3 } $.\nLấy $ I=AG\\cap SE $, $ SE\\subset \\left ( { SBD } \\right ) $ nên $ I=AG\\cap \\left ( { SBD } \\right ) $ là điểm cần dựng.\nLại có $ G $ là trọng tâm tam giác $ SCD $ nên $ \\Rightarrow \\frac { MG } { MS }=\\frac { 1 } { 3 }=\\frac { ME } { MA } $\n$ \\Rightarrow GE $ và $ \\frac { GE } { SA }=\\frac { MG } { MS }=\\frac { 1 } { 3 } $\n$ \\Rightarrow \\frac { IA } { IG }=\\frac { SA } { EG }=3 $."
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/sequence-limits",
+        "skill": "Giới hạn của dãy số xác định bằng sai phân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 9,
+        "prompt": "Cho dãy số $ \\begin{cases} u_{ 1 }  =1,\\,u_{ 2 }  =2024 \\\\ u_{ n+2 }  +u_{ n }  =2\\left ( { u_{ n+1 }  +1012 } \\right ) \\end{cases} $. Tính $ lim\\frac { u_{ n }   } { 1-2n ^ { 2 }  } $.",
+        "options": [
+          "$ 506 $.",
+          "$ -1012 $.",
+          "$ -506 $.",
+          "$ 1012 $"
+        ],
+        "answer": "C",
+        "solution": "Chọn C\n$ u_{ n+2 }  +u_{ n }  =2\\left ( { u_{ n+1 }  +1012 } \\right ) $ $ \\Leftrightarrow u_{ n+2 }  -u_{ n+1 }  =u_{ n+1 }  -u_{ n }  +2024 $.\nXét dãy số $ \\left ( { v_{ n }   } \\right ) $ với $ v_{ n }  =u_{ n+1 }  -u_{ n }   $. Ta có:\n$ v_{ 1 }  =u_{ 2 }  -u_{ 1 }  =2023 $\n$ v_{ n+1 }  =v_{ n }  +2024 $\nNên dãy số $ \\left ( { v_{ n }   } \\right ) $ là một cấp số cộng với công sai $ d=2024 $.\n$ \\Rightarrow v_{ n }  =v_{ 1 }  +\\left ( { n-1 } \\right )d=2023+\\left ( { n-1 } \\right )\\cdot 2024 $ hay $ v_{ n }  =2024n-1 $.\nTa có:\n$ u_{ n }  -u_{ n-1 }  =v_{ n-1 }  =2024\\left ( { n-1 } \\right )-1 $\n$ u_{ n-1 }  -u_{ n-2 }  =v_{ n-2 }  =2024\\left ( { n-2 } \\right )-1 $\n…..\n$ u_{ 3 }  -u_{ 2 }  =v_{ 2 }  =2024\\cdot 2-1 $\n$ u_{ 2 }  -u_{ 1 }  =v_{ 1 }  =2024\\cdot 1-1 $\nCộng vế với vế ta được:\n$ u_{ n }  -u_{ 1 }  =2024\\cdot \\left[ \\left ( { n-1 } \\right )+\\left ( { n-2 } \\right )+...+2+1 \\right]-\\left ( { n-1 } \\right ) $\n$ \\Rightarrow u_{ n }  -1=2024\\cdot \\frac { n\\left ( { n-1 } \\right ) } { 2 }-n+1 $ $ \\Rightarrow u_{ n }  =1012n ^ { 2 } -1013n-2 $.\nVậy $ lim\\frac { u_{ n }   } { 1-2n ^ { 2 }  }=lim\\frac { 1012n ^ { 2 } -1013n-2 } { 1-2n ^ { 2 }  } $\n$ =lim\\frac { 1012-\\frac { 1013 } { n }-\\frac { 2 } { n ^ { 2 }  } } { \\frac { 1 } { n ^ { 2 }  }-2 }=\\frac { 1012 } { -2 }=-506 $."
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/sequence-limits",
+        "skill": "Giới hạn của dãy số xác định bằng truy hồi",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 10,
+        "prompt": "Cho dãy số $ \\left ( { u_{ n }   } \\right ) $ có $ \\begin{cases} u_{ 1 }  =\\frac { 2 } { 3 } \\\\ 4u_{ n+1 }  +u_{ n+1 }  u_{ n }  -6u_{ n }  =0,\\forall n\\in \\mathbb{N} ^ { * }  \\end{cases} $. Tìm $ limu_{ n }   $?",
+        "options": [
+          "$ 4 $.",
+          "$ 3 $.",
+          "$ 2 $.",
+          "$ 6 $."
+        ],
+        "answer": "C",
+        "solution": "Chọn C\nTa có:\n$  \\begin{gathered} 4u_{ n+1 }  +u_{ n+1 }  u_{ n }  -6u_{ n }  =0,\\forall n\\in \\mathbb{N} ^ { * } \\Leftrightarrow u_{ n+1 }  \\left ( { u_{ n }  +4 } \\right )=6u_{ n }  ,\\forall n\\in \\mathbb{N} ^ { * }  \\\\ \\Leftrightarrow \\frac { 1 } { u_{ n+1 }   }=\\frac { 1 } { 6 }+\\frac { 2 } { 3 }.\\frac { 1 } { u_{ n }   },\\forall n\\in \\mathbb{N} ^ { * } \\Leftrightarrow \\left ( { \\frac { 1 } { u_{ n+1 }   }-\\frac { 1 } { 2 } } \\right )=\\frac { 2 } { 3 }.\\left ( { \\frac { 1 } { u_{ n }   }-\\frac { 1 } { 2 } } \\right ),\\forall n\\in \\mathbb{N} ^ { * }  \\\\  \\end{gathered}  $\nĐặt $ v_{ n }  =\\frac { 1 } { u_{ n }   }-\\frac { 1 } { 2 },\\forall n\\in \\mathbb{N} ^ { * }  $, khi đó $ \\left ( { v_{ n }   } \\right ) $ là cấp số nhân với $ v_{ 1 }  =\\frac { 1 } { u_{ 1 }   }-\\frac { 1 } { 2 }=1,q=\\frac { 2 } { 3 } $ nên có số hạng tổng quát là $ v_{ n }  =v_{ 1 }  .q ^ { n-1 } =\\left ( { \\frac { 2 } { 3 } } \\right ) ^ { n-1 }  $.\nDo vậy ta có $ limv_{ n }  =lim\\left ( { \\frac { 1 } { u_{ n }   }-\\frac { 1 } { 2 } } \\right )=lim\\left ( { \\frac { 2 } { 3 } } \\right ) ^ { n-1 } =0\\Rightarrow lim\\left ( { \\frac { 1 } { u_{ n }   } } \\right )=\\frac { 1 } { 2 }\\Leftrightarrow limu_{ n }  =2. $"
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/union-intersection-events",
+        "skill": "Biến cố hợp, biến cố giao, biến cố độc lập",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 11,
+        "prompt": "Một con xúc xắc cân đối được gieo ba lần. Gọi P là xác suất để tổng số chấm xuất hiện ở hai lần gieo đầu bằng số chấm xuất hiện ở lần gieo thứ ba. Khi đó P bằng",
+        "options": [
+          "$ \\frac { 10 } { 216 } $.",
+          "$ \\frac { 15 } { 216 } $.",
+          "$ \\frac { 16 } { 216 } $.",
+          "$ \\frac { 12 } { 216 } $."
+        ],
+        "answer": "B",
+        "solution": "Chọn B\nGieo một con xúc xắc 3 lần nên số phần tử của không gian mẫu là $ n\\left ( { \\Omega  } \\right )=6.6.6=216. $\nSố chấm xuất hiện ở lần gieo thứ 3 chỉ có thể thuộc tập $ \\left \\{ \\begin{array}{l} 2;3;4;5;6 \\end{array} \\right \\} $\nTrường hợp 1: Gọi biến cố $ A_{ 1 }   $: “ Số chấm xuất hiện ở lần gieo thức 3 là 2”. Khi đó các kết quả thuận lợi cho $ A_{ 1 }   $ xuất hiện là $ \\left \\{ \\begin{array}{l} \\left ( { 1;1;2 } \\right ) \\end{array} \\right \\} $ nên $ P\\left ( { A_{ 1 }   } \\right )=\\frac { 1 } { 216 }. $\nTrường hợp 2: Gọi biến cố $ A_{ 2 }   $: “ Số chấm xuất hiện ở lần gieo thức 3 là 3”. Khi đó các kết quả thuận lợi cho $ A_{ 2 }   $ xuất hiện là $ \\left \\{ \\begin{array}{l} \\left ( { 1;2;3 } \\right );\\left ( { 2;1;3 } \\right ) \\end{array} \\right \\} $ nên $ P\\left ( { A_{ 2 }   } \\right )=\\frac { 2 } { 216 }. $\nTrường hợp 3: Gọi biến cố $ A_{ 3 }   $: “ Số chấm xuất hiện ở lần gieo thức 3 là 4”. Khi đó các kết quả thuận lợi cho $ A_{ 3 }   $ xuất hiện là $ \\left \\{ \\begin{array}{l} \\left ( { 1;3;4 } \\right );\\left ( { 3;1;4 } \\right );\\left ( { 2;2;4 } \\right ) \\end{array} \\right \\} $ nên $ P\\left ( { A_{ 3 }   } \\right )=\\frac { 3 } { 216 }. $\nTrường hợp 4: Gọi biến cố $ A_{ 4 }   $: “ Số chấm xuất hiện ở lần gieo thức 3 là 5”. Khi đó các kết quả thuận lợi cho $ A_{ 4 }   $ xuất hiện là $ \\left \\{ \\begin{array}{l} \\left ( { 1;4;5 } \\right );\\left ( { 4;1;5 } \\right );\\left ( { 2;3;5 } \\right );\\left ( { 3;2;5 } \\right ) \\end{array} \\right \\} $ nên $ P\\left ( { A_{ 4 }   } \\right )=\\frac { 4 } { 216 }. $\nTrường hợp 5: Gọi biến cố $ A_{ 5 }   $: “ Số chấm xuất hiện ở lần gieo thức 3 là 6”. Khi đó các kết quả thuận lợi cho $ A_{ 5 }   $ xuất hiện là $ \\left \\{ \\begin{array}{l} \\left ( { 1;5;6 } \\right );\\left ( { 5;1;6 } \\right );\\left ( { 2;4;6 } \\right );\\left ( { 4;2;6 } \\right );\\left ( { 3;3;6 } \\right ) \\end{array} \\right \\} $ nên $ P\\left ( { A_{ 5 }   } \\right )=\\frac { 5 } { 216 }. $\nGọi A: “Tổng số chấm xuất hiện ở hai lần gieo đầu bằng số chấm xuất hiện ở lần gieo thứ ba”. Khi đó $ A=A_{ 1 }  \\cup A_{ 2 }  \\cup A_{ 3 }  \\cup A_{ 4 }  \\cup A_{ 5 }   $ và các biến cố $ A_{ 1 }  ,A_{ 2 }  ,A_{ 3 }  ,A_{ 4 }  ,A_{ 5 }   $ đôi một xung khắc nên theo quy tắc cộng xác suất ta có:\n$ P\\left ( { A } \\right )=P\\left ( { A_{ 1 }   } \\right )+P\\left ( { A_{ 2 }   } \\right )+P\\left ( { A_{ 3 }   } \\right )+P\\left ( { A_{ 4 }   } \\right )+P\\left ( { A_{ 5 }   } \\right )=\\frac { 1+2+3+4+5 } { 216 }=\\frac { 15 } { 216 }=\\frac { 5 } { 72 }. $"
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/function-limits",
+        "skill": "Giới hạn của hàm số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 15,
+        "prompt": "Cho $ \\mathop { lim } \\limits_{ x\\to 1 } \\frac { \\sqrt[] { x+3 }+ax+b } { x-1 }=\\frac { 5 } { 4 } $ thì $ 2a+b $ bằng",
+        "options": [
+          "$ 7 $.",
+          "$ 8 $.",
+          "$ 1 $.",
+          "$ -1 $."
+        ],
+        "answer": "D",
+        "solution": "Chọn D\nDo $ \\mathop { lim } \\limits_{ x\\to 1 } \\frac { \\sqrt[] { x+3 }+ax+b } { x-1 }=\\frac { 5 } { 4 } $ là giới hạn hữu hạn nên $ x=1 $ thỏa mãn là nghiệm của phương trình $ \\sqrt[] { x+3 }+ax+b=0 $. Do đó $ a+b+2=0\\Rightarrow b=-a-2 $.\nTa có $ \\mathop { lim } \\limits_{ x\\to 1 } \\frac { \\sqrt[] { x+3 }+ax+b } { x-1 }=\\mathop { lim } \\limits_{ x\\to 1 } \\frac { \\sqrt[] { x+3 }+ax-a-2 } { x-1 }=\\mathop { lim } \\limits_{ x\\to 1 } \\frac { \\sqrt[] { x+3 }-2+a\\left ( { x-1 } \\right ) } { x-1 } $\n$ =\\mathop { lim } \\limits_{ x\\to 1 } \\left ( { \\frac { 1 } { \\sqrt[] { x+3 }+2 }+a } \\right )=\\frac { 1 } { 4 }+a=\\frac { 5 } { 4 }\\Rightarrow a=1\\Rightarrow b=-3 $.\nVậy $ 2a+b=-1 $."
+      },
+      {
+        "type": "sa",
+        "lesson": "g11/union-intersection-events",
+        "skill": "Biến cố hợp, biến cố giao, biến cố độc lập",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 25,
+        "prompt": "Hai người A và B cùng chơi một trận đấu tennis diễn ra tối đa 5 sét đấu. Người nào thắng 3 sét trước sẽ thắng trận đấu. Biết xác suất giành chiến thắng của mỗi sét của A là 0,4. Tính xác suất để A là người chiến thắng trong trận đấu tennis này (kết quả làm tròn đến hàng phần trăm).",
+        "options": [],
+        "answer": "0,32",
+        "solution": "Trả lời: 0,32\nGọi số sét hai bạn A và B chơi là $ x\\left ( { x\\in N ^ { * }  } \\right ) $. Để A thắng chung cuộc thi A phải thắng 3 trận trước, do đó $ 3\\le x\\le 5 $.\nXác suất giành chiến thắng của mỗi sét của A là $ 0,4 $. Nên xác suất thua mỗi sét của A là $ 0,6 $.\nGọi $ E $ là biến cố “ A thắng chung cuộc”. Ta có các trường hợp sau:\nTrường hợp 1: A thắng sau khi trận đấu diễn ra 3 sét, khi đó xác suất của trường hợp này là $ P_{ 1 }  =(0,4) ^ { 3 } =0,064 $.\nTrường hợp 2: A thắng sau khi trận đấu diễn ra 4 sét, khi đó xác suất của trường hợp này là $ P_{ 2 }  =3.0,6.(0,4) ^ { 3 } =0,1152 $.\nTrường hợp 3: A thắng sau khi trận đấu diễn ra 5 sét, khi đó xác suất của trường hợp này là $ P_{ 2 }  =C_{ 4 }  ^{ 2 }.\\left ( { 0,6 } \\right ) ^ { 2 } .(0,4) ^ { 3 } =0,13824 $.\nVậy xác suất để A thắng chung cuộc là $ P_{ E }  =P_{ 1 }  +P_{ 2 }  +P_{ 3 }  =0,31744\\approx 0,32 $."
+      }
+    ]
+  },
+  {
+    "ma": "wgg2ty",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "slug": "de-hsg-toan-12-cum-8-thpt-thanh-hoa",
+    "tieu_de": "Tuyển chọn đề HSG Toán 12 · Cụm 8 trường THPT Thanh Hóa",
+    "nguon": "Đề HSG Toán 12, Cụm 8 trường THPT Thanh Hóa, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "sourcePath": "Lớp 12/  G53-HSG12-24-25-CỤM 8 TRƯỜNG THPT THANH HÓA_HDG_20-TN,6-DS,6-TLN,.docx",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/coordinate-system-space",
+        "skill": "Hệ trục toạ độ trong không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 4,
+        "prompt": "Trong không gian $ Oxyz $, cho hai điểm $ A\\left ( { 2;-2;1 } \\right ) $, $ B\\left ( { 0;1;2 } \\right ) $. Tọa độ điểm $ M $ thuộc mặt phẳng $ \\left ( { Oxy } \\right ) $, sao cho ba điểm $ A,B,M $ thẳng hàng là.",
+        "options": [
+          "$ M\\left ( { 2;-3;0 } \\right ) $.",
+          "$ M\\left ( { 0;0;1 } \\right ) $.",
+          "$ M\\left ( { 4;-5;0 } \\right ) $.",
+          "$ M\\left ( { 4;5;0 } \\right ) $"
+        ],
+        "answer": "C",
+        "solution": "Đáp án: C\nTa có: $ M\\in \\left ( { Oxy } \\right )\\Rightarrow M\\left ( { x;y;0 } \\right ) $; $ \\overset\\rightarrow { AB }=\\left ( { -2;3;1 } \\right ) $; $ \\overset\\rightarrow { AM }=\\left ( { x-2;y+2;-1 } \\right ) $;\nĐể $ A,B,M $ thẳng hàng thì $ \\overset\\rightarrow { AB } $ và $ \\overset\\rightarrow { AM } $ cùng phương, khi đó:\n$ \\frac { x-2 } { -2 }=\\frac { y+2 } { 3 }=\\frac { -1 } { 1 }\\Leftrightarrow \\begin{cases} x=4 \\\\ y=-5 \\end{cases} $\nVậy $ M\\left ( { 4;-5;0 } \\right ) $"
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/vectors-in-space",
+        "skill": "Vectơ và các phép toán trong không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 6,
+        "prompt": "Cho hình hộp $ ABCD.A'B'C'D' $. Tìm giá trị của $ k $ thích hợp điền vào đẳng thức vectơ: $ \\overset\\rightarrow { BD }-\\overset\\rightarrow { D'D }-\\overset\\rightarrow { B'D' }=k.\\overset\\rightarrow { A'A } $",
+        "options": [
+          "$ k=2. $",
+          "$ k=-1. $",
+          "$ k=-2. $",
+          "$ k=1. $"
+        ],
+        "answer": "B",
+        "solution": "Chọn: B\nta có $ \\overset\\rightarrow { BD }-\\overset\\rightarrow { D'D }-\\overset\\rightarrow { B'D' }=k.\\overset\\rightarrow { A'A } $\n$ \\Leftrightarrow \\overset\\rightarrow { BD }+\\overset\\rightarrow { DD' }-\\overset\\rightarrow { B'D' }=\\overset\\rightarrow { BB' }\\Leftrightarrow \\overset\\rightarrow { BB' }=k.\\overset\\rightarrow { A'A }\\Leftrightarrow k=-1 $"
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Đường tiệm cận của đồ thị hàm số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 7,
+        "prompt": "Cho hàm số $ y=f\\left ( { x } \\right ) $ xác định, liên tục trên $ \\mathbb{R} $ và có bảng biến thiên như hình bên dưới.\n\n\n![Bảng biến thiên: f tăng tới f(1)=3, giảm tới f(2)=0 rồi tăng](/assets/img/dropbox/wgg2ty-65.png)\n\n\nĐồ thị hàm số $ y=\\frac { 1 } { f\\left ( { x ^ { 3 } +2024x } \\right )+2025 } $ có tất cả bao nhiêu tiệm cận đứng?",
+        "options": [
+          "3.",
+          "2.",
+          "1.",
+          "4."
+        ],
+        "answer": "C",
+        "solution": "Theo bảng biến thiên, phương trình $f(t)=-2025$ có đúng một nghiệm $t_0<1$. Hàm $x\\mapsto x^3+2024x$ tăng nghiêm ngặt và nhận mọi giá trị thực, nên có đúng một $x_0$ sao cho $x_0^3+2024x_0=t_0$. Mẫu số liên tục, đổi dấu qua $x_0$ và tiến về $0$ tại đó. Vì tử số bằng $1$, chỉ có một tiệm cận đứng $x=x_0$. Chọn C."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Xác suất của hợp hai biến cố",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 14,
+        "prompt": "Phỏng vấn 30 học sinh lớp 11A về môn thể thao yêu thích thu được kết quả: Có 19 bạn thích môn Bóng đá, 17 bạn thích môn bóng bàn và 15 bạn thích cả hai môn đó. Chọn ngẫu nhiên một học sinh đã phỏng vấn. Tính xác suất để chọn được học sinh thích ít nhất một trong hai môn Bóng đá hoặc Bóng bàn.",
+        "options": [
+          "0,5.",
+          "0,7.",
+          "0,6.",
+          "0,3."
+        ],
+        "answer": "B",
+        "solution": "Chọn B\nGọi $ A $ là biến cố: “Học sinh được chọn thích môn Bóng đá”.\n$ B $ là biến cố: “Học sinh được chọn thích môn Bóng bàn”.\n$ C $ là biến cố: “Học sinh được chọn thích ít nhất một trong hai môn Bóng đá hoặc Bóng bàn”.\nKhi đó ta có: $ C=A\\cup B $.\nTa có số phần tử của không gian mẫu: $ n\\left ( { \\Omega  } \\right )=30 $.\nVậy xác suất của biến cố $ C $ là\n$ P\\left ( { C } \\right )=P\\left ( { A } \\right )+P\\left ( { B } \\right )-P\\left ( { A\\cap B } \\right )=\\frac { 19 } { 30 }+\\frac { 17 } { 30 }-\\frac { 15 } { 30 }=\\frac { 21 } { 30 }=0,7. $"
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Ôn tập: thống kê và xác suất",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": 26,
+        "prompt": "Một lớp học gồm có hai tổ. Tổ 1 có 16 học sinh, tổ 2 có 20 học sinh. Trong kì thi tốt nghiệp trung học phổ thông năm 2024, tổ 1 có 10 bạn đăng ký thi tổ hợp tự nhiên, 6 bạn đăng ký thi tổ hợp xã hội. Tổ 2 có 8 bạn đăng ký thi tổ hợp tự nhiên và 12 bạn đăng ký thi tổ hợp xã hội. Chọn ngẫu nhiên ở mỗi tổ một bạn để thử nghiệm việc đăng ký dự thi TN THPT.",
+        "options": [
+          "Số phần tử của không gian mẫu là 320.",
+          "Xác suất để hai bạn được chọn cùng đăng ký tổ hợp tự nhiên là $ \\frac { 1 } { 5 } $.",
+          "Số cách chọn hai bạn cùng đăng ký tổ hợp xã hội là 72 cách.",
+          "Xác suất để hai bạn được chọn đăng ký cùng tổ hợp dự thi tốt nghiệp là $ \\frac { 21 } { 40 } $."
+        ],
+        "answer": "TFTF",
+        "solution": "Chọn a) Đúng | b) Sai | c) Đúng | d) Sai.\n(a) Mệnh đề đúng, vì:\nTa có số phần tử của không gian mẫu là $ n\\left ( { \\Omega  } \\right )=C_{ 16 }  ^{ 1 }.C_{ 20 }  ^{ 1 }=320 $.\n(b) Mệnh đề sai, vì:\nGọi A là biến cố chọn được hai bạn cùng đăng ký tổ hợp tự nhiên.\nTa có $ n\\left ( { A } \\right )=C_{ 10 }  ^{ 1 }\\cdot C_{ 8 }  ^{ 1 }=80 $.\nXác suất của biến cố A là $ P\\left ( { A } \\right )=\\frac { n\\left ( { A } \\right ) } { n\\left ( { \\Omega  } \\right ) }=\\frac { 80 } { 320 }=\\frac { 1 } { 4 } $.\n(c) Mệnh đề đúng, vì\nSố cách chọn hai bạn cùng đăng ký tổ hợp xã hội là $ C_{ 6 }  ^{ 1 }\\cdot C_{ 12 }  ^{ 1 }=72 $.\n(d) Mệnh đề sai, vì\nGọi B là biến cố hai bạn cùng đăng ký tổ hợp xã hội, $ P\\left ( { B } \\right )=\\frac { n\\left ( { B } \\right ) } { n\\left ( { \\Omega  } \\right ) }=\\frac { 72 } { 320 }=\\frac { 9 } { 40 } $.\nGọi C là biến cố để hai bạn đăng ký cùng tổ hợp dự thi tốt nghiệp $ \\Rightarrow C=A\\cup B $, với A và B là hai biến cố xung khắc.\nXác suất của biến cố C là $ P\\left ( { C } \\right )=P\\left ( { A\\cup B } \\right )=P\\left ( { A } \\right )+P\\left ( { B } \\right )=\\frac { 1 } { 4 }+\\frac { 9 } { 40 }=\\frac { 19 } { 40 } $."
+      }
+    ]
+  },
+  {
+    "ma": "kkx6eq",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "slug": "de-hsg-toan-12-thieu-hoa",
+    "tieu_de": "Tuyển chọn đề HSG Toán 12 · Thiệu Hóa",
+    "nguon": "Đề HSG Toán 12, Thiệu Hóa, Thanh Hóa, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "sourcePath": "Lớp 12/  G75-HSG12-24-25-THIỆU HÓA, THANH HÓA_HDG_20-TN,6-DS,6-TLN,.docx",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/coordinate-system-space",
+        "skill": "Hệ trục toạ độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 3,
+        "prompt": "Trong không gian với hệ tọa độ $ Oxyz $, cho tam giác $ ABC $ có $ A\\left ( { 1;2;-1 } \\right ),B\\left ( { 2;-1;3 } \\right ),C\\left ( { 0;1;2 } \\right ) $. Gọi $ H\\left ( { a;b;c } \\right ) $ là chân đường cao hạ từ $ A $ xuống cạnh $ BC $. Giá trị của $ 3a+2b+c $ bằng:",
+        "options": [
+          "$ -2 $.",
+          "$ 2 $.",
+          "$ 3 $.",
+          "$ 4 $."
+        ],
+        "answer": "C",
+        "solution": "Chọn C\nTa có $ \\overset\\rightarrow { BC }\\left ( { -2;2;-1 } \\right ) $\nPhương trình tham số của $ BC $ là $ \\begin{cases} x=-2t \\\\ y=1+2t \\\\ z=2-t \\end{cases} $\nGọi $ H\\left ( { a;b;c } \\right ) $ là chân đường cao hạ từ $ A $ xuống cạnh $ BC $ nên\n$ H\\left ( { -2t;1+2t;2-t } \\right )\\Rightarrow \\overset\\rightarrow { AH }\\left ( { -1-2t;-1+2t;3-t } \\right ) $\nTa có $ AH\\bot BC\\Rightarrow \\overset\\rightarrow { AH }.\\overset\\rightarrow { BC }=0\\Rightarrow -2\\left ( { -1-2t } \\right )+2\\left ( { -1+2t } \\right )-1\\left ( { 3-t } \\right )=0 $ $ \\Rightarrow t=\\frac { 1 } { 3 }\\Rightarrow H\\left ( { -\\frac { 2 } { 3 };\\frac { 5 } { 3 };\\frac { 5 } { 3 } } \\right )\\Rightarrow 3a+2b+c=3 $"
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm số tam giác vuông và tính xác suất",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 12,
+        "prompt": "Cho một đa giác đều $ 2n $ đỉnh $ \\left ( { n\\ge 2;n\\in N ^ { * }  } \\right ) $. Chọn ngẫu nhiên ba đỉnh trong số $ 2n $ đỉnh của đa giác, xác suất ba đỉnh được chọn tạo thành một tam giác vuông là $ \\frac { 1 } { 5 } $. Tìm $ n $ ?",
+        "options": [
+          "$ n=4 $.",
+          "$ n=5 $.",
+          "$ n=8 $.",
+          "$ n=10 $."
+        ],
+        "answer": "C",
+        "solution": "Chọn C\nKhông gian mẫu: $ C_{ 2n }  ^{ 3 } $\nSố đường chéo đi qua tâm là: $ n $\nSố hình chữ nhật được tạo thành là: $ C_{ n }  ^{ 2 } $\nSố tam giác vuông được tạo thành là: 4$ C_{ n }  ^{ 2 } $\nXác suất ba đỉnh được chọn tạo thành một tam giác vuông là: $ \\frac { 4C_{ n }  ^{ 2 } } { C_{ 2n }  ^{ 3 } }=\\frac { 1 } { 5 }\\Leftrightarrow 20C_{ n }  ^{ 2 }=C_{ 2n }  ^{ 3 }\\Leftrightarrow \\frac { 2n\\left ( { 2n-1 } \\right )\\left ( { 2n-2 } \\right ) } { 6 }=20\\frac { n\\left ( { n-1 } \\right ) } { 2 }\\Leftrightarrow \\frac { 2\\left ( { 2n-1 } \\right ) } { 3 }=10\\Leftrightarrow n=8 $"
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/grouped-variance-sd",
+        "skill": "Phương sai và độ lệch chuẩn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 17,
+        "prompt": "Cân nặng một số quả mít trong một khu vườn được thống kê ở bảng sau:\n\n\n![Bảng cân nặng các nhóm từ 4 đến 14 kg và tần số 6, x, 19, 9, 4](/assets/img/dropbox/kkx6eq-184.png)\n\n\nTìm tần số $ x $ biết phương sai là $ s ^ { 2 } =4,8016 $.",
+        "options": [
+          "14.",
+          "15.",
+          "12.",
+          "16."
+        ],
+        "answer": "C",
+        "solution": "Đại diện của năm lớp là $5,7,9,11,13$. Tổng tần số là $x+38$. Trung bình là $\\dfrac{352+7x}{x+38}$ và trung bình các bình phương là $\\dfrac{3454+49x}{x+38}$. Lấy đại lượng thứ hai trừ bình phương của trung bình rồi đối chiếu bốn phương án. Chỉ $x=12$ cho $80{,}84-8{,}72^2=4{,}8016$. Chọn C."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Ôn tập: hình học không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 18,
+        "prompt": "Cho tứ diện đều $ ABCD $ có cạnh bằng $ a $. Giá trị tích vô hướng $ \\overset\\rightarrow { AB }.\\left ( { \\overset\\rightarrow { AB }+\\overset\\rightarrow { CA } } \\right ) $ bằng",
+        "options": [
+          "$ 2a ^ { 2 }  $.",
+          "$ -a ^ { 2 }  $.",
+          "$ \\frac { a ^ { 2 }  } { 2 } $.",
+          "$ -\\frac { 1 } { 2 }a ^ { 2 }  $."
+        ],
+        "answer": "C",
+        "solution": "Chọn C\nTa có $ \\overset\\rightarrow { AB }.\\left ( { \\overset\\rightarrow { AB }+\\overset\\rightarrow { CA } } \\right )=\\overset\\rightarrow { AB }.\\left ( { \\overset\\rightarrow { CA }+\\overset\\rightarrow { AB } } \\right ) $ $ =\\overset\\rightarrow { AB }.\\overset\\rightarrow { CB }=\\overset\\rightarrow { BA }.\\overset\\rightarrow { BC } $ $ =BA.BC.cos\\left ( {  \\widehat   { ABC } } \\right ) $.\nVậy $ \\overset\\rightarrow { AB }.(\\overset\\rightarrow { AB }+\\overset\\rightarrow { CA })=a.a.cos60{}^\\circ =\\frac { a ^ { 2 }  } { 2 } $."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/max-min-values",
+        "skill": "Giá trị lớn nhất và giá trị nhỏ nhất của hàm số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 29,
+        "prompt": "Hai cầu thủ Công Phượng và Quang Hải sút phạt độc lập nhau, mỗi người sút phạt một lần với xác suất thành công của Công Phượng và Quang Hải lần lượt là $ x $; $ y $ $ \\left ( { 0 < x < 1\\,;\\,0 < y < 1 } \\right ) $. Biết xác suất để có ít nhất một cầu thủ sút phạt thành công gấp hai lần xác suất cả hai cầu thủ cùng sút phạt thành công. Xác suất để cả hai cầu thủ sút phạt thành công có giá trị nhỏ nhất là bao nhiêu (Kết quả lấy gần đúng đến hàng phần trăm)?",
+        "options": [],
+        "answer": "0,44",
+        "solution": "Trả lời: 0,44\nXác suất Công Phượng sút trượt là: $ 1-x $.\nXác suất Quang Hải sút trượt là: $ 1-y $.\nXác suất cả Công Phượng và Quang Hải cùng sút trượt là: $ \\left ( { 1-x } \\right )\\left ( { 1-y } \\right ) $.\nXác suất có ít nhất một cầu thủ sút phạt thành công là: $ 1-\\left ( { 1-x } \\right )\\left ( { 1-y } \\right )=x+y-xy $.\nXác suất cả hai cầu thủ sút phạt thành công là: $ xy $.\nTheo giả thiết ta có: $ x+y-xy=2xy\\Leftrightarrow x+y=3xy $.\nÁp dụng bđt AM − GM, ta có: $ x+y\\ge 2\\sqrt[] { xy } $. Dấu $ ''='' $ xảy ra khi $ x=y $.\nDo đó, từ $ \\left ( { 1 } \\right ) $ ta có: $ x+y=3xy\\ge 2\\sqrt[] { xy }\\Leftrightarrow xy\\ge \\frac { 4 } { 9 } $.\nVậy xác suất để cả hai cầu thủ sút phạt thành công có giá trị nhỏ nhất là $ \\frac { 4 } { 9 }\\simeq 0,44 $."
+      }
+    ]
   }
 ]

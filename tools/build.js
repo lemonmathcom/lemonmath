@@ -568,7 +568,7 @@ function examsPage(lang, intro) {
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     '<header class="gradehead"><div><p class="eyebrow">' + esc(T.examsEyebrow) + '</p><h1>' + esc(intro.meta.title) + '</h1><p class="lead">' + esc(intro.meta.description) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' + pageActions(lang, d) +
     '<p class="hero-actions"><a class="btn btn-ghost" href="' + relDir(d, dropboxExamDir(lang)) + '">' +
-    esc(lang === 'vi' ? 'Đề học sinh giỏi từ kho gốc' : 'Original competition papers') + '</a></p>' +
+    esc(lang === 'vi' ? 'Đề thi từ kho gốc' : 'Original maths exam papers') + '</a></p>' +
     ['bank', 'vn', 'intl', 'skills'].map(block).join('\n') +
     '\n<div class="prose">\n' + resolveLinks(intro.rendered.html, d, lang, 'exams') + '\n</div>';
   put(lang, d, alt, shell({
@@ -609,7 +609,7 @@ function dropboxLibraryPages(lang) {
   for (const page of dropboxPages(lang)) {
     const d = page.dir;
     const alt = otherRoot + d.slice(root.length);
-    const examTitle = vi ? 'Đề học sinh giỏi từ kho gốc' : 'Original competition papers';
+    const examTitle = vi ? 'Đề thi từ kho gốc' : 'Original maths exam papers';
     const title = page.root ? rootTitle : page.examRoot ? examTitle : page.name;
     const pageNumber = page.page > 1 ? ` · ${vi ? 'Trang' : 'Page'} ${page.page}` : '';
     const description = vi ? 'Tải các tệp tài liệu gốc theo thư mục nguồn.' : 'Download the original files by source folder.';
