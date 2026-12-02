@@ -2969,5 +2969,395 @@
         "solution": "Chọn trung điểm $BC$ làm gốc và $BC$ làm trục hoành. Khi đó $A=(0;3\\sqrt3;0)$ và $G=(0;\\sqrt3;8)$. Đường $AG$ nằm trong mặt phẳng vuông góc với $BC$ tại gốc. Trong mặt phẳng đó, khoảng cách từ gốc đến $AG$ là $24\\sqrt3/\\sqrt{(2\\sqrt3)^2+8^2}\\approx4{,}77$."
       }
     ]
+  },
+  {
+    "ma": "bntxqv",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 90,
+    "slug": "thi-thu-tot-nghiep-toan-2026-bac-ninh-lan-2-0102",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT Toán 2026 · Bắc Ninh lần 2 · Mã 0102",
+    "nguon": "Sở GD&ĐT Bắc Ninh, đề thi thử tốt nghiệp THPT năm 2026. Công thức và hình được đối chiếu với bốn trang đề. Đáp án được kiểm tra theo hàng 0102.",
+    "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-2026-mon-toan-lan-2-so-gddt-bac-ninh.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Nhận biết đường thẳng vuông góc mặt phẳng",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.1",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật, $SA\\perp(ABCD)$. Đường thẳng $CD$ vuông góc với mặt phẳng nào?\n\n![Hình chóp S.ABCD với SA vuông góc mặt đáy](/assets/img/dropbox/bn0102-chop.png)",
+        "options": [
+          "$(SAC)$",
+          "$(SAD)$",
+          "$(SBC)$",
+          "$(SAB)$"
+        ],
+        "answer": "B",
+        "solution": "Đường $CD$ vuông góc với $AD$ và $SA$. Hai đường $AD$ và $SA$ cắt nhau và cùng thuộc $(SAD)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bất phương trình lôgarit với cơ số nhỏ hơn một",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.2",
+        "prompt": "Tìm tập nghiệm của $\\log_{0{,}5}x>-1$.",
+        "options": [
+          "$(0;2)$",
+          "$(-\\infty;2)$",
+          "$(0;+\\infty)$",
+          "$(2;+\\infty)$"
+        ],
+        "answer": "A",
+        "solution": "Điều kiện $x>0$. Vì hàm lôgarit cơ số $0{,}5$ nghịch biến, bất phương trình tương đương $x<(0{,}5)^{-1}=2$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Tìm tiệm cận đứng của hàm phân thức",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.3",
+        "prompt": "Đường thẳng nào là tiệm cận đứng của $y=\\frac{2x-3}{x+1}$?",
+        "options": [
+          "$x=2$",
+          "$y=-1$",
+          "$y=2$",
+          "$x=-1$"
+        ],
+        "answer": "D",
+        "solution": "Mẫu triệt tiêu tại $x=-1$ và tử tại đó bằng $-5$. Hàm số có giới hạn vô cực khi $x$ tiến tới $-1$ từ một phía."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/vectors-in-space",
+        "skill": "Cộng ba vectơ theo quy tắc hình hộp",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.4",
+        "prompt": "Cho hình hộp $ABCD.A^{\\prime}B^{\\prime}C^{\\prime}D^{\\prime}$. Tổng $\\overrightarrow{BA}+\\overrightarrow{BC}+\\overrightarrow{BB^{\\prime}}$ bằng vectơ nào?\n\n![Hình hộp và tên các đỉnh](/assets/img/dropbox/bn0102-hop.png)",
+        "options": [
+          "$\\overrightarrow{BD^{\\prime}}$",
+          "$\\overrightarrow{BC^{\\prime}}$",
+          "$\\overrightarrow{BA^{\\prime}}$",
+          "$\\overrightarrow{BD}$"
+        ],
+        "answer": "A",
+        "solution": "Theo quy tắc hình bình hành, $\\overrightarrow{BA}+\\overrightarrow{BC}=\\overrightarrow{BD}$. Cộng $\\overrightarrow{BB^{\\prime}}=\\overrightarrow{DD^{\\prime}}$ được $\\overrightarrow{BD^{\\prime}}$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đọc khoảng đồng biến từ đồ thị bậc ba",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.5",
+        "prompt": "Cho hàm bậc ba $y=f(x)$ có đồ thị dưới đây. Hàm số đồng biến trên khoảng nào?\n\n![Đồ thị bậc ba với cực đại tại âm 1 và cực tiểu tại 1](/assets/img/dropbox/bn0102-do-thi.png)",
+        "options": [
+          "$(1;+\\infty)$",
+          "$(-1;1)$",
+          "$(-1;+\\infty)$",
+          "$(-\\infty;0)$"
+        ],
+        "answer": "A",
+        "solution": "Đồ thị đi lên trước $x=-1$ và sau $x=1$. Trong các lựa chọn, khoảng $(1;+\\infty)$ thỏa mãn."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/line-equation-space",
+        "skill": "Đọc vectơ chỉ phương của đường thẳng",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.6",
+        "prompt": "Trong không gian $Oxyz$, cho $\\Delta\\colon\\frac{x-1}2=\\frac{y+2}1=\\frac{z-4}{-3}$. Vectơ nào là một vectơ chỉ phương của $\\Delta$?",
+        "options": [
+          "$(2;1;3)$",
+          "$(1;2;4)$",
+          "$(1;-2;4)$",
+          "$(2;1;-3)$"
+        ],
+        "answer": "D",
+        "solution": "Lấy các mẫu số của phương trình chính tắc theo thứ tự, được $(2;1;-3)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/antiderivatives",
+        "skill": "Tìm nguyên hàm của hàm cosin",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.7",
+        "prompt": "Tìm họ nguyên hàm của $f(x)=3\\cos x$ trên $\\mathbb R$.",
+        "options": [
+          "$-3\\cos x+C$",
+          "$3\\sin x+C$",
+          "$-3\\sin x+C$",
+          "$3\\cos x+C$"
+        ],
+        "answer": "B",
+        "solution": "Đạo hàm của $3\\sin x$ bằng $3\\cos x$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Lập phương trình mặt phẳng song song qua một điểm",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.8",
+        "prompt": "Trong $Oxyz$, mặt phẳng $(Q)$ đi qua $M(1;2;3)$ và song song với $(P)\\colon x+3y-4z+9=0$. Phương trình nào biểu diễn $(Q)$?",
+        "options": [
+          "$x+3y+4z+5=0$",
+          "$x+3y-4z+6=0$",
+          "$x+3y-4z+5=0$",
+          "$x+3y-4z-5=0$"
+        ],
+        "answer": "C",
+        "solution": "Dùng cùng vectơ pháp tuyến, $(Q)$ có dạng $x+3y-4z+c=0$. Thay $M$ được $1+6-12+c=0$, nên $c=5$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Tính tích phân dựa vào nguyên hàm đã biết",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.9",
+        "prompt": "Biết $F(x)=1/x$ là một nguyên hàm của $f(x)$ trên $(0;+\\infty)$. Tính $\\int_1^3 6[f(x)+x]\\,dx$.",
+        "options": [
+          "$6\\ln2+24$",
+          "$28$",
+          "$20$",
+          "$\\ln3+24$"
+        ],
+        "answer": "C",
+        "solution": "Ta có $\\int_1^3 f(x)\\,dx=1/3-1=-2/3$ và $\\int_1^3 x\\,dx=4$. Nhân tổng với $6$ được $20$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đọc giá trị cực tiểu từ bảng biến thiên",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.10",
+        "prompt": "Hàm số $y=\\frac{mx^2+nx+p}{qx+r}$ có bảng biến thiên dưới đây. Giá trị cực tiểu bằng bao nhiêu?\n\n![Bảng biến thiên với một cực đại và một cực tiểu](/assets/img/dropbox/bn0102-bien-thien.png)",
+        "options": [
+          "$-4$",
+          "$3$",
+          "$4$",
+          "$-1$"
+        ],
+        "answer": "C",
+        "solution": "Tại $x=3$, đạo hàm đổi dấu từ âm sang dương và $f(3)=4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tìm số hạng đầu của cấp số cộng",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.11",
+        "prompt": "Cấp số cộng $(u_n)$ có $u_2=4$, $u_3=2$. Tính $u_1$.",
+        "options": [
+          "$6$",
+          "$0$",
+          "$8$",
+          "$2$"
+        ],
+        "answer": "A",
+        "solution": "Công sai là $2-4=-2$, nên $u_1=4-(-2)=6$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Xác định nhóm chứa mốt",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.12",
+        "prompt": "Bảng dưới đây cho một mẫu số liệu ghép nhóm. Nhóm nào chứa mốt?\n\n![Bảng tần số gồm năm nhóm từ 0 đến 20](/assets/img/dropbox/bn0102-tan-so.png)",
+        "options": [
+          "$[8;12)$",
+          "$[16;20)$",
+          "$[12;16)$",
+          "$[4;8)$"
+        ],
+        "answer": "A",
+        "solution": "Tần số lớn nhất là $14$, ứng với nhóm $[8;12)$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/total-probability-bayes",
+        "skill": "Tính xác suất có điều kiện khi số bóng rút thay đổi",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.1",
+        "prompt": "Hộp có 9 bóng xanh và 16 bóng đỏ. Nguyệt rút ngẫu nhiên một bóng rồi để riêng. Nếu Nguyệt rút xanh thì Đức lấy ngẫu nhiên đồng thời 2 bóng còn lại. Nếu Nguyệt rút đỏ thì Đức lấy ngẫu nhiên đồng thời 3 bóng còn lại. Các kết quả thập phân được làm tròn đến hàng phần trăm.",
+        "options": [
+          "Xác suất Nguyệt rút xanh là $0{,}4$.",
+          "Biết Nguyệt rút xanh, xác suất Đức lấy ít nhất một bóng đỏ là $0{,}46$.",
+          "Biết Nguyệt rút đỏ, xác suất Đức lấy ít nhất một bóng xanh là $0{,}78$.",
+          "Biết các bóng được rút có cả hai màu, xác suất Nguyệt đã rút xanh là $0{,}39$."
+        ],
+        "answer": "FFTT",
+        "solution": "Xác suất Nguyệt rút xanh là $9/25$. Đặt $p=1-\\binom82/\\binom{24}2\\approx0{,}89855$ và $q=1-\\binom{15}3/\\binom{24}3\\approx0{,}77520$. Đó là xác suất rút được cả hai màu trong hai trường hợp. Theo Bayes, xác suất ở ý cuối là $9p/(9p+16q)\\approx0{,}39468$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Kiểm tra đạo hàm, cực trị trên đoạn và điều kiện trực tâm",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.2",
+        "prompt": "Cho $f(x)=\\frac{3x+2}{x-1}$ có đồ thị $(C)$ và hai điểm $A(-4;2)$, $B(2;8)$.",
+        "options": [
+          "Với mọi $x\\ne1$, $f^{\\prime}(x)=-5/(x-1)^2$.",
+          "Đồ thị có tâm đối xứng $I(3;1)$.",
+          "Gọi $m,M$ lần lượt là giá trị nhỏ nhất, lớn nhất của $f$ trên $[2;5]$. Khi đó $4m+M=25$.",
+          "Cho $K(a;b)\\in(C)$ để tam giác $KAB$ có trực tâm thuộc đường $5x+4y+3=0$. Khi đó $4a^2-3b=6$."
+        ],
+        "answer": "TFTT",
+        "solution": "Viết $f=3+5/(x-1)$ cho đạo hàm đã nêu và tâm $(1;3)$. Hàm nghịch biến trên $[2;5]$, nên $m=17/4$ và $M=8$. Đặt $s=a+b$. Đường cao từ $K$ có phương trình $y=-x+s$ và cắt đường đã cho tại $H(-3-4s;3+5s)$. Điều kiện $AH\\perp KB$ cho $(1-4s)(a-2)+(1+5s)(b-8)=0$. Thay $b=(3a+2)/(a-1)$ và loại $a=2$ (trùng $B$) thu được $(a+4)(2a+3)^2=0$. Loại $a=-4$ (trùng $A$), còn $a=-3/2$, $b=1$, cho kết quả $6$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Tìm mặt trung trực, mặt cầu và khoảng cách nhỏ nhất",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.3",
+        "prompt": "Trong $Oxyz$ cho $A(2;4;1)$, $B(-2;2;-3)$ và $(P)\\colon x+y+z-3=0$.",
+        "options": [
+          "Mặt phẳng trung trực của $AB$ là $2x+y+2z+1=0$.",
+          "Trung điểm của $AB$ là $I(0;3;-1)$.",
+          "Mặt cầu đường kính $AB$ có phương trình $x^2+(y-3)^2+(z+1)^2=9$.",
+          "Điểm $M$ di động trên $(P)$ và cách đều $A,B$. Khoảng cách nhỏ nhất từ $M$ đến $O$ bằng $3\\sqrt3$."
+        ],
+        "answer": "FTTT",
+        "solution": "Trung điểm là $I(0;3;-1)$, còn véc tơ $\\overrightarrow{BA}=(4;2;4)$ có độ dài $6$. Mặt trung trực có phương trình $2x+y+2z-1=0$ và bán kính mặt cầu là $3$. Giải hệ hai mặt phẳng được $x+z=-2$, $y=5$. Giá trị nhỏ nhất của $x^2+z^2$ là $2$ khi $x=z=-1$, nên khoảng cách là $\\sqrt{25+2}$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/antiderivatives",
+        "skill": "Tính số lượng từ tốc độ biến thiên",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.4",
+        "prompt": "Trong một mô hình toán học, số lượng vi khuẩn $N(t)$ có đạo hàm $N^{\\prime}(t)=Ae^{kt}$ với $A=1000\\ln2$, $N(1)=3000$ và $N^{\\prime}(1)=2000\\ln2$. Thời gian tính bằng giờ và ngưỡng an toàn là 129000 cá thể.",
+        "options": [
+          "$k=\\ln2$.",
+          "$N(6)=63000$.",
+          "Nếu mô hình tiếp diễn, số lượng bắt đầu vượt ngưỡng sau $t=7$.",
+          "Từ giờ thứ 7, mô hình sau xử lý là $M(t)=129000e^{-0{,}5(t-7)}$. Sau $3\\ln2$ giờ kể từ lúc bắt đầu xử lý, số lượng còn 64500."
+        ],
+        "answer": "TFTF",
+        "solution": "Từ $Ae^k=2000\\ln2$ suy ra $e^k=2$. Lấy nguyên hàm và dùng $N(1)$ được $N(t)=1000\\cdot2^t+1000$. Khi đó $N(6)=65000$, $N(7)=129000$ và hàm tăng. Thay $t=7+3\\ln2$ vào $M$ được $129000\\cdot2^{-3/2}$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Dùng khoảng cách đến mặt phẳng để suy ra thể tích hình chóp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.1",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật, $AB=2$, $AD=2\\sqrt3$ và $SA\\perp(ABCD)$. Khoảng cách từ $C$ đến $(SBD)$ bằng $2\\sqrt{15}/5$. Tính thể tích hình chóp.",
+        "options": [],
+        "answer": "8",
+        "solution": "Đặt $A=(0;0;0)$, $B=(2;0;0)$, $D=(0;2\\sqrt3;0)$ và $S=(0;0;h)$. Mặt phẳng $(SBD)$ có phương trình $x/2+y/(2\\sqrt3)+z/h=1$. Thế $C=(2;2\\sqrt3;0)$ vào công thức khoảng cách cho $1/\\sqrt{1/3+1/h^2}=2\\sqrt{15}/5$, suy ra $h=2\\sqrt3$. Thể tích là $2\\cdot 2\\sqrt3\\cdot 2\\sqrt3/3=8$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Dùng điểm cực đại để xác định hàm rồi tìm điểm hạ độ cao",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.2",
+        "prompt": "Quỹ đạo khinh khí cầu có dạng $f(x)=\\frac{ax^2+bx+c}{x+d}$, trong đó trục $Ox$ nằm ngang, trục $Oy$ thẳng đứng và mỗi đơn vị là 1 km. Khinh khí cầu xuất phát ở $O$, gặp lại trục hoành tại $(8;0)$ và đạt cực đại tại $(6;4)$. Sau điểm cực đại, khi độ cao bằng 2500 m, hình chiếu lên $Ox$ cách $O$ bao nhiêu kilômét?\n\n![Minh họa quỹ đạo khinh khí cầu trong hệ trục](/assets/img/dropbox/bn0102-khinh-khi-cau.png)",
+        "options": [],
+        "answer": "7.5",
+        "solution": "Tử số là $ax(x-8)$. Từ $f^{\\prime}(6)=0$ được $4(6+d)+12=0$, nên $d=-9$. Điều kiện $f(6)=4$ cho $a=1$. Giải $x(x-8)/(x-9)=2{,}5$ được $x=3$ hoặc $x=7{,}5$. Chọn $x=7{,}5$ vì đang hạ cánh sau điểm cực đại."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/integral-applications",
+        "skill": "Tính thể tích khi quay một miền giới hạn bởi cung tròn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.3",
+        "prompt": "Trong hình vuông $ABCD$, gọi $M,N,P,Q$ lần lượt là trung điểm của $AB,BC,CD,DA$. Các cung $QM,MN,NP,PQ$ có tâm lần lượt là $A,B,C,D$. Miền tô gạch chéo $MNPQ$ có diện tích $25(4-\\pi)\\,\\mathrm{dm}^2$. Quay miền đó quanh $NQ$, tính thể tích theo $\\mathrm{dm}^3$, làm tròn đến hàng phần mười.\n\n![Tứ giác cong tô gạch chéo, có NQ làm trục quay](/assets/img/dropbox/bn0102-tu-giac-cong.png)",
+        "options": [],
+        "answer": "75.3",
+        "solution": "Gọi bán kính cung là $r$. Diện tích còn lại từ hình vuông cạnh $2r$ sau khi trừ bốn phần tư hình tròn là $(4-\\pi)r^2$, nên $r=5$. Lấy tâm hình vuông làm gốc và $NQ$ làm trục hoành. Với $0\\le x\\le5$, bán kính tiết diện là $5-\\sqrt{25-(5-x)^2}$. Do đối xứng, thể tích bằng $2\\pi\\int_0^5 [5-\\sqrt{25-(5-x)^2}]^2\\,dx=2\\pi(625/3-125\\pi/2)\\approx75{,}3$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Tính độ võng của đường dây catenary",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.4",
+        "prompt": "Hai cột điện thẳng đứng cách nhau 100 m và cao bằng nhau. Dây treo giữa hai đỉnh có phương trình $y=202(e^{x/404}+e^{-x/404})-386$ với $-50\\le x\\le50$, đơn vị mét. Tính chênh lệch độ cao giữa hai đầu dây và điểm thấp nhất, làm tròn đến hàng phần mười.\n\n![Hai cột điện bằng nhau và đường dây võng xuống](/assets/img/dropbox/bn0102-day-dien.png)",
+        "options": [],
+        "answer": "3.1",
+        "solution": "$e^{x/404}+e^{-x/404}\\ge2$, dấu bằng tại $x=0$. Độ võng bằng $y(50)-y(0)=202(e^{50/404}+e^{-50/404}-2)\\approx3{,}098$ m."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Tìm khoảng cách nhỏ nhất giữa hai đường tròn quỹ tích",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.5",
+        "prompt": "Trong $Oxyz$, cho mặt phẳng $y=1$, đường thẳng $d\\colon x=1,\\ y=2-t,\\ z=1$ với $t\\in\\mathbb R$ và $A(-1;-3;11)$, $B(\\frac12;0;8)$. Hai điểm $M,N$ thuộc mặt phẳng, $M$ cách $d$ đúng 2 đơn vị và $NA=2NB$. Tìm khoảng cách nhỏ nhất giữa $M,N$.",
+        "options": [],
+        "answer": "1",
+        "solution": "Quỹ tích $M$ là đường tròn tâm $(1;1;1)$, bán kính $2$. Bình phương $NA=2NB$ rồi hoàn thành bình phương theo tọa độ của $N$ được mặt cầu tâm $(4B-A)/3=(1;1;7)$ và bán kính $2AB/3=3$. Mặt phẳng qua tâm nên quỹ tích $N$ là đường tròn cùng bán kính. Hai tâm cách $6$. Chọn $M,N$ trên đoạn nối tâm để đạt khoảng cách $6-2-3=1$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm các cặp chỉ số có quan hệ chia hết",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.6",
+        "prompt": "Chọn đều một cặp có thứ tự $(x;y)$, trong đó mỗi phần tử thuộc $\\{2008^1,2008^2,\\ldots,2008^{25}\\}$. Xác suất để $\\log_x y$ là số nguyên bằng $a/b$ ở dạng tối giản. Tính $a+b$.",
+        "options": [],
+        "answer": "712",
+        "solution": "Viết $x=2008^i$, $y=2008^j$. Lôgarit bằng $j/i$, nguyên khi $i$ là ước của $j$. Số cặp thuận lợi là $\\sum_{i=1}^{25}\\lfloor25/i\\rfloor=87$. Có $25^2=625$ cặp. Phân số $87/625$ tối giản, nên tổng bằng $712$."
+      }
+    ]
   }
 ]
