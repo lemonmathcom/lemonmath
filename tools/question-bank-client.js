@@ -1798,7 +1798,7 @@
         draftFeedback(preview, T.print.exportQrTooLarge);
         return;
       }
-      const moduleUrl = new URL('question-bank-pdf.js?v=3', new URL(root.dataset.questionBank, location.href));
+      const moduleUrl = new URL('question-bank-pdf.js?v=4', new URL(root.dataset.questionBank, location.href));
       const { worksheetPdfFile, worksheetPdfPair } = await import(moduleUrl.href);
       run.signal.throwIfAborted();
       const names = {

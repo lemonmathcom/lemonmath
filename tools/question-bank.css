@@ -729,6 +729,7 @@
 .qb-print :is(td, th) { border: .6pt solid; padding: 1mm 2mm; }
 .qb-print .katex { font-size: 1.04em; }
 .qb-print .katex-display { margin: 2mm 0; }
+.qb-sheet-question + .qb-sheet-solutions { padding-top: 2mm; }
 .qb-sheet-solutions > h2 { margin-bottom: 2mm; font-size: 16pt; }
 .qb-sheet-answer ul { margin: 1mm 0 2mm; }
 .qb-sheet-explanation-divider { display: none; }
@@ -760,5 +761,4 @@
   .qb-print-dialog, .qb-drafts-dialog, .qb-quick-dialog, .qb-suggest-dialog, .qb-selection-tray { display: none; }
   .qb-print :is(h1, h2, h3, .qb-sheet-label) { break-after: avoid; }
   .qb-print :is(.qb-sheet-head, .qb-sheet-question, .qb-sheet-answer, .qb-sheet-qr, img) { break-inside: avoid; }
-  .qb-sheet-solutions { break-before: page; }
 }

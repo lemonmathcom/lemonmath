@@ -137,22 +137,21 @@ async function renderWorksheetPdfs({ sheet, qr, title, styleMath, layoutWorkshee
       if (student) writePage(student, shot);
       if (teacher) writePage(teacher, shot);
     });
-    const lastQuestions = teacher && await capturePage(page, stage, signal);
-    if (teacher) writePage(teacher, lastQuestions);
     if (student) {
+      const lastQuestions = [...page.children];
       page.append(qr);
       if (pageOverflows(page)) {
         qr.remove();
-        writePage(student, lastQuestions || await capturePage(page, stage, signal));
+        writePage(student, await capturePage(page, stage, signal));
         page.replaceChildren(qr);
       }
       writePage(student, await capturePage(page, stage, signal));
+      page.replaceChildren(...lastQuestions);
     }
     if (teacher) {
       onStage('answers');
       const [heading, first, ...answers] = solutions.children;
       solutions.replaceChildren(heading, first);
-      page.replaceChildren();
       const finishAnswers = async () => writePage(teacher, await capturePage(page, stage, signal));
       await fillPages(page, [solutions, ...answers], finishAnswers);
       await finishAnswers();
