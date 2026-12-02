@@ -1,0 +1,1 @@
+ALTER TABLE assignments ADD COLUMN track_away INTEGER NOT NULL DEFAULT 0;

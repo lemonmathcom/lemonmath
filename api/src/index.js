@@ -371,13 +371,14 @@ function cleanItems(list) {
 }
 
 async function ownAssignment(env, t, code, withItems) {
-  const a = await env.DB.prepare('SELECT ' + (withItems ? '*' : 'id, teacher_id, class_id, title, lang, bank, mode, open_at, close_at, duration_min, require_pin, show_key, shuffle, n, created_at, purge_at') + ' FROM assignments WHERE id = ? AND teacher_id = ?').bind(code, t.id).first();
+  const a = await env.DB.prepare('SELECT ' + (withItems ? '*' : 'id, teacher_id, class_id, title, lang, bank, mode, open_at, close_at, duration_min, require_pin, track_away, show_key, shuffle, n, created_at, purge_at') + ' FROM assignments WHERE id = ? AND teacher_id = ?').bind(code, t.id).first();
   if (!a) fail(404, 'no_assignment');
   return a;
 }
 function pubAssignment(a) {
-  return { code: a.id, class_id: a.class_id, title: a.title, lang: a.lang, bank: a.bank, mode: a.mode, open_at: a.open_at, close_at: a.close_at, duration_min: a.duration_min, require_pin: !!a.require_pin, show_key: a.show_key, shuffle: !!a.shuffle, n: a.n, created_at: a.created_at };
+  return { code: a.id, class_id: a.class_id, title: a.title, lang: a.lang, bank: a.bank, mode: a.mode, open_at: a.open_at, close_at: a.close_at, duration_min: a.duration_min, require_pin: !!a.require_pin, track_away: tracksAway(a), show_key: a.show_key, shuffle: !!a.shuffle, n: a.n, created_at: a.created_at };
 }
+function tracksAway(a) { return a.mode === 'test' || (a.mode === 'home' && !!a.track_away); }
 function window_(b, a) {
   const now = Date.now(), open = num(b.open_at, 0, 4e12, a ? a.open_at : now), close = num(b.close_at, 0, 4e12, a ? a.close_at : now + DAY);
   if (close <= open) fail(400, 'bad_time');
@@ -399,15 +400,15 @@ async function createAssignment(req, env) {
   let code = '';
   for (let k = 0; k < 6 && !code; k++) { const x = randCode(6); if (!(await env.DB.prepare('SELECT 1 FROM assignments WHERE id = ?').bind(x).first())) code = x; }
   if (!code) fail(500, 'no_code');
-  const a = { id: code, class_id: c.id, title, lang: b.lang === 'en' ? 'en' : 'vi', bank: clean(b.bank, 20), mode, open_at: w.open, close_at: w.close, duration_min: num(b.duration_min, 0, 300, 0), require_pin: test || b.require_pin !== false ? 1 : 0, show_key: showKey, shuffle: test || b.shuffle !== false ? 1 : 0, n: items.length, created_at: Date.now() };
-  await env.DB.prepare('INSERT INTO assignments (id, teacher_id, class_id, title, lang, bank, mode, open_at, close_at, duration_min, require_pin, show_key, shuffle, n, items, created_at, purge_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
-    .bind(a.id, t.id, a.class_id, a.title, a.lang, a.bank, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.show_key, a.shuffle, a.n, JSON.stringify(items), a.created_at, a.close_at + KEEP_DAYS * DAY).run();
+  const a = { id: code, class_id: c.id, title, lang: b.lang === 'en' ? 'en' : 'vi', bank: clean(b.bank, 20), mode, open_at: w.open, close_at: w.close, duration_min: num(b.duration_min, 0, 300, 0), require_pin: test || b.require_pin !== false ? 1 : 0, track_away: mode === 'home' && b.track_away === true ? 1 : 0, show_key: showKey, shuffle: test || b.shuffle !== false ? 1 : 0, n: items.length, created_at: Date.now() };
+  await env.DB.prepare('INSERT INTO assignments (id, teacher_id, class_id, title, lang, bank, mode, open_at, close_at, duration_min, require_pin, track_away, show_key, shuffle, n, items, created_at, purge_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
+    .bind(a.id, t.id, a.class_id, a.title, a.lang, a.bank, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.track_away, a.show_key, a.shuffle, a.n, JSON.stringify(items), a.created_at, a.close_at + KEEP_DAYS * DAY).run();
   return json({ assignment: pubAssignment(a), now: Date.now() });
 }
 
 async function listAssignments(req, env, classId) {
   const t = await auth(req, env); await ownClass(env, t, classId);
-  const r = await env.DB.prepare('SELECT a.id, a.class_id, a.title, a.lang, a.bank, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.show_key, a.shuffle, a.n, a.created_at, (SELECT count(*) FROM attempts x WHERE x.assignment_id = a.id AND x.started_at IS NOT NULL) AS started, (SELECT count(*) FROM attempts x WHERE x.assignment_id = a.id AND x.submitted_at IS NOT NULL) AS done FROM assignments a WHERE a.class_id = ? ORDER BY a.open_at DESC').bind(classId).all();
+  const r = await env.DB.prepare('SELECT a.id, a.class_id, a.title, a.lang, a.bank, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.track_away, a.show_key, a.shuffle, a.n, a.created_at, (SELECT count(*) FROM attempts x WHERE x.assignment_id = a.id AND x.started_at IS NOT NULL) AS started, (SELECT count(*) FROM attempts x WHERE x.assignment_id = a.id AND x.submitted_at IS NOT NULL) AS done FROM assignments a WHERE a.class_id = ? ORDER BY a.open_at DESC').bind(classId).all();
   return json({ assignments: r.results.map((a) => Object.assign(pubAssignment(a), { started: a.started, done: a.done })), now: Date.now() });
 }
 
@@ -530,18 +531,18 @@ async function finalizeDue(env, a, items) {
 /* ------------------------------------------------------------------ student side */
 async function assignmentByCode(env, code, withItems) {
   if (!/^[0-9A-Z]{6}$/.test(code)) fail(404, 'no_assignment');
-  const a = await env.DB.prepare('SELECT ' + (withItems ? 'a.*' : 'a.id, a.class_id, a.teacher_id, a.title, a.lang, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.show_key, a.shuffle, a.n') + ', c.name AS class_name, c.self_join AS self_join, t.name AS teacher_name FROM assignments a JOIN classes c ON c.id = a.class_id JOIN teachers t ON t.id = a.teacher_id WHERE a.id = ?').bind(code).first();
+  const a = await env.DB.prepare('SELECT ' + (withItems ? 'a.*' : 'a.id, a.class_id, a.teacher_id, a.title, a.lang, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.track_away, a.show_key, a.shuffle, a.n') + ', c.name AS class_name, c.self_join AS self_join, t.name AS teacher_name FROM assignments a JOIN classes c ON c.id = a.class_id JOIN teachers t ON t.id = a.teacher_id WHERE a.id = ?').bind(code).first();
   if (!a) fail(404, 'no_assignment');
   return a;
 }
 
 async function hwInfo(env, code) {
   const a = await assignmentByCode(env, code, true), items = JSON.parse(a.items);
-  const roster = (await studentsOf(env, a.class_id, false)).map((s) => ({ id: s.id, no: s.no, nick: nickOf(s.name) }));
+  const roster = (await studentsOf(env, a.class_id, false)).map((s) => ({ id: s.id, no: s.no, name: s.name, nick: nickOf(s.name) }));
   const parts = { mc: 0, tf: 0, sa: 0 }; items.forEach((it) => { parts[it.y]++; });
   return json({
     code: a.id, title: a.title, class_name: a.class_name, teacher: a.teacher_name, lang: a.lang, mode: a.mode,
-    open_at: a.open_at, close_at: a.close_at, duration_min: a.duration_min, require_pin: !!a.require_pin, show_key: a.show_key,
+    open_at: a.open_at, close_at: a.close_at, duration_min: a.duration_min, require_pin: !!a.require_pin, track_away: tracksAway(a), show_key: a.show_key,
     n: a.n, parts, roster, self_join: !!a.self_join, now: Date.now()
   });
 }
@@ -635,7 +636,7 @@ async function hwStart(req, env, code) {
   }
   return json({
     token, name: s ? s.name : '', no: s ? s.no : 0, now, deadline, close_at: a.close_at, started_at: att.started_at, duration_min: a.duration_min, submitted: !!att.submitted_at,
-    items: studentItems(items, frame), answers: toDisp(frame, JSON.parse(att.answers || '{}')),
+    items: studentItems(items, frame), answers: toDisp(frame, JSON.parse(att.answers || '{}')), away: att.away || 0,
     result: att.submitted_at ? resultOf(a, items, frame, att, now) : null
   });
 }
@@ -657,13 +658,13 @@ async function hwSave(req, env, code, submit) {
   const frame = JSON.parse(att.frame);
   const items = submit ? JSON.parse(a.items || (await assignmentByCode(env, code, true)).items) : null;
   const canon = toCanon(frame, items, b.answers);
-  const away = a.mode === 'test' ? Math.max(att.away || 0, num(b.away, 0, 999, 0)) : 0;   // times the page was left during a test
+  const away = tracksAway(a) ? num(b.away, 0, 999, 0) : 0;
   if (!submit) {
-    await env.DB.prepare('UPDATE attempts SET answers = ?, saved_at = ?, away = ? WHERE id = ? AND submitted_at IS NULL').bind(JSON.stringify(canon), now, away, att.id).run();
+    await env.DB.prepare('UPDATE attempts SET answers = ?, saved_at = ?, away = MAX(away, ?) WHERE id = ? AND submitted_at IS NULL').bind(JSON.stringify(canon), now, away, att.id).run();
     return json({ ok: true, now, deadline });
   }
   const sc = mark(items, canon);
-  await env.DB.prepare('UPDATE attempts SET answers = ?, saved_at = ?, submitted_at = ?, late = ?, score = ?, max = ?, away = ? WHERE id = ? AND submitted_at IS NULL').bind(JSON.stringify(canon), now, now, late, sc.score, sc.max, away, att.id).run();
+  await env.DB.prepare('UPDATE attempts SET answers = ?, saved_at = ?, submitted_at = ?, late = ?, score = ?, max = ?, away = MAX(away, ?) WHERE id = ? AND submitted_at IS NULL').bind(JSON.stringify(canon), now, now, late, sc.score, sc.max, away, att.id).run();
   const done = Object.assign({}, att, { answers: JSON.stringify(canon), submitted_at: now, late, score: sc.score, max: sc.max });
   return json({ ok: true, now, deadline, result: resultOf(a, items, frame, done, now) });
 }

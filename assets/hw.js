@@ -121,7 +121,15 @@
   var code = '', info = null, st = null, skew = 0, items = null, A = {}, deadline = 0, tickT = 0, syncT = 0, retryT = 0, syncing = false, view = '';
   function now() { return Date.now() + skew; }
   function load(c) { try { return JSON.parse(localStorage.getItem(LS + c) || 'null'); } catch (e) { return null; } }
-  function keep() { try { localStorage.setItem(LS + code, JSON.stringify(st)); } catch (e) {} }
+  function keep() {
+    try {
+      var saved = Object.assign({}, st);
+      if (st.info && st.info.roster) {
+        saved.info = Object.assign({}, st.info, { roster: st.info.roster.map(function (s) { return { id: s.id, no: s.no, nick: s.nick }; }) });
+      }
+      localStorage.setItem(LS + code, JSON.stringify(saved));
+    } catch (e) {}
+  }
   function api(method, path, body) {
     return fetch(API + path, { method: method, headers: body ? { 'Content-Type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined, cache: 'no-store' })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (j && j.now) skew = j.now - Date.now(); j.status = r.status; return j; }); },
@@ -176,17 +184,18 @@
     if (test) {
       f.push(['🕗', T.fStart(fmtDT(info.open_at, true), fmtDT(lastStart()))]);
       f.push(['⏱', T.fDur(info.duration_min)]);
-      f.push(['👀', T.fAway]);
     } else {
       if (t < info.open_at) f.push(['🔓', T.opens + ' ' + fmtDT(info.open_at, true)]);
       f.push(['📅', T.fDue(fmtDT(info.close_at, true))]);
       if (info.duration_min) f.push(['⏱', T.fMax(info.duration_min)]);
     }
+    if (tracksAway()) f.push(['👀', T.fAway]);
     f.push(['📝', T.nq(info.n, p)]);
     return '<div class="hw-head"><p class="hw-mode"><span class="hw-kind k-' + esc(info.mode) + '">' + esc(T.modes[info.mode] || '') + '</span> <b>' + esc(state) + '</b></p><h2>' + esc(info.title) + '</h2>' +
       '<p class="hw-meta">' + esc(T.by(info.teacher, info.class_name)) + '</p><ul class="hw-facts">' + f.map(function (x) { return '<li><span aria-hidden="true">' + x[0] + '</span> ' + esc(x[1]) + '</li>'; }).join('') + '</ul></div>';
   }
   function isTest() { return info && info.mode === 'test' && info.duration_min > 0; }
+  function tracksAway() { return isTest() || (info && info.track_away); }
   function lastStart() { return info.close_at - info.duration_min * 60e3; }
   function who(msg, mode) {
     view = 'who'; stopAll();
@@ -195,7 +204,7 @@
     if (mode === 'name') return nameForm(msg);
     if (empty) { app.innerHTML = headHtml() + '<p class="tool-msg">' + T.emptyNoSelf + '</p>'; return; }
     app.innerHTML = headHtml() + '<form class="jn-form hw-who" id="hw-who"><h3>' + T.who + '</h3><label class="sr" for="hw-sid">' + T.pick + '</label><select id="hw-sid"><option value="">' + T.pick + '</option>' +
-      info.roster.map(function (s) { return '<option value="' + esc(s.id) + '"' + (st.sid === s.id ? ' selected' : '') + '>' + s.no + '. ' + esc(s.nick) + '</option>'; }).join('') + '</select>' +
+      info.roster.map(function (s) { return '<option value="' + esc(s.id) + '"' + (st.sid === s.id ? ' selected' : '') + '>' + s.no + '. ' + esc(s.name || s.nick) + '</option>'; }).join('') + '</select>' +
       (info.require_pin ? '<label>' + T.pin + '<input id="hw-pin" inputmode="numeric" autocomplete="off" maxlength="4" pattern="[0-9]*"></label>' : '') +
       '<button class="btn" type="submit" id="hw-go">' + (isTest() ? T.tStart : T.start) + '</button><p class="tool-msg" id="hw-msg" aria-live="polite">' + esc(msg) + '</p><p class="hw-wait" id="hw-wait"></p>' +
       (info.self_join ? '<p class="hw-alt">' + T.notListed + ' <button type="button" class="tool-link" id="hw-toname">' + T.typeName + '</button></p>' : '') + '</form>';
@@ -262,6 +271,7 @@
   function start(body) {
     api('POST', '/v1/hw/' + code + '/start', body).then(function (r) {
       if (r.status === 200) {
+        st.away = Math.max(body.token === r.token ? st.away || 0 : 0, r.away || 0);
         st.token = r.token || st.token; st.name = r.name; st.items = r.items; st.deadline = r.deadline; st.started = true; st.close_at = r.close_at; st.started_at = r.started_at; st.duration_min = r.duration_min;
         // answers typed on this phone but not yet sent win over the copy on the server
         if (!st.dirty || !st.answers) st.answers = r.answers || {};
@@ -305,7 +315,9 @@
   function work() {
     view = 'work'; stopAll();
     app.innerHTML = bar('<span id="jn-clock" class="jn-clock"></span><span id="jn-n" class="jn-n"></span><span id="hw-sv" class="hw-sv"></span>') +
-      '<p class="hw-note">' + (isTest() ? T.tNote : T.note) + '</p>' + items.map(function (it, i) { return qHtml(it, i, A); }).join('') + '<p class="jn-end"><button type="button" class="btn" id="hw-submit">' + T.submit + '</button></p>';
+      '<p class="hw-note">' + (isTest() ? T.tNote : T.note) + '</p>' +
+      (tracksAway() ? '<div class="hw-note">' + T.tAway + '<div id="hw-away" role="status"></div></div>' : '') +
+      items.map(function (it, i) { return qHtml(it, i, A); }).join('') + '<p class="jn-end"><button type="button" class="btn" id="hw-submit">' + T.submit + '</button></p>';
     drawMath(app);
     var upd = function () { $('#jn-n').textContent = count() + '/' + items.length + ' ' + T.answered; };
     upd();
@@ -378,10 +390,10 @@
     clearTimeout(syncT);
     if (!st.dirty || syncing || view !== 'work') return;
     syncing = true; sv(T.saving);
-    var sent = JSON.stringify(A);
-    api('PUT', '/v1/hw/' + code + '/save', { token: st.token, answers: A, away: st.away || 0 }).then(function (r) {
+    var sent = JSON.stringify(A), away = st.away || 0;
+    api('PUT', '/v1/hw/' + code + '/save', { token: st.token, answers: A, away: away }).then(function (r) {
       syncing = false;
-      if (r.status === 200) { lost(false); if (JSON.stringify(A) === sent) { st.dirty = false; keep(); sv('✓ ' + T.saved); } else syncT = setTimeout(sync, 2000); if (r.deadline) { deadline = st.deadline = r.deadline; keep(); } return; }
+      if (r.status === 200) { lost(false); if (JSON.stringify(A) === sent && away === (st.away || 0)) { st.dirty = false; keep(); sv('✓ ' + T.saved); } else syncT = setTimeout(sync, 2000); if (r.deadline) { deadline = st.deadline = r.deadline; keep(); } return; }
       if (r.error === 'token') { st.token = null; keep(); who(T.other); return; }
       if (r.error === 'submitted') { fetchResult(); return; }
       if (r.error === 'closed') { if (r.deadline) { deadline = st.deadline = r.deadline; keep(); } lockAndSend(); return; }
@@ -395,9 +407,13 @@
   }
   d.addEventListener('visibilitychange', function () {
     if (d.visibilityState === 'hidden') {
-      if (view === 'work' && isTest() && st.token) { st.away = (st.away || 0) + 1; st.dirty = true; keep(); }
+      if (view === 'work' && tracksAway() && st.token && now() < deadline) { st.away = (st.away || 0) + 1; st.dirty = true; keep(); }
       beacon();
-    } else if (view === 'work') { clock(); sync(); if (isTest() && st.away) sv(T.awayNow(st.away)); }
+    } else if (d.visibilityState === 'visible' && view === 'work') {
+      clock(); sync();
+      var reminder = $('#hw-away');
+      if (reminder && st.away) reminder.textContent = T.awayNow(st.away);
+    }
   });
   window.addEventListener('pagehide', beacon);
   window.addEventListener('online', function () { if (view === 'work') sync(); else if (view === 'pending') lockAndSend(); });

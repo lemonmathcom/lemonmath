@@ -33,7 +33,7 @@ Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private i
 - **Saving your journey with a learning code:** your nickname, lessons done, scores, dates. **No** full name, email or phone number. Used to carry on from another device and let parents follow along.
 - **Study groups:** the group name, and for each member a nickname and a picture (one of 16 ready-made ones), practice sessions this week and last week, days practised this week, streak, today's challenge score, and the cheers and nudges members send each other. **No** full names, emails, phone numbers or messages (groups have no chat). Used so the group can follow its shared goal and cheer each other on; only members of the same group see it.
 - **Teacher accounts:** email, display name, school (if given). The password and recovery code are kept only in one-way encrypted form. Used to log in and to send the recovery code and password reset codes.
-- **Work a teacher sets for a class:** students' names (typed by the teacher or by the student), 4-digit personal codes, answers, scores, hand-in times; for tests, also how many times the student left the page while working. Used to mark the work and report to the teacher.
+- **Work a teacher sets for a class:** Lemonmath keeps students' full names (typed by the teacher or by the student), 4-digit personal codes, answers, scores and hand-in times to mark the work and report to the teacher. It also records how many times the student leaves the page during a test or when the teacher enables this option for homework. Anyone with the assignment code or link can see students' full names in the name picker.
 
 ### With our service providers
 

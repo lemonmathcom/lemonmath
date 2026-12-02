@@ -40,7 +40,7 @@ Người gửi: `Lemonmath <khong-tra-loi@lemonmath.com>` (biến MAIL_FROM tron
 ## Hoạt động thế nào
 
 - **Giáo viên** tạo tài khoản bằng email và mật khẩu. Mật khẩu được băm (PBKDF2, 150.000 vòng) ngay trên trình duyệt; máy chủ chỉ lưu HMAC của bản băm với khóa bí mật PEPPER. Khi tạo tài khoản, giáo viên nhận một **mã khôi phục 12 kí tự** (hiện một lần trên màn hình; khi đã bật email thì gửi kèm vào email đăng kí). Quên mật khẩu: dùng mã khôi phục, hoặc (khi đã bật email) nhận **mã 6 số qua email**, dùng được 15 phút, sai 5 lần thì hủy, tối đa 3 mã mỗi giờ; trang luôn trả lời giống nhau dù email có tài khoản hay không. Trang Tài khoản có nút "Tạo mã khôi phục mới" (mã cũ hết hiệu lực). Sai mật khẩu 8 lần liền thì tài khoản khóa 15 phút.
-- **Lớp**: dán danh sách học sinh (mỗi dòng một em). Mỗi em được một **mã cá nhân 4 chữ số**; giáo viên in phiếu phát cho từng em. Trang làm bài chỉ hiện "số thứ tự. tên gọi" (ví dụ "12. An"), họ tên đầy đủ chỉ hiện sau khi em nhập đúng mã. Sai mã 8 lần thì tên đó khóa trong bài đó, giáo viên bấm "Mở khóa".
+- **Lớp**: dán danh sách học sinh (mỗi dòng một em). Mỗi em được một **mã cá nhân 4 chữ số**; giáo viên in phiếu phát cho từng em. Người có mã hoặc đường dẫn bài giao thấy số thứ tự và họ tên học sinh để chọn đúng tên, ví dụ "12. Nguyễn Văn An". Sai mã cá nhân 8 lần thì tên đó khóa trong bài đó, giáo viên bấm "Mở khóa".
 - **Hai loại bài, hai mục đích** (chủ dự án yêu cầu 20/11/2026: tách rõ đặc trưng và ý nghĩa):
 
   | | Bài tập về nhà (`mode: home`) | Bài kiểm tra (`mode: test`) |
@@ -50,7 +50,7 @@ Người gửi: `Lemonmath <khong-tra-loi@lemonmath.com>` (biến MAIL_FROM tron
   | Mã cá nhân, trộn câu | Tùy chọn | Luôn bật (máy chủ ép) |
   | Đáp án, lời giải | Mặc định hiện ngay khi nộp | Chỉ sau khi bài đóng (máy chủ ép) |
   | Sau khi nộp | Xem lời giải, "Luyện lại (không tính điểm)" chấm ngay trên máy | Điểm được ghi, không làm lại |
-  | Trong lúc làm | Nhắc ghi lời giải vào vở | Hỏi xác nhận trước khi bấm giờ; đồng hồ chạy liên tục; đếm số lần rời trang (học sinh được báo trước) |
+  | Trong lúc làm | Nhắc ghi lời giải vào vở. Khi thầy cô bật tùy chọn lúc giao bài, học sinh được báo trước và nhận lời nhắc khi quay lại. Số lần rời trang hiện trong bảng kết quả và tệp CSV. | Hỏi xác nhận trước khi bấm giờ; đồng hồ chạy liên tục; đếm số lần rời trang (học sinh được báo trước) |
   | Bảng của giáo viên | Tỉ lệ đã làm, "Nhắc các em chưa làm" (danh sách + lời nhắc chung không nêu tên), 3 câu nên chữa đặt trên cùng | Điểm trung bình, trung vị, cao nhất, thấp nhất, phổ điểm 4 mức, cột "Rời trang" (từ 3 lần tô đỏ) |
   | Tin nhắn Zalo | Hạn nộp, nhắc bố mẹ khen con cố gắng | Giờ bắt đầu, giờ vào muộn nhất, nhờ bố mẹ cho con chỗ yên tĩnh |
 

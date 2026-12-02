@@ -66,6 +66,7 @@
     tTonight: '20:00 tối nay', tTomorrow: '20:00 tối mai', tNow: 'Ngay bây giờ', tl: ['Mở bài', 'Hết giờ vào', 'Bài đóng'],
     tlNote: function (l, d) { return 'Em nào vào trước ' + l + ' đều có đủ ' + d + ' phút.'; },
     durL: 'Giới hạn thời gian mỗi em (phút)', durPh: 'Không giới hạn', pinL: 'Yêu cầu mã cá nhân (để không ai làm thay)', shufL: 'Trộn thứ tự câu và phương án cho từng em',
+    trackAwayL: 'Nhắc học sinh khi quay lại bài và ghi số lần rời trang',
     keyL: 'Cho xem lời giải', keyO: { submit: 'Ngay khi nộp bài', close: 'Sau khi bài đóng' },
     testFixed: ['Yêu cầu mã cá nhân', 'Trộn câu và phương án', 'Mỗi em làm một lần', 'Đáp án hiện sau khi bài đóng', 'Ghi lại số lần rời trang'], testFixedH: 'Bài kiểm tra luôn:',
     giveHw: 'Giao bài tập', giveTest: 'Giao bài kiểm tra', maxN: function (n) { return 'có ' + n; },
@@ -133,6 +134,7 @@
     tTonight: '20:00 tonight', tTomorrow: '20:00 tomorrow', tNow: 'Right now', tl: ['Opens', 'Last start', 'Closes'],
     tlNote: function (l, d) { return 'Anyone who starts before ' + l + ' gets the full ' + d + ' minutes.'; },
     durL: 'Time limit per student (minutes)', durPh: 'No limit', pinL: 'Require the personal code (so nobody does it for them)', shufL: 'Shuffle questions and options for each student',
+    trackAwayL: 'Remind students when they return and record how often they leave the page',
     keyL: 'Show explanations', keyO: { submit: 'As soon as they hand in', close: 'After it closes' },
     testFixed: ['Personal code required', 'Questions and options shuffled', 'One attempt each', 'Answers after it closes', 'Page-leaving counted'], testFixedH: 'A test always has:',
     giveHw: 'Set the homework', giveTest: 'Set the test', maxN: function (n) { return n + ' available'; },
@@ -482,6 +484,7 @@
           '<div class="cr-tl" id="nw-tl" aria-live="polite"></div>', 'nw-test', true) +
         step(3, '<label class="tool-check"><input type="checkbox" id="nw-pin"' + (primary ? '' : ' checked') + '> ' + T.pinL + '</label>' +
           '<label class="tool-check"><input type="checkbox" id="nw-shuf" checked> ' + T.shufL + '</label>' +
+          (primary ? '' : '<label class="tool-check"><input type="checkbox" id="nw-away"> ' + T.trackAwayL + '</label>') +
           '<label class="cr-field cr-inline">' + T.keyL + '<select id="nw-key"><option value="submit" selected>' + T.keyO.submit + '</option><option value="close">' + T.keyO.close + '</option></select></label>', 'nw-opt') +
         step(3, '<p class="cr-sub">' + T.testFixedH + '</p><ul class="cr-fixed">' + T.testFixed.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>', 'nw-topt', true) +
         '<p class="tool-actions"><button type="button" class="btn" id="nw-go">' + (primary ? T.give : T.giveHw) + '</button></p>' + msgBox('nw-msg') + '</section>';
@@ -598,6 +601,7 @@
           class_id: classId, title: $('#nw-title').value, lang: vi ? 'vi' : 'en', bank: $('#nw-bank').value, mode: mode,
           open_at: open, close_at: close, duration_min: test ? tw.dur : parseInt($('#nw-dur').value, 10) || 0,
           require_pin: test || $('#nw-pin').checked, show_key: test ? 'close' : $('#nw-key').value, shuffle: test || $('#nw-shuf').checked,
+          track_away: mode === 'home' && $('#nw-away').checked,
           items: list.map(function (it) { var o = { y: it.y, q: it.q, k: it.k, e: it.e || '', lt: lessonTitle(it.l) }; if (it.o) o.o = it.o; if (it.c) o.c = it.c; if (it.x) o.x = 1; if (it.v) o.v = it.v; return o; })
         }).then(function (r) { location.hash = '#/bai/' + r.assignment.code + '/gui'; })
           .catch(function (e) { busy(btn, false); msg.textContent = errText(e); });
@@ -670,7 +674,7 @@
       return api('GET', '/v1/assignments/' + code).then(function (r) { if (location.hash.indexOf('#/bai/' + code) === 0) draw(r); return r; }).catch(function (e) { app.innerHTML = top() + '<p class="tool-msg">' + errText(e) + '</p>'; });
     };
     var draw = function (r) {
-      var a = r.assignment, items = r.items, now = r.now, s = stateOf(a, now), free = a.mode === 'free', test = a.mode === 'test';
+      var a = r.assignment, items = r.items, now = r.now, s = stateOf(a, now), free = a.mode === 'free', test = a.mode === 'test', trackAway = test || a.track_away;
       var by = {}; r.attempts.forEach(function (x) { by[x.student_id] = x; });
       var rows = r.students.filter(function (st) { return st.active || by[st.id]; }).map(function (st) {
         var x = by[st.id], k = !x || !x.started_at ? (x && x.pin_locked ? 'locked' : 'none') : !x.submitted_at ? 'work' : x.late ? 'late' : x.auto ? 'auto' : 'done';
@@ -721,14 +725,14 @@
         '<p class="cr-live">' + T.nowLine(cnt('work'), cnt('none') + cnt('locked'), test) + '</p>' +
         (test ? distHtml : remindHtml + fixHtml) +
         (free ? '<p class="tool-mini">' + T.freeHide + '</p>' : '') +
-        '<div class="cr-scroll"><table class="lv-board cr-board"><thead><tr><th>' + T.no + '</th><th class="l">' + T.sname + '</th><th class="l">' + T.status + '</th>' + (free ? '' : '<th>' + T.score + '</th>') + '<th>' + T.time + '</th>' + (test ? '<th title="' + esc(T.awayTip) + '">' + T.away + '</th>' : '') +
+        '<div class="cr-scroll"><table class="lv-board cr-board"><thead><tr><th>' + T.no + '</th><th class="l">' + T.sname + '</th><th class="l">' + T.status + '</th>' + (free ? '' : '<th>' + T.score + '</th>') + '<th>' + T.time + '</th>' + (trackAway ? '<th title="' + esc(T.awayTip) + '">' + T.away + '</th>' : '') +
         items.map(function (it, i) { return '<th><span class="k-' + it.y + '">' + (i + 1) + '</span></th>'; }).join('') + '<th></th></tr></thead><tbody>' +
         rows.map(function (w) {
           var x = w.x, sub = !!(x && x.submitted_at);
-          return '<tr data-id="' + esc(w.st.id) + '" data-n="' + esc(w.st.name) + '"><td>' + w.st.no + '</td><td class="l">' + esc(w.st.name) + '</td><td class="l cr-s-' + w.k + '">' + (w.k === 'none' && !test ? T.sum.todo : T.s[w.k]) + '</td>' + (free ? '' : '<td class="s">' + (w.s10 != null ? fmt(w.s10) : '') + '</td>') + '<td class="cr-t">' + dur(x) + '</td>' + (test ? '<td class="cr-away' + (x && x.away >= 3 ? ' hi' : '') + '">' + (x && x.away ? x.away : '') + '</td>' : '') +
+          return '<tr data-id="' + esc(w.st.id) + '" data-n="' + esc(w.st.name) + '"><td>' + w.st.no + '</td><td class="l">' + esc(w.st.name) + '</td><td class="l cr-s-' + w.k + '">' + (w.k === 'none' && !test ? T.sum.todo : T.s[w.k]) + '</td>' + (free ? '' : '<td class="s">' + (w.s10 != null ? fmt(w.s10) : '') + '</td>') + '<td class="cr-t">' + dur(x) + '</td>' + (trackAway ? '<td class="cr-away' + (x && x.away >= 3 ? ' hi' : '') + '">' + (x && x.started_at ? x.away || 0 : '') + '</td>' : '') +
             items.map(function (it, i) { return x && x.started_at ? (free && sub ? '<td class="on"></td>' : cell(it, x.answers[i], sub)) : '<td></td>'; }).join('') +
             '<td class="cr-act">' + (x ? '<button type="button" class="tool-link" data-reset="1">' + (w.k === 'locked' ? T.unlock : T.reset) + '</button>' : '') + '</td></tr>';
-        }).join('') + '</tbody>' + (n ? '<tfoot><tr><td></td><td class="l">' + T.right + '</td><td></td>' + (free ? '' : '<td></td>') + '<td></td>' + (test ? '<td></td>' : '') + qs.map(function (q) { return '<td class="' + (q.pc < 50 ? 'lo' : '') + '">' + q.pc + '</td>'; }).join('') + '<td></td></tr></tfoot>' : '') + '</table></div>' +
+        }).join('') + '</tbody>' + (n ? '<tfoot><tr><td></td><td class="l">' + T.right + '</td><td></td>' + (free ? '' : '<td></td>') + '<td></td>' + (trackAway ? '<td></td>' : '') + qs.map(function (q) { return '<td class="' + (q.pc < 50 ? 'lo' : '') + '">' + q.pc + '</td>'; }).join('') + '<td></td></tr></tfoot>' : '') + '</table></div>' +
         (r.attempts.length ? '<p class="cr-legend">' + (free ? T.legendFree : T.legend) + '</p>' : '') +
         (test ? fixHtml : '') +
         (!free && n ? '<p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-copy">' + T.copyScores + '</button><button type="button" class="btn btn-outline" id="cr-csv">' + T.csv + '</button>' + (SC ? '<button type="button" class="btn" id="cr-tosc">' + T.toSc + '</button>' : '') + '</p>' : '') +
@@ -761,8 +765,8 @@
       on('cr-copy', function () { copyText(lines('\t').join('\n'), $('#cr-copy'), T.copyScores); });
       on('cr-csv', function () {
         var q = function (v) { v = String(v == null ? '' : v); return /[",;\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
-        var csv = [[T.no, T.sname, T.status, T.score].concat(test ? [T.away] : [], items.map(function (it, i) { return T.q + (i + 1); })).map(q).join(',')].concat(rows.map(function (w) {
-          return [w.st.no, w.st.name, (w.k === 'none' && !test ? T.sum.todo : T.s[w.k]), w.s10 != null ? fmt(w.s10) : ''].concat(test ? [w.x ? w.x.away || 0 : ''] : [], items.map(function (it, i) { return w.x && w.x.answers[i] != null ? w.x.answers[i] : ''; })).map(q).join(',');
+        var csv = [[T.no, T.sname, T.status, T.score].concat(trackAway ? [T.away] : [], items.map(function (it, i) { return T.q + (i + 1); })).map(q).join(',')].concat(rows.map(function (w) {
+          return [w.st.no, w.st.name, (w.k === 'none' && !test ? T.sum.todo : T.s[w.k]), w.s10 != null ? fmt(w.s10) : ''].concat(trackAway ? [w.x && w.x.started_at ? w.x.away || 0 : ''] : [], items.map(function (it, i) { return w.x && w.x.answers[i] != null ? w.x.answers[i] : ''; })).map(q).join(',');
         })).join('\r\n');
         var b = new Blob(['﻿' + csv], { type: 'text/csv;charset=utf-8' }), lk = el('a');
         lk.href = URL.createObjectURL(b); lk.download = 'lemonmath-' + a.code + '.csv'; d.body.appendChild(lk); lk.click(); lk.remove();
