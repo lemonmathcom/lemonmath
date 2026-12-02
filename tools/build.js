@@ -27,6 +27,7 @@ const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir } = require('./library.js');
+const { dropboxLibraryDir, dropboxPages, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const { slim, addScripts } = require('./slim-math.js');
 
@@ -591,6 +592,26 @@ function onlineWorksheetPage(lang, sheet) {
     ${pageActions(lang, d)}${renderOnlineWorksheet(sheet)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high' }),
     isoDay(gitDate('data/library-online.json')));
+}
+
+function dropboxLibraryPages(lang) {
+  const vi = lang === 'vi';
+  const root = dropboxLibraryDir(lang);
+  const otherRoot = dropboxLibraryDir(other(lang));
+  const rootTitle = vi ? 'Kho tệp gốc Dropbox' : 'Original Dropbox files';
+  for (const page of dropboxPages(lang)) {
+    const d = page.dir;
+    const alt = otherRoot + d.slice(root.length);
+    const title = page.root ? rootTitle : page.name;
+    const pageNumber = page.page > 1 ? ` · ${vi ? 'Trang' : 'Page'} ${page.page}` : '';
+    const description = vi ? 'Tải các tệp tài liệu gốc theo thư mục nguồn.' : 'Download the original files by source folder.';
+    const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}">
+      <a href="/${libraryDir(lang)}/">${esc(libraryText[lang].nav)}</a>
+      ${page.root ? '' : `<a href="/${root}/">${esc(rootTitle)}</a>`}</nav>
+      <header class="gradehead"><div><h1>${esc(title + pageNumber)}</h1></div></header>${renderDropboxPage(lang, page)}`;
+    put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title + pageNumber), description, body }),
+      isoDay(gitDate('data/library-dropbox.json')));
+  }
 }
 
 function questionBankPage(lang, bank) {
@@ -1470,6 +1491,7 @@ async function main() {
   LANGS.forEach((lang) => {
     homePage(lang);
     libraryPage(lang);
+    dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet));
     questionBankPage(lang, questionBank);
     examsPage(lang, examsIntro[lang]);

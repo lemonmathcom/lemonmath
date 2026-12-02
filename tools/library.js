@@ -2,6 +2,7 @@
 
 const { esc } = require('./render.js');
 const { mascot } = require('./art.js');
+const { dropboxLibraryDir } = require('./library-dropbox.js');
 const onlineWorksheets = require('../data/library-online.json');
 const documents = [...onlineWorksheets, ...require('../data/library.json')];
 
@@ -156,7 +157,8 @@ const option = (value, label) => `<option value="${esc(value)}">${esc(label)}</o
 function renderLibrary(lang, bankUrl, bankTitle) {
   const T = libraryText[lang];
   return `<header class="gradehead library-head"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead)}</p>
-    <p class="hero-actions"><a class="btn btn-ghost" href="${esc(bankUrl)}">${esc(bankTitle)}</a></p></div>
+    <p class="hero-actions"><a class="btn btn-ghost" href="${esc(bankUrl)}">${esc(bankTitle)}</a>
+    <a class="btn btn-ghost" href="/${dropboxLibraryDir(lang)}/">${lang === 'vi' ? 'Kho tệp gốc Dropbox' : 'Original Dropbox files'}</a></p></div>
     ${mascot({ cls: 'grade-mascot', mood: 'happy' })}</header>
   <form class="library-filters" aria-label="${esc(T.filters)}" data-library-filters hidden>
     <label>${esc(T.grade)} <select name="lop" aria-controls="library-results">
