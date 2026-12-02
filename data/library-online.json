@@ -3372,5 +3372,395 @@
         "solution": "Viết $x=2008^i$, $y=2008^j$. Lôgarit bằng $j/i$, nguyên khi $i$ là ước của $j$. Số cặp thuận lợi là $\\sum_{i=1}^{25}\\lfloor25/i\\rfloor=87$. Có $25^2=625$ cặp. Phân số $87/625$ tối giản, nên tổng bằng $712$."
       }
     ]
+  },
+  {
+    "ma": "mdntqy",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 90,
+    "slug": "thi-thu-tot-nghiep-toan-2026-my-dinh-0107",
+    "tieu_de": "Đề luyện thi tốt nghiệp THPT Toán 2026 · Mỹ Đình · Mã 0107",
+    "nguon": "Trường THPT Mỹ Đình, đề thi thử tốt nghiệp THPT năm học 2025–2026. Hình và công thức đối chiếu với bốn trang PDF. Đáp án đối chiếu theo hàng 0107.",
+    "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-2026-mon-toan-truong-thpt-my-dinh-ha-noi.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Nhận biết hai mặt phẳng song song của lăng trụ",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.1",
+        "prompt": "Cho lăng trụ tam giác $ABC.A^{\\prime}B^{\\prime}C^{\\prime}$. Gọi $D,E,F,P,Q$ lần lượt là trung điểm của $CC^{\\prime}$, $AB$, $A^{\\prime}A$, $BB^{\\prime}$ và $B^{\\prime}C^{\\prime}$. Mặt phẳng $(DEF)$ song song với mặt phẳng nào?\n\n![Lăng trụ tam giác với các trung điểm D, E, F, P và Q](/assets/img/dropbox/md0107-lang-tru.png)",
+        "options": [
+          "$(A^{\\prime}BQ)$",
+          "$(A^{\\prime}PQ)$",
+          "$(A^{\\prime}PC^{\\prime})$",
+          "$(A^{\\prime}BC^{\\prime})$"
+        ],
+        "answer": "D",
+        "solution": "Đặt $\\vec u=\\overrightarrow{AB}$, $\\vec v=\\overrightarrow{AC}$, $\\vec w=\\overrightarrow{AA^{\\prime}}$. Khi đó $\\overrightarrow{FD}=\\vec v=\\overrightarrow{A^{\\prime}C^{\\prime}}$ và $2\\overrightarrow{FE}=\\vec u-\\vec w=\\overrightarrow{A^{\\prime}B}$. Hai mặt phẳng phân biệt có hai phương độc lập tương ứng song song."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/line-equation-space",
+        "skill": "Nhận biết bội khác không của vectơ chỉ phương",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.2",
+        "prompt": "Trong $Oxyz$, cho đường thẳng $d\\colon\\frac{x+2}3=\\frac{y-1}{-1}=\\frac z{-4}$. Vectơ nào có thể làm vectơ chỉ phương của $d$?",
+        "options": [
+          "$(-6;2;8)$",
+          "$(-2;1;0)$",
+          "$(3;1;4)$",
+          "$(2;1;0)$"
+        ],
+        "answer": "A",
+        "solution": "Từ các mẫu số có vectơ $(3;-1;-4)$. Nhân vectơ này với $-2$ được $(-6;2;8)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tính tứ phân vị thứ ba của mẫu ghép nhóm",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.3",
+        "prompt": "Khảo sát thời gian xem ti vi trong một ngày của học sinh lớp 12, ta thu được bảng sau. Tìm tứ phân vị thứ ba.\n\n![Bảng thời gian xem ti vi gồm năm nhóm](/assets/img/dropbox/md0107-thoi-gian.png)",
+        "options": [
+          "$81$",
+          "$71$",
+          "$61$",
+          "$91$"
+        ],
+        "answer": "B",
+        "solution": "Cỡ mẫu là $42$, vị trí tứ phân vị thứ ba là $3\\cdot42/4=31{,}5$. Vị trí đó thuộc nhóm $[60;80)$, có tần số $10$ và tần số tích lũy trước nhóm $26$. Nội suy cho $Q_3=60+20(31{,}5-26)/10=71$ phút."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/antiderivatives",
+        "skill": "Tìm nguyên hàm của tổng đa thức và hàm lượng giác",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.4",
+        "prompt": "Cho $f(x)=2x^2+\\cos x$. Công thức nguyên hàm nào đúng?",
+        "options": [
+          "$\\int f(x)\\,dx=4x-\\sin x+C$",
+          "$\\int f(x)\\,dx=\\frac23 x^3+\\sin x+C$",
+          "$\\int f(x)\\,dx=\\frac23x^3-\\sin x+C$",
+          "$\\int f(x)\\,dx=4x+\\sin x+C$"
+        ],
+        "answer": "B",
+        "solution": "Nguyên hàm của $2x^2$ là $(2/3)x^3+C$. Đạo hàm của $\\sin x$ là $\\cos x$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/total-probability-bayes",
+        "skill": "Tính xác suất có điều kiện từ xác suất giao",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.5",
+        "prompt": "Cho hai biến cố $A,B$ với $P(B)=0{,}7$ và $P(A\\cap B)=0{,}2$. Tính $P(A\\mid B)$.",
+        "options": [
+          "$\\frac57$",
+          "$\\frac27$",
+          "$\\frac7{50}$",
+          "$\\frac12$"
+        ],
+        "answer": "B",
+        "solution": "Theo định nghĩa, $P(A\\mid B)=P(A\\cap B)/P(B)=0{,}2/0{,}7=2/7$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đọc giá trị cực đại từ bảng biến thiên",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.6",
+        "prompt": "Cho hàm số $y=f(x)$ liên tục trên $\\mathbb R$ có bảng biến thiên sau. Giá trị cực đại bằng bao nhiêu?\n\n![Bảng biến thiên của hàm số với các mốc âm 1 và 2](/assets/img/dropbox/md0107-bien-thien.png)",
+        "options": [
+          "$-2$",
+          "$2$",
+          "$-1$",
+          "$1$"
+        ],
+        "answer": "D",
+        "solution": "Tại $x=-1$, đạo hàm đổi dấu từ dương sang âm, nên hàm số đạt cực đại với giá trị $f(-1)=1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tìm công bội dương của cấp số nhân",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.7",
+        "prompt": "Cho cấp số nhân $(u_n)$ có mọi số hạng dương, $u_1=3$ và $u_3=75$. Tìm công bội.",
+        "options": [
+          "$5$",
+          "$-\\frac15$",
+          "$-5$",
+          "$\\frac15$"
+        ],
+        "answer": "A",
+        "solution": "Ta có $q^2=u_3/u_1=25$. Vì các số hạng dương nên $q>0$, do đó $q=5$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bất phương trình lôgarit cơ số 2",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.8",
+        "prompt": "Tìm tập nghiệm của $\\log_2 x>3$.",
+        "options": [
+          "$[9;+\\infty)$",
+          "$(8;+\\infty)$",
+          "$(-\\infty;8)$",
+          "$(0;8)$"
+        ],
+        "answer": "B",
+        "solution": "Cơ số $2>1$ nên $\\log_2 x>3$ tương đương $x>2^3=8$, tự thỏa điều kiện $x>0$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Viết phương trình mặt cầu từ tâm và bán kính",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.9",
+        "prompt": "Trong $Oxyz$, cho mặt cầu tâm $I(1;0;-3)$ và bán kính $\\sqrt{10}$. Tìm phương trình mặt cầu.",
+        "options": [
+          "$(x-1)^2+y^2+(z+3)^2=40$",
+          "$(x-1)^2+y^2+(z+3)^2=10$",
+          "$(x+1)^2+y^2+(z-3)^2=10$",
+          "$(x-1)^2+y^2+(z+3)^2=\\sqrt{10}$"
+        ],
+        "answer": "B",
+        "solution": "Thay tọa độ tâm và $R^2=10$ vào công thức phương trình mặt cầu."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải phương trình lượng giác với hàm tang",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.10",
+        "prompt": "Tìm tập nghiệm của $\\tan x=1$.",
+        "options": [
+          "$\\{\\frac\\pi2+2k\\pi:k\\in\\mathbb Z\\}$",
+          "$\\{\\frac\\pi4+k\\pi:k\\in\\mathbb Z\\}$",
+          "$\\{\\frac\\pi2+k\\pi:k\\in\\mathbb Z\\}$",
+          "$\\{\\frac\\pi4+2k\\pi:k\\in\\mathbb Z\\}$"
+        ],
+        "answer": "B",
+        "solution": "Ta có $\\tan(\\pi/4)=1$. Hàm tang có chu kỳ $\\pi$ và nhận giá trị $1$ đúng một lần mỗi khoảng liên tục dài $\\pi$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/integral-applications",
+        "skill": "Lập tích phân cho diện tích một miền phẳng",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.11",
+        "prompt": "Biểu thức nào bằng diện tích miền gạch chéo trong hình?\n\n![Miền gạch chéo giữa đồ thị y bằng 3 mũ x, đường y bằng 3 và đường x bằng 2](/assets/img/dropbox/md0107-dien-tich.png)",
+        "options": [
+          "$\\int_0^2(3^x-3)\\,dx$",
+          "$\\int_1^2(3-3^x)\\,dx$",
+          "$\\int_1^2(3^x-3)\\,dx$",
+          "$\\int_1^2 3^x\\,dx$"
+        ],
+        "answer": "C",
+        "solution": "Biên trên là $y=3^x$, biên dưới là $y=3$. Hai đồ thị gặp nhau tại $x=1$ và biên phải ở $x=2$, nên diện tích là $\\int_1^2(3^x-3)\\,dx$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đổi căn bậc bốn sang lũy thừa",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "I.12",
+        "prompt": "Cho $a>0$, $a\\ne1$. Biểu thức $\\sqrt[4]{a^{2/3}}$ bằng gì?",
+        "options": [
+          "$a^{3/8}$",
+          "$\\sqrt[3]{a^2}$",
+          "$a^{8/3}$",
+          "$a^{1/6}$"
+        ],
+        "answer": "D",
+        "solution": "Dùng quy tắc $(a^m)^n=a^{mn}$, tích hai số mũ là $(2/3)(1/4)=1/6$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Kiểm tra tập xác định, tiệm cận, đơn điệu và tâm đối xứng",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.1",
+        "prompt": "Cho $y=f(x)=\\frac{2x-3}{x+1}$.",
+        "options": [
+          "Tập xác định là $\\mathbb R\\setminus\\{-1\\}$.",
+          "Tiệm cận đứng là $x=2$.",
+          "Hàm đồng biến trên $(-\\infty;-1)$.",
+          "Tâm đối xứng của đồ thị nằm trên đường $x+2y-3=0$."
+        ],
+        "answer": "TFTT",
+        "solution": "Viết lại $f(x)=2-5/(x+1)$. Điểm loại khỏi tập xác định là $-1$, tiệm cận đứng $x=-1$ và tiệm cận ngang $y=2$. Đạo hàm $5/(x+1)^2>0$. Giao hai tiệm cận là tâm $(-1;2)$, thỏa mãn $-1+4-3=0$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/antiderivatives",
+        "skill": "Dùng lợi nhuận biên để tính lợi nhuận và mức tăng",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.2",
+        "prompt": "Tổng lợi nhuận $P(x)$ tính bằng triệu đồng khi bán $x\\ge0$ sản phẩm. Biết $P(0)=0$ và $P^{\\prime}(x)=-0{,}002x+4$.",
+        "options": [
+          "$P(x)=-0{,}001x^2+4x$.",
+          "Lợi nhuận khi bán 500 sản phẩm là 1750 triệu đồng.",
+          "Tăng số bán từ 500 lên 1000 làm lợi nhuận tăng 1255 triệu đồng.",
+          "Số nguyên $n>500$ nhỏ nhất để lợi nhuận tăng hơn 1050 triệu đồng khi số bán tăng từ 500 lên $n$ là $904$."
+        ],
+        "answer": "TTFF",
+        "solution": "Lấy nguyên hàm và dùng $P(0)=0$ được công thức ở ý đầu. Ta có $P(500)=1750$ và $P(1000)=3000$, mức tăng là $1250$. Điều kiện $P(n)>2800$ cho $2000-\\sqrt{1200000}<n<2000+\\sqrt{1200000}$. Cận dưới khoảng $904{,}55$, nên số nguyên nhỏ nhất là $905$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/total-probability-bayes",
+        "skill": "Tính xác suất và xác suất hậu nghiệm qua hai vòng kiểm tra",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.3",
+        "prompt": "Một trung tâm ước tính $10\\%$ bài viết về nhà có dùng AI. Vòng 1 quét tất cả bài, báo có AI với $80\\%$ bài thật sự dùng AI và báo nhầm với $15\\%$ bài tự viết. Vòng 2 chỉ kiểm tra bài bị vòng 1 báo có AI. Tại vòng 2, trợ giảng phát hiện mọi bài có dùng AI và đánh giá nhầm $5\\%$ bài tự viết. Nhãn cuối là có dùng AI nếu cả hai vòng đều báo như vậy.",
+        "options": [
+          "Xác suất bài bị vòng 1 báo có AI bằng $0{,}1$.",
+          "Trong số bài vòng 1 báo tự viết, xác suất bài thật sự dùng AI là $4/157$.",
+          "Xác suất bài mang nhãn cuối có dùng AI là $8{,}675\\%$.",
+          "Với điều kiện nhãn cuối là có dùng AI, xác suất bài thật sự tự viết là $27/347$."
+        ],
+        "answer": "FTTT",
+        "solution": "Xác suất vòng 1 báo có AI là $0{,}1\\cdot0{,}8+0{,}9\\cdot0{,}15=0{,}215$. Bayes cho xác suất có dùng AI khi không bị vòng 1 báo là $0{,}02/0{,}785=4/157$. Xác suất bị cả hai vòng báo là $0{,}08+0{,}135\\cdot0{,}05=0{,}08675$. Tỉ lệ bài tự viết trong tập đó là $0{,}00675/0{,}08675=27/347$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Tính quãng đường bằng phương trình mặt phẳng và khoảng cách",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.4",
+        "prompt": "Trong một mô hình tọa độ $Oxyz$ tính bằng mét, một thiết bị vận chuyển đi từ $O$ đến $A(10;20;100)$ rồi đi vuông góc đến điểm $B$ trên mặt phẳng $(P)$. Mặt phẳng $(P)$ vuông góc với $(Oxy)$ và đi qua $C(20;40;0)$, $D(50;0;0)$. \n\n![Đường đi gấp khúc từ O qua A đến B trên mặt tòa nhà](/assets/img/dropbox/md0107-duong-bay.png)",
+        "options": [
+          "Pháp tuyến của $(P)$ vuông góc với $CD$ và trục $Oz$.",
+          "Đường $AB$ có một vectơ chỉ phương là $(4;3;0)$.",
+          "Phương trình $(P)$ là $4x+3y+z-200=0$.",
+          "Tổng quãng đường $OA+AB$ làm tròn đến mét là 122 m."
+        ],
+        "answer": "TTFT",
+        "solution": "Mặt phẳng $(P)$ chứa hướng của $Oz$ và $CD$. Một pháp tuyến là $(4;3;0)$, cho $(P)\\colon4x+3y-200=0$. Vì $AB\\perp(P)$ nên vectơ này cũng chỉ phương cho $AB$. Ta có $OA=\\sqrt{10500}$ và $AB=|40+60-200|/5=20$, tổng khoảng $122{,}47$ m."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/antiderivatives",
+        "skill": "Tìm thời điểm đạt ngưỡng từ hàm nồng độ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.1",
+        "prompt": "Nồng độ $y(t)>0$ (mg/lít) của một chất trong mô hình xử lý nước thỏa $y^{\\prime}(t)=-ky(t)^2$ với $k>0$ và $t\\ge0$ tính bằng ngày. Biết $y(1)=2$, $y(3)=1$ và viết $y(t)=1/g(t)$. Theo mô hình, cần ít nhất bao nhiêu ngày để $y(t)\\le0{,}1$ mg/lít?",
+        "options": [],
+        "answer": "39",
+        "solution": "Từ $y=1/g$ suy ra $-g^{\\prime}/g^2=-k/g^2$, nên $g^{\\prime}=k$. Hai dữ kiện $g(1)=1/2$, $g(3)=1$ cho $g(t)=(t+1)/4$. Điều kiện $y(t)\\le0{,}1$ tương đương $g(t)\\ge10$, tức $t\\ge39$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Tối ưu hóa lợi nhuận theo công suất hai bộ phận",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.2",
+        "prompt": "Mỗi áo khoác cần 2 giờ cắt và 1 giờ may, lãi 500 nghìn đồng. Mỗi quần bò cần 1 giờ cắt và 2 giờ may, lãi 400 nghìn đồng. Bộ phận cắt có 5 người, bộ phận may có 4 người, mỗi người làm tối đa 8 giờ/ngày. Xưởng bán hết sản phẩm và số quần bò bán ra không vượt quá 1,5 lần số áo khoác. Hỏi lợi nhuận tối đa một ngày là bao nhiêu triệu đồng?",
+        "options": [],
+        "answer": "11.2",
+        "solution": "Gọi $x,y$ là số áo khoác và quần bò. Ta có $2x+y\\le40$, $x+2y\\le32$, $y\\le1{,}5x$. Lợi nhuận tính bằng nghìn đồng là $500x+400y=200(2x+y)+100(x+2y)\\le11200$. Chọn $(x;y)=(16;8)$ đạt cận và thỏa cả ba điều kiện."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/integral-applications",
+        "skill": "Tính thời gian từ thể tích khối tròn xoay",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.3",
+        "prompt": "Bầu trên của một đồng hồ có lòng là khối tròn xoay tạo bởi miền dưới $y=2\\sqrt x$ trên $0\\le x\\le9$ quay quanh $Ox$, đơn vị cm. Trục $Ox$ hướng lên từ cổ đồng hồ. Ban đầu bầu đầy chất lỏng. Chất lỏng chảy với lưu lượng thể tích không đổi và bầu trên hết sau 27 phút. Khi chiều cao chất lỏng còn 3 cm, đã trôi qua bao nhiêu phút?\n\n![Miền phẳng sinh khối tròn xoay và hình đồng hồ](/assets/img/dropbox/md0107-dong-ho.png)",
+        "options": [],
+        "answer": "24",
+        "solution": "Khi chiều cao là $h$, thể tích còn lại là $\\pi\\int_0^h(2\\sqrt x)^2\\,dx=2\\pi h^2$. Vì lưu lượng không đổi, thời gian đã trôi qua là $27(1-h^2/81)$. Với $h=3$ ta được $24$ phút."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tính xác suất thắng bằng truy hồi theo lượt chơi",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.4",
+        "prompt": "Trên bàn có 5 viên sỏi. Hộp có 5 thẻ số 1 và 5 thẻ số 2. Hải đi trước, Hải và Linh luân phiên rút ngẫu nhiên một thẻ không hoàn lại rồi lấy số sỏi ghi trên thẻ. Ai lấy đúng viên cuối thì thắng. Nếu số trên thẻ lớn hơn số sỏi còn lại thì người rút thua ngay. Xác suất Hải thắng là phân số tối giản $a/b$. Tính $a+b$.",
+        "options": [],
+        "answer": "209",
+        "solution": "Gọi $W(s,a,b)$ là xác suất người sắp rút thắng khi còn $s$ viên, $a$ thẻ số 1 và $b$ thẻ số 2. Mỗi nhánh có trọng số $a/(a+b)$ hoặc $b/(a+b)$. Nếu số rút vượt $s$ thì giá trị nhánh là $0$, nếu bằng $s$ thì là $1$, còn nếu nhỏ hơn thì là $1-W$ của trạng thái còn lại vì đối phương đi tiếp. Tính từ $s=1$ lên $s=5$ cho $W(5,5,5)=83/126$, nên $a+b=209$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm các số có ba chữ số giảm dần và so sánh theo đối xứng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.5",
+        "prompt": "Trang và Ly chọn ngẫu nhiên, độc lập, mỗi bạn ba chữ số khác nhau. Trang chọn từ $\\{1,\\ldots,9\\}$, Ly từ $\\{1,\\ldots,8\\}$. Mỗi bạn ghép ba chữ số thành một số có ba chữ số giảm dần từ trái sang phải. Tính xác suất số của Trang lớn hơn, làm tròn đến hàng phần trăm.",
+        "options": [],
+        "answer": "0.66",
+        "solution": "Trang có $\\binom93=84$ cách chọn, trong đó $\\binom82=28$ cách chứa $9$ và thắng chắc. Nếu Trang không có $9$, hai bạn cùng có $56$ khả năng. Trong $56^2$ cặp, có $56$ cặp bằng nhau và một nửa số cặp còn lại cho Trang thắng. Tổng xác suất là $(28\\cdot56+56\\cdot55/2)/(84\\cdot56)=37/56\\approx0{,}66$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính khoảng cách giữa hai đường chéo nhau bằng phép chiếu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.6",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình thoi cạnh $2$, $\\angle BAD=60^\\circ$. Gọi $O=AC\\cap BD$. Hình chiếu vuông góc của $S$ xuống đáy là trung điểm $H$ của $OB$, với $SH=\\sqrt3$. Tính khoảng cách giữa $SA$ và $BD$, làm tròn đến hàng phần trăm.",
+        "options": [],
+        "answer": "1.22",
+        "solution": "Đặt $O$ ở gốc, $BD$ là trục hoành và $AC$ là trục tung trong mặt phẳng đáy. Hai nửa đường chéo là $OB=1$, $OA=\\sqrt3$. Khi đó $S=(1/2;0;\\sqrt3)$, $A=(0;\\sqrt3;0)$. Chiếu song song $BD$ lên mặt phẳng $x=0$. Hình chiếu của $BD$ là $O$, hình chiếu của $SA$ là đường $y+z=\\sqrt3$. Vì có thể chọn điểm trên $BD$ cùng hoành độ với điểm gần nhất trên $SA$, khoảng cách là $\\sqrt3/\\sqrt2\\approx1{,}22$."
+      }
+    ]
   }
 ]
