@@ -7,6 +7,9 @@ const packageRels = 'http://schemas.openxmlformats.org/package/2006/relationship
 const drawing = 'http://schemas.openxmlformats.org/drawingml/2006/main';
 const xml = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
 const contentWidth = 10658; // A4 minus two 11 mm margins, in twips
+const wordBodyExcluded = '.lm-doc-brand,.qb-sheet-qr,.ws-qrbox';
+const wp = 'http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing';
+const pic = 'http://schemas.openxmlformats.org/drawingml/2006/picture';
 const escape = (value) => String(value).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\ufffe\uffff]/g, '')
   .replace(/[&<>"]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[char]);
 const tag = (node) => node.localName;
@@ -15,7 +18,7 @@ const blockSelector = 'address,article,aside,blockquote,dd,div,dl,dt,figcaption,
 
 function run(value, format = {}) {
   if (!value) return '';
-  const props = `${format.bold ? '<w:b/>' : ''}${format.italic ? '<w:i/>' : ''}${format.size ? `<w:sz w:val="${format.size}"/>` : ''}${format.underline ? '<w:u w:val="single"/>' : ''}${format.script ? `<w:vertAlign w:val="${format.script}"/>` : ''}`;
+  const props = `${format.font ? `<w:rFonts w:ascii="${format.font}" w:hAnsi="${format.font}"/>` : ''}${format.bold ? '<w:b/>' : ''}${format.italic ? '<w:i/>' : ''}${format.color ? `<w:color w:val="${format.color}"/>` : ''}${format.size ? `<w:sz w:val="${format.size}"/>` : ''}${format.underline ? '<w:u w:val="single"/>' : ''}${format.script ? `<w:vertAlign w:val="${format.script}"/>` : ''}`;
   return `<w:r>${props ? `<w:rPr>${props}</w:rPr>` : ''}<w:t xml:space="preserve">${escape(value)}</w:t></w:r>`;
 }
 
@@ -104,10 +107,8 @@ async function imageFile(node, proxy) {
   }
   const url = URL.createObjectURL(blob);
   try {
-    const logo = node.closest('.lm-doc-brand');
-    const qr = node.closest('.qb-sheet-qr, .ws-qrbox');
     const rect = node.getBoundingClientRect();
-    return await png(url, logo ? 112 : qr ? 160 : Math.min(rect.width || 450, 500), logo ? 45 : qr ? 160 : 246, Boolean(logo || qr));
+    return await png(url, Math.min(rect.width || 450, 500), 246);
   } finally { URL.revokeObjectURL(url); }
 }
 
@@ -209,7 +210,7 @@ function documentBody(sections, images) {
     });
   }
   function block(node, center = false) {
-    if (!node || node.matches('[hidden],script,style,template')) return '';
+    if (!node || node.matches('[hidden],script,style,template,' + wordBodyExcluded)) return '';
     const name = tag(node);
     if (node.matches('.lm-doc-page-count')) {
       const [before, after] = node.textContent.split(/\d+/);
@@ -219,7 +220,6 @@ function documentBody(sections, images) {
       return paragraph(inline(node, { underline: node.matches('.lm-doc-authority') }), { center: true });
     }
     if (node.matches('.lm-doc-ending')) return paragraph(run('—————— ' + node.textContent + ' ——————', { bold: true }), { center: true });
-    if (node.matches('.lm-doc-brand')) return groups(node, false);
     if (node.matches('.tq-part')) return paragraph(inlineContent(node, { bold: true }), { keep: true });
     if (node.matches('.tq-fields')) {
       const fields = document.createElement('div');
@@ -262,7 +262,7 @@ function documentBody(sections, images) {
     }
     if (node.matches('.ws-sa')) return paragraph(run('☐ ☐ ☐ ☐'));
     if (node.matches('p,figcaption,.katex-display') || images.has(node)) {
-      const figureOnly = images.has(node) && !node.closest('.lm-doc-brand') || node.matches('p') && node.childElementCount === 1 && images.has(node.firstElementChild) && !node.textContent.trim();
+      const figureOnly = images.has(node) || node.matches('p') && node.childElementCount === 1 && images.has(node.firstElementChild) && !node.textContent.trim();
       return paragraph(images.has(node) || node.matches('.katex-display') ? inline(node, {}) : inlineContent(node),
         { center: center || figureOnly || node.matches('.katex-display') });
     }
@@ -310,16 +310,56 @@ function styles(language, font) {
     ${heading('Title', 'Title', 34)}${heading('Heading1', 'heading 1', 28)}${heading('Heading2', 'heading 2', 24)}</w:styles>`;
 }
 
-function field(name) {
-  return `<w:fldSimple w:instr="${name}">${run('1', { size: 20 })}</w:fldSimple>`;
+function field(name, format = { size: 20 }) {
+  return `<w:fldSimple w:instr="${name}">${run('1', format)}</w:fldSimple>`;
 }
 
-function footer(code, language) {
+function wordSource(sections) {
+  const blocks = sections.flat();
+  const configured = blocks.map((block) => block.matches('[data-word-source-url]') ? block : block.querySelector('[data-word-source-url]')).find(Boolean);
+  const value = configured?.dataset.wordSourceUrl || document.querySelector('link[rel="canonical"]')?.href || location.pathname;
+  const url = new URL(value, 'https://lemonmath.com');
+  return url.origin === 'https://lemonmath.com' ? url.href : 'https://lemonmath.com/';
+}
+
+async function footerAssets(url, firstId) {
+  const { default: qrcode } = await import('./question-bank-qr.js');
+  const qrSize = Math.max(46, Math.round((qrcode.create(url).modules.size + 8) * 1.15));
+  const qrUrl = await qrcode.toDataURL(url, { margin: 4, scale: 5 });
+  const mark = document.querySelector('.topbar .brand-mark');
+  const logoSize = 33;
+  const markUrl = mark ? URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(mark)], { type: 'image/svg+xml' })) :
+    new URL('icons/icon-192.png', import.meta.url).href;
+  try {
+    const [logo, qr] = await Promise.all([png(markUrl, logoSize, logoSize, true), png(qrUrl, qrSize, qrSize, true)]);
+    return {
+      logo: { ...logo, id: firstId, alt: 'Lemonmath' },
+      qr: { ...qr, id: firstId + 1, alt: 'QR – Lemonmath' },
+      qrWidth: qrSize * 15,
+      bottomMargin: Math.max(1000, qrSize * 15 + 490)
+    };
+  } finally { if (mark) URL.revokeObjectURL(markUrl); }
+}
+
+function footer(code, language, url, { logo, qr, qrWidth }) {
   const vi = language === 'vi';
-  const small = { size: 20 };
-  const text = run(vi ? 'Trang ' : 'Page ', small) + field('PAGE') + run(vi ? '/' : ' of ', small) + field('SECTIONPAGES');
-  const suffix = code ? run((vi ? ' - Mã đề thi ' : ' - Test code ') + code, small) : '';
-  return `${xml}<w:ftr xmlns:w="${word}">${paragraph(text + suffix, { right: true })}</w:ftr>`;
+  const small = { font: 'Arial', size: 17, color: '595959' };
+  const link = (content) => `<w:hyperlink r:id="rIdSource">${content}</w:hyperlink>`;
+  const urlText = url.slice('https://'.length);
+  const label = urlText.length <= 46 ? urlText : vi ? 'Mở trên Lemonmath' : 'Open on Lemonmath';
+  const main = run('lemonmath.com', { ...small, bold: true, size: 22, color: '202124' }) +
+    run(vi ? '  ·  Tải tài liệu, đáp án, lời giải: ' : '  ·  Resources, answers and solutions: ', small) +
+    link(run(label, { ...small, bold: true, color: '125631' }));
+  const motto = run(vi ? 'Học với lòng hăng say và niềm phấn khởi' : 'Learn maths with curiosity and enthusiasm', small);
+  const numbers = run(vi ? 'Trang ' : 'Page ', small) + field('PAGE', small) + run('/', small) + field('SECTIONPAGES', small);
+  const testCode = code ? run((vi ? 'Mã đề ' : 'Test code ') + code, small) : '';
+  const widths = [630, contentWidth - 630 - 1320 - qrWidth, 1320, qrWidth];
+  const p = (content, right = false) => `<w:p><w:pPr><w:spacing w:before="0" w:after="0"/>${right ? '<w:jc w:val="right"/>' : ''}</w:pPr>${content}</w:p>`;
+  const cell = (content, index) => `<w:tc><w:tcPr><w:tcW w:w="${widths[index]}" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>${content}</w:tc>`;
+  const cells = [p(picture(logo)), p(main) + p(motto), p(numbers, true) + (testCode ? p(testCode, true) : ''), p(link(picture(qr)), true)];
+  return `${xml}<w:ftr xmlns:w="${word}" xmlns:r="${officeRels}" xmlns:a="${drawing}" xmlns:wp="${wp}" xmlns:pic="${pic}"><w:tbl>
+    <w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/><w:tblBorders><w:top w:val="single" w:sz="4" w:color="CCCCCC"/></w:tblBorders><w:tblLayout w:type="fixed"/><w:tblCellMar><w:top w:w="44" w:type="dxa"/><w:left w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar></w:tblPr>
+    <w:tblGrid>${widths.map((width) => `<w:gridCol w:w="${width}"/>`).join('')}</w:tblGrid><w:tr>${cells.map(cell).join('')}</w:tr></w:tbl></w:ftr>`;
 }
 
 export async function makeDocx(sections, { language = document.documentElement.lang, imageProxy, exam = false } = {}) {
@@ -327,29 +367,32 @@ export async function makeDocx(sections, { language = document.documentElement.l
   const imageSelector = 'img,svg:not(.katex svg):not(svg svg)';
   const figures = [...new Set(sections.flat().flatMap((block) => [
     ...(block.matches(imageSelector) ? [block] : []), ...block.querySelectorAll(imageSelector)
-  ]))];
+  ]))].filter((node) => !node.closest(wordBodyExcluded));
+  const url = wordSource(sections);
   const images = new Map();
   const media = {};
   const relationships = [];
-  const imageCache = new Map();
   // Work in batches to keep results usable on phones with many figures.
   for (let start = 0; start < figures.length; start += 6) {
     await Promise.all(figures.slice(start, start + 6).map(async (node, index) => {
       const id = start + index + 1;
-      const key = tag(node) === 'img' && node.closest('.lm-doc-brand') ? node.src : node;
-      if (!imageCache.has(key)) imageCache.set(key, imageFile(node, imageProxy));
-      const file = await imageCache.get(key);
+      const file = await imageFile(node, imageProxy);
       images.set(node, { ...file, id, alt: node.getAttribute('alt') || node.getAttribute('aria-label') || '' });
       media[`word/media/image${id}.png`] = file.bytes;
       relationships.push(`<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`);
     }));
   }
+  const brand = await footerAssets(url, figures.length + 1);
+  const footerImages = [brand.logo, brand.qr];
+  for (const image of footerImages) media[`word/media/image${image.id}.png`] = image.bytes;
+  const footerRels = `<Relationships xmlns="${packageRels}"><Relationship Id="rIdSource" Type="${officeRels}/hyperlink" Target="${escape(url)}" TargetMode="External"/>${footerImages.map(({ id }) => `<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`).join('')}</Relationships>`;
   const footers = documentBody(sections, images).map((body, index) => {
     const n = index + 1;
     const code = sections[index].find((node) => node.hasAttribute('data-exam-code'))?.getAttribute('data-exam-code');
-    media[`word/footer${n}.xml`] = strToU8(footer(code, language));
+    media[`word/footer${n}.xml`] = strToU8(footer(code, language, url, brand));
+    media[`word/_rels/footer${n}.xml.rels`] = strToU8(footerRels);
     relationships.push(`<Relationship Id="rIdFooter${n}" Type="${officeRels}/footer" Target="footer${n}.xml"/>`);
-    const props = `<w:sectPr><w:footerReference w:type="default" r:id="rIdFooter${n}"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="567" w:right="624" w:bottom="737" w:left="624" w:header="320" w:footer="340" w:gutter="0"/><w:pgNumType w:start="1"/></w:sectPr>`;
+    const props = `<w:sectPr><w:footerReference w:type="default" r:id="rIdFooter${n}"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="454" w:right="624" w:bottom="${brand.bottomMargin}" w:left="624" w:header="0" w:footer="270" w:gutter="0"/><w:pgNumType w:start="1"/></w:sectPr>`;
     return { body: body + (n === sections.length ? props : `<w:p><w:pPr>${props}</w:pPr></w:p>`), type: `<Override PartName="/word/footer${n}.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>` };
   });
   const fonts = await fontsReady;

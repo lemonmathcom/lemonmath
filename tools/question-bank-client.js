@@ -1566,6 +1566,7 @@
     image.style.width = Math.max(36, image.naturalWidth / qrScale * 0.46) + 'mm';
     const figure = document.createElement('figure');
     figure.className = 'qb-sheet-qr';
+    figure.dataset.wordSourceUrl = qr.url;
     const caption = document.createElement('figcaption');
     if (hash === studentHash) {
       const link = document.createElement('a');
