@@ -8944,5 +8944,147 @@
         "solution": "Ban đầu có $3+4=7$ chiếc. Sau khi ăn 2 chiếc, còn $7-2=5$ chiếc."
       }
     ]
+  },
+  {
+    "ma": "qbhsgb",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2014-2015",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2014–2015",
+    "nguon": "Đề số 9 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu trang PDF 19 và lời giải 69–72. Thời lượng 180 phút là gợi ý. Câu 9.3 dùng cận n+1 theo lời giải gốc để sửa ký hiệu m+1 chưa định nghĩa ở đề in. Câu 9.4, 9.5 và 9.6a được chuyển dạng. Câu 9.2 dùng nghiệm đã kiểm tra và câu 9.7 ghi đủ điều kiện dấu bằng.",
+    "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/asymptotes",
+        "skill": "Tính diện tích tam giác tạo bởi tiếp tuyến và hai tiệm cận",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "9.1",
+        "prompt": "Đồ thị $y=(mx-1)/(x+m)$ có hai tiệm cận cắt nhau tại $I$. Tiếp tuyến tại điểm $M$ bất kỳ trên đồ thị cắt hai tiệm cận tại $A,B$. Tìm tất cả $m$ để tam giác $IAB$ có diện tích $2015$.",
+        "options": [],
+        "answer": "$m=\\pm\\sqrt{2013/2}$.",
+        "solution": "Đặt $X=x+m$, $Y=y-m$, $k=m^2+1$. Khi đó $Y=-k/X$ và hai trục mới là hai tiệm cận. Tại hoành độ $X=t\\ne0$ tiếp tuyến có phương trình $Y=kX/t^2-2k/t$. Các đoạn chắn có độ dài $2|t|$ và $2k/|t|$. Diện tích bằng $2k$, nên $m^2=2013/2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tách căn bậc bốn thành hai thừa số rồi giải phương trình",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "9.2",
+        "prompt": "Giải phương trình $2\\sqrt{3^x-2}+\\sqrt[4]{9^x-4}=\\sqrt{3^x+2}$.",
+        "options": [],
+        "answer": "$x=\\log_3(34/15)$.",
+        "solution": "Điều kiện $3^x\\ge2$. Đặt $u=\\sqrt[4]{3^x-2}$ và $v=\\sqrt[4]{3^x+2}$. Phương trình thành $2u^2+uv=v^2$, tức $(u+v)(2u-v)=0$. Vì $v>0$ nên $v=2u$. Nâng lên lũy thừa bậc bốn cho $3^x+2=16(3^x-2)$, suy ra $3^x=34/15$. Giá trị này thỏa điều kiện và mọi bước đều tương đương trên miền đã xét."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng tính đối xứng của hệ số nhị thức và xác định số hạng thứ ba",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "9.3",
+        "prompt": "Cho $n\\in\\mathbb N$ thỏa $\\sum_{k=n+1}^{2n+1}\\binom{2n+1}{k}=2^{20}$. Với $x>0$, tìm $x$ để số hạng thứ ba trong khai triển $\\left(\\sqrt[4]{x^{\\log_2 x-3}}+\\sqrt{2^{-x\\log_2(x/8)}}\\right)^n$ bằng $45$.",
+        "options": [],
+        "answer": "$x\\in\\{2,4,8\\}$.",
+        "solution": "Ghép các hệ số đối xứng của $(1+1)^{2n+1}$ cho tổng đã nêu bằng $2^{2n}$, nên $n=10$. Số hạng thứ ba bằng $\\binom{10}{2}x^{2(\\log_2 x-3)}2^{-x\\log_2(x/8)}$. Lấy logarit cơ số 2 sau khi chia cho $45$ được $(\\log_2 x-3)(2\\log_2 x-x)=0$. Thừa số đầu cho $x=8$. Hàm $2\\log_2 x-x$ có đạo hàm đổi dấu đúng một lần, nên có nhiều nhất hai nghiệm, là $2$ và $4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Đổi biến đối xứng để tính tích phân chứa căn của sin và cos",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "9.4",
+        "prompt": "Tính $I=\\int_0^{\\pi/2}\\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x}+\\sqrt{\\cos x}}\\,dx$.",
+        "options": [
+          "$\\pi/8$",
+          "$\\pi/6$",
+          "$\\pi/4$",
+          "$\\pi/2$"
+        ],
+        "answer": "C",
+        "solution": "Đổi $x=\\pi/2-t$ để hoán đổi sin và cos. Hai biểu thức của $I$ có tổng các hàm dưới dấu tích phân bằng $1$, nên $2I=\\pi/2$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/definite-integrals",
+        "skill": "Dùng tích phân từng phần để tìm hệ thức truy hồi",
+        "levels": [
+          "NB",
+          "TH",
+          "VD",
+          "TH"
+        ],
+        "sourceNumber": "9.5",
+        "prompt": "Với số nguyên $n\\ge0$, đặt $I_n=\\int_0^{\\pi/2}\\sin^n x\\,dx$. Xét các mệnh đề sau.",
+        "options": [
+          "$I_1=1$.",
+          "$I_2=\\pi/2$.",
+          "$(n+2)I_{n+2}=(n+1)I_n$ với mọi $n\\ge0$.",
+          "$I_3=1/3$."
+        ],
+        "answer": "TFTF",
+        "solution": "Ta có $I_0=\\pi/2$, $I_1=1$. Tích phân từng phần với $u=\\sin^{n+1}x$ và $dv=\\sin x\\,dx$ cho $I_{n+2}=(n+1)(I_n-I_{n+2})$ vì số hạng biên bằng $0$. Suy ra $I_{n+2}=(n+1)I_n/(n+2)$ và $I_3=2/3$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính thể tích tứ diện với tam giác đáy cân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "9.6a",
+        "prompt": "Cho hai tia chéo nhau $Ax,By$ có đoạn vuông góc chung $AB=3a$. Lấy $M\\in Ax\\setminus\\{A\\}$ và $N\\in By\\setminus\\{B\\}$ sao cho $AM+BN=MN$. Tia $Az$ song song và cùng chiều với $By$. Gọi $P$ là hình chiếu của $N$ trên $Az$, $O$ là trung điểm $AB$ và $H$ là hình chiếu của $O$ trên $MN$. Tính $V_{ABMP}$ khi $AM=a$ và $MN=5a$. Để hệ số dưới dạng $c\\sqrt7$, tức $V_{ABMP}=c\\sqrt7a^3$. Nhập $c$.\n\n![Hai tia chéo nhau, đoạn vuông góc chung AB và các điểm trên hình gốc](/assets/img/dropbox/qb-2014-2015-hai-tia-cheo-nhau.png)",
+        "options": [],
+        "answer": "0.75",
+        "solution": "Ta có $BN=4a$ và $ABNP$ là hình chữ nhật. Vì $NP\\perp(AMP)$, tam giác $MPN$ vuông tại $P$, nên $MP=4a=AP$. Đường cao từ $P$ xuống $AM$ bằng $\\sqrt{(4a)^2-(a/2)^2}=3a\\sqrt7/2$. Vì $AB\\perp(AMP)$, thể tích bằng $\\frac13(3a)\\cdot\\frac12a\\cdot\\frac{3a\\sqrt7}{2}=\\frac34a^3\\sqrt7$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Xác định mặt phẳng cố định và bán kính của quỹ tích",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "9.6b",
+        "prompt": "Cho hai tia chéo nhau $Ax,By$ có đoạn vuông góc chung $AB=3a$. Lấy $M\\in Ax\\setminus\\{A\\}$ và $N\\in By\\setminus\\{B\\}$ sao cho $AM+BN=MN$. Tia $Az$ song song và cùng chiều với $By$. Gọi $P$ là hình chiếu của $N$ trên $Az$, $O$ là trung điểm $AB$ và $H$ là hình chiếu của $O$ trên $MN$. Chứng minh $H$ nằm trên một đường tròn cố định.\n\n![Hai tia chéo nhau, đoạn vuông góc chung AB và các điểm trên hình gốc](/assets/img/dropbox/qb-2014-2015-hai-tia-cheo-nhau.png)",
+        "options": [],
+        "answer": "$H$ thuộc đường tròn tâm $O$, bán kính $3a/2$, trong mặt phẳng qua $AB$ và song song với $\\mathbf u+\\mathbf v$.",
+        "solution": "Đặt $m=AM$, $n=BN$. Gọi $\\mathbf u,\\mathbf v$ là các vectơ đơn vị theo $Ax,By$ và $\\alpha$ là góc giữa chúng. Đặt $\\mathbf w=\\overrightarrow{AB}$. Từ $MN^2=(m+n)^2$ và $\\mathbf w\\perp\\mathbf u,\\mathbf v$ suy ra $2mn(1+\\cos\\alpha)=9a^2$. Ta có $\\overrightarrow{MN}=\\mathbf w+n\\mathbf v-m\\mathbf u$ và $\\overrightarrow{MO}=\\frac12\\mathbf w-m\\mathbf u$. Tích vô hướng $\\overrightarrow{MO}\\cdot\\overrightarrow{MN}=9a^2/2+m^2-mn\\cos\\alpha=m(m+n)$, nên $MH=m$. Tam giác $MHO$ vuông cho $OH^2=OM^2-m^2=9a^2/4$. Mặt khác $\\overrightarrow{AH}=\\frac{m}{m+n}\\mathbf w+\\frac{mn}{m+n}(\\mathbf u+\\mathbf v)$. Hai phương này cố định và độc lập, nên $H$ thuộc đường tròn đã nêu."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Dùng tích hỗn tạp và điều kiện khoảng cách để chứng minh thể tích bất biến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "9.6c",
+        "prompt": "Cho hai tia chéo nhau $Ax,By$ có đoạn vuông góc chung $AB=3a$. Lấy $M\\in Ax\\setminus\\{A\\}$ và $N\\in By\\setminus\\{B\\}$ sao cho $AM+BN=MN$. Tia $Az$ song song và cùng chiều với $By$. Gọi $P$ là hình chiếu của $N$ trên $Az$, $O$ là trung điểm $AB$ và $H$ là hình chiếu của $O$ trên $MN$. Chứng minh thể tích $ABMN$ không đổi khi $M,N$ di động.",
+        "options": [],
+        "answer": "$V_{ABMN}=\\frac{9a^3\\sin\\alpha}{4(1+\\cos\\alpha)}$, với $\\alpha=\\angle xAz$ cố định.",
+        "solution": "Đặt $m=AM$, $n=BN$. Gọi $\\mathbf u,\\mathbf v$ là các vectơ đơn vị theo $Ax,By$ và $\\alpha$ là góc giữa chúng. Đặt $\\mathbf w=\\overrightarrow{AB}$. Từ $MN^2=(m+n)^2$ và $\\mathbf w\\perp\\mathbf u,\\mathbf v$ suy ra $2mn(1+\\cos\\alpha)=9a^2$. Từ công thức tích hỗn tạp, $V_{ABMN}=\\frac16|\\mathbf w\\cdot(m\\mathbf u\\times n\\mathbf v)|=\\frac12amn\\sin\\alpha$. Thay giá trị không đổi của $mn$ vào cho kết quả."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tối ưu tổng bình phương từ hằng đẳng thức tổng lập phương",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "9.7",
+        "prompt": "Cho $a,b,c\\in\\mathbb R$ thỏa $a^3+b^3+c^3-1=3abc$. Tìm giá trị nhỏ nhất của $P=a^2+b^2+c^2$ và mô tả trường hợp đạt dấu bằng.",
+        "options": [],
+        "answer": "Giá trị nhỏ nhất bằng $1$, đạt khi $a+b+c=1$ và $a^2+b^2+c^2=1$.",
+        "solution": "Đặt $s=a+b+c$. Hằng đẳng thức tổng lập phương cho $1=s(P-ab-bc-ca)$. Thừa số thứ hai là nửa tổng ba bình phương hiệu, nên $s>0$. Từ $s^2=P+2(ab+bc+ca)$ suy ra $P=(s^2+2/s)/3\\ge1$ theo AM–GM cho $s^2,1/s,1/s$. Dấu bằng đúng khi $s=1$. Khi đó điều kiện gốc tương đương $P=1$. Chẳng hạn $(1,0,0)$ và $(2/3,2/3,-1/3)$ đều đạt giá trị nhỏ nhất."
+      }
+    ]
   }
 ]
