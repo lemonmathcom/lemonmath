@@ -59,14 +59,26 @@
     return { ...shared, grade, topic, kind, level, count, max, cols, nice, lang };
   }
 
+  function markQuestion(key, answers) {
+    if (answers.every((value) => !value)) return 'blank';
+    if (answers.some((value) => !value)) return 'incomplete';
+    return answers.join('') === key ? 'correct' : 'incorrect';
+  }
+
   function show(panel, sheet, vi, bankPage) {
     const d = panel.ownerDocument, esc = root.LMT.esc;
     const T = vi ? {
       version: 'Mã đề', question: 'Câu', answer: 'Đáp số', working: 'Bài làm của em',
-      check: 'Xem đáp án', T: 'Đúng', F: 'Sai', explain: 'Lời giải', source: 'Nguồn'
+      check: 'Xem đáp án', T: 'Đúng', F: 'Sai', explain: 'Lời giải', source: 'Nguồn',
+      submit: 'Nộp bài', retry: 'Làm lại trắc nghiệm', score: 'Điểm trắc nghiệm',
+      correct: 'Đúng', incorrect: 'Sai', blank: 'Bỏ trống', incomplete: 'Chưa trả lời đủ các ý',
+      correctCount: (right, total) => 'Đúng ' + right + '/' + total + ' câu trắc nghiệm.'
     } : {
       version: 'Version', question: 'Question', answer: 'Your answer', working: 'Your working',
-      check: 'Show answer', T: 'True', F: 'False', explain: 'Worked solution', source: 'Source'
+      check: 'Show answer', T: 'True', F: 'False', explain: 'Worked solution', source: 'Source',
+      submit: 'Submit', retry: 'Retry quiz', score: 'Quiz score',
+      correct: 'Correct', incorrect: 'Incorrect', blank: 'Unanswered', incomplete: 'Some statements unanswered',
+      correctCount: (right, total) => right + ' of ' + total + ' quiz questions correct.'
     };
     panel.innerHTML = '<header><h2 id="ws-study-title" tabindex="-1">' + esc(sheet.title) + '</h2><p>' + esc(sheet.subtitle) + '</p></header>';
     const picker = d.createElement('label');
@@ -79,15 +91,16 @@
     function question(item, version, part, number) {
       const id = 'ws-study-' + version + '-' + part + '-' + number;
       const label = T.question + ' ' + number;
+      const gradable = Boolean(item.key);
       let fields;
       if (item.kind === 'mc') {
         fields = '<div class="mpb-choices">' + item.options.map((html, i) =>
-          '<label class="mpb-choice"><input type="radio" name="' + id + '"><b>' + 'ABCD'[i] +
+          '<label class="mpb-choice"><input type="radio" name="' + id + '" value="' + 'ABCD'[i] + '"><b>' + 'ABCD'[i] +
           '.</b><span class="mpb-option">' + html + '</span></label>').join('') + '</div>';
       } else if (item.kind === 'tf') {
         fields = '<div class="mpb-choices">' + item.options.map((html, i) =>
           '<fieldset class="mpb-fields"><legend>' + 'abcd'[i] + ') ' + html + '</legend><div class="mpb-binary">' +
-          ['T', 'F'].map((value) => '<label class="mpb-choice"><input type="radio" name="' + id + '-' + i + '"> ' +
+          ['T', 'F'].map((value) => '<label class="mpb-choice"><input type="radio" name="' + id + '-' + i + '" value="' + value + '"> ' +
             esc(T[value]) + '</label>').join('') + '</div></fieldset>').join('') + '</div>';
       } else if (item.kind === 'tl') {
         fields = '<label class="ws-f">' + esc(T.working) + '<textarea rows="3" spellcheck="false"></textarea></label>';
@@ -96,9 +109,69 @@
       }
       const solution = item.solution && item.solution !== item.answer ? '<h4>' + esc(T.explain) + '</h4>' + item.solution : '';
       const source = item.source ? '<p class="tl-help">' + esc(T.source) + ' · ' + esc(item.source) + '</p>' : '';
-      return '<section class="ws-study-question mpb-content" aria-labelledby="' + id + '"><p id="' + id + '"><b>' + esc(label) + '</b></p>' +
-        item.body + fields + '<details class="ws-study-answer"><summary>' + esc(T.check) + '</summary><div>' +
+      return '<section class="ws-study-question mpb-content" aria-labelledby="' + id + '"><p id="' + id + '"><b>' + esc(label) + '</b>' +
+        (gradable ? ' <span class="ws-study-mark" hidden></span>' : '') + '</p>' +
+        item.body + fields + '<details class="ws-study-answer"' + (gradable ? ' hidden' : '') + '><summary>' + esc(T.check) + '</summary><div>' +
         item.answer + solution + '</div></details>' + source + '</section>';
+    }
+
+    function addGrading(page, items) {
+      const rows = Array.from(page.querySelectorAll('.ws-study-question')).flatMap((section, index) => {
+        const key = items[index].key;
+        if (!key) return [];
+        const groups = new Map();
+        for (const radio of section.querySelectorAll('input[type=radio]')) {
+          if (!groups.has(radio.name)) groups.set(radio.name, []);
+          groups.get(radio.name).push(radio);
+        }
+        return [{ key, groups: [...groups.values()], mark: section.querySelector('.ws-study-mark'), answer: section.querySelector('details.ws-study-answer') }];
+      });
+      if (!rows.length) return;
+
+      const result = d.createElement('div');
+      result.className = 'ws-study-result';
+      result.hidden = true;
+      result.tabIndex = -1;
+      result.setAttribute('role', 'status');
+      page.prepend(result);
+      const button = d.createElement('button');
+      button.type = 'button';
+      button.className = 'btn ws-study-submit';
+      button.textContent = T.submit;
+      page.append(button);
+      const format = new Intl.NumberFormat(vi ? 'vi' : 'en', { maximumFractionDigits: 2 });
+
+      button.onclick = () => {
+        const submitting = result.hidden;
+        let correct = 0;
+        for (const row of rows) {
+          if (submitting) {
+            const status = markQuestion(row.key, row.groups.map((group) => group.find((radio) => radio.checked)?.value || ''));
+            if (status === 'correct') correct++;
+            row.mark.textContent = T[status];
+            row.mark.dataset.result = status;
+          } else {
+            row.mark.textContent = '';
+            delete row.mark.dataset.result;
+          }
+          row.mark.hidden = row.answer.hidden = !submitting;
+          row.answer.open = false;
+          for (const radio of row.groups.flat()) {
+            radio.disabled = submitting;
+            if (!submitting) radio.checked = false;
+          }
+        }
+        result.hidden = !submitting;
+        button.textContent = submitting ? T.retry : T.submit;
+        if (submitting) {
+          result.innerHTML = '<p class="mpb-score">' + esc(T.score) + ' <strong>' + format.format(10 * correct / rows.length) +
+            ' / 10</strong></p><p>' + esc(T.correctCount(correct, rows.length)) + '</p>';
+          result.focus();
+        } else {
+          result.textContent = '';
+          rows[0].groups[0][0].focus();
+        }
+      };
     }
 
     function open(index) {
@@ -106,7 +179,8 @@
       if (pages[index]) return;
       const page = d.createElement('div');
       page.lang = sheet.language;
-      page.innerHTML = sheet.versions[index].parts.map((part, i) => (part.title ? '<h3>' + esc(part.title) + '</h3>' : '') +
+      const parts = sheet.versions[index].parts;
+      page.innerHTML = parts.map((part, i) => (part.title ? '<h3>' + esc(part.title) + '</h3>' : '') +
         (part.instructions ? '<p>' + esc(part.instructions) + '</p>' : '') +
         part.questions.map((item, j) => question(item, index, i, j + 1)).join('')).join('');
       if (bankPage) page.querySelectorAll('img[src], a[href]').forEach((node) => {
@@ -121,6 +195,7 @@
           // Leave the TeX readable if a formula cannot be rendered.
         }
       });
+      addGrading(page, parts.flatMap((part) => part.questions));
       panel.append(page);
       pages[index] = page;
     }
@@ -129,7 +204,7 @@
     open(0);
   }
 
-  const api = { fingerprint, questionId, makeHash, readHash, show };
+  const api = { fingerprint, questionId, makeHash, readHash, markQuestion, show };
   if (typeof module === 'object' && module.exports) module.exports = api;
   else root.LMWorksheetUse = api;
 })(typeof window === 'undefined' ? null : window);
