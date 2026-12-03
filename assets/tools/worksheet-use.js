@@ -73,6 +73,9 @@
       submit: 'Nộp bài', retry: 'Làm lại trắc nghiệm', score: 'Điểm trắc nghiệm',
       retryWrong: 'Làm lại các câu sai', practice: 'Luyện lại các câu sai', practiceScore: 'Điểm luyện lại', back: 'Về kết quả cả phiếu',
       correct: 'Đúng', incorrect: 'Sai', blank: 'Bỏ trống', incomplete: 'Chưa trả lời đủ các ý',
+      practiceCount: (fixed, incorrect) => 'Đã sửa đúng ' + fixed + ' câu · Còn sai ' + incorrect + ' câu',
+      unfinishedCount: (count) => 'Chưa hoàn thành ' + count + ' câu',
+      practiceComplete: 'Em đã sửa đúng hết các câu trong lượt này!',
       correctCount: (right, total) => 'Đúng ' + right + '/' + total + ' câu trắc nghiệm.'
     } : {
       version: 'Version', question: 'Question', answer: 'Your answer', working: 'Your working',
@@ -80,6 +83,9 @@
       submit: 'Submit', retry: 'Retry quiz', score: 'Quiz score',
       retryWrong: 'Retry incorrect questions', practice: 'Practise incorrect questions', practiceScore: 'Practice score', back: 'Back to full results',
       correct: 'Correct', incorrect: 'Incorrect', blank: 'Unanswered', incomplete: 'Some statements unanswered',
+      practiceCount: (fixed, incorrect) => fixed + (fixed === 1 ? ' question' : ' questions') + ' corrected · ' + incorrect + ' still incorrect',
+      unfinishedCount: (count) => count + (count === 1 ? ' unfinished question' : ' unfinished questions'),
+      practiceComplete: 'You corrected every question in this round!',
       correctCount: (right, total) => right + ' of ' + total + ' quiz questions correct.'
     };
     panel.innerHTML = '<header><h2 id="ws-study-title" tabindex="-1">' + esc(sheet.title) + '</h2><p>' + esc(sheet.subtitle) + '</p></header>';
@@ -201,8 +207,14 @@
             radio.disabled = true;
           }));
         }
+        const unfinished = attempt.length - correct - wrong.length;
+        const count = practice ? T.practiceCount(correct, wrong.length) : T.correctCount(correct, attempt.length);
         result.innerHTML = '<p class="mpb-score">' + esc(practice ? T.practiceScore : T.score) + ' <strong>' +
-          format.format(10 * correct / attempt.length) + ' / 10</strong></p><p>' + esc(T.correctCount(correct, attempt.length)) + '</p>';
+          format.format(10 * correct / attempt.length) + ' / 10</strong></p><p>' + esc(count) + '</p>';
+        if (practice && unfinished) result.insertAdjacentHTML('beforeend', '<p>' + esc(T.unfinishedCount(unfinished)) + '</p>');
+        if (practice && correct === attempt.length) {
+          result.insertAdjacentHTML('beforeend', '<p><strong>' + esc(T.practiceComplete) + '</strong></p>');
+        }
         heading.hidden = true;
         back.hidden = !practice;
         retryWrong.hidden = !wrong.length;
