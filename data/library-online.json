@@ -11048,5 +11048,157 @@
         "solution": "Cộng số bánh và số táo được $2+2=4$ món."
       }
     ]
+  },
+  {
+    "ma": "mthree",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "dem-va-tinh-trong-pham-vi-3-qua-tranh",
+    "tieu_de": "Phiếu Toán 1 · Đếm và tính trong phạm vi 3 qua tranh",
+    "nguon": "Biên tập từ My Three Book của Jane Belk Moncure, Scholastic. Đối chiếu các trang PDF 9–11, 13–14, 16–17 và 26–28. Bài ngôi nhà chuyển sang đúng sai và bài ghế thêm yêu cầu ghép theo kích thước.",
+    "sourcePath": "Tiểu học/Book 03.pdf",
+    "questions": [
+      {
+        "type": "tf",
+        "lesson": "g1/numbers-0-to-5",
+        "skill": "Xác định thứ tự từ trái sang phải",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "NB"
+        ],
+        "sourceNumber": "trang 9–11 và 28",
+        "prompt": "Bạn nhỏ xếp nhà rơm, nhà gỗ và nhà gạch theo thứ tự trong tranh. Đếm vị trí từ trái sang phải rồi xét từng nhận định.\n\n![Ba ngôi nhà xếp thành một hàng](/assets/img/dropbox/book03-ba-ngoi-nha.png)",
+        "options": [
+          "Nhà rơm đứng thứ nhất.",
+          "Nhà gạch đứng thứ hai.",
+          "Nhà gỗ đứng thứ ba.",
+          "Có 3 ngôi nhà."
+        ],
+        "answer": "TFFT",
+        "solution": "Từ trái sang phải, nhà rơm đứng thứ nhất, nhà gỗ đứng thứ hai và nhà gạch đứng thứ ba."
+      },
+      {
+        "type": "tl",
+        "lesson": "g1/numbers-0-to-5",
+        "skill": "Ghép mỗi ghế với một bạn theo kích thước",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 13–14",
+        "prompt": "Có một gấu nhỏ, một gấu vừa và một gấu lớn. Bạn nhỏ tìm thấy một ghế nhỏ, một ghế vừa và một ghế lớn. Hãy ghép mỗi bạn gấu với một ghế có kích thước phù hợp rồi cho biết còn thừa ghế nào không.",
+        "options": [],
+        "answer": "Gấu nhỏ ngồi ghế nhỏ, gấu vừa ngồi ghế vừa, gấu lớn ngồi ghế lớn. Không thừa ghế.",
+        "solution": "Ghép theo từng kích thước. Sau ba lượt ghép, cả 3 ghế đều đã được dùng và mỗi bạn gấu có đúng một ghế."
+      },
+      {
+        "type": "mc",
+        "lesson": "g1/addition-within-10",
+        "skill": "Tìm tổng khi có hai con đến thêm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 16–17",
+        "prompt": "Lúc đầu bạn nhỏ gặp 1 con dê. Sau đó có thêm 2 con dê. Lúc này bạn nhỏ thấy tất cả bao nhiêu con dê?\n\n![Đàn dê sau khi hai con đến thêm](/assets/img/dropbox/book03-dan-de.png)",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": "C",
+        "solution": "Lấy $1+2=3$. Quan sát hình cũng đếm được 3 con dê."
+      },
+      {
+        "type": "sa",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Tìm số miếng bánh còn lại",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 26–27",
+        "prompt": "Chiếc bánh được cắt thành 3 miếng. Bạn nhỏ ăn 2 miếng. Hỏi còn lại bao nhiêu miếng bánh?",
+        "options": [],
+        "answer": "1",
+        "solution": "Tính $3-2=1$. Hình ở trang kế tiếp cho thấy còn một miếng trên đĩa."
+      }
+    ]
+  },
+  {
+    "ma": "mtwobk",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "dem-theo-cap-qua-tranh",
+    "tieu_de": "Phiếu Toán 1 · Đếm theo cặp qua tranh",
+    "nguon": "Biên tập từ My Two Book của Jane Belk Moncure, Scholastic. Đối chiếu trang PDF 9–23. Bài gà được chuyển sang đúng sai, bài ếch thêm yêu cầu viết phép trừ và giải thích số không.",
+    "sourcePath": "Tiểu học/Book 02.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g1/numbers-0-to-5",
+        "skill": "Đếm riêng nhóm bướm trong tranh",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "trang 9–11",
+        "prompt": "Quan sát tranh. Có bao nhiêu con bướm đang bay đi?\n\n![Bướm bay ở góc phải bức tranh](/assets/img/dropbox/book02-buom.png)",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": "B",
+        "solution": "Trong tranh có 2 con bướm màu vàng. Hai con chim ở dưới đất thuộc nhóm khác."
+      },
+      {
+        "type": "tf",
+        "lesson": "g1/addition-within-10",
+        "skill": "So sánh hai nhóm gà rồi tìm tổng",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "trang 12–15",
+        "prompt": "Quan sát gà mẹ và gà con trong tranh. Xét các nhận định sau.\n\n![Gà mẹ và gà con ở hai hàng](/assets/img/dropbox/book02-ga.png)",
+        "options": [
+          "Có 2 gà con.",
+          "Có 1 gà mẹ.",
+          "Có tất cả 4 con gà.",
+          "Gà con nhiều hơn gà mẹ."
+        ],
+        "answer": "TFTF",
+        "solution": "Mỗi hàng có một gà mẹ và một gà con. Có 2 gà mẹ và 2 gà con. Hai nhóm bằng nhau và có tổng cộng $2+2=4$ con."
+      },
+      {
+        "type": "sa",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Tìm số cừu mẹ chưa được tìm thấy",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 16–19",
+        "prompt": "Hai cừu con đang tìm hai cừu mẹ khác nhau. Bạn nhỏ tìm được một cừu mẹ. Còn bao nhiêu cừu mẹ chưa được tìm thấy?",
+        "options": [],
+        "answer": "1",
+        "solution": "Lấy $2-1=1$. Trang tiếp theo cho thấy bạn tìm được cừu mẹ còn lại."
+      },
+      {
+        "type": "tl",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Nhận biết số không khi tất cả rời khỏi nhóm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 20–23",
+        "prompt": "Hai nòng nọc trong bát đã lớn thành hai con ếch. Cả hai con ếch đều nhảy ra khỏi bát. Viết phép tính rồi giải thích vì sao trong bát không còn con ếch nào.",
+        "options": [],
+        "answer": "Trong bát còn 0 con ếch.",
+        "solution": "Có 2 con ếch, cả 2 đều nhảy ra. Phép tính $2-2=0$ cho biết không còn con nào trong bát."
+      }
+    ]
   }
 ]
