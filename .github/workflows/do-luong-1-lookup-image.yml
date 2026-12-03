@@ -1,47 +1,63 @@
-name: Locate Lemonmath exam lookup deployment
+name: Publish the Do Luong 1 lookup diagram
 
 on:
   push:
     branches: [fix/do-luong-1-lookup-image]
+    paths:
+      - .github/workflows/do-luong-1-lookup-image.yml
+      - site/exam-lookup-image/wrangler.jsonc
+      - assets/question-bank-figures/7hxgmw-mien-nghiem.png
 
-permissions: {}
+permissions:
+  contents: read
+
+concurrency:
+  group: do-luong-1-lookup-image
+  cancel-in-progress: false
+
+env:
+  IMAGE_PATH: /d/assets/hinh/7hxgmw/mien-nghiem.png
+  SOURCE_PNG: assets/question-bank-figures/7hxgmw-mien-nghiem.png
 
 jobs:
-  inspect:
+  publish:
     runs-on: ubuntu-latest
-    env:
-      TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
-      - name: Locate the service for /d
-        shell: bash
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Prepare the one-image asset directory
+        run: install -D -m 0644 "$SOURCE_PNG" "site/exam-lookup-image/dist$IMAGE_PATH"
+      - name: Publish the exact image path
+        working-directory: api
+        env:
+          CF_TOKEN_RAW: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT_RAW: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          set -euo pipefail
-          token=$(printf %s "$TOKEN" | tr -d "[:space:]\\\"'")
-          account=$(printf %s "$ACCOUNT" | tr -d "[:space:]\\\"'")
-          test -n "$token" && test -n "$account"
-          echo "::add-mask::$token"
-          echo "::add-mask::$account"
-          api() {
-            curl --silent --show-error --max-time 20 \
-              -H "Authorization: Bearer $token" "https://api.cloudflare.com/client/v4$1"
-          }
-          errors() { jq -r '.errors[]? | "\(.code) \(.message)"'; }
-          zone=$(api '/zones?name=lemonmath.com' | jq -r '.result[0].id // empty')
-          if [ -z "$zone" ]; then
-            echo 'Zone lookup unavailable'
-          else
-            echo '::add-mask::'$zone
-            routes=$(api "/zones/$zone/workers/routes")
-            echo "$routes" | errors
-            echo "$routes" | jq -r '.result[]? | select(.pattern | test("lemonmath\\.com/([*]|d)")) | "\(.pattern) -> \(.script)"'
-            redirects=$(api "/zones/$zone/rulesets/phases/http_request_dynamic_redirect/entrypoint")
-            echo "Single Redirects phase available: $(echo "$redirects" | jq -r '.success')"
-            echo "$redirects" | errors
-          fi
-          scripts=$(api "/accounts/$account/workers/scripts")
-          echo "$scripts" | errors
-          echo "$scripts" | jq -r '.result[]? | (.id // .name) | select(test("lemonmath|kho|qr"))'
-          pages=$(api "/accounts/$account/pages/projects")
-          echo "$pages" | errors
-          echo "$pages" | jq -r '.result[]? | .name | select(test("lemonmath|kho|qr"))'
+          export CLOUDFLARE_API_TOKEN=$(printf %s "$CF_TOKEN_RAW" | tr -d "[:space:]\\"'")
+          export CLOUDFLARE_ACCOUNT_ID=$(printf %s "$CF_ACCOUNT_RAW" | tr -d "[:space:]\\"'")
+          test -n "$CLOUDFLARE_API_TOKEN" && test -n "$CLOUDFLARE_ACCOUNT_ID"
+          echo "::add-mask::$CLOUDFLARE_API_TOKEN"
+          echo "::add-mask::$CLOUDFLARE_ACCOUNT_ID"
+          npm ci --no-audit --no-fund --silent
+          npx --no-install wrangler deploy --config ../site/exam-lookup-image/wrangler.jsonc
+      - name: Verify the public page and the corrected PNG
+        run: |
+          url="https://lemonmath.com$IMAGE_PATH"
+          actual="$RUNNER_TEMP/do-luong-1-diagram.png"
+          curl --fail --silent --show-error --max-time 15 \
+            'https://lemonmath.com/d/7hxgmw' -o "$RUNNER_TEMP/do-luong-1.html"
+          grep -Fq "src=\"$IMAGE_PATH\"" "$RUNNER_TEMP/do-luong-1.html"
+          for attempt in {1..10}; do
+            if curl --fail --silent --show-error --max-time 15 -H 'Cache-Control: no-cache' "$url" -o "$actual" \
+              && cmp --silent "$SOURCE_PNG" "$actual" \
+              && curl --fail --silent --show-error --max-time 15 "$url?check=$GITHUB_SHA" -o "$actual" \
+              && cmp --silent "$SOURCE_PNG" "$actual"; then
+              echo 'The public lookup image matches the original exam diagram.'
+              exit 0
+            fi
+            sleep 5
+          done
+          echo '::error::The lookup page is not yet serving the corrected PNG.'
+          exit 1
