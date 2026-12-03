@@ -8658,5 +8658,139 @@
         "solution": "Có $9-5=4$ quả còn nguyên. Có thể kiểm tra lại bằng cách đếm các quả chưa nổ trong hình."
       }
     ]
+  },
+  {
+    "ma": "qbhsga",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2015-2016",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2015–2016",
+    "nguon": "Đề số 8 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu đề ở trang PDF 18 và lời giải trang 65–68. Thời lượng luyện tập gợi ý 180 phút. Câu 8.1 sửa giá trị nhỏ nhất thành 4. Câu 8.3 nêu giả thiết các hiệp độc lập. Câu 8.5a nêu riêng trường hợp thiết diện tam giác khi x bằng 0.",
+    "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/asymptotes",
+        "skill": "Tối ưu tổng khoảng cách đến hai đường tiệm cận",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "8.1",
+        "prompt": "Trên đồ thị $y=(x-3)/(x+1)$, tìm các điểm $M$ có tổng khoảng cách đến hai đường tiệm cận nhỏ nhất.",
+        "options": [],
+        "answer": "$M=(1;-1)$ hoặc $M=(-3;3)$. Tổng khoảng cách nhỏ nhất bằng $4$.",
+        "solution": "Hai đường tiệm cận là $x=-1$ và $y=1$. Viết $y=1-4/(x+1)$ rồi đặt $t=|x+1|>0$. Tổng khoảng cách là $t+4/t\\ge4$ theo AM–GM. Dấu bằng đúng khi $t=2$, tức $x=1$ hoặc $x=-3$. Tính tung độ cho hai điểm đã nêu."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng tính đơn điệu hai lần để giải hệ ghép căn và hàm mũ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "8.2",
+        "prompt": "Giải hệ $\\begin{cases}x+\\sqrt{x^2-2x+2}=3^{y-1}+1,\\\\ y+\\sqrt{y^2-2y+2}=3^{x-1}+1.\\end{cases}$",
+        "options": [],
+        "answer": "$(x;y)=(1;1)$.",
+        "solution": "Trừ hai phương trình được $F(x)=F(y)$ với $F(t)=t+\\sqrt{(t-1)^2+1}+3^{t-1}$. Hàm tăng nghiêm ngặt vì $F^{\\prime}(t)=1+(t-1)/\\sqrt{(t-1)^2+1}+3^{t-1}\\ln 3>0$. Suy ra $x=y$. Đặt $u=x-1$, phương trình còn lại là $\\ln(u+\\sqrt{u^2+1})-u\\ln 3=0$. Vế trái có đạo hàm $1/\\sqrt{1+u^2}-\\ln3<0$ và bằng $0$ tại $u=0$. Do đó chỉ có $x=y=1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm các cách thắng một trận kết thúc khi đủ ba hiệp thắng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "8.3",
+        "prompt": "Hai đội A và B chơi tối đa năm hiệp bóng chuyền, đội nào thắng trước ba hiệp thì thắng trận. Giả sử kết quả các hiệp độc lập, xác suất đội A thắng mỗi hiệp là $0{,}4$ và không có hòa. Xác suất A thắng trận là bao nhiêu?",
+        "options": [
+          "$\\frac8{125}$",
+          "$\\frac{992}{3125}$",
+          "$\\frac{112}{625}$",
+          "$\\frac25$"
+        ],
+        "answer": "B",
+        "solution": "Đặt $p=2/5$, $q=3/5$. Nếu A thắng ở hiệp cuối thứ $3$, $4$ hoặc $5$, thì trước hiệp cuối A đã thắng đúng hai hiệp. Ba xác suất lần lượt là $p^3$, $\\binom32p^3q$ và $\\binom42p^3q^2$. Cộng lại được $992/3125$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/definite-integrals",
+        "skill": "Dùng phép đổi biến đối xứng để chứng minh một hệ thức tích phân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "8.4a",
+        "prompt": "Cho $f$ liên tục trên $[-\\pi;\\pi]$. Chứng minh $\\int_0^\\pi x f(\\sin x)\\,dx=\\frac{\\pi}{2}\\int_0^\\pi f(\\sin x)\\,dx$.",
+        "options": [],
+        "answer": "Hệ thức đúng với mọi hàm liên tục đã cho.",
+        "solution": "Gọi vế trái là $J$. Đặt $x=\\pi-t$ và dùng $\\sin(\\pi-t)=\\sin t$ cho $J=\\int_0^\\pi(\\pi-t)f(\\sin t)\\,dt$. Cộng với biểu thức ban đầu cho $2J=\\pi\\int_0^\\pi f(\\sin t)\\,dt$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/definite-integrals",
+        "skill": "Kết hợp đổi biến đối xứng với phân tích phân thức để tính tích phân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "8.4b",
+        "prompt": "Tính $I=\\int_0^\\pi\\frac{x\\sin x}{\\sin^2x+3}\\,dx$.",
+        "options": [],
+        "answer": "$\\frac\\pi4\\ln3$.",
+        "solution": "Đổi $x\\mapsto\\pi-x$ và cộng hai biểu thức của $I$ được $I=(\\pi/2)\\int_0^\\pi\\sin x/(4-\\cos^2x)\\,dx$. Với $u=\\cos x$, tích phân còn lại là $\\int_{-1}^1 (4-u^2)^{-1}\\,du$. Một nguyên hàm là $\\frac14\\ln((2+u)/(2-u))$. Thế hai cận được $\\frac12\\ln3$, rồi nhân $\\pi/2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tìm thiết diện lăng trụ từ các giao điểm với cạnh",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "8.5a",
+        "prompt": "Cho lăng trụ đứng $ABC.A^{\\prime}B^{\\prime}C^{\\prime}$ có đáy vuông cân tại $A$, $AB=a$ và $AA^{\\prime}=a\\sqrt2$. Lấy $M\\in AB$ sao cho $MB=x$, $0\\le x<a$. Mặt phẳng $(P)$ qua $M$ và vuông góc với $B^{\\prime}C$. Xác định thiết diện của lăng trụ với $(P)$, kể cả khi $x=0$.\n\n![Lăng trụ đứng với thiết diện MNLE và điểm phụ F](/assets/img/dropbox/qb-2015-2016-lang-tru.png)",
+        "options": [],
+        "answer": "Với $0<x<a$, thiết diện là tứ giác $MNLE$ với $N\\in AA^{\\prime}$, $L\\in CC^{\\prime}$, $E\\in BC$. Với $x=0$, $E=M=B$, thiết diện là tam giác $BNL$.",
+        "solution": "Lấy ba trục tọa độ từ $A$ theo $AB,AC,AA^{\\prime}$, kí hiệu $(u;v;w)$. Mặt phẳng $(P)$ có phương trình $u-v+\\sqrt2w=a-x$. Thế vào phương trình từng cạnh được $N=(0;0;(a-x)/\\sqrt2)$, $L=(0;a;(2a-x)/\\sqrt2)$ và $E=(a-x/2;x/2;0)$. Giao với đáy dưới và ba mặt bên cho đường bao gồm các đoạn $MN,NL,LE,EM$ với $x>0$. Tại $x=0$, $E=M=B$ nên cạnh $EM$ co thành một điểm."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tối ưu diện tích thiết diện bằng phép chiếu vuông góc xuống đáy",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "8.5b",
+        "prompt": "Cho lăng trụ đứng $ABC.A^{\\prime}B^{\\prime}C^{\\prime}$ có đáy vuông cân tại $A$, $AB=a$ và $AA^{\\prime}=a\\sqrt2$. Lấy $M\\in AB$ sao cho $MB=x$, $0\\le x<a$. Mặt phẳng $(P)$ qua $M$ và vuông góc với $B^{\\prime}C$. Tìm $x$ để diện tích thiết diện lớn nhất.",
+        "options": [],
+        "answer": "$x=0$ và diện tích lớn nhất là $a^2/\\sqrt2$.",
+        "solution": "Lấy ba trục tọa độ từ $A$ theo $AB,AC,AA^{\\prime}$, kí hiệu $(u;v;w)$. Mặt phẳng $(P)$ có phương trình $u-v+\\sqrt2w=a-x$. Pháp tuyến của $(P)$ là $(1;-1;\\sqrt2)$ nên góc giữa $(P)$ và đáy bằng $45^\\circ$. Hình chiếu của thiết diện xuống đáy là phần còn lại của tam giác $ABC$ sau khi bỏ tam giác $BME$, với $E=(a-x/2;x/2;0)$. Tam giác đó có diện tích $x^2/4$, nên diện tích thiết diện là $\\sqrt2(a^2/2-x^2/4)$. Biểu thức lớn nhất khi $x=0$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Dùng hiệu hai tứ diện để tính thể tích phần lăng trụ dưới thiết diện",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "8.5c",
+        "prompt": "Cho lăng trụ đứng $ABC.A^{\\prime}B^{\\prime}C^{\\prime}$ có đáy vuông cân tại $A$, $AB=a$ và $AA^{\\prime}=a\\sqrt2$. Lấy $M\\in AB$ sao cho $MB=x$, $0\\le x<a$. Mặt phẳng $(P)$ qua $M$ và vuông góc với $B^{\\prime}C$. Tính thể tích phần chứa $A,C$ theo $a,x$ và tìm $M$ để thể tích này lớn nhất.\n\n![Lăng trụ đứng với thiết diện MNLE và điểm phụ F](/assets/img/dropbox/qb-2015-2016-lang-tru.png)",
+        "options": [],
+        "answer": "$V=\\frac{\\sqrt2}{24}[(2a-x)^3-2(a-x)^3]$, lớn nhất bằng $\\frac{a^3\\sqrt2}{4}$ khi $M=B$.",
+        "solution": "Lấy ba trục tọa độ từ $A$ theo $AB,AC,AA^{\\prime}$, kí hiệu $(u;v;w)$. Mặt phẳng $(P)$ có phương trình $u-v+\\sqrt2w=a-x$. Gọi $F$ là giao điểm của đường thẳng $u-v=a-x$ trong đáy với đường thẳng $AC$, có tọa độ $(0;-(a-x);0)$. Hai tứ diện $L.FEC$ và $N.FAM$ có các đáy ở mặt phẳng đáy và các mặt trên cùng thuộc $(P)$. Hiệu của chúng là phần cần tính. Tam giác $FEC$ vuông cân tại $E$ với $EF=EC=(2a-x)/\\sqrt2$, và $LC=(2a-x)/\\sqrt2$. Tam giác $FAM$ vuông cân tại $A$ với $AF=AM=a-x$ và $AN=(a-x)/\\sqrt2$. Áp dụng công thức thể tích tứ diện cho biểu thức đã nêu. Đạo hàm theo $x$ là $\\frac{\\sqrt2}{8}(x^2-2a^2)<0$ trên $[0;a)$, nên thể tích lớn nhất tại $x=0$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Đưa bất đẳng thức đối xứng về hàm một biến tăng trên đoạn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "8.6",
+        "prompt": "Cho $a,b,c>0$, $a+b+c=3$. Chứng minh $\\frac2{3+ab+bc+ca}+\\frac{\\sqrt{abc}}6+\\sqrt[3]{\\frac{abc}{(1+a)(1+b)(1+c)}}\\le1$.",
+        "options": [],
+        "answer": "Bất đẳng thức đúng, với dấu bằng khi $a=b=c=1$.",
+        "solution": "Từ $(ab+bc+ca)^2\\ge3abc(a+b+c)$ suy ra $ab+bc+ca\\ge3\\sqrt{abc}$. Đặt $t=(abc)^{1/6}\\in(0;1]$. AM–GM cho $a+b+c\\ge3t^2$ và $ab+bc+ca\\ge3t^4$, nên $(1+a)(1+b)(1+c)\\ge(1+t^2)^3$. Vế trái vì thế không vượt $F(t)=2/[3(1+t^3)]+t^3/6+t^2/(1+t^2)$. Ta có $F^{\\prime}(t)=2t(1-t)(1-t^5)/[(1+t^3)^2(1+t^2)^2]+t^2/2>0$ trên $(0;1]$. Do đó $F(t)\\le F(1)=1$. Dấu bằng buộc $t=1$, tức $a=b=c=1$."
+      }
+    ]
   }
 ]
