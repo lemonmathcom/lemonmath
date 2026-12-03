@@ -69,13 +69,13 @@
     const d = panel.ownerDocument, esc = root.LMT.esc;
     const T = vi ? {
       version: 'Mã đề', question: 'Câu', answer: 'Đáp số', working: 'Bài làm của em',
-      check: 'Xem đáp án', T: 'Đúng', F: 'Sai', explain: 'Lời giải', source: 'Nguồn',
+      check: 'Xem đáp án', rightAnswer: 'Đáp án đúng', T: 'Đúng', F: 'Sai', explain: 'Lời giải', source: 'Nguồn',
       submit: 'Nộp bài', retry: 'Làm lại trắc nghiệm', score: 'Điểm trắc nghiệm',
       correct: 'Đúng', incorrect: 'Sai', blank: 'Bỏ trống', incomplete: 'Chưa trả lời đủ các ý',
       correctCount: (right, total) => 'Đúng ' + right + '/' + total + ' câu trắc nghiệm.'
     } : {
       version: 'Version', question: 'Question', answer: 'Your answer', working: 'Your working',
-      check: 'Show answer', T: 'True', F: 'False', explain: 'Worked solution', source: 'Source',
+      check: 'Show answer', rightAnswer: 'Correct answer', T: 'True', F: 'False', explain: 'Worked solution', source: 'Source',
       submit: 'Submit', retry: 'Retry quiz', score: 'Quiz score',
       correct: 'Correct', incorrect: 'Incorrect', blank: 'Unanswered', incomplete: 'Some statements unanswered',
       correctCount: (right, total) => right + ' of ' + total + ' quiz questions correct.'
@@ -109,10 +109,11 @@
       }
       const solution = item.solution && item.solution !== item.answer ? '<h4>' + esc(T.explain) + '</h4>' + item.solution : '';
       const source = item.source ? '<p class="tl-help">' + esc(T.source) + ' · ' + esc(item.source) + '</p>' : '';
+      const answer = gradable ? '<p><b>' + esc(T.rightAnswer) + '</b> · <span>' + item.answer + '</span></p>' : item.answer;
       return '<section class="ws-study-question mpb-content" aria-labelledby="' + id + '"><p id="' + id + '"><b>' + esc(label) + '</b>' +
         (gradable ? ' <span class="ws-study-mark" hidden></span>' : '') + '</p>' +
         item.body + fields + '<details class="ws-study-answer"' + (gradable ? ' hidden' : '') + '><summary>' + esc(T.check) + '</summary><div>' +
-        item.answer + solution + '</div></details>' + source + '</section>';
+        answer + solution + '</div></details>' + source + '</section>';
     }
 
     function addGrading(page, items) {
@@ -150,12 +151,13 @@
             if (status === 'correct') correct++;
             row.mark.textContent = T[status];
             row.mark.dataset.result = status;
+            row.answer.open = status === 'incorrect';
           } else {
             row.mark.textContent = '';
             delete row.mark.dataset.result;
+            row.answer.open = false;
           }
           row.mark.hidden = row.answer.hidden = !submitting;
-          row.answer.open = false;
           for (const radio of row.groups.flat()) {
             radio.disabled = submitting;
             if (!submitting) radio.checked = false;
