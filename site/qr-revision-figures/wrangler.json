@@ -1,0 +1,74 @@
+{
+  "name": "lemonmath-qr-revision-figures",
+  "main": "./worker.mjs",
+  "compatibility_date": "2026-11-26",
+  "workers_dev": false,
+  "preview_urls": false,
+  "services": [
+    {
+      "binding": "ARCHIVE",
+      "service": "lemonmath-qr"
+    }
+  ],
+  "assets": {
+    "directory": "./assets"
+  },
+  "routes": [
+    {
+      "pattern": "https://lemonmath.com/d/assets/hinh/on-tap-goc/*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/3qztsc*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/4q7qfu*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/b7zkgx*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/j47aet*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/nfdi54*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/wl7iag*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/4atuzh*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/4ld3pc*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/gmambr*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/iur6rf*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/qk3lo5*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/wi534s*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/zejdiq*",
+      "zone_name": "lemonmath.com"
+    }
+  ]
+}

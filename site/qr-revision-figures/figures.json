@@ -1,0 +1,1219 @@
+{
+  "pages": {
+    "3qztsc": {
+      "questions": {
+        "cau-2": {
+          "kind": "worksheet",
+          "add": [
+            {
+              "page": 1,
+              "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/phieu-bai-tap/2025-2026/3qztsc/Toan-06_on-cuoi-HK1_2025-2026_de.pdf",
+              "alt": "Đèn gắn tường có khung gồm bốn mặt hình thang cân.",
+              "crop": [
+                450,
+                219,
+                529,
+                345
+              ],
+              "path": "/d/assets/hinh/on-tap-goc/3qztsc/den-khung-hinh-thang.png",
+              "width": 126,
+              "height": 200,
+              "sha256": "bc180f5bc3c58dddff1e45cdc95bd652261ac9d9e6f2739adfe6054d7d179dfb"
+            }
+          ]
+        },
+        "cau-3": {
+          "kind": "worksheet",
+          "add": [
+            {
+              "page": 1,
+              "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/phieu-bai-tap/2025-2026/3qztsc/Toan-06_on-cuoi-HK1_2025-2026_de.pdf",
+              "alt": "Biểu đồ tranh số bàn thắng của Nhất, Việt và Nam; mỗi quả bóng biểu thị 2 bàn thắng.",
+              "crop": [
+                92,
+                435,
+                464,
+                530
+              ],
+              "path": "/d/assets/hinh/on-tap-goc/3qztsc/bieu-do-tranh-ban-thang.png",
+              "width": 540,
+              "height": 138,
+              "sha256": "9f7747714a7d7373b50d18ac677fa4465ae21a7acaca878d0a45ffc458cd670c"
+            }
+          ]
+        }
+      }
+    },
+    "4q7qfu": {
+      "questions": {
+        "cau-7": {
+          "kind": "worksheet",
+          "add": [
+            {
+              "page": 2,
+              "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-11/phieu-bai-tap/2025-2026/4q7qfu/Toan-11_on-cuoi-HK1_2025-2026_de.pdf",
+              "alt": "Dãy hình vuông nội tiếp nối các trung điểm của hình trước.",
+              "crop": [
+                215,
+                263,
+                413,
+                443
+              ],
+              "path": "/d/assets/hinh/on-tap-goc/4q7qfu/day-hinh-vuong.png",
+              "width": 317,
+              "height": 288,
+              "sha256": "1f619a5e46d0967992ea196732bd45f4dbfee2d3b6e656872fb89e29eeb14597"
+            }
+          ]
+        }
+      }
+    },
+    "b7zkgx": {
+      "questions": {
+        "cau-4": {
+          "kind": "worksheet",
+          "add": [
+            {
+              "page": 1,
+              "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-08/phieu-bai-tap/2025-2026/b7zkgx/Toan-08_on-cuoi-HK1_2025-2026_de.pdf",
+              "alt": "Hình chóp tứ giác đều S.ABCD với các điểm E và H.",
+              "crop": [
+                396,
+                387,
+                550,
+                516
+              ],
+              "path": "/d/assets/hinh/on-tap-goc/b7zkgx/khoi-be-tong.png",
+              "width": 246,
+              "height": 206,
+              "sha256": "7e9e630daede2a637ab9c0821ef7abd5fc9b4f71d967286b327665008e65144d"
+            }
+          ]
+        },
+        "cau-6": {
+          "kind": "worksheet",
+          "add": [
+            {
+              "page": 2,
+              "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-08/phieu-bai-tap/2025-2026/b7zkgx/Toan-08_on-cuoi-HK1_2025-2026_de.pdf",
+              "alt": "Tam giác ABC và các điểm D, E, F, H, K.",
+              "crop": [
+                72,
+                168,
+                213,
+                247
+              ],
+              "path": "/d/assets/hinh/on-tap-goc/b7zkgx/hinh-hoc-tam-giac.png",
+              "width": 226,
+              "height": 127,
+              "sha256": "a8c332ebf5d5cfca04094be500ebbf4e9409c10a1f14bfca82449dfc848baba7"
+            }
+          ]
+        }
+      }
+    },
+    "j47aet": {
+      "questions": {
+        "cau-6": {
+          "kind": "worksheet",
+          "add": [
+            {
+              "page": 2,
+              "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-07/phieu-bai-tap/2025-2026/j47aet/Toan-07_on-cuoi-HK1_2025-2026_de.pdf",
+              "alt": "Quyển lịch để bàn và sơ đồ lăng trụ đứng tam giác, ghi kích thước 6 cm, 9 cm, 20 cm.",
+              "crop": [
+                139,
+                123,
+                495,
+                225
+              ],
+              "path": "/d/assets/hinh/on-tap-goc/j47aet/lich-de-ban.png",
+              "width": 540,
+              "height": 155,
+              "sha256": "c0aeb6b6de837f925d4c3c7723049287d809e2b1df05a1a2f6bfe1dcba226f4c"
+            }
+          ]
+        }
+      }
+    },
+    "nfdi54": {
+      "questions": {
+        "cau-4": {
+          "kind": "worksheet",
+          "add": [
+            {
+              "page": 1,
+              "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-09/phieu-bai-tap/2025-2026/nfdi54/Toan-09_on-cuoi-HK1_2025-2026_de.pdf",
+              "alt": "Tuabin gió trục ngang và tuabin gió trục đứng.",
+              "crop": [
+                346,
+                407,
+                514,
+                567
+              ],
+              "path": "/d/assets/hinh/on-tap-goc/nfdi54/tuabin-gio.png",
+              "width": 269,
+              "height": 256,
+              "sha256": "5c78f24143eabee7bd71626c470e68d1edd0a21bc929314f1adb1f85715d5763"
+            }
+          ]
+        },
+        "cau-6": {
+          "kind": "worksheet",
+          "add": [
+            {
+              "page": 2,
+              "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-09/phieu-bai-tap/2025-2026/nfdi54/Toan-09_on-cuoi-HK1_2025-2026_de.pdf",
+              "alt": "Hình minh họa học sinh đeo kính dùng máy tính.",
+              "crop": [
+                412,
+                429,
+                544,
+                557
+              ],
+              "path": "/d/assets/hinh/on-tap-goc/nfdi54/can-thi-hoc-duong.png",
+              "width": 211,
+              "height": 204,
+              "sha256": "7855d509520eb024a52de28558405ecd02e889e53c2da45a66fde97c3768baaf"
+            }
+          ]
+        }
+      }
+    },
+    "wl7iag": {
+      "questions": {
+        "cau-2": {
+          "kind": "worksheet",
+          "add": [
+            {
+              "page": 1,
+              "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-12/phieu-bai-tap/2025-2026/wl7iag/Toan-12_on-cuoi-HK1_2025-2026_de.pdf",
+              "alt": "Ba máy bay không người lái tại các điểm A, B và C.",
+              "crop": [
+                214,
+                301,
+                380,
+                397
+              ],
+              "path": "/d/assets/hinh/on-tap-goc/wl7iag/ba-drone.png",
+              "width": 266,
+              "height": 154,
+              "sha256": "2e6944f2ca6303007b0024b18ceecff03d9715f827ae6f111bc05995606f5db8"
+            }
+          ]
+        },
+        "cau-7": {
+          "kind": "worksheet",
+          "add": [
+            {
+              "page": 2,
+              "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-12/phieu-bai-tap/2025-2026/wl7iag/Toan-12_on-cuoi-HK1_2025-2026_de.pdf",
+              "alt": "Khung cánh cổng hình chữ nhật, phía trên có nửa đường tròn đường kính AB.",
+              "crop": [
+                250,
+                365,
+                366,
+                494
+              ],
+              "path": "/d/assets/hinh/on-tap-goc/wl7iag/khung-canh-cong.png",
+              "width": 186,
+              "height": 207,
+              "sha256": "b21932eb410ffad4b821f7b3f2c06c822f08601f937dbfcc8bd5453924da5fa4"
+            }
+          ]
+        },
+        "cau-8": {
+          "kind": "worksheet",
+          "add": [
+            {
+              "page": 2,
+              "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-12/phieu-bai-tap/2025-2026/wl7iag/Toan-12_on-cuoi-HK1_2025-2026_de.pdf",
+              "alt": "Hình hộp chữ nhật ABCD.EFGH trong hệ trục tọa độ Oxyz.",
+              "crop": [
+                208,
+                586,
+                414,
+                709
+              ],
+              "path": "/d/assets/hinh/on-tap-goc/wl7iag/hinh-hop-toa-do.png",
+              "width": 330,
+              "height": 198,
+              "sha256": "3484d7f3ebc54a4b9d8db0c96d05e8d6f645066de32b9f209620864223c17a81"
+            }
+          ]
+        }
+      }
+    },
+    "4atuzh": {
+      "questions": {},
+      "catalog": {
+        "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-12/de-cuong/2025-2026/4atuzh/lemonmath_L12_de-cuong_2025-2026_truong-thpt-bac-thang-long-ha-noi_de.pdf",
+        "images": [
+          {
+            "page": 3,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-12/de-cuong/2025-2026/4atuzh/lemonmath_L12_de-cuong_2025-2026_truong-thpt-bac-thang-long-ha-noi_de.pdf",
+            "alt": "Trang 3 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4atuzh/trang-03.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "7ff243b6c187a0aa2d97efc5071523e747fe7339a495af60c90426b82cb44e9f"
+          },
+          {
+            "page": 4,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-12/de-cuong/2025-2026/4atuzh/lemonmath_L12_de-cuong_2025-2026_truong-thpt-bac-thang-long-ha-noi_de.pdf",
+            "alt": "Trang 4 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4atuzh/trang-04.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "942b0ff24bfc600f6f9bc680c5da1adb26b06b7526c3c5b8872ced4ad5d1806f"
+          },
+          {
+            "page": 9,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-12/de-cuong/2025-2026/4atuzh/lemonmath_L12_de-cuong_2025-2026_truong-thpt-bac-thang-long-ha-noi_de.pdf",
+            "alt": "Trang 9 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4atuzh/trang-09.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "291d94c23bea7241836a7ce8c413b7393db95ffb4321da6f3c3dda11236588fd"
+          },
+          {
+            "page": 10,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-12/de-cuong/2025-2026/4atuzh/lemonmath_L12_de-cuong_2025-2026_truong-thpt-bac-thang-long-ha-noi_de.pdf",
+            "alt": "Trang 10 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4atuzh/trang-10.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "fd5c7a4c4bad4e5aafa3e9b4ea69b5228bd326b64107caa3f5667730b32b3ccc"
+          },
+          {
+            "page": 13,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-12/de-cuong/2025-2026/4atuzh/lemonmath_L12_de-cuong_2025-2026_truong-thpt-bac-thang-long-ha-noi_de.pdf",
+            "alt": "Trang 13 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4atuzh/trang-13.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "6583968be9c1596e20d87941a4f5dae63fd6569cafe88328b05076dc98179c77"
+          },
+          {
+            "page": 16,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-12/de-cuong/2025-2026/4atuzh/lemonmath_L12_de-cuong_2025-2026_truong-thpt-bac-thang-long-ha-noi_de.pdf",
+            "alt": "Trang 16 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4atuzh/trang-16.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "0f93457df5938e318238497bf7e0c7ec0b524556f382f4fa6328131641b15569"
+          },
+          {
+            "page": 17,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-12/de-cuong/2025-2026/4atuzh/lemonmath_L12_de-cuong_2025-2026_truong-thpt-bac-thang-long-ha-noi_de.pdf",
+            "alt": "Trang 17 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4atuzh/trang-17.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "1e51e9bd5f709685bf036808a04be86a33311ff01a10221dd50f0d08ae7aabfa"
+          }
+        ]
+      }
+    },
+    "4ld3pc": {
+      "questions": {},
+      "catalog": {
+        "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-07/de-cuong/2025-2026/4ld3pc/lemonmath_L07_de-cuong_2025-2026_truong-thcs-hoang-hoa-tham-tp-ho-chi-min_de.pdf",
+        "images": [
+          {
+            "page": 4,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-07/de-cuong/2025-2026/4ld3pc/lemonmath_L07_de-cuong_2025-2026_truong-thcs-hoang-hoa-tham-tp-ho-chi-min_de.pdf",
+            "alt": "Trang 4 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4ld3pc/trang-04.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "e7c2c42f318646f88644a9be9ed7a8382997e245b83f62a7c12d949c43c394ad"
+          },
+          {
+            "page": 5,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-07/de-cuong/2025-2026/4ld3pc/lemonmath_L07_de-cuong_2025-2026_truong-thcs-hoang-hoa-tham-tp-ho-chi-min_de.pdf",
+            "alt": "Trang 5 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4ld3pc/trang-05.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "2b64dcbb69535a8e8c9a58df5b323a9ad26d8469d7ad6222e285b6be6b6c73e5"
+          },
+          {
+            "page": 6,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-07/de-cuong/2025-2026/4ld3pc/lemonmath_L07_de-cuong_2025-2026_truong-thcs-hoang-hoa-tham-tp-ho-chi-min_de.pdf",
+            "alt": "Trang 6 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4ld3pc/trang-06.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "f99d501f7ea602dcbf758e65ba892ee2e8fc274c5387f3d846a76ffcdf13db8c"
+          },
+          {
+            "page": 7,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-07/de-cuong/2025-2026/4ld3pc/lemonmath_L07_de-cuong_2025-2026_truong-thcs-hoang-hoa-tham-tp-ho-chi-min_de.pdf",
+            "alt": "Trang 7 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4ld3pc/trang-07.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "4c71e723e091f9d559e21b9871d24537faae428a9ce8026db4d7198de1211566"
+          },
+          {
+            "page": 8,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-07/de-cuong/2025-2026/4ld3pc/lemonmath_L07_de-cuong_2025-2026_truong-thcs-hoang-hoa-tham-tp-ho-chi-min_de.pdf",
+            "alt": "Trang 8 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4ld3pc/trang-08.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "694273e620f3c23ec00a4b7e52f597e7df890644349288512bfc4969734e2bd6"
+          },
+          {
+            "page": 9,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-07/de-cuong/2025-2026/4ld3pc/lemonmath_L07_de-cuong_2025-2026_truong-thcs-hoang-hoa-tham-tp-ho-chi-min_de.pdf",
+            "alt": "Trang 9 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4ld3pc/trang-09.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "d646e699c600e1e2aa5ff0f6d029f7d267eed6854af9ab42c9b85109feaccfaa"
+          },
+          {
+            "page": 10,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-07/de-cuong/2025-2026/4ld3pc/lemonmath_L07_de-cuong_2025-2026_truong-thcs-hoang-hoa-tham-tp-ho-chi-min_de.pdf",
+            "alt": "Trang 10 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4ld3pc/trang-10.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "8f0ecd042db09be5224a2710ae475a08dd11addacafc1967be064a055322643a"
+          },
+          {
+            "page": 11,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-07/de-cuong/2025-2026/4ld3pc/lemonmath_L07_de-cuong_2025-2026_truong-thcs-hoang-hoa-tham-tp-ho-chi-min_de.pdf",
+            "alt": "Trang 11 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/4ld3pc/trang-11.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "7d3ff53c433804814931d943ca1be9e6e5948769d17f721a12e2b06394e5039b"
+          }
+        ]
+      }
+    },
+    "gmambr": {
+      "questions": {},
+      "catalog": {
+        "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-11/de-cuong/2025-2026/gmambr/lemonmath_L11_de-cuong_2025-2026_truong-thpt-hoang-van-thu-ha-noi_de.pdf",
+        "images": [
+          {
+            "page": 12,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-11/de-cuong/2025-2026/gmambr/lemonmath_L11_de-cuong_2025-2026_truong-thpt-hoang-van-thu-ha-noi_de.pdf",
+            "alt": "Trang 12 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/gmambr/trang-12.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "5890eb5cfbd5fff54ea55b730d5ae365105b9e527d47c2f72cf6cf41a2a7e604"
+          },
+          {
+            "page": 13,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-11/de-cuong/2025-2026/gmambr/lemonmath_L11_de-cuong_2025-2026_truong-thpt-hoang-van-thu-ha-noi_de.pdf",
+            "alt": "Trang 13 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/gmambr/trang-13.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "0d095271c21f7d4e5622c59a7e0377f996b52299ff9947e311e02e67ed17b71a"
+          },
+          {
+            "page": 15,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-11/de-cuong/2025-2026/gmambr/lemonmath_L11_de-cuong_2025-2026_truong-thpt-hoang-van-thu-ha-noi_de.pdf",
+            "alt": "Trang 15 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/gmambr/trang-15.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "421c210d5f960e891af5da1e3cbe5dc0119261f28311d2dbe729c8c5c8a5c25e"
+          }
+        ]
+      }
+    },
+    "iur6rf": {
+      "questions": {},
+      "catalog": {
+        "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-08/de-cuong/2025-2026/iur6rf/lemonmath_L08_de-cuong_2025-2026_truong-thcs-nguyen-du-lam-dong_de.pdf",
+        "images": [
+          {
+            "page": 5,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-08/de-cuong/2025-2026/iur6rf/lemonmath_L08_de-cuong_2025-2026_truong-thcs-nguyen-du-lam-dong_de.pdf",
+            "alt": "Trang 5 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/iur6rf/trang-05.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "6a2a2c61a8fd063ecb37e007375be502d2f0e49f4f8146e5fa6a838986697f63"
+          },
+          {
+            "page": 6,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-08/de-cuong/2025-2026/iur6rf/lemonmath_L08_de-cuong_2025-2026_truong-thcs-nguyen-du-lam-dong_de.pdf",
+            "alt": "Trang 6 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/iur6rf/trang-06.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "fb816c78323ccf6855f56b3412ae91446ea525a174f28a0b67256ec0d4acc8c9"
+          },
+          {
+            "page": 7,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-08/de-cuong/2025-2026/iur6rf/lemonmath_L08_de-cuong_2025-2026_truong-thcs-nguyen-du-lam-dong_de.pdf",
+            "alt": "Trang 7 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/iur6rf/trang-07.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "3d2f8b9ec8021b6b40cb1ebebc75e7604c8095cc619a65e80e470a0bbc88aea6"
+          },
+          {
+            "page": 8,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-08/de-cuong/2025-2026/iur6rf/lemonmath_L08_de-cuong_2025-2026_truong-thcs-nguyen-du-lam-dong_de.pdf",
+            "alt": "Trang 8 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/iur6rf/trang-08.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "e6f62148f4c527fb42e2e3d8dbca4080eb6d7f30ce70e5e8ec776531710e7c82"
+          },
+          {
+            "page": 9,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-08/de-cuong/2025-2026/iur6rf/lemonmath_L08_de-cuong_2025-2026_truong-thcs-nguyen-du-lam-dong_de.pdf",
+            "alt": "Trang 9 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/iur6rf/trang-09.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "84b558e17949556f8333afc9b75ab5d63a2fea6ed1ca3fe527308c53ea2e5866"
+          },
+          {
+            "page": 10,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-08/de-cuong/2025-2026/iur6rf/lemonmath_L08_de-cuong_2025-2026_truong-thcs-nguyen-du-lam-dong_de.pdf",
+            "alt": "Trang 10 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/iur6rf/trang-10.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "33efc3b16b9ff7f9b749f17319ddd09772461a7ec85ff9fee86a0e9f90b44150"
+          },
+          {
+            "page": 11,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-08/de-cuong/2025-2026/iur6rf/lemonmath_L08_de-cuong_2025-2026_truong-thcs-nguyen-du-lam-dong_de.pdf",
+            "alt": "Trang 11 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              903.9199829101562
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/iur6rf/trang-11.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "7e7e0246cf7986e94cbc80ba102cc91424eaf89781e5b661278a3df600b3bf1c"
+          }
+        ]
+      }
+    },
+    "qk3lo5": {
+      "questions": {},
+      "catalog": {
+        "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-09/de-cuong/2025-2026/qk3lo5/lemonmath_L09_de-cuong_2025-2026_truong-thcs-nguyen-van-linh-tp-ho-chi-mi_de.pdf",
+        "images": [
+          {
+            "page": 3,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-09/de-cuong/2025-2026/qk3lo5/lemonmath_L09_de-cuong_2025-2026_truong-thcs-nguyen-van-linh-tp-ho-chi-mi_de.pdf",
+            "alt": "Trang 3 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/qk3lo5/trang-03.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "01c757fa8859e428520cdb5adbb2546da24b0fa4db189eaaec01e244fa5c6a91"
+          },
+          {
+            "page": 4,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-09/de-cuong/2025-2026/qk3lo5/lemonmath_L09_de-cuong_2025-2026_truong-thcs-nguyen-van-linh-tp-ho-chi-mi_de.pdf",
+            "alt": "Trang 4 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/qk3lo5/trang-04.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "3d6fc2a7173b8151dff3264404af9834e7f2c0ddf74f762d71249ec55ea36ce3"
+          },
+          {
+            "page": 5,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-09/de-cuong/2025-2026/qk3lo5/lemonmath_L09_de-cuong_2025-2026_truong-thcs-nguyen-van-linh-tp-ho-chi-mi_de.pdf",
+            "alt": "Trang 5 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/qk3lo5/trang-05.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "5a77b63db670276ddb2f289f2b3fbdcd63fe4d458b81ec247f24fd630593e04c"
+          },
+          {
+            "page": 6,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-09/de-cuong/2025-2026/qk3lo5/lemonmath_L09_de-cuong_2025-2026_truong-thcs-nguyen-van-linh-tp-ho-chi-mi_de.pdf",
+            "alt": "Trang 6 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/qk3lo5/trang-06.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "be589568b7bc798afa321519e53291674f46cec8d66dbd796fe1b98a97102dfc"
+          },
+          {
+            "page": 9,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-09/de-cuong/2025-2026/qk3lo5/lemonmath_L09_de-cuong_2025-2026_truong-thcs-nguyen-van-linh-tp-ho-chi-mi_de.pdf",
+            "alt": "Trang 9 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/qk3lo5/trang-09.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "0afbd32daf00bda223fd131ce2abdfa0d634e131302d882d8b0a97210c98255d"
+          }
+        ]
+      }
+    },
+    "wi534s": {
+      "questions": {},
+      "catalog": {
+        "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+        "images": [
+          {
+            "page": 2,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 2 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-02.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "535bf6e57ce9efb5e55eaf4937000d3631a43b5cd4467f0633dbd0b04ba8ab21"
+          },
+          {
+            "page": 3,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 3 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-03.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "8a30cef77e31c83f9c120d3acbeacccee3e86465c2282ea1b4a8312c57e811d9"
+          },
+          {
+            "page": 5,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 5 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-05.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "32fe8cb51aad8b83c76b4157150d8660269c0ae710de54198cf7b74572704bfd"
+          },
+          {
+            "page": 6,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 6 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-06.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "a04092ae3d6053cb4219d830932c09911209e9bbb3edcf9ece0b2a71921cdb6b"
+          },
+          {
+            "page": 7,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 7 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-07.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "c31f5663f15ec98ab6d2a879e7d8bcc684c7ffee8892862e07f5a767655ede9b"
+          },
+          {
+            "page": 8,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 8 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-08.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "16616ab3f7779c27878dc8cf2b32e19fc6220374852478a66ed6ab3422c5b4a1"
+          },
+          {
+            "page": 9,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 9 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-09.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "003a42b99ff2d15a6e9b637de324a1435c83f374357c6d0a15685213e8803af3"
+          },
+          {
+            "page": 12,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 12 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-12.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "e470de0ef3ac4199730ae0a192236ab650d328a1a6665b41e38d0632168ed688"
+          },
+          {
+            "page": 13,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 13 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-13.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "6f055007dcddae3df0e26e6c7292907679f6c35d1d5e1faabbbae145e5e3a482"
+          },
+          {
+            "page": 14,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 14 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-14.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "36f525baa576ed5cb88b61c2d2f180ff13636e34eedb9f652a24828dafecfc85"
+          },
+          {
+            "page": 15,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 15 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-15.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "446354ba159f32a99721fb2b27c6532682c9e595d59e2fc6cc55d0bc6e3affde"
+          },
+          {
+            "page": 16,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 16 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-16.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "c5902181a00c1818322bc0e32db5ddd995b094ce69d68340d499eeaa01b0a7eb"
+          },
+          {
+            "page": 17,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 17 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-17.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "352d1a7e2b4cbc597ebb05e75e3eeee7700b2c3a74ea81ef20e36e3076c0cf77"
+          },
+          {
+            "page": 18,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 18 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-18.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "d40764eb0f2233fb015f1e78faee9888b092c7320bee45043b8968e9b33ad971"
+          },
+          {
+            "page": 19,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 19 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-19.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "d44c55b19368a8589dc922fa4e49f13bee7da95dffcbc44955a4d4f0f348ae9d"
+          },
+          {
+            "page": 20,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 20 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-20.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "2d6797fb8c9dd0cd9dab32ef4675307d63cf23c26f016175a9c5446a6c99bfcb"
+          },
+          {
+            "page": 21,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 21 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-21.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "b27962d4f0c74dad8353b237f75338756bd781727ba92d36863027687f95ce23"
+          },
+          {
+            "page": 22,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 22 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-22.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "057b00f36dc2454a2e1e0acd4a0efa5b29c68b0c7c08ca6b9796241b2c956c0c"
+          },
+          {
+            "page": 24,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 24 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              854.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-24.webp",
+            "width": 720,
+            "height": 1005,
+            "sha256": "db86654bd5bcbcf4154a794f0f1c63343ad28a17fe0545b0e7dcda00d1535ca7"
+          },
+          {
+            "page": 25,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-10/de-cuong/2025-2026/wi534s/lemonmath_L10_de-cuong_2025-2026_truong-thpt-tran-phu-hoan-kiem-ha-noi_de.pdf",
+            "alt": "Trang 25 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              612.0,
+              792.0
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/wi534s/trang-25.webp",
+            "width": 720,
+            "height": 932,
+            "sha256": "5e1ce0094fe9df899d52b523d5e2047fbd84338f8d77771ea85afb937c0ca6aa"
+          }
+        ]
+      }
+    },
+    "zejdiq": {
+      "questions": {},
+      "catalog": {
+        "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+        "images": [
+          {
+            "page": 2,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+            "alt": "Trang 2 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              903.8900146484375
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/zejdiq/trang-02.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "7f5ea7a82d72c38bc56971faea5cfb04f6592847d2eafd6613cf0b8151537c2e"
+          },
+          {
+            "page": 3,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+            "alt": "Trang 3 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              903.8900146484375
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/zejdiq/trang-03.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "c1bf834b3e52cc8c924478ce790c8433e25deb4459309b18b3fb699c91bf897c"
+          },
+          {
+            "page": 4,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+            "alt": "Trang 4 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              903.8900146484375
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/zejdiq/trang-04.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "cb3098348861f106c24b79a59e80dfaca1eb7759297852e1af47d879ff0f5cc4"
+          },
+          {
+            "page": 6,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+            "alt": "Trang 6 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              903.8900146484375
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/zejdiq/trang-06.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "46f7520f92cf12604c0500a97f74cfdbe97bc058bfcea0ee0f4dcbd10eb88ecc"
+          },
+          {
+            "page": 7,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+            "alt": "Trang 7 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/zejdiq/trang-07.webp",
+            "width": 720,
+            "height": 1019,
+            "sha256": "ade75cf632b1956dead8576625db84043fc5d06b7d423d6f6ab197f7508420e8"
+          },
+          {
+            "page": 8,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+            "alt": "Trang 8 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              903.8900146484375
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/zejdiq/trang-08.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "d148ebae36ccc7823b797dcd5edaf1848e60df184694836703d83ec8d1bfb0d1"
+          },
+          {
+            "page": 9,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+            "alt": "Trang 9 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              903.8900146484375
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/zejdiq/trang-09.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "01a4f6df9834482a9a82d4ea1eedfff5bcc627d8c3c408d197f5d3754d252ca0"
+          },
+          {
+            "page": 10,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+            "alt": "Trang 10 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              903.8900146484375
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/zejdiq/trang-10.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "28fe95a77fcf119af6b255913b29789da93ed2ab1e991ce4f2d8fb10f05fa0a3"
+          },
+          {
+            "page": 11,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+            "alt": "Trang 11 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              903.8900146484375
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/zejdiq/trang-11.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "fc057eff47bc3187d25ed6895be9f328186eecf73721ade20def6bfde47dcc9b"
+          },
+          {
+            "page": 12,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+            "alt": "Trang 12 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              903.8900146484375
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/zejdiq/trang-12.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "90f0dd3fc1807a651899b80f15c502ff790645762e9b0cde1b186f1f0ee5b5b3"
+          },
+          {
+            "page": 13,
+            "source": "https://tai-lieu.lemonmath.com/tai-lieu/lop-06/de-cuong/2025-2026/zejdiq/lemonmath_L06_de-cuong_2025-2026_truong-thcs-nguyen-trai-ha-noi_de.pdf",
+            "alt": "Trang 13 của đề cương gốc, với hình và câu hỏi ở vị trí in trong PDF.",
+            "crop": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              903.8900146484375
+            ],
+            "path": "/d/assets/hinh/on-tap-goc/zejdiq/trang-13.webp",
+            "width": 720,
+            "height": 1094,
+            "sha256": "f3cc97b4362fa25b638187e65bdb509735992907f6352bd7eeb7abe3628ea17e"
+          }
+        ]
+      }
+    }
+  }
+}
