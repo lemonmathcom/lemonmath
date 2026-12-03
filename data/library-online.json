@@ -9215,5 +9215,823 @@
         "solution": "Áp dụng hai lần bất đẳng thức $\\sqrt{1+a}+\\sqrt{1+b}\\ge1+\\sqrt{1+a+b}$ cho $x^2,2y,2z$ được $5\\ge2+\\sqrt{1+x^2+2y+2z}$. Do đó $0\\le x\\le2\\sqrt2$ và $y+z\\le4-x^2/2$. Suy ra $T\\le F(x)=2x^3+(4-x^2/2)^3$. Đạo hàm $F^{\\prime}(x)=3x[2x-(4-x^2/2)^2]$ đổi dấu từ âm sang dương ở $x=2$ vì $2x$ tăng và $(4-x^2/2)^2$ giảm trên đoạn. So sánh hai đầu mút được $\\max F=F(0)=64$. Tại $x=0$, dấu bằng yêu cầu $y+z=4$ và $yz=0$. Hai bộ tương ứng thỏa điều kiện gốc."
       }
     ]
+  },
+  {
+    "ma": "qbhsgd",
+    "lop": 12,
+    "loai": "de-luyen",
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2022-2023",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2022–2023",
+    "nguon": "Đề số 1 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu đề ở trang PDF 7–11 và lời giải 23–38. Câu 1.3 gọi tên hai bảng, câu 1.13 ghi rõ quy ước lũy thừa. Câu 1.44 sửa danh sách biến thành x, y, z. Câu 1.41 và 1.42 được chuyển lần lượt sang đúng sai và trả lời ngắn, câu 1.45 tách hai ý. Hình trích từ PDF gốc. Thời lượng 180 phút là gợi ý.",
+    "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "1.1",
+        "prompt": "Cho hàm số $y=ax^3+bx^2+cx+d$ với $ac<0$. Hàm số có bao nhiêu điểm cực trị?",
+        "options": [
+          "2",
+          "0",
+          "1",
+          "3"
+        ],
+        "answer": "A",
+        "solution": "Đạo hàm $3ax^2+2bx+c$ có biệt thức thu gọn $b^2-3ac>0$, nên có hai nghiệm đơn và đổi dấu ở cả hai nghiệm."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.2",
+        "prompt": "Tìm $m$ để hàm số $y=(x-m+2)/(x+1)$ nghịch biến trên từng khoảng xác định.",
+        "options": [
+          "$m<-3$",
+          "$m\\le-3$",
+          "$m\\le1$",
+          "$m<1$"
+        ],
+        "answer": "D",
+        "solution": "Trên $x\\ne-1$, đạo hàm bằng $(m-1)/(x+1)^2$. Để hàm nghịch biến cần $m<1$. Khi $m=1$, hàm hằng trên từng khoảng."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tổ hợp và xác suất",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.3",
+        "prompt": "AFF Cup 2022 có 10 đội. Có bao nhiêu cách xếp vào hai bảng phân biệt A và B, mỗi bảng 5 đội?",
+        "options": [
+          "405",
+          "252",
+          "30240",
+          "60480"
+        ],
+        "answer": "B",
+        "solution": "Chọn 5 đội vào bảng A theo $\\binom{10}{5}=252$ cách. Năm đội còn lại tạo thành bảng B."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.4",
+        "prompt": "Hàm số $f$ có đạo hàm $f^{\\prime}(x)=(x+1)(x-2)^2(x-3)^3(x+5)^4$. Hàm số có bao nhiêu điểm cực trị?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "A",
+        "solution": "Đạo hàm chỉ đổi dấu tại hai nghiệm bội lẻ là $-1$ và $3$. Hai nghiệm bội chẵn $2$ và $-5$ không tạo cực trị."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.5",
+        "prompt": "Cho $f(x)=ax^4+bx^2+c$ thỏa $f(x)\\le0$ với mọi $x\\in\\mathbb R$ và $ab>0$. Hàm số đồng biến trên khoảng nào?",
+        "options": [
+          "$\\mathbb R$",
+          "$(0;+\\infty)$",
+          "$(-\\infty;0)$",
+          "$(-2;2)$"
+        ],
+        "answer": "C",
+        "solution": "Hệ số đầu phải âm, vì $a$ khác $0$ và nếu $a>0$ thì $f$ dương với $|x|$ đủ lớn. Do $ab>0$, ta có $b<0$. Vậy $f^{\\prime}(x)=2x(2ax^2+b)>0$ với $x<0$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tổ hợp và xác suất",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.6",
+        "prompt": "Messi thực hiện 5 quả phạt đền độc lập, mỗi quả có xác suất ghi bàn bằng $2/3$. Xác suất ghi bàn ít nhất một lần bằng bao nhiêu?",
+        "options": [
+          "$242/243$",
+          "$1/243$",
+          "$2/243$",
+          "$241/243$"
+        ],
+        "answer": "A",
+        "solution": "Biến cố đối là hỏng cả 5 quả, có xác suất $(1/3)^5=1/243$. Xác suất cần tìm là $1-1/243$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.7",
+        "prompt": "Cho $f^{\\prime}(x)=-x/(x^2+1)$ và $0<a<b$. Giá trị nhỏ nhất của $f(x)$ trên $[a;b]$ là gì?",
+        "options": [
+          "$f(b)$",
+          "$f(a)$",
+          "$(f(a)+f(b))/2$",
+          "$f((a+b)/2)$"
+        ],
+        "answer": "A",
+        "solution": "Trên đoạn đã cho, đạo hàm âm. Hàm giảm nên đạt giá trị nhỏ nhất ở $b$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Đường tiệm cận",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.8",
+        "prompt": "Cho bảng biến thiên của $f$. Đồ thị có tổng cộng bao nhiêu đường tiệm cận đứng và ngang?\n\n![Bảng biến thiên, giới hạn ở âm vô cực là 3 và tại 0 bên phải là dương vô cực](/assets/img/dropbox/qb-2022-2023-8.png)",
+        "options": [
+          "3",
+          "2",
+          "1",
+          "4"
+        ],
+        "answer": "B",
+        "solution": "Khi $x\\to0^+$ thì $f(x)\\to+\\infty$, cho tiệm cận đứng $x=0$. Khi $x\\to-\\infty$ thì $f(x)\\to3$, cho tiệm cận ngang $y=3$. Bảng không cho thêm tiệm cận đứng hay ngang."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.9",
+        "prompt": "Tìm số hạng không chứa $x$ trong khai triển $(x+8/x^3)^8$.",
+        "options": [
+          "1800",
+          "1729",
+          "1792",
+          "1700"
+        ],
+        "answer": "C",
+        "solution": "Số hạng ứng với chỉ số $k$ có lũy thừa $x^{8-4k}$. Cho số mũ bằng $0$ được $k=2$ và hệ số $\\binom82\\,8^2=1792$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.10",
+        "prompt": "Cho bảng biến thiên của $f$. Phương trình $f(x)=3$ có bao nhiêu nghiệm thực?\n\n![Bảng biến thiên với giá trị cực đại 5, cực tiểu âm 6 và hai giới hạn ở vô cực đều bằng 2](/assets/img/dropbox/qb-2022-2023-10.png)",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": "B",
+        "solution": "Đường $y=3$ cắt mỗi nhánh trên $(-\\infty;-1)$ và $(-1;2)$ một lần. Nhánh sau $2$ tăng đến giới hạn $2$ nên không có giao điểm."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.11",
+        "prompt": "Đồ thị trong hình là đồ thị của $f^{\\prime}$. Hàm số $f$ có bao nhiêu điểm cực đại?\n\n![Đồ thị f phẩy qua trục hoành ba lần với dấu lần lượt dương, âm, dương, âm](/assets/img/dropbox/qb-2022-2023-11.png)",
+        "options": [
+          "0",
+          "3",
+          "2",
+          "1"
+        ],
+        "answer": "C",
+        "solution": "Ở giao điểm đầu và cuối, $f^{\\prime}$ đổi dấu từ dương sang âm. Mỗi giao điểm như vậy cho một cực đại."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.12",
+        "prompt": "Đồ thị $y=(2x-1)/(3x+4)$ có bao nhiêu điểm mà cả hai tọa độ là số nguyên?",
+        "options": [
+          "1",
+          "0",
+          "2",
+          "4"
+        ],
+        "answer": "C",
+        "solution": "Nếu $x,y$ đều nguyên thì $3y=2-11/(3x+4)$, nên $3x+4\\in\\{\\pm1,\\pm11\\}$. Điều kiện $x\\in\\mathbb Z$ giữ lại $x=-5,-1$. Thế vào hàm được hai điểm $(-5;1)$ và $(-1;-3)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.13",
+        "prompt": "Tìm tập xác định của $y=(x^2-x-2)^{-3}+(4-x^2)^{1/5}$. Với số mũ $1/5$, dùng định nghĩa lũy thừa có cơ số dương $u^{1/5}=\\exp(\\ln u/5)$.",
+        "options": [
+          "$\\mathbb R\\setminus\\{-1;2\\}$",
+          "$[-2;-1]$",
+          "$(-2;2)\\setminus\\{-1\\}$",
+          "$(-2;2]\\setminus\\{-1\\}$"
+        ],
+        "answer": "C",
+        "solution": "Số mũ nguyên âm yêu cầu $x^2-x-2\\ne0$. Định nghĩa đã cho ở số hạng còn lại yêu cầu $4-x^2>0$. Giao hai điều kiện cho $(-2;2)\\setminus\\{-1\\}$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.14",
+        "prompt": "Có bao nhiêu số nguyên $m\\in(-2023;2023)$ để $y=(2m-1)^x$ xác định và nghịch biến trên $\\mathbb R$?",
+        "options": [
+          "2021",
+          "2022",
+          "0",
+          "2023"
+        ],
+        "answer": "C",
+        "solution": "Cơ số phải nằm trong $(0;1)$, tức $1/2<m<1$. Khoảng này không chứa số nguyên."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.15",
+        "prompt": "Cho $a,b,c>0$, đều khác $1$. Biết $\\log_a b=6$ và $\\log_c b=3$. Tính $\\log_a c$.",
+        "options": [
+          "2",
+          "9",
+          "$1/2$",
+          "3"
+        ],
+        "answer": "A",
+        "solution": "Đổi cơ số cho $\\log_a c=(\\log_a b)/(\\log_c b)=2$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.16",
+        "prompt": "Cho $a,b,c>0$, đều khác $1$. Biết $\\log_a(bc)=2$ và $\\log_b(ca)=4$. Tính $\\log_c(ab)$.",
+        "options": [
+          "$8/7$",
+          "$7/6$",
+          "$10/9$",
+          "$6/5$"
+        ],
+        "answer": "A",
+        "solution": "Đặt $u=\\log_a b$, $v=\\log_b c$. Ta có $u+uv=2$ và $v+1/u=4$. Thế vào được $5u=3$, nên $u=3/5$, $v=7/3$. Khi đó $\\log_c(ab)=1/(uv)+1/v=8/7$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.17",
+        "prompt": "Tìm tập giá trị của $y=\\log_{1/2}(x^2+1)$.",
+        "options": [
+          "$(-\\infty;0]$",
+          "$[1;+\\infty)$",
+          "$\\mathbb R$",
+          "$[0;+\\infty)$"
+        ],
+        "answer": "A",
+        "solution": "Biểu thức $x^2+1$ nhận mọi giá trị trong $[1;+\\infty)$. Logarit cơ số $1/2$ giảm, bằng $0$ tại $1$ và tiến tới $-\\infty$ khi đối số tiến tới $+\\infty$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.18",
+        "prompt": "Hai điểm phân biệt $A,B$ nằm trên đồ thị $y=\\log_3(5x-3)$, và $A$ là trung điểm của $OB$, với $O=(0;0)$. Tính $AB$.",
+        "options": [
+          "$\\sqrt{65}/5$",
+          "$\\sqrt{23}/3$",
+          "$\\sqrt{21}/3$",
+          "$\\sqrt{61}/5$"
+        ],
+        "answer": "D",
+        "solution": "Gọi $u$ là hoành độ $A$. Khi đó $u>3/5$, hoành độ $B$ là $2u$ và $\\log_3(10u-3)=2\\log_3(5u-3)$. Suy ra $25u^2-40u+12=0$. Trong hai nghiệm $2/5,6/5$, chỉ $6/5$ thuộc miền xác định. Vậy $A=(6/5;1)$ và $AB=OA=\\sqrt{61}/5$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.19",
+        "prompt": "Cho hình chóp $S.ABC$ với $SA\\perp(ABC)$, $SA=4$, $AB=6$, $BC=10$, $CA=8$ (đơn vị cm). Thể tích bằng bao nhiêu $\\mathrm{cm}^3$?",
+        "options": [
+          "24",
+          "32",
+          "40",
+          "192"
+        ],
+        "answer": "B",
+        "solution": "Vì $6^2+8^2=10^2$, đáy vuông tại $A$ và có diện tích $24$. Thể tích bằng $24\\cdot4/3=32$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.20",
+        "prompt": "Hình chóp $S.ABC$ có $SAB$ và $ABC$ là hai tam giác đều cạnh $a$ thuộc hai mặt phẳng vuông góc. Tính thể tích.",
+        "options": [
+          "$2a^3/3$",
+          "$a^3/3$",
+          "$a^3/8$",
+          "$3a^3/8$"
+        ],
+        "answer": "C",
+        "solution": "Hạ đường cao từ $S$ xuống $AB$ trong tam giác đều $SAB$. Nó vuông góc với đáy vì hai mặt phẳng vuông góc và có độ dài $a\\sqrt3/2$. Diện tích đáy là $a^2\\sqrt3/4$ nên thể tích bằng $a^3/8$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.21",
+        "prompt": "Tính thể tích lăng trụ tam giác đều có cạnh đáy $2a$ và cạnh bên $a$.",
+        "options": [
+          "$\\sqrt3a^3/2$",
+          "$\\sqrt3a^3$",
+          "$\\sqrt3a^3/4$",
+          "$\\sqrt3a^3/3$"
+        ],
+        "answer": "B",
+        "solution": "Đáy có diện tích $(2a)^2\\sqrt3/4=a^2\\sqrt3$. Cạnh bên vuông góc đáy và bằng $a$, nên thể tích bằng $\\sqrt3a^3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.22",
+        "prompt": "Lăng trụ đứng $ABCD.A^{\\prime}B^{\\prime}C^{\\prime}D^{\\prime}$ có đáy là hình vuông, $AC^{\\prime}=3a$ và $AA^{\\prime}=2a$. Tính thể tích.",
+        "options": [
+          "$5\\sqrt3a^3/3$",
+          "$5a^3/3$",
+          "$5\\sqrt3a^3$",
+          "$5a^3$"
+        ],
+        "answer": "D",
+        "solution": "Tam giác $ACC^{\\prime}$ vuông tại $C$, nên $AC^2=9a^2-4a^2=5a^2$. Diện tích đáy bằng $AC^2/2$. Nhân với $2a$ được $5a^3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.23",
+        "prompt": "Lăng trụ tam giác có đáy đều cạnh $2\\,\\mathrm{cm}$. Cạnh bên dài $3\\,\\mathrm{cm}$ và hợp với đáy góc $60^\\circ$. Thể tích là bao nhiêu $\\mathrm{cm}^3$?",
+        "options": [
+          "6",
+          "3",
+          "$6\\sqrt3$",
+          "$9/2$"
+        ],
+        "answer": "D",
+        "solution": "Diện tích đáy là $\\sqrt3\\,\\mathrm{cm}^2$ và chiều cao là $3\\sin60^\\circ=3\\sqrt3/2\\,\\mathrm{cm}$. Tích hai đại lượng bằng $9/2\\,\\mathrm{cm}^3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.24",
+        "prompt": "Khối nón có đường sinh dài $2a$ và hợp với mặt đáy góc $45^\\circ$. Tính thể tích.",
+        "options": [
+          "$8\\sqrt2\\pi a^3$",
+          "$3\\sqrt2\\pi a^3$",
+          "$2\\sqrt2\\pi a^3/3$",
+          "$2\\sqrt2\\pi a^3$"
+        ],
+        "answer": "C",
+        "solution": "Cả bán kính và chiều cao đều bằng $a\\sqrt2$. Thay vào $V=\\pi r^2 h/3$ được kết quả."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.25",
+        "prompt": "Mặt phẳng qua trục hình trụ cắt hình trụ theo hình vuông cạnh $2a$. Tính thể tích.",
+        "options": [
+          "$\\pi a^3/2$",
+          "$2\\pi a^3$",
+          "$2\\pi a^3/3$",
+          "$4\\pi a^3$"
+        ],
+        "answer": "B",
+        "solution": "Hai cạnh thiết diện lần lượt là chiều cao và đường kính, đều bằng $2a$. Do đó $h=2a$, $r=a$ và $V=2\\pi a^3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.26",
+        "prompt": "Hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$. Mặt bên $SAB$ là tam giác đều và vuông góc với đáy. Một hình nón có đường tròn đáy nội tiếp tam giác $SAB$, còn đỉnh nằm trên mặt phẳng $(SCD)$. Tính thể tích hình nón.\n\n![Hình chóp với tâm O, trung điểm H và M, đỉnh nón I](/assets/img/dropbox/qb-2022-2023-26.png)",
+        "options": [
+          "$\\pi a^3/54$",
+          "$\\pi\\sqrt3 a^3/6$",
+          "$\\pi a^3/36$",
+          "$2\\pi a^3/21$"
+        ],
+        "answer": "A",
+        "solution": "Gọi $H,M$ là trung điểm $AB,CD$ và $O$ là tâm tam giác đều $SAB$. Bán kính là $a\\sqrt3/6$. Do $HM\\perp(SAB)$, đường qua $O$ song song $HM$ là trục nón và cắt $SM$ tại $I$. Trong tam giác $SHM$, $SO/SH=2/3$, nên $OI=2a/3$. Do đó $V=\\pi a^3/54$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.27",
+        "prompt": "Phương trình $\\tan^2x=2022^{\\cos 2x}$ có bao nhiêu nghiệm trong $(0;2023\\pi)$?",
+        "options": [
+          "4045",
+          "2022",
+          "4046",
+          "2023"
+        ],
+        "answer": "C",
+        "solution": "Đặt $t=\\cos2x\\in(-1;1]$. Vế trái là $(1-t)/(1+t)$, giảm theo $t$, còn $2022^t$ tăng. Hai vế bằng nhau khi và chỉ khi $t=0$. Vậy $x=\\pi/4+k\\pi/2$ với $k=0,\\ldots,4045$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.28",
+        "prompt": "Cho $a,b>0$ và $f(x)=\\log_{2022}[(2023+ax)(2023+bx)]$. Biết $f^{\\prime}(1)=1/\\ln2022$. Tính $ab$.",
+        "options": [
+          "2023",
+          "$2023^2$",
+          "$1/2023^2$",
+          "$1/2023$"
+        ],
+        "answer": "B",
+        "solution": "Sau khi lấy đạo hàm tại $1$ và nhân với $\\ln2022$ ta được $a/(2023+a)+b/(2023+b)=1$. Quy đồng và rút gọn được $ab=2023^2$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.29",
+        "prompt": "Cho $f(x)=1/(x^2-1)$. Tính đạo hàm cấp $2022$ của $f$ tại $x=0$.",
+        "options": [
+          "$-2022!/2$",
+          "0",
+          "$2022!$",
+          "$-2022!$"
+        ],
+        "answer": "D",
+        "solution": "Viết $f(x)=\\frac12[(x-1)^{-1}-(x+1)^{-1}]$. Đạo hàm cấp $n$ của $(x-c)^{-1}$ là $(-1)^nn!(x-c)^{-n-1}$. Với $n=2022$ và $x=0$, hai lũy thừa trong hiệu lần lượt là $-1$ và $1$, nên kết quả là $-2022!$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.30",
+        "prompt": "Cho tứ diện đều $ABCD$ cạnh $1$ và một điểm $M$ bên trong. Tính tổng khoảng cách từ $M$ đến bốn mặt của tứ diện.",
+        "options": [
+          "$\\sqrt6/3$",
+          "$\\sqrt3/3$",
+          "$\\sqrt3/2$",
+          "$\\sqrt6/2$"
+        ],
+        "answer": "A",
+        "solution": "Chia tứ diện thành bốn khối có đỉnh $M$ và đáy là bốn mặt. Các đáy có cùng diện tích, nên tổng khoảng cách phải bằng đường cao $AH$ của tứ diện. Với $H$ là tâm tam giác $BCD$, $BH=1/\\sqrt3$, do đó $AH=\\sqrt{1-1/3}=\\sqrt6/3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.31",
+        "prompt": "Lăng trụ đều $ABC.A^{\\prime}B^{\\prime}C^{\\prime}$ có cạnh đáy $2a$. Góc giữa $AB^{\\prime}$ và $BC^{\\prime}$ bằng $60^\\circ$. Tính thể tích.",
+        "options": [
+          "$2\\sqrt6a^3/3$",
+          "$2\\sqrt3a^3$",
+          "$2\\sqrt6a^3$",
+          "$2\\sqrt3a^3/3$"
+        ],
+        "answer": "C",
+        "solution": "Gọi $\\mathbf w=\\overrightarrow{BB^{\\prime}}$ có độ dài $h>0$ và vuông góc đáy. Tích vô hướng của $\\overrightarrow{AB}+\\mathbf w$ và $\\overrightarrow{BC}+\\mathbf w$ là $h^2-2a^2$. Điều kiện về góc cho $|h^2-2a^2|/(h^2+4a^2)=1/2$, dẫn đến $h^2=8a^2$ hoặc $h=0$. Giữ $h=2a\\sqrt2$ và nhân diện tích đáy $a^2\\sqrt3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.32",
+        "prompt": "Dựa vào đồ thị của hàm số liên tục $f$, đếm số nghiệm thực phân biệt của $f(f(x))-f(x)=0$.\n\n![Đồ thị f với các điểm (-2,-2), (-1,2), (0,0), (1,-2), (2,2)](/assets/img/dropbox/qb-2022-2023-32.png)",
+        "options": [
+          "9",
+          "7",
+          "3",
+          "5"
+        ],
+        "answer": "B",
+        "solution": "Từ đồ thị, các giao điểm với $y=x$ có hoành độ $-2,0,2$. Do đó cần $f(x)\\in\\{-2,0,2\\}$. Ba đường ngang tương ứng cắt đồ thị lần lượt tại $2,3,2$ điểm, cho tổng số $7$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.33",
+        "prompt": "Cho $f(x)=(x-2021)(x-2022)(x-2023)$. Trên đồ thị có điểm $M=(x_0;y_0)$ mà chỉ một tiếp tuyến của đồ thị đi qua. Tính $x_0+y_0$.",
+        "options": [
+          "6066",
+          "2023",
+          "2021",
+          "2022"
+        ],
+        "answer": "D",
+        "solution": "Đặt $t=x-2022$ để được hàm $g(t)=t^3-t$. Tiếp tuyến tại $t$ đi qua điểm có hoành độ $u$ trên đồ thị khi $(u-t)^2(u+2t)=0$. Với $u\\ne0$, có hai tiếp điểm phân biệt $t=u,-u/2$, với hai hệ số góc khác nhau. Với $u=0$, chỉ có $t=0$. Vậy $M=(2022;0)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.34",
+        "prompt": "Cho $x=2022^{2023}$, $y=1^1+2^2+\\cdots+2022^{2022}$ và $z=2023^{2^{11}}$. Thứ tự tăng dần nào đúng?",
+        "options": [
+          "$z<x<y$",
+          "$x<z<y$",
+          "$y<x<z$",
+          "$z<y<x$"
+        ],
+        "answer": "C",
+        "solution": "Mỗi số hạng của $y$ không vượt $2022^{2022}$, và có số hạng nhỏ hơn, nên $y<2022\\cdot2022^{2022}=x$. Mặt khác $2^{11}=2048>2023$ và cơ số $2023>2022$, do đó $z>x$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.35",
+        "prompt": "Cho $f$ có đồ thị như hình. Tìm giá trị nhỏ nhất của $g(x)=f(x)+x^{2022}+4x^{2021}+4x^{2020}+x^2+4x+2023$.\n\n![Đồ thị f đạt giá trị nhỏ nhất âm 5 tại x bằng âm 2](/assets/img/dropbox/qb-2022-2023-35.png)",
+        "options": [
+          "2014",
+          "2023",
+          "2019",
+          "2021"
+        ],
+        "answer": "A",
+        "solution": "Phần đa thức ngoài $f$ bằng $(x+2)^2(x^{2020}+1)+2019\\ge2019$. Đồ thị cho $f(x)\\ge-5$ và cả hai cận dưới xảy ra tại $x=-2$. Vậy giá trị nhỏ nhất là $2014$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.36",
+        "prompt": "Cho $y=x^4-2mx^2+m$. Tiếp tuyến tại hoành độ $1$ cắt đường tròn $x^2+y^2-2y-3=0$ theo một dây cung. Giá trị $m$ làm dây cung ngắn nhất thuộc khoảng nào?",
+        "options": [
+          "$(0;1)$",
+          "$(1;2)$",
+          "$(-1;0)$",
+          "$(-2;-1)$"
+        ],
+        "answer": "A",
+        "solution": "Tiếp tuyến là $y=(4-4m)x+3m-3$. Các tiếp tuyến này đều qua $P=(3/4;0)$. Tâm đường tròn là $I=(0;1)$, bán kính $2$, nên $IP=5/4<2$. Dây cung ngắn nhất khi khoảng cách đến $I$ lớn nhất, tức tiếp tuyến qua $P$ vuông góc với $IP$. Hệ số góc khi đó là $3/4$, cho $m=13/16\\in(0;1)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.37",
+        "prompt": "Lăng trụ $ABC.A^{\\prime}B^{\\prime}C^{\\prime}$ có chiều cao $3a$ và diện tích đáy $6a^2$. Lấy $M,N,P$ lần lượt trên $AB^{\\prime},AC^{\\prime},BC^{\\prime}$ sao cho $MB^{\\prime}=2MA$, $NC^{\\prime}=2NA$, $PC^{\\prime}=2PB$. Tính thể tích bao lồi của $A,B,C,M,N,P$.\n\n![Lăng trụ và mặt phẳng HKL qua M, N, P](/assets/img/dropbox/qb-2022-2023-37.png)",
+        "options": [
+          "$9a^3/4$",
+          "$40a^3/9$",
+          "$52a^3/9$",
+          "$67a^3/9$"
+        ],
+        "answer": "B",
+        "solution": "Gọi $H,K,L$ là các điểm ở một phần ba các cạnh bên tính từ đáy. Mặt phẳng $(HKL)$ chứa $M,N,P$. Khối lăng trụ $ABC.HKL$ có thể tích $6a^3$. Để thu bao lồi cần bỏ ba tứ diện $A.HMN,B.KMP,C.LNP$. Ba tam giác đáy của chúng có diện tích lần lượt bằng $1/9,2/9,4/9$ diện tích $HKL$, do các đoạn chia cạnh theo tỉ số $1/3$ hoặc $2/3$. Cùng chiều cao $a$, ba thể tích bị bỏ chiếm $7/27$ lăng trụ. Kết quả là $6a^3(1-7/27)=40a^3/9$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.38",
+        "prompt": "Cho $f$ có bảng biến thiên như hình. Hàm $g(x)=2022^{f(x)}-2023^{f(x)}$ có bao nhiêu điểm cực đại?\n\n![Bảng biến thiên của f với các giá trị tại âm 2, 0 và 2 lần lượt là 1, 5 và âm 1](/assets/img/dropbox/qb-2022-2023-38.png)",
+        "options": [
+          "5",
+          "8",
+          "3",
+          "2"
+        ],
+        "answer": "C",
+        "solution": "Hàm $h(t)=2022^t-2023^t$ tăng trước $t_0=\\log_{2022/2023}(\\ln2023/\\ln2022)\\approx-0{,}131$ và giảm sau đó. Ở $x=-2$, $f$ đạt cực tiểu bằng $1>t_0$, nên $h\\circ f$ đạt cực đại. Trên $(0;2)$ và $(2;+\\infty)$, mỗi khoảng có đúng một điểm $f(x)=t_0$, đều cho cực đại của $h\\circ f$. Các điểm còn lại trong bảng không cho cực đại."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tổ hợp và xác suất",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.39",
+        "prompt": "Chọn đều một biển số dạng $73A$ với phần số $abc.de$. Năm chữ số không đồng thời bằng $0$. Tính xác suất $a,b,c$ theo thứ tự lập thành một cấp số cộng.",
+        "options": [
+          "$2000/99999$",
+          "$4000/99999$",
+          "$2999/99999$",
+          "$4999/99999$"
+        ],
+        "answer": "D",
+        "solution": "Có $99999$ dãy chữ số hợp lệ. Chọn $a$ có $10$ cách, $c$ cùng tính chẵn lẻ có $5$ cách và $b=(a+c)/2$ xác định duy nhất. Có $100$ cách điền $d,e$. Loại trường hợp cả năm chữ số bằng $0$, còn $4999$ trường hợp thuận lợi."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.40",
+        "prompt": "Cho $y=2022^{x^2-2x+1-2|x-m|}-\\log_{x^2-2x+3}(2|x-m|+2)$. Tập $m$ để đồ thị cắt trục hoành tại bốn điểm phân biệt có dạng $(a;b)\\setminus\\{c\\}$ với $a<c<b$. Tính $a+b+c$.",
+        "options": [
+          "3",
+          "6",
+          "10",
+          "8"
+        ],
+        "answer": "A",
+        "solution": "Đặt $U=x^2-2x+3\\ge2$, $V=2|x-m|+2\\ge2$. Phương trình tương đương $2022^U\\ln U=2022^V\\ln V$. Hàm $2022^t\\ln t$ tăng trên $[2;+\\infty)$, nên $(x-1)^2=2|x-m|$. Với $x\\le m$, hai nghiệm đại số là $\\pm\\sqrt{2m-1}$, phân biệt khi $m>1/2$ và đều thỏa $x\\le m$ khi đó. Với $x\\ge m$, hai nghiệm là $2\\pm\\sqrt{3-2m}$, phân biệt khi $m<3/2$ và đều thỏa $x\\ge m$ trong khoảng $1/2<m<3/2$. Các điều kiện vị trí theo sau từ $(m-1)^2\\ge0$. Hai nhánh chỉ trùng nghiệm tại $x=m=1$. Vậy tập cần tìm là $(1/2;3/2)\\setminus\\{1\\}$ và tổng bằng $3$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "1.41",
+        "prompt": "Cho $f(x)=-x^4+(2m-3)x^2+m$. Xét các nhận định về tính nghịch biến trên $(1;2)$.",
+        "options": [
+          "$f^{\\prime}(x)=2x(-2x^2+2m-3)$.",
+          "Với $m=3$, hàm nghịch biến trên toàn bộ $(1;2)$.",
+          "Với $m=5/2$, đạo hàm âm tại mọi $x\\in(1;2)$.",
+          "Hàm nghịch biến trên $(1;2)$ khi và chỉ khi $m\\le5/2$."
+        ],
+        "answer": "TFTT",
+        "solution": "Trên $(1;2)$, $2x>0$ nên cần $-2x^2+2m-3\\le0$ với mọi $x$ trong khoảng. Cho $x\\to1^+$ được $m\\le5/2$. Với điều kiện này, vì $x>1$, đạo hàm thực sự âm. Khi $m=3$ đạo hàm dương gần đầu trái, nên mệnh đề thứ hai sai."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Hàm số và đạo hàm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.42",
+        "prompt": "Cho $y=x^3-3(m+1)x^2+12mx-3m+4$. Tìm $m$ để hai điểm cực trị $A,B$ và $C=(-1;-9/2)$ tạo thành tam giác có trọng tâm là gốc tọa độ. Nhập giá trị $m$.",
+        "options": [],
+        "answer": "-0.5",
+        "solution": "Đạo hàm bằng $3(x-2)(x-2m)$. Muốn có hai cực trị cần $m\\ne1$. Tổng ba hoành độ là $2+2m-1$, nên $m=-1/2$. Khi đó hai điểm cực trị là $(2;-9/2)$ và $(-1;9)$. Tổng tung độ với $C$ bằng $0$. Hai điểm có hoành độ $-1$ khác tung độ, còn điểm thứ ba có hoành độ $2$, nên tam giác không suy biến."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.43",
+        "prompt": "Tìm tất cả $m$ để phương trình $\\log_3^2 x-(m+1)\\sqrt{\\log_3^2 x+1}-2m-1=0$ có nghiệm trong $[1;3^{\\sqrt3}]$.",
+        "options": [],
+        "answer": "$m\\in[-2/3;0]$.",
+        "solution": "Đặt $t=\\sqrt{(\\log_3 x)^2+1}$. Khi $x$ chạy trên đoạn đã cho, $t$ nhận mọi giá trị trong $[1;2]$. Phương trình cho $m=(t^2-t-2)/(t+2)$. Đạo hàm theo $t$ bằng $(t^2+4t)/(t+2)^2>0$. Giá trị tại $t=1,2$ lần lượt là $-2/3,0$, cho đoạn tham số cần tìm."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lượng giác, mũ và logarit",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.44",
+        "prompt": "Cho $x,y,z>1$. Tìm giá trị nhỏ nhất của $P=\\frac{(\\log_y x)^3}{\\log_y z+\\log_z x}+\\frac{(\\log_z y)^3}{\\log_z x+\\log_x y}+\\frac{(\\log_x z)^3}{\\log_x y+\\log_y z}$.",
+        "options": [],
+        "answer": "$\\min P=3/2$, đạt khi $x=y=z>1$.",
+        "solution": "Đặt $a=\\log_y x$, $b=\\log_z y$, $c=\\log_x z$. Khi đó $a,b,c>0$ và $abc=1$. Phân thức đầu bằng $a^3/(1/b+1/c)=a^2/(b+c)$, tương tự cho hai phân thức còn lại. Cauchy–Schwarz cho $P\\ge(a+b+c)/2$ và AM–GM cho $a+b+c\\ge3$. Dấu bằng buộc $a=b=c=1$, tương đương $x=y=z$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.45a",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành, $SA=SB=SC=AB=2a$, $BC=3a$. Biết $\\angle ABC=60^\\circ$. Tính thể tích hình chóp.\n\n![Hình chóp với tâm ngoại tiếp I của tam giác ABC và trung điểm O của hai đường chéo](/assets/img/dropbox/qb-2022-2023-45.png)",
+        "options": [],
+        "answer": "$a^3\\sqrt5$.",
+        "solution": "Diện tích hình bình hành là $2a\\cdot3a\\sin60^\\circ=3a^2\\sqrt3$. Định lý cosin cho $AC=a\\sqrt7$. Hình chiếu của $S$ xuống đáy là tâm ngoại tiếp $I$ của tam giác $ABC$, với $IA=AC/(2\\sin60^\\circ)=a\\sqrt{21}/3$. Từ $SA=2a$ suy ra $SI=a\\sqrt{15}/3$. Nhân diện tích đáy với $SI/3$ được $a^3\\sqrt5$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.45b",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành, $SA=SB=SC=AB=2a$, $BC=3a$. Tìm giá trị $SD$ để tích $SD\\cdot AC$ lớn nhất.",
+        "options": [],
+        "answer": "$SD=a\\sqrt{34}/2$, tích lớn nhất bằng $17a^2/2$.",
+        "solution": "Gọi $O$ là giao điểm hai đường chéo. So sánh công thức đường trung tuyến $SO$ trong $SAC$ và $SBD$, rồi dùng $AC^2+BD^2=2(AB^2+BC^2)$, được $AC^2+SD^2=17a^2$. Vậy $SD\\cdot AC\\le17a^2/2$ với dấu bằng khi $AC^2=SD^2=17a^2/2$. Trường hợp này dựng được bằng cách chọn $\\cos\\angle ABC=3/8$. Khi đó bình phương bán kính ngoại tiếp $ABC$ bằng $136a^2/55<4a^2$, nên tồn tại $S$ ở ngoài mặt đáy có $SA=SB=SC=2a$."
+      }
+    ],
+    "phut": 180
   }
 ]
