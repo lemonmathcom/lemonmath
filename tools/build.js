@@ -30,6 +30,7 @@ const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorkshee
 const { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const practiceBank = require('./practice-bank.js');
+const { examBankPages, examBankTitle } = require('./exam-question-bank.js');
 const { slim, addScripts } = require('./slim-math.js');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -150,6 +151,7 @@ tracks.forEach((g) => {
 
 const homeDir = (lang) => LANG[lang].prefix;
 const examsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].exams);
+const examBankDir = (lang) => px.join(examsDir(lang), lang === 'vi' ? 'ngan-hang' : 'question-bank');
 const gradeDir = (lang, g) => (g.exam ? px.join(examsDir(lang), g.id) : px.join(LANG[lang].prefix, LANG[lang].gradeSlug(g.n)));
 const chapterDir = (lang, ch) => px.join(gradeDir(lang, ch.grade), ch.id);
 const lessonDir = (lang, ls) => px.join(chapterDir(lang, ls.chapter), ls.id);
@@ -573,7 +575,8 @@ function examsPage(lang, intro) {
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     '<header class="gradehead"><div><p class="eyebrow">' + esc(T.examsEyebrow) + '</p><h1>' + esc(intro.meta.title) + '</h1><p class="lead">' + esc(intro.meta.description) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' + pageActions(lang, d) +
     '<p class="hero-actions"><a class="btn btn-ghost" href="' + relDir(d, dropboxExamDir(lang)) + '">' +
-    esc(lang === 'vi' ? 'Đề thi từ kho gốc' : 'Original maths exam papers') + '</a></p>' +
+    esc(lang === 'vi' ? 'Đề thi từ kho gốc' : 'Original maths exam papers') + '</a> ' +
+    '<a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a></p>' +
     ['bank', 'vn', 'intl', 'skills'].map(block).join('\n') +
     '\n<div class="prose">\n' + resolveLinks(intro.rendered.html, d, lang, 'exams') + '\n</div>';
   put(lang, d, alt, shell({
@@ -633,10 +636,23 @@ function dropboxLibraryPages(lang) {
   }
 }
 
+function writeExamBank(lang) {
+  const dir = examBankDir(lang), alternate = examBankDir(other(lang));
+  const lastmod = isoDay(gitDate('data/question-bank-exams.json'));
+  for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/')) {
+    const d = px.join(dir, page.suffix), alt = px.join(alternate, page.suffix);
+    put(lang, d, alt, shell({
+      lang, dir: d, altDir: alt, title: seoTitle(page.title), description: page.description,
+      body: page.body, level: 'exam', math: true, wide: true
+    }), lastmod);
+  }
+}
+
 function questionBankPage(lang, bank) {
   const T = UI[lang], Q = questionBankText[lang], d = questionBankDir(lang), alt = questionBankDir(other(lang));
   const library = relDir(d, libraryDir(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + library + '">' + esc(libraryText[lang].nav) + '</a></nav>\n' +
+    '<p class="hero-actions"><a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a></p>' +
     renderQuestionBank(lang, bank, relFile(d, 'assets/question-bank-data.json'), library,
       API_URL && API_URL + '/v1/worksheet-image');
   put(lang, d, alt, shell({
@@ -1528,6 +1544,7 @@ async function main() {
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet));
     questionBankPage(lang, questionBank);
     examsPage(lang, examsIntro[lang]);
+    writeExamBank(lang);
     ['primary', 'middle', 'high'].forEach((l) => levelPage(lang, l));
     tracks.forEach((g) => {
       gradePage(lang, g);
