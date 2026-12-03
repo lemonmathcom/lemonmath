@@ -4202,7 +4202,7 @@
     "phut": 90,
     "slug": "thi-thu-tot-nghiep-toan-2020-cao-bang-001",
     "tieu_de": "Tuyển chọn đề thi thử tốt nghiệp THPT Toán 2020 · Cao Bằng · Mã 001",
-    "nguon": "Sở GD&ĐT Cao Bằng, mã đề 001. Các câu được đối chiếu với bảng đáp án trang PDF 8. Câu 39 và 46 được biên tập sang trả lời ngắn và đúng sai.",
+    "nguon": "Sở GD&ĐT Cao Bằng, mã đề 001. Các câu được đối chiếu với bảng đáp án trang PDF 7–8. Câu 39 và 46 được biên tập sang trả lời ngắn và đúng sai.",
     "sourcePath": "THPT/18. SỞ CAO BẰNG LẦN 1 - NĂM 2020.pdf",
     "questions": [
       {
@@ -4436,6 +4436,258 @@
         ],
         "answer": "C",
         "solution": "Đặt $I=\\int_0^1 f(x)\\,dx$. Đổi biến $u=1-x$ cho $\\int_0^1 f(1-x)\\,dx=I$. Tích phân vế phải bằng diện tích một phần tư hình tròn đơn vị, nên $5I=\\pi/4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "So sánh số mũ khi hai cơ số nghịch đảo",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 4,
+        "prompt": "Cho $\\left(\\frac72\\right)^a<\\left(\\frac27\\right)^{a-4b}$. Khẳng định nào đúng?",
+        "options": [
+          "$\\frac32 a>b$",
+          "$a<\\frac b2$",
+          "$a>\\frac{3b}4$",
+          "$a<2b$"
+        ],
+        "answer": "D",
+        "solution": "Viết vế phải là $(7/2)^{4b-a}$. Cơ số lớn hơn $1$, nên $a<4b-a$, tức $a<2b$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Đếm tiệm cận đứng và tiệm cận ngang",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 10,
+        "prompt": "Tổng số tiệm cận đứng và ngang của $y=\\frac{3-x}{x-1}$ là bao nhiêu?",
+        "options": [
+          "$1$",
+          "$0$",
+          "$2$",
+          "$3$"
+        ],
+        "answer": "C",
+        "solution": "Viết $y=-1+2/(x-1)$. Đồ thị có một tiệm cận đứng $x=1$ và một tiệm cận ngang $y=-1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/plane-equation",
+        "skill": "Lấy vectơ pháp tuyến từ phương trình mặt phẳng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 13,
+        "prompt": "Trong $Oxyz$, mặt phẳng $\\frac{x}{2}-y+\\frac z5=1$ có thể nhận vectơ nào làm pháp tuyến?",
+        "options": [
+          " $(-5;1;-2)$",
+          "$(5;-10;2)$",
+          "$(-2;1;-5)$",
+          "$(2;-1;5)$"
+        ],
+        "answer": "B",
+        "solution": "Nhân phương trình cho $10$ được $5x-10y+2z=10$, nên $(5;-10;2)$ là một vectơ pháp tuyến."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đổi cơ số và đưa số mũ ra ngoài lôgarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 14,
+        "prompt": "Với $a>0$, biểu thức $\\log_4(a^3)$ bằng gì?",
+        "options": [
+          "$\\frac23\\log_2a$",
+          "$\\frac12\\log_2a$",
+          "$3\\log_2a$",
+          "$\\frac32\\log_2a$"
+        ],
+        "answer": "D",
+        "solution": "Vì $\\log_2 4=2$, đổi cơ số cho $\\log_4(a^3)=3\\log_2(a)/2$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Phân biệt điểm cực tiểu và giá trị cực tiểu",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 15,
+        "prompt": "Hàm số có bảng biến thiên sau đạt cực tiểu tại đâu?\n\n![Bảng biến thiên có hai điểm dừng ở hoành độ 1 và 3](/assets/img/dropbox/cb001-bang-doc-cuc-tieu.png)",
+        "options": [
+          "$x=1$",
+          "$y=3$",
+          "$x=3$",
+          "$y=-1$"
+        ],
+        "answer": "C",
+        "solution": "Đạo hàm đổi dấu từ âm sang dương tại hoành độ $3$. Hàm đạt cực tiểu tại $x=3$ và giá trị cực tiểu bằng $-1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bất phương trình mũ bằng cách đặt ẩn phụ",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 16,
+        "prompt": "Tìm tập nghiệm của $16^x+4^{x+1}-5\\ge0$.",
+        "options": [
+          "$[0;+\\infty)$",
+          "$(0;+\\infty)$",
+          "$(1;+\\infty)$",
+          "$[1;+\\infty)$"
+        ],
+        "answer": "A",
+        "solution": "Đặt $t=4^x>0$. Bất phương trình thành $(t-1)(t+5)\\ge0$, tương đương $t\\ge1$. Do đó $x\\ge0$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đếm giao điểm của đồ thị với đường ngang",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 17,
+        "prompt": "Dựa vào đồ thị sau, phương trình $f(x)+3=0$ có bao nhiêu nghiệm?\n\n![Đồ thị có dạng chữ W, hai đáy nằm dưới tung độ âm 3](/assets/img/dropbox/cb001-bac-bon-nghiem.png)",
+        "options": [
+          "$2$",
+          "$1$",
+          "$3$",
+          "$4$"
+        ],
+        "answer": "D",
+        "solution": "Các nghiệm ứng với giao điểm của đồ thị và đường $y=-3$. Đường này nằm trên hai cực tiểu và dưới cực đại ở giữa, nên cắt cả bốn nhánh đơn điệu."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Cộng hai tích phân sau khi đổi chiều cận",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 22,
+        "prompt": "Biết $\\int_0^2 f(x)\\,dx=4$ và $\\int_5^2 f(x)\\,dx=-7$. Tính $\\int_0^5 f(x)\\,dx$.",
+        "options": [
+          "$-11$",
+          "$11$",
+          "$-3$",
+          "$3$"
+        ],
+        "answer": "B",
+        "solution": "Đổi chiều cận cho $\\int_2^5 f(x)\\,dx=7$. Cộng với phần từ $0$ đến $2$ được $4+7=11$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Đổi biến lượng giác trong tích phân xác định",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 27,
+        "prompt": "Cho $I=\\int_0^{\\pi/4}(2\\sin^2x-1)^4\\sin4x\\,dx$. Đặt $u=\\cos2x$, tích phân trở thành biểu thức nào?",
+        "options": [
+          "$\\frac12\\int_0^1u^4\\,du$",
+          "$\\frac12\\int_0^{1/2}u^3\\,du$",
+          "$\\int_0^1u^5\\,du$",
+          "$\\int_0^{\\sqrt3/2}u^4\\,du$"
+        ],
+        "answer": "C",
+        "solution": "Ta có $2\\sin^2x-1=-u$, còn $\\sin4x\\,dx=2u\\sin2x\\,dx=-u\\,du$. Cận $x=0$ cho $u=1$, cận $x=\\pi/4$ cho $u=0$. Do đó $I=-\\int_1^0u^5\\,du=\\int_0^1u^5\\,du$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Đếm tham số từ miền giá trị của biểu thức chứa trị tuyệt đối",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 41,
+        "prompt": "Gọi $M,m$ lần lượt là giá trị lớn nhất, nhỏ nhất của $f(x)=|x^4-4x^3+4x^2+a|$ trên $[0;2]$. Có bao nhiêu số nguyên $a\\in[-3;3]$ thỏa $M\\le2m$?",
+        "options": [
+          "$6$",
+          "$5$",
+          "$7$",
+          "$3$"
+        ],
+        "answer": "B",
+        "solution": "$x^2(x-2)^2=[x(2-x)]^2$ nhận mọi giá trị từ $0$ đến $1$. Do đó $f$ lấy trị tuyệt đối trên đoạn $[a;a+1]$. Với $a=-1,0$, giá trị nhỏ nhất bằng $0$ và lớn nhất dương nên bị loại. Kiểm tra các đoạn còn lại, $a=-3,-2,1,2,3$ đều thỏa mãn."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính diện tích hình vuông có hai cạnh là dây cung hai đáy",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 42,
+        "prompt": "Một hình trụ có bán kính và chiều cao cùng bằng $2\\sqrt2R/\\sqrt5$, với $R>0$. Hình vuông $ABCD$ có $AB,CD$ là hai dây cung của hai đáy. Các cạnh $AD,BC$ không phải đường sinh. Tính diện tích hình vuông.",
+        "options": [
+          "$4R^2$",
+          "$R^2$",
+          "$8R^2$",
+          "$2R^2$"
+        ],
+        "answer": "A",
+        "solution": "Gọi bán kính trụ là $r$, cạnh vuông là $s$ và khoảng cách từ tâm đáy đến dây cung là $d$. Hai dây cùng dài $s$ và song song. Hình chiếu của chúng lên cùng một đáy phải nằm khác phía qua tâm, vì nếu trùng nhau thì $AD,BC$ là đường sinh. Trung điểm hai dây có độ lệch ngang $2d$ và lệch đứng bằng $r$. Ta có $d^2=r^2-s^2/4$ và $s^2=r^2+4d^2$. Suy ra $2s^2=5r^2$, tức $s^2=4R^2$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/line-equation-space",
+        "skill": "Lập phương trình đường thẳng vuông góc mặt phẳng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 43,
+        "prompt": "Đường thẳng đi qua $N(2;0;1)$ và vuông góc mặt phẳng $x+4y-2z+7=0$ có phương trình nào?",
+        "options": [
+          "$\\frac{x-2}{-1}=\\frac y4=\\frac{z-1}2$",
+          "$\\frac{x-2}1=\\frac y2=\\frac{z-1}{-1}$",
+          "$\\frac{x-2}1=\\frac y4=\\frac{z-1}{-2}$",
+          "$\\frac{x-2}1=\\frac y{-4}=\\frac{z-1}{-2}$"
+        ],
+        "answer": "C",
+        "solution": "Lấy $(1;4;-2)$, một vectơ pháp tuyến của mặt phẳng, làm vectơ chỉ phương của đường thẳng. Dùng thêm tọa độ điểm $N$ cho phương trình ở phương án C."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tìm số tập phim để vượt ngưỡng theo mô hình hàm mũ",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 44,
+        "prompt": "Tỉ lệ người xem sau khi chiếu $n$ tập phim được mô hình hóa bởi $P(n)=\\frac3{1+16\\cdot10^{-0{,}012n}}$. Công ty tiếp tục sản xuất khi tỉ lệ vượt $20\\%$. Cần chiếu ít nhất bao nhiêu tập?",
+        "options": [
+          "$3$",
+          "$6$",
+          "$5$",
+          "$4$"
+        ],
+        "answer": "C",
+        "solution": "Điều kiện tương đương $10^{-0{,}012n}<7/8$. Lấy lôgarit thập phân được $n>\\log_{10}(8/7)/0{,}012\\approx4{,}83$. Vậy cần ít nhất $5$ tập."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Dùng tỉ số thể tích theo ba cạnh xuất phát từ đỉnh",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 47,
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành. $M,N$ lần lượt là trung điểm $SA,SD$. Mặt phẳng qua $MN$ cắt $SB,SC$ tại $Q,P$. Đặt $x=SQ/SB$. Tìm $x$ để thể tích $S.MNQP$ bằng một nửa thể tích $S.ABCD$.",
+        "options": [
+          "$\\frac12$",
+          "$\\sqrt2$",
+          "$\\frac{-1+\\sqrt{41}}4$",
+          "$\\frac{-1+\\sqrt{33}}4$"
+        ],
+        "answer": "D",
+        "solution": "Vì $MN\\parallel AD\\parallel BC$, giao tuyến của mặt phẳng cắt với $(SBC)$ là $QP\\parallel BC$. Do đó $SP/SC=x$. Đường chéo $AC$ chia chóp gốc thành hai phần bằng nhau. Hai tỉ số thể tích của các chóp $S.MQP$ và $S.MPN$ với các phần tương ứng là $x^2/2$ và $x/4$. Cộng lại theo trọng số $1/2$ cho $x^2/4+x/8=1/2$. Nghiệm trong $(0;1)$ là $(-1+\\sqrt{33})/4$."
       }
     ]
   },
@@ -4561,7 +4813,7 @@
     "loai": "phieu-on-tap",
     "slug": "toan-1-dem-so-so-sanh-cong-tru-qua-hinh",
     "tieu_de": "Toán 1 · Đếm số, so sánh và cộng trừ qua hình",
-    "nguon": "Bài tập biên tập từ hình minh họa trong SGK Toán 1, các trang PDF 8, 29, 48 và 68. Đáp án được kiểm tra bằng cách đếm trực tiếp trên hình gốc.",
+    "nguon": "Bài tập biên tập từ hình minh họa trong SGK Toán 1, các trang PDF 8, 29, 48, 68, 166 và 167. Các số lượng và vị trí kim đồng hồ được đối chiếu với ảnh gốc.",
     "sourcePath": "Lớp 01/SGK-toan-1.pdf",
     "questions": [
       {
@@ -4628,6 +4880,58 @@
         ],
         "answer": "TFTF",
         "solution": "Có 5 tam giác ở bên trái và 1 ở bên phải. Có tất cả 6 hình. Bớt 1 từ 6 thì còn 5. Bên trái nhiều hơn bên phải 4 hình."
+      },
+      {
+        "type": "mc",
+        "lesson": "g1/time-to-the-hour",
+        "skill": "Nhận biết giờ đúng từ kim ngắn",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 5,
+        "prompt": "Ở hình sau, đồng hồ thứ tư tính từ bên trái chỉ mấy giờ?\n\n![Năm mặt đồng hồ đọc từ trái sang phải](/assets/img/dropbox/l1ocr-dong-ho-lien-tiep.png)",
+        "options": [
+          "9 giờ",
+          "1 giờ",
+          "10 giờ",
+          "6 giờ"
+        ],
+        "answer": "C",
+        "solution": "Kim dài chỉ 12. Kim ngắn của đồng hồ thứ tư chỉ số 10, nên đồng hồ chỉ 10 giờ."
+      },
+      {
+        "type": "tf",
+        "lesson": "g1/time-to-the-hour",
+        "skill": "Kiểm tra cách đọc giờ ở các mặt đồng hồ",
+        "levels": [
+          "NB",
+          "NB",
+          "NB",
+          "NB"
+        ],
+        "sourceNumber": 6,
+        "prompt": "Đọc bốn đồng hồ đầu tiên từ trái sang phải.\n\n![Năm mặt đồng hồ trên cùng một hàng](/assets/img/dropbox/l1ocr-dong-ho-sang.png)",
+        "options": [
+          "Đồng hồ thứ nhất chỉ 8 giờ.",
+          "Đồng hồ thứ hai chỉ 10 giờ.",
+          "Đồng hồ thứ ba chỉ 10 giờ.",
+          "Đồng hồ thứ tư chỉ 12 giờ."
+        ],
+        "answer": "TFTF",
+        "solution": "Bốn đồng hồ đầu lần lượt chỉ 8 giờ, 9 giờ, 10 giờ và 11 giờ."
+      },
+      {
+        "type": "tl",
+        "lesson": "g1/time-to-the-hour",
+        "skill": "Đọc giờ và xếp sự việc theo thời gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 7,
+        "prompt": "Dựa vào hình, hãy viết giờ cho mỗi hoạt động rồi kể lại các hoạt động theo thứ tự từ sớm đến muộn.\n\n![Ba hình sinh hoạt buổi sáng với ba mặt đồng hồ](/assets/img/dropbox/l1ocr-dong-ho-sinh-hoat.png)",
+        "options": [],
+        "answer": "5 giờ, 6 giờ, 7 giờ.",
+        "solution": "Ba mặt đồng hồ có kim dài chỉ số 12 và kim ngắn lần lượt chỉ 5, 6, 7. Bạn còn nằm trên giường lúc 5 giờ, tập thể dục lúc 6 giờ và đi học lúc 7 giờ."
       }
     ]
   },
@@ -4665,6 +4969,95 @@
         "options": [],
         "answer": "$AB=PQ$ và $MN=GH$.",
         "solution": "Đặt hai đầu compa vào $A,B$, giữ nguyên độ mở rồi đặt đầu kim vào $P$ để so độ dài với $PQ$. Lặp lại với $M,N$ và $G,H$. Hai cặp có cùng độ dài theo hình. Khi đo trên ảnh quét, độ dài có thể lệch nhẹ do độ phân giải. Đoạn $IK$ ngắn hơn các đoạn còn lại."
+      }
+    ]
+  },
+  {
+    "ma": "lmgqtw",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "toan-1-dem-den-20-va-cong-theo-chuc-don-vi",
+    "tieu_de": "Toán 1 · Đếm đến 20 và cộng theo chục, đơn vị",
+    "nguon": "Biên tập từ Maths Guide 1, trang PDF 135 và 263. Số lượng được đếm từ ảnh gốc, các phép cộng được tính lại.",
+    "sourcePath": "Tiểu học/Maths Guide 1.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g1/two-digit-numbers",
+        "skill": "Đếm hai hàng đồ vật",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 1,
+        "prompt": "Trong hình có bao nhiêu chiếc ghế?\n\n![Các ghế xếp thành hai hàng](/assets/img/dropbox/mguide-dem-ghe.png)",
+        "options": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "answer": "B",
+        "solution": "Hàng trên có 6 ghế, hàng dưới có 5 ghế. Tất cả có 11 ghế."
+      },
+      {
+        "type": "sa",
+        "lesson": "g1/two-digit-numbers",
+        "skill": "Đếm các nhóm có số lượng khác nhau",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 2,
+        "prompt": "Có bao nhiêu chiếc gối trong hình?\n\n![Các gối xếp thành bốn hàng](/assets/img/dropbox/mguide-dem-goi.png)",
+        "options": [],
+        "answer": "19",
+        "solution": "Ba hàng đầu có 5 chiếc mỗi hàng, hàng cuối có 4 chiếc. Tổng cộng 19 chiếc."
+      },
+      {
+        "type": "tf",
+        "lesson": "g1/two-digit-numbers",
+        "skill": "Đối chiếu số lượng của từng hàng và cả hình",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": 3,
+        "prompt": "Quan sát hình cá ngựa rồi chọn đúng hoặc sai.\n\n![Các cá ngựa xếp thành hai hàng](/assets/img/dropbox/mguide-dem-ca-ngua.png)",
+        "options": [
+          "Hàng trên có 7 con.",
+          "Hàng dưới có 6 con.",
+          "Có tất cả 12 con.",
+          "Hàng trên nhiều hơn hàng dưới 1 con."
+        ],
+        "answer": "TTFT",
+        "solution": "Hàng trên có 7 con, hàng dưới có 6 con. Có 13 con và hàng trên nhiều hơn hàng dưới 1 con."
+      },
+      {
+        "type": "tl",
+        "lesson": "g1/add-2-digit-numbers",
+        "skill": "Cộng số có hai chữ số bằng cách tách chục và đơn vị",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 4,
+        "prompt": "Tách mỗi số thành số chục và số đơn vị rồi tính $25+74$ và $27+71$.",
+        "options": [],
+        "answer": "$25+74=99$. $27+71=98$.",
+        "solution": "Với phép cộng đầu, các chục là $20+70=90$, các đơn vị là $5+4=9$, nên tổng là $99$. Với phép cộng sau, các chục vẫn được $90$, các đơn vị là $7+1=8$, nên tổng là $98$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g1/add-2-digit-numbers",
+        "skill": "Cộng số có hai chữ số khi một số tròn chục",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 5,
+        "prompt": "Tách số chục và số đơn vị rồi tính $17+30$ và $36+22$.",
+        "options": [],
+        "answer": "$17+30=47$. $36+22=58$.",
+        "solution": "Với phép cộng đầu, tính $10+30=40$ và $7+0=7$, rồi gộp được $47$. Phép cộng sau cho $30+20=50$, $6+2=8$, nên tổng là $58$."
       }
     ]
   }
