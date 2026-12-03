@@ -11200,5 +11200,81 @@
         "solution": "Có 2 con ếch, cả 2 đều nhảy ra. Phép tính $2-2=0$ cho biết không còn con nào trong bát."
       }
     ]
+  },
+  {
+    "ma": "monebk",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "dem-mot-va-doi-cho-qua-tranh",
+    "tieu_de": "Phiếu Toán 1 · Đếm một và đổi chỗ qua tranh",
+    "nguon": "Biên tập từ My One Book của Jane Belk Moncure, Scholastic. Đối chiếu trang PDF 8 và 15–23. Các tình huống được chuyển thành câu luyện tập Toán 1.",
+    "sourcePath": "Tiểu học/Book 01.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g1/numbers-0-to-5",
+        "skill": "Ghép mỗi con vật với một phần thức ăn",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 22–23",
+        "prompt": "Bạn nhỏ có một xô ngô cho kỳ lân và một khúc xương cho chó con. Bạn chia thế nào để mỗi con nhận đúng một phần của mình?",
+        "options": [
+          "Kỳ lân nhận cả hai phần.",
+          "Chó con nhận cả hai phần.",
+          "Kỳ lân nhận xô ngô, chó con nhận khúc xương.",
+          "Kỳ lân nhận khúc xương, chó con nhận xô ngô."
+        ],
+        "answer": "C",
+        "solution": "Kỳ lân nhận một xô ngô. Chó con nhận một khúc xương. Mỗi con nhận đúng một phần."
+      },
+      {
+        "type": "tf",
+        "lesson": "g1/numbers-0-to-5",
+        "skill": "Đếm theo từng loại và so sánh hai nhóm",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "NB"
+        ],
+        "sourceNumber": "trang 8",
+        "prompt": "Quan sát các món trên bàn rồi xét từng nhận định.\n\n![Các món ăn và đồ dùng trên mặt bàn](/assets/img/dropbox/book01-mat-ban.png)",
+        "options": [
+          "Có một quả táo.",
+          "Có hai cái thìa.",
+          "Số quả táo bằng số miếng bánh.",
+          "Có hai bát súp."
+        ],
+        "answer": "TFTF",
+        "solution": "Có một quả táo, một cái thìa, một miếng bánh và một bát súp. Số quả táo bằng số miếng bánh."
+      },
+      {
+        "type": "sa",
+        "lesson": "g1/numbers-0-to-5",
+        "skill": "Đếm một vật và ghi bằng chữ số",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": "trang 21",
+        "prompt": "Trong phần tranh bầu trời dưới đây có bao nhiêu ngôi sao? Viết kết quả bằng chữ số.\n\n![Hình vẽ trong phần bầu trời](/assets/img/dropbox/book01-bau-troi.png)",
+        "options": [],
+        "answer": "1",
+        "solution": "Đếm được một ngôi sao. Viết bằng chữ số là $1$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Giải thích số lượng giữ nguyên sau khi đổi chỗ",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 15–20",
+        "prompt": "Lúc đầu trên xe có một con chuột. Chuột xuống, một mèo con lên thay. Sau đó mèo xuống, một chó con lên thay. Viết các phép tính và cho biết sau khi mèo lên xe và sau khi chó lên xe thì trên xe có bao nhiêu con.",
+        "options": [],
+        "answer": "Sau khi mèo lên có 1 con. Sau khi chó lên cũng có 1 con.",
+        "solution": "Mỗi lần đổi chỗ, một con xuống nên trên xe còn $1-1=0$ con. Một con khác lên nên trên xe lại có $0+1=1$ con."
+      }
+    ]
   }
 ]
