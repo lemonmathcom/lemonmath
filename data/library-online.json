@@ -8792,5 +8792,81 @@
         "solution": "Từ $(ab+bc+ca)^2\\ge3abc(a+b+c)$ suy ra $ab+bc+ca\\ge3\\sqrt{abc}$. Đặt $t=(abc)^{1/6}\\in(0;1]$. AM–GM cho $a+b+c\\ge3t^2$ và $ab+bc+ca\\ge3t^4$, nên $(1+a)(1+b)(1+c)\\ge(1+t^2)^3$. Vế trái vì thế không vượt $F(t)=2/[3(1+t^3)]+t^3/6+t^2/(1+t^2)$. Ta có $F^{\\prime}(t)=2t(1-t)(1-t^5)/[(1+t^3)^2(1+t^2)^2]+t^2/2>0$ trên $(0;1]$. Do đó $F(t)\\le F(1)=1$. Dấu bằng buộc $t=1$, tức $a=b=c=1$."
       }
     ]
+  },
+  {
+    "ma": "meight",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "cong-tru-trong-pham-vi-8-qua-tranh",
+    "tieu_de": "Phiếu Toán 1 · Cộng, trừ trong phạm vi 8 qua tranh",
+    "nguon": "Biên tập từ My Eight Book của Jane Belk Moncure, Scholastic. Dữ kiện và hình được đối chiếu ở các trang PDF 8, 12, 17–18 và 19–22. Bài đếm dê được chuyển thành câu đúng sai. Đáp án kiểm tra bằng phép đếm và tính trực tiếp.",
+    "sourcePath": "Tiểu học/Book 08.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g1/addition-within-10",
+        "skill": "Cộng thêm một trong phạm vi 10",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 8",
+        "prompt": "Trong tranh có một gà mẹ và bảy gà con. Cả đàn có bao nhiêu con gà?\n\n![Một gà mẹ và bảy gà con](/assets/img/dropbox/book08-dan-ga.png)",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "answer": "C",
+        "solution": "Có $1+7=8$ con gà."
+      },
+      {
+        "type": "tf",
+        "lesson": "g1/addition-within-10",
+        "skill": "Đếm theo màu và so sánh số lượng",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "trang 12",
+        "prompt": "Quan sát các con dê còn trong chuồng. Xét các nhận định sau.\n\n![Hai con dê đen và hai con dê trắng trong chuồng](/assets/img/dropbox/book08-dan-de.png)",
+        "options": [
+          "Có 2 con dê đen.",
+          "Có 3 con dê trắng.",
+          "Số dê đen nhiều hơn số dê trắng.",
+          "Có tất cả 4 con dê."
+        ],
+        "answer": "TFFT",
+        "solution": "Có 2 con dê đen và 2 con dê trắng. Hai nhóm có số lượng bằng nhau và cả hai nhóm có $2+2=4$ con."
+      },
+      {
+        "type": "tl",
+        "lesson": "g1/addition-within-10",
+        "skill": "Cộng số lượng của năm nhóm rau củ",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 17–18",
+        "prompt": "Bạn nhỏ hái 2 quả cà chua, 2 quả dưa chuột, 2 củ cà rốt, 1 cây xà lách và 1 củ cải đỏ. Hỏi bạn hái tất cả bao nhiêu? Viết phép tính.",
+        "options": [],
+        "answer": "Bạn hái tất cả 8 quả, củ và cây rau.",
+        "solution": "Cộng số lượng từng nhóm, ta được $2+2+2+1+1=8$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Tìm số bạn chưa được tìm thấy",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 19–22",
+        "prompt": "Có 8 bạn thỏ chơi trốn tìm. Bạn nhỏ đã tìm thấy 5 bạn trong bụi cây. Còn bao nhiêu bạn thỏ đang trốn?\n\n![Năm bạn thỏ được tìm thấy trong bụi cây](/assets/img/dropbox/book08-tho-tron-tim.png)",
+        "options": [],
+        "answer": "3",
+        "solution": "Còn $8-5=3$ bạn thỏ đang trốn. Trang kế tiếp cho thấy bạn nhỏ tìm được đúng 3 bạn còn lại."
+      }
+    ]
   }
 ]
