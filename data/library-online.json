@@ -9086,5 +9086,134 @@
         "solution": "Đặt $s=a+b+c$. Hằng đẳng thức tổng lập phương cho $1=s(P-ab-bc-ca)$. Thừa số thứ hai là nửa tổng ba bình phương hiệu, nên $s>0$. Từ $s^2=P+2(ab+bc+ca)$ suy ra $P=(s^2+2/s)/3\\ge1$ theo AM–GM cho $s^2,1/s,1/s$. Dấu bằng đúng khi $s=1$. Khi đó điều kiện gốc tương đương $P=1$. Chẳng hạn $(1,0,0)$ và $(2/3,2/3,-1/3)$ đều đạt giá trị nhỏ nhất."
       }
     ]
+  },
+  {
+    "ma": "qbhsgc",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2013-2014",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2013–2014",
+    "nguon": "Đề số 10 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu trang PDF 20 và lời giải 73–76. Thời lượng 180 phút là gợi ý. Bản số hóa thêm lời giải câu 10.3b vì phần này không có trong tuyển tập, và chuyển câu 10.2, 10.3b, 10.5a sang các dạng luyện tập tương ứng.",
+    "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/asymptotes",
+        "skill": "Tìm điểm tiếp xúc bằng cách tối ưu chu vi tam giác chắn bởi hai tiệm cận",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "10.1",
+        "prompt": "Cho đồ thị $(C)$ của $y=(2x+1)/(x-1)$. Tìm các điểm $M\\in(C)$ mà tiếp tuyến tại $M$ cắt hai tiệm cận tại $A,B$ và tam giác $IAB$ có chu vi $4\\sqrt3+2\\sqrt6$, với $I$ là giao điểm hai tiệm cận.",
+        "options": [],
+        "answer": "$M=(1+\\sqrt3;2+\\sqrt3)$ hoặc $M=(1-\\sqrt3;2-\\sqrt3)$.",
+        "solution": "Viết $y=2+3/(x-1)$ và đặt $t=x_M-1\\ne0$. Từ phương trình tiếp tuyến suy ra $IA=6/|t|$, $IB=2|t|$. Tích hai cạnh góc vuông là $12$, nên tổng của chúng ít nhất là $4\\sqrt3$. Đồng thời $AB=\\sqrt{IA^2+IB^2}\\ge\\sqrt{2IA\\cdot IB}=2\\sqrt6$. Để chu vi bằng tổng hai cận dưới, cần và đủ $IA=IB$, tức $t^2=3$. Thế vào công thức tung độ được hai điểm đã nêu."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải phương trình mũ bằng một hàm đơn điệu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "10.2",
+        "prompt": "Giải phương trình $3^{\\sqrt{x^2+1}}+2|x|=3^{x+1}$ với $x\\in\\mathbb R$. Nhập nghiệm duy nhất.",
+        "options": [],
+        "answer": "0",
+        "solution": "Nếu $x<0$ thì vế trái lớn hơn $3$ và vế phải nhỏ hơn $3$. Với $x\\ge0$, đặt $f(t)=3^t-t^2$. Vì $(x+1)^2-(\\sqrt{x^2+1})^2=2x$, phương trình tương đương $f(\\sqrt{x^2+1})=f(x+1)$. Trên $[1;+\\infty)$ có $f^{\\prime\\prime}(t)\\ge3(\\ln3)^2-2>0$ và $f^{\\prime}(1)>0$. Vậy $f$ tăng nghiêm ngặt, nên $\\sqrt{x^2+1}=x+1$, tức $x=0$, và giá trị này thỏa đề."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/definite-integrals",
+        "skill": "Ghép hai nửa khoảng đối xứng khi hàm tử số chẵn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "10.3a",
+        "prompt": "Cho $f$ chẵn và liên tục trên $[-\\alpha;\\alpha]$, với $\\alpha>0$. Chứng minh $\\int_{-\\alpha}^{\\alpha}\\frac{f(x)}{a^x+1}\\,dx=\\int_0^\\alpha f(x)\\,dx$ khi $a>0$, $a\\ne1$.",
+        "options": [],
+        "answer": "Hai tích phân bằng nhau với mọi $f,a,\\alpha$ thỏa giả thiết.",
+        "solution": "Tách tích phân ở $0$. Ở nửa âm đặt $x=-t$. Vì $f(-t)=f(t)$ và $1/(1+a^{-t})=a^t/(1+a^t)$, khi gộp hai nửa ta có hệ số của $f(t)$ bằng $(a^t+1)/(1+a^t)=1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Áp dụng đối xứng rồi đổi biến sin để tính tích phân",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "10.3b",
+        "prompt": "Tính $I=\\int_{-\\pi/2}^{\\pi/2}\\frac{\\sin^2x\\cos^3x}{e^x+1}\\,dx$.",
+        "options": [
+          "$1/15$",
+          "$2/15$",
+          "$1/5$",
+          "$4/15$"
+        ],
+        "answer": "B",
+        "solution": "Tử số chẵn. Cộng hai nửa nhờ phép đổi $x\\mapsto-x$ được $I=\\int_0^{\\pi/2}\\sin^2x\\cos^3x\\,dx$. Đặt $u=\\sin x$, ta được $\\int_0^1(u^2-u^4)\\,du=1/3-1/5=2/15$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Dựng thiết diện và tính diện tích ngũ giác bằng hai hình thang",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "10.4a",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a>0$, $SA=a$ và $SA\\perp(ABCD)$. Lấy $M$ trên $AC$ với $AM=x$, $0<x<a\\sqrt2/2$. Mặt phẳng qua $M$ song song với $BD$ và $SA$. Dựng thiết diện và tính diện tích theo $a,x$.\n\n![Hình chóp đáy vuông với thiết diện HIJKL trong lời giải gốc](/assets/img/dropbox/qb-2013-2014-thiet-dien-hinh-chop.png)",
+        "options": [],
+        "answer": "Thiết diện là ngũ giác $HIJKL$, có diện tích $2ax-\\frac32\\sqrt2\\,x^2$.",
+        "solution": "Trong đáy kẻ đường qua $M$ song song $BD$, cắt $AB,AD$ tại $I,H$. Qua $I,M,H$ kẻ các đường song song $SA$, cắt $SB,SC,SD$ lần lượt tại $J,K,L$. Nối $HI,IJ,JK,KL,LH$ để được thiết diện. Hai hình thang qua đoạn $MK$ đối xứng nhau. Có $IM=MH=x$, $IJ=HL=a-\\sqrt2x$, $MK=a-x/\\sqrt2$ theo các tam giác đồng dạng. Tổng diện tích là $x(MK+IJ)=2ax-\\frac32\\sqrt2\\,x^2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tối ưu thiết diện rồi tích phân để tính tỉ số thể tích hai phần",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "10.4b",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a>0$, $SA=a$ và $SA\\perp(ABCD)$. Lấy $M$ trên $AC$ với $AM=x$, $0<x<a\\sqrt2/2$. Mặt phẳng qua $M$ song song với $BD$ và $SA$. Khi diện tích thiết diện lớn nhất, tính tỉ số thể tích phần lớn so với phần nhỏ.",
+        "options": [],
+        "answer": "$5/4$.",
+        "solution": "Diện tích của lát cắt tại khoảng cách $t$ tính từ $A$ theo hướng $AC$ là $S(t)=2at-\\frac32\\sqrt2\\,t^2$ với $0\\le t\\le a\\sqrt2/2$. Đây là khoảng cách vuông góc giữa các mặt phẳng cắt. Đạo hàm $2a-3\\sqrt2\\,t$ đổi dấu tại $x=a\\sqrt2/3$. Thể tích phần phía $A$ là $\\int_0^{a\\sqrt2/3} S(t)\\,dt=4a^3/27$, bằng $4/9$ thể tích $a^3/3$ của cả khối. Phần còn lại chiếm $5/9$, nên tỉ số phần lớn so với phần nhỏ là $5/4$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "So sánh tổng căn qua phép bình phương và xét dấu bằng",
+        "levels": [
+          "TH",
+          "NB",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "10.5a",
+        "prompt": "Cho $a,b\\ge0$. Xét các mệnh đề về bất đẳng thức $\\sqrt{1+a}+\\sqrt{1+b}\\ge1+\\sqrt{1+a+b}$.",
+        "options": [
+          "Bất đẳng thức đúng với mọi $a,b\\ge0$.",
+          "Nếu $a=b=1$ thì hai vế bằng nhau.",
+          "Dấu bằng xảy ra khi $a=0$ hoặc $b=0$.",
+          "Nếu $a,b>0$ thì vế trái nhỏ hơn vế phải."
+        ],
+        "answer": "TFTF",
+        "solution": "Hai vế không âm. Bình phương và bỏ các số hạng chung, ta chỉ cần so sánh $\\sqrt{(1+a)(1+b)}$ và $\\sqrt{1+a+b}$. Chênh lệch giữa các biểu thức dưới căn là $ab\\ge0$. Dấu bằng đúng khi $ab=0$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dồn hai biến không âm và xét cực trị trên đoạn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "10.5b",
+        "prompt": "Cho $x,y,z\\ge0$ thỏa $\\sqrt{1+x^2}+\\sqrt{1+2y}+\\sqrt{1+2z}=5$. Tìm giá trị lớn nhất của $T=2x^3+y^3+z^3$.",
+        "options": [],
+        "answer": "$64$, đạt ở $(x,y,z)=(0,4,0)$ hoặc $(0,0,4)$.",
+        "solution": "Áp dụng hai lần bất đẳng thức $\\sqrt{1+a}+\\sqrt{1+b}\\ge1+\\sqrt{1+a+b}$ cho $x^2,2y,2z$ được $5\\ge2+\\sqrt{1+x^2+2y+2z}$. Do đó $0\\le x\\le2\\sqrt2$ và $y+z\\le4-x^2/2$. Suy ra $T\\le F(x)=2x^3+(4-x^2/2)^3$. Đạo hàm $F^{\\prime}(x)=3x[2x-(4-x^2/2)^2]$ đổi dấu từ âm sang dương ở $x=2$ vì $2x$ tăng và $(4-x^2/2)^2$ giảm trên đoạn. So sánh hai đầu mút được $\\max F=F(0)=64$. Tại $x=0$, dấu bằng yêu cầu $y+z=4$ và $yz=0$. Hai bộ tương ứng thỏa điều kiện gốc."
+      }
+    ]
   }
 ]
