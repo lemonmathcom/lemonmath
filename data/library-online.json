@@ -6957,5 +6957,264 @@
         "solution": "Đặt $z=3c$, ta có $a+b+z=3$ và $3P=abz(a^2+b^2+z^2)$ đối xứng theo $a,b,z$. Lấy $z$ là biến nhỏ nhất và đặt $t=a+b=3-z\\in[2;3)$. Từ $(a-b)^4\\ge0$ suy ra $ab(a^2+b^2)\\le t^4/8$, và $ab\\le t^2/4$. Do đó $3P\\le (3-t)t^4/8+t^2(3-t)^3/4$. Trừ $3$ khỏi cận trên được $-\\frac38(t-2)^2[t(t-1)(t-2)+2]\\le0$. Giá trị $P=1$ đạt khi $a=b=z=1$."
       }
     ]
+  },
+  {
+    "ma": "qbhsgu",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2021-2022",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2021–2022",
+    "nguon": "Đề số 2 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu, trang PDF 12. Đối chiếu lời giải trang PDF 39–42. Thời lượng luyện tập gợi ý 180 phút.",
+    "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/max-min-values",
+        "skill": "So sánh giá trị tại điểm tới hạn và hai đầu đoạn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.1",
+        "prompt": "Tìm giá trị lớn nhất và nhỏ nhất của $y=(x-18)\\sqrt{x^2+16}$ trên đoạn $[0;3]$.",
+        "options": [],
+        "answer": "Lớn nhất $-17\\sqrt{17}$, nhỏ nhất $-75$.",
+        "solution": "Đạo hàm là $2(x-1)(x-8)/\\sqrt{x^2+16}$. Điểm tới hạn duy nhất trong $(0;3)$ là $1$. Ba giá trị cần so sánh là $y(0)=-72$, $y(1)=-17\\sqrt{17}$ và $y(3)=-75$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Xét điều kiện để ba điểm cực trị tạo thành tam giác nhọn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.2",
+        "prompt": "Tìm $m$ để ba điểm cực trị của đồ thị $y=x^4-(m+1)x^2+2022$ là ba đỉnh của một tam giác nhọn.",
+        "options": [],
+        "answer": "$m>1$.",
+        "solution": "Đặt $t=m+1$. Đạo hàm $2x(2x^2-t)$ cho ba cực trị đúng khi $t>0$. Hai cực tiểu có hoành độ $\\pm\\sqrt{t/2}$ và tung độ $2022-t^2/4$. Đỉnh còn lại là $(0;2022)$. Tam giác cân có các góc ở đáy nhọn. Tích vô hướng của hai cạnh từ đỉnh bằng $-t/2+t^4/16$, dương đúng khi $t^3>8$. Vậy $m>1$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đưa phương trình lôgarit về hai giá trị của cùng hàm đồng biến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.3",
+        "prompt": "Giải phương trình $\\log_3\\sqrt{x^2-x+1}+\\log_{1/3}(1-2x)+2x=1-\\sqrt{x^2-x+1}$.",
+        "options": [],
+        "answer": "$x=0$.",
+        "solution": "Điều kiện $x<1/2$. Đặt $G(t)=\\log_3t+t$ trên $t>0$, là hàm đồng biến. Đổi cơ số và chuyển vế được $G(\\sqrt{x^2-x+1})=G(1-2x)$. Suy ra $\\sqrt{x^2-x+1}=1-2x$. Bình phương cho $3x(x-1)=0$. Chỉ $x=0$ thỏa điều kiện và phương trình."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm số thuận lợi theo cấp số cộng từ điều kiện chia hết",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.4",
+        "prompt": "Chọn đều một số tự nhiên có năm chữ số. Tính xác suất để số được chọn chia hết cho $7$ và có chữ số hàng đơn vị là $1$.",
+        "options": [],
+        "answer": "$\\frac{643}{45000}$.",
+        "solution": "Viết số cần đếm thành $10n+1$ với $1000\\le n\\le9999$. Điều kiện chia hết là $3n+1\\equiv0\\pmod7$, hay $n=7k+2$. Các giá trị $k$ là $143,\\ldots,1428$, cho $1286$ số. Chia cho $90000$ rồi rút gọn."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/antiderivatives",
+        "skill": "Tìm nguyên hàm bằng cách nhận ra đạo hàm của một lũy thừa",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.5",
+        "prompt": "Cho $F$ là nguyên hàm của $f(x)=\\sqrt{(\\ln x)^2+1}\\,\\frac{\\ln x}{x}$ trên $(0;+\\infty)$, biết $F(1)=1/3$. Tính $[F(e)]^2$.",
+        "options": [],
+        "answer": "$\\frac89$.",
+        "solution": "Lấy đạo hàm thấy $F(x)=\\frac13((\\ln x)^2+1)^{3/2}+C$. Thế $x=1$ được $C=0$, rồi thế $x=e$ và bình phương."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/sphere-equation",
+        "skill": "Dùng điểm nghịch đảo qua mặt cầu để tối ưu tổng khoảng cách",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.6",
+        "prompt": "Cho mặt cầu $(x+1)^2+(y-4)^2+z^2=8$ và hai điểm $A(3;0;0)$, $B(4;2;1)$. Tìm giá trị nhỏ nhất của $MA+2MB$ khi $M$ chạy trên mặt cầu.",
+        "options": [],
+        "answer": "$6\\sqrt2$.",
+        "solution": "Tâm $I=(-1;4;0)$, bán kính $R=2\\sqrt2$. Lấy $K=I+(A-I)/4=(0;3;0)$. Với $IM=R$ và $IA=2R$, khai triển bình phương khoảng cách cho $MA^2=4MK^2$. Vậy $MA+2MB=2(MK+MB)\\ge2BK=6\\sqrt2$. Điểm $K$ ở trong, còn $B$ ở ngoài mặt cầu, nên đoạn $BK$ cắt mặt cầu tại một điểm đạt dấu bằng."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính diện tích thiết diện hình thang vuông của hình chóp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.7a",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật với $AB=a$, $AD=b$, $SA\\perp(ABCD)$ và $SA=2a$. Điểm $M$ thuộc $SA$, $AM=x$ với $0<x<2a$. Tính diện tích thiết diện với mặt phẳng $(MBC)$.\n\n![Hình chóp và thiết diện MNCB, với H là hình chiếu lên BK](/assets/img/dropbox/qb-2021-2022-hinh-chop.png)",
+        "options": [],
+        "answer": "$\\frac{b(4a-x)}{4a}\\sqrt{a^2+x^2}$.",
+        "solution": "Qua $M$ kẻ đường song song $BC$ cắt $SD$ tại $N$. Thiết diện là hình thang vuông $MNCB$. Hai đáy có độ dài $b$ và $b(2a-x)/(2a)$ theo tam giác đồng dạng. Đường cao hình thang là $BM=\\sqrt{a^2+x^2}$ vì $BC\\perp(SAB)$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Dùng hai tỉ số thể tích để chia hình chóp thành hai phần bằng nhau",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.7b",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật với $AB=a$, $AD=b$, $SA\\perp(ABCD)$ và $SA=2a$. Điểm $M$ thuộc $SA$, $AM=x$ với $0<x<2a$. Tìm $x$ để mặt phẳng $(MBC)$ chia khối chóp thành hai phần có thể tích bằng nhau.\n\n![Hình chóp và thiết diện MNCB, với H là hình chiếu lên BK](/assets/img/dropbox/qb-2021-2022-hinh-chop.png)",
+        "options": [],
+        "answer": "$x=a(3-\\sqrt5)$.",
+        "solution": "Kẻ $MN\\parallel BC$ với $N\\in SD$ và đặt $t=SM/SA=SN/SD$. Khối phía đỉnh $S$ gồm $S.MBC$ và $S.MNC$. So với hai tứ diện $S.ABC$ và $S.ADC$, có thể tích cùng bằng nửa khối ban đầu, hai tỉ số thể tích lần lượt là $t$ và $t^2$. Vậy cần $t+t^2=1$. Do $0<t<1$, $t=(\\sqrt5-1)/2$, suy ra $x=2a(1-t)$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tối ưu thể tích qua đường vuông góc và bất đẳng thức diện tích",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.7c",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA\\perp(ABCD)$ và $SA=2a$. Điểm $K$ chạy trên đoạn $CD$. Gọi $H$ là hình chiếu của $S$ lên $BK$. Tìm $K$ để thể tích $S.ABH$ lớn nhất.\n\n![Hình chóp và thiết diện MNCB, với H là hình chiếu lên BK](/assets/img/dropbox/qb-2021-2022-hinh-chop.png)",
+        "options": [],
+        "answer": "$K=D$, thể tích lớn nhất $a^3/6$.",
+        "solution": "Vì $SA$ vuông góc đáy nên $H$ cũng là hình chiếu của $A$ lên $BK$. Tam giác $ABH$ vuông tại $H$ trong trường hợp không suy biến. Do $2AH\\cdot BH\\le AH^2+BH^2=a^2$, diện tích lớn nhất là $a^2/4$ nếu $AH=BH$. Khi đó tia $BK$ tạo góc $45^\\circ$ với $BA$, tức $BK=BD$ và $K=D$. Nhân diện tích với $SA/3$ được thể tích lớn nhất."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-integrals",
+        "skill": "Chứng minh hai cận của thương sai phân lôgarit bằng đạo hàm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.8",
+        "prompt": "Cho $0<a<b$. Chứng minh $\\frac2{a+b}<\\frac{\\ln b-\\ln a}{b-a}<\\frac{ab+1}{2ab}$.",
+        "options": [],
+        "answer": "Bất đẳng thức đúng với mọi $0<a<b$.",
+        "solution": "Với $x\\ge a$, đặt $F(x)=\\ln(x/a)-2(x-a)/(x+a)$ và $G(x)=\\frac{x-a}{2}(1+1/(ax))-\\ln(x/a)$. Ta có $F(a)=G(a)=0$, $F^{\\prime}(x)=(x-a)^2/[x(x+a)^2]$ và $G^{\\prime}(x)=(x-1)^2/(2x^2)$. Mỗi đạo hàm không âm và chỉ có thể bằng $0$ tại một điểm. Vì $b>a$, cả $F(b),G(b)$ đều dương. Chia hai bất đẳng thức thu được cho $b-a$ để kết luận."
+      }
+    ]
+  },
+  {
+    "ma": "gltmec",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "slug": "tuyen-chon-gia-lai-2021-de-tham-khao-so-03",
+    "tieu_de": "Tuyển chọn đề tham khảo tốt nghiệp Toán 2021 · Gia Lai · Đề 03",
+    "nguon": "Sở Giáo dục và Đào tạo Gia Lai, đề số 03. Đối chiếu câu 44–50 với đề và bảng đáp án ở trang PDF 54–56, lời giải ở trang 69–74. Lược câu 49 về số phức. Biên tập câu 47 sang trả lời ngắn và câu 50 sang đúng sai.",
+    "sourcePath": "Lớp 12/15-de-tham-khao-on-thi-tot-nghiep-thpt-2021-mon-toan-so-gddt-gia-lai.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính chi phí phủ mặt ngoài của hợp hai khối cầu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 44,
+        "prompt": "Một món trang sức là hợp của hai khối cầu bán kính $25$ cm có hai tâm cách nhau $40$ cm. Mạ vàng phần mặt ngoài với giá $470\\,000$ đồng/m². Biết chỏm cầu cao $h$ của mặt cầu bán kính $R$ có diện tích $2\\pi Rh$. Chi phí gần nhất với mức nào?\n\n![Hai khối cầu bằng nhau có phần giao nhau](/assets/img/dropbox/gl-2021-de03-hai-khoi-cau.png)",
+        "options": [
+          "172.000 đồng",
+          "664.000 đồng",
+          "694.000 đồng",
+          "564.000 đồng"
+        ],
+        "answer": "B",
+        "solution": "Mỗi mặt cầu mất phần chỏm nằm trong khối cầu kia. Mặt phẳng giao cắt ở trung điểm đoạn nối tâm nên $h=25-20=5$ cm. Diện tích cần mạ là $2(4\\pi\\cdot25^2-2\\pi\\cdot25\\cdot5)=4500\\pi$ cm², tức $0{,}45\\pi$ m². Chi phí xấp xỉ $664\\,000$ đồng."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/line-equation-space",
+        "skill": "Xác định đường vuông góc chung từ hai vectơ chỉ phương",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 45,
+        "prompt": "Trong $Oxyz$, cho $d_1\\colon (x-2)/3=(y-2)/1=z/3$ và $d_2\\colon (x-13)/3=(y-6)/(-1)=(z-4)/1$. Tìm đường thẳng cắt và vuông góc với cả $d_1,d_2$.",
+        "options": [
+          "$\\frac{x+1}{20}=\\frac{y+1}3=\\frac{z+3}9$",
+          "$\\frac{x+1}{20}=\\frac{y-1}3=\\frac{z+3}9$",
+          "$\\frac{x-10}2=\\frac{y-7}3=\\frac{z+3}{-3}$",
+          "$\\frac{x-8}2=\\frac{y-4}3=\\frac{z-6}{-3}$"
+        ],
+        "answer": "D",
+        "solution": "Gọi $M=(2+3t;2+t;3t)$, $N=(13+3s;6-s;4+s)$. Điều kiện $\\overrightarrow{MN}$ vuông góc với $(3;1;3)$ và $(3;-1;1)$ cho $11s-19t=-49$ và $11s-11t=-33$. Suy ra $t=2$ và $s=-1$. Đường cần tìm qua $M=(8;4;6)$ theo hướng $\\overrightarrow{MN}=(2;3;-3)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đếm các nghiệm đổi dấu của đạo hàm bằng các mức ngang",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 46,
+        "prompt": "Cho hàm bậc bốn $f$ có đồ thị đạo hàm như hình. Xét $g(x)=f(\\alpha x^2)-x$ với $\\alpha>0$. Gọi $m,n$ lần lượt là số điểm cực trị lớn nhất và nhỏ nhất của $g$ khi thay đổi $\\alpha$. Tính $m+n$.\n\n![Đồ thị đạo hàm bậc ba có ba nghiệm dương](/assets/img/dropbox/gl-2021-de03-do-thi-dao-ham.png)",
+        "options": [
+          "10",
+          "6",
+          "4",
+          "8"
+        ],
+        "answer": "D",
+        "solution": "Đặt $h(t)=\\sqrt t\\,f^{\\prime}(t)$ với $t\\ge0$. Đồ thị cho ba nghiệm dương $r_1<r_2<r_3$ và dấu của $h$ lần lượt là âm, dương, âm, dương. Thêm $h(0)=0$. Theo Rolle, $h^{\\prime}$ có ít nhất một nghiệm trong mỗi khoảng giữa bốn nghiệm này. Vì $2\\sqrt t\\,h^{\\prime}(t)=f^{\\prime}(t)+2tf^{\\prime\\prime}(t)$ là đa thức bậc ba nên có đúng một nghiệm mỗi khoảng, và không có nghiệm sau $r_3$. Với $t=\\alpha x^2$, điều kiện $g^{\\prime}(x)=0$ tương đương $h(t)=1/(2\\sqrt\\alpha)$ nếu $x>0$ và $h(t)=-1/(2\\sqrt\\alpha)$ nếu $x<0$. Mỗi khoảng bị chặn đóng góp tối đa hai lần cắt mức thích hợp và khoảng sau $r_3$ luôn đóng góp một. Khi mức đủ nhỏ, có $7$ giao điểm cắt mức, cho $7$ cực trị. Khi mức đủ lớn, còn đúng một. Vậy $m+n=8$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng hàm đồng biến để đưa bài toán lôgarit về tính chẵn lẻ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 47,
+        "prompt": "Có bao nhiêu cặp số nguyên $(x;y)$ thỏa $0\\le x\\le2020$ và $\\log_4(512x+768)+2x-1=2y+16^y$?",
+        "options": [],
+        "answer": "0",
+        "solution": "Vế trái bằng $\\log_4(2x+3)+(2x+3)$, còn $16^y=4^{2y}$. Dùng tính đồng biến của $F(t)=t+4^t$ suy ra $\\log_4(2x+3)=2y$, tức $2x+3=16^y$. Vì $2x+3\\ge3$, ta có $y\\ge1$. Khi đó vế phải chẵn còn vế trái lẻ."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/integral-applications",
+        "skill": "Khôi phục hiệu hai hàm từ các giao điểm và tính diện tích",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 48,
+        "prompt": "Cho $f(x)=ax^3+bx^2+cx-2$ và $g(x)=dx^2+ex+2$. Đồ thị của hai hàm cắt nhau tại ba điểm có hoành độ $-2,-1,1$. Tính tổng diện tích các miền kín giới hạn bởi hai đồ thị.\n\n![Hai miền gạch giữa hai đồ thị trên các khoảng từ âm hai đến một](/assets/img/dropbox/gl-2021-de03-dien-tich.png)",
+        "options": [
+          "$\\frac{37}6$",
+          "$\\frac{13}2$",
+          "$\\frac92$",
+          "$\\frac{37}{12}$"
+        ],
+        "answer": "A",
+        "solution": "Hiệu $f-g=k(x+2)(x+1)(x-1)$ có hằng số $-4$, nên $k=2$. Hiệu dương trên $(-2;-1)$ và âm trên $(-1;1)$. Một nguyên hàm của hiệu là $x^4/2+4x^3/3-x^2-4x$. Lấy tích phân hiệu trên đoạn đầu rồi trừ tích phân hiệu trên đoạn sau được $37/6$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/plane-equation",
+        "skill": "Suy ra tọa độ từ mặt cầu và điều kiện tam giác đều",
+        "levels": [
+          "NB",
+          "TH",
+          "VD",
+          "VD"
+        ],
+        "sourceNumber": 50,
+        "prompt": "Trong $Oxyz$, cho mặt cầu $(S)\\colon x^2+y^2+z^2-2x-2y-2z=0$ và $A=(2;2;0)$. Điểm $B\\in(S)$ có hoành độ dương và tam giác $OAB$ đều. Xét các khẳng định sau.\n\n![Tam giác đều OAB nằm trên mặt cầu](/assets/img/dropbox/gl-2021-de03-mat-cau.png)",
+        "options": [
+          "Mặt cầu có tâm $(1;1;1)$.",
+          "$B$ thuộc mặt phẳng $x+y=2$.",
+          "$B$ có tung độ bằng $2$.",
+          "Mặt phẳng $(OAB)$ có phương trình $x-y-z=0$."
+        ],
+        "answer": "TTFT",
+        "solution": "Tâm mặt cầu là $(1;1;1)$, bán kính $\\sqrt3$. Vì $OB=AB=OA=\\sqrt8$, ta có $x+y=2$ và $x^2+y^2+z^2=8$. Từ phương trình mặt cầu được $z=2$, nên $xy=0$. Hoành độ dương cho $B=(2;0;2)$. Tích có hướng của $\\overrightarrow{OA}$ và $\\overrightarrow{OB}$ cùng phương $(1;-1;-1)$, cho mặt phẳng $x-y-z=0$."
+      }
+    ]
   }
 ]
