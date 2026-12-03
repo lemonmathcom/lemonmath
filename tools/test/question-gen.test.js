@@ -344,6 +344,26 @@ test('kiểm lại điều kiện phép chia phân thức và điểm thi thử 
   }
 });
 
+test('kiểm lại khoảng cách hai tiếp điểm và số vị trí cắt nhau từ dữ kiện đề', () => {
+  const answer = (q) => Number((q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)]).replace(/\$|\\,/g, ''));
+  for (const q of generateAdvancedLesson('g9/practice-paper-grade10-2', 'VDC', 12)) {
+    const [, radius, distance, multiplier] = /bán kính \$(\d+)\$.*OM=(\d+)\$.*\$(\d+)\\cdot AB/.exec(q.q).map(Number);
+    // Put O at (0,0) and M at (distance,0). Both tangencies have x = radius²/distance.
+    const ab = 2 * Math.sqrt(radius ** 2 - (radius ** 2 / distance) ** 2);
+    assert.ok(Math.abs(answer(q) - multiplier * ab) < 1e-9, q.q);
+  }
+  for (const q of generateAdvancedLesson('g9/two-circle-positions', 'VDC', 12)) {
+    const [, r1, r2, step] = /bán kính \$(\d+)\$ cm và \$(\d+)\$ cm.*bằng \$(\d+)n/.exec(q.q).map(Number);
+    let count = 0;
+    for (let n = 1; n <= r1 + r2; n++) {
+      const d = step * n;
+      const chordOffset = (r1 ** 2 - r2 ** 2 + d ** 2) / (2 * d);
+      if (r1 ** 2 - chordOffset ** 2 > 1e-10) count++;
+    }
+    assert.strictEqual(answer(q), count, q.q);
+  }
+});
+
 test('đáp án trắc nghiệm nằm đúng chỗ (kiểm lại bằng phép tính)', () => {
   // bảng nhân / chia: đọc hai số trong đề, tính lại
   for (const rel of ['g3/six-times-table', 'g3/nine-times-table', 'g2/two-times-table']) {

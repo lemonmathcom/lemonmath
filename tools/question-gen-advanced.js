@@ -287,7 +287,7 @@ const coverage = require('./question-gen-advanced-coverage.js')({ int, pick, f, 
 const priority = require('./question-gen-advanced-priority.js')({ int, pick, f, numeric });
 const review = require('./question-gen-advanced-review.js')({ int, pick, f, numeric });
 
-module.exports = {
+const advanced = {
   ...require('./question-gen-advanced-extra.js')({ int, pick, f, paren, numeric }),
   ...additionalTopics,
   ...require('./question-gen-advanced-middle-school.js')({ int, pick, f, numeric }),
@@ -329,3 +329,14 @@ module.exports = {
   'g12/derivative-real-problems': { VDC: constrainedTank },
   'g12/angle-formulas-space': { VD: linePlaneAngle, ...additionalTopics['g12/angle-formulas-space'] }
 };
+
+const extraPractice = {
+  ...require('./question-gen-advanced-practice-gaps.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-mock-papers.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-skill-practice.js')({ int, pick, f, numeric })
+};
+for (const [lesson, levels] of Object.entries(extraPractice)) {
+  advanced[lesson] = { ...advanced[lesson], ...levels };
+}
+
+module.exports = advanced;
