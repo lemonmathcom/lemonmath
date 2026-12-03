@@ -901,6 +901,13 @@ a.off-miss { opacity: .45; }
 .cr-tab { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); font-weight: 700; text-decoration: none; }
 .cr-tab.on { background: var(--lemon); color: var(--lemon-ink); }
 .cr-auth { max-width: 460px; } .cr-auth input[type="email"], .cr-auth input[type="password"] { font: 700 1.1rem var(--font); padding: 11px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); width: 100%; }
+.cr-google { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid #747775; border-radius: 8px; background: #fff; color: #1f1f1f; font: 500 14px/20px "Google Sans", Arial, sans-serif; cursor: pointer; }
+.cr-google:hover { background: #f8faff; }
+.cr-google:disabled { opacity: .65; cursor: wait; }
+.cr-google img { flex: none; }
+.cr-or-email { display: flex; align-items: center; gap: 12px; margin: 0; color: var(--muted); font-size: .9rem; }
+.cr-or-email[hidden], #cr-google-msg:empty { display: none; }
+.cr-or-email::before, .cr-or-email::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
 .cr-agree { font-weight: 500; font-size: .92rem; line-height: 1.45; }
 .cr-code { margin: .3em 0; font: 800 clamp(1.45rem, 7.4vw, 2.1rem)/1.2 var(--head); letter-spacing: .08em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .cr-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin: .6em 0 1.2em; }

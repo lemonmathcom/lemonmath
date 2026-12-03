@@ -1,8 +1,8 @@
 /*
  * Lemonmath classroom API (Cloudflare Worker + D1).
  *
- * Teachers: sign up with email + password (the browser turns the password into a PBKDF2 hash first; the server keeps
- * only HMAC(PEPPER, that hash)). A recovery code shown once at sign-up replaces "forgot password" e-mails.
+ * Teachers sign up with Google or with email and a password. The browser hashes the password with PBKDF2, the
+ * server keeps HMAC(PEPPER, that hash), and a recovery code is shown once at password sign-up.
  * Classes hold a list of students, each with a 4-digit personal code. An assignment is a snapshot of questions from
  * the site's question bank, open to one class between open_at and close_at. The server decides the time: answers that
  * reach it after the deadline are refused, except answers locked on the student's phone before the deadline and sent
@@ -10,6 +10,7 @@
  *
  * Routes (JSON in, JSON out):
  *   POST /v1/auth/signup | /v1/auth/login | /v1/auth/recover | /v1/auth/logout
+ *   POST /v1/auth/google (exchange a Google authorization code for a teacher session)
  *   GET  /v1/me            DELETE /v1/me (removes the account and everything in it)
  *   GET  /v1/classes       POST /v1/classes        GET|PATCH|DELETE /v1/classes/:id
  *   GET  /v1/classes/:id/assignments              POST /v1/assignments
@@ -18,11 +19,11 @@
  *   POST /v1/hw/:code/join (a student types their own name, when the class allows it)
  *   POST /v1/journey/new | /sync | /view | /delete (a student's "learning code": progress kept without an account)
  *   POST /v1/groups/new | /peek | /join | /sync | /cheer | /room | /admin | /leave | /delete (study groups, no accounts)
- *   GET  /v1/info (is e-mail switched on?)   POST /v1/auth/reset-request | /v1/auth/reset (6-digit code by e-mail)   POST /v1/me/recovery (new recovery code)
+ *   GET  /v1/info (e-mail and Google availability)   POST /v1/auth/reset-request | /v1/auth/reset (6-digit code by e-mail)   POST /v1/me/recovery (new recovery code)
  * Two kinds of assignment: homework (mode "home", any window, time limit optional) and tests (mode "test": a start time,
  * a time limit, a few minutes to come in late, personal code and shuffling always on, answers shown after closing).
  * E-mail (welcome mail with the recovery code, password reset codes) goes through Resend when the secret RESEND_API_KEY
- * is set; without it everything else works and the recovery code is the only way back in.
+ * is set. Without it, password accounts can use their recovery code to set a new password.
  * A daily cron removes assignments 30 days after they close, with their answers, and expired sessions,
  * and tidies study groups (members away 60 days, groups quiet for 90 days).
  */
@@ -88,6 +89,7 @@ async function route(req, env, ctx) {
     if (m === 'POST' && b === 'reset-request') return resetRequest(req, env, ctx);
     if (m === 'POST' && b === 'reset') return resetWithCode(req, env);
     if (m === 'POST' && b === 'login') return login(req, env);
+    if (m === 'POST' && b === 'google') return googleAuth(req, env);
     if (m === 'POST' && b === 'recover') return recover(req, env);
     if (m === 'POST' && b === 'logout') return logout(req, env);
   }
@@ -108,7 +110,7 @@ async function route(req, env, ctx) {
     if (b === 'leave') return groupLeave(req, env);
     if (b === 'delete') return groupDelete(req, env);
   }
-  if (a === 'info' && !b && m === 'GET') return json({ email: !!env.RESEND_API_KEY, now: Date.now() });
+  if (a === 'info' && !b && m === 'GET') return json({ email: !!env.RESEND_API_KEY, google: googleClientId(env), now: Date.now() });
   if (a === 'me' && b === 'recovery' && m === 'POST') return newRecovery(req, env, ctx);
   if (a === 'me' && !b) {
     if (m === 'GET') { const t = await auth(req, env); return json({ teacher: pubTeacher(t), now: Date.now() }); }
@@ -185,7 +187,11 @@ function num(v, lo, hi, dflt) { const n = Number(v); if (!Number.isFinite(n)) re
 function nickOf(name) { const w = String(name).trim().split(/\s+/); return w[w.length - 1] || name; }
 
 /* ------------------------------------------------------------------ teacher accounts */
-function pubTeacher(t) { return { id: t.id, email: t.email, name: t.name, school: t.school }; }
+function pubTeacher(t) {
+  const teacher = { id: t.id, email: t.email, name: t.name, school: t.school };
+  if (t.google_sub) teacher.google = true;
+  return teacher;
+}
 
 async function newSession(env, teacherId) {
   const token = hex(randBytes(32)), now = Date.now();
@@ -206,13 +212,70 @@ async function signup(req, env, ctx) {
   if (!isEmail(email)) fail(400, 'bad_email');
   if (!name) fail(400, 'bad_name');
   if (!isPwHash(b.pw)) fail(400, 'bad_password');
-  if (await env.DB.prepare('SELECT 1 FROM teachers WHERE email = ?').bind(email).first()) fail(409, 'email_taken');
   const id = randId(16), rc = randCode(12), now = Date.now();
-  await env.DB.prepare('INSERT INTO teachers (id, email, name, school, pw, rc, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)')
-    .bind(id, email, name, school, await hmac(env, 'pw:' + email + ':' + b.pw), await hmac(env, 'rc:' + email + ':' + rc), now).run();
+  const created = await env.DB.prepare('INSERT INTO teachers (id, email, name, school, pw, rc, created_at) VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT(email) DO NOTHING RETURNING id')
+    .bind(id, email, name, school, await hmac(env, 'pw:' + email + ':' + b.pw), await hmac(env, 'rc:' + email + ':' + rc), now).first();
+  if (!created) fail(409, 'email_taken');
   const token = await newSession(env, id), shown = rc.match(/.{4}/g).join('-');
   const mailed = await mailLater(env, ctx, 'welcome', email, mailWelcome(name, shown, b.lang === 'en'));
   return json({ token, teacher: { id, email, name, school }, recovery: shown, mailed, now });
+}
+
+function googleClientId(env) {
+  return env.GOOGLE_CLIENT_SECRET && env.GOOGLE_CLIENT_ID ? env.GOOGLE_CLIENT_ID : null;
+}
+
+async function googleProfile(env, code, verifier, redirectUri) {
+  try {
+    const token = await fetch('https://oauth2.googleapis.com/token', {
+      method: 'POST', redirect: 'error', signal: AbortSignal.timeout(10000),
+      body: new URLSearchParams({
+        grant_type: 'authorization_code', client_id: googleClientId(env), client_secret: env.GOOGLE_CLIENT_SECRET,
+        code, code_verifier: verifier, redirect_uri: redirectUri
+      })
+    });
+    if (!token.ok) return null;
+    const { access_token: accessToken } = await token.json();
+    if (typeof accessToken !== 'string' || !accessToken) return null;
+    const profile = await fetch('https://openidconnect.googleapis.com/v1/userinfo', {
+      headers: { Authorization: 'Bearer ' + accessToken }, redirect: 'error', signal: AbortSignal.timeout(10000)
+    });
+    return profile.ok ? await profile.json() : null;
+  } catch {
+    return null;
+  }
+}
+
+async function googleAuth(req, env) {
+  if (!googleClientId(env)) fail(503, 'google_off');
+  const origin = req.headers.get('origin') || '';
+  if (!corsHeaders(env, origin)['Access-Control-Allow-Origin']) fail(403, 'origin');
+  const b = await readBody(req, 8e3), isSignup = b.mode === 'signup';
+  if (typeof b.code !== 'string' || !b.code || b.code.length > 2048 ||
+      typeof b.verifier !== 'string' || !/^[A-Za-z0-9_-]{43}$/.test(b.verifier) ||
+      (b.lang !== 'vi' && b.lang !== 'en') || (!isSignup && b.mode !== 'login')) fail(400, 'google_failed');
+  if (isSignup && b.agree !== true) fail(400, 'need_agree');
+  const redirectUri = origin + (b.lang === 'vi' ? '/vi/lop-hoc/' : '/classroom/');
+  const profile = await googleProfile(env, b.code, b.verifier, redirectUri);
+  if (typeof profile?.sub !== 'string' || !/^[\x21-\x7e]{1,255}$/.test(profile.sub)) fail(401, 'google_failed');
+  const email = normEmail(profile.email);
+  if (profile.email_verified !== true || !isEmail(email)) fail(401, 'google_email_unverified');
+
+  const findTeacher = () => env.DB.prepare('SELECT * FROM teachers WHERE google_sub = ?').bind(profile.sub).first();
+  let t = await findTeacher();
+  if (!t && !isSignup) {
+    if (await env.DB.prepare('SELECT 1 FROM teachers WHERE email = ?').bind(email).first()) fail(409, 'google_email_taken');
+    fail(404, 'google_missing');
+  }
+  if (!t) {
+    const name = clean(b.name, 80) || clean(profile.name, 80) || clean(email.split('@')[0], 80);
+    // The empty password and recovery fields disable those methods for Google accounts.
+    await env.DB.prepare("INSERT INTO teachers (id, email, name, school, pw, rc, created_at, google_sub) VALUES (?, ?, ?, ?, '', '', ?, ?) ON CONFLICT DO NOTHING")
+      .bind(randId(16), email, name, clean(b.school, 120), Date.now(), profile.sub).run();
+    t = await findTeacher();
+    if (!t) fail(409, 'google_email_taken');
+  }
+  return json({ token: await newSession(env, t.id), teacher: pubTeacher(t), now: Date.now() });
 }
 
 async function checkLock(t) { if (t && t.locked_until > Date.now()) fail(429, 'locked', { until: t.locked_until }); }
@@ -225,7 +288,7 @@ async function noteFail(env, t) {
 async function login(req, env) {
   const b = await readBody(req), email = normEmail(b.email);
   if (!isEmail(email) || !isPwHash(b.pw)) fail(401, 'bad_login');
-  const t = await env.DB.prepare('SELECT * FROM teachers WHERE email = ?').bind(email).first();
+  const t = await env.DB.prepare("SELECT * FROM teachers WHERE email = ? AND pw <> ''").bind(email).first();
   await checkLock(t);
   if (!t || !same(await hmac(env, 'pw:' + email + ':' + b.pw), t.pw)) { await noteFail(env, t); fail(401, 'bad_login'); }
   if (t.fails) await env.DB.prepare('UPDATE teachers SET fails = 0 WHERE id = ?').bind(t.id).run();
@@ -235,7 +298,7 @@ async function login(req, env) {
 async function recover(req, env) {
   const b = await readBody(req), email = normEmail(b.email), rc = normRc(b.recovery);
   if (!isEmail(email) || rc.length !== 12 || !isPwHash(b.pw)) fail(401, 'bad_recovery');
-  const t = await env.DB.prepare('SELECT * FROM teachers WHERE email = ?').bind(email).first();
+  const t = await env.DB.prepare("SELECT * FROM teachers WHERE email = ? AND pw <> ''").bind(email).first();
   await checkLock(t);
   if (!t || !same(await hmac(env, 'rc:' + email + ':' + rc), t.rc)) { await noteFail(env, t); fail(401, 'bad_recovery'); }
   const nrc = randCode(12);
@@ -729,7 +792,7 @@ async function resetRequest(req, env, ctx) {
   const b = await readBody(req), email = normEmail(b.email), now = Date.now();
   if (!env.RESEND_API_KEY) fail(503, 'email_off');
   if (!isEmail(email)) fail(400, 'bad_email');
-  const t = await env.DB.prepare('SELECT id FROM teachers WHERE email = ?').bind(email).first();
+  const t = await env.DB.prepare("SELECT id FROM teachers WHERE email = ? AND pw <> ''").bind(email).first();
   if (t) {
     const r = await env.DB.prepare('SELECT * FROM resets WHERE email = ?').bind(email).first();
     const inHour = r && r.window_start > now - 3600e3 ? r.sent : 0;
@@ -753,7 +816,7 @@ async function resetWithCode(req, env) {
     await env.DB.prepare('UPDATE resets SET tries = tries + 1 WHERE email = ?').bind(email).run();
     fail(400, 'bad_code', { left: Math.max(0, RESET_TRIES - r.tries - 1) });
   }
-  const t = await env.DB.prepare('SELECT * FROM teachers WHERE email = ?').bind(email).first();
+  const t = await env.DB.prepare("SELECT * FROM teachers WHERE email = ? AND pw <> ''").bind(email).first();
   if (!t) fail(400, 'bad_code');
   await env.DB.batch([
     env.DB.prepare('UPDATE teachers SET pw = ?, fails = 0, locked_until = 0 WHERE id = ?').bind(await hmac(env, 'pw:' + email + ':' + b.pw), t.id),
@@ -765,7 +828,9 @@ async function resetWithCode(req, env) {
 
 /* A new recovery code for a teacher who is logged in (shown once, and e-mailed when e-mail is on). */
 async function newRecovery(req, env, ctx) {
-  const t = await auth(req, env), b = await readBody(req), rc = randCode(12), shown = rc.match(/.{4}/g).join('-');
+  const t = await auth(req, env);
+  if (!t.pw) fail(400, 'google_only');
+  const b = await readBody(req), rc = randCode(12), shown = rc.match(/.{4}/g).join('-');
   await env.DB.prepare('UPDATE teachers SET rc = ? WHERE id = ?').bind(await hmac(env, 'rc:' + t.email + ':' + rc), t.id).run();
   const mailed = await mailLater(env, ctx, 'recovery', t.email, mailRecovery(t.name, shown, b.lang === 'en'));
   return json({ recovery: shown, mailed, now: Date.now() });

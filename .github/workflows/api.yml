@@ -109,6 +109,20 @@ jobs:
           if ! printf %s "$K" | grep -Eq '^re_[A-Za-z0-9_]{10,}$'; then echo "::error::RESEND_API_KEY phải bắt đầu bằng re_ (có thể đã dán thừa chữ)."; exit 1; fi
           printf %s "$K" | npx wrangler secret put RESEND_API_KEY
 
+      - name: Google sign-in credentials
+        if: steps.ready.outputs.ok == 'true'
+        working-directory: api
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+        run: |
+          if [ -z "$GOOGLE_CLIENT_ID" ] && [ -z "$GOOGLE_CLIENT_SECRET" ]; then exit 0; fi
+          if [ -z "$GOOGLE_CLIENT_ID" ] || [ -z "$GOOGLE_CLIENT_SECRET" ]; then
+            echo "::error::Cần cả GOOGLE_CLIENT_ID và GOOGLE_CLIENT_SECRET để bật đăng nhập Google."
+            exit 1
+          fi
+          node -e 'const { GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET } = process.env; console.log(JSON.stringify({ GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET }))' | npx wrangler secret bulk
+
       - name: Check the API answers
         if: steps.ready.outputs.ok == 'true'
         run: |

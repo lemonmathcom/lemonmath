@@ -1,6 +1,6 @@
 /*
  * Lemonmath, "My classes" (teachers): /vi/lop-hoc/ and /classroom/.
- * A teacher account (email + password; a recovery code, and when e-mail is switched on a 6-digit code by e-mail),
+ * A teacher account (Google or email + password with recovery),
  * classes with a list of students and a 4-digit personal code for each, two kinds of assignment built from the site's
  * question bank (homework with a wide window; a test with a start time and a short time limit), and a results board. Data lives in the classroom API (api/, Cloudflare Worker + D1).
  * The password never leaves the browser: it is turned into a PBKDF2 hash here, and the server stores only a keyed
@@ -11,6 +11,7 @@
   var d = document, vi = d.documentElement.lang === 'vi', app = d.getElementById('cr-app');
   if (!app) return;
   var API = (app.getAttribute('data-api') || '').replace(/\/+$/, ''), BANK = app.getAttribute('data-bank'), HW = app.getAttribute('data-hw'), SC = app.getAttribute('data-sc'), KEY = 'lm-teacher';
+  var LANG = vi ? 'vi' : 'en', GOOGLE_KEY = 'lm-teacher-google';
   function $(s, r) { return (r || d).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); }
   function el(tag, cls, html) { var e = d.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
@@ -41,12 +42,21 @@
 
   var T = vi ? {
     login: 'Đăng nhập', signup: 'Tạo tài khoản giáo viên', forgot: 'Quên mật khẩu', logout: 'Đăng xuất', account: 'Tài khoản',
+    googleLogin: 'Đăng nhập bằng Google', googleSignup: 'Đăng ký bằng Google', orEmail: 'Hoặc dùng email',
+    googleErrors: {
+      google_failed: 'Chưa đăng nhập được bằng Google. Thầy cô thử lại nhé.',
+      google_off: 'Hiện chưa thể đăng nhập bằng Google. Thầy cô thử lại sau nhé.',
+      google_missing: 'Tài khoản Google này chưa có tài khoản giáo viên. Thầy cô chọn Tạo tài khoản để đăng ký.',
+      google_email_taken: 'Email này đã có tài khoản giáo viên. Thầy cô đăng nhập bằng phương thức đã dùng khi đăng ký nhé.',
+      google_email_unverified: 'Thầy cô chọn tài khoản Google có email đã xác minh nhé.',
+      google_only: 'Thầy cô dùng tài khoản Google đã đăng ký để đăng nhập lại.'
+    },
     email: 'Email', pw: 'Mật khẩu', pw2: 'Nhập lại mật khẩu', pwNew: 'Mật khẩu mới', name: 'Họ tên hiển thị', nameHint: 'Học sinh và phụ huynh sẽ thấy tên này. Ví dụ: Cô Nguyễn Thị Lan', pwHint: 'Ít nhất 8 kí tự', newAcc: 'Tạo tài khoản', forgotQ: 'Quên mật khẩu?', backLogin: '← Quay lại đăng nhập', resetH: 'Đặt lại mật khẩu', school: 'Trường (không bắt buộc)', rc: 'Mã khôi phục (12 kí tự)',
     agree: 'Tôi là giáo viên. Tôi đồng ý để Lemonmath lưu danh sách học sinh, mã cá nhân và bài làm của lớp tôi để chấm bài và báo kết quả cho tôi. Bài làm tự xóa 30 ngày sau khi bài đóng; tôi có thể xóa lớp hoặc cả tài khoản bất cứ lúc nào. Tôi sẽ báo cho học sinh và phụ huynh biết việc này. <a href="/vi/bao-mat/" target="_blank" rel="noopener">Xem Chính sách bảo mật</a>.',
     needAgree: 'Thầy cô vui lòng đánh dấu ô đồng ý ở trên.', short: 'Mật khẩu cần ít nhất 8 kí tự.', mismatch: 'Hai mật khẩu chưa giống nhau.', fill: 'Thầy cô điền đủ các ô nhé.',
-    errs: { bad_login: 'Email hoặc mật khẩu chưa đúng.', bad_recovery: 'Email hoặc mã khôi phục chưa đúng.', email_taken: 'Email này đã có tài khoản. Thầy cô bấm Đăng nhập, hoặc Quên mật khẩu.', bad_email: 'Email chưa đúng dạng.', locked: 'Thử sai nhiều lần nên tài khoản tạm khóa 15 phút. Thầy cô thử lại sau nhé.', offline: 'Chưa kết nối được máy chủ. Thầy cô kiểm tra mạng rồi thử lại.', too_many_today: 'Hôm nay thầy cô đã giao nhiều bài, mai thử lại nhé.', bad_time: 'Giờ đóng phải sau giờ mở.', need_duration: 'Bài kiểm tra cần thời gian làm bài (phút).', bad_code: 'Mã chưa đúng hoặc đã hết hạn.', email_off: 'Chưa bật gửi email. Thầy cô dùng mã khôi phục nhé.', past: 'Giờ đóng đã qua rồi.', too_long: 'Mỗi bài mở tối đa 60 ngày.', no_students: 'Danh sách học sinh đang trống.', too_many_students: 'Mỗi lớp tối đa 80 học sinh.', too_many_classes: 'Mỗi tài khoản tối đa 40 lớp.', server: 'Máy chủ gặp lỗi. Thầy cô thử lại sau ít phút.' },
+    errs: { bad_login: 'Email hoặc mật khẩu chưa đúng.', bad_recovery: 'Email hoặc mã khôi phục chưa đúng.', email_taken: 'Email này đã có tài khoản. Thầy cô chọn Đăng nhập và dùng phương thức đã đăng ký nhé.', bad_email: 'Email chưa đúng dạng.', locked: 'Thử sai nhiều lần nên tài khoản tạm khóa 15 phút. Thầy cô thử lại sau nhé.', offline: 'Chưa kết nối được máy chủ. Thầy cô kiểm tra mạng rồi thử lại.', too_many_today: 'Hôm nay thầy cô đã giao nhiều bài, mai thử lại nhé.', bad_time: 'Giờ đóng phải sau giờ mở.', need_duration: 'Bài kiểm tra cần thời gian làm bài (phút).', bad_code: 'Mã chưa đúng hoặc đã hết hạn.', email_off: 'Chưa bật gửi email. Thầy cô dùng mã khôi phục nhé.', past: 'Giờ đóng đã qua rồi.', too_long: 'Mỗi bài mở tối đa 60 ngày.', no_students: 'Danh sách học sinh đang trống.', too_many_students: 'Mỗi lớp tối đa 80 học sinh.', too_many_classes: 'Mỗi tài khoản tối đa 40 lớp.', server: 'Máy chủ gặp lỗi. Thầy cô thử lại sau ít phút.' },
     rcTitle: 'Mã khôi phục của thầy cô', rcLead: 'Thầy cô chép lại mã này và cất ở chỗ an toàn (sổ tay, ghi chú trên điện thoại). Khi quên mật khẩu, mã này giúp đặt mật khẩu mới. Mã chỉ hiện một lần trên màn hình.', rcMailed: 'Mã cũng đã được gửi vào email đăng kí của thầy cô (xem cả mục Thư rác nếu chưa thấy).',
-    viaMail: 'Nhận mã qua email', viaRc: 'Dùng mã khôi phục', sendCode: 'Gửi mã vào email', code6: 'Mã 6 số trong email', sentCode: function (m) { return 'Nếu email này có tài khoản, Lemonmath vừa gửi một mã 6 số (dùng được trong ' + m + ' phút). Xem cả mục Thư rác.'; }, setPw: 'Đặt mật khẩu mới',
+    viaMail: 'Nhận mã qua email', viaRc: 'Dùng mã khôi phục', sendCode: 'Gửi mã vào email', code6: 'Mã 6 số trong email', sentCode: function (m) { return 'Nếu email này có tài khoản dùng mật khẩu, Lemonmath vừa gửi một mã 6 số (dùng được trong ' + m + ' phút). Xem cả mục Thư rác.'; }, setPw: 'Đặt mật khẩu mới',
     rcNew: 'Tạo mã khôi phục mới', rcNewLead: 'Làm mất mã khôi phục? Tạo mã mới: mã cũ sẽ không dùng được nữa.', sureRc: 'Tạo mã khôi phục mới? Mã cũ sẽ không dùng được nữa.', rcCopy: 'Sao chép mã', rcSave: 'Tải về máy', rcDone: 'Tôi đã lưu mã', copied: 'Đã sao chép',
     hello: 'Xin chào', classes: 'Lớp của tôi', noClass: 'Thầy cô chưa có lớp nào. Tạo lớp đầu tiên ở dưới.', newClass: 'Tạo lớp mới', className: 'Tên lớp (ví dụ: 10A1)', grade: 'Khối lớp', namesL: 'Danh sách học sinh, mỗi dòng một em, theo thứ tự trong sổ', namesPh: 'Nguyễn Văn An\nTrần Thị Bình\nLê Minh Châu', create: 'Tạo lớp',
     rosterH: 'Danh sách học sinh', ways2: { list: ['Nhập danh sách ngay', 'Dán tên từ sổ điểm hoặc Excel, mỗi dòng một em. Mỗi em có sẵn mã cá nhân để in phát trên lớp.'], self: ['Để học sinh tự nhập tên', 'Không cần nhập gì bây giờ. Lần đầu vào làm bài, mỗi em tự gõ họ tên và nhận mã cá nhân. Thầy cô xem lại và sửa tên sau.'] },
@@ -110,12 +120,21 @@
     keyH: 'ĐÁP ÁN VÀ LỜI GIẢI', keyLbl: 'Đáp án', exH: 'Lời giải từng câu', ansIs: 'Đáp án', mxLine: 'Mức độ', lvN: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao' }
   } : {
     login: 'Log in', signup: 'Create a teacher account', forgot: 'Forgot password', logout: 'Log out', account: 'Account',
+    googleLogin: 'Sign in with Google', googleSignup: 'Sign up with Google', orEmail: 'Or use email',
+    googleErrors: {
+      google_failed: 'Google sign-in could not be completed. Please try again.',
+      google_off: 'Google sign-in is currently unavailable. Please try again later.',
+      google_missing: 'This Google account has no teacher account yet. Choose Create account to sign up.',
+      google_email_taken: 'This email already has a teacher account. Sign in using the method you used to register.',
+      google_email_unverified: 'Choose a Google account with a verified email address.',
+      google_only: 'Sign in with the Google account you used to register.'
+    },
     email: 'Email', pw: 'Password', pw2: 'Password again', pwNew: 'New password', name: 'Display name', nameHint: 'Students and parents will see it. For example: Ms Lan Nguyen', pwHint: 'At least 8 characters', newAcc: 'Create an account', forgotQ: 'Forgot your password?', backLogin: '← Back to log in', resetH: 'Reset your password', school: 'School (optional)', rc: 'Recovery code (12 characters)',
     agree: 'I am a teacher. I agree that Lemonmath keeps my class list, the personal codes and my students’ answers to mark the work and report to me. Answers are deleted 30 days after an assignment closes; I can delete a class or the whole account at any time. I will let my students and their parents know. <a href="/privacy/" target="_blank" rel="noopener">Read the privacy policy</a>.',
     needAgree: 'Please tick the agreement box above.', short: 'The password needs at least 8 characters.', mismatch: 'The two passwords are not the same.', fill: 'Please fill in every box.',
-    errs: { bad_login: 'Email or password is not right.', bad_recovery: 'Email or recovery code is not right.', email_taken: 'This email already has an account. Log in, or use Forgot password.', bad_email: 'That email does not look right.', locked: 'Too many wrong tries, so the account is locked for 15 minutes. Please try later.', offline: 'Could not reach the server. Check your connection and try again.', too_many_today: 'You have set many assignments today. Please try tomorrow.', bad_time: 'The closing time must be after the opening time.', need_duration: 'A test needs a time limit (minutes).', bad_code: 'The code is not right or has expired.', email_off: 'Email is not switched on yet. Please use your recovery code.', past: 'The closing time has already passed.', too_long: 'An assignment can stay open for at most 60 days.', no_students: 'The class list is empty.', too_many_students: 'A class can have at most 80 students.', too_many_classes: 'An account can have at most 40 classes.', server: 'The server hit an error. Please try again in a few minutes.' },
+    errs: { bad_login: 'Email or password is not right.', bad_recovery: 'Email or recovery code is not right.', email_taken: 'This email already has an account. Choose Log in and use the method you registered with.', bad_email: 'That email does not look right.', locked: 'Too many wrong tries, so the account is locked for 15 minutes. Please try later.', offline: 'Could not reach the server. Check your connection and try again.', too_many_today: 'You have set many assignments today. Please try tomorrow.', bad_time: 'The closing time must be after the opening time.', need_duration: 'A test needs a time limit (minutes).', bad_code: 'The code is not right or has expired.', email_off: 'Email is not switched on yet. Please use your recovery code.', past: 'The closing time has already passed.', too_long: 'An assignment can stay open for at most 60 days.', no_students: 'The class list is empty.', too_many_students: 'A class can have at most 80 students.', too_many_classes: 'An account can have at most 40 classes.', server: 'The server hit an error. Please try again in a few minutes.' },
     rcTitle: 'Your recovery code', rcLead: 'Write this code down and keep it somewhere safe (a notebook, a note on your phone). If you forget your password, it lets you set a new one. It is shown on screen only once.', rcMailed: 'It has also been sent to your sign-up email (check the spam folder if you cannot see it).',
-    viaMail: 'Get a code by email', viaRc: 'Use my recovery code', sendCode: 'Email me a code', code6: '6-digit code from the email', sentCode: function (m) { return 'If this email has an account, Lemonmath has just sent a 6-digit code (it works for ' + m + ' minutes). Check the spam folder too.'; }, setPw: 'Set the new password',
+    viaMail: 'Get a code by email', viaRc: 'Use my recovery code', sendCode: 'Email me a code', code6: '6-digit code from the email', sentCode: function (m) { return 'If this email has a password account, Lemonmath has just sent a 6-digit code (it works for ' + m + ' minutes). Check the spam folder too.'; }, setPw: 'Set the new password',
     rcNew: 'Make a new recovery code', rcNewLead: 'Lost your recovery code? Make a new one; the old one will stop working.', sureRc: 'Make a new recovery code? The old one will stop working.', rcCopy: 'Copy the code', rcSave: 'Save to this device', rcDone: 'I have saved the code', copied: 'Copied',
     hello: 'Hello', classes: 'My classes', noClass: 'You have no classes yet. Create the first one below.', newClass: 'Create a class', className: 'Class name (e.g. 10A1)', grade: 'Grade', namesL: 'Students, one per line, in register order', rosterH: 'Student list', ways2: { list: ['Enter the list now', 'Paste names from your register or a spreadsheet, one per line. Each student gets a personal code you can print and hand out.'], self: ['Let students type their names', 'Nothing to enter now. The first time they open an assignment, each student types their full name and gets a personal code. You can check and fix names later.'] },
     selfJoinL: 'Let students who are not on the list type their name when they open an assignment', selfJoinHint: 'Names typed by students are marked “added” so you can check them. Untick this once the list is complete.',
@@ -192,7 +211,10 @@
       });
     }, function () { throw { error: 'offline' }; });
   }
-  function errText(e) { return (e && T.errs[e.error]) || T.errs.server; }
+  function errText(e) {
+    if (e && e.error === 'need_agree') return T.needAgree;
+    return (e && (T.errs[e.error] || T.googleErrors[e.error])) || T.errs.server;
+  }
   function pwHash(email, pw) {
     var enc = new TextEncoder();
     return crypto.subtle.importKey('raw', enc.encode(pw), 'PBKDF2', false, ['deriveBits']).then(function (k) {
@@ -237,8 +259,6 @@
   var timer = 0;
   function go(h) { if (location.hash === h) render(); else location.hash = h; }
   window.addEventListener('hashchange', render);
-  app.hidden = false;
-  render();
   function render() {
     clearInterval(timer);
     var h = location.hash.replace(/^#\/?/, '').split('/'), lead = d.querySelector('.teach .lead');
@@ -259,9 +279,79 @@
   var info = null;
   function getInfo() {
     if (info) return Promise.resolve(info);
-    return fetch(API + '/v1/info', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) { info = j; return j; }, function () { return { email: false }; });
+    return fetch(API + '/v1/info', { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('info');
+      return r.json();
+    }).then(function (j) { info = j; return j; }, function () { return {}; });
   }
-  var LANG = vi ? 'vi' : 'en';
+
+  function googleRedirect() { return location.origin + (vi ? '/vi/lop-hoc/' : '/classroom/'); }
+  function base64url(bytes) {
+    return btoa(String.fromCharCode.apply(null, bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  async function startGoogle(clientId, mode, form, btn) {
+    var msg = $('#cr-google-msg', form), signup = mode === 'signup';
+    if (signup && !$('#cr-agree', form).checked) { msg.textContent = T.needAgree; $('#cr-agree', form).focus(); return; }
+    var submit = $('#cr-go', form);
+    busy(btn, true); busy(submit, true); msg.textContent = T.loading;
+    try {
+      var state = base64url(crypto.getRandomValues(new Uint8Array(32)));
+      var verifier = base64url(crypto.getRandomValues(new Uint8Array(32)));
+      var pending = { state: state, verifier: verifier, mode: mode, at: Date.now() };
+      if (signup) {
+        pending.agree = true;
+        pending.name = $('#cr-name', form).value;
+        pending.school = $('#cr-school', form).value;
+      }
+      var digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier));
+      if (!form.isConnected) return;
+      sessionStorage.setItem(GOOGLE_KEY, JSON.stringify(pending));
+      var url = new URL('https://accounts.google.com/o/oauth2/v2/auth');
+      url.search = new URLSearchParams({ client_id: clientId, redirect_uri: googleRedirect(), response_type: 'code',
+        scope: 'openid email profile', state: state, code_challenge: base64url(new Uint8Array(digest)), code_challenge_method: 'S256', prompt: 'select_account', hl: LANG });
+      location.assign(url.href);
+    } catch (e) {
+      busy(btn, false); busy(submit, false); msg.textContent = T.googleErrors.google_failed;
+    }
+  }
+
+  function finishGoogle() {
+    var url = new URL(location.href), p = url.searchParams;
+    if (!p.has('state') || (!p.has('code') && !p.has('error'))) return false;
+    var pending;
+    try {
+      pending = JSON.parse(sessionStorage.getItem(GOOGLE_KEY));
+      sessionStorage.removeItem(GOOGLE_KEY);
+    } catch (e) {}
+    var mode = pending && pending.mode === 'signup' ? 'signup' : 'login';
+    var code = p.get('code'), state = p.get('state'), issuer = p.get('iss'), error = p.has('error');
+    ['code', 'state', 'iss', 'error', 'error_description', 'error_uri', 'scope', 'authuser', 'hd', 'prompt'].forEach(function (key) { p.delete(key); });
+    url.hash = mode === 'signup' ? '#/dang-ki' : '#/';
+    history.replaceState(null, '', url.href);
+    if (me && me.token) { render(); return true; }
+    function showError(e) {
+      authView(mode);
+      if (mode === 'signup' && pending.state === state) {
+        $('#cr-name').value = pending.name || '';
+        $('#cr-school').value = pending.school || '';
+        $('#cr-agree').checked = pending.agree === true;
+      }
+      $('#cr-google-msg').textContent = errText(e);
+    }
+    if (!pending || pending.state !== state || Date.now() - pending.at > 10 * 60e3 ||
+        !code || error || (issuer && issuer !== 'https://accounts.google.com')) {
+      showError({ error: 'google_failed' });
+      return true;
+    }
+    app.innerHTML = '<p role="status">' + T.loading + '</p>';
+    api('POST', '/v1/auth/google', { code: code, verifier: pending.verifier, mode: mode, lang: LANG,
+      agree: pending.agree, name: pending.name, school: pending.school }).then(function (r) {
+      setMe({ token: r.token, teacher: r.teacher });
+      go('#/');
+    }).catch(showError);
+    return true;
+  }
+
   function authView(mode, way) {
     var tab = function (m, label, href) { return '<a href="' + href + '" class="cr-tab' + (mode === m ? ' on' : '') + '">' + label + '</a>'; };
     var f = function (id, label, type, extra, hint) { return '<label>' + label + (hint ? '<small class="cr-hint">' + hint + '</small>' : '') + '<input id="' + id + '" type="' + type + '" ' + (extra || '') + '></label>'; };
@@ -277,6 +367,7 @@
     app.innerHTML = tabs + ways +
       '<form class="jn-form cr-auth" id="cr-f">' +
       (mode === 'signup' ? f('cr-name', T.name, 'text', 'maxlength="80" autocomplete="name"', T.nameHint) + f('cr-school', T.school, 'text', 'maxlength="120" autocomplete="organization"') : '') +
+      (mode !== 'forgot' ? '<div id="cr-google-option" hidden><button type="button" class="cr-google" id="cr-google"><img width="20" height="20" alt="" referrerpolicy="no-referrer">' + (mode === 'signup' ? T.googleSignup : T.googleLogin) + '</button></div>' + msgBox('cr-google-msg') + '<p class="cr-or-email" hidden>' + T.orEmail + '</p>' : '') +
       f('cr-email', T.email, 'email', 'autocomplete="email" maxlength="254"') +
       (mode === 'forgot' ? f('cr-rc', T.rc, 'text', 'autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20"') : '') +
       f('cr-pw', mode === 'forgot' ? T.pwNew : T.pw, 'password', 'autocomplete="' + (mode === 'login' ? 'current-password' : 'new-password') + '" maxlength="200"', mode === 'login' ? '' : T.pwHint) +
@@ -286,7 +377,17 @@
       (mode === 'login' ? '<p class="cr-forgot"><a href="#/khoi-phuc">' + T.forgotQ + '</a></p>' : '') + '</form>' +
       (mode !== 'forgot' && SC ? '<p class="cr-noacc">' + T.noAcc + ' <a href="' + esc(SC) + '#tq-app">' + T.noAccLink + '</a></p>' : '');
     bindWays();
-    $('#cr-f').addEventListener('submit', function (e) {
+    var form = $('#cr-f');
+    if (mode !== 'forgot') getInfo().then(function (i) {
+      if (!i.google || !form.isConnected) return;
+      var option = $('#cr-google-option', form), btn = $('#cr-google', option);
+      if (mode === 'signup') option.before($('.cr-agree', form));
+      $('img', btn).src = 'https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg';
+      option.hidden = false;
+      $('.cr-or-email', form).hidden = false;
+      btn.addEventListener('click', function () { startGoogle(i.google, mode, form, btn); });
+    });
+    form.addEventListener('submit', function (e) {
       e.preventDefault();
       var msg = $('#cr-msg'), btn = $('#cr-go'), email = $('#cr-email').value.trim(), pw = $('#cr-pw').value;
       if (!email || !pw || (mode === 'signup' && !$('#cr-name').value.trim()) || (mode === 'forgot' && !$('#cr-rc').value.trim())) { msg.textContent = T.fill; return; }
@@ -295,15 +396,16 @@
         if (pw !== $('#cr-pw2').value) { msg.textContent = T.mismatch; return; }
       }
       if (mode === 'signup' && !$('#cr-agree').checked) { msg.textContent = T.needAgree; return; }
-      busy(btn, true); msg.textContent = T.loading;
+      var google = $('#cr-google', form);
+      busy(btn, true); busy(google, true); msg.textContent = T.loading;
       pwHash(email, pw).then(function (h) {
         if (mode === 'login') return api('POST', '/v1/auth/login', { email: email, pw: h });
-        if (mode === 'signup') return api('POST', '/v1/auth/signup', { email: email, pw: h, name: $('#cr-name').value, school: $('#cr-school').value, lang: LANG });
-        return api('POST', '/v1/auth/recover', { email: email, pw: h, recovery: $('#cr-rc').value });
+        if (mode === 'signup') return api('POST', '/v1/auth/signup', { email: email, pw: h, name: $('#cr-name', form).value, school: $('#cr-school', form).value, lang: LANG });
+        return api('POST', '/v1/auth/recover', { email: email, pw: h, recovery: $('#cr-rc', form).value });
       }).then(function (r) {
         setMe({ token: r.token, teacher: r.teacher });
         if (r.recovery) recoveryView(r.recovery, r.mailed); else go('#/');
-      }).catch(function (er) { busy(btn, false); msg.textContent = errText(er); });
+      }).catch(function (er) { busy(btn, false); busy(google, false); msg.textContent = errText(er); });
     });
   }
   function bindWays() {
@@ -788,9 +890,9 @@
   function accountView() {
     app.innerHTML = top('<a href="#/">' + T.back + '</a> · ') + '<section class="tool"><h2>' + T.account + '</h2><p><b>' + esc(me.teacher.name) + '</b><br>' + esc(me.teacher.email) + (me.teacher.school ? '<br>' + esc(me.teacher.school) : '') + '</p>' +
       '<p class="tool-actions"><button type="button" class="btn" id="cr-out">' + T.logout + '</button></p></section>' +
-      '<section class="tool"><h3>' + T.rcNew + '</h3><p>' + T.rcNewLead + '</p><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-rcn">' + T.rcNew + '</button></p>' + msgBox('cr-rcmsg') + '</section>' +
+      (me.teacher.google ? '' : '<section class="tool"><h3>' + T.rcNew + '</h3><p>' + T.rcNewLead + '</p><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-rcn">' + T.rcNew + '</button></p>' + msgBox('cr-rcmsg') + '</section>') +
       '<section class="tool"><h3>' + T.delAcc + '</h3><p>' + T.delAccLead + '</p><div class="tool-row"><label class="grow">' + T.email + ' <input type="text" id="cr-de" autocomplete="off"></label></div><p class="tool-actions"><button type="button" class="btn btn-outline cr-danger" id="cr-dg">' + T.delAccGo + '</button></p>' + msgBox('cr-msg') + '</section>';
-    $('#cr-rcn').addEventListener('click', function () {
+    if (!me.teacher.google) $('#cr-rcn').addEventListener('click', function () {
       var btn = this; if (!window.confirm(T.sureRc)) return;
       busy(btn, true);
       api('POST', '/v1/me/recovery', { lang: LANG }).then(function (r) { recoveryView(r.recovery, r.mailed); }).catch(function (e) { busy(btn, false); $('#cr-rcmsg').textContent = errText(e); });
@@ -801,4 +903,6 @@
       api('DELETE', '/v1/me', { email: $('#cr-de').value }).then(function () { setMe(null); go('#/'); }).catch(function (e) { $('#cr-msg').textContent = e && e.error === 'confirm' ? T.fill : errText(e); });
     });
   }
+  app.hidden = false;
+  if (!finishGoogle()) render();
 })();

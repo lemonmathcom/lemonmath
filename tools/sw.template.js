@@ -75,6 +75,9 @@ self.addEventListener('fetch', function (e) {
   if (url.pathname.indexOf('/pagefind/') === 0) return; /* full-text search: online only, never kept (it would crowd out pictures and fonts) */
 
   if (req.mode === 'navigate') {
+    // OAuth callback URLs carry a one-time code and should stay out of the offline caches.
+    if ((url.pathname === '/vi/lop-hoc/' || url.pathname === '/classroom/') &&
+        url.searchParams.has('state') && (url.searchParams.has('code') || url.searchParams.has('error'))) return;
     e.respondWith(saved(req).then(function (hit) {
       var net = fetch(req).then(function (res) { return savePage(req, res); });
       if (!hit) return net.catch(function () { return caches.match('/offline.html'); });

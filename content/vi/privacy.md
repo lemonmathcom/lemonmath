@@ -3,7 +3,7 @@ title: Chính sách bảo mật
 description: Lemonmath thu những dữ liệu nào, để làm gì, lưu bao lâu, ai được tiếp cận, và bạn xem, sửa, xoá dữ liệu của mình như thế nào. Viết rõ ràng cho học sinh, phụ huynh và thầy cô.
 ---
 
-*Có hiệu lực từ ngày 01/12/2026.* (Bản trước: 25/11/2026. Thêm Máy tính Lemon và Tiện ích toán, chỉ lưu trên máy của bạn.)
+*Bản cập nhật ngày 03/12/2026.* (Bản trước có hiệu lực từ 01/12/2026. Phần đăng nhập bằng Google áp dụng khi tùy chọn này được bật.)
 
 Nói ngắn gọn: bạn học trên Lemonmath mà **không cần đăng kí gì cả**. Khi chỉ đọc bài, làm bài test và đánh dấu bài đã học, mọi thứ nằm trên chính máy của bạn, Lemonmath không nhận được. Chỉ khi bạn dùng mã học tập, nhóm học tập, phòng đấu, tài khoản giáo viên hay lớp học, Lemonmath mới lưu một ít dữ liệu, đúng phần cần cho việc đó, và tự xoá khi hết cần.
 
@@ -32,7 +32,7 @@ Lemonmath (lemonmath.com) do cá nhân **Nguyễn Văn Chanh** thiết lập và
 
 - **Lưu hành trình bằng mã học tập:** biệt danh tự đặt, bài đã học, điểm, ngày làm. **Không** có họ tên, email hay số điện thoại. Dùng để học tiếp trên máy khác và cho bố mẹ cùng xem.
 - **Nhóm học tập:** tên nhóm, biệt danh và hình đại diện (chọn trong 16 hình có sẵn) của từng thành viên, số bài luyện tuần này và tuần trước, các ngày đã học trong tuần, chuỗi ngày, điểm Thử thách hôm nay, lượt cổ vũ và nhắc nhẹ giữa các thành viên. **Không** có họ tên, email, số điện thoại hay nội dung trò chuyện (nhóm không có ô chat). Dùng để cả nhóm theo dõi mục tiêu chung và cổ vũ nhau; chỉ thành viên cùng nhóm thấy.
-- **Tài khoản giáo viên:** email, tên hiển thị, tên trường (nếu điền). Mật khẩu và mã khôi phục chỉ lưu dạng đã mã hoá một chiều. Dùng để đăng nhập, gửi mã khôi phục và mã đặt lại mật khẩu.
+- **Tài khoản giáo viên:** email, tên hiển thị, tên trường (nếu điền). Với tài khoản dùng mật khẩu, mật khẩu và mã khôi phục chỉ lưu dạng đã mã hoá một chiều. Nếu đăng ký bằng Google, Lemonmath nhận email đã xác minh, tên và mã định danh tài khoản từ Google. Lemonmath dùng mã định danh để nhận ra tài khoản khi thầy cô đăng nhập lại.
 - **Thầy cô giao bài cho lớp:** Lemonmath lưu họ tên học sinh (thầy cô nhập hoặc em tự nhập), mã cá nhân 4 số, câu trả lời, điểm và giờ nộp để chấm bài và báo kết quả cho thầy cô. Lemonmath còn lưu số lần em rời trang khi đang làm bài kiểm tra hoặc bài tập về nhà có bật tùy chọn này. Người có mã hoặc đường dẫn bài giao thấy họ tên học sinh trong danh sách chọn tên.
 
 ### Lưu ở nhà cung cấp dịch vụ
@@ -63,7 +63,7 @@ Bố mẹ muốn xem hay xoá dữ liệu của con thì làm theo mục "Xem, s
 |---|---|
 | Bài làm, điểm và các câu trả lời của một bài giao | Tự xoá **30 ngày** sau khi bài đóng |
 | Lớp học, danh sách học sinh | Đến khi thầy cô xoá lớp hoặc xoá tài khoản |
-| Tài khoản giáo viên | Đến khi thầy cô xoá tài khoản (xoá luôn mọi lớp và bài giao) |
+| Tài khoản giáo viên, gồm mã định danh Google nếu có | Đến khi thầy cô xoá tài khoản (xoá luôn mọi lớp và bài giao) |
 | Phiên đăng nhập | Hết hạn sau 30 ngày rồi tự xoá |
 | Mã đặt lại mật khẩu gửi qua email | Hết hạn sau 15 phút, tự xoá sau 1 ngày |
 | Hành trình lưu bằng mã học tập | Đến khi bạn xoá; tự xoá sau **12 tháng** không dùng |
@@ -78,6 +78,7 @@ Lemonmath không chia sẻ dữ liệu của bạn với ai để họ dùng và
 
 - **Cloudflare**: máy chủ, cơ sở dữ liệu cho lớp học, mã học tập và nhóm học tập, thống kê truy cập.
 - **Google Firebase**: lớp làm bài trực tiếp và phòng đấu (máy chủ tại Singapore).
+- **Đăng nhập bằng Google**: xác thực tài khoản giáo viên khi thầy cô chọn dùng Google.
 - **Resend**: gửi email mã khôi phục và mã đặt lại mật khẩu cho thầy cô.
 - **GitHub**: lưu trữ và phát các trang web; nhận báo lỗi nội dung nếu bạn gửi qua đó.
 

@@ -3,7 +3,7 @@ title: Privacy policy
 description: What data Lemonmath keeps, why, for how long, who else can reach it, and how you can see, correct or delete your own. Written plainly for students, parents and teachers.
 ---
 
-*In force from 1 December 2026.* (Previous version: 25 November 2026. Adds Lemon Calculator and the maths tools, which keep everything on your device.)
+*Updated on 3 December 2026.* (The previous version took effect on 1 December 2026. The Google sign-in provisions apply when this option is enabled.)
 
 In short: you can learn on Lemonmath **without signing up for anything**. When you only read lessons, take the tests and tick lessons as complete, everything stays on your own device and Lemonmath never receives it. Lemonmath keeps a little data only when you use a learning code, a study group, an arena room, a teacher account or a class, and only what that feature needs. It deletes it once it is no longer needed.
 
@@ -32,7 +32,7 @@ Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private i
 
 - **Saving your journey with a learning code:** your nickname, lessons done, scores, dates. **No** full name, email or phone number. Used to carry on from another device and let parents follow along.
 - **Study groups:** the group name, and for each member a nickname and a picture (one of 16 ready-made ones), practice sessions this week and last week, days practised this week, streak, today's challenge score, and the cheers and nudges members send each other. **No** full names, emails, phone numbers or messages (groups have no chat). Used so the group can follow its shared goal and cheer each other on; only members of the same group see it.
-- **Teacher accounts:** email, display name, school (if given). The password and recovery code are kept only in one-way encrypted form. Used to log in and to send the recovery code and password reset codes.
+- **Teacher accounts:** email, display name, school (if given). For password accounts, the password and recovery code are kept only in one-way encrypted form. If you sign up with Google, Lemonmath receives your verified email address, name and account identifier from Google. Lemonmath uses that identifier to recognise your account the next time you sign in.
 - **Work a teacher sets for a class:** Lemonmath keeps students' full names (typed by the teacher or by the student), 4-digit personal codes, answers, scores and hand-in times to mark the work and report to the teacher. It also records how many times the student leaves the page during a test or when the teacher enables this option for homework. Anyone with the assignment code or link can see students' full names in the name picker.
 
 ### With our service providers
@@ -63,7 +63,7 @@ Parents who want to see or delete their child's data can follow "See, correct or
 |---|---|
 | Answers and scores for one assignment | Deleted automatically **30 days** after the assignment closes |
 | Classes and class lists | Until the teacher deletes the class or the account |
-| Teacher account | Until the teacher deletes it (this deletes every class and assignment too) |
+| Teacher account, including the Google account identifier where applicable | Until the teacher deletes it (this deletes every class and assignment too) |
 | Login sessions | Expire after 30 days, then deleted |
 | Password reset codes sent by email | Expire after 15 minutes, deleted after 1 day |
 | A journey saved with a learning code | Until you delete it; deleted automatically after **12 months** without use |
@@ -78,6 +78,7 @@ Lemonmath does not share your data with anyone for their own use. To run the sit
 
 - **Cloudflare**: servers, the database for classes, learning codes and study groups, visitor statistics.
 - **Google Firebase**: live class tests and arena rooms (servers in Singapore).
+- **Sign in with Google**: authenticates teachers who choose to use Google.
 - **Resend**: sending teachers their recovery code and password reset codes.
 - **GitHub**: hosting the web pages; receiving mistake reports if you send them there.
 
