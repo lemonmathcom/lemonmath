@@ -8021,5 +8021,147 @@
         "solution": "Với $k\\ge2$, ta có $\\ln(1+1/k)<1/k$ từ bất đẳng thức $\\ln(1+t)<t$ khi $t>0$. Mặt khác, AM–GM áp dụng cho một số $2$ và $k-1$ số $1$ cho $2^{1/k}<1+1/k$. Tích từ $k=2$ đến $n$ bằng $(n+1)/2$, nên $\\ln((n+1)/2)<H<\\log_2((n+1)/2)$."
       }
     ]
+  },
+  {
+    "ma": "qbhsgw",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2019-2020",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2019–2020",
+    "nguon": "Đề số 4 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu trang PDF 14 và lời giải trang 47–50. Thời lượng luyện tập gợi ý 180 phút. Câu 4.5 dùng cách đếm theo ba cặp hướng lưới, cho 105 hình bình hành, trong khi lời giải kèm PDF ghi 97.",
+    "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/max-min-values",
+        "skill": "Tìm hai cực trị toàn cục bằng biến phụ lượng giác",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.1",
+        "prompt": "Tìm giá trị lớn nhất và nhỏ nhất của $y=\\frac{\\sin x+\\cos x+1}{\\sqrt{2+\\sin 2x}}$ trên $\\mathbb R$.",
+        "options": [],
+        "answer": "Lớn nhất $\\sqrt2$, nhỏ nhất $\\frac{1-\\sqrt2}{\\sqrt3}$.",
+        "solution": "Đặt $t=\\sin x+\\cos x$, chạy hết $[-\\sqrt2;\\sqrt2]$. Vì $\\sin 2x=t^2-1$, ta cần khảo sát $F(t)=(t+1)/\\sqrt{1+t^2}$. Đạo hàm $F^{\\prime}(t)=(1-t)/(1+t^2)^{3/2}$ đổi dấu từ dương sang âm tại $1$. Giá trị ở $1$ là $\\sqrt2$, và so sánh hai đầu đoạn cho giá trị nhỏ nhất tại $-\\sqrt2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dùng tính đối xứng của hyperbol và bất đẳng thức để tối ưu khoảng cách",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.2",
+        "prompt": "Cho đồ thị $(C)$ của $y=x/(1-x)$ và điểm $A=(-1;1)$. Tìm $m$ để $y=mx-m-1$ cắt $(C)$ tại hai điểm phân biệt $M,N$ và $AM^2+AN^2$ nhỏ nhất.",
+        "options": [],
+        "answer": "$m=-1$, khi đó giá trị nhỏ nhất là $20$.",
+        "solution": "Đặt $u=x-1$, $v=y+1$. Đồ thị trở thành $uv=-1$, còn đường thẳng là $v=mu$. Hai giao điểm phân biệt tồn tại đúng khi $m<0$ và đối xứng qua $I=(1;-1)$. Do đó $AM^2+AN^2=2AI^2+2IM^2=16+2(u^2+v^2)$. Từ $uv=-1$, ta có $u^2+v^2\\ge2$ với dấu bằng đúng khi $v=-u$, tức $m=-1$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dùng tính chẵn của đạo hàm để so sánh hai tổng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.3",
+        "prompt": "Cho $f(x)=\\frac1{1+2019^x}$, $P=\\sum_{k=1}^{2019} kf^{\\prime}(k)$ và $Q=\\sum_{k=1}^{2019} kf^{\\prime}(-k)$. Tính $P/Q$.",
+        "options": [],
+        "answer": "1",
+        "solution": "Do $f(x)+f(-x)=1$, lấy đạo hàm được $f^{\\prime}(x)=f^{\\prime}(-x)$. Vậy $P=Q$. Vì $f^{\\prime}(x)=-2019^x\\ln(2019)/(1+2019^x)^2<0$, nên $Q\\ne0$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đưa phương trình lôgarit lồng nhau về phương trình mũ bằng tính đơn điệu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.4",
+        "prompt": "Giải $\\log_2[3\\log_2(3x-1)-1]=x$.",
+        "options": [],
+        "answer": "$x=1$ hoặc $x=3$.",
+        "solution": "Đặt $y=\\log_2(3x-1)$. Phương trình tương đương hệ $3x-1=2^y$, $3y-1=2^x$, với các đối số dương. Từ đó $3x+2^x=3y+2^y$. Hàm $3t+2^t$ tăng nghiêm ngặt nên $x=y$. Ta cần giải $2^x-3x+1=0$. Hàm ở vế trái có đạo hàm cấp hai dương, nên có nhiều nhất hai nghiệm. Kiểm tra thấy $x=1$ và $x=3$ thỏa phương trình ban đầu."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm hình bình hành nằm hoàn toàn bên trong một lưới tam giác",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.5",
+        "prompt": "Chia tam giác đều $ABC$ cạnh $8$ cm thành $64$ tam giác đều đơn vị bằng các đường song song với ba cạnh. Chọn đều bốn đỉnh phân biệt trong tập tất cả các đỉnh của lưới, kể cả trên biên. Tính xác suất để chúng tạo thành một hình bình hành nằm trong miền trong của $ABC$, với các cạnh theo các hướng của lưới.\n\n![Lưới tam giác đều cạnh 8 đơn vị](/assets/img/dropbox/qb-2019-2020-luoi.png)",
+        "options": [],
+        "answer": "$\\frac{105}{\\binom{45}{4}}=\\frac1{1419}$.",
+        "solution": "Lưới có $1+2+\\cdots+9=45$ đỉnh. Chọn tọa độ lưới theo hai cạnh tại một đỉnh của tam giác. Các điểm trong có tọa độ nguyên $i,j\\ge1$, $i+j\\le7$. Với hai hướng của hai trục này, một hình bình hành xác định duy nhất bởi góc có tọa độ nhỏ nhất $(i,j)$ và hai độ dài nguyên $u,v\\ge1$. Cả bốn đỉnh nằm trong đúng khi $i+j+u+v\\le7$. Đặt $w=8-(i+j+u+v)$, ta cần đếm năm số nguyên dương có tổng $8$, được $\\binom74=35$. Phép quay $120^\\circ$ cho cùng số lượng ở hai cặp hướng còn lại, nên có $105$ hình. Chia cho $\\binom{45}{4}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng tổng cấp số cộng và phương trình bậc hai để xác định công sai",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.6",
+        "prompt": "Cho cấp số cộng $(u_n)$ có mọi số hạng dương và thỏa $\\sum_{k=1}^{2020}u_k=4\\sum_{k=1}^{1010}u_k$, $(\\log_3u_3)^2+(\\log_3u_5)^2+(\\log_3u_{14})^2=2$. Tìm công sai $d$.",
+        "options": [],
+        "answer": "$d=2\\cdot3^{\\frac{-(a+5)\\pm\\sqrt{-2a^2+10a-8}}{3}}$ với $a=\\log_3 5$.",
+        "solution": "Dùng công thức tổng cấp số cộng trong điều kiện đầu cho $d=2u_1$. Vậy $u_3=5u_1$, $u_5=9u_1$, $u_{14}=27u_1$. Đặt $t=\\log_3u_1$, $a=\\log_3 5$. Điều kiện còn lại tương đương $(t+a)^2+(t+2)^2+(t+3)^2=2$. Biệt thức thu gọn của phương trình bậc hai theo $t$ là $-2a^2+10a-8=2(a-1)(4-a)>0$. Cả hai nghiệm đều cho $u_1=3^t>0$ và $d=2u_1>0$, nên mọi số hạng đều dương."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Xác định hình thang vuông và tính diện tích thiết diện",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.7a",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA\\perp(ABCD)$ và $SA=a$. Mặt phẳng qua $CD$ cắt $SA,SB$ lần lượt tại $M,N$. Đặt $AM=x$, $0<x<a$. Xác định dạng tứ giác $MNCD$ và tính diện tích.\n\n![Hình chóp S.ABCD với thiết diện MNCD](/assets/img/dropbox/qb-2019-2020-hinh-chop.png)",
+        "options": [],
+        "answer": "Hình thang vuông tại $M,D$, diện tích $\\frac12(2a-x)\\sqrt{a^2+x^2}$.",
+        "solution": "Vì $AB\\parallel CD$, giao tuyến $MN$ của mặt phẳng cắt với $(SAB)$ song song $CD$. Do $CD\\perp(SAD)$, đoạn $DM$ là đường cao của hình thang. Tam giác vuông $MAD$ cho $DM=\\sqrt{a^2+x^2}$. Theo đồng dạng, $MN=AB\\cdot SM/SA=a-x$. Hai đáy có tổng độ dài $2a-x$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính tỉ số thể tích từ hai khối tứ diện của thiết diện",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.7b",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA\\perp(ABCD)$ và $SA=a$. Mặt phẳng qua $CD$ cắt $SA,SB$ lần lượt tại $M,N$. Đặt $AM=x$, $0<x<a$. Tìm $x$ để thể tích $S.MNCD$ bằng $2/9$ thể tích $S.ABCD$.\n\n![Hình chóp S.ABCD với thiết diện MNCD](/assets/img/dropbox/qb-2019-2020-hinh-chop.png)",
+        "options": [],
+        "answer": "$x=2a/3$.",
+        "solution": "Đặt $t=SM/SA=SN/SB=(a-x)/a$, do $MN\\parallel AB$. Chia $S.MNCD$ thành $S.MNC$ và $S.MDC$. So với $S.ABC$ và $S.ADC$, có cùng thể tích bằng nửa thể tích khối ban đầu, các tỉ số lần lượt là $t^2$ và $t$. Điều kiện trở thành $t^2+t=4/9$. Trong $(0;1)$, nghiệm là $t=1/3$, từ đó $x=2a/3$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "So sánh hai lôgarit bằng đổi cơ số và xét dấu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.8a",
+        "prompt": "Cho hai số thực phân biệt $a,b>1$. Chứng minh $\\log_a(\\log_a b)>\\log_b(\\log_a b)$.",
+        "options": [],
+        "answer": "Bất đẳng thức đúng.",
+        "solution": "Đặt $t=\\log_a b>0$, $t\\ne1$, nên $b=a^t$. Hiệu hai vế bằng $(1-1/t)\\log_a t$. Vì $a>1$, hai thừa số cùng dấu và khác $0$, nên hiệu dương."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Chứng minh bất đẳng thức lôgarit tuần hoàn bằng đổi cơ số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.8b",
+        "prompt": "Cho $a_1>a_2>\\cdots>a_n>1$, $n\\ge2$, và đặt $a_{n+1}=a_1$. Chứng minh $\\sum_{i=1}^{n}\\log_{a_i}(\\log_{a_i}a_{i+1})>0$.",
+        "options": [],
+        "answer": "Tổng luôn dương.",
+        "solution": "Đặt $t_i=\\ln a_i$, với $t_{n+1}=t_1$. Với $i<n$, ta có $t_i>t_n>0$ và $\\ln(t_{i+1}/t_i)<0$, nên $\\ln(t_{i+1}/t_i)/t_i>\\ln(t_{i+1}/t_i)/t_n$. Hạng cuối đã có mẫu $t_n$. Cộng lại được tổng lớn hơn $\\frac1{t_n}\\sum_{i=1}^n\\ln(t_{i+1}/t_i)=0$ vì tích các tỉ số bằng $1$."
+      }
+    ]
   }
 ]
