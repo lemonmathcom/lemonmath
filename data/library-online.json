@@ -6332,5 +6332,359 @@
         "lesson": "g12/review-optimisation-real-life"
       }
     ]
+  },
+  {
+    "ma": "tnmhtk",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 90,
+    "slug": "de-thi-thu-tot-nghiep-toan-2025-thai-nguyen-dot-2-0121",
+    "tieu_de": "Đề thi thử tốt nghiệp THPT Toán 2025 · Thái Nguyên đợt 2 · Mã 0121",
+    "nguon": "Sở Giáo dục và Đào tạo Thái Nguyên, đợt 2 năm 2025, mã đề 0121. Đối chiếu bốn trang đề và bảng đáp án mã 0121. Hai câu I.10 và I.12 đã có nội dung tương ứng trong Ngân hàng câu hỏi.",
+    "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-2025-mon-toan-dot-2-so-gddt-thai-nguyen.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/vector-coordinate-operations",
+        "skill": "Đọc tọa độ vectơ theo các vectơ đơn vị",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.1",
+        "prompt": "Trong $Oxyz$, cho $\\vec u=2\\vec i-3\\vec j+\\vec k$. Tọa độ của $\\vec u$ là gì?",
+        "options": [
+          "$(2;3;1)$",
+          "$(2;-3;1)$",
+          "$(1;2;3)$",
+          "$(1;-3;2)$"
+        ],
+        "answer": "B",
+        "solution": "Lấy các hệ số của ba vectơ đơn vị theo đúng thứ tự."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đếm nghiệm của phương trình tang trên một khoảng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.2",
+        "prompt": "Phương trình $\\tan x=1$ có bao nhiêu nghiệm trong $(0;2\\pi)$?",
+        "options": [
+          "1",
+          "4",
+          "3",
+          "2"
+        ],
+        "answer": "D",
+        "solution": "Nghiệm tổng quát là $x=\\pi/4+k\\pi$. Hai giá trị thuộc khoảng là $\\pi/4$ và $5\\pi/4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Nhận biết cạnh vuông góc với mặt đáy của hình lập phương",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.3",
+        "prompt": "Cho hình lập phương $ABCD.A^{\\prime}B^{\\prime}C^{\\prime}D^{\\prime}$. Đường thẳng nào vuông góc với $(ABCD)$?\n\n![Các đỉnh của hình lập phương và hai mặt đáy](/assets/img/dropbox/thai-nguyen-0121-lap-phuong.png)",
+        "options": [
+          "$AD^{\\prime}$",
+          "$DC^{\\prime}$",
+          "$BB^{\\prime}$",
+          "$BD$"
+        ],
+        "answer": "C",
+        "solution": "Cạnh bên $BB^{\\prime}$ vuông góc với hai cạnh cắt nhau $AB,BC$ trong đáy."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Tìm giá trị đầu mút từ tích phân của đạo hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.4",
+        "prompt": "Cho $f$ có đạo hàm liên tục trên $\\mathbb R$, $f(1)=1$ và $\\int_1^2 f^{\\prime}(x)\\,dx=3$. Tính $f(2)$.",
+        "options": [
+          "3",
+          "5",
+          "2",
+          "4"
+        ],
+        "answer": "D",
+        "solution": "Theo công thức Newton–Leibniz, $f(2)-1=3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tính đạo hàm của lôgarit cơ số 2",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.5",
+        "prompt": "Với $x>0$, đạo hàm của $y=\\log_2 x$ bằng gì?",
+        "options": [
+          "$\\frac1{x\\ln2}$",
+          "$\\frac1x$",
+          "$\\frac{x}{\\ln2}$",
+          "$\\frac{\\ln2}{x}$"
+        ],
+        "answer": "A",
+        "solution": "Viết $\\log_2 x=(\\ln x)/(\\ln2)$ rồi lấy đạo hàm."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/antiderivatives",
+        "skill": "Tìm họ nguyên hàm của hàm sin",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.6",
+        "prompt": "Tìm họ nguyên hàm của $f(x)=\\sin x$.",
+        "options": [
+          "$2\\cos x+C$",
+          "$2x+C$",
+          "$\\cos x+C$",
+          "$-\\cos x+C$"
+        ],
+        "answer": "D",
+        "solution": "Đạo hàm của $-\\cos x+C$ là $\\sin x$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tính đạo hàm tại một điểm bằng quy tắc hàm hợp",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.7",
+        "prompt": "Tính đạo hàm của $y=\\sin 2x$ tại $x=\\pi/3$.",
+        "options": [
+          "$\\frac{\\sqrt3}2$",
+          "$-\\frac{\\sqrt3}2$",
+          "$-1$",
+          "$1$"
+        ],
+        "answer": "C",
+        "solution": "Đạo hàm là $2\\cos2x$. Thế $x=\\pi/3$ được $2\\cos(2\\pi/3)=-1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Nhận biết hàm mũ đồng biến từ cơ số",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.8",
+        "prompt": "Hàm số nào đồng biến trên tập xác định?",
+        "options": [
+          "$y=(\\sqrt2)^x$",
+          "$y=(4/5)^x$",
+          "$y=(1/2)^x$",
+          "$y=(2/3)^x$"
+        ],
+        "answer": "A",
+        "solution": "Hàm $a^x$ với $a>0$, $a\\ne1$ đồng biến khi $a>1$. Chỉ $\\sqrt2$ lớn hơn $1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải phương trình lôgarit trực tiếp",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.9",
+        "prompt": "Giải phương trình $\\log_3 x=2$.",
+        "options": [
+          "$x=3$",
+          "$x=8$",
+          "$x=9$",
+          "$x=2$"
+        ],
+        "answer": "C",
+        "solution": "Điều kiện $x>0$. Đổi sang dạng lũy thừa được $x=3^2=9$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tính tổng tám số hạng đầu của cấp số cộng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "I.11",
+        "prompt": "Cho cấp số cộng $(u_n)$ có $u_1=2$, công sai $d=3$. Tính tổng tám số hạng đầu.",
+        "options": [
+          "4374",
+          "100",
+          "23",
+          "6560"
+        ],
+        "answer": "B",
+        "solution": "$u_8=2+7\\cdot3=23$, nên $S_8=8(2+23)/2=100$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/sphere-equation",
+        "skill": "Dùng giao điểm đường thẳng và mặt cầu để tính thời gian trong tầm radar",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.1",
+        "prompt": "Trạm radar đặt tại $O(0;0;0)$, tầm phát hiện là $300$ km. Sau khi bật chế độ tự động, máy bay có tọa độ $(200-800t;300-500t;10)$ trong hệ trục đơn vị km, với $t\\ge0$ tính bằng giờ. Xét các khẳng định sau.",
+        "options": [
+          "$(8;5;0)$ là một vectơ chỉ phương của đường bay.",
+          "Ranh giới vùng phát hiện có phương trình $x^2+y^2+z^2=90000$.",
+          "Máy bay xuất hiện trên radar ngay khi bắt đầu bật chế độ bay tự động.",
+          "Tổng thời gian xuất hiện trên radar sau khi bật chế độ tự động nhỏ hơn $30$ phút."
+        ],
+        "answer": "TTFF",
+        "solution": "a) Vectơ vận tốc $(-800;-500;0)$ cùng phương với $(8;5;0)$. b) Ranh giới là mặt cầu tâm $O$, bán kính $300$. c) Khi $t=0$, bình phương khoảng cách là $130100>90000$. d) Điều kiện phát hiện là $890000t^2-620000t+40100\\le0$. Hai nghiệm dương chênh nhau $\\sqrt{620000^2-4\\cdot890000\\cdot40100}/890000$ giờ, tương đương khoảng $33{,}1$ phút."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/derivative-real-problems",
+        "skill": "Đọc quãng đường, vận tốc và gia tốc từ một hàm vị trí",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.2",
+        "prompt": "Vị trí của chất điểm là $s(t)=t^3-3t^2+8t+2$ mét, với $0\\le t\\le15$ và $t$ tính bằng giây.",
+        "options": [
+          "Quãng đường đi trong hai giây đầu là $12$ m.",
+          "Tại $t=3$, vận tốc là $26$ m/s.",
+          "Khi $s(t)=8$ m, gia tốc bằng $0$.",
+          "Vận tốc nhỏ nhất đạt tại $t=2$."
+        ],
+        "answer": "TFTF",
+        "solution": "Vận tốc $v(t)=3(t-1)^2+5>0$ và gia tốc $a(t)=6(t-1)$. Do đó quãng đường hai giây đầu là $s(2)-s(0)=12$ m, còn $v(3)=17$ m/s. Hàm $s$ tăng và $s(1)=8$, nên thời điểm $s=8$ có gia tốc $0$. Vận tốc nhỏ nhất đạt tại $t=1$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/total-probability-bayes",
+        "skill": "Tính xác suất toàn phần và xác suất ngược theo loại hộp",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.3",
+        "prompt": "Có 4 hộp loại I, mỗi hộp chứa 3 bi trắng và 5 bi đỏ, và 6 hộp loại II, mỗi hộp chứa 6 bi trắng và 2 bi đỏ. Việt chọn ngẫu nhiên một hộp rồi lấy ngẫu nhiên một viên trong hộp đó.",
+        "options": [
+          "Xác suất chọn hộp loại I là $2/5$.",
+          "Nếu đã chọn hộp loại I, xác suất lấy bi trắng là $3/5$.",
+          "Xác suất lấy bi trắng là $3/5$.",
+          "Nếu đã lấy bi trắng, xác suất viên bi đến từ hộp loại I là $1/3$."
+        ],
+        "answer": "TFTF",
+        "solution": "$P(I)=4/10=2/5$ và $P(T\\mid I)=3/8$. Do đó $P(T)=\\frac25\\frac38+\\frac35\\frac68=\\frac35$, và $P(I\\mid T)=(\\frac25\\frac38)/(\\frac35)=\\frac14$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Tìm hệ số từ điều kiện cực trị và phân loại các điểm tới hạn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "II.4",
+        "prompt": "Hàm số $f(x)=2x^3+bx^2-6x+d$ đạt cực trị bằng $4$ tại $x=1$.",
+        "options": [
+          "$b+d=8$.",
+          "Hàm số đạt cực đại tại $x=1$.",
+          "Đồ thị có điểm cực trị với hoành độ $x=-1$.",
+          "Giá trị cực tiểu là $12$."
+        ],
+        "answer": "TFTF",
+        "solution": "Từ $f^{\\prime}(1)=0$ suy ra $b=0$. Thay $f(1)=4$ được $d=8$. Khi đó $f^{\\prime}(x)=6(x^2-1)$, đổi dấu từ dương sang âm tại $-1$ và từ âm sang dương tại $1$. Giá trị cực tiểu là $4$, còn $f(-1)=12$ là giá trị cực đại."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tính xác suất hai bước đi ngẫu nhiên gặp nhau trên lưới",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.1",
+        "prompt": "Hai robot ở hai góc đối diện $A,B$ của lưới $4\\times4$ ô. Robot từ $A$ chỉ đi sang phải hoặc lên, robot từ $B$ chỉ đi sang trái hoặc xuống. Mỗi lần có hai lựa chọn hợp lệ thì chúng chọn với xác suất bằng nhau, độc lập. Hai robot rời đi cùng lúc, đi với cùng tốc độ đến vị trí xuất phát của robot kia. Tính xác suất gặp nhau và làm tròn đến hàng phần trăm.\n\n![Lưới đường phố từ A tới B với bốn bước ngang và bốn bước dọc](/assets/img/dropbox/thai-nguyen-0121-robot.png)",
+        "options": [],
+        "answer": "0,27",
+        "solution": "Hai robot chỉ có thể gặp sau đúng bốn bước, vì trước và sau thời điểm đó tổng hai tọa độ của chúng khác nhau. Trong bốn bước đầu, trước mỗi bước đều có hai lựa chọn. Robot từ $A$ đi ngang $k$ lần với xác suất $\\binom4k/16$ và robot từ $B$ muốn gặp nó phải đi ngang $4-k$ lần. Cộng theo $k$ được $\\binom84/256=70/256\\approx0{,}27$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Tối ưu diện tích tam giác theo các đoạn chắn qua một điểm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.2",
+        "prompt": "Hai bức tường vuông góc nhau và vuông góc sàn mái, gặp nhau tại góc $O$ trên sàn. Mặt phẳng ghép cốt pha cắt hai chân tường tại $A,B$ và cột góc tại $C$ như hình. Cho $OA=2$ m. Mặt phẳng đi qua đỉnh $M$ của cột cao $1$ m có chân trên sàn cách đều hai tường $1$ m. Tính diện tích nhỏ nhất của tam giác $ABC$ theo mét vuông, làm tròn đến hàng phần mười.\n\n![Mặt phẳng qua A, B, C và đỉnh cột M](/assets/img/dropbox/thai-nguyen-0121-cop-pha.png)",
+        "options": [],
+        "answer": "9,8",
+        "solution": "Đặt $A=(2;0;0)$, $B=(0;u;0)$, $C=(0;0;v)$, $M=(1;1;1)$ với $u,v>0$. Điều kiện đoạn chắn là $1/u+1/v=1/2$. Đặt $p=uv$, suy ra $u+v=p/2$ và $p\\ge16$ theo AM–GM. Tích có hướng cho $4S^2=u^2v^2+4u^2+4v^2=2p^2-8p$. Biểu thức tăng với $p\\ge16$, đạt nhỏ nhất khi $u=v=4$, nên $S=\\sqrt{96}\\approx9{,}8$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính góc nhị diện bằng hình chiếu vectơ lên mặt phẳng pháp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.3",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $2a$, $SA\\perp(ABCD)$ và $SA=3a$. Tính số đo góc nhị diện $[D,SC,A]$ theo độ, làm tròn đến hàng đơn vị.",
+        "options": [],
+        "answer": "54",
+        "solution": "Lấy $a$ làm đơn vị. Từ $C$, các vectơ hướng tới $D,A,S$ lần lượt là $u=(-2;0;0)$, $v=(-2;-2;0)$, $w=(-2;-2;3)$. Chiếu $u,v$ lên mặt phẳng vuông góc $w$. Tích vô hướng của hai hình chiếu là $36/17$, bình phương độ dài lần lượt là $52/17$ và $72/17$. Cosin góc bằng $3/\\sqrt{26}$, suy ra góc làm tròn là $54^\\circ$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/integral-applications",
+        "skill": "Tính chi phí từ diện tích nửa đường tròn và miền parabol",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.4",
+        "prompt": "Bức tường hình chữ nhật $ADEF$ có $EF=6$ m và $DE=3$ m. Phần ngoài nửa đường tròn đường kính $AD$ sơn với giá $250\\,000$ đồng/m². Phần trong nửa đường tròn và ngoài miền dưới parabol có giá $1\\,950\\,000$ đồng/m². Parabol đối xứng qua trục của nửa đường tròn, có đỉnh cao $2$ m và gặp đáy tại $B,C$ với $AB=CD=1{,}5$ m. Theo hình, tính tổng chi phí theo triệu đồng, làm tròn đến hàng phần mười.\n\n![Các miền hình chữ nhật, nửa đường tròn và parabol cần tính diện tích](/assets/img/dropbox/thai-nguyen-0121-buc-tuong.png)",
+        "options": [],
+        "answer": "20,7",
+        "solution": "Diện tích nửa đường tròn là $9\\pi/2$. Lấy gốc ở trung điểm $AD$, parabol có phương trình $y=2-8x^2/9$ và diện tích dưới cung trên $[-1{,}5;1{,}5]$ bằng $4$. Chi phí là $0{,}25(18-9\\pi/2)+1{,}95(9\\pi/2-4)\\approx20{,}7$ triệu đồng."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tìm số năm tối thiểu theo công thức lãi kép",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "III.5",
+        "prompt": "Bác Hoa gửi tiết kiệm 100 triệu đồng với lãi kép 6% một năm. Sau ít nhất bao nhiêu năm thì số tiền đạt 185 triệu đồng trở lên?",
+        "options": [],
+        "answer": "11",
+        "solution": "Điều kiện là $100(1{,}06)^n\\ge185$. Sau 10 năm có khoảng $179{,}08$ triệu, sau 11 năm có khoảng $189{,}83$ triệu. Số tiền tăng theo năm, nên đáp án là $11$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-optimisation-real-life",
+        "skill": "Tối đa hóa diện tích hình chữ nhật nội tiếp nửa đường tròn",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "III.6",
+        "prompt": "Cho nửa đường tròn bán kính $10$. Hình chữ nhật có hai đỉnh trên cung và hai đỉnh trên đường kính. Tìm diện tích lớn nhất.\n\n![Hình chữ nhật nội tiếp nửa đường tròn](/assets/img/dropbox/thai-nguyen-0121-nua-duong-tron.png)",
+        "options": [],
+        "answer": "100",
+        "solution": "Gọi $x$ là nửa chiều rộng và $y$ là chiều cao. Ta có $x^2+y^2=100$ và diện tích là $2xy\\le x^2+y^2$. Dấu bằng đạt khi $x=y=5\\sqrt2$."
+      }
+    ]
   }
 ]
