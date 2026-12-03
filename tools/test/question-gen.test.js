@@ -3,7 +3,8 @@
 const test = require('node:test');
 const assert = require('node:assert');
 const path = require('path');
-const { generateLesson, LESSONS } = require('../question-gen.js');
+const { generateLesson, generateAdvancedLesson, LESSONS } = require('../question-gen.js');
+const advanced = require('../question-gen-advanced.js');
 const cur = require(path.join(__dirname, '..', '..', 'data', 'curriculum.json'));
 
 const lessonIds = new Set(cur.grades.flatMap((g) => g.chapters.flatMap((c) => c.lessons.map((l) => `g${g.n}/${l.id}`))));
@@ -85,6 +86,61 @@ test('kiểm tra dữ kiện và đáp số của đường phân giác, tần s
     const fraction = /^\\dfrac\{(\d+)\}\{(\d+)\}$/.exec(key);
     const [n, d] = fraction ? [Number(fraction[1]), Number(fraction[2])] : [Number(key), 1];
     assert.strictEqual(3 * n, 2 * d * (hi - lo) ** 2);
+  }
+});
+
+test('câu nâng cao đi theo đúng bài và mức, ổn định khi sinh lại', () => {
+  const grades = new Set();
+  for (const [id, generators] of Object.entries(advanced)) {
+    assert.ok(lessonIds.has(id), id);
+    grades.add(Number(id.split('/')[0].slice(1)));
+    const prompts = new Set(generateLesson(id, PER).map((q) => q.q));
+    for (const level of ['TH', 'VD', 'VDC']) {
+      const items = generateAdvancedLesson(id, level, 12);
+      assert.strictEqual(items.length, generators[level] ? 12 : 0, id + '/' + level);
+      assert.deepStrictEqual(items, generateAdvancedLesson(id, level, 12));
+      for (const item of items) {
+        assert.strictEqual(item.level, level);
+        assert.ok(!prompts.has(item.q), item.q);
+        assert.ok(item.expl && item.key);
+        prompts.add(item.q);
+        if (item.type === 'mc') {
+          assert.match(item.key, /^[A-D]$/);
+          assert.strictEqual(new Set(item.opts).size, 4);
+        } else {
+          assert.match(item.key, /^-?\d+(,\d+)?$/);
+        }
+      }
+    }
+  }
+  assert.deepStrictEqual([...grades].sort((a, b) => a - b), [6, 7, 8, 9, 10, 11, 12]);
+});
+
+test('kiểm lại đáp số đếm bội, xúc xắc và Bayes bằng phép tính độc lập', () => {
+  const answer = (q) => (q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)]).replace(/\$|\\,/g, '');
+  const ratio = (value) => {
+    const fraction = /^\\dfrac\{(\d+)\}\{(\d+)\}$/.exec(value);
+    return fraction ? [Number(fraction[1]), Number(fraction[2])] : [Number(value), 1];
+  };
+  for (const q of generateAdvancedLesson('g6/divisibility-and-properties', 'VDC', 12)) {
+    const [lo, hi, a, b, rem] = Array.from(q.q.matchAll(/\$(\d+)\$/g), (m) => Number(m[1]));
+    let count = 0;
+    for (let n = lo; n <= hi; n++) if (n % a === 0 && n % b === rem) count++;
+    assert.strictEqual(Number(answer(q)), count, q.q);
+  }
+  for (const q of generateAdvancedLesson('g9/event-probability-experiments', 'VDC', 12)) {
+    const [target, value] = Array.from(q.q.matchAll(/\$(\d+)\$/g), (m) => Number(m[1]));
+    let count = 0;
+    for (let i = 1; i <= 6; i++) for (let j = 1; j <= 6; j++) {
+      if (i + j <= target && (i === value || j === value)) count++;
+    }
+    const [n, d] = ratio(answer(q));
+    assert.strictEqual(n * 36, d * count, q.q);
+  }
+  for (const q of generateAdvancedLesson('g12/total-probability-bayes', 'VDC', 12)) {
+    const [[a], [b], [n, d]] = Array.from(q.q.matchAll(/\$\\dfrac\{(\d+)\}\{(\d+)\}\$/g), (m) => m.slice(1).map(Number));
+    const [top, bottom] = ratio(answer(q));
+    assert.strictEqual(d * a * top, n * (a * top + b * (bottom - top)), q.q);
   }
 });
 

@@ -13,6 +13,7 @@
 
 const GEN_VERSION = 1; // đổi số này thì toàn bộ câu tự sinh đổi đề
 const secondaryLessons = { ...require('./question-gen-secondary.js'), ...require('./question-gen-sparse.js') };
+const advancedLessons = require('./question-gen-advanced.js');
 
 // ---------------------------------------------------------------- số ngẫu nhiên có hạt giống
 function hash(text) {
@@ -693,14 +694,26 @@ function generateLesson(rel, count) {
   const specs = LESSONS[rel];
   if (!specs) return [];
   const secondary = Object.hasOwn(secondaryLessons, rel);
+  return generateQuestions(rel, count, specs, (spec, r) => ({
+    raw: secondary ? spec[1](r) : G[spec[0]](r, spec[1] || {}),
+    level: spec[secondary ? 0 : 2]
+  }));
+}
+
+function generateAdvancedLesson(rel, level, count) {
+  const make = advancedLessons[rel]?.[level];
+  if (!make) return [];
+  return generateQuestions(rel + '|' + level, count, [make], (spec, r) => ({ raw: spec(r), level }));
+}
+
+function generateQuestions(seed, count, specs, create) {
   const out = [], seen = new Set();
   for (let i = 0, tries = 0; out.length < count && tries < count * 20; tries++) {
-    const r = rng(hash(`${GEN_VERSION}|${rel}|${tries}`));
-    const spec = specs[tries % specs.length];
-    const raw = secondary ? spec[1](r) : G[spec[0]](r, spec[1] || {});
+    const r = rng(hash(`${GEN_VERSION}|${seed}|${tries}`));
+    const { raw, level } = create(specs[tries % specs.length], r);
     if (!raw || seen.has(raw.q)) continue;
     // khoảng một phần ba là câu trả lời ngắn (không dùng cho mức NB)
-    const lv = raw.level || spec[secondary ? 0 : 2] || 'TH';
+    const lv = raw.level || level || 'TH';
     const item = finish(raw, r, lv !== 'NB' && out.length % 3 === 2);
     if (!item) continue;
     seen.add(raw.q);
@@ -711,4 +724,4 @@ function generateLesson(rel, count) {
   return out;
 }
 
-module.exports = { generateLesson, LESSONS, G, GEN_VERSION, N, plain, rng, hash };
+module.exports = { generateLesson, generateAdvancedLesson, LESSONS, G, GEN_VERSION, N, plain, rng, hash };
