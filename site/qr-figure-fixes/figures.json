@@ -1,0 +1,92 @@
+[
+  {
+    "code": "3fj5bx",
+    "anchor": "tu-luan-2",
+    "path": "/d/assets/hinh/3fj5bx/leu.png",
+    "source": "https://tai-lieu.lemonmath.com/kho-de-thi/lop-08/cuoi-hk1/2025-2026/3fj5bx/lemonmath_L08_cuoi-hk1_2025-2026_truong-thcs-pham-huu-lau-tp-ho-chi-minh_de.pdf",
+    "page": 2,
+    "crop": [
+      323,
+      154,
+      574,
+      276
+    ],
+    "old_sha256": "c88d950c6b0114cd960cc26e9b11e071b670bb3dd9a52402d38787bae72fabd2",
+    "sha256": "33b5e6e2ddf1d8843e749c861f7ccabc5a642796528a9b7542c408d534ad890d"
+  },
+  {
+    "code": "kwb5eg",
+    "anchor": "cau-i-4",
+    "path": "/d/assets/hinh/kwb5eg/den.png",
+    "source": "https://tai-lieu.lemonmath.com/kho-de-thi/lop-06/cuoi-hk1/2025-2026/kwb5eg/lemonmath_L06_cuoi-hk1_2025-2026_truong-thcs-ngo-si-lien-ha-noi_de.pdf",
+    "page": 1,
+    "crop": [
+      459,
+      369,
+      543,
+      501
+    ],
+    "old_sha256": "490108518c75bf34e48acc1dbde3b56cdc31a88f80e28a30f6e6a40afdd81614",
+    "sha256": "14ce4b68bb99d04333f3a156af842de24385d150c9c4943ab6c2c6a82c76f1c6"
+  },
+  {
+    "code": "qeiga6",
+    "anchor": "tu-luan-3",
+    "path": "/d/assets/hinh/qeiga6/con-lac.png",
+    "source": "https://tai-lieu.lemonmath.com/kho-de-thi/lop-09/cuoi-hk1/2025-2026/qeiga6/lemonmath_L09_cuoi-hk1_2025-2026_truong-thcs-trung-vuong-ha-noi_de.pdf",
+    "page": 1,
+    "crop": [
+      370,
+      578,
+      556,
+      742
+    ],
+    "old_sha256": "9c0c73142d5c70c248c2fbff20209990b01be0ad22e68ee609b1724f6f7dc536",
+    "sha256": "bd31a778d86296377a0c6fb3795768542be608dda023f2b2ebdc8ff020d7b4d3"
+  },
+  {
+    "code": "u6kuvd",
+    "anchor": "cau-i-3",
+    "path": "/d/assets/hinh/u6kuvd/bon-khoi.png",
+    "source": "https://tai-lieu.lemonmath.com/kho-de-thi/lop-11/cuoi-hk1/2025-2026/u6kuvd/lemonmath_L11_cuoi-hk1_2025-2026_truong-thpt-krong-bong-dak-lak_de.pdf",
+    "page": 1,
+    "crop": [
+      46,
+      352,
+      526,
+      476
+    ],
+    "old_sha256": "5bd5270cc08143c3929b2223d03a90aec9cabcd6d21ba5a0aa3ecd0bc7ff16bd",
+    "sha256": "f42e699207b02f55423b275c3cf1e9910cac06d69378393e578dc3ec4ad18ceb"
+  },
+  {
+    "code": "u6kuvd",
+    "anchor": "cau-i-4",
+    "path": "/d/assets/hinh/u6kuvd/banh-chung.png",
+    "source": "https://tai-lieu.lemonmath.com/kho-de-thi/lop-11/cuoi-hk1/2025-2026/u6kuvd/lemonmath_L11_cuoi-hk1_2025-2026_truong-thpt-krong-bong-dak-lak_de.pdf",
+    "page": 1,
+    "crop": [
+      197,
+      527,
+      427,
+      691
+    ],
+    "old_sha256": "87ce3fbde3e8e337e8c413ecf7d1a1e61593655b6c9b14e48e87b07c40ff5bfc",
+    "sha256": "7b89bf587979d80c4020237552a362b2f8c37215d7f3f3d2c08fdef4f31e1c13"
+  },
+  {
+    "code": "u6kuvd",
+    "anchor": "cau-i-12",
+    "path": "/d/assets/hinh/u6kuvd/doc-do-thi.png",
+    "source": "https://tai-lieu.lemonmath.com/kho-de-thi/lop-11/cuoi-hk1/2025-2026/u6kuvd/lemonmath_L11_cuoi-hk1_2025-2026_truong-thpt-krong-bong-dak-lak_de.pdf",
+    "page": 2,
+    "crop": [
+      195,
+      581,
+      440,
+      755
+    ],
+    "old_sha256": "3abc20537abe1d8ab0bd69d624af8d92f17c7d68a1cb47adaeec78695a1d4d22",
+    "sha256": "f2a9212c9d2792f854cfd4f3b59fd0b2af85d52691e1c698cc634b936e59d82c"
+  }
+]
