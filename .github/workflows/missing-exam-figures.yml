@@ -1,0 +1,50 @@
+name: Publish missing original exam figures
+
+on:
+  push:
+    branches: [fix/recover-missing-exam-figures]
+    paths:
+      - .github/workflows/missing-exam-figures.yml
+      - site/qr-source-figures/**
+
+permissions:
+  contents: read
+
+concurrency:
+  group: missing-exam-figures
+  cancel-in-progress: false
+
+env:
+  CONFIG: ../site/qr-source-figures/wrangler.json
+  CLOUDFLARE_SEND_METRICS: 'false'
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Check figure provenance, images, and routes
+        run: node site/qr-source-figures/verify.mjs
+      - name: Install Wrangler and validate the build
+        working-directory: api
+        run: |
+          npm ci --silent --no-audit --no-fund
+          npx --no-install wrangler deploy --dry-run --config "$CONFIG"
+      - name: Deploy the scoped lookup page changes
+        working-directory: api
+        env:
+          CF_TOKEN_RAW: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT_RAW: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          export CLOUDFLARE_API_TOKEN=$(printf %s "$CF_TOKEN_RAW" | tr -d '[:space:]\042\047')
+          export CLOUDFLARE_ACCOUNT_ID=$(printf %s "$CF_ACCOUNT_RAW" | tr -d '[:space:]\042\047')
+          test -n "$CLOUDFLARE_API_TOKEN" && test -n "$CLOUDFLARE_ACCOUNT_ID"
+          echo "::add-mask::$CLOUDFLARE_API_TOKEN"
+          echo "::add-mask::$CLOUDFLARE_ACCOUNT_ID"
+          npx --no-install wrangler deploy --config "$CONFIG"
+      - name: Verify the changed questions and image bytes on lemonmath.com
+        run: node site/qr-source-figures/verify.mjs --live

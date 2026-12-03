@@ -1,0 +1,62 @@
+{
+  "name": "lemonmath-qr-source-figures",
+  "main": "./worker.mjs",
+  "compatibility_date": "2026-11-26",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./assets"
+  },
+  "services": [
+    {
+      "service": "lemonmath-qr",
+      "binding": "ARCHIVE"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "https://lemonmath.com/d/assets/hinh/tai-lieu-goc/*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/3fj5bx*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/7hxgmw*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/apfb6a*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/gtprvl*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/imjkrx*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/n7r7fh*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/ngezaq*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/qr33hp*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/rstzba*",
+      "zone_name": "lemonmath.com"
+    },
+    {
+      "pattern": "https://lemonmath.com/d/wbanqx*",
+      "zone_name": "lemonmath.com"
+    }
+  ]
+}
