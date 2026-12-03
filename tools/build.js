@@ -36,8 +36,11 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT = path.resolve(ROOT, process.env.OUT_DIR || 'dist');
 const STRICT = process.env.LM_STRICT === '1'; // normally a lesson that has no files yet is simply skipped
 const px = path.posix;
-const paperFonts = ['regular', 'bold', 'italic', 'bolditalic']
+const paperFontFaces = ['regular', 'bold', 'italic', 'bolditalic'];
+const paperFonts = paperFontFaces
   .map((face) => '/assets/fonts/tex-gyre-schola-2.005/texgyreschola-' + face + '.otf');
+const wordFonts = paperFontFaces
+  .map((face) => '/assets/fonts/tex-gyre-schola-2.005/schola-print-' + face + '.ttf');
 
 const errors = [];
 const warnings = [];
@@ -438,8 +441,8 @@ function shell(o) {
     '<link rel="stylesheet" href="' + A('assets/fonts.css') + '">',
     '<link rel="stylesheet" href="' + A('assets/style.css') + '">',
     ...(o.styles || []).map((file) => '<link rel="stylesheet" href="' + A(file) + '">'),
+    o.documentExport ? '<link rel="stylesheet" href="' + A('assets/document-settings.css') + '"><script src="' + A('assets/document-settings.js') + '" defer></script>' : '',
     o.math ? '<link rel="stylesheet" href="' + A('assets/katex/katex.min.css') + '">' : '',
-    o.side ? '<style>@page :right { @bottom-center { content: "Step by step"; font: italic 600 9pt "Nunito Variable", "Nunito", sans-serif; color: #555; } } @page :left { @bottom-center { content: "' + T.motto + '"; font: italic 600 9pt "Nunito Variable", "Nunito", sans-serif; color: #555; } }</style>' : '',
     '<script>(function(){var r=document.documentElement;r.classList.add("js");try{var t=localStorage.getItem("lm-theme");if(t)r.setAttribute("data-theme",t)}catch(e){}})()</script>'
   ].concat((o.jsonld || []).map(ldTag)).filter(Boolean).join('\n');
 
@@ -477,7 +480,6 @@ function shell(o) {
   const bodyCls = ['lvl-' + (o.level || 'home'), o.side ? 'has-side' : ''].filter(Boolean).join(' ');
   return '<!doctype html>\n<html lang="' + L.htmlLang + '" data-root="' + esc(rel0(d, L.prefix)) + '">\n<head>\n' + head + '\n</head>\n<body class="' + bodyCls + '">\n' +
     '<a class="skip" href="#main">' + esc(T.skip) + '</a>\n' +
-    '<div class="slogan-bar"><p>' + T.slogan.split(/(?<=[.,]) /).map((x) => '<span class="sl-part">' + esc(x) + '</span>').join(' ') + '</p></div>\n' +
     '<header class="topbar">\n' +
     '  <button id="menu-btn" class="icon-btn" type="button" aria-label="' + esc(o.side ? T.menu : T.openMenu) + '" aria-expanded="false" aria-controls="sidebar" hidden>☰</button>\n' +
     '  <a class="brand" href="' + relDir(d, homeDir(lang)) + '">' + mascot({ cls: 'brand-mark' }) + '<span>Lemon<b>math</b></span></a>\n' +
@@ -492,7 +494,7 @@ function shell(o) {
     '<div class="layout">\n' + side +
     '  <main id="main" class="main" tabindex="-1">\n    <div class="page' + (o.wide ? ' wide' : '') + '">\n' + o.body + '\n    </div>\n  </main>\n</div>\n' +
     spreadHtml(lang, canonical, o.title) +
-    '<footer class="footer">\n  ' + mascot({ cls: 'foot-mark' }) + '\n  <p>© ' + YEAR + ' ' + esc(site.name) + ' · ' + esc(T.footer) + '</p>\n' +
+    '<footer class="footer">\n  ' + mascot({ cls: 'foot-mark' }) + '\n  <p>© ' + YEAR + ' ' + esc(site.name) + '</p>\n' +
     '  <nav aria-label="' + esc(T.aboutNav) + '"><a href="' + relDir(d, aboutDir(lang)) + '">' + esc(T.about) + '</a> · <a href="' + relDir(d, contactDir(lang)) + '">' + esc(T.contact) + '</a> · <a href="' + relDir(d, privacyDir(lang)) + '">' + esc(T.privacy) + '</a> · <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>' + (TOOLS ? ' · <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a>' : '') + ' · <a href="https://github.com/lemonmathcom/lemonmath/issues">' + esc(T.report) + '</a> · <button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></nav>\n</footer>\n' +
     '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
 }
@@ -639,7 +641,7 @@ function questionBankPage(lang, bank) {
       API_URL && API_URL + '/v1/worksheet-image');
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(Q.title), description: Q.lead(bank.counts.papers, bank.counts.lessons), body, wide: true, level: 'middle', math: true,
-    scripts: ['assets/katex/katex.min.js', 'assets/question-bank.js'], styles: ['assets/question-bank.css'],
+    scripts: ['assets/katex/katex.min.js', 'assets/question-bank.js'], styles: ['assets/question-bank.css'], documentExport: true,
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: libraryText[lang].nav, url: abs(libraryDir(lang)) }, { name: Q.title, url: abs(d) }])]
   }), isoDay(gitDate('tools/question-bank-sources.json')));
 }
@@ -986,12 +988,12 @@ function teachersPage(lang, page, questionBank) {
       teachParts(lang).filter((x) => x.k !== 'home').map((x) => '<a class="tp-card' + (x.k === 'test' ? ' tp-main' : '') + '" href="' + (x.dir === d ? '' : relDir(d, x.dir)) + (x.hash || (x.dir === d ? '#' : '')) + '"><span class="tp-ic" aria-hidden="true">' + x.icon + '</span><span class="tp-t"><b>' + esc(x.name) + '</b><small>' + esc(x.desc) + '</small>' + (x.badge ? '<em>' + esc(x.badge) + '</em>' : '') + '</span></a>').join('') +
     '</div></section>\n' +
     toolsChips(lang, d, TEACH_TOOLS, T.tlTeach, 'teach-tools') +
-    '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '" data-site="' + esc(site.name) + '"' +
+    '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '"' +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang)).replace(/^https?:\/\//, '').replace(/\/$/, '')) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
     '<section id="sc-app" class="tool" hidden></section>\n' +
     '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'teachers') + '\n</div></article>\n<div id="tq-out" hidden></div>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.title + ' | ' + site.name, description: page.meta.description, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/teacher.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.title + ' | ' + site.name, description: page.meta.description, body, math: true, documentExport: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/teacher.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
 }
 
@@ -1010,7 +1012,7 @@ function classroomPage(lang) {
     '<p class="lead">' + esc(T.crDesc) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     '<div id="cr-app" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-hw="' + esc(abs(homeworkDir(lang))) + '" data-sc="' + relDir(d, teachersDir(lang)) + '" hidden></div>\n' +
     '<template id="cr-qr">' + qrSvg(abs(homeworkDir(lang))) + '</template></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/classroom.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, documentExport: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/classroom.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.teachers, url: abs(teachersDir(lang)) }, { name: T.crTitle, url: abs(d) }])] }), null);
 }
 
@@ -1146,7 +1148,7 @@ function toolPage(lang, t) {
     '<p class="tl-privacy">🔒 ' + esc(T.tlPrivacy) + ' <button type="button" class="tl-clear" data-scope="' + t.id + '" hidden>' + esc(T.tlClear) + '</button></p>\n</article>';
   const title = (guide && guide.meta.title) || t.name[lang];
   const description = (guide && guide.meta.description) || t.short[lang];
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, wide: true, math: !!((guide && guide.rendered.html.indexOf('class="katex') >= 0) || (t.deps || []).indexOf('assets/katex/katex.min.js') >= 0), styles: ['assets/tools/tools.css'], scripts: ['assets/tools/core.js'].concat(t.deps || [], ['assets/tools/' + t.id + '.js']),   // deps: shared scripts a tool needs first (e.g. assets/graph.js)
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, wide: true, math: !!((guide && guide.rendered.html.indexOf('class="katex') >= 0) || (t.deps || []).indexOf('assets/katex/katex.min.js') >= 0), documentExport: t.id === 'worksheet-generator', styles: ['assets/tools/tools.css'], scripts: ['assets/tools/core.js'].concat(t.deps || [], ['assets/tools/' + t.id + '.js']),   // deps: shared scripts a tool needs first (e.g. assets/graph.js)
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.tlTitle, url: abs(toolsDir(lang)) }, { name: t.name[lang], url: abs(d) }])] }),
   maxDay([isoDay(gitDate('assets/tools/' + t.id + '.js')), guide && guide.modified]));
 }
@@ -1229,9 +1231,10 @@ function copyAssets() {
   // MathJax piece by piece (core, TeX input, SVG output): the ready-made "tex-svg" bundle also starts a speech worker we do not need
   vendor('mathjax', ['startup.js', 'core.js', 'input/tex.js', 'input/tex/extensions', 'output/svg.js', 'LICENSE'], 'mathjax');
   vendor('@mathjax/mathjax-newcm-font', ['svg.js', 'svg/dynamic', 'package.json'], 'mathjax-newcm-font');   // licence (Apache-2.0) is in package.json
-  // jsPDF + html2canvas-pro (both MIT): the teacher's "Download PDF" of a test (assets/paper.js loads them only when asked)
+  // PDF and Word export libraries (loaded on demand by assets/document-settings.js).
   vendor('jspdf', [['dist/jspdf.umd.min.js', 'jspdf.umd.min.js'], ['LICENSE', 'LICENSE-jspdf.txt']], 'pdf');
   vendor('html2canvas-pro', [['dist/html2canvas-pro.min.js', 'html2canvas-pro.min.js'], ['LICENSE', 'LICENSE-html2canvas-pro.txt']], 'pdf');
+  vendor('fflate', [['esm/browser.js', 'browser.js'], 'LICENSE'], 'fflate');
   // Whiteboard: Fabric.js (objects, selection, zoom; MIT) and perfect-freehand (pen strokes with pressure; MIT).
   // perfect-freehand ships only as a module, so it is wrapped here into one global, window.PerfectFreehand.
   vendor('fabric', [['dist/index.min.js', 'fabric.min.js'], ['LICENSE', 'LICENSE.txt']], 'fabric');
@@ -1264,7 +1267,7 @@ function copyAssets() {
   take('@fontsource-variable/nunito', 'wght.css', /^nunito-(latin|latin-ext|vietnamese)-wght-normal$/);
   take('@fontsource/baloo-2', '700.css', /^baloo-2-(latin|latin-ext|vietnamese)-700-normal$/);
   take('@fontsource/baloo-2', '800.css', /^baloo-2-(latin|latin-ext|vietnamese)-800-normal$/);
-  paperFonts.forEach((file) => { if (!fs.existsSync(path.join(OUT, file))) fail('thiếu font ' + file); });
+  paperFonts.concat(wordFonts).forEach((file) => { if (!fs.existsSync(path.join(OUT, file))) fail('thiếu font ' + file); });
   fs.writeFileSync(path.join(OUT, 'assets', 'fonts.css'), fontCss + fs.readFileSync(path.join(__dirname, 'paper-fonts.css'), 'utf8'));
 }
 

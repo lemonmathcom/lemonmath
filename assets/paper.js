@@ -5,8 +5,7 @@
  *   var p = lmPaper.make({
  *     docs: [ { blocks: ['<header class="tq-head">…', '<h3 class="tq-part">…', '<div class="tq-q">…', …], label: 'Mã đề 101' },
  *             { blocks: [ … ], label: 'Đáp án', key: true } ],   // each doc starts on a new page; "key" docs are left out of "test only"
- *     file: 'lemonmath-kiem-tra',                                  // PDF file name, without .pdf
- *     title: 'Kiểm tra ngày 1/12', site: 'lemonmath.com' });
+ *     file: 'kiem-tra', title: 'Kiểm tra ngày 1/12' });
  *   box.appendChild(p.el);                                         // toolbar + pages (p.ready resolves once the pages are laid out)
  *
  * Blocks are HTML strings; maths is written as <span class="tex">…</span> and drawn here with KaTeX. A block never splits across
@@ -18,7 +17,6 @@
 (function () {
   'use strict';
   var d = document, vi = d.documentElement.lang === 'vi';
-  var src = d.currentScript && d.currentScript.src, VENDOR = (src ? src.replace(/[^\/]*$/, '') : '') + 'vendor/pdf/';
   var SCALE = 2, JPEG = 0.8;            // about 190 dpi: sharp on paper, about 200–350 KB a page
   var T = vi ? {
     pdf: '⬇ Tải PDF', print: '🖨 In', both: 'Đề và đáp án', test: 'Chỉ đề', one: function (k) { return k === 'pdf' ? '⬇ Tải file PDF' : '🖨 In'; },
@@ -26,14 +24,14 @@
     page: function (i, n) { return 'Trang ' + i + '/' + n; }, making: function (i, n) { return 'Đang tạo file PDF: trang ' + i + '/' + n + '…'; },
     done: '✓ Đã tạo file PDF. Xem trong mục Tải xuống của máy.', fail: 'Chưa tạo được file PDF (có thể do mất mạng). Thầy cô bấm "In" rồi chọn "Lưu dưới dạng PDF" cũng được.',
     zoom: 'Trên điện thoại, chụm hai ngón tay để phóng to trang, hoặc tải file PDF về để xem rõ hơn.',
-    odd: 'Step by step', even: 'Học với lòng hăng say và niềm phấn khởi', pagesL: 'Các trang của đề'
+    pagesL: 'Các trang của đề'
   } : {
     pdf: '⬇ Download PDF', print: '🖨 Print', both: 'Test and answers', test: 'Test only', one: function (k) { return k === 'pdf' ? '⬇ Download the PDF' : '🖨 Print'; },
     laying: 'Laying out the pages…', count: function (a, b) { return b ? 'Test ' + a + (a === 1 ? ' page' : ' pages') + ' · answers ' + b + (b === 1 ? ' page' : ' pages') + ' (A4)' : a + (a === 1 ? ' A4 page' : ' A4 pages'); },
     page: function (i, n) { return 'Page ' + i + ' of ' + n; }, making: function (i, n) { return 'Making the PDF: page ' + i + ' of ' + n + '…'; },
     done: '✓ PDF ready. Look in your Downloads.', fail: 'The PDF could not be made (perhaps you are offline). Press "Print" and choose "Save as PDF" instead.',
     zoom: 'On a phone, pinch to zoom into a page, or download the PDF to read it more easily.',
-    odd: 'Step by step', even: 'Study with passion and excitement', pagesL: 'Pages of the test'
+    pagesL: 'Pages of the test'
   };
   function el(tag, cls, html) { var e = d.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -69,11 +67,16 @@
   }
 
   /* docs -> pages, laid out off screen at full size */
-  function layout(docs, site) {
+  function layout(docs, settings, language) {
     var host = el('div', 'lp-host'); host.setAttribute('aria-hidden', 'true'); d.body.appendChild(host);
     var col = newPage(host), stage = col.firstChild;
     col.style.height = 'auto'; stage.style.height = 'auto';             // a staging column as wide as a page: draw the maths, load the fonts
-    var nodes = docs.map(function (doc) { return doc.blocks.map(function (h) { var n = toNode(h); stage.appendChild(n); return n; }); });
+    var nodes = docs.map(function (doc) {
+      var blocks = doc.blocks.map(toNode);
+      window.lmDocument.applyHeader(blocks[0], settings, { answerKey: doc.key, language: language });
+      stage.append.apply(stage, blocks);
+      return blocks;
+    });
     drawMath(stage);
     void stage.offsetHeight;
     return fontsReady().then(function () {
@@ -96,31 +99,21 @@
         mine.push(page);
         mine.forEach(function (p, i) { all.push({ p: p, key: !!doc.key, label: doc.label || '', i: i, n: mine.length }); });
       });
-      all.forEach(function (x, g) {
-        x.p.lastChild.innerHTML = '<span>' + esc(site) + '</span><i>' + (g % 2 ? T.even : T.odd) + '</i><span>' + (x.label ? esc(x.label) + ' · ' : '') + T.page(x.i + 1, x.n) + '</span>';
+      all.forEach(function (x) {
+        var number = el('span');
+        number.textContent = (x.label ? x.label + ' · ' : '') + T.page(x.i + 1, x.n);
+        x.p.lastChild.appendChild(number);
         if (x.key) x.p.setAttribute('data-key', '1');
       });
-      return { host: host, pages: all.map(function (x) { return x.p; }) };
+      return { host: host, pages: all.map(function (x) { return x.p; }), sections: nodes.map(function (blocks, i) { return { blocks: blocks, key: docs[i].key }; }) };
     });
   }
 
   /* the PDF, made in the browser */
-  var libs = null;
-  function loadScript(u) { return new Promise(function (ok, no) { var s = d.createElement('script'); s.src = u; s.onload = ok; s.onerror = no; d.head.appendChild(s); }); }
-  function loadLibs() {
-    if (libs) return libs;
-    libs = Promise.all([loadScript(VENDOR + 'html2canvas-pro.min.js'), loadScript(VENDOR + 'jspdf.umd.min.js')]).then(function () {
-      var h = window.html2canvas; h = h && typeof h !== 'function' ? h.default || h.html2canvas : h;
-      if (typeof h !== 'function' || !window.jspdf || !window.jspdf.jsPDF) throw new Error('pdf libraries');
-      return { shot: h, PDF: window.jspdf.jsPDF };
-    });
-    libs.catch(function () { libs = null; });   // offline: try again next time
-    return libs;
-  }
   function makePdf(pages, o, say) {
-    return loadLibs().then(function (L) {
+    return window.lmDocument.pdfLibraries().then(function (L) {
       var doc = new L.PDF({ unit: 'mm', format: 'a4', orientation: 'portrait', compress: true });
-      doc.setProperties({ title: o.title || o.file, creator: o.site, author: o.site });
+      doc.setProperties({ title: o.title || o.file });
       var host = el('div', 'lp-host lp-shot'); host.setAttribute('aria-hidden', 'true'); d.body.appendChild(host);
       var i = 0;
       var next = function () {
@@ -128,9 +121,13 @@
         say(T.making(i + 1, pages.length));
         var pg = pages[i].cloneNode(true); pg.style.transform = 'none';
         host.textContent = ''; host.appendChild(pg);
-        return L.shot(pg, {
-          scale: SCALE, backgroundColor: '#ffffff', logging: false, useCORS: true, windowWidth: 1280, windowHeight: 1800, scrollX: 0, scrollY: 0,
-          onclone: function (cd) { var h = cd.querySelector('.lp-shot'); if (h) { h.style.left = '0px'; h.style.top = '0px'; } }
+        var logos = Array.from(pg.querySelectorAll('.lm-doc-brand img'));
+        return Promise.all(logos.map(function (logo) { return logo.decode(); })).then(function () {
+          return L.shot(pg, {
+            scale: SCALE, backgroundColor: '#ffffff', logging: false, useCORS: true, windowWidth: 1280, windowHeight: 1800, scrollX: 0, scrollY: 0,
+            ignoreElements: function (element) { return element.parentElement === d.body && element !== host; },
+            onclone: function (cd) { var h = cd.querySelector('.lp-shot'); if (h) { h.style.left = '0px'; h.style.top = '0px'; } }
+          });
         }).then(function (c) {
           if (i) doc.addPage('a4', 'portrait');
           doc.addImage(c.toDataURL('image/jpeg', JPEG), 'JPEG', 0, 0, 210, 297);
@@ -144,28 +141,37 @@
   }
 
   /* printing prints the same pages, one sheet each */
-  function printPages(pages) {
+  function printPages(pages, title) {
+    if (d.documentElement.classList.contains('lp-printing')) return;
     var area = el('div'); area.id = 'lp-print-area';
     pages.forEach(function (p) { var c = p.cloneNode(true); c.style.transform = 'none'; area.appendChild(c); });
+    window.lmDocument.removeSiteLinks(area);
     var st = el('style'); st.textContent = '@page { size: A4; margin: 0; }';
     var old = d.getElementById('lp-print-area'); if (old) old.remove();
+    var previousTitle = d.title;
+    d.title = title;
     d.head.appendChild(st); d.body.appendChild(area); d.documentElement.classList.add('lp-printing');
-    var done = function () { d.documentElement.classList.remove('lp-printing'); area.remove(); st.remove(); window.removeEventListener('afterprint', done); };
+    var done = function () { d.title = previousTitle; d.documentElement.classList.remove('lp-printing'); area.remove(); st.remove(); window.removeEventListener('afterprint', done); };
     window.addEventListener('afterprint', done);
     setTimeout(function () { window.print(); setTimeout(function () { if (d.documentElement.classList.contains('lp-printing') && !window.matchMedia('print').matches) done(); }, 1500); }, 50);
   }
 
   function make(o) {
     o = o || {};
-    o.site = o.site || 'lemonmath.com'; o.file = o.file || 'lemonmath';
+    o.file = o.file || (vi ? 'tai-lieu' : 'document');
+    var documentTools = window.lmDocument;
     var docs = (o.docs || []).filter(function (x) { return x && x.blocks && x.blocks.length; });
     var split = docs.some(function (x) { return x.key; }) && docs.some(function (x) { return !x.key; });
     var btn = function (k, w, label, main) { return '<button type="button" class="btn' + (main ? '' : ' btn-outline') + '" data-lp="' + k + '" data-w="' + w + '" disabled>' + label + '</button>'; };
     var group = function (k) {
-      return split ? '<span class="lp-grp"><span class="lp-gl">' + T[k] + ':</span>' + btn(k, 'all', T.both, k === 'pdf') + btn(k, 'test', T.test) + '</span>' : btn(k, 'all', T.one(k), k === 'pdf');
+      var label = k === 'word' ? documentTools.text.word : T[k];
+      return split ? '<span class="lp-grp" role="group" aria-label="' + esc(label) + '"><span class="lp-gl">' + label + '</span>' + btn(k, 'all', T.both, k === 'pdf') + btn(k, 'test', T.test) + '</span>' : btn(k, 'all', k === 'word' ? label : T.one(k), k === 'pdf');
     };
-    var view = el('section', 'lp-view', '<div class="lp-bar">' + group('pdf') + group('print') + '</div><p class="lp-info" aria-live="polite">' + T.laying + '</p><p class="lp-zoom" hidden>' + T.zoom + '</p><div class="lp-pages" role="region" aria-label="' + esc(T.pagesL) + '"></div>');
-    var box = view.querySelector('.lp-pages'), info = view.querySelector('.lp-info'), zoom = view.querySelector('.lp-zoom'), pages = [], pageW = 0, busy = false;
+    var view = el('section', 'lp-view', '<div class="lp-bar">' + group('pdf') + group('word') + group('print') + '</div><p class="lp-info" aria-live="polite">' + T.laying + '</p><p class="lp-zoom" hidden>' + T.zoom + '</p><div class="lp-pages" role="region" aria-label="' + esc(T.pagesL) + '"></div>');
+    var box = view.querySelector('.lp-pages'), info = view.querySelector('.lp-info'), zoom = view.querySelector('.lp-zoom');
+    var pages = [], sections = [], pageW = 0, busy = false, updating = true, revision = 0, timer;
+    var buttons = Array.from(view.querySelectorAll('[data-lp]'));
+    var syncButtons = function () { buttons.forEach(function (b) { b.disabled = busy || updating || !pages.length; }); };
     var say = function (t) { info.textContent = t; };
     var summary = function () { var k = pages.filter(function (p) { return p.hasAttribute('data-key'); }).length; return T.count(pages.length - k, k); };
     var fit = function () {
@@ -177,26 +183,52 @@
       box.style.setProperty('--lp-s', s.toFixed(4));
       zoom.hidden = s > 0.62;
     };
-    var ready = layout(docs, o.site).then(function (r) {
-      pages = r.pages;
-      pages.forEach(function (p) { var s = el('div', 'lp-slot'); s.appendChild(p); box.appendChild(s); });
-      r.host.remove();
+    function refresh(settings) {
+      var request = ++revision;
+      return layout(docs, settings, o.language).then(function (r) {
+        if (request !== revision) { r.host.remove(); return pages; }
+        pages = r.pages;
+        sections = r.sections;
+        box.replaceChildren();
+        pages.forEach(function (p) { var s = el('div', 'lp-slot'); s.appendChild(p); box.appendChild(s); });
+        r.host.remove();
+        fit();
+        updating = false;
+        syncButtons();
+        if (!busy) say(summary());
+        return pages;
+      });
+    }
+    view.prepend(documentTools.editor(function (settings) {
+      updating = true;
+      revision++;
+      syncButtons();
+      clearTimeout(timer);
+      timer = setTimeout(function () { refresh(settings); }, 160);
+    }));
+    var ready = refresh(documentTools.settings()).then(function (result) {
       if (window.ResizeObserver) new ResizeObserver(fit).observe(box); else window.addEventListener('resize', fit);
-      fit();
-      Array.prototype.slice.call(view.querySelectorAll('[data-lp]')).forEach(function (b) { b.disabled = false; });
-      say(summary());
-      return pages;
+      return result;
     });
     view.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('[data-lp]') : null;
       if (!b || b.disabled || busy || !pages.length) return;
-      var list = b.getAttribute('data-w') === 'test' ? pages.filter(function (p) { return !p.hasAttribute('data-key'); }) : pages;
-      if (b.getAttribute('data-lp') === 'print') { printPages(list); return; }
-      var bs = Array.prototype.slice.call(view.querySelectorAll('[data-lp]'));
-      busy = true; bs.forEach(function (x) { x.disabled = true; });
-      var f = { file: o.file + (split && b.getAttribute('data-w') === 'test' ? (vi ? '-chi-de' : '-test-only') : ''), title: o.title, site: o.site };
-      makePdf(list, f, say).then(function () { say(T.done); setTimeout(function () { if (!busy) say(summary()); }, 6000); }, function () { say(T.fail); })
-        .then(function () { busy = false; bs.forEach(function (x) { x.disabled = false; }); });
+      var testOnly = b.getAttribute('data-w') === 'test';
+      var list = testOnly ? pages.filter(function (p) { return !p.hasAttribute('data-key'); }) : pages;
+      var action = b.getAttribute('data-lp');
+      if (action === 'print') { printPages(list, o.title || o.file); return; }
+      busy = true; syncButtons();
+      var f = { file: o.file + (split && testOnly ? (vi ? '-chi-de' : '-test-only') : ''), title: o.title };
+      var pending;
+      if (action === 'word') {
+        say(documentTools.text.wordBusy);
+        var content = (testOnly ? sections.filter(function (section) { return !section.key; }) : sections).map(function (section) { return section.blocks; });
+        pending = documentTools.downloadWord(content, f.file, { language: o.language });
+      } else pending = makePdf(list, f, say);
+      pending.then(function () { say(action === 'pdf' ? T.done : summary()); setTimeout(function () { if (!busy && !updating) say(summary()); }, 6000); }, function (error) {
+        console.error(error);
+        say(action === 'word' ? documentTools.text.wordError : T.fail);
+      }).finally(function () { busy = false; syncButtons(); });
     });
     return { el: view, ready: ready };
   }

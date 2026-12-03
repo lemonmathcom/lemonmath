@@ -90,7 +90,7 @@ self.addEventListener('fetch', function (e) {
     }));
     return;
   }
-  if (/\.(woff2|otf|png|jpe?g|svg|webp|gif)$/.test(url.pathname) || url.pathname.indexOf('/assets/katex/') === 0) {
+  if (/\.(woff2|otf|ttf|png|jpe?g|svg|webp|gif)$/.test(url.pathname) || url.pathname.indexOf('/assets/katex/') === 0) {
     e.respondWith(saved(req).then(function (r) {
       return r || fetch(req).then(function (res) { return save(C_FILES, MAX_FILES, req, res); });
     }));

@@ -694,7 +694,6 @@
 }
 .qb-pdf-render { position: absolute; top: 0; left: -10000px; pointer-events: none; }
 .qb-pdf-render .qb-print { display: flow-root; background: #fff; padding-bottom: 2mm; }
-.qb-pdf-render .qb-sheet-label > a { display: none; }
 .qb-print :is(h1, h2, h3, a, p, td, th) { color: inherit; }
 .qb-print :is(h1, h2, h3) { font-family: inherit; }
 .qb-print h1 { margin: 3mm 0; font-size: 19pt; line-height: 1.2; }
@@ -703,9 +702,8 @@
 .qb-print p { margin: .65mm 0; }
 .qb-print a { text-decoration: underline; }
 .qb-sheet-head { padding-bottom: 3mm; border-bottom: 1pt solid; margin-bottom: 3mm; }
-.qb-sheet-brand, .qb-sheet-label { display: flex; align-items: baseline; justify-content: space-between; gap: 4mm; }
-.qb-sheet-brand { font-size: 10pt; font-weight: 700; }
-.qb-sheet-label a { flex: none; font-size: 9pt; }
+.qb-sheet-label { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 4mm; }
+.qb-sheet-source { font-size: 9pt; }
 .qb-sheet-head dl { margin: 2mm 0 4mm; }
 .qb-sheet-head dl > div { display: grid; grid-template-columns: 42mm 1fr; gap: 2mm; }
 .qb-sheet-head dt { font-weight: 700; }
@@ -763,7 +761,6 @@
   html:has(body.qb-printing), body.qb-printing { height: auto; margin: 0; padding: 0; overflow: visible; background: #fff; }
   body.qb-printing > :not(.qb-print) { display: none !important; }
   body.qb-printing > .qb-print { display: block; page: qb-worksheet; }
-  .qb-print .qb-sheet-label > a { display: none; }
   .qb-print-dialog, .qb-drafts-dialog, .qb-quick-dialog, .qb-suggest-dialog, .qb-selection-tray { display: none; }
   .qb-print :is(h1, h2, h3, .qb-sheet-label) { break-after: avoid; }
   .qb-print :is(.qb-sheet-head, .qb-sheet-question, .qb-sheet-answer, .qb-sheet-qr, img) { break-inside: avoid; }

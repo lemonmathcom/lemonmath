@@ -57,6 +57,7 @@
   const previewOrder = previewEditor?.querySelector('[data-qb-preview-order]');
   const previewOrderStatus = previewEditor?.querySelector('[data-qb-preview-order-status]');
   const previewPrintButton = preview?.querySelector('[data-qb-preview-print]');
+  const wordButton = preview?.querySelector('[data-qb-export-word]');
   const previewVariants = preview?.querySelector('[data-qb-preview-variants]');
   const previewVariantButtons = previewVariants?.querySelectorAll('[data-qb-preview-variant]') || [];
   const previewVariantStatus = preview?.querySelector('[data-qb-preview-variant-status]');
@@ -80,7 +81,8 @@
   const pageSize = 20;
   const draftPrefix = 'lm-qb-draft-v1:';
   const templatePrefix = 'lm-qb-suggestion-template-v1:';
-  const draftFormat = 'lemonmath-worksheet-draft';
+  const draftFormat = 'worksheet-draft';
+  const knownDraftFormat = (format) => format === draftFormat || format === 'lemonmath-worksheet-draft';
   const draftVersion = 1;
   const maxDraftFileBytes = 256 * 1024;
   const shareHash = '#phieu-nhap=';
@@ -782,7 +784,7 @@
     if (!draft) return;
     const file = JSON.stringify(draftPayload(draft), null, 2) + '\n';
     downloadFile(new Blob([file], { type: 'application/json;charset=utf-8' }),
-      draftFilename(draft, 'lemonmath-phieu-nhap', 'json'), draftsDialog);
+      draftFilename(draft, 'phieu-nhap', 'json'), draftsDialog);
     draftFeedback(draftsDialog, T.draft.exported);
   }
 
@@ -861,7 +863,7 @@
         draftFeedback(draftsDialog, T.draft.qrTooLarge);
         return;
       }
-      downloadAsset(qr.png, draftFilename(draft, 'lemonmath-qr-phieu-nhap', 'png'), draftsDialog);
+      downloadAsset(qr.png, draftFilename(draft, 'qr-phieu-nhap', 'png'), draftsDialog);
       draftFeedback(draftsDialog, T.draft.qrReady);
     } catch {
       draftFeedback(draftsDialog, T.draft.qrError);
@@ -896,7 +898,7 @@
       const bytes = Uint8Array.from(data, (byte) => byte.charCodeAt(0));
       const json = compressed ? await readCompressedDraft(bytes) : new TextDecoder('utf-8', { fatal: true }).decode(bytes);
       const payload = JSON.parse(json);
-      if (payload?.format === draftFormat && payload.version === draftVersion && validDraft(payload.draft)) return payload.draft;
+      if (knownDraftFormat(payload?.format) && payload.version === draftVersion && validDraft(payload.draft)) return payload.draft;
     } catch {
       // A truncated link can be rejected before it reaches the worksheet editor.
     }
@@ -974,7 +976,7 @@
       importDraftButton.disabled = false;
     }
     if (!draftsDialog.open) return;
-    if (payload?.format !== draftFormat) {
+    if (!knownDraftFormat(payload?.format)) {
       draftFeedback(draftsDialog, T.draft.fileInvalid);
       return;
     }
@@ -1512,21 +1514,22 @@
   }
 
   function makeSheet(questions, draft) {
-    const source = new URL(location.href);
-    if (source.hash.startsWith(shareHash) || source.hash.startsWith(studentHash)) source.hash = '';
-    const items = questions.map((question, i) => `<article class="qb-sheet-question">
+    const items = questions.map((question, i) => {
+      const origin = question.originalSource || (['lesson', 'generated', 'lemonmath'].includes(question.sourceKind) ? '' : bank.papers[question.code]);
+      const credit = origin && !/lemon\s*math/i.test(origin) ? `<span class="qb-sheet-source">${esc(T.print.source)}: ${esc(origin)}</span>` : '';
+      return `<article class="qb-sheet-question">
       <div class="qb-sheet-label">
         <h2>${esc(T.print.question)} ${i + 1} · ${esc(T.types[question.type])}</h2>
-        <a href="${esc(sourceUrl(question))}">${esc(T.print.source)}</a>
+        ${credit}
       </div>
       <div class="qb-sheet-content" lang="vi">${question.prompt}${choices(question)}</div>
       ${question.type === 'sa' ? '<div class="qb-sheet-short-line" aria-hidden="true"></div>' : ''}
       ${question.type === 'tl' ? '<div class="qb-sheet-writing-lines" aria-hidden="true"><i></i><i></i></div>' : ''}
-    </article>`).join('');
+    </article>`;
+    }).join('');
     const sheet = document.createElement('section');
     sheet.className = 'qb-print';
     sheet.innerHTML = `<header class="qb-sheet-head">
-      <div class="qb-sheet-brand"><a href="${esc(source.href)}">Lemonmath</a><span>${esc(countLabel(questions.length))}</span></div>
       <h1>${esc(draft.title)}</h1>
       ${worksheetDetails(draft)}
       <div class="qb-sheet-student">
@@ -1534,7 +1537,9 @@
       </div>
     </header>
     ${items}`;
+    window.lmDocument.applyHeader(sheet.firstElementChild, window.lmDocument.settings());
     if (draft.solutions) sheet.append(makeWorksheetSolutions(questions));
+    window.lmDocument.removeSiteLinks(sheet);
     return sheet;
   }
 
@@ -1612,7 +1617,7 @@
   }
 
   function previewQrHash(worksheet, variant) {
-    return variant === 'student' ? studentHash : variant === 'configured' ? worksheet.configuredHash : '';
+    return variant === 'teacher' ? '' : worksheet.configuredHash;
   }
 
   function previewIncludesSolutions(draft, variant) {
@@ -1668,6 +1673,7 @@
     previousQr?.remove();
     if (previewIncludesSolutions(draft, variant)) {
       worksheet.solutions ||= makeWorksheetSolutions(questions);
+      window.lmDocument.removeSiteLinks(worksheet.solutions);
       sheet.append(worksheet.solutions);
       drawMath(worksheet.solutions);
     }
@@ -1788,28 +1794,28 @@
     if (!previewedWorksheet || pendingPdf) return;
     const worksheet = previewedWorksheet;
     const { questions, draft } = worksheet;
-    const includeQr = mode !== 'teacher';
+    const hash = previewQrHash(worksheet, mode);
     const run = new AbortController();
     pendingPdf = run;
     for (const button of pdfExportButtons) button.disabled = true;
     draftFeedback(preview, T.print.exportPreparing);
     try {
-      const qr = includeQr ? await cachedWorksheetQr(worksheet, studentHash) : null;
+      const qr = hash ? await cachedWorksheetQr(worksheet, hash) : null;
       run.signal.throwIfAborted();
-      if (includeQr && !qr) {
+      if (hash && !qr) {
         draftFeedback(preview, T.print.exportQrTooLarge);
         return;
       }
-      const moduleUrl = new URL('question-bank-pdf.js?v=5', new URL(root.dataset.questionBank, location.href));
+      const moduleUrl = new URL('question-bank-pdf.js?v=7', new URL(root.dataset.questionBank, location.href));
       const { worksheetPdfFile, worksheetPdfPair } = await import(moduleUrl.href);
       run.signal.throwIfAborted();
       const names = {
-        student: draftFilename(draft, 'lemonmath-hoc-sinh', 'pdf'),
-        teacher: draftFilename(draft, 'lemonmath-giao-vien', 'pdf')
+        student: draftFilename(draft, 'phieu-hoc-sinh', 'pdf'),
+        teacher: draftFilename(draft, 'phieu-giao-vien', 'pdf')
       };
       const options = {
         sheet: makeSheet(questions, { ...draft, solutions: mode !== 'student' }),
-        qr: qr?.cloneNode(true), title: draft.title, styleMath: drawMath, layoutWorksheet, signal: run.signal,
+        mode, qr: qr?.cloneNode(true), title: draft.title, styleMath: drawMath, layoutWorksheet, signal: run.signal,
         imageProxy: root.dataset.pdfImageProxy,
         onStage: (stage) => {
           if (!run.signal.aborted) draftFeedback(preview, stage === 'questions' ? T.print.exportQuestions : T.print.exportAnswers);
@@ -1818,7 +1824,7 @@
       const pair = mode === 'pair';
       const file = pair ? await worksheetPdfPair({ ...options, names }) : await worksheetPdfFile(options);
       run.signal.throwIfAborted();
-      downloadFile(file, pair ? draftFilename(draft, 'lemonmath-hai-ban', 'zip') : names[mode], preview);
+      downloadFile(file, pair ? draftFilename(draft, 'phieu-hai-ban', 'zip') : names[mode], preview);
       draftFeedback(preview, pair ? T.print.exportDone : T.print.exportPdfDone);
     } catch (error) {
       if (!run.signal.aborted) {
@@ -1828,6 +1834,29 @@
     } finally {
       pendingPdf = null;
       for (const button of pdfExportButtons) button.disabled = false;
+    }
+  }
+
+  async function exportWord() {
+    if (!previewedWorksheet || wordButton.disabled || previewPrintButton.disabled) return;
+    const { sheet, draft } = previewedWorksheet;
+    const settings = window.lmDocument;
+    const filename = draftFilename(draft, 'phieu', 'docx').slice(0, -5);
+    wordButton.disabled = true;
+    draftFeedback(preview, settings.text.wordBusy);
+    try {
+      const snapshot = sheet.cloneNode(true);
+      const solutions = snapshot.querySelector(':scope > .qb-sheet-solutions');
+      solutions?.remove();
+      const sections = [[...snapshot.children]];
+      if (solutions) sections.push([solutions]);
+      await settings.downloadWord(sections, filename, { imageProxy: root.dataset.pdfImageProxy });
+      draftFeedback(preview, '');
+    } catch (error) {
+      console.error(error);
+      draftFeedback(preview, settings.text.wordError);
+    } finally {
+      wordButton.disabled = false;
     }
   }
 
@@ -2085,11 +2114,13 @@
     if (event.target === printFields.studentQr) updateStudentPrintOptions();
   });
   printForm?.addEventListener('submit', previewWorksheet);
+  printForm?.querySelector('[data-qb-document-settings]').append(window.lmDocument.editor(() => {}));
   preview?.querySelector('[data-qb-preview-back]').addEventListener('click', () => {
     showPrintForm();
     printFields.namedItem('title').focus();
   });
   previewPrintButton?.addEventListener('click', () => printSheet(previewContent.firstElementChild));
+  wordButton?.addEventListener('click', exportWord);
   for (const button of previewVariantButtons) {
     button.addEventListener('click', () => switchPreviewVariant(button.dataset.qbPreviewVariant));
   }

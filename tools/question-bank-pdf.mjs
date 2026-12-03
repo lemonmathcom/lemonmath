@@ -1,6 +1,4 @@
-import html2canvas from 'html2canvas-pro';
-import { jsPDF } from 'jspdf';
-import { zipSync } from 'fflate';
+import { zipSync } from './vendor/fflate/browser.js';
 
 const mmPerPixel = 25.4 / 96;
 const margin = { top: 14, side: 14, bottom: 16 };
@@ -35,8 +33,8 @@ async function prepareSheet(sheet, styleMath, imageProxy, imageBlobs, signal) {
   signal.throwIfAborted();
 }
 
-function pdfFile(title) {
-  const pdf = new jsPDF({ unit: 'mm', format: 'a4', compress: true });
+function pdfFile(PDF, title) {
+  const pdf = new PDF({ unit: 'mm', format: 'a4', compress: true });
   pdf.setProperties({ title });
   return { pdf, pages: 0 };
 }
@@ -52,7 +50,7 @@ function elementBox(rect, page, unit, offsetX) {
 
 const renderedHeight = (page) => Math.max(Math.ceil(page.getBoundingClientRect().height), page.scrollHeight);
 
-async function capturePage(page, stage, signal) {
+async function capturePage(page, stage, signal, shot) {
   signal.throwIfAborted();
   const box = page.getBoundingClientRect();
   const height = renderedHeight(page);
@@ -60,11 +58,11 @@ async function capturePage(page, stage, signal) {
   // Include overflowing math and fit an oversized question within the paper margins.
   const unit = Math.min(mmPerPixel, contentHeight / height, contentWidth / width);
   const x = margin.side + (contentWidth - width * unit) / 2;
-  const links = [...page.querySelectorAll('a[href]')].flatMap((anchor) =>
+  const links = [...page.querySelectorAll('.qb-sheet-qr a[href]')].flatMap((anchor) =>
     [...anchor.getClientRects()].map((rect) => ({ ...elementBox(rect, box, unit, x), url: anchor.href }))
   );
   const qr = page.querySelector('.qb-sheet-qr img');
-  const canvas = await html2canvas(page, {
+  const canvas = await shot(page, {
     backgroundColor: '#fff', scale: 2 * unit / mmPerPixel, width, height,
     scrollX: 0, scrollY: 0, windowHeight: Math.max(window.innerHeight, height),
     logging: false, useCORS: true, imageTimeout: 20000,
@@ -133,7 +131,9 @@ async function fillPages(page, blocks, flush) {
   }
 }
 
-async function renderWorksheetPdfs({ sheet, qr, title, styleMath, layoutWorksheet, signal, imageProxy, onStage }) {
+async function renderWorksheetPdfs({ sheet, qr, mode, title, styleMath, layoutWorksheet, signal, imageProxy, onStage }) {
+  const { PDF, shot } = await window.lmDocument.pdfLibraries();
+  signal.throwIfAborted();
   const stage = document.createElement('div');
   stage.className = 'qb-pdf-render';
   stage.setAttribute('aria-hidden', 'true');
@@ -153,28 +153,29 @@ async function renderWorksheetPdfs({ sheet, qr, title, styleMath, layoutWorkshee
     const solutions = sheet.querySelector(':scope > .qb-sheet-solutions');
     const questions = [...sheet.children].filter((block) => block !== solutions);
     stage.replaceChildren(page);
-    const student = qr && pdfFile(title);
-    const teacher = solutions && pdfFile(title);
+    const student = mode !== 'teacher' && pdfFile(PDF, title);
+    const teacher = mode !== 'student' && pdfFile(PDF, title);
+    const capture = () => capturePage(page, stage, signal, shot);
     onStage('questions');
     await fillPages(page, questions, async () => {
-      const shot = await capturePage(page, stage, signal);
-      if (student) writePage(student, shot);
-      if (teacher) writePage(teacher, shot);
+      const printed = await capture();
+      if (student) writePage(student, printed);
+      if (teacher) writePage(teacher, printed);
     });
-    if (student) {
+    if (student && qr) {
       const lastQuestions = [...page.children];
       if (!placeStudentQr(page, lastQuestions, qr, layoutWorksheet)) {
-        writePage(student, await capturePage(page, stage, signal));
+        writePage(student, await capture());
         page.replaceChildren(qr);
       }
-      writePage(student, await capturePage(page, stage, signal));
+      writePage(student, await capture());
       page.replaceChildren(...lastQuestions);
-    }
+    } else if (student) writePage(student, await capture());
     if (teacher) {
       onStage('answers');
       const [heading, first, ...answers] = solutions.children;
       solutions.replaceChildren(heading, first);
-      const finishAnswers = async () => writePage(teacher, await capturePage(page, stage, signal));
+      const finishAnswers = async () => writePage(teacher, await capture());
       await fillPages(page, [solutions, ...answers], finishAnswers);
       await finishAnswers();
     }

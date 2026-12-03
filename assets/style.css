@@ -60,11 +60,6 @@ img { max-width: 100%; height: auto; }
 .ico { flex: none; }
 
 /* ---------- top bar ---------- */
-.slogan-bar { background: var(--lemon); color: var(--lemon-ink); text-align: center; padding: 3px 12px; font: 700 .8rem/1.3 var(--head); }
-.slogan-bar p { margin: 0; text-wrap: balance; } .sl-part { white-space: nowrap; }
-:root[data-theme="dark"] .slogan-bar { background: var(--surface2); color: var(--lemon); border-bottom: 1px solid var(--line); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .slogan-bar { background: var(--surface2); color: var(--lemon); border-bottom: 1px solid var(--line); } }
-@media (max-width: 520px) { .slogan-bar { padding: 2px 8px; font-size: .68rem; letter-spacing: -.01em; } }
 .topbar { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; gap: 10px; min-height: var(--topbar); padding: 8px 16px; background: color-mix(in srgb, var(--bg) 82%, transparent); -webkit-backdrop-filter: saturate(180%) blur(16px); backdrop-filter: saturate(180%) blur(16px); color: var(--ink); border-bottom: 1px solid var(--line); }
 .brand { display: flex; align-items: center; gap: 8px; font: 700 1.5rem/1 var(--head); color: inherit; text-decoration: none; }
 .brand b { font-weight: 800; color: #166534; }
@@ -415,7 +410,7 @@ img[src*="/img/lemonmath80/"] { display: block; width: 100%; max-width: 720px; m
   .box-body { padding: 2px 14px 4px; }
 }
 @media (max-width: 520px) { .topbar { padding: 8px 10px; gap: 6px; } .float { display: none; } }
-@media print { .slogan-bar, .topbar, .sidebar, .pager, .lesson-actions, .footer, .scrim { display: none !important; } body { background: #fff; color: #000; } .has-side .layout { display: block; } }
+@media print { .topbar, .sidebar, .pager, .lesson-actions, .footer, .scrim { display: none !important; } body { background: #fff; color: #000; } .has-side .layout { display: block; } }
 .ws-link { margin: .2em 0 1em; }
 .ws-link .ws-why { margin-left: 10px; font-weight: 700; }
 
@@ -425,7 +420,7 @@ img[src*="/img/lemonmath80/"] { display: block; width: 100%; max-width: 720px; m
 @media print {
   html, body { background: #fff !important; color: #000 !important; }
   body { font-size: 10.5pt; line-height: 1.45; }
-  .slogan-bar, .topbar, .sidebar, .pager, .lesson-actions, .footer, .scrim, .crumbs, .ws-link, .toc, .skip,
+  .topbar, .sidebar, .pager, .lesson-actions, .footer, .scrim, .crumbs, .ws-link, .toc, .skip,
   .ex-sol, .qz-keys, .qz-actions, .qz-expl, .qz-sa input, .theme-btn, .lang-btn { display: none !important; }
   .has-side .layout, .layout, main, .lesson, .prose { display: block !important; max-width: none !important; width: auto !important; margin: 0 !important; padding: 0 !important; }
   h1 { font-size: 20pt; margin: 0 0 2mm; }
@@ -777,8 +772,7 @@ body.menu-open .install-bar { display: none; }
 .lp-page { position: relative; box-sizing: border-box; width: 210mm; height: 297mm; padding: 12mm 14mm 0; overflow: hidden; background: #fff; color: #1f1f24; font: 400 12pt/1.5 var(--paper-font); text-align: left; overflow-wrap: break-word; }
 .lp-page :is(h2, h3, h4) { font-family: inherit; }
 .lp-body { box-sizing: border-box; height: calc(297mm - 12mm - 17mm); padding-top: 1.5mm; overflow: hidden; }   /* room above the first line: Vietnamese capitals carry two marks (Ề, Ể) */
-.lp-foot { position: absolute; left: 14mm; right: 14mm; bottom: 8mm; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding-top: 3px; border-top: 1px solid #999; font-size: 8.5pt; line-height: 1.3; color: #444; }
-.lp-foot i { font-style: italic; text-align: center; } .lp-foot span:last-child { text-align: right; white-space: nowrap; }
+.lp-foot { position: absolute; left: 14mm; right: 14mm; bottom: 8mm; padding-top: 3px; border-top: 1px solid #999; font-size: 8.5pt; line-height: 1.3; color: #444; text-align: right; }
 .lp-host { position: absolute; left: -10000px; top: 0; pointer-events: none; }
 .lp-page .tq-head h2 { color: #1f1f24; line-height: 1.4; }
 .lp-page .tq-opts { align-items: baseline; } .lp-page .tq-opts.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } .lp-page .tq-opts.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1097,7 +1091,7 @@ a.off-miss { opacity: .45; }
 }
 :root.hw-focus[data-theme="light"] { color-scheme: light; }
 :root.hw-focus[data-theme="dark"] { color-scheme: dark; }
-.hw-focus :is(.slogan-bar, .topbar, .sidebar, .scrim, .spread, .footer, .to-top, .install-bar, .langbar) { display: none; }
+.hw-focus :is(.topbar, .sidebar, .scrim, .spread, .footer, .to-top, .install-bar, .langbar) { display: none; }
 .hw-focus .main { padding: clamp(20px, 5vw, 52px) clamp(16px, 5vw, 28px) 48px; }
 .hw-focus .page { max-width: 720px; }
 .hw-focus #hw-title {

@@ -12,7 +12,6 @@
  *   4. every :::exercise statement, with empty space to work in
  *   5. the hints of every exercise, grouped at the end (look only when stuck)
  *   6. self-check and "do it again after 1 / 3 / 7 days"
- *   7. a QR code that opens the worked solutions on the website
  * Only lessons written with :::exercise boxes get a sheet.
  */
 
@@ -27,18 +26,16 @@ const T = {
     how: [
       'Đọc phần <b>Ghi nhớ</b>, rồi úp phiếu lại và thử tự nói lại ý chính.',
       'Tự làm từng bài vào chỗ trống, viết <b>đủ từng bước</b>. Chỉ xem phần Gợi ý ở cuối phiếu khi thật sự bí.',
-      'Quét mã QR để đối chiếu lời giải chi tiết trên Lemonmath.com.',
       'Đánh dấu phần Tự đánh giá và hẹn ngày làm lại những bài chưa đúng.'
     ],
     why: 'Vì sao nên làm trên giấy? Khi tự nhớ lại và tự viết lời giải mà không nhìn đáp án, não phải làm việc thật sự, nên kiến thức được nhớ lâu và hiểu sâu hơn so với chỉ đọc lại. Làm lại sau vài ngày giúp nhớ bền hơn nữa.',
     goals: 'Mục tiêu', summary: 'Ghi nhớ', exercises: 'Bài tập', ex: 'Bài', challenge: 'Thử thách',
-    motto: 'Học với lòng hăng say và niềm phấn khởi', examTitle: 'Đề bài', examNote: 'Thời gian làm bài 90 phút, không xem tài liệu. Phần I khoanh một chữ cái; Phần II ghi Đ hoặc S cho từng ý; Phần III ghi đáp số vào ô (dấu trừ và dấu phẩy mỗi thứ chiếm một ô).', examSelf: 'Sau khi làm xong', examSelfText: 'Quét mã QR, nhập đáp án trên trang web để được chấm điểm, rồi đọc lời giải của những câu sai. Ghi lại các chuyên đề còn yếu và ôn lại bài ôn tập tương ứng.', quiz: 'Kiểm tra mini', quizNote: 'Làm trong 15 phút, không xem lại bài. Phần I khoanh một chữ cái; Phần II ghi Đ hoặc S cho từng ý; Phần III ghi đáp số vào ô.', parts: ['Phần I. Trắc nghiệm nhiều phương án lựa chọn', 'Phần II. Trắc nghiệm đúng sai', 'Phần III. Trắc nghiệm trả lời ngắn'], q: 'Câu', score: 'Điểm', TF: 'Đ / S',
+    examTitle: 'Đề bài', examNote: 'Thời gian làm bài 90 phút, không xem tài liệu. Phần I khoanh một chữ cái; Phần II ghi Đ hoặc S cho từng ý; Phần III ghi đáp số vào ô (dấu trừ và dấu phẩy mỗi thứ chiếm một ô).', examSelf: 'Sau khi làm xong', examSelfText: 'Ghi lại các chuyên đề còn yếu và ôn lại bài ôn tập tương ứng.', quiz: 'Kiểm tra mini', quizNote: 'Làm trong 15 phút, không xem lại bài. Phần I khoanh một chữ cái; Phần II ghi Đ hoặc S cho từng ý; Phần III ghi đáp số vào ô.', parts: ['Phần I. Trắc nghiệm nhiều phương án lựa chọn', 'Phần II. Trắc nghiệm đúng sai', 'Phần III. Trắc nghiệm trả lời ngắn'], q: 'Câu', score: 'Điểm', TF: 'Đ / S',
     hints: 'Gợi ý (chỉ xem khi bí)', selfTitle: 'Tự đánh giá', selfCols: ['Tự làm được', 'Cần gợi ý', 'Chưa làm được'],
     again: 'Làm lại các bài chưa đúng sau:', days: ['1 ngày', '3 ngày', '7 ngày'],
-    qr: 'Quét mã để xem lời giải từng bước', free: 'Được in miễn phí cho học tập. Vui lòng giữ nguyên tên Lemonmath.com.',
     print: 'In phiếu / Lưu PDF', back: 'Quay lại bài học', tip: 'Mẹo: khi in, chọn khổ A4 và tắt "Đầu trang và chân trang" của trình duyệt.',
     title: (t) => 'Phiếu tự học: ' + t,
-    paper: { kicker: 'Đề thi', where: 'Nguồn', objective: 'Phần trắc nghiệm', written: 'Phần tự luận', note: (m) => 'Thời gian làm bài ' + m + ' phút, không kể thời gian phát đề. Không sử dụng tài liệu.', keys: 'Đáp án và hướng dẫn giải', keyNote: 'Chỉ xem sau khi đã làm xong và tự chấm bài.', title: (t) => t, self: 'Quét mã QR để làm lại đề trực tuyến: phần trắc nghiệm được chấm điểm tự động, phần tự luận có lời giải và hướng dẫn chấm để tự chấm.', credit: (src) => 'Đề gốc: ' + src + '. Lemonmath trình bày lại kèm lời giải để học sinh luyện tập.' }
+    paper: { kicker: 'Đề thi', where: 'Nguồn', objective: 'Phần trắc nghiệm', written: 'Phần tự luận', note: (m) => 'Thời gian làm bài ' + m + ' phút, không kể thời gian phát đề. Không sử dụng tài liệu.', keys: 'Đáp án và hướng dẫn giải', keyNote: 'Chỉ xem sau khi đã làm xong và tự chấm bài.' }
   },
   en: {
     dir: 'worksheet', kicker: 'Self-study sheet', grade: (n) => 'Grade ' + n, lesson: 'Lesson',
@@ -47,18 +44,16 @@ const T = {
     how: [
       'Read the <b>Remember</b> box, then turn the sheet over and say the main ideas in your own words.',
       'Do each exercise in the space given and write <b>every step</b>. Look at the hints at the end only when you are really stuck.',
-      'Scan the QR code to check the worked solutions on Lemonmath.com.',
       'Fill in the self-check and plan when to redo the exercises you missed.'
     ],
     why: 'Why work on paper? Recalling and writing a solution without looking at the answer makes your brain do the real work, so you remember longer and understand more deeply than by re-reading. Redoing it a few days later makes it stick even better.',
     goals: 'Goals', summary: 'Remember', exercises: 'Exercises', ex: 'Exercise', challenge: 'Challenge',
-    motto: 'Study with passion and excitement', examTitle: 'Questions', examNote: '90 minutes, no notes. Part I: circle one letter; Part II: write T or F for each statement; Part III: write the answer in the boxes (a minus sign and a decimal point each take a box).', examSelf: 'When you have finished', examSelfText: 'Scan the QR code, enter your answers on the website to get your mark, then read the solutions to the questions you got wrong. Note the topics that need more work and go back to the matching revision lesson.', quiz: 'Mini test', quizNote: '15 minutes, without looking back at the lesson. Part I: circle one letter; Part II: write T or F for each statement; Part III: write the answer in the box.', parts: ['Part I. Multiple choice', 'Part II. True or false', 'Part III. Short answer'], q: 'Question', score: 'Score', TF: 'T / F',
+    examTitle: 'Questions', examNote: '90 minutes, no notes. Part I: circle one letter; Part II: write T or F for each statement; Part III: write the answer in the boxes (a minus sign and a decimal point each take a box).', examSelf: 'When you have finished', examSelfText: 'Note the topics that need more work and go back to the matching revision lesson.', quiz: 'Mini test', quizNote: '15 minutes, without looking back at the lesson. Part I: circle one letter; Part II: write T or F for each statement; Part III: write the answer in the box.', parts: ['Part I. Multiple choice', 'Part II. True or false', 'Part III. Short answer'], q: 'Question', score: 'Score', TF: 'T / F',
     hints: 'Hints (only when stuck)', selfTitle: 'Self-check', selfCols: ['Did it alone', 'Needed a hint', 'Not yet'],
     again: 'Redo the ones you missed after:', days: ['1 day', '3 days', '7 days'],
-    qr: 'Scan for step-by-step solutions', free: 'Free to print for learning. Please keep the name Lemonmath.com.',
     print: 'Print / Save as PDF', back: 'Back to the lesson', tip: 'Tip: print on A4 and turn off the browser\'s "Headers and footers".',
     title: (t) => 'Self-study sheet: ' + t,
-    paper: { kicker: 'Exam paper', where: 'Source', objective: 'Objective part', written: 'Written part', note: (m) => 'Time allowed: ' + m + ' minutes. No notes or books.', keys: 'Answers and worked solutions', keyNote: 'Look only after you have finished and marked your own work.', title: (t) => t, self: 'Scan the QR code to sit the paper online: the objective part is marked automatically, and the written part has worked solutions and a marking guide.', credit: (src) => 'Original paper: ' + src + '. Lemonmath presents it with worked solutions for practice.' }
+    paper: { kicker: 'Exam paper', where: 'Source', objective: 'Objective part', written: 'Written part', note: (m) => 'Time allowed: ' + m + ' minutes. No notes or books.', keys: 'Answers and worked solutions', keyNote: 'Look only after you have finished and marked your own work.' }
   }
 };
 
@@ -121,7 +116,6 @@ function worksheet(o) {
   if (o.meta.type === 'test') return null; // international practice tests: print the page itself (questions + answer appendix)
   const exam = !p.exercises.length;
   const R = (s) => (s ? o.renderMd(s) : '');
-  const qrUrl = o.lessonUrl + (exam ? '' : '#ex-1');
 
   const exHtml = p.exercises.map((e, i) => {
     return '<section class="ws-ex"><h3><span>' + L.ex + ' ' + (i + 1) + '</span>' + (e.title ? ' <em>' + esc(e.title) + '</em>' : '') + '</h3>' +
@@ -149,9 +143,9 @@ function worksheet(o) {
   const selfRows = p.exercises.map((e, i) => '<tr><th>' + (i + 1) + '</th><td>☐</td><td>☐</td><td>☐</td></tr>').join('');
 
   const body =
-    '<div class="ws-bar no-print"><a href="' + esc(o.backHref) + '">← ' + L.back + '</a><button type="button" onclick="if (document.fonts) document.fonts.ready.then(function () { window.print(); }); else window.print();">' + L.print + '</button><small>' + L.tip + '</small></div>\n' +
+    printBar(o, L) +
     '<main class="ws-sheet">\n' +
-    '<header class="ws-head"><div class="ws-brand">Lemon<b>math</b><span>' + L.kicker + '</span></div>' +
+    '<header class="ws-head"><div class="ws-kicker">' + L.kicker + '</div>' +
     '<div class="ws-where">' + esc(o.gradeLabel || L.grade(o.grade)) + ' · ' + L.lesson + ' ' + esc(o.number) + '</div></header>\n' +
     '<h1>' + esc(o.meta.title) + '</h1>\n' +
     '<div class="ws-fields"><span>' + L.name + ': <i></i></span><span>' + L.date + ': <i class="s"></i></span><span>' + L.time + ': <i class="s"></i> ' + L.minutes + '</span></div>\n' +
@@ -162,20 +156,27 @@ function worksheet(o) {
     qzHtml + '\n' +
     (exam ? '' : '<section class="ws-hints"><h2>' + L.hints + '</h2>' + hintHtml + '</section>\n') +
     '<section class="ws-end"><div class="ws-self">' + (exam ? '<h2>' + L.examSelf + '</h2><p>' + L.examSelfText + '</p>' : '<h2>' + L.selfTitle + '</h2><table><thead><tr><th>#</th>' + L.selfCols.map((c) => '<th>' + c + '</th>').join('') + '</tr></thead><tbody>' + selfRows + '</tbody></table>' +
-    '<p class="ws-again">' + L.again + ' ' + L.days.map((d) => '☐ ' + d).join('&nbsp;&nbsp; ') + '</p>') + '</div>' +
-    '<div class="ws-qrbox">' + qrSvg(qrUrl) + '<p>' + L.qr + '</p></div></section>\n' +
-    '<footer class="ws-foot">lemonmath.com · ' + L.free + '</footer>\n' +
+    '<p class="ws-again">' + L.again + ' ' + L.days.map((d) => '☐ ' + d).join('&nbsp;&nbsp; ') + '</p>') + '</div></section>\n' +
     '</main>';
 
-  const html = '<!doctype html>\n<html lang="' + o.lang + '">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
-    '<title>' + esc(L.title(o.meta.title)) + ' | Lemonmath</title>\n<meta name="robots" content="noindex,follow">\n' +
-    '<link rel="canonical" href="' + esc(o.lessonUrl) + '">\n' +
-    '<link rel="stylesheet" href="' + o.assets + 'fonts.css">\n<link rel="stylesheet" href="' + o.assets + 'katex/katex.min.css">\n<link rel="stylesheet" href="' + o.assets + 'print.css">\n' +
-    // printed footer: odd pages "Step by step", even pages the motto (Chromium page-margin boxes)
-    '<style>@page :right { @bottom-center { content: "Step by step"; font: italic 9pt "TeX Gyre Schola", Georgia, "Times New Roman", serif; color: #555; } }' +
-    ' @page :left { @bottom-center { content: "' + L.motto + '"; font: italic 9pt "TeX Gyre Schola", Georgia, "Times New Roman", serif; color: #555; } }</style>\n' +
-    '</head>\n<body>\n' + body + '\n</body>\n</html>\n';
+  const html = sheetPage(o, L.title(o.meta.title), body);
   return { html, dir: L.dir, count: p.exercises.length || p.quiz.length };
+}
+
+function printBar(o, L) {
+  return '<div class="ws-bar no-print"><a href="' + esc(o.backHref) + '">← ' + L.back + '</a>' +
+    '<button type="button" onclick="if (document.fonts) document.fonts.ready.then(function () { window.print(); }); else window.print();">' +
+    L.print + '</button><button type="button" data-ws-word hidden>' + (o.lang === 'vi' ? 'Tải Word (.docx)' : 'Download Word (.docx)') + '</button>' +
+    '<small>' + L.tip + '</small><small data-ws-feedback role="status" hidden></small><div data-ws-settings></div></div>\n';
+}
+
+function sheetPage(o, title, body) {
+  return '<!doctype html>\n<html lang="' + o.lang + '">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
+    '<title>' + esc(title) + '</title>\n<meta name="robots" content="noindex,follow">\n' +
+    '<link rel="canonical" href="' + esc(o.lessonUrl) + '">\n' +
+    ['fonts.css', 'katex/katex.min.css', 'print.css', 'document-settings.css'].map((file) => '<link rel="stylesheet" href="' + o.assets + file + '">').join('\n') + '\n' +
+    ['document-settings.js', 'worksheet-export.js'].map((file) => '<script src="' + o.assets + file + '" defer></script>').join('\n') + '\n' +
+    '</head>\n<body>\n' + body + '\n</body>\n</html>\n';
 }
 
 /* A real exam paper laid out like the printed paper, with the answers and worked solutions on separate pages at the end. */
@@ -213,26 +214,17 @@ function paperSheet(o, L, p) {
   }
   const src = o.meta.source ? esc(o.meta.source) + (o.meta.year ? ' (' + esc(o.meta.year) + ')' : '') : '';
   const body =
-    '<div class="ws-bar no-print"><a href="' + esc(o.backHref) + '">← ' + L.back + '</a><button type="button" onclick="if (document.fonts) document.fonts.ready.then(function () { window.print(); }); else window.print();">' + L.print + '</button><small>' + L.tip + '</small></div>\n' +
+    printBar(o, L) +
     '<main class="ws-sheet ws-paper">\n' +
-    '<header class="ws-head"><div class="ws-brand">Lemon<b>math</b><span>' + P.kicker + '</span></div>' +
+    '<header class="ws-head"><div class="ws-kicker">' + P.kicker + '</div>' +
     '<div class="ws-where">' + (src ? P.where + ': ' + src : esc(o.gradeLabel || '')) + '</div></header>\n' +
     '<h1>' + esc(o.meta.title) + '</h1>\n' +
     '<div class="ws-fields"><span>' + L.name + ': <i></i></span><span>' + L.date + ': <i class="s"></i></span><span>' + L.score + ': <i class="s"></i></span></div>\n' +
     '<p class="ws-qnote">' + P.note(esc(o.meta.minutes || '90')) + '</p>\n' +
     qz + '\n' + wr + '\n' +
-    '<section class="ws-end"><div class="ws-self"><h2>' + L.examSelf + '</h2><p>' + P.self + '</p></div>' +
-    '<div class="ws-qrbox">' + qrSvg(o.lessonUrl) + '<p>' + L.qr + '</p></div></section>\n' +
     '<section class="ws-keys"><h2 class="ws-h2">' + P.keys + '</h2><p class="ws-qnote">' + P.keyNote + '</p>' + keys + '</section>\n' +
-    '<footer class="ws-foot">lemonmath.com · ' + (src ? P.credit(src) + ' ' : '') + L.free + '</footer>\n' +
     '</main>';
-  const html = '<!doctype html>\n<html lang="' + o.lang + '">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
-    '<title>' + esc(P.title(o.meta.title)) + ' | Lemonmath</title>\n<meta name="robots" content="noindex,follow">\n' +
-    '<link rel="canonical" href="' + esc(o.lessonUrl) + '">\n' +
-    '<link rel="stylesheet" href="' + o.assets + 'fonts.css">\n<link rel="stylesheet" href="' + o.assets + 'katex/katex.min.css">\n<link rel="stylesheet" href="' + o.assets + 'print.css">\n' +
-    '<style>@page :right { @bottom-center { content: "Step by step"; font: italic 9pt "TeX Gyre Schola", Georgia, "Times New Roman", serif; color: #555; } }' +
-    ' @page :left { @bottom-center { content: "' + L.motto + '"; font: italic 9pt "TeX Gyre Schola", Georgia, "Times New Roman", serif; color: #555; } }</style>\n' +
-    '</head>\n<body>\n' + body + '\n</body>\n</html>\n';
+  const html = sheetPage(o, o.meta.title, body);
   return { html, dir: L.dir, count: p.exercises.length + p.quiz.length };
 }
 

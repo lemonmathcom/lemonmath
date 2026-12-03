@@ -106,7 +106,7 @@
   var app = $('#tq-app'), out = $('#tq-out');
   if (app && out) (function () {
     var LV = ['NB', 'TH', 'VD', 'VDC'], KINDS = ['mc', 'tf', 'sa', 'tl'], ROMAN = ['I', 'II', 'III', 'IV'];
-    var bankUrl = app.getAttribute('data-bank'), siteName = app.getAttribute('data-site') || 'Lemonmath', bank = null, cache = {}, meta = {};
+    var bankUrl = app.getAttribute('data-bank'), bank = null, cache = {}, meta = {};
     var F = { y: [], v: [], s: '', q: '', only: false, opt: false };
     app.hidden = false;
     if (location.hash === '#tq-app') setTimeout(function () { app.scrollIntoView({ block: 'start' }); }, 0);   // "create a test now" links
@@ -493,7 +493,7 @@
       // shown as A4 pages, exactly as the PDF; download or print from the bar above the pages (assets/paper.js)
       out.innerHTML = '';
       if (!window.lmPaper) { msg.textContent = T.loadErr; return; }
-      var paper = window.lmPaper.make({ docs: docs, file: 'lemonmath-' + (window.lmPaper.slug(title) || 'de'), title: title, site: siteName.toLowerCase() + '.com' });
+      var paper = window.lmPaper.make({ docs: docs, file: window.lmPaper.slug(title) || (vi ? 'de-kiem-tra' : 'test'), title: title });
       out.appendChild(paper.el);
       out.hidden = false;
       $('#tq-make').textContent = h ? T.again2 : T.again;

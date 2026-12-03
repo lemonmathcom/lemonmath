@@ -26,8 +26,5 @@
     "pagefind": "1.6.0",
     "perfect-freehand": "1.2.3",
     "qrcode": "^1.5.4"
-  },
-  "devDependencies": {
-    "esbuild": "0.28.2"
   }
 }

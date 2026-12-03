@@ -1,6 +1,12 @@
 Lemonmath packages the four unchanged OpenType faces of TeX Gyre Schola 2.005 for web use.
-This package omits the other components listed in the upstream manifest.
+Schola Print is a derived family for editable Word documents, under the same GUST Font License.
+The four .ttf files use quadratic TrueType outlines converted from the upstream .otf files with
+FontTools 4.60.1, Snippets/otf2ttf.py, at a maximum error of 0.5 font units. The derived faces
+have new family and display names and explicitly allow editable embedding (OS/2 fsType 8).
+The character map for each face is unchanged. The original PostScript outlines and the source
+package are available upstream. This package omits the other upstream components.
 Complete upstream distribution: https://ctan.org/pkg/tex-gyre-schola
 Archive: https://mirrors.ctan.org/fonts/tex-gyre.zip
 OpenType files: https://mirrors.ibiblio.org/CTAN/fonts/tex-gyre/opentype/
+Conversion tool: https://github.com/fonttools/fonttools/blob/4.60.1/Snippets/otf2ttf.py
 See GUST-FONT-LICENSE.txt, LPPL-1.3c.txt, and README-TeX-Gyre-Schola.txt.

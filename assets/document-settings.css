@@ -1,0 +1,26 @@
+.lm-doc-options { margin: .7rem 0; padding: .55rem .8rem; border: 1px solid currentColor; border-radius: .5rem; font: 400 .95rem/1.45 system-ui, sans-serif; }
+.lm-doc-options summary { cursor: pointer; font-weight: 700; }
+.lm-doc-options .lm-doc-toggle { display: flex; align-items: baseline; gap: .45rem; margin: .6rem 0 .3rem; }
+.lm-doc-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); align-items: end; gap: .5rem .85rem; }
+.lm-doc-fields label { display: grid; gap: .15rem; min-width: 0; }
+.lm-doc-fields input { box-sizing: border-box; width: 100%; min-width: 0; font: inherit; }
+.lm-doc-fields input[type="text"] { padding: .35rem .45rem; }
+.lm-doc-fields button { justify-self: start; font: inherit; }
+.lm-doc-fields[hidden], .lm-doc-options [hidden] { display: none !important; }
+.lm-doc-options .lm-doc-status { margin: .45rem 0 0; font-size: .86rem; }
+.lm-doc-heading { margin: 0 0 3mm; break-after: avoid; }
+.lm-doc-heading .lm-doc-brand { display: flex; align-items: center; gap: 3mm; margin: 0 0 3mm; overflow-wrap: anywhere; text-align: left; }
+.lm-doc-heading .lm-doc-brand p { margin: 0; font-size: .9em; }
+.lm-doc-heading .lm-doc-brand img { width: 30mm; height: 12mm; max-width: 30mm; max-height: 12mm; object-fit: contain; object-position: left center; }
+.lm-doc-heading table.lm-doc-exam { width: 100%; margin: 0; border: 0; table-layout: fixed; border-collapse: collapse; }
+.lm-doc-heading table.lm-doc-exam td { width: 50%; padding: 0 2mm; border: 0; vertical-align: top; text-align: center; overflow-wrap: anywhere; }
+.lm-doc-heading .lm-doc-exam p { margin: 0; }
+@media print { .lm-doc-options { display: none !important; } }
+@page {
+  @top-left { content: ""; }
+  @top-center { content: ""; }
+  @top-right { content: ""; }
+  @bottom-left { content: ""; }
+  @bottom-center { content: ""; }
+  @bottom-right { content: ""; }
+}

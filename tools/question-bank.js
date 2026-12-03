@@ -68,8 +68,8 @@ const questionBankText = {
       conflict: 'Phiếu nháp đã được cập nhật ở thẻ khác. Bạn có thể dùng Lưu bản mới để giữ nội dung đang sửa.'
     },
     student: {
-      includeQr: 'Chèn mã QR tra đáp án, lời giải cho học sinh',
-      printHint: 'Bản in dành cho học sinh gồm câu hỏi và mã QR tra cứu.',
+      includeQr: 'Chèn mã QR tra đáp án trên Lemonmath',
+      printHint: 'Bản học sinh có câu hỏi và mã QR tra đáp án trực tuyến.',
       qrCaption: 'Quét mã QR để xem đáp án và lời giải',
       jump: 'Đến câu',
       invalid: 'Chưa mở được đáp án của phiếu này. Hãy quét lại mã QR.',
@@ -192,7 +192,7 @@ const questionBankText = {
       conflict: 'This draft was updated in another tab. You can use Save as new draft to keep your edits.'
     },
     student: {
-      includeQr: 'Add an answers and solutions QR code for students',
+      includeQr: 'Add a QR code for answers on Lemonmath',
       printHint: 'The student copy contains the questions and a QR code for their solutions.',
       qrCaption: 'Scan the QR code to see answers and solutions',
       jump: 'Go to question',
@@ -785,11 +785,7 @@ function writeQuestionBank(out, grades) {
   fs.copyFileSync(path.join(__dirname, 'question-bank-client.js'), path.join(assets, 'question-bank.js'));
   fs.copyFileSync(path.join(__dirname, 'question-bank.css'), path.join(assets, 'question-bank.css'));
   fs.writeFileSync(path.join(assets, 'question-bank-qr.js'), browserQrcode());
-  require('esbuild').buildSync({
-    entryPoints: [path.join(__dirname, 'question-bank-pdf.mjs')],
-    outfile: path.join(assets, 'question-bank-pdf.js'),
-    platform: 'browser', bundle: true, format: 'esm', minify: true, legalComments: 'eof'
-  });
+  fs.copyFileSync(path.join(__dirname, 'question-bank-pdf.mjs'), path.join(assets, 'question-bank-pdf.js'));
   return bank;
 }
 
@@ -930,6 +926,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
         <label>${esc(T.print.title)} <input name="title" type="text" maxlength="180" required autofocus></label>
         <label>${esc(T.print.time)} <input name="time" type="text" maxlength="180" placeholder="${esc(T.print.timeExample)}" required></label>
         <label>${esc(T.print.purpose)} <input name="purpose" type="text" maxlength="220" required></label>
+        <div data-qb-document-settings></div>
         <label class="qb-print-include"><input name="solutions" type="checkbox"> ${esc(T.print.include)}</label>
         <label class="qb-print-include"><input name="shareQr" type="checkbox"> ${esc(T.print.includeQr)}</label>
         <label class="qb-print-include"><input name="studentQr" type="checkbox" aria-describedby="qb-student-print-hint"> ${esc(T.student.includeQr)}</label>
@@ -960,6 +957,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
             <button class="btn btn-ghost" type="button" data-qb-export-pdf="student">${esc(T.print.exportStudent)}</button>
             <button class="btn btn-ghost" type="button" data-qb-export-pdf="teacher">${esc(T.print.exportTeacher)}</button>
             <button class="btn btn-ghost" type="button" data-qb-export-pdf-pair>${esc(T.print.exportPair)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-export-word>${lang === 'vi' ? 'Tải Word (.docx)' : 'Download Word (.docx)'}</button>
           </div>
           <p class="qb-status" role="status" data-qb-draft-feedback hidden></p>
         </header>
