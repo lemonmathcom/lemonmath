@@ -3,7 +3,7 @@ title: For parents
 description: Help your child with maths for 15 minutes a day, even if maths is not your thing: pick the right lesson, print the self-study sheet, redo it after 1, 3 and 7 days. Free, grades 1–12.
 ---
 
-Many parents hold back from helping with maths because they feel they have forgotten it all. The truth is you do not need to be good at maths. What a child needs most is someone sitting beside them, asking questions and giving them time to think. All you need is one lesson that matches what they are learning, one printed sheet and fifteen minutes a day. Every lesson on Lemonmath is free, follows Vietnam's curriculum and comes in English and Vietnamese.
+Spend 15 minutes a day reading a worked example with your child, then let them try a printable exercise on their own.
 
 ## Fifteen minutes a day
 

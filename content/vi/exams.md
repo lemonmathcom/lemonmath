@@ -1,6 +1,7 @@
 ---
 title: Ôn thi Toán: từ thi vào 10 đến SAT, AP, IB
 description: Lộ trình ôn thi Toán miễn phí cho thi vào lớp 10, tốt nghiệp THPT, SAT, ACT, AP, IB và IGCSE: lí thuyết, ví dụ, bài tập và đề luyện có lời giải.
+lead: Chọn kì thi để xem lộ trình, ví dụ mẫu và đề luyện có lời giải.
 ---
 
 ## Mỗi kì thi được ôn như thế nào?

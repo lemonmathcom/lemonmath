@@ -2,6 +2,7 @@
 title: Trợ lý Giảng dạy Toán
 subtitle: Hệ thống công cụ và học liệu hỗ trợ giảng dạy toán
 description: Công cụ miễn phí cho thầy cô dạy Toán, tạo đề kiểm tra nhiều mã đề từ ngân hàng câu hỏi và phân tích điểm của lớp kèm lời nhận xét cho từng học sinh.
+lead: Tạo đề từ ngân hàng câu hỏi, cho cả lớp làm trực tiếp hoặc giao bài về nhà, rồi xem kết quả.
 ---
 
 ## Cho cả lớp làm bài trực tiếp

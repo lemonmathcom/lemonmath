@@ -3,7 +3,7 @@ title: Dành cho phụ huynh
 description: Cách kèm con học toán 15 phút mỗi ngày với Lemonmath, không cần giỏi toán: chọn đúng bài, in phiếu tự học, làm lại sau 1, 3, 7 ngày. Miễn phí, lớp 1–12.
 ---
 
-Nhiều bố mẹ ngại kèm con học toán vì nghĩ mình đã quên hết. Thật ra, bạn không cần giỏi toán. Điều con cần nhất là có người ngồi cạnh, hỏi han và chờ con nghĩ. Bạn chỉ cần một bài đúng chỗ con đang học, một tờ phiếu in và mười lăm phút mỗi ngày. Mọi bài trên Lemonmath đều miễn phí, theo chương trình Việt Nam, có cả tiếng Việt và tiếng Anh.
+Dành 15 phút mỗi ngày để cùng con đọc một ví dụ, rồi để con tự làm bài trên phiếu in.
 
 ## Kèm con 15 phút mỗi ngày
 
