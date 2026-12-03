@@ -10225,5 +10225,134 @@
         "solution": "Qua $G$ kẻ đường song song $BC$ cắt $AB$ tại $K$. Khi đó $GK=BC/3=a/3$. Vì $AB$ vuông góc với $GK$ và $SG$, mặt phẳng $(SGK)$ vuông góc với $AB$. Hạ $GH\\perp SK$ trong tam giác vuông $SGK$. Khi đó $GH$ cũng vuông góc với $AB$, nên $GH=d(G,(SAB))$. Công thức đường cao cho $1/GH^2=1/SG^2+1/GK^2$, với $SG=a\\sqrt{26}/3$, suy ra $GH=a\\sqrt{78}/27$. Nếu $N$ là trung điểm $AB$, ta có $C,G,N$ thẳng hàng và $CN=3GN$, với $N\\in(SAB)$. Vậy $d(C,(SAB))=3GH$."
       }
     ]
+  },
+  {
+    "ma": "qnhsga",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-ninh-bang-a-2017-2018",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Ninh bảng A 2017–2018",
+    "nguon": "Đề và lời giải đối chiếu ở trang PDF 535–542 của tuyển tập 118 đề học sinh giỏi Toán 12. Đề gốc ghi 180 phút. Bài 1, 2.2 và 5a được chuyển dạng; bài 1 nêu trường hợp suy biến. Đã tính lại bài 2.2, 3 và 5b. Bài 6 có điều kiện in lặp và được khôi phục theo dòng đầu lời giải.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dùng Viète và đường trung trực để xét hình dạng tam giác",
+        "levels": [
+          "TH",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "sourceNumber": "1",
+        "prompt": "Cho đồ thị $y=(2x-1)/(x+1)$, điểm $A=(-4;-1)$ và đường thẳng $d:y=-x+m$. Gọi $B,C$ là các giao điểm của $d$ với đồ thị. Xét các khẳng định sau.",
+        "options": [
+          "$B,C$ luôn tồn tại và phân biệt.",
+          "$AB=AC$ với mọi $m$.",
+          "Ở $m=-5$, ba điểm tạo thành tam giác cân không suy biến.",
+          "Tam giác $ABC$ đều khi và chỉ khi $m=1$ hoặc $m=7$."
+        ],
+        "answer": "TTFT",
+        "solution": "Các hoành độ giao điểm là nghiệm của $x^2-(m-3)x-m-1=0$. Biệt thức là $(m-1)^2+12>0$ và đa thức tại $-1$ bằng $-3$, nên luôn có hai giao điểm. Trung điểm $H$ của $BC$ là $((m-3)/2;(m+3)/2)$, cho $A,H$ cùng nằm trên đường trung trực $y=x+3$. Khi $m=-5$, $H=A$ nên ba điểm thẳng hàng. Với $m\\ne-5$, tam giác cân tại $A$. Ta có $AH=|m+5|/\\sqrt2$ và $BC=\\sqrt{2(m^2-2m+13)}$. Điều kiện đều $AH=\\sqrt3\\,BC/2$ cho $m^2-8m+7=0$, tức $m=1$ hoặc $7$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Khai thác đối xứng qua phân giác và trung tuyến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.1",
+        "prompt": "Trong tam giác $ABC$, gọi $M$ là trung điểm $AB$ và $D$ là giao điểm của đường phân giác trong tại $A$ với $BC$. Biết $CM\\perp AD$ và $CM=AD/2$. Chứng minh $\\cos A=4/5$.\n\n![Tam giác ABC với trung tuyến CM và phân giác AD](/assets/img/dropbox/quang-ninh-a-2017-2018-tam-giac.png)",
+        "options": [],
+        "answer": "$\\cos A=4/5$.",
+        "solution": "Dùng hệ tọa độ trực chuẩn có gốc $A$, trục hoành hướng theo $AD$. Vì $AM$ nằm trên tia $AB$ và $CM$ vuông góc trục hoành, hai điểm $M,C$ đối xứng qua trục này. Chọn chiều trục tung để $M=(r;s)$, $C=(r;-s)$ với $r,s>0$. Khi đó $B=(2r;2s)$. Từ $D=BC\\cap AD$ suy ra $D=(4r/3;0)$. Điều kiện $2s=(4r/3)/2$ cho $s=r/3$. Tích vô hướng của các vectơ $\\overrightarrow{AM}$ và $\\overrightarrow{AC}$ cho $\\cos A=(r^2-s^2)/(r^2+s^2)=4/5$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tính giới hạn bằng thương sai phân tại điểm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.2",
+        "prompt": "Đặt $L=\\lim_{x\\to-1}\\frac{(5x^2+12x+6)\\sqrt{2000x+2001}+\\sqrt[3]{2017x+2018}}{x+1}$. Nhập giá trị $3L$.",
+        "options": [],
+        "answer": "-977",
+        "solution": "Gọi tử số là $F(x)$. Ta có $F(-1)=0$ và $F$ khả vi gần $-1$ vì cả hai biểu thức dưới căn bằng $1$ tại đó. Vậy $L=F^{\\prime}(-1)=2-1000+2017/3=-977/3$, do đó $3L=-977$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng hàm đồng biến để rút hệ về một phương trình",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3",
+        "prompt": "Giải hệ $\\begin{cases}2017^{x-y-2}(\\sqrt{x^2+1}+x)(\\sqrt{y^2+4y+5}-y-2)=1,\\\\2\\sqrt{y^2+4y+9}=2\\sqrt{x-1}+x^2.\\end{cases}$",
+        "options": [],
+        "answer": "$(x;y)=(2;0)$.",
+        "solution": "Điều kiện $x\\ge1$. Vì $(\\sqrt{t^2+1}-t)(\\sqrt{t^2+1}+t)=1$, phương trình đầu tương đương $F(x)=F(y+2)$ với $F(t)=2017^t(\\sqrt{t^2+1}+t)$. Ta có $F^{\\prime}(t)=F(t)(\\ln2017+1/\\sqrt{t^2+1})>0$ trên $\\mathbb R$, nên $y=x-2$. Khi đó phương trình còn lại là $G(x)=0$ với $G(x)=x^2-2\\sqrt{x^2+5}+2\\sqrt{x-1}$. Trên $(1;+\\infty)$, $G^{\\prime}(x)=2x(1-1/\\sqrt{x^2+5})+1/\\sqrt{x-1}>0$. Hàm liên tục tại $1$ và $G(2)=0$, nên chỉ có nghiệm $x=2$, cho $y=0$. Cặp này thỏa cả hai phương trình."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Dùng giao điểm đường tròn để xác định phương của các cạnh",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4",
+        "prompt": "Trong mặt phẳng $Oxy$, tam giác $ABC$ vuông tại $A$ có $AB>AC$. Lấy $I$ trên $AB$ sao cho $AI=AC$. Đường tròn đường kính $IB$ cắt $BC$ tại $M=(60/17;15/17)$ khác $B$ và cắt tia $CI$ kéo dài qua $I$ tại $N=(4;-1)$ khác $I$. Tìm $A,B,C$ nếu $A$ thuộc đường thẳng $2017x+2018y=0$.\n\n![Tam giác ABC và đường tròn đường kính IB qua M và N](/assets/img/dropbox/quang-ninh-a-2017-2018-duong-tron.png)",
+        "options": [],
+        "answer": "$A=(0;0)$, $B=(5;0)$, $C=(0;3)$.",
+        "solution": "Dùng hệ tọa độ phụ gốc $A$ hướng theo $AB,AC$ và đặt $b=AB>c=AC>0$. Khi đó $B=(b;0)$, $I=(c;0)$, $C=(0;c)$. Giao điểm thứ hai của đường tròn $(u-b)(u-c)+v^2=0$ với $u+v=c$ là $N=((b+c)/2;-(b-c)/2)$. Viết $M=(b(1-t);ct)$ trên $BC$. Thế vào phương trình đường tròn và bỏ nghiệm $t=0$ được $t=b(b-c)/(b^2+c^2)$. Do đó, nếu $M=(U;kU)$, $N=(V;-kV)$ thì $k=(b-c)/(b+c)\\in(0;1)$ và $U/V=(1-k^2)/(1+k^2)$. Từ đó $\\overrightarrow{AM}\\cdot\\overrightarrow{MN}=0$, còn tia $AB$ là phân giác trong của góc $MAN$. Trở lại tọa độ đề bài, $AM$ qua $M$ và vuông góc $MN$, nên có phương trình $x-4y=0$. Giao với đường thẳng đã cho được $A=(0;0)$. Hai tia $AM,AN$ hướng sang phải và đối xứng qua trục hoành, nên $AB$ hướng theo trục hoành dương. Vì $M$ có tung độ dương, $AC$ hướng theo trục tung dương. Từ tọa độ $N$ suy ra $b+c=8$ và $b-c=2$, cho $b=5,c=3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính thể tích đa diện bằng hiệu hai khối chóp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5a",
+        "prompt": "Trong mặt phẳng $(P)$ có nửa đường tròn đường kính $AB=2a$ với $a>0$. Lấy $C$ trên nửa đường tròn, khác $A,B$. Lấy $S$ trên đường vuông góc với $(P)$ tại $A$ sao cho $SA=2a/\\sqrt3$. Gọi $D,E$ lần lượt là hình chiếu vuông góc của $A$ trên $SB,SC$. Khi $\\cos\\angle BAC=1/\\sqrt3$, thể tích của khối đa diện $ABCDE$ bằng bao nhiêu?\n\n![Hình SABC với D, E và hai điểm M, N theo PDF gốc](/assets/img/dropbox/quang-ninh-a-2017-2018-khong-gian.png)",
+        "options": [
+          "$a^3\\sqrt6/54$",
+          "$4a^3\\sqrt6/27$",
+          "$7a^3\\sqrt6/54$",
+          "$7a^3\\sqrt6/27$"
+        ],
+        "answer": "C",
+        "solution": "Tam giác $ABC$ vuông tại $C$, với $AC=2a/\\sqrt3$, $BC=2a\\sqrt{2/3}$. Suy ra $V_{S.ABC}=SA\\cdot AC\\cdot BC/6=4a^3\\sqrt6/27$. Trong các tam giác vuông $SAB,SAC$, hệ thức hình chiếu cho $SD/SB=SA^2/SB^2=1/4$ và $SE/SC=SA^2/SC^2=1/2$. Vậy $V_{S.ADE}/V_{S.ABC}=1/8$. Thể tích cần tìm bằng $7V_{S.ABC}/8=7a^3\\sqrt6/54$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tối ưu khoảng cách bằng tọa độ và bất đẳng thức AM–GM",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5b",
+        "prompt": "Trong mặt phẳng $(P)$ có nửa đường tròn đường kính $AB=2a$ với $a>0$. Lấy $C$ trên nửa đường tròn, khác $A,B$. Lấy $S$ trên đường vuông góc với $(P)$ tại $A$ sao cho $SA=2a/\\sqrt3$. Gọi $D,E$ lần lượt là hình chiếu vuông góc của $A$ trên $SB,SC$. Gọi $M$ là giao điểm của hai đường thẳng $DE$ và $BC$. Đường vuông góc với $(SBC)$ tại $D$ cắt $(P)$ tại $N$. Chứng minh $A,M,N$ thẳng hàng và tìm $\\cos\\angle BAC$ để $MN$ ngắn nhất.\n\n![Hình SABC với D, E và hai điểm M, N theo PDF gốc](/assets/img/dropbox/quang-ninh-a-2017-2018-khong-gian.png)",
+        "options": [],
+        "answer": "$\\cos\\angle BAC=1/\\sqrt5$, khi đó $MN$ nhỏ nhất bằng $2a$.",
+        "solution": "Đặt $A=(0;0;0)$, $C=(u;0;0)$, $B=(u;v;0)$, $S=(0;0;h)$ với $u,v>0$, $h=2a/\\sqrt3$ và $u^2+v^2=3h^2=4a^2$. Mặt phẳng $(SBC)$ có phương trình $x/u+z/h=1$. Chiếu $A$ lên $SB$ và $SC$ cho $D=S+(B-S)/4$ và $E=S+t(C-S)$, với $t=h^2/(u^2+h^2)>1/4$. Cho $z=0$ trên đường $DE$ được $M=(u;-u^2/v;0)$. Đường qua $D$ theo pháp tuyến $(h;0;u)$ cắt $z=0$ tại $N=(-v^2/(4u);v/4;0)$. Do $\\overrightarrow{AN}=-v^2\\overrightarrow{AM}/(4u^2)$ nên $A,M,N$ thẳng hàng. Đặt $s=u/v>0$. Khi đó $MN=\\frac a2(4s+1/s)\\ge2a$. Dấu bằng đúng khi $4s=1/s$, tức $s=1/2$. Do đó $\\cos\\angle BAC=u/\\sqrt{u^2+v^2}=1/\\sqrt5$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Đưa bất đẳng thức về tổng hai bình phương và một biến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "6",
+        "prompt": "Cho $x,y$ là các số thực khác $0$, thỏa $x^4y^4=2(x^4+y^4)$ theo điều kiện khôi phục từ dòng đầu lời giải. Tìm giá trị nhỏ nhất của $P=\\frac{x^2}{y^2+1}+\\frac{y^2}{x^2+1}+\\frac1{\\sqrt{x^4+y^4+1}}$.",
+        "options": [],
+        "answer": "$\\min P=5/3$, đạt khi $|x|=|y|=\\sqrt2$.",
+        "solution": "Đặt $X=x^2$, $Y=y^2$, $T=X+Y$. Giả thiết cho $(XY)^2=2(X^2+Y^2)\\ge T^2$, nên $XY\\ge T$. Mặt khác $XY\\le T^2/4$, suy ra $T\\ge4$. Vì $(T-1)^2-(X^2+Y^2+1)=2(XY-T)\\ge0$, ta có $\\sqrt{X^2+Y^2+1}\\le T-1$. Ngoài ra $\\frac{X}{Y+1}+\\frac{Y}{X+1}+2=(T+1)(1/(X+1)+1/(Y+1))\\ge4(T+1)/(T+2)$. Kết hợp được $P\\ge 4(T+1)/(T+2)+1/(T-1)-2=5/3+(T-4)^2/[3(T+2)(T-1)]$. Dấu bằng đòi $T=4$ và $X=Y=2$, thỏa điều kiện gốc đã khôi phục."
+      }
+    ]
   }
 ]
