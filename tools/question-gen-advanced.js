@@ -283,10 +283,13 @@ function linePlaneAngle(r) {
 }
 
 const additionalTopics = require('./question-gen-advanced-topics.js')({ int, pick, f, paren, numeric });
+const coverage = require('./question-gen-advanced-coverage.js')({ int, pick, f, numeric });
 
 module.exports = {
   ...require('./question-gen-advanced-extra.js')({ int, pick, f, paren, numeric }),
   ...additionalTopics,
+  ...require('./question-gen-advanced-middle-school.js')({ int, pick, f, numeric }),
+  ...coverage,
   'g6/two-fraction-problems': { VD: fractions, VDC: (r) => fractions(r, true) },
   'g6/ratio-percentage-problems': { VD: discount, VDC: (r) => discount(r, true) },
   'g6/divisibility-and-properties': { VDC: divisibility },
@@ -303,7 +306,7 @@ module.exports = {
   'g9/arc-length-sector-area': { VD: annularSector, VDC: (r) => annularSector(r, true) },
   'g9/event-probability-experiments': { VD: twoDice, VDC: (r) => twoDice(r, true) },
 
-  'g10/trig-ratios-0-180': { VD: trigSign },
+  'g10/trig-ratios-0-180': { VD: trigSign, ...coverage['g10/trig-ratios-0-180'] },
   'g10/systems-linear-inequalities': { VDC: twoResources },
   'g10/lines-angles-distances': { VDC: bisectorOfLines },
 

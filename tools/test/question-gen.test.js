@@ -196,6 +196,35 @@ test('kiểm lại đáp số phân số, lối đi và cực trị bằng dữ 
   }
 });
 
+test('kiểm lại hai lượt rút thẻ, dữ kiện hình bình hành và tiếp tuyến nằm ngang', () => {
+  const answer = (q) => Number((q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)]).replace(/\$|\\,/g, ''));
+  for (const q of generateAdvancedLesson('g9/random-experiments-sample-space', 'VDC', 12)) {
+    const [, n, limit] = /đến \$(\d+)\$.*\\le(\d+)\$/.exec(q.q).map(Number);
+    let count = 0;
+    for (let a = 1; a <= n; a++) {
+      for (let b = 1; b <= n; b++) {
+        if (a !== b && a + b <= limit) count++;
+      }
+    }
+    assert.strictEqual(answer(q), count, q.q);
+  }
+  for (const q of generateAdvancedLesson('g8/parallelograms', 'VDC', 12)) {
+    const [first, second, perimeter] = Array.from(q.q.matchAll(/\$(\d+)\$/g), (m) => Number(m[1]));
+    assert.strictEqual(answer(q), first + second - perimeter / 2, q.q);
+  }
+  for (const q of generateAdvancedLesson('g11/differentiation-rules', 'VDC', 12)) {
+    const b = Number(/\{x\+(\d+)\}/.exec(q.q)[1]);
+    const k = Number(/x=-(\d+)/.exec(q.q)[1]);
+    const roots = [];
+    for (let a = 0; a <= 2 * b; a++) {
+      const top = (a - k) ** 2, derivative = 2 * (a - k), bottom = b - k;
+      if (derivative * bottom === top) roots.push(a);
+    }
+    assert.strictEqual(roots.length, 2, q.q);
+    assert.strictEqual(answer(q), roots[0] + roots[1], q.q);
+  }
+});
+
 test('đáp án trắc nghiệm nằm đúng chỗ (kiểm lại bằng phép tính)', () => {
   // bảng nhân / chia: đọc hai số trong đề, tính lại
   for (const rel of ['g3/six-times-table', 'g3/nine-times-table', 'g2/two-times-table']) {
