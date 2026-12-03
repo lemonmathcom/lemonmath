@@ -339,4 +339,12 @@ for (const [lesson, levels] of Object.entries(extraPractice)) {
   advanced[lesson] = { ...advanced[lesson], ...levels };
 }
 
+const supplementalPractice = {
+  ...require('./question-gen-advanced-more-middle-school.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-more-high-school.js')({ int, pick, f, numeric })
+};
+for (const [lesson, supplemental] of Object.entries(supplementalPractice)) {
+  advanced[lesson] = { ...advanced[lesson], supplemental };
+}
+
 module.exports = advanced;

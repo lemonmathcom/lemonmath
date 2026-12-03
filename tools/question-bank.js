@@ -692,7 +692,10 @@ function generatedQuestions(grades) {
         const batches = [
           ['tu-sinh', 'Câu tự sinh', generateLesson(rel, GENERATED_PER)],
           ['tu-sinh-vd', 'Câu vận dụng tự sinh', generateAdvancedLesson(rel, 'VD', ADVANCED_PER_LEVEL)],
-          ['tu-sinh-vdc', 'Câu vận dụng cao tự sinh', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL)]
+          ['tu-sinh-vdc', 'Câu vận dụng cao tự sinh', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL)],
+          // A separate anchor prefix preserves links to the first set of variants.
+          ['tu-sinh-bo-sung-vd', 'Câu vận dụng bổ sung', generateAdvancedLesson(rel, 'VD', ADVANCED_PER_LEVEL, { supplemental: true })],
+          ['tu-sinh-bo-sung-vdc', 'Câu vận dụng cao bổ sung', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL, { supplemental: true })]
         ];
         for (const [prefix, label, items] of batches) {
           items.forEach((item, i) => {

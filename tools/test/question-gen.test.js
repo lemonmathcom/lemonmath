@@ -116,6 +116,33 @@ test('câu nâng cao đi theo đúng bài và mức, ổn định khi sinh lại
   assert.deepStrictEqual([...grades].sort((a, b) => a - b), [6, 7, 8, 9, 10, 11, 12]);
 });
 
+test('bộ câu bổ sung tạo thêm đề khác, đúng mức và đủ đáp án', () => {
+  const options = { supplemental: true };
+  for (const [id, generators] of Object.entries(advanced)) {
+    const seen = new Set([
+      ...generateLesson(id, PER),
+      ...generateAdvancedLesson(id, 'VD', 12),
+      ...generateAdvancedLesson(id, 'VDC', 12)
+    ].map((item) => item.q));
+    for (const level of ['VD', 'VDC']) {
+      const items = generateAdvancedLesson(id, level, 12, options);
+      assert.strictEqual(items.length, generators.supplemental?.[level] ? 12 : 0, id + '/' + level);
+      assert.deepStrictEqual(items, generateAdvancedLesson(id, level, 12, options));
+      for (const item of items) {
+        assert.strictEqual(item.level, level);
+        assert.ok(item.key && item.expl, item.q);
+        assert.ok(!seen.has(item.q), item.q);
+        seen.add(item.q);
+      }
+    }
+  }
+  for (const item of generateAdvancedLesson('g10/dispersion', 'VDC', 12, options)) {
+    const [, count, average, variance, a, b] = /có \$(\d+)\$ số liệu, số trung bình bằng \$(\d+)\$ và phương sai bằng \$(\d+)\$.*hai số \$(-?\d+)\$ và \$(-?\d+)\$/.exec(item.q).map(Number);
+    const answer = Number((item.type === 'sa' ? item.key : item.opts['ABCD'.indexOf(item.key)]).replace(/\$|\\,/g, ''));
+    assert.strictEqual(2 * answer, count * variance + (a - average) ** 2 + (b - average) ** 2, item.q);
+  }
+});
+
 test('kiểm lại đáp số đếm bội, xúc xắc và Bayes bằng phép tính độc lập', () => {
   const answer = (q) => (q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)]).replace(/\$|\\,/g, '');
   const ratio = (value) => {
