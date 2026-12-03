@@ -290,6 +290,8 @@ module.exports = {
   ...additionalTopics,
   ...require('./question-gen-advanced-middle-school.js')({ int, pick, f, numeric }),
   ...coverage,
+  ...require('./question-gen-advanced-foundations.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-applications.js')({ int, pick, f, numeric }),
   'g6/two-fraction-problems': { VD: fractions, VDC: (r) => fractions(r, true) },
   'g6/ratio-percentage-problems': { VD: discount, VDC: (r) => discount(r, true) },
   'g6/divisibility-and-properties': { VDC: divisibility },

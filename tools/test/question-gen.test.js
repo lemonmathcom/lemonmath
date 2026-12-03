@@ -225,6 +225,40 @@ test('kiểm lại hai lượt rút thẻ, dữ kiện hình bình hành và ti�
   }
 });
 
+test('kiểm lại khoảng làm tròn, số cặp thẻ và mô hình lôgarit bằng phép tính độc lập', () => {
+  const answer = (q) => Number((q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)]).replace(/\$|\\,/g, ''));
+  for (const q of generateAdvancedLesson('g6/rounding-and-estimating', 'VDC', 12)) {
+    const [thousands, hundreds] = Array.from(q.q.matchAll(/\$(\d+)\$/g), (m) => Number(m[1]));
+    const matching = [];
+    for (let x = thousands - 1000; x <= thousands + 1000; x++) {
+      if (1000 * Math.round(x / 1000) === thousands && 100 * Math.round(x / 100) === hundreds) matching.push(x);
+    }
+    assert.ok(matching.length > 0, q.q);
+    assert.strictEqual(answer(q), matching[0] + matching.at(-1), q.q);
+  }
+  for (const q of generateAdvancedLesson('g8/possible-favourable-outcomes', 'VDC', 12)) {
+    const [, red, marked] = /và \$(\d+)\$ thẻ đỏ.*\$(\d+)\$ thẻ gắn sao/.exec(q.q).map(Number);
+    let favourable = 0;
+    for (let first = 0; first < red; first++) {
+      for (let second = 0; second < red; second++) {
+        if (first !== second && (first < marked || second < marked)) favourable++;
+      }
+    }
+    assert.strictEqual(answer(q), favourable, q.q);
+  }
+  for (const q of generateAdvancedLesson('g12/review-trig-exp-log-sequences', 'VDC', 12)) {
+    const [, b, m, k, step, n] = /u_1=(\d+)\^\{(\d+)\}.*q=(\d+)\^\{(\d+)\}.*u_\{(\d+)\}/.exec(q.q).map(Number);
+    assert.strictEqual(k, b, q.q);
+    const base = BigInt(b), ratio = base ** BigInt(step);
+    let product = 1n, term = base ** BigInt(m);
+    for (let i = 0; i < n; i++) {
+      product *= term;
+      term *= ratio;
+    }
+    assert.strictEqual(base ** BigInt(answer(q)), product, q.q);
+  }
+});
+
 test('đáp án trắc nghiệm nằm đúng chỗ (kiểm lại bằng phép tính)', () => {
   // bảng nhân / chia: đọc hai số trong đề, tính lại
   for (const rel of ['g3/six-times-table', 'g3/nine-times-table', 'g2/two-times-table']) {
