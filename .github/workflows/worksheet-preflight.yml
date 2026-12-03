@@ -1,0 +1,35 @@
+name: Verify student worksheet release
+on:
+  push:
+    branches: [verify/student-worksheets-dec03]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the source to be released
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Select the release commit
+        run: git switch --detach HEAD^
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Run automated tests
+        run: node --test tools/test/*.test.js
+      - name: Build the full website
+        run: npm run build
+      - name: Verify generated worksheet pages and assets
+        run: |
+          grep -q 'worksheet-use.js' dist/vi/tien-ich/tao-phieu-bai-tap/index.html
+          grep -q 'worksheet-use.js' dist/tools/worksheet-generator/index.html
+          grep -q 'tao-phieu-bai-tap/' dist/vi/index.html
+          grep -q 'worksheet-generator/' dist/sitemap.xml
+          test -s dist/vi/giao-vien/bank/g7.json
+          test -s dist/assets/tools/worksheet-use.js
+          test -s dist/sw.js
