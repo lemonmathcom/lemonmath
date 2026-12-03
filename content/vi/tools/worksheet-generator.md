@@ -9,6 +9,8 @@ Học sinh và giáo viên đều có thể tạo phiếu mà không cần tài 
 
 Với phiếu có câu trắc nghiệm, bấm **Nộp bài** để xem điểm trên 10 và kết quả từng câu. Đáp án đúng và lời giải (nếu có) tự mở ngay dưới câu em làm sai. Em vẫn có thể bấm **Xem đáp án** ở các câu khác. Các câu trắc nghiệm có cùng số điểm. Câu đúng sai chỉ được tính đúng khi chọn đúng tất cả các ý. Với câu trả lời ngắn và tự luận, em tự đối chiếu đáp án.
 
+Sau khi xem lời giải, bấm **Làm lại các câu sai** ngay dưới điểm để luyện riêng những câu em trả lời sai. Bấm **Về kết quả cả phiếu** để xem lại điểm và bài làm ban đầu.
+
 Phiếu lấy câu hỏi từ một trong hai nguồn, chọn ở ô **Lấy câu hỏi từ**:
 
 - **Ngân hàng câu hỏi**: câu hỏi có đáp án và lời giải trong các bài học và trang Ngân hàng câu hỏi của Lemonmath (đề kiểm tra, đề cương của các trường, câu Lemonmath soạn), giống hệt nguồn của công cụ Tạo đề kiểm tra.
