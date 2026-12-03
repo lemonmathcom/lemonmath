@@ -259,6 +259,35 @@ test('kiểm lại khoảng làm tròn, số cặp thẻ và mô hình lôgarit 
   }
 });
 
+test('kiểm lại các ước tự nhiên, phân số tương đương và tiếp điểm mặt cầu', () => {
+  const answer = (q) => Number((q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)]).replace(/\$|\\,/g, ''));
+  for (const q of generateAdvancedLesson('g6/prime-numbers', 'VDC', 12)) {
+    const [lo, hi] = Array.from(q.q.matchAll(/\$(\d+)\$/g), (m) => Number(m[1]));
+    let count = 0;
+    for (let n = lo; n <= hi; n++) {
+      let divisors = 0;
+      for (let d = 1; d <= n; d++) if (n % d === 0) divisors++;
+      if (divisors === 3) count++;
+    }
+    assert.strictEqual(answer(q), count, q.q);
+  }
+  for (const q of generateAdvancedLesson('g6/g6-equivalent-fractions', 'VDC', 12)) {
+    const [a, b, shift, n, d] = Array.from(q.q.matchAll(/\$(?:\\dfrac\{(\d+)\}\{(\d+)\}|(\d+))\$/g),
+      ([, top, bottom, single]) => (single ? [Number(single)] : [Number(top), Number(bottom)])).flat();
+    const denominator = answer(q);
+    const numerator = (a * denominator) / b;
+    assert.ok(Number.isInteger(numerator) && numerator > 0, q.q);
+    assert.strictEqual((numerator + shift) * d, (denominator + shift) * n, q.q);
+  }
+  for (const q of generateAdvancedLesson('g12/sphere-equation', 'VDC', 12)) {
+    const [, ax, ay, az, constant] = /z\^2-(\d+)x-(\d+)y\+(\d+)z=(-?\d+)/.exec(q.q).map(Number);
+    const [x, y, z] = [ax / 2, ay / 2, -az / 2];
+    assert.strictEqual((answer(q) - y - z) ** 2 - ax * (answer(q) - y - z)
+      + y ** 2 - ay * y + z ** 2 + az * z, constant, q.q);
+    assert.ok(answer(q) - y - z > x, q.q);
+  }
+});
+
 test('đáp án trắc nghiệm nằm đúng chỗ (kiểm lại bằng phép tính)', () => {
   // bảng nhân / chia: đọc hai số trong đề, tính lại
   for (const rel of ['g3/six-times-table', 'g3/nine-times-table', 'g2/two-times-table']) {
