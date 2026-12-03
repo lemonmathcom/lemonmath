@@ -149,7 +149,7 @@ function worksheet(o) {
   const selfRows = p.exercises.map((e, i) => '<tr><th>' + (i + 1) + '</th><td>☐</td><td>☐</td><td>☐</td></tr>').join('');
 
   const body =
-    '<div class="ws-bar no-print"><a href="' + esc(o.backHref) + '">← ' + L.back + '</a><button type="button" onclick="window.print()">' + L.print + '</button><small>' + L.tip + '</small></div>\n' +
+    '<div class="ws-bar no-print"><a href="' + esc(o.backHref) + '">← ' + L.back + '</a><button type="button" onclick="if (document.fonts) document.fonts.ready.then(function () { window.print(); }); else window.print();">' + L.print + '</button><small>' + L.tip + '</small></div>\n' +
     '<main class="ws-sheet">\n' +
     '<header class="ws-head"><div class="ws-brand">Lemon<b>math</b><span>' + L.kicker + '</span></div>' +
     '<div class="ws-where">' + esc(o.gradeLabel || L.grade(o.grade)) + ' · ' + L.lesson + ' ' + esc(o.number) + '</div></header>\n' +
@@ -172,8 +172,8 @@ function worksheet(o) {
     '<link rel="canonical" href="' + esc(o.lessonUrl) + '">\n' +
     '<link rel="stylesheet" href="' + o.assets + 'fonts.css">\n<link rel="stylesheet" href="' + o.assets + 'katex/katex.min.css">\n<link rel="stylesheet" href="' + o.assets + 'print.css">\n' +
     // printed footer: odd pages "Step by step", even pages the motto (Chromium page-margin boxes)
-    '<style>@page :right { @bottom-center { content: "Step by step"; font: italic 600 9pt "Nunito Variable", "Nunito", sans-serif; color: #555; } }' +
-    ' @page :left { @bottom-center { content: "' + L.motto + '"; font: italic 600 9pt "Nunito Variable", "Nunito", sans-serif; color: #555; } }</style>\n' +
+    '<style>@page :right { @bottom-center { content: "Step by step"; font: italic 9pt "TeX Gyre Schola", Georgia, "Times New Roman", serif; color: #555; } }' +
+    ' @page :left { @bottom-center { content: "' + L.motto + '"; font: italic 9pt "TeX Gyre Schola", Georgia, "Times New Roman", serif; color: #555; } }</style>\n' +
     '</head>\n<body>\n' + body + '\n</body>\n</html>\n';
   return { html, dir: L.dir, count: p.exercises.length || p.quiz.length };
 }
@@ -213,7 +213,7 @@ function paperSheet(o, L, p) {
   }
   const src = o.meta.source ? esc(o.meta.source) + (o.meta.year ? ' (' + esc(o.meta.year) + ')' : '') : '';
   const body =
-    '<div class="ws-bar no-print"><a href="' + esc(o.backHref) + '">← ' + L.back + '</a><button type="button" onclick="window.print()">' + L.print + '</button><small>' + L.tip + '</small></div>\n' +
+    '<div class="ws-bar no-print"><a href="' + esc(o.backHref) + '">← ' + L.back + '</a><button type="button" onclick="if (document.fonts) document.fonts.ready.then(function () { window.print(); }); else window.print();">' + L.print + '</button><small>' + L.tip + '</small></div>\n' +
     '<main class="ws-sheet ws-paper">\n' +
     '<header class="ws-head"><div class="ws-brand">Lemon<b>math</b><span>' + P.kicker + '</span></div>' +
     '<div class="ws-where">' + (src ? P.where + ': ' + src : esc(o.gradeLabel || '')) + '</div></header>\n' +
@@ -230,8 +230,8 @@ function paperSheet(o, L, p) {
     '<title>' + esc(P.title(o.meta.title)) + ' | Lemonmath</title>\n<meta name="robots" content="noindex,follow">\n' +
     '<link rel="canonical" href="' + esc(o.lessonUrl) + '">\n' +
     '<link rel="stylesheet" href="' + o.assets + 'fonts.css">\n<link rel="stylesheet" href="' + o.assets + 'katex/katex.min.css">\n<link rel="stylesheet" href="' + o.assets + 'print.css">\n' +
-    '<style>@page :right { @bottom-center { content: "Step by step"; font: italic 600 9pt "Nunito Variable", "Nunito", sans-serif; color: #555; } }' +
-    ' @page :left { @bottom-center { content: "' + L.motto + '"; font: italic 600 9pt "Nunito Variable", "Nunito", sans-serif; color: #555; } }</style>\n' +
+    '<style>@page :right { @bottom-center { content: "Step by step"; font: italic 9pt "TeX Gyre Schola", Georgia, "Times New Roman", serif; color: #555; } }' +
+    ' @page :left { @bottom-center { content: "' + L.motto + '"; font: italic 9pt "TeX Gyre Schola", Georgia, "Times New Roman", serif; color: #555; } }</style>\n' +
     '</head>\n<body>\n' + body + '\n</body>\n</html>\n';
   return { html, dir: L.dir, count: p.exercises.length + p.quiz.length };
 }

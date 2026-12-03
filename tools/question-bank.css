@@ -689,13 +689,14 @@
 .qb-print {
   display: none;
   color: #181818;
-  font: 11.5pt/1.36 var(--font);
+  font: 11.5pt/1.36 var(--paper-font);
   overflow-wrap: anywhere;
 }
 .qb-pdf-render { position: absolute; top: 0; left: -10000px; pointer-events: none; }
 .qb-pdf-render .qb-print { display: flow-root; background: #fff; padding-bottom: 2mm; }
 .qb-pdf-render .qb-sheet-label > a { display: none; }
 .qb-print :is(h1, h2, h3, a, p, td, th) { color: inherit; }
+.qb-print :is(h1, h2, h3) { font-family: inherit; }
 .qb-print h1 { margin: 3mm 0; font-size: 19pt; line-height: 1.2; }
 .qb-print h2 { margin: 0; font-size: 12pt; line-height: 1.3; }
 .qb-print h3 { margin: 0 0 1mm; font-size: 11.5pt; }

@@ -543,7 +543,7 @@ function onlineWorksheetBank(sheet) {
 function renderOnlineWorksheet(sheet) {
   const questions = sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex'));
   const types = { mc: 'Trắc nghiệm', tf: 'Đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' };
-  return `<div class="prose" lang="vi">
+  return `<div class="prose paper-prose" lang="vi">
     <p>${sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. '}${esc(sheet.nguon)}</p>
     ${sheet.sourcePath ? `<p><a href="${esc(dropboxSourceUrl(sheet.sourcePath))}">Tải tài liệu gốc</a></p>` : ''}
     <h2>Đề bài</h2>

@@ -36,6 +36,8 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT = path.resolve(ROOT, process.env.OUT_DIR || 'dist');
 const STRICT = process.env.LM_STRICT === '1'; // normally a lesson that has no files yet is simply skipped
 const px = path.posix;
+const paperFonts = ['regular', 'bold', 'italic', 'bolditalic']
+  .map((face) => '/assets/fonts/tex-gyre-schola-2.005/texgyreschola-' + face + '.otf');
 
 const errors = [];
 const warnings = [];
@@ -596,7 +598,7 @@ function onlineWorksheetPage(lang, sheet) {
   const description = lang === 'vi' ? `Phiếu luyện Toán lớp ${sheet.lop} có đáp án và lời giải.`
     : `Vietnamese grade ${sheet.lop} maths worksheet with answers and solutions.`;
   const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${library}">${esc(libraryText[lang].nav)}</a></nav>
-    <header class="gradehead"><div><h1 lang="vi">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
+    <header class="gradehead"><div><h1 class="paper-title" lang="vi">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
     ${pageActions(lang, d)}${renderOnlineWorksheet(sheet)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high' }),
     isoDay(gitDate('data/library-online.json')));
@@ -755,6 +757,7 @@ function lessonPage(lang, ls) {
     ? '<nav class="toc" aria-label="' + esc(T.onThisPage) + '"><p class="toc-title">' + esc(T.onThisPage) + '</p><ol>' + r.headings.map((h) => '<li><a href="#' + h.id + '">' + h.html + '</a></li>').join('') + '</ol></nav>'
     : '';
   const isPaper = meta.type === 'paper';
+  const paperText = isPaper || meta.type === 'test' || meta.type === 'exam';
   const metaLine = esc(isPaper ? (lang === 'vi' ? 'Đề' : 'Paper') : T.lesson) + ' ' + ls.number + (meta.minutes && !isPaper ? ' · ' + meta.minutes + ' ' + T.minRead : '') +
     (C.modified ? ' · ' + esc(T.updated) + ' <time datetime="' + C.modified + '">' + new Date(C.modified + 'T00:00:00Z').toLocaleDateString(LANG[lang].locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) + '</time>' : '');
   const pager = '<nav class="pager" aria-label="' + esc(T.lessonNav) + '">\n' +
@@ -762,9 +765,9 @@ function lessonPage(lang, ls) {
     (next ? '<a class="pager-next" href="' + link(lessonDir(lang, next)) + '"><small>' + esc(T.next) + ' →</small><span>' + esc(next.content[lang].meta.title) + '</span></a>'
       : '<a class="pager-next" href="' + link(gradeDir(lang, g)) + '"><small>' + esc(T.end) + '</small><span>' + esc(T.backToGrade) + '</span></a>') + '\n</nav>';
   const body = '<article class="lesson" data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
-    '<h1>' + esc(meta.title) + '</h1>\n<p class="meta">' + metaLine + '</p>\n' + (meta.type === 'paper' ? paperHead(lang, meta) : '') +
+    '<h1' + (paperText ? ' class="paper-title"' : '') + '>' + esc(meta.title) + '</h1>\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + toc + '\n' +
-    '<div class="prose">\n' + resolveLinks(r.html, d, lang, C.rel) + '\n</div>\n' +
+    '<div class="prose' + (paperText ? ' paper-prose' : '') + '">\n' + resolveLinks(r.html, d, lang, C.rel) + '\n</div>\n' +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a></div>\n' + offBox(lang, d, g, ch) +
     '</article>\n' + pager;
   const learning = {
@@ -1256,7 +1259,8 @@ function copyAssets() {
   take('@fontsource-variable/nunito', 'wght.css', /^nunito-(latin|latin-ext|vietnamese)-wght-normal$/);
   take('@fontsource/baloo-2', '700.css', /^baloo-2-(latin|latin-ext|vietnamese)-700-normal$/);
   take('@fontsource/baloo-2', '800.css', /^baloo-2-(latin|latin-ext|vietnamese)-800-normal$/);
-  fs.writeFileSync(path.join(OUT, 'assets', 'fonts.css'), fontCss);
+  paperFonts.forEach((file) => { if (!fs.existsSync(path.join(OUT, file))) fail('thiếu font ' + file); });
+  fs.writeFileSync(path.join(OUT, 'assets', 'fonts.css'), fontCss + fs.readFileSync(path.join(__dirname, 'paper-fonts.css'), 'utf8'));
 }
 
 /* ------------------------------------------------------------------ */
@@ -1330,7 +1334,10 @@ function writePwa() {
         const pages = [take(chapterDir(lang, ch))];
         ch.lessons.forEach((ls) => {
           pages.push(take(lessonDir(lang, ls)));
-          if (ls.ws && ls.ws[lang]) pages.push(take(px.join(lessonDir(lang, ls), WS_DIR[lang])));
+          if (ls.ws && ls.ws[lang]) {
+            pages.push(take(px.join(lessonDir(lang, ls), WS_DIR[lang])));
+            paperFonts.forEach((file) => assets.add(file));
+          }
         });
         const ok = pages.filter(Boolean);
         c[ch.id] = ok.map((x) => x.u);

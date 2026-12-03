@@ -982,7 +982,8 @@
 
 /* Print with every picture (26/11/2026). Pictures load lazily, so ones the reader has not scrolled to
    yet would be missing on paper. The print buttons call lmPrint(): load them all, then print
-   (at most 4 s wait). Ctrl+P only gets the best-effort switch in 'beforeprint'. */
+   (at most 4 s for images). Wait for web fonts before the print layout is measured.
+   Ctrl+P only gets the best-effort switch in 'beforeprint'. */
 (function () {
   function lazy() { return [].slice.call(document.querySelectorAll('img[loading="lazy"]')); }
   window.addEventListener('beforeprint', function () { lazy().forEach(function (i) { i.loading = 'eager'; }); });
@@ -993,7 +994,13 @@
     var waits = imgs.filter(function (i) { return !i.complete; }).map(function (i) {
       return new Promise(function (r) { i.addEventListener('load', r); i.addEventListener('error', r); });
     });
-    if (!waits.length || !window.Promise) { window.print(); return; }
-    Promise.race([Promise.all(waits), new Promise(function (r) { setTimeout(r, 4000); })]).then(function () { window.print(); });
+    if (!window.Promise) { window.print(); return; }
+    if (waits.length) waits = [Promise.race([Promise.all(waits), new Promise(function (r) { setTimeout(r, 4000); })])];
+    if (document.fonts) {
+      void document.body.offsetHeight;
+      if (document.fonts.status === 'loading') waits.push(document.fonts.ready);
+    }
+    if (!waits.length) { window.print(); return; }
+    Promise.all(waits).then(function () { window.print(); });
   };
 })();

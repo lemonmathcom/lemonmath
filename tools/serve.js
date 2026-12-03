@@ -24,6 +24,7 @@ const types = {
   '.webp': 'image/webp',
   '.gif': 'image/gif',
   '.ico': 'image/x-icon',
+  '.otf': 'font/otf',
   '.woff2': 'font/woff2'
 };
 

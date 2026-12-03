@@ -1,0 +1,6 @@
+Lemonmath packages the four unchanged OpenType faces of TeX Gyre Schola 2.005 for web use.
+This package omits the other components listed in the upstream manifest.
+Complete upstream distribution: https://ctan.org/pkg/tex-gyre-schola
+Archive: https://mirrors.ctan.org/fonts/tex-gyre.zip
+OpenType files: https://mirrors.ibiblio.org/CTAN/fonts/tex-gyre/opentype/
+See GUST-FONT-LICENSE.txt, LPPL-1.3c.txt, and README-TeX-Gyre-Schola.txt.

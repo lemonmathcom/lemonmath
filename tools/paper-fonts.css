@@ -1,0 +1,30 @@
+/* TeX Gyre Schola 2.005, GUST Font License. See fonts/tex-gyre-schola-2.005/. */
+@font-face {
+  font-family: "TeX Gyre Schola";
+  src: url("fonts/tex-gyre-schola-2.005/texgyreschola-regular.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TeX Gyre Schola";
+  src: url("fonts/tex-gyre-schola-2.005/texgyreschola-bold.otf") format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TeX Gyre Schola";
+  src: url("fonts/tex-gyre-schola-2.005/texgyreschola-italic.otf") format("opentype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TeX Gyre Schola";
+  src: url("fonts/tex-gyre-schola-2.005/texgyreschola-bolditalic.otf") format("opentype");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+:root { --paper-font: "TeX Gyre Schola", Georgia, "Times New Roman", serif; }
