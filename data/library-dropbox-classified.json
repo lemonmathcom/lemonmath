@@ -3266,9 +3266,9 @@
   },
   "Lớp 10/bai-tap-tu-luan-va-trac-nghiem-toan-10-canh-dieu-co-dap-an-va-loi-giai (1).pdf": {
     "category": "kho-tai-lieu",
-    "description": "Chuyên đề Toán 10 chủ đề mệnh đề. Có phần lời giải.",
+    "description": "Tuyển tập bài tập tự luận và trắc nghiệm Toán 10 Cánh Diều theo chương, kèm đáp án và lời giải.",
     "grade": 10,
-    "title": "Mệnh đề – Chuyên đề Toán 10 có lời giải"
+    "title": "Bài tập Toán 10 Cánh Diều có đáp án và lời giải"
   },
   "Lớp 10/chuyen-de-bat-phuong-trinh-bac-hai-mot-an-toan-10-chan-troi-sang-tao.pdf": {
     "category": "kho-tai-lieu",
@@ -5998,10 +5998,10 @@
     "title": "Đề luyện Toán 11 – Công thức lượng giác"
   },
   "Lớp 11/chuyen-de-cac-so-dac-trung-do-xu-the-trung-tam-cho-mau-so-lieu-ghep-nhom-toan-11.pdf": {
-    "category": "kho-phieu",
-    "description": "Bài tập về số trung bình & mốt của msl ghép nhóm cho Toán lớp 11.",
+    "category": "kho-tai-lieu",
+    "description": "Chuyên đề và bài tập có lời giải về các số đo xu thế trung tâm của mẫu số liệu ghép nhóm, gồm số trung bình và mốt.",
     "grade": 11,
-    "title": "Số trung bình & mốt của msl ghép nhóm – Bài tập Toán 11"
+    "title": "Các số đặc trưng của mẫu số liệu ghép nhóm – Toán 11"
   },
   "Lớp 11/chuyen-de-dao-ham-toan-11-knttvcs.pdf": {
     "category": "kho-tai-lieu",
@@ -9015,9 +9015,9 @@
   },
   "Lớp 12/CĐ DAY THEM GT12-CHUONG 1-KNTT-GHEP FULL FILE HS.pdf": {
     "category": "kho-tai-lieu",
-    "description": "Chuyên đề Toán 6 chủ đề đạo hàm. Có phần lời giải.",
-    "grade": 6,
-    "title": "Đạo hàm – Chuyên đề Toán 6 có lời giải"
+    "description": "Chuyên đề Toán 12 Kết nối tri thức về ứng dụng đạo hàm để khảo sát sự biến thiên và vẽ đồ thị hàm số.",
+    "grade": 12,
+    "title": "Ứng dụng đạo hàm để khảo sát hàm số – Toán 12 Kết nối tri thức"
   },
   "Lớp 12/CĐ DAY THEM GT12-KNTT - CHUONG 1-GHEP FULL FILE HS.docx": {
     "category": "kho-de",
@@ -10737,17 +10737,17 @@
   },
   "Lớp 12/de-thi-chon-hoc-sinh-gioi-toan-12-thpt-nam-2018-2019-so-gd-va-dt-thai-binh.pdf": {
     "category": "kho-de",
-    "description": "Tài liệu đề thi, 2018–2019. Tệp có phần lời giải.",
+    "description": "Đề chọn học sinh giỏi Toán lớp 12 tỉnh Thái Bình năm học 2018–2019 kèm lời giải.",
     "examCollection": "lop-12",
     "grade": 12,
-    "title": "Đề học sinh giỏi Toán 12 2018–2019 có lời giải"
+    "title": "Đề học sinh giỏi Toán 12 Thái Bình 2018–2019 có lời giải"
   },
   "Lớp 12/de-thi-chon-hoc-sinh-gioi-toan-12-thpt-nam-2021-2022-so-gddt-ha-noi.pdf": {
     "category": "kho-de",
-    "description": "Tài liệu đề thi, 2021–2022. Tệp có phần lời giải.",
+    "description": "Đề chọn học sinh giỏi Toán lớp 12 thành phố Hà Nội năm học 2021–2022 kèm lời giải.",
     "examCollection": "lop-12",
     "grade": 12,
-    "title": "Đề học sinh giỏi Toán 12 2021–2022 có lời giải"
+    "title": "Đề học sinh giỏi Toán 12 Hà Nội 2021–2022 có lời giải"
   },
   "Lớp 12/de-thi-chon-hsg-thanh-pho-mon-toan-nam-2018-2019-so-gd-va-dt-hai-phong.pdf": {
     "category": "kho-de",
@@ -10821,10 +10821,10 @@
   },
   "Lớp 12/de-thi-thu-tot-nghiep-thpt-2025-mon-toan-dot-2-so-gddt-thai-nguyen.pdf": {
     "category": "kho-de",
-    "description": "Tài liệu đề thi, THI THỬ TỐT NGHIỆP THPT NĂM 2025 (Đợt 2), 2025.",
+    "description": "Đề thi thử môn Toán năm 2025 đợt 2 của Sở GD&ĐT Thái Nguyên, kèm đáp án.",
     "examCollection": "tot-nghiep-thpt",
     "grade": 12,
-    "title": "Đề thi thử tốt nghiệp THPT môn Toán THI THỬ TỐT NGHIỆP THPT NĂM 2025 (Đợt 2) 2025"
+    "title": "Đề thi thử tốt nghiệp THPT môn Toán Thái Nguyên 2025 đợt 2 có đáp án"
   },
   "Lớp 12/de-thi-thu-tot-nghiep-thpt-2025-mon-toan-lan-2-so-gddt-hoa-binh.pdf": {
     "category": "kho-de",
@@ -10891,10 +10891,10 @@
   },
   "Lớp 12/de-thi-thu-tot-nghiep-thpt-nam-2025-mon-toan-so-gddt-tra-vinh.pdf": {
     "category": "kho-de",
-    "description": "Tài liệu đề thi, Trà Vinh, 2025.",
+    "description": "Đề thi thử môn Toán của Sở GD&ĐT Trà Vinh năm 2025, kèm bảng đáp án.",
     "examCollection": "tot-nghiep-thpt",
     "grade": 12,
-    "title": "Đề thi thử tốt nghiệp THPT môn Toán Trà Vinh 2025"
+    "title": "Đề thi thử tốt nghiệp THPT môn Toán Trà Vinh 2025 có đáp án"
   },
   "Lớp 12/de-thi-thu-tot-nghiep-thpt-nam-2025-mon-toan-truong-thpt-kon-tum.docx": {
     "category": "kho-de",
@@ -11592,10 +11592,10 @@
   },
   "THPT/14. SỞ KONTUM - 6 ĐỀ THI THỬ - NĂM 2020.pdf": {
     "category": "kho-de",
-    "description": "Tài liệu đề thi, 2020. Tệp có phần lời giải.",
+    "description": "Bộ 6 đề tham khảo môn Toán năm 2020 của Sở GD&ĐT Kon Tum, kèm lời giải.",
     "examCollection": "tot-nghiep-thpt",
     "grade": 12,
-    "title": "Đề tốt nghiệp THPT môn Toán 2020 – Mã đề 001 có lời giải"
+    "title": "6 đề tham khảo Toán tốt nghiệp THPT Kon Tum 2020 có lời giải"
   },
   "THPT/16. Chuyên Bắc Ninh lần 2.doc": {
     "category": "kho-de",
@@ -11626,10 +11626,10 @@
   },
   "THPT/18. SỞ CAO BẰNG LẦN 1 - NĂM 2020.pdf": {
     "category": "kho-de",
-    "description": "Toán lớp 12 · Cao Bằng · 2020. Có lời giải.",
+    "description": "Đề Toán tốt nghiệp THPT tại Cao Bằng năm 2020, mã đề 001, kèm lời giải.",
     "examCollection": "tot-nghiep-thpt",
     "grade": 12,
-    "title": "Đề thi thử tốt nghiệp THPT môn Toán Cao Bằng 2020 – Đề số 001 có lời giải"
+    "title": "Đề Toán tốt nghiệp THPT Cao Bằng 2020 mã 001 có lời giải"
   },
   "THPT/2 (f59596f44a-1).docx": {
     "category": "kho-phieu",
@@ -13875,5 +13875,24 @@
     "examCollection": "tot-nghiep-thpt",
     "grade": 12,
     "title": "Đề luyện tốt nghiệp THPT môn Toán – Đề số 15"
+  },
+  "Lớp 08/Cung co toan 8 tap 1 CT MOI.pdf": {
+    "title": "Củng cố Toán 8 tập 1 theo chương trình mới",
+    "description": "Tài liệu ôn tập Toán 8 tập 1 gồm nhiều chương, từ đa thức đến hình học và thống kê.",
+    "category": "kho-tai-lieu",
+    "grade": 8
+  },
+  "Lớp 12/de-thi-chon-hsg-toan-12-thpt-nam-hoc-2018-2019-so-gd-va-dt-ha-noi.pdf": {
+    "examCollection": "lop-12",
+    "title": "Đề học sinh giỏi Toán 12 Hà Nội 2018–2019 có lời giải",
+    "description": "Đề chọn học sinh giỏi Toán lớp 12 thành phố Hà Nội năm học 2018–2019 kèm lời giải.",
+    "category": "kho-de",
+    "grade": 12
+  },
+  "THCS/DC8-THCS-CAU-GIAY-2017-2018.pdf": {
+    "title": "Đề cương ôn tập học kỳ 2 Toán 8 THCS Cầu Giấy 2017–2018",
+    "description": "Đề cương ôn tập học kỳ 2 Toán 8 của Trường THCS Cầu Giấy, gồm câu hỏi trắc nghiệm và bài tập hình học.",
+    "category": "kho-tai-lieu",
+    "grade": 8
   }
 }
