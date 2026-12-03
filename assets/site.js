@@ -624,7 +624,8 @@
         } else if (t === 'tf') {
           max += 1;
           var k = 0;
-          $$('tr', it).forEach(function (tr, i) {
+          // The question may contain a data table. Only mark the answer rows.
+          $$(':scope > .qz-tf > tbody > tr', it).forEach(function (tr, i) {
             var c = $('input:checked', tr), r = !!c && c.value === key.charAt(i);
             if (r) k++;
             tally(lvs[i] || lvs[0], r);
