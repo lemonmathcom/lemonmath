@@ -11405,5 +11405,121 @@
         "solution": "Vì $G\\in AM$ và $H\\in AB'$, đường thẳng $GH$ nằm trong $(AB'M)$. Mặt phẳng này cắt $(BCC'B')$ theo $B'M$, nên $K=EF\\cap B'M$ và $H=GK\\cap AB'$. Trong tam giác $BB'M$, đường $EF$ qua trung điểm $E$ của $BB'$ và song song $BM$, nên $K$ là trung điểm $B'M$. Trong tam giác $AB'M$, đặt $\\vec u=\\overrightarrow{AB'}$, $\\vec w=\\overrightarrow{AM}$. Khi đó $\\overrightarrow{AG}=\\frac23\\vec w$, $\\overrightarrow{AK}=\\frac12(\\vec u+\\vec w)$. Từ $4\\overrightarrow{AK}-3\\overrightarrow{AG}=2\\vec u$ suy ra $\\overrightarrow{AH}=2\\vec u$ và $GH=4GK$. Với giả thiết về cạnh, $AB'=a\\sqrt2$, $AM=a\\sqrt3/2$, $B'M=a\\sqrt5/2$. Ba bình phương độ dài cho thấy tam giác $AB'M$ vuông tại $M$. Do đó $GK^2=GM^2+KM^2=\\frac{a^2}{12}+\\frac{5a^2}{16}=\\frac{19a^2}{48}$, nên $GH=\\frac{a\\sqrt{57}}3$."
       }
     ]
+  },
+  {
+    "ma": "hthsgn",
+    "lop": 11,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-hoc-sinh-gioi-toan-11-ha-tinh-2016-2017",
+    "tieu_de": "Đề học sinh giỏi Toán 11 · Hà Tĩnh · 2016–2017",
+    "nguon": "Đề chính thức và hướng dẫn chấm trong tuyển tập 34 đề Toán 11, trang PDF 165–172. Ý 1b, 2a, 2b chuyển sang các dạng luyện tập. Hình lăng trụ lấy từ trang PDF 169.",
+    "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Giải phương trình lượng giác có điều kiện",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1a",
+        "prompt": "Giải phương trình $\\frac1{\\cos x}-\\frac1{\\sqrt3\\sin x}=2(\\cot 2x-\\frac1{\\sqrt3})$.",
+        "answer": "$x=\\frac\\pi6+k\\pi$ hoặc $x=\\frac{5\\pi}{6}+2k\\pi$, $k\\in\\mathbb Z$.",
+        "solution": "Điều kiện $\\sin 2x\\ne0$. Nhân với $\\sqrt3\\sin x\\cos x$ cho $\\sqrt3\\sin x-\\cos x=\\sqrt3\\cos 2x-\\sin 2x$, tương đương $\\cos(2x+\\frac\\pi6)=\\cos(x-\\frac{2\\pi}3)$. Hai họ nghiệm trước khi lọc là $x=-\\frac{5\\pi}6+2k\\pi$ và $x=\\frac\\pi6+\\frac{2k\\pi}3$. Họ thứ nhất viết được thành $x=\\frac\\pi6+\\pi+2k\\pi$. Họ thứ hai, xét $k$ theo phần dư khi chia cho $3$, cho $\\frac\\pi6$, $\\frac{5\\pi}6$, $\\frac{3\\pi}2$ theo môđun $2\\pi$. Loại $\\frac{3\\pi}2+2k\\pi$ theo điều kiện, rồi gộp các nghiệm.",
+        "options": []
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Tính xác suất có ít nhất một lượt thành công",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1b",
+        "prompt": "Trong mỗi lượt, gieo độc lập một xúc xắc cân đối sáu mặt và tung một đồng xu cân đối. Thực hiện ba lượt độc lập. Xác suất có ít nhất một lượt xuất hiện đồng thời mặt một chấm và mặt sấp bằng bao nhiêu?",
+        "answer": "D",
+        "solution": "Mỗi lượt có xác suất thành công $\\frac16\\cdot\\frac12=\\frac1{12}$. Xác suất cả ba lượt đều không thành công là $(\\frac{11}{12})^3$. Lấy biến cố đối được $1-(\\frac{11}{12})^3=\\frac{397}{1728}$.",
+        "options": [
+          "$\\frac1{1728}$",
+          "$\\frac14$",
+          "$\\frac{1331}{1728}$",
+          "$\\frac{397}{1728}$"
+        ]
+      },
+      {
+        "type": "sa",
+        "lesson": "g11/function-limits",
+        "skill": "Khử dạng vô định chứa căn bậc hai và bậc ba",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2a",
+        "prompt": "Tính $\\lim_{x\\to0}\\frac{\\sqrt{1+2x}\\sqrt[3]{1+3x}-\\sqrt{1+4x}}{1+x-\\sqrt{1+2x}}$.",
+        "answer": "3",
+        "solution": "Đặt $U=\\sqrt{1+2x}$, $V=\\sqrt[3]{1+3x}$, $W=\\sqrt{1+4x}$. Mẫu bằng $\\frac{x^2}{1+x+U}$. Tử viết thành $U(V-1-x)+U(1+x-U)+(1+2x-W)$. Chia từng hiệu cho $x^2$ và khử căn, ta có $\\frac{V-1-x}{x^2}=-\\frac{3+x}{V^2+V(1+x)+(1+x)^2}$, $\\frac{1+x-U}{x^2}=\\frac1{1+x+U}$ và $\\frac{1+2x-W}{x^2}=\\frac4{1+2x+W}$. Do đó tử chia $x^2$ tiến tới $-1+\\frac12+2=\\frac32$. Nhân với giới hạn $2$ của $1+x+U$ được $3$.",
+        "options": []
+      },
+      {
+        "type": "tf",
+        "lesson": "g11/trig-formulas",
+        "skill": "Tìm cực trị lượng giác theo các góc tam giác",
+        "levels": [
+          "TH",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "sourceNumber": "2b",
+        "prompt": "Cho tam giác $ABC$. Đặt $P=\\sin^2 A+\\cos B+\\cos^2 C$. Xét từng nhận định.",
+        "answer": "TFTF",
+        "solution": "Từ $A+B+C=\\pi$, ta có $\\sin^2 A+\\cos^2 C=1+\\sin B\\sin(A-C)$. Suy ra $P\\le1+\\sin B+\\cos B\\le1+\\sqrt2$. Vì $\\sin B>0$, dấu bằng cần $\\sin(A-C)=1$ và $B=\\frac\\pi4$. Điều đó cho $A=\\frac{5\\pi}8$, $C=\\frac\\pi8$. Nếu đổi chỗ $A,C$ thì $\\sin(A-C)=-1$, nên không đạt cực đại.",
+        "options": [
+          "$P=1+\\sin B\\sin(A-C)+\\cos B$.",
+          "Giá trị lớn nhất của $P$ là $2$.",
+          "Khi đạt giá trị lớn nhất, $B=\\frac\\pi4$.",
+          "Tam giác có $(A,B,C)=(\\frac\\pi8,\\frac\\pi4,\\frac{5\\pi}8)$ đạt giá trị lớn nhất."
+        ]
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/orthogonal-projection-angle",
+        "skill": "Tính độ dài và góc giữa hai đường thẳng bằng tọa độ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3",
+        "prompt": "Cho lăng trụ $ABCD.A'B'C'D'$ có đáy là hình thoi cạnh $a$, $\\angle BAD=120^\\circ$. Hình chiếu của $B'$ lên đáy là trung điểm $H$ của $CD$, và tam giác $ABB'$ vuông cân. Tính độ dài $A'D$ và cosin góc giữa $BH$ với $AC'$.\n\n![Hình lăng trụ và hình chiếu H trên CD](/assets/img/dropbox/ht11-2017-lang-tru.png)",
+        "answer": "$A'D=\\frac{a\\sqrt2}{2}$ và $\\cos\\alpha=\\frac{4\\sqrt2}{7}$.",
+        "solution": "Chọn gốc $H$, ba trục hướng theo $HA,HC,HB'$. Vì $ACD$ đều nên $HA=\\frac{a\\sqrt3}{2}$ và $HC=\\frac a2$. Đặt $h=HB'$. Khi đó $A=(\\frac{a\\sqrt3}2,0,0)$, $B=(\\frac{a\\sqrt3}2,a,0)$, $C=(0,\\frac a2,0)$ và $B'=(0,0,h)$. Ta có $AB\\perp AB'$ nên $AB'=AB=a$ và $h=\\frac a2$. Dời $AD$ theo vectơ $\\overrightarrow{AB}$ cho $A'D=B'C=\\frac{a\\sqrt2}{2}$. Từ $\\overrightarrow{BC}=\\overrightarrow{B'C'}$ suy ra $\\overrightarrow{AC'}=a(-\\sqrt3,-\\frac12,\\frac12)$, còn $\\overrightarrow{BH}=a(-\\frac{\\sqrt3}{2},-1,0)$. Tích vô hướng bằng $2a^2$, hai độ dài lần lượt là $\\frac{a\\sqrt{14}}2$ và $\\frac{a\\sqrt7}2$. Tỉ số cho $\\cos\\alpha=\\frac{4\\sqrt2}{7}$.",
+        "options": []
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/trig-formulas",
+        "skill": "Đánh giá tích với điều kiện đối xứng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4",
+        "prompt": "Cho $x,y,z>0$ thỏa mãn $x^2+y^2+z^2+4xyz=2(xy+yz+zx)$. Tìm giá trị lớn nhất của $P=x(1-y)(1-z)$.",
+        "answer": "$\\max P=\\frac{27}{64}$, đạt tại $(x,y,z)=(\\frac34,\\frac14,\\frac14)$.",
+        "solution": "Từ giả thiết, $4yz(1-x)=(y+z-x)^2$. Hoán vị biến cho $x,y,z\\le1$. Giải phương trình bậc hai theo $x$ cho $\\sqrt{x}\\le\\sqrt{y(1-z)}+\\sqrt{z(1-y)}$. Bất đẳng thức Cauchy–Schwarz cho $x\\le (y+z)(2-y-z)$. Ngoài ra, $(1-y)(1-z)\\le (2-y-z)^2/4$. Đặt $s=y+z$, ta có $P\\le s(2-s)^3/4\\le27/64$ theo bất đẳng thức trung bình cộng và trung bình nhân với bốn số $3s,2-s,2-s,2-s$. Thay $(x,y,z)=(\\frac34,\\frac14,\\frac14)$ vào giả thiết và biểu thức cho đúng giá trị này.",
+        "options": []
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/sequence-limits",
+        "skill": "Tách tổng thành hiệu hai số hạng liên tiếp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5",
+        "prompt": "Cho $x_1=2017$, $x_{n+1}=(x_n^4+3)/4$ với $n\\ge1$. Đặt $y_n=\\sum_{i=1}^n(\\frac1{x_i+1}+\\frac2{x_i^2+1})$. Chứng minh $y_n$ có giới hạn hữu hạn và tính giới hạn.",
+        "answer": "$\\lim_{n\\to\\infty}y_n=\\frac1{2016}$.",
+        "solution": "Từ $x_{n+1}-x_n=\\frac14(x_n-1)^2(x_n^2+2x_n+3)>0$, quy nạp cho $x_n\\ge2017$. Nếu bị chặn trên, dãy tăng này có giới hạn $L\\ge2017$ thỏa $(L-1)^2(L^2+2L+3)=0$, mâu thuẫn. Vậy $x_n\\to+\\infty$. Dùng $x_{i+1}-1=\\frac14(x_i-1)(x_i+1)(x_i^2+1)$ để suy ra $\\frac1{x_i+1}+\\frac2{x_i^2+1}=\\frac1{x_i-1}-\\frac1{x_{i+1}-1}$. Cộng các hiệu cho $y_n=\\frac1{2016}-\\frac1{x_{n+1}-1}\\to\\frac1{2016}$.",
+        "options": []
+      }
+    ]
   }
 ]
