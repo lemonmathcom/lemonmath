@@ -288,6 +288,35 @@ test('kiểm lại các ước tự nhiên, phân số tương đương và ti�
   }
 });
 
+test('kiểm lại các chặng thập phân, điều kiện phân thức và dấu tam thức từ dữ kiện', () => {
+  const answer = (q) => Number((q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)]).replace(/\$|\\,/g, ''));
+  for (const q of generateAdvancedLesson('g6/decimal-numbers', 'VDC', 12)) {
+    const [, total, stages, extra] = /dài \$([\d{,}]+)\$ km có \$(\d+)\$ chặng.*chặng ngắn \$([\d{,}]+)\$ km/.exec(q.q);
+    const asMetres = (km) => Math.round(Number(km.replace('{,}', '.')) * 1000);
+    const short = answer(q), long = short + asMetres(extra);
+    assert.strictEqual(short * ((Number(stages) + 1) / 2) + long * ((Number(stages) - 1) / 2), asMetres(total), q.q);
+  }
+  for (const q of generateAdvancedLesson('g8/intro-algebraic-fractions', 'VDC', 12)) {
+    const [, b, c, a, limit] = /\(x-(\d+)\)\(x\+(\d+)\)\}\{\(x-(\d+)\)\(x-\d+\)\}.*\[0;(\d+)\]/.exec(q.q).map(Number);
+    let count = 0;
+    for (let x = 0; x <= limit; x++) {
+      const divisor = (x - a) * (x - b);
+      if (divisor && (x - b) * (x + c) / divisor > 0) count++;
+    }
+    assert.strictEqual(answer(q), count, q.q);
+  }
+  for (const q of generateAdvancedLesson('g10/sign-of-quadratic', 'VDC', 12)) {
+    const [, gap, lower, upper, witness] = /x-m-(\d+)\).*\[(-?\d+);(\d+)\].*\$x=(\d+)\$/.exec(q.q).map(Number);
+    let count = 0;
+    for (let m = witness - gap; m <= witness; m++) {
+      if ((witness - m) * (witness - m - gap) >= 0) continue;
+      const outside = Array.from({ length: gap - 1 }, (_, i) => m + i + 1).some((x) => x < lower || x > upper);
+      if (!outside) count++;
+    }
+    assert.strictEqual(answer(q), count, q.q);
+  }
+});
+
 test('đáp án trắc nghiệm nằm đúng chỗ (kiểm lại bằng phép tính)', () => {
   // bảng nhân / chia: đọc hai số trong đề, tính lại
   for (const rel of ['g3/six-times-table', 'g3/nine-times-table', 'g2/two-times-table']) {
