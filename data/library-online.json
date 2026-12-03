@@ -10972,5 +10972,81 @@
         "solution": "Nếu không dùng $BC$, thời gian ít nhất là $4$ giờ. Nếu dùng $BC$, gọi $E,F$ là điểm đầu và cuối trên $BC$. Có thể thay phần giữa bằng đoạn $EF$ trên $BC$, còn hai phần ngoài bằng các đoạn thẳng. Với $E$ đứng trước $F$ theo chiều $B$ tới $C$, đặt $u=BE$, $v=FC$, thì $u+v\\le80$ và thời gian bằng $2+h(u)+h(v)$, với $h(t)=\\sqrt{100+t^2}/20-t/40$. Hàm đạt cực tiểu tại $t=10/\\sqrt3$, do $h^{\\prime}(t)=t/(20\\sqrt{100+t^2})-1/40$ đổi dấu tại đó. Cặp $u=v=10/\\sqrt3$ hợp lệ, cho $2+\\sqrt3/2<4$ giờ. Nếu $F$ đứng trước $E$, tổng chiều dài hai đoạn ngoài $BC$ đã ít nhất là $80$ km theo độ dịch chuyển ngang, nên thời gian ít nhất là $4$ giờ."
       }
     ]
+  },
+  {
+    "ma": "mfourb",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "cong-tru-trong-pham-vi-4-qua-tranh",
+    "tieu_de": "Phiếu Toán 1 · Cộng, trừ trong phạm vi 4 qua tranh",
+    "nguon": "Biên tập từ My Four Book của Jane Belk Moncure, Scholastic. Đối chiếu PDF 11–15, 19 và 25. Bài bóng và hải cẩu được chuyển thành đúng sai về số bóng sau từng lượt.",
+    "sourcePath": "Tiểu học/Book 04.pdf",
+    "questions": [
+      {
+        "type": "tf",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Theo dõi số bóng còn lại theo thứ tự ném",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "trang 11–13",
+        "prompt": "Bạn nhỏ có 4 quả bóng và ném từng quả cho hải cẩu. Xét các nhận định về số bóng chưa ném.",
+        "options": [
+          "Sau lần ném thứ nhất còn 3 quả.",
+          "Sau lần ném thứ hai còn 1 quả.",
+          "Sau lần ném thứ ba vẫn còn 2 quả.",
+          "Sau lần ném thứ tư đã hết bóng."
+        ],
+        "answer": "TFFT",
+        "solution": "Sau lần thứ nhất còn $4-1=3$ quả. Sau lần thứ hai còn $4-2=2$ quả. Sau lần thứ ba còn $4-3=1$ quả. Sau lần thứ tư còn $4-4=0$ quả."
+      },
+      {
+        "type": "sa",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Tìm số con còn đứng ngoài hang",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 14–15",
+        "prompt": "Lúc đầu có 4 sư tử con. Sau đó 1 con chạy vào hang. Còn bao nhiêu con ở ngoài hang?\n\n![Các con sư tử ở ngoài và ở trong hang](/assets/img/dropbox/book04-su-tu.png)",
+        "options": [],
+        "answer": "3",
+        "solution": "Lấy $4-1=3$. Có thể đếm lại các con đứng ngoài hang trong tranh."
+      },
+      {
+        "type": "mc",
+        "lesson": "g1/addition-within-10",
+        "skill": "Gộp hai nhóm gấu để đếm tất cả",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 19",
+        "prompt": "Có hai gấu Bắc Cực lớn và hai gấu con. Có tất cả bao nhiêu con gấu?\n\n![Hai gấu lớn và hai gấu con trước cửa hang](/assets/img/dropbox/book04-gau.png)",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "B",
+        "solution": "Cộng hai nhóm được $2+2=4$ con."
+      },
+      {
+        "type": "tl",
+        "lesson": "g1/addition-within-10",
+        "skill": "Gộp hai nhóm thức ăn",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 25",
+        "prompt": "Giỏ đồ ăn có 2 chiếc bánh mì kẹp và 2 quả táo. Có tất cả bao nhiêu món nếu tính riêng từng chiếc bánh và từng quả táo? Viết phép tính.",
+        "options": [],
+        "answer": "4 món.",
+        "solution": "Cộng số bánh và số táo được $2+2=4$ món."
+      }
+    ]
   }
 ]
