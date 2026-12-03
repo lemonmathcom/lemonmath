@@ -60,6 +60,15 @@ const removeAdditions=html=>html
   .replace(/\n<section class="panel" id="hinh-tu-pdf">.*?<\/section>\n/s,'')
   .replace(/\n(?:<p class="exam-source-figure"><img [^>]+><\/p>\n)+/g,'');
 
+async function deployedHtml(url,firstFigure) {
+  for(let attempt=1;attempt<=10;attempt++) {
+    const html=await (await requested(url,'text/html')).text();
+    if(html.includes('src="'+firstFigure+'"')) return html;
+    if(attempt<10) await setTimeout(3500);
+  }
+  throw new Error('Updated figures did not become visible on '+url);
+}
+
 function getQuestion(html,anchor) {
   const start=html.indexOf('id="'+anchor+'"');
   const end=html.indexOf('</details>',start);
@@ -69,7 +78,11 @@ function getQuestion(html,anchor) {
 
 for (const [code,record] of Object.entries(manifest.pages)) {
   const url=base+'/d/'+code;
-  const [html,source]=await Promise.all([requested(url,'text/html'),requested(origin+'/d/'+code,'text/html')].map(async p=>(await p).text()));
+  const first=record.catalog?.images[0] ?? Object.values(record.questions)[0].add[0];
+  const [html,source]=await Promise.all([
+    deployedHtml(url,first.path),
+    requested(origin+'/d/'+code,'text/html').then(response=>response.text())
+  ]);
   if (record.catalog) {
     const i=html.indexOf('id="hinh-tu-pdf"');
     const end=html.indexOf('</section>',i);
