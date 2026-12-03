@@ -144,6 +144,32 @@ test('kiểm lại đáp số đếm bội, xúc xắc và Bayes bằng phép t�
   }
 });
 
+test('kiểm lại câu vận dụng cao về lượng giác, tích phân và sai số', () => {
+  const answer = (q) => Number((q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)]).replace(/\$|\\,/g, '').replace(',', '.'));
+  for (const q of generateAdvancedLesson('g11/basic-trig-equations', 'VDC', 12)) {
+    const k = Number(/\\cos\((\d+)x\)/.exec(q.q)[1]);
+    const [, n, s] = /\[0;\((\d+)\+\\dfrac\{(\d+)\}\{12\}/.exec(q.q).map(Number);
+    let count = 0;
+    for (let j = 0; j <= k * (12 * n + s); j++) {
+      const angle = j * Math.PI / 12;
+      if (Math.abs(Math.cos(angle) * (2 * Math.cos(angle) - 1)) < 1e-10) count++;
+    }
+    assert.strictEqual(answer(q), count, q.q);
+  }
+  for (const q of generateAdvancedLesson('g12/definite-integrals', 'VDC', 12)) {
+    const [, lo, hi, multiplier, expected] = /\\int_\{(-?\d+)\}\^\{(-?\d+)\}(\d+)\|x-u\|\\,\\mathrm dx=(\d+)/.exec(q.q).map(Number);
+    const solution = answer(q);
+    assert.ok(lo < solution && solution < (lo + hi) / 2);
+    assert.strictEqual(multiplier * ((solution - lo) ** 2 + (hi - solution) ** 2) / 2, expected, q.q);
+  }
+  for (const q of generateAdvancedLesson('g10/approximations-errors', 'VDC', 12)) {
+    const [length, width, error, bound] = Array.from(q.q.matchAll(/\$(\d+)\$/g), (m) => Number(m[1]));
+    const actual = answer(q);
+    const upperError = (candidate) => (length + error) * (width + candidate) - length * width;
+    assert.ok(upperError(actual) <= bound && upperError(actual + 1) > bound, q.q);
+  }
+});
+
 test('đáp án trắc nghiệm nằm đúng chỗ (kiểm lại bằng phép tính)', () => {
   // bảng nhân / chia: đọc hai số trong đề, tính lại
   for (const rel of ['g3/six-times-table', 'g3/nine-times-table', 'g2/two-times-table']) {

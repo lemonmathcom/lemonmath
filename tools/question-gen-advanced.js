@@ -283,6 +283,7 @@ function linePlaneAngle(r) {
 }
 
 module.exports = {
+  ...require('./question-gen-advanced-extra.js')({ int, pick, f, paren, numeric }),
   'g6/two-fraction-problems': { VD: fractions, VDC: (r) => fractions(r, true) },
   'g6/ratio-percentage-problems': { VD: discount, VDC: (r) => discount(r, true) },
   'g6/divisibility-and-properties': { VDC: divisibility },
