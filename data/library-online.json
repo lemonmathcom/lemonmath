@@ -5904,5 +5904,82 @@
         ]
       }
     ]
+  },
+  {
+    "ma": "tbqvwx",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "tuyen-chon-de-hoc-sinh-gioi-toan-12-thai-binh-2018-2019",
+    "tieu_de": "Tuyển chọn đề học sinh giỏi Toán 12 · Thái Bình · 2018–2019",
+    "nguon": "Đề của Sở GD&ĐT Thái Bình, năm học 2018–2019. Đợt này số hóa Câu 1 và Câu 2 từ đề và lời giải ở trang PDF 1–6.",
+    "sourcePath": "Lớp 12/de-thi-chon-hoc-sinh-gioi-toan-12-thpt-nam-2018-2019-so-gd-va-dt-thai-binh.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tìm tham số từ diện tích tam giác tạo bởi hai giao điểm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.1",
+        "prompt": "Cho đồ thị $(C)\\colon y=(2x+1)/(x-1)$ và đường thẳng $d\\colon y=2x+m$. Tìm $m$ để $d$ cắt $(C)$ tại hai điểm phân biệt $A,B$ và diện tích tam giác $OAB$ bằng $5/4$.",
+        "options": [],
+        "answer": "$m=-1$ hoặc $m=1$.",
+        "solution": "Phương trình hoành độ giao điểm là $2x^2+(m-4)x-(m+1)=0$, với $x\\ne1$. Thế $x=1$ vào vế trái được $-3$. Biệt thức $m^2+24>0$ cho hai nghiệm phân biệt và $|x_1-x_2|=\\sqrt{m^2+24}/2$. Từ $A=(x_1;2x_1+m)$, $B=(x_2;2x_2+m)$, diện tích bằng $|m(x_1-x_2)|/2$. Do đó $m^2(m^2+24)=25$, hay $(m^2-1)(m^2+25)=0$. Vậy $m=\\pm1$. Hạng tử tự do ở dòng đầu của lời giải PDF in nhầm dấu trước số $1$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Xác định vị trí hai cực trị theo dấu hoành độ và tung độ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.2",
+        "prompt": "Tìm $m$ để đồ thị $f(x)=x^3+2(m+1)x^2+(8m-3)x+8m-6$ có một điểm cực trị trong góc phần tư thứ hai và điểm cực trị còn lại trong góc phần tư thứ tư.",
+        "options": [],
+        "answer": "$m<3/8$.",
+        "solution": "Hai hoành độ cực trị phải trái dấu. Vì $f^{\\prime}(x)=3x^2+4(m+1)x+8m-3$, điều này tương đương $8m-3<0$. Khi đó gọi $u<0<v$ là hai nghiệm của đạo hàm, tương ứng là hoành độ cực đại và cực tiểu. Ta có $f(0)=8m-6<0$, nên $f(v)<0$. Mặt khác $f(-2)=0$, $f^{\\prime}(-2)=1>0$ và $-2<v$, vì thế $-2<u$. Hàm tăng từ $-2$ đến $u$, cho $f(u)>0$. Vậy điều kiện vừa cần vừa đủ."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tính giới hạn bằng biến đổi lượng giác và lôgarit",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.3",
+        "prompt": "Tính $\\displaystyle\\lim_{x\\to0}\\frac{\\log_{2018}(2-\\cos 2x)}{x^2}$.",
+        "options": [],
+        "answer": "$\\frac2{\\ln2018}$.",
+        "solution": "Dùng $2-\\cos 2x=1+2\\sin^2 x$. Biểu thức giới hạn bằng $\\frac2{\\ln2018}\\cdot\\frac{\\ln(1+2\\sin^2 x)}{2\\sin^2 x}\\cdot\\left(\\frac{\\sin x}x\\right)^2$. Hai thừa số sau tiến đến $1$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải phương trình lượng giác bằng công thức góc ba",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.1",
+        "prompt": "Giải phương trình $\\sin(5\\pi/4-3x)-16=-15\\sin(\\pi/4+x)$.",
+        "options": [],
+        "answer": "$x=\\pi/4+2k\\pi$, $k\\in\\mathbb Z$.",
+        "solution": "Đặt $t=x+\\pi/4$. Khi đó $\\sin(5\\pi/4-3x)=\\sin(2\\pi-3t)=-\\sin3t$. Với $s=\\sin t$, dùng $\\sin3t=3s-4s^3$ cho $s^3+3s-4=0$. Phân tích $(s-1)(s^2+s+4)=0$. Tam thức luôn dương, nên $\\sin t=1$ và $t=\\pi/2+2k\\pi$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm số có sáu chữ số thỏa hai điều kiện số dư",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2.2",
+        "prompt": "Chọn đều một số tự nhiên có sáu chữ số. Tính xác suất để số đó chia hết cho $13$ và tận cùng bằng $2$.",
+        "options": [],
+        "answer": "$\\frac{6923}{900000}$.",
+        "solution": "Mọi số thuận lợi có dạng $100022+130k$, vì $100022$ là số nhỏ nhất có sáu chữ số thỏa hai điều kiện và khoảng cách giữa hai số thuận lợi liên tiếp là $\\operatorname{lcm}(13,10)=130$. Điều kiện $0\\le k\\le(999999-100022)/130$ cho $k=0,\\ldots,6922$. Có $900000$ số trong không gian mẫu. Do đó xác suất bằng $6923/900000$."
+      }
+    ]
   }
 ]
