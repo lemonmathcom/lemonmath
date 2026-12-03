@@ -8461,5 +8461,147 @@
         "solution": "Đặt $T=a^2+b^2+c^2$. Theo Cauchy–Schwarz, $T\\ge(a+b+c)^2/3=3$. Với $a,b,c>0$, áp dụng dạng phân thức của bất đẳng thức cho các tử $a^4,b^4,c^4$ và các mẫu $a^2(b^2+1),b^2(c^2+1),c^2(a^2+1)$, được vế trái ít nhất bằng $T^2/(T+a^2b^2+b^2c^2+c^2a^2)$. Kết quả cũng đúng khi có biến bằng $0$ nhờ tính liên tục. Với ba số $a^2,b^2,c^2$, tổng tích từng cặp không vượt $T^2/3$. Vậy vế trái ít nhất bằng $3T/(T+3)\\ge3/2$. Dấu bằng đòi hỏi $T=3$, tức $a=b=c=1$."
       }
     ]
+  },
+  {
+    "ma": "qbhsgz",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2016-2017",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2016–2017",
+    "nguon": "Đề số 7 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu đề trang PDF 17 và lời giải trang 60–64. Thời lượng luyện tập gợi ý 180 phút. Câu 7.2, 7.4 và 7.6b được biên tập thành trả lời ngắn, đúng sai và trắc nghiệm. Lời giải câu 7.7 sửa dấu đạo hàm bị đảo trong bảng biến thiên kèm PDF.",
+    "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Kết hợp hệ thức Viète với diện tích tam giác tạo bởi hai giao điểm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "7.1",
+        "prompt": "Cho $m\\ne0$. Tìm $m$ để đường thẳng $y=3(x-m)$ cắt đồ thị $y=(3x-2m)/(mx+1)$ tại hai điểm phân biệt $A,B$ sao cho diện tích tam giác $OAB$ bằng $\\sqrt{21}/2$.",
+        "options": [],
+        "answer": "$m=\\pm1$.",
+        "solution": "Phương trình hoành độ giao điểm rút gọn thành $3x^2-3mx-1=0$ với $x\\ne-1/m$. Biệt thức $9m^2+12>0$, và thế $x=-1/m$ vào đa thức được $3/m^2+2>0$. Hai nghiệm $x_1,x_2$ thỏa $x_1+x_2=m$, $x_1x_2=-1/3$, nên $|x_1-x_2|=\\sqrt{m^2+4/3}$. Từ tọa độ $A,B$ trên đường thẳng, diện tích bằng $\\frac32|m|\\,|x_1-x_2|$. Bình phương điều kiện cho $3m^4+4m^2=7$. Đặt $t=m^2>0$, ta được $(t-1)(3t+7)=0$, nên $m=\\pm1$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng tính đơn ánh để tìm tổng nghiệm phương trình lôgarit",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "7.2",
+        "prompt": "Tính tổng các nghiệm thực của $\\log_{2017}\\!\\left(\\frac{x^2+x+3}{2x^2+4x+5}\\right)=x^2+3x+2$.",
+        "options": [],
+        "answer": "-3",
+        "solution": "Đặt $A=x^2+x+3$ và $B=2x^2+4x+5$. Cả hai đều dương trên $\\mathbb R$ và $B-A=x^2+3x+2$. Phương trình viết thành $F(A)=F(B)$ với $F(t)=\\log_{2017}t+t$ đồng biến trên $(0;+\\infty)$. Do đó $A=B$, tức $(x+1)(x+2)=0$. Hai nghiệm là $-1,-2$, có tổng $-3$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng AM–GM cho các tỉ số lôgarit tuần hoàn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "7.3",
+        "prompt": "Cho $a_1,\\ldots,a_{2017}\\in(1/4;1)$ và đặt $a_{2018}=a_1$. Chứng minh $\\sum_{i=1}^{2017}\\log_{a_i}(a_{i+1}-1/4)\\ge4034$.",
+        "options": [],
+        "answer": "Cận dưới là $4034$. Dấu bằng khi mọi $a_i=1/2$.",
+        "solution": "Từ $(a_{i+1}-1/2)^2\\ge0$, có $0<a_{i+1}-1/4\\le a_{i+1}^2$. Vì $0<a_i<1$, lôgarit cơ số $a_i$ nghịch biến, nên mỗi hạng ít nhất bằng $2\\log_{a_i}a_{i+1}$. Các số $\\log_{a_i}a_{i+1}=\\ln a_{i+1}/\\ln a_i$ đều dương và tích bằng $1$. Theo AM–GM, tổng các số này không dưới $2017$. Dấu bằng ở bước đầu buộc mọi $a_{i+1}=1/2$, và khi đó AM–GM cũng đạt dấu bằng."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/definite-integrals",
+        "skill": "So sánh hàm dưới dấu tích phân để chặn tích phân",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "7.4",
+        "prompt": "Cho $J=\\int_0^{1/\\sqrt2}\\frac{dx}{\\sqrt{1-x^{2017}}}$. Xét các mệnh đề sau.",
+        "options": [
+          "$x^{2017}\\le x^2$ với mọi $x\\in[0;1/\\sqrt2]$.",
+          "$J\\ge1/\\sqrt2$.",
+          "$\\int_0^{1/\\sqrt2}\\frac{dx}{\\sqrt{1-x^2}}=\\pi/2$.",
+          "$J\\le\\pi/4$."
+        ],
+        "answer": "TTFT",
+        "solution": "Với $0\\le x\\le1/\\sqrt2$, có $0\\le x^{2017}\\le x^2<1$, nên $1\\le(1-x^{2017})^{-1/2}\\le(1-x^2)^{-1/2}$. Tích phân cận dưới bằng $1/\\sqrt2$. Ở cận trên, đặt $x=\\sin u$ thì $u$ chạy từ $0$ đến $\\pi/4$, cho tích phân bằng $\\pi/4$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/definite-integrals",
+        "skill": "Khai thác đối xứng của sin và cos để rút gọn tích phân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "7.5",
+        "prompt": "Tính $I=\\int_0^{\\pi/2}\\ln\\!\\left[\\frac{(2017+\\cos x)^{2017+\\sin x}}{(2017+\\sin x)^{2017}}\\right]\\,dx$.",
+        "options": [],
+        "answer": "$2018\\ln2018-2017\\ln2017-1$.",
+        "solution": "Khai triển lôgarit cho hiệu $2017\\ln(2017+\\cos x)-2017\\ln(2017+\\sin x)$ cùng hạng $\\sin x\\ln(2017+\\cos x)$. Đổi biến $x\\mapsto\\pi/2-x$ cho thấy tích phân của hiệu bằng $0$. Ở hạng còn lại, đặt $u=2017+\\cos x$ được $\\int_{2017}^{2018}\\ln u\\,du=[u\\ln u-u]_{2017}^{2018}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Xác định thiết diện và tính diện tích bằng vectơ pháp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "7.6a",
+        "prompt": "Cho hình lập phương $ABCD.A^{\\prime}B^{\\prime}C^{\\prime}D^{\\prime}$ cạnh $a$. Lấy $M\\in AA^{\\prime}$ và $N\\in BB^{\\prime}$ sao cho $AM=3a/4$, $BN=a/2$. Mặt phẳng $(P)$ đi qua $M,N,C$. Gọi $Q=(P)\\cap DD^{\\prime}$. Xác định thiết diện và tính diện tích của nó.\n\n![Hình lập phương với thiết diện MNCQ và hai trung điểm E, F](/assets/img/dropbox/qb-2016-2017-thiet-dien.png)",
+        "options": [],
+        "answer": "Hình bình hành $MNCQ$, diện tích $a^2\\sqrt{21}/4$.",
+        "solution": "Đặt $A$ tại gốc tọa độ, lấy các trục theo $AB,AD,AA^{\\prime}$. Khi đó $M=(0;0;3a/4)$, $N=(a;0;a/2)$, $C=(a;a;0)$ và $(P)$ có phương trình $x+2y+4z=3a$. Trên $DD^{\\prime}$, ta tìm được $Q=(0;a;a/4)$. Bốn giao điểm với các cạnh của lập phương tạo thành $MNCQ$ vì phần chiếu xuống đáy phủ đúng hình vuông $ABCD$. Hai vectơ cạnh kề từ $M$ là $(a;0;-a/4)$ và $(0;a;-a/2)$, nên các cạnh đối song song và tích có hướng có độ dài $a^2\\sqrt{21}/4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/plane-equation",
+        "skill": "Tính khoảng cách từ đỉnh lập phương đến mặt phẳng thiết diện",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "7.6b",
+        "prompt": "Cho hình lập phương $ABCD.A^{\\prime}B^{\\prime}C^{\\prime}D^{\\prime}$ cạnh $a$. Lấy $M\\in AA^{\\prime}$ và $N\\in BB^{\\prime}$ sao cho $AM=3a/4$, $BN=a/2$. Mặt phẳng $(P)$ đi qua $M,N,C$. Tính khoảng cách từ $B^{\\prime}$ đến $(P)$.",
+        "options": [
+          "$a/\\sqrt{21}$",
+          "$2a/\\sqrt{21}$",
+          "$3a/\\sqrt{21}$",
+          "$2a/21$"
+        ],
+        "answer": "B",
+        "solution": "Chọn ba trục từ $A$ theo $AB,AD,AA^{\\prime}$. Khi đó $(P)\\colon x+2y+4z-3a=0$ và $B^{\\prime}=(a;0;a)$. Thế vào công thức khoảng cách điểm đến mặt phẳng được $|a+4a-3a|/\\sqrt{1+4+16}=2a/\\sqrt{21}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/sphere-equation",
+        "skill": "Dùng hai mặt phẳng trung trực để tìm tâm và bán kính mặt cầu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "7.6c",
+        "prompt": "Cho hình lập phương $ABCD.A^{\\prime}B^{\\prime}C^{\\prime}D^{\\prime}$ cạnh $a$. Gọi $E,F$ lần lượt là trung điểm của $B^{\\prime}C^{\\prime}$ và $C^{\\prime}D^{\\prime}$. Tính bán kính mặt cầu đi qua $A,C,E,F$.\n\n![Hình lập phương với thiết diện MNCQ và hai trung điểm E, F](/assets/img/dropbox/qb-2016-2017-thiet-dien.png)",
+        "options": [],
+        "answer": "$\\frac{a\\sqrt{41}}8$.",
+        "solution": "Chọn ba trục từ $A$ theo $AB,AD,AA^{\\prime}$. Điều kiện cách đều $A,C$ cho tâm $I$ có $x+y=a$. Điều kiện cách đều $E=(a;a/2;a)$ và $F=(a/2;a;a)$ cho $x=y$. Do đó $I=(a/2;a/2;z)$. Từ $IA^2=IE^2$ ta có $a^2/2+z^2=a^2/4+(a-z)^2$, suy ra $z=3a/8$ và $IA=a\\sqrt{41}/8$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/max-min-values",
+        "skill": "Chặn biểu thức bằng tổng ba biến rồi khảo sát đạo hàm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "7.7",
+        "prompt": "Với $a,b,c>0$, tìm giá trị lớn nhất của $T=\\frac4{\\sqrt{a^2+b^2+c^2+4}}-\\frac9{(a+b)\\sqrt{(a+2c)(b+2c)}}$.",
+        "options": [],
+        "answer": "$\\frac58$, đạt khi $a=b=c=2$.",
+        "solution": "Đặt $t=a+b+c$. Cauchy–Schwarz cho $\\sqrt{a^2+b^2+c^2+4}\\ge(t+2)/2$. Theo AM–GM, $\\sqrt{(a+2c)(b+2c)}\\le(a+b+4c)/2$. Đặt $s=a+b$ thì $s(s+4c)\\le(2t)^2/3$ vì $4t^2-3s(s+4c)=(s-2c)^2$. Suy ra mẫu của phân thức thứ hai không vượt $2t^2/3$. Do đó $T\\le F(t)=8/(t+2)-27/(2t^2)$. Dấu của $F^{\\prime}(t)$ là dấu của $27(t+2)^2-8t^3=(6-t)(8t^2+21t+18)$. Vậy $F$ tăng trên $(0;6)$ rồi giảm trên $(6;+\\infty)$, đạt $F(6)=5/8$. Cả hai bước chặn đều đạt dấu bằng tại $a=b=c=2$."
+      }
+    ]
   }
 ]
