@@ -12,12 +12,11 @@ Chủ dự án duyệt 26/11/2026. Mục tiêu: web không còn bị giới hạ
 | Đổi nameserver ở Nhân Hòa → `kristina.ns.cloudflare.com`, `zahir.ns.cloudflare.com` | chủ dự án | ✅ 26/11/2026, vùng active |
 | Thêm thẻ thanh toán, bật R2 | chủ dự án | ✅ |
 | Bổ sung quyền token (R2 Write, Zone Read, DNS Write, Workers Routes Write) | chủ dự án | ✅ 26/11/2026 |
-| Bước `r2`: bucket `lemonmath-tailieu` (APAC) + `tai-lieu.lemonmath.com` | Claude | ✅ 26/11/2026 (bucket còn trống) |
+| Kho tài liệu công khai `tai-lieu.lemonmath.com` | Dự án | Bucket phục vụ tên miền là `lemonmath-assets`, đã đối chiếu với tệp đang tải được ngày 04/12/2026 |
 | Bước `ten-mien`: lemonmath.com → `lemonmath-site`, www → `lemonmath-www` (301 về lemonmath.com) | Claude | ✅ 26/11/2026 23:3x |
 | Kiểm tra lại (1/12/2026): lemonmath.com 200 qua Cloudflare, www 301, bản ghi email còn đủ | Claude | ✅ |
 | Thư thử tới support@lemonmath.com (ImprovMX) | chủ dự án | chờ |
 | `"hosting": { "pages": false }`: GitHub Pages chỉ còn là bản dự phòng, không chặn lượt đăng, bỏ cầu chì 1 GB | Claude | ✅ 1/12/2026 |
-| Bucket `lemonmath-assets` (có sẵn trong tài khoản, không dùng) | chủ dự án | để nguyên hoặc xoá tuỳ ý |
 
 ## Bản ghi DNS phải giữ nguyên (đọc ngày 26/11/2026)
 
@@ -48,12 +47,12 @@ Xem kết quả: `gh run view --log` (tìm các dòng "==").
 
 ## Tài liệu tải về (R2)
 
-- Bucket `lemonmath-tailieu` (vùng APAC), địa chỉ công khai `https://tai-lieu.lemonmath.com/<đường dẫn file>`.
+- Bucket `lemonmath-assets` phục vụ địa chỉ công khai `https://tai-lieu.lemonmath.com/<đường dẫn file>` và lưu hình minh họa cho API phiếu bài tập.
 - Chỉ đưa lên tài liệu do Lemonmath làm hoặc được phép đăng (quy định kho TaiLieuToan trong CLAUDE.md: kho là nguyên
   liệu, không đăng lại nguyên file).
 - Tải lên từ máy chủ dự án: `tools/r2/TAI-LEN-R2.bat` (rclone, đồng bộ thư mục `Dropbox\Lemonmath.com\tai-lieu-r2`
   lên bucket; lần đầu hỏi Access Key ID/Secret của R2 token, tạo ở R2 → Manage API tokens → quyền Object Read & Write,
-  chỉ bucket lemonmath-tailieu).
+  giới hạn quyền vào bucket `lemonmath-assets`).
 - Không đưa PDF, zip, video vào repo git.
 - Chi phí: 10 GB đầu miễn phí, phần vượt 0,015 USD/GB/tháng, tải xuống không mất phí.
 

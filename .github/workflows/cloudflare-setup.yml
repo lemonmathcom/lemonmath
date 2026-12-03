@@ -32,7 +32,7 @@ env:
   ZONE: lemonmath.com
   SITE_WORKER: lemonmath-site
   WWW_WORKER: lemonmath-www
-  BUCKET: lemonmath-tailieu
+BUCKET: lemonmath-assets
   DOCS_HOST: tai-lieu.lemonmath.com
 
 jobs:

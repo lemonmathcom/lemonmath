@@ -1,7 +1,7 @@
 ﻿# Lemonmath - tai tai lieu len R2 (https://tai-lieu.lemonmath.com/...). Chi TAI LEN (rclone copy):
 # khong xoa file nao tren may, khong xoa file nao tren R2. Xem giao-viec/CLOUDFLARE.md.
 $ErrorActionPreference = 'Stop'
-$bucket = 'lemonmath-tailieu'
+$bucket = 'lemonmath-assets'
 $src = Join-Path $env:USERPROFILE 'Dropbox\Lemonmath.com\tai-lieu-r2'
 if (-not (Test-Path -LiteralPath $src)) {
   $src = Read-Host 'Thu muc chua tai lieu can dua len (vi du D:\tai-lieu-r2)'
