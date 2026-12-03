@@ -8384,5 +8384,82 @@
         "solution": "Ta có $v(t)=3(t-1)(t-3)$ và $a(t)=6(t-2)$. Thế các thời điểm được $v(2)=-3$, $v(4)=9$, $a(4)=12$. Vật đổi chiều tại $1$ và $3$, nơi $v=0$. Các vị trí $s(0),s(1),s(3),s(5)$ lần lượt là $0,4,0,20$. Cộng các độ dài $4+4+20$ được $28$ m. Ngoài các điểm $v=0$ hoặc $a=0$, tốc độ tăng khi $v,a$ cùng dấu và giảm khi trái dấu. Bảng dấu tại các mốc $1,2,3$ cho các khoảng trong đáp án."
       }
     ]
+  },
+  {
+    "ma": "qbhsgy",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "tuyen-chon-hoc-sinh-gioi-toan-12-quang-binh-2017-2018",
+    "tieu_de": "Tuyển chọn đề học sinh giỏi Toán 12 Quảng Bình 2017–2018",
+    "nguon": "Đề số 6 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu đề trang PDF 16 và lời giải trang 56–59. Thời lượng luyện tập gợi ý 180 phút. Đã sửa cận khoảng cách ở câu 6.1 thành căn bậc hai của 2. Hai ý câu 6.5 đã có trong Ngân hàng câu hỏi.",
+    "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tối ưu khoảng cách từ tâm hyperbol đến tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "6.1",
+        "prompt": "Viết phương trình tiếp tuyến của đồ thị $y=x/(x-1)$ sao cho khoảng cách từ tâm đối xứng đến tiếp tuyến lớn nhất.",
+        "options": [],
+        "answer": "$y=-x$ và $y=-x+4$. Khoảng cách lớn nhất là $\\sqrt2$.",
+        "solution": "Tâm đối xứng là $I=(1;1)$. Tiếp tuyến tại hoành độ $u\\ne1$ có phương trình $x+(u-1)^2y-u^2=0$. Khoảng cách từ $I$ đến tiếp tuyến là $2|u-1|/\\sqrt{1+(u-1)^4}=2/\\sqrt{(u-1)^2+(u-1)^{-2}}$. Mẫu không nhỏ hơn $\\sqrt2$, với dấu bằng khi $(u-1)^2=1$. Thế $u=0$ hoặc $2$ vào phương trình cho hai tiếp tuyến."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng hàm đồng biến và hoàn thành bình phương để tối ưu biểu thức hai biến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "6.2",
+        "prompt": "Cho $x,y>0$ thỏa $x^3+x+\\log_2(x/y)=8y^3+2y+1$. Tìm giá trị nhỏ nhất của $P=-x^3+x^2+4y^4+y^2-2xy^2+2xy+4$.",
+        "options": [],
+        "answer": "4",
+        "solution": "Viết lại điều kiện thành $F(x)=F(2y)$ với $F(t)=t^3+t+\\log_2t$. Hàm $F$ tăng nghiêm ngặt trên $(0;+\\infty)$ nên $x=2y$. Thay vào $P$ được $4y^4-12y^3+9y^2+4=y^2(2y-3)^2+4\\ge4$. Dấu bằng đạt tại $y=3/2$, $x=3$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/definite-integrals",
+        "skill": "Dùng tích phân từng phần để lập hệ thức truy hồi",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "6.3",
+        "prompt": "Cho $I_n=\\int_1^e(\\ln x)^n\\,dx$ với số nguyên $n\\ge1$. Chứng minh $I_{n+1}=e-(n+1)I_n$.",
+        "options": [],
+        "answer": "$I_{n+1}=e-(n+1)I_n$.",
+        "solution": "Tích phân từng phần với $u=(\\ln x)^{n+1}$, $dv=dx$ cho $I_{n+1}=[x(\\ln x)^{n+1}]_1^e-(n+1)\\int_1^e(\\ln x)^n\\,dx$. Số hạng biên là $e$ vì $\\ln e=1$ và $\\ln 1=0$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/definite-integrals",
+        "skill": "Khai thác tính đối xứng của cận để tính tích phân lôgarit",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "6.4",
+        "prompt": "Tính $I=\\int_0^{\\pi/4}\\ln(1+\\tan x)\\,dx$.",
+        "options": [],
+        "answer": "$\\frac{\\pi}{8}\\ln 2$.",
+        "solution": "Đổi biến $x=\\pi/4-t$. Theo công thức tang của hiệu hai góc, $1+\\tan(\\pi/4-t)=2/(1+\\tan t)$. Do đó $I=\\int_0^{\\pi/4}[\\ln2-\\ln(1+\\tan t)]\\,dt=(\\pi/4)\\ln2-I$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dùng bất đẳng thức Cauchy–Schwarz hai lần để tìm cận dưới",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "6.6",
+        "prompt": "Cho $a,b,c\\ge0$ và $a+b+c=3$. Chứng minh $\\frac{a^2}{b^2+1}+\\frac{b^2}{c^2+1}+\\frac{c^2}{a^2+1}\\ge\\frac32$.",
+        "options": [],
+        "answer": "Bất đẳng thức đúng, với dấu bằng khi $a=b=c=1$.",
+        "solution": "Đặt $T=a^2+b^2+c^2$. Theo Cauchy–Schwarz, $T\\ge(a+b+c)^2/3=3$. Với $a,b,c>0$, áp dụng dạng phân thức của bất đẳng thức cho các tử $a^4,b^4,c^4$ và các mẫu $a^2(b^2+1),b^2(c^2+1),c^2(a^2+1)$, được vế trái ít nhất bằng $T^2/(T+a^2b^2+b^2c^2+c^2a^2)$. Kết quả cũng đúng khi có biến bằng $0$ nhờ tính liên tục. Với ba số $a^2,b^2,c^2$, tổng tích từng cặp không vượt $T^2/3$. Vậy vế trái ít nhất bằng $3T/(T+3)\\ge3/2$. Dấu bằng đòi hỏi $T=3$, tức $a=b=c=1$."
+      }
+    ]
   }
 ]
