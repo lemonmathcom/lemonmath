@@ -360,6 +360,11 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .ws-study-answer { margin-top: 10px; }
 .ws-study-answer summary { cursor: pointer; font-weight: 700; }
 .ws-study-answer > div { padding: 8px 0; }
+.ws-study-result { margin: 0 0 16px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface2); }
+.ws-study-result > p { margin: 0; }
+.ws-study-mark { display: inline-block; margin-inline-start: .4em; padding: .1em .55em; border: 1px solid currentColor; border-radius: 6px; font-size: .85em; font-weight: 800; }
+.ws-study-mark[data-result="correct"] { color: var(--lvl-ink); }
+.ws-study-submit { margin-top: 12px; }
 .lp-page .ws-h { margin-bottom: 6px; }
 .lp-page .ws-info { display: flex; gap: 6mm; margin: 2mm 0 3mm; font-size: 11pt; }
 .lp-page .ws-info span { display: flex; flex: 1; align-items: flex-end; gap: 2mm; white-space: nowrap; }

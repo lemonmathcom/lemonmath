@@ -325,6 +325,7 @@ function wsUI(root, B) {
             var answer = B.answerOf(it, order, W);
             kp.rows.push({ n: qi + 1, a: answer, e: it.e, v: B.lvOf(it), wide: k !== 'mc' });
             part.questions.push({ kind: k, body: it.q, answer: answer, solution: it.e,
+              key: k === 'mc' ? answer : k === 'tf' ? it.k : '',
               options: order ? order.map(function (i) { return it.o[i]; }) : it.o,
               source: it.nh && !it.m ? g.src[it.s] : '' });
           });

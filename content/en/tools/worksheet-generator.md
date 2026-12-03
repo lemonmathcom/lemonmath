@@ -7,6 +7,8 @@ description: Printable maths worksheets with answers and explanations: questions
 
 Students and teachers can make a worksheet without an account. Once the questions are ready, press **Do this worksheet online** to work through them and check the answers. Press **Copy worksheet link** to send the same set to a friend. Answers you enter stay in the current browser session.
 
+For worksheets with multiple-choice or true-or-false questions, press **Submit** to get a score out of 10, see how you did on each question and open any worked solutions. Each of these questions is worth the same. To get a true-or-false question right, answer every statement correctly. Check short and written answers against the answer key.
+
 The worksheet takes its questions from one of two places, chosen under **Take the questions from**:
 
 - **Question bank**: questions with answers and explanations from Lemonmath's lessons and question bank, the same source as the test builder.
@@ -32,5 +34,3 @@ Your last settings are kept on this device.
 Questions from the bank all come with their answer and explanation, and a level following Vietnam's 2018 curriculum; the answer page says which test or document each one comes from, with the school and author names kept.
 
 In generated practice, every answer is worked out with exact arithmetic (fractions and decimals are exact to the last digit, never rounded), so there are no broken questions or wrong answers. There is never a division by $0$, whole-number divisions always come out exactly, whole-number subtractions never go below zero, and quadratic equations at the easy and medium levels always have nice solutions. Questions on one sheet are all different when the range allows; if the range is too narrow (say 60 times-table questions), the page tells you how many repeat. In grades 11 and 12, the solution of a logarithmic equation always meets its condition, and the working for a maximum or minimum always compares the turning points inside the interval with both ends.
-
-To get an automatic score after you submit, use **Math Practice**.
