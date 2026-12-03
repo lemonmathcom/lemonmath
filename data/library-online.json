@@ -10033,5 +10033,81 @@
       }
     ],
     "phut": 180
+  },
+  {
+    "ma": "msixbk",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "cong-tru-trong-pham-vi-6-qua-tranh",
+    "tieu_de": "Phiếu Toán 1 · Cộng, trừ trong phạm vi 6 qua tranh",
+    "nguon": "Biên tập từ My Six Book của Jane Belk Moncure, Scholastic. Đối chiếu trang PDF 7–10, 15–16, 19 và 21–23. Bài đếm cú được chuyển thành câu đúng sai.",
+    "sourcePath": "Tiểu học/Book 06.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g1/addition-within-10",
+        "skill": "Gộp hai nhóm rồi kiểm tra chia đủ",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 7–10",
+        "prompt": "Có 3 chú sóc trên gốc cây và 3 chú dưới cây. Bạn nhỏ tìm được 4 hạt trên mặt đất và 2 hạt dưới khúc gỗ. Viết hai phép tính để kiểm tra xem mỗi chú sóc có thể nhận 1 hạt hay không.",
+        "options": [],
+        "answer": "Đủ cho mỗi chú sóc một hạt.",
+        "solution": "Có $3+3=6$ chú sóc và $4+2=6$ hạt. Hai số bằng nhau nên đủ cho mỗi chú sóc một hạt."
+      },
+      {
+        "type": "mc",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Tìm số con nhảy đi",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 15–16",
+        "prompt": "Có 6 con cóc trên bãi cỏ. Trong tranh, một con ở lại bên phải, các con còn lại nhảy về phía tảng đá. Hỏi có bao nhiêu con nhảy về phía tảng đá?\n\n![Đàn cóc bên tảng đá và con cóc ở lại](/assets/img/dropbox/book06-coc.png)",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "C",
+        "solution": "Có $6-1=5$ con nhảy về phía tảng đá."
+      },
+      {
+        "type": "sa",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Tính số chân nhiều hơn",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 19",
+        "prompt": "Một con châu chấu có 6 chân, còn bạn nhỏ có 2 chân. Châu chấu có nhiều hơn bạn nhỏ bao nhiêu chân?",
+        "options": [],
+        "answer": "4",
+        "solution": "Lấy $6-2=4$. Châu chấu có nhiều hơn bạn nhỏ 4 chân."
+      },
+      {
+        "type": "tf",
+        "lesson": "g1/addition-within-10",
+        "skill": "Đếm và so sánh hai nhóm trong tranh",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "trang 21–23",
+        "prompt": "Quan sát những con cú trên cành và trong hốc cây. Xét các nhận định sau.\n\n![Các con cú trên cành và trong hốc cây](/assets/img/dropbox/book06-cu.png)",
+        "options": [
+          "Có 4 con cú trong hốc cây.",
+          "Trên cành có 3 con cú.",
+          "Cả hai nhóm có tất cả 6 con cú.",
+          "Trên cành có nhiều cú hơn trong hốc."
+        ],
+        "answer": "TFTF",
+        "solution": "Có 2 con cú trên cành và 4 con trong hốc. Tổng cộng $2+4=6$ con và trong hốc nhiều hơn trên cành $4-2=2$ con."
+      }
+    ]
   }
 ]
