@@ -349,6 +349,17 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .ws-seed { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .tl-page .ws-seed input { width: 9em; }
 .ws-view { min-width: 0; }
+.ws-wrap.ws-full { grid-template-columns: minmax(0, 1fr); }
+.ws-full .ws-view { width: 100%; max-width: 920px; margin-inline: auto; }
+.ws-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.ws-actions:not(:has(> :not([hidden]))) { display: none; }
+.ws-share-link, .ws-version-picker { margin: 0 0 12px; }
+.ws-study-question { border-top: 1px solid var(--line); padding: 14px 0; }
+.ws-study-question > p:first-child { margin-top: 0; }
+.ws-study-question textarea { width: 100%; font: inherit; }
+.ws-study-answer { margin-top: 10px; }
+.ws-study-answer summary { cursor: pointer; font-weight: 700; }
+.ws-study-answer > div { padding: 8px 0; }
 .lp-page .ws-h { margin-bottom: 6px; }
 .lp-page .ws-info { display: flex; gap: 6mm; margin: 2mm 0 3mm; font-size: 11pt; }
 .lp-page .ws-info span { display: flex; flex: 1; align-items: flex-end; gap: 2mm; white-space: nowrap; }

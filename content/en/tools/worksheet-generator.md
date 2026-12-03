@@ -5,6 +5,8 @@ description: Printable maths worksheets with answers and explanations: questions
 
 ## How to use it
 
+Students and teachers can make a worksheet without an account. Once the questions are ready, press **Do this worksheet online** to work through them and check the answers. Press **Copy worksheet link** to send the same set to a friend. Answers you enter stay in the current browser session.
+
 The worksheet takes its questions from one of two places, chosen under **Take the questions from**:
 
 - **Question bank**: questions with answers and explanations from Lemonmath's lessons and question bank, the same source as the test builder.
@@ -31,4 +33,4 @@ Questions from the bank all come with their answer and explanation, and a level 
 
 In generated practice, every answer is worked out with exact arithmetic (fractions and decimals are exact to the last digit, never rounded), so there are no broken questions or wrong answers. There is never a division by $0$, whole-number divisions always come out exactly, whole-number subtractions never go below zero, and quadratic equations at the easy and medium levels always have nice solutions. Questions on one sheet are all different when the range allows; if the range is too narrow (say 60 times-table questions), the page tells you how many repeat. In grades 11 and 12, the solution of a logarithmic equation always meets its condition, and the working for a maximum or minimum always compares the turning points inside the interval with both ends.
 
-For practice on screen with every answer marked, use **Math Practice**: it shares the same question generator.
+To get an automatic score after you submit, use **Math Practice**.

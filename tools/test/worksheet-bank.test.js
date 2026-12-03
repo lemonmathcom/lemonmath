@@ -4,6 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const W = require('../../assets/tools/worksheet-generator.js');
 const E = require('../../assets/tools/exgen.js');
+const U = require('../../assets/tools/worksheet-use.js');
 
 const base = {
   name: 'Lớp 7',
@@ -69,4 +70,31 @@ test('answers, also after the options were shuffled', () => {
   assert.equal(W.answerOf({ y: 'tf', k: 'TFFT' }, null, T), 'a) Đúng; b) Sai; c) Sai; d) Đúng');
   assert.equal(W.answerOf({ y: 'sa', k: '<3' }, null, T), '&lt;3');
   assert.equal(W.answerOf({ y: 'tl', a: '<p>x</p>' }, null, T), '<p>x</p>');
+});
+
+test('a shared worksheet carries the selected questions independently of bank positions', () => {
+  const items = W.merge(base, nh).items;
+  const selected = [items[3], items[0], items[5]];
+  const opts = { src: 'bank', bg: 'g7', title: 'Ôn tập lớp 7', seed: 42, space: 0, info: true, key: false, versions: 3, expl: true };
+  const ids = selected.map(U.questionId);
+  const signature = U.fingerprint(selected.map((it) => it.q));
+  const shared = U.readHash(U.makeHash(opts, { ids, signature }), E);
+  assert.deepEqual(shared, { ...opts, ids, sig: signature });
+
+  const revised = items.slice().reverse().map((it, i) => ({ ...it, l: i, ref: 'n4.' + i }));
+  const byId = new Map(revised.map((it) => [U.questionId(it), it]));
+  assert.deepEqual(shared.ids.map((id) => byId.get(id).q), selected.map((it) => it.q));
+  assert.notEqual(U.questionId(selected[0]), U.questionId({ ...selected[0], k: 'B' }));
+});
+
+test('a generated worksheet link accepts only its versioned settings', () => {
+  const opts = { src: 'gen', seed: 42, title: 'Phiếu phân số', space: 1, info: false, key: true, versions: 2,
+    grade: 5, topic: 'frac', kind: 'mix', level: 3, count: 60, max: 20, cols: 4, nice: false, lang: 'vi' };
+  const sheet = { signature: U.fingerprint(['questions']), answers: ['a learner’s own answer'] };
+  const roundTrip = (config) => U.readHash(U.makeHash(config, sheet), E);
+  assert.deepEqual(roundTrip(opts), { ...opts, sig: sheet.signature });
+  assert.throws(() => roundTrip({ ...opts, topic: 'unknown' }));
+  assert.throws(() => roundTrip({ ...opts, count: 61 }));
+  assert.throws(() => U.readHash('#worksheet=%', E));
+  assert.equal(U.readHash('#settings', E), null);
 });

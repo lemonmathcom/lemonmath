@@ -458,10 +458,12 @@ function shell(o) {
   // The top menu is grouped by what people want to do, each group with a plain name (owner's request, 01/12/2026: no "More",
   // and the maths tools must be easy to find): Grades · Exams · Practice ▾ · Resources ▾ · Tools · Parents · Teachers.
   // The drawer (phones, tablets) lists the same groups with small headings.
-  const practiceTool = TOOLS && TOOLS.live.filter((t) => t.id === 'math-practice')[0];
+  const practiceTool = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
+  const worksheetTool = TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator');
   const D = T.navDesc;
   const item = (dir, text, desc, hash) => '<a href="' + relDir(d, dir) + (hash || '') + '"><b>' + esc(text) + '</b><small>' + esc(desc) + '</small></a>';
-  const practiceItems = [item(journeyDir(lang), T.jrNav, D.journey), practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '', item(arenaDir(lang), T.arNav, D.arena),
+  const practiceItems = [item(journeyDir(lang), T.jrNav, D.journey), practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '',
+    worksheetTool ? item(toolDir(lang, worksheetTool), worksheetTool.name[lang], D.worksheet) : '', item(arenaDir(lang), T.arNav, D.arena),
     API_URL ? item(groupsDir(lang), T.grNav, D.groups) : '', item(questionBankDir(lang), questionBankText[lang].title, D.bank)].filter(Boolean);
   const resourceItems = [item(libraryDir(lang), libraryText[lang].nav, D.library), item(formulasDir(lang), T.fcTitle, D.formulas), item(paperDir(lang), T.paper, D.paper), item(offlineDir(lang), T.offlineNav, D.offline)];
   const group = (label, items, right) => '<details class="nav-more"><summary>' + esc(label) + '</summary><div class="nav-pop' + (right ? ' nav-pop-r' : '') + '">' + items.join('') + '</div></details>';
@@ -470,7 +472,8 @@ function shell(o) {
     (TOOLS ? NL(toolsDir(lang), T.tlTop) : '') + NL(parentsDir(lang), T.parents) + group(T.teachMenuH, teach.map((x) => item(x.dir, x.name, x.desc, x.hash)), true);   // "About" stays in the footer
   const sideHead = (text) => '<p class="side-h">' + esc(text) + '</p>';
   const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') +
-    sideHead(T.navPractice) + NL(journeyDir(lang), T.jrNav) + (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) : '') + questionBankLink +
+    sideHead(T.navPractice) + NL(journeyDir(lang), T.jrNav) + (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') +
+    (worksheetTool ? NL(toolDir(lang, worksheetTool), worksheetTool.name[lang]) : '') + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) : '') + questionBankLink +
     sideHead(T.navResources) + libraryLink + NL(formulasDir(lang), T.fcTitle) + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
     sideHead(T.navFor) + NL(parentsDir(lang), T.parents) + teach.map((x) => x.k === 'home' ? NL(x.dir, x.name) : '<a class="side-sub" href="' + relDir(d, x.dir) + x.hash + '">' + esc(x.name) + '</a>').join('');
   // the drawer (phones, tablets held upright): the main menu first, then the lessons of this grade

@@ -536,7 +536,7 @@
     },
     {
       "id": "worksheet-generator",
-      "cat": "teach",
+      "cat": "practice",
       "icon": "🧾",
       "status": "live",
       "name": {
@@ -544,8 +544,8 @@
         "vi": "Tạo phiếu bài tập"
       },
       "short": {
-        "en": "Printable maths worksheets with answer keys: questions from the question bank by grade, chapter and lesson, or generated practice; several versions; PDF or print.",
-        "vi": "Phiếu bài tập in được, kèm đáp án: lấy câu từ ngân hàng câu hỏi theo lớp, chương, bài, hoặc bài tự sinh; nhiều mã đề; tải PDF hoặc in."
+        "en": "Make a maths worksheet from the question bank or generated practice. Do it online, send the link to a friend, or download a PDF.",
+        "vi": "Tạo phiếu Toán từ ngân hàng câu hỏi hoặc bài tự sinh. Làm trực tuyến, gửi liên kết cho bạn bè hoặc tải PDF."
       },
       "added": "2026-12-01",
       "slug": {
@@ -617,7 +617,8 @@
       "deps": [
         "assets/katex/katex.min.js",
         "assets/paper.js",
-        "assets/tools/exgen.js"
+        "assets/tools/exgen.js",
+        "assets/tools/worksheet-use.js"
       ]
     },
     {

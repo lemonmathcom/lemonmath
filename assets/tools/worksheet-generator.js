@@ -13,7 +13,7 @@
 (function (root, factory) {
   var api = factory();
   if (typeof module === 'object' && module.exports) { module.exports = api; return; }
-  if (root.LMT && root.EXG) wsUI(root, api);
+  if (root.LMT && root.EXG && root.LMWorksheetUse) wsUI(root, api);
 })(typeof window !== 'undefined' ? window : globalThis, function () {
   'use strict';
   var LV = ['NB', 'TH', 'VD', 'VDC'], KINDS = ['mc', 'tf', 'sa', 'tl'];
@@ -86,7 +86,7 @@
 
 function wsUI(root, B) {
   'use strict';
-  var L = root.LMT, d = root.document, E = root.EXG;
+  var L = root.LMT, d = root.document, E = root.EXG, U = root.LMWorksheetUse;
   L.tool('worksheet-generator', function (app, ctx) {
     var vi = ctx.vi, esc = L.esc, store = ctx.store, bankUrl = app.getAttribute('data-bank') || '';
     var S = vi ? {
@@ -100,7 +100,10 @@ function wsUI(root, B) {
       lvN: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao' }, have: function (n) { return '(có ' + n + ')'; },
       kinds: { mc: 'Trắc nghiệm nhiều lựa chọn', tf: 'Trắc nghiệm đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' }, expl: 'Đáp án kèm lời giải', loading: 'Đang tải ngân hàng câu hỏi…', loadErr: 'Chưa tải được ngân hàng câu hỏi. Kiểm tra mạng rồi tải lại trang.',
       needLesson: 'Chọn lớp, rồi tích ít nhất một bài ở cây chương, bài.', needCount: 'Hãy nhập số câu cho ít nhất một dạng.', short: function (k, w, h) { return k + ': chỉ có ' + h + ' câu trong các bài đã chọn (cần ' + w + ').'; },
-      empty: 'Phiếu sẽ hiện ở đây, đúng như khi in: chọn lớp, chọn bài ở bên trái là có ngay.'
+      empty: 'Chọn lớp và bài để tạo phiếu.', study: 'Làm phiếu trực tuyến', share: 'Sao chép liên kết phiếu',
+      link: 'Liên kết để gửi cho bạn bè', copied: 'Đã sao chép liên kết phiếu.', copyHelp: 'Hãy sao chép liên kết trong ô bên dưới.',
+      edit: 'Về phần tạo phiếu', print: 'Xem bản in', newSheet: 'Tạo phiếu mới',
+      badLink: 'Không mở được phiếu. Hãy kiểm tra lại liên kết.', missing: 'Bộ câu trong liên kết này đã thay đổi. Hãy xin bạn gửi lại phiếu.'
     } : {
       grade: 'Grade', all: 'All grades', topic: 'Topic', kind: 'Question type', level: 'Level', levels: ['Easy', 'Medium', 'Hard'], count: 'Questions', range: 'Numbers up to', cols: 'Columns', space: 'Working space',
       spaces: ['None', 'A little', 'Some', 'Lots'], nice: 'Only nice answers (whole numbers, terminating decimals)', key: 'Add an answer page', lang: 'Worksheet language', title: 'Title', info: 'Name, class and date line',
@@ -112,7 +115,10 @@ function wsUI(root, B) {
       lvN: { NB: 'Recall', TH: 'Understanding', VD: 'Application', VDC: 'Advanced application' }, have: function (n) { return '(' + n + ' available)'; },
       kinds: { mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written answer' }, expl: 'Answers with explanations', loading: 'Loading the question bank…', loadErr: 'The question bank could not load. Check the connection and reload the page.',
       needLesson: 'Choose a grade, then tick at least one lesson in the chapter tree.', needCount: 'Type how many questions of at least one kind.', short: function (k, w, h) { return k + ': only ' + h + ' in the chosen lessons (you asked for ' + w + ').'; },
-      empty: 'The worksheet appears here, exactly as it prints: choose a grade and some lessons on the left.'
+      empty: 'Choose a grade and some lessons to make a worksheet.', study: 'Do this worksheet online', share: 'Copy worksheet link',
+      link: 'Link to send to friends', copied: 'Worksheet link copied.', copyHelp: 'Copy the link from the field below.',
+      edit: 'Back to worksheet settings', print: 'See printable version', newSheet: 'Make a new worksheet',
+      badLink: 'Could not open the worksheet. Check the link and try again.', missing: 'The questions in this link have changed. Ask your friend to send the worksheet again.'
     };
     var P = {
       vi: { name: 'Họ và tên', cls: 'Lớp', date: 'Ngày', key: 'Đáp án', levels: ['Dễ', 'Vừa', 'Khó'], ver: 'Mã đề', part: 'Phần', q: 'Câu', T: 'Đúng', F: 'Sai', ans: 'Đáp số', keyOf: 'Đáp án mã đề', from: 'Bài học', fromNh: 'Câu hỏi trích từ', mx: 'Mức độ',
@@ -122,8 +128,10 @@ function wsUI(root, B) {
     };
     var ROMAN = ['I', 'II', 'III', 'IV'];
     var RANGES = [10, 20, 50, 100, 1000, 10000, 100000];
+    var initialHash = root.location.hash, shared = null, invalid = false;
+    try { shared = U.readHash(initialHash, E); } catch (e) { invalid = true; }
     var o = Object.assign({ src: bankUrl ? 'bank' : 'gen', grade: 0, topic: 'add', kind: 'mix', level: 1, count: 20, max: 20, cols: 3, space: 0, nice: true, key: true, lang: vi ? 'vi' : 'en', title: '', info: true, versions: 1, seed: 0,
-      bg: '', ls: [], n: { mc: 10, tf: 0, sa: 0, tl: 0 }, lv: B.LV.slice(), expl: false }, store.get('opts', {}) || {});
+      bg: '', ls: [], n: { mc: 10, tf: 0, sa: 0, tl: 0 }, lv: B.LV.slice(), expl: false }, store.get('opts', {}) || {}, shared || {});
     if (!bankUrl) o.src = 'gen';
     if (!o.seed) o.seed = 1000 + L.randInt(900000);
     if (!o.n || typeof o.n !== 'object') o.n = { mc: 10, tf: 0, sa: 0, tl: 0 };
@@ -154,7 +162,15 @@ function wsUI(root, B) {
       '<label class="tl-check ws-bank"><input type="checkbox" id="ws-expl"' + (o.expl ? ' checked' : '') + '> ' + esc(S.expl) + '</label><label class="tl-check ws-gen"><input type="checkbox" id="ws-nice"' + (o.nice ? ' checked' : '') + '> ' + esc(S.nice) + '</label></div>' +
       '<div class="ws-f ws-wide"><span>' + esc(S.seed) + '</span><span class="ws-seed"><input type="number" id="ws-seed" min="1" max="999999999" value="' + o.seed + '"><button type="button" class="btn btn-outline btn-sm" id="ws-again">' + esc(S.again) + '</button></span><small class="tl-help">' + esc(S.seedHelp) + '</small></div>' +
       '</div><p class="tl-msg" id="ws-msg" role="status"></p></form>' +
-      '<section class="ws-view" aria-label="' + esc(S.preview) + '"><div id="ws-paper"></div></section></div>';
+      '<section class="ws-view" aria-label="' + esc(S.preview) + '">' +
+      '<div class="ws-actions"><button type="button" class="btn" id="ws-study-button" hidden>' + esc(S.study) + '</button>' +
+      '<button type="button" class="btn btn-outline" id="ws-print-button" hidden>' + esc(S.print) + '</button>' +
+      '<button type="button" class="btn btn-outline" id="ws-share" hidden>' + esc(S.share) + '</button>' +
+      '<button type="button" class="btn btn-outline" id="ws-edit" hidden>' + esc(S.edit) + '</button>' +
+      '<a class="btn btn-outline" id="ws-new" hidden>' + esc(S.newSheet) + '</a></div>' +
+      '<p class="tl-msg" id="ws-share-msg" role="status" hidden></p>' +
+      '<label class="ws-f ws-share-link" id="ws-link-field" hidden>' + esc(S.link) + '<input type="url" id="ws-link" readonly></label>' +
+      '<section class="tl-panel ws-study" id="ws-study" aria-labelledby="ws-study-title" hidden></section><div id="ws-paper"></div></section></div>';
     var $ = function (id) { return d.getElementById(id); };
     $('ws-title').value = o.title || '';
 
@@ -185,7 +201,7 @@ function wsUI(root, B) {
     function genDocs() {
       var lang = o.lang, W = P[lang], tp = E.topic(o.topic), out = [], title = o.title || (lang === 'vi' ? 'Phiếu bài tập' : 'Maths worksheet');
       var sub = E.NAMES[lang][o.topic] + (tp.kinds.length > 1 ? ' · ' + E.kindName(o.topic, o.kind, lang) : '') + ' · ' + W.levels[o.level - 1];
-      var keys = [];
+      var keys = [], versions = [];
       for (var v = 0; v < o.versions; v++) {
         var qs = E.set({ topic: o.topic, kind: o.kind, level: o.level, max: tp.range ? o.max : 0, nice: o.nice, lang: lang }, o.count, o.seed + v * 7919);
         var label = o.versions > 1 ? W.ver + ' ' + (101 + v) : '';
@@ -201,6 +217,14 @@ function wsUI(root, B) {
         }
         out.push({ blocks: b, label: label || title });
         keys.push({ label: label, qs: qs });
+        versions.push({ label: label, parts: [{ instructions: E.instruction(o.topic, o.kind, lang), questions: qs.map(function (q) {
+          var solution = (q.steps || []).map(function (step) {
+            return '<p>' + html(step.p || '') + '</p>' + (step.m || []).map(function (tex) {
+              return '<span class="tex" data-d>' + esc(tex) + '</span>';
+            }).join('');
+          }).join('');
+          return { body: html(q.q), answer: '<span class="tex">' + esc(q.ans) + '</span>', solution: solution };
+        }) }] });
       }
       if (o.key) keys.forEach(function (k) {
         var b = ['<header class="tq-head ws-h"><h2>' + esc(W.key) + '</h2><p>' + esc(title) + (k.label ? ' · <b>' + esc(k.label) + '</b>' : '') + '</p></header>'];
@@ -211,12 +235,13 @@ function wsUI(root, B) {
       var n = keys[0].qs.length, uniq = {};
       keys[0].qs.forEach(function (q) { uniq[q.key] = 1; });
       var dup = n - Object.keys(uniq).length;
-      return { docs: out, title: title, note: dup > 0 ? S.few(n - dup, n) : '' };
+      return { docs: out, title: title, subtitle: sub, versions: versions, language: lang, note: dup > 0 ? S.few(n - dup, n) : '',
+        signature: U.fingerprint(keys.map(function (key) { return key.qs.map(function (q) { return [q.q, q.ans]; }); })) };
     }
     function infoLine(W) { return '<p class="ws-info"><span>' + W.name + ': ' + '<i></i></span><span>' + W.cls + ': <i></i></span><span>' + W.date + ': <i></i></span></p>'; }
 
     /* ---------- the question bank (the test builder's files) ---------- */
-    var meta = {}, cache = {}, loading = null;
+    var meta = Object.create(null), cache = Object.create(null), loading = null;
     function getJSON(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }); }
     function loadIndex() {
       if (loading) return loading;
@@ -256,24 +281,35 @@ function wsUI(root, B) {
     }
     function bankDocs() {
       var g = cache[o.bg];
-      if (!g || !o.ls.length) return { docs: [], note: S.needLesson };
-      var lang = vi ? 'vi' : 'en', W = P[lang], list = B.pool(g, o.ls, o.lv), have = B.counts(list), picked = B.pick(list, o.n, E.rng(o.seed)), notes = [];
-      B.KINDS.forEach(function (k) { if (o.n[k] > have[k]) notes.push(S.short(S.kinds[k], o.n[k], have[k])); });
+      if (!g || (!shared && !o.ls.length)) return { docs: [], note: S.needLesson };
+      var lang = vi ? 'vi' : 'en', W = P[lang], picked, notes = [];
+      if (shared) {
+        var byId = new Map(g.items.map(function (it) { return [U.questionId(it), it]; }));
+        var exact = shared.ids.map(function (id) { return byId.get(id); });
+        if (exact.some(function (it) { return !it; })) return { docs: [], note: S.missing };
+        picked = Object.fromEntries(B.KINDS.map(function (k) { return [k, exact.filter(function (it) { return it.y === k; })]; }));
+      } else {
+        var list = B.pool(g, o.ls, o.lv), have = B.counts(list);
+        picked = B.pick(list, o.n, E.rng(o.seed));
+        B.KINDS.forEach(function (k) { if (o.n[k] > have[k]) notes.push(S.short(S.kinds[k], o.n[k], have[k])); });
+      }
       var total = B.KINDS.reduce(function (s, k) { return s + picked[k].length; }, 0);
       if (!total) return { docs: [], note: notes.length ? notes.join(' ') : S.needCount };
       var title = o.title || S.defTitle, lessons = [], from = [];
       B.KINDS.forEach(function (k) { picked[k].forEach(function (it) { var t = g.lt[it.l]; if (t && lessons.indexOf(t) < 0) lessons.push(t); if (it.nh && !it.m && g.src[it.s] && from.indexOf(g.src[it.s]) < 0) from.push(g.src[it.s]); }); });
       var sub = g.name + (lessons.length === 1 ? ' · ' + lessons[0] : '');
-      var docs = [], keys = [], sp = SPACE[o.space];
+      var docs = [], keys = [], versions = [], sp = SPACE[o.space];
       for (var v = 0; v < o.versions; v++) {
         var R = E.rng(o.seed + v * 7919), label = o.versions > 1 ? W.ver + ' ' + (101 + v) : '', seq = 0, key = { label: label, parts: [] };
         var b = ['<header class="tq-head ws-h"><h2>' + esc(title) + '</h2><p>' + esc(sub) + (label ? ' · <b>' + esc(label) + '</b>' : '') + '</p></header>'];
+        var study = { label: label, parts: [] };
         if (o.info) b.push(infoLine(W));
         B.KINDS.forEach(function (k) {
           var qs = picked[k];
           if (!qs.length) return;
           if (v > 0) qs = B.shuffled(qs, R);   // other versions: the same questions in another order, options too
           var head = W.part + ' ' + ROMAN[seq++] + '. ' + S.kinds[k], kp = { title: head, y: k, rows: [] };
+          var part = { title: head, instructions: W.notes[k], questions: [] };
           b.push('<h3 class="tq-part">' + esc(head) + ' <small>' + esc(W.notes[k]) + '</small></h3>');
           qs.forEach(function (it, qi) {
             var body = '<div class="tq-stem"><b>' + W.q + ' ' + (qi + 1) + '.</b> ' + it.q + '</div>', order = null;
@@ -286,13 +322,19 @@ function wsUI(root, B) {
             } else if (k === 'sa') body += '<p class="tq-ans">' + W.ans + ': <i></i></p>' + (sp ? '<div class="ws-space" style="height:' + sp + 'mm"></div>' : '');
             else body += '<div class="ws-space" style="height:' + (sp ? sp * 2 : 30) + 'mm"></div>';
             b.push('<div class="tq-q">' + body + '</div>');
-            kp.rows.push({ n: qi + 1, a: B.answerOf(it, order, W), e: it.e, v: B.lvOf(it), wide: k !== 'mc' });
+            var answer = B.answerOf(it, order, W);
+            kp.rows.push({ n: qi + 1, a: answer, e: it.e, v: B.lvOf(it), wide: k !== 'mc' });
+            part.questions.push({ kind: k, body: it.q, answer: answer, solution: it.e,
+              options: order ? order.map(function (i) { return it.o[i]; }) : it.o,
+              source: it.nh && !it.m ? g.src[it.s] : '' });
           });
           key.parts.push(kp);
+          study.parts.push(part);
         });
         if (!o.key && v === o.versions - 1 && from.length) b.push('<p class="tq-src"><b>' + esc(W.fromNh) + ':</b> ' + from.map(esc).join('; ') + '.</p>');   // the schools and authors are always named
         docs.push({ blocks: b, label: label || title });
         keys.push(key);
+        versions.push(study);
       }
       if (o.key) {
         var kb = ['<header class="tq-head"><h2>' + esc(W.key) + '</h2><p>' + esc(title) + ' · ' + esc(g.name) + '</p></header>'];
@@ -311,7 +353,11 @@ function wsUI(root, B) {
         if (from.length) kb.push('<p class="tq-src"><b>' + esc(W.fromNh) + ':</b> ' + from.map(esc).join('; ') + '.</p>');
         docs.push({ blocks: kb, key: true, label: W.key });
       }
-      return { docs: docs, title: title, note: notes.join(' ') };
+      return { docs: docs, title: title, subtitle: sub, versions: versions, language: lang, note: notes.join(' '),
+        ids: B.KINDS.flatMap(function (k) { return picked[k].map(U.questionId); }),
+        signature: U.fingerprint(versions.map(function (version) { return version.parts.map(function (part) {
+          return part.questions.map(function (q) { return [q.body, q.options, q.answer]; });
+        }); })) };
     }
 
     /* ---------- one place for both ---------- */
@@ -324,27 +370,110 @@ function wsUI(root, B) {
       if ($('ws-src-help')) $('ws-src-help').textContent = bank ? S.srcBankHelp : S.srcGenHelp;
       fillTopic();
     }
-    var timer = 0;
-    function build() {
-      read(); fillTopic();
-      store.set('opts', o);
-      var r = o.src === 'bank' ? bankDocs() : genDocs(), box = $('ws-paper');
-      if (o.src === 'bank') syncHave(cache[o.bg]);
-      $('ws-msg').textContent = r.note || '';
-      box.innerHTML = '';
-      if (!r.docs.length) { box.innerHTML = '<p class="tl-panel ws-empty">' + esc(S.empty) + '</p>'; return; }
-      var paper = root.lmPaper.make({ docs: r.docs, file: (root.lmPaper.slug(r.title) || S.file) + '-' + o.seed, title: r.title, kind: 'worksheet', language: o.src === 'gen' ? o.lang : 'vi' });
+    var timer = 0, current = null, mode = shared ? 'study' : 'edit';
+    var form = app.querySelector('.ws-set'), wrap = app.querySelector('.ws-wrap');
+    var bankPage = bankUrl ? new URL('../', new URL(bankUrl, root.location.href)) : null;
+    var newUrl = new URL(root.location.href);
+    newUrl.hash = '';
+    $('ws-new').href = newUrl.href;
+
+    function shareStatus(message, clearLink) {
+      $('ws-share-msg').textContent = message || '';
+      $('ws-share-msg').hidden = !message;
+      if (clearLink) $('ws-link-field').hidden = true;
+    }
+    function showPaper() {
+      var box = $('ws-paper');
+      if (!current || box.firstChild) return;
+      var paper = root.lmPaper.make({ docs: current.docs, file: (root.lmPaper.slug(current.title) || S.file) + '-' + o.seed,
+        title: current.title, kind: 'worksheet', language: current.language });
       box.appendChild(paper.el);
+    }
+    function showMode(next, focus) {
+      mode = next;
+      form.hidden = mode !== 'edit';
+      wrap.classList.toggle('ws-full', form.hidden);
+      $('ws-study-button').hidden = !current || mode === 'study';
+      $('ws-print-button').hidden = !current || mode !== 'study';
+      $('ws-share').hidden = !current;
+      $('ws-edit').hidden = Boolean(shared) || mode === 'edit';
+      $('ws-new').hidden = !shared;
+      $('ws-paper').hidden = mode === 'study';
+      $('ws-study').hidden = !current || mode !== 'study';
+      if (!current) return;
+      if (mode === 'study') {
+        if (!$('ws-study').firstChild) U.show($('ws-study'), current, vi, o.src === 'bank' ? bankPage : null);
+        if (focus) $('ws-study-title').focus();
+      } else {
+        showPaper();
+        if (focus) $('ws-study-button').focus();
+      }
+    }
+    function setSheet(sheet) {
+      current = sheet;
+      $('ws-paper').replaceChildren();
+      $('ws-study').replaceChildren();
+      showMode(mode);
+    }
+    function build() {
+      clearTimeout(timer);
+      timer = 0;
+      if (!shared) {
+        read(); fillTopic();
+        store.set('opts', o);
+        if (o.src === 'bank') syncHave(cache[o.bg]);
+      }
+      var r = o.src === 'bank' ? bankDocs() : genDocs();
+      if (shared && (!r.docs.length || r.signature !== shared.sig)) {
+        shareStatus(S.missing, true);
+        return;
+      }
+      $('ws-msg').textContent = r.note || '';
+      shareStatus(invalid ? S.badLink : '', true);
+      setSheet(r.docs.length ? r : null);
+      if (!current) $('ws-paper').innerHTML = '<p class="tl-panel ws-empty">' + esc(S.empty) + '</p>';
     }
     function soon() { clearTimeout(timer); timer = setTimeout(build, 350); }
     function openGrade(id, keepLessons) {
+      clearTimeout(timer);
+      timer = 0;
       o.bg = id;
       if (!keepLessons) o.ls = [];
-      if (!id) { $('ws-lessons').hidden = true; soon(); return; }
+      setSheet(null);
+      $('ws-lessons').hidden = true;
+      if (!id) { soon(); return; }
       $('ws-msg').textContent = S.loading;
-      loadGrade(id).then(function (g) { if (o.bg !== id) return; drawTree(g); build(); }).catch(function () { $('ws-msg').textContent = S.loadErr; });
+      loadGrade(id).then(function (g) { if (o.bg !== id || o.src !== 'bank') return; drawTree(g); build(); }).catch(function () {
+        if (o.bg === id && o.src === 'bank') $('ws-msg').textContent = S.loadErr;
+      });
     }
-    var form = app.querySelector('.ws-set');
+    $('ws-study-button').onclick = function () {
+      if (timer) build();
+      if (current) showMode('study', true);
+    };
+    $('ws-print-button').onclick = function () { showMode('print', true); };
+    $('ws-edit').onclick = function () { showMode('edit'); $(o.src === 'bank' ? 'ws-bg' : 'ws-grade').focus(); };
+    $('ws-share').onclick = async function () {
+      if (timer) build();
+      if (!current) return;
+      var url = new URL(newUrl);
+      url.hash = shared ? initialHash : U.makeHash(o, current);
+      var link = $('ws-link');
+      link.value = url.href;
+      $('ws-link-field').hidden = false;
+      try {
+        await root.navigator.clipboard.writeText(url.href);
+        if (link.value === url.href && !$('ws-link-field').hidden) shareStatus(S.copied);
+      } catch (e) {
+        if (link.value !== url.href || $('ws-link-field').hidden) return;
+        shareStatus(S.copyHelp);
+        link.focus();
+        link.select();
+      }
+    };
+    root.addEventListener('hashchange', function () {
+      if (root.location.hash !== initialHash && (shared || invalid || root.location.hash.startsWith('#worksheet='))) root.location.reload();
+    });
     form.addEventListener('change', function (e) {
       var t = e.target;
       if (t.id === 'ws-grade') { read(); fillTopic(); }
@@ -363,13 +492,27 @@ function wsUI(root, B) {
     if ($('ws-src')) $('ws-src').onclick = function (e) {
       var b = e.target.closest('button'); if (!b) return;
       o.src = b.getAttribute('data-s'); syncSrc();
-      if (o.src === 'bank') loadIndex().then(function () { if (o.bg && !cache[o.bg]) openGrade(o.bg, true); else build(); }).catch(function () { $('ws-msg').textContent = S.loadErr; });
+      if (o.src === 'bank') {
+        build();
+        loadIndex().then(function () { if (o.src !== 'bank') return; if (o.bg) openGrade(o.bg, true); else build(); }).catch(function () { $('ws-msg').textContent = S.loadErr; });
+      }
       else build();
     };
     syncSrc();
-    if (o.src === 'bank') {
+    if (shared) {
+      showMode('study');
+      if (shared.src === 'gen') build();
+      else if (!bankUrl) shareStatus(S.badLink, true);
+      else {
+        shareStatus(S.loading, true);
+        loadIndex().then(function () {
+          if (!o.bg) { shareStatus(S.missing, true); return; }
+          return loadGrade(o.bg).then(build);
+        }).catch(function () { shareStatus(S.loadErr, true); });
+      }
+    } else if (o.src === 'bank') {
       build();
-      loadIndex().then(function () { if (o.bg) openGrade(o.bg, true); }).catch(function () { $('ws-msg').textContent = S.loadErr; });
+      loadIndex().then(function () { if (o.src === 'bank' && o.bg) openGrade(o.bg, true); }).catch(function () { $('ws-msg').textContent = S.loadErr; });
     } else build();
   });
 }
