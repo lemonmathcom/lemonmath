@@ -12,7 +12,7 @@
  */
 
 const GEN_VERSION = 1; // đổi số này thì toàn bộ câu tự sinh đổi đề
-const secondaryLessons = require('./question-gen-secondary.js');
+const secondaryLessons = { ...require('./question-gen-secondary.js'), ...require('./question-gen-sparse.js') };
 
 // ---------------------------------------------------------------- số ngẫu nhiên có hạt giống
 function hash(text) {

@@ -68,6 +68,26 @@ test('kiểm tra lại đáp số hình học và ứng dụng tích phân từ 
   }
 });
 
+test('kiểm tra dữ kiện và đáp số của đường phân giác, tần số tương đối và phương sai ghép nhóm', () => {
+  const answer = (q) => q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)].replace(/\$|\\,/g, '');
+  for (const q of generateLesson('g8/angle-bisector-theorem', PER)) {
+    const [, ab, ac, bc] = /AB=(\d+)\$.*AC=(\d+)\$.*BC=(\d+)\$/.exec(q.q).map(Number);
+    assert.ok(Math.abs(ab - ac) < bc && bc < ab + ac);
+    assert.strictEqual(Number(answer(q)) * (ab + ac), ab * bc);
+  }
+  for (const q of generateLesson('g9/relative-frequency-tables', PER)) {
+    const [total, count] = Array.from(q.q.matchAll(/\$(\d+)\$/g), (m) => Number(m[1]));
+    assert.strictEqual(Number(answer(q)) * total, 100 * count);
+  }
+  for (const q of generateLesson('g12/grouped-variance-sd', PER)) {
+    const [, lo, hi] = /\[(\d+);(\d+)\)/.exec(q.q).map(Number);
+    const key = answer(q);
+    const fraction = /^\\dfrac\{(\d+)\}\{(\d+)\}$/.exec(key);
+    const [n, d] = fraction ? [Number(fraction[1]), Number(fraction[2])] : [Number(key), 1];
+    assert.strictEqual(3 * n, 2 * d * (hi - lo) ** 2);
+  }
+});
+
 test('đáp án trắc nghiệm nằm đúng chỗ (kiểm lại bằng phép tính)', () => {
   // bảng nhân / chia: đọc hai số trong đề, tính lại
   for (const rel of ['g3/six-times-table', 'g3/nine-times-table', 'g2/two-times-table']) {
