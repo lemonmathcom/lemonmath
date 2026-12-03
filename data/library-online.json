@@ -10354,5 +10354,81 @@
         "solution": "Đặt $X=x^2$, $Y=y^2$, $T=X+Y$. Giả thiết cho $(XY)^2=2(X^2+Y^2)\\ge T^2$, nên $XY\\ge T$. Mặt khác $XY\\le T^2/4$, suy ra $T\\ge4$. Vì $(T-1)^2-(X^2+Y^2+1)=2(XY-T)\\ge0$, ta có $\\sqrt{X^2+Y^2+1}\\le T-1$. Ngoài ra $\\frac{X}{Y+1}+\\frac{Y}{X+1}+2=(T+1)(1/(X+1)+1/(Y+1))\\ge4(T+1)/(T+2)$. Kết hợp được $P\\ge 4(T+1)/(T+2)+1/(T-1)-2=5/3+(T-4)^2/[3(T+2)(T-1)]$. Dấu bằng đòi $T=4$ và $X=Y=2$, thỏa điều kiện gốc đã khôi phục."
       }
     ]
+  },
+  {
+    "ma": "mfiveb",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "cong-tru-trong-pham-vi-5-qua-tranh",
+    "tieu_de": "Phiếu Toán 1 · Cộng, trừ trong phạm vi 5 qua tranh",
+    "nguon": "Biên tập từ My Five Book của Jane Belk Moncure, Scholastic. Đối chiếu PDF 14–15 và 20–24. Bài về cá được chuyển thành câu đúng sai theo từng lượt.",
+    "sourcePath": "Tiểu học/Book 05.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g1/addition-within-10",
+        "skill": "Đếm hai nhóm vỏ sò trên lâu đài",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 14",
+        "prompt": "Bạn nhỏ trang trí lâu đài cát bằng vỏ sò. Quan sát hình và cho biết có bao nhiêu vỏ sò được gắn trên lâu đài.\n\n![Hai hàng vỏ sò trên lâu đài cát](/assets/img/dropbox/book05-vo-so.png)",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "C",
+        "solution": "Trên tháp có 2 vỏ sò và hàng dưới có 3 vỏ sò. Có tất cả $2+3=5$ vỏ sò."
+      },
+      {
+        "type": "sa",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Tìm số con đã nấp",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 14–15",
+        "prompt": "Ban đầu có 5 con cua chạy qua lâu đài cát. Sau đó một số con nấp vào trong, ngoài lâu đài chỉ còn 2 con. Hỏi có bao nhiêu con cua đã nấp?\n\n![Những con cua còn ở ngoài lâu đài cát](/assets/img/dropbox/book05-cua.png)",
+        "options": [],
+        "answer": "3",
+        "solution": "Có $5-2=3$ con cua đã nấp."
+      },
+      {
+        "type": "tl",
+        "lesson": "g1/addition-within-10",
+        "skill": "Cộng số đồ vật theo từng nhóm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 20",
+        "prompt": "Bạn nhỏ tìm thấy 1 chiếc thuyền, 2 mái chèo, 1 chiếc vợt bắt cá và 1 cần câu. Hỏi bạn tìm được bao nhiêu đồ vật? Viết phép tính.",
+        "options": [],
+        "answer": "5 đồ vật.",
+        "solution": "Mỗi mái chèo được tính là một đồ vật. Cộng các nhóm được $1+2+1+1=5$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Theo dõi số cá còn lại sau từng lượt",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "trang 21–24",
+        "prompt": "Ban đầu có 5 con cá. Các hình tiếp theo lần lượt cho thấy bạn nhỏ đã bắt được 1, 2 rồi 3 con. Xét các nhận định sau.\n\n![Cá ở ngoài vợt khi bạn nhỏ đã bắt được ba con](/assets/img/dropbox/book05-ca.png)",
+        "options": [
+          "Khi đã bắt 1 con, còn 4 con ngoài vợt.",
+          "Khi đã bắt 2 con, còn 2 con ngoài vợt.",
+          "Khi đã bắt 3 con, còn 2 con ngoài vợt.",
+          "Số cá ngoài vợt tăng sau mỗi lượt."
+        ],
+        "answer": "TFTF",
+        "solution": "Sau ba lượt, số cá ngoài vợt lần lượt là $5-1=4$, $5-2=3$ và $5-3=2$. Mỗi lượt có thêm một con được bắt, nên số cá ngoài vợt giảm dần."
+      }
+    ]
   }
 ]
