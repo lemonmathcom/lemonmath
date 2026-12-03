@@ -26,7 +26,8 @@ const { render, esc, parseQuiz, optCols } = require('./render.js');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
-const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir } = require('./library.js');
+const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir,
+  pastPaperCount, pastPapersText, renderPastPapers } = require('./library.js');
 const { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const practiceBank = require('./practice-bank.js');
@@ -543,13 +544,16 @@ function chapterCard(lang, d, ch, linkTo) {
 const linkedCh = (e) => grades.find((g) => g.n === e.link.grade).chapters.find((c) => c.id === e.link.chapter);
 const examTarget = (lang, e) => (e.link ? (linkedCh(e).lessons.length && linkedCh(e).grade.status === 'full' ? chapterDir(lang, linkedCh(e)) : gradeDir(lang, linkedCh(e).grade)) : gradeDir(lang, e));
 const examLessons = (e) => (e.link ? linkedCh(e).lessons : [].concat(...e.chapters.map((c) => c.lessons)));
+const pastPaperTrack = exams.find((e) => e.id === 'kho-de-thi');
 function examCard(lang, d, e) {
   const T = UI[lang];
   const ls = examLessons(e), n = ls.length;
+  const papers = e === pastPaperTrack && pastPaperCount > 0;
+  const status = n ? '<div class="bar" hidden><i></i></div><span class="card-meta" data-base="' + esc(T.lessonCount(n)) + '" data-complete="' + esc(T.pctComplete) + '">' + esc(T.lessonCount(n)) + '</span>' : '<span class="card-meta soon">' + esc(T.examRoadmap) + '</span>';
   return '<a class="card ccard ecard" href="' + relDir(d, examTarget(lang, e)) + '" data-lessons="' + ls.map((l) => l.id).join(',') + '">' +
     '<span class="cicon">' + icon(e.icon, 28) + '</span>' +
-    '<h3>' + esc(e[lang]) + '</h3><p class="efacts">' + esc(e.facts[lang]) + '</p><p>' + esc(e.summary[lang]) + '</p>' +
-    (n ? '<div class="bar" hidden><i></i></div><span class="card-meta" data-base="' + esc(T.lessonCount(n)) + '" data-complete="' + esc(T.pctComplete) + '">' + esc(T.lessonCount(n)) + '</span>' : '<span class="card-meta soon">' + esc(T.examRoadmap) + '</span>') +
+    '<h3>' + esc(e[lang]) + '</h3><p class="efacts">' + esc(papers ? pastPapersText[lang].lead : e.facts[lang]) + '</p>' +
+    (papers ? '<span class="card-meta">' + esc(pastPapersText[lang].count(pastPaperCount)) + '</span>' : '<p>' + esc(e.summary[lang]) + '</p>' + status) +
     '</a>';
 }
 
@@ -591,7 +595,8 @@ function examsPage(lang, intro) {
 function libraryPage(lang) {
   const T = UI[lang], L = libraryText[lang], d = libraryDir(lang), alt = libraryDir(other(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
-    renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title);
+    renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title,
+      relDir(d, examTarget(lang, pastPaperTrack)), pastPaperTrack[lang]);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
     scripts: ['assets/library.js'], styles: ['assets/library.css'],
@@ -702,7 +707,24 @@ function homePage(lang) {
 }
 
 const lc = (t) => (/^\p{Lu}\p{Ll}/u.test(t) && !/^(Oxyz|Bayes|Viète|Pythag)/.test(t) ? t.charAt(0).toLocaleLowerCase('vi') + t.slice(1) : t);
+function pastPapersPage(lang, g) {
+  const T = UI[lang], d = gradeDir(lang, g), alt = gradeDir(other(lang), g);
+  const title = g[lang], lead = pastPapersText[lang].lead;
+  const interactive = g.chapters.filter((ch) => ch.lessons.length > 0);
+  const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a>' +
+    '<span aria-hidden="true">›</span><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsNav) + '</a></nav>\n' +
+    '<header class="gradehead library-head"><div><h1>' + esc(title) + '</h1><p class="lead">' + esc(lead) + '</p></div>' +
+    mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' +
+    renderPastPapers(lang) + (interactive.length ? '\n<div class="cards">' + interactive.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div>' : '');
+  put(lang, d, alt, shell({
+    lang, dir: d, altDir: alt, title: seoTitle(title), description: lead, body, level: 'exam', wide: true,
+    scripts: ['assets/library.js'], styles: ['assets/library.css'],
+    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.examsNav, url: abs(examsDir(lang)) }, { name: title, url: abs(d) }])]
+  }), isoDay(gitDate('data/library.json')));
+}
+
 function gradePage(lang, g) {
+  if (g === pastPaperTrack && pastPaperCount) return pastPapersPage(lang, g);
   const T = UI[lang], d = gradeDir(lang, g), alt = gradeDir(other(lang), g);
   const full = g.status === 'full' && g.chapters.some((c) => c.lessons.length);
   const ix = examTracks.indexOf(g);

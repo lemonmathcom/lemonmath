@@ -16,7 +16,7 @@
     let shown = 0;
     for (const card of cards) {
       const visible = (!grade.value || card.dataset.libraryGrade === grade.value) &&
-        (!type.value || card.dataset.libraryType === type.value) &&
+        (!type?.value || card.dataset.libraryType === type.value) &&
         (!period?.value || card.dataset.libraryPeriod === period.value);
       card.hidden = !visible;
       if (visible) shown += 1;

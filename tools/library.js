@@ -5,6 +5,19 @@ const { mascot } = require('./art.js');
 const { dropboxLibraryDir, dropboxExamDir } = require('./library-dropbox.js');
 const onlineWorksheets = require('../data/library-online.json');
 const documents = [...onlineWorksheets, ...require('../data/library.json')];
+const pastPapers = documents.filter((row) => row.loai === 'de-thi');
+const pastPapersText = {
+  en: {
+    lead: 'Find Vietnamese maths exam papers by grade and exam period. Download the paper and open the answers and worked solutions.',
+    count: (n) => `${n} exam ${n === 1 ? 'paper' : 'papers'}`,
+    shown: (shown, total) => `${shown} of ${total} exam papers`
+  },
+  vi: {
+    lead: 'Tìm đề thi Toán theo lớp và đợt thi. Bạn có thể tải đề PDF, xem đáp án và lời giải.',
+    count: (n) => `${n} đề thi`,
+    shown: (shown, total) => `${shown} trên ${total} đề thi`
+  }
+};
 
 const PDF_ORIGIN = 'https://tai-lieu.lemonmath.com';
 const validPdf = /^(kho-de-thi|tai-lieu)\/[A-Za-z0-9_/-]+\.pdf$/;
@@ -72,8 +85,6 @@ const libraryText = {
   }
 };
 
-const grades = [...new Set(documents.map((row) => row.lop))].sort((a, b) => a - b);
-const types = [...new Set(documents.map((row) => row.loai))];
 const documentsByCode = new Map(documents.map((row) => [row.ma, row]));
 
 if (documentsByCode.size !== documents.length) throw new Error('data/library.json contains duplicate document codes');
@@ -123,8 +134,6 @@ function studyUse(row, T, period) {
   return [T.afterTopic, goals.review(topic)];
 }
 
-const periods = documents.map(studyPeriod);
-
 function libraryCard(row, lang, period) {
   const T = libraryText[lang];
   const titleId = 'library-' + row.ma;
@@ -154,30 +163,42 @@ function libraryCard(row, lang, period) {
 
 const option = (value, label) => `<option value="${esc(value)}">${esc(label)}</option>`;
 
-function renderLibrary(lang, bankUrl, bankTitle) {
+function renderLibraryResults(lang, rows, count) {
   const T = libraryText[lang];
-  return `<header class="gradehead library-head"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead)}</p>
-    <p class="hero-actions"><a class="btn btn-ghost" href="${esc(bankUrl)}">${esc(bankTitle)}</a>
-    <a class="btn btn-ghost" href="/${dropboxLibraryDir(lang)}/">${lang === 'vi' ? 'Kho tệp gốc Dropbox' : 'Original Dropbox files'}</a>
-    <a class="btn btn-ghost" href="/${dropboxExamDir(lang)}/">${lang === 'vi' ? 'Đề thi từ kho gốc' : 'Original maths exam papers'}</a></p></div>
-    ${mascot({ cls: 'grade-mascot', mood: 'happy' })}</header>
-  <form class="library-filters" aria-label="${esc(T.filters)}" data-library-filters hidden>
+  const grades = [...new Set(rows.map((row) => row.lop))].sort((a, b) => a - b);
+  const types = [...new Set(rows.map((row) => row.loai))];
+  const periods = rows.map(studyPeriod);
+  return `<form class="library-filters" aria-label="${esc(T.filters)}" data-library-filters hidden>
     <label>${esc(T.grade)} <select name="lop" aria-controls="library-results">
       ${option('', T.allGrades)}${grades.map((n) => option(n, T.gradeName(n))).join('')}
     </select></label>
-    <label>${esc(T.type)} <select name="loai" aria-controls="library-results">
+    ${types.length > 1 ? `<label>${esc(T.type)} <select name="loai" aria-controls="library-results">
       ${option('', T.allTypes)}${types.map((type) => option(type, T.types[type])).join('')}
-    </select></label>
+    </select></label>` : ''}
     <label class="library-period">${esc(T.period)} <select name="dot" aria-controls="library-results">
       ${option('', T.allPeriods)}${Object.entries(T.periods).filter(([key]) => periods.includes(key)).map(([key, label]) => option(key, label)).join('')}
     </select></label>
     <button class="btn btn-ghost" type="button" data-library-clear>${esc(T.clear)}</button>
   </form>
-  <p class="library-count" role="status" data-library-count="${esc(T.count('{shown}', documents.length))}">${esc(T.count(documents.length, documents.length))}</p>
+  <p class="library-count" role="status" data-library-count="${esc(count('{shown}', rows.length))}">${esc(count(rows.length, rows.length))}</p>
   <p class="library-empty" data-library-empty hidden>${esc(T.empty)}</p>
   <div class="cards library-grid" id="library-results">
-    ${documents.map((row, i) => libraryCard(row, lang, periods[i])).join('\n')}
+    ${rows.map((row, i) => libraryCard(row, lang, periods[i])).join('\n')}
   </div>`;
 }
 
-module.exports = { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetUrl };
+function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle) {
+  const T = libraryText[lang];
+  return `<header class="gradehead library-head"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead)}</p>
+    <p class="hero-actions"><a class="btn btn-ghost" href="${esc(bankUrl)}">${esc(bankTitle)}</a>
+    <a class="btn btn-ghost" href="${esc(examUrl)}">${esc(examTitle)}</a>
+    <a class="btn btn-ghost" href="/${dropboxLibraryDir(lang)}/">${lang === 'vi' ? 'Kho tệp gốc Dropbox' : 'Original Dropbox files'}</a>
+    <a class="btn btn-ghost" href="/${dropboxExamDir(lang)}/">${lang === 'vi' ? 'Đề thi từ kho gốc' : 'Original maths exam papers'}</a></p></div>
+    ${mascot({ cls: 'grade-mascot', mood: 'happy' })}</header>
+  ${renderLibraryResults(lang, documents, T.count)}`;
+}
+
+const renderPastPapers = (lang) => renderLibraryResults(lang, pastPapers, pastPapersText[lang].shown);
+
+module.exports = { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetUrl,
+  pastPaperCount: pastPapers.length, pastPapersText, renderPastPapers };
