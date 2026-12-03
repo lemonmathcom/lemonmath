@@ -6686,5 +6686,134 @@
         "solution": "Gọi $x$ là nửa chiều rộng và $y$ là chiều cao. Ta có $x^2+y^2=100$ và diện tích là $2xy\\le x^2+y^2$. Dấu bằng đạt khi $x=y=5\\sqrt2$."
       }
     ]
+  },
+  {
+    "ma": "hnhsga",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-ha-noi-2018-2019",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Hà Nội 2018–2019",
+    "nguon": "Sở Giáo dục và Đào tạo Hà Nội, ngày 14/09/2018. Đối chiếu đề chính thức, hai hình ở Bài IV và năm trang lời giải. Đã sửa khoảng giá trị của y trong lời giải Bài II.2 và bổ sung xét các vị trí đặc biệt ở Bài IV.1.",
+    "sourcePath": "Lớp 12/de-thi-chon-hsg-toan-12-thpt-nam-hoc-2018-2019-so-gd-va-dt-ha-noi.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tối ưu tổng hệ số góc bằng hệ thức Viète",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "I",
+        "prompt": "Cho đồ thị $(C)\\colon y=-x/(2x+1)$ và đường thẳng $d\\colon y=x+m$. Tìm $m$ để $d$ cắt $(C)$ tại hai điểm phân biệt sao cho tổng hệ số góc của hai tiếp tuyến tại hai giao điểm lớn nhất.",
+        "options": [],
+        "answer": "$m=0$.",
+        "solution": "Đặt $u=2x+1$. Phương trình giao điểm trở thành $u^2+2mu-1=0$, luôn có hai nghiệm phân biệt khác $0$. Hai nghiệm có tích $-1$ và tổng $-2m$. Đạo hàm tại một giao điểm bằng $-1/u^2$, nên tổng hệ số góc là $-(u_1^2+u_2^2)/(u_1u_2)^2=-(4m^2+2)$. Giá trị lớn nhất đạt khi $m=0$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Xác định nghiệm duy nhất bằng bất đẳng thức lượng giác",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "II.1",
+        "prompt": "Giải phương trình $\\cos x=1-x^2$.",
+        "options": [],
+        "answer": "$x=0$.",
+        "solution": "Phương trình tương đương $x^2=2\\sin^2(x/2)$. Với $x\\ne0$, từ $|\\sin t|\\le|t|$ suy ra $2\\sin^2(x/2)\\le x^2/2<x^2$. Vì thế chỉ $x=0$, và nghiệm này thỏa."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Xác định nghiệm của hệ bằng cách hoàn thành bình phương",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "II.2",
+        "prompt": "Giải hệ $\\begin{cases}x^2+3y^2+2xy-6x-2y+3=0,\\\\ x^2-y+5=2x\\sqrt{y+3}.\\end{cases}$",
+        "options": [],
+        "answer": "$(x;y)=(2;1)$.",
+        "solution": "Phương trình đầu viết thành $(x+y-3)^2+2(y+3)(y-1)=0$, nên $-3\\le y\\le1$. Phương trình sau cho $(x-\\sqrt{y+3})^2=2(y-1)$, nên $y\\ge1$. Suy ra $y=1$, $x=2$. Thay lại thỏa cả hai phương trình."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Chứng minh dãy truy hồi giảm và bị chặn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.1",
+        "prompt": "Cho $a_1=1/2$ và $a_{n+1}=a_n^2/(a_n^2-a_n+1)$ với $n\\ge1$. Chứng minh dãy $(a_n)$ giảm.",
+        "options": [],
+        "answer": "Dãy giảm nghiêm ngặt.",
+        "solution": "Mẫu số $a_n^2-a_n+1$ luôn dương. Nếu $0<a_n<1$ thì mẫu lớn hơn tử, nên $0<a_{n+1}<1$. Quy nạp cho $0<a_n<1$ với mọi $n$. Hiệu $a_{n+1}-a_n=-a_n(a_n-1)^2/(a_n^2-a_n+1)<0$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tính giới hạn tổng riêng bằng các số hạng triệt tiêu liên tiếp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.2",
+        "prompt": "Cho $a_1=1/2$ và $a_{n+1}=a_n^2/(a_n^2-a_n+1)$ với $n\\ge1$. Tính $\\lim_{n\\to\\infty}\\sum_{k=1}^n a_k$.",
+        "options": [],
+        "answer": "$1$.",
+        "solution": "Quy nạp cho $0<a_n<1$, và $a_{n+1}-a_n=-a_n(a_n-1)^2/(a_n^2-a_n+1)<0$. Giới hạn $L\\in[0;1/2]$ thỏa $L=L^2/(L^2-L+1)$, tức $L(L-1)^2=0$, nên $L=0$. Từ công thức truy hồi, $1/(a_{k+1}-1)-1/(a_k-1)=a_k$. Cộng từ $1$ tới $n$ được $1/(a_{n+1}-1)+2\\to1$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Khôi phục tọa độ các đỉnh từ đường cao và đường tròn ngoại tiếp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "IV.1",
+        "prompt": "Trong $Oxy$, cho tam giác $ABC$ nội tiếp đường tròn tâm $I$, có đường cao $AH$. Gọi $E$ là hình chiếu vuông góc của $B$ lên tia $AI$, $P$ là giao điểm của $HE$ và $AC$, $M$ là trung điểm $BC$. Tìm tọa độ các đỉnh biết $H(6;-4)$, $P(11;1)$ và $M(10;-4)$.\n\n![Hai cấu hình của tam giác ABC có đường kính AF](/assets/img/dropbox/hn-hsg-2018-tam-giac.png)",
+        "options": [],
+        "answer": "$A(6;6)$, $B(4;-4)$, $C(16;-4)$.",
+        "solution": "Có $BC\\colon y=-4$ và $AH\\colon x=6$. Nếu $C=H$, thì $AC=AH$ không đi qua $P$. Nếu $B=H$, ta có $C=(14;-4)$, nên từ $P\\in AC$ suy ra $A=(6;28/3)$. Khi đó $I=(10;8/3)$ từ các đường trung trực của $AB$ và $BC$. Hệ số góc của $AI$ là $-5/3$, trong khi $BE$ trùng $HP$ có hệ số góc $1$, mâu thuẫn với $BE\\perp AI$. Trường hợp $E=A$ cũng không thể xảy ra vì $P\\notin AH$. Nếu $E=B$, thì $P\\in BC$, trái với $y_P=1$.\n\nVẽ đường kính $AF$. Hai góc vuông $AHB,AEB$ cho $A,H,B,E$ đồng viên. Góc định hướng giữa $EH$ và $EA$ bằng góc giữa $BH$ và $BA$ modulo $180^\\circ$. Do $A,B,C,F$ đồng viên và $BH$ cùng phương với $BC$, góc đó cũng bằng góc giữa $FC$ và $FA$. Vì $EA,FA$ cùng phương, ta có $HE\\parallel CF$, nên $HE\\perp AC$. Đường thẳng $AC$ qua $P$ với vectơ pháp tuyến $(5;5)$, nên $x+y=12$. Giao với $AH,BC$ lần lượt cho $A,C$ và trung điểm $M$ cho $B$. Với bộ tọa độ tìm được, $I=(10;0)$ cũng là hình chiếu $E$ của $B$ lên tia $AI$, và $HE$ cắt $AC$ đúng tại $P$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/plane-equation",
+        "skill": "Dùng dạng đoạn chắn để tính giao với đường chéo hình lập phương",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "IV.2a",
+        "prompt": "Cho hình lập phương $ABCD.A^{\\prime}B^{\\prime}C^{\\prime}D^{\\prime}$. Mặt phẳng $(P)$ cắt các tia $AB,AD,AA^{\\prime},AC^{\\prime}$ lần lượt tại $M,N,P,Q$, đều khác $A$. Chứng minh $\\sqrt3/AQ=1/AM+1/AN+1/AP$.",
+        "options": [],
+        "answer": "$\\frac{\\sqrt3}{AQ}=\\frac{1}{AM}+\\frac{1}{AN}+\\frac{1}{AP}$.",
+        "solution": "Chọn ba trục vuông góc theo $AB,AD,AA^{\\prime}$, gốc $A$. Đặt $u=AM$, $v=AN$, $w=AP$. Phương trình mặt phẳng là $x/u+y/v+z/w=1$. Điểm $Q$ có tọa độ $(t;t;t)$, $t>0$, nên $1/t=1/u+1/v+1/w$. Dùng $AQ=t\\sqrt3$ cho hệ thức cần chứng minh."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/plane-equation",
+        "skill": "So sánh độ dài đoạn trên đường chéo với khoảng cách đến mặt phẳng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "IV.2b",
+        "prompt": "Cho hình lập phương $ABCD.A^{\\prime}B^{\\prime}C^{\\prime}D^{\\prime}$. Mặt phẳng $(P)$ cắt các tia $AB,AD,AA^{\\prime},AC^{\\prime}$ lần lượt tại $M,N,P,Q$, đều khác $A$. Gọi $H$ là hình chiếu của $A$ lên $(P)$. Chứng minh $AQ<\\sqrt3\\,AH$.",
+        "options": [],
+        "answer": "$AQ<\\sqrt3\\,AH$.",
+        "solution": "Đặt $u=AM$, $v=AN$, $w=AP$. Trong hệ trục tại $A$ dọc theo ba cạnh, mặt phẳng có phương trình $x/u+y/v+z/w=1$. Vì thế $1/AH=\\sqrt{u^{-2}+v^{-2}+w^{-2}}$. Đường chéo có các tọa độ bằng nhau, cho $\\sqrt3/AQ=1/u+1/v+1/w$. Ba đoạn chắn đều dương nên tổng này lớn hơn $\\sqrt{u^{-2}+v^{-2}+w^{-2}}$. Đảo bất đẳng thức được kết luận."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tìm giá trị lớn nhất của biểu thức đối xứng bằng Cauchy–Schwarz",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "V",
+        "prompt": "Cho $a,b,c\\ge0$ và $a^2+b^2+c^2=1$. Tìm giá trị lớn nhất của $P=a+b+c-4abc$.",
+        "options": [],
+        "answer": "$\\sqrt2$, tại các hoán vị của $(1/\\sqrt2;1/\\sqrt2;0)$.",
+        "solution": "Chọn $a=\\max(a,b,c)$ và đặt $t=bc$. Ta có $a^2\\ge1/3$, nên $0\\le2t\\le b^2+c^2\\le2/3$. Theo Cauchy–Schwarz, $P^2=[a(1-4t)+(b+c)]^2\\le(1+2t)((1-4t)^2+1)=2-4t(1-8t^2)\\le2$ vì $t\\le1/3$. Tại $a=b=1/\\sqrt2$, $c=0$, ta có $P=\\sqrt2$. Dấu bằng buộc $t=0$, và hai thành phần còn lại bằng nhau."
+      }
+    ]
   }
 ]
