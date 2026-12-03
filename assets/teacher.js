@@ -37,7 +37,7 @@
     mxHint: 'Mỗi ô là số câu cần lấy ở mức đó; số nhỏ bên dưới là số câu đang có trong các bài đã chọn. Câu đúng sai xếp theo ý khó nhất trong 4 ý. Tổng của mỗi hàng tự điền vào ô Số câu hỏi ở trên.',
     mxShort: function (k, lv, w, h) { return k + ', ' + lv + ': chỉ có ' + h + ' câu (cần ' + w + ').'; }, mxLine: 'Ma trận', lvOf: 'mức'
   } : {
-    tqH: 'Build a test from the question bank', tqLead: function (n) { return 'The bank holds ' + n + ' questions from Lemonmath’s mini tests, each with its answer and an explanation. Choose lessons, choose how many questions (or split them with a 4-level matrix), then print.'; },
+    tqH: 'Build a test your way',
     grade: 'Grade or exam', pick: 'Choose…', lessons: 'Choose lessons', all: 'Select all', none: 'Clear', count: 'Number of questions', mc: 'Part I. Multiple choice', tf: 'Part II. True or false', sa: 'Part III. Short answer',
     have: 'available', codes: 'Versions', shuf: 'Shuffle options A, B, C, D in each version', expl: 'Print explanations with the answer key (options are then not shuffled, because explanations refer to the letters A, B, C, D)',
     title: 'Test title', titleV: 'MATHS TEST', sub: 'Subtitle (subject, class, time)', subV: function (g) { return 'Mathematics · ' + g + ' · Time allowed: 45 minutes'; },
@@ -78,7 +78,9 @@
     liveSkip: function (n) { return 'Đã bỏ ' + n + ' câu tự luận hoặc trả lời ngắn có đáp số không phải là một số (không chấm trực tiếp được).'; },
     verH: 'Mã đề và cách in'
   } : {
-    tqLead: function (n) { return 'The bank holds ' + fmtN(n) + ' questions from Lemonmath’s mini tests, each with its answer and an explanation. Choose lessons, then tick the questions yourself or let the computer pick at random by number or with a 4-level matrix; print several versions with the answer key.'; },
+    tqLead: function (n, nh) {
+      return 'Lemonmath offers <strong>' + fmtN(n + nh) + ' questions</strong>, each with an answer and an explanation. Choose the lessons, then pick questions yourself or have Lemonmath pick them at random based on your question count or a four-level matrix. Once your test is ready, you can print multiple versions with answer keys.';
+    },
     tl: 'Part IV. Written answers', partNames: ['Multiple choice', 'True or false', 'Short answer', 'Written answers'], partWord: 'PART',
     partNote: ['Choose one option for each question.', 'For each statement a), b), c), d), decide whether it is true or false.', 'Write your answer in the space.', 'Show your working on your answer paper.'],
     way: 'Choose the questions', wayHand: '✋ Pick them myself', wayAuto: '🎲 Pick at random',
