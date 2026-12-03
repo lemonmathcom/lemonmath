@@ -133,7 +133,7 @@ module.exports = function ({ int, pick, f, numeric }) {
     const side = int(r, 4, 18), n = int(r, 3, 10);
     if (inverse) {
       return numeric('So sánh chu vi khi ghép các hình có chung cạnh',
-        `Ghép một hình vuông với hai tam giác đều, mỗi tam giác dán ra ngoài trên một trong hai cạnh đối diện của hình vuông và có đúng một cạnh trùng với cạnh hình vuông. Hình ghép có chu vi $${6 * side}$ cm. Tổng chu vi của ba hình trước khi ghép là bao nhiêu xentimét?`,
+        `Ghép một hình vuông với hai tam giác đều, mỗi tam giác dán ra ngoài trên một trong hai cạnh đối diện của hình vuông và có đúng một cạnh trùng với cạnh hình vuông. Hình ghép có chu vi $${6 * side}$ cm. Tính tổng chu vi ban đầu của một hình vuông và hai tam giác đều theo xentimét.`,
         10 * side,
         `Gọi độ dài mỗi cạnh hình vuông là $a$. Hai tam giác đều cũng có cạnh dài $a$. Đường bao hình ghép gồm hai cạnh vuông còn lộ và bốn cạnh tam giác còn lộ, nên $6a=${6 * side}$ và $a=${side}$. Tổng chu vi trước khi ghép là $(4+3+3)a=${10 * side}$ cm.`,
         [8 * side, 12 * side, 6 * side + 2]);
