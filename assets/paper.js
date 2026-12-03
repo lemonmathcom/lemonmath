@@ -79,7 +79,6 @@
       var title = first.querySelector('h2');
       var subtitle = first.querySelector('p:not(.tq-fields)');
       if (!doc.key && title) {
-        first.setAttribute('data-exam-code', doc.code || '');
         window.lmDocument.applyHeader(first, settings, { language: language, kind: kind, title: title.textContent,
           subtitle: subtitle && subtitle.textContent, duration: doc.duration });
         title.hidden = true;
