@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'tools/r2/past-paper-footer-inputs.json'
+      - '.github/workflows/past-paper-footers.yml'
 
 permissions:
   contents: read
@@ -21,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
-      - run: python -m pip install pymupdf==2.2 opencv-python-headless==5.1.0
+      - run: python -m pip install pymupdf==2.2 opencv-python-headless==5.1.0.95
       - name: Verify and upload the reviewed exam PDFs
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
