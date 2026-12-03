@@ -23,6 +23,7 @@ const zlib = require('zlib');
 const katex = require('katex');
 const { marked } = require('marked');
 const { render, esc, parseQuiz, optCols } = require('./render.js');
+const { renderMiniTests } = require('./lesson-mini-tests.js');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
@@ -806,6 +807,9 @@ function lessonPage(lang, ls) {
     : '';
   const isPaper = meta.type === 'paper';
   const paperText = isPaper || meta.type === 'test' || meta.type === 'exam';
+  const miniTests = paperText || meta.type === 'guide' ? null : renderMiniTests(C.body, gFolder(g) + '/' + ls.id, {
+    marked, katex, lang, warn: (m) => warn(C.rel + ' (mini test): ' + m)
+  });
   const metaLine = esc(isPaper ? (lang === 'vi' ? 'Đề' : 'Paper') : T.lesson) + ' ' + ls.number + (meta.minutes && !isPaper ? ' · ' + meta.minutes + ' ' + T.minRead : '') +
     (C.modified ? ' · ' + esc(T.updated) + ' <time datetime="' + C.modified + '">' + new Date(C.modified + 'T00:00:00Z').toLocaleDateString(LANG[lang].locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) + '</time>' : '');
   const pager = '<nav class="pager" aria-label="' + esc(T.lessonNav) + '">\n' +
@@ -815,7 +819,7 @@ function lessonPage(lang, ls) {
   const body = '<article class="lesson" data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + toc + '\n' +
-    '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(r.html, d, lang, C.rel) + '\n</div>\n' +
+    '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(r.html + (miniTests ? miniTests.html : ''), d, lang, C.rel) + '\n</div>\n' +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a></div>\n' + offBox(lang, d, g, ch) +
     '</article>\n' + pager;
   const learning = {
@@ -827,7 +831,7 @@ function lessonPage(lang, ls) {
   if (C.modified) learning.dateModified = C.modified;
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(meta.title + ' | ' + (g.exam ? g[lang] : (lang === 'vi' ? 'Toán lớp ' + g.n : 'Grade ' + g.n + ' Maths'))), description: meta.description, ogType: 'article', body,
-    math: r.math > 0, level: g.level, side: { grade: g, lesson: ls.id, chapter: ch.id },
+    math: r.math > 0 || !!miniTests?.math, level: g.level, side: { grade: g, lesson: ls.id, chapter: ch.id },
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
     scripts: [].concat(r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]

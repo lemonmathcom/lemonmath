@@ -142,7 +142,7 @@ function hideMath(text, store) {
   return text;
 }
 
-function blocks(text, parse, restoreCode, warn, lang, uid) {
+function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
   const re = /^:::([a-z]+)[ \t]*([^\n]*)\n([\s\S]*?)^:::[ \t]*$/gm;
   let out = '';
   let last = 0;
@@ -204,7 +204,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid) {
         list.forEach((it, j) => {
           const t = it.type;
           n++;
-          const name = 'qz' + qzNo + '-' + n;
+          const name = (opts.quizPrefix || '') + 'qz' + qzNo + '-' + n;
           html += '<div class="qz-item" data-type="' + t + '" data-key="' + esc(t === 'sa' ? it.key.replace(',', '.') : it.key) + '"' + (it.lv && it.lv.length ? ' data-lv="' + esc(it.lv.join(' ')) + '"' : '') + '><div class="qz-q"><b>' + L.q + ' ' + (j + 1) + '.</b> ' + inl(it.q) + '</div>';
           if (t === 'mc') html += '<ul class="qz-opts cols-' + optCols(it.opts) + '">' + it.opts.map((o, i) => { const c = 'ABCD'[i]; return '<li><label><input type="radio" name="' + name + '" value="' + c + '"> <b>' + c + '.</b> ' + inl(o.replace(/\.\s*$/, '')) + '</label></li>'; }).join('') + '</ul>';
           if (t === 'tf') html += '<table class="qz-tf"><tbody>' + it.opts.map((o, i) => { const c = 'abcd'[i]; return '<tr><td><b>' + c + ')</b> ' + inl(o) + '</td><td><label><input type="radio" name="' + name + c + '" value="T"> ' + L.T + '</label></td><td><label><input type="radio" name="' + name + c + '" value="F"> ' + L.F + '</label></td></tr>'; }).join('') + '</tbody></table>';
@@ -214,11 +214,12 @@ function blocks(text, parse, restoreCode, warn, lang, uid) {
         });
         html += '</div>';
       });
-      out += '<section class="box box-quiz" data-quiz' + (title === 'test' ? ' data-count' : '') + (PAPER ? ' data-paper' : '') + '><div class="box-title"><span class="box-kind">' + (title === 'exam' || title === 'test' ? L.examKind : L.kind) + '</span>' + (title && title !== 'exam' && title !== 'test' ? ' ' + esc(title) : '') + '</div><div class="box-body">' +
-        '<p class="qz-note">' + (title === 'test' ? L.noteTest : PAPER ? paperNote(L, items) : L.note) + '</p>' + html +
+      const heading = opts.extraQuiz ? '' : '<div class="box-title"><span class="box-kind">' + (title === 'exam' || title === 'test' ? L.examKind : L.kind) + '</span>' + (title && title !== 'exam' && title !== 'test' ? ' ' + esc(title) : '') + '</div>';
+      out += '<section class="box box-quiz" data-quiz' + (title === 'test' ? ' data-count' : '') + (PAPER ? ' data-paper' : '') + '>' + heading + '<div class="box-body">' +
+        '<p class="qz-note">' + (title === 'test' ? L.noteTest : PAPER || opts.extraQuiz ? paperNote(L, items) : L.note) + '</p>' + html +
         '<p class="qz-actions"><button type="button" class="btn qz-submit" hidden>' + L.submit + '</button> <button type="button" class="btn btn-outline qz-retry" hidden>' + L.retry + '</button> <span class="qz-score" aria-live="polite"></span></p>' +
         '<details class="qz-keys"><summary>' + L.keys + '</summary><ol>' + keys + '</ol></details></div></section>';
-      apx += '<h3>' + (title === 'exam' || title === 'test' ? L.keys : APPENDIX.quiz[lang]) + '</h3><ol class="pa-keys">' + keys + '</ol>';
+      if (!opts.extraQuiz) apx += '<h3>' + (title === 'exam' || title === 'test' ? L.keys : APPENDIX.quiz[lang]) + '</h3><ol class="pa-keys">' + keys + '</ol>';
     } else if (type === 'exercise') {
       // :::exercise [title]  statement  ::hint  knowledge + steps  ::solution  worked solution  :::
       exNo++;
@@ -262,7 +263,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid) {
   return out;
 }
 
-function addHeadingIds(html, store, list) {
+function addHeadingIds(html, store, list, prefix = '') {
   const seen = {};
   return html.replace(/<h([23])(?:\s[^>]*)?>([\s\S]*?)<\/h\1>/g, (m, level, inner) => {
     const plain = inner
@@ -271,7 +272,7 @@ function addHeadingIds(html, store, list) {
       .replace(/&[a-z]+;/g, ' ');
     const base = slugify(plain) || 'section';
     seen[base] = (seen[base] || 0) + 1;
-    const id = seen[base] > 1 ? base + '-' + seen[base] : base;
+    const id = prefix + (seen[base] > 1 ? base + '-' + seen[base] : base);
     if (level === '2') list.push({ id, html: inner });
     return '<h' + level + ' id="' + id + '">' + inner + '</h' + level + '>';
   });
@@ -317,10 +318,10 @@ function render(md, opts) {
   const parse = (s) => drawOpts(marked.parse(mcOpts(parts(restoreCode(s))).replace(/[ \t]+\n(?=⟦O)/g, '\n'), { gfm: true, breaks: false, async: false }));
 
   const lang = opts.lang === 'vi' ? 'vi' : 'en';
-  let html = blocks(text, parse, restoreCode, warn, lang, opts.uid || { n: 1 });
+  let html = blocks(text, parse, restoreCode, warn, lang, opts.uid || { n: 1 }, opts);
 
   const headings = [];
-  html = addHeadingIds(html, store, headings);
+  html = addHeadingIds(html, store, headings, opts.quizPrefix);
 
   const drawMath = (s) => s.replace(/⟦M(\d+)⟧/g, (m, i) => {
     const item = store[+i];

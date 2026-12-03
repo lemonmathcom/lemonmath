@@ -549,9 +549,62 @@
   window.lmFeedback = feedback;
 
   /* ---------- mini test: mark like the graduation exam ---------- */
+  var miniTests = $('.mini-tests');
+  var initialQuiz = miniTests && $('[data-quiz]', miniTests.closest('article'));
+  var similarTest = miniTests && $('#mini-test-similar', miniTests);
+  var harderTest = miniTests && $('#mini-test-harder', miniTests);
+
+  function recommendMiniTest(qz, got, max, note) {
+    // Compare the unrounded percentage using whole hundredths of a point.
+    var passed = Math.round(got * 100) * 4 >= Math.round(max * 100) * 3;
+    var isHarder = harderTest.contains(qz);
+    var msg = isHarder && passed
+      ? (isVi ? 'Bạn đã đạt từ 75% ở đề nâng cao.' : 'You scored at least 75% on the harder test.')
+      : passed ? (isVi ? 'Bạn đã đạt từ 75%. ' : 'You scored at least 75%. ')
+        : (isVi ? 'Bạn đạt dưới 75%. ' : 'You scored below 75%. ');
+    var target, label;
+    if (isHarder) {
+      target = harderTest;
+      if (!passed) label = isVi ? 'Luyện lại đề nâng cao' : 'Practise the harder test again';
+    } else if (passed) {
+      target = harderTest;
+      label = isVi ? 'Làm đề nâng cao' : 'Take the harder test';
+    } else if (qz === initialQuiz) {
+      target = similarTest;
+      label = isVi ? 'Làm đề tương tự' : 'Take a similar test';
+    } else {
+      target = initialQuiz;
+      label = isVi ? 'Luyện lại đề ban đầu' : 'Practise the first test again';
+    }
+    note.textContent = msg;
+    if (label) {
+      var button = d.createElement('button');
+      button.type = 'button';
+      button.className = 'btn btn-outline';
+      button.textContent = label;
+      button.addEventListener('click', function () {
+        if (target !== initialQuiz) target.open = true;
+        var redo = $('.qz-retry', target);
+        if (!redo.hidden) redo.click();
+        target.scrollIntoView({ block: 'start' });
+        $('input', target).focus({ preventScroll: true });
+      });
+      note.appendChild(button);
+    }
+    note.hidden = false;
+  }
+
   $$('[data-quiz]').forEach(function (qz) {
     var submit = $('.qz-submit', qz), retry = $('.qz-retry', qz), out = $('.qz-score', qz), keys = $('.qz-keys', qz);
     if (!submit) return;
+    var note;
+    if (initialQuiz && harderTest && similarTest && (qz === initialQuiz || miniTests.contains(qz))) {
+      note = d.createElement('span');
+      note.className = 'qz-recommendation';
+      note.hidden = true;
+      note.setAttribute('aria-live', 'polite');
+      out.parentNode.appendChild(note);
+    }
     submit.hidden = false;
     if (keys) keys.hidden = true;
     var num = function (s) { s = String(s).replace(/\s/g, '').replace(',', '.'); return s === '' ? NaN : Number(s); };
@@ -602,6 +655,7 @@
         : (isVi ? 'Điểm của bạn: ' : 'Your score: ') + fmt(got) + ' / ' + fmt(max) + (isVi ? ' (quy ra thang 10: ' : ' (out of 10: ') + fmt(got / max * 10) + ')';
       qz.lmStats = st; qz.lmLv = lv;
       submit.hidden = true; retry.hidden = false;
+      if (note && max) recommendMiniTest(qz, got, max, note);
       if (!qz.hasAttribute('data-paper') && max) journal.add({ q: $$('[data-quiz]').indexOf(qz), k: plain ? 'test' : 'quiz', g: Math.round(got * 1000) / 1000, m: max, v: lv });
       if (!qz.hasAttribute('data-paper')) feedback.show(submit.parentNode, got, max, st, 'lm-score:' + location.pathname + '#' + $$('[data-quiz]').indexOf(qz));
       d.dispatchEvent(new CustomEvent('lm-quiz-marked'));
@@ -611,6 +665,7 @@
       $$('.qz-item, li, tr', qz).forEach(function (x) { x.classList.remove('qz-ok', 'qz-no', 'qz-right', 'qz-wrong'); });
       $$('.qz-expl', qz).forEach(function (x) { x.hidden = true; });
       out.textContent = ''; submit.hidden = false; retry.hidden = true;
+      if (note) { note.hidden = true; note.textContent = ''; }
       qz.lmStats = null; feedback.clear(submit.parentNode);
     });
   });
