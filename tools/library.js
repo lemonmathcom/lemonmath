@@ -96,7 +96,7 @@ for (const row of documents) {
     ? (row.loai === 'phieu-on-tap' || row.loai === 'de-luyen' && Number.isInteger(row.phut) && row.phut > 0) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)
     : validPdf.test(row.tep_pdf) && (!row.tep_loi_giai || validPdf.test(row.tep_loi_giai));
   if (!/^[a-z2-7]{6}$/.test(row.ma) || !Object.hasOwn(libraryText.vi.types, row.loai) ||
-      !validFile) {
+      !validFile || (row.phien_ban_pdf != null && (!row.tep_pdf || !/^[a-f0-9]{8}$/.test(row.phien_ban_pdf)))) {
     throw new Error('Invalid library entry in data/library.json: ' + row.ma);
   }
   if (row.loai === 'de-cuong' && !row.tep_loi_giai) {
@@ -142,9 +142,11 @@ function libraryCard(row, lang, period) {
   const solutions = related
     ? lookupUrl(row.phieu_on_cung_lop) + '#loi-giai'
     : lookup + (row.slug || row.tep_loi_giai ? '#loi-giai' : '');
+  // A revised PDF keeps its object key and gets a fresh CDN cache key for the download.
+  const pdfQuery = '?download=1' + (row.phien_ban_pdf ? '&v=' + row.phien_ban_pdf : '');
   const primary = row.slug
     ? `<a class="btn" href="${lookup}" aria-describedby="${titleId}">${esc(row.loai === 'de-luyen' ? T.onlineExam : T.online)}</a>`
-    : `<a class="btn" href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + '?download=1')}" download aria-describedby="${titleId}">${esc(T.pdf)}</a>`;
+    : `<a class="btn" href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + pdfQuery)}" download aria-describedby="${titleId}">${esc(T.pdf)}</a>`;
   const [time, purpose] = studyUse(row, T, period);
 
   return `<article class="card library-card" data-library-grade="${esc(row.lop)}" data-library-type="${esc(row.loai)}" data-library-period="${esc(period)}" aria-labelledby="${titleId}">

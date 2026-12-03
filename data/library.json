@@ -51,6 +51,7 @@
     "lop": 9,
     "tieu_de": "Đề kiểm tra giữa học kì I Toán 9 năm học 2026–2027, Trường THCS Lam Sơn (Lâm Đồng)",
     "loai": "de-thi",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-09/giua-hk1/2026-2027/zhkck7/lemonmath_L09_giua-hk1_2026-2027_truong-thcs-lam-son-lam-dong_de.pdf"
   },
   {
@@ -58,6 +59,7 @@
     "lop": 11,
     "tieu_de": "Đề kiểm tra cuối kì I Toán 11 năm học 2025–2026, Trường THPT Hòa Vang (Đà Nẵng)",
     "loai": "de-thi",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-11/cuoi-hk1/2025-2026/py3gqz/lemonmath_L11_cuoi-hk1_2025-2026_truong-thpt-hoa-vang-da-nang_de.pdf"
   },
   {
@@ -65,6 +67,7 @@
     "lop": 12,
     "tieu_de": "Đề thi tốt nghiệp THPT môn Toán năm 2026 lần 2, mã đề 0110",
     "loai": "de-thi",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/ky-thi/tn-thpt/de-chinh-thuc/2025-2026/dca74v/lemonmath_L12_tn-chinh-thuc_2025-2026_bo-giao-duc-va-dao-tao_de.pdf"
   },
   {
@@ -317,6 +320,7 @@
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 10 năm học 2025–2026, Trường THPT Lê Quý Đôn (Quảng Trị)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-10/cuoi-hk2/2025-2026/anbcmq/lemonmath_L10_cuoi-hk2_2025-2026_truong-thpt-le-quy-don-quang-tri_de.pdf"
   },
   {
@@ -324,6 +328,7 @@
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 10 năm học 2025–2026, Trường THPT Thiệu Hóa (Thanh Hóa)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-10/cuoi-hk2/2025-2026/b46aan/lemonmath_L10_cuoi-hk2_2025-2026_truong-thpt-thieu-hoa-thanh-hoa_de.pdf"
   },
   {
@@ -352,6 +357,7 @@
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 11 năm học 2025–2026, Trường THPT Lê Quý Đôn (Quảng Trị)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-11/cuoi-hk2/2025-2026/rstzba/lemonmath_L11_cuoi-hk2_2025-2026_truong-thpt-le-quy-don-quang-tri_de.pdf"
   },
   {
@@ -359,6 +365,7 @@
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 11 năm học 2025–2026, Trường THPT Phan Châu Trinh (Đà Nẵng)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-11/cuoi-hk2/2025-2026/wyo5zl/lemonmath_L11_cuoi-hk2_2025-2026_truong-thpt-phan-chau-trinh-da-nang_de.pdf"
   },
   {
@@ -373,6 +380,7 @@
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 12 năm học 2025–2026, Trường THPT Đông Hà (Quảng Trị)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-12/cuoi-hk2/2025-2026/ozyl4t/lemonmath_L12_cuoi-hk2_2025-2026_truong-thpt-dong-ha-quang-tri_de.pdf"
   },
   {
@@ -380,6 +388,7 @@
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 12 năm học 2025–2026, Trường THPT Lê Quý Đôn (Hải Phòng)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-12/cuoi-hk2/2025-2026/pcfpz6/lemonmath_L12_cuoi-hk2_2025-2026_truong-thpt-le-quy-don-hai-phong_de.pdf"
   },
   {
@@ -387,6 +396,7 @@
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 12 năm học 2025–2026, Trường THPT Ngô Gia Tự (Đắk Lắk)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-12/cuoi-hk2/2025-2026/u5gtmc/lemonmath_L12_cuoi-hk2_2025-2026_truong-thpt-ngo-gia-tu-dak-lak_de.pdf"
   },
   {
@@ -394,6 +404,7 @@
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 12 năm học 2025–2026, Trường THPT Đỗ Đăng Tuyển (Đà Nẵng)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-12/cuoi-hk2/2025-2026/zzbxb4/lemonmath_L12_cuoi-hk2_2025-2026_truong-thpt-do-dang-tuyen-da-nang_de.pdf"
   },
   {
@@ -513,6 +524,7 @@
     "lop": 6,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 6 năm học 2025–2026, Trường THCS Chúc Sơn (Hà Nội)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-06/cuoi-hk2/2025-2026/z2ti3o/lemonmath_L06_cuoi-hk2_2025-2026_truong-thcs-chuc-son-ha-noi_de.pdf"
   },
   {
@@ -541,6 +553,7 @@
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 10 năm học 2025–2026, Trường THPT Giao Thủy (Ninh Bình)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-10/cuoi-hk2/2025-2026/gykbp5/lemonmath_L10_cuoi-hk2_2025-2026_truong-thpt-giao-thuy-ninh-binh_de.pdf"
   },
   {
@@ -548,6 +561,7 @@
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 11 năm học 2025–2026, Trường THPT Đông Hà (Quảng Trị)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-11/cuoi-hk2/2025-2026/4aty47/lemonmath_L11_cuoi-hk2_2025-2026_truong-thpt-dong-ha-quang-tri_de.pdf"
   },
   {
@@ -555,6 +569,7 @@
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 12 năm học 2025–2026, Trường THPT Kiến An (Hải Phòng)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-12/cuoi-hk2/2025-2026/35heli/lemonmath_L12_cuoi-hk2_2025-2026_truong-thpt-kien-an-hai-phong_de.pdf"
   },
   {
@@ -612,6 +627,7 @@
     "lop": 7,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 7 năm học 2025–2026, Trường PTDTBT THCS Thái Niên (Lào Cai)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-07/cuoi-hk1/2025-2026/j4eb2m/lemonmath_L07_cuoi-hk1_2025-2026_truong-ptdtbt-thcs-thai-nien-lao-cai_de.pdf"
   },
   {
@@ -662,6 +678,7 @@
     "lop": 8,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 8 năm học 2025–2026, Trường PTDTBT THCS Nậm Mòn (Lào Cai)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-08/cuoi-hk1/2025-2026/ejhv4z/lemonmath_L08_cuoi-hk1_2025-2026_truong-ptdtbt-thcs-nam-mon-lao-cai_de.pdf"
   },
   {
@@ -712,6 +729,7 @@
     "lop": 9,
     "loai": "de-thi",
     "tieu_de": "Đề khảo sát cuối học kì 1 Toán 9 năm học 2025–2026, Sở Giáo dục và Đào tạo Hưng Yên (Hưng Yên)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-09/cuoi-hk1/2025-2026/gdqtpi/lemonmath_L09_cuoi-hk1_2025-2026_so-giao-duc-va-dao-tao-hung-yen-hung-yen_de.pdf"
   },
   {
@@ -762,6 +780,7 @@
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề khảo sát cuối học kì 1 Toán 10 năm học 2025–2026, Sở Giáo dục và Đào tạo Hưng Yên (Hưng Yên)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-10/cuoi-hk1/2025-2026/yiki36/lemonmath_L10_cuoi-hk1_2025-2026_so-giao-duc-va-dao-tao-hung-yen-hung-yen_de.pdf"
   },
   {
@@ -769,6 +788,7 @@
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 10 năm học 2025–2026, Trường THPT Hòa Vang (Đà Nẵng)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-10/cuoi-hk1/2025-2026/snorg2/lemonmath_L10_cuoi-hk1_2025-2026_truong-thpt-hoa-vang-da-nang_de.pdf"
   },
   {
@@ -776,6 +796,7 @@
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 10 năm học 2025–2026, Trường THPT Vạn Xuân - HĐ (Hà Nội)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-10/cuoi-hk1/2025-2026/l3ykrf/lemonmath_L10_cuoi-hk1_2025-2026_truong-thpt-van-xuan-hd-ha-noi_de.pdf"
   },
   {
@@ -783,6 +804,7 @@
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 10 năm học 2025–2026, Trường THPT số 1 Ngô Gia Tự (Đắk Lắk)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-10/cuoi-hk1/2025-2026/4idahd/lemonmath_L10_cuoi-hk1_2025-2026_truong-thpt-so-1-ngo-gia-tu-dak-lak_de.pdf"
   },
   {
@@ -790,6 +812,7 @@
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 10 năm học 2025–2026, Trường THPT Đô Lương 1 (Nghệ An)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-10/cuoi-hk1/2025-2026/7hxgmw/lemonmath_L10_cuoi-hk1_2025-2026_truong-thpt-do-luong-1-nghe-an_de.pdf"
   },
   {
@@ -812,6 +835,7 @@
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề khảo sát cuối học kì 1 Toán 11 năm học 2025–2026, Sở Giáo dục và Đào tạo Hưng Yên (Hưng Yên)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-11/cuoi-hk1/2025-2026/a5qfs2/lemonmath_L11_cuoi-hk1_2025-2026_so-giao-duc-va-dao-tao-hung-yen-hung-yen_de.pdf"
   },
   {
@@ -819,6 +843,7 @@
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 11 năm học 2025–2026, Trường THPT Cù Chính Lan (Phú Thọ)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-11/cuoi-hk1/2025-2026/6zsuhg/lemonmath_L11_cuoi-hk1_2025-2026_truong-thpt-cu-chinh-lan-phu-tho_de.pdf"
   },
   {
@@ -826,6 +851,7 @@
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 11 năm học 2025–2026, Trường THPT Duy Tân (Quảng Ngãi)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-11/cuoi-hk1/2025-2026/r26dly/lemonmath_L11_cuoi-hk1_2025-2026_truong-thpt-duy-tan-quang-ngai_de.pdf"
   },
   {
@@ -833,6 +859,7 @@
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 11 năm học 2025–2026, Trường THPT Krông Bông (Đắk Lắk)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-11/cuoi-hk1/2025-2026/u6kuvd/lemonmath_L11_cuoi-hk1_2025-2026_truong-thpt-krong-bong-dak-lak_de.pdf"
   },
   {
@@ -840,6 +867,7 @@
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 11 năm học 2025–2026, Trường THPT Nguyễn Thái Bình (TP. Hồ Chí Minh)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-11/cuoi-hk1/2025-2026/irxj63/lemonmath_L11_cuoi-hk1_2025-2026_truong-thpt-nguyen-thai-binh-tp-ho-chi-m_de.pdf"
   },
   {
@@ -862,6 +890,7 @@
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 12 năm học 2025–2026, Sở Giáo dục và Đào tạo thành phố Cần Thơ (Cần Thơ)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-12/cuoi-hk1/2025-2026/hnlqgp/lemonmath_L12_cuoi-hk1_2025-2026_so-giao-duc-va-dao-tao-thanh-pho-can-tho_de.pdf"
   },
   {
@@ -869,6 +898,7 @@
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 12 năm học 2025–2026, Trường THPT Nguyễn Thái Bình (TP. Hồ Chí Minh)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-12/cuoi-hk1/2025-2026/n7r7fh/lemonmath_L12_cuoi-hk1_2025-2026_truong-thpt-nguyen-thai-binh-tp-ho-chi-m_de.pdf"
   },
   {
@@ -876,6 +906,7 @@
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 12 năm học 2025–2026, Trường THPT Nhữ Văn Lan (Hải Phòng)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-12/cuoi-hk1/2025-2026/y5yix3/lemonmath_L12_cuoi-hk1_2025-2026_truong-thpt-nhu-van-lan-hai-phong_de.pdf"
   },
   {
@@ -883,6 +914,7 @@
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 12 năm học 2025–2026, Trường THPT chuyên Lê Khiết (Quảng Ngãi)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-12/cuoi-hk1/2025-2026/adrh34/lemonmath_L12_cuoi-hk1_2025-2026_truong-thpt-chuyen-le-khiet-quang-ngai_de.pdf"
   },
   {
@@ -890,6 +922,7 @@
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 12 năm học 2025–2026, Trường THPT số 1 Ngô Gia Tự (Đắk Lắk)",
+    "phien_ban_pdf": "6fb7a35f",
     "tep_pdf": "kho-de-thi/lop-12/cuoi-hk1/2025-2026/wlb4r7/lemonmath_L12_cuoi-hk1_2025-2026_truong-thpt-so-1-ngo-gia-tu-dak-lak_de.pdf"
   },
   {
