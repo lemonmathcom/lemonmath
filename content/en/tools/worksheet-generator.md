@@ -9,6 +9,8 @@ Students and teachers can make a worksheet without an account. Once the question
 
 For worksheets with multiple-choice or true-or-false questions, press **Submit** to see your score out of 10 and how you did on each question. The correct answer and any worked solution open beneath each question you got wrong. Use **Show answer** to review other questions. Each quiz question is worth the same. To get a true-or-false question right, answer every statement correctly. Check short and written answers against the answer key.
 
+After reviewing the worked solutions, press **Retry incorrect questions** below your score to practise the questions you got wrong. Press **Back to full results** to see your original score and answers.
+
 The worksheet takes its questions from one of two places, chosen under **Take the questions from**:
 
 - **Question bank**: questions with answers and explanations from Lemonmath's lessons and question bank, the same source as the test builder.

@@ -71,12 +71,14 @@
       version: 'Mã đề', question: 'Câu', answer: 'Đáp số', working: 'Bài làm của em',
       check: 'Xem đáp án', rightAnswer: 'Đáp án đúng', T: 'Đúng', F: 'Sai', explain: 'Lời giải', source: 'Nguồn',
       submit: 'Nộp bài', retry: 'Làm lại trắc nghiệm', score: 'Điểm trắc nghiệm',
+      retryWrong: 'Làm lại các câu sai', practice: 'Luyện lại các câu sai', practiceScore: 'Điểm luyện lại', back: 'Về kết quả cả phiếu',
       correct: 'Đúng', incorrect: 'Sai', blank: 'Bỏ trống', incomplete: 'Chưa trả lời đủ các ý',
       correctCount: (right, total) => 'Đúng ' + right + '/' + total + ' câu trắc nghiệm.'
     } : {
       version: 'Version', question: 'Question', answer: 'Your answer', working: 'Your working',
       check: 'Show answer', rightAnswer: 'Correct answer', T: 'True', F: 'False', explain: 'Worked solution', source: 'Source',
       submit: 'Submit', retry: 'Retry quiz', score: 'Quiz score',
+      retryWrong: 'Retry incorrect questions', practice: 'Practise incorrect questions', practiceScore: 'Practice score', back: 'Back to full results',
       correct: 'Correct', incorrect: 'Incorrect', blank: 'Unanswered', incomplete: 'Some statements unanswered',
       correctCount: (right, total) => right + ' of ' + total + ' quiz questions correct.'
     };
@@ -117,7 +119,8 @@
     }
 
     function addGrading(page, items) {
-      const rows = Array.from(page.querySelectorAll('.ws-study-question')).flatMap((section, index) => {
+      const sections = Array.from(page.querySelectorAll('.ws-study-question'));
+      const rows = sections.flatMap((section, index) => {
         const key = items[index].key;
         if (!key) return [];
         const groups = new Map();
@@ -125,54 +128,108 @@
           if (!groups.has(radio.name)) groups.set(radio.name, []);
           groups.get(radio.name).push(radio);
         }
-        return [{ key, groups: [...groups.values()], mark: section.querySelector('.ws-study-mark'), answer: section.querySelector('details.ws-study-answer') }];
+        return [{ section, key, groups: [...groups.values()], mark: section.querySelector('.ws-study-mark'), answer: section.querySelector('details.ws-study-answer') }];
       });
       if (!rows.length) return;
 
-      const result = d.createElement('div');
-      result.className = 'ws-study-result';
-      result.hidden = true;
-      result.tabIndex = -1;
-      result.setAttribute('role', 'status');
-      page.prepend(result);
+      const review = d.createElement('div');
+      review.className = 'ws-study-result';
+      review.hidden = true;
+      review.innerHTML = '<h3 class="ws-practice-title" tabindex="-1" hidden>' + esc(T.practice) + '</h3>' +
+        '<div class="ws-study-score" role="status" tabindex="-1"></div><div class="ws-review-actions">' +
+        '<button type="button" class="btn ws-retry-wrong" hidden>' + esc(T.retryWrong) + '</button>' +
+        '<button type="button" class="btn btn-outline ws-review-full" hidden>' + esc(T.back) + '</button></div>';
+      page.prepend(review);
+      const result = review.querySelector('.ws-study-score');
+      const heading = review.querySelector('.ws-practice-title');
+      const retryWrong = review.querySelector('.ws-retry-wrong');
+      const back = review.querySelector('.ws-review-full');
       const button = d.createElement('button');
       button.type = 'button';
       button.className = 'btn ws-study-submit';
       button.textContent = T.submit;
       page.append(button);
       const format = new Intl.NumberFormat(vi ? 'vi' : 'en', { maximumFractionDigits: 2 });
+      let practice = null;
+      let fullAttempt = null;
+      let wrong = [];
+      let graded = false;
+
+      function showQuestions(selected) {
+        const visible = selected && new Set(selected.map((row) => row.section));
+        for (const section of sections) section.hidden = Boolean(visible && !visible.has(section));
+        for (const part of page.querySelectorAll('.ws-study-part')) {
+          part.hidden = !part.querySelector('.ws-study-question:not([hidden])');
+        }
+      }
+
+      function startAttempt(selected) {
+        graded = false;
+        for (const row of selected) {
+          row.mark.textContent = '';
+          delete row.mark.dataset.result;
+          row.mark.hidden = row.answer.hidden = true;
+          row.answer.open = false;
+          for (const radio of row.groups.flat()) {
+            radio.disabled = false;
+            radio.checked = false;
+          }
+        }
+        result.textContent = '';
+        retryWrong.hidden = true;
+        heading.hidden = back.hidden = !practice;
+        review.hidden = !practice;
+        button.hidden = false;
+        button.textContent = T.submit;
+        if (practice) heading.focus();
+        else rows[0].groups[0][0].focus();
+      }
+
+      function showResult(attempt) {
+        graded = true;
+        wrong = [];
+        let correct = 0;
+        for (const { row, answers, status } of attempt) {
+          if (status === 'correct') correct++;
+          if (status === 'incorrect') wrong.push(row);
+          row.mark.textContent = T[status];
+          row.mark.dataset.result = status;
+          row.mark.hidden = row.answer.hidden = false;
+          row.answer.open = status === 'incorrect';
+          row.groups.forEach((group, index) => group.forEach((radio) => {
+            radio.checked = radio.value === answers[index];
+            radio.disabled = true;
+          }));
+        }
+        result.innerHTML = '<p class="mpb-score">' + esc(practice ? T.practiceScore : T.score) + ' <strong>' +
+          format.format(10 * correct / attempt.length) + ' / 10</strong></p><p>' + esc(T.correctCount(correct, attempt.length)) + '</p>';
+        heading.hidden = true;
+        back.hidden = !practice;
+        retryWrong.hidden = !wrong.length;
+        review.hidden = false;
+        button.textContent = T.retry;
+        button.hidden = Boolean(practice);
+        result.focus();
+      }
 
       button.onclick = () => {
-        const submitting = result.hidden;
-        let correct = 0;
-        for (const row of rows) {
-          if (submitting) {
-            const status = markQuestion(row.key, row.groups.map((group) => group.find((radio) => radio.checked)?.value || ''));
-            if (status === 'correct') correct++;
-            row.mark.textContent = T[status];
-            row.mark.dataset.result = status;
-            row.answer.open = status === 'incorrect';
-          } else {
-            row.mark.textContent = '';
-            delete row.mark.dataset.result;
-            row.answer.open = false;
-          }
-          row.mark.hidden = row.answer.hidden = !submitting;
-          for (const radio of row.groups.flat()) {
-            radio.disabled = submitting;
-            if (!submitting) radio.checked = false;
-          }
-        }
-        result.hidden = !submitting;
-        button.textContent = submitting ? T.retry : T.submit;
-        if (submitting) {
-          result.innerHTML = '<p class="mpb-score">' + esc(T.score) + ' <strong>' + format.format(10 * correct / rows.length) +
-            ' / 10</strong></p><p>' + esc(T.correctCount(correct, rows.length)) + '</p>';
-          result.focus();
-        } else {
-          result.textContent = '';
-          rows[0].groups[0][0].focus();
-        }
+        if (graded) { startAttempt(rows); return; }
+        const attempt = (practice || rows).map((row) => {
+          const answers = row.groups.map((group) => group.find((radio) => radio.checked)?.value || '');
+          return { row, answers, status: markQuestion(row.key, answers) };
+        });
+        if (!practice) fullAttempt = attempt;
+        showResult(attempt);
+      };
+      retryWrong.onclick = () => {
+        practice = wrong;
+        showQuestions(practice);
+        startAttempt(practice);
+      };
+      back.onclick = () => {
+        practice = null;
+        showQuestions(null);
+        showResult(fullAttempt);
       };
     }
 
@@ -182,9 +239,9 @@
       const page = d.createElement('div');
       page.lang = sheet.language;
       const parts = sheet.versions[index].parts;
-      page.innerHTML = parts.map((part, i) => (part.title ? '<h3>' + esc(part.title) + '</h3>' : '') +
+      page.innerHTML = parts.map((part, i) => '<div class="ws-study-part">' + (part.title ? '<h3>' + esc(part.title) + '</h3>' : '') +
         (part.instructions ? '<p>' + esc(part.instructions) + '</p>' : '') +
-        part.questions.map((item, j) => question(item, index, i, j + 1)).join('')).join('');
+        part.questions.map((item, j) => question(item, index, i, j + 1)).join('') + '</div>').join('');
       if (bankPage) page.querySelectorAll('img[src], a[href]').forEach((node) => {
         const attr = node.matches('img') ? 'src' : 'href';
         const value = node.getAttribute(attr);
