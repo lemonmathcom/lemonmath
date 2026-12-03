@@ -35,8 +35,8 @@ jobs:
           CF_TOKEN_RAW: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CF_ACCOUNT_RAW: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          export CLOUDFLARE_API_TOKEN=$(printf %s "$CF_TOKEN_RAW" | tr -d "[:space:]\\"'")
-          export CLOUDFLARE_ACCOUNT_ID=$(printf %s "$CF_ACCOUNT_RAW" | tr -d "[:space:]\\"'")
+          export CLOUDFLARE_API_TOKEN=$(printf %s "$CF_TOKEN_RAW" | tr -d '[:space:]\042\047')
+          export CLOUDFLARE_ACCOUNT_ID=$(printf %s "$CF_ACCOUNT_RAW" | tr -d '[:space:]\042\047')
           test -n "$CLOUDFLARE_API_TOKEN" && test -n "$CLOUDFLARE_ACCOUNT_ID"
           echo "::add-mask::$CLOUDFLARE_API_TOKEN"
           echo "::add-mask::$CLOUDFLARE_ACCOUNT_ID"
