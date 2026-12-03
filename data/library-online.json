@@ -6815,5 +6815,147 @@
         "solution": "Chọn $a=\\max(a,b,c)$ và đặt $t=bc$. Ta có $a^2\\ge1/3$, nên $0\\le2t\\le b^2+c^2\\le2/3$. Theo Cauchy–Schwarz, $P^2=[a(1-4t)+(b+c)]^2\\le(1+2t)((1-4t)^2+1)=2-4t(1-8t^2)\\le2$ vì $t\\le1/3$. Tại $a=b=1/\\sqrt2$, $c=0$, ta có $P=\\sqrt2$. Dấu bằng buộc $t=0$, và hai thành phần còn lại bằng nhau."
       }
     ]
+  },
+  {
+    "ma": "hnhsgt",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-ha-noi-2023-2024",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Hà Nội 2023–2024",
+    "nguon": "Sở Giáo dục và Đào tạo Hà Nội, ngày 30/09/2023. Đối chiếu trang đề, ba trang hướng dẫn chấm chính thức và hình chóp ở Câu IV.",
+    "sourcePath": "Lớp 12/de-thi-hoc-sinh-gioi-thanh-pho-toan-12-nam-2023-2024-so-gddt-ha-noi.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tìm tiếp tuyến từ tỉ số hai đoạn chắn trên các trục",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "I.1",
+        "prompt": "Cho hàm số $f_m(x)=2x^3-3(2m-1)x^2-12mx$. Với $m=1$, viết phương trình các tiếp tuyến của đồ thị cắt hai trục tại hai điểm phân biệt $M\\in Ox$, $N\\in Oy$ thỏa $ON=24OM$.",
+        "options": [],
+        "answer": "$y=24x-81$ hoặc $y=24x+44$.",
+        "solution": "Vì hai giao điểm phân biệt, cả hai đều khác $O$ và độ lớn hệ số góc là $ON/OM=24$. Tại tiếp điểm có hoành độ $t$, hệ số góc bằng $6t^2-6t-12$. Giá trị $-24$ cho $t^2-t+2=0$, vô nghiệm. Giá trị $24$ cho $(t-3)(t+2)=0$. Thay $(3;-9)$ hoặc $(-2;-4)$ vào công thức tiếp tuyến được các đường đã nêu. Cả hai đường có tung độ gốc khác $0$ nên thỏa điều kiện."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Xác định tham số khi hai giá trị cực trị trái dấu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "I.2",
+        "prompt": "Cho hàm số $f_m(x)=2x^3-3(2m-1)x^2-12mx$. Tìm tất cả $m$ để đồ thị có hai điểm cực trị nằm về hai phía của trục hoành.",
+        "options": [],
+        "answer": "$(-\\infty;-3/2)\\cup((-1/6;+\\infty)\\setminus\\{0\\})$.",
+        "solution": "Ta có $f_m^{\\prime}(x)=6(x+1)(x-2m)$, cho hai cực trị nếu $m\\ne-1/2$. Hai giá trị là $f_m(-1)=6m+1$ và $f_m(2m)=-4m^2(2m+3)$. Tích âm đúng khi $m\\ne0$ và $(6m+1)(2m+3)>0$, cho tập nghiệm đã nêu. Tập này cũng loại $m=-1/2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Kết hợp tính đơn điệu và nhân liên hợp để giải hệ căn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "II",
+        "prompt": "Giải hệ $\\begin{cases}x+\\sqrt{x^2+x}=y(\\sqrt{y^2+1}+y),\\\\ \\sqrt{2x^2-3y^2+7}+x=2\\sqrt{3x-5}+3.\\end{cases}$",
+        "options": [],
+        "answer": "$(x;y)=(2;\\sqrt2)$ hoặc $(3;\\sqrt3)$.",
+        "solution": "Điều kiện $x\\ge5/3$ làm vế trái của phương trình đầu dương. Vì $\\sqrt{y^2+1}+y>0$, suy ra $y>0$. Đặt $F(t)=t+\\sqrt{t^2+t}$, tăng nghiêm ngặt trên $(0;+\\infty)$. Phương trình đầu là $F(x)=F(y^2)$, nên $y^2=x$. Phương trình hai trở thành $\\sqrt{2x^2-3x+7}-(x+1)+2(x-1-\\sqrt{3x-5})=0$. Nhân liên hợp từng hiệu, ta được $(x^2-5x+6)$ nhân với $\\frac1{\\sqrt{2x^2-3x+7}+x+1}+\\frac2{x-1+\\sqrt{3x-5}}$. Tổng hai phân thức dương trên miền xét, nên $x=2$ hoặc $x=3$. Hai cặp cuối đều thỏa."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm bộ ba số nguyên dương có tổng cố định",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.1",
+        "prompt": "Có bao nhiêu bộ ba có thứ tự $(x;y;z)$ gồm các số nguyên dương không vượt quá 30 và thỏa $x+y+z=5$?",
+        "options": [],
+        "answer": "6",
+        "solution": "Điều kiện tổng làm giới hạn trên tự động thỏa. Chia 5 đơn vị thành ba nhóm dương bằng hai vạch trong bốn khe, có $\\binom42=6$ cách."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm biến cố tổng nhỏ hơn ngưỡng bằng một biến phụ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III.2",
+        "prompt": "Chọn đều một bộ ba có thứ tự $(a;b;c)$ trong $\\{1,2,\\ldots,30\\}^3$. Tính xác suất để $a+b+c<30$.",
+        "options": [],
+        "answer": "$\\frac{203}{1500}$.",
+        "solution": "Không gian mẫu có $30^3$ bộ. Mỗi bộ thuận lợi ứng với duy nhất một nghiệm nguyên dương $(a;b;c;d)$ của $a+b+c+d=30$, với $d=30-a-b-c$. Có $\\binom{29}{3}=3654$ nghiệm như vậy. Chia cho $27000$ rồi rút gọn được $203/1500$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính góc giữa hai mặt phẳng theo mặt cắt vuông góc giao tuyến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "IV.1",
+        "prompt": "Cho hình chóp $S.ABC$ có $SA=3$, $SA\\perp(ABC)$ và tam giác $SBC$ đều cạnh $4$. Tính góc giữa $(SBC)$ và $(ABC)$.",
+        "options": [],
+        "answer": "$60^\\circ$.",
+        "solution": "Gọi $H$ là trung điểm $BC$. Tam giác đều cho $SH\\perp BC$ và $SH=2\\sqrt3$. Vì hướng $SA$ vuông góc với $BC$, hình chiếu $AH$ của $SH$ lên đáy cũng vuông góc với $BC$. Góc cần tìm là $\\angle SHA$, có sin $SA/SH=\\sqrt3/2$.\n\n![Hình chóp S.ABC với H là trung điểm BC](/assets/img/dropbox/hn-hsg-2023-hinh-chop.png)"
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tối ưu tổng bình phương nghịch đảo theo hệ số đoạn chắn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "IV.2",
+        "prompt": "Cho hình chóp $S.ABC$ có $SA=3$, $SA\\perp(ABC)$ và tam giác $SBC$ đều cạnh $4$. Điểm $I$ thỏa $2\\overrightarrow{IA}+3\\overrightarrow{IB}+4\\overrightarrow{IC}=\\vec0$. Mặt phẳng qua trung điểm $O$ của $SI$ cắt các tia $SA,SB,SC$ tại $M,N,P$ khác $S$. Tìm giá trị nhỏ nhất của $T=4/SM^2+9/SN^2+16/SP^2$.",
+        "options": [],
+        "answer": "$\\frac{324}{41}$.",
+        "solution": "Đặt $x=2/SM$, $y=3/SN$, $z=4/SP$. Từ điều kiện của $I$, ta có $18\\overrightarrow{SO}=2\\overrightarrow{SA}+3\\overrightarrow{SB}+4\\overrightarrow{SC}=3x\\overrightarrow{SM}+4y\\overrightarrow{SN}+4z\\overrightarrow{SP}$. Vì $O$ thuộc mặt phẳng $MNP$ và ba vectơ từ $S$ độc lập tuyến tính, $3x+4y+4z=18$. Theo Cauchy–Schwarz, $T=x^2+y^2+z^2\\ge324/41$. Chọn $(x;y;z)=(54/41;72/41;72/41)$ thì cả ba đoạn chắn dương, thỏa điều kiện và đạt cận dưới."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Chứng minh dãy truy hồi dương và giảm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "V.1",
+        "prompt": "Cho $u_1=1$ và $u_{n+1}=\\frac{6u_n}{\\sqrt{11u_n+9}+3}$ với $n\\ge1$. Chứng minh dãy giảm nghiêm ngặt.",
+        "options": [],
+        "answer": "Dãy giảm nghiêm ngặt.",
+        "solution": "Quy nạp cho $u_n>0$ với mọi $n$. Do đó $\\sqrt{11u_n+9}+3>6$, nên $0<u_{n+1}<u_n$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tìm giới hạn của tổng bình phương từ một hiệu liên tiếp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "V.2",
+        "prompt": "Cho $u_1=1$ và $u_{n+1}=\\frac{6u_n}{\\sqrt{11u_n+9}+3}$ với $n\\ge1$. Tính $\\lim_{n\\to\\infty}(u_1^2+\\cdots+u_n^2)$.",
+        "options": [],
+        "answer": "$\\frac{47}{11}$.",
+        "solution": "Dãy dương giảm nên có giới hạn $L\\ge0$. Nếu $L>0$, công thức truy hồi ở giới hạn đòi hỏi $\\sqrt{11L+9}+3=6$, vô lý. Vậy $L=0$. Nhân liên hợp được $11u_{n+1}=6(\\sqrt{11u_n+9}-3)$. Bình phương sau khi chuyển $18$ sang vế trái cho $u_{n+1}^2=\\frac{36}{11}(u_n-u_{n+1})$. Cộng từ $1$ tới $n-1$ rồi thêm $u_1^2=1$, được $1+\\frac{36}{11}(1-u_n)\\to47/11$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Đưa biểu thức đối xứng về tổng cố định rồi tối ưu theo một biến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "VI",
+        "prompt": "Cho $a,b,c>0$ thỏa $a+b=3(1-c)$. Tìm giá trị lớn nhất của $P=abc(a^2+b^2+9c^2)$.",
+        "options": [],
+        "answer": "$1$, đạt tại $a=b=1$, $c=1/3$.",
+        "solution": "Đặt $z=3c$, ta có $a+b+z=3$ và $3P=abz(a^2+b^2+z^2)$ đối xứng theo $a,b,z$. Lấy $z$ là biến nhỏ nhất và đặt $t=a+b=3-z\\in[2;3)$. Từ $(a-b)^4\\ge0$ suy ra $ab(a^2+b^2)\\le t^4/8$, và $ab\\le t^2/4$. Do đó $3P\\le (3-t)t^4/8+t^2(3-t)^3/4$. Trừ $3$ khỏi cận trên được $-\\frac38(t-2)^2[t(t-1)(t-2)+2]\\le0$. Giá trị $P=1$ đạt khi $a=b=z=1$."
+      }
+    ]
   }
 ]
