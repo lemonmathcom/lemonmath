@@ -8305,5 +8305,84 @@
         "solution": "Trừ $1$ ở hai vế cần so sánh $\\log_n(1+1/n)$ với $\\log_{n+1}(1+1/(n+1))$. Vì $1+1/n>1$, tăng cơ số từ $n$ lên $n+1$ làm giảm lôgarit. Giữ cơ số $n+1>1$ và giảm đối số từ $1+1/n$ xuống $1+1/(n+1)$ lại làm giảm lôgarit. Kết hợp hai bước được điều phải chứng minh."
       }
     ]
+  },
+  {
+    "ma": "mtenab",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "dem-so-10-banh-mi-va-ngoi-nha",
+    "tieu_de": "Phiếu Toán 1 · Đếm đến 10 qua tranh",
+    "nguon": "Biên tập từ My Ten Book của Jane Belk Moncure, minh họa John Jones, Scholastic. Đối chiếu hình trang PDF 21 và 26. Đáp án được kiểm tra bằng cách đếm trực tiếp.",
+    "sourcePath": "Tiểu học/Book 10.pdf",
+    "questions": [
+      {
+        "type": "sa",
+        "lesson": "g1/numbers-6-to-10",
+        "skill": "Đếm các nửa bánh theo nhóm hai",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 21",
+        "prompt": "Mỗi chiếc bánh trong hình được cắt thành hai nửa. Có tất cả bao nhiêu nửa chiếc bánh?\n\n![Các chiếc bánh được cắt theo đường chéo](/assets/img/dropbox/book10-banh-mi.png)",
+        "options": [],
+        "answer": "10",
+        "solution": "Có 5 chiếc bánh. Đếm hai nửa ở mỗi chiếc được $2+2+2+2+2=10$ nửa."
+      },
+      {
+        "type": "mc",
+        "lesson": "g1/numbers-6-to-10",
+        "skill": "Đếm số phòng theo từng tầng rồi cộng lại",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 26",
+        "prompt": "Quan sát mặt cắt của ngôi nhà. Có tất cả bao nhiêu phòng?\n\n![Mặt cắt ngôi nhà búp bê có ba tầng](/assets/img/dropbox/book10-ngoi-nha.png)",
+        "options": [
+          "8",
+          "9",
+          "11",
+          "10"
+        ],
+        "answer": "D",
+        "solution": "Tầng trên có 3 phòng, tầng giữa có 3 phòng và tầng dưới có 4 phòng. Vậy có $3+3+4=10$ phòng."
+      }
+    ]
+  },
+  {
+    "ma": "vtdhsk",
+    "lop": 11,
+    "loai": "phieu-on-tap",
+    "slug": "dao-ham-vi-tri-van-toc-gia-toc-lop-11",
+    "tieu_de": "Phiếu Toán 11 · Vị trí, vận tốc và gia tốc",
+    "nguon": "Biên tập từ bài 9.32 và 9.33, Toán 11 Kết nối tri thức với cuộc sống, tập 2, trang in 98 (trang PDF 99). Hình 9.10 đối chiếu với sách gốc. Lời giải được tính lại từ dữ kiện đề bài.",
+    "sourcePath": "Lớp 11/sach-giao-khoa-toan-11-tap-2-ket-noi-tri-thuc-voi-cuoc-song (1).pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g11/second-derivative",
+        "skill": "Nhận dạng vị trí, vận tốc và gia tốc bằng quan hệ đạo hàm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "9.32",
+        "prompt": "Ba đường cong $a,b,c$ lần lượt biểu diễn ba đại lượng của một ô tô, gồm vị trí, vận tốc và gia tốc, theo một thứ tự cần xác định. Hãy ghép từng đường cong với đại lượng tương ứng rồi giải thích.\n\n![Ba đường cong a, b, c theo thời gian](/assets/img/dropbox/sgk11-do-thi-vi-tri-van-toc.png)",
+        "options": [],
+        "answer": "$c$ là vị trí, $b$ là vận tốc, $a$ là gia tốc.",
+        "solution": "Đường $c$ tăng, dốc lên rõ rệt rồi dần nằm ngang. Đường $b$ dương ở đoạn $c$ tăng, lớn nhất khi $c$ dốc nhất và tiến về $0$ khi $c$ phẳng dần. Vì vậy $c$ biểu diễn vị trí, $b$ biểu diễn vận tốc. Đường $a$ dương khi $b$ tăng, bằng $0$ tại cực đại của $b$ và âm khi $b$ giảm, nên $a$ biểu diễn gia tốc."
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/second-derivative",
+        "skill": "Dùng dấu vận tốc và gia tốc để phân tích chuyển động thẳng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "9.33",
+        "prompt": "Một vật chuyển động thẳng có vị trí $s(t)=t^3-6t^2+9t$ (m), với $t\\ge0$ tính bằng giây. Tính vận tốc tại $t=2$ và $t=4$, xác định các thời điểm đứng yên và gia tốc tại $t=4$. Tính quãng đường trong 5 giây đầu và chỉ ra các khoảng tăng tốc, giảm tốc trong thời gian này.",
+        "options": [],
+        "answer": "$v(2)=-3$ m/s, $v(4)=9$ m/s, đứng yên tại $t=1,3$ s, $a(4)=12$ m/s², quãng đường $28$ m. Tăng tốc trên $(1;2)$ và $(3;5)$, giảm tốc trên $(0;1)$ và $(2;3)$.",
+        "solution": "Ta có $v(t)=3(t-1)(t-3)$ và $a(t)=6(t-2)$. Thế các thời điểm được $v(2)=-3$, $v(4)=9$, $a(4)=12$. Vật đổi chiều tại $1$ và $3$, nơi $v=0$. Các vị trí $s(0),s(1),s(3),s(5)$ lần lượt là $0,4,0,20$. Cộng các độ dài $4+4+20$ được $28$ m. Ngoài các điểm $v=0$ hoặc $a=0$, tốc độ tăng khi $v,a$ cùng dấu và giảm khi trái dấu. Bảng dấu tại các mốc $1,2,3$ cho các khoảng trong đáp án."
+      }
+    ]
   }
 ]
