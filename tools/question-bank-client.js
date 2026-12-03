@@ -1537,10 +1537,15 @@
       </div>
     </header>
     ${items}`;
-    window.lmDocument.applyHeader(sheet.firstElementChild, window.lmDocument.settings());
+    applySheetHeading(sheet.firstElementChild, draft.title);
     if (draft.solutions) sheet.append(makeWorksheetSolutions(questions));
     window.lmDocument.removeSiteLinks(sheet);
     return sheet;
+  }
+
+  function applySheetHeading(header, title) {
+    header.querySelector('h1').hidden = true;
+    window.lmDocument.applyHeader(header, window.lmDocument.settings(), { title, kind: 'worksheet' });
   }
 
   function cancelQrPreview() {
@@ -1718,6 +1723,7 @@
     } else {
       const header = sheet.querySelector('.qb-sheet-head');
       header.querySelector('h1').textContent = draft.title;
+      applySheetHeading(header, draft.title);
       const [time, purpose] = header.querySelectorAll('dd');
       time.textContent = draft.time;
       purpose.textContent = draft.purpose;
@@ -1806,7 +1812,7 @@
         draftFeedback(preview, T.print.exportQrTooLarge);
         return;
       }
-      const moduleUrl = new URL('question-bank-pdf.js?v=7', new URL(root.dataset.questionBank, location.href));
+      const moduleUrl = new URL('question-bank-pdf.js?v=8', new URL(root.dataset.questionBank, location.href));
       const { worksheetPdfFile, worksheetPdfPair } = await import(moduleUrl.href);
       run.signal.throwIfAborted();
       const names = {

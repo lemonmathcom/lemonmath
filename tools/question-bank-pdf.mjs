@@ -1,7 +1,7 @@
 import { zipSync } from './vendor/fflate/browser.js';
 
 const mmPerPixel = 25.4 / 96;
-const margin = { top: 14, side: 14, bottom: 16 };
+const margin = { top: 10, side: 11, bottom: 13 };
 const contentWidth = 210 - 2 * margin.side;
 const contentHeight = 297 - margin.top - margin.bottom;
 
@@ -94,6 +94,16 @@ function writePage(file, shot) {
   for (const { x, y, width, height, url } of shot.links) pdf.link(x, y, width, height, { url });
 }
 
+function numberPages(file) {
+  if (!file) return;
+  const { pdf, pages } = file;
+  pdf.setFont('times', 'normal').setFontSize(10);
+  for (let page = 1; page <= pages; page++) {
+    pdf.setPage(page);
+    pdf.text(window.lmDocument.pageLabel(page, pages, ''), 210 - margin.side, 291, { align: 'right' });
+  }
+}
+
 const pageOverflows = (page) => renderedHeight(page) * mmPerPixel > contentHeight;
 
 function placeStudentQr(page, questions, qr, layoutWorksheet) {
@@ -179,6 +189,8 @@ async function renderWorksheetPdfs({ sheet, qr, mode, title, styleMath, layoutWo
       await fillPages(page, [solutions, ...answers], finishAnswers);
       await finishAnswers();
     }
+    numberPages(student);
+    numberPages(teacher);
     return { student, teacher };
   } finally {
     stage.remove();

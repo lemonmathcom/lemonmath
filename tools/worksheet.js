@@ -215,7 +215,7 @@ function paperSheet(o, L, p) {
   const src = o.meta.source ? esc(o.meta.source) + (o.meta.year ? ' (' + esc(o.meta.year) + ')' : '') : '';
   const body =
     printBar(o, L) +
-    '<main class="ws-sheet ws-paper">\n' +
+    '<main class="ws-sheet ws-paper" data-exam-duration="' + esc(o.meta.minutes || '90') + ' ' + L.minutes + '">\n' +
     '<header class="ws-head"><div class="ws-kicker">' + P.kicker + '</div>' +
     '<div class="ws-where">' + (src ? P.where + ': ' + src : esc(o.gradeLabel || '')) + '</div></header>\n' +
     '<h1>' + esc(o.meta.title) + '</h1>\n' +

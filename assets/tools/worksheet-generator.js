@@ -333,7 +333,7 @@ function wsUI(root, B) {
       $('ws-msg').textContent = r.note || '';
       box.innerHTML = '';
       if (!r.docs.length) { box.innerHTML = '<p class="tl-panel ws-empty">' + esc(S.empty) + '</p>'; return; }
-      var paper = root.lmPaper.make({ docs: r.docs, file: (root.lmPaper.slug(r.title) || S.file) + '-' + o.seed, title: r.title, language: o.src === 'gen' ? o.lang : 'vi' });
+      var paper = root.lmPaper.make({ docs: r.docs, file: (root.lmPaper.slug(r.title) || S.file) + '-' + o.seed, title: r.title, kind: 'worksheet', language: o.src === 'gen' ? o.lang : 'vi' });
       box.appendChild(paper.el);
     }
     function soon() { clearTimeout(timer); timer = setTimeout(build, 350); }

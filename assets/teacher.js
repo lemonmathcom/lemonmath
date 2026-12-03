@@ -21,7 +21,7 @@
     });
   }
   var T = vi ? {
-    tqH: 'Tạo đề kiểm tra từ ngân hàng câu hỏi', tqLead: function (n) { return 'Ngân hàng hiện có ' + n + ' câu hỏi lấy từ các bài kiểm tra mini của Lemonmath, câu nào cũng có đáp án và lời giải thích. Thầy cô chọn bài, chọn số câu (hoặc chia theo ma trận 4 mức độ), rồi in.'; },
+    tqH: 'Tạo đề kiểm tra linh hoạt',
     grade: 'Lớp hoặc kì thi', pick: 'Chọn…', lessons: 'Chọn bài học', all: 'Chọn tất cả', none: 'Bỏ chọn', count: 'Số câu hỏi', mc: 'Phần I. Nhiều lựa chọn', tf: 'Phần II. Đúng sai', sa: 'Phần III. Trả lời ngắn',
     have: 'có', codes: 'Số mã đề', shuf: 'Trộn thứ tự các phương án A, B, C, D ở mỗi mã đề', expl: 'In kèm lời giải thích trong phần đáp án (khi đó không trộn phương án, vì lời giải thích có nhắc tới các chữ A, B, C, D)',
     title: 'Tên bài kiểm tra', titleV: 'ĐỀ KIỂM TRA', sub: 'Dòng phụ (môn, lớp, thời gian)', subV: function (g) { return 'Môn Toán · ' + g + ' · Thời gian làm bài: 45 phút'; },
@@ -57,8 +57,7 @@
   /* words of the question picker and of the bank of the Ngân hàng câu hỏi page (added 01/12/2026) */
   var T2 = vi ? {
     tqLead: function (n, nh) {
-      return nh ? 'Ngân hàng có ' + fmtN(n + nh) + ' câu hỏi: ' + fmtN(n) + ' câu trong các bài học của Lemonmath và ' + fmtN(nh) + ' câu của mục Ngân hàng câu hỏi (đề thi, đề cương, phiếu ôn tập của các trường; câu Lemonmath soạn thêm), câu nào cũng có đáp án và lời giải. Thầy cô chọn bài, rồi tự tích chọn từng câu hoặc để máy chọn ngẫu nhiên theo số câu, theo ma trận 4 mức độ; in nhiều mã đề kèm đáp án.'
-        : 'Ngân hàng hiện có ' + fmtN(n) + ' câu hỏi lấy từ các bài kiểm tra mini của Lemonmath, câu nào cũng có đáp án và lời giải thích. Thầy cô chọn bài, rồi tự tích chọn từng câu hoặc để máy chọn ngẫu nhiên theo số câu, theo ma trận 4 mức độ; in nhiều mã đề kèm đáp án.';
+      return 'Lemonmath có <strong>' + fmtN(n + nh) + ' câu hỏi</strong>, mỗi câu đều có đáp án và lời giải. Thầy cô chọn bài rồi tự chọn từng câu hoặc để hệ thống chọn ngẫu nhiên theo số lượng mong muốn hay theo ma trận 4 mức độ. Sau khi tạo đề, thầy cô có thể in nhiều mã đề kèm đáp án.';
     },
     tl: 'Phần IV. Tự luận', partNames: ['Câu trắc nghiệm nhiều phương án lựa chọn', 'Câu trắc nghiệm đúng sai', 'Câu trắc nghiệm trả lời ngắn', 'Tự luận'], partWord: 'PHẦN',
     partNote: ['Mỗi câu hỏi chỉ chọn một phương án.', 'Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.', 'Viết đáp số vào chỗ trống.', 'Trình bày lời giải vào giấy làm bài.'],
@@ -446,14 +445,16 @@
       var title = $('#tq-title').value.trim() || T.titleV, sub = $('#tq-sub').value.trim();
       var docs = [], keys = [];
       for (var c = 0; c < codes; c++) {
-        var code = codes > 1 ? String(101 + c) : '', blocks = [], key = { code: code, parts: [] }, seq = 0;
+        var code = String(101 + c).padStart(4, '0'), blocks = [], key = { code: codes > 1 ? code : '', parts: [] }, seq = 0;
         blocks.push('<header class="tq-head"><h2>' + esc(title) + '</h2>' + (sub ? '<p>' + esc(sub) + '</p>' : '') +
-          '<p class="tq-fields"><span>' + T.name + ': <i></i></span><span>' + T.cls + ': <i class="s"></i></span>' + (code ? '<b class="tq-code">' + T.code + ' ' + code + '</b>' : '') + '</p></header>');
+          '<p class="tq-fields"><span>' + (vi ? 'Họ, tên thí sinh' : 'Candidate name') + ': <i></i></span><span>' + (vi ? 'Số báo danh' : 'Candidate number') + ': <i></i></span><b class="tq-code">' + T.code + ': ' + code + '</b></p></header>');
         kinds().forEach(function (k) {
           var list = picked[k], pi = KINDS.indexOf(k); if (!list.length) return;
           if (c > 0) list = shuffle(list);
           var head = T.partWord + ' ' + ROMAN[seq++] + '. ' + T.partNames[pi];   // parts are numbered I, II, III… among those the test has
-          blocks.push('<h3 class="tq-part">' + head + ' <small>' + T.partNote[pi] + '</small></h3>');
+          var range = list.length === 1 ? 'câu 1' : 'từ câu 1 đến câu ' + list.length;
+          var instruction = vi ? 'Thí sinh trả lời ' + range + '. ' + (k === 'mc' ? 'Mỗi câu hỏi thí sinh chỉ chọn một phương án.' : k === 'tf' ? 'Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.' : k === 'tl' ? 'Trình bày lời giải.' : '') : T.partNote[pi];
+          blocks.push('<h3 class="tq-part">' + T.partWord.toUpperCase() + ' ' + ROMAN[seq - 1] + ': ' + instruction + '</h3>');
           var kp = { title: head, rows: [], y: k };
           list.forEach(function (it, qi) {
             var body = '<div class="tq-stem"><b>' + T.q + ' ' + (qi + 1) + '.</b> ' + it.q + '</div>', ans = keyHtml(it);
@@ -463,14 +464,14 @@
               ans = 'ABCD'[idx.indexOf('ABCD'.indexOf(it.k))];
               body += '<div class="tq-opts c' + (it.c || 1) + '">' + idx.map(function (o, n) { return '<span><b>' + 'ABCD'[n] + '.</b> ' + it.o[o] + '</span>'; }).join('') + '</div>';
             } else if (k === 'tf') {
-              body += '<table class="tq-tf"><thead><tr><th></th><th>' + T.T + '</th><th>' + T.F + '</th></tr></thead><tbody>' + it.o.map(function (o, n) { return '<tr><td><b>' + 'abcd'[n] + ')</b> ' + o + '</td><td><i></i></td><td><i></i></td></tr>'; }).join('') + '</tbody></table>';
-            } else if (k === 'sa') body += '<p class="tq-ans">' + T.ans + ': <i></i></p>';
+              body += '<div class="tq-statements">' + it.o.map(function (o, n) { return '<div><b>' + 'abcd'[n] + ')</b> ' + o + '</div>'; }).join('') + '</div>';
+            }
             blocks.push('<div class="tq-q' + (k === 'tl' ? ' tq-tlq' : '') + '">' + body + '</div>');
             kp.rows.push({ n: qi + 1, a: ans, e: it.e, from: lessonTitle(it.l), wide: k !== 'mc', v: lvOf(it), src: it.nh && !it.m ? bank.src[it.s] : '' });
           });
           key.parts.push(kp);
         });
-        docs.push({ blocks: blocks, label: code ? T.code + ' ' + code : '' });
+        docs.push({ blocks: blocks, code: code });
         keys.push(key);
       }
       // the answer key starts on a new page; with explanations, one block per question so the pages break between questions

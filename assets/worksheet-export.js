@@ -4,9 +4,18 @@
   const button = document.querySelector('[data-ws-word]');
   const status = document.querySelector('[data-ws-feedback]');
   const tools = window.lmDocument;
-  const update = (settings) => tools.applyHeader(sheet, settings);
+  const oldHeading = sheet.querySelector('.ws-head');
+  const title = sheet.querySelector('h1');
+  const kind = sheet.classList.contains('ws-paper') ? 'test' : 'document';
+  const update = (settings) => {
+    tools.applyHeader(sheet, settings, { kind, title: title.textContent, subtitle: oldHeading.querySelector('.ws-where').textContent, duration: sheet.dataset.examDuration });
+    const count = sheet.querySelector('.lm-doc-page-count');
+    if (count) count.remove();
+  };
   document.querySelector('[data-ws-settings]').append(tools.editor(update));
   update(tools.settings());
+  oldHeading.hidden = true;
+  title.hidden = true;
   tools.removeSiteLinks(sheet);
   button.hidden = false;
   button.addEventListener('click', async () => {

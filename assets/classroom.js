@@ -767,7 +767,7 @@
     var lvs = LVS.filter(function (l) { return lvc[l]; });
     if (lvs.length) key.push('<p class="tq-src"><b>' + T.mxLine + ':</b> ' + lvs.map(function (l) { return T.lvN[l] + ' ' + lvc[l]; }).join(' · ') + '.</p>');
     if (ex.length) key = key.concat(['<h3 class="lp-h" data-kwn>' + T.exH + '</h3>'], ex);
-    return [{ blocks: test }, { blocks: key, key: true, label: T.keyLbl }];
+    return [{ blocks: test, code: a.code, duration: a.mode === 'test' && a.duration_min ? a.duration_min + (vi ? ' phút' : ' minutes') : '' }, { blocks: key, key: true, label: T.keyLbl }];
   }
   function hwView(code) {
     var share = /\/gui$/.test(location.hash), paperOn = share, paperEl = null;   // straight after setting it, the teacher sees the test as a PDF

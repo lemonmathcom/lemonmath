@@ -6,21 +6,21 @@ const officeRels = 'http://schemas.openxmlformats.org/officeDocument/2006/relati
 const packageRels = 'http://schemas.openxmlformats.org/package/2006/relationships';
 const drawing = 'http://schemas.openxmlformats.org/drawingml/2006/main';
 const xml = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
-const contentWidth = 10318; // A4 minus two 14 mm margins, in twips
+const contentWidth = 10658; // A4 minus two 11 mm margins, in twips
 const escape = (value) => String(value).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\ufffe\uffff]/g, '')
   .replace(/[&<>"]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[char]);
 const tag = (node) => node.localName;
 const matches = (node, selector) => node.nodeType === 1 && node.matches(selector);
-const blockSelector = 'address,article,aside,blockquote,dd,div,dl,dt,figcaption,figure,footer,h1,h2,h3,h4,h5,h6,header,hr,main,ol,p,pre,section,table,ul,.katex-display';
+const blockSelector = 'address,article,aside,blockquote,dd,div,dl,dt,figcaption,figure,footer,h1,h2,h3,h4,h5,h6,header,hr,main,ol,p,pre,section,table,ul,.katex-display,.lm-doc-exam strong,.lm-doc-exam em';
 
 function run(value, format = {}) {
   if (!value) return '';
-  const props = `${format.bold ? '<w:b/>' : ''}${format.italic ? '<w:i/>' : ''}${format.script ? `<w:vertAlign w:val="${format.script}"/>` : ''}`;
+  const props = `${format.bold ? '<w:b/>' : ''}${format.italic ? '<w:i/>' : ''}${format.size ? `<w:sz w:val="${format.size}"/>` : ''}${format.underline ? '<w:u w:val="single"/>' : ''}${format.script ? `<w:vertAlign w:val="${format.script}"/>` : ''}`;
   return `<w:r>${props ? `<w:rPr>${props}</w:rPr>` : ''}<w:t xml:space="preserve">${escape(value)}</w:t></w:r>`;
 }
 
-function paragraph(content, { style, center, keep } = {}) {
-  const properties = `${style ? `<w:pStyle w:val="${style}"/>` : ''}${keep ? '<w:keepNext/>' : ''}${center ? '<w:jc w:val="center"/>' : ''}`;
+function paragraph(content, { style, center, keep, right } = {}) {
+  const properties = `${style ? `<w:pStyle w:val="${style}"/>` : ''}${keep ? '<w:keepNext/>' : ''}${center ? '<w:jc w:val="center"/>' : right ? '<w:jc w:val="right"/>' : ''}`;
   return `<w:p>${properties ? `<w:pPr>${properties}</w:pPr>` : ''}${content}</w:p>`;
 }
 
@@ -36,6 +36,7 @@ function mathNode(node) {
   switch (tag(node)) {
     case 'annotation': case 'annotation-xml': return '';
     case 'mi': case 'mn': case 'mo': case 'mtext': case 'ms':
+      if (children.length) return flatten();
       return mathRun(node.textContent, tag(node) === 'mtext' || node.getAttribute('mathvariant') === 'normal');
     case 'mspace': return mathRun(' ');
     case 'mfrac':
@@ -46,7 +47,7 @@ function mathNode(node) {
     case 'msub': return `<m:sSub>${wrap('e', base)}${wrap('sub', second)}</m:sSub>`;
     case 'msubsup': return `<m:sSubSup>${wrap('e', base)}${wrap('sub', second)}${wrap('sup', third)}</m:sSubSup>`;
     case 'mover': {
-      const accent = { '¯': '\u0305', '‾': '\u0305', '^': '\u0302', 'ˆ': '\u0302', '~': '\u0303', '˜': '\u0303', '→': '\u20d7', '←': '\u20d6', '˙': '\u0307', '¨': '\u0308', 'ˇ': '\u030c' }[second?.textContent];
+      const accent = { '¯': '\u0305', '‾': '\u0305', '^': '\u0302', 'ˆ': '\u0302', '~': '\u0303', '˜': '\u0303', '→': '\u20d7', '\u20d7': '\u20d7', '←': '\u20d6', '˙': '\u0307', '¨': '\u0308', 'ˇ': '\u030c' }[second?.textContent];
       if (accent) return `<m:acc><m:accPr><m:chr m:val="${accent}"/></m:accPr>${wrap('e', base)}</m:acc>`;
       return `<m:limUpp>${wrap('e', base)}${wrap('lim', second)}</m:limUpp>`;
     }
@@ -64,7 +65,7 @@ function mathNode(node) {
   }
 }
 
-async function png(source, maxWidth, maxHeight) {
+async function png(source, maxWidth, maxHeight, enlarge) {
   const image = new Image();
   image.src = source;
   await image.decode();
@@ -75,7 +76,7 @@ async function png(source, maxWidth, maxHeight) {
   canvas.height = Math.max(1, Math.round(height * ratio));
   canvas.getContext('2d').drawImage(image, 0, 0, canvas.width, canvas.height);
   const bytes = Uint8Array.from(atob(canvas.toDataURL('image/png').split(',')[1]), (char) => char.charCodeAt(0));
-  const size = Math.min(maxWidth / width, maxHeight / height);
+  const size = Math.min(maxWidth / width, maxHeight / height, enlarge ? Infinity : 1);
   return { bytes, width: Math.round(width * size * 9525), height: Math.round(height * size * 9525) };
 }
 
@@ -106,7 +107,7 @@ async function imageFile(node, proxy) {
     const logo = node.closest('.lm-doc-brand');
     const qr = node.closest('.qb-sheet-qr, .ws-qrbox');
     const rect = node.getBoundingClientRect();
-    return await png(url, logo ? 112 : qr ? 160 : Math.min(rect.width || 450, 500), logo ? 45 : qr ? 160 : 300);
+    return await png(url, logo ? 112 : qr ? 160 : Math.min(rect.width || 450, 500), logo ? 45 : qr ? 160 : 246, Boolean(logo || qr));
   } finally { URL.revokeObjectURL(url); }
 }
 
@@ -130,7 +131,7 @@ function documentBody(sections, images) {
       if (equation) return `<m:oMath>${mathNode(equation)}</m:oMath>`;
     }
     if (tag(node) === 'br') return '<w:r><w:br/></w:r>';
-    if (node.matches('.tq-fields i,.tq-ans i,.ws-fields i,.qb-sheet-student i')) return run(node.matches('.s') ? ' ________ ' : ' __________________ ', format);
+    if (node.matches('.tq-fields i,.tq-ans i,.ws-fields i,.ws-info i,.qb-sheet-student i,.ws-line')) return run(node.matches('.s,.ws-info i,.ws-line') ? ' .............. ' : ' ................................................ ', format);
     if (node.matches('.tq-tf td i')) return run('☐', format);
     const options = { ...format };
     if (node.matches('b,strong')) options.bold = true;
@@ -145,6 +146,14 @@ function documentBody(sections, images) {
     let result = '', line = '';
     for (const child of node.childNodes) {
       if (matches(child, blockSelector)) {
+        if (line && child.matches('p') && child.previousElementSibling?.matches('b') && node.matches('.tq-stem,.tq-statements > div') && !child.querySelector('img,svg,.katex-display')) {
+          line += inlineContent(child);
+          continue;
+        }
+        if (line && child.matches('div') && node.matches('.qb-options li') && !child.querySelector('img,svg,.katex-display,table,ul,ol')) {
+          line += run(' ') + inlineContent(child);
+          continue;
+        }
         if (line) result += paragraph(line, { center });
         line = '';
         result += block(child, center);
@@ -152,20 +161,27 @@ function documentBody(sections, images) {
     }
     return result + (line ? paragraph(line, { center }) : '');
   }
-  function table(rows, center = false, bordered = false) {
+  function table(rows, center = false, bordered = false, proportions) {
     if (!rows.length) return '';
     const columns = Math.max(...rows.map((row) => row.reduce((count, cell) => count + cell.span, 0)));
     if (!columns) return '';
-    const width = Math.floor(contentWidth / columns);
+    const widths = Array.from({ length: columns }, (_, i) => Math.floor(contentWidth * (proportions?.[i] ?? 1 / columns)));
     const borders = bordered ? '<w:tblBorders>' + ['top', 'left', 'bottom', 'right', 'insideH', 'insideV']
       .map((edge) => `<w:${edge} w:val="single" w:sz="4" w:color="B0B0B0"/>`).join('') + '</w:tblBorders>' : '';
-    const grid = `<w:tblGrid>${`<w:gridCol w:w="${width}"/>`.repeat(columns)}</w:tblGrid>`;
-    const cells = (row) => row.map(({ node, span, merge }) => {
-      const content = (node && groups(node, center)) || '<w:p/>';
-      const gridSpan = span > 1 ? `<w:gridSpan w:val="${span}"/>` : '';
-      const vertical = merge ? `<w:vMerge w:val="${merge}"/>` : '';
-      return `<w:tc><w:tcPr><w:tcW w:w="${span * width}" w:type="dxa"/>${gridSpan}${vertical}</w:tcPr>${content}${content.endsWith('</w:tbl>') ? '<w:p/>' : ''}</w:tc>`;
-    }).join('');
+    const grid = `<w:tblGrid>${widths.map((width) => `<w:gridCol w:w="${width}"/>`).join('')}</w:tblGrid>`;
+    const cells = (row) => {
+      let column = 0;
+      return row.map(({ node, span, merge }) => {
+        const width = widths.slice(column, column + span).reduce((sum, size) => sum + size, 0);
+        column += span;
+        const code = node?.matches('.tq-code');
+        const content = code ? paragraph(inline(node, { bold: true }), { center: true }) : (node && groups(node, center)) || '<w:p/>';
+        const gridSpan = span > 1 ? `<w:gridSpan w:val="${span}"/>` : '';
+        const vertical = merge ? `<w:vMerge w:val="${merge}"/>` : '';
+        const border = code ? '<w:tcBorders><w:top w:val="single" w:sz="6"/><w:left w:val="single" w:sz="6"/><w:bottom w:val="single" w:sz="6"/><w:right w:val="single" w:sz="6"/></w:tcBorders><w:vAlign w:val="bottom"/>' : '';
+        return `<w:tc><w:tcPr><w:tcW w:w="${width}" w:type="dxa"/>${gridSpan}${vertical}${border}</w:tcPr>${content}${content.endsWith('</w:tbl>') ? '<w:p/>' : ''}</w:tc>`;
+      }).join('');
+    };
     return `<w:tbl><w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/>${borders}<w:tblLayout w:type="fixed"/></w:tblPr>${grid}${rows.map((row) =>
       `<w:tr><w:trPr><w:cantSplit/></w:trPr>${cells(row)}</w:tr>`).join('')}</w:tbl>`;
   }
@@ -195,12 +211,35 @@ function documentBody(sections, images) {
   function block(node, center = false) {
     if (!node || node.matches('[hidden],script,style,template')) return '';
     const name = tag(node);
+    if (node.matches('.lm-doc-page-count')) {
+      const [before, after] = node.textContent.split(/\d+/);
+      return paragraph(run(before, { italic: true }) + field('SECTIONPAGES') + run(after, { italic: true }), { center: true });
+    }
+    if (node.matches('.lm-doc-exam strong,.lm-doc-exam em')) {
+      return paragraph(inline(node, { underline: node.matches('.lm-doc-authority') }), { center: true });
+    }
+    if (node.matches('.lm-doc-ending')) return paragraph(run('—————— ' + node.textContent + ' ——————', { bold: true }), { center: true });
+    if (node.matches('.lm-doc-brand')) return groups(node, false);
+    if (node.matches('.tq-part')) return paragraph(inlineContent(node, { bold: true }), { keep: true });
+    if (node.matches('.tq-fields')) {
+      const fields = document.createElement('div');
+      fields.className = 'tq-fields';
+      for (const line of node.querySelectorAll(':scope > span')) {
+        const row = document.createElement('p');
+        const bold = document.createElement('strong');
+        bold.append(...Array.from(line.childNodes, (child) => child.cloneNode(true)));
+        row.append(bold);
+        fields.append(row);
+      }
+      const code = node.querySelector('.tq-code');
+      return code ? table([[{ node: fields, span: 1 }, { node: code, span: 1 }]], false, false, [.77, .23]) : groups(fields);
+    }
     if (/^h[1-6]$/.test(name)) {
       const style = name === 'h1' || node.matches('.tq-head h2') ? 'Title' : name === 'h2' ? 'Heading1' : 'Heading2';
       return paragraph(inlineContent(node), { style, center: center || style === 'Title', keep: true });
     }
-    if (name === 'table') return table(tableRows(node), node.matches('.lm-doc-exam'), !node.matches('.lm-doc-exam'));
-    if (name === 'ol' || name === 'ul') {
+    if (name === 'table') return node.matches('.lm-doc-exam') ? table(tableRows(node), true, false, [.34, .66]) : table(tableRows(node), true, true);
+    if ((name === 'ol' || name === 'ul') && !node.matches('.qb-options')) {
       let index = node.start || 1;
       return [...node.children].map((item) => {
         if (item.hasAttribute('value')) index = item.value;
@@ -223,13 +262,13 @@ function documentBody(sections, images) {
     }
     if (node.matches('.ws-sa')) return paragraph(run('☐ ☐ ☐ ☐'));
     if (node.matches('p,figcaption,.katex-display') || images.has(node)) {
+      const figureOnly = images.has(node) && !node.closest('.lm-doc-brand') || node.matches('p') && node.childElementCount === 1 && images.has(node.firstElementChild) && !node.textContent.trim();
       return paragraph(images.has(node) || node.matches('.katex-display') ? inline(node, {}) : inlineContent(node),
-        { center: center || node.matches('.katex-display') });
+        { center: center || figureOnly || node.matches('.katex-display') });
     }
     return groups(node, center || node.matches('.tq-head'));
   }
-  const pageBreak = '<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
-  return sections.map((blocks) => blocks.map((node) => block(node)).join('')).join(pageBreak);
+  return sections.map((blocks) => blocks.map((node) => block(node)).join(''));
 }
 
 const paperFont = 'Schola Print';
@@ -257,7 +296,7 @@ async function embeddedFonts() {
     return { style, key, bytes, target: `fonts/schola-${name}.odttf`, id: `rIdSchola${style}` };
   }));
   const parts = Object.fromEntries(faces.map(({ target, bytes }) => [`word/${target}`, bytes]));
-  parts['word/fontTable.xml'] = strToU8(`${xml}<w:fonts xmlns:w="${word}" xmlns:r="${officeRels}"><w:font w:name="${paperFont}"><w:altName w:val="${fallbackFont}"/><w:family w:val="roman"/>${faces.map(({ style, id, key }) => `<w:embed${style} r:id="${id}" w:fontKey="{${key.toUpperCase()}}"/>`).join('')}</w:font></w:fonts>`);
+  parts['word/fontTable.xml'] = strToU8(`${xml}<w:fonts xmlns:w="${word}" xmlns:r="${officeRels}"><w:font w:name="${fallbackFont}"><w:altName w:val="${paperFont}"/><w:family w:val="roman"/></w:font><w:font w:name="${paperFont}"><w:family w:val="roman"/>${faces.map(({ style, id, key }) => `<w:embed${style} r:id="${id}" w:fontKey="{${key.toUpperCase()}}"/>`).join('')}</w:font></w:fonts>`);
   parts['word/_rels/fontTable.xml.rels'] = strToU8(`<Relationships xmlns="${packageRels}">${faces.map(({ id, target }) => `<Relationship Id="${id}" Type="${officeRels}/font" Target="${target}"/>`).join('')}</Relationships>`);
   return parts;
 }
@@ -266,9 +305,21 @@ function styles(language, font) {
   const heading = (id, name, size) => `<w:style w:type="paragraph" w:styleId="${id}"><w:name w:val="${name}"/><w:basedOn w:val="Normal"/><w:pPr><w:keepNext/><w:spacing w:before="120" w:after="80"/></w:pPr><w:rPr><w:b/><w:sz w:val="${size}"/></w:rPr></w:style>`;
   return `${xml}<w:styles xmlns:w="${word}"><w:docDefaults><w:rPrDefault><w:rPr>
     <w:rFonts w:ascii="${font}" w:hAnsi="${font}" w:cs="${font}"/><w:sz w:val="24"/><w:lang w:val="${language === 'vi' ? 'vi-VN' : 'en-GB'}"/>
-    </w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="75" w:line="264" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults>
+    </w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="30" w:line="283" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults>
     <w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style>
     ${heading('Title', 'Title', 34)}${heading('Heading1', 'heading 1', 28)}${heading('Heading2', 'heading 2', 24)}</w:styles>`;
+}
+
+function field(name) {
+  return `<w:fldSimple w:instr="${name}">${run('1', { size: 20 })}</w:fldSimple>`;
+}
+
+function footer(code, language) {
+  const vi = language === 'vi';
+  const small = { size: 20 };
+  const text = run(vi ? 'Trang ' : 'Page ', small) + field('PAGE') + run(vi ? '/' : ' of ', small) + field('SECTIONPAGES');
+  const suffix = code ? run((vi ? ' - Mã đề thi ' : ' - Test code ') + code, small) : '';
+  return `${xml}<w:ftr xmlns:w="${word}">${paragraph(text + suffix, { right: true })}</w:ftr>`;
 }
 
 export async function makeDocx(sections, { language = document.documentElement.lang, imageProxy } = {}) {
@@ -293,17 +344,24 @@ export async function makeDocx(sections, { language = document.documentElement.l
       relationships.push(`<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`);
     }));
   }
-  const body = documentBody(sections, images);
+  const footers = documentBody(sections, images).map((body, index) => {
+    const n = index + 1;
+    const code = sections[index].find((node) => node.hasAttribute('data-exam-code'))?.getAttribute('data-exam-code');
+    media[`word/footer${n}.xml`] = strToU8(footer(code, language));
+    relationships.push(`<Relationship Id="rIdFooter${n}" Type="${officeRels}/footer" Target="footer${n}.xml"/>`);
+    const props = `<w:sectPr><w:footerReference w:type="default" r:id="rIdFooter${n}"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="567" w:right="624" w:bottom="737" w:left="624" w:header="320" w:footer="340" w:gutter="0"/><w:pgNumType w:start="1"/></w:sectPr>`;
+    return { body: body + (n === sections.length ? props : `<w:p><w:pPr>${props}</w:pPr></w:p>`), type: `<Override PartName="/word/footer${n}.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>` };
+  });
   const fonts = await fontsReady;
   const fontType = fonts ? '<Default Extension="odttf" ContentType="application/vnd.openxmlformats-officedocument.obfuscatedFont"/>' : '';
   const fontTableType = fonts ? '<Override PartName="/word/fontTable.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml"/>' : '';
   if (fonts) relationships.push(`<Relationship Id="rIdFontTable" Type="${officeRels}/fontTable" Target="fontTable.xml"/>`);
   const parts = {
-    '[Content_Types].xml': `<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="png" ContentType="image/png"/>${fontType}<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>${fontTableType}</Types>`,
+    '[Content_Types].xml': `<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="png" ContentType="image/png"/>${fontType}<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>${fontTableType}${footers.map((page) => page.type).join('')}</Types>`,
     '_rels/.rels': `<Relationships xmlns="${packageRels}"><Relationship Id="rId1" Type="${officeRels}/officeDocument" Target="word/document.xml"/></Relationships>`,
     'word/_rels/document.xml.rels': `<Relationships xmlns="${packageRels}"><Relationship Id="rIdStyles" Type="${officeRels}/styles" Target="styles.xml"/>${relationships.join('')}</Relationships>`,
-    'word/styles.xml': styles(language, fonts ? paperFont : fallbackFont),
-    'word/document.xml': `${xml}<w:document xmlns:w="${word}" xmlns:m="${math}" xmlns:r="${officeRels}" xmlns:a="${drawing}" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><w:body>${body}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="794" w:right="794" w:bottom="907" w:left="794" w:header="400" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`
+    'word/styles.xml': styles(language, fallbackFont),
+    'word/document.xml': `${xml}<w:document xmlns:w="${word}" xmlns:m="${math}" xmlns:r="${officeRels}" xmlns:a="${drawing}" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><w:body>${footers.map((page) => page.body).join('')}</w:body></w:document>`
   };
   for (const [name, contents] of Object.entries(parts)) media[name] = strToU8(contents);
   return new Blob([zipSync({ ...media, ...fonts }, { level: 3 })], { type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });

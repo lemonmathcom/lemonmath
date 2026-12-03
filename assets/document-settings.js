@@ -129,7 +129,7 @@
     return box;
   }
 
-  function header(settings, { answerKey = false, language = document.documentElement.lang } = {}) {
+  function header(settings, { answerKey = false, language = document.documentElement.lang, title = '', subtitle = '', kind = 'test', authority = '', duration = '' } = {}) {
     const text = (field) => typeof settings[field] === 'string' ? settings[field].slice(0, 100) : '';
     const add = (parent, tag, value) => {
       if (!value) return;
@@ -154,19 +154,33 @@
       if (labels.childElementCount) brand.append(labels);
       if (brand.childElementCount) header.append(brand);
     }
-    if (!answerKey && settings.exam && examFields.some(text)) {
+    if (!answerKey && title) {
+      const isVi = language === 'vi';
+      const labels = isVi ? { test: 'ĐỀ KIỂM TRA', worksheet: 'PHIẾU BÀI TẬP', document: 'TÀI LIỆU', subject: 'Môn thi', grade: 'Lớp', year: 'Năm học', duration: 'Thời gian làm bài' }
+        : { test: 'TEST PAPER', worksheet: 'WORKSHEET', document: 'STUDY MATERIAL', subject: 'Subject', grade: 'Grade', year: 'School year', duration: 'Time allowed' };
+      const details = (field) => settings.exam ? text(field) : '';
       const table = document.createElement('table');
       table.className = 'lm-doc-exam';
       const row = table.insertRow();
       const school = row.insertCell(), exam = row.insertCell();
-      add(school, 'p', text('authority'));
-      add(school, 'strong', text('school').toLocaleUpperCase(language));
-      add(exam, 'strong', text('examName').toLocaleUpperCase(language));
-      const labels = language === 'vi' ? { subject: 'Môn', grade: 'Lớp', year: 'Năm học', duration: 'Thời gian làm bài' }
-        : { subject: 'Subject', grade: 'Grade', year: 'School year', duration: 'Time allowed' };
-      for (const field of ['year', 'subject', 'grade', 'duration']) {
-        if (text(field)) add(exam, 'p', `${labels[field]}: ${text(field)}`);
+      const institution = details('authority') || authority;
+      add(school, 'strong', institution.toLocaleUpperCase(language));
+      if (institution) school.lastElementChild.className = 'lm-doc-authority';
+      add(school, 'strong', details('school').toLocaleUpperCase(language));
+      add(school, 'strong', labels[kind]);
+      if (kind === 'test') {
+        add(school, 'em', '\u00a0');
+        school.lastElementChild.className = 'lm-doc-page-count';
       }
+      add(exam, 'strong', (details('examName') || title).toLocaleUpperCase(language));
+      if (details('examName') && details('examName').toLocaleLowerCase(language) !== title.toLocaleLowerCase(language)) add(exam, 'strong', title);
+      const subject = details('subject') || (kind === 'test' ? (isVi ? 'Toán' : 'Mathematics') : '');
+      const lines = [subject && `${labels.subject}: ${subject.toLocaleUpperCase(language)}`, details('grade') && `${labels.grade}: ${details('grade')}`];
+      add(exam, 'strong', lines.filter(Boolean).join(' – '));
+      if (details('year')) add(exam, 'p', `${labels.year}: ${details('year')}`);
+      const time = details('duration') || duration || (kind === 'test' ? (isVi ? '…… phút' : '…… minutes') : '');
+      if (time) add(exam, 'em', `${labels.duration}: ${time}`);
+      add(exam, 'p', subtitle);
       header.append(table);
     }
     return header;
@@ -178,6 +192,18 @@
     if (!next.childElementCount) previous?.remove();
     else if (previous) previous.replaceWith(next);
     else container.prepend(next);
+  }
+
+  function pageCount(container, count, language = document.documentElement.lang) {
+    const slot = container.querySelector('.lm-doc-page-count');
+    if (!slot) return;
+    const number = String(count).padStart(2, '0');
+    slot.textContent = language === 'vi' ? `(Đề thi có ${number} trang)` : `(${number} pages)`;
+  }
+
+  function pageLabel(index, count, code, language = document.documentElement.lang) {
+    const page = language === 'vi' ? `Trang ${index}/${count}` : `Page ${index} of ${count}`;
+    return code ? page + (language === 'vi' ? ` - Mã đề thi ${code}` : ` - Test code ${code}`) : page;
   }
 
   function removeSiteLinks(container) {
@@ -225,5 +251,5 @@
     setTimeout(() => URL.revokeObjectURL(url), 30000);
   }
 
-  window.lmDocument = { settings, editor, applyHeader, removeSiteLinks, pdfLibraries, downloadWord, text: T };
+  window.lmDocument = { settings, editor, applyHeader, pageCount, pageLabel, removeSiteLinks, pdfLibraries, downloadWord, text: T };
 })();

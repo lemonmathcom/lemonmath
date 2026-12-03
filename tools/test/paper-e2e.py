@@ -59,8 +59,8 @@ def builder(br, lang):
         return page.locator('#tq-out .lp-page').count(), page.locator('#tq-out .lp-page[data-key]').count()
     n, nk = make('g12', 20, 4, 6, 2, False)
     feet = page.evaluate('Array.from(document.querySelectorAll("#tq-out .lp-foot span:last-child")).map(f => f.textContent)')
-    v = {'vi': 'Mã đề', 'en': 'Version'}[lang]
-    check(any(f.startswith(v + ' 101') for f in feet) and any(f.startswith(v + ' 102') for f in feet) and nk >= 1, 'builder: %d pages, versions 101 and 102 on their own pages, %d of answers' % (n, nk))
+    v = {'vi': 'Mã đề thi', 'en': 'Test code'}[lang]
+    check(any(f.endswith(v + ' 0101') for f in feet) and any(f.endswith(v + ' 0102') for f in feet) and nk >= 1, 'builder: %d pages, versions 0101 and 0102 on their own pages, %d of answers' % (n, nk))
     check(overfull(page, '#tq-out') == 0, 'builder: no page overfull')
     orphans = page.evaluate('Array.from(document.querySelectorAll("#tq-out .lp-body")).filter(b => b.lastElementChild && b.lastElementChild.classList.contains("tq-part")).length')
     check(orphans == 0, 'builder: no part heading alone at the foot of a page')

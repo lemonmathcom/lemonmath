@@ -21,14 +21,14 @@
   var T = vi ? {
     pdf: '⬇ Tải PDF', print: '🖨 In', both: 'Đề và đáp án', test: 'Chỉ đề', one: function (k) { return k === 'pdf' ? '⬇ Tải file PDF' : '🖨 In'; },
     laying: 'Đang dàn trang…', count: function (a, b) { return b ? 'Đề ' + a + ' trang · đáp án ' + b + ' trang (khổ A4)' : a + ' trang A4'; },
-    page: function (i, n) { return 'Trang ' + i + '/' + n; }, making: function (i, n) { return 'Đang tạo file PDF: trang ' + i + '/' + n + '…'; },
+    making: function (i, n) { return 'Đang tạo file PDF: trang ' + i + '/' + n + '…'; },
     done: '✓ Đã tạo file PDF. Xem trong mục Tải xuống của máy.', fail: 'Chưa tạo được file PDF (có thể do mất mạng). Thầy cô bấm "In" rồi chọn "Lưu dưới dạng PDF" cũng được.',
     zoom: 'Trên điện thoại, chụm hai ngón tay để phóng to trang, hoặc tải file PDF về để xem rõ hơn.',
     pagesL: 'Các trang của đề'
   } : {
     pdf: '⬇ Download PDF', print: '🖨 Print', both: 'Test and answers', test: 'Test only', one: function (k) { return k === 'pdf' ? '⬇ Download the PDF' : '🖨 Print'; },
     laying: 'Laying out the pages…', count: function (a, b) { return b ? 'Test ' + a + (a === 1 ? ' page' : ' pages') + ' · answers ' + b + (b === 1 ? ' page' : ' pages') + ' (A4)' : a + (a === 1 ? ' A4 page' : ' A4 pages'); },
-    page: function (i, n) { return 'Page ' + i + ' of ' + n; }, making: function (i, n) { return 'Making the PDF: page ' + i + ' of ' + n + '…'; },
+    making: function (i, n) { return 'Making the PDF: page ' + i + ' of ' + n + '…'; },
     done: '✓ PDF ready. Look in your Downloads.', fail: 'The PDF could not be made (perhaps you are offline). Press "Print" and choose "Save as PDF" instead.',
     zoom: 'On a phone, pinch to zoom into a page, or download the PDF to read it more easily.',
     pagesL: 'Pages of the test'
@@ -67,13 +67,25 @@
   }
 
   /* docs -> pages, laid out off screen at full size */
-  function layout(docs, settings, language) {
+  function layout(docs, settings, options) {
+    var language = options.language || d.documentElement.lang;
     var host = el('div', 'lp-host'); host.setAttribute('aria-hidden', 'true'); d.body.appendChild(host);
     var col = newPage(host), stage = col.firstChild;
     col.style.height = 'auto'; stage.style.height = 'auto';             // a staging column as wide as a page: draw the maths, load the fonts
     var nodes = docs.map(function (doc) {
       var blocks = doc.blocks.map(toNode);
-      window.lmDocument.applyHeader(blocks[0], settings, { answerKey: doc.key, language: language });
+      var first = blocks[0], kind = options.kind || 'test';
+      var title = first.querySelector('h2');
+      var subtitle = first.querySelector('p:not(.tq-fields)');
+      if (!doc.key && title) {
+        first.setAttribute('data-exam-code', doc.code || '');
+        window.lmDocument.applyHeader(first, settings, { language: language, kind: kind, title: title.textContent,
+          subtitle: subtitle && subtitle.textContent, duration: doc.duration });
+        title.hidden = true;
+        if (subtitle) subtitle.hidden = true;
+        first.classList.add('lm-doc-paper-head');
+        if (kind === 'test') blocks.push(el('p', 'lm-doc-ending', language === 'vi' ? 'HẾT' : 'END'));
+      } else window.lmDocument.applyHeader(first, settings, { answerKey: doc.key, language: language });
       stage.append.apply(stage, blocks);
       return blocks;
     });
@@ -97,11 +109,12 @@
           if (over(body)) shrink(b, body);
         });
         mine.push(page);
-        mine.forEach(function (p, i) { all.push({ p: p, key: !!doc.key, label: doc.label || '', i: i, n: mine.length }); });
+        window.lmDocument.pageCount(nodes[di][0], mine.length, language);
+        mine.forEach(function (p, i) { all.push({ p: p, key: !!doc.key, code: doc.code, i: i, n: mine.length }); });
       });
       all.forEach(function (x) {
         var number = el('span');
-        number.textContent = (x.label ? x.label + ' · ' : '') + T.page(x.i + 1, x.n);
+        number.textContent = window.lmDocument.pageLabel(x.i + 1, x.n, x.code, language);
         x.p.lastChild.appendChild(number);
         if (x.key) x.p.setAttribute('data-key', '1');
       });
@@ -185,7 +198,7 @@
     };
     function refresh(settings) {
       var request = ++revision;
-      return layout(docs, settings, o.language).then(function (r) {
+      return layout(docs, settings, o).then(function (r) {
         if (request !== revision) { r.host.remove(); return pages; }
         pages = r.pages;
         sections = r.sections;
