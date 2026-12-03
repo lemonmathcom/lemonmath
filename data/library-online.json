@@ -10830,5 +10830,147 @@
         "solution": "Hàm $f$ lẻ và tăng nghiêm ngặt, nên điều kiện tương đương $a^2+b^2+ab+2=9a+9b$. Nhân $4$ và hoàn thành bình phương được $(2a+b-9)^2+3(b-3)^2=100$, suy ra $2a+b\\le19$. Vì $a+b+10>0$, ta có $P-2=(2a+b-19)/(a+b+10)\\le0$. Dấu bằng buộc $b=3$, $2a+b=19$, tức $(a;b)=(8;3)$, thỏa điều kiện."
       }
     ]
+  },
+  {
+    "ma": "lshsgm",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-lang-son-2019-2020",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Lạng Sơn 2019–2020",
+    "nguon": "Đề chính thức ngày 05/12/2019, thời gian 180 phút, đối chiếu bản scan trang PDF 91 trong tuyển tập 118 đề học sinh giỏi Toán 12. Trang đề không có hình kèm theo. Lời giải biên soạn và kiểm tra độc lập. Câu 1a, 4b và 5 được chuyển dạng luyện tập.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Xác định khoảng đạo hàm âm để biện luận tham số",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1a",
+        "prompt": "Tìm $m$ để $y=x^3-3mx^2+3(m^2-1)x+m+2$ đồng biến trên $(2;+\\infty)$.",
+        "options": [
+          "$m<1$",
+          "$m\\le1$",
+          "$m\\ge1$",
+          "$m\\le3$"
+        ],
+        "answer": "B",
+        "solution": "Đạo hàm $3[(x-m)^2-1]$ âm đúng trên $(m-1;m+1)$. Khoảng này không giao $(2;+\\infty)$ khi và chỉ khi $m+1\\le2$. Với điều kiện đó, đạo hàm dương trên $(2;+\\infty)$, nên hàm đồng biến."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tính diện tích tam giác qua tọa độ hai điểm cực trị",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1b",
+        "prompt": "Cho đồ thị $y=x^3-3mx^2+4m^2-2$ và điểm $C=(1;4)$. Tìm $m$ để đồ thị có hai điểm cực trị $A,B$ và $S_{ABC}=4$.",
+        "options": [],
+        "answer": "$m\\in\\{-2,-1,1,2\\}$.",
+        "solution": "Đạo hàm bằng $3x(x-2m)$, nên có hai cực trị khi $m\\ne0$. Chọn $A=(0;4m^2-2)$ và $B=(2m;4m^2-2-4m^3)$. Nửa trị tuyệt đối của định thức $\\det(\\overrightarrow{AB},\\overrightarrow{AC})$ là $|6m-2m^3|$. Đặt bằng $4$ được $m^3-3m=2$ hoặc $m^3-3m=-2$. Hai đa thức tương ứng phân tích thành $(m-2)(m+1)^2$ và $(m+2)(m-1)^2$. Cả bốn nghiệm đều khác $0$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đưa phương trình lượng giác về tích bằng phép tịnh tiến góc",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2a",
+        "prompt": "Giải phương trình $2\\sqrt2\\cos2x-\\sin2x\\cos(x+3\\pi/4)-4\\sin(x+\\pi/4)=0$.",
+        "options": [],
+        "answer": "$x=-\\pi/4+k\\pi$, hoặc $x=2k\\pi$, hoặc $x=-\\pi/2+2k\\pi$, với $k\\in\\mathbb Z$.",
+        "solution": "Đặt $t=x+\\pi/4$. Khi đó $\\cos2x=\\sin2t$, $\\sin2x=-\\cos2t$ và $\\cos(x+3\\pi/4)=-\\sin t$. Phương trình thành $\\sin t(4\\sqrt2\\cos t-2\\cos^2t-3)=0$. Trường hợp $\\sin t=0$ cho $t=k\\pi$. Phương trình bậc hai theo $\\cos t$ cho $\\sqrt2/2$ hoặc $3\\sqrt2/2$, chỉ giữ giá trị đầu. Khi đó $t=\\pm\\pi/4+2k\\pi$. Trừ $\\pi/4$ được ba họ nghiệm."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng phương trình bậc hai để rút hệ về một hàm đơn điệu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2b",
+        "prompt": "Giải hệ $\\begin{cases}3x^2-2x-5+2x\\sqrt{x^2+1}=2(y+1)\\sqrt{y^2+2y+2},\\\\x^2+2y^2=2x-4y+3.\\end{cases}$",
+        "options": [],
+        "answer": "$(x;y)=(-1;-2)$ hoặc $(5/3;2/3)$.",
+        "solution": "Phương trình hai cho $3x^2-2x-5=2[x^2-(y+1)^2]$. Vì vậy phương trình đầu tương đương $F(x)=F(y+1)$, với $F(t)=t^2+t\\sqrt{t^2+1}$. Ta có $2F(t)+1=(t+\\sqrt{t^2+1})^2$, và $t+\\sqrt{t^2+1}>0$ có đạo hàm $1+t/\\sqrt{t^2+1}>0$. Do đó $F$ tăng nghiêm ngặt và $y=x-1$. Thế vào phương trình hai được $3x^2-2x-5=0$. Hai nghiệm $-1,5/3$ cho hai cặp thỏa hệ."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Xếp xen kẽ theo các khe giữa sách Toán",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3",
+        "prompt": "Xếp ngẫu nhiên 3 cuốn Vật lí, 4 cuốn Hóa học và 7 cuốn Toán trên một kệ ngang. Các cuốn đều phân biệt. Tính xác suất không có hai cuốn cùng môn đứng cạnh nhau.",
+        "options": [],
+        "answer": "$19/12012$.",
+        "solution": "Mỗi mẫu thứ tự môn ứng với cùng số hoán vị của các cuốn cụ thể. Có $\\binom{14}{7}\\binom73=120120$ mẫu. Bảy cuốn Toán tạo tám khe, trong đó sáu khe giữa phải có sách môn khác. Có bảy cuốn ngoài môn Toán. Nếu cuốn thứ bảy vào một khe ngoài, có $2\\binom73=70$ mẫu. Nếu vào một khe giữa, khe ấy có hai cuốn khác môn. Có $6$ cách chọn khe, $2$ cách sắp Vật lí và Hóa học trong khe, rồi $\\binom52$ cách đặt hai cuốn Vật lí còn lại, tổng cộng $120$ mẫu. Xác suất bằng $190/120120=19/12012$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Dùng tam giác vuông để tính chiều cao khối chóp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4a",
+        "prompt": "Hình chóp $S.ABCD$ có đáy là hình thang vuông tại $A,B$, với $AD\\parallel BC$, $AB=SD=3a$, $AD=SB=4a$, $a>0$, và $AC\\perp(SBD)$. Gọi $H$ là hình chiếu của $S$ lên đáy và $K=AC\\cap BD$. Tính thể tích $S.ABCD$.",
+        "options": [],
+        "answer": "$15a^3/2$.",
+        "solution": "Chọn hệ tọa độ với đơn vị độ dài $a$, đặt $A=(0;0;0)$, $B=(0;3;0)$, $D=(4;0;0)$, $C=(c;3;0)$. Từ $AC\\perp BD$ suy ra $4c-9=0$. Mặt phẳng $(SBD)$ vuông góc với đáy, do có pháp tuyến song song $AC$, nên $H\\in BD$. Ta có $BD=5$ và tam giác $SBD$ vuông tại $S$, do đó $BH=16/5$ và $SH=12/5$. Chọn chiều trục đứng về phía $S$ thì $S=(64/25;27/25;12/5)$. Diện tích đáy là $3(4+9/4)/2=75/8$ theo đơn vị $a^2$. Nhân với chiều cao $12/5$ rồi chia $3$, được $15a^3/2$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính khoảng cách hai đường thẳng bằng tích hỗn tạp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4b",
+        "prompt": "Hình chóp $S.ABCD$ có đáy là hình thang vuông tại $A,B$, với $AD\\parallel BC$, $AB=SD=3a$, $AD=SB=4a$, $a>0$, và $AC\\perp(SBD)$. Gọi $H$ là hình chiếu của $S$ lên đáy và $K=AC\\cap BD$. Viết khoảng cách giữa $BD$ và $SA$ dưới dạng $ka\\sqrt2$. Nhập $k$.",
+        "options": [],
+        "answer": "1.2",
+        "solution": "Chọn hệ tọa độ với đơn vị độ dài $a$, đặt $A=(0;0;0)$, $B=(0;3;0)$, $D=(4;0;0)$, $C=(c;3;0)$. Từ $AC\\perp BD$ suy ra $4c-9=0$. Mặt phẳng $(SBD)$ vuông góc với đáy, do có pháp tuyến song song $AC$, nên $H\\in BD$. Ta có $BD=5$ và tam giác $SBD$ vuông tại $S$, do đó $BH=16/5$ và $SH=12/5$. Chọn chiều trục đứng về phía $S$ thì $S=(64/25;27/25;12/5)$. Các vectơ chỉ phương của $BD,AS$ có thể chọn là $(4;-3;0)$ và $(64;27;60)$. Tích có hướng của chúng cùng phương với $\\mathbf n=(-3;-4;5)$. Vậy khoảng cách bằng $a|\\overrightarrow{AB}\\cdot\\mathbf n|/\\|\\mathbf n\\|=12a/(5\\sqrt2)=(6/5)a\\sqrt2$. Do đó $k=6/5=1{,}2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Biểu diễn vectơ chỉ phương bằng hai vectơ trong mặt phẳng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4c",
+        "prompt": "Hình chóp $S.ABCD$ có đáy là hình thang vuông tại $A,B$, với $AD\\parallel BC$, $AB=SD=3a$, $AD=SB=4a$, $a>0$, và $AC\\perp(SBD)$. Gọi $H$ là hình chiếu của $S$ lên đáy và $K=AC\\cap BD$. Gọi $P$ là hình chiếu của $K$ lên $AB$ và $Q$ là hình chiếu của $H$ lên $SD$. Lấy $G$ sao cho $\\overrightarrow{CG}=\\frac{25}{16}\\overrightarrow{BA}$. Chứng minh $PQ\\parallel(SAG)$.",
+        "options": [],
+        "answer": "$PQ\\parallel(SAG)$.",
+        "solution": "Chọn hệ tọa độ với đơn vị độ dài $a$, đặt $A=(0;0;0)$, $B=(0;3;0)$, $D=(4;0;0)$, $C=(c;3;0)$. Từ $AC\\perp BD$ suy ra $4c-9=0$. Mặt phẳng $(SBD)$ vuông góc với đáy, do có pháp tuyến song song $AC$, nên $H\\in BD$. Ta có $BD=5$ và tam giác $SBD$ vuông tại $S$, do đó $BH=16/5$ và $SH=12/5$. Chọn chiều trục đứng về phía $S$ thì $S=(64/25;27/25;12/5)$. Vì $K$ là hình chiếu của $A$ lên $BD$, ta có $K=(36/25;48/25;0)$, nên $P=(0;48/25;0)$. Trong tam giác $DHS$ vuông tại $H$, $DQ/DS=DH^2/DS^2=9/25$. Do đó $Q=D+\\frac9{25}(S-D)=(2176;243;540)/625$. Ta cũng có $G=(9/4;-27/16;0)$. Từ các tọa độ, $\\overrightarrow{PQ}-\\frac9{25}\\overrightarrow{AS}=(1600;-1200;0)/625$, là vectơ song song với $AG$. Vì vậy $PQ$ song song với phương của mặt phẳng $(SAG)$. Mặt khác $(SAG)$ cắt đáy theo $AG$ và $P\\notin AG$, nên $PQ$ song song với $(SAG)$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tối ưu thời gian khi vận tốc thay đổi trên một đoạn đường",
+        "levels": [
+          "NB",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "sourceNumber": "5",
+        "prompt": "Khu đất hình chữ nhật $ABCD$ có $AD=80$ km và $AB=10$ km. Xe đi với vận tốc $20$ km/h, riêng trên $BC$ với vận tốc $40$ km/h. Xe cần đi từ $A$ đến $D$. Xét các mệnh đề.",
+        "options": [
+          "Đi thẳng theo $AD$ mất $4$ giờ.",
+          "Đường $A\\to B\\to C\\to D$ có thời gian ngắn nhất.",
+          "Một lộ trình tối ưu có $BE=FC=10/\\sqrt3$ km với $E,F$ nằm theo thứ tự đó trên $BC$.",
+          "Thời gian ngắn nhất là $2+\\sqrt3/2$ giờ."
+        ],
+        "answer": "TFTT",
+        "solution": "Nếu không dùng $BC$, thời gian ít nhất là $4$ giờ. Nếu dùng $BC$, gọi $E,F$ là điểm đầu và cuối trên $BC$. Có thể thay phần giữa bằng đoạn $EF$ trên $BC$, còn hai phần ngoài bằng các đoạn thẳng. Với $E$ đứng trước $F$ theo chiều $B$ tới $C$, đặt $u=BE$, $v=FC$, thì $u+v\\le80$ và thời gian bằng $2+h(u)+h(v)$, với $h(t)=\\sqrt{100+t^2}/20-t/40$. Hàm đạt cực tiểu tại $t=10/\\sqrt3$, do $h^{\\prime}(t)=t/(20\\sqrt{100+t^2})-1/40$ đổi dấu tại đó. Cặp $u=v=10/\\sqrt3$ hợp lệ, cho $2+\\sqrt3/2<4$ giờ. Nếu $F$ đứng trước $E$, tổng chiều dài hai đoạn ngoài $BC$ đã ít nhất là $80$ km theo độ dịch chuyển ngang, nên thời gian ít nhất là $4$ giờ."
+      }
+    ]
   }
 ]
