@@ -1,0 +1,33 @@
+{
+  "Lớp 10/Bai2_Toa_do_Oxy_de_va_loi_giai.docx": {
+    "title": "Bài tập tọa độ Oxy Toán 10 có lời giải chi tiết",
+    "description": "Luyện tìm trọng tâm tam giác, tọa độ đỉnh hình bình hành và tính góc qua một bài gốc và một bài tương tự có hướng dẫn giải.",
+    "destination": "kho-phieu/lop-10/toa-do-oxy/bai-tap-toa-do-oxy-toan-10-co-loi-giai.docx"
+  },
+  "Lớp 10/  G13-HSG10-24-25-TRIỆU SƠN 4, THANH HÓA.docx": {
+    "title": "Đề học sinh giỏi Toán 10 Triệu Sơn 4, Thanh Hóa 2024–2025",
+    "description": "Đề gồm 32 câu nhiều lựa chọn, đúng/sai và trả lời ngắn. Xem tệp hướng dẫn giải đi kèm để đối chiếu từng câu.",
+    "destination": "kho-de/hoc-sinh-gioi/lop-10/de-hoc-sinh-gioi-toan-10-trieu-son-4-thanh-hoa-2024-2025.docx",
+    "examCollection": "lop-10",
+    "companion": "Lớp 10/  G13-HSG10-24-25-TRIỆU SƠN 4, THANH HÓA_HDG_20-TN,6-DS,6-TLN,.docx"
+  },
+  "Lớp 10/  G13-HSG10-24-25-TRIỆU SƠN 4, THANH HÓA_HDG_20-TN,6-DS,6-TLN,.docx": {
+    "title": "Lời giải đề học sinh giỏi Toán 10 Triệu Sơn 4, Thanh Hóa 2024–2025",
+    "description": "Hướng dẫn giải theo từng câu, gồm 20 câu nhiều lựa chọn, 6 câu đúng/sai và 6 câu trả lời ngắn.",
+    "destination": "kho-de/hoc-sinh-gioi/lop-10/loi-giai-de-hoc-sinh-gioi-toan-10-trieu-son-4-thanh-hoa-2024-2025.docx",
+    "examCollection": "lop-10",
+    "companion": "Lớp 10/  G13-HSG10-24-25-TRIỆU SƠN 4, THANH HÓA.docx"
+  },
+  "Lớp 10/002_Tuyển sinh 10_Toán Chuyên_mới_tỉnh_Bà Rịa Vũng Tàu_25-26.docx": {
+    "title": "Đề thi vào lớp 10 Toán chuyên Bà Rịa – Vũng Tàu 2025–2026 có lời giải",
+    "description": "Trọn bộ 5 bài và lời giải từng bài, từ phương trình, số nguyên đến hình học đường tròn và bài toán đa giác.",
+    "destination": "kho-de/tuyen-sinh-lop-10/toan-chuyen/de-thi-vao-10-toan-chuyen-ba-ria-vung-tau-2025-2026-co-loi-giai.docx",
+    "examCollection": "tuyen-sinh-10"
+  },
+  "Lớp 10/003_Tuyển sinh 10_Toán Chuyên_mới_tỉnh_Bạc Liêu_25-26.docx": {
+    "title": "Đề thi vào lớp 10 Toán chuyên Bạc Liêu 2025–2026 có đáp án",
+    "description": "Đề chính thức của Sở GD&ĐT Bạc Liêu, thời gian 150 phút, có mục đáp án ở cuối tài liệu.",
+    "destination": "kho-de/tuyen-sinh-lop-10/toan-chuyen/de-thi-vao-10-toan-chuyen-bac-lieu-2025-2026-co-dap-an.docx",
+    "examCollection": "tuyen-sinh-10"
+  }
+}
