@@ -11753,5 +11753,599 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "vphsgk",
+    "lop": 11,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-hoc-sinh-gioi-toan-11-vinh-phuc-2018-2019",
+    "tieu_de": "Đề học sinh giỏi Toán 11 · Vĩnh Phúc · 2018–2019",
+    "nguon": "Đề chính thức trong tuyển tập 34 đề Toán 11, trang PDF 38. Câu 3 nêu rõ mô hình tính gần đúng. Câu 6 được giải lại theo đúng biểu thức trên bản scan. Câu 8 chưa đưa vào do các khoảng cách đến đỉnh đáy mâu thuẫn.",
+    "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Đưa phương trình lượng giác về bậc hai theo cosin",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm nghiệm của $\\cos2x-\\sin(\\frac\\pi2-x)-2=0$, với $k\\in\\mathbb Z$ trong các phương án.",
+        "options": [
+          "$x=2k\\pi$",
+          "$x=\\pi+2k\\pi$",
+          "$x=\\frac\\pi2+k\\pi$",
+          "$x=k\\pi$"
+        ],
+        "answer": "B",
+        "solution": "Đặt $t=\\cos x$. Phương trình là $2t^2-t-3=(t+1)(2t-3)=0$. Do $|t|\\le1$, chỉ nhận $t=-1$."
+      },
+      {
+        "sourceNumber": "2",
+        "type": "sa",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Xác định hệ số trong khai triển nhị thức",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Biết $\\binom n{n-1}+\\binom n{n-2}=21$ với $n\\ge2$. Tìm hệ số của $x^{10}$ trong $(x^2-x)^n$.",
+        "options": [],
+        "answer": "15",
+        "solution": "Điều kiện cho $n+n(n-1)/2=21$ nên $n=6$. Ta có $(x^2-x)^6=x^6(x-1)^6$. Hệ số của $x^4$ trong $(x-1)^6$ là $\\binom64(-1)^2=15$."
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tl",
+        "lesson": "g11/arithmetic-progressions",
+        "skill": "Cộng chiều dài các vòng tròn có bán kính tăng đều",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một tấm vải dày $0{,}3$ cm quấn $100$ vòng quanh lõi trụ bán kính $5$ cm. Ước tính chiều dài bằng tổng chu vi mép trong của mỗi vòng, coi các vòng là các đường tròn đồng tâm.\n\n![Mặt cắt minh họa các vòng vải quanh lõi trụ](/assets/img/dropbox/vp11-2019-cuon-vai.png)",
+        "options": [],
+        "answer": "$3970\\pi$ cm theo mô hình đã nêu.",
+        "solution": "Vòng thứ $j$ có bán kính mép trong $5+0{,}3(j-1)$ cm. Tổng chu vi là $2\\pi(100\\cdot5+0{,}3\\cdot99\\cdot100/2)=3970\\pi$ cm."
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g11/continuity",
+        "skill": "Dùng tính liên tục và tính tăng nghiêm ngặt",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Chứng minh phương trình $4x^5+2018x+2019=0$ có đúng một nghiệm thực.",
+        "options": [],
+        "answer": "Có đúng một nghiệm, nằm trong $(-1;0)$.",
+        "solution": "Hàm vế trái liên tục, có giá trị $-3$ tại $-1$ và $2019$ tại $0$, nên có ít nhất một nghiệm. Hai hàm $x^5$ và $x$ tăng nghiêm ngặt trên $\\mathbb R$, do đó vế trái cũng tăng nghiêm ngặt và chỉ có một nghiệm."
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tl",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Đếm cặp cùng tính chẵn lẻ và chỉnh hợp",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Chọn sáu số đôi một khác nhau trong $1,2,\\ldots,2018$ rồi xếp thành dãy $(a_1,\\ldots,a_6)$. Có bao nhiêu dãy mà $a_1,a_2,a_3$ theo thứ tự lập thành cấp số cộng?",
+        "options": [],
+        "answer": "$2\\cdot1009\\cdot1008\\cdot2015\\cdot2014\\cdot2013$.",
+        "solution": "Chọn $a_1,a_3$ là cặp có thứ tự, khác nhau và cùng tính chẵn lẻ. Có $2\\cdot1009\\cdot1008$ cách, mỗi cách xác định duy nhất $a_2=(a_1+a_3)/2$ khác hai đầu. Ba vị trí còn lại lần lượt có $2015,2014,2013$ lựa chọn."
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g11/sequence-limits",
+        "skill": "Tách tổng dựa trên hiệu hai nghịch đảo",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $u_1=2019$, $u_{n+1}=\\frac{u_n^3+2018^2}{u_n^2-u_n+4036}$. Tính $\\lim_{n\\to\\infty}\\sum_{k=1}^n\\frac1{u_k^2+2018}$.",
+        "options": [],
+        "answer": "$1$.",
+        "solution": "Đặt $d=2018$ và $D_n=u_n^2-u_n+2d>0$. Khi đó $u_{n+1}-u_n=(u_n-d)^2/D_n>0$ vì $u_1>d$. Nếu dãy có giới hạn hữu hạn $L$, hệ thức này cho $L=d$, trái với $L\\ge2019$. Vậy $u_n\\to+\\infty$. Mặt khác $u_{n+1}-d=(u_n-d)(u_n^2+d)/D_n$, suy ra $\\frac1{u_n-d}-\\frac1{u_{n+1}-d}=\\frac1{u_n^2+d}$. Cộng các hiệu và dùng $u_1-d=1$ cho giới hạn $1$."
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tf",
+        "lesson": "g11/lines-planes-space",
+        "skill": "So sánh các đoạn thẳng trên giao tuyến trong hình hộp",
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Trong hình hộp $ABCD.A'B'C'D'$, lấy $M\\in AD$ sao cho $AM=AD/4$. Các điểm $N\\in BD'$ và $P\\in CC'$ thỏa $M,N,P$ thẳng hàng. Dùng tọa độ afin gốc $A$ theo các vectơ $AB,AD,AA'$ để xét các nhận định.",
+        "options": [
+          "$M=(0,1/4,0)$.",
+          "$P$ nằm trên đoạn $CC'$.",
+          "$MN/MP=3/7$.",
+          "$MN=NP$."
+        ],
+        "answer": "TFTF",
+        "solution": "Có $M=(0,1/4,0)$, $N=(1-s,s,s)$, $P=(1,1,t)$. Viết $N=M+\\lambda(P-M)$, hai tọa độ đầu cho $\\lambda=1-s$ và $s=1/4+3\\lambda/4$, suy ra $\\lambda=3/7$, $s=4/7$. Tọa độ cuối cho $t=4/3$. Do đó $N$ nằm giữa $M,P$ và $MN/MP=3/7$."
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g11/orthogonal-projection-angle",
+        "skill": "Xác định tam giác cân từ hai đường thẳng và hình chiếu",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$ cân tại $A$, với $AB:5x-y-2=0$ và $AC:x-5y+14=0$. Gọi $D$ là trung điểm $BC$, $E$ là trung điểm $AD$. Biết $M(9/5;8/5)$ là hình chiếu vuông góc của $D$ trên $BE$. Tìm $A,B,C$.",
+        "options": [],
+        "answer": "$A(1;3), B(0;-2), C(6;4)$.",
+        "solution": "Giao điểm hai đường là $A=(1,3)$. Viết $B=A+t(1,5)$, $C=A+\\varepsilon t(5,1)$ với $t\\ne0$, $\\varepsilon=\\pm1$. Từ $D=(B+C)/2$, $E=(A+D)/2$, dùng điều kiện $\\overrightarrow{BM}$ cùng phương $\\overrightarrow{BE}$ và $\\overrightarrow{MD}\\cdot\\overrightarrow{BE}=0$. Với $\\varepsilon=1$, điều kiện thẳng hàng cho $t=7/20$ còn vuông góc cho $t=-53/90$, nên loại. Với $\\varepsilon=-1$, cả hai cho $t=-1$. Thế lại được bộ đã nêu."
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g11/differentiation-rules",
+        "skill": "Tìm cận dưới bằng một đường đỡ của hàm hữu tỉ",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $a,b,c>0$, $a+b+c=1$. Tìm giá trị nhỏ nhất của $\\sum_{\\mathrm{cyc}}\\frac{(b+c-a)^2}{a^2+(b+c)^2}$.",
+        "options": [],
+        "answer": "$\\frac35$, đạt tại $a=b=c=1/3$.",
+        "solution": "Đặt $t=1-2a$ và tương tự cho $b,c$. Ba biến mới có tổng $1$ và thuộc $(-1;1)$. Mỗi phân thức là $2t^2/(1+t^2)$. Với mọi $t$ trong khoảng này, $\\frac{2t^2}{1+t^2}-\\frac{27t-4}{25}=\\frac{(3t-1)^2(4-3t)}{25(1+t^2)}\\ge0$. Cộng ba bất đẳng thức được $P\\ge(27-12)/25=3/5$. Dấu bằng khi cả ba biến bằng $1/3$."
+      }
+    ]
+  },
+  {
+    "ma": "hnhsgx",
+    "lop": 11,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-hoc-sinh-gioi-toan-11-ha-nam-2018-2019",
+    "tieu_de": "Đề học sinh giỏi Toán 11 · Hà Nam · 2018–2019",
+    "nguon": "Đề chính thức trong tuyển tập 34 đề Toán 11, trang PDF 78. Lời giải được kiểm tra độc lập. Một số ý xác suất và giới hạn được chuyển dạng để luyện tập.",
+    "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1.1",
+        "type": "tl",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Tính tổng nghiệm sau khi lọc điều kiện mẫu",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tính tổng nghiệm trong $[0;1000\\pi]$ của phương trình $\\frac{2\\sin^4(x+\\frac\\pi4)-\\cos(x+\\frac{3\\pi}4)\\sin(3x-\\frac\\pi4)-3}{2\\cos x-\\sqrt2}=0$.",
+        "options": [],
+        "answer": "$250125\\pi$.",
+        "solution": "Đặt $t=x+\\pi/4$, $s=\\sin t$. Khi đó tích trong tử bằng $\\sin t\\sin3t$. Dùng $\\sin3t=3s-4s^3$ cho tử bằng $3(2s^2+1)(s^2-1)$. Nghiệm trước khi lọc là $x=\\pi/4+k\\pi$. Mẫu khác $0$ khi $k$ lẻ. Trong đoạn đã cho, $k=1,3,\\ldots,999$. Tổng là $\\pi(500/4+250000)=250125\\pi$."
+      },
+      {
+        "sourceNumber": "1.2",
+        "type": "tl",
+        "lesson": "g11/trig-formulas",
+        "skill": "Chặn mẫu dương và tìm cực đại của tử theo tham số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để $y=\\sqrt{\\frac{m-\\sin x-\\cos x-2\\sin x\\cos x}{\\sin^{2017}x-\\cos^{2019}x+\\sqrt2}}$ xác định với mọi $x\\in[-\\pi/2;\\pi/2]$.",
+        "options": [],
+        "answer": "$m\\ge1+\\sqrt2$.",
+        "solution": "Mẫu luôn dương. Khi $x\\ge0$, mẫu ít nhất là $\\sqrt2-1$. Khi $x<0$, dùng $|\\sin x|^{2017}+\\cos^{2019}x\\le|\\sin x|+\\cos x\\le\\sqrt2$, với dấu nghiêm ở bước đầu nếu đạt dấu bằng ở bước sau. Do đó chỉ cần tử không âm. Đặt $u=\\sin x+\\cos x\\in[-1;\\sqrt2]$. Ta có $\\sin x+\\cos x+2\\sin x\\cos x=u^2+u-1$, có giá trị lớn nhất $1+\\sqrt2$ tại $u=\\sqrt2$, đạt khi $x=\\pi/4$."
+      },
+      {
+        "sourceNumber": "2.1",
+        "type": "tf",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Dùng tính chẵn lẻ và tổ hợp để đếm đường đi",
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Một người xuất phát tại $0$ trên trục số. Mỗi bước độc lập, đi trái hoặc phải một đơn vị với xác suất bằng nhau. Xét các nhận định về việc trở về $0$ sau đúng $n$ bước.",
+        "options": [
+          "Không thể về $0$ khi $n$ lẻ.",
+          "Khi $n=2$, xác suất là $1/4$.",
+          "Khi $n=4$, xác suất là $3/8$.",
+          "Khi $n=2m$, mọi chuỗi bước đều trở về $0$."
+        ],
+        "answer": "TFTF",
+        "solution": "Muốn về $0$ phải có số bước trái bằng số bước phải. Nếu $n$ lẻ thì không thể. Nếu $n=2m$, chọn $m$ vị trí đi phải trong $2m$ bước nên xác suất là $\\binom{2m}m/2^{2m}$. Khi $n=2$ được $1/2$, khi $n=4$ được $3/8$."
+      },
+      {
+        "sourceNumber": "2.2",
+        "type": "mc",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Đếm bước nhảy trở về tâm của lưới vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một con bọ bắt đầu tại tâm lưới $9\\times9$ ô vuông. Mỗi bước, nó chọn đều một ô chung cạnh và nhảy tới tâm ô đó. Xác suất về lại tâm sau bước thứ tư bằng bao nhiêu?",
+        "options": [
+          "$3/32$",
+          "$1/8$",
+          "$9/64$",
+          "$5/32$"
+        ],
+        "answer": "C",
+        "solution": "Trước mỗi bước trong bốn bước đầu, con bọ còn ở ô có đủ bốn hướng. Có $4^4$ chuỗi hướng. Về tâm bằng hai cặp đối nhau trên cùng trục cho $2\\binom42=12$ chuỗi. Mỗi chiều một bước cho $4!=24$ chuỗi. Xác suất là $36/256=9/64$."
+      },
+      {
+        "sourceNumber": "2.3",
+        "type": "tl",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Đếm đường trở về trong lưới lập phương",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một khối lập phương $9\\times9\\times9$ gồm các ô lập phương đơn vị. Con bọ bắt đầu ở tâm ô giữa. Mỗi bước, nó chọn đều một ô chung mặt và nhảy tới tâm ô đó. Tính xác suất trở về vị trí ban đầu sau bước thứ tư.",
+        "options": [],
+        "answer": "$5/72$.",
+        "solution": "Trong bốn bước đầu, mỗi vị trí trước khi nhảy có đủ sáu hướng. Để về tâm, các chiều ngược nhau phải cân bằng. Nếu dùng một trục, có $3\\binom42$ chuỗi. Nếu dùng hai trục, có $\\binom32\\cdot4!$ chuỗi. Tổng $90$ chuỗi trên $6^4=1296$, nên xác suất là $5/72$."
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tl",
+        "lesson": "g11/sequences-intro",
+        "skill": "Đưa truy hồi về cấp số nhân bằng cách trừ nghiệm riêng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $u_1=2019$, $u_{n+1}=2u_n-n+1$. Tìm $u_n$ và $\\lim_{n\\to\\infty}u_n/3^n$.",
+        "options": [],
+        "answer": "$u_n=n+2018\\cdot2^{n-1}$ và giới hạn bằng $0$.",
+        "solution": "Đặt $v_n=u_n-n$. Ta có $v_{n+1}=2v_n$ và $v_1=2018$, cho công thức đã nêu. Khi chia cho $3^n$, cả $n/3^n$ và $(2/3)^n$ tiến về $0$."
+      },
+      {
+        "sourceNumber": "4",
+        "type": "sa",
+        "lesson": "g11/function-limits",
+        "skill": "Dùng hiệu hai lũy thừa để khử căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tính $\\lim_{x\\to0}\\frac{\\sqrt{2x+1}-\\sqrt[3]{3x+1}}{x^2}$.",
+        "options": [],
+        "answer": "1/2",
+        "solution": "Đặt $U=\\sqrt{1+2x}$, $V=\\sqrt[3]{1+3x}$. Viết $U-V=(U-1-x)-(V-1-x)$. Chia cho $x^2$ rồi khử căn, hai thương lần lượt là $-1/(U+1+x)$ và $-(3+x)/(V^2+V(1+x)+(1+x)^2)$. Hiệu của chúng tiến đến $-1/2-(-1)=1/2$."
+      },
+      {
+        "sourceNumber": "5.1",
+        "type": "tl",
+        "lesson": "g11/lines-planes-space",
+        "skill": "Dùng tọa độ của các đường chéo hình lập phương",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho lập phương $ABCD.A'B'C'D'$ cạnh $a$. Lấy $\\overrightarrow{AM}=k\\overrightarrow{AC'}$, $\\overrightarrow{CN}=t\\overrightarrow{CD'}$ với $kt\\ne0$. Tính $MN$ khi $MN$ song song $B'D$.",
+        "options": [],
+        "answer": "$MN=a\\sqrt3/4$.",
+        "solution": "Dùng đơn vị $a$, gốc $A$, các trục theo $AB,AD,AA'$. Có $M=(k,k,k)$, $N=(1-t,1,t)$ và vectơ chỉ phương của $B'D$ là $(-1,1,-1)$. Do đó $1-t-k=-(1-k)$ và $t-k=-(1-k)$. Giải được $t=1/2$, $k=3/4$. Vectơ $MN$ có tọa độ $\\frac14(-1,1,-1)$ trong đơn vị $a$."
+      },
+      {
+        "sourceNumber": "5.2",
+        "type": "tl",
+        "lesson": "g11/lines-planes-space",
+        "skill": "Xác định thiết diện song song với hai đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Điểm $M$ nằm trong cạnh $BC$. Mặt phẳng qua $M$ song song với $SB$ và $AC$. Xác định thiết diện và vị trí của $M$ để diện tích lớn nhất.",
+        "options": [],
+        "answer": "Thiết diện là hình bình hành và có diện tích lớn nhất khi $M$ là trung điểm $BC$.",
+        "solution": "Đặt tọa độ afin theo $AB,AD,AS$. Với $M=(1,t,0)$ và $0<t<1$, mặt phẳng là $x-y+z=1-t$. Nó cắt $AB,SA,SC$ lần lượt tại $K=(1-t,0,0)$, $U=(0,0,1-t)$, $V=(t,t,1-t)$. Thiết diện $KMVU$ có các vectơ cạnh $t\\overrightarrow{AC}$ và $(1-t)\\overrightarrow{BS}$, nên diện tích tỉ lệ với $t(1-t)$ và đạt cực đại tại $t=1/2$."
+      },
+      {
+        "sourceNumber": "5.3",
+        "type": "tl",
+        "lesson": "g11/lines-planes-space",
+        "skill": "Tối ưu chu vi thiết diện bằng tính lồi và đối xứng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho lập phương $ABCD.A'B'C'D'$ cạnh $1$. Lấy $M\\in AA'$, $P\\in CC'$ với $AM=3/4$, $CP=1/4$. Mặt phẳng chứa $M,P$ cắt hai cạnh $BB',DD'$ tại $N,Q$. Tìm giá trị lớn nhất và nhỏ nhất của chu vi $MNPQ$.",
+        "options": [],
+        "answer": "Nhỏ nhất $\\sqrt{17}$ và lớn nhất $(5+\\sqrt{17})/2$.",
+        "solution": "Đặt $BN=t\\in[0;1]$. Vì độ cao trên mặt phẳng là hàm afin của tọa độ đáy, $DQ=AM+CP-BN=1-t$. Chu vi là $2(\\sqrt{1+(t-3/4)^2}+\\sqrt{1+(t-1/4)^2})$. Hàm này lồi nghiêm ngặt, đối xứng qua $t=1/2$, nên nhỏ nhất tại $1/2$ và lớn nhất tại $0$ hoặc $1$. Thay các giá trị này thu được kết quả."
+      }
+    ]
+  },
+  {
+    "ma": "olhduc",
+    "lop": 11,
+    "loai": "de-luyen",
+    "phut": 150,
+    "slug": "olympic-toan-11-ha-dong-hoai-duc-2018-2019",
+    "tieu_de": "Đề Olympic Toán 11 · Hà Đông – Hoài Đức · 2018–2019",
+    "nguon": "Đề chính thức trong tuyển tập 34 đề Toán 11, trang PDF 43. Biên tập ý 2a, 2b và 3b sang các dạng luyện tập. Lời giải được kiểm tra bằng phép biến đổi độc lập.",
+    "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1a",
+        "type": "tl",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Giải phương trình có hai hàm sin",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải $\\sin3x+\\sqrt3\\cos3x=2\\sin2x$.",
+        "options": [],
+        "answer": "$x=-\\frac\\pi3+2k\\pi$ hoặc $x=\\frac{2\\pi}{15}+\\frac{2k\\pi}{5}$, $k\\in\\mathbb Z$.",
+        "solution": "Chia $2$ và dùng công thức cộng để viết $\\sin(3x+\\frac\\pi3)=\\sin2x$. Suy ra $3x+\\frac\\pi3=2x+2k\\pi$ hoặc $3x+\\frac\\pi3=\\pi-2x+2k\\pi$."
+      },
+      {
+        "sourceNumber": "1b",
+        "type": "tl",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Lọc nghiệm làm mẫu bằng không",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải $\\frac{\\sin x+\\sin2x}{\\sin3x}=-1$.",
+        "options": [],
+        "answer": "$x=\\frac\\pi2+k\\pi$, $k\\in\\mathbb Z$.",
+        "solution": "Điều kiện $\\sin3x\\ne0$. Chuyển vế và dùng $\\sin x+\\sin3x=2\\sin2x\\cos x$ cho $\\sin2x(1+2\\cos x)=0$. Nhánh $\\cos x=-\\frac12$ làm $\\sin3x=0$. Nhánh $x=k\\pi/2$ chỉ giữ các chỉ số lẻ."
+      },
+      {
+        "sourceNumber": "2a",
+        "type": "sa",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Xác định số hạng trong khai triển Newton",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm hệ số của $x^5$ trong khai triển $\\left(\\frac2x-3x^2\\right)^{10}$, $x\\ne0$.",
+        "options": [],
+        "answer": "-1959552",
+        "solution": "Chọn $k$ thừa số $-3x^2$ cho số mũ $3k-10$. Đặt $3k-10=5$ được $k=5$. Hệ số là $\\binom{10}{5}2^5(-3)^5=-1959552$."
+      },
+      {
+        "sourceNumber": "2b",
+        "type": "tf",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Đếm bộ ba thẻ lập thành cấp số cộng",
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Rút ngẫu nhiên cùng lúc ba thẻ khác nhau đánh số từ $1$ đến $100$. Xét các nhận định về ba số lập thành một cấp số cộng khi viết tăng dần.",
+        "options": [
+          "Không gian mẫu có $161700$ bộ ba.",
+          "Công sai có thể bằng $50$.",
+          "Có $2450$ bộ ba thỏa mãn.",
+          "Xác suất bằng $1/60$."
+        ],
+        "answer": "TFTF",
+        "solution": "Có $\\binom{100}3=161700$ bộ ba. Công sai nguyên dương $d$ thỏa $1\\le d\\le49$. Với mỗi $d$, số đầu có $100-2d$ cách. Tổng là $\\sum_{d=1}^{49}(100-2d)=2450$, nên xác suất bằng $1/66$."
+      },
+      {
+        "sourceNumber": "3a",
+        "type": "tl",
+        "lesson": "g11/differentiation-rules",
+        "skill": "Dùng đạo hàm của tổng các số hạng chẵn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tính $\\lim_{x\\to1}\\frac{\\sum_{j=0}^{1009}\\binom{2018}{2j}x^{2j}-2^{2017}}{x-1}$.",
+        "options": [],
+        "answer": "$2018\\cdot2^{2016}$.",
+        "solution": "Tổng ở tử là $F(x)=((1+x)^{2018}+(1-x)^{2018})/2$. Vì $F(1)=2^{2017}$, giới hạn bằng $F^{\\prime}(1)=2018\\cdot2^{2016}$."
+      },
+      {
+        "sourceNumber": "3b",
+        "type": "mc",
+        "lesson": "g11/sequences-intro",
+        "skill": "Giải truy hồi tuyến tính cấp hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $u_1=1$, $u_2=4$, $u_{n+2}=5u_{n+1}-6u_n-2$ với $n\\ge1$. Công thức của $u_n$ là gì?",
+        "options": [
+          "$1+3^{n-1}-2^{n-1}$",
+          "$1+3(2^{n-1}-3^{n-1})$",
+          "$1+3(3^{n-1}-2^{n-1})$",
+          "$1+3(3^n-2^n)$"
+        ],
+        "answer": "C",
+        "solution": "Đặt $v_n=u_n-1$ thì $v_{n+2}=5v_{n+1}-6v_n$, $v_1=0,v_2=3$. Hai nghiệm của phương trình đặc trưng là $2,3$. Dùng hai giá trị đầu được $v_n=3(3^{n-1}-2^{n-1})$."
+      },
+      {
+        "sourceNumber": "4a",
+        "type": "tl",
+        "lesson": "g11/lines-planes-space",
+        "skill": "Xác định thiết diện hình hộp bằng tọa độ afin",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho hình hộp $ABCD.A'B'C'D'$ có các cạnh bằng nhau. Điểm $M\\in AB$, $N\\in A'D'$ thỏa $A'N=2AM$. Dựng thiết diện của mặt phẳng qua $MN$ song song với phương $AC$ và chứng minh mặt phẳng chứa một đường cố định.",
+        "options": [],
+        "answer": "Đường cố định nối hai điểm ở mức $\\frac13$ trên $AA'$ và $CC'$. Thiết diện tổng quát có sáu đỉnh.",
+        "solution": "Lấy tọa độ afin gốc $A$ theo ba vectơ cạnh $AB,AD,AA'$. Khi $M=(t,0,0)$, $N=(0,2t,1)$ với $0\\le t\\le1/2$, mặt phẳng có phương trình $x-y=t(1-3z)$. Nó chứa đường $x=y,\\ z=1/3$. Với $0<t<1/2$, sáu đỉnh theo thứ tự là $(t,0,0)$, $(1,1-t,0)$, $(1,1,1/3)$, $(1-2t,1,1)$, $(0,2t,1)$, $(0,0,1/3)$. Với $t=0$ được tứ giác $ACC'A'$. Với $t=1/2$, hai đỉnh trên mặt trên trùng tại $D'$, được ngũ giác."
+      },
+      {
+        "sourceNumber": "4b",
+        "type": "tl",
+        "lesson": "g11/lines-planes-space",
+        "skill": "So sánh các cặp cạnh đối của tứ diện",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tứ diện $ABCD$. Chứng minh $(AB+CD)^2+(AD+BC)^2>(AC+BD)^2$.",
+        "options": [],
+        "answer": "Bất đẳng thức đúng với mọi tứ diện không suy biến.",
+        "solution": "Đặt $\\vec u=\\overrightarrow{AC}$ và $\\vec v=\\overrightarrow{BD}$. Từ $\\overrightarrow{AB}+\\overrightarrow{DC}=\\vec u-\\vec v$ và $\\overrightarrow{AD}+\\overrightarrow{BC}=\\vec u+\\vec v$, vế trái lớn hơn $|\\vec u-\\vec v|^2+|\\vec u+\\vec v|^2$. Dấu nghiêm vì $AB$ và $DC$ không song song trong tứ diện. Tổng này bằng $2(AC^2+BD^2)\\ge (AC+BD)^2$."
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tl",
+        "lesson": "g11/differentiation-rules",
+        "skill": "Dùng tính lồi để giảm về các đầu mút",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Chứng minh $(a+b+c)(1/a+1/b+1/c)\\le10$ khi $a,b,c\\in[1;2]$.",
+        "options": [],
+        "answer": "Giới hạn trên là $10$ và đạt tại $(1,1,2)$ hoặc $(1,2,2)$ cùng các hoán vị.",
+        "solution": "Giữ $b,c$ cố định thì biểu thức có dạng $K+Ua+V/a$ với $U,V>0$, nên lồi theo $a$ trên đoạn này. Giá trị tại mỗi điểm không vượt quá giá trị lớn hơn ở hai đầu mút. Làm lần lượt cho cả ba biến đưa về các bộ $a,b,c$ chỉ gồm $1,2$. Ba số bằng nhau cho $9$, còn hai loại xuất hiện cho $10$."
+      }
+    ]
+  },
+  {
+    "ma": "qngxsp",
+    "lop": 11,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-hoc-sinh-gioi-toan-11-quang-ngai-2018-2019",
+    "tieu_de": "Đề học sinh giỏi Toán 11 · Quảng Ngãi · 2018–2019",
+    "nguon": "Đề chính thức trong tuyển tập 34 đề Toán 11, trang PDF 50. Biên tập các ý 2a, 3 và 4b sang các dạng luyện tập. Câu 4b nhập giá trị tương đương dạng số. Lời giải được kiểm tra độc lập.",
+    "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1a",
+        "type": "tl",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Giải phương trình lượng giác bằng góc đôi",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải $2\\cos^3x-\\sin2x\\sin x=-2\\sqrt2\\cos(x+\\frac{2019\\pi}{4})$.",
+        "options": [],
+        "answer": "$x=k\\pi$ hoặc $x=-\\frac\\pi4+k\\pi$, $k\\in\\mathbb Z$.",
+        "solution": "Vế trái là $2\\cos x\\cos2x$. Vì $2019\\equiv3\\pmod8$, vế phải là $2(\\cos x+\\sin x)$. Dùng $\\cos2x-1=-2\\sin^2x$ cho $\\sin x(1+\\sin2x)=0$."
+      },
+      {
+        "sourceNumber": "1b",
+        "type": "tl",
+        "lesson": "g11/differentiation-rules",
+        "skill": "Đặt căn bậc hai và phân tích tổng lập phương",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải $(x-2)^3+2\\sqrt{(x-1)^3}=3(x^2-3x+2)$.",
+        "options": [],
+        "answer": "$x=4-2\\sqrt2$ hoặc $x=(5+\\sqrt5)/2$.",
+        "solution": "Đặt $t=\\sqrt{x-1}\\ge0$, $u=t^2-1$. Phương trình là $u^3+2t^3=3ut^2$, tức $(u+2t)(u-t)^2=0$. Nhánh $u=-2t$ cho $t=\\sqrt2-1$, nhánh $u=t$ cho $t=(1+\\sqrt5)/2$. Tính $x=1+t^2$."
+      },
+      {
+        "sourceNumber": "2a",
+        "type": "tf",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Dùng nguyên lý bù trừ để đếm chữ số",
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Chọn đều một số có năm chữ số được lấy từ $1,2,\\ldots,7$. Xét các nhận định về biến cố số đó dùng đúng ba chữ số khác nhau.",
+        "options": [
+          "Có $7^5$ số có thể được chọn.",
+          "Với một bộ ba chữ số cho trước, có $3^5$ số sử dụng đủ bộ ba.",
+          "Có $5250$ số thỏa điều kiện.",
+          "Xác suất bằng $750/2400$."
+        ],
+        "answer": "TFTF",
+        "solution": "Có $7^5$ số. Chọn ba chữ số bằng $\\binom73$ cách. Với ba chữ số đã chọn, số chuỗi dùng đủ ba chữ số là $3^5-3\\cdot2^5+3=150$ theo nguyên lý bù trừ. Xác suất là $35\\cdot150/7^5=750/2401$."
+      },
+      {
+        "sourceNumber": "2b",
+        "type": "tl",
+        "lesson": "g11/continuity",
+        "skill": "Dùng định lý giá trị trung gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $f$ liên tục trên $[0;1]$. Chứng minh $f(x)+(f(1)-f(0))x=f(1)$ có nghiệm trong $[0;1]$.",
+        "options": [],
+        "answer": "Phương trình có ít nhất một nghiệm.",
+        "solution": "Đặt $g(x)=f(x)+(f(1)-f(0))x-f(1)$. Ta có $g(0)=f(0)-f(1)=-g(1)$. Nếu một đầu mút cho $0$ thì đã có nghiệm, nếu không thì $g$ đổi dấu và định lý giá trị trung gian cho một nghiệm trong $(0;1)$."
+      },
+      {
+        "sourceNumber": "3",
+        "type": "mc",
+        "lesson": "g11/sequences-intro",
+        "skill": "Đổi biến nghịch đảo trong hệ thức truy hồi",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $u_1=1$ và $u_{n+1}=2u_n/(u_n+4)$. Công thức nào đúng?",
+        "options": [
+          "$u_n=2/(2^n-1)$",
+          "$u_n=2/(3\\cdot2^{n-1}-1)$",
+          "$u_n=1/2^{n-1}$",
+          "$u_n=2/(3\\cdot2^{n-1}+1)$"
+        ],
+        "answer": "B",
+        "solution": "Dãy dương. Đặt $v_n=1/u_n$, suy ra $v_{n+1}=2v_n+1/2$ và $v_1=1$. Do $v_{n+1}+1/2=2(v_n+1/2)$, có $v_n=(3\\cdot2^{n-1}-1)/2$."
+      },
+      {
+        "sourceNumber": "4a",
+        "type": "tl",
+        "lesson": "g11/line-perpendicular-plane",
+        "skill": "Chứng minh đường thẳng vuông góc mặt phẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy chữ nhật $AD=2a$, $AB=a$, tâm $O$. Biết $SO\\perp(ABCD)$ và $SO=a/2$. Gọi $M$ là trung điểm $BC$. Chứng minh $SM\\perp(SAD)$.",
+        "options": [],
+        "answer": "$SM\\perp(SAD)$.",
+        "solution": "Đặt $A=(0,0,0),B=(a,0,0),D=(0,2a,0)$ và $S=(a/2,a,a/2)$. Khi đó $\\overrightarrow{SM}=(a/2,0,-a/2)$ vuông góc với hai vectơ độc lập $\\overrightarrow{AD}=(0,2a,0)$ và $\\overrightarrow{AS}=(a/2,a,a/2)$ trong mặt phẳng cần xét."
+      },
+      {
+        "sourceNumber": "4b",
+        "type": "sa",
+        "lesson": "g11/orthogonal-projection-angle",
+        "skill": "Tính sin của góc đường thẳng và mặt phẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy chữ nhật $AD=2a$, $AB=a$, tâm $O$. Biết $SO\\perp(ABCD)$ và $SO=a/2$. Gọi $\\varphi$ là góc giữa $SC$ và $(SAD)$. Tính $3\\sin^2\\varphi$.",
+        "options": [],
+        "answer": "1",
+        "solution": "Lấy tọa độ $A=(0,0,0),B=(a,0,0),D=(0,2a,0),S=(a/2,a,a/2)$. Pháp tuyến của $(SAD)$ cùng phương với $(1,0,-1)$, còn $\\overrightarrow{SC}=(a/2,a,-a/2)$. Công thức tích vô hướng cho $\\sin\\varphi=1/\\sqrt3$, nên $3\\sin^2\\varphi=1$."
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tl",
+        "lesson": "g11/orthogonal-projection-angle",
+        "skill": "Tìm tâm nội tiếp của tam giác vuông từ phân giác",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tam giác $ABC$ vuông tại $A$, có $B(-3;2)$ và phân giác trong tại $A$ là $x+y-7=0$. Diện tích tam giác là $24$ và hoành độ $A$ dương. Viết phương trình đường tròn nội tiếp.",
+        "options": [],
+        "answer": "$(x-3)^2+(y-4)^2=4$.",
+        "solution": "Đường phân giác có hệ số góc $-1$, nên hai cạnh góc vuông lần lượt nằm ngang và thẳng đứng. Từ $B$, hai khả năng cho $A$ là $(5,2)$ hoặc $(-3,10)$, chỉ giữ $(5,2)$. Do $AB=8$ và diện tích $24$, có $AC=6$. Tia phân giác đi về phía trái và lên, nên $C=(5,8)$. Cạnh huyền bằng $10$, bán kính nội tiếp là $(8+6-10)/2=2$, và tâm ở $(3,4)$."
+      },
+      {
+        "sourceNumber": "6a",
+        "type": "tl",
+        "lesson": "g11/differentiation-rules",
+        "skill": "Chặn tỉ số bằng Cauchy–Schwarz và tổng đối xứng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $a,b,c>0$ thỏa $a+b+c=ab+bc+ca$. Tìm giá trị nhỏ nhất của $\\frac{a^2}{a^2+3bc}+\\frac{b^2}{b^2+3ac}+\\frac{c^2}{c^2+3ab}+\\sqrt{a+b+c}$.",
+        "options": [],
+        "answer": "$\\frac34+\\sqrt3$, đạt tại $a=b=c=1$.",
+        "solution": "Đặt $s=a+b+c=ab+bc+ca$. Do $s^2\\ge3(ab+bc+ca)=3s$, ta có $s\\ge3$. Bất đẳng thức Cauchy–Schwarz cho tổng ba phân số ít nhất là $s^2/(s^2+s)=s/(s+1)\\ge3/4$. Thêm $\\sqrt s\\ge\\sqrt3$. Bộ $(1,1,1)$ đạt các dấu bằng."
+      },
+      {
+        "sourceNumber": "6b",
+        "type": "tl",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Phân tích đa thức và xét ước nguyên tố chung",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm các bộ $(n,k,p)$ với $n,k$ nguyên lớn hơn $1$, $p$ nguyên tố, thỏa $n^5+n^4-2n^3-2n^2+1=p^k$.",
+        "options": [],
+        "answer": "$(2,2,5)$.",
+        "solution": "Vế trái bằng $(n^2+n-1)(n^3-n-1)$, hai thừa số đều lớn hơn $1$. Vì cùng là lũy thừa của $p$, số $p$ chia hết $n-2$ do $n^3-n-1\\equiv n-2\\pmod{n^2+n-1}$. Thay $n\\equiv2\\pmod p$ vào thừa số đầu cho $p\\mid5$, nên $p=5$. Viết $n=2+5m$ cho $n^2+n-1=5+25m+25m^2$, chỉ chia hết cho đúng một lũy thừa $5$, do đó phải bằng $5$. Suy ra $n=2$, và vế trái bằng $25$."
+      }
+    ]
   }
 ]
