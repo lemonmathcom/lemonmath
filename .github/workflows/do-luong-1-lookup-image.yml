@@ -1,0 +1,47 @@
+name: Locate Lemonmath exam lookup deployment
+
+on:
+  push:
+    branches: [fix/do-luong-1-lookup-image]
+
+permissions: {}
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    env:
+      TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Locate the service for /d
+        shell: bash
+        run: |
+          set -euo pipefail
+          token=$(printf %s "$TOKEN" | tr -d "[:space:]\\\"'")
+          account=$(printf %s "$ACCOUNT" | tr -d "[:space:]\\\"'")
+          test -n "$token" && test -n "$account"
+          echo "::add-mask::$token"
+          echo "::add-mask::$account"
+          api() {
+            curl --silent --show-error --max-time 20 \
+              -H "Authorization: Bearer $token" "https://api.cloudflare.com/client/v4$1"
+          }
+          errors() { jq -r '.errors[]? | "\(.code) \(.message)"'; }
+          zone=$(api '/zones?name=lemonmath.com' | jq -r '.result[0].id // empty')
+          if [ -z "$zone" ]; then
+            echo 'Zone lookup unavailable'
+          else
+            echo '::add-mask::'$zone
+            routes=$(api "/zones/$zone/workers/routes")
+            echo "$routes" | errors
+            echo "$routes" | jq -r '.result[]? | select(.pattern | test("lemonmath\\.com/([*]|d)")) | "\(.pattern) -> \(.script)"'
+            redirects=$(api "/zones/$zone/rulesets/phases/http_request_dynamic_redirect/entrypoint")
+            echo "Single Redirects phase available: $(echo "$redirects" | jq -r '.success')"
+            echo "$redirects" | errors
+          fi
+          scripts=$(api "/accounts/$account/workers/scripts")
+          echo "$scripts" | errors
+          echo "$scripts" | jq -r '.result[]? | (.id // .name) | select(test("lemonmath|kho|qr"))'
+          pages=$(api "/accounts/$account/pages/projects")
+          echo "$pages" | errors
+          echo "$pages" | jq -r '.result[]? | .name | select(test("lemonmath|kho|qr"))'
