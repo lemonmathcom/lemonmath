@@ -293,8 +293,8 @@ const tex = {
   }
 };
 
-function markup(value, code, mathRenderer = tex) {
-  const html = render(value, { marked, katex: mathRenderer, lang: 'vi', paper: true,
+function markup(value, code, mathRenderer = tex, paddedInlineMath = false) {
+  const html = render(value, { marked, katex: mathRenderer, lang: 'vi', paper: true, paddedInlineMath,
     warn: (message) => { throw new Error(code + ' ' + message); }
   }).html.replace(/src="hinh\/([^"]+)"/g, (_, file) => {
     if (!/^[a-zA-Z0-9-]+\.(png|jpe?g|webp)$/.test(file)) throw new Error(`Tên hình không hợp lệ ${code}/${file}`);
@@ -306,9 +306,9 @@ function markup(value, code, mathRenderer = tex) {
   return html;
 }
 
-function optionMarkup(value, code, mathRenderer) {
+function optionMarkup(value, code, mathRenderer, paddedInlineMath) {
   // A bare option such as "500." is a number with punctuation, which Markdown reads as an empty list.
-  return markup(value.replace(/^(\s*\d+)([.)])(?=\s*$)/, '$1\\$2'), code, mathRenderer);
+  return markup(value.replace(/^(\s*\d+)([.)])(?=\s*$)/, '$1\\$2'), code, mathRenderer, paddedInlineMath);
 }
 
 function parseLabels(source) {
@@ -520,11 +520,13 @@ function sourceQuestions({ documents, questions }, sourceKind, mathRenderer) {
     const response = type === 'tf'
       ? [...answer].map((value, i) => 'abcd'[i] + ') ' + (value === 'T' ? 'Đúng' : 'Sai')).join(' · ')
       : answer;
+    const paddedInlineMath = Boolean(source.worksheet);
     return {
       code, grade: source.grade, type, title, anchor, tags: [{ marker: title, lesson, skill, levels }],
-      prompt: markup(prompt, code, mathRenderer), options: options.map((option) => optionMarkup(option, code, mathRenderer)),
-      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, code, mathRenderer) : undefined,
-      explanation: markup(solution, code, mathRenderer), sourceHref: source.href + (source.worksheet ? '#' + anchor : ''), sourceKind, originalSource
+      prompt: markup(prompt, code, mathRenderer, paddedInlineMath),
+      options: options.map((option) => optionMarkup(option, code, mathRenderer, paddedInlineMath)),
+      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, code, mathRenderer, paddedInlineMath) : undefined,
+      explanation: markup(solution, code, mathRenderer, paddedInlineMath), sourceHref: source.href + (source.worksheet ? '#' + anchor : ''), sourceKind, originalSource
     };
   });
 }

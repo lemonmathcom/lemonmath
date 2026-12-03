@@ -314,7 +314,7 @@
           "$ x=\\frac { k\\pi  } { 2 } $"
         ],
         "answer": "A",
-        "solution": "Chọn A\nTa có $ sin2x=1 $$ \\Leftrightarrow 2x=\\frac { \\pi  } { 2 }+k2\\pi \\ ,k\\in \\mathbb{Z} $$ \\Leftrightarrow x=\\frac { \\pi  } { 4 }+k\\pi ,k\\in \\mathbb{Z}\\  $."
+        "solution": "Chọn A\nTa có $\\sin 2x=1 \\Leftrightarrow 2x=\\frac{\\pi}{2}+2k\\pi \\Leftrightarrow x=\\frac{\\pi}{4}+k\\pi$, với $k\\in\\mathbb{Z}$."
       },
       {
         "type": "mc",

@@ -128,14 +128,17 @@ function slugify(s) {
     .replace(/^-+|-+$/g, '');
 }
 
-// Math: $$ ... $$ may span lines. $ ... $ stays on one line, must not start or
-// end with a space, and a closing $ followed by a digit is treated as money.
-function hideMath(text, store) {
+// Display math may span lines. Inline math stays on one line and usually has
+// no padding inside the delimiters. A closing $ followed by a digit is treated as money.
+function hideMath(text, store, paddedInlineMath) {
   text = text.replace(/\$\$([\s\S]+?)\$\$/g, (m, tex) => {
     store.push({ tex: tex.trim(), display: true });
     return OPEN + 'M' + (store.length - 1) + CLOSE;
   });
-  text = text.replace(/(^|[^\\$])\$([^\s$](?:[^$\n]*[^\s$])?)\$(?!\d)/g, (m, pre, tex) => {
+  const inlineMath = paddedInlineMath
+    ? /(^|[^\\$])\$[^\S\n]*([^\s$](?:[^$\n]*?[^\s$])?)[^\S\n]*\$(?!\d)/g
+    : /(^|[^\\$])\$([^\s$](?:[^$\n]*[^\s$])?)\$(?!\d)/g;
+  text = text.replace(inlineMath, (m, pre, tex) => {
     store.push({ tex, display: false });
     return pre + OPEN + 'M' + (store.length - 1) + CLOSE;
   });
@@ -298,7 +301,7 @@ function render(md, opts) {
     throw new Error('số dòng mở hộp ":::loại" (' + opened + ') khác số dòng đóng ":::" (' + closed + ')');
   }
 
-  text = hideMath(text, store);
+  text = hideMath(text, store, opts.paddedInlineMath);
   MATH_STORE = store;
   PAPER = !!opts.paper;
 
