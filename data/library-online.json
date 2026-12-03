@@ -7106,7 +7106,7 @@
     "loai": "phieu-on-tap",
     "slug": "tuyen-chon-gia-lai-2021-de-tham-khao-so-03",
     "tieu_de": "Tuyển chọn đề tham khảo tốt nghiệp Toán 2021 · Gia Lai · Đề 03",
-    "nguon": "Sở Giáo dục và Đào tạo Gia Lai, đề số 03. Đối chiếu câu 44–50 với đề và bảng đáp án ở trang PDF 54–56, lời giải ở trang 69–74. Lược câu 49 về số phức. Biên tập câu 47 sang trả lời ngắn và câu 50 sang đúng sai.",
+    "nguon": "Sở Giáo dục và Đào tạo Gia Lai, đề số 03. Đối chiếu câu 44–50 với đề và bảng đáp án ở trang PDF 54–56, lời giải ở trang 69–74. Lược câu 49 về số phức. Biên tập câu 47 sang trả lời ngắn và câu 50 sang đúng sai. Đã soát thêm câu 1–43 với PDF trang 50–54 và hướng dẫn giải trang 56–68. Lược các câu số phức 18, 19, 20, 34, 42 và các câu 21, 22, 23, 35 đã có nội dung tương đương trong Ngân hàng. Câu 4, 33, 40 và 41 được biên tập lại theo dạng luyện tập. Câu 33 nêu rõ giả thiết đạo hàm liên tục khi dùng công thức Newton–Leibniz.",
     "sourcePath": "Lớp 12/15-de-tham-khao-on-thi-tot-nghiep-thpt-2021-mon-toan-so-gddt-gia-lai.pdf",
     "questions": [
       {
@@ -7214,6 +7214,606 @@
         ],
         "answer": "TTFT",
         "solution": "Tâm mặt cầu là $(1;1;1)$, bán kính $\\sqrt3$. Vì $OB=AB=OA=\\sqrt8$, ta có $x+y=2$ và $x^2+y^2+z^2=8$. Từ phương trình mặt cầu được $z=2$, nên $xy=0$. Hoành độ dương cho $B=(2;0;2)$. Tích có hướng của $\\overrightarrow{OA}$ và $\\overrightarrow{OB}$ cùng phương $(1;-1;-1)$, cho mặt phẳng $x-y-z=0$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm cách chọn hai học sinh không phân biệt thứ tự",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 1,
+        "prompt": "Từ một nhóm gồm 5 học sinh nam và 9 học sinh nữ, có bao nhiêu cách chọn ra hai học sinh?",
+        "options": [
+          "45",
+          "91",
+          "14",
+          "9"
+        ],
+        "answer": "B",
+        "solution": "Nhóm có $14$ học sinh. Không phân biệt thứ tự nên có $\\binom{14}2=91$ cách."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Xác định số hạng kế tiếp của cấp số cộng",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": 2,
+        "prompt": "Ba số $1,3,x$ theo thứ tự lập thành một cấp số cộng. Tính $x$.",
+        "options": [
+          "1",
+          "3",
+          "5",
+          "9"
+        ],
+        "answer": "C",
+        "solution": "Công sai là $3-1=2$, nên $x=3+2=5$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đọc khoảng nghịch biến của hàm số từ bảng biến thiên",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 3,
+        "prompt": "Hàm số $y=f(x)$ có bảng biến thiên như hình. Trong các khoảng sau, khoảng nào là một khoảng nghịch biến của hàm số?\n\n![Bảng biến thiên tại các mốc 0 và 1](/assets/img/dropbox/gl-2021-de03-cau03-bang.png)",
+        "options": [
+          "$(-\\infty;2)$",
+          "$(-\\infty;0)$",
+          "$(0;1)$",
+          "$(-1;+\\infty)$"
+        ],
+        "answer": "B",
+        "solution": "Theo chiều các mũi tên, hàm số nghịch biến trên $(-\\infty;0)$ và $(1;+\\infty)$. Trong các lựa chọn, chỉ $(-\\infty;0)$ phù hợp."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Phân biệt cực trị với giá trị lớn nhất và nhỏ nhất trên tập xác định",
+        "levels": [
+          "NB",
+          "TH",
+          "NB",
+          "TH"
+        ],
+        "sourceNumber": 4,
+        "prompt": "Hàm số $y=f(x)$ liên tục trên $\\mathbb R$ và có bảng biến thiên như hình. Xét các mệnh đề.\n\n![Bảng biến thiên với các mốc 0, 1 và giá trị 4, 5](/assets/img/dropbox/gl-2021-de03-cau04-bang.png)",
+        "options": [
+          "Giá trị cực tiểu là $0$.",
+          "Giá trị lớn nhất trên $\\mathbb R$ là $5$.",
+          "Giá trị cực đại là $5$.",
+          "Giá trị nhỏ nhất trên $\\mathbb R$ là $4$."
+        ],
+        "answer": "FFTF",
+        "solution": "Hàm số đạt cực tiểu tại $x=0$, giá trị là $4$, và đạt cực đại tại $x=1$, giá trị là $5$. Theo bảng, hàm không bị chặn trên cũng không bị chặn dưới, nên không có giá trị lớn nhất hoặc nhỏ nhất trên $\\mathbb R$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đếm cực tiểu theo sự đổi dấu của đạo hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 5,
+        "prompt": "Cho hàm số $f(x)$ có bảng xét dấu $f^{\\prime}(x)$ như hình. Hàm số có bao nhiêu điểm cực tiểu?\n\n![Bảng dấu đạo hàm tại các mốc âm 2, 0, 1 và 2](/assets/img/dropbox/gl-2021-de03-cau05-bang.png)",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": "B",
+        "solution": "Đạo hàm đổi dấu từ âm sang dương tại $0$ và $2$. Tại $-2$ đạo hàm bằng $0$ và giữ nguyên dấu âm khi đi qua điểm này. Vậy có $2$ điểm cực tiểu."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Xác định tiệm cận đứng của một phân thức bậc nhất",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 6,
+        "prompt": "Tìm tiệm cận đứng của đồ thị $y=\\frac{x-1}{x+2}$.",
+        "options": [
+          "$y=1$",
+          "$x=-2$",
+          "$x=1$",
+          "$x=2$"
+        ],
+        "answer": "B",
+        "solution": "Tại $x=-2$, mẫu bằng $0$ và tử khác $0$. Do $y=1-3/(x+2)$, các giới hạn một phía tại đây là vô cực. Tiệm cận đứng là $x=-2$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/graphing-functions",
+        "skill": "Nhận dạng đồ thị bậc ba qua cực trị và chiều đi ở vô cực",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 7,
+        "prompt": "Hàm số nào có đồ thị dạng đường cong trong hình?\n\n![Đồ thị có hai cực trị, nhánh trái đi lên và nhánh phải đi xuống](/assets/img/dropbox/gl-2021-de03-cau07-do-thi.png)",
+        "options": [
+          "$y=\\frac{2x-1}{x+1}$",
+          "$y=x^3-3x-1$",
+          "$y=-x^3+3x-1$",
+          "$y=x^4+3x^2-1$"
+        ],
+        "answer": "C",
+        "solution": "Đồ thị có hai cực trị, nhánh trái đi lên và nhánh phải đi xuống. Hàm bậc ba phù hợp phải có hệ số bậc ba âm. Lựa chọn đó cũng có tung độ gốc $-1$ và các hoành độ cực trị $-1,1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/graphing-functions",
+        "skill": "Đếm nghiệm thực bằng cách phân tích đa thức bậc ba",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 8,
+        "prompt": "Đồ thị $y=-3x^3+5x^2-8$ có bao nhiêu giao điểm với trục hoành?",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": "B",
+        "solution": "Ta có $-3x^3+5x^2-8=-(x+1)(3x^2-8x+8)$. Tam thức có biệt thức $-32<0$ nên phương trình chỉ có nghiệm thực $x=-1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Gộp số mũ hữu tỉ của các căn để tính lôgarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 9,
+        "prompt": "Cho $a>0$, $a\\ne1$. Tính $\\log_a\\!\\left(\\frac{a^2\\sqrt[3]{a^2}\\sqrt[5]{a^4}}{\\sqrt[15]{a^7}}\\right)$.",
+        "options": [
+          "$3$",
+          "$\\frac{12}5$",
+          "$\\frac95$",
+          "$2$"
+        ],
+        "answer": "A",
+        "solution": "Biểu thức bên trong lôgarit bằng $a^{2+2/3+4/5-7/15}=a^3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Áp dụng quy tắc hàm hợp cho đạo hàm lôgarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 10,
+        "prompt": "Tính đạo hàm của $y=\\log_2(2x+1)$ trên $(-1/2;+\\infty)$.",
+        "options": [
+          "$\\frac{2}{(2x+1)\\ln x}$",
+          "$\\frac{2}{(2x+1)\\ln 2}$",
+          "$\\frac{2\\ln 2}{2x+1}$",
+          "$\\frac{2}{(x+1)\\ln 2}$"
+        ],
+        "answer": "B",
+        "solution": "Dùng $(\\log_2 u)^{\\prime}=u^{\\prime}/(u\\ln 2)$ với $u=2x+1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đổi cơ số lôgarit sang cơ số là căn bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 11,
+        "prompt": "Cho $a,b>0$, $a\\ne1$. Viết $M=\\log_{\\sqrt a}b$ theo $N=\\log_a b$.",
+        "options": [
+          "$M=\\sqrt N$",
+          "$M=2N$",
+          "$M=\\frac12N$",
+          "$M=N^2$"
+        ],
+        "answer": "B",
+        "solution": "Vì $\\ln\\sqrt a=\\frac12\\ln a$, đổi cơ số cho $M=2N$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Lọc nghiệm theo điều kiện của hai biểu thức dưới lôgarit",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 12,
+        "prompt": "Giải phương trình $\\log_2 x=\\log_2(x^2-x)$.",
+        "options": [
+          "$x=0$",
+          "$x=2$",
+          "$x=1$ hoặc $x=2$",
+          "$x=0$ hoặc $x=2$"
+        ],
+        "answer": "B",
+        "solution": "Điều kiện chung là $x>1$. Tính đơn ánh của lôgarit cho $x=x^2-x$, tức $x(x-2)=0$. Chỉ $x=2$ thỏa điều kiện."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Chuyển phương trình lôgarit sang dạng lũy thừa",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": 13,
+        "prompt": "Giải phương trình $\\log_5(2x)=2$.",
+        "options": [
+          "$x=5$",
+          "$x=2$",
+          "$x=\\frac{25}{2}$",
+          "$x=\\frac15$"
+        ],
+        "answer": "C",
+        "solution": "Với $x>0$, phương trình tương đương $2x=5^2=25$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/antiderivatives",
+        "skill": "Tính họ nguyên hàm của đa thức hai hạng tử",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 14,
+        "prompt": "Tìm họ nguyên hàm của $f(x)=4x^3-2$.",
+        "options": [
+          "$3x^4-2x+C$",
+          "$x^4-2x+C$",
+          "$\\frac13x^4-2x+C$",
+          "$12x^2+C$"
+        ],
+        "answer": "B",
+        "solution": "Lấy nguyên hàm từng hạng tử được $x^4-2x+C$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/antiderivatives",
+        "skill": "Tìm nguyên hàm hàm sin có hệ số góc trong đối số",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 15,
+        "prompt": "Tìm họ nguyên hàm của $f(x)=\\sin 3x$.",
+        "options": [
+          "$\\frac13\\cos 3x+C$",
+          "$-\\frac13\\cos 3x+C$",
+          "$3\\cos 3x+C$",
+          "$-3\\cos 3x+C$"
+        ],
+        "answer": "B",
+        "solution": "Đạo hàm của $\\cos 3x$ là $-3\\sin 3x$, nên họ nguyên hàm là $-\\frac13\\cos 3x+C$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Dùng tính cộng đoạn của tích phân xác định",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": 16,
+        "prompt": "Biết $\\int_3^4 f(x)\\,dx=2$ và $\\int_4^5 f(x)\\,dx=-6$. Tính $\\int_3^5 f(x)\\,dx$.",
+        "options": [
+          "$-4$",
+          "$8$",
+          "$-12$",
+          "$-8$"
+        ],
+        "answer": "A",
+        "solution": "Cộng hai tích phân trên hai đoạn kề nhau được $2-6=-4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Tính tích phân của nghịch đảo trên đoạn dương",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": 17,
+        "prompt": "Tính $\\int_2^3\\frac1x\\,dx$.",
+        "options": [
+          "$\\ln\\frac23$",
+          "$\\ln\\frac32$",
+          "$\\ln 6$",
+          "$\\ln 5$"
+        ],
+        "answer": "B",
+        "solution": "Từ nguyên hàm $\\ln x$ trên $x>0$, tích phân bằng $\\ln 3-\\ln 2=\\ln(3/2)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính diện tích xung quanh hình trụ từ bán kính và đường sinh",
+        "levels": [
+          "NB"
+        ],
+        "sourceNumber": 24,
+        "prompt": "Hình trụ có bán kính đáy $r=2$ và độ dài đường sinh $l=3$. Tính diện tích xung quanh.",
+        "options": [
+          "$12\\pi$",
+          "$6\\pi$",
+          "$5\\pi$",
+          "$10\\pi$"
+        ],
+        "answer": "A",
+        "solution": "Diện tích xung quanh là $2\\pi rl=2\\pi\\cdot2\\cdot3=12\\pi$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/vector-coordinate-operations",
+        "skill": "Tính trung điểm đoạn thẳng trong không gian",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 25,
+        "prompt": "Trong $Oxyz$, cho $A=(2;-3;-6)$ và $B=(0;5;2)$. Tìm tọa độ trung điểm $I$ của $AB$.",
+        "options": [
+          "$(-2;8;8)$",
+          "$(1;1;-2)$",
+          "$(-1;4;4)$",
+          "$(2;2;-4)$"
+        ],
+        "answer": "B",
+        "solution": "Lấy trung bình theo từng tọa độ, được $I=(1;1;-2)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/sphere-equation",
+        "skill": "Đọc tâm và bán kính từ dạng chính tắc của mặt cầu",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 26,
+        "prompt": "Tìm tâm $I$ và bán kính $R$ của mặt cầu $(x-1)^2+(y+3)^2+z^2=9$.",
+        "options": [
+          "$I=(-1;3;0)$, $R=3$",
+          "$I=(1;-3;0)$, $R=9$",
+          "$I=(1;-3;0)$, $R=3$",
+          "$I=(-1;3;0)$, $R=9$"
+        ],
+        "answer": "C",
+        "solution": "Đối chiếu dạng chính tắc, được $I=(1;-3;0)$ và $R=\\sqrt9=3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/plane-equation",
+        "skill": "Tính khoảng cách từ điểm đến mặt phẳng bằng công thức tọa độ",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 27,
+        "prompt": "Tính khoảng cách từ $M=(-1;2;-3)$ đến mặt phẳng $2x-2y+z+5=0$.",
+        "options": [
+          "$\\frac43$",
+          "$-\\frac43$",
+          "$\\frac23$",
+          "$\\frac49$"
+        ],
+        "answer": "A",
+        "solution": "Tử số là $|2(-1)-2(2)-3+5|=4$. Mẫu số là $\\sqrt{4+4+1}=3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/line-equation-space",
+        "skill": "Chuyển phương trình chính tắc của đường thẳng sang tham số",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 28,
+        "prompt": "Trong $Oxyz$, đường thẳng có phương trình chính tắc $\\frac{x-3}2=\\frac{y+1}{-3}=\\frac z1$. Chọn hệ phương trình tham số tương ứng.",
+        "options": [
+          "$\\begin{cases}x=3+2t\\\\y=-1-3t\\\\z=t\\end{cases}$",
+          "$\\begin{cases}x=2+3t\\\\y=-3-t\\\\z=t\\end{cases}$",
+          "$\\begin{cases}x=-3+2t\\\\y=1-3t\\\\z=t\\end{cases}$",
+          "$\\begin{cases}x=-3-2t\\\\y=1+3t\\\\z=t\\end{cases}$"
+        ],
+        "answer": "A",
+        "solution": "Gọi giá trị chung của ba tỉ số là $t$. Từ đó được $x=3+2t$, $y=-1-3t$, $z=t$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm xác suất từ các bội của 3 và 15 có ba chữ số",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 29,
+        "prompt": "Chọn đều một số có ba chữ số trong các số chia hết cho $3$. Xác suất để số được chọn chia hết cho $5$ bằng bao nhiêu?",
+        "options": [
+          "$\\frac15$",
+          "$\\frac1{15}$",
+          "$\\frac13$",
+          "$\\frac16$"
+        ],
+        "answer": "A",
+        "solution": "Có $(999-102)/3+1=300$ bội của $3$ có ba chữ số. Những số chia hết cho cả $3$ và $5$ là các bội của $15$ từ $105$ đến $990$, có $60$ số. Xác suất là $60/300=1/5$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Kiểm tra đồng thời tập xác định và chiều biến thiên",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 30,
+        "prompt": "Hàm số nào nghịch biến trên toàn bộ $\\mathbb R$?",
+        "options": [
+          "$y=(\\pi/3)^x$",
+          "$y=\\log_{1/2}x$",
+          "$y=\\log_{\\pi/4}(2x^2+1)$",
+          "$y=(2/e)^x$"
+        ],
+        "answer": "D",
+        "solution": "Vì $0<2/e<1$, hàm mũ ở phương án D nghịch biến trên $\\mathbb R$. Phương án A có cơ số $\\pi/3>1$, B chỉ xác định trên $(0;+\\infty)$, còn C là hàm chẵn, không nghịch biến trên toàn trục số."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/max-min-values",
+        "skill": "Hoàn thành bình phương để tìm giá trị nhỏ nhất của hàm trùng phương",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 31,
+        "prompt": "Tìm giá trị nhỏ nhất của $f(x)=x^4-x^2+13$ trên $[-2;3]$.",
+        "options": [
+          "$\\frac{51}4$",
+          "$\\frac{51}2$",
+          "$\\frac{49}4$",
+          "$13$"
+        ],
+        "answer": "A",
+        "solution": "Viết $f(x)=(x^2-1/2)^2+51/4$. Bình phương bằng $0$ tại $x=\\pm1/\\sqrt2$, đều thuộc đoạn."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đảo chiều khi so sánh số mũ của cơ số nhỏ hơn một",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 32,
+        "prompt": "Tìm tập nghiệm của $\\left(\\frac1{\\sqrt2}\\right)^{1/x}\\le\\left(\\frac1{\\sqrt2}\\right)^3$.",
+        "options": [
+          "$(-\\infty;1/3]\\cup(0;+\\infty)$",
+          "$(-\\infty;1/3]$",
+          "$(0;1/3)$",
+          "$(0;1/3]$"
+        ],
+        "answer": "D",
+        "solution": "Cơ số nằm giữa $0$ và $1$ nên cần $1/x\\ge3$, với $x\\ne0$. Giá trị âm của $x$ bị loại. Khi $x>0$, điều kiện là $x\\le1/3$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/definite-integrals",
+        "skill": "Tính tích phân của đạo hàm từ hiệu giá trị đầu mút",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 33,
+        "prompt": "Cho $f$ có đạo hàm liên tục trên $[-1;3]$, $f(-1)=-2$ và $f(3)=2$. Tính $\\int_{-1}^3 f^{\\prime}(x)\\,dx$.",
+        "options": [],
+        "answer": "4",
+        "solution": "Theo công thức Newton–Leibniz, giá trị bằng $f(3)-f(-1)=2-(-2)=4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Dùng phương trình đoạn chắn để tìm khoảng cách đến mặt phẳng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 36,
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật, $AB=a$, $BC=a\\sqrt3$, $SA\\perp(ABCD)$. Góc giữa $SC$ và đáy là $45^\\circ$. Tính khoảng cách từ $A$ đến $(SBD)$.",
+        "options": [
+          "$\\frac{2a\\sqrt{57}}{19}$",
+          "$\\frac{2a\\sqrt{57}}3$",
+          "$\\frac{2a\\sqrt5}3$",
+          "$\\frac{2a\\sqrt5}5$"
+        ],
+        "answer": "A",
+        "solution": "Hình chiếu của $SC$ xuống đáy là $AC=2a$, nên $SA=2a$. Chọn ba trục vuông góc theo $AB,AD,AS$, gốc $A$. Phương trình đoạn chắn của $(SBD)$ là $x/a+y/(a\\sqrt3)+z/(2a)=1$. Công thức khoảng cách tại gốc cho $a/\\sqrt{1+1/3+1/4}=2a\\sqrt{57}/19$.\n\n![Hình chóp chữ nhật với đường vuông góc từ A đến mặt bên](/assets/img/dropbox/gl-2021-de03-cau36-hinh-chop.png)"
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/sphere-equation",
+        "skill": "Hoàn thành bình phương để tìm tâm và bán kính",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 37,
+        "prompt": "Tìm tâm $I$ và bán kính $R$ của mặt cầu $x^2+y^2+z^2+2x-6y+1=0$.",
+        "options": [
+          "$I=(-1;3;0)$, $R=3$",
+          "$I=(1;-3;0)$, $R=3$",
+          "$I=(1;-3;0)$, $R=\\sqrt{10}$",
+          "$I=(-1;3;0)$, $R=9$"
+        ],
+        "answer": "A",
+        "solution": "Hoàn thành bình phương được $(x+1)^2+(y-3)^2+z^2=9$. Suy ra $I=(-1;3;0)$ và $R=3$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/line-equation-space",
+        "skill": "Lập phương trình trung tuyến bằng tọa độ trung điểm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 38,
+        "prompt": "Tam giác $ABC$ có $A=(1;-3;4)$, $B=(-2;-5;-7)$, $C=(6;-3;-1)$. Tìm phương trình tham số của trung tuyến $AM$.",
+        "options": [
+          "$\\begin{cases}x=1+t\\\\y=-3-t\\\\z=4-8t\\end{cases}$",
+          "$\\begin{cases}x=1+t\\\\y=-1-3t\\\\z=-8-4t\\end{cases}$",
+          "$\\begin{cases}x=1+3t\\\\y=-3+4t\\\\z=4-t\\end{cases}$",
+          "$\\begin{cases}x=1-3t\\\\y=-3-2t\\\\z=4-11t\\end{cases}$"
+        ],
+        "answer": "A",
+        "solution": "Trung điểm $BC$ là $M=(2;-4;-4)$. Suy ra vectơ chỉ phương $\\overrightarrow{AM}=(1;-1;-8)$, và đường thẳng đi qua $A$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "So sánh đồ thị đạo hàm với một đường thẳng để tìm điểm cực tiểu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 39,
+        "prompt": "Đồ thị $y=f^{\\prime}(x)$ như hình. Trên đoạn $[-4;3]$, hàm số $g(x)=2f(x)+(1-x)^2$ đạt giá trị nhỏ nhất tại đâu?\n\n![Đồ thị đạo hàm với các điểm được đánh dấu trên đoạn từ âm 4 đến 3](/assets/img/dropbox/gl-2021-de03-cau39-dao-ham.png)",
+        "options": [
+          "$x=-1$",
+          "$x=3$",
+          "$x=-4$",
+          "$x=-3$"
+        ],
+        "answer": "A",
+        "solution": "Ta có $g^{\\prime}(x)=2[f^{\\prime}(x)-(1-x)]$. Trên $(-4;-1)$, đồ thị $f^{\\prime}$ nằm dưới đường thẳng $y=1-x$. Trên $(-1;3)$, đồ thị nằm phía trên. Vì vậy $g$ giảm đến $-1$ rồi tăng, đạt giá trị nhỏ nhất tại $x=-1$.\n\n![Đồ thị đạo hàm và đường y bằng 1 trừ x](/assets/img/dropbox/gl-2021-de03-cau39-so-sanh.png)"
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đưa bất đẳng thức căn về so sánh số nguyên bằng hàm đồng biến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 40,
+        "prompt": "Có bao nhiêu cặp số nguyên $(x;y)$ với $5\\le x,y\\le50$ thỏa $\\sqrt x\\ge y^2+2y-x+2+\\sqrt{y^2+2y+2}$?",
+        "options": [],
+        "answer": "15",
+        "solution": "Đặt $z=y^2+2y+2$. Điều kiện là $x+\\sqrt x\\ge z+\\sqrt z$, tương đương $x\\ge z$ do $t+\\sqrt t$ tăng trên $t\\ge0$. Vì $z=(y+1)^2+1\\le50$ và $y\\ge5$, chỉ có $y=5$ hoặc $y=6$. Với $y=5$ có $14$ giá trị $x$ từ $37$ đến $50$. Với $y=6$ chỉ có $x=50$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/definite-integrals",
+        "skill": "Dùng tính khả vi để ghép hai công thức trước khi tính tích phân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 41,
+        "prompt": "Cho $f(x)=\\begin{cases}x^2+ax+b,&x\\ge2,\\\\x^3-x^2-8x+10,&x<2.\\end{cases}$ Biết $f$ có đạo hàm tại $x=2$. Tính $\\int_0^4 f(x)\\,dx$ và trình bày cách xác định $a,b$.",
+        "options": [],
+        "answer": "$a=-4$, $b=2$ và tích phân bằng $4$.",
+        "solution": "Tính liên tục tại $2$ cho $4+2a+b=8-4-16+10=-2$. Hai đạo hàm một phía bằng nhau nên $4+a=3\\cdot2^2-2\\cdot2-8=0$. Từ đó $a=-4$, $b=2$. Trên $[0;2]$, tích phân của đa thức bậc ba bằng $16/3$. Trên $[2;4]$, tích phân của $(x-2)^2-2$ bằng $-4/3$. Tổng bằng $4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính chiều cao hình chóp đều từ góc nhị diện",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 43,
+        "prompt": "Cho hình chóp đều $S.ABC$ có cạnh đáy $2a$ và góc giữa $(SBC)$ với $(ABC)$ bằng $60^\\circ$. Tính thể tích khối chóp.",
+        "options": [
+          "$\\frac{a^3\\sqrt3}3$",
+          "$\\frac{a^3\\sqrt3}6$",
+          "$\\frac{a^3\\sqrt6}3$",
+          "$\\frac{a^3\\sqrt3}2$"
+        ],
+        "answer": "A",
+        "solution": "Gọi $M$ là trung điểm $BC$ và $O$ là tâm của đáy đều. Ta có $SO\\perp(ABC)$, $OM=a\\sqrt3/3$ và góc nhị diện là $\\angle SMO=60^\\circ$. Vậy $SO=OM\\tan60^\\circ=a$. Diện tích đáy bằng $a^2\\sqrt3$, nên thể tích bằng $a^3\\sqrt3/3$.\n\n![Hình chóp đều, tâm đáy O và trung điểm M của BC](/assets/img/dropbox/gl-2021-de03-cau43-hinh-chop.png)"
       }
     ]
   },
