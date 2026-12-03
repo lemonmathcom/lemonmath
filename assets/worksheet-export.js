@@ -6,7 +6,7 @@
   const tools = window.lmDocument;
   const oldHeading = sheet.querySelector('.ws-head');
   const title = sheet.querySelector('h1');
-  const kind = sheet.classList.contains('ws-paper') ? 'test' : 'document';
+  const kind = sheet.matches('.ws-paper, .ws-exam') ? 'test' : 'document';
   const update = (settings) => {
     tools.applyHeader(sheet, settings, { kind, title: title.textContent, subtitle: oldHeading.querySelector('.ws-where').textContent, duration: sheet.dataset.examDuration });
     const count = sheet.querySelector('.lm-doc-page-count');
@@ -30,7 +30,7 @@
       if (key) sections.push([key]);
       const filename = document.title.normalize('NFD').replace(/\p{M}/gu, '').replace(/[đĐ]/g, 'd')
         .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 72);
-      await tools.downloadWord(sections, filename || 'worksheet');
+      await tools.downloadWord(sections, filename || 'worksheet', { exam: kind === 'test' });
       status.hidden = true;
     } catch (error) {
       console.error(error);

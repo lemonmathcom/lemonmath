@@ -54,8 +54,8 @@
     if (kids.length === 1 && kids[0].nodeType === 1) return kids[0];
     var w = el('div', 'lp-blk'); kids.forEach(function (n) { w.appendChild(n); }); return w;
   }
-  function newPage(host) {
-    var p = el('div', 'lp-page', '<div class="lp-body"></div><div class="lp-foot"></div>');
+  function newPage(host, kind) {
+    var p = el('div', kind === 'test' ? 'lp-page lp-exam' : 'lp-page', '<div class="lp-body"></div><div class="lp-foot"></div>');
     host.appendChild(p); return p;
   }
   function over(body) { return body.scrollHeight > body.clientHeight + 1; }
@@ -69,12 +69,13 @@
   /* docs -> pages, laid out off screen at full size */
   function layout(docs, settings, options) {
     var language = options.language || d.documentElement.lang;
+    var kind = options.kind || 'test';
     var host = el('div', 'lp-host'); host.setAttribute('aria-hidden', 'true'); d.body.appendChild(host);
-    var col = newPage(host), stage = col.firstChild;
+    var col = newPage(host, kind), stage = col.firstChild;
     col.style.height = 'auto'; stage.style.height = 'auto';             // a staging column as wide as a page: draw the maths, load the fonts
     var nodes = docs.map(function (doc) {
       var blocks = doc.blocks.map(toNode);
-      var first = blocks[0], kind = options.kind || 'test';
+      var first = blocks[0];
       var title = first.querySelector('h2');
       var subtitle = first.querySelector('p:not(.tq-fields)');
       if (!doc.key && title) {
@@ -95,7 +96,7 @@
       col.remove();
       var all = [];
       docs.forEach(function (doc, di) {
-        var mine = [], page = newPage(host), body = page.firstChild;
+        var mine = [], page = newPage(host, kind), body = page.firstChild;
         nodes[di].forEach(function (b) {
           body.appendChild(b);
           if (!over(body)) return;
@@ -103,7 +104,7 @@
             body.removeChild(b);
             var carry = [];
             while (body.children.length > 1 && keep(body.lastElementChild)) carry.unshift(body.removeChild(body.lastElementChild));
-            mine.push(page); page = newPage(host); body = page.firstChild;
+            mine.push(page); page = newPage(host, kind); body = page.firstChild;
             carry.concat([b]).forEach(function (x) { body.appendChild(x); });
           }
           if (over(body)) shrink(b, body);
@@ -236,7 +237,7 @@
       if (action === 'word') {
         say(documentTools.text.wordBusy);
         var content = (testOnly ? sections.filter(function (section) { return !section.key; }) : sections).map(function (section) { return section.blocks; });
-        pending = documentTools.downloadWord(content, f.file, { language: o.language });
+        pending = documentTools.downloadWord(content, f.file, { language: o.language, exam: (o.kind || 'test') === 'test' });
       } else pending = makePdf(list, f, say);
       pending.then(function () { say(action === 'pdf' ? T.done : summary()); setTimeout(function () { if (!busy && !updating) say(summary()); }, 6000); }, function (error) {
         console.error(error);

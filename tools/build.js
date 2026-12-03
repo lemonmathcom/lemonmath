@@ -791,9 +791,9 @@ function lessonPage(lang, ls) {
     (next ? '<a class="pager-next" href="' + link(lessonDir(lang, next)) + '"><small>' + esc(T.next) + ' →</small><span>' + esc(next.content[lang].meta.title) + '</span></a>'
       : '<a class="pager-next" href="' + link(gradeDir(lang, g)) + '"><small>' + esc(T.end) + '</small><span>' + esc(T.backToGrade) + '</span></a>') + '\n</nav>';
   const body = '<article class="lesson" data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
-    '<h1' + (paperText ? ' class="paper-title"' : '') + '>' + esc(meta.title) + '</h1>\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
+    '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + toc + '\n' +
-    '<div class="prose' + (paperText ? ' paper-prose' : '') + '">\n' + resolveLinks(r.html, d, lang, C.rel) + '\n</div>\n' +
+    '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(r.html, d, lang, C.rel) + '\n</div>\n' +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a></div>\n' + offBox(lang, d, g, ch) +
     '</article>\n' + pager;
   const learning = {

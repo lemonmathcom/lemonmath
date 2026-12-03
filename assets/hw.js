@@ -310,6 +310,7 @@
     view = next;
     var focused = next === 'work' || next === 'pending';
     d.documentElement.classList.toggle('hw-focus', focused);
+    d.documentElement.classList.toggle('hw-exam', focused && isTest());
     if (title) title.textContent = (focused && info && info.title) || pageTitle;
   }
   function has(it, a) { a = a == null ? '' : String(a); return it.y === 'tf' ? /[TF]/.test(a) : a.trim() !== ''; }

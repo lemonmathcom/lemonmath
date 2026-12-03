@@ -322,8 +322,8 @@ function footer(code, language) {
   return `${xml}<w:ftr xmlns:w="${word}">${paragraph(text + suffix, { right: true })}</w:ftr>`;
 }
 
-export async function makeDocx(sections, { language = document.documentElement.lang, imageProxy } = {}) {
-  const fontsReady = embeddedFonts().catch(() => null);
+export async function makeDocx(sections, { language = document.documentElement.lang, imageProxy, exam = false } = {}) {
+  const fontsReady = exam ? null : embeddedFonts().catch(() => null);
   const imageSelector = 'img,svg:not(.katex svg):not(svg svg)';
   const figures = [...new Set(sections.flat().flatMap((block) => [
     ...(block.matches(imageSelector) ? [block] : []), ...block.querySelectorAll(imageSelector)
@@ -360,7 +360,7 @@ export async function makeDocx(sections, { language = document.documentElement.l
     '[Content_Types].xml': `<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="png" ContentType="image/png"/>${fontType}<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>${fontTableType}${footers.map((page) => page.type).join('')}</Types>`,
     '_rels/.rels': `<Relationships xmlns="${packageRels}"><Relationship Id="rId1" Type="${officeRels}/officeDocument" Target="word/document.xml"/></Relationships>`,
     'word/_rels/document.xml.rels': `<Relationships xmlns="${packageRels}"><Relationship Id="rIdStyles" Type="${officeRels}/styles" Target="styles.xml"/>${relationships.join('')}</Relationships>`,
-    'word/styles.xml': styles(language, fallbackFont),
+    'word/styles.xml': styles(language, fonts ? paperFont : fallbackFont),
     'word/document.xml': `${xml}<w:document xmlns:w="${word}" xmlns:m="${math}" xmlns:r="${officeRels}" xmlns:a="${drawing}" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><w:body>${footers.map((page) => page.body).join('')}</w:body></w:document>`
   };
   for (const [name, contents] of Object.entries(parts)) media[name] = strToU8(contents);

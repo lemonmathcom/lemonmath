@@ -144,7 +144,7 @@ function worksheet(o) {
 
   const body =
     printBar(o, L) +
-    '<main class="ws-sheet">\n' +
+    '<main class="ws-sheet' + (o.meta.type === 'test' || o.meta.type === 'exam' ? ' ws-exam' : '') + '">\n' +
     '<header class="ws-head"><div class="ws-kicker">' + L.kicker + '</div>' +
     '<div class="ws-where">' + esc(o.gradeLabel || L.grade(o.grade)) + ' · ' + L.lesson + ' ' + esc(o.number) + '</div></header>\n' +
     '<h1>' + esc(o.meta.title) + '</h1>\n' +

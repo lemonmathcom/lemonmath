@@ -8,8 +8,8 @@
   --shadow: rgba(43, 42, 51, .9);
   --c-curve: #2563EB; --c-pt: #E11D48; --c-region: rgba(99, 102, 241, .22); --c-poly: rgba(255, 212, 59, .38);
   --r: 16px;
-  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --head: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font: var(--reading-font, Georgia, "Times New Roman", serif);
+  --head: var(--font);
   --topbar: 64px;
 }
 :root[data-theme="dark"] {
@@ -1106,12 +1106,13 @@ a.off-miss { opacity: .45; }
 }
 :root.hw-focus[data-theme="light"] { color-scheme: light; }
 :root.hw-focus[data-theme="dark"] { color-scheme: dark; }
+:root.hw-exam { --font: var(--exam-font); }
 .hw-focus :is(.topbar, .sidebar, .scrim, .spread, .footer, .to-top, .install-bar, .langbar) { display: none; }
 .hw-focus .main { padding: clamp(20px, 5vw, 52px) clamp(16px, 5vw, 28px) 48px; }
 .hw-focus .page { max-width: 720px; }
 .hw-focus #hw-title {
   margin: 0 0 .8em;
-  font: 700 clamp(1.65rem, 4vw, 2.25rem)/1.25 Georgia, "Times New Roman", serif;
+  font: 700 clamp(1.65rem, 4vw, 2.25rem)/1.25 var(--head);
 }
 .hw-focus #hw-title:focus { outline: none; }
 .hw-focus .jn-bar {

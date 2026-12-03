@@ -27,4 +27,9 @@
   font-weight: 700;
   font-display: swap;
 }
-:root { --paper-font: "TeX Gyre Schola", Georgia, "Times New Roman", serif; }
+:root {
+  --reading-font: "SFU Century SchoolbookBT", "SFU CenturySchoolbookBT", "TeX Gyre Schola", Georgia, "Times New Roman", serif;
+  --exam-font: "Times New Roman", "Liberation Serif", "Noto Serif", serif;
+  --paper-font: var(--reading-font);
+}
+.paper-exam, .lp-exam, .ws-exam, .ws-paper { --paper-font: var(--exam-font); }

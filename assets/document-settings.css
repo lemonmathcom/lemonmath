@@ -18,7 +18,7 @@
 .lm-doc-heading .lm-doc-exam :is(p, strong, em) { display: block; margin: 0; }
 .lm-doc-heading .lm-doc-exam .lm-doc-authority { text-decoration: underline; text-underline-offset: 2pt; }
 .lm-doc-heading .lm-doc-exam p { margin: 0; }
-.lp-page, .qb-print, .ws-sheet { --paper-font: "Times New Roman", "Liberation Serif", "TeX Gyre Schola", serif; color: #000; }
+.lp-page, .qb-print, .ws-sheet { color: #000; }
 :is(.lp-page, .qb-print, .ws-sheet) :is(.tq-head, .qb-sheet-head, .ws-head) { border: 0; }
 .lm-doc-ending { margin: 3mm 0 0; text-align: center; font-weight: bold; break-inside: avoid; }
 .lm-doc-ending::before, .lm-doc-ending::after { content: ""; display: inline-block; width: 25mm; border-bottom: .7pt solid; vertical-align: middle; margin: 0 2mm; }
