@@ -98,3 +98,14 @@ test('a generated worksheet link accepts only its versioned settings', () => {
   assert.throws(() => U.readHash('#worksheet=%', E));
   assert.equal(U.readHash('#settings', E), null);
 });
+
+test('worksheet grading uses the displayed choice order and checks all true-or-false statements', () => {
+  const key = W.answerOf({ y: 'mc', k: 'C' }, [2, 0, 1, 3], {});
+  assert.equal(U.markQuestion(key, ['A']), 'correct');
+  assert.equal(U.markQuestion(key, ['C']), 'incorrect');
+  assert.equal(U.markQuestion(key, ['']), 'blank');
+  assert.equal(U.markQuestion('TFFT', ['T', 'F', 'F', 'T']), 'correct');
+  assert.equal(U.markQuestion('TFFT', ['T', 'F', 'T', 'T']), 'incorrect');
+  assert.equal(U.markQuestion('TFFT', ['T', '', 'F', 'T']), 'incomplete');
+  assert.equal(U.markQuestion('TFFT', ['', '', '', '']), 'blank');
+});
