@@ -324,7 +324,8 @@ function wordSource(sections) {
 
 async function footerAssets(url, firstId) {
   const { default: qrcode } = await import('./question-bank-qr.js');
-  const qrSize = Math.max(46, Math.round((qrcode.create(url).modules.size + 8) * 1.15));
+  const modules = qrcode.create(url).modules.size;
+  const qrSize = Math.max(46, Math.round((modules + 8) * (modules > 53 ? 1.55 : 1.15)));
   const qrUrl = await qrcode.toDataURL(url, { margin: 4, scale: 5 });
   const mark = document.querySelector('.topbar .brand-mark');
   const logoSize = 33;
@@ -364,6 +365,8 @@ function footer(code, language, url, { logo, qr, qrWidth }) {
 
 export async function makeDocx(sections, { language = document.documentElement.lang, imageProxy, exam = false } = {}) {
   const fontsReady = exam ? null : embeddedFonts().catch(() => null);
+  const api = document.querySelector('meta[name="lm-api"]')?.content;
+  const proxy = imageProxy || (api ? api.replace(/\/+$/, '') + '/v1/worksheet-image' : '');
   const imageSelector = 'img,svg:not(.katex svg):not(svg svg)';
   const figures = [...new Set(sections.flat().flatMap((block) => [
     ...(block.matches(imageSelector) ? [block] : []), ...block.querySelectorAll(imageSelector)
@@ -376,7 +379,7 @@ export async function makeDocx(sections, { language = document.documentElement.l
   for (let start = 0; start < figures.length; start += 6) {
     await Promise.all(figures.slice(start, start + 6).map(async (node, index) => {
       const id = start + index + 1;
-      const file = await imageFile(node, imageProxy);
+      const file = await imageFile(node, proxy);
       images.set(node, { ...file, id, alt: node.getAttribute('alt') || node.getAttribute('aria-label') || '' });
       media[`word/media/image${id}.png`] = file.bytes;
       relationships.push(`<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`);
