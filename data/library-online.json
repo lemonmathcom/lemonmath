@@ -11521,5 +11521,237 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "hthsgr",
+    "lop": 11,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-hoc-sinh-gioi-toan-11-ha-tinh-2018-2019",
+    "tieu_de": "Đề học sinh giỏi Toán 11 · Hà Tĩnh · 2018–2019",
+    "nguon": "Đề và hướng dẫn giải trong tuyển tập 34 đề Toán 11, trang PDF 58–62. Ý 1a, 1b và 2b chuyển sang các dạng luyện tập. Ý 2b nêu rõ giả thiết đồng khả năng theo cách tính của lời giải.",
+    "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "type": "sa",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Đếm nghiệm lượng giác sau khi lọc điều kiện",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1a",
+        "prompt": "Tìm số nghiệm trong khoảng $(-2018\\pi;2019\\pi)$ của phương trình $\\frac{(\\sin x-\\cos x)(\\sin 2x-3)-\\sin 2x-\\cos 2x+1}{2\\sin x-\\sqrt2}=0$.",
+        "answer": "2018",
+        "solution": "Điều kiện $\\sin x\\ne\\frac{\\sqrt2}{2}$. Tử số bằng $(\\sin x-\\cos x)(\\sin 2x+2\\sin x-3)$. Thừa số sau không thể bằng $0$ vì muốn đạt tổng $3$ thì đồng thời $\\sin 2x=1$ và $\\sin x=1$. Thừa số đầu cho $x=\\frac\\pi4+k\\pi$ và điều kiện giữ lại $x=\\frac{5\\pi}{4}+2k\\pi$. Các chỉ số thỏa khoảng đã cho là $k=-1009,\\ldots,1008$, có $2018$ giá trị.",
+        "options": []
+      },
+      {
+        "type": "tf",
+        "lesson": "g11/function-limits",
+        "skill": "Xác định giới hạn ở âm vô cực theo tham số",
+        "levels": [
+          "VD",
+          "VD",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "1b",
+        "prompt": "Đặt $L(m)=\\lim_{x\\to-\\infty}(\\sqrt[3]{x^3+2x^2+1}-\\sqrt{4x^2+2x+3}+mx)$. Xét từng nhận định.",
+        "answer": "TFTF",
+        "solution": "Viết biểu thức thành $(\\sqrt[3]{x^3+2x^2+1}-x)-(\\sqrt{4x^2+2x+3}+2x)+(m+3)x$. Khử căn bằng hiệu hai lập phương và hiệu hai bình phương, hai ngoặc lần lượt tiến đến $\\frac23$ và $-\\frac12$. Khi $m=-3$ được $\\frac76$. Khi $m<-3$ thì $(m+3)x\\to+\\infty$, còn khi $m>-3$ thì $(m+3)x\\to-\\infty$.",
+        "options": [
+          "$L(-3)=\\frac76$.",
+          "$L(-4)=-\\infty$.",
+          "$L(-2)=-\\infty$.",
+          "$L(0)$ hữu hạn."
+        ]
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Ghép hệ số nhị thức theo tính chẵn lẻ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2a",
+        "prompt": "Cho $n\\ge3$ là số nguyên sao cho $\\binom n1,\\binom n2,\\binom n3$ lần lượt là số hạng thứ nhất, thứ năm và thứ mười lăm của một cấp số cộng. Chứng minh $\\sum_{j=0}^n\\binom{2n+1}{2j}^{\\!2}=\\frac12\\binom{46}{23}$.",
+        "answer": "$n=11$ và tổng bằng $\\frac12\\binom{46}{23}$.",
+        "solution": "Từ hiệu chỉ số $4$ và $14$, suy ra $2\\binom n3-7\\binom n2+5\\binom n1=0$. Thay công thức tổ hợp cho $2n^2-27n+55=0$. Hai nghiệm là $11$ và $\\frac52$, nên $n=11$. Với $N=23$, hệ số của $t^N$ trong $(1+t)^N(1+t)^N$ là $\\sum_{k=0}^N\\binom Nk^2=\\binom{2N}{N}$. Chỉ số $k$ và $N-k$ khác tính chẵn lẻ nhưng cho số hạng bằng nhau. Tổng theo chỉ số chẵn bằng một nửa tổng này.",
+        "options": []
+      },
+      {
+        "type": "mc",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Đếm đường đi tránh nút trên hai lưới vuông",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2b",
+        "prompt": "Một con kiến đi từ $A$ đến $B$ trên lưới, mỗi bước đi sang phải hoặc xuống dưới đúng một cạnh. Giả sử các đường đi hợp lệ từ $A$ đến $B$ được chọn đồng khả năng. Nếu chạm $C$, kiến dừng lại. Xác suất kiến đến được $B$ bằng bao nhiêu?\n\n![Hai lưới vuông nối tại một đỉnh, với A, B và nút nguy hiểm C](/assets/img/dropbox/ht11-2019-luoi.png)",
+        "answer": "B",
+        "solution": "Mọi đường đều qua đỉnh chung của hai lưới. Từ đỉnh đó đến $B$ có $\\binom42=6$ dãy gồm hai bước phải và hai bước xuống. Kiến gặp $C$ khi và chỉ khi bước đầu trên lưới nhỏ sang phải, có $3$ dãy như vậy. Số đường qua lưới lớn là thừa số chung, nên xác suất đến $B$ là $\\frac{6-3}{6}=\\frac12$.",
+        "options": [
+          "$\\frac13$",
+          "$\\frac12$",
+          "$\\frac23$",
+          "$\\frac56$"
+        ]
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/orthogonal-projection-angle",
+        "skill": "Tính diện tích và góc với mặt phẳng của hình chóp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật tâm $O$, $AB=a$, $AD=2a$. Gọi $M,N$ lần lượt là trung điểm $SA,BC$. Biết $SA=SB=SC=SD$ và góc giữa $MN$ với đáy bằng $60^\\circ$. Tính diện tích tam giác $SBM$ và sin góc giữa $MN$ với mặt phẳng $(SBD)$.\n\n![Hình chóp với M, N và các chân đường chiếu](/assets/img/dropbox/ht11-2019-hinh-chop.png)",
+        "answer": "Diện tích bằng $\\frac{a^2\\sqrt{43}}8$ và sin góc bằng $\\frac4{\\sqrt{65}}$.",
+        "solution": "Vì $S$ cách đều bốn đỉnh đáy nên $SO\\perp(ABCD)$. Gọi $H$ là trung điểm $AO$ và $K$ là trung điểm $AB$. Khi đó $H$ là hình chiếu của $M$ lên đáy. Các độ dời của $H,N$ theo hai cạnh đáy có độ dài $3a/4$ và $a/2$, nên $HN=a\\sqrt{13}/4$. Suy ra $MH=HN\\tan60^\\circ$ và $SO=2MH=a\\sqrt{39}/2$. Do $OK=a$ và $SK\\perp AB$, có $SK=a\\sqrt{43}/2$. Diện tích $SBM$ bằng nửa diện tích $SBA$, tức $\\frac14 AB\\cdot SK$. Gọi $P$ là trung điểm $SD$, khi đó $MPCN$ là hình bình hành, nên $MN\\parallel CP$ và $CP=MN=2HN$. Đường cao từ $C$ đến $BD$ nằm vuông góc với $(SBD)$ và có độ dài $\\frac{BC\\cdot CD}{BD}=\\frac{2a}{\\sqrt5}$. Lấy độ dài này chia $CP$ được $\\frac4{\\sqrt{65}}$.",
+        "options": []
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/sequence-limits",
+        "skill": "Tính tổng bình phương bằng dãy truy hồi",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4a",
+        "prompt": "Cho $u_1=1$, $u_{n+1}=\\frac{2u_n}{\\sqrt{5u_n+1}+1}$ với $n\\ge1$. Chứng minh $S_n=\\sum_{j=1}^n u_j^2$ có giới hạn hữu hạn và tính giới hạn.",
+        "answer": "$\\lim S_n=\\frac95$.",
+        "solution": "Từ công thức, $0<u_{n+1}<u_n$ khi $u_n>0$. Dãy có giới hạn $l\\ge0$. Nếu $l>0$, phương trình giới hạn cho $\\sqrt{5l+1}+1=2$, mâu thuẫn. Vậy $l=0$. Khử căn trong truy hồi cho $5u_{n+1}+2=2\\sqrt{5u_n+1}$. Bình phương và sắp xếp được $u_{n+1}^2=\\frac45(u_n-u_{n+1})$. Cộng các đẳng thức và thêm $u_1^2=1$, có $S_n=\\frac95-\\frac45u_n\\to\\frac95$.",
+        "options": []
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/trig-formulas",
+        "skill": "Đánh giá tổng căn lượng giác trong tam giác",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4b",
+        "prompt": "Cho tam giác $ABC$. Tìm giá trị lớn nhất của $P=\\sqrt{\\sin A}+\\sqrt{\\sin B}+\\sqrt[4]{12}\\sqrt{\\sin C}$.",
+        "answer": "$P_{\\max}=4\\sqrt[4]{\\frac23}$, đạt khi $A=B$ và $\\cos C=\\frac13$.",
+        "solution": "Từ $(\\sqrt{\\sin A}+\\sqrt{\\sin B})^2\\le2(\\sin A+\\sin B)\\le4\\cos(C/2)$, suy ra $P\\le2(\\sqrt{u}+\\sqrt{v})$ với $u=\\cos(C/2)$, $v=\\frac{\\sqrt3}2\\sin C$. Ta có $(u+v)^2\\le2(u^2+v^2)=\\frac83-\\frac32(\\cos C-\\frac13)^2\\le\\frac83$. Do đó $P\\le2\\sqrt{2(u+v)}\\le4\\sqrt[4]{\\frac23}$. Khi $A=B$ và $\\cos C=\\frac13$, ta có $u=v$ và tất cả bất đẳng thức đạt dấu bằng.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "nahsgx",
+    "lop": 11,
+    "loai": "de-luyen",
+    "phut": 150,
+    "slug": "de-hoc-sinh-gioi-toan-11-nghe-an-bang-a-2018-2019",
+    "tieu_de": "Đề học sinh giỏi Toán 11 · Nghệ An bảng A · 2018–2019",
+    "nguon": "Đề chính thức và hướng dẫn chấm trong tuyển tập 34 đề Toán 11, trang PDF 63–69. Các ý 1a, 2 và 5a chuyển sang dạng luyện tập. Hai hình lấy từ hướng dẫn chấm.",
+    "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Đổi biến bằng công thức cộng góc",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1a",
+        "prompt": "Tìm tập nghiệm của $\\cos2x+7\\cos x-\\sqrt3(\\sin2x-7\\sin x)=8$. Dùng $k\\in\\mathbb Z$ trong các phương án.",
+        "answer": "B",
+        "solution": "Gom theo tần số và chia $2$ cho $\\cos(2x+\\frac\\pi3)+7\\sin(x+\\frac\\pi6)=4$. Với $t=\\sin(x+\\frac\\pi6)$, ta có $2t^2-7t+3=0$, tức $t=\\frac12$ hoặc $t=3$. Loại $3$ rồi giải được $x=2k\\pi$ hoặc $x=\\frac{2\\pi}3+2k\\pi$.",
+        "options": [
+          "$x=k\\pi$",
+          "$x=2k\\pi$ hoặc $x=\\frac{2\\pi}3+2k\\pi$",
+          "$x=\\frac\\pi3+2k\\pi$",
+          "$x=\\frac\\pi6+2k\\pi$ hoặc $x=\\frac{5\\pi}6+2k\\pi$"
+        ]
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/derivative-definition",
+        "skill": "Dùng tính đơn điệu và phân tích nhân tử trong hệ căn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1b",
+        "prompt": "Giải hệ $\\begin{cases}x+\\sqrt{x^2+2x+2}=\\sqrt{y^2+1}-y-1,\\\\x^3-(3x^2+2y^2-6)\\sqrt{2x^2-y-2}=0.\\end{cases}$",
+        "answer": "$(x,y)=(\\frac{-1+\\sqrt5}2,\\frac{-1-\\sqrt5}2)$ hoặc $(\\frac{-2-4\\sqrt2}7,\\frac{-5+4\\sqrt2}7)$.",
+        "solution": "Hàm $f(t)=t+\\sqrt{t^2+1}$ tăng nghiêm ngặt vì $f^{\\prime}(t)=1+t/\\sqrt{t^2+1}>0$. Phương trình đầu là $f(x+1)=f(-y)$, nên $y=-x-1$. Đặt $h=\\sqrt{2x^2+x-1}\\ge0$, phương trình còn lại là $x^3+3x^2h-4h^3=(x-h)(x+2h)^2=0$. Nhánh $x=h$ dẫn tới $x^2+x-1=0$ với $x\\ge0$, cho $x=\\frac{-1+\\sqrt5}2$. Nhánh $x=-2h$ dẫn tới $7x^2+4x-4=0$ với $x\\le0$, cho $x=\\frac{-2-4\\sqrt2}7$. Các điều kiện dấu bảo đảm hai bước bình phương tương đương và cả hai nghiệm đều thỏa.",
+        "options": []
+      },
+      {
+        "type": "tf",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Đếm theo cặp chữ số có tổng chia hết cho 11",
+        "levels": [
+          "TH",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "sourceNumber": "2",
+        "prompt": "Gọi $S$ là tập các số có bốn chữ số đôi một khác nhau lấy từ $1,2,\\ldots,9$. Chọn đều một số trong $S$. Gọi $E$ là biến cố số được chọn và tổng bốn chữ số của nó đều chia hết cho $11$. Xét từng nhận định.",
+        "answer": "TFTF",
+        "solution": "$|S|=9\\cdot8\\cdot7\\cdot6=3024$. Với số $\\overline{abcd}$, điều kiện cho $(a+c)-(b+d)$ và $(a+c)+(b+d)$ cùng chia hết cho $11$. Do đó $a+c=b+d=11$. Có bốn cặp chữ số không thứ tự có tổng $11$, mỗi cặp có hai thứ tự. Chọn lần lượt cho $(a,c)$ và $(b,d)$ có $4\\cdot2\\cdot3\\cdot2=48$ cách. Vì vậy xác suất là $48/3024=1/63$.",
+        "options": [
+          "$S$ có $3024$ phần tử.",
+          "Biến cố $E$ xảy ra thì $a+c=22$.",
+          "Có $48$ số làm biến cố $E$ xảy ra.",
+          "Xác suất của $E$ là $\\frac1{64}$."
+        ]
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/orthogonal-projection-angle",
+        "skill": "Dùng khoảng cách từ đỉnh đến trung điểm và trọng tâm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3",
+        "prompt": "Trong mặt phẳng $Oxy$, cho hình chữ nhật $ABCD$ có $AB=2BC$. Gọi $M(1;2)$ là trung điểm $AB$ và $G(\\frac53;0)$ là trọng tâm tam giác $ACD$. Viết phương trình đường thẳng $AD$.\n\n![Hình chữ nhật với trung điểm M, trọng tâm G và hình chiếu H](/assets/img/dropbox/na11-2019-chu-nhat.png)",
+        "answer": "$x+y+1=0$ hoặc $7x-y-25=0$.",
+        "solution": "Đặt $BC=3t$ và $AB=6t$. Từ công thức trọng tâm, hình chiếu của $G$ lên $AB$ cách $M$ một đoạn $t$ và cách $G$ một đoạn $2t$. Suy ra $MG^2=5t^2=40/9$. Do đó $AM=3t=2\\sqrt2$ và $AG=2\\sqrt2\\,t=8/3$. Với $A=(x,y)$, hai phương trình khoảng cách là $(x-1)^2+(y-2)^2=8$ và $(x-\\frac53)^2+y^2=\\frac{64}9$. Trừ hai phương trình cho $x=3y-1$. Thế lại được $A=(-1,0)$ hoặc $(\\frac{19}5,\\frac85)$. Mỗi điểm đều dựng được hình chữ nhật bằng $\\overrightarrow{AD}=(3\\overrightarrow{AG}-\\overrightarrow{AB})/2$ với $B=2M-A$. Đường thẳng $AD$ qua $A$ và vuông góc $AM$ cho hai phương trình đã nêu.",
+        "options": []
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/line-perpendicular-plane",
+        "skill": "Dùng trung điểm cạnh huyền và bán kính ngoại tiếp",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình thang cân nội tiếp đường tròn tâm $O$, $AB\\parallel CD$, $\\angle SBA=\\angle SCA=90^\\circ$. Gọi $M$ là trung điểm $SA$, $\\varphi$ là góc giữa $AB$ và $SC$. Chứng minh $MO\\perp(ABCD)$ và $\\cos\\varphi<BC/SA$.\n\n![Hình chóp có M trên SA, O ở đáy và I trên mặt phẳng SCD](/assets/img/dropbox/na11-2019-hinh-chop.png)",
+        "answer": "$MO\\perp(ABCD)$ và $\\cos\\varphi<BC/SA$.",
+        "solution": "Vì hai tam giác $SBA,SCA$ vuông, $MA=MB=MC=SA/2$. Hình chiếu của $M$ lên đáy cách đều $A,B,C$, tức là $O$. Vì $OD=OA$ nên $MD=MA$, và $SDA$ vuông tại $D$. Gọi $I$ là hình chiếu của $M$ lên $(SCD)$. Từ $MS=MC=MD$, suy ra $I$ là tâm đường tròn ngoại tiếp của $SCD$. Do $M$ khác $I$ (nếu $M\\in(SCD)$ thì $A\\in(SCD)$), ta có $ID<MD$. Định lý sin cho $\\sin\\angle SCD=SD/(2ID)>SD/SA$. Vì $AB\\parallel CD$, suy ra $\\cos\\varphi=|\\cos\\angle SCD|<\\sqrt{1-(SD/SA)^2}=AD/SA=BC/SA$.",
+        "options": []
+      },
+      {
+        "type": "sa",
+        "lesson": "g11/sequence-limits",
+        "skill": "Chuẩn hóa hiệu hai dãy truy hồi",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5a",
+        "prompt": "Cho $u_1=12$ và $\\frac{2u_{n+1}}{n^2+5n+6}=\\frac{u_n+n^2-n-2}{n^2+n}$ với $n\\ge1$. Tính $\\lim_{n\\to\\infty}\\frac{u_n}{2n^2+1}$.",
+        "answer": "1/2",
+        "solution": "Kiểm tra trực tiếp $p_n=(n+1)(n+2)$ là một nghiệm riêng của truy hồi. Đặt $w_n=u_n-p_n$. Khi đó $w_1=6$ và $\\frac{2w_{n+1}}{(n+2)(n+3)}=\\frac{w_n}{n(n+1)}$, suy ra $\\frac{w_n}{n(n+1)^2(n+2)}=2^{-n}$. Vì $n^2/2^n\\to0$, chỉ còn giới hạn của $p_n/(2n^2+1)$, bằng $\\frac12$.",
+        "options": []
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/differentiation-rules",
+        "skill": "Tối ưu tổng bình phương với điều kiện tổng lập phương",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5b",
+        "prompt": "Cho $a,b,c\\in\\mathbb R$ thỏa $a^3+b^3+c^3=3abc+32$. Tìm giá trị nhỏ nhất của $(a^2+b^2+c^2)(|a-b|+|b-c|+|c-a|)$.",
+        "answer": "$\\frac{128\\sqrt2}{3}$.",
+        "solution": "Đặt $t=a+b+c$ và $s=a^2+b^2+c^2$. Phân tích tổng lập phương cho $t(3s-t^2)=64$, suy ra $t>0$ vì $3s-t^2>0$. Do tính đối xứng, lấy $a\\ge b\\ge c$. Tổng trị tuyệt đối bằng $2(a-c)$, lớn hơn hoặc bằng $\\sqrt{2[(a-b)^2+(b-c)^2+(a-c)^2]}$ vì $(a-b)(b-c)\\ge0$. Biểu thức dưới căn bằng $2(3s-t^2)=128/t$. Do đó tích cần tìm ít nhất bằng $\\frac{8\\sqrt2}{3}(t^{3/2}+64/t^{3/2})\\ge\\frac{128\\sqrt2}{3}$. Đạo hàm của $g(v)=v+64/v$ trên $v>0$ cũng cho cùng cực tiểu tại $v=t^{3/2}=8$. Chẳng hạn với $a=(4+4\\sqrt2)/3$, $b=c=(4-2\\sqrt2)/3$, ta có $t=4$ và dấu bằng ở cả hai bước.",
+        "options": []
+      }
+    ]
   }
 ]
