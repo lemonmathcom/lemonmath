@@ -285,6 +285,7 @@ function linePlaneAngle(r) {
 const additionalTopics = require('./question-gen-advanced-topics.js')({ int, pick, f, paren, numeric });
 const coverage = require('./question-gen-advanced-coverage.js')({ int, pick, f, numeric });
 const priority = require('./question-gen-advanced-priority.js')({ int, pick, f, numeric });
+const review = require('./question-gen-advanced-review.js')({ int, pick, f, numeric });
 
 module.exports = {
   ...require('./question-gen-advanced-extra.js')({ int, pick, f, paren, numeric }),
@@ -297,9 +298,11 @@ module.exports = {
   ...require('./question-gen-advanced-upper-school.js')({ int, pick, f, numeric }),
   ...priority,
   ...require('./question-gen-advanced-sparse-levels.js')({ int, pick, f, numeric }),
+  ...review,
+  ...require('./question-gen-advanced-exam-practice.js')({ int, pick, f, numeric }),
   'g6/two-fraction-problems': { VD: fractions, VDC: (r) => fractions(r, true) },
   'g6/ratio-percentage-problems': { VD: discount, VDC: (r) => discount(r, true) },
-  'g6/divisibility-and-properties': { VDC: divisibility },
+  'g6/divisibility-and-properties': { VDC: divisibility, ...review['g6/divisibility-and-properties'] },
 
   'g7/operations-and-transposition': { VD: rationalBalance, ...priority['g7/operations-and-transposition'] },
   'g7/intro-to-probability': { VD: marbleRatio, VDC: (r) => marbleRatio(r, true) },

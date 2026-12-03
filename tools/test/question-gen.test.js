@@ -317,6 +317,33 @@ test('kiểm lại các chặng thập phân, điều kiện phân thức và d�
   }
 });
 
+test('kiểm lại điều kiện phép chia phân thức và điểm thi thử bằng liệt kê', () => {
+  const answer = (q) => Number((q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)]).replace(/\$|\\,/g, ''));
+  for (const q of generateAdvancedLesson('g8/multiply-divide-algebraic-fractions', 'VDC', 12)) {
+    const [, b, a, c, limit] = /\{x-(\d+)\}\{x-(\d+)\}:\\dfrac\{x-\d+\}\{x\+(\d+)\}.*đến \$(\d+)\$/.exec(q.q).map(Number);
+    let count = 0;
+    for (let x = 0; x <= limit; x++) {
+      if (x === a || x === -c || x === b) continue;
+      if (((x - b) / (x - a)) / ((x - b) / (x + c)) > 0) count++;
+    }
+    assert.strictEqual(answer(q), count, q.q);
+  }
+  for (const q of generateAdvancedLesson('g12/exam-format-strategy', 'VDC', 12)) {
+    const [, target, extra] = /tổng cộng \$(\d+)\$ ý đúng.*được thêm \$(\d+)\$ đơn vị/.exec(q.q).map(Number);
+    const score = [0, 10, 25, 50, 100];
+    let highest = 0;
+    for (let a = 0; a <= 4; a++) {
+      for (let b = 0; b <= 4; b++) {
+        for (let c = 0; c <= 4; c++) {
+          const d = target - a - b - c;
+          if (d >= 0 && d <= 4) highest = Math.max(highest, score[a] + score[b] + score[c] + score[d]);
+        }
+      }
+    }
+    assert.strictEqual(answer(q), extra + highest, q.q);
+  }
+});
+
 test('đáp án trắc nghiệm nằm đúng chỗ (kiểm lại bằng phép tính)', () => {
   // bảng nhân / chia: đọc hai số trong đề, tính lại
   for (const rel of ['g3/six-times-table', 'g3/nine-times-table', 'g2/two-times-table']) {
