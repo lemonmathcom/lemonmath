@@ -10430,5 +10430,134 @@
         "solution": "Sau ba lượt, số cá ngoài vợt lần lượt là $5-1=4$, $5-2=3$ và $5-3=2$. Mỗi lượt có thêm một con được bắt, nên số cá ngoài vợt giảm dần."
       }
     ]
+  },
+  {
+    "ma": "hthsgm",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "tuyen-chon-hoc-sinh-gioi-toan-12-ha-tinh-2019-2020",
+    "tieu_de": "Tuyển câu từ đề học sinh giỏi Toán 12 Hà Tĩnh 2019–2020",
+    "nguon": "Đối chiếu đề PDF 101 và hướng dẫn PDF 102–108 trong tuyển tập 118 đề học sinh giỏi Toán 12. Thời lượng 180 phút theo đề gốc. Câu 1, 4 và 7 được chuyển dạng. Câu 2 đổi tỉ số để đúng thứ tự điểm. Câu 4, 8 và 9 dùng kết quả tính lại từ đề gốc. Câu 6 đã có dạng tương ứng trong Ngân hàng.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Biện luận hoành độ theo tung độ nguyên",
+        "levels": [
+          "NB",
+          "VD",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "1",
+        "prompt": "Cho đồ thị $y=(x-3)/(x^2+x+2)$. Xét các mệnh đề về các điểm trên đồ thị có tung độ nguyên.",
+        "options": [
+          "Đồ thị có điểm $(3;0)$.",
+          "Mọi tung độ nguyên trên đồ thị thuộc $\\{-2,-1,0\\}$.",
+          "Đồ thị chỉ có một điểm có tung độ $-2$.",
+          "Có đúng 5 điểm trên đồ thị có tung độ nguyên."
+        ],
+        "answer": "TTFT",
+        "solution": "Vì $x^2+x+2>0$, phương trình theo $x$ là $yx^2+(y-1)x+2y+3=0$. Với $y=0$ có $x=3$. Với $y\\ne0$, biệt thức $-7y^2-14y+1\\ge0$ tương đương $(y+1)^2\\le8/7$. Tung độ nguyên khác $0$ chỉ có $-2,-1$. Cả hai cho hai nghiệm phân biệt, nên tổng có $2+2+1=5$ điểm."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tách nhân tử bội hai ở tiếp điểm để tìm hai giao điểm khác",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2",
+        "prompt": "Cho đồ thị $y=x^4/2-3x^2+3/2$. Tiếp tuyến tại $M$ cắt lại đồ thị tại hai điểm phân biệt $P,Q$, cả hai khác $M$. Tìm $M$ sao cho $P$ nằm giữa $M,Q$ và $MQ=3MP$.",
+        "options": [],
+        "answer": "$M=(\\sqrt2;-5/2)$ hoặc $M=(-\\sqrt2;-5/2)$.",
+        "solution": "Đặt hoành độ $M$ là $m$. Phương trình giao điểm viết được thành $(x-m)^2[(x+m)^2+2m^2-6]=0$. Đặt $d=\\sqrt{6-2m^2}>0$. Hai hoành độ khác $m$ là $-m\\pm d$. Hai độ dời theo trục hoành tính từ $M$ là $-2m\\pm d$. Vì $M,P,Q$ thẳng hàng, điều kiện $P$ nằm giữa $M,Q$ và $MQ=3MP$ tương đương độ dời có dấu của $Q$ gấp ba lần của $P$. Thế hai độ dời cho $d=|m|$, nên $m^2=2$. Với hai giá trị này, thứ tự và tỉ số đều thỏa. Đề in ghi $MP=3MQ$, trái với điều kiện $P$ nằm giữa $M,Q$; bản luyện tập đảo lại tỉ số để phù hợp với đáp án của nguồn."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đổi biến hiệu hai căn để tìm miền tham số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3",
+        "prompt": "Tìm $m$ để phương trình $(\\sqrt{x^2-x+1}-\\sqrt{x^2+x+1})(\\sqrt{x^2-x+1}-m)+x+2m+6=0$ có nghiệm thực.",
+        "options": [],
+        "answer": "$m\\in(-13/2;-13/6)$.",
+        "solution": "Đặt $t=\\sqrt{x^2-x+1}-\\sqrt{x^2+x+1}$. Ta có $t=-2x/(\\sqrt{x^2-x+1}+\\sqrt{x^2+x+1})$. Mẫu lớn hơn $|x-1/2|+|x+1/2|\\ge2|x|$, nên $|t|<1$. Hàm liên tục và có giới hạn $1,-1$ ở hai đầu vô cực, nên nhận mọi giá trị trong $(-1;1)$. Mặt khác $t\\sqrt{x^2-x+1}+x=t^2/2$, nên phương trình tương đương $2m=(t^2+12)/(t-2)=t+2+16/(t-2)$. Hàm vế phải giảm trên $(-1;1)$ và có giá trị biên $-13/3,-13$, cho khoảng đã nêu."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đếm nghiệm từ giao điều kiện xác định với các nghiệm của hai thừa số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4",
+        "prompt": "Có bao nhiêu số nguyên dương $m$ để phương trình $(x-2\\log_2 x)\\sqrt{9^x-(m-1)3^x-m}=0$ có đúng hai nghiệm thực?",
+        "options": [],
+        "answer": "73",
+        "solution": "Điều kiện $x>0$ và $3^x\\ge m$ vì biểu thức dưới căn bằng $(3^x+1)(3^x-m)$. Thừa số đầu chỉ có nghiệm $2,4$ vì hàm $x-2\\log_2 x$ giảm rồi tăng, và hai giá trị này thỏa. Nghiệm từ căn là $x=\\log_3m$, nhận khi $m>1$. Với $m=1$, hai nghiệm $2,4$ đều thỏa. Với $2\\le m\\le8$ có ba nghiệm. Với $m=9$, nghiệm căn trùng $2$, còn $4$ hợp lệ. Với $10\\le m\\le80$, chỉ còn $4$ và $\\log_3m$. Với $m\\ge81$ có đúng một nghiệm. Tập cần đếm là $\\{1\\}\\cup\\{9,\\ldots,80\\}$, tổng cộng $73$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Dựng hệ tọa độ cho tứ diện có các cặp cạnh đối bằng nhau",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5",
+        "prompt": "Cho tứ diện $ABCD$ với $AB=CD=\\sqrt5$, $AC=BD=\\sqrt{10}$ và $AD=BC=\\sqrt{13}$. Tính khoảng cách từ $A$ đến $(BCD)$.\n\n![Hình tứ diện ABCD trong lời giải gốc](/assets/img/dropbox/ha-tinh-2019-2020-tu-dien.png)",
+        "options": [],
+        "answer": "$12/7$.",
+        "solution": "Chọn $A=(1;3/2;1/2)$, $B=(-1;3/2;-1/2)$, $C=(1;-3/2;-1/2)$, $D=(-1;-3/2;1/2)$. Sáu khoảng cách khớp giả thiết, nên mô hình này xác định cùng hình dạng. Tích hỗn tạp của $\\overrightarrow{AB},\\overrightarrow{AC},\\overrightarrow{AD}$ có trị tuyệt đối $12$, nên thể tích là $2$. Từ định lý cosin trong $BCD$, $\\cos\\angle CBD=9/\\sqrt{130}$ và $\\sin\\angle CBD=7/\\sqrt{130}$. Do đó diện tích $BCD$ là $7/2$ và khoảng cách bằng $3\\cdot2/(7/2)=12/7$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Đếm cực trị của hàm hợp từ các mức trên đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "7",
+        "prompt": "Cho đa thức bậc bốn $g$ có đồ thị như hình. Hàm $g(g(x))$ có bao nhiêu điểm cực tiểu?\n\n![Đồ thị bậc bốn với hai cực tiểu tại 2 và 4, cực đại tại 3](/assets/img/dropbox/ha-tinh-2019-2020-do-thi.png)",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "C",
+        "solution": "Từ đồ thị, $g^{\\prime}$ có ba nghiệm đơn $2,3,4$. Mỗi mức $g(x)=2,3,4$ đều có hai nghiệm, nằm ngoài đoạn chứa ba điểm tới hạn và tại đó $g^{\\prime}\\ne0$. Vì $(g\\circ g)^{\\prime}(x)=g^{\\prime}(g(x))g^{\\prime}(x)$, đạo hàm đổi dấu ở cả chín điểm. Hàm hợp tiến tới $+\\infty$ ở hai đầu, nên cực tiểu và cực đại xen kẽ, bắt đầu và kết thúc bằng cực tiểu. Có năm cực tiểu."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm theo chữ số cuối và lớp dư modulo 3",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "8",
+        "prompt": "Chọn đều một số có 4 chữ số đôi một khác nhau. Tính xác suất số đó chia hết cho 15.",
+        "options": [],
+        "answer": "$41/567$.",
+        "solution": "Có $9\\cdot9\\cdot8\\cdot7=4536$ số. Chữ số cuối phải là $0$ hoặc $5$ và tổng bốn chữ số chia hết cho $3$. Nếu tận cùng là $0$, mỗi lớp dư modulo 3 trong các chữ số $1$ đến $9$ có 3 phần tử. Ba chữ số đầu hoặc cùng lớp hoặc mỗi chữ số một lớp, cho $(3+3^3)3!=180$ số. Nếu tận cùng là $5$, các lớp dư $0,1,2$ của những chữ số còn lại lần lượt có $4,3,2$ phần tử. Bộ ba lớp dư phải có dạng $(0,0,1),(0,2,2),(1,1,2)$. Khi chưa loại số có chữ số đầu $0$, số cách theo ba dạng là $108,24,36$. Loại lần lượt $18,2,0$ trường hợp có chữ số đầu bằng $0$, còn $148$ số. Xác suất là $328/4536=41/567$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Chặn chuẩn cực đại bằng giá trị tại hai đầu mút và trung điểm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "9",
+        "prompt": "Cho $f(x)=9\\frac{2^x+2^{-x}-2}{2^x+2^{-x}+2}+3p\\frac{2^x-1}{2^x+1}+q$. Tìm $p,q$ sao cho $\\max_{x\\in[-1;1]}|f(x)|$ nhỏ nhất, và tính giá trị nhỏ nhất ấy.",
+        "options": [],
+        "answer": "$p=0$, $q=-1/2$, giá trị nhỏ nhất là $1/2$.",
+        "solution": "Đặt $t=(2^x-1)/(2^x+1)$ thì $t$ nhận mọi giá trị trong $[-1/3;1/3]$ và $f=9t^2+3pt+q$. Gọi $M$ là giá trị lớn nhất của trị tuyệt đối trên đoạn. Tại $t=0$ có $|q|\\le M$. Trung bình hai giá trị tại hai đầu mút bằng $1+q$ nên $|1+q|\\le M$. Vậy $1\\le|q|+|1+q|\\le2M$. Nếu $M=1/2$ thì giao hai điều kiện đầu buộc $q=-1/2$, và hai đầu mút bằng $1/2\\pm p$ nên $p=0$. Với cặp này biểu thức nằm trong $[-1/2;1/2]$, do đó đạt cận."
+      }
+    ]
   }
 ]
