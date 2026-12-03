@@ -4,9 +4,10 @@ import hashlib
 import json
 import os
 import re
-import time
+import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
@@ -24,9 +25,8 @@ DOCUMENTS = {row['ma']: row['tep_pdf'] for row in CATALOG if row['loai'] == 'de-
 PDF_ORIGIN = 'https://tai-lieu.lemonmath.com/'
 
 
-def request(url, headers=None, body=None):
-    req = Request(url, headers={'User-Agent': 'Lemonmath PDF publisher', **(headers or {})},
-                  data=body, method='PUT' if body is not None else 'GET')
+def request(url):
+    req = Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     try:
         with urlopen(req, timeout=35) as response:
             return response.read(), response.headers
@@ -103,31 +103,33 @@ def add_qr(content, code, reviewed):
     return result
 
 
-def publish(reviewed, api, auth):
+def publish(reviewed):
     code = reviewed['code']
     key = DOCUMENTS[code]
     if key != reviewed['path'] or f'/{code}/' not in key or not key.startswith('kho-de-thi/'):
         raise ValueError(f'Unexpected R2 key: {code}')
-    address = api + quote(key, safe='/')
-    content, metadata = request(address, auth)
+    public_url = PDF_ORIGIN + quote(key, safe='/') + '?download=1'
+    content, metadata = request(public_url)
     result = add_qr(content, code, reviewed)
     if result is None:
         print(f'{code} already verified', flush=True)
         return
-    metadata_to_keep = ('content-type', 'content-disposition', 'content-language', 'cache-control', 'expires')
-    headers = {name: value for name, value in metadata.items()
-               if name.lower() in metadata_to_keep or name.lower().startswith('x-amz-meta-')}
-    headers.update({'Content-Type': 'application/pdf', 'If-Match': metadata['ETag'], **auth})
-    current, _ = request(address, auth)
-    if current != content:
-        raise RuntimeError(f'{code} changed while the footer was being prepared')
-    response, _ = request(address, headers, result)
-    if not json.loads(response).get('success'):
-        raise RuntimeError(f'R2 did not accept the update for {code}')
-    stored, _ = request(address, auth)
-    if stored != result:
-        raise RuntimeError(f'R2 returned unexpected PDF for {code}')
-    public, _ = request(PDF_ORIGIN + quote(key, safe='/') + '?footer-check=' + str(time.time_ns()))
+    bucket_path = 'lemonmath-tailieu/' + key
+    with TemporaryDirectory() as workspace:
+        original = Path(workspace) / 'original.pdf'
+        updated = Path(workspace) / 'updated.pdf'
+        updated.write_bytes(result)
+        base = ['npx', '--no-install', 'wrangler', 'r2', 'object']
+        subprocess.run(base + ['get', bucket_path, '--remote', '--file', str(original)], cwd=ROOT / 'api', check=True)
+        if original.read_bytes() != content:
+            raise RuntimeError(f'{code} changed while the footer was being prepared')
+        put = base + ['put', bucket_path, '--remote', '--file', str(updated), '--content-type', 'application/pdf']
+        for header, option in [('Content-Disposition', '--content-disposition'), ('Content-Language', '--content-language'),
+                               ('Cache-Control', '--cache-control')]:
+            if metadata.get(header):
+                put += [option, metadata[header]]
+        subprocess.run(put, cwd=ROOT / 'api', check=True)
+    public, _ = request(public_url)
     if public != result:
         raise RuntimeError(f'The public URL returned an older PDF for {code}')
     print(f'{code} updated and verified', flush=True)
@@ -138,12 +140,11 @@ def main():
     token = os.environ['CLOUDFLARE_API_TOKEN'].strip().strip('\"\'')
     if not re.fullmatch('[a-f0-9]{32}', account) or not token:
         raise RuntimeError('Cloudflare credentials are unavailable')
-    api = f'https://api.cloudflare.com/client/v4/accounts/{account}/r2/buckets/lemonmath-tailieu/objects/'
-    auth = {'Authorization': 'Bearer ' + token}
+    os.environ.update(CLOUDFLARE_ACCOUNT_ID=account, CLOUDFLARE_API_TOKEN=token, WRANGLER_SEND_METRICS='false')
     if len({row['code'] for row in REVIEWED}) != len(REVIEWED):
         raise RuntimeError('Duplicate document codes')
-    with ThreadPoolExecutor(max_workers=5) as pool:
-        list(pool.map(lambda row: publish(row, api, auth), REVIEWED))
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        list(pool.map(publish, REVIEWED))
 
 
 if __name__ == '__main__':
