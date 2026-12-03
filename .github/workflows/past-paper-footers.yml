@@ -1,0 +1,29 @@
+name: Update past paper footers
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/r2/past-paper-footer-inputs.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: past-paper-footers
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: python -m pip install pymupdf==2.2 opencv-python-headless==5.1.0
+      - name: Verify and upload the reviewed exam PDFs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python tools/r2/past-paper-footers.py
