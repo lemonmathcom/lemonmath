@@ -5312,7 +5312,7 @@
     "phut": 90,
     "slug": "thi-thu-tot-nghiep-toan-2020-nguyen-trai-hai-duong-lan-4-889",
     "tieu_de": "Tuyển chọn đề thi thử tốt nghiệp THPT Toán 2020 · Nguyễn Trãi, Hải Dương lần 4 · Mã 889",
-    "nguon": "Trường THPT Nguyễn Trãi, Hải Dương, thi thử lần 4 năm học 2019–2020. Đối chiếu sáu trang đề và cột 889 ở trang đáp án. Một số câu được biên tập sang dạng đúng sai, trả lời ngắn hoặc tự luận. Câu 36 đã có trong ngân hàng. Câu 10 có ghi chú về chênh lệch giữa đề bài và bảng đáp án.",
+    "nguon": "Trường THPT Nguyễn Trãi, Hải Dương, thi thử lần 4 năm học 2019–2020. Đối chiếu sáu trang đề và cột 889 ở trang đáp án. Một số câu được biên tập sang dạng đúng sai, trả lời ngắn hoặc tự luận. Câu 36 đã có trong ngân hàng. Câu 10 có ghi chú về chênh lệch giữa đề bài và bảng đáp án. Bản số hóa lược các câu về số phức. Câu 24 nêu rõ giả thiết đạo hàm liên tục để áp dụng công thức Newton–Leibniz.",
     "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-2020-mon-toan-lan-4-truong-chuyen-nguyen-trai-hai-duong.pdf",
     "questions": [
       {
@@ -5902,6 +5902,176 @@
           "VD",
           "VD"
         ]
+      },
+      {
+        "type": "mc",
+        "skill": "Đọc vectơ pháp tuyến từ phương trình tổng quát",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 2,
+        "prompt": "Trong không gian $Oxyz$, mặt phẳng $(\\alpha)\\colon x+2y+3z+4=0$ có vectơ pháp tuyến nào dưới đây?",
+        "options": [
+          "$(-1;2;3)$",
+          "$(1;-2;3)$",
+          "$(1;2;-3)$",
+          "$(1;2;3)$"
+        ],
+        "answer": "D",
+        "solution": "Các hệ số của $x,y,z$ cho vectơ pháp tuyến $(1;2;3)$.",
+        "lesson": "g12/plane-equation"
+      },
+      {
+        "type": "mc",
+        "skill": "Đếm số cách chọn một nhóm không xét thứ tự",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 8,
+        "prompt": "Từ một nhóm gồm 6 học sinh, có bao nhiêu cách chọn ra 2 học sinh?",
+        "options": [
+          "2",
+          "6",
+          "15",
+          "30"
+        ],
+        "answer": "C",
+        "solution": "Chọn hai em không xét thứ tự, có $\\binom62=15$ cách.",
+        "lesson": "g12/review-statistics-probability"
+      },
+      {
+        "type": "tf",
+        "skill": "Kiểm tra nguyên hàm bằng cách lấy đạo hàm",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 12,
+        "prompt": "Cho $f(x)=x^3$. Xét các khẳng định sau.",
+        "options": [
+          "$x^4/4$ là một nguyên hàm của $f$.",
+          "$3x^2$ là một nguyên hàm của $f$.",
+          "$x^4/4-1$ là một nguyên hàm của $f$.",
+          "$x^4/4+1$ là một nguyên hàm của $f$."
+        ],
+        "answer": "TFTT",
+        "solution": "Đạo hàm của $x^4/4$ là $x^3$ và các hằng số biến mất khi lấy đạo hàm. Đạo hàm của $3x^2$ là $6x$, nên mệnh đề b sai.",
+        "lesson": "g12/antiderivatives"
+      },
+      {
+        "type": "mc",
+        "skill": "Tính thể tích nón tròn xoay theo bán kính và chiều cao",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 14,
+        "prompt": "Khối nón tròn xoay có chiều cao $a$ và bán kính đáy $a\\sqrt2$. Tính thể tích khối nón.",
+        "options": [
+          "$\\frac23\\pi a^3$",
+          "$\\pi a^3\\sqrt6$",
+          "$\\pi a^3\\sqrt3$",
+          "$\\pi a^3$"
+        ],
+        "answer": "A",
+        "solution": "Thay $r=a\\sqrt2$, $h=a$ vào $V=\\frac13\\pi r^2h$ được $V=\\frac23\\pi a^3$.",
+        "lesson": "g12/review-space-geometry"
+      },
+      {
+        "type": "mc",
+        "skill": "Tìm giá trị cực đại của hàm bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 17,
+        "prompt": "Giá trị cực đại của hàm số $y=-x^2-4$ bằng bao nhiêu?",
+        "options": [
+          "$-2$",
+          "$-4$",
+          "$4$",
+          "$2$"
+        ],
+        "answer": "B",
+        "solution": "Vì $-x^2\\le0$, dấu bằng tại $x=0$, giá trị cực đại là $-4$.",
+        "lesson": "g12/monotonicity-extrema"
+      },
+      {
+        "type": "mc",
+        "skill": "Giải bất phương trình mũ cơ số lớn hơn một",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 23,
+        "prompt": "Tìm tập nghiệm của bất phương trình $2^x\\ge2$.",
+        "options": [
+          "$[1;+\\infty)$",
+          "$(-\\infty;1]$",
+          "$\\mathbb R$",
+          "$\\{0\\}$"
+        ],
+        "answer": "A",
+        "solution": "Hàm $x\\mapsto2^x$ đồng biến và $2=2^1$, nên $x\\ge1$.",
+        "lesson": "g12/review-trig-exp-log-sequences"
+      },
+      {
+        "type": "sa",
+        "skill": "Tính tích phân của đạo hàm từ giá trị hai đầu mút",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 24,
+        "prompt": "Cho $f$ có đạo hàm liên tục trên $[1;4]$, với $f(1)=2$ và $f(4)=10$. Tính $\\int_1^4 f^{\\prime}(x)\\,dx$.",
+        "options": [],
+        "answer": "8",
+        "solution": "Công thức Newton–Leibniz cho $\\int_1^4 f^{\\prime}(x)\\,dx=f(4)-f(1)=8$.",
+        "lesson": "g12/definite-integrals"
+      },
+      {
+        "type": "mc",
+        "skill": "Tìm tiệm cận đứng của đồ thị phân thức",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 25,
+        "prompt": "Tìm phương trình tiệm cận đứng của đồ thị hàm số $y=\\frac{x}{x-2}$.",
+        "options": [
+          "$x=\\pm2$",
+          "$x=-2$",
+          "$x=0$",
+          "$x=2$"
+        ],
+        "answer": "D",
+        "solution": "Viết $y=1+2/(x-2)$. Giới hạn một phía tại $2$ là vô cực, nên $x=2$ là tiệm cận đứng.",
+        "lesson": "g12/asymptotes"
+      },
+      {
+        "type": "mc",
+        "skill": "Dựng góc phẳng của góc giữa hai mặt phẳng có chung cạnh",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": 32,
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA\\perp(ABCD)$ và $SA=a$. Tính góc giữa $(ABCD)$ và $(SCD)$.",
+        "options": [
+          "$30^\\circ$",
+          "$90^\\circ$",
+          "$60^\\circ$",
+          "$45^\\circ$"
+        ],
+        "answer": "D",
+        "solution": "Vì $CD$ vuông góc với cả $DA$ và $SA$ nên $CD\\perp(SAD)$, suy ra $CD\\perp SD$. Góc cần tìm là $\\angle ADS=45^\\circ$ do tam giác $SAD$ vuông cân tại $A$.",
+        "lesson": "g12/review-space-geometry"
+      },
+      {
+        "type": "tl",
+        "skill": "Đếm điểm vừa là cực đại vừa là cực tiểu ứng với hai tham số",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": 40,
+        "prompt": "Cho $f_m(x)=(x-m)^3-3x+m^2$. Có bao nhiêu điểm $M$ là điểm cực đại của đồ thị với một giá trị của $m$ và là điểm cực tiểu với một giá trị khác của $m$? Giải thích.",
+        "options": [],
+        "answer": "Một điểm, $M(1/2;-1/4)$.",
+        "solution": "Đạo hàm $3(x-m)^2-3$ đổi dấu từ dương sang âm tại $x=m-1$ và từ âm sang dương tại $x=m+1$. Gọi tham số tại cực đại là $m$, tại cực tiểu là $n$. Trùng hoành độ cho $n=m-2$. Tung độ tương ứng là $m^2-3m+2$ và $n^2-3n-2$. Hai giá trị bằng nhau khi $m^2-3m+2=m^2-7m+8$, suy ra $m=3/2$, $n=-1/2$. Vậy chỉ có điểm $M(1/2;-1/4)$.",
+        "lesson": "g12/monotonicity-extrema"
       }
     ]
   },
@@ -6031,6 +6201,135 @@
         "options": [],
         "answer": "Dấu bằng khi và chỉ khi $(a;b;c)=(1;1;2)$.",
         "solution": "Đặt $U=4a^2+4b^2+c^2$. Trung bình cộng và trung bình nhân cho $\\sqrt{ab(a+c)(b+c)}\\le(a^2+b^2+c(a+b))/2$. Từ $2c(a+b)\\le c^2+(a+b)^2$ và $(a+b)^2\\le2(a^2+b^2)$, suy ra căn thức không vượt $U/4$. Đặt $t=\\sqrt{4+U}>2$. Vế trái ít nhất bằng $36/(t^2-4)-32/t$. Cộng $5$ vào cận này được $\\frac{(t-4)^2(5t+8)}{t(t^2-4)}\\ge0$. Dấu bằng buộc $a=b$, $c=a+b$ và $t=4$, tương đương $(1;1;2)$."
+      }
+    ]
+  },
+  {
+    "ma": "hnhsgk",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-ha-noi-2021-2022",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Hà Nội 2021–2022",
+    "nguon": "Sở Giáo dục và Đào tạo Hà Nội, ngày 23/12/2021. Thời gian 180 phút theo đề chính thức. Đối chiếu đầy đủ sáu câu lớn và hai hình ở Câu V. Lời giải Câu IV.2 và VI đã sửa các bước biến đổi in nhầm trong bản kèm đề.",
+    "sourcePath": "Lớp 12/de-thi-chon-hoc-sinh-gioi-toan-12-thpt-nam-2021-2022-so-gddt-ha-noi.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "skill": "Đếm cực trị của trị tuyệt đối của phân thức",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "I",
+        "prompt": "Chứng minh với mọi $m\\ne2$, hàm số $y=\\left|\\frac{x^2+mx-1}{x^2+2x+3}\\right|$ có đúng bốn điểm cực trị.",
+        "options": [],
+        "answer": "Đúng bốn điểm cực trị.",
+        "solution": "Đặt $g(x)=(x^2+mx-1)/(x^2+2x+3)$. Mẫu số luôn dương và tử có hai nghiệm đơn vì biệt thức $m^2+4>0$. Hai nghiệm này cho hai cực tiểu nghiêm ngặt của $|g|$ và tại đó $g^{\\prime}\\ne0$. Đạo hàm $g^{\\prime}$ có tử là $(2-m)x^2+8x+3m+2$ với biệt thức thu gọn $3m^2-4m+12>0$. Vì $m\\ne2$, tử có đúng hai nghiệm đơn khác hai nghiệm của $g$. Ở từng nghiệm đó $g$ giữ dấu trong một lân cận còn $g^{\\prime}$ đổi dấu, nên $|g|$ có thêm hai cực trị. Ngoài bốn điểm này đạo hàm của $|g|$ tồn tại và khác $0$.",
+        "lesson": "g12/monotonicity-extrema"
+      },
+      {
+        "type": "tl",
+        "skill": "Giải phương trình căn sau khi khử các hạng tử chung",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "II.1",
+        "prompt": "Giải phương trình $\\sqrt{x+1}+\\sqrt{3x}=\\sqrt{2x+2}+\\sqrt{2x-1}$.",
+        "options": [],
+        "answer": "$x=2$.",
+        "solution": "Điều kiện $x\\ge1/2$. Hai vế không âm. Bình phương rồi khử $4x+1$ ở cả hai vế, được $\\sqrt{3x(x+1)}=\\sqrt{(2x+2)(2x-1)}$. Bình phương lần nữa cho $(x+1)(x-2)=0$. Chỉ $x=2$ thỏa điều kiện; các bước bình phương đều tương đương.",
+        "lesson": "g12/review-trig-exp-log-sequences"
+      },
+      {
+        "type": "tl",
+        "skill": "Dùng tính đơn điệu để giải hệ có căn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "II.2",
+        "prompt": "Giải hệ $\\begin{cases}x^2-5x+4+4\\sqrt{x-1}=y^2-3y+4\\sqrt y,\\\\ x^2+y^2=25.\\end{cases}$",
+        "options": [],
+        "answer": "$(x;y)=(4;3)$.",
+        "solution": "Với $x\\ge1$ và $y\\ge0$, đặt $F(t)=t^4-3t^2+4t$ cho $t\\ge0$. Phương trình đầu viết thành $F(\\sqrt{x-1})=F(\\sqrt y)$. Hàm $F^{\\prime}(t)=4t^3-6t+4$ giảm đến $1/\\sqrt2$ rồi tăng và tại đó bằng $4-2\\sqrt2>0$. Do đó $F$ đồng biến, suy ra $y=x-1$. Thay vào phương trình còn lại được $x^2-x-12=0$. Chỉ $x=4$ thỏa, cho $y=3$.",
+        "lesson": "g12/monotonicity-extrema"
+      },
+      {
+        "type": "tl",
+        "skill": "Đếm số chia hết cho 9 theo số lần xuất hiện chữ số 9",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "III",
+        "prompt": "Chọn đều một số tự nhiên có tám chữ số. Tính xác suất để số được chọn chia hết cho 9 và chứa nhiều nhất một chữ số 9.",
+        "options": [],
+        "answer": "$\\frac{898857}{10^7}$.",
+        "solution": "Khi đã chọn vị trí (nếu có) của chữ số 9, chọn một vị trí khác chữ số đầu và khác vị trí có chữ số 9 để hoàn tất số. Vị trí này có đúng một chữ số trong $0,\\ldots,8$ làm tổng chia hết cho 9. Có $8\\cdot9^6$ số không có chữ số 9, $9^6$ số có chữ số 9 ở đầu, và $7\\cdot8\\cdot9^5$ số có chữ số 9 ở một vị trí khác. Chia tổng ba trường hợp cho $9\\cdot10^7$ được xác suất đã nêu.",
+        "lesson": "g12/review-statistics-probability"
+      },
+      {
+        "type": "tl",
+        "skill": "Chứng minh dãy truy hồi giảm bằng quy nạp và xét hiệu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "IV.1",
+        "prompt": "Cho dãy $(u_n)$ với $u_1=3$ và $u_{n+1}=(3u_n+1)/(u_n+3)$, $n\\ge1$. Chứng minh dãy giảm.",
+        "options": [],
+        "answer": "Dãy giảm nghiêm ngặt.",
+        "solution": "Từ $u_1>1$ và $u_{n+1}-1=2(u_n-1)/(u_n+3)$, quy nạp cho $u_n>1$ với mọi $n$. Vì vậy $u_{n+1}-u_n=(1-u_n^2)/(u_n+3)<0$.",
+        "lesson": "g12/review-trig-exp-log-sequences"
+      },
+      {
+        "type": "tl",
+        "skill": "Đổi biến một truy hồi phân thức thành cấp số nhân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "IV.2",
+        "prompt": "Cho dãy $(u_n)$ với $u_1=3$ và $u_{n+1}=(3u_n+1)/(u_n+3)$, $n\\ge1$. Tính $S=\\sum_{n=1}^{100}\\frac1{u_n-1}$.",
+        "options": [],
+        "answer": "$2^{100}-51$.",
+        "solution": "Quy nạp từ $u_{n+1}-1=2(u_n-1)/(u_n+3)$ cho $u_n>1$. Đặt $v_n=(u_n+1)/(u_n-1)$. Ta có $v_{n+1}=2v_n$ và $v_1=2$, nên $v_n=2^n$. Do đó $1/(u_n-1)=(v_n-1)/2=2^{n-1}-1/2$. Cộng từ $1$ tới $100$ cho $S=2^{100}-1-50=2^{100}-51$.",
+        "lesson": "g12/review-trig-exp-log-sequences"
+      },
+      {
+        "type": "tl",
+        "skill": "Tính góc giữa hai mặt phẳng qua khoảng cách tới giao tuyến",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "V.1",
+        "prompt": "Trong mặt phẳng $(P)$, cho hai tia $Ox,Oy$ vuông góc. Tia $Oz$ nằm giữa chúng và tạo với $Ox$ góc $30^\\circ$, với $Oy$ góc $60^\\circ$. Lấy $I$ trên tia $Oz$ sao cho $OI=2a$ với $a>0$. Chọn $S$ sao cho $OS=a$ và $OS\\perp(P)$. Mặt phẳng $(Q)$ qua $SI$ cắt hai tia $Ox,Oy$ lần lượt tại $A,B$, khác $O$. Tính góc giữa $(P)$ và $(Q)$ khi $I$ là trung điểm của $AB$.\n\n![Hình chóp S.OAB, E là hình chiếu của O lên AB](/assets/img/dropbox/hn-hsg-2021-goc.png)",
+        "options": [],
+        "answer": "$30^\\circ$.",
+        "solution": "Trong hệ tọa độ phẳng theo hai tia $Ox,Oy$, $I$ có tọa độ $(a\\sqrt3;a)$. Vì $I$ là trung điểm $AB$, ta có $OA=2a\\sqrt3$, $OB=2a$ và $AB=4a$. Gọi $E$ là hình chiếu của $O$ lên $AB$. Khi đó $OE=OA\\cdot OB/AB=a\\sqrt3$. Do $AB\\perp OE$ và $AB\\perp SO$ theo phương, góc giữa hai mặt phẳng là $\\angle SEO$, có tang bằng $SO/OE=1/\\sqrt3$.",
+        "lesson": "g12/review-space-geometry"
+      },
+      {
+        "type": "tl",
+        "skill": "Tối ưu thể tích hình chóp bằng phương trình đoạn chắn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "V.2",
+        "prompt": "Trong mặt phẳng $(P)$, cho hai tia $Ox,Oy$ vuông góc. Tia $Oz$ nằm giữa chúng và tạo với $Ox$ góc $30^\\circ$, với $Oy$ góc $60^\\circ$. Lấy $I$ trên tia $Oz$ sao cho $OI=2a$ với $a>0$. Chọn $S$ sao cho $OS=a$ và $OS\\perp(P)$. Mặt phẳng $(Q)$ qua $SI$ cắt hai tia $Ox,Oy$ lần lượt tại $A,B$, khác $O$. Tìm giá trị nhỏ nhất của thể tích khối chóp $S.OAB$.\n\n![Hình chóp S.OAB và các hình chiếu M, N của I](/assets/img/dropbox/hn-hsg-2021-the-tich.png)",
+        "options": [],
+        "answer": "$\\frac{2\\sqrt3}{3}a^3$.",
+        "solution": "Đặt $OA=x>0$, $OB=y>0$. Điểm $I(a\\sqrt3;a)$ nằm trên đường thẳng $AB$ nên $a\\sqrt3/x+a/y=1$. Bất đẳng thức AM–GM cho $1\\ge2\\sqrt{\\sqrt3a^2/(xy)}$, suy ra $xy\\ge4\\sqrt3a^2$. Dấu bằng đạt khi $x=2a\\sqrt3$ và $y=2a$. Vì $V=axy/6$, giá trị nhỏ nhất bằng $2\\sqrt3a^3/3$.",
+        "lesson": "g12/review-space-geometry"
+      },
+      {
+        "type": "tl",
+        "skill": "Tìm giá trị nhỏ nhất của tổng nghịch đảo dưới điều kiện tổng bình phương",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "VI",
+        "prompt": "Cho $a,b,c>0$ và $a^2+b^2+c^2=3$. Tìm giá trị nhỏ nhất của $P=\\frac1{a^2}+\\frac1{b^2}+\\frac1{c^2}-\\frac2{abc}$.",
+        "options": [],
+        "answer": "$1$, đạt tại $a=b=c=1$.",
+        "solution": "Do tính đối xứng, lấy $c=\\max(a,b,c)$, nên $1\\le c<\\sqrt3$. Ta có $1/a^2+1/b^2\\ge2/(ab)$ và $ab\\le(3-c^2)/2$. Vì $1-1/c\\ge0$, suy ra $P\\ge 4(1-1/c)/(3-c^2)+1/c^2$. Trừ $1$ khỏi cận dưới này được $\\frac{(c-1)^2(c^2+2c+3)}{c^2(3-c^2)}\\ge0$. Tại $a=b=c=1$, ta có $P=1$.",
+        "lesson": "g12/review-optimisation-real-life"
       }
     ]
   }
