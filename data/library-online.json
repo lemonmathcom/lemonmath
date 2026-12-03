@@ -12347,5 +12347,377 @@
         "solution": "Vế trái bằng $(n^2+n-1)(n^3-n-1)$, hai thừa số đều lớn hơn $1$. Vì cùng là lũy thừa của $p$, số $p$ chia hết $n-2$ do $n^3-n-1\\equiv n-2\\pmod{n^2+n-1}$. Thay $n\\equiv2\\pmod p$ vào thừa số đầu cho $p\\mid5$, nên $p=5$. Viết $n=2+5m$ cho $n^2+n-1=5+25m+25m^2$, chỉ chia hết cho đúng một lũy thừa $5$, do đó phải bằng $5$. Suy ra $n=2$, và vế trái bằng $25$."
       }
     ]
+  },
+  {
+    "ma": "qnabtc",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-hoc-sinh-gioi-toan-12-quang-ninh-bang-a-2019-2020",
+    "tieu_de": "Đề học sinh giỏi Toán 12 · Quảng Ninh bảng A · 2019–2020",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "nguon": "Đề chính thức trong tuyển tập 118 đề Toán 12, trang PDF 100. Biên tập câu 1, 3b và 6 sang dạng luyện tập. Tạm giữ câu 4 để xác minh điều kiện hình học của bản scan.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tối ưu chu vi tam giác tạo bởi tiếp tuyến và hai tiệm cận",
+        "prompt": "Cho đồ thị $(C):y=(2x-1)/(x-1)$. Tiếp tuyến tại $M\\in(C)$ cắt hai tiệm cận tại $A,B$. Gọi $I$ là giao điểm của hai tiệm cận. Các điểm $M$ làm chu vi $IAB$ nhỏ nhất là những điểm nào?",
+        "answer": "B",
+        "solution": "Viết $y=2+1/(x-1)$. Với $u=x_M-1\\ne0$, tiếp tuyến chắn hai đoạn có độ dài $2|u|$ và $2/|u|$ trên các trục tọa độ tịnh tiến về $I$. Tích hai độ dài cố định bằng $4$. Tổng hai cạnh góc vuông và cạnh huyền cùng đạt nhỏ nhất khi hai cạnh góc vuông bằng nhau, tức $|u|=1$.",
+        "options": [
+          "Chỉ $M=(2;3)$.",
+          "$M=(2;3)$ hoặc $M=(0;1)$.",
+          "$M=(0;3)$ hoặc $M=(2;1)$.",
+          "Chỉ $M=(0;1)$."
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng hàm đơn điệu và so sánh các căn",
+        "prompt": "Giải hệ $\\begin{cases}e^{x^3+xy^2}-e^{y^6+y^4}+\\ln\\dfrac{x^3+xy^2}{y^6+y^4}=0,\\\\ \\sqrt{9y-2}+\\sqrt[3]{7x+2y-5}=2y+3.\\end{cases}$",
+        "answer": "$(x,y)=(4,2)$ hoặc $(9,3)$.",
+        "solution": "Điều kiện cho $y\\ge2/9$, $x>0$. Hàm $t\\mapsto e^t+\\ln t$ tăng nghiêm ngặt trên $(0,+\\infty)$ nên phương trình đầu cho $x^3+xy^2=y^6+y^4$. Với $y$ cố định, vế trái tăng theo $x$ và $x=y^2$ là nghiệm. Khi thay vào phương trình còn lại, hai hiệu $y+2-\\sqrt{9y-2}$ và $y+1-\\sqrt[3]{7y^2+2y-5}$ đều có dấu của $(y-2)(y-3)$. Thật vậy, hiệu các bình phương tương ứng là $(y-2)(y-3)$, còn hiệu các lập phương là $(y+1)(y-2)(y-3)$. Tổng hai hiệu chỉ bằng $0$ tại $y=2$ hoặc $y=3$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "3a",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đổi cơ số bằng phân tích thừa số nguyên tố",
+        "prompt": "Cho $a=\\log_2 3$, $b=\\log_3 5$ và $c=\\log_7 2$. Tính $\\log_{280}441$ theo $a,b,c$.",
+        "answer": "$\\frac{2ac+2}{3c+abc+1}$.",
+        "solution": "Do $441=3^2\\cdot7^2$ và $280=2^3\\cdot5\\cdot7$, nên $\\log_2 441=2a+2/c$ và $\\log_2 280=3+ab+1/c$. Chia hai kết quả rồi nhân cả tử và mẫu với $c$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "3b",
+        "type": "tf",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm xác suất qua biến cố đối trên hai kho",
+        "prompt": "Kho thứ nhất có 8 máy điều hòa tốt và 4 máy hỏng. Kho thứ hai có 9 máy tốt và 6 máy hỏng. Từ mỗi kho chọn đều một cặp máy. Xét các nhận định về số máy tốt trong bốn máy lấy được.",
+        "answer": "TFTF",
+        "solution": "Không gian mẫu có $\\binom{12}2\\binom{15}2=6930$ kết quả. Không có máy tốt có $\\binom42\\binom62=90$ kết quả. Đúng một máy tốt có $(8\\cdot4)\\binom62+\\binom42(9\\cdot6)=804$ kết quả. Do đó xác suất có ít nhất hai máy tốt là $1-(90+804)/6930=1006/1155$.",
+        "options": [
+          "Có $6930$ cách chọn bốn máy theo yêu cầu.",
+          "Có $180$ cách lấy toàn máy hỏng.",
+          "Có $804$ cách lấy đúng một máy tốt.",
+          "Xác suất có ít nhất hai máy tốt bằng $149/1155$."
+        ],
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Dùng hai đường chéo hình thoi để tính thể tích và góc",
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình thoi cạnh $a$, tâm $O$, $\\angle BAD=120^\\circ$, $SO\\perp(ABCD)$ và $SB=3a$. Lấy $M\\in BC$ sao cho $BM=2BC/3$ và $N\\in SA$ sao cho $SN=SA/3$. Tính thể tích $S.MND$ và cosin góc giữa $MN$ với $(SBD)$.",
+        "answer": "$V=\\frac{a^3\\sqrt{11}}{24}$ và $\\cos\\varphi=\\frac{\\sqrt{15}}4$.",
+        "solution": "Vì $BD=a\\sqrt3$ nên $SO=h=a\\sqrt{33}/2$. Dùng các trục theo $AC,BD,OS$ với gốc $O$, ta có $A=(-a/2,0,0)$, $D=(0,a\\sqrt3/2,0)$, $M=(a/3,-a\\sqrt3/6,0)$, $N=(-a/6,0,2h/3)$. Diện tích $AMD$ là $a^2\\sqrt3/4$. Tỉ lệ $SN/SA=1/3$ cho $V_{SMND}=V_{SMAD}/3=a^3\\sqrt{11}/24$. Mặt phẳng $(SBD)$ có phương trình $x=0$. Từ tọa độ $MN$ có $MN=2a$ và thành phần vuông góc với mặt phẳng có độ dài $a/2$, nên $\\sin\\varphi=1/4$ và $\\cos\\varphi=\\sqrt{15}/4$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "sa",
+        "lesson": "g12/max-min-values",
+        "skill": "Chặn mẫu số bằng tổng hai biến",
+        "prompt": "Với $1\\le a,b,c\\le4$, tìm giá trị nhỏ nhất của $\\dfrac{(a+b)^2}{c^2+4(ab+bc+ca)}$.",
+        "answer": "1/13",
+        "solution": "Đặt $s=a+b\\ge2$. Ta có $4ab\\le s^2$ và $c^2+4cs\\le16+16s$. Phân thức ít nhất bằng $1/(1+16/s+16/s^2)$, hàm này tăng với $s>0$. Thay $s=2$ cho $1/13$. Bộ $a=b=1,c=4$ đạt dấu bằng.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "ndhsgt",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 75,
+    "slug": "de-hoc-sinh-gioi-toan-12-nam-dinh-tu-luan-2017-2018",
+    "tieu_de": "Đề học sinh giỏi Toán 12 · Nam Định · Tự luận 2017–2018",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "nguon": "Đề chính thức trong tuyển tập 118 đề Toán 12, trang PDF 547. Biên tập các ý 1.1, 1.2 và 5 sang dạng luyện tập. Công thức được đối chiếu với bản đề và lời giải được kiểm tra độc lập.",
+    "questions": [
+      {
+        "sourceNumber": "1.1",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Rút gọn phương trình lượng giác có mẫu",
+        "prompt": "Tìm nghiệm của $\\sin(x+\\frac{21\\pi}{4})=\\frac{\\sin4x}{2\\sqrt2(\\sin x-\\cos x)}$, với $k\\in\\mathbb Z$ trong các phương án.",
+        "answer": "A",
+        "solution": "Đặt $s=\\sin x,c=\\cos x$, điều kiện $s\\ne c$. Phương trình rút về $(s+c)(1-2sc)=0$. Nhánh $2sc=1$ cho $(s-c)^2=0$ nên bị loại. Nhánh $s+c=0$ cho nghiệm $x=-\\pi/4+k\\pi$.",
+        "options": [
+          "$x=-\\pi/4+k\\pi$",
+          "$x=\\pi/4+k\\pi$",
+          "$x=k\\pi$",
+          "$x=\\pi/2+k\\pi$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "1.2",
+        "type": "tf",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Tính xác suất đuôi của phân phối nhị thức",
+        "prompt": "Thí sinh đoán ngẫu nhiên và độc lập ở 10 câu, mỗi câu có bốn lựa chọn và đúng một đáp án. Đúng được 1 điểm, sai được 0 điểm. Gọi $X$ là tổng điểm. Xét các nhận định.",
+        "answer": "TFTF",
+        "solution": "$X$ có phân phối nhị thức với $10$ phép thử, xác suất đúng $1/4$. Số chuỗi cho đúng $k$ câu là $\\binom{10}k3^{10-k}$. Với $k=7,8,9,10$, tổng số chuỗi thuận lợi là $3240+405+30+1=3676$. Chia $4^{10}$ cho xác suất $919/262144$.",
+        "options": [
+          "$X$ có thể nhận giá trị $10$.",
+          "Mỗi câu có xác suất trả lời đúng là $1/3$.",
+          "Có $3240$ chuỗi đáp án cho đúng $7$ câu.",
+          "$\\Pr(X\\ge7)=3676/4^9$."
+        ],
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dùng phép chia đa thức để tìm đường qua hai điểm cực trị",
+        "prompt": "Cho $y=x^3-3x^2+mx+1$ và $I(5;6)$. Tìm $m$ để đồ thị có hai điểm cực trị và khoảng cách từ $I$ đến đường đi qua hai điểm đó bằng $3\\sqrt5$.",
+        "answer": "$m=0$ hoặc $m=90/59$.",
+        "solution": "Đạo hàm có hai nghiệm phân biệt khi $m<3$. Tại mỗi nghiệm của đạo hàm, thay $x^2=2x-m/3$ vào hàm số cho $y=(2m/3-2)x+1+m/3$. Đặt $t=3-m>0$. Công thức khoảng cách cho $(11t+12)^2=45(4t^2+9)$ sau khi bình phương, tương đương $59t^2-264t+261=0$. Hai nghiệm dương là $3$ và $87/59$, cho các giá trị $m$ cần tìm.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Khử căn và phân tích đa thức sau khi bình phương",
+        "prompt": "Giải hệ $\\begin{cases}\\sqrt{x+1}(x+5)-3(x-y+1)-\\sqrt y(y+4)=0,\\\\3\\sqrt{x^2+y-7}+\\sqrt{y-2}=\\sqrt{11x^2+6y-51}.\\end{cases}$",
+        "answer": "$(x,y)=(7-2\\sqrt5,8-2\\sqrt5)$ hoặc $(7+2\\sqrt5,8+2\\sqrt5)$.",
+        "solution": "Đặt $t=\\sqrt{x+1}, u=\\sqrt y$. Phương trình đầu cho $(t-u)[(t-1)^2+(u-1)^2+(t-1)(u-1)+1]=0$. Ngoặc vuông dương, nên $y=x+1$. Điều kiện của phương trình còn lại cho $x\\ge2$. Bình phương rồi chuyển vế được $3\\sqrt{(x^2+x-6)(x-1)}=x^2-2x+5$. Hai vế không âm trên miền này, nên lần bình phương tiếp theo tương đương $p(x)=0$. Phân tích $p(x)=(x^2+x-1)(x^2-14x+29)$. Khi $x\\ge2$, thừa số đầu dương. Thừa số sau cho $x=7\\pm2\\sqrt5$, cả hai đều lớn hơn $2$. Tính $y=x+1$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Dùng khoảng cách đến mặt phẳng để suy ra chiều cao",
+        "prompt": "Cho hình chóp $S.ABCD$ đáy vuông cạnh $2a$, tam giác $SAB$ cân tại $S$ và $(SAB)\\perp(ABCD)$. Gọi $H,E$ lần lượt là trung điểm $AB,BC$ và $G$ là trọng tâm tam giác $SCD$. Biết $d(H,(SED))=3a\\sqrt2/4$. Tính thể tích $G.AHED$.",
+        "answer": "$\\frac{5\\sqrt3}{18}a^3$.",
+        "solution": "Lấy $H$ làm gốc, $A=(-a,0,0)$, $E=(a,a,0)$, $D=(-a,2a,0)$ và $S=(0,0,h)$ với $h>0$. Pháp tuyến của $(SED)$ có thể chọn $(h,2h,3a)$, nên $d(H,(SED))=3ah/\\sqrt{5h^2+9a^2}$. Suy ra $h=a\\sqrt3$. Điểm $G$ có độ cao $h/3$. Diện tích tứ giác $AHED$ bằng $5a^2/2$ qua công thức tọa độ. Thể tích là $\\frac13\\cdot(h/3)\\cdot(5a^2/2)$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "sa",
+        "lesson": "g12/max-min-values",
+        "skill": "Đưa hai biến về tích rồi chặn biểu thức hữu tỉ",
+        "prompt": "Cho $x,y>0$ thỏa $(1+x/y+1/y)(1+y/x-1/x)=3$. Tìm giá trị lớn nhất của $\\sqrt{7-3xy}+\\frac{3x^2+2x-1}{2(x^2+1)}+\\frac{3y^2+2y-1}{2(y^2+1)}$.",
+        "answer": "4",
+        "solution": "Điều kiện cho $x^2-xy+y^2=1$. Đặt $t=xy\\in(0,1]$ và $s=x+y=\\sqrt{1+3t}$. Tổng hai phân thức bằng $(3t^2+t+s(1+t))/(t^2+t+2)$. Hiệu giữa $1+t$ và tổng đó có tử số $(1+t)(2-s)-t^2(1-t)$. Do $2-s=3(1-t)/(2+s)\\ge3(1-t)/4$ và $3(1+t)/4\\ge t^2$ trên $[0,1]$, hiệu không âm. Vậy biểu thức không vượt quá $\\sqrt{7-3t}+1+t$. Hàm này tăng trên $[0,1]$ và bằng $4$ tại $t=1$, ứng với $x=y=1$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "ndmtbk",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "slug": "hsg-toan-12-nam-dinh-ma-122-cau-11-19",
+    "tieu_de": "Phiếu Toán 12 · Nam Định mã 122 · Câu 11–19",
+    "nguon": "Trích mã 122 năm học 2017–2018, trang PDF 544 trong tuyển tập 118 đề. Câu 11 bổ sung cách xác định bán kính nhỏ nhất, câu 13 và 19 chuyển dạng. Hình hàm mũ ở câu 19 cắt từ bản đề.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "11",
+        "type": "tl",
+        "lesson": "g12/sphere-equation",
+        "skill": "Xác định mặt cầu chứa quỹ tích trực tâm",
+        "prompt": "Trong hệ $Oxyz$, cho $A(3;1;0),B(1;3;0)$ và $C$ di động trên trục $Oz$. Trực tâm $H$ của $ABC$ nằm trên một đường tròn cố định trong mặt phẳng $x=y$. Tính bán kính đường tròn, cũng là bán kính nhỏ nhất của một mặt cầu chứa quỹ tích.",
+        "answer": "$R=\\sqrt2/4$.",
+        "solution": "Viết $C=(0,0,c)$ và $H=(t,t,z)$ vì $CH\\perp AB$. Mặt phẳng $(ABC)$ và đường cao từ $A$ cho $2z=c(2-t)$ và $4t-cz=6$. Khử $c$ không cần chia cho $c$, được $z^2=(4t-6)(1-t/2)$. Suy ra $2(t-7/4)^2+z^2=1/8$. Do hai tọa độ ngang của $H$ cùng bằng $t$, đây là đường tròn tâm $(7/4,7/4,0)$ và bán kính $\\sqrt2/4$. Quỹ tích có nhiều hơn hai điểm vì khi $c=0$ có $t=3/2,z=0$, còn $c=\\pm2$ cho $t=5/3,z=\\pm1/3$, nên một mặt cầu chứa quỹ tích có bán kính không nhỏ hơn bán kính đường tròn này.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "12",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tìm tham số để hai tiếp tuyến song song",
+        "prompt": "Cho $(C):y=(2x+1)/(x+1)$. Giá trị nào của $m$ để $y=-x+m$ cắt $(C)$ tại hai điểm phân biệt mà hai tiếp tuyến tại đó song song?",
+        "answer": "A",
+        "solution": "Đặt $u=x+1$. Hai giao điểm tương ứng với hai nghiệm của $u^2+(1-m)u-1=0$. Hệ số góc là $1/u^2$. Hai giá trị này bằng nhau ở hai điểm phân biệt khi $u_1=-u_2$, tức $m=1$. Khi đó hai nghiệm là $\\pm1$.",
+        "options": [
+          "$m=1$",
+          "$m=0$",
+          "$m=-3$",
+          "$m=3$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "13",
+        "type": "sa",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đếm tham số để hai điểm cực trị khác dấu",
+        "prompt": "Có bao nhiêu số nguyên dương $m<10$ để $y=x^3-mx+m-1$ có hai điểm cực trị ở hai phía của $Ox$?",
+        "answer": "8",
+        "solution": "Với $m>0$, đạo hàm bằng $0$ tại $x=\\pm\\sqrt{m/3}$. Hai tung độ có tích $(m-1)^2-4m^3/27$. Điều kiện tích âm tương đương $4m^3-27(m-1)^2=(m-3)^2(4m-3)>0$. Trong $1,\\ldots,9$ chỉ loại $m=3$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "14",
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Kiểm tra tiệm cận trên miền xác định bị chặn",
+        "prompt": "Đồ thị hàm số $y=\\sqrt{9-x^2}/(x^2-3x-4)$ có tổng cộng bao nhiêu tiệm cận đứng và ngang?",
+        "answer": "C",
+        "solution": "Miền xác định nằm trong $[-3;3]$, nên không có tiệm cận ngang. Mẫu bằng $(x-4)(x+1)$. Chỉ $x=-1$ nằm trong miền xét và tại đó tử khác $0$, nên có đúng một tiệm cận đứng.",
+        "options": [
+          "2",
+          "3",
+          "1",
+          "4"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "15",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Xét đơn điệu của hàm phân thức hợp",
+        "prompt": "Có bao nhiêu số nguyên dương $m$ để $y=(\\cot x-5)/(\\cot x-m)$ nghịch biến nghiêm ngặt trên $(\\pi/4;\\pi/2)$?",
+        "answer": "B",
+        "solution": "Đặt $t=\\cot x$, giảm nghiêm ngặt từ $1$ về $0$. Với $m$ nguyên dương, $t-m$ luôn khác $0$. Đạo hàm của $(t-5)/(t-m)$ theo $t$ là $(5-m)/(t-m)^2$, nên hàm theo $x$ nghịch biến khi $m<5$. Có bốn giá trị $1,2,3,4$.",
+        "options": [
+          "5",
+          "4",
+          "2",
+          "3"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "16",
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Đếm đỉnh, cạnh và mặt của khối tám mặt đều",
+        "prompt": "Tổng số đỉnh, số cạnh và số mặt của khối tám mặt đều bằng bao nhiêu?",
+        "answer": "D",
+        "solution": "Khối tám mặt đều có $8$ mặt tam giác, mỗi cạnh chung cho hai mặt, nên có $12$ cạnh. Công thức Euler cho $V=2+12-8=6$. Tổng là $26$.",
+        "options": [
+          "32",
+          "24",
+          "12",
+          "26"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "17",
+        "type": "mc",
+        "lesson": "g12/plane-equation",
+        "skill": "Tìm pháp tuyến vuông góc với hai vectơ",
+        "prompt": "Cho $A(0;1;0),B(2;0;1)$ và $(Q):x-y-1=0$. Mặt phẳng qua $A,B$ và vuông góc $(Q)$ có phương trình nào?",
+        "answer": "A",
+        "solution": "Pháp tuyến cần vuông góc với $\\overrightarrow{AB}=(2,-1,1)$ và pháp tuyến $(1,-1,0)$ của $(Q)$. Vectơ $(1,1,-1)$ thỏa mãn. Mặt phẳng đi qua $A$ có phương trình $x+y-z-1=0$.",
+        "options": [
+          "$x+y-z-1=0$",
+          "$x-2y-6z+2=0$",
+          "$2x+2y-5z-2=0$",
+          "$x+y-3z-1=0$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "18",
+        "type": "mc",
+        "lesson": "g12/max-min-values",
+        "skill": "Tối thiểu hóa khoảng cách bằng bất đẳng thức AM–GM",
+        "prompt": "Điểm $M$ thuộc đồ thị $y=(x-2)/(x-1)$ với $x<1$. Khoảng cách nhỏ nhất từ $M$ đến $y=x-5$ là bao nhiêu?",
+        "answer": "B",
+        "solution": "Đặt $t=1-x>0$ thì $y=1+1/t$. Khoảng cách bằng $(5+t+1/t)/\\sqrt2$, đạt nhỏ nhất bằng $7/\\sqrt2$ tại $t=1$.",
+        "options": [
+          "$\\sqrt2$",
+          "$7\\sqrt2/2$",
+          "$3\\sqrt2/2$",
+          "$2\\sqrt2$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "19",
+        "type": "tf",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đọc thứ tự các cơ số từ hình vẽ",
+        "prompt": "Cho các đồ thị $y=a^x,y=b^x,y=c^x$ như hình. Xét các nhận định về ba cơ số.\n\n![Ba đồ thị hàm mũ đi qua điểm (0;1) và mang nhãn a, b, c](/assets/img/dropbox/nam-dinh-122-2018-ham-mu.png)",
+        "answer": "TFTF",
+        "solution": "Đường $y=a^x$ giảm nên $0<a<1$. Hai đường còn lại tăng nên $b,c>1$. Tại $x=1$, đường mang nhãn $c$ có tung độ lớn hơn đường mang nhãn $b$, do đó $1<b<c$. Mọi đồ thị đều đi qua $(0,1)$.",
+        "options": [
+          "$0<a<1$.",
+          "$c<b$.",
+          "$a<b<c$.",
+          "Các đồ thị cùng đi qua $(1;0)$."
+        ],
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ]
+      }
+    ]
   }
 ]
