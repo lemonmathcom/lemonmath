@@ -13229,5 +13229,121 @@
         ]
       }
     ]
+  },
+  {
+    "ma": "ndhsgv",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 75,
+    "slug": "de-hoc-sinh-gioi-toan-12-nam-dinh-tu-luan-2018-2019",
+    "tieu_de": "Đề học sinh giỏi Toán 12 · Nam Định · Tự luận 2018–2019",
+    "nguon": "Đề chính thức, trang PDF 240 trong tuyển tập 118 đề Toán 12. Biên tập ý 1, 2.1 và 2.2 sang ba dạng luyện tập. Công thức và đáp án được kiểm tra bằng lời giải độc lập.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dùng tọa độ trọng tâm và kiểm tra tam giác không suy biến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $(C):y=(x+3)/(x+2)$ và $O=(0;0)$. Đường thẳng $y=2x+3m$ cắt $(C)$ tại $A,B$. Chọn các giá trị của $m$ để $OAB$ là tam giác có trọng tâm thuộc $2x-y+m^3=0$.",
+        "answer": "C",
+        "solution": "Đặt $u=x+2$ thì phương trình giao điểm là $2u^2+(3m-5)u-1=0$, luôn có hai nghiệm phân biệt khác $0$. Trọng tâm thỏa $y_G=2x_G+2m$, nên $m^3-2m=0$. Loại $m=0$ vì khi ấy đường thẳng $AB$ đi qua $O$. Hai giá trị còn lại đều cho tam giác không suy biến.",
+        "options": [
+          "$m=0$",
+          "$m=0$ hoặc $m=\\pm\\sqrt2$",
+          "$m=\\pm\\sqrt2$",
+          "$m=\\pm2$"
+        ]
+      },
+      {
+        "sourceNumber": "2.1",
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm phần bù với ràng buộc chữ số đầu",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Có bao nhiêu số tự nhiên gồm bốn chữ số mà không chữ số nào xuất hiện đúng ba lần?",
+        "answer": "8676",
+        "solution": "Có $9000$ số bốn chữ số. Với chữ số lặp ba lần là $0$, chữ số khác $0$ phải đứng đầu, cho $9$ số. Nếu chữ số lặp khác $0$ và chữ số còn lại là $0$, có $9\\cdot3$ số. Nếu cả hai đều khác $0$, có $9\\cdot8\\cdot4$ số. Lấy $9000-(9+27+288)=8676$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2.2",
+        "type": "tf",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Xét miền xác định và đối xứng của tích logarit",
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Xét phương trình $2^{\\log_{5-x}3}=x$. Đánh giá các nhận định.",
+        "answer": "TFTF",
+        "solution": "Điều kiện là $0<x<5$ và $x\\ne4$. Lấy logarit rồi nhân với $\\ln(5-x)$ được $\\ln x\\,\\ln(5-x)=\\ln2\\ln3>0$, nên $1<x<4$. Hàm tích đối xứng qua $x=5/2$ và đạo hàm có dấu của $(5-x)\\ln(5-x)-x\\ln x$. Vì $t\\ln t$ tăng khi $t>1$, hàm tích tăng trên $(1,5/2)$ và giảm trên $(5/2,4)$. Hai nghiệm $2,3$ là toàn bộ nghiệm.",
+        "options": [
+          "$x=2$ là nghiệm.",
+          "$x=1$ là nghiệm.",
+          "$x=3$ là nghiệm.",
+          "Phương trình có ba nghiệm."
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "So sánh dấu của logarit và hiệu căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải hệ $\\begin{cases}x+\\frac1x=2+\\frac{y^2}{x},\\\\\\ln(2x-3)+\\sqrt{8x^2-20x+12}=\\ln y+2y.\\end{cases}$",
+        "answer": "$(x,y)=(2,1)$.",
+        "solution": "Điều kiện cho $x>3/2$, $y>0$. Phương trình đầu cho $y=x-1$. Đặt $u=2x-3>0$, $v=x-1>0$. Hệ còn lại tương đương $\\ln(u/v)+2v(\\sqrt{u/v}-1)=0$. Hai hạng tử cùng dấu theo $u/v-1$, nên chỉ có $u=v$, tức $x=2$, $y=1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4a",
+        "type": "tl",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Tính thể tích tứ diện và kiểm tra tích vô hướng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho hình chóp $S.ABCD$ với $SA\\perp(ABCD)$, đáy là hình thang vuông tại $A,B$, $AD=3BC=3a$, $AB=a$, $SA=a\\sqrt3$. Gọi $M$ là trung điểm $SD$ và $I$ nằm trên $AD$ sao cho $AD=3AI$. Tính thể tích tứ diện $CDIM$ và góc giữa $AM$ với $SC$.",
+        "answer": "$V_{CDIM}=\\sqrt3a^3/6$ và góc bằng $90^\\circ$.",
+        "solution": "Chọn gốc $A$, ba trục theo $AB,AD,AS$, lấy $a$ làm đơn vị. Khi đó $B=(1,0,0)$, $C=(1,1,0)$, $D=(0,3,0)$, $S=(0,0,\\sqrt3)$, $M=(0,3/2,\\sqrt3/2)$ và $I=(0,1,0)$. Tam giác $CDI$ có đáy $DI=2a$ và đường cao $a$, nên diện tích là $a^2$. Chiều cao từ $M$ đến đáy là $a\\sqrt3/2$. Tích vô hướng của $(0,3/2,\\sqrt3/2)$ với $(1,1,-\\sqrt3)$ bằng $0$, nên hai đường vuông góc.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4b",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tìm đường tròn giao tuyến và chiều cao của hình nón",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho hình chóp $S.ABCD$ với $SA\\perp(ABCD)$, đáy là hình thang vuông tại $A,B$, $AD=3BC=3a$, $AB=a$, $SA=a\\sqrt3$. Gọi $M$ là trung điểm $SD$ và $I$ nằm trên $AD$ sao cho $AD=3AI$. Gọi $E,F$ là hình chiếu vuông góc của $A$ lên $SB,SC$ và $H=SI\\cap AM$. Tính thể tích khối nón tròn xoay có đáy là đường tròn ngoại tiếp $EFH$ và đỉnh thuộc $(ABCD)$.",
+        "answer": "$V=\\pi\\sqrt5a^3/50$.",
+        "solution": "Chọn gốc $A$, ba trục theo $AB,AD,AS$, lấy $a$ làm đơn vị. Khi đó $B=(1,0,0)$, $C=(1,1,0)$, $D=(0,3,0)$, $S=(0,0,\\sqrt3)$, $M=(0,3/2,\\sqrt3/2)$ và $I=(0,1,0)$. Từ công thức hình chiếu và giao điểm có $E=(3/4,0,\\sqrt3/4)$, $F=(3/5,3/5,2\\sqrt3/5)$, $H=(0,3/4,\\sqrt3/4)$. Cả ba thuộc mặt cầu đường kính $AS$, vì $AE,AF,AH$ lần lượt vuông góc $SE,SF,SH$. Mặt phẳng chứa họ là $x+y-\\sqrt3z=0$. Tâm mặt cầu $J=(0,0,\\sqrt3/2)$ cách mặt phẳng này $3/(2\\sqrt5)$ trong đơn vị $a$. Đường tròn có bán kính bình phương $3/4-9/20=3/10$. Tâm đường tròn là hình chiếu của $J$ lên mặt phẳng, có tọa độ $z=\\sqrt3/5$. Đường vuông góc qua tâm cắt $z=0$ sau một đoạn dài $\\sqrt5/5$. Do đó thể tích là $\\frac13\\pi(3a^2/10)(a\\sqrt5/5)$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tl",
+        "lesson": "g12/max-min-values",
+        "skill": "Chặn tổng biến bằng phương trình đối xứng rồi tối ưu một biến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $x,y,z>0$ thỏa $5(x^3+y^3+z^3)=(x+y+z)(xy+yz+zx)+15xyz$. Tìm giá trị lớn nhất của $\\sqrt{2(x+y+z)}-(y^2+z^2)$.",
+        "answer": "$3/2$, đạt tại $(x,y,z)=(1,1/2,1/2)$.",
+        "solution": "Đặt $s=x+y+z$, $t=y+z$, $w=y^2+z^2$. Dùng $yz=(t^2-w)/2$, điều kiện sau khi khai triển và chia $s>0$ là $5s^2-16st+8t^2+8w=0$. Vậy $s\\le(8t+2\\sqrt{6t^2-10w})/5\\le2\\sqrt{2w}$ vì $t^2\\le2w$. Đặt $u=(2w)^{1/4}$. Biểu thức cần tìm không vượt $2u-u^4/2$, đạt cực đại $3/2$ tại $u=1$ vì đạo hàm bằng $2-2u^3$. Thế $(1,1/2,1/2)$ cho đúng giả thiết và đạt cận.",
+        "options": []
+      }
+    ]
   }
 ]
