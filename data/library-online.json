@@ -8868,5 +8868,81 @@
         "solution": "Còn $8-5=3$ bạn thỏ đang trốn. Trang kế tiếp cho thấy bạn nhỏ tìm được đúng 3 bạn còn lại."
       }
     ]
+  },
+  {
+    "ma": "mseven",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "cong-tru-trong-pham-vi-7-qua-tranh",
+    "tieu_de": "Phiếu Toán 1 · Cộng, trừ trong phạm vi 7 qua tranh",
+    "nguon": "Biên tập từ My Seven Book của Jane Belk Moncure, Scholastic. Đã đối chiếu các trang PDF 11–12, 20–22 và 25–26. Bài đếm toa tàu được chuyển thành câu đúng sai. Các đáp án được kiểm tra bằng phép đếm và phép tính.",
+    "sourcePath": "Tiểu học/Book 07.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Tìm số con còn trên khúc gỗ",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 11–12",
+        "prompt": "Ban đầu có 7 con ếch trên khúc gỗ. Khi bạn nhỏ vỗ tay, 2 con nhảy xuống nước. Viết phép tính để tìm số ếch còn trên khúc gỗ.\n\n![Năm con ếch trên gỗ và hai con ở mép nước](/assets/img/dropbox/book07-ech.png)",
+        "options": [],
+        "answer": "Còn 5 con ếch trên khúc gỗ.",
+        "solution": "Lấy 7 trừ đi 2, được $7-2=5$. Đếm các con trên khúc gỗ cũng được 5."
+      },
+      {
+        "type": "tf",
+        "lesson": "g1/addition-within-10",
+        "skill": "Phân biệt số toa và tổng số toa với đầu máy",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "TH"
+        ],
+        "sourceNumber": "trang 20–22",
+        "prompt": "Quan sát đoàn tàu đồ chơi và xét các nhận định sau.\n\n![Đoàn tàu với đầu máy xanh và các toa nối phía sau](/assets/img/dropbox/book07-tau.png)",
+        "options": [
+          "Đoàn tàu có 1 đầu máy.",
+          "Đầu máy kéo 6 toa.",
+          "Tính cả đầu máy thì đoàn tàu có 8 phần.",
+          "Nếu tách đầu máy ra thì còn 8 toa."
+        ],
+        "answer": "TFTF",
+        "solution": "Đầu máy ở đầu đoàn tàu. Có 7 toa nối phía sau. Tính thêm 1 đầu máy thì được $7+1=8$ phần."
+      },
+      {
+        "type": "mc",
+        "lesson": "g1/addition-within-10",
+        "skill": "Đổi số đồng xu ra số món mua được",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 25",
+        "prompt": "Một chiếc kẹo mút giá đúng 1 đồng xu. Bạn nhỏ có 7 đồng xu. Nếu tiêu hết số xu này, bạn mua được bao nhiêu chiếc kẹo mút?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "answer": "B",
+        "solution": "Mỗi đồng xu đổi được 1 chiếc kẹo. Có 7 đồng xu thì mua được 7 chiếc."
+      },
+      {
+        "type": "sa",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Cộng hai nhóm rồi trừ số đã ăn",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 26",
+        "prompt": "Bạn nhỏ mua 3 chiếc kẹo vị anh đào và 4 chiếc vị nho. Bạn ăn 2 chiếc. Hỏi còn bao nhiêu chiếc kẹo?\n\n![Những chiếc kẹo mút còn lại trên bàn](/assets/img/dropbox/book07-keo-mut.png)",
+        "options": [],
+        "answer": "5",
+        "solution": "Ban đầu có $3+4=7$ chiếc. Sau khi ăn 2 chiếc, còn $7-2=5$ chiếc."
+      }
+    ]
   }
 ]
