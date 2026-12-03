@@ -89,13 +89,13 @@ module.exports = function ({ int, pick, f, numeric }) {
     const a = int(r, 3, 10), b = a + int(r, 2, 7);
     if (combined) {
       return numeric('Dùng thứ tự cạnh để giới hạn các giá trị nguyên của góc',
-        `Một tam giác $ABC$ có $AB<AC<BC$ và $\\widehat A=\\widehat B+${b}^\\circ$. Có bao nhiêu giá trị nguyên theo độ của $\\widehat B$ có thể xảy ra?`,
+        `Một tam giác $ABC$ có $AB\\lt AC\\lt BC$ và $\\widehat A=\\widehat B+${b}^\\circ$. Có bao nhiêu giá trị nguyên theo độ của $\\widehat B$ có thể xảy ra?`,
         Math.ceil((180 - b) / 2) - 1 - Math.floor((180 - b) / 3),
         `Từ thứ tự các cạnh đối diện, $\\widehat C<\\widehat B<\\widehat A$. Gọi số đo $\\widehat B$ là $x$ độ, thì $\\widehat C=(180-2x-${b})^\\circ$. Điều kiện $0<180-2x-${b}<x$ tương đương $${f(180 - b, 3)}<x<${f(180 - b, 2)}$. Các số nguyên từ $${Math.floor((180 - b) / 3) + 1}$ đến $${Math.ceil((180 - b) / 2) - 1}$ đều cho ba góc dương có tổng $180^\\circ$ và đúng thứ tự, nên có $${Math.ceil((180 - b) / 2) - 1 - Math.floor((180 - b) / 3)}$ giá trị.`);
     }
     const small = 60 - a - b, middle = 60 + a, large = 60 + b;
     return numeric('Ghép số đo các góc với thứ tự của các cạnh đối diện',
-      `Một tam giác $ABC$ có $AB<AC<BC$. Ba góc của tam giác đo được $${large}^\\circ$, $${small}^\\circ$, $${middle}^\\circ$ theo thứ tự bất kỳ. Góc đối diện cạnh $BC$ hơn góc đối diện cạnh $AC$ bao nhiêu độ?`,
+      `Một tam giác $ABC$ có $AB\\lt AC\\lt BC$. Ba góc của tam giác đo được $${large}^\\circ$, $${small}^\\circ$, $${middle}^\\circ$ theo thứ tự bất kỳ. Góc đối diện cạnh $BC$ hơn góc đối diện cạnh $AC$ bao nhiêu độ?`,
       b - a,
       `Cạnh $BC$ dài nhất nên góc đối diện là góc lớn nhất $${large}^\\circ$. Cạnh $AC$ dài hơn $AB$ và ngắn hơn $BC$, nên góc đối diện đo $${middle}^\\circ$. Hiệu bằng $${large}-${middle}=${b - a}$ độ.`,
       [large - small, middle - small, a]);
