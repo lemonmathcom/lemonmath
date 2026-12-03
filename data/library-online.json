@@ -10109,5 +10109,121 @@
         "solution": "Có 2 con cú trên cành và 4 con trong hốc. Tổng cộng $2+4=6$ con và trong hốc nhiều hơn trên cành $4-2=2$ con."
       }
     ]
+  },
+  {
+    "ma": "cbhsgm",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "tuyen-chon-hoc-sinh-gioi-toan-12-cao-bang-2018-2019",
+    "tieu_de": "Tuyển câu từ đề học sinh giỏi Toán 12 cấp huyện Cao Bằng 2018–2019",
+    "nguon": "Đối chiếu đề gốc ở trang PDF 406 và hướng dẫn chấm ở 407–410 của tuyển tập 118 đề học sinh giỏi Toán 12. Thời lượng 180 phút theo đề gốc. Câu 1b và 2a chuyển dạng luyện tập. Câu 4 và 6 có bài tương ứng trong Ngân hàng nên không nhập lại.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tìm tiếp tuyến từ hệ số góc",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1a",
+        "prompt": "Cho đồ thị của $f(x)=x^3-3x^2+4$. Tiếp tuyến nào song song với $y=-3x+1$?",
+        "options": [
+          "$y=-3x+1$",
+          "$y=-3x+5$",
+          "$y=3x-1$",
+          "$y=-3x+2$"
+        ],
+        "answer": "B",
+        "solution": "Giải $f^{\\prime}(x)=3x^2-6x=-3$ được $(x-1)^2=0$. Tại $x=1$ thì $f(1)=2$, nên tiếp tuyến là $y-2=-3(x-1)$, tức $y=-3x+5$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tìm điểm tạo góc vuông bằng tích vô hướng",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "1b",
+        "prompt": "Cho đồ thị của $f(x)=x^3-3x^2+4$. Gọi $A,B$ lần lượt là điểm cực đại và cực tiểu. Xét các nhận định về những điểm $M$ trên parabol $y=x^2$ sao cho tam giác $AMB$ vuông tại $M$.",
+        "options": [
+          "$A=(0;4)$.",
+          "$B=(2;4)$.",
+          "$M=(-1;1)$ thỏa đề.",
+          "Có đúng 3 điểm $M$ thỏa đề."
+        ],
+        "answer": "TFTT",
+        "solution": "Từ $f^{\\prime}(x)=3x(x-2)$ suy ra $A=(0;4)$ và $B=(2;0)$. Đặt $M=(t;t^2)$. Điều kiện $\\overrightarrow{AM}\\cdot\\overrightarrow{BM}=0$ cho $t(t+1)^2(t-2)=0$. Ba điểm tương ứng là $(0;0),(-1;1),(2;4)$ và đều khác $A,B$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Xác định miền logarit từ bất phương trình phân thức",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "2a",
+        "prompt": "Tập xác định của $y=\\ln\\left((2x-1)/(x+3)-3\\right)$ có dạng $(u;v)$. Tính $u+v$.",
+        "options": [],
+        "answer": "-13",
+        "solution": "Đối số phải dương, tức $(-x-10)/(x+3)>0$. Xét dấu quanh $-10$ và $-3$ cho tập xác định $(-10;-3)$. Do đó $u+v=-13$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đưa phương trình lượng giác về tích",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "2b",
+        "prompt": "Giải $\\sin2x+1=6\\sin x+\\cos2x$ trên $\\mathbb R$.",
+        "options": [],
+        "answer": "$x=k\\pi$, $k\\in\\mathbb Z$.",
+        "solution": "Dùng $\\sin2x=2\\sin x\\cos x$ và $1-\\cos2x=2\\sin^2x$, đưa về $2\\sin x(\\cos x+\\sin x-3)=0$. Vì $\\cos x+\\sin x\\le\\sqrt2<3$, chỉ còn $\\sin x=0$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm theo bộ môn được chọn hai lần",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "3",
+        "prompt": "Một nhóm gồm 8 nhà toán học nam, 5 nhà vật lý nữ và 3 nhà hóa học nữ. Chọn ngẫu nhiên 4 người. Tính xác suất nhóm được chọn vừa có nữ vừa đủ ba bộ môn.",
+        "options": [],
+        "answer": "$3/7$.",
+        "solution": "Khi đủ ba môn thì đã có nữ. Môn được đại diện hai lần có thể là Toán, Vật lý hoặc Hóa học, cho lần lượt $\\binom82\\cdot5\\cdot3=420$, $8\\binom52\\cdot3=240$ và $8\\cdot5\\binom32=120$ cách. Chia tổng $780$ cho $\\binom{16}{4}=1820$, được $3/7$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính đường cao hình chóp qua trọng tâm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5a",
+        "prompt": "Cho hình chóp $S.ABC$ có đáy $ABC$ vuông tại $B$, $AB=a\\sqrt3$, $\\angle ACB=60^\\circ$, $a>0$. Hình chiếu của $S$ trên đáy là trọng tâm $G$. Gọi $E$ là trung điểm $AC$ và biết $SE=a\\sqrt3$. Tính thể tích khối chóp.\n\n![Hình chóp S.ABC với hình chiếu G và các điểm phụ E, H, K](/assets/img/dropbox/cao-bang-2018-2019-hinh-chop.png)",
+        "options": [],
+        "answer": "$a^3\\sqrt{78}/18$.",
+        "solution": "Tam giác đáy có $BC=a$, $AC=2a$. Trung tuyến tới cạnh huyền có $BE=a$, nên $GE=a/3$. Trong tam giác vuông $SGE$, $SG=\\sqrt{3a^2-a^2/9}=a\\sqrt{26}/3$. Nhân với diện tích đáy $a^2\\sqrt3/2$ rồi chia 3 được kết quả."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính khoảng cách đến mặt phẳng qua thiết diện vuông góc",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5b",
+        "prompt": "Cho hình chóp $S.ABC$ có đáy $ABC$ vuông tại $B$, $AB=a\\sqrt3$, $\\angle ACB=60^\\circ$, $a>0$. Hình chiếu của $S$ trên đáy là trọng tâm $G$. Gọi $E$ là trung điểm $AC$ và biết $SE=a\\sqrt3$. Tính khoảng cách từ $C$ đến mặt phẳng $(SAB)$.\n\n![Hình chóp S.ABC với hình chiếu G và các điểm phụ E, H, K](/assets/img/dropbox/cao-bang-2018-2019-hinh-chop.png)",
+        "options": [],
+        "answer": "$a\\sqrt{78}/9$.",
+        "solution": "Qua $G$ kẻ đường song song $BC$ cắt $AB$ tại $K$. Khi đó $GK=BC/3=a/3$. Vì $AB$ vuông góc với $GK$ và $SG$, mặt phẳng $(SGK)$ vuông góc với $AB$. Hạ $GH\\perp SK$ trong tam giác vuông $SGK$. Khi đó $GH$ cũng vuông góc với $AB$, nên $GH=d(G,(SAB))$. Công thức đường cao cho $1/GH^2=1/SG^2+1/GK^2$, với $SG=a\\sqrt{26}/3$, suy ra $GH=a\\sqrt{78}/27$. Nếu $N$ là trung điểm $AB$, ta có $C,G,N$ thẳng hàng và $CN=3GN$, với $N\\in(SAB)$. Vậy $d(C,(SAB))=3GH$."
+      }
+    ]
   }
 ]
