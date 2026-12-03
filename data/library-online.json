@@ -296,7 +296,7 @@
           "$ 0 $."
         ],
         "answer": "D",
-        "solution": "Chọn D\nDo $ m ^ { 2 } +1>0 $ với mọi $ m $ nên $ \\left ( { m ^ { 2 } +1 } \\right )sinx-1=0 $$ \\Leftrightarrow sinx=\\frac { 1 } { m ^ { 2 } +1 }. $\nMặt khác, $ 0 < \\frac { 1 } { m ^ { 2 } +1 }\\le 1, \\forall m $.\nSuy ra, không có giá trị nào của $ m $ để phương trình $ \\left ( { m ^ { 2 } +1 } \\right )sinx-1=0 $ vô nghiệm."
+        "solution": "Chọn D\nDo $ m ^ { 2 } +1>0 $ với mọi $ m $ nên $ \\left ( { m ^ { 2 } +1 } \\right )sinx-1=0 \\Leftrightarrow sinx=\\frac { 1 } { m ^ { 2 } +1 }. $\nMặt khác, $ 0 < \\frac { 1 } { m ^ { 2 } +1 }\\le 1, \\forall m $.\nSuy ra, không có giá trị nào của $ m $ để phương trình $ \\left ( { m ^ { 2 } +1 } \\right )sinx-1=0 $ vô nghiệm."
       },
       {
         "type": "mc",
@@ -332,7 +332,7 @@
           "$ SM $."
         ],
         "answer": "B",
-        "solution": "Chọn B\n$ S $là điểm chung thứ nhất của mặt phẳng $ \\left ( { SAB } \\right ) $ và mặt phẳng $ \\left ( { SCD } \\right ) $\nVì $ AB\\cap CD=N $ nên $ \\begin{cases} N\\in AB \\\\ N\\in CD \\end{cases} $$ \\Rightarrow \\begin{cases} N\\in \\left ( { SAB } \\right ) \\\\ N\\in \\left ( { SCD } \\right ) \\end{cases} $ nên $ S $là điểm chung thứ hai của mặt phẳng $ \\left ( { SAB } \\right ) $ và mặt phẳng $ \\left ( { SCD } \\right ) $.\nVậy $ \\left ( { SAB } \\right )\\cap \\left ( { SCD } \\right )=SN $."
+        "solution": "Chọn B\n$ S $ là điểm chung thứ nhất của mặt phẳng $ \\left ( { SAB } \\right ) $ và mặt phẳng $ \\left ( { SCD } \\right ) $\nVì $ AB\\cap CD=N $ nên $ \\begin{cases} N\\in AB \\\\ N\\in CD \\end{cases} \\Rightarrow \\begin{cases} N\\in \\left ( { SAB } \\right ) \\\\ N\\in \\left ( { SCD } \\right ) \\end{cases} $ nên $ S $ là điểm chung thứ hai của mặt phẳng $ \\left ( { SAB } \\right ) $ và mặt phẳng $ \\left ( { SCD } \\right ) $.\nVậy $ \\left ( { SAB } \\right )\\cap \\left ( { SCD } \\right )=SN $."
       },
       {
         "type": "tf",
@@ -509,7 +509,7 @@
           "$ \\frac { a ^ { 3 } \\sqrt[] { 6 } } { 18 } $."
         ],
         "answer": "A",
-        "solution": "Chọn A\nTa có $ S_{ ABCD }  =a ^ { 2 }  $\nGọi $ O=AC\\cap BD $, vì $ ABCD $ là hình vuông cạnh $ a $ nên $ AC\\bot BD $, $ SA\\bot \\left ( { ABCD } \\right )\\Rightarrow SA\\bot BD $\n$ BD\\bot \\left ( { SAC } \\right ) $ nên góc giữa $ \\left ( { SBD } \\right ) $và $ \\left ( { ABCD } \\right ) $là $  \\widehat   { SOA }=60{}^\\circ  $\n$ OA=OB=OC=OD=\\frac { AC } { 2 }=\\frac { a\\sqrt[] { 2 } } { 2 } $.\nKhi đó $ SA=OA.tan \\widehat   { SOA }=\\frac { a\\sqrt[] { 6 } } { 2 } $.\nVậy $ V_{ S.ABCD }  =\\frac { 1 } { 3 }SA.S_{ ABCD }  = $$ \\frac { a ^ { 3 } \\sqrt[] { 6 } } { 6 } $"
+        "solution": "Chọn A\nTa có $ S_{ ABCD }  =a ^ { 2 }  $\nGọi $ O=AC\\cap BD $, vì $ ABCD $ là hình vuông cạnh $ a $ nên $ AC\\bot BD $, $ SA\\bot \\left ( { ABCD } \\right )\\Rightarrow SA\\bot BD $\n$ BD\\bot \\left ( { SAC } \\right ) $ nên góc giữa $ \\left ( { SBD } \\right ) $ và $ \\left ( { ABCD } \\right ) $ là $  \\widehat   { SOA }=60{}^\\circ  $\n$ OA=OB=OC=OD=\\frac { AC } { 2 }=\\frac { a\\sqrt[] { 2 } } { 2 } $.\nKhi đó $ SA=OA.tan \\widehat   { SOA }=\\frac { a\\sqrt[] { 6 } } { 2 } $.\nVậy $ V_{ S.ABCD }  =\\frac { 1 } { 3 }SA.S_{ ABCD }  = \\frac { a ^ { 3 } \\sqrt[] { 6 } } { 6 } $"
       },
       {
         "type": "mc",
@@ -581,7 +581,7 @@
           "$ 3\\sqrt[] { 2 } $."
         ],
         "answer": "C",
-        "solution": "Chọn C\nTa có: $ \\overset\\rightarrow { OA }=\\left ( { 1;\\,2;\\,2 } \\right ),\\,\\overset\\rightarrow { B }=\\left ( { -2;\\,2;\\,1 } \\right ) $; $ \\left[ \\overset\\rightarrow { OA }\\,;\\,\\overset\\rightarrow { OB } \\right]=\\left ( { -6\\,;\\,-3\\,;\\,6 } \\right ) $$ \\Rightarrow S_{ OAB }  =\\frac { 1 } { 2 }\\left | { \\left[ \\overset\\rightarrow { OA }\\,;\\,\\overset\\rightarrow { OB } \\right] } \\right  |=\\frac { 9 } { 2 } $"
+        "solution": "Chọn C\nTa có: $ \\overset\\rightarrow { OA }=\\left ( { 1;\\,2;\\,2 } \\right ),\\,\\overset\\rightarrow { B }=\\left ( { -2;\\,2;\\,1 } \\right ) $; $ \\left[ \\overset\\rightarrow { OA }\\,;\\,\\overset\\rightarrow { OB } \\right]=\\left ( { -6\\,;\\,-3\\,;\\,6 } \\right ) \\Rightarrow S_{ OAB }  =\\frac { 1 } { 2 }\\left | { \\left[ \\overset\\rightarrow { OA }\\,;\\,\\overset\\rightarrow { OB } \\right] } \\right  |=\\frac { 9 } { 2 } $"
       },
       {
         "type": "mc",
