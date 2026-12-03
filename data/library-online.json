@@ -7879,5 +7879,147 @@
         "solution": "Đếm theo từng hàng. Ô trái có $3+3=6$ rô-bốt và ô phải có $3+3+3=9$ rô-bốt. Ô phải nhiều hơn $9-6=3$ rô-bốt."
       }
     ]
+  },
+  {
+    "ma": "qbhsgv",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2020-2021",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2020–2021",
+    "nguon": "Đề số 3 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu trang PDF 13 và lời giải trang 43–46. Thời lượng luyện tập gợi ý 180 phút. Câu 3.3, 3.4, 3.5 và 3.8 được biên tập sang dạng luyện tập tương ứng.",
+    "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dùng khoảng cách đến đường thẳng để tìm điểm nguyên trên đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3.1",
+        "prompt": "Cho đồ thị $(C)$ của $y=(x+2)/(x-1)$. Hai điểm $A,B$ lần lượt là giao điểm của $(C)$ với $Ox,Oy$. Tìm các điểm $M$ có tọa độ nguyên trên $(C)$ sao cho diện tích tam giác $MAB$ bằng $8$.",
+        "options": [],
+        "answer": "$M(2;4)$ và $M(4;2)$.",
+        "solution": "Ta có $A=(-2;0)$, $B=(0;-2)$, $AB=2\\sqrt2$ và $AB$ nằm trên đường $x+y+2=0$. Nếu $M=(x;y)$ thì diện tích là $|x+y+2|$. Thay $y=(x+2)/(x-1)$ được $|x^2+2x|=8|x-1|$, tương đương $x^2-6x+8=0$ hoặc $x^2+10x-8=0$. Phương trình đầu cho $x=2,4$. Phương trình sau cho $x=-5\\pm\\sqrt{33}$, không nguyên. Hai tung độ tương ứng với $2,4$ là $4,2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/max-min-values",
+        "skill": "Tìm tham số từ hai đầu mút miền giá trị của biểu thức lượng giác",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3.2",
+        "prompt": "Tìm $m$ để giá trị lớn nhất trên $\\mathbb R$ của $y=\\left|\\frac1{12}\\sin3x+\\cos^2x-\\frac14\\sin x-m\\right|$ bằng $1$.",
+        "options": [],
+        "answer": "$m=0$ hoặc $m=\\frac23$.",
+        "solution": "Đặt $t=\\sin x\\in[-1;1]$. Công thức $\\sin3x=3t-4t^3$ đưa hàm về $|t^3/3+t^2+m-1|$. Đa thức bên trong giảm đến $t=0$ rồi tăng vì đạo hàm là $t(t+2)$. Giá trị nhỏ nhất là $m-1$, lớn nhất là $m+1/3$ sau khi so sánh hai đầu đoạn. Do đó cần $\\max\\{|m-1|,|m+1/3|\\}=1$. Điều kiện cả hai trị tuyệt đối không quá $1$ cho $0\\le m\\le2/3$. Trong khoảng này có một trị tuyệt đối bằng $1$ đúng tại hai đầu mút."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Xác định số hạng của cấp số cộng từ điều kiện lôgarit và căn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3.3",
+        "prompt": "Cho cấp số cộng $u_{n+1}=u_n+2$ thỏa $\\sqrt[3]{\\log u_{19}-\\log u_1}+\\sqrt{\\log u_{19}-\\log u_1+3}=3$, với $\\log$ là lôgarit cơ số $10$. Tìm $n$ sao cho $(\\sqrt2)^{u_n}=4^{2020}$.",
+        "options": [],
+        "answer": "4039",
+        "solution": "Đặt $s=\\log u_{19}-\\log u_1$. Hàm $\\sqrt[3]s+\\sqrt{s+3}$ tăng nghiêm ngặt trên $[-3;+\\infty)$ và bằng $3$ tại $s=1$, nên $u_{19}=10u_1$. Mặt khác $u_{19}=u_1+36$, cho $u_1=4$ và $u_n=2n+2$. Đổi hai vế về cơ số $2$ được $2^{n+1}=2^{4040}$, nên $n=4039$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Ghép các số hạng có đối số bù nhau trong tổng hàm mũ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3.4",
+        "prompt": "Cho $f(x)=\\frac{2020^x}{2020^x+\\sqrt{2020}}$. Tính $S=\\sum_{k=1}^{2020}f(k/2021)$.",
+        "options": [],
+        "answer": "1010",
+        "solution": "Nhân tử và mẫu của $f(1-x)$ với $2020^x/\\sqrt{2020}$ cho $f(1-x)=\\frac{\\sqrt{2020}}{2020^x+\\sqrt{2020}}$. Mỗi cặp chỉ số $k,2021-k$ đóng góp $1$. Có $1010$ cặp."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm tam giác tù bằng cách cố định đỉnh chứa góc tù",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3.5",
+        "prompt": "Chọn đều ba đỉnh phân biệt của đa giác đều $2020$ đỉnh nội tiếp một đường tròn. Xác suất để ba đỉnh tạo thành một tam giác tù là bao nhiêu?",
+        "options": [
+          "$\\frac{505}{673}$",
+          "$\\frac{504}{673}$",
+          "$\\frac{1009}{2019}$",
+          "$\\frac{252}{673}$"
+        ],
+        "answer": "B",
+        "solution": "Cố định đỉnh $B$ là đỉnh góc tù. Đi theo chiều kim đồng hồ từ $B$ một đoạn $i$ cạnh đến một đỉnh và ngược chiều kim đồng hồ $j$ cạnh đến đỉnh còn lại. Góc tại $B$ tù đúng khi cung giữa hai đỉnh kia không chứa $B$ dài hơn nửa đường tròn, tức $i+j<1010$. Khi đó hai đỉnh ở hai phía của đường kính qua $B$ và mỗi tam giác được đếm một lần. Có $\\binom{1009}2$ cặp số nguyên dương $i,j$ với $i+j\\le1009$. Vì tam giác tù có đúng một góc tù, xác suất là $2020\\binom{1009}2/\\binom{2020}3=504/673$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Biến đổi hệ số nhị thức và đọc hệ số trong tích hai khai triển",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3.6",
+        "prompt": "Đặt $S=\\sum_{k=1}^{2020}\\left(k\\binom{2020}{k}\\right)^2$. Chứng minh $S=2020^2\\binom{4038}{2019}$.",
+        "options": [],
+        "answer": "$S=2020^2\\binom{4038}{2019}$.",
+        "solution": "Từ $k\\binom{2020}{k}=2020\\binom{2019}{k-1}$, suy ra $S=2020^2\\sum_{j=0}^{2019}\\binom{2019}{j}^2$. Theo đối xứng của hệ số nhị thức, tổng cuối là hệ số của $x^{2019}$ trong $(1+x)^{2019}(1+x)^{2019}=(1+x)^{4038}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Chia khối đa diện thành hai khối chóp để tính tỉ số thể tích",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3.7a",
+        "prompt": "Cho tứ diện $ABCD$ có thể tích $V$. Các điểm $M\\in AB$, $N\\in AC$ thỏa $2AM=BM$, $2CN=AN$. Mặt phẳng qua $M,N$ song song $AD$ cắt $BD,CD$ lần lượt tại $K,L$. Tính thể tích khối $BCMNLK$ theo $V$.\n\n![Tứ diện ABCD với thiết diện MNLK và các trung điểm E, F](/assets/img/dropbox/qb-2020-2021-tu-dien.png)",
+        "options": [],
+        "answer": "$\\frac59V$.",
+        "solution": "Do $MK\\parallel AD$, các tỉ số $BM/BA=BK/BD=2/3$ cho $S_{BMK}/S_{BAD}=4/9$. Chiều cao từ $N$ tới $(ABD)$ bằng $2/3$ chiều cao từ $C$, nên $V_{N.BMK}=8V/27$. Tương tự $NL\\parallel AD$ cho $DL/DC=2/3$, còn $DK/DB=1/3$. Do đó $S_{DKL}/S_{DBC}=2/9$, hay $S_{BCLK}/S_{BCD}=7/9$. Chiều cao từ $N$ tới $(BCD)$ bằng $1/3$ chiều cao từ $A$, nên $V_{N.BCLK}=7V/27$. Hai khối chóp $N.BMK$ và $N.BCLK$ ghép thành khối cần tính, cho thể tích $15V/27=5V/9$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Dùng hai trung điểm và bất đẳng thức để tối ưu thể tích tứ diện",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3.7b",
+        "prompt": "Cho tứ diện $ABCD$ có $BC=x$, $0<x<\\sqrt3$, và năm cạnh còn lại đều dài $1$. Tìm $x$ để thể tích lớn nhất.\n\n![Tứ diện ABCD với thiết diện MNLK và các trung điểm E, F](/assets/img/dropbox/qb-2020-2021-tu-dien.png)",
+        "options": [],
+        "answer": "$x=\\frac{\\sqrt6}{2}$, thể tích lớn nhất $\\frac18$.",
+        "solution": "Gọi $E,F$ lần lượt là trung điểm $BC,AD$. Vì $BA=BD$ và $CA=CD$, mặt phẳng $(FBC)$ vuông góc với $AD$. Ta có $FB=FC=\\sqrt3/2$. Do đó $EF=\\sqrt{3-x^2}/2$. Hai tứ diện $A.FBC$ và $D.FBC$ có chung đáy $FBC$ và tổng chiều cao là $AD=1$. Vậy $V=\\frac13 S_{FBC}=\\frac1{12}x\\sqrt{3-x^2}$. Áp dụng $2x\\sqrt{3-x^2}\\le x^2+(3-x^2)=3$ được $V\\le1/8$. Dấu bằng khi $x^2=3/2$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Chứng minh hai cận của tổng điều hòa bằng tích rút gọn",
+        "levels": [
+          "TH",
+          "VD",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "3.8",
+        "prompt": "Với số nguyên $n>1$, đặt $H=\\sum_{k=2}^{n}\\frac1k$. Xét các mệnh đề sau.",
+        "options": [
+          "$\\ln(1+1/k)<1/k$ với mọi số nguyên $k\\ge2$.",
+          "$2^{1/k}\\ge1+1/k$ với mọi số nguyên $k\\ge2$.",
+          "$\\prod_{k=2}^n(1+1/k)=\\frac{n+1}{2}$.",
+          "$H\\ge\\log_2\\frac{n+1}{2}$."
+        ],
+        "answer": "TFTF",
+        "solution": "Với $k\\ge2$, ta có $\\ln(1+1/k)<1/k$ từ bất đẳng thức $\\ln(1+t)<t$ khi $t>0$. Mặt khác, AM–GM áp dụng cho một số $2$ và $k-1$ số $1$ cho $2^{1/k}<1+1/k$. Tích từ $k=2$ đến $n$ bằng $(n+1)/2$, nên $\\ln((n+1)/2)<H<\\log_2((n+1)/2)$."
+      }
+    ]
   }
 ]

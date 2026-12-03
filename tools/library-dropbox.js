@@ -2,9 +2,12 @@
 
 const { esc } = require('./render.js');
 const files = require('../data/library-dropbox.json');
-const digitizedBySource = new Map(require('../data/library-online.json')
-  .filter((sheet) => sheet.sourcePath)
-  .map((sheet) => [sheet.sourcePath, sheet.slug]));
+const digitizedBySource = new Map();
+for (const sheet of require('../data/library-online.json')) {
+  if (!sheet.sourcePath) continue;
+  if (!digitizedBySource.has(sheet.sourcePath)) digitizedBySource.set(sheet.sourcePath, []);
+  digitizedBySource.get(sheet.sourcePath).push(sheet);
+}
 
 const origin = 'https://kho-goc.lemonmath.com/tai-lieu/kho-dropbox/';
 const pageSize = 100;
@@ -116,11 +119,11 @@ function renderDropboxPage(lang, page) {
   return `<div class="prose"><p>${format.format(page.total)} ${vi ? 'tệp trong thư mục' : 'files in this folder'}</p>
     <ul>${page.files.map((file) => {
       const download = dropboxSourceUrl(file.path);
-      const digitized = digitizedBySource.get(file.path);
-      const online = digitized
-        ? ' <a href="/' + (vi ? 'vi/tai-lieu/' : 'resources/') + digitized + '/">' +
-          (vi ? 'Xem bản số hóa' : 'View digitized version') + '</a>'
-        : '';
+      const digitized = digitizedBySource.get(file.path) || [];
+      const online = digitized.map((sheet) => {
+        const label = digitized.length > 1 ? sheet.tieu_de : (vi ? 'Xem bản số hóa' : 'View digitized version');
+        return ' <a href="/' + (vi ? 'vi/tai-lieu/' : 'resources/') + sheet.slug + '/">' + esc(label) + '</a>';
+      }).join('');
       const size = new Intl.NumberFormat(vi ? 'vi-VN' : 'en-US', { maximumFractionDigits: 1 }).format(file.bytes / 1024);
       const folder = file.folder ? ` <small lang="vi">${esc(file.folder)}</small>` : '';
       return `<li><a href="${esc(download)}" lang="vi">${esc(file.name)}</a> <span>(${size} KB)</span>${folder}${online}</li>`;
