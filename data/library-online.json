@@ -8163,5 +8163,147 @@
         "solution": "Đặt $t_i=\\ln a_i$, với $t_{n+1}=t_1$. Với $i<n$, ta có $t_i>t_n>0$ và $\\ln(t_{i+1}/t_i)<0$, nên $\\ln(t_{i+1}/t_i)/t_i>\\ln(t_{i+1}/t_i)/t_n$. Hạng cuối đã có mẫu $t_n$. Cộng lại được tổng lớn hơn $\\frac1{t_n}\\sum_{i=1}^n\\ln(t_{i+1}/t_i)=0$ vì tích các tỉ số bằng $1$."
       }
     ]
+  },
+  {
+    "ma": "qbhsgx",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2018-2019",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2018–2019",
+    "nguon": "Đề số 5 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu đề trang PDF 15 và lời giải trang 51–55. Thời lượng luyện tập gợi ý 180 phút. Câu 5.2, 5.4 và 5.5b được biên tập thành trắc nghiệm, trả lời ngắn và đúng sai.",
+    "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dùng hệ thức Viète để tìm đường thẳng qua trung điểm hai giao điểm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5.1",
+        "prompt": "Cho đồ thị $(C)$ của $y=1/x$ và điểm $I=(-5/6;5/4)$. Viết phương trình đường thẳng qua $I$ cắt $(C)$ tại hai điểm phân biệt $M,N$ sao cho $I$ là trung điểm của $MN$.",
+        "options": [],
+        "answer": "$y=\\frac32x+\\frac52$.",
+        "solution": "Đường thẳng đứng hoặc ngang cắt đồ thị tại nhiều nhất một điểm. Gọi $k\\ne0$ là hệ số góc, ta có $y=k(x+5/6)+5/4$. Phương trình hoành độ giao điểm là $12kx^2+(10k+15)x-12=0$. Theo Viète, tổng hai nghiệm phải bằng $-5/3$, do đó $-(10k+15)/(12k)=-5/3$, cho $k=3/2$. Khi đó phương trình có hai nghiệm phân biệt $-2$ và $1/3$. Trung điểm có hoành độ $-5/6$ và nằm trên đường thẳng qua $I$, nên đúng là $I$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Dùng đạo hàm từng khoảng để nhận biết sự xuất hiện của cực đại",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5.2",
+        "prompt": "Với tham số thực $m$, hàm số $y=x+|x^2-2x+m|$ có cực đại khi nào?",
+        "options": [
+          "$m\\ge1$",
+          "$m\\le3/4$",
+          "$m<3/4$",
+          "$3/4<m<1$"
+        ],
+        "answer": "C",
+        "solution": "Với $m\\ge1$, hàm là parabol $x^2-x+m$ nên không có cực đại. Với $m<1$, đặt $x_1=1-\\sqrt{1-m}$, $x_2=1+\\sqrt{1-m}$. Ngoài $(x_1;x_2)$, đạo hàm là $2x-1$ và tăng, nên không có cực đại ở bên trong hai khoảng ngoài. Tại $x_1$, đạo hàm phía phải $3-2x_1>0$, nên điểm này không là cực đại. Tại $x_2$, đạo hàm phía phải $2x_2-1>0$, nên cũng không là cực đại. Trong $(x_1;x_2)$, hàm là parabol $-x^2+3x-m$, có cực đại tại $3/2$ đúng khi $x_2>3/2$, tức $m<3/4$. Tại $m=3/4$, điểm $3/2$ trùng $x_2$ và hàm vẫn tăng về phía phải."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tách nghiệm và dùng tính đơn ánh để giải phương trình chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5.3",
+        "prompt": "Giải phương trình $x^3-7x^2+9x+12=(x-3)(x-2+5\\sqrt{x-3})(\\sqrt{x-3}-1)$ trên $\\mathbb R$.",
+        "options": [],
+        "answer": "$x=4$ hoặc $x=\\frac{9+\\sqrt5}{2}$.",
+        "solution": "Điều kiện $x\\ge3$. Vế trái bằng $(x-4)(x^2-3x-3)$, còn $\\sqrt{x-3}-1=(x-4)/(\\sqrt{x-3}+1)$. Nghiệm $x=4$ thỏa và $x=3$ không thỏa. Với các giá trị còn lại, chia cho $x-4$ rồi $x-3$ để được $F(x-4)=F(\\sqrt{x-3})$, trong đó $F(t)=(t^2+5t+1)/(t+1)=t+4-3/(t+1)$. Hàm $F$ tăng nghiêm ngặt với $t>-1$, nên $x-4=\\sqrt{x-3}$. Bình phương với $x\\ge4$ cho $x^2-9x+19=0$, chỉ nhận $x=(9+\\sqrt5)/2$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Liệt kê bộ ba thỏa bất đẳng thức tam giác và điều kiện góc tù",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5.4",
+        "prompt": "Rút đều ba thẻ khác nhau từ sáu thẻ ghi các số $1,2,3,4,6,8$. Tính xác suất để ba số rút được là độ dài ba cạnh của một tam giác tù. Viết kết quả dưới dạng số thập phân.",
+        "options": [],
+        "answer": "0,2",
+        "solution": "Với $a<b<c$, cần $a+b>c$ và $a^2+b^2<c^2$. Kiểm tra theo cạnh lớn nhất cho đúng bốn bộ $(2;3;4)$, $(3;4;6)$, $(3;6;8)$, $(4;6;8)$. Có $\\binom63=20$ bộ đồng khả năng, nên xác suất là $4/20=0{,}2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/definite-integrals",
+        "skill": "Kết hợp hạ bậc lượng giác và tích phân từng phần",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5.5a",
+        "prompt": "Cho $I(t)=\\int_0^t (x\\sin x)^2\\,dx$. Tính $I(\\pi)$.",
+        "options": [],
+        "answer": "$\\frac{\\pi^3}{6}-\\frac{\\pi}{4}$.",
+        "solution": "Dùng $\\sin^2x=(1-\\cos2x)/2$, ta có $I(\\pi)=\\pi^3/6-\\frac12\\int_0^\\pi x^2\\cos2x\\,dx$. Từng phần cho $\\int_0^\\pi x^2\\cos2x\\,dx=-\\int_0^\\pi x\\sin2x\\,dx$. Từng phần một lần nữa cho $\\int_0^\\pi x\\sin2x\\,dx=-\\pi/2$. Suy ra kết quả."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/definite-integrals",
+        "skill": "Đổi biến để xét tính chẵn lẻ của tích phân có cận thay đổi",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "5.5b",
+        "prompt": "Cho $I(t)=\\int_0^t (x\\sin x)^2\\,dx$. Xét tính đúng sai của các mệnh đề.",
+        "options": [
+          "Hàm $x\\mapsto(x\\sin x)^2$ là hàm chẵn.",
+          "Hàm $I$ là hàm chẵn.",
+          "$I(t)+I(-t)=0$ với mọi $t\\in\\mathbb R$.",
+          "Với $t>0$, $\\int_{-t}^{t}(x\\sin x)^2\\,dx=2I(t)$."
+        ],
+        "answer": "TFTT",
+        "solution": "Tích phân có hàm dưới dấu tích phân chẵn. Đổi biến $x=-u$ cho $I(-t)=-I(t)$, nên $I$ lẻ. Tính cộng đoạn cho $\\int_{-t}^{t}(x\\sin x)^2\\,dx=I(t)-I(-t)=2I(t)$ khi $t>0$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Xác định hình thang thiết diện và tính đường cao bằng hình chiếu",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5.6a",
+        "prompt": "Cho tứ diện $SABC$ và hai điểm $M\\in SA$, $N\\in SB$ thỏa $SM/MA=1/2$, $SN/NB=2$. Mặt phẳng $(P)$ qua $M,N$ và song song $SC$. Nếu $SABC$ đều cạnh $a$, xác định thiết diện và tính diện tích theo $a$.\n\n![Tứ diện SABC có thiết diện MNKL và hai đáy ML, NK song song SC](/assets/img/dropbox/qb-2018-2019-tu-dien.png)",
+        "options": [],
+        "answer": "Thiết diện là hình thang cân $MNKL$ có diện tích $\\frac{a^2\\sqrt{11}}{12}$.",
+        "solution": "Qua $M,N$ kẻ các đường song song $SC$, cắt $AC,BC$ tại $L,K$. Vì $SM/SA=1/3$, $SN/SB=2/3$, đồng dạng cho $ML=2a/3$, $NK=a/3$. Định lý cosin trong tam giác $SMN$ cho $MN=a/\\sqrt3$. Trong tam giác $CLK$, ta có $CL=a/3$, $CK=2a/3$ và $\\angle LCK=60^\\circ$, nên $LK=a/\\sqrt3$. Hình thang cân có độ lệch theo phương đáy ở mỗi cạnh bên bằng $(ML-NK)/2=a/6$. Vậy chiều cao là $\\sqrt{a^2/3-a^2/36}=a\\sqrt{11}/6$. Lấy nửa tổng hai đáy nhân chiều cao được diện tích đã nêu."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Chia tứ diện thành các khối nhỏ để so sánh hai phần qua thiết diện",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5.6b",
+        "prompt": "Cho tứ diện $SABC$ và hai điểm $M\\in SA$, $N\\in SB$ thỏa $SM/MA=1/2$, $SN/NB=2$. Mặt phẳng $(P)$ qua $M,N$ và song song $SC$. Với tứ diện bất kỳ, tính tỉ số thể tích phần chứa $SC$ và phần còn lại.\n\n![Tứ diện SABC có thiết diện MNKL và hai đáy ML, NK song song SC](/assets/img/dropbox/qb-2018-2019-tu-dien.png)",
+        "options": [],
+        "answer": "$4:5$.",
+        "solution": "Gọi $V$ là thể tích ban đầu. Từ đồng dạng, $CL/CA=1/3$, $AL/AC=2/3$, $CK/CB=2/3$, $BK/BC=1/3$. Phần chứa $SC$ gồm ba tứ diện $S.CKL$, $S.KLM$, $S.MNK$. Khối thứ nhất có thể tích $(CL/CA)(CK/CB)V=2V/9$. Khối thứ hai có thể tích $(SM/SA)V_{S.KLA}$, trong đó $V_{S.KLA}/V=(AL/AC)(CK/CB)=4/9$. Khối thứ ba có thể tích $(SM/SA)(SN/SB)V_{S.ABK}$, với $V_{S.ABK}/V=BK/BC=1/3$. Cộng được $4V/9$, phần còn lại là $5V/9$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "So sánh hai lôgarit khi cơ số tăng và đối số giảm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5.7",
+        "prompt": "Chứng minh $\\log_n(n+1)>\\log_{n+1}(n+2)$ với mọi số nguyên $n>1$.",
+        "options": [],
+        "answer": "Bất đẳng thức đúng với mọi số nguyên $n>1$.",
+        "solution": "Trừ $1$ ở hai vế cần so sánh $\\log_n(1+1/n)$ với $\\log_{n+1}(1+1/(n+1))$. Vì $1+1/n>1$, tăng cơ số từ $n$ lên $n+1$ làm giảm lôgarit. Giữ cơ số $n+1>1$ và giảm đối số từ $1+1/n$ xuống $1+1/(n+1)$ lại làm giảm lôgarit. Kết hợp hai bước được điều phải chứng minh."
+      }
+    ]
   }
 ]
