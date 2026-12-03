@@ -11276,5 +11276,134 @@
         "solution": "Mỗi lần đổi chỗ, một con xuống nên trên xe còn $1-1=0$ con. Một con khác lên nên trên xe lại có $0+1=1$ con."
       }
     ]
+  },
+  {
+    "ma": "oltxcl",
+    "lop": 11,
+    "loai": "de-luyen",
+    "phut": 150,
+    "slug": "olympic-toan-11-thanh-xuan-cau-giay-2017-2018",
+    "tieu_de": "Đề Olympic Toán 11 · Thanh Xuân – Cầu Giấy · 2017–2018",
+    "nguon": "Đề chính thức và hướng dẫn chấm trong tuyển tập, trang PDF 152–156. Các ý 1.1, 2 và 3 được chuyển dạng để luyện tập. Hình lăng trụ lấy từ hướng dẫn chấm trang PDF 155.",
+    "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Dùng công thức góc đôi để giải phương trình",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "1.1",
+        "prompt": "Tìm tập nghiệm của phương trình $2\\cos 2x-8\\cos x+5=0$. Trong các phương án, $k\\in\\mathbb Z$.",
+        "options": [
+          "$x=\\frac{\\pi}{3}+2k\\pi$",
+          "$x=\\pm\\frac{\\pi}{6}+2k\\pi$",
+          "$x=\\pm\\frac{\\pi}{3}+2k\\pi$",
+          "$x=\\pm\\frac{\\pi}{3}+k\\pi$"
+        ],
+        "answer": "C",
+        "solution": "Dùng $\\cos 2x=2\\cos^2 x-1$ rồi đặt $t=\\cos x$. Phương trình $4t^2-8t+3=0$ cho $t=\\frac12$ hoặc $t=\\frac32$. Chỉ $t=\\frac12$ thuộc $[-1;1]$, nên $x=\\pm\\frac{\\pi}{3}+2k\\pi$ với $k\\in\\mathbb Z$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/basic-trig-equations",
+        "skill": "Lọc nghiệm theo điều kiện xác định",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1.2",
+        "prompt": "Giải phương trình $\\frac{\\sin 2x-\\sin x+2\\cos x-1}{\\tan x+\\sqrt3}=0$.",
+        "options": [],
+        "answer": "$x=\\frac{\\pi}{3}+2k\\pi$ với $k\\in\\mathbb Z$.",
+        "solution": "Điều kiện xác định là $x\\ne\\frac{\\pi}{2}+k\\pi$ và $x\\ne-\\frac{\\pi}{3}+k\\pi$. Tử số bằng $(2\\cos x-1)(\\sin x+1)$. Trường hợp $\\sin x=-1$ vi phạm điều kiện. Trường hợp $\\cos x=\\frac12$ cho hai họ nghiệm $\\pm\\frac{\\pi}{3}+2k\\pi$, trong đó họ dấu trừ bị loại bởi điều kiện về mẫu."
+      },
+      {
+        "type": "tf",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Đếm cách phân hành khách theo số người mỗi toa",
+        "levels": [
+          "TH",
+          "TH",
+          "VD",
+          "VD"
+        ],
+        "sourceNumber": "2.1–2.2",
+        "prompt": "Sáu hành khách phân biệt chọn ngẫu nhiên và độc lập một trong sáu toa tàu phân biệt, với các toa có khả năng được chọn như nhau. Xét từng nhận định về cách phân hành khách vào toa.",
+        "options": [
+          "Có $6$ cách để cả sáu hành khách vào cùng một toa.",
+          "Có $6^6$ cách để mỗi hành khách vào một toa khác nhau.",
+          "Có $7200$ cách phân sao cho sau khi sắp xếp giảm dần, số người trên sáu toa là $(3,2,1,0,0,0)$.",
+          "Xác suất để số người trên sáu toa, sau khi sắp xếp giảm dần, là $(3,2,1,0,0,0)$ bằng $\\frac{25}{108}$."
+        ],
+        "answer": "TFTF",
+        "solution": "Cả sáu người vào cùng một toa có $6$ cách. Mỗi người vào một toa khác nhau có $6!=720$ cách. Các toa có $3$, $2$ và $1$ người được chọn theo thứ tự bằng $6\\cdot5\\cdot4$ cách. Trong mỗi cách chọn toa, có $\\binom63\\binom32$ cách chọn người, nên có $7200$ kết quả thuận lợi. Xác suất là $\\frac{7200}{6^6}=\\frac{25}{162}$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g11/multiplication-rule",
+        "skill": "Ghép hai số hạng đối xứng trong khai triển",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3",
+        "prompt": "Trong khai triển theo thứ tự $k=0,1,\\ldots,n$ của $\\left(x+\\frac1x\\right)^n$ với $x\\ne0$ và $n\\in\\mathbb N,\\ n\\ge3$, tích của số hạng thứ tư từ trái và số hạng thứ tư từ phải bằng $14400$. Tìm $n$.",
+        "options": [],
+        "answer": "10",
+        "solution": "Số hạng tổng quát là $\\binom nk x^{n-2k}$. Hai chỉ số cần dùng là $k=3$ và $k=n-3$. Hai lũy thừa của $x$ triệt tiêu trong tích và hai hệ số bằng nhau, nên $\\left(\\binom n3\\right)^2=14400$. Do đó $\\binom n3=120=\\binom{10}3$. Vì $\\binom n3$ tăng nghiêm ngặt trên các số nguyên $n\\ge3$, suy ra $n=10$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/geometric-progressions",
+        "skill": "Kết hợp điều kiện cấp số cộng và cấp số nhân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.1",
+        "prompt": "Tìm $x,y$ biết $x,\\ 2y-x,\\ x+2y$ theo thứ tự lập thành cấp số cộng và $1,\\ y-1,\\ x+2y-1$ theo thứ tự lập thành cấp số nhân.",
+        "options": [],
+        "answer": "$(x,y)=(2,4)$ hoặc $(x,y)=(\\frac14,\\frac12)$.",
+        "solution": "Từ cấp số cộng, $2(2y-x)=x+(x+2y)$, tức $y=2x$. Vì số hạng đầu của cấp số nhân là $1$, điều kiện tương đương là $(y-1)^2=x+2y-1$. Thế $x=y/2$ được $2y^2-9y+4=0$, có hai nghiệm $4$ và $\\frac12$. Tính $x=y/2$ và thử lại thu được hai cặp trên."
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/sequence-limits",
+        "skill": "Khử mẫu trong truy hồi bằng cách đổi dãy",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4.2",
+        "prompt": "Cho $u_1=1$ và $u_{n+1}=\\frac{n(u_n+2)+n^2+1}{n+1}$ với $n\\ge1$. Tính $\\lim_{n\\to\\infty}u_n$.",
+        "options": [],
+        "answer": "$+\\infty$.",
+        "solution": "Đặt $v_n=nu_n$. Khi đó $v_1=1$ và $v_{n+1}-v_n=(n+1)^2$. Cộng các hiệu liên tiếp cho $v_n=\\sum_{j=1}^n j^2=\\frac{n(n+1)(2n+1)}6$. Vậy $u_n=\\frac{(n+1)(2n+1)}6\\to+\\infty$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/parallel-planes",
+        "skill": "Chứng minh song song bằng trung điểm và trọng tâm",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5.1",
+        "prompt": "Cho lăng trụ tam giác $ABC.A'B'C'$. Gọi $G,G',I$ lần lượt là trọng tâm của $ABC,A'B'C'$ và $ABB'$. Chứng minh $(A'BG')\\parallel(AGC')$ và $IG'\\parallel(BCC'B')$.",
+        "options": [],
+        "answer": "Cả hai quan hệ song song đều đúng.",
+        "solution": "Gọi $M,M'$ là trung điểm $BC,B'C'$. Khi đó $(A'BG')=(A'BM')$ và $(AGC')=(AMC')$. Có $A'M'\\parallel AM$ do phép tịnh tiến từ đáy dưới lên đáy trên. Tứ giác $BMC'M'$ là hình bình hành nên $BM'\\parallel MC'$. Hai mặt phẳng phân biệt vì mặt phẳng thứ hai cắt đáy dưới theo $AM$ không chứa $B$. Suy ra hai mặt phẳng song song. Dùng $\\vec b=\\overrightarrow{AB}$, $\\vec c=\\overrightarrow{AC}$, $\\vec v=\\overrightarrow{AA'}$ cho $\\overrightarrow{IG'}=(\\vec c-\\vec b+2\\vec v)/3$. Vectơ này thuộc phương của $(BCC'B')$, còn $I$ nằm ngoài mặt phẳng ấy vì tổng các hệ số của $\\vec b,\\vec c$ trong $\\overrightarrow{AI}$ bằng $\\frac23$, khác $1$. Vậy $IG'\\parallel(BCC'B')$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g11/lines-planes-space",
+        "skill": "Xác định hai giao điểm và tính độ dài trong lăng trụ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5.2",
+        "prompt": "Cho lăng trụ tam giác $ABC.A'B'C'$. Gọi $G$ là trọng tâm tam giác $ABC$, $E,F$ lần lượt là trung điểm $BB',CC'$. Đường thẳng qua $G$ cắt đường thẳng $AB'$ tại $H$ và đường thẳng $EF$ tại $K$. Xác định $H,K$. Nếu tất cả các cạnh của lăng trụ đều bằng $a$ và các mặt bên là hình vuông, tính $GH$.\n\n![Lăng trụ với H trên đường kéo dài AB′ và K trên EF](/assets/img/dropbox/txcg11-2018-lang-tru.png)",
+        "options": [],
+        "answer": "Với $M$ là trung điểm $BC$, $K=EF\\cap B'M$, $H=GK\\cap AB'$ và $GH=\\frac{a\\sqrt{57}}3$.",
+        "solution": "Vì $G\\in AM$ và $H\\in AB'$, đường thẳng $GH$ nằm trong $(AB'M)$. Mặt phẳng này cắt $(BCC'B')$ theo $B'M$, nên $K=EF\\cap B'M$ và $H=GK\\cap AB'$. Trong tam giác $BB'M$, đường $EF$ qua trung điểm $E$ của $BB'$ và song song $BM$, nên $K$ là trung điểm $B'M$. Trong tam giác $AB'M$, đặt $\\vec u=\\overrightarrow{AB'}$, $\\vec w=\\overrightarrow{AM}$. Khi đó $\\overrightarrow{AG}=\\frac23\\vec w$, $\\overrightarrow{AK}=\\frac12(\\vec u+\\vec w)$. Từ $4\\overrightarrow{AK}-3\\overrightarrow{AG}=2\\vec u$ suy ra $\\overrightarrow{AH}=2\\vec u$ và $GH=4GK$. Với giả thiết về cạnh, $AB'=a\\sqrt2$, $AM=a\\sqrt3/2$, $B'M=a\\sqrt5/2$. Ba bình phương độ dài cho thấy tam giác $AB'M$ vuông tại $M$. Do đó $GK^2=GM^2+KM^2=\\frac{a^2}{12}+\\frac{5a^2}{16}=\\frac{19a^2}{48}$, nên $GH=\\frac{a\\sqrt{57}}3$."
+      }
+    ]
   }
 ]
