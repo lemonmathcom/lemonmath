@@ -10559,5 +10559,147 @@
         "solution": "Đặt $t=(2^x-1)/(2^x+1)$ thì $t$ nhận mọi giá trị trong $[-1/3;1/3]$ và $f=9t^2+3pt+q$. Gọi $M$ là giá trị lớn nhất của trị tuyệt đối trên đoạn. Tại $t=0$ có $|q|\\le M$. Trung bình hai giá trị tại hai đầu mút bằng $1+q$ nên $|1+q|\\le M$. Vậy $1\\le|q|+|1+q|\\le2M$. Nếu $M=1/2$ thì giao hai điều kiện đầu buộc $q=-1/2$, và hai đầu mút bằng $1/2\\pm p$ nên $p=0$. Với cặp này biểu thức nằm trong $[-1/2;1/2]$, do đó đạt cận."
       }
     ]
+  },
+  {
+    "ma": "glhsbg",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-gia-lai-bang-b-2019-2020",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Gia Lai bảng B 2019–2020",
+    "nguon": "Đề chính thức ngày 13/12/2019, 180 phút. Đối chiếu bản scan PDF trang 81 và bản chép, lời giải trang 82–90 của tuyển tập 118 đề học sinh giỏi Toán 12. Câu 6 dùng M, N là trung điểm AH, BH và câu 7 dùng BI/NI theo bản scan. Câu 5 viết tổng bằng ký hiệu tổng. Câu 1, 3, 5, 7 chuyển dạng luyện tập; câu 2 tách hai ý.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dùng Viète để xác định số hạng ở giữa của cấp số cộng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1",
+        "prompt": "Tìm $m$ để đường thẳng $y=x$ cắt đồ thị $y=x^3-3mx^2+3$ tại ba điểm phân biệt có hoành độ lập thành cấp số cộng.",
+        "options": [],
+        "answer": "1",
+        "solution": "Ba hoành độ là nghiệm của $x^3-3mx^2-x+3=0$. Tổng ba nghiệm bằng $3m$, nên nghiệm ở giữa là $m$. Thế vào được $(m-1)(2m^2+2m+3)=0$. Thừa số bậc hai luôn dương, do đó $m=1$. Khi ấy ba nghiệm là $-1,1,3$, thỏa điều kiện."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đặt căn thức làm ẩn phụ rồi tách nhân tử",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2a",
+        "prompt": "Giải phương trình $2(x^2+1)\\sqrt{x-1}+8=(5+4\\sqrt{x-1})x$ trên $\\mathbb R$.",
+        "options": [],
+        "answer": "$x=2$.",
+        "solution": "Điều kiện $x\\ge1$. Chuyển vế được $2(x-1)^2\\sqrt{x-1}-5(x-1)+3=0$. Đặt $t=\\sqrt{x-1}\\ge0$ rồi phân tích $2t^5-5t^2+3=(t-1)^2(2t^3+4t^2+6t+3)$. Thừa số sau dương, nên $t=1$, tức $x=2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng hàm đơn điệu để suy ra hai ẩn bằng nhau",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2b",
+        "prompt": "Giải hệ $\\begin{cases}2019^{y^2-x^2}=(x^2+2020)/(y^2+2020),\\\\y^2+2x\\sqrt{3x-1}=9y-3.\\end{cases}$",
+        "options": [],
+        "answer": "$(x;y)=(r;r)$, với $r=(3-\\sqrt5)/2$ hoặc $r=(3+\\sqrt5)/2$.",
+        "solution": "Phương trình hai cho $x\\ge1/3$ và $9y-3\\ge0$, nên $y\\ge1/3$. Phương trình đầu viết thành $F(x^2)=F(y^2)$ với $F(t)=2019^t(t+2020)$ tăng nghiêm ngặt trên $[0;+\\infty)$. Suy ra $x=y$. Đặt $u=\\sqrt{3x-1}$. Khi đó $x^2+2xu=3u^2$, tức $(x-u)(x+3u)=0$. Vì $x>0$ nên $x=u$, cho $x^2-3x+1=0$. Cả hai nghiệm đều lớn hơn $1/3$ và thỏa $x=\\sqrt{3x-1}$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tìm số mũ từ chỉnh hợp rồi khai triển nhị thức",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3",
+        "prompt": "Cho số nguyên $n\\ge3$ thỏa $A_n^3+\\binom n{n-2}=14n$. Hệ số của $x^{10}$ trong $\\left(\\frac14x^2+x+1\\right)^2(x+2)^{3n}$ bằng bao nhiêu?",
+        "options": [
+          "92378",
+          "1478048",
+          "2956096",
+          "5912192"
+        ],
+        "answer": "C",
+        "solution": "Chia điều kiện cho $n$ được $(n-1)(n-2)+(n-1)/2=14$. Giải ra $n=5$ hoặc $n=-5/2$, giữ $n=5$. Khi đó biểu thức bằng $(x+2)^{19}/16$. Hệ số cần tìm là $\\binom{19}{9}2^9/16=2\\,956\\,096$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Kết hợp công thức tổng sin và tổng tang nửa góc",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4",
+        "prompt": "Tam giác $ABC$ thỏa $\\sin A+\\sin C=2\\sin B$ và $\\tan(A/2)+\\tan(C/2)=2\\sqrt3/3$. Chứng minh tam giác đều.",
+        "options": [],
+        "answer": "$A=B=C=\\pi/3$.",
+        "solution": "Đặt $d=(A-C)/2$. Công thức tổng sin và $\\sin((A+C)/2)=\\cos(B/2)>0$ cho $\\cos d=2\\sin(B/2)$. Mặt khác $\\tan(A/2)+\\tan(C/2)=\\cos(B/2)/[\\cos(A/2)\\cos(C/2)]$. Dùng $2\\cos(A/2)\\cos(C/2)=\\sin(B/2)+\\cos d$ suy ra $\\sqrt3\\cos(B/2)=3\\sin(B/2)$. Do $B/2\\in(0;\\pi/2)$, ta có $B=\\pi/3$. Khi đó $\\cos d=1$ và $|d|<\\pi/2$, nên $A=C=\\pi/3$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đổi dãy truy hồi phân thức thành cấp số cộng",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "sourceNumber": "5",
+        "prompt": "Cho $u_1=2$, $u_{n+1}=(4u_n-3)/(3u_n-2)$ với $n\\ge1$. Đặt $w_n=1/(u_n-1)$. Xét các mệnh đề.",
+        "options": [
+          "$w_1=1$.",
+          "$u_2=3/2$.",
+          "$(w_n)$ là cấp số nhân công bội $3$.",
+          "$\\lim_{n\\to\\infty}\\frac1{n^2}\\sum_{k=1}^n w_k=3/2$."
+        ],
+        "answer": "TFFT",
+        "solution": "Nếu $u_n>1$ thì $u_{n+1}-1=(u_n-1)/(3(u_n-1)+1)>0$. Do đó $w_n$ xác định với mọi $n$ và $w_{n+1}=w_n+3$. Từ $w_1=1$ được $w_n=3n-2$, nên $u_2=5/4$ và $\\sum_{k=1}^n w_k=(3n^2-n)/2$. Chia cho $n^2$ và lấy giới hạn được $3/2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Dùng trung điểm và trực tâm để xác định các đỉnh",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "6",
+        "prompt": "Trong mặt phẳng $Oxy$, cho hình chữ nhật $ABCD$. Gọi $H$ là hình chiếu của $B$ lên $AC$, $M,N$ lần lượt là trung điểm $AH,BH$. Lấy $K\\in CD$ sao cho $MNCK$ là hình bình hành. Biết $M=(9/5;2/5)$, $K=(9;2)$, $B\\in\\{2x-y+2=0\\}$, $C\\in\\{x-y-5=0\\}$ và hoành độ của $C$ lớn hơn $4$. Tìm các đỉnh.\n\n![Hình chữ nhật với M thuộc AH và N thuộc BH](/assets/img/dropbox/gia-lai-b-2019-2020-hinh-chu-nhat.png)",
+        "options": [],
+        "answer": "$A=(1;0)$, $B=(1;4)$, $C=(9;4)$, $D=(9;0)$.",
+        "solution": "Ta có $MN\\parallel KC\\perp BC$ và $BN\\perp MC$. Vậy $N$ là trực tâm tam giác $MBC$, do đó $CN\\perp MB$, tức $MK\\perp MB$. Đặt $B=(b;2b+2)$ và $C=(c;c-5)$. Từ $\\overrightarrow{MK}\\cdot\\overrightarrow{MB}=0$ suy ra $36(b-9/5)+8(2b+8/5)=0$, nên $b=1$. Từ $\\overrightarrow{KC}\\cdot\\overrightarrow{BC}=0$ suy ra $(c-9)(2c-8)=0$, giữ $c=9$. Do $\\overrightarrow{MN}=\\overrightarrow{AB}/2=\\overrightarrow{KC}$, điểm $K$ là trung điểm $CD$, nên $D=(9;0)$ và $A=B+D-C=(1;0)$. Kiểm tra lại cho $H=(13/5;4/5)$, $N=(9/5;12/5)$ và đúng $M,K$ đã cho."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-space-geometry",
+        "skill": "So sánh thể tích các tứ diện qua tỉ số chiều cao",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "7",
+        "prompt": "Tứ diện $ABCD$ có thể tích $V$. Với $I$ trong tứ diện, các đường thẳng $AI,BI,CI,DI$ lần lượt gặp các mặt phẳng $(BCD),(ACD),(ABD),(ABC)$ tại $M,N,P,Q$. Biết $AI/MI=BI/NI=CI/PI=DI/QI$. Viết $V_{IBCD}/V=a/b$ với $a,b$ nguyên dương, tối giản. Tính $a+b$.\n\n![Tứ diện với điểm I ở trong và các giao điểm trên bốn mặt](/assets/img/dropbox/gia-lai-b-2019-2020-tu-dien.png)",
+        "options": [],
+        "answer": "5",
+        "solution": "Do $A,I,M$ thẳng hàng theo thứ tự ấy, $V_{IBCD}/V=IM/AM=1/(1+AI/IM)$. Tương tự, ba tứ diện còn lại có cùng tỉ số thể tích. Bốn tứ diện có đỉnh $I$ và đáy là bốn mặt chia khối ban đầu, nên mỗi tỉ số bằng $1/4$. Suy ra $a+b=5$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Đặt tích hai biến để tìm cận và điều kiện đạt cận",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "8",
+        "prompt": "Cho $a,b>0$ thỏa $8ab-2=3(a^4+b^4)$. Tìm giá trị lớn nhất của $P=\\frac1{1+a^2}+\\frac1{1+b^2}+\\frac{ab}{1+3a^2b^2}$.",
+        "options": [],
+        "answer": "$\\max P=7/4$, đạt khi $a=b=1/\\sqrt3$.",
+        "solution": "Đặt $t=ab$. Vì $a^4+b^4\\ge2t^2$, giả thiết cho $6t^2-8t+2\\le0$, tức $1/3\\le t\\le1$. Đặt $s=a^2+b^2\\ge2t$. Ta có $\\frac{2}{1+t}-\\frac{2+s}{1+s+t^2}=\\frac{(1-t)(s-2t)}{(1+t)(1+s+t^2)}\\ge0$, nên hai phân thức đầu có tổng không vượt $2/(1+t)$. Vì $3t^2\\ge t$, phân thức cuối không vượt $t/(1+t)$. Vậy $P\\le(2+t)/(1+t)\\le7/4$. Dấu bằng buộc $t=1/3$ và $a=b$, và cặp đã nêu thỏa giả thiết."
+      }
+    ]
   }
 ]
