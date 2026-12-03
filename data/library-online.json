@@ -8603,5 +8603,60 @@
         "solution": "Đặt $t=a+b+c$. Cauchy–Schwarz cho $\\sqrt{a^2+b^2+c^2+4}\\ge(t+2)/2$. Theo AM–GM, $\\sqrt{(a+2c)(b+2c)}\\le(a+b+4c)/2$. Đặt $s=a+b$ thì $s(s+4c)\\le(2t)^2/3$ vì $4t^2-3s(s+4c)=(s-2c)^2$. Suy ra mẫu của phân thức thứ hai không vượt $2t^2/3$. Do đó $T\\le F(t)=8/(t+2)-27/(2t^2)$. Dấu của $F^{\\prime}(t)$ là dấu của $27(t+2)^2-8t^3=(6-t)(8t^2+21t+18)$. Vậy $F$ tăng trên $(0;6)$ rồi giảm trên $(6;+\\infty)$, đạt $F(6)=5/8$. Cả hai bước chặn đều đạt dấu bằng tại $a=b=c=2$."
       }
     ]
+  },
+  {
+    "ma": "mnineb",
+    "lop": 1,
+    "loai": "phieu-on-tap",
+    "slug": "dem-den-9-qua-tranh-phi-hanh-gia",
+    "tieu_de": "Phiếu Toán 1 · Đếm đến 9 qua tranh",
+    "nguon": "Biên tập từ My Nine Book của Jane Belk Moncure, Scholastic. Đã đối chiếu hình và dữ kiện các trang PDF 7–8, 16–19 và 22–24. Đáp án kiểm tra bằng phép đếm và phép tính trong phạm vi 10.",
+    "sourcePath": "Tiểu học/Book 09.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g1/addition-within-10",
+        "skill": "Gộp hai nhóm đồ chơi để tính tổng",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 7–8",
+        "prompt": "Có một nhóm phi hành gia đồ chơi trên ghế và một nhóm dưới cây. Đếm cả hai nhóm. Có tất cả bao nhiêu phi hành gia đồ chơi?\n\n![Hai nhóm phi hành gia đồ chơi ở ghế và dưới cây](/assets/img/dropbox/book09-phi-hanh-gia.png)",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "answer": "C",
+        "solution": "Có 2 phi hành gia trên ghế và 7 phi hành gia dưới cây. Cộng lại được $2+7=9$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g1/addition-within-10",
+        "skill": "Cộng số trống tìm được rồi so sánh với số bạn cần trống",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 16–19",
+        "prompt": "Có 9 chú lính đồ chơi, mỗi chú cần 1 chiếc trống. Bạn nhỏ tìm được 6 chiếc dưới bàn, 2 chiếc dưới lá và 1 chiếc sau tảng đá. Hỏi có đủ trống cho các chú lính không? Viết phép tính.\n\n![Những chiếc trống dưới bàn, dưới lá và sau tảng đá](/assets/img/dropbox/book09-trong-do-choi.png)",
+        "options": [],
+        "answer": "Có đủ, vì tìm được đúng 9 chiếc trống.",
+        "solution": "Cộng ba nhóm trống được $6+2+1=9$. Có 9 chú lính và 9 chiếc trống, nên mỗi chú nhận được đúng một chiếc."
+      },
+      {
+        "type": "sa",
+        "lesson": "g1/subtraction-within-10",
+        "skill": "Tìm số quả bóng còn lại sau khi một số quả bị nổ",
+        "levels": [
+          "TH"
+        ],
+        "sourceNumber": "trang 22–24",
+        "prompt": "Bạn nhỏ có 9 quả bóng bay. Có 5 quả bị nổ. Hỏi còn lại bao nhiêu quả bóng bay nguyên vẹn?\n\n![Các quả bóng nguyên và các quả bóng có vết nổ](/assets/img/dropbox/book09-bong-bay.png)",
+        "options": [],
+        "answer": "4",
+        "solution": "Có $9-5=4$ quả còn nguyên. Có thể kiểm tra lại bằng cách đếm các quả chưa nổ trong hình."
+      }
+    ]
   }
 ]
