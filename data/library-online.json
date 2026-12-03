@@ -5060,5 +5060,249 @@
         "solution": "Với phép cộng đầu, tính $10+30=40$ và $7+0=7$, rồi gộp được $47$. Phép cộng sau cho $30+20=50$, $6+2=8$, nên tổng là $58$."
       }
     ]
+  },
+  {
+    "ma": "tnrqvw",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 90,
+    "slug": "tuyen-chon-de-tham-khao-tot-nghiep-toan-2023",
+    "tieu_de": "Tuyển chọn đề tham khảo tốt nghiệp THPT Toán 2023",
+    "nguon": "Đề tham khảo của Bộ GD&ĐT, năm 2023. Đối chiếu năm trang đề và bảng đáp án ở trang PDF 6. Câu 31 và 41 được biên tập sang trả lời ngắn và đúng sai.",
+    "sourcePath": "Lớp 12/dap-an-va-loi-giai-chi-tiet-de-tham-khao-tot-nghiep-thpt-2023-mon-toan.pdf",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/integral-applications",
+        "skill": "Tính thể tích khối tròn xoay từ miền dưới parabol",
+        "sourceNumber": 29,
+        "prompt": "Miền phẳng giới hạn bởi $y=-x^2+2x$ và $y=0$ quay quanh $Ox$ tạo ra khối có thể tích bằng bao nhiêu?",
+        "answer": "D",
+        "solution": "Hai biên gặp nhau tại $x=0,2$. Dùng đĩa tròn cho $V=\\pi\\int_0^2(x^4-4x^3+4x^2)\\,dx=16\\pi/15$.",
+        "options": [
+          "$\\frac{16}{15}$",
+          "$\\frac{16\\pi}9$",
+          "$\\frac{16}9$",
+          "$\\frac{16\\pi}{15}$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính góc nhị diện bằng hai đường vuông góc giao tuyến",
+        "sourceNumber": 30,
+        "prompt": "Cho hình chóp $S.ABC$ có đáy $ABC$ vuông tại $B$, $SA\\perp(ABC)$, $SA=AB$. Góc giữa $(SBC)$ và $(ABC)$ bằng bao nhiêu?\n\n![Hình chóp S.ABC, đường SA vuông góc với đáy](/assets/img/dropbox/tn23-nhi-dien.png)",
+        "answer": "D",
+        "solution": "Đường $BC$ vuông góc với $AB$ và với phương của $SA$, nên vuông góc với $(SAB)$. Vì vậy $BA$ và $BS$ cùng vuông góc với giao tuyến $BC$. Tam giác $SAB$ vuông cân tại $A$, nên $\\angle SBA=45^\\circ$.",
+        "options": [
+          "$60^\\circ$",
+          "$30^\\circ$",
+          "$90^\\circ$",
+          "$45^\\circ$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đếm tham số cho ba giao điểm từ đồ thị",
+        "sourceNumber": 31,
+        "prompt": "Đồ thị hàm bậc ba $y=f(x)$ như hình. Có bao nhiêu giá trị nguyên $m$ để $f(x)=m$ có ba nghiệm thực phân biệt?\n\n![Đồ thị bậc ba với hai mức cực trị](/assets/img/dropbox/tn23-ba-giao-diem.png)",
+        "answer": "3",
+        "solution": "Tung độ cực tiểu là $-3$, cực đại là $1$. Đường $y=m$ cắt cả ba nhánh đơn điệu tại ba điểm phân biệt khi $-3<m<1$. Có ba giá trị nguyên $-2,-1,0$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm cặp khác màu có tổng hai số chẵn",
+        "sourceNumber": 33,
+        "prompt": "Hộp có 6 quả đỏ đánh số từ 1 đến 6 và 9 quả xanh đánh số từ 1 đến 9. Lấy hai quả ngẫu nhiên. Tính xác suất chúng khác màu và tổng hai số ghi trên chúng là số chẵn.",
+        "answer": "A",
+        "solution": "Tổng chẵn khi hai số cùng tính chẵn lẻ. Có $3\\cdot4$ cặp chẵn và $3\\cdot5$ cặp lẻ, tổng $27$. Số cách lấy hai quả bất kỳ là $\\binom{15}2=105$. Xác suất bằng $27/105=9/35$.",
+        "options": [
+          "$\\frac9{35}$",
+          "$\\frac{18}{35}$",
+          "$\\frac4{35}$",
+          "$\\frac17$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tính tích nghiệm của phương trình bậc hai theo lôgarit",
+        "sourceNumber": 34,
+        "prompt": "Tính tích các nghiệm của $(\\ln x)^2+2\\ln x-3=0$.",
+        "answer": "D",
+        "solution": "Đặt $t=\\ln x$. Phương trình $(t-1)(t+3)=0$ cho $x=e$ hoặc $x=e^{-3}$. Tích bằng $e^{-2}$.",
+        "options": [
+          "$\\frac1{e^3}$",
+          "$-2$",
+          "$-3$",
+          "$\\frac1{e^2}$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính khoảng cách từ đỉnh đáy tới mặt bên hình chóp đều",
+        "sourceNumber": 38,
+        "prompt": "Cho hình chóp đều $S.ABCD$ có chiều cao $a$ và $AC=2a$. Tính khoảng cách từ $B$ đến $(SCD)$.\n\n![Hình chóp tứ giác đều S.ABCD](/assets/img/dropbox/tn23-khoang-cach.png)",
+        "answer": "C",
+        "solution": "Đặt gốc ở tâm đáy, trục $x$ nằm trong đáy và vuông góc $CD$, hướng về $B$, còn trục $z$ thẳng đứng. Cạnh hình vuông bằng $a\\sqrt2$. Hai điểm $C,D$ có $x=-a/\\sqrt2$, $z=0$, nên mặt bên có phương trình $z=a+\\sqrt2x$. Với $B$, $x=a/\\sqrt2$, $z=0$. Khoảng cách là $2a/\\sqrt3=2a\\sqrt3/3$.",
+        "options": [
+          "$\\frac{\\sqrt3}3a$",
+          "$\\sqrt2a$",
+          "$\\frac{2\\sqrt3}3a$",
+          "$\\frac{\\sqrt2}2a$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Rút gọn bất phương trình với hai cơ số lôgarit",
+        "sourceNumber": 39,
+        "prompt": "Có bao nhiêu số nguyên $x$ thỏa $\\log_3\\frac{x^2-16}{343}<\\log_7\\frac{x^2-16}{27}$?",
+        "answer": "D",
+        "solution": "Đặt $u=x^2-16>0$. Nhân bất phương trình với $\\ln3\\ln7>0$, được $(\\ln7-\\ln3)\\ln u<3[(\\ln7)^2-(\\ln3)^2]$. Do đó $u<21^3=9261$, tương đương $16<x^2<9277$. Vậy $5\\le|x|\\le96$, có $2(96-5+1)=184$ số.",
+        "options": [
+          "$193$",
+          "$92$",
+          "$186$",
+          "$184$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Liên hệ hai nguyên hàm và đổi biến tích phân",
+        "sourceNumber": 40,
+        "prompt": "Cho $f$ liên tục, $F,G$ là hai nguyên hàm của $f$, với $F(4)+G(4)=4$ và $F(0)+G(0)=1$. Tính $\\int_0^2 f(2x)\\,dx$.",
+        "answer": "B",
+        "solution": "Hiệu giá trị của $F+G$ ở $4$ và $0$ bằng $3$, nên $2\\int_0^4f(u)\\,du=3$. Đặt $u=2x$ cho tích phân cần tìm bằng $\\frac12\\int_0^4 f(u)\\,du=3/4$.",
+        "options": [
+          "$3$",
+          "$\\frac34$",
+          "$6$",
+          "$\\frac32$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đếm nghiệm của đạo hàm để tìm điều kiện ba cực trị",
+        "sourceNumber": 41,
+        "prompt": "Xét hàm số $f(x)=-x^4+6x^2+mx$ với $m\\in\\mathbb R$.",
+        "answer": "TFTT",
+        "solution": "Đặt $g=f^{\\prime}=-4x^3+12x+m$. Đạo hàm $g^{\\prime}=12(1-x^2)$ đổi dấu tại $-1$ và $1$. Hai giá trị cực trị của $g$ lần lượt là $m-8$ và $m+8$. Hàm $f$ có ba điểm cực trị khi $g$ có ba nghiệm đơn, tức $m-8<0<m+8$. Khi $m=8$, một nghiệm của $g$ là nghiệm kép và $g$ không đổi dấu tại đó. Khoảng $(-8;8)$ chứa 15 số nguyên.",
+        "options": [
+          "$f^{\\prime}(x)=-4x^3+12x+m$.",
+          "Khi $m=8$, hàm số $f$ có ba điểm cực trị.",
+          "Hàm $f$ có ba điểm cực trị khi và chỉ khi $-8<m<8$.",
+          "Có $15$ giá trị nguyên của $m$ để $f$ có ba điểm cực trị."
+        ],
+        "levels": [
+          "NB",
+          "TH",
+          "VD",
+          "VD"
+        ]
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/integral-applications",
+        "skill": "Nhận ra đạo hàm tích rồi tính diện tích giữa hai đường",
+        "sourceNumber": 44,
+        "prompt": "Cho $f$ khả vi liên tục trên $\\mathbb R$ và $f(x)+xf^{\\prime}(x)=4x^3+4x+2$ với mọi $x$. Tính diện tích các miền hữu hạn giới hạn bởi $y=f(x)$ và $y=f^{\\prime}(x)$.",
+        "answer": "C",
+        "solution": "Vế trái là $(xf(x))^{\\prime}$. Lấy nguyên hàm rồi thế $x=0$ được $xf(x)=x^4+2x^2+2x$, nên $f(x)=x^3+2x+2$ kể cả tại $0$ do liên tục. Hiệu $f-f^{\\prime}=x(x-1)(x-2)$ triệt tiêu tại $0,1,2$, dương trên $(0;1)$ và âm trên $(1;2)$. Tích phân của trị tuyệt đối trên $[0;2]$ bằng $1/2$.",
+        "options": [
+          "$\\frac52$",
+          "$\\frac43$",
+          "$\\frac12$",
+          "$\\frac14$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Dựng mặt phẳng chứa đường thẳng và tính khoảng cách",
+        "sourceNumber": 46,
+        "prompt": "Trong $Oxyz$, cho $A(0;1;2)$ và $d\\colon\\frac{x-2}2=\\frac{y-1}2=\\frac{z-1}{-3}$. Mặt phẳng $(P)$ đi qua $A$ và chứa $d$. Tính khoảng cách từ $M(5;-1;3)$ đến $(P)$.",
+        "answer": "C",
+        "solution": "Lấy $D=(2;1;1)$ trên $d$ và vectơ chỉ phương $(2;2;-3)$. Tích có hướng của vectơ này với $\\overrightarrow{DA}=(-2;0;1)$ là $(2;4;4)$. Mặt phẳng là $x+2y+2z-6=0$. Thay $M$ vào công thức khoảng cách được $|5-2+6-6|/3=1$.",
+        "options": [
+          "$5$",
+          "$\\frac13$",
+          "$1$",
+          "$\\frac{11}3$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính khoảng cách từ tâm đáy hình nón đến mặt phẳng qua dây cung",
+        "sourceNumber": 48,
+        "prompt": "Khối nón có đỉnh $S$, chiều cao 8 và thể tích $800\\pi/3$. Hai điểm $A,B$ trên đường tròn đáy có $AB=12$. Tính khoảng cách từ tâm đáy $O$ đến mặt phẳng $(SAB)$.",
+        "answer": "C",
+        "solution": "Từ thể tích, $r=10$. Trung điểm $H$ của $AB$ có $OH=\\sqrt{10^2-6^2}=8$. Mặt phẳng $(SOH)$ vuông góc với $AB$ và cắt $(SAB)$ theo $SH$. Khoảng cách cần tìm bằng đường cao từ $O$ trong tam giác $SOH$ vuông cân, bằng $8\\cdot8/(8\\sqrt2)=4\\sqrt2$.",
+        "options": [
+          "$8\\sqrt2$",
+          "$\\frac{24}5$",
+          "$4\\sqrt2$",
+          "$\\frac5{24}$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Tối ưu khoảng cách theo diện tích và điều kiện không có góc tù",
+        "sourceNumber": 49,
+        "prompt": "Trong $Oxyz$, cho $A(0;0;10)$ và $B(3;4;6)$. Điểm $M$ thay đổi sao cho tam giác $OAM$ có diện tích 15 và không có góc tù. Giá trị nhỏ nhất của $MB$ thuộc khoảng nào?",
+        "answer": "B",
+        "solution": "Viết $M=(x;y;z)$. Diện tích cho $\\sqrt{x^2+y^2}=3$. Hai góc tại $O,A$ không tù tương đương $0\\le z\\le10$. Tích vô hướng tại $M$ bằng $9+z(z-10)\\ge0$, nên $z\\in[0;1]\\cup[9;10]$. Hình chiếu của $B$ lên $(Oxy)$ cách $O$ bằng $5$, vì thế khoảng cách ngang ngắn nhất tới đường tròn bán kính $3$ bằng $2$. Độ lệch đứng ngắn nhất là $3$, đạt tại $z=9$. Hai cận đạt đồng thời, nên $MB_{\\min}=\\sqrt{13}\\in(3;4)$.",
+        "options": [
+          "$(4;5)$",
+          "$(3;4)$",
+          "$(2;3)$",
+          "$(6;7)$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      }
+    ]
   }
 ]
