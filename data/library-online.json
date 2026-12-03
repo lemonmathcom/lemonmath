@@ -10701,5 +10701,134 @@
         "solution": "Đặt $t=ab$. Vì $a^4+b^4\\ge2t^2$, giả thiết cho $6t^2-8t+2\\le0$, tức $1/3\\le t\\le1$. Đặt $s=a^2+b^2\\ge2t$. Ta có $\\frac{2}{1+t}-\\frac{2+s}{1+s+t^2}=\\frac{(1-t)(s-2t)}{(1+t)(1+s+t^2)}\\ge0$, nên hai phân thức đầu có tổng không vượt $2/(1+t)$. Vì $3t^2\\ge t$, phân thức cuối không vượt $t/(1+t)$. Vậy $P\\le(2+t)/(1+t)\\le7/4$. Dấu bằng buộc $t=1/3$ và $a=b$, và cặp đã nêu thỏa giả thiết."
       }
     ]
+  },
+  {
+    "ma": "qnghsg",
+    "lop": 12,
+    "loai": "de-luyen",
+    "phut": 180,
+    "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-ngai-2019-2020",
+    "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Ngãi 2019–2020",
+    "nguon": "Đề chính thức ngày 06/12/2019, 180 phút. Đối chiếu đề PDF 92–93 và hướng dẫn 93–99 trong tuyển tập 118 đề học sinh giỏi Toán 12. Các câu 1b, 2a, 2b được chuyển dạng. Câu 2b ghi rõ gửi đầu tháng theo hướng dẫn gốc. Câu 2a đã đọc lại hoành độ từ đồ thị.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tách hệ đại số rồi dùng công thức góc ba",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1a",
+        "prompt": "Giải hệ $\\begin{cases}y+\\sqrt{x^2y+2x^2+2y+4}=2x^2+2,\\\\6y^2+2yx^2=6y+x.\\end{cases}$",
+        "options": [],
+        "answer": "$(0;0)$ và $(\\cos t;\\cos^2t)$ với $t\\in\\{\\pi/9,5\\pi/9,7\\pi/9\\}$.",
+        "solution": "Điều kiện $y\\ge-2$ vì biểu thức dưới căn là $(x^2+2)(y+2)$. Đặt $u=\\sqrt{y+2}$, $v=\\sqrt{x^2+2}$. Phương trình đầu thành $(u-v)(u+2v)=0$, nên $u=v$ hay $y=x^2$. Thế vào phương trình hai được $x(8x^3-6x-1)=0$. Với $x=\\cos t$, ba góc đã nêu cho ba nghiệm phân biệt của $4x^3-3x=1/2$. Phương trình bậc ba có nhiều nhất ba nghiệm, nên danh sách là đầy đủ."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đếm nghiệm theo hai nhánh của hàm mũ",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "1b",
+        "prompt": "Tìm tập tham số $m$ để $9\\cdot3^{x^2-2x}+(2m+11)3^{-x^2+2x-2}-4m+2=0$ có bốn nghiệm phân biệt nhỏ hơn $2$.",
+        "options": [
+          "$[5/2;13/5]$",
+          "$(5/2;13/5)$",
+          "$(5/2;55/17)$",
+          "$(13/5;55/17)$"
+        ],
+        "answer": "B",
+        "solution": "Đặt $t=3^{(x-1)^2+1}$. Với mỗi $t\\in(3;9)$ có hai nghiệm $x<2$. Với $t=3$ hoặc $t\\ge9$ chỉ có một nghiệm $x<2$, còn $t<3$ không có. Phương trình theo $t$ là $t^2+(2-4m)t+2m+11=0$. Để có bốn nghiệm cần và đủ hai nghiệm $t$ phân biệt trong $(3;9)$. Viết $2m=F(t)=(t^2+2t+11)/(2t-1)$. Đạo hàm có tử $2(t-4)(t+3)$. Hàm giảm từ $26/5$ đến $5$, rồi tăng từ $5$ đến $110/17$. Mức cắt cả hai nhánh phải thỏa $5<2m<26/5$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Đọc dấu đạo hàm qua vị trí tương đối giữa hai đồ thị",
+        "levels": [
+          "TH",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "sourceNumber": "2a",
+        "prompt": "Đồ thị $f^{\\prime}$ được cho trong hình. Xét $g(x)=\\frac12f(2x-1)+x^2-x-2019$.\n\n![Đồ thị f phẩy, có các điểm (-3,3), (1,-1) và (3,-3)](/assets/img/dropbox/quang-ngai-2019-2020-dao-ham.png)",
+        "options": [
+          "$g^{\\prime}(x)=f^{\\prime}(2x-1)+2x-1$.",
+          "$x=-1$ là điểm cực đại của $g$.",
+          "$x=1$ là điểm cực đại của $g$.",
+          "$g$ có đúng ba điểm cực trị."
+        ],
+        "answer": "TTFT",
+        "solution": "Đặt $t=2x-1$ thì $g^{\\prime}(x)=f^{\\prime}(t)+t$. So sánh đồ thị $f^{\\prime}(t)$ với đường $y=-t$, ta được ba giao điểm ứng với $t=-3,1,3$. Qua các giao điểm, dấu của $f^{\\prime}(t)+t$ lần lượt là $+,-,+,-$. Do đó $g$ đạt cực đại tại $x=-1,2$, và cực tiểu tại $x=1$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Tính khoản gửi đều đầu tháng bằng tổng cấp số nhân",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "2b",
+        "prompt": "Đầu mỗi tháng, anh Giàu gửi $5$ triệu đồng, lãi kép $0{,}65\\%$ mỗi tháng. Hỏi cuối tháng thứ $20$ có bao nhiêu triệu đồng, làm tròn đến hàng phần trăm?",
+        "options": [],
+        "answer": "107.11",
+        "solution": "Khoản đầu tiên hưởng lãi $20$ tháng, khoản cuối hưởng lãi $1$ tháng. Đặt $r=0{,}0065$. Tổng cuối tháng thứ $20$ là $5\\sum_{k=1}^{20}(1+r)^k=5(1+r)((1+r)^{20}-1)/r\\approx107{,}114365$ triệu đồng, nên nhập $107{,}11$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính chiều cao qua trọng tâm của một mặt bên",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3a",
+        "prompt": "Cho hình chóp $S.ABC$ với $(SAB)$ và $(SAC)$ cùng vuông góc với $(ABC)$. Đáy $ABC$ vuông cân tại $B$, $SB=a>0$, góc giữa $(SBC)$ và $(ABC)$ bằng $\\alpha$. Gọi $N$ là trung điểm $BC$. Gọi $G$ là trọng tâm $SBC$. Tính thể tích $G.ANC$ theo $a,\\alpha$.\n\n![Hình chóp SABC, trọng tâm G, trung điểm M và N, và hình vuông phụ ABCD](/assets/img/dropbox/quang-ngai-2019-2020-hinh-chop.png)",
+        "options": [],
+        "answer": "$a^3\\sin\\alpha\\cos^2\\alpha/36$.",
+        "solution": "Giao tuyến $SA$ của hai mặt phẳng cùng vuông góc với đáy thì vuông góc với đáy. Do $BC\\perp BA$ và $BC\\perp SA$, góc nhị diện tại $BC$ bằng $\\angle SBA=\\alpha$. Suy ra $SA=a\\sin\\alpha$, $AB=BC=a\\cos\\alpha$. Độ cao của trọng tâm $G$ so với đáy bằng $SA/3$. Diện tích $ANC$ bằng $AB\\cdot BC/4$. Nhân diện tích với chiều cao rồi chia $3$ được kết quả."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Đưa khoảng cách hai đường chéo nhau về khoảng cách tới mặt phẳng",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "3b",
+        "prompt": "Cho hình chóp $S.ABC$ với $(SAB)$ và $(SAC)$ cùng vuông góc với $(ABC)$. Đáy $ABC$ vuông cân tại $B$, $SB=a>0$, góc giữa $(SBC)$ và $(ABC)$ bằng $\\alpha$. Gọi $N$ là trung điểm $BC$. Gọi $M$ là trung điểm $AC$. Tìm $\\alpha$ để khoảng cách giữa $MN$ và $SC$ lớn nhất.\n\n![Hình chóp SABC, trọng tâm G, trung điểm M và N, và hình vuông phụ ABCD](/assets/img/dropbox/quang-ngai-2019-2020-hinh-chop.png)",
+        "options": [],
+        "answer": "$\\alpha=\\pi/4$. Khoảng cách lớn nhất bằng $a/4$.",
+        "solution": "Hoàn tất hình vuông $ABCD$. Trong tam giác $ABC$, $MN\\parallel AB\\parallel CD$, nên $MN$ song song với $(SCD)$. Vì $MN$ không song song $SC$, khoảng cách giữa hai đường bằng $d(M,(SCD))$. Do $M$ là trung điểm $AC$ và $C$ thuộc mặt phẳng, khoảng cách đó bằng $d(A,(SCD))/2$. Mặt phẳng $(SAD)$ vuông góc $CD$, nên $d(A,(SCD))$ là đường cao từ $A$ xuống $SD$ trong tam giác $SAD$ vuông tại $A$. Có $SA=a\\sin\\alpha$, $AD=a\\cos\\alpha$ và $SD=a$, nên khoảng cách giữa hai đường là $a\\sin(2\\alpha)/4\\le a/4$, đạt khi $\\alpha=\\pi/4$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm biến cố chia hết cho 15 khi tập chữ số không chứa 0",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "4",
+        "prompt": "Lập các số tự nhiên có bốn chữ số đôi một khác nhau từ tập $\\{1,2,3,4,5,6,7,8,9\\}$. Chọn đều một số. Tính xác suất chia hết cho $15$.",
+        "options": [],
+        "answer": "$1/28$.",
+        "solution": "Có $9\\cdot8\\cdot7\\cdot6=3024$ số. Số thuận lợi phải tận cùng bằng $5$, và tổng ba chữ số đầu chia $3$ dư $1$. Sau khi bỏ $5$, các lớp dư $0,1,2$ có lần lượt $3,3,2$ chữ số. Ba lớp dư cần có dạng $(0,0,1)$, $(0,2,2)$ hoặc $(1,1,2)$. Số cách chọn bộ ba chưa xếp lần lượt là $\\binom32\\cdot3=9$, $3\\binom22=3$, $\\binom32\\cdot2=6$. Xếp các bộ ba được $(9+3+6)3!=108$ số, nên xác suất bằng $108/3024=1/28$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dùng tính đơn điệu và hoàn thành bình phương để chặn phân thức",
+        "levels": [
+          "VD"
+        ],
+        "sourceNumber": "5",
+        "prompt": "Cho $f(x)=2019^x-2019^{-x}$. Biết $a+b>0$ và $f(a^2+b^2+ab+2)+f(-9a-9b)=0$. Tìm giá trị lớn nhất của $P=(4a+3b+1)/(a+b+10)$.",
+        "options": [],
+        "answer": "$\\max P=2$, đạt khi $(a;b)=(8;3)$.",
+        "solution": "Hàm $f$ lẻ và tăng nghiêm ngặt, nên điều kiện tương đương $a^2+b^2+ab+2=9a+9b$. Nhân $4$ và hoàn thành bình phương được $(2a+b-9)^2+3(b-3)^2=100$, suy ra $2a+b\\le19$. Vì $a+b+10>0$, ta có $P-2=(2a+b-19)/(a+b+10)\\le0$. Dấu bằng buộc $b=3$, $2a+b=19$, tức $(a;b)=(8;3)$, thỏa điều kiện."
+      }
+    ]
   }
 ]
