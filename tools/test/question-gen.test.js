@@ -170,6 +170,32 @@ test('kiểm lại câu vận dụng cao về lượng giác, tích phân và sa
   }
 });
 
+test('kiểm lại đáp số phân số, lối đi và cực trị bằng dữ kiện trong đề', () => {
+  const answer = (q) => (q.type === 'sa' ? q.key : q.opts['ABCD'.indexOf(q.key)]).replace(/\$|\\,/g, '');
+  for (const q of generateAdvancedLesson('g6/g6-add-subtract-fractions', 'VDC', 12)) {
+    const denominators = Array.from(q.q.matchAll(/\\dfrac\{1\}\{(\d+)\}/g), (m) => Number(m[1]));
+    assert.ok(denominators.length >= 4, q.q);
+    const sum = denominators.reduce((total, d) => total + 1 / d, 0);
+    const [, n, d] = /^\\dfrac\{(\d+)\}\{(\d+)\}$/.exec(answer(q)).map(Number);
+    assert.ok(Math.abs(n / d - sum) < 1e-14, q.q);
+  }
+  for (const q of generateAdvancedLesson('g9/quadratic-equations', 'VD', 12)) {
+    const [a, b, area] = Array.from(q.q.matchAll(/\$(\d+)\$/g), (m) => Number(m[1]));
+    const width = Number(answer(q).replace(',', '.'));
+    assert.ok(width > 0, q.q);
+    assert.strictEqual((a + 2 * width) * (b + 2 * width) - a * b, area, q.q);
+  }
+  for (const q of generateAdvancedLesson('g12/monotonicity-extrema', 'VDC', 12)) {
+    const [, a, b, s] = /\$\(-(\d+);(\d+)\)\$.*\$(\d+)\$/.exec(q.q).map(Number);
+    let count = 0;
+    for (let m = 1; m <= Math.max(a, b) ** 2; m++) {
+      const x = Math.sqrt(m);
+      if (-x > -a && x < b && x > s) count++;
+    }
+    assert.strictEqual(Number(answer(q)), count, q.q);
+  }
+});
+
 test('đáp án trắc nghiệm nằm đúng chỗ (kiểm lại bằng phép tính)', () => {
   // bảng nhân / chia: đọc hai số trong đề, tính lại
   for (const rel of ['g3/six-times-table', 'g3/nine-times-table', 'g2/two-times-table']) {

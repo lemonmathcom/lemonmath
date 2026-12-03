@@ -282,8 +282,11 @@ function linePlaneAngle(r) {
     [b, c, k * a]);
 }
 
+const additionalTopics = require('./question-gen-advanced-topics.js')({ int, pick, f, paren, numeric });
+
 module.exports = {
   ...require('./question-gen-advanced-extra.js')({ int, pick, f, paren, numeric }),
+  ...additionalTopics,
   'g6/two-fraction-problems': { VD: fractions, VDC: (r) => fractions(r, true) },
   'g6/ratio-percentage-problems': { VD: discount, VDC: (r) => discount(r, true) },
   'g6/divisibility-and-properties': { VDC: divisibility },
@@ -311,5 +314,5 @@ module.exports = {
   'g12/grouped-variance-sd': { VDC: varianceFrequency },
   'g12/total-probability-bayes': { VDC: priorProbability },
   'g12/derivative-real-problems': { VDC: constrainedTank },
-  'g12/angle-formulas-space': { VD: linePlaneAngle }
+  'g12/angle-formulas-space': { VD: linePlaneAngle, ...additionalTopics['g12/angle-formulas-space'] }
 };
