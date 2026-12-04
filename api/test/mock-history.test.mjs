@@ -68,12 +68,21 @@ try {
   const drills = await mock(code, 'list', { after: second.after });
   assert.deepEqual(drills.attempts, [drill]);
   assert.deepEqual((await mock(code, 'paper', { id: drillPaper.id })).paper, drillPaper);
+  const goal = { exam: 'spt', date: '2027-05-30', target: 600, updatedAt: Date.now() };
+  const newGoal = { ...goal, target: 650, updatedAt: goal.updatedAt + 1 };
+  assert.deepEqual((await mock(code, 'goals', { goals: [goal] })).goals, [goal]);
+  assert.deepEqual((await mock(code, 'goals', { goals: [newGoal] })).goals, [newGoal]);
+  assert.deepEqual((await mock(code, 'goals', { goals: [goal] })).goals, [newGoal]);
+  assert.deepEqual((await mock(other, 'goals')).goals, []);
+  assert.equal((await mock(code, 'goals', { goals: [{ ...goal, target: 900 }] }, 400)).error, 'bad_mock_goal');
+  assert.equal((await mock(code, 'goals', { goals: [{ ...goal, date: '2027-02-29' }] }, 400)).error, 'bad_mock_goal');
   assert.equal((await mock(code, 'put', { attempt: { ...attempt, score: 20000 } }, 400)).error, 'bad_mock_attempt');
   assert.equal((await mock(code, 'list', { after: -1 }, 400)).error, 'bad_mock_cursor');
   assert.equal((await call('sync', { code, data: { nick: 'Kiểm thử' } })).data.nick, 'Kiểm thử');
   assert.deepEqual((await mock(code, 'list', { after: drills.after })).attempts, []);
   await call('delete', { code });
   assert.equal((await mock(code, 'list', {}, 404)).error, 'no_journey');
+  assert.equal((await mock(code, 'goals', {}, 404)).error, 'no_journey');
   assert.deepEqual((await mock(other, 'list')).attempts, []);
   console.log('Mock history: exact answers, versioned solutions, immutable retries, paging, code isolation and deletion passed.');
 } finally {

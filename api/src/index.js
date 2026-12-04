@@ -1080,6 +1080,7 @@ async function journeyDelete(req, env) {
 /* A paper version is stored once per learning code. Submissions are immutable and
  * have a sequence for incremental sync, independent of the student's device clock. */
 const MOCK_PAPER = /^(hsa|vact|tsa|spt|h-sca|v-sat|sp2e|bo-cong-an):(vi-VN|en):[0-9a-f]{12}$/;
+const MOCK_SCORES = { hsa: 5000, vact: 3000, tsa: 4000, spt: 700, 'h-sca': 4000, 'v-sat': 15000, sp2e: 1000, 'bo-cong-an': 3500 };
 const MOCK_UUID = /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/;
 const MOCK_TYPES = new Set(['mc', 'multi', 'tf', 'sa', 'match', 'tl']);
 const MOCK_PAGE = 25;
@@ -1145,6 +1146,27 @@ async function journeyMocks(req, env) {
   if (!journey) fail(404, 'no_journey');
   if (journey.updated_at < now - DAY) {
     await env.DB.prepare('UPDATE journeys SET updated_at = MAX(updated_at, ?) WHERE id = ?').bind(now, id).run();
+  }
+  if (b.action === 'goals') {
+    const goals = b.goals ?? [];
+    if (!Array.isArray(goals) || goals.length > Object.keys(MOCK_SCORES).length) fail(400, 'bad_mock_goal');
+    const writes = goals.map((goal) => {
+      if (!goal || !Object.hasOwn(MOCK_SCORES, goal.exam) || !mockInt(goal.target, 1, MOCK_SCORES[goal.exam]) ||
+          !mockInt(goal.updatedAt, 1e12, now + DAY) || typeof goal.date !== 'string' ||
+          !/^[1-9]\d{3}-\d{2}-\d{2}$/.test(goal.date)) fail(400, 'bad_mock_goal');
+      const date = new Date(goal.date + 'T00:00:00Z');
+      if (!Number.isFinite(date.getTime()) || date.toISOString().slice(0, 10) !== goal.date) fail(400, 'bad_mock_goal');
+      return env.DB.prepare(
+        'INSERT INTO journey_mock_goals (journey_id, exam, exam_date, target, updated_at) VALUES (?, ?, ?, ?, ?) ' +
+        'ON CONFLICT (journey_id, exam) DO UPDATE SET exam_date=excluded.exam_date, target=excluded.target, ' +
+        'updated_at=excluded.updated_at WHERE excluded.updated_at > journey_mock_goals.updated_at'
+      ).bind(id, goal.exam, goal.date, goal.target, goal.updatedAt);
+    });
+    if (writes.length) await env.DB.batch(writes);
+    const { results } = await env.DB.prepare(
+      'SELECT exam, exam_date AS date, target, updated_at AS updatedAt FROM journey_mock_goals WHERE journey_id = ?'
+    ).bind(id).all();
+    return json({ goals: results });
   }
   if (b.action === 'list') {
     const after = b.after ?? 0;
