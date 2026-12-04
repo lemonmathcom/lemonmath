@@ -21787,7 +21787,7 @@
     "slug": "toan-9-phieu-he-thuc-vi-et-tong-va-tich-hai-nghiem",
     "tieu_de": "Phiếu ôn tập Toán 9 · Hệ thức Vi-ét, tổng và tích của hai nghiệm",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 42–44. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 42–44, đối chiếu hướng dẫn giải trang PDF 61–63. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
     "questions": [
       {
         "sourceNumber": "1",
@@ -21969,6 +21969,19 @@
         "prompt": "Phương trình $x^2-2kx-5=0$ có hai nghiệm $x_1,x_2$. Lập phương trình bậc hai có hai nghiệm $1/x_1$ và $1/x_2$.",
         "answer": "$5x^2+2kx-1=0$.",
         "solution": "Hai nghiệm ban đầu có tổng $2k$ và tích $-5$. Hai nghịch đảo có tổng $-2k/5$ và tích $-1/5$. Lập phương trình theo tổng và tích rồi nhân hai vế với $5$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5a",
+        "type": "sa",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Phương trình $-38x^2+41x-3=0$ có một nghiệm bằng $1$. Tìm nghiệm còn lại.",
+        "answer": "3/38",
+        "solution": "Theo Vi-ét, tích hai nghiệm là $(-3)/(-38)=3/38$. Vì một nghiệm bằng $1$, nghiệm kia bằng $3/38$. Hệ số $41$ được xác nhận từ phần hướng dẫn giải của bản in, trang PDF 62.",
         "options": []
       }
     ]
