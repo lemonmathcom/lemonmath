@@ -14671,11 +14671,11 @@
   {
     "ma": "bgtyhs",
     "lop": 12,
-    "loai": "phieu-on-tap",
+    "loai": "de-luyen",
     "slug": "hsg-toan-12-tan-yen-2018-2019-trang-dau",
-    "tieu_de": "Phiếu Toán 12 · Cụm Tân Yên · Trang đầu 2018–2019",
+    "tieu_de": "Đề luyện Toán 12 · Cụm Tân Yên · Học sinh giỏi 2018–2019",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
-    "nguon": "Đề thi thử Cụm Tân Yên, Bắc Giang, ngày 23/12/2018. PDF 343 trong tuyển tập 118 đề. Nhập các câu 2–8 sau khi tính lại. Hai bảng biến thiên cắt từ bản đề.",
+    "nguon": "Đề thi thử chọn học sinh giỏi cụm Tân Yên ngày 23/12/2018, trang PDF 343–348 của tuyển tập 118 đề Toán 12. Bỏ các câu số phức I.1, I.30 và I.36. Một số câu đã được đổi dạng. Lời giải lưu ý những câu có nhiều lựa chọn đúng, thiếu dữ kiện hoặc có phương án in sai.",
     "questions": [
       {
         "sourceNumber": "2",
@@ -14790,8 +14790,563 @@
           "Có ba điểm cực trị.",
           "Giá trị cực tiểu bằng $0$."
         ]
+      },
+      {
+        "sourceNumber": "I.9",
+        "type": "tf",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "TH"
+        ],
+        "prompt": "Xét tính đúng, sai của các đẳng thức logarit sau.",
+        "answer": "TTTF",
+        "solution": "Dùng $\\ln e=1$, $\\ln(e^2)=2$ và quy tắc logarit của tích.",
+        "options": [
+          "$\\ln(2e)=1+\\ln2$",
+          "$\\ln(e^2)=2$",
+          "$\\ln(2e^2)=2+\\ln2$",
+          "$\\ln(e^2)=1$"
+        ]
+      },
+      {
+        "sourceNumber": "I.10",
+        "type": "mc",
+        "lesson": "g12/review-integrals",
+        "skill": "Tính tích phân và ứng dụng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm nguyên hàm của $f(x)=1/(5x-2)$ trên từng khoảng xác định.",
+        "answer": "B",
+        "solution": "Đặt $u=5x-2$ thì $du=5\\,dx$, nên nguyên hàm là $\\frac15\\ln\\lvert 5x-2\\rvert+C$.",
+        "options": [
+          "$5\\ln\\lvert 5x-2\\rvert+C$",
+          "$\\frac15\\ln\\lvert 5x-2\\rvert+C$",
+          "$\\ln\\lvert 5x-2\\rvert+C$",
+          "$-\\frac12\\ln\\lvert 5x-2\\rvert+C$"
+        ]
+      },
+      {
+        "sourceNumber": "I.11",
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Trong $Oxyz$, gọi $H$ là hình chiếu vuông góc của $M(-3;2;-5)$ lên $(Oxz)$. Tìm $H$.",
+        "answer": "C",
+        "solution": "Hình chiếu lên $(Oxz)$ giữ nguyên hoành độ và cao độ, đưa tung độ về $0$.",
+        "options": [
+          "$(-3;2;0)$",
+          "$(0;2;0)$",
+          "$(-3;0;-5)$",
+          "$(0;2;-5)$"
+        ]
+      },
+      {
+        "sourceNumber": "I.12",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Chọn hàm số có đồ thị như hình.\n\n![Đồ thị có hai nhánh hướng lên, đối xứng qua trục tung](/assets/img/dropbox/tan-yen-2018-cau-12.png)",
+        "answer": "A",
+        "solution": "Đồ thị đối xứng qua $Oy$, hai nhánh hướng lên và có duy nhất một cực tiểu ở $x=0$. Phương án A có $y'=4x(2x^2+3)$, đúng các đặc điểm đó.",
+        "options": [
+          "$y=2x^4+3x^2-2$",
+          "$y=2x^3+3x^2-2$",
+          "$y=2x^4-3x^2-2$",
+          "$y=-2x^4-3x^2-2$"
+        ]
+      },
+      {
+        "sourceNumber": "I.13",
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm mặt phẳng qua $A(1;2;0)$ và vuông góc với đường thẳng $d$ có tham số $(x,y,z)=(-1+2t,t,1-t)$.",
+        "answer": "D",
+        "solution": "Chọn pháp tuyến $(2,1,-1)$ bằng vectơ chỉ phương của $d$. Thế tọa độ $A$ vào phương trình cho hệ số tự do bằng $-4$.",
+        "options": [
+          "$2x+y+z-4=0$",
+          "$x+2y-z+4=0$",
+          "$2x-y-z+4=0$",
+          "$2x+y-z-4=0$"
+        ]
+      },
+      {
+        "sourceNumber": "I.14",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Đồ thị hàm số nào dưới đây có tiệm cận ngang?",
+        "answer": "B",
+        "solution": "Với phương án B, chia cả tử và mẫu cho $x$ rồi lấy giới hạn ở hai đầu khoảng vô hạn, được $2$ và $-2$. Các phương án còn lại có giá trị không bị chặn ở hai đầu.",
+        "options": [
+          "$y=x^4-2x^2+2$",
+          "$y=\\frac{\\sqrt{4x^2+1}}{x-2}$",
+          "$y=\\frac{x^2+1}{x-1}$",
+          "$y=x^3-3x^2+1$"
+        ]
+      },
+      {
+        "sourceNumber": "I.15",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Theo bảng biến thiên, phương trình $f(x)-2=0$ có bao nhiêu nghiệm?\n\n![Bảng biến thiên có hai đỉnh ở mức 3 và đáy ở mức 1](/assets/img/dropbox/tan-yen-2018-cau-15.png)",
+        "answer": "4",
+        "solution": "Mức $2$ nằm giữa các giá trị cực tiểu $1$ và cực đại $3$. Mỗi trong bốn khoảng đơn điệu đều có đúng một nghiệm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.16",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm giá trị lớn nhất của $f(x)=2x^4-2x^2+2018$ trên đoạn $[-1;2]$.",
+        "answer": "2042",
+        "solution": "Đặt $t=x^2\\in[0;4]$. Hàm lồi $2t^2-2t+2018$ lớn nhất tại một đầu mút. So sánh $2018$ và $2042$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.17",
+        "type": "mc",
+        "lesson": "g12/review-integrals",
+        "skill": "Tính tích phân và ứng dụng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tính $I=\\int_0^1\\frac{x}{x+1}\\,dx$.",
+        "answer": "C",
+        "solution": "Viết $\\frac{x}{x+1}=1-\\frac1{x+1}$ rồi tích phân cho $I=1-\\ln2$.",
+        "options": [
+          "$1+\\ln2$",
+          "$2-\\ln2$",
+          "$1-\\ln2$",
+          "$2+\\ln2$"
+        ]
+      },
+      {
+        "sourceNumber": "I.18",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một người gửi cùng số tiền $a$ vào đầu mỗi tháng, với lãi kép $0{,}7\\%$ mỗi tháng. Hết $24$ tháng số dư là $40$ triệu đồng. Giá trị nào gần nhất với $a$?",
+        "answer": "C",
+        "solution": "Với $q=1{,}007$, khoản đầu tiên hưởng lãi $24$ tháng, khoản cuối hưởng lãi $1$ tháng. Tổng số dư là $aq(q^{24}-1)/(q-1)$. Giải được $a\\approx1\\,525\\,717{,}71$ đồng. Thời điểm đầu tháng được ghi rõ theo quy ước phù hợp với các phương án của đề.",
+        "options": [
+          "$1\\,500\\,000$ đồng",
+          "$1\\,525\\,717$ đồng",
+          "$1\\,525\\,718$ đồng",
+          "$1\\,525\\,500$ đồng"
+        ]
+      },
+      {
+        "sourceNumber": "I.19",
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $A(4;3;2)$, $B(-1;-2;1)$ và $C(-2;2;-1)$. Mặt phẳng nào đi qua $A$ và vuông góc với $BC$?",
+        "answer": "C",
+        "solution": "Vectơ $\\overrightarrow{BC}=(-1,4,-2)$, nên có thể lấy pháp tuyến $(1,-4,2)$. Thế $A$ cho hệ số tự do $4$.",
+        "options": [
+          "$x-4y-2z-4=0$",
+          "$x-4y-2z+4=0$",
+          "$x-4y+2z+4=0$",
+          "$x+4y-2z-4=0$"
+        ]
+      },
+      {
+        "sourceNumber": "I.20",
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tính tổng các nghiệm thực của $\\log_4(x+12)\\log_x2=1$.",
+        "answer": "4",
+        "solution": "Điều kiện $x>0$ và $x\\ne1$. Đổi cơ số cho $\\ln(x+12)=2\\ln x$, tức $x^2-x-12=0$. Chỉ $x=4$ hợp lệ.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.21",
+        "type": "tl",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $d_1:(x,y,z)=(1+2u,-1-u,u)$, $d_2:(x,y,z)=(-1+v,-1,-v)$ và $(P):x+y+z-1=0$. Tìm đường thẳng vuông góc $(P)$ và cắt cả $d_1,d_2$.",
+        "answer": "$(x,y,z)=(1/5,-3/5,-2/5)+t(1,1,1)$.",
+        "solution": "Gọi $U,V$ là giao điểm với $d_1,d_2$. Đặt $V-U=k(1,1,1)$. Từ tung độ có $k=u$, từ cao độ có $v=-2u$, và từ hoành độ được $-2-4u=u$. Suy ra $u=-2/5$, do đó $U=(1/5,-3/5,-2/5)$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.22",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để $y=x^3+mx-1/(3x)$ đồng biến trên $(0;+\\infty)$.",
+        "answer": "D",
+        "solution": "Đạo hàm bằng $3x^2+m+1/(3x^2)$. Tổng hai số hạng dương có giá trị nhỏ nhất $2$, đạt khi $x=1/\\sqrt3$. Vì vậy $m\\ge-2$, kể cả trường hợp đạo hàm chỉ triệt tiêu tại một điểm.",
+        "options": [
+          "$m\\le1$",
+          "$m\\le0$",
+          "$m\\ge-1$",
+          "$m\\ge-2$"
+        ]
+      },
+      {
+        "sourceNumber": "I.23",
+        "type": "mc",
+        "lesson": "g12/review-integrals",
+        "skill": "Tính tích phân và ứng dụng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tính diện tích phần tô đậm giữa $y=2x^2-1$ và $y=\\sqrt{2-x^2}$.\n\n![Miền tô đậm trên parabol và dưới nửa đường tròn](/assets/img/dropbox/tan-yen-2018-cau-23.png)",
+        "answer": "C",
+        "solution": "Giải $\\sqrt{2-x^2}=2x^2-1$ với vế phải không âm, được $x=\\pm1$. Tích phân hàm căn trên $[-1;1]$ bằng $1+\\pi/2$, còn tích phân parabol bằng $-2/3$. Diện tích là $5/3+\\pi/2$.",
+        "options": [
+          "$(3\\pi+2)/6$",
+          "$(3\\pi-2)/6$",
+          "$(3\\pi+10)/6$",
+          "$(3\\pi+10)/3$"
+        ]
+      },
+      {
+        "sourceNumber": "I.24",
+        "type": "sa",
+        "lesson": "g12/review-integrals",
+        "skill": "Tính tích phân và ứng dụng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Biết $\\int_1^2\\frac{x^3\\,dx}{\\sqrt{x^2+1}-1}=a\\sqrt5+b\\sqrt2+c$, với $a,b,c$ hữu tỉ. Tính $a+b+c$.",
+        "answer": "5/2",
+        "solution": "Nhân liên hợp, hàm dưới dấu tích phân thành $x(\\sqrt{x^2+1}+1)$. Nguyên hàm là $(x^2+1)^{3/2}/3+x^2/2$. Thay cận cho $a=5/3,b=-2/3,c=3/2$, có tổng $5/2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.25",
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tứ diện đều $ABCD$ có cạnh $5$. Tính thể tích khối nón có đỉnh tại một đỉnh tứ diện và đáy là hình tròn nội tiếp mặt đối diện.",
+        "answer": "C",
+        "solution": "Bán kính nội tiếp mặt đều là $5\\sqrt3/6$. Chiều cao nón bằng chiều cao tứ diện, $5\\sqrt6/3$. Suy ra thể tích $\\frac13\\pi(5\\sqrt3/6)^2(5\\sqrt6/3)=125\\pi\\sqrt6/108$.",
+        "options": [
+          "$25\\pi\\sqrt6/108$",
+          "$125\\pi\\sqrt3/108$",
+          "$125\\pi\\sqrt6/108$",
+          "$25\\pi\\sqrt6/36$"
+        ]
+      },
+      {
+        "sourceNumber": "I.26",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để $4^x-2(m+1)2^x+3m-8=0$ có hai nghiệm trái dấu.",
+        "answer": "C",
+        "solution": "Đặt $t=2^x>0$. Đa thức bậc hai theo $t$ phải có một nghiệm trong $(0;1)$ và một nghiệm lớn hơn $1$. Điều kiện cần và đủ là $P(0)=3m-8>0$ và $P(1)=m-9<0$.",
+        "options": [
+          "$-1<m<9$",
+          "$m<8/3$",
+          "$8/3<m<9$",
+          "$m<9$"
+        ]
+      },
+      {
+        "sourceNumber": "I.27",
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Có bao nhiêu số nguyên $m$ để $(2\\sin x-1)/(\\sin x+3)=m$ có nghiệm trong $[0;\\pi]$?",
+        "answer": "1",
+        "solution": "Đặt $t=\\sin x\\in[0;1]$. Hàm $(2t-1)/(t+3)$ tăng, từ $-1/3$ đến $1/4$. Giá trị nguyên duy nhất là $0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.28",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Gọi $S$ là tập các giá trị nguyên $m$ làm cho giá trị nhỏ nhất của $y=\\lvert\\ln x-2x^2+m\\rvert$ trên $[1;e]$ đạt mức thấp nhất có thể. Tính tổng các phần tử của $S$.",
+        "answer": "90",
+        "solution": "Hàm $2x^2-\\ln x$ tăng từ $2$ đến $2e^2-1\\approx13{,}78$. Giá trị nhỏ nhất của trị tuyệt đối có thể bằng $0$ và xảy ra đúng khi $m$ nằm trong đoạn giá trị đó. Các số nguyên từ $2$ đến $13$ có tổng $90$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.29",
+        "type": "tl",
+        "lesson": "g12/review-integrals",
+        "skill": "Tính tích phân và ứng dụng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $f$ trên $\\mathbb R\\setminus\\{-1,5\\}$ với $f'(x)=1/(x^2-4x-5)$, $f(1)=1$ và $f(7)=-\\frac13\\ln2$. Các dữ kiện có xác định được $f(0)+f(-3)$ hay không?",
+        "answer": "Không xác định duy nhất.",
+        "solution": "Trên mỗi khoảng của miền xác định, $f(x)=\\frac16\\ln\\left\\lvert\\frac{x-5}{x+1}\\right\\rvert+C$, với hằng số độc lập trên từng khoảng. Điều kiện tại $1$ xác định $f(0)$, còn điều kiện tại $7$ chỉ xác định hằng số trên $(5;+\\infty)$. Hằng số trên $(-\\infty;-1)$ tùy ý, nên $f(-3)$ tùy ý.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.31",
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "TH"
+        ],
+        "prompt": "Đồ thị của $f'$ như hình. Xét tính đúng, sai của các nhận định về khoảng nghịch biến của $g(x)=f(1-x^2)$.\n\n![Đồ thị đạo hàm cắt trục hoành tại 1 và 2](/assets/img/dropbox/tan-yen-2018-cau-31.png)",
+        "answer": "TTFF",
+        "solution": "Khi $x\\ne0$, ta có $1-x^2<1$, nên $f'(1-x^2)>0$ theo đồ thị. Do $g'(x)=-2xf'(1-x^2)$, hàm $g$ tăng trên $(-\\infty;0)$ và giảm trên $(0;+\\infty)$.",
+        "options": [
+          "$g$ nghịch biến trên $(1;2)$.",
+          "$g$ nghịch biến trên $(1/2;+\\infty)$.",
+          "$g$ nghịch biến trên $(-2;-1)$.",
+          "$g$ nghịch biến trên $(-1;1)$."
+        ]
+      },
+      {
+        "sourceNumber": "I.32",
+        "type": "sa",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Qua $M(1;2;5)$ có bao nhiêu mặt phẳng cắt các trục tại $A,B,C$ sao cho $OA=OB=OC\\ne0$?",
+        "answer": "4",
+        "solution": "Phương trình có dạng $x\\pm y\\pm z=k$, sau khi chọn hệ số $x$ dương. Thế $M$ xác định $k=1\\pm2\\pm5$, luôn khác $0$. Bốn cách chọn dấu cho bốn mặt phẳng.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.33",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm các giá trị $m$ để $y=\\lvert x^5-5x^3+5x^2+10m-1\\rvert$ có đúng bốn điểm cực trị.",
+        "answer": "Không có giá trị $m$.",
+        "solution": "Đặt $p(x)=x^5-5x^3+5x^2+10m-1$. Ta có $p'=5x(x-1)^2(x+2)$, nên $p$ có hai cực trị tại $-2,0$, với giá trị lần lượt $10m+27$ và $10m-1$. Hai điểm ấy vẫn là cực trị của $\\lvert p\\rvert$, kể cả khi giá trị bằng $0$. Các cực trị thêm là nghiệm của $p$ ở trong ba khoảng đơn điệu, kể cả nghiệm có thể tại $1$. Nếu hai giá trị cực trị khác dấu thì có ba nghiệm như vậy. Nếu chúng cùng dấu hoặc một giá trị bằng $0$ thì có một nghiệm như vậy. Do đó số cực trị chỉ có thể là $3$ hoặc $5$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.34",
+        "type": "tl",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $A(1;0;0)$, $B(0;2;0)$, $C(0;0;3)$. Tìm đường thẳng qua tâm đường tròn ngoại tiếp $ABC$, song song $(Oxy)$ và vuông góc $AB$.",
+        "answer": "$(x,y,z)=(13/98,40/49,135/98)+t(2,1,0)$.",
+        "solution": "Tâm $I=(x,y,z)$ thỏa $-x+2y=3/2$, $-x+3z=4$ do cách đều ba đỉnh, và $x+y/2+z/3=1$ do nằm trong mặt phẳng tam giác. Giải được $I=(13/98,40/49,135/98)$. Chọn vectơ chỉ phương $(2,1,0)$ vuông góc $\\overrightarrow{AB}=(-1,2,0)$. Các vectơ chỉ phương trong lựa chọn của bản gốc lại song song $AB$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.35",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai hình vuông $ABCD$ và $ABEF$ cạnh $1$ nằm trên hai mặt phẳng vuông góc. Lấy $H\\in ED$ sao cho $EH=ED/3$ và $S$ trên tia đối của $HB$ sao cho $SH=BH/3$. Tính thể tích đa diện $ABCDSEF$.",
+        "answer": "$11/18$.",
+        "solution": "Chọn $A=(0,0,0),B=(1,0,0),D=(0,1,0),E=(1,0,1)$. Lăng trụ tam giác $ADF.BCE$ có thể tích $1/2$. Từ $H=(2/3,1/3,2/3)$, suy ra $S=(5/9,4/9,8/9)$, nằm ngoài lăng trụ chỉ qua mặt $DCEF$ có phương trình $y+z=1$. Mặt này có diện tích $\\sqrt2$, khoảng cách của $S$ đến nó là $1/(3\\sqrt2)$. Phần chóp thêm có thể tích $1/9$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.37",
+        "type": "sa",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Có bao nhiêu mặt phẳng tiếp xúc đồng thời với ba mặt cầu $(x+3)^2+(y-2)^2+(z-4)^2=1$, $x^2+(y-2)^2+(z-4)^2=4$ và $x^2+y^2+z^2+4x-4y-1=0$?",
+        "answer": "2",
+        "solution": "Chọn pháp tuyến đơn vị $(u,v,w)$ và định hướng sao cho khoảng cách có dấu từ tâm thứ nhất là $1$. Tâm thứ hai chênh $(3,0,0)$, nên $1+3u=\\pm2$, cho $u=1/3$ hoặc $-1$. Tâm thứ ba chênh $(1,0,-4)$ và bán kính $3$, nên $1+u-4w=\\pm3$. Trường hợp $u=-1$ có $w=0$ và bị loại. Với $u=1/3$ chỉ $w=-5/12$ cho pháp tuyến đơn vị, và có hai dấu cho $v$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.38",
+        "type": "mc",
+        "lesson": "g12/review-integrals",
+        "skill": "Tính tích phân và ứng dụng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $f'$ liên tục trên $[0;1]$, $f(0)=1$, $\\int_0^1(f'(x))^2\\,dx=1/30$ và $\\int_0^1(2x-1)f(x)\\,dx=-1/30$. Tính $\\int_0^1 f(x)\\,dx$.",
+        "answer": "D",
+        "solution": "Tích phân từng phần cho $\\int_0^1 x(1-x)f'(x)\\,dx=-1/30$. Mặt khác $\\int_0^1[x(1-x)]^2\\,dx=1/30$. Do đó $\\int_0^1[f'(x)+x(1-x)]^2\\,dx=0$ và tính liên tục cho $f'=x^2-x$. Từ $f(0)=1$ thu được $f(x)=1-x^2/2+x^3/3$, rồi tích phân cho $11/12$.",
+        "options": [
+          "$1/30$",
+          "$11/30$",
+          "$11/4$",
+          "$11/12$"
+        ]
+      },
+      {
+        "sourceNumber": "I.39",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Đáy của lăng trụ đứng tam giác $ABC.A'B'C'$ là tam giác đều cạnh $4$. Tính khoảng cách giữa $AA'$ và $BC$.",
+        "answer": "$2\\sqrt3$.",
+        "solution": "Trong đáy, kẻ đường cao $AH$ đến $BC$. Vì $AA'$ vuông góc mặt đáy, $AH$ vuông góc cả $AA'$ và $BC$. Độ dài đường cao của tam giác đều cạnh $4$ bằng $2\\sqrt3$. Các số nguyên in ở phần lựa chọn của PDF đều khác kết quả này.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.40",
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật, $SA\\perp(ABCD)$, $AB=SA=a$ và $AC=2a$. Tính góc giữa $SD$ và $BC$.",
+        "answer": "A",
+        "solution": "Vì $AD\\parallel BC$, góc cần tìm là góc nhọn tại $D$ trong tam giác vuông $SAD$. Ta có $AD=\\sqrt3a$, nên $\\tan\\angle SDA=1/\\sqrt3$.",
+        "options": [
+          "$30^\\circ$",
+          "$60^\\circ$",
+          "$90^\\circ$",
+          "$45^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "II.1.1",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để $y=x^3-3(m+1)x+m-2$ đạt cực đại tại $x=-1$.",
+        "answer": "0",
+        "solution": "Đạo hàm tại $-1$ bằng $-3m$ nên $m=0$. Khi đó $y''(-1)=-6<0$, xác nhận cực đại.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.1.2",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để $y=x^3/3+(2-m)x^2+(4-2m)x-m^2-3m-8$ đồng biến trên $(-1/2;+\\infty)$.",
+        "answer": "$m\\le2$.",
+        "solution": "Đạo hàm $x^2+(4-2m)(x+1)$. Trên khoảng đề bài, $x+1>0$, nên $m\\le2$ cho đạo hàm không âm và không triệt tiêu trên khoảng con nào. Ngược lại tại $x=0$ đạo hàm là $4-2m$, nên cần $m\\le2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.1.3",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để ba điểm cực trị của $y=x^4-4(m-1)x^2+2m-1$ là ba đỉnh của tam giác đều.",
+        "answer": "$m=1+\\sqrt[3]{3}/2$.",
+        "solution": "Đặt $t=m-1>0$. Ba cực trị có hoành độ $0,\\pm\\sqrt{2t}$. Độ cao của tam giác là $4t^2$, nửa cạnh đáy bằng $\\sqrt{2t}$. Tam giác đều khi $4t^2=\\sqrt{6t}$, tức $t^3=3/8$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.2",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải $(2\\sin x-3)(4\\sin^2x-6\\sin x+3)=1+3\\sqrt[3]{6\\sin x-4}$.",
+        "answer": "$x=\\pi/6+2k\\pi$ hoặc $x=5\\pi/6+2k\\pi$, $k\\in\\mathbb Z$.",
+        "solution": "Đặt $u=2\\sin x-2$ và $v=\\sqrt[3]{3u+2}$. Vế trái ban đầu là $u^3-1$, do đó $u^3=3v+2$ và $v^3=3u+2$. Lấy hiệu cho $(u-v)(u^2+uv+v^2+3)=0$, suy ra $u=v$. Phương trình $u^3-3u-2=(u-2)(u+1)^2=0$ trên $[-4;0]$ cho $u=-1$. Vậy $\\sin x=1/2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.3.1",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hình chóp tứ giác đều $S.ABCD$ có $AB=a$, chiều cao $h$. Gọi $M,N,P$ là trung điểm $AB,AD,SC$. Tính diện tích thiết diện qua $M,N,P$.",
+        "answer": "$\\frac{a^2}{2}\\sqrt{1+\\frac{h^2}{2a^2}}$.",
+        "solution": "Đặt $A=(0,0,0), B=(a,0,0), D=(0,a,0)$ và $S=(a/2,a/2,h)$. Mặt cắt có phương trình $z=\\frac{h}{2a}(x+y-a/2)$. Ngoài $M,N,P$, mặt cắt gặp $SB,SD$ tại hai điểm có tọa độ hình chiếu $(7a/8,a/8)$ và $(a/8,7a/8)$. Hình chiếu ngũ giác theo thứ tự $(a/2,0),(7a/8,a/8),(3a/4,3a/4),(a/8,7a/8),(0,a/2)$ có diện tích $a^2/2$ theo công thức tọa độ. Nhân hệ số diện tích $\\sqrt{1+(h/(2a))^2+(h/(2a))^2}$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.3.2",
+        "type": "tl",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $A(1;-1;0)$, $B(2;0;3)$ và $(P):x-2y-2z+4=0$. Tìm $M\\in(P)$ sao cho $AM=\\sqrt{61}$ và $MB\\perp AB$.",
+        "answer": "$(6;5;0)$ và $(-2;-5;6)$.",
+        "solution": "Điều kiện vuông góc cho $x+y+3z=11$. Giao với $(P)$ có dạng $(6-4t,5-5t,3t)$. Bình phương $AM$ được $61-100t+50t^2$. Cho bằng $61$ thì $t=0$ hoặc $2$, cho hai điểm đã nêu.",
+        "options": []
       }
-    ]
+    ],
+    "phut": 120
   },
   {
     "ma": "pthsgj",
