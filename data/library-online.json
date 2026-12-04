@@ -23658,5 +23658,169 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tncgoc",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-he-thuc-canh-va-goc-trong-tam-giac-vuong",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Hệ thức về cạnh và góc trong tam giác vuông",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 92–94, hướng dẫn 106–108. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ vuông tại $A$ có $AB=14$ cm và $\\angle C=30^\\circ$. Cạnh huyền $BC$ dài bao nhiêu?",
+        "answer": "C",
+        "solution": "Vì $\\sin C=AB/BC=1/2$, nên $BC=28$ cm. Hai dữ kiện còn lại suy ra $\\angle B=60^\\circ$ và $AC=14\\sqrt3$ cm.",
+        "options": [
+          "$26$ cm",
+          "$14\\sqrt3$ cm",
+          "$28$ cm",
+          "$14$ cm"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tf",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Tam giác $ABC$ vuông tại $B$, có $\\angle A=52^\\circ$ và $AC=15$ cm. Xét các phát biểu sau. Các độ dài gần đúng được làm tròn đến một chữ số thập phân.",
+        "answer": "TTFT",
+        "solution": "Góc $C$ bằng $90^\\circ-52^\\circ$. Hai cạnh góc vuông là $15\\cos52^\\circ\\approx9{,}2$ cm và $15\\sin52^\\circ\\approx11{,}8$ cm.",
+        "options": [
+          "$\\angle C=38^\\circ$.",
+          "$AB\\approx9{,}2$ cm.",
+          "$BC\\approx10{,}5$ cm.",
+          "$BC\\approx11{,}8$ cm."
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải tam giác $ABC$ vuông tại $A$, biết $AB=7\\sqrt2$ cm và $AC=11$ cm. Làm tròn độ dài đến hai chữ số thập phân và góc đến độ.",
+        "answer": "$BC\\approx14{,}80$ cm, $\\angle B\\approx48^\\circ$, $\\angle C\\approx42^\\circ$.",
+        "solution": "Pythagore cho $BC=\\sqrt{98+121}=\\sqrt{219}$ cm. Từ $\\tan B=11/(7\\sqrt2)$ suy ra $\\angle B\\approx48^\\circ$. Hai góc nhọn phụ nhau.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $MNP$ có $\\angle N=70^\\circ$, $\\angle P=38^\\circ$ và đường cao $MI=8$ cm. Tính diện tích theo cm², làm tròn đến hai chữ số thập phân ở bước cuối.\n\n![Tam giác MNP với chân đường cao I nằm giữa N và P](/assets/img/dropbox/tn9-canhgoc-4.png)",
+        "answer": "52.61",
+        "solution": "Hai hình chiếu cho $NI=8\\cot70^\\circ$ và $IP=8\\cot38^\\circ$. Vì $I$ nằm giữa $N$ và $P$, diện tích bằng $32(\\cot70^\\circ+\\cot38^\\circ)\\approx52{,}60518$ cm². Bản in dùng giá trị tang đã làm tròn ở bước trung gian nên ra $52{,}68$ cm².",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ có $AB=12$ cm, $AC=16$ cm và $BC=20$ cm. Các góc $A,B,C$ làm tròn đến độ lần lượt bằng bao nhiêu?",
+        "answer": "B",
+        "solution": "Vì $12^2+16^2=20^2$, góc $A$ vuông. Từ $\\sin B=16/20$ suy ra $B\\approx53^\\circ$, do đó $C\\approx37^\\circ$.",
+        "options": [
+          "$80^\\circ,62^\\circ,38^\\circ$",
+          "$90^\\circ,53^\\circ,37^\\circ$",
+          "$90^\\circ,58^\\circ,32^\\circ$",
+          "$90^\\circ,37^\\circ,53^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Xét cấu hình hình thang trong bản in với $AB\\parallel CD$, $AB=AD=10$ cm, $\\angle BAD=120^\\circ$, $BC\\perp BD$ và $BC=14$ cm. Kiểm tra các dữ kiện có đồng thời thỏa mãn hay không.\n\n![Hình thang trong bản in, có góc A bằng 120 độ và đường chéo BD vuông góc với BC](/assets/img/dropbox/tn9-canhgoc-6.png)",
+        "answer": "Không tồn tại hình thang thỏa đồng thời các dữ kiện. Điều kiện về góc và các cạnh $AB,AD$ buộc $BC=10$ cm.",
+        "solution": "Tam giác $ABD$ cân tại $A$ nên $\\angle ABD=30^\\circ$. Theo định lý cosin, $BD=10\\sqrt3$ cm. Do hai đáy song song, $\\angle BDC=30^\\circ$. Tam giác $BCD$ vuông tại $B$ nên $BC=BD\\tan30^\\circ=10$ cm, mâu thuẫn với $BC=14$ cm. Lời giải in dùng $BC=14$ nhưng bỏ qua độ dài $BD$ đã được xác định.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong hình, $ABC$ là tam giác đều cạnh $8$ cm, $M$ nằm trên tia đối của tia $BC$ và $\\angle AMB=42^\\circ$. Tính $AM$ theo xentimét, làm tròn đến hai chữ số thập phân.\n\n![Tam giác đều ABC có điểm M trên phần kéo dài của BC về phía B](/assets/img/dropbox/tn9-canhgoc-7.png)",
+        "answer": "10.35",
+        "solution": "Đường cao từ $A$ xuống $BC$ dài $4\\sqrt3$ cm. Trong tam giác vuông tạo bởi $A,M$ và chân đường cao, $\\sin42^\\circ=4\\sqrt3/AM$. Do đó $AM\\approx10{,}35404$ cm, làm tròn thành $10{,}35$ cm. Bản in ghi $10{,}34$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Theo hình, $P,M,N$ thẳng hàng theo thứ tự đó, $OP\\perp PN$, $ON=9$ cm, $\\angle OMP=60^\\circ$ và $\\angle ONP=38^\\circ$. Diện tích tam giác $OMN$ làm tròn đến hàng đơn vị bằng bao nhiêu?\n\n![Tam giác OMN tô đậm với P, M, N thẳng hàng](/assets/img/dropbox/tn9-canhgoc-8.png)",
+        "answer": "D",
+        "solution": "Ta có $OP=9\\sin38^\\circ$, $PN=9\\cos38^\\circ$ và $PM=OP/\\tan60^\\circ$. Diện tích là $OP(PN-PM)/2\\approx10{,}79$ cm².",
+        "options": [
+          "$7$ cm²",
+          "$8$ cm²",
+          "$9$ cm²",
+          "$11$ cm²"
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ cân tại $A$ có $\\angle BAC=30^\\circ$ và trung tuyến $BM$. Tính số đo $\\angle CBM$ theo độ, làm tròn đến độ.\n\n![Tam giác ABC với trung tuyến BM cắt đường cao AH](/assets/img/dropbox/tn9-canhgoc-9.png)",
+        "answer": "51",
+        "solution": "Gọi $H$ là trung điểm $BC$ và $G=AH\\cap BM$. Ta có $AH\\perp BC$, $\\angle BAH=15^\\circ$ và $GH=AH/3$. Vậy $\\tan\\angle CBM=GH/BH=1/(3\\tan15^\\circ)$, cho số đo xấp xỉ $51^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$ vuông tại $A$, có $BC=a$, $AC=b$, $AB=c$. Tia phân giác từ $B$ cắt $AC$ tại $D$. Chứng minh $\\tan(\\angle B/2)=b/(a+c)$.\n\n![Phân giác BD của tam giác ABC vuông tại A](/assets/img/dropbox/tn9-canhgoc-10.png)",
+        "answer": "$\\tan(\\angle B/2)=b/(a+c)$.",
+        "solution": "Định lý đường phân giác cho $AD/DC=c/a$. Vì $AD+DC=b$, suy ra $AD=bc/(a+c)$. Trong tam giác vuông $ABD$, $\\tan(\\angle B/2)=AD/AB=b/(a+c)$.",
+        "options": []
+      }
+    ]
   }
 ]
