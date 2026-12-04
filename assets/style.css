@@ -506,6 +506,7 @@ pre { max-width: 100%; overflow-x: auto; padding: 12px 14px; border: 2px solid v
 .katex-wide { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: bottom; padding: 2px 0; -webkit-overflow-scrolling: touch; }
 @media screen {
   /* Keep each inline formula together. Only a formula wider than its container needs to scroll. */
+  .lesson[data-pagefind-body] .katex:not(.katex-display > .katex),
   :is(.mpb-content, .mpb-choices, .qz-q, .qz-opts, .qz-tf, .qz-expl, .qz-keys,
       .ex-q, .ex-hint, .ex-sol-b, [data-mock-exam]) .katex:not(.katex-display > .katex),
   .paper-prose [data-question-type] .katex:not(.katex-display > .katex) {
