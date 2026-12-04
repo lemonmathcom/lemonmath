@@ -1,5 +1,8 @@
 'use strict';
 
+const { createHash } = require('node:crypto');
+const corrections = require('../data/lesson-mini-test-corrections.json');
+
 const { parseQuiz, LEVELS, render } = require('./render.js');
 const { generateLesson, generateAdvancedLesson, hash, rng } = require('./question-gen.js');
 
@@ -60,7 +63,16 @@ function selectMiniTests(body, lessonKey, lang) {
       || Number(!!b.generated) - Number(!!a.generated) || a.tie - b.tie;
     similar.push(available.sort(compare)[0]);
   }
-  return { similar, harder };
+  const reviewed = corrections[lang + '/' + lessonKey];
+  if (!reviewed) return { similar, harder };
+  // Identify the question by its original content so edits cannot move to a
+  // different question when the mini tests are reordered.
+  const applyCorrection = (item) => {
+    const original = JSON.stringify([item.q, item.opts, item.key]);
+    const fingerprint = createHash('sha256').update(original).digest('hex');
+    return { ...item, ...reviewed[fingerprint] };
+  };
+  return { similar: similar.map(applyCorrection), harder: harder.map(applyCorrection) };
 }
 
 function quizMarkdown(items) {

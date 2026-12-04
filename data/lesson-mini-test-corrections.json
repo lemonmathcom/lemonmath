@@ -1,0 +1,1215 @@
+{
+  "en/g1/subtract-1-digit-from-2-digit": {
+    "0b22941323c402c4b8d2a46e72af7e9f831b8bb56ddcdbc096c7f095c8132a36": {
+      "expl": "$58-6=52$. A gives $51$, while B and D both give $53$."
+    }
+  },
+  "en/g1/squares-circles-triangles-rectangles": {
+    "316e75cf7b02294d43013f0721a331b184510aa2231714500e6bca0729c9b120": {
+      "expl": "The four right angles make this a rectangle. Its two different side lengths show it is not a square.",
+      "q": "A shape has four right angles, two equal long sides and two equal short sides. Which shape is it?"
+    }
+  },
+  "en/g1/number-bonds": {
+    "2ecd0fa7058a657a68184036ee64d16dc45a577ebfc9d2e38f1b3c7137fdd481": {
+      "expl": "Taking $2$ away from $5$ leaves $3$. Option B, $7$, comes from adding $5+2$."
+    }
+  },
+  "en/g1/cubes-and-cuboids": {
+    "751e406d2dd3be025b3554d557e615e6bdd2b83a3ff3a052dc256920ebf52baa": {
+      "expl": "The long biscuit box has rectangular faces and edges of different lengths. The die is a cube.",
+      "q": "Which object is shaped like a rectangular box with at least two different edge lengths?",
+      "opts": [
+        "A ball.",
+        "A long rectangular biscuit box",
+        "A cube-shaped die",
+        "A clock face. "
+      ]
+    },
+    "93aa3777393c81b4aefaf04a14b27c384cde48012a6bc41f913a18960c1a27e0": {
+      "expl": "All six faces of a cube are squares. A square is also a rectangle, and square is the more specific name.",
+      "q": "What is the most specific name for the shape of each face of a cube?"
+    },
+    "e991d4f80f4a22adefc73543ff013860aa1040003fd81f0211d390d9e412b86d": {
+      "expl": "A standard die has six equal square faces, so the most specific name is cube.",
+      "q": "What is the most specific name for the shape of a standard six-sided die?"
+    }
+  },
+  "vi/g1/subtract-1-digit-from-2-digit": {
+    "a5881074b2e8c057827d7d71a5b65b0a53d2246958db929805907e729a8a0301": {
+      "expl": "$58-6=52$. Phương án A bằng $51$, còn B và D đều bằng $53$."
+    }
+  },
+  "vi/g1/squares-circles-triangles-rectangles": {
+    "118d8f9b0aeab2b7ba2fce41193ef0ad4c202442fcca86f34fbe7bb6cc73c69e": {
+      "expl": "Hình có bốn góc vuông nên là hình chữ nhật. Hai độ dài cạnh khác nhau cho thấy hình không phải hình vuông.",
+      "q": "Hình có bốn góc vuông, hai cạnh dài bằng nhau và hai cạnh ngắn bằng nhau. Đó là hình gì?"
+    }
+  },
+  "vi/g1/number-bonds": {
+    "1e84c3bd23761e1ea33e50125f09a85cf1a38748e0103222e4f49f61009deb0e": {
+      "expl": "Lấy $5$ bớt $2$ còn $3$. Kết quả $7$ ở B là tổng $5+2$."
+    }
+  },
+  "vi/g1/cubes-and-cuboids": {
+    "587c1995ad5f2887b9f1d08ee8d718297359171c62e8f3d75108fd18e9315577": {
+      "expl": "Hộp bánh dài có các mặt là hình chữ nhật và có các cạnh dài ngắn khác nhau. Viên xúc xắc hình lập phương có các cạnh bằng nhau.",
+      "q": "Đồ vật nào có dạng khối hộp chữ nhật với ít nhất hai cạnh khác độ dài?",
+      "opts": [
+        "Quả bóng.",
+        "Hộp bánh dài dạng chữ nhật",
+        "Viên xúc xắc hình lập phương",
+        "Mặt đồng hồ. "
+      ]
+    },
+    "2e6b1e20937bdf08479b3af290fdce3874913969acec3c8da8fe107ceb4af7eb": {
+      "expl": "Xúc xắc có sáu mặt là các hình vuông bằng nhau. Tên cụ thể nhất của khối này là khối lập phương.",
+      "q": "Tên cụ thể nhất của khối có hình dạng như viên xúc xắc sáu mặt vuông là gì?"
+    },
+    "f1da53def1dd2a12d67025f5adaa688bd2e786f4087de064830ef3ab5577b892": {
+      "expl": "Hộp có các mặt là hình chữ nhật và các cạnh dài ngắn khác nhau, nên đó là khối hộp chữ nhật. Khối lập phương có tất cả các cạnh bằng nhau.",
+      "q": "Hộp bút có các mặt là hình chữ nhật và chiều dài lớn hơn chiều rộng. Hộp có dạng khối gì?"
+    }
+  },
+  "en/g2/regroup-add-1-digit": {
+    "42bef059ab13c45f415957f458846e5244be2cb8327690620ee1a92fdd692bf9": {
+      "expl": "$46+6=52$. A gives $51$, while B and D both give $53$."
+    }
+  },
+  "en/g2/regroup-add-2-digit": {
+    "a1489da0612e3185f1e4e0f7583976bd435c4ad229d2dbd427601e6210a4285f": {
+      "expl": "$9+6=15$, so write $5$ in the ones column and carry $1$ ten. The tens total is $2+3+1=6$, giving $65$. Forgetting to carry gives $55$ in B."
+    }
+  },
+  "en/g2/regroup-subtract-1-digit": {
+    "73b30e952609843859543c53fe30c3a4ad317a26fa3964cf64b26528750d331c": {
+      "expl": "$42-6=36$. The other differences are $41-6=35$, $43-6=37$ and $44-6=38$."
+    }
+  },
+  "en/g2/add-within-1000-no-regrouping": {
+    "8b41419ec65ee765044386e1248e1a5f51914b00a6c55c7f5d717662978cd6ca": {
+      "expl": "$27$ tens and $36$ tens are $63$ tens, equal to $630$."
+    }
+  },
+  "en/g2/days-hours-minutes": {
+    "d983f16d649a8f0d5328a373eaf6f7939e7ad8f09fc9e745024f366c17af2d94": {
+      "expl": "The 1st and 8th are Sundays, one week apart. Three more days takes us to Wednesday the 11th. November has 30 days.",
+      "q": "November 2026 begins on a Sunday and has 30 days. Decide whether each statement is true or false."
+    }
+  },
+  "en/g2/broken-lines-quadrilaterals": {
+    "9788d60912fd6d9de76fde43d0fe9638a616b07274d5fabc6378a0557d84d889": {
+      "expl": "Joining the points in order A, B, C, D gives the three segments AB, BC and CD."
+    }
+  },
+  "en/g2/division-facts-for-2": {
+    "8f5b534a01ab5609b463bc3812e80739871cf9915e1933bd697f6ba20fd84784": {
+      "expl": "$35\\div5=7$ because $5\\times7=35$."
+    }
+  },
+  "en/g2/certain-possible-impossible": {
+    "f2086410246f7a6fd348a76fe47f5af6e7bd4ce53700a19ff52d68809ee6a807": {
+      "expl": "Every marble in the bag is red or blue, so drawing a red or blue marble is certain."
+    }
+  },
+  "vi/g2/subtract-within-1000-no-regrouping": {
+    "9acdb99e403c743a56e8db30fa500144cb93de60acd3295faa108d465ce7ffc8": {
+      "expl": "Tách $145=100+40+5$. Ta có $372-100=272$, $272-40=232$ và $232-5=227$. Nếu lấy chữ số lớn trừ chữ số bé ở từng hàng thì được $233$, là phương án B."
+    }
+  },
+  "vi/g2/days-hours-minutes": {
+    "92368fc57b6776ab04056d1a4d663d3ae2df1854e5d2c6ecb1683f835cdcbf3f": {
+      "expl": "Ngày 1 và ngày 8 đều là Chủ nhật vì cách nhau đúng 7 ngày. Ba ngày sau ngày 8 là thứ Tư, ngày 11. Tháng 11 có 30 ngày.",
+      "q": "Tháng 11 năm 2026 bắt đầu vào Chủ nhật và có 30 ngày. Xét các nhận định sau."
+    }
+  },
+  "vi/g2/certain-possible-impossible": {
+    "11ce94dc40036fb7896053cebbca5cfbe108a1040f1c9d6ca3adfc196421d0b3": {
+      "expl": "Túi chỉ có bi đỏ và bi xanh, nên chắc chắn lấy được bi đỏ hoặc bi xanh."
+    }
+  },
+  "en/g3/addition-within-100000": {
+    "10d0c5151c695b3b0842bdfdbfbf4b7c0eb91ff73e4bd3c9aa4a575c30e1ea5a": {
+      "expl": "$90\\,000-36\\,275=53\\,725$. Taking the larger digit minus the smaller digit in each column incorrectly gives $66\\,275$."
+    },
+    "df0f6428a75161366d49e968028ac788878524d40b100d8950d620ebfb3aede5": {
+      "expl": "$82\\,500-47\\,800=34\\,700$. Taking the larger digit minus the smaller digit in each column incorrectly gives $45\\,300$."
+    }
+  },
+  "en/g3/right-angles": {
+    "072a580b2ca1b984ce4b681f657fd3137a80a8948ccef1faf8e84c3d84ea2a0e": {
+      "expl": "A rectangular book has four right angles. At one o'clock the hands are 30° apart, and the other two options describe acute angles.",
+      "q": "Which of these shows a right angle?",
+      "opts": [
+        "The two clock hands at $1$ o'clock.",
+        "Two roof edges meeting at 60°",
+        "A corner of a rectangular book",
+        "A V with a 45° opening"
+      ]
+    },
+    "f36ab60483c14598ce61ce38188a8eebedf8a1a4cd8100346e38861f479a97df": {
+      "expl": "The cut removes one original right angle. The new corners are obtuse, leaving the other three right angles.",
+      "q": "A rectangular sheet has four right angles. Cut off one corner by joining points inside the two sides that meet there, with neither point at an endpoint. How many right angles remain?"
+    },
+    "6a79bed0322423568f3e9edde3f24b60609eb269dab9aae53c79e4cc7f502180": {
+      "expl": "With the right-angle corner of the set square at O and one edge aligned, the other edge lines up exactly only if the angle is a right angle. The side lengths and a visual guess do not determine the angle.",
+      "q": "To test the angle at O, place the right-angle vertex of a set square at O and line up one of its edges with one side of the angle. Then compare the other edges."
+    }
+  },
+  "en/g3/millimetres": {
+    "7101e9445e92af448d3f021af49d98191dcc3fdeeb56a95eeac2db1ac26e7504": {
+      "expl": "$2\\ \\text{kg}=2000\\ \\text{g}$, so $2\\ \\text{kg}\\ 50\\ \\text{g}=2050\\ \\text{g}$."
+    }
+  },
+  "en/g3/division-with-remainders": {
+    "83a003e1795bb3be6f295d344a9b224adae1760a596a3d3e7d00d065985b43ca": {
+      "expl": "$47=7\\times6+5$. Seven rows seat $42$ people, and the remaining $5$ need an eighth row."
+    },
+    "792e704faa95a196994f3e290eee8a935c948ce858a48c61249e993d09247992": {
+      "expl": "$23=5\\times4+3$, with $3<5$. A remainder of $8$, as in option A, is too large."
+    }
+  },
+  "en/g3/multiply-2-digit-by-1-digit": {
+    "9318c3cf08e3558bf67e08f7bf4944831835f63b4f98836bb6e59917595bad55": {
+      "expl": "$17\\times4=68$. A, B and C give $51$, $72$ and $64$, respectively."
+    }
+  },
+  "en/g3/two-step-problems": {
+    "a2841ac076354ae501224eb4677f45854547262c02560817204760fcab1031bd": {
+      "expl": "Three lots of $5$ kg plus $8$ kg total $3\\times5+8=23$ kg. Adding $3+5+8$ would give option B, $16$."
+    }
+  },
+  "en/g3/numerical-expressions": {
+    "d760ff80c1bfc30d0d449cea053622d5831903f0874d6bb187a04d57337fc8d9": {
+      "expl": "Division and multiplication are calculated from left to right. $72\\div8=9$, then $9\\times3=27$. Doing $8\\times3$ first would give option A, $3$."
+    }
+  },
+  "en/g3/roman-numerals": {
+    "101c08ffebbb56ee11a8fb5eaa8bdc8e308a1c9820471c770e281b8e9aa98326": {
+      "expl": "XVI is $10+5+1=16$. XIV, in option D, is $10+4=14$."
+    }
+  },
+  "en/g3/rounding-to-tens-hundreds": {
+    "0745bf55251ec7951b9fc7b316f1dacb46ef57cfcf705e1eb5ac8ff09e88b127": {
+      "expl": "Round $48$ to $50$ and $63$ to $60$ to estimate $110$. Rounding $48$ down to $40$ instead would give $100$."
+    }
+  },
+  "en/g3/addition-within-10000": {
+    "4d332be61a873e300673223b7e9c63a51088687eba31aa8c2965cac23c00eb5c": {
+      "expl": "$4800-1950=2850$. Subtracting the smaller digit from the larger in each column without regrouping would incorrectly give $3150$."
+    },
+    "542c5d2ceea6de7ce5d9c5147ba1f154c961aca120f2fae051c35c71deec67f4": {
+      "expl": "$6000-2475=3525$. Subtracting the smaller digit from the larger in each column without regrouping would incorrectly give $4475$."
+    },
+    "103d3553ed700c10ecaf933c32aa2379ffd227b40bff881cb2b968d657496c93": {
+      "expl": "a) False. Regroup to subtract $15-7=8$ in the ones column. b) True. The remaining digits come from $9-4=5$, $11-8=3$ and $5-2=3$. c) True. Adding back gives $3358+2847=6205$. d) False. $3358<4000$."
+    }
+  },
+  "en/g3/area-square-centimetres": {
+    "22e08c5eb3f4624820d3c76b66e58a9dff2c15ec71514bdff296ed9db8945b88": {
+      "expl": "The area is $7\\times7=49$ square centimetres. Option B, $14$, adds two sides instead."
+    }
+  },
+  "en/g3/data-tables": {
+    "a62bdc47863b142c75f5cc478336ee8923de20145d132b4de03c41c6ba5f6b43": {
+      "expl": "Add the three counts to get $8+5+7=20$ children.",
+      "q": "In a survey, 8 children chose apples, 5 chose bananas and 7 chose oranges. Each child chose one fruit. How many children took part?"
+    }
+  },
+  "en/g3/eight-times-table": {
+    "2dc54a3df3760912138af013a4af51ef34b4348755b96cd95c30de726f5e24c4": {
+      "expl": "$72\\div8=9$ because $8\\times9=72$. The product $8\\times8=64$ is option D."
+    }
+  },
+  "en/g3/seven-times-table": {
+    "6370db6bb71529f2ccc1d23a29077b178a255db523d3f21f84507442392098fb": {
+      "expl": "$63\\div7=9$ because $7\\times9=63$. The product $7\\times8=56$ is option A."
+    }
+  },
+  "vi/g3/right-angles": {
+    "2330de6aac66a833e085bcf659d551428886760a171e0d1d1af17ef5e34929eb": {
+      "expl": "Nhát cắt bỏ một góc vuông cũ và tạo hai góc tù. Ba góc vuông cũ còn lại không đổi.",
+      "q": "Một tờ giấy hình chữ nhật có bốn góc vuông. Cắt bỏ một góc bằng đường thẳng đi qua hai điểm nằm trong hai cạnh kề góc đó, không qua đầu mút cạnh. Tờ giấy còn lại bao nhiêu góc vuông?"
+    },
+    "a60d37e9a6fd5eab924706d085882212799f9013e9870414a063650cab3819c0": {
+      "expl": "Quyển vở hình chữ nhật có góc vuông. Góc giữa hai kim lúc 1 giờ là 30°, còn hai góc được cho ở B và D đều là góc nhọn.",
+      "q": "Trường hợp nào sau đây có góc vuông?",
+      "opts": [
+        "Hai kim đồng hồ lúc $1$ giờ.",
+        "Hai mép mái tạo góc 60°",
+        "Góc quyển vở hình chữ nhật",
+        "Hai nét chữ V tạo góc 45°"
+      ]
+    },
+    "2315d7b5a602d0cc00be599f3d3f8f9b45ac9e269007f0111d22da7427075d99": {
+      "expl": "Khi đã đặt đúng đỉnh và một cạnh, cạnh ê-ke còn lại trùng với cạnh của góc khi và chỉ khi góc đó vuông. Độ dài cạnh và việc nhìn bằng mắt không quyết định kết quả.",
+      "q": "Đặt đỉnh góc vuông của ê-ke tại O và cho một cạnh của góc vuông trùng với một cạnh của góc cần kiểm tra. Sau đó so sánh hai cạnh còn lại."
+    }
+  },
+  "vi/g3/multiply-2-digit-by-1-digit": {
+    "c6eef2c9b801242664709fa9d42e0a69e71c100f0725201c1f931b2d9d512050": {
+      "expl": "$17\\times4=68$. Ba phương án A, B, C lần lượt có giá trị $51$, $72$, $64$."
+    }
+  },
+  "vi/g3/rounding-to-tens-hundreds": {
+    "2a4b1641e9603499b060fb682ddd24481a4d3ab962ec3e901f6fd87e653226a1": {
+      "expl": "Làm tròn $48$ thành $50$ và $63$ thành $60$, rồi cộng được $110$. Nếu làm tròn $48$ xuống $40$ thì được $100$ ở D."
+    }
+  },
+  "vi/g3/addition-within-10000": {
+    "dab340005c80abc0ae7424ad5b8a5186238adf650861b1279c9edb7309b0cc1b": {
+      "expl": "a) Sai. Mượn để tính $15-7=8$ ở hàng đơn vị. b) Đúng. Các hàng còn lại lần lượt cho $9-4=5$, $11-8=3$ và $5-2=3$. c) Đúng. Cộng kiểm tra được $3358+2847=6205$. d) Sai. $3358<4000$."
+    }
+  },
+  "en/g4/adding-large-numbers": {
+    "be5d3bf706b90db7f812038084726471aedd29359294d4f04c6dd762519a5920": {
+      "expl": "$500\\,000-237\\,469=262\\,531$. Taking the larger digit minus the smaller in each column without regrouping incorrectly gives $337\\,469$."
+    }
+  },
+  "en/g4/basic-property-of-fractions": {
+    "83aed49d7328b0e05e033e58834388995fe685f6763697545bd5c833c0e670ad": {
+      "expl": "Dividing both parts of $3/6$ by $3$ gives $1/2$. Thus option B represents one half."
+    },
+    "7e86bb19971dd11151cd893d1bbaecd1f3c76abe868a09d29f2b9fd51af801ab": {
+      "expl": "a) True, multiply both parts by $2$. b) True, multiply both parts by $2$. c) False, $2\\times6=12$ but $5\\times3=15$. d) True, divide both parts by $4$."
+    }
+  },
+  "en/g4/event-frequency": {
+    "46e5031f80d2f8739c41330081039ca94fd405ef2b30677b8f7f2d4bbbc90e95": {
+      "expl": "Each trial belongs to exactly one class, so it contributes to exactly one count. Adding all the class counts therefore gives the number of trials.",
+      "q": "Each trial is recorded in exactly one category. What does the sum of the counts across all categories equal?"
+    }
+  },
+  "en/g4/g4-bar-charts": {
+    "03114ac44c71bf641d75a0d29aaf413d6e5c55a92e8541dcf82bd057daa9c3e4": {
+      "expl": "Tuesday has 10 books and Friday has the fewest, 4. Only Tuesday and Thursday have more than 8. The first four days total $6+10+8+12=36$.",
+      "q": "From Monday to Friday, the numbers of books borrowed were 6, 10, 8, 12 and 4, respectively. Decide whether each statement is true or false."
+    },
+    "2341c6e05a984ab760a483afef99a7a4090bc3632892b7cbacd1ceb1587b25a2": {
+      "expl": "$6+10+8+12+4=40$, and $40\\div5=8$ books per day.",
+      "q": "From Monday to Friday, the numbers of books borrowed were 6, 10, 8, 12 and 4, respectively. What was the mean number borrowed per day over these five days?"
+    },
+    "2ce24255a00c07552e0a17e87488ebde8408ab7edaf81b9b5b8e70f9bc1f8e9f": {
+      "expl": "Tuesday had 10 and Friday had 4, so the difference is $10-4=6$.",
+      "q": "From Monday to Friday, the numbers of books borrowed were 6, 10, 8, 12 and 4, respectively. How many more books were borrowed on Tuesday than on Friday?"
+    },
+    "28e390dd67e6ea0299270bf1ff0d173b718f95429a6783c99c60c2490e595cf5": {
+      "expl": "Wednesday is the third day in the list, and the third count is 8.",
+      "q": "From Monday to Friday, the numbers of books borrowed were 6, 10, 8, 12 and 4, respectively. How many books were borrowed on Wednesday?"
+    },
+    "688d487654b8a9321448d0240198a57a98f2eb876ede9b5c2382d9f5cf5c9cbb": {
+      "expl": "Thursday had 12 and Monday had 6, so the difference is $12-6=6$.",
+      "q": "From Monday to Friday, the numbers of books borrowed were 6, 10, 8, 12 and 4, respectively. How many more books were borrowed on Thursday than on Monday?"
+    },
+    "bc2f871a9c8da33acb27bcedb54471f7a80c218905c4285d84b45ef81e72204b": {
+      "expl": "The total over the five days is $6+10+8+12+4=40$.",
+      "q": "From Monday to Friday, the numbers of books borrowed were 6, 10, 8, 12 and 4, respectively. How many books were borrowed over these five days?"
+    }
+  },
+  "en/g4/yen-ta-tonnes": {
+    "04ac7cf7b85a26087348ff6e20da6855a3396c4ce87a5de22d14745207f4d2c2": {
+      "expl": "Adding gives 3 tấn and 13 tạ. Since 10 tạ make 1 tấn, the total is 4 tấn 3 tạ."
+    }
+  },
+  "vi/g4/basic-property-of-fractions": {
+    "c31c82e457581b1ed660c670c9713894f61ea77ce52e89536aa065b36a2f5442": {
+      "expl": "Chia cả tử và mẫu của $3/6$ cho $3$, ta được $1/2$. Vậy chọn B."
+    },
+    "fc0bdc2eaa68a42c35702f61b81b41ab74bcf5438de81a2a28b9cf3794caf06b": {
+      "expl": "a) Đúng, nhân cả tử và mẫu với $2$. b) Đúng, nhân cả tử và mẫu với $2$. c) Sai, $2\\times6=12$ còn $5\\times3=15$. d) Đúng, chia cả tử và mẫu cho $4$."
+    }
+  },
+  "vi/g4/event-frequency": {
+    "a0e9b99a9d3d29cc180b4c6c816d53604e1ec64c43c8026e788d94a15426b8c0": {
+      "expl": "Mỗi lần thử được tính đúng một lần, nên cộng các số lượt của tất cả các nhóm cho tổng số lần thử.",
+      "q": "Kết quả của mỗi lần thử luôn được ghi vào đúng một nhóm. Tổng số lượt ghi nhận của tất cả các nhóm bằng gì?"
+    }
+  },
+  "vi/g4/g4-bar-charts": {
+    "c291572be2df78f226fd0071c68395da47e699c1515cc0f88f80541df576bfda": {
+      "expl": "Thứ Năm mượn 12 quyển, thứ Hai mượn 6 quyển, chênh lệch $12-6=6$ quyển.",
+      "q": "Từ thứ Hai đến thứ Sáu, số sách được mượn lần lượt là 6, 10, 8, 12 và 4 quyển. Thứ Năm mượn nhiều hơn Thứ Hai bao nhiêu quyển?"
+    },
+    "c40e5e42b1db28bd5120a23e56942db277a84d0496358c8f0641926023957279": {
+      "expl": "Tổng $6+10+8+12+4=40$ quyển. Chia cho 5 ngày được 8 quyển mỗi ngày.",
+      "q": "Từ thứ Hai đến thứ Sáu, số sách được mượn lần lượt là 6, 10, 8, 12 và 4 quyển. Trung bình trong năm ngày này, mỗi ngày mượn bao nhiêu quyển?"
+    },
+    "87e852991f10e3608958af7d90af92f2b8ab6150a1f0139eeb72ca2719d0a3d0": {
+      "expl": "Hiệu số sách mượn là $10-4=6$ quyển.",
+      "q": "Từ thứ Hai đến thứ Sáu, số sách được mượn lần lượt là 6, 10, 8, 12 và 4 quyển. Thứ Ba mượn nhiều hơn Thứ Sáu bao nhiêu quyển?"
+    },
+    "d782d5305f22d346d8b3948fd3250a8a16d2d03bdef454d8ba14d37dc5e0a70d": {
+      "expl": "Cộng $6+10+8+12+4=40$ quyển.",
+      "q": "Từ thứ Hai đến thứ Sáu, số sách được mượn lần lượt là 6, 10, 8, 12 và 4 quyển. Tổng cộng năm ngày mượn bao nhiêu quyển?"
+    },
+    "5df9fa1f3210053fd40a8edfadd1a21091cd8aa14f1669ba0fd3c7cf33ee8a8d": {
+      "expl": "Thứ Ba có 10 quyển, thứ Sáu có 4 quyển là ít nhất. Chỉ thứ Ba và thứ Năm mượn hơn 8 quyển. Bốn ngày đầu có $6+10+8+12=36$ quyển.",
+      "q": "Từ thứ Hai đến thứ Sáu, số sách được mượn lần lượt là 6, 10, 8, 12 và 4 quyển. Xét các nhận định sau."
+    }
+  },
+  "vi/g4/yen-ta-tonnes": {
+    "a0b4a208266da5702dfe9e051b7cd984ea24335ef47ce80b589074c98db9860e": {
+      "expl": "Cộng được 3 tấn 13 tạ. Đổi 10 tạ thành 1 tấn, ta được 4 tấn 3 tạ."
+    }
+  },
+  "en/g5/square-kilometres-hectares": {
+    "0ac7d62300f6c3d20ce16f98421f1c373ce2accce4fbc938ab43616a5f2069f3": {
+      "expl": "The area is $300\\times200=60\\,000$ square metres. Each hectare is $10\\,000$ square metres, so the area is $6$ hectares."
+    },
+    "3cdce20e30b1d4a7891b2c5260a063a83a170290317702269b2ec020c7b898a8": {
+      "expl": "Each square kilometre contains $100$ hectares. Therefore $5$ square kilometres contain $500$ hectares."
+    }
+  },
+  "en/g5/decimals-by-powers-of-ten": {
+    "6e0f50931bf0528ceec7dff808a7da3799b1fcf0c389b51f8d376961beb74063": {
+      "expl": "Multiplying by $100$ moves the decimal point two places to the right, giving $357$. Moving it left gives $0.0357$."
+    }
+  },
+  "en/g5/dividing-decimals": {
+    "2f0329275594b55dad5a49867914a1f98c69ac88822c25ecaab60d0623882aa7": {
+      "expl": "Scale both numbers by $10$: $7.35\\div1.5=73.5\\div15=4.9$."
+    }
+  },
+  "en/g5/multiplying-decimals": {
+    "92b3285749027a0e13efb2fbca1e938b0fd05869e2e6596e7a5cdd8419b2f306": {
+      "expl": "Two metres cost $2\\times45\\,000=90\\,000$ dong. Half a metre costs $22\\,500$ dong, so $2.5$ metres cost $112\\,500$ dong."
+    },
+    "25678a88fad932bc29d95974bf14f83fdda58b57a999579db42e7128ae8ea025": {
+      "expl": "$42\\times13=546$. There are two decimal places in the two factors altogether, giving $5.46$."
+    }
+  },
+  "en/g5/introducing-decimals": {
+    "aac299b9109ea26e9ae844439b6abab460cec7fd8c26990f769deafc62a2b005": {
+      "expl": "Mai has the shortest time. The times in increasing order are $12.08$, $12.50$, $12.75$ and $12.80$ seconds."
+    },
+    "204658f734bc0a0b3d8d4b5cea8c558646449f80d4abe870020500a2f292522c": {
+      "expl": "The digit 7 is in the units place, 0 in the tenths and 6 in the hundredths. The number is $7.06$."
+    }
+  },
+  "en/g5/measures-as-decimals": {
+    "e0189870d9ef0ca742c043dede4de8c207133e967cef4b342749a638335cfd48": {
+      "expl": "Eight centimetres are $8/100=0.08$ metres. Add that to $5$ metres to get $5.08$ metres."
+    }
+  },
+  "en/g5/area-of-a-triangle": {
+    "a74f7839098c38ce7209ae327a24693bc4466462987ee264a0c4b91299c9de32": {
+      "expl": "The mean of the two parallel side lengths is $10$ cm. Multiply by the height of $5$ cm to get $50$ square centimetres."
+    },
+    "c520d4e91bb51080a2be6e3eda977795889d7a457a8cb1b4d066d6e501b9397a": {
+      "expl": "The $110^\\circ$ angle exceeds $90^\\circ$, so the triangle is obtuse. A right triangle would have an angle of exactly $90^\\circ$."
+    }
+  },
+  "en/g5/circumference-area-circle": {
+    "2db3d459e93a223d4f54004a35282357d40d5bd04bc37d30920fd1f831bf3fae": {
+      "expl": "One turn covers a circumference of $0.65\\pi$ metres. With $\\pi\\approx3.14$, ten turns cover $6.5\\times3.14=20.41$ metres.",
+      "q": "A bicycle wheel is 0.65 m in diameter. How far does the bicycle travel in ten full turns? Use $\\pi\\approx3.14$."
+    },
+    "264c19ffec2d0de8a3c967f909de1c65ec70586bf62e6c342c5f9aee31cbb3e6": {
+      "expl": "The circumference equals $\\pi$ times the diameter. Divide $62.8$ by $3.14$ to get $20$ cm."
+    }
+  },
+  "en/g5/ratios-and-percentages": {
+    "48358ef49aaf5b9f80e391556cf7478bc6b51ea5cd94c75ae8d15b743d3f0f7f": {
+      "expl": "Divide both terms of $50:200$ by $50$ to get $1:4$."
+    }
+  },
+  "en/g5/sum-and-ratio-problems": {
+    "20885e81890f74ad55ffd365db85848108fe0f09bd773ed04cf085ab2af4638f": {
+      "expl": "The difference of $30$ years covers $6-1=5$ equal parts. One part is $6$ years, so six parts are $36$ years."
+    },
+    "bbb151c66c2f5995c6c70b36e12d20e400a3109a964aff1de42e3623af0466fc": {
+      "expl": "The ratio $1:5$ splits the total into $6$ parts. One part is $48\\div6=8$, so the numbers are $8$ and $40$."
+    },
+    "c628c18dd30c79a791897be2e9e2c5a7f0bb0b0c236dc7c23e28c5955359893b": {
+      "expl": "The difference of $24$ covers $5-3=2$ parts, so one part is $12$. The larger number is $5\\times12=60$."
+    }
+  },
+  "en/g5/add-subtract-unlike-fractions": {
+    "f98601a569f0830aebc6d90377bb510a0bff43e5d9a9295c729ee3668c60a6ea": {
+      "expl": "Use denominator $15$. Then $2/3+1/5=10/15+3/15=13/15$."
+    }
+  },
+  "en/g5/mixed-numbers": {
+    "2ab05b8893d0e31e82429ce912cd798ee8c71f0ab475a1ad8629d69c7fe4a0bd": {
+      "expl": "$33/12+20/12=53/12=4+5/12$. In a mixed number the fractional part must be less than one.",
+      "q": "Give the answer as a mixed number with a proper fraction in lowest terms. $2\\dfrac{3}{4}+1\\dfrac{2}{3}$ equals"
+    }
+  },
+  "en/g5/review-geometry-measures": {
+    "32578dca47a8697767cfead5329010479865858eaaf54724c4fa1b8a30aeb3bf": {
+      "expl": "The square has side $5$ cm, so its area is $5\\times5=25$ square centimetres."
+    },
+    "1b28757315c9b0739568eb248818c2dd9da5268c328d06c099303f57a5611d51": {
+      "expl": "The floor fits $10$ tiles along one side and $8$ along the other, giving $10\\times8=80$ tiles."
+    }
+  },
+  "en/g5/nets-of-solids": {
+    "e333ff77c4bb8279a1a39d26b4aea489f396136e41f48a7294dd9c4dbd8f19bc": {
+      "expl": "The three pairs of faces have total area $2(5\\times3+5\\times2+3\\times2)=62$ square centimetres."
+    },
+    "9fbe75ad76c3a2499966853f52c5d2d828057ed5c9e42bd0cf1c7082f029c9e3": {
+      "expl": "The length around the circular base equals its circumference, $\\pi\\times10\\approx31.4$ cm."
+    }
+  },
+  "en/g5/volume-of-a-cuboid": {
+    "18e5c61b4174b741b14c052a93892ef5f343a3e0d551f6be1e455c6dcdde4ce2": {
+      "expl": "Multiplying the three dimensions for each cuboid gives A $36$, B $12$, C $32$ and D $48$ cubic centimetres. D has the greatest volume."
+    }
+  },
+  "en/g5/multiplying-dividing-times": {
+    "3194668a3f582206de8a18adac798e1a28b0bacd06bee957b0c4eddca62bcec1": {
+      "expl": "$3$ min $25$ s is $205$ s. Multiply by $4$ to get $820=13\\times60+40$ s, or $13$ min $40$ s.",
+      "q": "Multiply $3$ min $25$ s by $4$. Give the result in minutes and seconds, with fewer than $60$ seconds."
+    }
+  },
+  "en/g5/units-of-time": {
+    "c4a7af9f128cc02de902e455a895f59dc239ab1d23daa7e397d0b76807136d44": {
+      "expl": "The sum is $435$ minutes. Since $435=7\\times60+15$, the result in the requested form is $7$ h $15$ min.",
+      "q": "Add $4$ h $50$ min and $2$ h $25$ min. Give the result in hours and minutes, with fewer than $60$ minutes."
+    }
+  },
+  "en/g5/volume-of-a-shape": {
+    "62cc79f1f30843bfb2c1245d43a159242860bc59d89d2b67eaef312c7dcabcc2": {
+      "expl": "One cubic metre is $1000$ cubic decimetres, so $3$ cubic metres and $250$ cubic decimetres total $3250$ cubic decimetres."
+    },
+    "d864bedddec955670b7027fa6cad23d092f50b9a4c540fcd49310a35288cb3be": {
+      "expl": "One cubic decimetre is $10^3=1000$ cubic centimetres. Five cubic decimetres are $5000$ cubic centimetres."
+    }
+  },
+  "vi/g5/square-kilometres-hectares": {
+    "755b0690d22e248801c8d20bc6e3f8d0d8560fd5bea1136c412b276dd06a2ec1": {
+      "expl": "Diện tích là $300\\times200=60\\,000$ mét vuông. Chia cho $10\\,000$ để đổi ra $6$ héc-ta."
+    }
+  },
+  "vi/g5/multiplying-decimals": {
+    "a86b16e8d2bd33dd95fbe301caa0b9fd51f0d46519a313312903697ec5d6ccbd": {
+      "expl": "Hai mét có giá $90\\,000$ đồng và nửa mét có giá $22\\,500$ đồng. Tổng cộng $112\\,500$ đồng."
+    }
+  },
+  "vi/g5/introducing-decimals": {
+    "8a0177b11ddc7ee81c2f9700e40937ab77b27cadd2ab21c4cf680eaeaee168cd": {
+      "expl": "Chữ số $7$ ở hàng đơn vị, $0$ ở hàng phần mười và $6$ ở hàng phần trăm. Ta được $7{,}06$."
+    },
+    "00e636f2c180d9284ad2dceabd589f83d365e79969e6eca2eda40a19bb08c4e7": {
+      "expl": "Thời gian của Mai là $12{,}08$ giây, ngắn nhất trong bốn thời gian $12{,}08$, $12{,}50$, $12{,}75$ và $12{,}80$ giây."
+    }
+  },
+  "vi/g5/measures-as-decimals": {
+    "2ece89d7064237af77088dd5dcb9a179fd9f0a92b547aecda9f13a9daffffa3f": {
+      "expl": "$8$ xăng-ti-mét bằng $0{,}08$ mét. Cộng với $5$ mét được $5{,}08$ mét."
+    }
+  },
+  "vi/g5/circumference-area-circle": {
+    "dea5c6237f2a3e338d21d5d479521ae8d043e620c7ab28065ef663d9b3fbdd55": {
+      "expl": "Một vòng xe đi được $0{,}65\\pi$ mét. Lấy $\\pi\\approx3{,}14$, mười vòng đi được $6{,}5\\times3{,}14=20{,}41$ mét.",
+      "q": "Bánh xe đạp có đường kính 0,65 m. Xe đi được bao nhiêu mét khi bánh quay đúng 10 vòng? Lấy $\\pi\\approx3{,}14$."
+    }
+  },
+  "vi/g5/using-a-calculator": {
+    "8a7db7460caf4bc6d8258b8149ebfd4d4c918dbaa7bffbb2be967f389988db14": {
+      "expl": "Ta có $325/1250=13/50=26/100=26\\%$."
+    }
+  },
+  "vi/g5/mixed-numbers": {
+    "d5abb506a861ebf4e77b4269e9f4823938485be6de18976e063164b5f4edf677": {
+      "expl": "$33/12+20/12=53/12=4+5/12$. Phần phân số của hỗn số phải nhỏ hơn $1$.",
+      "q": "Viết kết quả dưới dạng hỗn số có phần phân số tối giản và nhỏ hơn 1. Kết quả của $2\\dfrac{3}{4}+1\\dfrac{2}{3}$ là"
+    }
+  },
+  "vi/g5/review-geometry-measures": {
+    "fa3b2a7e6bf6fdbfcefc165cd8a50ed9f9a51f5e90c79a3ddf02d36344cb62e4": {
+      "expl": "Cạnh hình vuông dài $5$ cm, nên diện tích là $5\\times5=25$ cm²."
+    },
+    "1e53797ba5c883ba526713888ee853b2da30f87e4bf7601fa7af708d2b367556": {
+      "expl": "Có $10$ viên theo chiều dài và $8$ viên theo chiều rộng, nên cần $10\\times8=80$ viên."
+    }
+  },
+  "vi/g5/nets-of-solids": {
+    "9364363afbe5c8454d3b71e4789f782922832c886bbcf4d5549283e444e2bc26": {
+      "expl": "Chiều dài quấn quanh đáy là chu vi đáy, bằng $10\\pi\\approx31{,}4$ cm."
+    },
+    "aa47b53a100962a1890d7bc5a14458a08233e53a667940e10ad45bd212bbb476": {
+      "expl": "Tổng diện tích ba cặp mặt là $2(5\\times3+5\\times2+3\\times2)=62$ cm²."
+    }
+  },
+  "vi/g5/multiplying-dividing-times": {
+    "5ec48a3df46a3442d4dcb47021b1169bb46154fb826eddd97be213d95bda7a45": {
+      "expl": "$2$ giờ $20$ phút bằng $140$ phút. Nhân với $3$ được $420$ phút, tức $7$ giờ.",
+      "q": "Tính $2$ giờ $20$ phút nhân với $3$. Viết kết quả theo giờ và phút, trong đó số phút nhỏ hơn $60$."
+    }
+  },
+  "en/g6/data-collection": {
+    "baacdec1d1c7635c1ef904e6967e3c26002b296e354ad8c098e1fbd420d333e7": {
+      "expl": "The four counts are $15,10,5,10$, a total of $40$. Football has three times as many students as swimming.",
+      "q": "A class pictogram uses one circle for five students. It shows 3 circles for football, 2 for badminton, 1 for swimming and 2 for basketball. Each student chose one sport. Decide whether each statement is true or false."
+    },
+    "bae4aeb9b8f26a260c1c9b3e6b208d7e2f05ce78e1226ab6b9b10d76368bf26d": {
+      "expl": "Add the counts for sizes $36$, $37$ and $38$: $7+3+1=11$.",
+      "q": "In a shoe-size survey, 7 students wear size 36, 3 wear size 37 and 1 wears size 38. All the other students wear smaller sizes. How many students wear size 36 or larger?"
+    }
+  },
+  "en/g6/g6-bar-charts": {
+    "c69d248521068fd2d10c217f5ed801248dd7c4a9b1b824a6399e15b763b7f7be": {
+      "expl": "The Art bar is three grid intervals high. Each interval represents 3 students, so there are $3\\times3=9$ students.",
+      "q": "On the school-clubs bar chart, the Art bar rises three grid intervals above zero. Each interval represents 3 students. How many students are in the Art club?"
+    }
+  },
+  "en/g6/rounding-and-estimating": {
+    "97363def77e1416ac25e88483c67eaabd15afd3d17d46a91bca90fb6137551e9": {
+      "expl": "$-3.46$ is $0.04$ away from $-3.5$ and $0.06$ from $-3.4$. The nearest tenth is $-3.5$."
+    }
+  },
+  "en/g6/triangles-squares-hexagons": {
+    "664505eed4100ac015afc504f894e4adada74ccfe9be2981cf816d1cfe7daa7d": {
+      "expl": "Let the diagonals of rhombus $ABCD$ meet at $O$. The triangles $AOB$ and $AOD$ are congruent because $AB=AD$, $OB=OD$ and $AO$ is common. The adjacent angles $AOB$ and $AOD$ are therefore equal, so each is a right angle."
+    }
+  },
+  "en/g6/writing-natural-numbers": {
+    "b06eb453880effd3dfba0132d9acb667c63bcea2dec793700a6cb4eb3db8bd52": {
+      "expl": "The ascending order is $345<3045<3450<3504$."
+    }
+  },
+  "en/g6/line-symmetry": {
+    "f2b2d579a2280eaf6426d98d2b9e863e92cec50e3597cdc5c9f495d8dc5b6e69": {
+      "expl": "a) True. Every line through the centre is a line of symmetry. b) False. An equilateral triangle has lines of symmetry but no centre of symmetry. c) False. A nonsquare rhombus has only its two diagonals as lines of symmetry. d) True. A regular hexagon has six symmetry lines and its centre is a centre of symmetry.",
+      "opts": [
+        "A circle has infinitely many lines of symmetry.",
+        "Every shape with a line of symmetry also has a centre of symmetry.",
+        "Every rhombus has four lines of symmetry.",
+        "A regular hexagon has both lines of symmetry and a centre of symmetry. "
+      ]
+    }
+  },
+  "vi/g6/g6-bar-charts": {
+    "301a97ec144b9cb05cb059b747c0eb41958c4d8568296a725976231a5eae932e": {
+      "expl": "Cột Mĩ thuật cao 3 khoảng chia, mỗi khoảng ứng với 3 học sinh. Vậy có $3\\times3=9$ học sinh.",
+      "q": "Trong biểu đồ câu lạc bộ của trường, cột Mĩ thuật cao 3 khoảng chia tính từ 0. Mỗi khoảng ứng với 3 học sinh. Câu lạc bộ Mĩ thuật có bao nhiêu học sinh?"
+    }
+  },
+  "vi/g6/line-symmetry": {
+    "f9501832d6e7a35696d995122b479a7882022531392d060ac9139e551e53703e": {
+      "expl": "Hình bình hành không phải hình chữ nhật và cũng không phải hình thoi thì không có trục đối xứng. Hình thang cân có một trục, hình thoi có ít nhất hai trục và tam giác đều có ba trục.",
+      "opts": [
+        "Hình thang cân.",
+        "Hình bình hành không phải hình chữ nhật và không phải hình thoi.",
+        "Hình thoi.",
+        "Tam giác đều. "
+      ]
+    }
+  },
+  "en/g7/algebraic-expressions": {
+    "32ef5a4e5006a73af7676a749ad2adc9fa8a105a45e1bd343fa6f0c2e7e75d76": {
+      "expl": "$(-3)^2=9$ and subtracting $-3$ adds $3$, so the result is $2\\times9+3=21$."
+    }
+  },
+  "en/g7/dividing-polynomials": {
+    "19debfc748cb676f4fd35332d7b164ee083783d8bda5b2ead3739f9a8f5517e1": {
+      "expl": "By the remainder theorem, dividing by $x+1$ leaves the remainder $P(-1)=1-3+5=3$."
+    }
+  },
+  "en/g7/g7-add-subtract-polynomials": {
+    "a0ee96bbc788a5764058fb62581fd58d955045aa29f4fc295b1f779984c2c676": {
+      "expl": "Subtract every term of the second polynomial. The result is $(2x^2+x-4)-(x^2-3x)=x^2+4x-4$."
+    },
+    "453d97d13a6989207e23ccebc25db4ac3517f0a863def48300f5fdafb00759c3": {
+      "expl": "The four products are $x^2$, $-3x$, $2x$ and $-6$. They give $x^2-x-6$."
+    }
+  },
+  "en/g7/angle-pairs-bisectors": {
+    "d050a96dabbaf78cb2869cdaf1ecd9c0af02f925e7a9d61d3a21647e935bd9e1": {
+      "expl": "The larger angle is three out of four equal parts of $180^\\circ$, so it measures $135^\\circ$."
+    }
+  },
+  "en/g7/identifying-parallel-lines": {
+    "a3e7e0bc74a66689ff8c059709899336eea1f2154920ce6e54d533d4a06a9dbc": {
+      "expl": "In a plane, two distinct lines perpendicular to the same line are parallel. Both corresponding angles with $c$ are right angles.",
+      "q": "In a plane, distinct lines $a$ and $b$ are both perpendicular to line $c$. What is their relationship?"
+    }
+  },
+  "en/g7/line-graphs": {
+    "86156a219c8e798fe046aa45d772299b01258f8d1c0d6f09b7571740a6455048": {
+      "expl": "Subtract the earlier temperature from the later temperature to get $30-22=8$ °C."
+    },
+    "f17dec48a99c2bdc6d43e423777ef0493efc44f59af5a33e24da49212907a8f6": {
+      "expl": "The consecutive changes are an increase of 3 million dong, no change, and a decrease of 4 million dong. Only the interval from month 3 to month 4 shows a decrease."
+    }
+  },
+  "en/g7/congruence-sas-asa": {
+    "22c9a0d4e328ee3ceed9a05da624137ec7439603555ce09ff33d870c2e8aa91b": {
+      "expl": "The sides $AB$ and $BC$ meet at $B$, and $DE$ and $EF$ meet at $E$. The included angles are $\\angle ABC$ and $\\angle DEF$."
+    },
+    "d39996377e9a484e1f5ca2d3e90491ece18ad13ecace8575fbaf50309f46452b": {
+      "expl": "$OA=OB$, $OC=OD$, and the vertical angles at $O$ are equal. By SAS the vertices correspond as $O\\leftrightarrow O$, $A\\leftrightarrow B$, $C\\leftrightarrow D$."
+    }
+  },
+  "en/g7/congruent-triangles-sss": {
+    "780e038649dd0a38d6fc243710df6b313c0a779adfb4a165d6c0746c368f5e10": {
+      "expl": "Congruent triangles have equal side lengths in pairs, so the other triangle also has perimeter $3+5+6=14$ cm."
+    }
+  },
+  "en/g7/right-triangle-congruence": {
+    "6f15ebeba58617d3145dbd59889144fbf9f20280ecdaf55f5102b7d663b71d99": {
+      "expl": "Both right triangles have the same vertical leg $OT$ and equal hypotenuses $TA=TB$. By hypotenuse-leg congruence, $OB=OA=2.4$ m.",
+      "q": "A vertical antenna $OT$ stands on level ground. Ground anchors $A$ and $B$ are attached to the top $T$ by equal-length wires. If $OA=2.4$ m, find $OB$ in metres."
+    }
+  },
+  "en/g7/triangle-angle-sum": {
+    "970b7bf8032a225dbc5a1d6f0b077f6a066b210776c4925d91da9842ef92b45f": {
+      "expl": "The exterior angle equals the sum of the two nonadjacent interior angles, $40^\\circ+65^\\circ=105^\\circ$."
+    },
+    "3921e4b8b405c9763bcf11165883de3ac8b07f8767c078626c0136a15c17577d": {
+      "expl": "The interior angles of a triangle sum to $180^\\circ$. The remaining angle is $180^\\circ-50^\\circ-60^\\circ=70^\\circ$."
+    }
+  },
+  "en/g7/intro-to-events": {
+    "ee87557824f7f4ca44ab4c5d71980166a05f56c98abf96cbec0732b985fcc971": {
+      "expl": "The four events cover 3, 7, 5 and 4 of the 12 equally likely sectors, respectively. Yellow or red covers 7 sectors, the largest count."
+    }
+  },
+  "en/g7/intro-to-probability": {
+    "9abf2993c8135cfb7f9d01da38c6ca22bdf5c02295e9997d24e74b46fc06398b": {
+      "expl": "There are $30\\div5=6$ multiples of 5 among the 30 equally likely cards, so the chance is $6/30=1/5$."
+    }
+  },
+  "en/g7/direct-proportion": {
+    "0ac065ed7367dca69cb92bd73a70f71de3a732bc1b24f33e1c57640b9d2d2add": {
+      "expl": "Inverse proportion with constant $24$ means $xy=24$. At $x=8$, $y=24/8=3$."
+    },
+    "4f48ba2d86b0dc0f06432483aaf81062b6fd4aaeff23212b04af595f79dd7b51": {
+      "expl": "The constant product is $2\\times12=24$. The ratios $12/2$ and $6/4$ differ. At $x=8$, $y=24/8=3$. At $y=2$, $x=24/2=12$.",
+      "q": "Suppose $y$ is inversely proportional to $x$ for $x>0$. When $x$ is $2$, $4$ and $6$, the corresponding values of $y$ are $12$, $6$ and $4$. Decide whether each statement is true or false."
+    }
+  },
+  "en/g7/powers-of-rational-numbers": {
+    "d42ac409550d270133572979c53dc3e6cc3cc974b89f880e7e25a4d6b165c0e4": {
+      "expl": "A power of a power multiplies the exponents, so $(2^3)^4=2^{3\\times4}=2^{12}$."
+    }
+  },
+  "en/g7/rational-number-operations": {
+    "fe6b801a95f58539d75cf57ac8a1e30ff25a1929bd9b4c8bcf62799741dc68f5": {
+      "expl": "The fractions in parentheses add to $5/7+2/7=1$. The product is $-3/8$."
+    },
+    "779073e33a23c212088b859a600cfd368c9d1d05a3ad1f604096ed46956a370b": {
+      "expl": "To divide by $6/5$, multiply by its reciprocal. Thus $(-3/10)\\times(5/6)=-1/4$."
+    },
+    "aa7d4d554146122bc6dd9981c9f312cab1f920b2d26a9d2a80bdb5720e65d0f2": {
+      "expl": "With denominator $12$, the sum is $8/12+3/12=11/12$."
+    }
+  },
+  "en/g7/recurring-decimals": {
+    "7f587e1b7c159fb68f6f4812a4e7a7fc6c32f2c35bf569e9c1c68cd30d0fbe2b": {
+      "expl": "The square root is the nonnegative number whose square is $0.36$. Since $0.6^2=0.36$, that number is $0.6$."
+    }
+  },
+  "en/g7/g7-cuboids-and-cubes": {
+    "cf53707c1dea7924965682c6e5406f02db0111c2049e9750e62e052c22b409e1": {
+      "expl": "The lateral surface area is the base perimeter times the prism height, $22\\times7=154$ square centimetres."
+    }
+  },
+  "en/g7/perpendicular-bisectors-altitudes": {
+    "0f6ac0e7be6becccbab50972655101efe65494bbcc7a429fffceba87d6a0fb1e": {
+      "expl": "In the right triangle, $AB$ is the altitude from $B$ and $AC$ is the altitude from $C$. They meet at $A$, the orthocentre."
+    },
+    "84df920d2d47f100c7b5d91170f05b5909ed5c68bb1677b142972f7224ad1c8a": {
+      "expl": "Since $AB=AC$, point $A$ is equidistant from $B$ and $C$. The midpoint $M$ is also equidistant from them, so line $AM$ is the perpendicular bisector of $BC$."
+    }
+  },
+  "en/g7/triangle-inequality": {
+    "22e8c2c62e59abc5bd74c1b25cb2ff660b6a9e8af64b8fc4f10454722d72479b": {
+      "expl": "The longest side must be less than half the perimeter, or $15$ cm. The integer length $14$ is attainable with sides $8,8,14$ cm."
+    },
+    "f4e8457d0246ec5debfb4432b3adc1a00094bb51967df921519fa04820a43c0d": {
+      "expl": "The third side must be strictly greater than the difference of the two known sides and strictly less than their sum. It must lie between $4$ and $16$, so $9$ works."
+    }
+  },
+  "vi/g7/algebraic-expressions": {
+    "c4e78385a3f612b371ac81d548246e1003e2faac0c5846d7473a67bf7991ec2e": {
+      "expl": "$(-3)^2=9$ và trừ $-3$ là cộng $3$. Biểu thức bằng $2\\times9+3=21$."
+    }
+  },
+  "vi/g7/identifying-parallel-lines": {
+    "0066194396a8df7ab1260f7b471eb1f7d82ef1ddb16e8b59241d05d97466083c": {
+      "expl": "Trong mặt phẳng, hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thì song song với nhau.",
+      "q": "Trong cùng một mặt phẳng, hai đường thẳng phân biệt $a$ và $b$ cùng vuông góc với đường thẳng $c$. Khi đó"
+    }
+  },
+  "vi/g7/line-graphs": {
+    "cb23f1d795409b34ff09a943d03b87e57199d1a1303603238e23f47edf6b60d3": {
+      "expl": "Các mốc giờ có thứ tự. Biểu đồ đoạn thẳng nối các giá trị nhiệt độ theo thứ tự đó, giúp thấy nhiệt độ tăng hay giảm."
+    }
+  },
+  "vi/g7/congruence-sas-asa": {
+    "feeb95ee430862d9910a678f3f4204288480a458b483226ebb34a8ede719d51c": {
+      "expl": "Góc xen giữa $AB$ và $BC$ có đỉnh $B$, còn góc xen giữa $DE$ và $EF$ có đỉnh $E$. Cặp góc cần chọn là $\\angle ABC$ và $\\angle DEF$."
+    }
+  },
+  "vi/g7/congruent-triangles-sss": {
+    "c3bd0668e0ba88665db9d9e1179f184d5f007256e130e23b5d2ed4cab9ea5c94": {
+      "expl": "Hai tam giác bằng nhau có các cạnh tương ứng bằng nhau, nên chu vi cần tìm là $3+5+6=14$ cm."
+    }
+  },
+  "vi/g7/intro-to-events": {
+    "22784a2c05a0497bcded9a65e8ad82123a00fcefd66f373615c3658421cddcab": {
+      "expl": "Xác suất nằm trong đoạn từ $0$ đến $1$. Biến cố chắc chắn có xác suất $1$, còn biến cố không thể có xác suất $0$."
+    }
+  },
+  "vi/g7/direct-proportion": {
+    "59f8ff6df45492dd10a7b2715cca3918523e7be845038522820e27dc8ed885ec": {
+      "expl": "Vì $xy=24$, thay $x=8$ được $y=24/8=3$."
+    }
+  },
+  "vi/g7/g7-cuboids-and-cubes": {
+    "71fab51aa05313227a1950d4c4c61c08c852dcb04f2a9c4c9d39e1ce4e208cd9": {
+      "expl": "Diện tích xung quanh bằng chu vi đáy nhân chiều cao, tức $22\\times7=154$ cm²."
+    }
+  },
+  "vi/g7/angles-and-opposite-sides": {
+    "706590d7da4498cf028aa6621e8c6bf177e393933efb958f4ef1a7970b257b97": {
+      "expl": "Cạnh ngắn nhất là $DE=4$, đối diện góc $F$. Trong một tam giác, cạnh ngắn nhất đối diện góc nhỏ nhất."
+    }
+  },
+  "vi/g7/perpendicular-bisectors-altitudes": {
+    "9dff712907d157b8ebc6baf82ae9989ed4a0d1fd3606e666964fe6cb58618531": {
+      "expl": "Điểm $A$ cách đều $B$ và $C$ vì $AB=AC$. Trung điểm $M$ cũng cách đều hai điểm đó, nên $AM$ là đường trung trực của $BC$."
+    }
+  },
+  "vi/g7/triangle-inequality": {
+    "e3afc3f42215f0ee3f1bd775a0e57eed14d950b5d374d2b7cb81bdf5ff5b48e9": {
+      "expl": "Bộ $5,6,10$ thỏa $5+6>10$, nên tạo được tam giác. Bộ ở B có $2+7=9$, không tạo được tam giác."
+    }
+  },
+  "en/g8/add-subtract-algebraic-fractions": {
+    "1ea3c424e6b5e4e4aba596512abcccc4589355193b125c068b56748eee2a3c47": {
+      "expl": "$x^2-4=(x-2)(x+2)$ already contains every factor needed for both denominators. The least common denominator is $x^2-4$.",
+      "q": "What is the monic least common denominator of $\\dfrac{1}{x-2}$ and $\\dfrac{3}{x^2-4}$?"
+    }
+  },
+  "en/g8/intro-algebraic-fractions": {
+    "824afe84ab78bdb9ef705d14699bab440caacc107381be5be1a5baf2289e6f6a": {
+      "expl": "For $x\\ne3$, the numerator $3-x$ is the negative of the denominator $x-3$, so the quotient is $-1$."
+    }
+  },
+  "en/g8/multiply-divide-algebraic-fractions": {
+    "07de14cdbdc6aeb50b6d40fbb2cae6e77103e2f90739e1afa5e24ce1414b01ea": {
+      "expl": "Cancel the common nonzero factors $x$ and $x+2$ on the given domain. The expression reduces to $x-2$."
+    },
+    "766f8dc81e35c9cf8dea644d1a6173e7d0e15bdf2ac63506e4f5b6323a31173c": {
+      "expl": "When $x$ and $y$ are nonzero, divide by the common factor $12xy$ to obtain $xy/6$."
+    }
+  },
+  "en/g8/analysing-charts": {
+    "87d2bad47c34ec85cbef4762104f13d7877f1a8a89a8298fb670f9faa977d169": {
+      "expl": "The increase of $6$ is measured against the initial value $40$: $6/40=0.15=15\\%$."
+    },
+    "5074d8e052dbdd414863c096c325bf1d4439412ec0a8788943492a1444675d1a": {
+      "expl": "The number choosing swimming is $200\\times0.35=70$. The remaining $130$ students did not choose swimming."
+    }
+  },
+  "en/g8/g8-collecting-classifying-data": {
+    "041e79b2b039b1393d47cce4efddf35f1024e481b212445b46c5050fdff01410": {
+      "expl": "The sector is one quarter of the circle, so its central angle is $360^\\circ\\times0.25=90^\\circ$."
+    }
+  },
+  "en/g8/g8-equation-word-problems": {
+    "6b521361815dc19df1876efb98e2b2b7f79e536b846a3176043defe4f46ea2e0": {
+      "expl": "The width and length add to $25$ m and differ by $5$ m. The width is $(25-5)/2=10$ m."
+    }
+  },
+  "en/g8/intro-functions-graphs": {
+    "60ec55330dd2338923d3c0574f2e7a5af8d0048d6596f568a27b7b780753e9a1": {
+      "expl": "A function assigns exactly one output to each input. Two different inputs are allowed to have the same output."
+    }
+  },
+  "en/g8/linear-equations-one-unknown": {
+    "3b46a01cca1b2f8efc19bd3dd9211edc6778ff8e5bd43d8737db3be244250343": {
+      "expl": "Cross-multiplication gives $3x+3=2x-2$, so $x=-5$. It satisfies the original equation and the denominator restrictions."
+    }
+  },
+  "en/g8/linear-functions-graphs": {
+    "1bba0fa8aba5fa2312733cfae3156fb52de66763d6141146af38b2c6b54ca990": {
+      "expl": "Substituting $x=0$ gives the vertical intercept $(0,6)$. Setting $y=0$ gives the horizontal intercept $(-2,0)$."
+    }
+  },
+  "en/g8/g8-multiplying-polynomials": {
+    "47e87e9ca0dfb5a368de96a2cb75c92d6193d4aecc29020c4f915ee6b11325ef": {
+      "expl": "Multiply term by term: $(x-2)(x+3)=x^2+3x-2x-6=x^2+x-6$."
+    },
+    "8d941117b4d13ff19d625212ca1956cb77f08502040bf9058700924490305ff6": {
+      "expl": "Distribute the monomial to every term. The result is $-6x^3y+2x^2y^2-8x^2y$."
+    }
+  },
+  "en/g8/experimental-theoretical-probability": {
+    "2841f0a7b7af3783a83d5a5f4ff5da0c1e67b391d8db1bf3ec69828f03c0c787": {
+      "expl": "The observed red proportion is $24/100$. Applying this proportion to $50$ marbles gives an estimate of $(24/100)\\times50=12$."
+    }
+  },
+  "en/g8/possible-favourable-outcomes": {
+    "ca449c6dba3ae99466eb3595d1a9a66efe67a21403422df534455910b1b63c64": {
+      "expl": "The four equally likely ordered outcomes are HH, HT, TH and TT. Two have matching results, so the probability is $2/4=1/2$."
+    },
+    "ad2e356a5cdd53de9990e157b248281bf8c428d1619fef512c10fc446678d45b": {
+      "expl": "Each outcome is an ordered pair of results. There are $6$ choices for the red die and $6$ for the blue die, giving $6\\times6=36$.",
+      "q": "A fair red die and a fair blue die are rolled together. How many ordered pairs of results are possible, with the red die recorded first?"
+    },
+    "9707b8144b2859c58ff79758129bce61c0f196824ded8e01879ee25637093b2d": {
+      "expl": "Five blue and two yellow marbles are not red. There are $7$ favorable outcomes out of $10$, so the probability is $7/10$."
+    }
+  },
+  "en/g8/regular-triangular-pyramids": {
+    "aaf582c59d259cda5570304cad0a9546c74ca9f700dc65489138097420380e48": {
+      "expl": "The square base has area $6^2=36$ square centimetres. The pyramid volume is $36\\times5/3=60$ cubic centimetres."
+    }
+  },
+  "en/g8/rectangles": {
+    "c8ac6e846d474dc7f554f35cb50512621f634eac855640fc38654d30cc838a9f": {
+      "expl": "The diagonal is the hypotenuse of a right triangle with legs 6 and 8 cm. Its length is $\\sqrt{6^2+8^2}=10$ cm."
+    }
+  },
+  "en/g8/pythagoras-theorem": {
+    "98917ca49f67b5f7fe7e041e50e09c4229aac686fd9d79f344d03131b3b0689b": {
+      "expl": "By Pythagoras, the square diagonal is $\\sqrt{4^2+4^2}=4\\sqrt2$."
+    }
+  },
+  "en/g8/similar-shapes": {
+    "3d774f4b1a7333b3600154f094e8682144300024d317f7561a0b1ca9acd64ca2": {
+      "expl": "In A the two pairs of sides have matching ratios $10/4=15/6=2.5$, and the included angles agree. The triangles are similar by SAS."
+    }
+  },
+  "en/g8/triangle-similarity-conditions": {
+    "f2c214c33cf239a0c15c65af645a9aa18c30d1e2516279fbace894a17a97960a": {
+      "expl": "a) True, the two side ratios equal $2/3$ and the angles between them agree. b) False, the ratio of a side in $MNP$ to its corresponding side in $ABC$ is $2/3$. c) False, $N$ corresponds to $B$. d) True, $NP$ corresponds to $BC$.",
+      "opts": [
+        "$\\triangle MNP\\sim\\triangle ABC$ by the SAS condition.",
+        "The ratio $MN/AB$ is $3/2$.",
+        "$\\angle N=\\angle C$.",
+        "$NP=\\dfrac23 BC$."
+      ]
+    },
+    "f125f90479664a7cd4c74c878a7f63cc99f2e5c3074574636958ffc9d59b06df": {
+      "expl": "The similar triangles give $AB/AC=AD/AB$. Substituting the given lengths gives $AC=20$."
+    },
+    "81e3ff7063020e8353945f88b09726f4ab1866182075d913ce689ab94c3fb596": {
+      "expl": "Each corresponding pair gives the ratio $6/4=9/6=12/8=3/2$."
+    }
+  },
+  "en/g8/cubes-of-sums-differences": {
+    "d7587f2ee8fda3d5e31eae627d200d5036fa5e44bc5cbcdd49eeb221c212dd9f": {
+      "expl": "Use the sum of cubes formula: $x^3+27=(x+3)(x^2-3x+9)$. Multiplying confirms that the middle powers cancel."
+    }
+  },
+  "en/g8/factorising-polynomials": {
+    "03e6c8ab32f5b5808b4554372efb179550e5e8e0e3a4a97df18e1c3e44b74bfc": {
+      "expl": "Group the first two terms and the last two to get $x(y+2)+3(y+2)=(x+3)(y+2)$."
+    }
+  },
+  "en/g8/angle-bisector-theorem": {
+    "8a72c0ad2b7f331ac835f67e29625e4f4cd16956ff037370583ccf5e8c42b85a": {
+      "expl": "The corresponding side is $5/3$ as long, so $AC=9\\times5/3=15$."
+    }
+  },
+  "en/g8/thales-theorem-triangle": {
+    "4aaf143c30e29d1b02a9bb51d7536afb8d90dca4a2678c3f6fbe1d06ca383370": {
+      "expl": "For B, the ratios are $2/6=3/9=1/3$. The corresponding ratios are unequal in the other options."
+    }
+  },
+  "en/g8/triangle-midline": {
+    "e6445e9e056a0a72ce67e2716e84de198c857b3bd1e16893f58810dd85aea5ca": {
+      "expl": "Every side is scaled by $1/2$, and the perimeter is scaled by the same factor. The new perimeter is $24/2=12$ cm."
+    }
+  },
+  "vi/g8/intro-algebraic-fractions": {
+    "213d3fff48f5333777eba5fddb016dcde07fe262dc4a63d588e989abe54216eb": {
+      "expl": "Với $x\\ne3$, tử số $3-x=-(x-3)$ nên thương bằng $-1$."
+    }
+  },
+  "vi/g8/multiply-divide-algebraic-fractions": {
+    "e6da8a169b5d63622f61d242579592346a2ef2d4f1408d368d79e3eeec03ec2a": {
+      "expl": "Phân tích $x^2-4=(x-2)(x+2)$ rồi khử các nhân tử chung khác 0 là $x$ và $x+2$. Kết quả là $x-2$."
+    }
+  },
+  "vi/g8/analysing-charts": {
+    "3c69a5cf1a59445c3ddbb9b18ccea2613a15e1739a65066ce43043f7e295312c": {
+      "expl": "Có $200\\times35\\%=70$ học sinh chọn bơi. Số học sinh không chọn bơi là $200-70=130$."
+    }
+  },
+  "vi/g8/g8-collecting-classifying-data": {
+    "b1d7d2055c11ed8cb74c10dd4446f48471cfe9fdb53981c308830a458dd22cc5": {
+      "expl": "Góc ở tâm bằng $25\\%$ của $360^\\circ$, tức $90^\\circ$."
+    }
+  },
+  "vi/g8/possible-favourable-outcomes": {
+    "6b271339b274d71fd64fd9924e5515a2b0578f21ce973c8988343de078b1a178": {
+      "expl": "Có 6 cách chọn kết quả của xúc xắc đỏ và 6 cách chọn kết quả của xúc xắc xanh. Vậy có $6\\times6=36$ cặp có thứ tự.",
+      "q": "Gieo cùng lúc một xúc xắc đỏ và một xúc xắc xanh. Có bao nhiêu cặp kết quả có thứ tự nếu luôn ghi số chấm của xúc xắc đỏ trước?"
+    }
+  },
+  "vi/g8/quadrilaterals": {
+    "9e92ed5126a34a783805145ca02542b4387066a261080fd067a8fed54fa3575d": {
+      "expl": "Đường chéo nối hai đỉnh không kề nhau. Hai cặp đỉnh đó là $A,C$ và $B,D$, nên hai đường chéo là $AC$ và $BD$."
+    }
+  },
+  "vi/g8/rectangles": {
+    "c745cf20628efec0a28d37d28a7a4c3a137dbd65fda929c6fe4deda1553b19c9": {
+      "expl": "Theo định lí Pythagore, đường chéo dài $\\sqrt{6^2+8^2}=10$ cm."
+    }
+  },
+  "vi/g8/rhombuses-and-squares": {
+    "54f62b4105fb51fbc43e7b29a32204ee58144eb33b6bd35ed5e9d4d9a47b4c6c": {
+      "expl": "Hai đường chéo hình thoi cắt nhau tại trung điểm và vuông góc. Hai nửa đường chéo dài 3 cm và 4 cm, nên cạnh hình thoi dài $\\sqrt{3^2+4^2}=5$ cm."
+    }
+  },
+  "vi/g8/similar-shapes": {
+    "fb7f72207925050d9624dbfd6edc5e515e6f703c996e853b53efa441e8829e25": {
+      "expl": "Hai cặp cạnh tương ứng có tỉ số $10/4=15/6=2{,}5$ và hai góc xen giữa bằng nhau. Vậy hai tam giác đồng dạng theo cạnh–góc–cạnh."
+    }
+  },
+  "vi/g8/angle-bisector-theorem": {
+    "5516218ef0c101b20350df5bedfe2729458783bae53f5643b1334cf4a65f5b18": {
+      "expl": "Cạnh $AC$ bằng $5/3$ lần cạnh tương ứng dài $9$. Suy ra $AC=9\\times5/3=15$."
+    }
+  },
+  "en/g9/entrance-exam-overview": {
+    "62c3c8a925fc577865da0b8f5625d31ecbd0253338b1276fdfc3b89114b0b973": {
+      "expl": "The solving time is $90-15=75$ minutes. Three marks are $3/10$ of the total, so the allocation is $75\\times3/10=22.5$ minutes.",
+      "q": "An exam lasts 90 minutes and is marked out of 10. A student sets aside 15 minutes for reading and checking and divides the remaining time in proportion to the marks. How many minutes go to a question worth 3 marks?"
+    },
+    "98dab66ad6ed2e79bed3e35c01f94c4ec4900bb1177ae3b26c71abbb448b03fd": {
+      "expl": "The solving time is $100$ minutes, so the plan allows $10$ minutes per mark. The first three questions account for $60\\%$, question 4 gets 30 minutes and question 5 gets 10.",
+      "q": "A practice paper lasts 120 minutes. A student reserves 20 minutes for reading and checking and divides the remaining time in proportion to the marks. The five questions are worth 2, 2, 2, 3 and 1 marks, respectively. Decide whether each statement is true or false."
+    }
+  },
+  "en/g9/review-statistics-probability-g9": {
+    "7c89f7cbfc6750947a4a4c374c143f926f1c9b4c7bbdabc71e934cb1abf66f88": {
+      "expl": "With the red die first, the ordered pairs are $(2,6)$, $(3,5)$, $(4,4)$, $(5,3)$ and $(6,2)$.",
+      "q": "A red die and a blue die are rolled. How many ordered pairs have a sum of 8 if the red die is recorded first?"
+    }
+  },
+  "en/g9/review-word-problems-equations": {
+    "40761509e2b88048f14e7c7508c21e5213a06ae946e68f265283f08062be49b9": {
+      "expl": "The two consecutive numbers are $12$ and $13$, since $12\\times13=156$. The larger is $13$. If it were $14$ or $11$, the products would instead be $13\\times14=182$ and $10\\times11=110$."
+    }
+  },
+  "en/g9/two-circle-positions": {
+    "fec3ab021afe787281de205836d4c39bbde32d88d14f3b6115fba9a4ff134408": {
+      "expl": "The centres are $8+2=10$ cm apart. The component of their separation perpendicular to the external tangent is $8-2=6$ cm. The component along the tangent is $BC=\\sqrt{10^2-6^2}=8$ cm."
+    }
+  },
+  "en/g9/grouped-frequency-tables": {
+    "03a98f95cc30f2e704c3ca3b77ffd10f25734679cf237ac94ff5113e6c427ca9": {
+      "expl": "Each histogram bar spans its class interval. For equal-width classes, bar height can represent frequency. With unequal class widths, frequency is proportional to bar area, so height represents frequency density."
+    }
+  },
+  "en/g9/random-experiments-sample-space": {
+    "2b9e6e0120382fc28c00f78a61c6214439c5508eeaae80ee2082001ff9a0ab2f": {
+      "expl": "With the red die first, the pairs are $(3,6)$, $(4,5)$, $(5,4)$ and $(6,3)$.",
+      "q": "Roll a red die and a blue die. How many ordered pairs have a total score of 9, with the red die recorded first?"
+    }
+  },
+  "en/g9/square-roots-multiply-divide": {
+    "ad6a6d4ce3560fb6b23ad86614f45f4a7e9ed09264fe66cd9283348981aec155": {
+      "expl": "Both radicands are nonnegative, so $\\sqrt{12}\\sqrt3=\\sqrt{36}=6$."
+    }
+  },
+  "vi/g9/practice-paper-grade10-1": {
+    "4241ec705c25e8ac357338bfd94ab4b8271d9565fe967261409640e517b0d34e": {
+      "expl": "Chia số áo cần may cho số áo dự định may mỗi ngày, ta được $1200:80=15$ ngày."
+    }
+  },
+  "vi/g9/two-circle-positions": {
+    "a5b3934634eeda8f775361a2ec63c3df5b6557d01d6ab2405069c1904756cdae": {
+      "expl": "Hai tâm cách nhau $8+2=10$ cm. Thành phần nối hai tâm vuông góc với tiếp tuyến chung ngoài dài $8-2=6$ cm. Thành phần song song với tiếp tuyến dài $BC=\\sqrt{10^2-6^2}=8$ cm."
+    }
+  },
+  "vi/g9/random-experiments-sample-space": {
+    "e081deb9d15777f43e9a0b8576ad539f3572cb7ea5adb9b39002e67983f3bf7c": {
+      "expl": "Ghi xúc xắc đỏ trước, ta có các cặp $(3;6)$, $(4;5)$, $(5;4)$ và $(6;3)$.",
+      "q": "Gieo một xúc xắc đỏ và một xúc xắc xanh. Nếu ghi số chấm của xúc xắc đỏ trước, có bao nhiêu cặp kết quả có tổng bằng 9?"
+    }
+  },
+  "vi/g9/square-roots-multiply-divide": {
+    "6799424714d463ac83a302b4c37ea4dadb1c1f926cda9845ddd63fb5907206c0": {
+      "expl": "Hai số dưới dấu căn đều không âm, nên $\\sqrt{12}\\sqrt3=\\sqrt{36}=6$."
+    }
+  },
+  "en/g10/vector-basics": {
+    "0bafa3ea6184ac9258f5b0eecbbfa671a34293f79dbfde359da17786526d85c6": {
+      "expl": "There are three choices for the initial point and two other choices for the terminal point. This gives $3\\times2=6$ ordered endpoint pairs.",
+      "q": "From three distinct points $A$, $B$ and $C$, how many ordered pairs of different points can be chosen as the initial and terminal points of a vector? Count pairs separately even if they give equal vectors."
+    }
+  },
+  "vi/g10/central-tendency": {
+    "342ebe2ef94e8b6b30f5c1b24e7b7b75c5661b57da1dad6b66dc7e4261577761": {
+      "expl": "Tổng bảy giá trị là $7\\times44=308$. Sáu giá trị đã biết có tổng $231$, nên số lớn nhất là $77$. Bỏ trung vị, ba giá trị nhỏ nhất là $16,25,34$, do đó $Q_1=25$ và hiệu là $77-25=52$.",
+      "opts": [
+        "$43$",
+        "$52$",
+        "$70$",
+        "$86$"
+      ]
+    },
+    "b50a15044d5da988133208be27e075957d34ea78e45eafc1c4dc0679a0c570f7": {
+      "expl": "Tổng của mẫu là $7\\times45=315$, nên giá trị còn thiếu là $315-243=72$. Ba giá trị nhỏ nhất là $23,30,37$, nên $Q_1=30$. Hiệu bằng $72-30=42$.",
+      "key": "42"
+    },
+    "a9b77c2f9d2c554754c1e2e1151465fac76135701a6bdedeb8495d812f42c3ff": {
+      "expl": "Tổng của mẫu là $7\\times40=280$, nên giá trị còn thiếu là $280-183=97$. Ba giá trị nhỏ nhất là $18,23,28$, nên $Q_1=23$. Hiệu bằng $97-23=74$.",
+      "key": "74"
+    }
+  },
+  "en/g11/exp-log-equations": {
+    "74630ddf3bce152f2c4c314623e28f229bb705e1634597347803621d5821d651": {
+      "expl": "After 14 years the investment is worth about $2.94$ times the original amount. After 15 years it is worth about $3.17$ times the original amount. Growth is increasing, so 15 is the first qualifying year.",
+      "q": "An investment earns $8\\%$ interest compounded annually. What is the smallest whole number of years after which its value is at least three times the original amount?"
+    }
+  },
+  "en/g11/exp-log-functions": {
+    "b42df6534951a87bdc5e991772949c0f3350a03fe673bac873d1a570ef35b1c1": {
+      "expl": "The function $\\log_{1/2}x$ is strictly decreasing. Since $3<5$, $\\log_{1/2}3>\\log_{1/2}5$."
+    }
+  },
+  "en/g11/logarithms": {
+    "378409d09ebacdd466f11a48f08a52d286bf8a736279a65166dab98c908e720a": {
+      "expl": "We need $1.06^n\\ge3$. Since $\\ln3/\\ln1.06\\approx18.85$, the smallest whole year that qualifies is $19$.",
+      "q": "An investment earns $6\\%$ interest credited at the end of each year. What is the smallest whole number of years after which its value is at least triple the original amount?",
+      "key": "19"
+    },
+    "ddfffcf1759c5ececa9f162fad134f2cdb76accf5c0eb6f34e867687a2c69cf9": {
+      "expl": "$\\log_{1/2}8=-3$ because $(1/2)^{-3}=2^3=8$."
+    }
+  },
+  "en/g11/continuity": {
+    "1970af3adf4906351d9554bdae662fad7150f04576a40f07b4555f5db102c1c8": {
+      "expl": "In B the continuous polynomial has values $-3$ at $1$ and $1$ at $2$, so it has a zero between them. A is positive for $x>1$. C equals $(x-2)^2+1$, and D has discriminant $-7$."
+    }
+  },
+  "en/g11/parallel-projection": {
+    "335ca920c8deba0c1be6bb2b6a92a08fd3b4dd7ed39e1ef4d959c93cfd687cba": {
+      "expl": "The same sun angle on level ground gives a shadow-to-height ratio of $4.5/6=3/4$. Thus a $1.6$ m person casts a $1.2$ m shadow, a $9$ m shadow belongs to a $12$ m tree, and doubling height doubles the shadow.",
+      "q": "All heights are vertical and all shadows are measured at the same time on the same level ground. A 6 m pole casts a 4.5 m shadow. Decide whether each statement is true or false."
+    },
+    "f497a6efff81e3f3311c41de6c6f221742a121e73b4563d04beed07e521a7c3e": {
+      "expl": "The triangles formed by heights and shadows are similar on level ground. The tree is $9\\times2/1.5=12$ m tall.",
+      "q": "At the same moment on the same level ground, a vertical stake 2 m tall casts a shadow 1.5 m long, and a vertical tree casts a shadow 9 m long. How tall is the tree in metres?"
+    }
+  },
+  "en/g11/distances-space": {
+    "1160ef75b85e60829d41275fbfdc92d148e2e97aa00dcf9ae05b62e1b2964c21": {
+      "expl": "Let $O$ be the intersection of the base diagonals. The segment $AO$ is perpendicular to $BD$ and to the vertical direction in $(BDD'B')$. Since $AA'$ is parallel to that plane, its distance is $AO=a\\sqrt2/2$."
+    }
+  },
+  "en/g11/line-perpendicular-plane": {
+    "ad8343d59ff1ba44b4611e7a9bca6aec7fe2a1350e52a6c88f8ce30e3d73b79d": {
+      "expl": "$BD$ is perpendicular to the other base diagonal $AC$ and to the vertical edge $AA'$. These two intersecting lines lie in $(ACC'A')$, so $BD$ is perpendicular to $(ACC'A')$."
+    }
+  },
+  "en/g11/perpendicular-lines-space": {
+    "431311f506ab742bc670da67a70f836a93ba84357b3cd5fe7dc3b9773de6d755": {
+      "expl": "Let $O$ be the intersection of the base diagonals. Since $B'D'\\parallel BD$, use the acute angle $AOB$. The diagonal halves have length $2.5$, so the cosine rule gives $\\cos\\angle AOB=(2\\cdot2.5^2-3^2)/(2\\cdot2.5^2)=7/25$. The angle is $73.7^\\circ$ to one decimal place."
+    }
+  },
+  "en/g11/perpendicular-planes": {
+    "2805878661b2da884b335b1458bdfc54d7bd9ab52c27201cda6bb490ff5d78ea": {
+      "expl": "The square's diagonals are perpendicular, so $BD\\perp AC$. Also $BD\\perp SA$ because $SA$ is perpendicular to the base. Hence $BD\\perp(SAC)$. As $(SBD)$ contains $BD$, the two planes are perpendicular."
+    }
+  },
+  "en/g11/multiplication-rule": {
+    "5f3be1afb612a79205b9396bd6724f7774ccc287a33bdc8f5faf2c8ba407623b": {
+      "expl": "Independence gives $P(A\\cap B)=P(A)P(B)=0.5\\times0.6=0.3$."
+    }
+  },
+  "en/g11/sequences-intro": {
+    "1506fc46ee9bec8ba067a940637c770f4f84f27ab4ded869a7c1011291ea42da": {
+      "expl": "In sequence B, the difference between terms $n+1$ and $n$ is $2n>0$, so B is increasing. Sequence A alternates between $-1$ and $1$."
+    }
+  },
+  "en/g11/trig-function-graphs": {
+    "eed8af471a6f6adefd5ee1381cf9345914f9b9d87935e3368b1ca16386eea63d": {
+      "expl": "Tangent is strictly increasing on $(-\\pi/2,\\pi/2)$. Both $\\pi/5$ and $2\\pi/5$ lie there, and $\\pi/5<2\\pi/5$, so the tangent inequality in B is true."
+    }
+  },
+  "vi/g11/differentiation-rules": {
+    "a1ede247a3e39720e8971130e0416f169961afca1e2701fa3915fceeac101a02": {
+      "expl": "Ta có $f'(x)=9x^2-8x+5$, nên $f'(1)=9\\cdot1^2-8\\cdot1+5=6$."
+    }
+  },
+  "vi/g11/continuity": {
+    "bd8bf3ab43341fca0ffddd968f9dc31c8249efaef5ca425e8a8204422dd02c3c": {
+      "expl": "Hàm ở D là đa thức nên liên tục trên $\\mathbb R$. Hai phân thức A và B không xác định ở các nghiệm của mẫu, còn căn thức C chỉ xác định khi $x\\ge0$."
+    },
+    "481e2eec7c8a78adf3b8746933452f1df824c8a1068db2ae55e1da981c092bbe": {
+      "expl": "Đa thức ở B liên tục, có giá trị $-3$ tại $1$ và $1$ tại $2$ nên có nghiệm trong khoảng $(1;2)$. Biểu thức A dương khi $x>1$. Biểu thức C bằng $(x-2)^2+1$, còn tam thức D có biệt thức $-7$."
+    }
+  },
+  "vi/g11/distances-space": {
+    "a189b96c3af31874211db386fab09e80b367b9ffb139fc7620e478e3aee3face": {
+      "expl": "Gọi $O$ là giao điểm hai đường chéo đáy. Ta có $AO$ vuông góc với $BD$ và với phương thẳng đứng trong mặt phẳng $(BDD'B')$. Vì $AA'$ song song với mặt phẳng này, khoảng cách cần tìm là $AO=a\\sqrt2/2$."
+    }
+  },
+  "vi/g11/multiplication-rule": {
+    "4538c5f2af671e130cedc6b56a50e1c25078d2d12f19e17b1a196f9e3474c1ca": {
+      "expl": "Vì $A$ và $B$ độc lập, $P(A\\cap B)=P(A)P(B)=0{,}5\\times0{,}6=0{,}3$."
+    }
+  },
+  "en/g12/derivative-real-problems": {
+    "baba8087f19958454a828091b68a239c378e8ca670c085e1607cac210724d251": {
+      "expl": "Velocity is the derivative of position. Thus $v(t)=6t^2-6t+1$ and $v(2)=13$ m/s.",
+      "q": "An object moves along a straight line. Its position after $t$ seconds is $s(t)=2t^3-3t^2+t$ metres. What is its velocity at $t=2$ seconds?"
+    },
+    "6db35a9632addbe01437e58eefaf2a68cbc8716dd506df75677327350b3a6d97": {
+      "expl": "The velocity is $v(t)=-3t^2+12t=12-3(t-2)^2$. Its maximum on $[0,5]$ occurs at $t=2$.",
+      "q": "A particle moves along a straight line with position $s(t)=-t^3+6t^2$ metres for $0\\le t\\le5$ seconds. When is its velocity greatest?"
+    }
+  },
+  "en/g12/review-trig-exp-log-sequences": {
+    "7e77bd72146cba807573ee674743a3d077f4d3c44899c5002983593682625e99": {
+      "expl": "a) True, the logarithm requires $x>0$. b) True, the base is greater than 1. c) False, the graph passes through $(1,0)$. d) False, solving over the real numbers gives only $0<x<8$.",
+      "opts": [
+        "The domain of the function is $(0, +\\infty)$.",
+        "The function is increasing on its domain.",
+        "The graph passes through the point $(0, 1)$.",
+        "The real solution set of $\\log_2x<3$ is $(-\\infty,8)$."
+      ]
+    }
+  },
+  "en/g12/grouped-range-iqr": {
+    "7b5fe51deef57d66598d2cfdd716a09fac9d4dc6b44acd037360513c90e5be27": {
+      "expl": "The lower fence is $Q_1-1.5\\,IQR$ and the upper fence is $Q_3+1.5\\,IQR$, where $IQR=Q_3-Q_1$. Values outside these fences are flagged."
+    }
+  },
+  "en/g12/vectors-in-space": {
+    "c00c2a552bd007dcf17ed6fee6782911faf2547e76e659c2d7aef3f13b6d44f2": {
+      "expl": "Take the three pairwise perpendicular edge directions from $A$ as coordinate axes. The two vectors have components $(2,2,2)$ and $(-2,2,2)$, so their dot product is $-4+4+4=4$."
+    },
+    "8c6d029344d09594ae37495c1452ccc1c316bcb8c56f93f63fd0108618d42528": {
+      "expl": "Translate the vectors to a common initial point. Since $\\overrightarrow{C'A'}=-\\overrightarrow{AC}$ and $AB$ makes $45^\\circ$ with $AC$, the required angle is $180^\\circ-45^\\circ=135^\\circ$."
+    }
+  },
+  "vi/g12/derivative-real-problems": {
+    "61090a04799fb3fbf2e62e11d09f34e3e88dd3783d85250f8efa429d51a02256": {
+      "expl": "Vận tốc là $v(t)=-3t^2+12t=12-3(t-2)^2$. Trên đoạn $[0;5]$, biểu thức đạt lớn nhất tại $t=2$.",
+      "q": "Một chất điểm chuyển động thẳng với tọa độ $s(t)=-t^3+6t^2$ mét trên đoạn thời gian $0\\le t\\le5$ giây. Vận tốc đạt giá trị lớn nhất tại thời điểm nào?"
+    }
+  },
+  "vi/g12/grouped-range-iqr": {
+    "294f111b379803b6b5aa1de231156d7cd98e63dbd9fea734a923490419bed093": {
+      "expl": "Nếu $Q_1$ ở trung điểm nhóm hai thì $(61+m)/4=17+m/2$. Giải ra $m=-7$, trái với điều kiện $m>0$. Vậy không có tần số nguyên dương thỏa mãn.",
+      "q": "Ba nhóm $[17;21)$, $[21;25)$ và $[25;29)$ có tần số lần lượt là $17$, $m$ và $44$, với $m$ nguyên dương. Giá trị nào của $m$ làm cho tứ phân vị thứ nhất của mẫu ghép nhóm bằng trung điểm nhóm thứ hai?",
+      "opts": [
+        "$5$",
+        "Không có số nguyên dương thỏa mãn.",
+        "$17$",
+        "$20$"
+      ]
+    },
+    "244eca6a5759f028bc74ee5d097b6ab3f7ac4b0c9c9ee544b073bbb75b5a5934": {
+      "expl": "Tổng tần số là $77+m$. Để $Q_1$ nằm đúng giữa nhóm thứ hai, vị trí $(77+m)/4$ phải bằng $19+m/2$. Giải ra $m=1$. Khi đó vị trí $19{,}5$ nằm giữa hai tần số tích lũy $19$ và $20$.",
+      "q": "Ba nhóm $[16;20)$, $[20;24)$ và $[24;28)$ có tần số lần lượt là $19$, $m$ và $58$, với $m$ nguyên dương. Tứ phân vị thứ nhất của mẫu ghép nhóm là trung điểm của nhóm thứ hai. Tìm $m$.",
+      "key": "1"
+    },
+    "b406ceedeeab9d7764d9cd486886e1a5e9ea54978561a5fbe97b9893d80b16e7": {
+      "expl": "Tổng tần số là $126+m$. Điều kiện trung điểm nhóm hai cho $(126+m)/4=30+m/2$, nên $m=6$. Khi đó vị trí $33$ nằm ở giữa hai tần số tích lũy $30$ và $36$.",
+      "q": "Ba nhóm $[9;17)$, $[17;25)$ và $[25;33)$ có tần số lần lượt là $30$, $m$ và $96$, với $m$ nguyên dương. Tứ phân vị thứ nhất của mẫu ghép nhóm là trung điểm của nhóm thứ hai. Tìm $m$.",
+      "key": "6"
+    }
+  }
+}
