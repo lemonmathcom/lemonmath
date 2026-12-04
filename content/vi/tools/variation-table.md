@@ -1,6 +1,6 @@
 ---
 title: Tạo bảng biến thiên, bảng xét dấu trực tuyến, chép vào Word
-description: Lập bảng biến thiên và bảng xét dấu đúng kiểu sách giáo khoa Việt Nam: mũi tên tăng giảm, vô cực, điểm không xác định, công thức LaTeX. Xem trước ngay, chép ảnh dán vào Word, tải PNG, SVG, PDF. Miễn phí.
+description: Lập bảng biến thiên và bảng xét dấu theo kiểu sách giáo khoa, với mũi tên tăng giảm, vô cực, điểm không xác định và công thức LaTeX. Chép vào Word hoặc tải PNG, SVG, PDF.
 ---
 
 ## Cách dùng

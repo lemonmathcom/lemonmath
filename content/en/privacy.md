@@ -5,7 +5,7 @@ description: What data Lemonmath keeps, why, for how long, who else can reach it
 
 *Updated on 4 December 2026.* (The previous version took effect on 3 December 2026. The Google sign-in provisions apply when this option is enabled.)
 
-In short: you can learn on Lemonmath **without signing up for anything**. When you only read lessons, take the tests and tick lessons as complete, everything stays on your own device and Lemonmath never receives it. Lemonmath keeps a little data only when you use a learning code, a study group, an arena room, a teacher account or a class, and only what that feature needs. It deletes it once it is no longer needed.
+When you only read lessons, take the tests and tick lessons as complete, everything stays on your own device and Lemonmath never receives it. Lemonmath keeps a little data only when you use a learning code, a study group, an arena room, a teacher account or a class, and only what that feature needs. It deletes it once it is no longer needed.
 
 This page follows Vietnam's Personal Data Protection Law 2025 and Decree 356/2025/ND-CP.
 
@@ -52,7 +52,7 @@ Lemonmath uses data only for the purposes listed above. Lemonmath **does not sel
 
 Most people learning on Lemonmath are under 18, so we keep to three rules:
 
-- **No account is needed to learn.** Lessons, tests and My learning journey all work without sending any data anywhere.
+- **Learning data on your device.** When you only read lessons, take tests and mark lessons as complete, that data stays on your device.
 - **Learning codes and study groups need a parent's agreement.** Before creating a learning code, or starting or joining a group, the student has to tick a box confirming that both they and their parent or guardian agree. Codes and groups are not linked to a name, email or phone number.
 - **No room for strangers.** Study groups and arena rooms have no chat, no public leaderboard and no matching with strangers; only people with the code can join. Cheers are a few ready-made emojis. A group leader can remove anyone they do not know.
 - **Class data is the teacher's decision.** When setting work, the teacher decides what to enter and what it is for; Lemonmath stores and marks it as the teacher asks. Teachers agree to this when they create an account. Teachers should let students and parents know, and enter only names: no dates of birth, phone numbers or addresses.

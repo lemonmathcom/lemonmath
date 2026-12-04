@@ -43,7 +43,7 @@ Có ý kiến cho rằng ghi chép bằng tay luôn tốt hơn gõ máy. Bằng 
 - Nhờ con giảng lại cho bố mẹ một bước làm: giải thích được là đã hiểu.
 - Khen sự cố gắng và cách làm, không chỉ khen điểm số.
 
-Phiếu được in miễn phí cho việc học, ở nhà hay trên lớp. Chỉ xin giữ nguyên tên Lemonmath.com trên phiếu.
+Bạn có thể in phiếu để học ở nhà hoặc dùng trên lớp. Vui lòng giữ nguyên tên Lemonmath.com trên phiếu.
 
 ## Nguồn
 

@@ -1,6 +1,6 @@
 ---
-title: Free Printable Graph Paper, Dot Paper and Coordinate Grids
-description: Make square, dot, triangle and exercise-book paper, Oxy coordinate grids, polar grids and unit circles on A4, A5 or Letter. Print straight away or download a PDF, SVG or PNG. Free.
+title: Printable Graph Paper, Dot Paper and Coordinate Grids
+description: Make square, dot, triangle and exercise-book paper, Oxy coordinate grids, polar grids and unit circles on A4, A5 or Letter. Print straight away or download a PDF, SVG or PNG.
 ---
 
 ## How to use it

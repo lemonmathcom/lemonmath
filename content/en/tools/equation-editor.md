@@ -1,6 +1,6 @@
 ---
 title: Math Equation Editor online, copy LaTeX or save a picture
-description: Type maths with a maths keyboard, see it at once, copy LaTeX or MathML into Word, and save formulas as SVG or PNG pictures with a transparent background. Free.
+description: Type and preview formulas with a maths keyboard, copy LaTeX or MathML into Word, and save formulas as SVG or PNG images with a transparent background.
 ---
 
 ## How to use it

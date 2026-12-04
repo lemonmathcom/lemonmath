@@ -1,6 +1,6 @@
 ---
-title: Luyện toán trực tuyến miễn phí, chấm ngay, có lời giải
-description: Tự luyện Toán lớp 1 đến lớp 12 miễn phí. Chọn chủ đề, độ khó và số câu từ ngân hàng câu hỏi, rồi xem điểm và lời giải từng câu sau khi nộp.
+title: Luyện toán trực tuyến, chấm ngay và có lời giải
+description: Tự luyện Toán lớp 1 đến lớp 12. Chọn chủ đề, độ khó và số câu từ ngân hàng câu hỏi, rồi xem điểm và lời giải từng câu sau khi nộp.
 ---
 
 ## Luyện từ ngân hàng câu hỏi

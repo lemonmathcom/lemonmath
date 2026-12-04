@@ -1,6 +1,6 @@
 ---
 title: Vẽ đồ thị hàm số trực tuyến, có thanh trượt và bảng giá trị
-description: Vẽ đồ thị nhiều hàm số cùng lúc, thanh trượt tham số a, b, c, bảng giá trị, nghiệm và giao điểm, dò toạ độ, lưu ảnh PNG hay SVG. Miễn phí, không cần đăng kí.
+description: Vẽ đồ thị nhiều hàm số cùng lúc, thanh trượt tham số a, b, c, bảng giá trị, nghiệm và giao điểm, dò toạ độ, lưu ảnh PNG hay SVG.
 ---
 
 ## Cách dùng

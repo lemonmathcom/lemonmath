@@ -1051,7 +1051,7 @@ function teachersPage(lang, page, questionBank) {
   const body = '<article class="lesson about teach"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' +
     (page.meta.subtitle ? '<p class="teach-sub">' + esc(page.meta.subtitle) + '</p>\n' : '') +   // the line under the title (owner's wording, 01/12/2026: "Trợ lý Giảng dạy Toán")
     '<p class="lead">' + esc(page.meta.lead || page.meta.description) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
-    // the parts of the assistant, each a card that leads to it (the test builder needs no account; "My classes" does)
+    (API_URL ? '<p>' + esc(T.teachClassLead) + ' <a href="' + relDir(d, classroomDir(lang)) + '#/dang-ki">' + esc(T.teachClassSignup) + '</a></p>\n' : '') +
     '<section class="teach-parts" aria-labelledby="tp-h"><h2 id="tp-h">' + esc(T.teachPartsH) + '</h2><div class="tp-grid">' +
       teachParts(lang).filter((x) => x.k !== 'home').map((x) => '<a class="tp-card' + (x.k === 'test' ? ' tp-main' : '') + '" href="' + (x.dir === d ? '' : relDir(d, x.dir)) + (x.hash || (x.dir === d ? '#' : '')) + '"><span class="tp-ic" aria-hidden="true">' + x.icon + '</span><span class="tp-t"><b>' + esc(x.name) + '</b><small>' + esc(x.desc) + '</small>' + (x.badge ? '<em>' + esc(x.badge) + '</em>' : '') + '</span></a>').join('') +
     '</div></section>\n' +

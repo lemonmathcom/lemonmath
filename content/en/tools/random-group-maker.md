@@ -1,6 +1,6 @@
 ---
 title: Random Group Maker, balanced groups for your class
-description: Split your class into balanced random groups by number of groups or students per group, name the groups, drag students around, copy or export CSV. Free, no sign-up.
+description: Split your class into balanced random groups by number of groups or students per group, name the groups, move students between groups and copy or export the result as CSV.
 ---
 
 ## How to use it

@@ -1,11 +1,11 @@
 ---
-title: Free Printable Maths Worksheet Generator with Answers
+title: Printable Maths Worksheet Generator with Answers
 description: Build a maths worksheet from the question bank. Work online, print or download a PDF with answers and explanations.
 ---
 
 ## How to use it
 
-Students and teachers can make a worksheet without an account. Once the questions are ready, press **Do this worksheet online** to work through them and check the answers. Press **Copy worksheet link** to send the same set to a friend. Answers you enter stay in the current browser session.
+Once the questions are ready, press **Do this worksheet online** to work through them and check the answers. Press **Copy worksheet link** to send the same set to a friend. Answers you enter stay in the current browser session.
 
 For worksheets with multiple-choice or true-or-false questions, press **Submit** to see your score out of 10 and how you did on each question. The correct answer and any worked solution open beneath each question you got wrong. Use **Show answer** to review other questions. Each quiz question is worth the same. To get a true-or-false question right, answer every statement correctly. Check short and written answers against the answer key.
 

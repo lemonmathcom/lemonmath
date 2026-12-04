@@ -1,9 +1,9 @@
 ---
 title: Giới thiệu Lemonmath
-description: Bài học Toán lớp 1–12 miễn phí bằng tiếng Việt và tiếng Anh. Có bài tập, phiếu in, bài kiểm tra và đề ôn thi.
+description: Bài học Toán lớp 1–12 với bài tập, phiếu in, bài kiểm tra và đề ôn thi.
 ---
 
-Lemonmath cung cấp bài học Toán lớp 1–12 miễn phí bằng tiếng Việt và tiếng Anh. Nội dung theo chương trình phổ thông 2018, bám sát bộ sách *Kết nối tri thức*.
+Các bài học Toán lớp 1–12 trên Lemonmath theo chương trình phổ thông 2018, bám sát bộ sách *Kết nối tri thức*.
 
 ## Học và luyện tập
 
@@ -13,7 +13,7 @@ Lemonmath cung cấp bài học Toán lớp 1–12 miễn phí bằng tiếng Vi
 
 ## Lưu tiến độ
 
-Thiết bị tự lưu tiến độ học, không cần tài khoản. Dùng mã học tập để xem tiến độ trên thiết bị khác hoặc chia sẻ với phụ huynh. Xem [chính sách bảo mật](/vi/bao-mat/).
+Thiết bị tự lưu tiến độ học. Dùng mã học tập để xem tiến độ trên thiết bị khác hoặc chia sẻ với phụ huynh. Xem [chính sách bảo mật](/vi/bao-mat/).
 
 ## Người xây dựng và liên hệ
 

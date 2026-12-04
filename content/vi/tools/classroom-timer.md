@@ -1,6 +1,6 @@
 ---
 title: Đồng hồ bấm giờ cho lớp học, đếm ngược chữ số lớn
-description: Đồng hồ đếm ngược và bấm giờ miễn phí cho lớp học: chữ số lớn cho màn chiếu, thanh tiến trình, chuông báo, thêm bớt thời gian khi đang chạy. Không cần đăng kí.
+description: Đồng hồ đếm ngược và bấm giờ cho lớp học với chữ số lớn dễ nhìn trên màn chiếu, thanh tiến trình, chuông báo và nút điều chỉnh thời gian khi đang chạy.
 ---
 
 ## Cách dùng

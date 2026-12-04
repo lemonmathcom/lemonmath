@@ -5,7 +5,7 @@ description: Lemonmath thu những dữ liệu nào, để làm gì, lưu bao l�
 
 *Bản cập nhật ngày 04/12/2026.* (Bản trước có hiệu lực từ 03/12/2026. Phần đăng nhập bằng Google áp dụng khi tùy chọn này được bật.)
 
-Nói ngắn gọn: bạn học trên Lemonmath mà **không cần đăng kí gì cả**. Khi chỉ đọc bài, làm bài test và đánh dấu bài đã học, mọi thứ nằm trên chính máy của bạn, Lemonmath không nhận được. Chỉ khi bạn dùng mã học tập, nhóm học tập, phòng đấu, tài khoản giáo viên hay lớp học, Lemonmath mới lưu một ít dữ liệu, đúng phần cần cho việc đó, và tự xoá khi hết cần.
+Khi chỉ đọc bài, làm bài test và đánh dấu bài đã học, mọi thứ nằm trên chính máy của bạn, Lemonmath không nhận được. Chỉ khi bạn dùng mã học tập, nhóm học tập, phòng đấu, tài khoản giáo viên hay lớp học, Lemonmath mới lưu một ít dữ liệu, đúng phần cần cho việc đó, và tự xoá khi hết cần.
 
 Trang này viết theo Luật Bảo vệ dữ liệu cá nhân năm 2025 và Nghị định 356/2025/NĐ-CP.
 
@@ -52,7 +52,7 @@ Lemonmath chỉ dùng dữ liệu vào đúng những mục đích kể trên. L
 
 Phần lớn người học trên Lemonmath chưa đủ 18 tuổi, nên chúng tôi giữ ba nguyên tắc:
 
-- **Không cần tài khoản để học.** Cả bài học, bài test và Hành trình học của tôi đều dùng được mà không gửi dữ liệu nào đi.
+- **Dữ liệu học trên thiết bị.** Khi chỉ đọc bài, làm bài kiểm tra và đánh dấu bài đã học, dữ liệu này nằm trên thiết bị của bạn.
 - **Mã học tập và nhóm học tập cần bố mẹ đồng ý.** Trước khi tạo mã học tập, lập hay vào nhóm, em phải đánh dấu ô xác nhận em và bố mẹ (người giám hộ) đều đồng ý. Mã và nhóm không gắn với họ tên, email hay số điện thoại.
 - **Không có chỗ cho người lạ.** Nhóm học tập và phòng đấu không có ô chat, không có bảng xếp hạng công khai, không ghép đấu với người lạ; chỉ ai có mã mới vào được. Cổ vũ chỉ bằng vài biểu tượng chọn sẵn. Trưởng nhóm mời ra được người không quen.
 - **Dữ liệu lớp học do thầy cô quyết định.** Khi giao bài, thầy cô quyết định nhập những gì và dùng để làm gì; Lemonmath lưu và chấm theo yêu cầu của thầy cô. Khi tạo tài khoản, thầy cô đã đồng ý với điều này. Thầy cô nên báo cho học sinh và phụ huynh biết, và chỉ nhập họ tên, không nhập ngày sinh, số điện thoại hay địa chỉ.

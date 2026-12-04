@@ -1,6 +1,6 @@
 ---
 title: Dành cho phụ huynh
-description: Cách kèm con học toán 15 phút mỗi ngày với Lemonmath, không cần giỏi toán: chọn đúng bài, in phiếu tự học, làm lại sau 1, 3, 7 ngày. Miễn phí, lớp 1–12.
+description: Cùng con học Toán tại nhà 15 phút mỗi ngày. Xem cách hỏi khi con bí bài, chọn bài theo lớp, dùng phiếu tự học và đọc nhận xét cùng con.
 ---
 
 Dành 15 phút mỗi ngày để cùng con đọc một ví dụ, rồi để con tự làm bài trên phiếu in.
@@ -46,11 +46,9 @@ Trang [Bài của tuần](../bai-cua-tuan/) luôn chỉ tới chủ đề Lemonm
 
 ## Cộng đồng phụ huynh
 
-Các nhóm phụ huynh Lemonmath trên Facebook và Zalo sẽ mở từ cuối tháng 11/2026: mỗi tuần một phiếu học miễn phí, mẹo kèm con và giải đáp thắc mắc. Đường dẫn vào nhóm sẽ được cập nhật tại trang này.
+Các nhóm phụ huynh Lemonmath trên Facebook và Zalo sẽ mở từ cuối tháng 11/2026. Mỗi tuần nhóm sẽ chia sẻ một phiếu học, gợi ý kèm con và giải đáp thắc mắc. Đường dẫn vào nhóm sẽ được cập nhật tại trang này.
 
 ## Câu hỏi thường gặp
-
-**Lemonmath có mất phí không?** Mọi bài học và phiếu tự học trên website đều miễn phí.
 
 **Con học trường dùng sách khác thì sao?** Nội dung toán của các bộ sách đều theo chương trình phổ thông 2018, nên các bài vẫn dùng được; bạn chỉ cần tìm bài cùng nội dung.
 

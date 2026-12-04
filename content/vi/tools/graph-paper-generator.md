@@ -1,6 +1,6 @@
 ---
-title: Tạo giấy kẻ ô, giấy ô li, hệ trục Oxy để in miễn phí
-description: Tạo giấy ô vuông, giấy ô li, giấy chấm, lưới tam giác, hệ trục Oxy, lưới toạ độ cực, đường tròn lượng giác khổ A4, A5. In ngay hoặc tải PDF, SVG, PNG. Miễn phí.
+title: Tạo giấy kẻ ô, giấy ô li và hệ trục Oxy để in
+description: Tạo giấy ô vuông, giấy ô li, giấy chấm, lưới tam giác, hệ trục Oxy, lưới toạ độ cực, đường tròn lượng giác khổ A4, A5. In ngay hoặc tải PDF, SVG, PNG.
 ---
 
 ## Cách dùng

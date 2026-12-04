@@ -1,6 +1,6 @@
 ---
-title: Free Online Whiteboard for Maths Lessons – Stylus, Formulas, Graphs
-description: Free whiteboard for maths teachers: pressure-sensitive pen, dynamic geometry you can drag, formulas, graphs, pictures, several pages. Save, PDF, print.
+title: Online Whiteboard for Maths Lessons – Stylus, Formulas, Graphs
+description: A whiteboard for maths teachers with a pressure-sensitive pen, dynamic geometry, formulas, graphs and multiple pages. Save your board, export a PDF or print.
 ---
 
 ## How to use it
@@ -55,8 +55,6 @@ Geometry sits under the pen, so you can still write, highlight and mark the work
 - Use the **highlighter** to pick out the key step of a solution without hiding the writing.
 
 ## Questions
-
-**Do I need an account? Does it cost anything?** No. The board runs entirely in your browser, free.
 
 **Is the board sent anywhere?** No. Strokes and pictures are kept on this device only. To move a board to another computer, save it as a .json file and open it there. "Delete saved data" at the bottom of the page wipes the board from this device.
 

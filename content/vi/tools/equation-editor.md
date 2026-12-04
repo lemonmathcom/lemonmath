@@ -1,6 +1,6 @@
 ---
 title: Soạn công thức toán trực tuyến, chép LaTeX hoặc lưu ảnh
-description: Gõ công thức toán bằng bàn phím toán, xem trước ngay, chép mã LaTeX hay MathML sang Word, lưu công thức thành ảnh SVG hoặc PNG nền trong suốt. Miễn phí.
+description: Gõ công thức toán bằng bàn phím toán, xem trước ngay, chép mã LaTeX hay MathML sang Word, lưu công thức thành ảnh SVG hoặc PNG nền trong suốt.
 ---
 
 ## Cách dùng

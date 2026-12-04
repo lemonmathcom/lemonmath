@@ -1,6 +1,6 @@
 ---
 title: Bảng viết trực tuyến cho giờ Toán: bút cảm ứng, công thức, đồ thị
-description: Bảng viết miễn phí cho giáo viên Toán: bút có lực nhấn, dựng hình học kéo được, công thức, hệ trục và đồ thị, chèn ảnh, nhiều trang. Lưu, xuất PDF, in.
+description: Bảng viết cho giáo viên Toán với bút có lực nhấn, hình học động, công thức, đồ thị và nhiều trang. Lưu bảng, xuất PDF hoặc in.
 ---
 
 ## Cách dùng
@@ -55,8 +55,6 @@ Hình học nằm dưới nét bút, nên thầy cô vẫn viết, tô sáng, ch
 - Dùng **bút dạ quang** để tô bước quan trọng trong lời giải mà không che chữ.
 
 ## Câu hỏi thường gặp
-
-**Có cần tài khoản, có mất tiền không?** Không. Bảng chạy hoàn toàn trên trình duyệt của bạn, miễn phí.
 
 **Bảng có được gửi đi đâu không?** Không. Nét viết, ảnh chèn vào đều chỉ lưu trên máy này. Muốn chuyển sang máy khác, bạn lưu file .json rồi mở ở máy kia. Nút "Xoá dữ liệu đã lưu" ở cuối trang xoá sạch bảng trên máy.
 

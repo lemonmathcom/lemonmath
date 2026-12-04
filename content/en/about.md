@@ -1,9 +1,9 @@
 ---
 title: About Lemonmath
-description: Free maths lessons for grades 1–12 in English and Vietnamese, with exercises, printable worksheets, quizzes and exam practice.
+description: Maths lessons for grades 1–12 with exercises, printable worksheets, quizzes and exam practice.
 ---
 
-Lemonmath offers free maths lessons for grades 1–12 in English and Vietnamese. They follow Vietnam’s 2018 curriculum and the *Kết nối tri thức* textbook sequence.
+Lemonmath’s maths lessons for grades 1–12 follow Vietnam’s 2018 curriculum and the *Kết nối tri thức* textbook sequence.
 
 ## Learn and practise
 
@@ -13,7 +13,7 @@ Lemonmath offers free maths lessons for grades 1–12 in English and Vietnamese.
 
 ## Save your progress
 
-Your device saves your progress without an account. Use a learning code to open it on another device or share it with a parent. See the [privacy policy](/privacy/).
+Your device saves your progress. Use a learning code to open it on another device or share it with a parent. See the [privacy policy](/privacy/).
 
 ## Who runs Lemonmath
 

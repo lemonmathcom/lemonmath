@@ -1,6 +1,6 @@
 ---
 title: For parents
-description: Help your child with maths for 15 minutes a day, even if maths is not your thing: pick the right lesson, print the self-study sheet, redo it after 1, 3 and 7 days. Free, grades 1–12.
+description: Help your child with maths for 15 minutes a day. Pick a lesson for grades 1–12, print its self-study sheet and revisit it after 1, 3 and 7 days.
 ---
 
 Spend 15 minutes a day reading a worked example with your child, then let them try a printable exercise on their own.
@@ -45,8 +45,6 @@ Grades that are not complete yet get new lessons every week.
 The [This week](../this-week/) page always points to the topic Lemonmath is sharing this week, with a printable sheet and tips for helping your child. If you only have time for one lesson a week, start there.
 
 ## Questions parents ask
-
-**Does Lemonmath cost anything?** Every lesson and self-study sheet on the website is free.
 
 **My child follows a different curriculum. Is it still useful?** Yes. The maths is the same everywhere; use the grade pages to find the topic your child is studying. Grade numbers follow Vietnam's system, where grade 1 starts at age 6.
 

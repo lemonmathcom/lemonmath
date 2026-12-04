@@ -1,7 +1,8 @@
 ---
 title: Maths Teaching Assistant
 subtitle: Tools and resources to support maths teaching
-description: Free tools for maths teachers. Build a test in several versions from our question bank, and analyse class scores with a short comment for every student.
+description: Build several versions of a test from the question bank, run it live or set it as homework, and review class results.
+lead: Build a test around what you are teaching, run it in class or set it as homework, and see what students are finding difficult.
 ---
 
 ## Run a test live for the whole class

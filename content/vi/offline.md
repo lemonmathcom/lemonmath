@@ -1,6 +1,6 @@
 ---
 title: Học toán không cần mạng
-description: Lưu bài học, lời giải, trắc nghiệm và đề thi Lemonmath để mở khi không có mạng. Miễn phí, lớp 1–12, không cần tài khoản.
+description: Lưu bài học, lời giải, trắc nghiệm và đề thi Toán lớp 1–12 để mở khi không có mạng.
 lead: Chọn lớp và bấm Tải về. Đợi tải xong, tắt Wi-Fi và dữ liệu di động rồi mở lại bài trên chính máy này.
 ---
 
@@ -13,7 +13,7 @@ Chỉ cần một chương? Mở chương đó khi đang có mạng và bấm **
 
 **Thêm vào màn hình chính.** Trên Android, chọn **Cài đặt** khi trình duyệt gợi ý. Trên iPhone hoặc iPad, trong Safari, chọn **Chia sẻ** rồi **Thêm vào Màn hình chính**. Safari có thể dọn dữ liệu của trang lâu ngày không mở, nên hãy thử mở bài trước buổi học.
 
-**Dung lượng và cập nhật.** Số MB bên cạnh mỗi lớp là dung lượng tải xuống. Bài đã lưu có thể chiếm thêm chỗ trên máy, nên tải từng chương nếu máy sắp đầy. Khi có bản mới, bấm **Cập nhật bản mới** lúc có mạng. Bấm **Xoá** để giải phóng dung lượng. Bài được lưu trên thiết bị và không cần tài khoản.
+**Dung lượng và cập nhật.** Số MB bên cạnh mỗi lớp là dung lượng tải xuống. Bài đã lưu có thể chiếm thêm chỗ trên máy, nên tải từng chương nếu máy sắp đầy. Khi có bản mới, bấm **Cập nhật bản mới** lúc có mạng. Bấm **Xoá** để giải phóng dung lượng.
 
 </details>
 

@@ -1,6 +1,6 @@
 ---
-title: Free Online Maths Practice with Instant Marking
-description: Free maths practice for grades 1 to 12. Choose a topic, difficulty and number of questions from the question bank, then submit for a score and worked solutions.
+title: Online Maths Practice with Instant Marking
+description: Maths practice for grades 1 to 12. Choose a topic, difficulty and number of questions from the question bank, then submit for a score and worked solutions.
 ---
 
 ## Practise from the question bank

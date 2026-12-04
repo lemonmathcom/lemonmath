@@ -1,6 +1,6 @@
 ---
 title: Graphing Calculator online, with sliders and a table of values
-description: Graph several functions at once, with sliders for a, b, c, a table of values, roots and intersections, a trace point and PNG or SVG pictures. Free, no sign-up.
+description: Graph several functions at once, with sliders for a, b, c, a table of values, roots and intersections, a trace point and PNG or SVG pictures.
 ---
 
 ## How to use it

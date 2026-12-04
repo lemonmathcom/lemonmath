@@ -1,6 +1,6 @@
 ---
 title: Ôn thi Toán: từ thi vào 10 đến SAT, AP, IB
-description: Ôn thi Toán miễn phí cho kỳ thi đánh giá năng lực, thi vào lớp 10, tốt nghiệp THPT, SAT, ACT, AP, IB và IGCSE. Có bài tập kèm lời giải.
+description: Ôn thi Toán cho kỳ thi đánh giá năng lực, thi vào lớp 10, tốt nghiệp THPT, SAT, ACT, AP, IB và IGCSE. Có bài tập kèm lời giải.
 lead: Chọn kì thi để xem lộ trình, ví dụ mẫu và đề luyện có lời giải.
 ---
 

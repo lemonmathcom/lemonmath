@@ -1,6 +1,6 @@
 ---
 title: Chia nhóm ngẫu nhiên cho lớp học, nhóm cân bằng
-description: Chia lớp thành các nhóm ngẫu nhiên cân bằng theo số nhóm hoặc số em mỗi nhóm, đặt tên nhóm, kéo thả đổi chỗ, chép hoặc xuất CSV. Miễn phí, không cần đăng kí.
+description: Chia lớp thành các nhóm ngẫu nhiên cân bằng theo số nhóm hoặc số em mỗi nhóm, đặt tên nhóm, kéo thả đổi chỗ, chép hoặc xuất CSV.
 ---
 
 ## Cách dùng

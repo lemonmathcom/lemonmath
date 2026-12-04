@@ -1,6 +1,6 @@
 ---
 title: Mô phỏng xác suất trực tuyến: tung đồng xu, gieo xúc xắc, rút bóng
-description: Phòng thí nghiệm xác suất miễn phí. Tung đồng xu, gieo một hoặc hai xúc xắc, rút bóng từ hộp, quay vòng quay tới 10 000 lần; xem bảng tần số, tần số tương đối, biểu đồ và so với xác suất lí thuyết.
+description: Mô phỏng tung đồng xu, gieo xúc xắc, rút bóng hoặc quay vòng quay tới 10 000 lần. Dùng bảng tần số và biểu đồ để so sánh kết quả với xác suất lí thuyết.
 ---
 
 ## Cách dùng

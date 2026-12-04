@@ -1,6 +1,6 @@
 ---
 title: Gọi tên học sinh ngẫu nhiên, vòng quay công bằng
-description: Gọi tên học sinh ngẫu nhiên công bằng bằng vòng quay hoặc gọi nhanh nhiều em, không gọi trùng, lưu nhiều lớp và lịch sử ngay trên máy. Miễn phí, không cần đăng kí.
+description: Dùng vòng quay hoặc gọi nhanh để chọn ngẫu nhiên học sinh mà không trùng tên. Lưu danh sách các lớp và lịch sử gọi ngay trên thiết bị.
 ---
 
 ## Cách dùng

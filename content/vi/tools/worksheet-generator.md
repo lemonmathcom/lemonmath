@@ -1,11 +1,11 @@
 ---
-title: Tạo phiếu bài tập toán in được, có đáp án, miễn phí
+title: Tạo phiếu bài tập toán in được, có đáp án
 description: Tạo phiếu Toán từ ngân hàng đề. Làm trực tuyến, in hoặc tải PDF kèm đáp án và lời giải.
 ---
 
 ## Cách dùng
 
-Học sinh và giáo viên đều có thể tạo phiếu mà không cần tài khoản. Sau khi chọn câu, bấm **Làm phiếu trực tuyến** để làm bài và tự đối chiếu với đáp án. Bấm **Sao chép liên kết phiếu** để gửi đúng bộ câu cho bạn bè. Bài làm trên màn hình chỉ hiện ở phiên đang mở.
+Sau khi chọn câu, bấm **Làm phiếu trực tuyến** để làm bài và tự đối chiếu với đáp án. Bấm **Sao chép liên kết phiếu** để gửi đúng bộ câu cho bạn bè. Bài làm trên màn hình chỉ hiện ở phiên đang mở.
 
 Với phiếu có câu trắc nghiệm, bấm **Nộp bài** để xem điểm trên 10 và kết quả từng câu. Đáp án đúng và lời giải (nếu có) tự mở ngay dưới câu em làm sai. Em vẫn có thể bấm **Xem đáp án** ở các câu khác. Các câu trắc nghiệm có cùng số điểm. Câu đúng sai chỉ được tính đúng khi chọn đúng tất cả các ý. Với câu trả lời ngắn và tự luận, em tự đối chiếu đáp án.
 

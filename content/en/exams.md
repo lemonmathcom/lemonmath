@@ -1,6 +1,6 @@
 ---
 title: Maths exam prep: from Vietnam's national exams to SAT, AP and IB
-description: Free maths preparation for Vietnam’s university admissions, grade 10 entrance and graduation exams, plus SAT, ACT, AP, IB and IGCSE.
+description: Maths preparation for Vietnam’s university admissions, grade 10 entrance and graduation exams, plus SAT, ACT, AP, IB and IGCSE.
 ---
 
 ## How is each exam covered?

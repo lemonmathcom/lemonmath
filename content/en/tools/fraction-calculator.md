@@ -1,6 +1,6 @@
 ---
 title: Fraction Calculator with Step-by-Step Solutions
-description: Add, subtract, multiply, divide, simplify and compare fractions, find common denominators, convert mixed numbers and decimals, with every step explained and a picture. Free.
+description: Add, subtract, multiply, divide, simplify and compare fractions, find common denominators, convert mixed numbers and decimals, with every step explained and a picture.
 ---
 
 ## How to use it

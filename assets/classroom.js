@@ -113,7 +113,7 @@
     freeHide: 'Hình thức tự nguyện: bảng chỉ hiện em nào đã luyện tập, không hiện điểm từng em.', waitOpen: 'Bài chưa mở. Bảng sẽ có số liệu khi học sinh bắt đầu làm.', mins: 'phút',
     delAcc: 'Xóa tài khoản', delAccLead: 'Xóa tài khoản sẽ xóa luôn mọi lớp, danh sách học sinh, bài đã giao và bài làm. Gõ email của thầy cô để xác nhận.', delAccGo: 'Xóa vĩnh viễn', sureDelAcc: 'Thầy cô chắc chắn muốn xóa tài khoản?',
     gName: function (n) { return 'Lớp ' + n; }, loading: 'Đang tải…',
-    noAcc: 'Chỉ cần ra đề in giấy, hoặc cho cả lớp làm bài trực tiếp trên lớp? Không cần tài khoản:', noAccLink: 'tạo đề ngay ở Trợ lý Giảng dạy Toán →',
+    teachingTools: 'Xem công cụ soạn đề và tổ chức làm bài trực tiếp →',
     // the test as a PDF (assets/paper.js)
     paperH: '📄 Đề bài đã giao', paperShow: '📄 Xem đề (PDF)', paperHide: 'Ẩn đề', paperLead: 'Đề và đáp án đúng như file PDF. Thầy cô đọc lại một lượt, tải PDF để lưu hoặc in cho em nào cần làm trên giấy.',
     paperShuf: ' Số câu ở đây trùng với số câu trên bảng kết quả; khi làm bài, mỗi em nhận câu và phương án A, B, C, D theo thứ tự trộn riêng.',
@@ -190,7 +190,7 @@
     freeHide: 'Optional practice: the board shows who has practised, not each child’s score.', waitOpen: 'Not open yet. The board fills in when students start.', mins: 'min',
     delAcc: 'Delete account', delAccLead: 'Deleting the account deletes every class, class list, assignment and all students’ work. Type your email to confirm.', delAccGo: 'Delete for good', sureDelAcc: 'Are you sure you want to delete the account?',
     gName: function (n) { return 'Grade ' + n; }, loading: 'Loading…',
-    noAcc: 'Just need a printed test, or a live test in class? No account needed:', noAccLink: 'make a test now in the Maths Teaching Assistant →',
+    teachingTools: 'Explore tools for making and running tests live →',
     paperH: '📄 The test you have set', paperShow: '📄 See the test (PDF)', paperHide: 'Hide the test', paperLead: 'The test and its answers, exactly as in the PDF. Read it through, then download the PDF to keep it or to print it for anyone who works on paper.',
     paperShuf: ' Question numbers here match the results board; each student gets the questions and the options A, B, C, D in their own shuffled order.',
     parts: ['PART I. Multiple choice', 'PART II. True or false', 'PART III. Short answer'], partNote: ['Choose one option for each question.', 'For each statement a), b), c), d), decide whether it is true or false.', 'Write your answer in the space.'],
@@ -379,7 +379,7 @@
       (mode === 'signup' ? '<label class="tool-check cr-agree"><input type="checkbox" id="cr-agree"> <span>' + T.agree + '</span></label>' : '') +
       '<button class="btn" type="submit" id="cr-go">' + (mode === 'login' ? T.login : mode === 'signup' ? T.signup : T.setPw) + '</button>' + msgBox('cr-msg') +
       (mode === 'login' ? '<p class="cr-forgot"><a href="#/khoi-phuc">' + T.forgotQ + '</a></p>' : '') + '</form>' +
-      (mode !== 'forgot' && SC ? '<p class="cr-noacc">' + T.noAcc + ' <a href="' + esc(SC) + '#tq-app">' + T.noAccLink + '</a></p>' : '');
+      (mode === 'login' && SC ? '<p><a href="' + esc(SC) + '#tq-app">' + T.teachingTools + '</a></p>' : '');
     bindWays();
     var form = $('#cr-f');
     if (mode !== 'forgot') getInfo().then(function (i) {

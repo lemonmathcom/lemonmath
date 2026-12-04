@@ -43,7 +43,7 @@ Some say handwritten notes are always better than typed ones. The evidence here 
 - Ask your child to explain one step to you: if they can explain it, they understand it.
 - Praise effort and method, not only marks.
 
-The sheets are free to print for learning, at home or in class. Please keep the name Lemonmath.com on them.
+You can print the sheets to study at home or use in class. Please keep the name Lemonmath.com on them.
 
 ## Sources
 
