@@ -26011,5 +26011,172 @@
         ]
       }
     ]
+  },
+  {
+    "ma": "tnotc2",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-on-chuong-duong-tron",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập chương Đường tròn",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 133–135 và 150–154. Đã đối chiếu bản in và lời giải. Một số câu được chuyển dạng.",
+    "questions": [
+      {
+        "sourceNumber": "2",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tập hợp tâm các đường tròn bán kính $4$ cm tiếp xúc với đường thẳng $d$ là gì?\n\n![Hai đường song song làm quỹ tích tâm](/assets/img/dropbox/tn9-otc2-2.png)",
+        "answer": "C",
+        "solution": "Khoảng cách từ tâm tới đường thẳng tiếp xúc luôn bằng bán kính. Tập hợp những điểm cách một đường thẳng đúng $4$ cm gồm hai đường song song nằm về hai phía.",
+        "options": [
+          "Một đường thẳng vuông góc với $d$.",
+          "Một đường thẳng song song với $d$.",
+          "Hai đường song song với $d$, mỗi đường cách $d$ đúng $4$ cm.",
+          "Hai đường vuông góc với $d$, mỗi đường đi qua một tiếp điểm cố định."
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Điểm $P$ nằm ngoài đường tròn $(O;R)$ và $OP=2R$. Kẻ tiếp tuyến $PM$, với $M$ là tiếp điểm. Đường thẳng qua $P$ vuông góc với $OP$ cắt tia $OM$ tại $N$. Tính góc $ONP$ theo độ.\n\n![Tiếp tuyến PM và đường thẳng qua P vuông góc với OP](/assets/img/dropbox/tn9-otc2-3.png)",
+        "answer": "30",
+        "solution": "Trong tam giác $OPM$ vuông tại $M$, $\\cos\\angle POM=OM/OP=1/2$. Vậy góc tại $O$ trong tam giác $OPN$ là $60^\\circ$. Tam giác $OPN$ vuông tại $P$ nên góc tại $N$ là $30^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường tròn $(O)$ bán kính $6$ cm có dây $AB=8\\sqrt2$ cm. Đường thẳng qua $O$ vuông góc với $AB$ gặp tiếp tuyến tại $A$ ở $C$. Tính $OC$ theo xentimét.\n\n![Dây AB, tiếp tuyến AC và đường thẳng OCD](/assets/img/dropbox/tn9-otc2-4.png)",
+        "answer": "18",
+        "solution": "Gọi $D$ là trung điểm dây. Ta có $AD=4\\sqrt2$ cm và $OD=\\sqrt{6^2-(4\\sqrt2)^2}=2$ cm. Trong tam giác $OAC$ vuông tại $A$, hình chiếu của $A$ lên cạnh huyền là $D$. Suy ra $OA^2=OD\\cdot OC$, nên $OC=18$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường tròn nội tiếp tam giác $ABC$ tiếp xúc với $AB$ tại $M$. Biết $BC=a$ và chu vi tam giác bằng $p$. Biểu thức của $AM$ là gì?\n\n![Các tiếp điểm của đường tròn nội tiếp tam giác](/assets/img/dropbox/tn9-otc2-5.png)",
+        "answer": "D",
+        "solution": "Hai đoạn tiếp tuyến kẻ từ mỗi đỉnh bằng nhau, nên $AB+AC=2AM+BC$. Do đó $p=2AM+2a$.",
+        "options": [
+          "$p+a$",
+          "$p-2a$",
+          "$2p-a$",
+          "$p/2-a$"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $A,M$ trên đường tròn $(O)$ sao cho $AM$ không phải đường kính. Đường tròn đường kính $OA$ cắt đoạn $AM$ tại $N$ khác $A$. Tiếp tuyến của $(O)$ tại $A$ cắt tia $ON$ tại $P$.\n\n![Dây AM cắt đường tròn đường kính OA tại N](/assets/img/dropbox/tn9-otc2-6.png)",
+        "answer": "TTFT",
+        "solution": "Vì $\\angle ANO=90^\\circ$, đường $ON$ qua tâm và vuông góc với dây $AM$, nên $N$ là trung điểm dây. Phép đối xứng qua $ON$ đổi $A$ thành $M$ và giữ $P$ cố định, nên $PM$ là tiếp tuyến và $PA=PM$.",
+        "options": [
+          "$N$ là trung điểm $AM$.",
+          "$PA=PM$.",
+          "$OP$ song song $AM$.",
+          "$PM$ là tiếp tuyến tại $M$."
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai đường tròn bán kính $10$ cm và $6$ cm tiếp xúc ngoài. Một tiếp tuyến chung ngoài cắt đường nối tâm $OO'$ tại $C$, trong đó $O'$ là tâm đường tròn nhỏ. Tính $CO'$ theo xentimét.\n\n![Tiếp tuyến chung ngoài và hai bán kính vuông góc](/assets/img/dropbox/tn9-otc2-8.png)",
+        "answer": "24",
+        "solution": "Hai bán kính tại tiếp điểm song song và cùng vuông góc với tiếp tuyến. Điểm $C$ nằm ngoài đoạn nối tâm về phía $O'$. Hai tam giác vuông đồng dạng cho $CO'/CO=6/10$. Dùng $CO=CO'+16$ suy ra $CO'=24$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Trong tam giác $ABC$ có $\\angle B>\\angle C$, đường tròn tâm $A$ bán kính $AB$ cắt cạnh $AC$ tại $M$ và cắt tia đối của $AC$ tại $N$. Đường thẳng qua $M$ song song $BN$ gặp đoạn $BC$ tại $P$. Chứng minh $MP=BM\\tan((\\angle B-\\angle C)/2)$.\n\n![Đường kính MN và đoạn MP song song với BN](/assets/img/dropbox/tn9-otc2-9.png)",
+        "answer": "$MP=BM\\tan((\\angle B-\\angle C)/2)$.",
+        "solution": "Do $MN$ là đường kính, $BM\\perp BN$ nên $BM\\perp MP$. Đặt $u=\\angle MBP$. Tam giác $ABM$ cân tại $A$, nên $\\angle BMA=\\angle ABM=\\angle B-u$. Mặt khác, góc ngoài tại $M$ của tam giác $BMC$ bằng $\\angle C+u$. Suy ra $u=(\\angle B-\\angle C)/2$. Áp dụng tang trong tam giác vuông $BMP$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Hai đường tròn tâm $O,O'$ tiếp xúc ngoài tại $A$, có các đường kính $AB,AC$ tương ứng. Tiếp tuyến chung ngoài chạm chúng tại $M,N$. Các tia $BM,CN$ cắt nhau tại $D$.\n\n![Tiếp tuyến chung ngoài MN và tứ giác AMDN](/assets/img/dropbox/tn9-otc2-10.png)",
+        "answer": "TTFT",
+        "solution": "Hai bán kính $OM,O'N$ song song và cùng hướng, nên hai góc ở tâm trong các tam giác cân $OAM,O'AN$ bù nhau và $\\angle MAN=90^\\circ$. Các góc $AMB,ANC$ vuông vì chắn đường kính. Vậy $AMDN$ là hình chữ nhật. Gọi $I$ là giao điểm hai đường chéo. Ta có $IA=IM$, $OA=OM$ và $OI$ chung, nên $\\angle OAI=\\angle OMI=90^\\circ$. Vì thế $AD$ là tiếp tuyến chung tại $A$.",
+        "options": [
+          "$AM\\perp AN$.",
+          "$AMDN$ là hình chữ nhật.",
+          "$AD$ đi qua $O$.",
+          "$AD$ là tiếp tuyến chung tại $A$."
+        ]
+      },
+      {
+        "sourceNumber": "11",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho đường tròn tâm $O$ bán kính $5$ cm tiếp xúc với đường thẳng $d$. Dựng tất cả đường tròn bán kính $3$ cm tiếp xúc với $d$ và tiếp xúc ngoài với đường tròn đã cho. Có bao nhiêu cách dựng?\n\n![Hai đường tròn cùng tiếp xúc với đường thẳng xy trong một cấu hình](/assets/img/dropbox/tn9-otc2-11.png)",
+        "answer": "Có ba đường tròn thỏa mãn.",
+        "solution": "Dựng hai đường song song với $d$ cách $d$ đúng $3$ cm và đường tròn phụ $(O;8\\text{ cm})$. Các tâm cần tìm là các giao điểm. Đường song song cùng phía với $O$ cách $O$ đúng $2$ cm nên có hai giao điểm. Đường phía đối diện cách $O$ đúng $8$ cm nên có một giao điểm. Từ mỗi tâm vẽ đường tròn bán kính $3$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "12",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai điểm $A,B$ thuộc đường tròn $(O)$, với $B$ khác $A$ và điểm đối diện $A$ qua $O$. Gọi $H$ là hình chiếu của $B$ lên tiếp tuyến tại $A$. Tia phân giác ngoài tại $B$ của tam giác $OBH$ gặp tia $AO$ tại $C$. Chứng minh $AC$ là đường kính.\n\n![Tiếp tuyến tại A, hình chiếu H và đường kính AC](/assets/img/dropbox/tn9-otc2-12.png)",
+        "answer": "$AC$ là đường kính của $(O)$.",
+        "solution": "Ta có $BH\\parallel AO$. Do tam giác $AOB$ cân, $\\angle OBA=\\angle BAO=\\angle ABH$, nên tia $BA$ là phân giác trong của góc $OBH$. Hai phân giác trong và ngoài vuông góc, do đó $AB\\perp BC$. Đường vuông góc với $AB$ tại $B$ đi qua điểm đối diện $A$ theo định lý góc nội tiếp chắn nửa đường tròn.",
+        "options": []
+      }
+    ]
   }
 ]
