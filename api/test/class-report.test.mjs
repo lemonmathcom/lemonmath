@@ -189,3 +189,49 @@ test('a student uses their assignment PIN and a teacher-issued link to view only
   sql.prepare('UPDATE students SET active = 0 WHERE id = ?').run(sid);
   assert.equal((await request(reportPath, { ...link.body, pin: '0039' })).body.error, 'bad_report_link');
 });
+
+test('public student results use code and PIN, and a shared code needs an assignment from the right class', async (t) => {
+  t.mock.method(Date, 'now', () => NOW);
+  const { sql, db, work, attempt } = fixture();
+  t.after(() => sql.close());
+  sql.prepare("UPDATE students SET pin = '0425' WHERE id = 'an'").run();
+  work('FIRST1', 'test', NOW - DAY);
+  attempt('FIRST1', 'an', NOW - DAY - 3 * MINUTE, 9, 10);
+  async function lookup(code, pin, assignment, ip = '192.0.2.1') {
+    const response = await worker.fetch(new Request('https://lemonmath.invalid/v1/student-report/lookup', {
+      method: 'POST', headers: { 'CF-Connecting-IP': ip }, body: JSON.stringify({ code, pin, assignment })
+    }), { DB: db, PEPPER }, {});
+    assert.equal(response.headers.get('Cache-Control'), 'no-store');
+    return { status: response.status, body: await response.json() };
+  }
+  const direct = await lookup(' 8a1-01 ', '0425');
+  assert.equal(direct.status, 200);
+  assert.deepEqual(direct.body.student, { name: 'An', code: '8A1-01' });
+  assert.equal(direct.body.weeks.at(-1).average, 9);
+  assert.doesNotMatch(JSON.stringify(direct.body), /Bình|pin|proof|roster/);
+  assert.deepEqual((await lookup('8A1-01', '1111')).body, (await lookup('8A9-01', '1111')).body);
+  assert.equal((await lookup('8A1-04', '1234')).status, 403);
+
+  sql.prepare("INSERT INTO classes (id, teacher_id, name, created_at) VALUES ('second', 'other', '8a1', ?)").run(monday - DAY);
+  sql.prepare("INSERT INTO students (id, class_id, no, name, pin) VALUES ('foreign', 'second', 1, 'Hà', '5300')").run();
+  sql.prepare(`INSERT INTO assignments (id, teacher_id, class_id, title, lang, mode, open_at, close_at, n, items, created_at, purge_at)
+    SELECT 'OTHER1', 'other', 'second', 'Bài lớp kia', lang, mode, open_at, close_at, n, items, created_at, purge_at
+    FROM assignments WHERE id = 'FIRST1'`).run();
+  const duplicate = await lookup('8A1-01', '0425');
+  assert.equal(duplicate.status, 409);
+  assert.deepEqual(duplicate.body, { error: 'need_assignment_code', now: NOW });
+  assert.equal((await lookup('8A1-01', '0425', 'OTHER1')).status, 403);
+  assert.equal((await lookup('8A1-01', '0425', 'first1')).body.student.name, 'An');
+  assert.equal((await lookup('8A1-01', '5300', 'OTHER1')).body.student.name, 'Hà');
+  sql.prepare("UPDATE students SET pin = '0425' WHERE id = 'foreign'").run();
+  assert.equal((await lookup('8A1-01', '0425')).status, 409);
+  assert.equal((await lookup('8A1-01', '0425', 'OTHER1')).body.student.name, 'Hà');
+  sql.prepare("UPDATE students SET pin = '9000' WHERE id = 'an'").run();
+  assert.equal((await lookup('8A1-01', '0425', 'FIRST1')).status, 403);
+  assert.equal((await lookup('8A1-01', '9000', 'FIRST1')).status, 200);
+
+  const failures = await Promise.all(Array.from({ length: 18 }, (_, i) =>
+    lookup(i % 2 ? '8A1-1' : '8a1-001', '2222', undefined, '192.0.2.' + (i + 10))));
+  assert.equal(failures.filter((r) => r.status === 403).length, 13);
+  assert.equal((await lookup('8A1-01', '9000', 'FIRST1', '192.0.2.100')).status, 429);
+});

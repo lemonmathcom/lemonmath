@@ -16,6 +16,7 @@
  *   GET  /v1/classes/:id/assignments              POST /v1/assignments
  *   GET  /v1/classes/:id/report
  *   POST /v1/classes/:id/student-report-link    POST /v1/student-report
+ *   POST /v1/student-report/lookup
  *   GET|PATCH|DELETE /v1/assignments/:code        POST /v1/assignments/:code/reset
  *   GET  /v1/hw/:code      POST /v1/hw/:code/start   PUT /v1/hw/:code/save   POST /v1/hw/:code/submit   POST /v1/hw/:code/result
  *   POST /v1/hw/:code/join (a student types their own name, when the class allows it)
@@ -117,6 +118,7 @@ async function route(req, env, ctx) {
   }
   if (a === 'info' && !b && m === 'GET') return json({ email: !!env.RESEND_API_KEY, google: googleClientId(env), now: Date.now() });
   if (a === 'student-report' && !b && m === 'POST') return studentReport(req, env);
+  if (a === 'student-report' && b === 'lookup' && !c && m === 'POST') return studentReportLookup(req, env);
   if (a === 'me' && b === 'recovery' && m === 'POST') return newRecovery(req, env, ctx);
   if (a === 'me' && !b) {
     if (m === 'GET') { const t = await auth(req, env); return json({ teacher: pubTeacher(t), now: Date.now() }); }
@@ -553,20 +555,71 @@ async function studentReport(req, env) {
       typeof proof !== 'string' || !/^[0-9a-f]{32}$/.test(proof) ||
       !same(await studentReportProof(env, sid), proof)) fail(403, 'bad_report_link');
   if (typeof pin !== 'string' || !/^\d{4}$/.test(pin)) fail(403, 'bad_pin');
-  const student = await env.DB.prepare(`SELECT s.no, s.pin, s.class_id, c.name AS class_name
+  const student = await env.DB.prepare(`SELECT s.id, s.no, s.pin, s.class_id, c.name AS class_name
     FROM students s JOIN classes c ON c.id = s.class_id WHERE s.id = ? AND s.active = 1`).bind(sid).first();
   if (!student) fail(403, 'bad_report_link');
   // Reserve a guess atomically before checking the PIN, even across devices.
   const hour = Math.floor(Date.now() / (60 * MIN));
   const key = 'student-report:' + sid + ':' + hour;
-  const reserved = await env.DB.prepare(`INSERT INTO rate (k, n, until) VALUES (?, 1, ?)
-    ON CONFLICT (k) DO UPDATE SET n = n + 1 WHERE n < ? RETURNING n`)
-    .bind(key, (hour + 1) * 60 * MIN, MAX_PIN_FAILS).first();
-  if (!reserved) fail(429, 'too_many');
+  if (!await reserveReportGuess(env, key, (hour + 1) * 60 * MIN, MAX_PIN_FAILS)) fail(429, 'too_many');
   if (!same(student.pin, pin)) fail(403, 'bad_pin');
-  await env.DB.prepare('UPDATE rate SET n = n - 1 WHERE k = ? AND n > 0').bind(key).run();
-  const report = reportPayload(await classReportData(env, student.class_id, sid));
-  if (!report.roster.length) fail(403, 'bad_report_link');
+  await releaseReportGuess(env, key).run();
+  return personalReport(env, student, 'bad_report_link');
+}
+
+function reserveReportGuess(env, key, until, max) {
+  return env.DB.prepare(`INSERT INTO rate (k, n, until) VALUES (?, 1, ?)
+    ON CONFLICT (k) DO UPDATE SET n = n + 1 WHERE n < ? RETURNING n`).bind(key, until, max).first();
+}
+
+function releaseReportGuess(env, key) {
+  return env.DB.prepare('UPDATE rate SET n = n - 1 WHERE k = ? AND n > 0').bind(key);
+}
+
+async function studentReportLookup(req, env) {
+  const { code, pin, assignment } = await readBody(req, 1024);
+  const match = typeof code === 'string' && /^(.{1,60})-(\d{1,10})$/.exec(code.trim());
+  if (!match || !Number(match[2]) || typeof pin !== 'string' || !/^\d{4}$/.test(pin)) fail(403, 'bad_student_credentials');
+  const className = clean(match[1], 60), no = Number(match[2]);
+  const assignmentCode = typeof assignment === 'string' ? assignment.trim().toUpperCase() : '';
+  if (!className || (assignmentCode && !/^[0-9A-Z]{6}$/.test(assignmentCode))) fail(403, 'bad_student_credentials');
+
+  // Match SQLite NOCASE when counting guesses so alternate spellings share the same limit.
+  const folded = className.replace(/[a-z]/g, (letter) => letter.toUpperCase());
+  const [network, target] = await Promise.all([
+    hmac(env, 'report-ip:' + (req.headers.get('CF-Connecting-IP') || '')),
+    hmac(env, 'report-code:' + studentCode(folded, no))
+  ]);
+  const day = Math.floor(Date.now() / DAY), until = (day + 1) * DAY;
+  const networkKey = 'report-network:' + network.slice(0, 32) + ':' + day;
+  const targetKey = 'report-target:' + target.slice(0, 32) + ':' + day;
+  if (!await reserveReportGuess(env, networkKey, until, 40)) fail(429, 'too_many');
+  if (!await reserveReportGuess(env, targetKey, until, 16)) {
+    await releaseReportGuess(env, networkKey).run();
+    fail(429, 'too_many');
+  }
+
+  const scope = `FROM classes c JOIN students s ON s.class_id = c.id
+    WHERE c.name = ? COLLATE NOCASE AND s.no = ? AND s.active = 1`;
+  const stmt = assignmentCode
+    ? env.DB.prepare(`SELECT s.id, s.no, s.class_id, c.name AS class_name ${scope}
+      AND s.pin = ? AND c.id = (SELECT class_id FROM assignments WHERE id = ? AND purge_at >= ?) LIMIT 2`)
+      .bind(className, no, pin, assignmentCode, Date.now())
+    : env.DB.prepare(`WITH candidates AS (
+      SELECT s.id, s.no, s.class_id, s.pin, c.name AS class_name ${scope}
+    )
+    SELECT id, no, class_id, class_name, EXISTS (SELECT 1 FROM candidates LIMIT 1 OFFSET 1) AS ambiguous
+    FROM candidates WHERE pin = ? LIMIT 1`).bind(className, no, pin);
+  const { results } = await stmt.all();
+  if (!results.length) fail(403, 'bad_student_credentials');
+  await env.DB.batch([releaseReportGuess(env, networkKey), releaseReportGuess(env, targetKey)]);
+  if (results.length > 1 || results[0].ambiguous) fail(409, 'need_assignment_code');
+  return personalReport(env, results[0], 'bad_student_credentials');
+}
+
+async function personalReport(env, student, errorCode) {
+  const report = reportPayload(await classReportData(env, student.class_id, student.id));
+  if (!report.roster.length) fail(403, errorCode);
   return json({
     student: { name: report.roster[0].name, code: studentCode(student.class_name, student.no) },
     class_name: student.class_name,

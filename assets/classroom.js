@@ -10,6 +10,7 @@
   'use strict';
   var d = document, vi = d.documentElement.lang === 'vi', app = d.getElementById('cr-app');
   if (!app) return;
+  var directReport = app.hasAttribute('data-student-report');
   var API = (app.getAttribute('data-api') || '').replace(/\/+$/, ''), BANK = app.getAttribute('data-bank'), HW = app.getAttribute('data-hw'), SC = app.getAttribute('data-sc'), KEY = 'lm-teacher';
   var LANG = vi ? 'vi' : 'en', GOOGLE_KEY = 'lm-teacher-google';
   function $(s, r) { return (r || d).querySelector(s); }
@@ -260,10 +261,11 @@
   function go(h) { if (location.hash === h) render(); else location.hash = h; }
   window.addEventListener('hashchange', render);
   window.addEventListener('pageshow', function (event) {
-    if (event.persisted && location.hash.startsWith('#/ket-qua/')) render();
+    if (event.persisted && (directReport || location.hash.startsWith('#/ket-qua/'))) render();
   });
   function render() {
     clearInterval(timer);
+    if (directReport) { studentReportView(); return; }
     var h = location.hash.replace(/^#\/?/, '').split('/'), lead = d.querySelector('.teach .lead');
     if (lead) lead.hidden = h[0] === 'ket-qua' || !!(me && me.token);
     if (h[0] === 'ket-qua') { studentReportView(h[1], h[2]); window.scrollTo(0, 0); return; }
@@ -664,22 +666,32 @@
 
   var SR = vi ? {
     title: 'Kết quả của em', link: 'Sao chép liên kết kết quả', copied: 'Đã sao chép liên kết kết quả.',
-    shareHint: 'Gửi riêng liên kết kết quả cho từng em. Các em mở bằng PIN 4 số đang dùng khi làm bài.',
+    shareHint: 'Học sinh vào mục Kết quả của em, rồi nhập mã học sinh và PIN 4 số đang dùng khi làm bài.',
     code: 'Mã học sinh', pin: 'PIN 4 số', open: 'Xem kết quả', lock: 'Đóng kết quả',
     hint: 'Nhập PIN 4 số em đang dùng khi làm bài trên Lemonmath.',
+    lookupHint: 'Nhập mã học sinh và PIN 4 số em đang dùng khi làm bài.',
+    credentials: 'Mã học sinh, PIN hoặc mã bài chưa đúng. Em kiểm tra rồi thử lại.',
+    assignment: 'Mã bài 6 ký tự',
+    duplicate: 'Mã học sinh này có ở nhiều lớp. Em nhập mã của một bài đã được giao trong lớp mình.',
     badPin: 'PIN chưa đúng. Em kiểm tra lại mã giáo viên đã cấp.',
     badLink: 'Liên kết này không mở được. Em xin lại liên kết cá nhân từ giáo viên.',
     wait: 'Em đã thử nhiều lần. Hãy thử lại sau tối đa một giờ.',
+    lookupWait: 'Em đã thử nhiều lần. Hãy thử lại vào ngày mai.',
     optional: 'Tự nguyện', noWork: 'Tuần này em chưa có bài nào trong báo cáo.',
     retention: 'Kết quả hiển thị trong 4 tuần gần đây. Mỗi bài được lưu 30 ngày sau khi đóng.'
   } : {
     title: 'My class results', link: 'Copy results link', copied: 'Results link copied.',
-    shareHint: 'Send each student their results link privately. They open it with the same 4-digit PIN used for assignments.',
+    shareHint: 'Students open My class results and enter their student code and the same 4-digit PIN they use for assignments.',
     code: 'Student code', pin: '4-digit PIN', open: 'View results', lock: 'Close results',
     hint: 'Enter the same 4-digit PIN you use for assignments on Lemonmath.',
+    lookupHint: 'Enter your student code and the same 4-digit PIN you use for assignments.',
+    credentials: 'The student code, PIN or assignment code does not match. Check them and try again.',
+    assignment: '6-character assignment code',
+    duplicate: 'More than one class uses this student code. Enter the code of an assignment set for your class.',
     badPin: 'That PIN does not match. Check the PIN your teacher gave you.',
     badLink: 'This link cannot be opened. Ask your teacher for your personal link.',
     wait: 'Too many tries. Try again in up to one hour.',
+    lookupWait: 'Too many tries. Try again tomorrow.',
     optional: 'Optional', noWork: 'There is no work in your report for this week.',
     retention: 'The report shows the last four weeks. Each assignment is kept for 30 days after closing.'
   };
@@ -689,34 +701,57 @@
   function studentReportView(sid, proof) {
     var panel = el('section', 'tool cr-report cr-student-report');
     app.replaceChildren(panel);
-    if (!/^[a-z0-9]{12}$/.test(sid || '') || !/^[0-9a-f]{32}$/.test(proof || '')) {
+    if (!directReport && (!/^[a-z0-9]{12}$/.test(sid || '') || !/^[0-9a-f]{32}$/.test(proof || ''))) {
       panel.innerHTML = '<h2>' + SR.title + '</h2><p role="alert">' + SR.badLink + '</p>';
       return;
     }
     function unlock() {
-      panel.innerHTML = '<h2>' + SR.title + '</h2><form class="jn-form cr-student-pin"><p>' + SR.hint + '</p>' +
+      panel.innerHTML = (directReport ? '' : '<h2>' + SR.title + '</h2>') +
+        '<form class="jn-form cr-student-pin"><p>' + (directReport ? SR.lookupHint : SR.hint) + '</p>' +
+        (directReport ? '<label>' + SR.code + '<input name="studentCode" type="text" placeholder="8A1-01" maxlength="71" required autocomplete="off" autocapitalize="characters" spellcheck="false"></label>' : '') +
         '<label>' + SR.pin + '<input type="password" name="pin" inputmode="numeric" required maxlength="4" pattern="[0-9]{4}" autocomplete="off"></label>' +
+        (directReport ? '<label id="cr-report-assignment" hidden>' + SR.assignment + '<input name="assignment" maxlength="6" pattern="[A-Za-z0-9]{6}" disabled autocomplete="off" autocapitalize="characters" spellcheck="false"></label>' : '') +
         '<button class="btn" type="submit">' + SR.open + '</button><p class="tool-msg" role="status"></p></form>';
       var form = $('form', panel), button = $('button[type="submit"]', form), message = $('[role="status"]', form);
       form.addEventListener('submit', function (event) {
         event.preventDefault();
         busy(button, true);
         message.textContent = T.loading;
-        fetch(API + '/v1/student-report', {
+        var pin = form.elements.pin.value;
+        var payload = directReport ? { code: form.elements.studentCode.value, pin: pin, assignment: form.elements.assignment.value } : { sid: sid, proof: proof, pin: pin };
+        fetch(API + '/v1/student-report' + (directReport ? '/lookup' : ''), {
           method: 'POST', cache: 'no-store', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ sid: sid, proof: proof, pin: form.elements.pin.value })
+          body: JSON.stringify(payload)
         }).then(function (response) {
           return response.json().then(function (result) { if (!response.ok) throw result; return result; });
         }).then(function (result) { if (panel.isConnected) show(result); }).catch(function (error) {
           if (!panel.isConnected) return;
           busy(button, false);
-          var errors = { bad_pin: SR.badPin, bad_report_link: SR.badLink, too_many: SR.wait, server: T.errs.server };
+          if (directReport && error && error.error === 'need_assignment_code') {
+            var assignment = form.elements.assignment;
+            $('#cr-report-assignment', form).hidden = false;
+            assignment.disabled = false;
+            assignment.required = true;
+            message.textContent = SR.duplicate;
+            assignment.focus();
+            return;
+          }
+          var errors = { bad_pin: SR.badPin, bad_student_credentials: SR.credentials, bad_report_link: SR.badLink,
+            too_many: directReport ? SR.lookupWait : SR.wait, server: T.errs.server };
           message.textContent = errors[error && error.error] || T.errs.offline;
         });
       });
+      if (directReport) form.elements.studentCode.addEventListener('input', function () {
+        var assignment = form.elements.assignment;
+        assignment.value = '';
+        assignment.required = false;
+        assignment.disabled = true;
+        $('#cr-report-assignment', form).hidden = true;
+        message.textContent = '';
+      });
     }
     function show(result) {
-      panel.innerHTML = '<div class="cr-report-head"><div><h2>' + SR.title + '</h2><p class="tool-mini">' +
+      panel.innerHTML = '<div class="cr-report-head"><div>' + (directReport ? '' : '<h2>' + SR.title + '</h2>') + '<p class="tool-mini">' +
         esc(result.student.name) + ' · ' + esc(result.student.code) + '</p></div><button class="btn btn-outline" type="button" id="cr-report-lock">' + SR.lock + '</button></div>' +
         '<div class="cr-report-trend"><h3>' + R.trend + '</h3><div class="cr-report-weeks">' + result.weeks.map(function (week, i) {
           return '<button type="button" class="cr-report-week" data-week="' + i + '" aria-pressed="false"><span class="cr-report-date">' +
@@ -1161,5 +1196,5 @@
     });
   }
   app.hidden = false;
-  if (!finishGoogle()) render();
+  if (directReport || !finishGoogle()) render();
 })();
