@@ -94,8 +94,7 @@ function wsUI(root, B) {
       spaces: ['Không', 'Ít', 'Vừa', 'Nhiều'], nice: 'Chỉ ra bài có đáp số đẹp (số nguyên, số thập phân hữu hạn)', key: 'Kèm trang đáp án', lang: 'Ngôn ngữ của phiếu', title: 'Tiêu đề phiếu', info: 'Dòng Họ và tên, Lớp, Ngày',
       versions: 'Số mã đề', seed: 'Mã bộ câu hỏi', again: '🎲 Bộ câu khác', seedHelp: 'Nhập lại đúng mã này để tạo lại đúng phiếu này.', make: 'Tạo phiếu', settings: 'Tuỳ chỉnh phiếu', preview: 'Xem trước',
       defTitle: 'Phiếu bài tập', version: function (n) { return 'Mã đề ' + n; }, few: function (n, k) { return 'Phạm vi này chỉ có ' + n + ' câu khác nhau, nên có ' + (k - n) + ' câu được lặp lại.'; }, file: 'phieu-bai-tap',
-      src: 'Lấy câu hỏi từ', srcBank: '📚 Ngân hàng câu hỏi', srcGen: '🎲 Bài tự sinh',
-      srcBankHelp: 'Câu hỏi có lời giải trong các bài học và Ngân hàng câu hỏi của Lemonmath, chọn theo lớp, chương, bài như khi tạo đề.', srcGenHelp: 'Bài tính toán do máy sinh ra theo chủ đề, không giới hạn, đáp số chính xác.',
+      src: 'Ngân hàng đề', srcBank: 'Theo bài học', srcGen: 'Theo dạng bài',
       bgrade: 'Lớp hoặc lộ trình ôn thi', pickGrade: '— Chọn lớp —', lessons: 'Chọn chương, bài', allL: 'Chọn tất cả', noneL: 'Bỏ chọn', perKind: 'Số câu mỗi dạng', lvl: 'Mức độ',
       lvN: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao' }, have: function (n) { return '(có ' + n + ')'; },
       kinds: { mc: 'Trắc nghiệm nhiều lựa chọn', tf: 'Trắc nghiệm đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' }, expl: 'Đáp án kèm lời giải', loading: 'Đang tải ngân hàng câu hỏi…', loadErr: 'Chưa tải được ngân hàng câu hỏi. Kiểm tra mạng rồi tải lại trang.',
@@ -109,8 +108,7 @@ function wsUI(root, B) {
       spaces: ['None', 'A little', 'Some', 'Lots'], nice: 'Only nice answers (whole numbers, terminating decimals)', key: 'Add an answer page', lang: 'Worksheet language', title: 'Title', info: 'Name, class and date line',
       versions: 'Versions', seed: 'Question set code', again: '🎲 New questions', seedHelp: 'Type the same code again to make exactly this worksheet again.', make: 'Make worksheet', settings: 'Worksheet settings', preview: 'Preview',
       defTitle: 'Maths worksheet', version: function (n) { return 'Version ' + n; }, few: function (n, k) { return 'This range only has ' + n + ' different questions, so ' + (k - n) + ' are repeated.'; }, file: 'worksheet',
-      src: 'Take the questions from', srcBank: '📚 Question bank', srcGen: '🎲 Generated practice',
-      srcBankHelp: 'Questions with worked answers from Lemonmath’s lessons and question bank, chosen by grade, chapter and lesson as in the test builder.', srcGenHelp: 'Calculation practice made by the computer for a topic: endless, with exact answers.',
+      src: 'Question bank', srcBank: 'By lesson', srcGen: 'By question type',
       bgrade: 'Grade or exam track', pickGrade: '— Choose a grade —', lessons: 'Choose chapters and lessons', allL: 'Select all', noneL: 'Clear', perKind: 'Questions of each kind', lvl: 'Levels',
       lvN: { NB: 'Recall', TH: 'Understanding', VD: 'Application', VDC: 'Advanced application' }, have: function (n) { return '(' + n + ' available)'; },
       kinds: { mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written answer' }, expl: 'Answers with explanations', loading: 'Loading the question bank…', loadErr: 'The question bank could not load. Check the connection and reload the page.',
@@ -139,7 +137,7 @@ function wsUI(root, B) {
     if (!Array.isArray(o.lv) || !o.lv.length) o.lv = B.LV.slice();
     function opt(v, t, on) { return '<option value="' + esc(v) + '"' + (on ? ' selected' : '') + '>' + esc(t) + '</option>'; }
     app.innerHTML = '<div class="ws-wrap"><form class="tl-panel ws-set" novalidate><h2>' + esc(S.settings) + '</h2><div class="ws-grid">' +
-      (bankUrl ? '<div class="ws-f ws-wide"><span>' + esc(S.src) + '</span><div class="tl-seg ws-src" role="group" aria-label="' + esc(S.src) + '" id="ws-src"><button type="button" data-s="bank">' + esc(S.srcBank) + '</button><button type="button" data-s="gen">' + esc(S.srcGen) + '</button></div><small class="tl-help" id="ws-src-help"></small></div>' : '') +
+      (bankUrl ? '<div class="ws-f ws-wide"><span>' + esc(S.src) + '</span><div class="tl-seg ws-src" role="group" aria-label="' + esc(S.src) + '" id="ws-src"><button type="button" data-s="bank">' + esc(S.srcBank) + '</button><button type="button" data-s="gen">' + esc(S.srcGen) + '</button></div></div>' : '') +
       // the question bank: grade → chapter → lesson, how many of each kind, which levels
       '<div class="ws-f ws-wide ws-bank"><label class="ws-f">' + esc(S.bgrade) + '<select id="ws-bg"><option value="">' + esc(S.pickGrade) + '</option></select></label></div>' +
       '<fieldset class="ws-f ws-wide ws-bank ws-lessons" id="ws-lessons" hidden><legend>' + esc(S.lessons) + '</legend><p class="tool-mini"><button type="button" class="tool-link" id="ws-lall">' + esc(S.allL) + '</button> · <button type="button" class="tool-link" id="ws-lnone">' + esc(S.noneL) + '</button></p><div class="ws-tree" id="ws-tree"></div></fieldset>' +
@@ -368,7 +366,6 @@ function wsUI(root, B) {
       app.querySelectorAll('.ws-gen').forEach(function (x) { x.hidden = bank; });
       if (bank && !cache[o.bg]) $('ws-lessons').hidden = true;
       app.querySelectorAll('#ws-src button').forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-s') === o.src ? 'true' : 'false'); });
-      if ($('ws-src-help')) $('ws-src-help').textContent = bank ? S.srcBankHelp : S.srcGenHelp;
       fillTopic();
     }
     var timer = 0, current = null, mode = shared ? 'study' : 'edit';

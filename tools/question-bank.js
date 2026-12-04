@@ -31,7 +31,7 @@ const worksheetPresets = {
 };
 const questionBankText = {
   vi: {
-    title: 'Ngân hàng câu hỏi',
+    title: 'Ngân hàng đề',
     lead: (count, lessons = 0) => lessons
       ? `Câu hỏi từ ${count} đề thi, tài liệu và ${lessons} bài học Toán lớp 1–12.`
       : `Câu hỏi từ ${count} đề thi và tài liệu Toán lớp 6–12.`,
@@ -690,19 +690,19 @@ function generatedQuestions(grades) {
         const code = `bai-${grade.n}-${lesson.id}`;
         const href = `/vi/lop-${grade.n}/${chapter.id}/${lesson.id}/`;
         const batches = [
-          ['tu-sinh', 'Câu tự sinh', generateLesson(rel, GENERATED_PER)],
-          ['tu-sinh-vd', 'Câu vận dụng tự sinh', generateAdvancedLesson(rel, 'VD', ADVANCED_PER_LEVEL)],
-          ['tu-sinh-vdc', 'Câu vận dụng cao tự sinh', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL)],
+          ['tu-sinh', generateLesson(rel, GENERATED_PER)],
+          ['tu-sinh-vd', generateAdvancedLesson(rel, 'VD', ADVANCED_PER_LEVEL)],
+          ['tu-sinh-vdc', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL)],
           // A separate anchor prefix preserves links to the first set of variants.
-          ['tu-sinh-bo-sung-vd', 'Câu vận dụng bổ sung', generateAdvancedLesson(rel, 'VD', ADVANCED_PER_LEVEL, { supplemental: true })],
-          ['tu-sinh-bo-sung-vdc', 'Câu vận dụng cao bổ sung', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL, { supplemental: true })]
+          ['tu-sinh-bo-sung-vd', generateAdvancedLesson(rel, 'VD', ADVANCED_PER_LEVEL, { supplemental: true })],
+          ['tu-sinh-bo-sung-vdc', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL, { supplemental: true })]
         ];
-        for (const [prefix, label, items] of batches) {
+        for (const [prefix, items] of batches) {
           items.forEach((item, i) => {
             const n = String(i + 1).padStart(2, '0');
             questions.push({
-              code, grade: grade.n, type: item.type, title: `${label} ${i + 1}`, anchor: `${prefix}-${n}`,
-              tags: [{ marker: 'Tự sinh', lesson: rel, skill: item.dang, levels: [item.level] }],
+              code, grade: grade.n, type: item.type, title: `Câu ${i + 1} · Lemonmath`, anchor: `${prefix}-${n}`,
+              tags: [{ marker: `Câu ${i + 1}`, lesson: rel, skill: item.dang, levels: [item.level] }],
               prompt: markup(item.q, code), options: item.opts.map((option) => optionMarkup(option, code)),
               answers: [item.key], answerHtml: item.type === 'sa' ? optionMarkup(item.key, code) : undefined,
               explanation: markup(item.expl, code), sourceHref: href, sourceKind: 'generated'

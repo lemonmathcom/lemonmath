@@ -57,14 +57,14 @@
   /* words of the question picker and of the bank of the Ngân hàng câu hỏi page (added 01/12/2026) */
   var T2 = vi ? {
     tqLead: function (n, nh) {
-      return 'Lemonmath có <strong>' + fmtN(n + nh) + ' câu hỏi</strong>, mỗi câu đều có đáp án và lời giải. Thầy cô chọn bài rồi tự chọn từng câu hoặc để hệ thống chọn ngẫu nhiên theo số lượng mong muốn hay theo ma trận 4 mức độ. Sau khi tạo đề, thầy cô có thể in nhiều mã đề kèm đáp án.';
+      return 'Ngân hàng đề có <strong>' + fmtN(n + nh) + ' câu hỏi</strong> kèm đáp án và lời giải. Chọn bài học, lấy câu theo số lượng hoặc ma trận rồi in đề.';
     },
     tl: 'Phần IV. Tự luận', partNames: ['Câu trắc nghiệm nhiều phương án lựa chọn', 'Câu trắc nghiệm đúng sai', 'Câu trắc nghiệm trả lời ngắn', 'Tự luận'], partWord: 'PHẦN',
     partNote: ['Mỗi câu hỏi chỉ chọn một phương án.', 'Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.', 'Viết đáp số vào chỗ trống.', 'Trình bày lời giải vào giấy làm bài.'],
     way: 'Chọn câu cho đề', wayHand: '✋ Tự chọn từng câu', wayAuto: '🎲 Máy chọn ngẫu nhiên',
     wayHandP: 'Tích chọn câu trong danh sách dưới đây. Muốn nhanh: nhập số câu ở trên, bấm “Máy chọn thêm cho đủ”, rồi bỏ những câu chưa ưng và tích câu khác.',
     wayAutoP: 'Mỗi lần bấm Tạo đề, máy lấy ngẫu nhiên đủ số câu ở trên (hoặc theo ma trận), rải đều các bài đã chọn.',
-    fType: 'Phần', fLevel: 'Mức', fSrc: 'Nguồn', fAll: 'Tất cả', srcLesson: 'Câu trong bài học', srcNh: 'Đề thi, tài liệu, câu soạn thêm', find: 'Tìm trong câu hỏi, dạng bài…',
+    fType: 'Phần', fLevel: 'Mức', fAll: 'Tất cả', find: 'Tìm trong câu hỏi, dạng bài…',
     yShort: { mc: 'I', tf: 'II', sa: 'III', tl: 'IV' }, yName: { mc: 'Nhiều lựa chọn', tf: 'Đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' },
     pickedN: function (n) { return 'Đã chọn ' + n + ' câu'; }, fill: '🎲 Máy chọn thêm cho đủ', clearPick: 'Bỏ chọn hết', only: 'Chỉ hiện câu đã chọn', showOpt: 'Hiện phương án',
     makeN: function (n) { return 'Tạo đề' + (n ? ' (' + n + ' câu)' : ''); }, again2: 'Tạo lại đề',
@@ -79,14 +79,14 @@
     verH: 'Mã đề và cách in'
   } : {
     tqLead: function (n, nh) {
-      return 'Lemonmath offers <strong>' + fmtN(n + nh) + ' questions</strong>, each with an answer and an explanation. Choose the lessons, then pick questions yourself or have Lemonmath pick them at random based on your question count or a four-level matrix. Once your test is ready, you can print multiple versions with answer keys.';
+      return 'The question bank has <strong>' + fmtN(n + nh) + ' questions</strong> with answers and explanations. Choose lessons, pick questions by count or matrix, then print the test.';
     },
     tl: 'Part IV. Written answers', partNames: ['Multiple choice', 'True or false', 'Short answer', 'Written answers'], partWord: 'PART',
     partNote: ['Choose one option for each question.', 'For each statement a), b), c), d), decide whether it is true or false.', 'Write your answer in the space.', 'Show your working on your answer paper.'],
     way: 'Choose the questions', wayHand: '✋ Pick them myself', wayAuto: '🎲 Pick at random',
     wayHandP: 'Tick questions in the list below. For speed: enter the numbers of questions above, press “Fill up at random”, then untick any you do not like and tick others.',
     wayAutoP: 'Each time you press Build the test, the computer takes the numbers of questions above (or the matrix) at random, spread over the chosen lessons.',
-    fType: 'Part', fLevel: 'Level', fSrc: 'Source', fAll: 'All', srcLesson: 'Lemonmath lessons', srcNh: 'School papers', find: 'Search questions…',
+    fType: 'Part', fLevel: 'Level', fAll: 'All', find: 'Search questions…',
     yShort: { mc: 'I', tf: 'II', sa: 'III', tl: 'IV' }, yName: { mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written' },
     pickedN: function (n) { return n + (n === 1 ? ' question' : ' questions') + ' picked'; }, fill: '🎲 Fill up at random', clearPick: 'Untick all', only: 'Show picked only', showOpt: 'Show options',
     makeN: function (n) { return 'Build the test' + (n ? ' (' + n + ')' : ''); }, again2: 'Build again',
@@ -108,7 +108,7 @@
   if (app && out) (function () {
     var LV = ['NB', 'TH', 'VD', 'VDC'], KINDS = ['mc', 'tf', 'sa', 'tl'], ROMAN = ['I', 'II', 'III', 'IV'];
     var bankUrl = app.getAttribute('data-bank'), bank = null, cache = {}, meta = {};
-    var F = { y: [], v: [], s: '', q: '', only: false, opt: false };
+    var F = { y: [], v: [], q: '', only: false, opt: false };
     app.hidden = false;
     if (location.hash === '#tq-app') setTimeout(function () { app.scrollIntoView({ block: 'start' }); }, 0);   // "create a test now" links
     var mxRow = function (k) { return '<tr' + (k === 'tl' ? ' class="tq-tl" hidden' : '') + '><th>' + T[k] + '</th>' + LV.concat(['*']).map(function (l) { return '<td><input type="number" min="0" max="60" value="0" inputmode="numeric" data-mk="' + k + '" data-ml="' + l + '" aria-label="' + esc(T[k] + ' · ' + (l === '*' ? T.mxAny : T.lvN[l])) + '"><small data-mh="' + k + l + '"></small></td>'; }).join('') + '</tr>'; };
@@ -126,7 +126,6 @@
       '<div id="tq-pick"><div class="tq-filt">' +
       '<div class="tq-fg"><span class="tq-fl">' + T.fType + '</span><div class="tq-chips" id="tq-fy"></div></div>' +
       '<div class="tq-fg"><span class="tq-fl">' + T.fLevel + '</span><div class="tq-chips" id="tq-fv"></div></div>' +
-      '<div class="tq-fg" id="tq-fsw" hidden><span class="tq-fl">' + T.fSrc + '</span><div class="tq-chips" id="tq-fs"></div></div>' +
       '<label class="tq-find"><span class="sr">' + T.find + '</span><input type="search" id="tq-q" placeholder="' + esc(T.find) + '" autocomplete="off"></label>' +
       '<span class="tq-view"><label class="tool-check"><input type="checkbox" id="tq-only"> ' + T.only + '</label><label class="tool-check"><input type="checkbox" id="tq-sopt"> ' + T.showOpt + '</label></span></div>' +
       '<div class="tq-pbar"><b id="tq-pc"></b><span id="tq-pp" class="tq-pp"></span><span class="tq-pbtns">' +
@@ -251,10 +250,9 @@
       loadGrade(id).then(function (g) {
         if (gradeSel.value !== id) return;
         bank = g; g.items.forEach(function (it) { it.$p = 0; });
-        F.y = []; F.v = []; F.s = ''; F.q = ''; F.only = false; $('#tq-q').value = ''; $('#tq-only').checked = false;
+        F.y = []; F.v = []; F.q = ''; F.only = false; $('#tq-q').value = ''; $('#tq-only').checked = false;
         $$('.tq-tl', app).forEach(function (x) { x.hidden = !g.tl; });
         if (!g.tl) { $('#tq-n-tl').value = 0; $$('input[data-mk="tl"]', app).forEach(function (i) { i.value = 0; }); }
-        $('#tq-fsw').hidden = !g.src.length;
         drawTree(); avail(); drawChips(); drawList(); $('#tq-sub').value = T.subV(g.name);
       }).catch(function () { if (gradeSel.value === id) tree.textContent = T.loadErr; });
     });
@@ -263,25 +261,23 @@
     function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd'); }
     function strip(h) { return String(h).replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&quot;/g, '"'); }
     function hay(it) { if (it.$h == null) it.$h = norm((it.t || '') + ' ' + (it.sk || '') + ' ' + strip(it.q) + ' ' + (it.o ? it.o.map(strip).join(' ') : '')); return it.$h; }
-    function chip(group, value, label, n) { var on = group === 's' ? F.s === value : (value ? F[group].indexOf(value) !== -1 : !F[group].length); return '<button type="button" class="cr-chip' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-g="' + group + '" data-v="' + value + '">' + label + (n != null ? ' <small>' + fmtN(n) + '</small>' : '') + '</button>'; }
+    function chip(group, value, label, n) { var on = value ? F[group].indexOf(value) !== -1 : !F[group].length; return '<button type="button" class="cr-chip' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-g="' + group + '" data-v="' + value + '">' + label + (n != null ? ' <small>' + fmtN(n) + '</small>' : '') + '</button>'; }
     function drawChips() {
       if (!bank) return;
-      var on = onMap(), ny = {}, nv = {}, ns = { '': 0, b: 0, nh: 0 };
+      var on = onMap(), ny = {}, nv = {};
       bank.items.forEach(function (it) {
         if (!on[it.l]) return;
-        ny[it.y] = (ny[it.y] || 0) + 1; ns[it.nh ? 'nh' : 'b']++;
+        ny[it.y] = (ny[it.y] || 0) + 1;
         if (!F.y.length || F.y.indexOf(it.y) !== -1) { var l = lvOf(it) || '?'; nv[l] = (nv[l] || 0) + 1; }
       });
       $('#tq-fy').innerHTML = chip('y', '', T.fAll) + kinds().map(function (k) { return chip('y', k, '<b>' + T.yShort[k] + '</b> ' + T.yName[k], ny[k] || 0); }).join('');
       $('#tq-fv').innerHTML = chip('v', '', T.fAll) + LV.map(function (l) { return chip('v', l, '<span class="tq-lvd v-' + l + '">' + l + '</span>', nv[l] || 0); }).join('');
-      $('#tq-fs').innerHTML = chip('s', '', T.fAll) + chip('s', 'b', T.srcLesson, ns.b) + chip('s', 'nh', T.srcNh, ns.nh);
     }
     $('#tq-pick').addEventListener('click', function (e) {
       var c = e.target.closest ? e.target.closest('.tq-chips .cr-chip') : null;
       if (!c) return;
       var g = c.getAttribute('data-g'), v = c.getAttribute('data-v');
-      if (g === 's') F.s = v;
-      else if (!v) F[g] = [];
+      if (!v) F[g] = [];
       else { var i = F[g].indexOf(v); if (i === -1) F[g].push(v); else F[g].splice(i, 1); }
       drawChips(); drawList();
     });
@@ -299,7 +295,6 @@
         inLessons++;
         if (F.y.length && F.y.indexOf(it.y) === -1) return false;
         if (F.v.length && F.v.indexOf(lvOf(it)) === -1) return false;
-        if (F.s && (F.s === 'nh') !== !!it.nh) return false;
         if (F.only && !it.$p) return false;
         if (words.length) { var h = hay(it); for (var i = 0; i < words.length; i++) if (h.indexOf(words[i]) === -1) return false; }
         return true;
@@ -360,7 +355,7 @@
       var m = [T.lesson + ': ' + esc(lessonTitle(it.l))];
       if (it.sk) m.push(T.skill + ': ' + esc(it.sk));
       if (lv) m.push(T.lvl + ': ' + esc(T.lvN[lv]));
-      if (it.nh) m.push(T.src + ': ' + (it.h ? '<a href="' + esc(it.h) + '" target="_blank" rel="noopener">' + esc(bank.src[it.s] || '') + '</a>' : esc(bank.src[it.s] || '')));
+      if (it.nh && !it.m) m.push(T.src + ': ' + (it.h ? '<a href="' + esc(it.h) + '" target="_blank" rel="noopener">' + esc(bank.src[it.s] || '') + '</a>' : esc(bank.src[it.s] || '')));
       return el('div', 'tq-rd', body + '<p class="tq-rdm">' + m.join(' · ') + '</p>');
     }
     function syncRows() { $$('.tq-r', list).forEach(function (r) { var on = !!shown[+r.getAttribute('data-i')].$p; r.classList.toggle('on', on); $('input', r).checked = on; }); }
