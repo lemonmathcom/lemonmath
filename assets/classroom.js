@@ -523,6 +523,11 @@
     search: 'Tìm theo tên', perWork: 'Kết quả từng bài', work: 'Bài tập và bài kiểm tra', submitted: 'Đã nộp', pending: 'Chưa nộp', range: 'Thấp nhất – cao nhất',
     student: 'Theo dõi học sinh', signals: 'Tín hiệu', details: 'Xem từng bài', noDetails: 'Chưa có bài kiểm tra hoặc bài tập quá hạn trong tuần này.',
     low: 'Điểm kiểm tra dưới ngưỡng', high: 'Điểm kiểm tra cao', up: 'tiến bộ so với tuần trước', refresh: 'Cập nhật báo cáo', retry: 'Thử lại',
+    exportLabel: 'Tải báo cáo Excel', exportFile: 'bao-cao', exportError: 'Chưa tải được báo cáo Excel. Thầy cô thử lại nhé.',
+    exportGrades: 'Điểm từng bài', exportWeekly: 'Trung bình tuần', exportProgress: 'Tiến độ nộp bài',
+    exportWeek: 'Tuần (giờ Việt Nam)', exportClass: 'Cả lớp', exportAssigned: 'Bài được giao', exportRate: 'Tỉ lệ nộp',
+    exportOverdue: 'Quá hạn', exportGrade: 'Điểm /10', exportAverage: 'Điểm TB kiểm tra /10', exportCount: 'Bài kiểm tra có điểm',
+    exportTitle: 'Tên bài', exportKind: 'Loại bài', exportCode: 'Mã bài',
     method: 'Cách tính báo cáo', methodDates: 'Bài được xếp vào tuần theo hạn nộp. Điểm kiểm tra quy về thang 10 và lấy trung bình theo bài làm có điểm, kể cả các bài hệ thống tự nộp. Bài tập được tính là hoàn thành khi đã nộp. Hệ thống chờ 15 phút sau hạn trước khi báo quá hạn.',
     methodRoster: 'Báo cáo theo danh sách lớp hiện tại. Học sinh vào sau khi bài mở chỉ được tính cho bài đó nếu đã vào làm. Bài luyện tự nguyện chỉ hiện số lượt nộp ở bảng từng bài. Dữ liệu được lưu 30 ngày sau khi bài đóng.',
     legacy: 'Các em có tên từ trước khi hệ thống lưu ngày vào lớp được tính theo danh sách hiện tại.',
@@ -535,6 +540,11 @@
     search: 'Search by name', perWork: 'Assignment results', work: 'Homework and tests', submitted: 'Submitted', pending: 'Not submitted', range: 'Lowest – highest',
     student: 'Student progress', signals: 'Signals', details: 'View assignments', noDetails: 'No tests or overdue homework this week.',
     low: 'Test average below threshold', high: 'High test average', up: 'improvement over the prior week', refresh: 'Refresh report', retry: 'Try again',
+    exportLabel: 'Download report (Excel)', exportFile: 'class-report', exportError: 'Could not download the Excel report. Please try again.',
+    exportGrades: 'Assignment grades', exportWeekly: 'Weekly averages', exportProgress: 'Submission progress',
+    exportWeek: 'Week (Vietnam time)', exportClass: 'Whole class', exportAssigned: 'Homework assigned', exportRate: 'Submission rate',
+    exportOverdue: 'Overdue', exportGrade: 'Score /10', exportAverage: 'Average test score /10', exportCount: 'Graded tests',
+    exportTitle: 'Assignment', exportKind: 'Type', exportCode: 'Assignment code',
     method: 'How the report is calculated', methodDates: 'Assignments belong to the week they are due. Graded test submissions, including automatic submissions, are converted to scores out of 10 and averaged. Homework counts as complete when submitted. Overdue counts start 15 minutes after the deadline.',
     methodRoster: 'The report uses the current roster. Students joining after an assignment opens count for that assignment if they started it. Optional practice shows only its submission count in the assignment table. Data is retained for 30 days after closing.',
     legacy: 'Students whose join dates predate this feature are included based on the current roster.',
@@ -550,11 +560,50 @@
   function reportSearchKey(value) {
     return value.trim().toLocaleLowerCase(LANG).normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd');
   }
+  function reportSheets(c, report) {
+    var grades = [], weekly = [], progress = [];
+    var locale = vi ? 'vi-VN' : 'en-GB';
+    var date = new Intl.DateTimeFormat(locale, { dateStyle: 'short', timeZone: 'Asia/Ho_Chi_Minh' });
+    var dateTime = new Intl.DateTimeFormat(locale, { dateStyle: 'short', timeStyle: 'short', timeZone: 'Asia/Ho_Chi_Minh' });
+    var members = new Map(report.roster.map(function (s) { return [s.id, s]; }));
+    var statuses = { submitted: R.submitted, pending: R.pending, overdue: R.missing };
+    function addSummary(period, name, code, average, count, homework) {
+      weekly.push([period, name, code, count, average]);
+      progress.push([period, name, code, homework.assigned, homework.submitted, homework.overdue,
+        homework.assigned ? homework.submitted / homework.assigned : null]);
+    }
+    report.weeks.forEach(function (week) {
+      var period = date.format(week.start) + ' – ' + date.format(week.end - 1);
+      var byWork = new Map(week.work.map(function (work) { return [work.code, []]; }));
+      addSummary(period, R.exportClass, null, week.average, week.test_count, week.homework);
+      week.students.forEach(function (student) {
+        var member = members.get(student.id), code = studentCode(c, member);
+        addSummary(period, member.name, code, student.average, student.test_count, student.homework);
+        student.results.forEach(function (result) {
+          byWork.get(result.code).push([member.name, code, statuses[result.status], result.score]);
+        });
+      });
+      week.work.forEach(function (work) {
+        byWork.get(work.code).forEach(function (result) {
+          grades.push([period, work.title, T.modes[work.mode], work.code, dateTime.format(work.close_at)].concat(result));
+        });
+      });
+    });
+    return [
+      { name: R.exportGrades, headers: [R.exportWeek, R.exportTitle, R.exportKind, R.exportCode, R.due, T.sname, SR.code, T.status, R.exportGrade],
+        widths: [27, 45, 24, 19, 23, 32, 27, 24, 15], numbers: { 8: 3 }, rows: grades },
+      { name: R.exportWeekly, headers: [R.exportWeek, T.sname, SR.code, R.exportCount, R.exportAverage],
+        widths: [27, 32, 27, 23, 26], numbers: { 4: 3 }, rows: weekly },
+      { name: R.exportProgress, headers: [R.exportWeek, T.sname, SR.code, R.exportAssigned, R.submitted, R.exportOverdue, R.exportRate],
+        widths: [27, 32, 27, 22, 16, 14, 17], numbers: { 6: 4 }, rows: progress }
+    ];
+  }
   function reportTab(c, weekStart) {
     var body = $('#cr-body'), reportPath = '#/lop/' + c.id + '/bao-cao';
+    var endpoint = '/v1/classes/' + encodeURIComponent(c.id) + '/report';
     function load() {
       body.innerHTML = '<p role="status">' + T.loading + '</p>';
-      api('GET', '/v1/classes/' + encodeURIComponent(c.id) + '/report').then(function (report) {
+      api('GET', endpoint).then(function (report) {
         if (body.isConnected) show(report);
       }).catch(function (e) {
         if (!body.isConnected) return;
@@ -565,7 +614,9 @@
     function show(report) {
       var weeks = report.weeks, week = weeks.find(function (w) { return w.start === weekStart; }) || weeks[weeks.length - 1];
       body.innerHTML = '<section class="cr-report" aria-labelledby="cr-report-title"><div class="cr-report-head"><div><h3 id="cr-report-title">' + R.title + '</h3><p class="tool-mini">' + R.timezone + '</p></div>' +
-        '<button type="button" class="btn btn-outline" id="cr-report-refresh">' + R.refresh + '</button></div>' +
+        '<div class="tool-actions cr-report-actions"><button type="button" class="btn btn-outline" id="cr-report-xlsx">' + R.exportLabel + '</button>' +
+        '<button type="button" class="btn btn-outline" id="cr-report-refresh">' + R.refresh + '</button></div></div>' +
+        '<p class="tool-msg cr-report-export-status" id="cr-report-export-status" role="status"></p>' +
         '<div class="cr-report-trend"><h4>' + R.trend + '</h4><div class="cr-report-weeks">' +
         weeks.map(function (w, i) {
           return '<button type="button" class="cr-report-week" data-start="' + w.start + '" aria-pressed="false"><span class="cr-report-date">' +
@@ -575,6 +626,22 @@
         '<details class="cr-report-method"><summary>' + R.method + '</summary><p>' + R.methodDates + '</p><p>' + R.methodRoster +
         (report.legacy_roster ? ' ' + R.legacy : '') + '</p><p>' + R.methodRules(report.rules) + '</p></details></section>';
       $('#cr-report-refresh', body).addEventListener('click', load);
+      $('#cr-report-xlsx', body).addEventListener('click', async function () {
+        var message = $('#cr-report-export-status', body);
+        busy(this, true);
+        message.textContent = T.loading;
+        try {
+          var data = await Promise.all([api('GET', endpoint + '?export=xlsx'), classroomWorkbookWriter()]);
+          if (!message.isConnected) return;
+          if (!data[0].export_details) throw new Error('Report details unavailable');
+          downloadClassroomWorkbook(data[1].classroomXlsx(reportSheets(c, data[0])), R.exportFile, c);
+          message.textContent = '';
+        } catch (e) {
+          if (message.isConnected) message.textContent = R.exportError;
+        } finally {
+          busy(this, false);
+        }
+      });
       $$('.cr-report-week', body).forEach(function (button) {
         button.addEventListener('click', function () {
           weekStart = Number(button.dataset.start);
@@ -676,6 +743,20 @@
 
   function studentCode(c, s) { return (c.student_code_prefix || c.name) + '-' + String(s.no).padStart(2, '0'); }
 
+  function classroomWorkbookWriter() {
+    return import(new URL('classroom-xlsx.js', assetSource).href);
+  }
+
+  function downloadClassroomWorkbook(file, label, c) {
+    var url = URL.createObjectURL(file), link = d.createElement('a');
+    link.href = url;
+    link.download = label + '-' + (c.student_code_prefix || c.name).replace(/[<>:"/\\|?*]/g, '-') + '.xlsx';
+    d.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 30000);
+  }
+
   function studentReportView(sid, proof) {
     var panel = el('section', 'tool');
     app.replaceChildren(panel);
@@ -702,17 +783,10 @@
           var message = $('#cr-msg', body);
           message.textContent = '';
           try {
-            var writer = await import(new URL('classroom-xlsx.js', assetSource).href);
+            var writer = await classroomWorkbookWriter();
             if (!message.isConnected) return;
             var rows = students.map(function (s) { return [s.name, studentCode(c, s), s.pin]; });
-            var file = writer.rosterXlsx(SR.rosterSheet, [T.sname, SR.code, SR.pin], rows);
-            var url = URL.createObjectURL(file), link = d.createElement('a');
-            link.href = url;
-            link.download = SR.rosterFile + '-' + (c.student_code_prefix || c.name).replace(/[<>:"/\\|?*]/g, '-') + '.xlsx';
-            d.body.appendChild(link);
-            link.click();
-            link.remove();
-            setTimeout(function () { URL.revokeObjectURL(url); }, 30000);
+            downloadClassroomWorkbook(writer.rosterXlsx(SR.rosterSheet, [T.sname, SR.code, SR.pin], rows), SR.rosterFile, c);
           } catch (e) {
             if (message.isConnected) message.textContent = SR.rosterError;
           } finally {

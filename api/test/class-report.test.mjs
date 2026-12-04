@@ -55,9 +55,10 @@ function fixture({ beforeUniqueCodes = false } = {}) {
   return { sql, db, work, attempt };
 }
 
-async function getReport(db, token) {
+async function getReport(db, token, exportDetails = false) {
   const headers = token ? { Authorization: 'Bearer ' + token } : {};
-  const response = await worker.fetch(new Request('https://lemonmath.invalid/v1/classes/room/report', { headers }), { DB: db }, {});
+  const path = 'https://lemonmath.invalid/v1/classes/room/report' + (exportDetails ? '?export=xlsx' : '');
+  const response = await worker.fetch(new Request(path, { headers }), { DB: db }, {});
   const payload = await response.json();
   if (response.ok) assert.equal(response.headers.get('Cache-Control'), 'no-store');
   return { status: response.status, payload };
@@ -120,6 +121,18 @@ test('class report is private, groups work by its Vietnam-local due week and rep
   assert.equal(current.work.find((a) => a.code === 'FREE01').submitted, 1);
   assert.doesNotMatch(JSON.stringify(payload), /"pin"|"items"|"answers"|"pending_answers"/);
   assert.equal(sql.prepare("SELECT submitted_at FROM attempts WHERE id = 'TEST02an'").get().submitted_at, null);
+
+  assert.equal((await getReport(db, other, true)).status, 404);
+  const exported = await getReport(db, owner, true);
+  assert.equal(exported.status, 200);
+  assert.equal(exported.payload.export_details, true);
+  const exportedWeek = exported.payload.weeks.at(-1);
+  assert.equal(exportedWeek.average, current.average);
+  assert.deepEqual(exportedWeek.homework, current.homework);
+  assert.deepEqual(exportedWeek.students[0].results.find((r) => r.code === 'HOME01'), { code: 'HOME01', status: 'submitted', score: 0 });
+  assert.deepEqual(exportedWeek.students[0].results.find((r) => r.code === 'HOME02'), { code: 'HOME02', status: 'submitted', score: 0 });
+  assert.deepEqual(exportedWeek.students[1].results.find((r) => r.code === 'GRACE1'), { code: 'GRACE1', status: 'pending', score: null });
+  assert.doesNotMatch(JSON.stringify(exported.payload), /"pin"|"items"|"answers"|"pending_answers"/);
 });
 
 test('a single score and a deadline in the grace period do not raise an alert', async (t) => {

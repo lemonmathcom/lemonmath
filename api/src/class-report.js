@@ -45,7 +45,7 @@ function addStudentSignals(student, previous) {
   };
 }
 
-export function summarizeClassReport(weeks, roster, assignments, attempts, now, grace, personal = false) {
+export function summarizeClassReport(weeks, roster, assignments, attempts, now, grace, { personal, exportDetails } = {}) {
   const attemptsByAssignment = new Map();
   for (const attempt of attempts) {
     if (!attemptsByAssignment.has(attempt.assignment_id)) attemptsByAssignment.set(attempt.assignment_id, new Map());
@@ -87,9 +87,9 @@ export function summarizeClassReport(weeks, roster, assignments, attempts, now, 
           if (done) student.homework.submitted++;
           else if (closed) {
             student.homework.overdue++;
-            if (!personal) student.results.push({ code: assignment.code, status });
+            if (!personal && !exportDetails) student.results.push({ code: assignment.code, status });
           }
-          if (personal) student.results.push({ code: assignment.code, status, score });
+          if (personal || exportDetails) student.results.push({ code: assignment.code, status, score });
         } else if (personal) {
           student.results.push({ code: assignment.code, status: done ? 'submitted' : 'optional', score: null });
         }

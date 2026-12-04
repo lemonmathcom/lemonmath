@@ -25,27 +25,59 @@ const styles = `<styleSheet xmlns="${spreadsheet}">
   </fills>
   <borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders>
   <cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>
-  <cellXfs count="2">
+  <cellXfs count="5">
     <xf numFmtId="49" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf>
     <xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1" applyAlignment="1"><alignment vertical="center"/></xf>
+    <xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment vertical="center"/></xf>
+    <xf numFmtId="2" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1" applyAlignment="1"><alignment vertical="center"/></xf>
+    <xf numFmtId="10" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1" applyAlignment="1"><alignment vertical="center"/></xf>
   </cellXfs>
   <cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>
 </styleSheet>`;
 
 export function rosterXlsx(sheetName, headers, rows) {
+  return classroomXlsx([{ name: sheetName, headers, rows, widths: [42, 35, 16] }]);
+}
+
+function worksheet({ headers, rows, widths, numbers = {} }) {
   const grid = [headers, ...rows].map((row, index) => {
     const n = index + 1;
-    // Use inline strings even for numeric-looking PINs and names that begin with = or +.
-    const cells = row.map((value, col) => `<c r="${'ABC'[col]}${n}" s="${index ? 0 : 1}" t="inlineStr"><is><t xml:space="preserve">${text(value)}</t></is></c>`);
+    const cells = row.map((value, col) => {
+      const ref = String.fromCharCode(65 + col) + n;
+      if (value == null) return '';
+      if (Number.isFinite(value)) return `<c r="${ref}" s="${numbers[col] || 2}"><v>${value}</v></c>`;
+      // Text includes leading-zero PINs and names or titles that begin with = or +.
+      return `<c r="${ref}" s="${index ? 0 : 1}" t="inlineStr"><is><t xml:space="preserve">${text(value)}</t></is></c>`;
+    });
     return `<row r="${n}">${cells.join('')}</row>`;
   }).join('');
-  const range = 'A1:C' + (rows.length + 1);
+  const range = 'A1:' + String.fromCharCode(64 + headers.length) + (rows.length + 1);
+  const cols = widths.map((width, i) => `<col min="${i + 1}" max="${i + 1}" width="${width}" customWidth="1"/>`).join('');
+  return `<worksheet xmlns="${spreadsheet}">
+    <dimension ref="${range}"/>
+    <sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>
+    <sheetFormatPr defaultRowHeight="17"/>
+    <cols>${cols}</cols>
+    <sheetData>${grid}</sheetData>
+    <autoFilter ref="${range}"/>
+  </worksheet>`;
+}
+
+export function classroomXlsx(sheets) {
+  const overrides = [], relationships = [], titles = [], worksheets = {};
+  sheets.forEach((sheet, i) => {
+    const id = i + 1, file = `worksheets/sheet${id}.xml`;
+    overrides.push(`<Override PartName="/xl/${file}" ContentType="${spreadsheetType}.worksheet+xml"/>`);
+    relationships.push(`<Relationship Id="rId${id}" Type="${officeRels}/worksheet" Target="${file}"/>`);
+    titles.push(`<sheet name="${text(sheet.name)}" sheetId="${id}" r:id="rId${id}"/>`);
+    worksheets['xl/' + file] = worksheet(sheet);
+  });
   const parts = {
     '[Content_Types].xml': `<Types xmlns="${contentTypes}">
       <Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
       <Default Extension="xml" ContentType="application/xml"/>
       <Override PartName="/xl/workbook.xml" ContentType="${spreadsheetType}.sheet.main+xml"/>
-      <Override PartName="/xl/worksheets/sheet1.xml" ContentType="${spreadsheetType}.worksheet+xml"/>
+      ${overrides.join('')}
       <Override PartName="/xl/styles.xml" ContentType="${spreadsheetType}.styles+xml"/>
     </Types>`,
     '_rels/.rels': `<Relationships xmlns="${packageRels}">
@@ -53,21 +85,14 @@ export function rosterXlsx(sheetName, headers, rows) {
     </Relationships>`,
     'xl/workbook.xml': `<workbook xmlns="${spreadsheet}" xmlns:r="${officeRels}">
       <bookViews><workbookView/></bookViews>
-      <sheets><sheet name="${text(sheetName)}" sheetId="1" r:id="rId1"/></sheets>
+      <sheets>${titles.join('')}</sheets>
     </workbook>`,
     'xl/_rels/workbook.xml.rels': `<Relationships xmlns="${packageRels}">
-      <Relationship Id="rId1" Type="${officeRels}/worksheet" Target="worksheets/sheet1.xml"/>
-      <Relationship Id="rId2" Type="${officeRels}/styles" Target="styles.xml"/>
+      ${relationships.join('')}
+      <Relationship Id="rId${sheets.length + 1}" Type="${officeRels}/styles" Target="styles.xml"/>
     </Relationships>`,
     'xl/styles.xml': styles,
-    'xl/worksheets/sheet1.xml': `<worksheet xmlns="${spreadsheet}">
-      <dimension ref="${range}"/>
-      <sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>
-      <sheetFormatPr defaultRowHeight="17"/>
-      <cols><col min="1" max="1" width="42" customWidth="1"/><col min="2" max="2" width="35" customWidth="1"/><col min="3" max="3" width="16" customWidth="1"/></cols>
-      <sheetData>${grid}</sheetData>
-      <autoFilter ref="${range}"/>
-    </worksheet>`
+    ...worksheets
   };
   const archive = zipSync(Object.fromEntries(Object.entries(parts).map(([name, part]) => [name, strToU8(xml + part)])));
   return new Blob([archive], { type: spreadsheetType + '.sheet' });

@@ -131,7 +131,7 @@ async function route(req, env, ctx) {
     if (b && !c && m === 'PATCH') return patchClass(req, env, b);
     if (b && !c && m === 'DELETE') return deleteClass(req, env, b);
     if (b && c === 'assignments' && m === 'GET') return listAssignments(req, env, b);
-    if (b && c === 'report' && m === 'GET') return classReport(req, env, b);
+    if (b && c === 'report' && m === 'GET') return classReport(req, env, b, url.searchParams.get('export') === 'xlsx');
     if (b && c === 'student-report-link' && m === 'POST') return studentReportLink(req, env, b);
   }
   if (a === 'assignments') {
@@ -495,16 +495,17 @@ async function listAssignments(req, env, classId) {
   return json({ assignments: r.results.map((a) => Object.assign(pubAssignment(a), { started: a.started, done: a.done })), now: Date.now() });
 }
 
-async function classReport(req, env, classId) {
+async function classReport(req, env, classId, exportDetails) {
   const t = await auth(req, env), c = await ownClass(env, t, classId);
-  return json({ class: { id: c.id, name: c.name, grade: c.grade }, ...reportPayload(await classReportData(env, classId)) });
+  return json({ class: { id: c.id, name: c.name, grade: c.grade }, export_details: exportDetails,
+    ...reportPayload(await classReportData(env, classId, null, exportDetails)) });
 }
 
-function reportPayload({ weeks, roster, assignments, attempts, now, personal }) {
-  return { now, ...summarizeClassReport(weeks, roster, assignments, attempts, now, GRACE, personal) };
+function reportPayload({ weeks, roster, assignments, attempts, now, personal, exportDetails }) {
+  return { now, ...summarizeClassReport(weeks, roster, assignments, attempts, now, GRACE, { personal, exportDetails }) };
 }
 
-async function classReportData(env, classId, studentId = null) {
+async function classReportData(env, classId, studentId = null, exportDetails = false) {
   const now = Date.now(), weeks = reportWeeks(now);
   const lastEnd = weeks[weeks.length - 1].end;
   const reportPeriods = studentId === null ? weeks : weeks.concat({ start: lastEnd, end: Infinity });
@@ -516,10 +517,10 @@ async function classReportData(env, classId, studentId = null) {
     env.DB.prepare('SELECT a.id AS code, a.title, a.mode, a.open_at, a.close_at, a.created_at FROM assignments a WHERE ' + scope + ' ORDER BY a.close_at, a.id').bind(...args),
     env.DB.prepare(`SELECT x.assignment_id, x.student_id, x.submitted_at, x.score, x.max,
       CASE WHEN x.submitted_at IS NULL AND ${due} THEN 1 ELSE 0 END AS due,
-      CASE WHEN x.submitted_at IS NULL AND (a.mode = 'test' OR (? IS NOT NULL AND a.mode IN ('home', 'class2'))) AND ${due} THEN x.answers END AS pending_answers
+      CASE WHEN x.submitted_at IS NULL AND (a.mode = 'test' OR (? = 1 AND a.mode IN ('home', 'class2'))) AND ${due} THEN x.answers END AS pending_answers
       FROM assignments a JOIN attempts x ON x.assignment_id = a.id JOIN students s ON s.id = x.student_id
       WHERE ${scope} AND s.class_id = a.class_id AND s.active = 1 AND x.started_at IS NOT NULL AND (? IS NULL OR s.id = ?)`)
-      .bind(MIN, GRACE, now, studentId, MIN, GRACE, now, ...args, studentId, studentId)
+      .bind(MIN, GRACE, now, Number(studentId !== null || exportDetails), MIN, GRACE, now, ...args, studentId, studentId)
   ]);
   // Include auto-submissions after the same grace period as the results board, without writing from the report.
   const pendingTests = new Map();
@@ -544,7 +545,7 @@ async function classReportData(env, classId, studentId = null) {
       }
     }
   }
-  return { now, weeks: reportPeriods, roster: roster.results, assignments: assignments.results, attempts: attempts.results, personal: studentId !== null };
+  return { now, weeks: reportPeriods, roster: roster.results, assignments: assignments.results, attempts: attempts.results, personal: studentId !== null, exportDetails };
 }
 
 const studentReportProof = async (env, id) => (await hmac(env, 'student-report-link:' + id)).slice(0, 32);

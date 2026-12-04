@@ -1135,6 +1135,9 @@ a.off-miss { opacity: .45; }
 .cr-report h4 { font-size: 1.08rem; }
 .cr-report-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; }
 .cr-report-head .tool-mini { margin: 2px 0 0; color: var(--muted); }
+.cr-report-head .cr-report-actions { margin: 0; }
+.cr-report-export-status { margin: 0; }
+.cr-report-export-status:empty { display: none; }
 .cr-report-trend { border: 1px solid var(--line); border-radius: 16px; padding: 14px; background: var(--surface); }
 .cr-report-weeks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
 .cr-report-week, .cr-report-metric {
