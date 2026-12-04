@@ -15328,8 +15328,8 @@
           "VD"
         ],
         "prompt": "Hình chóp tứ giác đều $S.ABCD$ có $AB=a$, chiều cao $h$. Gọi $M,N,P$ là trung điểm $AB,AD,SC$. Tính diện tích thiết diện qua $M,N,P$.",
-        "answer": "$\\frac{a^2}{2}\\sqrt{1+\\frac{h^2}{2a^2}}$.",
-        "solution": "Đặt $A=(0,0,0), B=(a,0,0), D=(0,a,0)$ và $S=(a/2,a/2,h)$. Mặt cắt có phương trình $z=\\frac{h}{2a}(x+y-a/2)$. Ngoài $M,N,P$, mặt cắt gặp $SB,SD$ tại hai điểm có tọa độ hình chiếu $(7a/8,a/8)$ và $(a/8,7a/8)$. Hình chiếu ngũ giác theo thứ tự $(a/2,0),(7a/8,a/8),(3a/4,3a/4),(a/8,7a/8),(0,a/2)$ có diện tích $a^2/2$ theo công thức tọa độ. Nhân hệ số diện tích $\\sqrt{1+(h/(2a))^2+(h/(2a))^2}$.",
+        "answer": "$\\frac{5a^2}{8}\\sqrt{1+\\frac{h^2}{2a^2}}$.",
+        "solution": "Đặt $A=(0,0,0), B=(a,0,0), D=(0,a,0)$ và $S=(a/2,a/2,h)$. Mặt cắt có phương trình $z=\\frac{h}{2a}(x+y-a/2)$. Ngoài $M,N,P$, mặt cắt gặp $SB,SD$ tại hai điểm có tọa độ hình chiếu $(7a/8,a/8)$ và $(a/8,7a/8)$. Hình chiếu ngũ giác theo thứ tự $(a/2,0),(7a/8,a/8),(3a/4,3a/4),(a/8,7a/8),(0,a/2)$ có diện tích $5a^2/8$ theo công thức tọa độ. Nhân hệ số diện tích $\\sqrt{1+(h/(2a))^2+(h/(2a))^2}$.",
         "options": []
       },
       {
@@ -15564,5 +15564,198 @@
       }
     ],
     "nguon": "Đề chính thức chọn đội tuyển Bến Tre năm học 2019–2020, ngày 22/8/2019, trang PDF 234 (trang in 229) của tuyển tập 118 đề Toán 12. Các đáp án đã được giải và đối chiếu lại."
+  },
+  {
+    "ma": "hcmgmp",
+    "lop": 12,
+    "loai": "de-luyen",
+    "slug": "hsg-toan-12-tp-ho-chi-minh-2019",
+    "tieu_de": "Đề luyện Toán 12 · Học sinh giỏi TP. Hồ Chí Minh 2019",
+    "phut": 120,
+    "nguon": "Đề chính thức cấp thành phố ngày 5/3/2019, trang PDF 277 (trang in 272) của tuyển tập 118 đề Toán 12. Câu 1 được bổ sung ngoặc đóng mở đầy đủ theo cách đọc của bản in. Một số ý được đổi dạng.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải $\\log_5(x+2)+\\log_3x=\\log_{2018}(x+2015)+\\log_{2019}(x+2016)$.",
+        "answer": "C",
+        "solution": "Trên miền $x>0$, cả hai hiệu $\\log_5(x+2)-\\log_{2019}(x+2016)$ và $\\log_3x-\\log_{2018}(x+2015)$ đều tăng nghiêm ngặt: khi lấy đạo hàm, mẫu của số hạng thứ nhất trong mỗi hiệu nhỏ hơn mẫu số hạng thứ hai. Tại $x=3$, cả bốn logarit bằng $1$, nên đây là nghiệm duy nhất.",
+        "options": [
+          "$x=1$",
+          "$x=2$",
+          "$x=3$",
+          "$x=5$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $f(x)=x^3-3x$ và hai số thực $a,b$ thỏa $a>2018^{\\log_{2019}b}\\ge1$ và $f(\\log_{2018}a)+2=f(\\log_{2019}b)$. Tính $\\log_{2019}(a+b)$.",
+        "answer": "1",
+        "solution": "Đặt $u=\\log_{2018}a$ và $v=\\log_{2019}b$, có $u>v\\ge0$ và $f(v)-f(u)=2$. Nếu $v\\ge1$, $f$ tăng trên $[1;+\\infty)$ nên hiệu âm. Nếu $0\\le v<1$, ta có $f(v)\\le0$, còn $f(u)\\ge-2$ trên $[0;+\\infty)$. Do đó $v=0,u=1$ là trường hợp duy nhất đạt hiệu $2$. Suy ra $a=2018,b=1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $(C):y=(x^2-1)^2$. Tiếp tuyến tại điểm $M$ có hoành độ $m\\in(-1;1)$ cắt lại $(C)$ tại hai điểm phân biệt $A,B$ khác $M$. Tính giá trị lớn nhất của tung độ trung điểm $AB$.",
+        "answer": "16/7",
+        "solution": "Lấy đa thức của đồ thị trừ biểu thức tiếp tuyến, được $(x-m)^2(x^2+2mx+3m^2-2)$. Hai hoành độ còn lại có tổng $-2m$. Trên tiếp tuyến, điểm trung bình có hoành độ $-m$, nên tung độ bằng $1+6m^2-7m^4$. Với $t=m^2$ giá trị lớn nhất là $16/7$ tại $t=3/7$. Khi đó hai hoành độ còn lại phân biệt và khác $m$ vì biệt thức dương và $6m^2-2\\ne0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4a",
+        "type": "tf",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "TH",
+          "TH",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Cho lăng trụ $ABC.A'B'C'$ có $ABC$ vuông cân tại $A$, $BC=2a$, hình chiếu của $A'$ lên đáy là trung điểm $BC$, và diện tích mặt $BCC'B'$ bằng $6a^2$. Xét các nhận định sau.",
+        "answer": "TTFT",
+        "solution": "Đặt $B=(-a,0,0),C=(a,0,0),A=(0,a,0)$ và $A'=(0,0,h)$ với $h>0$. Vectơ cạnh bên $(0,-a,h)$ vuông góc $BC$. Diện tích mặt bên là $2a\\sqrt{a^2+h^2}=6a^2$, suy ra $h=2\\sqrt2a$. Đáy có diện tích $a^2$, nên thể tích bằng $2\\sqrt2a^3$.",
+        "options": [
+          "Đáy có diện tích $a^2$.",
+          "Cạnh bên dài $3a$.",
+          "Chiều cao của lăng trụ bằng $3a$.",
+          "Thể tích của lăng trụ bằng $2\\sqrt2a^3$."
+        ]
+      },
+      {
+        "sourceNumber": "4b",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Lăng trụ $ABC.A'B'C'$ có $ABC$ vuông cân tại $A$, $BC=2a$, hình chiếu của $A'$ lên đáy là trung điểm $BC$, và diện tích mặt $BCC'B'$ bằng $6a^2$. Tính thể tích nhỏ nhất của khối trụ tròn xoay chứa lăng trụ và có hai đáy nằm trên hai mặt phẳng đáy của lăng trụ.",
+        "answer": "$25\\pi\\sqrt2a^3/8$.",
+        "solution": "Lấy $B=(-a,0,0),C=(a,0,0),A=(0,a,0)$ và $A'=(0,0,h)$. Từ diện tích mặt bên, $2a\\sqrt{a^2+h^2}=6a^2$, được $h=2\\sqrt2a$. Trên mặt phẳng đáy, các hình chiếu của $B',C'$ là $(-a,-a),(a,-a)$. Đĩa nhỏ nhất chứa cả sáu hình chiếu có thể lấy tâm $(0,k)$ vì trung bình hai tâm đối xứng không tăng bán kính cần thiết. Bán kính bình phương phải không nhỏ hơn cả $(a-k)^2$ và $a^2+(a+k)^2$. Với $k\\le-a/4$, khoảng cách đến $A$ ít nhất $5a/4$. Với $k\\ge-a/4$, khoảng cách tới hình chiếu $B',C'$ cũng ít nhất $5a/4$. Tâm $(0,-a/4)$ đạt cận và bao cả các hình chiếu còn lại. Thể tích là $\\pi(5a/4)^2h$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $a,b,c>1$, $a^{10}\\le b$ và $\\log_ab+2\\log_bc+5\\log_ca=12$. Tính giá trị nhỏ nhất của $2\\log_ac+5\\log_cb+10\\log_ba$.",
+        "answer": "21",
+        "solution": "Đặt $u=\\log_ab\\ge10$ và $v=\\log_ac>0$. Điều kiện là $u+2v/u+5/v=12$. Bất đẳng thức AM-GM cho vế trái ít nhất $u+2\\sqrt{10/u}$. Biểu thức này tăng trên $[10;+\\infty)$ và bằng $12$ tại $10$. Do đó $u=10$ và AM-GM phải đạt đẳng thức, cho $v=5$. Giá trị cần tìm là $2v+5u/v+10/u=21$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "tnvtqp",
+    "lop": 12,
+    "loai": "de-luyen",
+    "slug": "hsg-toan-12-thai-nguyen-2017-2018",
+    "tieu_de": "Đề luyện Toán 12 · Học sinh giỏi Thái Nguyên 2017–2018",
+    "phut": 180,
+    "nguon": "Đề chính thức ngày 12/10/2017, trang PDF 711 (trang in 706) của tuyển tập 118 đề Toán 12. Một số ý được đổi dạng.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải bất phương trình $4(3x+\\sqrt{9x^2-4})\\ge 1/x+9x/(x^2+1)$.",
+        "answer": "D",
+        "solution": "Miền xác định là $\\lvert x\\rvert\\ge2/3$. Với $x\\ge2/3$, chia cho $x$ và dùng $12\\ge1/x^2+9/(x^2+1)$, vì vế phải giảm và tại $2/3$ nhỏ hơn $12$. Với $x=-t\\le-2/3$, nhân liên hợp rồi nhân $t>0$ cho bất phương trình $16/(3+\\sqrt{9-4/t^2})\\le1+9t^2/(t^2+1)$. Vế trái giảm và vế phải tăng trên $[2/3;+\\infty)$, gặp nhau tại $t=1/\\sqrt2$.",
+        "options": [
+          "$[2/3;+\\infty)$",
+          "$(-\\infty;-2/3]\\cup[2/3;+\\infty)$",
+          "$(-\\infty;-1/\\sqrt2]$",
+          "$(-\\infty;-1/\\sqrt2]\\cup[2/3;+\\infty)$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tf",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "TH",
+          "TH",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Cho hệ $\\begin{cases}(x+1)^2+(x+1)\\sqrt{y+1}+y=6\\\\ x+(2+x)\\sqrt{y+1}=4.\\end{cases}$ Xét các nhận định về các nghiệm thực.",
+        "answer": "TTTF",
+        "solution": "Đặt $a=x+1,\\ b=\\sqrt{y+1}\\ge0$. Hệ cho $a^2+ab+b^2=7$ và $ab+a+b=5$. Đặt $s=a+b$ thì $s^2+s-12=0$. Nếu $s=-4$ thì $ab=9$ và phương trình xác định $a,b$ vô nghiệm thực. Nếu $s=3$ thì $ab=2$, nên $(a,b)=(1,2)$ hoặc $(2,1)$.",
+        "options": [
+          "Mọi nghiệm đều có $y\\ge-1$.",
+          "$(0,3)$ là một nghiệm.",
+          "$(1,0)$ là một nghiệm.",
+          "Hệ có đúng ba nghiệm thực."
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm và tính xác suất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Chọn ngẫu nhiên ba đỉnh của một đa giác lồi $10$ đỉnh. Tính xác suất tam giác nhận được không có cạnh nào là cạnh đa giác.",
+        "answer": "5/12",
+        "solution": "Đánh dấu một đỉnh được chọn để đếm theo chiều kim đồng hồ. Ba khoảng cách liên tiếp tính theo số cạnh đa giác đều ít nhất $2$ và có tổng $10$. Trừ $2$ mỗi khoảng, có $\\binom62=15$ bộ, mỗi bộ có $10$ điểm bắt đầu. Mỗi tam giác được đếm $3$ lần, nên xác suất là $(10\\cdot15/3)/\\binom{10}{3}=5/12$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho hình bình hành $ABCD$ có đường chéo $AC$ nằm trên $5x+y+4=0$. Trực tâm tam giác $ABC$ là $H(-23/7;15/7)$ và trọng tâm tam giác $ACD$ là $G(-2/3;4)$. Tìm tọa độ bốn đỉnh.",
+        "answer": "$B=(-4;2),D=(1;5)$ và $\\{A,C\\}=\\{(-1;1),(-2;6)\\}$.",
+        "solution": "Gọi $O=(t,-5t-4)$ là trung điểm của $AC$. Từ trọng tâm và hình bình hành suy ra $D=3G-2O$ và $B=4O-3G$. Điều kiện $BH\\perp AC$ cho $t=-3/2$, tức $O=(-3/2,7/2)$, $B=(-4,2)$ và $D=(1,5)$. Viết $A=O+s(1,-5), C=O-s(1,-5)$. Phương trình $(H-A)\\cdot(B-C)=0$ rút gọn thành $13/2-26s^2=0$. Do đó $s=\\pm1/2$, cho hai cách gán $A,C$ và cả hai đều thỏa.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với $x,y,z>0$, tìm giá trị nhỏ nhất của $\\max\\{x,y,z,7/x+3/y^2+9/z^3\\}$.",
+        "answer": "3",
+        "solution": "Nếu giá trị lớn nhất nhỏ hơn $3$ thì cả $x,y,z<3$. Khi đó $7/x+3/y^2+9/z^3>7/3+3/9+9/27=3$, mâu thuẫn. Điểm $x=y=z=3$ đạt giá trị $3$.",
+        "options": []
+      }
+    ]
   }
 ]
