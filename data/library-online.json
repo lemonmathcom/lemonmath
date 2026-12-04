@@ -26781,5 +26781,193 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tncdbd",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-canh-dieu-bat-dang-thuc-va-tinh-chat",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Bất đẳng thức và tính chất",
+    "sourcePath": "Lớp 09/SBT TOÁN Lớp 9 - Cánh Diều - TẬP 1.pdf",
+    "nguon": "Đỗ Đức Thái, Bài tập Toán 9 Cánh Diều tập 1, trang PDF 34–36 và 44–46. Đã đối chiếu lời giải với bản in. Một số bài được chuyển dạng.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tf",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "So sánh, chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $a,b,c,d$ là các số thực khác $0$, thỏa $a>b$ và $c>d$. Xét các mệnh đề sau.",
+        "answer": "TFTF",
+        "solution": "Cộng các bất đẳng thức cùng chiều cho $a+c>b+d$. Ta cũng có $-d>-c$, nên $a-d>b-c$. Chọn $(a,b,c,d)=(2,1,-3,-4)$ để bác bỏ $ac>bd$, và chọn $(2,1,3,1)$ để bác bỏ $a/c>b/d$.",
+        "options": [
+          "$a+c>b+d$.",
+          "$ac>bd$.",
+          "$a-d>b-c$.",
+          "$a/c>b/d$."
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "mc",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "So sánh, chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cho $a<b$. Đặt $M=-24(a+23)$, $N=-24(b+23)$, $P=a\\sqrt{12}-24$ và $Q=b\\sqrt{12}-23$. Kết luận nào đúng?",
+        "answer": "B",
+        "solution": "Nhân $a+23<b+23$ với số âm $-24$ thì đổi chiều. Với cặp còn lại, $Q-P=(b-a)\\sqrt{12}+1>0$.",
+        "options": [
+          "$M<N$ và $P<Q$",
+          "$M>N$ và $P<Q$",
+          "$M>N$ và $P>Q$",
+          "$M<N$ và $P>Q$"
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tf",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "So sánh, chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho hai số thực $x>y$.",
+        "answer": "TFTF",
+        "solution": "Khi $y\\ge0$, hai số đều không âm và $x^2-y^2=(x-y)(x+y)>0$. Khi $x,y<0$, giá trị tuyệt đối của $x$ nhỏ hơn của $y$. Trường hợp $x=1,y=-1$ cho hai bình phương bằng nhau.",
+        "options": [
+          "Nếu $y\\ge0$ thì $x^2>y^2$.",
+          "Với $x=-1$ và $y=-2$, ta có $x^2>y^2$.",
+          "Có thể có $x^2=y^2$.",
+          "Nếu cả hai số âm thì $x^2\\ge y^2$."
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "So sánh, chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $a,b,c,d\\ge0$ với $a>c+d$ và $b>c+d$. Chứng minh $ab>c^2+cd+d^2$ và $a^2+b^2>2c^2+2cd+2d^2$.",
+        "answer": "Cả hai bất đẳng thức đều đúng.",
+        "solution": "Đặt $s=c+d\\ge0$. Vì $a,b>s$, ta có $ab>s^2$ và $a^2+b^2>2s^2$. Mặt khác, $s^2=c^2+2cd+d^2\\ge c^2+cd+d^2$ và $2s^2\\ge 2c^2+2cd+2d^2$ do $cd\\ge0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tl",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "So sánh, chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Chứng minh $3(x^2+y^2+z^2)\\ge(x+y+z)^2$ với mọi số thực $x,y,z$. Xác định điều kiện có dấu bằng.",
+        "answer": "Dấu bằng khi $x=y=z$.",
+        "solution": "Hiệu vế trái và vế phải bằng $(x-y)^2+(y-z)^2+(z-x)^2$. Tổng này không âm và chỉ bằng $0$ khi ba số bằng nhau.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tf",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "So sánh, chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "So sánh các biểu thức căn và lũy thừa sau.",
+        "answer": "TFTF",
+        "solution": "Ta có $\\sqrt5<\\sqrt6$ và $-\\sqrt7<-2$, nên mệnh đề thứ nhất đúng. Vì $\\sqrt{11}<\\sqrt{13}$ và $-\\sqrt7<-\\sqrt5$, khi giữ cùng hạng tử $\\sqrt{10}$ thì biểu thức có $\\sqrt{11}$ nhỏ hơn. Cuối cùng, $3\\cdot1024^2=3\\cdot 2^{20}>2^{21}$.",
+        "options": [
+          "$\\sqrt5-\\sqrt7<\\sqrt6-2$.",
+          "$\\sqrt{10}+\\sqrt{11}-\\sqrt7>\\sqrt{10}+\\sqrt{13}-\\sqrt5$.",
+          "$3\\cdot1024^2>2^{21}$.",
+          "$1024^2>2^{21}$."
+        ]
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tl",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "So sánh, chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Ba số $a,b,c$ là độ dài ba cạnh của một tam giác. Chứng minh $\\dfrac1{a+b-c}+\\dfrac1{b+c-a}+\\dfrac1{c+a-b}\\ge\\dfrac1a+\\dfrac1b+\\dfrac1c$. Khi nào có dấu bằng?",
+        "answer": "Dấu bằng khi $a=b=c$.",
+        "solution": "Đặt $u=a+b-c$, $v=b+c-a$, $w=c+a-b$. Ba số đều dương. Từ $(u-v)^2\\ge0$ suy ra $1/u+1/v\\ge4/(u+v)=2/b$. Làm tương tự với hai cặp còn lại rồi cộng và chia hai. Dấu bằng đòi hỏi $u=v=w$, tương đương $a=b=c$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "mc",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "So sánh, chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Dùng bảng phân mức trong hình. Bốn giá trị AQI $338$, $406$, $312{,}9$ và $78$ lần lượt thuộc những mức nào?\n\n![Bảng sáu khoảng AQI và mức chất lượng không khí tương ứng](/assets/img/dropbox/tn9-sbtcd-bdt-aqi.png)",
+        "answer": "C",
+        "solution": "Ba giá trị đầu đều trong khoảng $301$ đến $500$. Giá trị $78$ thuộc khoảng $51$ đến $100$. Đọc các mức tương ứng trong bảng.",
+        "options": [
+          "Xấu, Nguy hại, Nguy hại, Trung bình",
+          "Nguy hại, Rất xấu, Nguy hại, Tốt",
+          "Nguy hại, Nguy hại, Nguy hại, Trung bình",
+          "Nguy hại, Nguy hại, Rất xấu, Kém"
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "sa",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "So sánh, chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một cửa hàng nhập $60$ điện thoại với giá $20$ triệu đồng mỗi chiếc. Thuế và phí vận chuyển của cả lô lần lượt là $36$ và $20$ triệu đồng. Cửa hàng bán mỗi chiếc với giá bằng $125\\%$ giá nhập. Tính lợi nhuận sau khi bán hết, theo triệu đồng.",
+        "answer": "244",
+        "solution": "Doanh thu bằng $60\\cdot20\\cdot1{,}25=1500$ triệu đồng. Tổng chi phí bằng $60\\cdot20+36+20=1256$ triệu đồng. Hiệu là $244$ triệu đồng.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "So sánh, chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tứ giác lồi $ABCD$. Chứng minh diện tích tứ giác không vượt quá $\\dfrac{AB\\cdot BC+AD\\cdot DC}{2}$.\n\n![Tứ giác ABCD, đường chéo AC và hai đường cao CH, AK](/assets/img/dropbox/tn9-sbtcd-bdt-tugiac.png)",
+        "answer": "$S_{ABCD}\\le(AB\\cdot BC+AD\\cdot DC)/2$.",
+        "solution": "Đường chéo $AC$ chia tứ giác thành hai tam giác. Khoảng cách từ $C$ đến đường thẳng $AB$ không quá $BC$ vì $B$ thuộc đường thẳng đó. Tương tự, khoảng cách từ $A$ đến đường thẳng $DC$ không quá $AD$. Dùng công thức diện tích hai tam giác với các đáy $AB$ và $DC$, rồi cộng hai cận.",
+        "options": []
+      },
+      {
+        "sourceNumber": "11",
+        "type": "sa",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "So sánh, chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một mảnh vườn hình chữ nhật có một cạnh nằm dọc hàng rào sẵn có. Dùng $80$ m lưới để rào đúng ba cạnh còn lại. Diện tích lớn nhất của mảnh vườn là bao nhiêu mét vuông?",
+        "answer": "800",
+        "solution": "Gọi $y$ là chiều dài mỗi cạnh vuông góc hàng rào sẵn có. Cạnh còn lại có độ dài $80-2y$. Diện tích là $y(80-2y)=800-2(y-20)^2$, đạt $800$ m² khi hai kích thước là $20$ m và $40$ m.",
+        "options": []
+      }
+    ]
   }
 ]
