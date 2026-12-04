@@ -1,4 +1,4 @@
-// Lemonmath website on Cloudflare Workers: static files only, no code (stage 2 of the hosting plan, 26/11/2026).
+// Lemonmath website on Cloudflare Workers: static assets and a PDF preview endpoint.
 // Deployed by .github/workflows/deploy.yml right after the build (same dist/ as GitHub Pages), with the wrangler
 // pinned in api/package.json. Limits on the free plan: 20,000 files per version, 25 MiB per file; requests to
 // static files are free and unlimited. tools/build.js stops before the file limit (see "hosting" in curriculum.json).
@@ -7,11 +7,14 @@
 // (.github/workflows/cloudflare-setup.yml), not here, so a deploy never touches DNS.
 {
   "name": "lemonmath-site",
+  "main": "./dropbox-preview-worker.mjs",
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   "preview_urls": false,
   "assets": {
     "directory": "../dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/dropbox-preview/*"],
     // /vi/lop-10 -> /vi/lop-10/ and /vi/lop-10/index.html served for /vi/lop-10/, as on GitHub Pages
     "html_handling": "auto-trailing-slash",
     // a missing page gets 404.html with status 404, as on GitHub Pages

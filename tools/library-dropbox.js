@@ -3,7 +3,6 @@
 const { esc } = require('./render.js');
 const files = require('../data/library-dropbox.json');
 const reviewedDownloads = require('../data/library-dropbox-downloads.json');
-const reviewedPreviews = require('../data/library-dropbox-previews.json');
 const reviewedOrigin = 'https://kho-goc.lemonmath.com/tai-lieu/kho-dropbox-da-ra-soat-20261204/';
 const editorialTitles = require('../data/library-dropbox-titles.json');
 const classifiedTitles = require('../data/library-dropbox-classified.json');
@@ -117,8 +116,8 @@ function dropboxDownloadUrl(path) {
 }
 
 function previewFor(path) {
-  const preview = reviewedPreviews[path];
-  return preview?.path === reviewedDownloads[path]?.path ? preview : undefined;
+  const reviewed = reviewedDownloads[path];
+  return /^[a-z0-9-]+\.pdf$/i.test(reviewed?.path ?? '') ? reviewed.path : undefined;
 }
 
 function hasDropboxPreviews(page) {
@@ -127,14 +126,18 @@ function hasDropboxPreviews(page) {
 
 function renderPreviewPanel(vi) {
   return `<section id="dropbox-preview" class="dropbox-preview" aria-labelledby="dropbox-preview-title" hidden
-    data-page-label="${vi ? 'Trang' : 'Page'}">
+    data-page-label="${vi ? 'Trang' : 'Page'}"
+    data-loading="${vi ? 'Đang mở tài liệu…' : 'Opening document…'}"
+    data-error="${vi ? 'Không tải được bản xem nhanh. Bạn có thể mở PDF bên dưới.' : 'The preview could not load. You can open the PDF below.'}">
     <div class="dropbox-preview-header">
       <h2 id="dropbox-preview-title" lang="vi"></h2>
       <button type="button" class="dropbox-preview-close" aria-label="${vi ? 'Đóng xem nhanh' : 'Close quick preview'}">×</button>
     </div>
-    <div class="dropbox-preview-body" tabindex="0" role="group" aria-label="${vi ? 'Nội dung xem nhanh' : 'Preview content'}">
-      <img alt="" hidden>
-      <p role="status" class="dropbox-preview-error" hidden>${vi ? 'Không tải được trang xem nhanh. Bạn vẫn có thể mở PDF.' : 'This preview page could not load. You can still open the PDF.'}</p>
+    <div class="dropbox-preview-body">
+      <div class="dropbox-pdf-scroll" tabindex="0" role="region" aria-label="${vi ? 'Các trang PDF' : 'PDF pages'}">
+        <div class="pdfViewer"></div>
+      </div>
+      <p role="status" class="dropbox-preview-status" hidden></p>
     </div>
     <div class="dropbox-preview-controls">
       <div class="dropbox-preview-pages">
@@ -267,11 +270,11 @@ function renderDropboxPage(lang, page) {
         ? ` <a href="${esc(dropboxDownloadUrl(companionPath))}" lang="vi">${esc(reviewedTitles[companionPath].title)}</a>`
         : '';
       const preview = previewFor(file.path);
-      const pages = preview ? ` data-dropbox-preview="${esc(JSON.stringify(preview.pages))}"` : '';
+      const pdf = preview ? ` data-dropbox-preview="${esc(preview)}"` : '';
       const button = preview
         ? ` <button type="button" class="dropbox-preview-trigger" aria-controls="dropbox-preview" aria-expanded="false" hidden>${vi ? 'Xem nhanh' : 'Quick preview'}</button>`
         : '';
-      return `<li${pages}><a href="${esc(download)}" lang="vi">${esc(title)}</a>${button} <span>(${size} KB)</span>${folder}${online}${description}${companion}</li>`;
+      return `<li${pdf}><a href="${esc(download)}" lang="vi">${esc(title)}</a>${button} <span>(${size} KB)</span>${folder}${online}${description}${companion}</li>`;
     }).join('')}</ul>${navigation}</div>${hasDropboxPreviews(page) ? renderPreviewPanel(vi) : ''}`;
 }
 

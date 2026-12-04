@@ -644,7 +644,7 @@ function dropboxLibraryPages(lang) {
       ${page.learningDir ? `<a href="/${page.learningDir}/">${esc(page.learningName)}</a>` : ''}</nav>
       <header class="gradehead"><div><h1>${esc(title + pageNumber)}</h1></div></header>${renderDropboxPage(lang, page)}`;
     const previewAssets = hasDropboxPreviews(page)
-      ? { styles: ['assets/dropbox-preview.css'], scripts: ['assets/dropbox-preview.js'] }
+      ? { styles: ['assets/vendor/pdfjs/web/pdf_viewer.css', 'assets/dropbox-pdf-preview.css'], scripts: ['assets/dropbox-pdf-preview.js'] }
       : {};
     put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title + pageNumber), description, body, ...previewAssets }),
       archiveModified);
@@ -1290,6 +1290,17 @@ function copyAssets() {
   vendor('html2canvas-pro', [['dist/html2canvas-pro.min.js', 'html2canvas-pro.min.js'], ['LICENSE', 'LICENSE-html2canvas-pro.txt']], 'pdf');
   vendor('fflate', [['esm/browser.js', 'browser.js'], 'LICENSE'], 'fflate');
   vendor('dompurify', [['dist/purify.min.js', 'purify.min.js'], 'LICENSE'], 'dompurify');
+  // The archive's scrollable PDF viewer loads only when a preview opens.
+  vendor('pdfjs-dist', [
+    ['legacy/build/pdf.mjs', 'build/pdf.mjs'],
+    ['legacy/build/pdf.worker.mjs', 'build/pdf.worker.mjs'],
+    ['legacy/web/pdf_viewer.mjs', 'web/pdf_viewer.mjs'],
+    ['legacy/web/pdf_viewer.css', 'web/pdf_viewer.css'],
+    ['legacy/web/images/loading-icon.gif', 'web/images/loading-icon.gif'], 'LICENSE'
+  ], 'pdfjs');
+  for (const dir of ['cmaps', 'standard_fonts', 'wasm', 'iccs']) {
+    fs.cpSync(path.join(ROOT, 'node_modules', 'pdfjs-dist', dir), path.join(OUT, 'assets', 'vendor', 'pdfjs', dir), { recursive: true });
+  }
   // Whiteboard: Fabric.js (objects, selection, zoom; MIT) and perfect-freehand (pen strokes with pressure; MIT).
   // perfect-freehand ships only as a module, so it is wrapped here into one global, window.PerfectFreehand.
   vendor('fabric', [['dist/index.min.js', 'fabric.min.js'], ['LICENSE', 'LICENSE.txt']], 'fabric');

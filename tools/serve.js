@@ -5,6 +5,9 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const { Readable } = require('stream');
+const { pipeline } = require('stream/promises');
+const previewProxy = import('../site/dropbox-preview.mjs');
 
 const root = path.resolve(__dirname, '..', process.env.OUT_DIR || 'dist');
 const port = Number(process.env.PORT) || 8000;
@@ -13,6 +16,8 @@ const types = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
+  '.mjs': 'text/javascript; charset=utf-8',
+  '.wasm': 'application/wasm',
   '.json': 'application/json; charset=utf-8',
   '.webmanifest': 'application/manifest+json; charset=utf-8',
   '.xml': 'application/xml; charset=utf-8',
@@ -35,13 +40,32 @@ function notFound(res) {
   });
 }
 
-http.createServer((req, res) => {
+http.createServer(async (req, res) => {
   let pathname;
   try {
     pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
   } catch (e) {
     res.writeHead(400);
     return res.end('Bad request');
+  }
+
+  if (pathname.startsWith('/api/dropbox-preview/')) {
+    try {
+      const { serveDropboxPreview } = await previewProxy;
+      const request = new Request(new URL(req.url, 'http://localhost'), { method: req.method, headers: req.headers });
+      const response = await serveDropboxPreview(request);
+      if (response) {
+        res.writeHead(response.status, Object.fromEntries(response.headers));
+        if (response.body) await pipeline(Readable.fromWeb(response.body), res);
+        else res.end();
+        return;
+      }
+    } catch {
+      if (res.destroyed) return;
+      if (res.headersSent) return res.destroy();
+      res.writeHead(502);
+      return res.end();
+    }
   }
 
   let file = path.join(root, pathname);

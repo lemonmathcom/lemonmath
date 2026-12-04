@@ -4,21 +4,20 @@
   const panel = document.getElementById('dropbox-preview');
   if (!panel) return;
 
-  const assetRoot = new URL('dropbox-previews/', document.currentScript.src);
+  const assetRoot = new URL('.', document.currentScript.src);
   const title = panel.querySelector('h2');
   const closeButton = panel.querySelector('.dropbox-preview-close');
-  const scroller = panel.querySelector('.dropbox-preview-body');
-  const img = panel.querySelector('img');
-  const error = panel.querySelector('.dropbox-preview-error');
+  const scroller = panel.querySelector('.dropbox-pdf-scroll');
+  const status = panel.querySelector('.dropbox-preview-status');
   const count = panel.querySelector('.dropbox-preview-count');
   const download = panel.querySelector('.dropbox-preview-download');
   const previous = panel.querySelector('[data-step="-1"]');
   const next = panel.querySelector('[data-step="1"]');
-  const entries = document.querySelectorAll('[data-dropbox-preview]');
   let active;
   let hovered;
   let openTimer;
   let closeTimer;
+  let readerModule;
 
   function position() {
     const link = active.link.getBoundingClientRect();
@@ -40,51 +39,66 @@
     panel.style.setProperty('--preview-top', `${Math.max(gap, Math.min(y, viewport.clientHeight - height - gap))}px`);
   }
 
-  function showPage(index) {
-    active.index = index;
-    const { file, width, height } = active.pages[index];
-    const label = `${panel.dataset.pageLabel} ${index + 1}`;
-    error.hidden = true;
-    img.hidden = false;
-    img.width = width;
-    img.height = height;
-    img.alt = `${label} · ${title.textContent}`;
-    img.src = new URL(file, assetRoot).href;
-    scroller.scrollTop = 0;
-    count.textContent = `${label} / ${active.pages.length}`;
-    previous.disabled = index === 0;
-    next.disabled = index === active.pages.length - 1;
-    previous.hidden = next.hidden = active.pages.length === 1;
+  function showPageNumber(number, total) {
+    count.textContent = `${panel.dataset.pageLabel} ${number} / ${total}`;
+    previous.disabled = number === 1;
+    next.disabled = number === total;
   }
 
   function dismiss(restoreFocus = false) {
     clearTimeout(openTimer);
     clearTimeout(closeTimer);
     if (!active) return;
-    const { trigger } = active;
+    const { trigger, reader } = active;
     const focusWasInside = panel.contains(document.activeElement);
     active = undefined;
+    reader?.destroy();
     trigger.setAttribute('aria-expanded', 'false');
     panel.hidden = true;
-    img.removeAttribute('src');
     if (restoreFocus && focusWasInside) trigger.focus({ preventScroll: true });
+  }
+
+  async function loadReader(entry) {
+    scroller.scrollTop = 0;
+    status.textContent = panel.dataset.loading;
+    status.hidden = false;
+    count.textContent = '';
+    previous.disabled = next.disabled = true;
+    const update = (page, total) => {
+      if (active === entry) showPageNumber(page, total);
+    };
+    try {
+      readerModule ||= import(new URL('dropbox-pdf-viewer.mjs', assetRoot))
+        .catch((error) => {
+          readerModule = undefined;
+          throw error;
+        });
+      const { openPdf } = await readerModule;
+      if (active !== entry) return;
+      entry.reader = openPdf(scroller, entry.file, update);
+      await entry.reader.ready;
+      if (active === entry) status.hidden = true;
+    } catch {
+      if (active === entry) status.textContent = panel.dataset.error;
+    }
   }
 
   function reveal(entry, mode) {
     clearTimeout(closeTimer);
-    if (active?.trigger !== entry.trigger) {
+    const switched = active?.trigger !== entry.trigger;
+    if (switched) {
       dismiss();
-      active = { ...entry, mode, index: 0 };
+      active = { ...entry };
       entry.trigger.setAttribute('aria-expanded', 'true');
       title.textContent = entry.link.textContent;
       download.href = entry.link.href;
-      showPage(0);
     }
     active.mode = mode;
     panel.dataset.mode = mode;
     panel.hidden = false;
     if (mode === 'hover') position();
     else closeButton.focus({ preventScroll: true });
+    if (switched) loadReader(active);
   }
 
   function scheduleClose() {
@@ -96,10 +110,10 @@
     }
   }
 
-  entries.forEach((row) => {
+  for (const row of document.querySelectorAll('[data-dropbox-preview]')) {
     const trigger = row.querySelector('.dropbox-preview-trigger');
     const link = row.querySelector('a');
-    const entry = { trigger, link, pages: JSON.parse(row.dataset.dropboxPreview) };
+    const entry = { trigger, link, file: row.dataset.dropboxPreview };
     trigger.hidden = false;
     trigger.addEventListener('click', () => {
       if (active?.trigger === trigger && active.mode === 'button') dismiss(true);
@@ -114,9 +128,7 @@
         hovered = trigger;
         clearTimeout(openTimer);
         clearTimeout(closeTimer);
-        if (active?.trigger !== trigger) {
-          openTimer = setTimeout(() => reveal(entry, 'hover'), 300);
-        }
+        if (active?.trigger !== trigger) openTimer = setTimeout(() => reveal(entry, 'hover'), 300);
       });
       target.addEventListener('pointerleave', (event) => {
         if (event.pointerType !== 'mouse') return;
@@ -125,7 +137,7 @@
         scheduleClose();
       });
     }
-  });
+  }
 
   panel.addEventListener('pointerenter', () => {
     clearTimeout(openTimer);
@@ -136,18 +148,10 @@
     if (active && !panel.contains(event.relatedTarget) && event.relatedTarget !== active.trigger) dismiss();
   });
   closeButton.addEventListener('click', () => dismiss(true));
-  img.addEventListener('error', () => {
-    if (!active) return;
-    img.hidden = true;
-    error.hidden = false;
-  });
   for (const button of [previous, next]) {
     button.addEventListener('click', () => {
-      const index = active.index + Number(button.dataset.step);
-      if (document.activeElement === button && (index === 0 || index === active.pages.length - 1)) {
-        scroller.focus({ preventScroll: true });
-      }
-      showPage(index);
+      scroller.focus({ preventScroll: true });
+      active?.reader?.step(Number(button.dataset.step));
     });
   }
   document.addEventListener('pointerdown', (event) => {
