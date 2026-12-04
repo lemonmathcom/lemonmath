@@ -345,8 +345,17 @@ const supplementalPractice = {
   ...require('./question-gen-advanced-more-lower-lessons.js')({ int, pick, f, numeric }),
   ...require('./question-gen-advanced-more-upper-lessons.js')({ int, f, numeric })
 };
-for (const [lesson, supplemental] of Object.entries(supplementalPractice)) {
-  advanced[lesson] = { ...advanced[lesson], supplemental };
+const priorityPractice = {
+  ...require('./question-gen-advanced-priority-middle.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-priority-upper.js')({ int, pick, f, numeric })
+};
+for (const groups of [supplementalPractice, priorityPractice]) {
+  for (const [lesson, supplemental] of Object.entries(groups)) {
+    advanced[lesson] = {
+      ...advanced[lesson],
+      supplemental: { ...advanced[lesson]?.supplemental, ...supplemental }
+    };
+  }
 }
 
 module.exports = advanced;
