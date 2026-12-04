@@ -20874,5 +20874,182 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tnptkb",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-doc-do-thi-parabol-va-giao-diem",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Đồ thị parabol và giao điểm",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 35–37. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Parabol trong hình là đồ thị của hàm số nào?\n\n![Parabol mở lên qua các điểm được đánh dấu](/assets/img/dropbox/tn9-t2-parabol-1.png)",
+        "answer": "D",
+        "solution": "Parabol mở lên và đi qua $(2;2)$. Với $y=ax^2$, thay điểm này được $a=2/2^2=1/2$.",
+        "options": [
+          "$y=-x^2/2$",
+          "$y=-x^2/3$",
+          "$y=x^2/4$",
+          "$y=x^2/2$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "mc",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Parabol mở xuống trong hình là đồ thị của hàm số nào?\n\n![Parabol mở xuống với các mốc trên trục tọa độ](/assets/img/dropbox/tn9-t2-parabol-2.png)",
+        "answer": "A",
+        "solution": "Đồ thị đi qua $(\\sqrt2;-1)$. Thế vào $y=ax^2$ cho $-1=2a$, nên $a=-1/2$.",
+        "options": [
+          "$y=-x^2/2$",
+          "$y=x^2/2$",
+          "$y=-x^2/3$",
+          "$y=\\sqrt2\\,x^2$"
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tf",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Dựa vào hình, xét các nhận định về bốn parabol.\n\n![Bốn parabol P₁, P₂, P₃, P₄ cùng đỉnh O](/assets/img/dropbox/tn9-t2-parabol-3.png)",
+        "answer": "TFTF",
+        "solution": "Hệ số $a$ được tính bằng $y/x^2$ tại mỗi điểm khác gốc. Bốn điểm đánh dấu là $(1;2),(-3;3),(2;-2),(-2;-3)$, cho lần lượt $2,1/3,-1/2,-3/4$.",
+        "options": [
+          "$(P_1)$ là đồ thị của $y=2x^2$.",
+          "$(P_2)$ là đồ thị của $y=3x^2$.",
+          "$(P_3)$ là đồ thị của $y=-x^2/2$.",
+          "$(P_4)$ là đồ thị của $y=-2x^2/3$."
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong bốn điểm $M(1;\\sqrt2)$, $N(\\sqrt3;\\sqrt6)$, $E(-\\sqrt3;3\\sqrt2)$, $F(-\\sqrt2;4\\sqrt2)$, cặp nào thuộc $y=\\sqrt2\\,x^2$?",
+        "answer": "C",
+        "solution": "Tính tung độ theo từng hoành độ được $\\sqrt2,3\\sqrt2,3\\sqrt2,2\\sqrt2$. Chỉ $M,E$ có tung độ khớp.",
+        "options": [
+          "$M$ và $N$",
+          "$E$ và $F$",
+          "$M$ và $E$",
+          "$N$ và $F$"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Biết đồ thị $y=(m-3)x^2$ đi qua $I(\\sqrt3;\\sqrt6)$. Tìm $m$.",
+        "answer": "B",
+        "solution": "Thay tọa độ $I$ được $\\sqrt6=3(m-3)$. Vậy $m=3+\\sqrt6/3$.",
+        "options": [
+          "$6+\\sqrt6$",
+          "$3+\\sqrt6/3$",
+          "$9-\\sqrt6/3$",
+          "Một kết quả khác."
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "sa",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Điểm $M$ có hoành độ $-2$ trên đồ thị $y=-x^2/2$. Tính tung độ của ảnh $M'$ qua trục tung.",
+        "answer": "-2",
+        "solution": "Tung độ của $M$ là $-(-2)^2/2=-2$. Phép đối xứng qua trục tung giữ nguyên tung độ và đổi dấu hoành độ.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "sa",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm tung độ của giao điểm khác gốc tọa độ giữa $y=x^2$ và $y=2x$.",
+        "answer": "4",
+        "solution": "Phương trình hoành độ $x^2=2x$ cho $x=0$ hoặc $x=2$. Giao điểm khác gốc có $y=4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tl",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm các giao điểm của $y=-x^2/2$ và đường thẳng $y=-3$.",
+        "answer": "$(\\sqrt6;-3)$ và $(-\\sqrt6;-3)$.",
+        "solution": "Giải $-x^2/2=-3$ cho $x=\\pm\\sqrt6$. Hai điểm đều có tung độ $-3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dựa vào hình, mô tả cách dựng điểm $M$ trên parabol $y=2x^2$ có hoành độ $\\sqrt2$.\n\n![Cung tròn qua A cắt trục hoành tại B, đường thẳng đứng qua B cắt parabol tại M](/assets/img/dropbox/tn9-t2-parabol-9.png)",
+        "answer": "Dựng $B=(\\sqrt2;0)$ rồi kẻ đường thẳng đứng đến parabol, được $M=(\\sqrt2;4)$.",
+        "solution": "Vẽ parabol và điểm $A=(1;1)$. Đường tròn tâm $O$ bán kính $OA=\\sqrt2$ cắt tia $Ox$ dương tại $B$. Đường thẳng qua $B$ vuông góc với $Ox$ cắt parabol tại điểm cần dựng.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tf",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $f(x)=-2x\\lvert x\\rvert$. Xét các nhận định sau, trong đó ý cuối dùng hình bên dưới.\n\n![Hình trong lựa chọn D của bản in, hai nhánh vẽ dưới trục hoành](/assets/img/dropbox/tn9-t2-parabol-10.png)",
+        "answer": "TFTF",
+        "solution": "Khi $x<0$, $f(x)=2x^2>0$ và nghịch biến. Khi $x>0$, $f(x)=-2x^2<0$ và cũng nghịch biến. Hình in vẽ nhánh bên trái dưới trục hoành, trong khi nhánh thật ở phía trên.",
+        "options": [
+          "$f$ xác định với mọi $x$ thực.",
+          "$f$ đồng biến trên $(-\\infty;0)$.",
+          "$f$ nghịch biến trên $(0;+\\infty)$.",
+          "Hình bên dưới là đồ thị của $f$."
+        ]
+      }
+    ]
   }
 ]
