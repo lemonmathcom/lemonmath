@@ -53,6 +53,7 @@
     }
 
     function unlock() {
+      if (options.onResults) options.onResults(null);
       panel.innerHTML = heading + '<form class="jn-form cr-student-pin" autocomplete="off"><p>' + (direct ? T.hint : T.pinHint) + '</p>' +
         (direct ? '<label>' + T.code + '<input name="studentCode" type="text" placeholder="8A1-01" maxlength="141" required autocapitalize="characters" spellcheck="false"></label>' : '') +
         '<label>' + T.pin + '<input type="password" name="pin" inputmode="numeric" required maxlength="4" pattern="[0-9]{4}" autocomplete="off"></label>' +
@@ -125,6 +126,7 @@
           '<small class="cr-personal-status' + status + '">' + esc(T.statuses[work.status]) + '</small></div></li>';
       }
       draw();
+      if (options.onResults) options.onResults(recent);
       panel.querySelector('h2, .cr-personal-student').focus();
     }
 

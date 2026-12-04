@@ -1039,6 +1039,9 @@ a.off-miss { opacity: .45; }
 .journey .jr-sec { margin: 1.4em 0; padding: 14px 16px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
 .journey .jr-sec h2 { margin: 0 0 .5em; font-size: 1.25rem; } .journey .jr-sec h3 { margin: 1em 0 .4em; font-size: 1rem; }
 .jr-today { border: 2px solid var(--lemon) !important; }
+.jr-class-reminders:not(:empty) { margin: 0 0 .8rem; }
+.jr-class-reminders > h3 { margin-top: 0; }
+.jr-class-reminders > .tool-mini { margin: .45rem 0 0; }
 .jr-steps { display: grid; gap: 10px; }
 .jr-step { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); color: var(--ink); text-decoration: none; }
 .jr-step:hover { border-color: var(--lemon-ink); } .jr-ico { font-size: 1.5rem; flex: none; } .jr-go { margin-left: auto; font-weight: 800; color: var(--muted); }

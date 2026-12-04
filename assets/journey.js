@@ -16,6 +16,10 @@
 
   var T = vi ? {
     loading: 'Đang tải…', today: 'Hôm nay nên làm gì?', week: 'Tuần này', scores: 'Điểm qua từng lần làm', levels: 'Theo mức độ câu hỏi', reviews: 'Lịch ôn tập', tracks: 'Tiến độ theo lớp',
+    classToday: 'Ưu tiên bài giáo viên giao', classLocked: 'Mở bài giáo viên giao để xem việc sắp đến hạn và quá hạn.',
+    classDue: 'Sắp đến hạn', classLate: 'Quá hạn chưa nộp', classDetails: 'Xem tất cả bài giáo viên giao',
+    classDeadline: function (date) { return 'Hạn nộp ' + date; },
+    classMissed: function (date) { return 'Đã hết hạn lúc ' + date + '. Hỏi giáo viên nếu em cần nộp bổ sung.'; },
     review: 'Ôn lại', next: 'Học tiếp', practise: 'Luyện thêm', start: 'Bắt đầu',
     whyReview: function (s, when) { return 'Lần trước ' + s + ' điểm · ' + when; }, dueNow: 'đến hạn ôn hôm nay', dueOn: function (x) { return 'đến hạn ôn ' + x; },
     whyNext: function (tr, ch) { return 'Bài kế tiếp · ' + tr + ' · ' + ch; }, whyFirst: function (tr) { return 'Bài đầu tiên của ' + tr; },
@@ -58,6 +62,10 @@
     errs: { bad_code: 'Mã chưa đúng. Kiểm tra lại đủ 12 kí tự.', no_journey: 'Không tìm thấy hành trình với mã này. Kiểm tra lại, hoặc mã đã bị xoá.', too_many: 'Hôm nay mạng này đã tạo quá nhiều mã. Bạn thử lại ngày mai nhé.', net: 'Chưa kết nối được. Kiểm tra mạng rồi thử lại.' }
   } : {
     loading: 'Loading…', today: 'What to do today', week: 'This week', scores: 'Scores over time', levels: 'By kind of question', reviews: 'Review schedule', tracks: 'Progress by grade',
+    classToday: 'Teacher assignments to prioritise', classLocked: 'Open your teacher assignments to see what is due soon or overdue.',
+    classDue: 'Due soon', classLate: 'Overdue', classDetails: 'View all teacher assignments',
+    classDeadline: function (date) { return 'Due ' + date; },
+    classMissed: function (date) { return 'Closed ' + date + '. Ask your teacher if you need to hand it in late.'; },
     review: 'Review', next: 'Learn next', practise: 'Practise', start: 'Start',
     whyReview: function (s, when) { return 'Last time ' + s + ' points · ' + when; }, dueNow: 'due today', dueOn: function (x) { return 'due ' + x; },
     whyNext: function (tr, ch) { return 'Next lesson · ' + tr + ' · ' + ch; }, whyFirst: function (tr) { return 'First lesson of ' + tr; },
@@ -118,7 +126,7 @@
   function band(s) { return s < PASS ? 'b0' : s < WEAK ? 'b1' : s < GOOD ? 'b2' : 'b3'; }
 
   var DATA = null, IDX = Object.create(null), viewing = null;     // viewing: { doc, at } when a parent looks at a child's journey
-  var classwork = null;
+  var classwork = null, classResults = null, reminderTimer;
 
   function indexLessons() {
     DATA.tracks.forEach(function (tr, ti) {
@@ -234,6 +242,38 @@
   function card(icon, label, title, why, url) {
     return '<a class="jr-step" href="' + esc(url) + '"><span class="jr-ico" aria-hidden="true">' + icon + '</span><span class="jr-st"><small>' + esc(label) + '</small><b>' + esc(title) + '</b><span>' + esc(why) + '</span></span><span class="jr-go" aria-hidden="true">→</span></a>';
   }
+  function drawClassReminders() {
+    clearTimeout(reminderTimer);
+    var target = $('#jr-class-today', app);
+    if (!target) return;
+    if (!classResults) {
+      target.innerHTML = '<p class="tool-mini"><a href="#jr-classwork">' + T.classLocked + '</a></p>';
+      return;
+    }
+    var now = Date.now(), due = [], overdue = [], nextChange = Infinity;
+    classResults.forEach(function (work) {
+      if (!/^[A-Z0-9]{6}$/.test(work.code || '') || !Number.isFinite(work.close_at) || work.mode === 'free') return;
+      if (work.status === 'overdue') overdue.push(work);
+      if (work.status !== 'pending' || work.close_at <= now) return;
+      if (work.close_at <= now + 2 * DAY) {
+        due.push(work);
+        nextChange = Math.min(nextChange, work.close_at);
+      } else nextChange = Math.min(nextChange, work.close_at - 2 * DAY);
+    });
+    due.sort(function (a, b) { return a.close_at - b.close_at; });
+    overdue.sort(function (a, b) { return b.close_at - a.close_at; });
+    // Leave room for one overdue reminder while keeping the soonest actionable work first.
+    var deadlineRows = due.slice(0, overdue.length ? 2 : 3), homework = app.getAttribute('data-classwork');
+    var rows = deadlineRows.map(function (work) {
+      return card('⏰', T.classDue, work.title, T.classDeadline(fDate(work.close_at)), homework + '?m=' + work.code);
+    });
+    overdue.slice(0, 3 - rows.length).forEach(function (work) {
+      rows.push(card('📌', T.classLate, work.title, T.classMissed(fDate(work.close_at)), '#jr-classwork'));
+    });
+    target.innerHTML = rows.length ? '<h3>' + T.classToday + '</h3><div class="jr-steps">' + rows.join('') +
+      '</div><p class="tool-mini"><a href="#jr-classwork">' + T.classDetails + '</a></p>' : '';
+    if (Number.isFinite(nextChange)) reminderTimer = setTimeout(drawClassReminders, Math.min(DAY, Math.max(50, nextChange - now + 20)));
+  }
   function weekRange(w) { return fDM(w.start) + ' – ' + fDM(w.end - DAY); }
   function scoreKind(r) { return T.kinds[r.k] || T.kinds.quiz; }
   function attemptName(id, kind) {
@@ -345,13 +385,15 @@
     if (la && !used[la.ls.id]) { used[la.ls.id] = 1; steps.push(card('🎯', T.practise, T.lvTip[la.L], T.whyLv(la.L, la.p, la.ls.title), la.ls.url)); }
     if (A.due.length > 1 && steps.length < 3 && !used[A.due[1].id]) rev(A.due[1]);
     out += '<section class="jr-sec jr-today"><h2>' + T.today + '</h2>';
+    var showClasswork = API && !viewing && window.lmStudentReport && app.getAttribute('data-classwork');
+    if (showClasswork) out += '<div id="jr-class-today" class="jr-class-reminders" aria-live="polite"></div>';
     if (steps.length) out += '<div class="jr-steps">' + steps.join('') + '</div>';
     else out += '<p>' + T.empty + '</p><p class="tool-mini">' + T.emptyHow + '</p><p class="jr-sub">' + T.pickGrade + '</p><p class="jr-grades">' +
       DATA.tracks.filter(function (t) { return !t.exam; }).map(function (t) { return '<a class="cr-chip" href="' + esc(t.url) + '">' + esc(t.name) + '</a>'; }).join('') + '</p>';
     out += '</section>';
 
     out += weeklyScores(A) + feedbackPanels(A);
-    if (API && !viewing && window.lmStudentReport) out += '<div id="jr-classwork-slot"></div>';
+    if (showClasswork) out += '<div id="jr-classwork-slot"></div>';
 
     if (any) {
       var touched = Object.create(null);
@@ -413,11 +455,15 @@
         classwork = d.createElement('section');
         classwork.className = 'jr-sec jr-classwork';
         classwork.id = 'jr-classwork';
-        window.lmStudentReport.mount(classwork, { api: API, homework: app.getAttribute('data-classwork'), journey: true });
+        window.lmStudentReport.mount(classwork, { api: API, homework: showClasswork, journey: true, onResults: function (results) {
+          classResults = results;
+          drawClassReminders();
+        } });
       }
       slot.replaceWith(classwork);
       if (focused && classwork.contains(focused)) focused.focus({ preventScroll: true });
-    } else classwork = null;
+    } else { classwork = null; classResults = null; }
+    drawClassReminders();
     bind();
     bindHistory(A, range && range.value);
   }
