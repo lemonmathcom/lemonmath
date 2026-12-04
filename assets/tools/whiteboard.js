@@ -2379,7 +2379,7 @@ function wbUI(root, WB) {
           Promise.all([loadPdf(), allPages()]).then(async function (res) {
             var PDF = res[0], pages = res[1], doc = null;
             pages.forEach(function (c, i) {
-              var lay = WB.pdfLayout(c.width, c.height, footer ? 21 : 16);
+              var lay = WB.pdfLayout(c.width, c.height, 21);
               if (!doc) doc = new PDF({ orientation: lay.orient, unit: 'mm', format: 'a4', compress: true }); else doc.addPage('a4', lay.orient);
               doc.addImage(c.toDataURL('image/jpeg', 0.9), 'JPEG', lay.x, lay.y, lay.w, lay.h);
             });
@@ -2396,7 +2396,7 @@ function wbUI(root, WB) {
             d.body.appendChild(f);
             var w = f.contentWindow, doc = w.document;
             doc.open();
-            doc.write('<!doctype html><html><head><meta charset="utf-8"><title>' + esc(vi ? 'Bảng viết' : 'Whiteboard') + '</title><style>@page{size:A4 ' + (land ? 'landscape' : 'portrait') + ';margin:10mm}html,body{margin:0}.wb-print-page{box-sizing:border-box;position:relative;height:' + (land ? '186mm' : '273mm') + ';padding-bottom:' + (printFooter ? '17mm' : '0') + ';display:flex;align-items:center;justify-content:center;break-after:page}.wb-print-page:last-child{break-after:auto}.wb-print-page>img{max-width:100%;max-height:100%}</style></head><body>' +
+            doc.write('<!doctype html><html><head><meta charset="utf-8"><title>' + esc(vi ? 'Bảng viết' : 'Whiteboard') + '</title><style>@page{size:A4 ' + (land ? 'landscape' : 'portrait') + ';margin:10mm}html,body{margin:0}.wb-print-page{box-sizing:border-box;position:relative;height:' + (land ? '186mm' : '273mm') + ';padding-bottom:17mm;display:flex;align-items:center;justify-content:center;break-after:page}.wb-print-page:last-child{break-after:auto}.wb-print-page>img{max-width:100%;max-height:100%}</style></head><body>' +
               pages.map(function (c) { return '<div class="wb-print-page"><img src="' + c.toDataURL('image/png') + '" alt=""></div>'; }).join('') + '</body></html>');
             doc.close();
             await documentTools.frameFooters(doc, doc.querySelectorAll('.wb-print-page'), printFooter);

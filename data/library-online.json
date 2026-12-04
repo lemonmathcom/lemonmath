@@ -23786,6 +23786,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Hệ thức về cạnh và góc trong tam giác vuông",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 92–94, hướng dẫn 106–108. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -23950,6 +23951,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Góc nội tiếp và góc tạo bởi tiếp tuyến với dây cung",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 75–78, hướng dẫn 99–101. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -24116,7 +24118,8 @@
     "slug": "toan-9-phieu-on-tap-he-thuc-luong-va-do-dac",
     "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập hệ thức lượng và ứng dụng đo đạc",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 96–99, hướng dẫn 109–114. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon": "Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 96–99, hướng dẫn 109–114. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -24433,7 +24436,8 @@
     "slug": "toan-9-phieu-goc-trong-goc-ngoai-va-cung-chua-goc",
     "tieu_de": "Phiếu ôn tập Toán 9 · Góc trong, góc ngoài đường tròn và cung chứa góc",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 80–82, hướng dẫn 102–105. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon": "Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 80–82, hướng dẫn 102–105. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -24605,7 +24609,8 @@
     "slug": "toan-9-phieu-tu-giac-noi-tiep-va-da-giac-deu",
     "tieu_de": "Phiếu ôn tập Toán 9 · Tứ giác nội tiếp và đa giác đều",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 83–85, hướng dẫn 105–108. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon": "Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 83–85, hướng dẫn 105–108. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -24780,7 +24785,8 @@
     "slug": "toan-9-phieu-xac-dinh-duong-tron-va-tinh-chat-doi-xung",
     "tieu_de": "Phiếu ôn tập Toán 9 · Xác định đường tròn và tính chất đối xứng",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 115–118, hướng dẫn 136–138. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon": "Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 115–118, hướng dẫn 136–138. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -24955,7 +24961,8 @@
     "slug": "toan-9-phieu-day-cung-va-khoang-cach-tu-tam",
     "tieu_de": "Phiếu ôn tập Toán 9 · Dây cung và khoảng cách từ tâm",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 119–120, hướng dẫn 138–141. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon": "Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 119–120, hướng dẫn 138–141. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -25122,7 +25129,8 @@
     "slug": "toan-9-phieu-do-dai-cung-va-dien-tich-hinh-quat",
     "tieu_de": "Phiếu ôn tập Toán 9 · Độ dài cung và diện tích hình quạt",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 86–88, hướng dẫn 109–111. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon": "Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 86–88, hướng dẫn 109–111. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -25286,7 +25294,8 @@
     "slug": "toan-9-phieu-tiep-tuyen-noi-tiep-va-bang-tiep",
     "tieu_de": "Phiếu ôn tập Toán 9 · Tiếp tuyến, đường tròn nội tiếp và bàng tiếp",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 123–125, hướng dẫn 141–145. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon": "Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 123–125, hướng dẫn 141–145. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -25440,7 +25449,8 @@
     "slug": "toan-9-phieu-on-tap-goc-va-dien-tich-duong-tron",
     "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập góc và diện tích liên quan đến đường tròn",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 89–92, hướng dẫn 111–114. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon": "Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 89–92, hướng dẫn 111–114. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -25615,7 +25625,8 @@
     "slug": "toan-9-phieu-vi-tri-tuong-doi-hai-duong-tron",
     "tieu_de": "Phiếu ôn tập Toán 9 · Vị trí tương đối của hai đường tròn",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 127–129, hướng dẫn 146–149. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon": "Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 127–129, hướng dẫn 146–149. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -25777,7 +25788,8 @@
     "slug": "toan-9-phieu-hinh-tru-hinh-non-va-hinh-cau",
     "tieu_de": "Phiếu ôn tập Toán 9 · Hình trụ, hình nón và hình cầu",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 116–122. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon": "Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 116–122. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -26019,7 +26031,8 @@
     "slug": "toan-9-phieu-on-chuong-duong-tron",
     "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập chương Đường tròn",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
-    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 133–135 và 150–154. Đã đối chiếu bản in và lời giải. Một số câu được chuyển dạng.",
+    "nguon": "Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 133–135 và 150–154. Đã đối chiếu bản in và lời giải. Một số câu được chuyển dạng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "2",

@@ -56,7 +56,6 @@
   }
   function newPage(host, kind) {
     var p = el('div', kind === 'test' ? 'lp-page lp-exam' : 'lp-page', '<div class="lp-body"></div><div class="lp-foot"></div>');
-    if (host.classList.contains('lp-has-footer')) p.classList.add('lp-has-footer');
     host.appendChild(p); return p;
   }
   function over(body) { return body.scrollHeight > body.clientHeight + 1; }
@@ -74,7 +73,6 @@
     var host = el('div', 'lp-host'); host.setAttribute('aria-hidden', 'true'); d.body.appendChild(host);
     var documentTools = window.lmDocument;
     var info = settings.footer && documentTools.footerInfo({ credit: options.credit, url: options.url, language: language });
-    host.classList.toggle('lp-has-footer', Boolean(info));
     var col = newPage(host, kind), stage = col.firstChild;
     col.style.height = 'auto'; stage.style.height = 'auto';             // a staging column as wide as a page: draw the maths, load the fonts
     var nodes = docs.map(function (doc) {

@@ -109,19 +109,26 @@ def builder(br, lang):
     check(nk >= 1 and key_headings == [f'{key_label} {c}' for c in codes], 'builder: answer key matches the generated codes')
     word = download(page, '#tq-out [data-lp="word"][data-w="all"]')
     with ZipFile(word) as docx:
+        layout = ET.fromstring(docx.read('word/document.xml')).findall('.//{*}pgMar')
         footers = [
             ''.join(ET.fromstring(docx.read(name)).itertext())
             for name in docx.namelist() if re.fullmatch(r'word/footer[0-9]+\.xml', name)
         ]
     word_codes = [match.group(1) for footer in footers if (match := re.search(rf'{v} (1[0-9]{{3}})', footer))]
     check(word_codes == codes, 'builder: Word footers match the preview')
+    link_label = {'vi': 'Mở trên Lemonmath', 'en': 'Open on Lemonmath'}[lang]
+    check(all(link_label in footer for footer in footers), 'builder: Word footers use the short link label')
     footer_toggle = page.locator('#tq-out [data-doc-footer]')
     footer_toggle.uncheck()
     enabled(page, '#tq-out')
     check(page.locator('#tq-out .lm-doc-footer').count() == 0, 'builder: switching off the footer updates the preview')
+    check(page.locator('#tq-out .lp-page').count() == n, 'builder: switching off the footer preserves pagination')
     word = download(page, '#tq-out [data-lp="word"][data-w="all"]')
     with ZipFile(word) as docx:
         check(not any(name.startswith('word/footer') for name in docx.namelist()), 'builder: Word has no footer when switched off')
+        unbranded_layout = ET.fromstring(docx.read('word/document.xml')).findall('.//{*}pgMar')
+        check([node.attrib for node in layout] == [node.attrib for node in unbranded_layout],
+              'builder: Word uses the same margins with and without the footer')
     footer_toggle.check()
     enabled(page, '#tq-out')
     n = page.locator('#tq-out .lp-page').count()

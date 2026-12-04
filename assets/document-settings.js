@@ -252,14 +252,25 @@
     const vietnamese = language === 'vi';
     const canonical = new URL(url || document.querySelector('link[rel="canonical"]')?.href || location.pathname, 'https://lemonmath.com');
     const link = canonical.origin === 'https://lemonmath.com' ? canonical.origin + canonical.pathname : 'https://lemonmath.com/';
-    const address = link.replace(/^https:\/\//, '');
     return {
       url: link, logo, language,
-      label: address.length <= 46 ? address : vietnamese ? 'Mở trên Lemonmath' : 'Open on Lemonmath',
+      label: vietnamese ? 'Mở trên Lemonmath' : 'Open on Lemonmath',
       prompt: vietnamese ? 'Tải tài liệu, đáp án, lời giải: ' : 'Resources, answers and solutions: ',
-      note: credit.trim() ? `${vietnamese ? 'Nguồn' : 'Source'}: ${credit.trim()}` :
+      note: credit.trim() ? fitFooterNote(`${vietnamese ? 'Nguồn' : 'Source'}: ${credit.trim()}`, 132) :
         vietnamese ? 'Học với lòng hăng say và niềm phấn khởi' : 'Learn maths with curiosity and enthusiasm'
     };
+  }
+
+  function fitFooterNote(text, width) {
+    const ctx = document.createElement('canvas').getContext('2d');
+    ctx.font = '8pt Arial';
+    const maxWidth = width * 96 / 25.4;
+    if (ctx.measureText(text).width <= maxWidth) return text;
+    const date = text.match(/(?:\s*[,·]\s*)?(?:(?:năm(?: học)?|school year)\s+)?\(?\b\d{4}(?:\s*[-–]\s*\d{4})?\)?$/iu)?.[0] || '';
+    const words = text.slice(0, text.length - date.length).trim().split(/\s+/);
+    const tail = '…' + (date ? ` ${date.replace(/^[\s,·]+/, '')}` : '');
+    while (words.length && ctx.measureText(words.join(' ') + tail).width > maxWidth) words.pop();
+    return words.join(' ') + tail;
   }
 
   function footerQr(url) {
@@ -272,16 +283,17 @@
     return qrCache.get(url);
   }
 
-  function footerElement(info, index, count, code) {
+  function footerElement(info, index, count, code, width = 188) {
     const foot = document.createElement('div');
     foot.className = 'lm-doc-footer';
     foot.innerHTML = '<img class="lm-doc-footer-logo" alt=""><div class="lm-doc-footer-copy"><div class="lm-doc-footer-main"><strong>lemonmath.com</strong><span></span><a></a></div><div class="lm-doc-footer-note"></div></div><div class="lm-doc-footer-page"></div><a class="lm-doc-footer-qr"><img alt="QR Lemonmath"></a>';
     const logoImage = foot.querySelector('img');
-    foot.querySelector('span').textContent = ' · ' + info.prompt;
+    if (width < 150) foot.classList.add('lm-doc-footer-narrow');
+    foot.querySelector('span').textContent = width < 150 ? ' · ' : ' · ' + info.prompt;
     const [link, qr] = foot.querySelectorAll('a');
     link.href = qr.href = info.url;
     link.textContent = info.label;
-    foot.querySelector('.lm-doc-footer-note').textContent = info.note;
+    foot.querySelector('.lm-doc-footer-note').textContent = width < 150 ? fitFooterNote(info.note, width - 49) : info.note;
     if (index) {
       const page = foot.querySelector('.lm-doc-footer-page');
       page.textContent = pageLabel(index, count, '', info.language);
@@ -305,24 +317,11 @@
     const mark = (await markSvg).replace('<svg ', '<svg x="0" y="3.5" width="9" height="9" ');
     const qr = foot.querySelector('.lm-doc-footer-qr img')?.src;
     const xml = (text) => text.replace(/[<&>]/g, (character) => ({ '<': '&lt;', '&': '&amp;', '>': '&gt;' })[character]);
-    const ctx = document.createElement('canvas').getContext('2d');
-    const lines = [];
-    let line = '';
-    ctx.font = '8pt Arial';
-    for (const word of info.note.split(/\s+/)) {
-      const next = line ? `${line} ${word}` : word;
-      if (line && ctx.measureText(next).width > 133 * 96 / 25.4) {
-        lines.push(line);
-        line = word;
-      } else line = next;
-    }
-    lines.push(line);
-    const lineGap = Math.min(3.3, 7.5 / Math.max(1, lines.length - 1));
-    const note = lines.map((text, index) => `<text x="11" y="${8.3 + index * lineGap}">${xml(text)}</text>`).join('');
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="16mm" viewBox="0 0 188 16">
       <path d="M0 .1H188" stroke="#ccc" stroke-width=".2"/>${mark}
       <g fill="#555" font-family="Arial, sans-serif" font-size="2.82">
-        <text x="11" y="4.8"><tspan fill="#202124" font-size="3.53" font-weight="bold">lemonmath.com</tspan><tspan> · ${xml(info.prompt)}</tspan><tspan fill="#125631" font-weight="bold">${xml(info.label)}</tspan></text>${note}
+        <text x="11" y="4.8"><tspan fill="#202124" font-size="3.53" font-weight="bold">lemonmath.com</tspan><tspan> · ${xml(info.prompt)}</tspan><tspan fill="#125631" font-weight="bold">${xml(info.label)}</tspan></text>
+        <text x="11" y="8.3">${xml(info.note)}</text>
       </g>${qr ? `<image x="173" y=".5" width="15" height="15" href="${qr}"/>` : ''}</svg>`;
     const asset = `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
     const style = document.createElement('style');
@@ -362,7 +361,7 @@
 
   async function footerPicture(info, width = 188, index, count) {
     const { shot } = await pdfLibraries();
-    const { foot, ready } = footerElement(info, index, count);
+    const { foot, ready } = footerElement(info, index, count, '', width);
     const stage = document.createElement('div');
     stage.className = 'lm-doc-footer-stage';
     stage.setAttribute('aria-hidden', 'true');
@@ -404,7 +403,7 @@
     }
   }
 
-  async function frameFooters(frameDocument, pages, info) {
+  async function frameFooters(frameDocument, pages, info, width) {
     if (!info) return;
     const style = frameDocument.createElement('link');
     style.rel = 'stylesheet';
@@ -412,7 +411,7 @@
     const stylesReady = new Promise((resolve) => { style.onload = style.onerror = resolve; });
     frameDocument.head.append(style);
     const loaded = Array.from(pages, (page, index) => {
-      const { foot, ready } = footerElement(info, index + 1, pages.length);
+      const { foot, ready } = footerElement(info, index + 1, pages.length, '', width);
       foot.classList.add('lm-doc-frame-footer');
       page.append(foot);
       return ready;

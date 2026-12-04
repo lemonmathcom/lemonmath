@@ -362,7 +362,7 @@ function paperUI(root, GP) {
     }
     $('gp-pdf').onclick = async function () {
       var info = documentTools.settings().footer && documentTools.footerInfo();
-      var paper = info ? GP.layout(o, { footer: true }) : doc;
+      var paper = GP.layout(o, { footer: true });
       var footer;
       if (info) {
         try {
@@ -391,7 +391,7 @@ function paperUI(root, GP) {
     };
     $('gp-print').onclick = async function () {   // print only the paper, at its real size, from a hidden frame
       var info = documentTools.settings().footer && documentTools.footerInfo();
-      var paper = info ? GP.layout(o, { footer: true }) : doc;
+      var paper = GP.layout(o, { footer: true });
       var f = d.createElement('iframe');
       f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
       d.body.appendChild(f);
@@ -399,7 +399,7 @@ function paperUI(root, GP) {
       fd.open();
       fd.write('<!doctype html><html><head><meta charset="utf-8"><title>' + esc(o.title || S.kinds[GP.KINDS.indexOf(o.kind)]) + '</title><style>@page{size:' + paper.w + 'mm ' + paper.h + 'mm;margin:0}html,body{margin:0;padding:0}body{position:relative}svg{display:block;width:' + paper.w + 'mm;height:' + paper.h + 'mm}body>.lm-doc-frame-footer{left:11mm;right:11mm;bottom:5mm}</style></head><body>' + GP.svg(paper) + '</body></html>');
       fd.close();
-      await documentTools.frameFooters(fd, [fd.body], info);
+      await documentTools.frameFooters(fd, [fd.body], info, paper.w - 22);
       setTimeout(function () { try { w.focus(); w.print(); } catch (e) { root.print(); } setTimeout(function () { f.remove(); }, 60000); }, 250);
     };
     draw(false);

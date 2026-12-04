@@ -1,7 +1,7 @@
 import { zipSync } from './vendor/fflate/browser.js';
 
 const mmPerPixel = 25.4 / 96;
-const margin = { top: 10, side: 11 };
+const margin = { top: 10, side: 11, bottom: 21 };
 const contentWidth = 210 - 2 * margin.side;
 
 async function prepareSheet(sheet, styleMath, imageProxy, imageBlobs, signal) {
@@ -129,7 +129,7 @@ async function fillPages(page, blocks, flush, overflows) {
 }
 
 async function renderWorksheetPdfs({ sheet, qr, mode, title, styleMath, layoutWorksheet, signal, imageProxy, onStage, footer }) {
-  const contentHeight = 297 - margin.top - (footer ? 21 : 13);
+  const contentHeight = 297 - margin.top - margin.bottom;
   const overflows = (page) => renderedHeight(page) * mmPerPixel > contentHeight;
   const { PDF, shot } = await window.lmDocument.pdfLibraries();
   signal.throwIfAborted();

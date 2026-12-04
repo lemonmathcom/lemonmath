@@ -367,7 +367,7 @@ function vtUI(root, V) {
       var f = d.createElement('iframe'); f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
       d.body.appendChild(f);
       var w = f.contentWindow; w.document.open();
-      w.document.write('<!doctype html><html><head><meta charset="utf-8"><title>' + esc(S.file) + '</title><style>@page{size:A4;margin:20mm}body{margin:0;position:relative;min-height:256mm}svg{max-width:100%;height:auto;max-height:' + (info ? '238mm' : '256mm') + '}</style></head><body>' + svgOf(doc) + '</body></html>');
+      w.document.write('<!doctype html><html><head><meta charset="utf-8"><title>' + esc(S.file) + '</title><style>@page{size:A4;margin:20mm}body{margin:0;position:relative;min-height:256mm}svg{max-width:100%;height:auto;max-height:238mm}</style></head><body>' + svgOf(doc) + '</body></html>');
       w.document.close();
       await documentTools.frameFooters(w.document, [w.document.body], info);
       setTimeout(function () { try { w.focus(); w.print(); } catch (e) { root.print(); } setTimeout(function () { f.remove(); }, 60000); }, 250);
