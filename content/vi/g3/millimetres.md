@@ -21,6 +21,8 @@ Một chiếc bút chì dài $120$ mm, còn một cái tẩy dài $35$ mm. Bút 
 
 Em nhìn vào chiếc thước kẻ. Giữa hai vạch số liền nhau có $1$ xăng-ti-mét (cm). Mỗi xăng-ti-mét lại được chia thành $10$ khoảng nhỏ bằng nhau, và mỗi khoảng nhỏ đó dài $1$ **mi-li-mét**, viết tắt là mm.
 
+![Thước từ 0 đến 2 cm, mỗi xăng-ti-mét chia thành 10 phần bằng nhau. Hai ngoặc chỉ độ dài 1 mm và 1 cm.](/assets/img/lesson-figures/millimetre-ruler.svg)
+
 Vậy $1\ \text{cm}=10\ \text{mm}$. Em đã biết $1\ \text{m}=100\ \text{cm}$, nên
 $$1\ \text{m}=100\times 10\ \text{mm}=1000\ \text{mm}.$$
 Mi-li-mét rất nhỏ, nên em dùng nó để đo những vật rất ngắn.

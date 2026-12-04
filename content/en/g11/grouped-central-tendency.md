@@ -17,6 +17,8 @@ In the previous lesson, $40$ students in grade 11 were asked how long their jour
 |---|---|---|---|---|---|
 | Students | $6$ | $14$ | $12$ | $6$ | $2$ |
 
+![A histogram of journey times. Five classes from 0 to 50 minutes have frequencies 6, 14, 12, 6 and 2. The bar for 10 to under 20 minutes is highlighted.](/assets/img/lesson-figures/grouped-commute.svg)
+
 Suppose the $40$ raw values have been lost and only this table is left. How long does the journey take on average? What time do half of the students not exceed? What time is the most common? In grade 10 we answered such questions with the mean, median, quartiles and mode. This lesson shows how to estimate them when only grouped data are available.
 
 ## The mean

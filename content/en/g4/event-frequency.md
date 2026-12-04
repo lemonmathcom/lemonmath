@@ -29,6 +29,8 @@ We collect the results in a tally chart:
 | Heads | $\mid\mid\mid\mid\mid\ \mid$ | $6$ |
 | Tails | $\mid\mid\mid\mid$ | $4$ |
 
+![Heads has one group of 5 tally marks and 1 extra mark. Tails has 4 vertical marks.](/assets/img/lesson-figures/coin-tally.svg)
+
 One more thing to do: check. Add the two numbers, $6+4=10$, which is exactly the number of tosses. So nothing was missed and nothing was counted twice.
 
 :::definition How many times an event happens

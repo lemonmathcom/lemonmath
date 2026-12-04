@@ -100,6 +100,10 @@ Muốn cộng hai số có ba chữ số mà có nhớ:
 
 Vì sao nhớ $1$? Vì $10$ đơn vị làm thành $1$ chục, $10$ chục làm thành $1$ trăm. Mỗi hàng chỉ giữ các chữ số từ $0$ đến $9$, như $10$ viên kẹo phải xếp vào $1$ túi.
 
+Chẳng hạn, khi cộng $8+7$ đơn vị, em gom $10$ đơn vị thành một chục và còn $5$ đơn vị.
+
+![8 chấm xanh và 7 chấm vàng được gộp thành một nhóm 10 chấm và 5 chấm lẻ.](/assets/img/lesson-figures/regroup-addition.svg)
+
 ### Ví dụ
 
 Ta bắt đầu với phép cộng chỉ có nhớ ở hàng chục.

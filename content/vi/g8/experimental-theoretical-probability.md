@@ -26,6 +26,8 @@ Giả sử một bạn tung một đồng xu cân đối nhiều lần và ghi l
 
 Khi số lần tung ít, tỉ lệ dao động khá nhiều ($0{,}7$ sau $10$ lần). Khi số lần tung tăng lên, tỉ lệ dần ổn định quanh $0{,}5$, đúng là xác suất lí thuyết $\dfrac12$ của mặt ngửa. Đây là mối liên hệ ta sẽ gọi tên chính xác.
 
+![Tỉ lệ mặt ngửa qua 10, 50, 100, 500 và 1 000 lần tung lần lượt là 70%, 56%, 47%, 50,8% và 49,7%. Nét đứt đánh dấu 50%.](/assets/img/lesson-figures/coin-trial-frequency.svg)
+
 ## Xác suất thực nghiệm
 
 :::definition Xác suất thực nghiệm

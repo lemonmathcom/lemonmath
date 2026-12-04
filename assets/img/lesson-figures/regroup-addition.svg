@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220">
+ <rect width="640" height="220" fill="#FAF8F5" rx="12"/>
+ <circle cx="42" cy="70" r="11" fill="#2563EB"/>
+ <circle cx="72" cy="70" r="11" fill="#2563EB"/>
+ <circle cx="102" cy="70" r="11" fill="#2563EB"/>
+ <circle cx="132" cy="70" r="11" fill="#2563EB"/>
+ <circle cx="162" cy="70" r="11" fill="#2563EB"/>
+ <circle cx="192" cy="70" r="11" fill="#2563EB"/>
+ <circle cx="222" cy="70" r="11" fill="#2563EB"/>
+ <circle cx="252" cy="70" r="11" fill="#2563EB"/>
+ <circle cx="42" cy="115" r="11" fill="#F59E0B"/>
+ <circle cx="72" cy="115" r="11" fill="#F59E0B"/>
+ <circle cx="102" cy="115" r="11" fill="#F59E0B"/>
+ <circle cx="132" cy="115" r="11" fill="#F59E0B"/>
+ <circle cx="162" cy="115" r="11" fill="#F59E0B"/>
+ <circle cx="192" cy="115" r="11" fill="#F59E0B"/>
+ <circle cx="222" cy="115" r="11" fill="#F59E0B"/>
+ <text x="150" y="185" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1E293B">8 + 7</text>
+ <line x1="285" y1="92" x2="325" y2="92" stroke="#3730A3" stroke-width="3.5"/>
+ <polygon points="325,84 341,92 325,100" fill="#3730A3"/>
+ <rect x="360" y="45" width="175" height="70" fill="#FFFFFF" stroke="#3730A3" stroke-width="2.5"/>
+ <line x1="395" y1="45" x2="395" y2="115" stroke="#3730A3" stroke-width="1.5"/>
+ <line x1="430" y1="45" x2="430" y2="115" stroke="#3730A3" stroke-width="1.5"/>
+ <line x1="465" y1="45" x2="465" y2="115" stroke="#3730A3" stroke-width="1.5"/>
+ <line x1="500" y1="45" x2="500" y2="115" stroke="#3730A3" stroke-width="1.5"/>
+ <line x1="360" y1="80" x2="535" y2="80" stroke="#3730A3" stroke-width="1.5"/>
+ <circle cx="377.5" cy="62.5" r="11" fill="#2563EB"/>
+ <circle cx="412.5" cy="62.5" r="11" fill="#2563EB"/>
+ <circle cx="447.5" cy="62.5" r="11" fill="#2563EB"/>
+ <circle cx="482.5" cy="62.5" r="11" fill="#2563EB"/>
+ <circle cx="517.5" cy="62.5" r="11" fill="#2563EB"/>
+ <circle cx="377.5" cy="97.5" r="11" fill="#2563EB"/>
+ <circle cx="412.5" cy="97.5" r="11" fill="#2563EB"/>
+ <circle cx="447.5" cy="97.5" r="11" fill="#2563EB"/>
+ <circle cx="482.5" cy="97.5" r="11" fill="#F59E0B"/>
+ <circle cx="517.5" cy="97.5" r="11" fill="#F59E0B"/>
+ <circle cx="377.5" cy="137" r="11" fill="#F59E0B"/>
+ <circle cx="412.5" cy="137" r="11" fill="#F59E0B"/>
+ <circle cx="447.5" cy="137" r="11" fill="#F59E0B"/>
+ <circle cx="482.5" cy="137" r="11" fill="#F59E0B"/>
+ <circle cx="517.5" cy="137" r="11" fill="#F59E0B"/>
+ <text x="448" y="185" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1E293B">10 + 5</text>
+</svg>

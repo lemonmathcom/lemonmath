@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
+ <rect width="640" height="320" fill="#FAF8F5" rx="12"/>
+ <line x1="320" y1="125" x2="170" y2="205" stroke="#3730A3" stroke-width="3.5"/>
+ <line x1="320" y1="125" x2="470" y2="205" stroke="#3730A3" stroke-width="3.5"/>
+ <rect x="170" y="25" width="300" height="100" rx="14" fill="#FFFFFF" stroke="#3730A3" stroke-width="3"/>
+ <text x="215" y="75" fill="#3730A3" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central">5</text>
+ <line x1="250" y1="40" x2="250" y2="110" stroke="#CBD5E1" stroke-width="2"/>
+ <circle cx="285" cy="75" r="14" fill="#2563EB"/>
+ <circle cx="325" cy="75" r="14" fill="#2563EB"/>
+ <circle cx="365" cy="75" r="14" fill="#F59E0B"/>
+ <circle cx="405" cy="75" r="14" fill="#F59E0B"/>
+ <circle cx="445" cy="75" r="14" fill="#F59E0B"/>
+ <rect x="60" y="205" width="220" height="90" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+ <text x="105" y="250" fill="#2563EB" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central">2</text>
+ <line x1="140" y1="220" x2="140" y2="280" stroke="#CBD5E1" stroke-width="2"/>
+ <circle cx="180" cy="250" r="14" fill="#2563EB"/>
+ <circle cx="225" cy="250" r="14" fill="#2563EB"/>
+ <rect x="340" y="205" width="240" height="90" rx="14" fill="#FFFFFF" stroke="#EA580C" stroke-width="3"/>
+ <text x="385" y="250" fill="#9A3412" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central">3</text>
+ <line x1="420" y1="220" x2="420" y2="280" stroke="#CBD5E1" stroke-width="2"/>
+ <circle cx="455" cy="250" r="14" fill="#F59E0B"/>
+ <circle cx="498" cy="250" r="14" fill="#F59E0B"/>
+ <circle cx="541" cy="250" r="14" fill="#F59E0B"/>
+</svg>

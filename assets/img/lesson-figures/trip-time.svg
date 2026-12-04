@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260">
+ <rect width="640" height="260" fill="#FAF8F5" rx="12"/>
+ <line x1="95" y1="78" x2="545" y2="78" stroke="#3730A3" stroke-width="5"/>
+ <circle cx="95" cy="78" r="16" fill="#2563EB"/>
+ <text x="95" y="78" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF">A</text>
+ <text x="95" y="114" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1E293B">06:30</text>
+ <circle cx="545" cy="78" r="16" fill="#C2410C"/>
+ <text x="545" y="78" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF">B</text>
+ <text x="545" y="114" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1E293B">10:15</text>
+ <text x="320" y="34" fill="#3730A3" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central">168 km • 48 km/h</text>
+ <rect x="65" y="155" width="240" height="75" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+ <polygon points="92,182 114,192.5 92,203" fill="#2563EB"/>
+ <text x="200" y="192.5" fill="#2563EB" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central">3 h 30 min</text>
+ <rect x="335" y="155" width="240" height="75" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+ <rect x="368" y="180" width="7" height="25" rx="2" fill="#EA580C"/>
+ <rect x="381" y="180" width="7" height="25" rx="2" fill="#EA580C"/>
+ <text x="475" y="192.5" fill="#9A3412" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central">15 min</text>
+</svg>

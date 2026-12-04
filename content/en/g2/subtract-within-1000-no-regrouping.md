@@ -95,6 +95,8 @@ To subtract two three-digit numbers when regrouping is needed:
 
 Why can we exchange? Because $1$ ten is $10$ ones and $1$ hundred is $10$ tens. The total does not change; only the way we count it does, like swapping one large note for several small ones.
 
+![One rod of 10 joined squares is exchanged for 10 separate squares.](/assets/img/lesson-figures/regroup-subtraction.svg)
+
 ### Examples
 
 We start with a subtraction that exchanges from the hundreds.

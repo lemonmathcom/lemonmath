@@ -21,6 +21,8 @@ To answer, you need two new units: the millimetre to measure very short things, 
 
 Look at a ruler. Between two neighbouring numbers there is $1$ centimetre (cm). Each centimetre is divided into $10$ equal small spaces, and each small space is $1$ **millimetre** long, written mm.
 
+![A ruler from 0 to 2 cm has 10 equal spaces per centimetre. Brackets mark lengths of 1 mm and 1 cm.](/assets/img/lesson-figures/millimetre-ruler.svg)
+
 So $1\ \text{cm}=10\ \text{mm}$. You already know that $1\ \text{m}=100\ \text{cm}$, so
 $$1\ \text{m}=100\times 10\ \text{mm}=1000\ \text{mm}.$$
 A millimetre is very small, so we use it to measure very short things.

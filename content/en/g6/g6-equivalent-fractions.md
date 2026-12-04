@@ -33,6 +33,8 @@ Two things are **not** fractions. One is $\dfrac{3}{0}$, because the denominator
 
 In primary school you learnt that $\dfrac12=\dfrac24$: half a cake is also two quarters of a cake. Notice something about those four numbers: $1\cdot4=2\cdot2$. Try another pair, $\dfrac23=\dfrac{10}{15}$: we have $2\cdot15=3\cdot10$. Each time, the "cross" products are equal.
 
+![Two equal bars show one of two parts shaded and two of four parts shaded. The shaded lengths are equal.](/assets/img/lesson-figures/equivalent-fractions.svg)
+
 We take exactly this as the test for equal fractions, even when numerators and denominators are negative.
 
 :::definition Equal fractions

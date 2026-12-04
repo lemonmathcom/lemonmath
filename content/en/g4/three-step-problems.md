@@ -33,6 +33,8 @@ Now do the three steps:
 
 So the shop assistant gives her $54\,000$ dong in change.
 
+![Three steps show the cost of 3 boxes of biscuits, the total including water, and the change.](/assets/img/lesson-figures/three-step-change.svg)
+
 ### The steps to follow
 
 :::theorem Solving a three-step word problem

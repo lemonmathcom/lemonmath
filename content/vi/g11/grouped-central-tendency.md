@@ -17,6 +17,8 @@ minutes: 25
 |---|---|---|---|---|---|
 | Số bạn | $6$ | $14$ | $12$ | $6$ | $2$ |
 
+![Biểu đồ tần số thời gian đi học. Năm lớp từ 0 đến 50 phút có tần số 6, 14, 12, 6, 2. Cột 10 đến dưới 20 phút được tô nổi bật.](/assets/img/lesson-figures/grouped-commute.svg)
+
 Giả sử $40$ số liệu gốc đã mất, chỉ còn bảng này. Trung bình các bạn đi bao lâu? Thời gian nào mà một nửa số bạn không vượt quá? Thời gian nào là phổ biến nhất? Ở lớp 10 ta trả lời các câu hỏi này bằng số trung bình, trung vị, tứ phân vị và mốt. Bài này cho cách ước lượng chúng khi chỉ có số liệu ghép nhóm.
 
 ## Số trung bình

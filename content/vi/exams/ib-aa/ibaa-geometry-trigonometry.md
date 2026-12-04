@@ -23,6 +23,8 @@ Một hình nón có bán kính đáy $6$ cm và đường sinh $10$ cm. Tính t
 (a) thể tích; [3 marks]
 (b) diện tích xung quanh. [2 marks]
 
+![Tam giác trong hình nón có góc vuông tại tâm đáy, bán kính 6 cm, đường sinh 10 cm và đường cao h.](/assets/img/lesson-figures/cone-right-triangle.svg)
+
 **Lời giải.** (a) Chiều cao là $\sqrt{10^2-6^2}=8$ cm, nên $V=\dfrac13\pi(6^2)(8)=96\pi$ cm³.
 
 (b) $\pi rl=\pi(6)(10)=60\pi$ cm².

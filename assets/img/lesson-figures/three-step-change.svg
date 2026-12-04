@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270">
+ <rect width="640" height="270" fill="#FAF8F5" rx="12"/>
+ <rect x="40" y="26" width="560" height="62" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+ <circle cx="76" cy="57" r="18" fill="#2563EB"/>
+ <text x="76" y="57" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF">1</text>
+ <text x="235" y="57" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1E293B">3 × 28 000</text>
+ <text x="385" y="57" fill="#2563EB" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central">→</text>
+ <rect x="425" y="36" width="155" height="42" rx="8" fill="#DBEAFE"/>
+ <text x="502" y="57" fill="#2563EB" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central">84 000</text>
+ <rect x="40" y="104" width="560" height="62" rx="12" fill="#FFFFFF" stroke="#3730A3" stroke-width="2.5"/>
+ <circle cx="76" cy="135" r="18" fill="#3730A3"/>
+ <text x="76" y="135" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF">2</text>
+ <text x="235" y="135" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1E293B">84 000 + 12 000</text>
+ <text x="385" y="135" fill="#3730A3" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central">→</text>
+ <rect x="425" y="114" width="155" height="42" rx="8" fill="#E0E7FF"/>
+ <text x="502" y="135" fill="#3730A3" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central">96 000</text>
+ <rect x="40" y="182" width="560" height="62" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5"/>
+ <circle cx="76" cy="213" r="18" fill="#C2410C"/>
+ <text x="76" y="213" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF">3</text>
+ <text x="235" y="213" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1E293B">150 000 − 96 000</text>
+ <text x="385" y="213" fill="#9A3412" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central">→</text>
+ <rect x="425" y="192" width="155" height="42" rx="8" fill="#FFEDD5"/>
+ <text x="502" y="213" fill="#9A3412" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central">54 000</text>
+</svg>

@@ -100,6 +100,10 @@ To add two three-digit numbers when regrouping is needed:
 
 Why regroup $1$? Because $10$ ones make $1$ ten and $10$ tens make $1$ hundred. Each column holds only the digits $0$ to $9$, as $10$ sweets must be packed into $1$ bag.
 
+For example, when adding $8+7$ ones, regroup $10$ ones as one ten, with $5$ ones left.
+
+![8 blue dots and 7 yellow dots are regrouped into a set of 10 and 5 loose dots.](/assets/img/lesson-figures/regroup-addition.svg)
+
 ### Examples
 
 We start with a sum that regroups only in the tens column.

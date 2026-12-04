@@ -25,6 +25,8 @@ Let $u_n$ be the amount put into the piggy bank in month $n$ (in thousands of do
 |---|---|---|---|---|---|---|
 | $u_n$ | $20$ | $25$ | $30$ | $35$ | $40$ | $45$ |
 
+![Six separate points show monthly amounts of 20, 25, 30, 35, 40 and 45 thousand dong.](/assets/img/lesson-figures/sequence-points.svg)
+
 Each positive integer $n$ gives exactly one value $u_n$, just as each value $x$ gives exactly one value $f(x)$ of a function. The difference is that the variable $n$ takes only the values $1, 2, 3, \dots$ and not every real number.
 
 :::definition Sequence

@@ -95,6 +95,8 @@ Muốn trừ hai số có ba chữ số mà có nhớ:
 
 Vì sao đổi được? Vì $1$ chục bằng $10$ đơn vị, và $1$ trăm bằng $10$ chục. Số tất cả không đổi, chỉ đổi cách đếm, giống như đổi một tờ tiền lớn thành nhiều tờ tiền nhỏ.
 
+![Một thanh gồm 10 ô liền nhau được đổi thành 10 ô vuông rời.](/assets/img/lesson-figures/regroup-subtraction.svg)
+
 ### Ví dụ
 
 Ta bắt đầu với phép trừ phải đổi ở hàng chục.

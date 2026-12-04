@@ -13,6 +13,8 @@ minutes: 25
 
 Suppose your class holds a prize draw: a closed box holds $20$ identical slips, of which $4$ say "Prize". You close your eyes and take out one slip. You might win and you might not, and nobody can predict the result.
 
+![Twenty slips are arranged in four rows of five. Four are marked with stars.](/assets/img/lesson-figures/raffle-outcomes.svg)
+
 Even so, we feel that the chance of winning is "not very large". How large is it? In mathematics, the chance that an event happens is measured by a number called its probability. This lesson teaches you to calculate that number.
 
 ## Let's explore

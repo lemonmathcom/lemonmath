@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220">
+ <rect width="640" height="220" fill="#FAF8F5" rx="12"/>
+ <rect x="70.0" y="36" width="220.0" height="56" fill="#2563EB" stroke="#1E293B" stroke-width="2.5"/>
+ <rect x="290.0" y="36" width="220.0" height="56" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+ <text x="565" y="48" fill="#2563EB" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central">1</text>
+ <line x1="545" y1="64" x2="585" y2="64" stroke="#1E293B" stroke-width="2.8"/>
+ <text x="565" y="81" fill="#2563EB" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central">2</text>
+ <rect x="70.0" y="132" width="110.0" height="56" fill="#EA580C" stroke="#1E293B" stroke-width="2.5"/>
+ <rect x="180.0" y="132" width="110.0" height="56" fill="#EA580C" stroke="#1E293B" stroke-width="2.5"/>
+ <rect x="290.0" y="132" width="110.0" height="56" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+ <rect x="400.0" y="132" width="110.0" height="56" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+ <text x="565" y="144" fill="#9A3412" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central">2</text>
+ <line x1="545" y1="160" x2="585" y2="160" stroke="#1E293B" stroke-width="2.8"/>
+ <text x="565" y="177" fill="#9A3412" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central">4</text>
+</svg>

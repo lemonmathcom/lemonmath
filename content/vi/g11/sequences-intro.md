@@ -25,6 +25,8 @@ Gọi số tiền bỏ ống heo ở tháng thứ $n$ là $u_n$ (đơn vị: ngh
 |---|---|---|---|---|---|---|
 | $u_n$ | $20$ | $25$ | $30$ | $35$ | $40$ | $45$ |
 
+![Sáu điểm rời biểu diễn số tiền từng tháng, lần lượt 20, 25, 30, 35, 40, 45 nghìn đồng.](/assets/img/lesson-figures/sequence-points.svg)
+
 Mỗi số nguyên dương $n$ cho đúng một giá trị $u_n$, giống như mỗi giá trị $x$ cho đúng một giá trị $f(x)$ của một hàm số. Khác ở chỗ biến $n$ chỉ nhận các giá trị $1, 2, 3, \dots$ chứ không nhận mọi số thực.
 
 :::definition Dãy số

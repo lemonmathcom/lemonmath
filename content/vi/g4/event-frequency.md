@@ -29,6 +29,8 @@ Ta gom kết quả lại thành bảng kiểm đếm:
 | Mặt ngửa | $\mid\mid\mid\mid\mid\ \mid$ | $6$ |
 | Mặt sấp | $\mid\mid\mid\mid$ | $4$ |
 
+![Mặt ngửa có một nhóm 5 vạch kiểm đếm và 1 vạch lẻ. Mặt sấp có 4 vạch dọc.](/assets/img/lesson-figures/coin-tally.svg)
+
 Còn một việc nên làm là kiểm tra lại. Cộng hai số lần với nhau, $6+4=10$, đúng bằng số lần tung. Vậy là em không đếm sót, cũng không đếm trùng.
 
 :::definition Số lần xuất hiện của một sự kiện

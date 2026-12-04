@@ -19,6 +19,8 @@ You already know addition and subtraction. But the two belong to one family. If 
 
 Look at the three numbers $2$, $3$, $5$. The number $5$ is the biggest, and it is made of two parts, $2$ and $3$.
 
+![A part–whole diagram splits 5 dots into 2 blue dots and 3 yellow dots.](/assets/img/lesson-figures/fact-family-235.svg)
+
 - Put the two parts together: $2+3=5$ and $3+2=5$.
 - Take one part from $5$: $5-2=3$ and $5-3=2$.
 

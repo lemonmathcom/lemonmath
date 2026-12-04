@@ -23,6 +23,8 @@ A cone has base radius $6$ cm and slant height $10$ cm. Find, in terms of $\pi$:
 (a) the volume; [3 marks]
 (b) the curved surface area. [2 marks]
 
+![A right triangle inside the cone has its right angle at the centre of the base, with radius 6 cm, slant height 10 cm and vertical height h.](/assets/img/lesson-figures/cone-right-triangle.svg)
+
 **Solution.** (a) The height is $\sqrt{10^2-6^2}=8$ cm, so $V=\dfrac13\pi(6^2)(8)=96\pi$ cm³.
 
 (b) $\pi rl=\pi(6)(10)=60\pi$ cm².

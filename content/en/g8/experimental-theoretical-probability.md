@@ -26,6 +26,8 @@ Suppose a student tosses a fair coin many times and records the number of heads.
 
 With few tosses the proportion varies quite a lot ($0.7$ after $10$ tosses). As the number of tosses grows, the proportion settles down around $0.5$, which is exactly the theoretical probability $\dfrac12$ of heads. This is the relationship we now name precisely.
 
+![The proportion of heads at 10, 50, 100, 500 and 1,000 tosses is 70%, 56%, 47%, 50.8% and 49.7%. A dashed line marks 50%.](/assets/img/lesson-figures/coin-trial-frequency.svg)
+
 ## Experimental probability
 
 :::definition Experimental probability

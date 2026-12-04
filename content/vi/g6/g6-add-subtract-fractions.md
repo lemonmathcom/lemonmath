@@ -33,6 +33,8 @@ $$\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}.$$
 
 Trong bình có $\dfrac{7}{12}$ lít nước cam, nhiều hơn mỗi lần rót. Kết quả này hợp lí.
 
+![Ba thanh cùng chia thành 12 phần bằng nhau. Bốn phần màu xanh và ba phần màu cam hợp thành bảy phần mười hai.](/assets/img/lesson-figures/fraction-addition.svg)
+
 :::theorem Cộng hai phân số khác mẫu
 Muốn cộng hai phân số không cùng mẫu, ta viết chúng dưới dạng hai phân số có cùng một mẫu dương rồi cộng các tử và giữ nguyên mẫu chung.
 :::

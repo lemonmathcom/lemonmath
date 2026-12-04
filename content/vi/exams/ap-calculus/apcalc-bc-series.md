@@ -22,6 +22,10 @@ Nếu cộng mãi những số ngày càng nhỏ, tổng có dừng lại ở m�
 - **Tiêu chuẩn số hạng thứ $n$:** nếu $\displaystyle\lim_{n\to\infty}a_n\ne0$ thì chuỗi phân kì. Nếu giới hạn bằng $0$ thì tiêu chuẩn này không kết luận được gì: chuỗi có thể hội tụ, cũng có thể không.
 :::
 
+Hình dưới minh họa một chuỗi hình học có công bội $dfrac12$. Tổng các phần tô tiến dần tới cả thanh.
+
+![Một thanh được tô lần lượt một nửa, một phần tư, một phần tám và một phần mười sáu. Phần còn lại để trống.](/assets/img/lesson-figures/geometric-series-halves.svg)
+
 :::example Tổng của chuỗi hình học
 Tính $\displaystyle\sum_{n=0}^\infty3\left(\frac25\right)^n$.
 

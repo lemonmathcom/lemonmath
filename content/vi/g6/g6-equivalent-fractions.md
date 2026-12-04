@@ -33,6 +33,8 @@ Có hai thứ **không** phải là phân số. Một là $\dfrac{3}{0}$, vì m�
 
 Ở tiểu học bạn đã biết $\dfrac12=\dfrac24$: nửa cái bánh cũng là hai phần tư cái bánh. Hãy để ý một điều về bốn con số ấy: $1\cdot4=2\cdot2$. Thử với cặp khác, $\dfrac23=\dfrac{10}{15}$: ta có $2\cdot15=3\cdot10$. Lần nào tích "chéo" cũng bằng nhau.
 
+![Hai thanh bằng nhau. Một thanh tô 1 trong 2 phần và thanh kia tô 2 trong 4 phần. Vùng tô có cùng độ dài.](/assets/img/lesson-figures/equivalent-fractions.svg)
+
 Ta lấy chính điều này làm cách nhận biết hai phân số bằng nhau, kể cả khi tử và mẫu là số âm.
 
 :::definition Hai phân số bằng nhau

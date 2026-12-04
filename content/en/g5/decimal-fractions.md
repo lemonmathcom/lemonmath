@@ -19,6 +19,8 @@ Are both of them right? Why did Nam choose the denominator $100$? This lesson te
 
 One metre is $100$ centimetres. So $1$ cm is $\dfrac{1}{100}$ m, and $35$ cm is $\dfrac{35}{100}$ m. In the same way, $1$ dm is $\dfrac{1}{10}$ m, and $3$ dm is $\dfrac{3}{10}$ m. One kilogram is $1\,000$ grams, so $125$ g is $\dfrac{125}{1\,000}$ kg.
 
+![A 10-by-10 grid has 35 shaded squares, covering 3 full rows and 5 squares in the fourth row.](/assets/img/lesson-figures/decimal-fraction-35.svg)
+
 The fractions $\dfrac{3}{10}$, $\dfrac{35}{100}$, $\dfrac{125}{1\,000}$ have denominators $10$, $100$, $1\,000$, so they are called **decimal fractions**.
 
 :::definition Decimal fraction

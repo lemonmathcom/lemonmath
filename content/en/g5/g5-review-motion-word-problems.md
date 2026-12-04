@@ -82,6 +82,9 @@ $$6\text{ h }30\text{ min}+3\text{ h }45\text{ min}=9\text{ h }75\text{ min}=10\
 *Look back.* The result makes sense, since the car travels for more than $3$ hours. Without the rest, it would arrive at $10{:}00$. If it went faster, at $56$ km/h, the journey would take $168\div56=3$ hours, which is $30$ minutes less than at $48$ km/h.
 
 **Answer.** $10{:}15$.
+
+![The car leaves A at 06:30 and reaches B at 10:15, after 3 hours 30 minutes of driving and a 15-minute break.](/assets/img/lesson-figures/trip-time.svg)
+
 :::
 
 :::warning Mistakes to watch out for

@@ -33,6 +33,8 @@ Em làm ba bước:
 
 Vậy cô bán hàng phải trả lại mẹ $54\,000$ đồng.
 
+![Ba bước tính lần lượt giá 3 hộp bánh, tổng tiền có cả nước và số tiền trả lại.](/assets/img/lesson-figures/three-step-change.svg)
+
 ### Các bước giải
 
 :::theorem Giải bài toán có ba bước tính

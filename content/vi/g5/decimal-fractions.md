@@ -19,6 +19,8 @@ Hai bạn viết có đúng không? Vì sao Nam lại chọn mẫu số $100$? B
 
 Một mét bằng $100$ xăng-ti-mét. Vì vậy $1$ cm là $\dfrac{1}{100}$ m, và $35$ cm là $\dfrac{35}{100}$ m. Tương tự, $1$ dm là $\dfrac{1}{10}$ m, và $3$ dm là $\dfrac{3}{10}$ m. Một ki-lô-gam bằng $1\,000$ gam nên $125$ g là $\dfrac{125}{1\,000}$ kg.
 
+![Lưới 10 hàng, 10 cột có 35 ô được tô, gồm 3 hàng đầy và 5 ô ở hàng thứ tư.](/assets/img/lesson-figures/decimal-fraction-35.svg)
+
 Những phân số $\dfrac{3}{10}$, $\dfrac{35}{100}$, $\dfrac{125}{1\,000}$ có mẫu số là $10$, $100$, $1\,000$ nên được gọi là **phân số thập phân**.
 
 :::definition Phân số thập phân

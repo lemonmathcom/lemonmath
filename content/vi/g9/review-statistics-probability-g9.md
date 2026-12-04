@@ -26,6 +26,8 @@ Giả sử $20$ bạn có điểm như sau: có $2$ bạn được $5$ điểm, 
 | Tần số | $2$ | $3$ | $5$ | $6$ | $3$ | $1$ | $20$ |
 | Tần số tương đối | $10\%$ | $15\%$ | $25\%$ | $30\%$ | $15\%$ | $5\%$ | $100\%$ |
 
+![Các điểm 5, 6, 7, 8, 9, 10 có tần số tương ứng 2, 3, 5, 6, 3, 1. Ba cột từ điểm 8 trở lên có màu riêng.](/assets/img/lesson-figures/exam-score-frequency.svg)
+
 :::definition Tần số và tần số tương đối
 **Tần số** của một giá trị là số lần giá trị đó xuất hiện trong mẫu số liệu. **Tần số tương đối** của một giá trị là tỉ số giữa tần số của nó và số phần tử $N$ của mẫu, thường viết dưới dạng phần trăm:
 $$f_i=\frac{n_i}N\cdot100\%.$$

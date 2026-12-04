@@ -26,6 +26,8 @@ Suppose the $20$ students got these marks: $2$ students got $5$, $3$ students go
 | Frequency | $2$ | $3$ | $5$ | $6$ | $3$ | $1$ | $20$ |
 | Relative frequency | $10\%$ | $15\%$ | $25\%$ | $30\%$ | $15\%$ | $5\%$ | $100\%$ |
 
+![Marks 5, 6, 7, 8, 9 and 10 have respective frequencies 2, 3, 5, 6, 3 and 1. The bars from mark 8 upwards have a distinct colour.](/assets/img/lesson-figures/exam-score-frequency.svg)
+
 :::definition Frequency and relative frequency
 The **frequency** of a value is the number of times the value occurs in the sample. The **relative frequency** of a value is the ratio of its frequency to the number $N$ of items in the sample, usually written as a percentage:
 $$f_i=\frac{n_i}N\cdot100\%.$$

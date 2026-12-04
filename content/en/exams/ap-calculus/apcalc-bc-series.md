@@ -22,6 +22,10 @@ If you keep adding smaller and smaller numbers without end, does the total settl
 - **$n$th term test:** if $\displaystyle\lim_{n\to\infty}a_n\ne0$, the series diverges. If the limit is $0$, this test says nothing: the series may or may not converge.
 :::
 
+The diagram shows a geometric series with common ratio $dfrac12$. The shaded parts approach the whole strip.
+
+![A strip has coloured sections of one half, one quarter, one eighth and one sixteenth. The remaining part is unfilled.](/assets/img/lesson-figures/geometric-series-halves.svg)
+
 :::example A geometric sum
 Find $\displaystyle\sum_{n=0}^\infty3\left(\frac25\right)^n$.
 

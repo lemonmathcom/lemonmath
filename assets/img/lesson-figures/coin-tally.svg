@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220">
+ <rect width="640" height="220" fill="#FAF8F5" rx="12"/>
+ <circle cx="95" cy="68" r="28" fill="#F59E0B" stroke="#EA580C" stroke-width="3"/>
+ <circle cx="95" cy="68" r="20" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="4 3"/>
+ <polygon points="95,57 98,65 106,65 100,70 102,78 95,73 88,78 90,70 84,65 92,65" fill="#FFFFFF"/>
+ <line x1="200" y1="44" x2="200" y2="92" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+ <line x1="224" y1="44" x2="224" y2="92" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+ <line x1="248" y1="44" x2="248" y2="92" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+ <line x1="272" y1="44" x2="272" y2="92" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+ <line x1="188" y1="86" x2="284" y2="50" stroke="#EA580C" stroke-width="4.5" stroke-linecap="round"/>
+ <line x1="322" y1="44" x2="322" y2="92" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+ <text x="480" y="68" fill="#3730A3" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central">6</text>
+ <line x1="50" y1="115" x2="590" y2="115" stroke="#CBD5E1" stroke-width="2"/>
+ <circle cx="95" cy="162" r="28" fill="#DBEAFE" stroke="#2563EB" stroke-width="3"/>
+ <circle cx="95" cy="162" r="20" fill="none" stroke="#2563EB" stroke-width="2"/>
+ <polygon points="95,151 105,162 95,173 85,162" fill="#2563EB"/>
+ <line x1="200" y1="138" x2="200" y2="186" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+ <line x1="224" y1="138" x2="224" y2="186" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+ <line x1="248" y1="138" x2="248" y2="186" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+ <line x1="272" y1="138" x2="272" y2="186" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+ <text x="480" y="162" fill="#3730A3" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central">4</text>
+</svg>

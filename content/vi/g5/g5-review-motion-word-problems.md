@@ -82,6 +82,9 @@ $$6\text{ giờ }30\text{ phút}+3\text{ giờ }45\text{ phút}=9\text{ giờ }7
 *Nhìn lại.* Kết quả hợp lí vì xe đi hơn $3$ giờ. Nếu không nghỉ thì xe đến lúc $10$ giờ. Nếu xe đi nhanh hơn, với $56$ km/giờ thì đi mất $168:56=3$ giờ, đến sớm hơn $30$ phút so với lúc đi $48$ km/giờ.
 
 **Đáp số.** $10$ giờ $15$ phút.
+
+![Xe rời A lúc 06:30 và đến B lúc 10:15, gồm 3 giờ 30 phút chạy xe và 15 phút nghỉ.](/assets/img/lesson-figures/trip-time.svg)
+
 :::
 
 :::warning Những lỗi em hay gặp

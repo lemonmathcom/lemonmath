@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+ <rect width="640" height="300" fill="#FAF8F5" rx="12"/>
+ <line x1="105" y1="250.0" x2="585" y2="250.0" stroke="#CBD5E1" stroke-width="1.5"/>
+ <text x="77" y="250.0" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1E293B">0</text>
+ <line x1="105" y1="200.0" x2="585" y2="200.0" stroke="#CBD5E1" stroke-width="1.5"/>
+ <text x="77" y="200.0" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1E293B">4</text>
+ <line x1="105" y1="150.0" x2="585" y2="150.0" stroke="#CBD5E1" stroke-width="1.5"/>
+ <text x="77" y="150.0" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1E293B">8</text>
+ <line x1="105" y1="100.0" x2="585" y2="100.0" stroke="#CBD5E1" stroke-width="1.5"/>
+ <text x="77" y="100.0" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1E293B">12</text>
+ <line x1="105" y1="50.0" x2="585" y2="50.0" stroke="#CBD5E1" stroke-width="1.5"/>
+ <text x="77" y="50.0" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1E293B">16</text>
+ <line x1="105" y1="250" x2="600" y2="250" stroke="#1E293B" stroke-width="2.5"/>
+ <line x1="105" y1="250" x2="105" y2="38" stroke="#1E293B" stroke-width="2.5"/>
+ <rect x="105" y="175.0" width="96" height="75.0" fill="#2563EB" stroke="#1E293B" stroke-width="2"/>
+ <text x="153.0" y="160.0" fill="#2563EB" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central">6</text>
+ <rect x="201" y="75.0" width="96" height="175.0" fill="#EA580C" stroke="#1E293B" stroke-width="2"/>
+ <text x="249.0" y="60.0" fill="#9A3412" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central">14</text>
+ <rect x="297" y="100.0" width="96" height="150.0" fill="#2563EB" stroke="#1E293B" stroke-width="2"/>
+ <text x="345.0" y="85.0" fill="#2563EB" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central">12</text>
+ <rect x="393" y="175.0" width="96" height="75.0" fill="#2563EB" stroke="#1E293B" stroke-width="2"/>
+ <text x="441.0" y="160.0" fill="#2563EB" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central">6</text>
+ <rect x="489" y="225.0" width="96" height="25.0" fill="#2563EB" stroke="#1E293B" stroke-width="2"/>
+ <text x="537.0" y="210.0" fill="#2563EB" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central">2</text>
+ <line x1="105" y1="250" x2="105" y2="256" stroke="#1E293B" stroke-width="2"/>
+ <text x="105" y="276" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1E293B">0</text>
+ <line x1="201" y1="250" x2="201" y2="256" stroke="#1E293B" stroke-width="2"/>
+ <text x="201" y="276" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1E293B">10</text>
+ <line x1="297" y1="250" x2="297" y2="256" stroke="#1E293B" stroke-width="2"/>
+ <text x="297" y="276" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1E293B">20</text>
+ <line x1="393" y1="250" x2="393" y2="256" stroke="#1E293B" stroke-width="2"/>
+ <text x="393" y="276" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1E293B">30</text>
+ <line x1="489" y1="250" x2="489" y2="256" stroke="#1E293B" stroke-width="2"/>
+ <text x="489" y="276" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1E293B">40</text>
+ <line x1="585" y1="250" x2="585" y2="256" stroke="#1E293B" stroke-width="2"/>
+ <text x="585" y="276" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#1E293B">50</text>
+</svg>

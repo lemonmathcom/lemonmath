@@ -13,6 +13,8 @@ minutes: 20
 
 Trên mặt một chiếc đồng hồ treo tường, các số được viết bằng những kí hiệu lạ: I, II, III, IV, cho đến XII. Kim ngắn chỉ vào IX, còn kim dài chỉ vào XII. Đồng hồ đang chỉ mấy giờ?
 
+![Mặt đồng hồ La Mã có kim ngắn chỉ IX và kim dài chỉ XII.](/assets/img/lesson-figures/roman-clock.svg)
+
 Những kí hiệu đó là chữ số La Mã, được dùng từ rất lâu và đến nay vẫn thấy trên đồng hồ, ở tên các chương sách hay các thế kỉ. Bài này dạy em đọc và viết chúng.
 
 ## Cùng khám phá

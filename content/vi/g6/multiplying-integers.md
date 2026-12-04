@@ -15,6 +15,8 @@ Một đêm mùa đông ở vùng núi, cứ mỗi giờ nhiệt độ lại gi�
 
 Thế còn $4$ giờ **trước** thì sao? Lúc ấy trời ấm hơn bây giờ $12$ độ, tức là $12^\circ\text{C}$. Nếu coi "$4$ giờ trước" là $-4$ và "mỗi giờ giảm $3$ độ" là $-3$, thì ta vừa tính $(-4)\cdot(-3)=12$. Hai số âm nhân với nhau lại ra số dương. Điều nghe có vẻ lạ này thật ra rất tự nhiên, và phần dưới đây sẽ cho bạn thấy vì sao.
 
+![Đồ thị nhiệt độ qua ba mốc. Bốn giờ trước là 12 °C, hiện tại là 0 °C, bốn giờ sau là −12 °C.](/assets/img/lesson-figures/integer-temperature.svg)
+
 ## Nhân hai số nguyên khác dấu
 
 Phép nhân với số tự nhiên là phép cộng lặp lại. Điều đó vẫn đúng khi số được lặp lại là số âm:

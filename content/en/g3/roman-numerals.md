@@ -13,6 +13,8 @@ minutes: 20
 
 On the face of a wall clock, the numbers are written with strange symbols: I, II, III, IV, all the way to XII. The hour hand points at IX and the minute hand points at XII. What time does the clock show?
 
+![A Roman numeral clock with its short hand pointing to IX and its long hand pointing to XII.](/assets/img/lesson-figures/roman-clock.svg)
+
 These symbols are Roman numerals. They have been used for a very long time and you can still see them on clocks, on book chapters and in the names of centuries. This lesson teaches you to read and write them.
 
 ## Let's explore

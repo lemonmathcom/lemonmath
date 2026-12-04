@@ -19,6 +19,8 @@ Em đã biết làm phép cộng và phép trừ. Nhưng hai phép tính ấy l�
 
 Em nhìn ba số $2$, $3$, $5$. Số $5$ lớn nhất, và nó gồm hai phần là $2$ và $3$.
 
+![Sơ đồ tách 5 chấm thành 2 chấm xanh và 3 chấm vàng.](/assets/img/lesson-figures/fact-family-235.svg)
+
 - Gộp hai phần: $2+3=5$ và $3+2=5$.
 - Bớt một phần khỏi $5$: $5-2=3$ và $5-3=2$.
 

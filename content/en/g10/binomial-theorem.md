@@ -53,6 +53,8 @@ $$\begin{array}{ccccccccccc}
 
 Row $n$ (counting the top row as row $0$) lists $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$.
 
+![Pascal’s triangle from row 0 to row 5. Two arrows connect the two 3s in row 3 to the 6 in row 4.](/assets/img/lesson-figures/pascal-binomial.svg)
+
 ## Expanding a binomial
 
 To expand, you only need three steps: identify $a$ and $b$ (carry their coefficients and signs with them), take the row of coefficients from Pascal's triangle, and raise **both** $a$ and $b$ to their powers. The last step is where terms most often go wrong, so write the brackets in full to be safe.

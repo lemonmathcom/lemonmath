@@ -15,6 +15,8 @@ On a winter night in the mountains, the temperature drops by $3^\circ\text{C}$ e
 
 What about $4$ hours **ago**? It was $12$ degrees warmer than now, that is, $12^\circ\text{C}$. If we write "$4$ hours ago" as $-4$ and "dropping $3$ degrees each hour" as $-3$, then we have just worked out $(-4)\cdot(-3)=12$. Two negative numbers multiplied together give a positive number. That sounds strange, but it is quite natural, and the sections below show you why.
 
+![A temperature graph shows 12 °C four hours ago, 0 °C now, and −12 °C four hours later.](/assets/img/lesson-figures/integer-temperature.svg)
+
 ## Multiplying two integers with different signs
 
 Multiplying by a natural number is repeated addition. That is still true when the number being repeated is negative:

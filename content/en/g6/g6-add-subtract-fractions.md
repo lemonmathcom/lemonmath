@@ -33,6 +33,8 @@ $$\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}.$$
 
 The jug holds $\dfrac{7}{12}$ of a litre of orange juice, more than either pour. That result makes sense.
 
+![Three bars each have 12 equal parts. Four blue parts and three orange parts combine to make seven twelfths.](/assets/img/lesson-figures/fraction-addition.svg)
+
 :::theorem Adding fractions with different denominators
 To add two fractions with different denominators, write them as two fractions with the same positive denominator, then add the numerators and keep the common denominator.
 :::

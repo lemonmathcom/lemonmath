@@ -53,6 +53,8 @@ $$\begin{array}{ccccccccccc}
 
 Hàng thứ $n$ (tính từ hàng $0$ ở đỉnh) liệt kê $C_n^0, C_n^1, \dots, C_n^n$.
 
+![Tam giác Pascal từ hàng 0 đến hàng 5. Hai mũi tên nối hai số 3 ở hàng 3 tới số 6 ở hàng 4.](/assets/img/lesson-figures/pascal-binomial.svg)
+
 ## Khai triển một nhị thức
 
 Khi khai triển, bạn chỉ cần ba bước: xác định $a$ và $b$ (nhớ mang theo cả hệ số và dấu), lấy hàng hệ số trong tam giác Pascal, rồi nâng **cả** $a$ lẫn $b$ lên luỹ thừa. Bước cuối là chỗ hay sót nhất, nên ta viết đủ ngoặc cho chắc.

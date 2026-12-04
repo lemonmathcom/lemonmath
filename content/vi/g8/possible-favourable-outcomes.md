@@ -13,6 +13,8 @@ minutes: 25
 
 Giả sử lớp bạn tổ chức bốc thăm nhận quà: trong một hộp kín có $20$ phiếu giống hệt nhau, trong đó $4$ phiếu ghi "Trúng quà". Bạn nhắm mắt bốc một phiếu. Bạn có thể trúng mà cũng có thể trượt, và không ai đoán trước được kết quả.
 
+![Hai mươi phiếu xếp thành 4 hàng, mỗi hàng 5 phiếu. Có 4 phiếu được đánh dấu sao.](/assets/img/lesson-figures/raffle-outcomes.svg)
+
 Dù vậy, ta vẫn cảm nhận được rằng khả năng trúng "không nhiều lắm". Khả năng đó là bao nhiêu? Trong toán học, người ta đo khả năng xảy ra của một sự kiện bằng một số gọi là xác suất. Bài này dạy bạn tính con số đó.
 
 ## Cùng khám phá
