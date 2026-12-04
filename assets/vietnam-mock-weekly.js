@@ -13,9 +13,9 @@
     remaining: (n) => 'Còn ' + n + ' ngày đến kỳ thi.',
     latest: 'Điểm thi thử gần nhất', goal: 'Mục tiêu', gap: 'Còn thiếu', reached: 'Đã đạt mục tiêu ở lượt gần nhất.',
     noScore: 'Làm một đề thi thử để xác định mức điểm hiện tại.',
-    note: 'Lịch gợi ý tối đa ba lượt mỗi tuần và tự sắp xếp lại khi có điểm mới. Các tuần sau là dự kiến.',
+    note: 'Lịch gợi ý tối đa ba lượt mỗi tuần và tự sắp xếp khi có điểm mới. Mỗi dạng đã luyện và đề thi thử đã làm được tính một lượt trong tuần. Các tuần sau là dự kiến.',
     week: (n) => 'Tuần ' + n, last: 'Tuần cuối', current: 'Tuần này',
-    done: (n) => 'Đã làm ' + n + ' lượt trong tuần.', complete: 'Đã đủ lượt gợi ý tuần này.',
+    done: (n) => 'Đã làm ' + n + ' lượt theo lịch tuần.', complete: 'Không còn lượt nào được gợi ý cho tuần này.',
     review: 'Ôn lại', practise: 'Luyện', levels: ['Củng cố', 'Nâng cao'],
     mock: 'Làm đề thi thử để đo lại điểm', finalMock: 'Làm đề thi thử cuối trước ngày thi',
     more: 'Hiện thêm tuần'
@@ -30,9 +30,9 @@
     remaining: (n) => n + (n === 1 ? ' day' : ' days') + ' until your exam.',
     latest: 'Latest mock score', goal: 'Target', gap: 'Points to go', reached: 'You met your target in the latest mock.',
     noScore: 'Take a mock exam to see your current score.',
-    note: 'The schedule suggests up to three sessions per week and updates after each new score. Future weeks are provisional.',
+    note: 'The schedule suggests up to three sessions per week and updates after each new score. Each topic practised and the mock exam count once per week. Future weeks are provisional.',
     week: (n) => 'Week ' + n, last: 'Final week', current: 'This week',
-    done: (n) => n + (n === 1 ? ' session' : ' sessions') + ' completed this week.', complete: 'You completed the suggested sessions for this week.',
+    done: (n) => n + (n === 1 ? ' session' : ' sessions') + ' counted this week.', complete: 'No more sessions are suggested for this week.',
     review: 'Review', practise: 'Practise', levels: ['Consolidation', 'Advanced'],
     mock: 'Take a mock exam to check your score', finalMock: 'Take a final mock before the exam',
     more: 'Show more weeks'

@@ -89,3 +89,38 @@ test('actual scores change the priority, remaining sessions and mock frequency',
   assert.equal(final.final, true);
   assert.equal(final.tasks[0].kind, 'mock');
 });
+
+test('a blank submission or repeat of one topic does not use another weekly slot', () => {
+  const target = { date: '2027-01-11', target: 4500 };
+  const blank = { marks: [{ blank: true }] };
+  const mocks = [{ submittedAt: start - day, score: 3800, max: 5000 },
+    { submittedAt: start, score: 0, max: 5000, ...blank }];
+  const drills = [run('int', 500, 2, -5000), run('int', 450, 2, -1000), { ...run('geo', 0), ...blank }];
+  const result = weekly(topics, target, 5000, mocks, drills, 5, start);
+  assert.equal(result.latest.score, 3800);
+  assert.equal(result.weeks[0].done, 2);
+  assert.equal(result.weeks[0].tasks.length, 1);
+  assert.equal(result.weeks[0].tasks[0].topic, 'alg');
+});
+
+test('the next mock checkpoint stays on the same calendar week as the plan rolls forward', () => {
+  const target = { date: '2027-01-31', target: 4500 };
+  const mocks = [{ submittedAt: start, score: 3500, max: 5000 }];
+  const first = weekly(topics, target, 5000, mocks, [], 5, start);
+  const later = weekly(topics, target, 5000, mocks, [], 5, start + 3 * day);
+  const nextMock = (result) => result.weeks.find((week) => week.tasks.some((task) => task.kind === 'mock'));
+  assert.equal(nextMock(first).start, examDay('2026-12-14'));
+  assert.equal(nextMock(later).start, nextMock(first).start);
+});
+
+test('the final mock moves earlier when the last week has only one study day', () => {
+  const target = { date: '2026-12-15', target: 4000 };
+  const mocks = [{ submittedAt: start, score: 4000, max: 5000 }];
+  const result = weekly(topics, target, 5000, mocks, [], 5, start);
+  assert.equal(result.weeks[1].start, examDay('2026-12-07'));
+  assert.ok(result.weeks[1].tasks.some((task) => task.kind === 'mock' && task.final));
+  assert.ok(result.weeks.at(-1).tasks.every((task) => task.kind === 'topic'));
+  const tomorrow = weekly(topics, { ...target, date: '2026-12-05' }, 5000, [], [], 5, start);
+  assert.equal(tomorrow.weeks[0].tasks.length, 1);
+  assert.equal(tomorrow.weeks[0].tasks[0].kind, 'topic');
+});
