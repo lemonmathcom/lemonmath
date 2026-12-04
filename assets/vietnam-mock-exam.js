@@ -15,7 +15,11 @@
     full: 'Đúng', partial: 'Đúng một phần', wrong: 'Sai', empty: 'Bỏ trống',
     view: 'Xem lời giải', all: 'Xem đáp án và lời giải', retry: 'Làm lại đề',
     written: 'Tự đối chiếu phần tự luận với lời giải.',
-    writtenNote: 'Điểm trên dành cho phần hệ thống chấm. Phần tự luận có tối đa 3 điểm để bạn tự đối chiếu với lời giải.'
+    writtenNote: 'Điểm trên dành cho phần hệ thống chấm. Phần tự luận có tối đa 3 điểm để bạn tự đối chiếu với lời giải.',
+    archived: 'Bài đã nộp', back: 'Quay lại trang làm đề', saved: 'Đã lưu vào lịch sử trên trình duyệt này.',
+    saving: 'Đang lưu kết quả…', saveFailed: 'Trình duyệt chưa lưu được kết quả.', trySave: 'Thử lưu lại',
+    missing: 'Không tìm thấy bài đã nộp trên trình duyệt này.', unavailable: 'Trình duyệt hiện không mở được bài đã nộp.',
+    loading: 'Đang mở bài đã nộp…', date: 'Ngày nộp', elapsed: 'Thời gian làm bài', history: 'Xem lịch sử làm đề'
   } : {
     result: 'Exam results', submitted: 'Your exam was submitted.', expired: 'Time is up. Your exam was submitted automatically.',
     progress: (done, total) => `${done}/${total} questions complete`,
@@ -26,7 +30,11 @@
     full: 'Correct', partial: 'Partly correct', wrong: 'Incorrect', empty: 'Unanswered',
     view: 'View solution', all: 'View answers and worked solutions', retry: 'Retake this exam',
     written: 'Compare your written response with the worked solution.',
-    writtenNote: 'This score covers the automatically marked questions. Use the worked solutions to check the written section, worth up to 3 marks.'
+    writtenNote: 'This score covers the automatically marked questions. Use the worked solutions to check the written section, worth up to 3 marks.',
+    archived: 'Submitted work', back: 'Back to the mock exam', saved: 'Saved to the history in this browser.',
+    saving: 'Saving your result…', saveFailed: 'This browser could not save your result.', trySave: 'Try saving again',
+    missing: 'This submitted attempt is not in this browser.', unavailable: 'This browser could not open the submitted attempt.',
+    loading: 'Opening submitted work…', date: 'Submitted', elapsed: 'Time taken', history: 'View exam history'
   };
   const query = (name) => exam.querySelector(`[data-mock-${name}]`);
   const form = query('form');
@@ -41,19 +49,28 @@
   const hint = document.getElementById('mock-number-hint');
   const duration = Number(exam.dataset.minutes) * 60000;
   const storageKey = `lm-mock:${location.pathname}:${exam.dataset.revision}`;
-  const scoreFormat = new Intl.NumberFormat(vi ? 'vi-VN' : 'en', { maximumFractionDigits: 2 });
+  const locale = vi ? 'vi-VN' : 'en';
+  const scoreFormat = new Intl.NumberFormat(locale, { maximumFractionDigits: 2 });
+  const dateFormat = new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short' });
   const points = (value) => scoreFormat.format(value / 100);
-  const questions = JSON.parse(query('keys').textContent).map((spec) => {
-    const card = document.getElementById('cau-' + spec.no);
-    return {
-      ...spec,
-      selectable: spec.type === 'mc' || spec.type === 'multi',
-      fields: [...card.querySelectorAll('input, select, textarea')],
-      feedback: card.querySelector('[data-mock-feedback]')
-    };
-  });
+  const specs = JSON.parse(query('keys').textContent);
+  const questions = bindQuestions(form, specs);
+  const historyHref = exam.querySelector('a[href$="#lich-su"]')?.href;
+  const archiveId = new URLSearchParams(location.search).get('lan-lam');
   let attempt;
   let interval;
+
+  function bindQuestions(container, questions) {
+    return questions.map((spec) => {
+      const card = container.querySelector('#cau-' + spec.no);
+      return {
+        ...spec,
+        selectable: spec.type === 'mc' || spec.type === 'multi',
+        fields: [...card.querySelectorAll('input, select, textarea')],
+        feedback: card.querySelector('[data-mock-feedback]')
+      };
+    });
+  }
 
   function save() {
     try {
@@ -80,11 +97,11 @@
   function readAnswers() {
     return questions.map(({ selectable, fields }) => selectable
       ? fields.filter((field) => field.checked).map((field) => field.value)
-      : fields.map((field) => field.value.trim()));
+      : fields.map((field) => field.value));
   }
 
   function complete(answer) {
-    return answer.length > 0 && answer.every(Boolean);
+    return answer.length > 0 && answer.every((value) => value.trim());
   }
 
   function readNumber(input) {
@@ -107,7 +124,7 @@
   function mark(question, answer) {
     const { type, key, steps, selectable } = question;
     const max = steps.at(-1);
-    const blank = !answer.some(Boolean);
+    const blank = !answer.some((value) => value.trim());
     let earned = 0;
     if (selectable) {
       const correct = key.filter((choice) => answer.includes(choice)).length;
@@ -137,40 +154,99 @@
     if (detail) detail.open = true;
   }
 
-  function renderResult(focus) {
-    toolbar.hidden = true;
-    bottom.hidden = true;
-    hint.hidden = true;
-    const scores = [];
-    questions.forEach((question, index) => {
+  function renderMarks(paperQuestions, marks) {
+    paperQuestions.forEach((question, index) => {
       question.fields.forEach((field) => { field.disabled = true; });
+      const score = marks[index];
       let message = L.written;
-      if (question.type !== 'tl') {
-        const score = mark(question, attempt.answers[index]);
-        scores.push(score);
+      if (score) {
         const status = score.blank ? L.empty : score.earned === score.max ? L.full : score.earned > 0 ? L.partial : L.wrong;
         message = `${status} · ${points(score.earned)}/${points(score.max)}`;
       }
       question.feedback.replaceChildren(element('strong', message), ' · ', link('#loi-giai-' + question.no, L.view));
       question.feedback.hidden = false;
     });
-    const score = scores.reduce((sum, entry) => sum + entry.earned, 0);
-    const max = scores.reduce((sum, entry) => sum + entry.max, 0);
+  }
+
+  function renderSummary(container, title, record) {
+    const scores = record.marks.filter(Boolean);
     const blanks = scores.filter((entry) => entry.blank).length;
     const full = scores.filter((entry) => entry.earned === entry.max).length;
+    const timing = [L.date + ' ' + dateFormat.format(record.submittedAt)];
+    if (Number.isFinite(record.elapsed)) {
+      const seconds = Math.floor(record.elapsed / 1000);
+      timing.push(L.elapsed + ' ' + Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0'));
+    }
+    container.replaceChildren(element('h2', title), element('p', timing.join(' · ')),
+      element('p', record.expired ? L.expired : L.submitted),
+      element('strong', L.score(points(record.score), points(record.max))),
+      element('p', [L.correct(full, scores.length), blanks ? L.blanks(blanks) : ''].filter(Boolean).join(' · ')));
+    if (scores.length < record.marks.length) container.append(element('p', L.writtenNote));
+  }
+
+  function renderMath(container) {
+    if (!window.katex) return;
+    for (const formula of container.querySelectorAll('.lm-m')) {
+      const output = document.createElement('span');
+      window.katex.render(formula.textContent, output, {
+        displayMode: formula.classList.contains('lm-d'), throwOnError: false, strict: 'ignore', trust: false
+      });
+      formula.replaceWith(...output.childNodes);
+    }
+    window.lmFitMath?.();
+  }
+
+  async function archiveAttempt(record, paper, status) {
+    status.replaceChildren(L.saving);
+    try {
+      if (!paper) throw new Error('Exam snapshot is unavailable');
+      await window.lmMockHistory.put(record, paper);
+      status.replaceChildren(L.saved);
+    } catch (_) {
+      const retry = element('button', L.trySave);
+      retry.type = 'button';
+      retry.className = 'btn btn-ghost';
+      retry.addEventListener('click', () => archiveAttempt(record, paper, status));
+      status.replaceChildren(L.saveFailed + ' ', retry);
+    }
+  }
+
+  function renderResult(focus) {
+    toolbar.hidden = true;
+    bottom.hidden = true;
+    hint.hidden = true;
+    const marks = questions.map((question, index) => question.type === 'tl' ? null : mark(question, attempt.answers[index]));
+    const record = {
+      id: attempt.id, exam: exam.dataset.mockExam, paper: exam.dataset.mockExam + ':' + locale + ':' + exam.dataset.revision,
+      submittedAt: attempt.submittedAt,
+      elapsed: Number.isFinite(attempt.startedAt) ? Math.max(0, attempt.submittedAt - attempt.startedAt) : null,
+      expired: attempt.expired, answers: attempt.answers, marks,
+      score: marks.reduce((sum, entry) => sum + (entry?.earned || 0), 0),
+      max: marks.reduce((sum, entry) => sum + (entry?.max || 0), 0)
+    };
+    const questionContent = query('questions');
+    const paper = questionContent && {
+      id: record.paper, lang: document.documentElement.lang,
+      specs: specs.map(({ no, type }) => ({ no, type })),
+      questions: questionContent.innerHTML, solutions: review.innerHTML
+    };
+    const status = element('p', '');
+    status.setAttribute('role', 'status');
+    archiveAttempt(record, paper, status);
+    renderMarks(questions, marks);
     const actions = element('div', '');
     actions.className = 'mock-actions';
     const retry = element('button', L.retry);
     retry.type = 'button';
+    retry.dataset.mockRetry = '';
     retry.className = 'btn btn-ghost';
     retry.addEventListener('click', start);
     actions.append(link('#dap-an', L.all), retry);
-    result.replaceChildren(element('h2', L.result), element('p', attempt.expired ? L.expired : L.submitted),
-      element('strong', L.score(points(score), points(max))),
-      element('p', [L.correct(full, scores.length), blanks ? L.blanks(blanks) : ''].filter(Boolean).join(' · ')));
-    if (scores.length < questions.length) result.append(element('p', L.writtenNote));
-    result.append(actions);
+    if (historyHref) actions.append(link(historyHref, L.history));
+    renderSummary(result, L.result, record);
+    result.append(status, actions);
     form.after(review.content.cloneNode(true));
+    renderMath(query('solutions'));
     openSolution(location.hash);
     result.hidden = false;
     if (focus) result.focus();
@@ -180,6 +256,8 @@
     clearInterval(interval);
     attempt.submitted = true;
     attempt.expired = expired;
+    attempt.id ||= crypto.randomUUID();
+    attempt.submittedAt = expired ? attempt.deadline : Date.now();
     save();
     renderResult(focus);
   }
@@ -209,7 +287,8 @@
       fields.forEach((field) => { field.disabled = false; });
       feedback.hidden = true;
     });
-    attempt = { deadline: Date.now() + duration, answers: readAnswers(), submitted: false };
+    const startedAt = Date.now();
+    attempt = { id: crypto.randomUUID(), startedAt, deadline: startedAt + duration, answers: readAnswers(), submitted: false };
     save();
     intro.hidden = true;
     form.hidden = false;
@@ -221,7 +300,7 @@
     if (!attempt || attempt.submitted) return;
     if (Date.now() >= attempt.deadline) {
       // Restore the last in-time answer if an input event arrives after the deadline.
-      fillAnswers();
+      fillAnswers(attempt.answers);
       finish(true);
       return;
     }
@@ -245,14 +324,64 @@
     finish(Date.now() >= attempt.deadline);
   });
 
-  function fillAnswers() {
-    questions.forEach(({ selectable, fields }, index) => {
-      const answer = attempt.answers[index];
+  function fillAnswers(answers, paperQuestions = questions) {
+    paperQuestions.forEach(({ selectable, fields }, index) => {
+      const answer = answers[index];
       fields.forEach((field, part) => {
         if (selectable) field.checked = answer.includes(field.value);
         else field.value = answer[part] || '';
       });
     });
+  }
+
+  function snapshotMarkup(html) {
+    return window.DOMPurify.sanitize(html, {
+      RETURN_DOM_FRAGMENT: true,
+      USE_PROFILES: { html: true, mathMl: true, svg: true },
+      FORBID_TAGS: ['button', 'form', 'iframe', 'style', 'template'],
+      FORBID_ATTR: ['is', 'form', 'action', 'formaction', 'formmethod']
+    });
+  }
+
+  async function showArchive(id) {
+    const target = query('archive');
+    const back = link(location.pathname, L.back);
+    query('live').remove();
+    target.append(element('p', L.loading), back);
+    target.hidden = false;
+    try {
+      const saved = await window.lmMockHistory.read(id);
+      if (!saved || saved.record.exam !== exam.dataset.mockExam) {
+        target.replaceChildren(element('p', L.missing), back);
+        return;
+      }
+      const { record, paper } = saved;
+      const questionsNode = element('div', '');
+      questionsNode.dataset.mockForm = '';
+      questionsNode.lang = paper.lang;
+      questionsNode.append(snapshotMarkup(paper.questions));
+      const solutionsNode = element('div', '');
+      solutionsNode.lang = paper.lang;
+      solutionsNode.append(snapshotMarkup(paper.solutions));
+      const paperQuestions = bindQuestions(questionsNode, paper.specs);
+      fillAnswers(record.answers, paperQuestions);
+      renderMarks(paperQuestions, record.marks);
+      const details = element('section', '');
+      details.className = 'box box-note mock-result';
+      renderSummary(details, L.archived, record);
+      const actions = element('div', '');
+      actions.className = 'mock-actions';
+      actions.append(link('#dap-an', L.all), back);
+      details.append(actions);
+      target.replaceChildren(details, questionsNode, solutionsNode);
+      renderMath(target);
+      openSolution(location.hash);
+      if (/^#(?:loi-giai-\d+|cau-\d+|dap-an|phan-\d+)$/.test(location.hash)) {
+        document.getElementById(location.hash.slice(1))?.scrollIntoView?.();
+      }
+    } catch (_) {
+      target.replaceChildren(element('p', L.unavailable), back);
+    }
   }
 
   exam.addEventListener('click', (event) => {
@@ -264,14 +393,22 @@
   window.addEventListener('pageshow', tick);
   startButton.addEventListener('click', start);
 
+  if (archiveId) {
+    showArchive(archiveId);
+    return;
+  }
   form.reset();
   attempt = restore();
   if (attempt) {
-    fillAnswers();
+    fillAnswers(attempt.answers);
     intro.hidden = true;
     form.hidden = false;
-    if (attempt.submitted) renderResult(false);
-    else if (Date.now() >= attempt.deadline) finish(true, false);
+    if (attempt.submitted) {
+      attempt.id ||= crypto.randomUUID();
+      attempt.submittedAt ||= attempt.expired ? attempt.deadline : Date.now();
+      save();
+      renderResult(false);
+    } else if (Date.now() >= attempt.deadline) finish(true, false);
     else showActive();
   }
   startButton.hidden = false;

@@ -17,7 +17,9 @@ const WORDS = {
     item: 'Mục', part: 'Ý', answerInput: 'Đáp số',
     numberHint: 'Nhập số hoặc phân số, ví dụ 2,5 hoặc 5/2.',
     requireJs: 'Bật JavaScript để làm bài, bấm giờ và xem kết quả.',
-    rawScore: 'Điểm luyện tập được tính từ các câu trong đề này.'
+    rawScore: 'Điểm luyện tập được tính từ các câu trong đề này.',
+    history: 'Lịch sử làm đề', filter: 'Kỳ thi', allExams: 'Tất cả kỳ thi',
+    historyNote: 'Kết quả được lưu tự động trên trình duyệt này sau mỗi lần nộp, kể cả khi hết giờ. Chọn một kỳ thi để theo dõi điểm qua các lần làm.'
   },
   en: {
     title: 'Maths mock exams', paper: (exam) => 'Maths mock exam · ' + exam,
@@ -31,7 +33,9 @@ const WORDS = {
     item: 'Item', part: 'Part', answerInput: 'Answer',
     numberHint: 'Enter a number or a fraction, such as 2.5 or 5/2.',
     requireJs: 'Enable JavaScript to take the timed exam and view your results.',
-    rawScore: 'Your practice score is based on the questions in this paper.'
+    rawScore: 'Your practice score is based on the questions in this paper.',
+    history: 'Mock exam history', filter: 'Exam', allExams: 'All exams',
+    historyNote: 'This browser saves your results automatically when you submit or time runs out. Choose an exam to track your scores over time.'
   }
 };
 
@@ -179,17 +183,20 @@ function mockPage(paper, ctx) {
     '<section class="box box-note mock-result" data-mock-result tabindex="-1" hidden></section>' +
     '<form data-mock-form autocomplete="off" hidden><div class="mock-toolbar" data-mock-toolbar tabindex="-1">' +
     '<div class="mock-time" role="timer" aria-live="off">' + esc(L.timeLeft) + ' <strong data-mock-clock></strong></div>' +
-    '<span data-mock-progress></span>' + submit + '</div>' +
+    '<span data-mock-progress></span>' + submit + '</div><div data-mock-questions>' +
     (nav.length > 1 ? linkList(nav) : '') + '<p id="mock-number-hint" class="mock-number-hint">' + esc(L.numberHint) + '</p>' +
-    questions + '<div data-mock-bottom>' + submit + '</div></form>';
+    questions + '</div><div data-mock-bottom>' + submit + '</div></form>';
+  const historyUrl = root + 'de-thi-thu/?ky-thi=' + paper.id + '#lich-su';
   return {
-    suffix: paper.id + '/de-thi-thu', title, description: summary, online: true,
+    id: paper.id, name, suffix: paper.id + '/de-thi-thu', title, description: summary, online: true,
     body: crumb(link(root + 'de-thi-thu/', L.title), link(root + paper.id + '/', name)) +
       '<header class="gradehead"><div><h1>' + esc(title) + '</h1><p class="lead">' + esc(summary) + '</p></div></header>' +
       '<div class="prose" data-mock-exam="' + paper.id + '" data-revision="' + revision + '" data-minutes="' + minutes + '">' +
+      '<p>' + link(historyUrl, L.history) + '</p><div data-mock-live>' +
       part(paper.format[lang], 'format') + (['vact', 'tsa', 'h-sca'].includes(paper.id) ? '<p>' + esc(L.rawScore) + '</p>' : '') + form +
       '<script type="application/json" data-mock-keys>' + data + '</script><template data-mock-review>' +
-      '<section data-mock-solutions id="dap-an"><h2>' + esc(L.solutions) + '</h2>' + answerKey + solutions + '</section></template>' +
+      '<section data-mock-solutions id="dap-an"><h2>' + esc(L.solutions) + '</h2>' + answerKey + solutions + '</section></template></div>' +
+      '<section data-mock-archive hidden></section>' +
       '<h2>' + esc(labels.sources) + '</h2>' + sources + '</div>'
   };
 }
@@ -198,11 +205,20 @@ function mockPages(ctx) {
   const { lang, root, labels, link, linkList, crumb } = ctx;
   const L = WORDS[lang];
   const entries = papers.map((paper) => mockPage(paper, ctx));
+  const history = '<section id="lich-su" aria-labelledby="mock-history-title" data-mock-history>' +
+    '<h2 id="mock-history-title">' + esc(L.history) + '</h2><p>' + esc(L.historyNote) + '</p>' +
+    '<noscript><p>' + esc(L.requireJs) + '</p></noscript>' +
+    '<label class="mock-history-filter" hidden>' + esc(L.filter) + ' <select>' +
+    '<option value="">' + esc(L.allExams) + '</option>' +
+    entries.map((paper) => '<option value="' + paper.id + '" data-url="' + esc(root + paper.suffix + '/') + '">' +
+      esc(paper.name) + '</option>').join('') + '</select></label><div data-mock-history-items></div></section>';
   return [{
-    suffix: 'de-thi-thu', title: L.title, description: L.lead,
+    suffix: 'de-thi-thu', title: L.title, description: L.lead, history: true,
     body: crumb(link(root, labels.title)) + '<header class="gradehead"><div><h1>' + esc(L.title) +
       '</h1><p class="lead">' + esc(L.lead) + '</p></div></header><div class="prose">' +
-      linkList(entries.map((paper) => link(root + paper.suffix + '/', paper.title) + ' · ' + esc(paper.description))) + '</div>'
+      '<p>' + link('#lich-su', L.history) + '</p>' +
+      linkList(entries.map((paper) => link(root + paper.suffix + '/', paper.title) + ' · ' + esc(paper.description))) +
+      history + '</div>'
   }, ...entries];
 }
 

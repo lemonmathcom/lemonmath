@@ -655,14 +655,17 @@ function writeExamBank(lang) {
   const dir = examBankDir(lang), alternate = examBankDir(other(lang));
   const bankLastmod = maxDay(['data/question-bank-exams.json', 'data/question-bank-vietnam.json'].map((file) => isoDay(gitDate(file))));
   const mockScript = 'assets/vietnam-mock-exam.js', mockStyle = 'assets/vietnam-mock-exam.css';
-  const mockFiles = ['data/exam-mock-vietnam.json', 'tools/vietnam-mock-exams.js', mockScript, mockStyle];
+  const historyScript = 'assets/vietnam-mock-history.js';
+  const mockFiles = ['data/exam-mock-vietnam.json', 'tools/vietnam-mock-exams.js', mockScript, mockStyle, historyScript];
   const mockLastmod = maxDay([bankLastmod, ...mockFiles.map((file) => isoDay(gitDate(file)))]);
   for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/')) {
     const d = px.join(dir, page.suffix), alt = px.join(alternate, page.suffix);
     put(lang, d, alt, shell({
       lang, dir: d, altDir: alt, title: seoTitle(page.title), description: page.description,
       body: page.body, level: 'exam', math: true, wide: true,
-      scripts: page.online ? [mockScript] : [], styles: page.online ? [mockStyle] : []
+      scripts: page.online ? ['assets/katex/katex.min.js', 'assets/vendor/dompurify/purify.min.js', historyScript, mockScript] :
+        page.history ? [historyScript] : [],
+      styles: page.online || page.history ? [mockStyle] : []
     }), page.suffix.includes('de-thi-thu') ? mockLastmod : bankLastmod);
   }
 }
@@ -1286,6 +1289,7 @@ function copyAssets() {
   vendor('jspdf', [['dist/jspdf.umd.min.js', 'jspdf.umd.min.js'], ['LICENSE', 'LICENSE-jspdf.txt']], 'pdf');
   vendor('html2canvas-pro', [['dist/html2canvas-pro.min.js', 'html2canvas-pro.min.js'], ['LICENSE', 'LICENSE-html2canvas-pro.txt']], 'pdf');
   vendor('fflate', [['esm/browser.js', 'browser.js'], 'LICENSE'], 'fflate');
+  vendor('dompurify', [['dist/purify.min.js', 'purify.min.js'], 'LICENSE'], 'dompurify');
   // Whiteboard: Fabric.js (objects, selection, zoom; MIT) and perfect-freehand (pen strokes with pressure; MIT).
   // perfect-freehand ships only as a module, so it is wrapped here into one global, window.PerfectFreehand.
   vendor('fabric', [['dist/index.min.js', 'fabric.min.js'], ['LICENSE', 'LICENSE.txt']], 'fabric');

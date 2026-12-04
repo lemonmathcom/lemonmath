@@ -1,4 +1,4 @@
-[data-mock-exam] [hidden] {
+:is([data-mock-exam], [data-mock-history]) [hidden] {
   display: none !important;
 }
 
@@ -140,6 +140,78 @@
 
 [data-mock-solutions] .box-solution:target {
   outline: 2px solid var(--lvl);
+}
+
+.mock-history-filter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .4rem .75rem;
+  font-weight: 700;
+}
+
+.mock-history-filter select {
+  max-width: 100%;
+  padding: .4em .65em;
+  border: 1px solid var(--muted);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+.mock-trend {
+  margin: 1rem 0;
+  padding: .8rem 1rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.mock-trend h3 {
+  margin-top: 0;
+}
+
+.mock-trend figcaption > :last-child {
+  color: var(--muted);
+  font-size: .9em;
+}
+
+.mock-bars {
+  display: flex;
+  gap: .5rem;
+  overflow-x: auto;
+}
+
+.mock-bars > div {
+  flex: 1 0 2.85rem;
+  max-width: 4.5rem;
+  display: grid;
+  grid-template-rows: auto 6rem auto;
+  gap: .25rem;
+  text-align: center;
+  color: var(--lvl-ink);
+  font-size: .86rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.mock-bars span:nth-child(2) {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--lvl-soft);
+}
+
+.mock-bars span:nth-child(2)::before {
+  position: absolute;
+  inset: auto 0 0;
+  height: var(--score);
+  content: '';
+  background: var(--lvl);
+}
+
+.mock-history-table :is(th, td):last-child {
+  white-space: nowrap;
 }
 
 @media (max-width: 35rem) {
