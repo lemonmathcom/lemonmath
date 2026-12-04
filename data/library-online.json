@@ -23941,5 +23941,172 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tnntip",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-goc-noi-tiep-tiep-tuyen-va-day-cung",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Góc nội tiếp và góc tạo bởi tiếp tuyến với dây cung",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 75–78, hướng dẫn 99–101. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Điểm $M$ nằm trên nửa đường tròn đường kính $AB$. Cung $AM$ bằng một phần năm cung nửa đường tròn $AB$. Ba góc tại $M,A,B$ của tam giác $AMB$ lần lượt bằng bao nhiêu?",
+        "answer": "C",
+        "solution": "Góc $M$ chắn đường kính nên bằng $90^\\circ$. Cung $AM$ bằng $36^\\circ$ nên $\\angle ABM=18^\\circ$. Góc còn lại bằng $72^\\circ$.",
+        "options": [
+          "$90^\\circ,60^\\circ,30^\\circ$",
+          "$90^\\circ,70^\\circ,20^\\circ$",
+          "$90^\\circ,72^\\circ,18^\\circ$",
+          "$90^\\circ,18^\\circ,72^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ vuông tại $A$, có $\\angle ABC=30^\\circ$ và nội tiếp đường tròn $(O)$. Các tiếp tuyến tại $A,C$ cắt nhau tại $D$. Tính $\\angle ADC$ theo độ.\n\n![Hai tiếp tuyến tại A và C gặp nhau tại D](/assets/img/dropbox/tn9-ntiep-2.png)",
+        "answer": "120",
+        "solution": "Góc $ABC$ chắn cung nhỏ $AC$ có số đo $60^\\circ$. Hai bán kính $OA,OC$ vuông góc với hai tiếp tuyến, nên $\\angle ADC=180^\\circ-\\angle AOC=120^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Tam giác nhọn $ABC$ nội tiếp $(O)$. Dây $AE$ vuông góc với $BC$ tại $H$. Điểm $D$ đối xứng với $A$ qua $O$ và khác $E$. Gọi $M$ là trung điểm cung nhỏ $DE$. Xét các phát biểu sau.\n\n![Đường kính AD, dây AE và đường thẳng BC vuông góc với AE tại H](/assets/img/dropbox/tn9-ntiep-3.png)",
+        "answer": "TTTF",
+        "solution": "Vì $AD$ là đường kính nên $ED\\perp AE$, do đó $ED\\parallel BC$. Hai góc $ABC$ và $ADC$ cùng chắn cung $AC$ không chứa $B,D$. Hai cung giữa các dây song song từ $B$ tới $E$ và từ $D$ tới $C$ bằng nhau theo cấu hình trong hình, và $M$ chia đôi cung $ED$. Cộng các cung tương ứng cho $\\angle BAM=\\angle MAC$.",
+        "options": [
+          "$ED\\parallel BC$.",
+          "$\\angle ABC=\\angle ADC$.",
+          "$AM$ là tia phân giác của góc $BAC$.",
+          "$\\angle AED=45^\\circ$."
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường tròn bán kính $10$ cm có đường kính $AB$. Dây $AM$ căng cung nhỏ $80^\\circ$. Tiếp tuyến tại $A$ cắt tia $BM$ ở $C$. Tính chu vi tam giác $ABC$ theo xentimét, làm tròn đến hai chữ số thập phân.",
+        "answer": "62.89",
+        "solution": "Tam giác $ABC$ vuông tại $A$ và $\\angle ABC=40^\\circ$. Với $AB=20$ cm, ta có $AC=20\\tan40^\\circ$ và $BC=20/\\cos40^\\circ$. Tổng ba cạnh xấp xỉ $62{,}89$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$ nội tiếp $(O)$, với $B$ thuộc cung lớn $AC$. Gọi $M$ là trung điểm cung nhỏ $AC$. Qua $A$ kẻ dây $AD$ vuông góc với $BM$ tại $H$, cắt cạnh $BC$ tại $K$ khác $B$. Theo cấu hình trong hình, chứng minh tam giác $ABK$ cân tại $B$.\n\n![H là giao điểm vuông góc của dây AD và đường thẳng BM](/assets/img/dropbox/tn9-ntiep-5.png)",
+        "answer": "$BA=BK$.",
+        "solution": "Vì hai cung $AM,MC$ bằng nhau, ta có $\\angle ABM=\\angle MBC$ nên $BH$ là phân giác góc $ABK$. Mặt khác $BH\\perp AK$. Hai tam giác vuông $ABH,KBH$ có cạnh $BH$ chung và hai góc tại $B$ bằng nhau, suy ra $BA=BK$. Đề in ghi $AM$ ở chỗ phải là $BM$, như hình và lời giải gốc xác nhận.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dây $AB$ của đường tròn $(O;R)$ căng cung nhỏ $120^\\circ$. Lấy $C$ trên cung lớn $AB$ và $D$ là trung điểm cung nhỏ $AB$. Một đường tròn tâm $D$ bán kính $0<R'<R$ cắt các đoạn $DA,DB$ tại $P,Q$. Điểm $I$ nằm trên cung lớn $PQ$ của đường tròn tâm $D$. Chứng minh $\\angle ACB=\\angle PIQ$.\n\n![Hai đường tròn, đường tròn nhỏ tâm D chứa ba điểm P, Q và I](/assets/img/dropbox/tn9-ntiep-6.png)",
+        "answer": "Hai góc cùng bằng $60^\\circ$.",
+        "solution": "Góc $ACB$ chắn cung nhỏ $AB$ có số đo $120^\\circ$. Góc $ADB$ chắn cung lớn $AB$ có số đo $240^\\circ$, nên góc ở tâm $PDQ$ của đường tròn nhỏ bằng $120^\\circ$. Vì $I$ nằm trên cung lớn $PQ$, góc $PIQ$ chắn cung nhỏ $PQ$ và bằng $60^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai đường tròn $(O)$ và $(O')$ tiếp xúc ngoài tại $A$. Vẽ hai bán kính $OM$ và $O'N$ song song cùng chiều và không nằm trên đường thẳng $OO'$. Khẳng định nào luôn đúng?",
+        "answer": "C",
+        "solution": "Vẽ tiếp tuyến chung tại $A$. Hai góc tại $A$ giữa mỗi dây $AM,AN$ và tia tiếp tuyến ở phía chứa $M,N$ lần lượt bằng nửa góc ở tâm tương ứng. Vì $OM,O'N$ cùng hướng còn $OA,O'A$ ngược hướng, hai góc ở tâm bù nhau. Vậy $\\angle MAN=90^\\circ$.",
+        "options": [
+          "Tam giác $MAN$ đều.",
+          "Tam giác $MAN$ vuông tại $M$.",
+          "Tam giác $MAN$ vuông tại $A$.",
+          "Tam giác $MAN$ luôn vuông cân."
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ có $\\angle A>90^\\circ$ và $\\angle C=20^\\circ$, với đường cao $BH$ và trung tuyến $AM$. Đường tròn $(O)$ ngoại tiếp tam giác $MCH$. Tính số đo cung nhỏ $MC$ theo độ.",
+        "answer": "40",
+        "solution": "Tam giác $BHC$ vuông tại $H$ và $M$ là trung điểm cạnh huyền $BC$, nên $MH=MC$. Góc nội tiếp $HCM$ bằng $20^\\circ$, do đó cung nhỏ $HM$ bằng $40^\\circ$. Hai dây $HM,MC$ bằng nhau nên hai cung nhỏ bằng nhau.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Trên nửa đường tròn $(O;R)$ đường kính $AB$, lấy $M$ sao cho $AM=R$. Hai tiếp tuyến tại $B,M$ cắt nhau ở $P$. Tia $OP$ cắt nửa đường tròn tại $I$. Xét các phát biểu sau.\n\n![Hai tiếp tuyến tại B và M gặp nhau ở P, tia OP đi qua I](/assets/img/dropbox/tn9-ntiep-9.png)",
+        "answer": "TTTF",
+        "solution": "Cung $AM$ bằng $60^\\circ$, cung $MB$ bằng $120^\\circ$. Góc giữa tiếp tuyến $MP$ và dây $MB$ bằng $60^\\circ$ trong tam giác cân $PMB$, nên tam giác đều. Tia $OP$ chia đôi $\\angle BOM$, cho $\\cos60^\\circ=R/OP$ và $OP=2R$. Vậy $I$ là trung điểm của $OP$ và là tâm đường tròn qua hai tam giác vuông $OBP,OMP$. Do $\\angle BOI=\\angle AOM=60^\\circ$, $I$ và $M$ có cùng khoảng cách tới $AB$, nên $MI\\parallel AB$.",
+        "options": [
+          "Tam giác $PMB$ đều.",
+          "$I$ là tâm đường tròn đi qua $B,P,M,O$.",
+          "$MI\\parallel AB$.",
+          "$OP=R$."
+        ]
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Trên nửa đường tròn $(O;R)$ đường kính $AB$, lấy $M$ sao cho $AM=R$. Gọi $P$ là giao điểm hai tiếp tuyến tại $M,B$. Tính diện tích tứ giác $OMPB$ theo $R$.",
+        "answer": "$R^2\\sqrt3$.",
+        "solution": "Từ $AM=R$ suy ra cung $AM$ bằng $60^\\circ$ và $\\angle BOM=120^\\circ$. Do đó $BM=2R\\sin60^\\circ=R\\sqrt3$. Hai điểm $O,P$ cùng cách đều $B,M$, nên $OP\\perp BM$. Trong tam giác vuông $OBP$, góc $BOP=60^\\circ$ cho $OP=2R$. Diện tích tứ giác bằng $BM\\cdot OP/2=R^2\\sqrt3$.",
+        "options": []
+      }
+    ]
   }
 ]
