@@ -12,7 +12,14 @@
     columns: ['Lần', 'Kỳ thi', 'Thời điểm nộp', 'Điểm tự động', 'Bài đã nộp'],
     review: 'Xem bài', reviewLabel: (name, number) => 'Xem bài đã nộp lần ' + number + ' · ' + name,
     local: 'Đang lưu trên trình duyệt này.', synced: 'Đã đồng bộ bằng mã học tập.',
-    syncing: 'Đang đồng bộ lịch sử…', failed: 'Chưa kết nối được để đồng bộ. Bạn vẫn có thể xem các bài đã lưu trên máy này.'
+    syncing: 'Đang đồng bộ lịch sử…', failed: 'Chưa kết nối được để đồng bộ. Bạn vẫn có thể xem các bài đã lưu trên máy này.',
+    analysis: 'Phân tích câu sai', pickExam: 'Chọn một kỳ thi ở trên để xem dạng Toán thường mất điểm.',
+    noMistakes: 'Chưa có câu mất điểm để luyện lại trong kỳ thi này.',
+    noTopicData: 'Chưa có dữ liệu theo dạng Toán cho phiên bản đề đã nộp.',
+    basis: 'Thống kê từ các lần nộp đề. Tỷ lệ mất điểm tính trên câu đã trả lời, gồm câu sai và câu được điểm một phần. Câu bỏ trống được đếm riêng.',
+    misses: (missed, answered) => answered ? missed + '/' + answered + ' lượt trả lời mất điểm (' + Math.round(missed * 100 / answered) + '%)' : 'Chưa có lượt trả lời',
+    blank: (n) => n + ' lượt bỏ trống', drills: 'Làm lại câu trong đề',
+    retryQuestion: (n) => 'Làm lại câu ' + n, practice: 'Câu tương ứng từ ngân hàng', question: (n) => 'Câu ' + n
   } : {
     empty: 'There are no submitted attempts for this exam.',
     emptyAll: 'There are no submitted attempts yet.',
@@ -23,7 +30,14 @@
     columns: ['Attempt', 'Exam', 'Submitted', 'Auto-marked score', 'Submitted work'],
     review: 'View work', reviewLabel: (name, number) => 'View submitted attempt ' + number + ' · ' + name,
     local: 'Saved in this browser.', synced: 'Synced with your learning code.',
-    syncing: 'Syncing mock exam history…', failed: 'Sync could not connect. Work saved on this device is still available.'
+    syncing: 'Syncing mock exam history…', failed: 'Sync could not connect. Work saved on this device is still available.',
+    analysis: 'Mistake analysis', pickExam: 'Choose an exam above to see the topics where you often lose marks.',
+    noMistakes: 'There are no missed questions to retry for this exam.',
+    noTopicData: 'Topic data is unavailable for this version of the paper.',
+    basis: 'Based on submitted mocks. The rate counts incorrect and partially correct responses among answered questions. Unanswered questions are counted separately.',
+    misses: (missed, answered) => answered ? missed + '/' + answered + ' answered with marks lost (' + Math.round(missed * 100 / answered) + '%)' : 'No answered questions',
+    blank: (n) => n + ' left blank', drills: 'Retry questions from your mock',
+    retryQuestion: (n) => 'Retry question ' + n, practice: 'Related question-bank practice', question: (n) => 'Question ' + n
   };
   const locale = vi ? 'vi-VN' : 'en';
   const date = new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short' });
@@ -205,6 +219,21 @@
     return template.innerHTML;
   }
 
+  function savedStudySpecs(paper) {
+    if (typeof paper?.questions !== 'string') return null;
+    const template = document.createElement('template');
+    template.innerHTML = paper.questions;
+    const meta = template.content.querySelector('template[data-mock-study-specs]');
+    try {
+      const specs = JSON.parse(meta?.content.textContent || 'null');
+      return Array.isArray(specs) && specs.length > 0 && specs.length <= 50 &&
+        specs.every((spec) => Number.isInteger(spec?.no) && spec.no > 0 && spec.no <= 120 &&
+          typeof spec.topic === 'string' && (spec.type === 'tl' || Array.isArray(spec.key) && Array.isArray(spec.steps))) ? specs : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
   async function uploadPaper(id) {
     const paper = await localPaper(id);
     return paper && { ...paper, questions: compactMath(paper.questions), solutions: compactMath(paper.solutions) };
@@ -255,7 +284,7 @@
     return current.promise;
   }
 
-  window.lmMockHistory = { put, read, sync, linked: () => Boolean(codeNow()) };
+  window.lmMockHistory = { put, read, sync, savedStudySpecs, linked: () => Boolean(codeNow()) };
 
   const hub = document.querySelector('[data-mock-history]');
   if (!hub) return;
@@ -263,6 +292,8 @@
   const items = hub.querySelector('[data-mock-history-items]');
   const syncButton = hub.querySelector('[data-mock-sync]');
   const syncStatus = hub.querySelector('[data-mock-sync-status]');
+  const diagnostics = hub.querySelector('[data-mock-diagnostics]');
+  const topicData = JSON.parse(hub.querySelector('[data-mock-topics]')?.textContent || 'null');
   const exams = new Map([...filter.options].filter((option) => option.value).map((option) => [option.value, option]));
   const preset = new URLSearchParams(location.search).get('ky-thi');
   if (exams.has(preset)) filter.value = preset;
@@ -271,6 +302,7 @@
   let hasLoaded = false;
   let loadNumber = 0;
   let displayedCode;
+  let oldTopics = new Map();
 
   function element(tag, text = '') {
     const node = document.createElement(tag);
@@ -332,8 +364,77 @@
     return table;
   }
 
+  function drawDiagnostics(attempts) {
+    if (!diagnostics || !topicData) return;
+    const title = element('h3', L.analysis);
+    if (!filter.value) return diagnostics.replaceChildren(title, element('p', L.pickExam));
+    const exam = topicData.exams[filter.value];
+    const rows = new Map();
+    for (const attempt of attempts) {
+      const revision = attempt.paper?.split(':').at(-1);
+      const current = exam.revisions.includes(revision);
+      const specs = current ? exam.questions : oldTopics.get(attempt.paper);
+      if (!specs || specs.length !== attempt.marks?.length) continue;
+      for (const [index, { no, topic }] of specs.entries()) {
+        const grade = attempt.marks[index];
+        if (!grade || !Object.hasOwn(topicData.topics, topic)) continue;
+        if (!rows.has(topic)) rows.set(topic, { topic, answered: 0, missed: 0, blank: 0, questions: new Map() });
+        const row = rows.get(topic);
+        if (grade.blank) row.blank++;
+        else {
+          row.answered++;
+          if (grade.earned < grade.max) row.missed++;
+        }
+        if (grade.earned < grade.max) row.questions.set((current ? 'current' : revision) + '/' + no, { no, attempt: attempt.id });
+      }
+    }
+    const priorities = [...rows.values()].filter((row) => row.questions.size).sort((a, b) =>
+      b.missed / (b.answered || 1) - a.missed / (a.answered || 1) || b.missed - a.missed || b.blank - a.blank);
+    const entries = priorities.map((row) => {
+      const details = element('details');
+      details.className = 'box box-note mock-diagnostic';
+      const stats = [L.misses(row.missed, row.answered), row.blank ? L.blank(row.blank) : ''].filter(Boolean).join(' · ');
+      details.append(element('summary', topicData.topics[row.topic] + ' · ' + stats));
+      const body = element('div');
+      body.className = 'box-body';
+      const retries = element('ul');
+      for (const { no, attempt } of [...row.questions.values()].sort((a, b) => a.no - b.no)) {
+        const url = new URL(exams.get(filter.value).dataset.url, location.href);
+        url.searchParams.set('lan-lam', attempt);
+        url.searchParams.set('luyen', no);
+        const item = element('li');
+        const anchor = element('a', L.retryQuestion(no));
+        anchor.href = url;
+        item.append(anchor);
+        retries.append(item);
+      }
+      body.append(element('h4', L.drills), retries);
+      const suggestions = exam.practice[row.topic] || [];
+      if (suggestions.length) {
+        const bank = element('ul');
+        for (const suggestion of suggestions) {
+          const item = element('li');
+          const anchor = element('a', L.question(suggestion.no) + ' · ' + (exams.get(suggestion.exam)?.textContent || suggestion.exam.toUpperCase()));
+          anchor.href = suggestion.url;
+          item.append(anchor);
+          bank.append(item);
+        }
+        body.append(element('h4', L.practice), bank);
+      }
+      details.append(body);
+      return details;
+    });
+    if (entries.length) {
+      entries[0].open = true;
+      diagnostics.replaceChildren(title, element('p', L.basis), ...entries);
+    } else {
+      diagnostics.replaceChildren(title, element('p', rows.size || !attempts.length ? L.noMistakes : L.noTopicData));
+    }
+  }
+
   function draw() {
     const attempts = records.filter((entry) => !filter.value || entry.exam === filter.value);
+    drawDiagnostics(attempts);
     if (!attempts.length) {
       items.replaceChildren(element('p', filter.value ? L.empty : L.emptyAll));
       return;
@@ -349,12 +450,22 @@
       displayedCode = code;
       hasLoaded = false;
       records = [];
+      diagnostics?.replaceChildren();
     }
     if (!hasLoaded) items.replaceChildren(element('p', L.loading));
     try {
       const owner = await ownerOf(code);
       const values = (await list()).filter((entry) => visible(entry, owner));
       if (current !== loadNumber || code !== codeNow()) return;
+      if (topicData) {
+        const versions = new Map(values.filter((entry) => topicData.exams[entry.exam] &&
+          typeof entry.paper === 'string' && !topicData.exams[entry.exam].revisions.includes(entry.paper.split(':').at(-1)))
+          .map((entry) => [entry.paper, entry]));
+        const loaded = await Promise.all([...versions].map(async ([id, record]) =>
+          [id, savedStudySpecs(await localPaper(id, record.local === false ? owner : ''))]));
+        if (current !== loadNumber || code !== codeNow()) return;
+        oldTopics = new Map(loaded);
+      }
       const numbers = new Map();
       records = values.filter((entry) => exams.has(entry.exam) && idPattern.test(entry.id) &&
         Number.isSafeInteger(entry.submittedAt) && entry.submittedAt > 0 && entry.submittedAt < 8640000000000000 &&

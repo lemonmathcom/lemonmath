@@ -232,6 +232,21 @@
   white-space: nowrap;
 }
 
+.mock-diagnostic summary {
+  padding: .6rem .9rem;
+  cursor: pointer;
+  color: var(--lvl-ink);
+  font-weight: 700;
+}
+
+.mock-diagnostic[open] summary {
+  background: var(--lvl-soft);
+}
+
+.mock-diagnostic .box-body h4 {
+  margin-top: .7rem;
+}
+
 @media (max-width: 35rem) {
   .mock-toolbar {
     padding: .5rem .65rem;

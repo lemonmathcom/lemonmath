@@ -2,6 +2,7 @@
 
 const { esc } = require('./render.js');
 const papers = require('../data/exam-mock-vietnam.json');
+const mockTopics = require('../data/exam-mock-topics.json');
 const { createHash } = require('node:crypto');
 
 const WORDS = {
@@ -21,7 +22,7 @@ const WORDS = {
     history: 'Lịch sử làm đề', filter: 'Kỳ thi', allExams: 'Tất cả kỳ thi',
     historyNote: 'Kết quả được lưu sau mỗi lần nộp, kể cả khi hết giờ. Chọn một kỳ thi để theo dõi điểm qua các lần làm.',
     syncNote: 'Dùng cùng một mã học tập trên các thiết bị để đồng bộ bài đã nộp, điểm và lời giải.',
-    linkCode: 'Tạo hoặc nhập mã học tập', sync: 'Đồng bộ ngay'
+    linkCode: 'Tạo hoặc nhập mã học tập', sync: 'Đồng bộ ngay', mistakes: 'Phân tích câu sai'
   },
   en: {
     title: 'Maths mock exams', paper: (exam) => 'Maths mock exam · ' + exam,
@@ -39,7 +40,7 @@ const WORDS = {
     history: 'Mock exam history', filter: 'Exam', allExams: 'All exams',
     historyNote: 'Results are saved when you submit or time runs out. Choose an exam to track your scores over time.',
     syncNote: 'Use the same learning code on your devices to sync submitted work, scores and solutions.',
-    linkCode: 'Create or enter a learning code', sync: 'Sync now'
+    linkCode: 'Create or enter a learning code', sync: 'Sync now', mistakes: 'Mistake analysis'
   }
 };
 
@@ -135,6 +136,34 @@ function prepare(paper, bankQuestion) {
   return { sections, count: number - (paper.firstNumber || 1) };
 }
 
+function practiceFor(paper, chapters, questions, practiceBank, root) {
+  const groups = new Map();
+  const usedLinks = new Set(questions.map((q) => q.source));
+  const signature = (prompt) => prompt.toLowerCase().replace(/\\(?:dfrac|tfrac)/g, '\\frac').replace(/[^\p{L}\p{N}]/gu, '');
+  const usedPrompts = new Set(questions.map((q) => signature(q.vi.prompt)));
+  for (const [index, id] of chapters.entries()) {
+    if (!groups.has(id)) groups.set(id, new Set());
+    groups.get(id).add(questions[index].type);
+  }
+  return Object.fromEntries([...groups].map(([topic, types]) => {
+    const seen = new Set(usedPrompts);
+    const rank = ({ ref, question }) => (ref.startsWith(paper.id + '/') ? 2 : 0) + (types.has(question.type) ? 1 : 0);
+    const hits = practiceBank.filter((entry) => entry.topic === topic).sort((a, b) => rank(b) - rank(a));
+    const selected = [];
+    for (const candidate of hits) {
+      const [exam, group, no] = candidate.ref.split('/');
+      const source = exam + '/' + group + '/#cau-' + no;
+      const prompt = signature(candidate.question.vi.prompt);
+      if (usedLinks.has(source) || seen.has(prompt)) continue;
+      selected.push({ url: root + source, exam, no: Number(no) });
+      seen.add(prompt);
+      if (selected.length === 3) break;
+    }
+    if (practiceBank.length && selected.length === 0) throw new Error('No practice questions for ' + paper.id + '/' + topic);
+    return [topic, selected];
+  }));
+}
+
 function mockPage(paper, ctx) {
   const { lang, root, labels, link, linkList, crumb, bankQuestion, markdown } = ctx;
   const L = WORDS[lang];
@@ -149,6 +178,10 @@ function mockPage(paper, ctx) {
   const nav = sections.map((section, i) => link('#phan-' + (i + 1), section.title[lang]));
   const all = sections.flatMap((section) => section.groups.flatMap((group) => group.questions));
   const specs = all.map((q) => answerSpec(q, lang, paper));
+  const chapters = mockTopics.papers[paper.id].join(' ').split(' ');
+  if (chapters.length !== all.length || chapters.some((topic) => !mockTopics.topics[topic])) {
+    throw new Error('Incorrect topic map for ' + paper.id);
+  }
   const byNumber = new Map(specs.map((spec) => [spec.no, spec]));
   const questionHtml = (q, section) => {
     const { no } = q;
@@ -163,7 +196,7 @@ function mockPage(paper, ctx) {
       const context = passage ? '<aside class="box box-note"><div class="box-title">' +
         esc(L.dataset(group[0].no, group.at(-1).no)) + '</div><div class="box-body">' +
         part(passage[lang], 'shared data') + '</div></aside>' : '';
-      return context + group.map((q) => questionHtml(q, section)).join('');
+      return '<div data-mock-group>' + context + group.map((q) => questionHtml(q, section)).join('') + '</div>';
     }).join('');
     return '<h2 id="phan-' + (i + 1) + '">' + esc(section.title[lang]) + '</h2>' + groups;
   }).join('');
@@ -178,8 +211,14 @@ function mockPage(paper, ctx) {
     linkList(all.map(({ no, type, [lang]: item }) => link('#loi-giai-' + no, labels.question + ' ' + no) +
       ' · ' + esc(type === 'tl' ? L.written : item.answer))) + '</div></details>';
   const sources = linkList(paper.sources.map(({ url, title }) => link(url, title[lang])));
-  const revision = createHash('sha256').update(JSON.stringify({ minutes, sections, specs })).digest('hex').slice(0, 12);
-  const data = JSON.stringify(specs).replace(/</g, '\\u003c');
+  const fingerprint = (language) => createHash('sha256').update(JSON.stringify({
+    minutes, sections, specs: language === lang ? specs : all.map((q) => answerSpec(q, language, paper))
+  })).digest('hex').slice(0, 12);
+  const revision = fingerprint(lang);
+  const alternateRevision = fingerprint(lang === 'vi' ? 'en' : 'vi');
+  const classified = specs.map((spec, index) => ({ ...spec, topic: chapters[index] }));
+  const data = JSON.stringify(classified).replace(/</g, '\\u003c');
+  const practice = practiceFor(paper, chapters, all, ctx.practiceBank || [], root);
   const submit = '<button class="btn" type="submit">' + esc(L.submit) + '</button>';
   const form = '<div class="mock-intro" data-mock-intro><p>' + esc(L.help) + '</p>' +
     '<button type="button" class="btn" data-mock-start hidden>' + esc(L.start) + '</button></div>' +
@@ -193,10 +232,16 @@ function mockPage(paper, ctx) {
   const historyUrl = root + 'de-thi-thu/?ky-thi=' + paper.id + '#lich-su';
   return {
     id: paper.id, name, suffix: paper.id + '/de-thi-thu', title, description: summary, online: true,
+    topics: {
+      revisions: [revision, alternateRevision],
+      questions: classified.map(({ no, type, topic }) => ({ no, type, topic })),
+      practice
+    },
     body: crumb(link(root + 'de-thi-thu/', L.title), link(root + paper.id + '/', name)) +
       '<header class="gradehead"><div><h1>' + esc(title) + '</h1><p class="lead">' + esc(summary) + '</p></div></header>' +
-      '<div class="prose" data-mock-exam="' + paper.id + '" data-revision="' + revision + '" data-minutes="' + minutes + '">' +
-      '<p>' + link(historyUrl, L.history) + '</p><div data-mock-live>' +
+      '<div class="prose" data-mock-exam="' + paper.id + '" data-revision="' + revision + '" data-alternate-revision="' + alternateRevision +
+      '" data-minutes="' + minutes + '">' +
+      '<p>' + link(historyUrl, L.history) + ' · ' + link(historyUrl.replace('#lich-su', '#phan-tich'), L.mistakes) + '</p><div data-mock-live>' +
       part(paper.format[lang], 'format') + (['vact', 'tsa', 'h-sca'].includes(paper.id) ? '<p>' + esc(L.rawScore) + '</p>' : '') + form +
       '<script type="application/json" data-mock-keys>' + data + '</script><template data-mock-review>' +
       '<section data-mock-solutions id="dap-an"><h2>' + esc(L.solutions) + '</h2>' + answerKey + solutions + '</section></template></div>' +
@@ -209,6 +254,10 @@ function mockPages(ctx) {
   const { lang, root, labels, link, linkList, crumb, journeyUrl } = ctx;
   const L = WORDS[lang];
   const entries = papers.map((paper) => mockPage(paper, ctx));
+  const topicData = JSON.stringify({
+    topics: Object.fromEntries(Object.entries(mockTopics.topics).map(([id, title]) => [id, title[lang]])),
+    exams: Object.fromEntries(entries.map((entry) => [entry.id, entry.topics]))
+  }).replace(/</g, '\\u003c');
   const sync = journeyUrl ? '<div class="mock-sync"><p>' + esc(L.syncNote) + '</p><div class="mock-actions">' +
     link(journeyUrl, L.linkCode) + '<button type="button" class="btn btn-ghost" data-mock-sync hidden>' +
     esc(L.sync) + '</button></div><p data-mock-sync-status role="status"></p></div>' : '';
@@ -218,7 +267,8 @@ function mockPages(ctx) {
     '<label class="mock-history-filter" hidden>' + esc(L.filter) + ' <select>' +
     '<option value="">' + esc(L.allExams) + '</option>' +
     entries.map((paper) => '<option value="' + paper.id + '" data-url="' + esc(root + paper.suffix + '/') + '">' +
-      esc(paper.name) + '</option>').join('') + '</select></label><div data-mock-history-items></div></section>';
+      esc(paper.name) + '</option>').join('') + '</select></label><div id="phan-tich" data-mock-diagnostics></div>' +
+      '<script type="application/json" data-mock-topics>' + topicData + '</script><div data-mock-history-items></div></section>';
   return [{
     suffix: 'de-thi-thu', title: L.title, description: L.lead, history: true,
     body: crumb(link(root, labels.title)) + '<header class="gradehead"><div><h1>' + esc(L.title) +

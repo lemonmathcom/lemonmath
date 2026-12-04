@@ -1,0 +1,101 @@
+{
+  "topics": {
+    "alg": { "vi": "Phương trình và bất phương trình", "en": "Equations and inequalities" },
+    "model": { "vi": "Mô hình đại số và phần trăm", "en": "Algebraic modelling and percentages" },
+    "quad": { "vi": "Hàm bậc hai và tối ưu parabol", "en": "Quadratics and parabola optimisation" },
+    "diff": { "vi": "Đạo hàm, tiếp tuyến và khảo sát hàm số", "en": "Derivatives, tangents and curve sketching" },
+    "opt": { "vi": "Tối ưu thực tế bằng đạo hàm", "en": "Applied optimisation with derivatives" },
+    "int": { "vi": "Nguyên hàm và tính tích phân", "en": "Antiderivatives and definite integrals" },
+    "area": { "vi": "Tích phân tính diện tích và thể tích", "en": "Area and volume by integration" },
+    "motion": { "vi": "Chuyển động và tốc độ biến thiên", "en": "Motion and rates of change" },
+    "exp": { "vi": "Mũ, logarit và tăng trưởng", "en": "Exponentials, logarithms and growth" },
+    "seq": { "vi": "Dãy số và cấp số", "en": "Sequences and progressions" },
+    "geo": { "vi": "Hình học phẳng và tọa độ Oxy", "en": "Plane geometry and Oxy coordinates" },
+    "trig": { "vi": "Phương trình lượng giác", "en": "Trigonometric equations" },
+    "space": { "vi": "Hình học không gian và thể tích khối", "en": "Solid geometry and volumes" },
+    "xyz": { "vi": "Véc-tơ, đường, mặt phẳng và mặt cầu Oxyz", "en": "Vectors, lines, planes and spheres in Oxyz" },
+    "count": { "vi": "Tổ hợp, đếm và nhị thức Newton", "en": "Combinatorics, counting and binomial expansion" },
+    "prob": { "vi": "Xác suất, kể cả xác suất có điều kiện", "en": "Probability and conditional probability" },
+    "data": { "vi": "Thống kê, bảng số liệu và biểu đồ", "en": "Statistics, tables and charts" },
+    "logic": { "vi": "Suy luận logic và chia hết", "en": "Logical and divisibility reasoning" }
+  },
+  "papers": {
+    "hsa": [
+      "alg exp model alg alg int motion area diff diff",
+      "opt exp exp exp exp exp geo geo geo geo",
+      "xyz space xyz xyz space prob count prob prob prob",
+      "data data data data data model alg int opt exp",
+      "geo geo space prob prob data motion data xyz area"
+    ],
+    "vact": [
+      "alg alg diff area seq space xyz prob model diff",
+      "seq prob seq seq alg alg data data xyz xyz",
+      "xyz geo geo geo diff diff area prob prob prob"
+    ],
+    "tsa": [
+      "model quad diff quad diff motion int opt exp exp",
+      "exp exp geo xyz geo xyz data data count prob",
+      "logic logic logic model diff motion exp space data logic",
+      "diff exp space exp int exp motion logic count geo"
+    ],
+    "spt": [
+      "int exp model alg opt opt diff exp exp exp",
+      "geo geo xyz prob prob data diff motion count data",
+      "area xyz diff prob space"
+    ],
+    "h-sca": [
+      "int area motion opt diff opt alg alg quad alg",
+      "exp exp exp exp xyz geo space space space data",
+      "diff xyz prob exp area data data data model model",
+      "count area alg model diff seq space prob data data"
+    ],
+    "v-sat": [
+      "xyz diff seq alg diff int area space prob prob",
+      "motion int exp space prob diff alg int xyz diff",
+      "prob space exp space data"
+    ],
+    "sp2e": [
+      "diff trig diff diff exp opt area xyz xyz prob",
+      "diff seq diff xyz data space diff exp motion xyz",
+      "prob data"
+    ],
+    "bo-cong-an": [
+      "motion diff diff int area int opt quad quad model",
+      "quad seq exp exp exp space geo xyz xyz geo",
+      "geo xyz data data diff int xyz xyz xyz xyz",
+      "area prob space int prob"
+    ]
+  },
+  "newQuestions": {
+    "hsa": "prob area exp xyz data diff",
+    "vact": "data data logic diff count geo",
+    "tsa": "opt exp alg seq exp space",
+    "spt": "int exp xyz count diff space",
+    "h-sca": "motion motion count area exp space",
+    "v-sat": "diff diff seq int prob space",
+    "sp2e": "diff trig diff space diff exp",
+    "bo-cong-an": "diff exp int xyz prob space"
+  },
+  "bankTopics": {
+    "hsa/hsa-so-dai-so": "alg model alg alg exp alg model model alg model alg model alg alg alg model model alg alg exp",
+    "hsa/hsa-ham-so-dao-ham": "diff int diff diff motion diff area opt int diff opt diff motion opt diff int opt area diff opt",
+    "hsa/hsa-mu-logarit-day-so": "exp exp seq seq exp exp exp exp exp seq exp seq exp exp exp seq exp exp seq exp",
+    "hsa/hsa-hinh-phang-toa-do": "geo",
+    "hsa/hsa-hinh-khong-gian": "space xyz xyz space xyz space xyz space xyz xyz space xyz xyz space space xyz space xyz space xyz",
+    "hsa/hsa-to-hop-xac-suat": "count prob count prob prob prob prob count prob prob prob prob count prob count count prob prob prob prob",
+    "hsa/hsa-xu-li-so-lieu": "data",
+    "vact/vact-dai-so-phuong-trinh": "alg quad alg alg quad alg alg model alg model quad alg alg quad alg alg alg quad alg alg",
+    "vact/vact-ham-so-giai-tich": "diff motion int diff opt area diff motion int diff opt area diff motion int area diff opt opt int",
+    "vact/vact-mu-logarit-day-so": "exp seq exp exp seq exp exp exp exp exp seq exp exp seq exp exp exp exp seq exp",
+    "vact/vact-hinh-hoc": "geo space xyz geo space xyz geo geo xyz geo space xyz geo space xyz xyz geo space space xyz",
+    "vact/vact-xac-suat-thong-ke": "count data data prob data data prob data prob prob data data prob data data data prob data prob prob",
+    "vact/vact-toan-thuc-te": "motion logic model model logic model model alg model model logic model model count geo model model model logic model",
+    "tsa/tsa-dai-so-ham-so": "alg quad model alg diff quad alg diff alg quad alg diff model diff alg quad quad model alg diff",
+    "tsa/tsa-giai-tich": "diff int motion diff area motion diff int opt motion diff int motion area diff int motion diff opt int",
+    "tsa/tsa-mu-log-day-so": "exp seq exp exp seq exp exp seq exp exp exp seq exp seq exp seq exp exp exp seq",
+    "tsa/tsa-hinh-hoc": "geo space xyz geo space xyz geo geo geo xyz geo space xyz space geo space xyz xyz geo space",
+    "tsa/tsa-xac-suat-thong-ke": "prob data data prob data data count data prob data prob data prob data count data data data count data",
+    "tsa/tsa-tu-duy-logic": "logic"
+  },
+  "extra": { "trig": ["ap-precalculus/apprecalc-trig-equations-polar/16", "ib-aa/ibaa-geometry-trigonometry/9", "gaokao/gaokao-trig-triangles/13"] }
+}

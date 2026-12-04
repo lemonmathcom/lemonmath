@@ -22,7 +22,11 @@
     unavailable: 'Trình duyệt hiện không mở được bài đã nộp.',
     syncing: 'Đã lưu trên trình duyệt, đang đồng bộ…', synced: 'Đã lưu và đồng bộ bằng mã học tập.',
     syncLater: 'Đã lưu trên trình duyệt. Mở Lịch sử làm đề để thử đồng bộ lại.',
-    loading: 'Đang mở bài đã nộp…', date: 'Ngày nộp', elapsed: 'Thời gian làm bài', history: 'Xem lịch sử làm đề'
+    loading: 'Đang mở bài đã nộp…', date: 'Ngày nộp', elapsed: 'Thời gian làm bài', history: 'Xem lịch sử làm đề',
+    retryMisses: 'Làm lại câu mất điểm', retryTitle: 'Luyện lại câu mất điểm',
+    retryHint: 'Làm lại câu sai, câu được điểm một phần và câu bỏ trống. Lượt luyện này giữ nguyên điểm của bài đã nộp.',
+    checkRetry: 'Chấm lượt luyện', retryAgain: 'Làm lại lượt luyện', retryBack: 'Xem bài đã nộp',
+    retryUnavailable: 'Chưa thể chấm lại câu đã chọn. Bạn có thể mở bài đã nộp để xem lời giải.'
   } : {
     result: 'Exam results', submitted: 'Your exam was submitted.', expired: 'Time is up. Your exam was submitted automatically.',
     progress: (done, total) => `${done}/${total} questions complete`,
@@ -40,7 +44,11 @@
     unavailable: 'This browser could not open the submitted attempt.',
     syncing: 'Saved in this browser. Syncing…', synced: 'Saved and synced with your learning code.',
     syncLater: 'Saved in this browser. Open exam history to try syncing again.',
-    loading: 'Opening submitted work…', date: 'Submitted', elapsed: 'Time taken', history: 'View exam history'
+    loading: 'Opening submitted work…', date: 'Submitted', elapsed: 'Time taken', history: 'View exam history',
+    retryMisses: 'Retry missed questions', retryTitle: 'Retry missed questions',
+    retryHint: 'Try incorrect, partially correct and unanswered questions again. This practice keeps your original score.',
+    checkRetry: 'Check practice answers', retryAgain: 'Practise again', retryBack: 'View submitted work',
+    retryUnavailable: 'This question cannot be marked again here. Open your submitted work to review the solution.'
   };
   const query = (name) => exam.querySelector(`[data-mock-${name}]`);
   const form = query('form');
@@ -63,6 +71,7 @@
   const questions = bindQuestions(form, specs);
   const historyHref = exam.querySelector('a[href$="#lich-su"]')?.href;
   const archiveId = new URLSearchParams(location.search).get('lan-lam');
+  const retryMode = new URLSearchParams(location.search).get('luyen');
   let attempt;
   let interval;
 
@@ -100,8 +109,8 @@
     return null;
   }
 
-  function readAnswers() {
-    return questions.map(({ selectable, fields }) => selectable
+  function readAnswers(paperQuestions = questions) {
+    return paperQuestions.map(({ selectable, fields }) => selectable
       ? fields.filter((field) => field.checked).map((field) => field.value)
       : fields.map((field) => field.value));
   }
@@ -235,11 +244,17 @@
       max: marks.reduce((sum, entry) => sum + (entry?.max || 0), 0)
     };
     const questionContent = query('questions');
-    const paper = questionContent && {
-      id: record.paper, lang: document.documentElement.lang,
-      specs: specs.map(({ no, type }) => ({ no, type })),
-      questions: questionContent.innerHTML, solutions: review.innerHTML
-    };
+    let paper;
+    if (questionContent) {
+      const meta = document.createElement('template');
+      meta.dataset.mockStudySpecs = '';
+      meta.content.append(document.createTextNode(JSON.stringify(specs)));
+      paper = {
+        id: record.paper, lang: document.documentElement.lang,
+        specs: specs.map(({ no, type }) => ({ no, type })),
+        questions: questionContent.innerHTML + meta.outerHTML, solutions: review.innerHTML
+      };
+    }
     const status = element('p', '');
     status.setAttribute('role', 'status');
     archiveAttempt(record, paper, status);
@@ -253,6 +268,7 @@
     retry.addEventListener('click', start);
     actions.append(link('#dap-an', L.all), retry);
     if (historyHref) actions.append(link(historyHref, L.history));
+    if (marks.some(lostMarks)) actions.append(link(attemptUrl(attempt.id, 'tap'), L.retryMisses));
     renderSummary(result, L.result, record);
     result.append(status, actions);
     form.after(review.content.cloneNode(true));
@@ -362,9 +378,105 @@
     return markup;
   }
 
+  const lostMarks = (score) => score && score.earned < score.max;
+
+  function attemptUrl(id, retry) {
+    const url = new URL(location.pathname, location.href);
+    url.searchParams.set('lan-lam', id);
+    if (retry) url.searchParams.set('luyen', retry);
+    return url;
+  }
+
+  function renderRetake(target, saved, currentPaper) {
+    const { record, paper } = saved;
+    const back = link(attemptUrl(record.id), L.retryBack);
+    const archivedSpecs = window.lmMockHistory.savedStudySpecs(paper);
+    const sameEdition = [exam.dataset.revision, exam.dataset.alternateRevision].includes(record.paper.split(':').at(-1));
+    const grading = archivedSpecs || (sameEdition ? specs : null);
+    const selected = grading?.filter((spec, index) => lostMarks(record.marks[index]) &&
+      (retryMode === 'tap' || String(spec.no) === retryMode));
+    if (!selected?.length) {
+      target.replaceChildren(element('h2', L.retryTitle), element('p', L.retryUnavailable), back);
+      return;
+    }
+
+    const useArchive = Boolean(archivedSpecs);
+    const archiveLanguage = useArchive ? paper.lang : document.documentElement.lang;
+    const questionsNode = element('div', '');
+    questionsNode.lang = archiveLanguage;
+    questionsNode.append(useArchive ? snapshotMarkup(paper.questions, record.local === false) : currentPaper.questions);
+    const chosen = new Set(selected.map((spec) => 'cau-' + spec.no));
+    const groups = [...questionsNode.querySelectorAll('[data-mock-group]')];
+    for (const group of groups) {
+      const cards = [...group.querySelectorAll('section[id^="cau-"]')];
+      if (!cards.some((card) => chosen.has(card.id))) group.remove();
+      else cards.filter((card) => !chosen.has(card.id)).forEach((card) => card.remove());
+    }
+    questionsNode.querySelectorAll(':scope > ul, :scope > h2').forEach((element) => element.remove());
+    const retake = element('form', '');
+    retake.dataset.mockForm = '';
+    retake.autocomplete = 'off';
+    retake.append(questionsNode);
+    const check = element('button', L.checkRetry);
+    check.type = 'submit';
+    check.className = 'btn';
+    retake.append(check);
+    const retakeQuestions = bindQuestions(questionsNode, selected);
+    retake.reset();
+    const reviewNode = element('div', '');
+    reviewNode.lang = archiveLanguage;
+    reviewNode.dataset.mockSolutions = '';
+    reviewNode.id = 'dap-an';
+    reviewNode.hidden = true;
+    const solutionMarkup = useArchive ? snapshotMarkup(paper.solutions, record.local === false) : currentPaper.solutions;
+    for (const spec of selected) {
+      const detail = solutionMarkup.querySelector('#loi-giai-' + spec.no);
+      if (detail) reviewNode.append(detail);
+    }
+    const result = element('p', '');
+    result.setAttribute('role', 'status');
+    result.tabIndex = -1;
+    const again = element('button', L.retryAgain);
+    again.type = 'button';
+    again.className = 'btn btn-ghost';
+    again.hidden = true;
+    again.addEventListener('click', () => {
+      retake.reset();
+      retakeQuestions.forEach(({ fields, feedback }) => {
+        fields.forEach((field) => { field.disabled = false; });
+        feedback.hidden = true;
+      });
+      reviewNode.hidden = true;
+      check.hidden = false;
+      again.hidden = true;
+      result.textContent = '';
+      retakeQuestions[0].fields[0]?.focus();
+    });
+    retake.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (check.hidden) return;
+      const answers = readAnswers(retakeQuestions);
+      const scores = retakeQuestions.map((spec, index) => mark(spec, answers[index]));
+      renderMarks(retakeQuestions, scores);
+      result.textContent = L.correct(scores.filter((score) => score.earned === score.max).length, scores.length);
+      check.hidden = true;
+      again.hidden = false;
+      reviewNode.hidden = false;
+      renderMath(reviewNode);
+      result.focus();
+    });
+    target.replaceChildren(element('h2', L.retryTitle), element('p', L.retryHint), back, retake, result, again, reviewNode);
+    renderMath(questionsNode);
+    target.querySelector('h2').tabIndex = -1;
+    target.querySelector('h2').focus();
+  }
+
   async function showArchive(id) {
     const target = query('archive');
     const back = link(location.pathname, L.back);
+    const currentPaper = retryMode && {
+      questions: query('questions').cloneNode(true), solutions: review.content.cloneNode(true)
+    };
     query('live').remove();
     target.append(element('p', L.loading), back);
     target.hidden = false;
@@ -375,6 +487,10 @@
       }
       if (!saved || saved.record.exam !== exam.dataset.mockExam) {
         target.replaceChildren(element('p', L.missing), back);
+        return;
+      }
+      if (retryMode) {
+        renderRetake(target, saved, currentPaper);
         return;
       }
       const { record, paper } = saved;
@@ -394,6 +510,7 @@
       const actions = element('div', '');
       actions.className = 'mock-actions';
       actions.append(link('#dap-an', L.all), back);
+      if (record.marks.some(lostMarks)) actions.append(link(attemptUrl(record.id, 'tap'), L.retryMisses));
       details.append(actions);
       target.replaceChildren(details, questionsNode, solutionsNode);
       renderMath(target);

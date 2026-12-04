@@ -6,6 +6,7 @@ const { esc, render } = require('./render.js');
 const { exams: originalExams } = require('../data/question-bank-exams.json');
 const vietnamExams = require('../data/question-bank-vietnam.json');
 const { mockPages, mockTitle, hasMock } = require('./vietnam-mock-exams.js');
+const mockTopics = require('../data/exam-mock-topics.json');
 
 const WORDS = {
   en: {
@@ -38,6 +39,34 @@ function bankQuestion(sourceId, topicId, number) {
   if (!question) throw new Error('Missing exam bank question ' + [sourceId, topicId, number].join('/'));
   return { ...question, source: sourceId + '/' + topicId + '/#cau-' + number };
 }
+
+function mockPracticeBank() {
+  const candidates = [];
+  const add = (source, questions, tagString) => {
+    const tags = tagString.split(' ');
+    if (tags.length !== 1 && tags.length !== questions.length) throw new Error('Incorrect practice tags for ' + source);
+    questions.forEach((question, index) => {
+      const topic = tags.length === 1 ? tags[0] : tags[index];
+      if (!mockTopics.topics[topic]) throw new Error('Unknown practice topic ' + topic);
+      candidates.push({ ref: source + '/' + question.no, topic, question });
+    });
+  };
+  for (const [source, tags] of Object.entries(mockTopics.bankTopics)) {
+    const [exam, topic] = source.split('/');
+    add(source, originalById.get(exam).topics[topic].questions, tags);
+  }
+  for (const [exam, tags] of Object.entries(mockTopics.newQuestions)) {
+    add(exam + '/cau-hoi-moi', practiceById.get(exam).questions, tags);
+  }
+  for (const [topic, refs] of Object.entries(mockTopics.extra)) {
+    for (const ref of refs) {
+      const [exam, group, no] = ref.split('/');
+      add(exam + '/' + group, [bankQuestion(exam, group, Number(no))], topic);
+    }
+  }
+  return candidates;
+}
+const practiceBank = mockPracticeBank();
 
 const vietnamById = new Map(vietnamExams.map((exam) => {
   const original = originalById.get(exam.id);
@@ -133,7 +162,7 @@ function examBankPages(lang, root, examRoot, journeyUrl) {
       });
     }
   }
-  return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown, journeyUrl }));
+  return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown, journeyUrl, practiceBank }));
 }
 
 module.exports = { examBankPages, examBankTitle: (lang) => WORDS[lang].title };

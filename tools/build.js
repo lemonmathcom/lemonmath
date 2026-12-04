@@ -659,7 +659,7 @@ function writeExamBank(lang) {
   const bankLastmod = maxDay(['data/question-bank-exams.json', 'data/question-bank-vietnam.json'].map((file) => isoDay(gitDate(file))));
   const mockScript = 'assets/vietnam-mock-exam.js', mockStyle = 'assets/vietnam-mock-exam.css';
   const historyScript = 'assets/vietnam-mock-history.js';
-  const mockFiles = ['data/exam-mock-vietnam.json', 'tools/vietnam-mock-exams.js', mockScript, mockStyle, historyScript];
+  const mockFiles = ['data/exam-mock-vietnam.json', 'data/exam-mock-topics.json', 'tools/vietnam-mock-exams.js', mockScript, mockStyle, historyScript];
   const mockLastmod = maxDay([bankLastmod, ...mockFiles.map((file) => isoDay(gitDate(file)))]);
   const journeyUrl = API_URL ? '/' + journeyDir(lang) + '/#jr-save' : '';
   for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/', journeyUrl)) {
