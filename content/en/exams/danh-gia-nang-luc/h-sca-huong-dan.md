@@ -14,7 +14,7 @@ H-SCA is the subject-specific assessment at Ho Chi Minh City University of Educa
 
 ## Format and use in admissions
 
-The maths sample in the format introduced from 2025 has 40 questions in 90 minutes: 25 standalone objective questions, five objective questions using shared data, and ten numerical-entry questions. H-SCA offers Maths, Literature, English, Physics, Chemistry and Biology. Read the notice for your year to confirm the format and calendar of your subject.
+The maths sample in the format introduced from 2025 has 40 questions in 90 minutes: 20 single-answer questions, five multiple-answer questions, five single-answer questions using two sets of shared data, and ten numerical-entry questions. H-SCA offers Maths, Literature, English, Physics, Chemistry and Biology. Read the notice for your year to confirm the format and calendar of your subject.
 
 In HCMUE's 2026 admissions scheme, some routes combined a specialised assessment score in the main subject with upper-secondary results in other subjects. Individual programmes set the combinations and conditions. In the admissions notice, record the main subject, the test year the programme accepts and any documents you need.
 
@@ -34,7 +34,7 @@ Set a timer before you practise and note the point at which you first get stuck.
 
 Open the [selected questions from the bank](/exams/question-bank/h-sca/chon-loc/) or try the [new questions in the exam style](/exams/question-bank/h-sca/cau-hoi-moi/).
 
-[Take the maths mock exam](/exams/question-bank/h-sca/de-thi-thu/). The answer key and worked solutions are at the end.
+[Take the maths mock exam](/exams/question-bank/h-sca/de-thi-thu/). The mock exam is timed. Submit to see your automatically marked score and the worked solutions.
 
 Lemonmath wrote these short tasks to help you practise individual skills. Try each task, use the hint if you get stuck, then open the solution to check your reasoning.
 

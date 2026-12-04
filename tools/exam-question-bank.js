@@ -133,7 +133,7 @@ function examBankPages(lang, root, examRoot) {
       });
     }
   }
-  return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown, questionOptions }));
+  return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown }));
 }
 
 module.exports = { examBankPages, examBankTitle: (lang) => WORDS[lang].title };

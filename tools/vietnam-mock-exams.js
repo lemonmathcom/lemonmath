@@ -2,21 +2,107 @@
 
 const { esc } = require('./render.js');
 const papers = require('../data/exam-mock-vietnam.json');
+const { createHash } = require('node:crypto');
 
 const WORDS = {
   vi: {
     title: 'Đề thi thử Toán', paper: (exam) => 'Đề thi thử Toán · ' + exam,
-    time: (minutes) => minutes + ' phút', answers: 'Bảng đáp án', solutions: 'Lời giải chi tiết',
-    lead: 'Chọn kỳ thi để làm thử phần Toán. Bảng đáp án và lời giải nằm cuối mỗi đề.',
-    jump: 'Đến bảng đáp án', dataset: (first, last) => 'Dữ kiện dùng cho câu ' + first + '–' + last
+    time: (minutes) => minutes + ' phút', practice: 'thời lượng luyện phần Toán',
+    answers: 'Bảng đáp án', solutions: 'Lời giải chi tiết',
+    lead: 'Chọn kỳ thi để làm bài có bấm giờ. Sau khi nộp, xem điểm và lời giải từng câu.',
+    dataset: (first, last) => 'Dữ kiện dùng cho câu ' + first + '–' + last,
+    start: 'Bắt đầu làm bài', submit: 'Nộp bài', timeLeft: 'Thời gian còn lại',
+    help: 'Đồng hồ bắt đầu khi bạn bấm nút. Hệ thống tự nộp khi hết giờ. Bạn có thể tải lại trang để tiếp tục bài đang làm.',
+    written: 'Bài làm tự luận', choose: 'Chọn', true: 'Đúng', false: 'Sai',
+    item: 'Mục', part: 'Ý', answerInput: 'Đáp số',
+    numberHint: 'Nhập số hoặc phân số, ví dụ 2,5 hoặc 5/2.',
+    requireJs: 'Bật JavaScript để làm bài, bấm giờ và xem kết quả.',
+    rawScore: 'Điểm luyện tập được tính từ các câu trong đề này.'
   },
   en: {
     title: 'Maths mock exams', paper: (exam) => 'Maths mock exam · ' + exam,
-    time: (minutes) => minutes + ' minutes', answers: 'Answer key', solutions: 'Worked solutions',
-    lead: 'Choose an exam to practise its maths section. The answer key and worked solutions are at the end of each paper.',
-    jump: 'Go to the answer key', dataset: (first, last) => 'Information for questions ' + first + '–' + last
+    time: (minutes) => minutes + ' minutes', practice: 'practice time for maths',
+    answers: 'Answer key', solutions: 'Worked solutions',
+    lead: 'Choose a timed maths mock exam. Submit your answers to see your score and the worked solutions.',
+    dataset: (first, last) => 'Information for questions ' + first + '–' + last,
+    start: 'Start the exam', submit: 'Hand in', timeLeft: 'Time remaining',
+    help: 'The countdown starts when you press Start. Your answers are submitted when time runs out. Reloading the page keeps your attempt.',
+    written: 'Written response', choose: 'Choose', true: 'True', false: 'False',
+    item: 'Item', part: 'Part', answerInput: 'Answer',
+    numberHint: 'Enter a number or a fraction, such as 2.5 or 5/2.',
+    requireJs: 'Enable JavaScript to take the timed exam and view your results.',
+    rawScore: 'Your practice score is based on the questions in this paper.'
   }
 };
+
+const GRADE_STEPS = {
+  'v-sat': { mc: [0, 600], tf: [0, 100, 200, 300, 600], match: [0, 150, 300, 450, 600], sa: [0, 600] },
+  spt: { mc: [0, 25], tf: [0, 10, 25, 50, 100], sa: [0, 25] },
+  sp2e: { mc: [0, 25], tf: [0, 25, 50, 75, 100], sa: [0, 25, 50] },
+  'h-sca': { multi: [0, 50, 100] }
+};
+
+function answerSpec(q, lang, paper) {
+  const { no, type } = q;
+  const { answer, prompt, options } = q[lang];
+  const fail = () => { throw new Error('Invalid online exam answer ' + paper.id + '/' + no + '/' + lang); };
+  if (type === 'tl') return { no, type };
+  let key;
+  let choices;
+  if (type === 'match') {
+    choices = Array.from(prompt.matchAll(/^\s*(?:-\s+)?(?:\*\*)?([A-F])\./gm), (match) => match[1]);
+    const pairs = Array.from(answer.matchAll(/([1-4])\s*[-–]\s*([A-F])/g));
+    key = pairs.toSorted((a, b) => Number(a[1]) - Number(b[1])).map((match) => match[2]);
+    if (pairs.map((match) => match[1]).sort().join('') !== '1234' || key.some((value) => !choices.includes(value))) fail();
+  } else if (type === 'sa') {
+    key = paper.id === 'sp2e' ? Array.from(answer.matchAll(/[ab]\)\s*([^;]+)/g), (part) => part[1].trim()) : [answer.trim()];
+    const numeric = /^[+-]?(?:\d+(?:[.,]\d+)?|[.,]\d+|\d+\/[1-9]\d*)$/;
+    if (key.length !== (paper.id === 'sp2e' ? 2 : 1) || key.some((part) => !numeric.test(part))) fail();
+  } else if (type === 'tf') {
+    key = answer.trim().split(/\s+/).map((value) => ({ Đ: 'T', S: 'F', T: 'T', F: 'F' })[value]);
+    if (key.length !== 4 || options.length !== 4 || key.some((value) => !value)) fail();
+  } else {
+    key = answer.trim().split(/\s+/).sort();
+    if (options.length < 4 || new Set(key).size !== key.length || key.some((value) => !/^[A-E]$/.test(value) || 'ABCDE'.indexOf(value) >= options.length) ||
+      (type === 'mc' ? key.length !== 1 : type !== 'multi' || key.length < 2)) fail();
+  }
+  return { no, type, key, choices, steps: GRADE_STEPS[paper.id]?.[type] || [0, 100] };
+}
+
+function answerFields(q, spec, lang, part) {
+  const L = WORDS[lang];
+  const { no, type, key, choices } = spec;
+  const optionText = (value) => part(value, no + '/option').replace(/^<p>|<\/p>\s*$/g, '');
+  const name = 'q' + no;
+  const select = (index, items, label) => '<select name="' + name + '-' + index + '" aria-label="' + esc(label) + '">' +
+    '<option value="">' + esc(L.choose) + '</option>' +
+    items.map(([code, label]) => '<option value="' + code + '">' + esc(label) + '</option>').join('') + '</select>';
+  if (type === 'mc' || type === 'multi') {
+    const inputType = type === 'mc' ? 'radio' : 'checkbox';
+    return '<div class="mock-choices">' + q[lang].options.map((value, i) => {
+      const letter = 'ABCDE'[i];
+      return '<label class="mock-choice"><input type="' + inputType + '" name="' + name + '" value="' + letter + '">' +
+        '<span><b>' + letter + '.</b> ' + optionText(value) + '</span></label>';
+    }).join('') + '</div>';
+  }
+  if (type === 'tf') {
+    return '<div class="mock-choices">' + q[lang].options.map((value, i) => {
+      const letter = 'abcd'[i];
+      return '<label class="mock-choice mock-pair"><span><b>' + letter + ')</b> ' + optionText(value) + '</span>' +
+        select(i, [['T', L.true], ['F', L.false]], L.part + ' ' + letter) + '</label>';
+    }).join('') + '</div>';
+  }
+  if (type === 'match') {
+    return '<div class="mock-entries">' + key.map((_, i) => '<label>' + esc(L.item + ' ' + (i + 1)) +
+      select(i, choices.map((letter) => [letter, letter]), L.item + ' ' + (i + 1)) + '</label>').join('') + '</div>';
+  }
+  if (type === 'sa') {
+    return '<div class="mock-entries">' + key.map((_, i) => '<label>' +
+      esc(key.length > 1 ? L.part + ' ' + 'ab'[i] : L.answerInput) + '<input type="text" name="' + name + '-' + i +
+      '" maxlength="36" autocomplete="off" spellcheck="false" aria-describedby="mock-number-hint"></label>').join('') + '</div>';
+  }
+  return '<label class="mock-written">' + esc(L.written) + '<textarea name="' + name + '-0" rows="4" maxlength="8000"></textarea></label>';
+}
 
 function prepare(paper, bankQuestion) {
   let number = paper.firstNumber || 1;
@@ -42,24 +128,27 @@ function prepare(paper, bankQuestion) {
 }
 
 function mockPage(paper, ctx) {
-  const { lang, root, labels, link, linkList, crumb, bankQuestion, markdown, questionOptions } = ctx;
+  const { lang, root, labels, link, linkList, crumb, bankQuestion, markdown } = ctx;
   const L = WORDS[lang];
   const { sections, count } = prepare(paper, bankQuestion);
   const name = typeof paper.name === 'string' ? paper.name : paper.name[lang];
   const title = L.paper(name);
-  const duration = paper.minutes ? ' · ' + L.time(paper.minutes) : '';
-  const summary = labels.count(count) + duration;
+  const minutes = paper.minutes ?? paper.practiceMinutes;
+  if (!Number.isInteger(minutes) || minutes <= 0) throw new Error('Missing online exam duration for ' + paper.id);
+  const summary = labels.count(count) + ' · ' + L.time(minutes) + (paper.practiceMinutes ? ' (' + L.practice + ')' : '');
   const key = lang + '/' + paper.id + '/mock/';
   const part = (value, field) => markdown(value, lang, key + field);
   const nav = sections.map((section, i) => link('#phan-' + (i + 1), section.title[lang]));
+  const all = sections.flatMap((section) => section.groups.flatMap((group) => group.questions));
+  const specs = all.map((q) => answerSpec(q, lang, paper));
+  const byNumber = new Map(specs.map((spec) => [spec.no, spec]));
   const questionHtml = (q, section) => {
-    const { no, type } = q;
-    const item = q[lang];
-    const options = questionOptions(item, type, (value, field) => part(value, no + '/' + field));
-    const typeLabel = section.type ? '' : ' ' + esc(labels.type[type]);
+    const { no } = q;
+    const typeLabel = section.type ? '' : ' ' + esc(labels.type[q.type]);
     return '<section class="box box-exercise" id="cau-' + no + '"><h3 class="box-title"><span class="box-kind">' +
       esc(labels.question + ' ' + no) + '</span>' + typeLabel + '</h3><div class="box-body">' +
-      part(item.prompt, no + '/prompt') + (options ? '<div class="mc-opts cols-1">' + options + '</div>' : '') + '</div></section>';
+      part(q[lang].prompt, no + '/prompt') + answerFields(q, byNumber.get(no), lang, part) +
+      '<p data-mock-feedback hidden></p></div></section>';
   };
   const questions = sections.map((section, i) => {
     const groups = section.groups.map(({ passage, questions: group }) => {
@@ -70,10 +159,6 @@ function mockPage(paper, ctx) {
     }).join('');
     return '<h2 id="phan-' + (i + 1) + '">' + esc(section.title[lang]) + '</h2>' + groups;
   }).join('');
-  const all = sections.flatMap((section) => section.groups.flatMap((group) => group.questions));
-  const answerKey = '<ul>' + all.map(({ no, [lang]: item }) => '<li>' +
-    link('#loi-giai-' + no, labels.question + ' ' + no) + ' ' +
-    part(item.answer, no + '/answer').replace(/^<p>|<\/p>\s*$/g, '') + '</li>').join('') + '</ul>';
   const solutions = all.map(({ no, source, [lang]: item }) => {
     const bankLink = source ? ' · ' + link(root + source, labels.bankSource) : '';
     return '<details class="box box-solution" id="loi-giai-' + no + '"><summary>' + esc(labels.question + ' ' + no) +
@@ -81,14 +166,31 @@ function mockPage(paper, ctx) {
       part(item.solution, no + '/solution') + '<p>' + link('#cau-' + no, labels.question + ' ' + no) +
       bankLink + '</p></div></details>';
   }).join('');
+  const answerKey = '<details class="box box-solution"><summary>' + esc(L.answers) + '</summary><div class="box-body">' +
+    linkList(all.map(({ no, type, [lang]: item }) => link('#loi-giai-' + no, labels.question + ' ' + no) +
+      ' · ' + esc(type === 'tl' ? L.written : item.answer))) + '</div></details>';
   const sources = linkList(paper.sources.map(({ url, title }) => link(url, title[lang])));
+  const revision = createHash('sha256').update(JSON.stringify({ minutes, sections, specs })).digest('hex').slice(0, 12);
+  const data = JSON.stringify(specs).replace(/</g, '\\u003c');
+  const submit = '<button class="btn" type="submit">' + esc(L.submit) + '</button>';
+  const form = '<div class="mock-intro" data-mock-intro><p>' + esc(L.help) + '</p>' +
+    '<button type="button" class="btn" data-mock-start hidden>' + esc(L.start) + '</button></div>' +
+    '<noscript><p>' + esc(L.requireJs) + '</p></noscript>' +
+    '<section class="box box-note mock-result" data-mock-result tabindex="-1" hidden></section>' +
+    '<form data-mock-form autocomplete="off" hidden><div class="mock-toolbar" data-mock-toolbar tabindex="-1">' +
+    '<div class="mock-time" role="timer" aria-live="off">' + esc(L.timeLeft) + ' <strong data-mock-clock></strong></div>' +
+    '<span data-mock-progress></span>' + submit + '</div>' +
+    (nav.length > 1 ? linkList(nav) : '') + '<p id="mock-number-hint" class="mock-number-hint">' + esc(L.numberHint) + '</p>' +
+    questions + '<div data-mock-bottom>' + submit + '</div></form>';
   return {
-    suffix: paper.id + '/de-thi-thu', title, description: summary,
+    suffix: paper.id + '/de-thi-thu', title, description: summary, online: true,
     body: crumb(link(root + 'de-thi-thu/', L.title), link(root + paper.id + '/', name)) +
       '<header class="gradehead"><div><h1>' + esc(title) + '</h1><p class="lead">' + esc(summary) + '</p></div></header>' +
-      '<div class="prose">' + part(paper.format[lang], 'format') + '<p>' + link('#dap-an', L.jump) + '</p>' +
-      (nav.length > 1 ? linkList(nav) : '') + questions + '<h2 id="dap-an">' + esc(L.answers) + '</h2>' + answerKey +
-      '<h2>' + esc(L.solutions) + '</h2>' + solutions + '<h2>' + esc(labels.sources) + '</h2>' + sources + '</div>'
+      '<div class="prose" data-mock-exam="' + paper.id + '" data-revision="' + revision + '" data-minutes="' + minutes + '">' +
+      part(paper.format[lang], 'format') + (['vact', 'tsa', 'h-sca'].includes(paper.id) ? '<p>' + esc(L.rawScore) + '</p>' : '') + form +
+      '<script type="application/json" data-mock-keys>' + data + '</script><template data-mock-review>' +
+      '<section data-mock-solutions id="dap-an"><h2>' + esc(L.solutions) + '</h2>' + answerKey + solutions + '</section></template>' +
+      '<h2>' + esc(labels.sources) + '</h2>' + sources + '</div>'
   };
 }
 

@@ -14,7 +14,7 @@ H-SCA là kỳ thi đánh giá năng lực chuyên biệt của Trường Đại
 
 ## Cấu trúc và cách dùng kết quả
 
-Đề mẫu Toán theo dạng thức áp dụng từ 2025 có 40 câu trong 90 phút, gồm 25 câu trắc nghiệm đơn, 5 câu trắc nghiệm khai thác dữ liệu chung và 10 câu điền đáp số. H-SCA có các bài Toán, Ngữ văn, Tiếng Anh, Vật lí, Hóa học và Sinh học. Xem thông báo đúng năm để xác nhận hình thức và lịch của môn bạn chọn.
+Đề mẫu Toán theo dạng thức áp dụng từ 2025 có 40 câu trong 90 phút, gồm 20 câu chọn một phương án, 5 câu chọn nhiều phương án, 5 câu chọn một phương án theo hai cụm dữ kiện chung và 10 câu điền đáp số. H-SCA có các bài Toán, Ngữ văn, Tiếng Anh, Vật lí, Hóa học và Sinh học. Xem thông báo đúng năm để xác nhận hình thức và lịch của môn bạn chọn.
 
 Trong phương thức tuyển sinh HCMUE năm 2026, điểm bài thi chuyên biệt của môn chính được kết hợp với điểm học tập THPT ở các môn còn lại trong một số tổ hợp. Từng ngành công bố tổ hợp và điều kiện riêng. Khi đọc phương án, ghi lại tên môn chính, năm điểm thi được chấp nhận và giấy tờ cần nộp.
 
@@ -32,7 +32,7 @@ Sau một buổi luyện, chọn một câu sai và viết ra bước đầu ti�
 
 Mở [câu hỏi chọn lọc từ ngân hàng](/vi/on-thi/ngan-hang/h-sca/chon-loc/) hoặc [câu hỏi mới theo dạng đề](/vi/on-thi/ngan-hang/h-sca/cau-hoi-moi/).
 
-[Làm đề thi thử Toán](/vi/on-thi/ngan-hang/h-sca/de-thi-thu/). Bảng đáp án và lời giải nằm cuối đề.
+[Làm đề thi thử Toán](/vi/on-thi/ngan-hang/h-sca/de-thi-thu/). Đề có bấm giờ. Sau khi nộp bài, bạn xem được điểm tự động và lời giải từng câu.
 
 Các câu dưới đây do Lemonmath biên soạn để luyện từng kỹ năng. Bạn hãy tự làm, dùng gợi ý khi bí rồi mở lời giải để đối chiếu.
 

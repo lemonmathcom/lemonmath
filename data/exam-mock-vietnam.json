@@ -843,7 +843,8 @@
           "solution": "With $n(B) = 110$ and $n(A \\cap B) = 90$, the conditional probability that an Excellent student reads regularly is:\n\n$$\nP(A \\mid B) = \\frac{n(A \\cap B)}{n(B)} = \\frac{90}{110} = \\frac{9}{11}.\n$$"
         }
       }
-    ]
+    ],
+    "practiceMinutes": 38
   },
   {
     "id": "tsa",
@@ -1343,8 +1344,8 @@
     "name": "H-SCA",
     "minutes": 90,
     "format": {
-      "vi": "Mô phỏng đề minh họa Toán H-SCA áp dụng từ năm 2025. Làm 25 câu trắc nghiệm độc lập, 5 câu trắc nghiệm dùng chung bảng dữ liệu và 10 câu điền đáp số.",
-      "en": "This paper follows the H-SCA maths sample in use from 2025. Answer 25 stand-alone multiple-choice questions, five questions sharing a data table, and ten short-answer questions."
+      "vi": "Theo đề minh họa Toán H-SCA, đề gồm 20 câu chọn một phương án, 5 câu chọn nhiều phương án, 5 câu theo dữ kiện chung và 10 câu điền đáp số. Ở nhóm nhiều phương án, chọn đúng một phương án và không chọn phương án sai thì được nửa điểm của câu.",
+      "en": "Following the H-SCA sample, this paper has 20 single-choice questions, five multiple-answer questions, five linked questions and ten short answers. On a multiple-answer question, a single correct option with no incorrect option earns half credit."
     },
     "sources": [
       {
@@ -1369,7 +1370,7 @@
           "en": "Choose one option"
         },
         "type": "mc",
-        "count": 25,
+        "count": 20,
         "groups": [
           {
             "items": [
@@ -1392,12 +1393,26 @@
               "vact/vact-hinh-hoc/11",
               "vact/vact-hinh-hoc/14",
               "vact/vact-hinh-hoc/18",
-              "vact/vact-xac-suat-thong-ke/3",
-              "vact/vact-xac-suat-thong-ke/7",
-              "vact/vact-xac-suat-thong-ke/11",
-              "vact/vact-xac-suat-thong-ke/15",
-              "vact/vact-xac-suat-thong-ke/19",
-              "vact/vact-toan-thuc-te/13"
+              "vact/vact-xac-suat-thong-ke/3"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Chọn nhiều phương án",
+          "en": "Select all correct options"
+        },
+        "type": "multi",
+        "count": 5,
+        "groups": [
+          {
+            "items": [
+              6,
+              7,
+              8,
+              9,
+              10
             ]
           }
         ]
@@ -1418,7 +1433,15 @@
             "items": [
               1,
               2,
-              3,
+              3
+            ]
+          },
+          {
+            "passage": {
+              "vi": "Một bể ban đầu chứa 48 lít nước. Trong 6 phút đầu, nước chảy vào bể với lưu lượng $r(t)=4+2t$ lít/phút, với $t$ là số phút từ khi bắt đầu. Bể không có nước thoát ra.",
+              "en": "A tank initially contains 48 litres of water. For the first six minutes, water enters at $r(t)=4+2t$ litres per minute, where $t$ is the time in minutes. No water leaves the tank."
+            },
+            "items": [
               4,
               5
             ]
@@ -1529,51 +1552,176 @@
       {
         "type": "mc",
         "vi": {
-          "prompt": "Độ lệch chuẩn $s$ của mẫu số liệu ghép nhóm trên (tính theo giá trị đại diện của các nhóm) gần nhất với giá trị nào sau đây (đơn vị: triệu đồng)?",
+          "prompt": "Sau 6 phút, bể có bao nhiêu lít nước?",
           "options": [
-            "$3{,}96$",
-            "$4{,}21$",
-            "$4{,}45$",
-            "$4{,}82$"
+            "60",
+            "84",
+            "96",
+            "108"
           ],
-          "answer": "C",
-          "solution": "Với số trung bình $\\bar{x} = 19{,}84$, phương sai của mẫu số liệu ghép nhóm là:\n\n$$\ns^2 = \\frac{5(12 - 19{,}84)^2 + 12(16 - 19{,}84)^2 + 18(20 - 19{,}84)^2 + 10(24 - 19{,}84)^2 + 5(28 - 19{,}84)^2}{50}\n$$\n\n$$\ns^2 = \\frac{5(61{,}4656) + 12(14{,}7456) + 18(0{,}0256) + 10(17{,}3056) + 5(66{,}5856)}{50}\n$$\n\n$$\ns^2 = \\frac{307{,}328 + 176{,}9472 + 0{,}4608 + 173{,}056 + 332{,}928}{50} = \\frac{990{,}72}{50} = 19{,}8144\n$$\n\nSuy ra độ lệch chuẩn là:\n\n$$\ns = \\sqrt{19{,}8144} \\approx 4{,}4513 \\approx 4{,}45\\text{ (triệu đồng)}.\n$$"
+          "answer": "D",
+          "solution": "Lượng nước vào là $\\int_0^6(4+2t)\\,dt=24+36=60$ lít. Cộng 48 lít ban đầu được 108 lít."
         },
         "en": {
-          "prompt": "Which of the following values is closest to the sample standard deviation $s$ of the grouped data above (computed using class midpoints, in million VND)?",
+          "prompt": "How many litres of water are in the tank after six minutes?",
           "options": [
-            "$3.96$",
-            "$4.21$",
-            "$4.45$",
-            "$4.82$"
+            "60",
+            "84",
+            "96",
+            "108"
           ],
-          "answer": "C",
-          "solution": "Using the mean $\\bar{x} = 19.84$, the grouped sample variance is:\n\n$$\ns^2 = \\frac{5(12 - 19.84)^2 + 12(16 - 19.84)^2 + 18(20 - 19.84)^2 + 10(24 - 19.84)^2 + 5(28 - 19.84)^2}{50}\n$$\n\n$$\ns^2 = \\frac{5(61.4656) + 12(14.7456) + 18(0.0256) + 10(17.3056) + 5(66.5856)}{50}\n$$\n\n$$\ns^2 = \\frac{307.328 + 176.9472 + 0.4608 + 173.056 + 332.928}{50} = \\frac{990.72}{50} = 19.8144\n$$\n\nTaking the square root gives the standard deviation:\n\n$$\ns = \\sqrt{19.8144} \\approx 4.4513 \\approx 4.45\\text{ (million VND)}.\n$$"
+          "answer": "D",
+          "solution": "The inflow is $\\int_0^6(4+2t)\\,dt=24+36=60$ litres. Adding the original 48 litres gives 108 litres."
         }
       },
       {
         "type": "mc",
         "vi": {
-          "prompt": "Chọn ngẫu nhiên đồng thời $2$ ngày trong $50$ ngày khảo sát. Biết rằng cả $2$ ngày được chọn đều có doanh thu dưới $18$ triệu đồng, xác suất để trong $2$ ngày đó có đúng $1$ ngày đạt doanh thu từ $14$ triệu đồng trở lên bằng bao nhiêu?",
+          "prompt": "Sau bao nhiêu phút thì lượng nước bằng hai lần lượng ban đầu?",
           "options": [
-            "$\\frac{15}{34}$",
-            "$\\frac{6}{17}$",
-            "$\\frac{12}{17}$",
-            "$\\frac{15}{68}$"
+            "4",
+            "$2\\sqrt{13}-2$",
+            "$2\\sqrt{12}-2$",
+            "6"
           ],
-          "answer": "A",
-          "solution": "Số ngày có doanh thu dưới $18$ triệu đồng gồm $5$ ngày thuộc nhóm $[10; 14)$ và $12$ ngày thuộc nhóm $[14; 18)$, tổng cộng là $5 + 12 = 17$ ngày.\nGọi $B$ là biến cố \"Cả $2$ ngày được chọn đều có doanh thu dưới $18$ triệu đồng\":\n\n$$\nn(B) = C_{17}^2 = \\frac{17 \\cdot 16}{2} = 136\n$$\n\nGọi $A$ là biến cố \"Trong $2$ ngày được chọn có đúng $1$ ngày đạt doanh thu từ $14$ triệu đồng trở lên\". Khi điều kiện $B$ xảy ra, biến cố $A \\cap B$ có nghĩa là chọn $1$ ngày thuộc nhóm $[10; 14)$ và $1$ ngày thuộc nhóm $[14; 18)$:\n\n$$\nn(A \\cap B) = C_5^1 \\cdot C_{12}^1 = 5 \\cdot 12 = 60\n$$\n\nVậy xác suất có điều kiện cần tìm là:\n\n$$\nP(A \\mid B) = \\frac{n(A \\cap B)}{n(B)} = \\frac{60}{136} = \\frac{15}{34}.\n$$"
+          "answer": "B",
+          "solution": "Khi lượng nước gấp đôi, lượng chảy vào là 48 lít. Từ $t^2+4t=48$ suy ra $(t+2)^2=52$. Nghiệm trong $[0;6]$ là $t=2\\sqrt{13}-2$."
         },
         "en": {
-          "prompt": "Two days are selected simultaneously at random from the $50$ surveyed days. Given that both selected days had daily revenue below $18$ million VND, what is the probability that exactly $1$ of the $2$ selected days had daily revenue of at least $14$ million VND?",
+          "prompt": "After how many minutes does the volume reach twice its initial value?",
           "options": [
-            "$\\frac{15}{34}$",
-            "$\\frac{6}{17}$",
-            "$\\frac{12}{17}$",
-            "$\\frac{15}{68}$"
+            "4",
+            "$2\\sqrt{13}-2$",
+            "$2\\sqrt{12}-2$",
+            "6"
           ],
-          "answer": "A",
-          "solution": "The days with revenue below $18$ million VND consist of $5$ days in $[10; 14)$ and $12$ days in $[14; 18)$, totaling $5 + 12 = 17$ days.\nLet $B$ be the event that both selected days have revenue below $18$ million VND:\n\n$$\nn(B) = \\binom{17}{2} = \\frac{17 \\cdot 16}{2} = 136\n$$\n\nLet $A$ be the event that exactly $1$ of the $2$ selected days has revenue of at least $14$ million VND. Under condition $B$, $A \\cap B$ means selecting $1$ day from $[10; 14)$ and $1$ day from $[14; 18)$:\n\n$$\nn(A \\cap B) = \\binom{5}{1} \\cdot \\binom{12}{1} = 5 \\cdot 12 = 60\n$$\n\nThus, the conditional probability is:\n\n$$\nP(A \\mid B) = \\frac{n(A \\cap B)}{n(B)} = \\frac{60}{136} = \\frac{15}{34}.\n$$"
+          "answer": "B",
+          "solution": "Doubling requires 48 litres of inflow. Then $t^2+4t=48$ gives $(t+2)^2=52$. The solution in $[0,6]$ is $t=2\\sqrt{13}-2$."
+        }
+      },
+      {
+        "type": "multi",
+        "vi": {
+          "prompt": "Cho hàm số $f(x)=x^3-12x$ trên $\\mathbb R$. Chọn tất cả các khẳng định đúng.",
+          "options": [
+            "Hàm số nghịch biến trên $(-2;2)$.",
+            "Giá trị cực đại bằng $-16$.",
+            "Tiếp tuyến tại gốc tọa độ có hệ số góc $-12$.",
+            "Đồ thị cắt trục hoành tại đúng một điểm."
+          ],
+          "answer": "A C",
+          "solution": "$f^\\prime(x)=3(x^2-4)$ âm trên $(-2;2)$ và $f^\\prime(0)=-12$. Dấu đạo hàm đổi từ dương sang âm tại $-2$, cho cực đại $f(-2)=16$. Vì $f(x)=x(x^2-12)$ có ba nghiệm, đồ thị có ba giao điểm với trục hoành."
+        },
+        "en": {
+          "prompt": "Let $f(x)=x^3-12x$ on $\\mathbb R$. Select all true statements.",
+          "options": [
+            "The function is decreasing on $(-2,2)$.",
+            "Its local maximum value is $-16$.",
+            "The tangent at the origin has slope $-12$.",
+            "The graph crosses the horizontal axis at exactly one point."
+          ],
+          "answer": "A C",
+          "solution": "$f^\\prime(x)=3(x^2-4)$ is negative on $(-2,2)$ and $f^\\prime(0)=-12$. The derivative changes from positive to negative at $-2$, giving the local maximum $f(-2)=16$. Since $x(x^2-12)=0$ has three roots, the graph has three horizontal-axis crossings."
+        }
+      },
+      {
+        "type": "multi",
+        "vi": {
+          "prompt": "Trong $Oxyz$, cho $A(1;0;1)$, $B(4;2;1)$ và mặt phẳng $(P):2x-3y+z-3=0$. Chọn tất cả các khẳng định đúng.",
+          "options": [
+            "Vectơ $\\overrightarrow{AB}$ là một pháp tuyến của $(P)$.",
+            "Đường thẳng $AB$ nằm trong $(P)$.",
+            "Trung điểm của $AB$ có hoành độ $2$.",
+            "Độ dài $AB$ bằng $\\sqrt{13}$."
+          ],
+          "answer": "B D",
+          "solution": "Thay tọa độ $A$ và $B$ vào phương trình đều được $0$, nên $AB$ nằm trong $(P)$. Vectơ $\\overrightarrow{AB}=(3;2;0)$ có tích vô hướng bằng $0$ với pháp tuyến $(2;-3;1)$. Hoành độ trung điểm là $5/2$ và $AB=\\sqrt{3^2+2^2}=\\sqrt{13}$."
+        },
+        "en": {
+          "prompt": "In $Oxyz$ coordinates, let $A(1,0,1)$, $B(4,2,1)$ and $(P):2x-3y+z-3=0$. Select all true statements.",
+          "options": [
+            "The vector $\\overrightarrow{AB}$ is normal to $(P)$.",
+            "Line $AB$ lies in $(P)$.",
+            "The midpoint of $AB$ has $x$-coordinate $2$.",
+            "The length of $AB$ is $\\sqrt{13}$."
+          ],
+          "answer": "B D",
+          "solution": "Both points satisfy the plane equation, so $AB$ lies in $(P)$. The vector $\\overrightarrow{AB}=(3,2,0)$ has dot product zero with the normal $(2,-3,1)$. The midpoint has $x$-coordinate $5/2$, and $AB=\\sqrt{3^2+2^2}=\\sqrt{13}$."
+        }
+      },
+      {
+        "type": "multi",
+        "vi": {
+          "prompt": "Một túi có 5 thẻ xanh và 3 thẻ vàng. Rút ngẫu nhiên lần lượt hai thẻ, không hoàn lại. Chọn tất cả các khẳng định đúng.",
+          "options": [
+            "Xác suất rút hai thẻ xanh bằng $5/14$.",
+            "Xác suất hai thẻ khác màu bằng $15/28$.",
+            "Xác suất thẻ thứ hai màu vàng bằng $2/7$.",
+            "Nếu thẻ thứ nhất màu xanh thì xác suất thẻ thứ hai màu vàng bằng $3/8$."
+          ],
+          "answer": "A B",
+          "solution": "Hai thẻ xanh có xác suất $(5/8)(4/7)=5/14$. Hai thẻ khác màu có xác suất $2(5/8)(3/7)=15/28$. Thẻ thứ hai có xác suất vàng $3/8$ do mọi vị trí rút có cùng phân bố. Khi đã rút một thẻ xanh, còn 3 thẻ vàng trong 7 thẻ."
+        },
+        "en": {
+          "prompt": "A bag contains five green and three yellow cards. Draw two cards at random, one after the other without replacement. Select all true statements.",
+          "options": [
+            "The probability of two green cards is $5/14$.",
+            "The probability that the cards have different colours is $15/28$.",
+            "The probability of a yellow second card is $2/7$.",
+            "Given a green first card, the probability of a yellow second card is $3/8$."
+          ],
+          "answer": "A B",
+          "solution": "The probability of two green cards is $(5/8)(4/7)=5/14$. The probability of different colours is $2(5/8)(3/7)=15/28$. The marginal probability of a yellow card is $3/8$ at either draw. After a green card is drawn, three of the seven remaining cards are yellow."
+        }
+      },
+      {
+        "type": "multi",
+        "vi": {
+          "prompt": "Cho $a>0$ và $a\\ne1$. Xét phương trình $\\log_a(x-1)=2$. Chọn tất cả các khẳng định đúng.",
+          "options": [
+            "Với mọi cơ số $a$ hợp lệ, nghiệm là $x=1+2a$.",
+            "Nếu $0<a<1$ thì nghiệm thuộc $(1;2)$.",
+            "Nếu $a>1$ thì nghiệm lớn hơn 2.",
+            "Nếu $a=3$ thì nghiệm bằng 8."
+          ],
+          "answer": "B C",
+          "solution": "Đổi sang dạng mũ được $x-1=a^2$. Do đó nghiệm duy nhất là $1+a^2$. Bình phương của $a$ nằm giữa 0 và 1 khi $0<a<1$, lớn hơn 1 khi $a>1$, và bằng 9 khi $a=3$."
+        },
+        "en": {
+          "prompt": "Let $a>0$ and $a\\ne1$. Consider $\\log_a(x-1)=2$. Select all true statements.",
+          "options": [
+            "For every valid base $a$, the solution is $x=1+2a$.",
+            "If $0<a<1$, the solution is in $(1,2)$.",
+            "If $a>1$, the solution is greater than 2.",
+            "If $a=3$, the solution is 8."
+          ],
+          "answer": "B C",
+          "solution": "The exponential form is $x-1=a^2$, so the unique solution is $1+a^2$. The square of $a$ lies between 0 and 1 when $0<a<1$, exceeds 1 when $a>1$, and equals 9 when $a=3$."
+        }
+      },
+      {
+        "type": "multi",
+        "vi": {
+          "prompt": "Xét $f(x)=2x-4$ trên $[0;5]$. Chọn tất cả các khẳng định đúng.",
+          "options": [
+            "$\\int_0^5 f(x)\\,dx=5$.",
+            "$\\int_0^2 f(x)\\,dx=4$.",
+            "Diện tích giới hạn bởi đồ thị, hai đường $x=0$, $x=5$ và trục hoành bằng 5.",
+            "Diện tích giới hạn bởi đồ thị, hai đường $x=0$, $x=5$ và trục hoành bằng 13."
+          ],
+          "answer": "A D",
+          "solution": "Một nguyên hàm là $x^2-4x$. Tích phân từ 0 đến 2 bằng $-4$ và từ 2 đến 5 bằng $9$, nên tích phân cả đoạn bằng 5. Hàm đổi dấu tại $x=2$, nên diện tích bằng $4+9=13$."
+        },
+        "en": {
+          "prompt": "Consider $f(x)=2x-4$ for $0\\le x\\le5$. Select all true statements.",
+          "options": [
+            "$\\int_0^5 f(x)\\,dx=5$.",
+            "$\\int_0^2 f(x)\\,dx=4$.",
+            "The area between the graph and the horizontal axis from $x=0$ to $x=5$ is 5.",
+            "The area between the graph and the horizontal axis from $x=0$ to $x=5$ is 13."
+          ],
+          "answer": "A D",
+          "solution": "An antiderivative is $x^2-4x$. The integral is $-4$ from 0 to 2 and $9$ from 2 to 5, for a total of 5. The function changes sign at $x=2$, so the area is $4+9=13$."
         }
       }
     ]
@@ -1830,6 +1978,13 @@
         "title": {
           "vi": "Thông báo SP2E 2026 và cấu trúc theo môn",
           "en": "SP2E 2026 notice and formats by subject"
+        }
+      },
+      {
+        "url": "https://tuyensinh.hpu2.edu.vn/data/file/17/Toan%20hoc_Dap%20an%20de%20minh%20hoa.pdf",
+        "title": {
+          "vi": "Đáp án và thang điểm minh họa Toán SP2E 2025",
+          "en": "HPU2’s 2025 SP2E maths sample mark scheme"
         }
       }
     ],
@@ -2355,6 +2510,7 @@
           "solution": "The total number of ways to select $3$ officers out of $9$ is:\n\n$$\nn(\\Omega) = \\binom{9}{3} = \\frac{9 \\cdot 8 \\cdot 7}{6} = 84\n$$\n\nLet $A$ be the event that both male and female officers are represented. Its complement $\\overline{A}$ is the event that all $3$ selected officers are male or all $3$ are female:\n- All male: $\\binom{5}{3} = 10$ ways.\n- All female: $\\binom{4}{3} = 4$ ways.\n\nThus, $n(\\overline{A}) = 10 + 4 = 14$, so $n(A) = 84 - 14 = 70$.\nThe probability of event $A$ is:\n\n$$\nP(A) = \\frac{70}{84} = \\frac{5}{6}.\n$$"
         }
       }
-    ]
+    ],
+    "practiceMinutes": 60
   }
 ]

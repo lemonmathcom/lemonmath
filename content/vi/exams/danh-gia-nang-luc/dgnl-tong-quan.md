@@ -29,7 +29,7 @@ Nếu trường bạn muốn học nhận điểm nhiều kỳ thi, hãy bắt �
 
 ## Đề thi thử Toán
 
-[Làm đề thi thử theo từng kỳ thi](/vi/on-thi/ngan-hang/de-thi-thu/). Mỗi đề có bảng đáp án và lời giải từng câu.
+[Làm đề thi thử theo từng kỳ thi](/vi/on-thi/ngan-hang/de-thi-thu/). Làm bài có bấm giờ và nhận điểm chấm tự động cùng lời giải từng câu sau khi nộp.
 
 ## Bộ câu hỏi ôn tập theo kỳ thi
 

@@ -651,12 +651,15 @@ function dropboxLibraryPages(lang) {
 function writeExamBank(lang) {
   const dir = examBankDir(lang), alternate = examBankDir(other(lang));
   const bankLastmod = maxDay(['data/question-bank-exams.json', 'data/question-bank-vietnam.json'].map((file) => isoDay(gitDate(file))));
-  const mockLastmod = maxDay([bankLastmod, isoDay(gitDate('data/exam-mock-vietnam.json'))]);
+  const mockScript = 'assets/vietnam-mock-exam.js', mockStyle = 'assets/vietnam-mock-exam.css';
+  const mockFiles = ['data/exam-mock-vietnam.json', 'tools/vietnam-mock-exams.js', mockScript, mockStyle];
+  const mockLastmod = maxDay([bankLastmod, ...mockFiles.map((file) => isoDay(gitDate(file)))]);
   for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/')) {
     const d = px.join(dir, page.suffix), alt = px.join(alternate, page.suffix);
     put(lang, d, alt, shell({
       lang, dir: d, altDir: alt, title: seoTitle(page.title), description: page.description,
-      body: page.body, level: 'exam', math: true, wide: true
+      body: page.body, level: 'exam', math: true, wide: true,
+      scripts: page.online ? [mockScript] : [], styles: page.online ? [mockStyle] : []
     }), page.suffix.includes('de-thi-thu') ? mockLastmod : bankLastmod);
   }
 }

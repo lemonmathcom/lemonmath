@@ -29,7 +29,7 @@ If your preferred university accepts several assessment results, start with the 
 
 ## Maths mock exams
 
-[Choose a maths mock exam](/exams/question-bank/de-thi-thu/). Each paper has an answer key and a worked solution for every question.
+[Choose a maths mock exam](/exams/question-bank/de-thi-thu/). Take a timed paper and submit it to see your automatically marked score and the worked solutions.
 
 ## Practice collections by assessment
 
