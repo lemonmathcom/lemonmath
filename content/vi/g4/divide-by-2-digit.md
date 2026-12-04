@@ -23,6 +23,8 @@ Em thử làm bằng cách "bớt dần". Mỗi thùng $24$ chai.
 - $120:24=5$, tức là thêm $5$ thùng nữa.
 - Tổng cộng $60+5=65$ thùng.
 
+![Chia 1 560 chai thành 1 440 chai trong 60 thùng và 120 chai trong 5 thùng. Cần 65 thùng, mỗi thùng 24 chai.](/assets/img/lesson-figures/divide-by-2-digit.svg)
+
 Vậy $1\,560:24=65$. Khi đặt tính, ta chia từng bước từ hàng cao nhất, theo các bước **chia, nhân, trừ, hạ**, nhưng với số chia có hai chữ số ta phải **ước lượng** thương trước.
 
 Với $1\,560:24$: chữ số $1$ và hai chữ số $15$ đều bé hơn $24$, nên ta lấy ba chữ số $156$.

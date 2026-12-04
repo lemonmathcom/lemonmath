@@ -82,6 +82,11 @@ D. $\dfrac{7}{12}$
 $$P(\text{ngửa và }6)=\frac12\times\frac16=\frac{1}{12}.$$
 
 Vậy xác suất cần tìm là $\dfrac{1}{12}$, chọn đáp án **A**. Phương án B cộng hai xác suất thay vì nhân.
+
+Trong hình, H chỉ mặt ngửa và T chỉ mặt sấp.
+
+![Bảng 12 kết quả khi tung đồng xu và gieo xúc xắc. Ô mặt ngửa và số 6 được khoanh, cho xác suất một phần mười hai.](/assets/img/lesson-figures/act-statistics-probability.svg)
+
 :::
 
 :::example Xác suất có điều kiện từ bảng

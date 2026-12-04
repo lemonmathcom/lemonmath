@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230">
+ <rect width="640" height="230" fill="#fffaf0"/>
+ <line x1="44" y1="76" x2="596" y2="76" stroke="#94a3b8" stroke-width="3"/>
+ <line x1="130" y1="76" x2="501" y2="76" stroke="#2563eb" stroke-width="7"/>
+ <line x1="130" y1="64" x2="130" y2="88" stroke="#202b3b" stroke-width="2.5"/>
+ <line x1="320" y1="64" x2="320" y2="88" stroke="#202b3b" stroke-width="2.5"/>
+ <line x1="510" y1="64" x2="510" y2="88" stroke="#202b3b" stroke-width="2.5"/>
+ <circle cx="130" cy="76" r="9" fill="#2563eb" stroke="#202b3b" stroke-width="2"/>
+ <circle cx="510" cy="76" r="9" fill="#fffaf0" stroke="#2563eb" stroke-width="3.5"/>
+ <text x="130" y="124" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">12.35</text>
+ <text x="320" y="124" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">12.4</text>
+ <text x="510" y="124" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">12.45</text>
+ <text x="320" y="188" font-family="Arial" font-size="25" font-weight="bold" fill="#2563eb" text-anchor="middle">12.35 ≤ L &lt; 12.45 cm</text></svg>

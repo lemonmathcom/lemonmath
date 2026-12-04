@@ -43,6 +43,9 @@ Một mẫu ngẫu nhiên $16$ học sinh của một trường có điểm đ�
 *Thực hiện:* df $=15$, nên $t^*\approx2{,}131$. Sai số chuẩn là $\dfrac{6}{\sqrt{16}}=1{,}5$, nên khoảng là $82{,}5\pm2{,}131(1{,}5)=82{,}5\pm3{,}197$, tức $(79{,}30;\ 85{,}70)$.
 
 *Kết luận:* ta tin cậy $95\%$ rằng khoảng từ $79{,}30$ đến $85{,}70$ điểm chứa điểm đọc hiểu trung bình thật của toàn bộ học sinh trong trường.
+
+![Khoảng tin cậy 95 phần trăm từ 79,30 đến 85,70 với trung điểm là trung bình mẫu 82,5. Biên sai số khoảng 3,20 điểm về mỗi phía.](/assets/img/lesson-figures/apstats-inference-means.svg)
+
 :::
 
 :::example Kiểm định một mẫu

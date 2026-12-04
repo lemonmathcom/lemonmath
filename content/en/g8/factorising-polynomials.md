@@ -29,6 +29,8 @@ When every term has the same factor, we use the distributive property backwards:
 $$AB+AC=A(B+C).$$
 The factor $A$ is the **common factor**.
 
+![The plot is x units tall and consists of a square of area x squared and a strip of width 6 and area 6x. The full area is x times the sum of x and 6.](/assets/img/lesson-figures/factorising-polynomials.svg)
+
 :::note Finding the common factor
 - The coefficient of the common factor is the **greatest common divisor** of the coefficients.
 - The variable part consists of the variables that appear in every term, each taken with its **smallest** exponent.

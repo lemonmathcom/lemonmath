@@ -22,6 +22,8 @@ $$3:4=\dfrac{3}{4}.$$
 
 Tương tự, ở nhóm thứ hai mỗi bạn được $5:6=\dfrac{5}{6}$ chiếc bánh.
 
+![Hai thanh dài bằng nhau. Thanh trên tô 3 trong 4 phần, thanh dưới tô 5 trong 6 phần. Ba phần tư nhỏ hơn năm phần sáu.](/assets/img/lesson-figures/review-fractions.svg)
+
 :::theorem Những điều cần nhớ về phân số
 - **Phân số và phép chia:** thương của phép chia số tự nhiên $a$ cho số tự nhiên $b$ khác $0$ viết được dưới dạng phân số: $a:b=\dfrac{a}{b}$. Mọi số tự nhiên $n$ có thể viết là $n=\dfrac{n}{1}$.
 - **Tính chất cơ bản:** nhân hoặc chia cả tử số và mẫu số với cùng một số tự nhiên khác $0$ thì được phân số bằng phân số đã cho.

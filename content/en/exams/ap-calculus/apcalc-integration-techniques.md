@@ -34,6 +34,9 @@ D. $4$
 **Solution.** Let $u=x^2+1$, so $du=2x\,dx$ and $x\,dx=\dfrac12du$. When $x=0$, $u=1$; when $x=1$, $u=2$.
 $$\frac12\int_1^2u^3\,du=\frac12\left[\frac{u^4}{4}\right]_1^2=\frac12\cdot\frac{16-1}{4}=\frac{15}{8}.$$
 Answer **B**. Option A forgets the factor $\dfrac12$.
+
+![Substitute u equals x squared plus 1. The x bounds 0 and 1 become the u bounds 1 and 2, and x dx equals half of du.](/assets/img/lesson-figures/apcalc-integration-techniques.svg)
+
 :::
 
 :::warning Keep the limits consistent

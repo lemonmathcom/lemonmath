@@ -29,6 +29,8 @@ Khi mọi hạng tử đều có một thừa số giống nhau, ta dùng tính 
 $$AB+AC=A(B+C).$$
 Thừa số $A$ gọi là **nhân tử chung**.
 
+![Mảnh đất cao x gồm một hình vuông diện tích x bình phương và một phần rộng 6, diện tích 6x. Diện tích toàn hình là x nhân với tổng x cộng 6.](/assets/img/lesson-figures/factorising-polynomials.svg)
+
 :::note Tìm nhân tử chung
 - Hệ số của nhân tử chung là **ước chung lớn nhất** của các hệ số.
 - Phần biến gồm các biến có mặt trong mọi hạng tử, mỗi biến lấy với số mũ **nhỏ nhất**.

@@ -22,6 +22,8 @@ Làm tròn theo **chữ số có nghĩa** giữ lại những chữ số quan tr
 Một phép đo làm tròn đến đơn vị gần nhất có thể lệch giá trị thật đến nửa đơn vị. Vì vậy độ dài $12{,}4$ cm, đo chính xác đến milimét, nằm trong khoảng $12{,}35\le L<12{,}45$: đó là **cận dưới và cận trên**. Khi so sánh giá trị ước lượng $v_A$ với giá trị chính xác $v_E$,
 $$\text{sai số phần trăm}=\left|\frac{v_A-v_E}{v_E}\right|\times100\%.$$
 
+![Trục số biểu diễn khoảng làm tròn thành 12,4 cm. Chấm đặc tại 12,35 cm và chấm rỗng tại 12,45 cm.](/assets/img/lesson-figures/ibai-number-finance.svg)
+
 :::example Sai số phần trăm
 Một học sinh ước lượng khối lượng một túi đồ là $4{,}8$ kg. Khối lượng thật là $5{,}0$ kg. Sai số phần trăm là
 A. $4{,}2\%$

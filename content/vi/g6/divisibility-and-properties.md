@@ -18,6 +18,8 @@ Giả sử có $48$ học sinh khối $6$ xếp hàng chào cờ. Cô tổng ph�
 
 **Khám phá.** Ta có $48:4=12$ và $48=4\times12$, phép chia không dư. Còn $48:5=9$ dư $3$, tức là $48=5\times9+3$, phép chia có dư. Hai trường hợp này khác nhau chính ở số dư.
 
+![Hai cách xếp 48 chấm. Bốn hàng 12 chấm vừa đủ. Năm hàng 9 chấm thì dư ba chấm.](/assets/img/lesson-figures/divisibility-and-properties.svg)
+
 :::theorem Chia hết, ước và bội
 Cho hai số tự nhiên $a$ và $b$ với $b\ne0$. Nếu có số tự nhiên $q$ để $a=b\times q$ thì ta nói $a$ **chia hết cho** $b$, viết $a\vdots b$. Khi đó $b$ là **ước** của $a$ và $a$ là **bội** của $b$. Nếu $a$ không chia hết cho $b$ thì viết $a\not\vdots b$.
 

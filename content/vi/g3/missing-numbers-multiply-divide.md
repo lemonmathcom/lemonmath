@@ -22,6 +22,8 @@ Từ $6\times4=24$, ta cũng viết được các phép chia $24:6=4$ và $24:4=
 
 Quay lại câu chuyện của cô giáo. Tất cả có $24$ cây bút, chia đều vào các hộp, mỗi hộp $6$ cây. Muốn biết có bao nhiêu hộp, ta xem số bút của cả nhóm có bao nhiêu lần số bút của một hộp, tức là $24:6=4$. Đó cũng là câu trả lời cho câu hỏi của cô.
 
+![Bốn hộp, mỗi hộp có sáu cây bút. Tổng cộng 24 cây bút.](/assets/img/lesson-figures/missing-numbers-multiply-divide.svg)
+
 :::theorem Tìm thừa số chưa biết
 Thừa số chưa biết bằng tích chia cho thừa số đã biết.
 

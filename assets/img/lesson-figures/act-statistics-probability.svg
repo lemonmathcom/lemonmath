@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280">
+ <rect width="640" height="280" fill="#fffaf0"/>
+ <text x="166" y="56" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">1</text>
+ <text x="246" y="56" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">2</text>
+ <text x="326" y="56" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">3</text>
+ <text x="406" y="56" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">4</text>
+ <text x="486" y="56" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">5</text>
+ <text x="566" y="56" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">6</text>
+ <circle cx="72" cy="96" r="22" fill="#fef08a" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="72" y="104" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">H</text>
+ <circle cx="72" cy="156" r="22" fill="#e2e8f0" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="72" y="164" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">T</text>
+ <rect x="126" y="66" width="80" height="60" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="166" y="104" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">H1</text>
+ <rect x="206" y="66" width="80" height="60" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="246" y="104" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">H2</text>
+ <rect x="286" y="66" width="80" height="60" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="326" y="104" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">H3</text>
+ <rect x="366" y="66" width="80" height="60" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="406" y="104" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">H4</text>
+ <rect x="446" y="66" width="80" height="60" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="486" y="104" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">H5</text>
+ <rect x="526" y="66" width="80" height="60" fill="#fef2f2" stroke="#dc2626" stroke-width="4"/>
+ <text x="566" y="104" font-family="Arial" font-size="22" font-weight="bold" fill="#dc2626" text-anchor="middle">H6</text>
+ <rect x="126" y="126" width="80" height="60" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="166" y="164" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">T1</text>
+ <rect x="206" y="126" width="80" height="60" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="246" y="164" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">T2</text>
+ <rect x="286" y="126" width="80" height="60" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="326" y="164" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">T3</text>
+ <rect x="366" y="126" width="80" height="60" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="406" y="164" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">T4</text>
+ <rect x="446" y="126" width="80" height="60" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="486" y="164" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">T5</text>
+ <rect x="526" y="126" width="80" height="60" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="566" y="164" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">T6</text>
+ <text x="320" y="244" font-family="Arial" font-size="26" font-weight="bold" fill="#202b3b" text-anchor="middle">(1/2) × (1/6) = 1/12</text></svg>

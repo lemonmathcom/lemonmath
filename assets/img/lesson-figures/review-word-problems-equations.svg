@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260">
+ <rect width="640" height="260" fill="#fffaf0"/>
+ <text x="52" y="66" font-family="Arial" font-size="26" font-weight="bold" font-style="italic" fill="#202b3b" text-anchor="middle">x</text>
+ <rect x="84" y="34" width="252" height="46" fill="#eef6ff" stroke="#202b3b" stroke-width="2.5"/>
+ <rect x="336" y="34" width="196" height="46" fill="#fef2f2" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="210" y="65" font-family="Arial" font-size="24" font-weight="bold" fill="#2563eb" text-anchor="middle">9</text>
+ <text x="434" y="65" font-family="Arial" font-size="24" font-weight="bold" fill="#dc2626" text-anchor="middle">7</text>
+ <text x="52" y="132" font-family="Arial" font-size="26" font-weight="bold" font-style="italic" fill="#202b3b" text-anchor="middle">y</text>
+ <rect x="84" y="100" width="252" height="46" fill="#eef6ff" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="210" y="131" font-family="Arial" font-size="24" font-weight="bold" fill="#2563eb" text-anchor="middle">9</text>
+ <line x1="336" y1="80" x2="336" y2="156" stroke="#202b3b" stroke-width="2.5" stroke-dasharray="5,4"/>
+ <line x1="532" y1="80" x2="532" y2="156" stroke="#202b3b" stroke-width="2.5" stroke-dasharray="5,4"/>
+ <path d="M 548 34 L 562 34 L 562 146 L 548 146" fill="none" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="594" y="98" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b" text-anchor="middle">25</text>
+ <text x="186" y="218" font-family="Arial" font-size="25" font-weight="bold" fill="#202b3b" text-anchor="middle">x + y = 25</text>
+ <text x="446" y="218" font-family="Arial" font-size="25" font-weight="bold" fill="#dc2626" text-anchor="middle">x − y = 7</text></svg>

@@ -31,6 +31,8 @@ Let us tidy it up. Draw a table with one row for each fruit. Then read the answe
 
 The table already answers our opening question: the favourite fruit is orange, with $8$ children. But before we trust the table, we add the numbers: $8+6+4+3+3=24$. Why add them? Because the total must equal the number of children asked. When the two numbers match, we know that no child was missed and no child was counted twice.
 
+![Chart of 24 votes. Oranges got 8 votes, mangoes 6, bananas 4, guavas 3 and watermelons 3.](/assets/img/lesson-figures/organising-data.svg)
+
 :::theorem Three jobs with data
 1. **Collect:** ask, measure or count, and write down each piece of data.
 2. **Sort into groups:** put the data into groups, tally it and write it in a table. Add up to check the total.

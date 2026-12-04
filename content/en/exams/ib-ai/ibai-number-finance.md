@@ -22,6 +22,8 @@ Rounding to **significant figures** keeps the digits that matter: $0.0034567$ to
 A measurement rounded to the nearest unit could be up to half a unit away from the true value. So a length of $12.4$ cm, measured to the nearest millimetre, lies in $12.35\le L<12.45$: these are the **lower and upper bounds**. When an estimate $v_A$ is compared with an exact value $v_E$,
 $$\text{percentage error}=\left|\frac{v_A-v_E}{v_E}\right|\times100\%.$$
 
+![A number line shows the lengths that round to 12.4 cm, with a filled dot at 12.35 cm and an open dot at 12.45 cm.](/assets/img/lesson-figures/ibai-number-finance.svg)
+
 :::example Percentage error
 A student estimates the mass of a bag as $4.8$ kg. Its actual mass is $5.0$ kg. What is the percentage error?
 A. $4.2\%$

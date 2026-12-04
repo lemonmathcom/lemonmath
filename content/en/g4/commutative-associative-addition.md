@@ -76,6 +76,8 @@ Work out: a) $38+47+62$; b) $125+267+75$.
 **Solution.** a) Since $38+62=100$ is a round number of hundreds, swap and group these two numbers:
 $$\begin{aligned} 38+47+62 &= (38+62)+47 \\ &= 100+47 \\ &= 147. \end{aligned}$$
 
+![Swap 47 and 62 and group 38 with 62. Add 100 and 47 to get 147.](/assets/img/lesson-figures/commutative-associative-addition.svg)
+
 b) Since $125+75=200$ is a round number of hundreds, group these two numbers:
 $$\begin{aligned} 125+267+75 &= (125+75)+267 \\ &= 200+267 \\ &= 467. \end{aligned}$$
 :::

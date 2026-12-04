@@ -21,6 +21,8 @@ Let us try a fraction first:
 
 $$\left(\dfrac23\right)^2=\dfrac23\cdot\dfrac23=\dfrac{2\cdot2}{3\cdot3}=\dfrac{4}{9}=\dfrac{2^2}{3^2}.$$
 
+![A three-by-three grid. Two rows and two columns are shaded. Their overlap covers four of the nine squares and represents two thirds squared.](/assets/img/lesson-figures/powers-of-rational-numbers.svg)
+
 Both the numerator and the denominator are raised to the power. Now a negative base: here are the first powers of $-2$.
 
 $$(-2)^1=-2,\quad (-2)^2=4,\quad (-2)^3=-8,\quad (-2)^4=16.$$

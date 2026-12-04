@@ -43,6 +43,9 @@ A random sample of $16$ students at a school has mean score $82.5$ and standard 
 *Do:* df $=15$, so $t^*\approx2.131$. The standard error is $\dfrac{6}{\sqrt{16}}=1.5$, so the interval is $82.5\pm2.131(1.5)=82.5\pm3.197$, that is $(79.30,\ 85.70)$.
 
 *Conclude:* we are $95\%$ confident that the interval from $79.30$ to $85.70$ points captures the true mean reading score of all students at the school.
+
+![The 95 percent confidence interval runs from 79.30 to 85.70, centred at the sample mean of 82.5. The margin of error is about 3.20 points on each side.](/assets/img/lesson-figures/apstats-inference-means.svg)
+
 :::
 
 :::example A one-sample test

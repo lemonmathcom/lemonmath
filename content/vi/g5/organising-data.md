@@ -31,6 +31,8 @@ Ta thử làm gọn lại. Em kẻ một bảng, mỗi loại quả một dòng.
 
 Bảng đã trả lời được câu hỏi đầu bài: loại quả được chọn nhiều nhất là cam, với $8$ bạn. Nhưng trước khi tin vào bảng, em cộng các số bạn lại: $8+6+4+3+3=24$. Vì sao phải cộng? Vì tổng này phải bằng số bạn được hỏi. Khi hai số khớp nhau, em biết mình không bỏ sót và không đếm trùng bạn nào.
 
+![Biểu đồ 24 lượt chọn. Cam có 8 lượt, xoài 6, chuối 4, ổi 3 và dưa hấu 3.](/assets/img/lesson-figures/organising-data.svg)
+
 :::theorem Ba việc với số liệu
 1. **Thu thập:** hỏi, đo hoặc đếm, rồi ghi lại từng số liệu.
 2. **Phân loại:** chia số liệu vào từng nhóm, kiểm đếm và ghi vào bảng. Cộng lại để kiểm tra tổng.

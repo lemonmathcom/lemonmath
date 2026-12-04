@@ -21,6 +21,8 @@ Bài toán lời văn xuất hiện trong hầu hết các đề thi vào lớp 
 
 Hai số có tổng $25$ và hiệu $7$. Tìm hai số đó. Gọi số lớn là $x$ và số bé là $y$. Từ đề bài, $x+y=25$ và $x-y=7$. Cộng hai vế của hai phương trình, ta có $2x=32$, suy ra $x=16$ và $y=9$. Mọi bài toán lập phương trình đều làm theo cùng ba việc: chọn ẩn, viết các điều kiện của đề thành phương trình, giải rồi kiểm tra.
 
+![Hai thanh x và y cùng điểm đầu. Thanh x dài hơn 7 đơn vị. Tổng là 25 nên x bằng 16 và y bằng 9.](/assets/img/lesson-figures/review-word-problems-equations.svg)
+
 :::definition Ba bước giải bài toán bằng cách lập phương trình, hệ phương trình
 **Bước 1.** Chọn ẩn (kèm đơn vị) và đặt điều kiện cho ẩn.
 

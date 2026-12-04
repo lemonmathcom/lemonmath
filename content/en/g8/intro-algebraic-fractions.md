@@ -66,6 +66,9 @@ b) The value $x=4$ satisfies the condition. Substituting $x=4$ into $P$, we get
 $$P=\frac{3\cdot4-1}{4-2}=\frac{11}{2}.$$
 
 So $P$ is defined for $x\neq2$ and $P=\dfrac{11}{2}$ at $x=4$.
+
+![A number line excludes x equals 2 with an open circle. At x equals 4, the fraction is eleven halves.](/assets/img/lesson-figures/intro-algebraic-fractions.svg)
+
 :::
 
 ## Equal algebraic fractions

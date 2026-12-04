@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250">
+ <rect width="640" height="250" fill="#fffaf0"/>
+ <rect x="32" y="34" width="40" height="44" fill="#2563eb" stroke="#202b3b" stroke-width="2"/>
+ <rect x="72" y="34" width="40" height="44" fill="#2563eb" stroke="#202b3b" stroke-width="2"/>
+ <rect x="112" y="34" width="40" height="44" fill="#2563eb" stroke="#202b3b" stroke-width="2"/>
+ <rect x="152" y="34" width="40" height="44" fill="#2563eb" stroke="#202b3b" stroke-width="2"/>
+ <rect x="192" y="34" width="40" height="44" fill="#2563eb" stroke="#202b3b" stroke-width="2"/>
+ <rect x="232" y="34" width="40" height="44" fill="#2563eb" stroke="#202b3b" stroke-width="2"/>
+ <rect x="272" y="34" width="40" height="44" fill="#2563eb" stroke="#202b3b" stroke-width="2"/>
+ <rect x="312" y="34" width="40" height="44" fill="#2563eb" stroke="#202b3b" stroke-width="2"/>
+ <rect x="352" y="34" width="40" height="44" fill="#2563eb" stroke="#202b3b" stroke-width="2"/>
+ <rect x="392" y="34" width="40" height="44" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <rect x="432" y="34" width="40" height="44" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <rect x="472" y="34" width="40" height="44" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="564" y="64" font-family="Arial" font-size="23" font-weight="bold" fill="#2563eb" text-anchor="middle">3/4 m</text>
+ <rect x="32" y="96" width="40" height="44" fill="#e2e8f0" stroke="#202b3b" stroke-width="2"/>
+ <line x1="32" y1="140" x2="72" y2="96" stroke="#dc2626" stroke-width="2"/>
+ <rect x="72" y="96" width="40" height="44" fill="#e2e8f0" stroke="#202b3b" stroke-width="2"/>
+ <line x1="72" y1="140" x2="112" y2="96" stroke="#dc2626" stroke-width="2"/>
+ <rect x="112" y="96" width="40" height="44" fill="#e2e8f0" stroke="#202b3b" stroke-width="2"/>
+ <line x1="112" y1="140" x2="152" y2="96" stroke="#dc2626" stroke-width="2"/>
+ <rect x="152" y="96" width="40" height="44" fill="#e2e8f0" stroke="#202b3b" stroke-width="2"/>
+ <line x1="152" y1="140" x2="192" y2="96" stroke="#dc2626" stroke-width="2"/>
+ <rect x="192" y="96" width="40" height="44" fill="#16a34a" stroke="#202b3b" stroke-width="2"/>
+ <rect x="232" y="96" width="40" height="44" fill="#16a34a" stroke="#202b3b" stroke-width="2"/>
+ <rect x="272" y="96" width="40" height="44" fill="#16a34a" stroke="#202b3b" stroke-width="2"/>
+ <rect x="312" y="96" width="40" height="44" fill="#16a34a" stroke="#202b3b" stroke-width="2"/>
+ <rect x="352" y="96" width="40" height="44" fill="#16a34a" stroke="#202b3b" stroke-width="2"/>
+ <rect x="392" y="96" width="40" height="44" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <rect x="432" y="96" width="40" height="44" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <rect x="472" y="96" width="40" height="44" fill="#ffffff" stroke="#202b3b" stroke-width="2"/>
+ <text x="564" y="126" font-family="Arial" font-size="23" font-weight="bold" fill="#dc2626" text-anchor="middle">−1/3 m</text>
+ <text x="184" y="204" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b" text-anchor="middle">3/4 − 1/3 = 5/12</text>
+ <text x="464" y="204" font-family="Arial" font-size="24" font-weight="bold" fill="#16a34a" text-anchor="middle">5 × 1/12 = 5/12</text></svg>

@@ -25,6 +25,8 @@ $$R_1R_2,\ R_1R_3,\ R_2R_3,\ R_1B_1,\ R_1B_2,\ R_2B_1,\ R_2B_2,\ R_3B_1,\ R_3B_2
 
 Count them and you find $10$ outcomes, and $3$ of them have two red balls. So the probability of drawing two red balls is $\dfrac{3}{10}$.
 
+![Ten possible unordered pairs. Three pairs have two red balls and are outlined, giving a probability of three tenths.](/assets/img/lesson-figures/probability-practice.svg)
+
 Now let us count without looking at the list. Taking $2$ balls **without order** from $5$ can be done in $\binom{5}{2}=10$ ways, and taking $2$ of the $3$ red balls in $\binom{3}{2}=3$ ways. Both numbers match the list exactly. That is what lets us trust combinations: with a bigger box, where listing is hopeless, they still count correctly.
 
 :::definition Classical probability

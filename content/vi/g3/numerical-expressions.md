@@ -21,6 +21,8 @@ Lan mua $3$ túi, mỗi túi $4$ viên, nên số bi mua thêm là $3\times 4=12
 $$20+3\times 4=32.$$
 Còn cách cộng $20+3$ trước rồi nhân với $4$ cho $92$, là sai, vì $3$ không phải là số bi mà Lan mua thêm: Lan mua $3$ túi, mỗi túi có $4$ viên.
 
+![Lan có 20 viên bi và mua thêm ba túi, mỗi túi bốn viên. Nhân ba với bốn rồi cộng 20 được 32 viên.](/assets/img/lesson-figures/numerical-expressions.svg)
+
 Một dãy các số nối với nhau bằng các dấu phép tính, như $20+3\times 4$, gọi là **biểu thức số**. Kết quả sau khi tính gọi là **giá trị của biểu thức**. Giá trị của $20+3\times 4$ là $32$.
 
 :::theorem Thứ tự thực hiện các phép tính

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
+ <rect width="640" height="320" fill="#fffaf0"/>
+ <rect x="28" y="28" width="108" height="96" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="4"/>
+ <circle cx="60" cy="58" r="13" fill="#dc2626"/>
+ <circle cx="104" cy="58" r="13" fill="#dc2626"/>
+ <text x="60" y="105" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R1</text>
+ <text x="104" y="105" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R2</text>
+ <rect x="147" y="28" width="108" height="96" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="4"/>
+ <circle cx="179" cy="58" r="13" fill="#dc2626"/>
+ <circle cx="223" cy="58" r="13" fill="#dc2626"/>
+ <text x="179" y="105" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R1</text>
+ <text x="223" y="105" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R3</text>
+ <rect x="266" y="28" width="108" height="96" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="4"/>
+ <circle cx="298" cy="58" r="13" fill="#dc2626"/>
+ <circle cx="342" cy="58" r="13" fill="#dc2626"/>
+ <text x="298" y="105" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R2</text>
+ <text x="342" y="105" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R3</text>
+ <rect x="385" y="28" width="108" height="96" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+ <circle cx="417" cy="58" r="13" fill="#dc2626"/>
+ <circle cx="461" cy="58" r="13" fill="#2563eb"/>
+ <text x="417" y="105" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R1</text>
+ <text x="461" y="105" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">B1</text>
+ <rect x="504" y="28" width="108" height="96" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+ <circle cx="536" cy="58" r="13" fill="#dc2626"/>
+ <circle cx="580" cy="58" r="13" fill="#2563eb"/>
+ <text x="536" y="105" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R1</text>
+ <text x="580" y="105" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">B2</text>
+ <rect x="28" y="138" width="108" height="96" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+ <circle cx="60" cy="168" r="13" fill="#dc2626"/>
+ <circle cx="104" cy="168" r="13" fill="#2563eb"/>
+ <text x="60" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R2</text>
+ <text x="104" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">B1</text>
+ <rect x="147" y="138" width="108" height="96" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+ <circle cx="179" cy="168" r="13" fill="#dc2626"/>
+ <circle cx="223" cy="168" r="13" fill="#2563eb"/>
+ <text x="179" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R2</text>
+ <text x="223" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">B2</text>
+ <rect x="266" y="138" width="108" height="96" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+ <circle cx="298" cy="168" r="13" fill="#dc2626"/>
+ <circle cx="342" cy="168" r="13" fill="#2563eb"/>
+ <text x="298" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R3</text>
+ <text x="342" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">B1</text>
+ <rect x="385" y="138" width="108" height="96" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+ <circle cx="417" cy="168" r="13" fill="#dc2626"/>
+ <circle cx="461" cy="168" r="13" fill="#2563eb"/>
+ <text x="417" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">R3</text>
+ <text x="461" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">B2</text>
+ <rect x="504" y="138" width="108" height="96" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+ <circle cx="536" cy="168" r="13" fill="#2563eb"/>
+ <circle cx="580" cy="168" r="13" fill="#2563eb"/>
+ <text x="536" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">B1</text>
+ <text x="580" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">B2</text>
+ <text x="320" y="284" font-family="Arial" font-size="28" font-weight="bold" fill="#dc2626" text-anchor="middle">3/10</text></svg>

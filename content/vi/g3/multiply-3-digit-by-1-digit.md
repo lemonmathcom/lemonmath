@@ -23,6 +23,8 @@ Em tính $124\times 3$. Em tách $124=100+20+4$ rồi nhân từng phần với 
 $$100\times 3=300,\quad 20\times 3=60,\quad 4\times 3=12.$$
 Cộng lại: $300+60+12=372$. Vậy cửa hàng có $372$ viên kẹo.
 
+![Tách 124 thành 100, 20 và 4. Nhân từng phần với 3 rồi cộng 300, 60 và 12 được 372.](/assets/img/lesson-figures/multiply-3-digit-by-1-digit.svg)
+
 Em đặt tính cho gọn, nhân từ phải sang trái:
 
 $$\begin{array}{r} 124 \\ \times\ \ \ 3 \\ \hline 372 \end{array}$$

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260">
+ <rect width="640" height="260" fill="#fffaf0"/>
+ <rect x="36" y="28" width="190" height="54" fill="#eef6ff" stroke="#202b3b" stroke-width="2.5"/>
+ <rect x="226" y="28" width="190" height="54" fill="#f0fdf4" stroke="#202b3b" stroke-width="2.5"/>
+ <rect x="416" y="28" width="188" height="54" fill="#fef2f2" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="131" y="64" font-family="Arial" font-size="25" font-weight="bold" fill="#202b3b" text-anchor="middle">100</text>
+ <text x="321" y="64" font-family="Arial" font-size="25" font-weight="bold" fill="#202b3b" text-anchor="middle">20</text>
+ <text x="510" y="64" font-family="Arial" font-size="25" font-weight="bold" fill="#202b3b" text-anchor="middle">4</text>
+ <line x1="131" y1="88" x2="131" y2="132" stroke="#2563eb" stroke-width="3"/>
+ <polygon points="131,142 123,128 139,128" fill="#2563eb"/>
+ <text x="162" y="121" font-family="Arial" font-size="22" font-weight="bold" fill="#2563eb" text-anchor="middle">×3</text>
+ <line x1="321" y1="88" x2="321" y2="132" stroke="#16a34a" stroke-width="3"/>
+ <polygon points="321,142 313,128 329,128" fill="#16a34a"/>
+ <text x="352" y="121" font-family="Arial" font-size="22" font-weight="bold" fill="#16a34a" text-anchor="middle">×3</text>
+ <line x1="510" y1="88" x2="510" y2="132" stroke="#dc2626" stroke-width="3"/>
+ <polygon points="510,142 502,128 518,128" fill="#dc2626"/>
+ <text x="541" y="121" font-family="Arial" font-size="22" font-weight="bold" fill="#dc2626" text-anchor="middle">×3</text>
+ <text x="131" y="174" font-family="Arial" font-size="26" font-weight="bold" fill="#202b3b" text-anchor="middle">300</text>
+ <text x="321" y="174" font-family="Arial" font-size="26" font-weight="bold" fill="#202b3b" text-anchor="middle">60</text>
+ <text x="510" y="174" font-family="Arial" font-size="26" font-weight="bold" fill="#202b3b" text-anchor="middle">12</text>
+ <text x="320" y="228" font-family="Arial" font-size="26" font-weight="bold" fill="#202b3b" text-anchor="middle">300 + 60 + 12 = 372</text></svg>

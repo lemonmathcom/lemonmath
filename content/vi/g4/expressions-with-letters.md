@@ -29,6 +29,8 @@ Em lập bảng số tiền phải trả theo số bút:
 
 Nếu mua $6$ chiếc bút thì $n=6$. Em thay $n$ bằng $6$ rồi tính: $5\,000\times6=30\,000$. Vậy mua $6$ chiếc bút phải trả $30\,000$ đồng.
 
+![Nhân số bút với 5 000 đồng. Một bút giá 5 000 đồng, sáu bút giá 30 000 đồng và n bút giá 5 000 lần n đồng.](/assets/img/lesson-figures/expressions-with-letters.svg)
+
 ### Biểu thức chứa chữ và giá trị của nó
 
 :::theorem Biểu thức chứa chữ

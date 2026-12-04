@@ -22,6 +22,8 @@ From $6\times4=24$ we can also write the divisions $24\div6=4$ and $24\div4=6$. 
 
 Back to the teacher's story. There are $24$ pens altogether, shared equally into boxes with $6$ in each. To find the number of boxes, we ask how many times the pens in one box fit into all the pens. That is $24\div6=4$, and it answers the teacher's question.
 
+![Four boxes with six pens in each, for 24 pens in total.](/assets/img/lesson-figures/missing-numbers-multiply-divide.svg)
+
 :::theorem Finding a missing factor
 The missing factor is the product divided by the known factor.
 

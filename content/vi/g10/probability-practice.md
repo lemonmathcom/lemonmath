@@ -25,6 +25,10 @@ $$\text{Đ}_1\text{Đ}_2,\ \text{Đ}_1\text{Đ}_3,\ \text{Đ}_2\text{Đ}_3,\ \te
 
 Đếm lại, bạn thấy có $10$ kết quả, trong đó $3$ kết quả có hai bóng đỏ. Vậy xác suất lấy được hai bóng đỏ là $\dfrac{3}{10}$.
 
+Trong hình, R chỉ bóng đỏ và B chỉ bóng xanh.
+
+![Mười cặp bóng có thể rút khi không xét thứ tự. Ba cặp gồm hai bóng đỏ được khoanh, ứng với xác suất 3 phần 10.](/assets/img/lesson-figures/probability-practice.svg)
+
 Bây giờ ta đếm mà không nhìn danh sách. Lấy $2$ bóng **không kể thứ tự** trong $5$ bóng có $C_5^2=10$ cách, lấy $2$ bóng trong $3$ bóng đỏ có $C_3^2=3$ cách. Hai con số khớp đúng với danh sách. Đó là điều làm ta yên tâm: với hộp lớn hơn, không liệt kê được nữa, tổ hợp vẫn đếm đúng.
 
 :::definition Xác suất theo định nghĩa cổ điển

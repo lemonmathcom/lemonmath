@@ -23,6 +23,8 @@ The string left is $\dfrac{5}{12}$ m long. Then share it equally among $5$ piece
 $$\dfrac{5}{12}\div5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{5}{60}=\dfrac{1}{12}.$$
 Each piece is $\dfrac{1}{12}$ m long.
 
+![The string is 9 twelfths of a metre long. Remove 4 twelfths, leaving 5 twelfths. Share the remainder into five pieces of one twelfth of a metre each.](/assets/img/lesson-figures/review-fraction-operations.svg)
+
 :::theorem Calculations with fractions
 - **Adding and subtracting:** with the same denominator, add or subtract the numerators and keep the denominator; with different denominators, write over a common denominator and then calculate.
 - **Multiplying:** multiply the numerators together and the denominators together: $\dfrac{a}{b}\times\dfrac{c}{d}=\dfrac{a\times c}{b\times d}$.

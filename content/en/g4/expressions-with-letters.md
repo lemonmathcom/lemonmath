@@ -29,6 +29,8 @@ In the last column, the letter $n$ stands for the number of pens. The number of 
 
 If you buy $6$ pens, then $n=6$. Replace $n$ with $6$ and work it out: $5\,000\times6=30\,000$. So $6$ pens cost $30\,000$ dong.
 
+![Multiply the number of pens by 5,000 dong. One pen costs 5,000 dong, six cost 30,000 dong and n pens cost 5,000 times n dong.](/assets/img/lesson-figures/expressions-with-letters.svg)
+
 ### Expressions with letters and their values
 
 :::theorem Expressions with letters

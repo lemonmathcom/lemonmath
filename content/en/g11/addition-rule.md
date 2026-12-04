@@ -25,6 +25,8 @@ Draw one card at random from a standard deck of $52$ cards. We compare the numbe
 
 When the two events have no outcome in common (first row), the sum equals the number of outcomes in the union. When they do share outcomes, the sum is too large by exactly the number of shared outcomes: $17-16=1$ and $39-26=13$. Dividing by $52$ gives the rule for probabilities.
 
+![Venn diagram of a 52-card deck. There are 12 hearts that are not kings, 1 king of hearts, 3 kings that are not hearts and 36 cards outside both events.](/assets/img/lesson-figures/addition-rule.svg)
+
 ## The addition rule
 
 :::theorem The addition rule for probability

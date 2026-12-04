@@ -34,6 +34,9 @@ D. $4$
 **Lời giải.** Đặt $u=x^2+1$, khi đó $du=2x\,dx$ và $x\,dx=\dfrac12du$. Khi $x=0$ thì $u=1$; khi $x=1$ thì $u=2$.
 $$\frac12\int_1^2u^3\,du=\frac12\left[\frac{u^4}{4}\right]_1^2=\frac12\cdot\frac{16-1}{4}=\frac{15}{8}.$$
 Đáp án **B**. Phương án A quên hệ số $\dfrac12$.
+
+![Đổi biến u bằng x bình phương cộng 1. Cận x từ 0 đến 1 đổi thành cận u từ 1 đến 2, và x dx bằng một nửa du.](/assets/img/lesson-figures/apcalc-integration-techniques.svg)
+
 :::
 
 :::warning Giữ cận cho nhất quán

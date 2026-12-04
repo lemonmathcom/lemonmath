@@ -25,6 +25,8 @@ Rút ngẫu nhiên một lá từ bộ bài tây $52$ lá. Ta so sánh xác su�
 
 Khi hai biến cố không có kết quả chung (hàng đầu), tổng đúng bằng số kết quả của hợp. Khi có kết quả chung, tổng bị dư đúng bằng số kết quả chung: $17-16=1$ và $39-26=13$. Chia cho $52$ ta được công thức cho xác suất.
 
+![Sơ đồ Venn của 52 lá bài. Có 12 lá cơ không phải K, 1 lá K cơ, 3 lá K không phải cơ và 36 lá ngoài hai biến cố.](/assets/img/lesson-figures/addition-rule.svg)
+
 ## Công thức cộng
 
 :::theorem Công thức cộng xác suất

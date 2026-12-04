@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="338" viewBox="0 0 640 338">
+ <rect width="640" height="338" fill="#fffaf0"/>
+ <text x="196" y="52" font-family="Arial" font-size="24" font-weight="bold" font-style="italic" fill="#202b3b" text-anchor="middle">x</text>
+ <path d="M 272 68 L 272 56 L 548 56 L 548 68" fill="none" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="410" y="50" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b" text-anchor="middle">6</text>
+ <text x="72" y="162" font-family="Arial" font-size="24" font-weight="bold" font-style="italic" fill="#202b3b" text-anchor="middle">x</text>
+ <rect x="120" y="78" width="152" height="152" fill="#eef6ff" stroke="#202b3b" stroke-width="2.5"/>
+ <rect x="272" y="78" width="46" height="152" fill="#f0fdf4" stroke="#202b3b" stroke-width="2"/>
+ <rect x="318" y="78" width="46" height="152" fill="#f0fdf4" stroke="#202b3b" stroke-width="2"/>
+ <rect x="364" y="78" width="46" height="152" fill="#f0fdf4" stroke="#202b3b" stroke-width="2"/>
+ <rect x="410" y="78" width="46" height="152" fill="#f0fdf4" stroke="#202b3b" stroke-width="2"/>
+ <rect x="456" y="78" width="46" height="152" fill="#f0fdf4" stroke="#202b3b" stroke-width="2"/>
+ <rect x="502" y="78" width="46" height="152" fill="#f0fdf4" stroke="#202b3b" stroke-width="2"/>
+ <text x="196" y="162" font-family="Arial" font-size="25" font-weight="bold" fill="#2563eb" text-anchor="middle">x²</text>
+ <path d="M 272 234 L 272 246 L 548 246 L 548 234" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+ <text x="410" y="272" font-family="Arial" font-size="24" font-weight="bold" fill="#16a34a" text-anchor="middle">6x</text>
+ <text x="320" y="313" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b" text-anchor="middle">x² + 6x = x(x + 6)</text></svg>

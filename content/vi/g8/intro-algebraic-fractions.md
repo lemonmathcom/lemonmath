@@ -66,6 +66,9 @@ b) Giá trị $x=4$ thoả mãn ĐKXĐ. Thay $x=4$ vào $P$, ta được
 $$P=\frac{3\cdot4-1}{4-2}=\frac{11}{2}.$$
 
 Vậy ĐKXĐ là $x\neq2$ và $P=\dfrac{11}{2}$ tại $x=4$.
+
+![Trục số đánh dấu 2 bằng vòng tròn rỗng vì phân thức không xác định tại đó. Tại x bằng 4, phân thức có giá trị 11 phần 2.](/assets/img/lesson-figures/intro-algebraic-fractions.svg)
+
 :::
 
 ## Hai phân thức bằng nhau

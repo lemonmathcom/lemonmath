@@ -76,6 +76,8 @@ Tính: a) $38+47+62$; b) $125+267+75$.
 **Lời giải.** a) Vì $38+62=100$ là số tròn trăm, em đổi chỗ và nhóm hai số này lại:
 $$\begin{aligned} 38+47+62 &= (38+62)+47 \\ &= 100+47 \\ &= 147. \end{aligned}$$
 
+![Đổi chỗ 47 và 62 rồi nhóm 38 với 62. Lấy 100 cộng 47 được 147.](/assets/img/lesson-figures/commutative-associative-addition.svg)
+
 b) Vì $125+75=200$ là số tròn trăm, em nhóm hai số này lại:
 $$\begin{aligned} 125+267+75 &= (125+75)+267 \\ &= 200+267 \\ &= 467. \end{aligned}$$
 :::

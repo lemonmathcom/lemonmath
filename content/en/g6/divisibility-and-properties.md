@@ -18,6 +18,8 @@ Suppose $48$ Grade $6$ students line up for the flag ceremony. The teacher says:
 
 **Explore.** We have $48\div4=12$ and $48=4\times12$, a division with no remainder. But $48\div5=9$ remainder $3$, that is $48=5\times9+3$, a division with a remainder. The two cases differ precisely in the remainder.
 
+![Two arrangements of 48 dots. Four rows of 12 use all the dots. Five rows of nine leave three extra dots.](/assets/img/lesson-figures/divisibility-and-properties.svg)
+
 :::theorem Divisible, divisor and multiple
 Let $a$ and $b$ be natural numbers with $b\ne0$. If there is a natural number $q$ with $a=b\times q$, we say $a$ is **divisible by** $b$, written $a\vdots b$. Then $b$ is a **divisor** of $a$ and $a$ is a **multiple** of $b$. If $a$ is not divisible by $b$ we write $a\not\vdots b$.
 

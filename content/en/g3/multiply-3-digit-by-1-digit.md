@@ -23,6 +23,8 @@ Work out $124\times 3$. Split $124=100+20+4$ and multiply each part by $3$:
 $$100\times 3=300,\quad 20\times 3=60,\quad 4\times 3=12.$$
 Add them: $300+60+12=372$. So the shop has $372$ sweets.
 
+![Split 124 into 100, 20 and 4. Multiply each part by 3, then add 300, 60 and 12 to get 372.](/assets/img/lesson-figures/multiply-3-digit-by-1-digit.svg)
+
 Now set it out in columns, multiplying from right to left:
 
 $$\begin{array}{r} 124 \\ \times\ \ \ 3 \\ \hline 372 \end{array}$$

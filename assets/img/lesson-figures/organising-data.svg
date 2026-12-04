@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="350" viewBox="0 0 640 350">
+ <rect width="640" height="350" fill="#fffaf0"/>
+ <line x1="94" y1="28" x2="94" y2="286" stroke="#202b3b" stroke-width="2.5"/>
+ <circle cx="58" cy="58" r="16" fill="#f97316" stroke="#202b3b" stroke-width="2"/>
+ <path d="M 58 42 Q 66 32 74 38 Q 66 44 58 42 Z" fill="#16a34a" stroke="#202b3b" stroke-width="1.5"/>
+ <rect x="94" y="40" width="432" height="34" fill="#f97316" stroke="#202b3b" stroke-width="2"/>
+ <text x="542" y="65" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b">8</text>
+ <path d="M 44 106 C 46 92, 72 92, 74 110 C 76 124, 58 130, 46 122 C 38 116, 42 112, 44 106 Z" fill="#eab308" stroke="#202b3b" stroke-width="2"/>
+ <rect x="94" y="92" width="324" height="34" fill="#eab308" stroke="#202b3b" stroke-width="2"/>
+ <text x="434" y="117" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b">6</text>
+ <path d="M 42 150 C 44 172, 62 182, 78 176 C 64 172, 52 162, 50 148 Z" fill="#fde047" stroke="#202b3b" stroke-width="2"/>
+ <rect x="94" y="144" width="216" height="34" fill="#fde047" stroke="#202b3b" stroke-width="2"/>
+ <text x="326" y="169" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b">4</text>
+ <circle cx="58" cy="214" r="16" fill="#84cc16" stroke="#202b3b" stroke-width="2"/>
+ <circle cx="58" cy="214" r="10" fill="#fef08a" stroke="#202b3b" stroke-width="1.5"/>
+ <circle cx="54" cy="211" r="1.5" fill="#202b3b"/>
+ <circle cx="62" cy="212" r="1.5" fill="#202b3b"/>
+ <circle cx="58" cy="218" r="1.5" fill="#202b3b"/>
+ <rect x="94" y="196" width="162" height="34" fill="#84cc16" stroke="#202b3b" stroke-width="2"/>
+ <text x="272" y="221" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b">3</text>
+ <polygon points="40,276 76,276 58,248" fill="#ef4444" stroke="#202b3b" stroke-width="2"/>
+ <line x1="38" y1="279" x2="78" y2="279" stroke="#16a34a" stroke-width="4" stroke-linecap="round"/>
+ <circle cx="58" cy="264" r="1.5" fill="#202b3b"/>
+ <circle cx="52" cy="270" r="1.5" fill="#202b3b"/>
+ <circle cx="64" cy="270" r="1.5" fill="#202b3b"/>
+ <rect x="94" y="248" width="162" height="34" fill="#ef4444" stroke="#202b3b" stroke-width="2"/>
+ <text x="272" y="273" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b">3</text>
+ <text x="530" y="324" font-family="Arial" font-size="25" font-weight="bold" fill="#202b3b" text-anchor="middle">∑ = 24</text></svg>

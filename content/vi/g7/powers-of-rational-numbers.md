@@ -21,6 +21,8 @@ Ta tính thử với phân số trước:
 
 $$\left(\dfrac23\right)^2=\dfrac23\cdot\dfrac23=\dfrac{2\cdot2}{3\cdot3}=\dfrac{4}{9}=\dfrac{2^2}{3^2}.$$
 
+![Lưới 3 hàng và 3 cột. Hai hàng và hai cột được tô, phần giao chiếm 4 trong 9 ô và biểu diễn bình phương của hai phần ba.](/assets/img/lesson-figures/powers-of-rational-numbers.svg)
+
 Cả tử lẫn mẫu đều được nâng lên lũy thừa. Với cơ số âm, ta viết các lũy thừa liên tiếp của $-2$:
 
 $$(-2)^1=-2,\quad (-2)^2=4,\quad (-2)^3=-8,\quad (-2)^4=16.$$

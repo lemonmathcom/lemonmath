@@ -21,6 +21,8 @@ Lan buys $3$ bags with $4$ marbles in each bag, so the extra marbles are $3\time
 $$20+3\times 4=32.$$
 Adding $20+3$ first and then multiplying by $4$ gives $92$, which is wrong, because $3$ is not the number of marbles Lan buys: she buys $3$ bags with $4$ marbles in each.
 
+![Lan has 20 marbles and buys three bags of four. Multiply three by four, then add 20 to get 32 marbles.](/assets/img/lesson-figures/numerical-expressions.svg)
+
 A string of numbers joined by operation signs, like $20+3\times 4$, is called a **numerical expression**. The result after working it out is called the **value of the expression**. The value of $20+3\times 4$ is $32$.
 
 :::theorem The order of operations

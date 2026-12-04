@@ -22,6 +22,8 @@ $$3\div4=\dfrac{3}{4}.$$
 
 In the same way, in the second group each friend gets $5\div6=\dfrac{5}{6}$ of a cake.
 
+![Two equal-length bars. Three of four parts are shaded on top and five of six below. Three quarters is less than five sixths.](/assets/img/lesson-figures/review-fractions.svg)
+
 :::theorem What to remember about fractions
 - **Fractions and division:** the quotient of a natural number $a$ divided by a natural number $b$ other than $0$ can be written as a fraction: $a\div b=\dfrac{a}{b}$. Every natural number $n$ can be written as $n=\dfrac{n}{1}$.
 - **Basic property:** multiplying or dividing the numerator and denominator by the same natural number other than $0$ gives an equivalent fraction.

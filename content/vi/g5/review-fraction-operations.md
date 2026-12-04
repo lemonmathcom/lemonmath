@@ -23,6 +23,8 @@ Phần dây còn lại dài $\dfrac{5}{12}$ m. Rồi em chia đều cho $5$ đo�
 $$\dfrac{5}{12}:5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{5}{60}=\dfrac{1}{12}.$$
 Mỗi đoạn dài $\dfrac{1}{12}$ m.
 
+![Sợi dây dài 9 phần mười hai mét. Bớt đi 4 phần mười hai, còn 5 phần mười hai. Chia phần còn lại thành năm đoạn, mỗi đoạn dài một phần mười hai mét.](/assets/img/lesson-figures/review-fraction-operations.svg)
+
 :::theorem Các phép tính với phân số
 - **Cộng, trừ:** cùng mẫu số thì cộng, trừ các tử số, giữ nguyên mẫu số; khác mẫu số thì quy đồng mẫu số rồi tính.
 - **Nhân:** nhân các tử số với nhau, nhân các mẫu số với nhau: $\dfrac{a}{b}\times\dfrac{c}{d}=\dfrac{a\times c}{b\times d}$.

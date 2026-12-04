@@ -23,6 +23,8 @@ Try it by "taking away step by step". Each crate holds $24$ bottles.
 - $120\div24=5$, so $5$ more crates.
 - Altogether $60+5=65$ crates.
 
+![Split 1,560 bottles into 1,440 bottles in 60 crates and 120 bottles in 5 crates. That makes 65 crates of 24 bottles each.](/assets/img/lesson-figures/divide-by-2-digit.svg)
+
 So $1\,560\div24=65$. When we set out the division, we work from the highest place in the steps **divide, multiply, subtract, bring down**, but with a two-digit divisor we must **estimate** the quotient first.
 
 For $1\,560\div24$: the digit $1$ and the two digits $15$ are both less than $24$, so we take three digits, $156$.

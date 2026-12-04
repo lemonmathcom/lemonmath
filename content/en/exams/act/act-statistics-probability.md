@@ -82,6 +82,9 @@ D. $\dfrac{7}{12}$
 $$P(\text{heads and }6)=\frac12\times\frac16=\frac{1}{12}.$$
 
 So the probability is $\dfrac{1}{12}$, answer **A**. Option B adds the probabilities instead of multiplying.
+
+![A grid of the 12 outcomes for tossing a coin and rolling a die. The heads and 6 cell is outlined, giving a probability of one twelfth.](/assets/img/lesson-figures/act-statistics-probability.svg)
+
 :::
 
 :::example Conditional probability from a table

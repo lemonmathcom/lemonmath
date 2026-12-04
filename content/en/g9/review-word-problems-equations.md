@@ -21,6 +21,8 @@ Word problems appear in almost every grade 10 entrance paper and usually carry a
 
 Two numbers have sum $25$ and difference $7$. Find them. Let the larger be $x$ and the smaller $y$. From the text, $x+y=25$ and $x-y=7$. Adding the two equations gives $2x=32$, so $x=16$ and $y=9$. Every word problem follows the same three actions: choose the unknown, write the conditions of the text as equations, then solve and check.
 
+![Bars for x and y start at the same point. The x bar is seven units longer. Their sum is 25, so x is 16 and y is 9.](/assets/img/lesson-figures/review-word-problems-equations.svg)
+
 :::definition Three steps for solving word problems with equations and systems
 **Step 1.** Choose the unknown (with its unit) and state its condition.
 
