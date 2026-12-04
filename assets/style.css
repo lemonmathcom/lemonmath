@@ -787,6 +787,11 @@ body.menu-open .install-bar { display: none; }
 .tq-src { margin-top: 10px; font-size: 9.5pt; color: #333; }
 .paper-prose, .paper-title { font-family: var(--paper-font); }
 .paper-prose :is(h2, h3, h4) { font-family: inherit; }
+.library-source-print { display: none; }
+@media print {
+  .library-source-details { display: none; }
+  .library-source-print { display: block; }
+}
 @media screen and (max-width: 760px) { .tool { padding: 14px; } }
 @media print {
   .tool, .teach .lead { display: none !important; }

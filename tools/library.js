@@ -30,6 +30,7 @@ const libraryDir = (lang) => lang === 'vi' ? 'vi/tai-lieu' : 'resources';
 const lookupUrl = (code) => '/d/' + code;
 const onlineWorksheetDir = (lang, row) => libraryDir(lang) + '/' + row.slug;
 const onlineWorksheetUrl = (lang, row) => '/' + onlineWorksheetDir(lang, row) + '/';
+const onlineWorksheetCredit = (row) => row.nguon_chan_trang || (row.nguon ? row.tieu_de : '');
 const termPaths = { 'giua-hk1': 'gk1', 'cuoi-hk1': 'ck1', 'giua-hk2': 'gk2', 'cuoi-hk2': 'ck2', 'tn-thpt': 'tn' };
 const libraryText = {
   en: {
@@ -237,5 +238,5 @@ function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle) {
 
 const renderPastPapers = (lang) => renderLibraryResults(lang, pastPapers, pastPapersText[lang].shown, pastPapersText[lang].search);
 
-module.exports = { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetUrl,
+module.exports = { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetUrl, onlineWorksheetCredit,
   pastPaperCount: pastPapers.length, pastPapersText, renderPastPapers };

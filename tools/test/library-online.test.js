@@ -10,7 +10,10 @@ test('footer credits use the exam year or book title without editorial notes', (
   const workbook = sheets.find(({ slug }) => slug === 'toan-9-phieu-can-bac-ba');
   assert.equal(triSon.nguon_chan_trang, 'Đề HSG Toán 10, Triệu Sơn 4, Thanh Hóa, năm học 2024–2025');
   assert.equal(workbook.nguon_chan_trang, 'Bài tập trắc nghiệm Toán 9, tập 1');
-  assert.match(renderOnlineWorksheet(triSon), /Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân/);
+  assert.equal(triSon.nguon, triSon.nguon_chan_trang);
+  const html = renderOnlineWorksheet(triSon);
+  assert.ok(html.includes(`<p class="library-source-print">Nguồn: ${triSon.nguon_chan_trang}</p>`));
+  assert.match(html, /<p class="library-source-details"><a[^>]+>Tải tài liệu gốc<\/a><\/p>/);
 });
 
 test('an online worksheet renders padded inline math in questions and solutions', () => {

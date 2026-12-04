@@ -8,7 +8,7 @@ const { esc, LEVELS, parseQuiz, render, optCols } = require('./render.js');
 const { mascot } = require('./art.js');
 const { browserQrcode } = require('./browser-qrcode.js');
 const library = require('../data/library.json');
-const { onlineWorksheets, onlineWorksheetUrl } = require('./library.js');
+const { onlineWorksheets, onlineWorksheetUrl, onlineWorksheetCredit } = require('./library.js');
 const { dropboxSourceUrl } = require('./library-dropbox.js');
 const sources = require('./question-bank-sources.json');
 const review = require('./question-bank-review.json');
@@ -533,11 +533,12 @@ function sourceQuestions({ documents, questions }, sourceKind, mathRenderer) {
 
 function onlineWorksheetBank(sheet) {
   const code = sheet.ma;
+  const credit = onlineWorksheetCredit(sheet);
   return {
     documents: { [code]: { grade: sheet.lop, title: sheet.tieu_de, href: onlineWorksheetUrl('vi', sheet), worksheet: sheet } },
     questions: sheet.questions.map((question, index) => ({
       ...question, code, title: 'Câu ' + (index + 1), anchor: 'cau-' + (index + 1),
-      originalSource: question.sourceNumber ? sheet.nguon + ' · Câu ' + question.sourceNumber : sheet.nguon
+      originalSource: credit && question.sourceNumber ? credit + ' · Câu ' + question.sourceNumber : credit
     }))
   };
 }
@@ -546,9 +547,11 @@ function renderOnlineWorksheet(sheet) {
   const questions = sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex'));
   const types = { mc: 'Trắc nghiệm', tf: 'Đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' };
   const questionTypeAttr = (type) => type === 'tl' ? '' : ` data-question-type="${type}"`;
+  const credit = onlineWorksheetCredit(sheet);
   return `<div class="prose paper-prose" lang="vi">
-    <p>${sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. '}${esc(sheet.nguon)}</p>
-    ${sheet.sourcePath ? `<p><a href="${esc(dropboxSourceUrl(sheet.sourcePath))}">Tải tài liệu gốc</a></p>` : ''}
+    <p class="library-source-details">${sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. '}${esc(sheet.nguon)}</p>
+    ${credit ? `<p class="library-source-print">Nguồn: ${esc(credit)}</p>` : ''}
+    ${sheet.sourcePath ? `<p class="library-source-details"><a href="${esc(dropboxSourceUrl(sheet.sourcePath))}">Tải tài liệu gốc</a></p>` : ''}
     <h2>Đề bài</h2>
     ${questions.map((q) => `<section aria-labelledby="${q.anchor}"${questionTypeAttr(q.type)}><h3 id="${q.anchor}">${q.title} · ${types[q.type]}</h3>
       ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}

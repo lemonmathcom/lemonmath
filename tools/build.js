@@ -27,7 +27,7 @@ const { renderMiniTests } = require('./lesson-mini-tests.js');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
-const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir,
+const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetCredit,
   pastPaperCount, pastPapersText, renderPastPapers } = require('./library.js');
 const { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
@@ -617,7 +617,7 @@ function onlineWorksheetPage(lang, sheet) {
     <header class="gradehead"><div><h1 class="paper-title" lang="vi">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
     ${pageActions(lang, d)}${renderOnlineWorksheet(sheet)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high',
-    documentCredit: sheet.nguon_chan_trang || (sheet.nguon ? sheet.tieu_de : '') }),
+    documentCredit: onlineWorksheetCredit(sheet) }),
     isoDay(gitDate('data/library-online.json')));
 }
 

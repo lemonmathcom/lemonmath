@@ -56,6 +56,11 @@ def print_footer_layout(br):
     check(page.locator('.lm-doc-print-footer .lm-doc-footer-note').text_content() ==
           'Nguồn: Đề HSG Toán 10, Triệu Sơn 4, Thanh Hóa, năm học 2024–2025',
           'source paper: the footer credit ends at the school year')
+    page.emulate_media(media='print')
+    check(page.locator('.library-source-print').is_visible() and
+          not any(node.is_visible() for node in page.locator('.library-source-details').all()),
+          'source paper: print uses only the short credit and excludes original file links')
+    page.emulate_media(media='screen')
     checked = os.path.join(SHOTS, 'trieu-son-4-co-chan-trang.pdf')
     unchecked = os.path.join(SHOTS, 'trieu-son-4-bo-chan-trang.pdf')
     for enabled, path in ((True, checked), (False, unchecked)):
