@@ -417,7 +417,10 @@ const additionalPractice = {
   ...require('./question-gen-advanced-enrichment-reasoning-11-12.js')({ int, pick, f, numeric }),
   ...require('./question-gen-advanced-enrichment-models-6-7.js')({ int, pick, f, numeric }),
   ...require('./question-gen-advanced-enrichment-models-8-9.js')({ int, pick, f, numeric }),
-  ...require('./question-gen-advanced-enrichment-models-10-12.js')({ int, pick, f, numeric })
+  ...require('./question-gen-advanced-enrichment-models-10-12.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-connections-6-7.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-connections-8-9.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-connections-10-12.js')({ int, pick, f, numeric })
 };
 for (const [lesson, additional] of Object.entries(additionalPractice)) {
   advanced[lesson] = { ...advanced[lesson], additional };
