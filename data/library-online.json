@@ -14389,5 +14389,81 @@
       }
     ],
     "nguon": "Đề học sinh giỏi Toán 12 Phú Thọ 2017–2018, trang PDF 563 trong tuyển tập 118 đề. Đối chiếu lưới ô và tính lại lời giải. Bài hai con kiến ghi rõ mô hình xác suất và nêu kết quả theo mỗi cách hiểu trong lời giải."
+  },
+  {
+    "ma": "bthsgp",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "slug": "hsg-toan-12-ben-tre-chon-doi-tuyen-2019-2020",
+    "tieu_de": "Phiếu Toán 12 · Bến Tre · Chọn đội tuyển 2019–2020",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1a",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Đổi biến lượng giác để giải phương trình chứa căn",
+        "prompt": "Chọn tập nghiệm trên $[-2;2]$ của $x^3+x^2-3x-2=2\\sqrt{x+2}$.",
+        "answer": "C",
+        "solution": "Đặt $t=\\sqrt{x+2}=2\\cos\\theta$ với $0\\le\\theta\\le\\pi/2$. Thay $x=t^2-2$ cho $t(t^5-5t^3+5t-2)=0$. Nghiệm $t=0$ cho $x=-2$. Khi $t>0$, công thức góc năm cho $2\\cos 5\\theta=2$, nên $\\theta=0$ hoặc $\\theta=2\\pi/5$. Từ $x=2\\cos 2\\theta$ được $x=2$ hoặc $x=-(1+\\sqrt5)/2$.",
+        "options": [
+          "$\\{-2,2\\}$",
+          "$\\{2,-(1+\\sqrt5)/2\\}$",
+          "$\\{-2,2,-(1+\\sqrt5)/2\\}$",
+          "$\\{-2,0,2\\}$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tf",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm cặp học sinh theo hai cách",
+        "prompt": "Xếp 1650 học sinh vào 22 hàng ngang và 75 cột. Với mỗi cặp cột, có nhiều nhất 11 hàng mà hai học sinh ở hai cột đó cùng giới tính. Đặt $m_i$ là số nam trong hàng $i$ và $x_i=2m_i-75$. Xét từng nhận định.",
+        "answer": "TFTF",
+        "solution": "Tổng số lượt trùng giới theo cặp cột không vượt $11\\binom{75}2$. Đếm theo hàng, mỗi hàng góp $\\binom{m_i}2+\\binom{75-m_i}2=(x_i^2+5475)/4$. Suy ra $\\sum_i x_i^2\\le1650$. Cauchy–Schwarz cho $\\sum_i x_i\\le\\sqrt{22\\cdot1650}<191$. Tổng số nam bằng $(1650+\\sum_i x_i)/2<920{,}5$, nên không vượt $920$, và do đó không vượt $928$ như yêu cầu của đề.",
+        "options": [
+          "Có $\\binom{75}2$ cặp cột.",
+          "Hàng $i$ góp đúng $\\binom{m_i}2$ lượt trùng giới.",
+          "$\\sum_{i=1}^{22}x_i^2\\le1650$.",
+          "Có thể có $929$ học sinh nam."
+        ],
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng hiệu hai lập phương và nguyên lý khoảng cách",
+        "prompt": "Tìm $n$ nhỏ nhất sao cho với mọi $n$ số thực phân biệt thuộc $[1;1000]$, luôn có hai số $a>b$ thỏa $a-b<1+3\\sqrt[3]{ab}$.",
+        "answer": "11",
+        "solution": "Đặt $u=\\sqrt[3]a,v=\\sqrt[3]b$. Khi đó $a-b-(1+3uv)=(u-v-1)((u-v)^2+(u-v)+1+3uv)$, nên điều kiện tương đương $0<u-v<1$. Các căn bậc ba nằm trong $[1;10]$. Với 11 số, tổng 10 khoảng cách liên tiếp không vượt $9$, nên một khoảng nhỏ hơn $1$. Mười số $1^3,\\ldots,10^3$ cho phản ví dụ với $n=10$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Khai thác đối xứng của hai đối số trong phương trình hàm",
+        "prompt": "Tìm mọi hàm $f:\\mathbb R\\to\\mathbb R$ thỏa $f(f(x)+y)=f(x^2-y)+4f(x)y$ với mọi $x,y\\in\\mathbb R$.",
+        "answer": "$f(x)=0$ với mọi $x$, hoặc $f(x)=x^2$ với mọi $x$.",
+        "solution": "Thay $y$ bằng $x^2-f(x)-y$ để hoán đổi hai đối số của $f$, rồi cộng hai đẳng thức. Suy ra $f(x)(x^2-f(x))=0$ với mọi $x$. Nếu có $c\\ne0$ với $f(c)=c^2=d>0$, ta có $f(d+y)-f(d-y)=4dy$. Khi $y>d$ và $y\\ne d$, vế trái chỉ có thể bằng $0,(d+y)^2,-(d-y)^2,4dy$. Ba giá trị đầu đều khác $4dy$, nên $f(t)=t^2$ với mọi $t>2d$. Nếu có $b\\ne0$ với $f(b)=0$, phương trình cho $f(y)=f(b^2-y)$. Chọn $y>\\max(2d,b^2)$ thì vế trái bằng $y^2$, trong khi vế phải chỉ có thể là $0$ hoặc $(b^2-y)^2<y^2$. Vậy $f(x)=x^2$ mọi nơi. Nếu không có $c$, thì $f=0$. Thế trực tiếp kiểm tra cả hai hàm.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      }
+    ],
+    "nguon": "Đề chọn đội tuyển Bến Tre ngày 22/08/2019, trang PDF 234 của tuyển tập 118 đề. Phiếu trích bốn ý đã kiểm tra độc lập. Câu 1b và câu 4 chờ đối chiếu thêm."
   }
 ]
