@@ -1,9 +1,21 @@
 ---
 title: Why learn maths with printed sheets?
-description: Working on paper without looking at the answers, then redoing it a few days later, helps you focus, remember longer and understand more deeply. Here is why, and how.
+description: Why print a maths worksheet, how it can reduce distractions when your child asks to use a device for homework, and when to open Lemonmath to check solutions.
 ---
 
-Every Lemonmath lesson has an A4 **self-study sheet** you can print. We do not think screens are bad. A sheet of paper simply makes it easy to do what memory research shows helps most: recall on your own, write out every step, and come back to it a few days later. Anyone who has sat alone with a question sheet and a pen will remember the feeling: that is when you really think.
+Every Lemonmath lesson has an A4 **self-study sheet**. When the session is mainly for reading questions, sketching and working out problems, print the sheet so your child can work through it with pen and paper. Open Lemonmath when it is time to check the worked solutions.
+
+## How a maths lesson can turn into time on another site
+
+Your child may ask for a phone or computer because they genuinely need to open a Lemonmath lesson. Once the device is open, a message, a suggested video or an open game tab can draw them away. Sometimes a child may also use “I need Lemonmath for maths” as a reason to get the device, then switch to content outside what you agreed. The maths page can stay open in a tab the whole time, so seeing it on screen tells you little about how long your child worked on the exercises.
+
+A tricky question can be the easiest moment to drift away. Imagine your child is trying to add a line to a geometry diagram and switches over to check a message. When they come back, they have to remember which facts they used and what they were trying to prove. Even a short interruption can break their train of thought at the step that needs the most patience.
+
+## How working on paper helps
+
+On the same sheet, your child can underline the facts, circle what they need to find, sketch beside the question and keep their early attempts. When they check the worked solution, they can trace the mistake to a specific line. You can also ask about the step they are stuck on. “What made you draw that line?” gives them a chance to pick up their own reasoning.
+
+Before study time, agree which exercises your child will do on paper and when they will need the device. They can work through the sheet, mark questions they are unsure about, then scan the QR code to find the solutions they need. If the lesson includes an interactive activity or an automatically marked quiz, open the device for that part. This gives your child a clear purpose each time they pick it up.
 
 ## Three reasons backed by research
 
@@ -12,10 +24,6 @@ Every Lemonmath lesson has an A4 **self-study sheet** you can print. We do not t
 **2. Spaced practice makes it last.** A synthesis of 317 experiments (Cepeda and colleagues, 2006) found that spreading review over several sessions beats cramming it into one, and the longer you want to remember, the longer the gaps should be. That is why every sheet ends with **redo after 1 day, 3 days, 7 days**.
 
 **3. Reading on paper has a small edge.** A meta-analysis of 54 studies with more than 171,000 readers (Delgado and colleagues, 2018) found slightly better comprehension on paper than on screens. The difference was clearer for informational texts (like lessons) and when reading time was limited.
-
-## Easier to focus
-
-A sheet of paper has no notifications, no other tabs, no videos that play by themselves. There is only the problem, a pen and your own thinking. Any parent who has sat next to a child doing homework knows the difference when the phone is out of reach.
 
 ## An honest note
 

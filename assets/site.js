@@ -846,7 +846,7 @@
   var deferred = null;
   window.addEventListener('beforeinstallprompt', function (e) {
     e.preventDefault(); deferred = e;
-    show(vi ? 'Cài Lemonmath lên màn hình chính để mở nhanh và đọc lại bài khi không có mạng.' : 'Add Lemonmath to your home screen: opens fast, and saved lessons work offline.', function () {
+    show(vi ? 'Mở từ màn hình chính' : 'Open from your home screen', function () {
       if (!deferred) return;
       deferred.prompt();
       deferred.userChoice.then(function (c) { if (c && c.outcome !== 'accepted') set('lm-install', 'no'); }, function () {});
@@ -858,7 +858,7 @@
   var ua = n.userAgent || '';
   var ios = /iPad|iPhone|iPod/.test(ua) || (n.platform === 'MacIntel' && n.maxTouchPoints > 1);
   if (ios && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS/.test(ua)) {
-    show(vi ? 'Muốn mở Lemonmath như một ứng dụng? Bấm nút Chia sẻ rồi chọn “Thêm vào Màn hình chính”.' : 'Want Lemonmath as an app? Tap the Share button, then “Add to Home Screen”.', null);
+    show(vi ? 'Bấm Chia sẻ, rồi chọn Thêm vào Màn hình chính.' : 'Tap Share, then Add to Home Screen.', null);
   }
 })();
 

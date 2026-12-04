@@ -1,9 +1,21 @@
 ---
 title: Vì sao nên học toán bằng phiếu in?
-description: Tự làm trên giấy, không nhìn lời giải, rồi làm lại sau vài ngày giúp tập trung hơn, nhớ lâu hơn và hiểu sâu hơn. Đây là lí do và cách dùng phiếu.
+description: Vì sao nên in phiếu tự học Toán, cách giảm xao nhãng khi con xin dùng thiết bị để học và khi nào nên mở Lemonmath để đối chiếu lời giải.
 ---
 
-Mỗi bài học trên Lemonmath có một **phiếu tự học** khổ A4 để in ra. Chúng tôi không nghĩ màn hình là xấu. Chỉ là tờ giấy giúp học sinh làm đúng những việc mà các nghiên cứu về trí nhớ cho thấy có ích nhất: tự nhớ lại, viết ra từng bước, và vài ngày sau làm lại. Ai từng đi học chắc cũng nhớ cảm giác ngồi một mình với tờ đề và cây bút: đó là lúc mình thật sự nghĩ.
+Mỗi bài học trên Lemonmath có một **phiếu tự học** khổ A4. Khi buổi học chủ yếu là đọc đề, vẽ hình và tự giải, bố mẹ có thể in phiếu trước để con làm trọn bài với giấy và bút. Đến lúc cần đối chiếu lời giải, cả nhà mới mở Lemonmath.
+
+## Từ “con mở máy học Toán” đến một trang khác
+
+Con có thể xin dùng điện thoại hoặc máy tính vì thật sự cần mở bài trên Lemonmath. Nhưng khi thiết bị đã mở, một tin nhắn, một video được gợi ý hay một tab trò chơi đang để sẵn đều có thể kéo con sang việc khác. Cũng có lúc con chủ động lấy việc “vào Lemonmath học bài” làm lý do để được dùng máy, rồi chuyển sang những nội dung ngoài thỏa thuận. Trang Toán vẫn có thể nằm trong một tab đang mở suốt buổi, nên bố mẹ khó biết bao nhiêu thời gian thực sự dành cho bài tập.
+
+Thời điểm dễ rời bài nhất có thể là lúc con vừa gặp một câu khó. Chẳng hạn, con đang thử vẽ thêm một đường phụ thì chuyển sang xem tin nhắn. Khi quay lại, con phải lần lại mình đã dùng giả thiết nào, đang định chứng minh điều gì. Một lần gián đoạn ngắn cũng có thể làm đứt mạch suy nghĩ ngay ở bước cần kiên nhẫn nhất.
+
+## Tờ giấy giúp con tự giải như thế nào?
+
+Trên cùng một tờ phiếu, con có thể gạch chân dữ kiện, khoanh điều cần tìm, vẽ nháp cạnh đề và giữ lại cả cách làm thử. Khi so với lời giải, con có thể tìm đúng dòng mình nhầm. Bố mẹ cũng có thể hỏi vào chỗ con đang vướng, chẳng hạn “Vì sao con chọn vẽ đường này?”, rồi để con tự nghĩ tiếp.
+
+Trước buổi học, bố mẹ và con có thể thống nhất phần nào sẽ làm trên phiếu và khi nào cần mở máy. Con làm trước, đánh dấu câu còn vướng, rồi quét mã QR để xem đúng lời giải cần đối chiếu. Nếu bài có phần tương tác hoặc cần chấm tự động, cả nhà có thể mở thiết bị riêng cho phần đó. Thỏa thuận này cho con một mục đích rõ ràng mỗi lần mở máy.
 
 ## Ba lí do có nghiên cứu ủng hộ
 
@@ -12,10 +24,6 @@ Mỗi bài học trên Lemonmath có một **phiếu tự học** khổ A4 để
 **2. Học giãn cách giúp nhớ bền.** Một tổng hợp 317 thí nghiệm (Cepeda và cộng sự, 2006) cho thấy chia việc ôn ra nhiều lần cách nhau tốt hơn dồn vào một lần, và muốn nhớ càng lâu thì khoảng cách giữa các lần ôn càng nên dài. Vì vậy cuối mỗi phiếu có ô **làm lại sau 1 ngày, 3 ngày, 7 ngày**.
 
 **3. Đọc trên giấy nhỉnh hơn trên màn hình.** Một phân tích gộp 54 nghiên cứu với hơn 171.000 người đọc (Delgado và cộng sự, 2018) thấy người đọc trên giấy hiểu bài tốt hơn đọc trên màn hình một chút. Khác biệt rõ hơn với văn bản thông tin (như bài học) và khi phải đọc trong thời gian có hạn.
-
-## Tập trung hơn
-
-Một tờ giấy không có thông báo, không có tab khác, không có video tự chạy. Học sinh chỉ có đề bài, cây bút và suy nghĩ của mình. Ai từng ngồi kèm con học cũng thấy rõ điều này: bỏ điện thoại ra xa, thời gian tập trung dài hơn hẳn.
 
 ## Một điều cần nói thật
 
