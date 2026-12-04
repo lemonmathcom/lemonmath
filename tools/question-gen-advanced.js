@@ -359,7 +359,12 @@ const appliedPractice = {
   ...require('./question-gen-advanced-applied-8-9.js')({ int, pick, f, numeric }),
   ...require('./question-gen-advanced-applied-10-12.js')({ int, pick, f, numeric })
 };
-for (const groups of [supplementalPractice, priorityPractice, sparsePractice, appliedPractice]) {
+const additionalForms = {
+  ...require('./question-gen-advanced-new-forms-6-7.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-new-forms-8-9.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-new-forms-10-12.js')({ int, pick, f, numeric })
+};
+for (const groups of [supplementalPractice, priorityPractice, sparsePractice, appliedPractice, additionalForms]) {
   for (const [lesson, supplemental] of Object.entries(groups)) {
     advanced[lesson] = {
       ...advanced[lesson],
