@@ -14301,7 +14301,7 @@
         "type": "sa",
         "lesson": "g12/definite-integrals",
         "skill": "Dùng định lý cơ bản của giải tích với cận biến",
-        "prompt": "Cho $f$ khả vi và $\\int_0^{f(x)}t^2\\,dt=x\\cos(\\pi x)$. Tính $f^{\\prime}(9)$.",
+        "prompt": "Cho $f$ khả vi trên một khoảng chứa $9$ và trên khoảng đó có $\\int_0^{f(x)}t^2\\,dt=x\\cos(\\pi x)$. Tính $f^{\\prime}(9)$.",
         "answer": "-1/9",
         "solution": "$f(x)^3/3=x\\cos(\\pi x)$ cho $f(9)^3=-27$, tức $f(9)=-3$. Lấy đạo hàm hai vế tại $9$ được $9f^{\\prime}(9)=-1$.",
         "options": [],
@@ -14388,7 +14388,7 @@
         ]
       }
     ],
-    "nguon": "Đề học sinh giỏi Toán 12 Phú Thọ 2017–2018, trang PDF 563 trong tuyển tập 118 đề. Đối chiếu lưới ô và tính lại lời giải. Bài hai con kiến ghi rõ mô hình xác suất và nêu kết quả theo mỗi cách hiểu trong lời giải."
+    "nguon": "Đề học sinh giỏi Toán 12 Phú Thọ 2017–2018, trang PDF 563 trong tuyển tập 118 đề. Đối chiếu lưới ô và tính lại lời giải. Bài hai con kiến ghi rõ mô hình xác suất và nêu kết quả theo mỗi cách hiểu trong lời giải. Ý 1b xét hàm khả vi gần 9, vì giả thiết khả vi trên toàn trục trong bản đề không tương thích với đẳng thức tại 0."
   },
   {
     "ma": "bthsgp",
@@ -14415,6 +14415,19 @@
         "levels": [
           "VD"
         ]
+      },
+      {
+        "sourceNumber": "1b",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Dùng dấu và chặn tích để giải hệ phương trình",
+        "levels": [
+          "VD"
+        ],
+        "options": [],
+        "prompt": "Giải hệ $\\begin{cases}x^2-2y^2=1\\\\2y^2-3z^2=1\\\\xy+yz+zx=1.\\end{cases}$",
+        "answer": "$(x,y,z)=(\\sqrt2,1/\\sqrt2,0)$ hoặc $(-\\sqrt2,-1/\\sqrt2,0)$.",
+        "solution": "Đặt $t=|z|$, $X=\\sqrt{3t^2+2}$, $Y=\\sqrt{(3t^2+1)/2}$. Nếu $t>0$, thì $X>Y>t$ và $XY>1$. Khi $x,y$ trái dấu, tổng $xy+yz+zx$ không vượt $-XY+t(X-Y)<0$. Khi cả ba cùng dấu thì tổng lớn hơn $1$. Trường hợp còn lại cho tổng $XY-t(X+Y)$. Bình phương cho $XY\\le1+\\frac94t^2$, vì $(1+\\frac94t^2)^2-(3t^2+2)(3t^2+1)/2=\\frac9{16}t^4$. Ngoài ra $X+Y>(\\sqrt3+\\sqrt{3/2})t>\\frac94t$, nên tổng nhỏ hơn $1$. Vậy $t=0$, khi đó $xy=1$ và hai nghiệm cùng dấu như đã nêu."
       },
       {
         "sourceNumber": "2",
@@ -14464,6 +14477,6 @@
         ]
       }
     ],
-    "nguon": "Đề chọn đội tuyển Bến Tre ngày 22/08/2019, trang PDF 234 của tuyển tập 118 đề. Phiếu trích bốn ý đã kiểm tra độc lập. Câu 1b và câu 4 chờ đối chiếu thêm."
+    "nguon": "Đề chọn đội tuyển Bến Tre ngày 22/08/2019, trang PDF 234 của tuyển tập 118 đề. Phiếu trích năm ý đã kiểm tra độc lập. Câu 4 chờ đối chiếu thêm."
   }
 ]
