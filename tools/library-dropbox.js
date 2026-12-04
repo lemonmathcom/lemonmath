@@ -49,12 +49,14 @@ const collections = [
   { id: 'tuyen-sinh-6', section: 'exam', vi: 'Đề tuyển sinh lớp 6', en: 'Grade 6 entrance papers' },
   { id: 'tot-nghiep-thpt', section: 'exam', vi: 'Đề tốt nghiệp THPT', en: 'High school graduation papers' },
   { id: 'kiem-tra-hoc-ki', section: 'exam', vi: 'Đề kiểm tra giữa kỳ và cuối kỳ', en: 'Midterm and end-of-term papers', byGrade: true },
+  { id: 'ma-tran-de-kiem-tra', section: 'exam', vi: 'Ma trận và bản đặc tả đề kiểm tra', en: 'Test blueprints and specifications', byGrade: true },
   { id: 'hoc-sinh-gioi', section: 'exam', vi: 'Đề học sinh giỏi', en: 'Maths competition papers', byGrade: true },
   { id: 'de-luyen', section: 'exam', vi: 'Đề luyện và đề khảo sát', en: 'Practice and assessment papers', byGrade: true },
   { id: 'tuyen-sinh-khac', section: 'exam', vi: 'Đề tuyển sinh khác', en: 'Other entrance papers' },
   { id: 'chuyen-de', section: 'library', vi: 'Chuyên đề và đề cương Toán', en: 'Maths topics and revision guides', byGrade: true },
   { id: 'phieu-bai-tap', section: 'library', vi: 'Phiếu bài tập Toán', en: 'Maths worksheets', byGrade: true },
   { id: 'giao-an-bai-giang', section: 'library', vi: 'Giáo án và bài giảng', en: 'Lesson plans and teaching materials', byGrade: true },
+  { id: 'ke-hoach-day-hoc', section: 'library', vi: 'Kế hoạch dạy học và tài liệu giáo viên', en: 'Curriculum plans and teacher resources', byGrade: true },
   { id: 'sach-tham-khao', section: 'library', vi: 'Sách giáo khoa và sách tham khảo', en: 'Textbooks and reference books', byGrade: true },
   { id: 'tai-lieu-khac', section: 'library', vi: 'Tài liệu khác', en: 'Other resources', byGrade: true }
 ];
