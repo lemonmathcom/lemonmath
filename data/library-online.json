@@ -13993,5 +13993,401 @@
     ],
     "tieu_de": "Đề học sinh giỏi Toán 12 · Nam Định mã 132 · 2018–2019",
     "nguon": "Đề chính thức, trang PDF 236–239 trong tuyển tập 118 đề Toán 12. Hình bảng biến thiên ở câu 7 lấy từ bản gốc. Một số câu chuyển dạng để luyện tập. Câu 9 nêu rõ cách tính đường tiếp tuyến trùng trục hoành."
+  },
+  {
+    "ma": "bgmkqs",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "slug": "hsg-toan-12-bac-giang-ma-106-trang-dau-va-tu-luan",
+    "tieu_de": "Phiếu Toán 12 · Bắc Giang mã 106 · Trang đầu và phần tự luận",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "nguon": "Bản chính thức Bắc Giang năm học 2018–2019, PDF 241 và 246 của tuyển tập 118 đề Toán 12. Đã tính lại đáp án. Số câu giữ theo hai phần của đề gốc. Câu I.6 đã có trong ngân hàng.",
+    "questions": [
+      {
+        "sourceNumber": "I.1",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $a,b>0$, $a+b=8$, và $\\lim_{x\\to0}\\frac{\\sqrt{x^2+2ax+1}-\\sqrt{bx+1}}x=5$. Nhận định nào đúng?",
+        "answer": "B",
+        "solution": "Nhân liên hợp cho giới hạn $(2a-b)/2$. Giải $2a-b=10$ cùng $a+b=8$ được $a=6,b=2$.",
+        "options": [
+          "$a\\in(2;4)$",
+          "$a\\in(3;8)$",
+          "$b\\in(3;5)$",
+          "$b\\in(4;9)$"
+        ]
+      },
+      {
+        "sourceNumber": "I.2",
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho mặt cầu tâm $I(1;2;3)$, bán kính $1$, đường thẳng $\\Delta:\\frac{x-6}{-3}=\\frac{y-2}{2}=\\frac{z-2}{2}$ và $M(4;3;1)$. Mặt phẳng nào qua $M$, song song với $\\Delta$ và tiếp xúc mặt cầu?",
+        "answer": "B",
+        "solution": "Mặt phẳng $2x+y+2z-13=0$ đi qua $M$. Pháp tuyến $(2,1,2)$ vuông góc với $(-3,2,2)$. Điểm $(6,2,2)\\in\\Delta$ cho giá trị khác $0$, nên $\\Delta$ không nằm trong mặt phẳng. Khoảng cách từ $I$ đến mặt phẳng bằng $3/3=1$. Phương án A không đi qua $M$. Hai phương án C và D có pháp tuyến không vuông góc với vectơ chỉ phương.",
+        "options": [
+          "$2x-2y+5z-22=0$",
+          "$2x+y+2z-13=0$",
+          "$2x+y-2z-1=0$",
+          "$2x-y+2z-7=0$"
+        ]
+      },
+      {
+        "sourceNumber": "I.3",
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $u_1=5$ và $u_{n+1}=u_n+3n-2$. Tính $u_{2019}$.",
+        "answer": "6107482",
+        "solution": "Cộng các hiệu từ $n=1$ đến $2018$, được $u_{2019}=5+3\\cdot2018\\cdot2019/2-2\\cdot2018=6107482$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.4",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Xác định thiết diện và thể tích",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tứ diện có $AB\\perp CD$, $AB=a,CD=b$. Gọi $I,J$ là trung điểm $AB,CD$. Lấy $M\\in IJ$ với $IM=IJ/3$. Tính diện tích thiết diện qua $M$ song song với $AB$ và $CD$.",
+        "answer": "$\\frac{2ab}{9}$.",
+        "solution": "Đặt $t=1/3$. Mặt phẳng cắt bốn cạnh nối hai đoạn $AB$ và $CD$ ở các điểm dạng $(1-t)U+tV$ với $U\\in\\{A,B\\}$ và $V\\in\\{C,D\\}$. Bốn điểm tạo hình chữ nhật có hai cạnh $(1-t)a$ và $tb$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "I.5",
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $A(3;1;0),B(0;-1;0),C(0;0;-6)$. Nếu $\\overrightarrow{A^\\prime A}+\\overrightarrow{B^\\prime B}+\\overrightarrow{C^\\prime C}=\\vec0$, hãy tìm trọng tâm của $A^\\prime B^\\prime C^\\prime$.",
+        "answer": "C",
+        "solution": "Tổng vectơ vị trí của ba đỉnh mới bằng tổng của $A,B,C$. Chia tổng $(3,0,-6)$ cho $3$ được $(1,0,-2)$.",
+        "options": [
+          "$(3;-2;0)$",
+          "$(2;-3;0)$",
+          "$(1;0;-2)$",
+          "$(3;-2;1)$"
+        ]
+      },
+      {
+        "sourceNumber": "I.7",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để $y=x-2m$ cắt $y=(x-3)/(x+1)$ tại hai điểm phân biệt.",
+        "answer": "D",
+        "solution": "Đặt $u=x+1\\ne0$. Phương trình giao điểm là $u^2-2(m+1)u+4=0$. Nó có hai nghiệm phân biệt khi $(m+1)^2>4$. Vì tích bằng $4$, cả hai nghiệm đều khác $0$.",
+        "options": [
+          "$m\\ge1$ hoặc $m\\le-3$",
+          "$-3<m<1$",
+          "$-3\\le m\\le1$",
+          "$m>1$ hoặc $m<-3$"
+        ]
+      },
+      {
+        "sourceNumber": "II.1",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải bất phương trình $\\sqrt{2x^2+7x+3}+\\sqrt{2x^2+15x+7}\\le3\\sqrt{x+3}+3\\sqrt{x+7}+4$.",
+        "answer": "$x\\in[-1/2;6]$.",
+        "solution": "Điều kiện là $x\\ge-1/2$. Thật vậy $x\\ge-3$ và $x+7>0$, nên $(2x+1)(x+7)\\ge0$ đòi hỏi $2x+1\\ge0$. Phân tích hai tam thức thành $(2x+1)(x+3)$ và $(2x+1)(x+7)$. Bất phương trình trở thành $(\\sqrt{2x+1}-3)(\\sqrt{x+3}+\\sqrt{x+7})\\le4$. Với $x\\le4$ vế trái không dương. Khi $x>4$, cả hai thừa số dương và tăng nghiêm ngặt. Tại $x=6$, tích là $(\\sqrt{13}-3)(3+\\sqrt{13})=4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.2",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Xác định thiết diện và thể tích",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho lăng trụ $ABC.A^\\prime B^\\prime C^\\prime$ với đáy $ABC$ vuông tại $A$. Hình chiếu của $A^\\prime$ lên đáy là trọng tâm của $ABC$. Biết $BB^\\prime=AC=a\\sqrt3$, $AB=a$. Tính thể tích chóp $C.A^\\prime B^\\prime BA$.",
+        "answer": "$a^3\\sqrt{69}/9$.",
+        "solution": "Chọn tọa độ $A=(0,0,0),B=(a,0,0),C=(0,a\\sqrt3,0)$. Trọng tâm có tọa độ $(a/3,a\\sqrt3/3,0)$. Cạnh bên dài $a\\sqrt3$ cho chiều cao $h=a\\sqrt{23}/3$. Đáy chóp là hình bình hành sinh bởi $\\overrightarrow{AB},\\overrightarrow{AA^\\prime}$. Thể tích bằng một phần ba trị tuyệt đối của định thức ba vectơ này cùng $\\overrightarrow{AC}$, tức $a^2\\sqrt3 h/3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.3",
+        "type": "tf",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm và tính xác suất",
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Chia $\\{1,2,\\ldots,10\\}$ thành ba tập khác rỗng, sao cho mỗi tập không chứa hai số liên tiếp. Dùng ba nhãn để phân biệt ba tập khi đếm trung gian. Xét từng nhận định.",
+        "answer": "TFTF",
+        "solution": "Với ba nhãn, chưa yêu cầu dùng đủ, chọn nhãn cho $1$ theo $3$ cách và mỗi số kế tiếp theo $2$ cách. Có $6$ cách chỉ dùng hai nhãn, do chọn cặp nhãn và chọn nhãn của $1$. Mỗi phân hoạch không nhãn được đếm $3!$ lần khi dùng đủ ba nhãn, nên có $(3\\cdot2^9-6)/6=255$ phân hoạch.",
+        "options": [
+          "Có $3\\cdot2^9$ cách gán nhãn nếu không bắt buộc dùng đủ ba nhãn.",
+          "Có đúng ba cách gán dùng hai nhãn.",
+          "Có $255$ cách chia thành ba tập không gắn nhãn.",
+          "Mỗi cách chia thành ba tập khác rỗng ứng với đúng ba cách gán nhãn."
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "bgtyhs",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "slug": "hsg-toan-12-tan-yen-2018-2019-trang-dau",
+    "tieu_de": "Phiếu Toán 12 · Cụm Tân Yên · Trang đầu 2018–2019",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "nguon": "Đề thi thử Cụm Tân Yên, Bắc Giang, ngày 23/12/2018. PDF 343 trong tuyển tập 118 đề. Nhập các câu 2–8 sau khi tính lại. Hai bảng biến thiên cắt từ bản đề.",
+    "questions": [
+      {
+        "sourceNumber": "2",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $f(x)=-x^3+6x^2+2$. Tính tổng các giá trị $m$ để qua $M(m;2)$ có đúng hai tiếp tuyến của đồ thị.",
+        "answer": "$20/3$.",
+        "solution": "Tiếp tuyến tại hoành độ $t$ đi qua $M$ khi $t[2t^2-(6+3m)t+12m]=0$. Với $m=0$, phương trình có đúng hai nghiệm phân biệt $0,3$. Với $m\\ne0$, tam thức không nhận $0$, nên cần nghiệm kép, tức $9m^2-60m+36=0$, cho $m=6$ hoặc $m=2/3$. Các hoành độ tiếp xúc khác nhau cho các tiếp tuyến khác nhau vì một đường thẳng không thể tiếp xúc đồ thị bậc ba tại hai hoành độ phân biệt.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm tập nghiệm của $(2/5)^{1-3x}\\ge25/4$.",
+        "answer": "D",
+        "solution": "Vế phải là $(2/5)^{-2}$. Cơ số nhỏ hơn $1$ nên $1-3x\\le-2$, tức $x\\ge1$.",
+        "options": [
+          "$(-\\infty;1]$",
+          "$[1/3;+\\infty)$",
+          "$(-\\infty;1/3)$",
+          "$[1;+\\infty)$"
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dựa vào bảng biến thiên, hãy chọn một khoảng mà hàm số nghịch biến.\n\n![Bảng biến thiên có hai cực tiểu tại x bằng −1 và 1](/assets/img/dropbox/tan-yen-2018-ca4.png)",
+        "answer": "B",
+        "solution": "Bảng cho thấy đạo hàm âm trên $(-\\infty;-1)$ và $(0;1)$. Trong các phương án chỉ $(-\\infty;-2)$ nằm hoàn toàn trong một khoảng giảm.",
+        "options": [
+          "$(-\\infty;0)$",
+          "$(-\\infty;-2)$",
+          "$(-1;0)$",
+          "$(0;+\\infty)$"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho dãy $u_1>1$, $u_n=2u_{n-1}$ với $n\\ge2$ và $\\log_2u_1\\log_2u_5-2\\log_2u_1+2\\log_2u_5=20$. Tính tổng mọi $n$ thỏa $2018^{29}<u_n<2018^{30}$.",
+        "answer": "3553",
+        "solution": "Đặt $t=\\log_2u_1>0$, thì $\\log_2u_5=t+4$. Thay vào được $(t-2)(t+6)=0$, nên $u_n=2^{n+1}$. Tính cận $29\\log_2 2018<n+1<30\\log_2 2018$ cho $n=318,\\ldots,328$. Tổng là $(318+328)\\cdot11/2=3553$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm và tính xác suất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tổng ba hệ số đầu trong khai triển $(x-1/x)^n$ theo số mũ của $x$ giảm dần là $36$. Tìm số hạng không chứa $x$.",
+        "answer": "-252",
+        "solution": "$1-n+\\binom n2=36$ cho $n=10$ vì nghiệm còn lại là $-7$. Số mũ $10-2k$ bằng $0$ khi $k=5$, hệ số tương ứng là $(-1)^5\\binom{10}5=-252$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm và tính xác suất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Sáu viên bi phân biệt gồm hai đỏ, hai vàng và hai xanh. Xếp ngẫu nhiên thành hàng. Xác suất để hai viên vàng không cạnh nhau bằng bao nhiêu?",
+        "answer": "A",
+        "solution": "Ghép hai viên vàng thành một khối cho $2\\cdot5!$ cách xếp liền nhau. Lấy xác suất đối $1-2\\cdot5!/6!=2/3$.",
+        "options": [
+          "$2/3$",
+          "$1/3$",
+          "$5/6$",
+          "$1/5$"
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Dùng bảng biến thiên dưới đây để xét các nhận định.\n\n![Bảng biến thiên tăng, giảm, tăng, giảm, với các giá trị cực trị 4, 3, 4](/assets/img/dropbox/tan-yen-2018-ca8.png)",
+        "answer": "TFTF",
+        "solution": "Bảng cho thấy cực đại tại $x=-1,1$ cùng có giá trị $4$ và cực tiểu tại $x=0$ có giá trị $3$. Có ba điểm cực trị.",
+        "options": [
+          "Giá trị cực tiểu là $3$.",
+          "Có đúng một điểm cực đại.",
+          "Có ba điểm cực trị.",
+          "Giá trị cực tiểu bằng $0$."
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "pthsgj",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "slug": "hsg-toan-12-phu-tho-2017-2018-trang-dau",
+    "tieu_de": "Phiếu Toán 12 · Phú Thọ · Trang đầu 2017–2018",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "I.1a",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Tối ưu khoảng cách tới đường qua hai cực trị",
+        "prompt": "Cho $y=x^3-3x^2+mx+1$. Tìm $m$ để đồ thị có hai điểm cực trị và đường thẳng qua hai điểm đó xa $I(1/2;7/2)$ nhất.",
+        "answer": "$m=2$.",
+        "solution": "Điều kiện có hai cực trị là $m<3$. Tại nghiệm của đạo hàm, thay $x^2=2x-m/3$ vào $y$ cho đường thẳng $y=(2m/3-2)x+1+m/3$. Đặt $t=2-2m/3>0$. Khoảng cách từ $I$ bằng $(3/2+t)/\\sqrt{1+t^2}$, đạt cận trên $\\sqrt{13}/2$ theo Cauchy–Schwarz khi $t=2/3$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "I.1b",
+        "type": "sa",
+        "lesson": "g12/definite-integrals",
+        "skill": "Dùng định lý cơ bản của giải tích với cận biến",
+        "prompt": "Cho $f$ khả vi và $\\int_0^{f(x)}t^2\\,dt=x\\cos(\\pi x)$. Tính $f^{\\prime}(9)$.",
+        "answer": "-1/9",
+        "solution": "$f(x)^3/3=x\\cos(\\pi x)$ cho $f(9)^3=-27$, tức $f(9)=-3$. Lấy đạo hàm hai vế tại $9$ được $9f^{\\prime}(9)=-1$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "I.2",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Tính thể tích lăng trụ đều và khoảng cách hai đường chéo nhau",
+        "prompt": "Cho lăng trụ tam giác đều $ABC.A'B'C'$ có cạnh đáy $a$. Góc giữa $B'C$ và đáy $(ABC)$ bằng $30^\\circ$. Tính thể tích lăng trụ và khoảng cách giữa $B'C'$ với $A'C$.",
+        "answer": "$V=a^3/4$ và $d=a\\sqrt{39}/13$.",
+        "solution": "Chiều cao $h=BB'=a\\tan30^\\circ=a/\\sqrt3$, nên thể tích bằng $a^2\\sqrt3 h/4$. Chiếu vuông góc theo phương $BC$ lên mặt phẳng đi qua trung điểm $BC$ và vuông góc $BC$. Đường $B'C'$ chiếu thành điểm $(0,h)$, còn $A'C$ chiếu thành đường qua $(b,h)$ và $(0,0)$, với $b=a\\sqrt3/2$ là đường cao đáy. Khoảng cách hai đường bằng khoảng cách từ điểm đó đến đường chiếu, vì có thể chọn điểm trên $B'C'$ với cùng tọa độ theo phương $BC$ như điểm tương ứng của $A'C$. Kết quả là $bh/\\sqrt{b^2+h^2}=a\\sqrt{39}/13$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "I.3",
+        "type": "tf",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Dùng tích vô hướng để xác định tâm mặt cầu tiếp xúc đường thẳng",
+        "prompt": "Cho $(P):x+y+z-7=0$ và $d:\\frac{x-1}{2}=\\frac y1=\\frac z3$. Xét các nhận định về giao điểm $A$ và các mặt cầu tâm $I\\in(P)$, bán kính $\\sqrt6$, tiếp xúc với $d$ tại $A$.",
+        "answer": "TFTF",
+        "solution": "$d$ có dạng $(1+2t,t,3t)$; thay vào $(P)$ cho $t=1$, nên $A=(3,1,3)$. Vectơ $\\overrightarrow{AI}$ vuông góc với $(2,1,3)$ và $(1,1,1)$, nên cùng phương $(2,-1,-1)$. Vì $AI=\\sqrt6$, hai tâm là $A\\pm(2,-1,-1)$. Mỗi mặt cầu có phương trình $(x-x_I)^2+(y-y_I)^2+(z-z_I)^2=6$.",
+        "options": [
+          "$A=(3;1;3)$.",
+          "Chỉ có một mặt cầu thỏa mãn.",
+          "Một tâm là $(5;0;2)$.",
+          "Một tâm là $(1;4;2)$."
+        ],
+        "levels": [
+          "VD",
+          "VD",
+          "VD",
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "I.4a",
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm đường ngắn nhất bằng vị trí ở bước giữa",
+        "prompt": "Mỗi con kiến chọn độc lập, đồng khả năng một đường ngắn nhất trên lưới $4\\times4$ từ góc xuất phát đến góc đối diện. Hai con xuất phát đồng thời ở $A,B$ và đi với cùng vận tốc. Tính xác suất chúng gặp nhau.\n\n![Lưới 4×4 và hai góc đối diện A, B](/assets/img/dropbox/phu-tho-2018-luoi-hai-kien.png)",
+        "answer": "$181/490$ với mô hình chọn đều mỗi đường ngắn nhất.",
+        "solution": "Mỗi con có $\\binom84=70$ đường. Vì tọa độ tổng theo hai phương của hai con chỉ bằng nhau ở phút thứ tư, chúng chỉ có thể gặp tại một nút của đường chéo còn lại. Nếu nút đó cần $k$ bước ngang trong bốn bước đầu từ $A$, số đường từ mỗi đầu qua nút là $\\binom4k^2$. Cộng bình phương các số lượng này rồi chia cho $70^2$ cho $(1+256+1296+256+1)/4900=181/490$. Nếu thay mô hình bằng chọn đều từng hướng khả dụng ở mỗi bước, bốn bước đầu là bốn lựa chọn nhị phân và xác suất gặp sẽ là $\\sum_{k=0}^4\\binom4k^2/2^8=35/128$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "I.4b",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Chứng minh hai vị trí trùng nhau bằng tính liên tục",
+        "prompt": "Một người đi từ Đền Hùng đến Hồ Gươm trong khoảng 7 giờ đến 12 giờ. Ngày sau người đó đi ngược lại đúng con đường ấy và trong cùng khung giờ. Chứng minh có một vị trí họ đi qua cùng giờ trong hai ngày.",
+        "answer": "Tồn tại một thời điểm chung về giờ và vị trí.",
+        "solution": "Dùng tọa độ dọc đường tính từ Đền Hùng. Gọi $f(t),g(t)$ là tọa độ tại cùng giờ $t$ của hai ngày, đều liên tục. Hiệu $f-g$ âm lúc 7 giờ và dương lúc 12 giờ. Định lý giá trị trung gian cho thời điểm hiệu bằng $0$.",
+        "options": [],
+        "levels": [
+          "VD"
+        ]
+      },
+      {
+        "sourceNumber": "II.1",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Xác định chu kỳ cơ bản của hàm lượng giác",
+        "prompt": "Hàm nào có chu kỳ cơ bản $\\pi/2$?",
+        "answer": "C",
+        "solution": "$\\tan(2x)$ có chu kỳ cơ bản bằng $\\pi/2$. Ba hàm còn lại lần lượt có chu kỳ cơ bản $\\pi$, $2\\pi$ và $\\pi$.",
+        "options": [
+          "$\\cot x$",
+          "$\\sin(x-\\pi/4)$",
+          "$\\tan(2x)$",
+          "$\\cos(2x)$"
+        ],
+        "levels": [
+          "VD"
+        ]
+      }
+    ],
+    "nguon": "Đề học sinh giỏi Toán 12 Phú Thọ 2017–2018, trang PDF 563 trong tuyển tập 118 đề. Đối chiếu lưới ô và tính lại lời giải. Bài hai con kiến ghi rõ mô hình xác suất và nêu kết quả theo mỗi cách hiểu trong lời giải."
   }
 ]
