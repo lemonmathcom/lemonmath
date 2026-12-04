@@ -251,29 +251,19 @@
       target.innerHTML = '<p class="tool-mini"><a href="#jr-classwork">' + T.classLocked + '</a></p>';
       return;
     }
-    var now = Date.now(), due = [], overdue = [], nextChange = Infinity;
-    classResults.forEach(function (work) {
-      if (!/^[A-Z0-9]{6}$/.test(work.code || '') || !Number.isFinite(work.close_at) || work.mode === 'free') return;
-      if (work.status === 'overdue') overdue.push(work);
-      if (work.status !== 'pending' || work.close_at <= now) return;
-      if (work.close_at <= now + 2 * DAY) {
-        due.push(work);
-        nextChange = Math.min(nextChange, work.close_at);
-      } else nextChange = Math.min(nextChange, work.close_at - 2 * DAY);
-    });
-    due.sort(function (a, b) { return a.close_at - b.close_at; });
-    overdue.sort(function (a, b) { return b.close_at - a.close_at; });
+    if (!window.lmClassworkPriority) return;
+    var now = Date.now(), queue = window.lmClassworkPriority(classResults, now);
     // Leave room for one overdue reminder while keeping the soonest actionable work first.
-    var deadlineRows = due.slice(0, overdue.length ? 2 : 3), homework = app.getAttribute('data-classwork');
+    var deadlineRows = queue.due.slice(0, queue.overdue.length ? 2 : 3), homework = app.getAttribute('data-classwork');
     var rows = deadlineRows.map(function (work) {
       return card('⏰', T.classDue, work.title, T.classDeadline(fDate(work.close_at)), homework + '?m=' + work.code + '&from=journey');
     });
-    overdue.slice(0, 3 - rows.length).forEach(function (work) {
+    queue.overdue.slice(0, 3 - rows.length).forEach(function (work) {
       rows.push(card('📌', T.classLate, work.title, T.classMissed(fDate(work.close_at)), '#jr-classwork'));
     });
     target.innerHTML = rows.length ? '<h3>' + T.classToday + '</h3><div class="jr-steps">' + rows.join('') +
       '</div><p class="tool-mini"><a href="#jr-classwork">' + T.classDetails + '</a></p>' : '';
-    if (Number.isFinite(nextChange)) reminderTimer = setTimeout(drawClassReminders, Math.min(DAY, Math.max(50, nextChange - now + 20)));
+    if (Number.isFinite(queue.nextChange)) reminderTimer = setTimeout(drawClassReminders, Math.min(DAY, Math.max(50, queue.nextChange - now + 20)));
   }
   function weekRange(w) { return fDM(w.start) + ' – ' + fDM(w.end - DAY); }
   function scoreKind(r) { return T.kinds[r.k] || T.kinds.quiz; }

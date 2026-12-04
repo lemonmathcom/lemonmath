@@ -1098,7 +1098,7 @@ function homeworkPage(lang) {
   const body = '<article class="lesson about join"><h1 id="hw-title" tabindex="-1">' + esc(T.hwTitle) + '</h1>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     '<div id="hw-app" data-api="' + esc(API_URL) + '" data-home="' + relDir(d, homeDir(lang)) + '" data-journey="' + relDir(d, journeyDir(lang)) + '" hidden></div>\n' +
     '<p class="hw-results-link"><a href="' + relDir(d, studentResultsDir(lang)) + '">' + esc(T.studentResults) + '</a></p></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.hwTitle + ' | ' + site.name, description: T.hwDesc, body, math: true, noindex: true, scripts: ['assets/katex/katex.min.js', 'assets/short-answer.js', 'assets/hw.js'] }), null, true);
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.hwTitle + ' | ' + site.name, description: T.hwDesc, body, math: true, noindex: true, scripts: ['assets/katex/katex.min.js', 'assets/short-answer.js', 'assets/classwork-priority.js', 'assets/hw.js'] }), null, true);
 }
 
 function studentResultsPage(lang) {
@@ -1144,7 +1144,7 @@ function journeyPage(lang) {
     '" data-mocks="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '#lich-su"' +
     (API_URL ? ' data-classwork="' + relDir(d, homeworkDir(lang)) + '"' : '') + ' hidden></div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.jrTitle + ' | ' + site.name, description: T.jrDesc, body, math: true, noindex: true,
-    scripts: API_URL ? ['assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/journey-planner.js', 'assets/journey.js'] : ['assets/journey-planner.js', 'assets/journey.js'] }), null, true);
+    scripts: API_URL ? ['assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/journey.js'] : ['assets/journey-planner.js', 'assets/journey.js'] }), null, true);
 }
 
 function insightPage(lang) {
@@ -1504,7 +1504,7 @@ function writePwa() {
     '/assets/fonts/baloo-2-latin-800-normal.woff2', '/assets/fonts/baloo-2-vietnamese-800-normal.woff2',
     '/assets/document-settings.css', '/assets/document-settings.js', '/assets/lemonmath-mark.svg', '/assets/question-bank-qr.js',
     '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];
-  if (API_URL) core.push('/assets/student-report.js');
+  if (API_URL) core.push('/assets/student-report.js', '/assets/classwork-priority.js');
   core.push('/assets/journey-planner.js');
   if (HYBRID) core.push('/assets/katex/katex.min.js', '/assets/math.js'); // pages draw part of their formulas in the browser, also offline
   const h = crypto.createHash('sha1');
