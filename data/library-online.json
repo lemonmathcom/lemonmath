@@ -15351,9 +15351,9 @@
   {
     "ma": "pthsgj",
     "lop": 12,
-    "loai": "phieu-on-tap",
+    "loai": "de-luyen",
     "slug": "hsg-toan-12-phu-tho-2017-2018-trang-dau",
-    "tieu_de": "Phiếu Toán 12 · Phú Thọ · Trang đầu 2017–2018",
+    "tieu_de": "Đề luyện Toán 12 · Học sinh giỏi Phú Thọ 2017–2018",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -15459,9 +15459,618 @@
         "levels": [
           "VD"
         ]
+      },
+      {
+        "sourceNumber": "II.2",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tính tổng mọi nghiệm trên $[0;2\\pi]$ của $\\sin x(4\\cos^2x-1)=\\cos3x$.",
+        "answer": "B",
+        "solution": "Vế trái là $\\sin3x$, nên $3x=\\pi/4+k\\pi$. Các nghiệm là $x=\\pi/12+k\\pi/3$ với $k=0,\\ldots,5$, có tổng $11\\pi/2$.",
+        "options": [
+          "$9\\pi/4$",
+          "$11\\pi/2$",
+          "$65\\pi/12$",
+          "$13\\pi/12$"
+        ]
+      },
+      {
+        "sourceNumber": "II.3",
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm và tính xác suất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Chín đội bóng gồm ba đội của mỗi khối 10, 11, 12 được bốc thăm chia vào ba bảng, mỗi bảng ba đội. Tính xác suất ba đội khối 12 nằm ở ba bảng khác nhau.",
+        "answer": "9/28",
+        "solution": "Ba vị trí của khối 12 là một tập ngẫu nhiên trong $\\binom93$ tập. Có $3^3$ cách chọn một vị trí từ mỗi bảng, nên xác suất $27/84=9/28$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.4",
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm và tính xác suất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Từ các chữ số $0,1,2,3,4,5,6$, lập được bao nhiêu số tự nhiên có ba chữ số phân biệt và tổng ba chữ số lẻ?",
+        "answer": "96",
+        "solution": "Nếu dùng một chữ số lẻ và hai chữ số chẵn, có $3\\binom42\\cdot6$ hoán vị, trừ đi $3\\cdot3\\cdot2$ trường hợp bắt đầu bằng $0$. Nếu dùng ba chữ số lẻ thì có $3!=6$ số. Tổng bằng $108-18+6=96$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.5",
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm và tính xác suất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Trên các cạnh $AB,BC,CD,DA$ của hình vuông lần lượt lấy $1,2,3,n$ điểm, với $n\\ge3$, các điểm đều khác các đỉnh. Biết có $199$ tam giác với đỉnh lấy từ $n+6$ điểm này. Tìm $n$.",
+        "answer": "$n=6$.",
+        "solution": "Một đường thẳng khác đường chứa cạnh của hình vuông cắt biên tại nhiều nhất hai điểm. Loại các bộ ba nằm cùng cạnh cho số tam giác $\\binom{n+6}{3}-\\binom n3-1=3n^2+12n+19$. Giải bằng $199$ được $n=6$ hoặc $n=-10$. Chỉ $n=6$ hợp lệ.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.6",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cấp số nhân có tổng $n$ số hạng đầu $S_n=(3^n-1)/3^{n-1}$. Tính công bội.",
+        "answer": "B",
+        "solution": "Ta có $S_n=3-3^{1-n}$. Số hạng đầu $S_1=2$, số hạng thứ hai $S_2-S_1=2/3$, nên công bội $1/3$.",
+        "options": [
+          "$4/3$",
+          "$1/3$",
+          "$3$",
+          "$3/4$"
+        ]
+      },
+      {
+        "sourceNumber": "II.7",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Các số nguyên $x,y$ thỏa $x+6y,5x+2y,8x+y$ theo thứ tự là cấp số cộng, còn $x+5/3,y-1,2x-3y$ theo thứ tự là cấp số nhân. Chọn $(x,y)$.",
+        "answer": "C",
+        "solution": "Điều kiện cấp số cộng cho $x=3y$. Điều kiện cấp số nhân cho $(y-1)^2=(3y+5/3)3y$, hay $(y+1)(8y-1)=0$. Do $y$ nguyên, chỉ có $y=-1,x=-3$. Bộ ba thu được có công bội $3/2$.",
+        "options": [
+          "$(1,3)$",
+          "$(3,1)$",
+          "$(-3,-1)$",
+          "$(-1,-3)$"
+        ]
+      },
+      {
+        "sourceNumber": "II.8",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $a$ để $f(x)=\\begin{cases}(x-8)/(\\sqrt[3]x-2)&x>8\\\\ax-12&x\\le8\\end{cases}$ liên tục tại $8$.",
+        "answer": "3",
+        "solution": "Với $t=\\sqrt[3]x$ và $x>8$, phân thức bằng $t^2+2t+4$, tiến tới $12$ khi $t\\to2^+$. Đặt $8a-12=12$ được $a=3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.9",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tính giới hạn của $U_n=\\sqrt{\\frac{1^2+\\cdots+n^2}{(n^2+n)(n+2)}}$.",
+        "answer": "D",
+        "solution": "Dùng công thức tổng bình phương, biểu thức dưới căn rút gọn thành $(2n+1)/(6(n+2))$, có giới hạn $1/3$.",
+        "options": [
+          "$\\sqrt2$",
+          "$\\sqrt3$",
+          "$1/\\sqrt2$",
+          "$1/\\sqrt3$"
+        ]
+      },
+      {
+        "sourceNumber": "II.10",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho hình chóp $S.ABCD$ có đáy chữ nhật, $CD=2a$. Hình chiếu của $S$ xuống đáy là trọng tâm $H$ của $ABD$. Góc giữa $SC$ và đáy có tang bằng $3/\\sqrt{13}$, và $d(H,(SCD))=a\\sqrt2$. Tính $AD$.",
+        "answer": "$AD=3a$.",
+        "solution": "Đặt $AD=la$ và dùng đơn vị độ dài $a$. Tọa độ chuẩn hóa của $A,B,D,H$ lần lượt là $(0,0,0),(2,0,0),(0,l,0),(2/3,l/3,0)$. Từ $\\tan\\angle SCH=3/\\sqrt{13}$ được $h=SH/a=2\\sqrt{4+l^2}/\\sqrt{13}$. Cắt vuông góc $CD$ qua $H,S$, lấy $t=2l/3$ là khoảng cách từ $H$ tới $CD$. Trong mặt phẳng cắt, khoảng cách đến đường giao với $(SCD)$ là $th/\\sqrt{h^2+t^2}=\\sqrt2$. Bình phương và rút gọn cho $(l^2-9)(l^2+2)=0$, nên $l=3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.11",
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Lăng trụ tam giác đều $ABC.A'B'C'$ có tất cả các cạnh bằng $a$. Gọi $M$ là trung điểm của $B'C'$. Tính khoảng cách giữa $AC$ và $BM$.",
+        "answer": "D",
+        "solution": "Dùng đơn vị $a$ và chọn $A=(0,0,0),C=(1,0,0),B=(1/2,\\sqrt3/2,0)$. Vectơ theo $BM$ là $(1/4,-\\sqrt3/4,1)$. Vectơ pháp tuyến chung với $AC$ là $(0,1,\\sqrt3/4)$. Chiếu vectơ $AB$ lên pháp tuyến này rồi nhân lại $a$ cho $2a\\sqrt{57}/19$.",
+        "options": [
+          "$2a$",
+          "$a\\sqrt3$",
+          "$a\\sqrt{57}/19$",
+          "$2a\\sqrt{57}/19$"
+        ]
+      },
+      {
+        "sourceNumber": "II.12",
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Đáy $ABCD$ của hình chóp $S.ABCD$ là hình vuông cạnh $2a$, với $SA\\perp(ABCD)$ và $SA=x$. Tìm $x$ để góc giữa $(SBC)$ và $(SCD)$ bằng $60^\\circ$.",
+        "answer": "B",
+        "solution": "Đặt $A=(0,0,0),B=(2a,0,0),D=(0,2a,0),S=(0,0,x)$. Hai mặt phẳng có pháp tuyến $(x,0,2a)$ và $(0,x,2a)$. Cosin góc bằng $4a^2/(x^2+4a^2)$, nên $x=2a$.",
+        "options": [
+          "$a\\sqrt3$",
+          "$2a$",
+          "$3a$",
+          "Không có giá trị phù hợp."
+        ]
+      },
+      {
+        "sourceNumber": "II.13",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tính đạo hàm cấp năm của $y=x\\ln x$.",
+        "answer": "C",
+        "solution": "Lần lượt sau đạo hàm thứ nhất $\\ln x+1$, ta được $1/x,-1/x^2,2/x^3,-6/x^4$.",
+        "options": [
+          "$-5/x^4$",
+          "$6/x^4$",
+          "$-6/x^4$",
+          "$5/x^4$"
+        ]
+      },
+      {
+        "sourceNumber": "II.14",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để $-x^4+2x^2+3+3m=0$ có bốn nghiệm thực phân biệt.",
+        "answer": "$-4/3<m<-1$.",
+        "solution": "Đặt $t=x^2$. Cần và đủ $t^2-2t-3-3m=0$ có hai nghiệm dương phân biệt. Tổng luôn bằng $2$, tích dương khi $m<-1$, và biệt thức dương khi $m>-4/3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.15",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Theo đồ thị của $f$ dưới đây, hàm $y=f(x^2-2x)$ có bao nhiêu điểm cực trị?\n\n![Đồ thị hàm số có hai điểm cực trị](/assets/img/dropbox/phu-tho-2018-cau-15.png)",
+        "answer": "5",
+        "solution": "Hàm trong $u=x^2-2x$ giảm đến mức $-1$ tại $x=1$ rồi tăng, và mỗi mức lớn hơn $-1$ có hai nghịch ảnh. Hai điểm cực trị của $f$ ở hoành độ $0,2$, vì thế sinh ra bốn điểm cực trị của hàm hợp. Điểm $x=1$ còn là một cực tiểu do $f$ tăng gần $u=-1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.16",
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "TH"
+        ],
+        "prompt": "Xét đồ thị $y=(2x+1)/\\sqrt{mx^2+1}$. Các phát biểu sau đúng hay sai?",
+        "answer": "TFTT",
+        "solution": "Nếu $m<0$ miền xác định bị chặn. Nếu $m=0$ đồ thị là đường thẳng có hệ số góc $2$. Nếu $m>0$ các giới hạn ở hai phía vô cực là $2/\\sqrt m$ và $-2/\\sqrt m$.",
+        "options": [
+          "Với $m<0$, miền xác định bị chặn.",
+          "Với $m=0$, đồ thị có một tiệm cận ngang.",
+          "Với $m>0$, đồ thị có hai tiệm cận ngang.",
+          "Đồ thị không có tiệm cận ngang đúng khi $m\\le0$."
+        ]
+      },
+      {
+        "sourceNumber": "II.17",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Gọi $S$ là tập số nguyên $m$ sao cho $y=(m^2-1)x^3+(m-1)x^2-x+4$ nghịch biến trên $\\mathbb R$. Tính tổng phần tử của $S$.",
+        "answer": "1",
+        "solution": "Khi $\\lvert m\\rvert>1$, đạo hàm dương với $\\lvert x\\rvert$ đủ lớn. Với $m=0$ đạo hàm là $-3x^2-2x-1<0$, với $m=1$ đạo hàm là $-1$. Với $m=-1$ đạo hàm $-4x-1$ đổi dấu. Suy ra $S=\\{0,1\\}$ và tổng bằng $1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.18",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Đường thẳng qua điểm cực đại của $y=x^4-2x^2$ có hệ số góc $m$. Có bao nhiêu giá trị $m$ làm tổng khoảng cách từ hai điểm cực tiểu đến đường thẳng nhỏ nhất?",
+        "answer": "2",
+        "solution": "Cực đại là $(0,0)$, còn hai cực tiểu là $(-1,-1),(1,-1)$. Tổng khoảng cách bằng $(\\lvert1-m\\rvert+\\lvert1+m\\rvert)/\\sqrt{1+m^2}=2\\max\\{1,\\lvert m\\rvert\\}/\\sqrt{1+m^2}$. Theo $\\lvert m\\rvert$, biểu thức giảm tới $1$ rồi tăng, nên $m=\\pm1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.19",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho đồ thị $y=(2x+1)/(x-1)$ và $A(2;-2)$. Biết $m<0$ và $y=-x+m$ cắt đồ thị tại hai điểm $M,N$ sao cho $OAMN$ là hình bình hành. Tìm $m$.",
+        "answer": "-1",
+        "solution": "Vì $\\overrightarrow{NM}=\\overrightarrow{OA}=(2,-2)$, hiệu hai hoành độ giao điểm là $2$. Thế $y$ vào cho $x^2-(m-1)x+m+1=0$, không có nghiệm ngoại lai $x=1$. Biệt thức bằng bình phương hiệu hai nghiệm, nên $m^2-6m-3=4$. Được $m=-1$ hoặc $7$, chỉ $-1$ thỏa dấu.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.20",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để $(x+1)/\\lvert x-1\\rvert=m$ có đúng một nghiệm.",
+        "answer": "C",
+        "solution": "Nhánh $x<1$ nhận mỗi giá trị trong $(-1;+\\infty)$ đúng một lần. Nhánh $x>1$ nhận mỗi giá trị trong $(1;+\\infty)$ đúng một lần. Do đó đúng một nghiệm khi $-1<m\\le1$.",
+        "options": [
+          "$m<1$",
+          "$-1\\le m<1$",
+          "$-1<m\\le1$",
+          "$m\\le1$"
+        ]
+      },
+      {
+        "sourceNumber": "II.21",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $\\log_2 5=a,\\ \\log_3 5=b$. Biểu diễn $\\log_5 6$ theo $a,b$.",
+        "answer": "A",
+        "solution": "Đổi cơ số cho $\\log_5 2=1/a$ và $\\log_5 3=1/b$. Cộng hai giá trị cho $(a+b)/(ab)$.",
+        "options": [
+          "$(a+b)/(ab)$",
+          "$ab/(a+b)$",
+          "$1/(a+b)$",
+          "$1/(ab)$"
+        ]
+      },
+      {
+        "sourceNumber": "II.22",
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Gọi $x_1<x_2$ là hai nghiệm của $\\log_2(-x^2-3x+18)=3$. Tính $x_1+3x_2$.",
+        "answer": "1",
+        "solution": "Điều kiện logarit và phương trình cho $-x^2-3x+18=8$. Hai nghiệm là $x_1=-5,x_2=2$, đều hợp lệ, nên tổng có trọng số bằng $1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.23",
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Có bao nhiêu số nguyên $x$ thỏa $\\log_{1/2}\\frac{x+2}{3-2x}\\ge0$?",
+        "answer": "2",
+        "solution": "Do cơ số nhỏ hơn $1$, điều kiện tương đương $0<(x+2)/(3-2x)\\le1$. Phân thức dương khi $-2<x<3/2$. Trong miền này mẫu dương, nên bất đẳng thức trên cho $x\\le1/3$. Hai số nguyên là $-1,0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.24",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $\\log_4(x+2y)+\\log_4(x-2y)=1$. Tìm giá trị nhỏ nhất của $\\lvert x\\rvert-\\lvert y\\rvert$.",
+        "answer": "C",
+        "solution": "Điều kiện logarit cho $x>2\\lvert y\\rvert$ và $x^2-4y^2=4$. Đặt $t=\\lvert y\\rvert$, ta cần cực tiểu $\\sqrt{4+4t^2}-t$ trên $[0;+\\infty)$. Đạo hàm đổi từ âm sang dương tại $t=1/\\sqrt3$, cho giá trị $\\sqrt3$.",
+        "options": [
+          "$2$",
+          "$-\\sqrt3$",
+          "$\\sqrt3$",
+          "$-2$"
+        ]
+      },
+      {
+        "sourceNumber": "II.25",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán lượng giác, mũ, logarit và dãy số",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để $4^{x^2}-2^{x^2+2}+6=m$ có đúng ba nghiệm thực phân biệt.",
+        "answer": "$m=3$.",
+        "solution": "Đặt $t=2^{x^2}\\ge1$, vế trái bằng $(t-2)^2+2$. Giá trị $t=1$ cho một nghiệm $x=0$, còn mỗi $t>1$ cho hai nghiệm đối nhau. Đúng ba nghiệm chỉ khi $t=1$ cùng một nghiệm $t>1$. Khi $m=3$, hai nghiệm $t$ là $1,3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.26",
+        "type": "mc",
+        "lesson": "g12/review-integrals",
+        "skill": "Tính tích phân và ứng dụng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm nguyên hàm của $y=(x-1)e^x$.",
+        "answer": "C",
+        "solution": "Đạo hàm của $(x-2)e^x$ là $(x-1)e^x$.",
+        "options": [
+          "$xe^x+C$",
+          "$(x-1)e^x+C$",
+          "$(x-2)e^x+C$",
+          "$xe^{x-1}+C$"
+        ]
+      },
+      {
+        "sourceNumber": "II.27",
+        "type": "sa",
+        "lesson": "g12/review-integrals",
+        "skill": "Tính tích phân và ứng dụng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Biết $\\int_0^2(2x+e^x)e^x\\,dx=ae^4+be^2+c$, với $a,b,c$ hữu tỉ. Tính $2a+3b+2c$.",
+        "answer": "10",
+        "solution": "Nguyên hàm bằng $2(x-1)e^x+e^{2x}/2$. Thay cận được $a=1/2,b=2,c=3/2$, cho $2a+3b+2c=10$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.28",
+        "type": "sa",
+        "lesson": "g12/review-integrals",
+        "skill": "Tính tích phân và ứng dụng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $f'$ liên tục, $f(1)=e^2$ và $\\int_1^{\\ln3} f'(x)\\,dx=9-e^2$. Tính $f(\\ln3)$.",
+        "answer": "9",
+        "solution": "Theo định lý cơ bản của giải tích, tích phân bằng $f(\\ln3)-f(1)$. Thay dữ kiện cho $f(\\ln3)=9$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.29",
+        "type": "sa",
+        "lesson": "g12/review-integrals",
+        "skill": "Tính tích phân và ứng dụng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $f$ liên tục trên $[0;1]$ với $f(x)=6x^2f(x^3)+3/\\sqrt{3x+1}$. Tính $\\int_0^1f(x)\\,dx$.",
+        "answer": "-2",
+        "solution": "Gọi tích phân cần tìm là $I$. Lấy tích phân hai vế, đổi biến $u=x^3$ ở số hạng đầu được $2I$. Tích phân số hạng còn lại bằng $2\\sqrt{3x+1}$ lấy từ $0$ đến $1$, tức $2$. Do đó $I=2I+2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.30",
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy $2a$ và tam giác $SAC$ vuông. Tính thể tích.",
+        "answer": "A",
+        "solution": "Vì $SA=SC$, góc vuông ở $S$. Với $O$ là tâm đáy, đường cao $SO$ bằng nửa cạnh huyền $AC$, tức $a\\sqrt2$. Thể tích là $(2a)^2a\\sqrt2/3$.",
+        "options": [
+          "$4\\sqrt2a^3/3$",
+          "$2\\sqrt3a^3/3$",
+          "$2\\sqrt6a^3/3$",
+          "$2\\sqrt3a^3/6$"
+        ]
+      },
+      {
+        "sourceNumber": "II.31",
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tứ diện $ABCD$ có $BCD$ vuông cân tại $C$, $BC=a,AC=a\\sqrt3$ và $\\angle ABC=\\angle ADC=90^\\circ$. Tính góc giữa $(ABC)$ và $(BCD)$.",
+        "answer": "B",
+        "solution": "Đặt $C=(0,0,0),B=(a,0,0),D=(0,a,0)$. Hai góc vuông buộc $A=(a,a,z)$, với $z=\\pm a$ từ $AC=a\\sqrt3$. Mặt phẳng $(ABC)$ chứa trục $CB$ và có góc với đáy bằng góc giữa $(0,a,z)$ và trục $CD$, tức $45^\\circ$.",
+        "options": [
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$",
+          "$75^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "II.32",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hình chóp $S.ABCD$ có đáy hình bình hành và thể tích $2018$. Lấy $M\\in SB,N\\in SD$ sao cho $MS=MB$ và $ND=2NS$. Tính thể tích phần nhỏ hơn khi cắt bởi $(CMN)$.\n\n![Hình chóp đáy hình bình hành và mặt phẳng cắt qua C, M, N](/assets/img/dropbox/phu-tho-2018-cau-32.png)",
+        "answer": "$5045/24$.",
+        "solution": "Lấy $S$ làm gốc và xét phiếm hàm tuyến tính $L$ có mặt mức $L=1$ là $(CMN)$. Do tỉ lệ đã cho, $L(B)=2,L(D)=3,L(C)=1$. Đẳng thức $A+C=B+D$ cho $L(A)=4$, nên mặt phẳng cắt $SA$ ở $P$ với $SP/SA=1/4$. Chia dọc theo $(SAC)$, phần phía $S$ có thể tích bằng $\\frac{2018}{2}(\\frac14\\cdot\\frac12+\\frac14\\cdot\\frac13)=5045/24$. Đây là phần nhỏ hơn.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.33",
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tính diện tích toàn phần hình nón có chiều cao $8a$ và chu vi đáy $12\\pi a$.",
+        "answer": "C",
+        "solution": "Bán kính $6a$, đường sinh $\\sqrt{(6a)^2+(8a)^2}=10a$. Tổng diện tích đáy và mặt bên là $\\pi(6a)^2+\\pi(6a)(10a)=96\\pi a^2$.",
+        "options": [
+          "$36\\pi a^2$",
+          "$60\\pi a^2$",
+          "$96\\pi a^2$",
+          "$192\\pi a^2$"
+        ]
+      },
+      {
+        "sourceNumber": "II.34",
+        "type": "sa",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hình chữ nhật $ABCD$ có $BC=3AB$. Quay quanh $AB$ và quanh $BC$ lần lượt được hai khối trụ có thể tích $V_1,V_2$. Tính $V_1/V_2$.",
+        "answer": "3",
+        "solution": "Hai thể tích tỉ lệ với $AB\\cdot BC^2$ và $BC\\cdot AB^2$, nên thương bằng $BC/AB=3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.35",
+        "type": "tl",
+        "lesson": "g12/review-integrals",
+        "skill": "Tính tích phân và ứng dụng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Quay hình thoi $ABCD$ có $AB=2a,\\angle BAD=120^\\circ$ quanh cạnh $AB$. Tính thể tích khối tròn xoay.",
+        "answer": "$6\\pi a^3$.",
+        "solution": "Chiều cao hình thoi đối với $AB$ là $a\\sqrt3$, nên diện tích là $2\\sqrt3a^2$. Trọng tâm nằm giữa hai cạnh đối song song, cách $AB$ một đoạn $a\\sqrt3/2$. Định lý Pappus cho thể tích bằng diện tích nhân với quãng đường trọng tâm đi, tức $2\\sqrt3a^2\\cdot2\\pi(a\\sqrt3/2)=6\\pi a^3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.36",
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Quay đường gấp khúc $ABCD$ quanh trục $AE$ theo hình. Biết $AB=30$ cm, $DE=60$ cm, $AE=80$ cm và $BA,DE$ vuông góc $AE$. Điểm $C$ là giao của hai đường sinh kéo dài từ $B$ tới $E$ và từ $D$ tới $A$. Diện tích xung quanh gần giá trị nào nhất?\n\n![Mặt cắt khuôn chậu gồm hai hình nón cụt](/assets/img/dropbox/phu-tho-2018-cau-36.png)",
+        "answer": "B",
+        "solution": "Hai bán kính biến thiên tuyến tính theo chiều cao và bằng nhau tại $C$, cho bán kính eo $20$ cm. Hai đường sinh cụt dài $\\sqrt{30^2+80^2}/3$ và $2\\sqrt{60^2+80^2}/3$. Tổng diện tích xung quanh là $\\pi[50\\sqrt{7300}/3+80\\cdot200/3]$ cm vuông, xấp xỉ $2{,}123$ m vuông.",
+        "options": [
+          "$3{,}213\\,\\mathrm{m}^2$",
+          "$2{,}123\\,\\mathrm{m}^2$",
+          "$2{,}3\\,\\mathrm{m}^2$",
+          "$2{,}0\\,\\mathrm{m}^2$"
+        ]
+      },
+      {
+        "sourceNumber": "II.37",
+        "type": "tf",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "TH"
+        ],
+        "prompt": "Xét mặt cầu $x^2+y^2+z^2+4x-2y+6z-22=0$. Các nhận định sau đúng hay sai?",
+        "answer": "TFTF",
+        "solution": "Hoàn thành bình phương được $(x+2)^2+(y-1)^2+(z+3)^2=36$, nên tâm $(-2;1;-3)$ và bán kính $6$.",
+        "options": [
+          "Tâm là $(-2;1;-3)$.",
+          "Tâm là $(2;-1;3)$.",
+          "Bán kính bằng $6$.",
+          "Bán kính bằng $\\sqrt6$."
+        ]
+      },
+      {
+        "sourceNumber": "II.38",
+        "type": "sa",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $A(1;0;-2),B(1;2;4),C(-3;2;0)$. Gọi $I=(a;b;c)$ là tâm ngoại tiếp tam giác $ABC$. Tính $3a+3b+c$.",
+        "answer": "5",
+        "solution": "Điều kiện cách đều và thuộc mặt phẳng tam giác cho $b+3c=4$, $-2a+b+c=2$, và $a+3b-c=3$. Giải được $(a,b,c)=(1/11,14/11,10/11)$. Tổng cần tìm bằng $5$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "II.39",
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $d_1:(x,y,z)=(-1+s,-s,2s)$ và $d_2:(x,y,z)=(t,1+2t,-2+t)$. Đường qua $M(1;-1;3)$ cắt hai đường lần lượt ở $A,B$. Tính diện tích $OAB$.",
+        "answer": "C",
+        "solution": "Đặt $B-M=\\lambda(A-M)$. Cộng hai tọa độ đầu cho $\\lambda=-1-3t$. Lấy tọa độ thứ ba trừ hai lần tọa độ thứ nhất cho $\\lambda=-t-3$. Suy ra $t=1,\\lambda=-4,s=2$, được $A=(1,-2,4),B=(1,3,-1)$. Tích có hướng của $OA,OB$ là $(-10,5,5)$, nên diện tích $5\\sqrt6/2$.",
+        "options": [
+          "$5\\sqrt3/6$",
+          "$5\\sqrt3/2$",
+          "$5\\sqrt6/2$",
+          "$5\\sqrt6/6$"
+        ]
+      },
+      {
+        "sourceNumber": "II.40",
+        "type": "mc",
+        "lesson": "g12/review-coordinates-space",
+        "skill": "Giải bài toán tọa độ trong không gian",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $A(-1;0;1),B(1;-2;3)$ và mặt cầu $(x+1)^2+y^2+(z-2)^2=4$. Tính bán kính đường tròn gồm các điểm $M$ thuộc mặt cầu thỏa $\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=2$.",
+        "answer": "C",
+        "solution": "Với $J$ là trung điểm $AB$, tích vô hướng bằng $MJ^2-AB^2/4$, nên $MJ^2=5$. Đặt $X=x+1,Y=y,Z=z-2$, ta có $X^2+Y^2+Z^2=4$ và $(X-1)^2+(Y+1)^2+Z^2=5$. Lấy hiệu cho mặt phẳng $X-Y=1/2$, cách tâm mặt cầu $1/(2\\sqrt2)$. Bán kính đường tròn bằng $\\sqrt{4-1/8}=\\sqrt{62}/4$.",
+        "options": [
+          "$3\\sqrt{11}/4$",
+          "$\\sqrt{41}/2$",
+          "$\\sqrt{62}/4$",
+          "$4\\sqrt5/5$"
+        ]
       }
     ],
-    "nguon": "Đề học sinh giỏi Toán 12 Phú Thọ 2017–2018, trang PDF 563 trong tuyển tập 118 đề. Đối chiếu lưới ô và tính lại lời giải. Bài hai con kiến ghi rõ mô hình xác suất và nêu kết quả theo mỗi cách hiểu trong lời giải. Ý 1b xét hàm khả vi gần 9, vì giả thiết khả vi trên toàn trục trong bản đề không tương thích với đẳng thức tại 0."
+    "nguon": "Đề chính thức Phú Thọ năm học 2017–2018, trang PDF 563–568 của tuyển tập 118 đề Toán 12. Một số câu được đổi dạng. Bài I.4a nêu hai mô hình chọn đường. Ý I.1b xét hàm khả vi gần 9 để phù hợp với dữ kiện của đề.",
+    "phut": 180
   },
   {
     "ma": "bthsgp",
