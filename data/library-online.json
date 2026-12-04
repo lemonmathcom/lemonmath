@@ -22408,5 +22408,195 @@
         ]
       }
     ]
+  },
+  {
+    "ma": "tnoniv",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-on-tap-parabol-phuong-trinh-bac-hai-va-vi-et",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập chương IV: parabol, phương trình bậc hai và bài toán thực tế",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 49–51. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Parabol $(P)$ trong hình là đồ thị của hàm số nào?\n\n![Parabol hướng xuống, có đỉnh O và đi qua M, với các mốc tọa độ thể hiện trong hình](/assets/img/dropbox/tn9-oniv-parabol-1.png)",
+        "answer": "D",
+        "solution": "Đồ thị có dạng $y=ax^2$ và đi qua $M(3,-4)$, nên $9a=-4$ và $a=-4/9$.",
+        "options": [
+          "$y=-3x^2/4$",
+          "$y=-4x^2/3$",
+          "$y=-9x^2/4$",
+          "$y=-4x^2/9$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "sa",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đồ thị của $y=ax^2$ và $y=-3x+1$ cắt nhau tại điểm có hoành độ $-2$. Tìm $a$.",
+        "answer": "7/4",
+        "solution": "Thế $x=-2$ vào cả hai biểu thức của $y$ được $4a=7$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tl",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Để giải $x^2-2x=0$, một bạn dùng hai đồ thị trong hình và kết luận có hai nghiệm $0,-2$. Hãy xác định bước chọn đồ thị cần sửa và tìm nghiệm đúng.\n\n![Hình trong bản in vẽ parabol và đường thẳng giảm đi qua O](/assets/img/dropbox/tn9-oniv-parabol-3.png)",
+        "answer": "Thay đường thẳng $y=-2x$ trong hình bằng $y=2x$. Hai nghiệm là $0$ và $2$.",
+        "solution": "Phương trình tương đương với $x^2=2x$. Hình in biểu diễn $y=x^2$ và $y=-2x$, nên minh họa phương trình khác là $x^2+2x=0$. Với đường thẳng đúng thì $x(x-2)=0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g9/function-y-equals-ax2",
+        "skill": "Đọc đồ thị hàm số bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $a\\ne0$ để parabol $y=ax^2$ tiếp xúc với đường thẳng $y=x+1$. Xác định tiếp điểm.",
+        "answer": "$a=-1/4$, tiếp điểm $(-2,-1)$.",
+        "solution": "Hoành độ giao điểm thỏa $ax^2-x-1=0$. Tiếp xúc khi và chỉ khi $\\Delta=1+4a=0$. Với $a=-1/4$, nghiệm kép là $-2$, cho tung độ $-1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét phương trình $mx^2-(4m-1)x+4m=0$ với $m\\ne0$.",
+        "answer": "TTTF",
+        "solution": "Biệt thức bằng $(4m-1)^2-16m^2=1-8m$. Khi $m=1/8$, nghiệm kép là $(4m-1)/(2m)=-2$.",
+        "options": [
+          "Phương trình có hai nghiệm thực phân biệt khi và chỉ khi $m<1/8$ với $m\\ne0$.",
+          "Khi $m=1/8$, phương trình có nghiệm kép $-2$.",
+          "Phương trình vô nghiệm thực khi và chỉ khi $m>1/8$.",
+          "Khi $m=1/8$, tích hai nghiệm bằng $-4$."
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "sa",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cho phương trình $x^2-2(m-3)x-2m=0$. Tìm $m$ để các nghiệm thực $x_1,x_2$ thỏa $x_1x_2=2(x_1+x_2)$.",
+        "answer": "2",
+        "solution": "Theo Vi-ét, $-2m=4(m-3)$, suy ra $m=2$. Khi đó biệt thức thu gọn bằng $5>0$, nên có hai nghiệm thực.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Gọi $x_1,x_2$ là hai nghiệm của $3x^2+8x+5=0$. Giá trị của $x_1^2+x_2^2$ là bao nhiêu?",
+        "answer": "B",
+        "solution": "Ta có $x_1+x_2=-8/3$ và $x_1x_2=5/3$. Do đó tổng bình phương bằng $64/9-10/3=34/9$.",
+        "options": [
+          "$41/9$",
+          "$34/9$",
+          "$-19/9$",
+          "$64/9$"
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm tập nghiệm của $\\frac{2x-1}{x-1}-\\frac{2x-3}{x-2}+\\frac16=0$.",
+        "answer": "$\\{-1,4\\}$.",
+        "solution": "Với $x\\ne1,2$, hai phân thức lần lượt bằng $2+1/(x-1)$ và $2+1/(x-2)$. Hiệu bằng $-1/((x-1)(x-2))$. Do đó $(x-1)(x-2)=6$, tương đương $(x-4)(x+1)=0$. Cả hai giá trị đều hợp lệ.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "mc",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một hình chữ nhật có chu vi $86$ cm và diện tích $450$ cm². Hai kích thước là bao nhiêu?",
+        "answer": "C",
+        "solution": "Hai cạnh có tổng $43$ cm và tích $450$ cm². Phương trình $t^2-43t+450=0$ có hai nghiệm $18$ và $25$.",
+        "options": [
+          "$16$ cm và $27$ cm",
+          "$14$ cm và $29$ cm",
+          "$18$ cm và $25$ cm",
+          "$15$ cm và $28$ cm"
+        ]
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một tam giác vuông có cạnh huyền $13$ cm và diện tích $30$ cm². Tìm độ dài hai cạnh góc vuông.",
+        "answer": "$5$ cm và $12$ cm.",
+        "solution": "Gọi hai cạnh góc vuông là $a,b>0$. Ta có $ab=60$ và $a^2+b^2=169$, nên $(a+b)^2=289$ và $a+b=17$. Hai cạnh là hai nghiệm của $(t-5)(t-12)=0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "11",
+        "type": "tl",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai tỉnh A và B cách nhau $171$ km. Một xe máy đi từ A, chạy $2$ giờ với vận tốc ban đầu rồi nghỉ nửa giờ. Sau đó xe tăng vận tốc thêm $7$ km/h để đi hết đoạn đường đến B. Xe nghỉ ở B nửa giờ rồi quay về với vận tốc cao hơn chặng ngay trước đó $1$ km/h. Cả hành trình mất $10$ giờ $30$ phút. Tìm vận tốc ban đầu.",
+        "answer": "$30$ km/h.",
+        "solution": "Với vận tốc ban đầu $v$ và $0<v<171/2$, phương trình thời gian là $2+1/2+(171-2v)/(v+7)+1/2+171/(v+8)=10{,}5$. Khử mẫu được $(v-30)(19v+143)=0$. Chỉ $v=30$ hợp lệ. Kiểm tra hai chặng cuối mất $3$ giờ và $4{,}5$ giờ.",
+        "options": []
+      },
+      {
+        "sourceNumber": "12",
+        "type": "sa",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một vòi chảy đều vào bể $270$ lít. Nếu tăng thêm $1$ lít mỗi giây thì thời gian đầy bể giảm $45$ giây. Tính lưu lượng ban đầu, theo lít mỗi giây.",
+        "answer": "2",
+        "solution": "Gọi lưu lượng là $v>0$. Từ $270/v-270/(v+1)=45$ suy ra $v(v+1)=6$. Nghiệm dương là $2$.",
+        "options": []
+      }
+    ]
   }
 ]
