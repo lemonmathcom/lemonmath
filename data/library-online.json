@@ -22957,5 +22957,349 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tnhscb",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-he-thuc-canh-va-duong-cao-trong-tam-giac-vuong",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Hệ thức về cạnh và đường cao trong tam giác vuông",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 86–88, hướng dẫn 100–103. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tf",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$ vuông tại $A$, đường cao $AH$. Xét các cặp tam giác theo đúng thứ tự các đỉnh tương ứng.\n\n![Tam giác ABC vuông tại A với đường cao AH](/assets/img/dropbox/tn9-hg-1-q1.png)",
+        "answer": "TTTF",
+        "solution": "Mỗi tam giác có một góc vuông. Tam giác $AHB$ và $CAB$ có góc ở $B$ chung, còn $AHC$ và $BAC$ có góc ở $C$ chung. Suy ra cặp đồng dạng thứ ba. Ở D, góc vuông $H$ không tương ứng với góc vuông $A$.",
+        "options": [
+          "$\\triangle AHB\\sim\\triangle CAB$.",
+          "$\\triangle AHC\\sim\\triangle BAC$.",
+          "$\\triangle AHB\\sim\\triangle CHA$.",
+          "$\\triangle AHB\\sim\\triangle CBA$."
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tf",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho tam giác $MNP$ vuông tại $M$, đường cao $MH$. Xét các hệ thức sau.\n\n![Tam giác MNP vuông tại M với đường cao MH](/assets/img/dropbox/tn9-hg-1-q2.png)",
+        "answer": "TTFT",
+        "solution": "Công thức chiếu cho A, còn đồng dạng cho $MH^2=HN\\cdot HP$. Công thức nghịch đảo ở D sử dụng đường cao $MH$. Bảng đáp án in chọn D dù câu hỏi yêu cầu xác định mệnh đề sai, vốn là C.",
+        "options": [
+          "$MN^2=NP\\cdot NH$ và $MP^2=NP\\cdot PH$.",
+          "$MH^2=HN\\cdot HP$.",
+          "$\\frac1{NH^2}=\\frac1{MN^2}+\\frac1{MP^2}$ với mọi tam giác như đề bài.",
+          "$\\frac1{MH^2}=\\frac1{MN^2}+\\frac1{MP^2}$."
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ vuông tại $A$ có $AB=9$ cm và $AC=12$ cm. Đường cao $AH$ dài bao nhiêu xentimét?\n\n![Tam giác ABC có AB bằng 9 cm và AC bằng 12 cm](/assets/img/dropbox/tn9-hg-1-q3.png)",
+        "answer": "7.2",
+        "solution": "Theo Pythagore, $BC=15$ cm. Tính diện tích theo hai cách cho $AH=AB\\cdot AC/BC=7{,}2$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $OEF$ vuông tại $O$, đường cao $OI$. Biết $IE=3$ cm và $IF=12$ cm. Chọn cặp độ dài $OE,OF$ theo đúng thứ tự, tính bằng xentimét.\n\n![Đường cao OI chia cạnh huyền EF thành hai đoạn 3 cm và 12 cm](/assets/img/dropbox/tn9-hg-1-q4.png)",
+        "answer": "A",
+        "solution": "Ta có $EF=15$ cm, $OE^2=15\\cdot3=45$ cm² và $OF^2=15\\cdot12=180$ cm².",
+        "options": [
+          "$3\\sqrt5$ và $6\\sqrt5$",
+          "$5\\sqrt3$ và $3\\sqrt2$",
+          "$4\\sqrt2$ và $6\\sqrt3$",
+          "$6\\sqrt5$ và $3\\sqrt5$"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cho tam giác $ABC$ vuông tại $A$, đường cao $AI=12$ cm và cạnh $AB=13$ cm. Tính diện tích tam giác $ABC$ theo cm².\n\n![Tam giác ABC vuông tại A, AB bằng 13 cm và AI bằng 12 cm](/assets/img/dropbox/tn9-hg-1-q5.png)",
+        "answer": "202.8",
+        "solution": "Trong tam giác vuông $ABI$, ta có $BI=\\sqrt{13^2-12^2}=5$ cm. Từ $AB^2=BC\\cdot BI$, suy ra $BC=169/5$ cm. Diện tích bằng $12\\cdot169/(2\\cdot5)=202{,}8$ cm².",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cho tam giác $ABC$ vuông tại $A$ có $AB=5$ cm và $AC=2AB$. Độ dài đường cao $AH$ bằng bao nhiêu?",
+        "answer": "B",
+        "solution": "Ta có $AC=10$ cm và $BC=5\\sqrt5$ cm. Vì $AH\\cdot BC=AB\\cdot AC$, suy ra $AH=2\\sqrt5$ cm.",
+        "options": [
+          "$3\\sqrt3$ cm",
+          "$2\\sqrt5$ cm",
+          "$5\\sqrt3$ cm",
+          "$5$ cm"
+        ]
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$ vuông tại $A$, có $AB/AC=2/3$ và $BC=2\\sqrt{13}$ cm. Tìm độ dài đường cao $AH$ và làm tròn đến một chữ số thập phân.",
+        "answer": "$AH=12/\\sqrt{13}$ cm, xấp xỉ $3{,}3$ cm.",
+        "solution": "Đặt $AB=2k$ và $AC=3k$ với $k>0$. Do $BC=k\\sqrt{13}$ nên $k=2$. Khi đó $AH=AB\\cdot AC/BC=24/(2\\sqrt{13})$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$ vuông tại $A$, có $AB=18$ cm và $AC=24$ cm. Phân giác trong và ngoài tại $B$ cắt đường thẳng $AC$ lần lượt tại $M$ và $N$. Tính $MN$.\n\n![B, M, N tạo thành tam giác vuông tại B, với A nằm trên MN](/assets/img/dropbox/tn9-hg-1-q8.png)",
+        "answer": "$45$ cm.",
+        "solution": "Pythagore cho $BC=30$ cm. Định lý phân giác cho $AM:MC=18:30=3:5$, nên $AM=9$ cm. Hai phân giác trong và ngoài vuông góc. Trong tam giác $MBN$ vuông tại $B$, $BA$ là đường cao, nên $AN=BA^2/AM=36$ cm. Vậy $MN=9+36=45$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tam giác $MON$ vuông tại $O$. Phân giác tại $O$ chia cạnh huyền thành hai đoạn dài $6\\frac37$ cm và $8\\frac47$ cm. Tính diện tích tam giác.\n\n![Phân giác OI chia cạnh huyền MN thành hai đoạn có độ dài ghi trên hình](/assets/img/dropbox/tn9-hg-1-q9.png)",
+        "answer": "$54$ cm².",
+        "solution": "Hai đoạn có tổng $15$ cm và tỉ số $3:4$. Theo định lý phân giác, hai cạnh góc vuông cũng có tỉ số $3:4$. Bộ ba cạnh do đó có tỉ số $3:4:5$, nên hai cạnh góc vuông dài $9$ và $12$ cm. Diện tích bằng $9\\cdot12/2$ cm².",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác có chu vi $48$ cm và ba cạnh tỉ lệ với $3,4,5$ thuộc loại nào?",
+        "answer": "B",
+        "solution": "Các cạnh dài $12,16,20$ cm. Vì $12^2+16^2=20^2$, định lý Pythagore đảo cho tam giác vuông. Hai cạnh góc vuông có độ dài khác nhau.",
+        "options": [
+          "Tam giác đều",
+          "Tam giác vuông",
+          "Tam giác vuông cân",
+          "Tam giác tù"
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "tngotb",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-goc-o-tam-va-so-do-cung",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Góc ở tâm và số đo cung",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 71–73, hướng dẫn 93–96. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trên đường tròn $(O)$, lấy $A,B$ sao cho $\\angle AOB=80^\\circ$. Dây $AM$ vuông góc với bán kính $OB$ tại $H$. Tính số đo cung nhỏ $AM$.\n\n![Dây AM vuông góc với bán kính OB tại H](/assets/img/dropbox/tn9-hg-2-q1.png)",
+        "answer": "D",
+        "solution": "Vì $OA=OM$, đường cao $OH$ của tam giác $OAM$ cũng là phân giác tại $O$. Do $OH$ nằm trên tia $OB$, ta có $\\angle AOM=2\\angle AOH=160^\\circ$.",
+        "options": [
+          "$80^\\circ$",
+          "$100^\\circ$",
+          "$140^\\circ$",
+          "$160^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trên đường tròn bán kính $R$, dây $AB=R\\sqrt2$. Tính số đo cung nhỏ $AB$ theo độ.",
+        "answer": "90",
+        "solution": "Ta có $AB^2=OA^2+OB^2$. Định lý Pythagore đảo cho $\\angle AOB=90^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trên đường tròn bán kính $R$, dây $AB=R\\sqrt3$. Cung nhỏ $AB$ có số đo bằng bao nhiêu?",
+        "answer": "C",
+        "solution": "Hạ $OH\\perp AB$, ta có $AH=R\\sqrt3/2$. Trong tam giác vuông $OAH$, $\\sin\\angle AOH=\\sqrt3/2$ nên $\\angle AOH=60^\\circ$. Tam giác $OAB$ cân tại $O$, do đó $\\angle AOB=120^\\circ$.",
+        "options": [
+          "$90^\\circ$",
+          "$110^\\circ$",
+          "$120^\\circ$",
+          "$160^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cung nhỏ $AB$ của đường tròn tâm $O$ có số đo $100^\\circ$. Vẽ bán kính $OC$ song song và cùng hướng với đoạn có hướng $AB$. Xét các phát biểu sau.\n\n![Bán kính OC song song và cùng hướng với dây AB](/assets/img/dropbox/tn9-hg-2-q4.png)",
+        "answer": "TTTF",
+        "solution": "Tam giác $AOB$ cân tại $O$, nên $\\angle OAB=40^\\circ$. Vì $OC\\parallel AB$ cùng hướng nên $\\angle AOC=180^\\circ-\\angle OAB=140^\\circ$. Tam giác $AOC$ cân cho $\\angle OAC=20^\\circ$. Vậy $AC$ chia góc $OAB$ thành hai góc $20^\\circ$ và cung lớn $AC$ có số đo $360^\\circ-140^\\circ=220^\\circ$.",
+        "options": [
+          "Tia $AC$ là tia phân giác của góc $OAB$.",
+          "Cung nhỏ $AC$ có số đo $140^\\circ$.",
+          "Cung lớn $AC$ có số đo $220^\\circ$.",
+          "Cung nhỏ $BC$ có số đo $20^\\circ$."
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ nội tiếp đường tròn tâm $O$ và $\\angle BAC=60^\\circ$. Tính số đo cung nhỏ $BC$ theo độ.",
+        "answer": "120",
+        "solution": "Góc nội tiếp $BAC$ chắn cung $BC$ không chứa $A$. Cung này có số đo $2\\cdot60^\\circ=120^\\circ$ nên là cung nhỏ.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tam giác $ABC$ ngoại tiếp đường tròn tâm $I$ và $\\angle BAC=80^\\circ$. Cho $E$ và $F$ lần lượt là giao điểm của các đoạn $IB$ và $IC$ với đường tròn. Tính số đo cung nhỏ $EF$.\n\n![Đường tròn nội tiếp tâm I cắt hai đoạn IB và IC tại E và F](/assets/img/dropbox/tn9-hg-2-q6.png)",
+        "answer": "$130^\\circ$.",
+        "solution": "Do $BI$ và $CI$ là các đường phân giác, $\\angle IBC+\\angle ICB=(180^\\circ-80^\\circ)/2=50^\\circ$. Suy ra $\\angle EIF=\\angle BIC=130^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho đường tròn $(O;R)$ và điểm $P$ sao cho $OP=2R$. Đường tròn đường kính $OP$ có tâm $I$ và cắt $(O)$ tại $A,B$. Xét các phát biểu sau.\n\n![Hai đường tròn giao nhau tại A, B với P, I, O thẳng hàng](/assets/img/dropbox/tn9-hg-2-q7.png)",
+        "answer": "TTFF",
+        "solution": "Vì $OI=OP/2=R$ nên $I\\in(O)$. Các góc $OAP$ và $OBP$ vuông vì chắn đường kính $OP$, cho hai tiếp tuyến. Từ $\\cos\\angle AOP=OA/OP=1/2$ suy ra $\\angle AOP=60^\\circ$. Do đối xứng, $\\angle AOB=120^\\circ$.",
+        "options": [
+          "$I$ thuộc $(O)$.",
+          "$PA$ và $PB$ đều là tiếp tuyến của $(O)$.",
+          "$\\angle AOB=140^\\circ$.",
+          "Cung nhỏ $AB$ có số đo $140^\\circ$."
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Đường tròn $(O;6\\,\\mathrm{cm})$ có đường kính $AB$. Trên bán kính $OC\\perp AB$, lấy $D$ sao cho $OD=2\\sqrt3$ cm. Tia $AD$ gặp lại đường tròn ở $M$. Tính số đo cung nhỏ $BM$.\n\n![Điểm D trên OC và điểm M trên tia AD](/assets/img/dropbox/tn9-hg-2-q8.png)",
+        "answer": "$60^\\circ$.",
+        "solution": "Trong tam giác vuông $AOD$, $\\tan\\angle DAO=OD/OA=\\sqrt3/3$, nên $\\angle BAM=30^\\circ$. Góc nội tiếp $BAM$ chắn cung nhỏ $BM$, vì vậy cung ấy có số đo $60^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trên đường tròn bán kính $5$ cm, bốn điểm $A,B,C,D$ liên tiếp tạo các cung $AB,BC,CD$ có số đo lần lượt $60^\\circ,140^\\circ,70^\\circ$. Tính độ dài dây $AD$.",
+        "answer": "C",
+        "solution": "Cung từ $D$ về $A$ có số đo $360^\\circ-270^\\circ=90^\\circ$. Do đó tam giác $AOD$ vuông cân tại $O$ và $AD=5\\sqrt2$ cm.",
+        "options": [
+          "$3\\sqrt2$ cm",
+          "$4\\sqrt3$ cm",
+          "$5\\sqrt2$ cm",
+          "$10$ cm"
+        ]
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cung $AB$ có số đo $130^\\circ$. Cung $AD$ đi qua $B$ và có $B$ là điểm chính giữa, còn cung $CB$ đi qua $A$ và có $A$ là điểm chính giữa. Tính số đo cung nhỏ $CD$.",
+        "answer": "$30^\\circ$.",
+        "solution": "Chọn chiều vòng tròn sao cho $A$ ở mốc $0^\\circ$ còn $B$ ở mốc $130^\\circ$. Vì $B$ chia đôi cung $AD$, mốc của $D$ là $260^\\circ$. Từ $A$ đi ngược chiều một góc $130^\\circ$ tới $C$, tức $C$ ở mốc $230^\\circ$. Độ chênh là $30^\\circ$.",
+        "options": []
+      }
+    ]
   }
 ]
