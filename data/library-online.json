@@ -20223,5 +20223,307 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tnotcb",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-on-tap-chuong-can-thuc",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập chương căn thức",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 24–27. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm miền xác định của $\\sqrt{1-\\frac{x}{x-3}}$.",
+        "answer": "C",
+        "solution": "Biểu thức dưới căn là $-3/(x-3)$, với $x\\ne3$. Phân thức dương đúng khi $x<3$.",
+        "options": [
+          "$x>-3$",
+          "$x\\le-3$",
+          "$x<3$",
+          "$x\\le3$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Khi nào $\\sqrt{(x-3)/(x+5)}$ xác định?",
+        "answer": "D",
+        "solution": "Xét dấu qua hai mốc $-5$ và $3$. Tử và mẫu cùng âm khi $x<-5$, cùng dương khi $x>3$, và tử bằng $0$ khi $x=3$.",
+        "options": [
+          "$3<x<5$",
+          "$-5<x<3$",
+          "$x<-5$ hoặc $x\\ge-3$",
+          "$x<-5$ hoặc $x\\ge3$"
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Xác định miền của $\\sqrt{x^2-7x+10}$.",
+        "answer": "B",
+        "solution": "Biểu thức dưới căn là $(x-2)(x-5)$, không âm ở ngoài khoảng giữa hai nghiệm, kể cả tại hai nghiệm.",
+        "options": [
+          "$2<x<5$",
+          "$x\\le2$ hoặc $x\\ge5$",
+          "$-5<x<-3$",
+          "$x<3$ hoặc $x\\ge4$"
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm các cặp số thực $(x,y)$ để $\\sqrt{x^2+8x+y^2+18y+97}$ có nghĩa.",
+        "answer": "Mọi $(x,y)\\in\\mathbb R^2$.",
+        "solution": "Hoàn thành bình phương được $(x+4)^2+(y+9)^2$ dưới dấu căn. Tổng này luôn không âm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Chọn miền xác định của $\\sqrt{3x-1}-\\sqrt{2x-3}+\\sqrt{x^2+2x+3}$.",
+        "answer": "B",
+        "solution": "Hai căn đầu yêu cầu $x\\ge1/3$ và $x\\ge3/2$. Biểu thức dưới căn thứ ba là $(x+1)^2+2$, luôn dương.",
+        "options": [
+          "$x\\ge1/3$",
+          "$x\\ge3/2$",
+          "Mọi $x$ thực.",
+          "$x\\le3/2$"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với $a,b>0$, tìm điều kiện của mẫu và rút gọn $\\frac{a-b+4\\sqrt a+4\\sqrt b}{\\sqrt a-\\sqrt b+4}$.",
+        "answer": "$\\sqrt a+\\sqrt b$ khi $\\sqrt b\\ne\\sqrt a+4$.",
+        "solution": "Tử bằng $(\\sqrt a+\\sqrt b)(\\sqrt a-\\sqrt b+4)$. Khử nhân tử chung với điều kiện nó khác $0$, điều mà đề in chưa nêu.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các khẳng định sau về giá trị tuyệt đối của biểu thức dưới căn.",
+        "answer": "TTTF",
+        "solution": "Ở A và B dùng $\\sqrt{u^2}=\\lvert u\\rvert$ với $u<0$. Ở C, căn bằng $x-\\sqrt3$ do $x>\\sqrt3$. Ở D, biểu thức lấy căn là $(x-y)^2$, nên kết quả bằng $y-x$.",
+        "options": [
+          "Nếu $x<0$ thì $3\\sqrt{x^2}=-3x$.",
+          "Nếu $x<7$ thì $-\\sqrt{(x-7)^2}=x-7$.",
+          "Nếu $x>\\sqrt3$ thì $(x+\\sqrt3)\\sqrt{x^2-2\\sqrt3\\,x+3}=x^2-3$.",
+          "Nếu $0\\le x\\le y$ thì $\\sqrt{(\\sqrt x-\\sqrt y)^2(\\sqrt x+\\sqrt y)^2}=x-y$."
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $P=\\sqrt{x+2\\sqrt{x-1}}+\\sqrt{x-2\\sqrt{x-1}}$.",
+        "answer": "TTTF",
+        "solution": "Đặt $t=\\sqrt{x-1}\\ge0$. Hai số dưới căn ngoài là $(t+1)^2$ và $(t-1)^2$. Vì vậy $P=t+1+\\lvert t-1\\rvert$, bằng $2t$ khi $t\\ge1$ và $2$ khi $t<1$.",
+        "options": [
+          "Miền xác định là $x\\ge1$.",
+          "Nếu $x\\ge2$ thì $P=2\\sqrt{x-1}$.",
+          "Nếu $1\\le x<2$ thì $P=2$.",
+          "$P=2\\sqrt{x-1}$ trên toàn miền xác định."
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $\\sqrt{\\frac9{(1-\\sqrt3)^2}}-\\sqrt{\\frac9{(1+\\sqrt3)^2}}$.",
+        "answer": "3",
+        "solution": "Khai căn được $3/(\\sqrt3-1)-3/(\\sqrt3+1)$. Quy đồng cho $6/(3-1)=3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10–11",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm miền xác định và rút gọn $T=\\sqrt{x+4\\sqrt{x-4}}+\\sqrt{x-4\\sqrt{x-4}}$.",
+        "answer": "Miền xác định $x\\ge4$. Khi $4\\le x\\le8$, $T=4$. Khi $x>8$, $T=2\\sqrt{x-4}$.",
+        "solution": "Đặt $t=\\sqrt{x-4}$, cần $x\\ge4$. Hai số dưới căn ngoài bằng $(t+2)^2$ và $(t-2)^2$, nên không có điều kiện bổ sung. Suy ra $T=t+2+\\lvert t-2\\rvert$. Xét $t\\le2$ và $t>2$ được kết quả.",
+        "options": []
+      },
+      {
+        "sourceNumber": "12",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $P=\\frac{\\sqrt{9x^2-6x+1}}{6x-2}$. Xét các phát biểu sau.",
+        "answer": "TTFF",
+        "solution": "Với $x\\ne1/3$, ta có $P=\\lvert3x-1\\rvert/(2(3x-1))$. Vì vậy hai giá trị $\\pm1/2$ ứng với hai phía của $1/3$. Bản in chỉ đánh dấu A, dù B cũng đúng.",
+        "options": [
+          "Nếu $x>1/3$ thì $P=1/2$.",
+          "Nếu $x<1/3$ thì $P=-1/2$.",
+          "Nếu $x=1/3$ thì $P=0$.",
+          "$P$ xác định với mọi $x$ thực."
+        ]
+      },
+      {
+        "sourceNumber": "13–14",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $Q=\\left(\\frac{2x+1}{(\\sqrt x)^3-1}-\\frac{\\sqrt x}{x+\\sqrt x+1}\\right)\\left(\\frac{1+\\sqrt{x^3}}{1+\\sqrt x}-\\sqrt x\\right)$ với $x\\ge0,\\ x\\ne1$. Rút gọn $Q$ và tìm $x$ để $Q=5$.",
+        "answer": "$Q=\\sqrt x-1$ và $x=36$.",
+        "solution": "Đặt $t=\\sqrt x$. Ngoặc đầu bằng $\\frac{2t^2+1-t(t-1)}{(t-1)(t^2+t+1)}=1/(t-1)$. Ngoặc sau bằng $(1+t^3)/(1+t)-t=(t-1)^2$. Do đó $Q=t-1$. Điều kiện $Q=5$ cho $t=6$ và $x=36$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "15",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $x>0$ để $-\\frac{5\\sqrt x}{4(\\sqrt x+3)}=-1$.",
+        "answer": "144",
+        "solution": "Nhân chéo với mẫu dương được $5\\sqrt x=4(\\sqrt x+3)$. Vậy $\\sqrt x=12$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "16",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Rút gọn $\\frac{3+4\\sqrt3}{\\sqrt6+\\sqrt2-\\sqrt5}$.",
+        "answer": "B",
+        "solution": "Đặt $A=\\sqrt6+\\sqrt2$. Ta có $A^2-5=3+4\\sqrt3>0$. Nhân với liên hợp, biểu thức bằng $A+\\sqrt5$.",
+        "options": [
+          "$\\sqrt6-\\sqrt2-\\sqrt5$",
+          "$\\sqrt6+\\sqrt2+\\sqrt5$",
+          "$\\sqrt6+\\sqrt5$",
+          "$\\sqrt5-\\sqrt2$"
+        ]
+      },
+      {
+        "sourceNumber": "17",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm nghiệm dương của $\\sqrt{4(x^2-3)}=2\\sqrt{13}$.",
+        "answer": "4",
+        "solution": "Bình phương được $x^2-3=13$, tức $x^2=16$. Cả $4$ và $-4$ đều thỏa phương trình gốc, nên nghiệm dương là $4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "18",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm nghiệm thực của $\\sqrt{x^2-16}-\\sqrt{x-4}=0$.",
+        "answer": "4",
+        "solution": "Hai căn cùng xác định khi $x\\ge4$. Bình phương đẳng thức hai căn cho $x^2-x-12=0$, tức $(x-4)(x+3)=0$. Chỉ $x=4$ thuộc miền xác định.",
+        "options": []
+      },
+      {
+        "sourceNumber": "19",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các nhận định về $A=\\sqrt{25+169}$ và $B=\\sqrt{25}+\\sqrt{169}$.",
+        "answer": "TTFF",
+        "solution": "Ta có $A^2=194$ và $B=5+13=18$, nên $B^2=324$. Hai số dương và $194<324$, do đó $A<B$.",
+        "options": [
+          "$B=18$.",
+          "$A<B$.",
+          "$A=B$.",
+          "$A^2=324$."
+        ]
+      },
+      {
+        "sourceNumber": "20",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm mọi nghiệm thực của $\\sqrt[3]{x-1}+1=x$.",
+        "answer": "$x\\in\\{0,1,2\\}$.",
+        "solution": "Đặt $t=x-1$. Phương trình tương đương $\\sqrt[3]t=t$, tức $t=t^3$. Phân tích $t(t-1)(t+1)=0$ rồi cộng $1$ vào từng giá trị của $t$.",
+        "options": []
+      }
+    ]
   }
 ]
