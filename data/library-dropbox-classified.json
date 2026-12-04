@@ -4126,54 +4126,6 @@
     "grade": 11,
     "title": "Xác suất – Giáo án Toán 11 có đáp án"
   },
-  "Lớp 11/Bai-1-Day-so-CH.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Chuyên đề Toán 11 chủ đề dãy số.",
-    "grade": 11,
-    "title": "Dãy số – Chuyên đề Toán 11"
-  },
-  "Lớp 11/Bai-1-Day-so-DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về tìm số hạng của dãy số cho Toán lớp 1. Có phần lời giải.",
-    "grade": 1,
-    "title": "Tìm số hạng của dãy số – Bài tập Toán 1 tự luận có lời giải"
-  },
-  "Lớp 11/Bai-1-Duong-thang-va-mat-phang-trong-khong-gian-CH.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Chuyên đề Toán 11 chủ đề hình bình hành.",
-    "grade": 11,
-    "title": "Hình bình hành – Chuyên đề Toán 11"
-  },
-  "Lớp 11/Bai-1-Duong-thang-va-mat-phang-trong-khong-gian-DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề sử dụng kiến thức để giải quyết một số bài toán thực tế.. Có phần lời giải.",
-    "grade": 11,
-    "title": "Sử dụng kiến thức để giải quyết một số bài toán thực tế. – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/Bai-2-Cap-so-cong-CH.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Chuyên đề Toán 11 chủ đề cấp số cộng.",
-    "grade": 11,
-    "title": "Cấp số cộng – Chuyên đề Toán 11"
-  },
-  "Lớp 11/Bai-2-Cap-so-cong-DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề cHỨNG MINH MỘT DÃY SỐ (un) LÀ CẤP SỐ CỘNG.. Có phần lời giải.",
-    "grade": 11,
-    "title": "CHỨNG MINH MỘT DÃY SỐ (un) LÀ CẤP SỐ CỘNG. – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/Bai-3-Cap-so-nhan-CH.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Chuyên đề Toán 11 chủ đề cấp số nhân.",
-    "grade": 11,
-    "title": "Cấp số nhân – Chuyên đề Toán 11"
-  },
-  "Lớp 11/Bai-3-Cap-so-nhan-DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề cHỨNG MINH MỘT DÃY (un) LÀ CẤP SỐ NHÂN.. Có phần lời giải.",
-    "grade": 11,
-    "title": "CHỨNG MINH MỘT DÃY (un) LÀ CẤP SỐ NHÂN. – Bài tập Toán 11 có lời giải"
-  },
   "Lớp 11/Bai_02_Hai_duong_thang_song_song_03_tiet_Tuan_Hiep.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 11 chủ đề hai đường thẳng song song. Có phần lời giải.",
@@ -4984,12 +4936,6 @@
     "grade": 11,
     "title": "Lôgarit – Giáo án Toán 11 có lời giải"
   },
-  "Lớp 11/Bài 2. Các phép biến đổi lượng giác- DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về công thức cộng cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Công thức cộng – Bài tập Toán 11 tự luận có lời giải"
-  },
   "Lớp 11/Bài 20 - Ham so mu va ham so logarit.docx": {
     "category": "kho-tai-lieu",
     "description": "Tài liệu về lôgarit cho Toán lớp 11.",
@@ -5007,30 +4953,6 @@
     "description": "Bài tập về công thức cộng xác suất cho Toán lớp 11. Có phần lời giải.",
     "grade": 11,
     "title": "Công thức cộng xác suất – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/Bài 3. Hàm số lượng giác và đồ thị - CH.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về đồ thị hàm số cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Đồ thị hàm số – Chuyên đề Toán 11 có lời giải"
-  },
-  "Lớp 11/Bài 3. Hàm số lượng giác và đồ thị - DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề tập xác định của hàm số lượng giác. Có phần lời giải.",
-    "grade": 11,
-    "title": "Tập xác định của hàm số lượng giác – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/Bài 4. Phương trình lượng giác cơ bản - CH.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về số thực cho Toán lớp 11.",
-    "grade": 11,
-    "title": "Số thực – Chuyên đề Toán 11"
-  },
-  "Lớp 11/Bài 4. Phương trình lượng giác cơ bản - DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề phương trình tương đương. Có phần lời giải.",
-    "grade": 11,
-    "title": "Phương trình tương đương – Bài tập Toán 11 có lời giải"
   },
   "Lớp 11/Bát xát 3 Bài đường thẳng vuông góc với mặt phẳng. toán 11. cánh diều.docx": {
     "category": "kho-tai-lieu",
@@ -5791,47 +5713,11 @@
     "grade": 11,
     "title": "Đề luyện Toán 11 – Số thực có lời giải"
   },
-  "Lớp 11/bai-1-gioi-han-cua-day-so-DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề dãy số có giới hạn 0. Có phần lời giải.",
-    "grade": 11,
-    "title": "Dãy số có giới hạn 0 – Bài tập Toán 11 có lời giải"
-  },
   "Lớp 11/bai-1-gioi-han-cua-day-so-DA-TN.docx": {
     "category": "kho-phieu",
     "description": "Bài tập về số thập phân cho Toán lớp 11. Có phần lời giải.",
     "grade": 11,
     "title": "Số thập phân – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/bai-2-hai-duong-thang-song-song-CH.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Chuyên đề Toán 11 chủ đề hai đường thẳng song song.",
-    "grade": 11,
-    "title": "Hai đường thẳng song song – Chuyên đề Toán 11"
-  },
-  "Lớp 11/bai-2-hai-duong-thang-song-song-DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề chứng minh hai đường thẳng song song. Có phần lời giải.",
-    "grade": 11,
-    "title": "Chứng minh hai đường thẳng song song – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/bai-3-duong-thang-song-song-voi-mat-phang-DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề bài toán chứng minh đường thẳng song song với mặt phẳng. Có phần lời giải.",
-    "grade": 11,
-    "title": "Bài toán chứng minh đường thẳng song song với mặt phẳng – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/bai-3-ham-so-lien-tuc-DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề xét tính liên tục của hàm số tại một điểm. Có phần lời giải.",
-    "grade": 11,
-    "title": "Xét tính liên tục của hàm số tại một điểm – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/bai-4-hai-mp-song-song-hinh-lang-tru-hinh-hop-DA-TL.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề chứng minh hai mặt phẳng song song. Có phần lời giải.",
-    "grade": 11,
-    "title": "Chứng minh hai mặt phẳng song song – Bài tập Toán 11 có lời giải"
   },
   "Lớp 11/bo-de-kiem-tra-theo-bai-hoc-mon-toan-11-hoc-ki-1-chuong-trinh-moi.pdf": {
     "category": "kho-de",
