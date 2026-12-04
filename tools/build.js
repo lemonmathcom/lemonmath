@@ -30,7 +30,7 @@ const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetCredit,
   pastPaperCount, pastPapersText, renderPastPapers } = require('./library.js');
 const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-preview.js');
-const { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxPage } = require('./library-dropbox.js');
+const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const practiceBank = require('./practice-bank.js');
 const { journeyDiagnostic } = require('./journey-diagnostic.js');
@@ -593,8 +593,7 @@ function examsPage(lang, intro) {
   };
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     '<header class="gradehead"><div><p class="eyebrow">' + esc(T.examsEyebrow) + '</p><h1>' + esc(intro.meta.title) + '</h1><p class="lead">' + esc(intro.meta.lead || intro.meta.description) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' + pageActions(lang, d) +
-    '<p class="hero-actions"><a class="btn btn-ghost" href="' + relDir(d, dropboxExamDir(lang)) + '">' +
-    esc(lang === 'vi' ? 'Đề thi từ kho gốc' : 'Original maths exam papers') + '</a> ' +
+    '<p class="hero-actions">' +
     '<a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '">' + esc(mockTitle(lang)) + '</a></p>' +
     ['bank', 'vn', 'intl', 'skills'].map(block).join('\n') +
@@ -609,7 +608,7 @@ function libraryPage(lang) {
   const T = UI[lang], L = libraryText[lang], d = libraryDir(lang), alt = libraryDir(other(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title,
-      relDir(d, examTarget(lang, pastPaperTrack)), pastPaperTrack[lang]);
+      relDir(d, examTarget(lang, pastPaperTrack)), pastPaperTrack[lang], renderDropboxCollections(lang, d, 'library'));
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
     scripts: ['assets/library.js', PDF_PREVIEW_SCRIPT], styles: ['assets/library.css', ...PDF_PREVIEW_STYLES],
@@ -632,27 +631,21 @@ function onlineWorksheetPage(lang, sheet) {
 }
 
 function dropboxLibraryPages(lang) {
-  const vi = lang === 'vi';
-  const root = dropboxLibraryDir(lang);
-  const otherRoot = dropboxLibraryDir(other(lang));
-  const rootTitle = vi ? 'Kho tệp gốc Dropbox' : 'Original Dropbox files';
-  const archiveModified = maxDay(['data/library-dropbox.json', 'data/library-dropbox-titles.json', 'data/library-dropbox-classified.json']
-    .map((file) => isoDay(gitDate(file))));
-  for (const page of dropboxPages(lang)) {
+  const roots = (locale) => ({ library: libraryDir(locale), exam: examTarget(locale, pastPaperTrack) });
+  const local = roots(lang), alternate = roots(other(lang));
+  const archiveModified = maxDay(['data/library-dropbox.json', 'data/library-dropbox-titles.json',
+    'data/library-dropbox-classified.json', 'data/library-dropbox-placements.json'].map((file) => isoDay(gitDate(file))));
+  for (const page of dropboxPages(lang, local)) {
     const d = page.dir;
-    const alt = otherRoot + d.slice(root.length);
-    const examTitle = vi ? 'Đề thi từ kho gốc' : 'Original maths exam papers';
-    const grade = /^Lớp 0?([1-9]|1[0-2])$/.exec(page.name || '');
-    const groupTitle = grade ? (vi ? `Kho tài liệu Toán lớp ${grade[1]}` : `Grade ${grade[1]} maths archive`) : page.name;
-    const title = page.root ? rootTitle : page.examRoot ? examTitle : groupTitle;
-    const pageNumber = page.page > 1 ? ` · ${vi ? 'Trang' : 'Page'} ${page.page}` : '';
-    const description = dropboxPageDescription(lang, page) + (page.page > 1 ? (vi ? ` Trang ${page.page}.` : ` Page ${page.page}.`) : '');
-    const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}">
-      <a href="/${libraryDir(lang)}/">${esc(libraryText[lang].nav)}</a>
-      ${page.root ? '' : `<a href="/${root}/">${esc(rootTitle)}</a>`}
-      ${page.exam ? `<a href="/${dropboxExamDir(lang)}/">${esc(examTitle)}</a>` : ''}
-      ${page.learningDir ? `<a href="/${page.learningDir}/">${esc(page.learningName)}</a>` : ''}</nav>
-      <header class="gradehead"><div><h1>${esc(title + pageNumber)}</h1></div></header>${renderDropboxPage(lang, page)}`;
+    const root = local[page.section];
+    const alt = alternate[page.section] + d.slice(root.length);
+    const rootTitle = page.section === 'exam' ? pastPaperTrack[lang] : libraryText[lang].nav;
+    const title = page.name;
+    const pageNumber = page.page > 1 ? (lang === 'vi' ? ' · Trang ' : ' · Page ') + page.page : '';
+    const description = dropboxPageDescription(lang, page) + pageNumber;
+    const parent = page.parentDir ? '<a href="/' + page.parentDir + '/">' + esc(page.parentName) + '</a>' : '';
+    const body = '<nav class="crumbs" aria-label="' + esc(UI[lang].breadcrumb) + '"><a href="/' + root + '/">' + esc(rootTitle) + '</a>' + parent + '</nav>' +
+      '<header class="gradehead"><div><h1>' + esc(title + pageNumber) + '</h1></div></header>' + renderDropboxPage(lang, page);
     const previewAssets = hasDropboxPreviews(page)
       ? { styles: PDF_PREVIEW_STYLES, scripts: [PDF_PREVIEW_SCRIPT] }
       : {};
@@ -742,7 +735,7 @@ function pastPapersPage(lang, g) {
     '<span aria-hidden="true">›</span><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsNav) + '</a></nav>\n' +
     '<header class="gradehead library-head"><div><h1>' + esc(title) + '</h1><p class="lead">' + esc(lead) + '</p></div>' +
     mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' +
-    renderPastPapers(lang) + (interactive.length ? '\n<div class="cards">' + interactive.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div>' : '');
+    renderDropboxCollections(lang, d, 'exam') + renderPastPapers(lang) + (interactive.length ? '\n<div class="cards">' + interactive.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div>' : '');
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(title), description: lead, body, level: 'exam', wide: true,
     scripts: ['assets/library.js', PDF_PREVIEW_SCRIPT], styles: ['assets/library.css', ...PDF_PREVIEW_STYLES],

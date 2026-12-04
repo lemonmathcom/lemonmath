@@ -3,7 +3,6 @@
 const { esc } = require('./render.js');
 const { mascot } = require('./art.js');
 const { previewButton, renderPreviewPanel } = require('./library-pdf-preview.js');
-const { dropboxLibraryDir, dropboxExamDir } = require('./library-dropbox.js');
 const onlineWorksheets = require('../data/library-online.json');
 const originalDocuments = [...onlineWorksheets, ...require('../data/library.json')];
 const webPapers = require('../data/library-web-papers.json').map((row) => ({ ...row, loai: 'de-thi' }));
@@ -242,14 +241,13 @@ function renderLibraryResults(lang, rows, count, searchLabel) {
   </div>${rows.some((row) => row.tep_pdf || row.storage) ? renderPreviewPanel(lang) : ''}`;
 }
 
-function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle) {
+function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle, folders) {
   const T = libraryText[lang];
   return `<header class="gradehead library-head"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead)}</p>
     <p class="hero-actions"><a class="btn btn-ghost" href="${esc(bankUrl)}">${esc(bankTitle)}</a>
-    <a class="btn btn-ghost" href="${esc(examUrl)}">${esc(examTitle)}</a>
-    <a class="btn btn-ghost" href="/${dropboxLibraryDir(lang)}/">${lang === 'vi' ? 'Kho tệp gốc Dropbox' : 'Original Dropbox files'}</a>
-    <a class="btn btn-ghost" href="/${dropboxExamDir(lang)}/">${lang === 'vi' ? 'Đề thi từ kho gốc' : 'Original maths exam papers'}</a></p></div>
+    <a class="btn btn-ghost" href="${esc(examUrl)}">${esc(examTitle)}</a></p></div>
     ${mascot({ cls: 'grade-mascot', mood: 'happy' })}</header>
+  ${folders}
   ${renderLibraryResults(lang, documents, T.count)}`;
 }
 

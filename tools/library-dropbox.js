@@ -3,6 +3,7 @@
 const { esc } = require('./render.js');
 const { previewButton, renderPreviewPanel } = require('./library-pdf-preview.js');
 const files = require('../data/library-dropbox.json');
+const extraPlacements = require('../data/library-dropbox-placements.json');
 const reviewedDownloads = require('../data/library-dropbox-downloads.json');
 const reviewedOrigin = 'https://kho-goc.lemonmath.com/tai-lieu/kho-dropbox-da-ra-soat-20261204/';
 const editorialTitles = require('../data/library-dropbox-titles.json');
@@ -20,28 +21,21 @@ for (const sheet of require('../data/library-online.json')) {
 
 const origin = 'https://kho-goc.lemonmath.com/tai-lieu/kho-dropbox/';
 const pageSize = 100;
-const dropboxLibraryDir = (lang) => lang === 'vi' ? 'vi/tai-lieu/kho-dropbox' : 'resources/dropbox-archive';
-const dropboxExamDir = (lang) => dropboxLibraryDir(lang) + '/de-thi';
 const url = (path) => '/' + path + '/';
-const groups = new Map();
 const paths = new Set();
 const slug = (name) => name.toLowerCase().replaceAll('đ', 'd').normalize('NFD')
   .replace(/\p{Diacritic}/gu, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-for (const [path, bytes] of files) {
+const archiveFiles = files.map(([path, bytes]) => {
   const parts = path.split('/');
-  const group = parts[0];
   const name = parts.at(-1);
   if (paths.has(path) || !Number.isSafeInteger(bytes) || bytes < 0 || parts.length < 2 ||
       parts.some((part) => !part || part === '.' || part === '..' || part.includes('\\')) ||
       !/\.(docx?|pdf|pptx?)$/i.test(name)) throw new Error('Tệp không hợp lệ trong kho Dropbox');
   paths.add(path);
-  if (!groups.has(group)) groups.set(group, []);
-  groups.get(group).push({ path, name, bytes, folder: parts.slice(1, -1).join(' / '),
-    reviewed: Object.hasOwn(reviewedTitles, path) ? reviewedTitles[path] : undefined });
-}
+  return { path, name, bytes, reviewed: reviewedTitles[path] };
+});
 
-if (new Set([...groups.keys()].map(slug)).size !== groups.size) throw new Error('Nhóm kho Dropbox bị trùng đường dẫn');
 for (const [path, entry] of Object.entries(reviewedTitles)) {
   if (!paths.has(path) || !entry.title || !entry.description ||
       (entry.examCollection && !/^(?:lop-(?:[1-9]|1[0-2])|tuyen-sinh-(?:6|10)|tot-nghiep-thpt|kiem-tra-hoc-ki|de-luyen)$/.test(entry.examCollection)) ||
@@ -50,60 +44,76 @@ for (const [path, entry] of Object.entries(reviewedTitles)) {
   }
 }
 
-const examFiles = new Map();
-const examCollections = [
-  { id: 'tuyen-sinh-10', vi: 'Đề và bộ đề tuyển sinh lớp 10', en: 'Grade 10 entrance papers', items: [],
-    pattern: /\b(?:tuyen-sinh-(?:vao-)?(?:lop-)?10|vao-(?:lop-)?10)\b/ },
-  { id: 'tuyen-sinh-6', vi: 'Đề tuyển sinh lớp 6 môn Toán', en: 'Grade 6 maths entrance papers', items: [] },
-  { id: 'tot-nghiep-thpt', vi: 'Đề và bộ đề tốt nghiệp THPT', en: 'High school graduation papers', items: [],
-    pattern: /\b(?:tot-nghiep-thpt|thpt-quoc-gia|thpt-qg|thi-thu-tn)\b/ },
-  { id: 'kiem-tra-hoc-ki', vi: 'Đề kiểm tra giữa kỳ và cuối kỳ môn Toán', en: 'Midterm and end-of-term maths papers', items: [], byGrade: true },
-  { id: 'de-luyen', vi: 'Đề luyện và đề khảo sát môn Toán', en: 'Maths practice and assessment papers', items: [], byGrade: true }
+const collections = [
+  { id: 'tuyen-sinh-10', section: 'exam', vi: 'Đề tuyển sinh lớp 10', en: 'Grade 10 entrance papers' },
+  { id: 'tuyen-sinh-6', section: 'exam', vi: 'Đề tuyển sinh lớp 6', en: 'Grade 6 entrance papers' },
+  { id: 'tot-nghiep-thpt', section: 'exam', vi: 'Đề tốt nghiệp THPT', en: 'High school graduation papers' },
+  { id: 'kiem-tra-hoc-ki', section: 'exam', vi: 'Đề kiểm tra giữa kỳ và cuối kỳ', en: 'Midterm and end-of-term papers', byGrade: true },
+  { id: 'hoc-sinh-gioi', section: 'exam', vi: 'Đề học sinh giỏi', en: 'Maths competition papers', byGrade: true },
+  { id: 'de-luyen', section: 'exam', vi: 'Đề luyện và đề khảo sát', en: 'Practice and assessment papers', byGrade: true },
+  { id: 'tuyen-sinh-khac', section: 'exam', vi: 'Đề tuyển sinh khác', en: 'Other entrance papers' },
+  { id: 'chuyen-de', section: 'library', vi: 'Chuyên đề và đề cương Toán', en: 'Maths topics and revision guides', byGrade: true },
+  { id: 'phieu-bai-tap', section: 'library', vi: 'Phiếu bài tập Toán', en: 'Maths worksheets', byGrade: true },
+  { id: 'giao-an-bai-giang', section: 'library', vi: 'Giáo án và bài giảng', en: 'Lesson plans and teaching materials', byGrade: true },
+  { id: 'sach-tham-khao', section: 'library', vi: 'Sách giáo khoa và sách tham khảo', en: 'Textbooks and reference books', byGrade: true },
+  { id: 'tai-lieu-khac', section: 'library', vi: 'Tài liệu khác', en: 'Other resources', byGrade: true }
 ];
-const learningCollections = [
-  { id: 'chuyen-de', category: 'kho-tai-lieu', vi: 'Chuyên đề và đề cương môn Toán', en: 'Maths topics and revision guides', grades: new Map() },
-  { id: 'phieu-bai-tap', category: 'kho-phieu', vi: 'Phiếu bài tập Toán theo lớp', en: 'Maths worksheets by grade', grades: new Map() }
-];
-for (const list of groups.values()) {
-  for (const file of list) {
-    const learning = learningCollections.find((entry) => entry.category === file.reviewed?.category);
-    if (learning) {
-      const grade = file.reviewed.grade || 0;
-      if (!learning.grades.has(grade)) learning.grades.set(grade, []);
-      learning.grades.get(grade).push(file);
-    }
-    const reviewedCollection = file.reviewed?.examCollection;
-    const hsg = reviewedCollection ? /^lop-([1-9]|1[0-2])$/.exec(reviewedCollection)
-      : /^\s*G\d+-HSG(10|11|12)-\d{2}-\d{2}-/i.exec(file.name);
-    if (!hsg) {
-      const title = slug(file.name);
-      if (!reviewedCollection && (!/(?:^|-)(?:bo-de|de-thi|de-tham-khao|de-minh-hoa|de-on-thi|de-vao|thi-thu)(?:-|$)/.test(title)
-        || /(?:^|-)(?:lich-su|ngu-van|tieng-anh|ma-tran|chuyen-de)(?:-|$)/.test(title))) continue;
-      const collection = examCollections.find((entry) => reviewedCollection
-        ? entry.id === reviewedCollection : entry.pattern?.test(title));
-      if (collection) collection.items.push(file);
-      continue;
-    }
-    const grade = Number(hsg[1]);
-    if (!examFiles.has(grade)) examFiles.set(grade, []);
-    examFiles.get(grade).push(file);
+const collectionById = new Map(collections.map((collection) => [collection.id, collection]));
+const folders = new Map(collections.map(({ id }) => [id, new Map()]));
+
+function placementFor(file) {
+  const title = slug(file.name.replace(/\.[^.]+$/, ''));
+  const titleGrade = /(?:^|-)(?:lop|toan|hsg|k)-?(0?[1-9]|1[0-2])(?:-|$)/.exec(title)?.[1];
+  const sourceGrade = /^Lớp (\d{2})\//.exec(file.path)?.[1];
+  const grade = file.reviewed?.grade ?? Number(titleGrade || sourceGrade || 0);
+  const reviewedExam = file.reviewed?.examCollection;
+  if (reviewedExam?.startsWith('lop-')) return ['hoc-sinh-gioi', Number(reviewedExam.slice(4))];
+  if (reviewedExam) return [reviewedExam, grade];
+  if (file.reviewed?.category === 'kho-phieu') return ['phieu-bai-tap', grade];
+  if (file.reviewed?.category === 'kho-tai-lieu') return ['chuyen-de', grade];
+
+  const extra = extraPlacements[file.path];
+  if (extra) return [extra[0], extra[1] ?? grade];
+  if (/(?:^|-)(?:sgk|sach-giao-khoa|sach-tham-khao|ebook)(?:-|$)/.test(title)) return ['sach-tham-khao', grade];
+  if (/(?:^|-)(?:giao-an|bai-giang|ke-hoach-day-hoc|khbd|khdh|phan-phoi-chuong-trinh|ppct)(?:-|$)/.test(title) || /\.pptx?$/i.test(file.name)) {
+    return ['giao-an-bai-giang', grade];
   }
+  if (/(?:^|-)(?:de-cuong|chuyen-de|ly-thuyet|ma-tran)(?:-|$)/.test(title)) return ['chuyen-de', grade];
+  if (/(?:^|-)(?:ngu-van|lich-su|tieng-anh|vat-ly|hoa-hoc)(?:-|$)/.test(title)) return ['tai-lieu-khac', grade];
+  if (/(?:^|-)(?:hsg(?:-?(?:[1-9]|1[0-2]))?|hoc-sinh-gioi|olympic)(?:-|$)/.test(title)) return ['hoc-sinh-gioi', grade];
+  if (/(?:^|-)(?:tuyen-sinh-(?:vao-)?(?:lop-)?10|vao-(?:lop-)?10)(?:-|$)/.test(title)) return ['tuyen-sinh-10', grade];
+  if (/(?:^|-)(?:tuyen-sinh-(?:vao-)?(?:lop-)?6|vao-(?:lop-)?6)(?:-|$)/.test(title)) return ['tuyen-sinh-6', grade];
+  if (/(?:^|-)(?:tot-nghiep-thpt|thpt-quoc-gia|thpt-qg|thi-thu-tn)(?:-|$)/.test(title)) return ['tot-nghiep-thpt', grade];
+  if (/(?:^|-)(?:de-thi|bo-de|thi-thu|tuyen-sinh)(?:-|$)/.test(title) && /(?:^|-)(?:dai-hoc|cao-dang)(?:-|$)/.test(title)) {
+    return ['tuyen-sinh-khac', grade];
+  }
+  if (/(?:^|-)(?:kiem-tra|ktgk[12]?|ktck[12]?|de-thi|bo-de|de-toan)(?:-|$)/.test(title) && /(?:^|-)(?:hoc-ky|hoc-ki|hk[12]|giua-ky|giua-ki|cuoi-ky|cuoi-ki)(?:-|$)/.test(title)) {
+    return ['kiem-tra-hoc-ki', grade];
+  }
+  if (/(?:^|-)(?:de-thi|bo-de|de-kiem-tra|kiem-tra|ktgk[12]?|ktck[12]?|de-luyen|de-khao-sat|de-on-thi|de-tham-khao|de-minh-hoa|thi-thu)(?:-|$)/.test(title)) {
+    return ['de-luyen', grade];
+  }
+  if (/(?:^|-)(?:bai-tap|phieu|trac-nghiem|cau-hoi)(?:-|$)/.test(title)) return ['phieu-bai-tap', grade];
+  return ['tai-lieu-khac', grade];
 }
 
-function learningTitle(lang, collection, grade) {
-  if (!grade) return lang === 'vi' ? 'Toán dùng chung nhiều lớp' : 'Maths for multiple grades';
-  if (lang === 'en') return collection.id === 'phieu-bai-tap' ? `Grade ${grade} maths worksheets` : `Grade ${grade} maths revision guides`;
-  return collection.id === 'phieu-bai-tap' ? `Bài tập Toán lớp ${grade} theo chủ đề` : `Chuyên đề và đề cương Toán lớp ${grade}`;
+for (const file of archiveFiles) {
+  const [id, grade] = placementFor(file);
+  const collection = collectionById.get(id);
+  if (!collection || !Number.isInteger(grade) || grade < 0 || grade > 12) throw new Error('Thư mục tệp không hợp lệ: ' + file.path);
+  const levels = folders.get(id);
+  const key = collection.byGrade ? grade : 0;
+  if (!levels.has(key)) levels.set(key, []);
+  levels.get(key).push(file);
 }
 
-const learningGradeDir = (root, collection, grade) => `${root}/${collection.id}/${grade ? 'lop-' + grade : 'dung-chung'}`;
-const byTitle = (a, b) => a.reviewed.title.localeCompare(b.reviewed.title, 'vi', { numeric: true });
+const fileTitle = (file) => file.reviewed?.title || file.name;
+const byTitle = (a, b) => fileTitle(a).localeCompare(fileTitle(b), 'vi', { numeric: true });
+const gradeDir = (grade) => grade ? 'lop-' + grade : 'dung-chung';
 
-function examGradeTitle(lang, collection, grade) {
-  if (collection.id === 'kiem-tra-hoc-ki') {
-    return lang === 'vi' ? `Đề kiểm tra giữa kỳ, cuối kỳ Toán lớp ${grade}` : `Grade ${grade} midterm and end-of-term maths papers`;
-  }
-  return lang === 'vi' ? `Đề luyện và đề khảo sát Toán lớp ${grade}` : `Grade ${grade} maths practice and assessment papers`;
+function gradeName(lang, grade) {
+  if (!grade) return lang === 'vi' ? 'Dùng chung' : 'Multiple grades';
+  return (lang === 'vi' ? 'Lớp ' : 'Grade ') + grade;
 }
 
 function dropboxSourceUrl(path) {
@@ -134,91 +144,53 @@ function appendFilePages(pages, dir, info, items) {
   }
 }
 
-function dropboxPages(lang) {
-  const root = dropboxLibraryDir(lang);
-  const examRoot = dropboxExamDir(lang);
-  const pages = [{ dir: root, root: true }, { dir: examRoot, examRoot: true }];
-  for (const [name, items] of groups) {
-    appendFilePages(pages, root + '/' + slug(name), { name }, items);
-  }
-  for (const [grade, items] of [...examFiles].sort(([a], [b]) => a - b)) {
-    const name = lang === 'vi' ? 'Đề học sinh giỏi Toán ' + grade : 'Grade ' + grade + ' maths competition papers';
-    appendFilePages(pages, examRoot + '/lop-' + grade, { name, exam: true }, items);
-  }
-  for (const collection of examCollections) {
-    const dir = examRoot + '/' + collection.id;
+function dropboxPages(lang, roots) {
+  const pages = [];
+  for (const collection of collections) {
+    const levels = folders.get(collection.id);
+    if (!levels.size) continue;
+    const dir = roots[collection.section] + '/' + collection.id;
+    const info = { name: collection[lang], section: collection.section };
     if (!collection.byGrade) {
-      appendFilePages(pages, dir, { name: collection[lang], exam: true }, collection.items);
-    } else if (collection.items.length) {
-      const grades = [...new Set(collection.items.map((item) => item.reviewed.grade))].sort((a, b) => a - b);
-      const children = grades.map((grade) => ({
-        dir: dir + '/lop-' + grade, name: examGradeTitle(lang, collection, grade),
-        files: collection.items.filter((item) => item.reviewed.grade === grade).sort(byTitle)
-      }));
-      pages.push({ dir, name: collection[lang], exam: true, examChildren: children });
-      for (const child of children) {
-        appendFilePages(pages, child.dir, { name: child.name, exam: true, learningDir: dir, learningName: collection[lang] }, child.files);
-      }
+      appendFilePages(pages, dir, info, [...levels.get(0)].sort(byTitle));
+      continue;
     }
-  }
-  for (const collection of learningCollections.filter((entry) => entry.grades.size)) {
-    const dir = root + '/' + collection.id;
-    pages.push({ dir, name: collection[lang], learningRoot: collection });
-    for (const [grade, items] of [...collection.grades].sort(([a], [b]) => a - b)) {
-      appendFilePages(pages, learningGradeDir(root, collection, grade), {
-        name: learningTitle(lang, collection, grade), learningDir: dir, learningName: collection[lang]
-      }, [...items].sort(byTitle));
+    const children = [...levels].sort(([a], [b]) => (a || 13) - (b || 13)).map(([grade, files]) => ({
+      dir: dir + '/' + gradeDir(grade), name: gradeName(lang, grade), files
+    }));
+    pages.push({ ...info, dir, children });
+    for (const child of children) {
+      appendFilePages(pages, child.dir, { ...info, name: info.name + ' · ' + child.name,
+        parentDir: dir, parentName: info.name }, [...child.files].sort(byTitle));
     }
   }
   return pages;
 }
 
 function dropboxPageDescription(lang, page) {
-  if (lang === 'en') {
-    if (page.exam || page.examRoot) return 'Find original Vietnamese maths exams, practice papers and available solutions.';
-    if (page.learningDir || page.learningRoot) return `${page.name} from the Lemonmath archive, with topic-based downloads.`;
-    return 'Browse original maths files by source folder, with exam papers and worksheets organised for study.';
-  }
-  if (page.exam) return `${page.name}. Tìm đề theo năm học và đơn vị ra đề, xem phần đáp án hoặc lời giải khi có.`;
-  if (page.examRoot) return 'Tìm đề kiểm tra Toán theo học kỳ, đề thi vào lớp 10, đề tốt nghiệp THPT và đề học sinh giỏi từ kho gốc.';
-  if (page.learningDir || page.learningRoot) return `${page.name}. Tìm tài liệu theo lớp, chủ đề và phần đáp án hoặc lời giải đã xác minh.`;
-  if (page.root) return 'Tìm đề thi Toán, đề cương ôn tập, chuyên đề và phiếu bài tập theo lớp trong Kho tệp gốc Dropbox của Lemonmath.';
-  return `Tải tài liệu từ thư mục ${page.name} trong Kho tệp gốc Dropbox của Lemonmath.`;
+  if (lang === 'en') return page.name + '. Browse Vietnamese maths downloads.';
+  return page.name + '. Tìm và tải tệp trên Lemonmath.';
 }
 
 const groupPage = (dir, page) => page === 1 ? dir : dir + '/trang-' + page;
 
+function renderDropboxCollections(lang, root, section) {
+  const format = new Intl.NumberFormat(lang === 'vi' ? 'vi-VN' : 'en-US');
+  const items = collections.filter(({ id, section: area }) => area === section && folders.get(id).size);
+  return '<section class="prose"><h2>' + (lang === 'vi' ? 'Duyệt theo thư mục' : 'Browse by category') + '</h2><ul>' +
+    items.map(({ id, [lang]: label }) => {
+      const count = [...folders.get(id).values()].reduce((total, level) => total + level.length, 0);
+      return '<li><a href="' + url(root + '/' + id) + '">' + esc(label) + '</a> (' + format.format(count) + ')</li>';
+    }).join('') + '</ul></section>';
+}
+
 function renderDropboxPage(lang, page) {
   const vi = lang === 'vi';
-  const root = dropboxLibraryDir(lang);
-  const examRoot = dropboxExamDir(lang);
   const format = new Intl.NumberFormat(vi ? 'vi-VN' : 'en-US');
-  if (page.root) {
-    return `<div class="prose"><p>${format.format(files.length)} ${vi ? 'tệp gốc theo thư mục nguồn.' : 'original files by source folder.'}</p>
-      <ul><li><a href="${url(examRoot)}">${vi ? 'Đề thi Toán từ kho gốc' : 'Maths exam papers from the archive'}</a></li>
-      ${learningCollections.filter((entry) => entry.grades.size).map((entry) =>
-        `<li><a href="${url(root + '/' + entry.id)}">${esc(entry[lang])}</a></li>`).join('')}</ul>
-      <ul>${[...groups].map(([name, list]) => `<li><a href="${url(root + '/' + slug(name))}" lang="vi">${esc(name)}</a>
-        <span> (${format.format(list.length)})</span></li>`).join('')}</ul></div>`;
-  }
-  if (page.learningRoot) {
-    const collection = page.learningRoot;
-    return `<div class="prose"><ul>${[...collection.grades].sort(([a], [b]) => a - b).map(([grade, items]) =>
-      `<li><a href="${url(learningGradeDir(root, collection, grade))}">${esc(learningTitle(lang, collection, grade))}</a>
-      (${format.format(items.length)})</li>`).join('')}</ul></div>`;
-  }
-  if (page.examChildren) {
-    return `<div class="prose"><ul>${page.examChildren.map((entry) =>
-      `<li><a href="${url(entry.dir)}">${esc(entry.name)}</a> (${format.format(entry.files.length)})</li>`).join('')}</ul></div>`;
-  }
-  if (page.examRoot) {
-    const total = [...examFiles.values(), ...examCollections.map((collection) => collection.items)]
-      .reduce((sum, list) => sum + list.length, 0);
-    return `<div class="prose"><p>${format.format(total)} ${vi ? 'tệp đề và hướng dẫn giải từ kho gốc.' : 'original papers and solution files.'}</p>
-      <ul>${[...examFiles].sort(([a], [b]) => a - b).map(([grade, list]) =>
-        `<li><a href="${url(examRoot + '/lop-' + grade)}">${vi ? 'Lớp' : 'Grade'} ${grade}</a> (${format.format(list.length)})</li>`).join('')}</ul>
-      <ul>${examCollections.filter((collection) => collection.items.length).map((collection) =>
-        `<li><a href="${url(examRoot + '/' + collection.id)}">${esc(collection[lang])}</a> (${format.format(collection.items.length)})</li>`).join('')}</ul></div>`;
+  if (page.children) {
+    return '<div class="prose"><ul>' + page.children.map((entry) =>
+      '<li><a href="' + url(entry.dir) + '">' + esc(entry.name) + '</a> (' + format.format(entry.files.length) + ')</li>'
+    ).join('') + '</ul></div>';
   }
   const navigation = page.count > 1
     ? `<nav aria-label="${vi ? 'Các trang trong thư mục' : 'Pages in this folder'}"><ul>
@@ -236,8 +208,7 @@ function renderDropboxPage(lang, page) {
         return ' <a href="/' + (vi ? 'vi/tai-lieu/' : 'resources/') + sheet.slug + '/">' + esc(label) + '</a>';
       }).join('');
       const size = new Intl.NumberFormat(vi ? 'vi-VN' : 'en-US', { maximumFractionDigits: 1 }).format((reviewedDownloads[file.path]?.bytes ?? file.bytes) / 1024);
-      const folder = file.folder ? ` <small lang="vi">${esc(file.folder)}</small>` : '';
-      const title = file.reviewed?.title || file.name;
+      const title = fileTitle(file);
       const description = file.reviewed ? ` <span lang="vi">${esc(file.reviewed.description)}</span>` : '';
       const companionPath = file.reviewed?.companion;
       const companion = companionPath
@@ -246,8 +217,8 @@ function renderDropboxPage(lang, page) {
       const preview = previewFor(file);
       const pdf = preview ? ` data-dropbox-preview="${esc(preview)}"` : '';
       const button = preview ? ' ' + previewButton(lang) : '';
-      return `<li${pdf}><a href="${esc(download)}" lang="vi">${esc(title)}</a>${button} <span>(${size} KB)</span>${folder}${online}${description}${companion}</li>`;
+      return `<li${pdf}><a href="${esc(download)}" lang="vi">${esc(title)}</a>${button} <span>(${size} KB)</span>${online}${description}${companion}</li>`;
     }).join('')}</ul>${navigation}</div>${hasDropboxPreviews(page) ? renderPreviewPanel(lang) : ''}`;
 }
 
-module.exports = { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, dropboxSourceUrl, hasDropboxPreviews, renderDropboxPage };
+module.exports = { dropboxPages, dropboxPageDescription, dropboxSourceUrl, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage };
