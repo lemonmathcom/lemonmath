@@ -53,6 +53,9 @@ def print_footer_layout(br):
     page = br.new_page()
     page.goto(SITE + '/vi/tai-lieu/de-hsg-toan-10-trieu-son-4/')
     toggle = page.locator('.print-lesson + .lm-doc-footer-toggle input')
+    check(page.locator('.lm-doc-print-footer .lm-doc-footer-note').text_content() ==
+          'Nguồn: Đề HSG Toán 10, Triệu Sơn 4, Thanh Hóa, năm học 2024–2025',
+          'source paper: the footer credit ends at the school year')
     checked = os.path.join(SHOTS, 'trieu-son-4-co-chan-trang.pdf')
     unchecked = os.path.join(SHOTS, 'trieu-son-4-bo-chan-trang.pdf')
     for enabled, path in ((True, checked), (False, unchecked)):

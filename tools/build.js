@@ -617,7 +617,7 @@ function onlineWorksheetPage(lang, sheet) {
     <header class="gradehead"><div><h1 class="paper-title" lang="vi">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
     ${pageActions(lang, d)}${renderOnlineWorksheet(sheet)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high',
-    documentCredit: sheet.nguon }),
+    documentCredit: sheet.nguon_chan_trang || (sheet.nguon ? sheet.tieu_de : '') }),
     isoDay(gitDate('data/library-online.json')));
 }
 

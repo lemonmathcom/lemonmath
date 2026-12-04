@@ -5,6 +5,14 @@ const test = require('node:test');
 const sheets = require('../../data/library-online.json');
 const { renderOnlineWorksheet } = require('../question-bank.js');
 
+test('footer credits use the exam year or book title without editorial notes', () => {
+  const triSon = sheets.find(({ slug }) => slug === 'de-hsg-toan-10-trieu-son-4');
+  const workbook = sheets.find(({ slug }) => slug === 'toan-9-phieu-can-bac-ba');
+  assert.equal(triSon.nguon_chan_trang, 'Đề HSG Toán 10, Triệu Sơn 4, Thanh Hóa, năm học 2024–2025');
+  assert.equal(workbook.nguon_chan_trang, 'Bài tập trắc nghiệm Toán 9, tập 1');
+  assert.match(renderOnlineWorksheet(triSon), /Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân/);
+});
+
 test('an online worksheet renders padded inline math in questions and solutions', () => {
   const sheet = sheets.find(({ slug }) => slug === 'de-hsg-toan-11-gia-lam-long-bien');
   const html = renderOnlineWorksheet(sheet).replace(/<annotation\b[\s\S]*?<\/annotation>/g, '');

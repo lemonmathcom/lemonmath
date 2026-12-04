@@ -6,6 +6,7 @@
     "slug": "luyen-dao-ham-va-toa-do-12",
     "tieu_de": "Đường tiệm cận, đạo hàm và tọa độ không gian",
     "nguon": "Đề học sinh giỏi Toán 12 năm học 2024–2025 của THPT Xuân Hòa, Vĩnh Phúc (G103). Tham khảo các dạng lập điều kiện tiệm cận, xét hàm phân thức, so sánh vectơ và tính khoảng cách.",
+    "nguon_chan_trang": "THPT Xuân Hòa, Vĩnh Phúc, năm học 2024–2025",
     "questions": [
       {
         "type": "mc",
@@ -77,6 +78,7 @@
     "slug": "de-hsg-toan-10-trieu-son-4",
     "tieu_de": "Tuyển chọn đề HSG Toán 10 · Triệu Sơn 4",
     "nguon": "Đề HSG Toán 10, Triệu Sơn 4, Thanh Hóa, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "nguon_chan_trang": "Đề HSG Toán 10, Triệu Sơn 4, Thanh Hóa, năm học 2024–2025",
     "sourcePath": "Lớp 10/  G13-HSG10-24-25-TRIỆU SƠN 4, THANH HÓA_HDG_20-TN,6-DS,6-TLN,.docx",
     "questions": [
       {
@@ -202,6 +204,7 @@
     "slug": "de-hsg-toan-10-lien-cum-ha-noi",
     "tieu_de": "Tuyển chọn đề HSG Toán 10 · Liên cụm THPT Hà Nội",
     "nguon": "Đề HSG Toán 10, Liên cụm THPT Hà Nội, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "nguon_chan_trang": "Liên cụm THPT Hà Nội, năm học 2024–2025",
     "sourcePath": "Lớp 10/  G07-HSG10-24-25-LIÊN CỤM THPT, HÀ NỘI_HDG_10-TLN,3-TL,.docx",
     "questions": [
       {
@@ -278,6 +281,7 @@
     "slug": "de-hsg-toan-11-le-hong-phong-nam-dinh",
     "tieu_de": "Tuyển chọn đề HSG Toán 11 · Chuyên Lê Hồng Phong",
     "nguon": "Đề HSG Toán 11, Chuyên Lê Hồng Phong, Nam Định, khối xã hội, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "nguon_chan_trang": "THPT Chuyên Lê Hồng Phong, Nam Định, năm học 2024–2025",
     "sourcePath": "Lớp 11/  G38-HSG11-24-25-CHUYÊN LÊ HỒNG PHONG NAM ĐỊNH, KHỐI XÃ HỘI_HDG_12-TN,4-DS,6-TLN,.docx",
     "questions": [
       {
@@ -364,6 +368,7 @@
     "slug": "de-hsg-toan-11-cum-viet-yen",
     "tieu_de": "Tuyển chọn đề HSG Toán 11 · Cụm Việt Yên",
     "nguon": "Đề HSG Toán 11, Cụm Việt Yên, Bắc Giang, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "nguon_chan_trang": "Cụm Việt Yên, Bắc Giang, năm học 2024–2025",
     "sourcePath": "Lớp 11/  G39-HSG11-24-25-CỤM VIỆT YÊN, BẮC GIANG_HDG_20-TN,4-DS,6-TLN,5-TL,.docx",
     "questions": [
       {
@@ -473,6 +478,7 @@
     "slug": "de-hsg-toan-12-cam-xuyen",
     "tieu_de": "Tuyển chọn đề HSG Toán 12 · Cẩm Xuyên",
     "nguon": "Đề HSG Toán 12, Cẩm Xuyên, Hà Tĩnh, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "nguon_chan_trang": "Cẩm Xuyên, Hà Tĩnh, năm học 2024–2025",
     "sourcePath": "Lớp 12/  G52-HSG12-24-25-CẨM XUYÊN, HÀ TĨNH_HDG_18-TN,4-DS,6-TLN,6-TL,.docx",
     "questions": [
       {
@@ -644,6 +650,7 @@
     "slug": "cap-so-cong-bai-toan-thuc-te",
     "tieu_de": "Cấp số cộng trong bài toán thực tế",
     "nguon": "Tài liệu Bài toán thực tế cấp số cộng và cấp số nhân",
+    "nguon_chan_trang": "Bài toán thực tế cấp số cộng và cấp số nhân",
     "sourcePath": "Dùng chung/BÀI TOÁN THỰC TẾ CẤP SỐ CỘNG - CẤP SỐ NHÂN.docx",
     "questions": [
       {
@@ -681,6 +688,7 @@
     "slug": "de-hsg-toan-11-gia-lam-long-bien",
     "tieu_de": "Tuyển chọn đề HSG Toán 11 · Gia Lâm và Long Biên",
     "nguon": "Đề HSG Toán 11, cụm trường Gia Lâm và Long Biên, Hà Nội, năm học 2023–2024 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "nguon_chan_trang": "Cụm trường Gia Lâm và Long Biên, Hà Nội, năm học 2023–2024",
     "sourcePath": "Lớp 11/  G18-HSG11-23-24-CỤM TRƯỜNG GIA LÂM, LONG BIÊN, HÀ NỘI_HDG_7-TL,.docx",
     "questions": [
       {
@@ -731,6 +739,7 @@
     "slug": "de-hsg-toan-11-bo-ha",
     "tieu_de": "Tuyển chọn đề HSG Toán 11 · Bố Hạ",
     "nguon": "Đề HSG Toán 11, Bố Hạ, Bắc Giang, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "nguon_chan_trang": "Bố Hạ, Bắc Giang, năm học 2024–2025",
     "sourcePath": "Lớp 11/  G37-HSG11-24-25-BỐ HẠ, BẮC GIANG_HDG_20-TN,4-DS,6-TLN,3-TL,.docx",
     "questions": [
       {
@@ -917,6 +926,7 @@
     "slug": "de-hsg-toan-12-cum-8-thpt-thanh-hoa",
     "tieu_de": "Tuyển chọn đề HSG Toán 12 · Cụm 8 trường THPT Thanh Hóa",
     "nguon": "Đề HSG Toán 12, Cụm 8 trường THPT Thanh Hóa, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "nguon_chan_trang": "Cụm 8 trường THPT Thanh Hóa, năm học 2024–2025",
     "sourcePath": "Lớp 12/  G53-HSG12-24-25-CỤM 8 TRƯỜNG THPT THANH HÓA_HDG_20-TN,6-DS,6-TLN,.docx",
     "questions": [
       {
@@ -1021,6 +1031,7 @@
     "slug": "de-hsg-toan-12-thieu-hoa",
     "tieu_de": "Tuyển chọn đề HSG Toán 12 · Thiệu Hóa",
     "nguon": "Đề HSG Toán 12, Thiệu Hóa, Thanh Hóa, năm học 2024–2025 · Hướng dẫn giải trong tệp ghi tên Phạm Thành Luân",
+    "nguon_chan_trang": "Thiệu Hóa, Thanh Hóa, năm học 2024–2025",
     "sourcePath": "Lớp 12/  G75-HSG12-24-25-THIỆU HÓA, THANH HÓA_HDG_20-TN,6-DS,6-TLN,.docx",
     "questions": [
       {
@@ -1117,6 +1128,7 @@
     "slug": "thi-thu-tot-nghiep-toan-2026-can-tho-0116",
     "tieu_de": "Đề thi thử tốt nghiệp THPT Toán 2026 · Cần Thơ · Mã 0116",
     "nguon": "Sở GD&ĐT thành phố Cần Thơ, kỳ thi thử nghiệm tốt nghiệp THPT năm 2026. Đối chiếu đề ở trang 1–4 và cột 0116 của bảng đáp án ở trang cuối tệp.",
+    "nguon_chan_trang": "Sở GD&ĐT Cần Thơ, năm 2026",
     "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-nam-2026-mon-toan-so-gddt-can-tho.pdf",
     "questions": [
       {
@@ -1507,6 +1519,7 @@
     "slug": "toan-9-the-tich-hinh-tru-hinh-non-mat-cau",
     "tieu_de": "Toán 9 · Hình cầu, hình trụ và hình nón trong thực tế",
     "nguon": "Tài liệu tổng hợp Bài toán thực tế. Trang 1 tóm tắt công thức. Bản số hóa dùng các bài trên trang 2–10. Bài 25 tính lại bán kính đáy với cùng dữ kiện hình trụ đã có trong lời giải Bài 13.",
+    "nguon_chan_trang": "Tài liệu tổng hợp Bài toán thực tế",
     "sourcePath": "Dùng chung/BÀI TOÁN THỰC TẾ.pdf",
     "questions": [
       {
@@ -1857,6 +1870,7 @@
     "slug": "thi-thu-tot-nghiep-toan-2026-an-giang-0102",
     "tieu_de": "Tuyển chọn đề thi thử tốt nghiệp THPT Toán 2026 · An Giang · Mã 0102",
     "nguon": "Sở GD&ĐT tỉnh An Giang, kỳ thi thử tốt nghiệp THPT năm 2026. Công thức và hình được soát theo bốn trang đề, đáp án theo cột 102. Bản tuyển chọn lược câu I.4 đã có trong ngân hàng.",
+    "nguon_chan_trang": "Sở GD&ĐT An Giang, năm 2026",
     "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-nam-2026-mon-toan-so-gddt-an-giang.pdf",
     "questions": [
       {
@@ -2229,6 +2243,7 @@
     "slug": "thi-thu-tot-nghiep-toan-2026-gia-lai-0101",
     "tieu_de": "Đề thi thử tốt nghiệp THPT Toán 2026 · Gia Lai · Mã 0101",
     "nguon": "Sở GD&ĐT tỉnh Gia Lai, kỳ thi thử trước kỳ thi tốt nghiệp THPT 2026. Số thứ tự lấy theo đề gốc và đáp án đối chiếu với cột 0101.",
+    "nguon_chan_trang": "Sở GD&ĐT Gia Lai, năm 2026",
     "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-nam-2026-mon-toan-so-gddt-gia-lai.pdf",
     "questions": [
       {
@@ -2619,6 +2634,7 @@
     "slug": "thi-thu-tot-nghiep-toan-2026-hue-1001",
     "tieu_de": "Tuyển chọn đề thi thử tốt nghiệp THPT Toán 2026 · Huế · Mã 1001",
     "nguon": "Sở GD&ĐT thành phố Huế, kỳ thi thử tốt nghiệp THPT năm học 2025–2026. Câu I.10 đã có trong ngân hàng. Câu II.2(c) được chấm theo luật rút bi ghi trong đề và có ghi chú về sai lệch với bảng đáp án.",
+    "nguon_chan_trang": "Sở GD&ĐT Huế, năm học 2025–2026",
     "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-nam-2026-mon-toan-so-gddt-hue.pdf",
     "questions": [
       {
@@ -2991,6 +3007,7 @@
     "slug": "thi-thu-tot-nghiep-toan-2026-bac-ninh-lan-2-0102",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT Toán 2026 · Bắc Ninh lần 2 · Mã 0102",
     "nguon": "Sở GD&ĐT Bắc Ninh, đề thi thử tốt nghiệp THPT năm 2026. Công thức và hình được đối chiếu với bốn trang đề. Đáp án được kiểm tra theo hàng 0102.",
+    "nguon_chan_trang": "Sở GD&ĐT Bắc Ninh, năm 2026",
     "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-2026-mon-toan-lan-2-so-gddt-bac-ninh.pdf",
     "questions": [
       {
@@ -3381,6 +3398,7 @@
     "slug": "thi-thu-tot-nghiep-toan-2026-my-dinh-0107",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT Toán 2026 · Mỹ Đình · Mã 0107",
     "nguon": "Trường THPT Mỹ Đình, đề thi thử tốt nghiệp THPT năm học 2025–2026. Hình và công thức đối chiếu với bốn trang PDF. Đáp án đối chiếu theo hàng 0107.",
+    "nguon_chan_trang": "THPT Mỹ Đình, năm học 2025–2026",
     "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-2026-mon-toan-truong-thpt-my-dinh-ha-noi.pdf",
     "questions": [
       {
@@ -3770,6 +3788,7 @@
     "slug": "tu-luan-cuoi-hoc-ky-2-toan-7-canh-dieu",
     "tieu_de": "Tự luận cuối học kỳ II Toán 7 · Cánh Diều",
     "nguon": "Trích phần tự luận cuối tài liệu Tuyển tập 08 đề kiểm tra cuối học kì 2 Toán 7 Cánh Diều có đáp án, trang PDF 76–79. Lời giải Câu 14 và vị trí điểm H ở Câu 16 đã được đối chiếu và hiệu chỉnh.",
+    "nguon_chan_trang": "Tuyển tập 8 đề cuối học kỳ II Toán 7 Cánh Diều",
     "sourcePath": "Lớp 07/tuyen-tap-08-de-kiem-tra-cuoi-hoc-ki-2-toan-7-canh-dieu-co-dap-an.pdf",
     "questions": [
       {
@@ -3849,6 +3868,7 @@
     "slug": "thi-thu-tot-nghiep-toan-2026-nghe-an-lan-1-0121",
     "tieu_de": "Tuyển chọn đề thi thử tốt nghiệp THPT Toán 2026 · Liên trường Nghệ An lần 1 · Mã 0121",
     "nguon": "Liên trường THPT Nghệ An, thi thử tốt nghiệp THPT lần 1 năm học 2025–2026. Đã đối chiếu bảng đáp án hàng 0121. Hai câu I.8 và I.11 đã có trong ngân hàng.",
+    "nguon_chan_trang": "Liên trường THPT Nghệ An, năm học 2025–2026",
     "sourcePath": "Lớp 12/de-thi-thu-tn-thpt-2026-mon-toan-lan-1-lien-truong-thpt-nghe-an.pdf",
     "questions": [
       {
@@ -4203,6 +4223,7 @@
     "slug": "thi-thu-tot-nghiep-toan-2020-cao-bang-001",
     "tieu_de": "Tuyển chọn đề thi thử tốt nghiệp THPT Toán 2020 · Cao Bằng · Mã 001",
     "nguon": "Sở GD&ĐT Cao Bằng, mã đề 001. Các câu được đối chiếu với bảng đáp án trang PDF 7–8. Câu 39 và 46 được biên tập sang trả lời ngắn và đúng sai.",
+    "nguon_chan_trang": "Sở GD&ĐT Cao Bằng, năm 2020",
     "sourcePath": "THPT/18. SỞ CAO BẰNG LẦN 1 - NĂM 2020.pdf",
     "questions": [
       {
@@ -4699,6 +4720,7 @@
     "slug": "olympic-toan-10-thanh-xuan-cau-giay-2017-2018",
     "tieu_de": "Đề Olympic Toán 10 · Thanh Xuân – Cầu Giấy · 2017–2018",
     "nguon": "Đề chính thức và hướng dẫn chấm của cụm trường THPT Thanh Xuân – Cầu Giấy, trang PDF 28–32 trong tuyển tập.",
+    "nguon_chan_trang": "Cụm THPT Thanh Xuân – Cầu Giấy, năm học 2017–2018",
     "sourcePath": "Lớp 10/9 đề thi hsg toán 10 năm 2017 -2018 có đáp án.pdf",
     "questions": [
       {
@@ -4814,6 +4836,7 @@
     "slug": "toan-1-dem-so-so-sanh-cong-tru-qua-hinh",
     "tieu_de": "Toán 1 · Đếm số, so sánh và cộng trừ qua hình",
     "nguon": "Bài tập biên tập từ hình minh họa trong SGK Toán 1, các trang PDF 8, 29, 48, 68, 166 và 167. Các số lượng và vị trí kim đồng hồ được đối chiếu với ảnh gốc.",
+    "nguon_chan_trang": "SGK Toán 1",
     "sourcePath": "Lớp 01/SGK-toan-1.pdf",
     "questions": [
       {
@@ -4942,6 +4965,7 @@
     "slug": "toan-6-do-dai-doan-thang-va-trung-diem-qua-hinh",
     "tieu_de": "Toán 6 · Đo độ dài đoạn thẳng và xác định trung điểm",
     "nguon": "Bài 4 và Bài 5 trong phần bài tập về nhà, trang PDF 95–96 của Bài tập Hình học 6 theo chủ đề. Hình ở trang 96 đi cùng lời dẫn Bài 5 ở trang 95.",
+    "nguon_chan_trang": "Bài tập Hình học 6 theo chủ đề",
     "sourcePath": "Lớp 06/bai-tap-hinh-hoc-6-theo-chu-de.pdf",
     "questions": [
       {
@@ -4979,6 +5003,7 @@
     "slug": "toan-1-dem-den-20-va-cong-theo-chuc-don-vi",
     "tieu_de": "Toán 1 · Đếm đến 20 và cộng theo chục, đơn vị",
     "nguon": "Biên tập từ Maths Guide 1, trang PDF 135 và 263. Số lượng được đếm từ ảnh gốc, các phép cộng được tính lại.",
+    "nguon_chan_trang": "Maths Guide 1",
     "sourcePath": "Tiểu học/Maths Guide 1.pdf",
     "questions": [
       {
@@ -5069,6 +5094,7 @@
     "slug": "tuyen-chon-de-tham-khao-tot-nghiep-toan-2023",
     "tieu_de": "Tuyển chọn đề tham khảo tốt nghiệp THPT Toán 2023",
     "nguon": "Đề tham khảo của Bộ GD&ĐT, năm 2023. Đối chiếu năm trang đề và bảng đáp án ở trang PDF 6. Câu 31 và 41 được biên tập sang trả lời ngắn và đúng sai.",
+    "nguon_chan_trang": "Đề tham khảo của Bộ GD&ĐT, năm 2023",
     "sourcePath": "Lớp 12/dap-an-va-loi-giai-chi-tiet-de-tham-khao-tot-nghiep-thpt-2023-mon-toan.pdf",
     "questions": [
       {
@@ -5313,6 +5339,7 @@
     "slug": "thi-thu-tot-nghiep-toan-2020-nguyen-trai-hai-duong-lan-4-889",
     "tieu_de": "Tuyển chọn đề thi thử tốt nghiệp THPT Toán 2020 · Nguyễn Trãi, Hải Dương lần 4 · Mã 889",
     "nguon": "Trường THPT Nguyễn Trãi, Hải Dương, thi thử lần 4 năm học 2019–2020. Đối chiếu sáu trang đề và cột 889 ở trang đáp án. Một số câu được biên tập sang dạng đúng sai, trả lời ngắn hoặc tự luận. Câu 36 đã có trong ngân hàng. Câu 10 có ghi chú về chênh lệch giữa đề bài và bảng đáp án. Bản số hóa lược các câu về số phức. Câu 24 nêu rõ giả thiết đạo hàm liên tục để áp dụng công thức Newton–Leibniz.",
+    "nguon_chan_trang": "THPT Nguyễn Trãi, Hải Dương, năm học 2019–2020",
     "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-2020-mon-toan-lan-4-truong-chuyen-nguyen-trai-hai-duong.pdf",
     "questions": [
       {
@@ -6083,6 +6110,7 @@
     "slug": "tuyen-chon-de-hoc-sinh-gioi-toan-12-thai-binh-2018-2019",
     "tieu_de": "Đề học sinh giỏi Toán 12 · Thái Bình · 2018–2019",
     "nguon": "Đề của Sở GD&ĐT Thái Bình, năm học 2018–2019. Đã số hóa sáu câu từ PDF gốc và đối chiếu phần hướng dẫn giải ở các trang PDF 3–12.",
+    "nguon_chan_trang": "Sở GD&ĐT Thái Bình, năm học 2018–2019",
     "sourcePath": "Lớp 12/de-thi-chon-hoc-sinh-gioi-toan-12-thpt-nam-2018-2019-so-gd-va-dt-thai-binh.pdf",
     "questions": [
       {
@@ -6212,6 +6240,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-ha-noi-2021-2022",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Hà Nội 2021–2022",
     "nguon": "Sở Giáo dục và Đào tạo Hà Nội, ngày 23/12/2021. Thời gian 180 phút theo đề chính thức. Đối chiếu đầy đủ sáu câu lớn và hai hình ở Câu V. Lời giải Câu IV.2 và VI đã sửa các bước biến đổi in nhầm trong bản kèm đề.",
+    "nguon_chan_trang": "Sở GD&ĐT Hà Nội, năm học 2021–2022",
     "sourcePath": "Lớp 12/de-thi-chon-hoc-sinh-gioi-toan-12-thpt-nam-2021-2022-so-gddt-ha-noi.pdf",
     "questions": [
       {
@@ -6341,6 +6370,7 @@
     "slug": "de-thi-thu-tot-nghiep-toan-2025-thai-nguyen-dot-2-0121",
     "tieu_de": "Đề thi thử tốt nghiệp THPT Toán 2025 · Thái Nguyên đợt 2 · Mã 0121",
     "nguon": "Sở Giáo dục và Đào tạo Thái Nguyên, đợt 2 năm 2025, mã đề 0121. Đối chiếu bốn trang đề và bảng đáp án mã 0121. Hai câu I.10 và I.12 đã có nội dung tương ứng trong Ngân hàng câu hỏi.",
+    "nguon_chan_trang": "Sở GD&ĐT Thái Nguyên, năm 2025",
     "sourcePath": "Lớp 12/de-thi-thu-tot-nghiep-thpt-2025-mon-toan-dot-2-so-gddt-thai-nguyen.pdf",
     "questions": [
       {
@@ -6695,6 +6725,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-ha-noi-2018-2019",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Hà Nội 2018–2019",
     "nguon": "Sở Giáo dục và Đào tạo Hà Nội, ngày 14/09/2018. Đối chiếu đề chính thức, hai hình ở Bài IV và năm trang lời giải. Đã sửa khoảng giá trị của y trong lời giải Bài II.2 và bổ sung xét các vị trí đặc biệt ở Bài IV.1.",
+    "nguon_chan_trang": "Sở GD&ĐT Hà Nội, năm học 2018–2019",
     "sourcePath": "Lớp 12/de-thi-chon-hsg-toan-12-thpt-nam-hoc-2018-2019-so-gd-va-dt-ha-noi.pdf",
     "questions": [
       {
@@ -6824,6 +6855,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-ha-noi-2023-2024",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Hà Nội 2023–2024",
     "nguon": "Sở Giáo dục và Đào tạo Hà Nội, ngày 30/09/2023. Đối chiếu trang đề, ba trang hướng dẫn chấm chính thức và hình chóp ở Câu IV.",
+    "nguon_chan_trang": "Sở GD&ĐT Hà Nội, năm học 2023–2024",
     "sourcePath": "Lớp 12/de-thi-hoc-sinh-gioi-thanh-pho-toan-12-nam-2023-2024-so-gddt-ha-noi.pdf",
     "questions": [
       {
@@ -6966,6 +6998,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2021-2022",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2021–2022",
     "nguon": "Đề số 2 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu, trang PDF 12. Đối chiếu lời giải trang PDF 39–42. Thời lượng luyện tập gợi ý 180 phút.",
+    "nguon_chan_trang": "Sở GD&ĐT Quảng Bình, năm học 2021–2022",
     "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
     "questions": [
       {
@@ -7107,6 +7140,7 @@
     "slug": "tuyen-chon-gia-lai-2021-de-tham-khao-so-03",
     "tieu_de": "Tuyển chọn đề tham khảo tốt nghiệp Toán 2021 · Gia Lai · Đề 03",
     "nguon": "Sở Giáo dục và Đào tạo Gia Lai, đề số 03. Đối chiếu câu 44–50 với đề và bảng đáp án ở trang PDF 54–56, lời giải ở trang 69–74. Lược câu 49 về số phức. Biên tập câu 47 sang trả lời ngắn và câu 50 sang đúng sai. Đã soát thêm câu 1–43 với PDF trang 50–54 và hướng dẫn giải trang 56–68. Lược các câu số phức 18, 19, 20, 34, 42 và các câu 21, 22, 23, 35 đã có nội dung tương đương trong Ngân hàng. Câu 4, 33, 40 và 41 được biên tập lại theo dạng luyện tập. Câu 33 nêu rõ giả thiết đạo hàm liên tục khi dùng công thức Newton–Leibniz.",
+    "nguon_chan_trang": "Sở GD&ĐT Gia Lai, năm 2021",
     "sourcePath": "Lớp 12/15-de-tham-khao-on-thi-tot-nghiep-thpt-2021-mon-toan-so-gddt-gia-lai.pdf",
     "questions": [
       {
@@ -7824,6 +7858,7 @@
     "slug": "dem-va-so-sanh-hinh-trong-pham-vi-10",
     "tieu_de": "Phiếu Toán 1 · Đếm và so sánh qua hình trong phạm vi 10",
     "nguon": "Biên tập từ Bridging Mathematics, Educational Publishing House, trang PDF 13–15. Bản PDF trong kho kết thúc trước phần đáp án. Lời giải được kiểm tra bằng cách đếm hình trong bản gốc.",
+    "nguon_chan_trang": "Bridging Mathematics",
     "sourcePath": "Tiểu học/2-Bridging Mathematics(K2 to primary 1) (1).pdf",
     "questions": [
       {
@@ -7888,6 +7923,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2020-2021",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2020–2021",
     "nguon": "Đề số 3 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu trang PDF 13 và lời giải trang 43–46. Thời lượng luyện tập gợi ý 180 phút. Câu 3.3, 3.4, 3.5 và 3.8 được biên tập sang dạng luyện tập tương ứng.",
+    "nguon_chan_trang": "Sở GD&ĐT Quảng Bình, năm học 2020–2021",
     "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
     "questions": [
       {
@@ -8030,6 +8066,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2019-2020",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2019–2020",
     "nguon": "Đề số 4 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu trang PDF 14 và lời giải trang 47–50. Thời lượng luyện tập gợi ý 180 phút. Câu 4.5 dùng cách đếm theo ba cặp hướng lưới, cho 105 hình bình hành, trong khi lời giải kèm PDF ghi 97.",
+    "nguon_chan_trang": "Sở GD&ĐT Quảng Bình, năm học 2019–2020",
     "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
     "questions": [
       {
@@ -8172,6 +8209,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2018-2019",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2018–2019",
     "nguon": "Đề số 5 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu đề trang PDF 15 và lời giải trang 51–55. Thời lượng luyện tập gợi ý 180 phút. Câu 5.2, 5.4 và 5.5b được biên tập thành trắc nghiệm, trả lời ngắn và đúng sai.",
+    "nguon_chan_trang": "Sở GD&ĐT Quảng Bình, năm học 2018–2019",
     "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
     "questions": [
       {
@@ -8313,6 +8351,7 @@
     "slug": "dem-so-10-banh-mi-va-ngoi-nha",
     "tieu_de": "Phiếu Toán 1 · Đếm đến 10 qua tranh",
     "nguon": "Biên tập từ My Ten Book của Jane Belk Moncure, minh họa John Jones, Scholastic. Đối chiếu hình trang PDF 21 và 26. Đáp án được kiểm tra bằng cách đếm trực tiếp.",
+    "nguon_chan_trang": "My Ten Book",
     "sourcePath": "Tiểu học/Book 10.pdf",
     "questions": [
       {
@@ -8355,6 +8394,7 @@
     "slug": "dao-ham-vi-tri-van-toc-gia-toc-lop-11",
     "tieu_de": "Phiếu Toán 11 · Vị trí, vận tốc và gia tốc",
     "nguon": "Biên tập từ bài 9.32 và 9.33, Toán 11 Kết nối tri thức với cuộc sống, tập 2, trang in 98 (trang PDF 99). Hình 9.10 đối chiếu với sách gốc. Lời giải được tính lại từ dữ kiện đề bài.",
+    "nguon_chan_trang": "SGK Toán 11 Kết nối tri thức, tập 2",
     "sourcePath": "Lớp 11/sach-giao-khoa-toan-11-tap-2-ket-noi-tri-thuc-voi-cuoc-song (1).pdf",
     "questions": [
       {
@@ -8393,6 +8433,7 @@
     "slug": "tuyen-chon-hoc-sinh-gioi-toan-12-quang-binh-2017-2018",
     "tieu_de": "Tuyển chọn đề học sinh giỏi Toán 12 Quảng Bình 2017–2018",
     "nguon": "Đề số 6 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu đề trang PDF 16 và lời giải trang 56–59. Thời lượng luyện tập gợi ý 180 phút. Đã sửa cận khoảng cách ở câu 6.1 thành căn bậc hai của 2. Hai ý câu 6.5 đã có trong Ngân hàng câu hỏi.",
+    "nguon_chan_trang": "Sở GD&ĐT Quảng Bình, năm học 2017–2018",
     "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
     "questions": [
       {
@@ -8470,6 +8511,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2016-2017",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2016–2017",
     "nguon": "Đề số 7 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu đề trang PDF 17 và lời giải trang 60–64. Thời lượng luyện tập gợi ý 180 phút. Câu 7.2, 7.4 và 7.6b được biên tập thành trả lời ngắn, đúng sai và trắc nghiệm. Lời giải câu 7.7 sửa dấu đạo hàm bị đảo trong bảng biến thiên kèm PDF.",
+    "nguon_chan_trang": "Sở GD&ĐT Quảng Bình, năm học 2016–2017",
     "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
     "questions": [
       {
@@ -8611,6 +8653,7 @@
     "slug": "dem-den-9-qua-tranh-phi-hanh-gia",
     "tieu_de": "Phiếu Toán 1 · Đếm đến 9 qua tranh",
     "nguon": "Biên tập từ My Nine Book của Jane Belk Moncure, Scholastic. Đã đối chiếu hình và dữ kiện các trang PDF 7–8, 16–19 và 22–24. Đáp án kiểm tra bằng phép đếm và phép tính trong phạm vi 10.",
+    "nguon_chan_trang": "My Nine Book",
     "sourcePath": "Tiểu học/Book 09.pdf",
     "questions": [
       {
@@ -8667,6 +8710,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2015-2016",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2015–2016",
     "nguon": "Đề số 8 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu đề ở trang PDF 18 và lời giải trang 65–68. Thời lượng luyện tập gợi ý 180 phút. Câu 8.1 sửa giá trị nhỏ nhất thành 4. Câu 8.3 nêu giả thiết các hiệp độc lập. Câu 8.5a nêu riêng trường hợp thiết diện tam giác khi x bằng 0.",
+    "nguon_chan_trang": "Sở GD&ĐT Quảng Bình, năm học 2015–2016",
     "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
     "questions": [
       {
@@ -8800,6 +8844,7 @@
     "slug": "cong-tru-trong-pham-vi-8-qua-tranh",
     "tieu_de": "Phiếu Toán 1 · Cộng, trừ trong phạm vi 8 qua tranh",
     "nguon": "Biên tập từ My Eight Book của Jane Belk Moncure, Scholastic. Dữ kiện và hình được đối chiếu ở các trang PDF 8, 12, 17–18 và 19–22. Bài đếm dê được chuyển thành câu đúng sai. Đáp án kiểm tra bằng phép đếm và tính trực tiếp.",
+    "nguon_chan_trang": "My Eight Book",
     "sourcePath": "Tiểu học/Book 08.pdf",
     "questions": [
       {
@@ -8876,6 +8921,7 @@
     "slug": "cong-tru-trong-pham-vi-7-qua-tranh",
     "tieu_de": "Phiếu Toán 1 · Cộng, trừ trong phạm vi 7 qua tranh",
     "nguon": "Biên tập từ My Seven Book của Jane Belk Moncure, Scholastic. Đã đối chiếu các trang PDF 11–12, 20–22 và 25–26. Bài đếm toa tàu được chuyển thành câu đúng sai. Các đáp án được kiểm tra bằng phép đếm và phép tính.",
+    "nguon_chan_trang": "My Seven Book",
     "sourcePath": "Tiểu học/Book 07.pdf",
     "questions": [
       {
@@ -8953,6 +8999,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2014-2015",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2014–2015",
     "nguon": "Đề số 9 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu trang PDF 19 và lời giải 69–72. Thời lượng 180 phút là gợi ý. Câu 9.3 dùng cận n+1 theo lời giải gốc để sửa ký hiệu m+1 chưa định nghĩa ở đề in. Câu 9.4, 9.5 và 9.6a được chuyển dạng. Câu 9.2 dùng nghiệm đã kiểm tra và câu 9.7 ghi đủ điều kiện dấu bằng.",
+    "nguon_chan_trang": "Sở GD&ĐT Quảng Bình, năm học 2014–2015",
     "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
     "questions": [
       {
@@ -9095,6 +9142,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2013-2014",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2013–2014",
     "nguon": "Đề số 10 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu trang PDF 20 và lời giải 73–76. Thời lượng 180 phút là gợi ý. Bản số hóa thêm lời giải câu 10.3b vì phần này không có trong tuyển tập, và chuyển câu 10.2, 10.3b, 10.5a sang các dạng luyện tập tương ứng.",
+    "nguon_chan_trang": "Sở GD&ĐT Quảng Bình, năm học 2013–2014",
     "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
     "questions": [
       {
@@ -9223,6 +9271,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-binh-2022-2023",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Bình 2022–2023",
     "nguon": "Đề số 1 trong tuyển tập Quảng Bình 2013–2023 của Nguyễn Minh Hiếu. Đối chiếu đề ở trang PDF 7–11 và lời giải 23–38. Câu 1.3 gọi tên hai bảng, câu 1.13 ghi rõ quy ước lũy thừa. Câu 1.44 sửa danh sách biến thành x, y, z. Câu 1.41 và 1.42 được chuyển lần lượt sang đúng sai và trả lời ngắn, câu 1.45 tách hai ý. Hình trích từ PDF gốc. Thời lượng 180 phút là gợi ý.",
+    "nguon_chan_trang": "Sở GD&ĐT Quảng Bình, năm học 2022–2023",
     "sourcePath": "Lớp 12/tuyen-tap-de-thi-hoc-sinh-gioi-toan-12-so-gddt-quang-binh-2013-2023.pdf",
     "questions": [
       {
@@ -10041,6 +10090,7 @@
     "slug": "cong-tru-trong-pham-vi-6-qua-tranh",
     "tieu_de": "Phiếu Toán 1 · Cộng, trừ trong phạm vi 6 qua tranh",
     "nguon": "Biên tập từ My Six Book của Jane Belk Moncure, Scholastic. Đối chiếu trang PDF 7–10, 15–16, 19 và 21–23. Bài đếm cú được chuyển thành câu đúng sai.",
+    "nguon_chan_trang": "My Six Book",
     "sourcePath": "Tiểu học/Book 06.pdf",
     "questions": [
       {
@@ -10118,6 +10168,7 @@
     "slug": "tuyen-chon-hoc-sinh-gioi-toan-12-cao-bang-2018-2019",
     "tieu_de": "Tuyển câu từ đề học sinh giỏi Toán 12 cấp huyện Cao Bằng 2018–2019",
     "nguon": "Đối chiếu đề gốc ở trang PDF 406 và hướng dẫn chấm ở 407–410 của tuyển tập 118 đề học sinh giỏi Toán 12. Thời lượng 180 phút theo đề gốc. Câu 1b và 2a chuyển dạng luyện tập. Câu 4 và 6 có bài tương ứng trong Ngân hàng nên không nhập lại.",
+    "nguon_chan_trang": "Đề HSG Toán 12 cấp huyện Cao Bằng, năm học 2018–2019",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -10234,6 +10285,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-ninh-bang-a-2017-2018",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Ninh bảng A 2017–2018",
     "nguon": "Đề và lời giải đối chiếu ở trang PDF 535–542 của tuyển tập 118 đề học sinh giỏi Toán 12. Đề gốc ghi 180 phút. Bài 1, 2.2 và 5a được chuyển dạng; bài 1 nêu trường hợp suy biến. Đã tính lại bài 2.2, 3 và 5b. Bài 6 có điều kiện in lặp và được khôi phục theo dòng đầu lời giải.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Quảng Ninh bảng A, năm học 2017–2018",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -10362,6 +10414,7 @@
     "slug": "cong-tru-trong-pham-vi-5-qua-tranh",
     "tieu_de": "Phiếu Toán 1 · Cộng, trừ trong phạm vi 5 qua tranh",
     "nguon": "Biên tập từ My Five Book của Jane Belk Moncure, Scholastic. Đối chiếu PDF 14–15 và 20–24. Bài về cá được chuyển thành câu đúng sai theo từng lượt.",
+    "nguon_chan_trang": "My Five Book",
     "sourcePath": "Tiểu học/Book 05.pdf",
     "questions": [
       {
@@ -10439,6 +10492,7 @@
     "slug": "tuyen-chon-hoc-sinh-gioi-toan-12-ha-tinh-2019-2020",
     "tieu_de": "Tuyển câu từ đề học sinh giỏi Toán 12 Hà Tĩnh 2019–2020",
     "nguon": "Đối chiếu đề PDF 101 và hướng dẫn PDF 102–108 trong tuyển tập 118 đề học sinh giỏi Toán 12. Thời lượng 180 phút theo đề gốc. Câu 1, 4 và 7 được chuyển dạng. Câu 2 đổi tỉ số để đúng thứ tự điểm. Câu 4, 8 và 9 dùng kết quả tính lại từ đề gốc. Câu 6 đã có dạng tương ứng trong Ngân hàng.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Hà Tĩnh, năm học 2019–2020",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -10568,6 +10622,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-gia-lai-bang-b-2019-2020",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Gia Lai bảng B 2019–2020",
     "nguon": "Đề chính thức ngày 13/12/2019, 180 phút. Đối chiếu bản scan PDF trang 81 và bản chép, lời giải trang 82–90 của tuyển tập 118 đề học sinh giỏi Toán 12. Câu 6 dùng M, N là trung điểm AH, BH và câu 7 dùng BI/NI theo bản scan. Câu 5 viết tổng bằng ký hiệu tổng. Câu 1, 3, 5, 7 chuyển dạng luyện tập; câu 2 tách hai ý.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Gia Lai bảng B, năm học 2019–2020",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -10710,6 +10765,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-quang-ngai-2019-2020",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Quảng Ngãi 2019–2020",
     "nguon": "Đề chính thức ngày 06/12/2019, 180 phút. Đối chiếu đề PDF 92–93 và hướng dẫn 93–99 trong tuyển tập 118 đề học sinh giỏi Toán 12. Các câu 1b, 2a, 2b được chuyển dạng. Câu 2b ghi rõ gửi đầu tháng theo hướng dẫn gốc. Câu 2a đã đọc lại hoành độ từ đồ thị.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Quảng Ngãi, năm học 2019–2020",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -10839,6 +10895,7 @@
     "slug": "de-thi-hoc-sinh-gioi-toan-12-lang-son-2019-2020",
     "tieu_de": "Đề thi học sinh giỏi Toán 12 Lạng Sơn 2019–2020",
     "nguon": "Đề chính thức ngày 05/12/2019, thời gian 180 phút, đối chiếu bản scan trang PDF 91 trong tuyển tập 118 đề học sinh giỏi Toán 12. Trang đề không có hình kèm theo. Lời giải biên soạn và kiểm tra độc lập. Câu 1a, 4b và 5 được chuyển dạng luyện tập.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Lạng Sơn, năm học 2019–2020",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -10980,6 +11037,7 @@
     "slug": "cong-tru-trong-pham-vi-4-qua-tranh",
     "tieu_de": "Phiếu Toán 1 · Cộng, trừ trong phạm vi 4 qua tranh",
     "nguon": "Biên tập từ My Four Book của Jane Belk Moncure, Scholastic. Đối chiếu PDF 11–15, 19 và 25. Bài bóng và hải cẩu được chuyển thành đúng sai về số bóng sau từng lượt.",
+    "nguon_chan_trang": "My Four Book",
     "sourcePath": "Tiểu học/Book 04.pdf",
     "questions": [
       {
@@ -11056,6 +11114,7 @@
     "slug": "dem-va-tinh-trong-pham-vi-3-qua-tranh",
     "tieu_de": "Phiếu Toán 1 · Đếm và tính trong phạm vi 3 qua tranh",
     "nguon": "Biên tập từ My Three Book của Jane Belk Moncure, Scholastic. Đối chiếu các trang PDF 9–11, 13–14, 16–17 và 26–28. Bài ngôi nhà chuyển sang đúng sai và bài ghế thêm yêu cầu ghép theo kích thước.",
+    "nguon_chan_trang": "My Three Book",
     "sourcePath": "Tiểu học/Book 03.pdf",
     "questions": [
       {
@@ -11132,6 +11191,7 @@
     "slug": "dem-theo-cap-qua-tranh",
     "tieu_de": "Phiếu Toán 1 · Đếm theo cặp qua tranh",
     "nguon": "Biên tập từ My Two Book của Jane Belk Moncure, Scholastic. Đối chiếu trang PDF 9–23. Bài gà được chuyển sang đúng sai, bài ếch thêm yêu cầu viết phép trừ và giải thích số không.",
+    "nguon_chan_trang": "My Two Book",
     "sourcePath": "Tiểu học/Book 02.pdf",
     "questions": [
       {
@@ -11208,6 +11268,7 @@
     "slug": "dem-mot-va-doi-cho-qua-tranh",
     "tieu_de": "Phiếu Toán 1 · Đếm một và đổi chỗ qua tranh",
     "nguon": "Biên tập từ My One Book của Jane Belk Moncure, Scholastic. Đối chiếu trang PDF 8 và 15–23. Các tình huống được chuyển thành câu luyện tập Toán 1.",
+    "nguon_chan_trang": "My One Book",
     "sourcePath": "Tiểu học/Book 01.pdf",
     "questions": [
       {
@@ -11285,6 +11346,7 @@
     "slug": "olympic-toan-11-thanh-xuan-cau-giay-2017-2018",
     "tieu_de": "Đề Olympic Toán 11 · Thanh Xuân – Cầu Giấy · 2017–2018",
     "nguon": "Đề chính thức và hướng dẫn chấm trong tuyển tập, trang PDF 152–156. Các ý 1.1, 2 và 3 được chuyển dạng để luyện tập. Hình lăng trụ lấy từ hướng dẫn chấm trang PDF 155.",
+    "nguon_chan_trang": "Đề Olympic Toán 11 Thanh Xuân – Cầu Giấy, năm học 2017–2018",
     "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -11414,6 +11476,7 @@
     "slug": "de-hoc-sinh-gioi-toan-11-ha-tinh-2016-2017",
     "tieu_de": "Đề học sinh giỏi Toán 11 · Hà Tĩnh · 2016–2017",
     "nguon": "Đề chính thức và hướng dẫn chấm trong tuyển tập 34 đề Toán 11, trang PDF 165–172. Ý 1b, 2a, 2b chuyển sang các dạng luyện tập. Hình lăng trụ lấy từ trang PDF 169.",
+    "nguon_chan_trang": "Đề HSG Toán 11 Hà Tĩnh, năm học 2016–2017",
     "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -11530,6 +11593,7 @@
     "slug": "de-hoc-sinh-gioi-toan-11-ha-tinh-2018-2019",
     "tieu_de": "Đề học sinh giỏi Toán 11 · Hà Tĩnh · 2018–2019",
     "nguon": "Đề và hướng dẫn giải trong tuyển tập 34 đề Toán 11, trang PDF 58–62. Ý 1a, 1b và 2b chuyển sang các dạng luyện tập. Ý 2b nêu rõ giả thiết đồng khả năng theo cách tính của lời giải.",
+    "nguon_chan_trang": "Đề HSG Toán 11 Hà Tĩnh, năm học 2018–2019",
     "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -11646,6 +11710,7 @@
     "slug": "de-hoc-sinh-gioi-toan-11-nghe-an-bang-a-2018-2019",
     "tieu_de": "Đề học sinh giỏi Toán 11 · Nghệ An bảng A · 2018–2019",
     "nguon": "Đề chính thức và hướng dẫn chấm trong tuyển tập 34 đề Toán 11, trang PDF 63–69. Các ý 1a, 2 và 5a chuyển sang dạng luyện tập. Hai hình lấy từ hướng dẫn chấm.",
+    "nguon_chan_trang": "Đề HSG Toán 11 Nghệ An bảng A, năm học 2018–2019",
     "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -11762,6 +11827,7 @@
     "slug": "de-hoc-sinh-gioi-toan-11-vinh-phuc-2018-2019",
     "tieu_de": "Đề học sinh giỏi Toán 11 · Vĩnh Phúc · 2018–2019",
     "nguon": "Đề chính thức trong tuyển tập 34 đề Toán 11, trang PDF 38. Câu 3 nêu rõ mô hình tính gần đúng. Câu 6 được giải lại theo đúng biểu thức trên bản scan. Câu 8 chưa đưa vào do các khoảng cách đến đỉnh đáy mâu thuẫn.",
+    "nguon_chan_trang": "Đề HSG Toán 11 Vĩnh Phúc, năm học 2018–2019",
     "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -11904,6 +11970,7 @@
     "slug": "de-hoc-sinh-gioi-toan-11-ha-nam-2018-2019",
     "tieu_de": "Đề học sinh giỏi Toán 11 · Hà Nam · 2018–2019",
     "nguon": "Đề chính thức trong tuyển tập 34 đề Toán 11, trang PDF 78. Lời giải được kiểm tra độc lập. Một số ý xác suất và giới hạn được chuyển dạng để luyện tập.",
+    "nguon_chan_trang": "Đề HSG Toán 11 Hà Nam, năm học 2018–2019",
     "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -12059,6 +12126,7 @@
     "slug": "olympic-toan-11-ha-dong-hoai-duc-2018-2019",
     "tieu_de": "Đề Olympic Toán 11 · Hà Đông – Hoài Đức · 2018–2019",
     "nguon": "Đề chính thức trong tuyển tập 34 đề Toán 11, trang PDF 43. Biên tập ý 2a, 2b và 3b sang các dạng luyện tập. Lời giải được kiểm tra bằng phép biến đổi độc lập.",
+    "nguon_chan_trang": "Đề Olympic Toán 11 Hà Đông – Hoài Đức, năm học 2018–2019",
     "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -12201,6 +12269,7 @@
     "slug": "de-hoc-sinh-gioi-toan-11-quang-ngai-2018-2019",
     "tieu_de": "Đề học sinh giỏi Toán 11 · Quảng Ngãi · 2018–2019",
     "nguon": "Đề chính thức trong tuyển tập 34 đề Toán 11, trang PDF 50. Biên tập các ý 2a, 3 và 4b sang các dạng luyện tập. Câu 4b nhập giá trị tương đương dạng số. Lời giải được kiểm tra độc lập.",
+    "nguon_chan_trang": "Đề HSG Toán 11 Quảng Ngãi, năm học 2018–2019",
     "sourcePath": "Lớp 11/34 đề thi học sinh giỏi toán 11 cấp Trường Huyện Tỉnh 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -12357,6 +12426,7 @@
     "tieu_de": "Đề học sinh giỏi Toán 12 · Quảng Ninh bảng A · 2019–2020",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "nguon": "Đề chính thức trong tuyển tập 118 đề Toán 12, trang PDF 100. Biên tập câu 1, 3b và 6 sang dạng luyện tập. Tạm giữ câu 4 để xác minh điều kiện hình học của bản scan.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Quảng Ninh bảng A, năm học 2019–2020",
     "questions": [
       {
         "sourceNumber": "1",
@@ -12460,6 +12530,7 @@
     "tieu_de": "Đề học sinh giỏi Toán 12 · Nam Định · Tự luận 2017–2018",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "nguon": "Đề chính thức trong tuyển tập 118 đề Toán 12, trang PDF 547. Biên tập các ý 1.1, 1.2 và 5 sang dạng luyện tập. Công thức được đối chiếu với bản đề và lời giải được kiểm tra độc lập.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Nam Định, năm học 2017–2018",
     "questions": [
       {
         "sourceNumber": "1.1",
@@ -12561,6 +12632,7 @@
     "slug": "hsg-toan-12-nam-dinh-ma-122-cau-11-19",
     "tieu_de": "Phiếu Toán 12 · Nam Định mã 122 · Câu 11–19",
     "nguon": "Trích mã 122 năm học 2017–2018, trang PDF 544 trong tuyển tập 118 đề. Câu 11 bổ sung cách xác định bán kính nhỏ nhất, câu 13 và 19 chuyển dạng. Hình hàm mũ ở câu 19 cắt từ bản đề.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Nam Định mã 122, năm học 2017–2018",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -12727,6 +12799,7 @@
     "slug": "hsg-toan-12-nam-dinh-ma-122-cac-cau-con-lai",
     "tieu_de": "Phiếu Toán 12 · Nam Định mã 122 · Câu 1–10 và 20–40",
     "nguon": "Đề chính thức Nam Định năm 2017–2018, mã 122, trang PDF 543, 545 và 546 trong tuyển tập 118 đề. Phương án đúng và lời giải được tính lại từ bản đề. Một số câu được chuyển sang đúng sai, trả lời ngắn hoặc tự luận.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Nam Định mã 122, năm học 2017–2018",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -13238,6 +13311,7 @@
     "slug": "de-hoc-sinh-gioi-toan-12-nam-dinh-tu-luan-2018-2019",
     "tieu_de": "Đề học sinh giỏi Toán 12 · Nam Định · Tự luận 2018–2019",
     "nguon": "Đề chính thức, trang PDF 240 trong tuyển tập 118 đề Toán 12. Biên tập ý 1, 2.1 và 2.2 sang ba dạng luyện tập. Công thức và đáp án được kiểm tra bằng lời giải độc lập.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Nam Định, năm học 2018–2019",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -13992,7 +14066,8 @@
       }
     ],
     "tieu_de": "Đề học sinh giỏi Toán 12 · Nam Định mã 132 · 2018–2019",
-    "nguon": "Đề chính thức, trang PDF 236–239 trong tuyển tập 118 đề Toán 12. Hình bảng biến thiên ở câu 7 lấy từ bản gốc. Một số câu chuyển dạng để luyện tập. Câu 9 nêu rõ cách tính đường tiếp tuyến trùng trục hoành."
+    "nguon": "Đề chính thức, trang PDF 236–239 trong tuyển tập 118 đề Toán 12. Hình bảng biến thiên ở câu 7 lấy từ bản gốc. Một số câu chuyển dạng để luyện tập. Câu 9 nêu rõ cách tính đường tiếp tuyến trùng trục hoành.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Nam Định mã 132, năm học 2018–2019"
   },
   {
     "ma": "bgmkqs",
@@ -14002,6 +14077,7 @@
     "tieu_de": "Đề luyện Toán 12 · Bắc Giang mã 106 · Học sinh giỏi cấp tỉnh 2018–2019",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "nguon": "Đề chính thức Bắc Giang ngày 16/3/2019, trang PDF 241–246 của tuyển tập 118 đề Toán 12. Số câu theo hai phần của đề gốc. Câu I.6 đã có trong ngân hàng. Một số câu được chuyển sang đúng/sai, trả lời ngắn hoặc tự luận.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Bắc Giang mã 106, năm học 2018–2019",
     "questions": [
       {
         "sourceNumber": "I.1",
@@ -14676,6 +14752,7 @@
     "tieu_de": "Đề luyện Toán 12 · Cụm Tân Yên · Học sinh giỏi 2018–2019",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "nguon": "Đề thi thử chọn học sinh giỏi cụm Tân Yên ngày 23/12/2018, trang PDF 343–348 của tuyển tập 118 đề Toán 12. Bỏ các câu số phức I.1, I.30 và I.36. Một số câu đã được đổi dạng. Lời giải lưu ý những câu có nhiều lựa chọn đúng, thiếu dữ kiện hoặc có phương án in sai.",
+    "nguon_chan_trang": "Cụm Tân Yên, năm học 2018–2019",
     "questions": [
       {
         "sourceNumber": "2",
@@ -16070,6 +16147,7 @@
       }
     ],
     "nguon": "Đề chính thức Phú Thọ năm học 2017–2018, trang PDF 563–568 của tuyển tập 118 đề Toán 12. Một số câu được đổi dạng. Bài I.4a nêu hai mô hình chọn đường. Ý I.1b xét hàm khả vi gần 9 để phù hợp với dữ kiện của đề.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Phú Thọ, năm học 2017–2018",
     "phut": 180
   },
   {
@@ -16172,7 +16250,8 @@
         ]
       }
     ],
-    "nguon": "Đề chính thức chọn đội tuyển Bến Tre năm học 2019–2020, ngày 22/8/2019, trang PDF 234 (trang in 229) của tuyển tập 118 đề Toán 12. Các đáp án đã được giải và đối chiếu lại."
+    "nguon": "Đề chính thức chọn đội tuyển Bến Tre năm học 2019–2020, ngày 22/8/2019, trang PDF 234 (trang in 229) của tuyển tập 118 đề Toán 12. Các đáp án đã được giải và đối chiếu lại.",
+    "nguon_chan_trang": "Đề chọn đội tuyển Bến Tre, năm học 2019–2020"
   },
   {
     "ma": "hcmgmp",
@@ -16182,6 +16261,7 @@
     "tieu_de": "Đề luyện Toán 12 · Học sinh giỏi TP. Hồ Chí Minh 2019",
     "phut": 120,
     "nguon": "Đề chính thức cấp thành phố ngày 5/3/2019, trang PDF 277 (trang in 272) của tuyển tập 118 đề Toán 12. Câu 1 được bổ sung ngoặc đóng mở đầy đủ theo cách đọc của bản in. Một số ý được đổi dạng.",
+    "nguon_chan_trang": "Đề HSG Toán TP. Hồ Chí Minh, năm 2019",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -16285,6 +16365,7 @@
     "tieu_de": "Đề luyện Toán 12 · Học sinh giỏi Thái Nguyên 2017–2018",
     "phut": 180,
     "nguon": "Đề chính thức ngày 12/10/2017, trang PDF 711 (trang in 706) của tuyển tập 118 đề Toán 12. Một số ý được đổi dạng.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Thái Nguyên, năm học 2017–2018",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -16375,6 +16456,7 @@
     "tieu_de": "Đề luyện Toán 12 · Học sinh giỏi Hà Tĩnh 2018–2019",
     "phut": 180,
     "nguon": "Đề chính thức Hà Tĩnh, trang PDF 383 (trang in 378) của tuyển tập 118 đề Toán 12. Giữ số câu gốc và ba hình từ bản scan. Một số ý được đổi dạng.",
+    "nguon_chan_trang": "Đề HSG Toán 12 Hà Tĩnh, năm học 2018–2019",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -16504,6 +16586,7 @@
     "tieu_de": "Đề luyện Toán 12 · Học sinh giỏi quốc gia 2019 · Ngày 1",
     "phut": 180,
     "nguon": "Đề chính thức ngày 13/1/2019, trang PDF 318 (trang in 313) của tuyển tập 118 đề Toán 12. Một số ý được đổi dạng.",
+    "nguon_chan_trang": "Đề HSG quốc gia môn Toán, năm 2019",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -16620,6 +16703,7 @@
     "tieu_de": "Đề luyện Toán 12 · Chọn đội tuyển TP. Hồ Chí Minh 2018–2019 · Ngày 1",
     "phut": 180,
     "nguon": "Đề chính thức ngày 26/9/2018, trang PDF 437 (trang in 432) của tuyển tập 118 đề Toán 12. Một số ý được đổi dạng.",
+    "nguon_chan_trang": "Đề chọn đội tuyển TP. Hồ Chí Minh, năm học 2018–2019",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -16749,6 +16833,7 @@
     "tieu_de": "Đề luyện Toán 12 · Chọn đội tuyển TP. Hồ Chí Minh 2018–2019 · Ngày 2",
     "phut": 180,
     "nguon": "Đề chính thức ngày 27/9/2018, trang PDF 438 (trang in 433) của tuyển tập 118 đề Toán 12. Một số ý được đổi dạng.",
+    "nguon_chan_trang": "Đề chọn đội tuyển TP. Hồ Chí Minh, năm học 2018–2019",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -16865,6 +16950,7 @@
     "tieu_de": "Đề luyện Toán 12 · Đồng Nai chọn đội dự tuyển HSG quốc gia 2018",
     "phut": 180,
     "nguon": "Đề chính thức ngày 28/9/2017, trang PDF 679 (trang in 674) của tuyển tập 118 đề Toán 12. Một số ý được đổi dạng.",
+    "nguon_chan_trang": "Đề chọn đội dự tuyển Đồng Nai, năm 2018",
     "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
     "questions": [
       {
@@ -16982,6 +17068,7 @@
     "phut": 60,
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 155–156. Một số câu được đổi dạng sau khi đối chiếu bản in và giải lại. Thời lượng luyện tập gợi ý là 60 phút.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "I.1",
@@ -17134,6 +17221,7 @@
     "phut": 60,
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 156–157. Một số câu được đổi dạng sau khi đối chiếu bản in và giải lại. Thời lượng luyện tập gợi ý là 60 phút.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "I.1",
@@ -17276,6 +17364,7 @@
     "phut": 60,
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 157–158. Một số câu được đổi dạng sau khi đối chiếu bản in và giải lại. Thời lượng luyện tập gợi ý là 60 phút.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "I.1",
@@ -17427,6 +17516,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Cuối năm · Đề 1",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 123. Một số câu được đổi dạng sau khi đối chiếu bản in và giải lại. Câu A.1 có dấu căn mờ trong bản in và đang chờ xác minh.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "A.2",
@@ -17543,6 +17633,7 @@
     "phut": 60,
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 124. Một số câu được đổi dạng sau khi đối chiếu bản in và giải lại. Thời lượng luyện tập gợi ý là 60 phút.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "A.1",
@@ -17690,6 +17781,7 @@
     "phut": 60,
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 125. Một số câu được đổi dạng sau khi đối chiếu bản in và giải lại. Thời lượng luyện tập gợi ý là 60 phút.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "A.1",
@@ -17863,6 +17955,7 @@
     "phut": 60,
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 126. Một số câu được đổi dạng sau khi đối chiếu bản in và giải lại. Thời lượng luyện tập gợi ý là 60 phút.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "A.1",
@@ -17996,6 +18089,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Căn bậc hai và phép khai phương",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 4–11. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1.1",
@@ -18493,6 +18587,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Phương trình bậc nhất hai ẩn",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 4–6. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -18662,6 +18757,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Chia căn thức và đưa thừa số qua dấu căn",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 12–16. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "4.1",
@@ -18980,6 +19076,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Số nghiệm và phương pháp thế",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 7–12. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "2.1",
@@ -19302,6 +19399,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Trục căn ở mẫu và rút gọn căn thức",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 17–21. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng. Bài 7.10 đã có ở phiếu cuối năm tập 2, đề 1, câu B.1.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "6.1",
@@ -19641,6 +19739,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Phương pháp cộng đại số và bài toán lập hệ",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 13–17. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "4.1",
@@ -19880,6 +19979,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Căn bậc ba",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 22–23. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -20055,6 +20155,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập chương hệ phương trình bậc nhất hai ẩn",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 18–20. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -20232,6 +20333,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập chương căn thức",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 24–27. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -20534,6 +20636,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Đọc đồ thị và tính chất hàm số bậc nhất",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 44–47. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -20708,6 +20811,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Hàm số bình phương và tham số",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 32–34. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -20883,6 +20987,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Đồ thị parabol và giao điểm",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 35–37. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -21060,6 +21165,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Hệ số góc và tính đơn điệu của hàm bậc nhất",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 48–50. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -21243,6 +21349,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Nhận dạng và giải phương trình bậc hai",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 37–39. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -21439,6 +21546,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Đọc đồ thị và lập phương trình đường thẳng",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 51–54. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -21616,6 +21724,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Công thức nghiệm và biệt thức",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 40–41. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -21788,6 +21897,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Hệ thức Vi-ét, tổng và tích của hai nghiệm",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 42–44, đối chiếu hướng dẫn giải trang PDF 61–63. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -21994,6 +22104,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Vị trí tương đối, đồng quy và góc nghiêng của đường thẳng",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 56–59. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -22169,6 +22280,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Phương trình quy về phương trình bậc hai",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 45–46. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -22341,6 +22453,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Giải bài toán bằng cách lập phương trình",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 47–48. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -22430,6 +22543,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập chương IV: parabol, phương trình bậc hai và bài toán thực tế",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 49–51. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -22620,6 +22734,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập chương II: hàm số bậc nhất và đồ thị",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 60–64. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -22966,6 +23081,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Hệ thức về cạnh và đường cao trong tam giác vuông",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 86–88, hướng dẫn 100–103. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -23138,6 +23254,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Góc ở tâm và số đo cung",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 71–73, hướng dẫn 93–96. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
@@ -23310,6 +23427,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Tỉ số lượng giác và hai góc phụ nhau",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 89–92, hướng dẫn 103–105. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 1",
     "questions": [
       {
         "sourceNumber": "1",
@@ -23482,6 +23600,7 @@
     "tieu_de": "Phiếu ôn tập Toán 9 · Liên hệ giữa cung và dây cung",
     "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
     "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 73–75, hướng dẫn 96–98. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "nguon_chan_trang": "Bài tập trắc nghiệm Toán 9, tập 2",
     "questions": [
       {
         "sourceNumber": "1",
