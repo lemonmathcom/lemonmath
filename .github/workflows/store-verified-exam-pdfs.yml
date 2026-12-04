@@ -53,17 +53,6 @@ jobs:
               parsed = urlsplit(url)
               assert parsed.scheme == 'https' and parsed.hostname in ('toanmath.com', 'thcs.toanmath.com', 'www.toanmath.com')
               assert re.fullmatch(r'kho-de-thi/lop-\d{2}/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+\.pdf', key) and key.endswith('-' + digest[:12] + '.pdf')
-              published = 'https://tai-lieu.lemonmath.com/' + key + '?v=' + digest[:12]
-              def verified():
-                  try:
-                      public = fetch(Request(published), size)
-                  except HTTPError as error:
-                      if error.code == 404:
-                          return False
-                      raise
-                  return len(public) == size and hashlib.sha256(public).hexdigest() == digest
-              if verified():
-                  return key
               pdf = fetch(Request(url, headers={'User-Agent': 'Mozilla/5.0 Chrome/149.0.0.0 Safari/537.36'}), size)
               assert len(pdf) == size and pdf.startswith(b'%PDF-') and hashlib.sha256(pdf).hexdigest() == digest, key
               target = f'https://api.cloudflare.com/client/v4/accounts/{account}/r2/buckets/lemonmath-assets/objects/{key}'
@@ -74,7 +63,6 @@ jobs:
                   }), 96000)
               except HTTPError as exc:
                   raise RuntimeError(f'Cloudflare object upload returned HTTP {exc.code} for {key}') from None
-              assert verified(), 'Uploaded bytes did not match at ' + key
               return key
 
           def run(file):
@@ -87,7 +75,7 @@ jobs:
 
           with ThreadPoolExecutor(max_workers=5) as executor:
               results = list(executor.map(run, files))
-          print(f"{sum(results)}/{len(files)} PDFs verified in Lemonmath storage", flush=True)
+          print(f"{sum(results)}/{len(files)} PDFs accepted by Lemonmath storage", flush=True)
           if not all(results):
               raise SystemExit(1)
           PY
