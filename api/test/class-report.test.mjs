@@ -214,6 +214,47 @@ test('monthly exports respect Vietnam-local month boundaries and the retained ye
   }
 });
 
+test('school year exports run from September through August, subject to data retention', async (t) => {
+  let now = Date.parse('2027-09-06T12:00:00+07:00');
+  t.mock.method(Date, 'now', () => now);
+  const { sql, db, work, attempt } = fixture();
+  t.after(() => sql.close());
+  sql.prepare('UPDATE sessions SET expires_at = ?').run(now + DAY);
+  const september = Date.parse('2026-09-01T00:00:00+07:00');
+  const following = Date.parse('2027-09-01T00:00:00+07:00');
+  const january = Date.parse('2026-01-01T00:00:00+07:00');
+  work('AUGEND', 'home', september - 1);
+  work('SEPBGN', 'test', september);
+  work('AUGNEW', 'home', following - 1);
+  work('SEPNEW', 'home', following);
+  const insertArchive = sql.prepare("INSERT INTO class_report_assignments (id, class_id, title, mode, open_at, close_at, created_at) VALUES (?, 'room', 'Archived homework', 'home', ?, ?, ?)");
+  insertArchive.run('JANARC', january - MINUTE, january, january - MINUTE);
+  insertArchive.run('DECARC', january - 2 * MINUTE, january - 1, january - 2 * MINUTE);
+  sql.prepare("INSERT INTO class_report_scores (assignment_id, student_id, submitted_at, score, max) VALUES ('JANARC', 'binh', ?, 1, 1)").run(january);
+  attempt('SEPBGN', 'binh', september - MINUTE, 1, 1);
+  const query = '?export=xlsx&scope=school-year&year=';
+  const exported = await getReport(db, owner, query + '2026');
+  assert.equal(exported.status, 200);
+  assert.equal(exported.payload.export_scope, 'school-year');
+  assert.equal(exported.payload.roster.length, 3);
+  const [period] = exported.payload.weeks;
+  assert.equal(period.start, september);
+  assert.equal(period.end, following);
+  assert.deepEqual(period.work.map((row) => row.code), ['SEPBGN', 'AUGNEW']);
+  assert.equal(period.average, 10);
+  const prior = await getReport(db, owner, query + '2025');
+  assert.deepEqual(prior.payload.weeks[0].work.map((row) => row.code), ['JANARC', 'AUGEND']);
+  assert.equal(prior.payload.weeks[0].students[1].results[0].score, 10);
+  assert.equal((await getReport(db, owner, query + '2027')).status, 200);
+  assert.equal((await getReport(db, other, query + '2026')).status, 404);
+  now = following - 1;
+  for (const invalid of ['', '2024', '2027', '2026.5', '2026–2027']) {
+    const rejected = await getReport(db, owner, query + invalid);
+    assert.equal(rejected.status, 400);
+    assert.equal(rejected.payload.error, 'report_period');
+  }
+});
+
 test('a semester export includes both selected Vietnam-local dates and accepts a range that crosses New Year', async (t) => {
   t.mock.method(Date, 'now', () => NOW);
   const { sql, db, work } = fixture();

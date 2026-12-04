@@ -25,6 +25,10 @@ export function reportMonthPeriod(year, month) {
   return calendarPeriod(year, month - 1, 1);
 }
 
+export function reportSchoolYearPeriod(year) {
+  return calendarPeriod(year, 8, 12);
+}
+
 function reportDayStart(value) {
   if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return NaN;
   const utc = Date.parse(value + 'T00:00:00Z');

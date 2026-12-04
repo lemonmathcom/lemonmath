@@ -32,7 +32,7 @@
  * and tidies study groups (members away 60 days, groups quiet for 90 days).
  */
 
-import { reportCalendar, reportCalendarPeriod, reportDateRange, reportMonthPeriod, reportWeeks, summarizeClassReport } from './class-report.js';
+import { reportCalendar, reportCalendarPeriod, reportDateRange, reportMonthPeriod, reportSchoolYearPeriod, reportWeeks, summarizeClassReport } from './class-report.js';
 import { generateInsightHint, insightPrompt } from './insight.js';
 
 const MIN = 60e3, DAY = 864e5;
@@ -523,6 +523,11 @@ async function classReport(req, env, classId, query) {
       if (quarter !== null && (!Number.isInteger(quarter) || quarter < 1 || quarter > (year === today.year ? today.quarter : 4))) fail(400, 'report_period');
       periods = [reportCalendarPeriod(year, quarter)];
     }
+  } else if (scope === 'school-year') {
+    const year = Number(query.get('year'));
+    const today = reportCalendar(now), current = today.year - Number(today.month < 9);
+    if (!Number.isInteger(year) || year < today.year - 2 || year > current) fail(400, 'report_period');
+    periods = [reportSchoolYearPeriod(year)];
   } else if (scope === 'semester') {
     const period = reportDateRange(query.get('from'), query.get('to'));
     if (!period || period.start < reportCalendarPeriod(reportCalendar(now).year - 1).start) fail(400, 'report_period');
@@ -540,7 +545,8 @@ async function classReportData(env, classId, { studentId = null, now = Date.now(
   const lastEnd = weeks[weeks.length - 1].end;
   const reportPeriods = studentId === null ? weeks : weeks.concat({ start: lastEnd, end: Infinity });
   const scope = 'a.class_id = ? AND a.close_at >= ? AND a.close_at < ? AND a.open_at <= ?';
-  const args = [classId, weeks[0].start, studentId === null ? lastEnd : Number.MAX_SAFE_INTEGER, now];
+  const retainedSince = exportDetails ? reportCalendarPeriod(reportCalendar(now).year - 1).start : weeks[0].start;
+  const args = [classId, Math.max(weeks[0].start, retainedSince), studentId === null ? lastEnd : Number.MAX_SAFE_INTEGER, now];
   const liveScope = scope + (exportDetails ? '' : ' AND a.purge_at >= ?');
   const liveArgs = exportDetails ? args : args.concat(now);
   const due = 'MIN(a.close_at, CASE WHEN a.duration_min > 0 THEN x.started_at + a.duration_min * ? ELSE a.close_at END) + ? < ?';

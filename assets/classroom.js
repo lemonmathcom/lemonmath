@@ -527,6 +527,8 @@
     exportScope: 'Phạm vi báo cáo', exportCurrent: 'Tuần đang xem', exportFour: 'Cả 4 tuần', exportFourFile: '4-tuan',
     exportQuarter: 'Theo quý', exportYear: 'Theo năm', exportPeriod: 'Kỳ báo cáo',
     exportMonth: 'Theo tháng', exportMonthName: 'Trung bình tháng', exportMonthField: 'Tháng', exportYearField: 'Năm',
+    exportSchoolYear: 'Theo năm học', exportSchoolYearName: 'Trung bình năm học', exportSchoolYearField: 'Năm học', exportSchoolYearFile: 'nam-hoc',
+    exportSchoolYearNote: 'Kỳ báo cáo năm học tính từ ngày 01/09 đến hết ngày 31/08 năm sau theo giờ Việt Nam.',
     exportSemester: 'Theo học kỳ', exportSemesterName: 'Trung bình học kỳ', exportSemesterFile: 'hoc-ky',
     exportFrom: 'Từ ngày', exportTo: 'Đến ngày',
     exportDatesInvalid: 'Thầy cô chọn ngày bắt đầu và ngày kết thúc trong phạm vi lưu trữ. Ngày kết thúc phải từ ngày bắt đầu trở đi.',
@@ -555,6 +557,8 @@
     exportScope: 'Report range', exportCurrent: 'Week being viewed', exportFour: 'All 4 weeks', exportFourFile: '4-weeks',
     exportQuarter: 'By quarter', exportYear: 'By year', exportPeriod: 'Report period',
     exportMonth: 'By month', exportMonthName: 'Monthly averages', exportMonthField: 'Month', exportYearField: 'Year',
+    exportSchoolYear: 'By school year', exportSchoolYearName: 'School year averages', exportSchoolYearField: 'School year', exportSchoolYearFile: 'school-year',
+    exportSchoolYearNote: 'The reporting year runs from 1 September through 31 August of the following year, Vietnam time.',
     exportSemester: 'By semester', exportSemesterName: 'Semester averages', exportSemesterFile: 'semester',
     exportFrom: 'Start date', exportTo: 'End date',
     exportDatesInvalid: 'Choose dates within the reporting window. The end date must be on or after the start date.',
@@ -614,7 +618,8 @@
         });
       });
     });
-    var termSheets = { month: R.exportMonthName, quarter: R.exportQuarterName, year: R.exportYearName, semester: R.exportSemesterName };
+    var termSheets = { month: R.exportMonthName, quarter: R.exportQuarterName, year: R.exportYearName,
+      semester: R.exportSemesterName, 'school-year': R.exportSchoolYearName };
     var term = termSheets[report.export_scope];
     var periodTitle = term ? R.exportPeriodTitle : R.exportWeek;
     var sheets = [
@@ -625,8 +630,12 @@
       { name: R.exportProgress, headers: [periodTitle, T.sname, SR.code, R.exportAssigned, R.submitted, R.exportOverdue, R.exportRate],
         widths: [27, 32, 27, 22, 16, 14, 17], numbers: { 6: 4 }, rows: progress }
     ];
-    if (term) sheets.push({ name: R.exportPeriodSheet, headers: [R.exportPeriodTitle, R.exportSnapshot, R.exportCoverage], widths: [30, 25, 139],
-      rows: [[date.format(report.weeks[0].start) + ' – ' + date.format(report.weeks[0].end - 1), dateTime.format(report.now), R.exportCoverageNote]] });
+    if (term) {
+      var coverage = [[date.format(report.weeks[0].start) + ' – ' + date.format(report.weeks[0].end - 1), dateTime.format(report.now), R.exportCoverageNote]];
+      if (report.export_scope === 'school-year') coverage.push([null, null, R.exportSchoolYearNote]);
+      sheets.push({ name: R.exportPeriodSheet, headers: [R.exportPeriodTitle, R.exportSnapshot, R.exportCoverage], widths: [30, 25, 139],
+        rows: coverage });
+    }
     return sheets;
   }
   function reportTab(c, weekStart) {
@@ -650,12 +659,13 @@
         '<option value="week">' + R.exportCurrent + '</option><option value="four" selected>' + R.exportFour + '</option>' +
         '<option value="month">' + R.exportMonth + '</option>' +
         '<option value="quarter">' + R.exportQuarter + '</option><option value="year">' + R.exportYear + '</option>' +
-        '<option value="semester">' + R.exportSemester + '</option></select></label>' +
+        '<option value="semester">' + R.exportSemester + '</option><option value="school-year">' + R.exportSchoolYear + '</option></select></label>' +
         '<label id="cr-report-period-field" hidden><span id="cr-report-period-label">' + R.exportPeriod + '</span> <select id="cr-report-period" disabled></select></label>' +
         '<label id="cr-report-month-field" hidden>' + R.exportMonthField + ' <select id="cr-report-month" disabled></select></label>' +
         '<label id="cr-report-from-field" hidden>' + R.exportFrom + ' <input id="cr-report-from" type="date" required disabled></label>' +
         '<label id="cr-report-to-field" hidden>' + R.exportTo + ' <input id="cr-report-to" type="date" required disabled></label>' +
         '<button type="submit" class="btn btn-outline" id="cr-report-xlsx">' + R.exportLabel + '</button></form>' +
+        '<p class="tool-mini cr-report-export-status" id="cr-report-school-year-note" hidden>' + R.exportSchoolYearNote + '</p>' +
         '<p class="tool-mini cr-report-export-status" id="cr-report-coverage" hidden>' + R.exportCoverageNote + '</p>' +
         '<p class="tool-msg cr-report-export-status" id="cr-report-export-status" role="status"></p>' +
         '<div class="cr-report-trend"><h4>' + R.trend + '</h4><div class="cr-report-weeks">' +
@@ -689,11 +699,12 @@
       fromInput.max = toInput.max = '9999-12-31';
       fromInput.addEventListener('input', function () { toInput.min = fromInput.value || fromInput.min; });
       scopeSelect.addEventListener('change', function () {
-        var scope = scopeSelect.value, monthly = scope === 'month';
-        var term = monthly || scope === 'quarter' || scope === 'year';
+        var scope = scopeSelect.value, monthly = scope === 'month', schoolYear = scope === 'school-year';
+        var term = monthly || scope === 'quarter' || scope === 'year' || schoolYear;
         var semester = scope === 'semester';
         $('#cr-report-period-field', body).hidden = !term;
-        $('#cr-report-period-label', body).textContent = monthly ? R.exportYearField : R.exportPeriod;
+        $('#cr-report-period-label', body).textContent = schoolYear ? R.exportSchoolYearField : monthly ? R.exportYearField : R.exportPeriod;
+        $('#cr-report-school-year-note', body).hidden = !schoolYear;
         $('#cr-report-month-field', body).hidden = !monthly;
         $('#cr-report-from-field', body).hidden = $('#cr-report-to-field', body).hidden = !semester;
         $('#cr-report-coverage', body).hidden = !term && !semester;
@@ -703,6 +714,14 @@
         periodSelect.replaceChildren();
         if (!term) return;
         var viewed = reportLocalDay(Math.min(report.now, week.start + 3 * 86400000));
+        if (schoolYear) {
+          var current = currentYear - Number(currentMonth < 9);
+          var selectedYear = viewed.getUTCFullYear() - Number(viewed.getUTCMonth() < 8);
+          for (var year = current; year >= currentYear - 2; year--) {
+            periodSelect.add(new Option(year + '–' + (year + 1), String(year), false, year === selectedYear));
+          }
+          return;
+        }
         for (var year = currentYear; year >= currentYear - 1; year--) {
           if (scope === 'year' || monthly) periodSelect.add(new Option(String(year), String(year), false, year === viewed.getUTCFullYear()));
           else {
@@ -724,6 +743,10 @@
         if (scope === 'week') query.set('start', String(week.start));
         if (scope === 'year' || scope === 'quarter') query.set('year', terms[0]);
         if (scope === 'quarter') query.set('quarter', terms[1]);
+        if (scope === 'school-year') {
+          query.set('year', range);
+          range = R.exportSchoolYearFile + '-' + range + '-' + (Number(range) + 1);
+        }
         if (scope === 'month') {
           query.set('year', range);
           query.set('month', monthSelect.value);
