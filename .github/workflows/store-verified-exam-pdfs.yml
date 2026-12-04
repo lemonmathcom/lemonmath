@@ -1,4 +1,4 @@
-name: Store 209 verified exam PDFs
+name: Store verified exam PDFs
 
 on:
   push:
@@ -31,7 +31,7 @@ jobs:
           token = os.environ['CLOUDFLARE_API_TOKEN'].strip().strip("\"'")
           assert re.fullmatch(r'[a-f0-9]{32}', account) and token, 'Cloudflare deployment credentials are unavailable'
           files = [row['storage'] for row in json.load(open('data/library-web-papers.json', encoding='utf-8'))]
-          assert len(files) == len({file['key'] for file in files}) == 209
+          assert files and len(files) == len({file['key'] for file in files})
 
           def fetch(request, max_size):
               for attempt in range(3):
