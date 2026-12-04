@@ -23,7 +23,7 @@ The 2026 notice specifies a 180-minute written exam. Literature forms the compul
 | CA3 | Biology |
 | CA4 | Geography |
 
-Check preliminary screening requirements, paper codes and how the result is combined in the ministry's and school's notices. The official 2025 samples let you practise the question types. When rehearsing a complete sitting, use the format confirmed for the year you are taking the exam.
+Check preliminary screening requirements, paper codes and how the result is combined in the ministry's and school's notices. The People’s Public Security Political Academy has published 2026 sample papers for all four codes. When rehearsing a complete sitting, use the format confirmed for the year you are taking the exam.
 
 ## How to prepare for the maths
 
@@ -38,6 +38,8 @@ Use one line in your error log for each mistake. Include the topic, what you did
 Set a timer before you practise and note the point at which you first get stuck. After each question, choose one thing to improve: reading the question, selecting a method or carrying out the calculation. For example, if your equation was right but the percentage was wrong, try again with different numbers and estimate the result before using a calculator. Two days later, solve the missed question from a blank page and compare your reasoning with your first attempt.
 
 ## Practice with worked solutions
+
+Open the [selected questions from the bank](/exams/question-bank/bo-cong-an/chon-loc/) or try the [new questions in the exam style](/exams/question-bank/bo-cong-an/cau-hoi-moi/).
 
 Lemonmath wrote these short tasks to help you practise individual skills. Try each task, use the hint if you get stuck, then open the solution to check your reasoning.
 
@@ -74,6 +76,7 @@ The chance of three tails is $(1/2)^3=1/8$. Subtract from one to get $7/8$.
 ## Official sources and sample papers
 
 - [Ministry of Public Security's 2026 admissions and exam format](https://www.mps.gov.vn/bai-viet/thong-tin-tuyen-sinh-cac-hoc-vien-truong-cong-an-nhan-dan-nam-2026-1773897621)
+- [2026 CA1–CA4 samples posted by the People’s Public Security Political Academy](https://hvctcand.bocongan.gov.vn/thong-bao-de-thi-minh-hoa-ky-thi-tuyen-sinh-chinh-quy-tuyen-moi-trong-cand-nam-2026-8637)
 - [CA1–CA4 samples published by the ministry in 2025](https://mps.gov.vn/bai-viet/bo-cong-an-cong-bo-de-thi-tham-khao-ky-thi-danh-gia-tuyen-sinh-cong-an-nhan-dan-nam-2025-d2-t43425)
 
 See the [comparison and exam selection guide](lesson:dgnl-tong-quan).

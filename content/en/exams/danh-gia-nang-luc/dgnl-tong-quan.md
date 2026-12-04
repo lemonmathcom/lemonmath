@@ -27,6 +27,17 @@ If your preferred university accepts several assessment results, start with the 
 | [SP2E](lesson:sp2e-huong-dan) | Hanoi Pedagogical University 2 | Maths: 90 minutes, objective questions on computer. | 2026 notice |
 | [Ministry of Public Security](lesson:bai-thi-bo-cong-an-huong-dan) | Ministry of Public Security | Compulsory objective maths. Whole test: 180 minutes, written exam. | 2026 notice |
 
+## Practice collections by assessment
+
+- [HSA · VNU Hanoi](/exams/question-bank/hsa/)
+- [V-ACT · VNU-HCM](/exams/question-bank/vact/)
+- [TSA · Hanoi University of Science and Technology](/exams/question-bank/tsa/)
+- [SPT · Hanoi National University of Education](/exams/question-bank/spt/)
+- [H-SCA · Ho Chi Minh City University of Education](/exams/question-bank/h-sca/)
+- [V-SAT · University entrance assessment](/exams/question-bank/v-sat/)
+- [SP2E · Hanoi Pedagogical University 2](/exams/question-bank/sp2e/)
+- [Ministry of Public Security assessment](/exams/question-bank/bo-cong-an/)
+
 ## Choose an assessment for your target programme
 
 1. **Record the university, programme and admissions year.** On the admissions site, find the relevant route and confirm the programme code. The same institution may accept an assessment for several courses with different conditions.

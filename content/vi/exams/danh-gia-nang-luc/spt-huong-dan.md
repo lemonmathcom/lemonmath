@@ -30,6 +30,8 @@ Sau một buổi luyện, chọn một câu sai và viết ra bước đầu ti�
 
 ## Luyện tập có lời giải
 
+Mở [câu hỏi chọn lọc từ ngân hàng](/vi/on-thi/ngan-hang/spt/chon-loc/) hoặc [câu hỏi mới theo dạng đề](/vi/on-thi/ngan-hang/spt/cau-hoi-moi/).
+
 Các câu dưới đây do Lemonmath biên soạn để luyện từng kỹ năng. Bạn hãy tự làm, dùng gợi ý khi bí rồi mở lời giải để đối chiếu.
 
 :::exercise Giải phương trình có căn

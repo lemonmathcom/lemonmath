@@ -27,6 +27,17 @@ Nếu trường bạn muốn học nhận điểm nhiều kỳ thi, hãy bắt �
 | [SP2E](lesson:sp2e-huong-dan) | ĐH Sư phạm Hà Nội 2 | Toán: 90 phút, trắc nghiệm trên máy. | Thông báo 2026 |
 | [Bài thi Bộ Công an](lesson:bai-thi-bo-cong-an-huong-dan) | Bộ Công an | Toán là trắc nghiệm bắt buộc. Toàn bài: 180 phút, thi viết. | Thông báo 2026 |
 
+## Bộ câu hỏi ôn tập theo kỳ thi
+
+- [HSA · ĐHQG Hà Nội](/vi/on-thi/ngan-hang/hsa/)
+- [V-ACT · ĐHQG TP.HCM](/vi/on-thi/ngan-hang/vact/)
+- [TSA · ĐH Bách khoa Hà Nội](/vi/on-thi/ngan-hang/tsa/)
+- [SPT · ĐH Sư phạm Hà Nội](/vi/on-thi/ngan-hang/spt/)
+- [H-SCA · ĐH Sư phạm TP.HCM](/vi/on-thi/ngan-hang/h-sca/)
+- [V-SAT · Đánh giá đầu vào đại học](/vi/on-thi/ngan-hang/v-sat/)
+- [SP2E · ĐH Sư phạm Hà Nội 2](/vi/on-thi/ngan-hang/sp2e/)
+- [Bài thi đánh giá của Bộ Công an](/vi/on-thi/ngan-hang/bo-cong-an/)
+
 ## Chọn kỳ thi theo ngành bạn muốn học
 
 1. **Ghi trường, ngành và năm xét tuyển.** Trên cổng tuyển sinh, tìm phương thức sử dụng điểm kỳ thi và đối chiếu mã ngành. Một trường có thể dùng cùng một kỳ thi cho nhiều ngành nhưng đặt điều kiện khác nhau theo ngành.

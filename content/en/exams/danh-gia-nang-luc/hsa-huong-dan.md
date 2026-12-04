@@ -36,6 +36,8 @@ Set a timer before you practise and note the point at which you first get stuck.
 
 ## Practice with worked solutions
 
+Open the [selected questions from the bank](/exams/question-bank/hsa/chon-loc/) or try the [new questions in the exam style](/exams/question-bank/hsa/cau-hoi-moi/).
+
 Lemonmath wrote these short tasks to help you practise individual skills. Try each task, use the hint if you get stuck, then open the solution to check your reasoning.
 
 :::exercise Weighted mean

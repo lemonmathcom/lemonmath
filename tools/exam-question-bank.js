@@ -3,20 +3,23 @@
 const { marked } = require('marked');
 const katex = require('katex');
 const { esc, render } = require('./render.js');
-const { exams } = require('../data/question-bank-exams.json');
+const { exams: originalExams } = require('../data/question-bank-exams.json');
+const vietnamExams = require('../data/question-bank-vietnam.json');
 
 const WORDS = {
   en: {
     title: 'Exam question bank', examPrep: 'Exam preparation', question: 'Question',
-    solution: 'Answer and solution', answer: 'Answer', topics: 'Topics', type: {
-      mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written response'
+    solution: 'Answer and solution', answer: 'Answer', topics: 'Topics', sources: 'Reference material',
+    bankSource: 'Original question in the Lemonmath bank', type: {
+      mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written response', match: 'Matching'
     },
     count: (n) => n.toLocaleString('en') + (n === 1 ? ' question' : ' questions')
   },
   vi: {
     title: 'Ngân hàng câu hỏi ôn thi', examPrep: 'Ôn thi', question: 'Câu',
-    solution: 'Đáp án và lời giải', answer: 'Đáp án', topics: 'Chủ đề', type: {
-      mc: 'Trắc nghiệm', tf: 'Đúng hoặc sai', sa: 'Trả lời ngắn', tl: 'Tự luận'
+    solution: 'Đáp án và lời giải', answer: 'Đáp án', topics: 'Chủ đề', sources: 'Tài liệu tham khảo',
+    bankSource: 'Xem câu gốc trong ngân hàng Lemonmath', type: {
+      mc: 'Trắc nghiệm', tf: 'Đúng hoặc sai', sa: 'Trả lời ngắn', tl: 'Tự luận', match: 'Ghép hợp'
     },
     count: (n) => n.toLocaleString('vi') + ' câu'
   }
@@ -24,6 +27,34 @@ const WORDS = {
 
 const questionCount = (exam) => Object.values(exam.topics).reduce((sum, topic) => sum + topic.questions.length, 0);
 const types = 'ABCDE';
+
+const originalById = new Map(originalExams.map((exam) => [exam.id, exam]));
+const vietnamById = new Map(vietnamExams.map((exam) => {
+  const original = originalById.get(exam.id);
+  const selected = exam.selected.map(([sourceId, topicId, number], index) => {
+    const question = originalById.get(sourceId)?.topics[topicId]?.questions.find((item) => item.no === number);
+    if (!question) throw new Error(`Missing exam bank question ${sourceId}/${topicId}/${number}`);
+    return { ...question, no: index + 1, source: `${sourceId}/${topicId}/#cau-${number}` };
+  });
+  const topics = {
+    'chon-loc': {
+      title: { vi: 'Câu hỏi chọn lọc từ ngân hàng', en: 'Selected questions from the bank' },
+      questions: selected
+    },
+    'cau-hoi-moi': {
+      title: { vi: 'Câu hỏi mới theo dạng đề', en: 'New questions in the exam style' },
+      questions: exam.questions
+    },
+    ...original?.topics
+  };
+  return [exam.id, { id: exam.id, title: original?.title || exam.title, topics, sources: exam.sources }];
+}));
+const exams = [
+  ...originalExams.map((exam) => vietnamById.get(exam.id) || exam),
+  ...[...vietnamById.values()].filter((exam) => !originalById.has(exam.id))
+];
+const uniqueQuestionCount = originalExams.reduce((sum, exam) => sum + questionCount(exam), 0) +
+  vietnamExams.reduce((sum, exam) => sum + exam.questions.length, 0);
 
 // Authored question blocks do not include their private CHECK code.
 function markdown(value, lang, key) {
@@ -40,24 +71,26 @@ function examBankPages(lang, root, examRoot) {
   const linkList = (entries) => '<ul>' + entries.map((entry) => '<li>' + entry + '</li>').join('\n') + '</ul>';
   const crumb = (...links) => '<nav class="crumbs" aria-label="' + esc(labels.examPrep) + '">' + links.join(' › ') + '</nav>';
   const pages = [];
-  const total = exams.reduce((acc, exam) => acc + questionCount(exam), 0);
   pages.push({
     suffix: '', title: labels.title,
-    description: labels.count(total),
+    description: labels.count(uniqueQuestionCount),
     body: crumb(link(examRoot, labels.examPrep)) + '<header class="gradehead"><div><h1>' + esc(labels.title) + '</h1><p class="lead">' +
-      esc(labels.count(total)) + '</p></div></header><div class="prose">' +
+      esc(labels.count(uniqueQuestionCount)) + '</p></div></header><div class="prose">' +
       linkList(exams.map((exam) => link(root + exam.id + '/', exam.title[lang]) + ' · ' + esc(labels.count(questionCount(exam))))) + '</div>'
   });
 
   for (const exam of exams) {
     const examUrl = root + exam.id + '/';
     const topics = Object.entries(exam.topics);
+    const sources = exam.sources?.length
+      ? '<h2>' + esc(labels.sources) + '</h2>' + linkList(exam.sources.map((source) => link(source.url, source.title[lang])))
+      : '';
     pages.push({
       suffix: exam.id, title: exam.title[lang], description: labels.count(questionCount(exam)),
       body: crumb(link(root, labels.title)) + '<header class="gradehead"><div><h1>' + esc(exam.title[lang]) +
         '</h1><p class="lead">' + esc(labels.count(questionCount(exam))) + '</p></div></header><div class="prose"><h2>' +
         esc(labels.topics) + '</h2>' + linkList(topics.map(([id, topic]) =>
-          link(examUrl + id + '/', topic.title[lang]) + ' · ' + esc(labels.count(topic.questions.length)))) + '</div>'
+          link(examUrl + id + '/', topic.title[lang]) + ' · ' + esc(labels.count(topic.questions.length)))) + sources + '</div>'
     });
     for (const [id, topic] of topics) {
       const key = lang + '/' + exam.id + '/' + id;
@@ -68,12 +101,13 @@ function examBankPages(lang, root, examRoot) {
           const label = question.type === 'tf' ? types[index].toLowerCase() + ')' : types[index] + '.';
           return '<div><b>' + label + '</b> ' + renderPart(value, 'option ' + label).replace(/^<p>|<\/p>\s*$/g, '') + '</div>';
         }).join('');
+        const sourceLink = question.source ? '<p>' + link(root + question.source, labels.bankSource) + '</p>' : '';
         return '<section class="box box-exercise" id="cau-' + question.no + '"><h2 class="box-title"><span class="box-kind">' +
           esc(labels.question + ' ' + question.no) + '</span> ' + esc(labels.type[question.type]) + '</h2><div class="box-body">' +
           renderPart(item.prompt, 'prompt') + (options ? '<div class="mc-opts cols-1">' + options + '</div>' : '') +
           '<details class="box box-solution"><summary>' + esc(labels.solution) + '</summary><div class="box-body">' +
           renderPart('**' + labels.answer + ':** ' + item.answer, 'answer') + renderPart(item.solution, 'solution') +
-          '</div></details></div></section>';
+          '</div></details>' + sourceLink + '</div></section>';
       });
       pages.push({
         suffix: exam.id + '/' + id, title: topic.title[lang], description: exam.title[lang] + ' · ' + labels.count(topic.questions.length),

@@ -23,7 +23,7 @@ Thông báo năm 2026 nêu tổng thời gian 180 phút, hình thức thi viết
 | CA3 | Sinh học |
 | CA4 | Địa lí |
 
-Tra điều kiện sơ tuyển, mã bài và cách kết hợp kết quả qua thông báo của Bộ và trường bạn muốn vào. Các đề tham khảo của Bộ năm 2025 giúp luyện theo dạng. Khi mô phỏng cả buổi thi, dùng cấu trúc được công bố cho năm bạn dự thi.
+Tra điều kiện sơ tuyển, mã bài và cách kết hợp kết quả qua thông báo của Bộ và trường bạn muốn vào. Học viện Chính trị CAND đã đăng đề minh họa cho cả bốn mã năm 2026. Khi mô phỏng cả buổi thi, dùng cấu trúc được công bố cho năm bạn dự thi.
 
 ## Ôn Toán theo từng bước
 
@@ -36,6 +36,8 @@ Sau một buổi luyện, chọn một câu sai và viết ra bước đầu ti�
 Đặt hẹn giờ trước khi luyện và ghi lại thời điểm bạn bắt đầu bí. Sau mỗi câu, đánh dấu một trong ba việc cần sửa: đọc đề, chọn cách giải hoặc tính toán. Ví dụ, nếu bạn có phương trình đúng nhưng tính nhầm phần trăm, hãy làm lại với số khác và ước lượng kết quả trước khi bấm máy. Sau hai ngày, làm lại câu sai từ trang trắng rồi so sánh với lần đầu.
 
 ## Luyện tập có lời giải
+
+Mở [câu hỏi chọn lọc từ ngân hàng](/vi/on-thi/ngan-hang/bo-cong-an/chon-loc/) hoặc [câu hỏi mới theo dạng đề](/vi/on-thi/ngan-hang/bo-cong-an/cau-hoi-moi/).
 
 Các câu dưới đây do Lemonmath biên soạn để luyện từng kỹ năng. Bạn hãy tự làm, dùng gợi ý khi bí rồi mở lời giải để đối chiếu.
 
@@ -72,6 +74,7 @@ Cả ba lần đều sấp có xác suất $(1/2)^3=1/8$. Xác suất cần tìm
 ## Nguồn chính thức và đề tham khảo
 
 - [Thông tin tuyển sinh và cấu trúc bài thi 2026 của Bộ Công an](https://www.mps.gov.vn/bai-viet/thong-tin-tuyen-sinh-cac-hoc-vien-truong-cong-an-nhan-dan-nam-2026-1773897621)
+- [Đề minh họa CA1–CA4 năm 2026 do Học viện Chính trị CAND đăng](https://hvctcand.bocongan.gov.vn/thong-bao-de-thi-minh-hoa-ky-thi-tuyen-sinh-chinh-quy-tuyen-moi-trong-cand-nam-2026-8637)
 - [Đề tham khảo CA1–CA4 do Bộ Công an công bố năm 2025](https://mps.gov.vn/bai-viet/bo-cong-an-cong-bo-de-thi-tham-khao-ky-thi-danh-gia-tuyen-sinh-cong-an-nhan-dan-nam-2025-d2-t43425)
 
 Xem thêm [bảng so sánh và cách chọn kỳ thi](lesson:dgnl-tong-quan).

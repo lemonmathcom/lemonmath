@@ -647,7 +647,7 @@ function dropboxLibraryPages(lang) {
 
 function writeExamBank(lang) {
   const dir = examBankDir(lang), alternate = examBankDir(other(lang));
-  const lastmod = isoDay(gitDate('data/question-bank-exams.json'));
+  const lastmod = maxDay(['data/question-bank-exams.json', 'data/question-bank-vietnam.json'].map((file) => isoDay(gitDate(file))));
   for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/')) {
     const d = px.join(dir, page.suffix), alt = px.join(alternate, page.suffix);
     put(lang, d, alt, shell({
