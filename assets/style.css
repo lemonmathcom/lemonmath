@@ -506,7 +506,7 @@ pre { max-width: 100%; overflow-x: auto; padding: 12px 14px; border: 2px solid v
 .katex-wide { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: bottom; padding: 2px 0; -webkit-overflow-scrolling: touch; }
 @media screen {
   /* Keep each inline formula together. Only a formula wider than its container needs to scroll. */
-  :is(.mpb-content, .mpb-choices, .qz-q, .qz-expl, .qz-keys) .katex:not(.katex-display > .katex) {
+  :is(.mpb-content, .mpb-choices, .qz-q, .qz-tf, .qz-expl, .qz-keys) .katex:not(.katex-display > .katex) {
     display: inline-flex;
     max-width: 100%;
     white-space: nowrap;
@@ -522,6 +522,22 @@ pre { max-width: 100%; overflow-x: auto; padding: 12px 14px; border: 2px solid v
 .qz-opts label { white-space: normal; }
 .qz-opts input, .qz-tf input { flex: none; width: 20px; height: 20px; margin: 4px 0 0; accent-color: var(--lvl); }
 .qz-tf td:nth-child(n+2) { width: auto; }
+@media screen {
+  .prose .qz-tf { display: table; table-layout: fixed; }
+  .qz-tf td:nth-child(n+2) { width: 4.75em; }
+
+  @container (max-width: 420px) {
+    .prose .qz-tf, .qz-tf > tbody { display: block; }
+    .qz-tf tr {
+      display: grid;
+      grid-template-columns: max-content minmax(0, 1fr);
+      border-bottom: 1px solid var(--line);
+    }
+    .qz-tf td { border: 0; }
+    .qz-tf td:first-child { grid-column: 1 / -1; min-width: 0; }
+    .qz-tf td:nth-child(n+2) { width: auto; }
+  }
+}
 .qz-submit, .qz-retry { min-height: 44px; }
 
 /* the top bar never grows wider than the screen: search folds into a button below 1400px (seven menu items, 20/11/2026) */
