@@ -10,6 +10,6 @@ Lessons are Markdown files in `content/en/g10/` and `content/vi/g10/` (one pair 
 - Preview locally (Node.js 20 or newer): `npm ci && npm start`, then open http://localhost:8000
 - Hướng dẫn tiếng Việt: [HUONG-DAN.md](HUONG-DAN.md)
 
-## Insight
+## Adaptive practice
 
 Open `/vi/insight/` or `/insight/` in the local preview. The built-in question bank handles adaptive practice, grading and review reminders on the current device. For GPT-6.2 Astra hints and feedback, set `OPENAI_API_KEY` as a Cloudflare Worker secret on `lemonmath-api` and deploy the updated Worker. For local Worker testing, build with `API_URL` pointing at the dev Worker and set `ALLOW_LOCALHOST=1` on that Worker. Run `node --test tools/test/insight.test.js` to check practice selection, grading and the AI request format.

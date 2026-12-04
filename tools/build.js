@@ -187,8 +187,8 @@ const studentResultsDir = (lang) => px.join(LANG[lang].prefix, lang === 'vi' ? '
 const journeyDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].journey);
 const insightDir = (lang) => px.join(LANG[lang].prefix, 'insight');
 const INSIGHT = {
-  vi: { desc: 'Toán lớp 1–12. Bài luyện vừa sức, gợi ý từng bước.', headline: 'Học toán theo nhịp của bạn.', menu: 'Bài luyện theo sức học của bạn' },
-  en: { desc: 'Math for grades 1–12. Practice at your level, with step-by-step hints.', headline: 'Math at your own pace.', menu: 'Practice that adapts to you' }
+  vi: { name: 'Bài luyện của bạn', desc: 'Toán lớp 1–12. Bài luyện vừa sức, gợi ý từng bước.', headline: 'Học toán theo nhịp của bạn.', menu: 'Bài luyện theo sức học của bạn' },
+  en: { name: 'Your practice', desc: 'Math for grades 1–12. Practice at your level, with step-by-step hints.', headline: 'Math at your own pace.', menu: 'Practice that adapts to you' }
 };
 const formulasDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].formulas);
 const arenaDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].arena);
@@ -472,7 +472,7 @@ function shell(o) {
   const worksheetTool = TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator');
   const D = T.navDesc;
   const item = (dir, text, desc, hash) => '<a href="' + relDir(d, dir) + (hash || '') + '"><b>' + esc(text) + '</b><small>' + esc(desc) + '</small></a>';
-  const practiceItems = [item(insightDir(lang), 'Insight', INSIGHT[lang].menu), item(journeyDir(lang), T.jrNav, D.journey), API_URL ? item(studentResultsDir(lang), T.studentResults, T.studentResultsDesc) : '',
+  const practiceItems = [item(insightDir(lang), INSIGHT[lang].name, INSIGHT[lang].menu), item(journeyDir(lang), T.jrNav, D.journey), API_URL ? item(studentResultsDir(lang), T.studentResults, T.studentResultsDesc) : '',
     practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '',
     worksheetTool ? item(toolDir(lang, worksheetTool), worksheetTool.name[lang], D.worksheet) : '', item(arenaDir(lang), T.arNav, D.arena),
     API_URL ? item(groupsDir(lang), T.grNav, D.groups) : '', item(questionBankDir(lang), questionBankText[lang].title, D.bank)].filter(Boolean);
@@ -483,7 +483,7 @@ function shell(o) {
     (TOOLS ? NL(toolsDir(lang), T.tlTop) : '') + NL(parentsDir(lang), T.parents) + group(T.teachMenuH, teach.map((x) => item(x.dir, x.name, x.desc, x.hash)), true);   // "About" stays in the footer
   const sideHead = (text) => '<p class="side-h">' + esc(text) + '</p>';
   const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') +
-    sideHead(T.navPractice) + NL(insightDir(lang), 'Insight') + NL(journeyDir(lang), T.jrNav) + (API_URL ? NL(studentResultsDir(lang), T.studentResults) : '') +
+    sideHead(T.navPractice) + NL(insightDir(lang), INSIGHT[lang].name) + NL(journeyDir(lang), T.jrNav) + (API_URL ? NL(studentResultsDir(lang), T.studentResults) : '') +
     (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') +
     (worksheetTool ? NL(toolDir(lang, worksheetTool), worksheetTool.name[lang]) : '') + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) : '') + questionBankLink +
     sideHead(T.navResources) + libraryLink + NL(formulasDir(lang), T.fcTitle) + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
@@ -711,7 +711,7 @@ function homePage(lang) {
       '<div class="gtiles">' + gs.map((g) => gradeTile(lang, d, g)).join('') + '</div></section>';
   };
   const body = '<section class="hero">\n<div class="hero-text">\n<h1>' + esc(T.h1) + '</h1>\n' +
-    '<p class="hero-actions"><a class="btn" href="#grades">' + esc(T.pickGrade) + '</a> <a class="btn btn-ghost" href="' + relDir(d, insightDir(lang)) + '">Insight</a> <a class="btn btn-ghost" href="' + relDir(d, libraryDir(lang)) + '">' + esc(libraryText[lang].nav) + '</a></p>\n<nav class="level-jump" aria-label="' + esc(T.pickGrade) + '">' + ['primary', 'middle', 'high'].map((l) => '<a class="btn btn-ghost" href="' + relDir(d, levelDir(lang, l)) + '">' + esc(T.levels[l][0]) + '</a>').join('') + '</nav>\n</div>\n' +
+    '<p class="hero-actions"><a class="btn" href="#grades">' + esc(T.pickGrade) + '</a> <a class="btn btn-ghost" href="' + relDir(d, insightDir(lang)) + '">' + esc(INSIGHT[lang].name) + '</a> <a class="btn btn-ghost" href="' + relDir(d, libraryDir(lang)) + '">' + esc(libraryText[lang].nav) + '</a></p>\n<nav class="level-jump" aria-label="' + esc(T.pickGrade) + '">' + ['primary', 'middle', 'high'].map((l) => '<a class="btn btn-ghost" href="' + relDir(d, levelDir(lang, l)) + '">' + esc(T.levels[l][0]) + '</a>').join('') + '</nav>\n</div>\n' +
     '<div class="hero-art" aria-hidden="true">' + mascot({ cls: 'hero-mascot', mood: 'wow' }) + '<span class="float f1">x²</span><span class="float f2">π</span><span class="float f3">∑</span><span class="float f4">√</span></div>\n</section>\n' +
     '<section class="off-promo" aria-labelledby="off-h"><div><h2 id="off-h">' + esc(T.offH) + '</h2><p>' + esc(T.offLead) + '</p></div>' +
     '<a href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offCta) + ' <span aria-hidden="true">→</span></a></section>\n' +
@@ -1131,14 +1131,13 @@ function insightPage(lang) {
   const d = insightDir(lang), alt = insightDir(other(lang)), copy = INSIGHT[lang];
   const body = `<article class="insight">
     <header class="in-hero">
-      <div class="in-intro"><p class="in-wordmark"><span aria-hidden="true">✦</span> Insight</p>
-      <h1>${esc(copy.headline)}</h1><p>${esc(copy.desc)}</p></div>
+      <div class="in-intro"><h1>${esc(copy.headline)}</h1><p>${esc(copy.desc)}</p></div>
       <div class="in-art" aria-hidden="true"><div class="in-orbit"></div><span class="in-formula">y = x²</span><span class="in-pi">π</span><span class="in-sqrt">√</span><span class="in-spark">✧</span></div>
     </header>
     <noscript><p>${esc(UI[lang].noJs)}</p></noscript>
     <div id="insight-app" data-bank="${relDir(d, teachersDir(lang))}bank/" data-api="${esc(API_URL)}"></div>
   </article>`;
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: 'Insight | ' + site.name,
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: copy.name + ' | ' + site.name,
     description: copy.desc, body, wide: true, math: true, styles: ['assets/insight.css'],
     scripts: ['assets/katex/katex.min.js', 'assets/short-answer.js', 'assets/insight-core.js', 'assets/insight.js'] }), null);
 }
@@ -1263,7 +1262,7 @@ function searchIndex(lang) {
   rows.push({ t: T.teachTitle, s: T.teachers, u: teachersDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   if (API_URL) rows.push({ t: T.crTitle, s: T.teachers, u: classroomDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   if (API_URL) rows.push({ t: T.studentResults, s: T.navPractice, u: studentResultsDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
-  rows.push({ t: 'Insight', s: INSIGHT[lang].menu, u: 'insight' });
+  rows.push({ t: INSIGHT[lang].name, s: INSIGHT[lang].menu, u: 'insight' });
   rows.push({ t: T.jrTitle, s: T.jrNav, u: journeyDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   rows.push({ t: T.arTitle, s: T.arNav, u: arenaDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   if (API_URL) rows.push({ t: T.grTitle, s: T.grNav, u: groupsDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
