@@ -25645,7 +25645,7 @@
         ],
         "prompt": "Hai đường tròn tâm $O,O'$ có bán kính lần lượt là $13$ cm và $15$ cm. Dây chung $AB$ dài $24$ cm. Tìm mọi giá trị có thể của khoảng cách $OO'$.\n\n![Hai tâm trên hai phía của dây chung trong một cấu hình](/assets/img/dropbox/tn9-haidtr-2.png)",
         "answer": "$4$ cm hoặc $14$ cm.",
-        "solution": "Gọi $I$ là trung điểm $AB$. Theo định lý Pythagore, $OI=sqrt{13^2-12^2}=5$ cm và $O'I=sqrt{15^2-12^2}=9$ cm. Nếu hai tâm nằm cùng phía đối với $AB$, khoảng cách là $9-5=4$ cm. Nếu hai tâm nằm khác phía như trong hình bản in, khoảng cách là $5+9=14$ cm.",
+        "solution": "Gọi $I$ là trung điểm $AB$. Theo định lý Pythagore, $OI=\\sqrt{13^2-12^2}=5$ cm và $O'I=\\sqrt{15^2-12^2}=9$ cm. Nếu hai tâm nằm cùng phía đối với $AB$, khoảng cách là $9-5=4$ cm. Nếu hai tâm nằm khác phía như trong hình bản in, khoảng cách là $5+9=14$ cm.",
         "options": []
       },
       {
@@ -25671,7 +25671,7 @@
         ],
         "prompt": "Hai đường tròn bán kính $8$ cm và $5$ cm tiếp xúc ngoài. Một tiếp tuyến chung ngoài tiếp xúc hai đường tròn tại $A,B$. Tính $AB$ theo xentimét, làm tròn đến hàng phần trăm.\n\n![Tiếp tuyến chung ngoài của hai đường tròn bán kính 8 cm và 5 cm](/assets/img/dropbox/tn9-haidtr-5.png)",
         "answer": "12,65",
-        "solution": "Hai tâm cách nhau $8+5=13$ cm. Trong tam giác vuông có cạnh huyền là đoạn nối tâm, một cạnh góc vuông bằng hiệu hai bán kính là $3$ cm và cạnh kia bằng $AB$. Vậy $AB=sqrt{13^2-3^2}=4sqrt{10}$ cm.",
+        "solution": "Hai tâm cách nhau $8+5=13$ cm. Trong tam giác vuông có cạnh huyền là đoạn nối tâm, một cạnh góc vuông bằng hiệu hai bán kính là $3$ cm và cạnh kia bằng $AB$. Vậy $AB=\\sqrt{13^2-3^2}=4\\sqrt{10}$ cm.",
         "options": []
       },
       {
@@ -25691,8 +25691,8 @@
         "options": [
           "Hai đường tròn tiếp xúc trong tại $A$.",
           "$AC=CD$.",
-          "$OCperp BD$.",
-          "$BCperp AD$."
+          "$OC\\perp BD$.",
+          "$BC\\perp AD$."
         ]
       },
       {
@@ -25711,9 +25711,9 @@
         "solution": "Các góc $ABE,ABF$ vuông, nên $E,B,F$ thẳng hàng. Hai góc $ACE,ADF$ cũng vuông nên $EC$ và $FD$ cùng vuông góc với $CD$. Đoạn $OO'$ nối trung điểm hai cạnh trong tam giác $AEF$, do đó $EF=2OO'$.",
         "options": [
           "Ba điểm $E,B,F$ thẳng hàng.",
-          "$ECparallel FD$.",
+          "$EC\\parallel FD$.",
           "$EF=3OO'$.",
-          "$OO'parallel EF$."
+          "$OO'\\parallel EF$."
         ]
       },
       {
@@ -25726,12 +25726,12 @@
         ],
         "prompt": "Hai đường tròn bán kính $R$ cắt nhau tại $A,B$ và tâm mỗi đường tròn nằm trên đường tròn kia. Tứ giác $OAO'B$ có diện tích bao nhiêu?\n\n![Hai đường tròn cùng bán kính có dây chung AB](/assets/img/dropbox/tn9-haidtr-8.png)",
         "answer": "A",
-        "solution": "Hai tam giác $OAO'$ và $OBO'$ đều có cạnh $R$, nằm khác phía đối với $OO'$. Tổng diện tích bằng $2cdot R^2sqrt3/4$.",
+        "solution": "Hai tam giác $OAO'$ và $OBO'$ đều có cạnh $R$, nằm khác phía đối với $OO'$. Tổng diện tích bằng $2\\cdot R^2\\sqrt3/4$.",
         "options": [
-          "$R^2sqrt3/2$",
-          "$R^2sqrt3/3$",
-          "$R^2sqrt5$",
-          "$R^2sqrt5/2$"
+          "$R^2\\sqrt3/2$",
+          "$R^2\\sqrt3/3$",
+          "$R^2\\sqrt5$",
+          "$R^2\\sqrt5/2$"
         ]
       },
       {
@@ -25749,10 +25749,10 @@
         "answer": "TTFT",
         "solution": "Theo tính chất hai tiếp tuyến cắt nhau, $IA=IC$ và $IB=ID$. Hai tam giác cân $IAC,IBD$ có chung góc đỉnh nên đồng dạng và $AC$ song song $BD$. Do $IO$ và $IO'$ đều nằm trên phân giác góc giữa hai tiếp tuyến, hai góc ở tâm chắn các cặp tiếp điểm bằng nhau. Hai tam giác cân $AOC,BO'D$ vì vậy đồng dạng.",
         "options": [
-          "$\triangle IBDsim\triangle IAC$.",
-          "$\triangle BO'Dsim\triangle AOC$.",
-          "$ACperp BD$.",
-          "$ACparallel BD$."
+          "$\triangle IBD\\sim\triangle IAC$.",
+          "$\triangle BO'D\\sim\triangle AOC$.",
+          "$AC\\perp BD$.",
+          "$AC\\parallel BD$."
         ]
       },
       {
@@ -25765,7 +25765,7 @@
         ],
         "prompt": "Hai đường tròn bán kính $5$ cm và $3$ cm tiếp xúc ngoài. Tiếp tuyến chung ngoài $BC$ chạm hai đường tròn lần lượt tại $B,C$. Một đường tròn nhỏ nằm trong khoảng giữa hai đường tròn và đường thẳng $BC$, tiếp xúc cả ba, với tiếp điểm trên đoạn $BC$. Tính bán kính của nó theo xentimét, làm tròn đến hàng phần trăm.\n\n![Đường tròn nhỏ nằm giữa hai đường tròn lớn và tiếp tuyến chung](/assets/img/dropbox/tn9-haidtr-10.png)",
         "answer": "0,95",
-        "solution": "Nếu hai đường tròn bán kính $u,v$ cùng phía đối với tiếp tuyến chung và tiếp xúc ngoài, khoảng cách giữa hai tiếp điểm trên tiếp tuyến là $sqrt{(u+v)^2-(u-v)^2}=2sqrt{uv}$. Áp dụng cho ba cặp rồi cộng hai đoạn nhỏ, ta có $sqrt{5r}+sqrt{3r}=sqrt{15}$, suy ra $r=15/(8+2sqrt{15})$ cm.",
+        "solution": "Nếu hai đường tròn bán kính $u,v$ cùng phía đối với tiếp tuyến chung và tiếp xúc ngoài, khoảng cách giữa hai tiếp điểm trên tiếp tuyến là $\\sqrt{(u+v)^2-(u-v)^2}=2\\sqrt{uv}$. Áp dụng cho ba cặp rồi cộng hai đoạn nhỏ, ta có $\\sqrt{5r}+\\sqrt{3r}=\\sqrt{15}$, suy ra $r=15/(8+2\\sqrt{15})$ cm.",
         "options": []
       }
     ]
