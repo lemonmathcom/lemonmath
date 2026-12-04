@@ -22598,5 +22598,351 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tnoniq",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-on-tap-ham-so-bac-nhat-va-do-thi",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập chương II: hàm số bậc nhất và đồ thị",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 60–64. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Điều kiện nào để hàm số $y=(m-2)x+4$ đồng biến trên $\\mathbb R$?",
+        "answer": "C",
+        "solution": "Hệ số góc phải dương, nên $m-2>0$.",
+        "options": [
+          "$m=2$",
+          "$m<2$",
+          "$m>2$",
+          "$m=0$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Điều kiện nào để hàm số $y=(4-3k)x+1$ nghịch biến trên $\\mathbb R$?",
+        "answer": "D",
+        "solution": "Hệ số góc phải âm, nên $4-3k<0$ và $k>4/3$.",
+        "options": [
+          "$k=1/3$",
+          "$k=4/3$",
+          "$k<3/4$",
+          "$k>4/3$"
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $m$ để hai đường thẳng $y=-x+1+m$ và $y=2x+5-m$ cắt nhau trên trục tung.",
+        "answer": "2",
+        "solution": "Tại $x=0$, hai tung độ phải bằng nhau, tức $1+m=5-m$. Hai hệ số góc khác nhau nên giao điểm là duy nhất.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường thẳng có hệ số góc $3$ và đi qua $I(-3,-3)$ có phương trình nào?",
+        "answer": "B",
+        "solution": "Từ $-3=3(-3)+b$ suy ra $b=6$.",
+        "options": [
+          "$y=3x-1/3$",
+          "$y=3x+6$",
+          "$y=3x+2/3$",
+          "$y=3x-4$"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Lập phương trình đường thẳng song song với $y=\\sqrt5\\,x$ và đi qua $H(\\sqrt5,-3)$.",
+        "answer": "$y=\\sqrt5\\,x-8$.",
+        "solution": "Đường thẳng cần tìm có hệ số góc $\\sqrt5$. Thế tọa độ $H$ vào $y=\\sqrt5\\,x+b$ được $-3=5+b$, suy ra $b=-8$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm hàm số bậc nhất có đồ thị đi qua $M(1/2,2)$ và $N(-1,-11/2)$.",
+        "answer": "$y=5x-1/2$.",
+        "solution": "Hệ số góc bằng $(2+11/2)/(1/2+1)=5$. Dùng $M$ được $2=5/2+b$, suy ra $b=-1/2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "sa",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $m$ để đồ thị của $y=(4-m/3)x+m-4$ cắt trục hoành tại điểm có hoành độ $-1$.",
+        "answer": "6",
+        "solution": "Thế $x=-1,y=0$ được $4m/3-8=0$, nên $m=6$. Khi đó hệ số góc khác $0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $D_1:y=(m-3)x+5$ và $D_2:y=(1-m/2)x+2n-1$. Xét các phát biểu sau.",
+        "answer": "TTTF",
+        "solution": "Hai hệ số góc bằng nhau khi $m=8/3$. Lúc ấy, tung độ gốc bằng nhau khi $n=3$. Điều kiện vuông góc là $(m-3)(1-m/2)=-1$, tương đương $(m-1)(m-4)=0$.",
+        "options": [
+          "Hai đường có đúng một giao điểm khi và chỉ khi $m\\ne8/3$.",
+          "Hai đường song song khi và chỉ khi $m=8/3$ và $n\\ne3$.",
+          "Hai đường trùng nhau khi và chỉ khi $m=8/3$ và $n=3$.",
+          "Hai đường vuông góc khi và chỉ khi $m=0$ hoặc $m=4$."
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "sa",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $m$ để ba đường $y=-mx+4$, $y=2x-3$ và $y=x+1$ đồng quy.",
+        "answer": "-1/4",
+        "solution": "Hai đường cuối cắt nhau tại $(4,5)$. Đường đầu qua điểm này khi $-4m+4=5$, nên $m=-1/4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho đường thẳng $(D):y=(1-3m)x+2m-3$. Xét các phát biểu sau.",
+        "answer": "TFTF",
+        "solution": "Điều kiện qua gốc là $2m-3=0$. Góc nghiêng nhọn khi $1-3m>0$, tức $m<1/3$. Tại $x=2$ ta có $y=-1-4m$. Tại $x=0$ ta có $y=2m-3$. Do đó các giá trị ở C và D lần lượt là $-1/4$ và $5/4$.",
+        "options": [
+          "Nếu $(D)$ qua gốc tọa độ thì $m=3/2$.",
+          "Nếu $(D)$ tạo với chiều dương của $Ox$ một góc nhọn thì $m>1/3$.",
+          "Nếu $(D)$ đi qua $(2,0)$ thì $m=-1/4$.",
+          "Nếu $(D)$ đi qua $(0,-1/2)$ thì $m=-7/10$."
+        ]
+      },
+      {
+        "sourceNumber": "11",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Nêu cách dựng $P(\\sqrt3,0)$ bằng compa và thước thẳng, dựa trên hai độ dài trong hình. Hình gốc đánh dấu một điểm trên trục tung; hãy nêu cách chuyển độ dài sang trục hoành.\n\n![Dựng hai đoạn có độ dài căn 2 và căn 3 trên hệ trục tọa độ](/assets/img/dropbox/tn9-onii-11.png)",
+        "answer": "Dựng $OB=\\sqrt3$ rồi lấy giao điểm của đường tròn tâm $O$, bán kính $OB$, với tia $Ox$.",
+        "solution": "Dựng $A(1,1)$ để có $OA=\\sqrt2$. Chuyển $OA$ lên tia $Ox$, rồi dựng $B(\\sqrt2,1)$, suy ra $OB=\\sqrt3$ theo Pythagore. Chuyển $OB$ lên tia $Ox$ để thu được $P(\\sqrt3,0)$. Nếu lấy trên tia $Oy$ như hình và bước d của bản in thì được $(0,\\sqrt3)$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "12",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dựa vào hình, trình bày cách vẽ đường thẳng $y=\\sqrt5\\,x$ bằng thước thẳng và compa.\n\n![Dựng đường thẳng OB từ điểm A có hoành độ 2 và tung độ 1](/assets/img/dropbox/tn9-onii-12.png)",
+        "answer": "Dựng $B(1,\\sqrt5)$ và vẽ đường thẳng $OB$.",
+        "solution": "Dựng hệ trục rồi lấy $A(2,1)$, khi đó $OA=\\sqrt5$. Chuyển độ dài $OA$ lên tia $Oy$, từ mốc này xác định $B(1,\\sqrt5)$. Đường qua $O,B$ có đúng hệ số góc $\\sqrt5$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "13",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Quan sát ba đường thẳng $D_1,D_2,D_3$ trong hình. Xét các phát biểu sau.\n\n![Ba đường thẳng D1, D2, D3 đồng quy trên hệ trục tọa độ](/assets/img/dropbox/tn9-onii-13.png)",
+        "answer": "TFTT",
+        "solution": "$D_1$ qua $O$ và $(1,-2)$. $D_2$ qua $(-2,0),(0,2)$, nên là $y=x+2$. $D_3$ qua $(0,1),(2,0)$. Giải $-2x=x+2$ được $x=-2/3$, $y=4/3$. Cặp tọa độ này cũng thỏa phương trình $D_3$.",
+        "options": [
+          "$D_1$ có phương trình $y=-2x$.",
+          "$D_2$ có phương trình $y=x-2$.",
+          "$D_3$ có phương trình $y=-x/2+1$.",
+          "Ba đường đồng quy tại $(-2/3,4/3)$."
+        ]
+      },
+      {
+        "sourceNumber": "14",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đồ thị của $y=\\lvert x\\rvert$ là hình nào?\n\n![Ba hình chữ V với các hướng khác nhau](/assets/img/dropbox/tn9-onii-14.png)",
+        "answer": "C",
+        "solution": "Đồ thị gồm nửa đường thẳng $y=x$ khi $x\\ge0$ và nửa đường thẳng $y=-x$ khi $x\\le0$. Hai nhánh cùng nằm trên hoặc chạm trục hoành và gặp nhau tại $O$.",
+        "options": [
+          "Hình 1",
+          "Hình 2",
+          "Hình 3",
+          "Cả ba hình đều sai"
+        ]
+      },
+      {
+        "sourceNumber": "15",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Chọn hình biểu diễn $y=\\lvert x+2\\rvert$.\n\n![Bốn đồ thị gấp khúc với các đỉnh khác nhau](/assets/img/dropbox/tn9-onii-15.png)",
+        "answer": "A",
+        "solution": "Đồ thị mở lên và có đỉnh $(-2,0)$. Tại $x=0$ có tung độ $2$.",
+        "options": [
+          "Hình 1",
+          "Hình 2",
+          "Hình 3",
+          "Hình 4"
+        ]
+      },
+      {
+        "sourceNumber": "16",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Chọn hình biểu diễn $y=2x+\\sqrt6$.\n\n![Bốn đường thẳng với các giao điểm khác nhau trên hai trục](/assets/img/dropbox/tn9-onii-16.png)",
+        "answer": "D",
+        "solution": "Đồ thị đi lên, cắt $Oy$ tại tung độ $\\sqrt6$ và cắt $Ox$ tại hoành độ $-\\sqrt6/2$.",
+        "options": [
+          "Hình 1",
+          "Hình 2",
+          "Hình 3",
+          "Hình 4"
+        ]
+      },
+      {
+        "sourceNumber": "17",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Góc nghiêng của $y=2x+6$ so với chiều dương của $Ox$, làm tròn đến phút, bằng bao nhiêu?",
+        "answer": "B",
+        "solution": "Vì hệ số góc là $2>0$, góc nghiêng là $\\arctan 2\\approx63{,}43495^\\circ$, tức khoảng $63^\\circ26'$.",
+        "options": [
+          "$60^\\circ43'$",
+          "$63^\\circ26'$",
+          "$65^\\circ23'$",
+          "$72^\\circ45'$"
+        ]
+      },
+      {
+        "sourceNumber": "18",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $A(1,3)$, $B(-2,0)$ và $C(5,0)$, với đơn vị trên các trục là xentimét. Làm tròn góc đến phút nếu cần.",
+        "answer": "TTFT",
+        "solution": "Hệ số góc $AB$ là $1$ và của $AC$ là $-3/4$. Hai góc ở đáy $B,C$ lần lượt là $45^\\circ$ và khoảng $36^\\circ52'$, nên góc ở đỉnh $A$ khoảng $98^\\circ08'$. Diện tích bằng $7\\cdot3/2=10{,}5$ cm².",
+        "options": [
+          "$AB$ có góc nghiêng $45^\\circ$.",
+          "$AC$ có góc nghiêng khoảng $143^\\circ08'$.",
+          "Góc $BAC$ bằng $104^\\circ03'$.",
+          "Diện tích tam giác bằng $10{,}5$ cm²."
+        ]
+      },
+      {
+        "sourceNumber": "19",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Đường thẳng $y=x/2+2$ cắt $Ox$ tại $A$, đường thẳng $y=-x+2$ cắt $Ox$ tại $B$, hai đường cắt nhau tại $C$. Đơn vị là xentimét. Xét các phát biểu sau.",
+        "answer": "TFTT",
+        "solution": "Ta được $A(-4,0)$, $B(2,0)$ và $C(0,2)$. Đáy $AB=6$, chiều cao bằng $2$, nên diện tích bằng $6$. Chu vi là $6+2\\sqrt5+2\\sqrt2$, lớn hơn $6$. Góc tại $A$ bằng $\\arctan(1/2)\\approx26^\\circ34'$ khi làm tròn đến phút.",
+        "options": [
+          "Giao điểm $C$ nằm trên trục tung.",
+          "Chu vi tam giác bằng $5{,}6$ cm.",
+          "Diện tích tam giác bằng $6$ cm².",
+          "Góc tại $B$ bằng $45^\\circ$."
+        ]
+      },
+      {
+        "sourceNumber": "20",
+        "type": "sa",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường $y=4$ lần lượt cắt $y=-x$ và $y=2x$ tại $M,N$. Tính diện tích tam giác $OMN$ theo cm² biết đơn vị trên các trục là xentimét.",
+        "answer": "12",
+        "solution": "Ta có $M(-4,4)$ và $N(2,4)$. Đáy $MN=6$ và khoảng cách từ $O$ đến đường $y=4$ là $4$, nên diện tích bằng $12$.",
+        "options": []
+      }
+    ]
   }
 ]
