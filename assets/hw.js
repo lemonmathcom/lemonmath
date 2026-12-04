@@ -82,6 +82,7 @@
     again: 'Luyện lại (không tính điểm)', pNote: 'Luyện lại: làm lại các câu, bấm Kiểm tra để xem đúng sai. Lần này không gửi đi và không tính điểm.', pCheck: 'Kiểm tra', pBack: 'Về kết quả',
     pScore: function (g, n) { return 'Lần luyện này đúng ' + g + '/' + n + ' câu.'; },
     review: 'Xem lại từng câu', yours: 'Bạn chọn', none: 'chưa trả lời', key: 'Đáp án đúng', switchMe: 'Không phải bạn? Đổi tên khác', home: 'Về trang chủ Lemonmath', journey: 'Quay lại Hành trình học', nextAssignment: 'Làm bài tiếp theo',
+    nextDeadline: 'Hạn nộp theo giờ Việt Nam', noPriority: 'Không còn bài cần ưu tiên trong 48 giờ tới.',
     now: 'đang mở', soon: 'sắp mở', over: 'đã đóng'
   } : {
     code: 'Assignment code (6 characters from your teacher)', open: 'Open', needCode: 'Please enter all 6 characters of the code.', noHw: 'This assignment was not found. Check the code your teacher sent.',
@@ -123,6 +124,7 @@
     again: 'Practise again (not scored)', pNote: 'Practice: answer again, press Check to see what is right. Nothing is sent and nothing is scored.', pCheck: 'Check', pBack: 'Back to the result',
     pScore: function (g, n) { return 'This time: ' + g + '/' + n + ' right.'; },
     review: 'Go through each question', yours: 'You chose', none: 'no answer', key: 'Correct answer', switchMe: 'Not you? Choose another name', home: 'Lemonmath home page', journey: 'Back to My learning journey', nextAssignment: 'Do the next assignment',
+    nextDeadline: 'Due in Vietnam time', noPriority: 'No assignments to prioritise in the next 48 hours.',
     now: 'open', soon: 'opens soon', over: 'closed'
   };
 
@@ -149,6 +151,9 @@
   var fmtDT = function (t, withDay) {
     try { return new Intl.DateTimeFormat(vi ? 'vi-VN' : 'en-GB', withDay ? { hour: '2-digit', minute: '2-digit', weekday: 'long', day: 'numeric', month: 'numeric' } : { hour: '2-digit', minute: '2-digit' }).format(new Date(t)); } catch (e) { return new Date(t).toLocaleString(); }
   };
+  var priorityDeadline = new Intl.DateTimeFormat(vi ? 'vi-VN' : 'en-GB', {
+    timeZone: 'Asia/Ho_Chi_Minh', weekday: 'short', day: 'numeric', month: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+  });
   function span(ms) {
     var s = Math.max(0, Math.round(ms / 1000)), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
     if (h >= 24) return Math.floor(h / 24) + (vi ? ' ngày ' : (Math.floor(h / 24) === 1 ? ' day ' : ' days ')) + (h % 24) + (vi ? ' giờ' : ' h');
@@ -505,7 +510,7 @@
   function done(res) { st.submitted = true; st.pending = false; st.dirty = false; st.result = res; keep(); result(); }
 
   /* ------------------------------------------------------------ 5. the result */
-  function nextAssignment(link) {
+  function nextAssignment(link, details) {
     var grant = getJourneyView(), submittedCode = code;
     if (!grant || grant.split('.')[0] !== st.sid || !window.lmClassworkPriority) return;
     api('POST', '/v1/student-report/refresh', { view_token: grant }).then(function (report) {
@@ -514,10 +519,17 @@
       if (report.status !== 200 || !Array.isArray(report.weeks)) return;
       var work = report.weeks.flatMap(function (week) { return week.results; }).concat(report.upcoming || []);
       var next = window.lmClassworkPriority(work, now(), submittedCode).due[0];
-      if (!next) return;
+      if (!next) { details.textContent = T.noPriority; return; }
+      var title = d.createElement('strong'), deadline = d.createElement('time');
+      title.textContent = next.title;
+      deadline.dateTime = new Date(next.close_at).toISOString();
+      deadline.textContent = priorityDeadline.format(next.close_at);
+      var due = d.createElement('span');
+      due.id = 'hw-next-assignment-deadline';
+      due.append(T.nextDeadline + ' · ', deadline);
+      details.append(title, due);
       link.href = '?m=' + next.code + '&from=journey';
       link.setAttribute('aria-label', T.nextAssignment + ': ' + next.title);
-      link.title = next.title;
       link.hidden = false;
       var back = $('#hw-back-journey', app);
       if (back) back.classList.add('btn-outline');
@@ -529,8 +541,9 @@
     var test = isTest(), canPractise = !test && r.review && r.review.length, keyLater = !r.review && r.key_at, keyReady = keyLater && now() >= r.key_at;
     var journey = app.getAttribute('data-journey');
     app.innerHTML = bar() + (r.auto ? '<p class="hw-flag">' + T.auto + '</p>' : '') + (r.late ? '<p class="hw-flag">' + T.late + '</p>' : '') + '<h2 id="hw-res">' + T.result + '</h2>' +
-      '<p class="hw-next" id="hw-next">' + (test ? T.tNext : T.hwNext) + '</p>' + '<p class="tool-actions">' +
-      '<a class="btn" id="hw-next-assignment" hidden>' + T.nextAssignment + '</a>' +
+      '<p class="hw-next" id="hw-next">' + (test ? T.tNext : T.hwNext) + '</p>' +
+      '<div class="hw-next-choice"><p id="hw-next-assignment-details" role="status"></p>' +
+      '<a class="btn" id="hw-next-assignment" aria-describedby="hw-next-assignment-deadline" hidden>' + T.nextAssignment + '</a></div><p class="tool-actions">' +
       (journey ? '<a class="btn" id="hw-back-journey" href="' + esc(journey) + '">' + T.journey + '</a>' : '') +
       (canPractise ? ' <button type="button" class="btn btn-outline" id="hw-again">' + T.again + '</button>' : '') + '</p>' +
       (r.review ? '<h2 class="jn-rev">' + T.review + '</h2>' + r.review.map(function (it, i) {
@@ -543,7 +556,7 @@
       }).join('') : '<div class="hw-keyat"><p>' + esc(keyReady ? T.keyReady : T.keyAt(fmtDT(r.key_at, true))) + '</p>' + (keyReady ? '<p><button type="button" class="btn" id="hw-key">' + T.showKey + '</button></p>' : '') + '<p class="tool-msg" id="hw-msg"></p></div>') +
       '<p class="hw-small"><button type="button" class="tool-link" id="hw-switch">' + T.switchMe + '</button> · <a href="' + esc(app.getAttribute('data-home') || '/') + '">' + T.home + '</a></p>';
     drawMath(app);
-    nextAssignment($('#hw-next-assignment'));
+    nextAssignment($('#hw-next-assignment'), $('#hw-next-assignment-details'));
     if (window.lmFeedback) window.lmFeedback.show($('#hw-next'), r.got, r.max, r.stats, '', { mode: info.mode, later: keyLater && !keyReady ? fmtDT(r.key_at, true) : '' });
     var ag = $('#hw-again'); if (ag) ag.addEventListener('click', practice);
     var getKey = function () {
