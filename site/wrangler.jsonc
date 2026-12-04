@@ -11,6 +11,7 @@
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   "preview_urls": false,
+  "r2_buckets": [{ "binding": "DROPBOX_PDFS", "bucket_name": "lemonmath-tailieu" }],
   "assets": {
     "directory": "../dist",
     "binding": "ASSETS",
