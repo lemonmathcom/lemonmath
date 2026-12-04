@@ -266,6 +266,12 @@ a.card:hover { transform: translateY(-3px); }
 .box-solution[open] summary::before { transform: rotate(90deg); }
 .box-solution[open] summary { border-bottom: 1px solid var(--line); }
 .box-solution summary::-webkit-details-marker { display: none; }
+@media print {
+  .worksheet-answers { border: 0; margin: 0; }
+  .worksheet-answers > summary { display: none; }
+  .worksheet-answers > .box-body { padding: 0; }
+  .worksheet-answers::details-content { content-visibility: visible; }
+}
 .terms { display: table; width: 100%; margin: .8em 0; } .terms th, .terms td { text-align: left; }
 .terms tbody th { background: transparent; color: var(--ink); font-weight: 800; }
 

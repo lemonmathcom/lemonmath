@@ -185,6 +185,7 @@ function libraryCard(row, lang, period) {
     </span>` : solutionsLink;
   const [time, purpose] = studyUse(row, T, period);
   const typeBadge = row.loai === 'phieu-on-tap' ? '' : `<span>${esc(T.types[row.loai])}</span>`;
+  const onlineWorksheet = row.slug && row.loai === 'phieu-on-tap';
 
   return `<article class="card library-card" data-library-grade="${esc(row.lop)}" data-library-type="${esc(row.loai)}" data-library-period="${esc(period)}" aria-labelledby="${titleId}"${primaryPreview}>
     <p class="library-meta"><span>${esc(T.gradeName(row.lop))}</span>${typeBadge}</p>
@@ -199,10 +200,10 @@ function libraryCard(row, lang, period) {
         <dd>${esc(purpose)}</dd>
       </div>
     </dl>
-    <div class="library-actions">
+    ${onlineWorksheet ? '' : `<div class="library-actions">
       ${primary}
       ${solutionsAction}
-    </div>
+    </div>`}
   </article>`;
 }
 

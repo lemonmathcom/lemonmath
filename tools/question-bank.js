@@ -548,6 +548,8 @@ function renderOnlineWorksheet(sheet) {
   const types = { mc: 'Trắc nghiệm', tf: 'Đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' };
   const credit = onlineWorksheetCredit(sheet);
   const sourceUrl = dropboxSourceUrl(sheet.sourcePath);
+  const solutions = `<h2 id="loi-giai">Đáp án và lời giải</h2>
+    ${questions.map((q) => `<section data-question-type="${q.type}"><h3>${q.title}</h3><div><strong>Đáp án</strong> ${q.answerHtml || esc(q.answers[0])}</div>${q.explanation}</section>`).join('')}`;
   return `<div class="prose paper-prose" lang="vi">
     <p class="library-source-details">${sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. '}${esc(sheet.nguon)}</p>
     ${credit ? `<p class="library-source-print">Nguồn: ${esc(credit)}</p>` : ''}
@@ -555,8 +557,10 @@ function renderOnlineWorksheet(sheet) {
     <h2>Đề bài</h2>
     ${questions.map((q) => `<section aria-labelledby="${q.anchor}" data-question-type="${q.type}"><h3 id="${q.anchor}">${q.title} · ${types[q.type]}</h3>
       ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}
-    <h2 id="loi-giai">Đáp án và lời giải</h2>
-    ${questions.map((q) => `<section data-question-type="${q.type}"><h3>${q.title}</h3><div><strong>Đáp án</strong> ${q.answerHtml || esc(q.answers[0])}</div>${q.explanation}</section>`).join('')}
+    ${sheet.loai === 'phieu-on-tap' ? `<details class="box box-solution worksheet-answers">
+      <summary>Xem đáp án</summary>
+      <div class="box-body">${solutions}</div>
+    </details>` : solutions}
   </div>`;
 }
 
