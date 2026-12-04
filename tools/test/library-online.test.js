@@ -16,6 +16,15 @@ test('an online worksheet renders padded inline math in questions and solutions'
   assert.doesNotMatch(html, /\$|\\mathop/);
 });
 
+test('online library papers mark true-false questions and their solutions for formula layout', () => {
+  const sheet = sheets.find(({ slug }) => slug === 'thi-thu-tot-nghiep-toan-2026-can-tho-0116');
+  const [questions, solutions] = renderOnlineWorksheet(sheet).split('<h2 id="loi-giai">');
+
+  assert.match(questions, /<section aria-labelledby="cau-13" data-question-type="tf">/);
+  assert.match(solutions, /<section data-question-type="tf"><h3>Câu 13<\/h3>/);
+  assert.match(questions, /<section aria-labelledby="cau-1">/);
+});
+
 for (const [slug, expected] of [
   ['de-hsg-toan-11-le-hong-phong-nam-dinh', [[1, /<mfrac>/], [3, /<mtable\b/]]],
   ['de-hsg-toan-12-cam-xuyen', [[2, /<mfrac>/], [6, /<mfrac>/]]]
@@ -23,7 +32,7 @@ for (const [slug, expected] of [
   test(slug + ' renders the corrected solution formulas', () => {
     const sheet = sheets.find((entry) => entry.slug === slug);
     const [, solutions] = renderOnlineWorksheet(sheet).split('<h2 id="loi-giai">');
-    const solutionSections = solutions.match(/<section>[\s\S]*?<\/section>/g);
+    const solutionSections = solutions.match(/<section\b[^>]*>[\s\S]*?<\/section>/g);
 
     for (const [number, pattern] of expected) {
       assert.match(solutionSections[number - 1], pattern);
