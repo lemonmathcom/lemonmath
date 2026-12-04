@@ -3,8 +3,7 @@
  * the lessons ticked as done and every test handed in (score, date, right answers by level NB/TH/VD/VDC).
  * lessons.json (next to this page) lists the tracks in order, so the page can say what comes next.
  *
- * Shown: what to do today (review that is due, the next lesson, the kind of question to practise), this week's goal
- * and streak, scores over time, results by level, the review schedule and how far each grade is done.
+ * The dashboard shows weekly scores, test history, practice completion, and what to learn or review next.
  * Learning code (Bậc 2): save the journey on the server under a 12-character code, use it on another device, or let a
  * parent follow it read-only. No name, e-mail or password; the server keeps only what the page needs.
  */
@@ -13,7 +12,7 @@
   var d = document, app = d.getElementById('jr-app');
   if (!app) return;
   var vi = d.documentElement.lang === 'vi', API = (app.getAttribute('data-api') || '').replace(/\/+$/, ''), J = window.lmJournal;
-  var DAY = 864e5, PASS = 5, WEAK = 6.5, GOOD = 8;
+  var DAY = 864e5, VN = 7 * 3600e3, PASS = 5, WEAK = 6.5, GOOD = 8, HISTORY_PAGE = 12;
 
   var T = vi ? {
     loading: 'Đang tải…', today: 'Hôm nay nên làm gì?', week: 'Tuần này', scores: 'Điểm qua từng lần làm', levels: 'Theo mức độ câu hỏi', reviews: 'Lịch ôn tập', tracks: 'Tiến độ theo lớp',
@@ -24,10 +23,20 @@
     whyLv: function (L, p, title) { return 'Bạn đúng ' + p + '% câu ' + LVN[L] + ' gần đây. Làm lại bài test của “' + title + '”, đọc kĩ lời giải các câu sai.'; },
     allDone: function (tr) { return 'Bạn đã học hết các bài đang có của ' + tr + '. Tuyệt vời! Ôn lại những bài dưới ' + fmt(GOOD) + ' điểm cho thật vững.'; },
     empty: 'Chưa có gì ở đây: trang sẽ tự gợi ý sau khi bạn học vài bài.', emptyHow: 'Học xong bài nào, bấm “Đánh dấu đã học xong”, rồi làm bài test cuối bài. Trang này sẽ cho biết nên học gì tiếp, bài nào cần ôn và bạn tiến bộ ra sao.', pickGrade: 'Bạn đang học lớp mấy?',
-    goal: 'Mục tiêu', lessonsWk: function (n, g) { return n + '/' + g + ' bài'; }, goalSel: 'Mục tiêu mỗi tuần', perWeek: function (n) { return n + ' bài một tuần'; },
+    goal: 'Mục tiêu và chuỗi ngày học', lessonsWk: function (n, g) { return n + '/' + g + ' bài'; }, goalSel: 'Mục tiêu mỗi tuần', perWeek: function (n) { return n + ' bài một tuần'; },
     streak: function (n) { return n ? n + ' ngày học liên tiếp' : 'Chưa có chuỗi ngày học'; }, streakTip: 'Mỗi ngày học một chút, dù chỉ một bài test, là chuỗi ngày dài thêm.',
     goalMet: 'Đạt mục tiêu tuần rồi! 🎉', daysWk: ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'],
-    lastN: function (n) { return n + ' lần làm gần nhất (thang 10)'; }, best: 'Tiến bộ rõ nhất', noScores: 'Chưa có bài test nào. Làm bài test cuối mỗi bài học để thấy điểm ở đây.',
+    weeklyAvg: 'Điểm trung bình', submissions: 'Lượt nộp bài', practisedWeek: 'Bài học đã luyện',
+    noWeek: 'Chưa có điểm tuần này', lastWeek: 'Tuần trước', weekChange: function (s) { return s + ' điểm so với tuần trước'; }, sameWeek: 'Bằng tuần trước',
+    trend: 'Điểm trung bình 6 tuần', trendNote: 'Mỗi lượt nộp được quy về thang 10 và tính như nhau. Tuần bắt đầu vào thứ Hai (giờ Việt Nam).',
+    noWeekPoints: 'Chưa có điểm', allHistory: 'Tất cả thời gian', historyRange: 'Thời gian', noPeriod: 'Chưa có lượt nộp trong khoảng này.',
+    historyCount: function (n, total) { return 'Đang xem ' + n + '/' + total + ' lượt nộp'; }, showMore: 'Xem thêm kết quả',
+    kinds: { quiz: 'Bài luyện', test: 'Bài kiểm tra', paper: 'Đề tự luyện' }, noScores: 'Nộp bài luyện hoặc bài kiểm tra trong trang bài học để xem điểm tại đây.',
+    practiceProgress: 'Hoàn thành bài luyện theo lớp', practiceNote: 'Tính các bài tự luyện có lưu điểm trong Hành trình học. Mỗi bài chỉ tính một lần dù làm lại nhiều lần.',
+    practiceCount: function (n, total) { return n + '/' + total + ' bài đã nộp'; }, nextPractice: 'Tiếp tục luyện',
+    focus: 'Cần ôn thêm', highlight: 'Điểm nổi bật', highScore: 'Điểm cao tuần này', best: 'Tiến bộ rõ nhất',
+    weakNote: function (a, b) { return 'Hai lượt gần nhất đạt ' + a + ' và ' + b + '/10. Xem lại lời giải câu sai rồi thử làm lại.'; },
+    gainNote: function (a, b, delta) { return 'Cùng một bài kiểm tra · từ ' + a + ' lên ' + b + '/10 (+' + delta + ' điểm)'; },
     lvNote: 'Tính trên các câu đã gắn mức độ trong 60 ngày qua.', lvNone: 'Chưa đủ câu hỏi có gắn mức độ để tính. Làm thêm vài bài test nhé.', right: 'đúng', qs: 'câu',
     dueList: 'Đến hạn ôn', soonList: 'Sắp đến hạn', noReview: 'Không có bài nào cần ôn. Bài nào dưới ' + fmt(WEAK) + ' điểm sẽ được nhắc ôn sau 1, 3 rồi 7 ngày.',
     learned: function (a, b) { return a + '/' + b + ' bài'; }, chapter: 'Chương', doneMark: 'đã học',
@@ -56,10 +65,20 @@
     whyLv: function (L, p, title) { return 'You got ' + p + '% of recent ' + LVN[L] + ' questions right. Retake the test of “' + title + '” and read the explanations for the ones you miss.'; },
     allDone: function (tr) { return 'You have finished every lesson available in ' + tr + '. Brilliant! Review any lesson under ' + fmt(GOOD) + ' points until it is solid.'; },
     empty: 'Nothing here yet: suggestions appear once you have done a few lessons.', emptyHow: 'When you finish a lesson, press “Mark as complete”, then take the test at the end. This page will then tell you what to learn next, what to review and how you are improving.', pickGrade: 'Which grade are you in?',
-    goal: 'Goal', lessonsWk: function (n, g) { return n + '/' + g + ' lessons'; }, goalSel: 'Weekly goal', perWeek: function (n) { return n + ' lessons a week'; },
+    goal: 'Goal and streak', lessonsWk: function (n, g) { return n + '/' + g + ' lessons'; }, goalSel: 'Weekly goal', perWeek: function (n) { return n + ' lessons a week'; },
     streak: function (n) { return n ? n + '-day streak' : 'No streak yet'; }, streakTip: 'A little every day, even one test, makes the streak grow.',
     goalMet: 'Weekly goal reached! 🎉', daysWk: ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'],
-    lastN: function (n) { return 'Last ' + n + ' attempts (out of 10)'; }, best: 'Biggest improvements', noScores: 'No tests yet. Take the test at the end of each lesson to see your scores here.',
+    weeklyAvg: 'Average score', submissions: 'Submissions', practisedWeek: 'Lessons practised',
+    noWeek: 'No scores this week', lastWeek: 'Last week', weekChange: function (s) { return s + ' points vs last week'; }, sameWeek: 'Same as last week',
+    trend: 'Average scores over 6 weeks', trendNote: 'Each submission is converted to a score out of 10 and weighted equally. Weeks start on Monday (Vietnam time).',
+    noWeekPoints: 'No scores', allHistory: 'All time', historyRange: 'Date range', noPeriod: 'No submissions in this date range.',
+    historyCount: function (n, total) { return 'Showing ' + n + ' of ' + total + ' submissions'; }, showMore: 'Show more results',
+    kinds: { quiz: 'Practice quiz', test: 'Test', paper: 'Practice paper' }, noScores: 'Submit a quiz or test on a lesson page to see your scores here.',
+    practiceProgress: 'Practice completion by grade', practiceNote: 'Includes self-study assessments with scores in your learning journey. Each assessment counts once even if you retake it.',
+    practiceCount: function (n, total) { return n + ' of ' + total + ' assessments submitted'; }, nextPractice: 'Continue practising',
+    focus: 'Needs more practice', highlight: 'Highlights', highScore: 'High score this week', best: 'Biggest improvement',
+    weakNote: function (a, b) { return 'Your last two scores were ' + a + ' and ' + b + '/10. Read the explanations for the questions you missed, then try again.'; },
+    gainNote: function (a, b, delta) { return 'Same assessment · from ' + a + ' to ' + b + '/10 (+' + delta + ' points)'; },
     lvNote: 'From questions tagged with a level in the last 60 days.', lvNone: 'Not enough tagged questions yet. Take a few more tests.', right: 'right', qs: 'questions',
     dueList: 'Due now', soonList: 'Coming up', noReview: 'Nothing to review. Any lesson under ' + fmt(WEAK) + ' points comes back after 1, 3 and then 7 days.',
     learned: function (a, b) { return a + '/' + b + ' lessons'; }, chapter: 'Chapter', doneMark: 'done',
@@ -88,31 +107,35 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function fmt(x) { var t = (Math.round(x * 10) / 10).toString(); return vi ? t.replace('.', ',') : t; }
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
-  var fDay = function (t) { try { return new Intl.DateTimeFormat(vi ? 'vi-VN' : 'en-GB', { weekday: 'short', day: 'numeric', month: 'numeric' }).format(new Date(t)); } catch (e) { return new Date(t).toDateString(); } };
-  var fWhen = function (t) { try { return new Intl.DateTimeFormat(vi ? 'vi-VN' : 'en-GB', { hour: '2-digit', minute: '2-digit', day: 'numeric', month: 'numeric' }).format(new Date(t)); } catch (e) { return new Date(t).toLocaleString(); } };
-  var fDM = function (t) { var x = new Date(t); return x.getDate() + '/' + (x.getMonth() + 1); };
-  function dayKey(t) { var x = new Date(t); return x.getFullYear() + '-' + (x.getMonth() + 1) + '-' + x.getDate(); }
-  function midnight(t) { var x = new Date(t); x.setHours(0, 0, 0, 0); return x.getTime(); }
-  function weekStart(t) { var x = new Date(midnight(t)); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x.getTime(); }
+  var locale = vi ? 'vi-VN' : 'en-GB', zone = 'Asia/Ho_Chi_Minh';
+  var fDay = new Intl.DateTimeFormat(locale, { timeZone: zone, weekday: 'short', day: 'numeric', month: 'numeric' }).format;
+  var fWhen = new Intl.DateTimeFormat(locale, { timeZone: zone, hour: '2-digit', minute: '2-digit', day: 'numeric', month: 'numeric' }).format;
+  var fDate = new Intl.DateTimeFormat(locale, { timeZone: zone, day: 'numeric', month: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format;
+  function fDM(t) { var x = new Date(t + VN); return x.getUTCDate() + '/' + (x.getUTCMonth() + 1); }
+  function dayKey(t) { return Math.floor((t + VN) / DAY); }
+  function midnight(t) { return dayKey(t) * DAY - VN; }
+  function weekStart(t) { return midnight(t) - ((new Date(t + VN).getUTCDay() + 6) % 7) * DAY; }
   function band(s) { return s < PASS ? 'b0' : s < WEAK ? 'b1' : s < GOOD ? 'b2' : 'b3'; }
 
-  var DATA = null, IDX = {}, viewing = null;     // viewing: { doc, at } when a parent looks at a child's journey
+  var DATA = null, IDX = Object.create(null), viewing = null;     // viewing: { doc, at } when a parent looks at a child's journey
 
   function indexLessons() {
     DATA.tracks.forEach(function (tr, ti) {
       tr.order = ti;
       tr.ch.forEach(function (ch) {
-        ch.ls.forEach(function (x, li) { IDX[x[0]] = { id: x[0], title: x[1], url: x[2], ch: ch, tr: tr, i: li }; });
+        ch.ls.forEach(function (x, li) { IDX[x[0]] = { id: x[0], title: x[1], url: x[2], practiceCount: x[3] || 0, ch: ch, tr: tr, i: li }; });
       });
     });
   }
 
   /* ------------------------------------------------------------ the numbers */
-  function analyse(doc) {
-    var now = Date.now(), A = { per: {}, log: [], days: {}, last: null };
-    (doc.log || []).forEach(function (e) {
-      if (!e.m) return;
-      var s = e.g / e.m * 10, r = { t: e.t, s: s, l: e.l, k: e.k, v: e.v };
+  function analyse(doc, now) {
+    var ws = weekStart(now), since = now - 60 * DAY;
+    var A = { per: Object.create(null), log: [], days: {}, last: null, needsReview: [] };
+    (Array.isArray(doc.log) ? doc.log : []).forEach(function (e) {
+      if (!e || !Number.isFinite(e.t) || e.t <= 0 || e.t > now || !Number.isFinite(e.m) || e.m <= 0 ||
+          !Number.isFinite(e.g) || e.g < 0 || e.g > e.m + 0.001) return;
+      var r = { t: e.t, s: Math.min(10, e.g / e.m * 10), l: e.l, k: e.k, q: Number.isInteger(e.q) && e.q >= 0 ? e.q : 0, v: e.v };
       A.log.push(r); A.days[dayKey(e.t)] = 1;
       if (e.l && IDX[e.l]) { (A.per[e.l] = A.per[e.l] || []).push(r); if (!A.last || e.t > A.last.t) A.last = { t: e.t, l: e.l }; }
     });
@@ -121,7 +144,7 @@
     var dn = doc.done || {};
     Object.keys(dn).forEach(function (id) {
       var t = dn[id];
-      if (t > 1) { A.days[dayKey(t)] = 1; if (IDX[id] && (!A.last || t > A.last.t)) A.last = { t: t, l: id }; }
+      if (t > 1 && t <= now) { A.days[dayKey(t)] = 1; if (IDX[id] && (!A.last || t > A.last.t)) A.last = { t: t, l: id }; }
     });
     A.isDone = function (id) { var b = best(id); return dn[id] > 0 || (b != null && b >= PASS); };
     function best(id) { var p = A.per[id]; return p ? Math.max.apply(null, p.map(function (x) { return x.s; })) : null; }
@@ -134,7 +157,9 @@
       var low = 0; for (var i = p.length - 1; i >= 0 && p[i].s < WEAK; i--) low++;
       var gap = last.s >= WEAK ? 7 : low <= 1 ? 1 : low === 2 ? 3 : 7;
       A.reviews.push({ id: id, s: last.s, due: midnight(last.t) + gap * DAY, light: last.s >= WEAK });
+      if (low >= 2 && p[p.length - 2].t >= since) A.needsReview.push({ id: id, scores: p.slice(-2), t: last.t });
     });
+    A.needsReview.sort(function (a, b) { return b.t - a.t; });
     A.reviews.sort(function (a, b) { return a.due - b.due || a.s - b.s; });
     A.due = A.reviews.filter(function (r) { return r.due <= now; });
     A.soon = A.reviews.filter(function (r) { return r.due > now; });
@@ -144,25 +169,40 @@
     while (A.days[dayKey(t)]) { n++; t -= DAY; }
     A.streak = n;
     // this week: different lessons touched (a test handed in or ticked as done)
-    var ws = weekStart(now), wk = {};
+    var wk = Object.create(null);
     A.log.forEach(function (r) { if (r.t >= ws) wk[r.l || r.t] = 1; });
-    Object.keys(dn).forEach(function (id) { if (dn[id] >= ws) wk[id] = 1; });
+    Object.keys(dn).forEach(function (id) { if (dn[id] >= ws && dn[id] <= now) wk[id] = 1; });
     A.week = Object.keys(wk).length;
-    A.weekDays = [0, 1, 2, 3, 4, 5, 6].map(function (i) { return !!A.days[dayKey(ws + i * DAY + 3600e3 * 12)]; });
+    A.weekDays = T.daysWk.map(function (_, i) { return !!A.days[dayKey(ws + i * DAY)]; });
+    A.weeks = [-5, -4, -3, -2, -1, 0].map(function (offset) {
+      var start = ws + offset * 7 * DAY, end = start + 7 * DAY;
+      var rows = A.log.filter(function (r) { return r.t >= start && r.t < end; });
+      return { start: start, end: end, rows: rows, avg: rows.length ? rows.reduce(function (sum, r) { return sum + r.s; }, 0) / rows.length : null };
+    });
+    A.currentWeek = A.weeks[A.weeks.length - 1];
+    A.lastWeek = A.weeks[A.weeks.length - 2];
+    A.weekPractised = new Set(A.currentWeek.rows.filter(function (r) { return IDX[r.l]; }).map(function (r) { return r.l; })).size;
+    A.high = A.currentWeek.rows.reduce(function (best, r) { return r.s >= GOOD && (!best || r.s >= best.s) ? r : best; }, null);
     // levels, last 60 days
-    A.lv = {}; var since = now - 60 * DAY, lvLesson = {};
+    A.lv = {}; var lvLesson = {};
     A.log.forEach(function (r) {
       if (r.t < since || !r.v) return;
       LVS.forEach(function (L) {
-        var x = r.v[L]; if (!x) return;
+        var x = r.v[L]; if (!Array.isArray(x) || !Number.isFinite(x[0]) || !Number.isFinite(x[1]) || x[1] <= 0 || x[0] < 0 || x[0] > x[1]) return;
         A.lv[L] = A.lv[L] || [0, 0]; A.lv[L][0] += x[0]; A.lv[L][1] += x[1];
-        if (r.l && x[1] > x[0]) { lvLesson[L] = lvLesson[L] || {}; lvLesson[L][r.l] = (lvLesson[L][r.l] || 0) + x[1] - x[0]; }
+        if (IDX[r.l] && x[1] > x[0]) { lvLesson[L] = lvLesson[L] || Object.create(null); lvLesson[L][r.l] = (lvLesson[L][r.l] || 0) + x[1] - x[0]; }
       });
     });
     A.lvLesson = function (L) { var m = lvLesson[L] || {}, k = Object.keys(m).sort(function (a, b) { return m[b] - m[a]; }); return k[0]; };
-    // improvement: first and latest score of lessons taken more than once
-    A.gains = Object.keys(A.per).map(function (id) { var p = A.per[id]; return { id: id, a: p[0].s, b: p[p.length - 1].s }; })
-      .filter(function (g) { return A.per[g.id].length > 1 && g.b - g.a >= 1; }).sort(function (x, y) { return (y.b - y.a) - (x.b - x.a); }).slice(0, 3);
+    // Compare retakes of the same assessment, not quizzes of different difficulty in one lesson.
+    var assessments = new Map();
+    A.log.forEach(function (r) {
+      if (!IDX[r.l]) return;
+      var key = JSON.stringify([r.l, r.k, r.q]), first = assessments.get(key);
+      assessments.set(key, { id: r.l, a: first ? first.a : r.s, b: r.s, t: r.t });
+    });
+    A.gains = Array.from(assessments.values()).filter(function (g) { return g.b - g.a >= 1 - 1e-9; })
+      .sort(function (x, y) { return (y.b - y.a) - (x.b - x.a) || y.t - x.t; });
     return A;
   }
 
@@ -193,8 +233,99 @@
   function card(icon, label, title, why, url) {
     return '<a class="jr-step" href="' + esc(url) + '"><span class="jr-ico" aria-hidden="true">' + icon + '</span><span class="jr-st"><small>' + esc(label) + '</small><b>' + esc(title) + '</b><span>' + esc(why) + '</span></span><span class="jr-go" aria-hidden="true">→</span></a>';
   }
+  function weekRange(w) { return fDM(w.start) + ' – ' + fDM(w.end - DAY); }
+  function scoreKind(r) { return T.kinds[r.k] || T.kinds.quiz; }
+  function attemptName(id, kind) {
+    var x = IDX[id];
+    return x ? '<a href="' + esc(x.url) + '">' + esc(x.title) + '</a>' : esc(kind);
+  }
+  function weeklyScores(A) {
+    var w = A.currentWeek, prev = A.lastWeek.avg;
+    var delta = w.avg == null || prev == null ? null : (Math.round(w.avg * 10) - Math.round(prev * 10)) / 10;
+    var note = w.avg == null ? T.noWeek : delta == null ? '' : delta === 0 ? T.sameWeek : T.weekChange((delta > 0 ? '+' : '') + fmt(delta));
+    var metric = function (label, n, suffix, detail) {
+      return '<div><dt>' + label + '</dt><dd><strong>' + n + '</strong>' + (suffix ? '<span>' + suffix + '</span>' : '') +
+        (detail ? '<small>' + esc(detail) + '</small>' : '') + '</dd></div>';
+    };
+    var out = '<section class="jr-sec jr-overview"><div class="jr-section-head"><h2>' + T.week + '</h2><span>' + weekRange(w) + '</span></div><dl class="jr-metrics">' +
+      metric(T.weeklyAvg, w.avg == null ? '—' : fmt(w.avg), w.avg == null ? '' : '/10', note) +
+      metric(T.submissions, w.rows.length) + metric(T.practisedWeek, A.weekPractised) + '</dl>';
+    if (A.weeks.some(function (x) { return x.avg != null; })) {
+      out += '<h3>' + T.trend + '</h3><ol class="jr-trend">' + A.weeks.map(function (x) {
+        var have = x.avg != null;
+        return '<li' + (x === w ? ' class="jr-current"' : '') + '><span class="sr">' + weekRange(x) + ' · </span>' +
+          '<b>' + (have ? fmt(x.avg) : '<span aria-hidden="true">—</span><span class="sr">' + T.noWeekPoints + '</span>') + '</b>' +
+          '<span class="jr-trend-plot" aria-hidden="true">' + (have ? '<i class="' + band(x.avg) + '" style="height:' + Math.max(2, Math.round(x.avg * 10)) + '%"></i>' : '') +
+          '</span><time aria-hidden="true" datetime="' + new Date(x.start + VN).toISOString().slice(0, 10) + '">' + fDM(x.start) + '</time></li>';
+      }).join('') + '</ol>';
+    }
+    return out + '<p class="tool-mini">' + T.trendNote + '</p></section>';
+  }
+  function feedbackPanels(A) {
+    var hi = A.high, gain = A.gains[0], out = '';
+    if (A.needsReview.length) {
+      out += '<section class="jr-sec jr-callout jr-review-callout"><h2>' + T.focus + '</h2><ul>' + A.needsReview.slice(0, 3).map(function (r) {
+        return '<li><b>' + attemptName(r.id) + '</b><p>' + esc(T.weakNote(fmt(r.scores[0].s), fmt(r.scores[1].s))) + '</p></li>';
+      }).join('') + '</ul></section>';
+    }
+    if (hi || gain) {
+      out += '<section class="jr-sec jr-callout jr-success-callout"><h2>' + T.highlight + '</h2><ul>' +
+        (hi ? '<li><small>' + T.highScore + ' · ' + fDay(hi.t) + '</small><b>' + attemptName(hi.l, scoreKind(hi)) + ' <span class="jr-sc b3">' + fmt(hi.s) + '/10</span></b></li>' : '') +
+        (gain ? '<li><small>' + T.best + '</small><b>' + attemptName(gain.id) + '</b><p>' + esc(T.gainNote(fmt(gain.a), fmt(gain.b), fmt(gain.b - gain.a))) + '</p></li>' : '') + '</ul></section>';
+    }
+    return out ? '<div class="jr-feedback">' + out + '</div>' : '';
+  }
+  function practiceProgress(A, tracks) {
+    var rows = tracks.map(function (tr) {
+      var n = 0, total = 0, next = null;
+      tr.ch.forEach(function (ch) { ch.ls.forEach(function (x) {
+        var lesson = IDX[x[0]], available = lesson.practiceCount;
+        if (!available) return;
+        var submitted = new Set((A.per[lesson.id] || []).filter(function (r) { return r.q < available; }).map(function (r) { return r.q; })).size;
+        n += submitted; total += available;
+        if (!next && submitted < available) next = lesson;
+      }); });
+      if (!total) return '';
+      var label = T.practiceCount(n, total), percent = fmt(100 * n / total);
+      return '<li><div><b>' + esc(tr.name) + '</b><span>' + esc(label) + ' · ' + percent + '%</span></div>' +
+        '<progress class="jr-completion" aria-label="' + esc(tr.name + ' · ' + label) + '" max="' + total + '" value="' + n + '"></progress>' +
+        (next ? '<small>' + T.nextPractice + ' · <a href="' + esc(next.url) + '">' + esc(next.title) + '</a></small>' : '') + '</li>';
+    }).join('');
+    return rows ? '<section class="jr-sec"><h2>' + T.practiceProgress + '</h2><p class="tool-mini">' + T.practiceNote + '</p><ul class="jr-practice">' + rows + '</ul></section>' : '';
+  }
+  function historyHtml(A) {
+    return '<section class="jr-sec"><div class="jr-section-head"><h2>' + T.scores + '</h2>' + (A.log.length ?
+      '<label class="jr-filter">' + T.historyRange + ' <select id="jr-range"><option value="all">' + T.allHistory + '</option><option value="current">' + T.week +
+      '</option><option value="last">' + T.lastWeek + '</option></select></label>' : '') + '</div>' + (A.log.length ?
+      '<p class="tool-mini" id="jr-history-count" role="status"></p><ol class="jr-history" id="jr-history"></ol><p id="jr-history-empty" hidden>' + T.noPeriod +
+      '</p><button type="button" class="btn btn-outline" id="jr-history-more" hidden>' + T.showMore + '</button>' : '<p>' + T.noScores + '</p>') + '</section>';
+  }
+  function bindHistory(A, range) {
+    var select = $('#jr-range'), more = $('#jr-history-more');
+    if (!select) return;
+    var limit = HISTORY_PAGE;
+    select.value = range || 'all';
+    function draw(focusNew) {
+      var period = select.value === 'current' ? A.currentWeek : select.value === 'last' ? A.lastWeek : null;
+      var rows = (period ? period.rows : A.log).slice().reverse();
+      var visible = rows.slice(0, limit), history = $('#jr-history');
+      history.innerHTML = visible.map(function (r) {
+        var x = IDX[r.l], meta = (x ? scoreKind(r) + (r.k !== 'paper' && r.q > 0 ? ' ' + (r.q + 1) : '') + ' · ' : '') + fDate(r.t);
+        return '<li tabindex="-1"><div><b>' + attemptName(r.l, scoreKind(r)) + '</b><small>' + esc(meta) + '</small></div>' +
+          '<span class="jr-sc ' + band(r.s) + '">' + fmt(r.s) + '/10</span></li>';
+      }).join('');
+      $('#jr-history-count').textContent = rows.length ? T.historyCount(visible.length, rows.length) : '';
+      $('#jr-history-empty').hidden = !!rows.length;
+      more.hidden = visible.length >= rows.length;
+      if (focusNew && history.children[limit - HISTORY_PAGE]) history.children[limit - HISTORY_PAGE].focus();
+    }
+    select.addEventListener('change', function () { limit = HISTORY_PAGE; draw(false); });
+    more.addEventListener('click', function () { limit += HISTORY_PAGE; draw(true); });
+    draw(false);
+  }
   function render() {
-    var doc = viewing ? viewing.doc : J.doc(), A = analyse(doc), now = Date.now(), out = '';
+    var doc = viewing ? viewing.doc : J.doc(), now = Date.now(), A = analyse(doc, now), out = '';
+    var range = $('#jr-range', app);
     if (viewing) out += '<p class="jr-viewbar"><span>' + esc(T.parentBar(doc.nick, fWhen(viewing.at))) + '</span> <button type="button" class="tool-link" id="jr-exit">' + T.exitView + '</button></p>';
     var any = A.log.length || Object.keys(doc.done || {}).some(function (k) { return doc.done[k] > 0; });
 
@@ -217,25 +348,21 @@
       DATA.tracks.filter(function (t) { return !t.exam; }).map(function (t) { return '<a class="cr-chip" href="' + esc(t.url) + '">' + esc(t.name) + '</a>'; }).join('') + '</p>';
     out += '</section>';
 
+    out += weeklyScores(A) + feedbackPanels(A);
+
     if (any) {
-      // 2. this week
+      var touched = Object.create(null);
+      Object.keys(A.per).forEach(function (id) { touched[IDX[id].tr.id] = 1; });
+      Object.keys(doc.done || {}).forEach(function (id) { if (doc.done[id] > 0 && IDX[id]) touched[IDX[id].tr.id] = 1; });
+      var trs = DATA.tracks.filter(function (t) { return touched[t.id]; });
+      out += practiceProgress(A, trs) + historyHtml(A);
+
+      // Weekly goal and streak
       var goal = doc.goal || 3, wn = Math.min(A.week, goal);
-      out += '<section class="jr-sec"><h2>' + T.week + '</h2><div class="jr-week"><div><p class="jr-big">' + esc(T.lessonsWk(A.week, goal)) + '</p><p class="jr-bar"><i style="width:' + Math.round(100 * wn / goal) + '%"></i></p>' +
+      out += '<section class="jr-sec"><h2>' + T.goal + '</h2><div class="jr-week"><div><p class="jr-big">' + esc(T.lessonsWk(A.week, goal)) + '</p><p class="jr-bar"><i style="width:' + Math.round(100 * wn / goal) + '%"></i></p>' +
         (A.week >= goal ? '<p class="jr-ok">' + T.goalMet + '</p>' : '') +
         (viewing ? '' : '<label class="jr-goal">' + T.goalSel + ' <select id="jr-goal">' + [1, 2, 3, 4, 5, 6, 7, 10, 14].map(function (n) { return '<option value="' + n + '"' + (n === goal ? ' selected' : '') + '>' + esc(T.perWeek(n)) + '</option>'; }).join('') + '</select></label>') + '</div>' +
         '<div><p class="jr-big">🔥 ' + esc(T.streak(A.streak)) + '</p><ol class="jr-days">' + T.daysWk.map(function (w, i) { return '<li class="' + (A.weekDays[i] ? 'on' : '') + '"><span>' + w + '</span></li>'; }).join('') + '</ol><p class="tool-mini">' + T.streakTip + '</p></div></div></section>';
-
-      // 3. scores over time
-      var last = A.log.slice(-12);
-      out += '<section class="jr-sec"><h2>' + T.scores + '</h2>';
-      if (last.length) {
-        out += '<p class="tool-mini">' + T.lastN(last.length) + '</p><ol class="jr-chart">' + last.map(function (r) {
-          var x = IDX[r.l], name = x ? x.title : '';
-          return '<li title="' + esc((name ? name + ' · ' : '') + fDay(r.t) + ' · ' + fmt(r.s)) + '"><b>' + fmt(r.s) + '</b><i class="' + band(r.s) + '" style="height:' + Math.max(4, Math.round(r.s * 10)) + '%"></i><span>' + fDM(r.t) + '</span></li>';
-        }).join('') + '</ol>';
-        if (A.gains.length) out += '<h3>' + T.best + '</h3><ul class="jr-gains">' + A.gains.map(function (g) { var x = IDX[g.id]; return '<li><a href="' + esc(x.url) + '">' + esc(x.title) + '</a> <span>' + fmt(g.a) + ' → <b>' + fmt(g.b) + '</b></span></li>'; }).join('') + '</ul>';
-      } else out += '<p>' + T.noScores + '</p>';
-      out += '</section>';
 
       // 4. levels
       var lvRows = LVS.filter(function (L) { return A.lv[L] && A.lv[L][1]; });
@@ -258,10 +385,6 @@
       out += '</section>';
 
       // 6. progress by grade (only grades the student has touched)
-      var touched = {};
-      Object.keys(A.per).forEach(function (id) { touched[IDX[id].tr.id] = 1; });
-      Object.keys(doc.done || {}).forEach(function (id) { if (doc.done[id] > 0 && IDX[id]) touched[IDX[id].tr.id] = 1; });
-      var trs = DATA.tracks.filter(function (t) { return touched[t.id]; });
       if (trs.length) {
         out += '<section class="jr-sec"><h2>' + T.tracks + '</h2>' + trs.map(function (tr) {
           var all = 0, dn = 0;
@@ -282,6 +405,7 @@
     else if (API && viewing) out += '<p class="jr-forget"><button type="button" class="tool-link" id="jr-forget">' + T.forget + '</button></p>';
     app.innerHTML = out;
     bind();
+    bindHistory(A, range && range.value);
   }
 
   /* ------------------------------------------------------------ learning code */
