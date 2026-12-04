@@ -131,7 +131,7 @@
     try {
       var saved = Object.assign({}, st);
       if (st.info && st.info.roster) {
-        saved.info = Object.assign({}, st.info, { roster: st.info.roster.map(function (s) { return { id: s.id, no: s.no, nick: s.nick }; }) });
+        saved.info = Object.assign({}, st.info, { roster: st.info.roster.map(function (s) { return { id: s.id, no: s.no, nick: s.nick, code: s.code }; }) });
       }
       localStorage.setItem(LS + code, JSON.stringify(saved));
     } catch (e) {}
@@ -210,7 +210,7 @@
     if (mode === 'name') return nameForm(msg);
     if (empty) { app.innerHTML = headHtml() + '<p class="tool-msg">' + T.emptyNoSelf + '</p>'; return; }
     app.innerHTML = headHtml() + '<form class="jn-form hw-who" id="hw-who"><h3>' + T.who + '</h3><label class="sr" for="hw-sid">' + T.pick + '</label><select id="hw-sid"><option value="">' + T.pick + '</option>' +
-      info.roster.map(function (s) { return '<option value="' + esc(s.id) + '"' + (st.sid === s.id ? ' selected' : '') + '>' + s.no + '. ' + esc(s.name || s.nick) + '</option>'; }).join('') + '</select>' +
+      info.roster.map(function (s) { return '<option value="' + esc(s.id) + '"' + (st.sid === s.id ? ' selected' : '') + '>' + esc(s.code || s.no) + ' · ' + esc(s.name || s.nick) + '</option>'; }).join('') + '</select>' +
       (info.require_pin ? '<label>' + T.pin + '<input id="hw-pin" inputmode="numeric" autocomplete="off" maxlength="4" pattern="[0-9]*"></label>' : '') +
       '<button class="btn" type="submit" id="hw-go">' + (isTest() ? T.tStart : T.start) + '</button><p class="tool-msg" id="hw-msg" aria-live="polite">' + esc(msg) + '</p><p class="hw-wait" id="hw-wait"></p>' +
       (info.self_join ? '<p class="hw-alt">' + T.notListed + ' <button type="button" class="tool-link" id="hw-toname">' + T.typeName + '</button></p>' : '') + '</form>';
@@ -265,7 +265,9 @@
     });
   }
   function pinCard(r) {
-    app.innerHTML = headHtml() + '<section class="hw-pincard"><h3>' + esc(T.hiName(r.name)) + '</h3><p>' + T.yourPin + '</p><p class="hw-bigpin">' + esc(r.pin) + '</p><p>' + T.pinKeep + '</p>' +
+    app.innerHTML = headHtml() + '<section class="hw-pincard"><h3>' + esc(T.hiName(r.name)) + '</h3>' +
+      (r.code ? '<p>' + (vi ? 'Mã học sinh' : 'Student code') + ' <b>' + esc(r.code) + '</b></p>' : '') +
+      '<p>' + T.yourPin + '</p><p class="hw-bigpin">' + esc(r.pin) + '</p><p>' + T.pinKeep + '</p>' +
       '<p class="tool-actions"><button type="button" class="btn" id="hw-go">' + (isTest() ? T.tStart : T.start) + '</button></p><p class="tool-msg" id="hw-msg" aria-live="polite"></p></section>';
     $('#hw-go').addEventListener('click', function () {
       if (isTest() && !st.started && !window.confirm(T.tSure(info.duration_min))) return;

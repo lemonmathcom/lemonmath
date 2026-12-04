@@ -45,7 +45,7 @@ function addStudentSignals(student, previous) {
   };
 }
 
-export function summarizeClassReport(weeks, roster, assignments, attempts, now, grace) {
+export function summarizeClassReport(weeks, roster, assignments, attempts, now, grace, personal = false) {
   const attemptsByAssignment = new Map();
   for (const attempt of attempts) {
     if (!attemptsByAssignment.has(attempt.assignment_id)) attemptsByAssignment.set(attempt.assignment_id, new Map());
@@ -72,22 +72,26 @@ export function summarizeClassReport(weeks, roster, assignments, attempts, now, 
         if (!attempt && member.joined_at !== null && member.joined_at > Math.max(assignment.open_at, assignment.created_at)) continue;
         assigned++;
         const done = attempt?.submitted_at != null;
+        const status = done ? 'submitted' : closed ? 'overdue' : 'pending';
+        const score = done && Number.isFinite(attempt.score) && attempt.max > 0 ? (attempt.score / attempt.max) * 10 : null;
         if (done) submitted++;
         if (test) {
-          const score = done && Number.isFinite(attempt.score) && attempt.max > 0 ? (attempt.score / attempt.max) * 10 : null;
           if (score !== null) {
             addScore(graded, score);
             addScore(totals, score);
             addScore(student.tests, score);
           }
-          student.results.push({ code: assignment.code, status: done ? 'submitted' : closed ? 'overdue' : 'pending', score });
+          student.results.push({ code: assignment.code, status, score });
         } else if (homeworkTask) {
           student.homework.assigned++;
           if (done) student.homework.submitted++;
           else if (closed) {
             student.homework.overdue++;
-            student.results.push({ code: assignment.code, status: 'overdue' });
+            if (!personal) student.results.push({ code: assignment.code, status });
           }
+          if (personal) student.results.push({ code: assignment.code, status, score });
+        } else if (personal) {
+          student.results.push({ code: assignment.code, status: done ? 'submitted' : 'optional', score: null });
         }
       }
       if (homeworkTask) {

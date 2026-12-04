@@ -259,10 +259,14 @@
   var timer = 0;
   function go(h) { if (location.hash === h) render(); else location.hash = h; }
   window.addEventListener('hashchange', render);
+  window.addEventListener('pageshow', function (event) {
+    if (event.persisted && location.hash.startsWith('#/ket-qua/')) render();
+  });
   function render() {
     clearInterval(timer);
     var h = location.hash.replace(/^#\/?/, '').split('/'), lead = d.querySelector('.teach .lead');
-    if (lead) lead.hidden = !!(me && me.token);       // the introduction is for visitors; teachers who are in see their classes straight away
+    if (lead) lead.hidden = h[0] === 'ket-qua' || !!(me && me.token);
+    if (h[0] === 'ket-qua') { studentReportView(h[1], h[2]); window.scrollTo(0, 0); return; }
     if (!me || !me.token) { if (h[0] === 'khoi-phuc' || h[0] === 'recover') authView('forgot'); else authView(h[0] === 'dang-ki' || h[0] === 'signup' ? 'signup' : 'login'); return; }
     if (h[0] === 'lop' && h[1] && h[2] === 'giao') newHwView(h[1]);
     else if (h[0] === 'lop' && h[1]) classView(h[1], h[2] === 'bao-cao' ? 'report' : h[2] === 'hoc-sinh' ? 'stu' : 'hw', Number(h[3]));
@@ -657,15 +661,96 @@
       drawRows();
     }
   }
+
+  var SR = vi ? {
+    title: 'Kết quả của em', link: 'Sao chép liên kết kết quả', copied: 'Đã sao chép liên kết kết quả.',
+    shareHint: 'Gửi riêng liên kết kết quả cho từng em. Các em mở bằng PIN 4 số đang dùng khi làm bài.',
+    code: 'Mã học sinh', pin: 'PIN 4 số', open: 'Xem kết quả', lock: 'Đóng kết quả',
+    hint: 'Nhập PIN 4 số em đang dùng khi làm bài trên Lemonmath.',
+    badPin: 'PIN chưa đúng. Em kiểm tra lại mã giáo viên đã cấp.',
+    badLink: 'Liên kết này không mở được. Em xin lại liên kết cá nhân từ giáo viên.',
+    wait: 'Em đã thử nhiều lần. Hãy thử lại sau tối đa một giờ.',
+    optional: 'Tự nguyện', noWork: 'Tuần này em chưa có bài nào trong báo cáo.',
+    retention: 'Kết quả hiển thị trong 4 tuần gần đây. Mỗi bài được lưu 30 ngày sau khi đóng.'
+  } : {
+    title: 'My class results', link: 'Copy results link', copied: 'Results link copied.',
+    shareHint: 'Send each student their results link privately. They open it with the same 4-digit PIN used for assignments.',
+    code: 'Student code', pin: '4-digit PIN', open: 'View results', lock: 'Close results',
+    hint: 'Enter the same 4-digit PIN you use for assignments on Lemonmath.',
+    badPin: 'That PIN does not match. Check the PIN your teacher gave you.',
+    badLink: 'This link cannot be opened. Ask your teacher for your personal link.',
+    wait: 'Too many tries. Try again in up to one hour.',
+    optional: 'Optional', noWork: 'There is no work in your report for this week.',
+    retention: 'The report shows the last four weeks. Each assignment is kept for 30 days after closing.'
+  };
+
+  function studentCode(c, s) { return c.name + '-' + String(s.no).padStart(2, '0'); }
+
+  function studentReportView(sid, proof) {
+    var panel = el('section', 'tool cr-report cr-student-report');
+    app.replaceChildren(panel);
+    if (!/^[a-z0-9]{12}$/.test(sid || '') || !/^[0-9a-f]{32}$/.test(proof || '')) {
+      panel.innerHTML = '<h2>' + SR.title + '</h2><p role="alert">' + SR.badLink + '</p>';
+      return;
+    }
+    function unlock() {
+      panel.innerHTML = '<h2>' + SR.title + '</h2><form class="jn-form cr-student-pin"><p>' + SR.hint + '</p>' +
+        '<label>' + SR.pin + '<input type="password" name="pin" inputmode="numeric" required maxlength="4" pattern="[0-9]{4}" autocomplete="off"></label>' +
+        '<button class="btn" type="submit">' + SR.open + '</button><p class="tool-msg" role="status"></p></form>';
+      var form = $('form', panel), button = $('button[type="submit"]', form), message = $('[role="status"]', form);
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        busy(button, true);
+        message.textContent = T.loading;
+        fetch(API + '/v1/student-report', {
+          method: 'POST', cache: 'no-store', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ sid: sid, proof: proof, pin: form.elements.pin.value })
+        }).then(function (response) {
+          return response.json().then(function (result) { if (!response.ok) throw result; return result; });
+        }).then(function (result) { if (panel.isConnected) show(result); }).catch(function (error) {
+          if (!panel.isConnected) return;
+          busy(button, false);
+          var errors = { bad_pin: SR.badPin, bad_report_link: SR.badLink, too_many: SR.wait, server: T.errs.server };
+          message.textContent = errors[error && error.error] || T.errs.offline;
+        });
+      });
+    }
+    function show(result) {
+      panel.innerHTML = '<div class="cr-report-head"><div><h2>' + SR.title + '</h2><p class="tool-mini">' +
+        esc(result.student.name) + ' · ' + esc(result.student.code) + '</p></div><button class="btn btn-outline" type="button" id="cr-report-lock">' + SR.lock + '</button></div>' +
+        '<div class="cr-report-trend"><h3>' + R.trend + '</h3><div class="cr-report-weeks">' + result.weeks.map(function (week, i) {
+          return '<button type="button" class="cr-report-week" data-week="' + i + '" aria-pressed="false"><span class="cr-report-date">' +
+            esc(reportRange(week)) + '</span><strong>' + reportScore(week.average) + '</strong></button>';
+        }).join('') + '</div></div><div class="cr-personal-week" aria-live="polite"></div><p class="tool-mini">' + SR.retention + '</p>';
+      var buttons = $$('.cr-report-week', panel);
+      $('#cr-report-lock', panel).addEventListener('click', function () { unlock(); $('input', panel).focus(); });
+      buttons.forEach(function (button) { button.addEventListener('click', function () { draw(Number(button.dataset.week)); }); });
+      function draw(index) {
+        var week = result.weeks[index], hw = week.homework;
+        var statuses = { submitted: R.submitted, pending: R.pending, overdue: R.missing, optional: SR.optional };
+        buttons.forEach(function (button, i) { button.setAttribute('aria-pressed', String(i === index)); });
+        $('.cr-personal-week', panel).innerHTML = '<div class="cr-report-metrics">' +
+          '<div class="cr-report-metric"><span>' + R.score + '</span><strong>' + reportScore(week.average) + '</strong><small>' + week.test_count + ' ' + R.graded + '</small></div>' +
+          '<div class="cr-report-metric"><span>' + R.homework + '</span><strong>' + hw.submitted + '/' + hw.assigned + '</strong><small>' + hw.overdue + ' ' + R.overdue + '</small></div></div>' +
+          '<h3>' + R.perWork + '</h3>' + (week.results.length ? '<ul class="cr-personal-work">' + week.results.map(function (work) {
+            return '<li><div><strong>' + esc(work.title) + '</strong><small>' + esc(T.modes[work.mode] || '') + ' · ' + esc(reportTime.format(work.close_at)) +
+              '</small></div><div><strong>' + (work.score == null ? '' : reportScore(work.score)) + '</strong><small>' + statuses[work.status] + '</small></div></li>';
+          }).join('') + '</ul>' : '<p class="cr-empty">' + SR.noWork + '</p>');
+      }
+      draw(result.weeks.length - 1);
+    }
+    unlock();
+  }
+
   function studentsTab(c, students) {
     var body = $('#cr-body');
     var draw = function (list) {
       students = list;
       body.innerHTML = '<label class="tool-check cr-sj"><input type="checkbox" id="cr-sj"' + (c.self_join ? ' checked' : '') + '> <span>' + T.selfJoinL + '<small>' + T.selfJoinHint + '</small></span></label>' +
-        (list.length ? '<p class="tool-mini">' + T.pinNote + '</p><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-print">' + T.printSlips + '</button></p>' +
+        (list.length ? '<p class="tool-mini">' + T.pinNote + '</p><p class="tool-mini">' + SR.shareHint + '</p><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-print">' + T.printSlips + '</button></p>' +
         '<div class="cr-scroll"><table class="cr-table cr-stu"><thead><tr><th>' + T.no + '</th><th class="l">' + T.sname + '</th><th>' + T.pin + '</th><th></th></tr></thead><tbody>' +
         list.map(function (s) {
-          return '<tr data-id="' + esc(s.id) + '"><td>' + s.no + '</td><td class="l">' + esc(s.name) + (s.self ? ' <span class="cr-selfb">' + T.selfBadge + '</span> <button type="button" class="tool-link" data-do="ok">' + T.okName + '</button>' : '') + '</td><td class="cr-pin">' + esc(s.pin) + '</td><td class="cr-act"><button type="button" class="tool-link" data-do="rename">' + T.rename + '</button> <button type="button" class="tool-link" data-do="repin">' + T.newPin + '</button> <button type="button" class="tool-link" data-do="remove">' + T.remove + '</button></td></tr>';
+          return '<tr data-id="' + esc(s.id) + '"><td>' + s.no + '</td><td class="l">' + esc(s.name) + (s.self ? ' <span class="cr-selfb">' + T.selfBadge + '</span> <button type="button" class="tool-link" data-do="ok">' + T.okName + '</button>' : '') + '<small class="cr-student-code">' + esc(studentCode(c, s)) + '</small></td><td class="cr-pin">' + esc(s.pin) + '</td><td class="cr-act"><button type="button" class="tool-link" data-do="result">' + SR.link + '</button> <button type="button" class="tool-link" data-do="rename">' + T.rename + '</button> <button type="button" class="tool-link" data-do="repin">' + T.newPin + '</button> <button type="button" class="tool-link" data-do="remove">' + T.remove + '</button></td></tr>';
         }).join('') + '</tbody></table></div>' : '<p class="cr-empty">' + (c.self_join ? T.emptyRoster : T.emptyRosterOff) + '</p>') +
         '<label class="cr-lbl" for="cr-add">' + T.addStu + '</label><textarea id="cr-add" rows="3"></textarea><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-addgo">' + T.add + '</button></p>' +
         '<details class="cr-dz"><summary>' + T.delClass + '</summary><p class="tool-mini">' + esc(T.sureDelClass(c.name)) + '</p><p><button type="button" class="btn btn-outline cr-danger" id="cr-del">' + T.delClass + '</button></p></details>' + msgBox('cr-msg');
@@ -691,6 +776,18 @@
       var b = e.target.closest ? e.target.closest('[data-do]') : null; if (!b) return;
       var id = b.closest('tr').getAttribute('data-id'), s = students.filter(function (x) { return x.id === id; })[0]; if (!s) return;
       var k = b.getAttribute('data-do');
+      if (k === 'result') {
+        busy(b, true);
+        api('POST', '/v1/classes/' + c.id + '/student-report-link', { sid: id }).then(function (r) {
+          if (!body.isConnected) return;
+          var url = location.origin + location.pathname + '#/ket-qua/' + r.sid + '/' + r.proof;
+          var copy = navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject();
+          return copy.then(function () { if (body.isConnected) $('#cr-msg', body).textContent = SR.copied; }, function () {
+            if (body.isConnected) window.prompt(SR.link, url);
+          });
+        }).catch(function (e) { if (body.isConnected) $('#cr-msg', body).textContent = errText(e); })
+          .finally(function () { busy(b, false); });
+      }
       if (k === 'ok') patch({ confirm: [id] }, b);
       if (k === 'remove' && window.confirm(T.sureRemove(s.name))) patch({ remove: [id] }, b);
       if (k === 'repin' && window.confirm(T.sureNewPin(s.name))) patch({ repin: [id] }, b);
@@ -703,7 +800,7 @@
     var link = HW.replace(/^https?:\/\//, '').replace(/\/$/, '');
     var box = el('div', 'cr-slips'); box.id = 'cr-print-area';
     box.innerHTML = students.map(function (s) {
-      return '<div class="cr-slip"><p class="cr-slip-h">' + T.slipHead + '</p><p><b>' + esc(c.name) + ' · ' + s.no + '. ' + esc(s.name) + '</b></p><p>' + T.slipPin + ': <b class="cr-slip-pin">' + esc(s.pin) + '</b></p><p>' + T.slipGo + ': ' + esc(link) + '</p><p class="cr-slip-n">' + T.slipNote + '</p></div>';
+      return '<div class="cr-slip"><p class="cr-slip-h">' + T.slipHead + '</p><p><b>' + esc(studentCode(c, s)) + ' · ' + esc(s.name) + '</b></p><p>' + T.slipPin + ': <b class="cr-slip-pin">' + esc(s.pin) + '</b></p><p>' + T.slipGo + ': ' + esc(link) + '</p><p class="cr-slip-n">' + T.slipNote + '</p></div>';
     }).join('');
     d.body.appendChild(box); d.documentElement.classList.add('cr-printing');
     var tools = window.lmDocument;

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { createHash } from 'node:crypto';
+import { createHash, createHmac } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import test from 'node:test';
@@ -11,6 +11,7 @@ const monday = Date.parse('2026-11-30T00:00:00+07:00');
 const DAY = 86_400_000;
 const owner = 'a'.repeat(64), other = 'b'.repeat(64);
 const questions = JSON.stringify([{ y: 'mc', k: 'A' }]);
+const PEPPER = 'local-class-report-test-key';
 
 function fixture() {
   const sql = new DatabaseSync(':memory:');
@@ -23,7 +24,8 @@ function fixture() {
       const statement = sql.prepare(query);
       return { bind: (...params) => ({
         first: () => statement.get(...params),
-        all: () => ({ results: statement.all(...params) })
+        all: () => ({ results: statement.all(...params) }),
+        run: () => statement.run(...params)
       }) };
     },
     async batch(statements) { return await Promise.all(statements.map((statement) => statement.all())); }
@@ -133,4 +135,57 @@ test('a single score and a deadline in the grace period do not raise an alert', 
   assert.equal(week.students[1].average, 0);
   assert.equal(week.students[1].homework.overdue, 1);
   assert.ok(week.students.every((s) => !s.low && !s.high && !s.missing));
+});
+
+test('a student uses their assignment PIN and a teacher-issued link to view only their own results', async (t) => {
+  t.mock.method(Date, 'now', () => NOW);
+  const { sql, db, work, attempt } = fixture();
+  t.after(() => sql.close());
+  const sid = 'abcde2345678';
+  const otherSid = 'wvxyz2345678';
+  const insert = sql.prepare("INSERT INTO students (id, class_id, no, name, pin, joined_at) VALUES (?, 'room', ?, ?, ?, ?)");
+  insert.run(sid, 5, 'Hà', '0425', monday - DAY);
+  insert.run(otherSid, 6, 'Nam', '9132', monday - DAY);
+  work('PAIR01', 'test', NOW - DAY);
+  work('HOME01', 'home', NOW - DAY);
+  work('OPTPRA', 'free', NOW - DAY);
+  attempt('PAIR01', sid, NOW - DAY - 3 * MINUTE, 9, 10);
+  attempt('PAIR01', otherSid, NOW - DAY - 3 * MINUTE, 3, 10);
+  attempt('HOME01', sid, NOW - DAY - 3 * MINUTE, null, null, { submitted: null, answers: '{"0":"A"}' });
+
+  async function request(path, data, token) {
+    const headers = token ? { Authorization: 'Bearer ' + token } : {};
+    const response = await worker.fetch(new Request('https://lemonmath.invalid' + path, {
+      method: 'POST', headers, body: JSON.stringify(data)
+    }), { DB: db, PEPPER }, {});
+    assert.equal(response.headers.get('Cache-Control'), 'no-store');
+    return { status: response.status, body: await response.json() };
+  }
+  const linkPath = '/v1/classes/room/student-report-link';
+  const reportPath = '/v1/student-report';
+  assert.equal((await request(linkPath, { sid })).status, 401);
+  assert.equal((await request(linkPath, { sid }, other)).status, 404);
+  const link = await request(linkPath, { sid }, owner);
+  assert.equal(link.status, 200);
+  assert.deepEqual(link.body, { sid, proof: createHmac('sha256', PEPPER).update('student-report-link:' + sid).digest('hex').slice(0, 32) });
+  assert.equal((await request(reportPath, { ...link.body, sid: otherSid, pin: '9132' })).body.error, 'bad_report_link');
+  assert.equal((await request(reportPath, { ...link.body, pin: '9132' })).body.error, 'bad_pin');
+  const personal = await request(reportPath, { ...link.body, pin: '0425' });
+  assert.equal(personal.status, 200);
+  assert.deepEqual(personal.body.student, { name: 'Hà', code: '8A1-05' });
+  const latest = personal.body.weeks.at(-1);
+  assert.equal(latest.average, 9);
+  assert.deepEqual(latest.homework, { assigned: 1, submitted: 1, overdue: 0 });
+  assert.deepEqual(latest.results.map((r) => [r.title, r.score, r.status]),
+    [['HOME01', 10, 'submitted'], ['OPTPRA', null, 'optional'], ['PAIR01', 9, 'submitted']]);
+  assert.doesNotMatch(JSON.stringify(personal.body), /"Nam"|"pin"|"items"|"answers"|"proof"|"roster"/);
+
+  sql.prepare("UPDATE students SET pin = '0039' WHERE id = ?").run(sid);
+  assert.equal((await request(reportPath, { ...link.body, pin: '0425' })).body.error, 'bad_pin');
+  assert.equal((await request(reportPath, { ...link.body, pin: '0039' })).status, 200);
+  const failures = await Promise.all(Array.from({ length: 9 }, () => request(reportPath, { ...link.body, pin: '0000' })));
+  assert.equal(failures.filter((r) => r.status === 403).length, 6);
+  assert.equal((await request(reportPath, { ...link.body, pin: '0039' })).status, 429);
+  sql.prepare('UPDATE students SET active = 0 WHERE id = ?').run(sid);
+  assert.equal((await request(reportPath, { ...link.body, pin: '0039' })).body.error, 'bad_report_link');
 });
