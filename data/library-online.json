@@ -21430,5 +21430,547 @@
         ]
       }
     ]
+  },
+  {
+    "ma": "tnddtb",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-doc-do-thi-va-lap-phuong-trinh-duong-thang",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Đọc đồ thị và lập phương trình đường thẳng",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 51–54. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường thẳng nào trong hình là đồ thị của $y=-2x+5$?\n\n![Bốn đường thẳng D1 đến D4, chọn đồ thị ứng với phương trình đã cho](/assets/img/dropbox/tn9-t1-doc-do-thi-1.png)",
+        "answer": "C",
+        "solution": "Đồ thị đi qua $(0,5)$ và $(5/2,0)$, ứng với $(D_3)$. Hình $(D_4)$ đi lên từ trái sang phải nên bị loại dù nhãn ở bên trái gốc tọa độ bị thiếu dấu âm.",
+        "options": [
+          "$(D_1)$",
+          "$(D_2)$",
+          "$(D_3)$",
+          "$(D_4)$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đọc hình để xác định hàm số có đồ thị là đường thẳng $AB$.\n\n![Đường thẳng qua A trên trục tung tại mốc 3 và B trên trục hoành tại mốc 2](/assets/img/dropbox/tn9-t1-doc-do-thi-2.png)",
+        "answer": "A",
+        "solution": "Đường thẳng qua $A(0,3)$ và $B(2,0)$, do đó có tung độ gốc $3$ và hệ số góc $-3/2$.",
+        "options": [
+          "$y=-\\frac32 x+3$",
+          "$y=\\frac23 x+3$",
+          "$y=2x+6$",
+          "$y=-2x-6$"
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các phát biểu về đường thẳng $(D):y=-4x+2$.",
+        "answer": "TTFT",
+        "solution": "Đặt $y=0$ được $x=1/2$, còn đặt $x=0$ được $y=2$. Đường thẳng $y=4x$ có hệ số góc khác $-4$. Thay $x=-1$ được $y=6$.",
+        "options": [
+          "$(D)$ cắt $Ox$ tại $(1/2,0)$.",
+          "$(D)$ cắt $Oy$ tại $(0,2)$.",
+          "$(D)$ song song với $y=4x$.",
+          "$(D)$ đi qua $(-1,6)$."
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đồ thị của $y=3x+1/3$ đi qua điểm nào?",
+        "answer": "D",
+        "solution": "Tại $x=1/2$, ta có $3/2+1/3=11/6$. Ba hoành độ còn lại lần lượt cho tung độ $0$, $10/3$ và $-17/3$.",
+        "options": [
+          "$M(-1/9,1/6)$",
+          "$N(1,9)$",
+          "$P(-2,17/3)$",
+          "$Q(1/2,11/6)$"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường thẳng $y=-x/2+1/5$ cắt $Ox$ tại $E$ và $Oy$ tại $F$. Tọa độ của $E,F$ là gì?",
+        "answer": "A",
+        "solution": "Cho $y=0$ được $x=2/5$. Cho $x=0$ được $y=1/5$.",
+        "options": [
+          "$E(2/5,0),F(0,1/5)$",
+          "$E(0,2/5),F(1/5,0)$",
+          "$E(-2/5,1),F(-1/5,0)$",
+          "$E(0,-1/5),F(-2/5,0)$"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "sa",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $b$ để đường thẳng $y=-2x+b$ đi qua $P(1/3,-1)$.",
+        "answer": "-1/3",
+        "solution": "Thay $P$ vào phương trình đường thẳng được $-1=-2/3+b$, nên $b=-1/3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $a,b$ sao cho đường thẳng $y=ax+b$ đi qua $M(0,-5)$ và $N(1,-4)$.",
+        "answer": "$a=1,\\ b=-5$.",
+        "solution": "Thế tọa độ $M$ được $b=-5$. Thế tọa độ $N$ được $-4=a-5$, suy ra $a=1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "sa",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $m$ để đồ thị của $y=x-3+m/4$ đi qua gốc tọa độ.",
+        "answer": "12",
+        "solution": "Thay $x=y=0$ được $m/4=3$, tức $m=12$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Lập phương trình đường thẳng $y=ax+b$ đi qua $P(-1,4)$ và $Q(2,-5)$.",
+        "answer": "$y=-3x+1$.",
+        "solution": "Hệ số góc là $(-5-4)/(2-(-1))=-3$. Thay tọa độ $P$ được $4=3+b$ nên $b=1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho hàm số $y=(3-m/2)x+\\sqrt5$ với $m$ thực. Xét các phát biểu sau.",
+        "answer": "TTFF",
+        "solution": "Dấu của $3-m/2$ xác định tính đơn điệu. Thay $x=2,y=0$ được $m=6+\\sqrt5$. Để song song với $y=x/6$, cần $3-m/2=1/6$, tức $m=17/3$.",
+        "options": [
+          "Hàm số đồng biến khi $m<6$.",
+          "Hàm số nghịch biến khi $m>6$.",
+          "Nếu đồ thị cắt $Ox$ tại điểm có hoành độ $2$ thì $m=6-\\sqrt5$.",
+          "Nếu đồ thị song song với $y=x/6$ thì $m=5/3$."
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "tnctng",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-cong-thuc-nghiem-va-biet-thuc",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Công thức nghiệm và biệt thức",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 40–41. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm hai nghiệm của phương trình $2x^2-9x-5=0$.",
+        "answer": "B",
+        "solution": "Ta có $\\Delta=121$, nên $x=(9\\pm11)/4$, tức $5$ hoặc $-1/2$.",
+        "options": [
+          "$-3$ và $1/2$",
+          "$5$ và $-1/2$",
+          "$-1/2$ và $-4$",
+          "$-1$ và $1/6$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải phương trình in trong đề $x^2-2\\sqrt{15}x+15=0$.",
+        "answer": "$x=\\sqrt{15}$ là nghiệm kép.",
+        "solution": "Vế trái bằng $(x-\\sqrt{15})^2$. Phương án D trong bản in ghi $\\sqrt5$ và không khớp với phương trình.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Phương trình $5x^2+3x+1=0$ có bao nhiêu nghiệm thực?",
+        "answer": "0",
+        "solution": "Biệt thức bằng $9-20=-11<0$. Phương trình vô nghiệm trong tập số thực.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tập nghiệm của $3x^2-4x+1=0$ là gì?",
+        "answer": "C",
+        "solution": "Biệt thức thu gọn bằng $4-3=1$. Hai nghiệm là $(2+1)/3=1$ và $(2-1)/3=1/3$.",
+        "options": [
+          "$\\{1/2,-1\\}$",
+          "$\\{-1,1/4\\}$",
+          "$\\{1,1/3\\}$",
+          "$\\varnothing$"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Phần dẫn và câu 5 của bản in cho hai phương trình khác dấu ở hằng số. Xét cả hai phương trình $P:3x^2+8x-5=0$ và $Q:3x^2+8x+5=0$.",
+        "answer": "TTFF",
+        "solution": "Đã nhân các phương trình trong sách với $10$. Với $P$, $\\Delta'=16+15=31$ và $x=(-4\\pm\\sqrt{31})/3$. Với $Q$, $\\Delta'=16-15=1$ và $x=-1,-5/3$, khớp đáp án B cho phương trình ghi ngay tại câu 5.",
+        "options": [
+          "Biệt thức thu gọn của $P$ bằng $31$.",
+          "Tập nghiệm của $Q$ là $\\{-1,-5/3\\}$.",
+          "$P$ và $Q$ có cùng tập nghiệm.",
+          "$Q$ có nghiệm kép."
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Số nghiệm thực của phương trình $\\sqrt3\\,x^2-6x+19=0$ là bao nhiêu?",
+        "answer": "A",
+        "solution": "Biệt thức thu gọn là $9-19\\sqrt3<0$. Do đó tập nghiệm thực rỗng, tương ứng với lựa chọn D ở sách.",
+        "options": [
+          "$0$",
+          "$1$",
+          "$2$",
+          "$3$"
+        ]
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải phương trình $(m-1)x^2-mx+1=0$ với $m\\ne1$. Nêu giá trị của $m$ để có nghiệm kép.",
+        "answer": "$x=1$ hoặc $x=1/(m-1)$. Nghiệm kép khi $m=2$.",
+        "solution": "Vế trái là $(x-1)((m-1)x-1)$. Hai nghiệm trùng nhau khi $1/(m-1)=1$, tức $m=2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $(m-2)x^2-2(m-4)x+m+2=0$ với $m\\ne2$. Xét các phát biểu sau.",
+        "answer": "TTTF",
+        "solution": "Ta có $\\Delta'=(m-4)^2-(m-2)(m+2)=20-8m$. Khi $m=5/2$, nghiệm kép bằng $(m-4)/(m-2)=-3$.",
+        "options": [
+          "$\\Delta'=20-8m$.",
+          "Phương trình vô nghiệm thực khi $m>5/2$.",
+          "Phương trình có hai nghiệm thực phân biệt khi $m<5/2$ và $m\\ne2$.",
+          "Khi $m=5/2$, nghiệm kép bằng $-1/2$."
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với $2x^2-(1+2\\sqrt2)x+\\sqrt2=0$, một bạn tính $\\Delta=(1-2\\sqrt2)^2$, rồi viết $\\sqrt{\\Delta}=1-2\\sqrt2$. Chỉ ra lỗi đầu tiên và tìm hai nghiệm đúng.",
+        "answer": "Lỗi ở phép lấy căn. Hai nghiệm là $1/2$ và $\\sqrt2$.",
+        "solution": "Biệt thức đã tính đúng. Ta có $\\sqrt{(1-2\\sqrt2)^2}=\\lvert1-2\\sqrt2\\rvert=2\\sqrt2-1$. Công thức nghiệm cho $x=(1+2\\sqrt2\\pm(2\\sqrt2-1))/4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải phương trình $(1-\\sqrt5)x^2-2\\sqrt5\\,x-(1+\\sqrt5)=0$.",
+        "answer": "$x=-1$ hoặc $x=(1+\\sqrt5)/(1-\\sqrt5)$.",
+        "solution": "Tách vế trái thành $(x+1)((1-\\sqrt5)x-(1+\\sqrt5))$, rồi cho từng nhân tử bằng $0$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "tnviet",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-he-thuc-vi-et-tong-va-tich-hai-nghiem",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Hệ thức Vi-ét, tổng và tích của hai nghiệm",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 42–44. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét phương trình $2x^2+7x-4=0$ với hai nghiệm $x_1,x_2$.",
+        "answer": "TTFT",
+        "solution": "Biệt thức bằng $49+32=81$, nên có hai nghiệm thực phân biệt. Theo Vi-ét, tổng hai nghiệm là $-7/2$ và tích là $-2$.",
+        "options": [
+          "$\\Delta=81$.",
+          "$x_1+x_2=-7/2$.",
+          "$x_1x_2=2$.",
+          "Phương trình có hai nghiệm thực trái dấu."
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Kết luận nào đúng trong tập số thực đối với phương trình $5x^2-8x+4=0$?",
+        "answer": "D",
+        "solution": "Biệt thức thu gọn là $16-20=-4$. Phương trình không có nghiệm thực nên không thể kết luận về tổng và tích của hai nghiệm thực.",
+        "options": [
+          "$\\Delta'=4$.",
+          "Hai nghiệm thực có tổng $8/5$.",
+          "Hai nghiệm thực có tích $4/5$.",
+          "Phương trình vô nghiệm thực."
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $x^2-4x+2m=0$ với $m$ thực. Xét các khẳng định sau về nghiệm thực.",
+        "answer": "TFTT",
+        "solution": "Ta có $\\Delta'=4-2m$, nên nghiệm thực tồn tại khi $m\\le2$. Khi đó tổng và tích lần lượt là $4$ và $2m$, tính nghiệm kép hai lần.",
+        "options": [
+          "$\\Delta'=4-2m$.",
+          "Với $m=3$, hai nghiệm thực có tổng $4$ và tích $6$.",
+          "Với $m=-3$, hai nghiệm thực có tổng $4$ và tích $-6$.",
+          "Với $m=2$, tổng và tích của hai nghiệm bằng nhau khi tính nghiệm kép hai lần."
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $2x^2-2(m+2)x+m=0$. Xét các phát biểu sau.",
+        "answer": "TTTT",
+        "solution": "Ta có $\\Delta'=(m+1)^2+3>0$. Các hệ thức Vi-ét và phép thế $m=0$ đều cho kết quả như các mệnh đề. Bảng in đánh A là phát biểu sai, nhưng thực tế cả bốn phát biểu đều đúng.",
+        "options": [
+          "$\\Delta'\\ge0$ với mọi $m$ thực.",
+          "Tổng hai nghiệm bằng $m+2$.",
+          "Tích hai nghiệm bằng $m/2$.",
+          "Khi $m=0$, hai nghiệm là $0$ và $2$."
+        ]
+      },
+      {
+        "sourceNumber": "5b",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dùng hệ thức Vi-ét để nhẩm nghiệm của $1{,}38x^2+5{,}9x+4{,}52=0$.",
+        "answer": "$x=-1$ hoặc $x=-226/69$.",
+        "solution": "Vì $1{,}38-5{,}9+4{,}52=0$, một nghiệm là $-1$. Tích hai nghiệm bằng $4{,}52/1{,}38=226/69$, nên nghiệm còn lại là $-226/69$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5c",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dùng hệ thức Vi-ét để nhẩm nghiệm của $(3-\\sqrt5)x^2+2\\sqrt5\\,x-(3+\\sqrt5)=0$.",
+        "answer": "$x=1$ hoặc $x=-(3+\\sqrt5)/(3-\\sqrt5)$.",
+        "solution": "Tổng ba hệ số bằng $0$ nên $x=1$ là một nghiệm. Tích hai nghiệm bằng $-(3+\\sqrt5)/(3-\\sqrt5)$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "sa",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $k$ để phương trình $2x^2+(k+3)x-4k+2=0$ có một nghiệm bằng $-1$.",
+        "answer": "1/5",
+        "solution": "Thay $x=-1$, vế trái bằng $2-(k+3)-4k+2=1-5k$. Vậy $k=1/5$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai số thực $u,v$ có tổng $45$ và tích $500$. Cặp giá trị nào đúng, không kể thứ tự?",
+        "answer": "B",
+        "solution": "Hai số là nghiệm của $t^2-45t+500=(t-20)(t-25)=0$.",
+        "options": [
+          "$19$ và $26$",
+          "$20$ và $25$",
+          "$28$ và $17$",
+          "$18$ và $27$"
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai số thực $a,b$ có tổng $-9$ và tích $18$. Cặp giá trị nào đúng, không kể thứ tự?",
+        "answer": "C",
+        "solution": "Hai số là nghiệm của $t^2+9t+18=(t+3)(t+6)=0$.",
+        "options": [
+          "$4$ và $5$",
+          "$3$ và $6$",
+          "$-3$ và $-6$",
+          "$-3$ và $6$"
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm các cặp số thực $(m,n)$ thỏa $m-n=14$ và $mn=51$.",
+        "answer": "$(17,3)$ hoặc $(-3,-17)$.",
+        "solution": "Thay $m=n+14$ được $n^2+14n-51=(n-3)(n+17)=0$. Lần lượt suy ra hai cặp có thứ tự đã nêu.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Phương trình $x^2-2kx-5=0$ có hai nghiệm $x_1,x_2$. Lập phương trình bậc hai có hai nghiệm $1/x_1$ và $1/x_2$.",
+        "answer": "$5x^2+2kx-1=0$.",
+        "solution": "Hai nghiệm ban đầu có tổng $2k$ và tích $-5$. Hai nghịch đảo có tổng $-2k/5$ và tích $-1/5$. Lập phương trình theo tổng và tích rồi nhân hai vế với $5$.",
+        "options": []
+      }
+    ]
   }
 ]
