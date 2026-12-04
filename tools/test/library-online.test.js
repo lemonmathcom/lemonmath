@@ -27,13 +27,18 @@ test('an online worksheet renders padded inline math in questions and solutions'
   assert.doesNotMatch(html, /\$|\\mathop/);
 });
 
-test('online library papers mark each graded question type and its solution for formula layout', () => {
-  const sheet = sheets.find(({ slug }) => slug === 'thi-thu-tot-nghiep-toan-2026-can-tho-0116');
-  const [questions, solutions] = renderOnlineWorksheet(sheet).split('<h2 id="loi-giai">');
-
-  for (const [number, type] of [[3, 'mc'], [13, 'tf'], [21, 'sa']]) {
-    assert.ok(questions.includes(`<section aria-labelledby="cau-${number}" data-question-type="${type}">`), `Question ${number} should be marked ${type}`);
-    assert.ok(solutions.includes(`<section data-question-type="${type}"><h3>Câu ${number}</h3>`), `Solution ${number} should be marked ${type}`);
+test('online library papers mark each question type and its solution for formula layout', () => {
+  for (const [slug, expected] of [
+    ['thi-thu-tot-nghiep-toan-2026-can-tho-0116', [[3, 'mc'], [13, 'tf'], [21, 'sa']]],
+    ['de-hsg-toan-10-lien-cum-ha-noi', [[5, 'tl']]],
+    ['de-hsg-toan-11-gia-lam-long-bien', [[1, 'tl']]]
+  ]) {
+    const sheet = sheets.find((entry) => entry.slug === slug);
+    const [questions, solutions] = renderOnlineWorksheet(sheet).split('<h2 id="loi-giai">');
+    for (const [number, type] of expected) {
+      assert.ok(questions.includes(`<section aria-labelledby="cau-${number}" data-question-type="${type}">`), `${slug} question ${number} should be marked ${type}`);
+      assert.ok(solutions.includes(`<section data-question-type="${type}"><h3>Câu ${number}</h3>`), `${slug} solution ${number} should be marked ${type}`);
+    }
   }
 });
 
