@@ -14464,6 +14464,19 @@
         ]
       },
       {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Dùng tọa độ để chứng minh hệ thức diện tích trong hình học phẳng",
+        "levels": [
+          "VD"
+        ],
+        "options": [],
+        "prompt": "Cho tam giác nhọn $ABC$ có tâm nội tiếp $I$ và trực tâm $H$. Gọi $B_1,C_1$ lần lượt là trung điểm của $AC,AB$. Tia $B_1I$ cắt cạnh $AB$ tại $B_2\\ne B$, tia $C_1I$ cắt phần kéo dài của $AC$ tại $C_2$, và $B_2C_2$ cắt $BC$ tại $K$. Gọi $A_1$ là tâm đường tròn ngoại tiếp tam giác $BHC$. Chứng minh $I,A,A_1$ thẳng hàng khi và chỉ khi $S_{BKB_2}=S_{CKC_2}$.",
+        "answer": "Cả hai điều kiện tương đương với $\\angle BAC=60^\\circ$.",
+        "solution": "Đặt $a=BC,\\ b=CA,\\ c=AB,\\ P=a+b+c$. Dùng hệ tọa độ xiên gốc $A$ với hai vectơ đơn vị hướng theo $AB,AC$. Công thức trọng tâm có trọng số cho tâm nội tiếp cho $I=(bc/P,bc/P)$. Đặt $u=AB_2$ và $v=AC_2$. Từ giao điểm của $B_1I$ với trục thứ nhất và $C_1I$ với trục thứ hai, ta được $u=bc/(a+b-c)$ và $v=bc/(a+c-b)$. Hai mẫu dương theo bất đẳng thức tam giác. Theo vị trí của $B_2,C_2$, ta có $0<u<c$ và $v>b$, hay $b>a>c$.\n\nPhương trình của $B_2C_2$ là $x/u+y/v=1$. Thay $B=(c,0), C=(0,b)$ vào vế trái trừ $1$ được hai giá trị trái dấu. Vì thế $K$ nằm giữa $B,C$ và $BK/KC=(c-u)v/((v-b)u)$. Khoảng cách của $B_2,C_2$ đến $BC$ lần lượt là $(c-u)\\sin B$ và $(v-b)\\sin C$. Theo định lý sin, $\\sin B/\\sin C=b/c$. Do đó hai diện tích bằng nhau khi và chỉ khi $bv(c-u)^2=cu(v-b)^2$. Thay $u,v$ vào và khử thừa số dương, điều kiện trở thành $c(a-c)^2(a+c-b)-b(b-a)^2(a+b-c)=0$. Vế trái phân tích được thành $(b-c)(b+c-a)(a^2-b^2-c^2+bc)$. Hai thừa số đầu dương, nên theo định lý cosin, điều kiện tương đương $\\cos A=1/2$.\n\nĐể kiểm tra sự thẳng hàng, dùng hệ vuông góc gốc $A$ với trục hoành là phân giác trong và chiều dương của trục tung về phía $B$. Viết $\\theta=A/2$ thì $B=(c\\cos\\theta,c\\sin\\theta)$ và $C=(b\\cos\\theta,-b\\sin\\theta)$. Tâm ngoại tiếp $O$ của $ABC$ có tung độ $(c-b)/(4\\sin\\theta)$, suy ra bằng cách trừ các phương trình $2O\\cdot B=c^2$ và $2O\\cdot C=b^2$ sau khi chia lần lượt cho $c,b$. Ảnh của $H$ qua $BC$ nằm trên đường tròn ngoại tiếp $ABC$, nên $A_1$ là ảnh của $O$ qua $BC$. Vì $O$ thuộc đường trung trực của $BC$, ảnh này cũng là ảnh của $O$ qua trung điểm $BC$. Tung độ của $A_1$ vì thế bằng $(c-b)(\\sin\\theta-1/(4\\sin\\theta))$. Do $b\\ne c$ và $AI$ là trục hoành, $I,A,A_1$ thẳng hàng khi và chỉ khi $\\sin\\theta=1/2$, hay $A=60^\\circ$."
+      },
+      {
         "sourceNumber": "5",
         "type": "tl",
         "lesson": "g12/review-functions-derivatives",
@@ -14477,6 +14490,6 @@
         ]
       }
     ],
-    "nguon": "Đề chọn đội tuyển Bến Tre ngày 22/08/2019, trang PDF 234 của tuyển tập 118 đề. Phiếu trích năm ý đã kiểm tra độc lập. Câu 4 chờ đối chiếu thêm."
+    "nguon": "Đề chính thức chọn đội tuyển Bến Tre năm học 2019–2020, ngày 22/8/2019, trang PDF 234 (trang in 229) của tuyển tập 118 đề Toán 12. Các đáp án đã được giải và đối chiếu lại."
   }
 ]
