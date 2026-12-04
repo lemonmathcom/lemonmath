@@ -715,7 +715,7 @@ function pastPapersPage(lang, g) {
     lang, dir: d, altDir: alt, title: seoTitle(title), description: lead, body, level: 'exam', wide: true,
     scripts: ['assets/library.js'], styles: ['assets/library.css'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.examsNav, url: abs(examsDir(lang)) }, { name: title, url: abs(d) }])]
-  }), isoDay(gitDate('data/library.json')));
+    }), maxDay(['data/library.json', 'data/library-web-papers.json'].map((file) => isoDay(gitDate(file)))));
 }
 
 function gradePage(lang, g) {

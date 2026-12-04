@@ -5,15 +5,20 @@ const { mascot } = require('./art.js');
 const { dropboxLibraryDir, dropboxExamDir } = require('./library-dropbox.js');
 const onlineWorksheets = require('../data/library-online.json');
 const documents = [...onlineWorksheets, ...require('../data/library.json')];
-const pastPapers = documents.filter((row) => row.loai === 'de-thi');
+const webPapers = require('../data/library-web-papers.json').map((row) => ({ ...row, loai: 'de-thi' }));
+const pastPapers = [...webPapers, ...documents.filter((row) => row.loai === 'de-thi')];
 const pastPapersText = {
   en: {
-    lead: 'Find Vietnamese maths exam papers by grade and exam period. Download the paper and open the answers and worked solutions.',
+    lead: 'Find Vietnamese maths papers for grades 6–12, grade 10 entrance exams and high school graduation. Download a Lemonmath PDF or open a paper on the source website.',
+    search: 'Search by school, province or year', openSource: 'Open paper on TOANMATH.com',
+    admissionGrade: 'Grade 10 entrance',
     count: (n) => `${n} exam ${n === 1 ? 'paper' : 'papers'}`,
     shown: (shown, total) => `${shown} of ${total} exam papers`
   },
   vi: {
-    lead: 'Tìm đề thi Toán theo lớp và đợt thi. Bạn có thể tải đề PDF, xem đáp án và lời giải.',
+    lead: 'Tìm đề Toán lớp 6–12, đề vào lớp 10 và đề tốt nghiệp THPT. Tải PDF trên Lemonmath hoặc mở đề tại trang nguồn.',
+    search: 'Tìm theo trường, tỉnh hoặc năm', openSource: 'Mở đề trên TOANMATH.com',
+    admissionGrade: 'Tuyển sinh lớp 10',
     count: (n) => `${n} đề thi`,
     shown: (shown, total) => `${shown} trên ${total} đề thi`
   }
@@ -36,6 +41,7 @@ const libraryText = {
     periods: {
       gk1: 'Before the first-semester midterm', ck1: 'Before the first-semester final',
       gk2: 'Before the second-semester midterm', ck2: 'Before the second-semester final',
+      'vao-10': 'Before the grade 10 entrance exam',
       tn: 'Before the high school graduation exam', topic: 'By lesson or topic'
     },
     afterTopic: 'After learning the topic', afterBasics: 'After practising the basics',
@@ -64,6 +70,7 @@ const libraryText = {
     periods: {
       gk1: 'Trước kiểm tra giữa học kì I', ck1: 'Trước kiểm tra cuối học kì I',
       gk2: 'Trước kiểm tra giữa học kì II', ck2: 'Trước kiểm tra cuối học kì II',
+      'vao-10': 'Trước kì thi tuyển sinh vào lớp 10',
       tn: 'Trước kì thi tốt nghiệp THPT', topic: 'Theo bài học hoặc chuyên đề'
     },
     afterTopic: 'Sau khi học chủ đề', afterBasics: 'Sau khi làm được bài cơ bản',
@@ -107,7 +114,19 @@ for (const row of documents) {
   }
 }
 
+const webUrls = new Set();
+for (const row of webPapers) {
+  if (!Number.isInteger(row.lop) || row.lop < 6 || row.lop > 12 ||
+      !Object.hasOwn(libraryText.vi.periods, row.dot) || !row.tieu_de?.trim() ||
+      !/^https:\/\/(?:thcs\.)?toanmath\.com\/\d{4}\/\d{2}\/[a-z0-9-]+\.html$/.test(row.url) ||
+      webUrls.has(row.url)) {
+    throw new Error('Invalid or duplicate web paper in data/library-web-papers.json: ' + row.url);
+  }
+  webUrls.add(row.url);
+}
+
 function studyPeriod(row) {
+  if (row.url) return row.dot;
   if (row.slug) return /tốt nghiệp THPT/i.test(row.tieu_de) ? 'tn' : 'topic';
   const folder = row.tep_pdf.split('/')[2];
   if (Object.hasOwn(termPaths, folder)) return termPaths[folder];
@@ -163,14 +182,30 @@ function libraryCard(row, lang, period) {
   </article>`;
 }
 
+function webPaperCard(row, lang, index) {
+  const T = libraryText[lang];
+  const P = pastPapersText[lang];
+  const titleId = 'web-paper-' + index;
+  const grade = row.dot === 'vao-10' ? P.admissionGrade : T.gradeName(row.lop);
+  const url = esc(row.url);
+  return `<article class="card library-card" data-library-grade="${row.lop}" data-library-type="de-thi" data-library-period="${esc(row.dot)}" aria-labelledby="${titleId}">
+    <p class="library-meta"><span>${esc(grade)}</span><span>${esc(T.types[row.loai])}</span></p>
+    <h2 id="${titleId}" lang="vi"><a href="${url}">${esc(row.tieu_de)}</a></h2>
+    <div class="library-actions">
+      <a class="btn" href="${url}" aria-describedby="${titleId}">${esc(P.openSource)}</a>
+    </div>
+  </article>`;
+}
+
 const option = (value, label) => `<option value="${esc(value)}">${esc(label)}</option>`;
 
-function renderLibraryResults(lang, rows, count) {
+function renderLibraryResults(lang, rows, count, searchLabel) {
   const T = libraryText[lang];
   const grades = [...new Set(rows.map((row) => row.lop))].sort((a, b) => a - b);
   const types = [...new Set(rows.map((row) => row.loai))];
   const periods = rows.map(studyPeriod);
   return `<form class="library-filters" aria-label="${esc(T.filters)}" data-library-filters hidden>
+    ${searchLabel ? `<label class="library-search">${esc(searchLabel)} <input name="q" type="search" aria-controls="library-results"></label>` : ''}
     <label>${esc(T.grade)} <select name="lop" aria-controls="library-results">
       ${option('', T.allGrades)}${grades.map((n) => option(n, T.gradeName(n))).join('')}
     </select></label>
@@ -185,7 +220,7 @@ function renderLibraryResults(lang, rows, count) {
   <p class="library-count" role="status" data-library-count="${esc(count('{shown}', rows.length))}">${esc(count(rows.length, rows.length))}</p>
   <p class="library-empty" data-library-empty hidden>${esc(T.empty)}</p>
   <div class="cards library-grid" id="library-results">
-    ${rows.map((row, i) => libraryCard(row, lang, periods[i])).join('\n')}
+    ${rows.map((row, i) => row.url ? webPaperCard(row, lang, i) : libraryCard(row, lang, periods[i])).join('\n')}
   </div>`;
 }
 
@@ -200,7 +235,7 @@ function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle) {
   ${renderLibraryResults(lang, documents, T.count)}`;
 }
 
-const renderPastPapers = (lang) => renderLibraryResults(lang, pastPapers, pastPapersText[lang].shown);
+const renderPastPapers = (lang) => renderLibraryResults(lang, pastPapers, pastPapersText[lang].shown, pastPapersText[lang].search);
 
 module.exports = { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetUrl,
   pastPaperCount: pastPapers.length, pastPapersText, renderPastPapers };
