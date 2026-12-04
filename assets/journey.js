@@ -455,14 +455,17 @@
         classwork = d.createElement('section');
         classwork.className = 'jr-sec jr-classwork';
         classwork.id = 'jr-classwork';
+        slot.replaceWith(classwork);
         window.lmStudentReport.mount(classwork, { api: API, homework: showClasswork, journey: true, onResults: function (results) {
           classResults = results;
           drawClassReminders();
         } });
-      }
-      slot.replaceWith(classwork);
+      } else slot.replaceWith(classwork);
       if (focused && classwork.contains(focused)) focused.focus({ preventScroll: true });
-    } else { classwork = null; classResults = null; }
+    } else {
+      if (classwork) window.lmStudentReport.close(classwork);
+      classwork = null; classResults = null;
+    }
     drawClassReminders();
     bind();
     bindHistory(A, range && range.value);

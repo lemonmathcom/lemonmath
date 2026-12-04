@@ -16,7 +16,7 @@
  *   GET  /v1/classes/:id/assignments              POST /v1/assignments
  *   GET  /v1/classes/:id/report
  *   POST /v1/classes/:id/student-report-link    POST /v1/student-report
- *   POST /v1/student-report/lookup
+ *   POST /v1/student-report/lookup    POST /v1/student-report/refresh
  *   GET|PATCH|DELETE /v1/assignments/:code        POST /v1/assignments/:code/reset
  *   GET  /v1/hw/:code      POST /v1/hw/:code/start   PUT /v1/hw/:code/save   POST /v1/hw/:code/submit   POST /v1/hw/:code/result
  *   POST /v1/hw/:code/join (a student types their own name, when the class allows it)
@@ -119,6 +119,7 @@ async function route(req, env, ctx) {
   if (a === 'info' && !b && m === 'GET') return json({ email: !!env.RESEND_API_KEY, google: googleClientId(env), now: Date.now() });
   if (a === 'student-report' && !b && m === 'POST') return studentReport(req, env);
   if (a === 'student-report' && b === 'lookup' && !c && m === 'POST') return studentReportLookup(req, env);
+  if (a === 'student-report' && b === 'refresh' && !c && m === 'POST') return studentReportRefresh(req, env);
   if (a === 'me' && b === 'recovery' && m === 'POST') return newRecovery(req, env, ctx);
   if (a === 'me' && !b) {
     if (m === 'GET') { const t = await auth(req, env); return json({ teacher: pubTeacher(t), now: Date.now() }); }
@@ -549,6 +550,22 @@ async function classReportData(env, classId, studentId = null, exportDetails = f
 }
 
 const studentReportProof = async (env, id) => (await hmac(env, 'student-report-link:' + id)).slice(0, 32);
+const STUDENT_VIEW_MS = 6 * 60 * MIN;
+
+function signStudentView(env, student, expires) {
+  return hmac(env, 'student-report-view:' + student.id + ':' + student.pin + ':' + expires);
+}
+
+async function studentReportRefresh(req, env) {
+  const { view_token } = await readBody(req, 1024);
+  const match = typeof view_token === 'string' && /^([a-z0-9]{12})\.(\d{13})\.([a-f0-9]{64})$/.exec(view_token);
+  const now = Date.now();
+  if (!match || Number(match[2]) <= now || Number(match[2]) > now + STUDENT_VIEW_MS) fail(401, 'student_view_expired');
+  const student = await env.DB.prepare(`SELECT s.id, s.no, s.pin, s.class_id, k.name AS class_name, k.prefix AS student_code_prefix
+    FROM students s JOIN class_student_codes k ON k.class_id = s.class_id WHERE s.id = ? AND s.active = 1`).bind(match[1]).first();
+  if (!student || !same(await signStudentView(env, student, match[2]), match[3])) fail(401, 'student_view_expired');
+  return personalReport(env, student, 'student_view_expired');
+}
 
 async function studentReportLink(req, env, classId) {
   const teacher = await auth(req, env);
@@ -589,7 +606,7 @@ function releaseReportGuess(env, key) {
 }
 
 async function studentReportLookup(req, env) {
-  const { code, pin } = await readBody(req, 1024);
+  const { code, pin, remember_view } = await readBody(req, 1024);
   const match = typeof code === 'string' && /^(.{1,130})-(\d{1,10})$/.exec(code.trim());
   if (!match || !Number(match[2]) || typeof pin !== 'string' || !/^\d{4}$/.test(pin)) fail(403, 'bad_student_credentials');
   const prefix = clean(match[1], 130), no = Number(match[2]);
@@ -610,15 +627,20 @@ async function studentReportLookup(req, env) {
     fail(429, 'too_many');
   }
 
-  const student = await env.DB.prepare(`SELECT s.id, s.no, s.class_id, k.name AS class_name, k.prefix AS student_code_prefix
+  const student = await env.DB.prepare(`SELECT s.id, s.no, s.pin, s.class_id, k.name AS class_name, k.prefix AS student_code_prefix
     FROM class_student_codes k JOIN students s ON s.class_id = k.class_id
     WHERE k.prefix = ? AND s.no = ? AND s.active = 1 AND s.pin = ?`).bind(prefix, no, pin).first();
   if (!student) fail(403, 'bad_student_credentials');
   await env.DB.batch([releaseReportGuess(env, networkKey), releaseReportGuess(env, targetKey)]);
-  return personalReport(env, student, 'bad_student_credentials');
+  let viewToken;
+  if (remember_view === true) {
+    const expires = Date.now() + STUDENT_VIEW_MS;
+    viewToken = student.id + '.' + expires + '.' + await signStudentView(env, student, expires);
+  }
+  return personalReport(env, student, 'bad_student_credentials', viewToken);
 }
 
-async function personalReport(env, student, errorCode) {
+async function personalReport(env, student, errorCode, viewToken) {
   const report = reportPayload(await classReportData(env, student.class_id, student.id));
   if (!report.roster.length) fail(403, errorCode);
   const weeks = report.weeks.map((week) => {
@@ -632,7 +654,8 @@ async function personalReport(env, student, errorCode) {
     student: { name: report.roster[0].name, code: studentCode(student.student_code_prefix, student.no) },
     class_name: student.class_name,
     weeks,
-    upcoming
+    upcoming,
+    view_token: viewToken
   });
 }
 

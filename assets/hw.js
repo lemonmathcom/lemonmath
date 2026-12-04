@@ -80,7 +80,7 @@
     tNext: 'Đây là bài kiểm tra: điểm được ghi lại, không làm lại được.',
     again: 'Luyện lại (không tính điểm)', pNote: 'Luyện lại: làm lại các câu, bấm Kiểm tra để xem đúng sai. Lần này không gửi đi và không tính điểm.', pCheck: 'Kiểm tra', pBack: 'Về kết quả',
     pScore: function (g, n) { return 'Lần luyện này đúng ' + g + '/' + n + ' câu.'; },
-    review: 'Xem lại từng câu', yours: 'Bạn chọn', none: 'chưa trả lời', key: 'Đáp án đúng', switchMe: 'Không phải bạn? Đổi tên khác', home: 'Về trang chủ Lemonmath',
+    review: 'Xem lại từng câu', yours: 'Bạn chọn', none: 'chưa trả lời', key: 'Đáp án đúng', switchMe: 'Không phải bạn? Đổi tên khác', home: 'Về trang chủ Lemonmath', journey: 'Quay lại Hành trình học',
     now: 'đang mở', soon: 'sắp mở', over: 'đã đóng'
   } : {
     code: 'Assignment code (6 characters from your teacher)', open: 'Open', needCode: 'Please enter all 6 characters of the code.', noHw: 'This assignment was not found. Check the code your teacher sent.',
@@ -120,7 +120,7 @@
     tNext: 'This is a test: the score is recorded and it cannot be taken again.',
     again: 'Practise again (not scored)', pNote: 'Practice: answer again, press Check to see what is right. Nothing is sent and nothing is scored.', pCheck: 'Check', pBack: 'Back to the result',
     pScore: function (g, n) { return 'This time: ' + g + '/' + n + ' right.'; },
-    review: 'Go through each question', yours: 'You chose', none: 'no answer', key: 'Correct answer', switchMe: 'Not you? Choose another name', home: 'Lemonmath home page',
+    review: 'Go through each question', yours: 'You chose', none: 'no answer', key: 'Correct answer', switchMe: 'Not you? Choose another name', home: 'Lemonmath home page', journey: 'Back to My learning journey',
     now: 'open', soon: 'opens soon', over: 'closed'
   };
 
@@ -471,8 +471,11 @@
     setView('result');
     var r = st.result, tfw = function (c) { return c === 'T' ? T.stT : c === 'F' ? T.stF : T.none; };
     var test = isTest(), canPractise = !test && r.review && r.review.length, keyLater = !r.review && r.key_at, keyReady = keyLater && now() >= r.key_at;
+    var journey = app.getAttribute('data-journey');
     app.innerHTML = bar() + (r.auto ? '<p class="hw-flag">' + T.auto + '</p>' : '') + (r.late ? '<p class="hw-flag">' + T.late + '</p>' : '') + '<h2 id="hw-res">' + T.result + '</h2>' +
-      '<p class="hw-next" id="hw-next">' + (test ? T.tNext : T.hwNext) + '</p>' + (canPractise ? '<p class="tool-actions"><button type="button" class="btn" id="hw-again">' + T.again + '</button></p>' : '') +
+      '<p class="hw-next" id="hw-next">' + (test ? T.tNext : T.hwNext) + '</p>' + (journey || canPractise ? '<p class="tool-actions">' +
+      (journey ? '<a class="btn" href="' + esc(journey) + '">' + T.journey + '</a>' : '') +
+      (canPractise ? ' <button type="button" class="btn btn-outline" id="hw-again">' + T.again + '</button>' : '') + '</p>' : '') +
       (r.review ? '<h2 class="jn-rev">' + T.review + '</h2>' + r.review.map(function (it, i) {
         var a = it.mine == null ? '' : String(it.mine), inner, mine, key;
         if (it.y === 'mc') { inner = it.o.map(function (o, k) { var L = 'ABCD'[k]; return '<div class="jn-o' + (L === it.k ? ' ok' : a === L ? ' no' : '') + '"><b>' + L + '.</b> <span>' + safe(o) + '</span></div>'; }).join(''); mine = a || T.none; key = it.k; }

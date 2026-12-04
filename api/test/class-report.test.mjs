@@ -331,3 +331,53 @@ test('personal results include open work due after this week without changing th
   assert.equal(teacher.payload.weeks.length, 4);
   assert.deepEqual(teacher.payload.weeks.at(-1).work.map(({ code }) => code), ['DONE01', 'MISSED']);
 });
+
+test('journey viewing token reloads updated results and expires or stops working when the PIN changes', async (t) => {
+  let now = NOW;
+  t.mock.method(Date, 'now', () => now);
+  const { sql, db, work, attempt } = fixture();
+  t.after(() => sql.close());
+  const sid = 'abcde2345678';
+  const otherSid = 'fghjk2345678';
+  const insert = sql.prepare("INSERT INTO students (id, class_id, no, name, pin, joined_at) VALUES (?, 'room', ?, ?, '0473', ?)");
+  insert.run(sid, 5, 'Hà', monday - DAY);
+  insert.run(otherSid, 6, 'Nam', monday - DAY);
+  work('TURNIN', 'home', NOW + 30 * MINUTE, { open: NOW - MINUTE });
+
+  async function post(path, payload) {
+    const response = await worker.fetch(new Request('https://lemonmath.invalid/v1/student-report/' + path, {
+      method: 'POST', body: JSON.stringify(payload)
+    }), { DB: db, PEPPER }, {});
+    assert.equal(response.headers.get('Cache-Control'), 'no-store');
+    return { status: response.status, body: await response.json() };
+  }
+  const credentials = { code: '8A1-05', pin: '0473' };
+  assert.equal((await post('lookup', credentials)).body.view_token, undefined);
+  assert.equal((await post('lookup', { ...credentials, pin: '0474', remember_view: true })).status, 403);
+  const first = await post('lookup', { ...credentials, remember_view: true });
+  assert.equal(first.status, 200);
+  assert.equal(first.body.weeks.at(-1).results[0].status, 'pending');
+  const token = first.body.view_token;
+  assert.match(token, /^[a-z0-9]{12}\.\d{13}\.[a-f0-9]{64}$/);
+  const view = (value = token) => post('refresh', { view_token: value });
+  assert.equal((await view(token.replace(sid, otherSid))).status, 401);
+  assert.equal((await view(token.slice(0, -1) + (token.endsWith('0') ? '1' : '0'))).status, 401);
+  attempt('TURNIN', sid, NOW - 30_000, 4, 5, { submitted: NOW });
+  const refreshed = await view();
+  assert.equal(refreshed.status, 200);
+  assert.deepEqual(refreshed.body.student, { name: 'Hà', code: '8A1-05' });
+  assert.deepEqual(refreshed.body.weeks.at(-1).results.map(({ status, score }) => [status, score]), [['submitted', 8]]);
+  assert.equal(refreshed.body.view_token, undefined);
+  assert.doesNotMatch(JSON.stringify(refreshed.body), /Nam|"pin"|"answers"/);
+  now += 6 * 60 * MINUTE;
+  assert.equal((await view()).status, 401);
+
+  const next = await post('lookup', { ...credentials, remember_view: true });
+  assert.ok(next.body.view_token);
+  sql.prepare("UPDATE students SET pin = '9000' WHERE id = ?").run(sid);
+  assert.equal((await view(next.body.view_token)).status, 401);
+  const latest = await post('lookup', { ...credentials, pin: '9000', remember_view: true });
+  assert.ok(latest.body.view_token);
+  sql.prepare('UPDATE students SET active = 0 WHERE id = ?').run(sid);
+  assert.equal((await view(latest.body.view_token)).status, 401);
+});

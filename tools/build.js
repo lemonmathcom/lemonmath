@@ -1090,7 +1090,7 @@ function classroomPage(lang) {
 function homeworkPage(lang) {
   const T = UI[lang], d = homeworkDir(lang), alt = homeworkDir(other(lang));
   const body = '<article class="lesson about join"><h1 id="hw-title" tabindex="-1">' + esc(T.hwTitle) + '</h1>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
-    '<div id="hw-app" data-api="' + esc(API_URL) + '" data-home="' + relDir(d, homeDir(lang)) + '" hidden></div>\n' +
+    '<div id="hw-app" data-api="' + esc(API_URL) + '" data-home="' + relDir(d, homeDir(lang)) + '" data-journey="' + relDir(d, journeyDir(lang)) + '" hidden></div>\n' +
     '<p class="hw-results-link"><a href="' + relDir(d, studentResultsDir(lang)) + '">' + esc(T.studentResults) + '</a></p></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.hwTitle + ' | ' + site.name, description: T.hwDesc, body, math: true, noindex: true, scripts: ['assets/katex/katex.min.js', 'assets/short-answer.js', 'assets/hw.js'] }), null, true);
 }
