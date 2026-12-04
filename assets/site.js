@@ -541,7 +541,7 @@
           : '<h4>' + W.aim + '</h4><p>' + fill(a.aim) + '</p><h4>' + W.how + '</h4>' + ul(a.steps)) +
         (withParent ? '<p class="fb-parent"><b>' + (isVi ? 'Dành cho bố mẹ' : 'For parents') + ':</b> ' + PARENT[s < 5 ? 0 : k >= 4 ? 2 : 1] + ' <a href="' + parentsUrl + '">' + (isVi ? 'Cách đồng hành cùng con' : 'How to support your child') + ' →</a></p>' : '');
       // on the site's own tests (not homework or a live class): where the journey continues
-      if (!ctx) { var jr = d.createElement('p'); jr.className = 'fb-jr'; jr.innerHTML = '<a href="' + journeyUrl + '">' + (isVi ? '📈 Xem hành trình học: học gì tiếp, ôn gì, tiến bộ ra sao' : '📈 My progress: what to learn next, what to review, how you are doing') + ' →</a>'; box.appendChild(jr); }
+      if (!ctx) { var jr = d.createElement('p'); jr.className = 'fb-jr'; jr.innerHTML = '<a href="' + journeyUrl + '">' + (isVi ? '📈 Hành trình học của tôi' : '📈 My learning journey') + '</a>'; box.appendChild(jr); }
       var art = $('.foot-mark');
       if (art) { var c = art.cloneNode(true); c.setAttribute('class', 'fb-mascot'); c.setAttribute('aria-hidden', 'true'); $('.fb-art', box).appendChild(c); }
       host.parentNode.insertBefore(box, host.nextSibling);

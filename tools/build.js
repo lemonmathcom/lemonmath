@@ -33,6 +33,7 @@ const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-previe
 const { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const practiceBank = require('./practice-bank.js');
+const { journeyDiagnostic } = require('./journey-diagnostic.js');
 const { examBankPages, examBankTitle, examTopicPools } = require('./exam-question-bank.js');
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
@@ -1112,19 +1113,38 @@ function studentResultsPage(lang) {
    lessons.json lists every track in order, so the page can say what comes next and how far each chapter is done. */
 function journeyPage(lang) {
   const T = UI[lang], d = journeyDir(lang), alt = journeyDir(other(lang));
+  const makeWorksheet = TOOLS?.live.find((tool) => tool.id === 'worksheet-generator');
+  const examPages = new Set(dropboxPages(lang).map((page) => page.dir));
+  const diagnostic = {};
+  for (const grade of grades) {
+    const forms = journeyDiagnostic(grade, lang, BANK_CONTEXT, (text) =>
+      render(text, { marked, katex, lang, inline: true }).html.trim());
+    if (!forms) continue;
+    const id = 'g' + grade.n;
+    const exam = ['kiem-tra-hoc-ki', 'de-luyen'].map((category) =>
+      px.join(dropboxExamDir(lang), category, 'lop-' + grade.n)).find((dir) => examPages.has(dir));
+    diagnostic[id] = {
+      url: 'diagnostic/' + id + '.json',
+      papers: relDir(d, exam || (makeWorksheet ? toolDir(lang, makeWorksheet) : dropboxExamDir(lang))),
+      makePaper: !exam && !!makeWorksheet
+    };
+    fs.mkdirSync(path.join(OUT, d, 'diagnostic'), { recursive: true });
+    fs.writeFileSync(path.join(OUT, d, diagnostic[id].url), JSON.stringify(forms));
+  }
   const data = { tracks: tracks.filter((g) => g.chapters.some((c) => c.lessons.length)).map((g) => ({
     id: g.exam ? g.id : 'g' + g.n, name: gName(lang, g), exam: !!g.exam, url: relDir(d, gradeDir(lang, g)),
     ch: g.chapters.filter((c) => c.lessons.length).map((c) => ({ id: c.id, n: c.number, t: c[lang], url: relDir(d, chapterDir(lang, c)),
       ls: c.lessons.map((ls) => [ls.id, ls.content[lang].meta.title, relDir(d, lessonDir(lang, ls)), ls.content[lang].practiceCount]) }))
-  })) };
+  })), diagnostic };
   fs.mkdirSync(path.join(OUT, d), { recursive: true });
   fs.writeFileSync(path.join(OUT, d, 'lessons.json'), JSON.stringify(data));
   const body = '<article class="lesson about journey"><h1>' + esc(T.jrTitle) + '</h1>\n<p class="lead">' + esc(T.jrLead) + '</p>\n<p class="jr-more">🏟️ <a href="' + relDir(d, arenaDir(lang)) + '">' + esc(T.arTitle) + '</a>' + (API_URL ? ' · 👥 <a href="' + relDir(d, groupsDir(lang)) + '">' + esc(T.grTitle) + '</a>' : '') + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
+    '<section class="jr-sec jr-planner" id="jr-planner" aria-labelledby="jr-plan-title" hidden></section>\n' +
     '<div id="jr-app" data-api="' + esc(API_URL) + '" data-home="' + relDir(d, homeDir(lang)) + '" data-parents="' + relDir(d, parentsDir(lang)) +
     '" data-mocks="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '#lich-su"' +
     (API_URL ? ' data-classwork="' + relDir(d, homeworkDir(lang)) + '"' : '') + ' hidden></div></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.jrTitle + ' | ' + site.name, description: T.jrDesc, body, noindex: true,
-    scripts: API_URL ? ['assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/journey.js'] : ['assets/journey.js'] }), null, true);
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.jrTitle + ' | ' + site.name, description: T.jrDesc, body, math: true, noindex: true,
+    scripts: API_URL ? ['assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/journey-planner.js', 'assets/journey.js'] : ['assets/journey-planner.js', 'assets/journey.js'] }), null, true);
 }
 
 function insightPage(lang) {
@@ -1485,6 +1505,7 @@ function writePwa() {
     '/assets/document-settings.css', '/assets/document-settings.js', '/assets/lemonmath-mark.svg', '/assets/question-bank-qr.js',
     '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];
   if (API_URL) core.push('/assets/student-report.js');
+  core.push('/assets/journey-planner.js');
   if (HYBRID) core.push('/assets/katex/katex.min.js', '/assets/math.js'); // pages draw part of their formulas in the browser, also offline
   const h = crypto.createHash('sha1');
   const tpl = fs.readFileSync(path.join(__dirname, 'sw.template.js'), 'utf8');

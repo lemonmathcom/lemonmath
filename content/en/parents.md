@@ -22,9 +22,9 @@ You do not need to mark anything. Sit with your child for five minutes, ask them
 
 ## Follow your child's learning journey
 
-The [My progress](../my-progress/) page shows what your child should learn next, which lessons are due for review, their scores over time, and which kinds of questions they handle well or still find hard. On the device your child uses, just open the page.
+The [My learning journey](../my-progress/) page shows what your child should learn next, which lessons are due for review, their scores over time, and which kinds of questions they handle well or still find hard. On the device your child uses, just open the page.
 
-To follow along on your own phone, press "Save with a learning code" together on your child's device. Then, on your phone, open My progress, choose "Parents: follow my child" and type the code. You can only look; nothing of your child's changes.
+To follow along on your own phone, press "Save with a learning code" together on your child's device. Then, on your phone, open My learning journey, choose "Parents: follow my child" and type the code. You can only look; nothing of your child's changes.
 
 ## Start a family study group
 

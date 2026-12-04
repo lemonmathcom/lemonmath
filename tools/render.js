@@ -325,7 +325,7 @@ function render(md, opts) {
   const parse = (s) => drawOpts(marked.parse(mcOpts(parts(restoreCode(s))).replace(/[ \t]+\n(?=⟦O)/g, '\n'), { gfm: true, breaks: false, async: false }));
 
   const lang = opts.lang === 'vi' ? 'vi' : 'en';
-  let html = blocks(text, parse, restoreCode, warn, lang, opts.uid || { n: 1 }, opts);
+  let html = opts.inline ? inline(restoreCode(text)) : blocks(text, parse, restoreCode, warn, lang, opts.uid || { n: 1 }, opts);
 
   const headings = [];
   html = addHeadingIds(html, store, headings, opts.quizPrefix);

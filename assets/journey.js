@@ -44,7 +44,7 @@
     lvNote: 'Tính trên các câu đã gắn mức độ trong 60 ngày qua.', lvNone: 'Chưa đủ câu hỏi có gắn mức độ để tính. Làm thêm vài bài test nhé.', right: 'đúng', qs: 'câu',
     dueList: 'Đến hạn ôn', soonList: 'Sắp đến hạn', noReview: 'Không có bài nào cần ôn. Bài nào dưới ' + fmt(WEAK) + ' điểm sẽ được nhắc ôn sau 1, 3 rồi 7 ngày.',
     learned: function (a, b) { return a + '/' + b + ' bài'; }, chapter: 'Chương', doneMark: 'đã học',
-    save: 'Dùng ở máy khác, cho bố mẹ cùng xem', saveLead: 'Lưu hành trình bằng một mã học tập 12 kí tự. Nhập mã trên máy khác là có lại toàn bộ; bố mẹ nhập mã để xem con học đến đâu. Không cần email, họ tên hay mật khẩu.',
+    save: 'Dùng ở máy khác, cho bố mẹ cùng xem', saveLead: 'Lưu bài đã học và điểm tự luyện bằng mã học tập 12 kí tự để xem trên máy khác hoặc chia sẻ với bố mẹ. Không cần email, họ tên hay mật khẩu.',
     ways: { make: 'Lưu bằng mã mới', have: 'Tôi đã có mã', parent: 'Bố mẹ xem tiến độ của con' },
     nick: 'Tên gọi', nickHint: 'Không bắt buộc. Để bố mẹ biết là của ai, ví dụ: An lớp 6. Đừng ghi họ tên đầy đủ.',
     consent: 'Mình đã hỏi và bố mẹ (người giám hộ) đồng ý lưu tiến độ học bằng mã này. <a href="/vi/bao-mat/" target="_blank" rel="noopener">Lemonmath lưu những gì?</a>', needConsent: 'Bạn đánh dấu ô bố mẹ đồng ý trước nhé.',
@@ -90,7 +90,7 @@
     lvNote: 'From questions tagged with a level in the last 60 days.', lvNone: 'Not enough tagged questions yet. Take a few more tests.', right: 'right', qs: 'questions',
     dueList: 'Due now', soonList: 'Coming up', noReview: 'Nothing to review. Any lesson under ' + fmt(WEAK) + ' points comes back after 1, 3 and then 7 days.',
     learned: function (a, b) { return a + '/' + b + ' lessons'; }, chapter: 'Chapter', doneMark: 'done',
-    save: 'Use it on another device, or with your parents', saveLead: 'Save your journey with a 12-character learning code. Type the code on another device to get everything back; parents type it to see how you are doing. No e-mail, name or password.',
+    save: 'Use it on another device, or with your parents', saveLead: 'Save completed lessons and practice scores with a 12-character learning code to see them on another device or share them with your parents. No e-mail, name or password.',
     ways: { make: 'Save with a new code', have: 'I have a code', parent: 'Parents: follow my child' },
     nick: 'Nickname', nickHint: 'Optional. So your parents know whose it is, e.g. An, grade 6. Do not use your full name.',
     consent: 'I have asked, and my parent or guardian agrees to saving my progress with this code. <a href="/privacy/" target="_blank" rel="noopener">What does Lemonmath keep?</a>', needConsent: 'Please tick the box to say your parent agrees.',
@@ -127,6 +127,7 @@
 
   var DATA = null, IDX = Object.create(null), viewing = null;     // viewing: { doc, at } when a parent looks at a child's journey
   var classwork = null, classResults = null, reminderTimer;
+  var planner = $('#jr-planner');
 
   function indexLessons() {
     DATA.tracks.forEach(function (tr, ti) {
@@ -365,6 +366,7 @@
     draw(false);
   }
   function render() {
+    if (planner) planner.hidden = !!viewing || !planner.firstElementChild;
     var doc = viewing ? viewing.doc : J.doc(), now = Date.now(), A = analyse(doc, now), out = '';
     var range = $('#jr-range', app);
     var focused = classwork && classwork.contains(d.activeElement) ? d.activeElement : null;
@@ -584,6 +586,7 @@
   if (!J) return;
   fetch('lessons.json').then(function (r) { return r.json(); }).then(function (j) {
     DATA = j; indexLessons();
+    if (planner && window.lmJourneyPlanner) window.lmJourneyPlanner(planner, DATA);
     var vc = API && ls('lm-view-code');
     if (vc) return post('/v1/journey/view', { code: vc }).then(function (r) { if (r.status === 200) viewing = { doc: r.data, at: r.at }; else if (r.status === 404) ls('lm-view-code', null); render(); });
     render();

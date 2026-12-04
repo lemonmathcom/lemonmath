@@ -22,9 +22,9 @@ Bố mẹ không cần chấm lại. Chỉ cần ngồi cùng con năm phút, nh
 
 ## Theo dõi hành trình học của con
 
-Trang [Hành trình học](../hanh-trinh/) cho biết con nên học gì tiếp, bài nào đến lúc ôn lại, điểm qua từng lần làm và con đang vững hay còn yếu ở mức câu hỏi nào. Trên máy con học, bố mẹ mở trang này là xem được ngay.
+Trang [Hành trình học của tôi](../hanh-trinh/) cho biết con nên học gì tiếp, bài nào đến lúc ôn lại, điểm qua từng lần làm và con đang vững hay còn yếu ở mức câu hỏi nào. Trên máy con học, bố mẹ mở trang này là xem được ngay.
 
-Nếu muốn xem trên điện thoại của mình, bố mẹ cùng con bấm "Lưu bằng mã học tập" trên máy con. Sau đó, trên điện thoại của bố mẹ, mở trang Hành trình học, chọn "Bố mẹ xem tiến độ của con" và nhập mã. Trang chỉ cho xem, không làm thay đổi gì của con.
+Nếu muốn xem trên điện thoại của mình, bố mẹ cùng con bấm "Lưu bằng mã học tập" trên máy con. Sau đó, trên điện thoại của bố mẹ, mở trang Hành trình học của tôi, chọn "Bố mẹ xem tiến độ của con" và nhập mã. Trang chỉ cho xem, không làm thay đổi gì của con.
 
 ## Lập nhóm học tập cho cả nhà
 

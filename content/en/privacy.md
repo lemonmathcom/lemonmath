@@ -21,7 +21,7 @@ Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private i
 
 ### Only on your device: Lemonmath never receives it
 
-- **Reading lessons, taking tests, ticking lessons as complete, opening My progress:** lessons done, scores, dates, weekly goal, a nickname if you choose one. Used to suggest what to learn next and what to review.
+- **Reading lessons, taking tests, ticking lessons as complete, opening My learning journey:** lessons done, scores, dates, weekly goal, a nickname if you choose one. Used to suggest what to learn next and what to review. Your starting assessment result, target score and study plan are stored in the browser you use.
 - **Saving lessons for offline study:** the lesson pages, so you can read without an internet connection.
 - **Playing Lemon Arena on your own or taking today's challenge:** scores, best scores, games played, your nickname and picture. Used to show your best score and stars for each deck.
 - **Building a test or analysing class scores in the Maths Teaching Assistant:** the names and scores the teacher pastes in are worked out on the teacher's own device.
@@ -52,7 +52,7 @@ Lemonmath uses data only for the purposes listed above. Lemonmath **does not sel
 
 Most people learning on Lemonmath are under 18, so we keep to three rules:
 
-- **No account is needed to learn.** Lessons, tests and My progress all work without sending any data anywhere.
+- **No account is needed to learn.** Lessons, tests and My learning journey all work without sending any data anywhere.
 - **Learning codes and study groups need a parent's agreement.** Before creating a learning code, or starting or joining a group, the student has to tick a box confirming that both they and their parent or guardian agree. Codes and groups are not linked to a name, email or phone number.
 - **No room for strangers.** Study groups and arena rooms have no chat, no public leaderboard and no matching with strangers; only people with the code can join. Cheers are a few ready-made emojis. A group leader can remove anyone they do not know.
 - **Class data is the teacher's decision.** When setting work, the teacher decides what to enter and what it is for; Lemonmath stores and marks it as the teacher asks. Teachers agree to this when they create an account. Teachers should let students and parents know, and enter only names: no dates of birth, phone numbers or addresses.
@@ -105,7 +105,7 @@ For your own personal data, you have the right to know how it is processed; to a
 You can do most of this yourself, straight away:
 
 - **Data on your device:** open your browser settings and delete the data for lemonmath.com.
-- **Learning code:** [My progress](../my-progress/) lets you delete the journey and mock exams linked to the code from the server. Work submitted directly in a browser stays on that device. Anyone with your code can link a device and see the synced work, so share it only with people you trust.
+- **Learning code:** [My learning journey](../my-progress/) lets you delete the journey and mock exams linked to the code from the server. Work submitted directly in a browser stays on that device. Anyone with your code can link a device and see the synced work, so share it only with people you trust.
 - **Study groups:** on the [Study groups](../study-groups/) page, press **Leave the group** to delete your numbers in it; the leader has a **Delete the group** button. An arena room is deleted when its host presses **Close the room**.
 - **Teacher account:** delete single assignments, whole classes or the entire account on the [My classes](../classroom/) page. To change your email or display name, email Lemonmath.
 - **Students and parents:** ask the teacher to remove the child's name or work from the class, or contact Lemonmath.

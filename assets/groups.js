@@ -47,7 +47,7 @@
     loading: 'Đang tải…', offline: 'Đang xem bản đã lưu trên máy (chưa kết nối được).', updated: function (t) { return 'Cập nhật ' + t; },
     gone: { no_group: 'Nhóm này không còn nữa (đã bị xoá).', not_member: 'Bạn không còn ở trong nhóm này.', gone: 'Nhóm này không còn trên máy.' },
     errs: { bad_code: 'Mã nhóm chưa đúng. Kiểm tra lại đủ 8 kí tự.', no_group: 'Không tìm thấy nhóm với mã này.', full: 'Nhóm đã đủ 30 người.', too_many: 'Mạng này đã thử quá nhiều lần hôm nay. Bạn thử lại ngày mai nhé.', consent: 'Bạn đánh dấu ô đồng ý trước nhé.', bad_nick: 'Bạn đặt một biệt danh nhé.', bad_name: 'Bạn đặt tên cho nhóm nhé.', already: 'Hôm nay bạn đã gửi rồi, mai gửi tiếp nhé.', net: 'Chưa kết nối được. Kiểm tra mạng rồi thử lại.', server: 'Máy chủ đang bận, bạn thử lại sau nhé.' },
-    noApi: 'Nhóm học tập cần kết nối với máy chủ và chưa được bật trên trang này.', journey: '📈 Hành trình học của bạn'
+    noApi: 'Nhóm học tập cần kết nối với máy chủ và chưa được bật trên trang này.', journey: '📈 Hành trình học của tôi'
   } : {
     introH: 'Learn together, everyone gets better', intro: ['One goal for the whole group each week: every test and every arena game of each member counts.', 'See who has practised today and who is keeping a streak; cheer each other with 👏 💪 🌟 🍋 and nudge a friend who has not started yet.', 'Today’s challenge scores for the group, and a private arena room only the group knows the code of.'],
     safe: 'No chat and no public leaderboard. Only people with the code can join.',
@@ -71,7 +71,7 @@
     loading: 'Loading…', offline: 'Showing the copy saved on this device (could not connect).', updated: function (t) { return 'Updated ' + t; },
     gone: { no_group: 'This group no longer exists.', not_member: 'You are no longer in this group.', gone: 'This group is no longer on this device.' },
     errs: { bad_code: 'That code is not right. Check all 8 characters.', no_group: 'No group has this code.', full: 'The group is full (30 members).', too_many: 'Too many tries from this network today. Try again tomorrow.', consent: 'Please tick the consent box first.', bad_nick: 'Choose a nickname.', bad_name: 'Give the group a name.', already: 'Already sent today; send another tomorrow.', net: 'Could not connect. Check your connection and try again.', server: 'The server is busy; try again later.' },
-    noApi: 'Study groups need the Lemonmath server, which is not switched on for this site.', journey: '📈 My progress'
+    noApi: 'Study groups need the Lemonmath server, which is not switched on for this site.', journey: '📈 My learning journey'
   };
   var params = new URLSearchParams(location.search), inv = normCode(params.get('g') || '');
   var nick0 = lsGet('lm-nick') || '', av0 = AVATARS.indexOf(lsGet('lm-av')) >= 0 ? lsGet('lm-av') : AVATARS[0];
