@@ -349,7 +349,12 @@ const priorityPractice = {
   ...require('./question-gen-advanced-priority-middle.js')({ int, pick, f, numeric }),
   ...require('./question-gen-advanced-priority-upper.js')({ int, pick, f, numeric })
 };
-for (const groups of [supplementalPractice, priorityPractice]) {
+const sparsePractice = {
+  ...require('./question-gen-advanced-sparse-practice-6-7.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-sparse-practice-8-9.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-sparse-practice-10-12.js')({ int, pick, f, numeric })
+};
+for (const groups of [supplementalPractice, priorityPractice, sparsePractice]) {
   for (const [lesson, supplemental] of Object.entries(groups)) {
     advanced[lesson] = {
       ...advanced[lesson],
