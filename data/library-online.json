@@ -21972,5 +21972,441 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tnvtdt",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-vi-tri-tuong-doi-va-dong-quy-cua-duong-thang",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Vị trí tương đối, đồng quy và góc nghiêng của đường thẳng",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 56–59. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho bốn đường thẳng $D_1:y=-x+1$, $D_2:y=x$, $D_3:y=-x+5$ và $D_4:y=3x-4$. Xét các phát biểu sau.",
+        "answer": "TTTF",
+        "solution": "Hai hệ số góc của $D_1,D_2$ có tích $-1$. Hai đường $D_1,D_3$ có cùng hệ số góc nhưng khác tung độ gốc. Hai đường $D_1,D_4$ có hệ số góc khác nhau và khác tung độ gốc.",
+        "options": [
+          "$D_1$ vuông góc với $D_2$.",
+          "$D_1$ song song với $D_3$.",
+          "$D_1$ cắt $D_4$.",
+          "Giao điểm của $D_1$ và $D_4$ nằm trên trục tung."
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Điều kiện để $y=(3-m)x-1$ và $y=-4x+2$ cắt nhau tại một điểm là gì?",
+        "answer": "D",
+        "solution": "Hai hệ số góc phải khác nhau, tức $3-m\\ne-4$, suy ra $m\\ne7$.",
+        "options": [
+          "$m\\ne5$",
+          "$m=7$",
+          "$m\\ne-6$",
+          "$m\\ne7$"
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $m$ để $y=(m/3+1)x$ song song với $y=-x/4+3$.",
+        "answer": "-15/4",
+        "solution": "Hai tung độ gốc đã khác nhau. Cho hai hệ số góc bằng nhau được $m/3=-5/4$, nên $m=-15/4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $D_1:y=\\sqrt{m+5}\\,x+8$ với $m\\ge-5$ và $D_2:y=2x-n+1$. Xét các phát biểu sau.",
+        "answer": "TTTF",
+        "solution": "Hai hệ số góc bằng nhau khi $m=-1$. Khi ấy hai đường trùng nhau nếu $8=1-n$, tức $n=-7$, và song song nếu $n\\ne-7$. Khi $m=-5$, $D_1$ nằm ngang và vẫn cắt $D_2$. Tích hai hệ số góc không âm, nên hai đường không thể vuông góc.",
+        "options": [
+          "Hai đường song song khi và chỉ khi $m=-1$ và $n\\ne-7$.",
+          "Hai đường cắt nhau tại một điểm khi và chỉ khi $m\\ge-5$ và $m\\ne-1$.",
+          "Hai đường trùng nhau khi và chỉ khi $m=-1$ và $n=-7$.",
+          "Hai đường vuông góc khi $m=-79/16$."
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm giao điểm của hai đường thẳng $y=-3x+5$ và $y=x+4$.",
+        "answer": "C",
+        "solution": "Giải $-3x+5=x+4$ được $x=1/4$. Khi đó $y=17/4$.",
+        "options": [
+          "$(0,-1/2)$",
+          "$(1/3,13/4)$",
+          "$(1/4,17/4)$",
+          "$(-2,13/17)$"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm giao điểm của hai đường thẳng $y=x/4+2/3$ và $y=2x/3-1$.",
+        "answer": "$(4,5/3)$.",
+        "solution": "Đặt hai biểu thức của $y$ bằng nhau rồi nhân với $12$ được $3x+8=8x-12$, nên $x=4$. Thay vào đường thẳng thứ nhất được $y=5/3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Xét ba đường thẳng $y=3x$, $y=-x+8$ và $y=-2x+10$. Chứng minh ba đường đồng quy và tìm điểm đồng quy.",
+        "answer": "$(2,6)$.",
+        "solution": "Hai đường đầu có giao điểm ứng với $3x=-x+8$, nên $x=2,y=6$. Thế $x=2$ vào đường thứ ba cũng cho $y=6$. Bảng đáp án in ghi ba đường song song, trái với các hệ số góc và phép thế này.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "sa",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $m$ để $y=3x+1/2$, $y=2x+3/4$ và $y=(m-4)x+4$ đồng quy.",
+        "answer": "-7",
+        "solution": "Hai đường đầu cắt nhau tại $(1/4,5/4)$. Đường còn lại qua điểm này khi $(m-4)/4+4=5/4$, suy ra $m=-7$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tính các góc nghiêng trong khoảng $(0^\\circ,180^\\circ)$ của $y=x+1$ và $y=-\\sqrt3\\,x-1$ so với chiều dương của trục $Ox$.\n\n![Minh họa từ trang lý thuyết: góc nghiêng của một đường thẳng có hệ số góc âm là góc tù](/assets/img/dropbox/tn9-t1-goc-nghieng.png)",
+        "answer": "$45^\\circ$ và $120^\\circ$.",
+        "solution": "Tang của hai góc bằng hệ số góc tương ứng là $1$ và $-\\sqrt3$. Góc thứ hai phải là góc tù. Số đo $60^\\circ$ trong đáp án in là góc nhọn bù với góc nghiêng thứ hai.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Trong hệ trục $Oxy$, lấy $M(2,2)$ và $N(4,0)$. Đơn vị trên hai trục là xentimét. Xét các phát biểu sau.",
+        "answer": "TFTT",
+        "solution": "Hệ số góc của $OM$ là $1$, của $MN$ là $-1$. Do đó $MN$ có phương trình $y=-x+4$ và tam giác vuông tại $M$. Hai cạnh $OM$ và $MN$ bằng $2\\sqrt2$ cm. Đáy $ON=4$ cm và chiều cao bằng $2$ cm.",
+        "options": [
+          "Đường thẳng $OM$ có phương trình $y=x$.",
+          "Đường thẳng $MN$ có phương trình $y=x+4$.",
+          "Tam giác $OMN$ vuông cân tại $M$.",
+          "Diện tích tam giác $OMN$ là $4$ cm²."
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "tnquyb",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-phuong-trinh-quy-ve-bac-hai",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Phương trình quy về phương trình bậc hai",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 45–46. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm tập nghiệm của $(x+2)^2-9x+3=(2-x)(2+x)$.",
+        "answer": "B",
+        "solution": "Khai triển và thu gọn được $2x^2-5x+3=(x-1)(2x-3)=0$.",
+        "options": [
+          "$\\{-1,3\\}$",
+          "$\\{1,3/2\\}$",
+          "$\\{2,3/2\\}$",
+          "$\\varnothing$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm tập nghiệm của $x(x^2-6)-(x-2)^2=(x+1)^3+4x$.",
+        "answer": "D",
+        "solution": "Các hạng tử bậc ba triệt tiêu. Phương trình thu gọn thành $4x^2+9x+5=(x+1)(4x+5)=0$.",
+        "options": [
+          "$\\{-1,-5\\}$",
+          "$\\{2,-4\\}$",
+          "$\\{-1,4/5\\}$",
+          "$\\{-1,-5/4\\}$"
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Phương trình $(x+1)^3+x^2/2=x(x^2+3/2)$ có bao nhiêu nghiệm thực?",
+        "answer": "0",
+        "solution": "Nhân phương trình đã thu gọn với $2$ được $7x^2+3x+2=0$. Biệt thức bằng $9-56=-47$, nên không có nghiệm thực.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm các số thực $x$ thỏa đồng thời $\\frac{x(x-3)}4-1=\\frac{x}{6}=\\frac{x+1}2$, theo đúng hai dấu bằng trong bản in.",
+        "answer": "Không có nghiệm thực.",
+        "solution": "Từ $x/6=(x+1)/2$ suy ra $x=-3/2$. Khi ấy biểu thức thứ nhất bằng $11/16$, còn hai biểu thức sau bằng $-1/4$. Vậy không có nghiệm chung. Phương án C trong bảng in không thỏa chuỗi đẳng thức.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho phương trình $\\frac{x}{x+1}+\\frac{x}{x-1}=\\frac{2}{x^2-1}$. Xét các bước giải sau.",
+        "answer": "TTFT",
+        "solution": "Trên miền $x\\ne\\pm1$, nhân với $x^2-1$ cho $2x^2=2$. Cả $1$ và $-1$ đều bị loại. Lời giải trong bản in sai từ bước 2 khi viết $x^2-1=0$ tương đương $x=1$.",
+        "options": [
+          "Điều kiện xác định là $x\\ne -1$ và $x\\ne1$.",
+          "Khử mẫu và thu gọn cho $x^2-1=0$.",
+          "Giá trị $x=1$ thỏa mãn phương trình ban đầu.",
+          "Tập nghiệm của phương trình ban đầu là $\\varnothing$."
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải phương trình $\\frac2{x+2}-\\frac5{x-5}+\\frac9{10}=0$.",
+        "answer": "$x=-10/3$ hoặc $x=29/3$.",
+        "solution": "Với $x\\ne-2,5$, nhân với $10(x+2)(x-5)$ và thu gọn được $9x^2-57x-290=(3x+10)(3x-29)=0$. Hai nghiệm tìm được đều thỏa điều kiện.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm tập nghiệm của $x^3+3x^2-2x-6=0$.",
+        "answer": "A",
+        "solution": "Nhóm các hạng tử thành $(x+3)(x^2-2)=0$, suy ra ba nghiệm $-3,-\\sqrt2,\\sqrt2$.",
+        "options": [
+          "$\\{-3,-\\sqrt2,\\sqrt2\\}$",
+          "$\\{-2,-\\sqrt3,\\sqrt3\\}$",
+          "$\\{\\sqrt2,-\\sqrt3,\\sqrt3\\}$",
+          "$\\varnothing$"
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "sa",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Phương trình $2x^3-12x^2+18x=0$ có bao nhiêu nghiệm thực phân biệt?",
+        "answer": "2",
+        "solution": "Vế trái bằng $2x(x-3)^2$. Hai nghiệm phân biệt là $0$ và $3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm tập nghiệm thực của $5x^4-2x^2+16=22-x^2$.",
+        "answer": "$\\{-\\sqrt{30}/5,\\sqrt{30}/5\\}$.",
+        "solution": "Đặt $t=x^2\\ge0$. Phương trình trở thành $5t^2-t-6=(t+1)(5t-6)=0$. Chỉ nhận $t=6/5$, nên $x=\\pm\\sqrt{30}/5$. Phương án D in hai biểu thức có độ lớn khác nhau, trong khi hai nghiệm phải đối nhau.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét $4x^2-19x+11=0$. Không tính giá trị cụ thể của các nghiệm, hãy xét các phát biểu sau.",
+        "answer": "TTFT",
+        "solution": "Ta có $\\Delta=185>0$. Tổng hai nghiệm bằng $19/4>0$, còn tích bằng $11/4>0$. Hai nghiệm cùng dấu và có tổng dương, nên cả hai đều dương.",
+        "options": [
+          "Phương trình có hai nghiệm thực phân biệt.",
+          "Tích của hai nghiệm bằng $11/4$.",
+          "Hai nghiệm trái dấu.",
+          "Hai nghiệm đều dương."
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "tnlapb",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-bai-toan-thuc-te-lap-phuong-trinh-bac-hai",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Giải bài toán bằng cách lập phương trình",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 47–48. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một số có hai chữ số với tổng bằng $13$. Cộng $34$ vào tích hai chữ số thì được số viết theo thứ tự đảo ngược. Số ban đầu là số nào?",
+        "answer": "C",
+        "solution": "Gọi chữ số hàng chục và hàng đơn vị lần lượt là $a,b$. Từ $a+b=13$ và $ab+34=10b+a$ suy ra $b^2-4b-21=0$. Chữ số phù hợp là $b=7$, nên $a=6$.",
+        "options": [
+          "$52$",
+          "$61$",
+          "$67$",
+          "$73$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tl",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một tam giác vuông có chu vi $36$ m và tổng bình phương ba cạnh bằng $450$ m². Tìm độ dài ba cạnh.",
+        "answer": "$9$ m, $12$ m và $15$ m.",
+        "solution": "Gọi cạnh huyền là $c$. Theo định lý Pythagore, tổng bình phương ba cạnh bằng $2c^2$, suy ra $c=15$. Hai cạnh góc vuông có tổng $21$ và tích $(21^2-15^2)/2=108$, nên là hai nghiệm $9,12$ của $t^2-21t+108=0$. Bản in ghi nhầm xentimét ở phương án tương ứng.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trồng $324$ cây theo lưới ô vuông trên khu đất hình chữ nhật $140$ m × $32$ m, các hàng ngoài cùng nằm trên cả bốn cạnh. Tính khoảng cách giữa hai hàng liên tiếp, theo mét.",
+        "answer": "4",
+        "solution": "Với bước lưới $d>0$, số cây là $(140/d+1)(32/d+1)=324$. Đặt $t=1/d$ được $4480t^2+172t-323=0$. Giá trị $t=1/4$ thỏa mãn và là nghiệm dương duy nhất vì vế trái tăng khi $t>0$. Do đó $d=4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Ô tô đi từ TP Hồ Chí Minh đến Biên Hòa, quãng đường $30$ km. Khi ô tô đã đi $12$ km thì người đi xe đạp khởi hành từ Biên Hòa về TP Hồ Chí Minh. Ô tô đến Biên Hòa, nghỉ $18$ phút rồi quay về với vận tốc cũ. Sau khi ô tô về đến TP Hồ Chí Minh nửa giờ thì xe đạp mới đến. Biết ô tô nhanh hơn xe đạp $25$ km/h, hãy tìm vận tốc ô tô.",
+        "answer": "$40$ km/h.",
+        "solution": "Gọi vận tốc ô tô là $v>25$. Tính từ lúc xe đạp khởi hành, ô tô còn đi $18+30=48$ km và nghỉ $3/10$ giờ. Phương trình là $30/(v-25)=48/v+3/10+1/2$. Thu gọn được $2v^2-5v-3000=(v-40)(2v+75)=0$. Chọn $v=40$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tf",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Hai vòi cùng chảy thì đầy bể sau $12$ giờ. Cho vòi thứ nhất chảy nửa bể rồi vòi thứ hai chảy nửa còn lại thì mất $25$ giờ. Gọi $x>y>0$ là thời gian mỗi vòi chảy riêng đầy bể, tính bằng giờ. Xét các phát biểu sau.",
+        "answer": "TTFT",
+        "solution": "Từ $x/2+y/2=25$ được $x+y=50$. Cộng lưu lượng cho $1/x+1/y=1/12$, nên $xy=600$. Phương trình $t^2-50t+600=0$ có hai nghiệm $20$ và $30$, chọn $x=30,y=20$.",
+        "options": [
+          "$x+y=50$.",
+          "$xy=600$.",
+          "Vòi thứ nhất chảy riêng đầy bể trong $20$ giờ.",
+          "Vòi thứ hai chảy riêng đầy bể trong $20$ giờ."
+        ]
+      }
+    ]
   }
 ]
