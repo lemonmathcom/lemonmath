@@ -25,6 +25,8 @@ Em tách $1\,248$ thành $12$ trăm, $4$ chục và $8$ đơn vị. Ta chia từ
 
 Gộp lại: $3$ trăm $+$ $1$ chục $+$ $2$ đơn vị $=312$. Vậy $1\,248:4=312$.
 
+![Chia 1 248 thành 4 phần bằng nhau. Mỗi phần có 3 trăm, 1 chục và 2 đơn vị, tức là 312.](/assets/img/lesson-figures/share-1248-by-four.svg)
+
 Vì sao lại lấy $12$ trăm? Vì ở hàng nghìn chỉ có $1$ nghìn, mà $1$ không chia được cho $4$. Ta đổi $1$ nghìn thành $10$ trăm, cộng với $2$ trăm sẵn có, được $12$ trăm. Em viết gọn như sau:
 
 - $12:4=3$, viết $3$. Ta có $3\times4=12$ và $12-12=0$.

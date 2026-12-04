@@ -24,6 +24,8 @@ Look closely at the number $12$. It is $1$ ten and $2$ ones, so $12=10+2$. Each 
 
 So $12\times4=48$. Notice what we did: we multiplied each part and then added. That idea sits behind the method you are about to learn.
 
+![Four rows of 12 dots each show 10 blue and 2 orange dots per row, making 40 blue and 8 orange dots in all.](/assets/img/lesson-figures/multiply-twelve-by-four.svg)
+
 That works, but it is a little long. To write it more shortly, we **set it out in columns**: we multiply the ones first, then the tens. The steps are in the box below.
 
 :::theorem How to multiply a two-digit number by a one-digit number

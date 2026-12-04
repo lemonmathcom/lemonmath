@@ -31,6 +31,8 @@ Chỉ lấy hàng số, ta được một dãy: $5, 3, 7, 4, 6, 3$. Ta hỏi dã
 
 Trả lời từng câu nhỏ như vậy thì không bỏ sót bạn nào.
 
+![Biểu đồ chấm có hai bạn đọc 3 quyển, và mỗi mức 4, 5, 6, 7 quyển có một bạn.](/assets/img/lesson-figures/books-data-dotplot.svg)
+
 :::definition Dãy số liệu thống kê
 Những số ta thu thập được về cùng một việc (ví dụ số quyển truyện, số đo chiều cao) gọi là **số liệu**. Các số liệu viết thành một hàng gọi là **dãy số liệu thống kê**. Mỗi bạn hay mỗi lần đo cho một số liệu, nên số số liệu bằng số bạn hay số lần đo.
 :::

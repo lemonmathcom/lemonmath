@@ -24,6 +24,8 @@ Em tính $1$ giờ $25$ phút $\times3$ bằng hai cách.
 
 Hai cách cho cùng kết quả. Vậy mỗi tuần đội tập $4$ giờ $15$ phút.
 
+![Ba buổi, mỗi buổi 1 giờ 25 phút, cộng thành 3 giờ 75 phút. Đổi 75 phút thành 1 giờ 15 phút được 4 giờ 15 phút.](/assets/img/lesson-figures/time-regrouping-75-min.svg)
+
 :::theorem Nhân số đo thời gian với một số
 Muốn nhân số đo thời gian với một số:
 1. Nhân số giờ với số đó, nhân số phút (số giây) với số đó.

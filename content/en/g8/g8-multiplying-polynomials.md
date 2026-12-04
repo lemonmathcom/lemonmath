@@ -35,6 +35,8 @@ When we multiply monomials, we multiply the coefficients and multiply powers of 
 Why is there a rule for multiplying two polynomials? We treat $(A+B)$ as one block and use the rule we have just learnt:
 $$(A+B)(C+D)=A(C+D)+B(C+D)=AC+AD+BC+BD.$$
 
+![A product table has rows A and B and columns C and D. Its four cells are AC, AD, BC and BD.](/assets/img/lesson-figures/polynomial-four-products.svg)
+
 :::theorem Multiplying two polynomials
 To multiply one polynomial by another, multiply each term of the first by every term of the second and add the products:
 $$(A+B)(C+D)=AC+AD+BC+BD.$$

@@ -78,6 +78,9 @@ C. $4$
 D. $28$
 
 **Solution.** First find $a$ with $f(a)=3$: $a^3+a+1=3$ gives $a=1$. Then $f'(x)=3x^2+1$, so $f'(1)=4$ and $\left(f^{-1}\right)'(3)=\dfrac14$. The answer is **A**. Option B uses $f'(3)=28$, the classic mistake.
+
+![The function and its inverse reflect across y equals x. The tangent slope at (1, 3) is 4 and at (3, 1) is one quarter.](/assets/img/lesson-figures/inverse-tangent-reflection.svg)
+
 :::
 
 :::note Inverse trigonometric functions

@@ -28,6 +28,8 @@ Let $x$ be the number of hours. We work out the cost (thousand đồng) at the t
 
 Each cell is worked out in the same way: multiply the hours by the price per hour, then add the deposit fee. The letter $x$ lets us write that rule once and use it for any number of hours. Notice the column $x=3$: the two shops cost the same ($54$ thousand đồng). We will come back to that at the end of the lesson.
 
+![The two bicycle rental price lines meet at 3 hours and 54 thousand đồng.](/assets/img/lesson-figures/rental-rates-crossing.svg)
+
 :::definition Algebraic expression
 An algebraic expression is an expression made of numbers, letters (standing for numbers, called **variables**) and the signs of operations: addition, subtraction, multiplication, division and powers, possibly with brackets. When we replace the letters by numbers, we get the **value of the expression**.
 :::

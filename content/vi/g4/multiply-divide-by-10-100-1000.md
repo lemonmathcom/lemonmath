@@ -25,6 +25,8 @@ Em thử nhân $35$ lần lượt với $10$, $100$, $1\,000$:
 
 Em thấy: nhân với $10$ thì thêm $1$ chữ số 0 vào bên phải, nhân với $100$ thì thêm $2$ chữ số 0, nhân với $1\,000$ thì thêm $3$ chữ số 0.
 
+![Bảng hàng giá trị cho thấy 35 nhân với 10, 100 và 1 000 lần lượt thành 350, 3 500 và 35 000.](/assets/img/lesson-figures/whole-number-powers-ten.svg)
+
 Bây giờ làm ngược lại. Vì $35\times100=3\,500$ nên $3\,500:100=35$. Tương tự $350:10=35$ và $35\,000:1\,000=35$. Phép chia ở đây bỏ bớt các chữ số 0.
 
 :::theorem Nhân, chia với 10, 100, 1 000, ...

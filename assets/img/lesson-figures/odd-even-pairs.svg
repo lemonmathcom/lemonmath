@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="275" viewBox="0 0 640 275" font-family="Arial, sans-serif">
+ <rect x="0" y="0" width="640" height="275" fill="#FAF7F0"/>
+ <text x="56" y="82" font-size="28" fill="#1E293B" text-anchor="middle" font-weight="bold" dominant-baseline="central">18</text>
+ <rect x="98.0" y="48.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="115" cy="67" r="9" fill="#1D4ED8"/>
+ <circle cx="115" cy="97" r="9" fill="#1D4ED8"/>
+ <rect x="144.0" y="48.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="161" cy="67" r="9" fill="#1D4ED8"/>
+ <circle cx="161" cy="97" r="9" fill="#1D4ED8"/>
+ <rect x="190.0" y="48.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="207" cy="67" r="9" fill="#1D4ED8"/>
+ <circle cx="207" cy="97" r="9" fill="#1D4ED8"/>
+ <rect x="236.0" y="48.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="253" cy="67" r="9" fill="#1D4ED8"/>
+ <circle cx="253" cy="97" r="9" fill="#1D4ED8"/>
+ <rect x="282.0" y="48.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="299" cy="67" r="9" fill="#1D4ED8"/>
+ <circle cx="299" cy="97" r="9" fill="#1D4ED8"/>
+ <rect x="328.0" y="48.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="345" cy="67" r="9" fill="#1D4ED8"/>
+ <circle cx="345" cy="97" r="9" fill="#1D4ED8"/>
+ <rect x="374.0" y="48.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="391" cy="67" r="9" fill="#1D4ED8"/>
+ <circle cx="391" cy="97" r="9" fill="#1D4ED8"/>
+ <rect x="420.0" y="48.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="437" cy="67" r="9" fill="#1D4ED8"/>
+ <circle cx="437" cy="97" r="9" fill="#1D4ED8"/>
+ <rect x="466.0" y="48.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="483" cy="67" r="9" fill="#1D4ED8"/>
+ <circle cx="483" cy="97" r="9" fill="#1D4ED8"/>
+ <text x="56" y="198" font-size="28" fill="#B45309" text-anchor="middle" font-weight="bold" dominant-baseline="central">19</text>
+ <rect x="98.0" y="164.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="115" cy="183" r="9" fill="#1D4ED8"/>
+ <circle cx="115" cy="213" r="9" fill="#1D4ED8"/>
+ <rect x="144.0" y="164.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="161" cy="183" r="9" fill="#1D4ED8"/>
+ <circle cx="161" cy="213" r="9" fill="#1D4ED8"/>
+ <rect x="190.0" y="164.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="207" cy="183" r="9" fill="#1D4ED8"/>
+ <circle cx="207" cy="213" r="9" fill="#1D4ED8"/>
+ <rect x="236.0" y="164.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="253" cy="183" r="9" fill="#1D4ED8"/>
+ <circle cx="253" cy="213" r="9" fill="#1D4ED8"/>
+ <rect x="282.0" y="164.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="299" cy="183" r="9" fill="#1D4ED8"/>
+ <circle cx="299" cy="213" r="9" fill="#1D4ED8"/>
+ <rect x="328.0" y="164.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="345" cy="183" r="9" fill="#1D4ED8"/>
+ <circle cx="345" cy="213" r="9" fill="#1D4ED8"/>
+ <rect x="374.0" y="164.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="391" cy="183" r="9" fill="#1D4ED8"/>
+ <circle cx="391" cy="213" r="9" fill="#1D4ED8"/>
+ <rect x="420.0" y="164.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="437" cy="183" r="9" fill="#1D4ED8"/>
+ <circle cx="437" cy="213" r="9" fill="#1D4ED8"/>
+ <rect x="466.0" y="164.0" width="34" height="68" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+ <circle cx="483" cy="183" r="9" fill="#1D4ED8"/>
+ <circle cx="483" cy="213" r="9" fill="#1D4ED8"/>
+ <circle cx="563" cy="198" r="11" fill="#B45309" stroke="#1E293B" stroke-width="2"/></svg>

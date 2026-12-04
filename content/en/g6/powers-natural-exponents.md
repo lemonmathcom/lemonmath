@@ -13,6 +13,8 @@ minutes: 40
 
 Suppose you send a message to $3$ people. Each person who receives it sends it on to $3$ other people, and so on, with nobody receiving it twice. Round $1$ has $3$ recipients, round $2$ has $3\times3=9$ recipients, round $3$ has $3\times3\times3=27$ recipients. Writing it out gets longer and longer. Is there a shorter way to write this, and how many people receive the message in round $5$?
 
+![One sender reaches 3 people. Each of the 3 reaches a different group of 3, so the next round reaches 9 people.](/assets/img/lesson-figures/powers-message-branching.svg)
+
 ## Powers and how to calculate them
 
 **Explore.** Look at these products made of equal factors: $3\times3$, $3\times3\times3$, $3\times3\times3\times3$. All we need to say is what the factor is and how many factors there are. We write $3\times3\times3\times3=3^4$.

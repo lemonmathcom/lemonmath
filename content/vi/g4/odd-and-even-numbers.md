@@ -24,6 +24,8 @@ Số dư chính là chỗ khác nhau giữa hai lớp.
 
 Số $18$ chia hết cho $2$, ta gọi là **số chẵn**. Số $19$ chia cho $2$ dư $1$, ta gọi là **số lẻ**. Nói cách khác, số chẵn xếp đủ cặp, còn số lẻ luôn thừa một.
 
+![Mười tám chấm xếp thành 9 cặp. Mười chín chấm xếp thành 9 cặp và còn một chấm lẻ.](/assets/img/lesson-figures/odd-even-pairs.svg)
+
 Bây giờ em nhìn các chữ số tận cùng. Các số chẵn nhỏ: $0$, $2$, $4$, $6$, $8$, $10$, $12$, $14$. Các số lẻ nhỏ: $1$, $3$, $5$, $7$, $9$, $11$, $13$. Em có thấy quy luật không? Chữ số hàng đơn vị của số chẵn luôn là $0$, $2$, $4$, $6$ hoặc $8$; của số lẻ luôn là $1$, $3$, $5$, $7$ hoặc $9$.
 
 :::theorem Số chẵn và số lẻ

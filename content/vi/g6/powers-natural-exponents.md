@@ -13,6 +13,8 @@ minutes: 40
 
 Giả sử bạn nhắn một tin cho $3$ người. Mỗi người nhận được lại nhắn tiếp cho $3$ người khác, và cứ thế lặp lại, không ai nhận trùng. Vòng $1$ có $3$ người nhận, vòng $2$ có $3\times3=9$ người nhận, vòng $3$ có $3\times3\times3=27$ người nhận. Viết như vậy ngày càng dài. Có cách nào viết gọn không, và đến vòng $5$ có bao nhiêu người nhận tin?
 
+![Một người gửi tin cho 3 người. Ba người ấy mỗi người gửi cho 3 người khác, nên vòng tiếp theo có 9 người.](/assets/img/lesson-figures/powers-message-branching.svg)
+
 ## Luỹ thừa và cách tính
 
 **Khám phá.** Hãy nhìn các tích toàn thừa số bằng nhau: $3\times3$, $3\times3\times3$, $3\times3\times3\times3$. Ta chỉ cần cho biết thừa số là gì và có bao nhiêu thừa số. Ta viết $3\times3\times3\times3=3^4$.

@@ -41,6 +41,11 @@ D. a convenience sample
 In a cluster sample only some groups would be chosen and everyone in them surveyed, and in an SRS the grade would play no role.
 
 So this is a stratified random sample with the grades as strata, answer **C**.
+
+In this simplified diagram, A illustrates stratified sampling and B illustrates cluster sampling.
+
+![Diagram A samples some individuals from every group. Diagram B includes every individual in two groups and no individuals from the other two.](/assets/img/lesson-figures/stratified-vs-cluster-samples.svg)
+
 :::
 
 ## Bias

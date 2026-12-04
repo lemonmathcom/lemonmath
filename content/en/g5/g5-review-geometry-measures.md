@@ -99,6 +99,9 @@ $$27\div0.09=300\ (\text{tiles}).$$
 *Look back.* Another way: along the length we fit $6\div0.3=20$ tiles, along the width $4.5\div0.3=15$ tiles, and $20\times15=300$. If the tiles had sides of $40$ cm, then $4.5\div0.4=11.25$ is not a whole number, so tiles would have to be cut at the edge.
 
 **Answer.** $300$ tiles.
+
+![A 6 m by 450 cm floor fits 20 columns by 15 rows of 30 cm square tiles, for 300 tiles in total.](/assets/img/lesson-figures/floor-tiles-20-by-15.svg)
+
 :::
 
 :::warning Mistakes to watch out for

@@ -28,6 +28,8 @@ Gọi $x$ là số giờ thuê. Ta tính số tiền (nghìn đồng) ở hai c�
 
 Mỗi ô tính theo cùng một cách: lấy số giờ nhân với giá mỗi giờ, rồi cộng phí giữ xe. Chữ $x$ cho phép ta viết cách tính ấy một lần mà dùng được cho mọi số giờ. Để ý cột $x=3$: hai cửa hàng bằng nhau ($54$ nghìn đồng). Ta sẽ quay lại chỗ này ở cuối bài.
 
+![Hai đường biểu diễn giá thuê xe của cửa hàng A và B cắt nhau tại 3 giờ và 54 nghìn đồng.](/assets/img/lesson-figures/rental-rates-crossing.svg)
+
 :::definition Biểu thức đại số
 Biểu thức đại số là biểu thức gồm các số, các chữ (đại diện cho các số, gọi là **biến**) và các dấu phép tính cộng, trừ, nhân, chia, luỹ thừa, có thể có dấu ngoặc. Khi thay các chữ bằng số, ta tính được **giá trị của biểu thức**.
 :::

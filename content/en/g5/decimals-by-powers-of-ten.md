@@ -31,6 +31,8 @@ See how the digits of $2.35$ change place when you multiply by $10$ and by $100$
 | $2.35\times10=23.5$ | | $2$ | $3$ | $5$ | |
 | $2.35\times100=235$ | $2$ | $3$ | $5$ | | |
 
+![When the original number is multiplied by 10 or 100, its digits 2, 3 and 5 move one or two place-value columns left, respectively.](/assets/img/lesson-figures/decimal-place-shifts.svg)
+
 :::theorem Multiplying and dividing by $10$; $100$; $1000$; ... and $0.1$; $0.01$; $0.001$; ...
 - **Multiplying by $10$; $100$; $1000$; ...:** move the decimal point **right** by one, two, three, ... places (write the digit $0$ on the right if there are not enough digits).
 - **Dividing by $10$; $100$; $1000$; ...:** move the decimal point **left** by one, two, three, ... places (write the digit $0$ on the left if there are not enough digits).

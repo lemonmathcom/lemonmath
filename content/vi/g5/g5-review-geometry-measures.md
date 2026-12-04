@@ -99,6 +99,9 @@ $$27:0{,}09=300\ (\text{viên}).$$
 *Nhìn lại.* Cách khác: theo chiều dài lát được $6:0{,}3=20$ viên, theo chiều rộng lát được $4{,}5:0{,}3=15$ viên, và $20\times15=300$. Nếu viên gạch cạnh $40$ cm thì $4{,}5:0{,}4=11{,}25$ không phải số nguyên, nên phải cắt gạch ở mép.
 
 **Đáp số.** $300$ viên gạch.
+
+![Nền nhà dài 6 m và rộng 450 cm, lát vừa 20 cột và 15 hàng gạch vuông cạnh 30 cm, tổng cộng 300 viên.](/assets/img/lesson-figures/floor-tiles-20-by-15.svg)
+
 :::
 
 :::warning Những lỗi em hay gặp

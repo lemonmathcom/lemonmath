@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="285" viewBox="0 0 640 285" font-family="Arial, sans-serif">
+ <rect x="0" y="0" width="640" height="285" fill="#FAF7F0"/>
+ <rect x="115" y="58" width="344" height="142" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="10"/>
+ <rect x="467" y="58" width="70" height="142" fill="#FEF3C7" stroke="#B45309" stroke-width="2" rx="10"/>
+ <circle cx="135" cy="78" r="11" fill="#1D4ED8"/>
+ <circle cx="169" cy="78" r="11" fill="#1D4ED8"/>
+ <circle cx="203" cy="78" r="11" fill="#1D4ED8"/>
+ <circle cx="237" cy="78" r="11" fill="#1D4ED8"/>
+ <circle cx="271" cy="78" r="11" fill="#1D4ED8"/>
+ <circle cx="305" cy="78" r="11" fill="#1D4ED8"/>
+ <circle cx="339" cy="78" r="11" fill="#1D4ED8"/>
+ <circle cx="373" cy="78" r="11" fill="#1D4ED8"/>
+ <circle cx="407" cy="78" r="11" fill="#1D4ED8"/>
+ <circle cx="441" cy="78" r="11" fill="#1D4ED8"/>
+ <circle cx="485" cy="78" r="11" fill="#B45309"/>
+ <circle cx="519" cy="78" r="11" fill="#B45309"/>
+ <circle cx="135" cy="112" r="11" fill="#1D4ED8"/>
+ <circle cx="169" cy="112" r="11" fill="#1D4ED8"/>
+ <circle cx="203" cy="112" r="11" fill="#1D4ED8"/>
+ <circle cx="237" cy="112" r="11" fill="#1D4ED8"/>
+ <circle cx="271" cy="112" r="11" fill="#1D4ED8"/>
+ <circle cx="305" cy="112" r="11" fill="#1D4ED8"/>
+ <circle cx="339" cy="112" r="11" fill="#1D4ED8"/>
+ <circle cx="373" cy="112" r="11" fill="#1D4ED8"/>
+ <circle cx="407" cy="112" r="11" fill="#1D4ED8"/>
+ <circle cx="441" cy="112" r="11" fill="#1D4ED8"/>
+ <circle cx="485" cy="112" r="11" fill="#B45309"/>
+ <circle cx="519" cy="112" r="11" fill="#B45309"/>
+ <circle cx="135" cy="146" r="11" fill="#1D4ED8"/>
+ <circle cx="169" cy="146" r="11" fill="#1D4ED8"/>
+ <circle cx="203" cy="146" r="11" fill="#1D4ED8"/>
+ <circle cx="237" cy="146" r="11" fill="#1D4ED8"/>
+ <circle cx="271" cy="146" r="11" fill="#1D4ED8"/>
+ <circle cx="305" cy="146" r="11" fill="#1D4ED8"/>
+ <circle cx="339" cy="146" r="11" fill="#1D4ED8"/>
+ <circle cx="373" cy="146" r="11" fill="#1D4ED8"/>
+ <circle cx="407" cy="146" r="11" fill="#1D4ED8"/>
+ <circle cx="441" cy="146" r="11" fill="#1D4ED8"/>
+ <circle cx="485" cy="146" r="11" fill="#B45309"/>
+ <circle cx="519" cy="146" r="11" fill="#B45309"/>
+ <circle cx="135" cy="180" r="11" fill="#1D4ED8"/>
+ <circle cx="169" cy="180" r="11" fill="#1D4ED8"/>
+ <circle cx="203" cy="180" r="11" fill="#1D4ED8"/>
+ <circle cx="237" cy="180" r="11" fill="#1D4ED8"/>
+ <circle cx="271" cy="180" r="11" fill="#1D4ED8"/>
+ <circle cx="305" cy="180" r="11" fill="#1D4ED8"/>
+ <circle cx="339" cy="180" r="11" fill="#1D4ED8"/>
+ <circle cx="373" cy="180" r="11" fill="#1D4ED8"/>
+ <circle cx="407" cy="180" r="11" fill="#1D4ED8"/>
+ <circle cx="441" cy="180" r="11" fill="#1D4ED8"/>
+ <circle cx="485" cy="180" r="11" fill="#B45309"/>
+ <circle cx="519" cy="180" r="11" fill="#B45309"/>
+ <polyline points="95,64 103,64 103,194 95,194" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="81" y="129.0" font-size="26" fill="#1E293B" text-anchor="middle" font-weight="bold" dominant-baseline="central">4</text>
+ <polyline points="123,56 123,48 453,48 453,56" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="288.0" y="28" font-size="26" fill="#1D4ED8" text-anchor="middle" font-weight="bold" dominant-baseline="central">10</text>
+ <polyline points="475,56 475,48 529,48 529,56" fill="none" stroke="#B45309" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="502.0" y="28" font-size="26" fill="#B45309" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+ <text x="235" y="248" font-size="28" fill="#1D4ED8" text-anchor="middle" font-weight="bold" dominant-baseline="central">40</text>
+ <text x="275" y="248" font-size="28" fill="#1E293B" text-anchor="middle" font-weight="bold" dominant-baseline="central">+</text>
+ <text x="310" y="248" font-size="28" fill="#B45309" text-anchor="middle" font-weight="bold" dominant-baseline="central">8</text>
+ <text x="345" y="248" font-size="28" fill="#1E293B" text-anchor="middle" font-weight="bold" dominant-baseline="central">=</text>
+ <text x="390" y="248" font-size="28" fill="#1E293B" text-anchor="middle" font-weight="bold" dominant-baseline="central">48</text></svg>

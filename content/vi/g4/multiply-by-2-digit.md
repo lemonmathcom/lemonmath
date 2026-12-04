@@ -26,6 +26,8 @@ $$\begin{array}{r} 235 \\ \times\ 24 \\ \hline 940 \\ 470\phantom{0} \\ \hline 5
 
 Dòng thứ nhất là $235\times4=940$, gọi là **tích riêng thứ nhất**. Dòng thứ hai là $235\times2$ (chục) $=470$ chục, gọi là **tích riêng thứ hai**, và được viết lùi sang trái một cột, vì $470$ chục là $4\,700$. Cộng hai tích riêng: $940+4\,700=5\,640$.
 
+![Tách 235 nhân 24 thành 235 nhân 20 bằng 4 700 và 235 nhân 4 bằng 940. Hai tích riêng cộng lại được 5 640.](/assets/img/lesson-figures/multiply-235-by-24.svg)
+
 Vậy xưởng làm được $5\,640$ chiếc bánh.
 
 :::theorem Nhân với số có hai chữ số

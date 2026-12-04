@@ -25,6 +25,9 @@ C. $9$
 D. $25$
 
 **Lời giải.** Có $4+5=9$ phần bằng nhau, nên mỗi phần là $36:9=4$ học sinh. Số bạn nữ: $5\cdot4=20$. Đáp án là **B**. Phương án A là số bạn nam; phương án C là số phần.
+
+![Thanh 36 học sinh chia thành nhóm 4 phần và nhóm 5 phần. Mỗi phần có 4 học sinh, nên nhóm 5 phần có 20 học sinh.](/assets/img/lesson-figures/sat-ratio-4-to-5.svg)
+
 :::
 
 **Tỉ lệ thức** (proportion) cho biết hai tỉ số bằng nhau: $\dfrac{a}{b}=\dfrac{c}{d}$. Nhờ đó, biết ba số là ta tìm được số thứ tư. Vì sao? Vì nhân chéo, ta được $ad=bc$, và đây chỉ còn là một phương trình đơn giản. Tỉ lệ bản đồ là ví dụ quen thuộc nhất.

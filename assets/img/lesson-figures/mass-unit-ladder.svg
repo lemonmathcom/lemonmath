@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="255" viewBox="0 0 640 255" font-family="Arial, sans-serif">
+ <rect x="0" y="0" width="640" height="255" fill="#FAF7F0"/>
+ <rect x="48.0" y="84" width="88" height="54" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5" rx="10"/>
+ <text x="92.0" y="111" font-size="26" fill="#1E293B" text-anchor="middle" font-weight="bold" dominant-baseline="central">t</text>
+ <path d="M 142.0 98 Q 168.0 60 194.0 98" fill="none" stroke="#B45309" stroke-width="2.5"/>
+ <polygon points="194.0,100 184.0,92 191.0,87" fill="#B45309"/>
+ <text x="168.0" y="58" font-size="22" fill="#B45309" text-anchor="middle" font-weight="bold" dominant-baseline="central">×10</text>
+ <rect x="200.0" y="84" width="88" height="54" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5" rx="10"/>
+ <text x="244.0" y="111" font-size="26" fill="#1E293B" text-anchor="middle" font-weight="bold" dominant-baseline="central">tạ</text>
+ <path d="M 294.0 98 Q 320.0 60 346.0 98" fill="none" stroke="#B45309" stroke-width="2.5"/>
+ <polygon points="346.0,100 336.0,92 343.0,87" fill="#B45309"/>
+ <text x="320.0" y="58" font-size="22" fill="#B45309" text-anchor="middle" font-weight="bold" dominant-baseline="central">×10</text>
+ <rect x="352.0" y="84" width="88" height="54" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5" rx="10"/>
+ <text x="396.0" y="111" font-size="26" fill="#1E293B" text-anchor="middle" font-weight="bold" dominant-baseline="central">yến</text>
+ <path d="M 446.0 98 Q 472.0 60 498.0 98" fill="none" stroke="#B45309" stroke-width="2.5"/>
+ <polygon points="498.0,100 488.0,92 495.0,87" fill="#B45309"/>
+ <text x="472.0" y="58" font-size="22" fill="#B45309" text-anchor="middle" font-weight="bold" dominant-baseline="central">×10</text>
+ <rect x="504.0" y="84" width="88" height="54" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5" rx="10"/>
+ <text x="548.0" y="111" font-size="26" fill="#1E293B" text-anchor="middle" font-weight="bold" dominant-baseline="central">kg</text>
+ <rect x="44" y="174" width="552" height="50" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2" rx="10"/>
+ <text x="320" y="199" font-size="24" fill="#1E293B" text-anchor="middle" font-weight="bold" dominant-baseline="central">1 t = 10 tạ = 100 yến = 1 000 kg</text></svg>

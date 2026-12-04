@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" font-family="Arial, sans-serif">
+ <rect x="0" y="0" width="640" height="280" fill="#FAF7F0"/>
+ <line x1="260" y1="42" x2="100" y2="136" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round"/>
+ <line x1="260" y1="42" x2="260" y2="136" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round"/>
+ <line x1="260" y1="42" x2="420" y2="136" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round"/>
+ <line x1="100" y1="136" x2="48" y2="236" stroke="#B45309" stroke-width="2.2" stroke-linecap="round"/>
+ <line x1="100" y1="136" x2="100" y2="236" stroke="#B45309" stroke-width="2.2" stroke-linecap="round"/>
+ <line x1="100" y1="136" x2="152" y2="236" stroke="#B45309" stroke-width="2.2" stroke-linecap="round"/>
+ <line x1="260" y1="136" x2="208" y2="236" stroke="#B45309" stroke-width="2.2" stroke-linecap="round"/>
+ <line x1="260" y1="136" x2="260" y2="236" stroke="#B45309" stroke-width="2.2" stroke-linecap="round"/>
+ <line x1="260" y1="136" x2="312" y2="236" stroke="#B45309" stroke-width="2.2" stroke-linecap="round"/>
+ <line x1="420" y1="136" x2="368" y2="236" stroke="#B45309" stroke-width="2.2" stroke-linecap="round"/>
+ <line x1="420" y1="136" x2="420" y2="236" stroke="#B45309" stroke-width="2.2" stroke-linecap="round"/>
+ <line x1="420" y1="136" x2="472" y2="236" stroke="#B45309" stroke-width="2.2" stroke-linecap="round"/>
+ <circle cx="260" cy="42" r="13" fill="#FFFFFF" stroke="#1E293B" stroke-width="3.5"/>
+ <circle cx="100" cy="136" r="12" fill="#1D4ED8"/>
+ <circle cx="260" cy="136" r="12" fill="#1D4ED8"/>
+ <circle cx="420" cy="136" r="12" fill="#1D4ED8"/>
+ <circle cx="48" cy="236" r="11" fill="#B45309"/>
+ <circle cx="100" cy="236" r="11" fill="#B45309"/>
+ <circle cx="152" cy="236" r="11" fill="#B45309"/>
+ <circle cx="208" cy="236" r="11" fill="#B45309"/>
+ <circle cx="260" cy="236" r="11" fill="#B45309"/>
+ <circle cx="312" cy="236" r="11" fill="#B45309"/>
+ <circle cx="368" cy="236" r="11" fill="#B45309"/>
+ <circle cx="420" cy="236" r="11" fill="#B45309"/>
+ <circle cx="472" cy="236" r="11" fill="#B45309"/>
+ <text x="556" y="136" font-size="25" fill="#1D4ED8" text-anchor="middle" font-weight="bold" dominant-baseline="central">3<tspan dy="-8" font-size="18">1</tspan><tspan dy="8"> = 3</tspan></text>
+ <text x="556" y="236" font-size="25" fill="#B45309" text-anchor="middle" font-weight="bold" dominant-baseline="central">3<tspan dy="-8" font-size="18">2</tspan><tspan dy="8"> = 9</tspan></text></svg>

@@ -85,6 +85,9 @@ Find and interpret the mean and the standard deviation of $X$.
 For the standard deviation, the squared deviations weighted by the probabilities are $(0-1.3)^2(0.2)+(1-1.3)^2(0.4)+(2-1.3)^2(0.3)+(3-1.3)^2(0.1)=0.338+0.036+0.147+0.289=0.81$, so $\sigma_X=\sqrt{0.81}=0.9$.
 
 So over many matches the team scores $1.3$ goals per match on average, and the number of goals typically varies from $1.3$ by about $0.9$ goals.
+
+![The bars for 0, 1, 2 and 3 goals have heights 20%, 40%, 30% and 10%. A dashed line marks the mean of 1.3.](/assets/img/lesson-figures/goals-probability-bars.svg)
+
 :::
 
 ## Binomial distributions

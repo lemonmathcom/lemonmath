@@ -25,6 +25,8 @@ Multiply $35$ by $10$, $100$ and $1\,000$ in turn:
 
 Notice: multiplying by $10$ adds $1$ zero on the right, multiplying by $100$ adds $2$ zeros, and multiplying by $1\,000$ adds $3$ zeros.
 
+![A place-value chart shows that multiplying 35 by 10, 100 and 1,000 gives 350, 3,500 and 35,000 respectively.](/assets/img/lesson-figures/whole-number-powers-ten.svg)
+
 Now go backwards. Since $35\times100=3\,500$, we have $3\,500\div100=35$. In the same way $350\div10=35$ and $35\,000\div1\,000=35$. Division here removes zeros.
 
 :::theorem Multiplying and dividing by 10, 100, 1,000, ...

@@ -26,6 +26,8 @@ $$\begin{array}{r} 235 \\ \times\ 24 \\ \hline 940 \\ 470\phantom{0} \\ \hline 5
 
 The first line is $235\times4=940$, called the **first partial product**. The second line is $235\times2$ (tens) $=470$ tens, called the **second partial product**, and it is written one column to the left, because $470$ tens is $4\,700$. Add the two partial products: $940+4\,700=5\,640$.
 
+![Split 235 times 24 into 235 times 20, or 4,700, and 235 times 4, or 940. The two partial products add to 5,640.](/assets/img/lesson-figures/multiply-235-by-24.svg)
+
 So the bakery makes $5\,640$ cakes.
 
 :::theorem Multiplying by a two-digit number

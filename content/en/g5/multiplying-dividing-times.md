@@ -24,6 +24,8 @@ Let's work out $1$ h $25$ min $\times3$ in two ways.
 
 Both ways give the same result. So the team practises $4$ h $15$ min each week.
 
+![Three sessions of 1 hour 25 minutes make 3 hours 75 minutes. Exchanging 60 minutes for 1 hour gives 4 hours 15 minutes.](/assets/img/lesson-figures/time-regrouping-75-min.svg)
+
 :::theorem Multiplying a time by a number
 To multiply a time by a number:
 1. Multiply the hours by the number, and multiply the minutes (or seconds) by the number.

@@ -41,6 +41,11 @@ D. mẫu thuận tiện
 Với mẫu cụm, chỉ một số nhóm được chọn và mọi cá thể trong đó được khảo sát; với SRS, khối lớp không đóng vai trò gì.
 
 Vậy đây là mẫu ngẫu nhiên phân tầng với các khối là tầng, chọn đáp án **C**.
+
+Trong sơ đồ thu nhỏ dưới đây, A minh họa lấy mẫu phân tầng, còn B minh họa lấy mẫu cụm.
+
+![Sơ đồ A chọn một số cá thể trong mỗi nhóm. Sơ đồ B chọn tất cả cá thể của hai nhóm và không chọn ai ở hai nhóm kia.](/assets/img/lesson-figures/stratified-vs-cluster-samples.svg)
+
 :::
 
 ## Độ chệch

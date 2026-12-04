@@ -27,6 +27,8 @@ You already know that $10$ hundreds make $1$ thousand. Putting together thousand
 
 Write $2345=2000+300+40+5$ and read it as "two thousand three hundred and forty-five".
 
+![The number 2,345 has 2 thousands, 3 hundreds, 4 tens and 5 ones.](/assets/img/lesson-figures/four-digit-place-value.svg)
+
 :::theorem Four-digit numbers
 - A four-digit number has the places: thousands, hundreds, tens and ones.
 - Each digit has a value that depends on its place.

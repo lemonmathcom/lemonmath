@@ -31,6 +31,8 @@ Each larger unit is $10$ times the next smaller one in the list: tonne, tạ, y�
 |:-:|:-:|:-:|:-:|
 | $1$ tonne $=10$ tạ | $1$ tạ $=10$ yến | $1$ yến $=10$ kg | $1$ kg $=1\,000$ g |
 
+![From tonnes to tạ, from tạ to yến and from yến to kilograms, each step multiplies the numerical measure by 10.](/assets/img/lesson-figures/mass-unit-ladder.svg)
+
 Use this table to convert units.
 
 ### Converting units of mass

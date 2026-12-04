@@ -23,6 +23,8 @@ Ta có $\sqrt{50}=\sqrt{25\cdot2}=5\sqrt2$ và $\sqrt{18}=\sqrt{9\cdot2}=3\sqrt2
 $$\sqrt{50}+\sqrt{18}=5\sqrt2+3\sqrt2=8\sqrt2.$$
 Ý tưởng là đưa các căn về cùng dạng rồi cộng như các số hạng đồng dạng. Công cụ để làm việc đó là các quy tắc dưới đây.
 
+![Hai hình vuông gồm lưới 5 hàng, 5 cột và 3 hàng, 3 cột. Mỗi ô vuông có cạnh căn 2, nên hai cạnh lớn cộng lại bằng 8 căn 2.](/assets/img/lesson-figures/square-root-square-factors.svg)
+
 :::theorem Các quy tắc cần nhớ
 Với $A$, $B$ là các biểu thức, ta có:
 - $\sqrt{A^2}=|A|$ (bằng $A$ nếu $A\geq0$, bằng $-A$ nếu $A<0$);

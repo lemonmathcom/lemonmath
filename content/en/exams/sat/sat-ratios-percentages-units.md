@@ -25,6 +25,9 @@ C. $9$
 D. $25$
 
 **Solution.** There are $4+5=9$ equal parts, so each part is $36\div9=4$ students. Girls: $5\cdot4=20$. The answer is **B**. Option A is the number of boys; option C is the number of parts.
+
+![A bar of 36 students is divided into groups of 4 and 5 equal parts. Each part has 4 students, so the group of 5 parts has 20 students.](/assets/img/lesson-figures/sat-ratio-4-to-5.svg)
+
 :::
 
 A **proportion** says that two ratios are equal: $\dfrac{a}{b}=\dfrac{c}{d}$. If you know three of the numbers, you can find the fourth. Why? Because cross-multiplication gives $ad=bc$, which is an ordinary equation. A map scale is the most familiar example.

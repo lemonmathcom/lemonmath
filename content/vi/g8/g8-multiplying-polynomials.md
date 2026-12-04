@@ -35,6 +35,8 @@ Khi nhân các đơn thức, ta nhân hệ số với hệ số và nhân các l
 Vì sao có quy tắc nhân hai đa thức? Ta coi $(A+B)$ là một khối rồi dùng quy tắc vừa học:
 $$(A+B)(C+D)=A(C+D)+B(C+D)=AC+AD+BC+BD.$$
 
+![Bảng tích với hai hàng A, B và hai cột C, D. Bốn ô là AC, AD, BC và BD.](/assets/img/lesson-figures/polynomial-four-products.svg)
+
 :::theorem Nhân đa thức với đa thức
 Muốn nhân một đa thức với một đa thức, ta nhân mỗi hạng tử của đa thức này với từng hạng tử của đa thức kia rồi cộng các tích với nhau:
 $$(A+B)(C+D)=AC+AD+BC+BD.$$

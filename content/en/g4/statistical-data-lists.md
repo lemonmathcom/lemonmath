@@ -31,6 +31,8 @@ Taking only the row of numbers gives a list: $5, 3, 7, 4, 6, 3$. We ask this lis
 
 Taking the questions one at a time means no child is missed.
 
+![The dot plot shows two children who read 3 books, and one child at each of 4, 5, 6 and 7 books.](/assets/img/lesson-figures/books-data-dotplot.svg)
+
 :::definition A list of statistical data
 The numbers we collect about the same thing (for example the number of books, or heights) are called **data values**. Data values written in a row make a **list of statistical data**. Each child or each measurement gives one value, so the number of values equals the number of children or measurements.
 :::

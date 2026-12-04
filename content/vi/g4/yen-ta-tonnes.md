@@ -31,6 +31,8 @@ Mỗi đơn vị lớn gấp $10$ lần đơn vị liền sau nó trong dãy: t�
 |:-:|:-:|:-:|:-:|
 | $1$ tấn $=10$ tạ | $1$ tạ $=10$ yến | $1$ yến $=10$ kg | $1$ kg $=1\,000$ g |
 
+![Từ tấn sang tạ, từ tạ sang yến và từ yến sang ki-lô-gam, mỗi bước nhân số đo với 10.](/assets/img/lesson-figures/mass-unit-ladder.svg)
+
 Em dùng bảng này để đổi đơn vị.
 
 ### Đổi đơn vị đo khối lượng

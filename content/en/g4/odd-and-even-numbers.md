@@ -24,6 +24,8 @@ The remainder is what makes the two classes different.
 
 The number $18$ divides exactly by $2$; we call it an **even number**. The number $19$ leaves a remainder of $1$ when divided by $2$; we call it an **odd number**. In other words, an even number fills every pair, and an odd number always has one left over.
 
+![Eighteen dots form nine pairs. Nineteen dots form nine pairs with one dot left over.](/assets/img/lesson-figures/odd-even-pairs.svg)
+
 Now look at the last digits. Small even numbers: $0$, $2$, $4$, $6$, $8$, $10$, $12$, $14$. Small odd numbers: $1$, $3$, $5$, $7$, $9$, $11$, $13$. Can you see the pattern? The ones digit of an even number is always $0$, $2$, $4$, $6$ or $8$; the ones digit of an odd number is always $1$, $3$, $5$, $7$ or $9$.
 
 :::theorem Even and odd numbers

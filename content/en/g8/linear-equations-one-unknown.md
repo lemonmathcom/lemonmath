@@ -21,6 +21,8 @@ Picture a balance scale. The left pan holds $x$ and $3$ weights of $1$ kg, and t
 
 These two actions (adding or subtracting the same number on both sides, then multiplying or dividing both sides by the same non-zero number) do not unbalance the scale, that is, they do not change the solution. They are the basis of the method for solving equations.
 
+![The first scale has x and 3 weights on the left and 7 weights on the right. Removing 3 weights from each side leaves x balancing 4 weights.](/assets/img/lesson-figures/balance-equation-x-plus-three.svg)
+
 ## Linear equations in one unknown
 
 :::definition Linear equation in one unknown

@@ -27,6 +27,8 @@ Em đã biết $10$ trăm là $1$ nghìn. Nhóm các nghìn, trăm, chục, đơ
 
 Em viết $2345=2000+300+40+5$ và đọc là "hai nghìn ba trăm bốn mươi lăm".
 
+![Số 2 345 gồm 2 nghìn, 3 trăm, 4 chục và 5 đơn vị.](/assets/img/lesson-figures/four-digit-place-value.svg)
+
 :::theorem Số có bốn chữ số
 - Số có bốn chữ số gồm các hàng: nghìn, trăm, chục, đơn vị.
 - Mỗi chữ số có giá trị tùy theo hàng của nó.

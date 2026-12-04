@@ -85,6 +85,9 @@ Tính và diễn giải kì vọng và độ lệch chuẩn của $X$.
 Với độ lệch chuẩn, tổng các bình phương độ lệch nhân với xác suất là $(0-1{,}3)^2(0{,}2)+(1-1{,}3)^2(0{,}4)+(2-1{,}3)^2(0{,}3)+(3-1{,}3)^2(0{,}1)=0{,}338+0{,}036+0{,}147+0{,}289=0{,}81$, nên $\sigma_X=\sqrt{0{,}81}=0{,}9$.
 
 Vậy qua nhiều trận, trung bình đội ghi $1{,}3$ bàn mỗi trận, và số bàn thắng thường lệch khỏi $1{,}3$ khoảng $0{,}9$ bàn.
+
+![Bốn cột ứng với 0, 1, 2 và 3 bàn thắng có xác suất 20%, 40%, 30% và 10%. Đường đứt đánh dấu kì vọng 1,3.](/assets/img/lesson-figures/goals-probability-bars.svg)
+
 :::
 
 ## Phân phối nhị thức

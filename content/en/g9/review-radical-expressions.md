@@ -23,6 +23,8 @@ We have $\sqrt{50}=\sqrt{25\cdot2}=5\sqrt2$ and $\sqrt{18}=\sqrt{9\cdot2}=3\sqrt
 $$\sqrt{50}+\sqrt{18}=5\sqrt2+3\sqrt2=8\sqrt2.$$
 The idea is to bring the roots to the same form and then add them like terms. The tools for this are the rules below.
 
+![Two squares have grids of 5 by 5 and 3 by 3. Each small square has side length square root of 2, so the large side lengths add to 8 times square root of 2.](/assets/img/lesson-figures/square-root-square-factors.svg)
+
 :::theorem Rules to remember
 For expressions $A$ and $B$ we have:
 - $\sqrt{A^2}=|A|$ (equal to $A$ if $A\geq0$, equal to $-A$ if $A<0$);

@@ -25,6 +25,8 @@ Split $1\,248$ into $12$ hundreds, $4$ tens and $8$ ones. We divide each part by
 
 Putting it together: $3$ hundreds $+$ $1$ ten $+$ $2$ ones $=312$. So $1\,248\div4=312$.
 
+![Sharing 1,248 into four equal parts gives 3 hundreds, 1 ten and 2 ones, or 312, in each part.](/assets/img/lesson-figures/share-1248-by-four.svg)
+
 Why do we take $12$ hundreds? Because there is only $1$ thousand, and $1$ cannot be divided by $4$. We exchange $1$ thousand for $10$ hundreds and add the $2$ hundreds we already have, which gives $12$ hundreds. In short:
 
 - $12\div4=3$, write $3$. We have $3\times4=12$ and $12-12=0$.

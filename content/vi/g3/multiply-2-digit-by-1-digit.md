@@ -24,6 +24,8 @@ Ta nhìn kĩ số $12$. Nó gồm $1$ chục và $2$ đơn vị, tức là $12=1
 
 Vậy $12\times4=48$. Em thấy chưa: ta nhân từng phần rồi cộng lại là xong. Ý nghĩ này nằm sau cách nhân em sắp học.
 
+![Bốn hàng có 12 chấm mỗi hàng. Mỗi hàng gồm 10 chấm xanh và 2 chấm cam, tổng cộng 40 chấm xanh và 8 chấm cam.](/assets/img/lesson-figures/multiply-twelve-by-four.svg)
+
 Làm như trên thì đúng, nhưng hơi dài. Để viết gọn hơn, ta **đặt tính**: nhân hàng đơn vị trước, rồi nhân hàng chục. Các bước được ghi trong hộp dưới đây.
 
 :::theorem Cách nhân số có hai chữ số với số có một chữ số

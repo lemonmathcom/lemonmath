@@ -31,6 +31,8 @@ Em xem các chữ số của $2{,}35$ đổi hàng thế nào khi nhân với $1
 | $2{,}35\times10=23{,}5$ | | $2$ | $3$ | $5$ | |
 | $2{,}35\times100=235$ | $2$ | $3$ | $5$ | | |
 
+![Khi nhân với 10 rồi so sánh với nhân 100, các chữ số 2, 3, 5 của số ban đầu dịch sang trái lần lượt một và hai hàng.](/assets/img/lesson-figures/decimal-place-shifts.svg)
+
 :::theorem Nhân, chia với $10$; $100$; $1000$; ... và $0{,}1$; $0{,}01$; $0{,}001$; ...
 - **Nhân với $10$; $100$; $1000$; ...:** chuyển dấu phẩy sang **phải** một, hai, ba, ... chữ số (thiếu chữ số thì viết thêm chữ số $0$ vào bên phải).
 - **Chia cho $10$; $100$; $1000$; ...:** chuyển dấu phẩy sang **trái** một, hai, ba, ... chữ số (thiếu chữ số thì viết thêm chữ số $0$ vào bên trái).

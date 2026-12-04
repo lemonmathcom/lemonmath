@@ -21,6 +21,8 @@ Hãy hình dung một chiếc cân thăng bằng. Đĩa trái có $x$ và $3$ qu
 
 Hai thao tác trên (cộng, trừ cùng một số ở hai vế, rồi nhân, chia cả hai vế với cùng một số khác $0$) không làm cân mất thăng bằng, tức là không làm thay đổi nghiệm. Đó là cơ sở của cách giải phương trình.
 
+![Cân thứ nhất có x và 3 quả cân ở trái, 7 quả ở phải. Bớt mỗi bên 3 quả thì x cân bằng với 4 quả còn lại.](/assets/img/lesson-figures/balance-equation-x-plus-three.svg)
+
 ## Phương trình bậc nhất một ẩn
 
 :::definition Phương trình bậc nhất một ẩn

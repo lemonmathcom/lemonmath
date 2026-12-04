@@ -78,6 +78,9 @@ C. $4$
 D. $28$
 
 **Lời giải.** Trước hết tìm $a$ với $f(a)=3$: $a^3+a+1=3$ cho $a=1$. Khi đó $f'(x)=3x^2+1$, nên $f'(1)=4$ và $\left(f^{-1}\right)'(3)=\dfrac14$. Đáp án là **A**. Phương án B dùng $f'(3)=28$, lỗi kinh điển.
+
+![Đồ thị hàm và hàm ngược đối xứng qua y bằng x. Tiếp tuyến tại (1, 3) có hệ số góc 4, tại (3, 1) có hệ số góc một phần tư.](/assets/img/lesson-figures/inverse-tangent-reflection.svg)
+
 :::
 
 :::note Hàm lượng giác ngược
