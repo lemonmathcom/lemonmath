@@ -39,6 +39,16 @@
     panel.style.setProperty('--preview-top', `${Math.max(gap, Math.min(y, viewport.clientHeight - height - gap))}px`);
   }
 
+  function center() {
+    const viewport = window.visualViewport;
+    const width = viewport?.width ?? document.documentElement.clientWidth;
+    const height = viewport?.height ?? document.documentElement.clientHeight;
+    panel.style.setProperty('--preview-viewport-width', width + 'px');
+    panel.style.setProperty('--preview-viewport-height', height + 'px');
+    panel.style.setProperty('--preview-center-x', ((viewport?.offsetLeft ?? 0) + width / 2) + 'px');
+    panel.style.setProperty('--preview-center-y', ((viewport?.offsetTop ?? 0) + height / 2) + 'px');
+  }
+
   function showPageNumber(number, total) {
     count.textContent = `${panel.dataset.pageLabel} ${number} / ${total}`;
     previous.disabled = number === 1;
@@ -97,7 +107,10 @@
     panel.dataset.mode = mode;
     panel.hidden = false;
     if (mode === 'hover') position();
-    else closeButton.focus({ preventScroll: true });
+    else {
+      center();
+      closeButton.focus({ preventScroll: true });
+    }
     if (switched) loadReader(active);
   }
 
@@ -164,7 +177,13 @@
   });
   window.addEventListener('resize', () => {
     if (active?.mode === 'hover') position();
+    else if (active?.mode === 'button') center();
   });
+  for (const change of ['resize', 'scroll']) {
+    window.visualViewport?.addEventListener(change, () => {
+      if (active?.mode === 'button') center();
+    }, { passive: true });
+  }
   window.addEventListener('scroll', () => {
     if (active?.mode === 'hover' && !panel.contains(document.activeElement)) dismiss();
   }, { passive: true });

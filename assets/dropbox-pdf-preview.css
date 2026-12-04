@@ -1,3 +1,5 @@
+.dropbox-archive-files { overflow-wrap: anywhere; }
+
 .dropbox-preview-trigger,
 .dropbox-preview button,
 .dropbox-preview-download {
@@ -47,8 +49,10 @@
 .dropbox-preview[data-mode="hover"] { left: var(--preview-left); top: var(--preview-top); }
 
 .dropbox-preview[data-mode="button"] {
-  width: min(720px, calc(100% - 16px));
-  inset: 50% auto auto 50%;
+  width: min(720px, calc(var(--preview-viewport-width, 100vw) - 16px));
+  max-height: min(710px, calc(var(--preview-viewport-height, 100vh) - 16px));
+  left: var(--preview-center-x, 50%);
+  top: var(--preview-center-y, 50%);
   transform: translate(-50%, -50%);
 }
 

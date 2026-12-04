@@ -251,7 +251,7 @@ function renderDropboxPage(lang, page) {
         `<li><a href="${url(groupPage(page.groupDir, n))}"${n === page.page ? ' aria-current="page"' : ''}>${vi ? 'Trang' : 'Page'} ${n}</a></li>`).join('')}
       </ul></nav>` : '';
   return `<div class="prose"><p>${format.format(page.total)} ${vi ? 'tệp trong thư mục' : 'files in this folder'}</p>
-    <ul>${page.files.map((file) => {
+    <ul class="dropbox-archive-files">${page.files.map((file) => {
       const download = dropboxDownloadUrl(file.path);
       const digitized = digitizedBySource.get(file.path) || [];
       const online = digitized.map((sheet) => {
