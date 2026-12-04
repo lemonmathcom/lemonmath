@@ -342,7 +342,8 @@ async function deleteMe(req, env) {
 
 /* ------------------------------------------------------------------ classes */
 async function ownClass(env, t, id) {
-  const c = await env.DB.prepare('SELECT * FROM classes WHERE id = ? AND teacher_id = ?').bind(id, t.id).first();
+  const c = await env.DB.prepare(`SELECT c.*, k.prefix AS student_code_prefix FROM classes c
+    JOIN class_student_codes k ON k.class_id = c.id WHERE c.id = ? AND c.teacher_id = ?`).bind(id, t.id).first();
   if (!c) fail(404, 'no_class');
   return c;
 }
@@ -350,15 +351,19 @@ function cleanNames(list) {
   if (!Array.isArray(list)) return [];
   return list.map((s) => clean(String(s).replace(/^\s*\d+[.)\-:\s]+/, ''), 60)).filter(Boolean).slice(0, 80);
 }
-const studentCode = (className, no) => className + '-' + String(no).padStart(2, '0');
+const studentCode = (prefix, no) => prefix + '-' + String(no).padStart(2, '0');
 const MAX_STUDENTS = 80;
 const normName = (s) => clean(s, 60).normalize('NFC').toLowerCase();
-function insertStudents(env, classId, startNo, names, used) {
+function insertStudents(env, classId, names, used) {
   const stmts = [], joinedAt = Date.now();
   for (let i = 0; i < names.length; i += 16) {
     const chunk = names.slice(i, i + 16), vals = [], args = [];
-    chunk.forEach((n, j) => { vals.push('(?, ?, ?, ?, ?, ?)'); args.push(randId(12), classId, startNo + i + j, n, newPin(used), joinedAt); });
-    stmts.push(env.DB.prepare('INSERT INTO students (id, class_id, no, name, pin, joined_at) VALUES ' + vals.join(', ')).bind(...args));
+    chunk.forEach((name, j) => { vals.push('(?, ?, ?, ?)'); args.push(randId(12), j + 1, name, newPin(used)); });
+    stmts.push(env.DB.prepare(`WITH base AS MATERIALIZED (SELECT COALESCE(max(no), 0) AS last_no FROM students WHERE class_id = ?),
+      incoming(id, offset, name, pin) AS (VALUES ${vals.join(', ')})
+      INSERT INTO students (id, class_id, no, name, pin, joined_at)
+      SELECT incoming.id, ?, base.last_no + incoming.offset, incoming.name, incoming.pin, ? FROM incoming CROSS JOIN base`)
+      .bind(classId, ...args, classId, joinedAt));
   }
   return stmts;
 }
@@ -382,17 +387,23 @@ async function createClass(req, env) {
   const n = await env.DB.prepare('SELECT count(*) AS n FROM classes WHERE teacher_id = ?').bind(t.id).first();
   if (n.n >= 40) fail(400, 'too_many_classes');
   const id = randId(12);
-  await env.DB.batch([env.DB.prepare('INSERT INTO classes (id, teacher_id, name, grade, created_at, self_join) VALUES (?, ?, ?, ?, ?, ?)').bind(id, t.id, name, grade, Date.now(), selfJoin)].concat(insertStudents(env, id, 1, names, new Set())));
-  return json({ class: { id, name, grade, self_join: !!selfJoin }, students: await studentsOf(env, id, false) });
+  await env.DB.batch([env.DB.prepare('INSERT INTO classes (id, teacher_id, name, grade, created_at, self_join) VALUES (?, ?, ?, ?, ?, ?)').bind(id, t.id, name, grade, Date.now(), selfJoin)].concat(insertStudents(env, id, names, new Set())));
+  return classDetails(env, await ownClass(env, t, id));
+}
+
+async function classDetails(env, c) {
+  return json({ class: { id: c.id, name: c.name, grade: c.grade, self_join: !!c.self_join, student_code_prefix: c.student_code_prefix },
+    students: await studentsOf(env, c.id, false), now: Date.now() });
 }
 
 async function getClass(req, env, id) {
-  const t = await auth(req, env), c = await ownClass(env, t, id);
-  return json({ class: { id: c.id, name: c.name, grade: c.grade, self_join: !!c.self_join }, students: await studentsOf(env, id, false), now: Date.now() });
+  const t = await auth(req, env);
+  return classDetails(env, await ownClass(env, t, id));
 }
 
 async function patchClass(req, env, id) {
-  const t = await auth(req, env), c = await ownClass(env, t, id), b = await readBody(req, 32e3), stmts = [];
+  const t = await auth(req, env), b = await readBody(req, 32e3), stmts = [];
+  await ownClass(env, t, id);
   if (b.name != null) { const n = clean(b.name, 60); if (!n) fail(400, 'bad_name'); stmts.push(env.DB.prepare('UPDATE classes SET name = ? WHERE id = ?').bind(n, id)); }
   if (b.grade != null) stmts.push(env.DB.prepare('UPDATE classes SET grade = ? WHERE id = ?').bind(clean(b.grade, 12), id));
   if (typeof b.self_join === 'boolean') stmts.push(env.DB.prepare('UPDATE classes SET self_join = ? WHERE id = ?').bind(b.self_join ? 1 : 0, id));
@@ -404,12 +415,10 @@ async function patchClass(req, env, id) {
   const add = cleanNames(b.add);
   if (add.length) {
     if (all.filter((s) => s.active).length + add.length > MAX_STUDENTS) fail(400, 'too_many_students');
-    const next = all.reduce((x, s) => Math.max(x, s.no), 0) + 1;
-    stmts.push(...insertStudents(env, id, next, add, used));
+    stmts.push(...insertStudents(env, id, add, used));
   }
   if (stmts.length) await env.DB.batch(stmts);
-  const cc = await env.DB.prepare('SELECT * FROM classes WHERE id = ?').bind(id).first();
-  return json({ class: { id: c.id, name: cc.name, grade: cc.grade, self_join: !!cc.self_join }, students: await studentsOf(env, id, false) });
+  return classDetails(env, await ownClass(env, t, id));
 }
 
 async function deleteClass(req, env, id) {
@@ -555,8 +564,8 @@ async function studentReport(req, env) {
       typeof proof !== 'string' || !/^[0-9a-f]{32}$/.test(proof) ||
       !same(await studentReportProof(env, sid), proof)) fail(403, 'bad_report_link');
   if (typeof pin !== 'string' || !/^\d{4}$/.test(pin)) fail(403, 'bad_pin');
-  const student = await env.DB.prepare(`SELECT s.id, s.no, s.pin, s.class_id, c.name AS class_name
-    FROM students s JOIN classes c ON c.id = s.class_id WHERE s.id = ? AND s.active = 1`).bind(sid).first();
+  const student = await env.DB.prepare(`SELECT s.id, s.no, s.pin, s.class_id, k.name AS class_name, k.prefix AS student_code_prefix
+    FROM students s JOIN class_student_codes k ON k.class_id = s.class_id WHERE s.id = ? AND s.active = 1`).bind(sid).first();
   if (!student) fail(403, 'bad_report_link');
   // Reserve a guess atomically before checking the PIN, even across devices.
   const hour = Math.floor(Date.now() / (60 * MIN));
@@ -577,15 +586,14 @@ function releaseReportGuess(env, key) {
 }
 
 async function studentReportLookup(req, env) {
-  const { code, pin, assignment } = await readBody(req, 1024);
-  const match = typeof code === 'string' && /^(.{1,60})-(\d{1,10})$/.exec(code.trim());
+  const { code, pin } = await readBody(req, 1024);
+  const match = typeof code === 'string' && /^(.{1,130})-(\d{1,10})$/.exec(code.trim());
   if (!match || !Number(match[2]) || typeof pin !== 'string' || !/^\d{4}$/.test(pin)) fail(403, 'bad_student_credentials');
-  const className = clean(match[1], 60), no = Number(match[2]);
-  const assignmentCode = typeof assignment === 'string' ? assignment.trim().toUpperCase() : '';
-  if (!className || (assignmentCode && !/^[0-9A-Z]{6}$/.test(assignmentCode))) fail(403, 'bad_student_credentials');
+  const prefix = clean(match[1], 130), no = Number(match[2]);
+  if (!prefix) fail(403, 'bad_student_credentials');
 
   // Match SQLite NOCASE when counting guesses so alternate spellings share the same limit.
-  const folded = className.replace(/[a-z]/g, (letter) => letter.toUpperCase());
+  const folded = prefix.replace(/[a-z]/g, (letter) => letter.toUpperCase());
   const [network, target] = await Promise.all([
     hmac(env, 'report-ip:' + (req.headers.get('CF-Connecting-IP') || '')),
     hmac(env, 'report-code:' + studentCode(folded, no))
@@ -599,29 +607,19 @@ async function studentReportLookup(req, env) {
     fail(429, 'too_many');
   }
 
-  const scope = `FROM classes c JOIN students s ON s.class_id = c.id
-    WHERE c.name = ? COLLATE NOCASE AND s.no = ? AND s.active = 1`;
-  const stmt = assignmentCode
-    ? env.DB.prepare(`SELECT s.id, s.no, s.class_id, c.name AS class_name ${scope}
-      AND s.pin = ? AND c.id = (SELECT class_id FROM assignments WHERE id = ? AND purge_at >= ?) LIMIT 2`)
-      .bind(className, no, pin, assignmentCode, Date.now())
-    : env.DB.prepare(`WITH candidates AS (
-      SELECT s.id, s.no, s.class_id, s.pin, c.name AS class_name ${scope}
-    )
-    SELECT id, no, class_id, class_name, EXISTS (SELECT 1 FROM candidates LIMIT 1 OFFSET 1) AS ambiguous
-    FROM candidates WHERE pin = ? LIMIT 1`).bind(className, no, pin);
-  const { results } = await stmt.all();
-  if (!results.length) fail(403, 'bad_student_credentials');
+  const student = await env.DB.prepare(`SELECT s.id, s.no, s.class_id, k.name AS class_name, k.prefix AS student_code_prefix
+    FROM class_student_codes k JOIN students s ON s.class_id = k.class_id
+    WHERE k.prefix = ? AND s.no = ? AND s.active = 1 AND s.pin = ?`).bind(prefix, no, pin).first();
+  if (!student) fail(403, 'bad_student_credentials');
   await env.DB.batch([releaseReportGuess(env, networkKey), releaseReportGuess(env, targetKey)]);
-  if (results.length > 1 || results[0].ambiguous) fail(409, 'need_assignment_code');
-  return personalReport(env, results[0], 'bad_student_credentials');
+  return personalReport(env, student, 'bad_student_credentials');
 }
 
 async function personalReport(env, student, errorCode) {
   const report = reportPayload(await classReportData(env, student.class_id, student.id));
   if (!report.roster.length) fail(403, errorCode);
   return json({
-    student: { name: report.roster[0].name, code: studentCode(student.class_name, student.no) },
+    student: { name: report.roster[0].name, code: studentCode(student.student_code_prefix, student.no) },
     class_name: student.class_name,
     weeks: report.weeks.map((week) => {
       const row = week.students[0];
@@ -751,14 +749,14 @@ async function finalizeDue(env, a, items) {
 /* ------------------------------------------------------------------ student side */
 async function assignmentByCode(env, code, withItems) {
   if (!/^[0-9A-Z]{6}$/.test(code)) fail(404, 'no_assignment');
-  const a = await env.DB.prepare('SELECT ' + (withItems ? 'a.*' : 'a.id, a.class_id, a.teacher_id, a.title, a.lang, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.track_away, a.show_key, a.shuffle, a.n') + ', c.name AS class_name, c.self_join AS self_join, t.name AS teacher_name FROM assignments a JOIN classes c ON c.id = a.class_id JOIN teachers t ON t.id = a.teacher_id WHERE a.id = ?').bind(code).first();
+  const a = await env.DB.prepare('SELECT ' + (withItems ? 'a.*' : 'a.id, a.class_id, a.teacher_id, a.title, a.lang, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.track_away, a.show_key, a.shuffle, a.n') + ', c.name AS class_name, c.self_join AS self_join, t.name AS teacher_name, k.prefix AS student_code_prefix FROM assignments a JOIN classes c ON c.id = a.class_id JOIN teachers t ON t.id = a.teacher_id JOIN class_student_codes k ON k.class_id = a.class_id WHERE a.id = ?').bind(code).first();
   if (!a) fail(404, 'no_assignment');
   return a;
 }
 
 async function hwInfo(env, code) {
   const a = await assignmentByCode(env, code, true), items = JSON.parse(a.items);
-  const roster = (await studentsOf(env, a.class_id, false)).map((s) => ({ id: s.id, no: s.no, name: s.name, nick: nickOf(s.name), code: studentCode(a.class_name, s.no) }));
+  const roster = (await studentsOf(env, a.class_id, false)).map((s) => ({ id: s.id, no: s.no, name: s.name, nick: nickOf(s.name), code: studentCode(a.student_code_prefix, s.no) }));
   const parts = { mc: 0, tf: 0, sa: 0 }; items.forEach((it) => { parts[it.y]++; });
   return json({
     code: a.id, title: a.title, class_name: a.class_name, teacher: a.teacher_name, lang: a.lang, mode: a.mode,
@@ -780,9 +778,11 @@ async function hwJoin(req, env, code) {
   const all = await studentsOf(env, a.class_id, true), act = all.filter((s) => s.active);
   if (act.some((s) => normName(s.name) === normName(name))) fail(409, 'name_taken');
   if (act.length >= MAX_STUDENTS) fail(400, 'class_full');
-  const id = randId(12), pin = newPin(new Set(all.map((s) => s.pin))), no = all.reduce((x, s) => Math.max(x, s.no), 0) + 1;
-  await env.DB.prepare('INSERT INTO students (id, class_id, no, name, pin, self, joined_at) VALUES (?, ?, ?, ?, ?, 1, ?)').bind(id, a.class_id, no, name, pin, now).run();
-  return json({ sid: id, pin, no, name, code: studentCode(a.class_name, no), now });
+  const id = randId(12), pin = newPin(new Set(all.map((s) => s.pin)));
+  const { no } = await env.DB.prepare(`INSERT INTO students (id, class_id, no, name, pin, self, joined_at)
+    SELECT ?, ?, COALESCE(max(no), 0) + 1, ?, ?, 1, ? FROM students WHERE class_id = ? RETURNING no`)
+    .bind(id, a.class_id, name, pin, now, a.class_id).first();
+  return json({ sid: id, pin, no, name, code: studentCode(a.student_code_prefix, no), now });
 }
 
 async function attemptByToken(env, code, token) {

@@ -1176,7 +1176,6 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 .cr-student-pin p { margin: 0; }
 .cr-student-pin input { width: 8em; max-width: 100%; }
 .cr-student-pin input[name="studentCode"] { width: 100%; }
-.cr-student-pin label[hidden] { display: none; }
 .hw-focus .hw-results-link { display: none; }
 .cr-personal-week { min-width: 0; }
 .cr-personal-week .cr-report-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 14px; }

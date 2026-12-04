@@ -669,10 +669,8 @@
     shareHint: 'Học sinh vào mục Kết quả của em, rồi nhập mã học sinh và PIN 4 số đang dùng khi làm bài.',
     code: 'Mã học sinh', pin: 'PIN 4 số', open: 'Xem kết quả', lock: 'Đóng kết quả',
     hint: 'Nhập PIN 4 số em đang dùng khi làm bài trên Lemonmath.',
-    lookupHint: 'Nhập mã học sinh và PIN 4 số em đang dùng khi làm bài.',
-    credentials: 'Mã học sinh, PIN hoặc mã bài chưa đúng. Em kiểm tra rồi thử lại.',
-    assignment: 'Mã bài 6 ký tự',
-    duplicate: 'Mã học sinh này có ở nhiều lớp. Em nhập mã của một bài đã được giao trong lớp mình.',
+    lookupHint: 'Nhập mã học sinh hiện cạnh tên em trên trang Làm bài và PIN 4 số em vẫn dùng.',
+    credentials: 'Mã học sinh hoặc PIN chưa đúng. Em có thể xem mã hiện tại bên cạnh tên trên trang Làm bài.',
     badPin: 'PIN chưa đúng. Em kiểm tra lại mã giáo viên đã cấp.',
     badLink: 'Liên kết này không mở được. Em xin lại liên kết cá nhân từ giáo viên.',
     wait: 'Em đã thử nhiều lần. Hãy thử lại sau tối đa một giờ.',
@@ -684,10 +682,8 @@
     shareHint: 'Students open My class results and enter their student code and the same 4-digit PIN they use for assignments.',
     code: 'Student code', pin: '4-digit PIN', open: 'View results', lock: 'Close results',
     hint: 'Enter the same 4-digit PIN you use for assignments on Lemonmath.',
-    lookupHint: 'Enter your student code and the same 4-digit PIN you use for assignments.',
-    credentials: 'The student code, PIN or assignment code does not match. Check them and try again.',
-    assignment: '6-character assignment code',
-    duplicate: 'More than one class uses this student code. Enter the code of an assignment set for your class.',
+    lookupHint: 'Enter the student code shown next to your name on the homework page and the same 4-digit PIN.',
+    credentials: 'The student code or PIN does not match. You can find your current code next to your name on the homework page.',
     badPin: 'That PIN does not match. Check the PIN your teacher gave you.',
     badLink: 'This link cannot be opened. Ask your teacher for your personal link.',
     wait: 'Too many tries. Try again in up to one hour.',
@@ -696,7 +692,7 @@
     retention: 'The report shows the last four weeks. Each assignment is kept for 30 days after closing.'
   };
 
-  function studentCode(c, s) { return c.name + '-' + String(s.no).padStart(2, '0'); }
+  function studentCode(c, s) { return (c.student_code_prefix || c.name) + '-' + String(s.no).padStart(2, '0'); }
 
   function studentReportView(sid, proof) {
     var panel = el('section', 'tool cr-report cr-student-report');
@@ -708,9 +704,8 @@
     function unlock() {
       panel.innerHTML = (directReport ? '' : '<h2>' + SR.title + '</h2>') +
         '<form class="jn-form cr-student-pin"><p>' + (directReport ? SR.lookupHint : SR.hint) + '</p>' +
-        (directReport ? '<label>' + SR.code + '<input name="studentCode" type="text" placeholder="8A1-01" maxlength="71" required autocomplete="off" autocapitalize="characters" spellcheck="false"></label>' : '') +
+        (directReport ? '<label>' + SR.code + '<input name="studentCode" type="text" placeholder="8A1-01" maxlength="141" required autocomplete="off" autocapitalize="characters" spellcheck="false"></label>' : '') +
         '<label>' + SR.pin + '<input type="password" name="pin" inputmode="numeric" required maxlength="4" pattern="[0-9]{4}" autocomplete="off"></label>' +
-        (directReport ? '<label id="cr-report-assignment" hidden>' + SR.assignment + '<input name="assignment" maxlength="6" pattern="[A-Za-z0-9]{6}" disabled autocomplete="off" autocapitalize="characters" spellcheck="false"></label>' : '') +
         '<button class="btn" type="submit">' + SR.open + '</button><p class="tool-msg" role="status"></p></form>';
       var form = $('form', panel), button = $('button[type="submit"]', form), message = $('[role="status"]', form);
       form.addEventListener('submit', function (event) {
@@ -718,7 +713,7 @@
         busy(button, true);
         message.textContent = T.loading;
         var pin = form.elements.pin.value;
-        var payload = directReport ? { code: form.elements.studentCode.value, pin: pin, assignment: form.elements.assignment.value } : { sid: sid, proof: proof, pin: pin };
+        var payload = directReport ? { code: form.elements.studentCode.value, pin: pin } : { sid: sid, proof: proof, pin: pin };
         fetch(API + '/v1/student-report' + (directReport ? '/lookup' : ''), {
           method: 'POST', cache: 'no-store', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload)
@@ -727,27 +722,10 @@
         }).then(function (result) { if (panel.isConnected) show(result); }).catch(function (error) {
           if (!panel.isConnected) return;
           busy(button, false);
-          if (directReport && error && error.error === 'need_assignment_code') {
-            var assignment = form.elements.assignment;
-            $('#cr-report-assignment', form).hidden = false;
-            assignment.disabled = false;
-            assignment.required = true;
-            message.textContent = SR.duplicate;
-            assignment.focus();
-            return;
-          }
           var errors = { bad_pin: SR.badPin, bad_student_credentials: SR.credentials, bad_report_link: SR.badLink,
             too_many: directReport ? SR.lookupWait : SR.wait, server: T.errs.server };
           message.textContent = errors[error && error.error] || T.errs.offline;
         });
-      });
-      if (directReport) form.elements.studentCode.addEventListener('input', function () {
-        var assignment = form.elements.assignment;
-        assignment.value = '';
-        assignment.required = false;
-        assignment.disabled = true;
-        $('#cr-report-assignment', form).hidden = true;
-        message.textContent = '';
       });
     }
     function show(result) {
@@ -805,7 +783,7 @@
     };
     var patch = function (b, btn) {
       busy(btn, true);
-      api('PATCH', '/v1/classes/' + c.id, b).then(function (r) { c.self_join = r.class.self_join; draw(r.students); }).catch(function (e) { busy(btn, false); $('#cr-msg').textContent = errText(e); });
+      api('PATCH', '/v1/classes/' + c.id, b).then(function (r) { Object.assign(c, r.class); draw(r.students); }).catch(function (e) { busy(btn, false); $('#cr-msg').textContent = errText(e); });
     };
     body.onclick = function (e) {
       var b = e.target.closest ? e.target.closest('[data-do]') : null; if (!b) return;
