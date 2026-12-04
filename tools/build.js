@@ -608,7 +608,7 @@ function libraryPage(lang) {
     lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
     scripts: ['assets/library.js', PDF_PREVIEW_SCRIPT], styles: ['assets/library.css', ...PDF_PREVIEW_STYLES],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: L.nav, url: abs(d) }])]
-  }), isoDay(gitDate('data/library.json')));
+  }), maxDay(['data/library.json', 'data/library-web-papers.json'].map((file) => isoDay(gitDate(file)))));
 }
 
 function onlineWorksheetPage(lang, sheet) {

@@ -5,20 +5,21 @@ const { mascot } = require('./art.js');
 const { previewButton, renderPreviewPanel } = require('./library-pdf-preview.js');
 const { dropboxLibraryDir, dropboxExamDir } = require('./library-dropbox.js');
 const onlineWorksheets = require('../data/library-online.json');
-const documents = [...onlineWorksheets, ...require('../data/library.json')];
+const originalDocuments = [...onlineWorksheets, ...require('../data/library.json')];
 const webPapers = require('../data/library-web-papers.json').map((row) => ({ ...row, loai: 'de-thi' }));
-const pastPapers = [...webPapers, ...documents.filter((row) => row.loai === 'de-thi')];
+const documents = [...originalDocuments, ...webPapers];
+const pastPapers = [...webPapers, ...originalDocuments.filter((row) => row.loai === 'de-thi')];
 const pastPapersText = {
   en: {
-    lead: 'Find Vietnamese maths papers for grades 6–12, grade 10 entrance exams and high school graduation. Download a Lemonmath PDF or open a paper on the source website.',
-    search: 'Search by school, province or year', openSource: 'Open paper on TOANMATH.com',
+    lead: 'Find Vietnamese maths papers for grades 6–12, grade 10 entrance exams and high school graduation. Preview or download PDFs directly from Lemonmath.',
+    search: 'Search by school, province or year', pdfSource: 'PDF source',
     admissionGrade: 'Grade 10 entrance',
     count: (n) => `${n} exam ${n === 1 ? 'paper' : 'papers'}`,
     shown: (shown, total) => `${shown} of ${total} exam papers`
   },
   vi: {
-    lead: 'Tìm đề Toán lớp 6–12, đề vào lớp 10 và đề tốt nghiệp THPT. Tải PDF trên Lemonmath hoặc mở đề tại trang nguồn.',
-    search: 'Tìm theo trường, tỉnh hoặc năm', openSource: 'Mở đề trên TOANMATH.com',
+    lead: 'Tìm đề Toán lớp 6–12, đề vào lớp 10 và đề tốt nghiệp THPT. Xem nhanh hoặc tải PDF trực tiếp trên Lemonmath.',
+    search: 'Tìm theo trường, tỉnh hoặc năm', pdfSource: 'Nguồn bản PDF',
     admissionGrade: 'Tuyển sinh lớp 10',
     count: (n) => `${n} đề thi`,
     shown: (shown, total) => `${shown} trên ${total} đề thi`
@@ -94,13 +95,13 @@ const libraryText = {
   }
 };
 
-const documentsByCode = new Map(documents.map((row) => [row.ma, row]));
+const documentsByCode = new Map(originalDocuments.map((row) => [row.ma, row]));
 
-if (documentsByCode.size !== documents.length) throw new Error('data/library.json contains duplicate document codes');
+if (documentsByCode.size !== originalDocuments.length) throw new Error('data/library.json contains duplicate document codes');
 if (new Set(onlineWorksheets.map((row) => row.slug)).size !== onlineWorksheets.length) {
   throw new Error('data/library-online.json contains duplicate worksheet paths');
 }
-for (const row of documents) {
+for (const row of originalDocuments) {
   const validFile = row.slug
     ? (row.loai === 'phieu-on-tap' || row.loai === 'de-luyen' && Number.isInteger(row.phut) && row.phut > 0) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)
     : validPdf.test(row.tep_pdf) && (!row.tep_loi_giai || validPdf.test(row.tep_loi_giai));
@@ -117,14 +118,18 @@ for (const row of documents) {
 }
 
 const webUrls = new Set();
+const importedKeys = new Set();
 for (const row of webPapers) {
   if (!Number.isInteger(row.lop) || row.lop < 6 || row.lop > 12 ||
       !Object.hasOwn(libraryText.vi.periods, row.dot) || !row.tieu_de?.trim() ||
       !/^https:\/\/(?:thcs\.)?toanmath\.com\/\d{4}\/\d{2}\/[a-z0-9-]+\.html$/.test(row.url) ||
-      webUrls.has(row.url)) {
+      webUrls.has(row.url) || !row.storage || !validPdf.test(row.storage.key) ||
+      !/^[a-f0-9]{64}$/.test(row.storage.sha256) ||
+      !row.storage.key.endsWith('-' + row.storage.sha256.slice(0, 12) + '.pdf') || importedKeys.has(row.storage.key)) {
     throw new Error('Invalid or duplicate web paper in data/library-web-papers.json: ' + row.url);
   }
   webUrls.add(row.url);
+  importedKeys.add(row.storage.key);
 }
 
 function studyPeriod(row) {
@@ -198,12 +203,15 @@ function webPaperCard(row, lang, index) {
   const P = pastPapersText[lang];
   const titleId = 'web-paper-' + index;
   const grade = row.dot === 'vao-10' ? P.admissionGrade : T.gradeName(row.lop);
-  const url = esc(row.url);
-  return `<article class="card library-card" data-library-grade="${row.lop}" data-library-type="de-thi" data-library-period="${esc(row.dot)}" aria-labelledby="${titleId}">
+  const preview = 'library/' + row.storage.key;
+  const url = '/api/dropbox-preview/' + preview;
+  return `<article class="card library-card" data-library-grade="${row.lop}" data-library-type="de-thi" data-library-period="${esc(row.dot)}" aria-labelledby="${titleId}" data-dropbox-preview="${esc(preview)}">
     <p class="library-meta"><span>${esc(grade)}</span><span>${esc(T.types[row.loai])}</span></p>
-    <h2 id="${titleId}" lang="vi"><a href="${url}">${esc(row.tieu_de)}</a></h2>
+    <h2 id="${titleId}" lang="vi"><a href="${esc(url)}" data-preview-hover>${esc(row.tieu_de)}</a></h2>
+    <p class="library-source"><small>${esc(P.pdfSource)} · TOANMATH.com</small></p>
     <div class="library-actions">
-      <a class="btn" href="${url}" aria-describedby="${titleId}">${esc(P.openSource)}</a>
+      <a class="btn" href="${esc(url)}" download="${esc(row.storage.key.split('/').at(-1))}" data-preview-download aria-describedby="${titleId}">${esc(T.pdf)}</a>
+      ${previewButton(lang)}
     </div>
   </article>`;
 }
@@ -232,7 +240,7 @@ function renderLibraryResults(lang, rows, count, searchLabel) {
   <p class="library-empty" data-library-empty hidden>${esc(T.empty)}</p>
   <div class="cards library-grid" id="library-results">
     ${rows.map((row, i) => row.url ? webPaperCard(row, lang, i) : libraryCard(row, lang, periods[i])).join('\n')}
-  </div>${rows.some((row) => row.tep_pdf) ? renderPreviewPanel(lang) : ''}`;
+  </div>${rows.some((row) => row.tep_pdf || row.storage) ? renderPreviewPanel(lang) : ''}`;
 }
 
 function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle) {

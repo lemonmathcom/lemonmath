@@ -1,6 +1,7 @@
 import archive from '../data/library-dropbox.json' with { type: 'json' };
 import downloads from '../data/library-dropbox-downloads.json' with { type: 'json' };
 import library from '../data/library.json' with { type: 'json' };
+import webPapers from '../data/library-web-papers.json' with { type: 'json' };
 
 const prefix = '/api/dropbox-preview/';
 const archiveRoot = 'tai-lieu/kho-dropbox/';
@@ -22,6 +23,10 @@ for (const row of library) {
       files.set('library/' + key, { key, origin: libraryOrigin });
     }
   }
+}
+
+for (const { storage } of webPapers) {
+  files.set('library/' + storage.key, { key: storage.key, size: storage.bytes, origin: libraryOrigin });
 }
 
 export async function serveDropboxPreview(request, archiveBucket, libraryBucket) {
