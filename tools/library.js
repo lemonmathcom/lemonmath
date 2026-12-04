@@ -1,7 +1,7 @@
 'use strict';
 
 const { esc } = require('./render.js');
-const { mascot } = require('./art.js');
+const { mascot, icon } = require('./art.js');
 const { previewButton, renderPreviewPanel } = require('./library-pdf-preview.js');
 const onlineWorksheets = require('../data/library-online.json');
 const originalDocuments = [...onlineWorksheets, ...require('../data/library.json')];
@@ -59,7 +59,7 @@ const libraryText = {
       mixed: (topic, minutes) => `Check your understanding of “${topic}” in ${minutes} minutes.`
     },
     count: (shown, total) => `${shown} of ${total} resources`,
-    empty: 'No resources match these filters.', pdf: 'Download PDF', online: 'Open worksheet', onlineExam: 'Open practice exam', solutions: 'Answers and solutions',
+    empty: 'No resources match these filters.', pdf: 'Download PDF', onlineExam: 'Open practice exam', solutions: 'Answers and solutions',
     practiceSolutions: 'Solutions for the related worksheet',
     types: { 'de-thi': 'Exam papers', 'de-cuong': 'Revision guides', 'phieu-on-tap': 'Worksheets', 'de-luyen': 'Practice tests' }
   },
@@ -88,7 +88,7 @@ const libraryText = {
       mixed: (topic, minutes) => `Tự kiểm tra kiến thức về “${topic}” trong ${minutes} phút.`
     },
     count: (shown, total) => `${shown} trên ${total} tài liệu`,
-    empty: 'Không có tài liệu phù hợp với bộ lọc.', pdf: 'Tải PDF', online: 'Mở phiếu', onlineExam: 'Mở đề luyện', solutions: 'Xem đáp án và lời giải',
+    empty: 'Không có tài liệu phù hợp với bộ lọc.', pdf: 'Tải PDF', onlineExam: 'Mở đề luyện', solutions: 'Xem đáp án và lời giải',
     practiceSolutions: 'Xem lời giải phiếu ôn tập',
     types: { 'de-thi': 'Đề thi', 'de-cuong': 'Đề cương', 'phieu-on-tap': 'Phiếu ôn tập', 'de-luyen': 'Đề luyện' }
   }
@@ -170,10 +170,12 @@ function libraryCard(row, lang, period) {
   // A revised PDF keeps its object key and gets a fresh CDN cache key for the download.
   const pdfQuery = '?download=1' + (row.phien_ban_pdf ? '&v=' + row.phien_ban_pdf : '');
   const primaryPreview = row.tep_pdf ? ` data-dropbox-preview="library/${esc(row.tep_pdf)}"` : '';
-  const primary = row.slug
-    ? `<a class="btn" href="${lookup}" aria-describedby="${titleId}">${esc(row.loai === 'de-luyen' ? T.onlineExam : T.online)}</a>`
-    : `<a class="btn" href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + pdfQuery)}" download aria-describedby="${titleId}" data-preview-download>${esc(T.pdf)}</a>
-       ${previewButton(lang)}`;
+  const primary = !row.slug
+    ? `<a class="btn" href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + pdfQuery)}" download aria-describedby="${titleId}" data-preview-download>${esc(T.pdf)}</a>
+       ${previewButton(lang)}`
+    : row.loai === 'de-luyen'
+      ? `<a class="btn" href="${lookup}" aria-describedby="${titleId}">${esc(T.onlineExam)}</a>`
+      : '';
   const solutionsLink = `<a class="btn btn-ghost" href="${solutions}" aria-describedby="${titleId}">${esc(related ? T.practiceSolutions : T.solutions)}</a>`;
   const solutionsAction = row.tep_loi_giai ? `
     <span class="library-pdf-actions" data-dropbox-preview="library/${esc(row.tep_loi_giai)}"
@@ -182,13 +184,20 @@ function libraryCard(row, lang, period) {
       ${solutionsLink} ${previewButton(lang, true)}
     </span>` : solutionsLink;
   const [time, purpose] = studyUse(row, T, period);
+  const typeBadge = row.loai === 'phieu-on-tap' ? '' : `<span>${esc(T.types[row.loai])}</span>`;
 
   return `<article class="card library-card" data-library-grade="${esc(row.lop)}" data-library-type="${esc(row.loai)}" data-library-period="${esc(period)}" aria-labelledby="${titleId}"${primaryPreview}>
-    <p class="library-meta"><span>${esc(T.gradeName(row.lop))}</span><span>${esc(T.types[row.loai])}</span></p>
+    <p class="library-meta"><span>${esc(T.gradeName(row.lop))}</span>${typeBadge}</p>
     <h2 id="${titleId}" lang="vi"><a href="${lookup}"${row.tep_pdf ? ' data-preview-hover' : ''}>${esc(row.tieu_de)}</a></h2>
     <dl class="library-study">
-      <div><dt>${esc(T.period)}</dt><dd>${esc(time)}</dd></div>
-      <div><dt>${esc(T.purpose)}</dt><dd>${esc(purpose)}</dd></div>
+      <div>
+        <dt>${icon('clock', 16)}<span class="library-study-label">${esc(T.period)}</span></dt>
+        <dd>${esc(time)}</dd>
+      </div>
+      <div>
+        <dt>${icon('target', 16)}<span class="library-study-label">${esc(T.purpose)}</span></dt>
+        <dd>${esc(purpose)}</dd>
+      </div>
     </dl>
     <div class="library-actions">
       ${primary}
