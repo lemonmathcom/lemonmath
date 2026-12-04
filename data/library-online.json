@@ -26465,5 +26465,321 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tncdgh",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-canh-dieu-giai-he-hai-phuong-trinh",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Giải hệ hai phương trình bậc nhất hai ẩn",
+    "sourcePath": "Lớp 09/SBT TOÁN Lớp 9 - Cánh Diều - TẬP 1.pdf",
+    "nguon": "Đỗ Đức Thái, Bài tập Toán 9 Cánh Diều tập 1, trang PDF 19–20 và 25–27. Đã đối chiếu lời giải với bản in. Một số bài được chuyển dạng.",
+    "questions": [
+      {
+        "sourceNumber": "17a",
+        "type": "mc",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ bằng thế và cộng đại số",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Nghiệm của hệ $10x-3y=-0{,}5$ và $x+2y=0{,}41$ là cặp nào?",
+        "answer": "B",
+        "solution": "Từ phương trình thứ hai suy ra $x=0{,}41-2y$. Thế vào phương trình thứ nhất được $23y=4{,}6$, nên $y=0{,}2$ và $x=0{,}01$.",
+        "options": [
+          "$(0{,}1;0{,}2)$",
+          "$(0{,}01;0{,}2)$",
+          "$(0{,}2;0{,}01)$",
+          "$(0{,}01;0{,}02)$"
+        ]
+      },
+      {
+        "sourceNumber": "17bc",
+        "type": "tf",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ bằng thế và cộng đại số",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét hệ I gồm $x-y/2=1/2$, $x/3-2y=-5/3$ và hệ II gồm $5x-0{,}7y=1$, $-10x+1{,}4y=-2$.",
+        "answer": "TFTT",
+        "solution": "Với hệ I, nhân phương trình thứ hai với $3$ rồi trừ phương trình đầu, được $-11y/2=-11/2$. Vì vậy $y=1$ và $x=1$. Trong hệ II, phương trình thứ hai là phương trình đầu nhân với $-2$, nên hệ có vô số nghiệm.",
+        "options": [
+          "$(1;1)$ là nghiệm của hệ I.",
+          "Hệ I có vô số nghiệm.",
+          "Hai phương trình của hệ II tương đương.",
+          "Hệ II có vô số nghiệm."
+        ]
+      },
+      {
+        "sourceNumber": "18",
+        "type": "tf",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ bằng thế và cộng đại số",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét ba hệ gồm các phương trình sau. Hệ I gồm $2x-5y=-11$ và $-3x+7y=15$. Hệ II gồm $0{,}3x-2y=-0{,}7$ và $2x-0{,}2y=1{,}9$. Hệ III gồm $-5x+7y=3$ và $7x-9{,}8y=-4$.",
+        "answer": "TTFT",
+        "solution": "Hệ I cho $-y=-3$ khi nhân phương trình đầu với $3$, phương trình sau với $2$ rồi cộng. Hệ II nhân cả hai phương trình với $10$, được $3x-20y=-7$ và $20x-2y=19$. Khử $y$ cho $197x=197$. Hệ III có vế trái của phương trình sau bằng $-1{,}4$ lần vế trái phương trình đầu, nhưng $-4\\ne-1{,}4\\cdot3$.",
+        "options": [
+          "Hệ I có nghiệm duy nhất $(2;3)$.",
+          "Hệ II có nghiệm duy nhất $(1;0{,}5)$.",
+          "Hệ III có vô số nghiệm.",
+          "Hệ III vô nghiệm."
+        ]
+      },
+      {
+        "sourceNumber": "19",
+        "type": "sa",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Bốn lần số thứ nhất cộng ba lần số thứ hai bằng $6120$. Ba lần số thứ nhất trừ hai lần số thứ hai bằng $1615$. Tìm số thứ nhất.",
+        "answer": "1005",
+        "solution": "Gọi hai số là $x,y$. Nhân phương trình đầu với $2$ và phương trình sau với $3$ rồi cộng, được $17x=17085$. Do đó $x=1005$ và thế lại có $y=700$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "20",
+        "type": "tl",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Mỗi tấn xi măng loại I và II lần lượt thải $0{,}5$ kg và $0{,}8$ kg khí $CO_2$, đồng thời thải $0{,}3$ kg và $0{,}45$ kg khí $SO_3$. Trong một ngày tổng lượng hai khí lần lượt là $1700$ kg và $975$ kg. Tính khối lượng xi măng từng loại đã sản xuất.",
+        "answer": "$1000$ tấn loại I và $1500$ tấn loại II.",
+        "solution": "Gọi sản lượng là $x,y$ tấn. Lập hệ $0{,}5x+0{,}8y=1700$ và $0{,}3x+0{,}45y=975$. Nhân phương trình đầu với $3$ và phương trình sau với $5$ rồi trừ, được $0{,}15y=225$. Suy ra $y=1500$ và $x=1000$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "21",
+        "type": "sa",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một người chia $500$ triệu đồng vào hai khoản có lãi suất lần lượt $7\\%$ và $6\\%$ trong một năm. Tổng lãi cuối năm bằng $32$ triệu đồng. Hỏi khoản lãi suất $7\\%$ có vốn bao nhiêu triệu đồng?",
+        "answer": "200",
+        "solution": "Nếu toàn bộ vốn hưởng $6\\%$, số lãi là $30$ triệu. Phần vốn hưởng $7\\%$ tạo thêm $2$ triệu nhờ chênh lệch $1\\%$. Vậy phần vốn này là $2/0{,}01=200$ triệu.",
+        "options": []
+      },
+      {
+        "sourceNumber": "22",
+        "type": "tl",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với vận tốc $40$ km/h, ô tô đến muộn $90$ phút so với kế hoạch. Với vận tốc $60$ km/h, ô tô đến sớm $30$ phút. Tính quãng đường và thời gian dự kiến.",
+        "answer": "$240$ km và $4{,}5$ giờ.",
+        "solution": "Gọi quãng đường là $s$ và thời gian dự kiến là $t$. Ta có $s/40=t+1{,}5$ và $s/60=t-0{,}5$. Lấy phương trình đầu trừ phương trình sau, được $s/120=2$, nên $s=240$ và $t=4{,}5$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "23",
+        "type": "tl",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Bức tường hình thang vuông có hai đáy $7$ m, $11$ m và chiều cao $y$ m. Cửa sổ hình chữ nhật rộng $4$ m, cao $x$ m. Phần tường không tính cửa sổ có diện tích $69$ m². Biết $2x=y-3$, tìm $x,y$.\n\n![Tường hình thang vuông, các đáy 7 m và 11 m, cửa sổ rộng 4 m](/assets/img/dropbox/tn9-sbtcd-cuasothang.png)",
+        "answer": "$x=3$ m, $y=9$ m.",
+        "solution": "Diện tích hình thang bằng $9y$ và diện tích cửa bằng $4x$. Ta có $9y-4x=69$ và $y=2x+3$. Thế vào phương trình diện tích cho $14x=42$, suy ra $x=3$, $y=9$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "24",
+        "type": "sa",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Điền hai hệ số nguyên dương $x,y$ trong sơ đồ $x\\mathrm{FeO}+\\mathrm{O}_2\\longrightarrow y\\mathrm{Fe}_2\\mathrm{O}_3$ sao cho số nguyên tử mỗi nguyên tố bằng nhau ở hai vế. Tìm $x+y$.",
+        "answer": "6",
+        "solution": "Cân bằng sắt cho $x=2y$, còn cân bằng oxy cho $x+2=3y$. Thế vào được $y=2$ và $x=4$, nên tổng bằng $6$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "25",
+        "type": "tl",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai đội cùng làm thì hoàn thành một công việc trong $2$ ngày. Nếu đội thứ nhất làm riêng $4$ ngày rồi đội thứ hai làm riêng $1$ ngày thì cũng xong. Hỏi mỗi đội làm riêng cần bao nhiêu ngày?",
+        "answer": "Đội thứ nhất cần $6$ ngày, đội thứ hai cần $3$ ngày.",
+        "solution": "Gọi $a,b$ là phần việc mỗi đội làm trong một ngày. Ta có $a+b=1/2$ và $4a+b=1$. Trừ hai phương trình suy ra $a=1/6$, $b=1/3$. Lấy nghịch đảo cho thời gian tương ứng.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "tncdcc",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-canh-dieu-on-tap-chuong-phuong-trinh",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập chương Phương trình và hệ phương trình",
+    "sourcePath": "Lớp 09/SBT TOÁN Lớp 9 - Cánh Diều - TẬP 1.pdf",
+    "nguon": "Đỗ Đức Thái, Bài tập Toán 9 Cánh Diều tập 1, trang PDF 20–22 và 27–28. Đã đối chiếu lời giải với bản in. Một số bài được chuyển dạng.",
+    "questions": [
+      {
+        "sourceNumber": "27",
+        "type": "sa",
+        "lesson": "g9/simultaneous-equations-intro",
+        "skill": "Kiểm tra nghiệm của phương trình hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong các cặp $(-1;0)$, $(2;-2)$, $(6;-1)$, $(4;-3)$ và $(0;-3/5)$, có bao nhiêu cặp là nghiệm của $3x+5y=-3$?",
+        "answer": "3",
+        "solution": "Thay tọa độ năm cặp vào vế trái lần lượt được $-3,-4,13,-3,-3$. Có đúng ba cặp cho kết quả $-3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "28",
+        "type": "tl",
+        "lesson": "g9/equations-reducible-to-linear",
+        "skill": "Giải phương trình quy về phương trình bậc nhất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải hai phương trình sau trên tập số thực. a) $\\dfrac{x+1}{x-1}-\\dfrac{x-1}{x+1}=\\dfrac{16}{x^2-1}$. b) $\\dfrac{2}{x^2-4}-\\dfrac{x-1}{x(x-2)}+\\dfrac{x-4}{x(x+2)}=0$.",
+        "answer": "a) $x=4$. b) Vô nghiệm.",
+        "solution": "Ở a), điều kiện $x\\ne\\pm1$. Nhân với $x^2-1$ thì được $(x+1)^2-(x-1)^2=16$, tức $4x=16$, nên $x=4$ thỏa điều kiện. Ở b), điều kiện $x\\ne0,\\pm2$. Nhân với $x(x-2)(x+2)$ được $2x-(x-1)(x+2)+(x-4)(x-2)=0$, tức $10-5x=0$. Giá trị $2$ bị loại.",
+        "options": []
+      },
+      {
+        "sourceNumber": "29",
+        "type": "tf",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ bằng thế và cộng đại số",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét hệ I gồm $x-3y=-2$, $7x+2y=9$ và hệ II gồm $3x-y/2=-1$, $x/4-y/3=-2/3$.",
+        "answer": "TFTT",
+        "solution": "Từ hệ I, thế $x=3y-2$ vào phương trình thứ hai được $23y=23$, nên $(x;y)=(1;1)$. Hệ II nhân hai phương trình lần lượt với $2$ và $12$ cho $6x-y=-2$, $3x-4y=-8$. Thay $y=6x+2$ vào phương trình sau được $x=0,y=2$.",
+        "options": [
+          "$(1;1)$ là nghiệm của hệ I.",
+          "$(1;-1)$ là nghiệm của hệ I.",
+          "$(0;2)$ là nghiệm của hệ II.",
+          "Hệ II có nghiệm duy nhất."
+        ]
+      },
+      {
+        "sourceNumber": "30",
+        "type": "mc",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ bằng thế và cộng đại số",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Xét hệ gồm $5x+2y=2$ và $-15x-6y=k$. Phải thay vế phải $-4$ của phương trình thứ hai bằng giá trị nào để hệ có vô số nghiệm?",
+        "answer": "A",
+        "solution": "Nhân phương trình đầu với $-3$ được $-15x-6y=-6$. Hệ có vô số nghiệm khi hai phương trình tương đương, do đó $k=-6$.",
+        "options": [
+          "$-6$",
+          "$-4$",
+          "$2$",
+          "$6$"
+        ]
+      },
+      {
+        "sourceNumber": "31",
+        "type": "sa",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai khu công nghiệp có tổng cộng $2200$ công nhân. Sau khi chuyển $100$ công nhân từ khu A sang khu B, hai phần ba số công nhân khu A bằng bốn phần năm số công nhân khu B. Hỏi ban đầu khu A có bao nhiêu công nhân?",
+        "answer": "1300",
+        "solution": "Sau khi chuyển, số người ở A và B có tỉ lệ $6:5$. Tổng vẫn là $2200$, nên A còn $2200\\cdot6/11=1200$ người. Trước khi chuyển, A có $1300$ người.",
+        "options": []
+      },
+      {
+        "sourceNumber": "32",
+        "type": "tl",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một công ty giảm giá hai gói du lịch Hà Nội–Đà Lạt và Hà Nội–Huế. Đợt một, hai mức giảm lần lượt là $15\\%$ và $10\\%$, mua ba gói Đà Lạt và hai gói Huế hết $15$ triệu đồng. Đợt hai, hai mức giảm lần lượt là $20\\%$ và $15\\%$, mua hai gói Đà Lạt và ba gói Huế hết $14{,}81$ triệu đồng. Tìm giá niêm yết mỗi gói.",
+        "answer": "Đà Lạt $3{,}2$ triệu đồng, Huế $3{,}8$ triệu đồng.",
+        "solution": "Gọi giá niêm yết là $x,y$ triệu đồng. Hai đợt cho $2{,}55x+1{,}8y=15$ và $1{,}6x+2{,}55y=14{,}81$. Nhân cả hai phương trình với $100$, rồi khử $x$, thu được $36225y=137655$. Vậy $y=3{,}8$, thế lại được $x=3{,}2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "33",
+        "type": "sa",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một tam giác có chiều cao bằng $3/4$ cạnh đáy. Nếu tăng chiều cao $3$ dm và giảm cạnh đáy $3$ dm thì diện tích tăng $6$ dm². Tính độ dài cạnh đáy ban đầu theo đềximét.",
+        "answer": "28",
+        "solution": "Đặt chiều cao là $h$, đáy là $b$. Ta có $h=3b/4$ và $(h+3)(b-3)-hb=12$. Khai triển cho $b-h=7$, nên $b/4=7$ và $b=28$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "34",
+        "type": "tl",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai vòi cùng chảy vào một bể rỗng thì đầy sau $4$ giờ $48$ phút. Nếu vòi thứ nhất chảy $4$ giờ và vòi thứ hai chảy $3$ giờ thì được $3/4$ bể. Hỏi mỗi vòi chảy riêng bao lâu thì đầy bể?",
+        "answer": "Vòi thứ nhất $8$ giờ, vòi thứ hai $12$ giờ.",
+        "solution": "Gọi $a,b$ là phần bể mỗi vòi làm đầy trong một giờ. Vì $4$ giờ $48$ phút bằng $24/5$ giờ, ta có $a+b=5/24$. Điều kiện thứ hai cho $4a+3b=3/4$. Lấy phương trình sau trừ ba lần phương trình đầu, được $a=1/8$, rồi $b=1/12$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "35",
+        "type": "sa",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai xe máy xuất phát cùng lúc từ hai đầu một quãng đường, chạy về phía nhau và gặp nhau sau $2$ giờ. Vận tốc xe thứ hai bằng $4/5$ vận tốc xe thứ nhất. Xe thứ hai đi hết cả quãng đường trong bao nhiêu giờ?",
+        "answer": "4,5",
+        "solution": "Gọi vận tốc xe thứ nhất là $v$. Độ dài quãng đường bằng $2(v+4v/5)=18v/5$. Chia cho vận tốc xe thứ hai $4v/5$ được $9/2$ giờ.",
+        "options": []
+      },
+      {
+        "sourceNumber": "36",
+        "type": "tl",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai hình chóp tứ giác đều có cùng chiều cao $30$ cm. Cạnh đáy hình lớn dài hơn cạnh đáy hình nhỏ $2$ cm. Hiệu thể tích là $240$ cm³. Tính cạnh đáy mỗi hình.\n\n![Hai hình chóp tứ giác đều, mỗi hình có đường cao từ đỉnh tới tâm đáy](/assets/img/dropbox/tn9-sbtcd-haichop.png)",
+        "answer": "Cạnh đáy hình nhỏ $5$ cm, hình lớn $7$ cm.",
+        "solution": "Gọi hai cạnh đáy là $a,b$ với $a<b$. Hiệu thể tích bằng $30(b^2-a^2)/3=240$, nên $(b-a)(b+a)=24$. Vì $b-a=2$, ta có $b+a=12$. Giải ra $a=5,b=7$.",
+        "options": []
+      }
+    ]
   }
 ]
