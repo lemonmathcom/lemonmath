@@ -4195,6 +4195,185 @@
       "chapters": []
     },
     {
+      "id": "danh-gia-nang-luc",
+      "group": "vn",
+      "icon": "star",
+      "vi": "Đánh giá năng lực và tư duy",
+      "en": "Vietnam university admissions assessments",
+      "facts": {
+        "vi": "HSA · V-ACT · TSA · SPT · H-SCA · V-SAT · SP2E · Bài thi Bộ Công an",
+        "en": "HSA · V-ACT · TSA · SPT · H-SCA · V-SAT · SP2E · Ministry of Public Security"
+      },
+      "summary": {
+        "vi": "So sánh cấu trúc đề, tra nguồn chính thức và luyện Toán theo từng kỳ thi.",
+        "en": "Compare test formats, find official sources and practise maths for each assessment."
+      },
+      "chapters": [
+        {
+          "id": "dgnl-tong-quan-bat-dau",
+          "icon": "star",
+          "vi": "So sánh các kỳ thi",
+          "en": "Compare the assessments",
+          "summary": {
+            "vi": "Bảng so sánh, cách chọn kỳ thi và lộ trình ôn Toán trong bốn tuần.",
+            "en": "A comparison table, help choosing an assessment and a four-week maths plan."
+          },
+          "lessons": [
+            {
+              "id": "dgnl-tong-quan",
+              "vi": "So sánh các kỳ thi đánh giá năng lực ở Việt Nam",
+              "en": "Compare Vietnam’s university admissions assessments",
+              "minutes": 20
+            }
+          ]
+        },
+        {
+          "id": "hsa-toan",
+          "icon": "star",
+          "vi": "HSA · ĐHQG Hà Nội",
+          "en": "HSA · VNU Hanoi",
+          "summary": {
+            "vi": "Cấu trúc HSA, cách ôn 50 câu Toán và xử lý số liệu, bài tập có lời giải và đề tham khảo từ ĐHQG Hà Nội.",
+            "en": "The HSA format, preparation for its 50 maths and data questions, worked exercises and official VNU Hanoi materials."
+          },
+          "lessons": [
+            {
+              "id": "hsa-huong-dan",
+              "vi": "Ôn thi HSA: Toán học và xử lý số liệu",
+              "en": "HSA preparation: maths and data analysis",
+              "minutes": 24
+            }
+          ]
+        },
+        {
+          "id": "v-act-toan",
+          "icon": "star",
+          "vi": "V-ACT · ĐHQG TP.HCM",
+          "en": "V-ACT · VNU-HCM",
+          "summary": {
+            "vi": "Cấu trúc V-ACT của ĐHQG TP.HCM, lịch dự kiến 2027, đề mẫu và bài tập Toán, logic, đọc số liệu có lời giải.",
+            "en": "The V-ACT format and provisional 2027 calendar, with the official sample and worked maths, logic and data questions."
+          },
+          "lessons": [
+            {
+              "id": "v-act-huong-dan",
+              "vi": "Ôn thi V-ACT: Toán học và tư duy khoa học",
+              "en": "V-ACT preparation: maths and scientific reasoning",
+              "minutes": 25
+            }
+          ]
+        },
+        {
+          "id": "tsa-toan",
+          "icon": "star",
+          "vi": "TSA · ĐH Bách khoa Hà Nội",
+          "en": "TSA · Hanoi University of Science and Technology",
+          "summary": {
+            "vi": "Ba phần thi TSA, kế hoạch 2027 và bài Toán luyện mô hình hóa, đọc tốc độ thay đổi và giải quyết vấn đề.",
+            "en": "TSA's three sections, the 2027 plan and worked tasks in modelling, rates of change and problem-solving."
+          },
+          "lessons": [
+            {
+              "id": "tsa-huong-dan",
+              "vi": "Ôn thi TSA: Tư duy Toán học",
+              "en": "TSA preparation: mathematical thinking",
+              "minutes": 25
+            }
+          ]
+        },
+        {
+          "id": "spt-toan",
+          "icon": "star",
+          "vi": "SPT · ĐH Sư phạm Hà Nội",
+          "en": "SPT · Hanoi National University of Education",
+          "summary": {
+            "vi": "Cách thi Toán SPT 2027, phần trắc nghiệm trên máy, phần tự luận trên giấy và bài luyện có lời giải.",
+            "en": "How SPT maths works in 2027, with on-screen objective questions, handwritten solutions and worked practice."
+          },
+          "lessons": [
+            {
+              "id": "spt-huong-dan",
+              "vi": "Ôn thi SPT 2027 môn Toán",
+              "en": "SPT 2027 maths preparation",
+              "minutes": 24
+            }
+          ]
+        },
+        {
+          "id": "h-sca-toan",
+          "icon": "star",
+          "vi": "H-SCA · ĐH Sư phạm TP.HCM",
+          "en": "H-SCA · Ho Chi Minh City University of Education",
+          "summary": {
+            "vi": "Dạng thức Toán H-SCA, cách luyện câu đơn, câu dùng chung dữ liệu và câu điền đáp số, kèm bài tập có lời giải.",
+            "en": "The H-SCA maths format, with worked practice on standalone questions, shared data and numerical entry."
+          },
+          "lessons": [
+            {
+              "id": "h-sca-huong-dan",
+              "vi": "Ôn thi H-SCA môn Toán",
+              "en": "H-SCA maths preparation",
+              "minutes": 24
+            }
+          ]
+        },
+        {
+          "id": "v-sat-toan",
+          "icon": "star",
+          "vi": "V-SAT · Đánh giá đầu vào đại học",
+          "en": "V-SAT · University entrance assessment",
+          "summary": {
+            "vi": "Cách chọn môn thi V-SAT, định dạng Toán 90 phút, cẩm nang, đề minh họa và bài luyện từng kiểu câu.",
+            "en": "Choosing subjects for V-SAT, the 90-minute maths format, official samples and practice by question type."
+          },
+          "lessons": [
+            {
+              "id": "v-sat-huong-dan",
+              "vi": "Ôn thi V-SAT môn Toán",
+              "en": "V-SAT maths preparation",
+              "minutes": 24
+            }
+          ]
+        },
+        {
+          "id": "sp2e-toan",
+          "icon": "star",
+          "vi": "SP2E · ĐH Sư phạm Hà Nội 2",
+          "en": "SP2E · Hanoi Pedagogical University 2",
+          "summary": {
+            "vi": "Cách thi Toán SP2E của Trường ĐH Sư phạm Hà Nội 2, các chủ đề Toán lớp 12 và bài luyện có lời giải.",
+            "en": "The SP2E maths format from Hanoi Pedagogical University 2, grade 12 topics and worked practice questions."
+          },
+          "lessons": [
+            {
+              "id": "sp2e-huong-dan",
+              "vi": "Ôn thi SP2E môn Toán",
+              "en": "SP2E maths preparation",
+              "minutes": 23
+            }
+          ]
+        },
+        {
+          "id": "bai-thi-bo-cong-an-toan",
+          "icon": "star",
+          "vi": "Bài thi đánh giá của Bộ Công an",
+          "en": "Ministry of Public Security assessment",
+          "summary": {
+            "vi": "Cấu trúc các mã CA1–CA4 theo thông báo 2026, cách ôn phần Toán bắt buộc và bài luyện có lời giải.",
+            "en": "The CA1–CA4 paper formats in the 2026 notice, with preparation and worked problems for the compulsory maths section."
+          },
+          "lessons": [
+            {
+              "id": "bai-thi-bo-cong-an-huong-dan",
+              "vi": "Ôn phần Toán bài thi đánh giá của Bộ Công an",
+              "en": "Maths for the Ministry of Public Security assessment",
+              "minutes": 23
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sat",
       "group": "intl",
       "icon": "percent",

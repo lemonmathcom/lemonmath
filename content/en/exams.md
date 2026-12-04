@@ -1,11 +1,11 @@
 ---
 title: Maths exam prep: from Vietnam's national exams to SAT, AP and IB
-description: Free maths exam preparation for SAT, ACT, AP, IB, IGCSE and Vietnam's grade 10 entrance and graduation exams: theory, examples, practice and papers.
+description: Free maths preparation for Vietnam’s university admissions, grade 10 entrance and graduation exams, plus SAT, ACT, AP, IB and IGCSE.
 ---
 
 ## How is each exam covered?
 
-Each exam roadmap covers the format, key topics and practice papers.
+Choose an exam to see its format and the available revision material. The [Vietnamese university admissions guides](lesson:dgnl-tong-quan) compare eight assessments and link to official samples.
 
 1. **Know the exam.** The opening lesson explains the format, the scoring, where a calculator is allowed and a week-by-week revision plan.
 2. **Revise by topic.** Each topic has a short theory summary, worked examples written in that exam's question style, similar exercises (follow the model) and application exercises (new situations and real-life problems).
