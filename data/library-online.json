@@ -21051,5 +21051,188 @@
         ]
       }
     ]
+  },
+  {
+    "ma": "tnhdgb",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-he-so-goc-va-tinh-don-dieu",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Hệ số góc và tính đơn điệu của hàm bậc nhất",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 48–50. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hàm nào dưới đây là hàm số bậc nhất?",
+        "answer": "C",
+        "solution": "Lựa chọn C rút gọn thành $y=\\sqrt3\\,x-\\sqrt3$, có hệ số của $x$ khác $0$. A và D chứa hạng bậc hai, còn B có phân thức chứa $x$ ở mẫu.",
+        "options": [
+          "$y=-3x^2+1$",
+          "$y=x-1/(x+1)$",
+          "$y=\\sqrt3(x-4)+3\\sqrt3$",
+          "$y=x(x-2)+5$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để $y=(m-3)x+4$ đồng biến trên $\\mathbb R$.",
+        "answer": "$m>3$.",
+        "solution": "Với $x_2>x_1$, hiệu hai giá trị bằng $(m-3)(x_2-x_1)$. Hiệu dương với mọi cặp như vậy khi và chỉ khi $m-3>0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $m$ để $y=(1/2-3m)x+10$ nghịch biến trên $\\mathbb R$.",
+        "answer": "$m>1/6$.",
+        "solution": "Hệ số góc phải âm, nên $1/2-3m<0$. Giải được $m>1/6$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "sa",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đồ thị $y=ax+1/3$ đi qua $(1;3/4)$. Tìm $a$.",
+        "answer": "5/12",
+        "solution": "Thế tọa độ điểm cho $a=3/4-1/3=5/12$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Điểm nào nằm trên đường thẳng $y=-3x+2$?",
+        "answer": "C",
+        "solution": "Tại các hoành độ $-2,3,-1/3$ ta lần lượt được $8,-7,3$. Chỉ $(-1/3;3)$ khớp.",
+        "options": [
+          "$(-2;6)$",
+          "$(3;-9)$",
+          "$(-1/3;3)$",
+          "$(-2;-8)$"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm miền giá trị $m$ để $y=\\frac{m+2}{m-2}x+8$ đồng biến.",
+        "answer": "$m<-2$ hoặc $m>2$.",
+        "solution": "Cần $m\\ne2$ và hệ số góc dương. Tử và mẫu cùng âm khi $m<-2$, cùng dương khi $m>2$. Tại $m=-2$ hệ số bằng $0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét hàm $y=(1-\\sqrt3)x-1$.",
+        "answer": "TFTF",
+        "solution": "Hệ số góc âm nên hàm nghịch biến. Khi $x=0$, $y=-1$. Khi $y=0$, $x=1/(1-\\sqrt3)=-(1+\\sqrt3)/2$.",
+        "options": [
+          "Hàm nghịch biến trên $\\mathbb R$.",
+          "Hàm đồng biến trên $\\mathbb R$.",
+          "Khi $x=0$, $y=-1$.",
+          "Khi $y=0$, $x=-(1-\\sqrt3)/2$."
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các hàm $y=-x/2$, $y=4x/5-3$ và $y=-\\sqrt2\\,x+1$.",
+        "answer": "TFFF",
+        "solution": "Cả ba hàm xác định trên $\\mathbb R$, nhưng chỉ hàm thứ hai có hệ số góc dương. Tại $x=0$ ba tung độ là $0,-3,1$. Vì thế chỉ đồ thị thứ nhất đi qua gốc, và gốc không phải giao điểm chung. Bảng in chỉ chọn B trong khi C và D của đề in cũng sai.",
+        "options": [
+          "Cả ba hàm xác định trên $\\mathbb R$.",
+          "Cả ba hàm đồng biến trên $\\mathbb R$.",
+          "Không có đồ thị nào đi qua gốc tọa độ.",
+          "Ba đồ thị cùng đi qua gốc tọa độ."
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét đường thẳng $y=-5x$.",
+        "answer": "TTTF",
+        "solution": "Hệ số góc âm. Thế $x=-1/5$ và $x=2/3$ cho tung độ $1$ và $-10/3$. Khi $x\\ne0$, hai tọa độ trái dấu, nên các điểm đó ở góc phần tư II hoặc IV. Đường thẳng còn qua $O$.",
+        "options": [
+          "Hàm số nghịch biến trên $\\mathbb R$.",
+          "Đồ thị đi qua $(-1/5;1)$ và $(2/3;-10/3)$.",
+          "Mọi điểm của đồ thị khác $O$ thuộc góc phần tư II hoặc IV.",
+          "Đồ thị không đi qua $O$."
+        ]
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tf",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho đường thẳng $y=\\sqrt3\\,x$ và $E(1/\\sqrt6;1/\\sqrt2)$. Xét các nhận định sau.",
+        "answer": "TTFT",
+        "solution": "Thế $x=-\\sqrt3$ được $y=-3$. Giải $\\sqrt3\\,x=\\sqrt{12}$ cho $x=2$. Điểm $E$ thuộc đường thẳng vì $\\sqrt3/\\sqrt6=1/\\sqrt2$. Cuối cùng $OE=\\sqrt{1/6+1/2}=\\sqrt6/3$.",
+        "options": [
+          "Điểm trên đường thẳng có hoành độ $-\\sqrt3$ thì tung độ bằng $-3$.",
+          "Điểm trên đường thẳng có tung độ $\\sqrt{12}$ thì hoành độ bằng $2$.",
+          "$E$ không thuộc đường thẳng.",
+          "$OE=\\sqrt6/3$."
+        ]
+      }
+    ]
   }
 ]
