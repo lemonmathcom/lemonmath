@@ -25278,5 +25278,334 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tntxdt",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-tiep-tuyen-noi-tiep-va-bang-tiep",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Tiếp tuyến, đường tròn nội tiếp và bàng tiếp",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 123–125, hướng dẫn 141–145. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Điểm $A$ ở ngoài đường tròn tâm $O$ bán kính $8$ cm, với $AO=12$ cm. Tia $Ax$ tạo với tia $AO$ góc $30^\\circ$. Tia $Ax$ có bao nhiêu điểm chung với đường tròn?",
+        "answer": "C",
+        "solution": "Hình chiếu $H$ của $O$ nằm trên tia $Ax$. Ta có $OH=12\\sin30^\\circ=6<8$, nên đường thẳng cắt đường tròn hai điểm. Cả hai nằm trên tia vì $AH^2=12^2-6^2>8^2-6^2$.",
+        "options": [
+          "Không có",
+          "Một điểm",
+          "Hai điểm",
+          "Ba điểm"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Gọi $d$ là khoảng cách từ tâm $O$ của đường tròn bán kính $R$ đến đường thẳng $a$. Xét các phát biểu sau.",
+        "answer": "TTFT",
+        "solution": "Gọi $H$ là hình chiếu của $O$ lên $a$. Điểm $X$ nằm trên cả $a$ và đường tròn khi $HX^2=R^2-d^2$. Khi vế phải dương, bằng không, hoặc âm, số điểm chung lần lượt là hai, một, hoặc không.",
+        "options": [
+          "Nếu $d<R$, có hai điểm chung.",
+          "Nếu $d=R$, đường thẳng là tiếp tuyến.",
+          "Nếu $d>R$, có đúng một điểm chung.",
+          "Nếu $d>R$, không có điểm chung."
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường thẳng qua $A$ cắt đường tròn bán kính $5$ cm tại $B,C$ theo thứ tự $A,B,C$, với $AB=BC$. Kẻ đường kính $CD$. Tính $AD$ theo xentimét.",
+        "answer": "10",
+        "solution": "Góc $CBD$ vuông vì chắn đường kính $CD$. Do $B$ là trung điểm $AC$, đường thẳng $BD$ là trung trực của $AC$. Vậy $DA=DC=10$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Trong đường tròn $(O;R)$, dây $CD$ nằm trên đường trung trực của bán kính $OA$. Tiếp tuyến tại $C$ cắt đường thẳng $OA$ tại $I$. Tính $CI$ và xác định dạng tứ giác $OCAD$.\n\n![Tiếp tuyến tại C và dây CD qua trung điểm J của OA](/assets/img/dropbox/tn9-tiepdo-4.png)",
+        "answer": "$CI=R\\sqrt3$ và $OCAD$ là hình thoi.",
+        "solution": "Vì $C,D$ nằm trên đường trung trực, ta có $CA=CO=R$ và $DA=DO=R$. Do đó bốn cạnh của $OCAD$ bằng nhau. Tam giác $OAC$ đều. Trong tam giác $OCI$ vuông tại $C$, góc tại $O$ bằng $60^\\circ$, nên $CI=R\\tan60^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác đều ngoại tiếp một đường tròn bán kính $2$ cm có diện tích bằng bao nhiêu?",
+        "answer": "B",
+        "solution": "Bán kính nội tiếp bằng một phần ba chiều cao, nên chiều cao là $6$ cm. Cạnh tam giác dài $2\\cdot6/\\sqrt3=4\\sqrt3$ cm. Diện tích bằng một nửa tích cạnh và chiều cao.",
+        "options": [
+          "$6$ cm²",
+          "$12\\sqrt3$ cm²",
+          "$3\\sqrt3/4$ cm²",
+          "$10\\sqrt3/3$ cm²"
+        ]
+      },
+      {
+        "sourceNumber": "7",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác vuông có hai cạnh góc vuông dài $6$ cm và $8$ cm. Tính bán kính đường tròn nội tiếp theo xentimét.",
+        "answer": "2",
+        "solution": "Cạnh huyền bằng $10$ cm, diện tích bằng $24$ cm² và nửa chu vi bằng $12$ cm. Do $S=rs$, bán kính bằng $2$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho góc $xAy$ lớn hơn $0^\\circ$ và nhỏ hơn $180^\\circ$. Cho $D$ trên tia $Ax$, khác $A$. Dựng đường tròn nằm trong góc, tiếp xúc với $Ax$ tại $D$ và tiếp xúc với $Ay$.\n\n![Hình dựng đường tròn có tâm O và tiếp điểm D trên tia Ax](/assets/img/dropbox/tn9-tiepdo-8.png)",
+        "answer": "Tâm là giao điểm của tia phân giác góc $xAy$ với đường vuông góc $Ax$ tại $D$.",
+        "solution": "Dựng đường vuông góc với $Ax$ tại $D$. Gọi giao điểm của đường này và tia phân giác trong là $O$. Vì $O$ cách đều hai cạnh góc, đường tròn tâm $O$ bán kính $OD$ tiếp xúc cả hai cạnh.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Hình thang $ABCD$ ngoại tiếp đường tròn tâm $O$, có $AB\\parallel CD$, $\\angle A=\\angle D=90^\\circ$ và $\\angle B=2\\angle C$.\n\n![Hình thang vuông ngoại tiếp đường tròn tâm O](/assets/img/dropbox/tn9-tiepdo-9.png)",
+        "answer": "TFTT",
+        "solution": "Ta có $\\angle B=120^\\circ$ và $\\angle C=60^\\circ$. Hai đoạn tiếp tuyến xuất phát tại mỗi đỉnh bằng nhau, nên tổng hai đáy bằng tổng hai cạnh bên. Phân giác tại $A,D$ cho tam giác $AOD$ vuông cân tại $O$. Phân giác tại $B,C$ cho tam giác $BOC$ vuông tại $O$, với $\\angle BCO=30^\\circ$.",
+        "options": [
+          "Chu vi bằng $2(AB+CD)$.",
+          "Tam giác $AOD$ đều.",
+          "$OB=BC/2$.",
+          "$\\angle BOC=90^\\circ$."
+        ]
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$ có tâm nội tiếp $I$ và tâm bàng tiếp ứng với góc $A$ là $J$. Chứng minh $A,I,J$ thẳng hàng và $B,I,C,J$ cùng thuộc một đường tròn.\n\n![Hai đường tròn nội tiếp và bàng tiếp với tâm I và J](/assets/img/dropbox/tn9-tiepdo-10.png)",
+        "answer": "$A,I,J$ thuộc phân giác trong tại $A$. Bốn điểm $B,I,C,J$ thuộc đường tròn đường kính $IJ$.",
+        "solution": "Tại $B$, hai tia $BI$ và $BJ$ lần lượt là phân giác trong và ngoài nên vuông góc. Tương tự $CI\\perp CJ$. Do $\\angle IBJ=\\angle ICJ=90^\\circ$, hai điểm $B,C$ thuộc đường tròn đường kính $IJ$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "tnocdt",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-on-tap-goc-va-dien-tich-duong-tron",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập góc và diện tích liên quan đến đường tròn",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 89–92, hướng dẫn 111–114. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai đường tròn bán kính $R>r$ tiếp xúc ngoài tại $A$. Một đường thẳng qua $A$ cắt lại đường tròn lớn tại $B$ và đường tròn nhỏ tại $C$. So sánh số đo và độ dài của các cung nhỏ $AB,AC$.\n\n![Hai đường tròn tiếp xúc ngoài tại A với B, A, C thẳng hàng](/assets/img/dropbox/tn9-onct-1.png)",
+        "answer": "Hai cung có cùng số đo góc. Cung $AB$ dài hơn cung $AC$.",
+        "solution": "Hai tam giác tạo bởi mỗi tâm với dây tương ứng đều cân. Các góc tại $A$ đối đỉnh nên bằng nhau. Bởi vậy hai góc ở tâm chắn cung bằng nhau, gọi số đo là $n^\\circ$. Độ dài lần lượt là $\\pi Rn/180$ và $\\pi rn/180$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Từ $P$ ở ngoài đường tròn tâm $O$, kẻ tiếp tuyến $PM$ với tiếp điểm $M$. Tia $PO$ cắt đường tròn tại $A,B$ theo thứ tự $P,A,O,B$.",
+        "answer": "TTFT",
+        "solution": "Hai tam giác $PAM$ và $PMB$ có góc tại $P$ chung, và góc giữa tiếp tuyến với dây $MA$ bằng góc nội tiếp tại $B$. Từ đồng dạng suy ra $PA/PM=PM/PB$. Đồng thời $OM\\perp PM$.",
+        "options": [
+          "$\\triangle PAM\\sim\\triangle PMB$.",
+          "$PM^2=PA\\cdot PB$.",
+          "$PM^2=PA^2+PB^2$.",
+          "$\\angle OMP=90^\\circ$."
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai đường tròn bằng nhau cắt nhau tại $A,B$. Gọi $C$ là điểm đối xứng của $A$ qua tâm đường tròn thứ nhất và $D$ là điểm đối xứng của $A$ qua tâm đường tròn thứ hai. So sánh hai cung nhỏ $BC$ và $BD$ trên hai đường tròn tương ứng.",
+        "answer": "A",
+        "solution": "Hai tam giác $ABC$ và $ABD$ vuông tại $B$ vì chắn đường kính. Có $AC=AD$ và cạnh $AB$ chung, nên $BC=BD$. Trong hai đường tròn bằng nhau, hai dây bằng nhau căng hai cung nhỏ bằng nhau.",
+        "options": [
+          "Hai cung bằng nhau",
+          "Cung $BC$ nhỏ hơn cung $BD$",
+          "Cung $BC$ lớn hơn cung $BD$",
+          "Cung $BC$ có độ dài bằng một nửa cung $BD$"
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai đường tròn bằng nhau cắt nhau tại $A,B$ và có đường kính $AC,AD$ tương ứng. Đường thẳng $AC$ cắt đường tròn thứ hai tại điểm thứ hai $E$ khác $A$. Chứng minh dây $BE$ bằng dây $BD$.",
+        "answer": "$BE=BD$.",
+        "solution": "Vì $AC,AD$ là hai đường kính bằng nhau nên $BC=BD$ và $C,B,D$ thẳng hàng theo các góc vuông tại $B$. Vì $\\angle AED=90^\\circ$ và $C,E,A$ thẳng hàng, tam giác $CED$ vuông tại $E$. Trung điểm $B$ của cạnh huyền $CD$ cách đều $C,D,E$. Vậy $BE=BD$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác nhọn $ABC$ nội tiếp $(O)$. Gọi $M,N$ lần lượt là trung điểm các cung nhỏ $AB,AC$. Dây $MN$ cắt hai cạnh $AB,AC$ tại $H,K$ như hình. Tam giác $AHK$ luôn thuộc loại nào?\n\n![Dây MN cắt hai cạnh tam giác tại H và K](/assets/img/dropbox/tn9-onct-5.png)",
+        "answer": "A",
+        "solution": "Theo định lý góc tạo bởi hai dây cắt nhau, $\\angle AHK$ bằng nửa tổng số đo hai cung $AN,MB$, còn $\\angle AKH$ bằng nửa tổng của $AM,NC$. Hai tổng bằng nhau vì $AM=MB$ và $AN=NC$ về số đo cung. Vậy $AH=AK$.",
+        "options": [
+          "Cân tại $A$",
+          "Luôn đều",
+          "Luôn vuông tại $A$",
+          "Luôn vuông cân"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Trong nửa đường tròn tâm $O$, $AB$ là đường kính và $OC\\perp AB$. Dây $AD$ cắt $OC$ tại $M$ khác $O$, với $MD=MO$.\n\n![Hai đường tròn có giao điểm D và B trong cấu hình của tam giác ADB](/assets/img/dropbox/tn9-onct-6.png)",
+        "answer": "TTTF",
+        "solution": "Hai góc $\\angle MOB$ và $\\angle MDB$ đều vuông nên $O,M,D,B$ đồng viên. Hai dây $MO,MD$ bằng nhau cho hai góc tại $B$ bằng nhau. Vì $M$ thuộc trung trực của $AB$, $MA=MB$, nên $\\angle BAD$ cũng bằng mỗi góc ấy. Ba góc này có tổng $90^\\circ$ trong tam giác vuông $ABD$.",
+        "options": [
+          "Tứ giác $OMDB$ nội tiếp.",
+          "$BM$ là phân giác của góc $OBD$.",
+          "$\\angle BAD=30^\\circ$.",
+          "$\\angle ABD=30^\\circ$."
+        ]
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Đường tròn bán kính $R$ có hai dây song song $AB,CD$ cùng phía đối với tâm. Dây $AB$ bằng cạnh lục giác đều nội tiếp, còn $CD$ bằng cạnh tam giác đều nội tiếp. Tính diện tích miền giữa hai dây bên trong đường tròn.\n\n![Miền tô đậm giữa hai dây song song](/assets/img/dropbox/tn9-onct-7.png)",
+        "answer": "$\\pi R^2/6$.",
+        "solution": "Các dây căng các cung nhỏ $60^\\circ$ và $120^\\circ$. Miền cần tính là hiệu của hai hình viên phân cùng phía. Hai tam giác tạo bởi hai dây và tâm có diện tích bằng nhau vì $\\sin60^\\circ=\\sin120^\\circ$. Vậy hiệu diện tích chỉ còn diện tích quạt tương ứng với góc $60^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Đường tròn tâm $O$ bán kính $10$ cm có đường kính $AB$. Lấy $C$ trên tia $AB$ phía ngoài $B$ sao cho $BC=5$ cm. Chọn $D$ trên đường tròn với cung nhỏ $AD=120^\\circ$. Tia $AD$ cắt đường vuông góc với $AC$ tại $C$ ở $E$.",
+        "answer": "TTTF",
+        "solution": "Ta có $\\angle BDE=\\angle BCE=90^\\circ$, nên tứ giác $BDEC$ nội tiếp. Hai tam giác $ADB,ACE$ vuông và có góc ở $A$ chung nên đồng dạng, cho $AB/AE=AD/AC$. Suy ra tích bằng $AB\\cdot AC=20\\cdot25=500$.",
+        "options": [
+          "Tứ giác $BDEC$ nội tiếp.",
+          "$\\triangle ADB\\sim\\triangle ACE$.",
+          "$AB\\cdot AC=AD\\cdot AE$.",
+          "$AB\\cdot AC=400$ cm²."
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường tròn bán kính $10$ cm có dây $BD$ căng cung nhỏ $60^\\circ$. Tính diện tích viên phân giới hạn bởi dây $BD$ và cung nhỏ, theo cm² và làm tròn đến hàng đơn vị.",
+        "answer": "9",
+        "solution": "Lấy diện tích hình quạt $100\\pi/6$ trừ diện tích tam giác đều $BOD$ là $25\\sqrt3$, được khoảng $9{,}06$ cm².",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường tròn bán kính $10$ cm có đường kính $AB$. Trên tia $AB$ lấy $C$ phía ngoài $B$ với $BC=5$ cm. Điểm $D$ trên đường tròn sao cho cung nhỏ $AD=120^\\circ$. Tia $AD$ gặp đường vuông góc với $AC$ tại $C$ ở $E$. Tính diện tích miền giới hạn bởi $BC$, $CE$, $ED$ và cung nhỏ $DB$, theo cm². Dùng $\\pi$ và $\\sqrt3$ chính xác rồi làm tròn đến đơn vị.\n\n![Miền gạch sọc giữa đường tròn và ba đoạn BC, CE, ED](/assets/img/dropbox/tn9-onct-10.png)",
+        "answer": "85",
+        "solution": "Góc tại $A$ bằng $30^\\circ$, nên $S_{ACE}=625/(2\\sqrt3)$ và $S_{ADB}=50\\sqrt3$. Viên phân $DB$ có diện tích $100\\pi/6-25\\sqrt3$. Trừ tam giác nhỏ và viên phân khỏi tam giác lớn được khoảng $84{,}76$ cm². Bản in làm tròn từng diện tích thành số nguyên trước khi trừ nên ra $84$ cm².",
+        "options": []
+      }
+    ]
   }
 ]
