@@ -526,6 +526,7 @@
     exportLabel: 'Tải báo cáo Excel', exportFile: 'bao-cao', exportError: 'Chưa tải được báo cáo Excel. Thầy cô thử lại nhé.',
     exportScope: 'Phạm vi báo cáo', exportCurrent: 'Tuần đang xem', exportFour: 'Cả 4 tuần', exportFourFile: '4-tuan',
     exportQuarter: 'Theo quý', exportYear: 'Theo năm', exportPeriod: 'Kỳ báo cáo',
+    exportMonth: 'Theo tháng', exportMonthName: 'Trung bình tháng', exportMonthField: 'Tháng', exportYearField: 'Năm',
     exportSemester: 'Theo học kỳ', exportSemesterName: 'Trung bình học kỳ', exportSemesterFile: 'hoc-ky',
     exportFrom: 'Từ ngày', exportTo: 'Đến ngày',
     exportDatesInvalid: 'Thầy cô chọn ngày bắt đầu và ngày kết thúc trong phạm vi lưu trữ. Ngày kết thúc phải từ ngày bắt đầu trở đi.',
@@ -553,6 +554,7 @@
     exportLabel: 'Download report (Excel)', exportFile: 'class-report', exportError: 'Could not download the Excel report. Please try again.',
     exportScope: 'Report range', exportCurrent: 'Week being viewed', exportFour: 'All 4 weeks', exportFourFile: '4-weeks',
     exportQuarter: 'By quarter', exportYear: 'By year', exportPeriod: 'Report period',
+    exportMonth: 'By month', exportMonthName: 'Monthly averages', exportMonthField: 'Month', exportYearField: 'Year',
     exportSemester: 'By semester', exportSemesterName: 'Semester averages', exportSemesterFile: 'semester',
     exportFrom: 'Start date', exportTo: 'End date',
     exportDatesInvalid: 'Choose dates within the reporting window. The end date must be on or after the start date.',
@@ -612,7 +614,7 @@
         });
       });
     });
-    var termSheets = { quarter: R.exportQuarterName, year: R.exportYearName, semester: R.exportSemesterName };
+    var termSheets = { month: R.exportMonthName, quarter: R.exportQuarterName, year: R.exportYearName, semester: R.exportSemesterName };
     var term = termSheets[report.export_scope];
     var periodTitle = term ? R.exportPeriodTitle : R.exportWeek;
     var sheets = [
@@ -646,9 +648,11 @@
         '<button type="button" class="btn btn-outline" id="cr-report-refresh">' + R.refresh + '</button></div>' +
         '<form id="cr-report-export" class="cr-report-filters cr-report-actions"><label>' + R.exportScope + ' <select id="cr-report-scope">' +
         '<option value="week">' + R.exportCurrent + '</option><option value="four" selected>' + R.exportFour + '</option>' +
+        '<option value="month">' + R.exportMonth + '</option>' +
         '<option value="quarter">' + R.exportQuarter + '</option><option value="year">' + R.exportYear + '</option>' +
         '<option value="semester">' + R.exportSemester + '</option></select></label>' +
-        '<label id="cr-report-period-field" hidden>' + R.exportPeriod + ' <select id="cr-report-period" disabled></select></label>' +
+        '<label id="cr-report-period-field" hidden><span id="cr-report-period-label">' + R.exportPeriod + '</span> <select id="cr-report-period" disabled></select></label>' +
+        '<label id="cr-report-month-field" hidden>' + R.exportMonthField + ' <select id="cr-report-month" disabled></select></label>' +
         '<label id="cr-report-from-field" hidden>' + R.exportFrom + ' <input id="cr-report-from" type="date" required disabled></label>' +
         '<label id="cr-report-to-field" hidden>' + R.exportTo + ' <input id="cr-report-to" type="date" required disabled></label>' +
         '<button type="submit" class="btn btn-outline" id="cr-report-xlsx">' + R.exportLabel + '</button></form>' +
@@ -664,25 +668,43 @@
         (report.legacy_roster ? ' ' + R.legacy : '') + '</p><p>' + R.methodRules(report.rules) + '</p></details></section>';
       $('#cr-report-refresh', body).addEventListener('click', load);
       var scopeSelect = $('#cr-report-scope', body), periodSelect = $('#cr-report-period', body);
+      var monthSelect = $('#cr-report-month', body);
       var fromInput = $('#cr-report-from', body), toInput = $('#cr-report-to', body);
       var yearMonth = reportLocalDay(report.now);
-      var currentYear = yearMonth.getUTCFullYear(), currentQuarter = Math.floor(yearMonth.getUTCMonth() / 3) + 1;
+      var currentYear = yearMonth.getUTCFullYear(), currentMonth = yearMonth.getUTCMonth() + 1;
+      var currentQuarter = Math.ceil(currentMonth / 3);
+      function showMonths(preferred) {
+        var last = Number(periodSelect.value) === currentYear ? currentMonth : 12;
+        var selected = Math.min(preferred || currentMonth, last);
+        monthSelect.replaceChildren();
+        for (var month = 1; month <= last; month++) {
+          var value = String(month).padStart(2, '0');
+          monthSelect.add(new Option(value, value, false, month === selected));
+        }
+      }
+      periodSelect.addEventListener('change', function () {
+        if (scopeSelect.value === 'month') showMonths(Number(monthSelect.value));
+      });
       fromInput.min = toInput.min = (currentYear - 1) + '-01-01';
       fromInput.max = toInput.max = '9999-12-31';
       fromInput.addEventListener('input', function () { toInput.min = fromInput.value || fromInput.min; });
       scopeSelect.addEventListener('change', function () {
-        var scope = scopeSelect.value, term = scope === 'quarter' || scope === 'year';
+        var scope = scopeSelect.value, monthly = scope === 'month';
+        var term = monthly || scope === 'quarter' || scope === 'year';
         var semester = scope === 'semester';
         $('#cr-report-period-field', body).hidden = !term;
+        $('#cr-report-period-label', body).textContent = monthly ? R.exportYearField : R.exportPeriod;
+        $('#cr-report-month-field', body).hidden = !monthly;
         $('#cr-report-from-field', body).hidden = $('#cr-report-to-field', body).hidden = !semester;
         $('#cr-report-coverage', body).hidden = !term && !semester;
         periodSelect.disabled = !term;
+        monthSelect.disabled = !monthly;
         fromInput.disabled = toInput.disabled = !semester;
         periodSelect.replaceChildren();
         if (!term) return;
         var viewed = reportLocalDay(Math.min(report.now, week.start + 3 * 86400000));
         for (var year = currentYear; year >= currentYear - 1; year--) {
-          if (scope === 'year') periodSelect.add(new Option(String(year), String(year), false, year === viewed.getUTCFullYear()));
+          if (scope === 'year' || monthly) periodSelect.add(new Option(String(year), String(year), false, year === viewed.getUTCFullYear()));
           else {
             for (var quarter = year === currentYear ? currentQuarter : 4; quarter >= 1; quarter--) {
               var selected = year === viewed.getUTCFullYear() && quarter === Math.floor(viewed.getUTCMonth() / 3) + 1;
@@ -690,6 +712,7 @@
             }
           }
         }
+        if (monthly) showMonths(viewed.getUTCMonth() + 1);
       });
       $('#cr-report-export', body).addEventListener('submit', async function (event) {
         event.preventDefault();
@@ -701,6 +724,11 @@
         if (scope === 'week') query.set('start', String(week.start));
         if (scope === 'year' || scope === 'quarter') query.set('year', terms[0]);
         if (scope === 'quarter') query.set('quarter', terms[1]);
+        if (scope === 'month') {
+          query.set('year', range);
+          query.set('month', monthSelect.value);
+          range += '-' + monthSelect.value;
+        }
         if (scope === 'semester') {
           query.set('from', fromInput.value);
           query.set('to', toInput.value);

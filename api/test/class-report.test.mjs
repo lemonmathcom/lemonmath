@@ -182,6 +182,38 @@ test('exports use the selected week, four weeks or calendar quarter and year in 
   assert.equal((await getReport(db, other, exportPath + 'year&year=2026')).status, 404);
 });
 
+test('monthly exports respect Vietnam-local month boundaries and the retained years', async (t) => {
+  let now = NOW;
+  t.mock.method(Date, 'now', () => now);
+  const { sql, db, work, attempt } = fixture();
+  t.after(() => sql.close());
+  const december = Date.parse('2026-12-01T00:00:00+07:00');
+  const january = Date.parse('2027-01-01T00:00:00+07:00');
+  work('NOVEND', 'home', december - 1);
+  work('DECBGN', 'test', december);
+  work('DECEND', 'home', january - 1, { open: NOW - DAY });
+  work('JANBGN', 'home', january, { open: NOW - DAY });
+  attempt('DECBGN', 'an', december - 2 * MINUTE, 1, 1);
+  const query = '?export=xlsx&scope=month';
+  const response = await getReport(db, owner, query + '&year=2026&month=12');
+  assert.equal(response.status, 200);
+  assert.equal(response.payload.export_scope, 'month');
+  assert.equal(response.payload.roster.length, 3);
+  const [period] = response.payload.weeks;
+  assert.equal(period.start, december);
+  assert.equal(period.end, january);
+  assert.deepEqual(period.work.map((row) => row.code), ['DECBGN', 'DECEND']);
+  assert.equal(period.average, 10);
+  assert.equal((await getReport(db, other, query + '&year=2026&month=12')).status, 404);
+  now = december - 1;
+  for (const invalid of ['&year=2026', '&year=2026&month=12', '&year=2025&month=0', '&year=2025&month=13',
+    '&year=2025&month=1.5', '&year=2024&month=12', '&year=2027&month=1']) {
+    const rejected = await getReport(db, owner, query + invalid);
+    assert.equal(rejected.status, 400);
+    assert.equal(rejected.payload.error, 'report_period');
+  }
+});
+
 test('a semester export includes both selected Vietnam-local dates and accepts a range that crosses New Year', async (t) => {
   t.mock.method(Date, 'now', () => NOW);
   const { sql, db, work } = fixture();
@@ -245,6 +277,9 @@ test('expired work is converted to a private report without retaining the underl
   const annual = await getReport(db, owner, '?export=xlsx&scope=year&year=2025');
   assert.equal(annual.status, 200);
   assert.deepEqual(annual.payload.weeks[0].students[0].results, [{ code: 'OLDHOM', status: 'submitted', score: 10 }]);
+  const archivedMonth = await getReport(db, owner, '?export=xlsx&scope=month&year=2025&month=01');
+  assert.equal(archivedMonth.status, 200);
+  assert.deepEqual(archivedMonth.payload.weeks[0].students[0].results, annual.payload.weeks[0].students[0].results);
   assert.doesNotMatch(JSON.stringify(annual.payload), /"pin"|"items"|"answers"/);
   assert.equal((await getReport(db, other, '?export=xlsx&scope=year&year=2025')).status, 404);
   sql.prepare("DELETE FROM classes WHERE id = 'room'").run();

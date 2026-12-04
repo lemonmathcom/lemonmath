@@ -32,7 +32,7 @@
  * and tidies study groups (members away 60 days, groups quiet for 90 days).
  */
 
-import { reportCalendar, reportCalendarPeriod, reportDateRange, reportWeeks, summarizeClassReport } from './class-report.js';
+import { reportCalendar, reportCalendarPeriod, reportDateRange, reportMonthPeriod, reportWeeks, summarizeClassReport } from './class-report.js';
 import { generateInsightHint, insightPrompt } from './insight.js';
 
 const MIN = 60e3, DAY = 864e5;
@@ -511,12 +511,18 @@ async function classReport(req, env, classId, query) {
   if (scope === 'week') {
     periods = weeks.filter((week) => week.start === Number(query.get('start')));
     if (!periods.length) fail(400, 'report_period');
-  } else if (scope === 'quarter' || scope === 'year') {
+  } else if (scope === 'month' || scope === 'quarter' || scope === 'year') {
     const today = reportCalendar(now), year = Number(query.get('year'));
+    if (!Number.isInteger(year) || year < today.year - 1 || year > today.year) fail(400, 'report_period');
     const quarter = scope === 'quarter' ? Number(query.get('quarter')) : null;
-    if (!Number.isInteger(year) || year < today.year - 1 || year > today.year ||
-        (quarter !== null && (!Number.isInteger(quarter) || quarter < 1 || quarter > (year === today.year ? today.quarter : 4)))) fail(400, 'report_period');
-    periods = [reportCalendarPeriod(year, quarter)];
+    if (scope === 'month') {
+      const month = Number(query.get('month'));
+      if (!Number.isInteger(month) || month < 1 || month > (year === today.year ? today.month : 12)) fail(400, 'report_period');
+      periods = [reportMonthPeriod(year, month)];
+    } else {
+      if (quarter !== null && (!Number.isInteger(quarter) || quarter < 1 || quarter > (year === today.year ? today.quarter : 4))) fail(400, 'report_period');
+      periods = [reportCalendarPeriod(year, quarter)];
+    }
   } else if (scope === 'semester') {
     const period = reportDateRange(query.get('from'), query.get('to'));
     if (!period || period.start < reportCalendarPeriod(reportCalendar(now).year - 1).start) fail(400, 'report_period');

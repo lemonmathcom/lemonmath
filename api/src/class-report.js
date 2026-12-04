@@ -6,15 +6,23 @@ const RULES = { lowScore: 5, highScore: 8.5, minTests: 2, missingHomework: 2, im
 
 export function reportCalendar(now) {
   const date = new Date(now + VIETNAM_OFFSET);
-  return { year: date.getUTCFullYear(), quarter: Math.floor(date.getUTCMonth() / 3) + 1 };
+  const month = date.getUTCMonth() + 1;
+  return { year: date.getUTCFullYear(), month, quarter: Math.ceil(month / 3) };
+}
+
+function calendarPeriod(year, month, length) {
+  return {
+    start: Date.UTC(year, month, 1) - VIETNAM_OFFSET,
+    end: Date.UTC(year, month + length, 1) - VIETNAM_OFFSET
+  };
 }
 
 export function reportCalendarPeriod(year, quarter = null) {
-  const month = quarter === null ? 0 : (quarter - 1) * 3;
-  return {
-    start: Date.UTC(year, month, 1) - VIETNAM_OFFSET,
-    end: Date.UTC(year, month + (quarter === null ? 12 : 3), 1) - VIETNAM_OFFSET
-  };
+  return quarter === null ? calendarPeriod(year, 0, 12) : calendarPeriod(year, (quarter - 1) * 3, 3);
+}
+
+export function reportMonthPeriod(year, month) {
+  return calendarPeriod(year, month - 1, 1);
 }
 
 function reportDayStart(value) {
