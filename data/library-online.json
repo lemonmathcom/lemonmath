@@ -15757,5 +15757,134 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "htmbyg",
+    "lop": 12,
+    "loai": "de-luyen",
+    "slug": "hsg-toan-12-ha-tinh-2018-2019",
+    "tieu_de": "Đề luyện Toán 12 · Học sinh giỏi Hà Tĩnh 2018–2019",
+    "phut": 180,
+    "nguon": "Đề chính thức Hà Tĩnh, trang PDF 383 (trang in 378) của tuyển tập 118 đề Toán 12. Giữ số câu gốc và ba hình từ bản scan. Một số ý được đổi dạng.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1a",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Có bao nhiêu số nguyên $m$ để đồ thị $y=x^3-3mx^2+4m^2-2$ có hai điểm cực trị $A,B$ và tam giác $ABC$ có diện tích $4$, với $C=(1;4)$?",
+        "answer": "4",
+        "solution": "Đạo hàm là $3x(x-2m)$, nên cần $m\\ne0$. Đường thẳng qua hai điểm cực trị là $y=-2m^2x+4m^2-2$. Dùng định thức hai vectơ cạnh, diện tích bằng $2\\lvert m\\rvert\\lvert3-m^2\\rvert$. Điều kiện là $\\lvert m\\rvert\\lvert3-m^2\\rvert=2$, đúng khi $\\lvert m\\rvert=1$ hoặc $2$. Với $\\lvert m\\rvert\\ge3$ vế trái lớn hơn $2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "1b",
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm và tính xác suất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Mười đội dự AFF Suzuki Cup 2018 được bốc thăm ngẫu nhiên vào hai bảng, mỗi bảng năm đội. Xác suất để Việt Nam và Thái Lan ở hai bảng khác nhau là bao nhiêu?",
+        "answer": "C",
+        "solution": "Sau khi xếp Việt Nam, còn chín vị trí đồng khả năng cho Thái Lan, trong đó năm vị trí thuộc bảng kia.",
+        "options": [
+          "$4/9$",
+          "$1/2$",
+          "$5/9$",
+          "$2/3$"
+        ]
+      },
+      {
+        "sourceNumber": "2a",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm các giá trị $m$ để hệ $\\begin{cases}\\log_{2018}x+\\log_{2019}y=1\\\\ \\sqrt{\\log_{2019}x}+\\sqrt{\\log_{2018}y}=m\\end{cases}$ có nghiệm thực.",
+        "answer": "$\\sqrt{k}\\le m\\le\\sqrt{k+1/k}$, với $k=\\ln2018/\\ln2019$.",
+        "solution": "Đặt $u=\\log_{2018}x$ và $v=\\log_{2019}y$, nên $u,v\\ge0,u+v=1$. Vế trái thứ hai bằng $\\sqrt{ku}+\\sqrt{v/k}$. Bình phương cho giá trị ít nhất $k$ tại $u=1$, vì $ku+v/k\\ge k$. Cauchy–Schwarz cho giá trị lớn nhất $\\sqrt{k+1/k}$, đạt khi $(u,v)$ tỉ lệ với $(k,1/k)$. Hàm liên tục trên đoạn, nên nhận mọi giá trị giữa hai cận.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2b",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $f(-3)>8$, $f(4)>9/2$, $f(2)<1/2$ và đồ thị $f'$ như hình. Hàm $y=\\lvert2f(x)-(x-1)^2\\rvert$ có bao nhiêu điểm cực trị?\n\n![Đồ thị đạo hàm cùng đường thẳng y=x−1](/assets/img/dropbox/ha-tinh-2018-deriv.png)",
+        "answer": "5",
+        "solution": "Đặt $g=2f-(x-1)^2$. So sánh $f'$ với $y=x-1$ trên hình: $g$ giảm đến $-1$, tăng đến $2$ (đạo hàm bằng $0$ riêng tại $1$), giảm đến $3$ rồi tăng. Ta có $g(-3),g(4)>0$, trong khi $g(-1)<g(2)<0$ và $g(3)<g(2)<0$. Vậy $g$ có đúng hai nghiệm đổi dấu, ở $(-3;-1)$ và $(3;4)$. Đồ thị $\\lvert g\\rvert$ có hai cực tiểu mới ở các nghiệm ấy, cùng ba điểm cực trị tại $-1,2,3$, tổng cộng năm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3a",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Lăng trụ $ABC.A'B'C'$ có đáy đều cạnh $a$, hình chiếu vuông góc của $A'$ lên đáy là trọng tâm $G$, và khoảng cách giữa $AA'$ với $BC$ bằng $a\\sqrt3/4$. Tính thể tích.",
+        "answer": "$a^3\\sqrt3/12$.",
+        "solution": "Gọi $H$ là trung điểm $BC$ và $h=A'G$. Mặt phẳng $AHA'$ vuông góc $BC$, nên khoảng cách giữa hai đường là khoảng cách từ $H$ đến $AA'$. Theo diện tích tam giác $AHA'$, khoảng cách bằng $AH\\cdot h/\\sqrt{h^2+AG^2}$. Thay $AH=a\\sqrt3/2$ và $AG=a/\\sqrt3$, được $h=a/3$. Nhân diện tích đáy cho thể tích $a^3\\sqrt3/12$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3b",
+        "type": "tf",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "TH",
+          "TH",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Phễu hình nón cao $h$ có nước từ đỉnh nón lên tới độ cao $\\sqrt[3]7\\,h/2$. Bịt miệng và lật ngược phễu như hình. Gọi $k$ là độ cao cột nước sau khi lật. Xét các nhận định sau.\n\n![Phễu hình nón trước và sau khi lật](/assets/img/dropbox/ha-tinh-2018-pheu.png)",
+        "answer": "TFTT",
+        "solution": "Theo đồng dạng, nước chiếm $(\\sqrt[3]7/2)^3=7/8$ thể tích. Sau khi lật, phần khí nằm về phía đỉnh và chiếm $1/8$ thể tích, nên cao $h/2$. Vì vậy cột nước cũng cao $h/2$.",
+        "options": [
+          "Nước chiếm $7/8$ thể tích phễu.",
+          "Khối nón chứa khí sau khi lật cao $h/8$.",
+          "Mặt nước sau khi lật có bán kính bằng một nửa bán kính miệng phễu.",
+          "$k/h=1/2$."
+        ]
+      },
+      {
+        "sourceNumber": "4a",
+        "type": "sa",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với đồ thị hàm bậc ba $f$ như hình, tìm số tiệm cận đứng của $y=\\frac{(x^2+4x+3)\\sqrt{x^2+x}}{x(f(x)^2-2f(x))}$.\n\n![Đồ thị bậc ba với cực tiểu tại x=−3 và mức y=2 tại x=−1](/assets/img/dropbox/ha-tinh-2018-bac-ba.png)",
+        "answer": "4",
+        "solution": "Căn thức buộc $x\\le-1$ hoặc $x\\ge0$. Trong $x<-1$ có hai nghiệm của $f(x)=2$, đều cho tiệm cận đứng, và nghiệm kép $-3$ của $f(x)=0$. Tại $-3$, tử chỉ triệt tiêu bậc một, nên có tiệm cận đứng. Tại $-1$, thừa số $x+1$ cùng căn bậc hai triệt tiêu bậc $3/2$ trong khi $f-2$ triệt tiêu bậc một, nên giới hạn hữu hạn. Tại $0$ từ phải, căn thức có bậc $1/2$, mẫu có bậc một vì $f(0)\\ne0,2$, nên $x=0$ cũng là tiệm cận đứng. Trên $(0;+\\infty)$ không có thêm nghiệm của $f(x)(f(x)-2)=0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4b",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một khu đất hình chữ nhật có $AB=70$ km và $AD=10$ km. Xe đi với tốc độ $20$ km/h trên khu đất và $40$ km/h dọc cạnh $CD$. Tìm cách đi từ $A$ đến $B$ nhanh nhất và cho biết có thể tới trong ba giờ không.",
+        "answer": "Đi trong $7/4+\\sqrt3/2$ giờ, kịp trong ba giờ.",
+        "solution": "Nếu dùng cạnh nhanh, gọi $P,Q$ là điểm vào và ra trên $CD$, đi theo chiều từ $D$ đến $C$. Đặt $u=DP,v=CQ$. Các đoạn thẳng ngoài cạnh nhanh là ngắn nhất, nên thời gian là $70/40+\\big(\\sqrt{u^2+100}/20-u/40\\big)+\\big(\\sqrt{v^2+100}/20-v/40\\big)$. Mỗi ngoặc đạt cực tiểu tại $u$ hoặc $v$ bằng $10/\\sqrt3$, theo đạo hàm. Hai giá trị tương thích với $u+v\\le70$, cho thời gian nêu trên. Đi không qua cạnh nhanh mất ít nhất $70/20=3{,}5$ giờ. Đi ngược trên cạnh $CD$ cũng không thể tốt hơn: đổi thứ tự hai điểm tiếp xúc làm cả hai đoạn nối đầu và cuối ngắn hơn.",
+        "options": []
+      }
+    ]
   }
 ]
