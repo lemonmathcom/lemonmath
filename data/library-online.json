@@ -24772,5 +24772,180 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tnxdtr",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-xac-dinh-duong-tron-va-tinh-chat-doi-xung",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Xác định đường tròn và tính chất đối xứng",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 115–118, hướng dẫn 136–138. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét đường tròn và hình tròn cùng có tâm $O$ và bán kính $4$ cm. Xét các phát biểu sau.",
+        "answer": "TFTF",
+        "solution": "Đường tròn gồm các điểm có khoảng cách đến $O$ đúng bằng bán kính. Hình tròn gồm cả các điểm nằm trong và nằm trên đường tròn.",
+        "options": [
+          "Mọi điểm cách $O$ đúng $4$ cm đều nằm trên đường tròn.",
+          "Một điểm cách $O$ đúng $3$ cm nằm trên đường tròn.",
+          "Hình tròn chứa các điểm cách $O$ không quá $4$ cm.",
+          "Tâm $O$ nằm trên đường tròn."
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các phát biểu về số đường tròn đi qua những điểm đã cho.",
+        "answer": "TTFT",
+        "solution": "Tâm đường tròn qua hai điểm phân biệt nằm trên đường trung trực của đoạn nối hai điểm. Với ba điểm không thẳng hàng, hai đường trung trực cắt nhau tại một điểm duy nhất. Một đường thẳng chỉ có thể gặp đường tròn tại tối đa hai điểm.",
+        "options": [
+          "Có vô số đường tròn đi qua một điểm cho trước.",
+          "Có vô số đường tròn đi qua hai điểm phân biệt cho trước.",
+          "Ba điểm phân biệt thẳng hàng xác định đúng một đường tròn.",
+          "Ba điểm không thẳng hàng xác định đúng một đường tròn."
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ vuông tại $A$ nội tiếp đường tròn tâm $O$. Điểm $O$ nằm ở đâu?",
+        "answer": "D",
+        "solution": "Góc $BAC$ vuông nên chắn một nửa đường tròn. Do đó $BC$ là đường kính và tâm là trung điểm của $BC$.",
+        "options": [
+          "Tại $A$",
+          "Tại trọng tâm của tam giác",
+          "Tại trung điểm $AB$",
+          "Tại trung điểm $BC$"
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho đường tròn tâm $O$ bán kính $R$ có đường kính $AB$. Qua trung điểm $H$ của $OA$, kẻ đường vuông góc với $AB$ cắt đường tròn tại $M$. Tính diện tích tam giác $AMB$.\n\n![Đường kính AB và dây qua trung điểm H của OA](/assets/img/dropbox/tn9-xddtr-4.png)",
+        "answer": "$S_{AMB}=R^2\\sqrt3/2$.",
+        "solution": "Tam giác $OHM$ vuông tại $H$ có $OH=R/2$ và $OM=R$. Vì vậy $MH=R\\sqrt3/2$. Lấy đáy $AB=2R$ và chiều cao $MH$ cho diện tích cần tìm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ có ba cạnh dài $3{,}6$ cm, $4{,}8$ cm và $6$ cm. Tính bán kính đường tròn ngoại tiếp theo xentimét.",
+        "answer": "3",
+        "solution": "Ta có $3{,}6^2+4{,}8^2=6^2$, nên tam giác vuông với cạnh huyền $6$ cm. Cạnh huyền là đường kính đường tròn ngoại tiếp.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $MNP$ vuông tại $M$, nội tiếp đường tròn bán kính $10$ cm và $\\angle MNP=41^\\circ$. Tính chu vi làm tròn đến xentimét.",
+        "answer": "B",
+        "solution": "Cạnh huyền $NP=20$ cm. Hai cạnh góc vuông là $20\\sin41^\\circ$ và $20\\cos41^\\circ$. Chu vi xấp xỉ $48{,}22$ cm.",
+        "options": [
+          "$38$ cm",
+          "$48$ cm",
+          "$52$ cm",
+          "$61$ cm"
+        ]
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Hình chữ nhật $ABCD$ có $AB=18$ cm, $AD=24$ cm. Hai đường chéo cắt nhau tại $O$. Xét các phát biểu sau.",
+        "answer": "TTTF",
+        "solution": "Hai đường chéo bằng nhau và cắt nhau tại trung điểm của mỗi đường. Chúng dài $\\sqrt{18^2+24^2}=30$ cm, nên bốn đỉnh cách $O$ đúng $15$ cm. Đường thẳng $BD$ đi qua tâm, còn $AB$ là đường thẳng chứa một dây không qua tâm.",
+        "options": [
+          "$O$ là tâm đường tròn ngoại tiếp $ABCD$.",
+          "Bán kính của đường tròn ngoại tiếp bằng $15$ cm.",
+          "Đường thẳng $BD$ là một trục đối xứng của đường tròn ngoại tiếp.",
+          "Đường thẳng $AB$ là một trục đối xứng của đường tròn ngoại tiếp."
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong hệ trục $Oxy$, đường tròn tâm $O$ đi qua $P(2,1)$. Tính bình phương bán kính.",
+        "answer": "5",
+        "solution": "Theo công thức khoảng cách, $OP^2=2^2+1^2=5$. Bán kính tương ứng bằng $\\sqrt5$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Trình bày cách dựng đường tròn ngoại tiếp tam giác $ABC$ bằng thước và compa. Giải thích vì sao chỉ cần dùng hai cạnh để xác định tâm.\n\n![Hai đường trung trực của AB và BC cắt nhau tại tâm đường tròn](/assets/img/dropbox/tn9-xddtr-9.png)",
+        "answer": "Tâm là giao điểm hai đường trung trực của $AB$ và $BC$. Vẽ đường tròn tâm đó đi qua $A$.",
+        "solution": "Dựng hai trung trực của $AB$ và $BC$, gọi giao điểm là $O$. Theo tính chất đường trung trực, $OA=OB$ và $OB=OC$. Vậy đường tròn tâm $O$, bán kính $OA$, đi qua cả ba đỉnh. Mọi tâm ngoại tiếp phải nằm trên cả hai trung trực nên tâm là duy nhất.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho đường tròn đi qua đỉnh $O$ của góc vuông $xOy$ và cắt hai tia tại $A,B$ khác $O$. Lấy $M$ trên đường tròn và gọi $M'$ là ảnh của $M$ qua đối xứng trục $AB$. Chứng minh $M'$ vẫn thuộc đường tròn.",
+        "answer": "$M'$ thuộc đường tròn đã cho.",
+        "solution": "Góc $AOB$ bằng $90^\\circ$, nên $AB$ là đường kính. Đường thẳng chứa đường kính là một trục đối xứng của đường tròn. Nếu $I$ là tâm thì phép đối xứng giữ nguyên $I$ và cho $IM'=IM$.",
+        "options": []
+      }
+    ]
   }
 ]
