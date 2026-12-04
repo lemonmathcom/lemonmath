@@ -25607,5 +25607,409 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tnhdtv",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-vi-tri-tuong-doi-hai-duong-tron",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Vị trí tương đối của hai đường tròn",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 127–129, hướng dẫn 146–149. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai đường tròn có hai tâm phân biệt $O,O'$ và cắt nhau tại $A,B$. Đường nào luôn là trung trực của đoạn $AB$?",
+        "answer": "B",
+        "solution": "Cả $O$ và $O'$ đều cách đều $A,B$. Vì hai tâm phân biệt, đường nối tâm là đường trung trực cần tìm.",
+        "options": [
+          "$AB$",
+          "$OO'$",
+          "$OA$",
+          "$O'B$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai đường tròn tâm $O,O'$ có bán kính lần lượt là $13$ cm và $15$ cm. Dây chung $AB$ dài $24$ cm. Tìm mọi giá trị có thể của khoảng cách $OO'$.\n\n![Hai tâm trên hai phía của dây chung trong một cấu hình](/assets/img/dropbox/tn9-haidtr-2.png)",
+        "answer": "$4$ cm hoặc $14$ cm.",
+        "solution": "Gọi $I$ là trung điểm $AB$. Theo định lý Pythagore, $OI=sqrt{13^2-12^2}=5$ cm và $O'I=sqrt{15^2-12^2}=9$ cm. Nếu hai tâm nằm cùng phía đối với $AB$, khoảng cách là $9-5=4$ cm. Nếu hai tâm nằm khác phía như trong hình bản in, khoảng cách là $5+9=14$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai đường tròn tâm $O,O'$ cắt nhau tại $A,B$. Gọi $I$ là trung điểm của $OO'$. Đường thẳng qua $A$ vuông góc với $IA$ cắt lại hai đường tròn tại $C,D$ theo thứ tự. Chứng minh $AC=AD$.\n\n![Dây qua A cùng các hình chiếu M và N](/assets/img/dropbox/tn9-haidtr-3.png)",
+        "answer": "$AC=AD$.",
+        "solution": "Gọi $M,N$ là hình chiếu của $O,O'$ lên đường thẳng $CD$. Khi đó $M,N$ là trung điểm của các dây $AC,AD$. Hình chiếu của $I$ lên $CD$ là $A$. Phép chiếu vuông góc bảo toàn trung điểm nên $A$ là trung điểm $MN$. Vì vậy $MA=NA$ và $AC=AD$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai đường tròn bán kính $8$ cm và $5$ cm tiếp xúc ngoài. Một tiếp tuyến chung ngoài tiếp xúc hai đường tròn tại $A,B$. Tính $AB$ theo xentimét, làm tròn đến hàng phần trăm.\n\n![Tiếp tuyến chung ngoài của hai đường tròn bán kính 8 cm và 5 cm](/assets/img/dropbox/tn9-haidtr-5.png)",
+        "answer": "12,65",
+        "solution": "Hai tâm cách nhau $8+5=13$ cm. Trong tam giác vuông có cạnh huyền là đoạn nối tâm, một cạnh góc vuông bằng hiệu hai bán kính là $3$ cm và cạnh kia bằng $AB$. Vậy $AB=sqrt{13^2-3^2}=4sqrt{10}$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Gọi $O$ là trung điểm $AB$. Một đường thẳng qua $A$ cắt lại hai đường tròn $(O;OA)$ và $(B;BA)$ lần lượt tại $C,D$, với $C$ khác $B$.\n\n![Hai đường tròn tiếp xúc trong tại A và cát tuyến qua A](/assets/img/dropbox/tn9-haidtr-6.png)",
+        "answer": "TTFT",
+        "solution": "Hai đường tròn tiếp xúc trong vì $OB=BA-OA$. Góc $ACB$ vuông vì chắn đường kính $AB$, do đó $BC$ là đường vuông góc từ tâm $B$ đến dây $AD$. Vậy $C$ là trung điểm $AD$ và $OC$ là đường trung bình của tam giác $ABD$.",
+        "options": [
+          "Hai đường tròn tiếp xúc trong tại $A$.",
+          "$AC=CD$.",
+          "$OCperp BD$.",
+          "$BCperp AD$."
+        ]
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Hai đường tròn tâm $O,O'$ cắt nhau tại $A,B$. Đường thẳng qua $A$, khác $AB$, cắt lại hai đường tròn tại $C,D$. Gọi $AE,AF$ là hai đường kính tương ứng. Giả sử $A,B,C,D,E,F$ đôi một phân biệt.\n\n![Hai đường kính AE và AF và cát tuyến qua A](/assets/img/dropbox/tn9-haidtr-7.png)",
+        "answer": "TTFT",
+        "solution": "Các góc $ABE,ABF$ vuông, nên $E,B,F$ thẳng hàng. Hai góc $ACE,ADF$ cũng vuông nên $EC$ và $FD$ cùng vuông góc với $CD$. Đoạn $OO'$ nối trung điểm hai cạnh trong tam giác $AEF$, do đó $EF=2OO'$.",
+        "options": [
+          "Ba điểm $E,B,F$ thẳng hàng.",
+          "$ECparallel FD$.",
+          "$EF=3OO'$.",
+          "$OO'parallel EF$."
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai đường tròn bán kính $R$ cắt nhau tại $A,B$ và tâm mỗi đường tròn nằm trên đường tròn kia. Tứ giác $OAO'B$ có diện tích bao nhiêu?\n\n![Hai đường tròn cùng bán kính có dây chung AB](/assets/img/dropbox/tn9-haidtr-8.png)",
+        "answer": "A",
+        "solution": "Hai tam giác $OAO'$ và $OBO'$ đều có cạnh $R$, nằm khác phía đối với $OO'$. Tổng diện tích bằng $2cdot R^2sqrt3/4$.",
+        "options": [
+          "$R^2sqrt3/2$",
+          "$R^2sqrt3/3$",
+          "$R^2sqrt5$",
+          "$R^2sqrt5/2$"
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Hai đường tròn bán kính khác nhau tiếp xúc ngoài. Hai tiếp tuyến chung ngoài $AB,CD$ gặp nhau tại $I$, với $A,C$ trên đường tròn tâm $O$ và $B,D$ trên đường tròn tâm $O'$.\n\n![Hai tiếp tuyến chung ngoài cắt nhau tại I](/assets/img/dropbox/tn9-haidtr-9.png)",
+        "answer": "TTFT",
+        "solution": "Theo tính chất hai tiếp tuyến cắt nhau, $IA=IC$ và $IB=ID$. Hai tam giác cân $IAC,IBD$ có chung góc đỉnh nên đồng dạng và $AC$ song song $BD$. Do $IO$ và $IO'$ đều nằm trên phân giác góc giữa hai tiếp tuyến, hai góc ở tâm chắn các cặp tiếp điểm bằng nhau. Hai tam giác cân $AOC,BO'D$ vì vậy đồng dạng.",
+        "options": [
+          "$\triangle IBDsim\triangle IAC$.",
+          "$\triangle BO'Dsim\triangle AOC$.",
+          "$ACperp BD$.",
+          "$ACparallel BD$."
+        ]
+      },
+      {
+        "sourceNumber": "10",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai đường tròn bán kính $5$ cm và $3$ cm tiếp xúc ngoài. Tiếp tuyến chung ngoài $BC$ chạm hai đường tròn lần lượt tại $B,C$. Một đường tròn nhỏ nằm trong khoảng giữa hai đường tròn và đường thẳng $BC$, tiếp xúc cả ba, với tiếp điểm trên đoạn $BC$. Tính bán kính của nó theo xentimét, làm tròn đến hàng phần trăm.\n\n![Đường tròn nhỏ nằm giữa hai đường tròn lớn và tiếp tuyến chung](/assets/img/dropbox/tn9-haidtr-10.png)",
+        "answer": "0,95",
+        "solution": "Nếu hai đường tròn bán kính $u,v$ cùng phía đối với tiếp tuyến chung và tiếp xúc ngoài, khoảng cách giữa hai tiếp điểm trên tiếp tuyến là $sqrt{(u+v)^2-(u-v)^2}=2sqrt{uv}$. Áp dụng cho ba cặp rồi cộng hai đoạn nhỏ, ta có $sqrt{5r}+sqrt{3r}=sqrt{15}$, suy ra $r=15/(8+2sqrt{15})$ cm.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "tnhtnc",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-hinh-tru-hinh-non-va-hinh-cau",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Hình trụ, hình nón và hình cầu",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 116–122. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tf",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích và thể tích khối tròn xoay",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Một hình trụ có đường kính đáy $10$ cm và chiều cao $16$ cm. Dùng $\\pi=3{,}14$.\n\n![Hình trụ có đường kính đáy 10 cm và chiều cao 16 cm](/assets/img/dropbox/tn9-trunoncau-1.png)",
+        "answer": "TTFT",
+        "solution": "Bán kính bằng $5$ cm. Diện tích xung quanh bằng $2\\pi\\cdot5\\cdot16=502{,}4$ cm², diện tích toàn phần bằng $502{,}4+2\\pi\\cdot5^2=659{,}4$ cm² và thể tích bằng $\\pi\\cdot5^2\\cdot16=1256$ cm³.",
+        "options": [
+          "Bán kính đáy là $5$ cm.",
+          "Diện tích xung quanh là $502{,}4$ cm².",
+          "Diện tích toàn phần là $602{,}4$ cm².",
+          "Thể tích là $1256$ cm³."
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "mc",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích và thể tích khối tròn xoay",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hình trụ có hai tâm đáy $O,O'$ cách nhau $12$ cm. Một điểm $A$ trên đường tròn đáy tâm $O$ thỏa $AO'=13$ cm. Dùng $\\pi=3{,}14$. Diện tích xung quanh của hình trụ bằng bao nhiêu?\n\n![Hình trụ với đoạn chéo 13 cm và chiều cao 12 cm](/assets/img/dropbox/tn9-trunoncau-2.png)",
+        "answer": "B",
+        "solution": "Tam giác $AOO'$ vuông tại $O$. Bán kính đáy là $AO=\\sqrt{13^2-12^2}=5$ cm, nên diện tích xung quanh là $2\\pi\\cdot5\\cdot12=376{,}8$ cm².",
+        "options": [
+          "$356{,}8$ cm²",
+          "$376{,}8$ cm²",
+          "$387{,}8$ cm²",
+          "$406{,}6$ cm²"
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích và thể tích khối tròn xoay",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hình trụ có bán kính đáy $9$ cm và thể tích $2543{,}4$ cm³. Tính chiều cao theo xentimét, dùng $\\pi=3{,}14$.",
+        "answer": "10",
+        "solution": "Từ $V=\\pi r^2h$ suy ra $h=2543{,}4/(3{,}14\\cdot81)=10$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tf",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích và thể tích khối tròn xoay",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Chiều cao của một hình trụ bằng bán kính đáy. Diện tích xung quanh là $628$ cm². Dùng $\\pi=3{,}14$.",
+        "answer": "FTTF",
+        "solution": "Đặt $h=r$. Từ $2\\pi r^2=628$ suy ra $r^2=100$, nên $r=h=10$ cm. Diện tích đáy bằng $314$ cm², diện tích toàn phần bằng $628+628=1256$ cm², thể tích bằng $3140$ cm³.",
+        "options": [
+          "Bán kính đáy là $20$ cm.",
+          "Diện tích một đáy là $314$ cm².",
+          "Diện tích toàn phần là $1256$ cm².",
+          "Thể tích là $3100$ cm³."
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích và thể tích khối tròn xoay",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cho hình chữ nhật $ABCD$ có $AB=2a$, $BC=a$. Gọi $V_1,V_2$ lần lượt là thể tích hai khối trụ tạo thành khi quay hình chữ nhật một vòng quanh $AB$ và quanh $BC$. Quan hệ nào đúng?",
+        "answer": "C",
+        "solution": "Quay quanh $AB$, bán kính là $a$ và chiều cao là $2a$, nên $V_1=2\\pi a^3$. Quay quanh $BC$, bán kính là $2a$ và chiều cao là $a$, nên $V_2=4\\pi a^3$.",
+        "options": [
+          "$V_1=V_2$",
+          "$V_1=2V_2$",
+          "$V_2=2V_1$",
+          "$V_2=3V_1$"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "sa",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích và thể tích khối tròn xoay",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một bể thành đứng, có diện tích thiết diện ngang không đổi, cao $1{,}5$ m và ban đầu rỗng. Vòi cấp $5880$ lít mỗi giờ. Sau $10$ phút mực nước cao $1{,}2$ m. Tính dung tích bể theo mét khối.",
+        "answer": "1,225",
+        "solution": "Sau $10$ phút có $980$ lít, tức $0{,}98$ m³ nước. Thể tích tỉ lệ với chiều cao, nên dung tích là $0{,}98\\cdot1{,}5/1{,}2=1{,}225$ m³.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tf",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích và thể tích khối tròn xoay",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Hình nón có chiều cao $15$ dm và đường sinh $25$ dm. Dùng $\\pi=3{,}14$.",
+        "answer": "TTTF",
+        "solution": "Bán kính bằng $\\sqrt{25^2-15^2}=20$ dm. Diện tích xung quanh bằng $\\pi\\cdot20\\cdot25=1570$ dm², diện tích toàn phần bằng $1570+1256=2826$ dm². Thể tích bằng $\\pi\\cdot20^2\\cdot15/3=6280$ dm³.",
+        "options": [
+          "Bán kính đáy là $20$ dm.",
+          "Diện tích xung quanh là $1570$ dm².",
+          "Diện tích toàn phần là $2826$ dm².",
+          "Thể tích là $1884$ dm³."
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "sa",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích và thể tích khối tròn xoay",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường sinh của một hình nón dài $12$ cm và tạo với đường kính qua đầu mút của nó ở đáy một góc $60^\\circ$. Tính thể tích theo xentimét khối, dùng $\\pi=3{,}14$ và làm tròn đến hàng phần trăm.\n\n![Thiết diện qua trục của hình nón có đường sinh 12 cm](/assets/img/dropbox/tn9-trunoncau-8.png)",
+        "answer": "391,58",
+        "solution": "Trong thiết diện qua trục, bán kính là $12\\cos60^\\circ=6$ cm và chiều cao là $12\\sin60^\\circ=6\\sqrt3$ cm. Thể tích bằng $72\\sqrt3\\cdot3{,}14$ cm³. Giữ nguyên căn đến bước làm tròn cuối cùng.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "mc",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích và thể tích khối tròn xoay",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một khối gỗ hình trụ bán kính đáy $2$ dm, cao $6$ dm. Khoét đi một hình nón có đáy trùng với đáy trên của hình trụ và đỉnh tại tâm đáy dưới. Dùng $\\pi=3{,}14$. Thể tích gỗ còn lại là bao nhiêu?\n\n![Hình nón khoét vào khối trụ đồng trục](/assets/img/dropbox/tn9-trunoncau-9.png)",
+        "answer": "C",
+        "solution": "Hình nón và hình trụ có cùng bán kính đáy và chiều cao, nên phần còn lại bằng $2/3$ thể tích trụ. Kết quả là $16\\pi=50{,}24$ dm³.",
+        "options": [
+          "$40{,}26$ dm³",
+          "$48{,}25$ dm³",
+          "$50{,}24$ dm³",
+          "$52{,}44$ dm³"
+        ]
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/cylinders-and-cones",
+        "skill": "Tính diện tích và thể tích khối tròn xoay",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tam giác $ABC$ vuông tại $A$. Gọi $V_1,V_2,V_3$ là thể tích các khối tạo thành khi quay tam giác một vòng quanh $BC,AB,AC$ tương ứng. Chứng minh $1/V_1^2=1/V_2^2+1/V_3^2$.",
+        "answer": "$1/V_1^2=1/V_2^2+1/V_3^2$.",
+        "solution": "Đặt $a=BC$, $b=AC$, $c=AB$ và $K=\\pi b^2c^2/3$. Đường cao đến cạnh huyền bằng $bc/a$. Quay quanh $BC$ tạo hai hình nón chung đáy, tổng chiều cao $a$, nên $V_1=K/a$. Quay quanh $AB$ và $AC$ lần lượt cho $V_2=K/c$ và $V_3=K/b$. Kết luận theo $a^2=b^2+c^2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "12",
+        "type": "tl",
+        "lesson": "g9/spheres",
+        "skill": "Tính diện tích và thể tích hình cầu",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Quay tam giác đều cạnh $10$ cm và hình tròn nội tiếp của nó một vòng quanh đường cao. Tính thể tích phần bên trong hình nón và bên ngoài hình cầu, làm tròn đến xentimét khối.\n\n![Tam giác đều và đường tròn nội tiếp trước khi quay](/assets/img/dropbox/tn9-trunoncau-12.png)",
+        "answer": "Khoảng $126$ cm³.",
+        "solution": "Hình nón có bán kính đáy $5$ cm và chiều cao $5\\sqrt3$ cm. Bán kính hình cầu bằng bán kính nội tiếp của tam giác đều, tức $5\\sqrt3/3$ cm. Hiệu hai thể tích bằng $625\\pi\\sqrt3/27$ cm³, xấp xỉ $125{,}96$ cm³. Làm tròn ở bước cuối cho $126$ cm³.",
+        "options": []
+      },
+      {
+        "sourceNumber": "13",
+        "type": "tl",
+        "lesson": "g9/spheres",
+        "skill": "Tính diện tích và thể tích hình cầu",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một khối gỗ hình trụ bán kính đáy $4$ dm được khoét từ hai đáy hai hốc bán cầu. Mỗi hốc có vành trùng với đường tròn đáy tương ứng, và hai hốc vừa tiếp xúc nhau tại một điểm trên trục hình trụ. Tính tổng diện tích phần mặt gỗ còn lại.\n\n![Khối trụ có hai hốc bán cầu tiếp xúc nhau](/assets/img/dropbox/tn9-trunoncau-13.png)",
+        "answer": "$128\\pi$ dm².",
+        "solution": "Chiều cao hình trụ bằng tổng hai bán kính bán cầu, tức $8$ dm. Diện tích mặt xung quanh trụ là $2\\pi\\cdot4\\cdot8=64\\pi$ dm². Hai hốc đóng góp diện tích bằng diện tích một mặt cầu bán kính $4$ dm, tức $64\\pi$ dm². Cộng lại được $128\\pi$ dm².",
+        "options": []
+      },
+      {
+        "sourceNumber": "14",
+        "type": "mc",
+        "lesson": "g9/spheres",
+        "skill": "Tính diện tích và thể tích hình cầu",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một hình trụ có bán kính đáy $r$ và chiều cao $3r$. Thể tích hình trụ bằng bao nhiêu lần thể tích hình cầu bán kính $r$?",
+        "answer": "B",
+        "solution": "Thể tích hình trụ là $3\\pi r^3$ và thể tích hình cầu là $4\\pi r^3/3$. Tỉ số bằng $9/4$.",
+        "options": [
+          "$5/3$",
+          "$9/4$",
+          "$3/4$",
+          "$4/5$"
+        ]
+      },
+      {
+        "sourceNumber": "15",
+        "type": "mc",
+        "lesson": "g9/spheres",
+        "skill": "Tính diện tích và thể tích hình cầu",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một bình hình trụ bán kính đáy $12$ cm, cao $18$ cm, đang chứa đầy nước. Thả chìm một viên bi sắt hình cầu bán kính $6$ cm. Khi nước tràn xong, thể tích nước còn lại là bao nhiêu?\n\n![Viên bi chìm hoàn toàn trong bình](/assets/img/dropbox/tn9-trunoncau-15.png)",
+        "answer": "C",
+        "solution": "Viên bi cao $12$ cm, nằm hoàn toàn dưới mặt nước. Thể tích còn lại bằng $\\pi\\cdot12^2\\cdot18-4\\pi\\cdot6^3/3=2304\\pi$ cm³.",
+        "options": [
+          "$2194\\pi$ cm³",
+          "$2275\\pi$ cm³",
+          "$2304\\pi$ cm³",
+          "$2508\\pi$ cm³"
+        ]
+      }
+    ]
   }
 ]
