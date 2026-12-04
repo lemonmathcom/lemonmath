@@ -16495,5 +16495,482 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "vmhvts",
+    "lop": 12,
+    "loai": "de-luyen",
+    "slug": "vmo-toan-2019-ngay-1",
+    "tieu_de": "Đề luyện Toán 12 · Học sinh giỏi quốc gia 2019 · Ngày 1",
+    "phut": 180,
+    "nguon": "Đề chính thức ngày 13/1/2019, trang PDF 318 (trang in 313) của tuyển tập 118 đề Toán 12. Một số ý được đổi dạng.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1a",
+        "type": "mc",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $f:\\mathbb R\\to(0,+\\infty)$ liên tục, với $\\lim_{x\\to-\\infty}f(x)=\\lim_{x\\to+\\infty}f(x)=0$. Chọn lập luận xác nhận rằng $f$ đạt giá trị lớn nhất.",
+        "answer": "C",
+        "solution": "Vì $f(0)>0$ và hai giới hạn bằng $0$, chọn $L>0$ sao cho $f(x)<f(0)$ khi $\\lvert x\\rvert>L$. Trên $[-L;L]$, tính liên tục bảo đảm đạt giá trị lớn nhất, và giá trị này ít nhất bằng $f(0)$.",
+        "options": [
+          "Mọi hàm liên tục trên $\\mathbb R$ đều đạt giá trị lớn nhất.",
+          "Hai giới hạn bằng $0$ nên $f(0)$ nhất thiết là giá trị lớn nhất.",
+          "Ngoài một đoạn đủ lớn thì $f(x)<f(0)$, còn trên đoạn đó $f$ đạt cực đại toàn đoạn.",
+          "Giới hạn bằng $0$ nên giá trị lớn nhất của $f$ bằng $0$."
+        ]
+      },
+      {
+        "sourceNumber": "1b",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $f:\\mathbb R\\to(0,+\\infty)$ liên tục, có giới hạn bằng $0$ ở cả hai phía vô cực. Chứng minh có hai dãy $x_n<y_n$ cùng hội tụ tới một điểm và $f(x_n)=f(y_n)$ với mọi $n$.",
+        "answer": "Có thể chọn cả hai dãy tiến tới một điểm đạt giá trị lớn nhất.",
+        "solution": "Gọi $x_0$ là điểm đạt giá trị lớn nhất, tồn tại vì ngoài một đoạn đủ lớn thì $f<f(0)$. Nếu có các điểm cực đại toàn cục khác tiến đến $x_0$, chọn một điểm như vậy và $x_0$ làm hai đầu mỗi cặp, rồi xếp theo thứ tự. Nếu không, $x_0$ là một điểm cô lập trong tập đạt giá trị lớn nhất. Chọn $r_n\\downarrow0$ đủ nhỏ để $f(x_0-r_n),f(x_0+r_n)<f(x_0)$. Lấy mức trung gian giữa giá trị lớn hơn trong hai giá trị ở biên và $f(x_0)$. Tính liên tục cho một điểm ở mỗi phía của $x_0$ trong khoảng bán kính $r_n$ có cùng mức đó.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2a",
+        "type": "tf",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "TH",
+          "TH",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Cho $x_0=2,x_1=3,x_{n+2}=7x_{n+1}-x_n+280$. Đặt $N_n=x_nx_{n+1}+x_{n+1}x_{n+2}+x_{n+2}x_{n+3}+2018$. Xét các nhận định sau.",
+        "answer": "TTFT",
+        "solution": "Theo môđun $24$, các cặp liên tiếp lặp theo chu kỳ $(2,3),(3,11),(11,18),(18,11),(11,3),(3,2)$. Tính ở sáu vị trí cho $N_n\\equiv23\\pmod{24}$. Vậy $N_n$ nguyên tố cùng nhau với $24$ và không là số chính phương, vì bình phương của mọi đơn vị theo môđun $24$ bằng $1$. Ghép ước $d$ với $N_n/d$. Hai ước đều là đơn vị theo môđun $24$, nên $N_n/d\\equiv-d$. Mỗi cặp có tổng chia hết cho $24$.",
+        "options": [
+          "$N_n\\equiv23\\pmod{24}$ với mọi $n$.",
+          "Mọi ước dương $d$ của $N_n$ thỏa $d^2\\equiv1\\pmod{24}$.",
+          "Có chỉ số $n$ để $N_n$ là số chính phương.",
+          "Tổng các ước dương của $N_n$ chia hết cho $24$."
+        ]
+      },
+      {
+        "sourceNumber": "2b",
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $0\\le x_0<x_1\\le100$ là số nguyên và $x_{n+2}=7x_{n+1}-x_n+280$. Biết $x_nx_{n+1}+2019$ là số chính phương với vô số $n$. Tính $x_0+x_1$.",
+        "answer": "5",
+        "solution": "Đặt $u_n=x_n+56$, khi ấy $u_{n+2}=7u_{n+1}-u_n$ và $K=u_n^2-7u_nu_{n+1}+u_{n+1}^2$ bất biến. Với $T_n=(x_n+x_{n+1}-140)/3$, khai triển cho $T_n^2-(x_nx_{n+1}+2019)=(K+17109)/9$. Dãy $x_n$ tăng đến vô cực vì các số hạng không âm và $x_{n+2}-x_{n+1}=6x_{n+1}-x_n+280>280$. Do đó $T_n-\\sqrt{x_nx_{n+1}+2019}\\to0$. Nếu căn là số nguyên vô số lần thì ở các chỉ số đủ lớn đó nó phải bằng $T_n$, vì $T_n$ là bội của $1/3$. Suy ra $K=-17109$. Viết $a=u_0,b=u_1$, có $56\\le a<b\\le156$. Với $a$ cố định, $a^2-7ab+b^2$ giảm theo $b$ trong miền này. Nếu $a\\ge59$, giá trị không vượt $-5a^2-5a+1<-17109$. Với $a=56,57$, giá trị đích lần lượt nằm nghiêm ngặt giữa giá trị tại $b=61,62$ và $b=60,61$. Với $a=58$, đạt đúng tại $b=59$. Cuối cùng $(x_0,x_1)=(2,3)$ cho $x_n+x_{n+1}\\equiv2\\pmod3$ ở mọi bước theo truy hồi, nên $T_n$ nguyên và đẳng thức bình phương đúng cho mọi $n$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với đa thức $f=\\sum_i a_ix^i$, đặt $\\Gamma(f)=\\sum_i a_i^2$. Cho $P(x)=\\prod_{k=1}^{2020}(x+k)$. Chứng minh có ít nhất $2^{2019}$ đa thức phân biệt $Q$ bậc $2020$, có mọi hệ số dương và $\\Gamma(Q^n)=\\Gamma(P^n)$ với mọi số nguyên dương $n$.",
+        "answer": "Có thể chọn độc lập một trong hai nhân tử $x+k$ và $kx+1$ cho mỗi $k=2,\\ldots,2020$.",
+        "solution": "Hệ số hằng của $f(x)f(1/x)$ bằng $\\Gamma(f)$. Với từng $k$, tích $(x+k)(1/x+k)$ bằng $(kx+1)(k/x+1)$. Vì vậy chọn tùy ý dạng của mỗi nhân tử và giữ $x+1$ cho $k=1$, ta có $Q(x)Q(1/x)=P(x)P(1/x)$. Lũy thừa lên $n$ rồi lấy hệ số hằng được đẳng thức cần chứng minh. Các đa thức có hệ số dương và phân biệt vì mỗi lựa chọn đổi nghiệm $-k$ thành $-1/k$, và các nghiệm tương ứng với $k\\ge2$ không trùng giữa các cặp.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4a",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$, trên các tia $AB,AC,BC,BA,CA,CB$ lần lượt lấy $A_1,A_2,B_1,B_2,C_1,C_2$ với $AA_1=AA_2=BC$, $BB_1=BB_2=CA$, $CC_1=CC_2=AB$. Các cặp đường $(B_1B_2,C_1C_2),(C_1C_2,A_1A_2),(A_1A_2,B_1B_2)$ giao tại $A',B',C'$. Chứng minh $S_{A'B'C'}\\le S_{ABC}$.",
+        "answer": "$S_{A'B'C'}\\le S_{ABC}$.",
+        "solution": "Dùng vectơ vị trí và đặt $a=BC,b=CA,c=AB$. Gọi $X=B+C-A,Y=C+A-B,Z=A+B-C$. Khi ấy $A,B,C$ là trung điểm các cạnh $YZ,ZX,XY$. Xét điểm $U=A+(b-c)(C-B)/a$. Tích vô hướng của $U-B$ với tổng hai vectơ đơn vị theo $BA,BC$ bằng $b(1+\\cos B)$, đúng bằng giá trị tại $B_1,B_2$. Tương tự, tích vô hướng của $U-C$ với tổng hai vectơ đơn vị theo $CA,CB$ bằng $c(1+\\cos C)$. Do đó $U=A'$. Trên $ZY$, khoảng cách $ZA'=a+b-c$ và $YA'=a+c-b$, đúng với công thức đoạn tiếp tuyến của đường tròn nội tiếp tam giác $XYZ$. Tương tự $B',C'$ là hai tiếp điểm còn lại. Gọi $r,R$ là bán kính nội và ngoại tiếp $XYZ$, ba cạnh của tam giác tiếp điểm có độ dài $2r\\cos(X/2)$, $2r\\cos(Y/2)$, $2r\\cos(Z/2)$. Tính diện tích hai tam giác bằng tích ba cạnh chia bốn lần bán kính ngoại tiếp, rồi dùng $r=4R\\sin(X/2)\\sin(Y/2)\\sin(Z/2)$, cho $S_{A'B'C'}/S_{XYZ}=r/(2R)$. Bất đẳng thức Euler $R\\ge2r$ cho tỉ số không vượt $1/4$, còn $S_{ABC}=S_{XYZ}/4$.\n\nĐối chiếu cách dựng tam giác trung điểm với [lời giải của Nguyễn Văn Linh](https://nguyenvanlinh.wordpress.com/wp-content/uploads/2019/01/bai-4-vmo-2019.pdf).",
+        "options": []
+      },
+      {
+        "sourceNumber": "4b",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với cấu hình ở ý 4a, giả sử $ABC$ không cân. Gọi $I,H$ lần lượt là tâm nội tiếp và trực tâm $ABC$, $J$ là tâm ngoại tiếp $A'B'C'$. Các đường $AJ,BJ,CJ$ lần lượt cắt $BC,CA,AB$ tại $R,S,T$. Nếu các đường tròn $(AST),(BTR),(CRS)$ cùng qua $K$, chứng minh $IHJK$ là hình bình hành.",
+        "answer": "$\\overrightarrow{HJ}=\\overrightarrow{IK}$.",
+        "solution": "Dùng $X=B+C-A,Y=C+A-B,Z=A+B-C$ như ý a. Ba điểm $A',B',C'$ là các tiếp điểm của đường tròn nội tiếp $XYZ$, nên tâm đường tròn đó là $J$. Phép vị tự tâm trọng tâm $G$ với tỉ số $-1/2$ biến $XYZ$ thành $ABC$ và $J$ thành $I$, do đó $J=3G-2I$. Lấy tâm ngoại tiếp $O$ của $ABC$ làm gốc, trực tâm có vectơ vị trí $H=A+B+C=3G$. Do đó $\\overrightarrow{HJ}=-2\\overrightarrow{OI}$. Mặt khác $J=(aX+bY+cZ)/(a+b+c)$, cho tỉ số $BR/RC=(a+b-c)/(a+c-b)$. Vì vậy $R$ là ảnh của tiếp điểm đường tròn nội tiếp $ABC$ trên $BC$ qua trung điểm $BC$. Tương tự với $S,T$. Gọi $K'$ là ảnh của $I$ qua $O$. Vì hình chiếu của $O$ xuống các cạnh là các trung điểm, hình chiếu của $K'$ xuống $BC,CA,AB$ lần lượt là $R,S,T$. Do đó $K'$ thuộc ba đường tròn có đường kính $AK',BK',CK'$, chính là $(AST),(BTR),(CRS)$. Tại một điểm chung $K$, ba phương trình đường tròn đường kính cho $(K-A)\\cdot(K-K')=(K-B)\\cdot(K-K')=(K-C)\\cdot(K-K')=0$. Lấy hiệu từng cặp, $K-K'$ vuông góc với cả $AB$ và $AC$, nên $K=K'$. Do đó $\\overrightarrow{IK}=-2\\overrightarrow{OI}=\\overrightarrow{HJ}$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "hmtqgw",
+    "lop": 12,
+    "loai": "de-luyen",
+    "slug": "hsg-toan-12-tp-ho-chi-minh-chon-doi-tuyen-2018-ngay-1",
+    "tieu_de": "Đề luyện Toán 12 · Chọn đội tuyển TP. Hồ Chí Minh 2018–2019 · Ngày 1",
+    "phut": 180,
+    "nguon": "Đề chính thức ngày 26/9/2018, trang PDF 437 (trang in 432) của tuyển tập 118 đề Toán 12. Một số ý được đổi dạng.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1a",
+        "type": "tf",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "TH",
+          "TH",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Cho $a_1=3,a_2=7$ và $a_{n+2}=3a_{n+1}-a_n$. Xét các nhận định về tổng $\\sum_{k=1}^n a_k^2/7^k$.",
+        "answer": "TTFT",
+        "solution": "Hai nghiệm đặc trưng $r=(3+\\sqrt5)/2$ và $s=(3-\\sqrt5)/2$ có $r+s=3,rs=1$. Do đó $a_n^2$ là tổ hợp của các lũy thừa cơ số $r^2,s^2,1$, và $r^2<7$. Dãy bình phương có truy hồi đặc trưng $t^3-8t^2+8t-1$. Từ $a_1^2=9,a_2^2=49,a_3^2=324$, suy ra $\\sum_{k\\ge1}a_k^2z^k=(9z-23z^2+4z^3)/(1-8z+8z^2-z^3)$. Thế $z=1/7$ cho tổng vô hạn $142/3$. Các số hạng dương, nên tổng hữu hạn luôn nhỏ hơn giá trị đó.",
+        "options": [
+          "$a_3=18$.",
+          "Chuỗi vô hạn $\\sum_{k\\ge1}a_k^2/7^k$ hội tụ.",
+          "Tổng hữu hạn bằng $142/3$ tại một chỉ số $n$.",
+          "Tổng vô hạn bằng $142/3$."
+        ]
+      },
+      {
+        "sourceNumber": "1b",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $a_1=3,a_2=7$ và $a_{n+2}=3a_{n+1}-a_n$. Chứng minh $b_n=\\sum_{k=1}^n1/(a_ka_{k+1})$ có giới hạn hữu hạn và tìm giới hạn.",
+        "answer": "$(3\\sqrt5-5)/30$.",
+        "solution": "Truy hồi bảo toàn $a_k^2+a_{k+1}^2-3a_ka_{k+1}=-5$. Do đó $a_{k+2}/a_{k+1}-a_{k+1}/a_k=5/(a_ka_{k+1})$, cho $5b_n=a_{n+2}/a_{n+1}-7/3$. Hai nghiệm đặc trưng là $r=(3+\\sqrt5)/2$ và $s=(3-\\sqrt5)/2$. Hệ số của $r^{n-1}$ trong nghiệm tổng quát là $(7-3s)/(r-s)>0$ và $0<s<r$, nên tỉ số tiến tới $r$. Lấy giới hạn cho kết quả.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2a",
+        "type": "mc",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với $P(x)=x^3-3x$, đặt $a=2\\cos(2\\pi/13)$. Chọn hai số $b,c$ lập thành một chu trình gồm ba số phân biệt, theo thứ tự $P(a)=b,P(b)=c,P(c)=a$.",
+        "answer": "B",
+        "solution": "Công thức góc ba cho $P(2\\cos\\theta)=2\\cos3\\theta$. Nhân góc cơ sở lần lượt với $3,9,27$, và $27\\equiv1\\pmod{13}$. Các chỉ số $1,3,9$ khác nhau ngay cả khi đồng nhất cặp đối dấu theo môđun $13$, nên ba giá trị phân biệt.",
+        "options": [
+          "$b=2\\cos(4\\pi/13),\\ c=2\\cos(8\\pi/13)$",
+          "$b=2\\cos(6\\pi/13),\\ c=2\\cos(18\\pi/13)$",
+          "$b=2\\cos(8\\pi/13),\\ c=2\\cos(6\\pi/13)$",
+          "$b=2\\cos(18\\pi/13),\\ c=2\\cos(6\\pi/13)$"
+        ]
+      },
+      {
+        "sourceNumber": "2b",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với $P(x)=x^3-3x$, giả sử có ba chu trình $(a_i,b_i,c_i)$, $i=1,2,3$, gồm chín số thực đôi một phân biệt, sao cho $P(a_i)=b_i,P(b_i)=c_i,P(c_i)=a_i$. Đặt $S_i=a_i+b_i+c_i$. Chứng minh $\\sum_i S_i^2\\ne S_1S_2+S_2S_3+S_3S_1$.",
+        "answer": "Bất đẳng thức đúng vì ba tổng không thể cùng bằng nhau.",
+        "solution": "Các điểm tuần hoàn nằm trong $[-2;2]$, vì từ $x>2$ thì $P(x)>x$ và các lần lặp tiếp tục tăng, còn $x<-2$ thì tiếp tục giảm. Viết $x=2\\cos(2\\pi j/d)$. Công thức góc ba và $P^3(x)=x$ (lặp ba lần) cho $d=26$ hoặc $28$, vì $27\\theta\\equiv\\pm\\theta\\pmod{2\\pi}$. Liệt kê chu trình bằng cách nhân chỉ số với $3$ và đồng nhất $j$ với $-j$. Với $d=26$, các bộ là $(1,3,9),(2,6,8),(4,12,10),(5,11,7)$, tổng tương ứng thuộc $(2{,}30;2{,}31),(1{,}30;1{,}31),(-2{,}31;-2{,}30),(-1{,}31;-1{,}30)$. Với $d=28$, các bộ là $(1,3,9),(2,6,10),(4,12,8),(5,13,11)$, tổng thuộc $(2{,}64;2{,}65),(0{,}99;1{,}01),(-1{,}01;-0{,}99),(-2{,}65;-2{,}64)$. Các khoảng có thể kiểm bằng khai triển Taylor của $\\cos$ đến bậc $18$ với số dư không quá $\\pi^{20}/20!$, dùng $3{,}14159265<\\pi<3{,}14159266$. Tám khoảng rời nhau. Vì vậy ba chu trình khác nhau có các tổng khác nhau. Hiệu cần xét bằng $\\big((S_1-S_2)^2+(S_2-S_3)^2+(S_3-S_1)^2\\big)/2>0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3a",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho dây $AB$ khác đường kính của đường tròn $(O)$, $M$ là trung điểm cung nhỏ $AB$. Đường tròn $(O')$ tiếp xúc đoạn $AB$ và tiếp xúc trong với $(O)$ ở cung lớn $AB$, với $O'$ ở phía đối diện $M$ qua $AB$. Hai đường qua $M$ vuông góc $O'A,O'B$ lần lượt cắt $AB$ tại $C,D$. Chứng minh $AB=2CD$.",
+        "answer": "$CD=AB/2$.",
+        "solution": "Chọn đơn vị $AB/2$ và tọa độ $A=(-1,0),B=(1,0),M=(0,m),m>0$. Đặt $O=(0,c)$, bán kính $R$, nên $m=c+R$ và $R^2-c^2=1$. Viết $O'=(u,-r)$ với $r>0$. Điều kiện tiếp xúc trong $u^2+(c+r)^2=(R-r)^2$ cho $u^2+2mr=1$, do đó $\\lvert u\\rvert<1$. Từ hai phương vuông góc, hoành độ giao với $AB$ lần lượt là $-mr/(1+u)=-(1-u)/2$ và $mr/(1-u)=(1+u)/2$. Hiệu bằng $1$, đúng bằng nửa $AB$ trong hệ đơn vị này.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3b",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho dây $AB$ khác đường kính của $(O)$, $M$ là trung điểm cung nhỏ $AB$. Đường tròn $(O')$ tiếp xúc đoạn $AB$ và tiếp xúc trong với $(O)$ ở cung lớn, với $O'$ ở phía đối diện $M$ qua $AB$. Lấy $T\\in(O')$ sao cho $\\angle ATB=90^\\circ$. Tiếp tuyến tại $T$ cắt đoạn $AB$ ở $N$, và $MN$ cắt $(O)$ lần nữa ở $K$. Đường tròn qua $M,K$ tiếp xúc ngoài với $(O')$ tại $S$. Chứng minh $S$ thuộc một đường tròn cố định.",
+        "answer": "$S$ thuộc ảnh của đường tròn đường kính $AB$ qua phép nghịch đảo tâm $M$ có công suất $MA^2$.",
+        "solution": "Lấy $AB/2$ làm đơn vị, đặt $M=(0,m)$, $O'=(u,-r)$ như ở ý a. Từ tiếp xúc trong có $u^2+2mr=1$, nên công suất của $M$ với $(O')$ là $u^2+(m+r)^2-r^2=1+m^2=MA^2$. Phép nghịch đảo tâm $M$ công suất $MA^2$ do đó bảo toàn $(O')$, cố định $A,B$, và biến $(O)$ thành đường thẳng $AB$. Nó biến $K$ thành $N$ và biến đường tròn qua $M,K$ tiếp xúc ngoài với $(O')$ thành một tiếp tuyến của $(O')$ qua $N$. Tiếp tuyến ấy khác $AB$ vì đường tròn ban đầu khác $(O)$, vốn tiếp xúc trong với $(O')$. Vậy nó chính là $NT$ và $S$ là ảnh của $T$. Mọi $T$ thuộc đường tròn đường kính $AB$. Vì $AB$ khác đường kính của $(O)$, $M$ không nằm trên đường tròn đường kính $AB$, nên ảnh nghịch đảo là một đường tròn cố định.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4a",
+        "type": "sa",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Gọi hai điểm nguyên khác $O$ là thân thiết khi tích vô hướng hai vectơ vị trí thuộc $[-1;1]$. Có bao nhiêu điểm nguyên $M(x,y)$ với $\\lvert x\\rvert,\\lvert y\\rvert\\le19$, thân thiết với $N(3,7)$?",
+        "answer": "16",
+        "solution": "Ta cần $3x+7y=k$ với $k=-1,0,1$. Với $k=0$, nghiệm có dạng $(7t,-3t)$ với $t=\\pm1,\\pm2$ sau khi bỏ $O$. Với $k=1$, nghiệm là $(-2+7t,1-3t)$ với $t=-2,-1,0,1,2,3$. Trường hợp $k=-1$ có sáu điểm đối xứng qua $O$. Tổng cộng $4+6+6=16$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4b",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Gọi hai điểm nguyên khác $O$ là thân thiết khi tích vô hướng hai vectơ vị trí thuộc $[-1;1]$. Tìm số điểm nguyên đôi một thân thiết lớn nhất.",
+        "answer": "6.",
+        "solution": "Có nhiều nhất bốn vectơ nguyên độ dài $1$. Với hai vectơ còn lại, độ dài mỗi vectơ ít nhất $\\sqrt2$, nên giá trị tuyệt đối của cosin góc giữa chúng không vượt $1/2$. Như vậy các đường thẳng chúng sinh ra có khoảng cách góc ít nhất $60^\\circ$ trong không gian góc có chu vi $180^\\circ$. Nếu có ba đường như thế, cả ba khe góc đều bằng $60^\\circ$. Khi ấy mỗi cặp vectơ phải có tích hai độ dài đúng $2$, tức mọi vectơ có độ dài $\\sqrt2$. Chỉ có hai đường thẳng sinh bởi vectơ nguyên độ dài $\\sqrt2$, nên điều này không thể xảy ra. Có thể đạt sáu điểm bằng bốn vectơ đơn vị theo hai trục cùng $(1,1)$ và $(1,-1)$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "hmtqgx",
+    "lop": 12,
+    "loai": "de-luyen",
+    "slug": "hsg-toan-12-tp-ho-chi-minh-chon-doi-tuyen-2018-ngay-2",
+    "tieu_de": "Đề luyện Toán 12 · Chọn đội tuyển TP. Hồ Chí Minh 2018–2019 · Ngày 2",
+    "phut": 180,
+    "nguon": "Đề chính thức ngày 27/9/2018, trang PDF 438 (trang in 433) của tuyển tập 118 đề Toán 12. Một số ý được đổi dạng.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1a",
+        "type": "tf",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "TH",
+          "TH",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Cho $f:\\mathbb R\\to\\mathbb R$ thỏa $(f(x^3+x))^2\\le f(2x)+2$ và $(f(-2x))^3\\ge3f(-x^3-x)+2$ với mọi $x$. Xét tính đúng, sai của các nhận định sau.",
+        "answer": "FTFF",
+        "solution": "Với $x=-1,0,1$ ta có $x^3+x=2x$. Hai bất đẳng thức, xét cả $x$ lẫn $-x$, buộc mọi $u\\in\\{f(-2),f(0),f(2)\\}$ thỏa $u^2\\le u+2$ và $u^3\\ge3u+2$. Điều kiện đầu cho $-1\\le u\\le2$. Điều kiện sau là $(u-2)(u+1)^2\\ge0$, nên $u=-1$ hoặc $u=2$. Ba đầu vào chỉ có tối đa hai giá trị ảnh.",
+        "options": [
+          "$f(-2),f(0),f(2)$ đều bằng $0$.",
+          "$f(-2),f(0),f(2)$ đều thuộc $\\{-1,2\\}$.",
+          "$f(-2),f(0),f(2)$ đều thuộc $\\{-2,1\\}$.",
+          "$f(-2),f(0),f(2)$ phải đôi một khác nhau."
+        ]
+      },
+      {
+        "sourceNumber": "1b",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $f:\\mathbb R\\to\\mathbb R$ thỏa $(f(x^3+x))^2\\le f(2x)+2$ và $(f(-2x))^3\\ge3f(-x^3-x)+2$ với mọi $x$. Chứng minh $f(y)\\ge-1$ với mọi $y$.",
+        "answer": "$f(y)\\ge-1$ với mọi $y$.",
+        "solution": "Bất đẳng thức đầu cho $f\\ge-2$ trên $\\mathbb R$. Nếu có $f(y_0)<-1$, đặt $y_{n+1}=(y_n/2)^3+y_n/2$. Bất đẳng thức thứ hai tại $x=-y_n/2$ cho $f(y_{n+1})\\le(f(y_n)^3-2)/3<f(y_n)$, vì $(f(y_n)-2)(f(y_n)+1)^2<0$. Dãy giá trị giảm, bị chặn dưới bởi $-2$, nên hội tụ đến $L<-1$. Lấy giới hạn được $L\\le(L^3-2)/3$, tức $(L-2)(L+1)^2\\ge0$, mâu thuẫn.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2a",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tam giác nhọn $ABC$ không cân nội tiếp $(O)$. Đường tròn $(J)$ qua $B,C$ cắt $AB,AC$ lần lượt tại $D,E$. Hai đường tròn qua $D,E$ tiếp xúc đường thẳng $BC$ lần lượt tại hai điểm phân biệt $R,S$. Gọi $M$ là giao điểm thứ hai của $(ADE)$ và $(O)$. Chứng minh $(RSM)$ đi qua trực tâm tam giác $ARS$.",
+        "answer": "Trực tâm tam giác $ARS$ thuộc đường tròn $(RSM)$.",
+        "solution": "Chọn $BC$ làm trục hoành, $B=(b,0),C=(c,0),A=(a,h)$. Đặt $W=DE\\cap BC=(w,0)$. Điểm $W$ hữu hạn vì $AD\\cdot AB=AE\\cdot AC$, còn $DE\\parallel BC$ sẽ cho $AB=AC$. Ba trục đẳng phương $DE,BC,AM$ đồng quy tại $W$. Đặt $d^2=(w-b)(w-c)$. Công suất của $W$ với $(J)$ và hai đường tròn tiếp xúc cho $WR^2=WS^2=d^2$. Vậy $R,S$ có hoành độ $w\\pm d$. Đặt $K=(a-w)^2+h^2$. Trên đường $WA$ viết $X=W+t(A-W)$. Giao với $(O)$ cho một phương trình bậc hai hệ số đầu $K$, hằng số $d^2$, có nghiệm $1$ tại $A$, nên nghiệm tại $M$ là $t=d^2/K$. Thế $M$ vào đường tròn tâm $(w,z)$ qua $R,S$, được $2hz=d^2-K$. Trực tâm $ARS$ là $(a,y)$, với $hy=d^2-(a-w)^2$ từ đường cao qua $R$. Vậy $2z=y-h$. Thay $(a,y)$ vào phương trình $(x-w)^2+Y^2-2zY-d^2=0$, vế trái bằng $(a-w)^2+hy-d^2=0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2b",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với cấu hình sau, chứng minh tâm của $(RSM)$ thuộc một đường thẳng cố định. Tam giác nhọn $ABC$ không cân nội tiếp $(O)$. Đường tròn $(J)$ qua $B,C$ cắt $AB,AC$ ở $D,E$. Các đường tròn qua $D,E$ tiếp xúc $BC$ tại hai điểm phân biệt $R,S$. Điểm $M$ là giao điểm khác $A$ của $(ADE)$ và $(O)$.",
+        "answer": "Với $A=(a,h),B=(b,0),C=(c,0)$, đường thẳng cố định có phương trình $2hy=(2a-b-c)x+bc-a^2-h^2$.",
+        "solution": "Đặt $W=DE\\cap BC=(w,0)$ và $d^2=(w-b)(w-c)$. Bằng các trục đẳng phương, $W$ còn thuộc $AM$ và $WR^2=WS^2=d^2$, nên tâm $(RSM)$ có dạng $(w,y)$. Trên $WA$, viết $X=W+t(A-W)$. Phương trình giao với $(O)$ có tích hai nghiệm $d^2/((a-w)^2+h^2)$, trong đó nghiệm ứng với $A$ bằng $1$. Dùng nghiệm còn lại cho $M$ trong phương trình $(RSM)$, thu được $2hy=d^2-(a-w)^2-h^2$. Khai triển biểu thức bên phải cho $(2a-b-c)w+bc-a^2-h^2$. Các hệ số chỉ phụ thuộc $A,B,C$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3a",
+        "type": "mc",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm và tính xác suất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Có bao nhiêu hoán vị $(a_1,\\ldots,a_{164})$ của $1,\\ldots,164$ sao cho $a_i\\ne i$ và $a_i\\equiv i\\pmod{41}$ với mỗi $i$?",
+        "answer": "D",
+        "solution": "Có $41$ lớp dư, mỗi lớp gồm bốn phần tử và phải được hoán vị độc lập, không điểm cố định. Theo nguyên lý bao hàm loại trừ, số hoán vị không điểm cố định trên bốn phần tử là $4!-4\\cdot3!+6\\cdot2!-4+1=9$. Nhân trên các lớp cho $9^{41}$.",
+        "options": [
+          "$4^{41}$",
+          "$6^{41}$",
+          "$9^4$",
+          "$9^{41}$"
+        ]
+      },
+      {
+        "sourceNumber": "3b",
+        "type": "tl",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm và tính xác suất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Có tồn tại một hoán vị của $1,\\ldots,164$ sao cho mọi tổng riêng phần đều đồng dư một số chính phương theo môđun $41$ không?",
+        "answer": "Có.",
+        "solution": "Trong một khối dài $41$, chọn thứ tự các số dư $2k+1$ với $k=0,\\ldots,40$. Đây là mọi lớp dư đúng một lần. Tổng từ $k=0$ đến $j-1$ bằng $j^2$, và tổng cả khối bằng $41^2\\equiv0\\pmod{41}$. Lặp thứ tự lớp dư ấy bốn lần, mỗi lần lấy một đại diện khác nhau của từng lớp trong $1,\\ldots,164$. Mỗi tổng riêng phần do đó đồng dư $j^2$, với $j$ là số phần tử đã đi qua trong khối hiện tại.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "sa",
+        "lesson": "g12/review-statistics-probability",
+        "skill": "Đếm và tính xác suất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Có $100$ đại biểu, không có ba người đôi một quen nhau. Mỗi người quen không quá $n$ người khác và với mỗi $k=1,\\ldots,n$ đều có ít nhất một người quen đúng $k$ người. Tính giá trị lớn nhất của $n$.",
+        "answer": "66",
+        "solution": "Xét người có $n$ người quen. Những người quen của họ đôi một không quen nhau, nên mỗi người trong nhóm $n$ chỉ có thể quen tối đa $100-n$ người. Nếu $n>50$, các bậc $101-n,\\ldots,n$ phải do $2n-100$ người trong nhóm còn lại thực hiện, cho $2n-100\\le100-n$, tức $n\\le66$. Để đạt $66$, chia thành hai nhóm $34$ và $66$. Đánh số nhóm lớn từ $1$ đến $66$. Cho từng người ở nhóm nhỏ quen một đoạn đầu của nhóm lớn, với $34$ độ dài khác nhau $1,2,35,36,\\ldots,66$. Không có tam giác quen biết. Bậc trong nhóm lớn nhận mọi giá trị từ $1$ đến $34$ vì các độ dài khác nhau, còn nhóm nhỏ có các bậc từ $35$ đến $66$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "dnhsgt",
+    "lop": 12,
+    "loai": "de-luyen",
+    "slug": "hsg-toan-12-dong-nai-chon-doi-du-tuyen-2017",
+    "tieu_de": "Đề luyện Toán 12 · Đồng Nai chọn đội dự tuyển HSG quốc gia 2018",
+    "phut": 180,
+    "nguon": "Đề chính thức ngày 28/9/2017, trang PDF 679 (trang in 674) của tuyển tập 118 đề Toán 12. Một số ý được đổi dạng.",
+    "sourcePath": "Lớp 12/118 Đề thi học sinh giỏi toán lớp 12 Cấp trường Huyện Tỉnh Quốc Gia 2017,2018,2019,2020.pdf",
+    "questions": [
+      {
+        "sourceNumber": "1.1",
+        "type": "tf",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "TH",
+          "TH",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Cho $x_1=a>0$ và $x_{n+1}=x_n+n/x_n$ với $n\\ge1$. Xét các nhận định sau.",
+        "answer": "TTTF",
+        "solution": "Mọi số hạng dương. AM-GM cho $x_2=a+1/a\\ge2$. Với $n\\ge2$, hàm $t+n/t$ tăng trên $[n;+\\infty)$, nên nếu $x_n\\ge n$ thì $x_{n+1}\\ge n+1$. Điều kiện ở $n=1$ có thể không đúng, chẳng hạn $a=1/2$.",
+        "options": [
+          "$x_2\\ge2$.",
+          "Với $n\\ge2$, nếu $x_n\\ge n$ thì $x_{n+1}\\ge n+1$.",
+          "$x_n\\ge n$ với mọi $n\\ge2$.",
+          "Luôn có $x_1\\ge1$."
+        ]
+      },
+      {
+        "sourceNumber": "1.2",
+        "type": "sa",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $x_1=a>0$ và $x_{n+1}=x_n+n/x_n$. Tính $\\lim_{n\\to+\\infty}x_n/n$.",
+        "answer": "1",
+        "solution": "AM-GM rồi quy nạp cho $x_n\\ge n$ khi $n\\ge2$: hàm $t+n/t$ tăng trên $[n;+\\infty)$ và tại $t=n$ bằng $n+1$. Do $0<n/x_n\\le1$, dãy $x_n-n$ từ $n=2$ không tăng và không âm, nên bị chặn. Chia cho $n$ được giới hạn $x_n/n=1+(x_n-n)/n\\to1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tl",
+        "lesson": "g12/review-functions-derivatives",
+        "skill": "Phân tích hàm số và đồ thị",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm mọi hàm $f:\\mathbb R\\to\\mathbb R$ sao cho $f(xf(y)-yf(x))=f(xy)-xy$ với mọi $x,y\\in\\mathbb R$.",
+        "answer": "$f(t)=t$ hoặc $f(t)=\\lvert t\\rvert$.",
+        "solution": "Đặt $c=f(0)$. Chọn $x=y$ được $f(x^2)=x^2+c$. Chọn $y=0$ được $f(xc)=c$ với mọi $x$. Nếu $c\\ne0$ thì $f$ hằng, trái với công thức tại các số chính phương, nên $c=0$ và $f(t)=t$ khi $t\\ge0$. Với $x>0,y<0$, đặt $g(y)=f(y)-y$. Phương trình và phương trình đổi chỗ $x,y$ cho $f(xg(y))=f(-xg(y))=g(xy)$. Một trong hai đối số bằng $x\\lvert g(y)\\rvert\\ge0$, nên $g(xy)=x\\lvert g(y)\\rvert$. Lấy $y=-1$ cho $g(t)=-kt$ với mọi $t<0$, trong đó $k=\\lvert g(-1)\\rvert\\ge0$. Nếu $k=0$ thì $f(t)=t$. Nếu $k>0$ thì $xg(-1)$ chạy qua mọi số dương, buộc $f$ chẵn, tức $f(t)=\\lvert t\\rvert$. Thay lại, hàm đồng nhất cho hai vế bằng $0$. Với hàm trị tuyệt đối, cả hai vế bằng $0$ khi $xy\\ge0$ và bằng $2\\lvert xy\\rvert$ khi $xy<0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3.1",
+        "type": "mc",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dựng hai tam giác cân $ABP,ACQ$ ra ngoài tam giác $ABC$, với $AB=AP,AC=AQ$ và $\\angle BAP=\\angle CAQ=30^\\circ$. Gọi $R=BQ\\cap CP$ và $O$ là tâm ngoại tiếp $BCR$. Tính góc nhỏ $\\angle BOC$.",
+        "answer": "C",
+        "solution": "Chọn chiều dương sao cho từ $AB$ đến $AC$ là ngược kim đồng hồ. Lấy $A$ làm gốc và ký hiệu $R_\\theta$ là phép quay góc $\\theta=30^\\circ$. Khi đó $\\overrightarrow{AQ}=R_\\theta\\overrightarrow{AC}$ và $\\overrightarrow{AP}=R_{-\\theta}\\overrightarrow{AB}$. Suy ra $\\overrightarrow{BQ}=-R_\\theta\\overrightarrow{CP}$. Hai đường $BQ,CP$ tạo góc $30^\\circ$, nên góc ở tâm nhỏ chắn dây $BC$ bằng $60^\\circ$.",
+        "options": [
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$",
+          "$90^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "3.2",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dựng hai tam giác cân $ABP,ACQ$ ra ngoài $ABC$ với $AB=AP,AC=AQ$ và $\\angle BAP=\\angle CAQ=30^\\circ$. Đặt $R=BQ\\cap CP$, $O$ là tâm ngoại tiếp tam giác $BCR$. Chứng minh $OA\\perp PQ$.",
+        "answer": "$\\overrightarrow{AO}\\cdot\\overrightarrow{PQ}=0$.",
+        "solution": "Chọn $A$ làm gốc và chiều dương từ $AB$ đến $AC$. Gọi $u=\\overrightarrow{AB},v=\\overrightarrow{AC}$, $J$ là phép quay $90^\\circ$ và $R_\\theta$ là phép quay $\\theta=30^\\circ$. Từ $\\overrightarrow{BQ}=-R_\\theta\\overrightarrow{CP}$, góc định hướng từ $RB$ đến $RC$ bằng $-\\theta$ theo môđun $180^\\circ$. Do đó góc từ $OB$ tới $OC$ bằng $-2\\theta$ theo môđun $360^\\circ$. Suy ra tâm nằm về bên phải của dây có hướng $BC$ và có vectơ vị trí $(u+v)/2-(\\sqrt3/2)J(v-u)$. Mặt khác $\\overrightarrow{PQ}=R_\\theta v-R_{-\\theta}u=(\\sqrt3/2)(v-u)+(1/2)J(u+v)$. Nhân vô hướng hai biểu thức, các tích tự vuông góc bằng $0$ và hai số hạng còn lại triệt tiêu vì phép quay bảo toàn tích vô hướng.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g12/review-trig-exp-log-sequences",
+        "skill": "Giải bài toán mũ, logarit và phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm mọi số nguyên tố $p$ và số nguyên $0\\le x<p$ sao cho $P(x)=x^5+5x^4+5x^3+5x^2+1$ và $Q(x)=x^5+5x^4+3x^3-5x^2-1$ cùng chia hết cho $p$.",
+        "answer": "$(p,x)=(5,4)$ hoặc $(17,13)$.",
+        "solution": "Với $p=2$, thử $x=0,1$ thấy $P$ đều lẻ. Với $p$ lẻ, hiệu $P-Q$ cho $x^3+5x^2+1\\equiv0\\pmod p$. Lấy $P$ theo hệ thức này, được $P\\equiv -21x^2-4\\pmod p$, nên $p\\ne3,7$ và $21x^2\\equiv-4$. Nhân $x^3+5x^2+1\\equiv0$ với $21$ rồi thay hệ thức cho $4x\\equiv1$. Kết hợp hai hệ thức được $p$ chia hết $85$, tức $p=5$ hoặc $17$. Lấy nghịch đảo của $4$ cho $x=4$ hoặc $13$ tương ứng, và thay lại vào hai hệ thức xác nhận nghiệm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tl",
+        "lesson": "g12/review-space-geometry",
+        "skill": "Giải bài toán hình học",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $2017$ điểm phân biệt $P_1,\\ldots,P_{2017}$ nằm trong hình tròn tâm $P_1$ bán kính $1$. Đặt $x_k$ là khoảng cách từ $P_k$ đến điểm gần nó nhất trong các điểm còn lại. Chứng minh $\\sum_{k=1}^{2017}x_k^2\\le9$.",
+        "answer": "$\\sum_{k=1}^{2017}x_k^2\\le9$.",
+        "solution": "Mỗi $x_k\\le1$: với $k>1$ có thể so sánh khoảng cách tới $P_1$, còn $k=1$ có thể so sánh với bất kỳ điểm khác. Vẽ đĩa tâm $P_k$ bán kính $x_k/2$. Hai đĩa có phần trong rời nhau vì $P_iP_j\\ge\\max\\{x_i,x_j\\}\\ge(x_i+x_j)/2$. Mọi đĩa đều nằm trong đĩa tâm $P_1$ bán kính $3/2$. So sánh diện tích được $(\\pi/4)\\sum_k x_k^2\\le9\\pi/4$.",
+        "options": []
+      }
+    ]
   }
 ]
