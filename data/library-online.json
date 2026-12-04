@@ -21234,5 +21234,201 @@
         ]
       }
     ]
+  },
+  {
+    "ma": "tnptbh",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-nhan-dang-va-giai-phuong-trinh-bac-hai",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Nhận dạng và giải phương trình bậc hai",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 37–39. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các phép chuyển về dạng phương trình bậc hai sau.",
+        "answer": "TTFT",
+        "solution": "Chuyển vế trực tiếp ở A và B. Khai triển tích ở C cho hệ số của $x$ là $\\sqrt2-\\sqrt5$, không phải $-\\sqrt3$. Tích ở D là hiệu hai bình phương.",
+        "options": [
+          "$x^2+3=4x+m$ tương đương $x^2-4x+3-m=0$.",
+          "$\\sqrt3\\,x-4\\sqrt3=x^2+1$ tương đương $x^2-\\sqrt3\\,x+4\\sqrt3+1=0$.",
+          "$(x-\\sqrt5)(x+\\sqrt2)=0$ tương đương $x^2-\\sqrt3\\,x-\\sqrt{10}=0$.",
+          "$(2x-\\sqrt3/2)(2x+\\sqrt3/2)=0$ tương đương $4x^2-3/4=0$."
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét tập nghiệm thực của ba phương trình sau.",
+        "answer": "TTFF",
+        "solution": "Hai phương trình đầu lần lượt cho $x^2=9$ và $x^2=25$, đều có hai nghiệm đối nhau. Phương trình cuối cho $x^2=-4$, vô nghiệm.",
+        "options": [
+          "$x^2-9=0$ có tập nghiệm $\\{-3,3\\}$.",
+          "$5x^2-125=0$ có tập nghiệm $\\{-5,5\\}$.",
+          "$-3x^2-12=0$ có tập nghiệm $\\{-2,2\\}$.",
+          "$5x^2-125=0$ chỉ có một nghiệm thực."
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét bốn kết luận về nghiệm thực sau.",
+        "answer": "TTFT",
+        "solution": "Đặt $x$ làm nhân tử chung. Ở C, nghiệm khác $0$ là $\\sqrt{18}/3=\\sqrt2$. Ở D, $5+2\\sqrt6=(\\sqrt3+\\sqrt2)^2$, nên nghiệm khác $0$ là $\\sqrt3+\\sqrt2$.",
+        "options": [
+          "$x^2+5x=0$ có nghiệm $0,-5$.",
+          "$2x^2+x/3=0$ có nghiệm $0,-1/6$.",
+          "$-3x^2+\\sqrt{18}\\,x=0$ có nghiệm $0,-\\sqrt3$.",
+          "$(\\sqrt3+\\sqrt2)x^2-(5+2\\sqrt6)x=0$ có nghiệm $0,\\sqrt3+\\sqrt2$."
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Xét (1) $(x^2+1)^2-3x^3=0$, (2) $-2x^2(x-1/x)=0$ với $x\\ne0$, (3) $(x+3)(x-1/3)=0$ và (4) $(4x+5)(4x-5)=0$. Cặp nào có vế trái là đa thức bậc hai sau khi khai triển và thu gọn?",
+        "answer": "B",
+        "solution": "Bậc của các biểu thức lần lượt là $4,3,2,2$. Riêng (2) thu gọn thành $-2x^3+2x$ trên miền đã cho.",
+        "options": [
+          "(1) và (2)",
+          "(3) và (4)",
+          "(1) và (3)",
+          "(2) và (4)"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "sa",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm nghiệm của $x^2-8x+16=0$.",
+        "answer": "4",
+        "solution": "Vế trái là $(x-4)^2$, nên nghiệm kép bằng $4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "mc",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tập nghiệm của $x^2-7x+6=0$ là gì?",
+        "answer": "C",
+        "solution": "Phân tích thành $(x-1)(x-6)=0$, được $x=1$ hoặc $x=6$.",
+        "options": [
+          "$\\{-2,3\\}$",
+          "$\\{-1,5\\}$",
+          "$\\{1,6\\}$",
+          "$\\varnothing$"
+        ]
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải phương trình $x^2+2x-5=0$ ghi ở câu 7 trong bản in.",
+        "answer": "$x=-1\\pm\\sqrt6$.",
+        "solution": "Hoàn thành bình phương được $(x+1)^2=6$. Hai nghiệm đều thực và khác nhau. Không có phương án khớp, và phương trình in trong nhóm dữ kiện phía trên cũng khác câu 7.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải phương trình $x^2-10x+28=0$ ghi ở câu 8 trong bản in.",
+        "answer": "Vô nghiệm thực.",
+        "solution": "Vế trái bằng $(x-5)^2+3$, luôn dương. Phương trình in trong nhóm dữ kiện phía trên khác câu 8, nhưng cả hai đều vô nghiệm trong tập số thực.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "sa",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Phương trình $(x-2/5)(x^2+2x+3)=0$ có bao nhiêu nghiệm thực?",
+        "answer": "1",
+        "solution": "Thừa số $x^2+2x+3=(x+1)^2+2$ luôn dương. Chỉ còn nghiệm $x=2/5$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Phân tích thành nhân tử rồi giải $x^2-4x+4-9(x^2+4x+4)=0$.",
+        "answer": "$x=-4$ hoặc $x=-1$.",
+        "solution": "Vế trái là $(x-2)^2-[3(x+2)]^2$. Tách hiệu hai bình phương được $(-2x-8)(4x+4)$. Cho từng nhân tử bằng $0$ được hai nghiệm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "Ghi chú",
+        "type": "tf",
+        "lesson": "g9/review-quadratic-vieta",
+        "skill": "Giải và phân tích phương trình bậc hai",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Với phương trình $ax^2+bx+c=0$, $a\\ne0$, xét các phát biểu về biệt thức.",
+        "answer": "TFTT",
+        "solution": "Nếu $ac<0$ thì $b^2-4ac>0$. Dấu của $a$ và $b$ riêng lẻ không bảo đảm điều đó, chẳng hạn $x^2-x+1=0$ có biệt thức $-3$. Ghi chú ở trang PDF 39 đã nhầm cặp hệ số. Nếu $b=2b'$ thì $\\Delta=4((b')^2-ac)$.",
+        "options": [
+          "$\\Delta=b^2-4ac$.",
+          "Nếu $a,b$ trái dấu thì luôn có hai nghiệm thực phân biệt.",
+          "Nếu $a,c$ trái dấu thì luôn có hai nghiệm thực phân biệt.",
+          "Nếu $b=2b'$ thì $\\Delta=4((b')^2-ac)$."
+        ]
+      }
+    ]
   }
 ]
