@@ -203,6 +203,35 @@ const calcDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].calc);
 const CALC_FROM = 8;
 const calcOn = (o) => cfg.site.calc !== false && !o.noCalc && (o.level === 'exam' || !!(o.side && o.side.grade && (o.side.grade.exam || o.side.grade.n >= CALC_FROM)));
 const abs = (dir) => site.url + '/' + (dir ? dir + '/' : '');
+const documentLinks = new Map();
+
+function documentLink(dir, lang, shortName) {
+  const url = abs(dir);
+  if (!shortName && url.replace(/^https:\/\//, '').replace(/\/$/, '').length <= 42) return '';
+
+  // Include a stable suffix for automatic aliases so a new page cannot take over a printed link.
+  const suffix = crypto.createHash('sha256').update(dir).digest('hex').slice(0, 7);
+  const topic = dir.split('/').at(-1).slice(0, 15).replace(/[^a-z0-9-]/g, '').replace(/-+$/, '');
+  const slug = shortName ? (lang === 'en' ? 'en-' : '') + shortName : `${topic || 'tai-lieu'}-${suffix}`;
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || slug.length > 25) throw new Error('Invalid document link: ' + slug);
+  const alias = 'mo/' + slug;
+  if (documentLinks.has(alias) && documentLinks.get(alias).dir !== dir) throw new Error('Duplicate document link: ' + alias);
+  documentLinks.set(alias, { dir, lang });
+  return abs(alias);
+}
+
+function writeDocumentLinks() {
+  for (const [alias, { dir, lang }] of documentLinks) {
+    const target = '/' + dir + '/';
+    const folder = path.join(OUT, alias);
+    if (!fs.existsSync(path.join(OUT, dir, 'index.html'))) throw new Error('Missing document link target: ' + target);
+    fs.mkdirSync(folder, { recursive: true });
+    fs.writeFileSync(path.join(folder, 'index.html'), `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
+<title>Lemonmath</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="${esc(abs(dir))}">
+<meta http-equiv="refresh" content="0;url=${esc(target)}"></head>
+<body><a href="${esc(target)}">${lang === 'vi' ? 'Mở tài liệu trên Lemonmath' : 'Open the document on Lemonmath'}</a></body></html>\n`, { flag: 'wx' });
+  }
+}
 const other = (lang) => (lang === 'en' ? 'vi' : 'en');
 
 /*
@@ -414,6 +443,7 @@ function shell(o) {
   const lang = o.lang, d = o.dir, T = UI[lang], L = LANG[lang];
   const A = (f) => relFile(d, f);
   const canonical = abs(d);
+  const footerUrl = documentLink(d, lang, o.documentSlug);
   const ogImage = site.url + (lang === 'vi' ? '/assets/og-image-vi.png' : '/assets/og-image.png');
   const altLang = other(lang);
   const alternates = o.noindex ? '' : (lang === 'en'
@@ -496,7 +526,8 @@ function shell(o) {
     : '<aside id="sidebar" class="sidebar nav-only" aria-label="' + esc(T.mainNav) + '">\n' + drawerTop + '</aside>\n') + '<div id="scrim" class="scrim" hidden></div>\n';
 
   const bodyCls = ['lvl-' + (o.level || 'home'), o.side ? 'has-side' : ''].filter(Boolean).join(' ');
-  return '<!doctype html>\n<html lang="' + L.htmlLang + '" data-root="' + esc(rel0(d, L.prefix)) + '">\n<head>\n' + head + '\n</head>\n<body class="' + bodyCls + '"' + (o.documentCredit ? ' data-doc-credit="' + esc(o.documentCredit) + '"' : '') + '>\n' +
+  return '<!doctype html>\n<html lang="' + L.htmlLang + '" data-root="' + esc(rel0(d, L.prefix)) + '">\n<head>\n' + head + '\n</head>\n<body class="' + bodyCls + '"' + (o.documentCredit ? ' data-doc-credit="' + esc(o.documentCredit) + '"' : '') +
+    (footerUrl ? ' data-doc-url="' + esc(footerUrl) + '"' : '') + '>\n' +
     '<a class="skip" href="#main">' + esc(T.skip) + '</a>\n' +
     '<header class="topbar">\n' +
     '  <button id="menu-btn" class="icon-btn" type="button" aria-label="' + esc(o.side ? T.menu : T.openMenu) + '" aria-expanded="false" aria-controls="sidebar" hidden>☰</button>\n' +
@@ -626,7 +657,7 @@ function onlineWorksheetPage(lang, sheet) {
     <header class="gradehead"><div><h1 class="paper-title" lang="vi">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
     ${pageActions(lang, d)}${renderOnlineWorksheet(sheet)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high',
-    documentCredit: onlineWorksheetCredit(sheet) }),
+    documentCredit: onlineWorksheetCredit(sheet), documentSlug: sheet.duong_dan_ngan }),
     isoDay(gitDate('data/library-online.json')));
 }
 
@@ -868,6 +899,7 @@ function worksheetPage(lang, ls) {
   const C = ls.content[lang], d = lessonDir(lang, ls);
   const r = worksheet({
     lang, md: C.body, meta: C.meta, grade: ls.grade.n, gradeLabel: gName(lang, ls.grade), number: ls.number, lessonUrl: abs(d), backHref: '../',
+    footerUrl: documentLink(d, lang),
     assets: relFile(px.join(d, WS_DIR[lang]), 'assets') + '/',
     renderMd: (md) => resolveLinks(render(md, { marked, katex, lang, paper: C.meta.type === 'paper', warn: (m) => warn(C.rel + ' (phiếu in): ' + m) }).html, px.join(d, WS_DIR[lang]), lang, C.rel + ' (phiếu in)')
   });
@@ -1694,6 +1726,7 @@ async function main() {
   });
 
   fs.writeFileSync(path.join(OUT, '404.html'), notFoundHtml());
+  writeDocumentLinks();
   slimPages(); // before writePwa: offline packs measure and hash the pages as they will be served
   await fullTextSearch();
   writePwa();

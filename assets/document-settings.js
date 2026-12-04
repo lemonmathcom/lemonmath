@@ -250,11 +250,11 @@
   }
   function footerInfo({ credit = '', url, language = document.documentElement.lang } = {}) {
     const vietnamese = language === 'vi';
-    const canonical = new URL(url || document.querySelector('link[rel="canonical"]')?.href || location.pathname, 'https://lemonmath.com');
-    const link = canonical.origin === 'https://lemonmath.com' ? canonical.origin + canonical.pathname : 'https://lemonmath.com/';
+    const target = new URL(url || document.body.dataset.docUrl || document.querySelector('link[rel="canonical"]')?.href || location.pathname, 'https://lemonmath.com');
+    const link = target.origin === 'https://lemonmath.com' ? target.origin + target.pathname : 'https://lemonmath.com/';
     return {
       url: link, logo, language,
-      label: vietnamese ? 'Mở trên Lemonmath' : 'Open on Lemonmath',
+      label: link.replace(/^https:\/\//, '').replace(/\/$/, ''),
       prompt: vietnamese ? 'Tải tài liệu, đáp án, lời giải: ' : 'Resources, answers and solutions: ',
       note: credit.trim() ? fitFooterNote(`${vietnamese ? 'Nguồn' : 'Source'}: ${credit.trim()}`, 132) :
         vietnamese ? 'Học với lòng hăng say và niềm phấn khởi' : 'Learn maths with curiosity and enthusiasm'
@@ -289,7 +289,7 @@
     foot.innerHTML = '<img class="lm-doc-footer-logo" alt=""><div class="lm-doc-footer-copy"><div class="lm-doc-footer-main"><strong>lemonmath.com</strong><span></span><a></a></div><div class="lm-doc-footer-note"></div></div><div class="lm-doc-footer-page"></div><a class="lm-doc-footer-qr"><img alt="QR Lemonmath"></a>';
     const logoImage = foot.querySelector('img');
     if (width < 150) foot.classList.add('lm-doc-footer-narrow');
-    foot.querySelector('span').textContent = width < 150 ? ' · ' : ' · ' + info.prompt;
+    foot.querySelector('span').textContent = ' · ' + info.prompt;
     const [link, qr] = foot.querySelectorAll('a');
     link.href = qr.href = info.url;
     link.textContent = info.label;

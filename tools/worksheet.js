@@ -177,7 +177,7 @@ function sheetPage(o, title, body) {
     '<link rel="canonical" href="' + esc(o.lessonUrl) + '">\n' +
     ['fonts.css', 'katex/katex.min.css', 'print.css', 'document-settings.css'].map((file) => '<link rel="stylesheet" href="' + o.assets + file + '">').join('\n') + '\n' +
     ['document-settings.js', 'worksheet-export.js'].map((file) => '<script src="' + o.assets + file + '" defer></script>').join('\n') + '\n' +
-    '</head>\n<body data-doc-credit="' + esc(credit) + '">\n' + body + '\n</body>\n</html>\n';
+    '</head>\n<body data-doc-credit="' + esc(credit) + '"' + (o.footerUrl ? ' data-doc-url="' + esc(o.footerUrl) + '"' : '') + '>\n' + body + '\n</body>\n</html>\n';
 }
 
 /* A real exam paper laid out like the printed paper, with the answers and worked solutions on separate pages at the end. */

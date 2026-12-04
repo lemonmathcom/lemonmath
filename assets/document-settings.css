@@ -26,6 +26,7 @@
 .lm-doc-footer-toggle { display: inline-flex; align-items: center; gap: .4em; margin: .25em .5em; font: 500 .9rem/1.35 system-ui, sans-serif; }
 .lm-doc-footer { box-sizing: border-box; height: 16mm; display: grid; grid-template-columns: 9mm minmax(0, 1fr) 26mm 15mm; align-items: center; gap: 2mm; border-top: .2mm solid #ccc; color: #555; font: 8pt/1.23 Arial, sans-serif; text-align: left; }
 .lm-doc-footer-narrow { grid-template-columns: 9mm minmax(0, 1fr) 19mm 15mm; }
+.lm-doc-footer-narrow .lm-doc-footer-main :is(strong, span) { display: none; }
 .lm-doc-footer-copy { min-width: 0; }
 .lm-doc-footer-main, .lm-doc-footer-note { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lm-doc-footer-main strong { color: #202124; font-size: 10pt; }

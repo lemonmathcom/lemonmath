@@ -52,6 +52,9 @@ def api(method, path, body=None, tok=None):
 def print_footer_layout(br):
     page = br.new_page()
     page.goto(SITE + '/vi/tai-lieu/de-hsg-toan-10-trieu-son-4/')
+    source_url = page.url
+    check(page.locator('.lm-doc-print-footer .lm-doc-footer-main a').text_content() == 'lemonmath.com/mo/trieu-son-4',
+          'source paper: the footer prints an address that can be typed')
     toggle = page.locator('.print-lesson + .lm-doc-footer-toggle input')
     check(page.locator('.lm-doc-print-footer .lm-doc-footer-note').text_content() ==
           'Nguồn: Đề HSG Toán 10, Triệu Sơn 4, Thanh Hóa, năm học 2024–2025',
@@ -67,6 +70,8 @@ def print_footer_layout(br):
         toggle.set_checked(enabled)
         page.evaluate('() => new Promise(resolve => { window.print = resolve; window.lmPrint(); })')
         page.pdf(path=path, prefer_css_page_size=True)
+    page.goto(SITE + '/mo/trieu-son-4')
+    page.wait_for_url(source_url)
     page.close()
 
     count = npages(checked)
@@ -116,8 +121,8 @@ def builder(br, lang):
         ]
     word_codes = [match.group(1) for footer in footers if (match := re.search(rf'{v} (1[0-9]{{3}})', footer))]
     check(word_codes == codes, 'builder: Word footers match the preview')
-    link_label = {'vi': 'Mở trên Lemonmath', 'en': 'Open on Lemonmath'}[lang]
-    check(all(link_label in footer for footer in footers), 'builder: Word footers use the short link label')
+    address = {'vi': 'lemonmath.com/vi/giao-vien', 'en': 'lemonmath.com/teachers'}[lang]
+    check(all(address in footer for footer in footers), 'builder: Word footers print the real address')
     footer_toggle = page.locator('#tq-out [data-doc-footer]')
     footer_toggle.uncheck()
     enabled(page, '#tq-out')
