@@ -24108,5 +24108,494 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tnothh",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-on-tap-he-thuc-luong-va-do-dac",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Ôn tập hệ thức lượng và ứng dụng đo đạc",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 96–99, hướng dẫn 109–114. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong Hình 1, tam giác $HIK$ vuông tại $I$, $IH=3{,}6$ cm, $IK=4{,}8$ cm và $IO\\perp HK$. Cặp $(IO,OK)$ theo xentimét bằng bao nhiêu?\n\n![Tam giác HIK vuông tại I, có đường cao IO và đoạn OK ký hiệu y](/assets/img/dropbox/tn9-onhinh-1.png)",
+        "answer": "B",
+        "solution": "Pythagore cho $HK=6$ cm. Ta có $IO=IH\\cdot IK/HK=2{,}88$ cm và $OK=IK^2/HK=3{,}84$ cm.",
+        "options": [
+          "$(1{,}58;2{,}76)$",
+          "$(2{,}88;3{,}84)$",
+          "$(3{,}1;4{,}24)$",
+          "$(3{,}1;3{,}84)$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Trong Hình 2, tam giác $OEF$ vuông tại $O$, đường cao $OM$ chia cạnh huyền thành $EM=5$ cm và $MF=11$ cm. Tính $OE,OF$.\n\n![Hình chiếu của hai cạnh góc vuông trên EF dài 5 và 11 cm](/assets/img/dropbox/tn9-onhinh-2.png)",
+        "answer": "$OE=4\\sqrt5$ cm, $OF=4\\sqrt{11}$ cm.",
+        "solution": "Ta có $EF=16$ cm. Hệ thức hình chiếu cho $OE^2=16\\cdot5$ và $OF^2=16\\cdot11$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tf",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Trong Hình 3, $AB$ là đường kính của $(O)$, $M\\in(O)$, $I$ là trung điểm $AO$ và $MI\\perp AB$. Đặt $AI=m$, $IB=n$ và $MI=x$. Xét các phát biểu sau.\n\n![Đường kính AB và đường cao MI, với I là trung điểm AO](/assets/img/dropbox/tn9-onhinh-3.png)",
+        "answer": "TTTF",
+        "solution": "Góc $AMB$ chắn đường kính. Vì $MI$ là đường trung trực của $AO$ nên $MA=MO=OA$. Đường cao $MI$ của tam giác vuông $AMB$ thỏa $MI^2=AI\\cdot IB$. Bảng in chọn phương án D dù công thức C trong đề đúng.",
+        "options": [
+          "Tam giác $AMB$ vuông tại $M$.",
+          "Tam giác $OAM$ đều.",
+          "$x=\\sqrt{mn}$.",
+          "$x=m+n$."
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong Hình 4, $P$ thuộc nửa đường tròn đường kính $MN$ và $PQ\\perp MN$. Biết $MQ=4$ và $QN=9$. Tính $\\angle PNQ$, làm tròn đến phút.\n\n![Nửa đường tròn đường kính MN, với MQ bằng 4 và QN bằng 9](/assets/img/dropbox/tn9-onhinh-4.png)",
+        "answer": "C",
+        "solution": "Tam giác $MPN$ vuông tại $P$, nên $PQ^2=MQ\\cdot QN=36$. Do đó $\\tan\\angle PNQ=6/9$, cho khoảng $33^\\circ41'$.",
+        "options": [
+          "$30^\\circ52'$",
+          "$32^\\circ32'$",
+          "$33^\\circ41'$",
+          "$35^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong Hình 5, $AB=a$, $AC=a\\sqrt3$, $BC=2a$ với $a>0$. Kẻ $AH\\perp BC$. Tính $\\cos\\alpha$ với $\\alpha=\\angle BAH$.\n\n![Tam giác ABC và chân đường cao H trên BC](/assets/img/dropbox/tn9-onhinh-5.png)",
+        "answer": "A",
+        "solution": "Pythagore đảo cho tam giác $ABC$ vuông tại $A$, và $\\sin C=AB/BC=1/2$. Góc $\\alpha$ bằng $C$ vì cùng phụ với $\\angle HAC$. Vậy $\\cos\\alpha=\\cos30^\\circ$.",
+        "options": [
+          "$\\sqrt3/2$",
+          "$2/\\sqrt3$",
+          "$1/2$",
+          "$\\sqrt3/3$"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cho $\\alpha$ là góc nhọn và $\\sin\\alpha=3/4$. Tính $\\cos\\alpha$.",
+        "answer": "C",
+        "solution": "Vì $\\cos\\alpha>0$ nên $\\cos\\alpha=\\sqrt{1-9/16}=\\sqrt7/4$.",
+        "options": [
+          "$1/4$",
+          "$\\sqrt3/4$",
+          "$\\sqrt7/4$",
+          "$3/4$"
+        ]
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tf",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Với mọi góc nhọn $\\alpha$, xét bốn đẳng thức sau.",
+        "answer": "TFTT",
+        "solution": "Dùng $\\sin^2\\alpha+\\cos^2\\alpha=1$. Ở B, vế trái bằng $2$ còn vế phải nhỏ hơn $2$. Ở C, đặt $\\sin\\alpha$ làm nhân tử chung. Ở D, vế trái là bình phương của $\\sin^2\\alpha+\\cos^2\\alpha$.",
+        "options": [
+          "$(1-\\cos\\alpha)(1+\\cos\\alpha)=\\sin^2\\alpha$.",
+          "$1+\\sin^2\\alpha+\\cos^2\\alpha=2\\cos^2\\alpha$.",
+          "$\\sin\\alpha-\\sin\\alpha\\cos^2\\alpha=\\sin^3\\alpha$.",
+          "$\\sin^4\\alpha+\\cos^4\\alpha+2\\sin^2\\alpha\\cos^2\\alpha=1$."
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong Hình 7, $AB=AC=10$ cm, $\\angle BAC=42^\\circ$, $\\angle CAD=30^\\circ$ và $\\angle ADC=90^\\circ$. Tính diện tích tứ giác theo cm², làm tròn đến hàng đơn vị.\n\n![Tứ giác ABCD chia thành hai tam giác bởi đường chéo AC](/assets/img/dropbox/tn9-onhinh-8.png)",
+        "answer": "55",
+        "solution": "Đường chéo $AC$ chia hình thành hai tam giác. Diện tích $ABC$ bằng $50\\sin42^\\circ$. Trong tam giác $ACD$, $CD=5$ và $AD=5\\sqrt3$ cm, nên diện tích bằng $25\\sqrt3/2$ cm². Tổng xấp xỉ $55{,}11$ cm².",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong Hình 8, $AB\\parallel CD$, $AB=AD=6$ cm. Hạ $AH,BK$ vuông góc với đáy $CD$ theo thứ tự $D,H,K,C$. Biết $\\angle ADH=70^\\circ$ và $\\angle CBK=45^\\circ$. Tính $CD$ theo xentimét, làm tròn đến một chữ số thập phân.\n\n![Hình thang ABCD với các đường cao AH và BK](/assets/img/dropbox/tn9-onhinh-9.png)",
+        "answer": "13.7",
+        "solution": "Ta có $DH=6\\cos70^\\circ$, $HK=AB=6$ và $KC=BK=AH=6\\sin70^\\circ$. Tổng ba đoạn là khoảng $13{,}69$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tam giác $ABC$ cân tại $A$, có $BC=12$ cm và diện tích $24$ cm². Tính $\\angle BAC$, làm tròn đến phút ở bước cuối.",
+        "answer": "$112^\\circ37'$.",
+        "solution": "Chân đường cao $H$ là trung điểm của $BC$ và $AH=4$ cm. Do đó $\\angle BAC=2\\arctan(6/4)\\approx112{,}619865^\\circ$. Đổi phần lẻ thành phút được $37{,}19'$ và làm tròn thành $37'$. Bản in làm tròn góc ở bước trung gian nên ghi $36'$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "11",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cột cờ thẳng đứng có bóng dài $15$ m trên mặt đất nằm ngang. Tia nắng tạo với mặt đất góc $42^\\circ$. Tính chiều cao cột theo mét, làm tròn đến hàng đơn vị.\n\n![Cột cờ và bóng trên mặt đất, góc giữa tia nắng và mặt đất bằng 42 độ](/assets/img/dropbox/tn9-onhinh-11.png)",
+        "answer": "14",
+        "solution": "Chiều cao bằng $15\\tan42^\\circ\\approx13{,}51$ m.",
+        "options": []
+      },
+      {
+        "sourceNumber": "12",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Từ đỉnh tháp cao $26$ m, góc hạ xuống tảng đá trên mặt đất nằm ngang là $30^\\circ$. Khoảng cách từ tảng đá đến chân tháp, làm tròn đến mét, bằng bao nhiêu?\n\n![Góc hạ từ đỉnh tháp đến tảng đá](/assets/img/dropbox/tn9-onhinh-12.png)",
+        "answer": "D",
+        "solution": "Góc $30^\\circ$ đo từ đường ngang qua đỉnh, như trong hình. Khoảng cách ngang bằng $26/\\tan30^\\circ=26\\sqrt3\\approx45{,}03$ m.",
+        "options": [
+          "$38$ m",
+          "$40$ m",
+          "$41$ m",
+          "$45$ m"
+        ]
+      },
+      {
+        "sourceNumber": "13",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Chân cây $A$ và hai điểm quan sát $B,C$ thẳng hàng theo thứ tự $C,B,A$, với $BC=2$ m. Góc nâng lên đỉnh cây tại $B,C$ lần lượt là $47^\\circ,38^\\circ$. Tính chiều cao cây, làm tròn đến xentimét.\n\n![Hai góc nâng từ C và B đến đỉnh cây O](/assets/img/dropbox/tn9-onhinh-13.png)",
+        "answer": "Khoảng $5{,}76$ m.",
+        "solution": "Nếu cây cao $h$ thì $AC=h\\cot38^\\circ$ và $AB=h\\cot47^\\circ$. Từ $AC-AB=2$ suy ra $h=2/(\\cot38^\\circ-\\cot47^\\circ)\\approx5{,}75661$ m.",
+        "options": []
+      },
+      {
+        "sourceNumber": "14",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Sông rộng $280$ m. Đường đi thẳng của thuyền từ bờ này sang bờ kia dài $340$ m. Tính góc lệch so với hướng vuông góc với hai bờ, theo độ và làm tròn đến hàng đơn vị.\n\n![Đường qua sông lệch so với hướng vuông góc hai bờ](/assets/img/dropbox/tn9-onhinh-14.png)",
+        "answer": "35",
+        "solution": "Cạnh kề góc lệch là chiều rộng sông, cạnh huyền là đường đi. Do đó $\\cos\\alpha=280/340$ và $\\alpha\\approx35^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "15",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Thuyền vượt sông rộng $320$ m trong $8$ phút theo đường thẳng tạo với bờ một góc $35^\\circ$. Tính tốc độ trung bình của thuyền so với bờ, làm tròn đến hai chữ số thập phân theo km/h.\n\n![Đường đi tạo góc 35 độ với bờ sông](/assets/img/dropbox/tn9-onhinh-15.png)",
+        "answer": "Khoảng $4{,}18$ km/h.",
+        "solution": "Quãng đường là $320/\\sin35^\\circ$ mét. Đổi sang kilômét và chia cho $8/60$ giờ được $2{,}4/\\sin35^\\circ\\approx4{,}18$ km/h.",
+        "options": []
+      },
+      {
+        "sourceNumber": "16",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải tam giác $ABC$ vuông tại $A$, có $AC=410$ cm và $\\angle B=54^\\circ17'$. Làm tròn các cạnh cần tìm đến hai chữ số thập phân ở bước cuối.",
+        "answer": "$\\angle C=35^\\circ43'$, $AB\\approx294{,}80$ cm, $BC\\approx504{,}98$ cm.",
+        "solution": "Hai góc nhọn phụ nhau. Ta có $AB=410/\\tan(54^\\circ17')$ và $BC=410/\\sin(54^\\circ17')$. Bản in làm tròn trước các tỉ số lượng giác nên cho kết quả hơi khác.",
+        "options": []
+      },
+      {
+        "sourceNumber": "17",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ vuông tại $A$ có $AB=15$ cm và $AC=20$ cm. Gọi $AH$ là đường cao và $AM$ là trung tuyến đến $BC$. Tính $\\angle AMH$ theo độ, làm tròn đến hàng đơn vị.",
+        "answer": "74",
+        "solution": "Ta có $BC=25$ cm, $AM=12{,}5$ cm và $AH=AB\\cdot AC/BC=12$ cm. Trong tam giác vuông $AMH$, sin của góc tại $M$ là $12/12{,}5=0{,}96$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "18",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hình thang cân $ABCD$ có $AB\\parallel CD$, $AD=12$ cm, $BD=16$ cm và $BD\\perp BC$. Tính $\\dfrac{\\sin C+\\cos C}{\\sin C-\\cos C}$.",
+        "answer": "C",
+        "solution": "Vì $BC=AD=12$, tam giác vuông $BCD$ có $CD=20$. Suy ra $\\sin C=4/5$, $\\cos C=3/5$. Thay vào biểu thức được $7$.",
+        "options": [
+          "$3$",
+          "$4{,}5$",
+          "$7$",
+          "$8{,}3$"
+        ]
+      },
+      {
+        "sourceNumber": "19",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $MAB$ có $\\angle MAB=30^\\circ$, $\\angle MBA=40^\\circ$ và $AB=50$ cm. Hạ $MI\\perp AB$. Tính $MI$ theo xentimét, làm tròn đến hàng đơn vị.",
+        "answer": "17",
+        "solution": "Ta có $AI=MI/\\tan30^\\circ$ và $BI=MI/\\tan40^\\circ$. Vì $AI+BI=50$, suy ra $MI=50/(\\cot30^\\circ+\\cot40^\\circ)\\approx17{,}10$ cm. Lời giải in tính nhầm nghịch đảo của $\\tan40^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "20",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $\\alpha$ nhọn và $\\cos\\alpha=3/4$. Tính $P=\\dfrac{\\cos\\alpha}{1+\\sin\\alpha}+\\tan\\alpha$.",
+        "answer": "$P=4/3$.",
+        "solution": "Vì $\\cos^2\\alpha=(1-\\sin\\alpha)(1+\\sin\\alpha)$, số hạng đầu bằng $(1-\\sin\\alpha)/\\cos\\alpha$. Cộng với $\\tan\\alpha$ được $1/\\cos\\alpha=4/3$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "tnccgc",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-goc-trong-goc-ngoai-va-cung-chua-goc",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Góc trong, góc ngoài đường tròn và cung chứa góc",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 80–82, hướng dẫn 102–105. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Trên đường tròn $(O)$, các điểm $A,B,C,D$ theo thứ tự tạo ba cung liên tiếp $AB,BC,CD$ cùng có số đo $50^\\circ$. Tia $AB$ và tia $DC$ cắt nhau ở $I$, còn dây $AC$ và $BD$ cắt nhau ở $H$. Xét các phát biểu sau.\n\n![Hai cát tuyến gặp nhau tại I và hai dây gặp nhau tại H](/assets/img/dropbox/tn9-cungchua-1.png)",
+        "answer": "FTTF",
+        "solution": "Cung $AD$ không đi qua $B,C$ bằng $210^\\circ$. Góc trong $\\angle AHD$ bằng $(210^\\circ+50^\\circ)/2=130^\\circ$, còn góc ngoài $\\angle AIC$ bằng $(210^\\circ-50^\\circ)/2=80^\\circ$. Hai góc tại đáy của tam giác $IAD$ cùng bằng $50^\\circ$. Bản in ghi tam giác $IAB$ cân, nhưng $I,A,B$ thẳng hàng.",
+        "options": [
+          "$\\angle AHD=140^\\circ$.",
+          "$\\angle AIC=80^\\circ$.",
+          "Tam giác $IAD$ cân tại $I$.",
+          "Tam giác $IAB$ là một tam giác cân."
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $A,B,C,D$ theo thứ tự trên một đường tròn, ba cung liên tiếp $AB,BC,CD$ cùng bằng $50^\\circ$. Gọi $I=AB\\cap DC$ và $H=AC\\cap BD$. Chứng minh $IH$ là đường trung trực của $BC$.",
+        "answer": "$IB=IC$ và $HB=HC$, nên $IH$ là đường trung trực của $BC$.",
+        "solution": "Đường trung trực của $BC$ là một trục đối xứng của đường tròn. Vì cung $AB$ và $CD$ bằng nhau, phép đối xứng qua trục này đổi $B$ với $C$ và $A$ với $D$. Nó giữ nguyên hai giao điểm $I,H$, nên cả hai nằm trên trục.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Bốn điểm $A,B,C,D$ theo thứ tự trên đường tròn có ba cung liên tiếp $AB,BC,CD$ đều bằng $50^\\circ$. Dạng cụ thể nhất của tứ giác $ABCD$ là gì?",
+        "answer": "B",
+        "solution": "Các góc $\\angle CBD$ và $\\angle BDA$ cùng bằng $25^\\circ$, nên $BC\\parallel AD$. Hai dây $AB$ và $CD$ bằng nhau vì căng hai cung bằng nhau. Hai đáy có độ dài khác nhau, nên đây là hình thang cân.",
+        "options": [
+          "Hình chữ nhật",
+          "Hình thang cân",
+          "Hình thang vuông",
+          "Hình thoi"
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Trên nửa đường tròn đường kính $AB$ lấy $C$ khác $A,B$. Tiếp tuyến tại $A$ cắt tia $BC$ ở $D$. Tia phân giác góc $BAC$ cắt $BC$ tại $M$. Chứng minh tam giác $DAM$ cân tại $D$.\n\n![Tiếp tuyến AD và phân giác AM trên nửa đường tròn đường kính AB](/assets/img/dropbox/tn9-cungchua-4.png)",
+        "answer": "$DA=DM$.",
+        "solution": "Đặt $\\angle BAM=x$, do đó $\\angle BAC=2x$. Vì $\\angle ACB=90^\\circ$ nên $\\angle ABM=90^\\circ-2x$. Từ tam giác $ABM$ được $\\angle AMB=90^\\circ+x$. Hai tia $MB$ và $MD$ đối nhau, suy ra $\\angle AMD=90^\\circ-x$. Mặt khác $AD\\perp AB$ nên $\\angle DAM=90^\\circ-x$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trên nửa đường tròn đường kính $AB$ lấy $C$ khác $A,B$. Tiếp tuyến tại $A$ cắt tia $BC$ ở $D$, phân giác góc $BAC$ cắt $BC$ tại $M$. Phân giác góc $ADM$ cắt $AC$ tại $H$. Trong tam giác $DAM$, điểm $H$ có vai trò gì?",
+        "answer": "B",
+        "solution": "Vì $DA=DM$, phân giác tại $D$ cũng vuông góc với $AM$. Vì $\\angle ACB=90^\\circ$ và $C\\in DM$, đường $AC$ là đường cao từ $A$. Hai đường cao gặp nhau tại $H$.",
+        "options": [
+          "Trọng tâm",
+          "Trực tâm",
+          "Tâm đường tròn nội tiếp",
+          "Tâm đường tròn ngoại tiếp"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dùng thước và compa dựng hai cung chứa góc $40^\\circ$ trên đoạn $AB=5$ cm, với góc $40^\\circ$ cho trước để sao chép. Nêu cách chọn đúng cung trên mỗi đường tròn.\n\n![Cách dựng hai cung chứa góc đối xứng qua AB](/assets/img/dropbox/tn9-cungchua-6.png)",
+        "answer": "Dựng một đường tròn qua $A,B$ có tiếp tuyến tại $A$ tạo với $AB$ góc $40^\\circ$, lấy cung lớn $AB$ rồi đối xứng qua $AB$.",
+        "solution": "Sao chép góc để dựng tia $Ax$ với $\\angle BAx=40^\\circ$. Đường thẳng qua $A$ vuông góc với $Ax$ gặp đường trung trực của $AB$ tại $O$. Khi đó $OA=OB$. Theo định lý góc giữa tiếp tuyến và dây, cung nhỏ có số đo $80^\\circ$. Mọi điểm trên cung lớn, trừ hai đầu mút, nhìn $AB$ dưới góc $40^\\circ$. Đối xứng cung này qua $AB$ được cung còn lại.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Điểm $A$ cố định trên đường tròn tâm $O$. Khi $B$ chạy trên đường tròn và khác $A$, trung điểm $M$ của dây $AB$ chạy trên đường nào?\n\n![Vị trí trung điểm M khi B chạy trên đường tròn tâm O](/assets/img/dropbox/tn9-cungchua-7.png)",
+        "answer": "C",
+        "solution": "Phép vị tự tâm $A$, tỉ số $1/2$, biến $B$ thành $M$. Nó biến đường tròn tâm $O$ thành đường tròn đường kính $AO$ vì tâm ảnh là trung điểm của $AO$, còn bán kính ảnh bằng $AO/2$. Loại $A$ vì đã loại $B=A$.",
+        "options": [
+          "Đường thẳng $AO$",
+          "Đường tròn tâm $O$ bán kính $OA/2$",
+          "Đường tròn đường kính $OA$, bỏ điểm $A$",
+          "Đường tròn đường kính $OA$, bỏ điểm $O$"
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ có $\\angle BAC=80^\\circ$. Kéo dài $BA$ qua $A$ đến $D$ sao cho $AD=AC$. Tính $\\angle BDC$ theo độ.\n\n![Điểm D trên tia BA kéo dài qua A](/assets/img/dropbox/tn9-cungchua-8.png)",
+        "answer": "40",
+        "solution": "Tam giác $ACD$ cân tại $A$ và $\\angle DAC=180^\\circ-80^\\circ=100^\\circ$. Suy ra góc tại $D$ bằng $40^\\circ$. Vì tia $DB$ trùng tia $DA$, đó cũng là $\\angle BDC$. Khi giữ $BC$ cố định, $D$ nằm trên cung chứa góc $40^\\circ$ cùng phía với $A$ so với $BC$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tam giác nhọn $ABC$ có $\\angle BAC=60^\\circ$. Gọi $O,H,I$ lần lượt là tâm ngoại tiếp, trực tâm và tâm nội tiếp. Chứng minh ba điểm này nằm trên cùng một cung chứa góc dựng trên $BC$.\n\n![Tam giác ABC với tâm ngoại tiếp O, trực tâm H và tâm nội tiếp I](/assets/img/dropbox/tn9-cungchua-9.png)",
+        "answer": "Cả ba nằm trên cung chứa góc $120^\\circ$ về cùng phía với $A$ đối với $BC$.",
+        "solution": "Theo định lý góc ở tâm, $\\angle BOC=120^\\circ$. Từ $BH\\perp AC$ và $CH\\perp AB$ suy ra $\\angle BHC=180^\\circ-\\angle BAC=120^\\circ$. Hai phân giác cho $\\angle BIC=90^\\circ+\\angle BAC/2=120^\\circ$. Vì tam giác nhọn, ba điểm đều ở trong tam giác và cùng phía với $A$ đối với $BC$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Giữ đường kính $BC$ cố định. Cho $A$ chạy trên đường tròn đường kính đó, khác $B,C$, và gọi $I$ là tâm nội tiếp tam giác $ABC$. Xét các phát biểu sau.\n\n![Tam giác vuông ABC với phân giác AI đi qua trung điểm của nửa đường tròn đối diện](/assets/img/dropbox/tn9-cungchua-10.png)",
+        "answer": "TTFT",
+        "solution": "Tam giác vuông tại $A$ nên $\\angle BIC=90^\\circ+\\angle BAC/2=135^\\circ$. Vì $I$ cùng phía với $A$ đối với $BC$, khi đổi nửa đường tròn thì $I$ đổi cung chứa góc. Trên mỗi nửa đường tròn, tia phân giác $AI$ đi qua trung điểm của nửa đường tròn đối diện. Hai trung điểm này khác nhau.",
+        "options": [
+          "$\\angle BIC=135^\\circ$.",
+          "Điểm $I$ nằm trên một trong hai cung chứa góc $135^\\circ$ dựng trên $BC$.",
+          "Có cùng một điểm cố định trên đường tròn mà mọi tia $AI$ đều đi qua, kể cả khi $A$ đổi nửa đường tròn.",
+          "Nếu chỉ xét $A$ trên một nửa đường tròn, tia $AI$ đi qua trung điểm của nửa đường tròn đối diện."
+        ]
+      }
+    ]
   }
 ]
