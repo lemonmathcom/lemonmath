@@ -17987,5 +17987,671 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tncanh",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-can-bac-hai-va-khai-phuong",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Căn bậc hai và phép khai phương",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 4–11. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "questions": [
+      {
+        "sourceNumber": "1.1",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các giá trị căn bậc hai số học sau.",
+        "answer": "TTFT",
+        "solution": "Bình phương các giá trị dương $0{,}1;0{,}7;0{,}09;0{,}008$ cho lần lượt $0{,}01;0{,}49;0{,}0081;0{,}000064$.",
+        "options": [
+          "$\\sqrt{0{,}01}=0{,}1$",
+          "$\\sqrt{0{,}49}=0{,}7$",
+          "$\\sqrt{0{,}0081}=0{,}009$",
+          "$\\sqrt{0{,}000064}=0{,}008$"
+        ]
+      },
+      {
+        "sourceNumber": "1.2",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Biểu thức nào bằng căn bậc hai số học của $36$?",
+        "answer": "B",
+        "solution": "Giá trị cần tìm là $6=\\sqrt{6^2}$. Biểu thức $-\\sqrt{6^2}$ bằng $-6$. Hai biểu thức có số dưới căn bằng $-36$ không xác định trong tập số thực.",
+        "options": [
+          "$\\sqrt{-6^2}$",
+          "$\\sqrt{6^2}$",
+          "$-\\sqrt{6^2}$",
+          "$-\\sqrt{(-6^2)}$"
+        ]
+      },
+      {
+        "sourceNumber": "1.3",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Khẳng định nào đúng?",
+        "answer": "D",
+        "solution": "Số $121$ và $144$ đều có hai căn bậc hai đối nhau. Ký hiệu $\\sqrt{169}$ chỉ căn số học $13$. Hai căn bậc hai của $225$ là $\\pm15$.",
+        "options": [
+          "Căn bậc hai của $121$ chỉ là $11$.",
+          "Căn bậc hai của $144$ chỉ là $12$.",
+          "$\\sqrt{169}=\\pm13$.",
+          "Hai căn bậc hai của $225$ là $15$ và $-15$."
+        ]
+      },
+      {
+        "sourceNumber": "1.4",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các bất đẳng thức sau.",
+        "answer": "FTTF",
+        "solution": "Ta có $\\sqrt{25}=5$, $39>36$, $\\sqrt2>1$ và $\\sqrt3<2$.",
+        "options": [
+          "$4>\\sqrt{25}$",
+          "$6<\\sqrt{39}$",
+          "$2<\\sqrt2+1$",
+          "$1<\\sqrt3-1$"
+        ]
+      },
+      {
+        "sourceNumber": "1.5",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với $a>1$, hãy sắp thứ tự ba số $1,\\sqrt a,a$ và giải thích.",
+        "answer": "$1<\\sqrt a<a$.",
+        "solution": "So sánh bình phương cho $\\sqrt a>1$. Nhân $\\sqrt a>1$ với số dương $\\sqrt a$ cho $a>\\sqrt a$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "1.6",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với $0<a<1$, hãy sắp thứ tự ba số $1,\\sqrt a,a$ và giải thích.",
+        "answer": "$a<\\sqrt a<1$.",
+        "solution": "Căn số học bảo toàn thứ tự trên các số không âm, nên $0<\\sqrt a<1$. Nhân bất đẳng thức $\\sqrt a<1$ với $\\sqrt a$ cho $a<\\sqrt a$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "1.7",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Với $x\\ge0$, điều kiện nào tương đương với $\\sqrt x<8$?",
+        "answer": "C",
+        "solution": "Hai vế không âm nên bình phương bảo toàn bất đẳng thức. Trên $x\\ge0$, kết quả là $x<64$.",
+        "options": [
+          "$x>16$",
+          "$x<16$",
+          "$x<64$",
+          "$x>64$"
+        ]
+      },
+      {
+        "sourceNumber": "1.8",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Làm tròn nghiệm dương của $x^2=7$ đến hàng phần trăm.",
+        "answer": "2.65",
+        "solution": "Nghiệm dương bằng $\\sqrt7\\approx2{,}64575$. Làm tròn đến hai chữ số thập phân được $2{,}65$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "1.9",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Làm tròn nghiệm dương của $x^2=\\sqrt7$ đến hàng phần nghìn.",
+        "answer": "1.627",
+        "solution": "Nghiệm dương bằng $\\sqrt{\\sqrt7}\\approx1{,}62658$. Làm tròn được $1{,}627$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "1.10",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải $\\sqrt x=-2$ trong tập số thực.",
+        "answer": "Vô nghiệm.",
+        "solution": "Căn bậc hai số học chỉ nhận giá trị không âm, nên không thể bằng $-2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2.1",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các điều kiện xác định của những căn thức sau.",
+        "answer": "TTTF",
+        "solution": "Căn thức xác định khi biểu thức lấy căn không âm. Ở ý cuối, tử $-4$ âm, nên mẫu $x-9$ phải âm. Điều kiện đúng là $x<9$.",
+        "options": [
+          "$\\sqrt{3x}$ xác định khi và chỉ khi $x\\ge0$.",
+          "$\\sqrt{-9x}$ xác định khi và chỉ khi $x\\le0$.",
+          "$\\sqrt{(x-5)/3}$ xác định khi và chỉ khi $x\\ge5$.",
+          "$\\sqrt{-4/(x-9)}$ xác định khi và chỉ khi $x>7$."
+        ]
+      },
+      {
+        "sourceNumber": "2.2",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các điều kiện xác định của những căn thức sau, với $x,y$ thực.",
+        "answer": "TTFF",
+        "solution": "Căn thứ nhất xác định khi $y=0$ hoặc $x\\le0$. Căn thứ hai đòi hỏi $5-4x\\ge0$. Căn thứ ba xác định khi $x\\le-9$ hoặc $x\\ge9$. Căn cuối đòi hỏi đồng thời $x\\ne0$ và $y\\ge1/5$.",
+        "options": [
+          "$\\sqrt{-3xy^2}$ xác định khi và chỉ khi $y=0$ hoặc $x\\le0$.",
+          "$\\sqrt{5-4x}$ xác định khi và chỉ khi $x\\le5/4$.",
+          "$\\sqrt{x^2-81}$ xác định khi và chỉ khi $-9\\le x\\le9$.",
+          "$\\sqrt{(5y-1)/(4x^2)}$ xác định khi và chỉ khi $y\\ge1/5$."
+        ]
+      },
+      {
+        "sourceNumber": "2.3",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Khi nào $\\sqrt{(a^2+1)/a^3}$ xác định?",
+        "answer": "C",
+        "solution": "Tử số dương với mọi $a$ thực. Để phân thức không âm và mẫu khác $0$, cần và đủ $a^3>0$.",
+        "options": [
+          "$a\\ge0$",
+          "$a\\le0$",
+          "$a>0$",
+          "$a>-1$"
+        ]
+      },
+      {
+        "sourceNumber": "2.4",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tập xác định của $\\sqrt{(1-x)^3/(x^2+3)}$ là một nửa trục. Tìm hoành độ đầu mút.",
+        "answer": "1",
+        "solution": "Mẫu luôn dương, nên cần $(1-x)^3\\ge0$, tương đương $x\\le1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2.5",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm tập xác định của $\\sqrt{x^2+x-6}$.",
+        "answer": "$(-\\infty;-3]\\cup[2;+\\infty)$.",
+        "solution": "Cần $(x+3)(x-2)\\ge0$, đúng ở phần ngoài khoảng giữa hai nghiệm và tại cả hai đầu mút. Bản in ghi $x>2$ ở một nhánh của phương án C, bỏ sót $x=2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2.6",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét tính đúng, sai của bốn đẳng thức sau.",
+        "answer": "TTTF",
+        "solution": "Khai triển bình phương cho ba đẳng thức đầu. Ở ý cuối, $10-4\\sqrt6=(2-\\sqrt6)^2$, nên căn số học bằng $\\sqrt6-2>0$.",
+        "options": [
+          "$8+2\\sqrt{15}=(\\sqrt3+\\sqrt5)^2$",
+          "$\\sqrt{(2-\\sqrt3)^2}=2-\\sqrt3$",
+          "$\\sqrt{6-2\\sqrt5}=\\sqrt5-1$",
+          "$\\sqrt{10-4\\sqrt6}=2-\\sqrt6$"
+        ]
+      },
+      {
+        "sourceNumber": "2.7",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải phương trình $\\sqrt{4x^2}=x+1$.",
+        "answer": "$x=-1/3$ hoặc $x=1$.",
+        "solution": "Đổi vế trái thành $2\\lvert x\\rvert$. Với $x\\ge0$, có $2x=x+1$ nên $x=1$. Với $x<0$, có $-2x=x+1$ nên $x=-1/3$. Hai giá trị đều thuộc đúng trường hợp.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2.8",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm nghiệm của $\\sqrt{x^2+6x+9}=3x-1$.",
+        "answer": "2",
+        "solution": "Cần $3x-1\\ge0$, nên $x\\ge1/3$. Khi ấy vế trái bằng $\\lvert x+3\\rvert=x+3$, do đó $x+3=3x-1$ cho $x=2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2.9",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $2\\sqrt{(-3)^6}+4\\sqrt{(-2)^8}$.",
+        "answer": "118",
+        "solution": "Hai căn số học bằng $\\lvert(-3)^3\\rvert=27$ và $\\lvert(-2)^4\\rvert=16$. Giá trị là $2\\cdot27+4\\cdot16=118$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2.10",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Rút gọn $\\frac{x^2+2\\sqrt3\\,x+3}{x^2-3}$ với $x\\ne\\pm\\sqrt3$.",
+        "answer": "D",
+        "solution": "Tử số là $(x+\\sqrt3)^2$, mẫu là $(x-\\sqrt3)(x+\\sqrt3)$. Khử nhân tử chung và giữ điều kiện xác định đã cho.",
+        "options": [
+          "$\\frac{\\sqrt3}{x-3}$",
+          "$\\frac{x-\\sqrt3}{x+\\sqrt3}$",
+          "$\\frac{x+\\sqrt3}{x-3}$",
+          "$\\frac{x+\\sqrt3}{x-\\sqrt3}$"
+        ]
+      },
+      {
+        "sourceNumber": "3.1",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các phép tính sau.",
+        "answer": "TTTF",
+        "solution": "Nhân dưới căn cho $\\sqrt{5\\cdot80}=20$, $90\\cdot6{,}4=576$ và $21{,}8^2-18{,}2^2=3{,}6\\cdot40=144$.",
+        "options": [
+          "$\\sqrt5\\sqrt{80}=20$",
+          "$\\sqrt{90\\cdot6{,}4}=24$",
+          "$\\sqrt{21{,}8^2-18{,}2^2}=12$",
+          "$\\sqrt{5\\cdot80}=40$"
+        ]
+      },
+      {
+        "sourceNumber": "3.2",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $\\sqrt{117{,}5^2-26{,}5^2-1440}$.",
+        "answer": "108",
+        "solution": "Dùng hiệu hai bình phương, biểu thức dưới căn bằng $(117{,}5-26{,}5)(117{,}5+26{,}5)-1440=91\\cdot144-1440=11664$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3.3",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $\\sqrt{146{,}5^2-109{,}5^2+27\\cdot256}$.",
+        "answer": "128",
+        "solution": "Hiệu hai bình phương bằng $37\\cdot256$, cộng với $27\\cdot256$ được $64\\cdot256$. Lấy căn cho $8\\cdot16=128$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3.4",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $\\sqrt{7+\\sqrt{13}}\\sqrt{7-\\sqrt{13}}$.",
+        "answer": "B",
+        "solution": "Hai số dưới căn dương. Tích bằng $\\sqrt{49-13}=\\sqrt{36}=6$.",
+        "options": [
+          "$-6$",
+          "$6$",
+          "$7+\\sqrt{13}$",
+          "$7-\\sqrt{13}$"
+        ]
+      },
+      {
+        "sourceNumber": "3.5",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $3\\sqrt5(\\sqrt2-2)+(3+\\sqrt5)^2-3\\sqrt{10}$.",
+        "answer": "14",
+        "solution": "Khai triển cho $3\\sqrt{10}-6\\sqrt5+9+6\\sqrt5+5-3\\sqrt{10}=14$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3.6",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Rút gọn $\\frac{\\sqrt{10}+\\sqrt{19}}{2\\sqrt5+\\sqrt{38}}$.",
+        "answer": "B",
+        "solution": "Mẫu số bằng $\\sqrt2(\\sqrt{10}+\\sqrt{19})$. Khử nhân tử dương $\\sqrt{10}+\\sqrt{19}$, còn $1/\\sqrt2$.",
+        "options": [
+          "$\\sqrt2$",
+          "$1/\\sqrt2$",
+          "$2\\sqrt3$",
+          "$1/\\sqrt3$"
+        ]
+      },
+      {
+        "sourceNumber": "3.7",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm miền xác định đồng thời của $M=\\sqrt{x+3}\\sqrt{x-5}$ và $N=\\sqrt{(x+3)(x-5)}$.",
+        "answer": "$[5;+\\infty)$.",
+        "solution": "Điều kiện của $M$ là cả $x+3\\ge0$ lẫn $x-5\\ge0$, tức $x\\ge5$. Khi đó tích dưới căn của $N$ cũng không âm. Nhánh $x\\le-3$ chỉ có thể dùng cho $N$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3.8",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm tập xác định của $4\\sqrt{x+4}+\\sqrt{x^2-16}$.",
+        "answer": "$\\{-4\\}\\cup[4;+\\infty)$.",
+        "solution": "Cần $x\\ge-4$ đồng thời $x\\le-4$ hoặc $x\\ge4$. Giao hai điều kiện cho $x=-4$ hoặc $x\\ge4$. Phương án C trong bảng in bỏ sót giá trị $-4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3.9",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Rút gọn $\\frac{\\sqrt2+\\sqrt3+\\sqrt6+\\sqrt8+\\sqrt{16}}{\\sqrt2+\\sqrt3+\\sqrt4}$.",
+        "answer": "D",
+        "solution": "Viết mẫu là $\\sqrt2+\\sqrt3+2$. Tử số bằng tích của mẫu với $1+\\sqrt2$, theo phép nhân phân phối.",
+        "options": [
+          "$1+\\sqrt5$",
+          "$1-\\sqrt3$",
+          "$\\sqrt2-1$",
+          "$1+\\sqrt2$"
+        ]
+      },
+      {
+        "sourceNumber": "3.10",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét tính đúng, sai của các mệnh đề tương đương sau trong tập số thực.",
+        "answer": "FFTF",
+        "solution": "Ý A có nghiệm đúng $x=9$. Ý B vô nghiệm vì căn không âm. Ý C bình phương được $2x-3=5$, nghiệm $4$ thỏa. Ý D có nghiệm đúng $x=0$.",
+        "options": [
+          "$\\sqrt{x-8}=1\\ \\Leftrightarrow\\ x=4$",
+          "$\\sqrt{3x-5}=-4\\ \\Leftrightarrow\\ x=-1/3$",
+          "$\\sqrt{2x-3}=\\sqrt5\\ \\Leftrightarrow\\ x=4$",
+          "$\\sqrt{x^2+1}=1\\ \\Leftrightarrow\\ x=1$"
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "tnbhha",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-phuong-trinh-bac-nhat-hai-an",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Phương trình bậc nhất hai ẩn",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 4–6. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cặp số nào là nghiệm của $4x-3y=16$?",
+        "answer": "B",
+        "solution": "Thay $(1;-4)$ cho $4\\cdot1-3(-4)=16$. Các cặp khác cho giá trị lần lượt $-5,-1,-23$.",
+        "options": [
+          "$(1;3)$",
+          "$(1;-4)$",
+          "$(2;3)$",
+          "$(-2;5)$"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tl",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Viết tập nghiệm tổng quát của $3x+y=6$ theo tham số $x$ và theo tham số $y$.",
+        "answer": "$(t,6-3t)$ hoặc $((6-t)/3,t)$ với $t\\in\\mathbb R$.",
+        "solution": "Giải ra $y=6-3x$ nếu chọn $x$ tự do. Nếu chọn $y$ tự do thì $x=2-y/3$. Hai cách biểu diễn cho cùng tập nghiệm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tf",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho phương trình $4x+2y=0$. Xét các nhận định sau.",
+        "answer": "TTTF",
+        "solution": "Chia hai vế cho $2$ rồi chuyển vế được $y=-2x$, hay $x=-y/2$.",
+        "options": [
+          "Tập nghiệm có dạng $(t,-2t)$ với $t\\in\\mathbb R$.",
+          "Tập nghiệm có dạng $(-t/2,t)$ với $t\\in\\mathbb R$.",
+          "$(0;0)$ là một nghiệm.",
+          "$(1;2)$ là một nghiệm."
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong bốn hình, đường thẳng nào biểu diễn tập nghiệm của $2x-y=1$?\n\n![Bốn đồ thị ứng viên D₁, D₂, D₃ và D₄](/assets/img/dropbox/tn9-t2-line-4.png)",
+        "answer": "D",
+        "solution": "Viết phương trình thành $y=2x-1$. Đường thẳng cắt trục tung tại $-1$ và trục hoành tại $1/2$, đúng với hình $(D_4)$.",
+        "options": [
+          "$(D_1)$",
+          "$(D_2)$",
+          "$(D_3)$",
+          "$(D_4)$"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Chọn phương trình của đường thẳng $(D)$ trong hình.\n\n![Đường thẳng D đứng, song song với trục tung](/assets/img/dropbox/tn9-t2-line-5.png)",
+        "answer": "B",
+        "solution": "Hình cho thấy $(D)$ là đường thẳng đứng qua hoành độ $-3/2$, tức $-2x-3=0$.",
+        "options": [
+          "$3x+2=0$",
+          "$-2x-3=0$",
+          "$2y+6=0$",
+          "$2y+3=0$"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "mc",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Phương trình nào không cho đồ thị của một hàm $y=ax+b$?",
+        "answer": "D",
+        "solution": "Phương án D cho $x=6$, là đường thẳng đứng và có nhiều giá trị $y$ tại cùng một hoành độ. Các phương án khác đều giải được duy nhất $y$ theo $x$.",
+        "options": [
+          "$4x-2y=5$",
+          "$3x+3y=8$",
+          "$0x+5y=10$",
+          "$2x-0y=12$"
+        ]
+      },
+      {
+        "sourceNumber": "7",
+        "type": "sa",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $m$ để điểm $M(2;1)$ thuộc đường thẳng $mx-3y=5$.",
+        "answer": "4",
+        "solution": "Thay tọa độ $M$ được $2m-3=5$, suy ra $m=4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "sa",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $m$ để đường thẳng $x/3+2y=m/2$ cắt trục hoành tại điểm có hoành độ $-1$.",
+        "answer": "-2/3",
+        "solution": "Thế $x=-1,y=0$ vào phương trình, được $-1/3=m/2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/review-parabola-line",
+        "skill": "Đọc và xác định đường thẳng",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm tọa độ giao điểm của $y=-x/4+1/3$ và $y=x/2-1$.",
+        "answer": "$(16/9;-1/9)$.",
+        "solution": "Cho hai vế theo $y$ bằng nhau được $3x/4=4/3$. Vậy $x=16/9$ và $y=8/9-1=-1/9$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "sa",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Biết $(x,y)$ giải hệ $\\begin{cases}x-2y=-10\\\\x+y=-1.\\end{cases}$ Tính $y$.",
+        "answer": "3",
+        "solution": "Lấy phương trình thứ hai trừ phương trình thứ nhất được $3y=9$, nên $y=3$ và $x=-4$.",
+        "options": []
+      }
+    ]
   }
 ]
