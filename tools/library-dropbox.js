@@ -2,6 +2,8 @@
 
 const { esc } = require('./render.js');
 const files = require('../data/library-dropbox.json');
+const reviewedDownloads = require('../data/library-dropbox-downloads.json');
+const reviewedOrigin = 'https://kho-goc.lemonmath.com/tai-lieu/kho-dropbox-da-ra-soat-20261204/';
 const editorialTitles = require('../data/library-dropbox-titles.json');
 const classifiedTitles = require('../data/library-dropbox-classified.json');
 const reviewedTitles = { ...classifiedTitles };
@@ -108,6 +110,11 @@ function dropboxSourceUrl(path) {
   return origin + path.split('/').map(encodeURIComponent).join('/');
 }
 
+function dropboxDownloadUrl(path) {
+  const reviewed = reviewedDownloads[path];
+  return reviewed ? reviewedOrigin + reviewed.path.split('/').map(encodeURIComponent).join('/') : dropboxSourceUrl(path);
+}
+
 function appendFilePages(pages, dir, info, items) {
   const count = Math.ceil(items.length / pageSize);
   for (let page = 1; page <= count; page++) {
@@ -211,7 +218,7 @@ function renderDropboxPage(lang, page) {
       </ul></nav>` : '';
   return `<div class="prose"><p>${format.format(page.total)} ${vi ? 'tệp trong thư mục' : 'files in this folder'}</p>
     <ul>${page.files.map((file) => {
-      const download = dropboxSourceUrl(file.path);
+      const download = dropboxDownloadUrl(file.path);
       const digitized = digitizedBySource.get(file.path) || [];
       const online = digitized.map((sheet) => {
         const label = digitized.length === 1
@@ -219,13 +226,13 @@ function renderDropboxPage(lang, page) {
           : sheet.tieu_de;
         return ' <a href="/' + (vi ? 'vi/tai-lieu/' : 'resources/') + sheet.slug + '/">' + esc(label) + '</a>';
       }).join('');
-      const size = new Intl.NumberFormat(vi ? 'vi-VN' : 'en-US', { maximumFractionDigits: 1 }).format(file.bytes / 1024);
+      const size = new Intl.NumberFormat(vi ? 'vi-VN' : 'en-US', { maximumFractionDigits: 1 }).format((reviewedDownloads[file.path]?.bytes ?? file.bytes) / 1024);
       const folder = file.folder ? ` <small lang="vi">${esc(file.folder)}</small>` : '';
       const title = file.reviewed?.title || file.name;
       const description = file.reviewed ? ` <span lang="vi">${esc(file.reviewed.description)}</span>` : '';
       const companionPath = file.reviewed?.companion;
       const companion = companionPath
-        ? ` <a href="${esc(dropboxSourceUrl(companionPath))}" lang="vi">${esc(reviewedTitles[companionPath].title)}</a>`
+        ? ` <a href="${esc(dropboxDownloadUrl(companionPath))}" lang="vi">${esc(reviewedTitles[companionPath].title)}</a>`
         : '';
       return `<li><a href="${esc(download)}" lang="vi">${esc(title)}</a> <span>(${size} KB)</span>${folder}${online}${description}${companion}</li>`;
     }).join('')}</ul>${navigation}</div>`;
