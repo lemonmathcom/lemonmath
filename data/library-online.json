@@ -12814,7 +12814,7 @@
         ],
         "prompt": "Cho $A(1;2;5),B(-2;1;0),C(4;1;3),D(2;-3;1)$. Có bao nhiêu mặt phẳng qua $A,B$ cách đều $C,D$?",
         "answer": "B",
-        "solution": "Nếu khoảng cách có dấu bằng nhau, mặt phẳng song song với phương $CD$. Nếu hai khoảng cách có dấu đối nhau, mặt phẳng đi qua trung điểm $T=(3;-1;2)$ của $CD$. Mỗi điều kiện cho đúng một mặt phẳng vì $\\overrightarrow{AB}$ khác phương $\\overrightarrow{DC}$ và $\\overrightarrow{AT}$. Hai mặt phẳng phân biệt vì ba vectơ $\\overrightarrow{AB},\\overrightarrow{DC},\\overrightarrow{AT}$ có tích hỗn tạp $78\\ne0$.",
+        "solution": "Nếu khoảng cách có dấu bằng nhau, mặt phẳng song song với phương $CD$. Nếu hai khoảng cách có dấu đối nhau, mặt phẳng đi qua trung điểm $T=(3;-1;2)$ của $CD$. Mỗi điều kiện cho đúng một mặt phẳng vì $\\overrightarrow{AB}$ khác phương $\\overrightarrow{DC}$ và $\\overrightarrow{AT}$. Hai mặt phẳng phân biệt vì ba vectơ $\\overrightarrow{AB},\\overrightarrow{DC},\\overrightarrow{AT}$ có tích hỗn tạp $68\\ne0$.",
         "options": [
           "0",
           "2",
