@@ -20180,7 +20180,7 @@
         ],
         "prompt": "Giải và biện luận theo $m$ hệ $\\begin{cases}(m-5)x-2y=12\\\\2mx+y=-1\\end{cases}$.",
         "answer": "Vô nghiệm khi $m=1$. Khi $m\\ne1$, $(x;y)=(2/(m-1);(1-5m)/(m-1))$.",
-        "solution": "Cộng phương trình thứ nhất với hai lần phương trình thứ hai cho $5(m-1)x=10$. Bản in bỏ hệ số $5$ ở vế trái trước khi chia. Với $m=1$ đây là mâu thuẫn. Với $m\\ne1$, chia và thế lại cho $x=2/(m-1)$ và $y=-1-2mx=(1-5m)/(m-1)$.",
+        "solution": "Cộng phương trình thứ nhất với hai lần phương trình thứ hai cho $5(m-1)x=10$. Chia cả hai vế cho $5$ được $(m-1)x=2$. Lời giải mẫu trong phần câu hỏi sai ở bước xử lý $m=1$ vì không thể chia cho $0$. Với $m=1$ đây là mâu thuẫn. Với $m\\ne1$, chia và thế lại cho $x=2/(m-1)$ và $y=-1-2mx=(1-5m)/(m-1)$.",
         "options": []
       },
       {
@@ -20193,7 +20193,7 @@
         ],
         "prompt": "Giải hệ $\\begin{cases}\\lvert y+3\\rvert+\\lvert x-2\\rvert=5\\\\\\lvert x-2\\rvert=2y+4\\end{cases}$.",
         "answer": "$(x;y)=(-2/3;-2/3)$ hoặc $(14/3;-2/3)$.",
-        "solution": "Phương trình thứ hai cho $y\\ge-2$, nên $y+3>0$. Thay vào phương trình đầu được $y+3+2y+4=5$, suy ra $y=-2/3$. Khi đó $\\lvert x-2\\rvert=8/3$ cho hai nghiệm. Cặp $(2;2)$ được chọn trong bảng in không thỏa phương trình thứ hai.",
+        "solution": "Phương trình thứ hai cho $y\\ge-2$, nên $y+3>0$. Thay vào phương trình đầu được $y+3+2y+4=5$, suy ra $y=-2/3$. Khi đó $\\lvert x-2\\rvert=8/3$ cho hai nghiệm. Cặp $(2;2)$ trong phần hướng dẫn giải ứng với phương trình thứ hai có dấu trừ, nhưng đề bài ở trang PDF 19 ghi dấu cộng.",
         "options": []
       },
       {
