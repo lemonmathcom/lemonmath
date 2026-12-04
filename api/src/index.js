@@ -587,14 +587,19 @@ function signStudentView(env, student, expires) {
   return hmac(env, 'student-report-view:' + student.id + ':' + student.pin + ':' + expires);
 }
 
-async function studentReportRefresh(req, env) {
-  const { view_token } = await readBody(req, 1024);
-  const match = typeof view_token === 'string' && /^([a-z0-9]{12})\.(\d{13})\.([a-f0-9]{64})$/.exec(view_token);
+async function studentForView(env, viewToken) {
+  const match = typeof viewToken === 'string' && /^([a-z0-9]{12})\.(\d{13})\.([a-f0-9]{64})$/.exec(viewToken);
   const now = Date.now();
   if (!match || Number(match[2]) <= now || Number(match[2]) > now + STUDENT_VIEW_MS) fail(401, 'student_view_expired');
   const student = await env.DB.prepare(`SELECT s.id, s.no, s.pin, s.class_id, k.name AS class_name, k.prefix AS student_code_prefix
     FROM students s JOIN class_student_codes k ON k.class_id = s.class_id WHERE s.id = ? AND s.active = 1`).bind(match[1]).first();
   if (!student || !same(await signStudentView(env, student, match[2]), match[3])) fail(401, 'student_view_expired');
+  return student;
+}
+
+async function studentReportRefresh(req, env) {
+  const { view_token } = await readBody(req, 1024);
+  const student = await studentForView(env, view_token);
   return personalReport(env, student, 'student_view_expired');
 }
 
@@ -875,25 +880,28 @@ function resultOf(a, items, frame, att, now) {
 
 async function hwStart(req, env, code) {
   const b = await readBody(req), now = Date.now(), a = await assignmentByCode(env, code, true), items = JSON.parse(a.items);
+  const viewer = b.view_token == null ? null : await studentForView(env, b.view_token);
+  if (viewer && viewer.class_id !== a.class_id) fail(403, 'student_view_class');
   let att = null;
   if (b.token) {
     att = await attemptByToken(env, code, b.token).catch(() => null);
+    if (viewer && att?.student_id !== viewer.id) att = null;
   }
   let token = att ? b.token : null;
   if (!att) {
-    const sid = String(b.sid || '');
-    const s = await env.DB.prepare('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1').bind(sid, a.class_id).first();
+    const sid = viewer ? viewer.id : String(b.sid || '');
+    const s = viewer || await env.DB.prepare('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1').bind(sid, a.class_id).first();
     if (!s) fail(404, 'no_student');
     att = await env.DB.prepare('SELECT * FROM attempts WHERE assignment_id = ? AND student_id = ?').bind(code, sid).first();
-    if (a.require_pin) {
-      if (att && att.pin_fails >= MAX_PIN_FAILS) fail(423, 'pin_locked');
+    if (a.require_pin && att?.pin_fails >= MAX_PIN_FAILS) fail(423, 'pin_locked');
+    if (a.require_pin && !viewer) {
       if (String(b.pin || '').replace(/\D/g, '') !== s.pin) {
         if (att) await env.DB.prepare('UPDATE attempts SET pin_fails = pin_fails + 1 WHERE id = ?').bind(att.id).run();
         else await env.DB.prepare('INSERT INTO attempts (id, assignment_id, student_id, pin_fails) VALUES (?, ?, ?, 1) ON CONFLICT (assignment_id, student_id) DO UPDATE SET pin_fails = pin_fails + 1').bind(randId(16), code, sid).run();
         const f = (att ? att.pin_fails : 0) + 1;
         fail(403, f >= MAX_PIN_FAILS ? 'pin_locked' : 'bad_pin', { left: Math.max(0, MAX_PIN_FAILS - f) });
       }
-    } else if (att && att.token) fail(409, 'taken');
+    } else if (!viewer && att && att.token) fail(409, 'taken');
     if (now < a.open_at) fail(425, 'not_open', { open_at: a.open_at });
     if (now >= a.close_at && !(att && att.started_at)) fail(410, 'closed', { close_at: a.close_at });
     // a test: everyone gets the full time, so nobody may start after the last start time (close - duration)

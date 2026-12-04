@@ -45,6 +45,7 @@
   var T = vi ? {
     code: 'Mã bài (6 kí tự thầy cô gửi)', open: 'Mở bài', needCode: 'Bạn nhập đủ 6 kí tự của mã bài nhé.', noHw: 'Chưa tìm thấy bài này. Bạn xem lại mã thầy cô gửi nhé.',
     err: 'Chưa kết nối được. Bạn kiểm tra mạng rồi thử lại nhé.', retry: 'Thử lại',
+    journeyPin: 'Bạn chọn tên và nhập mã cá nhân để làm bài này.',
     by: function (t, c) { return 'Lớp ' + c + ' · ' + t; },
     typeName: 'Nhập họ tên của bạn', notListed: 'Chưa có tên trong danh sách?', fullName: 'Họ và tên đầy đủ', fullHint: 'Viết có dấu, đúng như trong sổ điểm. Ví dụ: Nguyễn Văn An', joinGo: 'Tiếp tục', backList: '← Chọn tên trong danh sách',
     yourPin: 'Mã cá nhân của bạn', pinKeep: 'Ghi mã này vào vở. Lần sau, bạn chọn tên mình trong danh sách và nhập mã này. Quên mã thì hỏi thầy cô.', hiName: function (n) { return 'Chào ' + n + '!'; },
@@ -85,6 +86,7 @@
   } : {
     code: 'Assignment code (6 characters from your teacher)', open: 'Open', needCode: 'Please enter all 6 characters of the code.', noHw: 'This assignment was not found. Check the code your teacher sent.',
     err: 'Could not connect. Check your connection and try again.', retry: 'Try again',
+    journeyPin: 'Choose your name and enter your personal code for this assignment.',
     by: function (t, c) { return 'Class ' + c + ' · ' + t; },
     typeName: 'Type your name', notListed: 'Not on the list?', fullName: 'Your full name', fullHint: 'Spelled as in the class register. For example: Nguyen Van An', joinGo: 'Continue', backList: '← Choose from the list',
     yourPin: 'Your personal code', pinKeep: 'Write this code in your book. Next time, choose your name from the list and type this code. If you forget it, ask your teacher.', hiName: function (n) { return 'Hello, ' + n + '!'; },
@@ -125,7 +127,10 @@
   };
 
   var code = '', info = null, st = null, skew = 0, items = null, A = {}, deadline = 0, tickT = 0, syncT = 0, retryT = 0, syncing = false, view = '';
+  var journeyViewKey = 'lm-student-report-view';
   function now() { return Date.now() + skew; }
+  function getJourneyView() { try { return sessionStorage.getItem(journeyViewKey) || ''; } catch (e) { return ''; } }
+  function forgetJourneyView() { try { sessionStorage.removeItem(journeyViewKey); } catch (e) {} }
   function load(c) { try { return JSON.parse(localStorage.getItem(LS + c) || 'null'); } catch (e) { return null; } }
   function keep() {
     try {
@@ -169,18 +174,42 @@
 
   function open(c) {
     code = c; st = load(c) || { code: c };
+    var fromJourney = new URLSearchParams(location.search).get('from') === 'journey';
     app.innerHTML = '<p class="tool-msg">…</p>';
     api('GET', '/v1/hw/' + c).then(function (r) {
       if (r.status === 404) { if (st.items) { st.gone = true; keep(); } codeForm(T.noHw); return; }
       if (r.status !== 200) {
         if (st.info) info = st.info;
-        if (st.token && st.items) { resume(); return; }        // no connection: carry on with what this phone already has
+        if (!fromJourney && st.token && st.items) { resume(); return; }        // local work was opened directly on this phone
         app.innerHTML = '<p class="jn-lost">' + T.err + '</p><p><button class="btn" type="button" id="hw-retry">' + T.retry + '</button></p>';
         $('#hw-retry').addEventListener('click', function () { open(c); });
         return;
       }
       info = r; st.info = r; keep();
+      if (fromJourney) { openFromJourney(); return; }
       if (st.token) start({ token: st.token }); else who('');
+    });
+  }
+
+  function openFromJourney() {
+    var grant = getJourneyView(), sid = grant.split('.')[0];
+    if (!/^[a-z0-9]{12}\.\d{13}\.[a-f0-9]{64}$/.test(grant) || !info.roster.some(function (s) { return s.id === sid; })) {
+      // A direct link or a different class still uses the normal student and PIN form.
+      st = { code: code, info: info };
+      who(T.journeyPin);
+      return;
+    }
+    var localAttempt = st.sid === sid && st.token;
+    var body = { view_token: grant };
+    if (localAttempt) body.token = localAttempt;
+    if (!info.duration_min || (localAttempt && st.started)) { start(body); return; }
+    setView('who');
+    app.innerHTML = headHtml() + '<p class="tool-actions"><button type="button" id="hw-journey-go" class="btn">' +
+      (isTest() ? T.tStart : T.start) + '</button><button type="button" class="tool-link" id="hw-switch">' + T.switchMe + '</button></p>';
+    $('#hw-journey-go').addEventListener('click', function () {
+      if (isTest() && !window.confirm(T.tSure(info.duration_min))) return;
+      this.disabled = true;
+      start(body);
     });
   }
 
@@ -279,6 +308,10 @@
   function start(body) {
     api('POST', '/v1/hw/' + code + '/start', body).then(function (r) {
       if (r.status === 200) {
+        if (body.view_token) {
+          if (!body.token || body.token !== r.token) st = { code: code, info: info };
+          st.sid = body.view_token.split('.')[0];
+        }
         st.away = Math.max(body.token === r.token ? st.away || 0 : 0, r.away || 0);
         st.token = r.token || st.token; st.name = r.name; st.items = r.items; st.deadline = r.deadline; st.started = true; st.close_at = r.close_at; st.started_at = r.started_at; st.duration_min = r.duration_min;
         // answers typed on this phone but not yet sent win over the copy on the server
@@ -287,6 +320,11 @@
         keep(); resume(); return;
       }
       var e = r.error;
+      if (body.view_token) {
+        if (e === 'student_view_expired') forgetJourneyView();
+        st = { code: code, info: info };
+        if (e === 'student_view_expired' || e === 'student_view_class' || e === 'no_student') { who(T.journeyPin); return; }
+      }
       if (r.status === 0) { if (st.token && st.items) resume(); else who(T.err); return; }
       if (e === 'token') { st.token = null; keep(); who(T.other); return; }
       if (e === 'bad_pin') { who(T.badPin(r.left)); return; }
@@ -538,6 +576,7 @@
   app.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('#hw-switch') : null;
     if (!b) return;
+    forgetJourneyView();
     st = { code: code, info: info }; keep(); who('');
   });
 })();

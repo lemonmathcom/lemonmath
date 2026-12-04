@@ -265,7 +265,7 @@
     // Leave room for one overdue reminder while keeping the soonest actionable work first.
     var deadlineRows = due.slice(0, overdue.length ? 2 : 3), homework = app.getAttribute('data-classwork');
     var rows = deadlineRows.map(function (work) {
-      return card('⏰', T.classDue, work.title, T.classDeadline(fDate(work.close_at)), homework + '?m=' + work.code);
+      return card('⏰', T.classDue, work.title, T.classDeadline(fDate(work.close_at)), homework + '?m=' + work.code + '&from=journey');
     });
     overdue.slice(0, 3 - rows.length).forEach(function (work) {
       rows.push(card('📌', T.classLate, work.title, T.classMissed(fDate(work.close_at)), '#jr-classwork'));

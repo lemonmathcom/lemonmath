@@ -462,3 +462,55 @@ test('journey viewing token reloads updated results and expires or stops working
   sql.prepare('UPDATE students SET active = 0 WHERE id = ?').run(sid);
   assert.equal((await view(latest.body.view_token)).status, 401);
 });
+
+test('an authenticated journey can start only its own classroom work and obeys all assignment times', async (t) => {
+  let now = NOW;
+  t.mock.method(Date, 'now', () => now);
+  const { sql, db, work } = fixture();
+  t.after(() => sql.close());
+  const sid = 'abcde2345678', otherSid = 'fghjk2345678';
+  const insert = sql.prepare("INSERT INTO students (id, class_id, no, name, pin, joined_at) VALUES (?, 'room', ?, ?, ?, ?)");
+  insert.run(sid, 5, 'Hà', '0473', monday - DAY);
+  insert.run(otherSid, 6, 'Nam', '7390', monday - DAY);
+  work('NEXT01', 'home', NOW + 30 * MINUTE, { open: NOW - MINUTE });
+  work('CLOSE1', 'home', NOW - MINUTE);
+  work('FUTURE', 'home', NOW + 30 * MINUTE, { open: NOW + MINUTE });
+  work('TIMED1', 'test', NOW + 20 * MINUTE, { open: NOW - MINUTE, duration: 10 });
+  work('LATE01', 'test', NOW + 2 * MINUTE, { open: NOW - 20 * MINUTE, duration: 10 });
+  sql.prepare("INSERT INTO classes (id, teacher_id, name, created_at) VALUES ('foreign', 'owner', '8A2', ?)").run(monday - DAY);
+  sql.prepare(`INSERT INTO assignments (id, teacher_id, class_id, title, lang, mode, open_at, close_at, n, items, created_at, purge_at)
+    SELECT 'OTHER1', teacher_id, 'foreign', title, lang, mode, open_at, close_at, n, items, created_at, purge_at
+    FROM assignments WHERE id = 'NEXT01'`).run();
+
+  async function post(path, payload) {
+    const response = await worker.fetch(new Request('https://lemonmath.invalid/v1/' + path, {
+      method: 'POST', body: JSON.stringify(payload)
+    }), { DB: db, PEPPER }, {});
+    return { status: response.status, body: await response.json() };
+  }
+  const lookedUp = await post('student-report/lookup', { code: '8A1-05', pin: '0473', remember_view: true });
+  assert.equal(lookedUp.status, 200);
+  const viewToken = lookedUp.body.view_token;
+  const start = (code, extra) => post('hw/' + code + '/start', { view_token: viewToken, ...extra });
+  assert.equal((await start('OTHER1')).body.error, 'student_view_class');
+  assert.equal((await start('CLOSE1')).body.error, 'closed');
+  assert.equal((await start('FUTURE')).body.error, 'not_open');
+  assert.equal((await start('LATE01')).body.error, 'late_start');
+  assert.equal((await start('NEXT01', { view_token: 'invalid' })).body.error, 'student_view_expired');
+  const other = await post('hw/NEXT01/start', { sid: otherSid, pin: '7390' });
+  assert.equal(other.status, 200);
+  const got = await start('NEXT01', { sid: otherSid, token: other.body.token });
+  assert.equal(got.status, 200);
+  assert.equal(got.body.name, 'Hà');
+  assert.notEqual(got.body.token, other.body.token);
+  assert.equal((await start('NEXT01', { token: got.body.token })).body.token, got.body.token);
+  const test = await start('TIMED1');
+  assert.equal(test.status, 200);
+  assert.equal(test.body.deadline, NOW + 10 * MINUTE);
+  assert.equal(test.body.result, null);
+  sql.prepare("UPDATE students SET pin = '9999' WHERE id = ?").run(sid);
+  assert.equal((await start('NEXT01', { token: got.body.token })).body.error, 'student_view_expired');
+  assert.equal((await post('hw/NEXT01/start', { sid, pin: '9999' })).status, 200);
+  now += 6 * 60 * MINUTE;
+  assert.equal((await start('NEXT01')).body.error, 'student_view_expired');
+});
