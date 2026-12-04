@@ -19293,5 +19293,583 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tntrcm",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-truc-can-o-mau-va-rut-gon",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Trục căn ở mẫu và rút gọn căn thức",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 17–21. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng. Bài 7.10 đã có ở phiếu cuối năm tập 2, đề 1, câu B.1.",
+    "questions": [
+      {
+        "sourceNumber": "6.1",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các đẳng thức khử mẫu dưới dấu căn sau, với $a,b>0$.",
+        "answer": "TTTF",
+        "solution": "Nhân biểu thức lấy căn với bình phương thích hợp ở mẫu. Ta được $\\sqrt{3/7}=\\sqrt{21}/7$, $\\sqrt{50/6}=\\sqrt{75}/3=5\\sqrt3/3$ và $\\sqrt{4a/(3b)}=2\\sqrt{3ab}/(3b)$.",
+        "options": [
+          "$\\sqrt{3/7}=\\sqrt{21}/7$",
+          "$\\sqrt{50/6}=5\\sqrt3/3$",
+          "$\\sqrt{4a/(3b)}=2\\sqrt{3ab}/(3b)$",
+          "$\\sqrt{50/6}=5/3$"
+        ]
+      },
+      {
+        "sourceNumber": "6.2",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các đẳng thức sau, với $a>0$ và $x>y>0$.",
+        "answer": "TTFT",
+        "solution": "Đẳng thức A theo $\\sqrt{500}=10\\sqrt5$. Ở ý B, quy đồng dưới căn cho $(a+1)/a^2$. Ở ý C, lấy giá trị tuyệt đối rồi chia $\\sqrt{12}$ được $(3-\\sqrt3)/6$. Ở ý D, $x-y>0$ nên có thể đưa thừa số $x-y$ vào dưới căn.",
+        "options": [
+          "$\\sqrt{1/500}=\\sqrt5/50$",
+          "$\\sqrt{1/a+1/a^2}=\\sqrt{a+1}/a$",
+          "$\\sqrt{(1-\\sqrt3)^2/12}=2(3-\\sqrt3)/3$",
+          "$4(x-y)\\sqrt{3/(x-y)}=4\\sqrt{3(x-y)}$"
+        ]
+      },
+      {
+        "sourceNumber": "6.3",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các nhận định về trục căn thức trong tập số thực sau.",
+        "answer": "FTFT",
+        "solution": "Ở A, kiểm tra $a=4$ cho hai vế khác nhau vì mẫu đúng phụ thuộc vào $\\lvert a\\rvert$. Ở B, $\\sqrt{18}=3\\sqrt2$. Ở C, $200m<0$ nên mẫu không xác định. Ở D, thương bằng $30/\\sqrt{15}=2\\sqrt{15}$.",
+        "options": [
+          "Với mọi $a>0$, $\\frac{15}{\\sqrt{7a^2}}=\\frac{15\\sqrt{7a}}{7a}$.",
+          "$\\frac{-3}{\\sqrt{18}}=-\\frac{\\sqrt2}{2}$.",
+          "$\\frac{-1}{3\\sqrt{200m}}$ xác định khi $m<0$.",
+          "$\\frac{30}{\\sqrt3\\sqrt5}=2\\sqrt{15}$."
+        ]
+      },
+      {
+        "sourceNumber": "6.4",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các đẳng thức trục căn sau.",
+        "answer": "TTFT",
+        "solution": "Hai đẳng thức đầu có được bằng cách nhân tử và mẫu với biểu thức liên hợp. Với hai ý sau, nhân tử và mẫu với $\\sqrt7-\\sqrt3$ cho $(\\sqrt7-\\sqrt3)^2/(7-3)=(5-\\sqrt{21})/2$. Bản in hỏi mệnh đề sai nhưng bảng chọn D, vốn nêu đúng rằng A, B đúng và C sai.",
+        "options": [
+          "$\\frac3{\\sqrt3+1}=\\frac{3(\\sqrt3-1)}2$",
+          "$\\frac1{5-\\sqrt5}=\\frac{5+\\sqrt5}{20}$",
+          "$\\frac{\\sqrt7-\\sqrt3}{\\sqrt7+\\sqrt3}=\\frac{5+\\sqrt{21}}2$",
+          "$\\frac{\\sqrt7-\\sqrt3}{\\sqrt7+\\sqrt3}=\\frac{5-\\sqrt{21}}2$"
+        ]
+      },
+      {
+        "sourceNumber": "6.5",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trục căn ở mẫu của $1/\\sqrt{7+2\\sqrt{10}}$.",
+        "answer": "A",
+        "solution": "Do $7+2\\sqrt{10}=(\\sqrt5+\\sqrt2)^2$, mẫu bằng $\\sqrt5+\\sqrt2$. Nhân với liên hợp cho kết quả $(\\sqrt5-\\sqrt2)/3$.",
+        "options": [
+          "$(\\sqrt5-\\sqrt2)/3$",
+          "$(\\sqrt5+\\sqrt2)/2$",
+          "$(\\sqrt5-\\sqrt3)/3$",
+          "$(\\sqrt3+\\sqrt2)/2$"
+        ]
+      },
+      {
+        "sourceNumber": "6.6",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm hệ số của $\\sqrt2$ sau khi rút gọn $\\frac1{3-2\\sqrt2}-\\frac1{3+2\\sqrt2}$.",
+        "answer": "4",
+        "solution": "Mẫu chung là $9-8=1$. Tử sau khi trừ là $(3+2\\sqrt2)-(3-2\\sqrt2)=4\\sqrt2$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6.7",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm điều kiện xác định rồi rút gọn $\\frac{a-2\\sqrt a}{\\sqrt a-2}$ với $a>0$.",
+        "answer": "$\\sqrt a$, với $a>0$ và $a\\ne4$.",
+        "solution": "Cần $\\sqrt a-2\\ne0$, tức $a\\ne4$, điều kiện bị thiếu trong đề in. Tử bằng $\\sqrt a(\\sqrt a-2)$, nên khử được nhân tử chung trên miền xác định.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6.8",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trục căn ở mẫu của $1/(\\sqrt5+\\sqrt3)^2$.",
+        "answer": "C",
+        "solution": "Ta có $1/(\\sqrt5+\\sqrt3)=(\\sqrt5-\\sqrt3)/2$. Bình phương cho $(8-2\\sqrt{15})/4=(4-\\sqrt{15})/2$.",
+        "options": [
+          "$(\\sqrt5-\\sqrt3)/4$",
+          "$(\\sqrt{15}-4)/2$",
+          "$(4-\\sqrt{15})/2$",
+          "Một kết quả khác."
+        ]
+      },
+      {
+        "sourceNumber": "6.9",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các đẳng thức sau.",
+        "answer": "FTTF",
+        "solution": "Ở A cần lấy $\\lvert2-\\sqrt7\\rvert=\\sqrt7-2$. Ở B tử bằng $-16\\sqrt3$, chia $4\\sqrt2$ cho $-2\\sqrt6$. Ở C bình phương thương cho $16/49$, nên thương dương bằng $4/7$. Ở D, $\\sqrt{6+4\\sqrt2}=2+\\sqrt2$, còn tử là $(2+\\sqrt2)^2$, nên thương bằng $1+\\sqrt2$.",
+        "options": [
+          "$\\frac{\\sqrt{28(2-\\sqrt7)^2}}{\\sqrt7}=2(2-\\sqrt7)$",
+          "$\\frac{-6\\sqrt{27}+\\sqrt{12}}{4\\sqrt2}=-2\\sqrt6$",
+          "$\\sqrt{2/7}\\mathbin{:}\\frac{\\sqrt7}{\\sqrt8}=4/7$",
+          "$\\frac{6+4\\sqrt2}{\\sqrt2\\sqrt{6+4\\sqrt2}}=1+\\sqrt6$"
+        ]
+      },
+      {
+        "sourceNumber": "6.10",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Với $a=\\sqrt2+1/\\sqrt2$, tính $2a^2+2a\\sqrt2+1$.",
+        "answer": "16",
+        "solution": "Ta có $a=3/\\sqrt2$. Vì thế $2a^2=9$ và $2a\\sqrt2=6$, tổng bằng $16$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7.1",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Với $a>0$, xét các phép rút gọn sau.",
+        "answer": "TTTF",
+        "solution": "Ở A, hệ số của $\\sqrt a$ là $16-15+9=10$. Ở B, hệ số của $\\sqrt6$ là $4/3+1-5/2=-1/6$. Ở C, ba hệ số của $\\sqrt2$ là $1/2,3/2,5/2$. Vì ba đẳng thức đầu đều đúng, yêu cầu chọn đẳng thức sai trong bản in được chuyển sang đúng/sai.",
+        "options": [
+          "$4\\sqrt{16a}-3\\sqrt{25a}+\\sqrt{81a}=10\\sqrt a$",
+          "$\\frac43\\sqrt6+3\\sqrt{2/3}-5\\sqrt{3/2}=-\\sqrt6/6$",
+          "$\\sqrt{1/2}+\\sqrt{4{,}5}+\\sqrt{12{,}5}=9\\sqrt2/2$",
+          "$\\sqrt{1/2}+\\sqrt{4{,}5}+\\sqrt{12{,}5}=9\\sqrt2$"
+        ]
+      },
+      {
+        "sourceNumber": "7.2",
+        "type": "tf",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét bốn phép tính với căn thức sau.",
+        "answer": "FTTT",
+        "solution": "Ở A, vế trái là $2\\sqrt3-14\\sqrt3-\\sqrt3/4=-49\\sqrt3/4$. Ở B, hai hạng đầu là $5\\sqrt7$ và $10\\sqrt7$, còn hạng bị trừ là $5\\sqrt7/7$. Ở C, $\\sqrt{120}=2\\sqrt{30}$ triệt tiêu số hạng hỗn hợp. Ở D, khai triển và dùng $\\sqrt{84}=2\\sqrt{21}$ cho kết quả $21$.",
+        "options": [
+          "$\\frac12\\sqrt{48}-2\\sqrt{147}-\\frac{\\sqrt{45}}{4\\sqrt{15}}=\\frac{119\\sqrt3}4$",
+          "$\\sqrt{2{,}5}\\sqrt{70}+\\sqrt{700}-5\\sqrt{1/7}=100\\sqrt7/7$",
+          "$(\\sqrt6+\\sqrt5)^2-\\sqrt{120}=11$",
+          "$(\\sqrt{28}-2\\sqrt3+\\sqrt7)\\sqrt7+\\sqrt{84}=21$"
+        ]
+      },
+      {
+        "sourceNumber": "7.3",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Với $a,b>0$, rút gọn $\\sqrt{a/b}+\\sqrt{ab}-a\\sqrt{1/(ab)}$.",
+        "answer": "B",
+        "solution": "Vì $a/\\sqrt{ab}=\\sqrt{a/b}$, hai hạng bằng nhau triệt tiêu, còn $\\sqrt{ab}$.",
+        "options": [
+          "$-\\sqrt{ab}$",
+          "$\\sqrt{ab}$",
+          "$3\\sqrt{ab}/b$",
+          "Một kết quả khác."
+        ]
+      },
+      {
+        "sourceNumber": "7.4",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Rút gọn $\\left(\\frac{1-x\\sqrt x}{1-\\sqrt x}+\\sqrt x\\right)\\left(\\frac{1-\\sqrt x}{1-x}\\right)^2$, với $x>0,\\ x\\ne1$.",
+        "answer": "$1$.",
+        "solution": "Đặt $t=\\sqrt x$. Phân thức thứ nhất là $(1-t^3)/(1-t)=1+t+t^2$, nên ngoặc đầu bằng $(1+t)^2$. Phân thức thứ hai bằng $1/(1+t)$, nên tích bằng $1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7.5",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Rút gọn $\\frac{x+y}{y^2}\\sqrt{\\frac{x^2y^4}{x^2+2xy+y^2}}$ với $x,y>0$.",
+        "answer": "B",
+        "solution": "Mẫu dưới căn là $(x+y)^2$. Do $xy^2>0$ và $x+y>0$, căn bằng $xy^2/(x+y)$. Nhân với phân thức ngoài cho $x$.",
+        "options": [
+          "$-x$",
+          "$x$",
+          "$x/(x+y)$",
+          "$-\\lvert x\\rvert/(x+y)$"
+        ]
+      },
+      {
+        "sourceNumber": "7.6",
+        "type": "mc",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $\\sqrt{9-4\\sqrt5}+\\sqrt{9+4\\sqrt5}$.",
+        "answer": "D",
+        "solution": "Hai số dưới căn là $(\\sqrt5-2)^2$ và $(\\sqrt5+2)^2$. Cả hai biểu thức $\\sqrt5-2,\\sqrt5+2$ đều dương. Tổng bằng $2\\sqrt5$.",
+        "options": [
+          "$4$",
+          "$\\sqrt5$",
+          "$\\sqrt5+4$",
+          "$2\\sqrt5$"
+        ]
+      },
+      {
+        "sourceNumber": "7.7",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm nghiệm âm của $\\sqrt{x^2-4x+4}-6=0$.",
+        "answer": "-4",
+        "solution": "Vế căn bằng $\\lvert x-2\\rvert$, nên $x-2=6$ hoặc $x-2=-6$. Nghiệm âm là $-4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7.8",
+        "type": "tl",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải $(3+\\sqrt x)(2+\\sqrt x)=x+3$ trong tập số thực.",
+        "answer": "Vô nghiệm.",
+        "solution": "Với $x\\ge0$, khai triển và khử $x$ cho $5\\sqrt x=-3$. Căn bậc hai số học không thể âm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7.9",
+        "type": "sa",
+        "lesson": "g9/review-radical-expressions",
+        "skill": "Xác định và rút gọn biểu thức chứa căn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính tổng các nghiệm thực của $\\sqrt{x^2+6x+9}=\\sqrt{12+6\\sqrt3}+\\sqrt{12-6\\sqrt3}$.",
+        "answer": "-6",
+        "solution": "Vế phải là $(3+\\sqrt3)+(3-\\sqrt3)=6$. Vế trái bằng $\\lvert x+3\\rvert$, cho $x=3$ hoặc $x=-9$. Tổng là $-6$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "tncdsp",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-cong-dai-so-va-lap-he",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Phương pháp cộng đại số và bài toán lập hệ",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 13–17. Đã đối chiếu bản in và bảng đáp án. Các câu có lỗi lựa chọn được giải và ghi chú riêng.",
+    "questions": [
+      {
+        "sourceNumber": "4.1",
+        "type": "mc",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm nghiệm của hệ $\\begin{cases}3x-2y=-5\\\\x+2y=1\\end{cases}$.",
+        "answer": "B",
+        "solution": "Cộng hai phương trình được $4x=-4$, nên $x=-1$. Từ phương trình sau suy ra $y=1$.",
+        "options": [
+          "$(0;1)$",
+          "$(-1;1)$",
+          "$(2;1)$",
+          "$(-2;0)$"
+        ]
+      },
+      {
+        "sourceNumber": "4.2",
+        "type": "sa",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Biết $(x,y)$ giải $\\begin{cases}x-3y=0\\\\2x+y=7\\end{cases}$. Tính $x+y$.",
+        "answer": "4",
+        "solution": "Nhân phương trình sau với $3$ rồi cộng phương trình đầu được $7x=21$. Suy ra $x=3,y=1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4.3",
+        "type": "mc",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm nghiệm của $\\begin{cases}2x+y=2\\\\x-2y=6\\end{cases}$.",
+        "answer": "D",
+        "solution": "Nhân phương trình đầu với $2$ rồi cộng phương trình sau cho $5x=10$. Vậy $x=2,y=-2$.",
+        "options": [
+          "$(-1;4)$",
+          "$(-3;0)$",
+          "$(-2;3)$",
+          "$(2;-2)$"
+        ]
+      },
+      {
+        "sourceNumber": "4.4",
+        "type": "sa",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Biết $(x,y)$ giải $\\begin{cases}4x+y=20\\\\-2x-3y=-10\\end{cases}$. Tính $x$.",
+        "answer": "5",
+        "solution": "Nhân phương trình đầu với $3$ rồi cộng với phương trình sau được $10x=50$. Suy ra $x=5,y=0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4.5",
+        "type": "mc",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Giải $\\begin{cases}0{,}4x-1{,}5y=-3{,}7\\\\3{,}5x+3y=16\\end{cases}$.",
+        "answer": "B",
+        "solution": "Nhân phương trình đầu với $2$ rồi cộng phương trình sau cho $4{,}3x=8{,}6$. Từ $x=2$ suy ra $y=3$.",
+        "options": [
+          "$(0{,}5;4)$",
+          "$(2;3)$",
+          "$(2{,}3;1{,}5)$",
+          "$(-1;5)$"
+        ]
+      },
+      {
+        "sourceNumber": "4.6",
+        "type": "tl",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dùng phương pháp cộng đại số để giải $\\begin{cases}\\sqrt2\\,x+\\sqrt3\\,y=\\sqrt2\\\\\\sqrt3\\,x-\\sqrt2\\,y=\\sqrt3\\end{cases}$.",
+        "answer": "$(x;y)=(1;0)$.",
+        "solution": "Nhân phương trình đầu với $\\sqrt2$ và phương trình sau với $\\sqrt3$, rồi cộng để khử $y$. Phương trình thu được là $5x=5$. Thay $x=1$ vào phương trình đầu cho $y=0$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4.7",
+        "type": "mc",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Nhân phương trình thứ hai của $\\begin{cases}3x-4y=1\\\\x-y=4\\end{cases}$ với một số thích hợp rồi cộng phương trình đầu để khử $x$. Ta được phương trình tương đương nào theo $y$?",
+        "answer": "D",
+        "solution": "Nhân phương trình thứ hai với $-3$ và cộng với phương trình đầu được $-y=-11$, tức $y-11=0$.",
+        "options": [
+          "$3y+14=0$",
+          "$2y-11=0$",
+          "$-y+12=0$",
+          "$y-11=0$"
+        ]
+      },
+      {
+        "sourceNumber": "4.8",
+        "type": "sa",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cộng từng vế hai phương trình trong $\\begin{cases}3x-2y=7\\\\(a+1)x+2y=-1\\end{cases}$ thu được $x-6=0$. Tìm $a$.",
+        "answer": "-3",
+        "solution": "Cộng hai phương trình cho $(a+4)x=6$. Hệ số của $x$ bằng $1$ khi $a=-3$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4.9",
+        "type": "tf",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $m=\\sqrt3$ trong hệ $\\begin{cases}3x-2y=m\\\\9x-2m^2y=3\\sqrt3\\end{cases}$. Xét các phát biểu sau.",
+        "answer": "TTFF",
+        "solution": "Với $m=\\sqrt3$, phương trình thứ hai đúng bằng ba lần phương trình đầu. Hệ có vô số nghiệm, nhưng chỉ gồm các điểm thuộc $3x-2y=\\sqrt3$. Cách ghi $S=\\mathbb R$ ở đáp án in không mô tả đúng tập các cặp tọa độ.",
+        "options": [
+          "Phương trình thứ hai là ba lần phương trình thứ nhất.",
+          "Hệ có vô số nghiệm.",
+          "Mọi cặp $(x;y)\\in\\mathbb R^2$ đều là nghiệm.",
+          "$(0;0)$ là một nghiệm."
+        ]
+      },
+      {
+        "sourceNumber": "4.10",
+        "type": "sa",
+        "lesson": "g9/solving-simultaneous-equations",
+        "skill": "Giải hệ phương trình bậc nhất hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Biết $(x,y,z)$ giải $\\begin{cases}x+y-z=1\\\\x+z-y=3\\\\y+z-x=5\\end{cases}$. Tính $x+y+z$.",
+        "answer": "9",
+        "solution": "Cộng cả ba phương trình cho $x+y+z=9$. Cộng từng cặp phương trình còn cho $x=2,y=3,z=4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5.1",
+        "type": "mc",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hình chữ nhật có chu vi $56$ cm. Bớt chiều dài $8$ cm và tăng chiều rộng gấp đôi thì chu vi mới là $54$ cm. Tìm chiều rộng và chiều dài ban đầu.",
+        "answer": "C",
+        "solution": "Gọi chiều dài là $l$, chiều rộng là $w$. Ta có $l+w=28$ và $l-8+2w=27$, tức $l+2w=35$. Lấy hiệu cho $w=7,l=21$.",
+        "options": [
+          "$9$ cm và $19$ cm",
+          "$5$ cm và $23$ cm",
+          "$7$ cm và $21$ cm",
+          "$6$ cm và $22$ cm"
+        ]
+      },
+      {
+        "sourceNumber": "5.2",
+        "type": "sa",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Ba quyển vở và hai quyển sách giá $13\\,000$ đồng. Năm quyển vở và bốn quyển sách cùng loại giá $25\\,000$ đồng. Hỏi một quyển sách giá bao nhiêu đồng?",
+        "answer": "5000",
+        "solution": "Gọi giá một quyển vở và sách là $v,s$. Nhân $3v+2s=13000$ với $2$ rồi trừ $5v+4s=25000$, được $v=1000$. Thay vào phương trình đầu cho $s=5000$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5.3",
+        "type": "sa",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một ca nô dự định đến bến lúc $12$ giờ và khởi hành cùng một giờ trong hai phương án. Đi $20$ km/h thì đến lúc $13$ giờ, còn đi $35$ km/h thì đến lúc $10$ giờ. Tính quãng đường theo km.",
+        "answer": "140",
+        "solution": "Nếu quãng đường là $d$ km thì hai thời gian đi chênh nhau $3$ giờ. Do đó $d/20-d/35=3$, suy ra $d=140$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5.4",
+        "type": "tl",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai vòi cùng chảy vào bể rỗng thì sau $20$ giờ bể đầy. Vòi A chảy một mình lâu hơn vòi B $4$ giờ. Tính thời gian mỗi vòi chảy một mình.",
+        "answer": "Vòi A mất $22+2\\sqrt{101}$ giờ, vòi B mất $18+2\\sqrt{101}$ giờ.",
+        "solution": "Đặt thời gian của vòi B là $t>0$, vòi A là $t+4$. Ta có $1/t+1/(t+4)=1/20$, nên $t^2-36t-80=0$. Nghiệm dương là $18+2\\sqrt{101}$. Phương án $12$ và $8$ giờ trong bảng in cho thời gian cùng chảy $24/5$ giờ, không khớp dữ kiện $20$ giờ.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5.5",
+        "type": "sa",
+        "lesson": "g9/review-word-problems-equations",
+        "skill": "Lập phương trình từ bài toán thực tế",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Có $17$ quả gồm cam và quýt. Mỗi quả cam chia được $10$ miếng, mỗi quả quýt chia được $3$ miếng, tổng cộng $100$ miếng. Hỏi có bao nhiêu quả cam?",
+        "answer": "7",
+        "solution": "Gọi số cam, quýt là $x,y$. Ta có $x+y=17$ và $10x+3y=100$. Trừ ba lần phương trình đầu khỏi phương trình sau được $7x=49$, nên $x=7,y=10$.",
+        "options": []
+      }
+    ]
   }
 ]
