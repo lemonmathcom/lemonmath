@@ -24947,5 +24947,336 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tndytm",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-day-cung-va-khoang-cach-tu-tam",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Dây cung và khoảng cách từ tâm",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 119–120, hướng dẫn 138–141. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Đường kính $AB$ của $(O)$ vuông góc với dây $CD$ tại $I$, với $A,C,D$ phân biệt. Gọi $E,F$ là hình chiếu của $O$ lên $AC,AD$. Xét các phát biểu sau.",
+        "answer": "TTTF",
+        "solution": "Đường kính vuông góc với dây đi qua trung điểm dây, nên $AC=AD$. Hai dây bằng nhau cách đều tâm, cho $OE=OF$. Hai hình chiếu $E,F$ là trung điểm của $AC,AD$, nên $EF$ là đường trung bình và bằng $CD/2$.",
+        "options": [
+          "Tam giác $ACD$ cân tại $A$.",
+          "$OE=OF$.",
+          "$EF=CD/2$.",
+          "$EF=CD$."
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường tròn bán kính $34$ cm có dây $MN$ cách tâm $30$ cm. Tính độ dài dây theo xentimét.",
+        "answer": "32",
+        "solution": "Nửa dây có độ dài $\\sqrt{34^2-30^2}=16$ cm. Nhân đôi được $32$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một dây dài $19{,}2$ cm và cách tâm đường tròn $7{,}2$ cm. Tính bán kính theo xentimét.",
+        "answer": "12",
+        "solution": "Nửa dây là $9{,}6$ cm. Theo Pythagore, bán kính bằng $\\sqrt{7{,}2^2+9{,}6^2}=12$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường tròn $(O)$ có đường kính $AB$. Dây $CD$ vuông góc với $OB$ tại trung điểm của $OB$. Tứ giác $OCBD$ thuộc loại nào?\n\n![Dây CD vuông góc với OB tại trung điểm I](/assets/img/dropbox/tn9-daytam-4.png)",
+        "answer": "C",
+        "solution": "Hai đường chéo $OB,CD$ vuông góc và cắt nhau tại trung điểm của mỗi đường, nên $OCBD$ là hình thoi. Chúng có độ dài khác nhau vì $CD=R\\sqrt3$ còn $OB=R$.",
+        "options": [
+          "Hình chữ nhật",
+          "Hình thang cân có đúng một cặp cạnh song song",
+          "Hình thoi",
+          "Hình vuông"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho đường kính $AB$ và dây $CD$ không cắt $AB$. Gọi $M,N$ là hình chiếu của $A,B$ trên đường thẳng $CD$. Chứng minh $OM=ON$.\n\n![Hình chiếu M và N của hai đầu đường kính lên đường thẳng CD](/assets/img/dropbox/tn9-daytam-5.png)",
+        "answer": "Tam giác $MON$ cân tại $O$.",
+        "solution": "Phép chiếu vuông góc lên $CD$ bảo toàn trung điểm, nên hình chiếu của trung điểm $O$ của $AB$ là trung điểm $I$ của $MN$. Do $OI\\perp MN$, điểm $O$ thuộc đường trung trực của $MN$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Hai dây bằng nhau $AB,CD$ của đường tròn tâm $O$ nằm trên hai đường thẳng cắt nhau tại điểm $P$ ở ngoài đường tròn. Gọi $H,K$ là trung điểm của $AB,CD$.",
+        "answer": "TTTF",
+        "solution": "Trung điểm dây là hình chiếu của $O$ lên đường thẳng chứa dây. Hai dây bằng nhau cách đều tâm. Hai tam giác vuông $OHP,OKP$ bằng nhau theo cạnh huyền và cạnh góc vuông. Vì vậy các góc tại $P$ bằng nhau, dù phương án D trong bản in ghi ngược.",
+        "options": [
+          "$OH=OK$.",
+          "$PH=PK$.",
+          "$\\angle OPH=\\angle OPK$.",
+          "$OP=OH$."
+        ]
+      },
+      {
+        "sourceNumber": "7",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đường tròn bán kính $6{,}5$ cm có đường kính $MN$ và dây $MP=12$ cm. Dây $PQ$ vuông góc với $MN$ tại $H$. Tính $PQ$ theo xentimét và làm tròn đến một chữ số thập phân.\n\n![Dây PQ vuông góc với đường kính MN tại H](/assets/img/dropbox/tn9-daytam-7.png)",
+        "answer": "9.2",
+        "solution": "Tam giác $MNP$ vuông tại $P$, nên $NP=\\sqrt{13^2-12^2}=5$ cm. Đường cao $PH=12\\cdot5/13$ cm. Đường kính $MN$ chia đôi $PQ$, nên $PQ=120/13\\approx9{,}2$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cho đường tròn tâm $O$ bán kính $15$ cm có dây $AB=24$ cm. Số đo các góc tại $O,A,B$ của tam giác $OAB$, làm tròn đến độ, lần lượt bằng bao nhiêu?",
+        "answer": "A",
+        "solution": "Hạ đường cao từ $O$ xuống $AB$. Khi đó $\\cos A=12/15$ và $\\angle A=\\angle B\\approx36{,}87^\\circ$. Góc ở đỉnh $O$ xấp xỉ $106{,}26^\\circ$.",
+        "options": [
+          "$106^\\circ,37^\\circ,37^\\circ$",
+          "$100^\\circ,40^\\circ,40^\\circ$",
+          "$110^\\circ,35^\\circ,35^\\circ$",
+          "$120^\\circ,30^\\circ,30^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Đường tròn $(O;R)$ có hai đường kính vuông góc $AB,CD$. Lấy $I$ trên $AO$ sao cho $AI=2AO/3$. Tia $CI$ gặp lại đường tròn tại $E$. Tính $CE$.\n\n![Hai đường kính vuông góc và dây CE đi qua I](/assets/img/dropbox/tn9-daytam-9.png)",
+        "answer": "$CE=3R\\sqrt{10}/5$.",
+        "solution": "Ta có $OI=R/3$ và $CI=R\\sqrt{10}/3$. Vì $CD$ là đường kính, $\\angle CED=90^\\circ$. Hai tam giác $COI,CED$ đồng dạng do có góc tại $C$ chung và hai góc vuông. Suy ra $CO/CE=CI/CD$, nên $CE=2R^2/CI$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tam giác $ABC$ cân tại $A$ nội tiếp đường tròn tâm $O$. Gọi $E,F$ là hình chiếu vuông góc của $O$ lên $AB,AC$. Chứng minh $OE=OF$ và $AE=AF$.",
+        "answer": "$OE=OF$ và $AE=AF$.",
+        "solution": "Vì $AB=AC$, hai dây cách đều tâm. Hai hình chiếu $E,F$ cũng là trung điểm các dây tương ứng, nên $AE=AB/2=AC/2=AF$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "tnqtrn",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-do-dai-cung-va-dien-tich-hinh-quat",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Độ dài cung và diện tích hình quạt",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 86–88, hướng dẫn 109–111. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dùng $\\pi\\approx3{,}14$ để tính lần lượt độ dài cung $90^\\circ$ của đường tròn bán kính $18$ cm, bán kính của đường tròn có cung $100^\\circ$ dài $36{,}5$ cm và số đo cung dài $21{,}4$ cm trong đường tròn bán kính $15{,}5$ cm. Làm tròn độ dài đến một chữ số thập phân và số đo góc đến độ.",
+        "answer": "$28{,}3$ cm, $20{,}9$ cm và $79^\\circ$.",
+        "solution": "Dùng công thức $l=\\pi Rn/180$ với $n$ là số đo cung theo độ. Ba phép tính là $3{,}14\\cdot18\\cdot90/180$, $180\\cdot36{,}5/(3{,}14\\cdot100)$ và $180\\cdot21{,}4/(3{,}14\\cdot15{,}5)$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "2",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho đường tròn bán kính $8$ cm với dây $AB$ căng cung nhỏ $120^\\circ$. Dùng $\\pi\\approx3{,}14$.",
+        "answer": "TFTT",
+        "solution": "Chu vi bằng $16\\pi$, diện tích bằng $64\\pi$, còn cung nhỏ bằng một phần ba chu vi. Cung lớn chiếm phần còn lại $240^\\circ$.",
+        "options": [
+          "Chu vi đường tròn xấp xỉ $50{,}24$ cm.",
+          "Diện tích hình tròn xấp xỉ $210{,}96$ cm².",
+          "Độ dài cung nhỏ $AB$ xấp xỉ $16{,}75$ cm.",
+          "Cung lớn $AB$ có số đo $240^\\circ$."
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hình quạt có bán kính $8$ cm và góc ở tâm $120^\\circ$. Tính diện tích theo cm², lấy $\\pi\\approx3{,}14$ và làm tròn đến hàng đơn vị.",
+        "answer": "67",
+        "solution": "Diện tích là một phần ba diện tích hình tròn, tức $64\\pi/3\\approx66{,}99$ cm².",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong đường tròn bán kính $8$ cm, dây $AB$ căng cung nhỏ $120^\\circ$. Diện tích hình viên phân giới hạn bởi dây này và cung nhỏ, làm tròn đến cm², bằng bao nhiêu?",
+        "answer": "C",
+        "solution": "Lấy diện tích quạt $64\\pi/3$ trừ diện tích tam giác $OAB$ là $8^2\\sin120^\\circ/2=16\\sqrt3$. Kết quả khoảng $39{,}31$ cm².",
+        "options": [
+          "$31$ cm²",
+          "$36$ cm²",
+          "$39$ cm²",
+          "$45$ cm²"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai đường tròn đồng tâm có bán kính $8$ cm và $5$ cm. Tính diện tích vành khăn, lấy $\\pi\\approx3{,}14$ và làm tròn đến một chữ số thập phân.",
+        "answer": "B",
+        "solution": "Diện tích vành khăn là $\\pi(8^2-5^2)=39\\pi\\approx122{,}46$ cm².",
+        "options": [
+          "$119{,}5$ cm²",
+          "$122{,}5$ cm²",
+          "$128{,}4$ cm²",
+          "$132{,}6$ cm²"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một hình quạt vành khăn có hai bán kính $8$ cm, $5$ cm và góc ở tâm $100^\\circ$. Tính diện tích theo cm², lấy $\\pi\\approx3{,}14$ và chỉ làm tròn đến hai chữ số thập phân ở bước cuối.\n\n![Miền quạt vành khăn nằm giữa hai cung đồng tâm](/assets/img/dropbox/tn9-quat-6.png)",
+        "answer": "34.02",
+        "solution": "Diện tích bằng $(100/360)\\pi(8^2-5^2)\\approx34{,}01667$ cm². Bản in trừ hai diện tích đã làm tròn riêng nên ghi $34{,}01$ cm².",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai bán kính $OA,OB$ của đường tròn bán kính $R$ vuông góc với nhau. Hai tiếp tuyến tại $A,B$ gặp nhau ở $T$. Tính diện tích phần giới hạn bởi $TA,TB$ và cung nhỏ $AB$.\n\n![Miền tô đậm nằm giữa hai tiếp tuyến và cung nhỏ AB](/assets/img/dropbox/tn9-quat-7.png)",
+        "answer": "$R^2(4-\\pi)/4$.",
+        "solution": "Tứ giác $OATB$ có ba góc vuông và $OA=OB=R$, nên là hình vuông cạnh $R$. Phần cần tính bằng diện tích hình vuông trừ diện tích một phần tư hình tròn.",
+        "options": []
+      },
+      {
+        "sourceNumber": "8",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai đường tròn tâm $O,O'$ có bán kính $6$ cm và $2$ cm, tiếp xúc ngoài tại $A$. Một tiếp tuyến chung ngoài tiếp xúc tại $B,C$ tương ứng. Hai góc $\\angle AOB$ và $\\angle AO'C$ lần lượt bằng bao nhiêu?",
+        "answer": "C",
+        "solution": "Khoảng cách hai tâm là $8$ cm. Vì hai bán kính đến tiếp tuyến song song, hình chiếu của đoạn nối hai tâm lên phương $OB$ là hiệu $6-2=4$ cm. Do đó $\\cos\\angle AOB=4/8$, cho góc bằng $60^\\circ$. Hai góc cần tìm bù nhau.",
+        "options": [
+          "$45^\\circ$ và $135^\\circ$",
+          "$50^\\circ$ và $130^\\circ$",
+          "$60^\\circ$ và $120^\\circ$",
+          "$30^\\circ$ và $150^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hai đường tròn tâm $O,O'$ có bán kính lần lượt $6$ cm và $2$ cm. Tính tỉ số diện tích hình quạt tâm $O'$ có góc $120^\\circ$ so với hình quạt tâm $O$ có góc $60^\\circ$.",
+        "answer": "2/9",
+        "solution": "Dùng công thức diện tích quạt. Tỉ số là $(2^2\\cdot120)/(6^2\\cdot60)=2/9$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hai đường tròn bán kính $6$ cm và $2$ cm tiếp xúc ngoài tại $A$. Một tiếp tuyến chung ngoài chạm hai đường tròn tại $B,C$. Tính diện tích miền giới hạn bởi đoạn $BC$ và hai cung nhỏ từ $A$ đến các tiếp điểm. Dùng bán kính ghi trong đề và hướng dẫn giải. Hình in ghi $4$ cm ở đường tròn lớn.\n\n![Hai đường tròn tiếp xúc ngoài và miền gạch sọc. Bán kính lớn ghi 4 cm trên hình, khác 6 cm trong đề.](/assets/img/dropbox/tn9-quat-10.png)",
+        "answer": "$16\\sqrt3-22\\pi/3$ cm², xấp xỉ $4{,}67$ cm² khi làm tròn cuối phép tính với $\\pi$ chính xác.",
+        "solution": "Bán kính đến hai tiếp điểm song song. Khoảng cách hai tâm là $8$ cm và chênh lệch bán kính $4$ cm, nên $BC=\\sqrt{8^2-4^2}=4\\sqrt3$ cm. Hình thang tạo bởi hai tâm và hai tiếp điểm có diện tích $16\\sqrt3$ cm². Trừ hai hình quạt có góc lần lượt $60^\\circ,120^\\circ$, tổng diện tích $22\\pi/3$ cm². Bản in dùng các hằng số đã làm tròn nên cho $4{,}65$ cm².",
+        "options": []
+      }
+    ]
   }
 ]
