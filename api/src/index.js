@@ -1100,8 +1100,18 @@ function mockAttempt(x, now) {
     return { earned: mark.earned, max: mark.max, blank: mark.blank };
   });
   if (chars > 25000 || max === 0 || x.max !== max || x.score !== score) fail(400, 'bad_mock_attempt');
-  return { id: x.id, exam: x.exam, paper: x.paper, submittedAt: x.submittedAt, elapsed: x.elapsed,
+  const result = { id: x.id, exam: x.exam, paper: x.paper, submittedAt: x.submittedAt, elapsed: x.elapsed,
     expired: x.expired, answers: x.answers, marks, score, max };
+  if (x.topic !== undefined) {
+    if (typeof x.topic !== 'string' || !/^[a-z]{2,12}$/.test(x.topic) || x.expired ||
+        !Array.isArray(x.refs) || x.refs.length !== marks.length || x.refs.length > 5 ||
+        new Set(x.refs).size !== x.refs.length ||
+        x.refs.some((ref) => typeof ref !== 'string' || !/^[a-z0-9-]{1,60}\/[a-z0-9-]{1,80}\/[1-9]\d{0,2}$/.test(ref)) ||
+        marks.some((mark) => mark?.max !== 100)) fail(400, 'bad_mock_attempt');
+    result.topic = x.topic;
+    result.refs = x.refs;
+  }
+  return result;
 }
 
 function mockPaper(paper, attempt) {

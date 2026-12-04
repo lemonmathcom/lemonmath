@@ -58,10 +58,19 @@ try {
   assert.equal(first.more, true);
   assert.equal(second.more, false);
   assert.deepEqual(first.attempts.concat(second.attempts), retakes);
+  const drillPaper = { ...paper, id: 'spt:vi-VN:123456789abc', specs: [{ no: 1, type: 'mc' }] };
+  const drill = { ...attempt, id: randomUUID(), paper: drillPaper.id, topic: 'prob', refs: ['spt/cau-hoi-moi/4'],
+    answers: [['C']], marks: [{ earned: 100, max: 100, blank: false }], score: 100, max: 100 };
+  const wrongRefs = await mock(code, 'put', { attempt: { ...drill, refs: [] }, paper: drillPaper }, 400);
+  assert.equal(wrongRefs.error, 'bad_mock_attempt');
+  await mock(code, 'put', { attempt: drill, paper: drillPaper });
+  const drills = await mock(code, 'list', { after: second.after });
+  assert.deepEqual(drills.attempts, [drill]);
+  assert.deepEqual((await mock(code, 'paper', { id: drillPaper.id })).paper, drillPaper);
   assert.equal((await mock(code, 'put', { attempt: { ...attempt, score: 20000 } }, 400)).error, 'bad_mock_attempt');
   assert.equal((await mock(code, 'list', { after: -1 }, 400)).error, 'bad_mock_cursor');
   assert.equal((await call('sync', { code, data: { nick: 'Kiểm thử' } })).data.nick, 'Kiểm thử');
-  assert.deepEqual((await mock(code, 'list', { after: second.after })).attempts, []);
+  assert.deepEqual((await mock(code, 'list', { after: drills.after })).attempts, []);
   await call('delete', { code });
   assert.equal((await mock(code, 'list', {}, 404)).error, 'no_journey');
   assert.deepEqual((await mock(other, 'list')).attempts, []);
