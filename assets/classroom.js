@@ -10,6 +10,7 @@
   'use strict';
   var d = document, vi = d.documentElement.lang === 'vi', app = d.getElementById('cr-app');
   if (!app) return;
+  var assetSource = d.currentScript.src;
   var directReport = app.hasAttribute('data-student-report');
   var API = (app.getAttribute('data-api') || '').replace(/\/+$/, ''), BANK = app.getAttribute('data-bank'), HW = app.getAttribute('data-hw'), SC = app.getAttribute('data-sc'), KEY = 'lm-teacher';
   var LANG = vi ? 'vi' : 'en', GOOGLE_KEY = 'lm-teacher-google';
@@ -668,6 +669,8 @@
     title: 'Kết quả của em', link: 'Sao chép liên kết kết quả', copied: 'Đã sao chép liên kết kết quả.',
     shareHint: 'Học sinh vào mục Kết quả của em, rồi nhập mã học sinh và PIN 4 số đang dùng khi làm bài.',
     code: 'Mã học sinh', pin: 'PIN 4 số', open: 'Xem kết quả', lock: 'Đóng kết quả',
+    rosterXlsx: 'Tải danh sách Excel', rosterSheet: 'Danh sách lớp', rosterFile: 'danh-sach',
+    rosterError: 'Chưa tải được tệp Excel. Thầy cô thử lại nhé.',
     hint: 'Nhập PIN 4 số em đang dùng khi làm bài trên Lemonmath.',
     lookupHint: 'Nhập mã học sinh hiện cạnh tên em trên trang Làm bài và PIN 4 số em vẫn dùng.',
     credentials: 'Mã học sinh hoặc PIN chưa đúng. Em có thể xem mã hiện tại bên cạnh tên trên trang Làm bài.',
@@ -681,6 +684,8 @@
     title: 'My class results', link: 'Copy results link', copied: 'Results link copied.',
     shareHint: 'Students open My class results and enter their student code and the same 4-digit PIN they use for assignments.',
     code: 'Student code', pin: '4-digit PIN', open: 'View results', lock: 'Close results',
+    rosterXlsx: 'Download class list (Excel)', rosterSheet: 'Class list', rosterFile: 'class-list',
+    rosterError: 'Could not download the Excel file. Please try again.',
     hint: 'Enter the same 4-digit PIN you use for assignments on Lemonmath.',
     lookupHint: 'Enter the student code shown next to your name on the homework page and the same 4-digit PIN.',
     credentials: 'The student code or PIN does not match. You can find your current code next to your name on the homework page.',
@@ -760,7 +765,9 @@
     var draw = function (list) {
       students = list;
       body.innerHTML = '<label class="tool-check cr-sj"><input type="checkbox" id="cr-sj"' + (c.self_join ? ' checked' : '') + '> <span>' + T.selfJoinL + '<small>' + T.selfJoinHint + '</small></span></label>' +
-        (list.length ? '<p class="tool-mini">' + T.pinNote + '</p><p class="tool-mini">' + SR.shareHint + '</p><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-print">' + T.printSlips + '</button></p>' +
+        (list.length ? '<p class="tool-mini">' + T.pinNote + '</p><p class="tool-mini">' + SR.shareHint + '</p><p class="tool-actions">' +
+        '<button type="button" class="btn btn-outline" id="cr-roster-xlsx">' + SR.rosterXlsx + '</button>' +
+        '<button type="button" class="btn btn-outline" id="cr-print">' + T.printSlips + '</button></p>' +
         '<div class="cr-scroll"><table class="cr-table cr-stu"><thead><tr><th>' + T.no + '</th><th class="l">' + T.sname + '</th><th>' + T.pin + '</th><th></th></tr></thead><tbody>' +
         list.map(function (s) {
           return '<tr data-id="' + esc(s.id) + '"><td>' + s.no + '</td><td class="l">' + esc(s.name) + (s.self ? ' <span class="cr-selfb">' + T.selfBadge + '</span> <button type="button" class="tool-link" data-do="ok">' + T.okName + '</button>' : '') + '<small class="cr-student-code">' + esc(studentCode(c, s)) + '</small></td><td class="cr-pin">' + esc(s.pin) + '</td><td class="cr-act"><button type="button" class="tool-link" data-do="result">' + SR.link + '</button> <button type="button" class="tool-link" data-do="rename">' + T.rename + '</button> <button type="button" class="tool-link" data-do="repin">' + T.newPin + '</button> <button type="button" class="tool-link" data-do="remove">' + T.remove + '</button></td></tr>';
@@ -768,6 +775,28 @@
         '<label class="cr-lbl" for="cr-add">' + T.addStu + '</label><textarea id="cr-add" rows="3"></textarea><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-addgo">' + T.add + '</button></p>' +
         '<details class="cr-dz"><summary>' + T.delClass + '</summary><p class="tool-mini">' + esc(T.sureDelClass(c.name)) + '</p><p><button type="button" class="btn btn-outline cr-danger" id="cr-del">' + T.delClass + '</button></p></details>' + msgBox('cr-msg');
       if ($('#cr-print')) {
+        $('#cr-roster-xlsx').addEventListener('click', async function () {
+          busy(this, true);
+          var message = $('#cr-msg', body);
+          message.textContent = '';
+          try {
+            var writer = await import(new URL('classroom-xlsx.js', assetSource).href);
+            if (!message.isConnected) return;
+            var rows = students.map(function (s) { return [s.name, studentCode(c, s), s.pin]; });
+            var file = writer.rosterXlsx(SR.rosterSheet, [T.sname, SR.code, SR.pin], rows);
+            var url = URL.createObjectURL(file), link = d.createElement('a');
+            link.href = url;
+            link.download = SR.rosterFile + '-' + (c.student_code_prefix || c.name).replace(/[<>:"/\\|?*]/g, '-') + '.xlsx';
+            d.body.appendChild(link);
+            link.click();
+            link.remove();
+            setTimeout(function () { URL.revokeObjectURL(url); }, 30000);
+          } catch (e) {
+            if (message.isConnected) message.textContent = SR.rosterError;
+          } finally {
+            busy(this, false);
+          }
+        });
         $('#cr-print').after(window.lmDocument.footerToggle());
         $('#cr-print').addEventListener('click', function () { printSlips(c, students); });
       }
