@@ -630,9 +630,12 @@ function onlineWorksheetPage(lang, sheet) {
     isoDay(gitDate('data/library-online.json')));
 }
 
+function dropboxRoots(lang) {
+  return { library: libraryDir(lang), exam: examTarget(lang, pastPaperTrack) };
+}
+
 function dropboxLibraryPages(lang) {
-  const roots = (locale) => ({ library: libraryDir(locale), exam: examTarget(locale, pastPaperTrack) });
-  const local = roots(lang), alternate = roots(other(lang));
+  const local = dropboxRoots(lang), alternate = dropboxRoots(other(lang));
   const archiveModified = maxDay(['data/library-dropbox.json', 'data/library-dropbox-titles.json',
     'data/library-dropbox-classified.json', 'data/library-dropbox-placements.json'].map((file) => isoDay(gitDate(file))));
   for (const page of dropboxPages(lang, local)) {
@@ -1107,7 +1110,8 @@ function studentResultsPage(lang) {
 function journeyPage(lang) {
   const T = UI[lang], d = journeyDir(lang), alt = journeyDir(other(lang));
   const makeWorksheet = TOOLS?.live.find((tool) => tool.id === 'worksheet-generator');
-  const examPages = new Set(dropboxPages(lang).map((page) => page.dir));
+  const roots = dropboxRoots(lang);
+  const examPages = new Set(dropboxPages(lang, roots).filter((page) => page.section === 'exam').map((page) => page.dir));
   const diagnostic = {};
   for (const grade of grades) {
     const forms = journeyDiagnostic(grade, lang, BANK_CONTEXT, (text) =>
@@ -1115,10 +1119,10 @@ function journeyPage(lang) {
     if (!forms) continue;
     const id = 'g' + grade.n;
     const exam = ['kiem-tra-hoc-ki', 'de-luyen'].map((category) =>
-      px.join(dropboxExamDir(lang), category, 'lop-' + grade.n)).find((dir) => examPages.has(dir));
+      px.join(roots.exam, category, 'lop-' + grade.n)).find((dir) => examPages.has(dir));
     diagnostic[id] = {
       url: 'diagnostic/' + id + '.json',
-      papers: relDir(d, exam || (makeWorksheet ? toolDir(lang, makeWorksheet) : dropboxExamDir(lang))),
+      papers: relDir(d, exam || (makeWorksheet ? toolDir(lang, makeWorksheet) : roots.exam)),
       makePaper: !exam && !!makeWorksheet
     };
     fs.mkdirSync(path.join(OUT, d, 'diagnostic'), { recursive: true });
