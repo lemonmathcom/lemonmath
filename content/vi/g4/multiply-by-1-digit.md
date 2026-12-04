@@ -127,6 +127,9 @@ Thương là $800$, số dư là $3$ (bé hơn số chia $7$).
 **Kiểm tra.** $800\times7+3=5\,603$. Đúng.
 
 Vậy $5\,603:7=800$ (dư $3$).
+
+![Chia 5 603 cho 7 cho thương 800 và dư 3. Hai số 0 phải được giữ trong thương.](/assets/img/lesson-figures/multiply-by-1-digit.svg)
+
 :::
 
 Giờ em giải một bài toán có lời văn dùng cả nhân và chia.

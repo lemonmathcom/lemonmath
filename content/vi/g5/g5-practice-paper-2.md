@@ -57,6 +57,9 @@ An đạp xe được $10$ km hết $50$ phút. Bình đạp xe được $9$ km 
 *Nhìn lại.* Em thử cách khác: trong $10$ phút, An đi $10:5=2$ km còn Bình đi $9:4=2{,}25$ km, nên Bình đi nhanh hơn. Hai cách cho cùng kết luận.
 
 **Đáp số.** Bình nhanh hơn, hơn $1{,}5$ km/giờ.
+
+![An đi 10 km trong 50 phút, tương ứng 12 km/h. Bình đi 9 km trong 40 phút, tương ứng 13,5 km/h. Bình nhanh hơn 1,5 km/h.](/assets/img/lesson-figures/g5-practice-paper-2.svg)
+
 :::
 
 :::warning Những lỗi em hay gặp

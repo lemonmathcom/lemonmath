@@ -44,6 +44,9 @@ Số hạng đầu của một cấp số nhân là $48$, và tổng vô hạn b
 **Lời giải.** (a) $\dfrac{48}{1-r}=64$, nên $1-r=\dfrac34$ và $r=\dfrac14$. Giá trị này thoả mãn $|r|<1$, đúng như phải thế.
 
 (b) $u_4=48\left(\dfrac14\right)^3=\dfrac{48}{64}=\dfrac34$.
+
+![Cấp số nhân bắt đầu bằng 48, 12, 3 và 0,75. Mỗi số hạng bằng một phần tư số trước. Tổng vô hạn bằng 64.](/assets/img/lesson-figures/ibaa-number-algebra.svg)
+
 :::
 
 ## Lãi kép và tăng trưởng (Paper 2)

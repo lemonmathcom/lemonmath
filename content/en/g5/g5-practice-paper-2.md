@@ -57,6 +57,9 @@ An cycles $10$ km in $50$ minutes. Binh cycles $9$ km in $40$ minutes. Who is fa
 *Look back.* Try another way: in $10$ minutes, An travels $10\div5=2$ km while Binh travels $9\div4=2.25$ km, so Binh is faster. Both ways give the same conclusion.
 
 **Answer.** Binh is faster, by $1.5$ km/h.
+
+![An covers 10 km in 50 minutes at 12 km/h. Binh covers 9 km in 40 minutes at 13.5 km/h. Binh is faster by 1.5 km/h.](/assets/img/lesson-figures/g5-practice-paper-2.svg)
+
 :::
 
 :::warning Mistakes to avoid

@@ -26,6 +26,8 @@ Em có thể cộng số vở của từng thùng, nhưng cộng nhiều lần t
 
 Ghép các hàng lại, em được $3$ nghìn, $6$ trăm, $3$ chục và $9$ đơn vị, tức là $3\,639$. Đó cũng là câu trả lời cho câu hỏi đầu bài: $3$ thùng có $3\,639$ quyển vở.
 
+![Ba hộp, mỗi hộp 1 213 quyển. Nhân từng giá trị hàng với 3 rồi cộng 3 000, 600, 30 và 9 để được 3 639.](/assets/img/lesson-figures/multiply-4-digit-by-1-digit.svg)
+
 Kẻ bảng như vậy hơi dài. Em làm gọn hơn bằng cách đặt tính, rồi nhân lần lượt từ phải sang trái:
 
 $$\begin{array}{r}1213\\ \times\ 3\\ \hline 3639\end{array}$$

@@ -103,6 +103,9 @@ $$\begin{array}{r} 52\,304 \\ -\ 18\,765 \\ \hline 33\,539 \end{array}$$
 Ones: $4$ is less than $5$, so take $14-5=9$, write $9$ and regroup $1$. Tens: $6+1=7$; $0$ is less than $7$, so take $10-7=3$, write $3$ and regroup $1$. Hundreds: $7+1=8$; $3$ is less than $8$, so take $13-8=5$, write $5$ and regroup $1$. Thousands: $8+1=9$; $2$ is less than $9$, so take $12-9=3$, write $3$ and regroup $1$. Ten-thousands: $1+1=2$; $5-2=3$.
 
 So $52\,304-18\,765=33\,539$.
+
+![Column subtraction of 18,765 from 52,304. Each borrow adds one to the next column of the subtrahend. The difference is 33,539.](/assets/img/lesson-figures/addition-within-100000.svg)
+
 :::
 
 Finally, a problem that needs both operations. We work in four steps: understand, plan, solve, look back.

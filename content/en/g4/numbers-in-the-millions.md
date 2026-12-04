@@ -33,6 +33,8 @@ $$123\,456\,789=100\,000\,000+20\,000\,000+3\,000\,000+400\,000+50\,000+6\,000+7
 
 You read this number from left to right, one period at a time: "one hundred and twenty-three million, four hundred and fifty-six thousand, seven hundred and eighty-nine".
 
+![The number 123,456,789 has three periods. The groups stand for 123 millions, 456 thousands and 789 units.](/assets/img/lesson-figures/numbers-in-the-millions.svg)
+
 ### Reading and writing large numbers
 
 :::theorem Places and periods

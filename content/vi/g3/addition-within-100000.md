@@ -103,6 +103,9 @@ $$\begin{array}{r} 52\,304 \\ -\ 18\,765 \\ \hline 33\,539 \end{array}$$
 Hàng đơn vị: $4$ không trừ được $5$, lấy $14-5=9$, viết $9$ nhớ $1$. Hàng chục: $6+1=7$; $0$ không trừ được $7$, lấy $10-7=3$, viết $3$ nhớ $1$. Hàng trăm: $7+1=8$; $3$ không trừ được $8$, lấy $13-8=5$, viết $5$ nhớ $1$. Hàng nghìn: $8+1=9$; $2$ không trừ được $9$, lấy $12-9=3$, viết $3$ nhớ $1$. Hàng chục nghìn: $1+1=2$; $5-2=3$.
 
 Vậy $52\,304-18\,765=33\,539$.
+
+![Đặt tính 52 304 trừ 18 765. Nhớ 1 vào hàng kế tiếp của số trừ sau mỗi lần mượn. Kết quả là 33 539.](/assets/img/lesson-figures/addition-within-100000.svg)
+
 :::
 
 Cuối cùng là một bài toán cần cả hai phép tính. Ta làm theo bốn bước: hiểu đề, tìm cách giải, giải, nhìn lại.

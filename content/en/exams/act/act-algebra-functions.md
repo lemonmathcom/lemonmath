@@ -31,6 +31,9 @@ $$30+12n\le150.$$
 Subtracting $30$ gives $12n\le120$, so $n\le10$.
 
 So Lan can take at most $10$ classes, answer **B**. Option A forgets the membership fee.
+
+![The 150-dollar budget covers the 30-dollar fee and ten classes at 12 dollars each. An eleventh class would increase the total to 162 dollars.](/assets/img/lesson-figures/act-algebra-functions.svg)
+
 :::
 
 ## Systems of linear equations

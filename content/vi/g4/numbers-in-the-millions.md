@@ -33,6 +33,8 @@ $$123\,456\,789=100\,000\,000+20\,000\,000+3\,000\,000+400\,000+50\,000+6\,000+7
 
 Em đọc số này từ trái sang phải, từng lớp một: "một trăm hai mươi ba triệu bốn trăm năm mươi sáu nghìn bảy trăm tám mươi chín".
 
+![Số 123 456 789 có ba lớp. 123 là số triệu, 456 là số nghìn và 789 là số đơn vị.](/assets/img/lesson-figures/numbers-in-the-millions.svg)
+
 ### Đọc và viết các số lớn
 
 :::theorem Các hàng và lớp

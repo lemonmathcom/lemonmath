@@ -128,6 +128,9 @@ Với $x=4$: $\dfrac{4+2}{4}=\dfrac32=1{,}5$.
 *Nhìn lại.* Kiểm tra: khi $x=4$, xe A đi $120:4=30$ km/h, xe B đi $120:6=20$ km/h và $30:20=1{,}5$. Kết quả hợp lí vì xe A đi hết ít thời gian hơn nên nhanh hơn ($\dfrac{x+2}{x}>1$); nếu $x$ rất lớn thì tỉ số tiến gần $1$, tức hai xe có vận tốc gần bằng nhau.
 
 Vậy xe A nhanh gấp $\dfrac{x+2}{x}$ lần xe B, bằng $1{,}5$ lần khi $x=4$.
+
+![Hai xe đi cùng quãng đường 120 km. Khi x bằng 4, xe A đi 4 giờ với vận tốc 30 km/h, còn xe B đi 6 giờ với vận tốc 20 km/h. Xe A nhanh gấp 1,5 lần.](/assets/img/lesson-figures/multiply-divide-algebraic-fractions.svg)
+
 :::
 
 :::warning Những sai lầm thường gặp

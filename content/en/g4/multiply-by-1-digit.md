@@ -127,6 +127,9 @@ The quotient is $800$ and the remainder is $3$ (less than the divisor $7$).
 **Check.** $800\times7+3=5\,603$. Correct.
 
 So $5\,603\div7=800$ (remainder $3$).
+
+![Dividing 5,603 by seven gives quotient 800 and remainder three. Both zero digits must be kept in the quotient.](/assets/img/lesson-figures/multiply-by-1-digit.svg)
+
 :::
 
 Now a word problem that uses both multiplication and division.

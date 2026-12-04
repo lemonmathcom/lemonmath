@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
+ <rect width="640" height="320" fill="#fffaf0"/>
+ <rect x="122" y="24" width="496" height="216" rx="8" fill="#ffffff" stroke="#202b3b" stroke-width="2.5"/>
+ <line x1="122" y1="96" x2="618" y2="96" stroke="#202b3b" stroke-width="2"/>
+ <line x1="122" y1="168" x2="618" y2="168" stroke="#202b3b" stroke-width="2"/>
+ <line x1="287" y1="24" x2="287" y2="240" stroke="#202b3b" stroke-width="2"/>
+ <line x1="452" y1="24" x2="452" y2="240" stroke="#202b3b" stroke-width="2"/>
+ <rect x="22" y="24" width="82" height="72" rx="8" fill="#e8f1fa" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="63" y="69" font-family="Arial" font-size="28" font-weight="bold" fill="#202b3b" text-anchor="middle">÷ 7</text>
+ <text x="204" y="69" font-family="Arial" font-size="28" font-weight="bold" fill="#202b3b" text-anchor="middle">56</text>
+ <text x="369" y="69" font-family="Arial" font-size="28" font-weight="bold" fill="#202b3b" text-anchor="middle">0</text>
+ <text x="535" y="69" font-family="Arial" font-size="28" font-weight="bold" fill="#202b3b" text-anchor="middle">3</text>
+ <text x="204" y="141" font-family="Arial" font-size="28" font-weight="bold" fill="#1b6ca8" text-anchor="middle">8</text>
+ <rect x="334" y="106" width="70" height="52" rx="8" fill="#fdebd0" stroke="#c93b2b" stroke-width="3"/>
+ <text x="369" y="141" font-family="Arial" font-size="28" font-weight="bold" fill="#c93b2b" text-anchor="middle">0</text>
+ <rect x="500" y="106" width="70" height="52" rx="8" fill="#fdebd0" stroke="#c93b2b" stroke-width="3"/>
+ <text x="535" y="141" font-family="Arial" font-size="28" font-weight="bold" fill="#c93b2b" text-anchor="middle">0</text>
+ <text x="204" y="213" font-family="Arial" font-size="26" font-weight="bold" fill="#556275" text-anchor="middle">0</text>
+ <text x="369" y="213" font-family="Arial" font-size="26" font-weight="bold" fill="#556275" text-anchor="middle">0</text>
+ <text x="535" y="213" font-family="Arial" font-size="26" font-weight="bold" fill="#1e8449" text-anchor="middle">3</text>
+ <text x="320" y="284" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b" text-anchor="middle">5 603 = 800 × 7 + 3 (3 &lt; 7)</text></svg>

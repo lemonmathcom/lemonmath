@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
+ <rect width="640" height="320" fill="#fffaf0"/>
+ <rect x="102" y="24" width="56" height="44" rx="6" fill="#fdebd0" stroke="#c93b2b" stroke-width="2"/>
+ <text x="130" y="54" font-family="Arial" font-size="25" font-weight="bold" fill="#c93b2b" text-anchor="middle">6</text>
+ <rect x="212" y="24" width="56" height="44" rx="6" fill="#fdebd0" stroke="#c93b2b" stroke-width="2"/>
+ <text x="240" y="54" font-family="Arial" font-size="25" font-weight="bold" fill="#c93b2b" text-anchor="middle">9</text>
+ <rect x="322" y="24" width="56" height="44" rx="6" fill="#fdebd0" stroke="#c93b2b" stroke-width="2"/>
+ <text x="350" y="54" font-family="Arial" font-size="25" font-weight="bold" fill="#c93b2b" text-anchor="middle">9</text>
+ <rect x="432" y="24" width="56" height="44" rx="6" fill="#fdebd0" stroke="#c93b2b" stroke-width="2"/>
+ <text x="460" y="54" font-family="Arial" font-size="25" font-weight="bold" fill="#c93b2b" text-anchor="middle">9</text>
+ <rect x="542" y="24" width="64" height="44" rx="6" fill="#fdebd0" stroke="#c93b2b" stroke-width="2"/>
+ <text x="574" y="54" font-family="Arial" font-size="25" font-weight="bold" fill="#c93b2b" text-anchor="middle">10</text>
+ <line x1="162" y1="46" x2="202" y2="46" stroke="#c93b2b" stroke-width="2.5"/>
+ <polygon points="198,40 198,52 208,46" fill="#c93b2b"/>
+ <line x1="272" y1="46" x2="312" y2="46" stroke="#c93b2b" stroke-width="2.5"/>
+ <polygon points="308,40 308,52 318,46" fill="#c93b2b"/>
+ <line x1="382" y1="46" x2="422" y2="46" stroke="#c93b2b" stroke-width="2.5"/>
+ <polygon points="418,40 418,52 428,46" fill="#c93b2b"/>
+ <line x1="492" y1="46" x2="532" y2="46" stroke="#c93b2b" stroke-width="2.5"/>
+ <polygon points="528,40 528,52 538,46" fill="#c93b2b"/>
+ <text x="130" y="118" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="middle">7</text>
+ <text x="240" y="118" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="middle">0</text>
+ <text x="350" y="118" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="middle">0</text>
+ <text x="460" y="118" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="middle">0</text>
+ <text x="574" y="118" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="middle">0</text>
+ <line x1="114" y1="122" x2="146" y2="94" stroke="#c93b2b" stroke-width="2.5"/>
+ <line x1="224" y1="122" x2="256" y2="94" stroke="#c93b2b" stroke-width="2.5"/>
+ <line x1="334" y1="122" x2="366" y2="94" stroke="#c93b2b" stroke-width="2.5"/>
+ <line x1="444" y1="122" x2="476" y2="94" stroke="#c93b2b" stroke-width="2.5"/>
+ <line x1="558" y1="122" x2="590" y2="94" stroke="#c93b2b" stroke-width="2.5"/>
+ <text x="56" y="152" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="middle">−</text>
+ <text x="130" y="182" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="middle">2</text>
+ <text x="240" y="182" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="middle">5</text>
+ <text x="350" y="182" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="middle">4</text>
+ <text x="460" y="182" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="middle">3</text>
+ <text x="574" y="182" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="middle">8</text>
+ <line x1="74" y1="202" x2="612" y2="202" stroke="#202b3b" stroke-width="3.5"/>
+ <text x="130" y="248" font-family="Arial" font-size="30" font-weight="bold" fill="#1b6ca8" text-anchor="middle">4</text>
+ <text x="240" y="248" font-family="Arial" font-size="30" font-weight="bold" fill="#1b6ca8" text-anchor="middle">4</text>
+ <text x="350" y="248" font-family="Arial" font-size="30" font-weight="bold" fill="#1b6ca8" text-anchor="middle">5</text>
+ <text x="460" y="248" font-family="Arial" font-size="30" font-weight="bold" fill="#1b6ca8" text-anchor="middle">6</text>
+ <text x="574" y="248" font-family="Arial" font-size="30" font-weight="bold" fill="#1b6ca8" text-anchor="middle">2</text>
+ <text x="320" y="296" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b" text-anchor="middle">70 000 − 25 438 = 44 562</text></svg>

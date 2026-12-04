@@ -56,6 +56,9 @@ b) $P(X\ge1)=1-P(X=0)=1-e^{-3}\approx0.950$.
 c) Over two hours the mean is $6$, so $Y\sim\text{Po}(6)$ and the GDC gives $P(Y\le2)\approx0.0620$.
 
 So the probabilities are about $0.224$, $0.950$ and $0.0620$.
+
+![The Poisson distribution for calls in one hour has mean three. The highlighted bar at two has probability about 0.224. The probability of at least one call is about 0.950.](/assets/img/lesson-figures/ibai-hl-further-statistics.svg)
+
 :::
 
 ## Confidence intervals for a mean

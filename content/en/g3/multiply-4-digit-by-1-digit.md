@@ -26,6 +26,8 @@ To see why the column method works, we first split the number up. The number $1\
 
 Putting the places back together gives $3$ thousands, $6$ hundreds, $3$ tens and $9$ ones, which is $3\,639$. That answers the opening question: $3$ boxes hold $3\,639$ exercise books.
 
+![Three boxes contain 1,213 books each. Multiply each place value by three, then add 3,000, 600, 30 and 9 to get 3,639.](/assets/img/lesson-figures/multiply-4-digit-by-1-digit.svg)
+
 Drawing a table every time takes a while. A tidier way is to set the multiplication out in columns and multiply from right to left:
 
 $$\begin{array}{r}1213\\ \times\ 3\\ \hline 3639\end{array}$$

@@ -67,6 +67,9 @@ D. $2x-4$
 $$2x^2+8x-3x-12=2x(x+4)-3(x+4)=(2x-3)(x+4).$$
 
 Đáp án là **C**. Kiểm tra nhanh: tại $x=-4$, $2\cdot16-20-12=0$.
+
+![Tách 5x thành 8x trừ 3x. Hai nhóm 2x bình phương cộng 8x và âm 3x trừ 12 có chung nhân tử x cộng 4.](/assets/img/lesson-figures/sat-equivalent-expressions.svg)
+
 :::
 
 ## Đồng nhất hệ số

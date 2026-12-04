@@ -107,6 +107,9 @@ Một đề thi có hai loại thời gian: thời gian **giải bài** và th�
 - bài 5 ($1$ điểm): $1\cdot10=10$ phút.
 
 *Nhìn lại.* Tổng thời gian đã chia là $20+20+20+30+10=100$ phút, đúng bằng thời gian dành cho giải bài. Nếu làm xong bài 1 trong $12$ phút thì còn dư $20-12=8$ phút, có thể dành cho bài sau. Nếu một bài bị "kẹt" quá thời gian của nó thì nên chuyển sang bài khác và quay lại sau.
+
+![Trong ví dụ đề 120 phút, năm câu được phân lần lượt 20, 20, 20, 30 và 10 phút. Còn 20 phút dành cho đọc đề và soát bài.](/assets/img/lesson-figures/entrance-exam-overview.svg)
+
 :::
 
 ## Lập kế hoạch ôn tập

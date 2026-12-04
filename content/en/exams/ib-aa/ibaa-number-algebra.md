@@ -44,6 +44,9 @@ The first term of a geometric sequence is $48$, and the sum to infinity is $64$.
 **Solution.** (a) $\dfrac{48}{1-r}=64$, so $1-r=\dfrac34$ and $r=\dfrac14$. This satisfies $|r|<1$, as it must.
 
 (b) $u_4=48\left(\dfrac14\right)^3=\dfrac{48}{64}=\dfrac34$.
+
+![The geometric sequence starts with 48, 12, three and 0.75. Each term is a quarter of the previous term. The infinite sum is 64.](/assets/img/lesson-figures/ibaa-number-algebra.svg)
+
 :::
 
 ## Compound interest and growth (Paper 2)

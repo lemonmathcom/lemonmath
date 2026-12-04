@@ -67,6 +67,9 @@ D. $2x-4$
 $$2x^2+8x-3x-12=2x(x+4)-3(x+4)=(2x-3)(x+4).$$
 
 The answer is **C**. Quick check: at $x=-4$, $2\cdot16-20-12=0$.
+
+![Split 5x into 8x minus 3x. The groups 2x squared plus 8x and negative 3x minus 12 both have the factor x plus four.](/assets/img/lesson-figures/sat-equivalent-expressions.svg)
+
 :::
 
 ## Matching coefficients

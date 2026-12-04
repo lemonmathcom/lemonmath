@@ -31,6 +31,9 @@ $$30+12n\le150.$$
 Trừ hai vế cho $30$, ta được $12n\le120$, nên $n\le10$.
 
 Vậy Lan có thể tham gia nhiều nhất $10$ buổi, chọn đáp án **B**. Phương án A quên phí hội viên.
+
+![Ngân sách 150 đô la gồm phí 30 đô la và đủ chỗ cho 10 buổi, mỗi buổi 12 đô la. Buổi thứ 11 sẽ nâng tổng lên 162 đô la.](/assets/img/lesson-figures/act-algebra-functions.svg)
+
 :::
 
 ## Hệ phương trình bậc nhất

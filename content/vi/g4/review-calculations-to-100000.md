@@ -69,6 +69,9 @@ Các bước: $10-8=2$; $9-3=6$; $9-4=5$; $9-5=4$; $6-2=4$.
 **Thử lại.** $44\,562+25\,438=70\,000$. Đúng.
 
 Vậy $70\,000-25\,438=44\,562$.
+
+![Khi trừ 25 438 khỏi 70 000, đổi qua các hàng có 0 để được 6 chục nghìn, 9 nghìn, 9 trăm, 9 chục và 10 đơn vị. Hiệu là 44 562.](/assets/img/lesson-figures/review-calculations-to-100000.svg)
+
 :::
 
 Bây giờ đến phép nhân, cũng làm từ phải sang trái.

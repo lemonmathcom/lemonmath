@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+ <rect width="640" height="300" fill="#fffaf0"/>
+ <rect x="34" y="24" width="84" height="56" rx="8" fill="#e8f1fa" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="76" y="61" font-family="Arial" font-size="28" font-weight="bold" fill="#202b3b" text-anchor="middle">3</text>
+ <rect x="156" y="24" width="84" height="56" rx="8" fill="#e8f1fa" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="198" y="61" font-family="Arial" font-size="28" font-weight="bold" fill="#202b3b" text-anchor="middle">6</text>
+ <rect x="278" y="24" width="84" height="56" rx="8" fill="#e8f1fa" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="320" y="61" font-family="Arial" font-size="28" font-weight="bold" fill="#202b3b" text-anchor="middle">4</text>
+ <rect x="400" y="24" width="84" height="56" rx="8" fill="#fdebd0" stroke="#c93b2b" stroke-width="3.5"/>
+ <text x="442" y="61" font-family="Arial" font-size="28" font-weight="bold" fill="#c93b2b" text-anchor="middle">0</text>
+ <rect x="522" y="24" width="84" height="56" rx="8" fill="#e8f1fa" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="564" y="61" font-family="Arial" font-size="28" font-weight="bold" fill="#202b3b" text-anchor="middle">7</text>
+ <line x1="76" y1="84" x2="76" y2="142" stroke="#202b3b" stroke-width="2.5"/>
+ <polygon points="69,138 83,138 76,148" fill="#202b3b"/>
+ <line x1="198" y1="84" x2="198" y2="142" stroke="#202b3b" stroke-width="2.5"/>
+ <polygon points="191,138 205,138 198,148" fill="#202b3b"/>
+ <line x1="320" y1="84" x2="320" y2="142" stroke="#202b3b" stroke-width="2.5"/>
+ <polygon points="313,138 327,138 320,148" fill="#202b3b"/>
+ <line x1="442" y1="84" x2="442" y2="142" stroke="#c93b2b" stroke-width="3"/>
+ <polygon points="435,138 449,138 442,148" fill="#c93b2b"/>
+ <line x1="564" y1="84" x2="564" y2="142" stroke="#202b3b" stroke-width="2.5"/>
+ <polygon points="557,138 571,138 564,148" fill="#202b3b"/>
+ <rect x="22" y="152" width="108" height="54" rx="8" fill="#f4f7fb" stroke="#202b3b" stroke-width="2"/>
+ <text x="76" y="187" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">30 000</text>
+ <rect x="144" y="152" width="108" height="54" rx="8" fill="#f4f7fb" stroke="#202b3b" stroke-width="2"/>
+ <text x="198" y="187" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">6 000</text>
+ <rect x="266" y="152" width="108" height="54" rx="8" fill="#f4f7fb" stroke="#202b3b" stroke-width="2"/>
+ <text x="320" y="187" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">400</text>
+ <rect x="388" y="152" width="108" height="54" rx="8" fill="#fdebd0" stroke="#c93b2b" stroke-width="3.5"/>
+ <text x="442" y="187" font-family="Arial" font-size="24" font-weight="bold" fill="#c93b2b" text-anchor="middle">0</text>
+ <rect x="510" y="152" width="108" height="54" rx="8" fill="#f4f7fb" stroke="#202b3b" stroke-width="2"/>
+ <text x="564" y="187" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">7</text>
+ <rect x="22" y="230" width="596" height="46" rx="8" fill="#d5f5e3" stroke="#202b3b" stroke-width="2"/>
+ <text x="320" y="261" font-family="Arial" font-size="23" font-weight="bold" fill="#202b3b" text-anchor="middle">36 407 = 30 000 + 6 000 + 400 + 0 + 7</text></svg>

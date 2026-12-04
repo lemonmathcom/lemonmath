@@ -69,6 +69,9 @@ The steps: $10-8=2$; $9-3=6$; $9-4=5$; $9-5=4$; $6-2=4$.
 **Check.** $44\,562+25\,438=70\,000$. Correct.
 
 So $70\,000-25\,438=44\,562$.
+
+![To subtract 25,438 from 70,000, regroup across the zeros to get six ten-thousands, nine thousands, nine hundreds, nine tens and ten ones. The difference is 44,562.](/assets/img/lesson-figures/review-calculations-to-100000.svg)
+
 :::
 
 Now multiplication, which also works from right to left.

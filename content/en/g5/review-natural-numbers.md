@@ -74,6 +74,9 @@ Round $1\,250\,400$ to the nearest thousand and to the nearest hundred thousand.
 To the nearest hundred thousand: the hundred thousands digit is $2$, the ten thousands digit just to its right is $5$, so we increase $2$ by $1$ to make $3$: $1\,300\,000$.
 
 So to the nearest thousand we get $1\,250\,000$ and to the nearest hundred thousand we get $1\,300\,000$.
+
+![On the thousands scale, 1,250,400 lies below the midpoint 1,250,500 and rounds to 1,250,000. On the hundred-thousands scale, it lies above the midpoint 1,250,000 and rounds to 1,300,000.](/assets/img/lesson-figures/review-natural-numbers.svg)
+
 :::
 
 The order of operations matters a lot.

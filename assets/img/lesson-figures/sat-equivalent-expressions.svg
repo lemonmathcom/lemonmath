@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340">
+ <rect width="640" height="340" fill="#fffaf0"/>
+ <text x="320" y="52" font-family="Arial" font-size="28" font-weight="bold" fill="#202b3b" text-anchor="middle">2x² + 5x − 12</text>
+ <line x1="310" y1="62" x2="228" y2="96" stroke="#1b6ca8" stroke-width="3"/>
+ <polygon points="235,99 229,88 221,99" fill="#1b6ca8"/>
+ <line x1="330" y1="62" x2="412" y2="96" stroke="#c93b2b" stroke-width="3"/>
+ <polygon points="419,99 411,88 405,99" fill="#c93b2b"/>
+ <text x="215" y="124" font-family="Arial" font-size="24" font-weight="bold" fill="#1b6ca8" text-anchor="middle">+8x</text>
+ <text x="425" y="124" font-family="Arial" font-size="24" font-weight="bold" fill="#c93b2b" text-anchor="middle">−3x</text>
+ <rect x="22" y="144" width="286" height="96" rx="10" fill="#e8f1fa" stroke="#1b6ca8" stroke-width="2.5"/>
+ <text x="165" y="182" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b" text-anchor="middle">2x² + 8x</text>
+ <text x="165" y="222" font-family="Arial" font-size="24" font-weight="bold" fill="#1b6ca8" text-anchor="middle">→ 2x(x + 4)</text>
+ <rect x="332" y="144" width="286" height="96" rx="10" fill="#fdebd0" stroke="#c93b2b" stroke-width="2.5"/>
+ <text x="475" y="182" font-family="Arial" font-size="24" font-weight="bold" fill="#202b3b" text-anchor="middle">−3x − 12</text>
+ <text x="475" y="222" font-family="Arial" font-size="24" font-weight="bold" fill="#c93b2b" text-anchor="middle">→ −3(x + 4)</text>
+ <rect x="120" y="262" width="400" height="52" rx="10" fill="#d5f5e3" stroke="#202b3b" stroke-width="2.5"/>
+ <text x="320" y="297" font-family="Arial" font-size="26" font-weight="bold" fill="#202b3b" text-anchor="middle">(2x − 3)(x + 4)</text></svg>

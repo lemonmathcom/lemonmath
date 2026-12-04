@@ -28,6 +28,8 @@ $$36\,407=30\,000+6\,000+400+0+7.$$
 
 Vậy chữ số $6$ đứng ở hàng nghìn, nên giá trị của nó là $6\,000$. Số này đọc là **ba mươi sáu nghìn bốn trăm linh bảy**. Hàng chục là chữ số $0$, nên giữa "bốn trăm" và "bảy" em thêm chữ "linh".
 
+![Trong 36 407, các chữ số lần lượt có giá trị 30 000, 6 000, 400, 0 và 7. Chữ số 0 giữ chỗ hàng chục.](/assets/img/lesson-figures/review-numbers-to-100000.svg)
+
 Giờ ta so sánh $36\,407$ và $36\,470$. Hai số đều có $5$ chữ số. Các chữ số hàng chục nghìn, nghìn, trăm đều giống nhau ($3$, $6$, $4$), nên chưa phân được hơn kém. Đến hàng chục: $0$ và $7$. Vì $0<7$ nên $36\,407<36\,470$. Vậy trường bên cạnh có nhiều sách hơn.
 
 :::theorem Cách đọc, viết và so sánh số

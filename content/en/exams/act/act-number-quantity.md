@@ -31,6 +31,9 @@ So the final price is
 $$50\times1.2\times0.8=50\times0.96=48.$$
 
 So the final price is $48$ dollars, answer **B**. Option A assumes that $+20\%$ and $-20\%$ cancel out.
+
+![A 20 percent increase adds 10 dollars to a price of 50 dollars. A 20 percent decrease from 60 dollars removes 12 dollars, leaving 48 dollars.](/assets/img/lesson-figures/act-number-quantity.svg)
+
 :::
 
 ## Ratios, proportions and scale

@@ -28,6 +28,8 @@ $$36\,407=30\,000+6\,000+400+0+7.$$
 
 So the digit $6$ is in the thousands place, which makes its value $6\,000$. We read the number as: **thirty-six thousand, four hundred and seven**. The tens digit is $0$, so we say "and seven" with no tens.
 
+![In 36,407, the digits represent 30,000, 6,000, 400, zero and seven. The zero holds the tens place.](/assets/img/lesson-figures/review-numbers-to-100000.svg)
+
 Now compare $36\,407$ and $36\,470$. Both have $5$ digits. The ten thousands, thousands and hundreds digits are the same ($3$, $6$, $4$), so they cannot separate the two numbers. In the tens place we have $0$ and $7$. Since $0<7$, we get $36\,407<36\,470$. The next school has more books.
 
 :::theorem Reading, writing and comparing numbers

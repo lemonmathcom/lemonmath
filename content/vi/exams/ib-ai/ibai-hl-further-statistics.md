@@ -56,6 +56,9 @@ b) $P(X\ge1)=1-P(X=0)=1-e^{-3}\approx0{,}950$.
 c) Trong hai giờ, trung bình là $6$, nên $Y\sim\text{Po}(6)$ và GDC cho $P(Y\le2)\approx0{,}0620$.
 
 Vậy các xác suất lần lượt xấp xỉ $0{,}224$, $0{,}950$ và $0{,}0620$.
+
+![Phân phối Poisson cho số cuộc gọi trong một giờ với trung bình 3. Cột tại 2 được làm nổi, có xác suất khoảng 0,224. Xác suất có ít nhất một cuộc gọi khoảng 0,950.](/assets/img/lesson-figures/ibai-hl-further-statistics.svg)
+
 :::
 
 ## Khoảng tin cậy cho trung bình

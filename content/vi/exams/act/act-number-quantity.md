@@ -31,6 +31,9 @@ Do đó giá cuối cùng là
 $$50\times1{,}2\times0{,}8=50\times0{,}96=48.$$
 
 Vậy giá cuối cùng là $48$ đô la, chọn đáp án **B**. Phương án A cho rằng $+20\%$ và $-20\%$ triệt tiêu nhau.
+
+![Giá 50 đô la tăng 20 phần trăm, tức 10 đô la, thành 60 đô la. Giảm 20 phần trăm từ 60 đô la là giảm 12 đô la, còn 48 đô la.](/assets/img/lesson-figures/act-number-quantity.svg)
+
 :::
 
 ## Tỉ số, tỉ lệ thức và tỉ lệ bản đồ

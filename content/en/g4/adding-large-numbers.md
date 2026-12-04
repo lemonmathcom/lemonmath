@@ -27,6 +27,8 @@ The first three places on the right (ones, tens, hundreds) and the thousands pla
 
 So the company earned $624\,130\,000$ dong in the two quarters.
 
+![Add 348,650,000 and 275,480,000 in columns. There are four carries, starting at the ten-thousands place. The sum is 624,130,000.](/assets/img/lesson-figures/adding-large-numbers.svg)
+
 ### How to add
 
 :::theorem Adding numbers with many digits

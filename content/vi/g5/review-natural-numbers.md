@@ -74,6 +74,9 @@ Làm tròn số $1\,250\,400$ đến hàng nghìn và đến hàng trăm nghìn.
 Làm tròn đến hàng trăm nghìn: chữ số hàng trăm nghìn là $2$, chữ số hàng chục nghìn ngay bên phải là $5$, nên tăng $2$ thêm $1$ thành $3$: $1\,300\,000$.
 
 Vậy làm tròn đến hàng nghìn được $1\,250\,000$ và đến hàng trăm nghìn được $1\,300\,000$.
+
+![Trên trục nghìn, 1 250 400 nằm trước điểm giữa 1 250 500 nên làm tròn xuống 1 250 000. Trên trục trăm nghìn, số đó nằm sau điểm giữa 1 250 000 nên làm tròn lên 1 300 000.](/assets/img/lesson-figures/review-natural-numbers.svg)
+
 :::
 
 Thứ tự thực hiện các phép tính rất quan trọng.

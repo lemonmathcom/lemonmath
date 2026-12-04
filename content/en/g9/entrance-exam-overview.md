@@ -107,6 +107,9 @@ The made-up paper has $120$ minutes. A student plans to spend $20$ minutes readi
 - question 5 ($1$ mark): $1\cdot10=10$ minutes.
 
 *Look back.* The time shared out is $20+20+20+30+10=100$ minutes, exactly the time for solving. If question 1 is finished in $12$ minutes, there are $20-12=8$ minutes to spare for later questions. If a question is "stuck" beyond its time, it is better to move on and come back later.
+
+![In the 120-minute example, the five questions receive 20, 20, 20, 30 and 10 minutes. Another 20 minutes are set aside for reading and checking.](/assets/img/lesson-figures/entrance-exam-overview.svg)
+
 :::
 
 ## Planning your revision

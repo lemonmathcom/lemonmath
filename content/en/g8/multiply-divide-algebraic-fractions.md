@@ -128,6 +128,9 @@ For $x=4$: $\dfrac{4+2}{4}=\dfrac32=1.5$.
 *Look back.* Check: when $x=4$, car A travels at $120\div4=30$ km/h, car B at $120\div6=20$ km/h, and $30\div20=1.5$. The result is reasonable because car A takes less time, so it is faster ($\dfrac{x+2}{x}>1$); if $x$ is very large the ratio gets close to $1$, meaning the two speeds are nearly equal.
 
 So car A is $\dfrac{x+2}{x}$ times as fast as car B, which is $1.5$ times when $x=4$.
+
+![Both cars travel 120 km. At x equals four, car A takes four hours at 30 km/h and car B takes six hours at 20 km/h. Car A is 1.5 times as fast.](/assets/img/lesson-figures/multiply-divide-algebraic-fractions.svg)
+
 :::
 
 :::warning Mistakes to watch out for

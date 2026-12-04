@@ -27,6 +27,8 @@ Ba hàng đầu bên phải (đơn vị, chục, trăm) và hàng nghìn đều 
 
 Vậy cả hai quý công ty thu được $624\,130\,000$ đồng.
 
+![Cộng 348 650 000 với 275 480 000 theo cột. Phép cộng có bốn lần nhớ, bắt đầu ở hàng chục nghìn, và cho kết quả 624 130 000.](/assets/img/lesson-figures/adding-large-numbers.svg)
+
 ### Cách cộng
 
 :::theorem Cộng các số có nhiều chữ số
