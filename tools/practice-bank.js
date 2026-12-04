@@ -1,6 +1,7 @@
 'use strict';
 
 const { LEVELS } = require('./render.js');
+const { createHash } = require('node:crypto');
 
 /*
  * Publish only the topics, levels and positions of questions here. The student
@@ -39,8 +40,7 @@ function practiceBank(base, extra, needsContext) {
   add(base.items, 'base', (id) => baseIds ? baseIds.get(id) : id);
   if (extra) extra.files.forEach(([chapter, items]) => add(items, String(chapter), (id) => id));
 
-  // Identical questions can be tagged to several topics. Reuse their ID so a
-  // set spanning those topics still contains each question just once.
+  // A content-based ID keeps recent practice valid when questions are added or reordered.
   const ids = new Map();
   return {
     sources: index?.src || [],
@@ -49,8 +49,10 @@ function practiceBank(base, extra, needsContext) {
       lessons: ch.lessons.filter((ls) => topicItems.has(ls.i)).map((ls) => ({
         title: ls.t,
         items: topicItems.get(ls.i).map(({ file, at, level, key, generated }) => {
-          if (!ids.has(key)) ids.set(key, ids.size);
-          const ref = { file, at, level, id: ids.get(key) };
+          if (!ids.has(key)) ids.set(key, {
+            id: ids.size, key: createHash('sha256').update(key).digest('hex').slice(0, 16)
+          });
+          const ref = { file, at, level, ...ids.get(key) };
           if (generated) ref.generated = true;
           return ref;
         })

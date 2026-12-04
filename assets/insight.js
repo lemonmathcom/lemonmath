@@ -1,0 +1,536 @@
+/* Lemonmath Insight */
+(function () {
+  'use strict';
+  const app = document.getElementById('insight-app');
+  if (!app) return;
+  const vi = document.documentElement.lang === 'vi';
+  const copy = vi ? {
+    plan: 'Bài luyện của bạn', grade: 'Lớp', chooseGrade: 'Chọn lớp', topic: 'Chủ đề', any: 'Insight chọn cho bạn',
+    goal: 'Mục tiêu hôm nay', goals: ['Củng cố', 'Học đều', 'Thử thách'],
+    goalNotes: ['Ôn kiến thức nền', 'Luyện vừa sức', 'Thử bài khó hơn'],
+    length: 'Số câu', start: (n) => n ? 'Luyện ' + n + ' câu' : 'Bắt đầu luyện',
+    progress: 'Tiến độ của bạn', answered: 'Câu đã luyện', accuracy: 'Trả lời đúng',
+    saved: 'Lưu trên thiết bị này.', suggested: 'Chủ đề nên ôn',
+    loading: 'Đang tải bài luyện…', retry: 'Tải lại', error: 'Chưa tải được bài luyện. Bạn thử lại nhé.',
+    empty: 'Chưa có câu cho chủ đề này. Thử chọn chủ đề khác nhé.',
+    levels: ['Nền tảng', 'Hiểu bài', 'Vận dụng', 'Thử thách'],
+    position: (i, n) => 'Câu ' + i + ' / ' + n, change: 'Đổi bài luyện', quit: 'Về chọn bài luyện? Các câu đã chấm vẫn được lưu.',
+    mc: 'Chọn một đáp án', tf: 'Chọn đúng hoặc sai cho từng ý', sa: 'Nhập đáp số', T: 'Đúng', F: 'Sai',
+    verify: 'Kiểm tra', next: 'Câu tiếp theo', done: 'Xem kết quả', incomplete: 'Hãy hoàn thành câu trả lời trước.',
+    decimal: 'Hãy nhập một số, ví dụ −2,5.', skip: 'Xem cách làm', skipped: 'Bạn có thể thử lại ở lượt sau.', right: 'Đúng rồi!', wrong: 'Mình cùng xem lại nhé.',
+    solution: 'Lời giải', answer: 'Đáp án', yours: 'Bạn trả lời', source: 'Nguồn', hint: 'Gợi ý một bước', hintTitle: 'Gợi ý', ai: 'Gợi ý từ AI',
+    nextHint: 'Thêm một bước', feedback: 'Hiểu chỗ sai', aiFeedback: 'Nhận xét từ AI',
+    hintLoading: 'Đang chuẩn bị…', feedbackFallback: 'Xem bước đầu trong lời giải và đối chiếu với cách bạn đã làm.',
+    sharing: 'Khi bạn dùng trợ giúp AI, OpenAI nhận đề bài, câu trả lời và kết quả gần đây.',
+    fallback: {
+      mc: 'Đọc lại câu hỏi và gạch dưới điều cần tìm. Dùng dữ kiện để loại một phương án trước.',
+      tf: 'Xét từng ý riêng. Để kiểm tra một kết luận luôn đúng, hãy thử tìm một trường hợp ngược lại.',
+      sa: 'Ghi lại điều cần tìm và các số đã biết. Thử viết một phép tính nối chúng lại.'
+    },
+    second: {
+      mc: 'Thử đối chiếu từng phương án còn lại với điều kiện trong đề.',
+      tf: 'Chọn một ý còn phân vân và kiểm tra bằng một ví dụ cụ thể.',
+      sa: 'Làm từng phép tính nhỏ. Kiểm tra dấu và đơn vị trước khi nhập số.'
+    },
+    finish: 'Xong lượt luyện!', score: (right, total) => right + '/' + total + ' câu đúng',
+    review: 'Nên ôn lại', extend: 'Thử thêm một lượt để luyện vững hơn.',
+    again: 'Luyện tiếp', reviewTopic: 'Ôn chủ đề này', history: 'Xem lại các câu'
+  } : {
+    plan: 'Your practice', grade: 'Grade', chooseGrade: 'Choose a grade', topic: 'Topic', any: 'Let Insight choose',
+    goal: 'Today’s goal', goals: ['Review', 'Build confidence', 'Stretch'],
+    goalNotes: ['Refresh the basics', 'Practise at your pace', 'Try harder problems'],
+    length: 'Questions', start: (n) => n ? 'Start ' + n + (n === 1 ? ' question' : ' questions') : 'Start practice',
+    progress: 'Your progress', answered: 'Questions tried', accuracy: 'Correct answers',
+    saved: 'Saved on this device.', suggested: 'Suggested review',
+    loading: 'Loading practice…', retry: 'Try again', error: 'Practice could not load. Please try again.',
+    empty: 'There are no questions for this topic yet. Try another topic.',
+    levels: ['Foundations', 'Understanding', 'Application', 'Challenge'],
+    position: (i, n) => 'Question ' + i + ' / ' + n, change: 'Change practice', quit: 'Return to practice settings? Graded answers will be saved.',
+    mc: 'Choose one answer', tf: 'Mark each statement true or false', sa: 'Enter your answer', T: 'True', F: 'False',
+    verify: 'Check answer', next: 'Next question', done: 'See results', incomplete: 'Complete your answer first.',
+    decimal: 'Enter a number, for example −2.5.', skip: 'Show me how', skipped: 'You can try this skill again next round.', right: 'That’s right!', wrong: 'Let’s look at this one together.',
+    solution: 'Solution', answer: 'Answer', yours: 'Your answer', source: 'Source', hint: 'Get a hint', hintTitle: 'Hint', ai: 'AI hint',
+    nextHint: 'One more step', feedback: 'Understand my mistake', aiFeedback: 'AI feedback',
+    hintLoading: 'Preparing help…', feedbackFallback: 'Compare the first step in the solution with your own approach.',
+    sharing: 'When you ask for AI help, OpenAI receives the question, your answer and recent results.',
+    fallback: {
+      mc: 'Read the question again and underline what you need to find. Use the given information to rule out one option.',
+      tf: 'Check each statement on its own. To test whether a claim is always true, look for one case where it fails.',
+      sa: 'Write down what you need to find and the numbers you know. Try a calculation that connects them.'
+    },
+    second: {
+      mc: 'Test each remaining choice against the conditions in the problem.',
+      tf: 'Pick a statement you are unsure of and test it with one example.',
+      sa: 'Work one calculation at a time. Check the sign and units before entering your number.'
+    },
+    finish: 'Round complete!', score: (right, total) => right + ' of ' + total + ' correct',
+    review: 'Worth revisiting', extend: 'Try another round to help it stick.',
+    again: 'Practise again', reviewTopic: 'Review this topic', history: 'Review your answers'
+  };
+
+  const { topicsFor, choose, record, adapt, startingLevel, reviewFocus, gradeAnswer } = window.LMInsight;
+  const goals = ['review', 'steady', 'stretch'];
+  const lengths = [3, 5, 8];
+  const letters = 'ABCD';
+  const bank = new URL(app.dataset.bank, location.href);
+  const bankPage = new URL('../', bank);
+  const api = app.dataset.api;
+  const cache = new Map();
+  const storageKey = 'lm:insight:v1:' + (vi ? 'vi' : 'en');
+  let profile = readProfile(), topicState, topicLoad = 0, session, current;
+  let abortHint;
+
+  app.innerHTML = [
+    '<div class="in-layout"><div class="in-stage">',
+    '<form class="in-card" id="in-setup" aria-labelledby="in-plan"><h2 id="in-plan">' + copy.plan + '</h2>',
+    '<fieldset id="in-fields"><div class="in-selects">',
+    '<label>' + copy.grade + '<span class="in-select"><select id="in-grade" disabled></select></span></label>',
+    '<label>' + copy.topic + '<span class="in-select"><select id="in-topic" disabled></select></span></label>',
+    '<label>' + copy.length + '<span class="in-select"><select id="in-length">' +
+      lengths.map((n) => '<option' + (n === 5 ? ' selected' : '') + '>' + n + '</option>').join('') + '</select></span></label></div>',
+    '<fieldset class="in-goal"><legend>' + copy.goal + '</legend><div class="in-goals">',
+    ...goals.map((goal, i) => '<label class="in-goal-choice"><input type="radio" name="goal" value="' + goal + '"><span><strong>' +
+      copy.goals[i] + '</strong><small>' + copy.goalNotes[i] + '</small></span></label>'),
+    '</div></fieldset></fieldset><p class="in-status" id="in-status" role="status"></p>',
+    '<div class="in-actions"><button class="in-primary" type="submit" id="in-start" disabled>' + copy.start(0) + '</button>',
+    '<button class="in-quiet" type="button" id="in-retry" hidden>' + copy.retry + '</button></div></form>',
+    '<section class="in-card" id="in-work" aria-labelledby="in-position" hidden>',
+    '<div class="in-work-head"><h2 id="in-position" tabindex="-1"></h2><span id="in-level"></span></div>',
+    '<progress id="in-meter" class="in-meter" aria-labelledby="in-position"></progress>',
+    '<p class="in-kicker" id="in-skill"></p><div class="in-question" id="in-question"></div>',
+    '<form id="in-response"><fieldset id="in-answers"></fieldset>',
+    '<p class="in-status" id="in-validation" role="status"></p>',
+    '<div class="in-actions"><button class="in-primary" id="in-check">' + copy.verify + '</button>',
+    '<button type="button" class="in-quiet" id="in-hint" aria-controls="in-hint-box">' + copy.hint + '</button>',
+    '<button type="button" class="in-subtle in-inline" id="in-skip">' + copy.skip + '</button></div>',
+    '</form><div class="in-hint" id="in-hint-box" role="status" hidden></div>',
+    api ? '<p class="in-privacy" id="in-sharing">' + copy.sharing + '</p>' : '',
+    '<div id="in-feedback" hidden><p id="in-outcome" class="in-outcome" role="status"></p><div id="in-solution"></div>',
+    '<div class="in-actions"><button class="in-primary" type="button" id="in-next"></button>',
+    api ? '<button class="in-quiet" type="button" id="in-ai-feedback" aria-controls="in-feedback-hint">' + copy.feedback + '</button>' : '',
+    '</div><div class="in-hint" id="in-feedback-hint" role="status" hidden></div>',
+    '<p class="in-status" id="in-work-status" role="status"></p></div>',
+    '<button class="in-subtle" type="button" id="in-change">' + copy.change + '</button></section>',
+    '<section class="in-card" id="in-finish" aria-labelledby="in-finish-title" hidden>',
+    '<h2 id="in-finish-title" tabindex="-1">' + copy.finish + '</h2><p id="in-score" class="in-score"></p>',
+    '<p id="in-recommend" class="in-recommend"></p><div class="in-actions">',
+    '<button class="in-primary" type="button" id="in-again">' + copy.again + '</button>',
+    '<button class="in-quiet" type="button" id="in-review-topic" hidden>' + copy.reviewTopic + '</button></div>',
+    '<details class="in-history"><summary>' + copy.history + '</summary><div id="in-history"></div></details></section>',
+    '</div><aside class="in-side"><section class="in-card in-progress" aria-labelledby="in-progress-title">',
+    '<h2 id="in-progress-title">' + copy.progress + '</h2><p class="in-grade-active" id="in-grade-active" hidden></p>',
+    '<dl><div><dt>' + copy.answered + '</dt><dd id="in-attempts">0</dd></div><div><dt>' + copy.accuracy + '</dt><dd id="in-accuracy">—</dd></div></dl>',
+    '<p class="in-muted">' + copy.saved + '</p></section>',
+    '<section class="in-card in-suggestion" id="in-suggestion" hidden><h2>' + copy.suggested + '</h2><p id="in-suggestion-topic"></p>',
+    '<button class="in-quiet" type="button" id="in-suggestion-open">' + copy.reviewTopic + '</button></section>',
+    '</aside></div>'
+  ].join('');
+
+  const $ = (id) => app.querySelector('#in-' + id);
+  const grade = $('grade'), topic = $('topic'), setup = $('setup'), response = $('response');
+  const answers = $('answers'), hintBox = $('hint-box'), next = $('next'), length = $('length');
+
+  function readProfile() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      return saved && typeof saved === 'object' && !Array.isArray(saved) ? saved : {};
+    }
+    catch { return {}; }
+  }
+
+  function persist(settings, result) {
+    // Read again before writing, so a round opened in another tab is preserved.
+    profile = { ...profile, ...readProfile(), settings };
+    if (result) {
+      const skills = profile.grades?.[settings.grade] || {};
+      record(skills, result.ref, result.correct, result.usedHint);
+      profile.grades = { ...profile.grades, [settings.grade]: skills };
+      const recent = profile.recent?.[settings.grade] || [];
+      const key = result.ref.key ?? result.ref.id;
+      profile.recent = { ...profile.recent, [settings.grade]: [key, ...recent.filter((id) => id !== key)].slice(0, 24) };
+    }
+    try { localStorage.setItem(storageKey, JSON.stringify(profile)); } catch { /* memory still works */ }
+  }
+
+  function getJSON(file) {
+    if (!cache.has(file)) {
+      cache.set(file, fetch(new URL(file, bank)).then((res) => {
+        if (!res.ok) throw new Error('Bank unavailable');
+        return res.json();
+      }).catch((error) => { cache.delete(file); throw error; }));
+    }
+    return cache.get(file);
+  }
+
+  function view(id, heading) {
+    for (const panel of ['setup', 'work', 'finish']) $(panel).hidden = panel !== id;
+    refreshSuggestion();
+    if (heading) {
+      $(heading).focus({ preventScroll: true });
+      $(id).scrollIntoView({ block: 'start' });
+    }
+  }
+
+  function showProgress(selected) {
+    const skills = Object.values(profile.grades?.[selected] || {});
+    const seen = skills.reduce((sum, skill) => sum + skill.seen, 0);
+    const right = skills.reduce((sum, skill) => sum + skill.correct, 0);
+    $('attempts').textContent = seen;
+    $('accuracy').textContent = seen ? Math.round(100 * right / seen) + '%' : '—';
+    $('grade-active').hidden = !selected;
+    $('grade-active').textContent = selected ? grade.selectedOptions[0].textContent : '';
+  }
+
+  const pool = () => topicState?.topics.get(topic.value) || [];
+  const count = () => Math.min(Number(length.value), new Set(pool().map((ref) => ref.id)).size);
+
+  function suggestTopic(focus) {
+    topic.value = focus.topic;
+    setup.elements.goal.value = 'review';
+    refreshSetup();
+    view('setup', 'start');
+  }
+
+  function refreshSuggestion() {
+    const available = topicState?.topics.get('') || [];
+    const focus = $('setup').hidden ? null : reviewFocus(available, profile.grades?.[grade.value] || {});
+    $('suggestion').hidden = !focus;
+    if (!focus) return;
+    $('suggestion-topic').textContent = focus.title;
+    $('suggestion-open').onclick = () => suggestTopic(focus);
+  }
+
+  function refreshSetup() {
+    const n = count();
+    $('start').disabled = n === 0;
+    $('start').textContent = copy.start(n);
+    $('status').textContent = topicState && !n ? copy.empty : '';
+    refreshSuggestion();
+  }
+
+  function retryLoad(action) {
+    $('status').textContent = copy.error;
+    $('retry').hidden = false;
+    $('retry').onclick = action;
+  }
+
+  async function loadGrades() {
+    $('retry').hidden = true;
+    $('status').textContent = copy.loading;
+    grade.replaceChildren(new Option(copy.chooseGrade, ''));
+    try {
+      const index = await getJSON('index.json');
+      const grades = index.filter((row) => /^g(?:[1-9]|1[0-2])$/.test(row.id));
+      grade.append(...grades.map((row) => new Option(row.name, row.id)));
+      grade.disabled = !grades.length;
+      const saved = profile.settings || {};
+      grade.value = grades.some((row) => row.id === saved.grade) ? saved.grade : '';
+      setup.elements.goal.value = goals.includes(saved.goal) ? saved.goal : 'steady';
+      length.value = lengths.includes(saved.length) ? saved.length : 5;
+      await loadTopics(saved.topic, saved.topicKey);
+    } catch { retryLoad(loadGrades); }
+  }
+
+  async function loadTopics(selected = '', key) {
+    const ticket = ++topicLoad;
+    topicState = null;
+    topic.replaceChildren(new Option(copy.any, ''));
+    $('retry').hidden = true;
+    topic.disabled = $('start').disabled = true;
+    showProgress(grade.value);
+    refreshSuggestion();
+    if (!grade.value) { refreshSetup(); return; }
+    $('status').textContent = copy.loading;
+    try {
+      const data = await getJSON('practice/' + grade.value + '.json');
+      if (ticket !== topicLoad) return;
+      topicState = topicsFor(data);
+      for (const group of topicState.groups) {
+        const block = document.createElement('optgroup');
+        block.label = group.title;
+        block.append(new Option(group.title, group.id), ...group.lessons.map((lesson) => new Option(lesson.title, lesson.id)));
+        topic.append(block);
+      }
+      const savedTopic = key === undefined ? selected : [...topicState.keys].find(([, value]) => value === key)?.[0];
+      topic.value = topicState.topics.has(savedTopic) ? savedTopic : '';
+      topic.disabled = !topicState.groups.length;
+      refreshSetup();
+    } catch {
+      if (ticket === topicLoad) retryLoad(() => loadTopics(selected, key));
+    }
+  }
+
+  function render(container, html) {
+    const template = document.createElement('template');
+    template.innerHTML = html;
+    template.content.querySelectorAll('img[src], a[href]').forEach((node) => {
+      const attr = node.matches('img') ? 'src' : 'href';
+      const value = node.getAttribute(attr);
+      if (value && !value.startsWith('#')) node.setAttribute(attr, new URL(value, bankPage).href);
+    });
+    template.content.querySelectorAll('.tex').forEach((node) => {
+      window.katex?.render(node.textContent, node, { displayMode: node.hasAttribute('data-d'), throwOnError: false, strict: 'ignore' });
+    });
+    container.replaceChildren(template.content);
+  }
+
+  function plain(html, limit) {
+    const template = document.createElement('template');
+    template.innerHTML = html;
+    template.content.querySelectorAll('p, li, .tex, br').forEach((node) => {
+      node.before(' ');
+      node.after(' ');
+    });
+    template.content.querySelectorAll('img').forEach((img) => img.replaceWith(img.alt || ''));
+    return template.content.textContent.replace(/\s+/g, ' ').trim().slice(0, limit);
+  }
+
+  async function selectQuestion(round) {
+    const skills = profile.grades?.[round.settings.grade] || {};
+    const last = round.results.at(-1);
+    const ref = choose(round.pool, round.used, round.difficulty, skills, {
+      retrySkill: last && (!last.correct || last.usedHint) ? last.ref.skill : undefined,
+      recent: profile.recent?.[round.settings.grade]
+    });
+    const file = ref.file === 'base' ? round.settings.grade + '.json' : 'nh/' + round.settings.grade + '-' + ref.file + '.json';
+    const item = (await getJSON(file)).items[ref.at];
+    if (!item?.e || !item.q) throw new Error('Question unavailable');
+    const source = ref.file === 'base' || item.m ? '' : round.sources[item.s];
+    return { item, ref, source, graded: false, usedHint: false, hints: [] };
+  }
+
+  function showQuestion(question) {
+    abortHint?.abort();
+    current = question;
+    const { item, ref } = current;
+    session.used.add(ref.id);
+    $('position').textContent = copy.position(session.results.length + 1, session.size);
+    $('level').textContent = copy.levels[ref.difficulty];
+    $('meter').max = session.size;
+    $('meter').value = session.results.length;
+    $('skill').textContent = ref.title;
+    $('validation').textContent = $('work-status').textContent = '';
+    next.textContent = session.results.length + 1 === session.size ? copy.done : copy.next;
+    hintBox.hidden = $('feedback').hidden = true;
+    hintBox.replaceChildren();
+    $('feedback-hint').hidden = true;
+    $('feedback-hint').replaceChildren();
+    $('hint').hidden = false;
+    $('hint').textContent = copy.hint;
+    if (api) $('ai-feedback').disabled = false;
+    response.hidden = answers.disabled = $('check').hidden = $('hint').disabled = $('skip').hidden = false;
+    if (api) $('sharing').hidden = false;
+    render($('question'), item.q);
+    const heading = '<legend>' + copy[item.y] + '</legend>';
+    if (item.y === 'sa') {
+      render(answers, heading + window.lmShortAnswer.field('insight', copy.sa, vi ? 'Ví dụ −2,5' : 'e.g. −2.5', '', 32));
+    } else {
+      const rows = item.o.map((html, i) => item.y === 'mc'
+        ? '<label class="in-choice"><input type="radio" name="answer" value="' + letters[i] + '"><span class="in-letter">' +
+          letters[i] + '</span><span class="in-option">' + html + '</span></label>'
+        : '<div class="in-statement" role="group" aria-labelledby="in-statement-' + i + '"><div id="in-statement-' + i + '"><b>' +
+          letters[i].toLowerCase() + ')</b> ' + html + '</div><div class="in-binary">' +
+          ['T', 'F'].map((value) => '<label class="in-choice"><input type="radio" name="tf' + i + '" value="' + value + '"><span>' +
+            copy[value] + '</span></label>').join('') + '</div></div>');
+      render(answers, heading + '<div class="in-choices">' + rows.join('') + '</div>');
+    }
+    view('work', 'position');
+  }
+
+  function readAnswer() {
+    if (current.item.y === 'mc') return response.elements.answer?.value || '';
+    if (current.item.y === 'tf') return [0, 1, 2, 3].map((i) => response.elements['tf' + i].value || '-').join('');
+    return window.lmShortAnswer.read(answers.querySelector('input'));
+  }
+
+  function displayAnswer(item, answer) {
+    if (item.y === 'mc') return answer + '. ' + item.o[letters.indexOf(answer)];
+    if (item.y === 'tf') return [...answer].map((v, i) => letters[i].toLowerCase() + ') ' + copy[v]).join(' · ');
+    return answer;
+  }
+
+  function explanation(question, open = false) {
+    const { item, source } = question;
+    return '<details class="in-solution"' + (open ? ' open' : '') + '><summary>' + copy.solution +
+      '</summary><div><p><strong>' + copy.answer + '</strong> · ' + displayAnswer(item, item.k) + '</p>' + item.e +
+      (source && item.h ? '<p class="in-muted in-source">' + copy.source + ' · <a></a></p>' : '') + '</div></details>';
+  }
+
+  function addSource(container, question) {
+    const link = container.querySelector('.in-source a');
+    if (link) {
+      link.textContent = question.source;
+      link.href = new URL(question.item.h, bankPage).href;
+    }
+  }
+
+  async function tutor(phase) {
+    const feedback = phase === 'feedback';
+    const question = current, { item, ref } = question;
+    const button = $(feedback ? 'ai-feedback' : 'hint');
+    if (button.disabled || question.graded !== feedback) return;
+    const box = feedback ? $('feedback-hint') : hintBox;
+    const step = question.hints.length + 1;
+    const previousHint = question.hints[0] || '';
+    const skill = profile.grades?.[session.settings.grade]?.[ref.skill];
+    const controller = new AbortController();
+    abortHint = controller;
+    let guess = '';
+    button.disabled = true;
+    box.hidden = false;
+    const loading = document.createElement('p');
+    loading.textContent = copy.hintLoading;
+    box.append(loading);
+    try {
+      if (api) {
+        const result = await fetch(api + '/v1/insight/hint', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: AbortSignal.any([controller.signal, AbortSignal.timeout(14000)]),
+          body: JSON.stringify({
+            language: vi ? 'vi' : 'en', grade: Number(session.settings.grade.slice(1)), goal: session.settings.goal,
+            level: ref.level, topic: ref.title.slice(0, 220), type: item.y, phase, step, previousHint,
+            question: plain(item.q, 1600), options: (item.o || []).map((option) => plain(option, 500)),
+            solution: plain(item.e, 1800), attempt: feedback ? question.answer : readAnswer(),
+            support: skill?.seen && skill.score < 0.57 ? 'revisit' : 'standard',
+            recentResults: (feedback ? session.results.slice(0, -1) : session.results).slice(-5).map((result) => result.correct)
+          })
+        });
+        if (result.ok) guess = (await result.json()).hint || '';
+      }
+    } catch { /* the exercise remains usable with a local hint */ }
+    loading.remove();
+    if (current !== question || question.graded !== feedback || controller.signal.aborted) return;
+    if (guess === previousHint) guess = '';
+    const title = document.createElement('strong');
+    title.textContent = guess ? (feedback ? copy.aiFeedback : copy.ai) : copy.hintTitle;
+    const message = document.createElement('p');
+    message.textContent = guess || (feedback ? copy.feedbackFallback : (step === 1 ? copy.fallback : copy.second)[item.y]);
+    box.append(title, message);
+    if (!feedback) {
+      question.usedHint = true;
+      question.hints.push(message.textContent);
+      button.textContent = copy.nextHint;
+      button.disabled = button.hidden = step >= 2;
+    }
+  }
+
+  async function begin() {
+    if (!count() || $('fields').disabled) return;
+    const settings = { grade: grade.value, topic: topic.value, topicKey: topicState.keys.get(topic.value),
+      goal: setup.elements.goal.value, length: Number(length.value) };
+    const selected = pool();
+    const round = {
+      settings, pool: selected, size: count(), results: [], used: new Set(), streak: 0,
+      sources: topicState.sources,
+      difficulty: startingLevel(settings.goal, selected, profile.grades?.[settings.grade] || {})
+    };
+    $('fields').disabled = $('start').disabled = true;
+    $('status').textContent = copy.loading;
+    try {
+      const question = await selectQuestion(round);
+      session = round;
+      persist(settings);
+      showQuestion(question);
+      refreshSetup();
+    } catch { $('status').textContent = copy.error; }
+    finally { $('fields').disabled = false; $('start').disabled = !count(); }
+  }
+
+  function finish() {
+    const { results } = session;
+    const right = results.filter((result) => result.correct).length;
+    const missed = new Map();
+    for (const result of results) {
+      if (!result.correct || result.usedHint) {
+        const previous = missed.get(result.ref.topic);
+        missed.set(result.ref.topic, { ref: result.ref, count: 1 + (previous?.count || 0) });
+      }
+    }
+    const focus = [...missed.values()].sort((a, b) => b.count - a.count)[0]?.ref;
+    $('score').textContent = copy.score(right, results.length);
+    $('recommend').textContent = focus ? copy.review + ' · ' + focus.title : copy.extend;
+    $('review-topic').hidden = !focus;
+    $('review-topic').onclick = focus ? () => suggestTopic(focus) : null;
+    $('history').parentNode.open = false;
+    const history = $('history');
+    render(history, results.map((result, i) => {
+      const { item, correct, answer } = result;
+      return '<article><h3>' + copy.position(i + 1, results.length) + ' · ' + (correct ? copy.right : answer ? copy.wrong : copy.skip) +
+        '</h3><div class="in-question">' + item.q + '</div>' +
+        (item.y === 'tf' ? '<ol type="a">' + item.o.map((option) => '<li>' + option + '</li>').join('') + '</ol>' : '') +
+        (answer ? '<p><strong>' + copy.yours + '</strong> · ' + displayAnswer(item, answer) + '</p>' : '') + explanation(result) + '</article>';
+    }).join(''));
+    results.forEach((result, i) => addSource(history.children[i], result));
+    view('finish', 'finish-title');
+  }
+
+  setup.onsubmit = (event) => { event.preventDefault(); begin(); };
+  grade.onchange = () => loadTopics();
+  topic.onchange = refreshSetup;
+  length.onchange = refreshSetup;
+  $('hint').onclick = () => tutor('hint');
+  if (api) $('ai-feedback').onclick = () => tutor('feedback');
+  window.lmShortAnswer.bind(answers);
+  response.oninput = () => { $('validation').textContent = ''; };
+  response.onsubmit = (event) => {
+    event.preventDefault();
+    if (current.graded) return;
+    const answer = readAnswer();
+    const correct = gradeAnswer(current.item, answer);
+    if (correct === null) {
+      $('validation').textContent = current.item.y === 'sa' ? copy.decimal : copy.incomplete;
+      return;
+    }
+    completeAnswer(answer, correct);
+  };
+  $('skip').onclick = () => completeAnswer('', false);
+
+  function completeAnswer(answer, correct) {
+    if (current.graded) return;
+    current.answer = answer;
+    current.correct = correct;
+    current.graded = true;
+    if (!current.usedHint) hintBox.hidden = true;
+    abortHint?.abort();
+    session.results.push(current);
+    Object.assign(session, adapt(session.difficulty, session.streak, correct, current.usedHint, current.ref.difficulty));
+    persist(session.settings, current);
+    showProgress(grade.value);
+    $('meter').value = session.results.length;
+    response.hidden = answers.disabled = true;
+    if (api) $('sharing').hidden = $('ai-feedback').hidden = correct || !answer;
+    $('outcome').classList.toggle('is-right', correct);
+    $('feedback').hidden = false;
+    $('outcome').textContent = correct ? copy.right : answer ? copy.wrong : copy.skipped;
+    render($('solution'), explanation(current, !correct));
+    addSource($('solution'), current);
+    next.focus();
+  }
+
+  next.onclick = async () => {
+    if (session.results.length >= session.size) {
+      abortHint?.abort();
+      finish();
+      return;
+    }
+    const round = session;
+    next.disabled = true;
+    $('work-status').textContent = copy.loading;
+    try {
+      const question = await selectQuestion(round);
+      if (session === round) showQuestion(question);
+    } catch {
+      if (session === round) $('work-status').textContent = copy.error;
+    } finally { next.disabled = false; }
+  };
+
+  $('change').onclick = () => {
+    if (!window.confirm(copy.quit)) return;
+    abortHint?.abort();
+    session = current = null;
+    view('setup', 'grade');
+  };
+  $('again').onclick = () => view('setup', 'grade');
+  loadGrades();
+})();

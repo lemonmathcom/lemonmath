@@ -33,6 +33,7 @@
  */
 
 import { reportCalendar, reportCalendarPeriod, reportWeeks, summarizeClassReport } from './class-report.js';
+import { generateInsightHint, insightPrompt } from './insight.js';
 
 const MIN = 60e3, DAY = 864e5;
 const GRACE = 15 * MIN;            // offline students: answers locked before the deadline may arrive this much later
@@ -90,6 +91,7 @@ async function route(req, env, ctx) {
   if (p[0] !== 'v1') return !p.length ? json({ ok: true, service: 'lemonmath-api' }) : fail(404, 'not_found');
   const [, a, b, c] = p;
   if (a === 'worksheet-image' && !b && m === 'GET') return worksheetImage(req, env, url);
+  if (a === 'insight' && b === 'hint' && p.length === 3 && m === 'POST') return insightHint(req, env);
   if (a === 'auth') {
     if (m === 'POST' && b === 'signup') return signup(req, env, ctx);
     if (m === 'POST' && b === 'reset-request') return resetRequest(req, env, ctx);
@@ -1274,6 +1276,27 @@ async function rateKey(env, req, kind, max, now) {
   return k;
 }
 const rateBump = (env, k, now) => env.DB.prepare('INSERT INTO rate (k, n, until) VALUES (?, 1, ?) ON CONFLICT (k) DO UPDATE SET n = n + 1').bind(k, now + 2 * DAY).run();
+
+async function insightHint(req, env) {
+  if (!corsHeaders(env, req.headers.get('origin') || '')['Access-Control-Allow-Origin']) fail(403, 'origin');
+  if (!env.OPENAI_API_KEY) fail(503, 'insight_unavailable');
+  const data = insightPrompt(await readBody(req, 24000));
+  if (!data) fail(400, 'bad_exercise');
+
+  // Reserve both allowances before making a paid call. The conditional update
+  // is atomic even when requests arrive at the same time.
+  const now = Date.now(), day = Math.floor(now / DAY);
+  const ip = await hmac(env, 'ip:' + (req.headers.get('CF-Connecting-IP') || ''));
+  const reserve = (key, limit) => env.DB.prepare('INSERT INTO rate (k, n, until) VALUES (?, 1, ?) ' +
+    'ON CONFLICT (k) DO UPDATE SET n = n + 1 WHERE n < ? RETURNING n').bind(key, now + 2 * DAY, limit).first();
+  if (!await reserve('insight:' + ip.slice(0, 20) + ':' + day, 30) ||
+      !await reserve('insight:all:' + day, 500)) fail(429, 'too_many');
+
+  let hint;
+  try { hint = await generateInsightHint(env.OPENAI_API_KEY, data); } catch { /* the client can still offer a hint */ }
+  if (!hint) fail(503, 'insight_unavailable');
+  return json({ hint });
+}
 
 function cleanStats(s) {
   s = s && typeof s === 'object' ? s : {};

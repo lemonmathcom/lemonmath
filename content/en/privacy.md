@@ -42,6 +42,7 @@ Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private i
 - **Arena rooms:** each player's nickname, picture, score and number of questions answered, kept on Firebase (servers in Singapore), to show the room's scoreboard.
 - **Visiting any page:** totals only (page views, which pages, country, type of device) through Cloudflare Web Analytics, so we know which lessons are used and can write the next ones well.
 - **Emailing us or reporting a mistake:** what you send, so we can reply and fix the lesson.
+- **Asking for AI help in Insight:** Lemonmath sends the exercise, reference solution, grade, goal, your answer, recent results and any earlier hint to OpenAI to write a hint or feedback. Practice progress is saved on your device. You can practise and review solutions without using AI help.
 
 Lemonmath's visitor statistics **use no cookies** and do not identify anyone. The site has no advertising or tracking cookies.
 

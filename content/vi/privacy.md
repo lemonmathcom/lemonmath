@@ -42,6 +42,7 @@ Lemonmath (lemonmath.com) do cá nhân **Nguyễn Văn Chanh** thiết lập và
 - **Phòng đấu ở Đấu trường Lemon:** biệt danh, hình đại diện, điểm và số câu đã làm của từng người trong phòng, lưu trên Firebase (máy chủ tại Singapore), để hiện bảng điểm cho cả phòng.
 - **Truy cập bất kì trang nào:** chỉ số liệu tổng hợp (số lượt xem, trang được xem, quốc gia, loại thiết bị) qua Cloudflare Web Analytics, để biết bài nào được dùng nhiều mà viết tiếp cho tốt.
 - **Gửi email hay báo lỗi cho Lemonmath:** nội dung bạn gửi, để trả lời và sửa bài.
+- **Xin trợ giúp AI trong Insight:** Lemonmath gửi đề bài, lời giải mẫu, lớp, mục tiêu, câu trả lời, kết quả gần đây và gợi ý trước đó (nếu có) cho OpenAI để soạn một gợi ý hoặc nhận xét. Tiến độ luyện được lưu trên thiết bị. Bạn có thể luyện và xem lời giải mà không dùng trợ giúp AI.
 
 Thống kê truy cập của Lemonmath **không dùng cookie** và không nhận diện từng người. Website cũng không dùng cookie quảng cáo hay theo dõi.
 
