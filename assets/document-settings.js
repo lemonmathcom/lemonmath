@@ -326,21 +326,27 @@
       </g>${qr ? `<image x="173" y=".5" width="15" height="15" href="${qr}"/>` : ''}</svg>`;
     const asset = `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
     const style = document.createElement('style');
-    const page = info.language === 'vi' ? 'lm-document-vi' : 'lm-document-en';
+    const pageLabel = info.language === 'vi' ? 'Trang' : 'Page';
     // The SVG spans the margin while the right margin box renders the browser's page counter.
-    style.textContent = `@page ${page} { @bottom-left { content: ${asset}; width: 145mm; overflow: visible; text-align: left; vertical-align: middle; } }`;
+    style.textContent = `@page lm-document {
+      @bottom-left { content: ${asset}; width: 145mm; overflow: visible; text-align: left; vertical-align: middle; }
+      @bottom-right { content: "${pageLabel} " counter(page) "/" counter(pages); }
+    }`;
     foot.append(style);
   }
 
   function printFooter(target, info) {
     target.querySelector(':scope > .lm-doc-print-footer')?.remove();
-    target.classList.toggle('lm-doc-print-branded', Boolean(info));
-    if (!info) return Promise.resolve();
-    const { foot, ready } = footerElement(info);
+    target.classList.add('lm-doc-print-page');
+    const nativeMargins = 'CSSMarginRule' in window;
+    if (!info && nativeMargins) return Promise.resolve();
+    const { foot, ready } = info ? footerElement(info) : { foot: document.createElement('div'), ready: Promise.resolve() };
     foot.classList.add('lm-doc-print-footer');
     target.append(foot);
-    if (!('CSSMarginRule' in window)) {
-      foot.classList.add('lm-doc-print-fallback');
+    if (!nativeMargins) {
+      // Keep the fallback's space in the document flow even when the footer is off.
+      foot.classList.add('lm-doc-footer', 'lm-doc-print-fallback');
+      if (!info) foot.style.visibility = 'hidden';
       return ready;
     }
     return ready.then(() => nativeFooter(info, foot));

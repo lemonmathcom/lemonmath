@@ -39,12 +39,11 @@
 .lm-doc-print-footer { display: none; }
 @media print {
   .lm-doc-options, .lm-doc-footer-toggle { display: none !important; }
-  .lm-doc-print-branded { page: lm-document-vi; }
-  .lm-doc-print-branded:lang(en) { page: lm-document-en; }
+  .lm-doc-print-page { page: lm-document; }
   .lm-doc-print-fallback { display: grid; break-inside: avoid; }
   html:is(.lp-printing, .cr-printing) body, body.qb-printing { page: auto; }
 }
-@page lm-document-vi {
+@page lm-document {
   size: A4;
   margin: 10mm 11mm 21mm;
   @top-left { content: ""; }
@@ -52,15 +51,5 @@
   @top-right { content: ""; }
   @bottom-left { content: ""; }
   @bottom-center { content: ""; }
-  @bottom-right { content: "Trang " counter(page) "/" counter(pages); box-sizing: border-box; width: 43mm; padding-right: 17mm; text-align: right; vertical-align: middle; font: 8pt Arial, sans-serif; color: #555; }
-}
-@page lm-document-en {
-  size: A4;
-  margin: 10mm 11mm 21mm;
-  @top-left { content: ""; }
-  @top-center { content: ""; }
-  @top-right { content: ""; }
-  @bottom-left { content: ""; }
-  @bottom-center { content: ""; }
-  @bottom-right { content: "Page " counter(page) "/" counter(pages); box-sizing: border-box; width: 43mm; padding-right: 17mm; text-align: right; vertical-align: middle; font: 8pt Arial, sans-serif; color: #555; }
+  @bottom-right { content: ""; box-sizing: border-box; width: 43mm; padding-right: 17mm; text-align: right; vertical-align: middle; font: 8pt Arial, sans-serif; color: #555; }
 }

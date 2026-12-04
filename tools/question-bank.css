@@ -756,7 +756,6 @@
 .qb-print .qb-sheet-qr-tail img { margin-bottom: .8mm; }
 .qb-sheet-qr-tail figcaption { font-size: 9pt; line-height: 1.2; }
 
-@page qb-worksheet { size: A4; margin: 10mm 11mm 13mm; }
 @media screen {
   body.qb-printing > .qb-print { position: absolute; top: 0; left: -10000px; display: flow-root; width: 188mm; }
 }
@@ -764,7 +763,6 @@
   html:has(body.qb-printing), body.qb-printing { height: auto; margin: 0; padding: 0; overflow: visible; background: #fff; }
   body.qb-printing > :not(.qb-print) { display: none !important; }
   body.qb-printing > .qb-print { display: block; }
-  body.qb-printing > .qb-print:not(.lm-doc-print-branded) { page: qb-worksheet; }
   .qb-print-dialog, .qb-drafts-dialog, .qb-quick-dialog, .qb-suggest-dialog, .qb-selection-tray { display: none; }
   .qb-print :is(h1, h2, h3, .qb-sheet-label) { break-after: avoid; }
   .qb-print :is(.qb-sheet-head, .qb-sheet-question, .qb-sheet-answer, .qb-sheet-qr, img) { break-inside: avoid; }

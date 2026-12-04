@@ -13,7 +13,8 @@ Checks, in Vietnamese and English: the test builder shows A4 pages (one set per 
 no page overfull, no part heading alone at the foot of a page, the PDF has as many pages as the screen (and "test only"
 leaves the answers out), printing gives one sheet per page; My classes shows the test as pages straight after it is
 set, keeps them when the board refreshes, hides them on a later visit until asked, and works on a phone.
-Needs Python Playwright, Chrome (CHROME=/path/to/chrome) and pdfinfo (poppler-utils).
+The Triệu Sơn 4 paper is also printed with and without its footer and compared page by page.
+Needs Python Playwright, Chrome (CHROME=/path/to/chrome), pdfinfo and pdftoppm (poppler-utils).
 """
 import json, os, re, subprocess, sys, tempfile, time, urllib.request
 import xml.etree.ElementTree as ET
@@ -47,6 +48,35 @@ def api(method, path, body=None, tok=None):
     if tok: h['Authorization'] = 'Bearer ' + tok
     req = urllib.request.Request(API + path, method=method, data=json.dumps(body).encode() if body is not None else None, headers=h)
     with urllib.request.urlopen(req, timeout=5) as r: return json.loads(r.read())
+
+def print_footer_layout(br):
+    page = br.new_page()
+    page.goto(SITE + '/vi/tai-lieu/de-hsg-toan-10-trieu-son-4/')
+    toggle = page.locator('.print-lesson + .lm-doc-footer-toggle input')
+    checked = os.path.join(SHOTS, 'trieu-son-4-co-chan-trang.pdf')
+    unchecked = os.path.join(SHOTS, 'trieu-son-4-bo-chan-trang.pdf')
+    for enabled, path in ((True, checked), (False, unchecked)):
+        toggle.set_checked(enabled)
+        page.evaluate('() => new Promise(resolve => { window.print = resolve; window.lmPrint(); })')
+        page.pdf(path=path, prefer_css_page_size=True)
+    page.close()
+
+    count = npages(checked)
+    if count != npages(unchecked) or count < 2:
+        check(False, 'source paper: both copies use the same number of pages')
+        return
+
+    def pixels(pdf, number, top, height):
+        # At 72 dpi the 21 mm footer margin begins below pixel row 782 of an A4 sheet.
+        return subprocess.run(['pdftoppm', '-f', str(number), '-l', str(number), '-singlefile',
+                               '-r', '72', '-y', str(top), '-H', str(height), pdf],
+                              capture_output=True, check=True).stdout
+
+    for number in range(1, count + 1):
+        check(pixels(checked, number, 0, 782) == pixels(unchecked, number, 0, 782),
+              f'source paper: page {number} body is identical')
+        check(pixels(checked, number, 782, 60) != pixels(unchecked, number, 782, 60),
+              f'source paper: page {number} footer changes')
 
 def builder(br, lang):
     page = br.new_context(viewport={'width': 1280, 'height': 900}, accept_downloads=True).new_page(); errs = []
@@ -137,6 +167,7 @@ def classroom(br, lang):
 
 with sync_playwright() as p:
     br = p.chromium.launch(executable_path=CHROME)
+    print_footer_layout(br)
     for lang in ('vi', 'en'):
         print(lang); builder(br, lang); classroom(br, lang)
     br.close()
