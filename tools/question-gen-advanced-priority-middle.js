@@ -7,7 +7,7 @@ module.exports = function ({ int, pick, f, numeric }) {
     const part = int(r, 2, 13), divisor = int(r, 6, 29);
     const answer = (2 * part + 1) * divisor;
     return numeric('Khôi phục hai số từ tỉ số và ước chung lớn nhất',
-      `Hai số nguyên dương $A<B$ có tỉ số $A:B=${part}:${part + 1}$. Ước chung lớn nhất của $A$ và $B-A$ bằng $${divisor}$. Tính $A+B$.`,
+      `Hai số nguyên dương $A$ và $B$ có tỉ số $A:B=${part}:${part + 1}$. Ước chung lớn nhất của $A$ và $B-A$ bằng $${divisor}$. Tính $A+B$.`,
       answer,
       `Hai số $${part}$ và $${part + 1}$ nguyên tố cùng nhau, nên viết được $A=${part}k$, $B=${part + 1}k$ với $k$ nguyên dương. Khi đó $B-A=k$ và $A$ là bội của $k$. Vậy ước chung lớn nhất là $k=${divisor}$, suy ra $A+B=${answer}$.`,
       [part * divisor, (part + 1) * divisor, 2 * part * divisor]);
