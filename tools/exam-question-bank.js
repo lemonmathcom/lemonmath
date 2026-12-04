@@ -5,13 +5,14 @@ const katex = require('katex');
 const { esc, render } = require('./render.js');
 const { exams: originalExams } = require('../data/question-bank-exams.json');
 const vietnamExams = require('../data/question-bank-vietnam.json');
+const { mockPages, mockTitle, hasMock } = require('./vietnam-mock-exams.js');
 
 const WORDS = {
   en: {
     title: 'Exam question bank', examPrep: 'Exam preparation', question: 'Question',
     solution: 'Answer and solution', answer: 'Answer', topics: 'Topics', sources: 'Reference material',
     bankSource: 'Original question in the Lemonmath bank', type: {
-      mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written response', match: 'Matching'
+      mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written response', match: 'Matching', multi: 'Select all that apply'
     },
     count: (n) => n.toLocaleString('en') + (n === 1 ? ' question' : ' questions')
   },
@@ -19,7 +20,7 @@ const WORDS = {
     title: 'Ngân hàng câu hỏi ôn thi', examPrep: 'Ôn thi', question: 'Câu',
     solution: 'Đáp án và lời giải', answer: 'Đáp án', topics: 'Chủ đề', sources: 'Tài liệu tham khảo',
     bankSource: 'Xem câu gốc trong ngân hàng Lemonmath', type: {
-      mc: 'Trắc nghiệm', tf: 'Đúng hoặc sai', sa: 'Trả lời ngắn', tl: 'Tự luận', match: 'Ghép hợp'
+      mc: 'Trắc nghiệm', tf: 'Đúng hoặc sai', sa: 'Trả lời ngắn', tl: 'Tự luận', match: 'Ghép hợp', multi: 'Chọn nhiều đáp án'
     },
     count: (n) => n.toLocaleString('vi') + ' câu'
   }
@@ -29,6 +30,15 @@ const questionCount = (exam) => Object.values(exam.topics).reduce((sum, topic) =
 const types = 'ABCDE';
 
 const originalById = new Map(originalExams.map((exam) => [exam.id, exam]));
+const practiceById = new Map(vietnamExams.map((exam) => [exam.id, exam]));
+function bankQuestion(sourceId, topicId, number) {
+  const pool = topicId === 'cau-hoi-moi' ? practiceById.get(sourceId)?.questions :
+    originalById.get(sourceId)?.topics[topicId]?.questions;
+  const question = pool?.find((item) => item.no === number);
+  if (!question) throw new Error('Missing exam bank question ' + [sourceId, topicId, number].join('/'));
+  return { ...question, source: sourceId + '/' + topicId + '/#cau-' + number };
+}
+
 const vietnamById = new Map(vietnamExams.map((exam) => {
   const original = originalById.get(exam.id);
   const selected = exam.selected.map(([sourceId, topicId, number], index) => {
@@ -65,6 +75,13 @@ function markdown(value, lang, key) {
   }
 }
 
+function questionOptions(item, type, renderPart) {
+  return item.options.map((value, index) => {
+    const label = type === 'tf' ? types[index].toLowerCase() + ')' : types[index] + '.';
+    return '<div><b>' + label + '</b> ' + renderPart(value, 'option ' + label).replace(/^<p>|<\/p>\s*$/g, '') + '</div>';
+  }).join('');
+}
+
 function examBankPages(lang, root, examRoot) {
   const labels = WORDS[lang];
   const link = (href, title) => '<a href="' + esc(href) + '">' + esc(title) + '</a>';
@@ -75,20 +92,22 @@ function examBankPages(lang, root, examRoot) {
     suffix: '', title: labels.title,
     description: labels.count(uniqueQuestionCount),
     body: crumb(link(examRoot, labels.examPrep)) + '<header class="gradehead"><div><h1>' + esc(labels.title) + '</h1><p class="lead">' +
-      esc(labels.count(uniqueQuestionCount)) + '</p></div></header><div class="prose">' +
+      esc(labels.count(uniqueQuestionCount)) + '</p></div></header><div class="prose"><p>' +
+      link(root + 'de-thi-thu/', mockTitle(lang)) + '</p>' +
       linkList(exams.map((exam) => link(root + exam.id + '/', exam.title[lang]) + ' · ' + esc(labels.count(questionCount(exam))))) + '</div>'
   });
 
   for (const exam of exams) {
     const examUrl = root + exam.id + '/';
     const topics = Object.entries(exam.topics);
+    const mockLink = hasMock(exam.id) ? '<p>' + link(examUrl + 'de-thi-thu/', mockTitle(lang)) + '</p>' : '';
     const sources = exam.sources?.length
       ? '<h2>' + esc(labels.sources) + '</h2>' + linkList(exam.sources.map((source) => link(source.url, source.title[lang])))
       : '';
     pages.push({
       suffix: exam.id, title: exam.title[lang], description: labels.count(questionCount(exam)),
       body: crumb(link(root, labels.title)) + '<header class="gradehead"><div><h1>' + esc(exam.title[lang]) +
-        '</h1><p class="lead">' + esc(labels.count(questionCount(exam))) + '</p></div></header><div class="prose"><h2>' +
+        '</h1><p class="lead">' + esc(labels.count(questionCount(exam))) + '</p></div></header><div class="prose">' + mockLink + '<h2>' +
         esc(labels.topics) + '</h2>' + linkList(topics.map(([id, topic]) =>
           link(examUrl + id + '/', topic.title[lang]) + ' · ' + esc(labels.count(topic.questions.length)))) + sources + '</div>'
     });
@@ -97,10 +116,7 @@ function examBankPages(lang, root, examRoot) {
       const questions = topic.questions.map((question) => {
         const item = question[lang];
         const renderPart = (value, field) => markdown(value, lang, key + '/' + question.no + '/' + field);
-        const options = item.options.map((value, index) => {
-          const label = question.type === 'tf' ? types[index].toLowerCase() + ')' : types[index] + '.';
-          return '<div><b>' + label + '</b> ' + renderPart(value, 'option ' + label).replace(/^<p>|<\/p>\s*$/g, '') + '</div>';
-        }).join('');
+        const options = questionOptions(item, question.type, renderPart);
         const sourceLink = question.source ? '<p>' + link(root + question.source, labels.bankSource) + '</p>' : '';
         return '<section class="box box-exercise" id="cau-' + question.no + '"><h2 class="box-title"><span class="box-kind">' +
           esc(labels.question + ' ' + question.no) + '</span> ' + esc(labels.type[question.type]) + '</h2><div class="box-body">' +
@@ -117,7 +133,7 @@ function examBankPages(lang, root, examRoot) {
       });
     }
   }
-  return pages;
+  return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown, questionOptions }));
 }
 
 module.exports = { examBankPages, examBankTitle: (lang) => WORDS[lang].title };

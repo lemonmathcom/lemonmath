@@ -32,6 +32,8 @@ Sau một buổi luyện, chọn một câu sai và viết ra bước đầu ti�
 
 Mở [câu hỏi chọn lọc từ ngân hàng](/vi/on-thi/ngan-hang/h-sca/chon-loc/) hoặc [câu hỏi mới theo dạng đề](/vi/on-thi/ngan-hang/h-sca/cau-hoi-moi/).
 
+[Làm đề thi thử Toán](/vi/on-thi/ngan-hang/h-sca/de-thi-thu/). Bảng đáp án và lời giải nằm cuối đề.
+
 Các câu dưới đây do Lemonmath biên soạn để luyện từng kỹ năng. Bạn hãy tự làm, dùng gợi ý khi bí rồi mở lời giải để đối chiếu.
 
 :::exercise Câu đơn về giá trị nhỏ nhất

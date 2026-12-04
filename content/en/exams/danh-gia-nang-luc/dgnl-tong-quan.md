@@ -27,6 +27,10 @@ If your preferred university accepts several assessment results, start with the 
 | [SP2E](lesson:sp2e-huong-dan) | Hanoi Pedagogical University 2 | Maths: 90 minutes, objective questions on computer. | 2026 notice |
 | [Ministry of Public Security](lesson:bai-thi-bo-cong-an-huong-dan) | Ministry of Public Security | Compulsory objective maths. Whole test: 180 minutes, written exam. | 2026 notice |
 
+## Maths mock exams
+
+[Choose a maths mock exam](/exams/question-bank/de-thi-thu/). Each paper has an answer key and a worked solution for every question.
+
 ## Practice collections by assessment
 
 - [HSA · VNU Hanoi](/exams/question-bank/hsa/)

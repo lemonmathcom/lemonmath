@@ -1,0 +1,2360 @@
+[
+  {
+    "id": "hsa",
+    "name": "HSA",
+    "minutes": 75,
+    "format": {
+      "vi": "Phần Toán học và xử lý số liệu theo dạng thức HSA áp dụng từ 2026. Làm 35 câu chọn một đáp án và 15 câu điền số nguyên hoặc phân số tối giản. Mỗi câu đúng tính 1 điểm.",
+      "en": "The mathematics and data analysis section follows the HSA format in use from 2026. Answer 35 single-choice and 15 fill-in questions. For fill-in questions, give an integer or a fraction in lowest terms. Each correct answer earns one point."
+    },
+    "sources": [
+      {
+        "url": "https://idt.vnu.edu.vn/api/media/file/Signed.Signed.F.%20Huong%20dan%20thi%20sinh%20thi%20HSA%20%28VThao%29.pdf",
+        "title": {
+          "vi": "Hướng dẫn HSA của ĐHQG Hà Nội",
+          "en": "VNU Hanoi HSA candidate guide"
+        }
+      },
+      {
+        "url": "https://www.hsa.edu.vn/huong-dan/dang-thuc-bai-thi",
+        "title": {
+          "vi": "Đề cương HSA áp dụng từ năm 2026",
+          "en": "HSA specification from 2026"
+        }
+      },
+      {
+        "url": "https://www.hsa.edu.vn/dien-dan/hoi-dap",
+        "title": {
+          "vi": "Đề tham khảo bản giấy và trực tuyến",
+          "en": "Paper and online HSA samples"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "vi": "Chọn một phương án",
+          "en": "Choose one option"
+        },
+        "type": "mc",
+        "count": 35,
+        "groups": [
+          {
+            "items": [
+              "hsa/hsa-so-dai-so/3",
+              "hsa/hsa-so-dai-so/5",
+              "hsa/hsa-so-dai-so/8",
+              "hsa/hsa-so-dai-so/11",
+              "hsa/hsa-so-dai-so/13",
+              "hsa/hsa-ham-so-dao-ham/2",
+              "hsa/hsa-ham-so-dao-ham/5",
+              "hsa/hsa-ham-so-dao-ham/7",
+              "hsa/hsa-ham-so-dao-ham/10",
+              "hsa/hsa-ham-so-dao-ham/12",
+              "hsa/hsa-ham-so-dao-ham/14",
+              "hsa/hsa-mu-logarit-day-so/2",
+              "hsa/hsa-mu-logarit-day-so/5",
+              "hsa/hsa-mu-logarit-day-so/8",
+              "hsa/hsa-mu-logarit-day-so/11",
+              "hsa/hsa-mu-logarit-day-so/13",
+              "hsa/hsa-hinh-phang-toa-do/3",
+              "hsa/hsa-hinh-phang-toa-do/6",
+              "hsa/hsa-hinh-phang-toa-do/9",
+              "hsa/hsa-hinh-phang-toa-do/13",
+              "hsa/hsa-hinh-khong-gian/2",
+              "hsa/hsa-hinh-khong-gian/6",
+              "hsa/hsa-hinh-khong-gian/10",
+              "hsa/hsa-hinh-khong-gian/12",
+              "hsa/hsa-hinh-khong-gian/14",
+              "hsa/hsa-to-hop-xac-suat/4",
+              "hsa/hsa-to-hop-xac-suat/8",
+              "hsa/hsa-to-hop-xac-suat/10",
+              "hsa/hsa-to-hop-xac-suat/12",
+              "hsa/hsa-to-hop-xac-suat/14",
+              "hsa/hsa-xu-li-so-lieu/4",
+              "hsa/hsa-xu-li-so-lieu/7",
+              "hsa/hsa-xu-li-so-lieu/9",
+              "hsa/hsa-xu-li-so-lieu/12",
+              "hsa/hsa-xu-li-so-lieu/14"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Trả lời ngắn",
+          "en": "Short answer"
+        },
+        "type": "sa",
+        "count": 15,
+        "groups": [
+          {
+            "items": [
+              "hsa/hsa-so-dai-so/16",
+              "hsa/hsa-so-dai-so/19",
+              "hsa/hsa-ham-so-dao-ham/16",
+              "hsa/hsa-ham-so-dao-ham/17",
+              "hsa/hsa-mu-logarit-day-so/18",
+              "hsa/hsa-hinh-phang-toa-do/15",
+              "hsa/hsa-hinh-phang-toa-do/18",
+              "hsa/hsa-hinh-khong-gian/19",
+              "hsa/hsa-to-hop-xac-suat/17",
+              "hsa/hsa-to-hop-xac-suat/18",
+              "hsa/hsa-xu-li-so-lieu/19",
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Một bể ban đầu có $8$ lít nước tinh khiết. Sau $t$ phút, thể tích dung dịch trong bể là $V(t)=8+3t$ lít. Nồng độ muối (gam/lít) được mô tả bởi $C(t)=25[1-(8/V(t))^{5/3}]$. Hỏi sau $39$ phút có bao nhiêu gam muối trong bể?",
+          "options": [],
+          "answer": "3093",
+          "solution": "Ta có $V(39)=8+3\\cdot39=125$. Vì $8/125=(2/5)^3$, lượng muối trong bể bằng $V(39)C(39)=125\\cdot25[1-(2/5)^5]=3125-32=3093$ gam."
+        },
+        "en": {
+          "prompt": "A tank initially contains $8$ litres of pure water. After $t$ minutes the tank contains $V(t)=8+3t$ litres of solution. The salt concentration in grams per litre is modelled by $C(t)=25[1-(8/V(t))^{5/3}]$. How many grams of salt are in the tank after $39$ minutes?",
+          "options": [],
+          "answer": "3093",
+          "solution": "We have $V(39)=8+3\\cdot39=125$. Since $8/125=(2/5)^3$, the quantity of salt is $V(39)C(39)=125\\cdot25[1-(2/5)^5]=3125-32=3093$ grams."
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Thời gian hoàn thành một bài kiểm tra trực tuyến (đơn vị: phút) của $40$ học sinh được thống kê trong bảng ghép nhóm dưới đây:\n\n| Thời gian (phút) | $[15; 20)$ | $[20; 25)$ | $[25; 30)$ | $[30; 35)$ | $[35; 40)$ |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| **Số học sinh** | $4$ | $10$ | $14$ | $8$ | $4$ |\n\nTính khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$ của mẫu số liệu ghép nhóm trên (viết kết quả dưới dạng phân số tối giản $a/b$).",
+          "options": [],
+          "answer": "33/4",
+          "solution": "Cỡ mẫu là $n = 4 + 10 + 14 + 8 + 4 = 40$.\nBảng tần số tích lũy:\n- Nhóm $[15; 20)$: $cf_1 = 4$\n- Nhóm $[20; 25)$: $cf_2 = 14$\n- Nhóm $[25; 30)$: $cf_3 = 28$\n- Nhóm $[30; 35)$: $cf_4 = 36$\n- Nhóm $[35; 40)$: $cf_5 = 40$\n\n1. Tìm tứ phân vị thứ nhất $Q_1$:\nTa có $\\frac{n}{4} = \\frac{40}{4} = 10$. Vì $4 < 10 \\le 14$, nhóm chứa $Q_1$ là $[20; 25)$ với đầu mút trái $a_2 = 20$, độ dài $h = 5$, tần số $n_2 = 10$ và tần số tích lũy nhóm trước $cf_1 = 4$:\n\n$$\nQ_1 = 20 + \\frac{10 - 4}{10} \\cdot 5 = 20 + 3 = 23\n$$\n\n2. Tìm tứ phân vị thứ ba $Q_3$:\nTa có $\\frac{3n}{4} = \\frac{120}{4} = 30$. Vì $28 < 30 \\le 36$, nhóm chứa $Q_3$ là $[30; 35)$ với đầu mút trái $a_4 = 30$, độ dài $h = 5$, tần số $n_4 = 8$ và tần số tích lũy nhóm trước $cf_3 = 28$:\n\n$$\nQ_3 = 30 + \\frac{30 - 28}{8} \\cdot 5 = 30 + \\frac{5}{4} = \\frac{125}{4}\n$$\n\n3. Khoảng tứ phân vị:\n\n$$\n\\Delta_Q = Q_3 - Q_1 = \\frac{125}{4} - 23 = \\frac{33}{4}.\n$$"
+        },
+        "en": {
+          "prompt": "The completion time (in minutes) of an online test for $40$ students is summarized in the grouped frequency table below:\n\n| Time (minutes) | $[15; 20)$ | $[20; 25)$ | $[25; 30)$ | $[30; 35)$ | $[35; 40)$ |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| **Number of students** | $4$ | $10$ | $14$ | $8$ | $4$ |\n\nCalculate the interquartile range $\\Delta_Q = Q_3 - Q_1$ of the grouped data above (write your answer as an irreducible fraction $a/b$).",
+          "options": [],
+          "answer": "33/4",
+          "solution": "The total sample size is $n = 4 + 10 + 14 + 8 + 4 = 40$.\nCumulative frequencies:\n- Class $[15; 20)$: $cf_1 = 4$\n- Class $[20; 25)$: $cf_2 = 14$\n- Class $[25; 30)$: $cf_3 = 28$\n- Class $[30; 35)$: $cf_4 = 36$\n- Class $[35; 40)$: $cf_5 = 40$\n\n1. First quartile $Q_1$:\nWe have $\\frac{n}{4} = \\frac{40}{4} = 10$. Since $4 < 10 \\le 14$, $Q_1$ lies in the class $[20; 25)$ with lower bound $a_2 = 20$, class width $h = 5$, frequency $n_2 = 10$, and preceding cumulative frequency $cf_1 = 4$:\n\n$$\nQ_1 = 20 + \\frac{10 - 4}{10} \\cdot 5 = 20 + 3 = 23\n$$\n\n2. Third quartile $Q_3$:\nWe have $\\frac{3n}{4} = \\frac{120}{4} = 30$. Since $28 < 30 \\le 36$, $Q_3$ lies in the class $[30; 35)$ with lower bound $a_4 = 30$, class width $h = 5$, frequency $n_4 = 8$, and preceding cumulative frequency $cf_3 = 28$:\n\n$$\nQ_3 = 30 + \\frac{30 - 28}{8} \\cdot 5 = 30 + \\frac{5}{4} = \\frac{125}{4}\n$$\n\n3. Interquartile range:\n\n$$\n\\Delta_Q = Q_3 - Q_1 = \\frac{125}{4} - 23 = \\frac{33}{4}.\n$$"
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Trong không gian $Oxyz$, cho hình chóp $S.ABC$ có tọa độ các đỉnh $A(1; 0; 2)$, $B(3; 2; 2)$, $C(1; 4; 3)$ và $S(1; 0; 8)$. Gọi $M$ là điểm thuộc cạnh $SB$ thỏa mãn $SM = 2MB$ và $N$ là trung điểm của cạnh $SC$. Tính thể tích khối đa diện $ABCNM$ (viết kết quả dưới dạng phân số tối giản $a/b$).",
+          "options": [],
+          "answer": "16/3",
+          "solution": "Ta có các vectơ:\n\n$$\n\\overrightarrow{AB} = (2; 2; 0), \\quad \\overrightarrow{AC} = (0; 4; 1), \\quad \\overrightarrow{AS} = (0; 0; 6)\n$$\n\nTính tích có hướng $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$:\n\n$$\n\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(\\begin{vmatrix} 2 & 0 \\\\ 4 & 1 \\end{vmatrix}; \\begin{vmatrix} 0 & 2 \\\\ 1 & 0 \\end{vmatrix}; \\begin{vmatrix} 2 & 2 \\\\ 0 & 4 \\end{vmatrix}\\right) = (2; -2; 8)\n$$\n\nThể tích khối chóp $S.ABC$ là:\n\n$$\nV_{S.ABC} = \\frac{1}{6}\\left|\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] \\cdot \\overrightarrow{AS}\\right| = \\frac{1}{6}|2 \\cdot 0 + (-2) \\cdot 0 + 8 \\cdot 6| = \\frac{48}{6} = 8\n$$\n\nTheo giả thiết, $SM = 2MB \\Rightarrow \\frac{SM}{SB} = \\frac{2}{3}$ và $N$ là trung điểm $SC \\Rightarrow \\frac{SN}{SC} = \\frac{1}{2}$.\nÁp dụng công thức tỉ số thể tích cho khối chóp $S.AMN$ và $S.ABC$:\n\n$$\n\\frac{V_{S.AMN}}{V_{S.ABC}} = \\frac{SA}{SA} \\cdot \\frac{SM}{SB} \\cdot \\frac{SN}{SC} = 1 \\cdot \\frac{2}{3} \\cdot \\frac{1}{2} = \\frac{1}{3} \\Rightarrow V_{S.AMN} = \\frac{8}{3}\n$$\n\nVậy thể tích khối đa diện $ABCNM$ là:\n\n$$\nV_{ABCNM} = V_{S.ABC} - V_{S.AMN} = 8 - \\frac{8}{3} = \\frac{16}{3}.\n$$"
+        },
+        "en": {
+          "prompt": "In the space $Oxyz$, consider the pyramid $S.ABC$ with vertices $A(1; 0; 2)$, $B(3; 2; 2)$, $C(1; 4; 3)$, and $S(1; 0; 8)$. Let $M$ be the point on edge $SB$ such that $SM = 2MB$, and let $N$ be the midpoint of edge $SC$. Compute the volume of the polyhedron $ABCNM$ (write your answer as an irreducible fraction $a/b$).",
+          "options": [],
+          "answer": "16/3",
+          "solution": "We compute the edge vectors from $A$:\n\n$$\n\\overrightarrow{AB} = (2; 2; 0), \\quad \\overrightarrow{AC} = (0; 4; 1), \\quad \\overrightarrow{AS} = (0; 0; 6)\n$$\n\nThe cross product $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$ is:\n\n$$\n\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(\\begin{vmatrix} 2 & 0 \\\\ 4 & 1 \\end{vmatrix}; \\begin{vmatrix} 0 & 2 \\\\ 1 & 0 \\end{vmatrix}; \\begin{vmatrix} 2 & 2 \\\\ 0 & 4 \\end{vmatrix}\\right) = (2; -2; 8)\n$$\n\nThe volume of the tetrahedron $S.ABC$ is:\n\n$$\nV_{S.ABC} = \\frac{1}{6}\\left|\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] \\cdot \\overrightarrow{AS}\\right| = \\frac{1}{6}|2(0) + (-2)(0) + 8(6)| = \\frac{48}{6} = 8\n$$\n\nSince $SM = 2MB$, we have $\\frac{SM}{SB} = \\frac{2}{3}$, and since $N$ is the midpoint of $SC$, $\\frac{SN}{SC} = \\frac{1}{2}$.\nBy the volume ratio formula for tetrahedra sharing vertex $S$:\n\n$$\n\\frac{V_{S.AMN}}{V_{S.ABC}} = \\frac{SA}{SA} \\cdot \\frac{SM}{SB} \\cdot \\frac{SN}{SC} = 1 \\cdot \\frac{2}{3} \\cdot \\frac{1}{2} = \\frac{1}{3} \\Rightarrow V_{S.AMN} = \\frac{8}{3}\n$$\n\nTherefore, the volume of the polyhedron $ABCNM$ is:\n\n$$\nV_{ABCNM} = V_{S.ABC} - V_{S.AMN} = 8 - \\frac{8}{3} = \\frac{16}{3}.\n$$"
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Cho hàm số $y = x^3 - 3x^2 + 2$ có đồ thị $(C)$ và đường thẳng $d$ đi qua hai điểm cực trị của đồ thị $(C)$. Tính diện tích hình phẳng giới hạn bởi đồ thị $(C)$ và đường thẳng $d$ (viết kết quả dưới dạng phân số tối giản $a/b$).",
+          "options": [],
+          "answer": "1/2",
+          "solution": "Ta có đạo hàm $y' = 3x^2 - 6x$.\nGiải phương trình $y' = 0 \\Leftrightarrow 3x(x - 2) = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$.\n- Với $x = 0 \\Rightarrow y = 2$, ta được điểm cực đại $A(0; 2)$.\n- Với $x = 2 \\Rightarrow y = -2$, ta được điểm cực tiểu $B(2; -2)$.\n\nPhương trình đường thẳng $d$ đi qua $A(0; 2)$ và $B(2; -2)$ là:\n\n$$\n\\frac{x - 0}{2 - 0} = \\frac{y - 2}{-2 - 2} \\Leftrightarrow y = -2x + 2\n$$\n\nPhương trình hoành độ giao điểm của $(C)$ và $d$:\n\n$$\nx^3 - 3x^2 + 2 = -2x + 2 \\Leftrightarrow x^3 - 3x^2 + 2x = 0 \\Leftrightarrow x(x - 1)(x - 2) = 0 \\Leftrightarrow x \\in \\{0; 1; 2\\}\n$$\n\nDiện tích hình phẳng giới hạn bởi $(C)$ và $d$ là:\n\n$$\nS = \\int_{0}^{2} |x^3 - 3x^2 + 2x|\\,dx = \\int_{0}^{1} (x^3 - 3x^2 + 2x)\\,dx + \\int_{1}^{2} (-x^3 + 3x^2 - 2x)\\,dx\n$$\n\nTính từng tích phân:\n\n$$\n\\int_{0}^{1} (x^3 - 3x^2 + 2x)\\,dx = \\left.\\left(\\frac{x^4}{4} - x^3 + x^2\\right)\\right|_{0}^{1} = \\frac{1}{4} - 1 + 1 = \\frac{1}{4}\n$$\n\n$$\n\\int_{1}^{2} (-x^3 + 3x^2 - 2x)\\,dx = \\left.\\left(-\\frac{x^4}{4} + x^3 - x^2\\right)\\right|_{1}^{2} = (-4 + 8 - 4) - \\left(-\\frac{1}{4} + 1 - 1\\right) = \\frac{1}{4}\n$$\n\nVậy diện tích cần tìm là $S = \\frac{1}{4} + \\frac{1}{4} = \\frac{1}{2}$."
+        },
+        "en": {
+          "prompt": "Let $(C)$ be the graph of the function $y = x^3 - 3x^2 + 2$, and let $d$ be the straight line passing through the two local extrema of $(C)$. Compute the area of the plane region bounded by $(C)$ and $d$ (write your answer as an irreducible fraction $a/b$).",
+          "options": [],
+          "answer": "1/2",
+          "solution": "Differentiating the function gives $y' = 3x^2 - 6x$.\nSetting $y' = 0 \\Leftrightarrow 3x(x - 2) = 0 \\Leftrightarrow x = 0$ or $x = 2$.\n- For $x = 0 \\Rightarrow y = 2$, giving the local maximum $A(0; 2)$.\n- For $x = 2 \\Rightarrow y = -2$, giving the local minimum $B(2; -2)$.\n\nThe line $d$ passing through $A(0; 2)$ and $B(2; -2)$ has the equation:\n\n$$\n\\frac{x - 0}{2 - 0} = \\frac{y - 2}{-2 - 2} \\Leftrightarrow y = -2x + 2\n$$\n\nFinding the $x$-coordinates of the intersection points of $(C)$ and $d$:\n\n$$\nx^3 - 3x^2 + 2 = -2x + 2 \\Leftrightarrow x^3 - 3x^2 + 2x = 0 \\Leftrightarrow x(x - 1)(x - 2) = 0 \\Leftrightarrow x \\in \\{0, 1, 2\\}\n$$\n\nThe area of the region bounded by $(C)$ and $d$ is:\n\n$$\nS = \\int_{0}^{2} |x^3 - 3x^2 + 2x|\\,dx = \\int_{0}^{1} (x^3 - 3x^2 + 2x)\\,dx + \\int_{1}^{2} (-x^3 + 3x^2 - 2x)\\,dx\n$$\n\nEvaluating each integral:\n\n$$\n\\int_{0}^{1} (x^3 - 3x^2 + 2x)\\,dx = \\left.\\left(\\frac{x^4}{4} - x^3 + x^2\\right)\\right|_{0}^{1} = \\frac{1}{4} - 1 + 1 = \\frac{1}{4}\n$$\n\n$$\n\\int_{1}^{2} (-x^3 + 3x^2 - 2x)\\,dx = \\left.\\left(-\\frac{x^4}{4} + x^3 - x^2\\right)\\right|_{1}^{2} = (-4 + 8 - 4) - \\left(-\\frac{1}{4} + 1 - 1\\right) = \\frac{1}{4}\n$$\n\nHence, the required area is $S = \\frac{1}{4} + \\frac{1}{4} = \\frac{1}{2}$."
+        }
+      }
+    ]
+  },
+  {
+    "id": "vact",
+    "name": "V-ACT",
+    "minutes": null,
+    "firstNumber": 61,
+    "format": {
+      "vi": "Mô phỏng 30 câu phần Toán, đánh số 61–90 theo đề mẫu 2026. Chọn đúng một trong bốn phương án. Đề có 12 câu độc lập và 7 cụm chung dữ kiện. Kỳ thi quy định 150 phút cho toàn bài V-ACT.",
+      "en": "This paper follows the 2026 sample for the 30-question mathematics section, numbered 61–90. Choose one of four options per question. It has 12 stand-alone questions and seven clusters. The official time limit is 150 minutes for the full V-ACT."
+    },
+    "sources": [
+      {
+        "url": "https://cetqa.vnuhcm.edu.vn/Files/Tai%20Nguyen/DGNL/Van%20ban%20-%20Quy%20dinh/Quyet%20dinh%20phe%20duyet%20De%20an%20to%20chuc%20Ky%20thi%20DGNL%20DHQGHCM%20nam%202026.pdf",
+        "title": {
+          "vi": "Đề án V-ACT 2026 và đề mẫu của ĐHQG TP.HCM",
+          "en": "VNU-HCM’s 2026 V-ACT specification and sample paper"
+        }
+      },
+      {
+        "url": "https://cetqa.vnuhcm.edu.vn/bao-dam-chat-luong/de-thi-minh-hoa-danh-gia-nang-luc-dhqghcm-p-319.html",
+        "title": {
+          "vi": "Đề thi minh họa từ ĐHQG TP.HCM",
+          "en": "Official V-ACT sample from VNU-HCM"
+        }
+      },
+      {
+        "url": "https://cetqa.vnuhcm.edu.vn/tin-tuc/ky-thi-danh-gia-nang-luc-dhqghcm-nam-2027-tiep-tuc-to-chuc-02-dot-truoc-ky-thi-tot-nghiep-thpt-p-407.html",
+        "title": {
+          "vi": "Thông tin về cấu trúc năm 2027",
+          "en": "V-ACT 2027 format announcement"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "vi": "Chọn một phương án",
+          "en": "Choose one option"
+        },
+        "type": "mc",
+        "count": 12,
+        "groups": [
+          {
+            "items": [
+              "vact/vact-dai-so-phuong-trinh/4",
+              "vact/vact-dai-so-phuong-trinh/13",
+              "vact/vact-ham-so-giai-tich/10",
+              "vact/vact-ham-so-giai-tich/16",
+              "vact/vact-mu-logarit-day-so/11",
+              "vact/vact-hinh-hoc/5",
+              "vact/vact-hinh-hoc/15",
+              "vact/vact-xac-suat-thong-ke/17",
+              "vact/vact-toan-thuc-te/16",
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Câu hỏi theo dữ kiện chung",
+          "en": "Questions with shared information"
+        },
+        "type": "mc",
+        "count": 18,
+        "groups": [
+          {
+            "passage": {
+              "vi": "Một khán phòng hội nghị có tất cả $15$ hàng ghế được xếp theo hình bậc thang. Hàng đầu tiên có $18$ ghế, và kể từ hàng thứ hai trở đi, mỗi hàng ghế sau có nhiều hơn hàng ghế ngay trước nó đúng $4$ ghế.",
+              "en": "A conference auditorium has $15$ rows of seats arranged in tiers. The first row contains $18$ seats, and starting from the second row, each subsequent row has $4$ more seats than the row immediately preceding it."
+            },
+            "items": [
+              4,
+              5
+            ]
+          },
+          {
+            "passage": {
+              "vi": "Một xưởng thủ công mỹ nghệ dự định sản xuất hai loại sản phẩm $A$ và $B$ trong một tuần. Để làm ra một sản phẩm loại $A$ cần $2$ giờ công và $3\\text{ kg}$ nguyên liệu, thu được lợi nhuận $400$ nghìn đồng. Để làm ra một sản phẩm loại $B$ cần $4$ giờ công và $2\\text{ kg}$ nguyên liệu, thu được lợi nhuận $500$ nghìn đồng. Trong tuần đó, xưởng có tối đa $32$ giờ công và $24\\text{ kg}$ nguyên liệu. Gọi $x, y$ ($x \\ge 0, y \\ge 0$) lần lượt là số sản phẩm loại $A$ và loại $B$ mà xưởng sản xuất trong tuần.",
+              "en": "A handicraft workshop plans to produce two types of products, $A$ and $B$, during a week. Each unit of product $A$ requires $2$ labor hours and $3\\text{ kg}$ of raw material, yielding a profit of $400$ thousand VND. Each unit of product $B$ requires $4$ labor hours and $2\\text{ kg}$ of raw material, yielding a profit of $500$ thousand VND. For the week, the workshop has at most $32$ labor hours and $24\\text{ kg}$ of raw material available. Let $x, y$ ($x \\ge 0, y \\ge 0$) be the numbers of units of products $A$ and $B$ produced in the week, respectively."
+            },
+            "items": [
+              6,
+              7
+            ]
+          },
+          {
+            "passage": {
+              "vi": "Thời gian tự học buổi tối mỗi ngày (đơn vị: phút) của $40$ học sinh lớp $12A$ được giáo viên chủ nhiệm khảo sát và tổng hợp trong bảng ghép nhóm sau:\n\n| Thời gian tự học (phút) | $[30; 45)$ | $[45; 60)$ | $[60; 75)$ | $[75; 90)$ |\n| :--- | :---: | :---: | :---: | :---: |\n| **Số học sinh** | $6$ | $12$ | $14$ | $8$ |",
+              "en": "The daily evening self-study time (in minutes) of $40$ students in class $12A$ was surveyed and summarized in the grouped frequency table below:\n\n| Self-study time (minutes) | $[30; 45)$ | $[45; 60)$ | $[60; 75)$ | $[75; 90)$ |\n| :--- | :---: | :---: | :---: | :---: |\n| **Number of students** | $6$ | $12$ | $14$ | $8$ |"
+            },
+            "items": [
+              8,
+              9
+            ]
+          },
+          {
+            "passage": {
+              "vi": "Trong không gian với hệ tọa độ $Oxyz$, cho mặt phẳng $(P): 2x - y + 2z - 9 = 0$ và hai điểm $A(3; -1; 4)$, $B(1; 3; 0)$.",
+              "en": "In the space with Cartesian coordinate system $Oxyz$, consider the plane $(P): 2x - y + 2z - 9 = 0$ and two points $A(3; -1; 4)$, $B(1; 3; 0)$."
+            },
+            "items": [
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "passage": {
+              "vi": "Trong mặt phẳng tọa độ $Oxy$, cho đường tròn $(C): (x - 2)^2 + (y + 1)^2 = 25$ có tâm $I$ và đường thẳng $d: 3x + 4y - 17 = 0$.",
+              "en": "In the Cartesian coordinate plane $Oxy$, consider the circle $(C): (x - 2)^2 + (y + 1)^2 = 25$ with center $I$ and the straight line $d: 3x + 4y - 17 = 0$."
+            },
+            "items": [
+              13,
+              14,
+              15
+            ]
+          },
+          {
+            "passage": {
+              "vi": "Cho hàm số bậc ba $f(x) = x^3 - 3x + 2$ có đồ thị $(C)$ trên mặt phẳng tọa độ $Oxy$.",
+              "en": "Consider the cubic function $f(x) = x^3 - 3x + 2$ with graph $(C)$ in the Cartesian coordinate plane $Oxy$."
+            },
+            "items": [
+              16,
+              17,
+              18
+            ]
+          },
+          {
+            "passage": {
+              "vi": "Một cuộc khảo sát trên $200$ sinh viên về thói quen đọc sách và kết quả học tập thu được bảng số liệu sau: trong số $120$ sinh viên thường xuyên đọc sách, có $90$ sinh viên đạt học lực Giỏi và $30$ sinh viên đạt học lực Khá/Trung bình; trong số $80$ sinh viên không thường xuyên đọc sách, có $20$ sinh viên đạt học lực Giỏi và $60$ sinh viên đạt học lực Khá/Trung bình. Chọn ngẫu nhiên $1$ sinh viên trong $200$ sinh viên được khảo sát.",
+              "en": "A survey of $200$ university students regarding reading habits and academic performance yielded the following breakdown: among the $120$ students who read regularly, $90$ achieved Excellent academic standing and $30$ achieved Good/Average standing; among the $80$ students who do not read regularly, $20$ achieved Excellent standing and $60$ achieved Good/Average standing. One student is selected at random from the $200$ surveyed students."
+            },
+            "items": [
+              19,
+              20,
+              21
+            ]
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = \\frac{2x - 1}{x + 1}$ trên đoạn $[0; 3]$. Giá trị của biểu thức $M + 2m$ bằng bao nhiêu?",
+          "options": [
+            "$-\\frac{3}{4}$",
+            "$\\frac{1}{4}$",
+            "$-\\frac{1}{2}$",
+            "$\\frac{5}{4}$"
+          ],
+          "answer": "A",
+          "solution": "Hàm số $y = \\frac{2x - 1}{x + 1}$ xác định và liên tục trên đoạn $[0; 3]$.\nTa có đạo hàm:\n\n$$\ny' = \\frac{2(x + 1) - (2x - 1)}{(x + 1)^2} = \\frac{3}{(x + 1)^2} > 0, \\quad \\forall x \\in [0; 3]\n$$\n\nDo đó hàm số đồng biến trên đoạn $[0; 3]$.\nSuy ra:\n\n$$\nm = \\min_{[0; 3]} y = y(0) = \\frac{2(0) - 1}{0 + 1} = -1\n$$\n\n$$\nM = \\max_{[0; 3]} y = y(3) = \\frac{2(3) - 1}{3 + 1} = \\frac{5}{4}\n$$\n\nVậy $M + 2m = \\frac{5}{4} + 2(-1) = -\\frac{3}{4}$."
+        },
+        "en": {
+          "prompt": "Let $M$ and $m$ be the maximum and minimum values of the function $y = \\frac{2x - 1}{x + 1}$ on the closed interval $[0; 3]$, respectively. What is the value of $M + 2m$?",
+          "options": [
+            "$-\\frac{3}{4}$",
+            "$\\frac{1}{4}$",
+            "$-\\frac{1}{2}$",
+            "$\\frac{5}{4}$"
+          ],
+          "answer": "A",
+          "solution": "The function $y = \\frac{2x - 1}{x + 1}$ is defined and continuous on $[0; 3]$.\nIts derivative is:\n\n$$\ny' = \\frac{2(x + 1) - (2x - 1)}{(x + 1)^2} = \\frac{3}{(x + 1)^2} > 0, \\quad \\forall x \\in [0; 3]\n$$\n\nThus, the function is strictly increasing on $[0; 3]$.\nConsequently:\n\n$$\nm = \\min_{[0; 3]} y = y(0) = \\frac{2(0) - 1}{0 + 1} = -1\n$$\n\n$$\nM = \\max_{[0; 3]} y = y(3) = \\frac{2(3) - 1}{3 + 1} = \\frac{5}{4}\n$$\n\nTherefore, $M + 2m = \\frac{5}{4} + 2(-1) = -\\frac{3}{4}$."
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Cho cấp số nhân $(u_n)$ có $u_2 = 6$ và $u_5 = 48$. Tổng $8$ số hạng đầu tiên của cấp số nhân đó bằng bao nhiêu?",
+          "options": [
+            "$381$",
+            "$765$",
+            "$768$",
+            "$1533$"
+          ],
+          "answer": "B",
+          "solution": "Gọi $u_1$ là số hạng đầu và $q$ là công bội của cấp số nhân $(u_n)$.\nTheo giả thiết, ta có:\n\n$$\n\\begin{cases} u_2 = u_1 q = 6 \\\\ u_5 = u_1 q^4 = 48 \\end{cases}\n$$\n\nChia vế theo vế phương trình thứ hai cho phương trình thứ nhất:\n\n$$\nq^3 = \\frac{48}{6} = 8 \\Leftrightarrow q = 2\n$$\n\nThay $q = 2$ vào $u_1 q = 6$, suy ra $u_1 = 3$.\nTổng $8$ số hạng đầu tiên của cấp số nhân là:\n\n$$\nS_8 = u_1 \\cdot \\frac{q^8 - 1}{q - 1} = 3 \\cdot \\frac{2^8 - 1}{2 - 1} = 3 \\cdot 255 = 765.\n$$"
+        },
+        "en": {
+          "prompt": "Let $(u_n)$ be a geometric sequence with $u_2 = 6$ and $u_5 = 48$. What is the sum of the first $8$ terms of this sequence?",
+          "options": [
+            "$381$",
+            "$765$",
+            "$768$",
+            "$1533$"
+          ],
+          "answer": "B",
+          "solution": "Let $u_1$ be the first term and $q$ be the common ratio of the geometric sequence $(u_n)$.\nFrom the given conditions:\n\n$$\n\\begin{cases} u_2 = u_1 q = 6 \\\\ u_5 = u_1 q^4 = 48 \\end{cases}\n$$\n\nDividing the second equation by the first gives:\n\n$$\nq^3 = \\frac{48}{6} = 8 \\Leftrightarrow q = 2\n$$\n\nSubstituting $q = 2$ into $u_1 q = 6$ yields $u_1 = 3$.\nThe sum of the first $8$ terms is:\n\n$$\nS_8 = u_1 \\cdot \\frac{q^8 - 1}{q - 1} = 3 \\cdot \\frac{2^8 - 1}{2 - 1} = 3 \\cdot 255 = 765.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Một hộp kín đựng $6$ viên bi xanh và $4$ viên bi đỏ có cùng kích thước và khối lượng. Lấy ngẫu nhiên đồng thời $3$ viên bi từ hộp. Xác suất để lấy được ít nhất $2$ viên bi xanh bằng bao nhiêu?",
+          "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{6}$",
+            "$\\frac{2}{3}$",
+            "$\\frac{5}{6}$"
+          ],
+          "answer": "C",
+          "solution": "Số phần tử của không gian mẫu là số cách chọn $3$ viên bi từ $10$ viên bi:\n\n$$\nn(\\Omega) = C_{10}^3 = \\frac{10 \\cdot 9 \\cdot 8}{6} = 120\n$$\n\nGọi $A$ là biến cố \"Lấy được ít nhất $2$ viên bi xanh\". Có hai trường hợp thuận lợi:\n- Trường hợp 1: Lấy được $2$ bi xanh và $1$ bi đỏ, có $C_6^2 \\cdot C_4^1 = 15 \\cdot 4 = 60$ cách.\n- Trường hợp 2: Lấy được $3$ bi xanh và $0$ bi đỏ, có $C_6^3 = 20$ cách.\n\nDo đó $n(A) = 60 + 20 = 80$.\nXác suất của biến cố $A$ là:\n\n$$\nP(A) = \\frac{n(A)}{n(\\Omega)} = \\frac{80}{120} = \\frac{2}{3}.\n$$"
+        },
+        "en": {
+          "prompt": "A closed box contains $6$ blue marbles and $4$ red marbles of identical size and weight. Three marbles are drawn simultaneously at random from the box. What is the probability of drawing at least $2$ blue marbles?",
+          "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{6}$",
+            "$\\frac{2}{3}$",
+            "$\\frac{5}{6}$"
+          ],
+          "answer": "C",
+          "solution": "The total number of ways to choose $3$ marbles out of $10$ is:\n\n$$\nn(\\Omega) = \\binom{10}{3} = \\frac{10 \\cdot 9 \\cdot 8}{6} = 120\n$$\n\nLet $A$ be the event of drawing at least $2$ blue marbles. There are two mutually exclusive favorable cases:\n- Case 1: $2$ blue marbles and $1$ red marble: $\\binom{6}{2} \\cdot \\binom{4}{1} = 15 \\cdot 4 = 60$ ways.\n- Case 2: $3$ blue marbles and $0$ red marbles: $\\binom{6}{3} = 20$ ways.\n\nThus, $n(A) = 60 + 20 = 80$.\nThe probability of event $A$ is:\n\n$$\nP(A) = \\frac{n(A)}{n(\\Omega)} = \\frac{80}{120} = \\frac{2}{3}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Hàng ghế thứ $15$ của khán phòng có bao nhiêu ghế?",
+          "options": [
+            "$70$",
+            "$74$",
+            "$78$",
+            "$82$"
+          ],
+          "answer": "B",
+          "solution": "Gọi $u_n$ là số ghế ở hàng thứ $n$ ($1 \\le n \\le 15, n \\in \\mathbb{N}^*$).\nDãy số $(u_n)$ là một cấp số cộng với số hạng đầu $u_1 = 18$ và công sai $d = 4$.\nSố ghế ở hàng thứ $15$ là:\n\n$$\nu_{15} = u_1 + 14d = 18 + 14 \\cdot 4 = 18 + 56 = 74\\text{ (ghế)}.\n$$"
+        },
+        "en": {
+          "prompt": "How many seats are in the $15\\text{th}$ row of the auditorium?",
+          "options": [
+            "$70$",
+            "$74$",
+            "$78$",
+            "$82$"
+          ],
+          "answer": "B",
+          "solution": "Let $u_n$ denote the number of seats in the $n\\text{th}$ row ($1 \\le n \\le 15$). The sequence $(u_n)$ is an arithmetic progression with first term $u_1 = 18$ and common difference $d = 4$.\nThe number of seats in the $15\\text{th}$ row is:\n\n$$\nu_{15} = u_1 + 14d = 18 + 14(4) = 18 + 56 = 74.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Tổng số ghế trong toàn bộ khán phòng hội nghị đó bằng bao nhiêu?",
+          "options": [
+            "$660$",
+            "$675$",
+            "$690$",
+            "$720$"
+          ],
+          "answer": "C",
+          "solution": "Tổng số ghế của $15$ hàng trong khán phòng là tổng $15$ số hạng đầu của cấp số cộng $(u_n)$ với $u_1 = 18$ và $u_{15} = 74$:\n\n$$\nS_{15} = \\frac{15(u_1 + u_{15})}{2} = \\frac{15(18 + 74)}{2} = 15 \\cdot 46 = 690\\text{ (ghế)}.\n$$"
+        },
+        "en": {
+          "prompt": "What is the total number of seats in the entire conference auditorium?",
+          "options": [
+            "$660$",
+            "$675$",
+            "$690$",
+            "$720$"
+          ],
+          "answer": "C",
+          "solution": "The total number of seats across all $15$ rows is the sum of the first $15$ terms of the arithmetic sequence with $u_1 = 18$ and $u_{15} = 74$:\n\n$$\nS_{15} = \\frac{15(u_1 + u_{15})}{2} = \\frac{15(18 + 74)}{2} = 15 \\cdot 46 = 690.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Hệ bất phương trình bậc nhất hai ẩn biểu diễn đầy đủ các điều kiện ràng buộc của $x$ và $y$ là:",
+          "options": [
+            "$\\begin{cases} x + 2y \\le 16 \\\\ 3x + 2y \\le 24 \\\\ x \\ge 0, \\; y \\ge 0 \\end{cases}$",
+            "$\\begin{cases} 2x + y \\le 16 \\\\ 3x + 2y \\le 24 \\\\ x \\ge 0, \\; y \\ge 0 \\end{cases}$",
+            "$\\begin{cases} x + 2y \\le 16 \\\\ 2x + 3y \\le 24 \\\\ x \\ge 0, \\; y \\ge 0 \\end{cases}$",
+            "$\\begin{cases} x + 2y \\ge 16 \\\\ 3x + 2y \\ge 24 \\\\ x \\ge 0, \\; y \\ge 0 \\end{cases}$"
+          ],
+          "answer": "A",
+          "solution": "Thiết lập các điều kiện ràng buộc từ giả thiết:\n- Số sản phẩm không âm: $x \\ge 0, \\; y \\ge 0$.\n- Tổng số giờ công không vượt quá $32$ giờ: $2x + 4y \\le 32 \\Leftrightarrow x + 2y \\le 16$.\n- Tổng khối lượng nguyên liệu không vượt quá $24\\text{ kg}$: $3x + 2y \\le 24$.\n\nVậy hệ bất phương trình ràng buộc là:\n\n$$\n\\begin{cases} x + 2y \\le 16 \\\\ 3x + 2y \\le 24 \\\\ x \\ge 0, \\; y \\ge 0 \\end{cases}.\n$$"
+        },
+        "en": {
+          "prompt": "Which system of linear inequalities accurately represents all the constraints on $x$ and $y$?",
+          "options": [
+            "$\\begin{cases} x + 2y \\le 16 \\\\ 3x + 2y \\le 24 \\\\ x \\ge 0, \\; y \\ge 0 \\end{cases}$",
+            "$\\begin{cases} 2x + y \\le 16 \\\\ 3x + 2y \\le 24 \\\\ x \\ge 0, \\; y \\ge 0 \\end{cases}$",
+            "$\\begin{cases} x + 2y \\le 16 \\\\ 2x + 3y \\le 24 \\\\ x \\ge 0, \\; y \\ge 0 \\end{cases}$",
+            "$\\begin{cases} x + 2y \\ge 16 \\\\ 3x + 2y \\ge 24 \\\\ x \\ge 0, \\; y \\ge 0 \\end{cases}$"
+          ],
+          "answer": "A",
+          "solution": "Translating the resource limitations into inequalities:\n- Non-negativity: $x \\ge 0, \\; y \\ge 0$.\n- Labor hours constraint: $2x + 4y \\le 32 \\Leftrightarrow x + 2y \\le 16$.\n- Raw material constraint: $3x + 2y \\le 24$.\n\nHence, the system of constraints is:\n\n$$\n\\begin{cases} x + 2y \\le 16 \\\\ 3x + 2y \\le 24 \\\\ x \\ge 0, \\; y \\ge 0 \\end{cases}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Lợi nhuận tối đa mà xưởng có thể thu được trong tuần đó bằng bao nhiêu triệu đồng?",
+          "options": [
+            "$3{,}2$ triệu đồng",
+            "$4{,}0$ triệu đồng",
+            "$4{,}6$ triệu đồng",
+            "$4{,}8$ triệu đồng"
+          ],
+          "answer": "C",
+          "solution": "Hàm mục tiêu biểu diễn tổng lợi nhuận (đơn vị: triệu đồng) là:\n\n$$\nF(x; y) = 0{,}4x + 0{,}5y\n$$\n\nMiền nghiệm của hệ bất phương trình ràng buộc là miền tứ giác $OABC$ với các đỉnh:\n- $O(0; 0) \\Rightarrow F(0; 0) = 0$.\n- $A(8; 0)$ (giao của $3x + 2y = 24$ và $y = 0$) $\\Rightarrow F(8; 0) = 0{,}4(8) + 0 = 3{,}2$.\n- $C(0; 8)$ (giao của $x + 2y = 16$ và $x = 0$) $\\Rightarrow F(0; 8) = 0 + 0{,}5(8) = 4{,}0$.\n- $B(4; 6)$ (nghiệm của hệ $\\begin{cases} x + 2y = 16 \\\\ 3x + 2y = 24 \\end{cases}$) $\\Rightarrow F(4; 6) = 0{,}4(4) + 0{,}5(6) = 1{,}6 + 3{,}0 = 4{,}6$.\n\nSo sánh giá trị tại các đỉnh, lợi nhuận tối đa đạt được là $4{,}6$ triệu đồng (khi sản xuất $4$ sản phẩm loại $A$ và $6$ sản phẩm loại $B$)."
+        },
+        "en": {
+          "prompt": "What is the maximum weekly profit (in million VND) that the workshop can achieve?",
+          "options": [
+            "$3.2$ million VND",
+            "$4.0$ million VND",
+            "$4.6$ million VND",
+            "$4.8$ million VND"
+          ],
+          "answer": "C",
+          "solution": "The objective profit function (in million VND) is:\n\n$$\nF(x, y) = 0.4x + 0.5y\n$$\n\nThe feasible region is the convex quadrilateral $OABC$ with vertices:\n- $O(0, 0) \\Rightarrow F(0, 0) = 0$.\n- $A(8, 0)$ (intersection of $3x + 2y = 24$ and $y = 0$) $\\Rightarrow F(8, 0) = 0.4(8) = 3.2$.\n- $C(0, 8)$ (intersection of $x + 2y = 16$ and $x = 0$) $\\Rightarrow F(0, 8) = 0.5(8) = 4.0$.\n- $B(4, 6)$ (solution to $\\begin{cases} x + 2y = 16 \\\\ 3x + 2y = 24 \\end{cases}$) $\\Rightarrow F(4, 6) = 0.4(4) + 0.5(6) = 1.6 + 3.0 = 4.6$.\n\nComparing values at the vertices, the maximum profit is $4.6$ million VND (achieved at $x = 4, y = 6$)."
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Giá trị mốt $M_o$ của mẫu số liệu ghép nhóm trên bằng bao nhiêu phút?",
+          "options": [
+            "$62{,}50$",
+            "$63{,}75$",
+            "$65{,}00$",
+            "$67{,}50$"
+          ],
+          "answer": "B",
+          "solution": "Nhóm có tần số lớn nhất là $[60; 75)$ với tần số $n_3 = 14$, đầu mút trái $a_3 = 60$, độ dài nhóm $h = 15$.\nTần số nhóm liền trước là $n_2 = 12$ và tần số nhóm liền sau là $n_4 = 8$.\nÁp dụng công thức tính mốt của mẫu số liệu ghép nhóm:\n\n$$\nM_o = a_3 + \\frac{n_3 - n_2}{(n_3 - n_2) + (n_3 - n_4)} \\cdot h = 60 + \\frac{14 - 12}{(14 - 12) + (14 - 8)} \\cdot 15 = 60 + \\frac{2}{8} \\cdot 15 = 63{,}75\\text{ (phút)}.\n$$"
+        },
+        "en": {
+          "prompt": "What is the mode $M_o$ (in minutes) of the grouped frequency data above?",
+          "options": [
+            "$62.50$",
+            "$63.75$",
+            "$65.00$",
+            "$67.50$"
+          ],
+          "answer": "B",
+          "solution": "The modal class (highest frequency) is $[60; 75)$ with frequency $n_3 = 14$, lower bound $a_3 = 60$, and class width $h = 15$.\nThe preceding class frequency is $n_2 = 12$ and the following class frequency is $n_4 = 8$.\nUsing the grouped mode formula:\n\n$$\nM_o = a_3 + \\frac{n_3 - n_2}{(n_3 - n_2) + (n_3 - n_4)} \\cdot h = 60 + \\frac{14 - 12}{(14 - 12) + (14 - 8)} \\cdot 15 = 60 + \\frac{2}{8} \\cdot 15 = 63.75\\text{ (minutes)}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Tứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm trên bằng bao nhiêu phút?",
+          "options": [
+            "$48{,}75$",
+            "$50{,}00$",
+            "$51{,}25$",
+            "$52{,}50$"
+          ],
+          "answer": "B",
+          "solution": "Cỡ mẫu là $n = 40 \\Rightarrow \\frac{n}{4} = 10$.\nTần số tích lũy của các nhóm lần lượt là: $cf_1 = 6$, $cf_2 = 18$, $cf_3 = 32$, $cf_4 = 40$.\nVì $6 < 10 \\le 18$, nhóm chứa tứ phân vị thứ nhất $Q_1$ là $[45; 60)$ với đầu mút trái $a_2 = 45$, độ dài $h = 15$, tần số $n_2 = 12$, tần số tích lũy nhóm trước $cf_1 = 6$:\n\n$$\nQ_1 = 45 + \\frac{10 - 6}{12} \\cdot 15 = 45 + \\frac{4}{12} \\cdot 15 = 45 + 5 = 50{,}00\\text{ (phút)}.\n$$"
+        },
+        "en": {
+          "prompt": "What is the first quartile $Q_1$ (in minutes) of the grouped frequency data above?",
+          "options": [
+            "$48.75$",
+            "$50.00$",
+            "$51.25$",
+            "$52.50$"
+          ],
+          "answer": "B",
+          "solution": "The sample size is $n = 40 \\Rightarrow \\frac{n}{4} = 10$.\nThe cumulative frequencies are $cf_1 = 6$, $cf_2 = 18$, $cf_3 = 32$, and $cf_4 = 40$.\nSince $6 < 10 \\le 18$, $Q_1$ belongs to the class $[45; 60)$ with lower bound $a_2 = 45$, width $h = 15$, frequency $n_2 = 12$, and preceding cumulative frequency $cf_1 = 6$:\n\n$$\nQ_1 = 45 + \\frac{10 - 6}{12} \\cdot 15 = 45 + \\frac{4}{12} \\cdot 15 = 45 + 5 = 50.00\\text{ (minutes)}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Khoảng cách từ điểm $A$ đến mặt phẳng $(P)$ bằng bao nhiêu?",
+          "options": [
+            "$2$",
+            "$3$",
+            "$6$",
+            "$\\frac{2}{3}$"
+          ],
+          "answer": "A",
+          "solution": "Áp dụng công thức tính khoảng cách từ điểm $A(3; -1; 4)$ đến mặt phẳng $(P): 2x - y + 2z - 9 = 0$:\n\n$$\nd(A, (P)) = \\frac{|2 \\cdot 3 - (-1) + 2 \\cdot 4 - 9|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{|6 + 1 + 8 - 9|}{\\sqrt{9}} = \\frac{6}{3} = 2.\n$$"
+        },
+        "en": {
+          "prompt": "What is the distance from point $A$ to plane $(P)$?",
+          "options": [
+            "$2$",
+            "$3$",
+            "$6$",
+            "$\\frac{2}{3}$"
+          ],
+          "answer": "A",
+          "solution": "Applying the point-to-plane distance formula from $A(3; -1; 4)$ to $(P): 2x - y + 2z - 9 = 0$:\n\n$$\nd(A, (P)) = \\frac{|2(3) - (-1) + 2(4) - 9|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{|6 + 1 + 8 - 9|}{\\sqrt{9}} = \\frac{6}{3} = 2.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Phương trình mặt cầu $(S)$ nhận đoạn thẳng $AB$ làm đường kính là:",
+          "options": [
+            "$(x - 2)^2 + (y - 1)^2 + (z - 2)^2 = 3$",
+            "$(x + 2)^2 + (y + 1)^2 + (z + 2)^2 = 9$",
+            "$(x - 2)^2 + (y - 1)^2 + (z - 2)^2 = 9$",
+            "$(x - 2)^2 + (y - 1)^2 + (z - 2)^2 = 36$"
+          ],
+          "answer": "C",
+          "solution": "Mặt cầu $(S)$ có đường kính $AB$ nên tâm $I$ là trung điểm của đoạn thẳng $AB$:\n\n$$\nI\\left(\\frac{3 + 1}{2}; \\frac{-1 + 3}{2}; \\frac{4 + 0}{2}\\right) = (2; 1; 2)\n$$\n\nĐộ dài đoạn thẳng $AB$ là:\n\n$$\nAB = \\sqrt{(1 - 3)^2 + (3 - (-1))^2 + (0 - 4)^2} = \\sqrt{4 + 16 + 16} = 6\n$$\n\nBán kính mặt cầu là $R = \\frac{AB}{2} = 3$.\nVậy phương trình mặt cầu $(S)$ là:\n\n$$\n(x - 2)^2 + (y - 1)^2 + (z - 2)^2 = 9.\n$$"
+        },
+        "en": {
+          "prompt": "What is the equation of the sphere $(S)$ with diameter $AB$?",
+          "options": [
+            "$(x - 2)^2 + (y - 1)^2 + (z - 2)^2 = 3$",
+            "$(x + 2)^2 + (y + 1)^2 + (z + 2)^2 = 9$",
+            "$(x - 2)^2 + (y - 1)^2 + (z - 2)^2 = 9$",
+            "$(x - 2)^2 + (y - 1)^2 + (z - 2)^2 = 36$"
+          ],
+          "answer": "C",
+          "solution": "The center $I$ of the sphere $(S)$ with diameter $AB$ is the midpoint of $AB$:\n\n$$\nI\\left(\\frac{3 + 1}{2}; \\frac{-1 + 3}{2}; \\frac{4 + 0}{2}\\right) = (2; 1; 2)\n$$\n\nThe length of segment $AB$ is:\n\n$$\nAB = \\sqrt{(1 - 3)^2 + (3 - (-1))^2 + (0 - 4)^2} = \\sqrt{4 + 16 + 16} = 6\n$$\n\nHence the radius is $R = \\frac{AB}{2} = 3$, and the equation of sphere $(S)$ is:\n\n$$\n(x - 2)^2 + (y - 1)^2 + (z - 2)^2 = 9.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Mặt phẳng $(P)$ cắt mặt cầu $(S)$ có đường kính $AB$ theo giao tuyến là một đường tròn $(C)$. Diện tích của hình tròn $(C)$ bằng bao nhiêu?",
+          "options": [
+            "$\\frac{77\\pi}{9}$",
+            "$\\frac{85\\pi}{9}$",
+            "$\\frac{\\sqrt{77}\\pi}{3}$",
+            "$\\frac{5\\pi}{9}$"
+          ],
+          "answer": "A",
+          "solution": "Mặt cầu $(S)$ có tâm $I(2; 1; 2)$ và bán kính $R = 3$.\nKhoảng cách từ tâm $I(2; 1; 2)$ đến mặt phẳng $(P): 2x - y + 2z - 9 = 0$ là:\n\n$$\nd = d(I, (P)) = \\frac{|2 \\cdot 2 - 1 + 2 \\cdot 2 - 9|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{|4 - 1 + 4 - 9|}{3} = \\frac{2}{3}\n$$\n\nVì $d = \\frac{2}{3} < R = 3$ nên $(P)$ cắt $(S)$ theo đường tròn $(C)$ có bán kính $r$ thỏa mãn:\n\n$$\nr^2 = R^2 - d^2 = 3^2 - \\left(\\frac{2}{3}\\right)^2 = 9 - \\frac{4}{9} = \\frac{77}{9}\n$$\n\nVậy diện tích hình tròn $(C)$ là:\n\n$$\nS_{(C)} = \\pi r^2 = \\frac{77\\pi}{9}.\n$$"
+        },
+        "en": {
+          "prompt": "The plane $(P)$ intersects the sphere $(S)$ of diameter $AB$ along a circle $(C)$. What is the area of the disk bounded by $(C)$?",
+          "options": [
+            "$\\frac{77\\pi}{9}$",
+            "$\\frac{85\\pi}{9}$",
+            "$\\frac{\\sqrt{77}\\pi}{3}$",
+            "$\\frac{5\\pi}{9}$"
+          ],
+          "answer": "A",
+          "solution": "Sphere $(S)$ has center $I(2; 1; 2)$ and radius $R = 3$.\nThe distance from $I(2; 1; 2)$ to plane $(P): 2x - y + 2z - 9 = 0$ is:\n\n$$\nd = d(I, (P)) = \\frac{|2(2) - 1 + 2(2) - 9|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{|4 - 1 + 4 - 9|}{3} = \\frac{2}{3}\n$$\n\nSince $d = \\frac{2}{3} < R = 3$, the intersection circle $(C)$ has radius $r$ satisfying:\n\n$$\nr^2 = R^2 - d^2 = 3^2 - \\left(\\frac{2}{3}\\right)^2 = 9 - \\frac{4}{9} = \\frac{77}{9}\n$$\n\nThus, the area of the circular cross-section is:\n\n$$\nS_{(C)} = \\pi r^2 = \\frac{77\\pi}{9}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Khoảng cách từ tâm $I$ của đường tròn $(C)$ đến đường thẳng $d$ bằng bao nhiêu?",
+          "options": [
+            "$2$",
+            "$3$",
+            "$4$",
+            "$5$"
+          ],
+          "answer": "B",
+          "solution": "Đường tròn $(C): (x - 2)^2 + (y + 1)^2 = 25$ có tâm $I(2; -1)$ và bán kính $R = 5$.\nKhoảng cách từ tâm $I(2; -1)$ đến đường thẳng $d: 3x + 4y - 17 = 0$ là:\n\n$$\nd(I, d) = \\frac{|3 \\cdot 2 + 4 \\cdot (-1) - 17|}{\\sqrt{3^2 + 4^2}} = \\frac{|6 - 4 - 17|}{5} = \\frac{15}{5} = 3.\n$$"
+        },
+        "en": {
+          "prompt": "What is the distance from the center $I$ of circle $(C)$ to the line $d$?",
+          "options": [
+            "$2$",
+            "$3$",
+            "$4$",
+            "$5$"
+          ],
+          "answer": "B",
+          "solution": "The circle $(C): (x - 2)^2 + (y + 1)^2 = 25$ has center $I(2; -1)$ and radius $R = 5$.\nThe distance from $I(2; -1)$ to $d: 3x + 4y - 17 = 0$ is:\n\n$$\nd(I, d) = \\frac{|3(2) + 4(-1) - 17|}{\\sqrt{3^2 + 4^2}} = \\frac{|6 - 4 - 17|}{5} = \\frac{15}{5} = 3.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Đường thẳng $d$ cắt đường tròn $(C)$ tại hai điểm phân biệt $A$ và $B$. Độ dài dây cung $AB$ bằng bao nhiêu?",
+          "options": [
+            "$4$",
+            "$6$",
+            "$8$",
+            "$10$"
+          ],
+          "answer": "C",
+          "solution": "Gọi $H$ là hình chiếu vuông góc của tâm $I$ lên đường thẳng $d$, thì $H$ là trung điểm của dây cung $AB$ và $IH = d(I, d) = 3$.\nÁp dụng định lý Pythagore trong tam giác vuông $IHA$:\n\n$$\nHA = \\sqrt{IA^2 - IH^2} = \\sqrt{R^2 - d(I, d)^2} = \\sqrt{5^2 - 3^2} = \\sqrt{16} = 4\n$$\n\nVậy độ dài dây cung $AB = 2HA = 2 \\cdot 4 = 8$."
+        },
+        "en": {
+          "prompt": "The line $d$ intersects the circle $(C)$ at two distinct points $A$ and $B$. What is the length of chord $AB$?",
+          "options": [
+            "$4$",
+            "$6$",
+            "$8$",
+            "$10$"
+          ],
+          "answer": "C",
+          "solution": "Let $H$ be the foot of the perpendicular from center $I$ to line $d$. Then $H$ is the midpoint of chord $AB$ and $IH = d(I, d) = 3$.\nBy the Pythagorean theorem in right triangle $IHA$:\n\n$$\nHA = \\sqrt{IA^2 - IH^2} = \\sqrt{5^2 - 3^2} = \\sqrt{16} = 4\n$$\n\nHence, the length of chord $AB$ is $AB = 2HA = 8$."
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Diện tích tam giác $IAB$ bằng bao nhiêu?",
+          "options": [
+            "$6$",
+            "$12$",
+            "$15$",
+            "$24$"
+          ],
+          "answer": "B",
+          "solution": "Tam giác $IAB$ có cạnh đáy $AB = 8$ và đường cao ứng với đáy $AB$ là $IH = d(I, d) = 3$.\nDo đó diện tích tam giác $IAB$ là:\n\n$$\nS_{\\triangle IAB} = \\frac{1}{2} \\cdot IH \\cdot AB = \\frac{1}{2} \\cdot 3 \\cdot 8 = 12.\n$$"
+        },
+        "en": {
+          "prompt": "What is the area of triangle $IAB$?",
+          "options": [
+            "$6$",
+            "$12$",
+            "$15$",
+            "$24$"
+          ],
+          "answer": "B",
+          "solution": "Triangle $IAB$ has base $AB = 8$ and corresponding altitude $IH = d(I, d) = 3$.\nThus, the area of $\\triangle IAB$ is:\n\n$$\nS_{\\triangle IAB} = \\frac{1}{2} \\cdot IH \\cdot AB = \\frac{1}{2} \\cdot 3 \\cdot 8 = 12.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Giá trị cực đại $y_{\\text{CĐ}}$ và giá trị cực tiểu $y_{\\text{CT}}$ của hàm số $f(x)$ lần lượt là:",
+          "options": [
+            "$y_{\\text{CĐ}} = 4$ và $y_{\\text{CT}} = 0$",
+            "$y_{\\text{CĐ}} = 0$ và $y_{\\text{CT}} = 4$",
+            "$y_{\\text{CĐ}} = -1$ và $y_{\\text{CT}} = 1$",
+            "$y_{\\text{CĐ}} = 2$ và $y_{\\text{CT}} = 0$"
+          ],
+          "answer": "A",
+          "solution": "Ta có đạo hàm $f'(x) = 3x^2 - 3$.\nGiải phương trình $f'(x) = 0 \\Leftrightarrow 3(x^2 - 1) = 0 \\Leftrightarrow x = -1$ hoặc $x = 1$.\nLập bảng xét dấu $f'(x)$:\n- Trên $(-\\infty; -1)$, $f'(x) > 0$; trên $(-1; 1)$, $f'(x) < 0$; trên $(1; +\\infty)$, $f'(x) > 0$.\n- Do đó hàm số đạt cực đại tại $x = -1$ với $y_{\\text{CĐ}} = f(-1) = (-1)^3 - 3(-1) + 2 = 4$, và đạt cực tiểu tại $x = 1$ với $y_{\\text{CT}} = f(1) = 1^3 - 3(1) + 2 = 0$."
+        },
+        "en": {
+          "prompt": "What are the local maximum value $y_{\\max}$ and local minimum value $y_{\\min}$ of the function $f(x)$, respectively?",
+          "options": [
+            "$y_{\\max} = 4$ and $y_{\\min} = 0$",
+            "$y_{\\max} = 0$ and $y_{\\min} = 4$",
+            "$y_{\\max} = -1$ and $y_{\\min} = 1$",
+            "$y_{\\max} = 2$ and $y_{\\min} = 0$"
+          ],
+          "answer": "A",
+          "solution": "Differentiating gives $f'(x) = 3x^2 - 3$.\nSetting $f'(x) = 0 \\Leftrightarrow x = -1$ or $x = 1$.\nAnalyzing the sign of $f'(x)$:\n- $f'(x) > 0$ on $(-\\infty; -1)$, $f'(x) < 0$ on $(-1; 1)$, and $f'(x) > 0$ on $(1; +\\infty)$.\n- Hence, $f$ attains a local maximum at $x = -1$ with $y_{\\max} = f(-1) = (-1)^3 - 3(-1) + 2 = 4$, and a local minimum at $x = 1$ with $y_{\\min} = f(1) = 1^3 - 3(1) + 2 = 0$."
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Phương trình tiếp tuyến của đồ thị $(C)$ tại điểm có hoành độ $x_0 = 2$ là:",
+          "options": [
+            "$y = 9x - 14$",
+            "$y = 9x + 14$",
+            "$y = 9x - 22$",
+            "$y = 3x - 2$"
+          ],
+          "answer": "A",
+          "solution": "Tại $x_0 = 2$, ta có tung độ tiếp điểm $y_0 = f(2) = 2^3 - 3(2) + 2 = 4$ và hệ số góc tiếp tuyến $k = f'(2) = 3(2)^2 - 3 = 9$.\nPhương trình tiếp tuyến của $(C)$ tại điểm $(2; 4)$ là:\n\n$$\ny = 9(x - 2) + 4 \\Leftrightarrow y = 9x - 14.\n$$"
+        },
+        "en": {
+          "prompt": "What is the equation of the tangent line to the graph $(C)$ at the point where $x_0 = 2$?",
+          "options": [
+            "$y = 9x - 14$",
+            "$y = 9x + 14$",
+            "$y = 9x - 22$",
+            "$y = 3x - 2$"
+          ],
+          "answer": "A",
+          "solution": "At $x_0 = 2$, the point of tangency has $y$-coordinate $y_0 = f(2) = 2^3 - 3(2) + 2 = 4$, and the slope is $k = f'(2) = 3(2)^2 - 3 = 9$.\nThe tangent line equation at $(2; 4)$ is:\n\n$$\ny = 9(x - 2) + 4 \\Leftrightarrow y = 9x - 14.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị $(C)$ và trục hoành $Ox$ bằng bao nhiêu?",
+          "options": [
+            "$\\frac{27}{4}$",
+            "$\\frac{9}{4}$",
+            "$\\frac{15}{4}$",
+            "$6$"
+          ],
+          "answer": "A",
+          "solution": "Phương trình hoành độ giao điểm của $(C)$ và trục hoành $Ox$:\n\n$$\nx^3 - 3x + 2 = 0 \\Leftrightarrow (x - 1)^2(x + 2) = 0 \\Leftrightarrow x = -2 \\text{ hoặc } x = 1\n$$\n\nTrên đoạn $[-2; 1]$, ta có $x^3 - 3x + 2 = (x - 1)^2(x + 2) \\ge 0$.\nDo đó diện tích hình phẳng cần tìm là:\n\n$$\nS = \\int_{-2}^{1} (x^3 - 3x + 2)\\,dx = \\left.\\left(\\frac{x^4}{4} - \\frac{3x^2}{2} + 2x\\right)\\right|_{-2}^{1} = \\left(\\frac{1}{4} - \\frac{3}{2} + 2\\right) - \\left(4 - 6 - 4\\right) = \\frac{3}{4} - (-6) = \\frac{27}{4}.\n$$"
+        },
+        "en": {
+          "prompt": "What is the area of the plane region bounded by the graph $(C)$ and the $x$-axis?",
+          "options": [
+            "$\\frac{27}{4}$",
+            "$\\frac{9}{4}$",
+            "$\\frac{15}{4}$",
+            "$6$"
+          ],
+          "answer": "A",
+          "solution": "Finding the $x$-intercepts of $(C)$:\n\n$$\nx^3 - 3x + 2 = 0 \\Leftrightarrow (x - 1)^2(x + 2) = 0 \\Leftrightarrow x = -2 \\text{ or } x = 1\n$$\n\nOn the interval $[-2; 1]$, $x^3 - 3x + 2 = (x - 1)^2(x + 2) \\ge 0$.\nTherefore, the bounded area is:\n\n$$\nS = \\int_{-2}^{1} (x^3 - 3x + 2)\\,dx = \\left.\\left(\\frac{x^4}{4} - \\frac{3x^2}{2} + 2x\\right)\\right|_{-2}^{1} = \\left(\\frac{1}{4} - \\frac{3}{2} + 2\\right) - \\left(4 - 6 - 4\\right) = \\frac{3}{4} - (-6) = \\frac{27}{4}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Xác suất để sinh viên được chọn đạt học lực Giỏi bằng bao nhiêu?",
+          "options": [
+            "$\\frac{9}{20}$",
+            "$\\frac{11}{20}$",
+            "$\\frac{3}{5}$",
+            "$\\frac{3}{4}$"
+          ],
+          "answer": "B",
+          "solution": "Tổng số sinh viên đạt học lực Giỏi trong mẫu khảo sát là $90 + 20 = 110$ (sinh viên).\nXác suất để chọn được một sinh viên đạt học lực Giỏi là:\n\n$$\nP(\\text{Giỏi}) = \\frac{110}{200} = \\frac{11}{20}.\n$$"
+        },
+        "en": {
+          "prompt": "What is the probability that the selected student has Excellent academic standing?",
+          "options": [
+            "$\\frac{9}{20}$",
+            "$\\frac{11}{20}$",
+            "$\\frac{3}{5}$",
+            "$\\frac{3}{4}$"
+          ],
+          "answer": "B",
+          "solution": "The total number of students with Excellent academic standing is $90 + 20 = 110$.\nThe probability of randomly selecting a student with Excellent standing is:\n\n$$\nP(\\text{Excellent}) = \\frac{110}{200} = \\frac{11}{20}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Biết rằng sinh viên được chọn là người thường xuyên đọc sách, xác suất để sinh viên đó đạt học lực Giỏi bằng bao nhiêu?",
+          "options": [
+            "$\\frac{9}{20}$",
+            "$\\frac{11}{20}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{9}{11}$"
+          ],
+          "answer": "C",
+          "solution": "Gọi $A$ là biến cố \"Sinh viên được chọn thường xuyên đọc sách\" ($n(A) = 120$) và $B$ là biến cố \"Sinh viên được chọn đạt học lực Giỏi\" ($n(A \\cap B) = 90$).\nXác suất có điều kiện cần tìm là:\n\n$$\nP(B \\mid A) = \\frac{n(A \\cap B)}{n(A)} = \\frac{90}{120} = \\frac{3}{4}.\n$$"
+        },
+        "en": {
+          "prompt": "Given that the selected student reads regularly, what is the probability that this student has Excellent academic standing?",
+          "options": [
+            "$\\frac{9}{20}$",
+            "$\\frac{11}{20}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{9}{11}$"
+          ],
+          "answer": "C",
+          "solution": "Let $A$ be the event that the student reads regularly ($n(A) = 120$) and $B$ be the event that the student has Excellent standing ($n(A \\cap B) = 90$).\nThe conditional probability is:\n\n$$\nP(B \\mid A) = \\frac{n(A \\cap B)}{n(A)} = \\frac{90}{120} = \\frac{3}{4}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Biết rằng sinh viên được chọn đạt học lực Giỏi, xác suất để sinh viên đó là người thường xuyên đọc sách bằng bao nhiêu?",
+          "options": [
+            "$\\frac{9}{11}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{9}{20}$",
+            "$\\frac{2}{11}$"
+          ],
+          "answer": "A",
+          "solution": "Với $n(B) = 110$ và $n(A \\cap B) = 90$, xác suất để một sinh viên đạt học lực Giỏi là người thường xuyên đọc sách là:\n\n$$\nP(A \\mid B) = \\frac{n(A \\cap B)}{n(B)} = \\frac{90}{110} = \\frac{9}{11}.\n$$"
+        },
+        "en": {
+          "prompt": "Given that the selected student has Excellent academic standing, what is the probability that this student reads regularly?",
+          "options": [
+            "$\\frac{9}{11}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{9}{20}$",
+            "$\\frac{2}{11}$"
+          ],
+          "answer": "A",
+          "solution": "With $n(B) = 110$ and $n(A \\cap B) = 90$, the conditional probability that an Excellent student reads regularly is:\n\n$$\nP(A \\mid B) = \\frac{n(A \\cap B)}{n(B)} = \\frac{90}{110} = \\frac{9}{11}.\n$$"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tsa",
+    "name": "TSA",
+    "minutes": 60,
+    "format": {
+      "vi": "Phần Tư duy Toán học gồm 40 câu. Đề này phân bổ đủ năm dạng TSA. Với câu nhiều ý, tính một câu đúng khi trả lời đúng tất cả các ý. Ở câu ghép hợp, ghi cặp số–chữ tương ứng.",
+      "en": "This 40-question Mathematical Thinking paper includes all five TSA response formats. A multi-part question counts as correct when all its parts are correct. For matching, record the corresponding number–letter pairs."
+    },
+    "sources": [
+      {
+        "url": "https://www.hust.edu.vn/uploads/sys/tuyen-sinh/2023_01/de-an-tsa-10460qd.pdf",
+        "title": {
+          "vi": "Đề án tổ chức TSA và các dạng câu hỏi",
+          "en": "Hanoi University of Science and Technology TSA specification"
+        }
+      },
+      {
+        "url": "https://hust.edu.vn/vi/news/tin-tuc-su-kien/tsa-nam-2027-mo-rong-dia-ban-ung-dung-cong-nghe-hien-dai-656076.html",
+        "title": {
+          "vi": "Thông báo TSA 2027 và cấu trúc ba phần",
+          "en": "TSA 2027 announcement and test sections"
+        }
+      },
+      {
+        "url": "https://nxbbachkhoa.vn/ebook-free/2082/0/1",
+        "title": {
+          "vi": "Cẩm nang và ví dụ của ĐH Bách khoa Hà Nội",
+          "en": "HUST handbook and examples"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "vi": "Chọn một phương án",
+          "en": "Choose one option"
+        },
+        "type": "mc",
+        "count": 23,
+        "groups": [
+          {
+            "items": [
+              "tsa/tsa-dai-so-ham-so/3",
+              "tsa/tsa-dai-so-ham-so/6",
+              "tsa/tsa-dai-so-ham-so/8",
+              "tsa/tsa-dai-so-ham-so/10",
+              "tsa/tsa-giai-tich/4",
+              "tsa/tsa-giai-tich/6",
+              "tsa/tsa-giai-tich/8",
+              "tsa/tsa-giai-tich/9",
+              "tsa/tsa-mu-log-day-so/3",
+              "tsa/tsa-mu-log-day-so/6",
+              "tsa/tsa-mu-log-day-so/7",
+              "tsa/tsa-mu-log-day-so/9",
+              "tsa/tsa-hinh-hoc/4",
+              "tsa/tsa-hinh-hoc/6",
+              "tsa/tsa-hinh-hoc/8",
+              "tsa/tsa-hinh-hoc/10",
+              "tsa/tsa-xac-suat-thong-ke/3",
+              "tsa/tsa-xac-suat-thong-ke/5",
+              "tsa/tsa-xac-suat-thong-ke/7",
+              "tsa/tsa-xac-suat-thong-ke/9",
+              "tsa/tsa-tu-duy-logic/5",
+              "tsa/tsa-tu-duy-logic/8",
+              "tsa/tsa-tu-duy-logic/10"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Đúng hoặc sai",
+          "en": "True or false"
+        },
+        "type": "tf",
+        "count": 7,
+        "groups": [
+          {
+            "items": [
+              "tsa/tsa-dai-so-ham-so/13",
+              "tsa/tsa-giai-tich/11",
+              "tsa/tsa-giai-tich/13",
+              "tsa/tsa-mu-log-day-so/11",
+              "tsa/tsa-hinh-hoc/12",
+              "tsa/tsa-xac-suat-thong-ke/12",
+              "tsa/tsa-tu-duy-logic/11"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Chọn nhiều phương án",
+          "en": "Select all correct options"
+        },
+        "type": "multi",
+        "count": 3,
+        "groups": [
+          {
+            "items": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Ghép hợp",
+          "en": "Matching"
+        },
+        "type": "match",
+        "count": 3,
+        "groups": [
+          {
+            "items": [
+              4,
+              5,
+              "tsa/cau-hoi-moi/5"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Trả lời ngắn",
+          "en": "Short answer"
+        },
+        "type": "sa",
+        "count": 4,
+        "groups": [
+          {
+            "items": [
+              "tsa/tsa-giai-tich/17",
+              "tsa/tsa-tu-duy-logic/18",
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "type": "multi",
+        "vi": {
+          "prompt": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ và có đạo hàm $f'(x) = x(x - 1)^2(x + 2)^3$ với mọi $x \\in \\mathbb{R}$. Chọn **tất cả** các khẳng định đúng trong các khẳng định sau:",
+          "options": [
+            "Hàm số $f(x)$ có đúng $2$ điểm cực trị.",
+            "Hàm số $f(x)$ đồng biến trên khoảng $(0; +\\infty)$.",
+            "$f(1) > f(2)$.",
+            "Điểm $x = 1$ là điểm cực tiểu của hàm số $f(x)$."
+          ],
+          "answer": "A B",
+          "solution": "Ta giải phương trình $f'(x) = 0 \\Leftrightarrow x(x - 1)^2(x + 2)^3 = 0 \\Leftrightarrow x \\in \\{-2; 0; 1\\}$.\nXét bậc của từng nghiệm:\n- $x = -2$ là nghiệm bội lẻ (bội $3$) nên $f'(x)$ đổi dấu từ dương sang âm khi đi qua $x = -2$ $\\Rightarrow x = -2$ là điểm cực đại.\n- $x = 0$ là nghiệm bội lẻ (bội $1$) nên $f'(x)$ đổi dấu từ âm sang dương khi đi qua $x = 0$ $\\Rightarrow x = 0$ là điểm cực tiểu.\n- $x = 1$ là nghiệm bội chẵn (bội $2$) nên $f'(x)$ không đổi dấu khi đi qua $x = 1$ $\\Rightarrow x = 1$ không phải là điểm cực trị.\n\nKiểm tra từng mệnh đề:\n- **A đúng:** Hàm số có đúng $2$ điểm cực trị là $x = -2$ và $x = 0$.\n- **B đúng:** Trên khoảng $(0; +\\infty)$, ta có $f'(x) \\ge 0$ và $f'(x) = 0$ chỉ tại một điểm hữu hạn $x = 1$, nên $f(x)$ đồng biến trên $(0; +\\infty)$.\n- **C sai:** Vì $f(x)$ đồng biến trên $(0; +\\infty)$ và $1 < 2$ nên $f(1) < f(2)$.\n- **D sai:** $x = 1$ không phải điểm cực trị.\nVậy các khẳng định đúng là **A** và **B**."
+        },
+        "en": {
+          "prompt": "Let $f(x)$ be a continuous function on $\\mathbb{R}$ with derivative $f'(x) = x(x - 1)^2(x + 2)^3$ for all $x \\in \\mathbb{R}$. Select **all** correct statements among the following:",
+          "options": [
+            "The function $f(x)$ has exactly $2$ local extrema.",
+            "The function $f(x)$ is strictly increasing on the interval $(0; +\\infty)$.",
+            "$f(1) > f(2)$.",
+            "The point $x = 1$ is a local minimum of $f(x)$."
+          ],
+          "answer": "A B",
+          "solution": "Solving $f'(x) = 0 \\Leftrightarrow x(x - 1)^2(x + 2)^3 = 0 \\Leftrightarrow x \\in \\{-2, 0, 1\\}$.\nAnalyzing the multiplicity of each root:\n- $x = -2$ has odd multiplicity ($3$), and $f'(x)$ changes sign from positive to negative across $x = -2$, so $x = -2$ is a local maximum.\n- $x = 0$ has odd multiplicity ($1$), and $f'(x)$ changes sign from negative to positive across $x = 0$, so $x = 0$ is a local minimum.\n- $x = 1$ has even multiplicity ($2$), so $f'(x)$ does not change sign across $x = 1$; thus $x = 1$ is not a local extremum.\n\nEvaluating each option:\n- **A is correct:** $f(x)$ has exactly $2$ local extrema ($x = -2$ and $x = 0$).\n- **B is correct:** For $x \\in (0; +\\infty)$, $f'(x) \\ge 0$ with equality only at the isolated point $x = 1$, so $f(x)$ is strictly increasing on $(0; +\\infty)$.\n- **C is incorrect:** Since $f$ is strictly increasing on $(0; +\\infty)$ and $1 < 2$, we have $f(1) < f(2)$.\n- **D is incorrect:** $x = 1$ is not an extremum.\nHence, the correct options are **A** and **B**."
+        }
+      },
+      {
+        "type": "multi",
+        "vi": {
+          "prompt": "Cho hai số thực dương $a, b$ đều khác $1$ và thỏa mãn bất đẳng thức $\\log_a b > 1$. Chọn **tất cả** các khẳng định luôn đúng:",
+          "options": [
+            "$a > 1$ khi và chỉ khi $b > 1$.",
+            "$(a - 1)(b - a) > 0$.",
+            "$\\log_b a > 1$.",
+            "$a + b > 2$."
+          ],
+          "answer": "A B",
+          "solution": "Ta biến đổi bất đẳng thức đã cho:\n\n$$\n\\log_a b > 1 \\Leftrightarrow \\log_a b - \\log_a a > 0 \\Leftrightarrow \\log_a \\left(\\frac{b}{a}\\right) > 0\n$$\n\nXét hai trường hợp của cơ số $a > 0, a \\ne 1$:\n- **Trường hợp 1:** Nếu $a > 1$, hàm số $y = \\log_a x$ đồng biến nên $\\frac{b}{a} > 1 \\Leftrightarrow b > a > 1$. Khi đó $a - 1 > 0$ và $b - a > 0$.\n- **Trường hợp 2:** Nếu $0 < a < 1$, hàm số $y = \\log_a x$ nghịch biến nên $0 < \\frac{b}{a} < 1 \\Leftrightarrow 0 < b < a < 1$. Khi đó $a - 1 < 0$ và $b - a < 0$.\n\nKiểm tra các khẳng định:\n- **A đúng:** Trong cả hai trường hợp, $a > 1 \\Leftrightarrow b > 1$ (và $0 < a < 1 \\Leftrightarrow 0 < b < 1$).\n- **B đúng:** Trong cả hai trường hợp, $a - 1$ và $b - a$ luôn cùng dấu nên $(a - 1)(b - a) > 0$.\n- **C sai:** Vì $\\log_b a = \\frac{1}{\\log_a b}$ và $\\log_a b > 1$ nên $0 < \\log_b a < 1$.\n- **D sai:** Trong trường hợp $0 < b < a < 1$, ta có $a + b < 2$.\nVậy các khẳng định đúng là **A** và **B**."
+        },
+        "en": {
+          "prompt": "Let $a$ and $b$ be positive real numbers different from $1$ such that $\\log_a b > 1$. Select **all** statements that are always true:",
+          "options": [
+            "$a > 1$ if and only if $b > 1$.",
+            "$(a - 1)(b - a) > 0$.",
+            "$\\log_b a > 1$.",
+            "$a + b > 2$."
+          ],
+          "answer": "A B",
+          "solution": "Rewriting the given inequality:\n\n$$\n\\log_a b > 1 \\Leftrightarrow \\log_a b - \\log_a a > 0 \\Leftrightarrow \\log_a \\left(\\frac{b}{a}\\right) > 0\n$$\n\nWe consider two cases for the base $a > 0, a \\ne 1$:\n- **Case 1:** If $a > 1$, the logarithm base $a$ is strictly increasing, so $\\frac{b}{a} > 1 \\Leftrightarrow b > a > 1$. Here $a - 1 > 0$ and $b - a > 0$.\n- **Case 2:** If $0 < a < 1$, the logarithm base $a$ is strictly decreasing, so $0 < \\frac{b}{a} < 1 \\Leftrightarrow 0 < b < a < 1$. Here $a - 1 < 0$ and $b - a < 0$.\n\nChecking each option:\n- **A is true:** In both cases, $a > 1 \\Leftrightarrow b > 1$.\n- **B is true:** In both cases, $a - 1$ and $b - a$ have the exact same sign, so $(a - 1)(b - a) > 0$.\n- **C is false:** Since $\\log_b a = \\frac{1}{\\log_a b}$ and $\\log_a b > 1$, we get $0 < \\log_b a < 1$.\n- **D is false:** In Case 2 ($0 < b < a < 1$), we have $a + b < 2$.\nTherefore, the correct choices are **A** and **B**."
+        }
+      },
+      {
+        "type": "multi",
+        "vi": {
+          "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi tâm $O$, đồng thời thỏa mãn $SA = SC$ và $SB = SD$. Chọn **tất cả** các khẳng định đúng:",
+          "options": [
+            "Đường thẳng $SO$ vuông góc với mặt phẳng $(ABCD)$.",
+            "Mặt phẳng $(SAC)$ vuông góc với mặt phẳng $(SBD)$.",
+            "Góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ bằng góc $\\widehat{SCO}$.",
+            "Tứ giác $ABCD$ bắt buộc phải là hình vuông."
+          ],
+          "answer": "A B C",
+          "solution": "Vì $ABCD$ là hình thoi tâm $O$ nên $O$ là trung điểm của hai đường chéo $AC$ và $BD$, đồng thời $AC \\perp BD$.\n- Xét tam giác $SAC$ cân tại $S$ (do $SA = SC$) có $SO$ là đường trung tuyến nên $SO \\perp AC$.\n- Xét tam giác $SBD$ cân tại $S$ (do $SB = SD$) có $SO$ là đường trung tuyến nên $SO \\perp BD$.\n\nKiểm tra từng mệnh đề:\n- **A đúng:** Vì $SO \\perp AC$ và $SO \\perp BD$ nên $SO \\perp (ABCD)$.\n- **B đúng:** Ta có $AC \\perp BD$ và $AC \\perp SO \\Rightarrow AC \\perp (SBD)$. Mà $AC \\subset (SAC)$ nên $(SAC) \\perp (SBD)$.\n- **C đúng:** Do $SO \\perp (ABCD)$ tại $O$ nên hình chiếu vuông góc của $SC$ lên $(ABCD)$ là $OC$. Suy ra góc giữa $SC$ và $(ABCD)$ là $\\widehat{SCO}$.\n- **D sai:** Các giả thiết trên hoàn toàn thỏa mãn với một hình thoi $ABCD$ bất kỳ không cần có góc vuông.\nVậy các khẳng định đúng là **A**, **B** và **C**."
+        },
+        "en": {
+          "prompt": "Let $S.ABCD$ be a pyramid whose base $ABCD$ is a rhombus with center $O$, satisfying $SA = SC$ and $SB = SD$. Select **all** correct statements:",
+          "options": [
+            "The line $SO$ is perpendicular to the plane $(ABCD)$.",
+            "The plane $(SAC)$ is perpendicular to the plane $(SBD)$.",
+            "The angle between line $SC$ and plane $(ABCD)$ is $\\widehat{SCO}$.",
+            "The quadrilateral $ABCD$ must be a square."
+          ],
+          "answer": "A B C",
+          "solution": "Since $ABCD$ is a rhombus with center $O$, $O$ is the midpoint of both diagonals $AC$ and $BD$, and $AC \\perp BD$.\n- In isosceles triangle $SAC$ ($SA = SC$), median $SO$ is also an altitude, so $SO \\perp AC$.\n- In isosceles triangle $SBD$ ($SB = SD$), median $SO$ is also an altitude, so $SO \\perp BD$.\n\nEvaluating each option:\n- **A is correct:** Since $SO \\perp AC$ and $SO \\perp BD$, it follows that $SO \\perp (ABCD)$.\n- **B is correct:** Since $AC \\perp BD$ and $AC \\perp SO$, we have $AC \\perp (SBD)$. Because $AC \\subset (SAC)$, $(SAC) \\perp (SBD)$.\n- **C is correct:** Since $SO \\perp (ABCD)$ at $O$, the orthogonal projection of $SC$ onto $(ABCD)$ is $OC$, so the angle between $SC$ and $(ABCD)$ is $\\widehat{SCO}$.\n- **D is incorrect:** All given conditions hold for any general rhombus $ABCD$ without requiring right angles.\nThus, the correct options are **A**, **B**, and **C**."
+        }
+      },
+      {
+        "type": "match",
+        "vi": {
+          "prompt": "Xét phương trình mũ $m \\cdot 4^x - 2^{x+2} + 1 = 0$ với $m$ là tham số thực. Hãy ghép mỗi điều kiện của tham số $m$ ở cột bên trái với kết luận đúng về số nghiệm thực của phương trình ở cột bên phải:\n\n**Cột trái (Điều kiện của $m$):**\n- **1.** $m > 4$\n- **2.** $m = 4$\n- **3.** $0 < m < 4$\n- **4.** $m \\le 0$\n\n**Cột phải (Kết luận về nghiệm):**\n- **A.** Phương trình có hai nghiệm thực phân biệt.\n- **B.** Phương trình vô nghiệm.\n- **C.** Phương trình có ba nghiệm thực phân biệt.\n- **D.** Phương trình có đúng một nghiệm thực và nghiệm đó nhỏ hơn $-1$.\n- **E.** Phương trình có nghiệm thực duy nhất $x = -1$.\n- **F.** Phương trình có vô số nghiệm thực.",
+          "options": [],
+          "answer": "1–B, 2–E, 3–A, 4–D",
+          "solution": "Đặt $t = 2^x$ ($t > 0$). Phương trình trở thành:\n\n$$\nm t^2 - 4t + 1 = 0 \\quad (*)\n$$\n\nMỗi nghiệm dương $t > 0$ của $(*)$ cho tương ứng duy nhất một nghiệm thực $x = \\log_2 t$.\n- **Với $m = 0$:** $(*) \\Leftrightarrow -4t + 1 = 0 \\Leftrightarrow t = \\frac{1}{4} > 0$, cho $1$ nghiệm thực $x = -2$.\n- **Với $m < 0$:** Phương trình bậc hai $(*)$ có hệ số $a \\cdot c = m \\cdot 1 = m < 0$ nên luôn có hai nghiệm trái dấu ($t_1 < 0 < t_2$), tức có đúng $1$ nghiệm dương $t_2 > 0$, suy ra phương trình ban đầu có đúng $1$ nghiệm thực. Gộp lại, với **4. $m \\le 0$** phương trình có đúng một nghiệm thực (**D**).\n- **Với $m > 0$:** Ta có $\\Delta' = 4 - m$, tổng hai nghiệm $S = \\frac{4}{m} > 0$ và tích hai nghiệm $P = \\frac{1}{m} > 0$.\n - Khi **1. $m > 4$:** $\\Delta' < 0 \\Rightarrow (*)$ vô nghiệm (**B**).\n - Khi **2. $m = 4$:** $\\Delta' = 0 \\Rightarrow (*)$ có nghiệm kép $t = \\frac{1}{2} > 0 \\Rightarrow x = \\log_2\\left(\\frac{1}{2}\\right) = -1$ (**E**).\n - Khi **3. $0 < m < 4$:** $\\Delta' > 0, S > 0, P > 0 \\Rightarrow (*)$ có hai nghiệm dương phân biệt, nên phương trình ban đầu có hai nghiệm thực phân biệt (**A**).\n\nKết quả ghép nối: **1–B, 2–E, 3–A, 4–D**.\n\nĐể phân biệt D với E, khi $m\\le0$ và $t>0$, phương trình cho $4t=1+mt^2\\le1$, nên $x\\le-2$."
+        },
+        "en": {
+          "prompt": "Consider the exponential equation $m \\cdot 4^x - 2^{x+2} + 1 = 0$, where $m$ is a real parameter. Match each condition on $m$ in the left column with the corresponding conclusion about the real solutions of the equation in the right column:\n\n**Left Column (Condition on $m$):**\n- **1.** $m > 4$\n- **2.** $m = 4$\n- **3.** $0 < m < 4$\n- **4.** $m \\le 0$\n\n**Right Column (Conclusion on solutions):**\n- **A.** The equation has two distinct real solutions.\n- **B.** The equation has no real solutions.\n- **C.** The equation has three distinct real solutions.\n- **D.** The equation has exactly one real solution, and it is less than $-1$.\n- **E.** The equation has a unique real solution $x = -1$.\n- **F.** The equation has infinitely many real solutions.",
+          "options": [],
+          "answer": "1–B, 2–E, 3–A, 4–D",
+          "solution": "Let $t = 2^x$ ($t > 0$). The equation becomes:\n\n$$\nm t^2 - 4t + 1 = 0 \\quad (*)\n$$\n\nEach positive root $t > 0$ of $(*)$ corresponds bijectively to one real solution $x = \\log_2 t$.\n- **For $m = 0$:** $(*) \\Leftrightarrow -4t + 1 = 0 \\Leftrightarrow t = \\frac{1}{4} > 0$, giving $1$ real solution $x = -2$.\n- **For $m < 0$:** Since $a \\cdot c = m < 0$, the quadratic $(*)$ has two roots of opposite signs ($t_1 < 0 < t_2$), so there is exactly $1$ positive root $t_2 > 0$, yielding $1$ real solution. Combining with $m = 0$, for **4. $m \\le 0$** the equation has exactly one real solution (**D**).\n- **For $m > 0$:** The reduced discriminant is $\\Delta' = 4 - m$, the sum of roots is $S = \\frac{4}{m} > 0$, and the product is $P = \\frac{1}{m} > 0$.\n - If **1. $m > 4$:** $\\Delta' < 0 \\Rightarrow (*)$ has no real roots (**B**).\n - If **2. $m = 4$:** $\\Delta' = 0 \\Rightarrow (*)$ has a repeated positive root $t = \\frac{1}{2} > 0 \\Rightarrow x = \\log_2\\left(\\frac{1}{2}\\right) = -1$ (**E**).\n - If **3. $0 < m < 4$:** $\\Delta' > 0, S > 0, P > 0 \\Rightarrow (*)$ has two distinct positive roots, so the original equation has two distinct real solutions (**A**).\n\nMatching: **1–B, 2–E, 3–A, 4–D**.\n\nTo distinguish D from E, if $m\\le0$ and $t>0$, then $4t=1+mt^2\\le1$, so $x\\le-2$."
+        }
+      },
+      {
+        "type": "match",
+        "vi": {
+          "prompt": "Hãy ghép mỗi tích phân xác định ở cột bên trái với giá trị đúng của nó ở cột bên phải:\n\n**Cột trái (Tích phân):**\n- **1.** $I_1 = \\int_{0}^{\\frac{\\pi}{2}} \\sin^3 x \\cos x \\, dx$\n- **2.** $I_2 = \\int_{1}^{e} \\frac{\\ln x}{x} \\, dx$\n- **3.** $I_3 = \\int_{0}^{1} x e^{x^2} \\, dx$\n- **4.** $I_4 = \\int_{0}^{1} \\frac{2x + 1}{x^2 + x + 1} \\, dx$\n\n**Cột phải (Giá trị):**\n- **A.** $\\frac{1}{2}$\n- **B.** $\\ln 3$\n- **C.** $\\frac{1}{4}$\n- **D.** $\\frac{e}{2}$\n- **E.** $1$\n- **F.** $\\frac{e - 1}{2}$",
+          "options": [],
+          "answer": "1–C, 2–A, 3–F, 4–B",
+          "solution": "Tính giá trị từng tích phân bằng phương pháp đổi biến số:\n1. Đặt $u = \\sin x \\Rightarrow du = \\cos x \\, dx$. Đổi cận: $x = 0 \\Rightarrow u = 0$; $x = \\frac{\\pi}{2} \\Rightarrow u = 1$:\n\n$$\nI_1 = \\int_{0}^{1} u^3 \\, du = \\left.\\frac{u^4}{4}\\right|_{0}^{1} = \\frac{1}{4} \\quad (\\text{ghép với } \\mathbf{C})\n$$\n\n2. Đặt $u = \\ln x \\Rightarrow du = \\frac{dx}{x}$. Đổi cận: $x = 1 \\Rightarrow u = 0$; $x = e \\Rightarrow u = 1$:\n\n$$\nI_2 = \\int_{0}^{1} u \\, du = \\left.\\frac{u^2}{2}\\right|_{0}^{1} = \\frac{1}{2} \\quad (\\text{ghép với } \\mathbf{A})\n$$\n\n3. Đặt $u = x^2 \\Rightarrow du = 2x \\, dx$. Đổi cận: $x = 0 \\Rightarrow u = 0$; $x = 1 \\Rightarrow u = 1$:\n\n$$\nI_3 = \\frac{1}{2} \\int_{0}^{1} e^u \\, du = \\left.\\frac{e^u}{2}\\right|_{0}^{1} = \\frac{e - 1}{2} \\quad (\\text{ghép với } \\mathbf{F})\n$$\n\n4. Đặt $u = x^2 + x + 1 \\Rightarrow du = (2x + 1) \\, dx$. Đổi cận: $x = 0 \\Rightarrow u = 1$; $x = 1 \\Rightarrow u = 3$:\n\n$$\nI_4 = \\int_{1}^{3} \\frac{du}{u} = \\left.\\ln|u|\\right|_{1}^{3} = \\ln 3 - \\ln 1 = \\ln 3 \\quad (\\text{ghép với } \\mathbf{B})\n$$\n\nKết quả ghép nối: **1–C, 2–A, 3–F, 4–B**."
+        },
+        "en": {
+          "prompt": "Match each definite integral in the left column with its exact value in the right column:\n\n**Left Column (Integrals):**\n- **1.** $I_1 = \\int_{0}^{\\frac{\\pi}{2}} \\sin^3 x \\cos x \\, dx$\n- **2.** $I_2 = \\int_{1}^{e} \\frac{\\ln x}{x} \\, dx$\n- **3.** $I_3 = \\int_{0}^{1} x e^{x^2} \\, dx$\n- **4.** $I_4 = \\int_{0}^{1} \\frac{2x + 1}{x^2 + x + 1} \\, dx$\n\n**Right Column (Values):**\n- **A.** $\\frac{1}{2}$\n- **B.** $\\ln 3$\n- **C.** $\\frac{1}{4}$\n- **D.** $\\frac{e}{2}$\n- **E.** $1$\n- **F.** $\\frac{e - 1}{2}$",
+          "options": [],
+          "answer": "1–C, 2–A, 3–F, 4–B",
+          "solution": "We evaluate each integral using substitution:\n1. Let $u = \\sin x \\Rightarrow du = \\cos x \\, dx$. As $x$ goes from $0$ to $\\frac{\\pi}{2}$, $u$ goes from $0$ to $1$:\n\n$$\nI_1 = \\int_{0}^{1} u^3 \\, du = \\left.\\frac{u^4}{4}\\right|_{0}^{1} = \\frac{1}{4} \\quad (\\text{matches } \\mathbf{C})\n$$\n\n2. Let $u = \\ln x \\Rightarrow du = \\frac{dx}{x}$. As $x$ goes from $1$ to $e$, $u$ goes from $0$ to $1$:\n\n$$\nI_2 = \\int_{0}^{1} u \\, du = \\left.\\frac{u^2}{2}\\right|_{0}^{1} = \\frac{1}{2} \\quad (\\text{matches } \\mathbf{A})\n$$\n\n3. Let $u = x^2 \\Rightarrow du = 2x \\, dx$. As $x$ goes from $0$ to $1$, $u$ goes from $0$ to $1$:\n\n$$\nI_3 = \\frac{1}{2} \\int_{0}^{1} e^u \\, du = \\left.\\frac{e^u}{2}\\right|_{0}^{1} = \\frac{e - 1}{2} \\quad (\\text{matches } \\mathbf{F})\n$$\n\n4. Let $u = x^2 + x + 1 \\Rightarrow du = (2x + 1) \\, dx$. As $x$ goes from $0$ to $1$, $u$ goes from $1$ to $3$:\n\n$$\nI_4 = \\int_{1}^{3} \\frac{du}{u} = \\left.\\ln|u|\\right|_{1}^{3} = \\ln 3 - \\ln 1 = \\ln 3 \\quad (\\text{matches } \\mathbf{B})\n$$\n\nMatching: **1–C, 2–A, 3–F, 4–B**."
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Từ tập hợp $A = \\{1; 2; 3; 4; 5; 6\\}$, có thể lập được bao nhiêu số tự nhiên có $4$ chữ số đôi một khác nhau sao cho số đó chia hết cho $5$ và lớn hơn $3000$?",
+          "options": [],
+          "answer": "36",
+          "solution": "Gọi số tự nhiên có $4$ chữ số đôi một khác nhau cần lập là $\\overline{abcd}$ với $a, b, c, d \\in A$ và đôi một phân biệt.\n- Vì $\\overline{abcd}$ chia hết cho $5$ và các chữ số lấy từ $A = \\{1; 2; 3; 4; 5; 6\\}$ nên chữ số tận cùng bắt buộc là $d = 5$ (có $1$ cách chọn).\n- Vì $\\overline{abcd} > 3000$ nên $a \\ge 3$, tức $a \\in \\{3; 4; 5; 6\\}$. Tuy nhiên $a \\ne d = 5$, nên $a \\in \\{3; 4; 6\\}$ (có $3$ cách chọn).\n- Chọn $b$ từ $4$ chữ số còn lại của $A \\setminus \\{a, d\\}$: có $4$ cách chọn.\n- Chọn $c$ từ $3$ chữ số còn lại của $A \\setminus \\{a, b, d\\}$: có $3$ cách chọn.\n\nTheo quy tắc nhân, số các số tự nhiên thỏa mãn yêu cầu bài toán là:\n\n$$\n1 \\times 3 \\times 4 \\times 3 = 36.\n$$"
+        },
+        "en": {
+          "prompt": "How many $4$-digit natural numbers with distinct digits can be formed from the set $A = \\{1, 2, 3, 4, 5, 6\\}$ such that the number is divisible by $5$ and greater than $3000$?",
+          "options": [],
+          "answer": "36",
+          "solution": "Let the $4$-digit number be $\\overline{abcd}$ where $a, b, c, d \\in A$ are pairwise distinct.\n- Since $\\overline{abcd}$ is divisible by $5$ and formed from $A = \\{1, 2, 3, 4, 5, 6\\}$, the units digit must be $d = 5$ ($1$ choice).\n- Since $\\overline{abcd} > 3000$, we must have $a \\ge 3$, so $a \\in \\{3, 4, 5, 6\\}$. Because $a \\ne d = 5$, we have $a \\in \\{3, 4, 6\\}$ ($3$ choices).\n- Choose $b$ from the remaining $4$ digits in $A \\setminus \\{a, d\\}$: $4$ choices.\n- Choose $c$ from the remaining $3$ digits in $A \\setminus \\{a, b, d\\}$: $3$ choices.\n\nBy the Multiplication Principle, the total number of valid integers is:\n\n$$\n1 \\times 3 \\times 4 \\times 3 = 36.\n$$"
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Cho hai số thực $x, y$ thỏa mãn phương trình $x^2 + y^2 - 4x - 6y + 12 = 0$. Tìm giá trị lớn nhất của biểu thức $P = 3x + 4y$.",
+          "options": [],
+          "answer": "23",
+          "solution": "Biến đổi phương trình giả thiết về dạng chính tắc:\n\n$$\n(x^2 - 4x + 4) + (y^2 - 6y + 9) = 1 \\Leftrightarrow (x - 2)^2 + (y - 3)^2 = 1\n$$\n\nTrong mặt phẳng tọa độ $Oxy$, tập hợp các điểm $M(x; y)$ thỏa mãn phương trình trên là đường tròn $(C)$ có tâm $I(2; 3)$ và bán kính $R = 1$.\nBiểu thức $P = 3x + 4y$ tương đương với điểm $M(x; y)$ nằm trên đường thẳng $\\Delta: 3x + 4y - P = 0$.\nTồn tại cặp số thực $(x; y)$ thỏa mãn đề bài khi và chỉ khi đường thẳng $\\Delta$ và đường tròn $(C)$ có điểm chung:\n\n$$\nd(I, \\Delta) \\le R \\Leftrightarrow \\frac{|3 \\cdot 2 + 4 \\cdot 3 - P|}{\\sqrt{3^2 + 4^2}} \\le 1 \\Leftrightarrow \\frac{|18 - P|}{5} \\le 1 \\Leftrightarrow |P - 18| \\le 5 \\Leftrightarrow 13 \\le P \\le 23\n$$\n\nDấu bằng xảy ra tại $P = 23$ khi $x = 2 + \\frac{3}{5} = \\frac{13}{5}$ và $y = 3 + \\frac{4}{5} = \\frac{19}{5}$.\nVậy giá trị lớn nhất của $P$ là $23$."
+        },
+        "en": {
+          "prompt": "Let $x$ and $y$ be real numbers satisfying $x^2 + y^2 - 4x - 6y + 12 = 0$. Find the maximum value of the expression $P = 3x + 4y$.",
+          "options": [],
+          "answer": "23",
+          "solution": "Completing the square in the given equation yields:\n\n$$\n(x^2 - 4x + 4) + (y^2 - 6y + 9) = 1 \\Leftrightarrow (x - 2)^2 + (y - 3)^2 = 1\n$$\n\nIn the Cartesian plane $Oxy$, the locus of points $M(x; y)$ is the circle $(C)$ with center $I(2; 3)$ and radius $R = 1$.\nThe value $P = 3x + 4y$ exists if and only if the line $\\Delta: 3x + 4y - P = 0$ intersects or is tangent to the circle $(C)$:\n\n$$\nd(I, \\Delta) \\le R \\Leftrightarrow \\frac{|3(2) + 4(3) - P|}{\\sqrt{3^2 + 4^2}} \\le 1 \\Leftrightarrow \\frac{|18 - P|}{5} \\le 1 \\Leftrightarrow |P - 18| \\le 5 \\Leftrightarrow 13 \\le P \\le 23\n$$\n\nEquality holds for $P = 23$ when $x = \\frac{13}{5}$ and $y = \\frac{19}{5}$.\nThus, the maximum value of $P$ is $23$."
+        }
+      }
+    ]
+  },
+  {
+    "id": "spt",
+    "name": "SPT",
+    "minutes": 90,
+    "format": {
+      "vi": "Số câu và thang điểm theo đề tham khảo Toán SPT 2025. Thông báo SPT 2027 quy định tổng 90 phút, làm trắc nghiệm trên máy rồi chuyển sang phần tự luận trên giấy. Khi luyện, hãy chốt phần I và II trước khi chuyển sang phần III và IV.",
+      "en": "Question counts and marks follow the 2025 SPT maths sample. The 2027 notice specifies 90 minutes in total, with computer-based objective questions followed by answers written on paper. When practising, finish sections I and II before moving on to sections III and IV."
+    },
+    "sources": [
+      {
+        "url": "https://khaothi.hnue.edu.vn/tin-tuc/thong-bao-ve-ky-thi-spt-2027",
+        "title": {
+          "vi": "Thông báo SPT 2027 của ĐH Sư phạm Hà Nội",
+          "en": "HNUE’s 2027 SPT notice"
+        }
+      },
+      {
+        "url": "https://navi.edu.vn/thu-vien/wp-content/uploads/2024/11/de-tham-khao-ky-thi-danh-gia-nang-luc-dai-hoc-su-pham-ha-noi-nam-2025-mon-toan.pdf",
+        "title": {
+          "vi": "Đề tham khảo Toán SPT 2025 của ĐH Sư phạm Hà Nội",
+          "en": "HNUE’s 2025 maths reference paper"
+        }
+      },
+      {
+        "url": "https://tuyensinh.hnue.edu.vn/tin-tuc/de-thi-tham-khao-spt-2026-576",
+        "title": {
+          "vi": "Đề và đáp án tham khảo SPT 2026",
+          "en": "SPT 2026 sample papers and answers"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "vi": "Phần I. Chọn một phương án · 4 điểm",
+          "en": "Section I. Single choice · 4 marks"
+        },
+        "type": "mc",
+        "count": 16,
+        "groups": [
+          {
+            "items": [
+              "spt/cau-hoi-moi/1",
+              "spt/cau-hoi-moi/2",
+              "vact/vact-dai-so-phuong-trinh/8",
+              "vact/vact-dai-so-phuong-trinh/12",
+              "vact/vact-ham-so-giai-tich/5",
+              "vact/vact-ham-so-giai-tich/11",
+              "vact/vact-ham-so-giai-tich/17",
+              "vact/vact-mu-logarit-day-so/3",
+              "vact/vact-mu-logarit-day-so/7",
+              "vact/vact-mu-logarit-day-so/15",
+              "vact/vact-hinh-hoc/8",
+              "vact/vact-hinh-hoc/10",
+              "vact/vact-hinh-hoc/16",
+              "vact/vact-xac-suat-thong-ke/4",
+              "vact/vact-xac-suat-thong-ke/9",
+              "vact/vact-xac-suat-thong-ke/16"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Phần II. Đúng hoặc sai · 2 điểm",
+          "en": "Section II. True or false · 2 marks"
+        },
+        "type": "tf",
+        "count": 2,
+        "groups": [
+          {
+            "items": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Phần III. Ghi đáp số · 1 điểm",
+          "en": "Section III. Short answer · 1 mark"
+        },
+        "type": "sa",
+        "count": 4,
+        "groups": [
+          {
+            "items": [
+              "spt/cau-hoi-moi/4",
+              "hsa/hsa-xu-li-so-lieu/16",
+              "hsa/hsa-ham-so-dao-ham/18",
+              "hsa/hsa-hinh-khong-gian/18"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Phần IV. Trình bày lời giải · 3 điểm",
+          "en": "Section IV. Written response · 3 marks"
+        },
+        "type": "tl",
+        "count": 3,
+        "groups": [
+          {
+            "items": [
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "type": "tf",
+        "vi": {
+          "prompt": "Cho hàm số $f(x) = \\ln(x^2 + 1) - x$. Xét tính đúng sai của bốn mệnh đề sau:",
+          "options": [
+            "Tập xác định của hàm số $f(x)$ là $\\mathbb{R}$.",
+            "Đạo hàm của hàm số là $f'(x) = \\frac{2x - 1}{x^2 + 1}$.",
+            "Hàm số $f(x)$ nghịch biến trên toàn bộ $\\mathbb{R}$.",
+            "Giá trị lớn nhất của hàm số $f(x)$ trên đoạn $[0; 2]$ bằng $\\ln 5 - 2$."
+          ],
+          "answer": "Đ S Đ S",
+          "solution": "- **Mệnh đề 1 (Đúng):** Vì $x^2 + 1 \\ge 1 > 0$ với mọi $x \\in \\mathbb{R}$ nên hàm số xác định trên toàn bộ $\\mathbb{R}$.\n- **Mệnh đề 2 (Sai):** Đạo hàm đúng của hàm số là:\n\n$$\nf'(x) = \\frac{(x^2 + 1)'}{x^2 + 1} - 1 = \\frac{2x}{x^2 + 1} - 1 = \\frac{-x^2 + 2x - 1}{x^2 + 1} = \\frac{-(x - 1)^2}{x^2 + 1}\n$$\n\n- **Mệnh đề 3 (Đúng):** Ta có $f'(x) = \\frac{-(x - 1)^2}{x^2 + 1} \\le 0$ với mọi $x \\in \\mathbb{R}$ và $f'(x) = 0$ chỉ tại một điểm duy nhất $x = 1$, nên hàm số nghịch biến trên $\\mathbb{R}$.\n- **Mệnh đề 4 (Sai):** Vì hàm số nghịch biến trên đoạn $[0; 2]$ nên giá trị lớn nhất trên $[0; 2]$ đạt tại $x = 0$: $\\max_{[0; 2]} f(x) = f(0) = \\ln(0^2 + 1) - 0 = 0$ (còn $\\ln 5 - 2 = f(2)$ là giá trị nhỏ nhất).\nVậy thứ tự đúng sai là: **Đ S Đ S**."
+        },
+        "en": {
+          "prompt": "Consider the function $f(x) = \\ln(x^2 + 1) - x$. Determine whether each of the following four statements is True (T) or False (F):",
+          "options": [
+            "The domain of the function $f(x)$ is $\\mathbb{R}$.",
+            "The derivative of the function is $f'(x) = \\frac{2x - 1}{x^2 + 1}$.",
+            "The function $f(x)$ is decreasing on the entire real line $\\mathbb{R}$.",
+            "The maximum value of $f(x)$ on the closed interval $[0; 2]$ is $\\ln 5 - 2$."
+          ],
+          "answer": "T F T F",
+          "solution": "- **Statement 1 (True):** Since $x^2 + 1 \\ge 1 > 0$ for all $x \\in \\mathbb{R}$, the domain of $f(x)$ is $\\mathbb{R}$.\n- **Statement 2 (False):** Differentiating properly gives:\n\n$$\nf'(x) = \\frac{2x}{x^2 + 1} - 1 = \\frac{-x^2 + 2x - 1}{x^2 + 1} = \\frac{-(x - 1)^2}{x^2 + 1}\n$$\n\n- **Statement 3 (True):** Since $f'(x) = \\frac{-(x - 1)^2}{x^2 + 1} \\le 0$ for all $x \\in \\mathbb{R}$ with equality only at $x = 1$, $f(x)$ is strictly decreasing on $\\mathbb{R}$.\n- **Statement 4 (False):** Because $f(x)$ is decreasing on $[0; 2]$, its maximum occurs at $x = 0$: $\\max_{[0; 2]} f(x) = f(0) = \\ln(1) - 0 = 0$ (whereas $\\ln 5 - 2 = f(2)$ is the minimum).\nThus, the sequence is: **T F T F**."
+        }
+      },
+      {
+        "type": "tf",
+        "vi": {
+          "prompt": "Một chất điểm chuyển động thẳng với vận tốc $v(t) = 3t^2 - 12t + 9\\text{ (m/s)}$, trong đó $t \\ge 0$ là thời gian tính bằng giây. Xét tính đúng sai của bốn mệnh đề sau:",
+          "options": [
+            "Gia tốc của chất điểm tại thời điểm $t = 3$ giây bằng $6\\text{ m/s}^2$.",
+            "Trong khoảng thời gian từ $t = 0$ đến $t = 4$ giây, chất điểm đổi chiều chuyển động đúng $1$ lần.",
+            "Độ dịch chuyển của chất điểm từ thời điểm $t = 0$ đến $t = 3$ giây bằng $0\\text{ mét}$.",
+            "Tổng quãng đường chất điểm đi được trong $3$ giây đầu tiên bằng $8\\text{ mét}$."
+          ],
+          "answer": "Đ S Đ Đ",
+          "solution": "- **Mệnh đề 1 (Đúng):** Gia tốc tức thời là $a(t) = v'(t) = 6t - 12$. Tại $t = 3$, $a(3) = 6(3) - 12 = 6\\text{ (m/s}^2)$.\n- **Mệnh đề 2 (Sai):** Ta có $v(t) = 3(t - 1)(t - 3) = 0 \\Leftrightarrow t = 1$ hoặc $t = 3$. Cả hai thời điểm này đều thuộc $(0; 4)$ và $v(t)$ đổi dấu qua cả hai điểm này, nên chất điểm đổi chiều chuyển động $2$ lần.\n- **Mệnh đề 3 (Đúng):** Độ dịch chuyển từ $t = 0$ đến $t = 3$ là:\n\n$$\n\\Delta s = \\int_{0}^{3} (3t^2 - 12t + 9)\\,dt = \\left.\\left(t^3 - 6t^2 + 9t\\right)\\right|_{0}^{3} = (27 - 54 + 27) - 0 = 0\\text{ (m)}\n$$\n\n- **Mệnh đề 4 (Đúng):** Tổng quãng đường đi được trong $3$ giây đầu là:\n\n$$\nS = \\int_{0}^{3} |3t^2 - 12t + 9|\\,dt = \\int_{0}^{1} (3t^2 - 12t + 9)\\,dt + \\int_{1}^{3} (-3t^2 + 12t - 9)\\,dt\n$$\n\n$$\nS = \\left.\\left(t^3 - 6t^2 + 9t\\right)\\right|_{0}^{1} - \\left.\\left(t^3 - 6t^2 + 9t\\right)\\right|_{1}^{3} = (1 - 6 + 9) - (0 - 4) = 4 + 4 = 8\\text{ (m)}\n$$\n\nVậy thứ tự đúng sai là: **Đ S Đ Đ**."
+        },
+        "en": {
+          "prompt": "A particle moves along a straight line with velocity $v(t) = 3t^2 - 12t + 9\\text{ (m/s)}$, where $t \\ge 0$ is time in seconds. Determine whether each of the following four statements is True (T) or False (F):",
+          "options": [
+            "The acceleration of the particle at time $t = 3$ seconds is $6\\text{ m/s}^2$.",
+            "During the time interval from $t = 0$ to $t = 4$ seconds, the particle reverses its direction of motion exactly once.",
+            "The displacement of the particle from $t = 0$ to $t = 3$ seconds is $0\\text{ meters}$.",
+            "The total distance traveled by the particle during the first $3$ seconds is $8\\text{ meters}$."
+          ],
+          "answer": "T F T T",
+          "solution": "- **Statement 1 (True):** The acceleration is $a(t) = v'(t) = 6t - 12$. At $t = 3$, $a(3) = 6(3) - 12 = 6\\text{ m/s}^2$.\n- **Statement 2 (False):** Solving $v(t) = 3(t - 1)(t - 3) = 0$ gives $t = 1$ and $t = 3$. Both lie in $(0; 4)$ and $v(t)$ changes sign across both roots, so the particle reverses direction twice.\n- **Statement 3 (True):** The displacement from $t = 0$ to $t = 3$ is:\n\n$$\n\\Delta s = \\int_{0}^{3} (3t^2 - 12t + 9)\\,dt = \\left.\\left(t^3 - 6t^2 + 9t\\right)\\right|_{0}^{3} = (27 - 54 + 27) - 0 = 0\\text{ m}\n$$\n\n- **Statement 4 (True):** The total distance traveled in the first $3$ seconds is:\n\n$$\nS = \\int_{0}^{3} |3t^2 - 12t + 9|\\,dt = \\int_{0}^{1} (3t^2 - 12t + 9)\\,dt + \\int_{1}^{3} (-3t^2 + 12t - 9)\\,dt\n$$\n\n$$\nS = \\left.\\left(t^3 - 6t^2 + 9t\\right)\\right|_{0}^{1} - \\left.\\left(t^3 - 6t^2 + 9t\\right)\\right|_{1}^{3} = (1 - 6 + 9) - (0 - 4) = 4 + 4 = 8\\text{ m}\n$$\n\nThus, the sequence is: **T F T T**."
+        }
+      },
+      {
+        "type": "tl",
+        "vi": {
+          "prompt": "Cho hàm số $y = x^3 - 3mx^2 + 3(m^2 - 1)x - m^3 + 3m \\quad (1)$, với $m$ là tham số thực.\na) Tìm tọa độ các điểm cực trị của đồ thị hàm số $(1)$ theo $m$ và chứng minh rằng khoảng cách giữa hai điểm cực trị đó luôn không đổi khi $m$ thay đổi.\nb) Tìm tất cả các giá trị thực của tham số $m$ để đồ thị hàm số $(1)$ có hai điểm cực trị $A, B$ sao cho tam giác $OAB$ vuông tại $O$ (với $O$ là gốc tọa độ).",
+          "options": [],
+          "answer": "a) Điểm cực đại $A(m - 1; 2)$, điểm cực tiểu $B(m + 1; -2)$, khoảng cách $AB = 2\\sqrt{5}$.\nb) $m = \\sqrt{5}$ hoặc $m = -\\sqrt{5}$.",
+          "solution": "**a) Tìm tọa độ hai điểm cực trị và chứng minh khoảng cách không đổi:**\nTập xác định: $D = \\mathbb{R}$.\nTính đạo hàm:\n\n$$\ny' = 3x^2 - 6mx + 3(m^2 - 1) = 3\\left[(x - m)^2 - 1\\right] = 3(x - m + 1)(x - m - 1)\n$$\n\nGiải phương trình $y' = 0 \\Leftrightarrow \\left[\\begin{array}{l} x_1 = m - 1 \\\\ x_2 = m + 1 \\end{array}\\right.$.\nNhận xét rằng $x_1 < x_2$ với mọi $m \\in \\mathbb{R}$, và dấu của $y'$ đổi từ dương sang âm qua $x_1$, từ âm sang dương qua $x_2$.\nViết lại hàm số $(1)$ dưới dạng:\n\n$$\ny = (x - m)^3 - 3(x - m)\n$$\n\n- Tại $x_1 = m - 1 \\Rightarrow y_1 = (-1)^3 - 3(-1) = 2$. Suy ra điểm cực đại là $A(m - 1; 2)$.\n- Tại $x_2 = m + 1 \\Rightarrow y_2 = 1^3 - 3(1) = -2$. Suy ra điểm cực tiểu là $B(m + 1; -2)$.\n\nTa có vectơ $\\overrightarrow{AB} = (2; -4)$. Do đó độ dài đoạn thẳng $AB$ là:\n\n$$\nAB = \\sqrt{2^2 + (-4)^2} = \\sqrt{20} = 2\\sqrt{5}\n$$\n\nGiá trị này không phụ thuộc vào $m$, suy ra khoảng cách giữa hai điểm cực trị luôn không đổi bằng $2\\sqrt{5}$.\n\n**b) Tìm $m$ để tam giác $OAB$ vuông tại $O$:**\nTa có $\\overrightarrow{OA} = (m - 1; 2)$ và $\\overrightarrow{OB} = (m + 1; -2)$.\nĐiều kiện để ba điểm $O, A, B$ không thẳng hàng là:\n\n$$\n\\frac{m - 1}{2} \\ne \\frac{m + 1}{-2} \\Leftrightarrow -m + 1 \\ne m + 1 \\Leftrightarrow m \\ne 0\n$$\n\nTam giác $OAB$ vuông tại $O$ khi và chỉ khi $\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = 0$ và $m \\ne 0$:\n\n$$\n(m - 1)(m + 1) + 2 \\cdot (-2) = 0 \\Leftrightarrow m^2 - 1 - 4 = 0 \\Leftrightarrow m^2 = 5 \\Leftrightarrow m = \\pm\\sqrt{5}\n$$\n\nCả hai giá trị $m = \\sqrt{5}$ và $m = -\\sqrt{5}$ đều thỏa mãn $m \\ne 0$.\nVậy các giá trị cần tìm là $m = \\sqrt{5}$ và $m = -\\sqrt{5}$."
+        },
+        "en": {
+          "prompt": "Consider the cubic function $y = x^3 - 3mx^2 + 3(m^2 - 1)x - m^3 + 3m \\quad (1)$, where $m$ is a real parameter.\na) Find the coordinates of the local extrema of the graph of $(1)$ in terms of $m$, and prove that the distance between these two extrema remains constant as $m$ varies.\nb) Find all real values of $m$ such that the two local extrema $A$ and $B$ of the graph of $(1)$ form a right triangle $OAB$ with the right angle at the origin $O$.",
+          "options": [],
+          "answer": "a) Local maximum $A(m - 1; 2)$, local minimum $B(m + 1; -2)$, distance $AB = 2\\sqrt{5}$.\nb) $m = \\sqrt{5}$ or $m = -\\sqrt{5}$.",
+          "solution": "**a) Local extrema and constant distance:**\nThe domain is $D = \\mathbb{R}$.\nDifferentiating $(1)$ gives:\n\n$$\ny' = 3x^2 - 6mx + 3(m^2 - 1) = 3\\left[(x - m)^2 - 1\\right] = 3(x - m + 1)(x - m - 1)\n$$\n\nSetting $y' = 0$ yields $x_1 = m - 1$ and $x_2 = m + 1$. Since $x_1 < x_2$ for all $m \\in \\mathbb{R}$, $y'$ changes sign from positive to negative at $x_1$ and from negative to positive at $x_2$.\nRewriting the function $(1)$ as:\n\n$$\ny = (x - m)^3 - 3(x - m)\n$$\n\n- At $x_1 = m - 1 \\Rightarrow y_1 = (-1)^3 - 3(-1) = 2$, giving the local maximum $A(m - 1; 2)$.\n- At $x_2 = m + 1 \\Rightarrow y_2 = 1^3 - 3(1) = -2$, giving the local minimum $B(m + 1; -2)$.\n\nThe vector $\\overrightarrow{AB} = (2; -4)$, so the distance between $A$ and $B$ is:\n\n$$\nAB = \\sqrt{2^2 + (-4)^2} = \\sqrt{20} = 2\\sqrt{5}\n$$\n\nwhich is independent of $m$, proving that the distance is constant.\n\n**b) Condition for $\\triangle OAB$ to be right-angled at $O$:**\nWe have $\\overrightarrow{OA} = (m - 1; 2)$ and $\\overrightarrow{OB} = (m + 1; -2)$.\nPoints $O, A, B$ are non-collinear if and only if:\n\n$$\n\\frac{m - 1}{2} \\ne \\frac{m + 1}{-2} \\Leftrightarrow m \\ne 0\n$$\n\nTriangle $OAB$ has a right angle at $O$ if and only if $\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = 0$ and $m \\ne 0$:\n\n$$\n(m - 1)(m + 1) + 2(-2) = 0 \\Leftrightarrow m^2 - 5 = 0 \\Leftrightarrow m = \\pm\\sqrt{5}\n$$\n\nBoth values satisfy $m \\ne 0$. Hence, $m = \\sqrt{5}$ or $m = -\\sqrt{5}$."
+        }
+      },
+      {
+        "type": "tl",
+        "vi": {
+          "prompt": "Một hộp kín đựng $10$ tấm thẻ giống hệt nhau được đánh số nguyên dương từ $1$ đến $10$. Bạn An rút ngẫu nhiên một tấm thẻ từ hộp (không hoàn lại), ghi lại số trên thẻ rồi đặt sang một bên. Sau đó, bạn Bình rút ngẫu nhiên một tấm thẻ từ $9$ tấm thẻ còn lại trong hộp.\na) Tính xác suất để tổng hai số ghi trên hai tấm thẻ của An và Bình là một số chẵn.\nb) Biết rằng tổng hai số ghi trên hai tấm thẻ của An và Bình là một số chẵn, hãy lập luận chặt chẽ và tính xác suất để tích hai số đó chia hết cho $4$.",
+          "options": [],
+          "answer": "a) $P(A) = \\frac{4}{9}$.\nb) $P(B \\mid A) = \\frac{1}{2}$.",
+          "solution": "Trong tập hợp $S = \\{1; 2; 3; 4; 5; 6; 7; 8; 9; 10\\}$, có đúng $5$ thẻ ghi số lẻ là $S_{\\text{lẻ}} = \\{1; 3; 5; 7; 9\\}$ và $5$ thẻ ghi số chẵn là $S_{\\text{chẵn}} = \\{2; 4; 6; 8; 10\\}$.\nPhép thử gồm hai bước rút không hoàn lại có thứ tự nên số phần tử của không gian mẫu là:\n\n$$\nn(\\Omega) = 10 \\times 9 = 90\n$$\n\n**a) Tính xác suất để tổng hai số là số chẵn:**\nGọi $A$ là biến cố \"Tổng hai số trên hai thẻ của An và Bình là một số chẵn\".\nTổng của hai số nguyên là số chẵn khi và chỉ khi hai số đó cùng tính chẵn lẻ (cùng lẻ hoặc cùng chẵn):\n- **Trường hợp 1:** Cả An và Bình đều rút được thẻ mang số lẻ. Có $5$ cách chọn thẻ cho An và $4$ cách chọn thẻ lẻ còn lại cho Bình, tức có $5 \\times 4 = 20$ kết quả.\n- **Trường hợp 2:** Cả An và Bình đều rút được thẻ mang số chẵn. Có $5$ cách chọn thẻ cho An và $4$ cách chọn thẻ chẵn còn lại cho Bình, tức có $5 \\times 4 = 20$ kết quả.\n\nSuy ra $n(A) = 20 + 20 = 40$.\nXác suất của biến cố $A$ là:\n\n$$\nP(A) = \\frac{n(A)}{n(\\Omega)} = \\frac{40}{90} = \\frac{4}{9}.\n$$\n\n**b) Tính xác suất có điều kiện tích hai số chia hết cho $4$ khi biết tổng của chúng là số chẵn:**\nGọi $B$ là biến cố \"Tích hai số trên hai thẻ của An và Bình chia hết cho $4$\".\nKhi biến cố $A$ đã xảy ra, kết quả rút thẻ của hai bạn thuộc một trong hai trường hợp rời nhau đã phân tích ở câu a:\n- Nếu cả hai số đều là số lẻ ($20$ kết quả): tích của hai số lẻ luôn là một số lẻ, do đó không bao giờ chia hết cho $4$ (có $0$ kết quả thuận lợi cho $B$).\n- Nếu cả hai số đều là số chẵn ($20$ kết quả): gọi hai số chẵn đó là $2k_1$ và $2k_2$ ($k_1, k_2 \\in \\mathbb{Z}$), khi đó tích của chúng bằng $(2k_1)(2k_2) = 4k_1 k_2$, luôn chia hết cho $4$. Như vậy toàn bộ $20$ kết quả cùng chẵn đều thuộc biến cố $A \\cap B$.\n\nDo đó $n(A \\cap B) = 0 + 20 = 20$.\nÁp dụng định nghĩa xác suất có điều kiện:\n\n$$\nP(B \\mid A) = \\frac{n(A \\cap B)}{n(A)} = \\frac{20}{40} = \\frac{1}{2}.\n$$"
+        },
+        "en": {
+          "prompt": "A closed box contains $10$ identical cards numbered with the positive integers from $1$ to $10$. An draws one card at random from the box without replacement, records its number, and sets it aside. Binh then draws one card at random from the remaining $9$ cards.\na) Compute the probability that the sum of the two numbers drawn by An and Binh is even.\nb) Given that the sum of the two numbers drawn by An and Binh is even, provide a rigorous argument to compute the probability that the product of the two numbers is divisible by $4$.",
+          "options": [],
+          "answer": "a) $P(A) = \\frac{4}{9}$.\nb) $P(B \\mid A) = \\frac{1}{2}$.",
+          "solution": "In the set $S = \\{1, 2, \\dots, 10\\}$, there are $5$ odd-numbered cards $S_{\\text{odd}} = \\{1, 3, 5, 7, 9\\}$ and $5$ even-numbered cards $S_{\\text{even}} = \\{2, 4, 6, 8, 10\\}$.\nSince the draws are sequential without replacement, the size of the ordered sample space is:\n\n$$\nn(\\Omega) = 10 \\times 9 = 90\n$$\n\n**a) Probability that the sum is even:**\nLet $A$ be the event that the sum of the two drawn numbers is even. The sum of two integers is even if and only if they have the same parity:\n- **Case 1 (Both odd):** $5 \\times 4 = 20$ ordered outcomes.\n- **Case 2 (Both even):** $5 \\times 4 = 20$ ordered outcomes.\n\nThus, $n(A) = 20 + 20 = 40$, and:\n\n$$\nP(A) = \\frac{n(A)}{n(\\Omega)} = \\frac{40}{90} = \\frac{4}{9}.\n$$\n\n**b) Conditional probability that the product is divisible by $4$ given $A$:**\nLet $B$ be the event that the product of the two numbers is divisible by $4$. Conditioned on $A$, the outcome falls into two disjoint cases:\n- If both numbers are odd ($20$ outcomes): the product of two odd integers is always odd and therefore never divisible by $4$ ($0$ outcomes in $A \\cap B$).\n- If both numbers are even ($20$ outcomes): writing the two even numbers as $2k_1$ and $2k_2$ ($k_1, k_2 \\in \\mathbb{Z}$), their product is $(2k_1)(2k_2) = 4k_1 k_2$, which is always divisible by $4$. Hence all $20$ even pairs satisfy $B$.\n\nConsequently, $n(A \\cap B) = 20$, and the conditional probability is:\n\n$$\nP(B \\mid A) = \\frac{n(A \\cap B)}{n(A)} = \\frac{20}{40} = \\frac{1}{2}.\n$$"
+        }
+      },
+      {
+        "type": "tl",
+        "vi": {
+          "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật với $AB = a$, $AD = a\\sqrt{2}$. Cạnh bên $SA$ vuông góc với mặt phẳng đáy $(ABCD)$ và $SA = a$.\na) Chứng minh rằng mặt phẳng $(SBC)$ vuông góc với mặt phẳng $(SAB)$, và tính góc giữa đường thẳng $SC$ với mặt phẳng $(SAB)$.\nb) Gọi $M$ là trung điểm của cạnh $CD$. Tính theo $a$ khoảng cách giữa hai đường thẳng chéo nhau $BM$ và $SC$.",
+          "options": [],
+          "answer": "a) Chứng minh $(SBC) \\perp (SAB)$ và góc giữa $SC$ với $(SAB)$ bằng $45^\\circ$.\nb) $d(BM, SC) = \\frac{a\\sqrt{6}}{9}$.",
+          "solution": "**a) Chứng minh $(SBC) \\perp (SAB)$ và tính góc giữa $SC$ với $(SAB)$:**\n- Vì $ABCD$ là hình chữ nhật nên $BC \\perp AB$.\n- Vì $SA \\perp (ABCD)$ và $BC \\subset (ABCD)$ nên $SA \\perp BC$.\n- Ta có $BC \\perp AB$ và $BC \\perp SA$, mà $AB \\cap SA = \\{A\\}$ trong $(SAB)$, suy ra $BC \\perp (SAB)$.\n- Vì $BC \\subset (SBC)$ nên $(SBC) \\perp (SAB)$ (điều phải chứng minh).\n\nDo $BC \\perp (SAB)$ tại $B$ nên hình chiếu vuông góc của đường thẳng $SC$ lên mặt phẳng $(SAB)$ là đường thẳng $SB$.\nSuy ra góc giữa $SC$ và $(SAB)$ chính là góc $\\widehat{CSB}$.\nXét tam giác $SAB$ vuông tại $A$, ta có:\n\n$$\nSB = \\sqrt{SA^2 + AB^2} = \\sqrt{a^2 + a^2} = a\\sqrt{2}\n$$\n\nXét tam giác $SBC$ vuông tại $B$ (vì $BC \\perp (SAB)$), ta có $BC = AD = a\\sqrt{2} = SB$.\nDo đó tam giác $SBC$ vuông cân tại $B$, suy ra $\\widehat{CSB} = 45^\\circ$.\n\n**b) Tính khoảng cách giữa hai đường thẳng $BM$ và $SC$:**\nChọn hệ trục tọa độ $Oxyz$ với gốc $A(0; 0; 0)$, tia $Ax$ trùng tia $AB$, tia $Ay$ trùng tia $AD$, tia $Az$ trùng tia $AS$ (chọn đơn vị độ dài là $a$).\nTọa độ các điểm là:\n\n$$\nA(0; 0; 0), \\quad B(1; 0; 0), \\quad D(0; \\sqrt{2}; 0), \\quad C(1; \\sqrt{2}; 0), \\quad S(0; 0; 1)\n$$\n\nVì $M$ là trung điểm của $CD$ nên $M\\left(\\frac{1}{2}; \\sqrt{2}; 0\\right)$.\nTa có các vectơ:\n\n$$\n\\overrightarrow{BM} = \\left(-\\frac{1}{2}; \\sqrt{2}; 0\\right), \\quad \\overrightarrow{SC} = \\left(1; \\sqrt{2}; -1\\right), \\quad \\overrightarrow{BS} = (-1; 0; 1)\n$$\n\nTính tích có hướng $\\left[\\overrightarrow{BM}, \\overrightarrow{SC}\\right]$:\n\n$$\n\\left[\\overrightarrow{BM}, \\overrightarrow{SC}\\right] = \\left(\\sqrt{2}(-1) - 0; \\; 0 - \\left(-\\frac{1}{2}\\right)(-1); \\; \\left(-\\frac{1}{2}\\right)\\sqrt{2} - \\sqrt{2}(1)\\right) = \\left(-\\sqrt{2}; -\\frac{1}{2}; -\\frac{3\\sqrt{2}}{2}\\right)\n$$\n\nĐộ dài vectơ tích có hướng:\n\n$$\n\\left|\\left[\\overrightarrow{BM}, \\overrightarrow{SC}\\right]\\right| = \\sqrt{2 + \\frac{1}{4} + \\frac{18}{4}} = \\sqrt{\\frac{27}{4}} = \\frac{3\\sqrt{3}}{2}\n$$\n\nTích vô hướng:\n\n$$\n\\left|\\left[\\overrightarrow{BM}, \\overrightarrow{SC}\\right] \\cdot \\overrightarrow{BS}\\right| = \\left|(-\\sqrt{2})(-1) + \\left(-\\frac{1}{2}\\right)(0) + \\left(-\\frac{3\\sqrt{2}}{2}\\right)(1)\\right| = \\left|\\sqrt{2} - \\frac{3\\sqrt{2}}{2}\\right| = \\frac{\\sqrt{2}}{2}\n$$\n\nVậy khoảng cách giữa hai đường thẳng chéo nhau $BM$ và $SC$ là:\n\n$$\nd(BM, SC) = \\frac{\\frac{\\sqrt{2}}{2}}{\\frac{3\\sqrt{3}}{2}} \\cdot a = \\frac{\\sqrt{2}}{3\\sqrt{3}}a = \\frac{a\\sqrt{6}}{9}.\n$$"
+        },
+        "en": {
+          "prompt": "Let $S.ABCD$ be a pyramid with a rectangular base $ABCD$ where $AB = a$ and $AD = a\\sqrt{2}$. The lateral edge $SA$ is perpendicular to the base $(ABCD)$ with $SA = a$.\na) Prove that the plane $(SBC)$ is perpendicular to the plane $(SAB)$, and find the angle between the line $SC$ and the plane $(SAB)$.\nb) Let $M$ be the midpoint of edge $CD$. Compute, in terms of $a$, the distance between the two skew lines $BM$ and $SC$.",
+          "options": [],
+          "answer": "a) Proof that $(SBC) \\perp (SAB)$ and the angle between $SC$ and $(SAB)$ is $45^\\circ$.\nb) $d(BM, SC) = \\frac{a\\sqrt{6}}{9}$.",
+          "solution": "**a) Proof that $(SBC) \\perp (SAB)$ and angle between $SC$ and $(SAB)$:**\n- Since $ABCD$ is a rectangle, $BC \\perp AB$.\n- Since $SA \\perp (ABCD)$ and $BC \\subset (ABCD)$, we have $SA \\perp BC$.\n- Because $BC$ is perpendicular to two intersecting lines $AB$ and $SA$ in $(SAB)$, we conclude that $BC \\perp (SAB)$.\n- Since $BC \\subset (SBC)$, it follows that $(SBC) \\perp (SAB)$.\n\nSince $BC \\perp (SAB)$ at $B$, the orthogonal projection of $SC$ onto $(SAB)$ is $SB$, so the angle between $SC$ and $(SAB)$ is $\\widehat{CSB}$.\nIn right triangle $SAB$ ($\\widehat{SAB} = 90^\\circ$):\n\n$$\nSB = \\sqrt{SA^2 + AB^2} = \\sqrt{a^2 + a^2} = a\\sqrt{2}\n$$\n\nIn right triangle $SBC$ ($\\widehat{SBC} = 90^\\circ$), we have $BC = AD = a\\sqrt{2} = SB$. Thus $\\triangle SBC$ is an isosceles right triangle at $B$, giving $\\widehat{CSB} = 45^\\circ$.\n\n**b) Distance between skew lines $BM$ and $SC$:**\nSet up a Cartesian coordinate system with origin $A(0; 0; 0)$, axes along $AB, AD, AS$, and unit length $a$:\n\n$$\nA(0; 0; 0), \\quad B(1; 0; 0), \\quad D(0; \\sqrt{2}; 0), \\quad C(1; \\sqrt{2}; 0), \\quad S(0; 0; 1)\n$$\n\nSince $M$ is the midpoint of $CD$, $M\\left(\\frac{1}{2}; \\sqrt{2}; 0\\right)$.\nWe compute:\n\n$$\n\\overrightarrow{BM} = \\left(-\\frac{1}{2}; \\sqrt{2}; 0\\right), \\quad \\overrightarrow{SC} = \\left(1; \\sqrt{2}; -1\\right), \\quad \\overrightarrow{BS} = (-1; 0; 1)\n$$\n\nThe cross product is:\n\n$$\n\\left[\\overrightarrow{BM}, \\overrightarrow{SC}\\right] = \\left(-\\sqrt{2}; -\\frac{1}{2}; -\\frac{3\\sqrt{2}}{2}\\right)\n$$\n\nIts magnitude is:\n\n$$\n\\left|\\left[\\overrightarrow{BM}, \\overrightarrow{SC}\\right]\\right| = \\sqrt{2 + \\frac{1}{4} + \\frac{18}{4}} = \\sqrt{\\frac{27}{4}} = \\frac{3\\sqrt{3}}{2}\n$$\n\nAnd the scalar triple product magnitude is:\n\n$$\n\\left|\\left[\\overrightarrow{BM}, \\overrightarrow{SC}\\right] \\cdot \\overrightarrow{BS}\\right| = \\left|(-\\sqrt{2})(-1) + \\left(-\\frac{3\\sqrt{2}}{2}\\right)(1)\\right| = \\frac{\\sqrt{2}}{2}\n$$\n\nTherefore, the distance between $BM$ and $SC$ is:\n\n$$\nd(BM, SC) = \\frac{\\frac{\\sqrt{2}}{2}}{\\frac{3\\sqrt{3}}{2}}a = \\frac{\\sqrt{2}}{3\\sqrt{3}}a = \\frac{a\\sqrt{6}}{9}.\n$$"
+        }
+      }
+    ]
+  },
+  {
+    "id": "h-sca",
+    "name": "H-SCA",
+    "minutes": 90,
+    "format": {
+      "vi": "Mô phỏng đề minh họa Toán H-SCA áp dụng từ năm 2025. Làm 25 câu trắc nghiệm độc lập, 5 câu trắc nghiệm dùng chung bảng dữ liệu và 10 câu điền đáp số.",
+      "en": "This paper follows the H-SCA maths sample in use from 2025. Answer 25 stand-alone multiple-choice questions, five questions sharing a data table, and ten short-answer questions."
+    },
+    "sources": [
+      {
+        "url": "https://cdn.thuvienphapluat.vn/uploads/DanLuat-BanAn/2024/TVBA/2025_DGNLCN_De-minh-hoa_Toan.pdf",
+        "title": {
+          "vi": "Đề Toán minh họa HCMUE 2025 (bản lưu)",
+          "en": "HCMUE 2025 maths sample (archived copy)"
+        }
+      },
+      {
+        "url": "https://tuyensinh.hcmue.edu.vn/index.php?Itemid=9678&id=4069&lang=vi&layout=blog&option=com_content&site=183&view=category",
+        "title": {
+          "vi": "Thông tin tuyển sinh của ĐH Sư phạm TP.HCM",
+          "en": "HCMUE admissions notices"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "vi": "Chọn một phương án",
+          "en": "Choose one option"
+        },
+        "type": "mc",
+        "count": 25,
+        "groups": [
+          {
+            "items": [
+              "vact/vact-ham-so-giai-tich/3",
+              "vact/vact-ham-so-giai-tich/6",
+              "vact/vact-ham-so-giai-tich/8",
+              "vact/vact-ham-so-giai-tich/11",
+              "vact/vact-ham-so-giai-tich/13",
+              "vact/vact-ham-so-giai-tich/18",
+              "vact/vact-dai-so-phuong-trinh/3",
+              "vact/vact-dai-so-phuong-trinh/7",
+              "vact/vact-dai-so-phuong-trinh/11",
+              "vact/vact-dai-so-phuong-trinh/15",
+              "vact/vact-mu-logarit-day-so/4",
+              "vact/vact-mu-logarit-day-so/8",
+              "vact/vact-mu-logarit-day-so/12",
+              "vact/vact-mu-logarit-day-so/16",
+              "vact/vact-hinh-hoc/3",
+              "vact/vact-hinh-hoc/7",
+              "vact/vact-hinh-hoc/11",
+              "vact/vact-hinh-hoc/14",
+              "vact/vact-hinh-hoc/18",
+              "vact/vact-xac-suat-thong-ke/3",
+              "vact/vact-xac-suat-thong-ke/7",
+              "vact/vact-xac-suat-thong-ke/11",
+              "vact/vact-xac-suat-thong-ke/15",
+              "vact/vact-xac-suat-thong-ke/19",
+              "vact/vact-toan-thuc-te/13"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Câu hỏi theo dữ kiện chung",
+          "en": "Questions with shared information"
+        },
+        "type": "mc",
+        "count": 5,
+        "groups": [
+          {
+            "passage": {
+              "vi": "Bảng thống kê dưới đây ghi lại doanh thu theo ngày (đơn vị: triệu đồng) của một cửa hàng bán lẻ trong $50$ ngày hoạt động liên tiếp:\n\n| Doanh thu (triệu đồng) | $[10; 14)$ | $[14; 18)$ | $[18; 22)$ | $[22; 26)$ | $[26; 30)$ |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| **Số ngày** | $5$ | $12$ | $18$ | $10$ | $5$ |",
+              "en": "The grouped frequency table below records the daily revenue (in million VND) of a retail store over $50$ consecutive operating days:\n\n| Daily revenue (million VND) | $[10; 14)$ | $[14; 18)$ | $[18; 22)$ | $[22; 26)$ | $[26; 30)$ |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| **Number of days** | $5$ | $12$ | $18$ | $10$ | $5$ |"
+            },
+            "items": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Trả lời ngắn",
+          "en": "Short answer"
+        },
+        "type": "sa",
+        "count": 10,
+        "groups": [
+          {
+            "items": [
+              "h-sca/cau-hoi-moi/3",
+              "h-sca/cau-hoi-moi/4",
+              "hsa/hsa-so-dai-so/15",
+              "hsa/hsa-so-dai-so/17",
+              "hsa/hsa-ham-so-dao-ham/15",
+              "hsa/hsa-mu-logarit-day-so/16",
+              "hsa/hsa-hinh-khong-gian/15",
+              "hsa/hsa-to-hop-xac-suat/20",
+              "hsa/hsa-xu-li-so-lieu/17",
+              "hsa/hsa-xu-li-so-lieu/20"
+            ]
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Tỉ lệ phần trăm số ngày cửa hàng đạt doanh thu từ $22$ triệu đồng trở lên trong $50$ ngày khảo sát là bao nhiêu?",
+          "options": [
+            "$20\\%$",
+            "$30\\%$",
+            "$36\\%$",
+            "$66\\%$"
+          ],
+          "answer": "B",
+          "solution": "Số ngày cửa hàng đạt doanh thu từ $22$ triệu đồng trở lên thuộc hai nhóm $[22; 26)$ và $[26; 30)$, có tổng số ngày là:\n\n$$\n10 + 5 = 15\\text{ (ngày)}\n$$\n\nTỉ lệ phần trăm tương ứng là:\n\n$$\n\\frac{15}{50} \\times 100\\% = 30\\%.\n$$"
+        },
+        "en": {
+          "prompt": "What percentage of the $50$ surveyed days did the store achieve a daily revenue of at least $22$ million VND?",
+          "options": [
+            "$20\\%$",
+            "$30\\%$",
+            "$36\\%$",
+            "$66\\%$"
+          ],
+          "answer": "B",
+          "solution": "The number of days with daily revenue of at least $22$ million VND corresponds to the classes $[22; 26)$ and $[26; 30)$, totaling:\n\n$$\n10 + 5 = 15\\text{ days}\n$$\n\nThe corresponding percentage is:\n\n$$\n\\frac{15}{50} \\times 100\\% = 30\\%.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Doanh thu trung bình mỗi ngày (tính theo giá trị đại diện của các nhóm) của cửa hàng trong $50$ ngày trên bằng bao nhiêu triệu đồng?",
+          "options": [
+            "$19{,}50$",
+            "$19{,}78$",
+            "$19{,}84$",
+            "$20{,}00$"
+          ],
+          "answer": "C",
+          "solution": "Giá trị đại diện của năm nhóm lần lượt là $c_1 = 12$, $c_2 = 16$, $c_3 = 20$, $c_4 = 24$, $c_5 = 28$.\nDoanh thu trung bình mỗi ngày là:\n\n$$\n\\bar{x} = \\frac{5 \\cdot 12 + 12 \\cdot 16 + 18 \\cdot 20 + 10 \\cdot 24 + 5 \\cdot 28}{50} = \\frac{60 + 192 + 360 + 240 + 140}{50} = \\frac{992}{50} = 19{,}84\\text{ (triệu đồng)}.\n$$"
+        },
+        "en": {
+          "prompt": "What is the sample mean daily revenue (computed using class midpoints, in million VND) over these $50$ days?",
+          "options": [
+            "$19.50$",
+            "$19.78$",
+            "$19.84$",
+            "$20.00$"
+          ],
+          "answer": "C",
+          "solution": "The midpoints of the five classes are $c_1 = 12$, $c_2 = 16$, $c_3 = 20$, $c_4 = 24$, and $c_5 = 28$.\nThe sample mean daily revenue is:\n\n$$\n\\bar{x} = \\frac{5(12) + 12(16) + 18(20) + 10(24) + 5(28)}{50} = \\frac{60 + 192 + 360 + 240 + 140}{50} = \\frac{992}{50} = 19.84\\text{ (million VND)}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Trung vị $M_e$ của mẫu số liệu ghép nhóm trên gần nhất với giá trị nào sau đây (đơn vị: triệu đồng)?",
+          "options": [
+            "$19{,}56$",
+            "$19{,}78$",
+            "$20{,}00$",
+            "$20{,}22$"
+          ],
+          "answer": "B",
+          "solution": "Cỡ mẫu $n = 50 \\Rightarrow \\frac{n}{2} = 25$.\nTần số tích lũy các nhóm lần lượt là: $5$, $17$, $35$, $45$, $50$.\nVì $17 < 25 \\le 35$, nhóm chứa trung vị là $[18; 22)$ với $a_3 = 18$, $h = 4$, $n_3 = 18$, $cf_2 = 17$.\nÁp dụng công thức tính trung vị ghép nhóm:\n\n$$\nM_e = 18 + \\frac{25 - 17}{18} \\cdot 4 = 18 + \\frac{32}{18} = \\frac{178}{9} \\approx 19{,}78\\text{ (triệu đồng)}.\n$$"
+        },
+        "en": {
+          "prompt": "Which of the following values is closest to the median $M_e$ of the grouped data above (in million VND)?",
+          "options": [
+            "$19.56$",
+            "$19.78$",
+            "$20.00$",
+            "$20.22$"
+          ],
+          "answer": "B",
+          "solution": "The sample size is $n = 50 \\Rightarrow \\frac{n}{2} = 25$.\nThe cumulative frequencies are $5$, $17$, $35$, $45$, and $50$.\nSince $17 < 25 \\le 35$, the median class is $[18; 22)$ with lower bound $a_3 = 18$, width $h = 4$, frequency $n_3 = 18$, and preceding cumulative frequency $cf_2 = 17$.\nThus:\n\n$$\nM_e = 18 + \\frac{25 - 17}{18} \\cdot 4 = 18 + \\frac{32}{18} = \\frac{178}{9} \\approx 19.78\\text{ (million VND)}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Độ lệch chuẩn $s$ của mẫu số liệu ghép nhóm trên (tính theo giá trị đại diện của các nhóm) gần nhất với giá trị nào sau đây (đơn vị: triệu đồng)?",
+          "options": [
+            "$3{,}96$",
+            "$4{,}21$",
+            "$4{,}45$",
+            "$4{,}82$"
+          ],
+          "answer": "C",
+          "solution": "Với số trung bình $\\bar{x} = 19{,}84$, phương sai của mẫu số liệu ghép nhóm là:\n\n$$\ns^2 = \\frac{5(12 - 19{,}84)^2 + 12(16 - 19{,}84)^2 + 18(20 - 19{,}84)^2 + 10(24 - 19{,}84)^2 + 5(28 - 19{,}84)^2}{50}\n$$\n\n$$\ns^2 = \\frac{5(61{,}4656) + 12(14{,}7456) + 18(0{,}0256) + 10(17{,}3056) + 5(66{,}5856)}{50}\n$$\n\n$$\ns^2 = \\frac{307{,}328 + 176{,}9472 + 0{,}4608 + 173{,}056 + 332{,}928}{50} = \\frac{990{,}72}{50} = 19{,}8144\n$$\n\nSuy ra độ lệch chuẩn là:\n\n$$\ns = \\sqrt{19{,}8144} \\approx 4{,}4513 \\approx 4{,}45\\text{ (triệu đồng)}.\n$$"
+        },
+        "en": {
+          "prompt": "Which of the following values is closest to the sample standard deviation $s$ of the grouped data above (computed using class midpoints, in million VND)?",
+          "options": [
+            "$3.96$",
+            "$4.21$",
+            "$4.45$",
+            "$4.82$"
+          ],
+          "answer": "C",
+          "solution": "Using the mean $\\bar{x} = 19.84$, the grouped sample variance is:\n\n$$\ns^2 = \\frac{5(12 - 19.84)^2 + 12(16 - 19.84)^2 + 18(20 - 19.84)^2 + 10(24 - 19.84)^2 + 5(28 - 19.84)^2}{50}\n$$\n\n$$\ns^2 = \\frac{5(61.4656) + 12(14.7456) + 18(0.0256) + 10(17.3056) + 5(66.5856)}{50}\n$$\n\n$$\ns^2 = \\frac{307.328 + 176.9472 + 0.4608 + 173.056 + 332.928}{50} = \\frac{990.72}{50} = 19.8144\n$$\n\nTaking the square root gives the standard deviation:\n\n$$\ns = \\sqrt{19.8144} \\approx 4.4513 \\approx 4.45\\text{ (million VND)}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Chọn ngẫu nhiên đồng thời $2$ ngày trong $50$ ngày khảo sát. Biết rằng cả $2$ ngày được chọn đều có doanh thu dưới $18$ triệu đồng, xác suất để trong $2$ ngày đó có đúng $1$ ngày đạt doanh thu từ $14$ triệu đồng trở lên bằng bao nhiêu?",
+          "options": [
+            "$\\frac{15}{34}$",
+            "$\\frac{6}{17}$",
+            "$\\frac{12}{17}$",
+            "$\\frac{15}{68}$"
+          ],
+          "answer": "A",
+          "solution": "Số ngày có doanh thu dưới $18$ triệu đồng gồm $5$ ngày thuộc nhóm $[10; 14)$ và $12$ ngày thuộc nhóm $[14; 18)$, tổng cộng là $5 + 12 = 17$ ngày.\nGọi $B$ là biến cố \"Cả $2$ ngày được chọn đều có doanh thu dưới $18$ triệu đồng\":\n\n$$\nn(B) = C_{17}^2 = \\frac{17 \\cdot 16}{2} = 136\n$$\n\nGọi $A$ là biến cố \"Trong $2$ ngày được chọn có đúng $1$ ngày đạt doanh thu từ $14$ triệu đồng trở lên\". Khi điều kiện $B$ xảy ra, biến cố $A \\cap B$ có nghĩa là chọn $1$ ngày thuộc nhóm $[10; 14)$ và $1$ ngày thuộc nhóm $[14; 18)$:\n\n$$\nn(A \\cap B) = C_5^1 \\cdot C_{12}^1 = 5 \\cdot 12 = 60\n$$\n\nVậy xác suất có điều kiện cần tìm là:\n\n$$\nP(A \\mid B) = \\frac{n(A \\cap B)}{n(B)} = \\frac{60}{136} = \\frac{15}{34}.\n$$"
+        },
+        "en": {
+          "prompt": "Two days are selected simultaneously at random from the $50$ surveyed days. Given that both selected days had daily revenue below $18$ million VND, what is the probability that exactly $1$ of the $2$ selected days had daily revenue of at least $14$ million VND?",
+          "options": [
+            "$\\frac{15}{34}$",
+            "$\\frac{6}{17}$",
+            "$\\frac{12}{17}$",
+            "$\\frac{15}{68}$"
+          ],
+          "answer": "A",
+          "solution": "The days with revenue below $18$ million VND consist of $5$ days in $[10; 14)$ and $12$ days in $[14; 18)$, totaling $5 + 12 = 17$ days.\nLet $B$ be the event that both selected days have revenue below $18$ million VND:\n\n$$\nn(B) = \\binom{17}{2} = \\frac{17 \\cdot 16}{2} = 136\n$$\n\nLet $A$ be the event that exactly $1$ of the $2$ selected days has revenue of at least $14$ million VND. Under condition $B$, $A \\cap B$ means selecting $1$ day from $[10; 14)$ and $1$ day from $[14; 18)$:\n\n$$\nn(A \\cap B) = \\binom{5}{1} \\cdot \\binom{12}{1} = 5 \\cdot 12 = 60\n$$\n\nThus, the conditional probability is:\n\n$$\nP(A \\mid B) = \\frac{n(A \\cap B)}{n(B)} = \\frac{60}{136} = \\frac{15}{34}.\n$$"
+        }
+      }
+    ]
+  },
+  {
+    "id": "v-sat",
+    "name": "V-SAT",
+    "minutes": 90,
+    "format": {
+      "vi": "Theo Đề án V-SAT 2026 của Đại học Cần Thơ, phần Toán gồm 25 câu và 85 tiểu mục, tối đa 150 điểm. Với mỗi câu đúng/sai, đúng 1, 2, 3 hoặc 4 ý lần lượt được 1, 2, 3 hoặc 6 điểm. Mỗi cặp ghép đúng được 1,5 điểm. Mỗi câu chọn một đáp án hoặc điền đáp số đúng được 6 điểm.",
+      "en": "Under Can Tho University’s 2026 V-SAT specification, mathematics has 25 questions and 85 items, worth 150 marks. One, two, three or four correct parts of a true-or-false question earn 1, 2, 3 or 6 marks respectively. Each correct match earns 1.5 marks. Each correct single-choice or short answer earns 6 marks."
+    },
+    "sources": [
+      {
+        "url": "https://tuyensinh.ctu.edu.vn/images/upload/TT_TS/2026/De-an-to-chu-Ky-thi-danh-gia-dau-vao-dai-hoc-tren-may-tinh-phuc-vu-cho-tuyen-sinh-dai-hoc-V-SAT-cua-Dai-hoc-Can-Tho-nam-2026.pdf",
+        "title": {
+          "vi": "Đề án V-SAT 2026 của Đại học Cần Thơ, Bảng 1",
+          "en": "Can Tho University’s 2026 V-SAT specification, Table 1"
+        }
+      },
+      {
+        "url": "https://vsat.ctu.edu.vn/gioi-thieu",
+        "title": {
+          "vi": "Cấu trúc V-SAT tại Đại học Cần Thơ",
+          "en": "V-SAT format from Can Tho University"
+        }
+      },
+      {
+        "url": "https://hvnh.edu.vn/bavts/vi/ky-thi-v-sat/de-thi-minh-hoa-vsat-2025-toan-vat-li-hoa-267.html",
+        "title": {
+          "vi": "Đề minh họa Toán V-SAT 2026 của Học viện Ngân hàng",
+          "en": "Banking Academy's 2026 V-SAT maths sample"
+        }
+      },
+      {
+        "url": "https://vsat.ufm.edu.vn/news/dje-thi-minh-hoa-mon-toan",
+        "title": {
+          "vi": "Đề minh họa Toán V-SAT 2025 của ĐH Tài chính – Marketing",
+          "en": "University of Finance and Marketing’s 2025 V-SAT maths sample"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "vi": "Đúng hoặc sai",
+          "en": "True or false"
+        },
+        "type": "tf",
+        "count": 9,
+        "groups": [
+          {
+            "items": [
+              1,
+              "v-sat/cau-hoi-moi/1",
+              "v-sat/cau-hoi-moi/3",
+              "tsa/tsa-dai-so-ham-so/11",
+              "tsa/tsa-dai-so-ham-so/12",
+              "tsa/tsa-giai-tich/12",
+              "tsa/tsa-giai-tich/14",
+              "tsa/tsa-hinh-hoc/14",
+              "tsa/tsa-xac-suat-thong-ke/13"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Chọn một phương án",
+          "en": "Choose one option"
+        },
+        "type": "mc",
+        "count": 6,
+        "groups": [
+          {
+            "items": [
+              "v-sat/cau-hoi-moi/5",
+              "vact/vact-ham-so-giai-tich/14",
+              "vact/vact-ham-so-giai-tich/20",
+              "vact/vact-mu-logarit-day-so/18",
+              "vact/vact-hinh-hoc/19",
+              "vact/vact-xac-suat-thong-ke/20"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Ghép hợp",
+          "en": "Matching"
+        },
+        "type": "match",
+        "count": 5,
+        "groups": [
+          {
+            "items": [
+              2,
+              3,
+              4,
+              5,
+              "v-sat/cau-hoi-moi/2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Trả lời ngắn",
+          "en": "Short answer"
+        },
+        "type": "sa",
+        "count": 5,
+        "groups": [
+          {
+            "items": [
+              6,
+              "v-sat/cau-hoi-moi/6",
+              "hsa/hsa-so-dai-so/20",
+              "hsa/hsa-hinh-khong-gian/17",
+              "hsa/hsa-xu-li-so-lieu/18"
+            ]
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "type": "tf",
+        "vi": {
+          "prompt": "Trong không gian $Oxyz$, cho đường thẳng $d: \\frac{x - 1}{2} = \\frac{y + 1}{-1} = \\frac{z - 2}{2}$ và mặt phẳng $(P): 2x - y + 2z - 7 = 0$. Xét tính đúng sai của bốn mệnh đề sau:",
+          "options": [
+            "Đường thẳng $d$ có một vectơ chỉ phương là $\\vec{u} = (2; -1; 2)$.",
+            "Đường thẳng $d$ vuông góc với mặt phẳng $(P)$.",
+            "Giao điểm của đường thẳng $d$ và mặt phẳng $(P)$ là điểm $M(3; -2; 4)$.",
+            "Khoảng cách từ gốc tọa độ $O(0; 0; 0)$ đến mặt phẳng $(P)$ bằng $\\frac{7}{3}$."
+          ],
+          "answer": "Đ Đ S Đ",
+          "solution": "- **Mệnh đề 1 (Đúng):** Từ phương trình chính tắc của $d$, một vectơ chỉ phương của $d$ là $\\vec{u} = (2; -1; 2)$.\n- **Mệnh đề 2 (Đúng):** Mặt phẳng $(P)$ có vectơ pháp tuyến $\\vec{n}_P = (2; -1; 2) = \\vec{u}$, suy ra $d \\perp (P)$.\n- **Mệnh đề 3 (Sai):** Phương trình tham số của $d$: $\\begin{cases} x = 1 + 2t \\\\ y = -1 - t \\\\ z = 2 + 2t \\end{cases}$. Thay vào phương trình $(P)$:\n\n$$\n2(1 + 2t) - (-1 - t) + 2(2 + 2t) - 7 = 0 \\Leftrightarrow 9t = 0 \\Leftrightarrow t = 0\n$$\n\nVậy giao điểm đúng là $M_0(1; -1; 2)$ (điểm $M(3; -2; 4)$ thuộc $d$ nhưng không thuộc $(P)$).\n- **Mệnh đề 4 (Đúng):** Khoảng cách từ $O(0; 0; 0)$ đến $(P)$ là:\n\n$$\nd(O, (P)) = \\frac{|-7|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{7}{3}\n$$\n\nVậy thứ tự đúng sai là: **Đ Đ S Đ**."
+        },
+        "en": {
+          "prompt": "In the space $Oxyz$, consider the line $d: \\frac{x - 1}{2} = \\frac{y + 1}{-1} = \\frac{z - 2}{2}$ and the plane $(P): 2x - y + 2z - 7 = 0$. Determine whether each of the following four statements is True (T) or False (F):",
+          "options": [
+            "A direction vector of line $d$ is $\\vec{u} = (2; -1; 2)$.",
+            "The line $d$ is perpendicular to the plane $(P)$.",
+            "The intersection point of line $d$ and plane $(P)$ is $M(3; -2; 4)$.",
+            "The distance from the origin $O(0; 0; 0)$ to plane $(P)$ is $\\frac{7}{3}$."
+          ],
+          "answer": "T T F T",
+          "solution": "- **Statement 1 (True):** From the symmetric equations of $d$, $\\vec{u} = (2; -1; 2)$ is a direction vector.\n- **Statement 2 (True):** A normal vector to $(P)$ is $\\vec{n}_P = (2; -1; 2) = \\vec{u}$, so $d \\perp (P)$.\n- **Statement 3 (False):** Parameterizing $d$ as $(1 + 2t, -1 - t, 2 + 2t)$ and substituting into $(P)$ gives:\n\n$$\n2(1 + 2t) - (-1 - t) + 2(2 + 2t) - 7 = 0 \\Leftrightarrow 9t = 0 \\Leftrightarrow t = 0\n$$\n\nHence the intersection point is $M_0(1; -1; 2)$ (whereas $M(3; -2; 4)$ lies on $d$ but not on $(P)$).\n- **Statement 4 (True):** The distance from $O(0; 0; 0)$ to $(P)$ is:\n\n$$\nd(O, (P)) = \\frac{|-7|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{7}{3}\n$$\n\nThus, the sequence is: **T T F T**."
+        }
+      },
+      {
+        "type": "match",
+        "vi": {
+          "prompt": "Cho hàm số $f(x) = x^3 - 3x^2 + 2$ có đồ thị $(C)$. Hãy ghép mỗi đại lượng ở cột bên trái với giá trị đúng của nó ở cột bên phải:\n\n**Cột trái:**\n- **1.** Hệ số góc của tiếp tuyến của $(C)$ tại điểm có hoành độ $x_0 = 3$.\n- **2.** Giá trị nhỏ nhất của hệ số góc tiếp tuyến của $(C)$.\n- **3.** Tung độ giao điểm của tiếp tuyến của $(C)$ tại điểm $M(1; 0)$ với trục tung.\n- **4.** Tổng hoành độ các tiếp điểm của các tiếp tuyến của $(C)$ song song với đường thẳng $y = 9x + 5$.\n\n**Cột phải:**\n- **A.** $-3$\n- **B.** $2$\n- **C.** $0$\n- **D.** $9$\n- **E.** $-2$\n- **F.** $3$",
+          "options": [],
+          "answer": "1–D, 2–A, 3–F, 4–B",
+          "solution": "Ta có đạo hàm $f'(x) = 3x^2 - 6x$.\n1. Hệ số góc của tiếp tuyến tại $x_0 = 3$ là $k = f'(3) = 3(3)^2 - 6(3) = 27 - 18 = 9$ (**D**).\n2. Ta có $f'(x) = 3(x^2 - 2x + 1) - 3 = 3(x - 1)^2 - 3 \\ge -3$ với mọi $x \\in \\mathbb{R}$, đạt giá trị nhỏ nhất bằng $-3$ tại $x = 1$ (**A**).\n3. Tại $M(1; 0)$, hệ số góc tiếp tuyến là $f'(1) = -3$. Phương trình tiếp tuyến là $y = -3(x - 1) + 0 = -3x + 3$. Cho $x = 0 \\Rightarrow y = 3$ (**F**).\n4. Tiếp tuyến song song với đường thẳng $y = 9x + 5$ có hệ số góc $f'(x) = 9 \\Leftrightarrow 3x^2 - 6x - 9 = 0 \\Leftrightarrow x^2 - 2x - 3 = 0 \\Leftrightarrow x = -1$ hoặc $x = 3$ (thỏa mãn tiếp tuyến không trùng $y = 9x + 5$). Tổng hoành độ các tiếp điểm là $-1 + 3 = 2$ (**B**).\n\nKết quả ghép nối: **1–D, 2–A, 3–F, 4–B**."
+        },
+        "en": {
+          "prompt": "Let $(C)$ be the graph of $f(x) = x^3 - 3x^2 + 2$. Match each quantity in the left column with its correct value in the right column:\n\n**Left Column:**\n- **1.** The slope of the tangent line to $(C)$ at $x_0 = 3$.\n- **2.** The minimum possible slope of a tangent line to $(C)$.\n- **3.** The $y$-intercept of the tangent line to $(C)$ at the point $M(1; 0)$.\n- **4.** The sum of the $x$-coordinates of the points of tangency where the tangent lines to $(C)$ are parallel to $y = 9x + 5$.\n\n**Right Column:**\n- **A.** $-3$\n- **B.** $2$\n- **C.** $0$\n- **D.** $9$\n- **E.** $-2$\n- **F.** $3$",
+          "options": [],
+          "answer": "1–D, 2–A, 3–F, 4–B",
+          "solution": "Differentiating gives $f'(x) = 3x^2 - 6x$.\n1. At $x_0 = 3$, the tangent slope is $k = f'(3) = 3(9) - 6(3) = 9$ (**D**).\n2. Completing the square: $f'(x) = 3(x - 1)^2 - 3 \\ge -3$, so the minimum slope is $-3$ (**A**).\n3. At $M(1; 0)$, $f'(1) = -3$, so the tangent line is $y = -3(x - 1) = -3x + 3$, whose $y$-intercept is $3$ (**F**).\n4. Setting $f'(x) = 9 \\Leftrightarrow 3x^2 - 6x - 9 = 0 \\Leftrightarrow x = -1$ or $x = 3$ (neither tangent coincides with $y = 9x + 5$). The sum of the $x$-coordinates is $-1 + 3 = 2$ (**B**).\n\nMatching: **1–D, 2–A, 3–F, 4–B**."
+        }
+      },
+      {
+        "type": "match",
+        "vi": {
+          "prompt": "Hãy ghép mỗi phương trình hoặc bất phương trình ở cột bên trái với tập nghiệm đúng của nó ở cột bên phải:\n\n**Cột trái:**\n- **1.** $\\log_2(x - 1) = 3$\n- **2.** $3^{2x - 1} = 27$\n- **3.** $\\log_{0{,}5}(x - 2) > -1$\n- **4.** $2^{x^2 - 3x} \\le 1$\n\n**Cột phải:**\n- **A.** $S = (2; 4)$\n- **B.** $S = (-\\infty; 4)$\n- **C.** $S = \\{9\\}$\n- **D.** $S = \\{4\\}$\n- **E.** $S = \\{2\\}$\n- **F.** $S = [0; 3]$",
+          "options": [],
+          "answer": "1–C, 2–E, 3–A, 4–F",
+          "solution": "1. Điều kiện $x > 1$. Ta có $\\log_2(x - 1) = 3 \\Leftrightarrow x - 1 = 2^3 = 8 \\Leftrightarrow x = 9 \\Rightarrow S = \\{9\\}$ (**C**).\n2. Ta có $3^{2x - 1} = 27 = 3^3 \\Leftrightarrow 2x - 1 = 3 \\Leftrightarrow x = 2 \\Rightarrow S = \\{2\\}$ (**E**).\n3. Điều kiện $x > 2$. Vì cơ số $0{,}5 \\in (0; 1)$ nên $\\log_{0{,}5}(x - 2) > -1 \\Leftrightarrow 0 < x - 2 < (0{,}5)^{-1} = 2 \\Leftrightarrow 2 < x < 4 \\Rightarrow S = (2; 4)$ (**A**).\n4. Ta có $2^{x^2 - 3x} \\le 1 = 2^0 \\Leftrightarrow x^2 - 3x \\le 0 \\Leftrightarrow 0 \\le x \\le 3 \\Rightarrow S = [0; 3]$ (**F**).\n\nKết quả ghép nối: **1–C, 2–E, 3–A, 4–F**."
+        },
+        "en": {
+          "prompt": "Match each equation or inequality in the left column with its correct solution set in the right column:\n\n**Left Column:**\n- **1.** $\\log_2(x - 1) = 3$\n- **2.** $3^{2x - 1} = 27$\n- **3.** $\\log_{0.5}(x - 2) > -1$\n- **4.** $2^{x^2 - 3x} \\le 1$\n\n**Right Column:**\n- **A.** $S = (2; 4)$\n- **B.** $S = (-\\infty; 4)$\n- **C.** $S = \\{9\\}$\n- **D.** $S = \\{4\\}$\n- **E.** $S = \\{2\\}$\n- **F.** $S = [0; 3]$",
+          "options": [],
+          "answer": "1–C, 2–E, 3–A, 4–F",
+          "solution": "1. For $x > 1$, $\\log_2(x - 1) = 3 \\Leftrightarrow x - 1 = 2^3 = 8 \\Leftrightarrow x = 9 \\Rightarrow S = \\{9\\}$ (**C**).\n2. $3^{2x - 1} = 27 = 3^3 \\Leftrightarrow 2x - 1 = 3 \\Leftrightarrow x = 2 \\Rightarrow S = \\{2\\}$ (**E**).\n3. Since the base $0.5 \\in (0; 1)$, $\\log_{0.5}(x - 2) > -1 \\Leftrightarrow 0 < x - 2 < (0.5)^{-1} = 2 \\Leftrightarrow 2 < x < 4 \\Rightarrow S = (2; 4)$ (**A**).\n4. $2^{x^2 - 3x} \\le 1 = 2^0 \\Leftrightarrow x^2 - 3x \\le 0 \\Leftrightarrow 0 \\le x \\le 3 \\Rightarrow S = [0; 3]$ (**F**).\n\nMatching: **1–C, 2–E, 3–A, 4–F**."
+        }
+      },
+      {
+        "type": "match",
+        "vi": {
+          "prompt": "Hãy ghép mỗi tích phân ở cột bên trái với kết quả đúng ở cột bên phải:\n\n**Cột trái:**\n- **1.** $\\int_{0}^{2} (3x^2 + 2x) \\, dx$\n- **2.** $\\int_{0}^{\\frac{\\pi}{2}} (2\\sin x + \\cos x) \\, dx$\n- **3.** $\\int_{1}^{e} \\frac{4}{x} \\, dx$\n- **4.** $\\int_{0}^{1} 6e^{2x} \\, dx$\n\n**Cột phải:**\n- **A.** $4$\n- **B.** $12$\n- **C.** $8$\n- **D.** $3$\n- **E.** $3e^2 - 3$\n- **F.** $3e^2$",
+          "options": [],
+          "answer": "1–B, 2–D, 3–A, 4–E",
+          "solution": "1. $\\int_{0}^{2} (3x^2 + 2x)\\,dx = \\left.\\left(x^3 + x^2\\right)\\right|_{0}^{2} = (8 + 4) - 0 = 12$ (**B**).\n2. $\\int_{0}^{\\frac{\\pi}{2}} (2\\sin x + \\cos x)\\,dx = \\left.\\left(-2\\cos x + \\sin x\\right)\\right|_{0}^{\\frac{\\pi}{2}} = (0 + 1) - (-2 + 0) = 3$ (**D**).\n3. $\\int_{1}^{e} \\frac{4}{x}\\,dx = \\left.\\left(4\\ln|x|\\right)\\right|_{1}^{e} = 4\\ln e - 4\\ln 1 = 4$ (**A**).\n4. $\\int_{0}^{1} 6e^{2x}\\,dx = \\left.\\left(3e^{2x}\\right)\\right|_{0}^{1} = 3e^2 - 3e^0 = 3e^2 - 3$ (**E**).\n\nKết quả ghép nối: **1–B, 2–D, 3–A, 4–E**."
+        },
+        "en": {
+          "prompt": "Match each definite integral in the left column with its correct value in the right column:\n\n**Left Column:**\n- **1.** $\\int_{0}^{2} (3x^2 + 2x) \\, dx$\n- **2.** $\\int_{0}^{\\frac{\\pi}{2}} (2\\sin x + \\cos x) \\, dx$\n- **3.** $\\int_{1}^{e} \\frac{4}{x} \\, dx$\n- **4.** $\\int_{0}^{1} 6e^{2x} \\, dx$\n\n**Right Column:**\n- **A.** $4$\n- **B.** $12$\n- **C.** $8$\n- **D.** $3$\n- **E.** $3e^2 - 3$\n- **F.** $3e^2$",
+          "options": [],
+          "answer": "1–B, 2–D, 3–A, 4–E",
+          "solution": "1. $\\int_{0}^{2} (3x^2 + 2x)\\,dx = \\left.\\left(x^3 + x^2\\right)\\right|_{0}^{2} = (8 + 4) - 0 = 12$ (**B**).\n2. $\\int_{0}^{\\frac{\\pi}{2}} (2\\sin x + \\cos x)\\,dx = \\left.\\left(-2\\cos x + \\sin x\\right)\\right|_{0}^{\\frac{\\pi}{2}} = (0 + 1) - (-2 + 0) = 3$ (**D**).\n3. $\\int_{1}^{e} \\frac{4}{x}\\,dx = \\left.\\left(4\\ln|x|\\right)\\right|_{1}^{e} = 4\\ln e - 4\\ln 1 = 4$ (**A**).\n4. $\\int_{0}^{1} 6e^{2x}\\,dx = \\left.\\left(3e^{2x}\\right)\\right|_{0}^{1} = 3e^2 - 3e^0 = 3e^2 - 3$ (**E**).\n\nMatching: **1–B, 2–D, 3–A, 4–E**."
+        }
+      },
+      {
+        "type": "match",
+        "vi": {
+          "prompt": "Trong không gian $Oxyz$, cho hai điểm $A(1; -2; 3)$, $B(3; 2; -1)$ và mặt phẳng $(P): x + 2y - 2z + 5 = 0$ có vectơ pháp tuyến $\\vec{n}_P = (1; 2; -2)$. Hãy ghép mỗi đối tượng ở cột bên trái với kết quả đúng ở cột bên phải:\n\n**Cột trái:**\n- **1.** Tọa độ trung điểm $I$ của đoạn thẳng $AB$.\n- **2.** Độ dài đoạn thẳng $AB$.\n- **3.** Khoảng cách từ điểm $I$ đến mặt phẳng $(P)$.\n- **4.** Giá trị của $\\cos\\left(\\overrightarrow{AB}, \\vec{n}_P\\right)$.\n\n**Cột phải:**\n- **A.** $3$\n- **B.** $6$\n- **C.** $\\frac{5}{3}$\n- **D.** $0$\n- **E.** $I(2; 0; 1)$\n- **F.** $1$",
+          "options": [],
+          "answer": "1–E, 2–B, 3–C, 4–F",
+          "solution": "1. Trung điểm $I$ của $AB$ có tọa độ $I\\left(\\frac{1+3}{2}; \\frac{-2+2}{2}; \\frac{3+(-1)}{2}\\right) = (2; 0; 1)$ (**E**).\n2. Ta có $\\overrightarrow{AB} = (2; 4; -4) \\Rightarrow AB = \\sqrt{2^2 + 4^2 + (-4)^2} = \\sqrt{36} = 6$ (**B**).\n3. Khoảng cách từ $I(2; 0; 1)$ đến $(P)$ là:\n\n$$\nd(I, (P)) = \\frac{|2 + 2(0) - 2(1) + 5|}{\\sqrt{1^2 + 2^2 + (-2)^2}} = \\frac{5}{3} \\quad (\\mathbf{C})\n$$\n\n4. Vì $\\overrightarrow{AB} = (2; 4; -4) = 2(1; 2; -2) = 2\\vec{n}_P$ nên hai vectơ $\\overrightarrow{AB}$ và $\\vec{n}_P$ cùng hướng, suy ra $\\cos\\left(\\overrightarrow{AB}, \\vec{n}_P\\right) = 1$ (**F**).\n\nKết quả ghép nối: **1–E, 2–B, 3–C, 4–F**."
+        },
+        "en": {
+          "prompt": "In the space $Oxyz$, consider two points $A(1; -2; 3)$, $B(3; 2; -1)$ and the plane $(P): x + 2y - 2z + 5 = 0$ with normal vector $\\vec{n}_P = (1; 2; -2)$. Match each item in the left column with its correct value in the right column:\n\n**Left Column:**\n- **1.** The coordinates of the midpoint $I$ of segment $AB$.\n- **2.** The length of segment $AB$.\n- **3.** The distance from midpoint $I$ to plane $(P)$.\n- **4.** The value of $\\cos\\left(\\overrightarrow{AB}, \\vec{n}_P\\right)$.\n\n**Right Column:**\n- **A.** $3$\n- **B.** $6$\n- **C.** $\\frac{5}{3}$\n- **D.** $0$\n- **E.** $I(2; 0; 1)$\n- **F.** $1$",
+          "options": [],
+          "answer": "1–E, 2–B, 3–C, 4–F",
+          "solution": "1. The midpoint of $AB$ is $I\\left(\\frac{1+3}{2}; \\frac{-2+2}{2}; \\frac{3-1}{2}\\right) = (2; 0; 1)$ (**E**).\n2. $\\overrightarrow{AB} = (2; 4; -4) \\Rightarrow AB = \\sqrt{2^2 + 4^2 + (-4)^2} = \\sqrt{36} = 6$ (**B**).\n3. The distance from $I(2; 0; 1)$ to $(P)$ is:\n\n$$\nd(I, (P)) = \\frac{|2 + 2(0) - 2(1) + 5|}{\\sqrt{1^2 + 2^2 + (-2)^2}} = \\frac{5}{3} \\quad (\\mathbf{C})\n$$\n\n4. Since $\\overrightarrow{AB} = (2; 4; -4) = 2\\vec{n}_P$, the two vectors point in the same direction, so $\\cos\\left(\\overrightarrow{AB}, \\vec{n}_P\\right) = 1$ (**F**).\n\nMatching: **1–E, 2–B, 3–C, 4–F**."
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Một nhà máy có hai phân xưởng I và II cùng sản xuất một loại linh kiện điện tử. Phân xưởng I sản xuất $60\\%$ tổng sản phẩm, phân xưởng II sản xuất $40\\%$ tổng sản phẩm của nhà máy. Tỉ lệ phế phẩm của phân xưởng I là $2\\%$ và của phân xưởng II là $5\\%$. Lấy ngẫu nhiên một linh kiện từ kho của nhà máy thì thấy đó là phế phẩm. Tính xác suất để linh kiện phế phẩm đó do phân xưởng I sản xuất (viết kết quả dưới dạng phân số tối giản $a/b$).",
+          "options": [],
+          "answer": "3/8",
+          "solution": "Gọi $A_1$ là biến cố \"Linh kiện được chọn do phân xưởng I sản xuất\", $A_2$ là biến cố \"Linh kiện được chọn do phân xưởng II sản xuất\", và $B$ là biến cố \"Linh kiện được chọn là phế phẩm\".\nTheo giả thiết, ta có:\n\n$$\nP(A_1) = 0{,}6; \\quad P(A_2) = 0{,}4\n$$\n\n$$\nP(B \\mid A_1) = 0{,}02; \\quad P(B \\mid A_2) = 0{,}05\n$$\n\nÁp dụng công thức xác suất toàn phần, xác suất lấy được một phế phẩm là:\n\n$$\nP(B) = P(A_1)P(B \\mid A_1) + P(A_2)P(B \\mid A_2) = 0{,}6 \\cdot 0{,}02 + 0{,}4 \\cdot 0{,}05 = 0{,}012 + 0{,}020 = 0{,}032\n$$\n\nÁp dụng công thức Bayes, xác suất để phế phẩm đó do phân xưởng I sản xuất là:\n\n$$\nP(A_1 \\mid B) = \\frac{P(A_1)P(B \\mid A_1)}{P(B)} = \\frac{0{,}012}{0{,}032} = \\frac{12}{32} = \\frac{3}{8}.\n$$"
+        },
+        "en": {
+          "prompt": "A factory has two workshops, I and II, manufacturing the same type of electronic component. Workshop I produces $60\\%$ of the total output, and Workshop II produces $40\\%$. The defective rate is $2\\%$ for Workshop I and $5\\%$ for Workshop II. A component selected at random from the factory warehouse turns out to be defective. Compute the probability that this defective component was produced by Workshop I (write your answer as an irreducible fraction $a/b$).",
+          "options": [],
+          "answer": "3/8",
+          "solution": "Let $A_1$ be the event that the component comes from Workshop I, $A_2$ be the event that it comes from Workshop II, and $B$ be the event that the component is defective.\nFrom the problem statement:\n\n$$\nP(A_1) = 0.6, \\quad P(A_2) = 0.4\n$$\n\n$$\nP(B \\mid A_1) = 0.02, \\quad P(B \\mid A_2) = 0.05\n$$\n\nBy the Law of Total Probability, the probability of selecting a defective component is:\n\n$$\nP(B) = P(A_1)P(B \\mid A_1) + P(A_2)P(B \\mid A_2) = 0.6(0.02) + 0.4(0.05) = 0.012 + 0.020 = 0.032\n$$\n\nBy Bayes' Theorem, the conditional probability that the defective component came from Workshop I is:\n\n$$\nP(A_1 \\mid B) = \\frac{P(A_1)P(B \\mid A_1)}{P(B)} = \\frac{0.012}{0.032} = \\frac{12}{32} = \\frac{3}{8}.\n$$"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sp2e",
+    "name": "SP2E",
+    "minutes": 90,
+    "format": {
+      "vi": "Mô phỏng đề Toán minh họa SP2E 2025 (12 câu chọn một phương án, 4 câu đúng/sai và 6 bài trả lời ngắn, mỗi bài có hai ý). Thông báo tổ chức năm 2026 xác nhận Toán thi trắc nghiệm trên máy trong 90 phút và chấm theo thang 10. Đề này dùng thang điểm của đề minh họa.",
+      "en": "This paper follows the 2025 SP2E maths sample (12 single-choice questions, four true-or-false questions and six two-part short-answer problems). The 2026 notice confirms a 90-minute computer-based maths paper marked out of 10. This mock uses the marking allocation in the sample."
+    },
+    "sources": [
+      {
+        "url": "https://tuyensinh.hpu2.edu.vn/data/file/17/Toan_De%2520minh%2520hoa.pdf",
+        "title": {
+          "vi": "Đề minh họa Toán SP2E 2025 của ĐH Sư phạm Hà Nội 2",
+          "en": "HPU2’s 2025 SP2E maths sample"
+        }
+      },
+      {
+        "url": "https://tuyensinh.hpu2.edu.vn/chi-tiet/to-chuc-ky-thi-doc-lap-tuyen-sinh-dai-hoc-chinh-quy-nam-2026.html",
+        "title": {
+          "vi": "Thông báo tổ chức SP2E 2026",
+          "en": "HPU2’s 2026 SP2E notice"
+        }
+      },
+      {
+        "url": "https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/dao-tao/to-chuc-ky-thi-doc-lap-tuyen-sinh-dai-hoc-chinh-quy-nam-2026?mID=307",
+        "title": {
+          "vi": "Thông báo SP2E 2026 và cấu trúc theo môn",
+          "en": "SP2E 2026 notice and formats by subject"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "vi": "Phần I. Chọn một phương án · 3 điểm",
+          "en": "Section I. Single choice · 3 marks"
+        },
+        "type": "mc",
+        "count": 12,
+        "groups": [
+          {
+            "items": [
+              "sp2e/cau-hoi-moi/1",
+              "sp2e/cau-hoi-moi/2",
+              "sp2e/cau-hoi-moi/3",
+              "sp2e/cau-hoi-moi/5",
+              "sp2e/cau-hoi-moi/6",
+              1,
+              2,
+              3,
+              "vact/vact-hinh-hoc/12",
+              "vact/vact-xac-suat-thong-ke/13",
+              "vact/vact-ham-so-giai-tich/1",
+              "vact/vact-mu-logarit-day-so/14"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Phần II. Đúng hoặc sai · 4 điểm",
+          "en": "Section II. True or false · 4 marks"
+        },
+        "type": "tf",
+        "count": 4,
+        "groups": [
+          {
+            "items": [
+              "v-sat/cau-hoi-moi/1",
+              "spt/cau-hoi-moi/3",
+              "tsa/tsa-xac-suat-thong-ke/12",
+              "tsa/tsa-hinh-hoc/12"
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Phần III. Trả lời ngắn, mỗi câu hai ý · 3 điểm",
+          "en": "Section III. Short answer, two parts per question · 3 marks"
+        },
+        "type": "sa",
+        "count": 6,
+        "groups": [
+          {
+            "items": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Một bác nông dân muốn rào một khu vườn hình chữ nhật có diện tích $200\\text{ m}^2$ dọc theo một bờ tường thẳng xây sẵn (bờ tường được tận dụng làm một cạnh của hình chữ nhật nên không cần rào, chỉ cần rào ba cạnh còn lại). Hỏi bác nông dân cần dùng ít nhất bao nhiêu mét lưới rào?",
+          "options": [
+            "$30\\text{ m}$",
+            "$40\\text{ m}$",
+            "$45\\text{ m}$",
+            "$60\\text{ m}$"
+          ],
+          "answer": "B",
+          "solution": "Gọi $x\\text{ (m)}$ là chiều dài cạnh song song với bờ tường và $y\\text{ (m)}$ là chiều dài mỗi cạnh vuông góc với bờ tường ($x > 0, y > 0$).\nVì diện tích khu vườn bằng $200\\text{ m}^2$ nên:\n\n$$\nxy = 200 \\Rightarrow x = \\frac{200}{y}\n$$\n\nTổng chiều dài lưới rào cần dùng cho ba cạnh là:\n\n$$\nL(y) = x + 2y = \\frac{200}{y} + 2y, \\quad y > 0\n$$\n\nTính đạo hàm:\n\n$$\nL'(y) = -\\frac{200}{y^2} + 2 = 0 \\Leftrightarrow y^2 = 100 \\Leftrightarrow y = 10\\text{ (do } y > 0)\n$$\n\nLập bảng biến thiên cho $L(y)$ trên $(0; +\\infty)$, ta thấy $L'(y) < 0$ khi $0 < y < 10$ và $L'(y) > 0$ khi $y > 10$.\nDo đó $L(y)$ đạt giá trị nhỏ nhất tại $y = 10\\text{ (m)}$ (khi đó $x = 20\\text{ m}$):\n\n$$\nL_{\\min} = L(10) = \\frac{200}{10} + 2 \\cdot 10 = 40\\text{ (m)}.\n$$"
+        },
+        "en": {
+          "prompt": "A farmer wants to fence a rectangular garden with an area of $200\\text{ m}^2$ alongside an existing straight stone wall (the wall serves as one side of the rectangle, so only the other three sides need fencing). What is the minimum length of fencing required?",
+          "options": [
+            "$30\\text{ m}$",
+            "$40\\text{ m}$",
+            "$45\\text{ m}$",
+            "$60\\text{ m}$"
+          ],
+          "answer": "B",
+          "solution": "Let $x\\text{ (m)}$ be the length of the side parallel to the wall, and $y\\text{ (m)}$ be the length of each of the two sides perpendicular to the wall ($x > 0, y > 0$).\nSince the area is $200\\text{ m}^2$, we have:\n\n$$\nxy = 200 \\Rightarrow x = \\frac{200}{y}\n$$\n\nThe total length of fencing needed is:\n\n$$\nL(y) = x + 2y = \\frac{200}{y} + 2y, \\quad y > 0\n$$\n\nDifferentiating with respect to $y$:\n\n$$\nL'(y) = -\\frac{200}{y^2} + 2 = 0 \\Leftrightarrow y^2 = 100 \\Leftrightarrow y = 10\\text{ (since } y > 0)\n$$\n\nSince $L''(y) = \\frac{400}{y^3} > 0$, $L(y)$ attains its global minimum on $(0; +\\infty)$ at $y = 10\\text{ m}$ (with $x = 20\\text{ m}$):\n\n$$\nL_{\\min} = L(10) = \\frac{200}{10} + 2(10) = 40\\text{ m}.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Một chiếc chén lưu niệm bằng pha lê có hình dạng là khối tròn xoay thu được khi quay hình phẳng giới hạn bởi đường cong $y = \\sqrt{x + 1}$, trục hoành và hai đường thẳng $x = 0$, $x = 3$ quanh trục $Ox$ (đơn vị trên mỗi trục là $\\text{dm}$). Thể tích của chiếc chén đó bằng bao nhiêu $\\text{dm}^3$?",
+          "options": [
+            "$\\frac{15}{2}\\text{ dm}^3$",
+            "$\\frac{15\\pi}{2}\\text{ dm}^3$",
+            "$\\frac{9\\pi}{2}\\text{ dm}^3$",
+            "$6\\pi\\text{ dm}^3$"
+          ],
+          "answer": "B",
+          "solution": "Áp dụng công thức tính thể tích khối tròn xoay khi quay hình phẳng giới hạn bởi $y = f(x)$, $y = 0$, $x = a$, $x = b$ quanh trục $Ox$:\n\n$$\nV = \\pi \\int_{0}^{3} \\left(\\sqrt{x + 1}\\right)^2 dx = \\pi \\int_{0}^{3} (x + 1)\\,dx\n$$\n\nTính tích phân:\n\n$$\nV = \\pi \\left.\\left(\\frac{x^2}{2} + x\\right)\\right|_{0}^{3} = \\pi \\left(\\frac{9}{2} + 3\\right) = \\frac{15\\pi}{2}\\text{ (dm}^3).\n$$"
+        },
+        "en": {
+          "prompt": "A crystal souvenir cup has the shape of the solid of revolution obtained by rotating the plane region bounded by the curve $y = \\sqrt{x + 1}$, the $x$-axis, and the lines $x = 0$ and $x = 3$ around the $x$-axis (where each unit on the axes represents $1\\text{ dm}$). What is the volume of this cup in $\\text{dm}^3$?",
+          "options": [
+            "$\\frac{15}{2}\\text{ dm}^3$",
+            "$\\frac{15\\pi}{2}\\text{ dm}^3$",
+            "$\\frac{9\\pi}{2}\\text{ dm}^3$",
+            "$6\\pi\\text{ dm}^3$"
+          ],
+          "answer": "B",
+          "solution": "By the disk method for volumes of solids of revolution around the $x$-axis:\n\n$$\nV = \\pi \\int_{0}^{3} \\left(\\sqrt{x + 1}\\right)^2 dx = \\pi \\int_{0}^{3} (x + 1)\\,dx\n$$\n\nEvaluating the definite integral:\n\n$$\nV = \\pi \\left.\\left(\\frac{x^2}{2} + x\\right)\\right|_{0}^{3} = \\pi \\left(\\frac{9}{2} + 3\\right) = \\frac{15\\pi}{2}\\text{ dm}^3.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Trong không gian với hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), một thiết bị bay không người lái (drone) xuất phát từ điểm $A(5; 20; 0)$ và chuyển động thẳng đều với vectơ vận tốc $\\vec{v} = (3; -4; 2)\\text{ (m/s)}$. Sau $10$ giây kể từ lúc xuất phát, khoảng cách từ drone đến trạm điều khiển đặt tại gốc tọa độ $O(0; 0; 0)$ bằng bao nhiêu mét?",
+          "options": [
+            "$35\\text{ m}$",
+            "$40\\text{ m}$",
+            "$45\\text{ m}$",
+            "$50\\text{ m}$"
+          ],
+          "answer": "C",
+          "solution": "Sau $t = 10$ giây chuyển động thẳng đều từ điểm $A(5; 20; 0)$ với vectơ vận tốc $\\vec{v} = (3; -4; 2)$, drone đến vị trí điểm $M$ thỏa mãn:\n\n$$\n\\overrightarrow{AM} = 10\\vec{v} = (30; -40; 20)\n$$\n\nTọa độ điểm $M$ là:\n\n$$\nM = (5 + 30; \\; 20 - 40; \\; 0 + 20) = (35; -20; 20)\n$$\n\nKhoảng cách từ drone đến trạm điều khiển $O(0; 0; 0)$ là:\n\n$$\nOM = \\sqrt{35^2 + (-20)^2 + 20^2} = \\sqrt{1225 + 400 + 400} = \\sqrt{2025} = 45\\text{ (m)}.\n$$"
+        },
+        "en": {
+          "prompt": "In a three-dimensional Cartesian coordinate system $Oxyz$ (with units in meters), an unmanned aerial vehicle (drone) departs from point $A(5; 20; 0)$ and moves in a straight line at a constant velocity vector $\\vec{v} = (3; -4; 2)\\text{ (m/s)}$. After $10$ seconds, what is the distance (in meters) from the drone to the control station located at the origin $O(0; 0; 0)$?",
+          "options": [
+            "$35\\text{ m}$",
+            "$40\\text{ m}$",
+            "$45\\text{ m}$",
+            "$50\\text{ m}$"
+          ],
+          "answer": "C",
+          "solution": "After $t = 10$ seconds of uniform linear motion starting from $A(5; 20; 0)$ with velocity $\\vec{v} = (3; -4; 2)$, the displacement vector is:\n\n$$\n\\overrightarrow{AM} = 10\\vec{v} = (30; -40; 20)\n$$\n\nThus, the position $M$ of the drone at $t = 10\\text{ s}$ is:\n\n$$\nM = (5 + 30; \\; 20 - 40; \\; 0 + 20) = (35; -20; 20)\n$$\n\nThe distance from the drone to the origin $O(0; 0; 0)$ is:\n\n$$\nOM = \\sqrt{35^2 + (-20)^2 + 20^2} = \\sqrt{1225 + 400 + 400} = \\sqrt{2025} = 45\\text{ m}.\n$$"
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Cho hàm số $y = \\frac{x^2 - 2x + 5}{x - 1}$ có đồ thị $(C)$.\na) Tính tích giá trị cực đại và giá trị cực tiểu của hàm số đã cho.\nb) Đường thẳng đi qua hai điểm cực trị của đồ thị $(C)$ có phương trình $y = ax + b$. Tính giá trị của biểu thức $2a + b$.",
+          "options": [],
+          "answer": "a) -16; b) 2",
+          "solution": "**Ý a) Tính tích giá trị cực đại và giá trị cực tiểu:**\nTập xác định: $D = \\mathbb{R} \\setminus \\{1\\}$.\nViết lại hàm số: $y = x - 1 + \\frac{4}{x - 1}$.\nTính đạo hàm:\n\n$$\ny' = 1 - \\frac{4}{(x - 1)^2} = \\frac{(x - 1)^2 - 4}{(x - 1)^2}\n$$\n\nGiải phương trình $y' = 0 \\Leftrightarrow (x - 1)^2 = 4 \\Leftrightarrow \\left[\\begin{array}{l} x = -1 \\\\ x = 3 \\end{array}\\right.$.\nLập bảng biến thiên:\n- Tại $x = -1$, hàm số đạt cực đại với $y_{\\text{CĐ}} = (-1) - 1 + \\frac{4}{-2} = -4$.\n- Tại $x = 3$, hàm số đạt cực tiểu với $y_{\\text{CT}} = 3 - 1 + \\frac{4}{2} = 4$.\n\nVậy tích giá trị cực đại và giá trị cực tiểu là $y_{\\text{CĐ}} \\cdot y_{\\text{CT}} = (-4) \\cdot 4 = -16$.\n\n**Ý b) Tính giá trị biểu thức $2a + b$:**\nHai điểm cực trị của đồ thị $(C)$ là $A(-1; -4)$ và $B(3; 4)$.\nĐường thẳng đi qua $A(-1; -4)$ và $B(3; 4)$ có hệ số góc:\n\n$$\na = \\frac{4 - (-4)}{3 - (-1)} = \\frac{8}{4} = 2\n$$\n\nPhương trình đường thẳng qua hai điểm cực trị là $y = 2(x - 3) + 4 = 2x - 2$, suy ra $a = 2$ và $b = -2$.\nVậy $2a + b = 2(2) + (-2) = 2$."
+        },
+        "en": {
+          "prompt": "Consider the rational function $y = \\frac{x^2 - 2x + 5}{x - 1}$ with graph $(C)$.\na) Compute the product of the local maximum value and the local minimum value of the function.\nb) The straight line passing through the two local extrema of $(C)$ has the equation $y = ax + b$. Find the value of $2a + b$.",
+          "options": [],
+          "answer": "a) -16; b) 2",
+          "solution": "**Part a) Product of local extreme values:**\nThe domain is $D = \\mathbb{R} \\setminus \\{1\\}$. Rewriting the function gives $y = x - 1 + \\frac{4}{x - 1}$.\nDifferentiating yields:\n\n$$\ny' = 1 - \\frac{4}{(x - 1)^2} = \\frac{(x - 1)^2 - 4}{(x - 1)^2}\n$$\n\nSetting $y' = 0 \\Leftrightarrow (x - 1)^2 = 4 \\Leftrightarrow x = -1$ or $x = 3$.\nFrom the sign chart of $y'$:\n- At $x = -1$, $y$ attains a local maximum $y_{\\max} = -1 - 1 + \\frac{4}{-2} = -4$.\n- At $x = 3$, $y$ attains a local minimum $y_{\\min} = 3 - 1 + \\frac{4}{2} = 4$.\n\nThus, $y_{\\max} \\cdot y_{\\min} = (-4)(4) = -16$.\n\n**Part b) Value of $2a + b$:**\nThe two local extrema are $A(-1; -4)$ and $B(3; 4)$.\nThe slope of the line passing through $A$ and $B$ is:\n\n$$\na = \\frac{4 - (-4)}{3 - (-1)} = \\frac{8}{4} = 2\n$$\n\nIts equation is $y = 2(x - 3) + 4 = 2x - 2$, so $a = 2$ and $b = -2$.\nTherefore, $2a + b = 2(2) + (-2) = 2$."
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Số lượng vi khuẩn trong một môi trường nuôi cấy tuân theo quy luật tăng trưởng $N(t) = N_0 \\cdot 2^{\\frac{t}{3}}$, trong đó $t$ là thời gian tính bằng giờ và $N_0$ là số lượng vi khuẩn ban đầu tại $t = 0$. Biết ban đầu có $500$ vi khuẩn.\na) Hỏi sau $12$ giờ, trong môi trường nuôi cấy có bao nhiêu vi khuẩn?\nb) Hỏi sau bao nhiêu giờ kể từ lúc bắt đầu nuôi cấy thì số lượng vi khuẩn đạt $64\\,000$ con?",
+          "options": [],
+          "answer": "a) 8000; b) 21",
+          "solution": "**Ý a) Số lượng vi khuẩn sau $12$ giờ:**\nTheo đề bài, $N_0 = 500$, nên công thức số lượng vi khuẩn tại thời điểm $t$ là $N(t) = 500 \\cdot 2^{\\frac{t}{3}}$.\nTại $t = 12$ giờ:\n\n$$\nN(12) = 500 \\cdot 2^{\\frac{12}{3}} = 500 \\cdot 2^4 = 500 \\cdot 16 = 8000\\text{ (vi khuẩn)}.\n$$\n\n**Ý b) Thời gian để số lượng vi khuẩn đạt $64\\,000$ con:**\nTa giải phương trình $N(t) = 64\\,000$:\n\n$$\n500 \\cdot 2^{\\frac{t}{3}} = 64\\,000 \\Leftrightarrow 2^{\\frac{t}{3}} = \\frac{64\\,000}{500} = 128 = 2^7\n$$\n\n$$\n\\Leftrightarrow \\frac{t}{3} = 7 \\Leftrightarrow t = 21\\text{ (giờ)}.\n$$"
+        },
+        "en": {
+          "prompt": "The number of bacteria in a culture follows the growth formula $N(t) = N_0 \\cdot 2^{\\frac{t}{3}}$, where $t$ is time in hours and $N_0$ is the initial number of bacteria at $t = 0$. Suppose there are initially $500$ bacteria.\na) How many bacteria are present in the culture after $12$ hours?\nb) After how many hours from the start of the culture will the bacteria population reach $64{,}000$?",
+          "options": [],
+          "answer": "a) 8000; b) 21",
+          "solution": "**Part a) Bacteria count after $12$ hours:**\nWith $N_0 = 500$, the population model is $N(t) = 500 \\cdot 2^{\\frac{t}{3}}$.\nAt $t = 12$ hours:\n\n$$\nN(12) = 500 \\cdot 2^{\\frac{12}{3}} = 500 \\cdot 2^4 = 500 \\cdot 16 = 8000\n$$\n\n**Part b) Time to reach $64{,}000$ bacteria:**\nSolving $N(t) = 64{,}000$:\n\n$$\n500 \\cdot 2^{\\frac{t}{3}} = 64{,}000 \\Leftrightarrow 2^{\\frac{t}{3}} = \\frac{64{,}000}{500} = 128 = 2^7\n$$\n\n$$\n\\Leftrightarrow \\frac{t}{3} = 7 \\Leftrightarrow t = 21\\text{ hours}.\n$$"
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Một ô tô đang chạy với vận tốc $20\\text{ m/s}$ thì người lái xe đạp phanh; từ thời điểm đó, ô tô chuyển động thẳng chậm dần đều với vận tốc $v(t) = -5t + 20\\text{ (m/s)}$, trong đó $t$ là khoảng thời gian tính bằng giây kể từ lúc bắt đầu đạp phanh.\na) Hỏi sau bao nhiêu giây kể từ lúc đạp phanh thì ô tô dừng hẳn?\nb) Tính quãng đường ô tô đi được kể từ lúc đạp phanh cho đến khi dừng hẳn (đơn vị: mét).",
+          "options": [],
+          "answer": "a) 4; b) 40",
+          "solution": "**Ý a) Thời gian từ lúc đạp phanh đến khi xe dừng hẳn:**\nÔ tô dừng hẳn khi vận tốc bằng $0$, tức là:\n\n$$\nv(t) = 0 \\Leftrightarrow -5t + 20 = 0 \\Leftrightarrow t = 4\\text{ (giây)}.\n$$\n\n**Ý b) Quãng đường ô tô đi được trong $4$ giây đó:**\nQuãng đường ô tô đi được kể từ lúc đạp phanh ($t = 0$) đến khi dừng hẳn ($t = 4$) là:\n\n$$\nS = \\int_{0}^{4} (-5t + 20)\\,dt = \\left.\\left(-\\frac{5t^2}{2} + 20t\\right)\\right|_{0}^{4} = \\left(-\\frac{5 \\cdot 16}{2} + 20 \\cdot 4\\right) - 0 = -40 + 80 = 40\\text{ (mét)}.\n$$"
+        },
+        "en": {
+          "prompt": "A car traveling at $20\\text{ m/s}$ begins to brake; from that instant, it decelerates uniformly along a straight line with velocity $v(t) = -5t + 20\\text{ (m/s)}$, where $t$ is time in seconds after braking starts.\na) How many seconds after braking starts does the car come to a complete stop?\nb) Calculate the distance (in meters) traveled by the car from the moment the brakes are applied until it stops completely.",
+          "options": [],
+          "answer": "a) 4; b) 40",
+          "solution": "**Part a) Time until the car stops:**\nThe car comes to a complete stop when $v(t) = 0$:\n\n$$\n-5t + 20 = 0 \\Leftrightarrow t = 4\\text{ seconds}.\n$$\n\n**Part b) Stopping distance:**\nThe distance traveled from $t = 0$ to $t = 4$ is:\n\n$$\nS = \\int_{0}^{4} (-5t + 20)\\,dt = \\left.\\left(-\\frac{5t^2}{2} + 20t\\right)\\right|_{0}^{4} = (-40 + 80) - 0 = 40\\text{ meters}.\n$$"
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Trong không gian với hệ tọa độ $Oxyz$, cho mặt cầu $(S): (x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 25$ có tâm $I$ và mặt phẳng $(P): 2x + 2y - z + 11 = 0$.\na) Tính khoảng cách từ tâm $I$ của mặt cầu $(S)$ đến mặt phẳng $(P)$.\nb) Mặt phẳng $(P)$ cắt mặt cầu $(S)$ theo giao tuyến là một đường tròn $(C)$ có bán kính $r$. Tính giá trị của $r^2$.",
+          "options": [],
+          "answer": "a) 2; b) 21",
+          "solution": "**Ý a) Khoảng cách từ tâm $I$ đến mặt phẳng $(P)$:**\nMặt cầu $(S)$ có tâm $I(1; -2; 3)$ và bán kính $R = 5$.\nKhoảng cách từ $I(1; -2; 3)$ đến mặt phẳng $(P): 2x + 2y - z + 11 = 0$ là:\n\n$$\nd = d(I, (P)) = \\frac{|2 \\cdot 1 + 2 \\cdot (-2) - 3 + 11|}{\\sqrt{2^2 + 2^2 + (-1)^2}} = \\frac{|2 - 4 - 3 + 11|}{3} = \\frac{6}{3} = 2.\n$$\n\n**Ý b) Tính giá trị của $r^2$:**\nVì $d = 2 < R = 5$, mặt phẳng $(P)$ cắt mặt cầu $(S)$ theo đường tròn $(C)$ có bán kính $r$ thỏa mãn:\n\n$$\nr^2 = R^2 - d^2 = 5^2 - 2^2 = 25 - 4 = 21.\n$$"
+        },
+        "en": {
+          "prompt": "In the space $Oxyz$, consider the sphere $(S): (x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 25$ with center $I$ and the plane $(P): 2x + 2y - z + 11 = 0$.\na) Compute the distance from the center $I$ of sphere $(S)$ to plane $(P)$.\nb) The plane $(P)$ intersects the sphere $(S)$ along a circle $(C)$ of radius $r$. Find the value of $r^2$.",
+          "options": [],
+          "answer": "a) 2; b) 21",
+          "solution": "**Part a) Distance from center $I$ to plane $(P)$:**\nSphere $(S)$ has center $I(1; -2; 3)$ and radius $R = 5$.\nThe distance from $I(1; -2; 3)$ to $(P): 2x + 2y - z + 11 = 0$ is:\n\n$$\nd = d(I, (P)) = \\frac{|2(1) + 2(-2) - 3 + 11|}{\\sqrt{2^2 + 2^2 + (-1)^2}} = \\frac{|2 - 4 - 3 + 11|}{3} = \\frac{6}{3} = 2.\n$$\n\n**Part b) Value of $r^2$:**\nSince $d = 2 < R = 5$, the intersection circle $(C)$ has radius $r$ satisfying:\n\n$$\nr^2 = R^2 - d^2 = 5^2 - 2^2 = 25 - 4 = 21.\n$$"
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Một lô hàng có $20$ sản phẩm, trong đó có $16$ sản phẩm đạt chuẩn và $4$ sản phẩm bị lỗi. Lấy ngẫu nhiên lần lượt $2$ sản phẩm theo phương thức không hoàn lại từ lô hàng đó.\na) Tính xác suất để sản phẩm lấy ra ở lần thứ nhất là sản phẩm đạt chuẩn (viết dưới dạng phân số tối giản $a/b$).\nb) Biết rằng sản phẩm lấy ra ở lần thứ nhất đã đạt chuẩn, tính xác suất để sản phẩm lấy ra ở lần thứ hai là sản phẩm bị lỗi (viết dưới dạng phân số tối giản $a/b$).",
+          "options": [],
+          "answer": "a) 4/5; b) 4/19",
+          "solution": "**Ý a) Xác suất sản phẩm lần thứ nhất đạt chuẩn:**\nGọi $A$ là biến cố \"Sản phẩm lấy ra lần thứ nhất đạt chuẩn\".\nTrong $20$ sản phẩm ban đầu có $16$ sản phẩm đạt chuẩn nên:\n\n$$\nP(A) = \\frac{16}{20} = \\frac{4}{5}.\n$$\n\n**Ý b) Xác suất sản phẩm lần thứ hai bị lỗi khi biết lần thứ nhất đạt chuẩn:**\nGọi $B$ là biến cố \"Sản phẩm lấy ra lần thứ hai bị lỗi\".\nKhi biến cố $A$ đã xảy ra (đã lấy ra $1$ sản phẩm đạt chuẩn và không hoàn lại), trong lô hàng còn lại $19$ sản phẩm, gồm $15$ sản phẩm đạt chuẩn và $4$ sản phẩm bị lỗi.\nDo đó xác suất có điều kiện cần tìm là:\n\n$$\nP(B \\mid A) = \\frac{4}{19}.\n$$"
+        },
+        "en": {
+          "prompt": "A batch of $20$ items contains $16$ standard items and $4$ defective items. Two items are drawn sequentially at random without replacement from the batch.\na) Compute the probability that the first item drawn is a standard item (write your answer as an irreducible fraction $a/b$).\nb) Given that the first item drawn was standard, compute the probability that the second item drawn is defective (write your answer as an irreducible fraction $a/b$).",
+          "options": [],
+          "answer": "a) 4/5; b) 4/19",
+          "solution": "**Part a) Probability that the first item is standard:**\nLet $A$ be the event that the first item drawn is standard. Since there are $16$ standard items out of $20$ initially:\n\n$$\nP(A) = \\frac{16}{20} = \\frac{4}{5}.\n$$\n\n**Part b) Conditional probability that the second item is defective given $A$:**\nLet $B$ be the event that the second item drawn is defective. Given that $A$ has occurred without replacement, $19$ items remain in the batch, consisting of $15$ standard items and $4$ defective items.\nTherefore:\n\n$$\nP(B \\mid A) = \\frac{4}{19}.\n$$"
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Chiều cao (đơn vị: $\\text{cm}$) của $32$ cây giống trong một vườn ươm được thống kê trong bảng ghép nhóm sau:\n\n| Chiều cao ($\\text{cm}$) | $[10; 20)$ | $[20; 30)$ | $[30; 40)$ | $[40; 50)$ |\n| :--- | :---: | :---: | :---: | :---: |\n| **Số cây** | $4$ | $10$ | $12$ | $6$ |\n\na) Tính chiều cao trung bình của $32$ cây giống trên theo giá trị đại diện của các nhóm (đơn vị: $\\text{cm}$, viết dưới dạng phân số tối giản $a/b$).\nb) Tính tứ phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm trên (đơn vị: $\\text{cm}$, viết dưới dạng phân số tối giản $a/b$).",
+          "options": [],
+          "answer": "a) 125/4; b) 115/3",
+          "solution": "**Ý a) Chiều cao trung bình của $32$ cây giống:**\nGiá trị đại diện của bốn nhóm lần lượt là $c_1 = 15$, $c_2 = 25$, $c_3 = 35$, $c_4 = 45$.\nChiều cao trung bình của mẫu số liệu ghép nhóm là:\n\n$$\n\\bar{x} = \\frac{4 \\cdot 15 + 10 \\cdot 25 + 12 \\cdot 35 + 6 \\cdot 45}{32} = \\frac{60 + 250 + 420 + 270}{32} = \\frac{1000}{32} = \\frac{125}{4}\\text{ (cm)}.\n$$\n\n**Ý b) Tứ phân vị thứ ba $Q_3$:**\nCỡ mẫu $n = 32 \\Rightarrow \\frac{3n}{4} = \\frac{3 \\cdot 32}{4} = 24$.\nTần số tích lũy của các nhóm lần lượt là: $cf_1 = 4$, $cf_2 = 14$, $cf_3 = 26$, $cf_4 = 32$.\nVì $14 < 24 \\le 26$, nhóm chứa tứ phân vị thứ ba $Q_3$ là $[30; 40)$ với đầu mút trái $a_3 = 30$, độ dài $h = 10$, tần số $n_3 = 12$ và tần số tích lũy nhóm trước $cf_2 = 14$:\n\n$$\nQ_3 = 30 + \\frac{24 - 14}{12} \\cdot 10 = 30 + \\frac{100}{12} = 30 + \\frac{25}{3} = \\frac{115}{3}\\text{ (cm)}.\n$$"
+        },
+        "en": {
+          "prompt": "The heights (in $\\text{cm}$) of $32$ seedlings in a nursery are summarized in the grouped frequency table below:\n\n| Height ($\\text{cm}$) | $[10; 20)$ | $[20; 30)$ | $[30; 40)$ | $[40; 50)$ |\n| :--- | :---: | :---: | :---: | :---: |\n| **Number of seedlings** | $4$ | $10$ | $12$ | $6$ |\n\na) Calculate the sample mean height of the $32$ seedlings using class midpoints (in $\\text{cm}$, written as an irreducible fraction $a/b$).\nb) Calculate the third quartile $Q_3$ of the grouped data above (in $\\text{cm}$, written as an irreducible fraction $a/b$).",
+          "options": [],
+          "answer": "a) 125/4; b) 115/3",
+          "solution": "**Part a) Sample mean height:**\nThe class midpoints are $c_1 = 15$, $c_2 = 25$, $c_3 = 35$, and $c_4 = 45$.\nThe grouped sample mean is:\n\n$$\n\\bar{x} = \\frac{4(15) + 10(25) + 12(35) + 6(45)}{32} = \\frac{60 + 250 + 420 + 270}{32} = \\frac{1000}{32} = \\frac{125}{4}\\text{ cm}.\n$$\n\n**Part b) Third quartile $Q_3$:**\nWith $n = 32$, we have $\\frac{3n}{4} = 24$.\nThe cumulative frequencies are $cf_1 = 4$, $cf_2 = 14$, $cf_3 = 26$, and $cf_4 = 32$.\nSince $14 < 24 \\le 26$, $Q_3$ lies in $[30; 40)$ with lower bound $a_3 = 30$, width $h = 10$, frequency $n_3 = 12$, and preceding cumulative frequency $cf_2 = 14$:\n\n$$\nQ_3 = 30 + \\frac{24 - 14}{12} \\cdot 10 = 30 + \\frac{100}{12} = 30 + \\frac{25}{3} = \\frac{115}{3}\\text{ cm}.\n$$"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bo-cong-an",
+    "name": {
+      "vi": "Bộ Công an CA1–CA4",
+      "en": "Ministry of Public Security CA1–CA4"
+    },
+    "minutes": null,
+    "format": {
+      "vi": "Luyện phần Toán bắt buộc chung theo dạng thức đề tham khảo CA1–CA4 năm 2026. Làm 30 câu chọn một phương án, trong đó có các câu chung dữ kiện, và 5 câu trả lời ngắn. Mỗi câu đúng được 1 điểm. Mốc 180 phút áp dụng cho toàn bài thi của Bộ Công an.",
+      "en": "Practise compulsory maths for CA1–CA4 using the 2026 sample format. Answer 30 single-choice questions, including questions with shared information, and five short-answer questions. Each correct answer earns one point. The full Ministry of Public Security assessment lasts 180 minutes."
+    },
+    "sources": [
+      {
+        "url": "https://hvctcand.bocongan.gov.vn/thong-bao-de-thi-minh-hoa-ky-thi-tuyen-sinh-chinh-quy-tuyen-moi-trong-cand-nam-2026-8637",
+        "title": {
+          "vi": "Đề minh họa CA1–CA4 năm 2026",
+          "en": "Official 2026 CA1–CA4 sample papers"
+        }
+      },
+      {
+        "url": "https://www.mps.gov.vn/bai-viet/thong-tin-tuyen-sinh-cac-hoc-vien-truong-cong-an-nhan-dan-nam-2026-1773897621",
+        "title": {
+          "vi": "Cấu trúc bài thi tuyển sinh năm 2026",
+          "en": "Ministry of Public Security 2026 test format"
+        }
+      },
+      {
+        "url": "https://mps.gov.vn/bai-viet/bo-cong-an-cong-bo-de-thi-tham-khao-ky-thi-danh-gia-tuyen-sinh-cong-an-nhan-dan-nam-2025-d2-t43425",
+        "title": {
+          "vi": "Đề tham khảo CA1–CA4 năm 2025",
+          "en": "Official 2025 samples for CA1–CA4"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "vi": "Chọn một phương án",
+          "en": "Choose one option"
+        },
+        "type": "mc",
+        "count": 30,
+        "groups": [
+          {
+            "items": [
+              "vact/vact-ham-so-giai-tich/2",
+              "vact/vact-ham-so-giai-tich/4",
+              "vact/vact-ham-so-giai-tich/7",
+              "vact/vact-ham-so-giai-tich/9",
+              "vact/vact-ham-so-giai-tich/12",
+              "vact/vact-ham-so-giai-tich/15",
+              "vact/vact-ham-so-giai-tich/19",
+              "vact/vact-dai-so-phuong-trinh/2",
+              "vact/vact-dai-so-phuong-trinh/5",
+              "vact/vact-dai-so-phuong-trinh/10",
+              "vact/vact-dai-so-phuong-trinh/14",
+              "vact/vact-mu-logarit-day-so/2",
+              "vact/vact-mu-logarit-day-so/6",
+              "vact/vact-mu-logarit-day-so/9",
+              "vact/vact-mu-logarit-day-so/13",
+              "vact/vact-hinh-hoc/2",
+              "vact/vact-hinh-hoc/4",
+              "vact/vact-hinh-hoc/6",
+              "vact/vact-hinh-hoc/9",
+              "vact/vact-hinh-hoc/13",
+              "vact/vact-hinh-hoc/17",
+              "vact/vact-hinh-hoc/20",
+              "vact/vact-xac-suat-thong-ke/2",
+              "vact/vact-xac-suat-thong-ke/6",
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "passage": {
+              "vi": "Trong không gian với hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là kilômét), mặt phẳng $(Oxy)$ trùng với mặt đất bằng phẳng, trục $Oz$ hướng thẳng đứng lên trên. Một trạm radar kiểm soát không lưu đặt tại gốc tọa độ $O(0; 0; 0)$ có phạm vi phát hiện tối đa là $13\\text{ km}$. Tại thời điểm $t = 0$ (phút), một máy bay khảo sát địa hình bắt đầu bay thẳng đều từ điểm $A(-12; 16; 5)$ với vectơ vận tốc không đổi $\\vec{v} = (6; -8; 0)\\text{ (km/phút)}$.",
+              "en": "In a three-dimensional Cartesian coordinate system $Oxyz$ (where each unit represents $1\\text{ km}$), the $(Oxy)$ plane coincides with the flat ground and the $Oz$-axis points vertically upward. An air traffic control radar station located at the origin $O(0; 0; 0)$ has a maximum detection range of $13\\text{ km}$. At time $t = 0$ (minutes), a survey aircraft starts flying in a straight line from point $A(-12; 16; 5)$ with a constant velocity vector $\\vec{v} = (6; -8; 0)\\text{ (km/min)}$."
+            },
+            "items": [
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Trả lời ngắn",
+          "en": "Short answer"
+        },
+        "type": "sa",
+        "count": 5,
+        "groups": [
+          {
+            "items": [
+              7,
+              8,
+              "tsa/tsa-hinh-hoc/20",
+              "tsa/tsa-giai-tich/16",
+              "hsa/hsa-to-hop-xac-suat/19"
+            ]
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Phương trình đường tiệm cận xiên của đồ thị hàm số $y = \\frac{2x^2 - 3x + 2}{x - 1}$ là:",
+          "options": [
+            "$y = 2x - 1$",
+            "$y = 2x + 1$",
+            "$y = 2x - 3$",
+            "$y = x - 1$"
+          ],
+          "answer": "A",
+          "solution": "Thực hiện phép chia đa thức tử cho mẫu:\n\n$$\ny = \\frac{2x^2 - 3x + 2}{x - 1} = \\frac{(2x - 1)(x - 1) + 1}{x - 1} = 2x - 1 + \\frac{1}{x - 1}\n$$\n\nTa có:\n\n$$\n\\lim_{x \\to +\\infty} \\left[y - (2x - 1)\\right] = \\lim_{x \\to +\\infty} \\frac{1}{x - 1} = 0\n$$\n\n(tương tự khi $x \\to -\\infty$). Vậy đường tiệm cận xiên của đồ thị hàm số đã cho có phương trình là $y = 2x - 1$."
+        },
+        "en": {
+          "prompt": "What is the equation of the oblique (slant) asymptote of the graph of $y = \\frac{2x^2 - 3x + 2}{x - 1}$?",
+          "options": [
+            "$y = 2x - 1$",
+            "$y = 2x + 1$",
+            "$y = 2x - 3$",
+            "$y = x - 1$"
+          ],
+          "answer": "A",
+          "solution": "Performing polynomial long division:\n\n$$\ny = \\frac{2x^2 - 3x + 2}{x - 1} = \\frac{(2x - 1)(x - 1) + 1}{x - 1} = 2x - 1 + \\frac{1}{x - 1}\n$$\n\nSince:\n\n$$\n\\lim_{x \\to \\pm\\infty} \\left[y - (2x - 1)\\right] = \\lim_{x \\to \\pm\\infty} \\frac{1}{x - 1} = 0\n$$\n\nthe oblique asymptote of the graph is $y = 2x - 1$."
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Biết $F(x)$ là một nguyên hàm của hàm số $f(x) = e^{2x} + 2x$ trên $\\mathbb{R}$ thỏa mãn $F(0) = \\frac{3}{2}$. Giá trị của $F(1)$ bằng bao nhiêu?",
+          "options": [
+            "$\\frac{1}{2}e^2 + 1$",
+            "$\\frac{1}{2}e^2 + 2$",
+            "$e^2 + 2$",
+            "$\\frac{1}{2}e^2 + \\frac{5}{2}$"
+          ],
+          "answer": "B",
+          "solution": "Tìm họ nguyên hàm của $f(x)$:\n\n$$\nF(x) = \\int \\left(e^{2x} + 2x\\right) dx = \\frac{1}{2}e^{2x} + x^2 + C\n$$\n\nTheo giả thiết $F(0) = \\frac{3}{2}$:\n\n$$\n\\frac{1}{2}e^0 + 0^2 + C = \\frac{3}{2} \\Leftrightarrow \\frac{1}{2} + C = \\frac{3}{2} \\Leftrightarrow C = 1\n$$\n\nSuy ra $F(x) = \\frac{1}{2}e^{2x} + x^2 + 1$.\nThay $x = 1$, ta được:\n\n$$\nF(1) = \\frac{1}{2}e^2 + 1^2 + 1 = \\frac{1}{2}e^2 + 2.\n$$"
+        },
+        "en": {
+          "prompt": "Let $F(x)$ be an antiderivative of $f(x) = e^{2x} + 2x$ on $\\mathbb{R}$ satisfying $F(0) = \\frac{3}{2}$. What is the value of $F(1)$?",
+          "options": [
+            "$\\frac{1}{2}e^2 + 1$",
+            "$\\frac{1}{2}e^2 + 2$",
+            "$e^2 + 2$",
+            "$\\frac{1}{2}e^2 + \\frac{5}{2}$"
+          ],
+          "answer": "B",
+          "solution": "Integrating $f(x)$ gives:\n\n$$\nF(x) = \\int \\left(e^{2x} + 2x\\right) dx = \\frac{1}{2}e^{2x} + x^2 + C\n$$\n\nUsing the condition $F(0) = \\frac{3}{2}$:\n\n$$\n\\frac{1}{2}e^0 + 0^2 + C = \\frac{3}{2} \\Leftrightarrow \\frac{1}{2} + C = \\frac{3}{2} \\Leftrightarrow C = 1\n$$\n\nHence $F(x) = \\frac{1}{2}e^{2x} + x^2 + 1$, and evaluating at $x = 1$ yields:\n\n$$\nF(1) = \\frac{1}{2}e^2 + 1 + 1 = \\frac{1}{2}e^2 + 2.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Trong không gian $Oxyz$, phương trình mặt phẳng $(\\alpha)$ đi qua điểm $M(1; -2; 3)$ và vuông góc với đường thẳng $d: \\frac{x + 1}{2} = \\frac{y - 3}{-3} = \\frac{z}{4}$ là:",
+          "options": [
+            "$2x - 3y + 4z - 20 = 0$",
+            "$2x - 3y + 4z + 20 = 0$",
+            "$2x - 3y + 4z - 4 = 0$",
+            "$x - 2y + 3z - 20 = 0$"
+          ],
+          "answer": "A",
+          "solution": "Đường thẳng $d$ có vectơ chỉ phương là $\\vec{u}_d = (2; -3; 4)$.\nVì mặt phẳng $(\\alpha)$ vuông góc với đường thẳng $d$ nên $(\\alpha)$ nhận $\\vec{n} = \\vec{u}_d = (2; -3; 4)$ làm một vectơ pháp tuyến.\nPhương trình mặt phẳng $(\\alpha)$ đi qua $M(1; -2; 3)$ với vectơ pháp tuyến $\\vec{n} = (2; -3; 4)$ là:\n\n$$\n2(x - 1) - 3(y + 2) + 4(z - 3) = 0 \\Leftrightarrow 2x - 3y + 4z - 20 = 0.\n$$"
+        },
+        "en": {
+          "prompt": "In the space $Oxyz$, what is the equation of the plane $(\\alpha)$ passing through the point $M(1; -2; 3)$ and perpendicular to the line $d: \\frac{x + 1}{2} = \\frac{y - 3}{-3} = \\frac{z}{4}$?",
+          "options": [
+            "$2x - 3y + 4z - 20 = 0$",
+            "$2x - 3y + 4z + 20 = 0$",
+            "$2x - 3y + 4z - 4 = 0$",
+            "$x - 2y + 3z - 20 = 0$"
+          ],
+          "answer": "A",
+          "solution": "A direction vector of line $d$ is $\\vec{u}_d = (2; -3; 4)$.\nSince plane $(\\alpha)$ is perpendicular to $d$, $\\vec{n} = \\vec{u}_d = (2; -3; 4)$ is a normal vector to $(\\alpha)$.\nUsing point $M(1; -2; 3)$, the equation of $(\\alpha)$ is:\n\n$$\n2(x - 1) - 3(y + 2) + 4(z - 3) = 0 \\Leftrightarrow 2x - 3y + 4z - 20 = 0.\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Phương trình tham số của đường thẳng $d$ biểu diễn quỹ đạo chuyển động của máy bay là:",
+          "options": [
+            "$\\begin{cases} x = -12 + 3s \\\\ y = 16 - 4s \\\\ z = 5 \\end{cases} \\; (s \\in \\mathbb{R})$",
+            "$\\begin{cases} x = -12 + 3s \\\\ y = 16 + 4s \\\\ z = 5 \\end{cases} \\; (s \\in \\mathbb{R})$",
+            "$\\begin{cases} x = 6 - 12s \\\\ y = -8 + 16s \\\\ z = 5s \\end{cases} \\; (s \\in \\mathbb{R})$",
+            "$\\begin{cases} x = -12 + 3s \\\\ y = 16 - 4s \\\\ z = 5 + s \\end{cases} \\; (s \\in \\mathbb{R})$"
+          ],
+          "answer": "A",
+          "solution": "Quỹ đạo bay của máy bay là đường thẳng $d$ đi qua điểm $A(-12; 16; 5)$ và có vectơ chỉ phương $\\vec{v} = (6; -8; 0)$, hay rút gọn $\\vec{u} = \\frac{1}{2}\\vec{v} = (3; -4; 0)$.\nDo đó phương trình tham số của đường thẳng $d$ là:\n\n$$\n\\begin{cases} x = -12 + 3s \\\\ y = 16 - 4s \\\\ z = 5 \\end{cases} \\; (s \\in \\mathbb{R}).\n$$"
+        },
+        "en": {
+          "prompt": "Which of the following is a parametric representation of the line $d$ describing the aircraft's flight path?",
+          "options": [
+            "$\\begin{cases} x = -12 + 3s \\\\ y = 16 - 4s \\\\ z = 5 \\end{cases} \\; (s \\in \\mathbb{R})$",
+            "$\\begin{cases} x = -12 + 3s \\\\ y = 16 + 4s \\\\ z = 5 \\end{cases} \\; (s \\in \\mathbb{R})$",
+            "$\\begin{cases} x = 6 - 12s \\\\ y = -8 + 16s \\\\ z = 5s \\end{cases} \\; (s \\in \\mathbb{R})$",
+            "$\\begin{cases} x = -12 + 3s \\\\ y = 16 - 4s \\\\ z = 5 + s \\end{cases} \\; (s \\in \\mathbb{R})$"
+          ],
+          "answer": "A",
+          "solution": "The flight trajectory $d$ passes through $A(-12; 16; 5)$ and has direction vector $\\vec{v} = (6; -8; 0)$, or equivalently $\\vec{u} = \\frac{1}{2}\\vec{v} = (3; -4; 0)$.\nThus, the parametric equations of line $d$ are:\n\n$$\n\\begin{cases} x = -12 + 3s \\\\ y = 16 - 4s \\\\ z = 5 \\end{cases} \\; (s \\in \\mathbb{R}).\n$$"
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Khoảng cách ngắn nhất từ máy bay đến trạm radar $O$ trong suốt quá trình bay bằng bao nhiêu kilômét?",
+          "options": [
+            "$3\\text{ km}$",
+            "$5\\text{ km}$",
+            "$12\\text{ km}$",
+            "$13\\text{ km}$"
+          ],
+          "answer": "B",
+          "solution": "Tại thời điểm $t \\ge 0$ (phút), tọa độ của máy bay là:\n\n$$\nM(t) = (-12 + 6t; \\; 16 - 8t; \\; 5)\n$$\n\nBình phương khoảng cách từ máy bay đến trạm radar $O(0; 0; 0)$ là:\n\n$$\nOM^2(t) = (-12 + 6t)^2 + (16 - 8t)^2 + 5^2 = 36(t - 2)^2 + 64(t - 2)^2 + 25 = 100(t - 2)^2 + 25\n$$\n\nVì $100(t - 2)^2 \\ge 0$ với mọi $t \\ge 0$ nên $OM^2(t) \\ge 25$, đạt giá trị nhỏ nhất bằng $25$ tại $t = 2$ phút.\nVậy khoảng cách ngắn nhất từ máy bay đến trạm radar $O$ là $OM_{\\min} = \\sqrt{25} = 5\\text{ (km)}$."
+        },
+        "en": {
+          "prompt": "What is the shortest distance (in kilometers) from the aircraft to the radar station $O$ during its entire flight?",
+          "options": [
+            "$3\\text{ km}$",
+            "$5\\text{ km}$",
+            "$12\\text{ km}$",
+            "$13\\text{ km}$"
+          ],
+          "answer": "B",
+          "solution": "At time $t \\ge 0$ (minutes), the position of the aircraft is:\n\n$$\nM(t) = (-12 + 6t; \\; 16 - 8t; \\; 5)\n$$\n\nThe squared distance from $M(t)$ to the radar station $O(0; 0; 0)$ is:\n\n$$\nOM^2(t) = (-12 + 6t)^2 + (16 - 8t)^2 + 5^2 = 36(t - 2)^2 + 64(t - 2)^2 + 25 = 100(t - 2)^2 + 25\n$$\n\nSince $100(t - 2)^2 \\ge 0$ for all $t \\ge 0$, $OM^2(t)$ attains its minimum value of $25$ at $t = 2$ minutes.\nHence, the shortest distance to $O$ is $OM_{\\min} = \\sqrt{25} = 5\\text{ km}$."
+        }
+      },
+      {
+        "type": "mc",
+        "vi": {
+          "prompt": "Tổng thời gian (tính bằng phút) máy bay nằm trong phạm vi phát hiện của trạm radar $O$ (tức $OM \\le 13\\text{ km}$) bằng bao nhiêu?",
+          "options": [
+            "$1{,}2\\text{ phút}$",
+            "$2{,}0\\text{ phút}$",
+            "$2{,}4\\text{ phút}$",
+            "$3{,}2\\text{ phút}$"
+          ],
+          "answer": "C",
+          "solution": "Máy bay nằm trong phạm vi phát hiện của radar khi và chỉ khi $OM(t) \\le 13 \\Leftrightarrow OM^2(t) \\le 169$:\n\n$$\n100(t - 2)^2 + 25 \\le 169 \\Leftrightarrow 100(t - 2)^2 \\le 144 \\Leftrightarrow (t - 2)^2 \\le \\frac{144}{100} = 1{,}44\n$$\n\n$$\n\\Leftrightarrow -1{,}2 \\le t - 2 \\le 1{,}2 \\Leftrightarrow 0{,}8 \\le t \\le 3{,}2\n$$\n\nVậy máy bay đi vào vùng phủ sóng lúc $t_1 = 0{,}8$ phút và ra khỏi vùng phủ sóng lúc $t_2 = 3{,}2$ phút. Tổng thời gian máy bay nằm trong phạm vi phát hiện của radar là:\n\n$$\n\\Delta t = 3{,}2 - 0{,}8 = 2{,}4\\text{ (phút)}.\n$$"
+        },
+        "en": {
+          "prompt": "What is the total duration (in minutes) during which the aircraft remains within the detection range of the radar station $O$ (i.e., $OM \\le 13\\text{ km}$)?",
+          "options": [
+            "$1.2\\text{ minutes}$",
+            "$2.0\\text{ minutes}$",
+            "$2.4\\text{ minutes}$",
+            "$3.2\\text{ minutes}$"
+          ],
+          "answer": "C",
+          "solution": "The aircraft is within the radar's detection range if and only if $OM(t) \\le 13 \\Leftrightarrow OM^2(t) \\le 169$:\n\n$$\n100(t - 2)^2 + 25 \\le 169 \\Leftrightarrow 100(t - 2)^2 \\le 144 \\Leftrightarrow (t - 2)^2 \\le 1.44\n$$\n\n$$\n\\Leftrightarrow -1.2 \\le t - 2 \\le 1.2 \\Leftrightarrow 0.8 \\le t \\le 3.2\n$$\n\nThe aircraft enters the coverage zone at $t_1 = 0.8\\text{ min}$ and exits at $t_2 = 3.2\\text{ min}$. The total time inside the detection range is:\n\n$$\n\\Delta t = 3.2 - 0.8 = 2.4\\text{ minutes}.\n$$"
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Một cổng chào có dạng hình parabol với chiều cao $4\\text{ m}$ và chiều rộng chân cổng là $4\\text{ m}$. Người ta trang trí phần diện tích giới hạn bởi đường parabol và mặt đất bằng một tấm kính cường lực có giá $750$ nghìn đồng/$\\text{m}^2$. Tính tổng chi phí làm tấm kính đó (đơn vị: triệu đồng).",
+          "options": [],
+          "answer": "8",
+          "solution": "Chọn hệ trục tọa độ $Oxy$ sao cho trục $Ox$ trùng với mặt đất, gốc tọa độ $O$ là trung điểm của chân cổng, và trục $Oy$ đi qua đỉnh của cổng parabol.\nKhi đó cổng parabol đi qua ba điểm $A(-2; 0)$, $B(2; 0)$ và có đỉnh $I(0; 4)$.\nPhương trình parabol có dạng $y = ax^2 + 4$. Thay tọa độ điểm $B(2; 0)$ vào phương trình:\n\n$$\n0 = a(2)^2 + 4 \\Leftrightarrow a = -1 \\Rightarrow y = -x^2 + 4\n$$\n\nDiện tích của tấm kính cường lực cần dùng là:\n\n$$\nS = \\int_{-2}^{2} (-x^2 + 4)\\,dx = \\left.\\left(-\\frac{x^3}{3} + 4x\\right)\\right|_{-2}^{2} = \\left(-\\frac{8}{3} + 8\\right) - \\left(\\frac{8}{3} - 8\\right) = \\frac{32}{3}\\text{ (m}^2)\n$$\n\nĐơn giá kính là $750\\text{ nghìn đồng/m}^2 = 0{,}75\\text{ triệu đồng/m}^2 = \\frac{3}{4}\\text{ triệu đồng/m}^2$.\nTổng chi phí làm tấm kính là:\n\n$$\nT = \\frac{32}{3} \\cdot \\frac{3}{4} = 8\\text{ (triệu đồng)}.\n$$"
+        },
+        "en": {
+          "prompt": "A decorative archway has the shape of a parabola with a height of $4\\text{ m}$ and a base width of $4\\text{ m}$. The region bounded by the parabolic arch and the ground is to be fitted with a tempered glass panel costing $750$ thousand VND per $\\text{m}^2$. Calculate the total cost of the glass panel (in million VND).",
+          "options": [],
+          "answer": "8",
+          "solution": "Set up a Cartesian coordinate system $Oxy$ such that the $x$-axis lies along the ground, the origin $O$ is the midpoint of the base, and the $y$-axis passes through the vertex of the parabola.\nThe parabola passes through $(-2; 0)$, $(2; 0)$, and has vertex $(0; 4)$, so its equation is $y = ax^2 + 4$. Substituting $(2; 0)$ gives $a = -1$, hence $y = -x^2 + 4$.\nThe area of the glass panel is:\n\n$$\nS = \\int_{-2}^{2} (-x^2 + 4)\\,dx = \\left.\\left(-\\frac{x^3}{3} + 4x\\right)\\right|_{-2}^{2} = \\left(-\\frac{8}{3} + 8\\right) - \\left(\\frac{8}{3} - 8\\right) = \\frac{32}{3}\\text{ m}^2\n$$\n\nSince the unit price is $0.75\\text{ million VND/m}^2 = \\frac{3}{4}\\text{ million VND/m}^2$, the total cost is:\n\n$$\nT = \\frac{32}{3} \\cdot \\frac{3}{4} = 8\\text{ (million VND)}.\n$$"
+        }
+      },
+      {
+        "type": "sa",
+        "vi": {
+          "prompt": "Một tổ công tác gồm $5$ chiến sĩ nam và $4$ chiến sĩ nữ. Chọn ngẫu nhiên đồng thời $3$ chiến sĩ từ tổ để thực hiện nhiệm vụ đặc biệt. Tính xác suất để trong $3$ chiến sĩ được chọn có cả nam và nữ (viết kết quả dưới dạng phân số tối giản $a/b$).",
+          "options": [],
+          "answer": "5/6",
+          "solution": "Số cách chọn ngẫu nhiên $3$ chiến sĩ từ tổng số $5 + 4 = 9$ chiến sĩ là:\n\n$$\nn(\\Omega) = C_9^3 = \\frac{9 \\cdot 8 \\cdot 7}{6} = 84\n$$\n\nGọi $A$ là biến cố \"Trong $3$ chiến sĩ được chọn có cả nam và nữ\".\nBiến cố đối $\\overline{A}$ là \"Trong $3$ chiến sĩ được chọn chỉ có toàn nam hoặc chỉ có toàn nữ\":\n- Số cách chọn $3$ chiến sĩ toàn nam: $C_5^3 = 10$.\n- Số cách chọn $3$ chiến sĩ toàn nữ: $C_4^3 = 4$.\n\nSuy ra $n(\\overline{A}) = 10 + 4 = 14$, do đó $n(A) = 84 - 14 = 70$.\nXác suất của biến cố $A$ là:\n\n$$\nP(A) = \\frac{70}{84} = \\frac{5}{6}.\n$$"
+        },
+        "en": {
+          "prompt": "A task force consists of $5$ male officers and $4$ female officers. Three officers are randomly selected simultaneously for a special assignment. Compute the probability that the selected group of $3$ officers includes both male and female officers (write your answer as an irreducible fraction $a/b$).",
+          "options": [],
+          "answer": "5/6",
+          "solution": "The total number of ways to select $3$ officers out of $9$ is:\n\n$$\nn(\\Omega) = \\binom{9}{3} = \\frac{9 \\cdot 8 \\cdot 7}{6} = 84\n$$\n\nLet $A$ be the event that both male and female officers are represented. Its complement $\\overline{A}$ is the event that all $3$ selected officers are male or all $3$ are female:\n- All male: $\\binom{5}{3} = 10$ ways.\n- All female: $\\binom{4}{3} = 4$ ways.\n\nThus, $n(\\overline{A}) = 10 + 4 = 14$, so $n(A) = 84 - 14 = 70$.\nThe probability of event $A$ is:\n\n$$\nP(A) = \\frac{70}{84} = \\frac{5}{6}.\n$$"
+        }
+      }
+    ]
+  }
+]

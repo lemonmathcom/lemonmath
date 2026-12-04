@@ -41,6 +41,8 @@ Set a timer before you practise and note the point at which you first get stuck.
 
 Open the [selected questions from the bank](/exams/question-bank/bo-cong-an/chon-loc/) or try the [new questions in the exam style](/exams/question-bank/bo-cong-an/cau-hoi-moi/).
 
+[Take the maths mock exam](/exams/question-bank/bo-cong-an/de-thi-thu/). The answer key and worked solutions are at the end.
+
 Lemonmath wrote these short tasks to help you practise individual skills. Try each task, use the hint if you get stuck, then open the solution to check your reasoning.
 
 :::exercise Two changes in price

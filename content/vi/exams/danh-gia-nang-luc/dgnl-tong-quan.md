@@ -27,6 +27,10 @@ Nếu trường bạn muốn học nhận điểm nhiều kỳ thi, hãy bắt �
 | [SP2E](lesson:sp2e-huong-dan) | ĐH Sư phạm Hà Nội 2 | Toán: 90 phút, trắc nghiệm trên máy. | Thông báo 2026 |
 | [Bài thi Bộ Công an](lesson:bai-thi-bo-cong-an-huong-dan) | Bộ Công an | Toán là trắc nghiệm bắt buộc. Toàn bài: 180 phút, thi viết. | Thông báo 2026 |
 
+## Đề thi thử Toán
+
+[Làm đề thi thử theo từng kỳ thi](/vi/on-thi/ngan-hang/de-thi-thu/). Mỗi đề có bảng đáp án và lời giải từng câu.
+
 ## Bộ câu hỏi ôn tập theo kỳ thi
 
 - [HSA · ĐHQG Hà Nội](/vi/on-thi/ngan-hang/hsa/)
