@@ -526,6 +526,9 @@
     exportLabel: 'Tải báo cáo Excel', exportFile: 'bao-cao', exportError: 'Chưa tải được báo cáo Excel. Thầy cô thử lại nhé.',
     exportScope: 'Phạm vi báo cáo', exportCurrent: 'Tuần đang xem', exportFour: 'Cả 4 tuần', exportFourFile: '4-tuan',
     exportQuarter: 'Theo quý', exportYear: 'Theo năm', exportPeriod: 'Kỳ báo cáo',
+    exportSemester: 'Theo học kỳ', exportSemesterName: 'Trung bình học kỳ', exportSemesterFile: 'hoc-ky',
+    exportFrom: 'Từ ngày', exportTo: 'Đến ngày',
+    exportDatesInvalid: 'Thầy cô chọn ngày bắt đầu và ngày kết thúc trong phạm vi lưu trữ. Ngày kết thúc phải từ ngày bắt đầu trở đi.',
     exportQuarterName: 'Trung bình quý', exportYearName: 'Trung bình năm', exportPeriodSheet: 'Phạm vi dữ liệu',
     exportPeriodTitle: 'Kỳ (giờ Việt Nam)', exportSnapshot: 'Xuất lúc', exportCoverage: 'Dữ liệu trong báo cáo',
     exportCoverageNote: 'Báo cáo dùng điểm và trạng thái nộp còn được lưu. Dữ liệu đã xoá trước khi triển khai lưu trữ dài kỳ không có trong tệp.',
@@ -550,6 +553,9 @@
     exportLabel: 'Download report (Excel)', exportFile: 'class-report', exportError: 'Could not download the Excel report. Please try again.',
     exportScope: 'Report range', exportCurrent: 'Week being viewed', exportFour: 'All 4 weeks', exportFourFile: '4-weeks',
     exportQuarter: 'By quarter', exportYear: 'By year', exportPeriod: 'Report period',
+    exportSemester: 'By semester', exportSemesterName: 'Semester averages', exportSemesterFile: 'semester',
+    exportFrom: 'Start date', exportTo: 'End date',
+    exportDatesInvalid: 'Choose dates within the reporting window. The end date must be on or after the start date.',
     exportQuarterName: 'Quarterly averages', exportYearName: 'Yearly averages', exportPeriodSheet: 'Report coverage',
     exportPeriodTitle: 'Period (Vietnam time)', exportSnapshot: 'Exported at', exportCoverage: 'Data included',
     exportCoverageNote: 'This report uses the scores and submission statuses still on record. Records deleted before long-term reporting began are absent.',
@@ -606,13 +612,13 @@
         });
       });
     });
-    var term = report.export_scope === 'quarter' || report.export_scope === 'year';
+    var termSheets = { quarter: R.exportQuarterName, year: R.exportYearName, semester: R.exportSemesterName };
+    var term = termSheets[report.export_scope];
     var periodTitle = term ? R.exportPeriodTitle : R.exportWeek;
-    var averageSheet = term ? (report.export_scope === 'quarter' ? R.exportQuarterName : R.exportYearName) : R.exportWeekly;
     var sheets = [
       { name: R.exportGrades, headers: [periodTitle, R.exportTitle, R.exportKind, R.exportCode, R.due, T.sname, SR.code, T.status, R.exportGrade],
         widths: [27, 45, 24, 19, 23, 32, 27, 24, 15], numbers: { 8: 3 }, rows: grades },
-      { name: averageSheet, headers: [periodTitle, T.sname, SR.code, R.exportCount, R.exportAverage],
+      { name: term || R.exportWeekly, headers: [periodTitle, T.sname, SR.code, R.exportCount, R.exportAverage],
         widths: [27, 32, 27, 23, 26], numbers: { 4: 3 }, rows: weekly },
       { name: R.exportProgress, headers: [periodTitle, T.sname, SR.code, R.exportAssigned, R.submitted, R.exportOverdue, R.exportRate],
         widths: [27, 32, 27, 22, 16, 14, 17], numbers: { 6: 4 }, rows: progress }
@@ -640,8 +646,11 @@
         '<button type="button" class="btn btn-outline" id="cr-report-refresh">' + R.refresh + '</button></div>' +
         '<form id="cr-report-export" class="cr-report-filters cr-report-actions"><label>' + R.exportScope + ' <select id="cr-report-scope">' +
         '<option value="week">' + R.exportCurrent + '</option><option value="four" selected>' + R.exportFour + '</option>' +
-        '<option value="quarter">' + R.exportQuarter + '</option><option value="year">' + R.exportYear + '</option></select></label>' +
+        '<option value="quarter">' + R.exportQuarter + '</option><option value="year">' + R.exportYear + '</option>' +
+        '<option value="semester">' + R.exportSemester + '</option></select></label>' +
         '<label id="cr-report-period-field" hidden>' + R.exportPeriod + ' <select id="cr-report-period" disabled></select></label>' +
+        '<label id="cr-report-from-field" hidden>' + R.exportFrom + ' <input id="cr-report-from" type="date" required disabled></label>' +
+        '<label id="cr-report-to-field" hidden>' + R.exportTo + ' <input id="cr-report-to" type="date" required disabled></label>' +
         '<button type="submit" class="btn btn-outline" id="cr-report-xlsx">' + R.exportLabel + '</button></form>' +
         '<p class="tool-mini cr-report-export-status" id="cr-report-coverage" hidden>' + R.exportCoverageNote + '</p>' +
         '<p class="tool-msg cr-report-export-status" id="cr-report-export-status" role="status"></p>' +
@@ -655,13 +664,20 @@
         (report.legacy_roster ? ' ' + R.legacy : '') + '</p><p>' + R.methodRules(report.rules) + '</p></details></section>';
       $('#cr-report-refresh', body).addEventListener('click', load);
       var scopeSelect = $('#cr-report-scope', body), periodSelect = $('#cr-report-period', body);
+      var fromInput = $('#cr-report-from', body), toInput = $('#cr-report-to', body);
       var yearMonth = reportLocalDay(report.now);
       var currentYear = yearMonth.getUTCFullYear(), currentQuarter = Math.floor(yearMonth.getUTCMonth() / 3) + 1;
+      fromInput.min = toInput.min = (currentYear - 1) + '-01-01';
+      fromInput.max = toInput.max = '9999-12-31';
+      fromInput.addEventListener('input', function () { toInput.min = fromInput.value || fromInput.min; });
       scopeSelect.addEventListener('change', function () {
         var scope = scopeSelect.value, term = scope === 'quarter' || scope === 'year';
+        var semester = scope === 'semester';
         $('#cr-report-period-field', body).hidden = !term;
-        $('#cr-report-coverage', body).hidden = !term;
+        $('#cr-report-from-field', body).hidden = $('#cr-report-to-field', body).hidden = !semester;
+        $('#cr-report-coverage', body).hidden = !term && !semester;
         periodSelect.disabled = !term;
+        fromInput.disabled = toInput.disabled = !semester;
         periodSelect.replaceChildren();
         if (!term) return;
         var viewed = reportLocalDay(Math.min(report.now, week.start + 3 * 86400000));
@@ -681,10 +697,15 @@
         if (button.disabled) return;
         var scope = scopeSelect.value, range = periodSelect.value, terms = range.split('-Q');
         var query = new URLSearchParams({ export: 'xlsx', scope: scope });
+        var message = $('#cr-report-export-status', body);
         if (scope === 'week') query.set('start', String(week.start));
         if (scope === 'year' || scope === 'quarter') query.set('year', terms[0]);
         if (scope === 'quarter') query.set('quarter', terms[1]);
-        var message = $('#cr-report-export-status', body);
+        if (scope === 'semester') {
+          query.set('from', fromInput.value);
+          query.set('to', toInput.value);
+          range = R.exportSemesterFile + '-' + fromInput.value + '_' + toInput.value;
+        }
         busy(button, true);
         message.textContent = T.loading;
         try {
@@ -695,7 +716,9 @@
           downloadClassroomWorkbook(data[1].classroomXlsx(reportSheets(c, data[0])), R.exportFile + '-' + suffix, c);
           message.textContent = '';
         } catch (e) {
-          if (message.isConnected) message.textContent = e && e.error === 'report_period' ? R.exportStale : R.exportError;
+          if (message.isConnected) {
+            message.textContent = e && e.error === 'report_period' ? (scope === 'semester' ? R.exportDatesInvalid : R.exportStale) : R.exportError;
+          }
         } finally {
           busy(button, false);
         }

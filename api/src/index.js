@@ -32,7 +32,7 @@
  * and tidies study groups (members away 60 days, groups quiet for 90 days).
  */
 
-import { reportCalendar, reportCalendarPeriod, reportWeeks, summarizeClassReport } from './class-report.js';
+import { reportCalendar, reportCalendarPeriod, reportDateRange, reportWeeks, summarizeClassReport } from './class-report.js';
 import { generateInsightHint, insightPrompt } from './insight.js';
 
 const MIN = 60e3, DAY = 864e5;
@@ -517,6 +517,10 @@ async function classReport(req, env, classId, query) {
     if (!Number.isInteger(year) || year < today.year - 1 || year > today.year ||
         (quarter !== null && (!Number.isInteger(quarter) || quarter < 1 || quarter > (year === today.year ? today.quarter : 4)))) fail(400, 'report_period');
     periods = [reportCalendarPeriod(year, quarter)];
+  } else if (scope === 'semester') {
+    const period = reportDateRange(query.get('from'), query.get('to'));
+    if (!period || period.start < reportCalendarPeriod(reportCalendar(now).year - 1).start) fail(400, 'report_period');
+    periods = [period];
   } else if (scope !== 'four') fail(400, 'report_period');
   return json({ class: { id: c.id, name: c.name, grade: c.grade }, export_details: exportDetails, export_scope: scope,
     ...reportPayload(await classReportData(env, classId, { now, periods, exportDetails })) });

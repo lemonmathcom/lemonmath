@@ -17,6 +17,18 @@ export function reportCalendarPeriod(year, quarter = null) {
   };
 }
 
+function reportDayStart(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return NaN;
+  const utc = Date.parse(value + 'T00:00:00Z');
+  if (!Number.isFinite(utc) || new Date(utc).toISOString().slice(0, 10) !== value) return NaN;
+  return utc - VIETNAM_OFFSET;
+}
+
+export function reportDateRange(from, to) {
+  const start = reportDayStart(from), lastDay = reportDayStart(to);
+  return start <= lastDay ? { start, end: lastDay + DAY } : null;
+}
+
 export function reportWeeks(now) {
   const localDay = Math.floor((now + VIETNAM_OFFSET) / DAY);
   const monday = localDay - (localDay + 3) % 7;

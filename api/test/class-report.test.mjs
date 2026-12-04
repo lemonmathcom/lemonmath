@@ -182,6 +182,42 @@ test('exports use the selected week, four weeks or calendar quarter and year in 
   assert.equal((await getReport(db, other, exportPath + 'year&year=2026')).status, 404);
 });
 
+test('a semester export includes both selected Vietnam-local dates and accepts a range that crosses New Year', async (t) => {
+  t.mock.method(Date, 'now', () => NOW);
+  const { sql, db, work } = fixture();
+  t.after(() => sql.close());
+  const from = Date.parse('2026-12-01T00:00:00+07:00');
+  const after = Date.parse('2026-12-05T00:00:00+07:00');
+  const january = Date.parse('2027-01-01T00:00:00+07:00');
+  work('NOVEND', 'test', from - 1);
+  work('DECBGN', 'test', from);
+  work('LASTMS', 'home', after - 1, { open: NOW - DAY });
+  work('AFTERD', 'home', after, { open: NOW - DAY });
+  work('JANBGN', 'home', january, { open: NOW - DAY });
+  const path = '?export=xlsx&scope=semester';
+  const response = await getReport(db, owner, path + '&from=2026-12-01&to=2026-12-04');
+  assert.equal(response.status, 200);
+  assert.equal(response.payload.export_scope, 'semester');
+  assert.equal(response.payload.roster.length, 3);
+  const [period] = response.payload.weeks;
+  assert.equal(period.start, from);
+  assert.equal(period.end, after);
+  assert.deepEqual(period.work.map((row) => row.code), ['DECBGN', 'LASTMS']);
+  const singleDay = await getReport(db, owner, path + '&from=2026-12-04&to=2026-12-04');
+  assert.deepEqual(singleDay.payload.weeks[0].work.map((row) => row.code), ['LASTMS']);
+  const acrossYears = await getReport(db, owner, path + '&from=2026-12-31&to=2027-01-01');
+  assert.deepEqual(acrossYears.payload.weeks[0].work.map((row) => row.code), ['JANBGN']);
+  for (const query of [
+    '&from=2026-12-01', '&from=2026-02-29&to=2026-03-01', '&from=2026-12-5&to=2026-12-05',
+    '&from=2026-12-05&to=2026-12-04', '&from=2024-12-31&to=2026-12-04'
+  ]) {
+    const invalid = await getReport(db, owner, path + query);
+    assert.equal(invalid.status, 400);
+    assert.equal(invalid.payload.error, 'report_period');
+  }
+  assert.equal((await getReport(db, other, path + '&from=2026-12-01&to=2026-12-04')).status, 404);
+});
+
 test('expired work is converted to a private report without retaining the underlying questions and answers', async (t) => {
   t.mock.method(Date, 'now', () => NOW);
   const { sql, db, work, attempt } = fixture();
