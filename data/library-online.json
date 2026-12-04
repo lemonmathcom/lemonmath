@@ -23301,5 +23301,362 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tntslg",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-ti-so-luong-giac-va-goc-phu-nhau",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Tỉ số lượng giác và hai góc phụ nhau",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 1.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 1, trang PDF 89–92, hướng dẫn 103–105. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tf",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho tam giác $EIK$ vuông tại $I$ như hình. Xét các tỉ số lượng giác của góc $E$.\n\n![Tam giác EIK với góc vuông tại I](/assets/img/dropbox/tn9-hgx-1-q1.png)",
+        "answer": "TTFT",
+        "solution": "Đối với góc $E$, cạnh đối là $IK$, cạnh kề là $IE$, cạnh huyền là $EK$. Vì vậy $\\tan E=IK/IE$, còn $\\cot E=IE/IK$.",
+        "options": [
+          "$\\sin E=IK/EK$.",
+          "$\\cos E=IE/EK$.",
+          "$\\tan E=IE/IK$.",
+          "$\\cot E=IE/IK$."
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $OPQ$ có $OP=7{,}2$ cm, $OQ=9{,}6$ cm và $PQ=12$ cm. Số đo các góc $O,P,Q$ làm tròn đến độ là bao nhiêu?",
+        "answer": "C",
+        "solution": "Ta có $7{,}2^2+9{,}6^2=12^2$ nên góc $O$ vuông. Vì $\\sin P=9{,}6/12=0{,}8$, suy ra $P\\approx53^\\circ$ và $Q\\approx37^\\circ$.",
+        "options": [
+          "$60^\\circ,50^\\circ,70^\\circ$",
+          "$70^\\circ,50^\\circ,60^\\circ$",
+          "$90^\\circ,53^\\circ,37^\\circ$",
+          "$90^\\circ,37^\\circ,53^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "3",
+        "type": "sa",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ có $\\angle B=60^\\circ$, $\\angle C=45^\\circ$ và $AB=10$ cm. Tính chu vi theo xentimét, làm tròn đến một chữ số thập phân.\n\n![Tam giác ABC có đường cao AH, góc B bằng 60 độ và góc C bằng 45 độ](/assets/img/dropbox/tn9-hgx-1-q3.png)",
+        "answer": "35.9",
+        "solution": "Hạ đường cao $AH$. Ta có $BH=10\\cos60^\\circ=5$ và $AH=10\\sin60^\\circ=5\\sqrt3$. Tam giác $AHC$ vuông cân nên $HC=5\\sqrt3$ và $AC=5\\sqrt6$. Chu vi bằng $15+5\\sqrt3+5\\sqrt6\\approx35{,}9$ cm.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$ vuông tại $A$, biết $\\cos B=4/5$. Tính $\\sin C,\\cos C,\\tan C,\\cot C$.",
+        "answer": "$\\sin C=4/5$, $\\cos C=3/5$, $\\tan C=4/3$, $\\cot C=3/4$.",
+        "solution": "Hai góc $B,C$ phụ nhau nên $\\sin C=\\cos B=4/5$. Vì $C$ nhọn, $\\cos C=\\sqrt{1-(4/5)^2}=3/5$. Lấy tỉ số sin trên cos và cos trên sin được hai giá trị còn lại.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Với mọi góc nhọn $\\alpha$, khẳng định nào sai?",
+        "answer": "C",
+        "solution": "Vì $\\tan\\alpha=\\sin\\alpha/\\cos\\alpha$ và $\\cot\\alpha=\\cos\\alpha/\\sin\\alpha$, tích bằng $1$. Ba đẳng thức còn lại đúng.",
+        "options": [
+          "$\\tan\\alpha=\\sin\\alpha/\\cos\\alpha$",
+          "$\\cot\\alpha=\\cos\\alpha/\\sin\\alpha$",
+          "$\\tan\\alpha\\cdot\\cot\\alpha=2$",
+          "$\\sin^2\\alpha+\\cos^2\\alpha=1$"
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dùng thước và compa dựng góc nhọn $\\alpha$ sao cho $\\sin\\alpha=3/5$. Nêu cách dựng và chứng minh.\n\n![Hình dựng góc alpha tại B trong tam giác AOB vuông tại O](/assets/img/dropbox/tn9-hgx-1-q6.png)",
+        "answer": "Dựng tam giác $AOB$ vuông tại $O$ với $OA=3$ và $AB=5$ theo cùng một đơn vị. Góc cần dựng là $OBA$.",
+        "solution": "Dựng hai tia vuông góc $Ox,Oy$, lấy $A$ trên $Ox$ sao cho $OA=3$. Đường tròn tâm $A$ bán kính $5$ cắt tia $Oy$ ở $B$. Khi đó $\\sin\\angle OBA=OA/AB=3/5$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tf",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét bốn đẳng thức về tỉ số lượng giác của các góc phụ nhau.",
+        "answer": "TFTT",
+        "solution": "Các cặp ở A, C và D có tổng $90^\\circ$. Góc phụ với $41^\\circ31'$ là $48^\\circ29'$. Đề ghi $38^\\circ30'$, còn hướng dẫn đổi $41^\\circ31'$ thành $41^\\circ30'$. Ngay cả hai góc $41^\\circ30'$ và $38^\\circ30'$ cũng chỉ có tổng $80^\\circ$.",
+        "options": [
+          "$\\sin38^\\circ=\\cos52^\\circ$.",
+          "$\\tan(41^\\circ31')=\\cot(38^\\circ30')$.",
+          "$\\cos(68^\\circ40')=\\sin(21^\\circ20')$.",
+          "$\\cot(56^\\circ18')=\\tan(33^\\circ42')$."
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "mc",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Với $\\alpha$ nhọn, rút gọn $P=\\cos^2\\alpha+\\cos^2\\alpha\\cdot\\cot^2\\alpha$.",
+        "answer": "A",
+        "solution": "Đặt $\\cos^2\\alpha$ làm nhân tử chung rồi dùng $1+\\cot^2\\alpha=1/\\sin^2\\alpha$. Vậy $P=\\cos^2\\alpha/\\sin^2\\alpha$.",
+        "options": [
+          "$\\cot^2\\alpha$",
+          "$1+\\cot\\alpha$",
+          "$1-\\cot\\alpha$",
+          "$\\tan^2\\alpha$"
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Rút gọn $Q=\\sin^2\\alpha+\\sin^2\\alpha\\cdot\\tan^2\\alpha$ với $0^\\circ<\\alpha<90^\\circ$.",
+        "answer": "$Q=\\tan^2\\alpha$.",
+        "solution": "Ta có $1+\\tan^2\\alpha=(\\cos^2\\alpha+\\sin^2\\alpha)/\\cos^2\\alpha=1/\\cos^2\\alpha$. Do đó $Q=\\sin^2\\alpha/\\cos^2\\alpha$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/right-triangle-side-angle-relations",
+        "skill": "Hệ thức lượng trong tam giác vuông",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Rút gọn $M=\\frac{2\\cos^2\\alpha-1}{\\sin\\alpha+\\cos\\alpha}$ với $\\alpha$ là góc nhọn.",
+        "answer": "$M=\\cos\\alpha-\\sin\\alpha$.",
+        "solution": "Tử số là $\\cos^2\\alpha-\\sin^2\\alpha$, bằng $(\\cos\\alpha-\\sin\\alpha)(\\cos\\alpha+\\sin\\alpha)$. Mẫu số dương nên rút gọn được.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "tncday",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-lien-he-giua-cung-va-day-cung",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Liên hệ giữa cung và dây cung",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 73–75, hướng dẫn 96–98. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho đường tròn $(O;R)$ có đường kính $AB$. Vẽ hai dây song song $AC,BD$. Gọi $H,K$ lần lượt là hình chiếu vuông góc của $O$ trên $AC,BD$. Xét các phát biểu sau.\n\n![Đường kính AB và hai dây AC, BD song song, cùng đường vuông góc qua O](/assets/img/dropbox/tn9-hgx-2-q1.png)",
+        "answer": "TTTF",
+        "solution": "Phép đối xứng tâm $O$ biến $A$ thành $B$ và đường thẳng $AC$ thành đường thẳng $BD$, nên biến $C$ thành $D$, $H$ thành $K$. Do đó hai cung nhỏ bằng nhau, $OH=OK$ và $CD=2R$.",
+        "options": [
+          "Ba điểm $C,O,D$ thẳng hàng.",
+          "Hai cung nhỏ $AC$ và $BD$ bằng nhau.",
+          "$OH=OK$.",
+          "$CD=R$."
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Bốn điểm $A,B,C,D$ theo thứ tự trên đường tròn tạo các cung liên tiếp $AB,BC,CD$ có số đo $60^\\circ,90^\\circ,120^\\circ$. Tính số đo cung nhỏ $AD$ theo độ.",
+        "answer": "90",
+        "solution": "Cung còn lại có số đo $360^\\circ-(60^\\circ+90^\\circ+120^\\circ)=90^\\circ$, nhỏ hơn $180^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong đường tròn bán kính $R$, dây $AB$ căng cung nhỏ $60^\\circ$. Gọi $H$ là hình chiếu của tâm $O$ trên $AB$. Độ dài $OH$ bằng bao nhiêu?",
+        "answer": "A",
+        "solution": "Đường cao $OH$ của tam giác cân $OAB$ chia đôi góc ở tâm. Do đó $OH=R\\cos30^\\circ=R\\sqrt3/2$.",
+        "options": [
+          "$R\\sqrt3/2$",
+          "$R\\sqrt3/3$",
+          "$3R\\sqrt2$",
+          "$2R\\sqrt3$"
+        ]
+      },
+      {
+        "sourceNumber": "4",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong đường tròn bán kính $R$, dây $CD$ căng cung nhỏ $120^\\circ$. Gọi $K$ là hình chiếu của tâm $O$ trên $CD$. Độ dài $OK$ bằng bao nhiêu?",
+        "answer": "C",
+        "solution": "Tam giác cân $OCD$ có $OK$ chia đôi góc $120^\\circ$ ở tâm. Do đó $OK=R\\cos60^\\circ=R/2$.",
+        "options": [
+          "$R\\sqrt2$",
+          "$R\\sqrt3$",
+          "$R/2$",
+          "$R/3$"
+        ]
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Trên đường tròn bán kính $R$, các cung liên tiếp $AB,BC,CD$ lần lượt có số đo $60^\\circ,90^\\circ,120^\\circ$. Xét các phát biểu về dây cung.",
+        "answer": "TTTF",
+        "solution": "Độ dài dây căng góc ở tâm $\\theta$ là $2R\\sin(\\theta/2)$. Ba góc lần lượt cho $R,R\\sqrt2,R\\sqrt3$. Do $120^\\circ>90^\\circ$, ta có $CD>BC$.",
+        "options": [
+          "$AB=R$.",
+          "$BC=R\\sqrt2$.",
+          "$CD=R\\sqrt3$.",
+          "$BC>CD$."
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Bốn điểm $A,B,C,D$ theo thứ tự trên đường tròn bán kính $R$ tạo các cung liên tiếp $AB,BC,CD$ có số đo $60^\\circ,90^\\circ,120^\\circ$. Tính diện tích tứ giác $ABCD$.\n\n![Hình thang ABCD nội tiếp, có O nằm giữa hai chân đường vuông góc H, K](/assets/img/dropbox/tn9-hgx-2-q6.png)",
+        "answer": "$\\frac{R^2}{2}(2+\\sqrt3)$.",
+        "solution": "Gọi $H,K$ là hình chiếu của tâm trên $AB,CD$. Các tia $OH,OK$ chia đôi hai góc ở tâm tương ứng. Vì $30^\\circ+90^\\circ+60^\\circ=180^\\circ$, hai tia đối nhau, nên $AB\\parallel CD$. Chiều cao hình thang là $HK=R(\\sqrt3+1)/2$ và hai đáy dài $R,R\\sqrt3$. Diện tích bằng $R^2(1+\\sqrt3)^2/4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ có $\\angle B>\\angle C$. Lấy $D$ trên $AC$ sao cho $AD=AB$. Gọi $O$ là tâm ngoại tiếp tam giác $BCD$, còn $M,N$ là hình chiếu của $O$ trên $BC,CD$. So sánh $OM$ và $ON$.\n\n![D, N nằm trên AC, M nằm trên BC và O là tâm ngoại tiếp tam giác BCD](/assets/img/dropbox/tn9-hgx-2-q7.png)",
+        "answer": "B",
+        "solution": "Vì $ABD$ cân tại $A$, góc $ADB$ nhọn. Do đó góc $BDC$ bù với nó và là góc tù, nên $BC>CD$ trong tam giác $BCD$. Dây dài hơn gần tâm hơn, vậy $OM<ON$.",
+        "options": [
+          "$OM=ON$",
+          "$OM<ON$",
+          "$OM>ON$",
+          "So sánh được hay không còn tùy bán kính"
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Dây $AB$ của đường tròn tâm $O$ không đi qua $O$. Lấy $M,N$ theo thứ tự từ $A$ đến $B$ để $AM=MN=NB$. Tam giác $OMN$ có tính chất nào luôn đúng?",
+        "answer": "A",
+        "solution": "Trung điểm của $AB$ cũng là trung điểm của $MN$. Đường vuông góc với $AB$ qua trung điểm ấy đi qua $O$. Vậy $OM=ON$.",
+        "options": [
+          "Cân tại $O$",
+          "Vuông tại $O$",
+          "Vuông cân tại $O$",
+          "Đều"
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Dây $AB$ của đường tròn tâm $O$ không qua tâm. Lấy $M,N$ theo thứ tự từ $A$ đến $B$ để $AM=MN=NB$. Các tia $OM,ON$ cắt cung nhỏ $AB$ tại $C,D$ tương ứng. Xét các phát biểu sau.\n\n![Hai bán kính OC, OD đi qua các điểm chia ba của dây AB](/assets/img/dropbox/tn9-hgx-2-q9.png)",
+        "answer": "TTTF",
+        "solution": "Đường trung trực của $AB$ cũng là đường trung trực của $MN$ và là trục đối xứng của hình. Phép đối xứng qua trục đó đổi $A$ với $B$, $C$ với $D$. Do đó $AB$ song song với $CD$, hai cạnh bên bằng nhau và hai đường chéo $AD,BC$ cũng bằng nhau. Bảng đáp án in đánh sai mệnh đề về hai cung $AD,CB$, dù hướng dẫn xác nhận chúng bằng nhau.",
+        "options": [
+          "$AB\\parallel CD$.",
+          "$ACDB$ là hình thang cân.",
+          "Hai cung nhỏ $AD$ và $CB$ bằng nhau.",
+          "$AD>BC$."
+        ]
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Dây $AB$ của đường tròn tâm $O$ không qua tâm. Lấy $M,N$ theo thứ tự từ $A$ đến $B$ sao cho $AM=MN=NB$. Các tia $OM,ON$ cắt cung nhỏ $AB$ lần lượt tại $C,D$. So sánh hai cung nhỏ $BD$ và $CD$.\n\n![Đường tròn có các đoạn CN và NB để so sánh hai góc ở tâm](/assets/img/dropbox/tn9-hgx-2-q10.png)",
+        "answer": "Cung nhỏ $BD$ nhỏ hơn cung nhỏ $CD$.",
+        "solution": "Tam giác $OMN$ cân tại $O$, nên $\\angle OMN$ nhọn. Tia $MC$ đối với tia $MO$, do đó $\\angle CMN$ tù và $CN>MN=NB$. Hai tam giác $OCN,OBN$ có $OC=OB$ và $ON$ chung. So sánh cạnh thứ ba cho $\\angle CON>\\angle BON$. Tia $ON$ trùng tia $OD$, nên cung nhỏ $CD$ lớn hơn cung nhỏ $BD$.",
+        "options": []
+      }
+    ]
   }
 ]
