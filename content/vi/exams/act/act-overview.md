@@ -114,4 +114,4 @@ Quan trọng nhất là đều đặn từng tuần, không cần dồn sức m�
 - **Bỏ trống.** Đoán chỉ có lợi chứ không có hại.
 :::
 
-Trang chính thức của ACT có tài liệu luyện tập miễn phí, kể cả một đề luyện đầy đủ; hãy dùng song song với các bài học ở đây. Khi đã ôn xong các chủ đề, hãy làm [Đề luyện ACT Math số 1](lesson:act-practice-test-1). Hãy nhớ câu hỏi đầu bài: biết cách giải thôi chưa đủ, bạn còn cần kịp giờ. Vì vậy, khi luyện, hãy bấm giờ và luyện đều mỗi tuần.
+Trang chính thức của ACT có tài liệu luyện tập, kể cả một đề luyện đầy đủ; hãy dùng song song với các bài học ở đây. Khi đã ôn xong các chủ đề, hãy làm [Đề luyện ACT Math số 1](lesson:act-practice-test-1). Hãy nhớ câu hỏi đầu bài: biết cách giải thôi chưa đủ, bạn còn cần kịp giờ. Vì vậy, khi luyện, hãy bấm giờ và luyện đều mỗi tuần.

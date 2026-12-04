@@ -105,4 +105,4 @@ Những lỗi này đều sửa được bằng thói quen, không cần học t
 Đừng lo nếu những lần tự chấm đầu tiên còn thấp. Chép lỗi vào sổ rồi tập lại, điểm sẽ lên dần.
 :::
 
-Muốn có tài liệu luyện tập, bạn không phải tìm đâu xa. Các câu tự luận đã công bố của nhiều năm, kèm hướng dẫn chấm và bài làm mẫu, đều miễn phí trên AP Central, ở trang kì thi AP Calculus AB và AP Calculus BC. Đó là tài liệu luyện tập tốt nhất hiện có, vì nó cho thấy không chỉ câu hỏi mà cả cách bài làm thật được chấm. Quay lại câu hỏi ban đầu: làm đúng toán mà vẫn mất điểm là chuyện có thật, nhưng cũng là chuyện luyện được. Hãy nhớ một điều: mỗi điểm gắn với một điều bạn viết ra. Chọn một câu, bấm giờ và bắt đầu từ tuần này.
+Trên AP Central, trang kì thi AP Calculus AB và AP Calculus BC có các câu tự luận đã công bố của nhiều năm, kèm hướng dẫn chấm và bài làm mẫu. Khi luyện, hãy dùng hướng dẫn chấm để xem từng bước được tính điểm thế nào. Quay lại câu hỏi ban đầu: làm đúng toán mà vẫn mất điểm là chuyện có thật, nhưng cũng là chuyện luyện được. Hãy nhớ một điều: mỗi điểm gắn với một điều bạn viết ra. Chọn một câu, bấm giờ và bắt đầu từ tuần này.

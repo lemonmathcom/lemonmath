@@ -71,6 +71,6 @@ Mỗi giờ còn $0{,}75$ lần giờ trước. Giờ 4 còn khoảng $25{,}31$,
 - [Kế hoạch TSA 2027](https://hust.edu.vn/vi/news/tin-tuc-su-kien/tsa-nam-2027-mo-rong-dia-ban-ung-dung-cong-nghe-hien-dai-656076.html)
 - [Đề án TSA và số câu từng phần](https://www.hust.edu.vn/uploads/sys/tuyen-sinh/2023_01/de-an-tsa-2025.pdf#page=4)
 - [Cổng MyTSA](https://tsa.hust.edu.vn/)
-- [Cẩm nang TSA bản điện tử miễn phí](https://nxbbachkhoa.vn/ebook-free/2082/0/1)
+- [Cẩm nang TSA bản điện tử](https://nxbbachkhoa.vn/ebook-free/2082/0/1)
 
 Xem thêm [bảng so sánh và cách chọn kỳ thi](lesson:dgnl-tong-quan).

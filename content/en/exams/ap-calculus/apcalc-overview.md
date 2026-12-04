@@ -9,7 +9,7 @@ type: guide
 - Describe the format of the AP Calculus AB and BC exams from May 2027: sections, timing, calculator rules and scoring.
 - Explain the difference between AB and BC and choose the right exam.
 - Recognize the main types of free-response questions.
-- Plan your preparation using the Lemonmath lessons and official free resources.
+- Plan your preparation using the Lemonmath lessons and official practice resources.
 :::
 
 You have met limits, derivatives and integrals in grades 11 and 12, so the content of AP Calculus will not feel new. What more does the exam ask of you? The answer is **justification**: AP wants to see your reasoning explained in words and with theorems, not only a number worked out. It is worth the effort. AP Calculus is one of the most popular Advanced Placement exams, and a good score can earn college credit or placement at many universities in the United States and elsewhere. It also shows admissions officers that you can handle university-level mathematics. We will look at how the exam is built, how AB differs from BC, and how to plan your revision.
@@ -94,4 +94,4 @@ The function $f$ is twice differentiable, and $f'(x)=x^2-4$. On which intervals 
 4. **Weeks 10–12:** take full practice exams and go back over your [error log](lesson:error-log).
 This plan is only a frame. Stretch or squeeze it to fit the time you have, as long as you keep at it steadily.
 
-Free official resources are AP Classroom (through your school), past free-response questions with scoring guidelines on AP Central, and the practice exams in Bluebook. For calculator skills, see [Using calculators and Desmos wisely](lesson:calculator-skills). If you remember one thing, make it the question we began with: AP wants the reason behind the number. Each time you practise, add one sentence of justification, and keep working steadily.
+Official practice resources include AP Classroom (through your school), past free-response questions with scoring guidelines on AP Central, and the practice exams in Bluebook. For calculator skills, see [Using calculators and Desmos wisely](lesson:calculator-skills). If you remember one thing, make it the question we began with: AP wants the reason behind the number. Each time you practise, add one sentence of justification, and keep working steadily.

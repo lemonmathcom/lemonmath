@@ -110,8 +110,8 @@ D. $85$
 
 A plan only works if the way you study is sound too. Throughout, use the methods from [Revision that works](lesson:evidence-based-revision): test yourself instead of rereading, come back to old topics every week, and keep an error log. Your error log shows you what to revise next.
 
-:::note Free official resources
-Two official resources are free and well worth using. College Board publishes full-length digital practice tests inside the Bluebook app, and Khan Academy offers free Official Digital SAT Prep made with College Board. Use these for full tests; use Lemonmath lessons to learn and drill each topic. Test dates, fees and registration change every year, so check the College Board website before you register.
+:::note Official practice resources
+College Board publishes full-length digital practice tests inside the Bluebook app, and Khan Academy offers Official Digital SAT Prep made with College Board. Use these for full tests; use Lemonmath lessons to learn and drill each topic. Test dates, fees and registration change every year, so check the College Board website before you register.
 :::
 
 ## What to do next

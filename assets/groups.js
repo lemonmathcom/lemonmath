@@ -1,7 +1,7 @@
 /* Lemonmath · Study groups (Nhóm học tập).
  * A few friends, a family or a class: one weekly goal for the whole group, who has practised this week, today's
  * challenge scores, cheers (four fixed emojis) and a nudge, and an arena room opened for the group.
- * No accounts and no chat: a group is opened by its 8-character code, each member has a nickname and an avatar.
+ * Members open a group with its 8-character code and appear by nickname and avatar.
  * The page talks to the classroom API (api/src/index.js, /v1/groups/*) through window.lmGroups (assets/site.js), which
  * also sends this device's weekly summary after every test and arena game.
  */

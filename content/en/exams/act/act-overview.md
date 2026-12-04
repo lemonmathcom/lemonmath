@@ -114,4 +114,4 @@ What matters most is steady work each week, not a rush at the end.
 - **Leaving blanks.** A guess can only help.
 :::
 
-The official ACT website offers free practice material, including a full practice test; use it alongside the lessons here. When you have revised the topics, try [ACT Math practice test 1](lesson:act-practice-test-1). Remember the question we started with: knowing how to solve a problem is not enough, you must also finish in time. So practise with a timer, and practise a little every week.
+The official ACT website offers practice material, including a full practice test; use it alongside the lessons here. When you have revised the topics, try [ACT Math practice test 1](lesson:act-practice-test-1). Remember the question we started with: knowing how to solve a problem is not enough, you must also finish in time. So practise with a timer, and practise a little every week.

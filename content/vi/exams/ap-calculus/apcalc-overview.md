@@ -9,7 +9,7 @@ type: guide
 - Mô tả cấu trúc đề AP Calculus AB và BC từ tháng 5/2027: các phần, thời gian, quy định máy tính và cách tính điểm.
 - Giải thích khác nhau giữa AB và BC và chọn đúng kì thi.
 - Nhận ra các dạng câu tự luận chính.
-- Lập kế hoạch ôn bằng các bài học Lemonmath và các tài nguyên chính thức miễn phí.
+- Lập kế hoạch ôn bằng các bài học Lemonmath và tài liệu ôn thi chính thức.
 :::
 
 Bạn đã gặp giới hạn, đạo hàm và tích phân trong chương trình lớp 11 và 12, nên nội dung của AP Calculus không xa lạ. Vậy kì thi này còn đòi thêm điều gì? Câu trả lời nằm ở chữ **lập luận** (justification): AP muốn thấy bạn giải thích suy luận bằng lời và bằng định lí, chứ không chỉ tính ra một con số. Đổi lại, một điểm tốt ở kì thi Advanced Placement phổ biến này có thể được nhiều trường đại học ở Mỹ và các nước khác công nhận tín chỉ hoặc xếp lớp, và cho hội đồng tuyển sinh thấy bạn theo được Toán bậc đại học. Ta sẽ xem đề được chia thế nào, AB khác BC ở đâu, rồi lập kế hoạch ôn.
@@ -94,4 +94,4 @@ Hàm số $f$ có đạo hàm cấp hai, và $f'(x)=x^2-4$. $f$ đồng biến t
 4. **Tuần 10–12:** làm đề luyện trọn vẹn và xem lại [sổ lỗi sai](lesson:error-log).
 Kế hoạch này chỉ là cái khung. Bạn cứ co giãn cho hợp với thời gian mình có, miễn là học đều đặn.
 
-Tài nguyên chính thức miễn phí gồm AP Classroom (qua nhà trường), câu tự luận các năm trước kèm hướng dẫn chấm trên AP Central, và các đề luyện trong Bluebook. Về kĩ năng dùng máy, xem bài [Dùng máy tính cầm tay và Desmos thông minh](lesson:calculator-skills). Nếu chỉ nhớ một điều, hãy nhớ điều đã mở đầu bài: AP muốn thấy lí do đằng sau con số. Mỗi lần luyện, bạn thử viết thêm một câu giải thích, và làm bài đều đặn, bạn sẽ thấy mình vững dần.
+Tài liệu ôn thi chính thức gồm AP Classroom (qua nhà trường), câu tự luận các năm trước kèm hướng dẫn chấm trên AP Central, và các đề luyện trong Bluebook. Về kĩ năng dùng máy, xem bài [Dùng máy tính cầm tay và Desmos thông minh](lesson:calculator-skills). Nếu chỉ nhớ một điều, hãy nhớ điều đã mở đầu bài: AP muốn thấy lí do đằng sau con số. Mỗi lần luyện, bạn thử viết thêm một câu giải thích, và làm bài đều đặn, bạn sẽ thấy mình vững dần.

@@ -1,6 +1,6 @@
 # Lemonmath
 
-Free, step-by-step math lessons for Vietnam's grade 1–12 curriculum, in English (https://lemonmath.com) and Vietnamese (https://lemonmath.com/vi/).
+Step-by-step math lessons for Vietnam's grade 1–12 curriculum, in English (https://lemonmath.com) and Vietnamese (https://lemonmath.com/vi/).
 
 Lessons are Markdown files in `content/en/g10/` and `content/vi/g10/` (one pair per lesson). A small build script (`tools/build.js`, run by GitHub Actions on every push) turns them into plain, fast HTML pages with the math drawn by KaTeX, graphs and geometry diagrams drawn as SVG, a sitemap with hreflang, and a search index.
 

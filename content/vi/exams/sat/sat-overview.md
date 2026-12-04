@@ -110,8 +110,8 @@ D. $85$
 
 Kế hoạch chỉ hiệu quả khi cách học cũng đúng. Trong suốt quá trình, hãy dùng các cách học trong bài [Ôn thi theo khoa học](lesson:evidence-based-revision): tự kiểm tra thay cho đọc lại, mỗi tuần quay lại chủ đề cũ, và ghi sổ lỗi sai. Sổ lỗi sai cho bạn biết nên ôn gì tiếp.
 
-:::note Tài nguyên chính thức miễn phí
-Có hai nguồn chính thức miễn phí rất đáng dùng. College Board phát hành các đề luyện trọn vẹn ngay trong ứng dụng Bluebook, và Khan Academy có chương trình Official Digital SAT Prep miễn phí, xây dựng cùng College Board. Hãy dùng các nguồn đó để làm đề trọn vẹn, còn bài học trên Lemonmath dùng để học và luyện từng chủ đề. Lịch thi, lệ phí và cách đăng kí thay đổi theo năm, nên hãy xem trang của College Board trước khi đăng kí.
+:::note Tài nguyên ôn thi chính thức
+College Board phát hành các đề luyện trọn vẹn ngay trong ứng dụng Bluebook, và Khan Academy có chương trình Official Digital SAT Prep xây dựng cùng College Board. Hãy dùng các nguồn đó để làm đề trọn vẹn, còn bài học trên Lemonmath dùng để học và luyện từng chủ đề. Lịch thi, lệ phí và cách đăng kí thay đổi theo năm, nên hãy xem trang của College Board trước khi đăng kí.
 :::
 
 ## Việc cần làm tiếp theo

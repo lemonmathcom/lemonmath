@@ -73,6 +73,6 @@ Each reading is $0.75$ of the previous reading. Hour 4 gives about $25.31$ and h
 - [Official 2027 TSA plan](https://hust.edu.vn/vi/news/tin-tuc-su-kien/tsa-nam-2027-mo-rong-dia-ban-ung-dung-cong-nghe-hien-dai-656076.html)
 - [TSA specification and question counts](https://www.hust.edu.vn/uploads/sys/tuyen-sinh/2023_01/de-an-tsa-2025.pdf#page=4)
 - [MyTSA portal](https://tsa.hust.edu.vn/)
-- [Free digital TSA handbook](https://nxbbachkhoa.vn/ebook-free/2082/0/1)
+- [Digital TSA handbook](https://nxbbachkhoa.vn/ebook-free/2082/0/1)
 
 See the [comparison and exam selection guide](lesson:dgnl-tong-quan).
