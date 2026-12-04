@@ -327,6 +327,8 @@ function vtUI(root, V) {
     $('vt-addv').onclick = function () { var nodes = model.xs.map(function (x, i) { return { v: '', p: i % 2 ? 't' : 'b' }; }); model.rows.push({ t: 'var', label: 'f(x)', nodes: nodes }); changed(true); };
 
     // ---------- exports ----------
+    var documentTools = root.lmDocument;
+    app.querySelector('.vt-acts').append(documentTools.footerToggle());
     function say(x) { $('vt-msg').textContent = x; L.say(x); }
     function save(b, n) { var u = URL.createObjectURL(b), a = d.createElement('a'); a.href = u; a.download = n; d.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 1500); say(S.made(n)); }
     function canvas(scale) {
@@ -345,28 +347,29 @@ function vtUI(root, V) {
       if (!(root.navigator.clipboard && root.ClipboardItem)) { png().then(function (b) { save(b, S.file + '.png'); say(S.noCopy); }); return; }
       root.navigator.clipboard.write([new root.ClipboardItem({ 'image/png': png() })]).then(function () { say(S.copied); }, function () { png().then(function (b) { save(b, S.file + '.png'); say(S.noCopy); }); });
     });
-    $('vt-pdf').onclick = whenReady(function () {
-      canvas(4).then(function (c) {   // a JPEG of the table on an A4 page, at true size (1 px = 0.75 pt), centred near the top
-        var bin = atob(c.toDataURL('image/jpeg', 0.95).split(',')[1]), jpg = new Uint8Array(bin.length);
-        for (var i = 0; i < bin.length; i++) jpg[i] = bin.charCodeAt(i);
-        var w = Math.min((doc.w + 4) * 0.75, 515), h = w * c.height / c.width, x = (595.28 - w) / 2, y = 841.89 - 56 - h, f = function (v) { return (Math.round(v * 100) / 100).toString(); };
-        var content = 'q ' + f(w) + ' 0 0 ' + f(h) + ' ' + f(x) + ' ' + f(y) + ' cm /Im1 Do Q';
-        var objs = ['<< /Type /Catalog /Pages 2 0 R >>', '<< /Type /Pages /Kids [3 0 R] /Count 1 >>', '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /XObject << /Im1 5 0 R >> >> /Contents 4 0 R >>',
-          { dict: '<< /Length ' + content.length + ' >>', data: content }, { dict: '<< /Type /XObject /Subtype /Image /Width ' + c.width + ' /Height ' + c.height + ' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ' + jpg.length + ' >>', data: jpg }];
-        var parts = [], len = 0, offs = [];
-        function add(x) { if (typeof x === 'string') { var b = new Uint8Array(x.length); for (var n = 0; n < x.length; n++) b[n] = x.charCodeAt(n) & 255; x = b; } parts.push(x); len += x.length; }
-        add('%PDF-1.4\n');
-        objs.forEach(function (ob, n) { offs.push(len); if (typeof ob === 'string') add((n + 1) + ' 0 obj\n' + ob + '\nendobj\n'); else { add((n + 1) + ' 0 obj\n' + ob.dict + '\nstream\n'); add(ob.data); add('\nendstream\nendobj\n'); } });
-        var xref = len;
-        add('xref\n0 ' + (objs.length + 1) + '\n0000000000 65535 f \n' + offs.map(function (o) { return ('000000000' + o).slice(-10) + ' 00000 n \n'; }).join('') + 'trailer\n<< /Size ' + (objs.length + 1) + ' /Root 1 0 R >>\nstartxref\n' + xref + '\n%%EOF\n');
-        save(new Blob(parts, { type: 'application/pdf' }), S.file + '.pdf');
-      });
+    $('vt-pdf').onclick = whenReady(async function () {
+      var info = documentTools.settings().footer && documentTools.footerInfo();
+      try {
+        var width = Math.min((doc.w + 4) * 25.4 / 96, 181.68);
+        var [c, libraries] = await Promise.all([canvas(4), documentTools.pdfLibraries()]);
+        var pdf = new libraries.PDF({ unit: 'mm', format: 'a4', compress: true });
+        width = Math.min(width, 256 * c.width / c.height);
+        pdf.addImage(c.toDataURL('image/jpeg', .95), 'JPEG', (210 - width) / 2, 19.75, width, width * c.height / c.width);
+        if (info) await documentTools.addPdfFooters(pdf, info);
+        save(pdf.output('blob'), S.file + '.pdf');
+      } catch (error) {
+        console.error(error);
+        say(documentTools.text.pdfError);
+      }
     });
-    $('vt-print').onclick = whenReady(function () {
-      var f = d.createElement('iframe'); f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0'; d.body.appendChild(f);
+    $('vt-print').onclick = whenReady(async function () {
+      var info = documentTools.settings().footer && documentTools.footerInfo();
+      var f = d.createElement('iframe'); f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
+      d.body.appendChild(f);
       var w = f.contentWindow; w.document.open();
-      w.document.write('<!doctype html><html><head><meta charset="utf-8"><title>' + esc(S.file) + '</title><style>@page{size:A4;margin:20mm}body{margin:0}svg{max-width:100%;height:auto}</style></head><body>' + svgOf(doc) + '</body></html>');
+      w.document.write('<!doctype html><html><head><meta charset="utf-8"><title>' + esc(S.file) + '</title><style>@page{size:A4;margin:20mm}body{margin:0;position:relative;min-height:256mm}svg{max-width:100%;height:auto;max-height:' + (info ? '238mm' : '256mm') + '}</style></head><body>' + svgOf(doc) + '</body></html>');
       w.document.close();
+      await documentTools.frameFooters(w.document, [w.document.body], info);
       setTimeout(function () { try { w.focus(); w.print(); } catch (e) { root.print(); } setTimeout(function () { f.remove(); }, 60000); }, 250);
     });
     editor(); render();

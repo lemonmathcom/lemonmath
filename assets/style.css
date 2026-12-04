@@ -803,7 +803,8 @@ body.menu-open .install-bar { display: none; }
 .lp-page { position: relative; box-sizing: border-box; width: 210mm; height: 297mm; padding: 10mm 11mm 0; overflow: hidden; background: #fff; color: #000; font: 400 12pt/1.18 var(--paper-font); text-align: left; overflow-wrap: break-word; }
 .lp-page :is(h2, h3, h4) { font-family: inherit; }
 .lp-body { box-sizing: border-box; height: calc(297mm - 10mm - 13mm); padding-top: 1.5mm; overflow: hidden; }
-.lp-foot { position: absolute; left: 11mm; right: 11mm; bottom: 6mm; font-size: 10pt; line-height: 1.1; color: #000; text-align: right; }
+.lp-has-footer .lp-body { height: calc(297mm - 10mm - 21mm); }
+.lp-foot { position: absolute; left: 11mm; right: 11mm; bottom: 5mm; }
 .lp-host { position: absolute; left: -10000px; top: 0; pointer-events: none; }
 .lp-page .tq-head h2 { color: #1f1f24; line-height: 1.4; }
 .lp-page .tq-opts { align-items: baseline; } .lp-page .tq-opts.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } .lp-page .tq-opts.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }

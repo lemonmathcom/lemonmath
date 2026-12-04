@@ -4,6 +4,12 @@
   const button = document.querySelector('[data-ws-word]');
   const status = document.querySelector('[data-ws-feedback]');
   const tools = window.lmDocument;
+  const print = document.querySelector('[data-ws-print]');
+  print.after(tools.footerToggle());
+  print.addEventListener('click', async () => {
+    await Promise.all([document.fonts?.ready, tools.pageFooterReady()]);
+    window.print();
+  });
   const oldHeading = sheet.querySelector('.ws-head');
   const title = sheet.querySelector('h1');
   const kind = sheet.matches('.ws-paper, .ws-exam') ? 'test' : 'document';
@@ -30,7 +36,7 @@
       if (key) sections.push([key]);
       const filename = document.title.normalize('NFD').replace(/\p{M}/gu, '').replace(/[đĐ]/g, 'd')
         .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 72);
-      await tools.downloadWord(sections, filename || 'worksheet', { exam: kind === 'test' });
+      await tools.downloadWord(sections, filename || 'worksheet', { exam: kind === 'test', credit: document.body.dataset.docCredit });
       status.hidden = true;
     } catch (error) {
       console.error(error);

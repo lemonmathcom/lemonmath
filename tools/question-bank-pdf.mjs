@@ -1,9 +1,8 @@
 import { zipSync } from './vendor/fflate/browser.js';
 
 const mmPerPixel = 25.4 / 96;
-const margin = { top: 10, side: 11, bottom: 13 };
+const margin = { top: 10, side: 11 };
 const contentWidth = 210 - 2 * margin.side;
-const contentHeight = 297 - margin.top - margin.bottom;
 
 async function prepareSheet(sheet, styleMath, imageProxy, imageBlobs, signal) {
   styleMath(sheet);
@@ -50,7 +49,7 @@ function elementBox(rect, page, unit, offsetX) {
 
 const renderedHeight = (page) => Math.max(Math.ceil(page.getBoundingClientRect().height), page.scrollHeight);
 
-async function capturePage(page, stage, signal, shot) {
+async function capturePage(page, stage, signal, shot, contentHeight) {
   signal.throwIfAborted();
   const box = page.getBoundingClientRect();
   const height = renderedHeight(page);
@@ -94,21 +93,9 @@ function writePage(file, shot) {
   for (const { x, y, width, height, url } of shot.links) pdf.link(x, y, width, height, { url });
 }
 
-function numberPages(file) {
-  if (!file) return;
-  const { pdf, pages } = file;
-  pdf.setFont('times', 'normal').setFontSize(10);
-  for (let page = 1; page <= pages; page++) {
-    pdf.setPage(page);
-    pdf.text(window.lmDocument.pageLabel(page, pages, ''), 210 - margin.side, 291, { align: 'right' });
-  }
-}
-
-const pageOverflows = (page) => renderedHeight(page) * mmPerPixel > contentHeight;
-
-function placeStudentQr(page, questions, qr, layoutWorksheet) {
+function placeStudentQr(page, questions, qr, layoutWorksheet, overflows) {
   page.append(qr);
-  if (!pageOverflows(page)) return true;
+  if (!overflows(page)) return true;
 
   const qrWidth = qr.querySelector('img').getBoundingClientRect().width;
   const tail = document.createElement('div');
@@ -124,16 +111,16 @@ function placeStudentQr(page, questions, qr, layoutWorksheet) {
     question.remove();
     tailQuestions.prepend(question.cloneNode(true));
     layoutWorksheet?.(tailQuestions, { resizeFigures: false });
-    if (!pageOverflows(page) && tailQuestions.scrollWidth <= tailQuestions.clientWidth) return true;
+    if (!overflows(page) && tailQuestions.scrollWidth <= tailQuestions.clientWidth) return true;
   }
   page.replaceChildren(...questions);
   return false;
 }
 
-async function fillPages(page, blocks, flush) {
+async function fillPages(page, blocks, flush, overflows) {
   for (const block of blocks) {
     page.append(block);
-    if (page.childElementCount > 1 && pageOverflows(page)) {
+    if (page.childElementCount > 1 && overflows(page)) {
       block.remove();
       await flush();
       page.replaceChildren(block);
@@ -141,7 +128,9 @@ async function fillPages(page, blocks, flush) {
   }
 }
 
-async function renderWorksheetPdfs({ sheet, qr, mode, title, styleMath, layoutWorksheet, signal, imageProxy, onStage }) {
+async function renderWorksheetPdfs({ sheet, qr, mode, title, styleMath, layoutWorksheet, signal, imageProxy, onStage, footer }) {
+  const contentHeight = 297 - margin.top - (footer ? 21 : 13);
+  const overflows = (page) => renderedHeight(page) * mmPerPixel > contentHeight;
   const { PDF, shot } = await window.lmDocument.pdfLibraries();
   signal.throwIfAborted();
   const stage = document.createElement('div');
@@ -165,16 +154,16 @@ async function renderWorksheetPdfs({ sheet, qr, mode, title, styleMath, layoutWo
     stage.replaceChildren(page);
     const student = mode !== 'teacher' && pdfFile(PDF, title);
     const teacher = mode !== 'student' && pdfFile(PDF, title);
-    const capture = () => capturePage(page, stage, signal, shot);
+    const capture = () => capturePage(page, stage, signal, shot, contentHeight);
     onStage('questions');
     await fillPages(page, questions, async () => {
       const printed = await capture();
       if (student) writePage(student, printed);
       if (teacher) writePage(teacher, printed);
-    });
+    }, overflows);
     if (student && qr) {
       const lastQuestions = [...page.children];
-      if (!placeStudentQr(page, lastQuestions, qr, layoutWorksheet)) {
+      if (!placeStudentQr(page, lastQuestions, qr, layoutWorksheet, overflows)) {
         writePage(student, await capture());
         page.replaceChildren(qr);
       }
@@ -186,11 +175,15 @@ async function renderWorksheetPdfs({ sheet, qr, mode, title, styleMath, layoutWo
       const [heading, first, ...answers] = solutions.children;
       solutions.replaceChildren(heading, first);
       const finishAnswers = async () => writePage(teacher, await capture());
-      await fillPages(page, [solutions, ...answers], finishAnswers);
+      await fillPages(page, [solutions, ...answers], finishAnswers, overflows);
       await finishAnswers();
     }
-    numberPages(student);
-    numberPages(teacher);
+    if (footer) {
+      for (const file of [student, teacher]) {
+        signal.throwIfAborted();
+        if (file) await window.lmDocument.addPdfFooters(file.pdf, footer);
+      }
+    }
     return { student, teacher };
   } finally {
     stage.remove();

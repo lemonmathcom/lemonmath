@@ -12,7 +12,8 @@
     name: 'Tên giáo viên hoặc thương hiệu', line: 'Dòng phụ (lớp, đơn vị hoặc liên hệ)', logo: 'Logo cá nhân (PNG, JPG, WebP)',
     remove: 'Gỡ logo', invalid: 'Chọn ảnh PNG, JPG hoặc WebP có dung lượng tối đa 4 MB.',
     saved: 'Thông tin được lưu trên trình duyệt này.', failed: 'Trình duyệt không lưu được cài đặt. Thay đổi vẫn dùng được trên trang này.',
-    word: 'Tải Word (.docx)', wordBusy: 'Đang tạo file Word…', wordError: 'Chưa tạo được file Word. Hãy thử lại.'
+    word: 'Tải Word (.docx)', wordBusy: 'Đang tạo file Word…', wordError: 'Chưa tạo được file Word. Hãy thử lại.',
+    pdfError: 'Chưa tạo được file PDF. Hãy thử lại.', footer: 'Chân trang Lemonmath'
   } : {
     options: 'Document heading and branding', exam: 'Use a school or education authority exam heading', brand: 'Add personal branding',
     authority: 'Education authority', school: 'School or examining body', examName: 'Exam name', year: 'School year',
@@ -20,7 +21,8 @@
     name: 'Teacher or brand name', line: 'Second line (class, organisation or contact)', logo: 'Personal logo (PNG, JPEG, WebP)',
     remove: 'Remove logo', invalid: 'Choose a PNG, JPEG or WebP image up to 4 MB.',
     saved: 'These settings are saved in this browser.', failed: 'The browser could not save the settings. You can still use them on this page.',
-    word: 'Download Word (.docx)', wordBusy: 'Creating the Word file…', wordError: 'The Word file could not be created. Please try again.'
+    word: 'Download Word (.docx)', wordBusy: 'Creating the Word file…', wordError: 'The Word file could not be created. Please try again.',
+    pdfError: 'The PDF could not be created. Please try again.', footer: 'Lemonmath footer'
   };
   const examFields = ['authority', 'school', 'examName', 'year', 'subject', 'grade', 'duration'];
   const brandFields = ['name', 'line'];
@@ -32,8 +34,33 @@
     catch { return {}; }
   };
   const state = { ...read(brandKey, profileFields), ...read(headingKey, headingFields) };
+  const footerKey = 'lm-document-footer';
+  try { state.footer = localStorage.getItem(footerKey) !== 'off'; }
+  catch { state.footer = true; }
 
   function settings() { return { ...state }; }
+
+  function footerToggle() {
+    const label = document.createElement('label');
+    label.className = 'lm-doc-footer-toggle no-print';
+    const control = document.createElement('input');
+    control.type = 'checkbox';
+    control.dataset.docFooter = '';
+    control.checked = state.footer;
+    label.append(control, T.footer);
+    control.addEventListener('change', () => {
+      state.footer = control.checked;
+      try { localStorage.setItem(footerKey, state.footer ? 'on' : 'off'); } catch {}
+      window.dispatchEvent(new Event('lm-document-footer-change'));
+    });
+    return label;
+  }
+
+  window.addEventListener('lm-document-footer-change', () => {
+    for (const control of document.querySelectorAll('[data-doc-footer]')) control.checked = state.footer;
+    if (document.body.classList.contains('qb-printing') || document.documentElement.classList.contains('lp-printing')) return;
+    preparePageFooter();
+  });
 
   function input(field) {
     const label = document.createElement('label');
@@ -202,15 +229,189 @@
   }
 
   function pageLabel(index, count, code, language = document.documentElement.lang) {
-    const page = language === 'vi' ? `Trang ${index}/${count}` : `Page ${index} of ${count}`;
+    const page = `${language === 'vi' ? 'Trang' : 'Page'} ${index}/${count}`;
     return code ? page + (language === 'vi' ? ` - Mã đề thi ${code}` : ` - Test code ${code}`) : page;
+  }
+
+  const logo = new URL('lemonmath-mark.svg', source).href;
+  const qrCache = new Map();
+  let logoPng;
+  function footerLogo() {
+    logoPng ||= (async () => {
+      const image = new Image();
+      image.src = logo;
+      await image.decode();
+      const canvas = document.createElement('canvas');
+      canvas.width = canvas.height = 144;
+      canvas.getContext('2d').drawImage(image, 0, 0, canvas.width, canvas.height);
+      return canvas.toDataURL('image/png');
+    })().catch(() => logo);
+    return logoPng;
+  }
+  function footerInfo({ credit = '', url, language = document.documentElement.lang } = {}) {
+    const vietnamese = language === 'vi';
+    const canonical = new URL(url || document.querySelector('link[rel="canonical"]')?.href || location.pathname, 'https://lemonmath.com');
+    const link = canonical.origin === 'https://lemonmath.com' ? canonical.origin + canonical.pathname : 'https://lemonmath.com/';
+    const address = link.replace(/^https:\/\//, '');
+    return {
+      url: link, logo, language,
+      label: address.length <= 46 ? address : vietnamese ? 'Mở trên Lemonmath' : 'Open on Lemonmath',
+      prompt: vietnamese ? 'Tải tài liệu, đáp án, lời giải: ' : 'Resources, answers and solutions: ',
+      note: credit.trim() ? `${vietnamese ? 'Nguồn' : 'Source'}: ${credit.trim()}` :
+        vietnamese ? 'Học với lòng hăng say và niềm phấn khởi' : 'Learn maths with curiosity and enthusiasm'
+    };
+  }
+
+  function footerQr(url) {
+    if (!qrCache.has(url)) {
+      const request = import(new URL('question-bank-qr.js', source).href)
+        .then(({ default: qr }) => qr.toDataURL(url, { margin: 4, scale: 6, errorCorrectionLevel: 'M' }));
+      qrCache.set(url, request);
+      request.catch(() => qrCache.delete(url));
+    }
+    return qrCache.get(url);
+  }
+
+  function footerElement(info, index, count, code) {
+    const foot = document.createElement('div');
+    foot.className = 'lm-doc-footer';
+    foot.innerHTML = '<img class="lm-doc-footer-logo" alt=""><div class="lm-doc-footer-copy"><div class="lm-doc-footer-main"><strong>lemonmath.com</strong><span></span><a></a></div><div class="lm-doc-footer-note"></div></div><div class="lm-doc-footer-page"></div><a class="lm-doc-footer-qr"><img alt="QR Lemonmath"></a>';
+    const logoImage = foot.querySelector('img');
+    foot.querySelector('span').textContent = ' · ' + info.prompt;
+    const [link, qr] = foot.querySelectorAll('a');
+    link.href = qr.href = info.url;
+    link.textContent = info.label;
+    foot.querySelector('.lm-doc-footer-note').textContent = info.note;
+    if (index) {
+      const page = foot.querySelector('.lm-doc-footer-page');
+      page.textContent = pageLabel(index, count, '', info.language);
+      if (code) {
+        const line = document.createElement('div');
+        line.textContent = (info.language === 'vi' ? 'Mã đề thi ' : 'Test code ') + code;
+        page.append(line);
+      }
+    }
+    const qrImage = qr.firstElementChild;
+    const ready = Promise.all([
+      footerLogo().then((png) => { logoImage.src = png; return logoImage.decode(); }).catch(() => {}),
+      footerQr(info.url).then((png) => { qrImage.src = png; return qrImage.decode(); }).catch(() => qr.remove())
+    ]);
+    return { foot, ready };
+  }
+
+  let markSvg;
+  async function nativeFooter(info, foot) {
+    markSvg ||= fetch(info.logo).then((response) => response.ok ? response.text() : '').catch(() => '');
+    const mark = (await markSvg).replace('<svg ', '<svg x="0" y="3.5" width="9" height="9" ');
+    const qr = foot.querySelector('.lm-doc-footer-qr img')?.src;
+    const xml = (text) => text.replace(/[<&>]/g, (character) => ({ '<': '&lt;', '&': '&amp;', '>': '&gt;' })[character]);
+    const ctx = document.createElement('canvas').getContext('2d');
+    const lines = [];
+    let line = '';
+    ctx.font = '8pt Arial';
+    for (const word of info.note.split(/\s+/)) {
+      const next = line ? `${line} ${word}` : word;
+      if (line && ctx.measureText(next).width > 133 * 96 / 25.4) {
+        lines.push(line);
+        line = word;
+      } else line = next;
+    }
+    lines.push(line);
+    const lineGap = Math.min(3.3, 7.5 / Math.max(1, lines.length - 1));
+    const note = lines.map((text, index) => `<text x="11" y="${8.3 + index * lineGap}">${xml(text)}</text>`).join('');
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="16mm" viewBox="0 0 188 16">
+      <path d="M0 .1H188" stroke="#ccc" stroke-width=".2"/>${mark}
+      <g fill="#555" font-family="Arial, sans-serif" font-size="2.82">
+        <text x="11" y="4.8"><tspan fill="#202124" font-size="3.53" font-weight="bold">lemonmath.com</tspan><tspan> · ${xml(info.prompt)}</tspan><tspan fill="#125631" font-weight="bold">${xml(info.label)}</tspan></text>${note}
+      </g>${qr ? `<image x="173" y=".5" width="15" height="15" href="${qr}"/>` : ''}</svg>`;
+    const asset = `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
+    const style = document.createElement('style');
+    const page = info.language === 'vi' ? 'lm-document-vi' : 'lm-document-en';
+    // The SVG spans the margin while the right margin box renders the browser's page counter.
+    style.textContent = `@page ${page} { @bottom-left { content: ${asset}; width: 145mm; overflow: visible; text-align: left; vertical-align: middle; } }`;
+    foot.append(style);
+  }
+
+  function printFooter(target, info) {
+    target.querySelector(':scope > .lm-doc-print-footer')?.remove();
+    target.classList.toggle('lm-doc-print-branded', Boolean(info));
+    if (!info) return Promise.resolve();
+    const { foot, ready } = footerElement(info);
+    foot.classList.add('lm-doc-print-footer');
+    target.append(foot);
+    if (!('CSSMarginRule' in window)) {
+      foot.classList.add('lm-doc-print-fallback');
+      return ready;
+    }
+    return ready.then(() => nativeFooter(info, foot));
+  }
+
+  let pageFooterReady = Promise.resolve();
+  function preparePageFooter() {
+    const target = document.querySelector('.ws-sheet') || document.body;
+    const credit = document.body.dataset.docCredit || '';
+    pageFooterReady = printFooter(target, state.footer ? footerInfo({ credit }) : null);
+    return pageFooterReady;
+  }
+
+  async function footerPicture(info, width = 188, index, count) {
+    const { shot } = await pdfLibraries();
+    const { foot, ready } = footerElement(info, index, count);
+    const stage = document.createElement('div');
+    stage.className = 'lm-doc-footer-stage';
+    stage.setAttribute('aria-hidden', 'true');
+    stage.append(foot);
+    foot.style.width = `${width}mm`;
+    document.body.append(stage);
+    try {
+      await ready;
+      return await shot(foot, { scale: 3, backgroundColor: '#fff', logging: false,
+        ignoreElements: (element) => element.parentElement === document.body && element !== stage });
+    } finally { stage.remove(); }
+  }
+
+  async function addPdfFooters(pdf, info) {
+    const count = pdf.getNumberOfPages();
+    const pictures = new Map();
+    for (let index = 1; index <= count; index++) {
+      pdf.setPage(index);
+      const width = pdf.internal.pageSize.getWidth() - 22;
+      const top = pdf.internal.pageSize.getHeight() - 21;
+      if (!pictures.has(width)) {
+        const canvas = await footerPicture(info, width);
+        pictures.set(width, canvas.toDataURL('image/png'));
+        canvas.width = canvas.height = 0;
+      }
+      pdf.addImage(pictures.get(width), 'PNG', 11, top, width, 16);
+      pdf.setFont('helvetica', 'normal').setFontSize(8).setTextColor(85);
+      pdf.text(pageLabel(index, count, '', info.language), width - 6, top + 9, { align: 'right' });
+      pdf.link(22, top + 3, width - 54, 7, { url: info.url });
+      pdf.link(width - 4, top, 15, 16, { url: info.url });
+    }
   }
 
   function removeSiteLinks(container) {
     for (const link of container.querySelectorAll('a[href]')) {
+      if (link.closest('.lm-doc-footer')) continue;
       const host = link.hostname;
       if (host === location.hostname || host === 'lemonmath.com' || host?.endsWith('.lemonmath.com')) link.removeAttribute('href');
     }
+  }
+
+  async function frameFooters(frameDocument, pages, info) {
+    if (!info) return;
+    const style = frameDocument.createElement('link');
+    style.rel = 'stylesheet';
+    style.href = new URL('document-settings.css', source).href;
+    const stylesReady = new Promise((resolve) => { style.onload = style.onerror = resolve; });
+    frameDocument.head.append(style);
+    const loaded = Array.from(pages, (page, index) => {
+      const { foot, ready } = footerElement(info, index + 1, pages.length);
+      foot.classList.add('lm-doc-frame-footer');
+      page.append(foot);
+      return ready;
+    });
+    await Promise.all([stylesReady, ...loaded]);
   }
 
   let pdfRequest;
@@ -238,8 +439,10 @@
   }
 
   async function downloadWord(sections, filename, options) {
+    const info = state.footer ? footerInfo(options) : null;
     const { makeDocx } = await import(new URL('document-word.js', source).href);
-    const blob = await makeDocx(sections, options);
+    const qr = info && await footerQr(info.url).catch(() => '');
+    const blob = await makeDocx(sections, { ...options, footer: info && { ...info, qr } });
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
@@ -251,5 +454,8 @@
     setTimeout(() => URL.revokeObjectURL(url), 30000);
   }
 
-  window.lmDocument = { settings, editor, applyHeader, pageCount, pageLabel, removeSiteLinks, pdfLibraries, downloadWord, text: T };
+  for (const button of document.querySelectorAll('.print-lesson, .foot-print')) button.after(footerToggle());
+  preparePageFooter();
+  window.lmDocument = { settings, editor, applyHeader, pageCount, pageLabel, removeSiteLinks, pdfLibraries, downloadWord,
+    footerToggle, footerInfo, footerElement, footerPicture, addPdfFooters, frameFooters, printFooter, pageFooterReady: () => pageFooterReady, text: T };
 })();

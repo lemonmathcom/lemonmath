@@ -63,9 +63,9 @@
   var RAD = { 0: '0', 30: 'π/6', 45: 'π/4', 60: 'π/3', 90: 'π/2', 120: '2π/3', 135: '3π/4', 150: '5π/6', 180: 'π', 210: '7π/6', 225: '5π/4', 240: '4π/3', 270: '3π/2', 300: '5π/3', 315: '7π/4', 330: '11π/6' };
 
   /** settings -> { w, h, items } in millimetres, y going down. Items: l line, c circle, d dot, p filled polygon, t text */
-  function layout(input) {
+  function layout(input, { footer = false } = {}) {
     var o = clean(input), P = PAPER[o.paper], W = o.land ? P[1] : P[0], H = o.land ? P[0] : P[1], it = [], col = o.color, wt = WT[o.weight];
-    var m = Math.min(o.margin, W / 2 - 20, H / 2 - 20), A = { x: m, y: m, w: W - 2 * m, h: H - 2 * m }, vi = o.lang === 'vi';
+    var m = Math.min(o.margin, W / 2 - 20, H / 2 - 20), A = { x: m, y: m, w: W - 2 * m, h: H - m - (footer ? Math.max(m, 21) : m) }, vi = o.lang === 'vi';
     function L(x1, y1, x2, y2, w, c, dash) { var s = clip(x1, y1, x2, y2, { x: A.x - 0.01, y: A.y - 0.01, w: A.w + 0.02, h: A.h + 0.02 }); if (s) it.push({ t: 'l', x1: s[0], y1: s[1], x2: s[2], y2: s[3], w: w, c: c || col, dash: dash || null }); }
     function T(x, y, s, size, anchor, c, italic) { it.push({ t: 't', x: x, y: y, s: s, size: size, a: anchor || 'middle', c: c || INK, i: !!italic }); }
     function arrow(x, y, dir) {   // filled tip pointing right ('r') or up ('u') at (x, y)
@@ -210,7 +210,7 @@
    * doc -> PDF bytes. pic(item) may return { bytes: JPEG Uint8Array, px: [w, h], mm: [w, h] } for text the built-in
    * fonts cannot spell (made in the browser from a canvas); without it such text is spelt with plain letters.
    */
-  function pdf(doc, pic) {
+  function pdf(doc, pic, footer) {
     var k = 72 / 25.4, H = doc.h, c = ['1 j'], imgs = [];
     var X = function (v) { return f2(v * k); }, Y = function (v) { return f2((H - v) * k); };
     doc.items.forEach(function (i) {
@@ -233,6 +233,10 @@
         c.push(rgb(i.c) + ' rg BT ' + X(sx) + ' ' + Y(i.y) + ' Td ' + runs.map(function (r) { return '/' + r.f + ' ' + f2(i.size * k) + ' Tf ' + pstr(r.b) + ' Tj'; }).join(' ') + ' ET');
       }
     });
+    if (footer) {
+      imgs.push(footer);
+      c.push('q ' + X(doc.w - 22) + ' 0 0 ' + X(16) + ' ' + X(11) + ' ' + Y(doc.h - 5) + ' cm /Im' + imgs.length + ' Do Q');
+    }
     var content = c.join('\n'), objs = [];
     objs.push('<< /Type /Catalog /Pages 2 0 R >>');
     objs.push('<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
@@ -319,6 +323,8 @@ function paperUI(root, GP) {
       '<div class="gp-view"><div class="gp-paper" id="gp-out" role="img" aria-label="' + esc(S.preview) + '"></div><p class="tl-help" id="gp-size"></p></div>' +
       '</div>';
     var $ = function (id) { return d.getElementById(id); }, doc = null;
+    var documentTools = root.lmDocument;
+    app.querySelector('.gp-acts').append(documentTools.footerToggle());
     $('gp-title').value = o.title;
     function read() {
       var cv = Number($('gp-cell').value); if (isFinite(cv) && cv > 0) cells[o.kind] = cv;   // the box still shows the size of the kind shown so far
@@ -350,17 +356,28 @@ function paperUI(root, GP) {
     function say(t) { $('gp-msg').textContent = t; L.say(t); }
     function blob(b, n) { var u = URL.createObjectURL(b), a = d.createElement('a'); a.href = u; a.download = n; d.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 1500); say(S.made(n)); }
     $('gp-svg').onclick = function () { blob(new Blob([GP.svg(doc)], { type: 'image/svg+xml' }), name('svg')); };
-    $('gp-pdf').onclick = function () {
+    function jpegBytes(canvas) {
+      var bin = atob(canvas.toDataURL('image/jpeg', .96).split(',')[1]);
+      return Uint8Array.from(bin, function (character) { return character.charCodeAt(0); });
+    }
+    $('gp-pdf').onclick = async function () {
+      var info = documentTools.settings().footer && documentTools.footerInfo();
+      var paper = info ? GP.layout(o, { footer: true }) : doc;
+      var footer;
+      if (info) {
+        try {
+          var canvas = await documentTools.footerPicture(info, paper.w - 22, 1, 1);
+          footer = { bytes: jpegBytes(canvas), px: [canvas.width, canvas.height] };
+        } catch (error) { console.error(error); say(documentTools.text.pdfError); return; }
+      }
       var PX = 300 / 25.4;   // pictures for text the PDF fonts cannot spell, at 300 dpi
-      blob(new Blob([GP.pdf(doc, function (i) {
+      blob(new Blob([GP.pdf(paper, function (i) {
         var cv = d.createElement('canvas'), g = cv.getContext('2d'), fz = i.size * PX, font = (i.i ? 'italic ' : '') + Math.round(fz) + 'px Nunito, Arial, sans-serif';
         g.font = font;
         var w = Math.ceil(g.measureText(i.s).width + fz * 0.2), h = Math.ceil(fz * 1.4);
         cv.width = w; cv.height = h; g.font = font; g.fillStyle = '#fff'; g.fillRect(0, 0, w, h); g.fillStyle = i.c; g.textBaseline = 'alphabetic'; g.fillText(i.s, fz * 0.1, fz * 1.05);
-        var b64 = cv.toDataURL('image/jpeg', 0.92).split(',')[1], bin = atob(b64), bytes = new Uint8Array(bin.length);
-        for (var n = 0; n < bin.length; n++) bytes[n] = bin.charCodeAt(n);
-        return { bytes: bytes, px: [w, h], mm: [w / PX, h / PX], base: fz * 1.05 / PX };
-      })], { type: 'application/pdf' }), name('pdf'));
+        return { bytes: jpegBytes(cv), px: [w, h], mm: [w / PX, h / PX], base: fz * 1.05 / PX };
+      }, footer)], { type: 'application/pdf' }), name('pdf'));
     };
     $('gp-png').onclick = function () {
       var PX = 200 / 25.4, img = new Image(), u = URL.createObjectURL(new Blob([GP.svg(doc)], { type: 'image/svg+xml' }));
@@ -372,14 +389,17 @@ function paperUI(root, GP) {
       img.onerror = function () { URL.revokeObjectURL(u); say(S.fail); };
       img.src = u;
     };
-    $('gp-print').onclick = function () {   // print only the paper, at its real size, from a hidden frame
+    $('gp-print').onclick = async function () {   // print only the paper, at its real size, from a hidden frame
+      var info = documentTools.settings().footer && documentTools.footerInfo();
+      var paper = info ? GP.layout(o, { footer: true }) : doc;
       var f = d.createElement('iframe');
       f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
       d.body.appendChild(f);
       var w = f.contentWindow, fd = w.document;
       fd.open();
-      fd.write('<!doctype html><html><head><meta charset="utf-8"><title>' + esc(o.title || S.kinds[GP.KINDS.indexOf(o.kind)]) + '</title><style>@page{size:' + doc.w + 'mm ' + doc.h + 'mm;margin:0}html,body{margin:0;padding:0}svg{display:block;width:' + doc.w + 'mm;height:' + doc.h + 'mm}</style></head><body>' + GP.svg(doc) + '</body></html>');
+      fd.write('<!doctype html><html><head><meta charset="utf-8"><title>' + esc(o.title || S.kinds[GP.KINDS.indexOf(o.kind)]) + '</title><style>@page{size:' + paper.w + 'mm ' + paper.h + 'mm;margin:0}html,body{margin:0;padding:0}body{position:relative}svg{display:block;width:' + paper.w + 'mm;height:' + paper.h + 'mm}body>.lm-doc-frame-footer{left:11mm;right:11mm;bottom:5mm}</style></head><body>' + GP.svg(paper) + '</body></html>');
       fd.close();
+      await documentTools.frameFooters(fd, [fd.body], info);
       setTimeout(function () { try { w.focus(); w.print(); } catch (e) { root.print(); } setTimeout(function () { f.remove(); }, 60000); }, 250);
     };
     draw(false);

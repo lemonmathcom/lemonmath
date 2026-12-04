@@ -342,10 +342,11 @@
     return (lang === 'vi' ? 'bang-viet-' : 'whiteboard-') + dd.getFullYear() + '-' + p(dd.getMonth() + 1) + '-' + p(dd.getDate()) + (page ? (lang === 'vi' ? '-trang-' : '-page-') + page : '') + '.' + (ext || 'json');
   }
   /** where a w × h picture goes on an A4 page (mm, 10 mm margins, turned to suit the picture) */
-  function pdfLayout(w, h) {
-    var land = w > h, pw = land ? 297 : 210, ph = land ? 210 : 297, m = 10, s = Math.min((pw - 2 * m) / Math.max(w, 1), (ph - 2 * m - 6) / Math.max(h, 1));
+  function pdfLayout(w, h, bottom = 16) {
+    var land = w > h, pw = land ? 297 : 210, ph = land ? 210 : 297, m = 10, room = ph - m - bottom;
+    var s = Math.min((pw - 2 * m) / Math.max(w, 1), room / Math.max(h, 1));
     var iw = w * s, ih = h * s;
-    return { orient: land ? 'landscape' : 'portrait', pw: pw, ph: ph, x: r2((pw - iw) / 2), y: r2(m + (ph - 2 * m - 6 - ih) / 2), w: r2(iw), h: r2(ih) };
+    return { orient: land ? 'landscape' : 'portrait', pw: pw, ph: ph, x: r2((pw - iw) / 2), y: r2(m + (room - ih) / 2), w: r2(iw), h: r2(ih) };
   }
   /** size to store a picture at: at most `max` pixels on the long side */
   function imageSize(w, h, max) {
@@ -2356,6 +2357,8 @@ function wbUI(root, WB) {
         });
       }
       function allPages() { pageNow(); var out = []; return board.pages.reduce(function (pr, pg) { return pr.then(function () { return pageCanvas(pg.objects, pg.geo).then(function (c) { out.push(c); }); }); }, Promise.resolve()).then(function () { return out; }); }
+      var documentTools = root.lmDocument;
+      $('.wb-menu [data-act="print"]').after(documentTools.footerToggle());
       function act(a) {
         $('.wb-file').open = false;
         if (busy) return;
@@ -2372,28 +2375,31 @@ function wbUI(root, WB) {
           }).catch(function () { status(S.pdfFail); });
         } else if (a === 'pdf') {
           status(S.making, true);
-          Promise.all([loadPdf(), allPages()]).then(function (res) {
+          var footer = documentTools.settings().footer && documentTools.footerInfo();
+          Promise.all([loadPdf(), allPages()]).then(async function (res) {
             var PDF = res[0], pages = res[1], doc = null;
             pages.forEach(function (c, i) {
-              var lay = WB.pdfLayout(c.width, c.height);
+              var lay = WB.pdfLayout(c.width, c.height, footer ? 21 : 16);
               if (!doc) doc = new PDF({ orientation: lay.orient, unit: 'mm', format: 'a4', compress: true }); else doc.addPage('a4', lay.orient);
               doc.addImage(c.toDataURL('image/jpeg', 0.9), 'JPEG', lay.x, lay.y, lay.w, lay.h);
-              doc.setFontSize(8); doc.setTextColor(140); doc.text('lemonmath.com  -  ' + (i + 1) + '/' + pages.length, lay.pw / 2, lay.ph - 5, { align: 'center' });
             });
+            if (footer) await documentTools.addPdfFooters(doc, footer);
             doc.save(WB.fileName(lang, null, 'pdf')); status(S.done);
           }).catch(function (e) { if (root.console) console.error(e); status(S.pdfFail); });
         } else if (a === 'print') {
           status(S.making, true);
-          allPages().then(function (pages) {
+          var printFooter = documentTools.settings().footer && documentTools.footerInfo();
+          allPages().then(async function (pages) {
             var land = pages.filter(function (c) { return c.width > c.height; }).length * 2 >= pages.length;
             var f = d.createElement('iframe');
             f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;right:0;bottom:0;width:1px;height:1px;border:0;opacity:0';
             d.body.appendChild(f);
             var w = f.contentWindow, doc = w.document;
             doc.open();
-            doc.write('<!doctype html><html><head><meta charset="utf-8"><title>' + esc(vi ? 'Bảng viết' : 'Whiteboard') + '</title><style>@page{size:A4 ' + (land ? 'landscape' : 'portrait') + ';margin:10mm}html,body{margin:0}div{height:' + (land ? '186mm' : '273mm') + ';display:flex;align-items:center;justify-content:center;page-break-after:always;break-after:page}div:last-child{page-break-after:auto;break-after:auto}img{max-width:100%;max-height:100%}</style></head><body>' +
-              pages.map(function (c) { return '<div><img src="' + c.toDataURL('image/png') + '" alt=""></div>'; }).join('') + '</body></html>');
+            doc.write('<!doctype html><html><head><meta charset="utf-8"><title>' + esc(vi ? 'Bảng viết' : 'Whiteboard') + '</title><style>@page{size:A4 ' + (land ? 'landscape' : 'portrait') + ';margin:10mm}html,body{margin:0}.wb-print-page{box-sizing:border-box;position:relative;height:' + (land ? '186mm' : '273mm') + ';padding-bottom:' + (printFooter ? '17mm' : '0') + ';display:flex;align-items:center;justify-content:center;break-after:page}.wb-print-page:last-child{break-after:auto}.wb-print-page>img{max-width:100%;max-height:100%}</style></head><body>' +
+              pages.map(function (c) { return '<div class="wb-print-page"><img src="' + c.toDataURL('image/png') + '" alt=""></div>'; }).join('') + '</body></html>');
             doc.close();
+            await documentTools.frameFooters(doc, doc.querySelectorAll('.wb-print-page'), printFooter);
             var go = function () { status(''); try { w.focus(); w.print(); } catch (e) {} setTimeout(function () { f.remove(); }, 60000); };
             var imgs = doc.images, left = imgs.length;
             if (!left) go(); else Array.prototype.forEach.call(imgs, function (im) { if (im.complete) { if (!--left) go(); } else im.onload = im.onerror = function () { if (!--left) go(); }; });

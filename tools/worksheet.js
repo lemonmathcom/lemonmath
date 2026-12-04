@@ -165,18 +165,19 @@ function worksheet(o) {
 
 function printBar(o, L) {
   return '<div class="ws-bar no-print"><a href="' + esc(o.backHref) + '">← ' + L.back + '</a>' +
-    '<button type="button" onclick="if (document.fonts) document.fonts.ready.then(function () { window.print(); }); else window.print();">' +
+    '<button type="button" data-ws-print>' +
     L.print + '</button><button type="button" data-ws-word hidden>' + (o.lang === 'vi' ? 'Tải Word (.docx)' : 'Download Word (.docx)') + '</button>' +
     '<small>' + L.tip + '</small><small data-ws-feedback role="status" hidden></small><div data-ws-settings></div></div>\n';
 }
 
 function sheetPage(o, title, body) {
+  const credit = o.meta.source ? o.meta.source + (o.meta.year ? ' (' + o.meta.year + ')' : '') : '';
   return '<!doctype html>\n<html lang="' + o.lang + '">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
     '<title>' + esc(title) + '</title>\n<meta name="robots" content="noindex,follow">\n' +
     '<link rel="canonical" href="' + esc(o.lessonUrl) + '">\n' +
     ['fonts.css', 'katex/katex.min.css', 'print.css', 'document-settings.css'].map((file) => '<link rel="stylesheet" href="' + o.assets + file + '">').join('\n') + '\n' +
     ['document-settings.js', 'worksheet-export.js'].map((file) => '<script src="' + o.assets + file + '" defer></script>').join('\n') + '\n' +
-    '</head>\n<body>\n' + body + '\n</body>\n</html>\n';
+    '</head>\n<body data-doc-credit="' + esc(credit) + '">\n' + body + '\n</body>\n</html>\n';
 }
 
 /* A real exam paper laid out like the printed paper, with the answers and worked solutions on separate pages at the end. */

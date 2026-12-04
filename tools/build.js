@@ -445,7 +445,7 @@ function shell(o) {
     '<link rel="stylesheet" href="' + A('assets/fonts.css') + '">',
     '<link rel="stylesheet" href="' + A('assets/style.css') + '">',
     ...(o.styles || []).map((file) => '<link rel="stylesheet" href="' + A(file) + '">'),
-    o.documentExport ? '<link rel="stylesheet" href="' + A('assets/document-settings.css') + '"><script src="' + A('assets/document-settings.js') + '" defer></script>' : '',
+    '<link rel="stylesheet" href="' + A('assets/document-settings.css') + '"><script src="' + A('assets/document-settings.js') + '" defer></script>',
     o.math ? '<link rel="stylesheet" href="' + A('assets/katex/katex.min.css') + '">' : '',
     '<script>(function(){var r=document.documentElement;r.classList.add("js");try{var t=localStorage.getItem("lm-theme");if(t)r.setAttribute("data-theme",t)}catch(e){}})()</script>'
   ].concat((o.jsonld || []).map(ldTag)).filter(Boolean).join('\n');
@@ -485,7 +485,7 @@ function shell(o) {
     : '<aside id="sidebar" class="sidebar nav-only" aria-label="' + esc(T.mainNav) + '">\n' + drawerTop + '</aside>\n') + '<div id="scrim" class="scrim" hidden></div>\n';
 
   const bodyCls = ['lvl-' + (o.level || 'home'), o.side ? 'has-side' : ''].filter(Boolean).join(' ');
-  return '<!doctype html>\n<html lang="' + L.htmlLang + '" data-root="' + esc(rel0(d, L.prefix)) + '">\n<head>\n' + head + '\n</head>\n<body class="' + bodyCls + '">\n' +
+  return '<!doctype html>\n<html lang="' + L.htmlLang + '" data-root="' + esc(rel0(d, L.prefix)) + '">\n<head>\n' + head + '\n</head>\n<body class="' + bodyCls + '"' + (o.documentCredit ? ' data-doc-credit="' + esc(o.documentCredit) + '"' : '') + '>\n' +
     '<a class="skip" href="#main">' + esc(T.skip) + '</a>\n' +
     '<header class="topbar">\n' +
     '  <button id="menu-btn" class="icon-btn" type="button" aria-label="' + esc(o.side ? T.menu : T.openMenu) + '" aria-expanded="false" aria-controls="sidebar" hidden>☰</button>\n' +
@@ -614,7 +614,8 @@ function onlineWorksheetPage(lang, sheet) {
   const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${library}">${esc(libraryText[lang].nav)}</a></nav>
     <header class="gradehead"><div><h1 class="paper-title" lang="vi">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
     ${pageActions(lang, d)}${renderOnlineWorksheet(sheet)}`;
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high' }),
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high',
+    documentCredit: sheet.nguon }),
     isoDay(gitDate('data/library-online.json')));
 }
 
@@ -666,7 +667,7 @@ function questionBankPage(lang, bank) {
       API_URL && API_URL + '/v1/worksheet-image');
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(Q.title), description: Q.lead(bank.counts.papers, bank.counts.lessons), body, wide: true, level: 'middle', math: true,
-    scripts: ['assets/katex/katex.min.js', 'assets/question-bank.js'], styles: ['assets/question-bank.css'], documentExport: true,
+    scripts: ['assets/katex/katex.min.js', 'assets/question-bank.js'], styles: ['assets/question-bank.css'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: libraryText[lang].nav, url: abs(libraryDir(lang)) }, { name: Q.title, url: abs(d) }])]
   }), isoDay(gitDate('tools/question-bank-sources.json')));
 }
@@ -826,6 +827,7 @@ function lessonPage(lang, ls) {
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(meta.title + ' | ' + (g.exam ? g[lang] : (lang === 'vi' ? 'Toán lớp ' + g.n : 'Grade ' + g.n + ' Maths'))), description: meta.description, ogType: 'article', body,
     math: r.math > 0 || !!miniTests?.math, level: g.level, side: { grade: g, lesson: ls.id, chapter: ch.id },
+    documentCredit: meta.source && meta.source + (meta.year ? ' (' + meta.year + ')' : ''),
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
     scripts: [].concat(r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
@@ -1032,7 +1034,7 @@ function teachersPage(lang, page, questionBank) {
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
     '<section id="sc-app" class="tool" hidden></section>\n' +
     '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'teachers') + '\n</div></article>\n<div id="tq-out" hidden></div>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.title + ' | ' + site.name, description: page.meta.description, body, math: true, documentExport: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/teacher.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.title + ' | ' + site.name, description: page.meta.description, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/teacher.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
 }
 
@@ -1051,7 +1053,7 @@ function classroomPage(lang) {
     '<p class="lead">' + esc(T.crDesc) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     '<div id="cr-app" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-hw="' + esc(abs(homeworkDir(lang))) + '" data-sc="' + relDir(d, teachersDir(lang)) + '" hidden></div>\n' +
     '<template id="cr-qr">' + qrSvg(abs(homeworkDir(lang))) + '</template></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, documentExport: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/classroom.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/classroom.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.teachers, url: abs(teachersDir(lang)) }, { name: T.crTitle, url: abs(d) }])] }), null);
 }
 
@@ -1187,7 +1189,7 @@ function toolPage(lang, t) {
     '<p class="tl-privacy">🔒 ' + esc(T.tlPrivacy) + ' <button type="button" class="tl-clear" data-scope="' + t.id + '" hidden>' + esc(T.tlClear) + '</button></p>\n</article>';
   const title = (guide && guide.meta.title) || t.name[lang];
   const description = (guide && guide.meta.description) || t.short[lang];
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, wide: true, math: !!((guide && guide.rendered.html.indexOf('class="katex') >= 0) || (t.deps || []).indexOf('assets/katex/katex.min.js') >= 0), documentExport: t.id === 'worksheet-generator', styles: ['assets/tools/tools.css'], scripts: ['assets/tools/core.js'].concat(t.deps || [], ['assets/tools/' + t.id + '.js']),   // deps: shared scripts a tool needs first (e.g. assets/graph.js)
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, wide: true, math: !!((guide && guide.rendered.html.indexOf('class="katex') >= 0) || (t.deps || []).indexOf('assets/katex/katex.min.js') >= 0), styles: ['assets/tools/tools.css'], scripts: ['assets/tools/core.js'].concat(t.deps || [], ['assets/tools/' + t.id + '.js']),   // deps: shared scripts a tool needs first (e.g. assets/graph.js)
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.tlTitle, url: abs(toolsDir(lang)) }, { name: t.name[lang], url: abs(d) }])] }),
   maxDay([isoDay(gitDate('assets/tools/' + t.id + '.js')), guide && guide.modified]));
 }
@@ -1235,6 +1237,7 @@ function notFoundHtml() {
 function copyAssets() {
   const src = path.join(ROOT, 'assets');
   if (fs.existsSync(src)) fs.cpSync(src, path.join(OUT, 'assets'), { recursive: true });
+  fs.writeFileSync(path.join(OUT, 'assets', 'lemonmath-mark.svg'), mascot({ mood: 'wow' }).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '));
 
   // KaTeX styles and fonts are served from this site, not from a third-party CDN.
   const dist = path.dirname(require.resolve('katex'));
@@ -1404,6 +1407,7 @@ function writePwa() {
   const core = ['/', '/vi/', '/offline.html', '/' + offlineDir('en') + '/', '/' + offlineDir('vi') + '/', '/' + journeyDir('en') + '/', '/' + journeyDir('vi') + '/', '/' + journeyDir('en') + '/lessons.json', '/' + journeyDir('vi') + '/lessons.json', '/assets/journey.js', '/offline-data/packs.json', '/assets/style.css', '/assets/print.css', '/assets/site.js', '/assets/fonts.css', '/assets/katex/katex.min.css',
     '/assets/fonts/nunito-latin-wght-normal.woff2', '/assets/fonts/nunito-vietnamese-wght-normal.woff2',
     '/assets/fonts/baloo-2-latin-800-normal.woff2', '/assets/fonts/baloo-2-vietnamese-800-normal.woff2',
+    '/assets/document-settings.css', '/assets/document-settings.js', '/assets/lemonmath-mark.svg', '/assets/question-bank-qr.js',
     '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];
   if (HYBRID) core.push('/assets/katex/katex.min.js', '/assets/math.js'); // pages draw part of their formulas in the browser, also offline
   const h = crypto.createHash('sha1');

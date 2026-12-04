@@ -515,7 +515,10 @@
         }).join('') + '</tbody></table></div>' : '<p class="cr-empty">' + (c.self_join ? T.emptyRoster : T.emptyRosterOff) + '</p>') +
         '<label class="cr-lbl" for="cr-add">' + T.addStu + '</label><textarea id="cr-add" rows="3"></textarea><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-addgo">' + T.add + '</button></p>' +
         '<details class="cr-dz"><summary>' + T.delClass + '</summary><p class="tool-mini">' + esc(T.sureDelClass(c.name)) + '</p><p><button type="button" class="btn btn-outline cr-danger" id="cr-del">' + T.delClass + '</button></p></details>' + msgBox('cr-msg');
-      if ($('#cr-print')) $('#cr-print').addEventListener('click', function () { printSlips(c, students); });
+      if ($('#cr-print')) {
+        $('#cr-print').after(window.lmDocument.footerToggle());
+        $('#cr-print').addEventListener('click', function () { printSlips(c, students); });
+      }
       $('#cr-sj').addEventListener('change', function () { patch({ self_join: this.checked }, this); });
       $('#cr-addgo').addEventListener('click', function () {
         var add = $('#cr-add').value.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
@@ -541,13 +544,16 @@
     };
     draw(students);
   }
-  function printSlips(c, students) {
+  async function printSlips(c, students) {
+    if (d.documentElement.classList.contains('cr-printing')) return;
     var link = HW.replace(/^https?:\/\//, '').replace(/\/$/, '');
     var box = el('div', 'cr-slips'); box.id = 'cr-print-area';
     box.innerHTML = students.map(function (s) {
       return '<div class="cr-slip"><p class="cr-slip-h">' + T.slipHead + '</p><p><b>' + esc(c.name) + ' · ' + s.no + '. ' + esc(s.name) + '</b></p><p>' + T.slipPin + ': <b class="cr-slip-pin">' + esc(s.pin) + '</b></p><p>' + T.slipGo + ': ' + esc(link) + '</p><p class="cr-slip-n">' + T.slipNote + '</p></div>';
     }).join('');
     d.body.appendChild(box); d.documentElement.classList.add('cr-printing');
+    var tools = window.lmDocument;
+    await tools.printFooter(box, tools.settings().footer ? tools.footerInfo({ url: HW }) : null);
     var done = function () { d.documentElement.classList.remove('cr-printing'); box.remove(); window.removeEventListener('afterprint', done); };
     window.addEventListener('afterprint', done);
     setTimeout(function () { window.print(); setTimeout(function () { if (d.documentElement.classList.contains('cr-printing') && !window.matchMedia('print').matches) done(); }, 1500); }, 50);

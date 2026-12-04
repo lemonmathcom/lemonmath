@@ -139,6 +139,7 @@ function groupsUI(root, G) {
       res.groups.forEach(function (g) { g.members.forEach(function (m) { rows.push([g.name, m]); }); });
       L.csvDownload(((cls && cls.name) || 'groups').replace(/[\\\/:*?"<>|]+/g, '-') + '.csv', rows);
     });
+    $('.gm-print').after(root.lmDocument.footerToggle());
     $('.gm-print').addEventListener('click', function () { if (root.lmPrint) root.lmPrint(); else root.print(); });
     grid.addEventListener('input', function (e) {
       var inp = e.target.closest('.gm-gname');

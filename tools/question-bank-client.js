@@ -1802,6 +1802,8 @@
     const worksheet = previewedWorksheet;
     const { questions, draft } = worksheet;
     const hash = previewQrHash(worksheet, mode);
+    const documentTools = window.lmDocument;
+    const footer = documentTools.settings().footer ? documentTools.footerInfo() : null;
     const run = new AbortController();
     pendingPdf = run;
     for (const button of pdfExportButtons) button.disabled = true;
@@ -1813,7 +1815,7 @@
         draftFeedback(preview, T.print.exportQrTooLarge);
         return;
       }
-      const moduleUrl = new URL('question-bank-pdf.js?v=8', new URL(root.dataset.questionBank, location.href));
+      const moduleUrl = new URL('question-bank-pdf.js?v=9', new URL(root.dataset.questionBank, location.href));
       const { worksheetPdfFile, worksheetPdfPair } = await import(moduleUrl.href);
       run.signal.throwIfAborted();
       const names = {
@@ -1823,7 +1825,7 @@
       const options = {
         sheet: makeSheet(questions, { ...draft, solutions: mode !== 'student' }),
         mode, qr: qr?.cloneNode(true), title: draft.title, styleMath: drawMath, layoutWorksheet, signal: run.signal,
-        imageProxy: root.dataset.pdfImageProxy,
+        imageProxy: root.dataset.pdfImageProxy, footer,
         onStage: (stage) => {
           if (!run.signal.aborted) draftFeedback(preview, stage === 'questions' ? T.print.exportQuestions : T.print.exportAnswers);
         }
@@ -1867,7 +1869,7 @@
     }
   }
 
-  function printSheet(sheet) {
+  async function printSheet(sheet) {
     if (!sheet || document.body.classList.contains('qb-printing')) return;
     sheet = sheet.cloneNode(true);
     printDialog.close();
@@ -1877,6 +1879,8 @@
     document.body.append(sheet);
     document.body.classList.add('qb-printing');
     drawMath(sheet);
+    const tools = window.lmDocument;
+    await tools.printFooter(sheet, tools.settings().footer ? tools.footerInfo() : null);
     window.addEventListener('beforeprint', () => layoutWorksheet(sheet), { once: true });
     window.addEventListener('afterprint', () => {
       sheet.remove();
@@ -2121,7 +2125,8 @@
     if (event.target === printFields.studentQr) updateStudentPrintOptions();
   });
   printForm?.addEventListener('submit', previewWorksheet);
-  printForm?.querySelector('[data-qb-document-settings]').append(window.lmDocument.editor(() => {}));
+  printForm?.querySelector('[data-qb-document-settings]').append(window.lmDocument.footerToggle(), window.lmDocument.editor(() => {}));
+  preview?.querySelector('.qb-preview-exports').append(window.lmDocument.footerToggle());
   preview?.querySelector('[data-qb-preview-back]').addEventListener('click', () => {
     showPrintForm();
     printFields.namedItem('title').focus();

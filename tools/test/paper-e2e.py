@@ -62,10 +62,10 @@ def builder(br, lang):
     n, nk = make('g12', 20, 4, 6, 2, False)
     headers = page.locator('#tq-out .tq-head .tq-code').all_text_contents()
     codes = [header.rsplit(' ', 1)[-1] for header in headers]
-    feet = page.locator('#tq-out .lp-page:not([data-key]) .lp-foot span:last-child').all_text_contents()
+    feet = page.locator('#tq-out .lp-page:not([data-key]) .lm-doc-footer-page > div').all_text_contents()
     v = {'vi': 'Mã đề thi', 'en': 'Test code'}[lang]
     check(len(codes) == len(set(codes)) == 2 and all(re.fullmatch(r'1[0-9]{3}', c) for c in codes), 'builder: two distinct codes in 1000–1999')
-    check({f.rpartition(f' - {v} ')[2] for f in feet} == set(codes), 'builder: each test page footer has a generated code')
+    check({f.rsplit(' ', 1)[-1] for f in feet} == set(codes), 'builder: each test page footer has a generated code')
     key_label = {'vi': 'Đáp án mã đề', 'en': 'Answers, version'}[lang]
     key_headings = page.locator('#tq-out .lp-page[data-key] h3.tq-part').all_text_contents()
     check(nk >= 1 and key_headings == [f'{key_label} {c}' for c in codes], 'builder: answer key matches the generated codes')
@@ -77,6 +77,17 @@ def builder(br, lang):
         ]
     word_codes = [match.group(1) for footer in footers if (match := re.search(rf'{v} (1[0-9]{{3}})', footer))]
     check(word_codes == codes, 'builder: Word footers match the preview')
+    footer_toggle = page.locator('#tq-out [data-doc-footer]')
+    footer_toggle.uncheck()
+    enabled(page, '#tq-out')
+    check(page.locator('#tq-out .lm-doc-footer').count() == 0, 'builder: switching off the footer updates the preview')
+    word = download(page, '#tq-out [data-lp="word"][data-w="all"]')
+    with ZipFile(word) as docx:
+        check(not any(name.startswith('word/footer') for name in docx.namelist()), 'builder: Word has no footer when switched off')
+    footer_toggle.check()
+    enabled(page, '#tq-out')
+    n = page.locator('#tq-out .lp-page').count()
+    nk = page.locator('#tq-out .lp-page[data-key]').count()
     check(overfull(page, '#tq-out') == 0, 'builder: no page overfull')
     orphans = page.evaluate('Array.from(document.querySelectorAll("#tq-out .lp-body")).filter(b => b.lastElementChild && b.lastElementChild.classList.contains("tq-part")).length')
     check(orphans == 0, 'builder: no part heading alone at the foot of a page')

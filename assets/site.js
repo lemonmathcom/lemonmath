@@ -1052,6 +1052,7 @@
     });
     if (!window.Promise) { window.print(); return; }
     if (waits.length) waits = [Promise.race([Promise.all(waits), new Promise(function (r) { setTimeout(r, 4000); })])];
+    if (window.lmDocument) waits.push(window.lmDocument.pageFooterReady());
     if (document.fonts) {
       void document.body.offsetHeight;
       if (document.fonts.status === 'loading') waits.push(document.fonts.ready);

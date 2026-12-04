@@ -56,6 +56,7 @@
   }
   function newPage(host, kind) {
     var p = el('div', kind === 'test' ? 'lp-page lp-exam' : 'lp-page', '<div class="lp-body"></div><div class="lp-foot"></div>');
+    if (host.classList.contains('lp-has-footer')) p.classList.add('lp-has-footer');
     host.appendChild(p); return p;
   }
   function over(body) { return body.scrollHeight > body.clientHeight + 1; }
@@ -71,6 +72,9 @@
     var language = options.language || d.documentElement.lang;
     var kind = options.kind || 'test';
     var host = el('div', 'lp-host'); host.setAttribute('aria-hidden', 'true'); d.body.appendChild(host);
+    var documentTools = window.lmDocument;
+    var info = settings.footer && documentTools.footerInfo({ credit: options.credit, url: options.url, language: language });
+    host.classList.toggle('lp-has-footer', Boolean(info));
     var col = newPage(host, kind), stage = col.firstChild;
     col.style.height = 'auto'; stage.style.height = 'auto';             // a staging column as wide as a page: draw the maths, load the fonts
     var nodes = docs.map(function (doc) {
@@ -113,13 +117,16 @@
         window.lmDocument.pageCount(nodes[di][0], mine.length, language);
         mine.forEach(function (p, i) { all.push({ p: p, key: !!doc.key, code: doc.code, i: i, n: mine.length }); });
       });
-      all.forEach(function (x) {
-        var number = el('span');
-        number.textContent = window.lmDocument.pageLabel(x.i + 1, x.n, x.code, language);
-        x.p.lastChild.appendChild(number);
+      var assets = all.map(function (x) {
         if (x.key) x.p.setAttribute('data-key', '1');
+        if (!info) return null;
+        var footer = documentTools.footerElement(info, x.i + 1, x.n, x.code);
+        x.p.lastChild.appendChild(footer.foot);
+        return footer.ready;
       });
-      return { host: host, pages: all.map(function (x) { return x.p; }), sections: nodes.map(function (blocks, i) { return { blocks: blocks, key: docs[i].key }; }) };
+      return Promise.all(assets).then(function () {
+        return { host: host, pages: all.map(function (x) { return x.p; }), sections: nodes.map(function (blocks, i) { return { blocks: blocks, key: docs[i].key }; }) };
+      });
     });
   }
 
@@ -135,7 +142,7 @@
         say(T.making(i + 1, pages.length));
         var pg = pages[i].cloneNode(true); pg.style.transform = 'none';
         host.textContent = ''; host.appendChild(pg);
-        var logos = Array.from(pg.querySelectorAll('.lm-doc-brand img'));
+        var logos = Array.from(pg.querySelectorAll('.lm-doc-brand img, .lm-doc-footer img'));
         return Promise.all(logos.map(function (logo) { return logo.decode(); })).then(function () {
           return L.shot(pg, {
             scale: SCALE, backgroundColor: '#ffffff', logging: false, useCORS: true, windowWidth: 1280, windowHeight: 1800, scrollX: 0, scrollY: 0,
@@ -145,6 +152,11 @@
         }).then(function (c) {
           if (i) doc.addPage('a4', 'portrait');
           doc.addImage(c.toDataURL('image/jpeg', JPEG), 'JPEG', 0, 0, 210, 297);
+          var bounds = pg.getBoundingClientRect();
+          pg.querySelectorAll('.lm-doc-footer a[href]').forEach(function (link) {
+            var rect = link.getBoundingClientRect(), k = 210 / bounds.width;
+            doc.link((rect.left - bounds.left) * k, (rect.top - bounds.top) * k, rect.width * k, rect.height * k, { url: link.href });
+          });
           c.width = c.height = 0;                  // let go of the memory now (phones keep big canvases around)
           i++;
           return wait(0).then(next);
@@ -213,13 +225,19 @@
         return pages;
       });
     }
-    view.prepend(documentTools.editor(function (settings) {
+    var queueRefresh = function (settings) {
       updating = true;
       revision++;
       syncButtons();
       clearTimeout(timer);
       timer = setTimeout(function () { refresh(settings); }, 160);
-    }));
+    };
+    view.prepend(documentTools.editor(queueRefresh));
+    view.querySelector('.lp-bar').append(documentTools.footerToggle());
+    window.addEventListener('lm-document-footer-change', function updateFooter() {
+      if (view.isConnected) queueRefresh(documentTools.settings());
+      else window.removeEventListener('lm-document-footer-change', updateFooter);
+    });
     var ready = refresh(documentTools.settings()).then(function (result) {
       if (window.ResizeObserver) new ResizeObserver(fit).observe(box); else window.addEventListener('resize', fit);
       return result;
@@ -237,7 +255,7 @@
       if (action === 'word') {
         say(documentTools.text.wordBusy);
         var content = (testOnly ? sections.filter(function (section) { return !section.key; }) : sections).map(function (section) { return section.blocks; });
-        pending = documentTools.downloadWord(content, f.file, { language: o.language, exam: (o.kind || 'test') === 'test' });
+        pending = documentTools.downloadWord(content, f.file, { language: o.language, exam: (o.kind || 'test') === 'test', credit: o.credit, url: o.url });
       } else pending = makePdf(list, f, say);
       pending.then(function () { say(action === 'pdf' ? T.done : summary()); setTimeout(function () { if (!busy && !updating) say(summary()); }, 6000); }, function (error) {
         console.error(error);

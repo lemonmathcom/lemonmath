@@ -7,7 +7,7 @@ const packageRels = 'http://schemas.openxmlformats.org/package/2006/relationship
 const drawing = 'http://schemas.openxmlformats.org/drawingml/2006/main';
 const xml = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
 const contentWidth = 10658; // A4 minus two 11 mm margins, in twips
-const wordBodyExcluded = '.lm-doc-brand,.qb-sheet-qr,.ws-qrbox';
+const wordBodyExcluded = '.lm-doc-brand,.lm-doc-footer,.qb-sheet-qr,.ws-qrbox';
 const wp = 'http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing';
 const pic = 'http://schemas.openxmlformats.org/drawingml/2006/picture';
 const escape = (value) => String(value).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\ufffe\uffff]/g, '')
@@ -314,56 +314,35 @@ function field(name, format = { size: 20 }) {
   return `<w:fldSimple w:instr="${name}">${run('1', format)}</w:fldSimple>`;
 }
 
-function wordSource(sections) {
-  const blocks = sections.flat();
-  const configured = blocks.map((block) => block.matches('[data-word-source-url]') ? block : block.querySelector('[data-word-source-url]')).find(Boolean);
-  const value = configured?.dataset.wordSourceUrl || document.querySelector('link[rel="canonical"]')?.href || location.pathname;
-  const url = new URL(value, 'https://lemonmath.com');
-  return url.origin === 'https://lemonmath.com' ? url.href : 'https://lemonmath.com/';
+async function footerAssets(info, firstId) {
+  const [logo, qr] = await Promise.all([
+    png(info.logo, 33, 33, true).catch(() => null),
+    info.qr && png(info.qr, 57, 57, true).catch(() => null)
+  ]);
+  return {
+    logo: logo && { ...logo, id: firstId, alt: 'Lemonmath' },
+    qr: qr && { ...qr, id: firstId + 1, alt: 'QR Lemonmath' }
+  };
 }
 
-async function footerAssets(url, firstId) {
-  const { default: qrcode } = await import('./question-bank-qr.js');
-  const modules = qrcode.create(url).modules.size;
-  const qrSize = Math.max(46, Math.round((modules + 8) * (modules > 53 ? 1.55 : 1.15)));
-  const qrUrl = await qrcode.toDataURL(url, { margin: 4, scale: 5 });
-  const mark = document.querySelector('.topbar .brand-mark');
-  const logoSize = 33;
-  const markUrl = mark ? URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(mark)], { type: 'image/svg+xml' })) :
-    new URL('icons/icon-192.png', import.meta.url).href;
-  try {
-    const [logo, qr] = await Promise.all([png(markUrl, logoSize, logoSize, true), png(qrUrl, qrSize, qrSize, true)]);
-    return {
-      logo: { ...logo, id: firstId, alt: 'Lemonmath' },
-      qr: { ...qr, id: firstId + 1, alt: 'QR – Lemonmath' },
-      qrWidth: qrSize * 15,
-      bottomMargin: Math.max(1000, qrSize * 15 + 490)
-    };
-  } finally { if (mark) URL.revokeObjectURL(markUrl); }
-}
-
-function footer(language, url, { logo, qr, qrWidth }, code) {
-  const vi = language === 'vi';
+function footer(info, { logo, qr }, code) {
+  const vi = info.language === 'vi';
   const small = { font: 'Arial', size: 17, color: '595959' };
   const link = (content) => `<w:hyperlink r:id="rIdSource">${content}</w:hyperlink>`;
-  const urlText = url.slice('https://'.length);
-  const label = urlText.length <= 46 ? urlText : vi ? 'Mở trên Lemonmath' : 'Open on Lemonmath';
   const main = run('lemonmath.com', { ...small, bold: true, size: 22, color: '202124' }) +
-    run(vi ? '  ·  Tải tài liệu, đáp án, lời giải: ' : '  ·  Resources, answers and solutions: ', small) +
-    link(run(label, { ...small, bold: true, color: '125631' }));
-  const motto = run(vi ? 'Học với lòng hăng say và niềm phấn khởi' : 'Learn maths with curiosity and enthusiasm', small);
+    run('  ·  ' + info.prompt, small) + link(run(info.label, { ...small, bold: true, color: '125631' }));
   const numbers = run(vi ? 'Trang ' : 'Page ', small) + field('PAGE', small) + run('/', small) + field('SECTIONPAGES', small);
   const examCode = code ? run((vi ? 'Mã đề thi ' : 'Test code ') + code, small) : '';
-  const widths = [630, contentWidth - 630 - 1320 - qrWidth, 1320, qrWidth];
+  const widths = [630, contentWidth - 630 - 1320 - 855, 1320, 855];
   const p = (content, right = false) => `<w:p><w:pPr><w:spacing w:before="0" w:after="0"/>${right ? '<w:jc w:val="right"/>' : ''}</w:pPr>${content}</w:p>`;
   const cell = (content, index) => `<w:tc><w:tcPr><w:tcW w:w="${widths[index]}" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>${content}</w:tc>`;
-  const cells = [p(picture(logo)), p(main) + p(motto), p(numbers, true) + (examCode ? p(examCode, true) : ''), p(link(picture(qr)), true)];
+  const cells = [p(logo ? picture(logo) : ''), p(main) + p(run(info.note, small)), p(numbers, true) + (examCode ? p(examCode, true) : ''), p(qr ? link(picture(qr)) : '', true)];
   return `${xml}<w:ftr xmlns:w="${word}" xmlns:r="${officeRels}" xmlns:a="${drawing}" xmlns:wp="${wp}" xmlns:pic="${pic}"><w:tbl>
     <w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/><w:tblBorders><w:top w:val="single" w:sz="4" w:color="CCCCCC"/></w:tblBorders><w:tblLayout w:type="fixed"/><w:tblCellMar><w:top w:w="44" w:type="dxa"/><w:left w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar></w:tblPr>
     <w:tblGrid>${widths.map((width) => `<w:gridCol w:w="${width}"/>`).join('')}</w:tblGrid><w:tr>${cells.map(cell).join('')}</w:tr></w:tbl></w:ftr>`;
 }
 
-export async function makeDocx(sections, { language = document.documentElement.lang, imageProxy, exam = false } = {}) {
+export async function makeDocx(sections, { language = document.documentElement.lang, imageProxy, exam = false, footer: info } = {}) {
   const fontsReady = exam ? null : embeddedFonts().catch(() => null);
   const api = document.querySelector('meta[name="lm-api"]')?.content;
   const proxy = imageProxy || (api ? api.replace(/\/+$/, '') + '/v1/worksheet-image' : '');
@@ -371,7 +350,6 @@ export async function makeDocx(sections, { language = document.documentElement.l
   const figures = [...new Set(sections.flat().flatMap((block) => [
     ...(block.matches(imageSelector) ? [block] : []), ...block.querySelectorAll(imageSelector)
   ]))].filter((node) => !node.closest(wordBodyExcluded));
-  const url = wordSource(sections);
   const images = new Map();
   const media = {};
   const relationships = [];
@@ -385,18 +363,23 @@ export async function makeDocx(sections, { language = document.documentElement.l
       relationships.push(`<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`);
     }));
   }
-  const brand = await footerAssets(url, figures.length + 1);
-  const footerImages = [brand.logo, brand.qr];
+  const brand = info && await footerAssets(info, figures.length + 1);
+  const footerImages = brand ? [brand.logo, brand.qr].filter(Boolean) : [];
   for (const image of footerImages) media[`word/media/image${image.id}.png`] = image.bytes;
-  const footerRels = `<Relationships xmlns="${packageRels}"><Relationship Id="rIdSource" Type="${officeRels}/hyperlink" Target="${escape(url)}" TargetMode="External"/>${footerImages.map(({ id }) => `<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`).join('')}</Relationships>`;
+  const footerRels = info && `<Relationships xmlns="${packageRels}"><Relationship Id="rIdSource" Type="${officeRels}/hyperlink" Target="${escape(info.url)}" TargetMode="External"/>${footerImages.map(({ id }) => `<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`).join('')}</Relationships>`;
   const footers = documentBody(sections, images).map((body, index) => {
     const n = index + 1;
-    const code = sections[index].find((node) => node.hasAttribute('data-exam-code'))?.getAttribute('data-exam-code');
-    media[`word/footer${n}.xml`] = strToU8(footer(language, url, brand, code));
-    media[`word/_rels/footer${n}.xml.rels`] = strToU8(footerRels);
-    relationships.push(`<Relationship Id="rIdFooter${n}" Type="${officeRels}/footer" Target="footer${n}.xml"/>`);
-    const props = `<w:sectPr><w:footerReference w:type="default" r:id="rIdFooter${n}"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="454" w:right="624" w:bottom="${brand.bottomMargin}" w:left="624" w:header="0" w:footer="270" w:gutter="0"/><w:pgNumType w:start="1"/></w:sectPr>`;
-    return { body: body + (n === sections.length ? props : `<w:p><w:pPr>${props}</w:pPr></w:p>`), type: `<Override PartName="/word/footer${n}.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>` };
+    let reference = '', type = '';
+    if (info) {
+      const code = sections[index].find((node) => node.hasAttribute('data-exam-code'))?.getAttribute('data-exam-code');
+      media[`word/footer${n}.xml`] = strToU8(footer(info, brand, code));
+      media[`word/_rels/footer${n}.xml.rels`] = strToU8(footerRels);
+      relationships.push(`<Relationship Id="rIdFooter${n}" Type="${officeRels}/footer" Target="footer${n}.xml"/>`);
+      reference = `<w:footerReference w:type="default" r:id="rIdFooter${n}"/>`;
+      type = `<Override PartName="/word/footer${n}.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>`;
+    }
+    const props = `<w:sectPr>${reference}<w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="454" w:right="624" w:bottom="${info ? 1345 : 624}" w:left="624" w:header="0" w:footer="270" w:gutter="0"/><w:pgNumType w:start="1"/></w:sectPr>`;
+    return { body: body + (n === sections.length ? props : `<w:p><w:pPr>${props}</w:pPr></w:p>`), type };
   });
   const fonts = await fontsReady;
   const fontType = fonts ? '<Default Extension="odttf" ContentType="application/vnd.openxmlformats-officedocument.obfuscatedFont"/>' : '';
