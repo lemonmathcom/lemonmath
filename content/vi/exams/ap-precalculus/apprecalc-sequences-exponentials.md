@@ -36,6 +36,9 @@ D. $3645$
 Số hạng thứ sáu là $g_6=5\cdot3^5=5\cdot243=1215$.
 
 Vậy số hạng thứ sáu là $1215$, chọn đáp án **B**. Phương án D dùng $3^6$ thay vì $3^5$.
+
+![Sáu số hạng của cấp số nhân là 5, 15, 45, 135, 405 và 1 215. Mỗi bước nhân với 3.](/assets/img/lesson-figures/apprecalc-sequences-exponentials.svg)
+
 :::
 
 :::example Cấp số cộng từ hai số hạng

@@ -57,6 +57,9 @@ Calculate $100\div5\times2-3^2$.
 Calculate $100-\{5\times[4+(12-8)]\}$.
 
 **Solution.** Round brackets first: $12-8=4$. Then square brackets: $4+4=8$. Then curly brackets: $5\times8=40$. Finally: $100-40=60$.
+
+![Work out 12 minus 8 in parentheses, add four in square brackets, and multiply by five in braces. Finally, 100 minus 40 gives 60.](/assets/img/lesson-figures/order-of-operations.svg)
+
 :::
 
 The next problem is a word problem, so we go step by step: *Understand, Plan, Solve, Look back*.

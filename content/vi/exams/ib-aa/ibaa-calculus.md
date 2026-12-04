@@ -39,6 +39,9 @@ Viết phương trình tiếp tuyến và pháp tuyến của $y=x^3-2x$ tại $
 **Lời giải.** Tại $x=1$: $y=-1$ và $\dfrac{dy}{dx}=3x^2-2=1$.
 
 Tiếp tuyến: $y+1=1(x-1)$, tức $y=x-2$. Pháp tuyến: hệ số góc $-1$, nên $y+1=-(x-1)$, tức $y=-x$.
+
+![Đồ thị y bằng x mũ ba trừ 2x cùng tiếp tuyến y bằng x trừ 2 và pháp tuyến y bằng âm x tại điểm có tọa độ 1 và âm 1.](/assets/img/lesson-figures/ibaa-calculus.svg)
+
 :::
 
 ## Điểm dừng và bài toán tối ưu

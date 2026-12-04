@@ -23,6 +23,8 @@ Muốn hiểu biểu thức này, ta thử với một số cụ thể. Chọn $
 
 Nhìn lại biểu thức thể tích, ta thấy có nhiều thừa số giống nhau, nên ta gộp chúng lại. Số $2$ đứng riêng, còn $x\cdot x\cdot x=x^3$. Vậy thể tích là $2x^3$. Thử lại với $x=3$: $2\cdot3^3=2\cdot27=54$, đúng bằng kết quả vừa tính. Vậy $x\cdot x\cdot2x=2x^3$.
 
+![Hộp có đáy vuông cạnh x và chiều cao 2x. Thể tích là x nhân x nhân 2x, bằng 2x mũ ba.](/assets/img/lesson-figures/monomials.svg)
+
 Vì $2x^3$ gọn và dễ đọc, ta muốn biết những biểu thức nào cùng "họ" với nó. Bảng dưới đây liệt kê vài biểu thức và cho biết biểu thức nào là đơn thức, vì sao.
 
 | Biểu thức | Có phải đơn thức? | Vì sao |

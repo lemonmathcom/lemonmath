@@ -103,6 +103,9 @@ $$\begin{aligned} P&=(3x^2y+2x^2y)+(-5xy^2+xy^2)-4\\ &=5x^2y-4xy^2-4. \end{align
 Hai hạng tử $5x^2y$ và $-4xy^2$ đều có bậc $3$, hạng tử $-4$ có bậc $0$.
 
 Vậy $P=5x^2y-4xy^2-4$ và bậc của $P$ là $3$.
+
+![Nhóm các hạng tử có phần biến x bình phương y, các hạng tử có phần biến x y bình phương và hằng số. Kết quả là 5x bình phương y trừ 4x y bình phương trừ 4.](/assets/img/lesson-figures/polynomials-several-variables.svg)
+
 :::
 
 Bây giờ ta cộng hai đa thức.

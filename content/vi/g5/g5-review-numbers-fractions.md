@@ -91,6 +91,9 @@ Diện tích lối đi là $240\times\dfrac38=90\ (\text{m}^2)$.
 *Nhìn lại.* Rau: $240\times\dfrac38=90\ (\text{m}^2)$; hoa: $240\times\dfrac14=60\ (\text{m}^2)$; lối đi: $90\ \text{m}^2$. Ta có $90+60+90=240$. Đúng. Có thể thấy lối đi và vườn rau bằng nhau vì cùng chiếm $\dfrac38$.
 
 **Đáp số.** $90\ \text{m}^2$.
+
+![Khu vườn 240 mét vuông chia tám phần bằng nhau. Rau chiếm ba phần, hoa hai phần và lối đi ba phần. Diện tích lối đi là 90 mét vuông.](/assets/img/lesson-figures/g5-review-numbers-fractions.svg)
+
 :::
 
 :::warning Những lỗi em hay gặp

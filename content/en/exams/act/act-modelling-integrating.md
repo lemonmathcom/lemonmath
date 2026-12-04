@@ -36,6 +36,9 @@ $$C=5n+40.$$
 For $n=18$: $C=5(18)+40=90+40=130$.
 
 So printing $18$ T-shirts costs $130$ dollars, answer **A**. Option C forgets the fixed cost of $40$ dollars.
+
+![The printing cost graph starts at 40 dollars and rises by five dollars per shirt. The point at 18 shirts gives a total of 130 dollars.](/assets/img/lesson-figures/act-modelling-integrating.svg)
+
 :::
 
 ## Exponential models

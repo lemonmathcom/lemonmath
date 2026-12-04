@@ -78,6 +78,9 @@ Not every differential equation has a solution you can write as a formula. When 
 For $\dfrac{dy}{dx}=x+y$ with $y(0)=1$, use Euler's method with $h=0.1$ to estimate $y(0.2)$. [3 marks]
 
 **Solution.** $y_1=1+0.1(0+1)=1.1$. $y_2=1.1+0.1(0.1+1.1)=1.22$. So $y(0.2)\approx1.22$.
+
+![Two Euler steps of size 0.1 connect the points at x equals zero, 0.1 and 0.2. Their y values are one, 1.1 and an estimate of 1.22.](/assets/img/lesson-figures/ibaa-hl-further-calculus.svg)
+
 :::
 
 :::warning Common traps

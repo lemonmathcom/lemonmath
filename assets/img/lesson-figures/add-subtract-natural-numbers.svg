@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240">
+ <rect x="0" y="0" width="640" height="240" fill="#fffaf0"/>
+ <line x1="110" y1="76" x2="530" y2="76" stroke="#202b3b" stroke-width="3"/>
+ <line x1="110" y1="66" x2="110" y2="86" stroke="#202b3b" stroke-width="3"/>
+ <line x1="530" y1="66" x2="530" y2="86" stroke="#202b3b" stroke-width="3"/>
+ <text x="110" y="52" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">999</text>
+ <text x="530" y="52" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">1976</text>
+ <text x="320" y="66" font-family="Arial" font-size="24" fill="#202b3b" text-anchor="middle">977</text>
+ <line x1="110" y1="92" x2="110" y2="148" stroke="#b45309" stroke-width="2.5"/>
+ <polygon points="110,148 105,138 115,138" fill="#b45309"/>
+ <text x="66" y="128" font-family="Arial" font-size="22" fill="#b45309" text-anchor="middle">+1</text>
+ <line x1="530" y1="92" x2="530" y2="148" stroke="#b45309" stroke-width="2.5"/>
+ <polygon points="530,148 525,138 535,138" fill="#b45309"/>
+ <text x="576" y="128" font-family="Arial" font-size="22" fill="#b45309" text-anchor="middle">+1</text>
+ <line x1="110" y1="168" x2="530" y2="168" stroke="#202b3b" stroke-width="3"/>
+ <line x1="110" y1="158" x2="110" y2="178" stroke="#202b3b" stroke-width="3"/>
+ <line x1="530" y1="158" x2="530" y2="178" stroke="#202b3b" stroke-width="3"/>
+ <text x="110" y="212" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">1000</text>
+ <text x="530" y="212" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">1977</text>
+ <text x="320" y="158" font-family="Arial" font-size="24" fill="#202b3b" text-anchor="middle">977</text></svg>

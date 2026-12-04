@@ -75,6 +75,8 @@ Ta thử với $x=10$: đa thức $x^2+5x+6$ có giá trị $156$ và đa thức
 
 Lấy hạng tử đầu của số bị chia chia cho hạng tử đầu của số chia: $x^2:x=x$. Nhân $x$ với số chia: $x(x+2)=x^2+2x$. Trừ đi: $(x^2+5x+6)-(x^2+2x)=3x+6$. Lặp lại: $3x:x=3$, nhân $3(x+2)=3x+6$, trừ đi được $0$. Thương là $x+3$, và khi $x=10$ thì $x+3=13$, đúng bằng $156:12$. Cách làm này chính là cách chia số, chỉ có điều ta chia theo từng "hàng" là luỹ thừa của $x$.
 
+![Chia x bình phương cộng 5x cộng 6 cho x cộng 2. Trừ lần lượt x bình phương cộng 2x và 3x cộng 6 để được thương x cộng 3, dư 0.](/assets/img/lesson-figures/dividing-polynomials.svg)
+
 :::definition Phép chia đa thức
 Cho hai đa thức $A$ (số bị chia) và $B$ (số chia) với $B\neq0$. Khi chia $A$ cho $B$, ta tìm được đa thức $Q$ (**thương**) và đa thức $R$ (**số dư**) sao cho
 $$A=B\cdot Q+R,$$

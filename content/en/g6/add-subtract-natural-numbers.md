@@ -44,6 +44,9 @@ Calculate quickly $1976-999$.
 
 **Solution.** Adding $1$ to both the minuend and the subtrahend leaves the difference unchanged:
 $$1976-999=(1976+1)-(999+1)=1977-1000=977.$$
+
+![The difference between 1,976 and 999 is 977. Adding one to both gives 1,977 and 1,000. The difference is still 977.](/assets/img/lesson-figures/add-subtract-natural-numbers.svg)
+
 :::
 
 The next problem is a real-life problem with several steps, so we go step by step: *Understand, Plan, Solve, Look back*.

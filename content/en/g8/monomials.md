@@ -23,6 +23,8 @@ To see what the expression means, try a real number. Take $x=3$. The base is a s
 
 Look at the volume again: several factors are the same, so we group them. The number $2$ stands on its own, and $x\cdot x\cdot x=x^3$. So the volume is $2x^3$. Check with $x=3$: $2\cdot3^3=2\cdot27=54$, the same as before. So $x\cdot x\cdot2x=2x^3$.
 
+![A box has a square base of side x and height 2x. Its volume is x times x times 2x, or 2x cubed.](/assets/img/lesson-figures/monomials.svg)
+
 Since $2x^3$ is short and easy to read, we want to know which expressions belong to the same family. The table below lists some expressions and shows which are monomials, and why.
 
 | Expression | A monomial? | Why |

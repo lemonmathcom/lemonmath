@@ -31,6 +31,9 @@ Your GDC gives the mean, the standard deviation, the quartiles and the regressio
 (b) $1.45(7)+2.1\approx12.3$.
 
 (c) $x=20$ is far outside the data range ($2\le x\le10$): this is extrapolation, and the trend may not continue.
+
+![The scatterplot shows five points. The regression line gives an interpolated prediction of about 12.3 at x equals seven.](/assets/img/lesson-figures/ibaa-statistics-probability.svg)
+
 :::
 
 ## Probability rules

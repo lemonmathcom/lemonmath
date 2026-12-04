@@ -28,6 +28,8 @@ To work out $4.75\times135\,000$, press in order: **[4] [.] [7] [5] [×] [1] [3]
 
 Now estimate to check: $4.75$ is close to $5$ and $135\,000$ is close to $130\,000$, and $5\times130\,000=650\,000$, which is close to $641\,250$. The result is reasonable.
 
+![The keys for entering 4.75 times 135,000 give 641,250. The estimate of five times 130,000 is 650,000, close to the display.](/assets/img/lesson-figures/using-a-calculator.svg)
+
 :::theorem Steps for using a calculator
 1. Switch the calculator on and press **[AC]** to clear any old number.
 2. Enter the numbers and operations in the order given in the problem; use the decimal point key for decimals.

@@ -129,6 +129,9 @@ One tap fills a tank in $x$ hours and the other in $x+3$ hours (an imagined case
 *Look back.* Check with numerical fractions: $\dfrac16+\dfrac19=\dfrac{5}{18}$. The result is reasonable because two taps together are faster than the faster tap alone ($6$ hours). If $x$ increases, each tap is slower, so the time to fill the tank increases.
 
 So the two taps together fill the tank in $3.6$ hours ($3$ hours $36$ minutes).
+
+![In an hour the taps fill one over x and one over x plus three of the tank. At x equals six, they fill five eighteenths each hour, so the tank takes three hours and 36 minutes.](/assets/img/lesson-figures/add-subtract-algebraic-fractions.svg)
+
 :::
 
 :::warning Mistakes to watch out for

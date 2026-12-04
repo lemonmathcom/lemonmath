@@ -110,6 +110,9 @@ The converse is "If $a^2>9$ then $a>3$". Take $a=-4$:
 $$(-4)^2=16>9 \quad\text{but}\quad -4<3.$$
 
 So "If $a>3$ then $a^2>9$" is true, but its converse is false: for $a=-4$ the hypothesis $a^2>9$ holds while the conclusion $a>3$ does not.
+
+![Every number greater than three has square greater than nine. Negative four lies on the branch below negative three and has square 16, so it disproves the converse.](/assets/img/lesson-figures/statements.svg)
+
 :::
 
 ### Necessary and sufficient conditions, and equivalence

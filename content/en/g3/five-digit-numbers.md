@@ -116,6 +116,9 @@ Compare: a) $9\,876$ and $10\,000$; b) $45\,327$ and $45\,273$.
 b) Both numbers have five digits. Ten-thousands: $4=4$. Thousands: $5=5$. Hundreds: $3>2$. So $45\,327>45\,273$.
 
 So the city with $45\,327$ people has more people.
+
+![Compare 45,327 and 45,273 from left to right. The first two digits match. The hundreds place decides because three is greater than two.](/assets/img/lesson-figures/five-digit-numbers.svg)
+
 :::
 
 When there are many numbers, compare them two at a time and then put them in order.

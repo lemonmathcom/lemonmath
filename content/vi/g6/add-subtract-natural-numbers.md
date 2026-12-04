@@ -44,6 +44,9 @@ Tính nhanh $1976-999$.
 
 **Lời giải.** Cộng thêm $1$ vào cả số bị trừ và số trừ thì hiệu không đổi:
 $$1976-999=(1976+1)-(999+1)=1977-1000=977.$$
+
+![Hiệu giữa 1 976 và 999 là 977. Cộng 1 vào cả hai số cho 1 977 và 1 000. Hiệu vẫn bằng 977.](/assets/img/lesson-figures/add-subtract-natural-numbers.svg)
+
 :::
 
 Bài sau là bài toán thực tế có nhiều bước, nên ta đi từng bước *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.

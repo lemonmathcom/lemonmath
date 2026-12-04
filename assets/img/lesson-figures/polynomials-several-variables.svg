@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280">
+ <rect x="0" y="0" width="640" height="280" fill="#fffaf0"/>
+ <text x="48" y="64" font-family="Arial" font-size="24" fill="#202b3b">3x²y + 2x²y → 5x²y</text>
+ <text x="48" y="114" font-family="Arial" font-size="24" fill="#202b3b">−5xy² + xy² → −4xy²</text>
+ <text x="48" y="164" font-family="Arial" font-size="24" fill="#202b3b">−4 → −4</text>
+ <line x1="48" y1="190" x2="592" y2="190" stroke="#202b3b" stroke-width="2"/>
+ <text x="48" y="234" font-family="Arial" font-size="26" fill="#202b3b">P = 5x²y − 4xy² − 4</text></svg>

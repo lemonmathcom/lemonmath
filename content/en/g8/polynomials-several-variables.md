@@ -103,6 +103,9 @@ $$\begin{aligned} P&=(3x^2y+2x^2y)+(-5xy^2+xy^2)-4\\ &=5x^2y-4xy^2-4. \end{align
 The terms $5x^2y$ and $-4xy^2$ both have degree $3$, and the term $-4$ has degree $0$.
 
 So $P=5x^2y-4xy^2-4$ and the degree of $P$ is $3$.
+
+![Group the x squared y terms, the x y squared terms and the constant. The result is 5x squared y minus 4x y squared minus 4.](/assets/img/lesson-figures/polynomials-several-variables.svg)
+
 :::
 
 Now we add two polynomials.

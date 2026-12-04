@@ -31,6 +31,9 @@ GDC cho bạn số trung bình, độ lệch chuẩn, các tứ phân vị và �
 (b) $1{,}45(7)+2{,}1\approx12{,}3$.
 
 (c) $x=20$ nằm xa ngoài phạm vi dữ liệu ($2\le x\le10$): đó là ngoại suy, và xu hướng có thể không còn đúng.
+
+![Biểu đồ phân tán có năm điểm. Đường hồi quy trong khoảng dữ liệu cho giá trị dự đoán khoảng 12,3 tại x bằng 7.](/assets/img/lesson-figures/ibaa-statistics-probability.svg)
+
 :::
 
 ## Các quy tắc xác suất

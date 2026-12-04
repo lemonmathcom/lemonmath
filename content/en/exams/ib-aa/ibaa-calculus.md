@@ -39,6 +39,9 @@ Find the equations of the tangent and the normal to $y=x^3-2x$ at $x=1$. [5 mark
 **Solution.** At $x=1$: $y=-1$ and $\dfrac{dy}{dx}=3x^2-2=1$.
 
 Tangent: $y+1=1(x-1)$, so $y=x-2$. Normal: gradient $-1$, so $y+1=-(x-1)$, that is $y=-x$.
+
+![The graph of y equals x cubed minus 2x, with tangent y equals x minus two and normal y equals negative x at the point one, negative one.](/assets/img/lesson-figures/ibaa-calculus.svg)
+
 :::
 
 ## Stationary points and optimization

@@ -131,6 +131,9 @@ Suppose a rectangular garden has perimeter $28$ m and area $48$ m². Find its di
 **Solution.** Half the perimeter is $14$ m. The two dimensions have sum $14$ and product $48$, so they are the roots of $X^2-14X+48=0$. We have $\Delta'=49-48=1>0$, so $X=7\pm1$, that is the dimensions are $8$ m and $6$ m. The diagonal is $\sqrt{8^2+6^2}=\sqrt{100}=10$ (m).
 
 So the garden is $8$ m long and $6$ m wide, with a diagonal of $10$ m.
+
+![A rectangular garden with sides of eight and six metres has perimeter 28 metres, area 48 square metres and diagonal 10 metres.](/assets/img/lesson-figures/review-quadratic-vieta.svg)
+
 :::
 
 :::example A plot with sides $5$ m apart

@@ -110,6 +110,9 @@ Mệnh đề đảo là "Nếu $a^2>9$ thì $a>3$". Lấy $a=-4$:
 $$(-4)^2=16>9 \quad\text{nhưng}\quad -4<3.$$
 
 Vậy mệnh đề "Nếu $a>3$ thì $a^2>9$" đúng, còn mệnh đề đảo của nó sai: với $a=-4$, giả thiết $a^2>9$ đúng nhưng kết luận $a>3$ sai.
+
+![Các số lớn hơn 3 đều có bình phương lớn hơn 9. Số âm 4 thuộc nhánh nhỏ hơn âm 3, có bình phương bằng 16 và bác bỏ mệnh đề đảo.](/assets/img/lesson-figures/statements.svg)
+
 :::
 
 ### Điều kiện cần, điều kiện đủ và mệnh đề tương đương

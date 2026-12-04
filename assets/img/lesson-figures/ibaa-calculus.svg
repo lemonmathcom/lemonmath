@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340">
+ <rect x="0" y="0" width="640" height="340" fill="#fffaf0"/>
+ <line x1="40" y1="114" x2="600" y2="114" stroke="#94a3b8" stroke-width="1.5"/>
+ <line x1="270" y1="24" x2="270" y2="324" stroke="#94a3b8" stroke-width="1.5"/>
+ <line x1="270" y1="314" x2="470" y2="114" stroke="#2563eb" stroke-width="2.5"/>
+ <line x1="270" y1="114" x2="470" y2="314" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="8 6"/>
+ <path d="M 270 114 C 320 214, 370 314, 420 76.5" fill="none" stroke="#b45309" stroke-width="3"/>
+ <circle cx="370" cy="214" r="6" fill="#202b3b"/>
+ <text x="478" y="108" font-family="Arial" font-size="22" fill="#2563eb">y = x − 2</text>
+ <text x="478" y="318" font-family="Arial" font-size="22" fill="#16a34a">y = −x</text>
+ <text x="428" y="64" font-family="Arial" font-size="22" fill="#b45309">y = x³ − 2x</text>
+ <text x="410" y="213" text-anchor="start" font-family="Arial" font-size="22" fill="#202b3b">(1, −1)</text>
+ <text x="604" y="135" font-family="Arial" font-size="23" fill="#202b3b" text-anchor="middle">x</text>
+ <text x="254" y="35" font-family="Arial" font-size="23" fill="#202b3b" text-anchor="middle">y</text></svg>

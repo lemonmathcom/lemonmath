@@ -33,6 +33,8 @@ $$345\,678=300\,000+40\,000+5\,000+600+70+8.$$
 
 Em đọc số này là "ba trăm bốn mươi lăm nghìn sáu trăm bảy mươi tám". Ta đọc lớp nghìn trước (như một số có ba chữ số, rồi thêm "nghìn"), sau đó đọc lớp đơn vị. Chữ số $4$ ở hàng chục nghìn, thuộc lớp nghìn.
 
+![Số 345 678 gồm lớp nghìn 345 và lớp đơn vị 678. Chữ số 4 ở hàng chục nghìn và có giá trị 40 000.](/assets/img/lesson-figures/six-digit-numbers.svg)
+
 ### Các hàng của số có sáu chữ số
 
 :::theorem Số có sáu chữ số

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260">
+ <rect x="0" y="0" width="640" height="260" fill="#fffaf0"/>
+ <rect x="200" y="20" width="240" height="74" rx="8" fill="#e2e8f0" stroke="#202b3b" stroke-width="2.5"/>
+ <rect x="215" y="33" width="210" height="48" rx="4" fill="#ecfdf5" stroke="#202b3b" stroke-width="2"/>
+ <text x="405" y="67" font-family="Arial" font-size="30" font-weight="bold" fill="#202b3b" text-anchor="end">641250</text>
+ <rect x="33" y="114" width="46" height="51" rx="4" fill="#fffaf0" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="56" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">4</text>
+ <rect x="81" y="114" width="46" height="51" rx="4" fill="#fffaf0" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="104" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">.</text>
+ <rect x="129" y="114" width="46" height="51" rx="4" fill="#fffaf0" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="152" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">7</text>
+ <rect x="177" y="114" width="46" height="51" rx="4" fill="#fffaf0" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="200" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">5</text>
+ <rect x="225" y="114" width="46" height="51" rx="4" fill="#fde68a" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="248" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">×</text>
+ <rect x="273" y="114" width="46" height="51" rx="4" fill="#fffaf0" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="296" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">1</text>
+ <rect x="321" y="114" width="46" height="51" rx="4" fill="#fffaf0" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="344" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">3</text>
+ <rect x="369" y="114" width="46" height="51" rx="4" fill="#fffaf0" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="392" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">5</text>
+ <rect x="417" y="114" width="46" height="51" rx="4" fill="#fffaf0" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="440" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">0</text>
+ <rect x="465" y="114" width="46" height="51" rx="4" fill="#fffaf0" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="488" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">0</text>
+ <rect x="513" y="114" width="46" height="51" rx="4" fill="#fffaf0" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="536" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">0</text>
+ <rect x="561" y="114" width="46" height="51" rx="4" fill="#dbeafe" stroke="#202b3b" stroke-width="1.5"/>
+ <text x="584" y="149" font-family="Arial" font-size="26" fill="#202b3b" text-anchor="middle">=</text>
+ <text x="320" y="223" font-family="Arial" font-size="25" fill="#202b3b" text-anchor="middle">5 × 130 000 = 650 000</text></svg>

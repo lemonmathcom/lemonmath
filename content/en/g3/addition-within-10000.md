@@ -34,6 +34,8 @@ Ones: $6+8=14$, write $4$ and regroup $1$. Tens: $5+7+1=13$, write $3$ and regro
 
 So the library has $3\,834$ books. Setting out in columns is exactly the place-by-place addition above, just written more neatly.
 
+![Column addition of 2,456 and 1,378 gives 3,834. Carry one from ones to tens and one from tens to hundreds.](/assets/img/lesson-figures/addition-within-10000.svg)
+
 ## Addition within 10,000
 
 :::theorem Adding two four-digit numbers

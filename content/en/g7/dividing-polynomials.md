@@ -75,6 +75,8 @@ Try $x=10$: the polynomial $x^2+5x+6$ has value $156$ and the polynomial $x+2$ h
 
 Divide the first term of the dividend by the first term of the divisor: $x^2\div x=x$. Multiply $x$ by the divisor: $x(x+2)=x^2+2x$. Subtract: $(x^2+5x+6)-(x^2+2x)=3x+6$. Repeat: $3x\div x=3$, multiply $3(x+2)=3x+6$, subtract to get $0$. The quotient is $x+3$, and when $x=10$, $x+3=13$, exactly $156\div12$. This is the same method as for dividing numbers, except that we work "place by place" in powers of $x$.
 
+![Divide x squared plus 5x plus 6 by x plus 2. Subtract x squared plus 2x, then 3x plus 6. The quotient is x plus 3 and the remainder is zero.](/assets/img/lesson-figures/dividing-polynomials.svg)
+
 :::definition Division of polynomials
 Let $A$ (the dividend) and $B$ (the divisor) be polynomials with $B\neq0$. Dividing $A$ by $B$ gives a polynomial $Q$ (the **quotient**) and a polynomial $R$ (the **remainder**) such that
 $$A=B\cdot Q+R,$$

@@ -34,6 +34,8 @@ Hàng đơn vị: $6+8=14$, viết $4$ nhớ $1$. Hàng chục: $5+7+1=13$, vi�
 
 Vậy thư viện có $3\,834$ quyển sách. Đặt tính chính là cộng theo hàng ở trên, chỉ viết gọn hơn.
 
+![Phép cộng đặt tính 2 456 cộng 1 378 bằng 3 834. Nhớ 1 từ hàng đơn vị sang hàng chục, rồi từ hàng chục sang hàng trăm.](/assets/img/lesson-figures/addition-within-10000.svg)
+
 ## Phép cộng trong phạm vi 10 000
 
 :::theorem Cộng hai số có bốn chữ số

@@ -110,6 +110,9 @@ $7\div5=1$ (remainder $2$). Bring down $2$ to make $22$; $22\div5=4$ (remainder 
 So $72\,915\div5=14\,583$.
 
 **Check.** $14\,583\times5=72\,915$. Correct.
+
+![The steps for dividing 72,915 by 5 use 7, 22, 29, 41 and 15. The quotient digits form 14,583 and the final remainder is zero.](/assets/img/lesson-figures/multiply-5-digit-by-1-digit.svg)
+
 :::
 
 Sometimes a $0$ appears in the quotient, and the division has a remainder.

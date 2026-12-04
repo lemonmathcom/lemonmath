@@ -129,6 +129,9 @@ Một vòi chảy đầy bể sau $x$ giờ, vòi kia sau $x+3$ giờ (giả s�
 *Nhìn lại.* Kiểm tra bằng phân số: $\dfrac16+\dfrac19=\dfrac{5}{18}$. Kết quả hợp lí vì hai vòi cùng chảy thì nhanh hơn vòi nhanh nhất ($6$ giờ). Nếu $x$ tăng thì mỗi vòi chậm đi, nên thời gian đầy bể tăng.
 
 Vậy hai vòi cùng chảy thì sau $3{,}6$ giờ (tức $3$ giờ $36$ phút) đầy bể.
+
+![Mỗi giờ, hai vòi lần lượt đổ đầy một phần x và một phần x cộng 3 của bể. Khi x bằng 6, hai vòi đổ đầy 5 phần 18 mỗi giờ, nên cần 3 giờ 36 phút.](/assets/img/lesson-figures/add-subtract-algebraic-fractions.svg)
+
 :::
 
 :::warning Những sai lầm thường gặp

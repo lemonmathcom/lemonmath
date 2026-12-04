@@ -110,6 +110,9 @@ $7:5=1$ (dư $2$). Hạ $2$ được $22$; $22:5=4$ (dư $2$). Hạ $9$ được
 Vậy $72\,915:5=14\,583$.
 
 **Kiểm tra.** $14\,583\times5=72\,915$. Đúng.
+
+![Các bước của phép chia 72 915 cho 5 lần lượt xử lý 7, 22, 29, 41 và 15. Các chữ số thương tạo thành 14 583, số dư cuối bằng 0.](/assets/img/lesson-figures/multiply-5-digit-by-1-digit.svg)
+
 :::
 
 Có khi chữ số $0$ xuất hiện ở thương, và phép chia còn dư.

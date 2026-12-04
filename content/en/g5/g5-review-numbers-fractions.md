@@ -91,6 +91,9 @@ The area of the path is $240\times\dfrac38=90\ (\text{m}^2)$.
 *Look back.* Vegetables: $240\times\dfrac38=90\ (\text{m}^2)$; flowers: $240\times\dfrac14=60\ (\text{m}^2)$; path: $90\ \text{m}^2$. We have $90+60+90=240$. Correct. The path and the vegetable bed have the same area because both are $\dfrac38$ of the garden.
 
 **Answer.** $90\ \text{m}^2$.
+
+![A 240-square-metre garden is divided into eight equal parts. Three parts are vegetables, two are flowers and three are the path. The path is 90 square metres.](/assets/img/lesson-figures/g5-review-numbers-fractions.svg)
+
 :::
 
 :::warning Mistakes to watch out for

@@ -36,6 +36,9 @@ $$C=5n+40.$$
 Với $n=18$: $C=5(18)+40=90+40=130$.
 
 Vậy chi phí in $18$ chiếc áo là $130$ đô la, chọn đáp án **A**. Phương án C quên chi phí cố định $40$ đô la.
+
+![Đồ thị tiền in áo có điểm đầu 40 đô la và tăng 5 đô la mỗi áo. Điểm tại 18 áo cho tổng 130 đô la.](/assets/img/lesson-figures/act-modelling-integrating.svg)
+
 :::
 
 ## Mô hình hàm mũ

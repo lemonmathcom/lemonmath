@@ -131,6 +131,9 @@ Giả sử một mảnh vườn hình chữ nhật có chu vi $28$ m và diện 
 **Lời giải.** Nửa chu vi là $14$ m. Hai kích thước có tổng $14$ và tích $48$ nên là nghiệm của phương trình $X^2-14X+48=0$. Ta có $\Delta'=49-48=1>0$ nên $X=7\pm1$, tức là hai kích thước là $8$ m và $6$ m. Đường chéo là $\sqrt{8^2+6^2}=\sqrt{100}=10$ (m).
 
 Vậy mảnh vườn dài $8$ m, rộng $6$ m, đường chéo $10$ m.
+
+![Mảnh vườn hình chữ nhật có cạnh 8 mét và 6 mét, chu vi 28 mét, diện tích 48 mét vuông và đường chéo 10 mét.](/assets/img/lesson-figures/review-quadratic-vieta.svg)
+
 :::
 
 :::example Mảnh đất hơn kém nhau $5$ m

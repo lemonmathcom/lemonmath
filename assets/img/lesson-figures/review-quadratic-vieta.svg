@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260">
+ <rect x="0" y="0" width="640" height="260" fill="#fffaf0"/>
+ <rect x="64" y="56" width="240" height="180" fill="#e0f2fe" stroke="#202b3b" stroke-width="2.5"/>
+ <line x1="64" y1="236" x2="304" y2="56" stroke="#b45309" stroke-width="2.5" stroke-dasharray="8 6"/>
+ <text x="184" y="44" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">8 m</text>
+ <text x="38" y="152" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">6 m</text>
+ <text x="145" y="108" font-family="Arial" font-size="24" fill="#202b3b" text-anchor="middle">48 m²</text>
+ <text x="231" y="168" font-family="Arial" font-size="22" fill="#b45309" text-anchor="middle">10 m</text>
+ <text x="350" y="118" font-family="Arial" font-size="24" fill="#202b3b">8 + 6 = 14</text>
+ <text x="350" y="168" font-family="Arial" font-size="24" fill="#202b3b">8 × 6 = 48</text></svg>

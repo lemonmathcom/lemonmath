@@ -28,6 +28,8 @@ Trên máy tính cầm tay có các phím chính sau:
 
 Em ước lượng để kiểm tra: $4{,}75$ gần $5$ và $135\,000$ gần $130\,000$, mà $5\times130\,000=650\,000$, gần với $641\,250$. Kết quả hợp lí.
 
+![Các phím để nhập 4,75 nhân 135 000 cho kết quả 641 250. Phép ước tính 5 nhân 130 000 cho 650 000, gần kết quả máy tính.](/assets/img/lesson-figures/using-a-calculator.svg)
+
 :::theorem Các bước dùng máy tính
 1. Bật máy và bấm **[AC]** để xóa số cũ.
 2. Nhập số và phép tính theo đúng thứ tự của đề bài; số thập phân thì dùng phím dấu thập phân.

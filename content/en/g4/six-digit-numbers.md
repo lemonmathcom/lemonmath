@@ -33,6 +33,8 @@ $$345\,678=300\,000+40\,000+5\,000+600+70+8.$$
 
 You read this number as "three hundred and forty-five thousand, six hundred and seventy-eight". We read the thousands period first (like a three-digit number, then say "thousand"), and then the units period. The digit $4$ is in the ten-thousands place, which belongs to the thousands period.
 
+![The number 345,678 has thousands period 345 and units period 678. The digit four is in the ten-thousands place and represents 40,000.](/assets/img/lesson-figures/six-digit-numbers.svg)
+
 ### The places of a six-digit number
 
 :::theorem Six-digit numbers

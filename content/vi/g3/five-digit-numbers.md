@@ -116,6 +116,9 @@ So sánh: a) $9\,876$ và $10\,000$; b) $45\,327$ và $45\,273$.
 b) Hai số đều có năm chữ số. Hàng chục nghìn: $4=4$. Hàng nghìn: $5=5$. Hàng trăm: $3>2$. Vậy $45\,327>45\,273$.
 
 Như vậy thành phố có $45\,327$ người đông dân hơn.
+
+![So sánh từ trái sang phải. Hai số 45 327 và 45 273 giống nhau ở hai chữ số đầu. Hàng trăm quyết định vì 3 lớn hơn 2.](/assets/img/lesson-figures/five-digit-numbers.svg)
+
 :::
 
 Khi có nhiều số, em so sánh từng đôi một rồi sắp xếp.

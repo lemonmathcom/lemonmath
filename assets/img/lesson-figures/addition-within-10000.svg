@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
+ <rect x="0" y="0" width="640" height="320" fill="#fffaf0"/>
+ <text x="190" y="44" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">1000</text>
+ <text x="300" y="44" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">100</text>
+ <text x="410" y="44" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">10</text>
+ <text x="520" y="44" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">1</text>
+ <text x="300" y="84" font-family="Arial" font-size="24" fill="#b45309" text-anchor="middle">1</text>
+ <text x="410" y="84" font-family="Arial" font-size="24" fill="#b45309" text-anchor="middle">1</text>
+ <path d="M 505 76 Q 465 56 425 76" fill="none" stroke="#b45309" stroke-width="2.5"/>
+ <polygon points="425,76 435,71 433,81" fill="#b45309"/>
+ <path d="M 395 76 Q 355 56 315 76" fill="none" stroke="#b45309" stroke-width="2.5"/>
+ <polygon points="315,76 325,71 323,81" fill="#b45309"/>
+ <text x="190" y="135" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">2</text>
+ <text x="300" y="135" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">4</text>
+ <text x="410" y="135" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">5</text>
+ <text x="520" y="135" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">6</text>
+ <text x="115" y="185" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">+</text>
+ <text x="190" y="185" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">1</text>
+ <text x="300" y="185" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">3</text>
+ <text x="410" y="185" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">7</text>
+ <text x="520" y="185" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">8</text>
+ <line x1="130" y1="208" x2="565" y2="208" stroke="#202b3b" stroke-width="3"/>
+ <text x="190" y="255" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">3</text>
+ <text x="300" y="255" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">8</text>
+ <text x="410" y="255" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">3</text>
+ <text x="520" y="255" font-family="Arial" font-size="30" fill="#202b3b" text-anchor="middle">4</text></svg>

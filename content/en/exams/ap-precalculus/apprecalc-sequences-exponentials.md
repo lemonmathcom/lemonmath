@@ -36,6 +36,9 @@ D. $3645$
 The sixth term is $g_6=5\cdot3^5=5\cdot243=1215$.
 
 So the sixth term is $1215$, answer **B**. Option D uses $3^6$ instead of $3^5$.
+
+![The first six terms of the geometric sequence are 5, 15, 45, 135, 405 and 1,215. Each step multiplies by three.](/assets/img/lesson-figures/apprecalc-sequences-exponentials.svg)
+
 :::
 
 :::example An arithmetic sequence from two terms

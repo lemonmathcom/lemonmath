@@ -50,6 +50,9 @@ D. $83$ đô la
 Chia cho hệ số nhân, giá ban đầu là $\dfrac{68}{0{,}85}=80$ đô la. Kiểm tra: $15\%$ của $80$ là $12$, và $80-12=68$.
 
 Vậy giá ban đầu là $80$ đô la, chọn đáp án **B**. Phương án A cộng thêm $15\%$ của $68$, đó là lỗi hay gặp: $15\%$ được tính trên giá ban đầu, không phải trên $68$.
+
+![Giá sau giảm 68 đô la chiếm 85 phần trăm của giá gốc 80 đô la. Khoản giảm 12 đô la chiếm 15 phần trăm.](/assets/img/lesson-figures/igcse-number.svg)
+
 :::
 
 ## Tỉ số và tỉ lệ

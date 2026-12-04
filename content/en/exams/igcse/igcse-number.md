@@ -50,6 +50,9 @@ D. $83$ dollars
 Dividing by the multiplier, the original price is $\dfrac{68}{0.85}=80$ dollars. Check: $15\%$ of $80$ is $12$, and $80-12=68$.
 
 So the original price was $80$ dollars, answer **B**. Option A adds $15\%$ of $68$, which is the common mistake: the $15\%$ was taken from the original price, not from $68$.
+
+![The sale price of 68 dollars is 85 percent of the original price of 80 dollars. The 12-dollar discount accounts for 15 percent.](/assets/img/lesson-figures/igcse-number.svg)
+
 :::
 
 ## Ratio and proportion

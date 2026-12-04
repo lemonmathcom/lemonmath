@@ -57,6 +57,9 @@ Tính $100:5\times2-3^2$.
 Tính $100-\{5\times[4+(12-8)]\}$.
 
 **Lời giải.** Làm ngoặc tròn trước: $12-8=4$. Rồi ngoặc vuông: $4+4=8$. Rồi ngoặc nhọn: $5\times8=40$. Cuối cùng: $100-40=60$.
+
+![Tính 12 trừ 8 trong ngoặc tròn, cộng 4 trong ngoặc vuông rồi nhân với 5 trong ngoặc nhọn. Cuối cùng lấy 100 trừ 40 được 60.](/assets/img/lesson-figures/order-of-operations.svg)
+
 :::
 
 Bài sau có lời văn, nên ta đi từng bước *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.

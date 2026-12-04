@@ -78,6 +78,9 @@ Có những phương trình vi phân không tìm được nghiệm dưới dạn
 Với $\dfrac{dy}{dx}=x+y$ và $y(0)=1$, dùng phương pháp Euler với $h=0{,}1$ để ước lượng $y(0{,}2)$. [3 marks]
 
 **Lời giải.** $y_1=1+0{,}1(0+1)=1{,}1$. $y_2=1{,}1+0{,}1(0{,}1+1{,}1)=1{,}22$. Vậy $y(0{,}2)\approx1{,}22$.
+
+![Hai bước Euler với bước 0,1 nối ba điểm x bằng 0, 0,1 và 0,2. Các giá trị y tương ứng là 1, 1,1 và xấp xỉ 1,22.](/assets/img/lesson-figures/ibaa-hl-further-calculus.svg)
+
 :::
 
 :::warning Những cái bẫy thường gặp
