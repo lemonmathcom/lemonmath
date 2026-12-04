@@ -2,6 +2,7 @@
 
 const { esc } = require('./render.js');
 const { mascot } = require('./art.js');
+const { previewButton, renderPreviewPanel } = require('./library-pdf-preview.js');
 const { dropboxLibraryDir, dropboxExamDir } = require('./library-dropbox.js');
 const onlineWorksheets = require('../data/library-online.json');
 const documents = [...onlineWorksheets, ...require('../data/library.json')];
@@ -164,21 +165,30 @@ function libraryCard(row, lang, period) {
     : lookup + (row.slug || row.tep_loi_giai ? '#loi-giai' : '');
   // A revised PDF keeps its object key and gets a fresh CDN cache key for the download.
   const pdfQuery = '?download=1' + (row.phien_ban_pdf ? '&v=' + row.phien_ban_pdf : '');
+  const primaryPreview = row.tep_pdf ? ` data-dropbox-preview="library/${esc(row.tep_pdf)}"` : '';
   const primary = row.slug
     ? `<a class="btn" href="${lookup}" aria-describedby="${titleId}">${esc(row.loai === 'de-luyen' ? T.onlineExam : T.online)}</a>`
-    : `<a class="btn" href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + pdfQuery)}" download aria-describedby="${titleId}">${esc(T.pdf)}</a>`;
+    : `<a class="btn" href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + pdfQuery)}" download aria-describedby="${titleId}" data-preview-download>${esc(T.pdf)}</a>
+       ${previewButton(lang)}`;
+  const solutionsLink = `<a class="btn btn-ghost" href="${solutions}" aria-describedby="${titleId}">${esc(related ? T.practiceSolutions : T.solutions)}</a>`;
+  const solutionsAction = row.tep_loi_giai ? `
+    <span class="library-pdf-actions" data-dropbox-preview="library/${esc(row.tep_loi_giai)}"
+        data-preview-url="${esc(PDF_ORIGIN + '/' + row.tep_loi_giai)}"
+        data-preview-title="${esc((lang === 'vi' ? 'Lời giải · ' : 'Solutions · ') + row.tieu_de)}">
+      ${solutionsLink} ${previewButton(lang, true)}
+    </span>` : solutionsLink;
   const [time, purpose] = studyUse(row, T, period);
 
-  return `<article class="card library-card" data-library-grade="${esc(row.lop)}" data-library-type="${esc(row.loai)}" data-library-period="${esc(period)}" aria-labelledby="${titleId}">
+  return `<article class="card library-card" data-library-grade="${esc(row.lop)}" data-library-type="${esc(row.loai)}" data-library-period="${esc(period)}" aria-labelledby="${titleId}"${primaryPreview}>
     <p class="library-meta"><span>${esc(T.gradeName(row.lop))}</span><span>${esc(T.types[row.loai])}</span></p>
-    <h2 id="${titleId}" lang="vi"><a href="${lookup}">${esc(row.tieu_de)}</a></h2>
+    <h2 id="${titleId}" lang="vi"><a href="${lookup}"${row.tep_pdf ? ' data-preview-hover' : ''}>${esc(row.tieu_de)}</a></h2>
     <dl class="library-study">
       <div><dt>${esc(T.period)}</dt><dd>${esc(time)}</dd></div>
       <div><dt>${esc(T.purpose)}</dt><dd>${esc(purpose)}</dd></div>
     </dl>
     <div class="library-actions">
       ${primary}
-      <a class="btn btn-ghost" href="${solutions}" aria-describedby="${titleId}">${esc(related ? T.practiceSolutions : T.solutions)}</a>
+      ${solutionsAction}
     </div>
   </article>`;
 }
@@ -222,7 +232,7 @@ function renderLibraryResults(lang, rows, count, searchLabel) {
   <p class="library-empty" data-library-empty hidden>${esc(T.empty)}</p>
   <div class="cards library-grid" id="library-results">
     ${rows.map((row, i) => row.url ? webPaperCard(row, lang, i) : libraryCard(row, lang, periods[i])).join('\n')}
-  </div>`;
+  </div>${rows.some((row) => row.tep_pdf) ? renderPreviewPanel(lang) : ''}`;
 }
 
 function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle) {

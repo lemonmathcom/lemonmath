@@ -85,7 +85,7 @@
         });
       const { openPdf } = await readerModule;
       if (active !== entry) return;
-      entry.reader = openPdf(scroller, entry.file, update);
+      entry.reader = openPdf(scroller, entry.file, entry.version, update);
       await entry.reader.ready;
       if (active === entry) status.hidden = true;
     } catch {
@@ -100,8 +100,8 @@
       dismiss();
       active = { ...entry };
       entry.trigger.setAttribute('aria-expanded', 'true');
-      title.textContent = entry.link.textContent;
-      download.href = entry.link.href;
+      title.textContent = entry.title;
+      download.href = entry.url;
     }
     active.mode = mode;
     panel.dataset.mode = mode;
@@ -125,8 +125,14 @@
 
   for (const row of document.querySelectorAll('[data-dropbox-preview]')) {
     const trigger = row.querySelector('.dropbox-preview-trigger');
-    const link = row.querySelector('a');
-    const entry = { trigger, link, file: row.dataset.dropboxPreview };
+    const link = row.querySelector('[data-preview-hover]') || row.querySelector('a');
+    const fileLink = row.querySelector('[data-preview-download]') || link;
+    const url = new URL(row.dataset.previewUrl || fileLink.href, document.baseURI);
+    url.searchParams.delete('download');
+    const entry = {
+      trigger, link, url: url.href, title: row.dataset.previewTitle || link.textContent,
+      file: row.dataset.dropboxPreview, version: url.searchParams.get('v')
+    };
     trigger.hidden = false;
     trigger.addEventListener('click', () => {
       if (active?.trigger === trigger && active.mode === 'button') dismiss(true);
@@ -135,7 +141,7 @@
         reveal(entry, 'button');
       }
     });
-    for (const target of [link, trigger]) {
+    for (const target of new Set([link, fileLink, trigger])) {
       target.addEventListener('pointerenter', (event) => {
         if (event.pointerType !== 'mouse' || active?.mode === 'button' || panel.contains(document.activeElement)) return;
         hovered = trigger;

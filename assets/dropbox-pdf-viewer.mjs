@@ -4,7 +4,7 @@ import { EventBus, PDFLinkService, PDFViewer } from './vendor/pdfjs/web/pdf_view
 const vendor = new URL('./vendor/pdfjs/', import.meta.url);
 pdfjs.GlobalWorkerOptions.workerSrc = new URL('build/pdf.worker.mjs', vendor).href;
 
-export function openPdf(container, filename, update) {
+export function openPdf(container, filename, version, update) {
   const listeners = new AbortController();
   const eventBus = new EventBus();
   const linkService = new PDFLinkService({ eventBus });
@@ -30,7 +30,8 @@ export function openPdf(container, filename, update) {
   });
   resize.observe(container);
 
-  const url = new URL('/api/dropbox-preview/' + encodeURIComponent(filename), import.meta.url);
+  const url = new URL('/api/dropbox-preview/' + filename.split('/').map(encodeURIComponent).join('/'), import.meta.url);
+  if (version) url.searchParams.set('v', version);
   const task = pdfjs.getDocument({
     url: url.href,
     disableAutoFetch: true,

@@ -1,4 +1,5 @@
 .dropbox-archive-files { overflow-wrap: anywhere; }
+.library-pdf-actions { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 6px; }
 
 .dropbox-preview-trigger,
 .dropbox-preview button,

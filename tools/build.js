@@ -29,6 +29,7 @@ const { UI } = require('./ui.js');
 const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetCredit,
   pastPaperCount, pastPapersText, renderPastPapers } = require('./library.js');
+const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-preview.js');
 const { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const practiceBank = require('./practice-bank.js');
@@ -605,7 +606,7 @@ function libraryPage(lang) {
       relDir(d, examTarget(lang, pastPaperTrack)), pastPaperTrack[lang]);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
-    scripts: ['assets/library.js'], styles: ['assets/library.css'],
+    scripts: ['assets/library.js', PDF_PREVIEW_SCRIPT], styles: ['assets/library.css', ...PDF_PREVIEW_STYLES],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: L.nav, url: abs(d) }])]
   }), isoDay(gitDate('data/library.json')));
 }
@@ -647,7 +648,7 @@ function dropboxLibraryPages(lang) {
       ${page.learningDir ? `<a href="/${page.learningDir}/">${esc(page.learningName)}</a>` : ''}</nav>
       <header class="gradehead"><div><h1>${esc(title + pageNumber)}</h1></div></header>${renderDropboxPage(lang, page)}`;
     const previewAssets = hasDropboxPreviews(page)
-      ? { styles: ['assets/vendor/pdfjs/web/pdf_viewer.css', 'assets/dropbox-pdf-preview.css'], scripts: ['assets/dropbox-pdf-preview.js'] }
+      ? { styles: PDF_PREVIEW_STYLES, scripts: [PDF_PREVIEW_SCRIPT] }
       : {};
     put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title + pageNumber), description, body, ...previewAssets }),
       archiveModified);
@@ -730,7 +731,7 @@ function pastPapersPage(lang, g) {
     renderPastPapers(lang) + (interactive.length ? '\n<div class="cards">' + interactive.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div>' : '');
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(title), description: lead, body, level: 'exam', wide: true,
-    scripts: ['assets/library.js'], styles: ['assets/library.css'],
+    scripts: ['assets/library.js', PDF_PREVIEW_SCRIPT], styles: ['assets/library.css', ...PDF_PREVIEW_STYLES],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.examsNav, url: abs(examsDir(lang)) }, { name: title, url: abs(d) }])]
     }), maxDay(['data/library.json', 'data/library-web-papers.json'].map((file) => isoDay(gitDate(file)))));
 }
