@@ -58,7 +58,72 @@
         (a.score ?? 101) - (b.score ?? 101) || b.weight - a.weight || a.topic.localeCompare(b.topic));
   }
 
-  const api = { levelAfter, plan, dateAt };
+  function examDay(date) {
+    if (typeof date !== 'string' || !/^[1-9]\d{3}-\d{2}-\d{2}$/.test(date)) return null;
+    const parsed = new Date(date + 'T00:00:00Z');
+    if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== date) return null;
+    return parsed.getTime() / DAY;
+  }
+
+  const mondayOf = (day) => day - ((day + 3) % 7 + 7) % 7;
+
+  function weekly(rows, { date, target }, max, mocks, drills, limit = 5, now = Date.now()) {
+    const today = dateIndex(now);
+    const end = examDay(date);
+    const latest = mocks.findLast((run) => run.max === max) || null;
+    if (end === null || end <= today) return { today, end, latest, weeks: [], total: 0 };
+    const base = mondayOf(today);
+    const total = Math.ceil((end - base) / 7);
+    const goal = target * 100 / max;
+    const behind = latest ? goal - percent(latest) : 0;
+    const cadence = behind >= 10 ? 2 : 4;
+    const covered = new Map();
+    const weeks = [];
+    const thisWeek = (run) => {
+      const day = dateIndex(run.submittedAt);
+      return day >= base && day <= today && day < end;
+    };
+    const lastMock = mocks.at(-1);
+    for (let week = 0; week < Math.min(total, limit); week++) {
+      const monday = base + week * 7;
+      const start = Math.max(monday, today);
+      const last = Math.min(monday + 6, end - 1);
+      const days = last - start + 1;
+      const final = week === total - 1;
+      const done = week === 0 ? mocks.filter(thisWeek).length + drills.filter(thisWeek).length : 0;
+      let slots = Math.min(Math.max(0, 3 - done), days);
+      const tasks = [];
+      const dueForMock = !lastMock || dateIndex(lastMock.submittedAt) < base;
+      const mock = (week === 0 && !latest && dueForMock) || (weeklyCheckpoint(final, week, cadence) && (week > 0 || dueForMock));
+      if (mock && slots && days >= 3) {
+        tasks.push({ kind: 'mock', final });
+        slots--;
+      }
+      const priority = (row) => {
+        const known = row.score !== undefined;
+        const due = row.due !== null && row.due <= last;
+        const gap = known ? Math.max(0, goal - row.score) : 0;
+        const lastWeek = covered.get(row.topic);
+        const wait = lastWeek === undefined ? 8 : Math.min(8, week - lastWeek);
+        const recentPenalty = lastWeek === week - 1 ? (known && row.score < WEAK ? 20 : 65) : 0;
+        return (due ? 32 : 0) + (known && row.score < WEAK ? 32 : 0) + (known ? gap : 22) +
+          row.weight * 2 + wait * 4 - recentPenalty;
+      };
+      const chosen = [...rows].sort((a, b) => priority(b) - priority(a) || a.topic.localeCompare(b.topic)).slice(0, slots);
+      for (const row of chosen) {
+        covered.set(row.topic, week);
+        tasks.push({ kind: 'topic', topic: row.topic, level: row.level, review: row.due !== null && row.due <= last });
+      }
+      weeks.push({ start, end: last, done, final, tasks });
+    }
+    return { today, end, latest, weeks, total };
+  }
+
+  function weeklyCheckpoint(final, week, cadence) {
+    return final || (week > 0 && week % cadence === cadence - 1);
+  }
+
+  const api = { levelAfter, plan, dateAt, examDay, dateIndex, weekly };
   if (typeof module === 'object' && module.exports) module.exports = api;
   else root.lmMockRoadmap = api;
 })(globalThis);

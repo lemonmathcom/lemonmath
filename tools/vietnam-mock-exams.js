@@ -294,6 +294,7 @@ function mockPage(paper, ctx) {
   return {
     id: paper.id, name, suffix: paper.id + '/de-thi-thu', title, description: summary, online: true,
     topics: {
+      maxScore: specs.reduce((total, spec) => total + (spec.steps?.at(-1) || 0), 0),
       revisions: [revision, alternateRevision],
       questions: classified.map(({ no, type, topic }) => ({ no, type, topic })),
       practice
@@ -331,7 +332,7 @@ function mockPages(ctx) {
     '<option value="">' + esc(L.allExams) + '</option>' +
     entries.map((paper) => '<option value="' + paper.id + '" data-url="' + esc(root + paper.suffix + '/') + '">' +
       esc(paper.name) + '</option>').join('') + '</select></label><div id="lo-trinh" data-mock-roadmap></div>' +
-      '<div id="phan-tich" data-mock-diagnostics></div>' +
+      '<section class="mock-weekly" data-mock-weekly hidden></section><div id="phan-tich" data-mock-diagnostics></div>' +
       '<script type="application/json" data-mock-topics>' + topicData + '</script><div id="luyen-theo-dang" data-mock-topic-progress></div>' +
       '<div data-mock-history-items></div></section>';
   return [{

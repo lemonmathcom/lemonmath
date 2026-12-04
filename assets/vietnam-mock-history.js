@@ -84,13 +84,14 @@
   function open() {
     if (connection) return connection;
     connection = new Promise((resolve, reject) => {
-      const request = indexedDB.open('lemonmath-mock-exams', 2);
+      const request = indexedDB.open('lemonmath-mock-exams', 3);
       request.onupgradeneeded = ({ oldVersion }) => {
         if (oldVersion === 0) {
           request.result.createObjectStore('attempts', { keyPath: 'id' });
           request.result.createObjectStore('papers', { keyPath: 'id' });
         }
-        request.result.createObjectStore('sync', { keyPath: 'id' });
+        if (oldVersion < 2) request.result.createObjectStore('sync', { keyPath: 'id' });
+        request.result.createObjectStore('goals', { keyPath: 'id' });
       };
       request.onerror = () => reject(request.error);
       request.onblocked = () => reject(new Error('Mock exam history is blocked'));
@@ -224,6 +225,65 @@
     return result;
   }
 
+  const goalKey = (owner, exam) => owner + ':' + exam;
+  const listGoals = () => dataRequest('goals', (store) => store.getAll());
+
+  function goalsFor(records, owner) {
+    const goals = new Map();
+    for (const goal of records) {
+      if (goal.owner !== owner && goal.owner !== '') continue;
+      const prior = goals.get(goal.exam);
+      if (!prior || prior.updatedAt < goal.updatedAt ||
+          (prior.updatedAt === goal.updatedAt && goal.owner === owner)) goals.set(goal.exam, goal);
+    }
+    return goals;
+  }
+
+  async function saveGoal(code, owner, exam, date, target) {
+    const db = await open();
+    if (code !== codeNow()) throw new Error('Learning code changed');
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction('goals', 'readwrite');
+      const store = tx.objectStore('goals');
+      const prior = store.getAll();
+      let record;
+      prior.onsuccess = () => {
+        const last = goalsFor(prior.result, owner).get(exam);
+        const updatedAt = Math.max(Date.now(), (last?.updatedAt || 0) + 1);
+        record = { id: goalKey(owner, exam), owner, exam, date, target, updatedAt, pending: true };
+        store.put(record);
+      };
+      tx.oncomplete = () => resolve(record);
+      tx.onabort = () => reject(tx.error);
+    });
+  }
+
+  async function syncGoals(code, owner) {
+    const local = goalsFor(await listGoals(), owner);
+    const edits = [...local.values()].filter((goal) => goal.pending)
+      .map(({ exam, date, target, updatedAt }) => ({ exam, date, target, updatedAt }));
+    const { goals } = await request(code, { action: 'goals', goals: edits });
+    const db = await open();
+    await new Promise((resolve, reject) => {
+      const tx = db.transaction('goals', 'readwrite');
+      const store = tx.objectStore('goals');
+      const current = store.getAll();
+      current.onsuccess = () => {
+        const existing = new Map(current.result.map((entry) => [entry.id, entry]));
+        for (const goal of goals) {
+          const id = goalKey(owner, goal.exam);
+          if (!existing.has(id) || existing.get(id).updatedAt <= goal.updatedAt) store.put({ ...goal, id, owner, pending: false });
+          const guest = goalKey('', goal.exam);
+          if (existing.has(guest) && local.has(goal.exam) &&
+              existing.get(guest).updatedAt <= local.get(goal.exam).updatedAt &&
+              existing.get(guest).updatedAt <= goal.updatedAt) store.delete(guest);
+        }
+      };
+      tx.oncomplete = resolve;
+      tx.onabort = () => reject(tx.error);
+    });
+  }
+
   async function pull(code, owner) {
     let after = (await dataRequest('sync', (store) => store.get(owner)))?.after || 0;
     let page;
@@ -312,6 +372,7 @@
         current.again = false;
         await pull(code, owner);
         await push(code, owner);
+        await syncGoals(code, owner);
       } while (current.again);
       return code === codeNow();
     })().catch(() => false).finally(() => {
@@ -351,6 +412,8 @@
   const diagnostics = hub.querySelector('[data-mock-diagnostics]');
   const topicOverview = hub.querySelector('[data-mock-topic-progress]');
   const roadmap = hub.querySelector('[data-mock-roadmap]');
+  const weekly = hub.querySelector('[data-mock-weekly]');
+  const renderWeekly = weekly && window.lmMockWeekly?.mount(weekly);
   const topicData = JSON.parse(hub.querySelector('[data-mock-topics]')?.textContent || 'null');
   const exams = new Map([...filter.options].filter((option) => option.value).map((option) => [option.value, option]));
   const preset = new URLSearchParams(location.search).get('ky-thi');
@@ -361,6 +424,8 @@
   let hasLoaded = false;
   let loadNumber = 0;
   let displayedCode;
+  let goals = new Map();
+  let goalOwner = '';
   let oldTopics = new Map();
   const scheduleDate = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'numeric', year: 'numeric', timeZone: 'Asia/Ho_Chi_Minh' });
 
@@ -466,10 +531,26 @@
     if (!roadmap || !topicData || !engine) return;
     const title = element('h3', L.roadmap);
     const id = filter.value;
+    if (weekly) weekly.hidden = !id || !renderWeekly;
     if (!id) return roadmap.replaceChildren(title, element('p', L.roadmapPick));
     const { weights, evidence } = roadmapInputs(attempts, topicData.exams[id]);
     const practice = drills.filter((entry) => entry.exam === id);
     const rows = engine.plan(weights, practice, evidence);
+    if (renderWeekly) {
+      const code = displayedCode;
+      const owner = goalOwner;
+      renderWeekly({
+        exam: id, owner, max: topicData.exams[id].maxScore, goal: goals.get(id), rows,
+        mocks: attempts, drills: practice, topics: topicData.topics, examUrl: exams.get(id).dataset.url,
+        topicLink: (topic, label) => topicLink(id, topic, label),
+        save: async (date, target) => {
+          const saved = await saveGoal(code, owner, id, date, target);
+          if (code === displayedCode) goals.set(id, saved);
+          if (code && code === codeNow()) sync(true);
+          return saved;
+        }
+      });
+    }
     const first = rows[0];
     const due = rows.filter((row) => row.reason === 'due').length;
     const label = (row) => L.level[row.level - 1];
@@ -614,6 +695,9 @@
       hasLoaded = false;
       records = [];
       drills = [];
+      goals = new Map();
+      goalOwner = '';
+      if (weekly) weekly.hidden = true;
       diagnostics?.replaceChildren();
       topicOverview?.replaceChildren();
       roadmap?.replaceChildren();
@@ -621,7 +705,8 @@
     if (!hasLoaded) items.replaceChildren(element('p', L.loading));
     try {
       const owner = await ownerOf(code);
-      const values = (await list()).filter((entry) => visible(entry, owner) && exams.has(entry.exam) && validRecord(entry))
+      const [submissions, savedGoals] = await Promise.all([list(), listGoals()]);
+      const values = submissions.filter((entry) => visible(entry, owner) && exams.has(entry.exam) && validRecord(entry))
         .sort(chronological);
       if (current !== loadNumber || code !== codeNow()) return;
       if (topicData) {
@@ -634,6 +719,8 @@
         oldTopics = new Map(loaded);
       }
       const numbers = new Map();
+      goals = goalsFor(savedGoals, owner);
+      goalOwner = owner;
       drills = values.filter((entry) => entry.topic);
       records = values.filter((entry) => !entry.topic)
         .map((entry) => {
