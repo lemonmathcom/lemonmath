@@ -24597,5 +24597,180 @@
         ]
       }
     ]
+  },
+  {
+    "ma": "tntgnt",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-phieu-tu-giac-noi-tiep-va-da-giac-deu",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Tứ giác nội tiếp và đa giác đều",
+    "sourcePath": "Lớp 09/Bài Tập Trắc Nghiệm Toán 9 Tập 2.pdf",
+    "nguon": "Lê Mậu Thông và Lê Mậu Thiện, Bài tập trắc nghiệm Toán 9, tập 2, trang PDF 83–85, hướng dẫn 105–108. Đã đối chiếu bản in và bảng đáp án. Một số bài được chuyển dạng. Sai khác trong bản in được giải thích ở lời giải.",
+    "questions": [
+      {
+        "sourceNumber": "1",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Nhóm nào gồm toàn các loại tứ giác luôn nội tiếp được đường tròn?",
+        "answer": "D",
+        "solution": "Hình chữ nhật và hình vuông có hai góc đối cùng bằng $90^\\circ$. Với hình thang cân, hai góc kề một đáy bằng nhau, còn hai góc trong cùng phía trên một cạnh bên bù nhau. Vì vậy hai góc đối bù nhau.",
+        "options": [
+          "Hình thang bất kỳ và hình chữ nhật",
+          "Hình thang cân và hình bình hành bất kỳ",
+          "Hình thoi bất kỳ và hình vuông",
+          "Hình thang cân, hình chữ nhật và hình vuông"
+        ]
+      },
+      {
+        "sourceNumber": "2",
+        "type": "sa",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tứ giác $MNPQ$ nội tiếp có $\\angle M=75^\\circ$. Tính số đo góc đối diện $\\angle P$ theo độ.",
+        "answer": "105",
+        "solution": "Hai góc đối của tứ giác nội tiếp có tổng $180^\\circ$, nên $\\angle P=180^\\circ-75^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "3",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tam giác nhọn $ABC$, có các đường cao $CD,BE,AF$ đồng quy tại $H$. Chỉ ra sáu tứ giác nội tiếp được tạo từ các điểm trong hình và nêu đường kính của từng đường tròn.\n\n![Tam giác ABC với ba đường cao và đường tròn đường kính BC](/assets/img/dropbox/tn9-tgnt-3.png)",
+        "answer": "$AEHD,BDHF,CEHF,AEFB,BDEC,ADFC$ lần lượt nội tiếp các đường tròn đường kính $AH,BH,CH,AB,BC,AC$.",
+        "solution": "Ở mỗi tứ giác, hai đỉnh còn lại cùng nhìn đường kính đã nêu dưới góc vuông. Chẳng hạn $\\angle AEH=\\angle ADH=90^\\circ$ nên $E,D$ cùng thuộc đường tròn đường kính $AH$. Các trường hợp còn lại lần lượt dùng các cặp đỉnh $D,F$; $E,F$; $E,F$; $D,E$; $D,F$ và các đường cao đã cho.",
+        "options": []
+      },
+      {
+        "sourceNumber": "4",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tam giác nhọn $ABC$ có các chân đường cao từ $C,B,A$ lần lượt là $D,E,F$. Các đường cao đồng quy tại $H$. Chứng minh $H$ là tâm đường tròn nội tiếp tam giác $DEF$.",
+        "answer": "$DH$ và $EH$ là các tia phân giác trong của hai góc của tam giác $DEF$.",
+        "solution": "Các tứ giác $AEHD,BDHF,AEFB$ nội tiếp. Vì vậy $\\angle EDH=\\angle EAH$, $\\angle HDF=\\angle HBF$ và $\\angle EAF=\\angle EBF$. Do $A,H,F$ và $B,H,E$ lần lượt thẳng hàng, suy ra $\\angle EDH=\\angle HDF$. Đổi vai các đỉnh cho thấy $EH$ cũng là phân giác. Trong tam giác nhọn, $H$ nằm trong tam giác chân đường cao nên đây là hai phân giác trong.",
+        "options": []
+      },
+      {
+        "sourceNumber": "5",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho tam giác nhọn $ABC$. Đường tròn đường kính $BC$ cắt $AB$ tại $D$ khác $B$ và cắt $AC$ tại $E$ khác $C$. Xét các phát biểu sau.",
+        "answer": "TTFT",
+        "solution": "Hai tam giác có góc tại $A$ chung. Vì $B,D,E,C$ đồng viên nên $\\angle AED=\\angle ABC$. Do đó $\\triangle AED\\sim\\triangle ABC$, cho $AD/AC=AE/AB$.",
+        "options": [
+          "$\\triangle AED\\sim\\triangle ABC$.",
+          "$AD\\cdot AB=AE\\cdot AC$.",
+          "$AD$ tương ứng với $AB$ trong phép đồng dạng đã nêu.",
+          "$DE/BC=AE/AB$."
+        ]
+      },
+      {
+        "sourceNumber": "6",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$ vuông tại $A$, đường cao $AH$. Gọi $I,K$ lần lượt là ảnh của $H$ qua đối xứng trục $AB,AC$. Chứng minh $I,A,K$ thẳng hàng và nêu các đường tròn ngoại tiếp $AHBI,AHCK$.",
+        "answer": "$I,A,K$ thẳng hàng; hai đường tròn có đường kính lần lượt là $AB$ và $AC$.",
+        "solution": "Hai phép đối xứng qua hai đường vuông góc $AB,AC$ liên tiếp cho phép quay $180^\\circ$ quanh $A$, nên $A$ là trung điểm $IK$. Mặt khác $\\angle AIB=\\angle AHB=90^\\circ$ và $\\angle AKC=\\angle AHC=90^\\circ$. Suy ra hai đường tròn đường kính $AB,AC$ lần lượt chứa các điểm cần xét.",
+        "options": []
+      },
+      {
+        "sourceNumber": "7",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Tam giác $ABC$ vuông tại $A$, đường cao $AH$ và $BC=2R$. Điểm $I,K$ lần lượt là ảnh của $H$ qua đối xứng trục $AB,AC$. Xét các khẳng định sau.",
+        "answer": "TTFF",
+        "solution": "Điểm $A$ là trung điểm $IK$ và $AI=AH=AK$. Vì $AH\\perp BC$, $BC$ tiếp xúc với đường tròn tâm $A$ tại $H$. Phép đối xứng cho $BI=BH$ và $CK=CH$, nên tổng bằng $2R$, còn tích bằng $AH^2\\le R^2$. Dấu bằng ở tích xảy ra nếu và chỉ nếu tam giác vuông cân tại $A$. Bản in bỏ qua trường hợp bằng.",
+        "options": [
+          "Đường tròn đường kính $IK$ đi qua $H$.",
+          "$BC$ là tiếp tuyến của đường tròn đường kính $IK$.",
+          "$BI+CK=R$.",
+          "$BI\\cdot CK=R^2$ với mọi tam giác vuông như đề bài."
+        ]
+      },
+      {
+        "sourceNumber": "8",
+        "type": "tf",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Lục giác đều $ABCDEF$ nội tiếp đường tròn tâm $O$ bán kính $R=12$ cm. Xét các phát biểu sau.\n\n![Lục giác đều ABCDEF nội tiếp đường tròn](/assets/img/dropbox/tn9-tgnt-8.png)",
+        "answer": "FTTF",
+        "solution": "Mỗi cạnh căng một cung $60^\\circ$ và đường chéo $AD$ căng cung $180^\\circ$. Ba cung giữa các đỉnh xen kẽ đều bằng $120^\\circ$. Chia lục giác thành sáu tam giác đều cạnh $R$ được diện tích $3R^2\\sqrt3/2$.",
+        "options": [
+          "Mỗi cung nhỏ giữa hai đỉnh liên tiếp có số đo $30^\\circ$.",
+          "Ba điểm $A,O,D$ thẳng hàng.",
+          "Tam giác $ACE$ đều.",
+          "Diện tích lục giác bằng $3R^2\\sqrt3$."
+        ]
+      },
+      {
+        "sourceNumber": "9",
+        "type": "mc",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hình vuông $ABCD$ nội tiếp đường tròn bán kính $R$. Độ dài một cạnh là bao nhiêu?\n\n![Hình vuông ABCD với hai đường chéo qua tâm O](/assets/img/dropbox/tn9-tgnt-9.png)",
+        "answer": "B",
+        "solution": "Đường chéo của hình vuông là đường kính $2R$. Chia cho $\\sqrt2$ được cạnh $R\\sqrt2$.",
+        "options": [
+          "$R/2$",
+          "$R\\sqrt2$",
+          "$R\\sqrt2/2$",
+          "$R\\sqrt3/4$"
+        ]
+      },
+      {
+        "sourceNumber": "10",
+        "type": "tl",
+        "lesson": "g9/review-circle-geometry",
+        "skill": "Lập luận về đường tròn và tiếp tuyến",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Với mỗi đa giác đều nội tiếp đường tròn bán kính $R$ gồm lục giác đều, hình vuông và tam giác đều, hãy tính độ dài một cạnh và khoảng cách từ tâm đến cạnh đó.",
+        "answer": "Lục giác đều $(R,R\\sqrt3/2)$, hình vuông $(R\\sqrt2,R\\sqrt2/2)$, tam giác đều $(R\\sqrt3,R/2)$.",
+        "solution": "Nối hai đầu một cạnh với tâm. Góc ở tâm lần lượt là $60^\\circ,90^\\circ,120^\\circ$. Đường vuông góc từ tâm cắt cạnh tại trung điểm. Với góc ở tâm $\\theta$, độ dài cạnh bằng $2R\\sin(\\theta/2)$ và khoảng cách bằng $R\\cos(\\theta/2)$.",
+        "options": []
+      }
+    ]
   }
 ]
