@@ -504,6 +504,16 @@ pre { max-width: 100%; overflow-x: auto; padding: 12px 14px; border: 2px solid v
 .prose pre code { padding: 0; background: transparent; font-size: inherit; }
 /* a long formula inside a sentence scrolls sideways on its own instead of pushing the page wider */
 .katex-wide { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: bottom; padding: 2px 0; -webkit-overflow-scrolling: touch; }
+@media screen {
+  /* Keep each inline formula together. Only a formula wider than its container needs to scroll. */
+  :is(.mpb-content, .mpb-choices, .qz-q, .qz-expl, .qz-keys) .katex:not(.katex-display > .katex) {
+    display: inline-flex;
+    max-width: 100%;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+}
 .ws-link { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: .6em 0 1.2em; }
 .ws-link .ws-why { margin-left: 2px; }
 .crumbs a { display: inline-flex; align-items: center; min-height: 32px; }

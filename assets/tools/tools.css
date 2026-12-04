@@ -410,7 +410,7 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .mpb-content .katex-display, .mpb-choices .katex-display { overflow: auto; }
 .mpb-content table, .mpb-choices table { display: block; overflow-x: auto; border-collapse: collapse; }
 .mpb-content :is(th, td), .mpb-choices :is(th, td) { padding: .2em .5em; border: 1px solid var(--line); }
-.mpb-choices { display: grid; gap: 8px; }
+.mpb-choices { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
 .mpb-choice { display: flex; align-items: baseline; gap: 8px; padding: 8px 12px; min-height: 44px; border: 1px solid var(--line); border-radius: 12px; cursor: pointer; }
 .mpb-choice:has(input:checked) { border-color: var(--lvl); background: var(--surface2); }
 .mpb-choice input { margin: 0; accent-color: var(--lvl-ink); }
@@ -430,7 +430,7 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .mpb-review summary { cursor: pointer; font-weight: 800; }
 .mpb-mark { margin-left: 8px; font-size: .9rem; color: var(--muted); }
 .mpb-correct { color: var(--lvl-ink); }
-.mpb-answer { display: grid; gap: 2px; margin: 8px 0; }
+.mpb-answer { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; margin: 8px 0; }
 .mpb-review h4 { margin: 12px 0 4px; }
 
 /* ---------- Whiteboard (Bảng viết) ---------- */
