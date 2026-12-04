@@ -19,7 +19,9 @@ const WORDS = {
     requireJs: 'Bật JavaScript để làm bài, bấm giờ và xem kết quả.',
     rawScore: 'Điểm luyện tập được tính từ các câu trong đề này.',
     history: 'Lịch sử làm đề', filter: 'Kỳ thi', allExams: 'Tất cả kỳ thi',
-    historyNote: 'Kết quả được lưu tự động trên trình duyệt này sau mỗi lần nộp, kể cả khi hết giờ. Chọn một kỳ thi để theo dõi điểm qua các lần làm.'
+    historyNote: 'Kết quả được lưu sau mỗi lần nộp, kể cả khi hết giờ. Chọn một kỳ thi để theo dõi điểm qua các lần làm.',
+    syncNote: 'Dùng cùng một mã học tập trên các thiết bị để đồng bộ bài đã nộp, điểm và lời giải.',
+    linkCode: 'Tạo hoặc nhập mã học tập', sync: 'Đồng bộ ngay'
   },
   en: {
     title: 'Maths mock exams', paper: (exam) => 'Maths mock exam · ' + exam,
@@ -35,7 +37,9 @@ const WORDS = {
     requireJs: 'Enable JavaScript to take the timed exam and view your results.',
     rawScore: 'Your practice score is based on the questions in this paper.',
     history: 'Mock exam history', filter: 'Exam', allExams: 'All exams',
-    historyNote: 'This browser saves your results automatically when you submit or time runs out. Choose an exam to track your scores over time.'
+    historyNote: 'Results are saved when you submit or time runs out. Choose an exam to track your scores over time.',
+    syncNote: 'Use the same learning code on your devices to sync submitted work, scores and solutions.',
+    linkCode: 'Create or enter a learning code', sync: 'Sync now'
   }
 };
 
@@ -202,11 +206,14 @@ function mockPage(paper, ctx) {
 }
 
 function mockPages(ctx) {
-  const { lang, root, labels, link, linkList, crumb } = ctx;
+  const { lang, root, labels, link, linkList, crumb, journeyUrl } = ctx;
   const L = WORDS[lang];
   const entries = papers.map((paper) => mockPage(paper, ctx));
+  const sync = journeyUrl ? '<div class="mock-sync"><p>' + esc(L.syncNote) + '</p><div class="mock-actions">' +
+    link(journeyUrl, L.linkCode) + '<button type="button" class="btn btn-ghost" data-mock-sync hidden>' +
+    esc(L.sync) + '</button></div><p data-mock-sync-status role="status"></p></div>' : '';
   const history = '<section id="lich-su" aria-labelledby="mock-history-title" data-mock-history>' +
-    '<h2 id="mock-history-title">' + esc(L.history) + '</h2><p>' + esc(L.historyNote) + '</p>' +
+    '<h2 id="mock-history-title">' + esc(L.history) + '</h2><p>' + esc(L.historyNote) + '</p>' + sync +
     '<noscript><p>' + esc(L.requireJs) + '</p></noscript>' +
     '<label class="mock-history-filter" hidden>' + esc(L.filter) + ' <select>' +
     '<option value="">' + esc(L.allExams) + '</option>' +

@@ -19,7 +19,7 @@
  *   GET|PATCH|DELETE /v1/assignments/:code        POST /v1/assignments/:code/reset
  *   GET  /v1/hw/:code      POST /v1/hw/:code/start   PUT /v1/hw/:code/save   POST /v1/hw/:code/submit   POST /v1/hw/:code/result
  *   POST /v1/hw/:code/join (a student types their own name, when the class allows it)
- *   POST /v1/journey/new | /sync | /view | /delete (a student's "learning code": progress kept without an account)
+ *   POST /v1/journey/new | /sync | /view | /delete | /mocks (a student's learning code and saved mock exams)
  *   POST /v1/groups/new | /peek | /join | /sync | /cheer | /room | /admin | /leave | /delete (study groups, no accounts)
  *   GET  /v1/info (e-mail and Google availability)   POST /v1/auth/reset-request | /v1/auth/reset (6-digit code by e-mail)   POST /v1/me/recovery (new recovery code)
  * Two kinds of assignment: homework (mode "home", any window, time limit optional) and tests (mode "test": a start time,
@@ -102,6 +102,7 @@ async function route(req, env, ctx) {
     if (b === 'sync') return journeySync(req, env);
     if (b === 'view') return journeyView(req, env);
     if (b === 'delete') return journeyDelete(req, env);
+    if (b === 'mocks' && !c) return journeyMocks(req, env);
   }
   if (a === 'groups' && m === 'POST') {
     if (b === 'new') return groupNew(req, env);
@@ -978,10 +979,13 @@ function mergeDocs(a, b) {
   return out;
 }
 const codeOf = (c) => String(c || '').toUpperCase().replace(/[^0-9A-Z]/g, '');
-async function journeyRow(env, code) {
+async function journeyId(env, code) {
   const c = codeOf(code);
   if (c.length !== 12) fail(400, 'bad_code');
-  const id = await hmac(env, 'jr:' + c);
+  return hmac(env, 'jr:' + c);
+}
+async function journeyRow(env, code) {
+  const id = await journeyId(env, code);
   return { id, row: await env.DB.prepare('SELECT * FROM journeys WHERE id = ?').bind(id).first() };
 }
 async function journeyNew(req, env) {
@@ -1011,6 +1015,93 @@ async function journeyDelete(req, env) {
   const b = await readBody(req), { id, row } = await journeyRow(env, b.code);
   if (!row) fail(404, 'no_journey');
   await env.DB.prepare('DELETE FROM journeys WHERE id = ?').bind(id).run();
+  return json({ ok: true });
+}
+
+/* A paper version is stored once per learning code. Submissions are immutable and
+ * have a sequence for incremental sync, independent of the student's device clock. */
+const MOCK_PAPER = /^(hsa|vact|tsa|spt|h-sca|v-sat|sp2e|bo-cong-an):(vi-VN|en):[0-9a-f]{12}$/;
+const MOCK_UUID = /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/;
+const MOCK_TYPES = new Set(['mc', 'multi', 'tf', 'sa', 'match', 'tl']);
+const MOCK_PAGE = 25;
+const mockInt = (n, min, max) => Number.isSafeInteger(n) && n >= min && n <= max;
+
+function mockAttempt(x, now) {
+  if (!x || typeof x.id !== 'string' || !MOCK_UUID.test(x.id) || typeof x.paper !== 'string' ||
+      MOCK_PAPER.exec(x.paper)?.[1] !== x.exam || typeof x.exam !== 'string' ||
+      !mockInt(x.submittedAt, 1e12, now + DAY) || typeof x.expired !== 'boolean' ||
+      (x.elapsed !== null && !mockInt(x.elapsed, 0, 180 * MIN)) ||
+      !Array.isArray(x.answers) || !Array.isArray(x.marks) ||
+      !mockInt(x.answers.length, 1, 50) || x.marks.length !== x.answers.length) fail(400, 'bad_mock_attempt');
+  let score = 0, max = 0, chars = 0;
+  const marks = x.marks.map((mark, index) => {
+    const answer = x.answers[index];
+    const written = mark === null;
+    if (!Array.isArray(answer) || answer.length > (written ? 1 : 5) ||
+        answer.some((part) => typeof part !== 'string' || part.length > (written ? 8000 : 36))) fail(400, 'bad_mock_attempt');
+    chars += answer.reduce((total, part) => total + part.length, 0);
+    if (written) return null;
+    if (!mark || !mockInt(mark.max, 1, 600) || !mockInt(mark.earned, 0, mark.max) || typeof mark.blank !== 'boolean') fail(400, 'bad_mock_attempt');
+    score += mark.earned;
+    max += mark.max;
+    return { earned: mark.earned, max: mark.max, blank: mark.blank };
+  });
+  if (chars > 25000 || max === 0 || x.max !== max || x.score !== score) fail(400, 'bad_mock_attempt');
+  return { id: x.id, exam: x.exam, paper: x.paper, submittedAt: x.submittedAt, elapsed: x.elapsed,
+    expired: x.expired, answers: x.answers, marks, score, max };
+}
+
+function mockPaper(paper, attempt) {
+  if (!paper || paper.id !== attempt.paper || paper.lang !== (paper.id.includes(':vi-VN:') ? 'vi' : 'en') ||
+      typeof paper.questions !== 'string' || !paper.questions || typeof paper.solutions !== 'string' || !paper.solutions ||
+      !Array.isArray(paper.specs) || paper.specs.length !== attempt.answers.length) fail(400, 'bad_mock_paper');
+  const specs = paper.specs.map((spec, index) => {
+    if (!spec || !mockInt(spec.no, 1, 120) || !MOCK_TYPES.has(spec.type) ||
+        (index > 0 && spec.no !== paper.specs[index - 1].no + 1) ||
+        (spec.type === 'tl') !== (attempt.marks[index] === null)) fail(400, 'bad_mock_paper');
+    return { no: spec.no, type: spec.type };
+  });
+  const value = JSON.stringify({ id: paper.id, lang: paper.lang, specs, questions: paper.questions, solutions: paper.solutions });
+  if (new TextEncoder().encode(value).byteLength > 900000) fail(413, 'too_big');
+  return value;
+}
+
+async function journeyMocks(req, env) {
+  const b = await readBody(req, 1000000), now = Date.now(), id = await journeyId(env, b.code);
+  const journey = await env.DB.prepare('SELECT updated_at FROM journeys WHERE id = ?').bind(id).first();
+  if (!journey) fail(404, 'no_journey');
+  if (journey.updated_at < now - DAY) {
+    await env.DB.prepare('UPDATE journeys SET updated_at = MAX(updated_at, ?) WHERE id = ?').bind(now, id).run();
+  }
+  if (b.action === 'list') {
+    const after = b.after ?? 0;
+    if (!mockInt(after, 0, Number.MAX_SAFE_INTEGER)) fail(400, 'bad_mock_cursor');
+    const { results } = await env.DB.prepare(
+      'SELECT seq, data FROM journey_mock_attempts WHERE journey_id = ? AND seq > ? ORDER BY seq LIMIT ?'
+    ).bind(id, after, MOCK_PAGE + 1).all();
+    const page = results.slice(0, MOCK_PAGE);
+    return json({ attempts: page.map((row) => JSON.parse(row.data)), after: page.at(-1)?.seq ?? after, more: results.length > MOCK_PAGE });
+  }
+  if (b.action === 'paper') {
+    if (typeof b.id !== 'string' || !MOCK_PAPER.test(b.id)) fail(400, 'bad_mock_paper');
+    const row = await env.DB.prepare('SELECT data FROM journey_mock_papers WHERE journey_id = ? AND id = ?').bind(id, b.id).first();
+    if (!row) fail(404, 'no_mock_paper');
+    return json({ paper: JSON.parse(row.data) });
+  }
+  if (b.action !== 'put') fail(400, 'bad_mock_action');
+  const attempt = mockAttempt(b.attempt, now);
+  const knownPaper = await env.DB.prepare('SELECT 1 FROM journey_mock_papers WHERE journey_id = ? AND id = ?').bind(id, attempt.paper).first();
+  const writes = [];
+  if (!knownPaper) {
+    if (!b.paper) fail(409, 'need_mock_paper');
+    writes.push(env.DB.prepare(
+      'INSERT INTO journey_mock_papers (journey_id, id, data) VALUES (?, ?, ?) ON CONFLICT (journey_id, id) DO NOTHING'
+    ).bind(id, attempt.paper, mockPaper(b.paper, attempt)));
+  }
+  writes.push(env.DB.prepare(
+    'INSERT INTO journey_mock_attempts (journey_id, id, paper_id, data) VALUES (?, ?, ?, ?) ON CONFLICT (journey_id, id) DO NOTHING'
+  ).bind(id, attempt.id, attempt.paper, JSON.stringify(attempt)));
+  await env.DB.batch(writes);
   return json({ ok: true });
 }
 

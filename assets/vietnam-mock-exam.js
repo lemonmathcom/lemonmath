@@ -18,7 +18,10 @@
     writtenNote: 'Điểm trên dành cho phần hệ thống chấm. Phần tự luận có tối đa 3 điểm để bạn tự đối chiếu với lời giải.',
     archived: 'Bài đã nộp', back: 'Quay lại trang làm đề', saved: 'Đã lưu vào lịch sử trên trình duyệt này.',
     saving: 'Đang lưu kết quả…', saveFailed: 'Trình duyệt chưa lưu được kết quả.', trySave: 'Thử lưu lại',
-    missing: 'Không tìm thấy bài đã nộp trên trình duyệt này.', unavailable: 'Trình duyệt hiện không mở được bài đã nộp.',
+    missing: 'Không tìm thấy bài đã nộp. Hãy dùng mã học tập đã lưu bài này để đồng bộ.',
+    unavailable: 'Trình duyệt hiện không mở được bài đã nộp.',
+    syncing: 'Đã lưu trên trình duyệt, đang đồng bộ…', synced: 'Đã lưu và đồng bộ bằng mã học tập.',
+    syncLater: 'Đã lưu trên trình duyệt. Mở Lịch sử làm đề để thử đồng bộ lại.',
     loading: 'Đang mở bài đã nộp…', date: 'Ngày nộp', elapsed: 'Thời gian làm bài', history: 'Xem lịch sử làm đề'
   } : {
     result: 'Exam results', submitted: 'Your exam was submitted.', expired: 'Time is up. Your exam was submitted automatically.',
@@ -33,7 +36,10 @@
     writtenNote: 'This score covers the automatically marked questions. Use the worked solutions to check the written section, worth up to 3 marks.',
     archived: 'Submitted work', back: 'Back to the mock exam', saved: 'Saved to the history in this browser.',
     saving: 'Saving your result…', saveFailed: 'This browser could not save your result.', trySave: 'Try saving again',
-    missing: 'This submitted attempt is not in this browser.', unavailable: 'This browser could not open the submitted attempt.',
+    missing: 'This attempt was not found. Sync with the learning code that saved it.',
+    unavailable: 'This browser could not open the submitted attempt.',
+    syncing: 'Saved in this browser. Syncing…', synced: 'Saved and synced with your learning code.',
+    syncLater: 'Saved in this browser. Open exam history to try syncing again.',
     loading: 'Opening submitted work…', date: 'Submitted', elapsed: 'Time taken', history: 'View exam history'
   };
   const query = (name) => exam.querySelector(`[data-mock-${name}]`);
@@ -201,7 +207,11 @@
     try {
       if (!paper) throw new Error('Exam snapshot is unavailable');
       await window.lmMockHistory.put(record, paper);
-      status.replaceChildren(L.saved);
+      if (window.lmMockHistory.linked()) {
+        status.replaceChildren(L.syncing);
+        const synced = await window.lmMockHistory.sync(true);
+        status.replaceChildren(synced ? L.synced : L.syncLater);
+      } else status.replaceChildren(L.saved);
     } catch (_) {
       const retry = element('button', L.trySave);
       retry.type = 'button';
@@ -334,13 +344,22 @@
     });
   }
 
-  function snapshotMarkup(html) {
-    return window.DOMPurify.sanitize(html, {
+  function snapshotMarkup(html, fromCloud) {
+    const markup = window.DOMPurify.sanitize(html, {
       RETURN_DOM_FRAGMENT: true,
       USE_PROFILES: { html: true, mathMl: true, svg: true },
-      FORBID_TAGS: ['button', 'form', 'iframe', 'style', 'template'],
-      FORBID_ATTR: ['is', 'form', 'action', 'formaction', 'formmethod']
+      FORBID_TAGS: ['button', 'form', 'iframe', 'style', 'template', 'audio', 'video', 'source'],
+      FORBID_ATTR: ['is', 'form', 'action', 'formaction', 'formmethod', 'ping', 'srcset', ...(fromCloud ? ['style'] : [])]
     });
+    if (fromCloud) {
+      for (const image of markup.querySelectorAll('img[src]')) {
+        try {
+          const source = new URL(image.getAttribute('src'), location.href);
+          if (source.origin !== location.origin || !source.pathname.startsWith('/assets/')) image.removeAttribute('src');
+        } catch (_) { image.removeAttribute('src'); }
+      }
+    }
+    return markup;
   }
 
   async function showArchive(id) {
@@ -350,7 +369,10 @@
     target.append(element('p', L.loading), back);
     target.hidden = false;
     try {
-      const saved = await window.lmMockHistory.read(id);
+      let saved = await window.lmMockHistory.read(id);
+      if (!saved && window.lmMockHistory.linked() && await window.lmMockHistory.sync()) {
+        saved = await window.lmMockHistory.read(id);
+      }
       if (!saved || saved.record.exam !== exam.dataset.mockExam) {
         target.replaceChildren(element('p', L.missing), back);
         return;
@@ -359,10 +381,10 @@
       const questionsNode = element('div', '');
       questionsNode.dataset.mockForm = '';
       questionsNode.lang = paper.lang;
-      questionsNode.append(snapshotMarkup(paper.questions));
+      questionsNode.append(snapshotMarkup(paper.questions, record.local === false));
       const solutionsNode = element('div', '');
       solutionsNode.lang = paper.lang;
-      solutionsNode.append(snapshotMarkup(paper.solutions));
+      solutionsNode.append(snapshotMarkup(paper.solutions, record.local === false));
       const paperQuestions = bindQuestions(questionsNode, paper.specs);
       fillAnswers(record.answers, paperQuestions);
       renderMarks(paperQuestions, record.marks);
@@ -391,6 +413,7 @@
   window.addEventListener('hashchange', () => openSolution(location.hash));
   document.addEventListener('visibilitychange', tick);
   window.addEventListener('pageshow', tick);
+  window.addEventListener('online', () => window.lmMockHistory?.sync());
   startButton.addEventListener('click', start);
 
   if (archiveId) {

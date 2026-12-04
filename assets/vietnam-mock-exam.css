@@ -150,6 +150,24 @@
   font-weight: 700;
 }
 
+.mock-sync {
+  padding: .8rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.mock-sync [role="status"]:not(:empty) {
+  margin: .45rem 0 0;
+  color: var(--muted);
+  font-size: .9em;
+}
+
+.mock-sync [role="status"]:empty {
+  margin: 0;
+}
+
 .mock-history-filter select {
   max-width: 100%;
   padding: .4em .65em;

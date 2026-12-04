@@ -37,7 +37,9 @@
     consent: 'Mình đã hỏi và bố mẹ (người giám hộ) đồng ý lưu tiến độ học bằng mã này. <a href="/vi/bao-mat/" target="_blank" rel="noopener">Lemonmath lưu những gì?</a>', needConsent: 'Bạn đánh dấu ô bố mẹ đồng ý trước nhé.',
     make: 'Tạo mã học tập', code: 'Mã học tập', codePh: 'XXXX-XXXX-XXXX', use: 'Dùng mã này trên máy này', useNote: 'Tiến độ trên máy này và tiến độ đã lưu bằng mã sẽ được gộp lại, không mất gì.',
     view: 'Xem tiến độ', remember: 'Nhớ mã trên máy này để lần sau mở là thấy ngay',
-    privacy: 'Máy chủ chỉ lưu: bài đã học, điểm, ngày làm và tên gọi. Ai có mã đều xem được, nên chỉ đưa mã cho bố mẹ. Không dùng trong 12 tháng thì tự xoá.',
+    privacy: 'Mã lưu tiến độ, tên gọi, điểm và câu trả lời đã nộp trong đề thi thử. Ai có mã đều có thể dùng mã trên máy khác. Không dùng trong 12 tháng thì dữ liệu tự xoá.',
+    mocks: 'Lịch sử làm đề thi thử', mocksSyncing: 'Đang đồng bộ các bài thi thử…',
+    mocksSynced: 'Đã đồng bộ lịch sử làm đề thi thử.', mocksPending: 'Chưa đồng bộ được các bài thi thử. Bạn có thể thử lại trong Lịch sử làm đề.',
     yourCode: 'Mã học tập của bạn', keepCode: 'Ghi mã vào vở hoặc chụp màn hình. Nhập mã này trên máy khác để học tiếp; đưa cho bố mẹ để bố mẹ cùng xem.',
     linked: 'Hành trình đang được lưu bằng mã', synced: function (t) { return 'Đồng bộ lần cuối: ' + t; }, never: 'chưa đồng bộ',
     syncNow: 'Đồng bộ ngay', copy: 'Chép mã', copied: 'Đã chép ✓', more: 'Ngừng hoặc xoá',
@@ -67,7 +69,9 @@
     consent: 'I have asked, and my parent or guardian agrees to saving my progress with this code. <a href="/privacy/" target="_blank" rel="noopener">What does Lemonmath keep?</a>', needConsent: 'Please tick the box to say your parent agrees.',
     make: 'Make my learning code', code: 'Learning code', codePh: 'XXXX-XXXX-XXXX', use: 'Use this code on this device', useNote: 'Progress on this device and progress saved with the code are merged; nothing is lost.',
     view: 'See progress', remember: 'Remember the code on this device so it opens straight away next time',
-    privacy: 'The server keeps only the lessons done, the scores, the dates and the nickname. Anyone with the code can see it, so give it only to your parents. Deleted after 12 months without use.',
+    privacy: 'The code saves your progress, nickname, scores and submitted mock exam answers. Anyone with the code can use it on another device. Data is deleted after 12 months without use.',
+    mocks: 'Mock exam history', mocksSyncing: 'Syncing submitted mock exams…',
+    mocksSynced: 'Mock exam history is synced.', mocksPending: 'Your mock exams could not sync. You can try again in Mock exam history.',
     yourCode: 'Your learning code', keepCode: 'Write it in your book or take a screenshot. Type it on another device to carry on; give it to your parents so they can follow along.',
     linked: 'Your journey is saved with the code', synced: function (t) { return 'Last synced: ' + t; }, never: 'not yet',
     syncNow: 'Sync now', copy: 'Copy the code', copied: 'Copied ✓', more: 'Stop or delete',
@@ -282,6 +286,7 @@
 
   /* ------------------------------------------------------------ learning code */
   var way = 'make', fresh = '';
+  var mockHistory = '<p><a href="' + esc(app.getAttribute('data-mocks')) + '">' + esc(T.mocks) + '</a></p>';
   function saveHtml() {
     var code = ls('lm-code');
     if (code) {
@@ -289,7 +294,7 @@
       return '<h2>' + T.save + '</h2>' + (fresh ? '<div class="jr-fresh"><p>' + T.yourCode + '</p><p class="jr-code">' + esc(fresh) + '</p><p>' + T.keepCode + '</p></div>' : '') +
         '<p>' + T.linked + ' <b class="jr-codei">' + esc(code) + '</b></p><p class="tool-mini" id="jr-syncat">' + esc(T.synced(at ? fWhen(at) : T.never)) + '</p>' +
         '<p class="tool-actions"><button type="button" class="btn" id="jr-sync">' + T.syncNow + '</button><button type="button" class="btn btn-outline" id="jr-copy">' + T.copy + '</button></p>' +
-        '<p class="tool-msg" id="jr-msg" aria-live="polite"></p>' +
+        '<p class="tool-msg" id="jr-msg" aria-live="polite"></p>' + mockHistory + '<p class="tool-mini" id="jr-mock-sync" role="status"></p>' +
         '<details class="cr-dz"><summary>' + T.more + '</summary><p><button type="button" class="btn btn-outline" id="jr-unlink">' + T.unlink + '</button></p><p class="tool-mini">' + T.unlinkNote + '</p>' +
         '<p><button type="button" class="btn btn-outline cr-danger" id="jr-del">' + T.del + '</button></p><p class="tool-mini">' + T.delNote + '</p></details>';
     }
@@ -300,7 +305,7 @@
       (way === 'have' ? '<p class="tool-mini">' + T.useNote + '</p><p class="tool-actions"><button type="button" class="btn" id="jr-use">' + T.use + '</button></p>'
         : '<label class="tool-check jr-consent"><input type="checkbox" id="jr-rem" checked> <span>' + T.remember + '</span></label><p class="tool-actions"><button type="button" class="btn" id="jr-view">' + T.view + '</button></p>');
     return '<h2>' + T.save + '</h2><p>' + T.saveLead + '</p><p class="cr-ways">' + ['make', 'have', 'parent'].map(function (w) { return '<button type="button" class="cr-way' + (w === way ? ' on' : '') + '" data-w="' + w + '" aria-pressed="' + (w === way) + '">' + T.ways[w] + '</button>'; }).join('') + '</p>' +
-      '<div class="jr-form">' + f + '<p class="tool-msg" id="jr-msg" aria-live="polite"></p></div><p class="tool-mini">' + T.privacy + '</p>';
+      '<div class="jr-form">' + f + '<p class="tool-msg" id="jr-msg" aria-live="polite"></p></div><p class="tool-mini">' + T.privacy + '</p>' + mockHistory;
   }
   function post(path, body) {
     return fetch(API + path, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(body) })
@@ -310,6 +315,14 @@
   function msg(t) { var m = $('#jr-msg'); if (m) m.textContent = t; }
   function busy(b, on) { if (b) { b.disabled = on; b.classList.toggle('busy', on); } }
   function codeIn() { var c = ($('#jr-code').value || '').toUpperCase().replace(/[^0-9A-Z]/g, ''); return c.length === 12 ? c.match(/.{4}/g).join('-') : ''; }
+  function syncMocks() {
+    var history = window.lmMockHistory, status = $('#jr-mock-sync');
+    if (!history || !status || !history.linked()) return;
+    status.textContent = T.mocksSyncing;
+    history.sync().then(function (ok) {
+      status.textContent = ok ? T.mocksSynced : T.mocksPending;
+    });
+  }
 
   function bind() {
     var on = function (id, f) { var e = $('#' + id); if (e) e.addEventListener('click', f); };
@@ -328,6 +341,7 @@
         busy(b, false);
         if (r.status !== 200) { msg(err(r)); return; }
         J.apply(r.data); ls('lm-code', r.code); ls('lm-synced', String(r.at)); fresh = r.code; render();
+        syncMocks();
         var s = $('#jr-save'); if (s) s.scrollIntoView({ block: 'start' });
       });
     });
@@ -338,6 +352,7 @@
         busy(b, false);
         if (r.status !== 200) { msg(err(r)); return; }
         J.apply(r.data); ls('lm-code', c); ls('lm-synced', String(r.at)); render();
+        syncMocks();
       });
     });
     on('jr-view', function () {
@@ -355,7 +370,7 @@
       J.sync(true).then(function (r) {
         busy(b, false);
         if (!r) { msg(ls('lm-code') ? T.errs.net : T.errs.no_journey); if (!ls('lm-code')) render(); return; }
-        fresh = ''; render();
+        fresh = ''; render(); syncMocks();
       });
     });
     on('jr-copy', function () {
@@ -385,7 +400,8 @@
     var vc = API && ls('lm-view-code');
     if (vc) return post('/v1/journey/view', { code: vc }).then(function (r) { if (r.status === 200) viewing = { doc: r.data, at: r.at }; else if (r.status === 404) ls('lm-view-code', null); render(); });
     render();
+    if (location.hash === '#jr-save' && $('#jr-save')) $('#jr-save').scrollIntoView({ block: 'start' });
     // a linked device: fetch what was done elsewhere, then draw again
-    if (ls('lm-code')) J.sync(true).then(function (r) { if (r && !viewing) render(); });
+    if (ls('lm-code')) J.sync(true).then(function (r) { if (r && !viewing) { render(); syncMocks(); } });
   }).catch(function () { app.innerHTML = '<p class="tool-msg">' + T.errs.net + '</p>'; });
 })();

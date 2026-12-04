@@ -658,7 +658,8 @@ function writeExamBank(lang) {
   const historyScript = 'assets/vietnam-mock-history.js';
   const mockFiles = ['data/exam-mock-vietnam.json', 'tools/vietnam-mock-exams.js', mockScript, mockStyle, historyScript];
   const mockLastmod = maxDay([bankLastmod, ...mockFiles.map((file) => isoDay(gitDate(file)))]);
-  for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/')) {
+  const journeyUrl = API_URL ? '/' + journeyDir(lang) + '/#jr-save' : '';
+  for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/', journeyUrl)) {
     const d = px.join(dir, page.suffix), alt = px.join(alternate, page.suffix);
     put(lang, d, alt, shell({
       lang, dir: d, altDir: alt, title: seoTitle(page.title), description: page.description,
@@ -1089,8 +1090,10 @@ function journeyPage(lang) {
   fs.mkdirSync(path.join(OUT, d), { recursive: true });
   fs.writeFileSync(path.join(OUT, d, 'lessons.json'), JSON.stringify(data));
   const body = '<article class="lesson about journey"><h1>' + esc(T.jrTitle) + '</h1>\n<p class="lead">' + esc(T.jrLead) + '</p>\n<p class="jr-more">🏟️ <a href="' + relDir(d, arenaDir(lang)) + '">' + esc(T.arTitle) + '</a>' + (API_URL ? ' · 👥 <a href="' + relDir(d, groupsDir(lang)) + '">' + esc(T.grTitle) + '</a>' : '') + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
-    '<div id="jr-app" data-api="' + esc(API_URL) + '" data-home="' + relDir(d, homeDir(lang)) + '" data-parents="' + relDir(d, parentsDir(lang)) + '" hidden></div></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.jrTitle + ' | ' + site.name, description: T.jrDesc, body, noindex: true, scripts: ['assets/journey.js'] }), null, true);
+    '<div id="jr-app" data-api="' + esc(API_URL) + '" data-home="' + relDir(d, homeDir(lang)) + '" data-parents="' + relDir(d, parentsDir(lang)) +
+    '" data-mocks="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '#lich-su" hidden></div></article>';
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.jrTitle + ' | ' + site.name, description: T.jrDesc, body, noindex: true,
+    scripts: API_URL ? ['assets/vietnam-mock-history.js', 'assets/journey.js'] : ['assets/journey.js'] }), null, true);
 }
 
 /* Lemon Arena: quick maths games, today's challenge, rooms with friends (assets/arena.js). Rooms use the live-class

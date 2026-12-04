@@ -3,38 +3,48 @@
 
   const vi = document.documentElement.lang === 'vi';
   const L = vi ? {
-    empty: 'Kỳ thi này chưa có bài đã nộp trên trình duyệt này.',
-    emptyAll: 'Chưa có bài đã nộp trên trình duyệt này.',
+    empty: 'Kỳ thi này chưa có bài đã nộp.',
+    emptyAll: 'Chưa có bài đã nộp.',
     unavailable: 'Trình duyệt hiện không mở được lịch sử làm đề.',
     loading: 'Đang tải lịch sử…', attempts: (n) => n + ' lần nộp',
     latest: 'Điểm gần nhất', best: 'Điểm cao nhất theo tỷ lệ', score: 'Điểm chấm tự động',
     trend: 'Điểm qua các lần làm', charts: 'Biểu đồ hiển thị tỷ lệ điểm của tối đa 12 lần gần nhất. Bảng bên dưới có điểm của tất cả các lần.',
     columns: ['Lần', 'Kỳ thi', 'Thời điểm nộp', 'Điểm tự động', 'Bài đã nộp'],
-    review: 'Xem bài', reviewLabel: (name, number) => 'Xem bài đã nộp lần ' + number + ' · ' + name
+    review: 'Xem bài', reviewLabel: (name, number) => 'Xem bài đã nộp lần ' + number + ' · ' + name,
+    local: 'Đang lưu trên trình duyệt này.', synced: 'Đã đồng bộ bằng mã học tập.',
+    syncing: 'Đang đồng bộ lịch sử…', failed: 'Chưa kết nối được để đồng bộ. Bạn vẫn có thể xem các bài đã lưu trên máy này.'
   } : {
-    empty: 'There are no submitted attempts for this exam in this browser.',
-    emptyAll: 'There are no submitted attempts in this browser.',
+    empty: 'There are no submitted attempts for this exam.',
+    emptyAll: 'There are no submitted attempts yet.',
     unavailable: 'This browser could not open your mock exam history.',
     loading: 'Loading history…', attempts: (n) => n + (n === 1 ? ' submission' : ' submissions'),
     latest: 'Latest score', best: 'Highest percentage', score: 'Automatically marked score',
     trend: 'Scores over time', charts: 'The chart shows the percentage score for up to 12 recent attempts. The table lists every attempt.',
     columns: ['Attempt', 'Exam', 'Submitted', 'Auto-marked score', 'Submitted work'],
-    review: 'View work', reviewLabel: (name, number) => 'View submitted attempt ' + number + ' · ' + name
+    review: 'View work', reviewLabel: (name, number) => 'View submitted attempt ' + number + ' · ' + name,
+    local: 'Saved in this browser.', synced: 'Synced with your learning code.',
+    syncing: 'Syncing mock exam history…', failed: 'Sync could not connect. Work saved on this device is still available.'
   };
   const locale = vi ? 'vi-VN' : 'en';
   const date = new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short' });
   const number = new Intl.NumberFormat(locale, { maximumFractionDigits: 2 });
   const scoreText = ({ score, max }) => number.format(score / 100) + '/' + number.format(max / 100);
   const idPattern = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/;
+  const api = document.querySelector('meta[name="lm-api"]')?.content;
   let connection;
+  let running;
+  let ownerCache;
 
   function open() {
     if (connection) return connection;
     connection = new Promise((resolve, reject) => {
-      const request = indexedDB.open('lemonmath-mock-exams', 1);
-      request.onupgradeneeded = () => {
-        request.result.createObjectStore('attempts', { keyPath: 'id' });
-        request.result.createObjectStore('papers', { keyPath: 'id' });
+      const request = indexedDB.open('lemonmath-mock-exams', 2);
+      request.onupgradeneeded = ({ oldVersion }) => {
+        if (oldVersion === 0) {
+          request.result.createObjectStore('attempts', { keyPath: 'id' });
+          request.result.createObjectStore('papers', { keyPath: 'id' });
+        }
+        request.result.createObjectStore('sync', { keyPath: 'id' });
       };
       request.onerror = () => reject(request.error);
       request.onblocked = () => reject(new Error('Mock exam history is blocked'));
@@ -53,27 +63,66 @@
     return connection;
   }
 
-  async function put(record, paper) {
+  function codeNow() {
+    if (!api) return '';
+    try {
+      const code = (localStorage.getItem('lm-code') || '').toUpperCase().replace(/[^0-9A-Z]/g, '');
+      return code.length === 12 ? code : '';
+    } catch (_) {
+      return '';
+    }
+  }
+
+  async function ownerOf(code) {
+    if (!code) return '';
+    if (ownerCache?.code !== code) {
+      const key = crypto.subtle.digest('SHA-256', new TextEncoder().encode('lm-mock:' + code))
+        .then((bytes) => Array.from(new Uint8Array(bytes), (byte) => byte.toString(16).padStart(2, '0')).join(''));
+      ownerCache = { code, key };
+    }
+    return ownerCache.key;
+  }
+
+  function visible(record, owner) {
+    return owner ? (!record.owner || record.owner === owner) : record.local !== false;
+  }
+
+  const paperKey = (id, owner) => owner ? owner + ':' + id : id;
+
+  async function storeAttempt(record, paper, fromCloud = false) {
     const db = await open();
     return new Promise((resolve, reject) => {
       const tx = db.transaction(['attempts', 'papers'], 'readwrite');
       tx.oncomplete = resolve;
       tx.onabort = () => reject(tx.error);
-      const papers = tx.objectStore('papers');
-      const existing = papers.getKey(paper.id);
-      existing.onsuccess = () => {
-        if (existing.result === undefined) papers.add(paper);
-      };
+      if (paper) {
+        const papers = tx.objectStore('papers');
+        const key = paperKey(paper.id, fromCloud ? record.owner : '');
+        const existing = papers.getKey(key);
+        existing.onsuccess = () => {
+          if (existing.result === undefined) papers.add({ ...paper, id: key });
+        };
+      }
       const attempts = tx.objectStore('attempts');
-      const prior = attempts.getKey(record.id);
+      const prior = attempts.get(record.id);
       prior.onsuccess = () => {
-        if (prior.result === undefined) attempts.add(record);
+        const entry = prior.result;
+        if (!entry) attempts.add(record);
+        else if (fromCloud && (!entry.owner || entry.owner === record.owner) && !entry.synced) {
+          attempts.put({ ...entry, owner: record.owner, synced: true });
+        }
       };
     });
   }
 
+  async function put(record, paper) {
+    const owner = await ownerOf(codeNow()).catch(() => '');
+    return storeAttempt(owner ? { ...record, owner } : record, paper);
+  }
+
   async function read(id) {
     if (!idPattern.test(id)) return null;
+    const owner = await ownerOf(codeNow());
     const db = await open();
     return new Promise((resolve, reject) => {
       const tx = db.transaction(['attempts', 'papers']);
@@ -81,28 +130,139 @@
       const request = tx.objectStore('attempts').get(id);
       request.onsuccess = () => {
         const record = request.result;
-        if (!record) return resolve(null);
-        const linked = tx.objectStore('papers').get(record.paper);
+        if (!record || !visible(record, owner)) return resolve(null);
+        const linked = tx.objectStore('papers').get(paperKey(record.paper, record.local === false ? owner : ''));
         linked.onsuccess = () => resolve(linked.result ? { record, paper: linked.result } : null);
       };
     });
   }
 
-  async function list() {
+  async function dataRequest(store, select) {
     const db = await open();
     return new Promise((resolve, reject) => {
-      const request = db.transaction('attempts').objectStore('attempts').getAll();
+      const request = select(db.transaction(store).objectStore(store));
       request.onerror = () => reject(request.error);
       request.onsuccess = () => resolve(request.result);
     });
   }
 
-  window.lmMockHistory = { put, read };
+  const list = () => dataRequest('attempts', (store) => store.getAll());
+  async function localPaper(id, owner) {
+    const paper = await dataRequest('papers', (store) => store.get(paperKey(id, owner)));
+    return paper && { ...paper, id };
+  }
+
+  async function saveCursor(owner, after) {
+    const db = await open();
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction('sync', 'readwrite');
+      tx.oncomplete = resolve;
+      tx.onabort = () => reject(tx.error);
+      const store = tx.objectStore('sync');
+      const get = store.get(owner);
+      get.onsuccess = () => {
+        if ((get.result?.after || 0) < after) store.put({ id: owner, after });
+      };
+    });
+  }
+
+  async function request(code, body) {
+    if (code !== codeNow()) throw new Error('Learning code changed');
+    const response = await fetch(api + '/v1/journey/mocks', {
+      method: 'POST', headers: { 'Content-Type': 'text/plain' },
+      body: JSON.stringify({ ...body, code }), signal: AbortSignal.timeout(20000)
+    });
+    if (code !== codeNow()) throw new Error('Learning code changed');
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error);
+    return result;
+  }
+
+  async function pull(code, owner) {
+    let after = (await dataRequest('sync', (store) => store.get(owner)))?.after || 0;
+    let page;
+    do {
+      page = await request(code, { action: 'list', after });
+      for (const attempt of page.attempts) {
+        const paper = await localPaper(attempt.paper, owner) || (await request(code, { action: 'paper', id: attempt.paper })).paper;
+        await storeAttempt({ ...attempt, owner, synced: true, local: false }, paper, true);
+      }
+      after = page.after;
+      await saveCursor(owner, after);
+    } while (page.more);
+  }
+
+  function compactMath(html) {
+    const template = document.createElement('template');
+    template.innerHTML = html;
+    for (const tex of template.content.querySelectorAll('.katex annotation[encoding="application/x-tex"]')) {
+      const display = tex.closest('.katex-display');
+      const formula = document.createElement('span');
+      formula.className = display ? 'lm-m lm-d' : 'lm-m';
+      formula.textContent = tex.textContent;
+      (display || tex.closest('.katex')).replaceWith(formula);
+    }
+    return template.innerHTML;
+  }
+
+  async function uploadPaper(id) {
+    const paper = await localPaper(id);
+    return paper && { ...paper, questions: compactMath(paper.questions), solutions: compactMath(paper.solutions) };
+  }
+
+  async function push(code, owner) {
+    const records = await list();
+    const remotePapers = new Set(records.filter((record) => record.owner === owner && record.synced).map((record) => record.paper));
+    for (const record of records) {
+      if (!visible(record, owner) || record.synced) continue;
+      const attempt = {
+        id: record.id, exam: record.exam, paper: record.paper, submittedAt: record.submittedAt, elapsed: record.elapsed,
+        expired: record.expired, answers: record.answers, marks: record.marks, score: record.score, max: record.max
+      };
+      let paper = remotePapers.has(attempt.paper) ? undefined : await uploadPaper(attempt.paper);
+      try {
+        await request(code, { action: 'put', attempt, paper });
+      } catch (error) {
+        if (error.message !== 'need_mock_paper' || paper) throw error;
+        paper = await uploadPaper(attempt.paper);
+        await request(code, { action: 'put', attempt, paper });
+      }
+      remotePapers.add(attempt.paper);
+      await storeAttempt({ ...attempt, owner, synced: true }, null, true);
+    }
+  }
+
+  function sync(queue = false) {
+    const code = codeNow();
+    if (!code) return Promise.resolve(false);
+    if (running?.code === code) {
+      if (queue) running.again = true;
+      return running.promise;
+    }
+    const current = { code, again: false };
+    current.promise = (async () => {
+      const owner = await ownerOf(code);
+      do {
+        current.again = false;
+        await pull(code, owner);
+        await push(code, owner);
+      } while (current.again);
+      return code === codeNow();
+    })().catch(() => false).finally(() => {
+      if (running === current) running = undefined;
+    });
+    running = current;
+    return current.promise;
+  }
+
+  window.lmMockHistory = { put, read, sync, linked: () => Boolean(codeNow()) };
 
   const hub = document.querySelector('[data-mock-history]');
   if (!hub) return;
   const filter = hub.querySelector('select');
   const items = hub.querySelector('[data-mock-history-items]');
+  const syncButton = hub.querySelector('[data-mock-sync]');
+  const syncStatus = hub.querySelector('[data-mock-sync-status]');
   const exams = new Map([...filter.options].filter((option) => option.value).map((option) => [option.value, option]));
   const preset = new URLSearchParams(location.search).get('ky-thi');
   if (exams.has(preset)) filter.value = preset;
@@ -181,12 +341,14 @@
     items.replaceChildren(...(filter.value ? [drawTrend(attempts), table] : [table]));
   }
 
-  async function load() {
+  async function load(refresh = true) {
     const current = ++loadNumber;
     if (!hasLoaded) items.replaceChildren(element('p', L.loading));
     try {
-      const values = await list();
-      if (current !== loadNumber) return;
+      const code = codeNow();
+      const owner = await ownerOf(code);
+      const values = (await list()).filter((entry) => visible(entry, owner));
+      if (current !== loadNumber || code !== codeNow()) return;
       const numbers = new Map();
       records = values.filter((entry) => exams.has(entry.exam) && idPattern.test(entry.id) &&
         Number.isSafeInteger(entry.submittedAt) && entry.submittedAt > 0 && entry.submittedAt < 8640000000000000 &&
@@ -199,6 +361,18 @@
         });
       hasLoaded = true;
       draw();
+      if (!syncStatus) return;
+      syncButton.hidden = !code;
+      if (!code) syncStatus.textContent = L.local;
+      else if (refresh) {
+        syncButton.disabled = true;
+        syncStatus.textContent = L.syncing;
+        const success = await sync();
+        if (current !== loadNumber || code !== codeNow()) return;
+        syncButton.disabled = false;
+        syncStatus.textContent = success ? L.synced : L.failed;
+        await load(false);
+      }
     } catch (_) {
       if (current === loadNumber) {
         hasLoaded = false;
@@ -216,5 +390,8 @@
   });
   window.addEventListener('pageshow', (event) => { if (event.persisted) load(); });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+  window.addEventListener('online', () => load());
+  window.addEventListener('storage', (event) => { if (event.key === 'lm-code' || event.key === null) load(); });
+  syncButton?.addEventListener('click', () => load());
   load();
 })();

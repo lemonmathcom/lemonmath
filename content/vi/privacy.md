@@ -3,7 +3,7 @@ title: Chính sách bảo mật
 description: Lemonmath thu những dữ liệu nào, để làm gì, lưu bao lâu, ai được tiếp cận, và bạn xem, sửa, xoá dữ liệu của mình như thế nào. Viết rõ ràng cho học sinh, phụ huynh và thầy cô.
 ---
 
-*Bản cập nhật ngày 03/12/2026.* (Bản trước có hiệu lực từ 01/12/2026. Phần đăng nhập bằng Google áp dụng khi tùy chọn này được bật.)
+*Bản cập nhật ngày 04/12/2026.* (Bản trước có hiệu lực từ 03/12/2026. Phần đăng nhập bằng Google áp dụng khi tùy chọn này được bật.)
 
 Nói ngắn gọn: bạn học trên Lemonmath mà **không cần đăng kí gì cả**. Khi chỉ đọc bài, làm bài test và đánh dấu bài đã học, mọi thứ nằm trên chính máy của bạn, Lemonmath không nhận được. Chỉ khi bạn dùng mã học tập, nhóm học tập, phòng đấu, tài khoản giáo viên hay lớp học, Lemonmath mới lưu một ít dữ liệu, đúng phần cần cho việc đó, và tự xoá khi hết cần.
 
@@ -31,6 +31,7 @@ Lemonmath (lemonmath.com) do cá nhân **Nguyễn Văn Chanh** thiết lập và
 ### Lưu trên máy chủ Lemonmath
 
 - **Lưu hành trình bằng mã học tập:** biệt danh tự đặt, bài đã học, điểm, ngày làm. **Không** có họ tên, email hay số điện thoại. Dùng để học tiếp trên máy khác và cho bố mẹ cùng xem.
+- **Đồng bộ đề thi thử bằng mã học tập:** kỳ thi, phiên bản đề và lời giải, thời điểm và thời gian làm bài, điểm, câu trả lời đã nộp (kể cả bài tự luận nếu em nhập). Các bài thi thử trên trình duyệt chưa dùng mã được lưu trên thiết bị. Khi dùng mã, các bài đã nộp trên trình duyệt được gộp với bài lưu bằng mã để em xem lại trên máy khác. Đừng ghi thông tin cá nhân vào câu trả lời.
 - **Nhóm học tập:** tên nhóm, biệt danh và hình đại diện (chọn trong 16 hình có sẵn) của từng thành viên, số bài luyện tuần này và tuần trước, các ngày đã học trong tuần, chuỗi ngày, điểm Thử thách hôm nay, lượt cổ vũ và nhắc nhẹ giữa các thành viên. **Không** có họ tên, email, số điện thoại hay nội dung trò chuyện (nhóm không có ô chat). Dùng để cả nhóm theo dõi mục tiêu chung và cổ vũ nhau; chỉ thành viên cùng nhóm thấy.
 - **Tài khoản giáo viên:** email, tên hiển thị, tên trường (nếu điền). Với tài khoản dùng mật khẩu, mật khẩu và mã khôi phục chỉ lưu dạng đã mã hoá một chiều. Nếu đăng ký bằng Google, Lemonmath nhận email đã xác minh, tên và mã định danh tài khoản từ Google. Lemonmath dùng mã định danh để nhận ra tài khoản khi thầy cô đăng nhập lại.
 - **Thầy cô giao bài cho lớp:** Lemonmath lưu họ tên học sinh (thầy cô nhập hoặc em tự nhập), mã cá nhân 4 số, câu trả lời, điểm và giờ nộp để chấm bài và báo kết quả cho thầy cô. Lemonmath còn lưu số lần em rời trang khi đang làm bài kiểm tra hoặc bài tập về nhà có bật tùy chọn này. Người có mã hoặc đường dẫn bài giao thấy họ tên học sinh trong danh sách chọn tên.
@@ -66,7 +67,7 @@ Bố mẹ muốn xem hay xoá dữ liệu của con thì làm theo mục "Xem, s
 | Tài khoản giáo viên, gồm mã định danh Google nếu có | Đến khi thầy cô xoá tài khoản (xoá luôn mọi lớp và bài giao) |
 | Phiên đăng nhập | Hết hạn sau 30 ngày rồi tự xoá |
 | Mã đặt lại mật khẩu gửi qua email | Hết hạn sau 15 phút, tự xoá sau 1 ngày |
-| Hành trình lưu bằng mã học tập | Đến khi bạn xoá; tự xoá sau **12 tháng** không dùng |
+| Hành trình và lịch sử thi thử lưu bằng mã học tập | Đến khi bạn xoá; tự xoá sau **12 tháng** không dùng |
 | Lớp làm bài trực tiếp | Xoá khi thầy cô bấm **Đóng lớp**; lớp quên đóng được Lemonmath dọn định kì |
 | Nhóm học tập | Số liệu của một thành viên xoá ngay khi rời nhóm hoặc bị mời ra; tự rời nhóm sau **60 ngày** không mở trang; nhóm tự xoá sau **90 ngày** không hoạt động hoặc khi trưởng nhóm xoá nhóm |
 | Phòng đấu | Xoá khi chủ phòng bấm **Đóng phòng**; phòng quên đóng được Lemonmath dọn định kì |
@@ -102,7 +103,7 @@ Với dữ liệu cá nhân của mình, bạn có quyền được biết dữ 
 Phần lớn việc này bạn tự làm được ngay:
 
 - **Dữ liệu trên máy:** vào cài đặt trình duyệt, xoá dữ liệu của trang lemonmath.com.
-- **Mã học tập:** trang [Hành trình học](../hanh-trinh/) có nút xoá toàn bộ hành trình đã lưu bằng mã.
+- **Mã học tập:** trang [Hành trình học](../hanh-trinh/) có nút xoá toàn bộ hành trình và bài thi thử đã lưu bằng mã trên máy chủ. Các bài nộp trực tiếp trên trình duyệt vẫn được lưu trên thiết bị. Ai có mã có thể gắn mã vào một thiết bị và xem các bài đã đồng bộ, nên chỉ chia sẻ mã với người em tin cậy.
 - **Nhóm học tập:** trên trang [Nhóm học tập](../nhom-hoc/), bấm **Rời nhóm** để xoá số liệu của bạn trong nhóm; trưởng nhóm có nút **Xoá nhóm**. Phòng đấu xoá khi chủ phòng bấm **Đóng phòng**.
 - **Tài khoản giáo viên:** xoá từng bài giao, từng lớp, hoặc xoá cả tài khoản ngay trong trang [Lớp học của tôi](../lop-hoc/). Muốn đổi email hay tên hiển thị, thầy cô gửi email cho Lemonmath.
 - **Học sinh, phụ huynh:** nhờ thầy cô xoá tên hay bài làm của con trong lớp, hoặc liên hệ Lemonmath.

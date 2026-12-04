@@ -82,7 +82,7 @@ function questionOptions(item, type, renderPart) {
   }).join('');
 }
 
-function examBankPages(lang, root, examRoot) {
+function examBankPages(lang, root, examRoot, journeyUrl) {
   const labels = WORDS[lang];
   const link = (href, title) => '<a href="' + esc(href) + '">' + esc(title) + '</a>';
   const linkList = (entries) => '<ul>' + entries.map((entry) => '<li>' + entry + '</li>').join('\n') + '</ul>';
@@ -133,7 +133,7 @@ function examBankPages(lang, root, examRoot) {
       });
     }
   }
-  return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown }));
+  return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown, journeyUrl }));
 }
 
 module.exports = { examBankPages, examBankTitle: (lang) => WORDS[lang].title };
