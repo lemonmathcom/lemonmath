@@ -660,7 +660,7 @@
         '<option value="month">' + R.exportMonth + '</option>' +
         '<option value="quarter">' + R.exportQuarter + '</option><option value="year">' + R.exportYear + '</option>' +
         '<option value="semester">' + R.exportSemester + '</option><option value="school-year">' + R.exportSchoolYear + '</option></select></label>' +
-        '<label id="cr-report-period-field" hidden><span id="cr-report-period-label">' + R.exportPeriod + '</span> <select id="cr-report-period" disabled></select></label>' +
+        '<label id="cr-report-period-field" hidden><span id="cr-report-period-label">' + R.exportPeriod + '</span> <select id="cr-report-period" aria-labelledby="cr-report-period-label" disabled></select></label>' +
         '<label id="cr-report-month-field" hidden>' + R.exportMonthField + ' <select id="cr-report-month" disabled></select></label>' +
         '<label id="cr-report-from-field" hidden>' + R.exportFrom + ' <input id="cr-report-from" type="date" required disabled></label>' +
         '<label id="cr-report-to-field" hidden>' + R.exportTo + ' <input id="cr-report-to" type="date" required disabled></label>' +
