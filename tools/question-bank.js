@@ -699,7 +699,9 @@ function generatedQuestions(grades) {
           ['tu-sinh-vdc', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL)],
           // A separate anchor prefix preserves links to the first set of variants.
           ['tu-sinh-bo-sung-vd', generateAdvancedLesson(rel, 'VD', ADVANCED_PER_LEVEL, { supplemental: true })],
-          ['tu-sinh-bo-sung-vdc', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL, { supplemental: true })]
+          ['tu-sinh-bo-sung-vdc', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL, { supplemental: true })],
+          ['tu-sinh-mo-rong-vd', generateAdvancedLesson(rel, 'VD', ADVANCED_PER_LEVEL, { batch: 'additional' })],
+          ['tu-sinh-mo-rong-vdc', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL, { batch: 'additional' })]
         ];
         for (const [prefix, items] of batches) {
           items.forEach((item, i) => {

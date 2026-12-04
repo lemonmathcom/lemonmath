@@ -124,15 +124,17 @@ test('bộ câu bổ sung tạo thêm đề khác, đúng mức và đủ đáp 
       ...generateAdvancedLesson(id, 'VD', 12),
       ...generateAdvancedLesson(id, 'VDC', 12)
     ].map((item) => item.q));
-    for (const level of ['VD', 'VDC']) {
-      const items = generateAdvancedLesson(id, level, 12, options);
-      assert.strictEqual(items.length, generators.supplemental?.[level] ? 12 : 0, id + '/' + level);
-      assert.deepStrictEqual(items, generateAdvancedLesson(id, level, 12, options));
-      for (const item of items) {
-        assert.strictEqual(item.level, level);
-        assert.ok(item.key && item.expl, item.q);
-        assert.ok(!seen.has(item.q), item.q);
-        seen.add(item.q);
+    for (const batch of ['supplemental', 'additional']) {
+      for (const level of ['VD', 'VDC']) {
+        const items = generateAdvancedLesson(id, level, 12, { batch });
+        assert.strictEqual(items.length, generators[batch]?.[level] ? 12 : 0, id + '/' + level + '/' + batch);
+        assert.deepStrictEqual(items, generateAdvancedLesson(id, level, 12, { batch }));
+        for (const item of items) {
+          assert.strictEqual(item.level, level);
+          assert.ok(item.key && item.expl, item.q);
+          assert.ok(!seen.has(item.q), item.q);
+          seen.add(item.q);
+        }
       }
     }
   }

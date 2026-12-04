@@ -700,11 +700,11 @@ function generateLesson(rel, count) {
   }));
 }
 
-function generateAdvancedLesson(rel, level, count, { supplemental = false } = {}) {
+function generateAdvancedLesson(rel, level, count, { supplemental = false, batch = supplemental ? 'supplemental' : '' } = {}) {
   const lesson = advancedLessons[rel];
-  const make = supplemental ? lesson?.supplemental?.[level] : lesson?.[level];
+  const make = batch ? lesson?.[batch]?.[level] : lesson?.[level];
   if (!make) return [];
-  const seed = rel + '|' + level + (supplemental ? '|supplemental' : '');
+  const seed = rel + '|' + level + (batch ? '|' + batch : '');
   return generateQuestions(seed, count, [make], (spec, r) => ({ raw: spec(r), level }));
 }
 

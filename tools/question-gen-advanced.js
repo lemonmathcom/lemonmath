@@ -403,4 +403,12 @@ for (const groups of [supplementalPractice, priorityPractice, sparsePractice, ap
   }
 }
 
+const additionalPractice = {
+  ...require('./question-gen-advanced-enrichment-6-8.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-9-12.js')({ int, pick, f, numeric })
+};
+for (const [lesson, additional] of Object.entries(additionalPractice)) {
+  advanced[lesson] = { ...advanced[lesson], additional };
+}
+
 module.exports = advanced;
