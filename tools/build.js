@@ -33,7 +33,7 @@ const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-previe
 const { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const practiceBank = require('./practice-bank.js');
-const { examBankPages, examBankTitle } = require('./exam-question-bank.js');
+const { examBankPages, examBankTitle, examTopicPools } = require('./exam-question-bank.js');
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
 
@@ -672,6 +672,11 @@ function writeExamBank(lang) {
         page.history ? [historyScript] : [],
       styles: page.online || page.history ? [mockStyle] : []
     }), page.suffix.includes('de-thi-thu') ? mockLastmod : bankLastmod);
+  }
+  const topicDir = path.join(OUT, dir, 'luyen-theo-dang');
+  fs.mkdirSync(topicDir, { recursive: true });
+  for (const [topic, questions] of Object.entries(examTopicPools(lang, '/' + dir + '/'))) {
+    fs.writeFileSync(path.join(topicDir, topic + '.json'), JSON.stringify(questions));
   }
 }
 

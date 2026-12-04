@@ -26,7 +26,14 @@
     retryMisses: 'Làm lại câu mất điểm', retryTitle: 'Luyện lại câu mất điểm',
     retryHint: 'Làm lại câu sai, câu được điểm một phần và câu bỏ trống. Lượt luyện này giữ nguyên điểm của bài đã nộp.',
     checkRetry: 'Chấm lượt luyện', retryAgain: 'Làm lại lượt luyện', retryBack: 'Xem bài đã nộp',
-    retryUnavailable: 'Chưa thể chấm lại câu đã chọn. Bạn có thể mở bài đã nộp để xem lời giải.'
+    retryUnavailable: 'Chưa thể chấm lại câu đã chọn. Bạn có thể mở bài đã nộp để xem lời giải.',
+    topicTitle: 'Luyện theo dạng Toán', topicArchived: 'Bộ luyện đã nộp',
+    topicHelp: 'Mỗi câu tối đa 1 điểm. Câu đúng/sai và ghép cặp tính điểm theo số ý đúng. Lượt luyện có điểm riêng.',
+    topicSize: (n) => n + ' câu trong bộ này', topicNext: 'Tạo bộ mới',
+    topicProgress: 'Tiến bộ ở dạng này', topicEmpty: 'Chưa có lượt luyện nào ở dạng này.',
+    topicLatest: 'Gần nhất', topicBest: 'Cao nhất', topicChange: 'so với lượt trước',
+    topicReview: 'Xem bài', topicList: 'Xem các dạng Toán', topicLoad: 'Đang ghép câu hỏi từ ngân hàng…',
+    topicFailed: 'Chưa tải được bộ câu hỏi. Hãy thử lại.', topicRetryLoad: 'Tải lại bộ câu hỏi'
   } : {
     result: 'Exam results', submitted: 'Your exam was submitted.', expired: 'Time is up. Your exam was submitted automatically.',
     progress: (done, total) => `${done}/${total} questions complete`,
@@ -48,7 +55,14 @@
     retryMisses: 'Retry missed questions', retryTitle: 'Retry missed questions',
     retryHint: 'Try incorrect, partially correct and unanswered questions again. This practice keeps your original score.',
     checkRetry: 'Check practice answers', retryAgain: 'Practise again', retryBack: 'View submitted work',
-    retryUnavailable: 'This question cannot be marked again here. Open your submitted work to review the solution.'
+    retryUnavailable: 'This question cannot be marked again here. Open your submitted work to review the solution.',
+    topicTitle: 'Practise by topic', topicArchived: 'Submitted practice set',
+    topicHelp: 'Each question is worth one point. True/false and matching give credit for each correct part. Practice scores are saved separately.',
+    topicSize: (n) => n + (n === 1 ? ' question in this set' : ' questions in this set'), topicNext: 'Generate a new set',
+    topicProgress: 'Progress on this topic', topicEmpty: 'You have no practice results for this topic yet.',
+    topicLatest: 'Latest', topicBest: 'Best', topicChange: 'since the previous set',
+    topicReview: 'Review', topicList: 'View maths topics', topicLoad: 'Building a set from the question bank…',
+    topicFailed: 'The question set could not load. Please try again.', topicRetryLoad: 'Reload question set'
   };
   const query = (name) => exam.querySelector(`[data-mock-${name}]`);
   const form = query('form');
@@ -70,8 +84,11 @@
   const specs = JSON.parse(query('keys').textContent);
   const questions = bindQuestions(form, specs);
   const historyHref = exam.querySelector('a[href$="#lich-su"]')?.href;
-  const archiveId = new URLSearchParams(location.search).get('lan-lam');
-  const retryMode = new URLSearchParams(location.search).get('luyen');
+  const params = new URLSearchParams(location.search);
+  const archiveId = params.get('lan-lam');
+  const retryMode = params.get('luyen');
+  const topicMode = params.get('dang');
+  const studyTopics = JSON.parse(query('study-topics')?.textContent || '{}');
   let attempt;
   let interval;
 
@@ -211,11 +228,12 @@
     window.lmFitMath?.();
   }
 
-  async function archiveAttempt(record, paper, status) {
+  async function archiveAttempt(record, paper, status, onSaved) {
     status.replaceChildren(L.saving);
     try {
       if (!paper) throw new Error('Exam snapshot is unavailable');
       await window.lmMockHistory.put(record, paper);
+      onSaved?.();
       if (window.lmMockHistory.linked()) {
         status.replaceChildren(L.syncing);
         const synced = await window.lmMockHistory.sync(true);
@@ -225,7 +243,7 @@
       const retry = element('button', L.trySave);
       retry.type = 'button';
       retry.className = 'btn btn-ghost';
-      retry.addEventListener('click', () => archiveAttempt(record, paper, status));
+      retry.addEventListener('click', () => archiveAttempt(record, paper, status, onSaved));
       status.replaceChildren(L.saveFailed + ' ', retry);
     }
   }
@@ -387,6 +405,233 @@
     return url;
   }
 
+  function topicUrl(topic) {
+    const url = new URL(location.pathname, location.href);
+    url.searchParams.set('dang', topic);
+    return url;
+  }
+
+  function drawTopicScores(container, runs) {
+    const title = element('h3', L.topicProgress);
+    if (!runs.length) {
+      container.replaceChildren(title, element('p', L.topicEmpty));
+      return;
+    }
+    const percent = (entry) => Math.round(100 * entry.score / entry.max);
+    const latest = percent(runs.at(-1));
+    const best = runs.reduce((high, entry) => Math.max(high, percent(entry)), 0);
+    const difference = runs.length > 1 ? latest - percent(runs.at(-2)) : null;
+    const change = difference === null ? '' : ' · ' + (difference > 0 ? '+' : '') + difference + ' ' +
+      (vi ? 'điểm phần trăm ' : 'percentage points ') + L.topicChange;
+    const summary = element('p', L.topicLatest + ' ' + latest + '% · ' + L.topicBest + ' ' + best + '%' + change);
+    const history = element('ol', '');
+    history.reversed = true;
+    for (const entry of [...runs].reverse()) {
+      const row = element('li', dateFormat.format(entry.submittedAt) + ' · ' +
+        points(entry.score) + '/' + points(entry.max) + ' (' + percent(entry) + '%) · ');
+      row.append(link(attemptUrl(entry.id), L.topicReview));
+      history.append(row);
+    }
+    container.replaceChildren(title, summary, history);
+  }
+
+  function chooseTopicQuestions(pool, runs, examId, previous) {
+    const byRef = new Map(pool.map((item) => [item.ref, item.variant]));
+    const used = new Map();
+    for (const [index, run] of runs.entries()) {
+      for (const ref of run.refs || []) used.set(byRef.get(ref), index + 1);
+    }
+    for (const item of previous) used.set(item.variant, runs.length + 1);
+    const candidates = pool.filter((item) => !item.exclude.includes(examId)).map((item) => ({ item, order: Math.random() }));
+    const own = (item) => item.ref.startsWith(examId + '/');
+    candidates.sort((a, b) => (used.get(a.item.variant) || 0) - (used.get(b.item.variant) || 0) ||
+      Number(own(b.item)) - Number(own(a.item)) || a.order - b.order);
+    const chosen = new Map();
+    for (const { item } of candidates) {
+      if (!chosen.has(item.variant)) chosen.set(item.variant, item);
+      if (chosen.size === 5) break;
+    }
+    return [...chosen.values()];
+  }
+
+  function topicBatch(batch, numberHint) {
+    const qset = element('div', '');
+    if (batch.some((item) => item.type === 'sa')) {
+      const hint = element('p', numberHint);
+      hint.id = 'mock-number-hint';
+      qset.append(hint);
+    }
+    const solutions = element('section', '');
+    solutions.id = 'dap-an';
+    solutions.dataset.mockSolutions = '';
+    const grading = batch.map(({ type, key, steps }, index) => ({ no: index + 1, type, key, steps }));
+    grading.forEach(({ no }, index) => {
+      const item = batch[index];
+      const label = (vi ? 'Câu ' : 'Question ') + no;
+      const card = element('section', '');
+      card.id = 'cau-' + no;
+      card.dataset.mockRef = item.ref;
+      card.className = 'box box-exercise';
+      const heading = element('h3', label);
+      heading.className = 'box-title';
+      const body = element('div', '');
+      body.className = 'box-body';
+      body.append(snapshotMarkup(item.body, false));
+      for (const field of body.querySelectorAll('[name]')) field.name = field.name.replace(/^q1\b/, 'q' + no);
+      const feedback = element('p', '');
+      feedback.dataset.mockFeedback = '';
+      feedback.hidden = true;
+      body.append(feedback);
+      card.append(heading, body);
+      qset.append(card);
+      const detail = element('details', '');
+      detail.id = 'loi-giai-' + no;
+      detail.className = 'box box-solution';
+      const explanation = element('div', '');
+      explanation.className = 'box-body';
+      explanation.append(snapshotMarkup(item.solution, false), link('#cau-' + no, label));
+      detail.append(element('summary', label), explanation);
+      solutions.append(detail);
+    });
+    return { grading, qset, solutions };
+  }
+
+  function showTopic(topic) {
+    const target = query('archive');
+    const numberHint = hint.textContent;
+    query('live').remove();
+    target.hidden = false;
+    const overview = element('section', '');
+    overview.className = 'mock-topic-scores';
+    overview.id = 'tien-bo-dang';
+    const activity = element('section', '');
+    activity.dataset.mockTopicSet = '';
+    const title = element('h2', L.topicTitle + ' · ' + (studyTopics[topic] || ''));
+    const listUrl = historyHref?.replace('#lich-su', '#luyen-theo-dang');
+    target.replaceChildren(title);
+    if (listUrl) target.append(link(listUrl, L.topicList));
+    if (!Object.hasOwn(studyTopics, topic)) {
+      target.append(element('p', L.topicFailed));
+      return;
+    }
+    const help = element('p', L.topicHelp + ' ');
+    help.append(link('#tien-bo-dang', L.topicProgress));
+    target.append(help, activity, overview);
+    const examId = exam.dataset.mockExam;
+    let pool;
+    let runs = [];
+    let previous = [];
+    let displayNumber = 0;
+
+    async function refresh() {
+      const current = ++displayNumber;
+      const results = await window.lmMockHistory.topicRuns(examId, topic).catch(() => runs);
+      if (current !== displayNumber) return;
+      runs = results;
+      drawTopicScores(overview, runs);
+    }
+
+    function generate(focus = false) {
+      const batch = chooseTopicQuestions(pool, runs, examId, previous);
+      previous = batch;
+      if (!batch.length) {
+        activity.replaceChildren(element('p', L.topicFailed));
+        return;
+      }
+      const startedAt = Date.now();
+      const panel = element('form', '');
+      panel.dataset.mockForm = '';
+      panel.autocomplete = 'off';
+      const { grading, qset, solutions } = topicBatch(batch, numberHint);
+      const check = element('button', L.checkRetry);
+      check.type = 'submit';
+      check.className = 'btn';
+      panel.append(qset, check);
+      const paperQuestions = bindQuestions(qset, grading);
+      const summary = element('section', '');
+      summary.className = 'box box-note mock-result';
+      summary.hidden = true;
+      summary.tabIndex = -1;
+      panel.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        if (check.disabled) return;
+        const answers = readAnswers(paperQuestions);
+        const unanswered = answers.filter((answer) => !complete(answer)).length;
+        if (unanswered && !window.confirm(L.confirm(unanswered))) return;
+        check.disabled = true;
+        const submittedAt = Date.now();
+        const marks = paperQuestions.map((question, index) => mark(question, answers[index]));
+        const fingerprint = JSON.stringify(['topic', examId, topic, locale, batch.map((item) => [item.ref, item.version])]);
+        const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(fingerprint));
+        const hash = Array.from(new Uint8Array(bytes).slice(0, 6), (byte) => byte.toString(16).padStart(2, '0')).join('');
+        const paperId = [examId, locale, hash].join(':');
+        const elapsed = Math.max(0, submittedAt - startedAt);
+        const record = {
+          id: crypto.randomUUID(), exam: examId, paper: paperId, topic, refs: batch.map((item) => item.ref),
+          submittedAt, elapsed: elapsed <= 180 * 60000 ? elapsed : null,
+          expired: false, answers, marks, score: marks.reduce((total, score) => total + score.earned, 0), max: marks.length * 100
+        };
+        const paper = {
+          id: paperId, lang: document.documentElement.lang, specs: grading.map(({ no, type }) => ({ no, type })),
+          questions: qset.innerHTML, solutions: solutions.outerHTML
+        };
+        const status = element('p', '');
+        status.setAttribute('role', 'status');
+        const next = element('button', L.topicNext);
+        next.type = 'button';
+        next.className = 'btn btn-ghost';
+        next.addEventListener('click', async () => {
+          next.disabled = true;
+          await refresh();
+          generate(true);
+        });
+        renderMarks(paperQuestions, marks);
+        check.hidden = true;
+        renderSummary(summary, L.result, record);
+        const actions = element('div', '');
+        actions.className = 'mock-actions';
+        actions.append(link('#dap-an', L.all), next);
+        summary.append(status, actions);
+        summary.hidden = false;
+        panel.after(solutions);
+        renderMath(solutions);
+        summary.focus();
+        archiveAttempt(record, paper, status, refresh);
+      });
+      panel.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' && !event.isComposing && event.target.matches('input[type="text"]')) event.preventDefault();
+      });
+      activity.replaceChildren(element('p', L.topicSize(batch.length)), summary, panel);
+      renderMath(qset);
+      if (focus) {
+        panel.tabIndex = -1;
+        panel.focus();
+      }
+    }
+
+    async function loadTopic() {
+      activity.replaceChildren(element('p', L.topicLoad));
+      try {
+        const sync = window.lmMockHistory?.linked()
+          ? Promise.race([window.lmMockHistory.sync(), new Promise((resolve) => setTimeout(resolve, 1800))])
+          : Promise.resolve();
+        const [response] = await Promise.all([fetch(exam.dataset.topicRoot + topic + '.json'), sync]);
+        if (!response.ok) throw new Error('Question bank unavailable');
+        pool = await response.json();
+        await refresh();
+        generate();
+      } catch (_) {
+        const retry = element('button', L.topicRetryLoad);
+        retry.type = 'button';
+        retry.className = 'btn btn-ghost';
+        retry.addEventListener('click', loadTopic);
+        activity.replaceChildren(element('p', L.topicFailed), retry);
+      }
+    }
+    loadTopic();
+    if (window.lmMockHistory?.linked()) window.lmMockHistory.sync().then(refresh);
+  }
+
   function renderRetake(target, saved, currentPaper) {
     const { record, paper } = saved;
     const back = link(attemptUrl(record.id), L.retryBack);
@@ -506,11 +751,12 @@
       renderMarks(paperQuestions, record.marks);
       const details = element('section', '');
       details.className = 'box box-note mock-result';
-      renderSummary(details, L.archived, record);
+      const label = record.topic && studyTopics[record.topic];
+      renderSummary(details, label ? L.topicArchived + ' · ' + label : L.archived, record);
       const actions = element('div', '');
       actions.className = 'mock-actions';
-      actions.append(link('#dap-an', L.all), back);
-      if (record.marks.some(lostMarks)) actions.append(link(attemptUrl(record.id, 'tap'), L.retryMisses));
+      actions.append(link('#dap-an', L.all), label ? link(topicUrl(record.topic), L.topicNext) : back);
+      if (!record.topic && record.marks.some(lostMarks)) actions.append(link(attemptUrl(record.id, 'tap'), L.retryMisses));
       details.append(actions);
       target.replaceChildren(details, questionsNode, solutionsNode);
       renderMath(target);
@@ -535,6 +781,10 @@
 
   if (archiveId) {
     showArchive(archiveId);
+    return;
+  }
+  if (topicMode) {
+    showTopic(topicMode);
     return;
   }
   form.reset();

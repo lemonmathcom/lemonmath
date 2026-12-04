@@ -5,7 +5,7 @@ const katex = require('katex');
 const { esc, render } = require('./render.js');
 const { exams: originalExams } = require('../data/question-bank-exams.json');
 const vietnamExams = require('../data/question-bank-vietnam.json');
-const { mockPages, mockTitle, hasMock } = require('./vietnam-mock-exams.js');
+const { mockPages, topicPools, mockTitle, hasMock } = require('./vietnam-mock-exams.js');
 const mockTopics = require('../data/exam-mock-topics.json');
 
 const WORDS = {
@@ -165,4 +165,7 @@ function examBankPages(lang, root, examRoot, journeyUrl) {
   return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown, journeyUrl, practiceBank }));
 }
 
-module.exports = { examBankPages, examBankTitle: (lang) => WORDS[lang].title };
+module.exports = {
+  examBankPages, examBankTitle: (lang) => WORDS[lang].title,
+  examTopicPools: (lang, root) => topicPools(lang, root, WORDS[lang], bankQuestion, practiceBank, markdown)
+};

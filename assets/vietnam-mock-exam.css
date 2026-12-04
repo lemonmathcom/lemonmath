@@ -251,6 +251,31 @@
   margin-top: .7rem;
 }
 
+.mock-topic-overview {
+  columns: 2 17rem;
+}
+
+.mock-topic-overview li {
+  break-inside: avoid;
+}
+
+.mock-topic-overview small {
+  display: block;
+  color: var(--muted);
+}
+
+.mock-topic-scores {
+  margin: 1.2rem 0;
+  padding: .8rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.mock-topic-scores h3 {
+  margin-top: 0;
+}
+
 @media (max-width: 35rem) {
   .mock-toolbar {
     padding: .5rem .65rem;

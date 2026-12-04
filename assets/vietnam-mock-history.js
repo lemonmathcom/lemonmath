@@ -19,7 +19,10 @@
     basis: 'Thống kê từ các lần nộp đề. Tỷ lệ mất điểm tính trên câu đã trả lời, gồm câu sai và câu được điểm một phần. Câu bỏ trống được đếm riêng.',
     misses: (missed, answered) => answered ? missed + '/' + answered + ' lượt trả lời mất điểm (' + Math.round(missed * 100 / answered) + '%)' : 'Chưa có lượt trả lời',
     blank: (n) => n + ' lượt bỏ trống', drills: 'Làm lại câu trong đề',
-    retryQuestion: (n) => 'Làm lại câu ' + n, practice: 'Câu tương ứng từ ngân hàng', question: (n) => 'Câu ' + n
+    retryQuestion: (n) => 'Làm lại câu ' + n, practice: 'Câu tương ứng từ ngân hàng', question: (n) => 'Câu ' + n,
+    train: 'Luyện một bộ mới', topicProgress: 'Luyện theo dạng Toán',
+    pickTopics: 'Chọn một kỳ thi để xem các dạng có thể luyện.',
+    topicRuns: (n) => n + ' lượt luyện', topicLatest: 'gần nhất'
   } : {
     empty: 'There are no submitted attempts for this exam.',
     emptyAll: 'There are no submitted attempts yet.',
@@ -37,7 +40,10 @@
     basis: 'Based on submitted mocks. The rate counts incorrect and partially correct responses among answered questions. Unanswered questions are counted separately.',
     misses: (missed, answered) => answered ? missed + '/' + answered + ' answered with marks lost (' + Math.round(missed * 100 / answered) + '%)' : 'No answered questions',
     blank: (n) => n + ' left blank', drills: 'Retry questions from your mock',
-    retryQuestion: (n) => 'Retry question ' + n, practice: 'Related question-bank practice', question: (n) => 'Question ' + n
+    retryQuestion: (n) => 'Retry question ' + n, practice: 'Related question-bank practice', question: (n) => 'Question ' + n,
+    train: 'Practise a new set', topicProgress: 'Practise by topic',
+    pickTopics: 'Choose an exam to see the topics available for practice.',
+    topicRuns: (n) => n + (n === 1 ? ' practice set' : ' practice sets'), topicLatest: 'latest'
   };
   const locale = vi ? 'vi-VN' : 'en';
   const date = new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short' });
@@ -248,6 +254,10 @@
         id: record.id, exam: record.exam, paper: record.paper, submittedAt: record.submittedAt, elapsed: record.elapsed,
         expired: record.expired, answers: record.answers, marks: record.marks, score: record.score, max: record.max
       };
+      if (record.topic) {
+        attempt.topic = record.topic;
+        attempt.refs = record.refs;
+      }
       let paper = remotePapers.has(attempt.paper) ? undefined : await uploadPaper(attempt.paper);
       try {
         await request(code, { action: 'put', attempt, paper });
@@ -284,7 +294,26 @@
     return current.promise;
   }
 
-  window.lmMockHistory = { put, read, sync, savedStudySpecs, linked: () => Boolean(codeNow()) };
+  function validRecord(entry) {
+    return idPattern.test(entry.id) && Number.isSafeInteger(entry.submittedAt) &&
+      entry.submittedAt > 0 && entry.submittedAt < 8640000000000000 &&
+      Number.isSafeInteger(entry.score) && Number.isSafeInteger(entry.max) && entry.score >= 0 && entry.score <= entry.max && entry.max > 0;
+  }
+
+  function chronological(a, b) {
+    return a.submittedAt - b.submittedAt || a.id.localeCompare(b.id);
+  }
+
+  async function topicRuns(exam, topic) {
+    const code = codeNow();
+    const owner = await ownerOf(code);
+    const records = await list();
+    if (code !== codeNow()) return [];
+    return records.filter((entry) => entry.exam === exam && entry.topic === topic && visible(entry, owner) && validRecord(entry))
+      .sort(chronological);
+  }
+
+  window.lmMockHistory = { put, read, sync, savedStudySpecs, topicRuns, linked: () => Boolean(codeNow()) };
 
   const hub = document.querySelector('[data-mock-history]');
   if (!hub) return;
@@ -293,12 +322,14 @@
   const syncButton = hub.querySelector('[data-mock-sync]');
   const syncStatus = hub.querySelector('[data-mock-sync-status]');
   const diagnostics = hub.querySelector('[data-mock-diagnostics]');
+  const topicOverview = hub.querySelector('[data-mock-topic-progress]');
   const topicData = JSON.parse(hub.querySelector('[data-mock-topics]')?.textContent || 'null');
   const exams = new Map([...filter.options].filter((option) => option.value).map((option) => [option.value, option]));
   const preset = new URLSearchParams(location.search).get('ky-thi');
   if (exams.has(preset)) filter.value = preset;
   filter.parentElement.hidden = false;
   let records = [];
+  let drills = [];
   let hasLoaded = false;
   let loadNumber = 0;
   let displayedCode;
@@ -364,6 +395,32 @@
     return table;
   }
 
+  function topicLink(exam, topic, label, button = false) {
+    const url = new URL(exams.get(exam).dataset.url, location.href);
+    url.searchParams.set('dang', topic);
+    const anchor = element('a', label);
+    if (button) anchor.className = 'btn btn-ghost';
+    anchor.href = url;
+    return anchor;
+  }
+
+  function drawTopicOverview() {
+    if (!topicOverview || !topicData) return;
+    const title = element('h3', L.topicProgress);
+    if (!filter.value) return topicOverview.replaceChildren(title, element('p', L.pickTopics));
+    const topics = element('ul');
+    topics.className = 'mock-topic-overview';
+    for (const topic of Object.keys(topicData.exams[filter.value].practice)) {
+      const item = element('li');
+      const runs = drills.filter((entry) => entry.exam === filter.value && entry.topic === topic);
+      const recent = runs.at(-1);
+      item.append(topicLink(filter.value, topic, topicData.topics[topic]));
+      if (recent) item.append(element('small', L.topicRuns(runs.length) + ' · ' + L.topicLatest + ' ' + scoreText(recent)));
+      topics.append(item);
+    }
+    topicOverview.replaceChildren(title, topics);
+  }
+
   function drawDiagnostics(attempts) {
     if (!diagnostics || !topicData) return;
     const title = element('h3', L.analysis);
@@ -397,6 +454,7 @@
       details.append(element('summary', topicData.topics[row.topic] + ' · ' + stats));
       const body = element('div');
       body.className = 'box-body';
+      if (Object.hasOwn(exam.practice, row.topic)) body.append(topicLink(filter.value, row.topic, L.train, true));
       const retries = element('ul');
       for (const { no, attempt } of [...row.questions.values()].sort((a, b) => a.no - b.no)) {
         const url = new URL(exams.get(filter.value).dataset.url, location.href);
@@ -435,6 +493,7 @@
   function draw() {
     const attempts = records.filter((entry) => !filter.value || entry.exam === filter.value);
     drawDiagnostics(attempts);
+    drawTopicOverview();
     if (!attempts.length) {
       items.replaceChildren(element('p', filter.value ? L.empty : L.emptyAll));
       return;
@@ -450,15 +509,18 @@
       displayedCode = code;
       hasLoaded = false;
       records = [];
+      drills = [];
       diagnostics?.replaceChildren();
+      topicOverview?.replaceChildren();
     }
     if (!hasLoaded) items.replaceChildren(element('p', L.loading));
     try {
       const owner = await ownerOf(code);
-      const values = (await list()).filter((entry) => visible(entry, owner));
+      const values = (await list()).filter((entry) => visible(entry, owner) && exams.has(entry.exam) && validRecord(entry))
+        .sort(chronological);
       if (current !== loadNumber || code !== codeNow()) return;
       if (topicData) {
-        const versions = new Map(values.filter((entry) => topicData.exams[entry.exam] &&
+        const versions = new Map(values.filter((entry) => !entry.topic && topicData.exams[entry.exam] &&
           typeof entry.paper === 'string' && !topicData.exams[entry.exam].revisions.includes(entry.paper.split(':').at(-1)))
           .map((entry) => [entry.paper, entry]));
         const loaded = await Promise.all([...versions].map(async ([id, record]) =>
@@ -467,10 +529,8 @@
         oldTopics = new Map(loaded);
       }
       const numbers = new Map();
-      records = values.filter((entry) => exams.has(entry.exam) && idPattern.test(entry.id) &&
-        Number.isSafeInteger(entry.submittedAt) && entry.submittedAt > 0 && entry.submittedAt < 8640000000000000 &&
-        Number.isSafeInteger(entry.score) && Number.isSafeInteger(entry.max) && entry.score >= 0 && entry.score <= entry.max && entry.max > 0)
-        .sort((left, right) => left.submittedAt - right.submittedAt || left.id.localeCompare(right.id))
+      drills = values.filter((entry) => entry.topic);
+      records = values.filter((entry) => !entry.topic)
         .map((entry) => {
           const number = (numbers.get(entry.exam) || 0) + 1;
           numbers.set(entry.exam, number);

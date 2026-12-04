@@ -97,5 +97,8 @@
     "tsa/tsa-xac-suat-thong-ke": "prob data data prob data data count data prob data prob data prob data count data data data count data",
     "tsa/tsa-tu-duy-logic": "logic"
   },
-  "extra": { "trig": ["ap-precalculus/apprecalc-trig-equations-polar/16", "ib-aa/ibaa-geometry-trigonometry/9", "gaokao/gaokao-trig-triangles/13"] }
+  "extra": { "trig": ["ap-precalculus/apprecalc-trig-equations-polar/16", "gaokao/gaokao-trig-triangles/13",
+    "cie-9709/9709-p1-coordinates-circular-trig/8", "cie-9709/9709-p1-coordinates-circular-trig/13",
+    "cie-9709/9709-p3-trigonometry/5", "igcse/igcse-trigonometry/3", "igcse/igcse-trigonometry/7",
+    "ib-aa/ibaa-geometry-trigonometry/9"] }
 }
