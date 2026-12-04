@@ -547,10 +547,11 @@ function renderOnlineWorksheet(sheet) {
   const questions = sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex'));
   const types = { mc: 'Trắc nghiệm', tf: 'Đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' };
   const credit = onlineWorksheetCredit(sheet);
+  const sourceUrl = dropboxSourceUrl(sheet.sourcePath);
   return `<div class="prose paper-prose" lang="vi">
     <p class="library-source-details">${sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. '}${esc(sheet.nguon)}</p>
     ${credit ? `<p class="library-source-print">Nguồn: ${esc(credit)}</p>` : ''}
-    ${sheet.sourcePath ? `<p class="library-source-details"><a href="${esc(dropboxSourceUrl(sheet.sourcePath))}">Tải tài liệu gốc</a></p>` : ''}
+    ${sourceUrl ? `<p class="library-source-details"><a href="${esc(sourceUrl)}">Tải tài liệu gốc</a></p>` : ''}
     <h2>Đề bài</h2>
     ${questions.map((q) => `<section aria-labelledby="${q.anchor}" data-question-type="${q.type}"><h3 id="${q.anchor}">${q.title} · ${types[q.type]}</h3>
       ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}

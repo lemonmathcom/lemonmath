@@ -106,8 +106,7 @@ function examGradeTitle(lang, collection, grade) {
 }
 
 function dropboxSourceUrl(path) {
-  if (!paths.has(path)) throw new Error('Không tìm thấy tệp gốc: ' + path);
-  return origin + path.split('/').map(encodeURIComponent).join('/');
+  return paths.has(path) ? origin + path.split('/').map(encodeURIComponent).join('/') : undefined;
 }
 
 function dropboxDownloadUrl(path) {
