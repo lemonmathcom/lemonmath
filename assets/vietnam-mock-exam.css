@@ -276,6 +276,37 @@
   margin-top: 0;
 }
 
+.mock-roadmap-next {
+  padding: .8rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.mock-roadmap-next h4 {
+  margin-top: 0;
+  color: var(--lvl-ink);
+}
+
+.mock-roadmap-schedule {
+  margin: .8rem 0;
+}
+
+.mock-roadmap-schedule summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.mock-roadmap-schedule small {
+  display: block;
+  color: var(--muted);
+}
+
+[data-mock-practice-level] {
+  font-weight: 700;
+  color: var(--lvl-ink);
+}
+
 @media (max-width: 35rem) {
   .mock-toolbar {
     padding: .5rem .65rem;

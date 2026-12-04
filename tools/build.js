@@ -660,7 +660,8 @@ function writeExamBank(lang) {
   const bankLastmod = maxDay(['data/question-bank-exams.json', 'data/question-bank-vietnam.json'].map((file) => isoDay(gitDate(file))));
   const mockScript = 'assets/vietnam-mock-exam.js', mockStyle = 'assets/vietnam-mock-exam.css';
   const historyScript = 'assets/vietnam-mock-history.js';
-  const mockFiles = ['data/exam-mock-vietnam.json', 'data/exam-mock-topics.json', 'tools/vietnam-mock-exams.js', mockScript, mockStyle, historyScript];
+  const roadmapScript = 'assets/vietnam-mock-roadmap.js';
+  const mockFiles = ['data/exam-mock-vietnam.json', 'data/exam-mock-topics.json', 'tools/vietnam-mock-exams.js', mockScript, mockStyle, historyScript, roadmapScript];
   const mockLastmod = maxDay([bankLastmod, ...mockFiles.map((file) => isoDay(gitDate(file)))]);
   const journeyUrl = API_URL ? '/' + journeyDir(lang) + '/#jr-save' : '';
   for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/', journeyUrl)) {
@@ -668,8 +669,8 @@ function writeExamBank(lang) {
     put(lang, d, alt, shell({
       lang, dir: d, altDir: alt, title: seoTitle(page.title), description: page.description,
       body: page.body, level: 'exam', math: true, wide: true,
-      scripts: page.online ? ['assets/katex/katex.min.js', 'assets/vendor/dompurify/purify.min.js', historyScript, mockScript] :
-        page.history ? [historyScript] : [],
+      scripts: page.online ? ['assets/katex/katex.min.js', 'assets/vendor/dompurify/purify.min.js', roadmapScript, historyScript, mockScript] :
+        page.history ? [roadmapScript, historyScript] : [],
       styles: page.online || page.history ? [mockStyle] : []
     }), page.suffix.includes('de-thi-thu') ? mockLastmod : bankLastmod);
   }

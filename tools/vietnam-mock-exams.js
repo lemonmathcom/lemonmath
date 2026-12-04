@@ -24,7 +24,7 @@ const WORDS = {
     historyNote: 'Kết quả được lưu sau mỗi lần nộp, kể cả khi hết giờ. Chọn một kỳ thi để theo dõi điểm qua các lần làm.',
     syncNote: 'Dùng cùng một mã học tập trên các thiết bị để đồng bộ bài đã nộp, điểm và lời giải.',
     linkCode: 'Tạo hoặc nhập mã học tập', sync: 'Đồng bộ ngay', mistakes: 'Phân tích câu sai',
-    topicPractice: 'Luyện theo dạng Toán'
+    topicPractice: 'Luyện theo dạng Toán', roadmap: 'Lộ trình ôn'
   },
   en: {
     title: 'Maths mock exams', paper: (exam) => 'Maths mock exam · ' + exam,
@@ -43,7 +43,7 @@ const WORDS = {
     historyNote: 'Results are saved when you submit or time runs out. Choose an exam to track your scores over time.',
     syncNote: 'Use the same learning code on your devices to sync submitted work, scores and solutions.',
     linkCode: 'Create or enter a learning code', sync: 'Sync now', mistakes: 'Mistake analysis',
-    topicPractice: 'Practise by topic'
+    topicPractice: 'Practise by topic', roadmap: 'Study plan'
   }
 };
 
@@ -201,8 +201,10 @@ function topicPools(lang, root, labels, bankQuestion, practiceBank, markdown) {
     if (['tf', 'match'].includes(spec.type)) spec.steps = [0, 25, 50, 75, 100];
     const part = (value, field) => slim('<body>' + markdown(value, lang, ref + '/' + field) + '</body>', 0).html.slice(6, -7);
     const version = digest(JSON.stringify(question));
+    const [sourceExam, sourceGroup, sourceNo] = ref.split('/');
+    const level = mockTopics.advanced[sourceExam + '/' + sourceGroup]?.includes(Number(sourceNo)) ? 2 : 1;
     pools[topic].push({
-      ref, version, variant: digest(prompt), exclude, type: q.type, key: spec.key, steps: spec.steps,
+      ref, version, variant: digest(prompt), exclude, level, type: q.type, key: spec.key, steps: spec.steps,
       body: part(q[lang].prompt, 'prompt') + answerFields(q, spec, lang, part),
       solution: part('**' + labels.answer + '** ' + q[lang].answer, 'answer') + part(q[lang].solution, 'solution') +
         '<p><a href="' + esc(root + source) + '">' + esc(labels.bankSource) + '</a></p>'
@@ -210,7 +212,12 @@ function topicPools(lang, root, labels, bankQuestion, practiceBank, markdown) {
   }
   for (const paper of papers) {
     for (const topic of new Set(mockTopics.papers[paper.id].join(' ').split(' '))) {
-      const variants = new Set(pools[topic].filter((question) => !question.exclude.includes(paper.id)).map((question) => question.variant));
+      const eligible = pools[topic].filter((question) => !question.exclude.includes(paper.id));
+      const variants = new Set(eligible.map((question) => question.variant));
+      for (const level of [1, 2]) {
+        const atLevel = new Set(eligible.filter((question) => question.level === level).map((question) => question.variant));
+        if (atLevel.size < 3) throw new Error('Too few practice questions at level ' + level + ' for ' + paper.id + '/' + topic);
+      }
       if (variants.size < 5) throw new Error('Too few gradable practice questions for ' + paper.id + '/' + topic);
     }
   }
@@ -296,7 +303,8 @@ function mockPage(paper, ctx) {
       '<div class="prose" data-mock-exam="' + paper.id + '" data-revision="' + revision + '" data-alternate-revision="' + alternateRevision +
       '" data-minutes="' + minutes + '" data-topic-root="' + esc(root + 'luyen-theo-dang/') + '">' +
       '<p>' + link(historyUrl, L.history) + ' · ' + link(historyUrl.replace('#lich-su', '#phan-tich'), L.mistakes) +
-      ' · ' + link(historyUrl.replace('#lich-su', '#luyen-theo-dang'), L.topicPractice) + '</p><div data-mock-live>' +
+      ' · ' + link(historyUrl.replace('#lich-su', '#luyen-theo-dang'), L.topicPractice) +
+      ' · ' + link(historyUrl.replace('#lich-su', '#lo-trinh'), L.roadmap) + '</p><div data-mock-live>' +
       part(paper.format[lang], 'format') + (['vact', 'tsa', 'h-sca'].includes(paper.id) ? '<p>' + esc(L.rawScore) + '</p>' : '') + form +
       '<script type="application/json" data-mock-keys>' + data + '</script><template data-mock-review>' +
       '<section data-mock-solutions id="dap-an"><h2>' + esc(L.solutions) + '</h2>' + answerKey + solutions + '</section></template></div>' +
@@ -322,14 +330,15 @@ function mockPages(ctx) {
     '<label class="mock-history-filter" hidden>' + esc(L.filter) + ' <select>' +
     '<option value="">' + esc(L.allExams) + '</option>' +
     entries.map((paper) => '<option value="' + paper.id + '" data-url="' + esc(root + paper.suffix + '/') + '">' +
-      esc(paper.name) + '</option>').join('') + '</select></label><div id="phan-tich" data-mock-diagnostics></div>' +
+      esc(paper.name) + '</option>').join('') + '</select></label><div id="lo-trinh" data-mock-roadmap></div>' +
+      '<div id="phan-tich" data-mock-diagnostics></div>' +
       '<script type="application/json" data-mock-topics>' + topicData + '</script><div id="luyen-theo-dang" data-mock-topic-progress></div>' +
       '<div data-mock-history-items></div></section>';
   return [{
     suffix: 'de-thi-thu', title: L.title, description: L.lead, history: true,
     body: crumb(link(root, labels.title)) + '<header class="gradehead"><div><h1>' + esc(L.title) +
       '</h1><p class="lead">' + esc(L.lead) + '</p></div></header><div class="prose">' +
-      '<p>' + link('#lich-su', L.history) + ' · ' + link('#luyen-theo-dang', L.topicPractice) + '</p>' +
+      '<p>' + link('#lo-trinh', L.roadmap) + ' · ' + link('#lich-su', L.history) + ' · ' + link('#luyen-theo-dang', L.topicPractice) + '</p>' +
       linkList(entries.map((paper) => link(root + paper.suffix + '/', paper.title) + ' · ' + esc(paper.description))) +
       history + '</div>'
   }, ...entries];

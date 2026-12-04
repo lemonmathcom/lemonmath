@@ -22,7 +22,20 @@
     retryQuestion: (n) => 'Làm lại câu ' + n, practice: 'Câu tương ứng từ ngân hàng', question: (n) => 'Câu ' + n,
     train: 'Luyện một bộ mới', topicProgress: 'Luyện theo dạng Toán',
     pickTopics: 'Chọn một kỳ thi để xem các dạng có thể luyện.',
-    topicRuns: (n) => n + ' lượt luyện', topicLatest: 'gần nhất'
+    topicRuns: (n) => n + ' lượt luyện', topicLatest: 'gần nhất',
+    roadmap: 'Lộ trình ôn của bạn', roadmapPick: 'Chọn kỳ thi ở trên để xem lộ trình riêng.',
+    roadmapStart: 'Làm đề thi thử hoặc một bộ theo dạng để nhận gợi ý dựa trên điểm của bạn.',
+    next: 'Nên luyện tiếp', due: (n) => n + ' dạng đến hạn ôn',
+    allTopics: 'Lịch ôn theo dạng Toán', examScore: 'Điểm từ đề thi thử', practiceScore: 'Điểm lượt luyện',
+    reviewAt: 'Ôn vào', dueNow: 'Đến hạn ôn', unseen: 'Chưa có điểm', level: ['Củng cố', 'Nâng cao'],
+    reasons: {
+      due: 'Đã đến lịch ôn lại dạng này.',
+      weak: 'Điểm gần nhất dưới 65%. Luyện thêm rồi quay lại ôn vào ngày kế tiếp.',
+      advance: 'Bạn đã có hai lượt củng cố liên tiếp đạt từ 80%.',
+      reinforce: 'Luyện thêm dạng này để kết quả ổn định hơn.',
+      unseen: 'Thử một bộ để xác định mức hiện tại.',
+      maintain: 'Bạn đang làm tốt dạng này. Có thể luyện thêm hoặc đợi đến lịch ôn.'
+    }
   } : {
     empty: 'There are no submitted attempts for this exam.',
     emptyAll: 'There are no submitted attempts yet.',
@@ -43,7 +56,20 @@
     retryQuestion: (n) => 'Retry question ' + n, practice: 'Related question-bank practice', question: (n) => 'Question ' + n,
     train: 'Practise a new set', topicProgress: 'Practise by topic',
     pickTopics: 'Choose an exam to see the topics available for practice.',
-    topicRuns: (n) => n + (n === 1 ? ' practice set' : ' practice sets'), topicLatest: 'latest'
+    topicRuns: (n) => n + (n === 1 ? ' practice set' : ' practice sets'), topicLatest: 'latest',
+    roadmap: 'Your study plan', roadmapPick: 'Choose an exam above to see your study plan.',
+    roadmapStart: 'Take a mock exam or a topic set to get suggestions based on your scores.',
+    next: 'Practise next', due: (n) => n + (n === 1 ? ' topic due for review' : ' topics due for review'),
+    allTopics: 'Review schedule by topic', examScore: 'Mock exam score', practiceScore: 'Practice score',
+    reviewAt: 'Review on', dueNow: 'Due for review', unseen: 'No score yet', level: ['Consolidation', 'Advanced'],
+    reasons: {
+      due: 'This topic is due for review.',
+      weak: 'Your latest score was below 65%. Practise more, then review again the next day.',
+      advance: 'You scored at least 80% in two consecutive consolidation sets.',
+      reinforce: 'Practise this topic again to make your results more consistent.',
+      unseen: 'Try a set to see how you are doing.',
+      maintain: 'You are doing well on this topic. Practise again now or come back on the review date.'
+    }
   };
   const locale = vi ? 'vi-VN' : 'en';
   const date = new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short' });
@@ -257,6 +283,7 @@
       if (record.topic) {
         attempt.topic = record.topic;
         attempt.refs = record.refs;
+        attempt.level = record.level;
       }
       let paper = remotePapers.has(attempt.paper) ? undefined : await uploadPaper(attempt.paper);
       try {
@@ -323,6 +350,7 @@
   const syncStatus = hub.querySelector('[data-mock-sync-status]');
   const diagnostics = hub.querySelector('[data-mock-diagnostics]');
   const topicOverview = hub.querySelector('[data-mock-topic-progress]');
+  const roadmap = hub.querySelector('[data-mock-roadmap]');
   const topicData = JSON.parse(hub.querySelector('[data-mock-topics]')?.textContent || 'null');
   const exams = new Map([...filter.options].filter((option) => option.value).map((option) => [option.value, option]));
   const preset = new URLSearchParams(location.search).get('ky-thi');
@@ -334,6 +362,7 @@
   let loadNumber = 0;
   let displayedCode;
   let oldTopics = new Map();
+  const scheduleDate = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'numeric', year: 'numeric', timeZone: 'Asia/Ho_Chi_Minh' });
 
   function element(tag, text = '') {
     const node = document.createElement(tag);
@@ -404,6 +433,80 @@
     return anchor;
   }
 
+  function mockSpecs(attempt, exam) {
+    const revision = attempt.paper?.split(':').at(-1);
+    return exam.revisions.includes(revision) ? exam.questions : oldTopics.get(attempt.paper);
+  }
+
+  function roadmapInputs(attempts, exam) {
+    const weights = {};
+    const evidence = new Map();
+    for (const q of exam.questions) {
+      if (q.type !== 'tl') weights[q.topic] = (weights[q.topic] || 0) + 1;
+    }
+    for (const attempt of attempts) {
+      const specs = mockSpecs(attempt, exam);
+      if (!specs || specs.length !== attempt.marks?.length) continue;
+      const totals = new Map();
+      for (const [index, { topic }] of specs.entries()) {
+        const grade = attempt.marks[index];
+        if (!grade || grade.blank || !Object.hasOwn(weights, topic)) continue;
+        if (!totals.has(topic)) totals.set(topic, { submittedAt: attempt.submittedAt, score: 0, max: 0 });
+        const total = totals.get(topic);
+        total.score += grade.earned;
+        total.max += grade.max;
+      }
+      for (const [topic, score] of totals) evidence.set(topic, score);
+    }
+    return { weights, evidence };
+  }
+
+  function drawRoadmap(attempts) {
+    const engine = window.lmMockRoadmap;
+    if (!roadmap || !topicData || !engine) return;
+    const title = element('h3', L.roadmap);
+    const id = filter.value;
+    if (!id) return roadmap.replaceChildren(title, element('p', L.roadmapPick));
+    const { weights, evidence } = roadmapInputs(attempts, topicData.exams[id]);
+    const practice = drills.filter((entry) => entry.exam === id);
+    const rows = engine.plan(weights, practice, evidence);
+    const first = rows[0];
+    const due = rows.filter((row) => row.reason === 'due').length;
+    const label = (row) => L.level[row.level - 1];
+    const description = (row) => {
+      if (!row.source) return L.unseen + ' · ' + label(row);
+      const reminder = row.reason === 'due' ? L.dueNow : L.reviewAt + ' ' + scheduleDate.format(engine.dateAt(row.due));
+      return (row.source === 'exam' ? L.examScore : L.practiceScore) + ' ' + Math.round(row.score) + '% · ' + label(row) + ' · ' + reminder;
+    };
+    const next = element('div');
+    next.className = 'mock-roadmap-next';
+    if (!first || (!evidence.size && !practice.length)) {
+      const baseline = element('a', vi ? 'Làm đề thi thử' : 'Take a mock exam');
+      baseline.className = 'btn btn-ghost';
+      baseline.href = exams.get(id).dataset.url;
+      next.append(element('p', L.roadmapStart), baseline);
+    } else {
+      next.dataset.topic = first.topic;
+      next.dataset.reason = first.reason;
+      next.dataset.level = first.level;
+      next.append(element('h4', L.next + ' · ' + topicData.topics[first.topic]),
+        element('p', description(first)), element('p', L.reasons[first.reason]),
+        topicLink(id, first.topic, label(first) + ' · ' + L.train, true));
+    }
+    const schedule = element('details');
+    schedule.className = 'mock-roadmap-schedule';
+    schedule.open = due > 0;
+    schedule.append(element('summary', L.allTopics + (due ? ' · ' + L.due(due) : '')));
+    const list = element('ul');
+    for (const row of rows) {
+      const item = element('li');
+      item.append(topicLink(id, row.topic, topicData.topics[row.topic]), element('small', description(row)));
+      list.append(item);
+    }
+    schedule.append(list);
+    roadmap.replaceChildren(title, next, schedule);
+  }
+
   function drawTopicOverview() {
     if (!topicOverview || !topicData) return;
     const title = element('h3', L.topicProgress);
@@ -430,7 +533,7 @@
     for (const attempt of attempts) {
       const revision = attempt.paper?.split(':').at(-1);
       const current = exam.revisions.includes(revision);
-      const specs = current ? exam.questions : oldTopics.get(attempt.paper);
+      const specs = mockSpecs(attempt, exam);
       if (!specs || specs.length !== attempt.marks?.length) continue;
       for (const [index, { no, topic }] of specs.entries()) {
         const grade = attempt.marks[index];
@@ -492,6 +595,7 @@
 
   function draw() {
     const attempts = records.filter((entry) => !filter.value || entry.exam === filter.value);
+    drawRoadmap(attempts);
     drawDiagnostics(attempts);
     drawTopicOverview();
     if (!attempts.length) {
@@ -512,6 +616,7 @@
       drills = [];
       diagnostics?.replaceChildren();
       topicOverview?.replaceChildren();
+      roadmap?.replaceChildren();
     }
     if (!hasLoaded) items.replaceChildren(element('p', L.loading));
     try {

@@ -33,7 +33,11 @@
     topicProgress: 'Tiến bộ ở dạng này', topicEmpty: 'Chưa có lượt luyện nào ở dạng này.',
     topicLatest: 'Gần nhất', topicBest: 'Cao nhất', topicChange: 'so với lượt trước',
     topicReview: 'Xem bài', topicList: 'Xem các dạng Toán', topicLoad: 'Đang ghép câu hỏi từ ngân hàng…',
-    topicFailed: 'Chưa tải được bộ câu hỏi. Hãy thử lại.', topicRetryLoad: 'Tải lại bộ câu hỏi'
+    topicFailed: 'Chưa tải được bộ câu hỏi. Hãy thử lại.', topicRetryLoad: 'Tải lại bộ câu hỏi',
+    roadmap: 'Xem lộ trình ôn', topicLevel: ['Củng cố', 'Nâng cao'],
+    levelRule: 'Hai lượt củng cố liên tiếp đạt từ 80% sẽ mở bộ nâng cao cho dạng này.',
+    advancedRule: 'Bộ luyện ưu tiên câu nâng cao. Nếu đạt dưới 65%, lượt sau sẽ quay về củng cố.',
+    promoted: 'Bạn đã mở mức nâng cao cho dạng này.', resetLevel: 'Lượt tiếp theo sẽ củng cố lại dạng này.'
   } : {
     result: 'Exam results', submitted: 'Your exam was submitted.', expired: 'Time is up. Your exam was submitted automatically.',
     progress: (done, total) => `${done}/${total} questions complete`,
@@ -62,7 +66,11 @@
     topicProgress: 'Progress on this topic', topicEmpty: 'You have no practice results for this topic yet.',
     topicLatest: 'Latest', topicBest: 'Best', topicChange: 'since the previous set',
     topicReview: 'Review', topicList: 'View maths topics', topicLoad: 'Building a set from the question bank…',
-    topicFailed: 'The question set could not load. Please try again.', topicRetryLoad: 'Reload question set'
+    topicFailed: 'The question set could not load. Please try again.', topicRetryLoad: 'Reload question set',
+    roadmap: 'View study plan', topicLevel: ['Consolidation', 'Advanced'],
+    levelRule: 'Two consecutive consolidation sets at 80% or higher unlock advanced practice for this topic.',
+    advancedRule: 'This set prioritises advanced questions. A score below 65% moves the next set back to consolidation.',
+    promoted: 'You unlocked advanced practice for this topic.', resetLevel: 'The next set will consolidate this topic.'
   };
   const query = (name) => exam.querySelector(`[data-mock-${name}]`);
   const form = query('form');
@@ -84,6 +92,7 @@
   const specs = JSON.parse(query('keys').textContent);
   const questions = bindQuestions(form, specs);
   const historyHref = exam.querySelector('a[href$="#lich-su"]')?.href;
+  const roadmapHref = exam.querySelector('a[href$="#lo-trinh"]')?.href;
   const params = new URLSearchParams(location.search);
   const archiveId = params.get('lan-lam');
   const retryMode = params.get('luyen');
@@ -286,6 +295,7 @@
     retry.addEventListener('click', start);
     actions.append(link('#dap-an', L.all), retry);
     if (historyHref) actions.append(link(historyHref, L.history));
+    if (roadmapHref) actions.append(link(roadmapHref, L.roadmap));
     if (marks.some(lostMarks)) actions.append(link(attemptUrl(attempt.id, 'tap'), L.retryMisses));
     renderSummary(result, L.result, record);
     result.append(status, actions);
@@ -427,7 +437,7 @@
     const history = element('ol', '');
     history.reversed = true;
     for (const entry of [...runs].reverse()) {
-      const row = element('li', dateFormat.format(entry.submittedAt) + ' · ' +
+      const row = element('li', dateFormat.format(entry.submittedAt) + ' · ' + L.topicLevel[(entry.level || 1) - 1] + ' · ' +
         points(entry.score) + '/' + points(entry.max) + ' (' + percent(entry) + '%) · ');
       row.append(link(attemptUrl(entry.id), L.topicReview));
       history.append(row);
@@ -435,7 +445,7 @@
     container.replaceChildren(title, summary, history);
   }
 
-  function chooseTopicQuestions(pool, runs, examId, previous) {
+  function chooseTopicQuestions(pool, runs, examId, previous, level) {
     const byRef = new Map(pool.map((item) => [item.ref, item.variant]));
     const used = new Map();
     for (const [index, run] of runs.entries()) {
@@ -444,14 +454,19 @@
     for (const item of previous) used.set(item.variant, runs.length + 1);
     const candidates = pool.filter((item) => !item.exclude.includes(examId)).map((item) => ({ item, order: Math.random() }));
     const own = (item) => item.ref.startsWith(examId + '/');
+    const preferred = (item) => (item.level || 1) === level;
     candidates.sort((a, b) => (used.get(a.item.variant) || 0) - (used.get(b.item.variant) || 0) ||
-      Number(own(b.item)) - Number(own(a.item)) || a.order - b.order);
+      Number(preferred(b.item)) - Number(preferred(a.item)) || Number(own(b.item)) - Number(own(a.item)) || a.order - b.order);
     const chosen = new Map();
+    for (const { item } of candidates) {
+      if (preferred(item) && !chosen.has(item.variant)) chosen.set(item.variant, item);
+      if (chosen.size === 3) break;
+    }
     for (const { item } of candidates) {
       if (!chosen.has(item.variant)) chosen.set(item.variant, item);
       if (chosen.size === 5) break;
     }
-    return [...chosen.values()];
+    return [...chosen.values()].sort((a, b) => (a.level || 1) - (b.level || 1));
   }
 
   function topicBatch(batch, numberHint) {
@@ -471,6 +486,7 @@
       const card = element('section', '');
       card.id = 'cau-' + no;
       card.dataset.mockRef = item.ref;
+      card.dataset.mockDifficulty = item.level || 1;
       card.className = 'box box-exercise';
       const heading = element('h3', label);
       heading.className = 'box-title';
@@ -510,6 +526,7 @@
     const listUrl = historyHref?.replace('#lich-su', '#luyen-theo-dang');
     target.replaceChildren(title);
     if (listUrl) target.append(link(listUrl, L.topicList));
+    if (roadmapHref) target.append(' · ', link(roadmapHref, L.roadmap));
     if (!Object.hasOwn(studyTopics, topic)) {
       target.append(element('p', L.topicFailed));
       return;
@@ -522,6 +539,7 @@
     let runs = [];
     let previous = [];
     let displayNumber = 0;
+    const levelAfter = (runs) => window.lmMockRoadmap?.levelAfter(runs) || 1;
 
     async function refresh() {
       const current = ++displayNumber;
@@ -532,7 +550,8 @@
     }
 
     function generate(focus = false) {
-      const batch = chooseTopicQuestions(pool, runs, examId, previous);
+      const level = levelAfter(runs);
+      const batch = chooseTopicQuestions(pool, runs, examId, previous, level);
       previous = batch;
       if (!batch.length) {
         activity.replaceChildren(element('p', L.topicFailed));
@@ -567,7 +586,7 @@
         const paperId = [examId, locale, hash].join(':');
         const elapsed = Math.max(0, submittedAt - startedAt);
         const record = {
-          id: crypto.randomUUID(), exam: examId, paper: paperId, topic, refs: batch.map((item) => item.ref),
+          id: crypto.randomUUID(), exam: examId, paper: paperId, topic, level, refs: batch.map((item) => item.ref),
           submittedAt, elapsed: elapsed <= 180 * 60000 ? elapsed : null,
           expired: false, answers, marks, score: marks.reduce((total, score) => total + score.earned, 0), max: marks.length * 100
         };
@@ -591,6 +610,9 @@
         const actions = element('div', '');
         actions.className = 'mock-actions';
         actions.append(link('#dap-an', L.all), next);
+        if (roadmapHref) actions.append(link(roadmapHref, L.roadmap));
+        const upcoming = levelAfter([...runs, record]);
+        if (upcoming !== level) summary.append(element('p', upcoming === 2 ? L.promoted : L.resetLevel));
         summary.append(status, actions);
         summary.hidden = false;
         panel.after(solutions);
@@ -601,7 +623,9 @@
       panel.addEventListener('keydown', (event) => {
         if (event.key === 'Enter' && !event.isComposing && event.target.matches('input[type="text"]')) event.preventDefault();
       });
-      activity.replaceChildren(element('p', L.topicSize(batch.length)), summary, panel);
+      const display = element('p', L.topicLevel[level - 1] + ' · ' + L.topicSize(batch.length));
+      display.dataset.mockPracticeLevel = level;
+      activity.replaceChildren(display, element('p', level === 2 ? L.advancedRule : L.levelRule), summary, panel);
       renderMath(qset);
       if (focus) {
         panel.tabIndex = -1;
@@ -752,7 +776,7 @@
       const details = element('section', '');
       details.className = 'box box-note mock-result';
       const label = record.topic && studyTopics[record.topic];
-      renderSummary(details, label ? L.topicArchived + ' · ' + label : L.archived, record);
+      renderSummary(details, label ? L.topicArchived + ' · ' + label + ' · ' + L.topicLevel[(record.level || 1) - 1] : L.archived, record);
       const actions = element('div', '');
       actions.className = 'mock-actions';
       actions.append(link('#dap-an', L.all), label ? link(topicUrl(record.topic), L.topicNext) : back);
