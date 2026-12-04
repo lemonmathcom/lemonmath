@@ -15,7 +15,7 @@ leaves the answers out), printing gives one sheet per page; My classes shows the
 set, keeps them when the board refreshes, hides them on a later visit until asked, and works on a phone.
 Needs Python Playwright, Chrome (CHROME=/path/to/chrome) and pdfinfo (poppler-utils).
 """
-import json, os, subprocess, sys, tempfile, time, urllib.request
+import json, os, re, subprocess, sys, tempfile, time, urllib.request
 from playwright.sync_api import sync_playwright
 
 args = sys.argv[1:]
@@ -58,9 +58,15 @@ def builder(br, lang):
         page.click('#tq-make'); page.wait_for_selector('#tq-out .lp-page', timeout=30000); enabled(page, '#tq-out')
         return page.locator('#tq-out .lp-page').count(), page.locator('#tq-out .lp-page[data-key]').count()
     n, nk = make('g12', 20, 4, 6, 2, False)
-    feet = page.evaluate('Array.from(document.querySelectorAll("#tq-out .lp-foot span:last-child")).map(f => f.textContent)')
+    headers = page.locator('#tq-out .tq-head .tq-code').all_text_contents()
+    codes = [header.rsplit(' ', 1)[-1] for header in headers]
+    feet = page.locator('#tq-out .lp-page:not([data-key]) .lp-foot span:last-child').all_text_contents()
     v = {'vi': 'Mã đề thi', 'en': 'Test code'}[lang]
-    check(any(f.endswith(v + ' 0101') for f in feet) and any(f.endswith(v + ' 0102') for f in feet) and nk >= 1, 'builder: %d pages, versions 0101 and 0102 on their own pages, %d of answers' % (n, nk))
+    check(len(codes) == len(set(codes)) == 2 and all(re.fullmatch(r'1[0-9]{3}', c) for c in codes), 'builder: two distinct codes in 1000–1999')
+    check({f.rpartition(f' - {v} ')[2] for f in feet} == set(codes), 'builder: each test page footer has a generated code')
+    key_label = {'vi': 'Đáp án mã đề', 'en': 'Answers, version'}[lang]
+    key_headings = page.locator('#tq-out .lp-page[data-key] h3.tq-part').all_text_contents()
+    check(nk >= 1 and key_headings == [f'{key_label} {c}' for c in codes], 'builder: answer key matches the generated codes')
     check(overfull(page, '#tq-out') == 0, 'builder: no page overfull')
     orphans = page.evaluate('Array.from(document.querySelectorAll("#tq-out .lp-body")).filter(b => b.lastElementChild && b.lastElementChild.classList.contains("tq-part")).length')
     check(orphans == 0, 'builder: no part heading alone at the foot of a page')

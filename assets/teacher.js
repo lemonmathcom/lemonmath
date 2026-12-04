@@ -440,9 +440,10 @@
       if (!total) { msg.textContent = pmsg.textContent = notes.length > (h ? 1 : 0) ? notes.slice(h ? 1 : 0).join(' ') : T.needCount; return; }
       var codes = +$('#tq-codes').value, withExpl = $('#tq-expl').checked, shuf = $('#tq-shuf').checked && !withExpl;
       var title = $('#tq-title').value.trim() || T.titleV, sub = $('#tq-sub').value.trim();
+      var examCodes = shuffle(Array.from({ length: 1000 }, function (_, i) { return String(1000 + i); }));
       var docs = [], keys = [];
       for (var c = 0; c < codes; c++) {
-        var code = String(101 + c).padStart(4, '0'), blocks = [], key = { code: codes > 1 ? code : '', parts: [] }, seq = 0;
+        var code = examCodes[c], blocks = [], key = { code: codes > 1 ? code : '', parts: [] }, seq = 0;
         blocks.push('<header class="tq-head"><h2>' + esc(title) + '</h2>' + (sub ? '<p>' + esc(sub) + '</p>' : '') +
           '<p class="tq-fields"><span>' + (vi ? 'Họ, tên thí sinh' : 'Candidate name') + ': <i></i></span><span>' + (vi ? 'Số báo danh' : 'Candidate number') + ': <i></i></span><b class="tq-code">' + T.code + ': ' + code + '</b></p></header>');
         kinds().forEach(function (k) {
