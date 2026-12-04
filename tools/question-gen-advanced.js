@@ -369,7 +369,12 @@ const contextualPractice = {
   ...require('./question-gen-advanced-contexts-8-9.js')({ int, pick, f, numeric }),
   ...require('./question-gen-advanced-contexts-10-12.js')({ int, pick, f, numeric })
 };
-for (const groups of [supplementalPractice, priorityPractice, sparsePractice, appliedPractice, additionalForms, contextualPractice]) {
+const consolidationPractice = {
+  ...require('./question-gen-advanced-consolidation-6-8.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-consolidation-9.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-consolidation-10-12.js')({ int, pick, f, numeric })
+};
+for (const groups of [supplementalPractice, priorityPractice, sparsePractice, appliedPractice, additionalForms, contextualPractice, consolidationPractice]) {
   for (const [lesson, supplemental] of Object.entries(groups)) {
     advanced[lesson] = {
       ...advanced[lesson],
