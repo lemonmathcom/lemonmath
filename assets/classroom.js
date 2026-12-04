@@ -730,11 +730,13 @@
   }
 
   var SR = vi ? {
+    code: 'Mã học sinh', pin: 'PIN 4 số',
     link: 'Sao chép liên kết kết quả', copied: 'Đã sao chép liên kết kết quả.',
     shareHint: 'Học sinh vào mục Kết quả của em, rồi nhập mã học sinh và PIN 4 số đang dùng khi làm bài.',
     rosterXlsx: 'Tải danh sách Excel', rosterSheet: 'Danh sách lớp', rosterFile: 'danh-sach',
     rosterError: 'Chưa tải được tệp Excel. Thầy cô thử lại nhé.',
   } : {
+    code: 'Student code', pin: '4-digit PIN',
     link: 'Copy results link', copied: 'Results link copied.',
     shareHint: 'Students open My class results and enter their student code and the same 4-digit PIN they use for assignments.',
     rosterXlsx: 'Download class list (Excel)', rosterSheet: 'Class list', rosterFile: 'class-list',
