@@ -26969,5 +26969,313 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tncdbp",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-canh-dieu-bat-phuong-trinh-bac-nhat",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Bất phương trình bậc nhất một ẩn",
+    "sourcePath": "Lớp 09/SBT TOÁN Lớp 9 - Cánh Diều - TẬP 1.pdf",
+    "nguon": "Đỗ Đức Thái, Bài tập Toán 9 Cánh Diều tập 1, trang PDF 40–41 và 46–47. Đã đối chiếu lời giải với bản in. Một số bài được chuyển dạng.",
+    "questions": [
+      {
+        "sourceNumber": "12",
+        "type": "tf",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét việc thay $x=3$ vào các bất phương trình sau.",
+        "answer": "TFFT",
+        "solution": "Các vế trái của ba bất phương trình theo thứ tự là $-1$, $0{,}8$ và $-39$. Chỉ bất phương trình đầu thỏa dấu đã cho. Bất phương trình thứ tư có vế trái bằng $5$.",
+        "options": [
+          "$x=3$ thỏa $2x-7<0$.",
+          "$x=3$ thỏa $-0{,}3x+1{,}7\\le0$.",
+          "$x=3$ thỏa $-5x^2+2x>0$.",
+          "$x=3$ thỏa $x+2\\le5$."
+        ]
+      },
+      {
+        "sourceNumber": "13",
+        "type": "tl",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải các bất phương trình. a) $3x+7<-x+2$. b) $3(x+2)+0{,}5>4(x-1)$. c) $\\dfrac{x+1}{6}+\\dfrac{x+1}{12}\\ge\\dfrac{5x+5}{4}+\\dfrac1{15}$.",
+        "answer": "a) $x<-5/4$. b) $x<10{,}5$. c) $x\\le-16/15$.",
+        "solution": "Ở a), chuyển vế được $4x<-5$. Ở b), khai triển rồi chuyển vế được $10{,}5>x$. Ở c), vế trái bằng $(x+1)/4$. Trừ $(5x+5)/4$ ở cả hai vế được $-(x+1)\\ge1/15$. Đổi dấu và trừ $1$ cho kết quả đã nêu.",
+        "options": []
+      },
+      {
+        "sourceNumber": "14",
+        "type": "tf",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho $u\\le-1$. Xét các cận sau.",
+        "answer": "TTTF",
+        "solution": "Từ $u\\le-1$, nhân với $-3{,}2$ rồi cộng $3$ được $-3{,}2u+3\\ge6{,}2$. Nhân $2u-4\\le-6$ với $3/13$ cho cận thứ hai. Từ $5u-2\\le-7$, nhân với $-5$ và đổi chiều cho cận thứ ba. Tại $u=-1$, các cận đạt dấu bằng.",
+        "options": [
+          "$-3{,}2u+3\\ge6{,}2$.",
+          "$\\dfrac3{13}(2u-4)\\le-18/13$.",
+          "$-5(5u-2)\\ge35$.",
+          "$-5(5u-2)>35$ với mọi $u\\le-1$."
+        ]
+      },
+      {
+        "sourceNumber": "15",
+        "type": "sa",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Chi phí của một công ty là $80$ triệu đồng mỗi quý. Mỗi sản phẩm bán với giá $18\\,000$ đồng. Muốn tổng lợi nhuận bốn quý ít nhất $328$ triệu đồng, số sản phẩm bán trung bình mỗi quý phải đạt ít nhất bao nhiêu?",
+        "answer": "9000",
+        "solution": "Gọi $n$ là số sản phẩm bán trung bình mỗi quý. Lợi nhuận bốn quý là $4(18\\,000n-80\\,000\\,000)$. So sánh với $328\\,000\\,000$ rồi chia hai vế cho $4$, thu được $18\\,000n\\ge162\\,000\\,000$, nên $n\\ge9000$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "16",
+        "type": "tl",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Hộp chữ nhật loại I có chiều rộng $x$ cm, chiều dài $x+9$ cm, chiều cao $18$ cm. Hộp loại II có đáy $10$ cm nhân $15$ cm và chiều cao $x+1$ cm. Tìm $x>0$ nhỏ nhất để diện tích xung quanh của $25$ hộp loại I nhiều hơn của $20$ hộp loại II ít nhất $175$ dm².",
+        "answer": "$x=13$ cm.",
+        "solution": "Đổi $175$ dm² thành $17\\,500$ cm². Hiệu diện tích xung quanh là $25\\cdot2(2x+9)\\cdot18-20\\cdot2(10+15)(x+1)=800x+7100$ cm². Điều kiện $800x+7100\\ge17500$ tương đương $x\\ge13$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "17",
+        "type": "sa",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một mảnh đất hình thang có hai đáy dài $15$ m và $25$ m, chiều cao $18$ m. Phần dành riêng là hình bình hành có đáy $x$ m và chiều cao $18$ m, với $0<x<15$. Tìm $x$ lớn nhất để diện tích phần còn lại ít nhất $270$ m².\n\n![Khu đất hình thang có đáy 15 m, 25 m, cao 18 m và phần hình bình hành rộng x m](/assets/img/dropbox/tn9-sbtcd-bpt-hinhthang.png)",
+        "answer": "5",
+        "solution": "Diện tích hình thang là $(15+25)\\cdot18/2=360$ m². Diện tích hình bình hành là $18x$ m². Bất phương trình $360-18x\\ge270$ cho $x\\le5$. Giá trị $5$ thỏa điều kiện.",
+        "options": []
+      },
+      {
+        "sourceNumber": "18",
+        "type": "tl",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một tứ giác lồi có ba góc liên tiếp bằng $x$, $2x$, $3(x-10)$ độ, với $x>10$. Tìm khoảng giá trị của $x$. Hai góc $2x$ và $3(x-10)$ có thể bằng nhau không?",
+        "answer": "$35<x<65$. Hai góc không thể bằng nhau trong tứ giác lồi.",
+        "solution": "Góc còn lại bằng $390-6x$ độ. Để góc này dương cần $x<65$. Ở tứ giác lồi nó còn phải nhỏ hơn $180^\\circ$, nên $x>35$. Trong khoảng $35<x<65$, cả bốn góc đều dương và nhỏ hơn $180^\\circ$. Hai góc bằng nhau đòi hỏi $x=30$, ngoài khoảng này.",
+        "options": []
+      },
+      {
+        "sourceNumber": "19",
+        "type": "mc",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Minh có $120\\,000$ đồng, đã mua $5$ quyển vở giá $8\\,000$ đồng mỗi quyển. Loại vở còn lại giá $10\\,000$ đồng mỗi quyển. Minh mua được nhiều nhất bao nhiêu quyển loại còn lại?",
+        "answer": "C",
+        "solution": "Số tiền còn lại là $120\\,000-5\\cdot8\\,000=80\\,000$ đồng, đủ mua đúng $8$ quyển.",
+        "options": [
+          "$6$",
+          "$7$",
+          "$8$",
+          "$9$"
+        ]
+      },
+      {
+        "sourceNumber": "20",
+        "type": "sa",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Vòi thứ nhất cấp $60$ lít/phút vào bể rỗng. Cùng lúc, vòi thứ hai xả nước ra với lưu lượng bằng $1/3$ lưu lượng vòi cấp. Hỏi sau ít nhất bao nhiêu phút lượng nước trong bể đạt $1200$ lít?",
+        "answer": "30",
+        "solution": "Lưu lượng ròng bằng $60-60/3=40$ lít/phút. Điều kiện $40t\\ge1200$ cho $t\\ge30$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "tncdbk",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-canh-dieu-on-tap-chuong-bat-phuong-trinh",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Ôn cuối chương Bất đẳng thức và bất phương trình",
+    "sourcePath": "Lớp 09/SBT TOÁN Lớp 9 - Cánh Diều - TẬP 1.pdf",
+    "nguon": "Đỗ Đức Thái, Bài tập Toán 9 Cánh Diều tập 1, trang PDF 42–43 và 47–48. Đã đối chiếu lời giải với bản in. Một số bài được chuyển dạng.",
+    "questions": [
+      {
+        "sourceNumber": "23",
+        "type": "mc",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Giá trị nào mô tả đầy đủ điều kiện để nghiệm của phương trình $x-2=3m+4$ lớn hơn $3$?",
+        "answer": "C",
+        "solution": "Nghiệm của phương trình là $x=3m+6$. Do đó $x>3$ tương đương $3m>-3$, tức $m>-1$.",
+        "options": [
+          "$m>1$",
+          "$m<1$",
+          "$m>-1$",
+          "$m<-1$"
+        ]
+      },
+      {
+        "sourceNumber": "24",
+        "type": "mc",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tập nghiệm của bất phương trình $-\\dfrac{x+2}{5}+\\dfrac{x}{4}>1$ là gì?",
+        "answer": "B",
+        "solution": "Nhân hai vế với $20$ được $-4(x+2)+5x>20$. Thu gọn được $x>28$.",
+        "options": [
+          "$x<28$",
+          "$x>28$",
+          "$x<9$",
+          "$x>9$"
+        ]
+      },
+      {
+        "sourceNumber": "25",
+        "type": "tl",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "Chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Chứng minh $(a^2+1)(b^2+1)\\ge4ab$ với mọi số thực $a,b$. Khi nào có dấu bằng?",
+        "answer": "Dấu bằng tại $a=b=1$ hoặc $a=b=-1$.",
+        "solution": "Khai triển cho $(a^2+1)(b^2+1)-4ab=(ab-1)^2+(a-b)^2\\ge0$. Dấu bằng đòi hỏi $a=b$ và $ab=1$, nên $a=b=1$ hoặc $a=b=-1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "26",
+        "type": "tl",
+        "lesson": "g9/inequalities-and-properties",
+        "skill": "Chứng minh và vận dụng bất đẳng thức",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $0<a<b$ và $c>0$. Chứng minh $(a+c)/(b+c)>a/b$. Áp dụng để so sánh $M=(10^{2023}+1)/(10^{2024}+1)$ và $N=(10^{2022}+1)/(10^{2023}+1)$.",
+        "answer": "$M<N$.",
+        "solution": "Hiệu $(a+c)/(b+c)-a/b$ bằng $c(b-a)/(b(b+c))>0$. Nhân cả tử và mẫu của $N$ với $10$ cho $N=(10^{2023}+10)/(10^{2024}+10)$. Áp dụng kết quả với tử và mẫu của $M$ làm $a,b$ và $c=9$, được $N>M$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "27",
+        "type": "tf",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Theo bảng cước trong hình, nhóm A đi taxi $4$ chỗ quãng đường $45$ km, nhóm B đi taxi $7$ chỗ quãng đường $40$ km. Xét các phát biểu sau.\n\n![Bảng giá taxi: mở cửa 11.000 đồng cho cả hai xe; km 2–30 lần lượt 14.500 và 15.500 đồng/km; sau km 30 lần lượt 11.600 và 13.600 đồng/km](/assets/img/dropbox/tn9-sbtcd-bpt-cuoc-taxi.png)",
+        "answer": "TTTF",
+        "solution": "Nhóm A trả $11\\,000+29\\cdot14\\,500+15\\cdot11\\,600=605\\,500$ đồng. Nhóm B trả $11\\,000+29\\cdot15\\,500+10\\cdot13\\,600=596\\,500$ đồng. Nhóm A trả hơn nhóm B $9\\,000$ đồng.",
+        "options": [
+          "Nhóm A trả $605\\,500$ đồng.",
+          "Nhóm B trả $596\\,500$ đồng.",
+          "Nhóm A trả nhiều hơn nhóm B.",
+          "Hai nhóm trả chênh nhau hơn $10\\,000$ đồng."
+        ]
+      },
+      {
+        "sourceNumber": "28",
+        "type": "tl",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Giải các bất phương trình. a) $-3x+22<-13x+17$. b) $5(x-1)+0{,}7(2x+1)>1{,}4x+0{,}6$. c) $\\dfrac{x-1}{6}+\\dfrac{x+1}{2}\\le\\dfrac{3x-5}{4}+\\dfrac12$.",
+        "answer": "a) $x<-0{,}5$. b) $x>0{,}98$. c) $x\\ge13$.",
+        "solution": "Chuyển vế ở a) được $10x<-5$. Khai triển ở b) được $5x>4{,}9$. Nhân hai vế ở c) với $12$ cho $2(x-1)+6(x+1)\\le3(3x-5)+6$, tức $8x+4\\le9x-9$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "29",
+        "type": "sa",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một chuyến đi dài $1595$ km. Sau mỗi ngày trọn vẹn người đi đã đi thêm $295$ km. Sớm nhất sau bao nhiêu ngày trọn vẹn thì quãng đường còn lại ít hơn $415$ km?",
+        "answer": "5",
+        "solution": "Sau $t$ ngày trọn vẹn, trong khi chưa đến nơi, quãng đường còn lại là $1595-295t$. Điều kiện $1595-295t<415$ tương đương $t>4$. Giá trị nguyên nhỏ nhất là $5$, khi còn $120$ km.",
+        "options": []
+      },
+      {
+        "sourceNumber": "30",
+        "type": "sa",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cước gọi nội mạng là $1200$ đồng/phút và ngoại mạng là $2000$ đồng/phút. Một người đã gọi $90$ phút nội mạng. Với ngân sách $200\\,000$ đồng, người đó còn gọi được tối đa bao nhiêu phút ngoại mạng?",
+        "answer": "46",
+        "solution": "Cước nội mạng đã dùng là $90\\cdot1200=108\\,000$ đồng. Ngân sách còn lại là $92\\,000$ đồng, đủ trả cho $92\\,000/2000=46$ phút.",
+        "options": []
+      },
+      {
+        "sourceNumber": "31",
+        "type": "sa",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trang trại bán cà chua với giá $18\\,000$ đồng/kg và khoai tây với giá $25\\,000$ đồng/kg. Họ đã bán $400$ kg khoai tây. Để tổng doanh thu ít nhất $20{,}8$ triệu đồng, cần bán thêm ít nhất bao nhiêu kilôgam cà chua?",
+        "answer": "600",
+        "solution": "Tiền khoai tây là $10$ triệu đồng. Cần ít nhất $10{,}8$ triệu đồng từ cà chua. Chia cho $18\\,000$ đồng/kg được $600$ kg.",
+        "options": []
+      },
+      {
+        "sourceNumber": "32",
+        "type": "sa",
+        "lesson": "g9/linear-inequalities-one-unknown",
+        "skill": "Giải và vận dụng bất phương trình bậc nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Yến mạch giá $70\\,000$ đồng/kg và gạo lứt giá $30\\,000$ đồng/kg. Đã mua $1$ kg yến mạch. Với tổng ngân sách $190\\,000$ đồng, còn mua được tối đa bao nhiêu kilôgam gạo lứt?",
+        "answer": "4",
+        "solution": "Ngân sách còn $190\\,000-70\\,000=120\\,000$ đồng. Chia cho giá mỗi kilôgam gạo lứt được $4$ kg.",
+        "options": []
+      }
+    ]
   }
 ]
