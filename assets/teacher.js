@@ -429,11 +429,6 @@
       return res.sort(byLesson).slice(0, cap);
     }
 
-    function build() {
-      var ids = chosen(), picked = {}, notes = [], total = 0, h = hand();
-      if (!bank || !ids.length) { msg.textContent = pmsg.textContent = T.needLesson; return; }
-      if (mxOn()) mxSync();
-      var mine = h && pickedOf().length > 0;   // nothing ticked yet: the computer picks by the numbers above, as before
     var OPTION_ORDER = [0, 1, 2, 3];
     function makeVersions(items, mixOptions) {
       var count = +$('#tq-codes').value, mixQuestions = $('#tq-shuf-q').checked;
@@ -457,6 +452,11 @@
       });
     }
 
+    function build() {
+      var ids = chosen(), picked = {}, notes = [], total = 0, h = hand();
+      if (!bank || !ids.length) { msg.textContent = pmsg.textContent = T.needLesson; return; }
+      if (mxOn()) mxSync();
+      var mine = h && pickedOf().length > 0;   // nothing ticked yet: the computer picks by the numbers above, as before
       kinds().forEach(function (k) {
         picked[k] = mine ? pickedOf(k).sort(byLesson) : pick(k, ids, 60, notes);
         total += picked[k].length;
@@ -571,13 +571,13 @@
         } else ['mc', 'tf', 'sa'].forEach(function (k) { list = list.concat(pick(k, ids, caps[k], null, null, live)); });
         if (!list.length) { msg.textContent = L.noMc; return; }
         var bankId = gradeSel.value, title = ($('#tq-title').value || '').trim().slice(0, 80);
+        var versions = makeVersions(list, $('#tq-shuf').checked);
         btn.disabled = true;
         newPin(0).then(function (pin) {
           var layouts = versions.map(function (v) { return { ord: v.ord, perm: v.perm }; });
           return fb('PUT', pin + '/meta', { state: 'lobby', bank: bankId, lang: vi ? 'vi' : 'en', ids: list.map(function (it) { return it.ref; }), versions: layouts, assigned: true, min: 15, left: 0, title: title, t: { '.sv': 'timestamp' } })
             .then(function () { open({ pin: pin, bankId: bankId, items: list, codes: versions.map(function (v) { return v.code; }), assignments: {}, assigned: true, min: 15, state: 'lobby', left: 0 }); if (skip) msg.textContent = T.liveSkip(skip); });
         }).catch(fail).then(function () { btn.disabled = false; });
-        var versions = makeVersions(list, $('#tq-shuf').checked);
       }
       btn.addEventListener('click', function () { if (room) { ov.hidden = false; d.documentElement.classList.add('lv-open'); } else create(); });
 
@@ -619,13 +619,6 @@
         pollT = setInterval(poll, es ? 6000 : 3000); poll();   // the stream is the fast path; this keeps the board right if it stalls
       }
       function players() { return Object.keys(room.P).map(function (id) { var p = room.P[id] || {}; p.id = id; return p; }).filter(function (p) { return typeof p.n === 'string'; }).sort(function (a, b) { return (a.t || 0) - (b.t || 0); }); }
-      /* marks as in the graduation exam: 0.25 per multiple choice, up to 1 per true/false question (0.1, 0.25, 0.5, 1 for 1 to 4 right statements), 0.5 per short answer */
-      var MAXP = { mc: 0.25, tf: 1, sa: 0.5 };
-      function num(s) { s = String(s).replace(/\s/g, '').replace(',', '.'); return s === '' ? NaN : Number(s); }
-      function ans(p, i) { return p.a && p.a[i] != null ? String(p.a[i]) : ''; }
-      function has(it, a) { return it.y === 'tf' ? /[TF]/.test(a) : a.trim() !== ''; }
-      function tfRight(it, a) { var c = 0; for (var j = 0; j < 4; j++) if (a.charAt(j) === it.k.charAt(j)) c++; return c; }
-      function pts(it, a) {
       function assign(r, ps) {
         var counts = r.codes.map(function () { return 0; }), changes = {};
         if (!counts.length) return changes;
@@ -649,6 +642,13 @@
           Object.assign(r.assignments, changes); r.pendingAssignments = null;
         }, function () {}).finally(function () { r.assigning = null; if (!r.pendingAssignments && room === r) draw(); });
       }
+      /* marks as in the graduation exam: 0.25 per multiple choice, up to 1 per true/false question (0.1, 0.25, 0.5, 1 for 1 to 4 right statements), 0.5 per short answer */
+      var MAXP = { mc: 0.25, tf: 1, sa: 0.5 };
+      function num(s) { s = String(s).replace(/\s/g, '').replace(',', '.'); return s === '' ? NaN : Number(s); }
+      function ans(p, i) { return p.a && p.a[i] != null ? String(p.a[i]) : ''; }
+      function has(it, a) { return it.y === 'tf' ? /[TF]/.test(a) : a.trim() !== ''; }
+      function tfRight(it, a) { var c = 0; for (var j = 0; j < 4; j++) if (a.charAt(j) === it.k.charAt(j)) c++; return c; }
+      function pts(it, a) {
         if (!has(it, a)) return 0;
         if (it.y === 'mc') return a === it.k ? 0.25 : 0;
         if (it.y === 'tf') return [0, 0.1, 0.25, 0.5, 1][tfRight(it, a)];
@@ -693,7 +693,9 @@
           $('#lv-names', ov).innerHTML = ps.map(function (p) { return '<span>' + esc(p.n) + '</span>'; }).join('');
           return;
         }
+        assignLate(room, ps);
         var show = room.reveal || st === 'end', done = ps.filter(function (p) { return p.d; }).length;
+        var showCode = st === 'end' && room.codes.length > 0;
         cnt.textContent = ps.length + ' ' + L.joined + ' · ' + done + ' ' + L.done;
         ps.forEach(function (p, i) { p.i = i; });
         if (show) ps = ps.slice().sort(function (a, b) { return total(b) - total(a) || a.i - b.i; });
@@ -704,9 +706,7 @@
             return '<tr><td>' + (r + 1) + '</td><td class="l">' + who(p, p.i) + (p.d ? ' <span class="lv-done" title="' + L.done + '">✓</span>' : '') + '</td>' + (showCode ? '<td>' + esc(code || '—') + '</td>' : '') + room.items.map(function (it, i) {
               var a = ans(p, i), on = has(it, a), g = on ? pts(it, a) / MAXP[it.y] : 0;
               return '<td class="' + (!on ? '' : !show ? 'on' : g === 1 ? 'ok' : g === 0 ? 'no' : 'half') + '">' + (show && on ? (it.y === 'mc' ? a : it.y === 'tf' ? tfRight(it, a) + '/4' : g ? '✓' : '✗') : '') + '</td>';
-        assignLate(room, ps);
             }).join('') + (show ? '<td class="s">' + fmt(s10(p), 1) + '</td>' : '') + '</tr>';
-        var showCode = st === 'end' && room.codes.length > 0;
           }).join('') + '</tbody>' + (show && ps.length ? '<tfoot><tr><td></td><td class="l"' + (showCode ? ' colspan="2"' : '') + '>' + L.right + '</td>' + okBy.map(function (c) { var pc = Math.round(100 * c / ps.length); return '<td class="' + (pc < 50 ? 'lo' : '') + '">' + pc + '</td>'; }).join('') + '<td></td></tr></tfoot>' : '');
         var stats = $('#lv-stats', ov);
         if (st === 'end' && ps.length) {
