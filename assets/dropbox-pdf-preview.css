@@ -118,3 +118,9 @@
 }
 
 .dropbox-pdf-scroll:focus-visible { outline-offset: -3px; }
+
+@media (max-width: 760px) {
+  html { overflow-x: clip; }
+  .spread { overflow-x: clip; }
+  .spread-in > div { width: 100%; overflow-wrap: anywhere; }
+}
