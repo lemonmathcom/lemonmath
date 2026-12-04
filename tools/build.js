@@ -1079,7 +1079,7 @@ function classroomPage(lang) {
     '<p><a href="' + relDir(d, studentResultsDir(lang)) + '">' + esc(T.studentResults) + '</a></p>\n' +
     '<div id="cr-app" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-hw="' + esc(abs(homeworkDir(lang))) + '" data-sc="' + relDir(d, teachersDir(lang)) + '" hidden></div>\n' +
     '<template id="cr-qr">' + qrSvg(abs(homeworkDir(lang))) + '</template></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/classroom.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/student-report.js', 'assets/classroom.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.teachers, url: abs(teachersDir(lang)) }, { name: T.crTitle, url: abs(d) }])] }), null);
 }
 
@@ -1095,9 +1095,9 @@ function homeworkPage(lang) {
 function studentResultsPage(lang) {
   const T = UI[lang], d = studentResultsDir(lang), alt = studentResultsDir(other(lang));
   const body = '<article class="lesson about"><h1>' + esc(T.studentResults) + '</h1>\n<noscript><p class="soon-note">' +
-    esc(T.noJs) + '</p></noscript>\n<div id="cr-app" data-api="' + esc(API_URL) + '" data-student-report hidden></div></article>';
+    esc(T.noJs) + '</p></noscript>\n<div id="cr-app" data-api="' + esc(API_URL) + '" data-hw="' + relDir(d, homeworkDir(lang)) + '" data-student-report hidden></div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.studentResults + ' | ' + site.name,
-    description: T.studentResultsDesc, body, noindex: true, scripts: ['assets/classroom.js'] }), null, true);
+    description: T.studentResultsDesc, body, noindex: true, scripts: ['assets/student-report.js', 'assets/classroom.js'] }), null, true);
 }
 
 /* "My progress": the student's journey, worked out in the browser from what this browser kept (assets/journey.js).
@@ -1113,9 +1113,10 @@ function journeyPage(lang) {
   fs.writeFileSync(path.join(OUT, d, 'lessons.json'), JSON.stringify(data));
   const body = '<article class="lesson about journey"><h1>' + esc(T.jrTitle) + '</h1>\n<p class="lead">' + esc(T.jrLead) + '</p>\n<p class="jr-more">🏟️ <a href="' + relDir(d, arenaDir(lang)) + '">' + esc(T.arTitle) + '</a>' + (API_URL ? ' · 👥 <a href="' + relDir(d, groupsDir(lang)) + '">' + esc(T.grTitle) + '</a>' : '') + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     '<div id="jr-app" data-api="' + esc(API_URL) + '" data-home="' + relDir(d, homeDir(lang)) + '" data-parents="' + relDir(d, parentsDir(lang)) +
-    '" data-mocks="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '#lich-su" hidden></div></article>';
+    '" data-mocks="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '#lich-su"' +
+    (API_URL ? ' data-classwork="' + relDir(d, homeworkDir(lang)) + '"' : '') + ' hidden></div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.jrTitle + ' | ' + site.name, description: T.jrDesc, body, noindex: true,
-    scripts: API_URL ? ['assets/vietnam-mock-history.js', 'assets/journey.js'] : ['assets/journey.js'] }), null, true);
+    scripts: API_URL ? ['assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/journey.js'] : ['assets/journey.js'] }), null, true);
 }
 
 /* Lemon Arena: quick maths games, today's challenge, rooms with friends (assets/arena.js). Rooms use the live-class
@@ -1459,6 +1460,7 @@ function writePwa() {
     '/assets/fonts/baloo-2-latin-800-normal.woff2', '/assets/fonts/baloo-2-vietnamese-800-normal.woff2',
     '/assets/document-settings.css', '/assets/document-settings.js', '/assets/lemonmath-mark.svg', '/assets/question-bank-qr.js',
     '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];
+  if (API_URL) core.push('/assets/student-report.js');
   if (HYBRID) core.push('/assets/katex/katex.min.js', '/assets/math.js'); // pages draw part of their formulas in the browser, also offline
   const h = crypto.createHash('sha1');
   const tpl = fs.readFileSync(path.join(__dirname, 'sw.template.js'), 'utf8');

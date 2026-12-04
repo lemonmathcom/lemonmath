@@ -506,8 +506,10 @@ function reportPayload({ weeks, roster, assignments, attempts, now, personal }) 
 
 async function classReportData(env, classId, studentId = null) {
   const now = Date.now(), weeks = reportWeeks(now);
+  const lastEnd = weeks[weeks.length - 1].end;
+  const reportPeriods = studentId === null ? weeks : weeks.concat({ start: lastEnd, end: Infinity });
   const scope = 'a.class_id = ? AND a.close_at >= ? AND a.close_at < ? AND a.open_at <= ? AND a.purge_at >= ?';
-  const args = [classId, weeks[0].start, weeks[weeks.length - 1].end, now, now];
+  const args = [classId, weeks[0].start, studentId === null ? lastEnd : Number.MAX_SAFE_INTEGER, now, now];
   const due = 'MIN(a.close_at, CASE WHEN a.duration_min > 0 THEN x.started_at + a.duration_min * ? ELSE a.close_at END) + ? < ?';
   const [roster, assignments, attempts] = await env.DB.batch([
     env.DB.prepare('SELECT id, no, name, joined_at FROM students WHERE class_id = ? AND active = 1 AND (? IS NULL OR id = ?) ORDER BY no').bind(classId, studentId, studentId),
@@ -542,7 +544,7 @@ async function classReportData(env, classId, studentId = null) {
       }
     }
   }
-  return { now, weeks, roster: roster.results, assignments: assignments.results, attempts: attempts.results, personal: studentId !== null };
+  return { now, weeks: reportPeriods, roster: roster.results, assignments: assignments.results, attempts: attempts.results, personal: studentId !== null };
 }
 
 const studentReportProof = async (env, id) => (await hmac(env, 'student-report-link:' + id)).slice(0, 32);
@@ -618,15 +620,18 @@ async function studentReportLookup(req, env) {
 async function personalReport(env, student, errorCode) {
   const report = reportPayload(await classReportData(env, student.class_id, student.id));
   if (!report.roster.length) fail(403, errorCode);
+  const weeks = report.weeks.map((week) => {
+    const row = week.students[0];
+    const work = new Map(week.work.map(({ code, title, mode, close_at }) => [code, { title, mode, close_at }]));
+    return { start: week.start, end: week.end, average: row.average, test_count: row.test_count,
+      homework: row.homework, results: row.results.map((result) => ({ ...work.get(result.code), ...result })) };
+  });
+  const upcoming = weeks.pop().results;
   return json({
     student: { name: report.roster[0].name, code: studentCode(student.student_code_prefix, student.no) },
     class_name: student.class_name,
-    weeks: report.weeks.map((week) => {
-      const row = week.students[0];
-      const work = new Map(week.work.map(({ code, title, mode, close_at }) => [code, { title, mode, close_at }]));
-      return { start: week.start, end: week.end, average: row.average, test_count: row.test_count,
-        homework: row.homework, results: row.results.map(({ code, ...result }) => ({ ...work.get(code), ...result })) };
-    })
+    weeks,
+    upcoming
   });
 }
 

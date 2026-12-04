@@ -118,6 +118,7 @@
   function band(s) { return s < PASS ? 'b0' : s < WEAK ? 'b1' : s < GOOD ? 'b2' : 'b3'; }
 
   var DATA = null, IDX = Object.create(null), viewing = null;     // viewing: { doc, at } when a parent looks at a child's journey
+  var classwork = null;
 
   function indexLessons() {
     DATA.tracks.forEach(function (tr, ti) {
@@ -326,6 +327,7 @@
   function render() {
     var doc = viewing ? viewing.doc : J.doc(), now = Date.now(), A = analyse(doc, now), out = '';
     var range = $('#jr-range', app);
+    var focused = classwork && classwork.contains(d.activeElement) ? d.activeElement : null;
     if (viewing) out += '<p class="jr-viewbar"><span>' + esc(T.parentBar(doc.nick, fWhen(viewing.at))) + '</span> <button type="button" class="tool-link" id="jr-exit">' + T.exitView + '</button></p>';
     var any = A.log.length || Object.keys(doc.done || {}).some(function (k) { return doc.done[k] > 0; });
 
@@ -349,6 +351,7 @@
     out += '</section>';
 
     out += weeklyScores(A) + feedbackPanels(A);
+    if (API && !viewing && window.lmStudentReport) out += '<div id="jr-classwork-slot"></div>';
 
     if (any) {
       var touched = Object.create(null);
@@ -404,6 +407,17 @@
     if (API && !viewing) out += '<section class="jr-sec jr-save" id="jr-save">' + saveHtml() + '</section>';
     else if (API && viewing) out += '<p class="jr-forget"><button type="button" class="tool-link" id="jr-forget">' + T.forget + '</button></p>';
     app.innerHTML = out;
+    var slot = $('#jr-classwork-slot', app);
+    if (slot) {
+      if (!classwork) {
+        classwork = d.createElement('section');
+        classwork.className = 'jr-sec jr-classwork';
+        classwork.id = 'jr-classwork';
+        window.lmStudentReport.mount(classwork, { api: API, homework: app.getAttribute('data-classwork'), journey: true });
+      }
+      slot.replaceWith(classwork);
+      if (focused && classwork.contains(focused)) focused.focus({ preventScroll: true });
+    } else classwork = null;
     bind();
     bindHistory(A, range && range.value);
   }

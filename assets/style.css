@@ -1181,8 +1181,16 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 .cr-personal-week .cr-report-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 14px; }
 .cr-personal-work { list-style: none; margin: 8px 0 0; padding: 0; }
 .cr-personal-work li { display: flex; justify-content: space-between; gap: 6px 14px; padding: 8px 0; border-bottom: 1px solid var(--line); }
-.cr-personal-work li > :last-child { flex: none; text-align: right; }
+.cr-personal-work li > :first-child { min-width: 0; overflow-wrap: anywhere; }
+.cr-personal-work li > :last-child { flex: 0 0 auto; max-width: 44%; text-align: right; }
 .cr-personal-work small { display: block; color: var(--muted); }
+.cr-personal-work .cr-personal-status.risk { color: var(--report-risk); font-weight: 800; }
+.cr-personal-student { overflow-wrap: anywhere; }
+.cr-student-report .cr-report-filters { margin: 0; }
+.cr-student-report .cr-report-filters label { flex: 1 1 11rem; min-width: 0; }
+.cr-student-report .cr-personal-retention { margin: 0; }
+.journey .jr-classwork { border-inline-start: 4px solid var(--lemon); }
+.journey .jr-classwork h2 { margin: 0; }
 .cr-stu .cr-act { white-space: normal; }
 @media (max-width: 560px) {
   .cr-stu thead { display: none; }

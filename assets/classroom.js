@@ -261,9 +261,6 @@
   var timer = 0;
   function go(h) { if (location.hash === h) render(); else location.hash = h; }
   window.addEventListener('hashchange', render);
-  window.addEventListener('pageshow', function (event) {
-    if (event.persisted && (directReport || location.hash.startsWith('#/ket-qua/'))) render();
-  });
   function render() {
     clearInterval(timer);
     if (directReport) { studentReportView(); return; }
@@ -666,98 +663,23 @@
   }
 
   var SR = vi ? {
-    title: 'Kết quả của em', link: 'Sao chép liên kết kết quả', copied: 'Đã sao chép liên kết kết quả.',
+    link: 'Sao chép liên kết kết quả', copied: 'Đã sao chép liên kết kết quả.',
     shareHint: 'Học sinh vào mục Kết quả của em, rồi nhập mã học sinh và PIN 4 số đang dùng khi làm bài.',
-    code: 'Mã học sinh', pin: 'PIN 4 số', open: 'Xem kết quả', lock: 'Đóng kết quả',
     rosterXlsx: 'Tải danh sách Excel', rosterSheet: 'Danh sách lớp', rosterFile: 'danh-sach',
     rosterError: 'Chưa tải được tệp Excel. Thầy cô thử lại nhé.',
-    hint: 'Nhập PIN 4 số em đang dùng khi làm bài trên Lemonmath.',
-    lookupHint: 'Nhập mã học sinh hiện cạnh tên em trên trang Làm bài và PIN 4 số em vẫn dùng.',
-    credentials: 'Mã học sinh hoặc PIN chưa đúng. Em có thể xem mã hiện tại bên cạnh tên trên trang Làm bài.',
-    badPin: 'PIN chưa đúng. Em kiểm tra lại mã giáo viên đã cấp.',
-    badLink: 'Liên kết này không mở được. Em xin lại liên kết cá nhân từ giáo viên.',
-    wait: 'Em đã thử nhiều lần. Hãy thử lại sau tối đa một giờ.',
-    lookupWait: 'Em đã thử nhiều lần. Hãy thử lại vào ngày mai.',
-    optional: 'Tự nguyện', noWork: 'Tuần này em chưa có bài nào trong báo cáo.',
-    retention: 'Kết quả hiển thị trong 4 tuần gần đây. Mỗi bài được lưu 30 ngày sau khi đóng.'
   } : {
-    title: 'My class results', link: 'Copy results link', copied: 'Results link copied.',
+    link: 'Copy results link', copied: 'Results link copied.',
     shareHint: 'Students open My class results and enter their student code and the same 4-digit PIN they use for assignments.',
-    code: 'Student code', pin: '4-digit PIN', open: 'View results', lock: 'Close results',
     rosterXlsx: 'Download class list (Excel)', rosterSheet: 'Class list', rosterFile: 'class-list',
     rosterError: 'Could not download the Excel file. Please try again.',
-    hint: 'Enter the same 4-digit PIN you use for assignments on Lemonmath.',
-    lookupHint: 'Enter the student code shown next to your name on the homework page and the same 4-digit PIN.',
-    credentials: 'The student code or PIN does not match. You can find your current code next to your name on the homework page.',
-    badPin: 'That PIN does not match. Check the PIN your teacher gave you.',
-    badLink: 'This link cannot be opened. Ask your teacher for your personal link.',
-    wait: 'Too many tries. Try again in up to one hour.',
-    lookupWait: 'Too many tries. Try again tomorrow.',
-    optional: 'Optional', noWork: 'There is no work in your report for this week.',
-    retention: 'The report shows the last four weeks. Each assignment is kept for 30 days after closing.'
   };
 
   function studentCode(c, s) { return (c.student_code_prefix || c.name) + '-' + String(s.no).padStart(2, '0'); }
 
   function studentReportView(sid, proof) {
-    var panel = el('section', 'tool cr-report cr-student-report');
+    var panel = el('section', 'tool');
     app.replaceChildren(panel);
-    if (!directReport && (!/^[a-z0-9]{12}$/.test(sid || '') || !/^[0-9a-f]{32}$/.test(proof || ''))) {
-      panel.innerHTML = '<h2>' + SR.title + '</h2><p role="alert">' + SR.badLink + '</p>';
-      return;
-    }
-    function unlock() {
-      panel.innerHTML = (directReport ? '' : '<h2>' + SR.title + '</h2>') +
-        '<form class="jn-form cr-student-pin"><p>' + (directReport ? SR.lookupHint : SR.hint) + '</p>' +
-        (directReport ? '<label>' + SR.code + '<input name="studentCode" type="text" placeholder="8A1-01" maxlength="141" required autocomplete="off" autocapitalize="characters" spellcheck="false"></label>' : '') +
-        '<label>' + SR.pin + '<input type="password" name="pin" inputmode="numeric" required maxlength="4" pattern="[0-9]{4}" autocomplete="off"></label>' +
-        '<button class="btn" type="submit">' + SR.open + '</button><p class="tool-msg" role="status"></p></form>';
-      var form = $('form', panel), button = $('button[type="submit"]', form), message = $('[role="status"]', form);
-      form.addEventListener('submit', function (event) {
-        event.preventDefault();
-        busy(button, true);
-        message.textContent = T.loading;
-        var pin = form.elements.pin.value;
-        var payload = directReport ? { code: form.elements.studentCode.value, pin: pin } : { sid: sid, proof: proof, pin: pin };
-        fetch(API + '/v1/student-report' + (directReport ? '/lookup' : ''), {
-          method: 'POST', cache: 'no-store', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload)
-        }).then(function (response) {
-          return response.json().then(function (result) { if (!response.ok) throw result; return result; });
-        }).then(function (result) { if (panel.isConnected) show(result); }).catch(function (error) {
-          if (!panel.isConnected) return;
-          busy(button, false);
-          var errors = { bad_pin: SR.badPin, bad_student_credentials: SR.credentials, bad_report_link: SR.badLink,
-            too_many: directReport ? SR.lookupWait : SR.wait, server: T.errs.server };
-          message.textContent = errors[error && error.error] || T.errs.offline;
-        });
-      });
-    }
-    function show(result) {
-      panel.innerHTML = '<div class="cr-report-head"><div>' + (directReport ? '' : '<h2>' + SR.title + '</h2>') + '<p class="tool-mini">' +
-        esc(result.student.name) + ' · ' + esc(result.student.code) + '</p></div><button class="btn btn-outline" type="button" id="cr-report-lock">' + SR.lock + '</button></div>' +
-        '<div class="cr-report-trend"><h3>' + R.trend + '</h3><div class="cr-report-weeks">' + result.weeks.map(function (week, i) {
-          return '<button type="button" class="cr-report-week" data-week="' + i + '" aria-pressed="false"><span class="cr-report-date">' +
-            esc(reportRange(week)) + '</span><strong>' + reportScore(week.average) + '</strong></button>';
-        }).join('') + '</div></div><div class="cr-personal-week" aria-live="polite"></div><p class="tool-mini">' + SR.retention + '</p>';
-      var buttons = $$('.cr-report-week', panel);
-      $('#cr-report-lock', panel).addEventListener('click', function () { unlock(); $('input', panel).focus(); });
-      buttons.forEach(function (button) { button.addEventListener('click', function () { draw(Number(button.dataset.week)); }); });
-      function draw(index) {
-        var week = result.weeks[index], hw = week.homework;
-        var statuses = { submitted: R.submitted, pending: R.pending, overdue: R.missing, optional: SR.optional };
-        buttons.forEach(function (button, i) { button.setAttribute('aria-pressed', String(i === index)); });
-        $('.cr-personal-week', panel).innerHTML = '<div class="cr-report-metrics">' +
-          '<div class="cr-report-metric"><span>' + R.score + '</span><strong>' + reportScore(week.average) + '</strong><small>' + week.test_count + ' ' + R.graded + '</small></div>' +
-          '<div class="cr-report-metric"><span>' + R.homework + '</span><strong>' + hw.submitted + '/' + hw.assigned + '</strong><small>' + hw.overdue + ' ' + R.overdue + '</small></div></div>' +
-          '<h3>' + R.perWork + '</h3>' + (week.results.length ? '<ul class="cr-personal-work">' + week.results.map(function (work) {
-            return '<li><div><strong>' + esc(work.title) + '</strong><small>' + esc(T.modes[work.mode] || '') + ' · ' + esc(reportTime.format(work.close_at)) +
-              '</small></div><div><strong>' + (work.score == null ? '' : reportScore(work.score)) + '</strong><small>' + statuses[work.status] + '</small></div></li>';
-          }).join('') + '</ul>' : '<p class="cr-empty">' + SR.noWork + '</p>');
-      }
-      draw(result.weeks.length - 1);
-    }
-    unlock();
+    window.lmStudentReport.mount(panel, { api: API, homework: HW, access: directReport ? null : { sid: sid, proof: proof } });
   }
 
   function studentsTab(c, students) {

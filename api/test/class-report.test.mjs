@@ -289,3 +289,32 @@ test('class and roster writes allocate distinct codes across concurrent requests
   assert.deepEqual(latest.students.map((s) => s.no), Array.from({ length: 19 }, (_, i) => i + 1));
   assert.equal(latest.class.student_code_prefix, first.class.student_code_prefix);
 });
+
+test('personal results include open work due after this week without changing the four weekly reports', async (t) => {
+  t.mock.method(Date, 'now', () => NOW);
+  const { sql, db, work, attempt } = fixture();
+  t.after(() => sql.close());
+  work('MISSED', 'home', NOW - DAY);
+  work('DONE01', 'test', NOW - DAY);
+  work('FUTURE', 'home', monday + 9 * DAY, { open: NOW - DAY });
+  work('EARLY1', 'class2', monday + 10 * DAY, { open: NOW - DAY });
+  work('LOCKED', 'test', monday + 11 * DAY, { open: NOW + DAY });
+  attempt('DONE01', 'an', NOW - DAY - 2 * MINUTE, 0, 1);
+  attempt('EARLY1', 'an', NOW - 3 * MINUTE, 7, 10);
+  attempt('FUTURE', 'binh', NOW - 3 * MINUTE, 10, 10);
+
+  const response = await worker.fetch(new Request('https://lemonmath.invalid/v1/student-report/lookup', {
+    method: 'POST', body: JSON.stringify({ code: '8A1-01', pin: '1234' })
+  }), { DB: db, PEPPER }, {});
+  assert.equal(response.status, 200);
+  const report = await response.json();
+  assert.equal(report.weeks.length, 4);
+  assert.deepEqual(report.weeks.at(-1).results.map(({ code, status, score }) => [code, status, score]),
+    [['DONE01', 'submitted', 0], ['MISSED', 'overdue', null]]);
+  assert.deepEqual(report.upcoming.map(({ code, status, score }) => [code, status, score]),
+    [['FUTURE', 'pending', null], ['EARLY1', 'submitted', 7]]);
+  assert.doesNotMatch(JSON.stringify(report), /Bình|LOCKED|"pin"|"answers"|"roster"/);
+  const teacher = await getReport(db, owner);
+  assert.equal(teacher.payload.weeks.length, 4);
+  assert.deepEqual(teacher.payload.weeks.at(-1).work.map(({ code }) => code), ['DONE01', 'MISSED']);
+});
