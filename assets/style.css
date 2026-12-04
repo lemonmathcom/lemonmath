@@ -906,7 +906,11 @@ a.off-miss { opacity: .45; }
 .jn-part { margin: 1.2em 0 .5em; font-size: 1.15rem; }
 .jn-tf { display: grid; gap: 8px; margin-top: 10px; } .jn-st { display: flex; gap: 10px; align-items: center; padding: 8px 10px; border: 2px solid var(--line); border-radius: 12px; } .jn-stx { flex: 1; min-width: 0; overflow-x: auto; } .jn-stx p { display: inline; margin: 0; } .jn-stb { display: flex; gap: 6px; flex: none; }
 .jn-st button { min-width: 58px; min-height: 44px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: 700 .95rem var(--font); cursor: pointer; } .jn-st button[aria-pressed="true"] { background: var(--lemon); color: var(--lemon-ink); box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 6px 18px rgba(0, 0, 0, .05); }
-.jn-sa { margin: 10px 0 0; } .jn-sa input { width: 100%; max-width: 260px; font: 700 1.25rem var(--font); padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); }
+.jn-sa { margin: 10px 0 0; }
+.jn-sa-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.jn-sa input { flex: 1 1 90px; min-width: 90px; max-width: 260px; min-height: 44px; font: 700 1.25rem var(--font); padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); }
+.jn-sa-key { min-width: 44px; min-height: 44px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: 700 1.1rem var(--font); cursor: pointer; }
+.jn-sa-hint { margin: 6px 0 0; color: var(--muted); font-size: .875rem; }
 .jn-o i { color: var(--muted); font-size: .9em; }
 @media (max-width: 420px) { .jn-st { flex-direction: column; align-items: stretch; } .jn-stb { justify-content: flex-end; } }
 .jn-stx .katex-display, .jn-opts .katex-display, .lv-opts .katex-display { display: inline-block; margin: 0 .2em; }
@@ -1159,7 +1163,7 @@ a.off-miss { opacity: .45; }
 .hw-focus .jn-stem { overflow-x: auto; }
 .hw-focus .jn-opts button > span { min-width: 0; overflow-x: auto; }
 .hw-focus .jn-st { padding: 6px 0; border: 0; border-radius: 0; }
-.hw-focus :is(.jn-opts button, .jn-st button, .jn-sa input) {
+.hw-focus :is(.jn-opts button, .jn-st button, .jn-sa input, .jn-sa-key) {
   border-color: var(--hw-edge); border-radius: 4px; background: var(--surface); box-shadow: none;
 }
 .hw-focus .jn-sa input::placeholder { color: var(--muted); opacity: 1; }

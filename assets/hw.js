@@ -14,6 +14,8 @@
   var title = d.getElementById('hw-title'), pageTitle = title ? title.textContent : '';
   var themeButton = d.getElementById('theme-btn'), themeParent = themeButton && themeButton.parentNode;
   var API = (app.getAttribute('data-api') || '').replace(/\/+$/, ''), LS = 'lm-hw:';
+  var shortAnswer = window.lmShortAnswer;
+  shortAnswer.bind(app);
   function $(s, r) { return (r || d).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); }
   function el(tag, cls, html) { var e = d.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
@@ -354,7 +356,7 @@
         else if (it.y === 'tf') inner = '<div class="jn-tf">' + it.o.map(function (o, k) {
           return '<div class="jn-st" data-k="' + k + '"><div class="jn-stx"><b>' + 'abcd'[k] + ')</b> ' + safe(o) + '</div><div class="jn-stb"><button type="button" data-t="T" aria-pressed="' + (a.charAt(k) === 'T') + '">' + T.stT + '</button><button type="button" data-t="F" aria-pressed="' + (a.charAt(k) === 'F') + '">' + T.stF + '</button></div></div>';
         }).join('') + '</div>';
-        else inner = '<p class="jn-sa"><input type="text" inputmode="decimal" maxlength="20" autocomplete="off" aria-label="' + T.q + ' ' + (i + 1) + ': ' + T.ph + '" placeholder="' + T.ph + '" value="' + esc(a) + '"></p>';
+        else inner = shortAnswer.field(i + 1, T.q + ' ' + (i + 1) + ' ' + T.ph, T.ph, a, 20);
         return partHead(i) + '<section class="jn-q" data-i="' + i + '"><div class="jn-stem"><b>' + T.q + ' ' + (i + 1) + '.</b> ' + safe(it.q) + '</div>' + inner + '</section>';
   }
   /* taps and typing on the questions; A is the answers object of the view (work, or practice after a homework) */
@@ -377,7 +379,7 @@
     };
     app.oninput = function (e) {
       var inp = e.target; if (!inp.closest || !inp.closest('.jn-sa') || (view !== 'work' && view !== 'practice')) return;
-      var i = +inp.closest('.jn-q').getAttribute('data-i'), v = inp.value.trim().slice(0, 20);
+      var i = +inp.closest('.jn-q').getAttribute('data-i'), v = shortAnswer.read(inp);
       if (v) A[i] = v; else delete A[i];
       changed();
     };

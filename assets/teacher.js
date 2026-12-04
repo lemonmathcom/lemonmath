@@ -23,7 +23,7 @@
   var T = vi ? {
     tqH: 'Tạo đề kiểm tra linh hoạt',
     grade: 'Lớp hoặc kì thi', pick: 'Chọn…', lessons: 'Chọn bài học', all: 'Chọn tất cả', none: 'Bỏ chọn', count: 'Số câu hỏi', mc: 'Phần I. Nhiều lựa chọn', tf: 'Phần II. Đúng sai', sa: 'Phần III. Trả lời ngắn',
-    have: 'có', codes: 'Số mã đề', shuf: 'Trộn thứ tự các phương án A, B, C, D ở mỗi mã đề', expl: 'In kèm lời giải thích trong phần đáp án (khi đó không trộn phương án, vì lời giải thích có nhắc tới các chữ A, B, C, D)',
+    have: 'có', codes: 'Số mã đề', shufQ: 'Đảo thứ tự câu hỏi trong từng phần', shuf: 'Đảo thứ tự các phương án A, B, C, D', expl: 'In kèm lời giải và giữ nguyên thứ tự phương án trên bản in',
     title: 'Tên bài kiểm tra', titleV: 'ĐỀ KIỂM TRA', sub: 'Dòng phụ (môn, lớp, thời gian)', subV: function (g) { return 'Môn Toán · ' + g + ' · Thời gian làm bài: 45 phút'; },
     make: 'Tạo đề', again: 'Đổi câu khác', needLesson: 'Thầy cô hãy chọn ít nhất một bài học.', needCount: 'Hãy nhập số câu cho ít nhất một phần.', loading: 'Đang tải câu hỏi…', loadErr: 'Chưa tải được ngân hàng câu hỏi. Thầy cô kiểm tra mạng rồi thử lại.',
     short: function (k, w, h) { return k + ': chỉ có ' + h + ' câu trong các bài đã chọn (cần ' + w + '), đề sẽ dùng cả ' + h + ' câu.'; },
@@ -39,7 +39,7 @@
   } : {
     tqH: 'Build a test your way',
     grade: 'Grade or exam', pick: 'Choose…', lessons: 'Choose lessons', all: 'Select all', none: 'Clear', count: 'Number of questions', mc: 'Part I. Multiple choice', tf: 'Part II. True or false', sa: 'Part III. Short answer',
-    have: 'available', codes: 'Versions', shuf: 'Shuffle options A, B, C, D in each version', expl: 'Print explanations with the answer key (options are then not shuffled, because explanations refer to the letters A, B, C, D)',
+    have: 'available', codes: 'Versions', shufQ: 'Shuffle questions within each section', shuf: 'Shuffle options A, B, C, D', expl: 'Print explanations and keep the original option order in print',
     title: 'Test title', titleV: 'MATHS TEST', sub: 'Subtitle (subject, class, time)', subV: function (g) { return 'Mathematics · ' + g + ' · Time allowed: 45 minutes'; },
     make: 'Build the test', again: 'Pick different questions', needLesson: 'Please choose at least one lesson.', needCount: 'Enter a number of questions for at least one part.', loading: 'Loading questions…', loadErr: 'The question bank could not be loaded. Check your connection and try again.',
     short: function (k, w, h) { return k + ': only ' + h + ' questions in the chosen lessons (you asked for ' + w + '), so all ' + h + ' are used.'; },
@@ -135,7 +135,7 @@
       '<div class="tq-plist" id="tq-plist"></div><p class="tq-morep"><button type="button" class="btn btn-ghost" id="tq-more" hidden>' + T.more + '</button></p></div></section>' +
       '<fieldset id="tq-ver" class="tool-set" hidden><legend>' + T.verH + '</legend>' +
       '<div class="tool-row"><label>' + T.codes + ' <select id="tq-codes"><option>1</option><option>2</option><option>3</option><option>4</option></select></label></div>' +
-      '<p><label class="tool-check"><input type="checkbox" id="tq-shuf" checked> ' + T.shuf + '</label><br><label class="tool-check"><input type="checkbox" id="tq-expl"> ' + T.expl + '</label></p>' +
+      '<p><label class="tool-check"><input type="checkbox" id="tq-shuf-q" checked> ' + T.shufQ + '</label><br><label class="tool-check"><input type="checkbox" id="tq-shuf" checked> ' + T.shuf + '</label><br><label class="tool-check"><input type="checkbox" id="tq-expl"> ' + T.expl + '</label></p>' +
       '<div class="tool-row"><label class="grow">' + T.title + ' <input type="text" id="tq-title" maxlength="80" value="' + T.titleV + '"></label><label class="grow">' + T.sub + ' <input type="text" id="tq-sub" maxlength="120"></label></div>' +
       '<p class="tool-actions"><button type="button" class="btn" id="tq-make">' + T.make + '</button></p>' +
       '<p id="tq-msg" class="tool-msg" aria-live="polite"></p></fieldset>';
@@ -177,7 +177,9 @@
       var files = {};
       refs.forEach(function (r) { files[typeof r === 'string' ? r.split('.')[0] : ''] = null; });
       return Promise.all(Object.keys(files).map(function (f) { return getJSON(bankUrl + (f ? 'nh/' + id + '-' + f.slice(1) : id) + '.json').then(function (j) { files[f] = j.items; }); })).then(function () {
-        return refs.map(function (r) { if (typeof r === 'string') { var p = r.split('.'); return files[p[0]][+p[1]]; } return files[''][r]; }).filter(Boolean);
+        var items = refs.map(function (r) { if (typeof r === 'string') { var p = r.split('.'); return files[p[0]][+p[1]]; } return files[''][r]; });
+        if (items.some(function (it) { return !it; })) throw new Error('Missing live question');
+        return items;
       });
     }
 
@@ -432,33 +434,56 @@
       if (!bank || !ids.length) { msg.textContent = pmsg.textContent = T.needLesson; return; }
       if (mxOn()) mxSync();
       var mine = h && pickedOf().length > 0;   // nothing ticked yet: the computer picks by the numbers above, as before
+    var OPTION_ORDER = [0, 1, 2, 3];
+    function makeVersions(items, mixOptions) {
+      var count = +$('#tq-codes').value, mixQuestions = $('#tq-shuf-q').checked;
+      var indices = items.map(function (_, i) { return i; });
+      var groups = KINDS.map(function (k) { return indices.filter(function (i) { return items[i].y === k; }); });
+      var eligible = mixOptions ? indices.filter(function (i) { return items[i].y === 'mc' && !items[i].x; }) : [];
+      var codes = shuffle(Array.from({ length: 1000 }, function (_, i) { return String(1000 + i); })).slice(0, count);
+      var seen = new Set();
+      return codes.map(function (code) {
+        var ord, perm, signature;
+        // Short sections may have fewer distinct arrangements than the number of requested codes.
+        for (var tries = 0; tries < 24; tries++) {
+          ord = [].concat.apply([], mixQuestions ? groups.map(shuffle) : groups);
+          perm = {};
+          eligible.forEach(function (i) { perm[i] = shuffle(OPTION_ORDER); });
+          signature = JSON.stringify([ord, perm]);
+          if (!seen.has(signature)) break;
+        }
+        seen.add(signature);
+        return { code: code, ord: ord, perm: perm };
+      });
+    }
+
       kinds().forEach(function (k) {
         picked[k] = mine ? pickedOf(k).sort(byLesson) : pick(k, ids, 60, notes);
         total += picked[k].length;
       });
       if (h && !mine) notes.unshift(T.autoNote);
       if (!total) { msg.textContent = pmsg.textContent = notes.length > (h ? 1 : 0) ? notes.slice(h ? 1 : 0).join(' ') : T.needCount; return; }
-      var codes = +$('#tq-codes').value, withExpl = $('#tq-expl').checked, shuf = $('#tq-shuf').checked && !withExpl;
+      var withExpl = $('#tq-expl').checked;
+      var items = [].concat.apply([], kinds().map(function (k) { return picked[k]; }));
+      var versions = makeVersions(items, $('#tq-shuf').checked && !withExpl), codes = versions.length;
       var title = $('#tq-title').value.trim() || T.titleV, sub = $('#tq-sub').value.trim();
-      var examCodes = shuffle(Array.from({ length: 1000 }, function (_, i) { return String(1000 + i); }));
       var docs = [], keys = [];
-      for (var c = 0; c < codes; c++) {
-        var code = examCodes[c], blocks = [], key = { code: codes > 1 ? code : '', parts: [] }, seq = 0;
+      versions.forEach(function (version) {
+        var code = version.code, blocks = [], key = { code: codes > 1 ? code : '', parts: [] }, seq = 0;
         blocks.push('<header class="tq-head"><h2>' + esc(title) + '</h2>' + (sub ? '<p>' + esc(sub) + '</p>' : '') +
           '<p class="tq-fields"><span>' + (vi ? 'Họ, tên thí sinh' : 'Candidate name') + ': <i></i></span><span>' + (vi ? 'Số báo danh' : 'Candidate number') + ': <i></i></span><b class="tq-code">' + T.code + ': ' + code + '</b></p></header>');
         kinds().forEach(function (k) {
-          var list = picked[k], pi = KINDS.indexOf(k); if (!list.length) return;
-          if (c > 0) list = shuffle(list);
+          var list = version.ord.filter(function (i) { return items[i].y === k; }), pi = KINDS.indexOf(k); if (!list.length) return;
           var head = T.partWord + ' ' + ROMAN[seq++] + '. ' + T.partNames[pi];   // parts are numbered I, II, III… among those the test has
           var range = list.length === 1 ? 'câu 1' : 'từ câu 1 đến câu ' + list.length;
           var instruction = vi ? 'Thí sinh trả lời ' + range + '. ' + (k === 'mc' ? 'Mỗi câu hỏi thí sinh chỉ chọn một phương án.' : k === 'tf' ? 'Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.' : k === 'tl' ? 'Trình bày lời giải.' : '') : T.partNote[pi];
           blocks.push('<h3 class="tq-part">' + T.partWord.toUpperCase() + ' ' + ROMAN[seq - 1] + ': ' + instruction + '</h3>');
           var kp = { title: head, rows: [], y: k };
-          list.forEach(function (it, qi) {
+          list.forEach(function (i, qi) {
+            var it = items[i];
             var body = '<div class="tq-stem"><b>' + T.q + ' ' + (qi + 1) + '.</b> ' + it.q + '</div>', ans = keyHtml(it);
             if (k === 'mc') {
-              var idx = [0, 1, 2, 3];
-              if (shuf && !it.x && (c > 0 || codes === 1)) idx = shuffle(idx);
+              var idx = version.perm[i] || OPTION_ORDER;
               ans = 'ABCD'[idx.indexOf('ABCD'.indexOf(it.k))];
               body += '<div class="tq-opts c' + (it.c || 1) + '">' + idx.map(function (o, n) { return '<span><b>' + 'ABCD'[n] + '.</b> ' + it.o[o] + '</span>'; }).join('') + '</div>';
             } else if (k === 'tf') {
@@ -471,7 +496,7 @@
         });
         docs.push({ blocks: blocks, code: code });
         keys.push(key);
-      }
+      });
       // the answer key starts on a new page; with explanations, one block per question so the pages break between questions
       var kb = ['<header class="tq-head"><h2>' + T.key + '</h2><p>' + esc(title) + (sub ? ' · ' + esc(sub) : '') + '</p></header>'];
       keys.forEach(function (key) {
@@ -503,8 +528,9 @@
 
     /* ---------- live class test: the whole class answers on their phones, this screen (on the projector) fills in as they go ----------
      * Data lives for the length of the lesson in a small realtime database (Firebase REST API):
-     *   live/<pin>/meta = { state: lobby|run|end, bank, lang, ids: [index in the bank], min, left (seconds), title }
-     *   live/<pin>/p/<student id> = { n: name, a: { <question index>: 'A'..'D' }, d: handed in?, t: joined at }
+     *   live/<pin>/meta holds the question refs, version layouts and the assigned layout index per student.
+     *   live/<pin>/p/<student id> = { n: name, a: { <original question index>: answer in original order }, d, t }
+     * The four-digit codes stay in the teacher's session storage.
      * Closing the class deletes it. */
     var DB = app.getAttribute('data-live');
     if (DB) (function () {
@@ -514,7 +540,7 @@
         at: 'Vào', pin: 'Mã lớp', scan: 'Quét mã hoặc mở địa chỉ trên, rồi nhập mã lớp', joined: 'đã vào lớp', nobody: 'Chưa có ai vào. Học sinh mở địa chỉ trên bằng điện thoại.', min: 'Thời gian (phút)', start: '▶ Bắt đầu', end: '■ Kết thúc', close: 'Đóng lớp', full: '⛶ Toàn màn hình',
         show: 'Hiện đúng sai', hide: 'Ẩn đúng sai', anon: 'Ẩn tên', named: 'Hiện tên', done: 'đã nộp', name: 'Học sinh', score: 'Điểm', right: '% đúng', q: 'Câu', stu: 'HS',
         sureEnd: 'Kết thúc bài làm của cả lớp ngay bây giờ?', sureClose: 'Đóng lớp sẽ xoá toàn bộ bài làm của lớp này. Thầy cô đã chép điểm chưa?', leave: 'Lớp đang mở.',
-        ended: 'Đã kết thúc', n: 'Số bài', mean: 'Trung bình', med: 'Trung vị', pass: 'Từ 5 trở lên', hard: 'Câu sai nhiều nhất', tap: 'Bấm vào số câu để chiếu câu hỏi và xem lớp chọn gì.',
+        ended: 'Đã kết thúc', n: 'Số bài', mean: 'Trung bình', med: 'Trung vị', pass: 'Từ 5 trở lên', hard: 'Câu sai nhiều nhất', tap: 'Bấm vào số câu để chiếu câu hỏi và xem lớp chọn gì.', order: 'Bảng dùng thứ tự câu và phương án gốc để đối chiếu các mã đề.',
         copy: 'Chép bảng điểm', copied: 'Đã chép', toSc: 'Viết nhận xét gửi phụ huynh', toScDone: 'Đã đưa điểm xuống mục Phân tích điểm ở dưới.', chose: 'lượt chọn', blank: 'Chưa trả lời', x: 'Đóng', expl: 'Giải thích'
       } : {
         go: '📺 Run it live for the class', back: '📺 Back to the class screen', noMc: 'Enter a number of questions for at least one part, and choose lessons that have questions of that kind.', err: 'Could not reach the class server. Check your connection and try again.',
@@ -522,7 +548,7 @@
         at: 'Go to', pin: 'Class code', scan: 'Scan the code or open the address above, then enter the class code', joined: 'joined', nobody: 'Nobody yet. Students open the address above on their phones.', min: 'Time (minutes)', start: '▶ Start', end: '■ End', close: 'Close class', full: '⛶ Full screen',
         show: 'Show right/wrong', hide: 'Hide right/wrong', anon: 'Hide names', named: 'Show names', done: 'handed in', name: 'Student', score: 'Score', right: '% right', q: 'Q', stu: 'S',
         sureEnd: 'End the test for the whole class now?', sureClose: 'Closing the class deletes all of its answers. Have you copied the scores?', leave: 'The class is still open.',
-        ended: 'Finished', n: 'Papers', mean: 'Mean', med: 'Median', pass: '5 or above', hard: 'Most missed', tap: 'Click a question number to show the question and what the class chose.',
+        ended: 'Finished', n: 'Papers', mean: 'Mean', med: 'Median', pass: '5 or above', hard: 'Most missed', tap: 'Click a question number to show the question and what the class chose.', order: 'The board uses the original question and option order to compare versions.',
         copy: 'Copy the scores', copied: 'Copied', toSc: 'Write notes to parents', toScDone: 'The scores are now in “Analyse class scores” below.', chose: 'chose', blank: 'No answer', x: 'Close', expl: 'Explanation'
       };
       var room = null, ov = null, es = null, pollT = 0, tickT = 0, lastSync = 0, queued = false, KEY = 'lm-live-host';
@@ -547,15 +573,17 @@
         var bankId = gradeSel.value, title = ($('#tq-title').value || '').trim().slice(0, 80);
         btn.disabled = true;
         newPin(0).then(function (pin) {
-          return fb('PUT', pin + '/meta', { state: 'lobby', bank: bankId, lang: vi ? 'vi' : 'en', ids: list.map(function (it) { return it.ref; }), min: 15, left: 0, title: title, t: { '.sv': 'timestamp' } })
-            .then(function () { open({ pin: pin, bankId: bankId, items: list, min: 15, state: 'lobby', left: 0, title: title }); if (skip) msg.textContent = T.liveSkip(skip); });
+          var layouts = versions.map(function (v) { return { ord: v.ord, perm: v.perm }; });
+          return fb('PUT', pin + '/meta', { state: 'lobby', bank: bankId, lang: vi ? 'vi' : 'en', ids: list.map(function (it) { return it.ref; }), versions: layouts, assigned: true, min: 15, left: 0, title: title, t: { '.sv': 'timestamp' } })
+            .then(function () { open({ pin: pin, bankId: bankId, items: list, codes: versions.map(function (v) { return v.code; }), assignments: {}, assigned: true, min: 15, state: 'lobby', left: 0 }); if (skip) msg.textContent = T.liveSkip(skip); });
         }).catch(fail).then(function () { btn.disabled = false; });
+        var versions = makeVersions(list, $('#tq-shuf').checked);
       }
       btn.addEventListener('click', function () { if (room) { ov.hidden = false; d.documentElement.classList.add('lv-open'); } else create(); });
 
       function open(r) {
         room = r; room.P = {}; room.reveal = false; room.anon = false;
-        try { sessionStorage.setItem(KEY, JSON.stringify({ pin: r.pin, bankId: r.bankId })); } catch (e) {}
+        try { sessionStorage.setItem(KEY, JSON.stringify({ pin: r.pin, bankId: r.bankId, codes: r.codes })); } catch (e) {}
         ov = el('div', 'lv'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
         d.body.appendChild(ov); d.documentElement.classList.add('lv-open');
         btn.textContent = L.back; msg.textContent = '';
@@ -598,6 +626,29 @@
       function has(it, a) { return it.y === 'tf' ? /[TF]/.test(a) : a.trim() !== ''; }
       function tfRight(it, a) { var c = 0; for (var j = 0; j < 4; j++) if (a.charAt(j) === it.k.charAt(j)) c++; return c; }
       function pts(it, a) {
+      function assign(r, ps) {
+        var counts = r.codes.map(function () { return 0; }), changes = {};
+        if (!counts.length) return changes;
+        Object.values(r.assignments).forEach(function (v) { if (counts[v] != null) counts[v]++; });
+        var unassigned = ps.filter(function (p) { return !Object.prototype.hasOwnProperty.call(r.assignments, p.id); });
+        shuffle(unassigned).forEach(function (p) {
+          var fewest = Math.min.apply(null, counts);
+          var available = counts.map(function (_, i) { return i; }).filter(function (i) { return counts[i] === fewest; });
+          var v = available[Math.floor(Math.random() * available.length)];
+          counts[v]++; changes[p.id] = v;
+        });
+        return changes;
+      }
+      function assignLate(r, ps) {
+        if (!r.assigned || r.state !== 'run' || r.assigning || r.ending) return;
+        var changes = r.pendingAssignments || assign(r, ps), updates = {};
+        if (!Object.keys(changes).length) return;
+        Object.keys(changes).forEach(function (id) { updates['assignments/' + id] = changes[id]; });
+        r.pendingAssignments = changes;
+        r.assigning = fb('PATCH', r.pin + '/meta', updates).then(function () {
+          Object.assign(r.assignments, changes); r.pendingAssignments = null;
+        }, function () {}).finally(function () { r.assigning = null; if (!r.pendingAssignments && room === r) draw(); });
+      }
         if (!has(it, a)) return 0;
         if (it.y === 'mc') return a === it.k ? 0.25 : 0;
         if (it.y === 'tf') return [0, 0.1, 0.25, 0.5, 1][tfRight(it, a)];
@@ -624,7 +675,7 @@
           '</div></header><main class="lv-main">' +
           (st === 'lobby' ? '<div class="lv-lobby"><div class="lv-qr">' + (qr ? qr.innerHTML : '') + '</div><div><p class="lv-big">' + esc(app.getAttribute('data-join')) + '</p><p class="lv-code">' + pinText() + '</p><p>' + L.scan + '</p>' +
             '<p><label>' + L.min + ' <input type="number" id="lv-min" min="1" max="120" value="' + room.min + '" inputmode="numeric"></label> · ' + room.items.length + ' ' + L.q.toLowerCase() + '</p></div></div><p class="lv-count" id="lv-count"></p><div class="lv-names" id="lv-names"></div>'
-            : '<p class="lv-count" id="lv-count"></p><div id="lv-stats"></div><div class="lv-scroll"><table class="lv-board" id="lv-board"></table></div><p class="lv-tip">' + legend() + L.tap + '</p>') +
+            : '<p class="lv-count" id="lv-count"></p><div id="lv-stats"></div><div class="lv-scroll"><table class="lv-board" id="lv-board"></table></div><p class="lv-tip">' + legend() + L.tap + (room.codes.length ? ' ' + L.order : '') + '</p>') +
           '</main>';
         var on = function (id, fn) { var x = $('#' + id, ov); if (x) x.addEventListener('click', fn); };
         on('lv-start', begin); on('lv-end', function () { if (window.confirm(L.sureEnd)) finish(); });
@@ -647,13 +698,16 @@
         ps.forEach(function (p, i) { p.i = i; });
         if (show) ps = ps.slice().sort(function (a, b) { return total(b) - total(a) || a.i - b.i; });
         var okBy = room.items.map(function (it, i) { return ps.reduce(function (s, p) { return s + pts(it, ans(p, i)) / MAXP[it.y]; }, 0); });
-        $('#lv-board', ov).innerHTML = '<thead><tr><th>#</th><th class="l">' + L.name + '</th>' + room.items.map(function (it, i) { return '<th><button type="button" class="k-' + it.y + '" data-q="' + i + '">' + (i + 1) + '</button></th>'; }).join('') + (show ? '<th>' + L.score + '</th>' : '') + '</tr></thead><tbody>' +
+        $('#lv-board', ov).innerHTML = '<thead><tr><th>#</th><th class="l">' + L.name + '</th>' + (showCode ? '<th>' + T.code + '</th>' : '') + room.items.map(function (it, i) { return '<th><button type="button" class="k-' + it.y + '" data-q="' + i + '">' + (i + 1) + '</button></th>'; }).join('') + (show ? '<th>' + L.score + '</th>' : '') + '</tr></thead><tbody>' +
           ps.map(function (p, r) {
-            return '<tr><td>' + (r + 1) + '</td><td class="l">' + who(p, p.i) + (p.d ? ' <span class="lv-done" title="' + L.done + '">✓</span>' : '') + '</td>' + room.items.map(function (it, i) {
+            var code = room.assigned ? room.codes[room.assignments[p.id]] : p.v;
+            return '<tr><td>' + (r + 1) + '</td><td class="l">' + who(p, p.i) + (p.d ? ' <span class="lv-done" title="' + L.done + '">✓</span>' : '') + '</td>' + (showCode ? '<td>' + esc(code || '—') + '</td>' : '') + room.items.map(function (it, i) {
               var a = ans(p, i), on = has(it, a), g = on ? pts(it, a) / MAXP[it.y] : 0;
               return '<td class="' + (!on ? '' : !show ? 'on' : g === 1 ? 'ok' : g === 0 ? 'no' : 'half') + '">' + (show && on ? (it.y === 'mc' ? a : it.y === 'tf' ? tfRight(it, a) + '/4' : g ? '✓' : '✗') : '') + '</td>';
+        assignLate(room, ps);
             }).join('') + (show ? '<td class="s">' + fmt(s10(p), 1) + '</td>' : '') + '</tr>';
-          }).join('') + '</tbody>' + (show && ps.length ? '<tfoot><tr><td></td><td class="l">' + L.right + '</td>' + okBy.map(function (c) { var pc = Math.round(100 * c / ps.length); return '<td class="' + (pc < 50 ? 'lo' : '') + '">' + pc + '</td>'; }).join('') + '<td></td></tr></tfoot>' : '');
+        var showCode = st === 'end' && room.codes.length > 0;
+          }).join('') + '</tbody>' + (show && ps.length ? '<tfoot><tr><td></td><td class="l"' + (showCode ? ' colspan="2"' : '') + '>' + L.right + '</td>' + okBy.map(function (c) { var pc = Math.round(100 * c / ps.length); return '<td class="' + (pc < 50 ? 'lo' : '') + '">' + pc + '</td>'; }).join('') + '<td></td></tr></tfoot>' : '');
         var stats = $('#lv-stats', ov);
         if (st === 'end' && ps.length) {
           var xs = ps.map(s10).sort(function (a, b) { return a - b; }), m = xs.length, mean = xs.reduce(function (a, b) { return a + b; }, 0) / m, med = m % 2 ? xs[(m - 1) / 2] : (xs[m / 2 - 1] + xs[m / 2]) / 2;
@@ -690,22 +744,47 @@
         ov.appendChild(wrap); drawMath(wrap);
       });
       function begin() {
-        room.min = Math.max(1, Math.min(120, parseInt($('#lv-min', ov).value, 10) || 15));
-        room.state = 'run'; room.left = room.min * 60; room.endAt = Date.now() + room.left * 1000; lastSync = Date.now();
-        fb('PATCH', room.pin + '/meta', { state: 'run', min: room.min, left: room.left }).catch(function () {});
-        frame(); tickT = setInterval(tick, 1000);
+        var r = room, start = $('#lv-start', ov), closeButton = $('#lv-close', ov);
+        r.min = Math.max(1, Math.min(120, parseInt($('#lv-min', ov).value, 10) || 15));
+        start.disabled = closeButton.disabled = true;
+        var prepare = r.startUpdate ? Promise.resolve(r.startUpdate) : fb('GET', r.pin + '/p').then(function (p) {
+          r.P = p || {};
+          var updates = { state: 'run', min: r.min, left: r.min * 60 };
+          var assignments = r.assigned ? assign(r, players()) : {};
+          if (Object.keys(assignments).length) updates.assignments = assignments;
+          return (r.startUpdate = updates);
+        });
+        prepare.then(function (updates) {
+          return fb('PATCH', r.pin + '/meta', updates).then(function () {
+            r.assignments = updates.assignments || {}; r.state = 'run'; r.left = updates.left;
+            r.endAt = Date.now() + r.left * 1000; lastSync = Date.now();
+            frame(); tickT = setInterval(tick, 1000);
+          });
+        }).catch(function () {
+          start.disabled = closeButton.disabled = false; $('#lv-clock', ov).textContent = L.err;
+        });
       }
       function tick() {
-        if (!room || room.state !== 'run') return;
+        if (!room || room.state !== 'run' || room.ending) return;
         room.left = Math.max(0, Math.round((room.endAt - Date.now()) / 1000));
         var c = $('#lv-clock', ov); if (c) { c.textContent = clock(); c.classList.toggle('low', room.left <= 60); }
         if (room.left <= 0) return finish();
-        if (Date.now() - lastSync >= 5000) { lastSync = Date.now(); fb('PATCH', room.pin + '/meta', { state: 'run', left: room.left }).catch(function () {}); }
+        if (Date.now() - lastSync >= 5000) { lastSync = Date.now(); fb('PATCH', room.pin + '/meta', { left: room.left }).catch(function () {}); }
       }
       function finish() {
-        clearInterval(tickT); room.state = 'end'; room.left = 0;
-        var put = function (k) { fb('PATCH', room.pin + '/meta', { state: 'end', left: 0 }).catch(function () { if (k < 5 && room) setTimeout(function () { put(k + 1); }, 2000); }); };
-        put(0); frame();
+        var r = room, end = $('#lv-end', ov);
+        if (r.ending) return;
+        r.ending = true; end.disabled = true;
+        Promise.resolve(r.assigning).then(function () {
+          return fb('PATCH', r.pin + '/meta', { state: 'end', left: 0 });
+        }).then(function () {
+          if (r.pendingAssignments) return fb('GET', r.pin + '/meta/assignments').then(function (assignments) {
+            r.assignments = assignments || {};
+          }, function () {});
+        }).then(function () {
+          clearInterval(tickT); r.state = 'end'; r.left = 0;
+          frame();
+        }, function () { r.ending = false; end.disabled = false; $('#lv-clock', ov).textContent = L.err; });
       }
       function rows() { return players().map(function (p) { return p.n.replace(/\s+/g, ' ').trim() + '\t' + fmt(s10(p)); }); }
       function copy() { var c = $('#lv-copy', ov); if (navigator.clipboard) navigator.clipboard.writeText(rows().join('\n')).then(function () { c.textContent = '✓ ' + L.copied; }, function () {}); }
@@ -734,7 +813,8 @@
         if (saved && saved.pin) fb('GET', saved.pin + '/meta').then(function (m) {
           if (!m || !m.ids) { sessionStorage.removeItem(KEY); return; }
           return loadRefs(saved.bankId, [].concat(m.ids)).then(function (items) {
-            open({ pin: saved.pin, bankId: saved.bankId, items: items, min: m.min || 15, state: m.state, left: m.left || 0, title: m.title || '' });
+            var codes = saved.codes || (m.versions || []).map(function (v) { return v.code; }).filter(Boolean);
+            open({ pin: saved.pin, bankId: saved.bankId, items: items, codes: codes, assigned: !!m.assigned, assignments: m.assignments || {}, min: m.min || 15, state: m.state, left: m.left || 0 });
           });
         }).catch(function () {});
       } catch (e) {}

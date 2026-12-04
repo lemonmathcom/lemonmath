@@ -24,71 +24,134 @@
     noRoom: 'Chưa tìm thấy lớp này. Bạn xem lại mã trên màn chiếu nhé.', over: 'Lớp này đã làm bài xong rồi.', err: 'Chưa kết nối được. Bạn kiểm tra mạng rồi thử lại nhé.',
     wait: 'Bạn đã vào lớp! Chờ thầy cô bấm bắt đầu nhé.', hi: 'Chào', q: 'Câu', answered: 'đã làm', parts: ['Phần I. Chọn một phương án', 'Phần II. Mỗi ý chọn Đúng hoặc Sai', 'Phần III. Viết đáp số'], stT: 'Đúng', stF: 'Sai', ph: 'Đáp số', submit: 'Nộp bài', edit: 'Xem lại và sửa bài',
     sure: function (k) { return 'Bạn còn ' + k + ' câu chưa làm. Vẫn nộp bài chứ?'; }, sent: 'Bạn đã nộp bài. Chờ thầy cô kết thúc để xem kết quả nhé.', timeUp: 'Hết giờ',
-    lost: 'Mất kết nối, đang thử lại… Câu trả lời của bạn vẫn được giữ trên máy.', result: 'Kết quả của bạn', yours: 'Bạn chọn', none: 'chưa trả lời', key: 'Đáp án đúng', closed: 'Thầy cô đã đóng lớp.', review: 'Xem lại từng câu'
+    lost: 'Mất kết nối, đang thử lại… Câu trả lời của bạn vẫn được giữ trên máy.', result: 'Kết quả của bạn', yours: 'Bạn chọn', none: 'chưa trả lời', key: 'Đáp án đúng', closed: 'Thầy cô đã đóng lớp.', review: 'Xem lại từng câu',
+    explOrder: function (letters) { return 'Các phương án A, B, C, D trong lời giải lần lượt là ' + letters + ' trong đề của bạn.'; }
   } : {
     code: 'Class code (6 digits on the screen)', name: 'Your name', go: 'Join', needCode: 'Please enter all 6 digits of the class code.', needName: 'Please enter your name so your teacher knows who you are.',
     noRoom: 'This class was not found. Check the code on the screen.', over: 'This class has already finished.', err: 'Could not connect. Check your connection and try again.',
     wait: 'You are in! Wait for your teacher to press start.', hi: 'Hi', q: 'Question', answered: 'answered', parts: ['Part I. Choose one option', 'Part II. Mark each statement true or false', 'Part III. Write your answer'], stT: 'True', stF: 'False', ph: 'Answer', submit: 'Hand in', edit: 'Go back and change answers',
     sure: function (k) { return 'You still have ' + k + ' unanswered. Hand in anyway?'; }, sent: 'Handed in. Wait for your teacher to end the test to see your result.', timeUp: 'Time is up',
-    lost: 'Connection lost, trying again… Your answers are kept on this device.', result: 'Your result', yours: 'You chose', none: 'no answer', key: 'Correct answer', closed: 'Your teacher has closed the class.', review: 'Go through each question'
+    lost: 'Connection lost, trying again… Your answers are kept on this device.', result: 'Your result', yours: 'You chose', none: 'no answer', key: 'Correct answer', closed: 'Your teacher has closed the class.', review: 'Go through each question',
+    explOrder: function (letters) { return 'Options A, B, C, D in the explanation correspond to ' + letters + ' in your version.'; }
   };
-  var pin = '', me = null, meta = null, items = null, A = {}, done = false, dirty = false, endAt = 0, state = '', timer = 0, pollT = 0;
-  var store = function () { try { localStorage.setItem('lm-live:' + pin, JSON.stringify({ id: me.id, n: me.n, a: A, d: done })); } catch (e) {} };
+  var pin = '', me = null, version = null, roomAt = null, registered = false, original = null, items = null, A = {}, done = false, dirty = false, saving = false, endAt = 0, state = '', timer = 0, pollT = 0;
+  var LAST = 'lm-live-last', PREFIX = 'lm-live:', LETTERS = 'ABCD';
+  function saved(p) {
+    try { return JSON.parse(localStorage.getItem(PREFIX + p) || 'null'); } catch (e) { return null; }
+  }
+  function store() {
+    try {
+      localStorage.setItem(PREFIX + pin, JSON.stringify({ id: me.id, n: me.n, a: A, d: done, v: version && version.code, roomAt: roomAt, registered: registered }));
+      localStorage.setItem(LAST, pin);
+    } catch (e) {}
+  }
 
   app.hidden = false;
   app.innerHTML = '<form id="jn-form" class="jn-form"><label>' + T.code + '<input id="jn-pin" inputmode="numeric" autocomplete="off" maxlength="7" placeholder="123 456"></label>' +
     '<label>' + T.name + '<input id="jn-name" maxlength="30" autocomplete="name"></label><button class="btn" type="submit">' + T.go + '</button><p id="jn-msg" class="tool-msg" aria-live="polite"></p></form><div id="jn-room" hidden></div>';
-  var form = $('#jn-form'), box = $('#jn-room'), msg = $('#jn-msg');
-  var m0 = /[?&]m=(\d{6})/.exec(location.search); if (m0) $('#jn-pin').value = m0[1];
+  var form = $('#jn-form'), box = $('#jn-room'), msg = $('#jn-msg'), join = $('button', form);
+  var shortAnswer = window.lmShortAnswer;
+  shortAnswer.bind(box);
+  var urlPin = new URLSearchParams(location.search).get('m'), lastPin;
+  try { lastPin = localStorage.getItem(LAST); } catch (e) {}
+  var defaultPin = /^\d{6}$/.test(urlPin) ? urlPin : lastPin;
+  var previous = /^\d{6}$/.test(defaultPin) ? saved(defaultPin) : null;
+  if (/^\d{6}$/.test(defaultPin)) $('#jn-pin').value = defaultPin;
+  if (previous) $('#jn-name').value = previous.n || '';
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (join.disabled) return;
     var p = $('#jn-pin').value.replace(/\D/g, ''), n = $('#jn-name').value.replace(/\s+/g, ' ').trim().slice(0, 30);
     if (p.length !== 6) { msg.textContent = T.needCode; return; }
     if (!n) { msg.textContent = T.needName; return; }
-    msg.textContent = '…';
+    msg.textContent = '…'; join.disabled = true;
     fb('GET', p + '/meta').then(function (m) {
       if (!m || !m.ids) { msg.textContent = T.noRoom; return; }
       if (m.kind === 'arena') { location.href = (app.getAttribute('data-arena') || '../') + '?r=' + p; return; }   // a room of Lemon Arena, not a class
       pin = p;
-      var old = null; try { old = JSON.parse(localStorage.getItem('lm-live:' + pin) || 'null'); } catch (e2) {}
+      var old = saved(pin);
+      if (old && old.roomAt != null && old.roomAt !== m.t) old = null;
       if (m.state === 'end' && !old) { msg.textContent = T.over; return; }
-      me = { id: old ? old.id : Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4), n: n };
-      if (old) { A = old.a || {}; done = !!old.d; }
-      return fb('PATCH', pin + '/p/' + me.id, old ? { n: n } : { n: n, t: { '.sv': 'timestamp' } }).then(function () {
-        store(); form.hidden = true; box.hidden = false; msg.textContent = '';
-        var b = m.lang === 'en' ? app.getAttribute('data-bank-en') : app.getAttribute('data-bank-vi'), refs = [].concat(m.ids), files = {};
-        // a ref is an index in bank/<grade>.json, or "n<chapter>.<index>" for a question of the Ngân hàng câu hỏi (bank/nh/<grade>-<chapter>.json)
-        refs.forEach(function (r) { files[typeof r === 'string' ? r.split('.')[0] : ''] = null; });
-        return Promise.all(Object.keys(files).map(function (f) {
-          return fetch(b + (f ? 'nh/' + m.bank + '-' + f.slice(1) : m.bank) + '.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { files[f] = j.items; });
-        })).then(function () {
-          items = refs.map(function (r) { if (typeof r === 'string') { var p2 = r.split('.'); return files[p2[0]][+p2[1]]; } return files[''][r]; }).filter(Boolean);
-          onMeta(m); poll();
+      var versions = m.versions || [];
+      version = !m.assigned && old && versions.find(function (v) { return v.code === old.v; });
+      if (!m.assigned && !version && versions.length) version = versions[Math.floor(Math.random() * versions.length)];
+      return loadItems(m).then(function (questions) {
+        original = questions;
+        me = { id: old ? old.id : Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4), n: n };
+        A = old ? old.a || {} : {}; done = !!(old && old.d);
+        roomAt = m.t; registered = !!(old && old.registered !== false);
+        var player = { n: n };
+        if (!m.assigned && version) player.v = version.code;
+        if (!registered) player.t = { '.sv': 'timestamp' };
+        store();
+        return fb('PATCH', pin + '/p/' + me.id, player).then(function () {
+          registered = true; store(); form.hidden = true; box.hidden = false; msg.textContent = '';
+          onMeta(m);
+          if (old && items && state !== 'end') push();
+          if (state !== 'end') poll();
         });
       });
-    }).catch(function () { msg.textContent = T.err; });
+    }).catch(function () { msg.textContent = T.err; }).finally(function () { join.disabled = false; });
   });
+  if (urlPin === defaultPin && previous && previous.n) form.requestSubmit();
+
+  function loadItems(m) {
+    var b = m.lang === 'en' ? app.getAttribute('data-bank-en') : app.getAttribute('data-bank-vi'), refs = [].concat(m.ids), files = {};
+    // A ref points into the lesson bank or into a question-bank chapter.
+    refs.forEach(function (r) { files[typeof r === 'string' ? r.split('.')[0] : ''] = null; });
+    return Promise.all(Object.keys(files).map(function (f) {
+      return fetch(b + (f ? 'nh/' + m.bank + '-' + f.slice(1) : m.bank) + '.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { files[f] = j.items; });
+    })).then(function () {
+      var original = refs.map(function (r) { if (typeof r === 'string') { var p = r.split('.'); return files[p[0]][+p[1]]; } return files[''][r]; });
+      if (original.some(function (it) { return !it; })) throw new Error('Missing live question');
+      return original;
+    });
+  }
 
   function poll() {
     clearTimeout(pollT);
-    fb('GET', pin + '/meta').then(function (m) { conn(true); onMeta(m); if (dirty) push(); }, function () { conn(false); })
+    fb('GET', pin + '/meta').then(function (m) { conn(true); onMeta(m); if (m) flush(); }, function () { conn(false); })
       .then(function () { if (state !== 'end') pollT = setTimeout(poll, 3000); });
   }
   function conn(ok) { var w = $('#jn-lost'); if (w) w.hidden = ok; }
-  function push() {
+  function push() { dirty = true; flush(); }
+  function flush() {
+    if (saving || !dirty || !items) return;
     dirty = false;
-    fb('PATCH', pin + '/p/' + me.id, { n: me.n, a: A, d: done }).catch(function () { dirty = true; conn(false); });
+    saving = true;
+    var answers = {};
+    items.forEach(function (it, i) {
+      var a = A[i];
+      if (a != null) answers[it.index] = it.optionOrder ? LETTERS[it.optionOrder[LETTERS.indexOf(a)]] : a;
+    });
+    fb('PATCH', pin + '/p/' + me.id, { a: answers, d: done }).then(function () {
+      saving = false; conn(true); flush();
+    }, function () { saving = false; dirty = true; conn(false); });
   }
   function onMeta(m) {
     var next = !m ? 'end' : m.state;
-    meta = m || meta;
+    if (m && next !== 'lobby' && !items) {
+      if (m.assigned) {
+        var index = m.assignments && m.assignments[me.id];
+        version = Number.isInteger(index) && m.versions[index];
+        if (!version && next === 'run') next = 'lobby';
+      }
+      if (next !== 'lobby' && (!m.assigned || version)) {
+        items = (version ? version.ord : original.map(function (_, i) { return i; })).map(function (i) {
+          var it = original[i], order = version && version.perm && version.perm[i];
+          if (!order) return Object.assign({}, it, { index: i });
+          return Object.assign({}, it, { index: i, optionOrder: order, o: order.map(function (j) { return it.o[j]; }), k: LETTERS[order.indexOf(LETTERS.indexOf(it.k))] });
+        });
+      }
+    }
     if (m && m.state === 'run') { var e = Date.now() + (m.left || 0) * 1000; if (Math.abs(e - endAt) > 3000) endAt = e; }
     if (next === state) return;
     state = next;
     clearInterval(timer);
     if (state === 'lobby') lobby();
     else if (state === 'run') { run(); timer = setInterval(clock, 1000); clock(); }
-    else result(!m);
+    else if (items) result(!m);
+    else box.innerHTML = head() + '<p>' + (m ? T.over : T.closed) + '</p>';
   }
   function head(extra) {
     return '<div class="jn-bar"><span class="jn-who">' + esc(me.n) + '</span>' + (extra || '') + '</div><p id="jn-lost" class="jn-lost" hidden>' + T.lost + '</p>';
@@ -122,13 +185,13 @@
       else if (it.y === 'tf') inner = '<div class="jn-tf">' + it.o.map(function (o, k) {
         return '<div class="jn-st" data-k="' + k + '"><div class="jn-stx"><b>' + 'abcd'[k] + ')</b> ' + o + '</div><div class="jn-stb"><button type="button" data-t="T" aria-pressed="' + (a.charAt(k) === 'T') + '">' + T.stT + '</button><button type="button" data-t="F" aria-pressed="' + (a.charAt(k) === 'F') + '">' + T.stF + '</button></div></div>';
       }).join('') + '</div>';
-      else inner = '<p class="jn-sa"><input type="text" inputmode="decimal" maxlength="12" autocomplete="off" placeholder="' + T.ph + '" value="' + esc(a) + '"></p>';
+      else inner = shortAnswer.field(i + 1, T.q + ' ' + (i + 1) + ' ' + T.ph, T.ph, a, 12);
       return partHead(i) + '<section class="jn-q" data-i="' + i + '"><div class="jn-stem"><b>' + T.q + ' ' + (i + 1) + '.</b> ' + it.q + '</div>' + inner + '</section>';
     }).join('') + '<p class="jn-end"><button type="button" class="btn" id="jn-submit">' + T.submit + '</button></p>';
     drawMath(box);
     var upd = function () { $('#jn-n').textContent = count() + '/' + items.length + ' ' + T.answered; };
     upd();
-    var changed = function () { upd(); store(); dirty = true; clearTimeout(run.t); run.t = setTimeout(function () { if (dirty) push(); }, 400); };
+    var changed = function () { upd(); store(); dirty = true; clearTimeout(run.t); run.t = setTimeout(flush, 400); };
     box.onclick = function (e) {
       var b = e.target.closest ? e.target.closest('.jn-opts button, .jn-st button') : null;
       if (!b || state !== 'run' || done) return;
@@ -147,7 +210,7 @@
     };
     box.oninput = function (e) {
       var inp = e.target; if (!inp.closest || !inp.closest('.jn-sa') || state !== 'run' || done) return;
-      var i = +inp.closest('.jn-q').getAttribute('data-i'), v = inp.value.trim().slice(0, 12);
+      var i = +inp.closest('.jn-q').getAttribute('data-i'), v = shortAnswer.read(inp);
       if (v) A[i] = v; else delete A[i];
       changed();
     };
@@ -179,8 +242,10 @@
       if (it.y === 'mc') { inner = it.o.map(function (o, k) { var L = 'ABCD'[k]; return '<div class="jn-o' + (L === it.k ? ' ok' : a === L ? ' no' : '') + '"><b>' + L + '.</b> <span>' + o + '</span></div>'; }).join(''); mine = a || T.none; key = it.k; }
       else if (it.y === 'tf') { inner = it.o.map(function (o, k) { var c = a.charAt(k); return '<div class="jn-o' + (c === it.k.charAt(k) ? ' ok' : ' no') + '"><b>' + 'abcd'[k] + ')</b> <span>' + o + ' <i>(' + tfw(c) + ' → ' + tfw(it.k.charAt(k)) + ')</i></span></div>'; }).join(''); mine = has(it, a) ? tfRight(it, a) + '/4' : T.none; key = it.k.split('').map(tfw).join(', '); }
       else { inner = ''; mine = a ? esc(a) : T.none; key = esc(it.k); }
+      var letters = it.optionOrder && [0, 1, 2, 3].map(function (k) { return LETTERS[it.optionOrder.indexOf(k)]; });
+      var explNote = letters && letters.join('') !== LETTERS ? '<p>' + T.explOrder(letters.join(', ')) + '</p>' : '';
       return partHead(i) + '<section class="jn-q"><div class="jn-stem"><b>' + T.q + ' ' + (i + 1) + '.</b> ' + it.q + '</div><div class="jn-opts c1">' + inner + '</div>' +
-        '<p class="jn-mine">' + T.yours + ': <b>' + mine + '</b> · ' + T.key + ': <b>' + key + '</b></p>' + (it.e ? '<div class="jn-expl">' + it.e + '</div>' : '') + '</section>';
+        '<p class="jn-mine">' + T.yours + ': <b>' + mine + '</b> · ' + T.key + ': <b>' + key + '</b></p>' + (it.e ? '<div class="jn-expl">' + explNote + it.e + '</div>' : '') + '</section>';
     }).join('');
     drawMath(box);
     if (window.lmFeedback) window.lmFeedback.show($('#jn-res'), got, max, st, '', { mode: 'live' });

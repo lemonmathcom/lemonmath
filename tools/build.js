@@ -1041,7 +1041,7 @@ function joinPage(lang) {
   const T = UI[lang], d = joinDir(lang), alt = joinDir(other(lang));
   const body = '<article class="lesson about join"><h1>' + esc(T.joinTitle) + '</h1>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     '<div id="jn-app" data-db="' + esc(LIVE_DB) + '" data-arena="' + relDir(d, arenaDir(lang)) + '" data-bank-en="' + relDir(d, teachersDir('en')) + 'bank/" data-bank-vi="' + relDir(d, teachersDir('vi')) + 'bank/" hidden></div></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.joinTitle + ' | ' + site.name, description: T.joinDesc, body, math: true, noindex: true, scripts: ['assets/katex/katex.min.js', 'assets/live.js'] }), null, true);
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.joinTitle + ' | ' + site.name, description: T.joinDesc, body, math: true, noindex: true, scripts: ['assets/katex/katex.min.js', 'assets/short-answer.js', 'assets/live.js'] }), null, true);
 }
 
 /* My classes: teacher accounts, classes, homework with a time window, results (assets/classroom.js). */
@@ -1060,7 +1060,7 @@ function homeworkPage(lang) {
   const T = UI[lang], d = homeworkDir(lang), alt = homeworkDir(other(lang));
   const body = '<article class="lesson about join"><h1 id="hw-title" tabindex="-1">' + esc(T.hwTitle) + '</h1>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     '<div id="hw-app" data-api="' + esc(API_URL) + '" data-home="' + relDir(d, homeDir(lang)) + '" hidden></div></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.hwTitle + ' | ' + site.name, description: T.hwDesc, body, math: true, noindex: true, scripts: ['assets/katex/katex.min.js', 'assets/hw.js'] }), null, true);
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.hwTitle + ' | ' + site.name, description: T.hwDesc, body, math: true, noindex: true, scripts: ['assets/katex/katex.min.js', 'assets/short-answer.js', 'assets/hw.js'] }), null, true);
 }
 
 /* "My progress": the student's journey, worked out in the browser from what this browser kept (assets/journey.js).

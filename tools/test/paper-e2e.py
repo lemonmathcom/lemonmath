@@ -16,6 +16,8 @@ set, keeps them when the board refreshes, hides them on a later visit until aske
 Needs Python Playwright, Chrome (CHROME=/path/to/chrome) and pdfinfo (poppler-utils).
 """
 import json, os, re, subprocess, sys, tempfile, time, urllib.request
+import xml.etree.ElementTree as ET
+from zipfile import ZipFile
 from playwright.sync_api import sync_playwright
 
 args = sys.argv[1:]
@@ -67,6 +69,14 @@ def builder(br, lang):
     key_label = {'vi': 'Đáp án mã đề', 'en': 'Answers, version'}[lang]
     key_headings = page.locator('#tq-out .lp-page[data-key] h3.tq-part').all_text_contents()
     check(nk >= 1 and key_headings == [f'{key_label} {c}' for c in codes], 'builder: answer key matches the generated codes')
+    word = download(page, '#tq-out [data-lp="word"][data-w="all"]')
+    with ZipFile(word) as docx:
+        footers = [
+            ''.join(ET.fromstring(docx.read(name)).itertext())
+            for name in docx.namelist() if re.fullmatch(r'word/footer[0-9]+\.xml', name)
+        ]
+    word_codes = [match.group(1) for footer in footers if (match := re.search(rf'{v} (1[0-9]{{3}})', footer))]
+    check(word_codes == codes, 'builder: Word footers match the preview')
     check(overfull(page, '#tq-out') == 0, 'builder: no page overfull')
     orphans = page.evaluate('Array.from(document.querySelectorAll("#tq-out .lp-body")).filter(b => b.lastElementChild && b.lastElementChild.classList.contains("tq-part")).length')
     check(orphans == 0, 'builder: no part heading alone at the foot of a page')

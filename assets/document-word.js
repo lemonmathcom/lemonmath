@@ -342,7 +342,7 @@ async function footerAssets(url, firstId) {
   } finally { if (mark) URL.revokeObjectURL(markUrl); }
 }
 
-function footer(language, url, { logo, qr, qrWidth }) {
+function footer(language, url, { logo, qr, qrWidth }, code) {
   const vi = language === 'vi';
   const small = { font: 'Arial', size: 17, color: '595959' };
   const link = (content) => `<w:hyperlink r:id="rIdSource">${content}</w:hyperlink>`;
@@ -353,10 +353,11 @@ function footer(language, url, { logo, qr, qrWidth }) {
     link(run(label, { ...small, bold: true, color: '125631' }));
   const motto = run(vi ? 'Học với lòng hăng say và niềm phấn khởi' : 'Learn maths with curiosity and enthusiasm', small);
   const numbers = run(vi ? 'Trang ' : 'Page ', small) + field('PAGE', small) + run('/', small) + field('SECTIONPAGES', small);
+  const examCode = code ? run((vi ? 'Mã đề thi ' : 'Test code ') + code, small) : '';
   const widths = [630, contentWidth - 630 - 1320 - qrWidth, 1320, qrWidth];
   const p = (content, right = false) => `<w:p><w:pPr><w:spacing w:before="0" w:after="0"/>${right ? '<w:jc w:val="right"/>' : ''}</w:pPr>${content}</w:p>`;
   const cell = (content, index) => `<w:tc><w:tcPr><w:tcW w:w="${widths[index]}" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>${content}</w:tc>`;
-  const cells = [p(picture(logo)), p(main) + p(motto), p(numbers, true), p(link(picture(qr)), true)];
+  const cells = [p(picture(logo)), p(main) + p(motto), p(numbers, true) + (examCode ? p(examCode, true) : ''), p(link(picture(qr)), true)];
   return `${xml}<w:ftr xmlns:w="${word}" xmlns:r="${officeRels}" xmlns:a="${drawing}" xmlns:wp="${wp}" xmlns:pic="${pic}"><w:tbl>
     <w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/><w:tblBorders><w:top w:val="single" w:sz="4" w:color="CCCCCC"/></w:tblBorders><w:tblLayout w:type="fixed"/><w:tblCellMar><w:top w:w="44" w:type="dxa"/><w:left w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar></w:tblPr>
     <w:tblGrid>${widths.map((width) => `<w:gridCol w:w="${width}"/>`).join('')}</w:tblGrid><w:tr>${cells.map(cell).join('')}</w:tr></w:tbl></w:ftr>`;
@@ -390,7 +391,8 @@ export async function makeDocx(sections, { language = document.documentElement.l
   const footerRels = `<Relationships xmlns="${packageRels}"><Relationship Id="rIdSource" Type="${officeRels}/hyperlink" Target="${escape(url)}" TargetMode="External"/>${footerImages.map(({ id }) => `<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`).join('')}</Relationships>`;
   const footers = documentBody(sections, images).map((body, index) => {
     const n = index + 1;
-    media[`word/footer${n}.xml`] = strToU8(footer(language, url, brand));
+    const code = sections[index].find((node) => node.hasAttribute('data-exam-code'))?.getAttribute('data-exam-code');
+    media[`word/footer${n}.xml`] = strToU8(footer(language, url, brand, code));
     media[`word/_rels/footer${n}.xml.rels`] = strToU8(footerRels);
     relationships.push(`<Relationship Id="rIdFooter${n}" Type="${officeRels}/footer" Target="footer${n}.xml"/>`);
     const props = `<w:sectPr><w:footerReference w:type="default" r:id="rIdFooter${n}"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="454" w:right="624" w:bottom="${brand.bottomMargin}" w:left="624" w:header="0" w:footer="270" w:gutter="0"/><w:pgNumType w:start="1"/></w:sectPr>`;
