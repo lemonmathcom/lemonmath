@@ -59,10 +59,11 @@ try {
   assert.equal(second.more, false);
   assert.deepEqual(first.attempts.concat(second.attempts), retakes);
   const drillPaper = { ...paper, id: 'spt:vi-VN:123456789abc', specs: [{ no: 1, type: 'mc' }] };
-  const drill = { ...attempt, id: randomUUID(), paper: drillPaper.id, topic: 'prob', refs: ['spt/cau-hoi-moi/4'],
+  const drill = { ...attempt, id: randomUUID(), paper: drillPaper.id, topic: 'prob', level: 2, refs: ['spt/cau-hoi-moi/4'],
     answers: [['C']], marks: [{ earned: 100, max: 100, blank: false }], score: 100, max: 100 };
   const wrongRefs = await mock(code, 'put', { attempt: { ...drill, refs: [] }, paper: drillPaper }, 400);
   assert.equal(wrongRefs.error, 'bad_mock_attempt');
+  assert.equal((await mock(code, 'put', { attempt: { ...drill, level: 3 }, paper: drillPaper }, 400)).error, 'bad_mock_attempt');
   await mock(code, 'put', { attempt: drill, paper: drillPaper });
   const drills = await mock(code, 'list', { after: second.after });
   assert.deepEqual(drills.attempts, [drill]);

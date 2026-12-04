@@ -1115,6 +1115,10 @@ function mockAttempt(x, now) {
         marks.some((mark) => mark?.max !== 100)) fail(400, 'bad_mock_attempt');
     result.topic = x.topic;
     result.refs = x.refs;
+    if (x.level !== undefined) {
+      if (!mockInt(x.level, 1, 2)) fail(400, 'bad_mock_attempt');
+      result.level = x.level;
+    }
   }
   return result;
 }
