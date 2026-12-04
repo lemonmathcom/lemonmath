@@ -54,7 +54,7 @@
       google_only: 'Thầy cô dùng tài khoản Google đã đăng ký để đăng nhập lại.'
     },
     email: 'Email', pw: 'Mật khẩu', pw2: 'Nhập lại mật khẩu', pwNew: 'Mật khẩu mới', name: 'Họ tên hiển thị', nameHint: 'Học sinh và phụ huynh sẽ thấy tên này. Ví dụ: Cô Nguyễn Thị Lan', pwHint: 'Ít nhất 8 kí tự', newAcc: 'Tạo tài khoản', forgotQ: 'Quên mật khẩu?', backLogin: '← Quay lại đăng nhập', resetH: 'Đặt lại mật khẩu', school: 'Trường (không bắt buộc)', rc: 'Mã khôi phục (12 kí tự)',
-    agree: 'Tôi là giáo viên. Tôi đồng ý để Lemonmath lưu danh sách học sinh, mã cá nhân và bài làm của lớp tôi để chấm bài và báo kết quả cho tôi. Bài làm tự xóa 30 ngày sau khi bài đóng; tôi có thể xóa lớp hoặc cả tài khoản bất cứ lúc nào. Tôi sẽ báo cho học sinh và phụ huynh biết việc này. <a href="/vi/bao-mat/" target="_blank" rel="noopener">Xem Chính sách bảo mật</a>.',
+    agree: 'Tôi là giáo viên. Tôi đồng ý để Lemonmath lưu danh sách học sinh, mã cá nhân và bài làm của lớp tôi để chấm bài và báo kết quả cho tôi. Bài làm tự xóa 30 ngày sau khi bài đóng. Điểm và trạng thái nộp dùng cho báo cáo được lưu đến hết năm dương lịch kế tiếp tính theo hạn nộp. Tôi có thể xóa lớp hoặc tài khoản bất cứ lúc nào và sẽ báo cho học sinh, phụ huynh biết. <a href="/vi/bao-mat/" target="_blank" rel="noopener">Xem Chính sách bảo mật</a>.',
     needAgree: 'Thầy cô vui lòng đánh dấu ô đồng ý ở trên.', short: 'Mật khẩu cần ít nhất 8 kí tự.', mismatch: 'Hai mật khẩu chưa giống nhau.', fill: 'Thầy cô điền đủ các ô nhé.',
     errs: { bad_login: 'Email hoặc mật khẩu chưa đúng.', bad_recovery: 'Email hoặc mã khôi phục chưa đúng.', email_taken: 'Email này đã có tài khoản. Thầy cô chọn Đăng nhập và dùng phương thức đã đăng ký nhé.', bad_email: 'Email chưa đúng dạng.', locked: 'Thử sai nhiều lần nên tài khoản tạm khóa 15 phút. Thầy cô thử lại sau nhé.', offline: 'Chưa kết nối được máy chủ. Thầy cô kiểm tra mạng rồi thử lại.', too_many_today: 'Hôm nay thầy cô đã giao nhiều bài, mai thử lại nhé.', bad_time: 'Giờ đóng phải sau giờ mở.', need_duration: 'Bài kiểm tra cần thời gian làm bài (phút).', bad_code: 'Mã chưa đúng hoặc đã hết hạn.', email_off: 'Chưa bật gửi email. Thầy cô dùng mã khôi phục nhé.', past: 'Giờ đóng đã qua rồi.', too_long: 'Mỗi bài mở tối đa 60 ngày.', no_students: 'Danh sách học sinh đang trống.', too_many_students: 'Mỗi lớp tối đa 80 học sinh.', too_many_classes: 'Mỗi tài khoản tối đa 40 lớp.', server: 'Máy chủ gặp lỗi. Thầy cô thử lại sau ít phút.' },
     rcTitle: 'Mã khôi phục của thầy cô', rcLead: 'Thầy cô chép lại mã này và cất ở chỗ an toàn (sổ tay, ghi chú trên điện thoại). Khi quên mật khẩu, mã này giúp đặt mật khẩu mới. Mã chỉ hiện một lần trên màn hình.', rcMailed: 'Mã cũng đã được gửi vào email đăng kí của thầy cô (xem cả mục Thư rác nếu chưa thấy).',
@@ -132,7 +132,7 @@
       google_only: 'Sign in with the Google account you used to register.'
     },
     email: 'Email', pw: 'Password', pw2: 'Password again', pwNew: 'New password', name: 'Display name', nameHint: 'Students and parents will see it. For example: Ms Lan Nguyen', pwHint: 'At least 8 characters', newAcc: 'Create an account', forgotQ: 'Forgot your password?', backLogin: '← Back to log in', resetH: 'Reset your password', school: 'School (optional)', rc: 'Recovery code (12 characters)',
-    agree: 'I am a teacher. I agree that Lemonmath keeps my class list, the personal codes and my students’ answers to mark the work and report to me. Answers are deleted 30 days after an assignment closes; I can delete a class or the whole account at any time. I will let my students and their parents know. <a href="/privacy/" target="_blank" rel="noopener">Read the privacy policy</a>.',
+    agree: 'I am a teacher. I agree that Lemonmath keeps my class list, the personal codes and my students’ answers to mark the work and report to me. Answers are deleted 30 days after an assignment closes. Report scores and submission statuses are kept through the next calendar year after the due date. I can delete a class or the account at any time and will let my students and their parents know. <a href="/privacy/" target="_blank" rel="noopener">Read the privacy policy</a>.',
     needAgree: 'Please tick the agreement box above.', short: 'The password needs at least 8 characters.', mismatch: 'The two passwords are not the same.', fill: 'Please fill in every box.',
     errs: { bad_login: 'Email or password is not right.', bad_recovery: 'Email or recovery code is not right.', email_taken: 'This email already has an account. Choose Log in and use the method you registered with.', bad_email: 'That email does not look right.', locked: 'Too many wrong tries, so the account is locked for 15 minutes. Please try later.', offline: 'Could not reach the server. Check your connection and try again.', too_many_today: 'You have set many assignments today. Please try tomorrow.', bad_time: 'The closing time must be after the opening time.', need_duration: 'A test needs a time limit (minutes).', bad_code: 'The code is not right or has expired.', email_off: 'Email is not switched on yet. Please use your recovery code.', past: 'The closing time has already passed.', too_long: 'An assignment can stay open for at most 60 days.', no_students: 'The class list is empty.', too_many_students: 'A class can have at most 80 students.', too_many_classes: 'An account can have at most 40 classes.', server: 'The server hit an error. Please try again in a few minutes.' },
     rcTitle: 'Your recovery code', rcLead: 'Write this code down and keep it somewhere safe (a notebook, a note on your phone). If you forget your password, it lets you set a new one. It is shown on screen only once.', rcMailed: 'It has also been sent to your sign-up email (check the spam folder if you cannot see it).',
@@ -524,12 +524,19 @@
     student: 'Theo dõi học sinh', signals: 'Tín hiệu', details: 'Xem từng bài', noDetails: 'Chưa có bài kiểm tra hoặc bài tập quá hạn trong tuần này.',
     low: 'Điểm kiểm tra dưới ngưỡng', high: 'Điểm kiểm tra cao', up: 'tiến bộ so với tuần trước', refresh: 'Cập nhật báo cáo', retry: 'Thử lại',
     exportLabel: 'Tải báo cáo Excel', exportFile: 'bao-cao', exportError: 'Chưa tải được báo cáo Excel. Thầy cô thử lại nhé.',
+    exportScope: 'Phạm vi báo cáo', exportCurrent: 'Tuần đang xem', exportFour: 'Cả 4 tuần', exportFourFile: '4-tuan',
+    exportQuarter: 'Theo quý', exportYear: 'Theo năm', exportPeriod: 'Kỳ báo cáo',
+    exportQuarterName: 'Trung bình quý', exportYearName: 'Trung bình năm', exportPeriodSheet: 'Phạm vi dữ liệu',
+    exportPeriodTitle: 'Kỳ (giờ Việt Nam)', exportSnapshot: 'Xuất lúc', exportCoverage: 'Dữ liệu trong báo cáo',
+    exportCoverageNote: 'Báo cáo dùng điểm và trạng thái nộp còn được lưu. Dữ liệu đã xoá trước khi triển khai lưu trữ dài kỳ không có trong tệp.',
+    exportStale: 'Kỳ đã chọn không còn khả dụng. Thầy cô cập nhật báo cáo rồi thử lại nhé.',
+    showQuarter: function (year, quarter) { return 'Quý ' + quarter + '/' + year; },
     exportGrades: 'Điểm từng bài', exportWeekly: 'Trung bình tuần', exportProgress: 'Tiến độ nộp bài',
     exportWeek: 'Tuần (giờ Việt Nam)', exportClass: 'Cả lớp', exportAssigned: 'Bài được giao', exportRate: 'Tỉ lệ nộp',
     exportOverdue: 'Quá hạn', exportGrade: 'Điểm /10', exportAverage: 'Điểm TB kiểm tra /10', exportCount: 'Bài kiểm tra có điểm',
     exportTitle: 'Tên bài', exportKind: 'Loại bài', exportCode: 'Mã bài',
     method: 'Cách tính báo cáo', methodDates: 'Bài được xếp vào tuần theo hạn nộp. Điểm kiểm tra quy về thang 10 và lấy trung bình theo bài làm có điểm, kể cả các bài hệ thống tự nộp. Bài tập được tính là hoàn thành khi đã nộp. Hệ thống chờ 15 phút sau hạn trước khi báo quá hạn.',
-    methodRoster: 'Báo cáo theo danh sách lớp hiện tại. Học sinh vào sau khi bài mở chỉ được tính cho bài đó nếu đã vào làm. Bài luyện tự nguyện chỉ hiện số lượt nộp ở bảng từng bài. Dữ liệu được lưu 30 ngày sau khi bài đóng.',
+    methodRoster: 'Báo cáo theo danh sách lớp hiện tại. Học sinh vào sau khi bài mở chỉ được tính cho bài đó nếu đã vào làm. Bài luyện tự nguyện chỉ hiện số lượt nộp ở bảng từng bài. Bài làm và câu trả lời chi tiết tự xoá sau 30 ngày. Điểm và trạng thái nộp dùng cho báo cáo Excel được lưu đến hết năm dương lịch kế tiếp tính theo hạn nộp.',
     legacy: 'Các em có tên từ trước khi hệ thống lưu ngày vào lớp được tính theo danh sách hiện tại.',
     methodRules: function (r) { return 'Cần hỗ trợ khi có từ ' + r.missingHomework + ' bài tập quá hạn, hoặc điểm trung bình dưới ' + fmt(r.lowScore) + ' qua ít nhất ' + r.minTests + ' bài kiểm tra. Ghi nhận nổi bật khi trung bình đạt từ ' + fmt(r.highScore) + ' qua ít nhất ' + r.minTests + ' bài kiểm tra, hoặc tăng từ ' + fmt(r.improvement) + ' điểm so với tuần trước (mỗi tuần có ít nhất ' + r.minTests + ' bài kiểm tra có điểm trong báo cáo).'; }
   } : {
@@ -541,12 +548,19 @@
     student: 'Student progress', signals: 'Signals', details: 'View assignments', noDetails: 'No tests or overdue homework this week.',
     low: 'Test average below threshold', high: 'High test average', up: 'improvement over the prior week', refresh: 'Refresh report', retry: 'Try again',
     exportLabel: 'Download report (Excel)', exportFile: 'class-report', exportError: 'Could not download the Excel report. Please try again.',
+    exportScope: 'Report range', exportCurrent: 'Week being viewed', exportFour: 'All 4 weeks', exportFourFile: '4-weeks',
+    exportQuarter: 'By quarter', exportYear: 'By year', exportPeriod: 'Report period',
+    exportQuarterName: 'Quarterly averages', exportYearName: 'Yearly averages', exportPeriodSheet: 'Report coverage',
+    exportPeriodTitle: 'Period (Vietnam time)', exportSnapshot: 'Exported at', exportCoverage: 'Data included',
+    exportCoverageNote: 'This report uses the scores and submission statuses still on record. Records deleted before long-term reporting began are absent.',
+    exportStale: 'That period is no longer available. Refresh the report and try again.',
+    showQuarter: function (year, quarter) { return 'Q' + quarter + ' ' + year; },
     exportGrades: 'Assignment grades', exportWeekly: 'Weekly averages', exportProgress: 'Submission progress',
     exportWeek: 'Week (Vietnam time)', exportClass: 'Whole class', exportAssigned: 'Homework assigned', exportRate: 'Submission rate',
     exportOverdue: 'Overdue', exportGrade: 'Score /10', exportAverage: 'Average test score /10', exportCount: 'Graded tests',
     exportTitle: 'Assignment', exportKind: 'Type', exportCode: 'Assignment code',
     method: 'How the report is calculated', methodDates: 'Assignments belong to the week they are due. Graded test submissions, including automatic submissions, are converted to scores out of 10 and averaged. Homework counts as complete when submitted. Overdue counts start 15 minutes after the deadline.',
-    methodRoster: 'The report uses the current roster. Students joining after an assignment opens count for that assignment if they started it. Optional practice shows only its submission count in the assignment table. Data is retained for 30 days after closing.',
+    methodRoster: 'The report uses the current roster. Students joining after an assignment opens count for that assignment if they started it. Optional practice shows only its submission count in the assignment table. Detailed work and answers expire after 30 days. Scores and submission statuses for Excel reports are kept through the next calendar year after the due date.',
     legacy: 'Students whose join dates predate this feature are included based on the current roster.',
     methodRules: function (r) { return 'Support flags appear for ' + r.missingHomework + ' or more overdue homework tasks, or an average below ' + fmt(r.lowScore) + ' across at least ' + r.minTests + ' graded tests. Highlights appear for an average of at least ' + fmt(r.highScore) + ' across ' + r.minTests + ' or more tests, or a gain of at least ' + fmt(r.improvement) + ' point over the prior week (at least ' + r.minTests + ' grades in each available week).'; }
   };
@@ -559,6 +573,9 @@
   function reportScore(score) { return score === null ? '—' : fmt(score) + '/10'; }
   function reportSearchKey(value) {
     return value.trim().toLocaleLowerCase(LANG).normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd');
+  }
+  function reportLocalDay(time) {
+    return new Date(time + 7 * 3600000);
   }
   function reportSheets(c, report) {
     var grades = [], weekly = [], progress = [];
@@ -589,14 +606,20 @@
         });
       });
     });
-    return [
-      { name: R.exportGrades, headers: [R.exportWeek, R.exportTitle, R.exportKind, R.exportCode, R.due, T.sname, SR.code, T.status, R.exportGrade],
+    var term = report.export_scope === 'quarter' || report.export_scope === 'year';
+    var periodTitle = term ? R.exportPeriodTitle : R.exportWeek;
+    var averageSheet = term ? (report.export_scope === 'quarter' ? R.exportQuarterName : R.exportYearName) : R.exportWeekly;
+    var sheets = [
+      { name: R.exportGrades, headers: [periodTitle, R.exportTitle, R.exportKind, R.exportCode, R.due, T.sname, SR.code, T.status, R.exportGrade],
         widths: [27, 45, 24, 19, 23, 32, 27, 24, 15], numbers: { 8: 3 }, rows: grades },
-      { name: R.exportWeekly, headers: [R.exportWeek, T.sname, SR.code, R.exportCount, R.exportAverage],
+      { name: averageSheet, headers: [periodTitle, T.sname, SR.code, R.exportCount, R.exportAverage],
         widths: [27, 32, 27, 23, 26], numbers: { 4: 3 }, rows: weekly },
-      { name: R.exportProgress, headers: [R.exportWeek, T.sname, SR.code, R.exportAssigned, R.submitted, R.exportOverdue, R.exportRate],
+      { name: R.exportProgress, headers: [periodTitle, T.sname, SR.code, R.exportAssigned, R.submitted, R.exportOverdue, R.exportRate],
         widths: [27, 32, 27, 22, 16, 14, 17], numbers: { 6: 4 }, rows: progress }
     ];
+    if (term) sheets.push({ name: R.exportPeriodSheet, headers: [R.exportPeriodTitle, R.exportSnapshot, R.exportCoverage], widths: [30, 25, 139],
+      rows: [[date.format(report.weeks[0].start) + ' – ' + date.format(report.weeks[0].end - 1), dateTime.format(report.now), R.exportCoverageNote]] });
+    return sheets;
   }
   function reportTab(c, weekStart) {
     var body = $('#cr-body'), reportPath = '#/lop/' + c.id + '/bao-cao';
@@ -614,8 +637,13 @@
     function show(report) {
       var weeks = report.weeks, week = weeks.find(function (w) { return w.start === weekStart; }) || weeks[weeks.length - 1];
       body.innerHTML = '<section class="cr-report" aria-labelledby="cr-report-title"><div class="cr-report-head"><div><h3 id="cr-report-title">' + R.title + '</h3><p class="tool-mini">' + R.timezone + '</p></div>' +
-        '<div class="tool-actions cr-report-actions"><button type="button" class="btn btn-outline" id="cr-report-xlsx">' + R.exportLabel + '</button>' +
-        '<button type="button" class="btn btn-outline" id="cr-report-refresh">' + R.refresh + '</button></div></div>' +
+        '<button type="button" class="btn btn-outline" id="cr-report-refresh">' + R.refresh + '</button></div>' +
+        '<form id="cr-report-export" class="cr-report-filters cr-report-actions"><label>' + R.exportScope + ' <select id="cr-report-scope">' +
+        '<option value="week">' + R.exportCurrent + '</option><option value="four" selected>' + R.exportFour + '</option>' +
+        '<option value="quarter">' + R.exportQuarter + '</option><option value="year">' + R.exportYear + '</option></select></label>' +
+        '<label id="cr-report-period-field" hidden>' + R.exportPeriod + ' <select id="cr-report-period" disabled></select></label>' +
+        '<button type="submit" class="btn btn-outline" id="cr-report-xlsx">' + R.exportLabel + '</button></form>' +
+        '<p class="tool-mini cr-report-export-status" id="cr-report-coverage" hidden>' + R.exportCoverageNote + '</p>' +
         '<p class="tool-msg cr-report-export-status" id="cr-report-export-status" role="status"></p>' +
         '<div class="cr-report-trend"><h4>' + R.trend + '</h4><div class="cr-report-weeks">' +
         weeks.map(function (w, i) {
@@ -626,20 +654,50 @@
         '<details class="cr-report-method"><summary>' + R.method + '</summary><p>' + R.methodDates + '</p><p>' + R.methodRoster +
         (report.legacy_roster ? ' ' + R.legacy : '') + '</p><p>' + R.methodRules(report.rules) + '</p></details></section>';
       $('#cr-report-refresh', body).addEventListener('click', load);
-      $('#cr-report-xlsx', body).addEventListener('click', async function () {
+      var scopeSelect = $('#cr-report-scope', body), periodSelect = $('#cr-report-period', body);
+      var yearMonth = reportLocalDay(report.now);
+      var currentYear = yearMonth.getUTCFullYear(), currentQuarter = Math.floor(yearMonth.getUTCMonth() / 3) + 1;
+      scopeSelect.addEventListener('change', function () {
+        var scope = scopeSelect.value, term = scope === 'quarter' || scope === 'year';
+        $('#cr-report-period-field', body).hidden = !term;
+        $('#cr-report-coverage', body).hidden = !term;
+        periodSelect.disabled = !term;
+        periodSelect.replaceChildren();
+        if (!term) return;
+        var viewed = reportLocalDay(Math.min(report.now, week.start + 3 * 86400000));
+        for (var year = currentYear; year >= currentYear - 1; year--) {
+          if (scope === 'year') periodSelect.add(new Option(String(year), String(year), false, year === viewed.getUTCFullYear()));
+          else {
+            for (var quarter = year === currentYear ? currentQuarter : 4; quarter >= 1; quarter--) {
+              var selected = year === viewed.getUTCFullYear() && quarter === Math.floor(viewed.getUTCMonth() / 3) + 1;
+              periodSelect.add(new Option(R.showQuarter(year, quarter), year + '-Q' + quarter, false, selected));
+            }
+          }
+        }
+      });
+      $('#cr-report-export', body).addEventListener('submit', async function (event) {
+        event.preventDefault();
+        var button = $('#cr-report-xlsx', body);
+        if (button.disabled) return;
+        var scope = scopeSelect.value, range = periodSelect.value, terms = range.split('-Q');
+        var query = new URLSearchParams({ export: 'xlsx', scope: scope });
+        if (scope === 'week') query.set('start', String(week.start));
+        if (scope === 'year' || scope === 'quarter') query.set('year', terms[0]);
+        if (scope === 'quarter') query.set('quarter', terms[1]);
         var message = $('#cr-report-export-status', body);
-        busy(this, true);
+        busy(button, true);
         message.textContent = T.loading;
         try {
-          var data = await Promise.all([api('GET', endpoint + '?export=xlsx'), classroomWorkbookWriter()]);
+          var data = await Promise.all([api('GET', endpoint + '?' + query), classroomWorkbookWriter()]);
           if (!message.isConnected) return;
-          if (!data[0].export_details) throw new Error('Report details unavailable');
-          downloadClassroomWorkbook(data[1].classroomXlsx(reportSheets(c, data[0])), R.exportFile, c);
+          if (!data[0].export_details || data[0].export_scope !== scope) throw new Error('Report scope unavailable');
+          var suffix = scope === 'week' ? reportLocalDay(data[0].weeks[0].start).toISOString().slice(0, 10) : scope === 'four' ? R.exportFourFile : range;
+          downloadClassroomWorkbook(data[1].classroomXlsx(reportSheets(c, data[0])), R.exportFile + '-' + suffix, c);
           message.textContent = '';
         } catch (e) {
-          if (message.isConnected) message.textContent = R.exportError;
+          if (message.isConnected) message.textContent = e && e.error === 'report_period' ? R.exportStale : R.exportError;
         } finally {
-          busy(this, false);
+          busy(button, false);
         }
       });
       $$('.cr-report-week', body).forEach(function (button) {

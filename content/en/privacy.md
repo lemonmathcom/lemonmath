@@ -62,7 +62,8 @@ Parents who want to see or delete their child's data can follow "See, correct or
 
 | Data | Kept for |
 |---|---|
-| Answers and scores for one assignment | Deleted automatically **30 days** after the assignment closes |
+| Assignment questions, student work and detailed answers | Deleted automatically **30 days** after the assignment closes |
+| Class report data, including assignment titles, deadlines, scores and submission status | Available to the class teacher through the end of the **next calendar year** after the due date, or until the class or teacher's account is deleted |
 | Classes and class lists | Until the teacher deletes the class or the account |
 | Teacher account, including the Google account identifier where applicable | Until the teacher deletes it (this deletes every class and assignment too) |
 | Login sessions | Expire after 30 days, then deleted |

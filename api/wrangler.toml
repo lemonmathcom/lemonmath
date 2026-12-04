@@ -19,7 +19,7 @@ migrations_dir = "migrations"
 binding = "WORKSHEET_ASSETS"
 bucket_name = "lemonmath-assets"
 
-# 19:17 UTC = 02:17 in Vietnam: remove assignments 30 days after they close, and expired sessions
+# 19:17 UTC = 02:17 in Vietnam: archive report data and remove expired work, reports and sessions
 [triggers]
 crons = ["17 19 * * *"]
 

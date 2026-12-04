@@ -62,7 +62,8 @@ Bố mẹ muốn xem hay xoá dữ liệu của con thì làm theo mục "Xem, s
 
 | Dữ liệu | Thời gian lưu |
 |---|---|
-| Bài làm, điểm và các câu trả lời của một bài giao | Tự xoá **30 ngày** sau khi bài đóng |
+| Đề bài, bài làm và câu trả lời chi tiết của một bài giao | Tự xoá **30 ngày** sau khi bài đóng |
+| Dữ liệu báo cáo lớp gồm tên bài, thời hạn, điểm và trạng thái nộp | Giáo viên của lớp xem được đến hết **năm dương lịch kế tiếp** tính theo hạn nộp, hoặc đến khi lớp hay tài khoản giáo viên bị xoá |
 | Lớp học, danh sách học sinh | Đến khi thầy cô xoá lớp hoặc xoá tài khoản |
 | Tài khoản giáo viên, gồm mã định danh Google nếu có | Đến khi thầy cô xoá tài khoản (xoá luôn mọi lớp và bài giao) |
 | Phiên đăng nhập | Hết hạn sau 30 ngày rồi tự xoá |

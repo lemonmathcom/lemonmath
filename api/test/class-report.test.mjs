@@ -24,13 +24,24 @@ function fixture({ beforeUniqueCodes = false } = {}) {
   const db = {
     prepare(query) {
       const statement = sql.prepare(query);
-      return { bind: (...params) => ({
+      const bind = (...params) => ({
         first: () => statement.get(...params),
         all: () => ({ results: statement.all(...params) }),
         run: () => statement.run(...params)
-      }) };
+      });
+      return { bind, ...bind() };
     },
-    async batch(statements) { return await Promise.all(statements.map((statement) => statement.all())); }
+    async batch(statements) {
+      sql.exec('BEGIN');
+      try {
+        const results = statements.map((statement) => statement.all());
+        sql.exec('COMMIT');
+        return results;
+      } catch (error) {
+        sql.exec('ROLLBACK');
+        throw error;
+      }
+    }
   };
   for (const [id, token] of [['owner', owner], ['other', other]]) {
     sql.prepare("INSERT INTO teachers (id, email, name, pw, rc, created_at) VALUES (?, ?, ?, '', '', ?)").run(id, id + '@example.com', id, NOW);
@@ -57,7 +68,8 @@ function fixture({ beforeUniqueCodes = false } = {}) {
 
 async function getReport(db, token, exportDetails = false) {
   const headers = token ? { Authorization: 'Bearer ' + token } : {};
-  const path = 'https://lemonmath.invalid/v1/classes/room/report' + (exportDetails ? '?export=xlsx' : '');
+  const query = exportDetails === true ? '?export=xlsx' : exportDetails || '';
+  const path = 'https://lemonmath.invalid/v1/classes/room/report' + query;
   const response = await worker.fetch(new Request(path, { headers }), { DB: db }, {});
   const payload = await response.json();
   if (response.ok) assert.equal(response.headers.get('Cache-Control'), 'no-store');
@@ -133,6 +145,75 @@ test('class report is private, groups work by its Vietnam-local due week and rep
   assert.deepEqual(exportedWeek.students[0].results.find((r) => r.code === 'HOME02'), { code: 'HOME02', status: 'submitted', score: 0 });
   assert.deepEqual(exportedWeek.students[1].results.find((r) => r.code === 'GRACE1'), { code: 'GRACE1', status: 'pending', score: null });
   assert.doesNotMatch(JSON.stringify(exported.payload), /"pin"|"items"|"answers"|"pending_answers"/);
+});
+
+test('exports use the selected week, four weeks or calendar quarter and year in Vietnam', async (t) => {
+  t.mock.method(Date, 'now', () => NOW);
+  const { sql, db, work } = fixture();
+  t.after(() => sql.close());
+  const october = Date.parse('2026-10-01T00:00:00+07:00');
+  const newYear = Date.parse('2027-01-01T00:00:00+07:00');
+  work('SEPEND', 'test', october - 1);
+  work('OCTDAY', 'test', october);
+  work('SUNEND', 'test', monday - 1);
+  work('MONDAY', 'test', monday);
+  work('NEXTYR', 'home', newYear, { open: NOW - DAY });
+  const exportPath = '?export=xlsx&scope=';
+  async function getScope(path) {
+    const response = await getReport(db, owner, exportPath + path);
+    assert.equal(response.status, 200);
+    return response.payload;
+  }
+  const week = await getScope('week&start=' + monday);
+  assert.equal(week.export_scope, 'week');
+  assert.deepEqual(week.weeks.flatMap((w) => w.work.map((a) => a.code)), ['MONDAY']);
+  const four = await getScope('four');
+  assert.equal(four.weeks.length, 4);
+  assert.deepEqual(four.weeks.flatMap((w) => w.work.map((a) => a.code)), ['SUNEND', 'MONDAY']);
+  const quarter = await getScope('quarter&year=2026&quarter=4');
+  assert.equal(quarter.weeks[0].start, october);
+  assert.equal(quarter.weeks[0].end, newYear);
+  assert.deepEqual(quarter.weeks[0].work.map((a) => a.code), ['OCTDAY', 'SUNEND', 'MONDAY']);
+  const year = await getScope('year&year=2026');
+  assert.deepEqual(year.weeks[0].work.map((a) => a.code), ['SEPEND', 'OCTDAY', 'SUNEND', 'MONDAY']);
+  for (const invalid of ['week&start=1', 'year&year=2027', 'year&year=2024', 'quarter&year=2026&quarter=5']) {
+    assert.equal((await getReport(db, owner, exportPath + invalid)).payload.error, 'report_period');
+  }
+  assert.equal((await getReport(db, other, exportPath + 'year&year=2026')).status, 404);
+});
+
+test('expired work is converted to a private report without retaining the underlying questions and answers', async (t) => {
+  t.mock.method(Date, 'now', () => NOW);
+  const { sql, db, work, attempt } = fixture();
+  t.after(() => sql.close());
+  const oldDue = Date.parse('2025-01-01T00:00:00+07:00');
+  sql.prepare("UPDATE students SET joined_at = NULL WHERE id = 'an'").run();
+  work('OLDHOM', 'home', oldDue);
+  attempt('OLDHOM', 'an', oldDue - 3 * MINUTE, null, null, { submitted: null, answers: '{"0":"A"}' });
+  work('OLDFRE', 'free', oldDue);
+  work('TOOOLD', 'test', oldDue - 1);
+  work('NEWONE', 'test', NOW - 20 * MINUTE);
+  async function cleanup() {
+    let pending;
+    await worker.scheduled({}, { DB: db }, { waitUntil(promise) { pending = promise; } });
+    await pending;
+  }
+  await cleanup();
+  await cleanup();
+  assert.deepEqual(sql.prepare('SELECT id FROM assignments ORDER BY id').all().map((r) => r.id), ['NEWONE']);
+  assert.equal(sql.prepare("SELECT count(*) AS n FROM attempts WHERE assignment_id = 'OLDHOM'").get().n, 0);
+  assert.deepEqual(sql.prepare('SELECT id FROM class_report_assignments').all().map((r) => r.id), ['OLDHOM']);
+  const saved = sql.prepare('SELECT * FROM class_report_scores').get();
+  assert.deepEqual(Object.keys(saved), ['assignment_id', 'student_id', 'submitted_at', 'score', 'max']);
+  assert.equal(saved.score, saved.max);
+  const annual = await getReport(db, owner, '?export=xlsx&scope=year&year=2025');
+  assert.equal(annual.status, 200);
+  assert.deepEqual(annual.payload.weeks[0].students[0].results, [{ code: 'OLDHOM', status: 'submitted', score: 10 }]);
+  assert.doesNotMatch(JSON.stringify(annual.payload), /"pin"|"items"|"answers"/);
+  assert.equal((await getReport(db, other, '?export=xlsx&scope=year&year=2025')).status, 404);
+  sql.prepare("DELETE FROM classes WHERE id = 'room'").run();
+  assert.equal(sql.prepare('SELECT count(*) AS n FROM class_report_assignments').get().n, 0);
+  assert.equal(sql.prepare('SELECT count(*) AS n FROM class_report_scores').get().n, 0);
 });
 
 test('a single score and a deadline in the grace period do not raise an alert', async (t) => {

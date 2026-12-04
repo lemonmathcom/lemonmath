@@ -27,11 +27,12 @@
  * a time limit, a few minutes to come in late, personal code and shuffling always on, answers shown after closing).
  * E-mail (welcome mail with the recovery code, password reset codes) goes through Resend when the secret RESEND_API_KEY
  * is set. Without it, password accounts can use their recovery code to set a new password.
- * A daily cron removes assignments 30 days after they close, with their answers, and expired sessions,
+ * A daily cron removes detailed assignments and answers after 30 days, keeping teacher report records through the following calendar year.
+ * It also removes expired sessions
  * and tidies study groups (members away 60 days, groups quiet for 90 days).
  */
 
-import { reportWeeks, summarizeClassReport } from './class-report.js';
+import { reportCalendar, reportCalendarPeriod, reportWeeks, summarizeClassReport } from './class-report.js';
 
 const MIN = 60e3, DAY = 864e5;
 const GRACE = 15 * MIN;            // offline students: answers locked before the deadline may arrive this much later
@@ -132,7 +133,7 @@ async function route(req, env, ctx) {
     if (b && !c && m === 'PATCH') return patchClass(req, env, b);
     if (b && !c && m === 'DELETE') return deleteClass(req, env, b);
     if (b && c === 'assignments' && m === 'GET') return listAssignments(req, env, b);
-    if (b && c === 'report' && m === 'GET') return classReport(req, env, b, url.searchParams.get('export') === 'xlsx');
+    if (b && c === 'report' && m === 'GET') return classReport(req, env, b, url.searchParams);
     if (b && c === 'student-report-link' && m === 'POST') return studentReportLink(req, env, b);
   }
   if (a === 'assignments') {
@@ -482,7 +483,10 @@ async function createAssignment(req, env) {
   const recent = await env.DB.prepare('SELECT count(*) AS n FROM assignments WHERE teacher_id = ? AND created_at > ?').bind(t.id, Date.now() - DAY).first();
   if (recent.n >= 60) fail(429, 'too_many_today');
   let code = '';
-  for (let k = 0; k < 6 && !code; k++) { const x = randCode(6); if (!(await env.DB.prepare('SELECT 1 FROM assignments WHERE id = ?').bind(x).first())) code = x; }
+  for (let k = 0; k < 6 && !code; k++) {
+    const x = randCode(6);
+    if (!(await env.DB.prepare('SELECT 1 FROM assignments WHERE id = ? UNION ALL SELECT 1 FROM class_report_assignments WHERE id = ? LIMIT 1').bind(x, x).first())) code = x;
+  }
   if (!code) fail(500, 'no_code');
   const a = { id: code, class_id: c.id, title, lang: b.lang === 'en' ? 'en' : 'vi', bank: clean(b.bank, 20), mode, open_at: w.open, close_at: w.close, duration_min: num(b.duration_min, 0, 300, 0), require_pin: test || b.require_pin !== false ? 1 : 0, track_away: mode === 'home' && b.track_away === true ? 1 : 0, show_key: showKey, shuffle: test || b.shuffle !== false ? 1 : 0, n: items.length, created_at: Date.now() };
   await env.DB.prepare('INSERT INTO assignments (id, teacher_id, class_id, title, lang, bank, mode, open_at, close_at, duration_min, require_pin, track_away, show_key, shuffle, n, items, created_at, purge_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
@@ -496,33 +500,54 @@ async function listAssignments(req, env, classId) {
   return json({ assignments: r.results.map((a) => Object.assign(pubAssignment(a), { started: a.started, done: a.done })), now: Date.now() });
 }
 
-async function classReport(req, env, classId, exportDetails) {
+async function classReport(req, env, classId, query) {
   const t = await auth(req, env), c = await ownClass(env, t, classId);
-  return json({ class: { id: c.id, name: c.name, grade: c.grade }, export_details: exportDetails,
-    ...reportPayload(await classReportData(env, classId, null, exportDetails)) });
+  const exportDetails = query.get('export') === 'xlsx';
+  const now = Date.now(), weeks = reportWeeks(now);
+  const scope = exportDetails ? query.get('scope') || 'four' : 'four';
+  let periods = weeks;
+  if (scope === 'week') {
+    periods = weeks.filter((week) => week.start === Number(query.get('start')));
+    if (!periods.length) fail(400, 'report_period');
+  } else if (scope === 'quarter' || scope === 'year') {
+    const today = reportCalendar(now), year = Number(query.get('year'));
+    const quarter = scope === 'quarter' ? Number(query.get('quarter')) : null;
+    if (!Number.isInteger(year) || year < today.year - 1 || year > today.year ||
+        (quarter !== null && (!Number.isInteger(quarter) || quarter < 1 || quarter > (year === today.year ? today.quarter : 4)))) fail(400, 'report_period');
+    periods = [reportCalendarPeriod(year, quarter)];
+  } else if (scope !== 'four') fail(400, 'report_period');
+  return json({ class: { id: c.id, name: c.name, grade: c.grade }, export_details: exportDetails, export_scope: scope,
+    ...reportPayload(await classReportData(env, classId, { now, periods, exportDetails })) });
 }
 
 function reportPayload({ weeks, roster, assignments, attempts, now, personal, exportDetails }) {
   return { now, ...summarizeClassReport(weeks, roster, assignments, attempts, now, GRACE, { personal, exportDetails }) };
 }
 
-async function classReportData(env, classId, studentId = null, exportDetails = false) {
-  const now = Date.now(), weeks = reportWeeks(now);
+async function classReportData(env, classId, { studentId = null, now = Date.now(), periods: weeks = reportWeeks(now), exportDetails = false } = {}) {
   const lastEnd = weeks[weeks.length - 1].end;
   const reportPeriods = studentId === null ? weeks : weeks.concat({ start: lastEnd, end: Infinity });
-  const scope = 'a.class_id = ? AND a.close_at >= ? AND a.close_at < ? AND a.open_at <= ? AND a.purge_at >= ?';
-  const args = [classId, weeks[0].start, studentId === null ? lastEnd : Number.MAX_SAFE_INTEGER, now, now];
+  const scope = 'a.class_id = ? AND a.close_at >= ? AND a.close_at < ? AND a.open_at <= ?';
+  const args = [classId, weeks[0].start, studentId === null ? lastEnd : Number.MAX_SAFE_INTEGER, now];
+  const liveScope = scope + (exportDetails ? '' : ' AND a.purge_at >= ?');
+  const liveArgs = exportDetails ? args : args.concat(now);
   const due = 'MIN(a.close_at, CASE WHEN a.duration_min > 0 THEN x.started_at + a.duration_min * ? ELSE a.close_at END) + ? < ?';
-  const [roster, assignments, attempts] = await env.DB.batch([
+  const queries = [
     env.DB.prepare('SELECT id, no, name, joined_at FROM students WHERE class_id = ? AND active = 1 AND (? IS NULL OR id = ?) ORDER BY no').bind(classId, studentId, studentId),
-    env.DB.prepare('SELECT a.id AS code, a.title, a.mode, a.open_at, a.close_at, a.created_at FROM assignments a WHERE ' + scope + ' ORDER BY a.close_at, a.id').bind(...args),
+    env.DB.prepare('SELECT a.id AS code, a.title, a.mode, a.open_at, a.close_at, a.created_at FROM assignments a WHERE ' + liveScope + ' ORDER BY a.close_at, a.id').bind(...liveArgs),
     env.DB.prepare(`SELECT x.assignment_id, x.student_id, x.submitted_at, x.score, x.max,
       CASE WHEN x.submitted_at IS NULL AND ${due} THEN 1 ELSE 0 END AS due,
       CASE WHEN x.submitted_at IS NULL AND (a.mode = 'test' OR (? = 1 AND a.mode IN ('home', 'class2'))) AND ${due} THEN x.answers END AS pending_answers
       FROM assignments a JOIN attempts x ON x.assignment_id = a.id JOIN students s ON s.id = x.student_id
-      WHERE ${scope} AND s.class_id = a.class_id AND s.active = 1 AND x.started_at IS NOT NULL AND (? IS NULL OR s.id = ?)`)
-      .bind(MIN, GRACE, now, Number(studentId !== null || exportDetails), MIN, GRACE, now, ...args, studentId, studentId)
-  ]);
+      WHERE ${liveScope} AND s.class_id = a.class_id AND s.active = 1 AND x.started_at IS NOT NULL AND (? IS NULL OR s.id = ?)`)
+      .bind(MIN, GRACE, now, Number(studentId !== null || exportDetails), MIN, GRACE, now, ...liveArgs, studentId, studentId)
+  ];
+  if (exportDetails) queries.push(
+    env.DB.prepare('SELECT a.id AS code, a.title, a.mode, a.open_at, a.close_at, a.created_at FROM class_report_assignments a WHERE ' + scope).bind(...args),
+    env.DB.prepare(`SELECT x.assignment_id, x.student_id, x.submitted_at, x.score, x.max FROM class_report_assignments a
+      JOIN class_report_scores x ON x.assignment_id = a.id JOIN students s ON s.id = x.student_id AND s.active = 1 WHERE ${scope}`).bind(...args)
+  );
+  const [roster, assignments, attempts, archivedAssignments, archivedAttempts] = await env.DB.batch(queries);
   // Include auto-submissions after the same grace period as the results board, without writing from the report.
   const pendingTests = new Map();
   for (const attempt of attempts.results) {
@@ -545,6 +570,10 @@ async function classReportData(env, classId, studentId = null, exportDetails = f
         Object.assign(attempt, { submitted_at: now }, mark(questions, JSON.parse(attempt.pending_answers)));
       }
     }
+  }
+  if (exportDetails) {
+    assignments.results = assignments.results.concat(archivedAssignments.results).sort((a, b) => a.close_at - b.close_at || a.code.localeCompare(b.code));
+    attempts.results = attempts.results.concat(archivedAttempts.results);
   }
   return { now, weeks: reportPeriods, roster: roster.results, assignments: assignments.results, attempts: attempts.results, personal: studentId !== null, exportDetails };
 }
@@ -641,7 +670,7 @@ async function studentReportLookup(req, env) {
 }
 
 async function personalReport(env, student, errorCode, viewToken) {
-  const report = reportPayload(await classReportData(env, student.class_id, student.id));
+  const report = reportPayload(await classReportData(env, student.class_id, { studentId: student.id }));
   if (!report.roster.length) fail(403, errorCode);
   const weeks = report.weeks.map((week) => {
     const row = week.students[0];
@@ -1405,9 +1434,28 @@ async function groupDelete(req, env) {
 /* ------------------------------------------------------------------ daily cleanup */
 async function cleanup(env) {
   const now = Date.now();
+  const retainedSince = reportCalendarPeriod(reportCalendar(now).year - 1).start;
+  const expiredReportWork = "a.purge_at < ? AND a.close_at >= ? AND a.mode IN ('test', 'home', 'class2')";
+  const pending = await env.DB.prepare(`SELECT a.id, a.close_at, a.duration_min FROM assignments a WHERE ${expiredReportWork}
+    AND EXISTS (SELECT 1 FROM attempts x WHERE x.assignment_id = a.id AND x.started_at IS NOT NULL AND x.submitted_at IS NULL)`)
+    .bind(now, retainedSince).all();
+  for (const assignment of pending.results) {
+    const row = await env.DB.prepare('SELECT items FROM assignments WHERE id = ? AND purge_at < ?').bind(assignment.id, now).first();
+    if (row) await finalizeDue(env, assignment, JSON.parse(row.items));
+  }
   await env.DB.batch([
+    // Keep the summary and delete the original work in the same transaction.
+    env.DB.prepare(`INSERT INTO class_report_assignments (id, class_id, title, mode, open_at, close_at, created_at)
+      SELECT a.id, a.class_id, a.title, a.mode, a.open_at, a.close_at, a.created_at FROM assignments a
+      JOIN classes c ON c.id = a.class_id WHERE ${expiredReportWork}`).bind(now, retainedSince),
+    env.DB.prepare(`INSERT INTO class_report_scores (assignment_id, student_id, submitted_at, score, max)
+      SELECT x.assignment_id, x.student_id, x.submitted_at, x.score, x.max FROM assignments a JOIN attempts x ON x.assignment_id = a.id
+      JOIN class_report_assignments archived ON archived.id = a.id
+      JOIN students s ON s.id = x.student_id AND s.class_id = a.class_id AND s.active = 1
+      WHERE ${expiredReportWork} AND x.submitted_at IS NOT NULL`).bind(now, retainedSince),
     env.DB.prepare('DELETE FROM attempts WHERE assignment_id IN (SELECT id FROM assignments WHERE purge_at < ?)').bind(now),
     env.DB.prepare('DELETE FROM assignments WHERE purge_at < ?').bind(now),
+    env.DB.prepare('DELETE FROM class_report_assignments WHERE close_at < ?').bind(retainedSince),
     env.DB.prepare('DELETE FROM sessions WHERE expires_at < ?').bind(now),
     env.DB.prepare('DELETE FROM resets WHERE expires_at < ?').bind(now - DAY),
     env.DB.prepare('DELETE FROM mail_log WHERE at < ?').bind(now - 2 * DAY),

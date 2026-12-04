@@ -4,6 +4,19 @@ const VIETNAM_OFFSET = 7 * 3600e3;
 const REPORT_WEEKS = 4;
 const RULES = { lowScore: 5, highScore: 8.5, minTests: 2, missingHomework: 2, improvement: 1 };
 
+export function reportCalendar(now) {
+  const date = new Date(now + VIETNAM_OFFSET);
+  return { year: date.getUTCFullYear(), quarter: Math.floor(date.getUTCMonth() / 3) + 1 };
+}
+
+export function reportCalendarPeriod(year, quarter = null) {
+  const month = quarter === null ? 0 : (quarter - 1) * 3;
+  return {
+    start: Date.UTC(year, month, 1) - VIETNAM_OFFSET,
+    end: Date.UTC(year, month + (quarter === null ? 12 : 3), 1) - VIETNAM_OFFSET
+  };
+}
+
 export function reportWeeks(now) {
   const localDay = Math.floor((now + VIETNAM_OFFSET) / DAY);
   const monday = localDay - (localDay + 3) % 7;
