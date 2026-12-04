@@ -857,11 +857,14 @@ a.off-miss { opacity: .45; }
 .lv[hidden] { display: none; }
 .lv-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding: 10px 18px; background: var(--lemon); color: var(--lemon-ink); border-bottom: 1px solid var(--line); }
 .lv-join { font-size: 1.25rem; font-weight: 700; } .lv-join b { font-family: var(--head); font-size: 1.45rem; } .lv-pin { letter-spacing: .06em; }
+.lv-join a, .lv-big a { color: inherit; overflow-wrap: anywhere; }
+.lv-join small { display: block; font-weight: 600; }
 .lv-clock { margin-left: auto; font: 800 2rem/1 var(--head); font-variant-numeric: tabular-nums; } .lv-clock.low { color: #BE123C; }
 .lv-btns { display: flex; flex-wrap: wrap; gap: 8px; } .lv-btns .btn { padding: 7px 14px; font-size: .95rem; background: #fff; color: #2B2A33; } .lv-btns .btn:not(.btn-outline) { background: #2B2A33; color: #fff; }
 .lv-main { flex: 1; min-height: 0; overflow: auto; padding: 16px 20px 24px; }
 .lv-lobby { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 24px 48px; margin: 2vh 0; text-align: center; }
 .lv-qr svg { width: min(34vh, 300px); height: auto; border: 1px solid var(--line); border-radius: 14px; }
+.lv-qr-small svg { display: block; width: clamp(84px, 16vh, 144px); }
 .lv-big { margin: 0; font: 800 clamp(1.6rem, 4vw, 3rem)/1.2 var(--head); } .lv-code { margin: .1em 0 .2em; font: 800 clamp(3.5rem, 11vw, 8rem)/1 var(--head); letter-spacing: .05em; color: var(--lvl-ink); }
 .lv-lobby input { width: 5em; font: 700 1.1rem var(--font); padding: 6px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
 .lv-count { margin: .2em 0 .6em; font: 800 1.35rem var(--head); text-align: center; }

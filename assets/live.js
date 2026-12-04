@@ -51,7 +51,7 @@
     '<label>' + T.name + '<input id="jn-name" maxlength="30" autocomplete="name"></label><button class="btn" type="submit">' + T.go + '</button><p id="jn-msg" class="tool-msg" aria-live="polite"></p></form><div id="jn-room" hidden></div>';
   var form = $('#jn-form'), box = $('#jn-room'), msg = $('#jn-msg'), join = $('button', form);
   var shortAnswer = window.lmShortAnswer;
-  shortAnswer.bind(box);
+  if (shortAnswer) shortAnswer.bind(box);
   var urlPin = new URLSearchParams(location.search).get('m'), lastPin;
   try { lastPin = localStorage.getItem(LAST); } catch (e) {}
   var defaultPin = /^\d{6}$/.test(urlPin) ? urlPin : lastPin;
@@ -185,7 +185,8 @@
       else if (it.y === 'tf') inner = '<div class="jn-tf">' + it.o.map(function (o, k) {
         return '<div class="jn-st" data-k="' + k + '"><div class="jn-stx"><b>' + 'abcd'[k] + ')</b> ' + o + '</div><div class="jn-stb"><button type="button" data-t="T" aria-pressed="' + (a.charAt(k) === 'T') + '">' + T.stT + '</button><button type="button" data-t="F" aria-pressed="' + (a.charAt(k) === 'F') + '">' + T.stF + '</button></div></div>';
       }).join('') + '</div>';
-      else inner = shortAnswer.field(i + 1, T.q + ' ' + (i + 1) + ' ' + T.ph, T.ph, a, 12);
+      else inner = shortAnswer ? shortAnswer.field(i + 1, T.q + ' ' + (i + 1) + ' ' + T.ph, T.ph, a, 12) :
+        '<p class="jn-sa"><input type="text" inputmode="decimal" maxlength="12" autocomplete="off" aria-label="' + esc(T.q + ' ' + (i + 1) + ' ' + T.ph) + '" placeholder="' + esc(T.ph) + '" value="' + esc(a) + '"></p>';
       return partHead(i) + '<section class="jn-q" data-i="' + i + '"><div class="jn-stem"><b>' + T.q + ' ' + (i + 1) + '.</b> ' + it.q + '</div>' + inner + '</section>';
     }).join('') + '<p class="jn-end"><button type="button" class="btn" id="jn-submit">' + T.submit + '</button></p>';
     drawMath(box);
@@ -210,7 +211,7 @@
     };
     box.oninput = function (e) {
       var inp = e.target; if (!inp.closest || !inp.closest('.jn-sa') || state !== 'run' || done) return;
-      var i = +inp.closest('.jn-q').getAttribute('data-i'), v = shortAnswer.read(inp);
+      var i = +inp.closest('.jn-q').getAttribute('data-i'), v = shortAnswer ? shortAnswer.read(inp) : inp.value.trim().replace(/−/g, '-').slice(0, inp.maxLength);
       if (v) A[i] = v; else delete A[i];
       changed();
     };

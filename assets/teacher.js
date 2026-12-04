@@ -76,7 +76,7 @@
     fig: 'có hình', tab: 'có bảng', expand: 'Xem đầy đủ', key2: 'Đáp án', sol: 'Lời giải', lesson: 'Bài', skill: 'Dạng', lvl: 'Mức', src: 'Nguồn',
     fromNh: 'Câu hỏi trích từ', havePick: function (h, p) { return '(có ' + fmtN(h) + (p != null ? ' · đã chọn ' + p : '') + ')'; },
     liveSkip: function (n) { return 'Đã bỏ ' + n + ' câu tự luận hoặc trả lời ngắn có đáp số không phải là một số (không chấm trực tiếp được).'; },
-    verH: 'Mã đề và cách in'
+    verH: 'Mã đề, xáo trộn và in'
   } : {
     tqLead: function (n, nh) {
       return 'The question bank has <strong>' + fmtN(n + nh) + ' questions</strong> with answers and explanations. Choose lessons, pick questions by count or matrix, then print the test.';
@@ -537,7 +537,7 @@
       var L = vi ? {
         go: '📺 Cho cả lớp làm trực tiếp', back: '📺 Mở lại màn hình lớp', noMc: 'Thầy cô nhập số câu cho ít nhất một phần, và chọn bài có câu hỏi của phần đó nhé.', err: 'Chưa kết nối được máy chủ lớp học. Thầy cô kiểm tra mạng rồi thử lại.',
         hint: 'Làm trực tiếp dùng các câu thầy cô đã chọn (hoặc số câu ở trên nếu để máy chọn ngẫu nhiên), tối đa 30 câu nhiều lựa chọn, 10 câu đúng sai, 12 câu trả lời ngắn; câu tự luận không dùng được. Điểm tính như đề thi tốt nghiệp rồi quy về thang 10.', parts: ['nhiều lựa chọn', 'đúng sai', 'trả lời ngắn'], stT: 'Đúng', stF: 'Sai', keyIs: 'Đáp số đúng',
-        at: 'Vào', pin: 'Mã lớp', scan: 'Quét mã hoặc mở địa chỉ trên, rồi nhập mã lớp', joined: 'đã vào lớp', nobody: 'Chưa có ai vào. Học sinh mở địa chỉ trên bằng điện thoại.', min: 'Thời gian (phút)', start: '▶ Bắt đầu', end: '■ Kết thúc', close: 'Đóng lớp', full: '⛶ Toàn màn hình',
+        at: 'Vào bài', pin: 'Mã lớp', scan: 'Quét QR và nhập mã lớp, hoặc mở link để vào bài.', rejoin: 'Học sinh có thể dùng QR hoặc link để vào lại.', joined: 'đã vào lớp', nobody: 'Chưa có ai vào. Học sinh mở địa chỉ trên bằng điện thoại.', min: 'Thời gian (phút)', start: '▶ Bắt đầu', end: '■ Kết thúc', close: 'Đóng lớp', full: '⛶ Toàn màn hình',
         show: 'Hiện đúng sai', hide: 'Ẩn đúng sai', anon: 'Ẩn tên', named: 'Hiện tên', done: 'đã nộp', name: 'Học sinh', score: 'Điểm', right: '% đúng', q: 'Câu', stu: 'HS',
         sureEnd: 'Kết thúc bài làm của cả lớp ngay bây giờ?', sureClose: 'Đóng lớp sẽ xoá toàn bộ bài làm của lớp này. Thầy cô đã chép điểm chưa?', leave: 'Lớp đang mở.',
         ended: 'Đã kết thúc', n: 'Số bài', mean: 'Trung bình', med: 'Trung vị', pass: 'Từ 5 trở lên', hard: 'Câu sai nhiều nhất', tap: 'Bấm vào số câu để chiếu câu hỏi và xem lớp chọn gì.', order: 'Bảng dùng thứ tự câu và phương án gốc để đối chiếu các mã đề.',
@@ -545,7 +545,7 @@
       } : {
         go: '📺 Run it live for the class', back: '📺 Back to the class screen', noMc: 'Enter a number of questions for at least one part, and choose lessons that have questions of that kind.', err: 'Could not reach the class server. Check your connection and try again.',
         hint: 'The live test uses the questions you picked (or the numbers above when the computer picks at random), up to 30 multiple choice, 10 true/false and 12 short answer; written questions cannot be used. Marks follow the graduation exam and are scaled to 10.', parts: ['multiple choice', 'true/false', 'short answer'], stT: 'True', stF: 'False', keyIs: 'Correct answer',
-        at: 'Go to', pin: 'Class code', scan: 'Scan the code or open the address above, then enter the class code', joined: 'joined', nobody: 'Nobody yet. Students open the address above on their phones.', min: 'Time (minutes)', start: '▶ Start', end: '■ End', close: 'Close class', full: '⛶ Full screen',
+        at: 'Join the test', pin: 'Class code', scan: 'Scan the QR code and enter the class code, or open the link to join.', rejoin: 'Students can use the QR code or link to rejoin.', joined: 'joined', nobody: 'Nobody yet. Students open the address above on their phones.', min: 'Time (minutes)', start: '▶ Start', end: '■ End', close: 'Close class', full: '⛶ Full screen',
         show: 'Show right/wrong', hide: 'Hide right/wrong', anon: 'Hide names', named: 'Show names', done: 'handed in', name: 'Student', score: 'Score', right: '% right', q: 'Q', stu: 'S',
         sureEnd: 'End the test for the whole class now?', sureClose: 'Closing the class deletes all of its answers. Have you copied the scores?', leave: 'The class is still open.',
         ended: 'Finished', n: 'Papers', mean: 'Mean', med: 'Median', pass: '5 or above', hard: 'Most missed', tap: 'Click a question number to show the question and what the class chose.', order: 'The board uses the original question and option order to compare versions.',
@@ -583,6 +583,9 @@
 
       function open(r) {
         room = r; room.P = {}; room.reveal = false; room.anon = false;
+        var joinAddress = app.getAttribute('data-join');
+        room.link = new URL(/^https?:\/\//.test(joinAddress) ? joinAddress : 'https://' + joinAddress + '/');
+        room.link.searchParams.set('m', room.pin);
         try { sessionStorage.setItem(KEY, JSON.stringify({ pin: r.pin, bankId: r.bankId, codes: r.codes })); } catch (e) {}
         ov = el('div', 'lv'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
         d.body.appendChild(ov); d.documentElement.classList.add('lv-open');
@@ -667,13 +670,16 @@
       /* the frame is rebuilt when the stage changes (lobby, running, finished); the board inside it on every answer */
       function frame() {
         var st = room.state, qr = $('#lv-qr');
+        var link = '<a href="' + esc(room.link.href) + '" target="_blank" rel="noopener">' + esc(room.link.host + room.link.pathname + room.link.search) + '</a>';
         var b = function (id, label, cls) { return '<button type="button" class="btn ' + (cls || 'btn-outline') + '" id="' + id + '">' + label + '</button>'; };
-        ov.innerHTML = '<header class="lv-top"><div class="lv-join">' + L.at + ' <b>' + esc(app.getAttribute('data-join')) + '</b> · ' + L.pin + ' <b class="lv-pin">' + pinText() + '</b></div>' +
+        ov.innerHTML = '<header class="lv-top">' + (st === 'run' && qr ? '<div class="lv-qr lv-qr-small">' + qr.innerHTML + '</div>' : '') +
+          '<div class="lv-join">' + (st === 'lobby' ? L.at : link) + ' · ' + L.pin + ' <b class="lv-pin">' + pinText() + '</b>' +
+          (st === 'run' ? '<small>' + L.rejoin + '</small>' : '') + '</div>' +
           '<div class="lv-clock" id="lv-clock">' + (st === 'run' ? clock() : st === 'end' ? L.ended : '') + '</div><div class="lv-btns">' +
           (st === 'lobby' ? b('lv-start', L.start, ' ') : '') + (st === 'run' ? b('lv-reveal', room.reveal ? L.hide : L.show) : '') + (st !== 'lobby' ? b('lv-anon', room.anon ? L.named : L.anon) : '') +
           (st === 'run' ? b('lv-end', L.end, ' ') : '') + (st === 'end' ? b('lv-copy', L.copy) + b('lv-tosc', L.toSc, ' ') : '') + (d.documentElement.requestFullscreen ? b('lv-full', L.full) : '') + (st !== 'run' ? b('lv-close', L.close) : '') +
           '</div></header><main class="lv-main">' +
-          (st === 'lobby' ? '<div class="lv-lobby"><div class="lv-qr">' + (qr ? qr.innerHTML : '') + '</div><div><p class="lv-big">' + esc(app.getAttribute('data-join')) + '</p><p class="lv-code">' + pinText() + '</p><p>' + L.scan + '</p>' +
+          (st === 'lobby' ? '<div class="lv-lobby"><div class="lv-qr">' + (qr ? qr.innerHTML : '') + '</div><div><p class="lv-big">' + link + '</p><p class="lv-code">' + pinText() + '</p><p>' + L.scan + '</p>' +
             '<p><label>' + L.min + ' <input type="number" id="lv-min" min="1" max="120" value="' + room.min + '" inputmode="numeric"></label> · ' + room.items.length + ' ' + L.q.toLowerCase() + '</p></div></div><p class="lv-count" id="lv-count"></p><div class="lv-names" id="lv-names"></div>'
             : '<p class="lv-count" id="lv-count"></p><div id="lv-stats"></div><div class="lv-scroll"><table class="lv-board" id="lv-board"></table></div><p class="lv-tip">' + legend() + L.tap + (room.codes.length ? ' ' + L.order : '') + '</p>') +
           '</main>';

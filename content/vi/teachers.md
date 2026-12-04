@@ -9,10 +9,11 @@ lead: Tạo đề từ ngân hàng câu hỏi, cho cả lớp làm trực tiếp
 
 Trong công cụ tạo đề ở trên có nút **Cho cả lớp làm trực tiếp**. Thầy cô chọn bài, tích chọn câu (hoặc để máy chọn ngẫu nhiên theo số câu của từng phần: nhiều lựa chọn, đúng sai, trả lời ngắn) rồi bấm nút. Điểm được tính như đề thi tốt nghiệp rồi quy về thang 10. Màn hình chuyển sang chế độ trình chiếu, hiện địa chỉ, mã QR và một mã lớp gồm 6 chữ số.
 
-1. Học sinh mở địa chỉ trên bằng điện thoại, nhập mã lớp và tên. Tên từng em hiện lên màn chiếu ngay khi vào.
-2. Thầy cô đặt thời gian rồi bấm **Bắt đầu**. Cả lớp làm bài cùng lúc; em nào làm đến câu nào, ô của câu đó sáng lên trên màn chiếu.
-3. Hết giờ hoặc khi thầy cô bấm **Kết thúc**, màn chiếu hiện điểm từng em, điểm trung bình của lớp và những câu sai nhiều nhất. Bấm vào số câu để chiếu câu hỏi và xem lớp đã chọn những phương án nào.
-4. Trên điện thoại, mỗi em nhận điểm, lời nhận xét của Lemon và lời giải thích từng câu.
+1. Trước khi mở lớp, thầy cô chọn số mã đề và bật hoặc tắt riêng việc đảo câu trong từng phần và đảo các phương án A, B, C, D. Hệ thống tự gán mã đề cho từng em.
+2. Học sinh mở link hoặc quét QR rồi nhập mã lớp và tên. Tên từng em hiện lên màn chiếu ngay khi vào.
+3. Thầy cô đặt thời gian rồi bấm **Bắt đầu**. Bảng theo dõi giữ QR và link vào bài. Nếu lỡ thoát, học sinh dùng lại cùng trình duyệt để tiếp tục với mã đề và câu trả lời đã lưu.
+4. Hết giờ hoặc khi thầy cô bấm **Kết thúc**, màn chiếu hiện điểm từng em, điểm trung bình của lớp và những câu sai nhiều nhất. Bấm vào số câu để chiếu câu hỏi và xem lớp đã chọn những phương án nào.
+5. Trên điện thoại, mỗi em nhận điểm, lời nhận xét của Lemon và lời giải thích từng câu.
 
 Trong lúc làm bài, màn chiếu chỉ cho biết câu nào đã làm, chưa hiện đúng sai. Thầy cô có thể bật **Hiện đúng sai** hoặc **Ẩn tên** bất cứ lúc nào. Xong bài, nút **Viết nhận xét gửi phụ huynh** đưa bảng điểm xuống công cụ phân tích điểm ở trên.
 
