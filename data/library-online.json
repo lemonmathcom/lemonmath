@@ -26337,5 +26337,120 @@
         "options": []
       }
     ]
+  },
+  {
+    "ma": "tncdha",
+    "lop": 9,
+    "loai": "phieu-on-tap",
+    "slug": "toan-9-canh-dieu-phuong-trinh-va-he-hai-an",
+    "tieu_de": "Phiếu ôn tập Toán 9 · Phương trình và hệ hai phương trình bậc nhất hai ẩn",
+    "sourcePath": "Lớp 09/SBT TOÁN Lớp 9 - Cánh Diều - TẬP 1.pdf",
+    "nguon": "Đỗ Đức Thái, Bài tập Toán 9 Cánh Diều tập 1, trang PDF 13–14 và 24–25. Đã đối chiếu lời giải với bản in. Một số bài được chuyển dạng.",
+    "questions": [
+      {
+        "sourceNumber": "10",
+        "type": "tf",
+        "lesson": "g9/simultaneous-equations-intro",
+        "skill": "Xác định nghiệm và lập phương trình hai ẩn",
+        "levels": [
+          "TH",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét phương trình $2x-3y=5$.",
+        "answer": "FTTF",
+        "solution": "Thế từng cặp vào vế trái cho kết quả bằng $5$ với cả ba cặp đã nêu. Vì $x=(5+3y)/2$ với mọi số thực $y$, phương trình có vô số nghiệm.",
+        "options": [
+          "$(1;-1)$ là nghiệm duy nhất.",
+          "$(4;1)$ là một nghiệm.",
+          "$(-2;-3)$ là một nghiệm.",
+          "Phương trình có đúng ba nghiệm."
+        ]
+      },
+      {
+        "sourceNumber": "11",
+        "type": "sa",
+        "lesson": "g9/simultaneous-equations-intro",
+        "skill": "Xác định nghiệm và lập phương trình hai ẩn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong các cặp $(7;1)$, $(1;7)$, $(1;0)$, $(0;1)$ và $(1;-5/2)$, có bao nhiêu cặp là nghiệm của $3x-0y=3$?",
+        "answer": "3",
+        "solution": "Phương trình tương đương $x=1$. Có đúng ba cặp có hoành độ bằng $1$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "12",
+        "type": "tl",
+        "lesson": "g9/simultaneous-equations-intro",
+        "skill": "Xác định nghiệm và lập phương trình hai ẩn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một nhóm học sinh trả $279\\,000$ đồng cho ba quyển truyện giá $45\\,000$ đồng/quyển và một số bút. Bút bi giá $3\\,600$ đồng/chiếc, bút chì màu giá $5\\,000$ đồng/chiếc. Gọi $x,y$ là số bút bi và số bút chì màu. Viết phương trình biểu diễn tiền mua bút và cho một nghiệm nguyên dương.",
+        "answer": "$18x+25y=720$ và một nghiệm là $(15;18)$.",
+        "solution": "Tiền mua bút là $279\\,000-3\\cdot45\\,000=144\\,000$ đồng. Do đó $3600x+5000y=144000$, tương đương $18x+25y=720$. Cặp $(15;18)$ thỏa vì $18\\cdot15+25\\cdot18=720$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "13",
+        "type": "sa",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một thuê bao gọi tổng cộng $500$ phút. Cước nội mạng là $1\\,190$ đồng/phút, ngoại mạng là $1\\,390$ đồng/phút và tổng tiền cước là $635\\,000$ đồng. Tính số phút gọi ngoại mạng.",
+        "answer": "200",
+        "solution": "Nếu cả $500$ phút đều là nội mạng thì tiền cước là $595\\,000$ đồng. Mỗi phút ngoại mạng tăng thêm $200$ đồng, nên có $(635\\,000-595\\,000)/200=200$ phút ngoại mạng.",
+        "options": []
+      },
+      {
+        "sourceNumber": "14",
+        "type": "tl",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một mảnh đất hình chữ nhật gồm một hình vuông cạnh $x$ m và một hình chữ nhật kề bên kích thước $x$ m và $y$ m, với $0<y<x$. Chu vi hình vuông hơn chu vi hình chữ nhật nhỏ $6{,}8$ m. Hàng rào dọc một cạnh dài của cả mảnh đất có giá $1\\,130\\,000$ đồng, tính $50\\,000$ đồng/m. Tìm $x,y$.\n\n![Hình vuông cạnh x và hình chữ nhật cạnh x, y nằm liền nhau](/assets/img/dropbox/tn9-sbtcd-haimanhdat.png)",
+        "answer": "$x=13$ m và $y=9{,}6$ m.",
+        "solution": "Hiệu chu vi cho $4x-2(x+y)=6{,}8$, tức $x-y=3{,}4$. Cạnh dài toàn khu đất bằng $x+y=1\\,130\\,000/50\\,000=22{,}6$. Cộng hai phương trình được $x=13$, rồi $y=9{,}6$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "15",
+        "type": "mc",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trộn hai dung dịch cùng loại có nồng độ khối lượng $30\\%$ và $55\\%$ để được $100$ g dung dịch nồng độ $50\\%$. Khối lượng của dung dịch thứ nhất và thứ hai lần lượt là bao nhiêu?",
+        "answer": "B",
+        "solution": "Gọi hai khối lượng là $x,y$. Ta có $x+y=100$ và $0{,}30x+0{,}55y=50$. Thế $x=100-y$ được $0{,}25y=20$, nên $y=80$, $x=20$.",
+        "options": [
+          "$25$ g và $75$ g",
+          "$20$ g và $80$ g",
+          "$80$ g và $20$ g",
+          "$50$ g và $50$ g"
+        ]
+      },
+      {
+        "sourceNumber": "16",
+        "type": "tl",
+        "lesson": "g9/simultaneous-equation-problems",
+        "skill": "Giải bài toán bằng cách lập hệ phương trình",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Ô tô dự định đi một quãng đường với tốc độ $x>10$ km/h trong $y>0{,}5$ giờ. Nếu giảm tốc độ $10$ km/h thì mất thêm $45$ phút. Nếu tăng tốc độ $10$ km/h thì bớt $30$ phút. Tính tốc độ và thời gian dự định.",
+        "answer": "$50$ km/h và $3$ giờ.",
+        "solution": "Quãng đường cố định nên $(x-10)(y+3/4)=xy=(x+10)(y-1/2)$. Khai triển được $3x-40y=30$ và $-x+20y=10$. Thế $x=20y-10$ vào phương trình đầu cho $20y=60$. Suy ra $y=3$, $x=50$.",
+        "options": []
+      }
+    ]
   }
 ]
