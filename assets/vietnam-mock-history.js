@@ -270,6 +270,7 @@
   let records = [];
   let hasLoaded = false;
   let loadNumber = 0;
+  let displayedCode;
 
   function element(tag, text = '') {
     const node = document.createElement(tag);
@@ -343,9 +344,14 @@
 
   async function load(refresh = true) {
     const current = ++loadNumber;
+    const code = codeNow();
+    if (displayedCode !== code) {
+      displayedCode = code;
+      hasLoaded = false;
+      records = [];
+    }
     if (!hasLoaded) items.replaceChildren(element('p', L.loading));
     try {
-      const code = codeNow();
       const owner = await ownerOf(code);
       const values = (await list()).filter((entry) => visible(entry, owner));
       if (current !== loadNumber || code !== codeNow()) return;
@@ -369,9 +375,12 @@
         syncStatus.textContent = L.syncing;
         const success = await sync();
         if (current !== loadNumber || code !== codeNow()) return;
+        const render = load(false);
+        const renderNumber = loadNumber;
+        await render;
+        if (renderNumber !== loadNumber || code !== codeNow()) return;
         syncButton.disabled = false;
         syncStatus.textContent = success ? L.synced : L.failed;
-        await load(false);
       }
     } catch (_) {
       if (current === loadNumber) {
