@@ -24,13 +24,14 @@ test('an online worksheet renders padded inline math in questions and solutions'
   assert.doesNotMatch(html, /\$|\\mathop/);
 });
 
-test('online library papers mark true-false questions and their solutions for formula layout', () => {
+test('online library papers mark each graded question type and its solution for formula layout', () => {
   const sheet = sheets.find(({ slug }) => slug === 'thi-thu-tot-nghiep-toan-2026-can-tho-0116');
   const [questions, solutions] = renderOnlineWorksheet(sheet).split('<h2 id="loi-giai">');
 
-  assert.match(questions, /<section aria-labelledby="cau-13" data-question-type="tf">/);
-  assert.match(solutions, /<section data-question-type="tf"><h3>Câu 13<\/h3>/);
-  assert.match(questions, /<section aria-labelledby="cau-1">/);
+  for (const [number, type] of [[3, 'mc'], [13, 'tf'], [21, 'sa']]) {
+    assert.ok(questions.includes(`<section aria-labelledby="cau-${number}" data-question-type="${type}">`), `Question ${number} should be marked ${type}`);
+    assert.ok(solutions.includes(`<section data-question-type="${type}"><h3>Câu ${number}</h3>`), `Solution ${number} should be marked ${type}`);
+  }
 });
 
 for (const [slug, expected] of [
