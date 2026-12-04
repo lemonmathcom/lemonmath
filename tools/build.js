@@ -29,7 +29,7 @@ const { UI } = require('./ui.js');
 const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetCredit,
   pastPaperCount, pastPapersText, renderPastPapers } = require('./library.js');
-const { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, renderDropboxPage } = require('./library-dropbox.js');
+const { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const practiceBank = require('./practice-bank.js');
 const { examBankPages, examBankTitle } = require('./exam-question-bank.js');
@@ -643,7 +643,10 @@ function dropboxLibraryPages(lang) {
       ${page.exam ? `<a href="/${dropboxExamDir(lang)}/">${esc(examTitle)}</a>` : ''}
       ${page.learningDir ? `<a href="/${page.learningDir}/">${esc(page.learningName)}</a>` : ''}</nav>
       <header class="gradehead"><div><h1>${esc(title + pageNumber)}</h1></div></header>${renderDropboxPage(lang, page)}`;
-    put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title + pageNumber), description, body }),
+    const previewAssets = hasDropboxPreviews(page)
+      ? { styles: ['assets/dropbox-preview.css'], scripts: ['assets/dropbox-preview.js'] }
+      : {};
+    put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title + pageNumber), description, body, ...previewAssets }),
       archiveModified);
   }
 }

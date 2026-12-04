@@ -3,6 +3,7 @@
 const { esc } = require('./render.js');
 const files = require('../data/library-dropbox.json');
 const reviewedDownloads = require('../data/library-dropbox-downloads.json');
+const reviewedPreviews = require('../data/library-dropbox-previews.json');
 const reviewedOrigin = 'https://kho-goc.lemonmath.com/tai-lieu/kho-dropbox-da-ra-soat-20261204/';
 const editorialTitles = require('../data/library-dropbox-titles.json');
 const classifiedTitles = require('../data/library-dropbox-classified.json');
@@ -113,6 +114,37 @@ function dropboxSourceUrl(path) {
 function dropboxDownloadUrl(path) {
   const reviewed = reviewedDownloads[path];
   return reviewed ? reviewedOrigin + reviewed.path.split('/').map(encodeURIComponent).join('/') : dropboxSourceUrl(path);
+}
+
+function previewFor(path) {
+  const preview = reviewedPreviews[path];
+  return preview?.path === reviewedDownloads[path]?.path ? preview : undefined;
+}
+
+function hasDropboxPreviews(page) {
+  return page.files?.some((file) => previewFor(file.path)) ?? false;
+}
+
+function renderPreviewPanel(vi) {
+  return `<section id="dropbox-preview" class="dropbox-preview" aria-labelledby="dropbox-preview-title" hidden
+    data-page-label="${vi ? 'Trang' : 'Page'}">
+    <div class="dropbox-preview-header">
+      <h2 id="dropbox-preview-title" lang="vi"></h2>
+      <button type="button" class="dropbox-preview-close" aria-label="${vi ? 'Đóng xem nhanh' : 'Close quick preview'}">×</button>
+    </div>
+    <div class="dropbox-preview-body" tabindex="0" role="group" aria-label="${vi ? 'Nội dung xem nhanh' : 'Preview content'}">
+      <img alt="" hidden>
+      <p role="status" class="dropbox-preview-error" hidden>${vi ? 'Không tải được trang xem nhanh. Bạn vẫn có thể mở PDF.' : 'This preview page could not load. You can still open the PDF.'}</p>
+    </div>
+    <div class="dropbox-preview-controls">
+      <div class="dropbox-preview-pages">
+        <button type="button" data-step="-1" aria-label="${vi ? 'Trang trước' : 'Previous page'}">‹</button>
+        <span class="dropbox-preview-count" aria-live="polite"></span>
+        <button type="button" data-step="1" aria-label="${vi ? 'Trang sau' : 'Next page'}">›</button>
+      </div>
+      <a class="dropbox-preview-download" target="_blank" rel="noopener">${vi ? 'Mở PDF' : 'Open PDF'}</a>
+    </div>
+  </section>`;
 }
 
 function appendFilePages(pages, dir, info, items) {
@@ -234,8 +266,13 @@ function renderDropboxPage(lang, page) {
       const companion = companionPath
         ? ` <a href="${esc(dropboxDownloadUrl(companionPath))}" lang="vi">${esc(reviewedTitles[companionPath].title)}</a>`
         : '';
-      return `<li><a href="${esc(download)}" lang="vi">${esc(title)}</a> <span>(${size} KB)</span>${folder}${online}${description}${companion}</li>`;
-    }).join('')}</ul>${navigation}</div>`;
+      const preview = previewFor(file.path);
+      const pages = preview ? ` data-dropbox-preview="${esc(JSON.stringify(preview.pages))}"` : '';
+      const button = preview
+        ? ` <button type="button" class="dropbox-preview-trigger" aria-controls="dropbox-preview" aria-expanded="false" hidden>${vi ? 'Xem nhanh' : 'Quick preview'}</button>`
+        : '';
+      return `<li${pages}><a href="${esc(download)}" lang="vi">${esc(title)}</a>${button} <span>(${size} KB)</span>${folder}${online}${description}${companion}</li>`;
+    }).join('')}</ul>${navigation}</div>${hasDropboxPreviews(page) ? renderPreviewPanel(vi) : ''}`;
 }
 
-module.exports = { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, dropboxSourceUrl, renderDropboxPage };
+module.exports = { dropboxLibraryDir, dropboxExamDir, dropboxPages, dropboxPageDescription, dropboxSourceUrl, hasDropboxPreviews, renderDropboxPage };
