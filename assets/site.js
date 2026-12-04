@@ -78,7 +78,11 @@
       // a formula that cannot wrap may stick out of a flex label without changing scrollWidth: compare edges
       r = kids[i].getBoundingClientRect().right;
       parts = kids[i].querySelectorAll('.katex');
-      for (j = 0; j < parts.length; j++) if (parts[j].getBoundingClientRect().right > r + 1) return true;
+      for (j = 0; j < parts.length; j++) {
+        var formula = parts[j];
+        if (formula.getBoundingClientRect().right > r + 1 ||
+            (formula.clientWidth && formula.scrollWidth > formula.clientWidth + 1)) return true;
+      }
     }
     return false;
   };

@@ -506,7 +506,8 @@ pre { max-width: 100%; overflow-x: auto; padding: 12px 14px; border: 2px solid v
 .katex-wide { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: bottom; padding: 2px 0; -webkit-overflow-scrolling: touch; }
 @media screen {
   /* Keep each inline formula together. Only a formula wider than its container needs to scroll. */
-  :is(.mpb-content, .mpb-choices, .qz-q, .qz-tf, .qz-expl, .qz-keys) .katex:not(.katex-display > .katex),
+  :is(.mpb-content, .mpb-choices, .qz-q, .qz-opts, .qz-tf, .qz-expl, .qz-keys,
+      .ex-q, .ex-hint, .ex-sol-b, [data-mock-exam]) .katex:not(.katex-display > .katex),
   .paper-prose [data-question-type] .katex:not(.katex-display > .katex) {
     display: inline-flex;
     max-width: 100%;
@@ -524,6 +525,8 @@ pre { max-width: 100%; overflow-x: auto; padding: 12px 14px; border: 2px solid v
 .qz-opts input, .qz-tf input { flex: none; width: 20px; height: 20px; margin: 4px 0 0; accent-color: var(--lvl); }
 .qz-tf td:nth-child(n+2) { width: auto; }
 @media screen {
+  .qz-opts li, .qz-option { min-width: 0; }
+
   .prose .qz-tf { display: table; table-layout: fixed; }
   .qz-tf td:nth-child(n+2) { width: 4.75em; }
 

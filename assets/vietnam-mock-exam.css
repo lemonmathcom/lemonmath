@@ -51,6 +51,7 @@
 
 .mock-choices {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: .4rem;
 }
 
@@ -69,6 +70,10 @@
   background: var(--lvl-soft);
 }
 
+.mock-choice > span {
+  min-width: 0;
+}
+
 .mock-choice input {
   width: 1.1rem;
   height: 1.1rem;
@@ -85,7 +90,6 @@
 
 .mock-pair > span {
   flex: 1 1 12em;
-  min-width: 0;
 }
 
 .mock-entries, .mock-actions {
