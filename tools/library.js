@@ -12,14 +12,14 @@ const pastPapers = [...webPapers, ...originalDocuments.filter((row) => row.loai 
 const pastPapersText = {
   en: {
     lead: 'Find Vietnamese maths papers for grades 6–12, grade 10 entrance exams and high school graduation. Preview or download PDFs directly from Lemonmath.',
-    search: 'Search by school, province or year', pdfSource: 'PDF source',
+    search: 'Search by school, province or year',
     admissionGrade: 'Grade 10 entrance',
     count: (n) => `${n} exam ${n === 1 ? 'paper' : 'papers'}`,
     shown: (shown, total) => `${shown} of ${total} exam papers`
   },
   vi: {
     lead: 'Tìm đề Toán lớp 6–12, đề vào lớp 10 và đề tốt nghiệp THPT. Xem nhanh hoặc tải PDF trực tiếp trên Lemonmath.',
-    search: 'Tìm theo trường, tỉnh hoặc năm', pdfSource: 'Nguồn bản PDF',
+    search: 'Tìm theo trường, tỉnh hoặc năm',
     admissionGrade: 'Tuyển sinh lớp 10',
     count: (n) => `${n} đề thi`,
     shown: (shown, total) => `${shown} trên ${total} đề thi`
@@ -208,7 +208,6 @@ function webPaperCard(row, lang, index) {
   return `<article class="card library-card" data-library-grade="${row.lop}" data-library-type="de-thi" data-library-period="${esc(row.dot)}" aria-labelledby="${titleId}" data-dropbox-preview="${esc(preview)}">
     <p class="library-meta"><span>${esc(grade)}</span><span>${esc(T.types[row.loai])}</span></p>
     <h2 id="${titleId}" lang="vi"><a href="${esc(url)}" data-preview-hover>${esc(row.tieu_de)}</a></h2>
-    <p class="library-source"><small>${esc(P.pdfSource)} · TOANMATH.com</small></p>
     <div class="library-actions">
       <a class="btn" href="${esc(url)}" download="${esc(row.storage.key.split('/').at(-1))}" data-preview-download aria-describedby="${titleId}">${esc(T.pdf)}</a>
       ${previewButton(lang)}
