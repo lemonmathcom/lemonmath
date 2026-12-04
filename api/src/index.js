@@ -14,6 +14,7 @@
  *   GET  /v1/me            DELETE /v1/me (removes the account and everything in it)
  *   GET  /v1/classes       POST /v1/classes        GET|PATCH|DELETE /v1/classes/:id
  *   GET  /v1/classes/:id/assignments              POST /v1/assignments
+ *   GET  /v1/classes/:id/report
  *   GET|PATCH|DELETE /v1/assignments/:code        POST /v1/assignments/:code/reset
  *   GET  /v1/hw/:code      POST /v1/hw/:code/start   PUT /v1/hw/:code/save   POST /v1/hw/:code/submit   POST /v1/hw/:code/result
  *   POST /v1/hw/:code/join (a student types their own name, when the class allows it)
@@ -27,6 +28,8 @@
  * A daily cron removes assignments 30 days after they close, with their answers, and expired sessions,
  * and tidies study groups (members away 60 days, groups quiet for 90 days).
  */
+
+import { reportWeeks, summarizeClassReport } from './class-report.js';
 
 const MIN = 60e3, DAY = 864e5;
 const GRACE = 15 * MIN;            // offline students: answers locked before the deadline may arrive this much later
@@ -123,6 +126,7 @@ async function route(req, env, ctx) {
     if (b && !c && m === 'PATCH') return patchClass(req, env, b);
     if (b && !c && m === 'DELETE') return deleteClass(req, env, b);
     if (b && c === 'assignments' && m === 'GET') return listAssignments(req, env, b);
+    if (b && c === 'report' && m === 'GET') return classReport(req, env, b);
   }
   if (a === 'assignments') {
     if (!b && m === 'POST') return createAssignment(req, env);
@@ -343,11 +347,11 @@ function cleanNames(list) {
 const MAX_STUDENTS = 80;
 const normName = (s) => clean(s, 60).normalize('NFC').toLowerCase();
 function insertStudents(env, classId, startNo, names, used) {
-  const stmts = [];
-  for (let i = 0; i < names.length; i += 20) {
-    const chunk = names.slice(i, i + 20), vals = [], args = [];
-    chunk.forEach((n, j) => { vals.push('(?, ?, ?, ?, ?)'); args.push(randId(12), classId, startNo + i + j, n, newPin(used)); });
-    stmts.push(env.DB.prepare('INSERT INTO students (id, class_id, no, name, pin) VALUES ' + vals.join(', ')).bind(...args));
+  const stmts = [], joinedAt = Date.now();
+  for (let i = 0; i < names.length; i += 16) {
+    const chunk = names.slice(i, i + 16), vals = [], args = [];
+    chunk.forEach((n, j) => { vals.push('(?, ?, ?, ?, ?, ?)'); args.push(randId(12), classId, startNo + i + j, n, newPin(used), joinedAt); });
+    stmts.push(env.DB.prepare('INSERT INTO students (id, class_id, no, name, pin, joined_at) VALUES ' + vals.join(', ')).bind(...args));
   }
   return stmts;
 }
@@ -473,6 +477,48 @@ async function listAssignments(req, env, classId) {
   const t = await auth(req, env); await ownClass(env, t, classId);
   const r = await env.DB.prepare('SELECT a.id, a.class_id, a.title, a.lang, a.bank, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.track_away, a.show_key, a.shuffle, a.n, a.created_at, (SELECT count(*) FROM attempts x WHERE x.assignment_id = a.id AND x.started_at IS NOT NULL) AS started, (SELECT count(*) FROM attempts x WHERE x.assignment_id = a.id AND x.submitted_at IS NOT NULL) AS done FROM assignments a WHERE a.class_id = ? ORDER BY a.open_at DESC').bind(classId).all();
   return json({ assignments: r.results.map((a) => Object.assign(pubAssignment(a), { started: a.started, done: a.done })), now: Date.now() });
+}
+
+async function classReport(req, env, classId) {
+  const t = await auth(req, env), c = await ownClass(env, t, classId);
+  const now = Date.now(), weeks = reportWeeks(now);
+  const scope = 'a.class_id = ? AND a.close_at >= ? AND a.close_at < ? AND a.open_at <= ? AND a.purge_at >= ?';
+  const args = [classId, weeks[0].start, weeks[weeks.length - 1].end, now, now];
+  const due = 'MIN(a.close_at, CASE WHEN a.duration_min > 0 THEN x.started_at + a.duration_min * ? ELSE a.close_at END) + ? < ?';
+  const [roster, assignments, attempts] = await env.DB.batch([
+    env.DB.prepare('SELECT id, no, name, joined_at FROM students WHERE class_id = ? AND active = 1 ORDER BY no').bind(classId),
+    env.DB.prepare('SELECT a.id AS code, a.title, a.mode, a.open_at, a.close_at, a.created_at FROM assignments a WHERE ' + scope + ' ORDER BY a.close_at, a.id').bind(...args),
+    env.DB.prepare(`SELECT x.assignment_id, x.student_id, x.submitted_at, x.score, x.max,
+      CASE WHEN x.submitted_at IS NULL AND ${due} THEN 1 ELSE 0 END AS due,
+      CASE WHEN x.submitted_at IS NULL AND a.mode = 'test' AND ${due} THEN x.answers END AS pending_answers
+      FROM assignments a JOIN attempts x ON x.assignment_id = a.id JOIN students s ON s.id = x.student_id
+      WHERE ${scope} AND s.class_id = a.class_id AND s.active = 1 AND x.started_at IS NOT NULL`)
+      .bind(MIN, GRACE, now, MIN, GRACE, now, ...args)
+  ]);
+  // Include auto-submissions after the same grace period as the results board, without writing from the report.
+  const pendingTests = new Map();
+  for (const attempt of attempts.results) {
+    if (!attempt.due) continue;
+    if (attempt.pending_answers == null) {
+      attempt.submitted_at = now;
+      continue;
+    }
+    if (!pendingTests.has(attempt.assignment_id)) pendingTests.set(attempt.assignment_id, []);
+    pendingTests.get(attempt.assignment_id).push(attempt);
+  }
+  const codes = [...pendingTests.keys()];
+  for (let i = 0; i < codes.length; i += 50) {
+    const chunk = codes.slice(i, i + 50);
+    const items = await env.DB.prepare('SELECT id, items FROM assignments WHERE class_id = ? AND id IN (' + chunk.map(() => '?').join(',') + ')')
+      .bind(classId, ...chunk).all();
+    for (const row of items.results) {
+      const questions = JSON.parse(row.items);
+      for (const attempt of pendingTests.get(row.id)) {
+        Object.assign(attempt, { submitted_at: now }, mark(questions, JSON.parse(attempt.pending_answers)));
+      }
+    }
+  }
+  return json({ class: { id: c.id, name: c.name, grade: c.grade }, now, ...summarizeClassReport(weeks, roster.results, assignments.results, attempts.results, now, GRACE) });
 }
 
 async function getAssignment(req, env, code) {
@@ -624,7 +670,7 @@ async function hwJoin(req, env, code) {
   if (act.some((s) => normName(s.name) === normName(name))) fail(409, 'name_taken');
   if (act.length >= MAX_STUDENTS) fail(400, 'class_full');
   const id = randId(12), pin = newPin(new Set(all.map((s) => s.pin))), no = all.reduce((x, s) => Math.max(x, s.no), 0) + 1;
-  await env.DB.prepare('INSERT INTO students (id, class_id, no, name, pin, self) VALUES (?, ?, ?, ?, ?, 1)').bind(id, a.class_id, no, name, pin).run();
+  await env.DB.prepare('INSERT INTO students (id, class_id, no, name, pin, self, joined_at) VALUES (?, ?, ?, ?, ?, 1, ?)').bind(id, a.class_id, no, name, pin, now).run();
   return json({ sid: id, pin, no, name, now });
 }
 

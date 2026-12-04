@@ -265,8 +265,8 @@
     if (lead) lead.hidden = !!(me && me.token);       // the introduction is for visitors; teachers who are in see their classes straight away
     if (!me || !me.token) { if (h[0] === 'khoi-phuc' || h[0] === 'recover') authView('forgot'); else authView(h[0] === 'dang-ki' || h[0] === 'signup' ? 'signup' : 'login'); return; }
     if (h[0] === 'lop' && h[1] && h[2] === 'giao') newHwView(h[1]);
-    else if (h[0] === 'lop' && h[1]) classView(h[1], h[2] === 'hoc-sinh' ? 'stu' : 'hw');
-    else if (h[0] === 'bai' && h[1]) hwView(h[1]);
+    else if (h[0] === 'lop' && h[1]) classView(h[1], h[2] === 'bao-cao' ? 'report' : h[2] === 'hoc-sinh' ? 'stu' : 'hw', Number(h[3]));
+    else if (h[0] === 'bai' && h[1]) hwView(h[1], h[2] === 'bao-cao' && /^\d{13}$/.test(h[3]) ? h[3] : '');
     else if (h[0] === 'tai-khoan') accountView();
     else homeView();
     window.scrollTo(0, 0);
@@ -480,16 +480,23 @@
     });
   }
 
-  /* ------------------------------------------------------------ 3. one class: assignments, students */
-  function classView(id, tab) {
+  /* ------------------------------------------------------------ 3. one class: assignments, reports, students */
+  function classView(id, tab, weekStart) {
+    var route = location.hash;
     app.innerHTML = top('<a href="#/">' + T.back + '</a> · ') + '<p>' + T.loading + '</p>';
     api('GET', '/v1/classes/' + id).then(function (r) {
-      if (location.hash.indexOf('#/lop/' + id) !== 0) return;      // the teacher has already moved on
+      if (location.hash !== route || !me) return;
       var c = r.class, students = r.students;
+      function link(key, path, label) {
+        return '<a class="cr-tab' + (tab === key ? ' on" aria-current="page' : '') + '" href="#/lop/' + esc(id) + path + '">' + label + '</a>';
+      }
       app.innerHTML = top('<a href="#/">' + T.back + '</a> · ') + '<h2 class="cr-h">' + esc(c.name) + ' <small>' + (c.grade ? T.gName(c.grade) + ' · ' : '') + students.length + ' ' + T.stu + '</small></h2>' +
-        '<div class="cr-tabs"><a class="cr-tab' + (tab === 'hw' ? ' on' : '') + '" href="#/lop/' + id + '">' + T.tabHw + '</a><a class="cr-tab' + (tab === 'stu' ? ' on' : '') + '" href="#/lop/' + id + '/hoc-sinh">' + T.tabStu + '</a></div><div id="cr-body"></div>';
-      if (tab === 'stu') studentsTab(c, students); else hwTab(c, students);
-    }).catch(function (e) { app.innerHTML = top('<a href="#/">' + T.back + '</a> · ') + '<p class="tool-msg">' + errText(e) + '</p>'; });
+        '<nav class="cr-tabs" aria-label="' + esc(vi ? 'Điều hướng lớp' : 'Class navigation') + '">' +
+        link('hw', '', T.tabHw) + link('report', '/bao-cao', R.tab) + link('stu', '/hoc-sinh', T.tabStu) + '</nav><div id="cr-body"></div>';
+      if (tab === 'stu') studentsTab(c, students);
+      else if (tab === 'report') reportTab(c, weekStart);
+      else hwTab(c, students);
+    }).catch(function (e) { if (location.hash === route && me) app.innerHTML = top('<a href="#/">' + T.back + '</a> · ') + '<p class="tool-msg">' + errText(e) + '</p>'; });
   }
   function hwTab(c, students) {
     var body = $('#cr-body');
@@ -502,6 +509,153 @@
         return '<a class="cr-card cr-' + s + '" href="#/bai/' + a.code + '"><span class="cr-meta"><span class="cr-kb k-' + esc(a.mode) + '">' + esc(T.modes[a.mode] || '') + '</span> <span class="cr-badge cr-' + s + '">' + T.st[s] + '</span></span><b>' + esc(a.title) + '</b><span>' + when + '</span><span>' + T.code + ' ' + a.code + ' · ' + T.doneOf(a.done, students.length) + '</span></a>';
       }).join('') + '</div>' : '<p>' + T.noHw + '</p>';
     }).catch(function (e) { var box = $('#cr-hws'); if (box) box.innerHTML = '<p class="tool-msg">' + errText(e) + '</p>'; });
+  }
+
+  var R = vi ? {
+    tab: 'Báo cáo', back: '← Về báo cáo', title: 'Báo cáo học tập', trend: 'Điểm kiểm tra qua 4 tuần', timezone: 'Thứ Hai – Chủ nhật · Giờ Việt Nam',
+    current: 'Tuần này', score: 'Điểm TB kiểm tra', homework: 'Đã nộp bài tập', risk: 'Cần hỗ trợ', highlight: 'Nổi bật',
+    graded: 'bài làm có điểm', overdue: 'bài tập quá hạn', missing: 'Quá hạn chưa nộp', due: 'Hạn nộp', noWork: 'Tuần này chưa có bài tập hoặc bài kiểm tra trong báo cáo.',
+    noRoster: 'Lớp chưa có học sinh trong danh sách.', noRows: 'Không có học sinh phù hợp với bộ lọc.', all: 'Tất cả học sinh', filter: 'Lọc học sinh',
+    search: 'Tìm theo tên', perWork: 'Kết quả từng bài', work: 'Bài tập và bài kiểm tra', submitted: 'Đã nộp', pending: 'Chưa nộp', range: 'Thấp nhất – cao nhất',
+    student: 'Theo dõi học sinh', signals: 'Tín hiệu', details: 'Xem từng bài', noDetails: 'Chưa có bài kiểm tra hoặc bài tập quá hạn trong tuần này.',
+    low: 'Điểm kiểm tra dưới ngưỡng', high: 'Điểm kiểm tra cao', up: 'tiến bộ so với tuần trước', refresh: 'Cập nhật báo cáo', retry: 'Thử lại',
+    method: 'Cách tính báo cáo', methodDates: 'Bài được xếp vào tuần theo hạn nộp. Điểm kiểm tra quy về thang 10 và lấy trung bình theo bài làm có điểm, kể cả các bài hệ thống tự nộp. Bài tập được tính là hoàn thành khi đã nộp. Hệ thống chờ 15 phút sau hạn trước khi báo quá hạn.',
+    methodRoster: 'Báo cáo theo danh sách lớp hiện tại. Học sinh vào sau khi bài mở chỉ được tính cho bài đó nếu đã vào làm. Bài luyện tự nguyện chỉ hiện số lượt nộp ở bảng từng bài. Dữ liệu được lưu 30 ngày sau khi bài đóng.',
+    legacy: 'Các em có tên từ trước khi hệ thống lưu ngày vào lớp được tính theo danh sách hiện tại.',
+    methodRules: function (r) { return 'Cần hỗ trợ khi có từ ' + r.missingHomework + ' bài tập quá hạn, hoặc điểm trung bình dưới ' + fmt(r.lowScore) + ' qua ít nhất ' + r.minTests + ' bài kiểm tra. Ghi nhận nổi bật khi trung bình đạt từ ' + fmt(r.highScore) + ' qua ít nhất ' + r.minTests + ' bài kiểm tra, hoặc tăng từ ' + fmt(r.improvement) + ' điểm so với tuần trước (mỗi tuần có ít nhất ' + r.minTests + ' bài kiểm tra có điểm trong báo cáo).'; }
+  } : {
+    tab: 'Report', back: '← Back to report', title: 'Class report', trend: 'Test scores over 4 weeks', timezone: 'Monday to Sunday · Vietnam time',
+    current: 'This week', score: 'Average test score', homework: 'Homework submitted', risk: 'Needs support', highlight: 'Highlights',
+    graded: 'graded submissions', overdue: 'overdue homework', missing: 'Overdue', due: 'Due', noWork: 'No homework or tests are included for this week.',
+    noRoster: 'There are no students in this class yet.', noRows: 'No students match this filter.', all: 'All students', filter: 'Filter students',
+    search: 'Search by name', perWork: 'Assignment results', work: 'Homework and tests', submitted: 'Submitted', pending: 'Not submitted', range: 'Lowest – highest',
+    student: 'Student progress', signals: 'Signals', details: 'View assignments', noDetails: 'No tests or overdue homework this week.',
+    low: 'Test average below threshold', high: 'High test average', up: 'improvement over the prior week', refresh: 'Refresh report', retry: 'Try again',
+    method: 'How the report is calculated', methodDates: 'Assignments belong to the week they are due. Graded test submissions, including automatic submissions, are converted to scores out of 10 and averaged. Homework counts as complete when submitted. Overdue counts start 15 minutes after the deadline.',
+    methodRoster: 'The report uses the current roster. Students joining after an assignment opens count for that assignment if they started it. Optional practice shows only its submission count in the assignment table. Data is retained for 30 days after closing.',
+    legacy: 'Students whose join dates predate this feature are included based on the current roster.',
+    methodRules: function (r) { return 'Support flags appear for ' + r.missingHomework + ' or more overdue homework tasks, or an average below ' + fmt(r.lowScore) + ' across at least ' + r.minTests + ' graded tests. Highlights appear for an average of at least ' + fmt(r.highScore) + ' across ' + r.minTests + ' or more tests, or a gain of at least ' + fmt(r.improvement) + ' point over the prior week (at least ' + r.minTests + ' grades in each available week).'; }
+  };
+
+  var reportDate = new Intl.DateTimeFormat(vi ? 'vi-VN' : 'en-GB', { day: 'numeric', month: 'numeric', timeZone: 'Asia/Ho_Chi_Minh' });
+  var reportTime = new Intl.DateTimeFormat(vi ? 'vi-VN' : 'en-GB', { day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Ho_Chi_Minh' });
+  function reportRange(week) {
+    return reportDate.format(week.start) + ' – ' + reportDate.format(week.end - 1);
+  }
+  function reportScore(score) { return score === null ? '—' : fmt(score) + '/10'; }
+  function reportSearchKey(value) {
+    return value.trim().toLocaleLowerCase(LANG).normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd');
+  }
+  function reportTab(c, weekStart) {
+    var body = $('#cr-body'), reportPath = '#/lop/' + c.id + '/bao-cao';
+    function load() {
+      body.innerHTML = '<p role="status">' + T.loading + '</p>';
+      api('GET', '/v1/classes/' + encodeURIComponent(c.id) + '/report').then(function (report) {
+        if (body.isConnected) show(report);
+      }).catch(function (e) {
+        if (!body.isConnected) return;
+        body.innerHTML = '<p class="tool-msg" role="alert">' + esc(errText(e)) + '</p><button type="button" class="btn btn-outline">' + R.retry + '</button>';
+        $('button', body).addEventListener('click', load);
+      });
+    }
+    function show(report) {
+      var weeks = report.weeks, week = weeks.find(function (w) { return w.start === weekStart; }) || weeks[weeks.length - 1];
+      body.innerHTML = '<section class="cr-report" aria-labelledby="cr-report-title"><div class="cr-report-head"><div><h3 id="cr-report-title">' + R.title + '</h3><p class="tool-mini">' + R.timezone + '</p></div>' +
+        '<button type="button" class="btn btn-outline" id="cr-report-refresh">' + R.refresh + '</button></div>' +
+        '<div class="cr-report-trend"><h4>' + R.trend + '</h4><div class="cr-report-weeks">' +
+        weeks.map(function (w, i) {
+          return '<button type="button" class="cr-report-week" data-start="' + w.start + '" aria-pressed="false"><span class="cr-report-date">' +
+            (i === weeks.length - 1 ? R.current : esc(reportRange(w))) + '</span><strong>' + reportScore(w.average) + '</strong>' +
+            '<span class="cr-report-track" aria-hidden="true"><span style="width:' + (w.average === null ? 0 : Math.max(0, Math.min(100, w.average * 10))) + '%"></span></span></button>';
+        }).join('') + '</div></div><div id="cr-report-selection" aria-live="polite"></div><div id="cr-report-data"></div>' +
+        '<details class="cr-report-method"><summary>' + R.method + '</summary><p>' + R.methodDates + '</p><p>' + R.methodRoster +
+        (report.legacy_roster ? ' ' + R.legacy : '') + '</p><p>' + R.methodRules(report.rules) + '</p></details></section>';
+      $('#cr-report-refresh', body).addEventListener('click', load);
+      $$('.cr-report-week', body).forEach(function (button) {
+        button.addEventListener('click', function () {
+          weekStart = Number(button.dataset.start);
+          week = weeks.find(function (w) { return w.start === weekStart; });
+          history.replaceState(history.state, '', reportPath + '/' + weekStart);
+          drawWeek();
+        });
+      });
+      function drawWeek() {
+        $$('.cr-report-week', body).forEach(function (button) { button.setAttribute('aria-pressed', String(Number(button.dataset.start) === week.start)); });
+        $('#cr-report-selection', body).textContent = reportRange(week);
+        reportWeek($('#cr-report-data', body), week, report.roster);
+      }
+      drawWeek();
+    }
+    load();
+  }
+  function reportWeek(root, week, roster) {
+    var work = new Map(week.work.map(function (a) { return [a.code, a]; }));
+    var risk = function (s) { return s.low || s.missing; };
+    var highlight = function (s) { return s.high || s.improved; };
+    var link = function (a) { return '<a href="#/bai/' + esc(a.code) + '/bao-cao/' + week.start + '">' + esc(a.title) + '</a>'; };
+    function metric(label, value, note, filter) {
+      return filter
+        ? '<button type="button" class="cr-report-metric ' + filter + '" data-filter="' + filter + '"><span>' + label + '</span><strong>' + value + '</strong></button>'
+        : '<div class="cr-report-metric"><span>' + label + '</span><strong>' + value + '</strong><small>' + note + '</small></div>';
+    }
+    function cell(label, value) { return '<td data-label="' + esc(label) + '">' + value + '</td>'; }
+    function table(headers, rows, name) {
+      return '<div class="cr-report-table"><table class="cr-table" aria-label="' + esc(name) + '"><thead><tr>' +
+        headers.map(function (label) { return '<th scope="col">' + label + '</th>'; }).join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div>';
+    }
+    var hw = week.homework, percent = hw.assigned ? Math.round(hw.submitted * 100 / hw.assigned) + '%' : '—';
+    root.innerHTML = '<div class="cr-report-metrics">' +
+      metric(R.score, reportScore(week.average), week.test_count + ' ' + R.graded) +
+      metric(R.homework, percent, hw.submitted + '/' + hw.assigned + ' · ' + hw.overdue + ' ' + R.overdue) +
+      metric(R.risk, week.students.filter(risk).length, '', 'risk') +
+      metric(R.highlight, week.students.filter(highlight).length, '', 'highlight') + '</div>' +
+      '<section aria-labelledby="cr-report-work"><h4 id="cr-report-work">' + R.perWork + '</h4>' +
+      (week.work.length ? table([R.work, R.due, R.submitted, R.score, R.range], week.work.map(function (a) {
+        return '<tr><th scope="row">' + link(a) + '<small>' + esc(T.modes[a.mode] || '') + '</small></th>' +
+          cell(R.due, esc(reportTime.format(a.close_at))) + cell(R.submitted, a.mode === 'free' ? a.submitted : a.submitted + '/' + a.assigned) +
+          cell(R.score, reportScore(a.average)) + cell(R.range, a.graded ? fmt(a.low) + ' – ' + fmt(a.high) : '—') + '</tr>';
+      }).join(''), R.perWork) : '<p class="cr-empty">' + R.noWork + '</p>') + '</section>' +
+      '<section aria-labelledby="cr-report-students"><h4 id="cr-report-students">' + R.student + '</h4>' +
+      (roster.length ? '<div class="cr-report-filters"><label>' + R.filter + ' <select id="cr-report-filter"><option value="all">' + R.all +
+        '</option><option value="risk">' + R.risk + '</option><option value="highlight">' + R.highlight + '</option></select></label>' +
+        '<label>' + R.search + ' <input id="cr-report-search" type="search"></label></div><div id="cr-report-rows"></div>' : '<p class="cr-empty">' + R.noRoster + '</p>') + '</section>';
+    var filter = $('#cr-report-filter', root), search = $('#cr-report-search', root);
+    function drawRows() {
+      var query = reportSearchKey(search.value);
+      var rows = week.students.map(function (s, i) { return { student: s, name: roster[i].name }; }).filter(function (row) {
+        return reportSearchKey(row.name).includes(query) && (filter.value === 'all' || (filter.value === 'risk' ? risk(row.student) : highlight(row.student)));
+      });
+      $('#cr-report-rows', root).innerHTML = rows.length ? table([T.sname, R.score, R.homework, R.signals], rows.map(function (row) {
+        var s = row.student, reasons = [];
+        if (s.low) reasons.push('<span class="cr-report-signal risk">' + R.low + '</span>');
+        if (s.missing) reasons.push('<span class="cr-report-signal risk">' + s.homework.overdue + ' ' + R.overdue + '</span>');
+        if (s.high) reasons.push('<span class="cr-report-signal highlight">' + R.high + '</span>');
+        if (s.improved) reasons.push('<span class="cr-report-signal highlight">+' + fmt(s.change) + ' · ' + R.up + '</span>');
+        var detail = s.results.map(function (result) {
+          var status = result.score != null ? reportScore(result.score) : result.status === 'overdue' ? R.missing : result.status === 'submitted' ? R.submitted : R.pending;
+          return '<li>' + link(work.get(result.code)) + ' · ' + status + '</li>';
+        });
+        return '<tr><th scope="row"><details class="cr-report-student"><summary>' + esc(row.name) + '</summary>' +
+          (detail.length ? '<ul aria-label="' + esc(R.details) + '">' + detail.join('') + '</ul>' : '<p>' + R.noDetails + '</p>') + '</details></th>' +
+          cell(R.score, reportScore(s.average) + '<small>' + s.test_count + ' ' + R.graded + '</small>') +
+          cell(R.homework, s.homework.submitted + '/' + s.homework.assigned + (s.homework.overdue ? '<small>' + s.homework.overdue + ' ' + R.overdue + '</small>' : '')) +
+          cell(R.signals, reasons.join('') || '—') + '</tr>';
+      }).join(''), R.student) : '<p class="cr-empty" role="status">' + R.noRows + '</p>';
+    }
+    $$('[data-filter]', root).forEach(function (button) {
+      button.disabled = !filter;
+      button.addEventListener('click', function () {
+        filter.value = button.dataset.filter;
+        search.value = '';
+        drawRows();
+        filter.focus();
+      });
+    });
+    if (filter) {
+      filter.addEventListener('change', drawRows);
+      search.addEventListener('input', drawRows);
+      drawRows();
+    }
   }
   function studentsTab(c, students) {
     var body = $('#cr-body');
@@ -775,7 +929,7 @@
     if (ex.length) key = key.concat(['<h3 class="lp-h" data-kwn>' + T.exH + '</h3>'], ex);
     return [{ blocks: test, code: a.code, duration: a.mode === 'test' && a.duration_min ? a.duration_min + (vi ? ' phút' : ' minutes') : '' }, { blocks: key, key: true, label: T.keyLbl }];
   }
-  function hwView(code) {
+  function hwView(code, returnWeek) {
     var share = /\/gui$/.test(location.hash), paperOn = share, paperEl = null;   // straight after setting it, the teacher sees the test as a PDF
     app.innerHTML = top() + '<p>' + T.loading + '</p>';
     var load = function () {
@@ -816,7 +970,7 @@
       var remindHtml = !test && s === 'open' && notDone.length && r.attempts.length ? '<section class="tool cr-remind"><h3>' + T.remindH + ' (' + notDone.length + ')</h3><p class="tool-mini">' + T.remindLead + '</p><p>' + notDone.map(function (w) { return esc(w.st.name); }).join(', ') + '</p>' +
         '<textarea id="cr-rmsg" rows="3">' + esc(T.remindMsg(a, notDone.length, fmtDT(a.close_at, true), HW + '?m=' + a.code)) + '</textarea><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-rcp">' + T.remindCopy + '</button></p></section>' : '';
       var dur = function (x) { return x && x.submitted_at && x.started_at ? Math.max(1, Math.round((x.submitted_at - x.started_at) / 60e3)) + ' ' + T.mins : ''; };
-      app.innerHTML = top('<a href="#/lop/' + esc(a.class_id) + '">' + T.backClass + '</a> · ') +
+      app.innerHTML = top('<a href="#/lop/' + esc(a.class_id) + (returnWeek ? '/bao-cao/' + returnWeek : '') + '">' + (returnWeek ? R.back : T.backClass) + '</a> · ') +
         '<h2 class="cr-h">' + esc(a.title) + '</h2>' +
         '<p class="cr-meta"><span class="cr-kb k-' + esc(a.mode) + '">' + esc(T.modes[a.mode] || '') + '</span> <span class="cr-badge cr-' + s + '">' + T.st[s] + '</span> <span>' + esc(r.class.name) + ' · ' + T.code + ' <b>' + a.code + '</b></span></p>' +
         (test ? '<div class="cr-tl cr-tlb">' + timeline(a.open_at, a.close_at - a.duration_min * 60e3, a.close_at, a.duration_min) + '</div>'
