@@ -32,6 +32,8 @@ After your child submits a worksheet or test, select **View submitted work** to 
 
 After your child submits a worksheet made from missed questions, select **Compare before and after**. Both scores use the same questions. You can see both answers, check which true/false statements changed and filter to questions your child still needs to review.
 
+Open **Progress by topic** to see topic scores across submitted worksheets and tests. The report shows earlier mistakes your child has corrected and questions or true/false statements they keep missing. Open the latest submission or make another worksheet from the questions your child still needs to review in that topic.
+
 If a teacher assigns work through Lemonmath, your child can open **Share class results** in My learning journey. They enter their student code or paste their personal results link, then enter their 4-digit PIN and agree to share. You can see test scores, homework completion and overdue work under **Class results**. Your child can unlink a class at any time.
 
 Detailed class answers follow the teacher’s release time and are available while the class retains the submission.

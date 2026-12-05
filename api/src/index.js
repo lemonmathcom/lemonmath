@@ -908,7 +908,8 @@ function resultOf(a, items, frame, att, now) {
     let k = it.k;
     if (perm && it.y === 'mc') k = 'ABCD'[perm.indexOf('ABCD'.indexOf(it.k))];
     return { ...sitems[d], k, e: it.e || '', mine: disp[d] ?? '', pts: p, max: MAXP[it.y],
-      lt: it.lt || '', v: it.v, grade: it.grade, lesson_id: it.lesson_id };
+      lt: it.lt || '', v: it.v, grade: it.grade, lesson_id: it.lesson_id, topic_id: it.topic_id, topic_title: it.topic_title,
+      ...(it.x ? { x: 1 } : {}) };
   });
   return { got: Math.round(got * 1000) / 1000, max: Math.round(max * 1000) / 1000, stats: st, auto: !!att.auto, late: !!att.late, submitted_at: att.submitted_at, review: open ? review : null, key_at: open ? null : a.close_at };
 }
@@ -1246,6 +1247,55 @@ async function familyAssignments(env, id) {
   return results;
 }
 
+async function summarizeTopicPaper(row) {
+  const answers = JSON.parse(row.answers);
+  const normalize = (value) => value.trim().replace(/\s+/g, ' ');
+  return Promise.all(JSON.parse(row.paper).map(async (item, index) => {
+    const options = (item.o || []).map(normalize);
+    const key = item.y === 'mc' ? options['ABCD'.indexOf(item.k)] : normalize(item.k);
+    const identity = JSON.stringify([item.y, normalize(item.q),
+      item.y === 'mc' && !item.x ? options.slice().sort() : options, key]);
+    const mine = answers[index];
+    const summary = {
+      key: (await sha256(identity)).slice(0, 24), kind: item.y, index, earned: pts(item, mine), max: MAXP[item.y],
+      grade: item.grade, lesson_id: item.lesson_id, lesson: item.lt, topic_id: item.topic_id, topic: item.topic_title,
+      prompt: clean(item.q.replace(/<\/?[a-z][^>]*>/gi, ' '), 200)
+    };
+    if (item.y === 'tf') summary.parts = Array.from(item.k, (key, i) => Number(mine?.[i] === key));
+    return summary;
+  }));
+}
+
+async function familyTopicPage(env, key, before) {
+  if (before != null && (!okT(before.at) || !okId(before.id))) fail(400, 'bad_topic_cursor');
+  const pageSize = 12;
+  const previous = before ? ' AND (a.completed_at < ? OR (a.completed_at = ? AND a.id < ?))' : '';
+  const args = before ? [key, before.at, before.at, before.id, pageSize + 1] : [key, pageSize + 1];
+  const { results } = await env.DB.prepare(`SELECT a.id, a.title, a.completed_at, a.topic_summary
+    FROM family_assignments a JOIN journeys j ON j.id = a.journey_id
+    WHERE j.parent_key = ? AND a.paper IS NOT NULL AND a.completed_at IS NOT NULL AND a.cancelled_at IS NULL` + previous +
+    ' ORDER BY a.completed_at DESC, a.id DESC LIMIT ?').bind(...args).all();
+  const rows = results.slice(0, pageSize);
+  const uncached = rows.filter((row) => row.topic_summary == null);
+  if (uncached.length) {
+    const { results: submissions } = await env.DB.prepare(`SELECT a.id, a.paper, a.answers
+      FROM family_assignments a JOIN journeys j ON j.id = a.journey_id
+      WHERE j.parent_key = ? AND a.id IN (${uncached.map(() => '?').join(', ')})`)
+      .bind(key, ...uncached.map((row) => row.id)).all();
+    const summaries = await Promise.all(submissions.map(async (row) => [row.id, JSON.stringify(await summarizeTopicPaper(row))]));
+    if (summaries.length) await env.DB.batch(summaries.map(([id, data]) =>
+      env.DB.prepare('UPDATE family_assignments SET topic_summary = ? WHERE id = ? AND topic_summary IS NULL').bind(data, id)));
+    const byId = new Map(summaries);
+    for (const row of uncached) row.topic_summary = byId.get(row.id);
+  }
+  const last = rows.at(-1);
+  return json({
+    attempts: rows.filter((row) => row.topic_summary).map(({ id, title, completed_at, topic_summary }) =>
+      ({ id, title, at: completed_at, items: JSON.parse(topic_summary) })),
+    next: results.length > pageSize ? { at: last.completed_at, id: last.id } : null
+  });
+}
+
 async function familyClassLinks(env, id) {
   const { results } = await env.DB.prepare(`SELECT l.class_id, l.student_id, c.name AS class_name
     FROM family_class_links l JOIN classes c ON c.id = l.class_id
@@ -1407,12 +1457,16 @@ async function family(req, env, action) {
     return json({ linked: !!key, code: code ? code.match(/.{4}/g).join('-') : null });
   }
 
-  if (!['view', 'assign', 'edit', 'cancel', 'paper-preview', 'paper-review', 'class-review'].includes(action)) fail(404, 'not_found');
+  if (!['view', 'assign', 'edit', 'cancel', 'paper-preview', 'paper-review', 'class-review', 'topics'].includes(action)) fail(404, 'not_found');
   const code = codeOf(b.code);
   if (!/^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{20}$/.test(code)) fail(400, 'bad_parent_code');
   const key = await hmac(env, 'family:' + code);
   const row = await env.DB.prepare('SELECT id, data, updated_at FROM journeys WHERE parent_key = ?').bind(key).first();
   if (!row) fail(404, 'no_family');
+  if (action === 'topics') {
+    await finishFamilyTests(env, row.id, now);
+    return familyTopicPage(env, key, b.before);
+  }
   if (action === 'paper-review') {
     await finishFamilyTests(env, row.id, now);
     return parentPaperReview(env, key, b.id, now);
@@ -1451,9 +1505,11 @@ async function family(req, env, action) {
     } else if (b.kind === 'worksheet' || b.kind === 'family-test') {
       if (!Array.isArray(b.items) || b.items.length > 20) fail(400, 'bad_items');
       const items = cleanItems(b.items).map((item, i) => {
-        const { grade, lesson_id } = b.items[i];
+        const { grade, lesson_id, topic_id, topic_title } = b.items[i];
         if (typeof grade === 'string' && /^g(?:[1-9]|1[0-2])$/.test(grade)) item.grade = grade;
         if (okId(lesson_id)) item.lesson_id = lesson_id;
+        if (okId(topic_id)) item.topic_id = topic_id;
+        if (typeof topic_title === 'string') item.topic_title = clean(topic_title, 180);
         return item;
       });
       const duration = b.kind === 'family-test' ? num(b.duration_min, 5, 120, 30) : 0;

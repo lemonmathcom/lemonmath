@@ -938,7 +938,7 @@ function aboutPage(lang, page, dirFn) {
   const dashboard = family ? '<section id="pa-app" class="pa-panel" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-journey="' + relDir(d, journeyDir(lang)) + '" aria-label="' + (lang === 'vi' ? 'Bảng theo dõi của gia đình' : 'Family learning dashboard') + '"><noscript><p>' + esc(T.noJs) + '</p></noscript></section>' : '';
   const body = '<article class="lesson about"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + dashboard + pageActions(lang, d) + '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'about').replace('<p>[[contact]]</p>', () => contactBlock(lang)) + '\n</div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family,
-    styles: family ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/parents.js'] : [],
+    styles: family ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/parents.js'] : [],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
 }
 
@@ -989,7 +989,7 @@ function writeBank(lang, questionBank) {
         }
         if (n.mc + n.tf + n.sa) { baseOf.set(ls.id, li); rows.push({ i: li, id: ls.id, t: C.meta.title, n: [n.mc, n.tf, n.sa] }); li++; }
       });
-      if (rows.length) out.chapters.push({ t: ch[lang], lessons: rows });
+      if (rows.length) out.chapters.push({ id: ch.id, t: ch[lang], lessons: rows });
     });
     const key = g.exam ? g.id : 'g' + g.n;
     const extended = extra && !g.exam ? bankExtra(g, key, out.name, baseOf, extra, used, lang, dir) : null;
@@ -1036,7 +1036,7 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
       ui++;
     });
     if (!lessons.length) return;
-    const row = { t: ch[lang], lessons };
+    const row = { id: ch.id, t: ch[lang], lessons };
     if (items.length) { row.f = 1; files.push([idx.chapters.length, items]); total += items.length; }
     idx.chapters.push(row);
   });

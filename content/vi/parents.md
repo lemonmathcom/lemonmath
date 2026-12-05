@@ -32,6 +32,8 @@ Sau khi con nộp phiếu hoặc đề, bấm **Xem bài đã nộp** để đ�
 
 Khi con nộp phiếu được tạo từ các câu chưa đạt, chọn **So sánh trước và sau**. Hai điểm được tính trên cùng các câu của phiếu ôn. Bố mẹ xem câu trả lời ở hai lần, từng ý đúng/sai đã sửa và có thể lọc những câu con vẫn cần luyện.
 
+Mở **Tiến bộ theo chủ đề** để xem điểm của từng chủ đề qua các phiếu và đề con đã nộp. Bảng ghi nhận câu con đã sửa và chỉ ra câu hoặc ý đúng/sai còn sai lặp lại. Bố mẹ có thể mở bài làm gần nhất hoặc soạn một phiếu ôn tiếp từ những câu con vẫn chưa đạt trong chủ đề đó.
+
 Nếu thầy cô giao bài qua Lemonmath, con có thể mở **Chia sẻ kết quả lớp học** trong Hành trình học. Con nhập mã học sinh hoặc dán đường dẫn kết quả cá nhân, rồi dùng PIN 4 số và xác nhận đồng ý chia sẻ. Bố mẹ xem điểm kiểm tra, tỉ lệ nộp bài và bài quá hạn ở mục **Kết quả từ lớp học**. Con có thể gỡ liên kết bất cứ lúc nào.
 
 Chi tiết bài của lớp hiện theo lịch mở đáp án của thầy cô và trong thời gian lớp còn lưu bài làm.

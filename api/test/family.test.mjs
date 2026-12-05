@@ -3,6 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import test from 'node:test';
 import worker from '../src/index.js';
+import topics from '../../assets/family-topics.js';
 
 test('family assignment and reporting flow uses separate, revocable parent codes', async (t) => {
   const db = new DatabaseSync(':memory:');
@@ -212,6 +213,54 @@ test('siblings receive separate worksheets and timed tests which are marked on t
   assert.notEqual(compared.comparison.before, old.got / old.max * 10);
   const completed = (await post('family/view', { code: first.parent })).work.find((item) => item.id === redoId);
   assert.equal(completed.follow_up, true);
+
+  const history = await post('family/topics', { code: first.parent });
+  assert.equal(history.next, null);
+  assert.equal(history.attempts.length, 3);
+  const beforeRound = history.attempts.find((item) => item.id === original.id);
+  const afterRound = history.attempts.find((item) => item.id === redoId);
+  assert.equal(beforeRound.items[2].key, afterRound.items[2].key);
+  assert.deepEqual(beforeRound.items[2].parts, [1, 1, 1, 0]);
+  assert.deepEqual(afterRound.items[2].parts, [1, 0, 1, 0]);
+  assert.equal(history.attempts.find((item) => item.id === worksheet.id).items[0].lesson_id, 'week');
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM family_assignments WHERE topic_summary IS NOT NULL').get().n, 3);
+  const siblingHistory = await post('family/topics', { code: second.parent });
+  assert.deepEqual(siblingHistory.attempts.map((item) => item.id), [exam.id]);
+  await post('family/topics', { code: first.student }, 400);
+  await post('family/topics', { code: first.parent, before: { at: 0, id: redoId } }, 400);
+  for (let i = 0; i < 10; i++) {
+    await post('family/assign', { code: first.parent, kind: 'worksheet', title: 'Thêm phiếu ' + i, due, items });
+  }
+  const extra = (await post('family/inbox', { code: first.student })).work.filter((item) => item.title.startsWith('Thêm phiếu '));
+  for (const item of extra) await post('family/paper-submit', { code: first.student, id: item.id, answers: {0: 'C'} });
+  const page = await post('family/topics', { code: first.parent });
+  const tail = await post('family/topics', { code: first.parent, before: page.next });
+  assert.equal(page.attempts.length, 12);
+  assert.equal(tail.attempts.length, 1);
+  assert.equal(new Set(page.attempts.concat(tail.attempts).map((item) => item.id)).size, 13);
+  assert.equal(tail.next, null);
+
   db.prepare('DELETE FROM family_assignments WHERE id = ?').run(original.id);
   assert.deepEqual((await post('family/paper-review', { code: first.parent, id: redoId })).comparison, compared.comparison);
+});
+
+test('topic progress uses each topic’s own marks, resolves fixed questions and targets continuing mistakes', () => {
+  const topic = (item) => ({ key: item.topic_id, title: item.topic_id, grade: 'g6' });
+  const q = (key, topic_id, index, earned, parts) => ({ key, topic_id, index, earned, max: 1, parts });
+  const rounds = [
+    { id: 'three', title: 'Third', at: 3000, items: [q('a', 'numbers', 0, 1), q('b', 'numbers', 1, 1), q('c', 'numbers', 2, 1), q('d', 'geometry', 3, 0.5, [1, 1, 1, 0])] },
+    { id: 'two', title: 'Second', at: 2000, items: [q('a', 'numbers', 0, 1), q('b', 'numbers', 1, 1), q('c', 'numbers', 2, 1), q('d', 'geometry', 3, 0.25, [0, 1, 1, 0])] },
+    { id: 'one', title: 'First', at: 1000, items: [q('a', 'numbers', 0, 0), q('b', 'numbers', 1, 1), q('c', 'numbers', 2, 1), q('d', 'geometry', 3, 0.1, [0, 1, 0, 0])] }
+  ];
+  const [geometry, numbers] = topics.summarize(rounds, topic);
+  assert.equal(geometry.status, 'focus');
+  assert.deepEqual(geometry.rounds.map((row) => row.score), [1, 2.5, 5]);
+  assert.equal(geometry.repeat[0].streak, 3);
+  assert.deepEqual(geometry.repeat[0].partStreaks, [0, 0, 0, 3]);
+  assert.deepEqual(topics.reviewGroups(geometry), [{ id: 'three', title: 'Third', at: 3000, indexes: [3] }]);
+  assert.equal(numbers.status, 'steady');
+  assert.equal(numbers.fixed, 1);
+  assert.deepEqual(numbers.rounds.map((row) => row.score), [2 / 3 * 10, 10, 10]);
+  assert.deepEqual(topics.reviewGroups(numbers), []);
+  assert.equal(topics.summarize(rounds.slice(0, 1), topic).find((row) => row.key === 'numbers').status, 'early');
 });

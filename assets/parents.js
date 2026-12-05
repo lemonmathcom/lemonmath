@@ -44,6 +44,18 @@
     compareBasis: (n) => `Hai điểm đều tính trên ${n} câu có trong phiếu ôn, quy về thang 10.`,
     fixedCount: 'Câu đã sửa được', gainCount: 'Câu tiến bộ một phần', remainingCount: 'Câu còn cần ôn', remainingOnly: 'Chỉ hiện câu còn cần ôn',
     compareLinked: 'Phiếu này sẽ được so sánh với lần nộp trước trên cùng các câu hỏi.',
+    topicProgress: 'Tiến bộ theo chủ đề', topicSelect: 'Chọn chủ đề', topicUnknown: 'Chưa gắn chủ đề', topicLatest: 'Điểm lần gần nhất',
+    topicStatus: { steady: 'Đã vững', building: 'Đang củng cố', focus: 'Cần ôn tiếp', early: 'Cần thêm lần luyện' },
+    topicScope: 'Điểm theo chủ đề tính trên các câu thuộc chủ đề đó trong mỗi phiếu hoặc đề bố mẹ giao.',
+    steadyRule: 'Chủ đề được ghi nhận đã vững khi có ít nhất 3 câu khác nhau, hai lần gần nhất đạt từ 8/10 và các câu từng sai đã được sửa.',
+    topicEmpty: 'Khi con nộp phiếu hoặc đề bố mẹ giao, kết quả theo chủ đề sẽ xuất hiện ở đây.',
+    topicLoadError: 'Chưa tải được tiến bộ theo chủ đề.', topicHistory: 'Các lần nộp', loadTopics: 'Tải lại báo cáo',
+    topicRounds: (n) => `${n} lần nộp đã tải`, topicMore: 'Tải các lần nộp trước', showRounds: 'Xem tất cả lần nộp đã tải',
+    repeatedIssues: 'Câu còn sai lặp lại', repeatedCount: (n) => `Chưa đạt ${n} lượt liên tiếp`,
+    repeatedParts: (parts) => `Ý còn sai hoặc bỏ trống lặp lại ${parts}`,
+    withinTopic: 'Nội dung cần ôn tiếp', fixedInTopic: 'Câu từng sai đã sửa', topicResolved: 'Các câu đã luyện trong phần này đều đã làm đúng ở lần gặp gần nhất.',
+    topicReview: 'Soạn phiếu ôn tiếp', basedOn: 'Từ lần nộp', questionInPaper: (n) => `Câu ${n}`,
+    showIssues: 'Xem tất cả câu cần ôn', hideIssues: 'Thu gọn danh sách',
     paperError: 'Chưa tải được ngân hàng câu hỏi của lớp này.', bad_items: 'Chưa tạo được đề từ các câu đã chọn.', bad_name: 'Hãy đặt tên cho phiếu hoặc đề.',
     too_big: 'Nội dung đề quá dài. Hãy bỏ bớt một số câu và xem lại đề.',
     workHelp: 'Con mở bài trong Hành trình học và nộp một bài kiểm tra mới. Hạn nộp tính đến hết ngày đã chọn, theo giờ Việt Nam.',
@@ -112,6 +124,18 @@
     compareBasis: (n) => `Both scores use the same ${n} questions from the review worksheet, on a 10-point scale.`,
     fixedCount: 'Questions corrected', gainCount: 'Questions partly improved', remainingCount: 'Questions still to review', remainingOnly: 'Show only questions still to review',
     compareLinked: 'This worksheet will be compared with the previous submission on the same questions.',
+    topicProgress: 'Progress by topic', topicSelect: 'Choose a topic', topicUnknown: 'Unlabelled topic', topicLatest: 'Latest score',
+    topicStatus: { steady: 'Secure', building: 'Developing', focus: 'Needs review', early: 'More practice needed' },
+    topicScope: 'Each topic score uses the questions from that topic in each worksheet or test assigned by a parent.',
+    steadyRule: 'A topic is marked secure after at least three different questions, scores of 8/10 or higher in the latest two submissions and correction of earlier mistakes.',
+    topicEmpty: 'Topic results will appear after your child submits a worksheet or test you assigned.',
+    topicLoadError: 'Could not load topic progress.', topicHistory: 'Submissions', loadTopics: 'Reload report',
+    topicRounds: (n) => `${n} submissions loaded`, topicMore: 'Load earlier submissions', showRounds: 'Show all loaded submissions',
+    repeatedIssues: 'Repeated mistakes', repeatedCount: (n) => `Missed ${n} times in a row`,
+    repeatedParts: (parts) => `Statements repeatedly incorrect or unanswered ${parts}`,
+    withinTopic: 'What to review next', fixedInTopic: 'Earlier mistakes corrected', topicResolved: 'Every question practised in this topic was correct the last time it appeared.',
+    topicReview: 'Make a follow-up worksheet', basedOn: 'From submission', questionInPaper: (n) => `Question ${n}`,
+    showIssues: 'Show all remaining questions', hideIssues: 'Show fewer questions',
     paperError: 'Could not load the question bank for this grade.', bad_items: 'Could not create a paper from these questions.', bad_name: 'Enter a title for the worksheet or test.',
     too_big: 'This paper is too long. Remove some questions and preview it again.',
     workHelp: 'Your child opens the lesson in My learning journey and submits a new test. Work is due by the end of the selected day in Vietnam time.',
@@ -165,10 +189,11 @@
   let current = profiles[0], catalog = [], catalogReady = false, catalogRequest;
   let openAdd = !current, edit, week, selectedClass, filter = 'all', visible = 12, busy = false;
   const lessons = new Map();
+  const topicIndex = new Map();
   const banks = new Map();
   const chapterBanks = new Map();
   const paperDrafts = new WeakMap();
-  let activeForm, preview, submission, reviewDraft;
+  let activeForm, preview, submission, reviewDraft, topicState;
   function profileName(p) {
     const ordinal = T.childName + ' ' + (profiles.indexOf(p) + 1);
     if (!p.nick) return ordinal;
@@ -195,7 +220,9 @@
       return response.json();
     }).then((data) => {
       catalog = data.tracks.map((track) => ({ name: track.name, items: track.ch.flatMap((chapter) => chapter.ls.map(([id, title, path, count]) => {
-        const lesson = { id, title, url: new URL(path, catalogUrl).href, count, grade: track.id };
+        const topic = { key: track.id + '/' + chapter.id, title: chapter.t, grade: track.id };
+        topicIndex.set(topic.key, topic);
+        const lesson = { id, title, url: new URL(path, catalogUrl).href, count, grade: track.id, topic };
         lessons.set(id, lesson);
         return lesson;
       })).filter((lesson) => lesson.count > 0) })).filter((track) => track.items.length);
@@ -240,7 +267,7 @@
     if (!paperDrafts.has(form)) paperDrafts.set(form, { grade: '', bank: null, rows: [], selected: new Map(), limit: QUESTION_PAGE });
     return paperDrafts.get(form);
   }
-  function candidates(items, byIndex, label, grade, extra = false) {
+  function candidates(items, byIndex, chapter, grade, extra = false) {
     const context = /câu (hỏi )?(trên|trước|\d)|(bảng|hình|dữ liệu|đề bài) (ở )?(trên|trước)|previous|preceding|shown above|question \d/i;
     const external = /<(?:img|svg|canvas|iframe|video|object)\b/i;
     return items.flatMap((item) => {
@@ -249,14 +276,16 @@
           (item.y !== 'sa' && item.o?.length !== 4) || (extra && context.test(item.q)) ||
           item.o?.some((text) => text.length > 5000) || [item.q, ...(item.o || [])].some((text) => external.test(text))) return [];
       const key = JSON.stringify([item.y, item.q.trim(), item.o]);
-      return [{ item: { ...item, grade, lesson_id: lesson.id, lt: lesson.t }, key, level: rowLevel(item), topic: label }];
+      const topic = lessons.get(lesson.id)?.topic;
+      return [{ item: { ...item, grade, lesson_id: lesson.id, lt: lesson.t,
+        topic_id: chapter.id || topic?.key.split('/')[1], topic_title: chapter.t }, key, level: rowLevel(item), topic: chapter.t }];
     });
   }
   async function questionsFor(grade, bank, index) {
     const chapter = bank.chapters[index];
     if (!chapter) return [];
     const ids = new Map(chapter.lessons.map((lesson) => [bank.extended ? lesson.b : lesson.i, lesson]).filter(([id]) => id >= 0));
-    const rows = candidates(bank.base.items, ids, chapter.t, grade);
+    const rows = candidates(bank.base.items, ids, chapter, grade);
     if (bank.extended && chapter.f) {
       const key = grade + '-' + index;
       if (!chapterBanks.has(key)) {
@@ -264,7 +293,7 @@
         chapterBanks.set(key, request);
       }
       const { items } = await chapterBanks.get(key);
-      rows.push(...candidates(items, new Map(chapter.lessons.map((lesson) => [lesson.i, lesson])), chapter.t, grade, true));
+      rows.push(...candidates(items, new Map(chapter.lessons.map((lesson) => [lesson.i, lesson])), chapter, grade, true));
     }
     const distinct = new Map();
     rows.forEach((row) => { if (!distinct.has(row.key)) distinct.set(row.key, row); });
@@ -384,8 +413,8 @@
   const workTitle = (item) => item.title ? esc(item.title) : lessonLink(item.lesson_id);
   const requestId = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (byte) => byte.toString(16).padStart(2, '0')).join('');
   const rowLevel = (item) => LEVELS.findLast((value) => (Array.isArray(item.v) ? item.v : [item.v]).includes(value)) || 'untitled';
-  const paperItems = (rows) => rows.map(({ item: { y, q, o, k, x, c, v, e, grade, lt, lesson_id } }) =>
-    ({ y, q, o, k, x, c, v, e, grade, lt, lesson_id }));
+  const paperItems = (rows) => rows.map(({ item: { y, q, o, k, x, c, v, e, grade, lt, lesson_id, topic_id, topic_title } }) =>
+    ({ y, q, o, k, x, c, v, e, grade, lt, lesson_id, topic_id, topic_title }));
 
   function assignmentForm(data) {
     if (edit === undefined) return '';
@@ -614,6 +643,120 @@
     app.querySelector('#pa-assignment [name="due"]').focus();
   }
 
+  function resolveTopic(item) {
+    if (item.grade && item.topic_id) {
+      const key = item.grade + '/' + item.topic_id;
+      return topicIndex.get(key) || { key, title: item.topic || item.lesson || T.topicUnknown, grade: item.grade };
+    }
+    const lesson = lessons.get(item.lesson_id);
+    if (lesson?.topic && (!item.grade || item.grade === lesson.grade)) return lesson.topic;
+    if (item.lesson) {
+      const matches = [...lessons.values()].filter((candidate) => candidate.title === item.lesson &&
+        (!item.grade || candidate.grade === item.grade));
+      const topics = new Set(matches.map((candidate) => candidate.topic.key));
+      if (topics.size === 1) return matches[0].topic;
+      return { key: (item.grade || '') + '/lesson/' + item.lesson, title: item.lesson, grade: item.grade };
+    }
+    return { key: (item.grade || '') + '/unlabelled', title: item.topic || T.topicUnknown, grade: item.grade };
+  }
+  function topicName(topic) {
+    return /^g\d+$/.test(topic.grade || '') ? T.paperGrade + ' ' + topic.grade.slice(1) + ' · ' + topic.title : topic.title;
+  }
+  function topicHistory(topic, showAll) {
+    const rounds = showAll ? topic.rounds : topic.rounds.slice(-8);
+    return `<section class="pa-section"><h4>${T.topicHistory}</h4><ol class="pa-topic-history">${rounds.map((round) =>
+      `<li><div><strong>${esc(round.title)}</strong><p class="pa-meta">${time.format(round.at)} · ${T.questionCount(round.count)}</p></div>
+      <div class="pa-topic-points"><meter min="0" max="10" value="${round.score}" aria-label="${T.score}"></meter><strong>${score(round.score)}/10</strong></div>
+      ${button('paper-review', T.viewSubmission, false, round.id)}</li>`).join('')}</ol>
+      ${topic.rounds.length > 8 && !showAll ? button('topic-rounds', T.showRounds) : ''}</section>`;
+  }
+  function topicMistakes(topic, showAll) {
+    const mistakeRows = showAll ? topic.remaining : topic.remaining.slice(0, 5);
+    const groups = window.lmFamilyTopics.reviewGroups(topic);
+    return `<section class="pa-review-advice"><h4>${T.withinTopic}</h4>${mistakeRows.length ?
+      `<ul class="pa-work pa-topic-mistakes">${mistakeRows.map(({ item, attempt, streak, partStreaks }) => {
+        const parts = partStreaks.flatMap((n, i) => n >= 2 ? ['abcd'[i]] : []);
+        return `<li><div><strong>${esc(item.prompt || T.questionInPaper(item.index + 1))}</strong>
+          <p class="pa-meta">${T.questionInPaper(item.index + 1)} · ${esc(attempt.title)}${streak > 1 ? ' · ' + T.repeatedCount(streak) : ''}</p>
+          ${parts.length ? `<p class="pa-meta">${T.repeatedParts(parts.join(', '))}</p>` : ''}</div></li>`;
+      }).join('')}</ul>
+      ${topic.remaining.length > 5 ? button('topic-issues', showAll ? T.hideIssues : T.showIssues) : ''}
+      <ul class="pa-work">${(showAll ? groups : groups.slice(0, 5)).map((group) =>
+        `<li><span>${T.basedOn} <strong>${esc(group.title)}</strong> · ${T.questionCount(group.indexes.length)}</span>
+          ${button('topic-assign', T.topicReview, true, group.id)}</li>`).join('')}</ul>` :
+      `<p>${T.topicResolved}</p>`}</section>`;
+  }
+  function drawTopicPanel() {
+    const host = app.querySelector('#pa-topics-body'), state = topicState;
+    if (!host) return;
+    if (!state || state.owner !== current) { host.textContent = T.load; return; }
+    const { topics, attempts } = state;
+    if (!topics.length) {
+      host.innerHTML = state.error ? `<p role="status">${T.topicLoadError}</p>${button('topic-reload', T.loadTopics)}` :
+        `<p role="status">${state.loading ? T.load : T.topicEmpty}</p>`;
+      return;
+    }
+    const topic = topics.find((candidate) => candidate.key === state.key) || topics[0];
+    state.key = topic.key;
+    const latest = topic.rounds.at(-1);
+    host.innerHTML = `<div class="pa-between"><label class="pa-select">${T.topicSelect}<select name="progressTopic">${topics.map((item) =>
+       option(item.key, topicName(item), item === topic)).join('')}</select></label>
+       <span class="pa-state pa-topic-${topic.status}">${T.topicStatus[topic.status]}</span></div>
+      <dl class="pa-metrics">
+      ${metric(T.topicLatest, score(latest.score), '/10')}${metric(T.fixedInTopic, topic.fixed)}${metric(T.repeatedIssues, topic.repeat.length)}</dl>
+      ${topicHistory(topic, state.showRounds)}${topicMistakes(topic, state.showIssues)}
+      <p class="pa-meta">${T.steadyRule}</p>
+      <div class="pa-actions"><p class="pa-meta" role="status">${T.topicRounds(attempts.length)}${state.error ? ' · ' + T.topicLoadError : ''}</p>
+      ${state.next ? button('topic-more', state.loading ? T.load : T.topicMore) : ''}</div>`;
+    const more = host.querySelector('[data-act="topic-more"]');
+    if (more) more.disabled = state.loading;
+    if (busy) lockControls(true);
+  }
+  async function loadTopics(older = false) {
+    let state = topicState;
+    if (!older) {
+      state = { owner: current, key: state?.key, topics: [], attempts: [], next: null };
+      topicState = state;
+    }
+    if (!state || state.owner !== current || state.loading || (older && !state.next)) return;
+    state.loading = true;
+    drawTopicPanel();
+    const data = await post('topics', { code: state.owner.code, before: older ? state.next : null });
+    if (topicState !== state || current !== state.owner) return;
+    state.loading = false;
+    state.error = data.error;
+    if (!data.error) {
+      const previous = new Set(state.attempts.map((item) => item.id));
+      state.attempts.push(...data.attempts.filter((item) => !previous.has(item.id)));
+      state.next = data.next;
+      state.topics = window.lmFamilyTopics.summarize(state.attempts, resolveTopic);
+    }
+    const focused = app.querySelector('#pa-topics-body')?.contains(document.activeElement);
+    drawTopicPanel();
+    if (focused) app.querySelector('[name="progressTopic"]')?.focus();
+  }
+  function prepareReview(result, id, classId, indexes, title = result.title) {
+    const rows = indexes.slice(0, MAX_PAPER).map((index) => result.review[index]).map((item) => ({
+      item: { ...item, grade: item.grade || result.grade }, level: rowLevel(item)
+    }));
+    const source = { id, class_id: classId, indexes: indexes.slice(0, MAX_PAPER), submitted_at: result.submitted_at };
+    if (rows.length) startReview({ rows, source, title: T.reviewTitle(title).slice(0, 90), note: T.reviewNote });
+  }
+  async function assignTopicReview(control) {
+    const state = topicState, topic = state?.topics.find((item) => item.key === state.key);
+    const group = topic && window.lmFamilyTopics.reviewGroups(topic).find((item) => item.id === control.dataset.id);
+    if (!group || state.owner !== current) return;
+    control.disabled = true;
+    const result = await post('paper-review', { code: state.owner.code, id: group.id });
+    if (topicState !== state || state.owner !== current || state.key !== topic.key) return;
+    if (!result.review || result.submitted_at !== group.at || group.indexes.some((i) => !result.review[i])) {
+      app.querySelector('.pa-status').textContent = T[result.error] || T.review_unavailable;
+      control.disabled = false;
+      return;
+    }
+    prepareReview(result, group.id, '', group.indexes, topic.title);
+  }
+
   function lockControls(locked) {
     if (locked) app.querySelectorAll('button:enabled, select:enabled, input:enabled, textarea:enabled').forEach((control) => {
       control.dataset.paLocked = '';
@@ -634,15 +777,18 @@
       ${addForm()}<p class="pa-status" role="status">${esc(message || current?.error || '')}</p>
       ${data ? `<p class="pa-meta">${T.synced} ${time.format(data.at)}${!catalogReady ? ` · ${T.catalogError}` : ''}</p>${assignmentForm(data)}${submissionPanel()}${feedback(data)}
         <div class="pa-section"><label class="pa-select">${T.week}<select name="week">${data.weeks.map((w, i) => option(i, weekName(w), w === selected)).join('')}</select></label></div>
-        ${stats(data, selected)}${classResults(data.classes || [], selected.start)}${workList(data)}` : ''}`;
+        ${stats(data, selected)}<section class="pa-section" id="pa-topics" aria-labelledby="pa-topics-title"><h3 id="pa-topics-title">${T.topicProgress}</h3>
+          <p class="pa-meta">${T.topicScope}</p><div id="pa-topics-body"></div></section>
+        ${classResults(data.classes || [], selected.start)}${workList(data)}` : ''}`;
     const form = app.querySelector('#pa-assignment');
     if (form && restore) form.replaceWith(restore);
     else if (preview) preview = undefined;
     activeForm = form ? { owner: current, id: edit, form: restore || form } : undefined;
+    drawTopicPanel();
     lockControls(busy);
   }
   function selectProfile(p) {
-    current = p; edit = undefined; reviewDraft = undefined; submission = undefined;
+    current = p; edit = undefined; reviewDraft = undefined; submission = undefined; topicState = undefined;
     week = null; selectedClass = undefined; filter = 'all'; visible = 12;
   }
   async function view(p) {
@@ -654,6 +800,7 @@
     else if (data.error === 'no_family') p.data = null;
     busy = false;
     render();
+    if (!data.error) loadTopics();
   }
 
   app.addEventListener('change', (event) => {
@@ -665,6 +812,13 @@
       case 'kind': changeKind(input.form); break;
       case 'paperGrade': current.grade = input.value; remember(); topics(input.form); break;
       case 'topic': loadPaperTopic(input.form); break;
+      case 'progressTopic':
+        topicState.key = input.value;
+        topicState.showRounds = false;
+        topicState.showIssues = false;
+        drawTopicPanel();
+        app.querySelector('[name="progressTopic"]').focus();
+        break;
       case 'missedOnly':
         if (submission?.owner === current) {
           submission.missedOnly = input.checked;
@@ -744,14 +898,14 @@
         if (submission?.owner === current && submission.result?.review) {
           const result = submission.result;
           const missed = missedQuestions(result).slice(0, MAX_PAPER);
-          const rows = missed.map((item) => ({
-            item: { ...item, grade: item.grade || result.grade }, level: rowLevel(item)
-          }));
-          const source = { id: submission.assignment, class_id: submission.classId,
-            indexes: missed.map((item) => result.review.indexOf(item)), submitted_at: result.submitted_at };
-          if (rows.length) startReview({ rows, source, title: T.reviewTitle(result.title).slice(0, 90), note: T.reviewNote });
+          prepareReview(result, submission.assignment, submission.classId, missed.map((item) => result.review.indexOf(item)));
         }
         break;
+      case 'topic-reload': loadTopics(); break;
+      case 'topic-more': loadTopics(true); break;
+      case 'topic-rounds': topicState.showRounds = true; drawTopicPanel(); app.querySelector('[name="progressTopic"]').focus(); break;
+      case 'topic-issues': topicState.showIssues = !topicState.showIssues; drawTopicPanel(); app.querySelector('[data-act="topic-issues"]')?.focus(); break;
+      case 'topic-assign': await assignTopicReview(control); break;
       case 'more-questions': {
         const form = control.form, draft = draftFor(form), firstNew = draft.limit;
         draft.limit += QUESTION_PAGE;
@@ -862,6 +1016,7 @@
     if (!profile) { profile = { code }; profiles.push(profile); }
     Object.assign(profile, { nick: data.nick, data, remember: fields.has('remember'), error: '' });
     remember(); selectProfile(profile); openAdd = false; render();
+    loadTopics();
     app.querySelector('[name="profile"]').focus();
   });
 
