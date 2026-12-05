@@ -183,7 +183,7 @@
     }
     if (!answerKey && title) {
       const isVi = language === 'vi';
-      const labels = isVi ? { test: 'ĐỀ KIỂM TRA', worksheet: 'PHIẾU BÀI TẬP', document: 'TÀI LIỆU', subject: 'Môn thi', grade: 'Lớp', year: 'Năm học', duration: 'Thời gian làm bài' }
+      const labels = isVi ? { test: 'BÀI KIỂM TRA', worksheet: 'PHIẾU BÀI TẬP', document: 'TÀI LIỆU', subject: 'Môn thi', grade: 'Lớp', year: 'Năm học', duration: 'Thời gian làm bài' }
         : { test: 'TEST PAPER', worksheet: 'WORKSHEET', document: 'STUDY MATERIAL', subject: 'Subject', grade: 'Grade', year: 'School year', duration: 'Time allowed' };
       const details = (field) => settings.exam ? text(field) : '';
       const table = document.createElement('table');
@@ -194,7 +194,7 @@
       add(school, 'strong', institution.toLocaleUpperCase(language));
       if (institution) school.lastElementChild.className = 'lm-doc-authority';
       add(school, 'strong', details('school').toLocaleUpperCase(language));
-      if (showKind) add(school, 'strong', labels[kind]);
+      if (showKind && kind !== 'test') add(school, 'strong', labels[kind]);
       if (kind === 'test') {
         add(school, 'em', '\u00a0');
         school.lastElementChild.className = 'lm-doc-page-count';
@@ -202,8 +202,10 @@
       const examName = details('examName').trim().toLocaleUpperCase(language);
       const titleUpper = title.trim().toLocaleUpperCase(language);
       const genericTitle = showKind && kind === 'test' ? labels.test : '';
-      if ((examName || titleUpper) !== genericTitle) add(exam, 'strong', examName || titleUpper);
-      if (examName && examName !== titleUpper && titleUpper !== genericTitle) add(exam, 'strong', title);
+      const generic = (name) => genericTitle && (name === genericTitle || name === (isVi ? 'ĐỀ KIỂM TRA' : 'MATHS TEST'));
+      if (!generic(examName || titleUpper)) add(exam, 'strong', examName || titleUpper);
+      if (examName && examName !== titleUpper && !generic(titleUpper)) add(exam, 'strong', title);
+      add(exam, 'strong', genericTitle);
       const subject = details('subject') || (kind === 'test' ? (isVi ? 'Toán' : 'Mathematics') : '');
       const lines = [subject && `${labels.subject}: ${subject.toLocaleUpperCase(language)}`, details('grade') && `${labels.grade}: ${details('grade')}`];
       add(exam, 'strong', lines.filter(Boolean).join(' – '));

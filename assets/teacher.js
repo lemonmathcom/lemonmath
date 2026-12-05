@@ -24,7 +24,7 @@
     tqH: 'Tạo đề kiểm tra linh hoạt',
     grade: 'Lớp hoặc kì thi', pick: 'Chọn…', lessons: 'Chọn bài học', all: 'Chọn tất cả', none: 'Bỏ chọn', count: 'Số câu hỏi', mc: 'Phần I. Nhiều lựa chọn', tf: 'Phần II. Đúng sai', sa: 'Phần III. Trả lời ngắn',
     have: 'có', codes: 'Số mã đề', shufQ: 'Đảo thứ tự câu hỏi trong từng phần', shuf: 'Đảo thứ tự các phương án A, B, C, D', expl: 'In kèm lời giải và giữ nguyên thứ tự phương án trên bản in',
-    title: 'Tên bài kiểm tra', titleV: 'ĐỀ KIỂM TRA', sub: 'Dòng phụ (môn, lớp, thời gian)', subV: function (g) { return g + ' · Thời gian làm bài: 45 phút'; },
+    title: 'Tên bài kiểm tra', titleV: 'BÀI KIỂM TRA', sub: 'Dòng phụ (môn, lớp, thời gian)', subV: function (g) { return g + ' · Thời gian làm bài: 45 phút'; },
     make: 'Tạo đề', again: 'Đổi câu khác', needLesson: 'Thầy cô hãy chọn ít nhất một bài học.', needCount: 'Hãy nhập số câu cho ít nhất một phần.', loading: 'Đang tải câu hỏi…', loadErr: 'Chưa tải được ngân hàng câu hỏi. Thầy cô kiểm tra mạng rồi thử lại.',
     short: function (k, w, h) { return k + ': chỉ có ' + h + ' câu trong các bài đã chọn (cần ' + w + '), đề sẽ dùng cả ' + h + ' câu.'; },
     code: 'Mã đề', name: 'Họ và tên', cls: 'Lớp', q: 'Câu', T: 'Đúng', F: 'Sai', ans: 'Đáp số', key: 'ĐÁP ÁN', keyOf: 'Đáp án mã đề', from: 'Nguồn câu hỏi', parts: ['PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn', 'PHẦN II. Câu trắc nghiệm đúng sai', 'PHẦN III. Câu trắc nghiệm trả lời ngắn'],
