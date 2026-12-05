@@ -27676,5 +27676,335 @@
         "solution": "Nhân phân số thứ nhất với phân số nghịch đảo của phân số thứ hai. Ta có $\\frac{1}{2} : \\frac{2}{5}=\\frac{1}{2}\\times \\frac{5}{2}=\\frac{5}{4}$."
       }
     ]
+  },
+  {
+    "ma": "h3rt7m",
+    "lop": 3,
+    "loai": "phieu-on-tap",
+    "slug": "phieu-on-tong-hop-toan-lop-3",
+    "tieu_de": "Phiếu ôn tập Toán 3 · Số học, hình học và khả năng xảy ra",
+    "nguon": "",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g3/multiply-2-digit-by-1-digit",
+        "skill": "Nhân số có hai chữ số",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $82\\times 2$.",
+        "options": [
+          "64",
+          "154",
+          "162",
+          "164"
+        ],
+        "answer": "D",
+        "solution": "$82\\times2=(80+2)\\times2=160+4=164$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g3/five-digit-numbers",
+        "skill": "Đọc và đếm chữ số",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Số $100\\,000$ có bao nhiêu chữ số 0?",
+        "options": [],
+        "answer": "5",
+        "solution": "Số $100\\,000$ có một chữ số 1 đứng trước năm chữ số 0."
+      },
+      {
+        "type": "tf",
+        "lesson": "g3/g3-cubes-and-cuboids",
+        "skill": "Mặt, đỉnh, cạnh của khối lập phương",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các phát biểu về khối lập phương.",
+        "options": [
+          "Có 6 mặt.",
+          "Mỗi mặt là hình vuông.",
+          "Có 6 đỉnh.",
+          "Có 12 cạnh."
+        ],
+        "answer": "TTFT",
+        "solution": "Khối lập phương có 6 mặt hình vuông, 8 đỉnh và 12 cạnh."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/multiply-4-digit-by-1-digit",
+        "skill": "Nhân số có bốn chữ số",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $2\\,165\\times6$.",
+        "options": [
+          "$12\\,890$",
+          "$12\\,980$",
+          "$12\\,990$",
+          "$12\\,996$"
+        ],
+        "answer": "C",
+        "solution": "Tách $2\\,165=2\\,000+100+60+5$. Ta có $12\\,000+600+360+30=12\\,990$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g3/nine-times-table",
+        "skill": "Nhân với 9",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $9\\times9$.",
+        "options": [],
+        "answer": "81",
+        "solution": "$9\\times9=9\\times10-9=90-9=81$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/rounding-thousands-ten-thousands",
+        "skill": "Làm tròn đến hàng chục nghìn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Làm tròn $658\\,666$ đến hàng chục nghìn.",
+        "options": [
+          "$650\\,000$",
+          "$658\\,000$",
+          "$660\\,000$",
+          "$700\\,000$"
+        ],
+        "answer": "C",
+        "solution": "Chữ số hàng nghìn là 8 nên làm tròn lên thành $660\\,000$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g3/perimeter-of-shapes",
+        "skill": "Tính chu vi hình chữ nhật",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Hình chữ nhật $ABCD$ có $AB=10$ cm, $BC=4$ cm.",
+        "options": [
+          "$CD=10$ cm.",
+          "$AD=4$ cm.",
+          "Chu vi là 14 cm.",
+          "Chu vi là 28 cm."
+        ],
+        "answer": "TTFT",
+        "solution": "Các cạnh đối diện bằng nhau. Chu vi là $(10+4)\\times2=28$ cm."
+      },
+      {
+        "type": "sa",
+        "lesson": "g3/how-many-times-larger",
+        "skill": "So sánh hai độ dài",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Sợi dây của Hà dài 10 cm và sợi dây của Lan dài 5 cm. Dây của Hà dài gấp mấy lần dây của Lan?",
+        "options": [],
+        "answer": "2",
+        "solution": "$10:5=2$, nên dây của Hà dài gấp 2 lần dây của Lan."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/how-many-times-larger",
+        "skill": "So sánh hai độ dài",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Sợi dây của Chi dài 10 cm và sợi dây của Lan dài 2 cm. Dây của Chi dài gấp mấy lần dây của Lan?",
+        "options": [
+          "5",
+          "6",
+          "8",
+          "12"
+        ],
+        "answer": "A",
+        "solution": "$10:2=5$, nên dây của Chi dài gấp 5 lần dây của Lan."
+      },
+      {
+        "type": "tf",
+        "lesson": "g3/seven-times-table",
+        "skill": "Liên hệ phép nhân và phép chia",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Xét các phát biểu về phép nhân $7\\times7=49$.",
+        "options": [
+          "$7\\times7=7\\times6+7$.",
+          "$49:7=7$.",
+          "$49:7=8$.",
+          "$7\\times7$ lớn hơn 50."
+        ],
+        "answer": "TTFF",
+        "solution": "$7\\times6=42$, cộng thêm 7 được 49. Vì $7\\times7=49$ nên $49:7=7$, và $49<50$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g3/rounding-thousands-ten-thousands",
+        "skill": "Làm tròn đến hàng chục nghìn",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Làm tròn $844\\,244$ đến hàng chục nghìn.",
+        "options": [],
+        "answer": "840000",
+        "solution": "Chữ số hàng nghìn là 4 nên giữ chữ số hàng chục nghìn. Kết quả là $840\\,000$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/unit-fractions",
+        "skill": "Tìm một phần tư của một số",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Có 32 cái kẹo. Khôi lấy $\\frac14$ số kẹo đó. Hỏi Khôi lấy bao nhiêu cái?",
+        "options": [
+          "8",
+          "9",
+          "24",
+          "128"
+        ],
+        "answer": "A",
+        "solution": "$32:4=8$. Khôi lấy 8 cái kẹo."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/two-step-problems",
+        "skill": "Nhân rồi trừ",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Mai có 5 túi, mỗi túi có 4 cây bút chì. Mai cho bạn 8 cây. Hỏi Mai còn lại bao nhiêu cây?",
+        "options": [
+          "8",
+          "12",
+          "16",
+          "20"
+        ],
+        "answer": "B",
+        "solution": "Mai có $5\\times4=20$ cây. Sau khi cho bạn, Mai còn $20-8=12$ cây."
+      },
+      {
+        "type": "sa",
+        "lesson": "g3/division-with-remainders",
+        "skill": "Tìm số dư",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm số dư của phép chia $6\\,500:7$.",
+        "options": [],
+        "answer": "4",
+        "solution": "$6\\,500=7\\times928+4$. Vì $0\\le4<7$ nên số dư là 4."
+      },
+      {
+        "type": "tf",
+        "lesson": "g3/g3-vietnamese-money",
+        "skill": "Tính số tiền và tiền trả lại",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Nam có ba tờ tiền mệnh giá $20\\,000$ đồng, $10\\,000$ đồng và $5\\,000$ đồng.",
+        "options": [
+          "Nam có $35\\,000$ đồng.",
+          "Nam đủ tiền mua món giá $40\\,000$ đồng.",
+          "Khi mua món giá $28\\,000$ đồng và đưa cả ba tờ, Nam nhận lại $7\\,000$ đồng.",
+          "Khi mua món giá $30\\,000$ đồng và đưa cả ba tờ, Nam nhận lại $15\\,000$ đồng."
+        ],
+        "answer": "TFTF",
+        "solution": "Nam có $35\\,000$ đồng. Số tiền này ít hơn $40\\,000$ đồng. Khi đưa cả ba tờ, Nam nhận lại $7\\,000$ đồng nếu mua món giá $28\\,000$ đồng, hoặc $5\\,000$ đồng nếu mua món giá $30\\,000$ đồng."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/two-step-problems",
+        "skill": "Tính tổng số con vật",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Nhà Lan nuôi 8 con gà. Số vịt gấp 3 lần số gà. Hỏi nhà Lan nuôi tất cả bao nhiêu con gà và vịt?",
+        "options": [
+          "24",
+          "11",
+          "16",
+          "32"
+        ],
+        "answer": "D",
+        "solution": "Có $8\\times3=24$ con vịt. Tổng cộng có $8+24=32$ con."
+      },
+      {
+        "type": "sa",
+        "lesson": "g3/seven-times-table",
+        "skill": "Nhân để tìm số lượng ban đầu",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một số quyển vở được chia đều cho 7 bạn, mỗi bạn nhận 9 quyển. Hỏi có tất cả bao nhiêu quyển vở?",
+        "options": [],
+        "answer": "63",
+        "solution": "$7\\times9=63$. Có tất cả 63 quyển vở."
+      },
+      {
+        "type": "tf",
+        "lesson": "g3/two-step-problems",
+        "skill": "Chia đều rồi cộng",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Chia đều 36 quả cam vào 4 đĩa, rồi thêm 2 quả vào mỗi đĩa. Xét các phát biểu sau.",
+        "options": [
+          "Bước thứ nhất là $36:4=9$.",
+          "Bước thứ hai là $9-2=7$.",
+          "Mỗi đĩa có 38 quả.",
+          "Đáp số là 11 quả."
+        ],
+        "answer": "TFFT",
+        "solution": "Ban đầu mỗi đĩa có $36:4=9$ quả. Thêm 2 quả thì mỗi đĩa có $9+2=11$ quả."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/two-step-problems",
+        "skill": "Nhân rồi chia đều",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Mỗi hộp có 8 cây bút chì. Cô giáo mua 25 hộp rồi chia đều cho 5 tổ. Hỏi mỗi tổ được bao nhiêu cây bút chì?",
+        "options": [
+          "8",
+          "40",
+          "48",
+          "200"
+        ],
+        "answer": "B",
+        "solution": "Có $25\\times8=200$ cây. Mỗi tổ được $200:5=40$ cây."
+      },
+      {
+        "type": "sa",
+        "lesson": "g3/likelihood-of-an-event",
+        "skill": "Xác định khi nào chắc chắn lấy được màu cần tìm",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Một hộp có 5 viên bi đỏ và 3 viên bi xanh. Em lấy từng viên mà không nhìn và không bỏ lại. Ít nhất phải lấy bao nhiêu viên để chắc chắn có một viên bi đỏ?",
+        "options": [],
+        "answer": "4",
+        "solution": "Ba viên đầu có thể đều là bi xanh. Khi đó hộp chỉ còn bi đỏ, nên viên thứ tư chắc chắn là bi đỏ."
+      }
+    ]
   }
 ]
