@@ -38,6 +38,12 @@
     reviewTitle: (title) => `Ôn lại · ${title}`, reviewNote: 'Con làm lại các câu đã sai, đúng một phần hoặc bỏ trống trong bài trước.',
     reviewLimit: (n) => `Phiếu ôn lấy ${n} câu chưa đạt đầu tiên.`,
     assignLessonReview: 'Giao bài học để ôn', redoLesson: 'Giao lại bài học', confirmLesson: 'Xem trước bài ôn', lessonPreview: 'Bài học và kiểm tra có sẵn',
+    compare: 'So sánh trước và sau', followUps: 'Phiếu ôn từ bài này', pendingComparison: 'Chờ con nộp phiếu ôn',
+    comparison_unavailable: 'Không còn đủ dữ liệu bài trước để so sánh.', bad_review_source: 'Câu hỏi đã thay đổi. Hãy mở lại bài trước để soạn phiếu ôn.',
+    beforeReview: 'Điểm trước khi ôn', afterReview: 'Điểm sau khi ôn', scoreChange: 'Chênh lệch điểm',
+    compareBasis: (n) => `Hai điểm đều tính trên ${n} câu có trong phiếu ôn, quy về thang 10.`,
+    fixedCount: 'Câu đã sửa được', gainCount: 'Câu tiến bộ một phần', remainingCount: 'Câu còn cần ôn', remainingOnly: 'Chỉ hiện câu còn cần ôn',
+    compareLinked: 'Phiếu này sẽ được so sánh với lần nộp trước trên cùng các câu hỏi.',
     paperError: 'Chưa tải được ngân hàng câu hỏi của lớp này.', bad_items: 'Chưa tạo được đề từ các câu đã chọn.', bad_name: 'Hãy đặt tên cho phiếu hoặc đề.',
     too_big: 'Nội dung đề quá dài. Hãy bỏ bớt một số câu và xem lại đề.',
     workHelp: 'Con mở bài trong Hành trình học và nộp một bài kiểm tra mới. Hạn nộp tính đến hết ngày đã chọn, theo giờ Việt Nam.',
@@ -100,6 +106,12 @@
     reviewTitle: (title) => `Review · ${title}`, reviewNote: 'Try the questions you got wrong, partly right or left unanswered last time.',
     reviewLimit: (n) => `The worksheet uses the first ${n} missed questions.`,
     assignLessonReview: 'Assign lesson for review', redoLesson: 'Reassign lesson', confirmLesson: 'Preview review', lessonPreview: 'Existing lesson and quiz',
+    compare: 'Compare before and after', followUps: 'Follow-up worksheets', pendingComparison: 'Waiting for the worksheet submission',
+    comparison_unavailable: 'The previous submission is no longer available for comparison.', bad_review_source: 'The questions changed. Reopen the previous submission to make a worksheet.',
+    beforeReview: 'Score before review', afterReview: 'Score after review', scoreChange: 'Score change',
+    compareBasis: (n) => `Both scores use the same ${n} questions from the review worksheet, on a 10-point scale.`,
+    fixedCount: 'Questions corrected', gainCount: 'Questions partly improved', remainingCount: 'Questions still to review', remainingOnly: 'Show only questions still to review',
+    compareLinked: 'This worksheet will be compared with the previous submission on the same questions.',
     paperError: 'Could not load the question bank for this grade.', bad_items: 'Could not create a paper from these questions.', bad_name: 'Enter a title for the worksheet or test.',
     too_big: 'This paper is too long. Remove some questions and preview it again.',
     workHelp: 'Your child opens the lesson in My learning journey and submits a new test. Work is due by the end of the selected day in Vietnam time.',
@@ -426,7 +438,8 @@
     panel.innerHTML = `<h3 id="pa-preview-heading" tabindex="-1">${T.previewHeading}</h3>
       <p>${T.to} <strong>${esc(child)}</strong>${grade ? ' · ' + esc(grade) : ''}</p>
       <div class="pa-paper"><h4>${esc(body.title)}</h4>
-      <p>${esc(summary)}</p>${byLevel ? `<p class="pa-meta">${esc(byLevel)}</p>` : ''}${note ? `<p class="pa-preview-note">${esc(note)}</p>` : ''}
+      <p>${esc(summary)}</p>${byLevel ? `<p class="pa-meta">${esc(byLevel)}</p>` : ''}${body.review_of ? `<p class="pa-meta">${T.compareLinked}</p>` : ''}
+      ${note ? `<p class="pa-preview-note">${esc(note)}</p>` : ''}
       ${lesson ? lessonLink(body.lesson) : P.questions(body.items, {}, false)}</div>
       <p role="status" data-preview-status></p><div class="pa-actions">
       ${button('confirm-paper', esc(T.assignTo(child)), true)}${button('back-to-editor', T.backToEdit)}${lesson ? '' : button('print-preview', T.print)}</div>`;
@@ -455,7 +468,7 @@
     return `<div class="pa-table-wrap"><table class="pa-table"><thead><tr><th scope="col">${T.lesson}</th><th scope="col">${T.when}</th><th scope="col">${T.score}</th></tr></thead><tbody>${rows.slice(0, visible).map((row) => {
       const kind = T.kinds[row.kind];
       return `<tr><td>${row.title ? esc(row.title) : lessonLink(row.lesson_id, kind)}${row.lesson_id || row.title ? `<small>${kind}${row.number > 0 ? ' · ' + (row.number + 1) : ''}</small>` : ''}
-        ${row.work_id ? button('paper-review', T.viewSubmission, false, row.work_id) : ''}</td><td>${time.format(row.at)}</td><td><strong>${score(row.score)}</strong></td></tr>`;
+        ${row.work_id ? button(row.follow_up ? 'paper-compare' : 'paper-review', row.follow_up ? T.compare : T.viewSubmission, false, row.work_id) : ''}</td><td>${time.format(row.at)}</td><td><strong>${score(row.score)}</strong></td></tr>`;
     }).join('')}</tbody></table></div>${rows.length > visible ? button('more', T.more) : ''}`;
   }
   function feedback(data) {
@@ -497,7 +510,7 @@
     return `<section class="pa-section" id="pa-work"><div class="pa-between"><h3>${T.work}</h3><label class="pa-select">${T.filter}<select name="filter">${option('all', T.all, filter === 'all')}${Object.entries(T.states).map(([id, label]) => option(id, label, filter === id)).join('')}</select></label></div>
       ${rows.length ? `<ul class="pa-work">${rows.map((item) => `<li><div><strong>${workTitle(item)}</strong><p class="pa-meta">${item.title ? T.kinds[item.kind] + ' · ' : ''}${T.due} ${day.format(item.due_at - 1)}${item.completed_at ? ' · ' + time.format(item.completed_at) : ''}</p>${item.note ? `<p>${esc(item.note)}</p>` : ''}</div>
         <div class="pa-actions"><span class="pa-state pa-${item.status}">${T.states[item.status]}${item.score == null ? '' : ' · ' + score(item.score) + '/10'}</span>
-        ${item.completed_at && item.title ? button('paper-review', T.viewSubmission, false, item.id) : ''}
+        ${item.completed_at && item.title ? button(item.follow_up ? 'paper-compare' : 'paper-review', item.follow_up ? T.compare : T.viewSubmission, false, item.id) : ''}
         ${item.completed_at && !item.title && lessons.get(item.lesson_id)?.count ? button('review-lesson', T.redoLesson, false, item.lesson_id) : ''}
         ${item.title && item.status !== 'cancelled' ? button('print-paper', T.print, false, item.id) : ''}
         ${['pending', 'overdue'].includes(item.status) ? (item.started_at ? '' : button('edit', T.edit, false, item.id)) + button('cancel', T.cancel, false, item.id) : ''}</div></li>`).join('')}</ul>` : `<p>${T.workEmpty}</p>`}</section>`;
@@ -520,6 +533,31 @@
     }
     return [...totals].sort((a, b) => b[1] - a[1]).slice(0, 3);
   }
+  function comparisonBody(state, missed, advice) {
+    const result = state.result, compare = result.comparison;
+    const P = window.lmFamilyPaper;
+    const changes = result.review.map((row, i) => P.comparisonStatus(compare.questions[i], row));
+    const fixed = changes.filter((status) => status === 'fixed').length;
+    const improved = changes.filter((status) => status === 'improved').length;
+    const delta = Math.round((compare.after - compare.before) * 100) / 100;
+    return `<section class="pa-comparison"><h4 id="pa-comparison-title" tabindex="-1">${T.compare}</h4>
+      <p class="pa-meta">${T.compareBasis(result.review.length)}</p>
+      <dl class="pa-metrics"><div><dt>${T.beforeReview}</dt><dd><strong>${score(compare.before)}</strong><span>/10</span></dd>
+        <small>${esc(compare.title)} · ${time.format(compare.submitted_at)}</small></div>
+        <div><dt>${T.afterReview}</dt><dd><strong>${score(compare.after)}</strong><span>/10</span></dd>
+        <small>${esc(result.title)} · ${time.format(result.submitted_at)}</small></div>
+        ${metric(T.scoreChange, (delta > 0 ? '+' : '') + score(delta))}</dl>
+      <dl class="pa-metrics pa-compare-counts">${metric(T.fixedCount, fixed)}${metric(T.gainCount, improved)}${metric(T.remainingCount, missed.length)}</dl>
+      ${advice}
+      ${missed.length ? `<label class="pa-check pa-review-filter"><input type="checkbox" name="remainingOnly"${state.remainingOnly ? ' checked' : ''}> ${T.remainingOnly}</label>` : ''}
+      ${P.comparison(result.review, compare.questions, state.remainingOnly)}</section>`;
+  }
+  function submissionFollowUps(result) {
+    if (!result.follow_ups?.length) return '';
+    return `<section class="pa-section"><h4>${T.followUps}</h4><ul class="pa-work">${result.follow_ups.map((paper) =>
+      `<li><div><strong>${esc(paper.title)}</strong><p class="pa-meta">${paper.completed_at ? time.format(paper.completed_at) : T.pendingComparison}</p></div>
+      ${paper.completed_at ? button('paper-compare', T.compare, false, paper.id) : ''}</li>`).join('')}</ul></section>`;
+  }
   function submissionBody(state) {
     if (state.error) return `<p role="status">${esc(T[state.error] || T.network)}</p>`;
     const result = state.result;
@@ -531,12 +569,18 @@
     const totals = { right: 0, partial: 0, wrong: 0, blank: 0 };
     result.review.forEach((row) => totals[P.reviewStatus(row)]++);
     const suggested = reviewLessons(missed, result.grade);
-    return intro + `<dl class="pa-metrics pa-review-metrics">${Object.entries(totals).map(([status, n]) => metric(T.reviewCounts[status], n)).join('')}</dl>
-      <section class="pa-review-advice"><h4>${T.reviewIdeas}</h4>${missed.length ?
+    const advice = `<section class="pa-review-advice"><h4>${T.reviewIdeas}</h4>${missed.length ?
         `<p>${T.reviewAdvice}${missed.length > MAX_PAPER ? ' ' + T.reviewLimit(MAX_PAPER) : ''}</p>
         <div class="pa-actions">${button('review-missed', T.retryMissed, true)}</div>${suggested.length ?
         `<ul class="pa-work">${suggested.map(([lesson, n]) => `<li><span>${lessonLink(lesson.id)} · ${T.questionCount(n)}</span>
-          ${button('review-lesson', T.assignLessonReview, false, lesson.id)}</li>`).join('')}</ul>` : ''}` : `<p>${T.reviewNone}</p>`}</section>
+          ${button('review-lesson', T.assignLessonReview, false, lesson.id)}</li>`).join('')}</ul>` : ''}` : `<p>${T.reviewNone}</p>`}</section>`;
+    const followUps = submissionFollowUps(result);
+    if (result.comparison && !result.comparison.unavailable) {
+      return comparisonBody(state, missed, advice) + followUps;
+    }
+    return intro + (result.comparison?.unavailable ? `<p>${T.comparison_unavailable}</p>` : '') +
+      `<dl class="pa-metrics pa-review-metrics">${Object.entries(totals).map(([status, n]) => metric(T.reviewCounts[status], n)).join('')}</dl>` + advice + followUps +
+      `
       ${missed.length ? `<label class="pa-check pa-review-filter"><input type="checkbox" name="missedOnly"${state.missedOnly ? ' checked' : ''}> ${T.onlyMissed}</label>` : ''}
       ${P.review(result.review, state.missedOnly)}`;
   }
@@ -548,18 +592,18 @@
   }
   async function openSubmission(action, id) {
     const [classId, assignment] = action === 'class-review' ? id.split('|') : ['', id];
-    const state = { owner: current, action, originalId: id, missedOnly: false };
+    const state = { owner: current, action, originalId: id, assignment, classId, missedOnly: false, remainingOnly: false };
     submission = state;
     render();
     const heading = app.querySelector('#pa-submission-title');
     heading?.focus();
-    const result = await post(action, { code: state.owner.code, id: assignment, class_id: classId });
+    const result = await post(action === 'paper-compare' ? 'paper-review' : action, { code: state.owner.code, id: assignment, class_id: classId });
     if (submission !== state || current !== state.owner) return;
     const focus = document.activeElement === heading;
     state.result = result.error ? null : result;
     state.error = result.error;
     render();
-    if (focus) app.querySelector('#pa-submission-title')?.focus();
+    if (focus) (app.querySelector('#pa-comparison-title') || app.querySelector('#pa-submission-title'))?.focus();
   }
   function startReview(plan) {
     preview = undefined;
@@ -628,6 +672,13 @@
           app.querySelector('[name="missedOnly"]').focus();
         }
         break;
+      case 'remainingOnly':
+        if (submission?.owner === current) {
+          submission.remainingOnly = input.checked;
+          render();
+          app.querySelector('[name="remainingOnly"]').focus();
+        }
+        break;
       case 'paperLevel':
       case 'selectWay':
       case 'onlyPicked': draftFor(input.form).limit = QUESTION_PAGE; drawPicker(input.form); break;
@@ -673,6 +724,7 @@
       case 'close-edit': edit = undefined; reviewDraft = undefined; render(); app.querySelector('[data-act="assign"], [data-act="refresh"]').focus(); break;
       case 'paper-review':
       case 'class-review':
+      case 'paper-compare':
         await openSubmission(control.dataset.act, control.dataset.id);
         break;
       case 'close-submission': {
@@ -691,10 +743,13 @@
       case 'review-missed':
         if (submission?.owner === current && submission.result?.review) {
           const result = submission.result;
-          const rows = missedQuestions(result).slice(0, MAX_PAPER).map((item) => ({
+          const missed = missedQuestions(result).slice(0, MAX_PAPER);
+          const rows = missed.map((item) => ({
             item: { ...item, grade: item.grade || result.grade }, level: rowLevel(item)
           }));
-          if (rows.length) startReview({ rows, title: T.reviewTitle(result.title).slice(0, 90), note: T.reviewNote });
+          const source = { id: submission.assignment, class_id: submission.classId,
+            indexes: missed.map((item) => result.review.indexOf(item)), submitted_at: result.submitted_at };
+          if (rows.length) startReview({ rows, source, title: T.reviewTitle(result.title).slice(0, 90), note: T.reviewNote });
         }
         break;
       case 'more-questions': {
@@ -767,6 +822,7 @@
         else {
           payload.items = paperItems(rows);
           payload.request_id = requestId();
+          payload.review_of = reviewDraft.source;
         }
         showPreview(form, payload, rows || []);
         return;

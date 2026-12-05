@@ -176,4 +176,42 @@ test('siblings receive separate worksheets and timed tests which are marked on t
   assert.equal((await post('family/paper-review', { code: second.parent, id: exam.id })).review[0].mine, '1');
   assert.equal((await post('family/paper-submit', { code: second.student, id: exam.id, answers: { 0: '2' } })).work.score, 10);
   assert.equal((await post('family/view', { code: first.parent })).weeks.at(-1).results[0].title, 'Phiếu lớp 3');
+
+  const initial = [
+    { y: 'mc', q: 'Một tuần có bao nhiêu ngày?', o: ['5', '6', '7', '8'], k: 'C' },
+    { y: 'mc', q: 'Tính 6 + 3', o: ['7', '8', '9', '10'], k: 'C' },
+    { y: 'tf', q: 'Xét bốn mệnh đề', o: ['Một', 'Hai', 'Ba', 'Bốn'], k: 'TFTF' },
+    { y: 'sa', q: 'Tính 2 + 5', k: '7' }
+  ];
+  await post('family/assign', { code: first.parent, kind: 'worksheet', title: 'Bài trước khi ôn', due, items: initial });
+  const original = (await post('family/inbox', { code: first.student })).work.find((item) => item.title === 'Bài trước khi ôn');
+  await post('family/paper-submit', { code: first.student, id: original.id, answers: { 0: 'C', 1: 'A', 2: 'TFTT' } });
+  const old = await post('family/paper-review', { code: first.parent, id: original.id });
+  const reviewOf = { id: original.id, indexes: [3, 1, 2], submitted_at: old.submitted_at };
+  const redo = { code: first.parent, kind: 'worksheet', title: 'Phiếu ôn đúng câu', due, review_of: reviewOf,
+    items: [initial[3], initial[1], initial[2]], request_id: 'f'.repeat(24) };
+  await post('family/assign', { ...redo, code: second.parent }, 409);
+  await post('family/assign', { ...redo, review_of: { ...reviewOf, submitted_at: old.submitted_at + 1 } }, 409);
+  await post('family/assign', { ...redo, items: [initial[1], initial[3], initial[2]] }, 400);
+  await post('family/assign', { ...redo, review_of: { ...reviewOf, indexes: [0, 1, 2] }, items: initial.slice(0, 3) }, 400);
+  await Promise.all([post('family/assign', redo), post('family/assign', redo)]);
+  const beforeRedo = (await post('family/paper-review', { code: first.parent, id: original.id })).follow_ups;
+  assert.equal(beforeRedo.length, 1);
+  assert.equal(beforeRedo[0].completed_at, null);
+  const redoId = beforeRedo[0].id;
+  await post('family/paper-review', { code: second.parent, id: redoId }, 404);
+  now += 60e3;
+  await post('family/paper-submit', { code: first.student, id: redoId, answers: { 0: '7', 1: 'C', 2: 'TTTT' } });
+  const compared = await post('family/paper-review', { code: first.parent, id: redoId });
+  assert.deepEqual(compared.comparison.questions, [
+    { number: 4, mine: '', pts: 0 }, { number: 2, mine: 'A', pts: 0 }, { number: 3, mine: 'TFTT', pts: 0.5 }
+  ]);
+  assert.deepEqual(compared.review.map(({ mine, pts }) => [mine, pts]), [['7', 0.5], ['C', 0.25], ['TTTT', 0.25]]);
+  assert.equal(compared.comparison.before, 0.5 / 1.75 * 10);
+  assert.equal(compared.comparison.after, 1 / 1.75 * 10);
+  assert.notEqual(compared.comparison.before, old.got / old.max * 10);
+  const completed = (await post('family/view', { code: first.parent })).work.find((item) => item.id === redoId);
+  assert.equal(completed.follow_up, true);
+  db.prepare('DELETE FROM family_assignments WHERE id = ?').run(original.id);
+  assert.deepEqual((await post('family/paper-review', { code: first.parent, id: redoId })).comparison, compared.comparison);
 });

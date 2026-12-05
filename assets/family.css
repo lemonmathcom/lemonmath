@@ -69,7 +69,14 @@
 .pa-review-partial, .pa-review-wrong { color: var(--pa-warn); }
 .pa-review-blank { color: var(--muted); }
 .pa-review-statements li + li { margin-top: .45rem; }
-.pa-table [data-act$="-review"] { display: block; margin-top: .3rem; }
+.pa-table :is([data-act$="-review"], [data-act="paper-compare"]) { display: block; margin-top: .3rem; }
+.pa-comparison > .pa-metrics small { display: block; margin-top: .3rem; color: var(--muted); }
+.pa-comparison .pa-compare-counts > div { background: var(--surface); }
+.pa-compare-fixed, .pa-compare-improved, .pa-compare-right { color: var(--pa-good); }
+.pa-compare-dropped, .pa-compare-wrong { color: var(--pa-warn); }
+.pa-compare-unchanged { color: var(--muted); }
+.pa-comparison-questions > li[data-change="fixed"] { border-inline-start: .25rem solid var(--pa-good); }
+.pa-comparison-questions > li[data-change="dropped"] { border-inline-start: .25rem solid var(--pa-warn); }
 @media (max-width: 620px) { .pa-review-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 430px) { .pa-review-metrics { grid-template-columns: 1fr; } }
 .pa-class-form { grid-template-columns: minmax(0, 3fr) minmax(8rem, 1fr); }

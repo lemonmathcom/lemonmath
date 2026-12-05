@@ -5,10 +5,20 @@ const WEAK = 6.5;
 const HIGH = 8;
 
 export function familyWork(row, now) {
-  const { id, lesson_id, note, created_at, due_at, completed_at, score, cancelled_at, kind, title, duration_min, started_at } = row;
+  const { id, lesson_id, note, created_at, due_at, completed_at, score, cancelled_at, kind, title, duration_min, started_at, review_source_id } = row;
   const status = cancelled_at ? 'cancelled' : completed_at ? (completed_at < due_at ? 'done' : 'late') :
     now >= due_at ? 'overdue' : 'pending';
-  return { id, lesson_id, note, created_at, due_at, completed_at, score, status, kind, title, duration_min, started_at };
+  return { id, lesson_id, note, created_at, due_at, completed_at, score, status, kind, title, duration_min, started_at, follow_up: !!review_source_id };
+}
+
+export function compareFamilyAttempts(after, before) {
+  const max = after.reduce((sum, row) => sum + row.max, 0);
+  const total = (rows) => rows.reduce((sum, row) => sum + row.pts, 0);
+  return {
+    before: total(before) / max * 10,
+    after: total(after) / max * 10,
+    questions: before
+  };
 }
 
 export function familyReport(doc, assignments, now) {
@@ -17,7 +27,8 @@ export function familyReport(doc, assignments, now) {
   }));
   for (const item of assignments) {
     if (item.kind !== 'lesson' && item.completed_at && item.score != null) {
-      log.push({ lesson_id: '', work_id: item.id, title: item.title, kind: item.kind, number: 0, at: item.completed_at, score: item.score });
+      log.push({ lesson_id: '', work_id: item.id, title: item.title, kind: item.kind, number: 0, at: item.completed_at, score: item.score,
+        follow_up: !!item.review_source_id });
     }
   }
   log.sort((a, b) => a.at - b.at);

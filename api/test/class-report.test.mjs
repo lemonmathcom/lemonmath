@@ -702,12 +702,25 @@ test('family class reports require student approval and lose access on unlink, P
   assert.equal(released.review[0].mine, 'D');
   assert.equal(released.review[0].k, 'C');
   assert.match(released.review[0].e, /Chọn U/);
+  const worksheet = { code: parent, title: 'Ôn bài trong lớp', due: '2026-12-05', kind: 'worksheet',
+    items: released.review, review_of: { class_id: 'room', id: 'TEST03', indexes: [0], submitted_at: released.submitted_at } };
+  await call('family/assign', worksheet);
+  const followUps = (await call('family/class-review', reviewRequest)).follow_ups;
+  assert.equal(followUps.length, 1);
+  const redoId = followUps[0].id;
+  await call('family/paper-submit', { code: journeyCode, id: redoId, answers: { 0: 'C' } });
+  const beforeUnlink = await call('family/paper-review', { code: parent, id: redoId });
+  assert.equal(beforeUnlink.comparison.before, 0);
+  assert.equal(beforeUnlink.comparison.after, 10);
+  assert.deepEqual(beforeUnlink.comparison.questions, [{ number: 1, mine: 'D', pts: 0 }]);
+  assert.doesNotMatch(sql.prepare('SELECT review_baseline FROM family_assignments WHERE id = ?').get(redoId).review_baseline, /"mine"|"pts"/);
 
   await call('family/class-unlink', { id: 'room', code: secondJourney });
   assert.equal((await call('family/view', { code: parent })).classes.length, 1);
   await call('family/class-unlink', { id: 'room', code: journeyCode });
   assert.deepEqual((await call('family/view', { code: parent })).classes, []);
   await call('family/class-review', reviewRequest, 404);
+  assert.deepEqual((await call('family/paper-review', { code: parent, id: redoId })).comparison, { unavailable: true });
   await call('family/class-link', body);
   sql.prepare('UPDATE students SET pin = ? WHERE id = ?').run('5533', sid);
   assert.deepEqual((await call('family/view', { code: parent })).classes, []);

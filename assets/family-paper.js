@@ -42,6 +42,20 @@
     right: 'Correct', partial: 'Partly correct', wrong: 'Incorrect', blank: 'Unanswered', mine: 'Child’s answer', key: 'Answer',
     explanation: 'Solution', missing: 'No solution was saved for this question.', t: 'True', f: 'False'
   };
+  const compareText = document.documentElement.lang === 'vi' ? {
+    before: 'Trước khi ôn', after: 'Sau khi ôn', original: 'Câu trong bài trước',
+    fixed: 'Đã sửa được', improved: 'Đã tiến bộ', unchanged: 'Điểm giữ nguyên', dropped: 'Điểm giảm', backWrong: 'Sai trở lại'
+  } : {
+    before: 'Before review', after: 'After review', original: 'Question in the previous submission',
+    fixed: 'Corrected', improved: 'Improved', unchanged: 'Same score', dropped: 'Lower score', backWrong: 'Incorrect again'
+  };
+  const points = new Intl.NumberFormat(document.documentElement.lang, { maximumFractionDigits: 3 });
+  const tf = (value) => value === 'T' ? reviewText.t : value === 'F' ? reviewText.f : reviewText.blank;
+  const answer = (row, value) => {
+    if (!value) return esc(reviewText.blank);
+    const option = row.y === 'mc' && row.o?.['ABCD'.indexOf(value)];
+    return option ? esc(value) + '. ' + format(option) : esc(value);
+  };
   function reviewStatus(row) {
     if (!row.mine || (row.y === 'tf' && /^-+$/.test(row.mine))) return 'blank';
     if (row.pts >= row.max) return 'right';
@@ -50,13 +64,7 @@
   }
 
   function review(rows, missesOnly) {
-    const T = reviewText, fmt = new Intl.NumberFormat(document.documentElement.lang, { maximumFractionDigits: 3 });
-    const tf = (value) => value === 'T' ? T.t : value === 'F' ? T.f : T.blank;
-    const answer = (row, value) => {
-      if (!value) return esc(T.blank);
-      const option = row.y === 'mc' && row.o?.['ABCD'.indexOf(value)];
-      return option ? esc(value) + '. ' + format(option) : esc(value);
-    };
+    const T = reviewText;
     return '<ol class="pa-questions pa-review-questions">' + rows.map((row, i) => {
       const status = reviewStatus(row);
       if (missesOnly && status === 'right') return '';
@@ -71,9 +79,41 @@
         '<div><dt>' + T.key + '</dt><dd>' + answer(row, row.k) + '</dd></div></dl>';
       const explanation = row.e ? format(row.e) : '';
       return '<li value="' + (i + 1) + '" class="pa-question"><div class="pa-between"><span class="pa-state pa-review-' +
-        status + '">' + T[status] + '</span><strong>' + fmt.format(row.pts) + ' / ' + fmt.format(row.max) + '</strong></div>' +
+        status + '">' + T[status] + '</span><strong>' + points.format(row.pts) + ' / ' + points.format(row.max) + '</strong></div>' +
         '<div>' + format(row.q) + '</div>' + answers +
         '<details><summary>' + T.explanation + '</summary>' + (explanation || '<p>' + T.missing + '</p>') + '</details></li>';
+    }).join('') + '</ol>';
+  }
+
+  function comparisonStatus(before, after) {
+    if (before.pts < after.max && after.pts >= after.max) return 'fixed';
+    if (after.pts > before.pts) return 'improved';
+    if (after.pts < before.pts) return 'dropped';
+    return 'unchanged';
+  }
+  function comparison(rows, beforeRows, remainingOnly) {
+    const T = compareText, R = reviewText;
+    function cell(label, row, value) {
+      const status = reviewStatus({ ...row, mine: value.mine, pts: value.pts });
+      return '<div><dt>' + label + ' · ' + R[status] + '</dt><dd><strong>' + points.format(value.pts) + ' / ' +
+        points.format(row.max) + '</strong>' + (row.y === 'tf' ? '' : '<div>' + answer(row, value.mine) + '</div>') + '</dd></div>';
+    }
+    return '<ol class="pa-questions pa-review-questions pa-comparison-questions">' + rows.map((row, i) => {
+      if (remainingOnly && row.pts >= row.max) return '';
+      const before = beforeRows[i], status = comparisonStatus(before, row);
+      const explanation = row.e ? format(row.e) : '';
+      const statements = row.y === 'tf' ? '<ol type="a" class="pa-review-statements">' + row.o.map((option, j) => {
+        const a = before.mine[j], b = row.mine[j], k = row.k[j];
+        const state = a !== k && b === k ? 'fixed' : a === k && b !== k ? 'dropped' : b === k ? 'right' : 'wrong';
+        const change = state === 'fixed' ? T.fixed : state === 'dropped' ? T.backWrong : '';
+        return '<li>' + format(option) + '<p class="pa-meta">' + T.before + ' ' + tf(a) + ' · ' + T.after + ' ' + tf(b) + ' · ' + R.key + ' ' + tf(k) +
+          (change ? ' · <strong class="pa-compare-' + state + '">' + change + '</strong>' : '') + '</p></li>';
+      }).join('') + '</ol>' : '<div>' + R.key + ' ' + answer(row, row.k) + '</div>';
+      return '<li value="' + (i + 1) + '" class="pa-question" data-change="' + status + '"><div class="pa-between">' +
+        '<span class="pa-state pa-compare-' + status + '">' + T[status] + '</span>' +
+        '<small class="pa-meta">' + T.original + ' ' + before.number + (row.lt ? ' · ' + esc(row.lt) : '') + '</small></div><div>' + format(row.q) + '</div>' +
+        '<dl class="pa-review-answers">' + cell(T.before, row, before) + cell(T.after, row, row) + '</dl>' + statements +
+        '<details><summary>' + R.explanation + '</summary>' + (explanation || '<p>' + R.missing + '</p>') + '</details></li>';
     }).join('') + '</ol>';
   }
 
@@ -116,5 +156,5 @@
     window.addEventListener('afterprint', () => host.remove(), { once: true });
     window.print();
   }
-  window.lmFamilyPaper = { format, questions, answers, print, review, reviewStatus };
+  window.lmFamilyPaper = { format, questions, answers, print, review, reviewStatus, comparison, comparisonStatus };
 })();
