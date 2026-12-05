@@ -3,9 +3,22 @@
 const assert = require('node:assert/strict');
 const test = require('node:test');
 const { selectPaper } = require('../../assets/vietnam-mock-generator.js');
+const { markSelection } = require('../../assets/vietnam-mock-exam.js');
 const { collection } = require('../vietnam-math-bank.js');
 const { examGeneratedPools } = require('../exam-question-bank.js');
 const papers = require('../../data/exam-mock-vietnam.json');
+
+test('H-SCA awards full credit for every correct choice and half credit for one correct choice', () => {
+  const steps = [0, 50, 100];
+  const key = ['A', 'B', 'D'];
+  assert.equal(markSelection(key, steps, ['D', 'A', 'B']), 100);
+  assert.equal(markSelection(key, steps, ['B']), 50);
+  assert.equal(markSelection(key, steps, ['A', 'D']), 0);
+  assert.equal(markSelection(key, steps, ['A', 'B', 'C', 'D']), 0);
+  assert.equal(markSelection(key, steps, []), 0);
+  assert.equal(markSelection(['B', 'D'], steps, ['B', 'D']), 100);
+  assert.equal(markSelection(['B', 'D'], [0, 100], ['D']), 0);
+});
 
 test('new mock papers match the eight exam blueprints and only draw from the 1,000-question bank', () => {
   let state = 14;

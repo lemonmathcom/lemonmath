@@ -1,6 +1,19 @@
 (async () => {
   'use strict';
 
+  function markSelection(key, steps, answer) {
+    const correct = key.filter((choice) => answer.includes(choice)).length;
+    if (correct !== answer.length) return 0;
+    if (correct === key.length) return steps.at(-1);
+    // Intermediate scores describe explicitly credited subsets. The last entry is the full score.
+    return correct < steps.length - 1 ? steps[correct] : 0;
+  }
+
+  if (typeof module === 'object' && module.exports) {
+    module.exports = { markSelection };
+    return;
+  }
+
   const exam = document.querySelector('[data-mock-exam]');
   if (!exam) return;
 
@@ -206,8 +219,7 @@
     const blank = !answer.some((value) => value.trim());
     let earned = 0;
     if (selectable) {
-      const correct = key.filter((choice) => answer.includes(choice)).length;
-      if (correct === answer.length) earned = steps.length > 2 ? steps[correct] : correct === key.length ? max : 0;
+      earned = markSelection(key, steps, answer);
     } else {
       const correct = key.filter((value, index) => type === 'sa' ? sameNumber(answer[index], value) : answer[index] === value).length;
       earned = steps.length === key.length + 1 ? steps[correct] : correct === key.length ? max : 0;
