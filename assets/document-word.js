@@ -28,6 +28,8 @@ function paragraph(content, { style, center, keep, right, compact } = {}) {
   return `<w:p>${properties ? `<w:pPr>${properties}</w:pPr>` : ''}${content}</w:p>`;
 }
 
+const questionEndParagraph = '<w:p><w:pPr><w:keepNext w:val="0"/><w:spacing w:before="0" w:after="0" w:line="20" w:lineRule="exact"/><w:rPr><w:sz w:val="2"/></w:rPr></w:pPr></w:p>';
+
 const mathRun = (value, plain = false) => `<m:r>${plain ? '<m:rPr><m:sty m:val="p"/></m:rPr>' : ''}<m:t xml:space="preserve">${escape(value)}</m:t></m:r>`;
 const argument = (name, content = '') => `<m:${name}>${content}</m:${name}>`;
 function mathNode(node) {
@@ -321,7 +323,9 @@ function documentBody(sections, images, optionColumns, tableWidths) {
       // Large keep-with-next chains can strand the worksheet header on a page by itself.
       if (paragraphs.length > 24) return content;
       const last = paragraphs.at(-1)?.index ?? 0;
-      return keepWithNext(content.slice(0, last)) + content.slice(last);
+      // Word can carry the keep chain past a table even when its last cell is unlinked.
+      const end = content.endsWith('</w:tbl>') ? questionEndParagraph : '';
+      return keepWithNext(content.slice(0, last)) + content.slice(last) + end;
     }
     if (node.matches('.tq-part')) return paragraph(inlineContent(node, { bold: true }), { keep: true });
     if (node.matches('.tq-fields')) {
