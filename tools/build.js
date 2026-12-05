@@ -934,8 +934,11 @@ function contactBlock(lang) {
 function aboutPage(lang, page, dirFn) {
   dirFn = dirFn || aboutDir;
   const T = UI[lang], d = dirFn(lang), alt = dirFn(other(lang));
-  const body = '<article class="lesson about"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + pageActions(lang, d) + '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'about').replace('<p>[[contact]]</p>', () => contactBlock(lang)) + '\n</div></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.title + ' | ' + site.name, description: page.meta.description, body, math: false,
+  const family = dirFn === parentsDir && API_URL;
+  const dashboard = family ? '<section id="pa-app" class="pa-panel" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-journey="' + relDir(d, journeyDir(lang)) + '" aria-label="' + (lang === 'vi' ? 'Bảng theo dõi của gia đình' : 'Family learning dashboard') + '"><noscript><p>' + esc(T.noJs) + '</p></noscript></section>' : '';
+  const body = '<article class="lesson about"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + dashboard + pageActions(lang, d) + '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'about').replace('<p>[[contact]]</p>', () => contactBlock(lang)) + '\n</div></article>';
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family,
+    styles: family ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/parents.js'] : [],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
 }
 
@@ -1168,12 +1171,14 @@ function journeyPage(lang) {
   fs.mkdirSync(path.join(OUT, d), { recursive: true });
   fs.writeFileSync(path.join(OUT, d, 'lessons.json'), JSON.stringify(data));
   const body = '<article class="lesson about journey"><h1>' + esc(T.jrTitle) + '</h1>\n<p class="lead">' + esc(T.jrLead) + '</p>\n<p class="jr-more">🏟️ <a href="' + relDir(d, arenaDir(lang)) + '">' + esc(T.arTitle) + '</a>' + (API_URL ? ' · 👥 <a href="' + relDir(d, groupsDir(lang)) + '">' + esc(T.grTitle) + '</a>' : '') + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
+    (API_URL ? '<section id="jr-family" class="pa-panel" hidden></section>\n' : '') +
     '<section class="jr-sec jr-planner" id="jr-planner" aria-labelledby="jr-plan-title" hidden></section>\n' +
     '<div id="jr-app" data-api="' + esc(API_URL) + '" data-home="' + relDir(d, homeDir(lang)) + '" data-parents="' + relDir(d, parentsDir(lang)) +
     '" data-mocks="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '#lich-su"' +
     (API_URL ? ' data-classwork="' + relDir(d, homeworkDir(lang)) + '"' : '') + ' hidden></div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.jrTitle + ' | ' + site.name, description: T.jrDesc, body, math: true, noindex: true,
-    scripts: API_URL ? ['assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/journey.js'] : ['assets/journey-planner.js', 'assets/journey.js'] }), null, true);
+    styles: API_URL ? ['assets/family.css'] : [],
+    scripts: API_URL ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-journey.js', 'assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/journey.js'] : ['assets/journey-planner.js', 'assets/journey.js'] }), null, true);
 }
 
 function insightPage(lang) {

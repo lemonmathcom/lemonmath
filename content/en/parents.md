@@ -24,7 +24,11 @@ You do not need to mark anything. Sit with your child for five minutes, ask them
 
 The [My learning journey](../my-progress/) page shows what your child should learn next, which lessons are due for review, their scores over time, and which kinds of questions they handle well or still find hard. On the device your child uses, just open the page.
 
-To follow along on your own phone, press "Save with a learning code" together on your child's device. Then, on your phone, open My learning journey, choose "Parents: follow my child" and type the code. You can only look; nothing of your child's changes.
+To follow along from your device, save the journey on your child's device with a learning code. Then open **Work from your parents** and create a **parent code**. Enter it at the top of this page. Each child has their own code. They can replace the code or stop sharing from My learning journey.
+
+In **Assign work**, choose a child and select **Existing lesson**, **Worksheet** or **Timed test**. For a worksheet or test, choose the grade, topic, number of questions and due date. A timed test also has a time limit. You can print the worksheet or test after assigning it. Your child opens **My learning journey** to complete the work and receive a score. Each week, pick one lesson to review together and one specific achievement to celebrate.
+
+If a teacher assigns work through Lemonmath, your child can open **Share class results** in My learning journey. They enter their student code or paste their personal results link, then enter their 4-digit PIN and agree to share. You can see test scores, homework completion and overdue work under **Class results**. Your child can unlink a class at any time.
 
 ## Start a family study group
 

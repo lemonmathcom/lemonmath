@@ -118,7 +118,7 @@
   var journal = (function () {
     var LESSON = (($('#done-btn') || { getAttribute: function () { return ''; } }).getAttribute('data-lesson')) || '';
     var API = ($('meta[name="lm-api"]') || { getAttribute: function () { return ''; } }).getAttribute('content') || '';
-    var syncT = null;
+    var syncT = null, syncing = null;
     function read(k, def) { try { var x = JSON.parse(lsGet(k) || 'null'); return x == null ? def : x; } catch (e) { return def; } }
     function rid() { return Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); }
     function doc() {
@@ -139,19 +139,32 @@
     }
     function sync(now) {
       clearTimeout(syncT);
+      syncT = null;
       var code = lsGet('lm-code');
       if (!code || !API || !window.fetch) return Promise.resolve(null);
       var go = function () {
-        return fetch(API + '/v1/journey/sync', { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ code: code, data: doc() }) })
+        if (lsGet('lm-code') !== code) return Promise.resolve(null);
+        if (syncing) return syncing.then(go);
+        var sent = JSON.stringify(doc()), body = '{"code":' + JSON.stringify(code) + ',"data":' + sent + '}';
+        syncing = fetch(API + '/v1/journey/sync', {
+          method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: body, keepalive: new Blob([body]).size <= 64000
+        })
           .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
           .then(function (x) {
-            if (x.s === 200 && x.j.data) { apply(x.j.data); lsSet('lm-synced', String(Date.now())); return x.j; }
+            if (lsGet('lm-code') !== code) return null;
+            if (x.s === 200 && x.j.data) {
+              // A result or tick added during the request is still waiting to be sent.
+              if (JSON.stringify(doc()) === sent) apply(x.j.data);
+              lsSet('lm-synced', String(Date.now()));
+              return x.j;
+            }
             if (x.s === 404) { lsSet('lm-code', ''); }                 // the journey was deleted (here or on another device)
             return null;
-          }, function () { return null; });
+          }, function () { return null; }).finally(function () { syncing = null; });
+        return syncing;
       };
       if (now) return go();
-      syncT = setTimeout(go, 4000);
+      syncT = setTimeout(function () { syncT = null; go(); }, 4000);
       return Promise.resolve(null);
     }
     function add(e) {
@@ -168,6 +181,7 @@
     function tick(id, on) { var at = read('lm-done-at', {}); at[id] = on ? Date.now() : -Date.now(); lsSet('lm-done-at', JSON.stringify(at)); sync(); }
     // a device linked to a code picks up what was done on the others, at most every 15 minutes
     if (lsGet('lm-code') && Date.now() - +(lsGet('lm-synced') || 0) > 15 * 60e3) setTimeout(function () { sync(true); }, 1500);
+    d.addEventListener('visibilitychange', function () { if (d.hidden && syncT) sync(true); });
     return { add: add, tick: tick, doc: doc, apply: apply, sync: sync, api: API, lesson: LESSON, read: read };
   })();
   window.lmJournal = journal;

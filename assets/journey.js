@@ -357,6 +357,7 @@
   }
   function render() {
     if (planner) planner.hidden = !!viewing || !planner.firstElementChild;
+    if (window.lmFamilyJourney) window.lmFamilyJourney(viewing ? '' : ls('lm-code'), !!viewing, IDX, post, ls('lm-synced'));
     var doc = viewing ? viewing.doc : J.doc(), now = Date.now(), A = analyse(doc, now), out = '';
     var range = $('#jr-range', app);
     var focused = classwork && classwork.contains(d.activeElement) ? d.activeElement : null;
