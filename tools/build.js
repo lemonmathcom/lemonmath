@@ -938,7 +938,7 @@ function aboutPage(lang, page, dirFn) {
   const dashboard = family ? '<section id="pa-app" class="pa-panel" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-journey="' + relDir(d, journeyDir(lang)) + '" aria-label="' + (lang === 'vi' ? 'Bảng theo dõi của gia đình' : 'Family learning dashboard') + '"><noscript><p>' + esc(T.noJs) + '</p></noscript></section>' : '';
   const body = '<article class="lesson about"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + dashboard + pageActions(lang, d) + '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'about').replace('<p>[[contact]]</p>', () => contactBlock(lang)) + '\n</div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family,
-    styles: family ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/parents.js'] : [],
+    styles: family ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/parents.js'] : [],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
 }
 

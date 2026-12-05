@@ -12,6 +12,7 @@
     confirmFirst: 'Bạn và bố mẹ đã đồng ý dùng mã này để chia sẻ điểm tự học, tiến độ và kết quả của các lớp đã liên kết?',
     empty: 'Chưa có bài bố mẹ giao.', instructions: 'Mở bài cần làm. Với bài học có sẵn, nộp bài kiểm tra của bài học để ghi nhận hoàn thành.',
     previous: 'Bài đã hoàn thành', due: 'Hạn nộp', pending: 'Chưa làm', overdue: 'Quá hạn', done: 'Hoàn thành', late: 'Nộp muộn',
+    plans: 'Kế hoạch ôn hằng tuần', progress: (n, max) => n + '/' + max + ' bài hoàn thành',
     unknown: 'Bài học', load: 'Đang tải bài giao…', error: 'Chưa tải được bài giao. Hãy thử cập nhật lại.',
     classes: 'Chia sẻ kết quả lớp học', classHelp: 'Nhập mã học sinh hoặc dán đường dẫn kết quả cá nhân. Dùng PIN 4 số em nhập khi nộp bài.',
     classEnable: 'Tạo mã phụ huynh để bắt đầu chia sẻ kết quả lớp học.', classNone: 'Chưa liên kết lớp nào.',
@@ -36,6 +37,7 @@
     confirmFirst: 'Have you and your parents agreed to use this code to share your practice scores, progress and results from any linked classes?',
     empty: 'Your parents have not assigned any work yet.', instructions: 'Open the assigned work. For an existing lesson, submit its quiz to complete the assignment.',
     previous: 'Completed work', due: 'Due', pending: 'To do', overdue: 'Overdue', done: 'Completed', late: 'Submitted late',
+    plans: 'Weekly study plans', progress: (n, max) => n + '/' + max + ' assignments completed',
     unknown: 'Lesson', load: 'Loading assignments…', error: 'Assignments could not be loaded. Try refreshing.',
     classes: 'Share class results', classHelp: 'Enter your student code or paste your personal results link. Use the 4-digit PIN you use to submit class assignments.',
     classEnable: 'Create a parent code to start sharing class results.', classNone: 'No classes linked yet.',
@@ -85,6 +87,16 @@
         '<div class="pa-actions"><button class="btn" type="submit">' + T.classLink + '</button></div></form>' : '<p>' + T.classEnable + '</p>') +
       '<p class="pa-status" role="status" id="pa-class-status"></p></details>';
   }
+  function weeklyPlans(plans) {
+    if (!plans.length) return '';
+    return '<section class="pa-section pa-week-plan"><h3>' + T.plans + '</h3>' + plans.map(function (plan) {
+      var progress = T.progress(plan.completed, plan.total);
+      var range = date.format(plan.week_start) + ' – ' + date.format(plan.week_start + 6 * 864e5);
+      return '<details class="pa-plan"' + (plan.week_start === result.week_start ? ' open' : '') + '><summary>' + range + ' · ' + progress + '</summary>' +
+        '<p>' + esc(plan.goal) + '</p><progress max="' + plan.total + '" value="' + plan.completed + '" aria-label="' + progress + '"></progress>' +
+        list(plan.steps.filter(function (item) { return item.status !== 'cancelled'; })) + '</details>';
+    }).join('') + '</section>';
+  }
   function render(message) {
     var classOpen = !!host.querySelector('.pa-classes[open]');
     var heading = '<h2>' + T.title + '</h2>';
@@ -94,9 +106,14 @@
     }
     var out = heading;
     if (result) {
-      var open = result.work.filter(function (item) { return !item.completed_at; });
-      var done = result.work.filter(function (item) { return item.completed_at; }).reverse();
-      out += open.length ? '<p>' + T.instructions + '</p>' + list(open) : '<p>' + T.empty + '</p>';
+      var plans = (result.plans || []).filter(function (plan) { return plan.week_start >= result.week_start; });
+      var planned = new Set(plans.map(function (plan) { return plan.id; }));
+      var work = result.work.filter(function (item) { return !planned.has(item.plan_id); });
+      var open = work.filter(function (item) { return !item.completed_at; });
+      var done = work.filter(function (item) { return item.completed_at; }).reverse();
+      out += open.length || plans.length ? '<p>' + T.instructions + '</p>' : '<p>' + T.empty + '</p>';
+      out += weeklyPlans(plans);
+      if (open.length) out += list(open);
       if (done.length) out += '<details><summary>' + T.previous + ' (' + done.length + ')</summary>' + list(done) + '</details>';
       var parentUrl = document.getElementById('jr-app').dataset.parents;
       out += '<details class="pa-share"' + (exposed ? ' open' : '') + '><summary>' + (result.linked ? T.shared : T.link) + '</summary><p>' + T.lead + '</p>' +

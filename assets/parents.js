@@ -733,7 +733,21 @@
     }
     const focused = app.querySelector('#pa-topics-body')?.contains(document.activeElement);
     drawTopicPanel();
+    drawWeeklyPlan();
     if (focused) app.querySelector('[name="progressTopic"]')?.focus();
+  }
+  function drawWeeklyPlan() {
+    const host = app.querySelector('#pa-week-plan'), owner = current;
+    if (!host || !owner?.data?.week_start) return;
+    const { now, week_start: monday, plans } = owner.data;
+    window.lmFamilyPlan?.mount(host, {
+      owner, name: profileName(owner), now, monday, plans, lessons, weakLessons: owner.data.review, work: owner.data.work,
+      topics: topicState?.owner === owner ? topicState.topics : [],
+      post: (action, body) => post(action, { ...body, code: owner.code }),
+      isCurrent: () => current === owner,
+      refresh: () => view(owner)
+    });
+    if (busy) lockControls(true);
   }
   function prepareReview(result, id, classId, indexes, title = result.title) {
     const rows = indexes.slice(0, MAX_PAPER).map((index) => result.review[index]).map((item) => ({
@@ -776,6 +790,7 @@
         <div class="pa-actions">${button('add', T.add)}${button('refresh', T.refresh)}${button('remove', T.remove)}${data && catalog.length ? button('assign', T.addWork, true) : ''}</div></div>` : ''}
       ${addForm()}<p class="pa-status" role="status">${esc(message || current?.error || '')}</p>
       ${data ? `<p class="pa-meta">${T.synced} ${time.format(data.at)}${!catalogReady ? ` · ${T.catalogError}` : ''}</p>${assignmentForm(data)}${submissionPanel()}${feedback(data)}
+        <section class="pa-section pa-week-plan" id="pa-week-plan"></section>
         <div class="pa-section"><label class="pa-select">${T.week}<select name="week">${data.weeks.map((w, i) => option(i, weekName(w), w === selected)).join('')}</select></label></div>
         ${stats(data, selected)}<section class="pa-section" id="pa-topics" aria-labelledby="pa-topics-title"><h3 id="pa-topics-title">${T.topicProgress}</h3>
           <p class="pa-meta">${T.topicScope}</p><div id="pa-topics-body"></div></section>
@@ -785,6 +800,7 @@
     else if (preview) preview = undefined;
     activeForm = form ? { owner: current, id: edit, form: restore || form } : undefined;
     drawTopicPanel();
+    drawWeeklyPlan();
     lockControls(busy);
   }
   function selectProfile(p) {

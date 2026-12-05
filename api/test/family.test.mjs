@@ -106,13 +106,23 @@ test('siblings receive separate worksheets and timed tests which are marked on t
     db.exec(readFileSync(new URL(file, migrations), 'utf8'));
   }
   const env = { PEPPER: 'test-only-pepper-for-family', DB: {
-    batch: async (statements) => Promise.all(statements.map((statement) => statement.run())),
+    async batch(statements) {
+      db.exec('BEGIN');
+      try {
+        const results = statements.map((statement) => statement.run());
+        db.exec('COMMIT');
+        return results;
+      } catch (error) {
+        db.exec('ROLLBACK');
+        throw error;
+      }
+    },
     prepare(sql) {
       const statement = db.prepare(sql);
       return { bind: (...args) => ({
         first: async () => statement.get(...args),
         all: async () => ({ results: statement.all(...args) }),
-        run: async () => ({ meta: statement.run(...args) })
+        run: () => ({ meta: statement.run(...args) })
       }) };
     }
   } };
@@ -240,8 +250,51 @@ test('siblings receive separate worksheets and timed tests which are marked on t
   assert.equal(new Set(page.attempts.concat(tail.attempts).map((item) => item.id)).size, 13);
   assert.equal(tail.next, null);
 
+  const schedule = {
+    code: first.parent, week: '2026-12-07', goal: 'Sửa lỗi phân số và ôn bài học',
+    request_id: 'c'.repeat(24),
+    steps: [
+      { date: '2026-12-07', title: 'Ôn câu tính sai', source: { id: original.id, submitted_at: old.submitted_at, indexes: [1] } },
+      { date: '2026-12-09', lesson: 'weekly-quiz' }
+    ]
+  };
+  await post('family/plan-assign', { ...schedule, code: second.parent }, 409);
+  await post('family/plan-assign', { ...schedule, steps: [{ date: '2026-12-06', lesson: 'weekly-quiz' }] }, 400);
+  await post('family/assign', { code: first.parent, lesson: 'weekly-quiz', due });
+  assert.equal((await post('family/plan-assign', schedule, 409)).error, 'plan_lesson_conflict');
+  let inbox = await post('family/inbox', { code: first.student });
+  assert.deepEqual(inbox.plans, []);
+  assert.ok(!inbox.work.some((item) => item.title === schedule.steps[0].title));
+  await post('family/cancel', { code: first.parent, id: inbox.work.find((item) => item.lesson_id === 'weekly-quiz').id });
+  await Promise.all([post('family/plan-assign', schedule), post('family/plan-assign', schedule)]);
+  await post('family/plan-assign', { ...schedule, goal: 'Khác' }, 409);
+  const [plan] = (await post('family/inbox', { code: first.student })).plans;
+  assert.deepEqual([plan.goal, plan.completed, plan.total], [schedule.goal, 0, 2]);
+  assert.deepEqual(plan.steps.map((item) => item.plan_id), [plan.id, plan.id]);
+  assert.deepEqual((await post('family/view', { code: second.parent })).plans, []);
+  await post('family/plan-goal', { code: second.parent, id: plan.id, goal: 'Khác' }, 404);
+  await post('family/plan-goal', { code: first.parent, id: plan.id, goal: 'Làm hai bài để ôn phân số' });
+  await post('family/edit', { code: first.parent, id: plan.steps[1].id, due: '2026-12-14' }, 409);
+  const [reviewStep] = plan.steps;
+  const openReview = await post('family/paper-open', { code: first.student, id: reviewStep.id });
+  assert.equal(openReview.items.length, 1);
+  assert.equal(openReview.items[0].k, undefined);
+  await post('family/paper-submit', { code: first.student, id: reviewStep.id, answers: { 0: 'C' } });
+  const planReview = await post('family/paper-review', { code: first.parent, id: reviewStep.id });
+  assert.deepEqual([planReview.comparison.before, planReview.comparison.after], [0, 10]);
+  let [updated] = (await post('family/view', { code: first.parent })).plans;
+  assert.deepEqual([updated.goal, updated.completed, updated.total], ['Làm hai bài để ôn phân số', 1, 2]);
+  now = Date.parse('2026-12-10T10:00:00+07:00');
+  [updated] = (await post('family/inbox', { code: first.student })).plans;
+  assert.equal(updated.steps[1].status, 'overdue');
+  await post('journey/sync', { code: first.student, data: { log: [{ id: 'planned01', l: 'weekly-quiz', g: 9, m: 10, t: now, k: 'quiz' }] } });
+  [updated] = (await post('family/view', { code: first.parent })).plans;
+  assert.deepEqual([updated.completed, updated.total, updated.steps[1].status], [2, 2, 'late']);
+
   db.prepare('DELETE FROM family_assignments WHERE id = ?').run(original.id);
   assert.deepEqual((await post('family/paper-review', { code: first.parent, id: redoId })).comparison, compared.comparison);
+  await post('journey/delete', { code: first.student });
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM family_week_plans').get().n, 0);
 });
 
 test('topic progress uses each topic’s own marks, resolves fixed questions and targets continuing mistakes', () => {

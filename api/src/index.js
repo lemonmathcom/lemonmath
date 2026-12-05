@@ -1242,7 +1242,7 @@ async function familyPaper(env, id, body, action, now) {
 
 async function familyAssignments(env, id) {
   const { results } = await env.DB.prepare(`SELECT id, lesson_id, note, created_at, due_at, cancelled_at, completed_at,
-    score, kind, title, duration_min, started_at, review_source_id FROM family_assignments WHERE journey_id = ? ORDER BY due_at, created_at DESC, id`)
+    score, kind, title, duration_min, started_at, review_source_id, plan_id FROM family_assignments WHERE journey_id = ? ORDER BY due_at, created_at DESC, id`)
     .bind(id).all();
   return results;
 }
@@ -1427,6 +1427,86 @@ async function parentClassReview(env, key, classId, id, now) {
   return json({ title: row.title, grade: row.bank, ...result, follow_ups: await followUpPapers(env, key, id, classId) });
 }
 
+const familyWeekStart = (now) => reportWeeks(now).at(-1).start;
+const familyDate = (date) => {
+  if (typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return NaN;
+  const at = Date.parse(date + 'T00:00:00+07:00');
+  return Number.isFinite(at) && vnDay(at) === date ? at : NaN;
+};
+
+async function familyPlans(env, id, work, now) {
+  const { results } = await env.DB.prepare(`SELECT id, week_start, goal FROM family_week_plans WHERE journey_id = ? ORDER BY week_start DESC`)
+    .bind(id).all();
+  return results.map((plan) => {
+    const steps = work.filter((item) => item.plan_id === plan.id).map((item) => familyWork(item, now));
+    return { ...plan, steps, total: steps.length, completed: steps.filter((item) => item.completed_at).length };
+  }).filter((plan) => plan.total);
+}
+
+async function familyPlanStep(env, key, step, now, monday) {
+  const date = familyDate(step?.date), end = date + DAY;
+  if (!Number.isFinite(date) || date < monday || date >= monday + 7 * DAY || end <= now) fail(400, 'plan_date');
+  if (!step.source) {
+    if (!okId(step.lesson)) fail(400, 'bad_lesson');
+    return { end, lesson: step.lesson, kind: 'lesson' };
+  }
+  const { id, indexes, submitted_at } = step.source;
+  if (!okId(id) || !Array.isArray(indexes) || !indexes.length || indexes.length > 20 ||
+      new Set(indexes).size !== indexes.length || indexes.some((i) => !Number.isInteger(i) || i < 0)) fail(400, 'bad_review_source');
+  const previous = await familyPaperSubmission(env, key, id, now);
+  const review = previous?.result.review;
+  if (!review || previous.result.submitted_at !== submitted_at || indexes.some((i) => !review[i] || review[i].pts >= review[i].max)) {
+    fail(409, 'comparison_unavailable');
+  }
+  const items = indexes.map((i) => {
+    const { mine, pts, max, ...question } = review[i];
+    return question;
+  });
+  return { end, kind: 'worksheet', paper: JSON.stringify(items), title: clean(step.title, 90) || previous.row.title,
+    sourceId: id, baseline: JSON.stringify({ title: previous.row.title, submitted_at, questions: baselineQuestions(review, indexes) }) };
+}
+
+async function createFamilyPlan(env, key, journeyId, body, now) {
+  const monday = familyDate(body.week), current = familyWeekStart(now);
+  if (monday !== current && monday !== current + 7 * DAY) fail(400, 'plan_week');
+  if (!Array.isArray(body.steps) || !body.steps.length || body.steps.length > 7) fail(400, 'plan_steps');
+  const goal = clean(body.goal, 200);
+  if (!goal) fail(400, 'plan_goal');
+  const request = typeof body.request_id === 'string' && /^[a-f0-9]{24}$/.test(body.request_id) ? body.request_id : '';
+  const id = request ? (await hmac(env, 'family-plan:' + JSON.stringify([journeyId, request, monday, goal, body.steps]))).slice(0, 32) : randId();
+  const existing = await env.DB.prepare('SELECT id FROM family_week_plans WHERE journey_id = ? AND week_start = ?').bind(journeyId, monday).first();
+  if (existing?.id === id) return json({ ok: true });
+  if (existing) fail(409, 'plan_exists');
+  const steps = await Promise.all(body.steps.map((step) => familyPlanStep(env, key, step, now, monday)));
+  const lessonIds = steps.flatMap((step) => step.lesson ? [step.lesson] : []);
+  if (new Set(lessonIds).size !== lessonIds.length) fail(409, 'plan_lesson_conflict');
+  const insert = env.DB.prepare(`INSERT INTO family_week_plans (id, journey_id, week_start, goal, created_at)
+    SELECT ?, j.id, ?, ?, ? FROM journeys j WHERE j.parent_key = ?
+      AND (SELECT COUNT(*) FROM family_assignments WHERE journey_id = j.id) <= ?
+    ON CONFLICT DO NOTHING`).bind(id, monday, goal, now, key, FAMILY_MAX - steps.length);
+  const writes = steps.map((step, index) => {
+    const workId = id + '-' + (index + 1);
+    return env.DB.prepare(`INSERT INTO family_assignments (id, journey_id, lesson_id, created_at, due_at, kind, title, paper,
+        review_source_id, review_baseline, plan_id)
+      SELECT ?, p.journey_id, ?, ?, ?, ?, ?, ?, ?, ?, p.id
+      FROM family_week_plans p JOIN journeys j ON p.journey_id = j.id
+      WHERE p.id = ? AND j.parent_key = ?
+      ON CONFLICT(id) DO NOTHING`).bind(workId, step.lesson || 'family-' + workId, now, step.end, step.kind,
+        step.title || null, step.paper || null, step.sourceId || null, step.baseline || null, id, key);
+  });
+  try {
+    const [created] = await env.DB.batch([insert, ...writes]);
+    if (created.meta.changes) return json({ ok: true });
+  } catch (error) {
+    if (/UNIQUE constraint failed: family_assignments\.journey_id, family_assignments\.lesson_id/.test(error.message)) fail(409, 'plan_lesson_conflict');
+    throw error;
+  }
+  const currentPlan = await env.DB.prepare(`SELECT p.id FROM family_week_plans p JOIN journeys j ON p.journey_id = j.id
+    WHERE p.week_start = ? AND j.parent_key = ?`).bind(monday, key).first();
+  if (currentPlan?.id === id) return json({ ok: true });
+  fail(409, currentPlan ? 'plan_exists' : 'assignment_conflict');
+}
+
 async function family(req, env, action) {
   const b = await readBody(req, action === 'assign' ? 600e3 : 4096), now = Date.now();
   if (['connect', 'revoke', 'inbox', 'class-link', 'class-unlink', 'paper-open', 'paper-save', 'paper-submit'].includes(action)) {
@@ -1437,7 +1517,8 @@ async function family(req, env, action) {
       await finishFamilyTests(env, id, now);
       const [assignments, classes] = await Promise.all([familyAssignments(env, id), familyClassOptions(env, id)]);
       const work = assignments.filter((item) => !item.cancelled_at);
-      return json({ linked: !!row.parent_key, work: work.map((item) => familyWork(item, now)), classes, now });
+      const plans = await familyPlans(env, id, assignments, now);
+      return json({ linked: !!row.parent_key, work: work.map((item) => familyWork(item, now)), classes, plans, week_start: familyWeekStart(now), now });
     }
     if (action === 'class-link' || action === 'class-unlink') {
       if (action === 'class-link') {
@@ -1457,12 +1538,22 @@ async function family(req, env, action) {
     return json({ linked: !!key, code: code ? code.match(/.{4}/g).join('-') : null });
   }
 
-  if (!['view', 'assign', 'edit', 'cancel', 'paper-preview', 'paper-review', 'class-review', 'topics'].includes(action)) fail(404, 'not_found');
+  if (!['view', 'assign', 'edit', 'cancel', 'paper-preview', 'paper-review', 'class-review', 'topics', 'plan-assign', 'plan-goal'].includes(action)) fail(404, 'not_found');
   const code = codeOf(b.code);
   if (!/^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{20}$/.test(code)) fail(400, 'bad_parent_code');
   const key = await hmac(env, 'family:' + code);
   const row = await env.DB.prepare('SELECT id, data, updated_at FROM journeys WHERE parent_key = ?').bind(key).first();
   if (!row) fail(404, 'no_family');
+  if (action === 'plan-assign') return createFamilyPlan(env, key, row.id, b, now);
+  if (action === 'plan-goal') {
+    const goal = clean(b.goal, 200);
+    if (!goal) fail(400, 'plan_goal');
+    const updated = await env.DB.prepare(`UPDATE family_week_plans SET goal = ? WHERE id = ?
+        AND week_start >= ? AND journey_id = (SELECT id FROM journeys WHERE parent_key = ?)`)
+      .bind(goal, typeof b.id === 'string' ? b.id : '', familyWeekStart(now), key).run();
+    if (!updated.meta.changes) fail(404, 'plan_unavailable');
+    return json({ ok: true });
+  }
   if (action === 'topics') {
     await finishFamilyTests(env, row.id, now);
     return familyTopicPage(env, key, b.before);
@@ -1483,7 +1574,8 @@ async function family(req, env, action) {
     await finishFamilyTests(env, row.id, now);
     const doc = cleanDoc(JSON.parse(row.data));
     const [work, classes] = await Promise.all([familyAssignments(env, row.id), familyClassReports(env, row.id, now)]);
-    return json({ nick: doc.nick, at: row.updated_at, now, ...familyReport(doc, work, now), classes });
+    const plans = await familyPlans(env, row.id, work, now);
+    return json({ nick: doc.nick, at: row.updated_at, now, ...familyReport(doc, work, now), classes, plans, week_start: familyWeekStart(now) });
   }
 
   let result;
@@ -1501,7 +1593,9 @@ async function family(req, env, action) {
       if (!okId(b.id)) fail(400, 'bad_assignment');
       result = await env.DB.prepare(`UPDATE family_assignments SET due_at = ?, note = ?
         WHERE id = ? AND journey_id = (SELECT id FROM journeys WHERE parent_key = ?)
-          AND completed_at IS NULL AND cancelled_at IS NULL AND started_at IS NULL`).bind(end, note, b.id, key).run();
+          AND completed_at IS NULL AND cancelled_at IS NULL AND started_at IS NULL
+          AND (plan_id IS NULL OR EXISTS (SELECT 1 FROM family_week_plans p WHERE p.id = plan_id AND ? > p.week_start AND ? <= p.week_start + ?))`)
+        .bind(end, note, b.id, key, end, end, 7 * DAY).run();
     } else if (b.kind === 'worksheet' || b.kind === 'family-test') {
       if (!Array.isArray(b.items) || b.items.length > 20) fail(400, 'bad_items');
       const items = cleanItems(b.items).map((item, i) => {
@@ -1894,6 +1988,7 @@ async function cleanup(env) {
     env.DB.prepare('DELETE FROM mail_log WHERE at < ?').bind(now - 2 * DAY),
     env.DB.prepare('DELETE FROM journeys WHERE updated_at < ?').bind(now - J_IDLE),
     env.DB.prepare('DELETE FROM family_assignments WHERE MAX(due_at, COALESCE(cancelled_at, 0), COALESCE(completed_at, 0)) < ?').bind(now - FAMILY_KEEP),
+    env.DB.prepare('DELETE FROM family_week_plans WHERE NOT EXISTS (SELECT 1 FROM family_assignments a WHERE a.plan_id = family_week_plans.id)'),
     env.DB.prepare('DELETE FROM rate WHERE until < ?').bind(now),
     // study groups: members away for 60 days leave, quiet groups go after 90 days, a group without its leader gets a new one
     env.DB.prepare('DELETE FROM group_members WHERE seen_at < ?').bind(now - G_MEMBER_IDLE),

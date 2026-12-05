@@ -34,6 +34,8 @@ Khi con nộp phiếu được tạo từ các câu chưa đạt, chọn **So s�
 
 Mở **Tiến bộ theo chủ đề** để xem điểm của từng chủ đề qua các phiếu và đề con đã nộp. Bảng ghi nhận câu con đã sửa và chỉ ra câu hoặc ý đúng/sai còn sai lặp lại. Bố mẹ có thể mở bài làm gần nhất hoặc soạn một phiếu ôn tiếp từ những câu con vẫn chưa đạt trong chủ đề đó.
 
+Trong **Kế hoạch ôn hằng tuần**, chọn từng con, đặt mục tiêu và số bài cho tuần này hoặc tuần tới. Lemonmath gợi ý phiếu từ các câu chưa đạt, ưu tiên chủ đề cần ôn và lỗi lặp lại. Bố mẹ có thể đổi ngày, chọn bài theo lớp, xem trước rồi giao cả lịch một lần. Con mở kế hoạch trong **Hành trình học**. Bảng Phụ huynh ghi nhận số bài đã hoàn thành và hiện bài nào quá hạn hoặc nộp muộn.
+
 Nếu thầy cô giao bài qua Lemonmath, con có thể mở **Chia sẻ kết quả lớp học** trong Hành trình học. Con nhập mã học sinh hoặc dán đường dẫn kết quả cá nhân, rồi dùng PIN 4 số và xác nhận đồng ý chia sẻ. Bố mẹ xem điểm kiểm tra, tỉ lệ nộp bài và bài quá hạn ở mục **Kết quả từ lớp học**. Con có thể gỡ liên kết bất cứ lúc nào.
 
 Chi tiết bài của lớp hiện theo lịch mở đáp án của thầy cô và trong thời gian lớp còn lưu bài làm.
