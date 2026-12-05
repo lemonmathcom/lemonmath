@@ -62,7 +62,18 @@
     return [...groups.values()];
   }
 
-  const api = { summarize, reviewGroups };
+  function weekRecap(week, work, plan, now) {
+    const end = Math.min(week.end, now + 1);
+    const closed = now >= week.end;
+    const done = (item) => item.completed_at != null && item.completed_at < end;
+    const due = work.filter((item) => item.due_at > week.start && item.due_at <= week.end && item.created_at < end &&
+      (item.cancelled_at ? item.cancelled_at >= end : item.status !== 'cancelled'));
+    const completed = plan?.steps.filter(done).length || 0;
+    const status = !plan ? 'none' : completed >= plan.total ? 'met' : closed ? 'missed' : 'active';
+    return { end, closed, completed, status, missing: due.filter((item) => !done(item)) };
+  }
+
+  const api = { summarize, reviewGroups, weekRecap };
   if (typeof module === 'object') module.exports = api;
   else root.lmFamilyTopics = api;
 })(globalThis);

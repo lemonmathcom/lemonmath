@@ -297,6 +297,27 @@ test('siblings receive separate worksheets and timed tests which are marked on t
   assert.equal(db.prepare('SELECT COUNT(*) AS n FROM family_week_plans').get().n, 0);
 });
 
+test('weekly summaries keep the week-end cutoff when work is submitted or cancelled later', () => {
+  const start = Date.parse('2026-11-30T00:00:00+07:00');
+  const end = Date.parse('2026-12-07T00:00:00+07:00');
+  const work = [
+    { id: 'submitted', created_at: start - 1, due_at: end, completed_at: end - 1 },
+    { id: 'late', created_at: start, due_at: end, completed_at: end, status: 'late' },
+    { id: 'cancelled-during', created_at: start, due_at: end, cancelled_at: end - 1, status: 'cancelled' },
+    { id: 'cancelled-after', created_at: start, due_at: end, cancelled_at: end, status: 'cancelled' },
+    { id: 'assigned-after', created_at: end, due_at: end },
+    { id: 'next-week', created_at: start, due_at: end + 1 }
+  ];
+  const week = { start, end };
+  const plan = { steps: work.slice(0, 2), total: 2 };
+  const closed = topics.weekRecap(week, work, plan, end + 1);
+  assert.deepEqual([closed.closed, closed.status, closed.completed], [true, 'missed', 1]);
+  assert.deepEqual(closed.missing.map((item) => item.id), ['late', 'cancelled-after']);
+  assert.equal(topics.weekRecap(week, work, plan, end - 1).status, 'active');
+  assert.equal(topics.weekRecap(week, work, { steps: [work[0]], total: 1 }, end + 1).status, 'met');
+  assert.equal(topics.weekRecap(week, work, null, end + 1).status, 'none');
+});
+
 test('topic progress uses each topic’s own marks, resolves fixed questions and targets continuing mistakes', () => {
   const topic = (item) => ({ key: item.topic_id, title: item.topic_id, grade: 'g6' });
   const q = (key, topic_id, index, earned, parts) => ({ key, topic_id, index, earned, max: 1, parts });

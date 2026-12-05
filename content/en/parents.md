@@ -36,6 +36,8 @@ Open **Progress by topic** to see topic scores across submitted worksheets and t
 
 In **Weekly study plan**, choose a child and set a goal and number of activities for this week or next. Lemonmath suggests worksheets from missed questions, prioritising topics that need review and repeated mistakes. Change the dates or choose lessons by grade, then preview and assign the whole plan. Your child can open it in **My learning journey**. The parent dashboard tracks completed, overdue and late work.
 
+In **End-of-week summary**, select a week for each child to compare completed work against the goal, see assignments missing when the week ended and find questions or statements they repeatedly missed. Work submitted after the week ended has its own status. Use **Suggest a plan** to open a draft based on mistakes still to review and lessons related to missing work. Edit the goal, dates and activities before assigning it.
+
 If a teacher assigns work through Lemonmath, your child can open **Share class results** in My learning journey. They enter their student code or paste their personal results link, then enter their 4-digit PIN and agree to share. You can see test scores, homework completion and overdue work under **Class results**. Your child can unlink a class at any time.
 
 Detailed class answers follow the teacher’s release time and are available while the class retains the submission.

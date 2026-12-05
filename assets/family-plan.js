@@ -7,6 +7,8 @@
     count: 'Số bài ôn trong tuần', grade: 'Lớp', day: 'Ngày ôn', task: 'Bài ôn', select: 'Chọn bài ôn',
     based: 'Lịch gợi ý dựa trên phiếu đã nộp và các bài kiểm tra của bài học. Bạn có thể đổi bài và ngày trước khi giao.',
     suggested: 'Phiếu từ câu chưa đạt', weak: 'Bài có điểm thấp lặp lại', lessons: 'Bài học có sẵn',
+    related: 'Bài cùng chủ đề với bài còn thiếu', draftOpen: 'Bạn đang sửa một bản nháp. Đóng bản nháp này để lấy gợi ý cho tuần khác.',
+    draftGoal: (titles) => titles.length ? 'Ôn lại ' + titles.join(', ') : 'Ôn tập và hoàn thành các bài trong kế hoạch',
     preview: 'Xem trước kế hoạch', back: 'Chỉnh sửa lịch', cancel: 'Đóng', updateGoal: 'Sửa mục tiêu', result: 'Xem bài nộp', comparison: 'So sánh trước và sau',
     assign: 'Giao cả kế hoạch', saved: 'Đã giao kế hoạch.', goalSaved: 'Đã lưu mục tiêu.',
     load: 'Đang lưu…', net: 'Chưa lưu được. Hãy thử lại.',
@@ -26,6 +28,8 @@
     count: 'Number of assignments this week', grade: 'Grade', day: 'Review date', task: 'Activity', select: 'Choose an activity',
     based: 'Suggestions use submitted worksheets, tests and lesson quiz scores. Change the activities or dates before assigning.',
     suggested: 'Worksheets from missed questions', weak: 'Lessons with repeated low scores', lessons: 'Existing lessons',
+    related: 'Lessons related to missing work', draftOpen: 'You are editing a draft. Close it to open suggestions for a different week.',
+    draftGoal: (titles) => titles.length ? 'Review ' + titles.join(', ') : 'Practise and complete the assignments in the plan',
     preview: 'Preview plan', back: 'Edit schedule', cancel: 'Close', updateGoal: 'Edit goal', result: 'View submission', comparison: 'Compare before and after',
     assign: 'Assign the whole plan', saved: 'Plan assigned.', goalSaved: 'Goal saved.',
     load: 'Saving…', net: 'Could not save. Please try again.',
@@ -51,26 +55,34 @@
   const opt = (id, label, selected) => `<option value="${esc(id)}"${selected ? ' selected' : ''}>${esc(label)}</option>`;
   const requestId = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (byte) => byte.toString(16).padStart(2, '0')).join('');
 
-  function mount(host, context) {
+  function mount(host, context, request) {
     let state = states.get(context.owner);
     if (!state) { state = {}; states.set(context.owner, state); }
     const { now, monday, plans, topics, lessons, weakLessons, work } = context;
     const weeks = [monday, monday + 7 * DAY].filter((week) => !plans.some((plan) => plan.week_start === week));
-    const ranked = topics.slice().sort((a, b) => Number(b.status === 'focus') - Number(a.status === 'focus'));
+    if (state.draft && !weeks.includes(state.draft.week) && !state.busy) { state.draft = null; state.confirm = false; }
+    const recommendation = state.draft ? state.draft.recommendation : request;
+    const ranked = (recommendation?.topics || topics).slice().sort((a, b) => Number(b.status === 'focus') - Number(a.status === 'focus'));
     const suggestions = new Map(ranked.flatMap((topic) =>
       window.lmFamilyTopics.reviewGroups(topic).slice(0, 2).map((group) => ['r:' + topic.key + ':' + group.id, {
-        title: T.reviewName(topic.title).slice(0, 90), group, grade: topic.grade
+        title: T.reviewName(topic.title).slice(0, 90), group, grade: topic.grade, topic: topic.title
       }])));
     const openLessons = new Set(work.filter((item) => item.kind === 'lesson' && ['pending', 'overdue'].includes(item.status)).map((item) => item.lesson_id));
     const weak = new Set(weakLessons.map((item) => item.lesson_id));
+    const carryTopics = new Set((recommendation?.missing || []).map((item) => lessons.get(item.lesson_id)?.topic.key).filter(Boolean));
+    const isRelated = (item) => carryTopics.has(item.topic.key);
     const grade = (id) => T.grade + ' ' + id.slice(1);
     const reviewOptions = (gradeId) => [...suggestions].filter(([, item]) => !item.grade || item.grade === gradeId);
     const lessonOptions = (gradeId) => [...lessons.values()].filter((item) => item.count && item.grade === gradeId && !openLessons.has(item.id));
+    const preferredLessons = (gradeId) => {
+      const options = lessonOptions(gradeId);
+      return options.filter((item) => weak.has(item.id)).concat(options.filter((item) => !weak.has(item.id) && isRelated(item)));
+    };
     function makeSteps(draft) {
       const first = Math.max(draft.week, Math.floor((now + VN) / DAY) * DAY - VN);
       const days = Math.round((draft.week + 7 * DAY - first) / DAY);
       const reviews = reviewOptions(draft.grade).map(([key]) => key);
-      const picked = reviews.concat(lessonOptions(draft.grade).filter((item) => weak.has(item.id)).map((item) => 'l:' + item.id));
+      const picked = reviews.concat(preferredLessons(draft.grade).map((item) => 'l:' + item.id));
       const used = new Set(draft.steps.slice(0, draft.count).map((step) => step.key));
       draft.steps = Array.from({ length: draft.count }, (_, i) => {
         const at = first + Math.floor(i * days / draft.count) * DAY;
@@ -89,7 +101,23 @@
         group(T.suggested, reviewOptions(state.draft.grade).map(([key, item]) =>
           opt(key, item.title + ' · ' + T.questions(item.group.indexes.length), key === step.key))) +
         group(T.weak, options.filter((item) => weak.has(item.id)).map(optionForLesson)) +
-        group(T.lessons, options.filter((item) => !weak.has(item.id)).map(optionForLesson));
+        group(T.related, options.filter((item) => !weak.has(item.id) && isRelated(item)).map(optionForLesson)) +
+        group(T.lessons, options.filter((item) => !weak.has(item.id) && !isRelated(item)).map(optionForLesson));
+    }
+    function start(week, recommendation) {
+      state.edit = null; state.confirm = false; state.message = '';
+      const reviewGrade = [...suggestions.values()].find((item) => item.grade)?.grade;
+      const lessonGrade = [...lessons.values()].find((item) => weak.has(item.id) || isRelated(item))?.grade;
+      const grade = (recommendation && (reviewGrade || lessonGrade)) || context.owner.grade || reviewGrade || lessonGrade || 'g1';
+      const available = 7 - (week === monday ? Math.floor((now - monday) / DAY) : 0);
+      const suggested = reviewOptions(grade).length + preferredLessons(grade).length;
+      const draft = { week, grade, goal: '', count: Math.min(3, available, recommendation ? suggested || 1 : 3), steps: [], recommendation };
+      makeSteps(draft);
+      if (recommendation) {
+        const titles = draft.steps.map(({ key }) => suggestions.get(key)?.topic || lessons.get(key.slice(2))?.topic.title).filter(Boolean);
+        draft.goal = T.draftGoal([...new Set(titles)]).slice(0, 200);
+      }
+      state.draft = draft;
     }
     function editor() {
       const draft = state.draft;
@@ -168,11 +196,7 @@
       if (!control || state.busy) return;
       switch (control.dataset.planAction) {
         case 'new':
-          state.edit = null; state.confirm = false; state.message = '';
-          state.draft = { week: weeks[0], grade: context.owner.grade || [...suggestions.values()].find((item) => item.grade)?.grade ||
-            lessons.get(weakLessons[0]?.lesson_id)?.grade || 'g1', goal: '',
-            count: Math.min(3, 7 - (weeks[0] === monday ? Math.floor((now - monday) / DAY) : 0)), steps: [] };
-          makeSteps(state.draft); render(); host.querySelector('[name="goal"]').focus();
+          start(weeks[0]); render(); host.querySelector('[name="goal"]').focus();
           break;
         case 'edit':
           state.draft = null; state.edit = control.dataset.id; state.goal = plans.find((plan) => plan.id === state.edit).goal;
@@ -209,11 +233,15 @@
       draft.request = requestId();
       state.confirm = true; render(); host.querySelector('h4').focus();
     };
-    if (state.draft && !weeks.includes(state.draft.week) && !state.busy) { state.draft = null; state.confirm = false; }
+    if (request && weeks.includes(request.week) && !state.busy) {
+      if (!state.draft) start(request.week, request);
+      else if (state.draft.week !== request.week) state.message = T.draftOpen;
+    }
     if (state.draft && !state.confirm && state.draft.steps.some((step) => !step.key)) makeSteps(state.draft);
     const focused = host.contains(document.activeElement) ? document.activeElement : null;
     render();
-    if (focused?.name) host.querySelector('[name="' + focused.name + '"]')?.focus();
+    if (request) (host.querySelector('[name="goal"]') || host.querySelector('h4'))?.focus();
+    else if (focused?.name) host.querySelector('[name="' + focused.name + '"]')?.focus();
   }
   window.lmFamilyPlan = { mount };
 })();

@@ -8,7 +8,7 @@ export function familyWork(row, now) {
   const { id, lesson_id, note, created_at, due_at, completed_at, score, cancelled_at, kind, title, duration_min, started_at, review_source_id, plan_id } = row;
   const status = cancelled_at ? 'cancelled' : completed_at ? (completed_at < due_at ? 'done' : 'late') :
     now >= due_at ? 'overdue' : 'pending';
-  return { id, lesson_id, note, created_at, due_at, completed_at, score, status, kind, title, duration_min, started_at, follow_up: !!review_source_id, plan_id };
+  return { id, lesson_id, note, created_at, due_at, completed_at, cancelled_at, score, status, kind, title, duration_min, started_at, follow_up: !!review_source_id, plan_id };
 }
 
 export function compareFamilyAttempts(after, before) {

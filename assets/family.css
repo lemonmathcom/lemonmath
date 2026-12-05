@@ -19,6 +19,8 @@
 .pa-toolbar, .pa-form, .pa-section { margin-top: 1.1rem; }
 .pa-week-plan { padding: 1rem; border: 1px solid var(--line); border-radius: .75rem; }
 .pa-week-plan .pa-status:empty { display: none; }
+.pa-week-recap section { margin: .85rem 0; }
+.pa-week-recap h4 { margin: 0 0 .35rem; }
 .pa-plan + .pa-plan { margin-top: .6rem; }
 .pa-plan progress { display: block; width: min(100%, 26rem); margin: .65rem 0; accent-color: currentColor; }
 .pa-plan-steps { padding-inline-start: 1.4rem; }
