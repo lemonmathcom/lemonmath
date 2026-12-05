@@ -354,7 +354,14 @@
     renderMath(query('solutions'));
     openSolution(location.hash);
     result.hidden = false;
-    if (focus) result.focus();
+    if (focus) {
+      // After the submit control disappears, WebKit may keep the old scroll position.
+      requestAnimationFrame(() => {
+        if (result.hidden) return;
+        result.focus({ preventScroll: true });
+        result.scrollIntoView({ block: 'start', behavior: 'instant' });
+      });
+    }
   }
 
   function finish(expired, focus = true) {
