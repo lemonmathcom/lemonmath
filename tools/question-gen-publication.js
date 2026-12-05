@@ -1,6 +1,7 @@
 'use strict';
 
 const { generateLesson, generateAdvancedLesson, generateLessonExpansion, primaryCoverage } = require('./question-gen.js');
+const { trueFalseBatches, BATCH } = require('./question-gen-true-false.js');
 
 const EXISTING_TARGET = 9312 * 3;
 const COVERAGE_PER_LESSON = 100;
@@ -78,6 +79,12 @@ function publicationBatches(grades) {
   }
   for (const entry of existing) {
     if (entry.extra.length) entry.batches.push(['tu-sinh-tang-cuong', 'Câu tự sinh tăng cường', entry.extra]);
+  }
+  for (const [lesson, items] of trueFalseBatches()) {
+    if (Object.hasOwn(primaryCoverage, lesson) || !output.has(lesson)) {
+      throw new Error('Mục bài cho chùm đúng/sai chưa hợp lệ: ' + lesson);
+    }
+    output.get(lesson).push([BATCH, 'Chùm đúng/sai tự sinh', items]);
   }
 
   // Finish each practice batch before the next one to preserve published prompts and anchors.

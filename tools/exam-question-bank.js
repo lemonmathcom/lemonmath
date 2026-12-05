@@ -5,7 +5,7 @@ const katex = require('katex');
 const { esc, render } = require('./render.js');
 const { exams: originalExams } = require('../data/question-bank-exams.json');
 const vietnamExams = require('../data/question-bank-vietnam.json');
-const { mockPages, topicPools, generatedMockPools, mockTitle, hasMock } = require('./vietnam-mock-exams.js');
+const { mockPages, topicPools, generatedMockPools, schoolGeneratedMocks, mockTitle, hasMock } = require('./vietnam-mock-exams.js');
 const mockTopics = require('../data/exam-mock-topics.json');
 const { collection, collectionId, collectionTitle } = require('./vietnam-math-bank.js');
 
@@ -122,7 +122,7 @@ function questionOptions(item, type, renderPart) {
   }).join('');
 }
 
-function examBankPages(lang, root, examRoot, journeyUrl) {
+function examBankPages(lang, root, examRoot, journeyUrl, schoolMocks) {
   const labels = WORDS[lang];
   const link = (href, title) => '<a href="' + esc(href) + '">' + esc(title) + '</a>';
   const linkList = (entries) => '<ul>' + entries.map((entry) => '<li>' + entry + '</li>').join('\n') + '</ul>';
@@ -194,11 +194,12 @@ function examBankPages(lang, root, examRoot, journeyUrl) {
       });
     }
   }
-  return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown, journeyUrl, practiceBank, collectionLink }));
+  return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown, journeyUrl, practiceBank, collectionLink, schoolMocks }));
 }
 
 module.exports = {
   examBankPages, examBankTitle: (lang) => WORDS[lang].title, collectionId, collectionTitle,
   examTopicPools: (lang, root) => topicPools(lang, root, WORDS[lang], bankQuestion, practiceBank, markdown),
-  examGeneratedPools: (lang, root) => generatedMockPools(lang, root, markdown, collection)
+  examGeneratedPools: (lang, root) => generatedMockPools(lang, root, markdown, collection),
+  schoolGeneratedPools: (bank) => schoolGeneratedMocks(bank, markdown)
 };

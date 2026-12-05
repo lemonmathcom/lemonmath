@@ -707,7 +707,9 @@ function generatedQuestions(grades) {
               code, grade: grade.n, type: item.type, title: `Câu ${i + 1} · Lemonmath`, anchor: `${prefix}-${n}`,
               tags: [{ marker: `Câu ${i + 1}`, lesson: rel, skill: item.dang, levels: [item.level] }],
               prompt: markup(item.q, code), options: item.opts.map((option) => optionMarkup(option, code)),
-              answers: [item.key], answerHtml: item.type === 'sa' ? optionMarkup(item.key, code) : undefined,
+              answers: [item.type === 'tf' ? [...item.key].map((flag, at) =>
+                'abcd'[at] + ') ' + (flag === 'T' ? 'Đúng' : 'Sai')).join(' · ') : item.key],
+              answerHtml: item.type === 'sa' ? optionMarkup(item.key, code) : undefined,
               explanation: markup(item.expl, code), sourceHref: href, sourceKind: 'generated'
             });
             titles[code] = `${lesson.vi} · Toán ${grade.n}`;

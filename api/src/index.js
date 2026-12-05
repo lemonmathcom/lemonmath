@@ -1674,8 +1674,9 @@ async function family(req, env, action) {
 
 /* A paper version is stored once per learning code. Submissions are immutable and
  * have a sequence for incremental sync, independent of the student's device clock. */
-const MOCK_PAPER = /^(hsa|vact|tsa|spt|h-sca|v-sat|sp2e|bo-cong-an):(vi-VN|en):[0-9a-f]{12}$/;
-const MOCK_SCORES = { hsa: 5000, vact: 3000, tsa: 4000, spt: 700, 'h-sca': 4000, 'v-sat': 15000, sp2e: 1000, 'bo-cong-an': 3500 };
+const MOCK_PAPER = /^(hsa|vact|tsa|spt|h-sca|v-sat|sp2e|bo-cong-an|vao-10-hai-phong|tot-nghiep-thpt):(vi-VN|en):[0-9a-f]{12}$/;
+const MOCK_SCORES = { hsa: 5000, vact: 3000, tsa: 4000, spt: 700, 'h-sca': 4000, 'v-sat': 15000, sp2e: 1000,
+  'bo-cong-an': 3500, 'vao-10-hai-phong': 1000, 'tot-nghiep-thpt': 1000 };
 const MOCK_UUID = /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/;
 const MOCK_TYPES = new Set(['mc', 'multi', 'tf', 'sa', 'match', 'tl']);
 const MOCK_PAGE = 25;

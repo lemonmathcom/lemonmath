@@ -16,7 +16,7 @@
       deficit(b.q.topic) - deficit(a.q.topic) || a.order - b.order).map(({ q }) => q);
     const candidates = (type) => [...available.values()].filter((q) => q.spec.type === type);
     const sections = pool.sections.map(({ title, type, groups }) => ({
-      title, groups: groups.map(({ shared, count }) => ({ shared, count, type, items: [] }))
+      title, groups: groups.map(({ shared, count, topics }) => ({ shared, count, type, topics, items: [] }))
     }));
     const work = sections.flatMap(({ groups }) => groups);
     // Reserve the most constrained slots first, so single questions cannot use up a linked group.
@@ -40,7 +40,7 @@
       [type, candidates(type).length - work.filter((g) => g.type === type && !g.shared).reduce((n, g) => n + g.count, 0)]));
     for (const group of work.filter((g) => !g.shared).sort((a, b) => supply[a.type] - supply[b.type])) {
       for (let i = 0; i < group.count; i++) {
-        const question = ranked(candidates(group.type))[0];
+        const question = ranked(candidates(group.type).filter((q) => !group.topics || group.topics.includes(q.topic)))[0];
         if (!question) throw new Error('Missing ' + group.type + ' bank questions for ' + pool.exam);
         group.items.push(take(question));
       }

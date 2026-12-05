@@ -34,7 +34,7 @@ const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxC
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const practiceBank = require('./practice-bank.js');
 const { journeyDiagnostic } = require('./journey-diagnostic.js');
-const { examBankPages, examBankTitle, examTopicPools, examGeneratedPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
+const { examBankPages, examBankTitle, examTopicPools, examGeneratedPools, schoolGeneratedPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
 
@@ -695,7 +695,7 @@ function dropboxLibraryPages(lang) {
   }
 }
 
-function writeExamBank(lang) {
+function writeExamBank(lang, questionBank) {
   const dir = examBankDir(lang), alternate = examBankDir(other(lang));
   const bankFiles = ['data/question-bank-exams.json', 'data/question-bank-vietnam.json', 'tools/exam-question-bank.js',
     'tools/vietnam-math-bank.js', 'tools/vietnam-math-models.js'];
@@ -706,11 +706,13 @@ function writeExamBank(lang) {
   const roadmapScript = 'assets/vietnam-mock-roadmap.js';
   const weeklyScript = 'assets/vietnam-mock-weekly.js';
   const mockFiles = ['data/exam-mock-vietnam.json', 'data/exam-mock-topics.json', 'tools/vietnam-mock-exams.js',
+    'tools/school-exam-mocks.js', 'tools/question-gen-true-false.js',
     mockScript, generatorScript, mockStyle, historyScript, roadmapScript, weeklyScript];
   const mockLastmod = maxDay([bankLastmod, ...mockFiles.map((file) => isoDay(gitDate(file)))]);
   const journeyUrl = API_URL ? '/' + journeyDir(lang) + '/#jr-save' : '';
-  for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/', journeyUrl)) {
-    const d = px.join(dir, page.suffix), alt = px.join(alternate, page.suffix);
+  const schoolMocks = lang === 'vi' ? schoolGeneratedPools(questionBank) : [];
+  for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/', journeyUrl, schoolMocks)) {
+    const d = px.join(dir, page.suffix), alt = px.join(alternate, page.viOnly ? 'de-thi-thu' : page.suffix);
     put(lang, d, alt, shell({
       lang, dir: d, altDir: alt, title: seoTitle(page.title), description: page.description,
       body: page.body, level: 'exam', math: true, wide: true,
@@ -728,6 +730,9 @@ function writeExamBank(lang) {
   fs.mkdirSync(generatedDir, { recursive: true });
   for (const [exam, pool] of Object.entries(examGeneratedPools(lang, '/' + dir + '/'))) {
     fs.writeFileSync(path.join(generatedDir, exam + '.json'), JSON.stringify(pool));
+  }
+  for (const { pool } of schoolMocks) {
+    fs.writeFileSync(path.join(generatedDir, pool.exam + '.json'), JSON.stringify(pool));
   }
 }
 
@@ -1717,7 +1722,7 @@ async function main() {
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet));
     questionBankPage(lang, questionBank);
     examsPage(lang, examsIntro[lang]);
-    writeExamBank(lang);
+    writeExamBank(lang, questionBank);
     ['primary', 'middle', 'high'].forEach((l) => levelPage(lang, l));
     tracks.forEach((g) => {
       gradePage(lang, g);

@@ -5,6 +5,7 @@ const papers = require('../data/exam-mock-vietnam.json');
 const mockTopics = require('../data/exam-mock-topics.json');
 const { createHash } = require('node:crypto');
 const { slim } = require('./slim-math.js');
+const { schoolMockProfiles, samplePaper, STEPS } = require('./school-exam-mocks.js');
 const { selectPaper } = require('../assets/vietnam-mock-generator.js');
 
 const WORDS = {
@@ -51,6 +52,7 @@ const WORDS = {
 };
 
 const GRADE_STEPS = {
+  ...STEPS,
   'v-sat': { mc: [0, 600], tf: [0, 100, 200, 300, 600], match: [0, 150, 300, 450, 600], sa: [0, 600] },
   spt: { mc: [0, 25], tf: [0, 10, 25, 50, 100], sa: [0, 25] },
   sp2e: { mc: [0, 25], tf: [0, 25, 50, 75, 100], sa: [0, 25, 50] },
@@ -240,11 +242,12 @@ function mockPage(paper, ctx) {
   if (!Number.isInteger(minutes) || minutes <= 0) throw new Error('Missing online exam duration for ' + paper.id);
   const summary = labels.count(count) + ' · ' + L.time(minutes) + (paper.practiceMinutes ? ' (' + L.practice + ')' : '');
   const key = lang + '/' + paper.id + '/mock/';
-  const part = (value, field) => markdown(value, lang, key + field);
+  const part = (value, field) => paper.school && /\/(?:prompt|option|solution)$/.test(field)
+    ? value : markdown(value, lang, key + field);
   const nav = sections.map((section, i) => link('#phan-' + (i + 1), section.title[lang]));
   const all = sections.flatMap((section) => section.groups.flatMap((group) => group.questions));
   const specs = all.map((q) => answerSpec(q, lang, paper));
-  const chapters = mockTopics.papers[paper.id].join(' ').split(' ');
+  const chapters = paper.topics || mockTopics.papers[paper.id].join(' ').split(' ');
   if (chapters.length !== all.length || chapters.some((topic) => !mockTopics.topics[topic])) {
     throw new Error('Incorrect topic map for ' + paper.id);
   }
@@ -267,7 +270,7 @@ function mockPage(paper, ctx) {
     return '<h2 id="phan-' + (i + 1) + '">' + esc(section.title[lang]) + '</h2>' + groups;
   }).join('');
   const solutions = all.map(({ no, source, [lang]: item }) => {
-    const bankLink = source ? ' · ' + link(root + source, labels.bankSource) : '';
+    const bankLink = source ? ' · ' + link(source.startsWith('/') ? source : root + source, labels.bankSource) : '';
     return '<details class="box box-solution" id="loi-giai-' + no + '"><summary>' + esc(labels.question + ' ' + no) +
       '</summary><div class="box-body">' + part('**' + labels.answer + '** ' + item.answer, no + '/answer') +
       part(item.solution, no + '/solution') + '<p>' + link('#cau-' + no, labels.question + ' ' + no) +
@@ -281,7 +284,7 @@ function mockPage(paper, ctx) {
     minutes, sections, specs: language === lang ? specs : all.map((q) => answerSpec(q, language, paper))
   })).digest('hex').slice(0, 12);
   const revision = fingerprint(lang);
-  const alternateRevision = fingerprint(lang === 'vi' ? 'en' : 'vi');
+  const alternateRevision = paper.school ? revision : fingerprint(lang === 'vi' ? 'en' : 'vi');
   const classified = specs.map((spec, index) => ({ ...spec, topic: chapters[index] }));
   const data = JSON.stringify(classified).replace(/</g, '\\u003c');
   const practice = practiceFor(paper, chapters, all, ctx.practiceBank || [], root);
@@ -299,14 +302,14 @@ function mockPage(paper, ctx) {
   const historyUrl = root + 'de-thi-thu/?ky-thi=' + paper.id + '#lich-su';
   const generatorUrl = root + paper.id + '/de-thi-thu/?tao-de=mo';
   return {
-    id: paper.id, name, suffix: paper.id + '/de-thi-thu', title, description: summary, online: true, generatorUrl,
+    id: paper.id, name, suffix: paper.id + '/de-thi-thu', title, description: summary, online: true, generatorUrl, viOnly: paper.school,
     topics: {
       maxScore: specs.reduce((total, spec) => total + (spec.steps?.at(-1) || 0), 0),
       revisions: [revision, alternateRevision],
       questions: classified.map(({ no, type, topic }) => ({ no, type, topic })),
       practice
     },
-    body: crumb(link(root + 'de-thi-thu/', L.title), link(root + paper.id + '/', name)) +
+    body: crumb(link(root + 'de-thi-thu/', L.title), paper.school ? link(generatorUrl, name) : link(root + paper.id + '/', name)) +
       '<header class="gradehead"><div><h1>' + esc(title) + '</h1><p class="lead">' + esc(summary) + '</p></div></header>' +
       '<div class="prose" data-mock-exam="' + paper.id + '" data-revision="' + revision + '" data-alternate-revision="' + alternateRevision +
       '" data-minutes="' + minutes + '" data-topic-root="' + esc(root + 'luyen-theo-dang/') +
@@ -328,6 +331,9 @@ function mockPages(ctx) {
   const { lang, root, labels, link, linkList, crumb, journeyUrl, collectionLink } = ctx;
   const L = WORDS[lang];
   const entries = papers.map((paper) => mockPage(paper, ctx));
+  for (const { profile, pool } of ctx.schoolMocks || []) {
+    entries.push(mockPage(samplePaper(profile, pool), ctx));
+  }
   const topicData = JSON.stringify({
     topics: Object.fromEntries(Object.entries(mockTopics.topics).map(([id, title]) => [id, title[lang]])),
     exams: Object.fromEntries(entries.map((entry) => [entry.id, entry.topics]))
@@ -356,6 +362,24 @@ function mockPages(ctx) {
         ' · ' + link(paper.generatorUrl, L.generateFor(paper.name)))) + '</div>' +
       history + '</div>'
   }, ...entries];
+}
+
+function schoolGeneratedMocks(bank, markdown) {
+  return schoolMockProfiles(bank).map((profile) => ({
+    profile,
+    pool: {
+      ...profile.pool,
+      questions: profile.questions.map((q) => {
+        const { no, ...spec } = answerSpec({ ...q, no: 0 }, 'vi', profile);
+        return {
+          ref: q.ref, topic: q.topic, family: q.lesson, spec, context: '',
+          prompt: q.vi.prompt, fields: answerFields(q, { ...spec, no }, 'vi', (html) => html),
+          answer: q.vi.answer, solution: markdown('**Đáp án** ' + q.vi.answer, 'vi', q.ref) + q.vi.solution,
+          url: q.source
+        };
+      })
+    }
+  }));
 }
 
 function generatedMockPools(lang, root, markdown, collection) {
@@ -390,4 +414,4 @@ function generatedMockPools(lang, root, markdown, collection) {
   }));
 }
 
-module.exports = { mockPages, topicPools, generatedMockPools, mockTitle: (lang) => WORDS[lang].title, hasMock: (id) => papers.some((paper) => paper.id === id) };
+module.exports = { mockPages, topicPools, generatedMockPools, schoolGeneratedMocks, mockTitle: (lang) => WORDS[lang].title, hasMock: (id) => papers.some((paper) => paper.id === id) };

@@ -5,10 +5,11 @@ const assert = require('node:assert/strict');
 const { grades } = require('../../data/curriculum.json');
 const { generateLesson, generateAdvancedLesson, primaryCoverage } = require('../question-gen.js');
 const { publicationBatches } = require('../question-gen-publication.js');
+const { BATCH, PER_FAMILY } = require('../question-gen-true-false.js');
 
 test('ngân hàng có đúng 100 câu ở mỗi bài mới và 27.936 câu ở 328 bài đã có', () => {
   const bank = publicationBatches(grades);
-  const totals = { covered: 0, existing: 0, targeted: 0 };
+  const totals = { covered: 0, existing: 0, targeted: 0, tf: 0 };
   const previousPrompts = new Set();
   const addedPrompts = [];
   let coveredLessons = 0;
@@ -43,6 +44,14 @@ test('ngân hàng có đúng 100 câu ở mỗi bài mới và 27.936 câu ở 3
       }
       addedPrompts.push(...batches.slice(original.length).flatMap(([, , items]) => items.map((item) => item.q)));
       for (const [prefix, , items] of batches) {
+        if (prefix === BATCH) {
+          totals.tf += items.length;
+          assert.equal(items.length, PER_FAMILY, id);
+          assert.equal(new Set(items.map((item) => item.key)).size, 16, id);
+          assert.ok(items.every((item) => item.type === 'tf' && item.opts.length === 4 &&
+            /^[TF]{4}$/.test(item.key) && (item.expl.match(/\*\*[a-d]\)/g) || []).length === 4), id);
+          continue;
+        }
         if (!prefix.startsWith('tu-sinh-luyen-tap-')) {
           totals.existing += items.length;
           continue;
@@ -58,7 +67,7 @@ test('ngân hàng có đúng 100 câu ở mỗi bài mới và 27.936 câu ở 3
     assert.equal(combinatorics.find(([name]) => name === prefix)?.[2].length, 12, prefix);
   }
   assert.equal(coveredLessons, 59);
-  assert.deepEqual(totals, { covered: 5900, existing: 27936, targeted: 1200 });
+  assert.deepEqual(totals, { covered: 5900, existing: 27936, targeted: 1200, tf: 240 });
   assert.equal(new Set(addedPrompts).size, addedPrompts.length);
   assert.ok(addedPrompts.every((prompt) => !previousPrompts.has(prompt)));
 });
