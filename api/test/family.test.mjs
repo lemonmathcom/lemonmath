@@ -1,0 +1,98 @@
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { DatabaseSync } from 'node:sqlite';
+import test from 'node:test';
+import worker from '../src/index.js';
+
+test('family assignment and reporting flow uses separate, revocable parent codes', async (t) => {
+  const db = new DatabaseSync(':memory:');
+  t.after(() => db.close());
+  const migrations = new URL('../migrations/', import.meta.url);
+  for (const file of readdirSync(migrations).filter((f) => f.endsWith('.sql')).sort()) {
+    db.exec(readFileSync(new URL(file, migrations), 'utf8'));
+  }
+  const env = {
+    PEPPER: 'test-only-pepper-for-family',
+    DB: { prepare(sql) {
+      const statement = db.prepare(sql);
+      return { bind(...args) { return {
+        first: async () => statement.get(...args),
+        all: async () => ({ results: statement.all(...args) }),
+        run: async () => ({ meta: statement.run(...args) })
+      }; } };
+    } }
+  };
+  let clock = Date.parse('2026-12-03T04:00:00Z');
+  t.mock.method(Date, 'now', () => clock);
+  const attempt = (id, l, g, at, q = 0) => ({ id, l, g, m: 20, t: at, q, k: 'quiz' });
+  async function call(route, body, status = 200) {
+    const response = await worker.fetch(new Request('https://example.test/v1/' + route, {
+      method: 'POST', body: JSON.stringify(body)
+    }), env);
+    const data = await response.json();
+    assert.equal(response.status, status, JSON.stringify(data));
+    return data;
+  }
+
+  const { code: student } = await call('journey/new', { data: { nick: 'An', log: [
+    attempt('an001', 'phan-so', 8, clock - 5000), attempt('an002', 'phan-so', 10, clock - 3000),
+    attempt('an003', 'hinh-hoc', 15, clock - 1000), attempt('an004', 'so-nguyen', 16, clock + 1000)
+  ] } });
+  const { code: parent } = await call('family/connect', { code: student });
+  assert.match(parent, /^[A-Z0-9]{4}(-[A-Z0-9]{4}){4}$/);
+  await call('family/view', { code: student }, 400);
+  await call('journey/view', { code: parent }, 400);
+  const first = await call('family/view', { code: parent });
+  assert.equal(first.nick, 'An');
+  assert.equal(first.weeks.at(-1).average, 5.5);
+  assert.deepEqual(first.review.map((row) => [row.lesson_id, row.from, row.score]), [['phan-so', 4, 5]]);
+  assert.equal(first.high, null);
+  assert.equal(first.gain.change, 1);
+
+  await call('family/assign', { code: parent, lesson: 'phan-so', due: '2026-12-06', note: 'Xem lại phép cộng' });
+  await call('family/assign', { code: parent, lesson: 'phan-so', due: '2026-12-06' }, 409);
+  await call('family/assign', { code: parent, lesson: 'hinh-hoc', due: '2026-12-04' });
+  await call('family/assign', { code: parent, lesson: 'hinh-hoc', due: '2026-02-30' }, 400);
+  const inbox = await call('family/inbox', { code: student });
+  const fraction = inbox.work.find((row) => row.lesson_id === 'phan-so');
+  const geometry = inbox.work.find((row) => row.lesson_id === 'hinh-hoc');
+  assert.equal(fraction.status, 'pending');
+  const { code: otherStudent } = await call('journey/new', { data: { nick: 'Binh' } });
+  const { code: otherParent } = await call('family/connect', { code: otherStudent });
+  const other = await call('family/view', { code: otherParent });
+  assert.deepEqual(other.work, []);
+  assert.equal(other.weeks.at(-1).average, null);
+  await call('family/cancel', { code: otherParent, id: fraction.id }, 409);
+  await call('family/edit', { code: parent, id: geometry.id, due: '2026-12-05', note: 'Vẽ hình' });
+
+  clock = Date.parse('2026-12-06T16:59:00Z');
+  await Promise.all([
+    call('journey/sync', { code: student, data: { log: [attempt('an005', 'phan-so', 18, clock - 100)] } }),
+    call('journey/sync', { code: student, data: { log: [attempt('an006', 'hinh-hoc', 14, clock - 200)] } })
+  ]);
+  const report = await call('family/view', { code: parent });
+  const week = report.weeks.at(-1);
+  assert.deepEqual([week.total, week.completed, week.results.length], [2, 2, 6]);
+  assert.equal(report.high.score, 9);
+  assert.equal(report.gain.change, 4);
+  assert.deepEqual(report.review, []);
+  assert.equal(report.work.find((row) => row.id === fraction.id).status, 'done');
+  assert.equal(report.work.find((row) => row.id === geometry.id).status, 'late');
+  await call('family/cancel', { code: parent, id: fraction.id }, 409);
+  await call('family/assign', { code: parent, lesson: 'phan-so', due: '2026-12-07' });
+  const withRetake = await call('family/inbox', { code: student });
+  const retake = withRetake.work.find((row) => row.lesson_id === 'phan-so' && !row.completed_at);
+  clock += 2 * 60e3;
+  const monday = await call('family/view', { code: parent });
+  assert.deepEqual(monday.weeks.slice(-2).map((w) => [w.total, w.completed]), [[2, 2], [1, 0]]);
+  await call('family/cancel', { code: parent, id: retake.id });
+  assert.equal((await call('family/inbox', { code: student })).work.length, 2);
+
+  const { code: replacement } = await call('family/connect', { code: student });
+  await call('family/view', { code: parent }, 404);
+  assert.equal((await call('family/view', { code: replacement })).work.length, 3);
+  await call('family/revoke', { code: student });
+  await call('family/view', { code: replacement }, 404);
+  await call('journey/delete', { code: student });
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM family_assignments').get().n, 0);
+});

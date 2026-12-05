@@ -32,6 +32,7 @@
  * and tidies study groups (members away 60 days, groups quiet for 90 days).
  */
 
+import { familyReport, familyWork } from './family-report.js';
 import { reportCalendar, reportCalendarPeriod, reportDateRange, reportMonthPeriod, reportSchoolYearPeriod, reportWeeks, summarizeClassReport } from './class-report.js';
 import { generateInsightHint, insightPrompt } from './insight.js';
 
@@ -108,6 +109,7 @@ async function route(req, env, ctx) {
     if (b === 'delete') return journeyDelete(req, env);
     if (b === 'mocks' && !c) return journeyMocks(req, env);
   }
+  if (a === 'family' && m === 'POST' && p.length === 3) return family(req, env, b);
   if (a === 'groups' && m === 'POST') {
     if (b === 'new') return groupNew(req, env);
     if (b === 'peek') return groupPeek(req, env);
@@ -630,8 +632,7 @@ async function studentReportLink(req, env, classId) {
   return json({ sid, proof: await studentReportProof(env, sid) });
 }
 
-async function studentReport(req, env) {
-  const { sid, proof, pin } = await readBody(req, 1024);
+async function verifyStudentReport(env, { sid, proof, pin }) {
   if (typeof sid !== 'string' || !/^[a-z0-9]{12}$/.test(sid) ||
       typeof proof !== 'string' || !/^[0-9a-f]{32}$/.test(proof) ||
       !same(await studentReportProof(env, sid), proof)) fail(403, 'bad_report_link');
@@ -645,6 +646,11 @@ async function studentReport(req, env) {
   if (!await reserveReportGuess(env, key, (hour + 1) * 60 * MIN, MAX_PIN_FAILS)) fail(429, 'too_many');
   if (!same(student.pin, pin)) fail(403, 'bad_pin');
   await releaseReportGuess(env, key).run();
+  return student;
+}
+
+async function studentReport(req, env) {
+  const student = await verifyStudentReport(env, await readBody(req, 1024));
   return personalReport(env, student, 'bad_report_link');
 }
 
@@ -657,8 +663,7 @@ function releaseReportGuess(env, key) {
   return env.DB.prepare('UPDATE rate SET n = n - 1 WHERE k = ? AND n > 0').bind(key);
 }
 
-async function studentReportLookup(req, env) {
-  const { code, pin, remember_view } = await readBody(req, 1024);
+async function verifyStudentCode(req, env, { code, pin }) {
   const match = typeof code === 'string' && /^(.{1,130})-(\d{1,10})$/.exec(code.trim());
   if (!match || !Number(match[2]) || typeof pin !== 'string' || !/^\d{4}$/.test(pin)) fail(403, 'bad_student_credentials');
   const prefix = clean(match[1], 130), no = Number(match[2]);
@@ -684,6 +689,13 @@ async function studentReportLookup(req, env) {
     WHERE k.prefix = ? AND s.no = ? AND s.active = 1 AND s.pin = ?`).bind(prefix, no, pin).first();
   if (!student) fail(403, 'bad_student_credentials');
   await env.DB.batch([releaseReportGuess(env, networkKey), releaseReportGuess(env, targetKey)]);
+  return student;
+}
+
+async function studentReportLookup(req, env) {
+  const body = await readBody(req, 1024);
+  const student = await verifyStudentCode(req, env, body);
+  const { remember_view } = body;
   let viewToken;
   if (remember_view === true) {
     const expires = Date.now() + STUDENT_VIEW_MS;
@@ -692,15 +704,21 @@ async function studentReportLookup(req, env) {
   return personalReport(env, student, 'bad_student_credentials', viewToken);
 }
 
+function personalClassWeeks(report, signals = false) {
+  return report.weeks.map((week) => {
+    const row = week.students[0];
+    const work = new Map(week.work.map(({ code, title, mode, close_at }) => [code, { title, mode, close_at }]));
+    const result = { start: week.start, end: week.end, average: row.average, test_count: row.test_count,
+      homework: row.homework, results: row.results.map((item) => ({ ...work.get(item.code), ...item })) };
+    if (signals) result.signals = { low: row.low, missing: row.missing, high: row.high, improved: row.improved, change: row.change };
+    return result;
+  });
+}
+
 async function personalReport(env, student, errorCode, viewToken) {
   const report = reportPayload(await classReportData(env, student.class_id, { studentId: student.id }));
   if (!report.roster.length) fail(403, errorCode);
-  const weeks = report.weeks.map((week) => {
-    const row = week.students[0];
-    const work = new Map(week.work.map(({ code, title, mode, close_at }) => [code, { title, mode, close_at }]));
-    return { start: week.start, end: week.end, average: row.average, test_count: row.test_count,
-      homework: row.homework, results: row.results.map((result) => ({ ...work.get(result.code), ...result })) };
-  });
+  const weeks = personalClassWeeks(report);
   const upcoming = weeks.pop().results;
   return json({
     student: { name: report.roster[0].name, code: studentCode(student.student_code_prefix, student.no) },
@@ -1137,11 +1155,17 @@ async function journeyNew(req, env) {
   return json({ code: code.match(/.{4}/g).join('-'), data: doc, at: now });
 }
 async function journeySync(req, env) {
-  const b = await readBody(req, 400e3), now = Date.now(), { id, row } = await journeyRow(env, b.code);
-  if (!row) fail(404, 'no_journey');
-  const doc = mergeDocs(cleanDoc(JSON.parse(row.data)), cleanDoc(b.data));
-  await env.DB.prepare('UPDATE journeys SET data = ?, updated_at = ? WHERE id = ?').bind(JSON.stringify(doc), now, id).run();
-  return json({ data: doc, at: now });
+  const b = await readBody(req, 400e3), incoming = cleanDoc(b.data);
+  let { id, row } = await journeyRow(env, b.code);
+  for (let attempt = 0; attempt < 5; attempt++) {
+    if (!row) fail(404, 'no_journey');
+    const now = Date.now(), doc = mergeDocs(cleanDoc(JSON.parse(row.data)), incoming);
+    const result = await env.DB.prepare('UPDATE journeys SET data = ?, updated_at = ? WHERE id = ? AND data = ?')
+      .bind(JSON.stringify(doc), now, id, row.data).run();
+    if (result.meta.changes) return json({ data: doc, at: now });
+    row = await env.DB.prepare('SELECT data FROM journeys WHERE id = ?').bind(id).first();
+  }
+  fail(409, 'sync_busy');
 }
 async function journeyView(req, env) {
   const b = await readBody(req), { row } = await journeyRow(env, b.code);
@@ -1152,6 +1176,118 @@ async function journeyDelete(req, env) {
   const b = await readBody(req), { id, row } = await journeyRow(env, b.code);
   if (!row) fail(404, 'no_journey');
   await env.DB.prepare('DELETE FROM journeys WHERE id = ?').bind(id).run();
+  return json({ ok: true });
+}
+
+/* ------------------------------------------------------------------ family assignments and learning reports */
+const FAMILY_MAX = 150, FAMILY_KEEP = 180 * DAY, FAMILY_CLASS_MAX = 6;
+
+async function familyAssignments(env, id) {
+  const { results } = await env.DB.prepare('SELECT * FROM family_assignments WHERE journey_id = ? ORDER BY due_at, created_at DESC, id')
+    .bind(id).all();
+  return results;
+}
+
+async function familyClassLinks(env, id) {
+  const { results } = await env.DB.prepare(`SELECT l.class_id, l.student_id, c.name AS class_name
+    FROM family_class_links l JOIN classes c ON c.id = l.class_id
+    WHERE l.journey_id = ? ORDER BY c.name, c.id`).bind(id).all();
+  return results;
+}
+
+async function familyClassReports(env, id, now) {
+  const links = await familyClassLinks(env, id);
+  const reports = await Promise.all(links.map(async ({ student_id, class_id, class_name }) => {
+    const report = reportPayload(await classReportData(env, class_id, { studentId: student_id, now }));
+    return report.roster.length ? { id: class_id, name: class_name, weeks: personalClassWeeks(report, true).slice(0, -1) } : null;
+  }));
+  if (!reports.length) return [];
+  const current = new Set((await familyClassLinks(env, id)).map(({ class_id, student_id }) => `${class_id}:${student_id}`));
+  return reports.filter((report, i) => report && current.has(`${links[i].class_id}:${links[i].student_id}`));
+}
+
+async function linkFamilyClass(req, env, id, body) {
+  if (body.consent !== true) fail(400, 'class_consent');
+  const student = body.sid ? await verifyStudentReport(env, body) :
+    await verifyStudentCode(req, env, { code: body.student_code, pin: body.pin });
+  // Verify that the PIN and membership are still current when the link is written.
+  const result = await env.DB.prepare(`INSERT INTO family_class_links (journey_id, class_id, student_id)
+    SELECT j.id, s.class_id, s.id FROM students s JOIN journeys j ON j.id = ?
+    WHERE s.id = ? AND s.pin = ? AND s.active = 1 AND j.parent_key IS NOT NULL
+      AND ((SELECT COUNT(*) FROM family_class_links WHERE journey_id = j.id) < ?
+        OR EXISTS (SELECT 1 FROM family_class_links WHERE journey_id = j.id AND class_id = s.class_id))
+    ON CONFLICT (journey_id, class_id) DO UPDATE SET student_id = excluded.student_id`)
+    .bind(id, student.id, body.pin, FAMILY_CLASS_MAX).run();
+  if (!result.meta.changes) fail(409, 'class_link_unavailable');
+}
+
+const familyClassOptions = async (env, id) => (await familyClassLinks(env, id)).map(({ class_id, class_name }) => ({ id: class_id, name: class_name }));
+
+async function family(req, env, action) {
+  const b = await readBody(req, 2048), now = Date.now();
+  if (['connect', 'revoke', 'inbox', 'class-link', 'class-unlink'].includes(action)) {
+    const { id, row } = await journeyRow(env, b.code);
+    if (!row) fail(404, 'no_journey');
+    if (action === 'inbox') {
+      const [assignments, classes] = await Promise.all([familyAssignments(env, id), familyClassOptions(env, id)]);
+      const work = assignments.filter((item) => !item.cancelled_at);
+      return json({ linked: !!row.parent_key, work: work.map((item) => familyWork(item, now)), classes, now });
+    }
+    if (action === 'class-link' || action === 'class-unlink') {
+      if (action === 'class-link') {
+        if (!row.parent_key) fail(403, 'parent_disabled');
+        await linkFamilyClass(req, env, id, b);
+      }
+      else {
+        if (!okId(b.id)) fail(400, 'bad_report_link');
+        await env.DB.prepare('DELETE FROM family_class_links WHERE journey_id = ? AND class_id = ?').bind(id, b.id).run();
+      }
+      return json({ classes: await familyClassOptions(env, id) });
+    }
+    const code = action === 'connect' ? randCode(20) : '';
+    const key = code ? await hmac(env, 'family:' + code) : null;
+    const updated = await env.DB.prepare('UPDATE journeys SET parent_key = ? WHERE id = ?').bind(key, id).run();
+    if (!updated.meta.changes) fail(404, 'no_journey');
+    return json({ linked: !!key, code: code ? code.match(/.{4}/g).join('-') : null });
+  }
+
+  if (!['view', 'assign', 'edit', 'cancel'].includes(action)) fail(404, 'not_found');
+  const code = codeOf(b.code);
+  if (!/^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{20}$/.test(code)) fail(400, 'bad_parent_code');
+  const key = await hmac(env, 'family:' + code);
+  const row = await env.DB.prepare('SELECT id, data, updated_at FROM journeys WHERE parent_key = ?').bind(key).first();
+  if (!row) fail(404, 'no_family');
+  if (action === 'view') {
+    const doc = cleanDoc(JSON.parse(row.data));
+    const [work, classes] = await Promise.all([familyAssignments(env, row.id), familyClassReports(env, row.id, now)]);
+    return json({ nick: doc.nick, at: row.updated_at, now, ...familyReport(doc, work, now), classes });
+  }
+
+  let result;
+  if (action === 'cancel') {
+    if (!okId(b.id)) fail(400, 'bad_assignment');
+    result = await env.DB.prepare(`UPDATE family_assignments SET cancelled_at = ?
+      WHERE id = ? AND journey_id = (SELECT id FROM journeys WHERE parent_key = ?)
+        AND completed_at IS NULL AND cancelled_at IS NULL`).bind(now, b.id, key).run();
+  } else {
+    const due = typeof b.due === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(b.due) ? Date.parse(b.due + 'T00:00:00+07:00') : NaN;
+    const end = due + DAY;
+    if (!Number.isFinite(end) || vnDay(due) !== b.due || end <= now || end > now + 91 * DAY) fail(400, 'bad_due');
+    const note = clean(b.note, 200);
+    if (action === 'edit') {
+      if (!okId(b.id)) fail(400, 'bad_assignment');
+      result = await env.DB.prepare(`UPDATE family_assignments SET due_at = ?, note = ?
+        WHERE id = ? AND journey_id = (SELECT id FROM journeys WHERE parent_key = ?)
+          AND completed_at IS NULL AND cancelled_at IS NULL`).bind(end, note, b.id, key).run();
+    } else {
+      if (!okId(b.lesson)) fail(400, 'bad_lesson');
+      result = await env.DB.prepare(`INSERT INTO family_assignments (id, journey_id, lesson_id, note, created_at, due_at)
+        SELECT ?, j.id, ?, ?, ?, ? FROM journeys AS j WHERE j.parent_key = ?
+          AND (SELECT COUNT(*) FROM family_assignments WHERE journey_id = j.id) < ?
+        ON CONFLICT DO NOTHING`).bind(randId(), b.lesson, note, now, end, key, FAMILY_MAX).run();
+    }
+  }
+  if (!result.meta.changes) fail(409, action === 'assign' ? 'assignment_conflict' : 'assignment_closed');
   return json({ ok: true });
 }
 
@@ -1507,6 +1643,7 @@ async function cleanup(env) {
     env.DB.prepare('DELETE FROM resets WHERE expires_at < ?').bind(now - DAY),
     env.DB.prepare('DELETE FROM mail_log WHERE at < ?').bind(now - 2 * DAY),
     env.DB.prepare('DELETE FROM journeys WHERE updated_at < ?').bind(now - J_IDLE),
+    env.DB.prepare('DELETE FROM family_assignments WHERE MAX(due_at, COALESCE(cancelled_at, 0), COALESCE(completed_at, 0)) < ?').bind(now - FAMILY_KEEP),
     env.DB.prepare('DELETE FROM rate WHERE until < ?').bind(now),
     // study groups: members away for 60 days leave, quiet groups go after 90 days, a group without its leader gets a new one
     env.DB.prepare('DELETE FROM group_members WHERE seen_at < ?').bind(now - G_MEMBER_IDLE),

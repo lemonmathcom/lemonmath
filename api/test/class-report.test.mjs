@@ -27,7 +27,7 @@ function fixture({ beforeUniqueCodes = false } = {}) {
       const bind = (...params) => ({
         first: () => statement.get(...params),
         all: () => ({ results: statement.all(...params) }),
-        run: () => statement.run(...params)
+        run: () => ({ meta: statement.run(...params) })
       });
       return { bind, ...bind() };
     },
@@ -625,4 +625,75 @@ test('an authenticated journey can start only its own classroom work and obeys a
   assert.equal((await post('hw/NEXT01/start', { sid, pin: '9999' })).status, 200);
   now += 6 * 60 * MINUTE;
   assert.equal((await start('NEXT01')).body.error, 'student_view_expired');
+});
+
+test('family class reports require student approval and lose access on unlink, PIN change or removal', async (t) => {
+  t.mock.method(Date, 'now', () => NOW);
+  const { sql, db, work, attempt } = fixture();
+  t.after(() => sql.close());
+  const sid = 'abcde2345678';
+  const addStudent = sql.prepare("INSERT INTO students (id, class_id, no, name, pin) VALUES (?, 'room', ?, ?, ?)");
+  addStudent.run(sid, 5, 'Hà', '0425');
+  addStudent.run('wvxyz2345678', 6, 'Nam', '9132');
+  for (const id of ['TEST01', 'TEST02']) {
+    work(id, 'test', NOW - DAY);
+    attempt(id, sid, NOW - DAY - 3 * MINUTE, 4, 10);
+    attempt(id, 'wvxyz2345678', NOW - DAY - 3 * MINUTE, 10, 10);
+  }
+  work('HOME01', 'home', NOW - DAY);
+  attempt('HOME01', sid, NOW - DAY - 3 * MINUTE, 9, 10);
+  work('HOME02', 'home', NOW - DAY);
+
+  async function call(path, body, status = 200, token) {
+    const response = await worker.fetch(new Request('https://lemonmath.invalid/v1/' + path, {
+      method: 'POST', body: JSON.stringify(body), headers: token ? { Authorization: 'Bearer ' + token } : {}
+    }), { DB: db, PEPPER });
+    const result = await response.json();
+    assert.equal(response.status, status, JSON.stringify(result));
+    assert.equal(response.headers.get('Cache-Control'), 'no-store');
+    return result;
+  }
+
+  const proof = await call('classes/room/student-report-link', { sid }, 200, owner);
+  const { code: journeyCode } = await call('journey/new', { data: { nick: 'Con' } });
+  const { code: secondJourney } = await call('journey/new', { data: { nick: 'Em' } });
+  const { code: secondParent } = await call('family/connect', { code: secondJourney });
+  const body = { ...proof, pin: '0425', code: journeyCode, consent: true };
+  assert.equal((await call('family/class-link', body, 403)).error, 'parent_disabled');
+  const { code: parent } = await call('family/connect', { code: journeyCode });
+  assert.equal((await call('family/class-link', { ...body, consent: false }, 400)).error, 'class_consent');
+  assert.equal((await call('family/class-link', { ...body, code: parent }, 400)).error, 'bad_code');
+  assert.equal((await call('family/class-link', { ...body, pin: '9132' }, 403)).error, 'bad_pin');
+  await call('family/class-link', body);
+  await call('family/class-link', body);
+  const studentCode = (await call('student-report', { ...proof, pin: '0425' })).student.code;
+  assert.equal((await call('family/class-link', { code: journeyCode, student_code: studentCode, pin: '9132', consent: true }, 403)).error, 'bad_student_credentials');
+  await call('family/class-link', { code: journeyCode, student_code: studentCode, pin: '0425', consent: true });
+  assert.deepEqual((await call('family/inbox', { code: journeyCode })).classes, [{ id: 'room', name: '8A1' }]);
+  assert.deepEqual((await call('family/view', { code: secondParent })).classes, []);
+
+  const family = await call('family/view', { code: parent });
+  assert.equal(family.classes.length, 1);
+  const week = family.classes[0].weeks.at(-1);
+  assert.equal(week.average, 4);
+  assert.equal(week.test_count, 2);
+  assert.ok(week.signals.low);
+  assert.deepEqual(week.homework, { assigned: 2, submitted: 1, overdue: 1 });
+  assert.deepEqual(week.results.map(({ title, score, status }) => [title, score, status]), [
+    ['HOME01', 9, 'submitted'], ['HOME02', null, 'overdue'], ['TEST01', 4, 'submitted'], ['TEST02', 4, 'submitted']
+  ]);
+  assert.doesNotMatch(JSON.stringify(family), /0425|9132|Hà|Nam|"pin"|"proof"|"student_id"|"answers"/);
+
+  await call('family/class-unlink', { id: 'room', code: secondJourney });
+  assert.equal((await call('family/view', { code: parent })).classes.length, 1);
+  await call('family/class-unlink', { id: 'room', code: journeyCode });
+  assert.deepEqual((await call('family/view', { code: parent })).classes, []);
+  await call('family/class-link', body);
+  sql.prepare('UPDATE students SET pin = ? WHERE id = ?').run('5533', sid);
+  assert.deepEqual((await call('family/view', { code: parent })).classes, []);
+  await call('family/class-link', { ...body, pin: '5533' });
+  sql.prepare('UPDATE students SET active = 0 WHERE id = ?').run(sid);
+  assert.deepEqual((await call('family/view', { code: parent })).classes, []);
+  await call('family/revoke', { code: journeyCode });
+  await call('family/view', { code: parent }, 404);
 });
