@@ -20,6 +20,17 @@ module.exports = function ({ int, f, numeric }) {
       [k*h,b-k*h,k*h+b]);
   }
 
+  function scaledCosineZeros(r) {
+    const k = int(r, 2, 9), stemShift = int(r, 1, 8), periods = int(r, 2, 9);
+    const start = f(stemShift+'\\pi',k);
+    const end = f((stemShift+periods)+'\\pi',k);
+    return numeric('Đếm nghiệm của một họ côsin sau khi đổi biến và đổi đoạn',
+      `Có bao nhiêu nghiệm của $\\cos(${k}x-${stemShift}\\pi)=0$ trên đoạn $[${start};${end}]$?`,
+      periods,
+      `Đặt $t=${k}x-${stemShift}\\pi$. Đoạn mới là $[0;${periods}\\pi]$. Các nghiệm của $\\cos t=0$ có dạng $t=\\pi/2+j\\pi$ với $j$ nguyên. Trong đoạn mới, $j$ nhận các giá trị từ $0$ đến $${periods-1}$, nên có $${periods}$ nghiệm.`,
+      [periods-1,periods+1,2*periods]);
+  }
+
   function trigGrid(r) {
     const k = int(r, 2, 7), cycles = int(r, 1, 4), bound = int(r, 2, 11);
     const last = 12*cycles+bound;
@@ -70,7 +81,7 @@ module.exports = function ({ int, f, numeric }) {
 
   return {
     'g10/vectors-in-coordinates': { VD: vectorScale, VDC: (r) => vectorScale(r, true) },
-    'g11/basic-trig-equations': { VDC: trigGrid },
+    'g11/basic-trig-equations': { VD: scaledCosineZeros, VDC: trigGrid },
     'g11/sequences-intro': { VDC: increasingTail },
     'g11/logarithms': { VDC: reciprocalLogs },
     'g12/sphere-equation': { VD: sphereCenter, VDC: (r) => sphereCenter(r, true) }
