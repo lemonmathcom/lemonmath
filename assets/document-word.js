@@ -151,8 +151,10 @@ function documentBody(sections, images) {
           line += inlineContent(child);
           continue;
         }
-        if (line && child.matches('div') && node.matches('.qb-options li') && !child.querySelector('img,svg,.katex-display,table,ul,ol')) {
-          line += run(' ') + inlineContent(child);
+        if (line && node.matches('.qb-options li') && child.matches('div') &&
+            !child.querySelector('img,svg:not(.katex-html *),figure,table,ul,ol,blockquote,pre,div,p ~ p')) {
+          // KaTeX uses SVG for accents, which Word exports as part of the inline equation.
+          line += run('\u00a0') + inlineContent(child);
           continue;
         }
         if (line) result += paragraph(line, { center });
