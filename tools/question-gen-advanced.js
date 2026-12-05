@@ -422,8 +422,20 @@ const additionalPractice = {
   ...require('./question-gen-advanced-enrichment-connections-8-9.js')({ int, pick, f, numeric }),
   ...require('./question-gen-advanced-enrichment-connections-10-12.js')({ int, pick, f, numeric })
 };
-for (const [lesson, additional] of Object.entries(additionalPractice)) {
-  advanced[lesson] = { ...advanced[lesson], additional };
+const practiceGroups = [
+  additionalPractice,
+  require('./question-gen-advanced-enrichment-synthesis-6-7.js')({ int, pick, f, numeric }),
+  require('./question-gen-advanced-enrichment-synthesis-8.js')({ int, pick, f, numeric }),
+  require('./question-gen-advanced-enrichment-synthesis-9.js')({ int, pick, f, numeric }),
+  require('./question-gen-advanced-enrichment-synthesis-10-12.js')({ int, pick, f, numeric }),
+];
+for (const group of practiceGroups) {
+  for (const [lesson, additional] of Object.entries(group)) {
+    advanced[lesson] = {
+      ...advanced[lesson],
+      additional: { ...advanced[lesson]?.additional, ...additional }
+    };
+  }
 }
 
 module.exports = advanced;
