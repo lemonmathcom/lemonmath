@@ -122,7 +122,37 @@ function picture(image) {
     </pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r>`;
 }
 
-function documentBody(sections, images) {
+async function fourColumnOptions(sections) {
+  const lists = sections.flat().flatMap((block) => [...block.querySelectorAll('.qb-sheet-content > .qb-options')])
+    .filter((list) => list.childElementCount === 4 && list.firstElementChild.firstElementChild?.textContent === 'A.');
+  if (!lists.length) return new Set();
+
+  // Word's default table cell margins are 108 twips on each side.
+  const availableWidth = (contentWidth / 4 - 2 * 108) / 15; // 15 twips per CSS pixel.
+  const stage = document.createElement('div');
+  stage.className = 'qb-pdf-render';
+  stage.inert = true;
+  const sheet = document.createElement('section');
+  sheet.className = 'qb-print';
+  const copies = lists.map((list) => list.cloneNode(true));
+  for (const list of copies) {
+    for (const option of list.children) option.style.width = 'max-content';
+  }
+  sheet.append(...copies);
+  stage.append(sheet);
+  document.body.append(stage);
+  try {
+    // Lay out the options so the worksheet font starts loading before measuring.
+    stage.getBoundingClientRect();
+    await document.fonts.ready;
+    return new Set(lists.filter((_, index) => [...copies[index].children].every((option) =>
+      option.getBoundingClientRect().width <= availableWidth && !option.querySelector('img,svg:not(.katex-html *)'))));
+  } finally {
+    stage.remove();
+  }
+}
+
+function documentBody(sections, images, compactOptions) {
   function inline(node, format) {
     if (node.nodeType === 3) return run(node.textContent.replace(/[\t\r\n ]+/g, ' '), format);
     if (node.nodeType !== 1 || node.matches('[hidden],script,style,template,.katex-html')) return '';
@@ -253,7 +283,7 @@ function documentBody(sections, images) {
     if (node.matches('.tq-opts,.ws-mc,.qb-sheet-content > .qb-options,.tq-kg,.ws-row')) {
       const cells = [...node.children].map((item) => ({ node: item, span: 1 }));
       const gridColumns = Number(node.style.gridTemplateColumns.match(/repeat\((\d+),/)?.[1]);
-      const columns = Math.min(cells.length, gridColumns || (node.matches('.c4,.cols-4,[data-columns="4"]') ? 4 : node.matches('.c1,.cols-1,[data-columns="wrap"]') ? 1 : 2));
+      const columns = Math.min(cells.length, gridColumns || (compactOptions.has(node) || node.matches('.c4,.cols-4,[data-columns="4"]') ? 4 : node.matches('.c1,.cols-1,[data-columns="wrap"]') ? 1 : 2));
       const rows = [];
       for (let i = 0; i < cells.length; i += columns) rows.push(cells.slice(i, i + columns));
       return table(rows);
@@ -346,6 +376,7 @@ function footer(info, { logo, qr }, code) {
 
 export async function makeDocx(sections, { language = document.documentElement.lang, imageProxy, exam = false, footer: info } = {}) {
   const fontsReady = exam ? null : embeddedFonts().catch(() => null);
+  const compactOptions = await fourColumnOptions(sections);
   const api = document.querySelector('meta[name="lm-api"]')?.content;
   const proxy = imageProxy || (api ? api.replace(/\/+$/, '') + '/v1/worksheet-image' : '');
   const imageSelector = 'img,svg:not(.katex svg):not(svg svg)';
@@ -369,7 +400,7 @@ export async function makeDocx(sections, { language = document.documentElement.l
   const footerImages = brand ? [brand.logo, brand.qr].filter(Boolean) : [];
   for (const image of footerImages) media[`word/media/image${image.id}.png`] = image.bytes;
   const footerRels = info && `<Relationships xmlns="${packageRels}"><Relationship Id="rIdSource" Type="${officeRels}/hyperlink" Target="${escape(info.url)}" TargetMode="External"/>${footerImages.map(({ id }) => `<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`).join('')}</Relationships>`;
-  const footers = documentBody(sections, images).map((body, index) => {
+  const footers = documentBody(sections, images, compactOptions).map((body, index) => {
     const n = index + 1;
     let reference = '', type = '';
     if (info) {
