@@ -309,8 +309,15 @@ function documentBody(sections, images, optionColumns, tableWidths) {
     }
     if (node.matches('.tq-q,.ws-qi,.ws-ex,.qb-sheet-question')) {
       const content = groups(node, center);
-      // Word moves a non-splitting row to the next page when the whole question fits there.
-      return `<w:tbl><w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/><w:tblLayout w:type="fixed"/><w:tblCellMar><w:left w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid><w:gridCol w:w="${contentWidth}"/></w:tblGrid><w:tr><w:trPr><w:cantSplit/></w:trPr><w:tc><w:tcPr><w:tcW w:w="${contentWidth}" w:type="dxa"/></w:tcPr>${content}${content.endsWith('</w:tbl>') || !content ? '<w:p/>' : ''}</w:tc></w:tr></w:tbl>`;
+      // Word keeps the linked paragraphs together when they fit on a page.
+      // An oversized question can flow across pages without a non-splitting outer table.
+      const paragraphs = [...content.matchAll(/<w:p>/g)];
+      // Large keep-with-next chains can strand the worksheet header on a page by itself.
+      if (paragraphs.length > 24) return content;
+      const last = paragraphs.at(-1)?.index ?? 0;
+      return content.slice(0, last).replace(/<w:p>(?:<w:pPr>(<w:pStyle[^>]+\/>)?(.*?)<\/w:pPr>)?/g,
+        (start, style = '', properties = '') => properties.includes('<w:keepNext/>') ? start :
+          `<w:p><w:pPr>${style}<w:keepNext/>${properties}</w:pPr>`) + content.slice(last);
     }
     if (node.matches('.tq-part')) return paragraph(inlineContent(node, { bold: true }), { keep: true });
     if (node.matches('.tq-fields')) {
