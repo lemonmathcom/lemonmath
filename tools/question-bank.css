@@ -736,6 +736,16 @@
 .qb-print img { max-width: 100%; max-height: 84mm; width: auto; height: auto; object-fit: contain; }
 .qb-print table { width: 100%; border-collapse: collapse; }
 .qb-print :is(td, th) { border: .6pt solid; padding: 1mm 2mm; }
+.qb-print :is(.qb-sheet-question, .qb-sheet-answer) table :is(td, th) {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
+.qb-print :is(.qb-sheet-question, .qb-sheet-answer) table:has(> :is(thead, tbody, tfoot) > tr > :nth-child(8)) :is(td, th) {
+  padding: .7mm 1mm;
+  font-size: 11pt;
+  line-height: 1.25;
+}
 .qb-print .katex { font-size: 1em; }
 .qb-print .katex-display { margin: 2mm 0; }
 .qb-sheet-question + .qb-sheet-solutions { padding-top: 2mm; }
