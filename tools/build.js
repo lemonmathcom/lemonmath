@@ -34,7 +34,7 @@ const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxC
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const practiceBank = require('./practice-bank.js');
 const { journeyDiagnostic } = require('./journey-diagnostic.js');
-const { examBankPages, examBankTitle, examTopicPools } = require('./exam-question-bank.js');
+const { examBankPages, examBankTitle, examTopicPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
 
@@ -626,7 +626,8 @@ function examsPage(lang, intro) {
     '<header class="gradehead"><div><p class="eyebrow">' + esc(T.examsEyebrow) + '</p><h1>' + esc(intro.meta.title) + '</h1><p class="lead">' + esc(intro.meta.lead || intro.meta.description) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' + pageActions(lang, d) +
     '<p class="hero-actions">' +
     '<a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a> ' +
-    '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '">' + esc(mockTitle(lang)) + '</a></p>' +
+    '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '">' + esc(mockTitle(lang)) + '</a> ' +
+    '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), collectionId)) + '">' + esc(collectionTitle[lang]) + '</a></p>' +
     ['bank', 'vn', 'intl', 'skills'].map(block).join('\n') +
     '\n<div class="prose">\n' + resolveLinks(intro.rendered.html, d, lang, 'exams') + '\n</div>';
   put(lang, d, alt, shell({
@@ -690,7 +691,9 @@ function dropboxLibraryPages(lang) {
 
 function writeExamBank(lang) {
   const dir = examBankDir(lang), alternate = examBankDir(other(lang));
-  const bankLastmod = maxDay(['data/question-bank-exams.json', 'data/question-bank-vietnam.json'].map((file) => isoDay(gitDate(file))));
+  const bankFiles = ['data/question-bank-exams.json', 'data/question-bank-vietnam.json', 'tools/exam-question-bank.js',
+    'tools/vietnam-math-bank.js', 'tools/vietnam-math-models.js'];
+  const bankLastmod = maxDay(bankFiles.map((file) => isoDay(gitDate(file))));
   const mockScript = 'assets/vietnam-mock-exam.js', mockStyle = 'assets/vietnam-mock-exam.css';
   const historyScript = 'assets/vietnam-mock-history.js';
   const roadmapScript = 'assets/vietnam-mock-roadmap.js';

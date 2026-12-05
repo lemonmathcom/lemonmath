@@ -67,9 +67,10 @@ function answerSpec(q, lang, paper) {
     key = pairs.toSorted((a, b) => Number(a[1]) - Number(b[1])).map((match) => match[2]);
     if (pairs.map((match) => match[1]).sort().join('') !== '1234' || key.some((value) => !choices.includes(value))) fail();
   } else if (type === 'sa') {
-    key = paper.id === 'sp2e' ? Array.from(answer.matchAll(/[ab]\)\s*([^;]+)/g), (part) => part[1].trim()) : [answer.trim()];
+    const paired = paper.id === 'sp2e' || (paper.id === 'practice' && /^a\)/.test(answer));
+    key = paired ? Array.from(answer.matchAll(/[ab]\)\s*([^;]+)/g), (part) => part[1].trim()) : [answer.trim()];
     const numeric = /^[+-]?(?:\d+(?:[.,]\d+)?|[.,]\d+|\d+\/[1-9]\d*)$/;
-    if (key.length !== (paper.id === 'sp2e' ? 2 : 1) || key.some((part) => !numeric.test(part))) fail();
+    if (key.length !== (paired ? 2 : 1) || key.some((part) => !numeric.test(part))) fail();
   } else if (type === 'tf') {
     key = answer.trim().split(/\s+/).map((value) => ({ Đ: 'T', S: 'F', T: 'T', F: 'F' })[value]);
     if (key.length !== 4 || options.length !== 4 || key.some((value) => !value)) fail();
@@ -196,13 +197,15 @@ function topicPools(lang, root, labels, bankQuestion, practiceBank, markdown) {
       spec = both[lang];
     } catch (error) {
       if (!error.message.startsWith('Invalid online exam answer ')) throw error;
+      if (question.level) throw error;
       continue;
     }
     if (['tf', 'match'].includes(spec.type)) spec.steps = [0, 25, 50, 75, 100];
+    if (spec.type === 'sa' && spec.key.length === 2) spec.steps = [0, 50, 100];
     const part = (value, field) => slim('<body>' + markdown(value, lang, ref + '/' + field) + '</body>', 0).html.slice(6, -7);
     const version = digest(JSON.stringify(question));
     const [sourceExam, sourceGroup, sourceNo] = ref.split('/');
-    const level = mockTopics.advanced[sourceExam + '/' + sourceGroup]?.includes(Number(sourceNo)) ? 2 : 1;
+    const level = question.level ?? (mockTopics.advanced[sourceExam + '/' + sourceGroup]?.includes(Number(sourceNo)) ? 2 : 1);
     pools[topic].push({
       ref, version, variant: digest(prompt), exclude, level, type: q.type, key: spec.key, steps: spec.steps,
       body: part(q[lang].prompt, 'prompt') + answerFields(q, spec, lang, part),
@@ -315,7 +318,7 @@ function mockPage(paper, ctx) {
 }
 
 function mockPages(ctx) {
-  const { lang, root, labels, link, linkList, crumb, journeyUrl } = ctx;
+  const { lang, root, labels, link, linkList, crumb, journeyUrl, collectionLink } = ctx;
   const L = WORDS[lang];
   const entries = papers.map((paper) => mockPage(paper, ctx));
   const topicData = JSON.stringify({
@@ -340,6 +343,7 @@ function mockPages(ctx) {
     body: crumb(link(root, labels.title)) + '<header class="gradehead"><div><h1>' + esc(L.title) +
       '</h1><p class="lead">' + esc(L.lead) + '</p></div></header><div class="prose">' +
       '<p>' + link('#lo-trinh', L.roadmap) + ' · ' + link('#lich-su', L.history) + ' · ' + link('#luyen-theo-dang', L.topicPractice) + '</p>' +
+      '<p>' + collectionLink + '</p>' +
       linkList(entries.map((paper) => link(root + paper.suffix + '/', paper.title) + ' · ' + esc(paper.description))) +
       history + '</div>'
   }, ...entries];

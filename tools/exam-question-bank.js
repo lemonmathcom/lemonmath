@@ -7,6 +7,7 @@ const { exams: originalExams } = require('../data/question-bank-exams.json');
 const vietnamExams = require('../data/question-bank-vietnam.json');
 const { mockPages, topicPools, mockTitle, hasMock } = require('./vietnam-mock-exams.js');
 const mockTopics = require('../data/exam-mock-topics.json');
+const { collection, collectionId, collectionTitle } = require('./vietnam-math-bank.js');
 
 const WORDS = {
   en: {
@@ -34,7 +35,7 @@ const originalById = new Map(originalExams.map((exam) => [exam.id, exam]));
 const practiceById = new Map(vietnamExams.map((exam) => [exam.id, exam]));
 function bankQuestion(sourceId, topicId, number) {
   const pool = topicId === 'cau-hoi-moi' ? practiceById.get(sourceId)?.questions :
-    originalById.get(sourceId)?.topics[topicId]?.questions;
+    (collection[sourceId]?.[topicId] ?? originalById.get(sourceId)?.topics[topicId])?.questions;
   const question = pool?.find((item) => item.no === number);
   if (!question) throw new Error('Missing exam bank question ' + [sourceId, topicId, number].join('/'));
   return { ...question, source: sourceId + '/' + topicId + '/#cau-' + number };
@@ -69,6 +70,9 @@ function mockPracticeBank() {
       add(exam + '/' + group, [bankQuestion(exam, group, Number(no))], topic);
     }
   }
+  for (const [exam, groups] of Object.entries(collection)) {
+    for (const [group, { topic, questions }] of Object.entries(groups)) add(exam + '/' + group, questions, topic);
+  }
   return candidates;
 }
 const practiceBank = mockPracticeBank();
@@ -89,7 +93,8 @@ const vietnamById = new Map(vietnamExams.map((exam) => {
       title: { vi: 'Câu hỏi mới theo dạng đề', en: 'New questions in the exam style' },
       questions: exam.questions
     },
-    ...original?.topics
+    ...original?.topics,
+    ...collection[exam.id]
   };
   return [exam.id, { id: exam.id, title: original?.title || exam.title, topics, sources: exam.sources }];
 }));
@@ -98,7 +103,8 @@ const exams = [
   ...[...vietnamById.values()].filter((exam) => !originalById.has(exam.id))
 ];
 const uniqueQuestionCount = originalExams.reduce((sum, exam) => sum + questionCount(exam), 0) +
-  vietnamExams.reduce((sum, exam) => sum + exam.questions.length, 0);
+  vietnamExams.reduce((sum, exam) => sum + exam.questions.length, 0) +
+  Object.values(collection).reduce((sum, topics) => sum + questionCount({ topics }), 0);
 
 // Authored question blocks do not include their private CHECK code.
 function markdown(value, lang, key) {
@@ -122,18 +128,39 @@ function examBankPages(lang, root, examRoot, journeyUrl) {
   const linkList = (entries) => '<ul>' + entries.map((entry) => '<li>' + entry + '</li>').join('\n') + '</ul>';
   const crumb = (...links) => '<nav class="crumbs" aria-label="' + esc(labels.examPrep) + '">' + links.join(' › ') + '</nav>';
   const pages = [];
+  const collectionUrl = root + collectionId + '/';
+  const collectionLink = link(collectionUrl, collectionTitle[lang]);
   pages.push({
     suffix: '', title: labels.title,
     description: labels.count(uniqueQuestionCount),
     body: crumb(link(examRoot, labels.examPrep)) + '<header class="gradehead"><div><h1>' + esc(labels.title) + '</h1><p class="lead">' +
       esc(labels.count(uniqueQuestionCount)) + '</p></div></header><div class="prose"><p>' +
-      link(root + 'de-thi-thu/', mockTitle(lang)) + '</p>' +
+      collectionLink + ' · ' + link(root + 'de-thi-thu/', mockTitle(lang)) + '</p>' +
       linkList(exams.map((exam) => link(root + exam.id + '/', exam.title[lang]) + ' · ' + esc(labels.count(questionCount(exam))))) + '</div>'
+  });
+
+  const collectionLead = lang === 'vi'
+    ? 'Chọn kỳ thi để mở 125 câu luyện theo chủ đề. Mỗi câu có đáp án và lời giải. Dạng câu được tham khảo từ đề minh họa và hướng dẫn của các đơn vị tổ chức.'
+    : 'Choose an exam to browse 125 questions by topic. Each has an answer and a worked solution. Question formats draw on the organisers’ samples and guidance.';
+  pages.push({
+    suffix: collectionId, title: collectionTitle[lang], description: collectionLead,
+    body: crumb(link(examRoot, labels.examPrep), link(root, labels.title)) +
+      '<header class="gradehead"><div><h1>' + esc(collectionTitle[lang]) + '</h1><p class="lead">' +
+      esc(collectionLead) + '</p></div></header><div class="prose">' +
+      linkList(Object.entries(collection).map(([id,topics]) => link(root + id + '/#' + collectionId,
+        vietnamById.get(id).title[lang]) + ' · ' + esc(labels.count(questionCount({topics}))))) +
+      '<p>' + link(root + 'de-thi-thu/#luyen-theo-dang', lang === 'vi' ? 'Luyện theo dạng có chấm điểm' : 'Practise by topic with automatic marking') +
+      '</p></div>'
   });
 
   for (const exam of exams) {
     const examUrl = root + exam.id + '/';
     const topics = Object.entries(exam.topics);
+    const more = collection[exam.id];
+    const topicLinks = (entries) => linkList(entries.map(([id, topic]) =>
+      link(examUrl + id + '/', topic.title[lang]) + ' · ' + esc(labels.count(topic.questions.length))));
+    const expanded = more ? '<h2 id="' + collectionId + '">' + esc(lang === 'vi' ? '125 câu luyện thêm' : '125 further practice questions') +
+      '</h2>' + topicLinks(Object.entries(more)) : '';
     const mockLink = hasMock(exam.id) ? '<p>' + link(examUrl + 'de-thi-thu/', mockTitle(lang)) + '</p>' : '';
     const sources = exam.sources?.length
       ? '<h2>' + esc(labels.sources) + '</h2>' + linkList(exam.sources.map((source) => link(source.url, source.title[lang])))
@@ -141,9 +168,8 @@ function examBankPages(lang, root, examRoot, journeyUrl) {
     pages.push({
       suffix: exam.id, title: exam.title[lang], description: labels.count(questionCount(exam)),
       body: crumb(link(root, labels.title)) + '<header class="gradehead"><div><h1>' + esc(exam.title[lang]) +
-        '</h1><p class="lead">' + esc(labels.count(questionCount(exam))) + '</p></div></header><div class="prose">' + mockLink + '<h2>' +
-        esc(labels.topics) + '</h2>' + linkList(topics.map(([id, topic]) =>
-          link(examUrl + id + '/', topic.title[lang]) + ' · ' + esc(labels.count(topic.questions.length)))) + sources + '</div>'
+        '</h1><p class="lead">' + esc(labels.count(questionCount(exam))) + '</p></div></header><div class="prose">' + mockLink + expanded +
+        '<h2>' + esc(labels.topics) + '</h2>' + topicLinks(topics.filter(([id]) => !more?.[id])) + sources + '</div>'
     });
     for (const [id, topic] of topics) {
       const key = lang + '/' + exam.id + '/' + id;
@@ -167,10 +193,10 @@ function examBankPages(lang, root, examRoot, journeyUrl) {
       });
     }
   }
-  return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown, journeyUrl, practiceBank }));
+  return pages.concat(mockPages({ lang, root, labels, link, linkList, crumb, bankQuestion, markdown, journeyUrl, practiceBank, collectionLink }));
 }
 
 module.exports = {
-  examBankPages, examBankTitle: (lang) => WORDS[lang].title,
+  examBankPages, examBankTitle: (lang) => WORDS[lang].title, collectionId, collectionTitle,
   examTopicPools: (lang, root) => topicPools(lang, root, WORDS[lang], bankQuestion, practiceBank, markdown)
 };
