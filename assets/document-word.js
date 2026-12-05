@@ -22,8 +22,9 @@ function run(value, format = {}) {
   return `<w:r>${props ? `<w:rPr>${props}</w:rPr>` : ''}<w:t xml:space="preserve">${escape(value)}</w:t></w:r>`;
 }
 
-function paragraph(content, { style, center, keep, right } = {}) {
-  const properties = `${style ? `<w:pStyle w:val="${style}"/>` : ''}${keep ? '<w:keepNext/>' : ''}${center ? '<w:jc w:val="center"/>' : right ? '<w:jc w:val="right"/>' : ''}`;
+function paragraph(content, { style, center, keep, right, compact } = {}) {
+  const spacing = compact ? '<w:spacing w:before="0" w:after="0" w:line="288" w:lineRule="auto"/>' : '';
+  const properties = `${style ? `<w:pStyle w:val="${style}"/>` : ''}${keep ? '<w:keepNext/>' : ''}${spacing}${center ? '<w:jc w:val="center"/>' : right ? '<w:jc w:val="right"/>' : ''}`;
   return `<w:p>${properties ? `<w:pPr>${properties}</w:pPr>` : ''}${content}</w:p>`;
 }
 
@@ -122,11 +123,18 @@ function picture(image) {
     </pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r>`;
 }
 
-async function measureWorksheetOptions(sections) {
-  const lists = sections.flat().flatMap((block) => [...block.querySelectorAll('.qb-sheet-content > .qb-options')])
+async function measureWorksheetLayout(sections) {
+  const blocks = sections.flat();
+  const lists = blocks.flatMap((block) => [...block.querySelectorAll('.qb-sheet-content > .qb-options')])
     .filter((list) => list.childElementCount === 4 && list.firstElementChild.firstElementChild?.textContent === 'A.');
-  const columns = new Map(), formulaImages = new Map();
-  if (!lists.length) return { columns, formulaImages };
+  const tables = blocks.flatMap((block) => [...block.querySelectorAll(':is(.qb-sheet-question, .qb-sheet-answer) table')])
+    .filter((table) => {
+      const count = table.rows[0]?.cells.length;
+      return count >= 8 && [...table.rows].every((row) => row.cells.length === count &&
+        [...row.cells].every((cell) => cell.colSpan === 1 && cell.rowSpan === 1 && !cell.childElementCount));
+    });
+  const columns = new Map(), formulaImages = new Map(), tableWidths = new Map();
+  if (!lists.length && !tables.length) return { columns, formulaImages, tableWidths };
 
   // Word's default table cell margins are 108 twips on each side.
   const cellWidth = (count) => (contentWidth / count - 2 * 108) / 15;
@@ -142,12 +150,29 @@ async function measureWorksheetOptions(sections) {
     for (const option of list.children) option.style.width = 'max-content';
   }
   sheet.append(...copies);
+  const tableCopies = document.createElement('div');
+  tableCopies.className = 'qb-sheet-question';
+  tableCopies.style.width = `${contentWidth / 15}px`;
+  tableCopies.append(...tables.map((table) => table.cloneNode(true)));
+  if (tables.length) sheet.append(tableCopies);
   stage.append(sheet);
   document.body.append(stage);
   try {
     // Lay out the options so the worksheet font starts loading before measuring.
     stage.getBoundingClientRect();
     await document.fonts.ready;
+    for (const [index, table] of tables.entries()) {
+      const copy = tableCopies.children[index];
+      if (copy.getBoundingClientRect().width > contentWidth / 15 + 1) continue;
+      const { left, width } = copy.rows[0].getBoundingClientRect();
+      let end = 0;
+      tableWidths.set(table, [...copy.rows[0].cells].map((cell, col, cells) => {
+        const next = col === cells.length - 1 ? contentWidth : Math.round((cell.getBoundingClientRect().right - left) * contentWidth / width);
+        const span = next - end;
+        end = next;
+        return span;
+      }));
+    }
     for (const [index, list] of lists.entries()) {
       const copy = copies[index];
       const formulas = [...copy.querySelectorAll('.katex')];
@@ -168,13 +193,13 @@ async function measureWorksheetOptions(sections) {
         formulaImages.set(originals[i], image);
       }
     }
-    return { columns, formulaImages };
+    return { columns, formulaImages, tableWidths };
   } finally {
     stage.remove();
   }
 }
 
-function documentBody(sections, images, optionColumns) {
+function documentBody(sections, images, optionColumns, tableWidths) {
   function inline(node, format) {
     if (node.nodeType === 3) return run(node.textContent.replace(/[\t\r\n ]+/g, ' '), format);
     if (node.nodeType !== 1 || node.matches('[hidden],script,style,template,.katex-html')) return '';
@@ -217,11 +242,12 @@ function documentBody(sections, images, optionColumns) {
     }
     return result + (line ? paragraph(line, { center }) : '');
   }
-  function table(rows, center = false, bordered = false, proportions) {
+  function table(rows, center = false, bordered = false, proportions, measuredWidths) {
     if (!rows.length) return '';
     const columns = Math.max(...rows.map((row) => row.reduce((count, cell) => count + cell.span, 0)));
     if (!columns) return '';
-    const widths = Array.from({ length: columns }, (_, i) => Math.floor(contentWidth * (proportions?.[i] ?? 1 / columns)));
+    const widths = measuredWidths || Array.from({ length: columns }, (_, i) => Math.floor(contentWidth * (proportions?.[i] ?? 1 / columns)));
+    const margins = measuredWidths ? '<w:tblCellMar><w:top w:w="28" w:type="dxa"/><w:left w:w="52" w:type="dxa"/><w:bottom w:w="28" w:type="dxa"/><w:right w:w="52" w:type="dxa"/></w:tblCellMar>' : '';
     const borders = bordered ? '<w:tblBorders>' + ['top', 'left', 'bottom', 'right', 'insideH', 'insideV']
       .map((edge) => `<w:${edge} w:val="single" w:sz="4" w:color="B0B0B0"/>`).join('') + '</w:tblBorders>' : '';
     const grid = `<w:tblGrid>${widths.map((width) => `<w:gridCol w:w="${width}"/>`).join('')}</w:tblGrid>`;
@@ -231,14 +257,15 @@ function documentBody(sections, images, optionColumns) {
         const width = widths.slice(column, column + span).reduce((sum, size) => sum + size, 0);
         column += span;
         const code = node?.matches('.tq-code');
-        const content = code ? paragraph(inline(node, { bold: true }), { center: true }) : (node && groups(node, center)) || '<w:p/>';
+        const content = measuredWidths && node ? paragraph(inlineContent(node, { size: 22, bold: tag(node) === 'th' }), { center, compact: true })
+          : code ? paragraph(inline(node, { bold: true }), { center: true }) : (node && groups(node, center)) || '<w:p/>';
         const gridSpan = span > 1 ? `<w:gridSpan w:val="${span}"/>` : '';
         const vertical = merge ? `<w:vMerge w:val="${merge}"/>` : '';
         const border = code ? '<w:tcBorders><w:top w:val="single" w:sz="6"/><w:left w:val="single" w:sz="6"/><w:bottom w:val="single" w:sz="6"/><w:right w:val="single" w:sz="6"/></w:tcBorders><w:vAlign w:val="bottom"/>' : '';
         return `<w:tc><w:tcPr><w:tcW w:w="${width}" w:type="dxa"/>${gridSpan}${vertical}${border}</w:tcPr>${content}${content.endsWith('</w:tbl>') ? '<w:p/>' : ''}</w:tc>`;
       }).join('');
     };
-    return `<w:tbl><w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/>${borders}<w:tblLayout w:type="fixed"/></w:tblPr>${grid}${rows.map((row) =>
+    return `<w:tbl><w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/>${borders}<w:tblLayout w:type="fixed"/>${margins}</w:tblPr>${grid}${rows.map((row) =>
       `<w:tr><w:trPr><w:cantSplit/></w:trPr>${cells(row)}</w:tr>`).join('')}</w:tbl>`;
   }
   function tableRows(node) {
@@ -303,7 +330,8 @@ function documentBody(sections, images, optionColumns) {
       const style = name === 'h1' || node.matches('.tq-head h2') ? 'Title' : name === 'h2' ? 'Heading1' : 'Heading2';
       return paragraph(inlineContent(node), { style, center: center || style === 'Title', keep: true });
     }
-    if (name === 'table') return node.matches('.lm-doc-exam') ? table(tableRows(node), true, false, [.34, .66]) : table(tableRows(node), true, true);
+    if (name === 'table') return node.matches('.lm-doc-exam') ? table(tableRows(node), true, false, node.rows[0]?.cells.length === 2 ? [.34, .66] : undefined)
+      : table(tableRows(node), true, true, undefined, tableWidths.get(node));
     if ((name === 'ol' || name === 'ul') && !node.matches('.qb-options')) {
       let index = node.start || 1;
       return [...node.children].map((item) => {
@@ -423,7 +451,7 @@ function footer(info, { logo, qr }, code) {
 
 export async function makeDocx(sections, { language = document.documentElement.lang, imageProxy, exam = false, footer: info } = {}) {
   const fontsReady = exam ? null : embeddedFonts().catch(() => null);
-  const { columns: optionColumns, formulaImages } = await measureWorksheetOptions(sections);
+  const { columns: optionColumns, formulaImages, tableWidths } = await measureWorksheetLayout(sections);
   const api = document.querySelector('meta[name="lm-api"]')?.content;
   const proxy = imageProxy || (api ? api.replace(/\/+$/, '') + '/v1/worksheet-image' : '');
   const imageSelector = 'img,svg:not(.katex svg):not(svg svg)';
@@ -448,7 +476,7 @@ export async function makeDocx(sections, { language = document.documentElement.l
   const footerImages = brand ? [brand.logo, brand.qr].filter(Boolean) : [];
   for (const image of footerImages) media[`word/media/image${image.id}.png`] = image.bytes;
   const footerRels = info && `<Relationships xmlns="${packageRels}"><Relationship Id="rIdSource" Type="${officeRels}/hyperlink" Target="${escape(info.url)}" TargetMode="External"/>${footerImages.map(({ id }) => `<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`).join('')}</Relationships>`;
-  const footers = documentBody(sections, images, optionColumns).map((body, index) => {
+  const footers = documentBody(sections, images, optionColumns, tableWidths).map((body, index) => {
     const n = index + 1;
     let reference = '', type = '';
     if (info) {

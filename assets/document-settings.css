@@ -14,7 +14,7 @@
 .lm-doc-heading .lm-doc-brand img { width: 30mm; height: 12mm; max-width: 30mm; max-height: 12mm; object-fit: contain; object-position: left center; }
 .lm-doc-heading table.lm-doc-exam { width: 100%; margin: 0; border: 0; table-layout: fixed; border-collapse: collapse; }
 .lm-doc-heading table.lm-doc-exam td { padding: 0 1mm; border: 0; vertical-align: top; text-align: center; overflow-wrap: anywhere; }
-.lm-doc-heading table.lm-doc-exam td:first-child { width: 34%; }
+.lm-doc-heading table.lm-doc-exam td:first-child:not(:only-child) { width: 34%; }
 .lm-doc-heading .lm-doc-exam :is(p, strong, em) { display: block; margin: 0; }
 .lm-doc-heading .lm-doc-exam .lm-doc-authority { text-decoration: underline; text-underline-offset: 2pt; }
 .lm-doc-heading .lm-doc-exam p { margin: 0; }

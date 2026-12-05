@@ -932,8 +932,8 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
         <h2 id="qb-print-title">${esc(T.print.heading)}</h2>
         <p data-qb-print-count></p>
         <label>${esc(T.print.title)} <input name="title" type="text" maxlength="180" required autofocus></label>
-        <label>${esc(T.print.time)} <input name="time" type="text" maxlength="180" placeholder="${esc(T.print.timeExample)}" required></label>
-        <label>${esc(T.print.purpose)} <input name="purpose" type="text" maxlength="220" required></label>
+        <input name="time" type="hidden">
+        <input name="purpose" type="hidden">
         <div data-qb-document-settings></div>
         <label class="qb-print-include"><input name="solutions" type="checkbox"> ${esc(T.print.include)}</label>
         <label class="qb-print-include"><input name="shareQr" type="checkbox"> ${esc(T.print.includeQr)}</label>
@@ -974,8 +974,6 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
             <summary>${esc(T.print.editPreview)}</summary>
             <div class="qb-preview-info">
               <label>${esc(T.print.title)} <input type="text" data-qb-preview-field="title" maxlength="180"></label>
-              <label>${esc(T.print.time)} <input type="text" data-qb-preview-field="time" maxlength="180"></label>
-              <label>${esc(T.print.purpose)} <input type="text" data-qb-preview-field="purpose" maxlength="220"></label>
             </div>
             <ol class="qb-preview-order" data-qb-preview-order aria-label="${esc(T.print.questionOrder)}"></ol>
             <p class="sr" data-qb-preview-order-status role="status"></p>

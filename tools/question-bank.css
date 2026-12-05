@@ -691,7 +691,6 @@
   .qb-preview-content { padding: 8px; }
   .qb-preview-info { grid-template-columns: minmax(0, 1fr); }
   .qb-preview-content .qb-print { padding: 12px; }
-  .qb-preview-content .qb-sheet-head dl > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
 }
 
 .qb-print {
@@ -711,10 +710,6 @@
 .qb-print a { text-decoration: underline; }
 .qb-sheet-head { padding-bottom: 0; margin-bottom: 2mm; }
 .qb-sheet-head h1[hidden] { display: none; }
-.qb-sheet-head dl { margin: 2mm 0 4mm; }
-.qb-sheet-head dl > div { display: grid; grid-template-columns: 42mm 1fr; gap: 2mm; }
-.qb-sheet-head dt { font-weight: 700; }
-.qb-sheet-head dd { margin: 0; }
 .qb-sheet-student { display: flex; flex-wrap: wrap; gap: 2mm 5mm; }
 .qb-sheet-student i { display: inline-block; width: 28mm; border-bottom: .7pt dotted; }
 .qb-sheet-student span:first-child i { width: 57mm; }

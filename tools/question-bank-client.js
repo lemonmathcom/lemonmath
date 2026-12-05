@@ -1540,7 +1540,6 @@
     sheet.className = 'qb-print';
     sheet.innerHTML = `<header class="qb-sheet-head">
       <h1>${esc(draft.title)}</h1>
-      ${worksheetDetails(draft)}
       <div class="qb-sheet-student">
         <span>${esc(T.print.name)} <i></i></span><span>${esc(T.print.className)} <i></i></span><span>${esc(T.print.date)} <i></i></span>
       </div>
@@ -1554,7 +1553,7 @@
 
   function applySheetHeading(header, title) {
     header.querySelector('h1').hidden = true;
-    window.lmDocument.applyHeader(header, window.lmDocument.settings(), { title, kind: 'worksheet' });
+    window.lmDocument.applyHeader(header, window.lmDocument.settings(), { title, kind: 'worksheet', showKind: false });
   }
 
   function cancelQrPreview() {
@@ -1734,9 +1733,6 @@
       const header = sheet.querySelector('.qb-sheet-head');
       header.querySelector('h1').textContent = draft.title;
       applySheetHeading(header, draft.title);
-      const [time, purpose] = header.querySelectorAll('dd');
-      time.textContent = draft.time;
-      purpose.textContent = draft.purpose;
     }
 
     sheet.querySelector(':scope > .qb-sheet-qr')?.remove();

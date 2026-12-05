@@ -156,7 +156,7 @@
     return box;
   }
 
-  function header(settings, { answerKey = false, language = document.documentElement.lang, title = '', subtitle = '', kind = 'test', authority = '', duration = '' } = {}) {
+  function header(settings, { answerKey = false, language = document.documentElement.lang, title = '', subtitle = '', kind = 'test', authority = '', duration = '', showKind = true } = {}) {
     const text = (field) => typeof settings[field] === 'string' ? settings[field].slice(0, 100) : '';
     const add = (parent, tag, value) => {
       if (!value) return;
@@ -194,7 +194,7 @@
       add(school, 'strong', institution.toLocaleUpperCase(language));
       if (institution) school.lastElementChild.className = 'lm-doc-authority';
       add(school, 'strong', details('school').toLocaleUpperCase(language));
-      add(school, 'strong', labels[kind]);
+      if (showKind) add(school, 'strong', labels[kind]);
       if (kind === 'test') {
         add(school, 'em', '\u00a0');
         school.lastElementChild.className = 'lm-doc-page-count';
@@ -208,6 +208,7 @@
       const time = details('duration') || duration || (kind === 'test' ? (isVi ? '…… phút' : '…… minutes') : '');
       if (time) add(exam, 'em', `${labels.duration}: ${time}`);
       add(exam, 'p', subtitle);
+      if (!school.childElementCount) school.remove();
       header.append(table);
     }
     return header;
