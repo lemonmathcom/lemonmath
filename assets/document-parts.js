@@ -36,6 +36,18 @@
     return `<h3 class="lm-doc-part" data-kwn>${section.title}<span>${instructions}</span></h3>`;
   }
 
-  if (typeof module === 'object' && module.exports) module.exports = { part, group, heading };
-  else window.lmDocumentParts = { part, group, heading };
+  const validCode = (value) => typeof value === 'string' && /^(?=.*[A-Z])(?=.*[0-9])[A-Z0-9]{4}$/.test(value);
+
+  function randomCode() {
+    const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    let code;
+    do {
+      code = Array.from({ length: 4 }, () => alphabet[Math.floor(Math.random() * alphabet.length)]).join('');
+    } while (!validCode(code));
+    return code;
+  }
+
+  const documentParts = { part, group, heading, validCode, randomCode };
+  if (typeof module === 'object' && module.exports) module.exports = documentParts;
+  else window.lmDocumentParts = documentParts;
 })();

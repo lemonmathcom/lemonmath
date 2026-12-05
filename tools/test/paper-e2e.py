@@ -107,7 +107,7 @@ def builder(br, lang):
     codes = [header.rsplit(' ', 1)[-1] for header in headers]
     feet = page.locator('#tq-out .lp-page:not([data-key]) .lm-doc-footer-page > div').all_text_contents()
     v = {'vi': 'Mã đề thi', 'en': 'Test code'}[lang]
-    check(len(codes) == len(set(codes)) == 2 and all(re.fullmatch(r'1[0-9]{3}', c) for c in codes), 'builder: two distinct codes in 1000–1999')
+    check(len(codes) == len(set(codes)) == 2 and all(re.fullmatch(r'(?=.*[A-Z])(?=.*[0-9])[A-Z0-9]{4}', c) for c in codes), 'builder: two distinct four-character codes containing letters and digits')
     check({f.rsplit(' ', 1)[-1] for f in feet} == set(codes), 'builder: each test page footer has a generated code')
     key_label = {'vi': 'Đáp án mã đề', 'en': 'Answers, version'}[lang]
     key_headings = page.locator('#tq-out .lp-page[data-key] h3.tq-part').all_text_contents()
@@ -119,7 +119,7 @@ def builder(br, lang):
             ''.join(ET.fromstring(docx.read(name)).itertext())
             for name in docx.namelist() if re.fullmatch(r'word/footer[0-9]+\.xml', name)
         ]
-    word_codes = [match.group(1) for footer in footers if (match := re.search(rf'{v} (1[0-9]{{3}})', footer))]
+    word_codes = [match.group(1) for footer in footers if (match := re.search(rf'{v} ([A-Z0-9]{{4}})', footer))]
     check(word_codes == codes, 'builder: Word footers match the preview')
     address = {'vi': 'lemonmath.com/vi/giao-vien', 'en': 'lemonmath.com/teachers'}[lang]
     check(all(address in footer for footer in footers), 'builder: Word footers print the real address')

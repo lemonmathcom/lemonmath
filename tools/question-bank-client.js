@@ -93,6 +93,7 @@
   const qrLowCapacity = 2953;
   const qrScale = 8;
   const sheetFields = ['title', 'time', 'purpose'];
+  let worksheetCode;
   const picked = new Set();
   const trayRows = new Map();
   let reviewing = false, selecting = false;
@@ -592,7 +593,9 @@
 
   function draftContent(draft) {
     const info = Object.fromEntries(sheetFields.map((name) => [name, draft[name]]));
-    return { ...info, questions: draft.questions, solutions: draft.solutions, ...(draft.numberByPart === true && { numberByPart: true }) };
+    return { ...info, questions: draft.questions, solutions: draft.solutions,
+      ...(parts.validCode(draft.worksheetCode) && { worksheetCode: draft.worksheetCode }),
+      ...(draft.numberByPart === true && { numberByPart: true }) };
   }
 
   const draftPayload = (draft) => ({ format: draftFormat, version: draftVersion, draft: draftContent(draft) });
@@ -638,6 +641,7 @@
 
   function fillWorksheet(info) {
     for (const name of sheetFields) printFields.namedItem(name).value = info[name];
+    worksheetCode = parts.validCode(info.worksheetCode) ? info.worksheetCode : parts.randomCode();
     printFields.solutions.checked = Boolean(info.solutions);
     if (printFields.shareQr) printFields.shareQr.checked = false;
     if (printFields.studentQr) {
@@ -673,7 +677,8 @@
         draftFeedback(panel, T.draft.conflict);
         return;
       }
-      activeDraft = writeDraft({ ...info, questions: keys, solutions: printFields.solutions.checked }, id);
+      activeDraft = writeDraft({ ...info, questions: keys, solutions: printFields.solutions.checked,
+        worksheetCode: worksheetCode ||= parts.randomCode() }, id);
     } catch {
       draftFeedback(panel, T.draft.saveError);
       return;
@@ -1468,7 +1473,7 @@
     const info = Object.fromEntries(sheetFields.map((name) =>
       [name, printFields.namedItem(name).value.trim() || defaults[name]]));
     const solutions = printFields.solutions.checked && !printFields.studentQr?.checked;
-    return { ...info, questions: questions.map(questionKey), solutions };
+    return { ...info, questions: questions.map(questionKey), solutions, worksheetCode: worksheetCode ||= parts.randomCode() };
   }
 
   function worksheetDetails({ time, purpose }) {
@@ -1540,8 +1545,11 @@
     sheet.className = 'qb-print';
     sheet.innerHTML = `<header class="qb-sheet-head">
       <h1>${esc(draft.title)}</h1>
-      <div class="qb-sheet-student">
-        <span>${esc(T.print.name)} <i></i></span><span>${esc(T.print.className)} <i></i></span><span>${esc(T.print.date)} <i></i></span>
+      <div class="qb-sheet-identification">
+        <div class="qb-sheet-student">
+          <span>${esc(T.print.name)} <i></i></span><span>${esc(T.print.className)} <i></i></span><span>${esc(T.print.date)} <i></i></span>
+        </div>
+        <b class="qb-sheet-code tq-code">${lang === 'vi' ? 'Mã phiếu' : 'Worksheet code'}: ${esc(draft.worksheetCode)}</b>
       </div>
     </header>
     ${items}`;

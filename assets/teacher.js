@@ -435,9 +435,10 @@
       var indices = items.map(function (_, i) { return i; });
       var groups = KINDS.map(function (k) { return indices.filter(function (i) { return items[i].y === k; }); });
       var eligible = mixOptions ? indices.filter(function (i) { return items[i].y === 'mc' && !items[i].x; }) : [];
-      var codes = shuffle(Array.from({ length: 1000 }, function (_, i) { return String(1000 + i); })).slice(0, count);
+      var codes = new Set();
+      while (codes.size < count) codes.add(window.lmDocumentParts.randomCode());
       var seen = new Set();
-      return codes.map(function (code) {
+      return Array.from(codes, function (code) {
         var ord, perm, signature;
         // Short sections may have fewer distinct arrangements than the number of requested codes.
         for (var tries = 0; tries < 24; tries++) {
@@ -534,7 +535,7 @@
      * Data lives for the length of the lesson in a small realtime database (Firebase REST API):
      *   live/<pin>/meta holds the question refs, version layouts and the assigned layout index per student.
      *   live/<pin>/p/<student id> = { n: name, a: { <original question index>: answer in original order }, d, t }
-     * The four-digit codes stay in the teacher's session storage.
+     * The test version codes stay in the teacher's session storage.
      * Closing the class deletes it. */
     var DB = app.getAttribute('data-live');
     if (DB) (function () {

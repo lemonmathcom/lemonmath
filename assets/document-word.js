@@ -211,7 +211,7 @@ function documentBody(sections, images, optionColumns, tableWidths) {
       if (equation) return `<m:oMath>${mathNode(equation)}</m:oMath>`;
     }
     if (tag(node) === 'br') return '<w:r><w:br/></w:r>';
-    if (node.matches('.tq-fields i,.tq-ans i,.ws-fields i,.ws-info i,.qb-sheet-student i,.ws-line')) return run(node.matches('.s,.ws-info i,.ws-line') ? ' .............. ' : ' ................................................ ', format);
+    if (node.matches('.tq-fields i,.tq-ans i,.ws-fields i,.ws-info i,.qb-sheet-student i,.ws-line')) return run(node.matches('.s,.ws-info i,.ws-line,.qb-sheet-student span:not(:first-child) i') ? ' .............. ' : ' ................................................ ', format);
     if (node.matches('.tq-tf td i')) return run('☐', format);
     const options = { ...format };
     if (node.matches('b,strong')) options.bold = true;
@@ -328,6 +328,10 @@ function documentBody(sections, images, optionColumns, tableWidths) {
       return keepWithNext(content.slice(0, last)) + content.slice(last) + end;
     }
     if (node.matches('.tq-part')) return paragraph(inlineContent(node, { bold: true }), { keep: true });
+    if (node.matches('.qb-sheet-identification')) {
+      const [student, code] = node.children;
+      return table([[{ node: student, span: 1 }, { node: code, span: 1 }]], false, false, [.76, .24]);
+    }
     if (node.matches('.tq-fields')) {
       const fields = document.createElement('div');
       fields.className = 'tq-fields';

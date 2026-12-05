@@ -710,9 +710,16 @@
 .qb-print a { text-decoration: underline; }
 .qb-sheet-head { padding-bottom: 0; margin-bottom: 2mm; }
 .qb-sheet-head h1[hidden] { display: none; }
-.qb-sheet-student { display: flex; flex-wrap: wrap; gap: 2mm 5mm; }
-.qb-sheet-student i { display: inline-block; width: 28mm; border-bottom: .7pt dotted; }
-.qb-sheet-student span:first-child i { width: 57mm; }
+.qb-sheet-identification { display: flex; align-items: center; justify-content: space-between; gap: 2mm 4mm; }
+.qb-sheet-student { display: flex; flex-wrap: wrap; gap: 1mm 4mm; }
+.qb-sheet-student span { white-space: nowrap; }
+.qb-sheet-student i { display: inline-block; width: 17mm; border-bottom: .7pt dotted; }
+.qb-sheet-student span:first-child i { width: 47mm; }
+.qb-print .qb-sheet-code { flex: none; white-space: nowrap; border: .7pt solid; border-radius: 0; padding: .5mm 2mm; margin: 0; }
+@media screen and (max-width: 520px) {
+  .qb-preview-content .qb-sheet-identification { flex-wrap: wrap; }
+  .qb-preview-content .qb-sheet-code { margin-inline-start: auto; }
+}
 .qb-sheet-question, .qb-sheet-answer { margin: 0 0 1.65mm; }
 .qb-sheet-content { text-align: justify; }
 .qb-sheet-content > b:first-child + p:not(:has(img, svg:not(.katex-html *), .katex-display)) { display: inline; }
