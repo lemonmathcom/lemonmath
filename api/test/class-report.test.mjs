@@ -684,10 +684,30 @@ test('family class reports require student approval and lose access on unlink, P
   ]);
   assert.doesNotMatch(JSON.stringify(family), /0425|9132|Hà|Nam|"pin"|"proof"|"student_id"|"answers"/);
 
+  work('TEST03', 'test', NOW + 5 * MINUTE);
+  const questions = JSON.stringify([{ y: 'mc', q: 'Chọn U', o: ['U', 'V', 'W', 'X'], k: 'A', e: '<p>Chọn U vì đó là đáp án.</p>' }]);
+  const frame = JSON.stringify({ ord: [0], perm: { 0: [1, 2, 0, 3] } });
+  sql.prepare("UPDATE assignments SET items = ? WHERE id = 'TEST03'").run(questions);
+  attempt('TEST03', sid, NOW - 3 * MINUTE, 0, 0.25, { answers: '{"0":"D"}' });
+  sql.prepare("UPDATE attempts SET frame = ? WHERE assignment_id = 'TEST03' AND student_id = ?").run(frame, sid);
+  const reviewRequest = { class_id: 'room', id: 'TEST03', code: parent };
+  const hidden = await call('family/class-review', reviewRequest);
+  assert.equal(hidden.review, null);
+  assert.equal(hidden.key_at, NOW + 5 * MINUTE);
+  assert.equal(hidden.stats, undefined);
+  await call('family/class-review', { ...reviewRequest, code: secondParent }, 404);
+  sql.prepare("UPDATE assignments SET show_key = 'submit' WHERE id = 'TEST03'").run();
+  const released = await call('family/class-review', reviewRequest);
+  assert.deepEqual(released.review[0].o, ['V', 'W', 'U', 'X']);
+  assert.equal(released.review[0].mine, 'D');
+  assert.equal(released.review[0].k, 'C');
+  assert.match(released.review[0].e, /Chọn U/);
+
   await call('family/class-unlink', { id: 'room', code: secondJourney });
   assert.equal((await call('family/view', { code: parent })).classes.length, 1);
   await call('family/class-unlink', { id: 'room', code: journeyCode });
   assert.deepEqual((await call('family/view', { code: parent })).classes, []);
+  await call('family/class-review', reviewRequest, 404);
   await call('family/class-link', body);
   sql.prepare('UPDATE students SET pin = ? WHERE id = ?').run('5533', sid);
   assert.deepEqual((await call('family/view', { code: parent })).classes, []);

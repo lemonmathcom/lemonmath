@@ -28,7 +28,11 @@ To follow along from your device, save the journey on your child's device with a
 
 In **Assign work**, choose a child and select **Existing lesson**, **Worksheet** or **Timed test**. For a worksheet or test, choose the grade, topic and difficulty. Select questions individually or let Lemonmath choose at random. Select **Preview** to check the recipient, questions and due date. You can print the preview or go back and edit before assigning it. Your child opens **My learning journey** to complete the work and receive a score.
 
+After your child submits a worksheet or test, select **View submitted work** to compare their answers with the answer key and open any saved solutions. Filter to missed, partly correct or unanswered questions, then make a focused worksheet from those questions or assign the related lesson again. Check the recipient and due date in the preview before assigning.
+
 If a teacher assigns work through Lemonmath, your child can open **Share class results** in My learning journey. They enter their student code or paste their personal results link, then enter their 4-digit PIN and agree to share. You can see test scores, homework completion and overdue work under **Class results**. Your child can unlink a class at any time.
+
+Detailed class answers follow the teacher’s release time and are available while the class retains the submission.
 
 ## Start a family study group
 

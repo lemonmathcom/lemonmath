@@ -129,7 +129,8 @@ test('siblings receive separate worksheets and timed tests which are marked on t
     return { student, parent };
   }
   const [first, second] = await Promise.all([child('Lớp 3'), child('Lớp 6')]);
-  const items = [{ y: 'mc', q: 'Mỗi tuần có bao nhiêu ngày?', o: ['5', '6', '7', '8'], k: 'C' }];
+  const items = [{ y: 'mc', q: 'Mỗi tuần có bao nhiêu ngày?', o: ['5', '6', '7', '8'], k: 'C',
+    e: '<p>Một tuần có bảy ngày.</p>', grade: 'g3', lesson_id: 'week', lt: 'Tuần lễ' }];
   const testItems = [{ y: 'sa', q: 'Tính 1/2 + 1/2', k: '1' }];
   const due = '2026-12-05';
   const worksheetBody = { code: first.parent, kind: 'worksheet', title: 'Phiếu lớp 3', due, items, request_id: 'a'.repeat(24) };
@@ -141,13 +142,21 @@ test('siblings receive separate worksheets and timed tests which are marked on t
   const [exam] = (await post('family/inbox', { code: second.student })).work;
   await post('family/paper-open', { code: first.student, id: exam.id }, 404);
   await post('family/paper-preview', { code: first.parent, id: exam.id }, 404);
+  await post('family/paper-review', { code: first.parent, id: worksheet.id }, 404);
+  await post('family/paper-review', { code: second.parent, id: worksheet.id }, 404);
   const preview = await post('family/paper-preview', { code: first.parent, id: worksheet.id });
   assert.equal(preview.items[0].q, items[0].q);
   assert.equal(preview.items[0].k, undefined);
+  assert.equal(preview.items[0].e, undefined);
   const openedWorksheet = await post('family/paper-open', { code: first.student, id: worksheet.id });
   assert.equal(openedWorksheet.deadline, null);
   const done = await post('family/paper-submit', { code: first.student, id: worksheet.id, answers: { 0: 'C' } });
   assert.equal(done.work.score, 10);
+  assert.equal(done.items[0].e, undefined);
+  const review = await post('family/paper-review', { code: first.parent, id: worksheet.id });
+  assert.deepEqual(review.review[0], { y: 'mc', q: items[0].q, o: items[0].o, c: 1, k: 'C',
+    e: items[0].e, mine: 'C', pts: 0.25, max: 0.25, lt: 'Tuần lễ', grade: 'g3', lesson_id: 'week' });
+  await post('family/paper-review', { code: first.student, id: worksheet.id }, 400);
   assert.equal((await post('family/paper-submit', { code: first.student, id: worksheet.id, answers: {} })).work.score, 10);
 
   await post('family/paper-submit', { code: second.student, id: exam.id, answers: { 0: '1' } }, 409);
@@ -161,8 +170,10 @@ test('siblings receive separate worksheets and timed tests which are marked on t
   const report = await post('family/view', { code: second.parent });
   assert.equal(report.work[0].score, 10);
   assert.equal(report.weeks.at(-1).results[0].title, 'Kiểm tra lớp 6');
+  assert.equal(report.weeks.at(-1).results[0].work_id, exam.id);
   assert.equal(report.weeks.at(-1).completed, 1);
   assert.equal(report.high.kind, 'family-test');
+  assert.equal((await post('family/paper-review', { code: second.parent, id: exam.id })).review[0].mine, '1');
   assert.equal((await post('family/paper-submit', { code: second.student, id: exam.id, answers: { 0: '2' } })).work.score, 10);
   assert.equal((await post('family/view', { code: first.parent })).weeks.at(-1).results[0].title, 'Phiếu lớp 3');
 });

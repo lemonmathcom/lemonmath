@@ -28,7 +28,11 @@ Trang [Hành trình học của tôi](../hanh-trinh/) cho biết con nên học 
 
 Trong **Giao bài**, chọn con rồi chọn **Bài học có sẵn**, **Phiếu bài tập** hoặc **Bài kiểm tra có thời gian**. Khi tạo phiếu hay đề, bố mẹ chọn lớp, chủ đề và mức độ, rồi tự chọn từng câu hoặc để Lemonmath chọn ngẫu nhiên. Bấm **Xem trước** để kiểm tra người nhận, nội dung và hạn nộp. Bố mẹ có thể in bản xem trước hoặc quay lại chỉnh sửa rồi mới giao. Con mở **Hành trình học** để làm bài và nhận điểm.
 
+Sau khi con nộp phiếu hoặc đề, bấm **Xem bài đã nộp** để đối chiếu câu con làm với đáp án và mở lời giải đã lưu. Bố mẹ có thể lọc câu sai, đúng một phần hoặc bỏ trống, rồi **Soạn phiếu ôn từ các câu chưa đạt** hoặc giao lại bài học liên quan. Kiểm tra người nhận và hạn nộp trong bản xem trước trước khi giao.
+
 Nếu thầy cô giao bài qua Lemonmath, con có thể mở **Chia sẻ kết quả lớp học** trong Hành trình học. Con nhập mã học sinh hoặc dán đường dẫn kết quả cá nhân, rồi dùng PIN 4 số và xác nhận đồng ý chia sẻ. Bố mẹ xem điểm kiểm tra, tỉ lệ nộp bài và bài quá hạn ở mục **Kết quả từ lớp học**. Con có thể gỡ liên kết bất cứ lúc nào.
+
+Chi tiết bài của lớp hiện theo lịch mở đáp án của thầy cô và trong thời gian lớp còn lưu bài làm.
 
 ## Lập nhóm học tập cho cả nhà
 

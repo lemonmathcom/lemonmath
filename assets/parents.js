@@ -28,6 +28,16 @@
     pickQuestion: 'Hãy chọn ít nhất một câu để xem trước.', pickLabel: (n) => `Chọn câu ${n}`,
     preview: 'Xem trước', previewHeading: 'Xem trước bài giao', backToEdit: 'Quay lại chỉnh sửa', to: 'Giao cho', retry: 'Tải lại câu hỏi',
     assignTo: (name) => `Giao bài cho ${name}`, questionCount: (n) => `${n} câu`, minutes: (n) => `${n} phút`,
+    viewSubmission: 'Xem bài đã nộp', submission: 'Chi tiết bài đã nộp', submittedWhen: 'Nộp lúc',
+    closeSubmission: 'Đóng chi tiết', review_unavailable: 'Chi tiết bài làm này hiện không còn hoặc chưa được lưu.',
+    answerRelease: (when) => `Giáo viên mở đáp án và lời giải từ ${when}.`,
+    onlyMissed: 'Chỉ hiện câu cần ôn', reviewCounts: { right: 'Đúng', partial: 'Đúng một phần', wrong: 'Sai', blank: 'Bỏ trống' },
+    reviewIdeas: 'Gợi ý ôn tập', retryMissed: 'Soạn phiếu ôn từ các câu chưa đạt',
+    reviewNone: 'Con đã làm đúng tất cả các câu trong bài này.',
+    reviewAdvice: 'Cùng con xem lại lời giải rồi giao một phiếu ngắn để con thử lại.',
+    reviewTitle: (title) => `Ôn lại · ${title}`, reviewNote: 'Con làm lại các câu đã sai, đúng một phần hoặc bỏ trống trong bài trước.',
+    reviewLimit: (n) => `Phiếu ôn lấy ${n} câu chưa đạt đầu tiên.`,
+    assignLessonReview: 'Giao bài học để ôn', redoLesson: 'Giao lại bài học', confirmLesson: 'Xem trước bài ôn', lessonPreview: 'Bài học và kiểm tra có sẵn',
     paperError: 'Chưa tải được ngân hàng câu hỏi của lớp này.', bad_items: 'Chưa tạo được đề từ các câu đã chọn.', bad_name: 'Hãy đặt tên cho phiếu hoặc đề.',
     too_big: 'Nội dung đề quá dài. Hãy bỏ bớt một số câu và xem lại đề.',
     workHelp: 'Con mở bài trong Hành trình học và nộp một bài kiểm tra mới. Hạn nộp tính đến hết ngày đã chọn, theo giờ Việt Nam.',
@@ -80,6 +90,16 @@
     pickQuestion: 'Select at least one question to preview.', pickLabel: (n) => `Select question ${n}`,
     preview: 'Preview', previewHeading: 'Assignment preview', backToEdit: 'Back to editing', to: 'Assign to', retry: 'Reload questions',
     assignTo: (name) => `Assign to ${name}`, questionCount: (n) => `${n} questions`, minutes: (n) => `${n} minutes`,
+    viewSubmission: 'View submitted work', submission: 'Submitted work', submittedWhen: 'Submitted',
+    closeSubmission: 'Close submission', review_unavailable: 'Detailed answers are unavailable for this submission.',
+    answerRelease: (when) => `The teacher will release answers and solutions at ${when}.`,
+    onlyMissed: 'Show only questions to review', reviewCounts: { right: 'Correct', partial: 'Partly correct', wrong: 'Incorrect', blank: 'Unanswered' },
+    reviewIdeas: 'Suggested review', retryMissed: 'Make a worksheet from missed questions',
+    reviewNone: 'Your child answered every question correctly.',
+    reviewAdvice: 'Go through the solutions together, then assign a short worksheet for your child to try again.',
+    reviewTitle: (title) => `Review · ${title}`, reviewNote: 'Try the questions you got wrong, partly right or left unanswered last time.',
+    reviewLimit: (n) => `The worksheet uses the first ${n} missed questions.`,
+    assignLessonReview: 'Assign lesson for review', redoLesson: 'Reassign lesson', confirmLesson: 'Preview review', lessonPreview: 'Existing lesson and quiz',
     paperError: 'Could not load the question bank for this grade.', bad_items: 'Could not create a paper from these questions.', bad_name: 'Enter a title for the worksheet or test.',
     too_big: 'This paper is too long. Remove some questions and preview it again.',
     workHelp: 'Your child opens the lesson in My learning journey and submits a new test. Work is due by the end of the selected day in Vietnam time.',
@@ -136,7 +156,7 @@
   const banks = new Map();
   const chapterBanks = new Map();
   const paperDrafts = new WeakMap();
-  let activeForm, preview;
+  let activeForm, preview, submission, reviewDraft;
   function profileName(p) {
     const ordinal = T.childName + ' ' + (profiles.indexOf(p) + 1);
     if (!p.nick) return ordinal;
@@ -163,7 +183,7 @@
       return response.json();
     }).then((data) => {
       catalog = data.tracks.map((track) => ({ name: track.name, items: track.ch.flatMap((chapter) => chapter.ls.map(([id, title, path, count]) => {
-        const lesson = { id, title, url: new URL(path, catalogUrl).href, count };
+        const lesson = { id, title, url: new URL(path, catalogUrl).href, count, grade: track.id };
         lessons.set(id, lesson);
         return lesson;
       })).filter((lesson) => lesson.count > 0) })).filter((track) => track.items.length);
@@ -208,24 +228,23 @@
     if (!paperDrafts.has(form)) paperDrafts.set(form, { grade: '', bank: null, rows: [], selected: new Map(), limit: QUESTION_PAGE });
     return paperDrafts.get(form);
   }
-  function candidates(items, ids, label, extra = false) {
+  function candidates(items, byIndex, label, grade, extra = false) {
     const context = /câu (hỏi )?(trên|trước|\d)|(bảng|hình|dữ liệu|đề bài) (ở )?(trên|trước)|previous|preceding|shown above|question \d/i;
     const external = /<(?:img|svg|canvas|iframe|video|object)\b/i;
     return items.flatMap((item) => {
-      if (!ids.has(item.l) || !Object.hasOwn(T.questionTypes, item.y) || !item.q?.trim() || item.q.length > 20000 || !item.k ||
+      const lesson = byIndex.get(item.l);
+      if (!lesson || !Object.hasOwn(T.questionTypes, item.y) || !item.q?.trim() || item.q.length > 20000 || !item.k ||
           (item.y !== 'sa' && item.o?.length !== 4) || (extra && context.test(item.q)) ||
           item.o?.some((text) => text.length > 5000) || [item.q, ...(item.o || [])].some((text) => external.test(text))) return [];
-      const tags = Array.isArray(item.v) ? item.v : [item.v];
-      const level = LEVELS.findLast((value) => tags.includes(value)) || 'untitled';
       const key = JSON.stringify([item.y, item.q.trim(), item.o]);
-      return [{ item, key, level, topic: label }];
+      return [{ item: { ...item, grade, lesson_id: lesson.id, lt: lesson.t }, key, level: rowLevel(item), topic: label }];
     });
   }
   async function questionsFor(grade, bank, index) {
     const chapter = bank.chapters[index];
     if (!chapter) return [];
-    const ids = new Set(chapter.lessons.map((lesson) => bank.extended ? lesson.b : lesson.i).filter((id) => id >= 0));
-    const rows = candidates(bank.base.items, ids, chapter.t);
+    const ids = new Map(chapter.lessons.map((lesson) => [bank.extended ? lesson.b : lesson.i, lesson]).filter(([id]) => id >= 0));
+    const rows = candidates(bank.base.items, ids, chapter.t, grade);
     if (bank.extended && chapter.f) {
       const key = grade + '-' + index;
       if (!chapterBanks.has(key)) {
@@ -233,7 +252,7 @@
         chapterBanks.set(key, request);
       }
       const { items } = await chapterBanks.get(key);
-      rows.push(...candidates(items, new Set(chapter.lessons.map((lesson) => lesson.i)), chapter.t, true));
+      rows.push(...candidates(items, new Map(chapter.lessons.map((lesson) => [lesson.i, lesson])), chapter.t, grade, true));
     }
     const distinct = new Map();
     rows.forEach((row) => { if (!distinct.has(row.key)) distinct.set(row.key, row); });
@@ -351,6 +370,11 @@
     return rows;
   }
   const workTitle = (item) => item.title ? esc(item.title) : lessonLink(item.lesson_id);
+  const requestId = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (byte) => byte.toString(16).padStart(2, '0')).join('');
+  const rowLevel = (item) => LEVELS.findLast((value) => (Array.isArray(item.v) ? item.v : [item.v]).includes(value)) || 'untitled';
+  const paperItems = (rows) => rows.map(({ item: { y, q, o, k, x, c, v, e, grade, lt, lesson_id } }) =>
+    ({ y, q, o, k, x, c, v, e, grade, lt, lesson_id }));
+
   function assignmentForm(data) {
     if (edit === undefined) return '';
     const item = edit && data.work.find((row) => row.id === edit);
@@ -358,7 +382,9 @@
     const due = item ? dateInput(item.due_at - 1) : dateInput(now + DAY);
     return `<form class="pa-form" id="pa-assignment"><div data-pa-editor><h3>${item ? workTitle(item) : T.addWork}</h3>
       <p class="pa-meta">${T.to} <strong>${esc(profileName(current))}</strong></p>
-      ${item ? '' : `<label>${T.kind}<select name="kind">${option('lesson', T.lessonWork)}${option('worksheet', T.worksheet)}${option('family-test', T.timed)}</select></label>
+      ${reviewDraft?.lesson ? `<p>${lessonLink(reviewDraft.lesson.id, reviewDraft.lesson.title)}</p>` : reviewDraft ?
+        `<p>${T.questionCount(reviewDraft.rows.length)} · ${T.worksheet}</p><label>${T.titleField}<input name="title" required maxlength="90" value="${esc(reviewDraft.title)}"></label>` :
+        item ? '' : `<label>${T.kind}<select name="kind">${option('lesson', T.lessonWork)}${option('worksheet', T.worksheet)}${option('family-test', T.timed)}</select></label>
         <fieldset data-kind="lesson"><p>${T.workHelp}</p><div class="pa-form-grid"><label>${T.grade}<select name="grade">${catalog.map((track, i) => option(i, track.name)).join('')}</select></label>
         <label>${T.lesson}<select name="lesson" required>${lessonOptions(0)}</select></label></div></fieldset>
         <fieldset data-kind="paper" hidden disabled><p>${T.paperHelp}</p><div class="pa-form-grid">
@@ -376,31 +402,34 @@
         <label>${T.titleField}<input name="title" required maxlength="90"></label></fieldset>
         <fieldset data-kind="family-test" hidden disabled><label>${T.duration}<input type="number" name="duration" min="5" max="120" value="30" required></label></fieldset>`}
       <label>${T.due}<input name="due" type="date" required min="${today}" max="${dateInput(now + 90 * DAY)}" value="${due < today ? today : due}"></label>
-      <label>${T.note}<textarea name="note" rows="2" maxlength="200">${item ? esc(item.note) : ''}</textarea></label>
-      <div class="pa-actions"><button class="btn" type="submit">${item ? T.save : T.addWork}</button>${button('close-edit', T.cancelEdit)}</div></div>
+      <label>${T.note}<textarea name="note" rows="2" maxlength="200">${esc(item?.note || reviewDraft?.note || '')}</textarea></label>
+      <div class="pa-actions"><button class="btn" type="submit">${reviewDraft ? T.confirmLesson : item ? T.save : T.addWork}</button>${button('close-edit', T.cancelEdit)}</div></div>
       <section class="pa-preview" data-pa-preview aria-labelledby="pa-preview-heading" hidden></section></form>`;
   }
   function showPreview(form, body, rows) {
     const P = window.lmFamilyPaper, panel = form.querySelector('[data-pa-preview]');
-    const child = profileName(current), grade = form.elements.paperGrade.selectedOptions[0].textContent;
+    const child = profileName(current);
+    const grade = form.elements.paperGrade?.selectedOptions[0]?.textContent || '';
+    const lesson = body.kind === 'lesson';
     const byLevel = Object.keys(T.levels).flatMap((level) => {
       const count = rows.filter((row) => row.level === level).length;
       return count ? [T.levels[level] + ' ' + count] : [];
     }).join(' · ');
     const expiry = day.format(new Date(body.due + 'T00:00:00+07:00'));
     const note = body.note?.trim();
-    const summary = (body.kind === 'worksheet' ? T.worksheet : T.timed) + ' · ' + T.questionCount(rows.length) +
+    const kind = lesson ? T.lessonPreview : (body.kind === 'worksheet' ? T.worksheet : T.timed) + ' · ' + T.questionCount(rows.length);
+    const summary = kind +
       (body.duration_min ? ' · ' + T.minutes(body.duration_min) : '') + ' · ' + T.due + ' ' + expiry;
     const printable = { title: body.title, items: body.items, summary, note };
     preview = { form, recipient: current, body, printable };
     form.querySelector('[data-pa-editor]').hidden = true;
     panel.innerHTML = `<h3 id="pa-preview-heading" tabindex="-1">${T.previewHeading}</h3>
-      <p>${T.to} <strong>${esc(child)}</strong> · ${esc(grade)}</p>
+      <p>${T.to} <strong>${esc(child)}</strong>${grade ? ' · ' + esc(grade) : ''}</p>
       <div class="pa-paper"><h4>${esc(body.title)}</h4>
-      <p>${esc(summary)}</p><p class="pa-meta">${esc(byLevel)}</p>${note ? `<p class="pa-preview-note">${esc(note)}</p>` : ''}
-      ${P.questions(body.items, {}, false)}</div>
+      <p>${esc(summary)}</p>${byLevel ? `<p class="pa-meta">${esc(byLevel)}</p>` : ''}${note ? `<p class="pa-preview-note">${esc(note)}</p>` : ''}
+      ${lesson ? lessonLink(body.lesson) : P.questions(body.items, {}, false)}</div>
       <p role="status" data-preview-status></p><div class="pa-actions">
-      ${button('confirm-paper', esc(T.assignTo(child)), true)}${button('back-to-editor', T.backToEdit)}${button('print-preview', T.print)}</div>`;
+      ${button('confirm-paper', esc(T.assignTo(child)), true)}${button('back-to-editor', T.backToEdit)}${lesson ? '' : button('print-preview', T.print)}</div>`;
     panel.hidden = false;
     panel.querySelector('h3').focus();
   }
@@ -425,12 +454,14 @@
     if (!rows.length) return `<p>${T.emptyTests}</p>`;
     return `<div class="pa-table-wrap"><table class="pa-table"><thead><tr><th scope="col">${T.lesson}</th><th scope="col">${T.when}</th><th scope="col">${T.score}</th></tr></thead><tbody>${rows.slice(0, visible).map((row) => {
       const kind = T.kinds[row.kind];
-      return `<tr><td>${row.title ? esc(row.title) : lessonLink(row.lesson_id, kind)}${row.lesson_id || row.title ? `<small>${kind}${row.number > 0 ? ' · ' + (row.number + 1) : ''}</small>` : ''}</td><td>${time.format(row.at)}</td><td><strong>${score(row.score)}</strong></td></tr>`;
+      return `<tr><td>${row.title ? esc(row.title) : lessonLink(row.lesson_id, kind)}${row.lesson_id || row.title ? `<small>${kind}${row.number > 0 ? ' · ' + (row.number + 1) : ''}</small>` : ''}
+        ${row.work_id ? button('paper-review', T.viewSubmission, false, row.work_id) : ''}</td><td>${time.format(row.at)}</td><td><strong>${score(row.score)}</strong></td></tr>`;
     }).join('')}</tbody></table></div>${rows.length > visible ? button('more', T.more) : ''}`;
   }
   function feedback(data) {
     const overdue = data.work.filter((item) => item.status === 'overdue').length;
-    const review = data.review.map((r) => `<li><strong>${lessonLink(r.lesson_id, T.kinds[r.kind])}</strong><p>${T.review(score(r.from), score(r.score))}</p></li>`).join('');
+    const review = data.review.map((r) => `<li><strong>${lessonLink(r.lesson_id, T.kinds[r.kind])}</strong><p>${T.review(score(r.from), score(r.score))}</p>
+      ${lessons.get(r.lesson_id)?.count ? button('review-lesson', T.assignLessonReview, false, r.lesson_id) : ''}</li>`).join('');
     const high = data.high ? `<li><strong>${data.high.title ? esc(data.high.title) : lessonLink(data.high.lesson_id, T.kinds[data.high.kind])}</strong><p>${T.high(score(data.high.score))}</p></li>` : '';
     const gain = data.gain ? `<li><strong>${lessonLink(data.gain.lesson_id, T.kinds[data.gain.kind])}</strong><p>${T.gain(score(data.gain.from), score(data.gain.score))}</p></li>` : '';
     return `<div class="pa-feedback"><section class="pa-section pa-support"><h3>${T.focus}</h3>${overdue ? `<p><a href="#pa-work" data-act="overdue">${T.overdueCount(overdue)}</a></p>` : ''}${review ? `<ul>${review}</ul>` : overdue ? '' : `<p>${T.focusEmpty}</p>`}</section>
@@ -445,7 +476,8 @@
     const support = [signals.low ? T.classLow(chosen.test_count) : '', homework.overdue ? T.overdueCount(homework.overdue) : ''].filter(Boolean);
     const highlight = [signals.high ? T.classHigh(score(chosen.average)) : '', signals.improved ? T.classGain(score(signals.change)) : ''].filter(Boolean);
     const signalList = (title, rows, style) => rows.length ? `<div class="${style}"><h4>${title}</h4><ul>${rows.map((row) => `<li>${row}</li>`).join('')}</ul></div>` : '';
-    const results = chosen.results.slice().reverse().map((item) => `<tr><td>${esc(item.title)}<small>${T.classKinds[item.mode]}</small></td>
+    const results = chosen.results.slice().reverse().map((item) => `<tr><td>${esc(item.title)}<small>${T.classKinds[item.mode]}</small>
+      ${item.status === 'submitted' ? button('class-review', T.viewSubmission, false, room.id + '|' + item.code) : ''}</td>
       <td>${time.format(item.close_at)}</td><td class="${item.status === 'overdue' ? 'pa-overdue' : ''}">${T.classStates[item.status]}</td><td><strong>${score(item.score)}</strong></td></tr>`).join('');
     return `<section class="pa-section" id="pa-classes"><div class="pa-between"><h3>${T.classTitle}</h3>
       <label class="pa-select">${T.classSelect}<select name="classroom">${classes.map((item) => option(item.id, item.name, item === room)).join('')}</select></label></div>
@@ -465,8 +497,77 @@
     return `<section class="pa-section" id="pa-work"><div class="pa-between"><h3>${T.work}</h3><label class="pa-select">${T.filter}<select name="filter">${option('all', T.all, filter === 'all')}${Object.entries(T.states).map(([id, label]) => option(id, label, filter === id)).join('')}</select></label></div>
       ${rows.length ? `<ul class="pa-work">${rows.map((item) => `<li><div><strong>${workTitle(item)}</strong><p class="pa-meta">${item.title ? T.kinds[item.kind] + ' · ' : ''}${T.due} ${day.format(item.due_at - 1)}${item.completed_at ? ' · ' + time.format(item.completed_at) : ''}</p>${item.note ? `<p>${esc(item.note)}</p>` : ''}</div>
         <div class="pa-actions"><span class="pa-state pa-${item.status}">${T.states[item.status]}${item.score == null ? '' : ' · ' + score(item.score) + '/10'}</span>
+        ${item.completed_at && item.title ? button('paper-review', T.viewSubmission, false, item.id) : ''}
+        ${item.completed_at && !item.title && lessons.get(item.lesson_id)?.count ? button('review-lesson', T.redoLesson, false, item.lesson_id) : ''}
         ${item.title && item.status !== 'cancelled' ? button('print-paper', T.print, false, item.id) : ''}
         ${['pending', 'overdue'].includes(item.status) ? (item.started_at ? '' : button('edit', T.edit, false, item.id)) + button('cancel', T.cancel, false, item.id) : ''}</div></li>`).join('')}</ul>` : `<p>${T.workEmpty}</p>`}</section>`;
+  }
+
+  function missedQuestions(result) {
+    const P = window.lmFamilyPaper;
+    return result.review.filter((row) => P.reviewStatus(row) !== 'right');
+  }
+  function reviewLessons(missed, grade) {
+    const totals = new Map();
+    for (const row of missed) {
+      let lesson = lessons.get(row.lesson_id);
+      if (!lesson && row.lt) {
+        const candidates = [...lessons.values()].filter((item) => item.count && item.title === row.lt &&
+          (!(row.grade || grade) || item.grade === (row.grade || grade)));
+        if (candidates.length === 1) lesson = candidates[0];
+      }
+      if (lesson?.count) totals.set(lesson, (totals.get(lesson) || 0) + 1);
+    }
+    return [...totals].sort((a, b) => b[1] - a[1]).slice(0, 3);
+  }
+  function submissionBody(state) {
+    if (state.error) return `<p role="status">${esc(T[state.error] || T.network)}</p>`;
+    const result = state.result;
+    if (!result) return `<p role="status">${T.load}</p>`;
+    const points = result.max > 0 ? score(result.got / result.max * 10) + '/10' : '—';
+    const intro = `<h4>${esc(result.title)}</h4><p>${T.submittedWhen} ${time.format(result.submitted_at)} · <strong>${points}</strong></p>`;
+    if (!result.review) return intro + `<p>${T.answerRelease(time.format(result.key_at))}</p>`;
+    const P = window.lmFamilyPaper, missed = missedQuestions(result);
+    const totals = { right: 0, partial: 0, wrong: 0, blank: 0 };
+    result.review.forEach((row) => totals[P.reviewStatus(row)]++);
+    const suggested = reviewLessons(missed, result.grade);
+    return intro + `<dl class="pa-metrics pa-review-metrics">${Object.entries(totals).map(([status, n]) => metric(T.reviewCounts[status], n)).join('')}</dl>
+      <section class="pa-review-advice"><h4>${T.reviewIdeas}</h4>${missed.length ?
+        `<p>${T.reviewAdvice}${missed.length > MAX_PAPER ? ' ' + T.reviewLimit(MAX_PAPER) : ''}</p>
+        <div class="pa-actions">${button('review-missed', T.retryMissed, true)}</div>${suggested.length ?
+        `<ul class="pa-work">${suggested.map(([lesson, n]) => `<li><span>${lessonLink(lesson.id)} · ${T.questionCount(n)}</span>
+          ${button('review-lesson', T.assignLessonReview, false, lesson.id)}</li>`).join('')}</ul>` : ''}` : `<p>${T.reviewNone}</p>`}</section>
+      ${missed.length ? `<label class="pa-check pa-review-filter"><input type="checkbox" name="missedOnly"${state.missedOnly ? ' checked' : ''}> ${T.onlyMissed}</label>` : ''}
+      ${P.review(result.review, state.missedOnly)}`;
+  }
+  function submissionPanel() {
+    if (!submission || submission.owner !== current) return '';
+    return `<section class="pa-section pa-submission" id="pa-submission" aria-labelledby="pa-submission-title">
+      <div class="pa-between"><h3 id="pa-submission-title" tabindex="-1">${T.submission} · ${esc(profileName(current))}</h3>
+      ${button('close-submission', T.closeSubmission)}</div>${submissionBody(submission)}</section>`;
+  }
+  async function openSubmission(action, id) {
+    const [classId, assignment] = action === 'class-review' ? id.split('|') : ['', id];
+    const state = { owner: current, action, originalId: id, missedOnly: false };
+    submission = state;
+    render();
+    const heading = app.querySelector('#pa-submission-title');
+    heading?.focus();
+    const result = await post(action, { code: state.owner.code, id: assignment, class_id: classId });
+    if (submission !== state || current !== state.owner) return;
+    const focus = document.activeElement === heading;
+    state.result = result.error ? null : result;
+    state.error = result.error;
+    render();
+    if (focus) app.querySelector('#pa-submission-title')?.focus();
+  }
+  function startReview(plan) {
+    preview = undefined;
+    activeForm = undefined;
+    reviewDraft = plan;
+    edit = null;
+    render();
+    app.querySelector('#pa-assignment [name="due"]').focus();
   }
 
   function lockControls(locked) {
@@ -487,7 +588,7 @@
       ${current ? `<div class="pa-between pa-toolbar"><label class="pa-select">${T.child}<select name="profile">${profiles.map((p, i) => option(i, profileName(p), p === current)).join('')}</select></label>
         <div class="pa-actions">${button('add', T.add)}${button('refresh', T.refresh)}${button('remove', T.remove)}${data && catalog.length ? button('assign', T.addWork, true) : ''}</div></div>` : ''}
       ${addForm()}<p class="pa-status" role="status">${esc(message || current?.error || '')}</p>
-      ${data ? `<p class="pa-meta">${T.synced} ${time.format(data.at)}${!catalogReady ? ` · ${T.catalogError}` : ''}</p>${assignmentForm(data)}${feedback(data)}
+      ${data ? `<p class="pa-meta">${T.synced} ${time.format(data.at)}${!catalogReady ? ` · ${T.catalogError}` : ''}</p>${assignmentForm(data)}${submissionPanel()}${feedback(data)}
         <div class="pa-section"><label class="pa-select">${T.week}<select name="week">${data.weeks.map((w, i) => option(i, weekName(w), w === selected)).join('')}</select></label></div>
         ${stats(data, selected)}${classResults(data.classes || [], selected.start)}${workList(data)}` : ''}`;
     const form = app.querySelector('#pa-assignment');
@@ -496,7 +597,10 @@
     activeForm = form ? { owner: current, id: edit, form: restore || form } : undefined;
     lockControls(busy);
   }
-  function selectProfile(p) { current = p; edit = undefined; week = null; selectedClass = undefined; filter = 'all'; visible = 12; }
+  function selectProfile(p) {
+    current = p; edit = undefined; reviewDraft = undefined; submission = undefined;
+    week = null; selectedClass = undefined; filter = 'all'; visible = 12;
+  }
   async function view(p) {
     busy = true;
     render(T.load);
@@ -517,6 +621,13 @@
       case 'kind': changeKind(input.form); break;
       case 'paperGrade': current.grade = input.value; remember(); topics(input.form); break;
       case 'topic': loadPaperTopic(input.form); break;
+      case 'missedOnly':
+        if (submission?.owner === current) {
+          submission.missedOnly = input.checked;
+          render();
+          app.querySelector('[name="missedOnly"]').focus();
+        }
+        break;
       case 'paperLevel':
       case 'selectWay':
       case 'onlyPicked': draftFor(input.form).limit = QUESTION_PAGE; drawPicker(input.form); break;
@@ -555,10 +666,37 @@
         break;
       case 'assign':
       case 'edit':
+        if (reviewDraft) { activeForm = undefined; reviewDraft = undefined; }
         edit = control.dataset.id || null; render();
         app.querySelector(edit ? '[name="due"]' : '[name="lesson"]').focus();
         break;
-      case 'close-edit': edit = undefined; render(); app.querySelector('[data-act="assign"], [data-act="refresh"]').focus(); break;
+      case 'close-edit': edit = undefined; reviewDraft = undefined; render(); app.querySelector('[data-act="assign"], [data-act="refresh"]').focus(); break;
+      case 'paper-review':
+      case 'class-review':
+        await openSubmission(control.dataset.act, control.dataset.id);
+        break;
+      case 'close-submission': {
+        const previous = submission;
+        submission = undefined;
+        render();
+        const trigger = [...app.querySelectorAll('[data-act="' + previous.action + '"]')].find((b) => b.dataset.id === previous.originalId);
+        (trigger || app.querySelector('[data-act="refresh"]'))?.focus();
+        break;
+      }
+      case 'review-lesson': {
+        const lesson = lessons.get(control.dataset.id);
+        if (lesson?.count) startReview({ lesson });
+        break;
+      }
+      case 'review-missed':
+        if (submission?.owner === current && submission.result?.review) {
+          const result = submission.result;
+          const rows = missedQuestions(result).slice(0, MAX_PAPER).map((item) => ({
+            item: { ...item, grade: item.grade || result.grade }, level: rowLevel(item)
+          }));
+          if (rows.length) startReview({ rows, title: T.reviewTitle(result.title).slice(0, 90), note: T.reviewNote });
+        }
+        break;
       case 'more-questions': {
         const form = control.form, draft = draftFor(form), firstNew = draft.limit;
         draft.limit += QUESTION_PAGE;
@@ -607,6 +745,8 @@
       return;
     }
     edit = undefined;
+    reviewDraft = undefined;
+    submission = undefined;
     await view(current);
     if (!current.error) render(action === 'cancel' ? T.cancelled : T.saved);
   }
@@ -617,16 +757,30 @@
     if (form.id === 'pa-assignment') {
       if (preview?.form === form) return;
       const payload = { id: edit, lesson: fields.get('lesson'), due: fields.get('due'), note: fields.get('note'), kind: fields.get('kind') };
+      if (reviewDraft) {
+        if (!form.reportValidity()) return;
+        const { lesson, rows } = reviewDraft;
+        payload.kind = lesson ? 'lesson' : 'worksheet';
+        payload.title = lesson ? lesson.title : fields.get('title').trim();
+        if (!payload.title) { form.elements.title.focus(); return; }
+        if (lesson) payload.lesson = lesson.id;
+        else {
+          payload.items = paperItems(rows);
+          payload.request_id = requestId();
+        }
+        showPreview(form, payload, rows || []);
+        return;
+      }
       if (payload.kind && payload.kind !== 'lesson') {
         if (!form.reportValidity()) return;
         let rows;
         try { rows = chooseItems(form, Number(fields.get('count'))); }
         catch (error) { pickerStatus(form, error.message); return; }
-        payload.items = rows.map(({ item: { y, q, o, k, x, c, v } }) => ({ y, q, o, k, x, c, v }));
+        payload.items = paperItems(rows);
         payload.title = fields.get('title').trim();
         if (!payload.title) { pickerStatus(form, T.bad_name); form.elements.title.focus(); return; }
         payload.duration_min = fields.get('duration');
-        payload.request_id = Array.from(crypto.getRandomValues(new Uint8Array(12)), (byte) => byte.toString(16).padStart(2, '0')).join('');
+        payload.request_id = requestId();
         current.grade = fields.get('paperGrade');
         remember();
         showPreview(form, payload, rows);

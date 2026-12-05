@@ -17,7 +17,7 @@ export function familyReport(doc, assignments, now) {
   }));
   for (const item of assignments) {
     if (item.kind !== 'lesson' && item.completed_at && item.score != null) {
-      log.push({ lesson_id: '', title: item.title, kind: item.kind, number: 0, at: item.completed_at, score: item.score });
+      log.push({ lesson_id: '', work_id: item.id, title: item.title, kind: item.kind, number: 0, at: item.completed_at, score: item.score });
     }
   }
   log.sort((a, b) => a.at - b.at);

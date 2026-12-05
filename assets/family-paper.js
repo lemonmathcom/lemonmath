@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   const tags = new Set(['p', 'span', 'strong', 'b', 'i', 'em', 'br', 'sub', 'sup', 'ol', 'ul', 'li',
-    'table', 'thead', 'tbody', 'tr', 'th', 'td', 'blockquote', 'div']);
+    'table', 'thead', 'tbody', 'tfoot', 'caption', 'tr', 'th', 'td', 'blockquote', 'div', 'figure', 'figcaption', 'small']);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   function format(html) {
     const source = document.createElement('template');
@@ -12,6 +12,15 @@
       if (n.nodeType === 3) return esc(n.textContent);
       if (n.nodeType !== 1) return '';
       const name = n.localName;
+      if (name === 'img') {
+        try {
+          const url = new URL(n.getAttribute('src') || '', location.href);
+          if (url.origin === location.origin && /^\/(?:assets\/|(?:vi\/)?(?:kho-de-thi|tai-lieu)\/)[a-z0-9/_.%-]+\.(?:svg|png|jpe?g|webp)$/i.test(url.pathname)) {
+            return '<img src="' + esc(url.pathname) + '" alt="' + esc(n.getAttribute('alt') || '') + '" loading="lazy">';
+          }
+        } catch (error) { /* Omit invalid images. */ }
+        return '';
+      }
       if (!tags.has(name)) return '';
       if (name === 'span' && n.classList.contains('tex')) {
         try {
@@ -24,6 +33,48 @@
       return '<' + name + '>' + Array.from(n.childNodes, node).join('') + '</' + name + '>';
     }
     return Array.from(source.content.childNodes, node).join('');
+  }
+
+  const reviewText = document.documentElement.lang === 'vi' ? {
+    right: 'Đúng', partial: 'Đúng một phần', wrong: 'Sai', blank: 'Bỏ trống', mine: 'Con trả lời', key: 'Đáp án',
+    explanation: 'Lời giải', missing: 'Chưa có lời giải được lưu cho câu này.', t: 'Đúng', f: 'Sai'
+  } : {
+    right: 'Correct', partial: 'Partly correct', wrong: 'Incorrect', blank: 'Unanswered', mine: 'Child’s answer', key: 'Answer',
+    explanation: 'Solution', missing: 'No solution was saved for this question.', t: 'True', f: 'False'
+  };
+  function reviewStatus(row) {
+    if (!row.mine || (row.y === 'tf' && /^-+$/.test(row.mine))) return 'blank';
+    if (row.pts >= row.max) return 'right';
+    const hasCorrectStatement = row.y === 'tf' && [...row.k].some((key, i) => row.mine[i] === key);
+    return row.pts > 0 || hasCorrectStatement ? 'partial' : 'wrong';
+  }
+
+  function review(rows, missesOnly) {
+    const T = reviewText, fmt = new Intl.NumberFormat(document.documentElement.lang, { maximumFractionDigits: 3 });
+    const tf = (value) => value === 'T' ? T.t : value === 'F' ? T.f : T.blank;
+    const answer = (row, value) => {
+      if (!value) return esc(T.blank);
+      const option = row.y === 'mc' && row.o?.['ABCD'.indexOf(value)];
+      return option ? esc(value) + '. ' + format(option) : esc(value);
+    };
+    return '<ol class="pa-questions pa-review-questions">' + rows.map((row, i) => {
+      const status = reviewStatus(row);
+      if (missesOnly && status === 'right') return '';
+      const answers = row.y === 'tf' ? '<ol type="a" class="pa-review-statements">' + row.o.map((option, part) => {
+        const mine = row.mine[part], key = row.k[part];
+        const state = !mine || mine === '-' ? 'blank' : mine === key ? 'right' : 'wrong';
+        return '<li>' + format(option) + '<p><span class="pa-state pa-review-' + state + '">' + T[state] + '</span> ' +
+          T.mine + ' ' + tf(mine) + ' · ' + T.key + ' ' + tf(key) + '</p></li>';
+      }).join('') + '</ol>' :
+        (row.y === 'mc' ? '<ol type="A">' + row.o.map((o) => '<li>' + format(o) + '</li>').join('') + '</ol>' : '') +
+        '<dl class="pa-review-answers"><div><dt>' + T.mine + '</dt><dd>' + answer(row, row.mine) + '</dd></div>' +
+        '<div><dt>' + T.key + '</dt><dd>' + answer(row, row.k) + '</dd></div></dl>';
+      const explanation = row.e ? format(row.e) : '';
+      return '<li value="' + (i + 1) + '" class="pa-question"><div class="pa-between"><span class="pa-state pa-review-' +
+        status + '">' + T[status] + '</span><strong>' + fmt.format(row.pts) + ' / ' + fmt.format(row.max) + '</strong></div>' +
+        '<div>' + format(row.q) + '</div>' + answers +
+        '<details><summary>' + T.explanation + '</summary>' + (explanation || '<p>' + T.missing + '</p>') + '</details></li>';
+    }).join('') + '</ol>';
   }
 
   function questions(items, answers, editable) {
@@ -65,5 +116,5 @@
     window.addEventListener('afterprint', () => host.remove(), { once: true });
     window.print();
   }
-  window.lmFamilyPaper = { format, questions, answers, print };
+  window.lmFamilyPaper = { format, questions, answers, print, review, reviewStatus };
 })();

@@ -907,7 +907,8 @@ function resultOf(a, items, frame, att, now) {
     const perm = frame.perm[ci];
     let k = it.k;
     if (perm && it.y === 'mc') k = 'ABCD'[perm.indexOf('ABCD'.indexOf(it.k))];
-    return Object.assign({}, sitems[d], { k, e: it.e || '', mine: disp[d] == null ? '' : disp[d], pts: p, max: MAXP[it.y] });
+    return { ...sitems[d], k, e: it.e || '', mine: disp[d] ?? '', pts: p, max: MAXP[it.y],
+      lt: it.lt || '', v: it.v, grade: it.grade, lesson_id: it.lesson_id };
   });
   return { got: Math.round(got * 1000) / 1000, max: Math.round(max * 1000) / 1000, stats: st, auto: !!att.auto, late: !!att.late, submitted_at: att.submitted_at, review: open ? review : null, key_at: open ? null : a.close_at };
 }
@@ -1280,8 +1281,44 @@ async function linkFamilyClass(req, env, id, body) {
 
 const familyClassOptions = async (env, id) => (await familyClassLinks(env, id)).map(({ class_id, class_name }) => ({ id: class_id, name: class_name }));
 
+async function parentPaperReview(env, key, id, now) {
+  if (!okId(id)) fail(404, 'review_unavailable');
+  const row = await env.DB.prepare(`SELECT a.* FROM family_assignments a JOIN journeys j ON j.id = a.journey_id
+    WHERE j.parent_key = ? AND a.id = ? AND a.paper IS NOT NULL AND a.completed_at IS NOT NULL AND a.cancelled_at IS NULL`)
+    .bind(key, id).first();
+  if (!row) fail(404, 'review_unavailable');
+  const items = JSON.parse(row.paper);
+  return json({ title: row.title, ...resultOf({ show_key: 'submit' }, items, makeFrame(items, false),
+    { answers: row.answers, submitted_at: row.completed_at, late: row.completed_at >= row.due_at }, now) });
+}
+
+async function parentClassReview(env, key, classId, id, now) {
+  if (!okId(classId) || typeof id !== 'string' || !/^[A-Z0-9]{6}$/.test(id)) fail(404, 'review_unavailable');
+  const row = await env.DB.prepare(`SELECT a.title, a.bank, a.items, a.close_at, a.duration_min, a.show_key,
+      x.answers, x.frame, x.started_at, x.submitted_at, x.auto, x.late
+    FROM family_class_links l JOIN journeys j ON j.id = l.journey_id
+    JOIN students s ON s.id = l.student_id AND s.class_id = l.class_id AND s.active = 1
+    JOIN assignments a ON a.class_id = l.class_id AND a.id = ?
+    JOIN attempts x ON x.assignment_id = a.id AND x.student_id = s.id
+    WHERE j.parent_key = ? AND l.class_id = ? AND a.purge_at >= ? AND x.started_at IS NOT NULL`)
+    .bind(id, key, classId, now).first();
+  if (!row) fail(404, 'review_unavailable');
+  if (!row.submitted_at) {
+    const due = deadlineOf(row, row);
+    if (now <= due + GRACE) fail(404, 'review_unavailable');
+    row.submitted_at = due;
+    row.auto = 1;
+  }
+  const items = JSON.parse(row.items);
+  const frame = row.frame ? JSON.parse(row.frame) : makeFrame(items, false);
+  const result = resultOf(row, items, frame, row, now);
+  if (!result.review) return json({ title: row.title, got: result.got, max: result.max,
+    submitted_at: result.submitted_at, key_at: result.key_at, review: null });
+  return json({ title: row.title, grade: row.bank, ...result });
+}
+
 async function family(req, env, action) {
-  const b = await readBody(req, action === 'assign' ? 180e3 : 4096), now = Date.now();
+  const b = await readBody(req, action === 'assign' ? 600e3 : 4096), now = Date.now();
   if (['connect', 'revoke', 'inbox', 'class-link', 'class-unlink', 'paper-open', 'paper-save', 'paper-submit'].includes(action)) {
     const { id, row } = await journeyRow(env, b.code);
     if (!row) fail(404, 'no_journey');
@@ -1310,12 +1347,17 @@ async function family(req, env, action) {
     return json({ linked: !!key, code: code ? code.match(/.{4}/g).join('-') : null });
   }
 
-  if (!['view', 'assign', 'edit', 'cancel', 'paper-preview'].includes(action)) fail(404, 'not_found');
+  if (!['view', 'assign', 'edit', 'cancel', 'paper-preview', 'paper-review', 'class-review'].includes(action)) fail(404, 'not_found');
   const code = codeOf(b.code);
   if (!/^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{20}$/.test(code)) fail(400, 'bad_parent_code');
   const key = await hmac(env, 'family:' + code);
   const row = await env.DB.prepare('SELECT id, data, updated_at FROM journeys WHERE parent_key = ?').bind(key).first();
   if (!row) fail(404, 'no_family');
+  if (action === 'paper-review') {
+    await finishFamilyTests(env, row.id, now);
+    return parentPaperReview(env, key, b.id, now);
+  }
+  if (action === 'class-review') return parentClassReview(env, key, b.class_id, b.id, now);
   if (action === 'paper-preview') {
     const paper = await env.DB.prepare('SELECT title, paper FROM family_assignments WHERE id = ? AND journey_id = ? AND paper IS NOT NULL')
       .bind(typeof b.id === 'string' ? b.id : '', row.id).first();
@@ -1348,7 +1390,12 @@ async function family(req, env, action) {
           AND completed_at IS NULL AND cancelled_at IS NULL AND started_at IS NULL`).bind(end, note, b.id, key).run();
     } else if (b.kind === 'worksheet' || b.kind === 'family-test') {
       if (!Array.isArray(b.items) || b.items.length > 20) fail(400, 'bad_items');
-      const items = cleanItems(b.items.map((item) => item && { ...item, e: '' }));
+      const items = cleanItems(b.items).map((item, i) => {
+        const { grade, lesson_id } = b.items[i];
+        if (typeof grade === 'string' && /^g(?:[1-9]|1[0-2])$/.test(grade)) item.grade = grade;
+        if (okId(lesson_id)) item.lesson_id = lesson_id;
+        return item;
+      });
       const duration = b.kind === 'family-test' ? num(b.duration_min, 5, 120, 30) : 0;
       const title = clean(b.title, 90);
       if (!title) fail(400, 'bad_name');

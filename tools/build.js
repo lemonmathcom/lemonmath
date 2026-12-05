@@ -987,7 +987,7 @@ function writeBank(lang, questionBank) {
             } catch (e) { warn(C.rel + ': bỏ qua một câu khi lập ngân hàng câu hỏi (' + e.message + ').'); }
           });
         }
-        if (n.mc + n.tf + n.sa) { baseOf.set(ls.id, li); rows.push({ i: li, t: C.meta.title, n: [n.mc, n.tf, n.sa] }); li++; }
+        if (n.mc + n.tf + n.sa) { baseOf.set(ls.id, li); rows.push({ i: li, id: ls.id, t: C.meta.title, n: [n.mc, n.tf, n.sa] }); li++; }
       });
       if (rows.length) out.chapters.push({ t: ch[lang], lessons: rows });
     });
@@ -1032,7 +1032,7 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
         if (!srcAt.has(it.s)) { srcAt.set(it.s, idx.src.length); idx.src.push(extra.titles[it.s] || it.s); }
         items.push({ ...it, l: ui, s: srcAt.get(it.s) });
       });
-      lessons.push({ i: ui, t: C.meta.title, b });
+      lessons.push({ i: ui, id: ls.id, t: C.meta.title, b });
       ui++;
     });
     if (!lessons.length) return;
