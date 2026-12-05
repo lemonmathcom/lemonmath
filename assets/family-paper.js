@@ -111,7 +111,8 @@
       }).join('') + '</ol>' : '<div>' + R.key + ' ' + answer(row, row.k) + '</div>';
       return '<li value="' + (i + 1) + '" class="pa-question" data-change="' + status + '"><div class="pa-between">' +
         '<span class="pa-state pa-compare-' + status + '">' + T[status] + '</span>' +
-        '<small class="pa-meta">' + T.original + ' ' + before.number + (row.lt ? ' · ' + esc(row.lt) : '') + '</small></div><div>' + format(row.q) + '</div>' +
+        '<small class="pa-meta">' + T.original + ' ' + before.number + (before.source_title ? ' · ' + esc(before.source_title) : '') +
+        (row.lt ? ' · ' + esc(row.lt) : '') + '</small></div><div>' + format(row.q) + '</div>' +
         '<dl class="pa-review-answers">' + cell(T.before, row, before) + cell(T.after, row, row) + '</dl>' + statements +
         '<details><summary>' + R.explanation + '</summary>' + (explanation || '<p>' + R.missing + '</p>') + '</details></li>';
     }).join('') + '</ol>';

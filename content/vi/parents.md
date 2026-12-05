@@ -42,6 +42,8 @@ Mở **So sánh qua các tuần** để xem 4 hoặc 8 tuần của từng con. 
 
 Bấm vào số ở cột **Còn thiếu** hoặc **Nộp muộn** để xem từng bài của tuần. Với bài nộp muộn, bảng hiện cả hạn nộp và ngày con nộp. Mục **Lỗi lặp lại đã sửa** dẫn tới lần con làm đúng câu hoặc ý đã sai ít nhất hai lần liên tiếp.
 
+Trong **Lỗi vẫn lặp lại qua nhiều tuần**, đánh dấu từng câu rồi bấm **Soạn phiếu ôn từ câu đã chọn**. Có thể lấy câu từ nhiều bài nộp của cùng một con. Chọn hạn nộp, xem trước người nhận và câu hỏi rồi giao. Khi con nộp phiếu, phần so sánh đối chiếu từng câu với bài làm gốc.
+
 Nếu thầy cô giao bài qua Lemonmath, con có thể mở **Chia sẻ kết quả lớp học** trong Hành trình học. Con nhập mã học sinh hoặc dán đường dẫn kết quả cá nhân, rồi dùng PIN 4 số và xác nhận đồng ý chia sẻ. Bố mẹ xem điểm kiểm tra, tỉ lệ nộp bài và bài quá hạn ở mục **Kết quả từ lớp học**. Con có thể gỡ liên kết bất cứ lúc nào.
 
 Chi tiết bài của lớp hiện theo lịch mở đáp án của thầy cô và trong thời gian lớp còn lưu bài làm.

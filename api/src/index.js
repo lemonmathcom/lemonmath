@@ -1386,6 +1386,28 @@ async function prepareFamilyBaseline(env, key, source, items, now) {
   return { id, classId: class_id, baseline: JSON.stringify(baseline) };
 }
 
+async function prepareSelectedReview(env, key, picks, now) {
+  if (!Array.isArray(picks) || !picks.length || picks.length > 20 || picks.some((pick) =>
+    !pick || !okId(pick.id) || !Number.isInteger(pick.index) || pick.index < 0 || !okT(pick.at))) fail(400, 'bad_review_source');
+  if (new Set(picks.map(({ id, index }) => id + ':' + index)).size !== picks.length) fail(400, 'bad_review_source');
+  const ids = [...new Set(picks.map(({ id }) => id))];
+  const previous = await Promise.all(ids.map((id) => familyPaperSubmission(env, key, id, now)));
+  if (previous.some((item) => !item)) fail(409, 'comparison_unavailable');
+  const submissions = new Map(previous.map(({ row, result }) => [row.id, { row, result, items: JSON.parse(row.paper) }]));
+  const items = [], questions = [];
+  for (const { id, index, at } of picks) {
+    const { row, result, items: paper } = submissions.get(id);
+    if (result.submitted_at !== at) fail(409, 'comparison_unavailable');
+    const question = result.review[index];
+    if (!question || question.pts >= question.max) fail(400, 'bad_review_source');
+    items.push(paper[index]);
+    questions.push({ ...baselineQuestions(result.review, [index])[0], source_title: row.title });
+  }
+  const sources = previous.map(({ row, result }) => ({ id: row.id, title: row.title, submitted_at: result.submitted_at }));
+  const baseline = { title: sources[0].title, submitted_at: Math.max(...sources.map((item) => item.submitted_at)), sources, questions };
+  return { items, source: { id: ids[0], classId: '', baseline: JSON.stringify(baseline) } };
+}
+
 async function familyComparison(env, key, row, result, now) {
   if (!row.review_source_id || !row.review_baseline) return null;
   const baseline = JSON.parse(row.review_baseline);
@@ -1399,14 +1421,17 @@ async function familyComparison(env, key, row, result, now) {
     questions = baselineQuestions(source.result.review, baseline.indexes);
     title = source.row.title;
   }
-  return { title, submitted_at: baseline.submitted_at, ...compareFamilyAttempts(result.review, questions) };
+  return { title, submitted_at: baseline.submitted_at, source_count: baseline.sources?.length,
+    ...compareFamilyAttempts(result.review, questions) };
 }
 
 async function followUpPapers(env, key, id, classId = '') {
   const { results } = await env.DB.prepare(`SELECT a.id, a.title, a.score, a.completed_at
     FROM family_assignments a JOIN journeys j ON j.id = a.journey_id
-    WHERE j.parent_key = ? AND a.review_source_id = ? AND a.review_source_class = ? AND a.cancelled_at IS NULL
-    ORDER BY a.completed_at IS NULL, a.created_at DESC LIMIT 10`).bind(key, id, classId).all();
+    WHERE j.parent_key = ? AND a.review_source_class = ? AND a.cancelled_at IS NULL AND
+      (a.review_source_id = ? OR (? = '' AND EXISTS (SELECT 1 FROM json_each(a.review_baseline, '$.sources') s
+        WHERE json_extract(s.value, '$.id') = ?)))
+    ORDER BY a.completed_at IS NULL, a.created_at DESC LIMIT 10`).bind(key, classId, id, classId, id).all();
   return results;
 }
 
@@ -1538,12 +1563,16 @@ async function family(req, env, action) {
     return json({ linked: !!key, code: code ? code.match(/.{4}/g).join('-') : null });
   }
 
-  if (!['view', 'assign', 'edit', 'cancel', 'paper-preview', 'paper-review', 'class-review', 'topics', 'plan-assign', 'plan-goal'].includes(action)) fail(404, 'not_found');
+  if (!['view', 'assign', 'edit', 'cancel', 'paper-preview', 'paper-review', 'class-review', 'topics', 'plan-assign', 'plan-goal', 'review-draft'].includes(action)) fail(404, 'not_found');
   const code = codeOf(b.code);
   if (!/^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{20}$/.test(code)) fail(400, 'bad_parent_code');
   const key = await hmac(env, 'family:' + code);
   const row = await env.DB.prepare('SELECT id, data, updated_at FROM journeys WHERE parent_key = ?').bind(key).first();
   if (!row) fail(404, 'no_family');
+  if (action === 'review-draft') {
+    const { items } = await prepareSelectedReview(env, key, b.picks, now);
+    return json({ items });
+  }
   if (action === 'plan-assign') return createFamilyPlan(env, key, row.id, b, now);
   if (action === 'plan-goal') {
     const goal = clean(b.goal, 200);
@@ -1597,25 +1626,33 @@ async function family(req, env, action) {
           AND (plan_id IS NULL OR EXISTS (SELECT 1 FROM family_week_plans p WHERE p.id = plan_id AND ? > p.week_start AND ? <= p.week_start + ?))`)
         .bind(end, note, b.id, key, end, end, 7 * DAY).run();
     } else if (b.kind === 'worksheet' || b.kind === 'family-test') {
-      if (!Array.isArray(b.items) || b.items.length > 20) fail(400, 'bad_items');
-      const items = cleanItems(b.items).map((item, i) => {
-        const { grade, lesson_id, topic_id, topic_title } = b.items[i];
-        if (typeof grade === 'string' && /^g(?:[1-9]|1[0-2])$/.test(grade)) item.grade = grade;
-        if (okId(lesson_id)) item.lesson_id = lesson_id;
-        if (okId(topic_id)) item.topic_id = topic_id;
-        if (typeof topic_title === 'string') item.topic_title = clean(topic_title, 180);
-        return item;
-      });
+      const picked = b.review_picks != null;
+      if (picked && (b.kind !== 'worksheet' || b.review_of != null)) fail(400, 'bad_review_source');
       const duration = b.kind === 'family-test' ? num(b.duration_min, 5, 120, 30) : 0;
       const title = clean(b.title, 90);
       if (!title) fail(400, 'bad_name');
       if (end - now < duration * MIN) fail(400, 'bad_due');
       const requestId = typeof b.request_id === 'string' && /^[a-f0-9]{24}$/.test(b.request_id) ? b.request_id : '';
-      const id = requestId ? (await hmac(env, 'family-paper:' + row.id + ':' + requestId)).slice(0, 32) : randId();
+      const identity = picked ? JSON.stringify([row.id, requestId, title, end, note, b.review_picks]) : row.id + ':' + requestId;
+      const id = requestId ? (await hmac(env, 'family-paper:' + identity)).slice(0, 32) : randId();
       const alreadyAssigned = () => env.DB.prepare(`SELECT 1 FROM family_assignments a JOIN journeys j ON j.id = a.journey_id
           WHERE a.id = ? AND j.parent_key = ?`).bind(id, key).first();
-      if (requestId && b.review_of && await alreadyAssigned()) return json({ ok: true });
-      const source = b.review_of ? await prepareFamilyBaseline(env, key, b.review_of, items, now) : null;
+      if (requestId && (picked || b.review_of) && await alreadyAssigned()) return json({ ok: true });
+      let items, source;
+      if (picked) {
+        ({ items, source } = await prepareSelectedReview(env, key, b.review_picks, now));
+      } else {
+        if (!Array.isArray(b.items) || b.items.length > 20) fail(400, 'bad_items');
+        items = cleanItems(b.items).map((item, i) => {
+          const { grade, lesson_id, topic_id, topic_title } = b.items[i];
+          if (typeof grade === 'string' && /^g(?:[1-9]|1[0-2])$/.test(grade)) item.grade = grade;
+          if (okId(lesson_id)) item.lesson_id = lesson_id;
+          if (okId(topic_id)) item.topic_id = topic_id;
+          if (typeof topic_title === 'string') item.topic_title = clean(topic_title, 180);
+          return item;
+        });
+        if (b.review_of) source = await prepareFamilyBaseline(env, key, b.review_of, items, now);
+      }
       result = await env.DB.prepare(`INSERT INTO family_assignments (id, journey_id, lesson_id, note, created_at, due_at, kind, title, paper, duration_min,
           review_source_id, review_source_class, review_baseline)
         SELECT ?, j.id, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ? FROM journeys AS j WHERE j.parent_key = ?

@@ -291,8 +291,40 @@ test('siblings receive separate worksheets and timed tests which are marked on t
   [updated] = (await post('family/view', { code: first.parent })).plans;
   assert.deepEqual([updated.completed, updated.total, updated.steps[1].status], [2, 2, 'late']);
 
+  const picks = [
+    { id: redoId, at: compared.submitted_at, index: 2 },
+    { id: original.id, at: old.submitted_at, index: 1 }
+  ];
+  const selected = { code: first.parent, picks };
+  await post('family/review-draft', { ...selected, code: second.parent }, 409);
+  await post('family/review-draft', { ...selected, picks: [picks[0], picks[0]] }, 400);
+  await post('family/review-draft', { ...selected, picks: [{ ...picks[0], at: picks[0].at + 1 }] }, 409);
+  await post('family/review-draft', { ...selected, picks: [{ ...picks[1], index: 0 }] }, 400);
+  const draft = await post('family/review-draft', selected);
+  assert.deepEqual(draft.items.map((item) => item.q), [initial[2].q, initial[1].q]);
+  const mixed = { code: first.parent, kind: 'worksheet', title: 'Phiếu ôn từ bảng so sánh',
+    due: '2026-12-11', review_picks: picks, request_id: 'd'.repeat(24) };
+  await post('family/assign', { ...mixed, code: second.parent }, 409);
+  await Promise.all([post('family/assign', mixed), post('family/assign', mixed)]);
+  const mixedWork = (await post('family/inbox', { code: first.student })).work.filter((item) => item.title === mixed.title);
+  assert.equal(mixedWork.length, 1);
+  const [selection] = mixedWork;
+  const studentCopy = await post('family/paper-open', { code: first.student, id: selection.id });
+  assert.deepEqual(studentCopy.items.map((item) => [item.q, item.k]), [[initial[2].q, undefined], [initial[1].q, undefined]]);
+  await post('family/paper-open', { code: second.student, id: selection.id }, 404);
+  for (const { id } of picks) {
+    assert.ok((await post('family/paper-review', { code: first.parent, id })).follow_ups.some((item) => item.id === selection.id));
+  }
+  await post('family/paper-submit', { code: first.student, id: selection.id, answers: { 0: 'TFTF', 1: 'C' } });
+  const mixedComparison = (await post('family/paper-review', { code: first.parent, id: selection.id })).comparison;
+  assert.deepEqual([mixedComparison.source_count, mixedComparison.before, mixedComparison.after], [2, 2, 10]);
+  assert.deepEqual(mixedComparison.questions.map((item) => [item.source_title, item.number, item.mine]),
+    [[redo.title, 3, 'TTTT'], [original.title, 2, 'A']]);
+
   db.prepare('DELETE FROM family_assignments WHERE id = ?').run(original.id);
   assert.deepEqual((await post('family/paper-review', { code: first.parent, id: redoId })).comparison, compared.comparison);
+  await post('family/assign', mixed);
+  assert.deepEqual((await post('family/paper-review', { code: first.parent, id: selection.id })).comparison, mixedComparison);
   await post('journey/delete', { code: first.student });
   assert.equal(db.prepare('SELECT COUNT(*) AS n FROM family_week_plans').get().n, 0);
 });

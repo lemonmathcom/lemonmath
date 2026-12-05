@@ -30,7 +30,10 @@
     dueLabel: (day) => `Hạn ${day}`, submittedLabel: (day) => `Nộp ngày ${day}`,
     noOutstanding: 'Hiện không còn bài quá hạn chưa nộp của tuần này.', noLate: 'Chưa có bài nộp muộn của tuần này.',
     corrected: 'Lỗi lặp lại đã sửa', correctedIn: (day) => `Làm đúng ngày ${day}`, correctedParts: (s) => `Đã sửa ý ${s}`,
-    noCorrected: 'Chưa ghi nhận lần làm đúng sau chuỗi sai lặp lại trong khoảng đang xem.'
+    noCorrected: 'Chưa ghi nhận lần làm đúng sau chuỗi sai lặp lại trong khoảng đang xem.',
+    pickHelp: (max) => `Chọn tối đa ${max} câu cần ôn lại. Câu đúng/sai giữ nguyên các ý.`,
+    pick: 'Chọn câu', picked: (n, max) => `Đã chọn ${n}/${max} câu`,
+    prepareReview: 'Soạn phiếu ôn từ câu đã chọn', preparingReview: 'Đang soạn phiếu ôn…'
   } : {
     title: 'End-of-week summary', week: 'Summary week', ongoing: 'This week is in progress',
     goal: 'Weekly goal', noPlan: 'There is no assigned plan for this week.',
@@ -60,7 +63,10 @@
     dueLabel: (day) => `Due ${day}`, submittedLabel: (day) => `Submitted ${day}`,
     noOutstanding: 'There is no overdue, unsubmitted work due this week.', noLate: 'There are no late submissions for this week.',
     corrected: 'Recurring mistakes corrected', correctedIn: (day) => `Answered correctly on ${day}`, correctedParts: (s) => `Corrected statements ${s}`,
-    noCorrected: 'No corrections after repeated misses have been recorded in this period.'
+    noCorrected: 'No corrections after repeated misses have been recorded in this period.',
+    pickHelp: (max) => `Choose up to ${max} questions to review. True/false questions keep all their statements.`,
+    pick: 'Select question', picked: (n, max) => `${n}/${max} questions selected`,
+    prepareReview: 'Make a worksheet from selected questions', preparingReview: 'Preparing the worksheet…'
   };
   const DAY = 864e5, WEEK = 7 * DAY;
   const states = new WeakMap();
@@ -79,7 +85,8 @@
     });
     let state = states.get(owner);
     if (state?.now !== now) {
-      state = { now, selected: state?.selected, filter: state?.filter, length: state?.length || 4, history: new Map() };
+      state = { now, selected: state?.selected, filter: state?.filter, length: state?.length || 4,
+        history: new Map(), picked: state?.picked || new Set() };
       states.set(owner, state);
     }
 
@@ -200,13 +207,58 @@
         return;
       }
       const persistent = topicTools.repeatAcrossWeeks(rows, recent.attempts, recent.topics, resolveTopic);
-      const row = ({ topic, item, periods, parts, attempt }) => `<li><div><strong>${esc(topic.title)}</strong>
+      const key = ({ item, attempt }) => attempt.id + ':' + item.index;
+      const available = new Set(persistent.map(key));
+      for (const id of state.picked) if (!available.has(id)) state.picked.delete(id);
+      const row = ({ topic, item, periods, parts, attempt }) => `<li><div><label class="pa-recap-pick">
+        <input type="checkbox" name="recapPick" value="${esc(key({ item, attempt }))}" aria-label="${esc(T.pick + ' · ' + item.prompt)}">
+        <strong>${esc(topic.title)}</strong></label>
         <p>${esc(item.prompt)}</p><p class="pa-meta">${T.periods(periods.length)} · ${periods.map(range).join(' / ')}
         ${parts.length ? ' · ' + T.partPeriods(parts.join(', ')) : ''}</p></div>
         <button type="button" class="btn btn-outline" data-act="paper-review" data-id="${esc(attempt.id)}">${T.source}</button></li>`;
-      target.innerHTML = persistent.length ? `<ul class="pa-work">${persistent.slice(0, 4).map(row).join('')}</ul>` +
-        (persistent.length > 4 ? `<details><summary>${T.more(persistent.length - 4)}</summary><ul class="pa-work">${persistent.slice(4).map(row).join('')}</ul></details>` : '') :
+      target.innerHTML = persistent.length ? `<p class="pa-meta">${T.pickHelp(context.maxPaper)}</p><ul class="pa-work">${persistent.slice(0, 4).map(row).join('')}</ul>` +
+        (persistent.length > 4 ? `<details><summary>${T.more(persistent.length - 4)}</summary><ul class="pa-work">${persistent.slice(4).map(row).join('')}</ul></details>` : '') +
+        `<div class="pa-actions pa-recap-review-actions">${action('make-review', T.prepareReview)}<span data-pick-count class="pa-meta" role="status"></span></div>
+        <p data-pick-error class="pa-status" role="status"></p>` :
         `<p>${T.noPersistent}</p>`;
+      if (persistent.length) {
+        const draft = target.querySelector('[data-recap-action="make-review"]');
+        const count = target.querySelector('[data-pick-count]');
+        const errorBox = target.querySelector('[data-pick-error]');
+        const boxes = [...target.querySelectorAll('[name="recapPick"]')];
+        let waiting = false;
+        function updatePicks() {
+          const disabled = waiting || context.isBusy();
+          count.textContent = T.picked(state.picked.size, context.maxPaper);
+          draft.disabled = disabled || !state.picked.size;
+          for (const box of boxes) {
+            box.checked = state.picked.has(box.value);
+            box.disabled = disabled || (!box.checked && state.picked.size >= context.maxPaper);
+          }
+        }
+        target.onchange = ({ target: input }) => {
+          if (input.name !== 'recapPick') return;
+          if (input.checked && state.picked.size < context.maxPaper) state.picked.add(input.value);
+          else state.picked.delete(input.value);
+          errorBox.textContent = '';
+          updatePicks();
+        };
+        draft.onclick = async (event) => {
+          event.stopPropagation();
+          const picks = persistent.filter((row) => state.picked.has(key(row)))
+            .map(({ item, attempt }) => ({ id: attempt.id, index: item.index, at: attempt.at }));
+          const onAssigned = () => picks.forEach(({ id, index }) => state.picked.delete(id + ':' + index));
+          waiting = true;
+          errorBox.textContent = T.preparingReview;
+          updatePicks();
+          const error = await context.openReview(picks, () => target.isConnected, onAssigned);
+          if (!target.isConnected) return;
+          errorBox.textContent = error || '';
+          waiting = false;
+          updatePicks();
+        };
+        updatePicks();
+      }
       const corrected = recent.topics.flatMap((topic) => topic.corrected
         .filter(({ attempt }) => attempt.at >= rows[0].start).map((entry) => ({ ...entry, topic })))
         .sort((a, b) => b.attempt.at - a.attempt.at);

@@ -42,6 +42,8 @@ Use **Compare across weeks** to see four or eight weeks for each child. The targ
 
 Select a number in **Missing** or **Submitted late** to see the individual assignments for that week. Late entries show the due date and the actual submission date. **Recurring mistakes corrected** links to the submission where your child answered a question or statement correctly after missing it at least twice in a row.
 
+In **Mistakes recurring across weeks**, select individual questions, then choose **Make a worksheet from selected questions**. You can use questions from several of the same child's submissions. Set a due date and preview the recipient and questions before assigning. Once your child submits the worksheet, each answer can be compared with the original submission.
+
 If a teacher assigns work through Lemonmath, your child can open **Share class results** in My learning journey. They enter their student code or paste their personal results link, then enter their 4-digit PIN and agree to share. You can see test scores, homework completion and overdue work under **Class results**. Your child can unlink a class at any time.
 
 Detailed class answers follow the teacher’s release time and are available while the class retains the submission.

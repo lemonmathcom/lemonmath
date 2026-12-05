@@ -40,6 +40,9 @@
 }
 .pa-week-count:hover, .pa-week-count:focus-visible { border-color: var(--link); }
 .pa-week-recap :is(#pa-recap-detail-title, #pa-recap-work-title) { scroll-margin-top: 5rem; }
+.pa-recap-pick { display: flex; align-items: center; gap: .5rem; min-height: 2.25rem; cursor: pointer; }
+.pa-recap-pick input { inline-size: 1.1rem; block-size: 1.1rem; accent-color: var(--link); }
+.pa-recap-review-actions { margin-top: .7rem; }
 .pa-plan + .pa-plan { margin-top: .6rem; }
 .pa-plan progress { display: block; width: min(100%, 26rem); margin: .65rem 0; accent-color: currentColor; }
 .pa-plan-steps { padding-inline-start: 1.4rem; }

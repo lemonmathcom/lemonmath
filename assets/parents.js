@@ -40,6 +40,7 @@
     assignLessonReview: 'Giao bài học để ôn', redoLesson: 'Giao lại bài học', confirmLesson: 'Xem trước bài ôn', lessonPreview: 'Bài học và kiểm tra có sẵn',
     compare: 'So sánh trước và sau', followUps: 'Phiếu ôn từ bài này', pendingComparison: 'Chờ con nộp phiếu ôn',
     comparison_unavailable: 'Không còn đủ dữ liệu bài trước để so sánh.', bad_review_source: 'Câu hỏi đã thay đổi. Hãy mở lại bài trước để soạn phiếu ôn.',
+    recurringReviewTitle: 'Phiếu ôn lỗi lặp lại', mixedComparison: (n) => `Đối chiếu với ${n} bài đã nộp`,
     beforeReview: 'Điểm trước khi ôn', afterReview: 'Điểm sau khi ôn', scoreChange: 'Chênh lệch điểm',
     compareBasis: (n) => `Hai điểm đều tính trên ${n} câu có trong phiếu ôn, quy về thang 10.`,
     fixedCount: 'Câu đã sửa được', gainCount: 'Câu tiến bộ một phần', remainingCount: 'Câu còn cần ôn', remainingOnly: 'Chỉ hiện câu còn cần ôn',
@@ -120,6 +121,7 @@
     assignLessonReview: 'Assign lesson for review', redoLesson: 'Reassign lesson', confirmLesson: 'Preview review', lessonPreview: 'Existing lesson and quiz',
     compare: 'Compare before and after', followUps: 'Follow-up worksheets', pendingComparison: 'Waiting for the worksheet submission',
     comparison_unavailable: 'The previous submission is no longer available for comparison.', bad_review_source: 'The questions changed. Reopen the previous submission to make a worksheet.',
+    recurringReviewTitle: 'Review recurring mistakes', mixedComparison: (n) => `Compared with ${n} earlier submissions`,
     beforeReview: 'Score before review', afterReview: 'Score after review', scoreChange: 'Score change',
     compareBasis: (n) => `Both scores use the same ${n} questions from the review worksheet, on a 10-point scale.`,
     fixedCount: 'Questions corrected', gainCount: 'Questions partly improved', remainingCount: 'Questions still to review', remainingOnly: 'Show only questions still to review',
@@ -461,15 +463,15 @@
     const kind = lesson ? T.lessonPreview : (body.kind === 'worksheet' ? T.worksheet : T.timed) + ' · ' + T.questionCount(rows.length);
     const summary = kind +
       (body.duration_min ? ' · ' + T.minutes(body.duration_min) : '') + ' · ' + T.due + ' ' + expiry;
-    const printable = { title: body.title, items: body.items, summary, note };
+    const printable = { title: body.title, items: body.items || paperItems(rows), summary, note };
     preview = { form, recipient: current, body, printable };
     form.querySelector('[data-pa-editor]').hidden = true;
     panel.innerHTML = `<h3 id="pa-preview-heading" tabindex="-1">${T.previewHeading}</h3>
       <p>${T.to} <strong>${esc(child)}</strong>${grade ? ' · ' + esc(grade) : ''}</p>
       <div class="pa-paper"><h4>${esc(body.title)}</h4>
-      <p>${esc(summary)}</p>${byLevel ? `<p class="pa-meta">${esc(byLevel)}</p>` : ''}${body.review_of ? `<p class="pa-meta">${T.compareLinked}</p>` : ''}
+      <p>${esc(summary)}</p>${byLevel ? `<p class="pa-meta">${esc(byLevel)}</p>` : ''}${body.review_of || body.review_picks ? `<p class="pa-meta">${T.compareLinked}</p>` : ''}
       ${note ? `<p class="pa-preview-note">${esc(note)}</p>` : ''}
-      ${lesson ? lessonLink(body.lesson) : P.questions(body.items, {}, false)}</div>
+      ${lesson ? lessonLink(body.lesson) : P.questions(printable.items, {}, false)}</div>
       <p role="status" data-preview-status></p><div class="pa-actions">
       ${button('confirm-paper', esc(T.assignTo(child)), true)}${button('back-to-editor', T.backToEdit)}${lesson ? '' : button('print-preview', T.print)}</div>`;
     panel.hidden = false;
@@ -572,7 +574,7 @@
     return `<section class="pa-comparison"><h4 id="pa-comparison-title" tabindex="-1">${T.compare}</h4>
       <p class="pa-meta">${T.compareBasis(result.review.length)}</p>
       <dl class="pa-metrics"><div><dt>${T.beforeReview}</dt><dd><strong>${score(compare.before)}</strong><span>/10</span></dd>
-        <small>${esc(compare.title)} · ${time.format(compare.submitted_at)}</small></div>
+        <small>${compare.source_count > 1 ? T.mixedComparison(compare.source_count) : esc(compare.title) + ' · ' + time.format(compare.submitted_at)}</small></div>
         <div><dt>${T.afterReview}</dt><dd><strong>${score(compare.after)}</strong><span>/10</span></dd>
         <small>${esc(result.title)} · ${time.format(result.submitted_at)}</small></div>
         ${metric(T.scoreChange, (delta > 0 ? '+' : '') + score(delta))}</dl>
@@ -754,10 +756,19 @@
     if (!host || !owner?.data?.week_start) return;
     const { now, week_start: monday, weeks, plans, work } = owner.data;
     window.lmFamilyRecap?.mount(host, {
-      owner, now, monday, weeks, plans, work, lessons, resolveTopic,
+      owner, now, monday, weeks, plans, work, lessons, resolveTopic, maxPaper: MAX_PAPER,
       post: (action, body) => post(action, { ...body, code: owner.code }),
       isCurrent: () => current === owner,
-      openPlan: drawWeeklyPlan
+      isBusy: () => busy,
+      openPlan: drawWeeklyPlan,
+      openReview: async (picks, attached, onAssigned) => {
+        if (busy) return T.load;
+        const draft = await post('review-draft', { code: owner.code, picks });
+        if (current !== owner || !attached() || busy) return;
+        if (!draft.items) return T[draft.error] || T.network;
+        const rows = draft.items.map((item) => ({ item, level: rowLevel(item) }));
+        startReview({ rows, picks, onAssigned, title: T.recurringReviewTitle, note: T.reviewNote });
+      }
     });
   }
   function prepareReview(result, id, classId, indexes, title = result.title) {
@@ -982,6 +993,7 @@
       message.textContent = T[outcome.error] || T.network;
       return;
     }
+    if (action === 'assign' && !outcome.error && body.review_picks) reviewDraft?.onAssigned();
     edit = undefined;
     reviewDraft = undefined;
     submission = undefined;
@@ -1003,9 +1015,12 @@
         if (!payload.title) { form.elements.title.focus(); return; }
         if (lesson) payload.lesson = lesson.id;
         else {
-          payload.items = paperItems(rows);
           payload.request_id = requestId();
-          payload.review_of = reviewDraft.source;
+          if (reviewDraft.picks) payload.review_picks = reviewDraft.picks;
+          else {
+            payload.items = paperItems(rows);
+            payload.review_of = reviewDraft.source;
+          }
         }
         showPreview(form, payload, rows || []);
         return;
