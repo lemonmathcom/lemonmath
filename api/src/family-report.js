@@ -5,16 +5,22 @@ const WEAK = 6.5;
 const HIGH = 8;
 
 export function familyWork(row, now) {
-  const { id, lesson_id, note, created_at, due_at, completed_at, score, cancelled_at } = row;
+  const { id, lesson_id, note, created_at, due_at, completed_at, score, cancelled_at, kind, title, duration_min, started_at } = row;
   const status = cancelled_at ? 'cancelled' : completed_at ? (completed_at < due_at ? 'done' : 'late') :
     now >= due_at ? 'overdue' : 'pending';
-  return { id, lesson_id, note, created_at, due_at, completed_at, score, status };
+  return { id, lesson_id, note, created_at, due_at, completed_at, score, status, kind, title, duration_min, started_at };
 }
 
 export function familyReport(doc, assignments, now) {
-  const log = doc.log.filter((e) => e.t <= now).sort((a, b) => a.t - b.t).map((e) => ({
+  const log = doc.log.filter((e) => e.t <= now).map((e) => ({
     lesson_id: e.l, kind: e.k, number: e.q, at: e.t, score: e.g / e.m * 10
   }));
+  for (const item of assignments) {
+    if (item.kind !== 'lesson' && item.completed_at && item.score != null) {
+      log.push({ lesson_id: '', title: item.title, kind: item.kind, number: 0, at: item.completed_at, score: item.score });
+    }
+  }
+  log.sort((a, b) => a.at - b.at);
   const assessments = new Map();
   const weekly = reportWeeks(now);
   const thisWeek = weekly.at(-1).start;

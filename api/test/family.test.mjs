@@ -13,7 +13,7 @@ test('family assignment and reporting flow uses separate, revocable parent codes
   }
   const env = {
     PEPPER: 'test-only-pepper-for-family',
-    DB: { prepare(sql) {
+    DB: { batch: async (statements) => Promise.all(statements.map((statement) => statement.run())), prepare(sql) {
       const statement = db.prepare(sql);
       return { bind(...args) { return {
         first: async () => statement.get(...args),
@@ -95,4 +95,71 @@ test('family assignment and reporting flow uses separate, revocable parent codes
   await call('family/view', { code: replacement }, 404);
   await call('journey/delete', { code: student });
   assert.equal(db.prepare('SELECT COUNT(*) AS n FROM family_assignments').get().n, 0);
+});
+
+test('siblings receive separate worksheets and timed tests which are marked on the server', async (t) => {
+  const db = new DatabaseSync(':memory:');
+  t.after(() => db.close());
+  const migrations = new URL('../migrations/', import.meta.url);
+  for (const file of readdirSync(migrations).filter((name) => name.endsWith('.sql')).sort()) {
+    db.exec(readFileSync(new URL(file, migrations), 'utf8'));
+  }
+  const env = { PEPPER: 'test-only-pepper-for-family', DB: {
+    batch: async (statements) => Promise.all(statements.map((statement) => statement.run())),
+    prepare(sql) {
+      const statement = db.prepare(sql);
+      return { bind: (...args) => ({
+        first: async () => statement.get(...args),
+        all: async () => ({ results: statement.all(...args) }),
+        run: async () => ({ meta: statement.run(...args) })
+      }) };
+    }
+  } };
+  let now = Date.parse('2026-12-05T10:00:00+07:00');
+  t.mock.method(Date, 'now', () => now);
+  async function post(route, body, status = 200) {
+    const response = await worker.fetch(new Request('https://example.test/v1/' + route, { method: 'POST', body: JSON.stringify(body) }), env);
+    const result = await response.json();
+    assert.equal(response.status, status, JSON.stringify(result));
+    return result;
+  }
+  async function child(nick) {
+    const { code: student } = await post('journey/new', { data: { nick } });
+    const { code: parent } = await post('family/connect', { code: student });
+    return { student, parent };
+  }
+  const [first, second] = await Promise.all([child('Lớp 3'), child('Lớp 6')]);
+  const items = [{ y: 'mc', q: 'Mỗi tuần có bao nhiêu ngày?', o: ['5', '6', '7', '8'], k: 'C' }];
+  const testItems = [{ y: 'sa', q: 'Tính 1/2 + 1/2', k: '1' }];
+  const due = '2026-12-05';
+  await post('family/assign', { code: first.parent, kind: 'worksheet', title: 'Phiếu lớp 3', due, items });
+  await post('family/assign', { code: second.parent, kind: 'family-test', title: 'Kiểm tra lớp 6', due, items: testItems, duration_min: 5 });
+  const [worksheet] = (await post('family/inbox', { code: first.student })).work;
+  const [exam] = (await post('family/inbox', { code: second.student })).work;
+  await post('family/paper-open', { code: first.student, id: exam.id }, 404);
+  await post('family/paper-preview', { code: first.parent, id: exam.id }, 404);
+  const preview = await post('family/paper-preview', { code: first.parent, id: worksheet.id });
+  assert.equal(preview.items[0].q, items[0].q);
+  assert.equal(preview.items[0].k, undefined);
+  const openedWorksheet = await post('family/paper-open', { code: first.student, id: worksheet.id });
+  assert.equal(openedWorksheet.deadline, null);
+  const done = await post('family/paper-submit', { code: first.student, id: worksheet.id, answers: { 0: 'C' } });
+  assert.equal(done.work.score, 10);
+  assert.equal((await post('family/paper-submit', { code: first.student, id: worksheet.id, answers: {} })).work.score, 10);
+
+  await post('family/paper-submit', { code: second.student, id: exam.id, answers: { 0: '1' } }, 409);
+  const opened = await post('family/paper-open', { code: second.student, id: exam.id });
+  assert.equal(opened.deadline, now + 5 * 60e3);
+  assert.equal(opened.items[0].k, undefined);
+  assert.equal((await post('family/paper-open', { code: second.student, id: exam.id })).deadline, opened.deadline);
+  await post('family/paper-save', { code: second.student, id: exam.id, answers: { 0: '1' } });
+  await post('family/edit', { code: second.parent, id: exam.id, due }, 409);
+  now = opened.deadline + 5000;
+  const report = await post('family/view', { code: second.parent });
+  assert.equal(report.work[0].score, 10);
+  assert.equal(report.weeks.at(-1).results[0].title, 'Kiểm tra lớp 6');
+  assert.equal(report.weeks.at(-1).completed, 1);
+  assert.equal(report.high.kind, 'family-test');
+  assert.equal((await post('family/paper-submit', { code: second.student, id: exam.id, answers: { 0: '2' } })).work.score, 10);
+  assert.equal((await post('family/view', { code: first.parent })).weeks.at(-1).results[0].title, 'Phiếu lớp 3');
 });

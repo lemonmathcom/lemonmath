@@ -1182,8 +1182,65 @@ async function journeyDelete(req, env) {
 /* ------------------------------------------------------------------ family assignments and learning reports */
 const FAMILY_MAX = 150, FAMILY_KEEP = 180 * DAY, FAMILY_CLASS_MAX = 6;
 
+const familyDeadline = (row) => Math.min(row.due_at, row.started_at + row.duration_min * MIN);
+
+async function finishFamilyTests(env, id, now) {
+  const { results } = await env.DB.prepare(`SELECT id, due_at, started_at, duration_min, answers, paper
+    FROM family_assignments WHERE journey_id = ? AND kind = 'family-test' AND started_at IS NOT NULL
+      AND cancelled_at IS NULL AND completed_at IS NULL AND MIN(due_at, started_at + duration_min * ?) <= ?`).bind(id, MIN, now).all();
+  if (results.length) await env.DB.batch(results.map((row) => {
+    const scored = mark(JSON.parse(row.paper), JSON.parse(row.answers));
+    return env.DB.prepare(`UPDATE family_assignments SET completed_at = ?, score = ? WHERE id = ?
+      AND completed_at IS NULL AND cancelled_at IS NULL AND answers = ?`)
+      .bind(Math.min(row.due_at - 1, familyDeadline(row)), scored.score / scored.max * 10, row.id, row.answers);
+  }));
+}
+
+async function familyPaper(env, id, body, action, now) {
+  if (!okId(body.id)) fail(404, 'no_assignment');
+  const get = () => env.DB.prepare(`SELECT * FROM family_assignments
+    WHERE id = ? AND journey_id = ? AND kind <> 'lesson' AND cancelled_at IS NULL`).bind(body.id, id).first();
+  let row = await get();
+  if (!row) fail(404, 'no_assignment');
+  const test = row.kind === 'family-test';
+  if (test && !row.completed_at) {
+    if (row.started_at && familyDeadline(row) <= now) {
+      await finishFamilyTests(env, id, now);
+      row = await get();
+    }
+    if (!row) fail(404, 'no_assignment');
+    if (action === 'paper-open' && !row.started_at && !row.completed_at) {
+      if (row.due_at - now < row.duration_min * MIN) fail(409, 'paper_closed');
+      await env.DB.prepare(`UPDATE family_assignments SET started_at = ? WHERE id = ? AND started_at IS NULL
+        AND cancelled_at IS NULL AND due_at >= ?`).bind(now, row.id, now + row.duration_min * MIN).run();
+      row = await get();
+    }
+  }
+  if (!row) fail(404, 'no_assignment');
+  const items = JSON.parse(row.paper), frame = makeFrame(items, false);
+  if (action !== 'paper-open' && !row.completed_at) {
+    if (test && (!row.started_at || familyDeadline(row) <= now)) fail(409, 'paper_closed');
+    const answers = toCanon(frame, items, body.answers), serialized = JSON.stringify(answers);
+    const submit = action === 'paper-submit';
+    const scored = submit ? mark(items, answers) : null;
+    const write = await env.DB.prepare(`UPDATE family_assignments SET answers = ?, completed_at = ?, score = ?
+      WHERE id = ? AND completed_at IS NULL AND cancelled_at IS NULL
+        AND (kind <> 'family-test' OR (started_at IS NOT NULL AND MIN(due_at, started_at + duration_min * ?) > ?))`)
+      .bind(serialized, submit ? now : null, scored ? scored.score / scored.max * 10 : null, row.id, MIN, now).run();
+    row = await get();
+    if (!row) fail(404, 'no_assignment');
+    if (!write.meta.changes && !row.completed_at) fail(409, 'paper_closed');
+  }
+  if (action === 'paper-save' && !row.completed_at) return json({ ok: true });
+  return json({
+    work: familyWork(row, now), items: studentItems(items, frame), answers: JSON.parse(row.answers), now,
+    deadline: test && row.started_at ? familyDeadline(row) : null
+  });
+}
+
 async function familyAssignments(env, id) {
-  const { results } = await env.DB.prepare('SELECT * FROM family_assignments WHERE journey_id = ? ORDER BY due_at, created_at DESC, id')
+  const { results } = await env.DB.prepare(`SELECT id, lesson_id, note, created_at, due_at, cancelled_at, completed_at,
+    score, kind, title, duration_min, started_at FROM family_assignments WHERE journey_id = ? ORDER BY due_at, created_at DESC, id`)
     .bind(id).all();
   return results;
 }
@@ -1224,11 +1281,13 @@ async function linkFamilyClass(req, env, id, body) {
 const familyClassOptions = async (env, id) => (await familyClassLinks(env, id)).map(({ class_id, class_name }) => ({ id: class_id, name: class_name }));
 
 async function family(req, env, action) {
-  const b = await readBody(req, 2048), now = Date.now();
-  if (['connect', 'revoke', 'inbox', 'class-link', 'class-unlink'].includes(action)) {
+  const b = await readBody(req, action === 'assign' ? 180e3 : 4096), now = Date.now();
+  if (['connect', 'revoke', 'inbox', 'class-link', 'class-unlink', 'paper-open', 'paper-save', 'paper-submit'].includes(action)) {
     const { id, row } = await journeyRow(env, b.code);
     if (!row) fail(404, 'no_journey');
+    if (action.startsWith('paper-')) return familyPaper(env, id, b, action, now);
     if (action === 'inbox') {
+      await finishFamilyTests(env, id, now);
       const [assignments, classes] = await Promise.all([familyAssignments(env, id), familyClassOptions(env, id)]);
       const work = assignments.filter((item) => !item.cancelled_at);
       return json({ linked: !!row.parent_key, work: work.map((item) => familyWork(item, now)), classes, now });
@@ -1251,13 +1310,21 @@ async function family(req, env, action) {
     return json({ linked: !!key, code: code ? code.match(/.{4}/g).join('-') : null });
   }
 
-  if (!['view', 'assign', 'edit', 'cancel'].includes(action)) fail(404, 'not_found');
+  if (!['view', 'assign', 'edit', 'cancel', 'paper-preview'].includes(action)) fail(404, 'not_found');
   const code = codeOf(b.code);
   if (!/^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{20}$/.test(code)) fail(400, 'bad_parent_code');
   const key = await hmac(env, 'family:' + code);
   const row = await env.DB.prepare('SELECT id, data, updated_at FROM journeys WHERE parent_key = ?').bind(key).first();
   if (!row) fail(404, 'no_family');
+  if (action === 'paper-preview') {
+    const paper = await env.DB.prepare('SELECT title, paper FROM family_assignments WHERE id = ? AND journey_id = ? AND paper IS NOT NULL')
+      .bind(typeof b.id === 'string' ? b.id : '', row.id).first();
+    if (!paper) fail(404, 'no_assignment');
+    const items = JSON.parse(paper.paper);
+    return json({ title: paper.title, items: studentItems(items, makeFrame(items, false)) });
+  }
   if (action === 'view') {
+    await finishFamilyTests(env, row.id, now);
     const doc = cleanDoc(JSON.parse(row.data));
     const [work, classes] = await Promise.all([familyAssignments(env, row.id), familyClassReports(env, row.id, now)]);
     return json({ nick: doc.nick, at: row.updated_at, now, ...familyReport(doc, work, now), classes });
@@ -1278,7 +1345,19 @@ async function family(req, env, action) {
       if (!okId(b.id)) fail(400, 'bad_assignment');
       result = await env.DB.prepare(`UPDATE family_assignments SET due_at = ?, note = ?
         WHERE id = ? AND journey_id = (SELECT id FROM journeys WHERE parent_key = ?)
-          AND completed_at IS NULL AND cancelled_at IS NULL`).bind(end, note, b.id, key).run();
+          AND completed_at IS NULL AND cancelled_at IS NULL AND started_at IS NULL`).bind(end, note, b.id, key).run();
+    } else if (b.kind === 'worksheet' || b.kind === 'family-test') {
+      if (!Array.isArray(b.items) || b.items.length > 20) fail(400, 'bad_items');
+      const items = cleanItems(b.items.map((item) => item && { ...item, e: '' }));
+      const duration = b.kind === 'family-test' ? num(b.duration_min, 5, 120, 30) : 0;
+      const title = clean(b.title, 90);
+      if (!title) fail(400, 'bad_name');
+      if (end - now < duration * MIN) fail(400, 'bad_due');
+      const id = randId();
+      result = await env.DB.prepare(`INSERT INTO family_assignments (id, journey_id, lesson_id, note, created_at, due_at, kind, title, paper, duration_min)
+        SELECT ?, j.id, ?, ?, ?, ?, ?, ?, ?, ? FROM journeys AS j WHERE j.parent_key = ?
+          AND (SELECT COUNT(*) FROM family_assignments WHERE journey_id = j.id) < ?
+        ON CONFLICT DO NOTHING`).bind(id, 'family-' + id, note, now, end, b.kind, title, JSON.stringify(items), duration, key, FAMILY_MAX).run();
     } else {
       if (!okId(b.lesson)) fail(400, 'bad_lesson');
       result = await env.DB.prepare(`INSERT INTO family_assignments (id, journey_id, lesson_id, note, created_at, due_at)
