@@ -17,6 +17,7 @@
 
 const QRCode = require('qrcode');
 const { parseQuiz } = require('./render.js');
+const documentParts = require('../assets/document-parts.js');
 
 const T = {
   vi: {
@@ -118,17 +119,16 @@ function worksheet(o) {
   const R = (s) => (s ? o.renderMd(s) : '');
 
   const exHtml = p.exercises.map((e, i) => {
-    return '<section class="ws-ex"><h3><span>' + L.ex + ' ' + (i + 1) + '</span>' + (e.title ? ' <em>' + esc(e.title) + '</em>' : '') + '</h3>' +
-      '<div class="ws-q">' + R(e.q) + '</div><div class="ws-space" style="height:' + (e.lines * 7.8).toFixed(1) + 'mm" aria-hidden="true"></div></section>';
+    return '<section class="ws-ex"><div class="ws-prompt"><h3><span>' + L.ex + ' ' + (i + 1) + '</span>' + (e.title ? ' <em>' + esc(e.title) + '</em>' : '') + '</h3>' +
+      '<div class="ws-q">' + R(e.q) + '</div></div><div class="ws-space" style="height:' + (e.lines * 7.8).toFixed(1) + 'mm" aria-hidden="true"></div></section>';
   }).join('\n');
   let qzHtml = '';
   if (p.quiz.length) {
     const inl = (md) => { const h = R(md).trim(); return /^<p>[\s\S]*<\/p>$/.test(h) && h.indexOf('<p>', 1) === -1 ? h.slice(3, -4) : h; };
-    qzHtml = '<section class="ws-quiz"><h2 class="ws-h2">' + (exam ? L.examTitle : L.quiz) + '</h2><p class="ws-qnote">' + (exam ? L.examNote : L.quizNote) + '</p>';
-    [['mc', 0], ['tf', 1], ['sa', 2]].forEach(([t, pi]) => {
-      const list = p.quiz.filter((it) => it.type === t);
-      if (!list.length) return;
-      qzHtml += '<h3>' + L.parts[pi] + '</h3>';
+    qzHtml = '<section class="ws-quiz"><h2 class="ws-h2">' + (exam ? L.examTitle : L.quiz) + '</h2><p class="ws-qnote">' +
+      (exam ? L.examNote : L.quizNote) + '</p>';
+    documentParts.group(p.quiz).forEach(({ type: t, items: list }) => {
+      qzHtml += documentParts.heading(o.lang, t, list.length);
       list.forEach((it, j) => {
         qzHtml += '<div class="ws-qi"><div><b>' + L.q + ' ' + (j + 1) + '.</b> ' + inl(it.q) + '</div>';
         if (t === 'mc') qzHtml += '<div class="ws-mc cols-' + require('./render.js').optCols(it.opts) + '">' + it.opts.map((o, i) => '<span><b>' + 'ABCD'[i] + '.</b> ' + inl(o.replace(/\.\s*$/, '')) + '</span>').join('') + '</div>';
@@ -152,8 +152,8 @@ function worksheet(o) {
     '<aside class="ws-how"><h2>' + L.howTitle + '</h2><ol>' + L.how.map((h) => '<li>' + h + '</li>').join('') + '</ol><p class="ws-why">' + esc(L.why) + '</p></aside>\n' +
     (p.goals ? '<section class="ws-box"><h2>' + L.goals + '</h2>' + R(p.goals) + '</section>\n' : '') +
     (p.summary ? '<section class="ws-box ws-sum"><h2>' + L.summary + '</h2>' + R(p.summary) + '</section>\n' : '') +
-    (exam ? '' : '<h2 class="ws-h2">' + L.exercises + '</h2>\n' + exHtml + '\n') +
     qzHtml + '\n' +
+    (exam ? '' : documentParts.heading(o.lang, 'tl', p.exercises.length) + '\n' + exHtml + '\n') +
     (exam ? '' : '<section class="ws-hints"><h2>' + L.hints + '</h2>' + hintHtml + '</section>\n') +
     '<section class="ws-end"><div class="ws-self">' + (exam ? '<h2>' + L.examSelf + '</h2><p>' + L.examSelfText + '</p>' : '<h2>' + L.selfTitle + '</h2><table><thead><tr><th>#</th>' + L.selfCols.map((c) => '<th>' + c + '</th>').join('') + '</tr></thead><tbody>' + selfRows + '</tbody></table>' +
     '<p class="ws-again">' + L.again + ' ' + L.days.map((d) => '☐ ' + d).join('&nbsp;&nbsp; ') + '</p>') + '</div></section>\n' +
@@ -184,15 +184,12 @@ function sheetPage(o, title, body) {
 function paperSheet(o, L, p) {
   const P = L.paper, R = (s) => (s ? o.renderMd(s) : '');
   const inl = (md) => { const h = R(md).trim(); return /^<p>[\s\S]*<\/p>$/.test(h) && h.indexOf('<p>', 1) === -1 ? h.slice(3, -4) : h; };
-  const both = p.quiz.length && p.exercises.length;
   let qz = '', keys = '';
   if (p.quiz.length) {
-    qz = '<section class="ws-quiz">' + (both ? '<h2 class="ws-h2">' + P.objective + '</h2>' : '');
-    [['mc', 0], ['tf', 1], ['sa', 2]].forEach(([t, pi]) => {
-      const list = p.quiz.filter((it) => it.type === t);
-      if (!list.length) return;
-      qz += '<h3>' + L.parts[pi] + '</h3>';
-      keys += '<h3>' + L.parts[pi] + '</h3><ol class="pa-keys">';
+    qz = '<section class="ws-quiz">';
+    documentParts.group(p.quiz).forEach(({ type: t, items: list }) => {
+      qz += documentParts.heading(o.lang, t, list.length);
+      keys += '<h3 class="lm-doc-part">' + documentParts.part(o.lang, t, list.length).title + '</h3><ol class="pa-keys">';
       list.forEach((it, j) => {
         qz += '<div class="ws-qi"><div><b>' + L.q + ' ' + (j + 1) + '.</b> ' + inl(it.q) + '</div>';
         if (t === 'mc') qz += '<div class="ws-mc cols-' + require('./render.js').optCols(it.opts) + '">' + it.opts.map((x, i) => '<span><b>' + 'ABCD'[i] + '.</b> ' + inl(x.replace(/\.\s*$/, '')) + '</span>').join('') + '</div>';
@@ -208,10 +205,15 @@ function paperSheet(o, L, p) {
   }
   let wr = '';
   if (p.exercises.length) {
-    wr = (both ? '<h2 class="ws-h2">' + P.written + '</h2>\n' : '') + p.exercises.map((e, i) =>
-      '<section class="ws-ex"><h3><span>' + esc(e.title || L.ex + ' ' + (i + 1)) + '</span></h3><div class="ws-q">' + R(e.q) + '</div>' +
+    const writtenTitle = (e, index) => {
+      const subtitle = e.title.replace(/^(?:Bài|Câu|Question|Exercise)\s+(?:\d+|[IVXL]+)\b\s*[.:]?\s*/iu, '');
+      return `${L.q} ${index + 1}.${subtitle ? ' ' + subtitle : ''}`;
+    };
+    wr = documentParts.heading(o.lang, 'tl', p.exercises.length) + p.exercises.map((e, i) =>
+      '<section class="ws-ex"><div class="ws-prompt"><h3><span>' + esc(writtenTitle(e, i)) + '</span></h3><div class="ws-q">' + R(e.q) + '</div></div>' +
       '<div class="ws-space" style="height:' + (e.lines * 7.8).toFixed(1) + 'mm" aria-hidden="true"></div></section>').join('\n');
-    keys += (both ? '<h3>' + P.written + '</h3>' : '') + p.exercises.map((e, i) => '<div class="pa-item ws-key-ex"><b>' + esc(e.title || L.ex + ' ' + (i + 1)) + '.</b>' + R(e.sol) + '</div>').join('\n');
+    keys += '<h3 class="lm-doc-part">' + documentParts.part(o.lang, 'tl', p.exercises.length).title + '</h3>' +
+      p.exercises.map((e, i) => '<div class="pa-item ws-key-ex"><b>' + esc(writtenTitle(e, i)) + '</b>' + R(e.sol) + '</div>').join('\n');
   }
   const src = o.meta.source ? esc(o.meta.source) + (o.meta.year ? ' (' + esc(o.meta.year) + ')' : '') : '';
   const body =
@@ -223,6 +225,7 @@ function paperSheet(o, L, p) {
     '<div class="ws-fields"><span>' + L.name + ': <i></i></span><span>' + L.date + ': <i class="s"></i></span><span>' + L.score + ': <i class="s"></i></span></div>\n' +
     '<p class="ws-qnote">' + P.note(esc(o.meta.minutes || '90')) + '</p>\n' +
     qz + '\n' + wr + '\n' +
+    '<p class="lm-doc-ending">' + (o.lang === 'vi' ? 'HẾT' : 'END') + '</p>\n' +
     '<section class="ws-keys"><h2 class="ws-h2">' + P.keys + '</h2><p class="ws-qnote">' + P.keyNote + '</p>' + keys + '</section>\n' +
     '</main>';
   const html = sheetPage(o, o.meta.title, body);

@@ -20,7 +20,7 @@
 .lm-doc-heading .lm-doc-exam p { margin: 0; }
 .lp-page, .qb-print, .ws-sheet { color: #000; }
 :is(.lp-page, .qb-print, .ws-sheet) :is(.tq-head, .qb-sheet-head, .ws-head) { border: 0; }
-.lm-doc-ending { margin: 3mm 0 0; text-align: center; font-weight: bold; break-inside: avoid; }
+.lm-doc-ending { margin: 3mm 0 0; text-align: center; font-weight: bold; break-inside: avoid; break-before: avoid; }
 .lm-doc-ending::before, .lm-doc-ending::after { content: ""; display: inline-block; width: 25mm; border-bottom: .7pt solid; vertical-align: middle; margin: 0 2mm; }
 .lm-doc-credit { font-size: 9pt; font-weight: normal; }
 .lm-doc-footer-toggle { display: inline-flex; align-items: center; gap: .4em; margin: .25em .5em; font: 500 .9rem/1.35 system-ui, sans-serif; }
@@ -55,3 +55,10 @@
   @bottom-center { content: ""; }
   @bottom-right { content: ""; box-sizing: border-box; width: 43mm; padding-right: 17mm; text-align: right; vertical-align: middle; font: 8pt Arial, sans-serif; color: #555; }
 }
+.lm-doc-part.lm-doc-part {
+  margin: 2.2mm 0 1.2mm;
+  font: 700 12pt/1.3 var(--paper-font);
+  break-inside: avoid;
+  break-after: avoid;
+}
+.lm-doc-part > span { display: block; font-weight: 400; }

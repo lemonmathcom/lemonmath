@@ -1171,27 +1171,31 @@
   var LVS = ['NB', 'TH', 'VD', 'VDC'];
   function lvOf(it) { var v = it.v; if (!v) return ''; if (typeof v === 'string') return LVS.indexOf(v) >= 0 ? v : ''; var b = ''; v.forEach(function (x) { if (LVS.indexOf(x) > LVS.indexOf(b)) b = x; }); return b; }
   function paperDocs(a, items, cls) {
-    var sub = [esc(cls), esc(T.modes[a.mode] || ''), T.nQ(items.length)].concat(a.mode === 'test' && a.duration_min ? [T.minsT(a.duration_min)] : []).filter(Boolean).join(' · ');
+    var sub = [esc(cls), esc(T.modes[a.mode] || ''), T.nQ(items.length)].filter(Boolean).join(' · ');
     var test = ['<header class="tq-head"><h2>' + esc(a.title) + '</h2><p>' + sub + '</p><p class="tq-fields"><span>' + T.pName + ': <i></i></span><b class="tq-code">' + T.code + ' ' + esc(a.code) + '</b></p></header>'];
     var key = ['<header class="tq-head"><h2>' + T.keyH + '</h2><p>' + esc(a.title) + ' · ' + esc(cls) + ' · ' + T.code + ' ' + esc(a.code) + '</p></header>'], ex = [], lvc = {};
-    ['mc', 'tf', 'sa'].forEach(function (y, pi) {
+    ['mc', 'tf', 'sa', 'tl'].forEach(function (y) {
       var idx = []; items.forEach(function (it, i) { if (it.y === y) idx.push(i); });
       if (!idx.length) return;
-      test.push('<h3 class="tq-part">' + T.parts[pi] + ' <small>' + T.partNote[pi] + '</small></h3>');
+      var language = vi ? 'vi' : 'en', parts = window.lmDocumentParts;
+      var title = parts.part(language, y, idx.length).title;
+      test.push(parts.heading(language, y, idx.length));
       var cells = [];
-      idx.forEach(function (i) {
-        var it = items[i], ans = String(it.k), lv = lvOf(it), body = '<div class="tq-stem"><b>' + T.q + ' ' + (i + 1) + '.</b> ' + safe(it.q) + '</div>';
+      ex.push('<h3 class="lp-h" data-kwn>' + title + '</h3>');
+      idx.forEach(function (i, j) {
+        var it = items[i], ans = String(it.k), lv = lvOf(it), number = j + 1;
+        var body = '<div class="tq-stem"><b>' + T.q + ' ' + number + '.</b> ' + safe(it.q) + '</div>';
         if (y === 'mc') body += '<div class="tq-opts c' + (it.c || 1) + '">' + (it.o || []).map(function (o, n) { return '<span><b>' + 'ABCD'[n] + '.</b> ' + safe(o) + '</span>'; }).join('') + '</div>';
         else if (y === 'tf') {
           body += '<table class="tq-tf"><thead><tr><th></th><th>' + T.tT + '</th><th>' + T.tF + '</th></tr></thead><tbody>' + (it.o || []).map(function (o, n) { return '<tr><td><b>' + 'abcd'[n] + ')</b> ' + safe(o) + '</td><td><i></i></td><td><i></i></td></tr>'; }).join('') + '</tbody></table>';
           ans = ans.split('').map(function (x, n) { return 'abcd'[n] + ') ' + (x === 'T' ? T.tT : T.tF); }).join('; ');
-        } else body += '<p class="tq-ans">' + T.ansF + ': <i></i></p>';
+        } else if (y === 'sa') body += '<p class="tq-ans">' + T.ansF + ': <i></i></p>';
         test.push('<div class="tq-q">' + body + '</div>');
         if (lv) lvc[lv] = (lvc[lv] || 0) + 1;
-        cells.push('<span><b>' + (i + 1) + '.</b> ' + esc(ans) + (lv ? ' <small class="tq-kv">' + lv + '</small>' : '') + '</span>');
-        ex.push('<div class="lp-ex"><p class="lp-exh">' + T.q + ' ' + (i + 1) + '. ' + T.ansIs + ': ' + esc(ans) + (it.lt || lv ? ' <small>(' + [it.lt ? esc(it.lt) : '', lv ? T.lvN[lv] : ''].filter(Boolean).join(' · ') + ')</small>' : '') + '</p>' + (it.e ? '<div class="lp-exb">' + safe(it.e) + '</div>' : '') + '</div>');
+        cells.push('<span><b>' + number + '.</b> ' + esc(ans) + (lv ? ' <small class="tq-kv">' + lv + '</small>' : '') + '</span>');
+        ex.push('<div class="lp-ex"><p class="lp-exh">' + T.q + ' ' + number + '. ' + T.ansIs + ': ' + esc(ans) + (it.lt || lv ? ' <small>(' + [it.lt ? esc(it.lt) : '', lv ? T.lvN[lv] : ''].filter(Boolean).join(' · ') + ')</small>' : '') + '</p>' + (it.e ? '<div class="lp-exb">' + safe(it.e) + '</div>' : '') + '</div>');
       });
-      key.push('<div><p class="tq-kt"><b>' + T.parts[pi] + '</b></p><div class="tq-kg' + (y === 'mc' ? '' : ' wide') + '">' + cells.join('') + '</div></div>');
+      key.push('<div><p class="tq-kt"><b>' + title + '</b></p><div class="tq-kg' + (y === 'mc' ? '' : ' wide') + '">' + cells.join('') + '</div></div>');
     });
     var lvs = LVS.filter(function (l) { return lvc[l]; });
     if (lvs.length) key.push('<p class="tq-src"><b>' + T.mxLine + ':</b> ' + lvs.map(function (l) { return T.lvN[l] + ' ' + lvc[l]; }).join(' · ') + '.</p>');

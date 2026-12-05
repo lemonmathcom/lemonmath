@@ -5,6 +5,7 @@
   if (!root) return;
   const T = JSON.parse(root.dataset.text);
   const lang = document.documentElement.lang === 'vi' ? 'vi' : 'en';
+  const parts = window.lmDocumentParts;
   const form = root.querySelector('.qb-filters');
   const grade = form.elements.lop;
   const clear = root.querySelector('[data-qb-clear]');
@@ -387,20 +388,23 @@
     const cards = [...list.children];
     const horizontal = list === trayList;
     const { moveLeft, moveRight, moveUp, moveDown } = T.print;
+    let number = 0;
     cards.forEach((article, index) => {
-      article.querySelector('[data-qb-position]').textContent = horizontal ? index + 1 :
-        T.print.position.replace('{number}', index + 1);
+      const section = article.dataset.part;
+      number = cards[index - 1]?.dataset.part === section ? number + 1 : 1;
+      const position = horizontal ? number : T.print.position.replace('{number}', number);
+      article.querySelector('[data-qb-position]').textContent = section ? `${parts.part(lang, section, 1).number} · ${position}` : position;
       const [up, down] = article.querySelectorAll('[data-qb-move]');
-      up.disabled = index === 0;
-      down.disabled = index === cards.length - 1;
+      up.disabled = index === 0 || Boolean(section && cards[index - 1].dataset.part !== section);
+      down.disabled = index === cards.length - 1 || Boolean(section && cards[index + 1].dataset.part !== section);
       for (const [button, label] of [[up, horizontal ? moveLeft : moveUp], [down, horizontal ? moveRight : moveDown]]) {
-        button.title = label.replace('{number}', index + 1);
+        button.title = label.replace('{number}', number);
         button.setAttribute('aria-label', button.title);
       }
       const handle = article.querySelector('[data-qb-drag]');
       if (handle) {
-        handle.hidden = cards.length < 2;
-        handle.title = T.print.drag.replace('{number}', index + 1);
+        handle.hidden = up.disabled && down.disabled;
+        handle.title = T.print.drag.replace('{number}', number);
       }
     });
   }
@@ -428,14 +432,16 @@
   function moveOrderedQuestion(list, article, to, questions, apply, notice) {
     const cards = [...list.children];
     const from = cards.indexOf(article);
-    if (from < 0 || to < 0 || to >= questions.length || to === from) return false;
+    if (from < 0 || to < 0 || to >= questions.length || to === from || cards[to]?.dataset.part !== article.dataset.part) return false;
     const ordered = [...questions];
     const [question] = ordered.splice(from, 1);
     ordered.splice(to, 0, question);
     list.insertBefore(article, cards[to + (to > from ? 1 : 0)] || null);
     apply(ordered);
     updateOrderControls(list);
-    notice.textContent = T.print.moved.replace('{number}', to + 1).replace('{count}', ordered.length);
+    const section = article.dataset.part;
+    const withinPart = section ? ordered.filter((item) => item.type === question.type) : ordered;
+    notice.textContent = T.print.moved.replace('{number}', withinPart.indexOf(question) + 1).replace('{count}', withinPart.length);
     return true;
   }
 
@@ -586,7 +592,7 @@
 
   function draftContent(draft) {
     const info = Object.fromEntries(sheetFields.map((name) => [name, draft[name]]));
-    return { ...info, questions: draft.questions, solutions: draft.solutions };
+    return { ...info, questions: draft.questions, solutions: draft.solutions, ...(draft.numberByPart === true && { numberByPart: true }) };
   }
 
   const draftPayload = (draft) => ({ format: draftFormat, version: draftVersion, draft: draftContent(draft) });
@@ -923,8 +929,12 @@
 
   function renderStudentAnswers(draft, questions) {
     studentInfo.innerHTML = `<h2>${esc(draft.title)}</h2>${worksheetDetails(draft)}`;
-    const options = questions.map((_, i) =>
-      `<option value="${i + 1}">${esc(T.print.question)} ${i + 1}</option>`).join('');
+    const groups = draft.numberByPart === true ? parts.group(questions) : [{ items: questions }];
+    let position = 0;
+    const options = groups.map(({ type, items }) => {
+      const entries = items.map((_, i) => `<option value="${++position}">${esc(T.print.question)} ${i + 1}</option>`).join('');
+      return type ? `<optgroup label="${parts.part(lang, type, items.length).title}">${entries}</optgroup>` : entries;
+    }).join('');
     studentAnswers.innerHTML = `<div class="qb-student-nav">
       <span>${esc(countLabel(questions.length))}</span>
       <div class="qb-student-jump">
@@ -932,7 +942,7 @@
         <select id="qb-student-question"><option value="">—</option>${options}</select>
       </div>
     </div>
-    <div class="qb-student-answers prose">${worksheetAnswers(questions)}</div>`;
+    <div class="qb-student-answers prose">${groups.map(answerPart).join('')}</div>`;
     const jump = studentAnswers.querySelector('select');
     const headings = studentAnswers.querySelectorAll('.qb-sheet-answer > h3');
     jump.addEventListener('change', () => {
@@ -1479,10 +1489,15 @@
     </article>`).join('');
   }
 
+  function answerPart({ type, items }) {
+    const label = type ? `<h3 class="lm-doc-part" data-kwn>${parts.part(lang, type, items.length).title}</h3>` : '';
+    return label + worksheetAnswers(items);
+  }
+
   function makeWorksheetSolutions(questions) {
     const solutions = document.createElement('section');
     solutions.className = 'qb-sheet-solutions';
-    solutions.innerHTML = `<h2>${esc(T.print.answersHeading)}</h2>${worksheetAnswers(questions)}`;
+    solutions.innerHTML = `<h2 data-kwn>${esc(T.print.answersHeading)}</h2>${parts.group(questions).map(answerPart).join('')}`;
     return solutions;
   }
 
@@ -1498,7 +1513,7 @@
         }
       });
     }
-    const optionLists = [...sheet.querySelectorAll('.qb-sheet-content > .qb-options')]
+    const optionLists = [...sheet.querySelectorAll('.qb-sheet-question[data-question-type="mc"] .qb-sheet-content > .qb-options')]
       .filter((list) => list.childElementCount === 4);
     // Try the widest arrangement first, using the rendered text and math widths.
     optionLists.forEach((list) => { list.dataset.columns = '4'; });
@@ -1514,12 +1529,13 @@
   }
 
   function makeSheet(questions, draft) {
-    const items = questions.map((question, i) => `<article class="qb-sheet-question">
-      <h2>${esc(T.print.question)} ${i + 1}</h2>
-      <div class="qb-sheet-content" lang="vi">${question.prompt}${choices(question)}</div>
+    const questionMarkup = (question, i) => `<article class="qb-sheet-question" data-question-type="${question.type}">
+      <div class="qb-sheet-content" lang="vi"><b>${esc(T.print.question)} ${i + 1}.</b> ${question.prompt}${choices(question)}</div>
       ${question.type === 'sa' ? '<div class="qb-sheet-short-line" aria-hidden="true"></div>' : ''}
       ${question.type === 'tl' ? '<div class="qb-sheet-writing-lines" aria-hidden="true"><i></i><i></i></div>' : ''}
-    </article>`).join('');
+    </article>`;
+    const items = parts.group(questions).map(({ type, items }) =>
+      parts.heading(lang, type, items.length) + items.map(questionMarkup).join('')).join('');
     const sheet = document.createElement('section');
     sheet.className = 'qb-print';
     sheet.innerHTML = `<header class="qb-sheet-head">
@@ -1549,7 +1565,7 @@
   }
 
   async function worksheetQrFigure(draft, hash) {
-    const qr = await draftQr(draft, hash);
+    const qr = await draftQr(hash === studentHash ? { ...draft, numberByPart: true } : draft, hash);
     if (!qr) return null;
     const image = new Image();
     image.alt = '';
@@ -1686,7 +1702,7 @@
     previewEditor.hidden = false;
     previewEditor.open = false;
     for (const input of previewFields) input.value = worksheet.draft[input.dataset.qbPreviewField];
-    previewOrder.innerHTML = worksheet.questions.map((question) => `<li data-qb-order-item>
+    previewOrder.innerHTML = worksheet.questions.map((question) => `<li data-qb-order-item data-part="${question.type}">
       ${dragHint ? '<span class="qb-drag-handle" data-qb-drag aria-hidden="true"></span>' : ''}
       <div class="qb-preview-order-text">
         <strong data-qb-position data-qb-order-title></strong>
@@ -1756,7 +1772,7 @@
 
   async function previewWorksheet(event) {
     event.preventDefault();
-    const questions = sheetQuestions();
+    const questions = parts.group(sheetQuestions()).flatMap(({ items }) => items);
     if (pendingQr || !questions.length || document.body.classList.contains('qb-printing')) return;
     const draft = worksheetSnapshot(questions);
     const sheet = makeSheet(questions, draft);
@@ -1808,7 +1824,7 @@
         draftFeedback(preview, T.print.exportQrTooLarge);
         return;
       }
-      const moduleUrl = new URL('question-bank-pdf.js?v=9', new URL(root.dataset.questionBank, location.href));
+      const moduleUrl = new URL('question-bank-pdf.js?v=10', new URL(root.dataset.questionBank, location.href));
       const { worksheetPdfFile, worksheetPdfPair } = await import(moduleUrl.href);
       run.signal.throwIfAborted();
       const names = {

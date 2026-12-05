@@ -176,8 +176,9 @@ function documentBody(sections, images, compactOptions) {
   function groups(node, center) {
     let result = '', line = '';
     for (const child of node.childNodes) {
-      if (matches(child, blockSelector)) {
-        if (line && child.matches('p') && child.previousElementSibling?.matches('b') && node.matches('.tq-stem,.tq-statements > div') && !child.querySelector('img,svg,.katex-display')) {
+      if (images.has(child) || matches(child, blockSelector)) {
+        if (line && child.matches('p') && child.previousElementSibling?.matches('b') &&
+            node.matches('.tq-stem,.tq-statements > div,.qb-sheet-content') && !child.querySelector('img,svg:not(.katex-html *),.katex-display')) {
           line += inlineContent(child);
           continue;
         }
@@ -252,6 +253,16 @@ function documentBody(sections, images, compactOptions) {
       return paragraph(inline(node, { underline: node.matches('.lm-doc-authority') }), { center: true });
     }
     if (node.matches('.lm-doc-ending')) return paragraph(run('—————— ' + node.textContent + ' ——————', { bold: true }), { center: true });
+    if (node.matches('.lm-doc-part')) {
+      const note = node.querySelector(':scope > span');
+      const title = paragraph(run(note ? node.firstChild.textContent : node.textContent, { bold: true }), { style: 'Heading2', keep: true });
+      return title + (note ? paragraph(inlineContent(note), { keep: true }) : '');
+    }
+    if (node.matches('.tq-q,.ws-qi,.ws-ex,.qb-sheet-question')) {
+      const content = groups(node, center);
+      // Word moves a non-splitting row to the next page when the whole question fits there.
+      return `<w:tbl><w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/><w:tblLayout w:type="fixed"/><w:tblCellMar><w:left w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid><w:gridCol w:w="${contentWidth}"/></w:tblGrid><w:tr><w:trPr><w:cantSplit/></w:trPr><w:tc><w:tcPr><w:tcW w:w="${contentWidth}" w:type="dxa"/></w:tcPr>${content}${content.endsWith('</w:tbl>') || !content ? '<w:p/>' : ''}</w:tc></w:tr></w:tbl>`;
+    }
     if (node.matches('.tq-part')) return paragraph(inlineContent(node, { bold: true }), { keep: true });
     if (node.matches('.tq-fields')) {
       const fields = document.createElement('div');
@@ -283,7 +294,8 @@ function documentBody(sections, images, compactOptions) {
     if (node.matches('.tq-opts,.ws-mc,.qb-sheet-content > .qb-options,.tq-kg,.ws-row')) {
       const cells = [...node.children].map((item) => ({ node: item, span: 1 }));
       const gridColumns = Number(node.style.gridTemplateColumns.match(/repeat\((\d+),/)?.[1]);
-      const columns = Math.min(cells.length, gridColumns || (compactOptions.has(node) || node.matches('.c4,.cols-4,[data-columns="4"]') ? 4 : node.matches('.c1,.cols-1,[data-columns="wrap"]') ? 1 : 2));
+      const singleColumn = node.matches('.c1,.cols-1,[data-columns="wrap"], [data-question-type="tf"] .qb-options');
+      const columns = Math.min(cells.length, gridColumns || (compactOptions.has(node) || node.matches('.c4,.cols-4,[data-columns="4"]') ? 4 : singleColumn ? 1 : 2));
       const rows = [];
       for (let i = 0; i < cells.length; i += columns) rows.push(cells.slice(i, i + columns));
       return table(rows);
@@ -294,9 +306,21 @@ function documentBody(sections, images, compactOptions) {
     }
     if (node.matches('.ws-sa')) return paragraph(run('☐ ☐ ☐ ☐'));
     if (node.matches('p,figcaption,.katex-display') || images.has(node)) {
-      const figureOnly = images.has(node) || node.matches('p') && node.childElementCount === 1 && images.has(node.firstElementChild) && !node.textContent.trim();
+      if (node.matches('p') && [...node.children].some((child) => images.has(child))) {
+        let result = '', text = '';
+        for (const child of node.childNodes) {
+          if (images.has(child)) {
+            if (text) result += paragraph(text, { center });
+            result += paragraph(inline(child, {}), { center: true });
+            text = '';
+          } else if (child.nodeType !== 3 || child.textContent.trim() || text) {
+            text += inline(child, {});
+          }
+        }
+        return result + (text ? paragraph(text, { center }) : '');
+      }
       return paragraph(images.has(node) || node.matches('.katex-display') ? inline(node, {}) : inlineContent(node),
-        { center: center || figureOnly || node.matches('.katex-display') });
+        { center: center || images.has(node) || node.matches('.katex-display') });
     }
     return groups(node, center || node.matches('.tq-head'));
   }
@@ -337,7 +361,7 @@ function styles(language, font) {
   const heading = (id, name, size) => `<w:style w:type="paragraph" w:styleId="${id}"><w:name w:val="${name}"/><w:basedOn w:val="Normal"/><w:pPr><w:keepNext/><w:spacing w:before="120" w:after="80"/></w:pPr><w:rPr><w:b/><w:sz w:val="${size}"/></w:rPr></w:style>`;
   return `${xml}<w:styles xmlns:w="${word}"><w:docDefaults><w:rPrDefault><w:rPr>
     <w:rFonts w:ascii="${font}" w:hAnsi="${font}" w:cs="${font}"/><w:sz w:val="24"/><w:lang w:val="${language === 'vi' ? 'vi-VN' : 'en-GB'}"/>
-    </w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="30" w:line="283" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults>
+    </w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:keepLines/><w:spacing w:after="45" w:line="306" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults>
     <w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style>
     ${heading('Title', 'Title', 34)}${heading('Heading1', 'heading 1', 28)}${heading('Heading2', 'heading 2', 24)}</w:styles>`;
 }

@@ -28,6 +28,7 @@ function esc(s) {
 }
 
 const figures = require('./figures.js');
+const documentParts = require('../assets/document-parts.js');
 
 const KINDS = {
   en: { definition: 'Definition', theorem: 'Theorem', example: 'Example', note: 'Note', tip: 'Tip', warning: 'Watch out', practice: 'Practice', goals: 'Learning goals', terms: 'Key terms' },
@@ -147,6 +148,7 @@ function hideMath(text, store, paddedInlineMath) {
 
 function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
   const re = /^:::([a-z]+)[ \t]*([^\n]*)\n([\s\S]*?)^:::[ \t]*$/gm;
+  const writtenCount = PAPER ? (text.match(/^:::exercise\b/gm) || []).length : 0;
   let out = '';
   let last = 0;
   let m;
@@ -203,7 +205,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       groups.forEach(([g, pi]) => {
         const list = g === 'all' ? items : items.filter((it) => it.type === g);
         if (!list.length) return;
-        html += '<div class="qz-part">' + (pi >= 0 ? '<h3>' + L.parts[pi] + '</h3>' : '');
+        html += '<div class="qz-part">' + (pi >= 0 ? documentParts.heading(lang, g, list.length) : '');
         list.forEach((it, j) => {
           const t = it.type;
           n++;
@@ -230,6 +232,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
     } else if (type === 'exercise') {
       // :::exercise [title]  statement  ::hint  knowledge + steps  ::solution  worked solution  :::
       exNo++;
+      if (PAPER && exNo === 1) out += documentParts.heading(lang, 'tl', writtenCount);
       const parts = body.split(/^::(hint|solution)[ \t]*$/m);
       let q = parts[0], hint = '', sol = '';
       for (let k = 1; k < parts.length; k += 2) { if (parts[k] === 'hint') hint = parts[k + 1]; else sol = parts[k + 1]; }

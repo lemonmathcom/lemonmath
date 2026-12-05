@@ -209,7 +209,7 @@ with sync_playwright() as p:
     check(page.locator('.lp-page .tq-q').count() == 10 and all(h.startswith('(có ') for h in have), 'grade 10, chapter 1 ticked: 10 multiple-choice questions, the counts of each kind shown (%s)' % ' '.join(have))
     page.fill('#ws-n-tf', '2'); page.fill('#ws-n-sa', '3'); page.fill('#ws-n-tl', '1'); page.check('#ws-expl'); page.select_option('#ws-versions', '2'); page.wait_for_timeout(2500)
     wt = page.locator('.lp-pages').inner_text()
-    check(all(x in wt for x in ['Phần I.', 'Phần II.', 'Phần III.', 'Phần IV.', 'Mã đề 101', 'Mã đề 102', 'Đáp án mã đề 102']), 'four parts like a test, two versions, the answers of each')
+    check(all(x in wt for x in ['PHẦN I.', 'PHẦN II.', 'PHẦN III.', 'PHẦN IV.', 'Mã đề 101', 'Mã đề 102', 'Đáp án mã đề 102']), 'four parts like a test, two versions, the answers of each')
     check('Câu hỏi trích từ' in wt and 'Bài học:' in wt and 'Mức độ:' in wt, 'the key names the lessons and the documents the questions come from')
     check(page.locator('.lp-page .tq-kx').count() >= 32, 'answers with explanations, question by question')
     bfirst = page.locator('.lp-page .tq-q').first.inner_text()

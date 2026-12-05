@@ -1,0 +1,41 @@
+(function () {
+  'use strict';
+  const types = ['mc', 'tf', 'sa', 'tl'];
+  const numbers = ['I', 'II', 'III', 'IV'];
+  const vi = {
+    word: 'PHẦN',
+    names: ['Trắc nghiệm nhiều phương án lựa chọn', 'Trắc nghiệm đúng sai', 'Trả lời ngắn', 'Tự luận'],
+    range: (count) => count === 1 ? 'Trả lời câu 1.' : `Trả lời từ câu 1 đến câu ${count}.`,
+    instructions: ['Mỗi câu hỏi chỉ chọn một phương án.', 'Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.',
+      'Ghi đáp số vào chỗ trống.', 'Trình bày đầy đủ các bước giải.']
+  };
+  const en = {
+    word: 'PART',
+    names: ['Multiple choice', 'True or false', 'Short answer', 'Written answers'],
+    range: (count) => count === 1 ? 'Answer question 1.' : `Answer questions 1 to ${count}.`,
+    instructions: ['Choose one option for each question.', 'For each statement a), b), c), d), choose true or false.',
+      'Write the answer in the space provided.', 'Show all steps in your working.']
+  };
+
+  function part(language, type, count, instruction) {
+    const labels = language === 'vi' ? vi : en;
+    const index = types.indexOf(type);
+    const number = `${labels.word} ${numbers[index]}`;
+    return { number, title: `${number}. ${labels.names[index]}`,
+      instructions: `${labels.range(count)} ${instruction || labels.instructions[index]}` };
+  }
+
+  function group(questions) {
+    return types.map((type) => ({ type, items: questions.filter((question) => question.type === type) }))
+      .filter(({ items }) => items.length);
+  }
+
+  function heading(language, type, count, instruction) {
+    const section = part(language, type, count, instruction);
+    const instructions = section.instructions.replace(/[&<>]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[char]);
+    return `<h3 class="lm-doc-part" data-kwn>${section.title}<span>${instructions}</span></h3>`;
+  }
+
+  if (typeof module === 'object' && module.exports) module.exports = { part, group, heading };
+  else window.lmDocumentParts = { part, group, heading };
+})();

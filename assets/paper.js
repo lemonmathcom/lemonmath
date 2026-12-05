@@ -58,12 +58,34 @@
     var p = el('div', kind === 'test' ? 'lp-page lp-exam' : 'lp-page', '<div class="lp-body"></div><div class="lp-foot"></div>');
     host.appendChild(p); return p;
   }
-  function over(body) { return body.scrollHeight > body.clientHeight + 1; }
-  function keep(n) { return !!n && (n.classList.contains('tq-part') || n.hasAttribute('data-kwn')); }
-  // one block taller than a whole page (very rare): shrink it rather than cut it off
-  function shrink(b, body) {
-    var room = body.clientHeight - b.offsetTop + body.offsetTop, h = b.offsetHeight;
-    if (h > 0 && room > 0) b.style.zoom = Math.max(0.45, Math.floor(room / h * 98) / 100);
+  function overHeight(body) { return body.scrollHeight > body.clientHeight; }
+  function overWidth(body) { return body.scrollWidth > body.clientWidth; }
+  function pageBlocks(blocks) {
+    var groups = [], pending = [];
+    blocks.forEach(function (block) {
+      if (block.matches('.lm-doc-ending') && groups.length && !pending.length) {
+        groups[groups.length - 1].push(block);
+        return;
+      }
+      pending.push(block);
+      if (!block.matches('.tq-part, [data-kwn]')) {
+        groups.push(pending);
+        pending = [];
+      }
+    });
+    if (pending.length) groups.push(pending);
+    return groups;
+  }
+  // A question that exceeds an empty page needs a smaller scale, including any heading it carries.
+  function fitGroup(group, body) {
+    var low = 0, high = 1;
+    for (var i = 0; i < 12; i++) {
+      var scale = (low + high) / 2;
+      group.style.zoom = scale;
+      if (overHeight(body) || overWidth(body)) high = scale;
+      else low = scale;
+    }
+    group.style.zoom = low || 1 / 4096;
   }
 
   /* docs -> pages, laid out off screen at full size */
@@ -93,23 +115,28 @@
       return blocks;
     });
     drawMath(stage);
+    var images = Array.from(stage.querySelectorAll('img'));
+    images.forEach(function (image) { image.loading = 'eager'; });
     void stage.offsetHeight;
-    return fontsReady().then(function () {
+    return Promise.all([fontsReady(), Promise.allSettled(images.map(function (image) { return image.decode(); }))]).then(function () {
       col.remove();
       var all = [];
       docs.forEach(function (doc, di) {
         var mine = [], page = newPage(host, kind), body = page.firstChild;
-        nodes[di].forEach(function (b) {
-          body.appendChild(b);
-          if (!over(body)) return;
-          if (body.children.length > 1) {
-            body.removeChild(b);
-            var carry = [];
-            while (body.children.length > 1 && keep(body.lastElementChild)) carry.unshift(body.removeChild(body.lastElementChild));
+        pageBlocks(nodes[di]).forEach(function (blocks) {
+          var first = !body.firstElementChild;
+          body.append.apply(body, blocks);
+          if (!first && overHeight(body)) {
+            blocks.forEach(function (block) { block.remove(); });
             mine.push(page); page = newPage(host, kind); body = page.firstChild;
-            carry.concat([b]).forEach(function (x) { body.appendChild(x); });
+            body.append.apply(body, blocks);
           }
-          if (over(body)) shrink(b, body);
+          if (overHeight(body) || overWidth(body)) {
+            var group = el('div', 'lp-fit');
+            body.appendChild(group);
+            group.append.apply(group, blocks);
+            fitGroup(group, body);
+          }
         });
         mine.push(page);
         window.lmDocument.pageCount(nodes[di][0], mine.length, language);

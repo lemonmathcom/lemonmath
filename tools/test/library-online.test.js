@@ -36,9 +36,14 @@ test('online library papers mark each question type and its solution for formula
     const sheet = sheets.find((entry) => entry.slug === slug);
     const [questions, solutions] = renderOnlineWorksheet(sheet).split('<h2 id="loi-giai">');
     for (const [number, type] of expected) {
-      assert.ok(questions.includes(`<section aria-labelledby="cau-${number}" data-question-type="${type}">`), `${slug} question ${number} should be marked ${type}`);
-      assert.ok(solutions.includes(`<section data-question-type="${type}"><h3>Câu ${number}</h3>`), `${slug} solution ${number} should be marked ${type}`);
+      const localNumber = sheet.questions.slice(0, number).filter((question) => question.type === type).length;
+      assert.ok(questions.includes(`<section aria-labelledby="cau-${number}" data-question-type="${type}"><h4 id="cau-${number}">Câu ${localNumber}.</h4>`),
+        `${slug} question ${number} should keep its anchor and use the number within ${type}`);
+      assert.ok(solutions.includes(`<section data-question-type="${type}"><h4>Câu ${localNumber}.</h4>`),
+        `${slug} solution ${number} should use the matching number within ${type}`);
     }
+    assert.equal((questions.match(/class="lm-doc-part"/g) || []).length, new Set(sheet.questions.map(({ type }) => type)).size);
+    assert.equal(questions.includes('PHẦN IV. Tự luận'), sheet.questions.some(({ type }) => type === 'tl'));
   }
 });
 

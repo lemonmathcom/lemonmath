@@ -12,7 +12,7 @@
   });
   const oldHeading = sheet.querySelector('.ws-head');
   const title = sheet.querySelector('h1');
-  const kind = sheet.matches('.ws-paper, .ws-exam') ? 'test' : 'document';
+  const kind = sheet.matches('.ws-paper, .ws-exam') ? 'test' : 'worksheet';
   const update = (settings) => {
     tools.applyHeader(sheet, settings, { kind, title: title.textContent, subtitle: oldHeading.querySelector('.ws-where').textContent, duration: sheet.dataset.examDuration });
     const count = sheet.querySelector('.lm-doc-page-count');

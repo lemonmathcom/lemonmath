@@ -8,7 +8,7 @@ body { margin: 0; color: #1f1f24; font: 400 11.5pt/1.5 "Nunito Variable", "Nunit
 .ws-bar a { color: #2B2A33; }
 .ws-bar button { font: inherit; padding: 8px 18px; border: 2px solid #2B2A33; border-radius: 999px; background: #fff; box-shadow: 0 3px 0 #2B2A33; cursor: pointer; }
 .ws-bar small { width: 100%; text-align: center; font-weight: 600; }
-.ws-sheet { width: 210mm; max-width: 100%; margin: 18px auto 40px; padding: 10mm 11mm; background: #fff; box-shadow: 0 2px 14px rgba(0,0,0,.18); font: 12pt/1.18 var(--paper-font); }
+.ws-sheet { width: 210mm; max-width: 100%; margin: 18px auto 40px; padding: 10mm 11mm; background: #fff; box-shadow: 0 2px 14px rgba(0,0,0,.18); font: 12pt/1.3 var(--paper-font); }
 .ws-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 6px; border-bottom: 2.5px solid #1f1f24; }
 .ws-kicker { font-size: 10pt; font-weight: 700; text-transform: uppercase; }
 .ws-where { font-weight: 700; font-size: 10pt; }
@@ -49,6 +49,9 @@ h2 { margin: 0 0 4px; font: 700 11.5pt/1.3 var(--paper-font); text-transform: up
   html, body { background: #fff; }
   .no-print { display: none !important; }
   .ws-sheet { width: auto; margin: 0; padding: 0; box-shadow: none; }
+  .ws-sheet :is(h2, h3) { break-after: avoid; }
+  .ws-sheet :is(.ws-qi, .ws-prompt, figure, img, table, .katex-display) { break-inside: avoid; }
+  .ws-sheet :is(.ws-qi, .ws-q) { orphans: 2; widows: 2; }
 }
 @media (max-width: 700px) {
   .ws-sheet { padding: 16px; }
@@ -73,8 +76,7 @@ h2 { margin: 0 0 4px; font: 700 11.5pt/1.3 var(--paper-font); text-transform: up
    keep the question together and never strand a heading at the bottom of a page. */
 .ws-ex { break-inside: auto; }
 .ws-ex h3 { break-after: avoid; }
-.ws-q { break-inside: avoid; break-after: avoid; }
-.ws-space { break-before: avoid; min-height: 23mm; }
+.ws-space { min-height: 23mm; }
 
 /* real exam paper: answers and worked solutions start on a new page */
 .ws-keys { break-before: page; }

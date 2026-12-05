@@ -124,7 +124,6 @@ function wsUI(root, B) {
       en: { name: 'Name', cls: 'Class', date: 'Date', key: 'Answers', levels: ['Easy', 'Medium', 'Hard'], ver: 'Version', part: 'Part', q: 'Question', T: 'True', F: 'False', ans: 'Answer', keyOf: 'Answers to version', from: 'Lessons', fromNh: 'Questions taken from', mx: 'Levels',
         notes: { mc: 'Choose one option for each question.', tf: 'For each statement a), b), c), d), decide whether it is true or false.', sa: 'Write your answer in the space.', tl: 'Show your working.' } }
     };
-    var ROMAN = ['I', 'II', 'III', 'IV'];
     var RANGES = [10, 20, 50, 100, 1000, 10000, 100000];
     var initialHash = root.location.hash, shared = null, invalid = false;
     try { shared = U.readHash(initialHash, E); } catch (e) { invalid = true; }
@@ -205,7 +204,7 @@ function wsUI(root, B) {
         var label = o.versions > 1 ? W.ver + ' ' + (101 + v) : '';
         var b = ['<header class="tq-head ws-h"><h2>' + esc(title) + '</h2><p>' + esc(sub) + (label ? ' · <b>' + esc(label) + '</b>' : '') + '</p></header>'];
         if (o.info) b.push(infoLine(W));
-        b.push('<p class="ws-ins">' + esc(E.instruction(o.topic, o.kind, lang)) + '</p>');
+        b.push(root.lmDocumentParts.heading(lang, 'tl', qs.length, E.instruction(o.topic, o.kind, lang)));
         var sentence = qs.some(function (q) { return q.q.charAt(0) !== '$'; }), cols = sentence ? Math.min(o.cols, 2) : o.cols;
         for (var i = 0; i < qs.length; i += cols) {
           b.push('<div class="ws-row" style="grid-template-columns:repeat(' + cols + ',minmax(0,1fr))">' + qs.slice(i, i + cols).map(function (q, j) {
@@ -298,7 +297,7 @@ function wsUI(root, B) {
       var sub = g.name + (lessons.length === 1 ? ' · ' + lessons[0] : '');
       var docs = [], keys = [], versions = [], sp = SPACE[o.space];
       for (var v = 0; v < o.versions; v++) {
-        var R = E.rng(o.seed + v * 7919), label = o.versions > 1 ? W.ver + ' ' + (101 + v) : '', seq = 0, key = { label: label, parts: [] };
+        var R = E.rng(o.seed + v * 7919), label = o.versions > 1 ? W.ver + ' ' + (101 + v) : '', key = { label: label, parts: [] };
         var b = ['<header class="tq-head ws-h"><h2>' + esc(title) + '</h2><p>' + esc(sub) + (label ? ' · <b>' + esc(label) + '</b>' : '') + '</p></header>'];
         var study = { label: label, parts: [] };
         if (o.info) b.push(infoLine(W));
@@ -306,9 +305,10 @@ function wsUI(root, B) {
           var qs = picked[k];
           if (!qs.length) return;
           if (v > 0) qs = B.shuffled(qs, R);   // other versions: the same questions in another order, options too
-          var head = W.part + ' ' + ROMAN[seq++] + '. ' + S.kinds[k], kp = { title: head, y: k, rows: [] };
-          var part = { title: head, instructions: W.notes[k], questions: [] };
-          b.push('<h3 class="tq-part">' + esc(head) + ' <small>' + esc(W.notes[k]) + '</small></h3>');
+          var heading = root.lmDocumentParts.part(lang, k, qs.length);
+          var kp = { title: heading.title, y: k, rows: [] };
+          var part = { title: heading.title, instructions: heading.instructions, questions: [] };
+          b.push(root.lmDocumentParts.heading(lang, k, qs.length));
           qs.forEach(function (it, qi) {
             var body = '<div class="tq-stem"><b>' + W.q + ' ' + (qi + 1) + '.</b> ' + it.q + '</div>', order = null;
             if (k === 'mc') {

@@ -24,7 +24,7 @@
     tqH: 'Tạo đề kiểm tra linh hoạt',
     grade: 'Lớp hoặc kì thi', pick: 'Chọn…', lessons: 'Chọn bài học', all: 'Chọn tất cả', none: 'Bỏ chọn', count: 'Số câu hỏi', mc: 'Phần I. Nhiều lựa chọn', tf: 'Phần II. Đúng sai', sa: 'Phần III. Trả lời ngắn',
     have: 'có', codes: 'Số mã đề', shufQ: 'Đảo thứ tự câu hỏi trong từng phần', shuf: 'Đảo thứ tự các phương án A, B, C, D', expl: 'In kèm lời giải và giữ nguyên thứ tự phương án trên bản in',
-    title: 'Tên bài kiểm tra', titleV: 'ĐỀ KIỂM TRA', sub: 'Dòng phụ (môn, lớp, thời gian)', subV: function (g) { return 'Môn Toán · ' + g + ' · Thời gian làm bài: 45 phút'; },
+    title: 'Tên bài kiểm tra', titleV: 'ĐỀ KIỂM TRA', sub: 'Dòng phụ (môn, lớp, thời gian)', subV: function (g) { return g + ' · Thời gian làm bài: 45 phút'; },
     make: 'Tạo đề', again: 'Đổi câu khác', needLesson: 'Thầy cô hãy chọn ít nhất một bài học.', needCount: 'Hãy nhập số câu cho ít nhất một phần.', loading: 'Đang tải câu hỏi…', loadErr: 'Chưa tải được ngân hàng câu hỏi. Thầy cô kiểm tra mạng rồi thử lại.',
     short: function (k, w, h) { return k + ': chỉ có ' + h + ' câu trong các bài đã chọn (cần ' + w + '), đề sẽ dùng cả ' + h + ' câu.'; },
     code: 'Mã đề', name: 'Họ và tên', cls: 'Lớp', q: 'Câu', T: 'Đúng', F: 'Sai', ans: 'Đáp số', key: 'ĐÁP ÁN', keyOf: 'Đáp án mã đề', from: 'Nguồn câu hỏi', parts: ['PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn', 'PHẦN II. Câu trắc nghiệm đúng sai', 'PHẦN III. Câu trắc nghiệm trả lời ngắn'],
@@ -40,7 +40,7 @@
     tqH: 'Build a test your way',
     grade: 'Grade or exam', pick: 'Choose…', lessons: 'Choose lessons', all: 'Select all', none: 'Clear', count: 'Number of questions', mc: 'Part I. Multiple choice', tf: 'Part II. True or false', sa: 'Part III. Short answer',
     have: 'available', codes: 'Versions', shufQ: 'Shuffle questions within each section', shuf: 'Shuffle options A, B, C, D', expl: 'Print explanations and keep the original option order in print',
-    title: 'Test title', titleV: 'MATHS TEST', sub: 'Subtitle (subject, class, time)', subV: function (g) { return 'Mathematics · ' + g + ' · Time allowed: 45 minutes'; },
+    title: 'Test title', titleV: 'MATHS TEST', sub: 'Subtitle (subject, class, time)', subV: function (g) { return g + ' · Time allowed: 45 minutes'; },
     make: 'Build the test', again: 'Pick different questions', needLesson: 'Please choose at least one lesson.', needCount: 'Enter a number of questions for at least one part.', loading: 'Loading questions…', loadErr: 'The question bank could not be loaded. Check your connection and try again.',
     short: function (k, w, h) { return k + ': only ' + h + ' questions in the chosen lessons (you asked for ' + w + '), so all ' + h + ' are used.'; },
     code: 'Version', name: 'Name', cls: 'Class', q: 'Question', T: 'True', F: 'False', ans: 'Answer', key: 'ANSWER KEY', keyOf: 'Answers, version', from: 'Questions from', parts: ['PART I. Multiple choice', 'PART II. True or false', 'PART III. Short answer'],
@@ -106,7 +106,7 @@
   /* ================= 1. test builder ================= */
   var app = $('#tq-app'), out = $('#tq-out');
   if (app && out) (function () {
-    var LV = ['NB', 'TH', 'VD', 'VDC'], KINDS = ['mc', 'tf', 'sa', 'tl'], ROMAN = ['I', 'II', 'III', 'IV'];
+    var LV = ['NB', 'TH', 'VD', 'VDC'], KINDS = ['mc', 'tf', 'sa', 'tl'];
     var bankUrl = app.getAttribute('data-bank'), bank = null, cache = {}, meta = {};
     var F = { y: [], v: [], q: '', only: false, opt: false };
     app.hidden = false;
@@ -467,18 +467,22 @@
       var items = [].concat.apply([], kinds().map(function (k) { return picked[k]; }));
       var versions = makeVersions(items, $('#tq-shuf').checked && !withExpl), codes = versions.length;
       var title = $('#tq-title').value.trim() || T.titleV, sub = $('#tq-sub').value.trim();
+      var duration = '', durationLabel = vi ? /^Thời gian làm bài:\s*(.+)$/i : /^Time allowed:\s*(.+)$/i;
+      var subtitle = sub.split('·').map(function (part) { return part.trim(); }).filter(function (part) {
+        var match = part.match(durationLabel);
+        if (match) duration = match[1];
+        return part && !match;
+      }).join(' · ');
       var docs = [], keys = [];
       versions.forEach(function (version) {
-        var code = version.code, blocks = [], key = { code: codes > 1 ? code : '', parts: [] }, seq = 0;
-        blocks.push('<header class="tq-head"><h2>' + esc(title) + '</h2>' + (sub ? '<p>' + esc(sub) + '</p>' : '') +
+        var code = version.code, blocks = [], key = { code: codes > 1 ? code : '', parts: [] };
+        blocks.push('<header class="tq-head"><h2>' + esc(title) + '</h2>' + (subtitle ? '<p>' + esc(subtitle) + '</p>' : '') +
           '<p class="tq-fields"><span>' + (vi ? 'Họ, tên thí sinh' : 'Candidate name') + ': <i></i></span><span>' + (vi ? 'Số báo danh' : 'Candidate number') + ': <i></i></span><b class="tq-code">' + T.code + ': ' + code + '</b></p></header>');
         kinds().forEach(function (k) {
-          var list = version.ord.filter(function (i) { return items[i].y === k; }), pi = KINDS.indexOf(k); if (!list.length) return;
-          var head = T.partWord + ' ' + ROMAN[seq++] + '. ' + T.partNames[pi];   // parts are numbered I, II, III… among those the test has
-          var range = list.length === 1 ? 'câu 1' : 'từ câu 1 đến câu ' + list.length;
-          var instruction = vi ? 'Thí sinh trả lời ' + range + '. ' + (k === 'mc' ? 'Mỗi câu hỏi thí sinh chỉ chọn một phương án.' : k === 'tf' ? 'Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.' : k === 'tl' ? 'Trình bày lời giải.' : '') : T.partNote[pi];
-          blocks.push('<h3 class="tq-part">' + T.partWord.toUpperCase() + ' ' + ROMAN[seq - 1] + ': ' + instruction + '</h3>');
-          var kp = { title: head, rows: [], y: k };
+          var list = version.ord.filter(function (i) { return items[i].y === k; }); if (!list.length) return;
+          var parts = window.lmDocumentParts, language = vi ? 'vi' : 'en';
+          blocks.push(parts.heading(language, k, list.length));
+          var kp = { title: parts.part(language, k, list.length).title, rows: [], y: k };
           list.forEach(function (i, qi) {
             var it = items[i];
             var body = '<div class="tq-stem"><b>' + T.q + ' ' + (qi + 1) + '.</b> ' + it.q + '</div>', ans = keyHtml(it);
@@ -488,13 +492,13 @@
               body += '<div class="tq-opts c' + (it.c || 1) + '">' + idx.map(function (o, n) { return '<span><b>' + 'ABCD'[n] + '.</b> ' + it.o[o] + '</span>'; }).join('') + '</div>';
             } else if (k === 'tf') {
               body += '<div class="tq-statements">' + it.o.map(function (o, n) { return '<div><b>' + 'abcd'[n] + ')</b> ' + o + '</div>'; }).join('') + '</div>';
-            }
+            } else if (k === 'sa') body += '<p class="tq-ans">' + T.ans + ': <i></i></p>';
             blocks.push('<div class="tq-q' + (k === 'tl' ? ' tq-tlq' : '') + '">' + body + '</div>');
             kp.rows.push({ n: qi + 1, a: ans, e: it.e, from: lessonTitle(it.l), wide: k !== 'mc', v: lvOf(it), src: it.nh && !it.m ? bank.src[it.s] : '' });
           });
           key.parts.push(kp);
         });
-        docs.push({ blocks: blocks, code: code });
+        docs.push({ blocks: blocks, code: code, duration: duration });
         keys.push(key);
       });
       // the answer key starts on a new page; with explanations, one block per question so the pages break between questions

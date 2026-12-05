@@ -5,6 +5,7 @@ const path = require('path');
 const { createHash } = require('node:crypto');
 const { marked } = require('marked');
 const { esc, LEVELS, parseQuiz, render, optCols } = require('./render.js');
+const documentParts = require('../assets/document-parts.js');
 const { mascot } = require('./art.js');
 const { browserQrcode } = require('./browser-qrcode.js');
 const library = require('../data/library.json');
@@ -545,18 +546,20 @@ function onlineWorksheetBank(sheet) {
 
 function renderOnlineWorksheet(sheet) {
   const questions = sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex'));
-  const types = { mc: 'Trắc nghiệm', tf: 'Đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' };
   const credit = onlineWorksheetCredit(sheet);
   const sourceUrl = dropboxSourceUrl(sheet.sourcePath);
+  const groups = documentParts.group(questions);
   const solutions = `<h2 id="loi-giai">Đáp án và lời giải</h2>
-    ${questions.map((q) => `<section data-question-type="${q.type}"><h3>${q.title}</h3><div><strong>Đáp án</strong> ${q.answerHtml || esc(q.answers[0])}</div>${q.explanation}</section>`).join('')}`;
+    ${groups.map(({ type, items }) => `<div class="library-paper-part"><h3 class="lm-doc-part">${documentParts.part('vi', type, items.length).title}</h3>
+      ${items.map((q, i) => `<section data-question-type="${q.type}"><h4>Câu ${i + 1}.</h4><div><strong>Đáp án</strong> ${q.answerHtml || esc(q.answers[0])}</div>${q.explanation}</section>`).join('')}</div>`).join('')}`;
   return `<div class="prose paper-prose" lang="vi">
     <p class="library-source-details">${sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. '}${esc(sheet.nguon)}</p>
     ${credit ? `<p class="library-source-print">Nguồn: ${esc(credit)}</p>` : ''}
     ${sourceUrl ? `<p class="library-source-details"><a href="${esc(sourceUrl)}">Tải tài liệu gốc</a></p>` : ''}
     <h2>Đề bài</h2>
-    ${questions.map((q) => `<section aria-labelledby="${q.anchor}" data-question-type="${q.type}"><h3 id="${q.anchor}">${q.title} · ${types[q.type]}</h3>
-      ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}
+    ${groups.map(({ type, items }) => `<div class="library-paper-part">${documentParts.heading('vi', type, items.length)}
+      ${items.map((q, i) => `<section aria-labelledby="${q.anchor}" data-question-type="${q.type}"><h4 id="${q.anchor}">Câu ${i + 1}.</h4>
+      ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}</div>`).join('')}
     ${sheet.loai === 'phieu-on-tap' ? `<details class="box box-solution worksheet-answers">
       <summary>Xem đáp án</summary>
       <div class="box-body">${solutions}</div>

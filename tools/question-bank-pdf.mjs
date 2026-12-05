@@ -106,8 +106,9 @@ function placeStudentQr(page, questions, qr, layoutWorksheet, overflows) {
   page.append(tail);
 
   // Keep the QR at its original print size and try it beside the last few questions.
-  for (const question of questions.toReversed()) {
-    if (!question.classList.contains('qb-sheet-question')) break;
+  for (let index = questions.length - 1; index >= 0; index -= 1) {
+    const question = questions[index];
+    if (!question.classList.contains('qb-sheet-question') || questions[index - 1]?.hasAttribute('data-kwn')) break;
     question.remove();
     tailQuestions.prepend(question.cloneNode(true));
     layoutWorksheet?.(tailQuestions, { resizeFigures: false });
@@ -118,13 +119,18 @@ function placeStudentQr(page, questions, qr, layoutWorksheet, overflows) {
 }
 
 async function fillPages(page, blocks, flush, overflows) {
+  let group = [];
   for (const block of blocks) {
-    page.append(block);
-    if (page.childElementCount > 1 && overflows(page)) {
-      block.remove();
+    group.push(block);
+    if (block.hasAttribute('data-kwn')) continue;
+    const hasOtherContent = Boolean(page.firstElementChild);
+    page.append(...group);
+    if (hasOtherContent && overflows(page)) {
+      group.forEach((element) => element.remove());
       await flush();
-      page.replaceChildren(block);
+      page.replaceChildren(...group);
     }
+    group = [];
   }
 }
 
@@ -172,10 +178,10 @@ async function renderWorksheetPdfs({ sheet, qr, mode, title, styleMath, layoutWo
     } else if (student) writePage(student, await capture());
     if (teacher) {
       onStage('answers');
-      const [heading, first, ...answers] = solutions.children;
-      solutions.replaceChildren(heading, first);
+      writePage(teacher, await capture());
+      page.replaceChildren();
       const finishAnswers = async () => writePage(teacher, await capture());
-      await fillPages(page, [solutions, ...answers], finishAnswers, overflows);
+      await fillPages(page, [...solutions.children], finishAnswers, overflows);
       await finishAnswers();
     }
     if (footer) {
