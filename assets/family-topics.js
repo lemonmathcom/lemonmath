@@ -11,9 +11,17 @@
     }
     if (record.attempt?.id === attempt.id) return;
     const missed = item.earned < item.max;
+    if (!missed && record.streak >= 2) record.correction = { item, attempt };
     record.streak = missed ? record.streak + 1 : 0;
     if (missed) record.hadGap = true;
-    if (item.parts) record.partStreaks = item.parts.map((right, index) => right ? 0 : record.partStreaks[index] + 1);
+    if (item.parts) {
+      record.partCorrections ??= [];
+      record.partStreaks = item.parts.map((right, index) => {
+        const streak = record.partStreaks[index];
+        if (right && streak >= 2) record.partCorrections[index] = { item, attempt };
+        return right ? 0 : streak + 1;
+      });
+    }
     record.attempt = attempt;
     record.item = item;
   }
@@ -24,13 +32,24 @@
     const remaining = [...questions.values()].filter((row) => row.streak > 0).sort((a, b) =>
       b.streak - a.streak || b.attempt.at - a.attempt.at || a.item.index - b.item.index);
     const repeat = remaining.filter((row) => row.streak >= 2);
+    const corrected = [...questions.values()].flatMap(({ correction, streak, partStreaks, partCorrections }) => {
+      if (correction && !streak) return [correction];
+      const groups = new Map();
+      partCorrections?.forEach((entry, index) => {
+        if (partStreaks[index]) return;
+        const { item, attempt } = entry;
+        if (!groups.has(attempt.id)) groups.set(attempt.id, { item, attempt, parts: [] });
+        groups.get(attempt.id).parts.push('abcd'[index]);
+      });
+      return [...groups.values()];
+    }).sort((a, b) => b.attempt.at - a.attempt.at);
     const fixed = [...questions.values()].filter((row) => row.hadGap && !row.streak).length;
     const last = finished.at(-1), prior = finished.at(-2);
     let status = 'building';
     if (repeat.length || last.score < 6) status = 'focus';
     else if (finished.length < 2) status = 'early';
     else if (questions.size >= 3 && prior.score >= 8 && last.score >= 8 && !remaining.length) status = 'steady';
-    return { key: topic.key, title: topic.title, grade: topic.grade, rounds: finished, repeat, remaining, fixed, status };
+    return { key: topic.key, title: topic.title, grade: topic.grade, rounds: finished, repeat, corrected, remaining, fixed, status };
   }
 
   function summarize(attempts, resolveTopic) {
@@ -70,10 +89,11 @@
       (item.cancelled_at ? item.cancelled_at >= end : item.status !== 'cancelled'));
     const completed = plan?.steps.filter(done).length || 0;
     const status = !plan ? 'none' : completed >= plan.total ? 'met' : closed ? 'missed' : 'active';
+    const outstandingWork = due.filter((item) => !item.completed_at && !item.cancelled_at && item.due_at <= now);
+    const lateWork = due.filter((item) => item.completed_at >= item.due_at && item.completed_at <= now);
     return {
       end, closed, completed, status, missing: due.filter((item) => !done(item)),
-      outstanding: due.filter((item) => !item.completed_at && !item.cancelled_at && item.due_at <= now).length,
-      late: due.filter((item) => item.completed_at >= item.due_at && item.completed_at <= now).length
+      outstandingWork, lateWork, outstanding: outstandingWork.length, late: lateWork.length
     };
   }
 

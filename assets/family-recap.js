@@ -24,7 +24,13 @@
     noGoal: 'Chưa giao', persistent: 'Lỗi vẫn lặp lại qua nhiều tuần',
     persistentScope: 'Chỉ hiện câu còn sai và có bài nộp ghi nhận lỗi trong ít nhất hai tuần đang xem.',
     noPersistent: 'Chưa ghi nhận lỗi lặp lại ở nhiều tuần.', periods: (n) => `Có lỗi ở ${n} tuần`,
-    partPeriods: (s) => `Ý sai ở nhiều tuần ${s}`, loadingValue: 'Đang tải', unavailable: 'Chưa có dữ liệu'
+    partPeriods: (s) => `Ý sai ở nhiều tuần ${s}`, loadingValue: 'Đang tải', unavailable: 'Chưa có dữ liệu',
+    openWork: (n, name, period) => `Xem ${n} bài ${name.toLowerCase()} của tuần ${period}`,
+    lateDetail: 'Bài nộp muộn', fullSummary: 'Xem toàn bộ tổng kết',
+    dueLabel: (day) => `Hạn ${day}`, submittedLabel: (day) => `Nộp ngày ${day}`,
+    noOutstanding: 'Hiện không còn bài quá hạn chưa nộp của tuần này.', noLate: 'Chưa có bài nộp muộn của tuần này.',
+    corrected: 'Lỗi lặp lại đã sửa', correctedIn: (day) => `Làm đúng ngày ${day}`, correctedParts: (s) => `Đã sửa ý ${s}`,
+    noCorrected: 'Chưa ghi nhận lần làm đúng sau chuỗi sai lặp lại trong khoảng đang xem.'
   } : {
     title: 'End-of-week summary', week: 'Summary week', ongoing: 'This week is in progress',
     goal: 'Weekly goal', noPlan: 'There is no assigned plan for this week.',
@@ -48,7 +54,13 @@
     noGoal: 'No plan', persistent: 'Mistakes recurring across weeks',
     persistentScope: 'Shows questions still being missed, with errors recorded in submissions from at least two of the displayed weeks.',
     noPersistent: 'No repeated mistakes across weeks yet.', periods: (n) => `Missed in ${n} weeks`,
-    partPeriods: (s) => `Statements missed in multiple weeks ${s}`, loadingValue: 'Loading', unavailable: 'Unavailable'
+    partPeriods: (s) => `Statements missed in multiple weeks ${s}`, loadingValue: 'Loading', unavailable: 'Unavailable',
+    openWork: (n, name, period) => `View ${n} ${name.toLowerCase()} assignments due ${period}`,
+    lateDetail: 'Late submissions', fullSummary: 'View full weekly summary',
+    dueLabel: (day) => `Due ${day}`, submittedLabel: (day) => `Submitted ${day}`,
+    noOutstanding: 'There is no overdue, unsubmitted work due this week.', noLate: 'There are no late submissions for this week.',
+    corrected: 'Recurring mistakes corrected', correctedIn: (day) => `Answered correctly on ${day}`, correctedParts: (s) => `Corrected statements ${s}`,
+    noCorrected: 'No corrections after repeated misses have been recorded in this period.'
   };
   const DAY = 864e5, WEEK = 7 * DAY;
   const states = new WeakMap();
@@ -67,7 +79,7 @@
     });
     let state = states.get(owner);
     if (state?.now !== now) {
-      state = { now, selected: state?.selected, length: state?.length || 4, history: new Map() };
+      state = { now, selected: state?.selected, filter: state?.filter, length: state?.length || 4, history: new Map() };
       states.set(owner, state);
     }
 
@@ -126,8 +138,26 @@
         (mistakes.length > 4 ? `<details><summary>${T.more(mistakes.length - 4)}</summary><ul class="pa-work">${mistakes.slice(4).map(row).join('')}</ul></details>` : '');
     }
 
+    function detailWork(recap) {
+      const filtered = state.filter;
+      const rows = filtered === 'late' ? recap.lateWork : filtered === 'outstanding' ? recap.outstandingWork : recap.missing;
+      const title = filtered === 'late' ? T.lateDetail : filtered === 'outstanding' ? T.outstanding : T.missing;
+      const empty = filtered === 'late' ? T.noLate : filtered === 'outstanding' ? T.noOutstanding : T.clear;
+      return `<section><h4 id="pa-recap-work-title" tabindex="-1">${title} (${rows.length})</h4>${rows.length ? `<ul class="pa-work">${rows.map((item) => {
+        const lesson = lessons.get(item.lesson_id);
+        const name = item.title ? esc(item.title) : lesson ? `<a href="${esc(lesson.url)}">${esc(lesson.title)}</a>` : T.unknown;
+        const due = fmt.format(item.due_at - 1);
+        if (filtered !== 'late') return `<li><span>${due} · ${name}</span>
+          <span class="pa-state pa-${item.completed_at ? 'done' : 'overdue'}">${missingLabel(item, recap.closed)}</span></li>`;
+        return `<li><div><strong>${name}</strong><p class="pa-meta">${T.dueLabel(due)} · ${T.submittedLabel(fmt.format(item.completed_at))}</p></div>
+          ${item.title ? `<button type="button" class="btn btn-outline" data-act="paper-review" data-id="${esc(item.id)}">${T.source}</button>` : ''}</li>`;
+      }).join('')}</ul>` : `<p>${empty}</p>`}${filtered ? action('full', T.fullSummary) : ''}</section>`;
+    }
+
     function comparison({ rows, planned, met, outstanding, late }) {
       const metric = (label, value, note = '') => `<div><dt>${label}</dt><dd><strong>${value}</strong>${note ? `<span>${note}</span>` : ''}</dd></div>`;
+      const workCount = (row, type) => row[type] ? `<button type="button" class="pa-week-count" data-recap-action="week"
+        data-week="${row.start}" data-filter="${type}" aria-label="${T.openWork(row[type], T[type], range(row.start))}">${row[type]}</button>` : '0';
       return `<section aria-labelledby="pa-compare-title"><div class="pa-between"><h4 id="pa-compare-title">${T.compare}</h4>
         <label class="pa-select">${T.duration}<select name="compareWeeks">${[4, 8].map((n) => `<option value="${n}"${state.length === n ? ' selected' : ''}>${T.weeks(n)}</option>`).join('')}</select></label></div>
         <dl class="pa-metrics">
@@ -143,18 +173,20 @@
             <th scope="row">${range(row.start)}${row.closed ? '' : `<small>${T.ongoing}</small>`}</th>
             <td>${row.plan ? `<strong>${percent.format(row.completed / row.plan.total)}</strong>
               <small>${row.completed}/${row.plan.total} · ${T.status[row.status]}</small>` : T.noGoal}</td>
-            <td>${row.outstanding}</td><td>${row.late}</td>
+            <td>${workCount(row, 'outstanding')}</td><td>${workCount(row, 'late')}</td>
             <td data-repeat-week="${row.start}"><small>${T.loadingValue}</small></td>
             <td><button type="button" class="btn btn-outline" data-recap-action="week" data-week="${row.start}"
-              aria-label="${T.open(range(row.start))}"${row.start === state.selected ? ' aria-current="true"' : ''}>${T.view}</button></td>
+              aria-label="${T.open(range(row.start))}"${row.start === state.selected && !state.filter ? ' aria-current="true"' : ''}>${T.view}</button></td>
           </tr>`).join('')}</tbody></table>
         </div>
         <h4>${T.persistent}</h4><p class="pa-meta">${T.persistentScope}</p><div data-recap-persistent aria-live="polite"><p>${T.load}</p></div>
+        <h4 class="pa-section">${T.corrected}</h4><div data-recap-corrected aria-live="polite"><p>${T.load}</p></div>
       </section>`;
     }
 
     async function renderComparison(rows) {
       const target = host.querySelector('[data-recap-persistent]');
+      const correctedTarget = host.querySelector('[data-recap-corrected]');
       const cells = [...host.querySelectorAll('[data-repeat-week]')].reverse();
       const historyByWeek = await Promise.all(rows.map((row) => history(row.end)));
       if (!target.isConnected || !context.isCurrent()) return;
@@ -164,6 +196,7 @@
       const recent = historyByWeek.at(-1);
       if (recent.error) {
         target.innerHTML = `<p role="status">${T.error}</p>${action('retry', T.retry)}`;
+        correctedTarget.textContent = T.unavailable;
         return;
       }
       const persistent = topicTools.repeatAcrossWeeks(rows, recent.attempts, recent.topics, resolveTopic);
@@ -174,6 +207,15 @@
       target.innerHTML = persistent.length ? `<ul class="pa-work">${persistent.slice(0, 4).map(row).join('')}</ul>` +
         (persistent.length > 4 ? `<details><summary>${T.more(persistent.length - 4)}</summary><ul class="pa-work">${persistent.slice(4).map(row).join('')}</ul></details>` : '') :
         `<p>${T.noPersistent}</p>`;
+      const corrected = recent.topics.flatMap((topic) => topic.corrected
+        .filter(({ attempt }) => attempt.at >= rows[0].start).map((entry) => ({ ...entry, topic })))
+        .sort((a, b) => b.attempt.at - a.attempt.at);
+      const correctedRow = ({ topic, item, attempt, parts }) => `<li><div><strong>${esc(topic.title)}</strong><p>${esc(item.prompt)}</p>
+        <p class="pa-meta">${parts ? T.correctedParts(parts.join(', ')) + ' · ' : ''}${T.correctedIn(fmt.format(attempt.at))}</p></div>
+        <button type="button" class="btn btn-outline" data-act="paper-review" data-id="${esc(attempt.id)}">${T.source}</button></li>`;
+      correctedTarget.innerHTML = corrected.length ? `<ul class="pa-work">${corrected.slice(0, 4).map(correctedRow).join('')}</ul>` +
+        (corrected.length > 4 ? `<details><summary>${T.more(corrected.length - 4)}</summary><ul class="pa-work">${corrected.slice(4).map(correctedRow).join('')}</ul></details>` : '') :
+        `<p>${T.noCorrected}</p>`;
     }
 
     function render() {
@@ -184,6 +226,7 @@
           plans.some((plan) => plan.week_start === week.start) ||
           work.some((item) => item.due_at > week.start && item.due_at <= week.end)));
         state.selected = (now >= current.start + 5 * DAY ? current : previous || current).start;
+        state.filter = null;
       }
       const summary = topicTools.compareRecaps(weeks, work, plans, now);
       const week = weeks.find((item) => item.start === state.selected);
@@ -197,9 +240,7 @@
           `<option value="${item.start}"${item === week ? ' selected' : ''}>${range(item.start)}${item.end > now ? ' · ' + T.ongoing : ''}</option>`).join('')}</select></label></div>
         <section><h4>${T.goal}</h4>${plan ? `<p><strong>${esc(plan.goal)}</strong></p><p>${T.status[recap.status]} · ${T.done(recap.completed, plan.total)}</p>
           <p class="pa-meta">${T.expectation}</p>` : `<p>${T.noPlan}</p>`}</section>
-        <section><h4>${T.missing} (${recap.missing.length})</h4>${recap.missing.length ? `<ul class="pa-work">${recap.missing.map((item) =>
-          `<li><span>${fmt.format(item.due_at - 1)} · ${esc(item.title || lessons.get(item.lesson_id)?.title || T.unknown)}</span>
-          <span class="pa-state pa-${item.completed_at ? 'done' : 'overdue'}">${missingLabel(item, recap.closed)}</span></li>`).join('')}</ul>` : `<p>${T.clear}</p>`}</section>
+        ${detailWork(recap)}
         <section><h4>${T.errors}</h4><p class="pa-meta">${T.scope}</p><div data-recap-mistakes aria-live="polite"><p>${T.load}</p></div></section>
         ${nextExists ? `<p class="pa-meta">${T.exists(range(next))}</p>` : next >= monday && next <= monday + WEEK ? action('next', T.next(range(next))) : ''}
         <p data-recap-status class="pa-status" role="status"></p>`;
@@ -210,7 +251,7 @@
       });
       host.onchange = (event) => {
         const { name, value } = event.target;
-        if (name === 'recapWeek') state.selected = Number(value);
+        if (name === 'recapWeek') { state.selected = Number(value); state.filter = null; }
         else if (name === 'compareWeeks') state.length = Number(value);
         else return;
         render(); host.querySelector('[name="' + name + '"]').focus();
@@ -223,9 +264,10 @@
           render();
           return;
         }
-        if (control.dataset.recapAction === 'week') {
-          state.selected = Number(control.dataset.week);
-          render(); host.querySelector('#pa-recap-detail-title').focus();
+        if (['week', 'full'].includes(control.dataset.recapAction)) {
+          if (control.dataset.week) state.selected = Number(control.dataset.week);
+          state.filter = control.dataset.filter || null;
+          render(); host.querySelector(state.filter ? '#pa-recap-work-title' : '#pa-recap-detail-title').focus();
           return;
         }
         control.disabled = true;

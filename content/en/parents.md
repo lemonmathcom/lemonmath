@@ -40,6 +40,8 @@ In **End-of-week summary**, select a week for each child to compare completed wo
 
 Use **Compare across weeks** to see four or eight weeks for each child. The target rate uses closed weeks with a plan. Missing and late work is counted in the week it was due. The list of recurring mistakes shows which questions or statements your child still misses and the weeks when those misses were recorded.
 
+Select a number in **Missing** or **Submitted late** to see the individual assignments for that week. Late entries show the due date and the actual submission date. **Recurring mistakes corrected** links to the submission where your child answered a question or statement correctly after missing it at least twice in a row.
+
 If a teacher assigns work through Lemonmath, your child can open **Share class results** in My learning journey. They enter their student code or paste their personal results link, then enter their 4-digit PIN and agree to share. You can see test scores, homework completion and overdue work under **Class results**. Your child can unlink a class at any time.
 
 Detailed class answers follow the teacher’s release time and are available while the class retains the submission.

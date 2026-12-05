@@ -25,6 +25,21 @@
 .pa-week-comparison th[scope="row"] { white-space: nowrap; }
 .pa-week-comparison td strong { font-variant-numeric: tabular-nums; }
 .pa-week-comparison [aria-current="true"] { border-color: var(--link); }
+.pa-week-count {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: .2rem .45rem;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  background: var(--surface);
+  color: var(--link);
+  font: inherit;
+  font-weight: 800;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.pa-week-count:hover, .pa-week-count:focus-visible { border-color: var(--link); }
+.pa-week-recap :is(#pa-recap-detail-title, #pa-recap-work-title) { scroll-margin-top: 5rem; }
 .pa-plan + .pa-plan { margin-top: .6rem; }
 .pa-plan progress { display: block; width: min(100%, 26rem); margin: .65rem 0; accent-color: currentColor; }
 .pa-plan-steps { padding-inline-start: 1.4rem; }

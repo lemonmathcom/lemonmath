@@ -40,6 +40,8 @@ Trong **Tổng kết cuối tuần**, chọn tuần của từng con để xem s
 
 Mở **So sánh qua các tuần** để xem 4 hoặc 8 tuần của từng con. Tỉ lệ đạt mục tiêu tính trên các tuần đã kết thúc và có kế hoạch. Số bài còn thiếu và nộp muộn được tính theo tuần đến hạn. Bảng lỗi qua nhiều tuần cho biết câu hoặc ý con vẫn sai và những tuần có bài nộp ghi nhận lỗi đó.
 
+Bấm vào số ở cột **Còn thiếu** hoặc **Nộp muộn** để xem từng bài của tuần. Với bài nộp muộn, bảng hiện cả hạn nộp và ngày con nộp. Mục **Lỗi lặp lại đã sửa** dẫn tới lần con làm đúng câu hoặc ý đã sai ít nhất hai lần liên tiếp.
+
 Nếu thầy cô giao bài qua Lemonmath, con có thể mở **Chia sẻ kết quả lớp học** trong Hành trình học. Con nhập mã học sinh hoặc dán đường dẫn kết quả cá nhân, rồi dùng PIN 4 số và xác nhận đồng ý chia sẻ. Bố mẹ xem điểm kiểm tra, tỉ lệ nộp bài và bài quá hạn ở mục **Kết quả từ lớp học**. Con có thể gỡ liên kết bất cứ lúc nào.
 
 Chi tiết bài của lớp hiện theo lịch mở đáp án của thầy cô và trong thời gian lớp còn lưu bài làm.

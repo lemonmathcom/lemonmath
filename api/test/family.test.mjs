@@ -336,6 +336,8 @@ test('the weekly comparison counts closed plan goals and attributes late work to
   assert.deepEqual([result.met, result.planned, result.outstanding, result.late], [1, 2, 1, 1]);
   assert.deepEqual(result.rows.map((row) => [row.status, row.outstanding, row.late]),
     [['none', 0, 0], ['met', 0, 0], ['missed', 1, 1], ['active', 0, 0]]);
+  assert.deepEqual(result.rows[2].outstandingWork, [work[2]]);
+  assert.deepEqual(result.rows[2].lateWork, [work[1]]);
 });
 
 test('cross-week errors require new misses and identify only statements still missed across weeks', () => {
@@ -353,6 +355,25 @@ test('cross-week errors require new misses and identify only statements still mi
   const result = topics.repeatAcrossWeeks(weeks, attempts, topics.summarize(attempts, resolve), resolve);
   assert.deepEqual(result.map((row) => [row.item.key, row.periods, row.parts]), [['persists', [0, 10, 20], ['a']]]);
   assert.deepEqual(topics.repeatAcrossWeeks(weeks.slice(-1), attempts, topics.summarize(attempts, resolve), resolve), []);
+});
+
+test('corrections link to the actual submission and distinguish fixed true/false statements', () => {
+  const resolve = () => ({ key: 'geometry', title: 'Geometry' });
+  const tf = (parts) => ({ key: 'tf', parts, earned: parts.every(Boolean) ? 1 : 0, max: 1, index: 0 });
+  const short = (earned) => ({ key: 'short', earned, max: 1, index: 1 });
+  const attempt = (id, at, items) => ({ id, at, items });
+  const history = [
+    attempt('later-correct', 35, [short(1)]),
+    attempt('correction', 28, [tf([1, 0, 1, 1]), short(1)]),
+    attempt('missed-again', 15, [tf([0, 0, 1, 1]), short(0)]),
+    attempt('first-miss', 3, [tf([0, 0, 1, 1]), short(0)])
+  ];
+  const [topic] = topics.summarize(history, resolve);
+  assert.deepEqual(topic.corrected.map(({ item, attempt, parts }) => [item.key, attempt.id, parts]),
+    [['tf', 'correction', ['a']], ['short', 'correction', undefined]]);
+  assert.deepEqual(topic.repeat.map((row) => [row.item.key, row.partStreaks]), [['tf', [0, 3, 0, 0]]]);
+  const [relapsed] = topics.summarize([attempt('new-misses', 42, [tf([0, 0, 1, 1]), short(0)]), ...history], resolve);
+  assert.deepEqual(relapsed.corrected, []);
 });
 
 test('topic progress uses each topic’s own marks, resolves fixed questions and targets continuing mistakes', () => {
