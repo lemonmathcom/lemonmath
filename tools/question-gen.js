@@ -663,6 +663,7 @@ const primaryLessons = {
   'g5/g5-review-motion-word-problems': [['speed', {}], ['meet', {}], ['sumRatio', {}], ['sumDiff', {}]]
 };
 const LESSONS = { ...primaryLessons, ...secondaryLessons };
+const primaryCoverage = require('./question-gen-primary-coverage.js')({ G, ri, pick, N, fr, round });
 
 // ---------------------------------------------------------------- tạo câu
 const LETTERS = 'ABCD';
@@ -690,7 +691,9 @@ function finish(raw, r, wantSa) {
   return { type: 'mc', key: LETTERS[at], opts: list.map(fmt) };
 }
 
-function generateLesson(rel, count) {
+function generateLesson(rel, count, seen) {
+  const coverage = primaryCoverage[rel];
+  if (coverage) return generateQuestions(rel, count, coverage, (make, r) => ({ raw: make(r) }), seen);
   const specs = LESSONS[rel];
   if (!specs) return [];
   const secondary = Object.hasOwn(secondaryLessons, rel);
@@ -708,8 +711,8 @@ function generateAdvancedLesson(rel, level, count, { supplemental = false, batch
   return generateQuestions(seed, count, [make], (spec, r) => ({ raw: spec(r), level }));
 }
 
-function generateQuestions(seed, count, specs, create) {
-  const out = [], seen = new Set();
+function generateQuestions(seed, count, specs, create, seen = new Set()) {
+  const out = [];
   for (let i = 0, tries = 0; out.length < count && tries < count * 20; tries++) {
     const r = rng(hash(`${GEN_VERSION}|${seed}|${tries}`));
     const { raw, level } = create(specs[tries % specs.length], r);
@@ -726,4 +729,23 @@ function generateQuestions(seed, count, specs, create) {
   return out;
 }
 
-module.exports = { generateLesson, generateAdvancedLesson, LESSONS, G, GEN_VERSION, N, plain, rng, hash };
+function generateLessonExpansion(rel, count, seen) {
+  const specs = [];
+  if (Object.hasOwn(secondaryLessons, rel)) {
+    for (const [level, make] of secondaryLessons[rel]) specs.push({ make, level });
+  } else {
+    for (const [name, options, level] of primaryLessons[rel] || []) {
+      specs.push({ make: (r) => G[name](r, options || {}), level });
+    }
+  }
+  const advanced = advancedLessons[rel];
+  for (const batch of [advanced, advanced?.supplemental, advanced?.additional]) {
+    for (const level of ['VD', 'VDC']) {
+      if (batch?.[level]) specs.push({ make: batch[level], level });
+    }
+  }
+  if (!specs.length) return [];
+  return generateQuestions(rel + '|tang-cuong', count, specs, ({ make, level }, r) => ({ raw: make(r), level }), seen);
+}
+
+module.exports = { generateLesson, generateAdvancedLesson, generateLessonExpansion, primaryCoverage, LESSONS, G, GEN_VERSION, N, plain, rng, hash };

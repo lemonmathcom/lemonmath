@@ -689,9 +689,9 @@ function lemonmathQuestions(grades) {
 }
 
 // Mỗi nhóm có tiền tố riêng để liên kết đến những câu đã xuất bản luôn giữ nguyên.
-const GENERATED_PER = 24, ADVANCED_PER_LEVEL = 12;
 function generatedQuestions(grades) {
-  const { generateLesson, generateAdvancedLesson } = require('./question-gen.js');
+  const { publicationBatches } = require('./question-gen-publication.js');
+  const byLesson = publicationBatches(grades);
   const questions = [];
   const titles = {};
   for (const grade of grades) {
@@ -700,17 +700,7 @@ function generatedQuestions(grades) {
         const rel = `g${grade.n}/${lesson.id}`;
         const code = `bai-${grade.n}-${lesson.id}`;
         const href = `/vi/lop-${grade.n}/${chapter.id}/${lesson.id}/`;
-        const batches = [
-          ['tu-sinh', generateLesson(rel, GENERATED_PER)],
-          ['tu-sinh-vd', generateAdvancedLesson(rel, 'VD', ADVANCED_PER_LEVEL)],
-          ['tu-sinh-vdc', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL)],
-          // A separate anchor prefix preserves links to the first set of variants.
-          ['tu-sinh-bo-sung-vd', generateAdvancedLesson(rel, 'VD', ADVANCED_PER_LEVEL, { supplemental: true })],
-          ['tu-sinh-bo-sung-vdc', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL, { supplemental: true })],
-          ['tu-sinh-mo-rong-vd', generateAdvancedLesson(rel, 'VD', ADVANCED_PER_LEVEL, { batch: 'additional' })],
-          ['tu-sinh-mo-rong-vdc', generateAdvancedLesson(rel, 'VDC', ADVANCED_PER_LEVEL, { batch: 'additional' })]
-        ];
-        for (const [prefix, items] of batches) {
+        for (const [prefix, , items] of byLesson.get(rel)) {
           items.forEach((item, i) => {
             const n = String(i + 1).padStart(2, '0');
             questions.push({
@@ -1053,7 +1043,11 @@ function teacherBankItems(bank, fixed) {
     // the questions Lemonmath writes for the bank (lemonmathQuestions, anchor nh-…) are not in the lessons, so they stay
     if (q.sourceKind === 'lesson' && /^cau-\d+$/.test(q.anchor)) continue;
     const opts = q.options.map((o) => plain(o));
-    const twin = [q.grade, q.type, plain(q.prompt).toLowerCase().replace(/\s+/g, ''), ...opts.map((o) => o.toLowerCase().replace(/\s+/g, ''))].join('|');
+    // Generated questions may differ by their diagram and be used in more than
+    // one lesson. A question in one lesson must not hide it from another.
+    const twin = q.sourceKind === 'generated'
+      ? JSON.stringify([q.tags[0].lesson, q.type, q.prompt, ...q.options])
+      : [q.grade, q.type, plain(q.prompt).toLowerCase().replace(/\s+/g, ''), ...opts.map((o) => o.toLowerCase().replace(/\s+/g, ''))].join('|');
     if (seen.has(twin)) continue;
     const row = { y: q.type, q: q.prompt.trim(), e: (q.explanation || '').trim() };
     const levels = q.tags.flatMap((tag) => tag.levels);

@@ -1,0 +1,65 @@
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { grades } = require('../../data/curriculum.json');
+const { generateLesson, generateAdvancedLesson, primaryCoverage } = require('../question-gen.js');
+const { publicationBatches } = require('../question-gen-publication.js');
+
+test('ngân hàng có đúng 100 câu ở mỗi bài mới và 27.936 câu ở 328 bài đã có', () => {
+  const bank = publicationBatches(grades);
+  const totals = { covered: 0, existing: 0 };
+  const previousPrompts = new Set();
+  const addedPrompts = [];
+  let coveredLessons = 0;
+  assert.equal(bank.size, 387);
+  function previousQuestions(id) {
+    const advanced = [
+      [undefined, ''],
+      [{ supplemental: true }, '-bo-sung'],
+      [{ batch: 'additional' }, '-mo-rong']
+    ];
+    return [
+      ['tu-sinh', generateLesson(id, 24)],
+      ...advanced.flatMap(([config, suffix]) => ['VD', 'VDC'].map((level) =>
+        ['tu-sinh'+suffix+'-'+level.toLowerCase(), generateAdvancedLesson(id, level, 12, config)]))
+    ];
+  }
+  for (const [id, batches] of bank) {
+    const questions = batches.flatMap(([, , items]) => items);
+    assert.ok(questions.length, id);
+    assert.equal(new Set(questions.map((item) => item.q)).size, questions.length, id);
+    if (Object.hasOwn(primaryCoverage, id)) {
+      assert.equal(questions.length, 100, id);
+      assert.ok(questions.every((item) => item.expl && item.dang), id);
+      addedPrompts.push(...questions.map((item) => item.q));
+      totals.covered += questions.length;
+      coveredLessons++;
+    } else {
+      const original = previousQuestions(id);
+      assert.deepEqual(batches.slice(0, original.length).map(([prefix, , items]) => [prefix, items]), original, id);
+      for (const [, items] of original) {
+        for (const item of items) previousPrompts.add(item.q);
+      }
+      addedPrompts.push(...batches.slice(original.length).flatMap(([, , items]) => items.map((item) => item.q)));
+      totals.existing += questions.length;
+    }
+  }
+  assert.equal(coveredLessons, 59);
+  assert.deepEqual(totals, { covered: 5900, existing: 27936 });
+  assert.equal(new Set(addedPrompts).size, addedPrompts.length);
+  assert.ok(addedPrompts.every((prompt) => !previousPrompts.has(prompt)));
+});
+
+test('hình đếm lớp 1 và lời giải có cùng số lượng', () => {
+  for (const [id, min, max] of [['g1/numbers-0-to-5', 0, 5], ['g1/numbers-6-to-10', 6, 10]]) {
+    for (const item of generateLesson(id, 100)) {
+      assert.equal(item.type, 'mc');
+      const answer = Number(item.opts['ABCD'.indexOf(item.key)].replace(/\$/g, ''));
+      assert.ok(answer >= min && answer <= max, id);
+      const inAnswerGroup = [...item.q.matchAll(/<circle cx="([0-9]+)"/g)]
+        .filter((match) => Number(match[1]) < 100).length;
+      assert.equal(inAnswerGroup, answer, item.q);
+    }
+  }
+});
