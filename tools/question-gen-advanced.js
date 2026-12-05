@@ -457,4 +457,13 @@ for (const [lesson, targetedFollowup] of Object.entries(followupPracticeByLesson
   advanced[lesson] = { ...advanced[lesson], targetedFollowup };
 }
 
+const appliedReview = {
+  ...require('./question-gen-advanced-enrichment-deepen-6-8.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-deepen-9-10.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-deepen-11-12.js')({ int, pick, f, numeric }),
+};
+for (const [lesson, review] of Object.entries(appliedReview)) {
+  advanced[lesson] = { ...advanced[lesson], targetedReview: review };
+}
+
 module.exports = advanced;
