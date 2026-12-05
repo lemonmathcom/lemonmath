@@ -154,6 +154,14 @@
       timer = setInterval(tick, 1000); tick();
     }
   }
+  function updateWork(work) {
+    result.work = result.work.map(function (item) { return item.id === work.id ? work : item; });
+    var plan = (result.plans || []).find(function (item) { return item.id === work.plan_id; });
+    if (plan) {
+      plan.steps = plan.steps.map(function (item) { return item.id === work.id ? work : item; });
+      plan.completed = plan.steps.filter(function (item) { return item.completed_at; }).length;
+    }
+  }
   async function openPaper(id) {
     var request = ++paperRevision;
     var r = await post('/v1/family/paper-open', { code: code, id: id });
@@ -162,7 +170,7 @@
     renderPaper(r);
     paperPane.querySelector('h3').focus();
     if (r.work.completed_at) {
-      result.work = result.work.map(function (item) { return item.id === id ? r.work : item; });
+      updateWork(r.work);
       render();
     }
   }
@@ -180,7 +188,7 @@
       var r = await post('/v1/family/paper-' + (submit ? 'submit' : 'save'), body);
       if (revision !== paperRevision) return;
       if (r.work?.completed_at) {
-        result.work = result.work.map(function (item) { return item.id === r.work.id ? r.work : item; });
+        updateWork(r.work);
         render(); renderPaper(r);
       } else if (r.error === 'paper_closed') await openPaper(attempt.work.id);
       else {
