@@ -448,4 +448,13 @@ for (const [lesson, targeted] of Object.entries(targetedPractice)) {
   advanced[lesson] = { ...advanced[lesson], targeted };
 }
 
+const followupPracticeByLesson = {
+  ...require('./question-gen-advanced-enrichment-practice-6-8.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-practice-9-10.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-practice-11-12.js')({ int, pick, f, numeric }),
+};
+for (const [lesson, targetedFollowup] of Object.entries(followupPracticeByLesson)) {
+  advanced[lesson] = { ...advanced[lesson], targetedFollowup };
+}
+
 module.exports = advanced;

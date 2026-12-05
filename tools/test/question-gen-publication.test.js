@@ -53,8 +53,12 @@ test('ngân hàng có đúng 100 câu ở mỗi bài mới và 27.936 câu ở 3
       }
     }
   }
+  const combinatorics = bank.get('g10/permutations-combinations');
+  for (const prefix of ['tu-sinh-luyen-tap-vdc', 'tu-sinh-luyen-tap-2-vd', 'tu-sinh-luyen-tap-2-vdc']) {
+    assert.equal(combinatorics.find(([name]) => name === prefix)?.[2].length, 12, prefix);
+  }
   assert.equal(coveredLessons, 59);
-  assert.deepEqual(totals, { covered: 5900, existing: 27936, targeted: 444 });
+  assert.deepEqual(totals, { covered: 5900, existing: 27936, targeted: 828 });
   assert.equal(new Set(addedPrompts).size, addedPrompts.length);
   assert.ok(addedPrompts.every((prompt) => !previousPrompts.has(prompt)));
 });
