@@ -242,7 +242,12 @@ function documentBody(sections, images, optionColumns, tableWidths) {
     }
     return result + (line ? paragraph(line, { center }) : '');
   }
-  function table(rows, center = false, bordered = false, proportions, measuredWidths) {
+  function keepWithNext(content) {
+    return content.replace(/<w:p>(?:<w:pPr>(<w:pStyle[^>]+\/>)?(.*?)<\/w:pPr>)?/g,
+      (start, style = '', properties = '') => properties.includes('<w:keepNext/>') ? start :
+        `<w:p><w:pPr>${style}<w:keepNext/>${properties}</w:pPr>`);
+  }
+  function table(rows, center = false, bordered = false, proportions, measuredWidths, keepRows = false) {
     if (!rows.length) return '';
     const columns = Math.max(...rows.map((row) => row.reduce((count, cell) => count + cell.span, 0)));
     if (!columns) return '';
@@ -251,7 +256,7 @@ function documentBody(sections, images, optionColumns, tableWidths) {
     const borders = bordered ? '<w:tblBorders>' + ['top', 'left', 'bottom', 'right', 'insideH', 'insideV']
       .map((edge) => `<w:${edge} w:val="single" w:sz="4" w:color="B0B0B0"/>`).join('') + '</w:tblBorders>' : '';
     const grid = `<w:tblGrid>${widths.map((width) => `<w:gridCol w:w="${width}"/>`).join('')}</w:tblGrid>`;
-    const cells = (row) => {
+    const cells = (row, keep) => {
       let column = 0;
       return row.map(({ node, span, merge }) => {
         const width = widths.slice(column, column + span).reduce((sum, size) => sum + size, 0);
@@ -262,11 +267,12 @@ function documentBody(sections, images, optionColumns, tableWidths) {
         const gridSpan = span > 1 ? `<w:gridSpan w:val="${span}"/>` : '';
         const vertical = merge ? `<w:vMerge w:val="${merge}"/>` : '';
         const border = code ? '<w:tcBorders><w:top w:val="single" w:sz="6"/><w:left w:val="single" w:sz="6"/><w:bottom w:val="single" w:sz="6"/><w:right w:val="single" w:sz="6"/></w:tcBorders><w:vAlign w:val="bottom"/>' : '';
-        return `<w:tc><w:tcPr><w:tcW w:w="${width}" w:type="dxa"/>${gridSpan}${vertical}${border}</w:tcPr>${content}${content.endsWith('</w:tbl>') ? '<w:p/>' : ''}</w:tc>`;
+        const body = content.endsWith('</w:tbl>') ? content + '<w:p></w:p>' : content;
+        return `<w:tc><w:tcPr><w:tcW w:w="${width}" w:type="dxa"/>${gridSpan}${vertical}${border}</w:tcPr>${keep ? keepWithNext(body) : body}</w:tc>`;
       }).join('');
     };
-    return `<w:tbl><w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/>${borders}<w:tblLayout w:type="fixed"/>${margins}</w:tblPr>${grid}${rows.map((row) =>
-      `<w:tr><w:trPr><w:cantSplit/></w:trPr>${cells(row)}</w:tr>`).join('')}</w:tbl>`;
+    return `<w:tbl><w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/>${borders}<w:tblLayout w:type="fixed"/>${margins}</w:tblPr>${grid}${rows.map((row, index) =>
+      `<w:tr><w:trPr><w:cantSplit/></w:trPr>${cells(row, keepRows && index < rows.length - 1)}</w:tr>`).join('')}</w:tbl>`;
   }
   function tableRows(node) {
     const active = new Map();
@@ -315,9 +321,7 @@ function documentBody(sections, images, optionColumns, tableWidths) {
       // Large keep-with-next chains can strand the worksheet header on a page by itself.
       if (paragraphs.length > 24) return content;
       const last = paragraphs.at(-1)?.index ?? 0;
-      return content.slice(0, last).replace(/<w:p>(?:<w:pPr>(<w:pStyle[^>]+\/>)?(.*?)<\/w:pPr>)?/g,
-        (start, style = '', properties = '') => properties.includes('<w:keepNext/>') ? start :
-          `<w:p><w:pPr>${style}<w:keepNext/>${properties}</w:pPr>`) + content.slice(last);
+      return keepWithNext(content.slice(0, last)) + content.slice(last);
     }
     if (node.matches('.tq-part')) return paragraph(inlineContent(node, { bold: true }), { keep: true });
     if (node.matches('.tq-fields')) {
@@ -356,7 +360,9 @@ function documentBody(sections, images, optionColumns, tableWidths) {
         (node.matches('.c4,.cols-4,[data-columns="4"]') ? 4 : singleColumn ? 1 : 2));
       const rows = [];
       for (let i = 0; i < cells.length; i += columns) rows.push(cells.slice(i, i + columns));
-      return table(rows);
+      const keepRows = node.matches('.qb-sheet-content > .qb-options') &&
+        cells.length === 4 && cells[0].node.firstElementChild?.textContent === 'A.';
+      return table(rows, false, false, undefined, undefined, keepRows);
     }
     if (node.matches('.ws-space,.qb-sheet-writing-lines,.qb-sheet-short-line')) {
       const lines = node.matches('.ws-space') ? Math.max(2, Math.round((parseFloat(node.style.height) || 25) / 7.8)) : node.matches('.qb-sheet-short-line') ? 1 : 2;
