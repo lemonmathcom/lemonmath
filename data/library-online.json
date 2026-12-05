@@ -194,7 +194,7 @@
           "Toạ độ điểm $ F(0;c) $ thuộc trục tung để vector $ \\overset\\rightarrow { FA }+\\overset\\rightarrow { FB } $ có độ dài ngắn nhất, khi đó $ c=4 $"
         ],
         "answer": "TTFT",
-        "solution": "Chọn (a) Đúng; (b) Đúng; (c) Sai; (d) Đúng.\n(a) Ta có $ AB=|\\overset\\rightarrow { AB }|=\\sqrt[] { 10 ^ { 2 } +(-4) ^ { 2 }  }=2\\sqrt[] { 29 } $. Mệnh đề đúng.\n(b) Ta có $ I(\\frac { 1+11 } { 2 },\\frac { 6+2 } { 2 })\\Rightarrow I(6;4) $. Mệnh đề đúng.\n(c) Ta có tọa độ trọng tâm $ G(\\frac { 1+11+0 } { 3 },\\frac { 6+2+0 } { 3 })\\Rightarrow G(4;\\frac { 8 } { 3 }) $. Suy ra mệnh đề sai.\n(d) Ta có tọa độ trung điểm đoàn thẳng AB là $ I(6;4) $.\nTheo quy tắc trung điểm $ \\overset\\rightarrow { FA }+\\overset\\rightarrow { FB }=2\\overset\\rightarrow { FI } $.\nDo đó $ |\\overset\\rightarrow { FA }+\\overset\\rightarrow { FB }|=2|\\overset\\rightarrow { FI }|=2\\sqrt[] { (6-c) ^ { 2 } +(4-c) ^ { 2 }  }\\ge 2\\sqrt[] { 2 }=12 $.\nVecto $ \\overset\\rightarrow { FA }+\\overset\\rightarrow { FB } $ có độ dài ngắn nhất khi $ 4-c=0\\Leftrightarrow c=4 $. Suy ra mệnh đề đúng."
+        "solution": "Chọn (a) Đúng; (b) Đúng; (c) Sai; (d) Đúng.\n(a) Ta có $ AB=|\\overset\\rightarrow { AB }|=\\sqrt[] { 10 ^ { 2 } +(-4) ^ { 2 }  }=2\\sqrt[] { 29 } $. Mệnh đề đúng.\n(b) Ta có $ I(\\frac { 1+11 } { 2 },\\frac { 6+2 } { 2 })\\Rightarrow I(6;4) $. Mệnh đề đúng.\n(c) Ta có tọa độ trọng tâm $ G(\\frac { 1+11+0 } { 3 },\\frac { 6+2+0 } { 3 })\\Rightarrow G(4;\\frac { 8 } { 3 }) $. Suy ra mệnh đề sai.\n(d) Vì $I(6;4)$ là trung điểm của $AB$, ta có $\\overrightarrow{FA}+\\overrightarrow{FB}=2\\overrightarrow{FI}$. Do đó độ dài của tổng hai vectơ bằng $2\\sqrt{6^2+(4-c)^2}$, nhỏ nhất bằng $12$ khi $c=4$. Mệnh đề đúng."
       }
     ]
   },
@@ -27276,6 +27276,404 @@
         "answer": "4",
         "solution": "Ngân sách còn $190\\,000-70\\,000=120\\,000$ đồng. Chia cho giá mỗi kilôgam gạo lứt được $4$ kg.",
         "options": []
+      }
+    ]
+  },
+  {
+    "ma": "apqf3d",
+    "lop": 3,
+    "loai": "phieu-on-tap",
+    "slug": "de-kiem-tra-toan-lop-3-so-hoc-hinh-hoc",
+    "tieu_de": "Đề kiểm tra Toán 3 · Tính toán và hình học",
+    "nguon": "",
+    "tep_word": "apqf3d/de-kiem-tra-toan-lop-3-lemonmath.docx",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g3/missing-numbers-add-subtract",
+        "skill": "Tìm số bị trừ",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm số thích hợp điền vào ô trống: $\\square-14=25$.",
+        "options": [
+          "11",
+          "40",
+          "29",
+          "39"
+        ],
+        "answer": "D",
+        "solution": "Số bị trừ bằng hiệu cộng với số trừ. Ta có $25+14=39$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/unit-fractions",
+        "skill": "Tìm một phần tư của một số",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Có 32 cái kẹo. Dũng lấy $\\frac14$ số kẹo đó. Hỏi Dũng lấy bao nhiêu cái kẹo?",
+        "options": [
+          "9",
+          "24",
+          "128",
+          "8"
+        ],
+        "answer": "D",
+        "solution": "Chia 32 cái kẹo thành 4 phần bằng nhau. Một phần có $32:4=8$ cái kẹo."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/g3-midpoints",
+        "skill": "Độ dài đoạn thẳng từ trung điểm",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "$M$ là trung điểm của đoạn thẳng $AB$ dài 14 cm. Đoạn thẳng $AM$ dài bao nhiêu?",
+        "options": [
+          "14 cm",
+          "7 cm",
+          "12 cm",
+          "28 cm"
+        ],
+        "answer": "B",
+        "solution": "Vì $M$ là trung điểm của $AB$ nên $AM=MB$. Do đó $AM=14:2=7$ cm."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/circle-centre-radius-diameter",
+        "skill": "Tính đường kính từ bán kính",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Hình tròn có bán kính 7 cm. Đường kính dài bao nhiêu?",
+        "options": [
+          "49 cm",
+          "7 cm",
+          "14 cm",
+          "3 cm"
+        ],
+        "answer": "C",
+        "solution": "Đường kính gấp hai lần bán kính, nên dài $7\\times2=14$ cm."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/g3-cubes-and-cuboids",
+        "skill": "Đếm số khối theo từng lớp",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Xếp các khối nhỏ thành 3 lớp, mỗi lớp 5 khối. Có tất cả bao nhiêu khối?",
+        "options": [
+          "10",
+          "8",
+          "53",
+          "15"
+        ],
+        "answer": "D",
+        "solution": "Ba lớp có số khối bằng nhau, nên có $3\\times5=15$ khối."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/division-with-remainders",
+        "skill": "Chia số có ba chữ số cho số có một chữ số",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $117:9$.",
+        "options": [
+          "23",
+          "14",
+          "3",
+          "13"
+        ],
+        "answer": "D",
+        "solution": "Tách $117=90+27$. Chia từng phần cho 9 rồi cộng: $90:9+27:9=10+3=13$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/two-step-problems",
+        "skill": "Bài toán nhân rồi chia đều",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Mỗi hộp có 8 cây bút chì. Cô giáo mua 25 hộp rồi chia đều cho 5 tổ. Hỏi mỗi tổ được bao nhiêu cây bút chì?",
+        "options": [
+          "200",
+          "8",
+          "48",
+          "40"
+        ],
+        "answer": "D",
+        "solution": "25 hộp có $25\\times8=200$ cây bút chì. Chia đều cho 5 tổ thì mỗi tổ được $200:5=40$ cây."
+      },
+      {
+        "type": "mc",
+        "lesson": "g3/multiply-5-digit-by-1-digit",
+        "skill": "Chia số có năm chữ số cho số có một chữ số",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $17\\,157:7$.",
+        "options": [
+          "$245$",
+          "$2\\,451$",
+          "$2\\,452$",
+          "$2\\,461$"
+        ],
+        "answer": "B",
+        "solution": "Ta có $17\\,157=14\\,000+3\\,150+7$. Chia từng phần cho 7 được $2\\,000+450+1=2\\,451$."
+      }
+    ]
+  },
+  {
+    "ma": "pnfx6k",
+    "lop": 6,
+    "loai": "phieu-on-tap",
+    "slug": "phieu-toan-6-bon-phep-tinh-phan-so",
+    "tieu_de": "Phiếu Toán 6 · Bốn phép tính với phân số",
+    "nguon": "",
+    "tep_word": "pnfx6k/phieu-bai-tap-phan-so-lop-6-lemonmath.docx",
+    "questions": [
+      {
+        "type": "tl",
+        "lesson": "g6/g6-add-subtract-fractions",
+        "skill": "Cộng, trừ hai phân số cùng mẫu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{2}{3} + \\frac{1}{3}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$1$",
+        "solution": "Giữ nguyên mẫu số rồi tính ở tử số. Ta có $\\frac{2}{3} + \\frac{1}{3}=\\frac{2+1}{3}=1$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-multiply-divide-fractions",
+        "skill": "Nhân hai phân số",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{1}{3} \\times \\frac{1}{2}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{1}{6}$",
+        "solution": "Nhân tử với tử và mẫu với mẫu. Ta có $\\frac{1}{3} \\times \\frac{1}{2}=\\frac{1\\times 1}{3\\times 2}=\\frac{1}{6}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-multiply-divide-fractions",
+        "skill": "Nhân hai phân số",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{1}{3} \\times \\frac{5}{6}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{5}{18}$",
+        "solution": "Nhân tử với tử và mẫu với mẫu. Ta có $\\frac{1}{3} \\times \\frac{5}{6}=\\frac{1\\times 5}{3\\times 6}=\\frac{5}{18}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-add-subtract-fractions",
+        "skill": "Cộng, trừ hai phân số cùng mẫu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{1}{5} + \\frac{3}{5}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{4}{5}$",
+        "solution": "Giữ nguyên mẫu số rồi tính ở tử số. Ta có $\\frac{1}{5} + \\frac{3}{5}=\\frac{1+3}{5}=\\frac{4}{5}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-add-subtract-fractions",
+        "skill": "Cộng, trừ hai phân số cùng mẫu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{1}{5} + \\frac{2}{5}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{3}{5}$",
+        "solution": "Giữ nguyên mẫu số rồi tính ở tử số. Ta có $\\frac{1}{5} + \\frac{2}{5}=\\frac{1+2}{5}=\\frac{3}{5}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-add-subtract-fractions",
+        "skill": "Cộng, trừ hai phân số cùng mẫu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{2}{3} + \\frac{2}{3}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{4}{3}$",
+        "solution": "Giữ nguyên mẫu số rồi tính ở tử số. Ta có $\\frac{2}{3} + \\frac{2}{3}=\\frac{2+2}{3}=\\frac{4}{3}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-add-subtract-fractions",
+        "skill": "Cộng, trừ hai phân số cùng mẫu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{4}{5} - \\frac{2}{5}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{2}{5}$",
+        "solution": "Giữ nguyên mẫu số rồi tính ở tử số. Ta có $\\frac{4}{5} - \\frac{2}{5}=\\frac{4-2}{5}=\\frac{2}{5}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-add-subtract-fractions",
+        "skill": "Cộng, trừ hai phân số cùng mẫu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{5}{6} + \\frac{5}{6}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{5}{3}$",
+        "solution": "Giữ nguyên mẫu số rồi tính ở tử số. Ta có $\\frac{5}{6} + \\frac{5}{6}=\\frac{5+5}{6}=\\frac{5}{3}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-add-subtract-fractions",
+        "skill": "Cộng, trừ hai phân số cùng mẫu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{2}{3} - \\frac{1}{3}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{1}{3}$",
+        "solution": "Giữ nguyên mẫu số rồi tính ở tử số. Ta có $\\frac{2}{3} - \\frac{1}{3}=\\frac{2-1}{3}=\\frac{1}{3}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-add-subtract-fractions",
+        "skill": "Cộng, trừ hai phân số cùng mẫu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{1}{2} + \\frac{1}{2}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$1$",
+        "solution": "Giữ nguyên mẫu số rồi tính ở tử số. Ta có $\\frac{1}{2} + \\frac{1}{2}=\\frac{1+1}{2}=1$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-multiply-divide-fractions",
+        "skill": "Chia hai phân số",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{2}{3} : \\frac{5}{6}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{4}{5}$",
+        "solution": "Nhân phân số thứ nhất với phân số nghịch đảo của phân số thứ hai. Ta có $\\frac{2}{3} : \\frac{5}{6}=\\frac{2}{3}\\times \\frac{6}{5}=\\frac{4}{5}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-multiply-divide-fractions",
+        "skill": "Chia hai phân số",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{2}{3} : \\frac{1}{2}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{4}{3}$",
+        "solution": "Nhân phân số thứ nhất với phân số nghịch đảo của phân số thứ hai. Ta có $\\frac{2}{3} : \\frac{1}{2}=\\frac{2}{3}\\times 2=\\frac{4}{3}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-add-subtract-fractions",
+        "skill": "Cộng, trừ hai phân số cùng mẫu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{1}{4} + \\frac{1}{4}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{1}{2}$",
+        "solution": "Giữ nguyên mẫu số rồi tính ở tử số. Ta có $\\frac{1}{4} + \\frac{1}{4}=\\frac{1+1}{4}=\\frac{1}{2}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-add-subtract-fractions",
+        "skill": "Cộng, trừ hai phân số cùng mẫu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{3}{5} - \\frac{1}{5}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{2}{5}$",
+        "solution": "Giữ nguyên mẫu số rồi tính ở tử số. Ta có $\\frac{3}{5} - \\frac{1}{5}=\\frac{3-1}{5}=\\frac{2}{5}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-multiply-divide-fractions",
+        "skill": "Chia hai phân số",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{2}{3} : \\frac{1}{6}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$4$",
+        "solution": "Nhân phân số thứ nhất với phân số nghịch đảo của phân số thứ hai. Ta có $\\frac{2}{3} : \\frac{1}{6}=\\frac{2}{3}\\times 6=4$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-add-subtract-fractions",
+        "skill": "Cộng, trừ hai phân số cùng mẫu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{3}{5} - \\frac{2}{5}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{1}{5}$",
+        "solution": "Giữ nguyên mẫu số rồi tính ở tử số. Ta có $\\frac{3}{5} - \\frac{2}{5}=\\frac{3-2}{5}=\\frac{1}{5}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-multiply-divide-fractions",
+        "skill": "Nhân hai phân số",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{1}{2} \\times \\frac{3}{5}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{3}{10}$",
+        "solution": "Nhân tử với tử và mẫu với mẫu. Ta có $\\frac{1}{2} \\times \\frac{3}{5}=\\frac{1\\times 3}{2\\times 5}=\\frac{3}{10}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-multiply-divide-fractions",
+        "skill": "Nhân hai phân số",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{3}{4} \\times \\frac{4}{5}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{3}{5}$",
+        "solution": "Nhân tử với tử và mẫu với mẫu. Ta có $\\frac{3}{4} \\times \\frac{4}{5}=\\frac{3\\times 4}{4\\times 5}=\\frac{3}{5}$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-multiply-divide-fractions",
+        "skill": "Chia hai phân số",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{1}{3} : \\frac{1}{6}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$2$",
+        "solution": "Nhân phân số thứ nhất với phân số nghịch đảo của phân số thứ hai. Ta có $\\frac{1}{3} : \\frac{1}{6}=\\frac{1}{3}\\times 6=2$."
+      },
+      {
+        "type": "tl",
+        "lesson": "g6/g6-multiply-divide-fractions",
+        "skill": "Chia hai phân số",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tính $\\frac{1}{2} : \\frac{2}{5}$ và viết kết quả dưới dạng tối giản.",
+        "options": [],
+        "answer": "$\\frac{5}{4}$",
+        "solution": "Nhân phân số thứ nhất với phân số nghịch đảo của phân số thứ hai. Ta có $\\frac{1}{2} : \\frac{2}{5}=\\frac{1}{2}\\times \\frac{5}{2}=\\frac{5}{4}$."
       }
     ]
   }

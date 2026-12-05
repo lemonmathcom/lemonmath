@@ -654,9 +654,12 @@ function onlineWorksheetPage(lang, sheet) {
   const title = sheet.tieu_de;
   const description = lang === 'vi' ? `Phiếu luyện Toán lớp ${sheet.lop} có đáp án và lời giải.`
     : `Vietnamese grade ${sheet.lop} maths worksheet with answers and solutions.`;
+  const wordDownload = sheet.tep_word
+    ? `<p class="library-actions"><a class="btn btn-ghost" href="/assets/worksheets/${esc(sheet.tep_word)}" download>${lang === 'vi' ? 'Tải bản Word' : 'Download Word file'}</a></p>`
+    : '';
   const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${library}">${esc(libraryText[lang].nav)}</a></nav>
     <header class="gradehead"><div><h1 class="paper-title" lang="vi">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
-    ${pageActions(lang, d)}${renderOnlineWorksheet(sheet)}`;
+    ${pageActions(lang, d)}${wordDownload}${renderOnlineWorksheet(sheet)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high',
     documentCredit: onlineWorksheetCredit(sheet), documentSlug: sheet.duong_dan_ngan }),
     isoDay(gitDate('data/library-online.json')));

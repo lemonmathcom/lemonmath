@@ -27,6 +27,7 @@ const pastPapersText = {
 
 const PDF_ORIGIN = 'https://tai-lieu.lemonmath.com';
 const validPdf = /^(kho-de-thi|tai-lieu)\/[A-Za-z0-9_/-]+\.pdf$/;
+const validWorksheetWord = /^[a-z2-7]{6}\/[a-z0-9-]+\.docx$/;
 const libraryDir = (lang) => lang === 'vi' ? 'vi/tai-lieu' : 'resources';
 const lookupUrl = (code) => '/d/' + code;
 const onlineWorksheetDir = (lang, row) => libraryDir(lang) + '/' + row.slug;
@@ -36,7 +37,7 @@ const termPaths = { 'giua-hk1': 'gk1', 'cuoi-hk1': 'ck1', 'giua-hk2': 'gk2', 'cu
 const libraryText = {
   en: {
     nav: 'Library', title: 'Maths resource library',
-    lead: 'Vietnamese first- and second-semester maths papers, revision guides and practice worksheets for grades 6–12.',
+    lead: 'Vietnamese maths exam papers, revision guides and practice worksheets.',
     filters: 'Filter the library', grade: 'Grade', gradeName: (n) => 'Grade ' + n,
     allGrades: 'All grades', type: 'Resource type', allTypes: 'All types', clear: 'Clear filters',
     period: 'When to revise', allPeriods: 'Any time', purpose: 'Revision goal',
@@ -65,7 +66,7 @@ const libraryText = {
   },
   vi: {
     nav: 'Thư viện', title: 'Thư viện tài liệu Toán',
-    lead: 'Đề thi, đề luyện, đề cương và phiếu bài tập Toán lớp 6–12 theo từng giai đoạn ôn tập.',
+    lead: 'Đề thi, đề luyện, đề cương và phiếu bài tập Toán theo từng lớp và giai đoạn ôn tập.',
     filters: 'Lọc tài liệu', grade: 'Lớp', gradeName: (n) => 'Lớp ' + n,
     allGrades: 'Tất cả', type: 'Loại tài liệu', allTypes: 'Tất cả', clear: 'Xóa bộ lọc',
     period: 'Thời điểm luyện tập', allPeriods: 'Tất cả', purpose: 'Mục đích ôn tập',
@@ -105,7 +106,8 @@ for (const row of originalDocuments) {
     ? (row.loai === 'phieu-on-tap' || row.loai === 'de-luyen' && Number.isInteger(row.phut) && row.phut > 0) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)
     : validPdf.test(row.tep_pdf) && (!row.tep_loi_giai || validPdf.test(row.tep_loi_giai));
   if (!/^[a-z2-7]{6}$/.test(row.ma) || !Object.hasOwn(libraryText.vi.types, row.loai) ||
-      !validFile || (row.phien_ban_pdf != null && (!row.tep_pdf || !/^[a-f0-9]{8}$/.test(row.phien_ban_pdf)))) {
+      !validFile || (row.tep_word != null && (!row.slug || !validWorksheetWord.test(row.tep_word))) ||
+      (row.phien_ban_pdf != null && (!row.tep_pdf || !/^[a-f0-9]{8}$/.test(row.phien_ban_pdf)))) {
     throw new Error('Invalid library entry in data/library.json: ' + row.ma);
   }
   if (row.loai === 'de-cuong' && !row.tep_loi_giai) {
