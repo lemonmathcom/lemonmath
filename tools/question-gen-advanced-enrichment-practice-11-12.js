@@ -50,13 +50,16 @@ module.exports = function ({ int, f, numeric }) {
   function examSet(r, hard = false) {
     const a=int(r,3,8),b=int(r,2,7),c=int(r,2,6);
     if (hard) {
-      const n=a+b+c,win=a*b+a*c+b*c;
-      const {n:top,d:bottom}=Q(win,n*(n-1)/2);
-      return numeric('Dùng xác suất để so số cặp thuộc hai nhóm khác nhau',
-        `Một lớp có $${a}$ em học tiếng Anh, $${b}$ em học tiếng Pháp và $${c}$ em học tiếng Nhật. Mỗi em chỉ học một trong ba ngoại ngữ. Chọn đồng thời hai em ngẫu nhiên. Xác suất hai em học hai ngoại ngữ khác nhau là phân số tối giản $m/n$. Tính $m+n$.`,
-        top+bottom,
-        `Có $${a*b}$ cặp Anh–Pháp, $${a*c}$ cặp Anh–Nhật và $${b*c}$ cặp Pháp–Nhật. Tổng cộng $${win}$ cặp thuận lợi trên $${n*(n-1)/2}$ cặp, nên xác suất là $${f(top,bottom)}$. Vậy $m+n=${top+bottom}$.`,
-        [top,bottom,win+n]);
+      const total = a+b+c;
+      const chooseThree = n => n*(n-1)*(n-2)/6;
+      const possible = chooseThree(total)-chooseThree(a+b);
+      const valid = a*b*c;
+      const { n, d } = Q(valid,possible);
+      return numeric('Tính xác suất có điều kiện khi chọn ba người từ ba nhóm',
+        `Một lớp có $${a}$ em học tiếng Anh, $${b}$ em học tiếng Pháp và $${c}$ em học tiếng Nhật. Mỗi em chỉ học một trong ba ngoại ngữ. Chọn ngẫu nhiên đồng thời ba em. Biết trong ba em có ít nhất một em học tiếng Nhật. Xác suất có đủ ba ngoại ngữ là phân số tối giản $m/n$. Tính $m+n$.`,
+        n+d,
+        `Số nhóm ba em có ít nhất một em học tiếng Nhật là $\\binom{${total}}{3}-\\binom{${a+b}}{3}=${possible}$. Để có đủ ba ngoại ngữ, chọn đúng một em từ mỗi nhóm, có $${a}\\cdot ${b}\\cdot ${c}=${valid}$ nhóm. Xác suất có điều kiện là $${f(valid,possible)}=${f(n,d)}$, nên $m+n=${n+d}$.`,
+        [n,d,valid+possible+1]);
     }
     return numeric('Tìm số thẻ ở một nhóm từ xác suất của một màu',
       `Hộp có $${a}$ thẻ đỏ, $${b}$ thẻ vàng và một số thẻ xanh. Xác suất rút được thẻ đỏ là $${f(a,a+b+c)}$. Hỏi có bao nhiêu thẻ xanh?`,
