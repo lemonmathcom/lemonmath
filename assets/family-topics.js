@@ -70,10 +70,48 @@
       (item.cancelled_at ? item.cancelled_at >= end : item.status !== 'cancelled'));
     const completed = plan?.steps.filter(done).length || 0;
     const status = !plan ? 'none' : completed >= plan.total ? 'met' : closed ? 'missed' : 'active';
-    return { end, closed, completed, status, missing: due.filter((item) => !done(item)) };
+    return {
+      end, closed, completed, status, missing: due.filter((item) => !done(item)),
+      outstanding: due.filter((item) => !item.completed_at && !item.cancelled_at && item.due_at <= now).length,
+      late: due.filter((item) => item.completed_at >= item.due_at && item.completed_at <= now).length
+    };
   }
 
-  const api = { summarize, reviewGroups, weekRecap };
+  function compareRecaps(weeks, work, plans, now) {
+    const byWeek = new Map(plans.map((plan) => [plan.week_start, plan]));
+    const rows = weeks.map((week) => {
+      const plan = byWeek.get(week.start);
+      return { ...week, plan, ...weekRecap(week, work, plan, now) };
+    });
+    const closedPlans = rows.filter((row) => row.closed && row.plan);
+    return {
+      rows, planned: closedPlans.length, met: closedPlans.filter((row) => row.status === 'met').length,
+      outstanding: rows.reduce((total, row) => total + row.outstanding, 0),
+      late: rows.reduce((total, row) => total + row.late, 0)
+    };
+  }
+
+  function repeatAcrossWeeks(weeks, attempts, latestTopics, resolveTopic) {
+    const keyOf = (topic, item) => topic.key + '|' + item.key;
+    const rows = latestTopics.flatMap((topic) => topic.repeat.map((row) => ({ topic, ...row })));
+    const seen = new Map(rows.map((row) => [keyOf(row.topic, row.item), []]));
+    for (const attempt of attempts.slice().reverse()) {
+      const week = weeks.find((week) => attempt.at >= week.start && attempt.at < week.end);
+      if (!week) continue;
+      const keys = new Set(attempt.items.map((item) => keyOf(resolveTopic(item), item)));
+      for (const key of keys) seen.get(key)?.push(week.start);
+    }
+    return rows.flatMap((row) => {
+      const dates = seen.get(keyOf(row.topic, row.item));
+      // Each streak counts the latest consecutive attempts on that question or statement.
+      const periods = [...new Set(dates.slice(-row.streak))];
+      if (periods.length < 2) return [];
+      const parts = row.partStreaks.flatMap((n, i) => n > 1 && new Set(dates.slice(-n)).size > 1 ? ['abcd'[i]] : []);
+      return [{ ...row, periods, parts }];
+    }).sort((a, b) => b.periods.length - a.periods.length || b.streak - a.streak);
+  }
+
+  const api = { summarize, reviewGroups, weekRecap, compareRecaps, repeatAcrossWeeks };
   if (typeof module === 'object') module.exports = api;
   else root.lmFamilyTopics = api;
 })(globalThis);

@@ -21,6 +21,10 @@
 .pa-week-plan .pa-status:empty { display: none; }
 .pa-week-recap section { margin: .85rem 0; }
 .pa-week-recap h4 { margin: 0 0 .35rem; }
+.pa-week-comparison { min-width: 32rem; }
+.pa-week-comparison th[scope="row"] { white-space: nowrap; }
+.pa-week-comparison td strong { font-variant-numeric: tabular-nums; }
+.pa-week-comparison [aria-current="true"] { border-color: var(--link); }
 .pa-plan + .pa-plan { margin-top: .6rem; }
 .pa-plan progress { display: block; width: min(100%, 26rem); margin: .65rem 0; accent-color: currentColor; }
 .pa-plan-steps { padding-inline-start: 1.4rem; }

@@ -38,6 +38,8 @@ In **Weekly study plan**, choose a child and set a goal and number of activities
 
 In **End-of-week summary**, select a week for each child to compare completed work against the goal, see assignments missing when the week ended and find questions or statements they repeatedly missed. Work submitted after the week ended has its own status. Use **Suggest a plan** to open a draft based on mistakes still to review and lessons related to missing work. Edit the goal, dates and activities before assigning it.
 
+Use **Compare across weeks** to see four or eight weeks for each child. The target rate uses closed weeks with a plan. Missing and late work is counted in the week it was due. The list of recurring mistakes shows which questions or statements your child still misses and the weeks when those misses were recorded.
+
 If a teacher assigns work through Lemonmath, your child can open **Share class results** in My learning journey. They enter their student code or paste their personal results link, then enter their 4-digit PIN and agree to share. You can see test scores, homework completion and overdue work under **Class results**. Your child can unlink a class at any time.
 
 Detailed class answers follow the teacher’s release time and are available while the class retains the submission.

@@ -318,6 +318,43 @@ test('weekly summaries keep the week-end cutoff when work is submitted or cancel
   assert.equal(topics.weekRecap(week, work, null, end + 1).status, 'none');
 });
 
+test('the weekly comparison counts closed plan goals and attributes late work to its due week', () => {
+  const monday = Date.parse('2026-11-30T00:00:00+07:00'), day = 864e5, week = 7 * day;
+  const weeks = [-3, -2, -1, 0].map((i) => ({ start: monday + i * week, end: monday + (i + 1) * week }));
+  const now = monday + day;
+  const work = [
+    { created_at: monday - 2 * week, due_at: monday - week, completed_at: monday - week - 1 },
+    { created_at: monday - week, due_at: monday, completed_at: now },
+    { created_at: monday - week, due_at: monday },
+    { created_at: monday, due_at: monday + day, cancelled_at: now, status: 'cancelled' },
+    { created_at: monday, due_at: monday + 2 * day }
+  ];
+  const plans = [{ week_start: weeks[1].start, steps: [work[0]], total: 1 },
+    { week_start: weeks[2].start, steps: work.slice(1, 3), total: 2 },
+    { week_start: monday, steps: [work[4]], total: 1 }];
+  const result = topics.compareRecaps(weeks, work, plans, now);
+  assert.deepEqual([result.met, result.planned, result.outstanding, result.late], [1, 2, 1, 1]);
+  assert.deepEqual(result.rows.map((row) => [row.status, row.outstanding, row.late]),
+    [['none', 0, 0], ['met', 0, 0], ['missed', 1, 1], ['active', 0, 0]]);
+});
+
+test('cross-week errors require new misses and identify only statements still missed across weeks', () => {
+  const weeks = Array.from({ length: 3 }, (_, i) => ({ start: i * 10, end: (i + 1) * 10 }));
+  const resolve = () => ({ key: 'geometry', title: 'Geometry' });
+  const question = (key, parts) => ({ key, parts, earned: parts.every(Boolean) ? 1 : 0, max: 1, index: 0 });
+  const miss = (key) => question(key, [0, 1, 1, 1]);
+  const attempt = (id, at, items) => ({ id, at, items });
+  const attempts = [
+    attempt('last', 23, [miss('persists'), question('fixed', [1, 1, 1, 1]), miss('oneweek')]),
+    attempt('second', 21, [miss('oneweek')]),
+    attempt('mid', 14, [question('persists', [0, 0, 1, 1]), miss('fixed')]),
+    attempt('first', 3, [miss('persists'), miss('fixed')])
+  ];
+  const result = topics.repeatAcrossWeeks(weeks, attempts, topics.summarize(attempts, resolve), resolve);
+  assert.deepEqual(result.map((row) => [row.item.key, row.periods, row.parts]), [['persists', [0, 10, 20], ['a']]]);
+  assert.deepEqual(topics.repeatAcrossWeeks(weeks.slice(-1), attempts, topics.summarize(attempts, resolve), resolve), []);
+});
+
 test('topic progress uses each topic’s own marks, resolves fixed questions and targets continuing mistakes', () => {
   const topic = (item) => ({ key: item.topic_id, title: item.topic_id, grade: 'g6' });
   const q = (key, topic_id, index, earned, parts) => ({ key, topic_id, index, earned, max: 1, parts });
