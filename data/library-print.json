@@ -1,0 +1,97 @@
+[
+  {
+    "ma": "bpt3zf",
+    "lop": 3,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Phiếu ôn tổng hợp Toán 3, bộ 2",
+    "tom_tat": "20 câu về số học, đo lường, hình học và khả năng xảy ra, có lời giải.",
+    "pdf_in": "bpt3zf/phieu-on-tong-hop-toan-lop-3-bo-2.pdf"
+  },
+  {
+    "ma": "dpr6az",
+    "lop": 6,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Phiếu phân số Toán 6, bài tập tự luận",
+    "tom_tat": "6 bài về rút gọn, so sánh phân số và vận dụng vào bài toán.",
+    "pdf_in": "dpr6az/phieu-phan-so-toan-lop-6.pdf",
+    "pdf_dap_an": "dpr6az/loi-giai.pdf"
+  },
+  {
+    "ma": "gk6paz",
+    "lop": 10,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Đề ôn tập Toán 10, 15 câu",
+    "tom_tat": "35 phút. Hàm số, đồ thị và vectơ. Có đáp án và lời giải cuối tệp.",
+    "pdf_in": "gk6paz/de-on-tap-toan-10-15-cau.pdf"
+  },
+  {
+    "ma": "my4wbt",
+    "lop": 10,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Đề ôn tập Toán 10, 42 câu",
+    "tom_tat": "60 phút. Hàm số, đồ thị và vectơ. Đề và lời giải có tệp riêng.",
+    "pdf_in": "my4wbt/de-on-tap-toan-10-42-cau.pdf",
+    "pdf_dap_an": "my4wbt/loi-giai.pdf"
+  },
+  {
+    "ma": "vxg2qa",
+    "lop": 10,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Phiếu ôn tập Toán 10, 20 câu",
+    "tom_tat": "Trắc nghiệm, đúng sai, trả lời ngắn và tự luận. Bản đề để in.",
+    "pdf_in": "vxg2qa/phieu-bai-tap-toan-10-20-cau.pdf"
+  },
+  {
+    "ma": "xym7cv",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Đề tự luyện Toán 12, 25 câu",
+    "tom_tat": "45 phút. Bốn phần từ trắc nghiệm đến tự luận. Bản đề để in.",
+    "pdf_in": "xym7cv/de-tu-luyen-toan-12-25-cau.pdf"
+  },
+  {
+    "ma": "ta7fqw",
+    "lop": 10,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Phiếu ôn tập Toán 10, bộ 1",
+    "tom_tat": "50 câu ôn tổng hợp. Có tệp đề và lời giải riêng.",
+    "pdf_in": "ta7fqw/phieu-toan-10-tong-hop-bo-1.pdf",
+    "pdf_dap_an": "ta7fqw/loi-giai-toan-10-tong-hop-bo-1.pdf"
+  },
+  {
+    "ma": "qwr5ay",
+    "lop": 11,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Phiếu ôn tập Toán 11, bộ 1",
+    "tom_tat": "50 câu ôn tổng hợp. Có tệp đề và lời giải riêng.",
+    "pdf_in": "qwr5ay/phieu-toan-11-tong-hop-bo-1.pdf",
+    "pdf_dap_an": "qwr5ay/loi-giai-toan-11-tong-hop-bo-1.pdf"
+  },
+  {
+    "ma": "qws5ay",
+    "lop": 11,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Phiếu ôn tập Toán 11, bộ 2",
+    "tom_tat": "50 câu ôn tổng hợp. Có tệp đề và lời giải riêng.",
+    "pdf_in": "qws5ay/phieu-toan-11-tong-hop-bo-2.pdf",
+    "pdf_dap_an": "qws5ay/loi-giai-toan-11-tong-hop-bo-2.pdf"
+  },
+  {
+    "ma": "mbx7dy",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Phiếu ôn tập Toán 12, bộ 1",
+    "tom_tat": "50 câu ôn tổng hợp. Có tệp đề và lời giải riêng.",
+    "pdf_in": "mbx7dy/phieu-toan-12-tong-hop-bo-1.pdf",
+    "pdf_dap_an": "mbx7dy/loi-giai-toan-12-tong-hop-bo-1.pdf"
+  },
+  {
+    "ma": "mby7dy",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Phiếu ôn tập Toán 12, bộ 2",
+    "tom_tat": "50 câu ôn tổng hợp. Có tệp đề và lời giải riêng.",
+    "pdf_in": "mby7dy/phieu-toan-12-tong-hop-bo-2.pdf",
+    "pdf_dap_an": "mby7dy/loi-giai-toan-12-tong-hop-bo-2.pdf"
+  }
+]

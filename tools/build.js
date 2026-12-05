@@ -27,7 +27,7 @@ const { renderMiniTests } = require('./lesson-mini-tests.js');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
-const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetCredit,
+const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetCredit, worksheetDownload,
   pastPaperCount, pastPapersText, renderPastPapers } = require('./library.js');
 const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-preview.js');
 const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage } = require('./library-dropbox.js');
@@ -645,7 +645,8 @@ function libraryPage(lang) {
     lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
     scripts: ['assets/library.js', PDF_PREVIEW_SCRIPT], styles: ['assets/library.css', ...PDF_PREVIEW_STYLES],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: L.nav, url: abs(d) }])]
-  }), maxDay(['data/library.json', 'data/library-web-papers.json'].map((file) => isoDay(gitDate(file)))));
+  }), maxDay(['data/library.json', 'data/library-web-papers.json', 'data/library-online.json', 'data/library-print.json']
+    .map((file) => isoDay(gitDate(file)))));
 }
 
 function onlineWorksheetPage(lang, sheet) {
@@ -654,12 +655,14 @@ function onlineWorksheetPage(lang, sheet) {
   const title = sheet.tieu_de;
   const description = lang === 'vi' ? `Phiếu luyện Toán lớp ${sheet.lop} có đáp án và lời giải.`
     : `Vietnamese grade ${sheet.lop} maths worksheet with answers and solutions.`;
-  const wordDownload = sheet.tep_word
-    ? `<p class="library-actions"><a class="btn btn-ghost" href="/assets/worksheets/${esc(sheet.tep_word)}" download>${lang === 'vi' ? 'Tải bản Word' : 'Download Word file'}</a></p>`
-    : '';
+  const downloads = [
+    [sheet.pdf_in, libraryText[lang].pdf],
+    [sheet.tep_word, lang === 'vi' ? 'Tải bản Word' : 'Download Word file'],
+  ].filter(([file]) => file).map(([file, label]) =>
+    `<a class="btn btn-ghost" href="${esc(worksheetDownload(file))}" download>${esc(label)}</a>`);
   const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${library}">${esc(libraryText[lang].nav)}</a></nav>
     <header class="gradehead"><div><h1 class="paper-title" lang="vi">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
-    ${pageActions(lang, d)}${wordDownload}${renderOnlineWorksheet(sheet)}`;
+    ${pageActions(lang, d)}${downloads.length ? `<p class="library-actions">${downloads.join(' ')}</p>` : ''}${renderOnlineWorksheet(sheet)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high',
     documentCredit: onlineWorksheetCredit(sheet), documentSlug: sheet.duong_dan_ngan }),
     isoDay(gitDate('data/library-online.json')));

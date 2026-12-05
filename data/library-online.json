@@ -196,7 +196,8 @@
         "answer": "TTFT",
         "solution": "Chọn (a) Đúng; (b) Đúng; (c) Sai; (d) Đúng.\n(a) Ta có $ AB=|\\overset\\rightarrow { AB }|=\\sqrt[] { 10 ^ { 2 } +(-4) ^ { 2 }  }=2\\sqrt[] { 29 } $. Mệnh đề đúng.\n(b) Ta có $ I(\\frac { 1+11 } { 2 },\\frac { 6+2 } { 2 })\\Rightarrow I(6;4) $. Mệnh đề đúng.\n(c) Ta có tọa độ trọng tâm $ G(\\frac { 1+11+0 } { 3 },\\frac { 6+2+0 } { 3 })\\Rightarrow G(4;\\frac { 8 } { 3 }) $. Suy ra mệnh đề sai.\n(d) Vì $I(6;4)$ là trung điểm của $AB$, ta có $\\overrightarrow{FA}+\\overrightarrow{FB}=2\\overrightarrow{FI}$. Do đó độ dài của tổng hai vectơ bằng $2\\sqrt{6^2+(4-c)^2}$, nhỏ nhất bằng $12$ khi $c=4$. Mệnh đề đúng."
       }
-    ]
+    ],
+    "pdf_in": "gkm3wx/trieu-son-4.pdf"
   },
   {
     "ma": "mkv6sg",
@@ -28005,6 +28006,7 @@
         "answer": "4",
         "solution": "Ba viên đầu có thể đều là bi xanh. Khi đó hộp chỉ còn bi đỏ, nên viên thứ tư chắc chắn là bi đỏ."
       }
-    ]
+    ],
+    "pdf_in": "h3rt7m/phieu-on-tong-hop-toan-lop-3.pdf"
   }
 ]

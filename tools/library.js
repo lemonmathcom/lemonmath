@@ -4,9 +4,10 @@ const { esc } = require('./render.js');
 const { mascot, icon } = require('./art.js');
 const { previewButton, renderPreviewPanel } = require('./library-pdf-preview.js');
 const onlineWorksheets = require('../data/library-online.json');
+const printWorksheets = require('../data/library-print.json');
 const originalDocuments = [...onlineWorksheets, ...require('../data/library.json')];
 const webPapers = require('../data/library-web-papers.json').map((row) => ({ ...row, loai: 'de-thi' }));
-const documents = [...originalDocuments, ...webPapers];
+const documents = [...originalDocuments, ...printWorksheets, ...webPapers];
 const pastPapers = [...webPapers, ...originalDocuments.filter((row) => row.loai === 'de-thi')];
 const pastPapersText = {
   en: {
@@ -28,10 +29,12 @@ const pastPapersText = {
 const PDF_ORIGIN = 'https://tai-lieu.lemonmath.com';
 const validPdf = /^(kho-de-thi|tai-lieu)\/[A-Za-z0-9_/-]+\.pdf$/;
 const validWorksheetWord = /^[a-z2-7]{6}\/[a-z0-9-]+\.docx$/;
+const validWorksheetPdf = /^[a-z2-7]{6}\/[a-z0-9-]+\.pdf$/;
 const libraryDir = (lang) => lang === 'vi' ? 'vi/tai-lieu' : 'resources';
 const lookupUrl = (code) => '/d/' + code;
 const onlineWorksheetDir = (lang, row) => libraryDir(lang) + '/' + row.slug;
 const onlineWorksheetUrl = (lang, row) => '/' + onlineWorksheetDir(lang, row) + '/';
+const worksheetDownload = (file) => '/assets/worksheets/' + file;
 const onlineWorksheetCredit = (row) => row.nguon_chan_trang || (row.nguon ? row.tieu_de : '');
 const termPaths = { 'giua-hk1': 'gk1', 'cuoi-hk1': 'ck1', 'giua-hk2': 'gk2', 'cuoi-hk2': 'ck2', 'tn-thpt': 'tn' };
 const libraryText = {
@@ -107,6 +110,7 @@ for (const row of originalDocuments) {
     : validPdf.test(row.tep_pdf) && (!row.tep_loi_giai || validPdf.test(row.tep_loi_giai));
   if (!/^[a-z2-7]{6}$/.test(row.ma) || !Object.hasOwn(libraryText.vi.types, row.loai) ||
       !validFile || (row.tep_word != null && (!row.slug || !validWorksheetWord.test(row.tep_word))) ||
+      (row.pdf_in != null && (!row.slug || !validWorksheetPdf.test(row.pdf_in))) ||
       (row.phien_ban_pdf != null && (!row.tep_pdf || !/^[a-f0-9]{8}$/.test(row.phien_ban_pdf)))) {
     throw new Error('Invalid library entry in data/library.json: ' + row.ma);
   }
@@ -116,6 +120,16 @@ for (const row of originalDocuments) {
       throw new Error('Revision guide has no matching worksheet: ' + row.ma);
     }
   }
+}
+
+const printCodes = new Set(documentsByCode.keys());
+for (const row of printWorksheets) {
+  if (printCodes.has(row.ma) || !/^[a-z2-7]{6}$/.test(row.ma) || !row.tieu_de?.trim() ||
+      !Number.isInteger(row.lop) || row.lop < 1 || row.lop > 12 || row.loai !== 'phieu-on-tap' ||
+      !validWorksheetPdf.test(row.pdf_in) || (row.pdf_dap_an != null && !validWorksheetPdf.test(row.pdf_dap_an))) {
+    throw new Error('Invalid printable worksheet: ' + row.ma);
+  }
+  printCodes.add(row.ma);
 }
 
 const webUrls = new Set();
@@ -135,6 +149,7 @@ for (const row of webPapers) {
 
 function studyPeriod(row) {
   if (row.url) return row.dot;
+  if (row.pdf_in && !row.slug) return 'topic';
   if (row.slug) return /tốt nghiệp THPT/i.test(row.tieu_de) ? 'tn' : 'topic';
   const folder = row.tep_pdf.split('/')[2];
   if (Object.hasOwn(termPaths, folder)) return termPaths[folder];
@@ -143,6 +158,25 @@ function studyPeriod(row) {
   if (!term) return 'topic';
   const half = term[1].toLowerCase() === 'giữa' ? 'gk' : 'ck';
   return half + (/^(II|2)$/i.test(term[2]) ? '2' : '1');
+}
+
+function printWorksheetCard(row, lang) {
+  const T = libraryText[lang];
+  const titleId = 'library-' + row.ma;
+  const pdf = worksheetDownload(row.pdf_in);
+  const vi = lang === 'vi';
+  const answers = row.pdf_dap_an
+    ? `<a class="btn btn-ghost" href="${esc(worksheetDownload(row.pdf_dap_an))}" download aria-describedby="${titleId}">${vi ? 'Tải PDF lời giải' : 'Download solutions PDF'}</a>`
+    : '';
+  return `<article class="card library-card" data-library-grade="${row.lop}" data-library-type="${row.loai}" data-library-period="topic" aria-labelledby="${titleId}">
+    <p class="library-meta"><span>${esc(T.gradeName(row.lop))}</span></p>
+    <h2 id="${titleId}" lang="vi"><a href="${esc(pdf)}">${esc(row.tieu_de)}</a></h2>
+    <p lang="vi">${esc(row.tom_tat)}</p>
+    <div class="library-actions">
+      <a class="btn" href="${esc(pdf)}" download aria-describedby="${titleId}">${esc(T.pdf)}</a>
+      ${answers}
+    </div>
+  </article>`;
 }
 
 function studyUse(row, T, period) {
@@ -249,7 +283,10 @@ function renderLibraryResults(lang, rows, count, searchLabel) {
   <p class="library-count" role="status" data-library-count="${esc(count('{shown}', rows.length))}">${esc(count(rows.length, rows.length))}</p>
   <p class="library-empty" data-library-empty hidden>${esc(T.empty)}</p>
   <div class="cards library-grid" id="library-results">
-    ${rows.map((row, i) => row.url ? webPaperCard(row, lang, i) : libraryCard(row, lang, periods[i])).join('\n')}
+    ${rows.map((row, i) => {
+      if (row.url) return webPaperCard(row, lang, i);
+      return row.pdf_in && !row.slug ? printWorksheetCard(row, lang) : libraryCard(row, lang, periods[i]);
+    }).join('\n')}
   </div>${rows.some((row) => row.tep_pdf || row.storage) ? renderPreviewPanel(lang) : ''}`;
 }
 
@@ -265,5 +302,5 @@ function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle, folders) {
 
 const renderPastPapers = (lang) => renderLibraryResults(lang, pastPapers, pastPapersText[lang].shown, pastPapersText[lang].search);
 
-module.exports = { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetUrl, onlineWorksheetCredit,
+module.exports = { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetUrl, onlineWorksheetCredit, worksheetDownload,
   pastPaperCount: pastPapers.length, pastPapersText, renderPastPapers };
