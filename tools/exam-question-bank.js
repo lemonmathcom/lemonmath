@@ -53,7 +53,12 @@ function mockPracticeBank() {
   };
   for (const [source, tags] of Object.entries(mockTopics.bankTopics)) {
     const [exam, topic] = source.split('/');
-    add(source, originalById.get(exam).topics[topic].questions, tags);
+    const questions = originalById.get(exam).topics[topic].questions;
+    const topicTags = tags.split(' ');
+    // A list of tags identifies the curated question numbers used by mock-exam practice.
+    const taggedQuestions = topicTags.length === 1 ? questions :
+      topicTags.map((_, index) => bankQuestion(exam, topic, index + 1));
+    add(source, taggedQuestions, tags);
   }
   for (const [exam, tags] of Object.entries(mockTopics.newQuestions)) {
     add(exam + '/cau-hoi-moi', practiceById.get(exam).questions, tags);
