@@ -1514,19 +1514,12 @@
   }
 
   function makeSheet(questions, draft) {
-    const items = questions.map((question, i) => {
-      const origin = question.originalSource || (['lesson', 'generated', 'lemonmath'].includes(question.sourceKind) ? '' : bank.papers[question.code]);
-      const credit = origin && !/lemon\s*math/i.test(origin) ? `<span class="qb-sheet-source">${esc(T.print.source)}: ${esc(origin)}</span>` : '';
-      return `<article class="qb-sheet-question">
-      <div class="qb-sheet-label">
-        <h2>${esc(T.print.question)} ${i + 1} · ${esc(T.types[question.type])}</h2>
-        ${credit}
-      </div>
+    const items = questions.map((question, i) => `<article class="qb-sheet-question">
+      <h2>${esc(T.print.question)} ${i + 1} · ${esc(T.types[question.type])}</h2>
       <div class="qb-sheet-content" lang="vi">${question.prompt}${choices(question)}</div>
       ${question.type === 'sa' ? '<div class="qb-sheet-short-line" aria-hidden="true"></div>' : ''}
       ${question.type === 'tl' ? '<div class="qb-sheet-writing-lines" aria-hidden="true"><i></i><i></i></div>' : ''}
-    </article>`;
-    }).join('');
+    </article>`).join('');
     const sheet = document.createElement('section');
     sheet.className = 'qb-print';
     sheet.innerHTML = `<header class="qb-sheet-head">

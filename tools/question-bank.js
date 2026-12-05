@@ -150,7 +150,7 @@ const questionBankText = {
       review: 'Củng cố kiến thức bài {lesson}', defaultPurpose: 'Ôn lại kiến thức qua các câu đã lọc',
       lessonCount: '{count} bài học', afterLessons: 'Sau khi học các bài đã chọn',
       reviewLessons: 'Củng cố kiến thức và luyện bài tập tổng hợp về {lessons}',
-      name: 'Họ và tên', className: 'Lớp', date: 'Ngày', question: 'Câu', source: 'Nguồn'
+      name: 'Họ và tên', className: 'Lớp', date: 'Ngày', question: 'Câu'
     },
     noScript: 'Bật JavaScript để dùng bộ lọc câu hỏi.', library: 'Mở Thư viện', worksheets: 'Phiếu ôn tập'
   },
@@ -274,7 +274,7 @@ const questionBankText = {
       review: 'Consolidate understanding of {lesson}', defaultPurpose: 'Review the material in the filtered questions',
       lessonCount: '{count} lessons', afterLessons: 'After the selected lessons',
       reviewLessons: 'Consolidate understanding and practise problems on {lessons}',
-      name: 'Name', className: 'Class', date: 'Date', question: 'Question', source: 'Source'
+      name: 'Name', className: 'Class', date: 'Date', question: 'Question'
     },
     noScript: 'Enable JavaScript to filter questions.', library: 'Browse the library', worksheets: 'Worksheets'
   }
