@@ -1353,11 +1353,17 @@ async function family(req, env, action) {
       const title = clean(b.title, 90);
       if (!title) fail(400, 'bad_name');
       if (end - now < duration * MIN) fail(400, 'bad_due');
-      const id = randId();
+      const requestId = typeof b.request_id === 'string' && /^[a-f0-9]{24}$/.test(b.request_id) ? b.request_id : '';
+      const id = requestId ? (await hmac(env, 'family-paper:' + row.id + ':' + requestId)).slice(0, 32) : randId();
       result = await env.DB.prepare(`INSERT INTO family_assignments (id, journey_id, lesson_id, note, created_at, due_at, kind, title, paper, duration_min)
         SELECT ?, j.id, ?, ?, ?, ?, ?, ?, ?, ? FROM journeys AS j WHERE j.parent_key = ?
           AND (SELECT COUNT(*) FROM family_assignments WHERE journey_id = j.id) < ?
         ON CONFLICT DO NOTHING`).bind(id, 'family-' + id, note, now, end, b.kind, title, JSON.stringify(items), duration, key, FAMILY_MAX).run();
+      if (requestId && !result.meta.changes) {
+        const saved = await env.DB.prepare(`SELECT 1 FROM family_assignments a JOIN journeys j ON j.id = a.journey_id
+          WHERE a.id = ? AND j.parent_key = ?`).bind(id, key).first();
+        if (saved) return json({ ok: true });
+      }
     } else {
       if (!okId(b.lesson)) fail(400, 'bad_lesson');
       result = await env.DB.prepare(`INSERT INTO family_assignments (id, journey_id, lesson_id, note, created_at, due_at)

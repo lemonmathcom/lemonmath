@@ -17,9 +17,19 @@
     grade: 'Lớp hoặc chuyên đề', lesson: 'Bài học', choose: 'Chọn bài có bài kiểm tra', due: 'Hạn nộp', note: 'Lời nhắn (không bắt buộc)',
     kind: 'Loại bài giao', lessonWork: 'Bài học có sẵn', worksheet: 'Phiếu bài tập', timed: 'Bài kiểm tra có thời gian',
     titleField: 'Tên phiếu hoặc đề', topic: 'Chủ đề', paperGrade: 'Lớp', count: 'Số câu', duration: 'Thời gian (phút)', print: 'In đề',
-    paperHelp: 'Chọn lớp và chủ đề để lấy câu từ ngân hàng Lemonmath. Con làm trên Hành trình học và hệ thống tự chấm.',
-    paperShort: (n) => `Chủ đề này có ${n} câu phù hợp. Hãy giảm số câu hoặc chọn chủ đề khác.`,
+    paperHelp: 'Chọn câu có thể chấm tự động từ ngân hàng Lemonmath.',
+    paperShort: (n) => `Có ${n} câu phù hợp với bộ lọc. Hãy giảm số câu hoặc đổi bộ lọc.`,
+    selectWay: 'Cách chọn câu', manual: 'Tự chọn từng câu', automatic: 'Chọn ngẫu nhiên', level: 'Mức độ',
+    levels: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao', untitled: 'Chưa phân mức' },
+    questionTypes: { mc: 'Trắc nghiệm', tf: 'Đúng/Sai', sa: 'Trả lời ngắn' },
+    chosen: (n) => `Đã chọn ${n}/20 câu`, matches: (n) => `${n} câu phù hợp`,
+    maxQuestions: 'Đề có tối đa 20 câu. Bỏ chọn một câu để thêm câu khác.',
+    showChosen: 'Chỉ hiện câu đã chọn', showMore: 'Hiện thêm câu', seeQuestion: 'Xem cả câu', noQuestions: 'Chưa có câu phù hợp với bộ lọc.',
+    pickQuestion: 'Hãy chọn ít nhất một câu để xem trước.', pickLabel: (n) => `Chọn câu ${n}`,
+    preview: 'Xem trước', previewHeading: 'Xem trước bài giao', backToEdit: 'Quay lại chỉnh sửa', to: 'Giao cho', retry: 'Tải lại câu hỏi',
+    assignTo: (name) => `Giao bài cho ${name}`, questionCount: (n) => `${n} câu`, minutes: (n) => `${n} phút`,
     paperError: 'Chưa tải được ngân hàng câu hỏi của lớp này.', bad_items: 'Chưa tạo được đề từ các câu đã chọn.', bad_name: 'Hãy đặt tên cho phiếu hoặc đề.',
+    too_big: 'Nội dung đề quá dài. Hãy bỏ bớt một số câu và xem lại đề.',
     workHelp: 'Con mở bài trong Hành trình học và nộp một bài kiểm tra mới. Hạn nộp tính đến hết ngày đã chọn, theo giờ Việt Nam.',
     catalogError: 'Chưa tải được danh mục bài học. Hãy cập nhật để thử lại.',
     week: 'Tuần báo cáo', practice: 'Tự học và bài bố mẹ giao', trend: 'Điểm trung bình 4 tuần', average: 'Điểm trung bình', tests: 'Lượt làm có điểm', completion: 'Bài giao đã hoàn thành',
@@ -59,9 +69,19 @@
     grade: 'Grade or topic', lesson: 'Lesson', choose: 'Choose a lesson with a test', due: 'Due date', note: 'Optional note',
     kind: 'Assignment type', lessonWork: 'Existing lesson', worksheet: 'Worksheet', timed: 'Timed test',
     titleField: 'Worksheet or test title', topic: 'Topic', paperGrade: 'Grade', count: 'Questions', duration: 'Time (minutes)', print: 'Print',
-    paperHelp: 'Choose a grade and topic to draw questions from the Lemonmath bank. Your child completes it in My learning journey and receives an automatic score.',
-    paperShort: (n) => `This topic has ${n} suitable questions. Choose fewer questions or a different topic.`,
+    paperHelp: 'Choose questions the Lemonmath bank can mark automatically.',
+    paperShort: (n) => `${n} questions match these filters. Choose fewer questions or change the filters.`,
+    selectWay: 'How to choose questions', manual: 'Choose questions individually', automatic: 'Choose at random', level: 'Difficulty',
+    levels: { NB: 'Recall', TH: 'Understanding', VD: 'Application', VDC: 'Advanced application', untitled: 'Unclassified' },
+    questionTypes: { mc: 'Multiple choice', tf: 'True/false', sa: 'Short answer' },
+    chosen: (n) => `${n}/20 questions selected`, matches: (n) => `${n} matching questions`,
+    maxQuestions: 'An assignment can have up to 20 questions. Remove one to add another.',
+    showChosen: 'Show selected questions only', showMore: 'Show more questions', seeQuestion: 'View full question', noQuestions: 'No questions match these filters.',
+    pickQuestion: 'Select at least one question to preview.', pickLabel: (n) => `Select question ${n}`,
+    preview: 'Preview', previewHeading: 'Assignment preview', backToEdit: 'Back to editing', to: 'Assign to', retry: 'Reload questions',
+    assignTo: (name) => `Assign to ${name}`, questionCount: (n) => `${n} questions`, minutes: (n) => `${n} minutes`,
     paperError: 'Could not load the question bank for this grade.', bad_items: 'Could not create a paper from these questions.', bad_name: 'Enter a title for the worksheet or test.',
+    too_big: 'This paper is too long. Remove some questions and preview it again.',
     workHelp: 'Your child opens the lesson in My learning journey and submits a new test. Work is due by the end of the selected day in Vietnam time.',
     catalogError: 'Could not load the lesson list. Refresh to try again.',
     week: 'Reporting week', practice: 'Independent practice and parent assignments', trend: 'Average over 4 weeks', average: 'Average score', tests: 'Scored attempts', completion: 'Assignments completed',
@@ -90,6 +110,8 @@
   };
 
   const DAY = 864e5, VN = 7 * 3600e3;
+  const LEVELS = ['NB', 'TH', 'VD', 'VDC'];
+  const MAX_PAPER = 20, QUESTION_PAGE = 20;
   const locale = vi ? 'vi-VN' : 'en-GB', zone = 'Asia/Ho_Chi_Minh';
   const day = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'numeric', timeZone: zone });
   const time = new Intl.DateTimeFormat(locale, { dateStyle: 'short', timeStyle: 'short', timeZone: zone });
@@ -112,6 +134,14 @@
   let openAdd = !current, edit, week, selectedClass, filter = 'all', visible = 12, busy = false;
   const lessons = new Map();
   const banks = new Map();
+  const chapterBanks = new Map();
+  const paperDrafts = new WeakMap();
+  let activeForm, preview;
+  function profileName(p) {
+    const ordinal = T.childName + ' ' + (profiles.indexOf(p) + 1);
+    if (!p.nick) return ordinal;
+    return profiles.some((other) => other !== p && other.nick === p.nick) ? p.nick + ' (' + ordinal + ')' : p.nick;
+  }
 
   function remember() {
     try { localStorage.setItem(storageKey, JSON.stringify(profiles.filter((p) => p.remember).map(({ code, nick, grade }) => ({ code, nick, grade })))); }
@@ -159,24 +189,134 @@
   function lessonOptions(index) {
     return option('', T.choose) + (catalog[index]?.items || []).map((lesson) => option(lesson.id, lesson.title)).join('');
   }
-  async function bankFor(grade) {
+  async function readBank(file, optional = false) {
+    const response = await fetch(app.dataset.bank + file + '.json');
+    if (optional && response.status === 404) return null;
+    if (!response.ok) throw Error('bank');
+    return response.json();
+  }
+  function bankFor(grade) {
     if (!banks.has(grade)) {
-      const response = await fetch(app.dataset.bank + grade + '.json');
-      if (!response.ok) throw Error('bank');
-      banks.set(grade, await response.json());
+      const request = Promise.all([readBank(grade), vi ? readBank('nh/' + grade, true) : null])
+        .then(([base, extended]) => ({ base, chapters: extended?.chapters || base.chapters, extended: !!extended }))
+        .catch((error) => { banks.delete(grade); throw error; });
+      banks.set(grade, request);
     }
     return banks.get(grade);
   }
+  function draftFor(form) {
+    if (!paperDrafts.has(form)) paperDrafts.set(form, { grade: '', bank: null, rows: [], selected: new Map(), limit: QUESTION_PAGE });
+    return paperDrafts.get(form);
+  }
+  function candidates(items, ids, label, extra = false) {
+    const context = /câu (hỏi )?(trên|trước|\d)|(bảng|hình|dữ liệu|đề bài) (ở )?(trên|trước)|previous|preceding|shown above|question \d/i;
+    const external = /<(?:img|svg|canvas|iframe|video|object)\b/i;
+    return items.flatMap((item) => {
+      if (!ids.has(item.l) || !Object.hasOwn(T.questionTypes, item.y) || !item.q?.trim() || item.q.length > 20000 || !item.k ||
+          (item.y !== 'sa' && item.o?.length !== 4) || (extra && context.test(item.q)) ||
+          item.o?.some((text) => text.length > 5000) || [item.q, ...(item.o || [])].some((text) => external.test(text))) return [];
+      const tags = Array.isArray(item.v) ? item.v : [item.v];
+      const level = LEVELS.findLast((value) => tags.includes(value)) || 'untitled';
+      const key = JSON.stringify([item.y, item.q.trim(), item.o]);
+      return [{ item, key, level, topic: label }];
+    });
+  }
+  async function questionsFor(grade, bank, index) {
+    const chapter = bank.chapters[index];
+    if (!chapter) return [];
+    const ids = new Set(chapter.lessons.map((lesson) => bank.extended ? lesson.b : lesson.i).filter((id) => id >= 0));
+    const rows = candidates(bank.base.items, ids, chapter.t);
+    if (bank.extended && chapter.f) {
+      const key = grade + '-' + index;
+      if (!chapterBanks.has(key)) {
+        const request = readBank('nh/' + key).catch((error) => { chapterBanks.delete(key); throw error; });
+        chapterBanks.set(key, request);
+      }
+      const { items } = await chapterBanks.get(key);
+      rows.push(...candidates(items, new Set(chapter.lessons.map((lesson) => lesson.i)), chapter.t, true));
+    }
+    const distinct = new Map();
+    rows.forEach((row) => { if (!distinct.has(row.key)) distinct.set(row.key, row); });
+    return [...distinct.values()];
+  }
+  function matchingRows(form, draft) {
+    const level = form.elements.paperLevel.value;
+    return draft.rows.filter((row) => !level || row.level === level);
+  }
+  function pickerStatus(form, message = '') {
+    form.querySelector('[data-picker-status]').textContent = message;
+    form.querySelector('[data-picked-count]').textContent = T.chosen(draftFor(form).selected.size);
+    form.querySelector('[data-act="retry-questions"]').hidden = message !== T.paperError;
+  }
+  function drawPicker(form) {
+    const draft = draftFor(form), manual = form.elements.selectWay.value === 'manual';
+    form.querySelector('[data-pa-manual]').hidden = !manual;
+    form.querySelector('[data-pa-random]').hidden = manual;
+    form.elements.count.disabled = manual;
+    const matching = matchingRows(form, draft);
+    const rows = form.elements.onlyPicked.checked ? [...draft.selected.values()] : matching;
+    draft.visible = rows.slice(0, draft.limit);
+    form.querySelector('[data-pa-match]').textContent = T.matches(matching.length);
+    const list = form.querySelector('[data-pa-questions]');
+    if (manual) {
+      const P = window.lmFamilyPaper;
+      list.innerHTML = rows.length ? '<ul class="pa-picker-list">' + draft.visible.map((row, i) =>
+        `<li class="pa-choice"><label><input type="checkbox" name="pickQuestion" value="${i}" aria-label="${esc(T.pickLabel(i + 1))}"${draft.selected.has(row.key) ? ' checked' : ''}>
+          <span><span class="pa-meta">${T.levels[row.level]} · ${T.questionTypes[row.item.y]} · ${esc(row.topic)}</span>
+          <span class="pa-question-stem">${P.format(row.item.q)}</span></span></label>
+          <details><summary>${T.seeQuestion}</summary>${P.questions([row.item], {}, false)}</details></li>`
+      ).join('') + '</ul>' + (rows.length > draft.limit ? button('more-questions', T.showMore) : '') : `<p>${T.noQuestions}</p>`;
+    }
+    pickerStatus(form, draft.loading ? T.load : '');
+  }
+  async function loadPaperTopic(form) {
+    const draft = draftFor(form), { grade, bank } = draft, index = form.elements.topic.value;
+    const revision = draft.revision = (draft.revision || 0) + 1;
+    draft.loading = !!bank && index !== '';
+    draft.limit = QUESTION_PAGE;
+    draft.rows = [];
+    drawPicker(form);
+    if (!bank || index === '') return;
+    try {
+      const rows = await questionsFor(grade, bank, Number(index));
+      if (form.isConnected && draft.revision === revision) {
+        draft.rows = rows;
+        draft.loading = false;
+        drawPicker(form);
+      }
+    } catch (error) {
+      if (form.isConnected && draft.revision === revision) pickerStatus(form, T.paperError);
+    } finally {
+      if (draft.revision === revision) draft.loading = false;
+    }
+  }
   async function topics(form) {
-    const grade = form.elements.paperGrade.value, select = form.elements.topic;
+    const grade = form.elements.paperGrade.value, select = form.elements.topic, draft = draftFor(form);
+    if (draft.grade === grade && (draft.bank || draft.loading)) return;
+    draft.grade = grade;
+    draft.revision = (draft.revision || 0) + 1;
+    draft.bank = null;
+    draft.rows = [];
+    draft.selected.clear();
+    draft.sample = null;
+    const revision = draft.revision;
     select.replaceChildren();
     select.disabled = true;
+    drawPicker(form);
+    draft.loading = true;
+    pickerStatus(form, T.load);
     try {
       const data = await bankFor(grade);
-      if (!form.isConnected || form.elements.paperGrade.value !== grade) return;
+      if (!form.isConnected || draft.revision !== revision) return;
+      draft.bank = data;
       select.innerHTML = data.chapters.map((chapter, i) => option(i, chapter.t)).join('');
       select.disabled = false;
-    } catch (error) { app.querySelector('.pa-status').textContent = T.paperError; }
+      await loadPaperTopic(form);
+    } catch (error) {
+      if (form.isConnected && draft.revision === revision) pickerStatus(form, T.paperError);
+    } finally {
+      if (draft.revision === revision) draft.loading = false;
+    }
   }
   function changeKind(form) {
     const kind = form.elements.kind.value;
@@ -185,18 +325,30 @@
       fieldset.hidden = !open;
       fieldset.disabled = !open;
     });
-    if (kind !== 'lesson') topics(form);
+    form.querySelector('[type="submit"]').textContent = kind === 'lesson' ? T.addWork : T.preview;
+    if (kind !== 'lesson') {
+      drawPicker(form);
+      topics(form);
+    }
   }
-  function chooseItems(bank, chapter, count) {
-    const ids = new Set((chapter?.lessons || []).map((lesson) => lesson.i));
-    const pool = bank.items.filter((item) => ids.has(item.l) && ['mc', 'tf', 'sa'].includes(item.y) &&
-      ![item.q, ...(item.o || [])].some((text) => /<(?:img|svg|canvas|iframe)\b/i.test(text)));
+  function chooseItems(form, count) {
+    const draft = draftFor(form);
+    if (form.elements.selectWay.value === 'manual') {
+      if (!draft.selected.size) throw Error(T.pickQuestion);
+      return [...draft.selected.values()];
+    }
+    if (draft.loading || !draft.bank) throw Error(T.paperError);
+    const pool = matchingRows(form, draft);
     if (pool.length < count) throw Error(T.paperShort(pool.length));
+    const key = JSON.stringify([draft.grade, form.elements.topic.value, form.elements.paperLevel.value, count]);
+    if (draft.sample?.key === key) return draft.sample.rows;
     for (let i = 0; i < count; i++) {
       const j = i + Math.floor(Math.random() * (pool.length - i));
       [pool[i], pool[j]] = [pool[j], pool[i]];
     }
-    return pool.slice(0, count).map(({ y, q, o, k, x, c }) => ({ y, q, o, k, x, c }));
+    const rows = pool.slice(0, count);
+    draft.sample = { key, rows };
+    return rows;
   }
   const workTitle = (item) => item.title ? esc(item.title) : lessonLink(item.lesson_id);
   function assignmentForm(data) {
@@ -204,19 +356,59 @@
     const item = edit && data.work.find((row) => row.id === edit);
     const now = Math.max(Date.now(), data.now), today = dateInput(now);
     const due = item ? dateInput(item.due_at - 1) : dateInput(now + DAY);
-    return `<form class="pa-form" id="pa-assignment"><h3>${item ? workTitle(item) : T.addWork}</h3>
+    return `<form class="pa-form" id="pa-assignment"><div data-pa-editor><h3>${item ? workTitle(item) : T.addWork}</h3>
+      <p class="pa-meta">${T.to} <strong>${esc(profileName(current))}</strong></p>
       ${item ? '' : `<label>${T.kind}<select name="kind">${option('lesson', T.lessonWork)}${option('worksheet', T.worksheet)}${option('family-test', T.timed)}</select></label>
         <fieldset data-kind="lesson"><p>${T.workHelp}</p><div class="pa-form-grid"><label>${T.grade}<select name="grade">${catalog.map((track, i) => option(i, track.name)).join('')}</select></label>
         <label>${T.lesson}<select name="lesson" required>${lessonOptions(0)}</select></label></div></fieldset>
         <fieldset data-kind="paper" hidden disabled><p>${T.paperHelp}</p><div class="pa-form-grid">
         <label>${T.paperGrade}<select name="paperGrade">${Array.from({ length: 12 }, (_, i) => option('g' + (i + 1), T.paperGrade + ' ' + (i + 1), current.grade === 'g' + (i + 1))).join('')}</select></label>
         <label>${T.topic}<select name="topic" required></select></label></div>
-        <label>${T.titleField}<input name="title" required maxlength="90"></label>
-        <label>${T.count}<input type="number" name="count" min="1" max="20" value="8" required></label></fieldset>
+        <div class="pa-form-grid"><label>${T.selectWay}<select name="selectWay">${option('manual', T.manual)}${option('random', T.automatic)}</select></label>
+        <label>${T.level}<select name="paperLevel">${option('', T.all)}${Object.entries(T.levels).map(([value, label]) => option(value, label)).join('')}</select></label></div>
+        <p class="pa-meta" data-pa-match></p>
+        <div data-pa-manual><div class="pa-between"><strong data-picked-count></strong>
+        <label class="pa-check"><input type="checkbox" name="onlyPicked"> ${T.showChosen}</label></div>
+        <div data-pa-questions></div></div>
+        <div data-pa-random hidden><label>${T.count}<input type="number" name="count" min="1" max="${MAX_PAPER}" value="8" required disabled></label></div>
+        <p class="pa-status" data-picker-status role="status"></p>
+        <button class="btn btn-outline" type="button" data-act="retry-questions" hidden>${T.retry}</button>
+        <label>${T.titleField}<input name="title" required maxlength="90"></label></fieldset>
         <fieldset data-kind="family-test" hidden disabled><label>${T.duration}<input type="number" name="duration" min="5" max="120" value="30" required></label></fieldset>`}
       <label>${T.due}<input name="due" type="date" required min="${today}" max="${dateInput(now + 90 * DAY)}" value="${due < today ? today : due}"></label>
       <label>${T.note}<textarea name="note" rows="2" maxlength="200">${item ? esc(item.note) : ''}</textarea></label>
-      <div class="pa-actions"><button class="btn" type="submit">${item ? T.save : T.addWork}</button>${button('close-edit', T.cancelEdit)}</div></form>`;
+      <div class="pa-actions"><button class="btn" type="submit">${item ? T.save : T.addWork}</button>${button('close-edit', T.cancelEdit)}</div></div>
+      <section class="pa-preview" data-pa-preview aria-labelledby="pa-preview-heading" hidden></section></form>`;
+  }
+  function showPreview(form, body, rows) {
+    const P = window.lmFamilyPaper, panel = form.querySelector('[data-pa-preview]');
+    const child = profileName(current), grade = form.elements.paperGrade.selectedOptions[0].textContent;
+    const byLevel = Object.keys(T.levels).flatMap((level) => {
+      const count = rows.filter((row) => row.level === level).length;
+      return count ? [T.levels[level] + ' ' + count] : [];
+    }).join(' · ');
+    const expiry = day.format(new Date(body.due + 'T00:00:00+07:00'));
+    const note = body.note?.trim();
+    const summary = (body.kind === 'worksheet' ? T.worksheet : T.timed) + ' · ' + T.questionCount(rows.length) +
+      (body.duration_min ? ' · ' + T.minutes(body.duration_min) : '') + ' · ' + T.due + ' ' + expiry;
+    const printable = { title: body.title, items: body.items, summary, note };
+    preview = { form, recipient: current, body, printable };
+    form.querySelector('[data-pa-editor]').hidden = true;
+    panel.innerHTML = `<h3 id="pa-preview-heading" tabindex="-1">${T.previewHeading}</h3>
+      <p>${T.to} <strong>${esc(child)}</strong> · ${esc(grade)}</p>
+      <div class="pa-paper"><h4>${esc(body.title)}</h4>
+      <p>${esc(summary)}</p><p class="pa-meta">${esc(byLevel)}</p>${note ? `<p class="pa-preview-note">${esc(note)}</p>` : ''}
+      ${P.questions(body.items, {}, false)}</div>
+      <p role="status" data-preview-status></p><div class="pa-actions">
+      ${button('confirm-paper', esc(T.assignTo(child)), true)}${button('back-to-editor', T.backToEdit)}${button('print-preview', T.print)}</div>`;
+    panel.hidden = false;
+    panel.querySelector('h3').focus();
+  }
+  function backToEditor(form) {
+    preview = undefined;
+    form.querySelector('[data-pa-preview]').hidden = true;
+    form.querySelector('[data-pa-editor]').hidden = false;
+    form.querySelector('[type="submit"]').focus();
   }
   function trend(weeks, selected) {
     return `<h3>${T.trend}</h3><ol class="pa-trend">${weeks.map((w) => `<li${w === selected ? ' class="pa-selected"' : ''}>
@@ -277,17 +469,32 @@
         ${['pending', 'overdue'].includes(item.status) ? (item.started_at ? '' : button('edit', T.edit, false, item.id)) + button('cancel', T.cancel, false, item.id) : ''}</div></li>`).join('')}</ul>` : `<p>${T.workEmpty}</p>`}</section>`;
   }
 
+  function lockControls(locked) {
+    if (locked) app.querySelectorAll('button:enabled, select:enabled, input:enabled, textarea:enabled').forEach((control) => {
+      control.dataset.paLocked = '';
+      control.disabled = true;
+    });
+    else app.querySelectorAll('[data-pa-locked]').forEach((control) => {
+      control.disabled = false;
+      delete control.dataset.paLocked;
+    });
+  }
   function render(message = '') {
     const data = current?.data;
     const selected = data?.weeks[week ?? data.weeks.length - 1];
+    const restore = activeForm && activeForm.owner === current && activeForm.id === edit ? activeForm.form : null;
     app.innerHTML = `<header class="pa-header"><h2>${T.title}</h2><p>${T.lead}</p></header>
-      ${current ? `<div class="pa-between pa-toolbar"><label class="pa-select">${T.child}<select name="profile">${profiles.map((p, i) => option(i, p.nick || T.childName + ' ' + (i + 1), p === current)).join('')}</select></label>
+      ${current ? `<div class="pa-between pa-toolbar"><label class="pa-select">${T.child}<select name="profile">${profiles.map((p, i) => option(i, profileName(p), p === current)).join('')}</select></label>
         <div class="pa-actions">${button('add', T.add)}${button('refresh', T.refresh)}${button('remove', T.remove)}${data && catalog.length ? button('assign', T.addWork, true) : ''}</div></div>` : ''}
       ${addForm()}<p class="pa-status" role="status">${esc(message || current?.error || '')}</p>
       ${data ? `<p class="pa-meta">${T.synced} ${time.format(data.at)}${!catalogReady ? ` · ${T.catalogError}` : ''}</p>${assignmentForm(data)}${feedback(data)}
         <div class="pa-section"><label class="pa-select">${T.week}<select name="week">${data.weeks.map((w, i) => option(i, weekName(w), w === selected)).join('')}</select></label></div>
         ${stats(data, selected)}${classResults(data.classes || [], selected.start)}${workList(data)}` : ''}`;
-    app.querySelectorAll('button, select').forEach((control) => { control.disabled = busy; });
+    const form = app.querySelector('#pa-assignment');
+    if (form && restore) form.replaceWith(restore);
+    else if (preview) preview = undefined;
+    activeForm = form ? { owner: current, id: edit, form: restore || form } : undefined;
+    lockControls(busy);
   }
   function selectProfile(p) { current = p; edit = undefined; week = null; selectedClass = undefined; filter = 'all'; visible = 12; }
   async function view(p) {
@@ -309,6 +516,27 @@
       case 'grade': input.form.elements.lesson.innerHTML = lessonOptions(Number(input.value)); break;
       case 'kind': changeKind(input.form); break;
       case 'paperGrade': current.grade = input.value; remember(); topics(input.form); break;
+      case 'topic': loadPaperTopic(input.form); break;
+      case 'paperLevel':
+      case 'selectWay':
+      case 'onlyPicked': draftFor(input.form).limit = QUESTION_PAGE; drawPicker(input.form); break;
+      case 'pickQuestion': {
+        const form = input.form, draft = draftFor(form);
+        const row = draft.visible[Number(input.value)];
+        if (!row) break;
+        if (input.checked && draft.selected.size >= MAX_PAPER) {
+          input.checked = false;
+          pickerStatus(form, T.maxQuestions);
+          break;
+        }
+        if (input.checked) draft.selected.set(row.key, row);
+        else draft.selected.delete(row.key);
+        if (form.elements.onlyPicked.checked) {
+          drawPicker(form);
+          (form.querySelector('input[name="pickQuestion"]') || form.elements.onlyPicked).focus();
+        } else pickerStatus(form);
+        break;
+      }
       case 'week': week = Number(input.value); visible = 12; render(); app.querySelector('[name="week"]').focus(); break;
       case 'classroom': selectedClass = input.value; render(); app.querySelector('[name="classroom"]').focus(); break;
       case 'filter': filter = input.value; render(); app.querySelector('[name="filter"]').focus(); break;
@@ -331,6 +559,28 @@
         app.querySelector(edit ? '[name="due"]' : '[name="lesson"]').focus();
         break;
       case 'close-edit': edit = undefined; render(); app.querySelector('[data-act="assign"], [data-act="refresh"]').focus(); break;
+      case 'more-questions': {
+        const form = control.form, draft = draftFor(form), firstNew = draft.limit;
+        draft.limit += QUESTION_PAGE;
+        drawPicker(form);
+        form.querySelector(`input[name="pickQuestion"][value="${firstNew}"]`)?.focus();
+        break;
+      }
+      case 'retry-questions': {
+        const form = control.form;
+        if (draftFor(form).bank) loadPaperTopic(form);
+        else topics(form);
+        break;
+      }
+      case 'back-to-editor': backToEditor(control.form); break;
+      case 'print-preview':
+        if (preview?.form === control.form && preview.recipient === current) window.lmFamilyPaper.print(preview.printable);
+        break;
+      case 'confirm-paper':
+        if (preview?.form === control.form && preview.recipient === current) {
+          await mutate('assign', preview.body, control.form.querySelector('[data-preview-status]'));
+        }
+        break;
       case 'cancel':
         if (window.confirm(T.cancelConfirm)) await mutate('cancel', { id: control.dataset.id });
         break;
@@ -345,15 +595,14 @@
       case 'more': visible += 12; render(); app.querySelector('.pa-table tbody tr:nth-child(' + (visible - 11) + ')')?.scrollIntoView({ block: 'nearest' }); break;
     }
   });
-  async function mutate(action, body) {
+  async function mutate(action, body, message = app.querySelector('.pa-status')) {
     busy = true;
-    app.querySelectorAll('button, select').forEach((control) => { control.disabled = true; });
-    const message = app.querySelector('[role="status"]');
+    lockControls(true);
     message.textContent = T.load;
     const outcome = await post(action, { code: current.code, ...body });
     if (outcome.error && outcome.error !== 'no_family') {
       busy = false;
-      app.querySelectorAll('button, select').forEach((control) => { control.disabled = false; });
+      lockControls(false);
       message.textContent = T[outcome.error] || T.network;
       return;
     }
@@ -366,17 +615,22 @@
     if (busy) return;
     const form = event.target, fields = new FormData(form);
     if (form.id === 'pa-assignment') {
+      if (preview?.form === form) return;
       const payload = { id: edit, lesson: fields.get('lesson'), due: fields.get('due'), note: fields.get('note'), kind: fields.get('kind') };
       if (payload.kind && payload.kind !== 'lesson') {
-        const grade = fields.get('paperGrade'), bank = banks.get(grade), topic = fields.get('topic');
-        const count = Number(fields.get('count'));
-        if (!bank || topic === null) { app.querySelector('.pa-status').textContent = T.paperError; return; }
-        try { payload.items = chooseItems(bank, bank.chapters[Number(topic)], count); }
-        catch (error) { app.querySelector('.pa-status').textContent = error.message; return; }
-        payload.title = fields.get('title');
+        if (!form.reportValidity()) return;
+        let rows;
+        try { rows = chooseItems(form, Number(fields.get('count'))); }
+        catch (error) { pickerStatus(form, error.message); return; }
+        payload.items = rows.map(({ item: { y, q, o, k, x, c, v } }) => ({ y, q, o, k, x, c, v }));
+        payload.title = fields.get('title').trim();
+        if (!payload.title) { pickerStatus(form, T.bad_name); form.elements.title.focus(); return; }
         payload.duration_min = fields.get('duration');
-        current.grade = grade;
+        payload.request_id = Array.from(crypto.getRandomValues(new Uint8Array(12)), (byte) => byte.toString(16).padStart(2, '0')).join('');
+        current.grade = fields.get('paperGrade');
         remember();
+        showPreview(form, payload, rows);
+        return;
       }
       await mutate(edit ? 'edit' : 'assign', payload);
       return;
@@ -385,12 +639,12 @@
     const message = app.querySelector('[role="status"]');
     if (!validCode(code)) { message.textContent = T.bad_parent_code; return; }
     busy = true;
-    app.querySelectorAll('button, select').forEach((control) => { control.disabled = true; });
+    lockControls(true);
     message.textContent = T.load;
     const [data] = await Promise.all([post('view', { code }), loadCatalog()]);
     busy = false;
     if (data.error) {
-      app.querySelectorAll('button, select').forEach((control) => { control.disabled = false; });
+      lockControls(false);
       message.textContent = T[data.error] || T.network;
       return;
     }

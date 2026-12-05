@@ -58,10 +58,12 @@
   function print(paper) {
     const host = document.createElement('section');
     host.id = 'pa-print';
-    host.innerHTML = '<h1>' + esc(paper.title) + '</h1>' + questions(paper.items, {}, false);
+    host.innerHTML = '<h1>' + esc(paper.title) + '</h1>' +
+      (paper.summary ? '<p>' + esc(paper.summary) + '</p>' : '') +
+      (paper.note ? '<p class="pa-preview-note">' + esc(paper.note) + '</p>' : '') + questions(paper.items, {}, false);
     document.body.append(host);
     window.addEventListener('afterprint', () => host.remove(), { once: true });
     window.print();
   }
-  window.lmFamilyPaper = { questions, answers, print };
+  window.lmFamilyPaper = { format, questions, answers, print };
 })();

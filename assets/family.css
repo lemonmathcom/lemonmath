@@ -33,6 +33,25 @@
 .pa-form fieldset, .pa-paper fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
 .pa-form fieldset > p, .pa-form fieldset > label + label { margin-bottom: .65rem; }
 .pa-form fieldset > .pa-form-grid + label { margin-top: .65rem; }
+.pa-form [data-pa-editor]:not([hidden]) { display: grid; gap: .75rem; }
+.pa-form [data-kind="paper"] > .pa-form-grid + .pa-form-grid { margin-top: .6rem; }
+.pa-form :is([data-pa-match], [data-pa-manual], [data-pa-random]) { margin-top: .55rem; }
+.pa-picker-list { list-style: none; margin: .6rem 0; padding: 0; display: grid; gap: .35rem; }
+.pa-choice { border: 1px solid var(--line); border-radius: .55rem; padding: .55rem .65rem; background: var(--surface); }
+.pa-choice:has(input:checked) { border-color: var(--link); }
+.pa-choice > label { grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: .6rem; cursor: pointer; }
+.pa-choice > label input { margin: .35rem .15rem; }
+.pa-choice .pa-meta { display: block; font-weight: 650; }
+.pa-choice .pa-question-stem { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-weight: 600; }
+.pa-choice details { margin: .3rem 0 0 1.7rem; }
+.pa-choice summary { font-size: .9rem; }
+.pa-choice .pa-questions { list-style: none; padding-inline-start: 0; margin: .3rem 0 0; }
+.pa-choice .pa-question { margin: 0; padding: 0; }
+.pa-preview .pa-paper { background: var(--surface); }
+.pa-preview .pa-paper h4 { margin: 0 0 .45rem; font: 800 1.3rem var(--head); }
+.pa-preview-note { white-space: pre-wrap; }
+.pa-preview [data-preview-status]:not(:empty) { padding-block: .65rem; }
+.pa-preview .pa-actions { margin-top: .8rem; }
 .pa-class-form { grid-template-columns: minmax(0, 3fr) minmax(8rem, 1fr); }
 .pa-form label, .pa-select { display: grid; gap: .25rem; font-weight: 800; min-width: 0; }
 .pa-form .pa-check { display: flex; align-items: center; gap: .45rem; font-weight: 600; }

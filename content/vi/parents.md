@@ -26,7 +26,7 @@ Trang [Hành trình học của tôi](../hanh-trinh/) cho biết con nên học 
 
 Để theo dõi từ thiết bị của bố mẹ, trên máy con hãy lưu hành trình bằng mã học tập, rồi vào **Bài bố mẹ giao** và tạo **mã phụ huynh**. Nhập mã đó ở đầu trang này. Mỗi con có một mã riêng. Con có thể đổi mã hoặc ngừng chia sẻ trong Hành trình học.
 
-Trong **Giao bài**, chọn con rồi chọn **Bài học có sẵn**, **Phiếu bài tập** hoặc **Bài kiểm tra có thời gian**. Khi tạo phiếu hay đề, bố mẹ chọn lớp, chủ đề, số câu và hạn nộp. Đề kiểm tra có thêm thời lượng làm bài. Bố mẹ có thể in phiếu hoặc đề sau khi giao. Con mở bài từ **Hành trình học** để làm và nhận điểm. Mỗi tuần, hãy chọn một bài cần ôn để xem cùng con và một kết quả cụ thể để khen.
+Trong **Giao bài**, chọn con rồi chọn **Bài học có sẵn**, **Phiếu bài tập** hoặc **Bài kiểm tra có thời gian**. Khi tạo phiếu hay đề, bố mẹ chọn lớp, chủ đề và mức độ, rồi tự chọn từng câu hoặc để Lemonmath chọn ngẫu nhiên. Bấm **Xem trước** để kiểm tra người nhận, nội dung và hạn nộp. Bố mẹ có thể in bản xem trước hoặc quay lại chỉnh sửa rồi mới giao. Con mở **Hành trình học** để làm bài và nhận điểm.
 
 Nếu thầy cô giao bài qua Lemonmath, con có thể mở **Chia sẻ kết quả lớp học** trong Hành trình học. Con nhập mã học sinh hoặc dán đường dẫn kết quả cá nhân, rồi dùng PIN 4 số và xác nhận đồng ý chia sẻ. Bố mẹ xem điểm kiểm tra, tỉ lệ nộp bài và bài quá hạn ở mục **Kết quả từ lớp học**. Con có thể gỡ liên kết bất cứ lúc nào.
 

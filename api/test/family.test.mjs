@@ -132,9 +132,12 @@ test('siblings receive separate worksheets and timed tests which are marked on t
   const items = [{ y: 'mc', q: 'Mỗi tuần có bao nhiêu ngày?', o: ['5', '6', '7', '8'], k: 'C' }];
   const testItems = [{ y: 'sa', q: 'Tính 1/2 + 1/2', k: '1' }];
   const due = '2026-12-05';
-  await post('family/assign', { code: first.parent, kind: 'worksheet', title: 'Phiếu lớp 3', due, items });
+  const worksheetBody = { code: first.parent, kind: 'worksheet', title: 'Phiếu lớp 3', due, items, request_id: 'a'.repeat(24) };
+  await Promise.all([post('family/assign', worksheetBody), post('family/assign', worksheetBody)]);
   await post('family/assign', { code: second.parent, kind: 'family-test', title: 'Kiểm tra lớp 6', due, items: testItems, duration_min: 5 });
-  const [worksheet] = (await post('family/inbox', { code: first.student })).work;
+  const firstInbox = await post('family/inbox', { code: first.student });
+  assert.equal(firstInbox.work.length, 1);
+  const [worksheet] = firstInbox.work;
   const [exam] = (await post('family/inbox', { code: second.student })).work;
   await post('family/paper-open', { code: first.student, id: exam.id }, 404);
   await post('family/paper-preview', { code: first.parent, id: exam.id }, 404);
