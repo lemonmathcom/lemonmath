@@ -1829,7 +1829,7 @@
       };
       const options = {
         sheet: makeSheet(questions, { ...draft, solutions: mode !== 'student' }),
-        mode, qr: qr?.cloneNode(true), title: draft.title, styleMath: drawMath, layoutWorksheet, signal: run.signal,
+        mode, qr: qr?.cloneNode(true), title: draft.title, layoutWorksheet, signal: run.signal,
         imageProxy: root.dataset.pdfImageProxy, footer,
         onStage: (stage) => {
           if (!run.signal.aborted) draftFeedback(preview, stage === 'questions' ? T.print.exportQuestions : T.print.exportAnswers);

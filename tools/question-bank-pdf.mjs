@@ -4,8 +4,8 @@ const mmPerPixel = 25.4 / 96;
 const margin = { top: 10, side: 11, bottom: 21 };
 const contentWidth = 210 - 2 * margin.side;
 
-async function prepareSheet(sheet, styleMath, imageProxy, imageBlobs, signal) {
-  styleMath(sheet);
+async function prepareSheet(sheet, imageProxy, imageBlobs, signal) {
+  if (window.katex) sheet.querySelectorAll('.tex').forEach(window.lmDocument.renderExportMath);
   const images = [...sheet.querySelectorAll('img')];
   const requestSignal = AbortSignal.any?.([signal, AbortSignal.timeout(25000)]) || signal;
   const loads = images.map(async (image) => {
@@ -134,7 +134,7 @@ async function fillPages(page, blocks, flush, overflows) {
   }
 }
 
-async function renderWorksheetPdfs({ sheet, qr, mode, title, styleMath, layoutWorksheet, signal, imageProxy, onStage, footer }) {
+async function renderWorksheetPdfs({ sheet, qr, mode, title, layoutWorksheet, signal, imageProxy, onStage, footer }) {
   const contentHeight = 297 - margin.top - margin.bottom;
   const overflows = (page) => renderedHeight(page) * mmPerPixel > contentHeight;
   const { PDF, shot } = await window.lmDocument.pdfLibraries();
@@ -152,7 +152,7 @@ async function renderWorksheetPdfs({ sheet, qr, mode, title, styleMath, layoutWo
   const imageBlobs = new Map();
   try {
     if (qr) sheet.append(qr);
-    await prepareSheet(sheet, styleMath, imageProxy, imageBlobs, signal);
+    await prepareSheet(sheet, imageProxy, imageBlobs, signal);
     layoutWorksheet?.(sheet);
     qr?.remove();
     const solutions = sheet.querySelector(':scope > .qb-sheet-solutions');
@@ -187,7 +187,7 @@ async function renderWorksheetPdfs({ sheet, qr, mode, title, styleMath, layoutWo
     if (footer) {
       for (const file of [student, teacher]) {
         signal.throwIfAborted();
-        if (file) await window.lmDocument.addPdfFooters(file.pdf, footer);
+        if (file) await window.lmDocument.addPdfFooters(file.pdf, footer, getComputedStyle(page));
       }
     }
     return { student, teacher };

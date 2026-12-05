@@ -39,7 +39,7 @@
   function drawMath(root) {
     if (!window.katex) return;
     Array.prototype.slice.call(root.querySelectorAll('.tex')).forEach(function (s) {
-      try { window.katex.render(s.textContent, s, { displayMode: s.hasAttribute('data-d'), throwOnError: false, strict: 'ignore' }); s.classList.remove('tex'); } catch (e) {}
+      try { window.lmDocument.renderExportMath(s); } catch (e) {}
     });
   }
   // fonts used for the first time (KaTeX's, the heading font) change line heights: lay out only once they are in

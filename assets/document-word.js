@@ -380,6 +380,7 @@ function documentBody(sections, images, optionColumns, tableWidths) {
 
 const paperFont = 'Schola Print';
 const fallbackFont = 'Times New Roman';
+const bodySize = 24;
 const fontFaces = [
   ['Regular', 'regular'],
   ['Bold', 'bold'],
@@ -411,7 +412,7 @@ async function embeddedFonts() {
 function styles(language, font) {
   const heading = (id, name, size) => `<w:style w:type="paragraph" w:styleId="${id}"><w:name w:val="${name}"/><w:basedOn w:val="Normal"/><w:pPr><w:keepNext/><w:spacing w:before="120" w:after="80"/></w:pPr><w:rPr><w:b/><w:sz w:val="${size}"/></w:rPr></w:style>`;
   return `${xml}<w:styles xmlns:w="${word}"><w:docDefaults><w:rPrDefault><w:rPr>
-    <w:rFonts w:ascii="${font}" w:hAnsi="${font}" w:cs="${font}"/><w:sz w:val="24"/><w:lang w:val="${language === 'vi' ? 'vi-VN' : 'en-GB'}"/>
+    <w:rFonts w:ascii="${font}" w:hAnsi="${font}" w:cs="${font}"/><w:sz w:val="${bodySize}"/><w:lang w:val="${language === 'vi' ? 'vi-VN' : 'en-GB'}"/>
     </w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:keepLines/><w:spacing w:after="45" w:line="306" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults>
     <w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style>
     ${heading('Title', 'Title', 34)}${heading('Heading1', 'heading 1', 28)}${heading('Heading2', 'heading 2', 24)}</w:styles>`;
@@ -432,11 +433,11 @@ async function footerAssets(info, firstId) {
   };
 }
 
-function footer(info, { logo, qr }, code) {
+function footer(info, { logo, qr }, code, font) {
   const vi = info.language === 'vi';
   const small = { font: 'Arial', size: 16, color: '555555' };
   const link = (content) => `<w:hyperlink r:id="rIdSource">${content}</w:hyperlink>`;
-  const main = run('lemonmath.com', { ...small, bold: true, size: 20, color: '202124' }) +
+  const main = run('lemonmath.com', { font, bold: true, size: bodySize, color: '202124' }) +
     run(' · ' + info.prompt, small) + link(run(info.label, { ...small, bold: true, color: '125631' }));
   const numbers = run(vi ? 'Trang ' : 'Page ', small) + field('PAGE', small) + run('/', small) + field('SECTIONPAGES', small);
   const examCode = code ? run((vi ? 'Mã đề thi ' : 'Test code ') + code, small) : '';
@@ -476,12 +477,14 @@ export async function makeDocx(sections, { language = document.documentElement.l
   const footerImages = brand ? [brand.logo, brand.qr].filter(Boolean) : [];
   for (const image of footerImages) media[`word/media/image${image.id}.png`] = image.bytes;
   const footerRels = info && `<Relationships xmlns="${packageRels}"><Relationship Id="rIdSource" Type="${officeRels}/hyperlink" Target="${escape(info.url)}" TargetMode="External"/>${footerImages.map(({ id }) => `<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`).join('')}</Relationships>`;
+  const fonts = await fontsReady;
+  const font = fonts ? paperFont : fallbackFont;
   const footers = documentBody(sections, images, optionColumns, tableWidths).map((body, index) => {
     const n = index + 1;
     let reference = '', type = '';
     if (info) {
       const code = sections[index].find((node) => node.hasAttribute('data-exam-code'))?.getAttribute('data-exam-code');
-      media[`word/footer${n}.xml`] = strToU8(footer(info, brand, code));
+      media[`word/footer${n}.xml`] = strToU8(footer(info, brand, code, font));
       media[`word/_rels/footer${n}.xml.rels`] = strToU8(footerRels);
       relationships.push(`<Relationship Id="rIdFooter${n}" Type="${officeRels}/footer" Target="footer${n}.xml"/>`);
       reference = `<w:footerReference w:type="default" r:id="rIdFooter${n}"/>`;
@@ -490,7 +493,6 @@ export async function makeDocx(sections, { language = document.documentElement.l
     const props = `<w:sectPr>${reference}<w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="454" w:right="624" w:bottom="1345" w:left="624" w:header="0" w:footer="270" w:gutter="0"/><w:pgNumType w:start="1"/></w:sectPr>`;
     return { body: body + (n === sections.length ? props : `<w:p><w:pPr>${props}</w:pPr></w:p>`), type };
   });
-  const fonts = await fontsReady;
   const fontType = fonts ? '<Default Extension="odttf" ContentType="application/vnd.openxmlformats-officedocument.obfuscatedFont"/>' : '';
   const fontTableType = fonts ? '<Override PartName="/word/fontTable.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml"/>' : '';
   if (fonts) relationships.push(`<Relationship Id="rIdFontTable" Type="${officeRels}/fontTable" Target="fontTable.xml"/>`);
@@ -498,7 +500,7 @@ export async function makeDocx(sections, { language = document.documentElement.l
     '[Content_Types].xml': `<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="png" ContentType="image/png"/>${fontType}<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>${fontTableType}${footers.map((page) => page.type).join('')}</Types>`,
     '_rels/.rels': `<Relationships xmlns="${packageRels}"><Relationship Id="rId1" Type="${officeRels}/officeDocument" Target="word/document.xml"/></Relationships>`,
     'word/_rels/document.xml.rels': `<Relationships xmlns="${packageRels}"><Relationship Id="rIdStyles" Type="${officeRels}/styles" Target="styles.xml"/>${relationships.join('')}</Relationships>`,
-    'word/styles.xml': styles(language, fonts ? paperFont : fallbackFont),
+    'word/styles.xml': styles(language, font),
     'word/document.xml': `${xml}<w:document xmlns:w="${word}" xmlns:m="${math}" xmlns:r="${officeRels}" xmlns:a="${drawing}" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><w:body>${footers.map((page) => page.body).join('')}</w:body></w:document>`
   };
   for (const [name, contents] of Object.entries(parts)) media[name] = strToU8(contents);

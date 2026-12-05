@@ -199,8 +199,11 @@
         add(school, 'em', '\u00a0');
         school.lastElementChild.className = 'lm-doc-page-count';
       }
-      add(exam, 'strong', (details('examName') || title).toLocaleUpperCase(language));
-      if (details('examName') && details('examName').toLocaleLowerCase(language) !== title.toLocaleLowerCase(language)) add(exam, 'strong', title);
+      const examName = details('examName').trim().toLocaleUpperCase(language);
+      const titleUpper = title.trim().toLocaleUpperCase(language);
+      const genericTitle = showKind && kind === 'test' ? labels.test : '';
+      if ((examName || titleUpper) !== genericTitle) add(exam, 'strong', examName || titleUpper);
+      if (examName && examName !== titleUpper && titleUpper !== genericTitle) add(exam, 'strong', title);
       const subject = details('subject') || (kind === 'test' ? (isVi ? 'Toán' : 'Mathematics') : '');
       const lines = [subject && `${labels.subject}: ${subject.toLocaleUpperCase(language)}`, details('grade') && `${labels.grade}: ${details('grade')}`];
       add(exam, 'strong', lines.filter(Boolean).join(' – '));
@@ -317,11 +320,12 @@
     markSvg ||= fetch(info.logo).then((response) => response.ok ? response.text() : '').catch(() => '');
     const mark = (await markSvg).replace('<svg ', '<svg x="0" y="3.5" width="9" height="9" ');
     const qr = foot.querySelector('.lm-doc-footer-qr img')?.src;
-    const xml = (text) => text.replace(/[<&>]/g, (character) => ({ '<': '&lt;', '&': '&amp;', '>': '&gt;' })[character]);
+    const xml = (text) => text.replace(/[<&>"]/g, (character) => ({ '<': '&lt;', '&': '&amp;', '>': '&gt;', '"': '&quot;' })[character]);
+    const { fontFamily, fontSize } = getComputedStyle(foot.querySelector('.lm-doc-footer-main strong'));
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="16mm" viewBox="0 0 188 16">
       <path d="M0 .1H188" stroke="#ccc" stroke-width=".2"/>${mark}
       <g fill="#555" font-family="Arial, sans-serif" font-size="2.82">
-        <text x="11" y="4.8"><tspan fill="#202124" font-size="3.53" font-weight="bold">lemonmath.com</tspan><tspan> · ${xml(info.prompt)}</tspan><tspan fill="#125631" font-weight="bold">${xml(info.label)}</tspan></text>
+        <text x="11" y="4.8"><tspan fill="#202124" font-family="${xml(fontFamily)}" font-size="${parseFloat(fontSize) * 25.4 / 96}" font-weight="bold">lemonmath.com</tspan><tspan> · ${xml(info.prompt)}</tspan><tspan fill="#125631" font-weight="bold">${xml(info.label)}</tspan></text>
         <text x="11" y="8.3">${xml(info.note)}</text>
       </g>${qr ? `<image x="173" y=".5" width="15" height="15" href="${qr}"/>` : ''}</svg>`;
     const asset = `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
@@ -360,7 +364,7 @@
     return pageFooterReady;
   }
 
-  async function footerPicture(info, width = 188, index, count) {
+  async function footerPicture(info, width = 188, index, count, typography) {
     const { shot } = await pdfLibraries();
     const { foot, ready } = footerElement(info, index, count, '', width);
     const stage = document.createElement('div');
@@ -368,15 +372,19 @@
     stage.setAttribute('aria-hidden', 'true');
     stage.append(foot);
     foot.style.width = `${width}mm`;
+    if (typography) {
+      foot.style.setProperty('--lm-footer-brand-font', typography.fontFamily);
+      foot.style.setProperty('--lm-footer-brand-size', typography.fontSize);
+    }
     document.body.append(stage);
     try {
-      await ready;
+      await Promise.all([ready, document.fonts.ready]);
       return await shot(foot, { scale: 3, backgroundColor: '#fff', logging: false,
         ignoreElements: (element) => element.parentElement === document.body && element !== stage });
     } finally { stage.remove(); }
   }
 
-  async function addPdfFooters(pdf, info) {
+  async function addPdfFooters(pdf, info, typography) {
     const count = pdf.getNumberOfPages();
     const pictures = new Map();
     for (let index = 1; index <= count; index++) {
@@ -384,7 +392,7 @@
       const width = pdf.internal.pageSize.getWidth() - 22;
       const top = pdf.internal.pageSize.getHeight() - 21;
       if (!pictures.has(width)) {
-        const canvas = await footerPicture(info, width);
+        const canvas = await footerPicture(info, width, undefined, undefined, typography);
         pictures.set(width, canvas.toDataURL('image/png'));
         canvas.width = canvas.height = 0;
       }
@@ -402,6 +410,15 @@
       const host = link.hostname;
       if (host === location.hostname || host === 'lemonmath.com' || host?.endsWith('.lemonmath.com')) link.removeAttribute('href');
     }
+  }
+
+  function renderExportMath(tex) {
+    window.katex.render(tex.textContent, tex, {
+      displayMode: tex.hasAttribute('data-d'), throwOnError: false, strict: 'ignore', trust: false,
+      // The PDF canvas drops KaTeX's compact vector accent. It paints the stretchy arrow correctly.
+      macros: { '\\vec': '\\overrightarrow' }
+    });
+    tex.classList.remove('tex');
   }
 
   async function frameFooters(frameDocument, pages, info, width) {
@@ -463,5 +480,5 @@
   for (const button of document.querySelectorAll('.print-lesson, .foot-print')) button.after(footerToggle());
   preparePageFooter();
   window.lmDocument = { settings, editor, applyHeader, pageCount, pageLabel, removeSiteLinks, pdfLibraries, downloadWord,
-    footerToggle, footerInfo, footerElement, footerPicture, addPdfFooters, frameFooters, printFooter, pageFooterReady: () => pageFooterReady, text: T };
+    footerToggle, footerInfo, footerElement, footerPicture, addPdfFooters, frameFooters, printFooter, renderExportMath, pageFooterReady: () => pageFooterReady, text: T };
 })();
