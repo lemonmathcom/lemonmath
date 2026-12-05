@@ -5,7 +5,7 @@ const katex = require('katex');
 const { esc, render } = require('./render.js');
 const { exams: originalExams } = require('../data/question-bank-exams.json');
 const vietnamExams = require('../data/question-bank-vietnam.json');
-const { mockPages, topicPools, mockTitle, hasMock } = require('./vietnam-mock-exams.js');
+const { mockPages, topicPools, generatedMockPools, mockTitle, hasMock } = require('./vietnam-mock-exams.js');
 const mockTopics = require('../data/exam-mock-topics.json');
 const { collection, collectionId, collectionTitle } = require('./vietnam-math-bank.js');
 
@@ -149,7 +149,8 @@ function examBankPages(lang, root, examRoot, journeyUrl) {
       esc(collectionLead) + '</p></div></header><div class="prose">' +
       linkList(Object.entries(collection).map(([id,topics]) => link(root + id + '/#' + collectionId,
         vietnamById.get(id).title[lang]) + ' · ' + esc(labels.count(questionCount({topics}))))) +
-      '<p>' + link(root + 'de-thi-thu/#luyen-theo-dang', lang === 'vi' ? 'Luyện theo dạng có chấm điểm' : 'Practise by topic with automatic marking') +
+      '<p>' + link(root + 'de-thi-thu/#tao-de-tu-ngan-hang', lang === 'vi' ? 'Tạo đề thi thử từ ngân hàng' : 'Create a mock exam from the bank') + ' · ' +
+      link(root + 'de-thi-thu/#luyen-theo-dang', lang === 'vi' ? 'Luyện theo dạng có chấm điểm' : 'Practise by topic with automatic marking') +
       '</p></div>'
   });
 
@@ -198,5 +199,6 @@ function examBankPages(lang, root, examRoot, journeyUrl) {
 
 module.exports = {
   examBankPages, examBankTitle: (lang) => WORDS[lang].title, collectionId, collectionTitle,
-  examTopicPools: (lang, root) => topicPools(lang, root, WORDS[lang], bankQuestion, practiceBank, markdown)
+  examTopicPools: (lang, root) => topicPools(lang, root, WORDS[lang], bankQuestion, practiceBank, markdown),
+  examGeneratedPools: (lang, root) => generatedMockPools(lang, root, markdown, collection)
 };

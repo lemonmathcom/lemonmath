@@ -34,7 +34,7 @@ const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxC
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const practiceBank = require('./practice-bank.js');
 const { journeyDiagnostic } = require('./journey-diagnostic.js');
-const { examBankPages, examBankTitle, examTopicPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
+const { examBankPages, examBankTitle, examTopicPools, examGeneratedPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
 
@@ -698,11 +698,12 @@ function writeExamBank(lang) {
     'tools/vietnam-math-bank.js', 'tools/vietnam-math-models.js'];
   const bankLastmod = maxDay(bankFiles.map((file) => isoDay(gitDate(file))));
   const mockScript = 'assets/vietnam-mock-exam.js', mockStyle = 'assets/vietnam-mock-exam.css';
+  const generatorScript = 'assets/vietnam-mock-generator.js';
   const historyScript = 'assets/vietnam-mock-history.js';
   const roadmapScript = 'assets/vietnam-mock-roadmap.js';
   const weeklyScript = 'assets/vietnam-mock-weekly.js';
   const mockFiles = ['data/exam-mock-vietnam.json', 'data/exam-mock-topics.json', 'tools/vietnam-mock-exams.js',
-    mockScript, mockStyle, historyScript, roadmapScript, weeklyScript];
+    mockScript, generatorScript, mockStyle, historyScript, roadmapScript, weeklyScript];
   const mockLastmod = maxDay([bankLastmod, ...mockFiles.map((file) => isoDay(gitDate(file)))]);
   const journeyUrl = API_URL ? '/' + journeyDir(lang) + '/#jr-save' : '';
   for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/', journeyUrl)) {
@@ -710,7 +711,7 @@ function writeExamBank(lang) {
     put(lang, d, alt, shell({
       lang, dir: d, altDir: alt, title: seoTitle(page.title), description: page.description,
       body: page.body, level: 'exam', math: true, wide: true,
-      scripts: page.online ? ['assets/katex/katex.min.js', 'assets/vendor/dompurify/purify.min.js', roadmapScript, historyScript, mockScript] :
+      scripts: page.online ? ['assets/katex/katex.min.js', 'assets/vendor/dompurify/purify.min.js', roadmapScript, historyScript, generatorScript, mockScript] :
         page.history ? [roadmapScript, weeklyScript, historyScript] : [],
       styles: page.online || page.history ? [mockStyle] : []
     }), page.suffix.includes('de-thi-thu') ? mockLastmod : bankLastmod);
@@ -719,6 +720,11 @@ function writeExamBank(lang) {
   fs.mkdirSync(topicDir, { recursive: true });
   for (const [topic, questions] of Object.entries(examTopicPools(lang, '/' + dir + '/'))) {
     fs.writeFileSync(path.join(topicDir, topic + '.json'), JSON.stringify(questions));
+  }
+  const generatedDir = path.join(OUT, dir, 'tao-de');
+  fs.mkdirSync(generatedDir, { recursive: true });
+  for (const [exam, pool] of Object.entries(examGeneratedPools(lang, '/' + dir + '/'))) {
+    fs.writeFileSync(path.join(generatedDir, exam + '.json'), JSON.stringify(pool));
   }
 }
 

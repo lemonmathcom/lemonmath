@@ -1,4 +1,4 @@
-(() => {
+(async () => {
   'use strict';
 
   const exam = document.querySelector('[data-mock-exam]');
@@ -37,7 +37,10 @@
     roadmap: 'Xem lộ trình ôn', topicLevel: ['Củng cố', 'Nâng cao'],
     levelRule: 'Hai lượt củng cố liên tiếp đạt từ 80% sẽ mở bộ nâng cao cho dạng này.',
     advancedRule: 'Bộ luyện ưu tiên câu nâng cao. Nếu đạt dưới 65%, lượt sau sẽ quay về củng cố.',
-    promoted: 'Bạn đã mở mức nâng cao cho dạng này.', resetLevel: 'Lượt tiếp theo sẽ củng cố lại dạng này.'
+    promoted: 'Bạn đã mở mức nâng cao cho dạng này.', resetLevel: 'Lượt tiếp theo sẽ củng cố lại dạng này.',
+    generating: 'Đang ghép đề theo cấu trúc kỳ thi…', generated: 'Đề mới từ ngân hàng câu hỏi',
+    generateFailed: 'Chưa tạo được đề. Hãy kiểm tra kết nối và thử lại.', generateAgain: 'Tạo đề khác',
+    generateRetry: 'Thử tạo lại', fixedPaper: 'Mở đề mẫu'
   } : {
     result: 'Exam results', submitted: 'Your exam was submitted.', expired: 'Time is up. Your exam was submitted automatically.',
     progress: (done, total) => `${done}/${total} questions complete`,
@@ -70,9 +73,48 @@
     roadmap: 'View study plan', topicLevel: ['Consolidation', 'Advanced'],
     levelRule: 'Two consecutive consolidation sets at 80% or higher unlock advanced practice for this topic.',
     advancedRule: 'This set prioritises advanced questions. A score below 65% moves the next set back to consolidation.',
-    promoted: 'You unlocked advanced practice for this topic.', resetLevel: 'The next set will consolidate this topic.'
+    promoted: 'You unlocked advanced practice for this topic.', resetLevel: 'The next set will consolidate this topic.',
+    generating: 'Assembling a mock in the exam format…', generated: 'New mock from the question bank',
+    generateFailed: 'Could not create the mock. Check your connection and try again.', generateAgain: 'Create another mock',
+    generateRetry: 'Try again', fixedPaper: 'Open the sample mock'
   };
   const query = (name) => exam.querySelector(`[data-mock-${name}]`);
+  const params = new URLSearchParams(location.search);
+  const archiveId = params.get('lan-lam');
+  const retryMode = params.get('luyen');
+  const topicMode = params.get('dang');
+  const generateMode = !archiveId && !topicMode && params.get('tao-de');
+  function newMockUrl(another = false) {
+    const url = new URL(location.pathname, location.href);
+    url.searchParams.set('tao-de', another ? 'moi' : '1');
+    return url;
+  }
+  let generatedQuestions;
+  if (generateMode) {
+    const live = query('live');
+    const status = query('generate-status');
+    live.hidden = true;
+    query('generate-link').hidden = true;
+    status.hidden = false;
+    status.textContent = L.generating;
+    try {
+      const generated = await window.lmMockGenerator.load(exam, generateMode);
+      const paper = window.lmMockGenerator.render(generated.draw, vi, (html) => snapshotMarkup(html, false));
+      const content = query('questions');
+      const numberHint = document.getElementById('mock-number-hint');
+      content.replaceChildren(numberHint, paper.questions);
+      generatedQuestions = content.innerHTML;
+      query('keys').textContent = JSON.stringify(paper.specs);
+      query('review').content.replaceChildren(paper.review);
+      query('intro').prepend(element('h2', L.generated));
+      exam.dataset.revision = generated.revision;
+      status.hidden = true;
+      live.hidden = false;
+    } catch (_) {
+      status.replaceChildren(L.generateFailed, ' ', link(location.href, L.generateRetry), ' · ', link(location.pathname, L.fixedPaper));
+      return;
+    }
+  }
   const form = query('form');
   const intro = query('intro');
   const startButton = query('start');
@@ -93,10 +135,6 @@
   const questions = bindQuestions(form, specs);
   const historyHref = exam.querySelector('a[href$="#lich-su"]')?.href;
   const roadmapHref = exam.querySelector('a[href$="#lo-trinh"]')?.href;
-  const params = new URLSearchParams(location.search);
-  const archiveId = params.get('lan-lam');
-  const retryMode = params.get('luyen');
-  const topicMode = params.get('dang');
   const studyTopics = JSON.parse(query('study-topics')?.textContent || '{}');
   let attempt;
   let interval;
@@ -279,7 +317,7 @@
       paper = {
         id: record.paper, lang: document.documentElement.lang,
         specs: specs.map(({ no, type }) => ({ no, type })),
-        questions: questionContent.innerHTML + meta.outerHTML, solutions: review.innerHTML
+        questions: (generatedQuestions ?? questionContent.innerHTML) + meta.outerHTML, solutions: review.innerHTML
       };
     }
     const status = element('p', '');
@@ -294,6 +332,7 @@
     retry.className = 'btn btn-ghost';
     retry.addEventListener('click', start);
     actions.append(link('#dap-an', L.all), retry);
+    if (generateMode) actions.append(link(newMockUrl(true), L.generateAgain));
     if (historyHref) actions.append(link(historyHref, L.history));
     if (roadmapHref) actions.append(link(roadmapHref, L.roadmap));
     if (marks.some(lostMarks)) actions.append(link(attemptUrl(attempt.id, 'tap'), L.retryMisses));
@@ -329,6 +368,7 @@
     bottom.hidden = false;
     hint.hidden = false;
     progress.textContent = L.progress(attempt.answers.filter(complete).length, questions.length);
+    if (generateMode) renderMath(query('questions'));
     tick();
     if (!attempt.submitted) interval = setInterval(tick, 250);
   }
@@ -747,6 +787,7 @@
       questions: query('questions').cloneNode(true), solutions: review.content.cloneNode(true)
     };
     query('live').remove();
+    query('generate-link').hidden = true;
     target.append(element('p', L.loading), back);
     target.hidden = false;
     try {
@@ -780,6 +821,7 @@
       const actions = element('div', '');
       actions.className = 'mock-actions';
       actions.append(link('#dap-an', L.all), label ? link(topicUrl(record.topic), L.topicNext) : back);
+      if (!label) actions.append(link(newMockUrl(true), L.generateAgain));
       if (!record.topic && record.marks.some(lostMarks)) actions.append(link(attemptUrl(record.id, 'tap'), L.retryMisses));
       details.append(actions);
       target.replaceChildren(details, questionsNode, solutionsNode);
@@ -808,6 +850,7 @@
     return;
   }
   if (topicMode) {
+    query('generate-link').hidden = true;
     showTopic(topicMode);
     return;
   }
@@ -821,8 +864,12 @@
       attempt.id ||= crypto.randomUUID();
       attempt.submittedAt ||= attempt.expired ? attempt.deadline : Date.now();
       save();
+      if (generateMode) renderMath(query('questions'));
       renderResult(false);
-    } else if (Date.now() >= attempt.deadline) finish(true, false);
+    } else if (Date.now() >= attempt.deadline) {
+      if (generateMode) renderMath(query('questions'));
+      finish(true, false);
+    }
     else showActive();
   }
   startButton.hidden = false;

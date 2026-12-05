@@ -141,7 +141,8 @@ function buildCollection() {
     const outline = Object.keys(topics).filter((topic) => weighting.includes(topic));
     const weighted = shuffle([...outline,...weighting],draw);
     const groups = Object.fromEntries(outline.map((topic) => [topic, {
-      topic, title: { vi: 'Luyện thêm · ' + topics[topic].vi, en: 'Further practice · ' + topics[topic].en }, questions: []
+      topic, title: { vi: 'Luyện thêm · ' + topics[topic].vi, en: 'Further practice · ' + topics[topic].en },
+      questions: [], families: []
     }]));
     for (const [type,count] of Object.entries(formats)) {
       const complex = ['tf','multi','match'].includes(type);
@@ -151,13 +152,15 @@ function buildCollection() {
       const order = type === 'mc' ? [...shuffle(outline,draw),...choices] : choices;
       for (let attempt = 0; left > 0 && attempt < count*200; attempt++) {
         const topic = order[attempt % order.length];
-        const maker = models[topic][draw(models[topic].length)];
+        const family = draw(models[topic].length);
+        const maker = models[topic][family];
         const [premise, parts] = maker(draw(9)+2,draw(10)+2,draw(11)+2);
         if (seen.has(premise[0]) || (complex && parts.length !== 4) ||
             (type === 'match' && new Set(parts.map((part) => part.value)).size !== 4)) continue;
         const question = makeQuestion(exam,topic,type,premise,parts,draw);
         const group = groups[topic];
         group.questions.push({ no: group.questions.length+1, ...question });
+        group.families.push(topic + '-' + family);
         seen.add(premise[0]);
         left--;
       }

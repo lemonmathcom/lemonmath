@@ -5,6 +5,7 @@ const papers = require('../data/exam-mock-vietnam.json');
 const mockTopics = require('../data/exam-mock-topics.json');
 const { createHash } = require('node:crypto');
 const { slim } = require('./slim-math.js');
+const { selectPaper } = require('../assets/vietnam-mock-generator.js');
 
 const WORDS = {
   vi: {
@@ -24,7 +25,8 @@ const WORDS = {
     historyNote: 'Kết quả được lưu sau mỗi lần nộp, kể cả khi hết giờ. Chọn một kỳ thi để theo dõi điểm qua các lần làm.',
     syncNote: 'Dùng cùng một mã học tập trên các thiết bị để đồng bộ bài đã nộp, điểm và lời giải.',
     linkCode: 'Tạo hoặc nhập mã học tập', sync: 'Đồng bộ ngay', mistakes: 'Phân tích câu sai',
-    topicPractice: 'Luyện theo dạng Toán', roadmap: 'Lộ trình ôn'
+    topicPractice: 'Luyện theo dạng Toán', roadmap: 'Lộ trình ôn',
+    generate: 'Tạo đề mới từ 1.000 câu', generateFor: (exam) => 'Tạo đề mới · ' + exam
   },
   en: {
     title: 'Maths mock exams', paper: (exam) => 'Maths mock exam · ' + exam,
@@ -43,7 +45,8 @@ const WORDS = {
     historyNote: 'Results are saved when you submit or time runs out. Choose an exam to track your scores over time.',
     syncNote: 'Use the same learning code on your devices to sync submitted work, scores and solutions.',
     linkCode: 'Create or enter a learning code', sync: 'Sync now', mistakes: 'Mistake analysis',
-    topicPractice: 'Practise by topic', roadmap: 'Study plan'
+    topicPractice: 'Practise by topic', roadmap: 'Study plan',
+    generate: 'Create a new mock from the question bank', generateFor: (exam) => 'Create a new mock · ' + exam
   }
 };
 
@@ -294,8 +297,9 @@ function mockPage(paper, ctx) {
     (nav.length > 1 ? linkList(nav) : '') + '<p id="mock-number-hint" class="mock-number-hint">' + esc(L.numberHint) + '</p>' +
     questions + '</div><div data-mock-bottom>' + submit + '</div></form>';
   const historyUrl = root + 'de-thi-thu/?ky-thi=' + paper.id + '#lich-su';
+  const generatorUrl = root + paper.id + '/de-thi-thu/?tao-de=mo';
   return {
-    id: paper.id, name, suffix: paper.id + '/de-thi-thu', title, description: summary, online: true,
+    id: paper.id, name, suffix: paper.id + '/de-thi-thu', title, description: summary, online: true, generatorUrl,
     topics: {
       maxScore: specs.reduce((total, spec) => total + (spec.steps?.at(-1) || 0), 0),
       revisions: [revision, alternateRevision],
@@ -305,10 +309,13 @@ function mockPage(paper, ctx) {
     body: crumb(link(root + 'de-thi-thu/', L.title), link(root + paper.id + '/', name)) +
       '<header class="gradehead"><div><h1>' + esc(title) + '</h1><p class="lead">' + esc(summary) + '</p></div></header>' +
       '<div class="prose" data-mock-exam="' + paper.id + '" data-revision="' + revision + '" data-alternate-revision="' + alternateRevision +
-      '" data-minutes="' + minutes + '" data-topic-root="' + esc(root + 'luyen-theo-dang/') + '">' +
+      '" data-minutes="' + minutes + '" data-topic-root="' + esc(root + 'luyen-theo-dang/') +
+      '" data-generator-url="' + esc(root + 'tao-de/' + paper.id + '.json') + '">' +
       '<p>' + link(historyUrl, L.history) + ' · ' + link(historyUrl.replace('#lich-su', '#phan-tich'), L.mistakes) +
       ' · ' + link(historyUrl.replace('#lich-su', '#luyen-theo-dang'), L.topicPractice) +
-      ' · ' + link(historyUrl.replace('#lich-su', '#lo-trinh'), L.roadmap) + '</p><div data-mock-live>' +
+      ' · ' + link(historyUrl.replace('#lich-su', '#lo-trinh'), L.roadmap) + '</p>' +
+      '<p data-mock-generate-link><a class="btn btn-ghost" href="' + esc(generatorUrl) + '">' + esc(L.generate) + '</a></p>' +
+      '<p data-mock-generate-status role="status" hidden></p><div data-mock-live>' +
       part(paper.format[lang], 'format') + (['vact', 'tsa', 'h-sca'].includes(paper.id) ? '<p>' + esc(L.rawScore) + '</p>' : '') + form +
       '<script type="application/json" data-mock-keys>' + data + '</script><template data-mock-review>' +
       '<section data-mock-solutions id="dap-an"><h2>' + esc(L.solutions) + '</h2>' + answerKey + solutions + '</section></template></div>' +
@@ -344,9 +351,43 @@ function mockPages(ctx) {
       '</h1><p class="lead">' + esc(L.lead) + '</p></div></header><div class="prose">' +
       '<p>' + link('#lo-trinh', L.roadmap) + ' · ' + link('#lich-su', L.history) + ' · ' + link('#luyen-theo-dang', L.topicPractice) + '</p>' +
       '<p>' + collectionLink + '</p>' +
-      linkList(entries.map((paper) => link(root + paper.suffix + '/', paper.title) + ' · ' + esc(paper.description))) +
+      '<div id="tao-de-tu-ngan-hang">' +
+      linkList(entries.map((paper) => link(root + paper.suffix + '/', paper.title) + ' · ' + esc(paper.description) +
+        ' · ' + link(paper.generatorUrl, L.generateFor(paper.name)))) + '</div>' +
       history + '</div>'
   }, ...entries];
 }
 
-module.exports = { mockPages, topicPools, mockTitle: (lang) => WORDS[lang].title, hasMock: (id) => papers.some((paper) => paper.id === id) };
+function generatedMockPools(lang, root, markdown, collection) {
+  return Object.fromEntries(papers.map((paper) => {
+    const weights = {};
+    for (const topic of mockTopics.papers[paper.id].join(' ').split(' ')) weights[topic] = (weights[topic] || 0) + 1;
+    const pool = {
+      lang, exam: paper.id, firstNumber: paper.firstNumber || 1, weights,
+      sections: paper.sections.map(({ title, type, groups }) => ({
+        title: title[lang], type, groups: groups.map(({ passage, items }) => ({ count: items.length, shared: Boolean(passage) }))
+      })),
+      questions: Object.entries(collection[paper.id]).flatMap(([group, { topic, questions, families }]) =>
+        questions.map((q, index) => {
+          const ref = paper.id + '/' + group + '/' + q.no;
+          const item = q[lang];
+          const part = (value, field) => slim('<body>' + markdown(value, lang, ref + '/' + field) + '</body>', 0).html.slice(6, -7);
+          const { no, ...spec } = answerSpec({ ...q, no: 0 }, lang, paper);
+          const cut = q.type === 'mc' ? item.prompt.lastIndexOf('\n\n') : -1;
+          return {
+            ref, topic, family: families[index], spec,
+            context: cut < 0 ? '' : part(item.prompt.slice(0, cut), 'context'),
+            prompt: part(item.prompt.slice(cut < 0 ? 0 : cut + 2), 'prompt'),
+            fields: answerFields(q, { ...spec, no }, lang, part),
+            answer: item.answer,
+            solution: part('**' + (lang === 'vi' ? 'Đáp án' : 'Answer') + '** ' + item.answer, 'answer') + part(item.solution, 'solution'),
+            url: root + bankSource(ref)
+          };
+        }))
+    };
+    selectPaper(pool);
+    return [paper.id, pool];
+  }));
+}
+
+module.exports = { mockPages, topicPools, generatedMockPools, mockTitle: (lang) => WORDS[lang].title, hasMock: (id) => papers.some((paper) => paper.id === id) };
