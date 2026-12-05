@@ -122,13 +122,16 @@ function picture(image) {
     </pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r>`;
 }
 
-async function fourColumnOptions(sections) {
+async function measureWorksheetOptions(sections) {
   const lists = sections.flat().flatMap((block) => [...block.querySelectorAll('.qb-sheet-content > .qb-options')])
     .filter((list) => list.childElementCount === 4 && list.firstElementChild.firstElementChild?.textContent === 'A.');
-  if (!lists.length) return new Set();
+  const columns = new Map(), formulaImages = new Map();
+  if (!lists.length) return { columns, formulaImages };
 
   // Word's default table cell margins are 108 twips on each side.
-  const availableWidth = (contentWidth / 4 - 2 * 108) / 15; // 15 twips per CSS pixel.
+  const cellWidth = (count) => (contentWidth / count - 2 * 108) / 15;
+  // Allow room for the label and for Word's math font to be wider than KaTeX.
+  const mathWidth = (count) => (cellWidth(count) - 28) * .9;
   const stage = document.createElement('div');
   stage.className = 'qb-pdf-render';
   stage.inert = true;
@@ -145,14 +148,33 @@ async function fourColumnOptions(sections) {
     // Lay out the options so the worksheet font starts loading before measuring.
     stage.getBoundingClientRect();
     await document.fonts.ready;
-    return new Set(lists.filter((_, index) => [...copies[index].children].every((option) =>
-      option.getBoundingClientRect().width <= availableWidth && !option.querySelector('img,svg:not(.katex-html *)'))));
+    for (const [index, list] of lists.entries()) {
+      const copy = copies[index];
+      const formulas = [...copy.querySelectorAll('.katex')];
+      const widths = formulas.map((formula) => formula.getBoundingClientRect().width);
+      const widest = Math.max(0, ...widths);
+      const compact = widest <= mathWidth(4) && [...copy.children].every((option) =>
+        option.getBoundingClientRect().width <= cellWidth(4) && !option.querySelector('img,svg:not(.katex-html *)'));
+      columns.set(list, compact ? 4 : widest > mathWidth(2) ? 1 : 2);
+      if (widest <= mathWidth(1)) continue;
+
+      // Word can clip a single equation even in a full-width cell.
+      const originals = [...list.querySelectorAll('.katex')];
+      const { shot } = await window.lmDocument.pdfLibraries();
+      for (const [i, formula] of formulas.entries()) {
+        if (widths[i] <= mathWidth(1)) continue;
+        const canvas = await shot(formula, { scale: 2, backgroundColor: null, logging: false });
+        const image = await png(canvas.toDataURL('image/png'), cellWidth(1) - 28, 246);
+        formulaImages.set(originals[i], image);
+      }
+    }
+    return { columns, formulaImages };
   } finally {
     stage.remove();
   }
 }
 
-function documentBody(sections, images, compactOptions) {
+function documentBody(sections, images, optionColumns) {
   function inline(node, format) {
     if (node.nodeType === 3) return run(node.textContent.replace(/[\t\r\n ]+/g, ' '), format);
     if (node.nodeType !== 1 || node.matches('[hidden],script,style,template,.katex-html')) return '';
@@ -295,7 +317,8 @@ function documentBody(sections, images, compactOptions) {
       const cells = [...node.children].map((item) => ({ node: item, span: 1 }));
       const gridColumns = Number(node.style.gridTemplateColumns.match(/repeat\((\d+),/)?.[1]);
       const singleColumn = node.matches('.c1,.cols-1,[data-columns="wrap"], [data-question-type="tf"] .qb-options');
-      const columns = Math.min(cells.length, gridColumns || (compactOptions.has(node) || node.matches('.c4,.cols-4,[data-columns="4"]') ? 4 : singleColumn ? 1 : 2));
+      const columns = Math.min(cells.length, optionColumns.get(node) || gridColumns ||
+        (node.matches('.c4,.cols-4,[data-columns="4"]') ? 4 : singleColumn ? 1 : 2));
       const rows = [];
       for (let i = 0; i < cells.length; i += columns) rows.push(cells.slice(i, i + columns));
       return table(rows);
@@ -400,13 +423,13 @@ function footer(info, { logo, qr }, code) {
 
 export async function makeDocx(sections, { language = document.documentElement.lang, imageProxy, exam = false, footer: info } = {}) {
   const fontsReady = exam ? null : embeddedFonts().catch(() => null);
-  const compactOptions = await fourColumnOptions(sections);
+  const { columns: optionColumns, formulaImages } = await measureWorksheetOptions(sections);
   const api = document.querySelector('meta[name="lm-api"]')?.content;
   const proxy = imageProxy || (api ? api.replace(/\/+$/, '') + '/v1/worksheet-image' : '');
   const imageSelector = 'img,svg:not(.katex svg):not(svg svg)';
   const figures = [...new Set(sections.flat().flatMap((block) => [
     ...(block.matches(imageSelector) ? [block] : []), ...block.querySelectorAll(imageSelector)
-  ]))].filter((node) => !node.closest(wordBodyExcluded));
+  ]))].filter((node) => !node.closest(wordBodyExcluded)).concat([...formulaImages.keys()]);
   const images = new Map();
   const media = {};
   const relationships = [];
@@ -414,8 +437,9 @@ export async function makeDocx(sections, { language = document.documentElement.l
   for (let start = 0; start < figures.length; start += 6) {
     await Promise.all(figures.slice(start, start + 6).map(async (node, index) => {
       const id = start + index + 1;
-      const file = await imageFile(node, proxy);
-      images.set(node, { ...file, id, alt: node.getAttribute('alt') || node.getAttribute('aria-label') || '' });
+      const file = formulaImages.get(node) || await imageFile(node, proxy);
+      const alt = node.getAttribute('alt') || node.getAttribute('aria-label') || node.querySelector('annotation')?.textContent || '';
+      images.set(node, { ...file, id, alt });
       media[`word/media/image${id}.png`] = file.bytes;
       relationships.push(`<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`);
     }));
@@ -424,7 +448,7 @@ export async function makeDocx(sections, { language = document.documentElement.l
   const footerImages = brand ? [brand.logo, brand.qr].filter(Boolean) : [];
   for (const image of footerImages) media[`word/media/image${image.id}.png`] = image.bytes;
   const footerRels = info && `<Relationships xmlns="${packageRels}"><Relationship Id="rIdSource" Type="${officeRels}/hyperlink" Target="${escape(info.url)}" TargetMode="External"/>${footerImages.map(({ id }) => `<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`).join('')}</Relationships>`;
-  const footers = documentBody(sections, images, compactOptions).map((body, index) => {
+  const footers = documentBody(sections, images, optionColumns).map((body, index) => {
     const n = index + 1;
     let reference = '', type = '';
     if (info) {
