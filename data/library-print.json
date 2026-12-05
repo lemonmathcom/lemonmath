@@ -93,5 +93,13 @@
     "tom_tat": "50 câu ôn tổng hợp. Có tệp đề và lời giải riêng.",
     "pdf_in": "mby7dy/phieu-toan-12-tong-hop-bo-2.pdf",
     "pdf_dap_an": "mby7dy/loi-giai-toan-12-tong-hop-bo-2.pdf"
+  },
+  {
+    "ma": "o3v2sk",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "tieu_de": "Đề ôn tập Toán 12 về vectơ trong không gian",
+    "tom_tat": "45 phút, gồm 12 câu trắc nghiệm và 6 câu trả lời ngắn. Bản đề để in.",
+    "pdf_in": "o3v2sk/de-on-tap-vecto-toan-12.pdf"
   }
 ]
