@@ -8,7 +8,7 @@ const { publicationBatches } = require('../question-gen-publication.js');
 
 test('ngân hàng có đúng 100 câu ở mỗi bài mới và 27.936 câu ở 328 bài đã có', () => {
   const bank = publicationBatches(grades);
-  const totals = { covered: 0, existing: 0 };
+  const totals = { covered: 0, existing: 0, targeted: 0 };
   const previousPrompts = new Set();
   const addedPrompts = [];
   let coveredLessons = 0;
@@ -42,11 +42,19 @@ test('ngân hàng có đúng 100 câu ở mỗi bài mới và 27.936 câu ở 3
         for (const item of items) previousPrompts.add(item.q);
       }
       addedPrompts.push(...batches.slice(original.length).flatMap(([, , items]) => items.map((item) => item.q)));
-      totals.existing += questions.length;
+      for (const [prefix, , items] of batches) {
+        if (!prefix.startsWith('tu-sinh-luyen-tap-')) {
+          totals.existing += items.length;
+          continue;
+        }
+        totals.targeted += items.length;
+        assert.equal(items.length, 12, id);
+        assert.ok(items.every((item) => item.level === prefix.split('-').at(-1).toUpperCase()), id);
+      }
     }
   }
   assert.equal(coveredLessons, 59);
-  assert.deepEqual(totals, { covered: 5900, existing: 27936 });
+  assert.deepEqual(totals, { covered: 5900, existing: 27936, targeted: 444 });
   assert.equal(new Set(addedPrompts).size, addedPrompts.length);
   assert.ok(addedPrompts.every((prompt) => !previousPrompts.has(prompt)));
 });

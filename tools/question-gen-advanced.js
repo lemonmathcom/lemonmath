@@ -438,4 +438,14 @@ for (const group of practiceGroups) {
   }
 }
 
+const targetedPractice = {
+  ...require('./question-gen-advanced-enrichment-worked-6-8.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-worked-9-10.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-worked-11.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-worked-12.js')({ int, pick, f, numeric }),
+};
+for (const [lesson, targeted] of Object.entries(targetedPractice)) {
+  advanced[lesson] = { ...advanced[lesson], targeted };
+}
+
 module.exports = advanced;

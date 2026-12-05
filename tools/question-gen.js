@@ -703,12 +703,12 @@ function generateLesson(rel, count, seen) {
   }));
 }
 
-function generateAdvancedLesson(rel, level, count, { supplemental = false, batch = supplemental ? 'supplemental' : '' } = {}) {
+function generateAdvancedLesson(rel, level, count, { supplemental = false, batch = supplemental ? 'supplemental' : '', seen } = {}) {
   const lesson = advancedLessons[rel];
   const make = batch ? lesson?.[batch]?.[level] : lesson?.[level];
   if (!make) return [];
   const seed = rel + '|' + level + (batch ? '|' + batch : '');
-  return generateQuestions(seed, count, [make], (spec, r) => ({ raw: spec(r), level }));
+  return generateQuestions(seed, count, [make], (spec, r) => ({ raw: spec(r), level }), seen);
 }
 
 function generateQuestions(seed, count, specs, create, seen = new Set()) {

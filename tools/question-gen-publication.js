@@ -79,6 +79,17 @@ function publicationBatches(grades) {
   for (const entry of existing) {
     if (entry.extra.length) entry.batches.push(['tu-sinh-tang-cuong', 'Câu tự sinh tăng cường', entry.extra]);
   }
+
+  // Publish new practice in its own batches so existing prompts and anchors stay stable.
+  for (const { id, batches } of existing) {
+    for (const [level, prefix, title] of [
+      ['VD', 'tu-sinh-luyen-tap-vd', 'Câu luyện tập vận dụng'],
+      ['VDC', 'tu-sinh-luyen-tap-vdc', 'Câu luyện tập vận dụng cao']
+    ]) {
+      const items = generateAdvancedLesson(id, level, ADVANCED_PER_LEVEL, { batch: 'targeted', seen });
+      if (items.length) batches.push([prefix, title, items]);
+    }
+  }
   return output;
 }
 
