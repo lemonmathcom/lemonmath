@@ -466,4 +466,13 @@ for (const [lesson, review] of Object.entries(appliedReview)) {
   advanced[lesson] = { ...advanced[lesson], targetedReview: review };
 }
 
+const extensionReview = {
+  ...require('./question-gen-advanced-enrichment-extension-6-8.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-extension-9-10.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-extension-11-12.js')({ int, pick, f, numeric }),
+};
+for (const [lesson, review] of Object.entries(extensionReview)) {
+  advanced[lesson] = { ...advanced[lesson], targetedExtension: review };
+}
+
 module.exports = advanced;
