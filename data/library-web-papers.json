@@ -2663,5 +2663,47 @@
       "sha256": "69c6ab33eaec5d06b3acb9d52749b357223c1bec6e9e8ef653485067a60f0569",
       "pages": 9
     }
+  },
+  {
+    "lop": 9,
+    "dot": "ck1",
+    "loai": "de-luyen",
+    "tieu_de": "5 đề ôn cuối học kỳ I Toán 9 theo cấu trúc Sở GD&ĐT Hưng Yên",
+    "url": "https://thcs.toanmath.com/2026/12/5-de-kiem-tra-cuoi-hoc-ky-1-toan-9-theo-cau-truc-de-thi-so-gddt-hung-yen.html"
+  },
+  {
+    "lop": 6,
+    "dot": "ck2",
+    "loai": "de-luyen",
+    "tieu_de": "7 đề ôn cuối học kỳ II Toán 6 theo chương trình Cánh Diều, có đáp án",
+    "url": "https://thcs.toanmath.com/2023/08/tuyen-tap-07-de-kiem-tra-cuoi-hoc-ki-2-toan-6-canh-dieu-co-dap-an.html"
+  },
+  {
+    "lop": 7,
+    "dot": "ck2",
+    "loai": "de-luyen",
+    "tieu_de": "8 đề ôn cuối học kỳ II Toán 7 theo chương trình Cánh Diều, có đáp án",
+    "url": "https://thcs.toanmath.com/2023/08/tuyen-tap-08-de-kiem-tra-cuoi-hoc-ki-2-toan-7-canh-dieu-co-dap-an.html"
+  },
+  {
+    "lop": 10,
+    "dot": "ck1",
+    "loai": "de-luyen",
+    "tieu_de": "10 đề ôn cuối học kỳ I Toán 10 theo chương trình Cánh Diều",
+    "url": "https://toanmath.com/2022/12/10-de-on-tap-cuoi-hoc-ki-1-toan-10-canh-dieu-70-tn-30-tl.html"
+  },
+  {
+    "lop": 10,
+    "dot": "ck2",
+    "loai": "de-luyen",
+    "tieu_de": "10 đề ôn cuối học kỳ II Toán 10 theo chương trình Cánh Diều",
+    "url": "https://toanmath.com/2023/04/10-de-on-tap-cuoi-hoc-ki-2-toan-10-canh-dieu-70-tn-30-tl.html"
+  },
+  {
+    "lop": 11,
+    "dot": "ck1",
+    "loai": "de-luyen",
+    "tieu_de": "10 đề ôn cuối học kỳ I Toán 11 theo chương trình Cánh Diều",
+    "url": "https://toanmath.com/2023/12/10-de-on-tap-kiem-tra-cuoi-hoc-ki-1-toan-11-canh-dieu-70-tn-30-tl.html"
   }
 ]

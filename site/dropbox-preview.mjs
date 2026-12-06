@@ -26,6 +26,7 @@ for (const row of library) {
 }
 
 for (const { storage } of webPapers) {
+  if (!storage) continue;
   files.set('library/' + storage.key, { key: storage.key, size: storage.bytes, origin: libraryOrigin });
 }
 

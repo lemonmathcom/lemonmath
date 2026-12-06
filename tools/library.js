@@ -6,19 +6,19 @@ const { previewButton, renderPreviewPanel } = require('./library-pdf-preview.js'
 const onlineWorksheets = require('../data/library-online.json');
 const printWorksheets = require('../data/library-print.json');
 const originalDocuments = [...onlineWorksheets, ...require('../data/library.json')];
-const webPapers = require('../data/library-web-papers.json').map((row) => ({ ...row, loai: 'de-thi' }));
+const webPapers = require('../data/library-web-papers.json').map((row) => ({ ...row, loai: row.loai ?? 'de-thi' }));
 const documents = [...originalDocuments, ...printWorksheets, ...webPapers];
 const pastPapers = [...webPapers, ...originalDocuments.filter((row) => row.loai === 'de-thi')];
 const pastPapersText = {
   en: {
-    lead: 'Find Vietnamese maths papers for grades 6–12, grade 10 entrance exams and high school graduation. Preview or download PDFs directly from Lemonmath.',
+    lead: 'Find Vietnamese maths papers for grades 6–12, grade 10 entrance exams and high school graduation. Preview PDFs or open the source page.',
     search: 'Search by school, province or year',
     admissionGrade: 'Grade 10 entrance',
     count: (n) => `${n} exam ${n === 1 ? 'paper' : 'papers'}`,
     shown: (shown, total) => `${shown} of ${total} exam papers`
   },
   vi: {
-    lead: 'Tìm đề Toán lớp 6–12, đề vào lớp 10 và đề tốt nghiệp THPT. Xem nhanh hoặc tải PDF trực tiếp trên Lemonmath.',
+    lead: 'Tìm đề Toán lớp 6–12, đề vào lớp 10 và đề tốt nghiệp THPT. Xem nhanh PDF hoặc mở trang nguồn.',
     search: 'Tìm theo trường, tỉnh hoặc năm',
     admissionGrade: 'Tuyển sinh lớp 10',
     count: (n) => `${n} đề thi`,
@@ -135,16 +135,19 @@ for (const row of printWorksheets) {
 const webUrls = new Set();
 const importedKeys = new Set();
 for (const row of webPapers) {
+  const storage = row.storage;
+  const validStorage = storage
+    ? validPdf.test(storage.key) && /^[a-f0-9]{64}$/.test(storage.sha256) &&
+      storage.key.endsWith('-' + storage.sha256.slice(0, 12) + '.pdf') && !importedKeys.has(storage.key)
+    : row.loai === 'de-luyen';
   if (!Number.isInteger(row.lop) || row.lop < 6 || row.lop > 12 ||
       !Object.hasOwn(libraryText.vi.periods, row.dot) || !row.tieu_de?.trim() ||
       !/^https:\/\/(?:thcs\.)?toanmath\.com\/\d{4}\/\d{2}\/[a-z0-9-]+\.html$/.test(row.url) ||
-      webUrls.has(row.url) || !row.storage || !validPdf.test(row.storage.key) ||
-      !/^[a-f0-9]{64}$/.test(row.storage.sha256) ||
-      !row.storage.key.endsWith('-' + row.storage.sha256.slice(0, 12) + '.pdf') || importedKeys.has(row.storage.key)) {
+      !['de-thi', 'de-luyen'].includes(row.loai) || webUrls.has(row.url) || !validStorage) {
     throw new Error('Invalid or duplicate web paper in data/library-web-papers.json: ' + row.url);
   }
   webUrls.add(row.url);
-  importedKeys.add(row.storage.key);
+  if (storage) importedKeys.add(storage.key);
 }
 
 function studyPeriod(row) {
@@ -248,15 +251,17 @@ function webPaperCard(row, lang, index) {
   const P = pastPapersText[lang];
   const titleId = 'web-paper-' + index;
   const grade = row.dot === 'vao-10' ? P.admissionGrade : T.gradeName(row.lop);
-  const preview = 'library/' + row.storage.key;
-  const url = '/api/dropbox-preview/' + preview;
-  return `<article class="card library-card" data-library-grade="${row.lop}" data-library-type="de-thi" data-library-period="${esc(row.dot)}" aria-labelledby="${titleId}" data-dropbox-preview="${esc(preview)}">
+  const preview = row.storage ? 'library/' + row.storage.key : '';
+  const url = preview ? '/api/dropbox-preview/' + preview : row.url;
+  const previewAttr = preview ? ` data-dropbox-preview="${esc(preview)}"` : '';
+  const actions = preview
+    ? `<a class="btn" href="${esc(url)}" download="${esc(row.storage.key.split('/').at(-1))}" data-preview-download aria-describedby="${titleId}">${esc(T.pdf)}</a>
+      ${previewButton(lang)}`
+    : `<a class="btn" href="${esc(url)}" aria-describedby="${titleId}">${lang === 'vi' ? 'Mở tại TOANMATH' : 'Open on TOANMATH'}</a>`;
+  return `<article class="card library-card" data-library-grade="${row.lop}" data-library-type="${esc(row.loai)}" data-library-period="${esc(row.dot)}" aria-labelledby="${titleId}"${previewAttr}>
     <p class="library-meta"><span>${esc(grade)}</span><span>${esc(T.types[row.loai])}</span></p>
-    <h2 id="${titleId}" lang="vi"><a href="${esc(url)}" data-preview-hover>${esc(row.tieu_de)}</a></h2>
-    <div class="library-actions">
-      <a class="btn" href="${esc(url)}" download="${esc(row.storage.key.split('/').at(-1))}" data-preview-download aria-describedby="${titleId}">${esc(T.pdf)}</a>
-      ${previewButton(lang)}
-    </div>
+    <h2 id="${titleId}" lang="vi"><a href="${esc(url)}"${preview ? ' data-preview-hover' : ''}>${esc(row.tieu_de)}</a></h2>
+    <div class="library-actions">${actions}</div>
   </article>`;
 }
 
