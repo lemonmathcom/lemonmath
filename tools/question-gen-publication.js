@@ -88,7 +88,7 @@ function publicationBatches(grades) {
   }
 
   // Finish each practice batch before the next one to preserve published prompts and anchors.
-  for (const [batch, suffix] of [['targeted', ''], ['targetedFollowup', '-2'], ['targetedReview', '-3'], ['targetedExtension', '-4']]) {
+  for (const [batch, suffix] of [['targeted', ''], ['targetedFollowup', '-2'], ['targetedReview', '-3'], ['targetedExtension', '-4'], ['contextualEnrichment', '-5']]) {
     for (const { id, batches } of existing) {
       for (const [level, title] of [
         ['VD', 'Câu luyện tập vận dụng'],

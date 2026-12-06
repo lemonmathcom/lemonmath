@@ -475,4 +475,13 @@ for (const [lesson, review] of Object.entries(extensionReview)) {
   advanced[lesson] = { ...advanced[lesson], targetedExtension: review };
 }
 
+const contextualEnrichment = {
+  ...require('./question-gen-advanced-enrichment-context-6-8.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-context-9-10.js')({ int, pick, f, numeric }),
+  ...require('./question-gen-advanced-enrichment-context-11-12.js')({ int, pick, f, numeric }),
+};
+for (const [lesson, forms] of Object.entries(contextualEnrichment)) {
+  advanced[lesson] = { ...advanced[lesson], contextualEnrichment: forms };
+}
+
 module.exports = advanced;
