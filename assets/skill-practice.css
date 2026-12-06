@@ -1,0 +1,77 @@
+.sp-controls {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: .75rem;
+  padding: 1rem;
+  margin: 1.25rem 0;
+  border: 1px solid var(--line, #cbd5e1);
+  border-radius: .65rem;
+}
+.sp-controls[hidden], .sp-rubric-area[hidden] { display: none; }
+.sp-controls label { display: grid; gap: .25rem; max-width: 100%; }
+.sp-controls select { width: 100%; max-width: 32rem; }
+.sp-controls select, .sp-step input:not([type=range]), .sp-step select, .sp-step textarea {
+  font: inherit;
+  color: inherit;
+  background: var(--surface, Canvas);
+  padding: .45rem;
+  border: 1px solid var(--line, #899eae);
+  border-radius: .3rem;
+  max-width: 100%;
+}
+.sp-body { max-width: 60rem; }
+.sp-card, .sp-step {
+  border: 1px solid var(--line, #899eae);
+  min-width: 0;
+  border-radius: .6rem;
+  padding: .75rem 1rem;
+  margin: .75rem 0;
+}
+.sp-card h3 { margin: 0; }
+.sp-prompt { white-space: pre-line; }
+.sp-step legend, .sp-card legend { font-weight: 650; padding: 0 .3rem; }
+.sp-step textarea { display: block; width: 100%; }
+.sp-step .btn { margin: .5rem; }
+.sp-step[data-result=correct] { border-color: #41845c; }
+.sp-step[data-result=incorrect] { border-color: #b47426; }
+.sp-feedback { margin: .25rem 0 0; }
+.sp-feedback:empty { display: none; }
+.sp-widget {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  max-width: 25rem;
+}
+.sp-widget label { display: grid; gap: .35rem; }
+.sp-widget input[type=number] { width: 5rem; }
+.sp-widget input[type=range] { width: 100%; accent-color: #297083; }
+.sp-widget button { padding: .4rem; font: inherit; }
+.sp-diagram {
+  display: block;
+  width: 100%;
+  max-width: 21rem;
+  height: auto;
+  flex: 0 0 100%;
+  color: #173a4a;
+  background: #f9fbfc;
+  border-radius: .3rem;
+}
+.sp-diagram text { fill: currentColor; font: 10px system-ui, sans-serif; }
+.sp-axis, .sp-needle, .sp-outline { stroke: #41536b; fill: none; }
+.sp-gridline { stroke: #cdd8dc; }
+.sp-needle, .sp-accent { stroke-width: 2; }
+.sp-accent { fill: none; stroke: #af432a; }
+.sp-user { fill: #17778d; }
+.sp-given { fill: #af432a; }
+.sp-region { fill: #17778d; fill-opacity: .21; stroke: #17778d; }
+.sp-output { flex-basis: 100%; }
+.sp-rubric { display: flex; align-items: start; gap: .5rem; margin: .5rem 0; }
+.sp-rubric input { margin-top: .3rem; }
+
+@media print {
+  .sp-controls, .sp-step input, .sp-step select, .sp-step textarea, .sp-body button,
+  .sp-rubric input, [data-skill-status] { display: none !important; }
+  .sp-card, .sp-step { break-inside: avoid; border: 0; padding: 0; }
+}

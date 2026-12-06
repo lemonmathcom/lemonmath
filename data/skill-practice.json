@@ -1,0 +1,452 @@
+[
+  {
+    "id": "L1-05",
+    "scope": "Lớp 1",
+    "title": "Chọn phép tính từ tình huống thêm, bớt hoặc so sánh",
+    "lesson": "g1/addition-subtraction-facts-to-10"
+  },
+  {
+    "id": "L1-06",
+    "scope": "Lớp 1",
+    "title": "Thực hiện hai phép cộng hoặc trừ liên tiếp trong phạm vi học",
+    "lesson": "g1/add-2-digit-numbers"
+  },
+  {
+    "id": "L1-10",
+    "scope": "Lớp 1",
+    "title": "So sánh và đo độ dài bằng dụng cụ phù hợp",
+    "lesson": "g1/longer-and-shorter"
+  },
+  {
+    "id": "L1-11",
+    "scope": "Lớp 1",
+    "title": "Đọc và đặt đồng hồ chỉ giờ đúng",
+    "lesson": "g1/time-to-the-hour"
+  },
+  {
+    "id": "L1-16",
+    "scope": "Lớp 1",
+    "title": "Ước lượng độ dài rồi đo để kiểm tra",
+    "lesson": "g1/longer-and-shorter"
+  },
+  {
+    "id": "L2-02",
+    "scope": "Lớp 2",
+    "title": "Giải thích cách qua chục khi trừ",
+    "lesson": "g2/subtraction-crossing-10"
+  },
+  {
+    "id": "L2-03",
+    "scope": "Lớp 2",
+    "title": "Biểu diễn nhóm bằng nhau bằng phép nhân hoặc chia",
+    "lesson": "g2/intro-to-multiplication"
+  },
+  {
+    "id": "L2-05",
+    "scope": "Lớp 2",
+    "title": "Nhận diện và đo đường gấp khúc",
+    "lesson": "g2/broken-lines-quadrilaterals"
+  },
+  {
+    "id": "L2-09",
+    "scope": "Lớp 2",
+    "title": "Chọn các tờ tiền theo giá trị",
+    "lesson": "g2/vietnamese-money"
+  },
+  {
+    "id": "L2-12",
+    "scope": "Lớp 2",
+    "title": "Tìm chữ số khuyết trong phép cộng có nhớ trong phạm vi 100",
+    "lesson": "g2/addition-crossing-10"
+  },
+  {
+    "id": "L3-02",
+    "scope": "Lớp 3",
+    "title": "Diễn giải số dư theo mục tiêu bài toán",
+    "lesson": "g3/division-with-remainders"
+  },
+  {
+    "id": "L3-05",
+    "scope": "Lớp 3",
+    "title": "Phân biệt tâm, bán kính, đường kính và dựng đường tròn",
+    "lesson": "g3/circle-centre-radius-diameter"
+  },
+  {
+    "id": "L3-07",
+    "scope": "Lớp 3",
+    "title": "Phân biệt chu vi và diện tích",
+    "lesson": "g3/area-square-centimetres"
+  },
+  {
+    "id": "L3-11",
+    "scope": "Lớp 3",
+    "title": "Phát hiện bước làm sai thứ tự phép tính",
+    "lesson": "g3/numerical-expressions"
+  },
+  {
+    "id": "L4-03",
+    "scope": "Lớp 4",
+    "title": "Giải thích phân số bằng nhau bằng hình và số",
+    "lesson": "g4/basic-property-of-fractions"
+  },
+  {
+    "id": "L4-05",
+    "scope": "Lớp 4",
+    "title": "Lập sơ đồ để tìm hai số từ tổng và hiệu",
+    "lesson": "g4/sum-and-difference-problems"
+  },
+  {
+    "id": "L4-06",
+    "scope": "Lớp 4",
+    "title": "Đọc thước đo góc và đặt thước đúng",
+    "lesson": "g4/measuring-angles"
+  },
+  {
+    "id": "L4-09",
+    "scope": "Lớp 4",
+    "title": "Đọc và hoàn thiện biểu đồ cột",
+    "lesson": "g4/g4-bar-charts"
+  },
+  {
+    "id": "L4-12",
+    "scope": "Lớp 4",
+    "title": "Thay giá trị vào biểu thức chứa chữ theo đúng thứ tự phép tính",
+    "lesson": "g4/expressions-with-letters"
+  },
+  {
+    "id": "L4-14",
+    "scope": "Lớp 4",
+    "title": "Đổi đơn vị diện tích bằng mô hình ô vuông",
+    "lesson": "g4/square-dm-m-mm"
+  },
+  {
+    "id": "L5-03",
+    "scope": "Lớp 5",
+    "title": "Chọn đúng đại lượng làm gốc phần trăm",
+    "lesson": "g5/percentage-of-an-amount"
+  },
+  {
+    "id": "L5-06",
+    "scope": "Lớp 5",
+    "title": "Chọn đúng những mặt phải tính trong bối cảnh thực tế",
+    "lesson": "g5/surface-area-of-a-cuboid"
+  },
+  {
+    "id": "L5-08",
+    "scope": "Lớp 5",
+    "title": "Mô hình hóa quãng đường, thời gian và vận tốc",
+    "lesson": "g5/speed-uniform-motion"
+  },
+  {
+    "id": "L5-15",
+    "scope": "Lớp 5",
+    "title": "Kiểm tra một kết luận khi hai biểu đồ có tổng khác nhau",
+    "lesson": "g5/g5-pie-charts"
+  },
+  {
+    "id": "L6-03",
+    "scope": "Lớp 6",
+    "title": "Chọn giữa ƯCLN và BCNN khi giải tình huống",
+    "lesson": "g6/lowest-common-multiple"
+  },
+  {
+    "id": "L6-07",
+    "scope": "Lớp 6",
+    "title": "Xác định trục hoặc tâm đối xứng",
+    "lesson": "g6/line-symmetry"
+  },
+  {
+    "id": "L6-08",
+    "scope": "Lớp 6",
+    "title": "Đọc số đo góc và phân loại góc",
+    "lesson": "g6/intro-to-angles"
+  },
+  {
+    "id": "L6-11",
+    "scope": "Lớp 6",
+    "title": "Đọc và hoàn thành biểu đồ cột kép",
+    "lesson": "g6/g6-bar-charts"
+  },
+  {
+    "id": "L6-15",
+    "scope": "Lớp 6",
+    "title": "So sánh tỉ số phần trăm giữa hai nhóm khác cỡ mẫu",
+    "lesson": "g6/ratio-percentage-problems"
+  },
+  {
+    "id": "L7-02",
+    "scope": "Lớp 7",
+    "title": "Phân biệt tỉ lệ thuận và tỉ lệ nghịch trong tình huống",
+    "lesson": "g7/direct-proportion"
+  },
+  {
+    "id": "L7-06",
+    "scope": "Lớp 7",
+    "title": "Chứng minh hai tam giác bằng nhau",
+    "lesson": "g7/congruence-sas-asa"
+  },
+  {
+    "id": "L7-13",
+    "scope": "Lớp 7",
+    "title": "Kiểm tra bước chuyển vế với số hữu tỉ",
+    "lesson": "g7/operations-and-transposition"
+  },
+  {
+    "id": "L7-14",
+    "scope": "Lớp 7",
+    "title": "Xác định miền độ dài cạnh từ bất đẳng thức tam giác",
+    "lesson": "g7/triangle-inequality"
+  },
+  {
+    "id": "L7-15",
+    "scope": "Lớp 7",
+    "title": "Dựng tia phân giác và kiểm tra hai góc bằng nhau",
+    "lesson": "g7/angle-pairs-bisectors"
+  },
+  {
+    "id": "L7-16",
+    "scope": "Lớp 7",
+    "title": "Chuyển từ bảng theo thời gian sang biểu đồ đoạn thẳng",
+    "lesson": "g7/line-graphs"
+  },
+  {
+    "id": "L8-02",
+    "scope": "Lớp 8",
+    "title": "Giữ điều kiện xác định khi rút gọn phân thức",
+    "lesson": "g8/intro-algebraic-fractions"
+  },
+  {
+    "id": "L8-04",
+    "scope": "Lớp 8",
+    "title": "Chuyển giữa công thức, bảng và đồ thị bậc nhất",
+    "lesson": "g8/linear-functions-graphs"
+  },
+  {
+    "id": "L8-05",
+    "scope": "Lớp 8",
+    "title": "Lập phương trình bậc nhất và kiểm tra nghiệm thực tế",
+    "lesson": "g8/g8-equation-word-problems"
+  },
+  {
+    "id": "L8-06",
+    "scope": "Lớp 8",
+    "title": "Dùng dấu hiệu để chứng minh loại tứ giác",
+    "lesson": "g8/parallelograms"
+  },
+  {
+    "id": "L8-07",
+    "scope": "Lớp 8",
+    "title": "Chứng minh đồng dạng và thiết lập tỉ số tương ứng",
+    "lesson": "g8/triangle-similarity-conditions"
+  },
+  {
+    "id": "L8-12",
+    "scope": "Lớp 8",
+    "title": "So sánh hai phương án chi phí biểu diễn bằng hàm bậc nhất",
+    "lesson": "g8/linear-functions-graphs"
+  },
+  {
+    "id": "L9-03",
+    "scope": "Lớp 9",
+    "title": "Vẽ parabol và tìm điểm theo điều kiện",
+    "lesson": "g9/function-y-equals-ax2"
+  },
+  {
+    "id": "L9-04",
+    "scope": "Lớp 9",
+    "title": "Áp dụng Viète và kiểm tra điều kiện có nghiệm",
+    "lesson": "g9/vietes-theorem"
+  },
+  {
+    "id": "L9-05",
+    "scope": "Lớp 9",
+    "title": "Lập hệ từ hai ràng buộc và kiểm tra lời giải",
+    "lesson": "g9/simultaneous-equation-problems"
+  },
+  {
+    "id": "L9-07",
+    "scope": "Lớp 9",
+    "title": "Chứng minh tiếp tuyến hoặc xác định vị trí tương đối",
+    "lesson": "g9/line-circle-positions"
+  },
+  {
+    "id": "L9-08",
+    "scope": "Lớp 9",
+    "title": "Chứng minh tứ giác nội tiếp bằng nhiều dấu hiệu",
+    "lesson": "g9/cyclic-quadrilaterals"
+  },
+  {
+    "id": "L9-11",
+    "scope": "Lớp 9",
+    "title": "Lập và diễn giải tần số, tần số tương đối ghép nhóm",
+    "lesson": "g9/grouped-frequency-tables"
+  },
+  {
+    "id": "L9-13",
+    "scope": "Lớp 9",
+    "title": "Giải bất phương trình và kiểm chứng chiều khi chia cho số âm",
+    "lesson": "g9/linear-inequalities-one-unknown"
+  },
+  {
+    "id": "L10-03",
+    "scope": "Lớp 10",
+    "title": "Lập hệ ràng buộc và biểu diễn miền nghiệm",
+    "lesson": "g10/systems-linear-inequalities"
+  },
+  {
+    "id": "L10-09",
+    "scope": "Lớp 10",
+    "title": "Dựng tổng, hiệu vectơ và đọc hướng",
+    "lesson": "g10/vector-sum-difference"
+  },
+  {
+    "id": "L10-13",
+    "scope": "Lớp 10",
+    "title": "Dùng phần mềm tọa độ để dựng và kiểm tra vectơ",
+    "lesson": "g10/vectors-in-coordinates"
+  },
+  {
+    "id": "L10-17",
+    "scope": "Lớp 10",
+    "title": "Kiểm tra nghiệm ngoại lai khi bình phương phương trình chứa căn",
+    "lesson": "g10/equations-reducible-quadratic"
+  },
+  {
+    "id": "L11-02",
+    "scope": "Lớp 11",
+    "title": "Lập cấp số từ mô hình tăng trưởng hoặc suy giảm",
+    "lesson": "g11/geometric-progressions"
+  },
+  {
+    "id": "L11-03",
+    "scope": "Lớp 11",
+    "title": "So sánh giới hạn hai phía và đọc từ đồ thị",
+    "lesson": "g11/function-limits"
+  },
+  {
+    "id": "L11-05",
+    "scope": "Lớp 11",
+    "title": "Giải bất phương trình mũ hoặc lôgarit có kiểm tra điều kiện",
+    "lesson": "g11/exp-log-equations"
+  },
+  {
+    "id": "L11-15",
+    "scope": "Lớp 11",
+    "title": "Lập phương trình tiếp tuyến từ đạo hàm và tọa độ tiếp điểm",
+    "lesson": "g11/derivative-definition"
+  },
+  {
+    "id": "L11-16",
+    "scope": "Lớp 11",
+    "title": "Tính tổng bằng cấp số cộng trong kế hoạch có mốc khởi đầu",
+    "lesson": "g11/arithmetic-progressions"
+  },
+  {
+    "id": "L12-04",
+    "scope": "Lớp 12",
+    "title": "Tìm và kiểm tra nguyên hàm theo điều kiện ban đầu",
+    "lesson": "g12/antiderivatives"
+  },
+  {
+    "id": "L12-09",
+    "scope": "Lớp 12",
+    "title": "Dùng mặt cầu để mô hình hóa vùng phủ và khoảng cách",
+    "lesson": "g12/sphere-equation"
+  },
+  {
+    "id": "L12-12",
+    "scope": "Lớp 12",
+    "title": "Dùng bảng tính kiểm chứng độ phân tán của dữ liệu ghép nhóm",
+    "lesson": "g12/grouped-variance-sd"
+  },
+  {
+    "id": "L12-13",
+    "scope": "Lớp 12",
+    "title": "Chọn đúng mẫu số và biểu diễn xác suất có điều kiện",
+    "lesson": "g12/conditional-probability-intro"
+  },
+  {
+    "id": "L12-16",
+    "scope": "Lớp 12",
+    "title": "Kiểm tra điểm tới hạn và hai đầu mút khi tìm cực trị toàn cục",
+    "lesson": "g12/max-min-values"
+  },
+  {
+    "id": "V10-01",
+    "scope": "Vào lớp 10",
+    "title": "Giải chuỗi câu căn thức có điều kiện và kết luận",
+    "lesson": "g9/review-radical-expressions"
+  },
+  {
+    "id": "V10-03",
+    "scope": "Vào lớp 10",
+    "title": "Kết nối biệt thức, Viète và biểu thức theo nghiệm",
+    "lesson": "g9/review-quadratic-vieta"
+  },
+  {
+    "id": "V10-04",
+    "scope": "Vào lớp 10",
+    "title": "Chọn mô hình phương trình, hệ hoặc bất phương trình",
+    "lesson": "g9/review-word-problems-equations"
+  },
+  {
+    "id": "V10-05",
+    "scope": "Vào lớp 10",
+    "title": "Tối ưu trên biến nguyên trong phạm vi ôn thi",
+    "lesson": "g9/entrance-exam-overview"
+  },
+  {
+    "id": "V10-06",
+    "scope": "Vào lớp 10",
+    "title": "Chứng minh hình học theo chuỗi ý có liên hệ",
+    "lesson": "g9/review-circle-geometry"
+  },
+  {
+    "id": "V10-07",
+    "scope": "Vào lớp 10",
+    "title": "Mô hình hóa hình học thực tế từ hình, đơn vị và câu hỏi",
+    "lesson": "g9/review-right-triangle-real-life"
+  },
+  {
+    "id": "V10-09",
+    "scope": "Vào lớp 10",
+    "title": "Đọc bảng, xử lý tần số ghép nhóm và lập phép thử",
+    "lesson": "g9/review-statistics-probability-g9"
+  },
+  {
+    "id": "V10-11",
+    "scope": "Vào lớp 10",
+    "title": "Diễn giải tần số thực nghiệm theo hồ sơ TP.HCM",
+    "lesson": "g9/review-statistics-probability-g9"
+  },
+  {
+    "id": "V10-12",
+    "scope": "Vào lớp 10",
+    "title": "Suy ngược điều kiện để biểu thức chứa căn có giá trị nguyên",
+    "lesson": "g9/review-radical-expressions"
+  },
+  {
+    "id": "V10-13",
+    "scope": "Vào lớp 10",
+    "title": "Trình bày đẳng thức tích từ hai tam giác đồng dạng",
+    "lesson": "g9/review-circle-geometry"
+  },
+  {
+    "id": "TN-04",
+    "scope": "Tốt nghiệp THPT",
+    "title": "Huy động công cụ lớp 10–11 khi giải tình huống THPT",
+    "lesson": "g12/review-trig-exp-log-sequences"
+  },
+  {
+    "id": "TN-07",
+    "scope": "Tốt nghiệp THPT",
+    "title": "Tính phạm vi vùng phủ hoặc điểm giao với mặt cầu",
+    "lesson": "g12/sphere-equation"
+  },
+  {
+    "id": "TN-14",
+    "scope": "Tốt nghiệp THPT",
+    "title": "Kiểm tra thời điểm cắt mặt phẳng của một vật chuyển động trong Oxyz",
+    "lesson": "g12/review-coordinates-space"
+  }
+]

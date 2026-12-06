@@ -357,6 +357,8 @@ function mockPages(ctx) {
       '</h1><p class="lead">' + esc(L.lead) + '</p></div></header><div class="prose">' +
       '<p>' + link('#lo-trinh', L.roadmap) + ' · ' + link('#lich-su', L.history) + ' · ' + link('#luyen-theo-dang', L.topicPractice) + '</p>' +
       '<p>' + collectionLink + '</p>' +
+      (lang === 'vi' ? '<p><a href="/vi/tien-ich/luyen-ky-nang/#ha-noi">Đề tự luận vào 10 Hà Nội</a> · ' +
+        '<a href="/vi/tien-ich/luyen-ky-nang/#tp-hcm">Đề tự luận vào 10 TP.HCM</a></p>' : '') +
       '<div id="tao-de-tu-ngan-hang">' +
       linkList(entries.map((paper) => link(root + paper.suffix + '/', paper.title) + ' · ' + esc(paper.description) +
         ' · ' + link(paper.generatorUrl, L.generateFor(paper.name)))) + '</div>' +

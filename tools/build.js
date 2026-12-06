@@ -35,6 +35,7 @@ const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank
 const practiceBank = require('./practice-bank.js');
 const { journeyDiagnostic } = require('./journey-diagnostic.js');
 const { examBankPages, examBankTitle, examTopicPools, examGeneratedPools, schoolGeneratedPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
+const skillPractice = require('./skill-practice.js');
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
 
@@ -896,6 +897,7 @@ function lessonPage(lang, ls) {
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + toc + '\n' +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(lessonHtml, d, lang, C.rel) + '\n</div>\n' +
+    (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a></div>\n' + offBox(lang, d, g, ch) +
     '</article>\n' + pager;
   const learning = {
@@ -1316,6 +1318,8 @@ function toolPage(lang, t) {
   const body = '<article class="lesson about tl-page"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a></nav>\n' +
     '<header class="tl-head"><span class="tl-ico" aria-hidden="true">' + esc(t.icon) + '</span><div><h1>' + esc(t.name[lang]) + '</h1><p class="lead">' + esc(t.short[lang]) + '</p></div>' +
     '<button type="button" id="tl-fav" class="btn btn-outline tl-favbtn" aria-pressed="false" data-on="' + esc(T.tlFavOn) + '" data-off="' + esc(T.tlFavAdd) + '" hidden>☆ ' + esc(T.tlFavAdd) + '</button></header>\n' +
+    (lang === 'vi' && t.id === 'math-practice' ? '<p><a class="btn btn-outline" href="' +
+      skillPractice.url + '">Luyện theo từng bước và thao tác</a></p>' : '') +
     '<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     '<section id="tl-app" class="tl-app" data-tool="' + t.id + '"' + bank + ' aria-label="' + esc(t.name[lang]) + '" hidden></section>\n' +
     (guide ? '<div class="prose tl-guide">\n' + resolveLinks(guide.rendered.html, d, lang, guideRel) + '\n</div>\n' : '') +
@@ -1332,6 +1336,7 @@ function toolPage(lang, t) {
 function searchIndex(lang) {
   const T = UI[lang];
   const rows = [];
+  if (lang === 'vi') rows.push({ t: 'Luyện Toán theo kỹ năng', s: 'Theo bước, thao tác và tự luận', u: skillPractice.directory.slice(3) });
   rows.push({ t: T.examsNav, s: T.examsHome, u: examsDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   rows.push({ t: T.teachTitle, s: T.teachers, u: teachersDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   if (API_URL) rows.push({ t: T.crTitle, s: T.teachers, u: classroomDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
@@ -1723,6 +1728,15 @@ async function main() {
     questionBankPage(lang, questionBank);
     examsPage(lang, examsIntro[lang]);
     writeExamBank(lang, questionBank);
+    if (lang === 'vi') {
+      const dir = skillPractice.directory, alt = px.join(toolsDir('en'), 'math-practice');
+      put(lang, dir, alt, shell({
+        lang, dir, altDir: alt, title: seoTitle('Luyện Toán theo kỹ năng'),
+        description: 'Bài luyện Toán theo từng bước, công cụ thao tác và đề tự luận vào lớp 10.',
+        body: skillPractice.practiceBody(), wide: true, styles: ['assets/skill-practice.css'], scripts: ['assets/skill-practice.js']
+      }), isoDay(gitDate('data/skill-practice.json')));
+      fs.writeFileSync(path.join(OUT, dir, 'bai-luyen.json'), JSON.stringify(skillPractice.bank()));
+    }
     ['primary', 'middle', 'high'].forEach((l) => levelPage(lang, l));
     tracks.forEach((g) => {
       gradePage(lang, g);
