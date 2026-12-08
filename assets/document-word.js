@@ -118,8 +118,8 @@ async function imageFile(node, proxy) {
 }
 
 function picture(image) {
-  const { id, width, height, alt } = image;
-  return `<w:r><w:drawing><wp:inline><wp:extent cx="${width}" cy="${height}"/><wp:docPr id="${id}" name="Image ${id}" descr="${escape(alt)}"/>
+  const { id, width, height, alt, lower } = image;
+  return `<w:r>${lower ? `<w:rPr><w:position w:val="-${lower}"/></w:rPr>` : ''}<w:drawing><wp:inline><wp:extent cx="${width}" cy="${height}"/><wp:docPr id="${id}" name="Image ${id}" descr="${escape(alt)}"/>
     <a:graphic><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic>
       <pic:nvPicPr><pic:cNvPr id="${id}" name="Image ${id}"/><pic:cNvPicPr/></pic:nvPicPr>
       <pic:blipFill><a:blip r:embed="rIdImage${id}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill>
@@ -488,7 +488,9 @@ export async function makeDocx(sections, { language = document.documentElement.l
       const id = start + index + 1;
       const file = formulaImages.get(node) || await imageFile(node, proxy);
       const alt = node.getAttribute('alt') || node.getAttribute('aria-label') || node.querySelector('annotation')?.textContent || '';
-      images.set(node, { ...file, id, alt });
+      // a formula picture from Word sits lowered on the line (style="vertical-align:-4px"): keep that in the .docx
+      const lower = tag(node) === 'img' ? -parseFloat(node.style.verticalAlign) || 0 : 0;
+      images.set(node, { ...file, id, alt, lower: lower > 0 ? Math.round(lower * 1.5) : 0 });
       media[`word/media/image${id}.png`] = file.bytes;
       relationships.push(`<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`);
     }));
