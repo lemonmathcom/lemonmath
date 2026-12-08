@@ -21,3 +21,36 @@ qua **khoá API** (Google AI Studio, gói miễn phí), chạy trên máy chủ 
 
 Thử chương trình không cần mạng: Gemini giả lập trong phiên 08/12/2026 (đọc file, chia trang, 429 theo phút và theo ngày,
 câu trả lời bị cắt, giải lại lệch đáp án, chạy tiếp sau khi hết hạn mức) đều chạy đúng; chưa chạy với Gemini thật.
+
+## Làm sạch tài liệu để đăng thành file tải về (từ 09/12/2026)
+
+Chủ dự án yêu cầu 08/12/2026: các file trong MATH 2 KNTT được căn chỉnh lại, bỏ đầu trang, chân trang, watermark, thành PDF
+(và Word nếu có bản Word) để đăng tải trên web. Chương trình `lam_sach.py` (chạy bằng `LAM-SACH.bat`, không dùng Gemini):
+
+- Đầu/chân trang = dòng ở 9% trên/dưới của trang lặp lại đúng chữ, đúng chỗ trên ≥ 35% số trang (số trang so theo mẫu
+  "Trang #/#"), hoặc chữ của trang web chia sẻ. Số đứng riêng chỉ bỏ khi lặp lại ở cùng chỗ (tài liệu 1–2 trang: khi nằm ở mép ngoài).
+  Không bỏ dòng "Họ và tên/Lớp/Điểm", dòng chấm. Dòng "Câu 12.", "Bài 4." không bao giờ khớp vì so đúng chữ (đã thử: quy số
+  về # thì xoá nhầm câu hỏi).
+- Hình trang trí: trong luồng nội dung PDF (pikepdf), bỏ mọi đường vẽ, ảnh, hình nhóm nằm trọn trong dải mép trang chỉ chứa
+  đầu/chân trang (dải dừng trước dòng nội dung đầu tiên), và hình lặp lại cùng chỗ ở dải không sạch. Đường cắt (clip) giữ nguyên.
+- Watermark: chữ chéo lặp lại cùng chỗ ≥ 30% số trang, chữ ≥ 16pt lặp lại giữa trang ≥ 60%, chữ của trang web chia sẻ,
+  ảnh 3–60% trang lặp lại giữa trang ≥ 60%, watermark Acrobat (/PieceInfo, /Artifact /Watermark, /OC), chú thích /Watermark.
+  Gỡ trong luồng nội dung theo vị trí + cỡ chữ, nên chữ bài nằm dưới watermark không bị đụng. Bỏ cả lệnh tự mở web khi mở file.
+- Kiểm tra sau khi gỡ: mỗi trang không được mất chữ nào ngoài các dòng đã định bỏ; mất thì ghi "nên xem lại".
+- Chân trang mới: "<tác giả/đơn vị lấy từ đầu/chân trang cũ, hoặc 'Biên soạn: …', hoặc cuối tên file> … Tải miễn phí tại
+  lemonmath.com · Trang i/n" (Arial cắt gọn bằng fontTools; chữ sáng trên nền tối).
+- Word (.docx cùng tên hoặc trong .rar cùng tên): xoá đầu/chân trang cũ và watermark, chân trang mới có trường PAGE/NUMPAGES.
+  Máy có Word (pywin32) thì PDF xuất lại từ Word.
+- Kết quả: `tai-lieu-sach\tai-lieu\lop-NN\<loai>\<nam-hoc>\<ma>\lemonmath_LNN_<ma>_<ten>.pdf` (đúng mẫu khoá R2 mà
+  tools/library.js nhận), `danh-sach.json`, `bao-cao-lam-sach.txt`. Mã = mã của chương trình Gemini (sha1 nội dung file).
+
+Đã thử 09/12/2026 trên 5 file thật (Toán 6–9) + 2 file gắn watermark giả: không mất chữ nội dung, giữ trang bìa, dòng chấm.
+
+### Khi chủ dự án nhắn "xem tài liệu sạch"
+1. Stage `tai-lieu-sach\danh-sach.json`, `bao-cao-lam-sach.txt` và vài PDF (nhất là file "NÊN XEM LẠI"), mở vài trang mỗi file
+   so với bản gốc trong MATH 2 KNTT.
+2. Ghi `tai-lieu-sach\duyet.json` = `{"ma": [các mã đạt]}` lên máy (SendUserFile rồi device_commit_files).
+3. Chủ dự án chạy `DUA-LEN-DROPBOX.bat` (chép file đã duyệt sang Dropbox\Lemonmath.com\tai-lieu-r2, máy không có Dropbox thì sang
+   `C:\TaiLieuToan\_lemonmath\tai-lieu-r2`) rồi `TAI-LEN-R2.bat`.
+4. Khi nhắn "đã tải tài liệu sạch lên R2": đưa các mục vào Thư viện (data/library.json cần thêm trường ghi tác giả/đơn vị gốc,
+   chưa làm), build, push.

@@ -28,3 +28,26 @@ DÙNG HẰNG NGÀY
   kiểm tra, ghép vào ngân hàng câu hỏi trên lemonmath.com. Không cần tải file lên.
 - Muốn đổi thư mục nguồn, bỏ bớt thư mục, đổi số trang mỗi lần: sửa cau-hinh.json bằng Notepad.
 - Không xoá trang-thai.json (chương trình nhớ tiến độ trong đó). Thêm PDF mới vào MATH 2 KNTT thì lần chạy sau tự làm.
+
+LÀM SẠCH TÀI LIỆU ĐỂ ĐĂNG THÀNH FILE TẢI VỀ (thêm ngày 09/12/2026)
+Việc chương trình làm (lam_sach.py, không dùng Gemini, không cần mạng):
+- Với mỗi file PDF trong MATH 2 KNTT (trừ sách giáo khoa, sách bài tập): bỏ đầu trang, chân trang cũ (dòng lặp lại ở
+  cùng chỗ trên nhiều trang, số trang, đường kẻ, dải màu, logo nhỏ), bỏ chữ và liên kết của các trang web chia sẻ
+  (toanmath, thuvienhoclieu, tailieumontoan, vnteach…), bỏ watermark (chữ chéo hoặc chữ to mờ giữa trang, ảnh mờ lặp lại,
+  watermark của Acrobat/Word). Không đụng vào nội dung bài, trang bìa, dòng "Họ và tên… Lớp…", dòng chấm để viết.
+- Tên tác giả, tên đơn vị, số điện thoại có trong đầu/chân trang cũ được chép vào chân trang mới ở mọi trang:
+  "<tác giả/đơn vị>        Tải miễn phí tại lemonmath.com · Trang 3/40". Không thấy trong đầu/chân trang thì lấy dòng
+  "Biên soạn: …" ở trang đầu hoặc tên tác giả ở cuối tên file.
+- Có file Word cùng tên (.docx, hoặc .docx trong file .rar cùng tên khi máy có 7-Zip/WinRAR): làm sạch luôn bản Word
+  (xoá đầu/chân trang cũ và watermark, thêm chân trang mới có số trang). Máy có Microsoft Word thì bản PDF được xuất lại
+  từ bản Word đã sạch.
+- Kết quả ở thư mục tai-lieu-sach\ cạnh file này, xếp sẵn đúng đường dẫn trên tai-lieu.lemonmath.com
+  (tai-lieu\lop-06\de-thi\2026-2027\<mã>\lemonmath_L06_<mã>_<tên>.pdf). Xem nhanh: bao-cao-lam-sach.txt.
+  File gốc trong MATH 2 KNTT giữ nguyên, không sửa.
+
+Cách dùng:
+1. Bấm đúp LAM-SACH.bat (lần đầu tự cài thư viện). Chạy lại bất cứ lúc nào: chỉ làm file mới hoặc file đã đổi.
+2. Nhắn Claude "xem tài liệu sạch". Claude mở báo cáo và vài trang của từng file, ghi danh sách đạt vào duyet.json.
+3. Bấm đúp DUA-LEN-DROPBOX.bat: chép các file đã duyệt sang Dropbox\Lemonmath.com\tai-lieu-r2 (giữ nguyên thư mục).
+4. Chạy TAI-LEN-R2.bat như thường lệ, rồi nhắn Claude "đã tải tài liệu sạch lên R2" để Claude đưa vào Thư viện trên web.
+
