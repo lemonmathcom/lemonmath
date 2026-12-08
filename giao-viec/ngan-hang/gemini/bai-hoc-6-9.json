@@ -1,0 +1,615 @@
+{
+"6": [
+{
+"bai": "g6/intro-to-sets",
+"ten": "Tập hợp",
+"chuong": "Tập hợp các số tự nhiên"
+},
+{
+"bai": "g6/writing-natural-numbers",
+"ten": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+"chuong": "Tập hợp các số tự nhiên"
+},
+{
+"bai": "g6/add-subtract-natural-numbers",
+"ten": "Phép cộng và phép trừ số tự nhiên. Phép nhân và phép chia số tự nhiên",
+"chuong": "Tập hợp các số tự nhiên"
+},
+{
+"bai": "g6/powers-natural-exponents",
+"ten": "Lũy thừa với số mũ tự nhiên",
+"chuong": "Tập hợp các số tự nhiên"
+},
+{
+"bai": "g6/order-of-operations",
+"ten": "Thứ tự thực hiện các phép tính",
+"chuong": "Tập hợp các số tự nhiên"
+},
+{
+"bai": "g6/divisibility-and-properties",
+"ten": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+"chuong": "Tính chia hết trong tập hợp các số tự nhiên"
+},
+{
+"bai": "g6/prime-numbers",
+"ten": "Số nguyên tố",
+"chuong": "Tính chia hết trong tập hợp các số tự nhiên"
+},
+{
+"bai": "g6/highest-common-factor",
+"ten": "Ước chung. Ước chung lớn nhất",
+"chuong": "Tính chia hết trong tập hợp các số tự nhiên"
+},
+{
+"bai": "g6/lowest-common-multiple",
+"ten": "Bội chung. Bội chung nhỏ nhất",
+"chuong": "Tính chia hết trong tập hợp các số tự nhiên"
+},
+{
+"bai": "g6/set-of-integers",
+"ten": "Tập hợp các số nguyên",
+"chuong": "Số nguyên"
+},
+{
+"bai": "g6/add-subtract-integers",
+"ten": "Phép cộng và phép trừ số nguyên. Quy tắc dấu ngoặc",
+"chuong": "Số nguyên"
+},
+{
+"bai": "g6/multiplying-integers",
+"ten": "Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên",
+"chuong": "Số nguyên"
+},
+{
+"bai": "g6/triangles-squares-hexagons",
+"ten": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+"chuong": "Một số hình phẳng trong thực tiễn"
+},
+{
+"bai": "g6/quadrilateral-perimeter-area",
+"ten": "Chu vi và diện tích của một số tứ giác đã học",
+"chuong": "Một số hình phẳng trong thực tiễn"
+},
+{
+"bai": "g6/line-symmetry",
+"ten": "Hình có trục đối xứng. Hình có tâm đối xứng",
+"chuong": "Tính đối xứng của hình phẳng trong tự nhiên"
+},
+{
+"bai": "g6/g6-equivalent-fractions",
+"ten": "Mở rộng phân số. Phân số bằng nhau",
+"chuong": "Phân số"
+},
+{
+"bai": "g6/comparing-fractions-mixed-numbers",
+"ten": "So sánh phân số. Hỗn số dương",
+"chuong": "Phân số"
+},
+{
+"bai": "g6/g6-add-subtract-fractions",
+"ten": "Phép cộng và phép trừ phân số",
+"chuong": "Phân số"
+},
+{
+"bai": "g6/g6-multiply-divide-fractions",
+"ten": "Phép nhân và phép chia phân số",
+"chuong": "Phân số"
+},
+{
+"bai": "g6/two-fraction-problems",
+"ten": "Hai bài toán về phân số",
+"chuong": "Phân số"
+},
+{
+"bai": "g6/decimal-numbers",
+"ten": "Số thập phân. Tính toán với số thập phân",
+"chuong": "Số thập phân"
+},
+{
+"bai": "g6/rounding-and-estimating",
+"ten": "Làm tròn và ước lượng",
+"chuong": "Số thập phân"
+},
+{
+"bai": "g6/ratio-percentage-problems",
+"ten": "Một số bài toán về tỉ số và tỉ số phần trăm",
+"chuong": "Số thập phân"
+},
+{
+"bai": "g6/points-and-lines",
+"ten": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+"chuong": "Những hình hình học cơ bản"
+},
+{
+"bai": "g6/line-segments",
+"ten": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+"chuong": "Những hình hình học cơ bản"
+},
+{
+"bai": "g6/intro-to-angles",
+"ten": "Góc. Số đo góc",
+"chuong": "Những hình hình học cơ bản"
+},
+{
+"bai": "g6/data-collection",
+"ten": "Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh",
+"chuong": "Dữ liệu và xác suất thực nghiệm"
+},
+{
+"bai": "g6/g6-bar-charts",
+"ten": "Biểu đồ cột. Biểu đồ cột kép",
+"chuong": "Dữ liệu và xác suất thực nghiệm"
+},
+{
+"bai": "g6/outcomes-and-events",
+"ten": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+"chuong": "Dữ liệu và xác suất thực nghiệm"
+}
+],
+"7": [
+{
+"bai": "g7/set-of-rational-numbers",
+"ten": "Tập hợp các số hữu tỉ",
+"chuong": "Số hữu tỉ"
+},
+{
+"bai": "g7/rational-number-operations",
+"ten": "Cộng, trừ, nhân, chia số hữu tỉ",
+"chuong": "Số hữu tỉ"
+},
+{
+"bai": "g7/powers-of-rational-numbers",
+"ten": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+"chuong": "Số hữu tỉ"
+},
+{
+"bai": "g7/operations-and-transposition",
+"ten": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+"chuong": "Số hữu tỉ"
+},
+{
+"bai": "g7/recurring-decimals",
+"ten": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+"chuong": "Số thực"
+},
+{
+"bai": "g7/set-of-real-numbers",
+"ten": "Tập hợp các số thực",
+"chuong": "Số thực"
+},
+{
+"bai": "g7/angle-pairs-bisectors",
+"ten": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+"chuong": "Góc và đường thẳng song song"
+},
+{
+"bai": "g7/identifying-parallel-lines",
+"ten": "Hai đường thẳng song song và dấu hiệu nhận biết. Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+"chuong": "Góc và đường thẳng song song"
+},
+{
+"bai": "g7/theorems-and-proofs",
+"ten": "Định lí và chứng minh định lí",
+"chuong": "Góc và đường thẳng song song"
+},
+{
+"bai": "g7/triangle-angle-sum",
+"ten": "Tổng các góc trong một tam giác",
+"chuong": "Tam giác bằng nhau"
+},
+{
+"bai": "g7/congruent-triangles-sss",
+"ten": "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+"chuong": "Tam giác bằng nhau"
+},
+{
+"bai": "g7/congruence-sas-asa",
+"ten": "Trường hợp bằng nhau thứ hai và thứ ba của tam giác",
+"chuong": "Tam giác bằng nhau"
+},
+{
+"bai": "g7/right-triangle-congruence",
+"ten": "Các trường hợp bằng nhau của tam giác vuông",
+"chuong": "Tam giác bằng nhau"
+},
+{
+"bai": "g7/isosceles-perpendicular-bisector",
+"ten": "Tam giác cân. Đường trung trực của đoạn thẳng",
+"chuong": "Tam giác bằng nhau"
+},
+{
+"bai": "g7/g7-collecting-classifying-data",
+"ten": "Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn",
+"chuong": "Thu thập và biểu diễn dữ liệu"
+},
+{
+"bai": "g7/line-graphs",
+"ten": "Biểu đồ đoạn thẳng",
+"chuong": "Thu thập và biểu diễn dữ liệu"
+},
+{
+"bai": "g7/proportions",
+"ten": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+"chuong": "Tỉ lệ thức và đại lượng tỉ lệ"
+},
+{
+"bai": "g7/direct-proportion",
+"ten": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+"chuong": "Tỉ lệ thức và đại lượng tỉ lệ"
+},
+{
+"bai": "g7/algebraic-expressions",
+"ten": "Biểu thức đại số. Đa thức một biến",
+"chuong": "Biểu thức đại số và đa thức một biến"
+},
+{
+"bai": "g7/g7-add-subtract-polynomials",
+"ten": "Phép cộng và phép trừ đa thức một biến. Phép nhân đa thức một biến",
+"chuong": "Biểu thức đại số và đa thức một biến"
+},
+{
+"bai": "g7/dividing-polynomials",
+"ten": "Phép chia đa thức một biến",
+"chuong": "Biểu thức đại số và đa thức một biến"
+},
+{
+"bai": "g7/intro-to-events",
+"ten": "Làm quen với biến cố",
+"chuong": "Làm quen với biến cố và xác suất của biến cố"
+},
+{
+"bai": "g7/intro-to-probability",
+"ten": "Làm quen với xác suất của biến cố",
+"chuong": "Làm quen với biến cố và xác suất của biến cố"
+},
+{
+"bai": "g7/angles-and-opposite-sides",
+"ten": "Quan hệ giữa góc và cạnh đối diện trong một tam giác. Quan hệ giữa đường vuông góc và đường xiên",
+"chuong": "Quan hệ giữa các yếu tố trong một tam giác"
+},
+{
+"bai": "g7/triangle-inequality",
+"ten": "Quan hệ giữa ba cạnh của một tam giác",
+"chuong": "Quan hệ giữa các yếu tố trong một tam giác"
+},
+{
+"bai": "g7/medians-angle-bisectors",
+"ten": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+"chuong": "Quan hệ giữa các yếu tố trong một tam giác"
+},
+{
+"bai": "g7/perpendicular-bisectors-altitudes",
+"ten": "Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác",
+"chuong": "Quan hệ giữa các yếu tố trong một tam giác"
+},
+{
+"bai": "g7/g7-cuboids-and-cubes",
+"ten": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+"chuong": "Một số hình khối trong thực tiễn"
+}
+],
+"8": [
+{
+"bai": "g8/monomials",
+"ten": "Đơn thức",
+"chuong": "Đa thức"
+},
+{
+"bai": "g8/polynomials-several-variables",
+"ten": "Đa thức. Phép cộng và phép trừ đa thức",
+"chuong": "Đa thức"
+},
+{
+"bai": "g8/g8-multiplying-polynomials",
+"ten": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+"chuong": "Đa thức"
+},
+{
+"bai": "g8/squares-identities",
+"ten": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+"chuong": "Hằng đẳng thức đáng nhớ và ứng dụng"
+},
+{
+"bai": "g8/cubes-of-sums-differences",
+"ten": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
+"chuong": "Hằng đẳng thức đáng nhớ và ứng dụng"
+},
+{
+"bai": "g8/factorising-polynomials",
+"ten": "Phân tích đa thức thành nhân tử",
+"chuong": "Hằng đẳng thức đáng nhớ và ứng dụng"
+},
+{
+"bai": "g8/quadrilaterals",
+"ten": "Tứ giác",
+"chuong": "Tứ giác"
+},
+{
+"bai": "g8/isosceles-trapeziums",
+"ten": "Hình thang cân",
+"chuong": "Tứ giác"
+},
+{
+"bai": "g8/parallelograms",
+"ten": "Hình bình hành",
+"chuong": "Tứ giác"
+},
+{
+"bai": "g8/rectangles",
+"ten": "Hình chữ nhật",
+"chuong": "Tứ giác"
+},
+{
+"bai": "g8/rhombuses-and-squares",
+"ten": "Hình thoi và hình vuông",
+"chuong": "Tứ giác"
+},
+{
+"bai": "g8/thales-theorem-triangle",
+"ten": "Định lí Thalès trong tam giác",
+"chuong": "Định lí Thalès"
+},
+{
+"bai": "g8/triangle-midline",
+"ten": "Đường trung bình của tam giác",
+"chuong": "Định lí Thalès"
+},
+{
+"bai": "g8/angle-bisector-theorem",
+"ten": "Tính chất đường phân giác của tam giác",
+"chuong": "Định lí Thalès"
+},
+{
+"bai": "g8/g8-collecting-classifying-data",
+"ten": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+"chuong": "Dữ liệu và biểu đồ"
+},
+{
+"bai": "g8/analysing-charts",
+"ten": "Phân tích số liệu thống kê dựa vào biểu đồ",
+"chuong": "Dữ liệu và biểu đồ"
+},
+{
+"bai": "g8/intro-algebraic-fractions",
+"ten": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+"chuong": "Phân thức đại số"
+},
+{
+"bai": "g8/add-subtract-algebraic-fractions",
+"ten": "Phép cộng và phép trừ phân thức đại số",
+"chuong": "Phân thức đại số"
+},
+{
+"bai": "g8/multiply-divide-algebraic-fractions",
+"ten": "Phép nhân và phép chia phân thức đại số",
+"chuong": "Phân thức đại số"
+},
+{
+"bai": "g8/linear-equations-one-unknown",
+"ten": "Phương trình bậc nhất một ẩn",
+"chuong": "Phương trình bậc nhất và hàm số bậc nhất"
+},
+{
+"bai": "g8/g8-equation-word-problems",
+"ten": "Giải bài toán bằng cách lập phương trình",
+"chuong": "Phương trình bậc nhất và hàm số bậc nhất"
+},
+{
+"bai": "g8/intro-functions-graphs",
+"ten": "Khái niệm hàm số và đồ thị của hàm số",
+"chuong": "Phương trình bậc nhất và hàm số bậc nhất"
+},
+{
+"bai": "g8/linear-functions-graphs",
+"ten": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+"chuong": "Phương trình bậc nhất và hàm số bậc nhất"
+},
+{
+"bai": "g8/gradient-of-a-line",
+"ten": "Hệ số góc của đường thẳng",
+"chuong": "Phương trình bậc nhất và hàm số bậc nhất"
+},
+{
+"bai": "g8/possible-favourable-outcomes",
+"ten": "Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số",
+"chuong": "Mở đầu về tính xác suất của biến cố"
+},
+{
+"bai": "g8/experimental-theoretical-probability",
+"ten": "Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng",
+"chuong": "Mở đầu về tính xác suất của biến cố"
+},
+{
+"bai": "g8/similar-triangles",
+"ten": "Hai tam giác đồng dạng",
+"chuong": "Tam giác đồng dạng"
+},
+{
+"bai": "g8/triangle-similarity-conditions",
+"ten": "Ba trường hợp đồng dạng của hai tam giác",
+"chuong": "Tam giác đồng dạng"
+},
+{
+"bai": "g8/pythagoras-theorem",
+"ten": "Định lí Pythagore và ứng dụng",
+"chuong": "Tam giác đồng dạng"
+},
+{
+"bai": "g8/right-triangle-similarity",
+"ten": "Các trường hợp đồng dạng của hai tam giác vuông",
+"chuong": "Tam giác đồng dạng"
+},
+{
+"bai": "g8/similar-shapes",
+"ten": "Hình đồng dạng",
+"chuong": "Tam giác đồng dạng"
+},
+{
+"bai": "g8/regular-triangular-pyramids",
+"ten": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+"chuong": "Một số hình khối trong thực tiễn"
+}
+],
+"9": [
+{
+"bai": "g9/simultaneous-equations-intro",
+"ten": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+"chuong": "Phương trình và hệ hai phương trình bậc nhất hai ẩn"
+},
+{
+"bai": "g9/solving-simultaneous-equations",
+"ten": "Giải hệ hai phương trình bậc nhất hai ẩn",
+"chuong": "Phương trình và hệ hai phương trình bậc nhất hai ẩn"
+},
+{
+"bai": "g9/simultaneous-equation-problems",
+"ten": "Giải bài toán bằng cách lập hệ phương trình",
+"chuong": "Phương trình và hệ hai phương trình bậc nhất hai ẩn"
+},
+{
+"bai": "g9/equations-reducible-to-linear",
+"ten": "Phương trình quy về phương trình bậc nhất một ẩn",
+"chuong": "Phương trình và bất phương trình bậc nhất một ẩn"
+},
+{
+"bai": "g9/inequalities-and-properties",
+"ten": "Bất đẳng thức và tính chất",
+"chuong": "Phương trình và bất phương trình bậc nhất một ẩn"
+},
+{
+"bai": "g9/linear-inequalities-one-unknown",
+"ten": "Bất phương trình bậc nhất một ẩn",
+"chuong": "Phương trình và bất phương trình bậc nhất một ẩn"
+},
+{
+"bai": "g9/square-roots-radicals",
+"ten": "Căn bậc hai và căn thức bậc hai",
+"chuong": "Căn bậc hai và căn bậc ba"
+},
+{
+"bai": "g9/square-roots-multiply-divide",
+"ten": "Khai căn bậc hai với phép nhân và phép chia",
+"chuong": "Căn bậc hai và căn bậc ba"
+},
+{
+"bai": "g9/simplifying-root-expressions",
+"ten": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+"chuong": "Căn bậc hai và căn bậc ba"
+},
+{
+"bai": "g9/cube-roots",
+"ten": "Căn bậc ba và căn thức bậc ba",
+"chuong": "Căn bậc hai và căn bậc ba"
+},
+{
+"bai": "g9/acute-angle-trig-ratios",
+"ten": "Tỉ số lượng giác của góc nhọn",
+"chuong": "Hệ thức lượng trong tam giác vuông"
+},
+{
+"bai": "g9/right-triangle-side-angle-relations",
+"ten": "Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng",
+"chuong": "Hệ thức lượng trong tam giác vuông"
+},
+{
+"bai": "g9/intro-to-circles",
+"ten": "Mở đầu về đường tròn",
+"chuong": "Đường tròn"
+},
+{
+"bai": "g9/arcs-and-chords",
+"ten": "Cung và dây của một đường tròn",
+"chuong": "Đường tròn"
+},
+{
+"bai": "g9/arc-length-sector-area",
+"ten": "Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên",
+"chuong": "Đường tròn"
+},
+{
+"bai": "g9/line-circle-positions",
+"ten": "Vị trí tương đối của đường thẳng và đường tròn",
+"chuong": "Đường tròn"
+},
+{
+"bai": "g9/two-circle-positions",
+"ten": "Vị trí tương đối của hai đường tròn",
+"chuong": "Đường tròn"
+},
+{
+"bai": "g9/function-y-equals-ax2",
+"ten": "Hàm số y = ax² (a ≠ 0)",
+"chuong": "Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn"
+},
+{
+"bai": "g9/quadratic-equations",
+"ten": "Phương trình bậc hai một ẩn",
+"chuong": "Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn"
+},
+{
+"bai": "g9/vietes-theorem",
+"ten": "Định lí Viète và ứng dụng",
+"chuong": "Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn"
+},
+{
+"bai": "g9/g9-equation-word-problems",
+"ten": "Giải bài toán bằng cách lập phương trình",
+"chuong": "Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn"
+},
+{
+"bai": "g9/frequency-tables-charts",
+"ten": "Bảng tần số và biểu đồ tần số",
+"chuong": "Tần số và tần số tương đối"
+},
+{
+"bai": "g9/relative-frequency-tables",
+"ten": "Bảng tần số tương đối và biểu đồ tần số tương đối",
+"chuong": "Tần số và tần số tương đối"
+},
+{
+"bai": "g9/grouped-frequency-tables",
+"ten": "Bảng tần số, tần số tương đối ghép nhóm và biểu đồ",
+"chuong": "Tần số và tần số tương đối"
+},
+{
+"bai": "g9/random-experiments-sample-space",
+"ten": "Phép thử ngẫu nhiên và không gian mẫu",
+"chuong": "Xác suất của biến cố trong một số mô hình xác suất đơn giản"
+},
+{
+"bai": "g9/event-probability-experiments",
+"ten": "Xác suất của biến cố liên quan tới phép thử",
+"chuong": "Xác suất của biến cố trong một số mô hình xác suất đơn giản"
+},
+{
+"bai": "g9/inscribed-angles",
+"ten": "Góc nội tiếp",
+"chuong": "Đường tròn ngoại tiếp và đường tròn nội tiếp"
+},
+{
+"bai": "g9/circumcircle-incircle",
+"ten": "Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác",
+"chuong": "Đường tròn ngoại tiếp và đường tròn nội tiếp"
+},
+{
+"bai": "g9/cyclic-quadrilaterals",
+"ten": "Tứ giác nội tiếp",
+"chuong": "Đường tròn ngoại tiếp và đường tròn nội tiếp"
+},
+{
+"bai": "g9/regular-polygons",
+"ten": "Đa giác đều",
+"chuong": "Đường tròn ngoại tiếp và đường tròn nội tiếp"
+},
+{
+"bai": "g9/cylinders-and-cones",
+"ten": "Hình trụ và hình nón",
+"chuong": "Một số hình khối trong thực tiễn"
+},
+{
+"bai": "g9/spheres",
+"ten": "Hình cầu",
+"chuong": "Một số hình khối trong thực tiễn"
+}
+]
+}

@@ -20,8 +20,19 @@ const worksheetSupplement = require('../data/question-bank-supplement.json');
 // Câu Lemonmath soạn mới (gói NH, tools/qa/nganhang.py apply): VI + EN, gắn bài học, YCCĐ, dạng, mức
 const lemonmathFile = path.join(__dirname, '..', 'data', 'question-bank-lemonmath.json');
 const lemonmathBank = fs.existsSync(lemonmathFile) ? JSON.parse(fs.readFileSync(lemonmathFile, 'utf8')) : { questions: [] };
-const outlineFile = path.join(__dirname, '..', 'data', 'question-bank-decuong.json');
-const outlineBank = fs.existsSync(outlineFile) ? JSON.parse(fs.readFileSync(outlineFile, 'utf8')) : { documents: {}, questions: [] };
+// Same shape, several files: school outlines split by hand (decuong) and documents turned into questions by the
+// Gemini program on the owner's computer (tailieu, imported with tools/qa/gemini_nhap.py).
+const outlineBank = { documents: {}, questions: [] };
+for (const name of ['question-bank-decuong.json', 'question-bank-tailieu.json']) {
+  const file = path.join(__dirname, '..', 'data', name);
+  if (!fs.existsSync(file)) continue;
+  const part = JSON.parse(fs.readFileSync(file, 'utf8'));
+  for (const [code, doc] of Object.entries(part.documents || {})) {
+    if (outlineBank.documents[code]) throw new Error(`Mã tài liệu ${code} có ở hai file ngân hàng`);
+    outlineBank.documents[code] = doc;
+  }
+  outlineBank.questions.push(...(part.questions || []));
+}
 
 const sections = { mc: 'I', tf: 'II', sa: 'III' };
 const roman = { I: '1', II: '2', III: '3', IV: '4', V: '5' };
@@ -728,7 +739,8 @@ function outlineQuestions(grades) {
     const where = index.get(lesson);
     const ref = code + '#' + anchor;
     const expectedOptions = type === 'mc' || type === 'tf' ? 4 : 0;
-    if (!doc?.title?.trim() || !where || where.grade !== doc.grade || !/^[a-z2-7]{6}$/.test(code) ||
+    // grade 0: a document that covers several grades; each question takes the grade of its lesson
+    if (!doc?.title?.trim() || !where || (doc.grade && where.grade !== doc.grade) || !/^[a-z2-7]{6}$/.test(code) ||
         !/^[a-z0-9-]+$/.test(anchor) || used.has(ref) || !title?.trim() || !['mc', 'tf', 'sa', 'tl'].includes(type) ||
         options.length !== expectedOptions || options.some((item) => !item.trim()) || !prompt?.trim() || !answer?.trim() ||
         !solution?.trim() || !skill?.trim() || !Array.isArray(levels) || levels.length !== (type === 'tf' ? 4 : 1) ||
@@ -748,7 +760,7 @@ function outlineQuestions(grades) {
       ? [...answer].map((value, i) => 'abcd'[i] + ') ' + (value === 'T' ? 'Đúng' : 'Sai')).join(' · ')
       : answer;
     return {
-      code: owner, grade: doc.grade, type, title, anchor, tags: [{ marker: title, lesson, skill, levels }],
+      code: owner, grade: where.grade, type, title, anchor, tags: [{ marker: title, lesson, skill, levels }],
       prompt: markup(prompt, owner), options: options.map((option) => optionMarkup(option, owner)),
       answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, owner) : undefined,
       explanation: markup(solution, owner),

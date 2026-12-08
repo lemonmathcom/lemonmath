@@ -1,0 +1,23 @@
+{
+ "thu_muc_nguon": "C:\\TaiLieuToan\\MATH 2 KNTT",
+ "bo_qua_thu_muc": [
+  "Sách Giáo Khoa Toán THCS"
+ ],
+ "uu_tien_thu_muc": [
+  "Đề Thi",
+  "Tài Liệu"
+ ],
+ "thu_muc_ket_qua": "C:\\TaiLieuToan\\_lemonmath\\gemini-nganhang\\ket-qua",
+ "chep_them_sang": "",
+ "mo_hinh": [
+  "gemini-3.5-flash",
+  "gemini-3-flash",
+  "gemini-2.5-flash"
+ ],
+ "mo_hinh_kiem_tra": "",
+ "so_trang_moi_lan": 6,
+ "so_cau_moi_lan_kiem_tra": 12,
+ "nghi_giua_hai_lan_goi_giay": 15,
+ "toi_da_lan_goi_moi_ngay": 0,
+ "kiem_tra_cheo": true
+}

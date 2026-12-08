@@ -1,0 +1,30 @@
+GEMINI SOẠN CÂU HỎI CHO NGÂN HÀNG LEMONMATH
+(chương trình chạy trên máy này, gọi Gemini qua khoá API; Claude soạn ngày 08/12/2026)
+
+VIỆC CHƯƠNG TRÌNH LÀM
+- Đọc lần lượt các file PDF trong C:\TaiLieuToan\MATH 2 KNTT (bỏ qua thư mục "Sách Giáo Khoa Toán THCS": sách bài tập
+  của nhà xuất bản, không đưa lên ngân hàng). Bỏ qua file .docx, .rar (đã có bản PDF cùng tên).
+- Mỗi tài liệu: Gemini đọc lướt để biết lớp, đơn vị/tác giả, trang nào chỉ có đáp án; rồi chép từng câu hỏi theo từng
+  6 trang thành câu đúng mẫu ngân hàng (trắc nghiệm, đúng sai, trả lời ngắn, tự luận; bài học lớp 6–9; mức NB/TH/VD/VDC;
+  lời giải đủ bước); cuối cùng Gemini GIẢI LẠI ĐỘC LẬP từng câu để so đáp án.
+- Kết quả của mỗi tài liệu nằm trong thư mục ket-qua\ cạnh file này:
+    L6-<mã>-<tên>.jsonl        các câu đạt (mỗi dòng một câu)
+    L6-<mã>-<tên>.can-xem.jsonl câu cần hình vẽ hoặc sai mẫu (Claude xem sau)
+    L6-<mã>-<tên>.meta.json    thông tin tài liệu, số câu, kết quả giải lại
+- Hết hạn mức miễn phí trong ngày của Gemini thì tự dừng; hạn mức mới có từ khoảng 15:00 giờ Việt Nam
+  (nửa đêm giờ Mỹ), lần chạy sau làm tiếp đúng chỗ dừng. Không tốn tiền nếu khoá API ở gói miễn phí.
+
+CÀI ĐẶT (một lần)
+1. Lấy khoá API Gemini: mở https://aistudio.google.com/apikey , đăng nhập Google, bấm "Create API key", chép khoá.
+   (Khoá là của thầy, chỉ lưu trên máy này. Đừng gửi khoá cho ai, kể cả Claude.)
+2. Bấm đúp CAI-DAT.bat: cài thư viện, dán khoá API, kiểm tra kết nối. Thấy dòng "Khoá API dùng được" là xong.
+   (Máy chưa có Python thì cài ở https://www.python.org/downloads/ , nhớ tích "Add python.exe to PATH".)
+3. Bấm đúp CHAY-THU-1-FILE.bat: làm thử một tài liệu (đề thi nhỏ, vài phút). Xong thì báo Claude xem thử kết quả.
+4. Bấm đúp CAI-LICH.bat: Windows tự chạy chương trình mỗi giờ một lần khi máy bật. Tắt: XOA-LICH.bat.
+
+DÙNG HẰNG NGÀY
+- Không cần làm gì. Xem tiến độ: XEM-BAO-CAO.bat (hoặc mở bao-cao.txt). Nhật kí chi tiết: nhat-ky.txt.
+- Khi muốn đăng: nhắn Claude "nhận bài Gemini". Claude đọc thẳng thư mục ket-qua (cho phép truy cập thư mục khi được hỏi),
+  kiểm tra, ghép vào ngân hàng câu hỏi trên lemonmath.com. Không cần tải file lên.
+- Muốn đổi thư mục nguồn, bỏ bớt thư mục, đổi số trang mỗi lần: sửa cau-hinh.json bằng Notepad.
+- Không xoá trang-thai.json (chương trình nhớ tiến độ trong đó). Thêm PDF mới vào MATH 2 KNTT thì lần chạy sau tự làm.
