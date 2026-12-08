@@ -18,6 +18,7 @@
  *   POST /v1/classes/:id/student-report-link    POST /v1/student-report
  *   POST /v1/student-report/lookup    POST /v1/student-report/refresh
  *   GET|PATCH|DELETE /v1/assignments/:code        POST /v1/assignments/:code/reset
+ *     (PATCH: title, open_at, close_at, duration_min, late_min (tests), show_key, require_pin, shuffle, track_away, close_now)
  *   GET  /v1/hw/:code      POST /v1/hw/:code/start   PUT /v1/hw/:code/save   POST /v1/hw/:code/submit   POST /v1/hw/:code/result
  *   POST /v1/hw/:code/join (a student types their own name, when the class allows it)
  *   POST /v1/journey/new | /sync | /view | /delete | /mocks (a student's learning code and saved mock exams)
@@ -742,15 +743,57 @@ async function getAssignment(req, env, code) {
   });
 }
 
+/* The teacher edits an assignment after setting it: title, timetable, options. The questions and the kind of assignment
+   never change (the students' marks would stop matching). Once a student has started: the opening time stays put; a
+   test's time allowed, late window and closing time never shrink (to stop early there is "close now"); a homework
+   limit per student never shrinks or appears (its due time may still move, like "close now"); page-leaving tracking
+   cannot be switched on behind the students' backs. A test that has closed with students in it is not reopened: its
+   answers are already on their screens. Times within a minute of the old ones count as unchanged (the form's clock
+   has no seconds). */
 async function patchAssignment(req, env, code) {
   const t = await auth(req, env), a = await ownAssignment(env, t, code, false), b = await readBody(req), now = Date.now();
+  const started = (await env.DB.prepare('SELECT count(*) AS n FROM attempts WHERE assignment_id = ? AND started_at IS NOT NULL').bind(code).first()).n;
+  const test = a.mode === 'test', closed = a.close_at <= now;
   const title = b.title != null ? clean(b.title, 120) || a.title : a.title;
-  let w = { open: a.open_at, close: a.close_at };
+  const moved = (v, old) => v != null && Math.abs(num(v, 0, 4e12, old) - old) >= MIN;
+  const curLate = test ? Math.max(0, Math.round((a.close_at - a.open_at) / MIN) - a.duration_min) : 0;
+  let w = { open: a.open_at, close: a.close_at }, dur = a.duration_min;
   if (b.close_now) w = { open: Math.min(a.open_at, now), close: now };
-  else if (b.open_at != null || b.close_at != null) w = window_(b, a);
-  const showKey = b.show_key === 'submit' || b.show_key === 'close' ? b.show_key : a.show_key;
-  await env.DB.prepare('UPDATE assignments SET title = ?, open_at = ?, close_at = ?, show_key = ?, purge_at = ? WHERE id = ?').bind(title, w.open, w.close, showKey, w.close + KEEP_DAYS * DAY, code).run();
-  return json({ assignment: pubAssignment(Object.assign(a, { title, open_at: w.open, close_at: w.close, show_key: showKey })), now });
+  else if (test && (moved(b.open_at, a.open_at) || (b.duration_min != null && num(b.duration_min, 0, 300, dur) !== dur) || (b.late_min != null && num(b.late_min, 0, 1440, curLate) !== curLate))) {
+    // a test is set by its start, the time allowed and the late window; the closing time follows from them
+    const open = moved(b.open_at, a.open_at) ? num(b.open_at, 0, 4e12, a.open_at) : a.open_at;
+    dur = b.duration_min != null ? num(b.duration_min, 0, 300, a.duration_min) : a.duration_min;
+    const late = b.late_min != null ? num(b.late_min, 0, 1440, curLate) : curLate;
+    if (!(dur >= 1)) fail(400, 'need_duration');
+    if (started && closed) fail(409, 'test_closed');
+    if (started && open !== a.open_at) fail(409, 'started');
+    if (started && (dur < a.duration_min || late < curLate)) fail(409, 'started_shorter');
+    w = window_({ open_at: open, close_at: open + (late + dur) * MIN }, null);
+  } else if (moved(b.open_at, a.open_at) || moved(b.close_at, a.close_at)) {
+    const open = moved(b.open_at, a.open_at) ? num(b.open_at, 0, 4e12, a.open_at) : a.open_at;
+    const close = moved(b.close_at, a.close_at) ? num(b.close_at, 0, 4e12, a.close_at) : a.close_at;
+    if (started && open !== a.open_at) fail(409, 'started');
+    if (test && started && closed && close > now) fail(409, 'test_closed');
+    if (test && started && close < a.close_at) fail(409, 'started_shorter');
+    if (test && close - open < dur * MIN) fail(400, 'bad_time');
+    w = window_({ open_at: open, close_at: close }, a);
+  }
+  if (!test && b.duration_min != null) {
+    dur = num(b.duration_min, 0, 300, a.duration_min);
+    // homework: a limit per student may grow or go away once someone has started, never shrink or appear
+    if (started && dur !== a.duration_min && (dur && (!a.duration_min || dur < a.duration_min))) fail(409, 'started_shorter');
+  }
+  const showKey = test ? 'close' : b.show_key === 'submit' || b.show_key === 'close' ? b.show_key : a.show_key;
+  const pin = test ? 1 : typeof b.require_pin === 'boolean' ? (b.require_pin ? 1 : 0) : a.require_pin;
+  const shuffle = test ? 1 : typeof b.shuffle === 'boolean' ? (b.shuffle ? 1 : 0) : a.shuffle;
+  let away = a.track_away ? 1 : 0;
+  if (a.mode === 'home' && typeof b.track_away === 'boolean' && (b.track_away ? 1 : 0) !== away) {
+    if (started && b.track_away) fail(409, 'started');
+    away = b.track_away ? 1 : 0;
+  }
+  await env.DB.prepare('UPDATE assignments SET title = ?, open_at = ?, close_at = ?, duration_min = ?, show_key = ?, require_pin = ?, shuffle = ?, track_away = ?, purge_at = ? WHERE id = ?')
+    .bind(title, w.open, w.close, dur, showKey, pin, shuffle, away, w.close + KEEP_DAYS * DAY, code).run();
+  return json({ assignment: pubAssignment(Object.assign(a, { title, open_at: w.open, close_at: w.close, duration_min: dur, show_key: showKey, require_pin: pin, shuffle, track_away: away })), started, now });
 }
 
 async function deleteAssignment(req, env, code) {

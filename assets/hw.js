@@ -249,10 +249,10 @@
       '<button class="btn" type="submit" id="hw-go">' + (isTest() ? T.tStart : T.start) + '</button><p class="tool-msg" id="hw-msg" aria-live="polite">' + esc(msg) + '</p><p class="hw-wait" id="hw-wait"></p>' +
       (info.self_join ? '<p class="hw-alt">' + T.notListed + ' <button type="button" class="tool-link" id="hw-toname">' + T.typeName + '</button></p>' : '') + '</form>';
     if ($('#hw-toname')) $('#hw-toname').addEventListener('click', function () { who('', 'name'); });
-    var go = $('#hw-go'), wait = $('#hw-wait');
+    var go = $('#hw-go'), wait = $('#hw-wait'), checked = now();
     var gate = function () {
       var t = now();
-      if (t < info.open_at) { go.disabled = true; wait.textContent = T.opensIn + ' ' + span(info.open_at - t); }
+      if (t < info.open_at) { go.disabled = true; wait.textContent = T.opensIn + ' ' + span(info.open_at - t); if (t - checked > 60e3) { checked = t; refreshInfo(); } }
       else { go.disabled = false; wait.textContent = closed ? T.closed + ' ' + fmtDT(info.close_at, true) : ''; clearInterval(tickT); }
     };
     gate(); if (now() < info.open_at) tickT = setInterval(gate, 1000);
@@ -267,6 +267,18 @@
     });
   }
 
+  /* waiting for the opening time: once a minute, pick up what the teacher may have changed since the page opened
+     (start time, time allowed, title, personal code on or off) */
+  function refreshInfo() {
+    api('GET', '/v1/hw/' + code).then(function (r) {
+      if (r.status !== 200 || view !== 'who') return;
+      var pinChanged = !!r.require_pin !== !!info.require_pin;
+      info = r; st.info = r; keep();
+      var h = $('.hw-head'); if (h) h.outerHTML = headHtml();
+      if (pinChanged && $('#hw-sid')) who('');
+    });
+  }
+
   /* not on the list (the class allows it): type a full name, get a personal code, then start */
   function nameForm(msg) {
     app.innerHTML = headHtml() + '<form class="jn-form hw-who" id="hw-who"><h3>' + T.typeName + '</h3>' +
@@ -274,10 +286,10 @@
       '<button class="btn" type="submit" id="hw-go">' + T.joinGo + '</button><p class="tool-msg" id="hw-msg" aria-live="polite">' + esc(msg) + '</p><p class="hw-wait" id="hw-wait"></p>' +
       (info.roster.length ? '<p class="hw-alt"><button type="button" class="tool-link" id="hw-tolist">' + T.backList + '</button></p>' : '') + '</form>';
     if ($('#hw-tolist')) $('#hw-tolist').addEventListener('click', function () { who('', 'list'); });
-    var go = $('#hw-go'), wait = $('#hw-wait');
+    var go = $('#hw-go'), wait = $('#hw-wait'), checked = now();
     var gate = function () {
       var t = now();
-      if (t < info.open_at) { go.disabled = true; wait.textContent = T.opensIn + ' ' + span(info.open_at - t); }
+      if (t < info.open_at) { go.disabled = true; wait.textContent = T.opensIn + ' ' + span(info.open_at - t); if (t - checked > 60e3) { checked = t; refreshInfo(); } }
       else { go.disabled = false; wait.textContent = ''; clearInterval(tickT); }
     };
     gate(); if (now() < info.open_at) tickT = setInterval(gate, 1000);

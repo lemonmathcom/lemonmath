@@ -56,7 +56,7 @@
     email: 'Email', pw: 'Mật khẩu', pw2: 'Nhập lại mật khẩu', pwNew: 'Mật khẩu mới', name: 'Họ tên hiển thị', nameHint: 'Học sinh và phụ huynh sẽ thấy tên này. Ví dụ: Cô Nguyễn Thị Lan', pwHint: 'Ít nhất 8 kí tự', newAcc: 'Tạo tài khoản', forgotQ: 'Quên mật khẩu?', backLogin: '← Quay lại đăng nhập', resetH: 'Đặt lại mật khẩu', school: 'Trường (không bắt buộc)', rc: 'Mã khôi phục (12 kí tự)',
     agree: 'Tôi là giáo viên. Tôi đồng ý để Lemonmath lưu danh sách học sinh, mã cá nhân và bài làm của lớp tôi để chấm bài và báo kết quả cho tôi. Bài làm tự xóa 30 ngày sau khi bài đóng. Điểm và trạng thái nộp dùng cho báo cáo được lưu đến hết năm dương lịch kế tiếp tính theo hạn nộp. Tôi có thể xóa lớp hoặc tài khoản bất cứ lúc nào và sẽ báo cho học sinh, phụ huynh biết. <a href="/vi/bao-mat/" target="_blank" rel="noopener">Xem Chính sách bảo mật</a>.',
     needAgree: 'Thầy cô vui lòng đánh dấu ô đồng ý ở trên.', short: 'Mật khẩu cần ít nhất 8 kí tự.', mismatch: 'Hai mật khẩu chưa giống nhau.', fill: 'Thầy cô điền đủ các ô nhé.',
-    errs: { bad_login: 'Email hoặc mật khẩu chưa đúng.', bad_recovery: 'Email hoặc mã khôi phục chưa đúng.', email_taken: 'Email này đã có tài khoản. Thầy cô chọn Đăng nhập và dùng phương thức đã đăng ký nhé.', bad_email: 'Email chưa đúng dạng.', locked: 'Thử sai nhiều lần nên tài khoản tạm khóa 15 phút. Thầy cô thử lại sau nhé.', offline: 'Chưa kết nối được máy chủ. Thầy cô kiểm tra mạng rồi thử lại.', too_many_today: 'Hôm nay thầy cô đã giao nhiều bài, mai thử lại nhé.', bad_time: 'Giờ đóng phải sau giờ mở.', need_duration: 'Bài kiểm tra cần thời gian làm bài (phút).', bad_code: 'Mã chưa đúng hoặc đã hết hạn.', email_off: 'Chưa bật gửi email. Thầy cô dùng mã khôi phục nhé.', past: 'Giờ đóng đã qua rồi.', too_long: 'Mỗi bài mở tối đa 60 ngày.', no_students: 'Danh sách học sinh đang trống.', too_many_students: 'Mỗi lớp tối đa 80 học sinh.', too_many_classes: 'Mỗi tài khoản tối đa 40 lớp.', server: 'Máy chủ gặp lỗi. Thầy cô thử lại sau ít phút.' },
+    errs: { bad_login: 'Email hoặc mật khẩu chưa đúng.', bad_recovery: 'Email hoặc mã khôi phục chưa đúng.', email_taken: 'Email này đã có tài khoản. Thầy cô chọn Đăng nhập và dùng phương thức đã đăng ký nhé.', bad_email: 'Email chưa đúng dạng.', locked: 'Thử sai nhiều lần nên tài khoản tạm khóa 15 phút. Thầy cô thử lại sau nhé.', offline: 'Chưa kết nối được máy chủ. Thầy cô kiểm tra mạng rồi thử lại.', too_many_today: 'Hôm nay thầy cô đã giao nhiều bài, mai thử lại nhé.', bad_time: 'Giờ đóng phải sau giờ mở.', need_duration: 'Bài kiểm tra cần thời gian làm bài (phút).', bad_code: 'Mã chưa đúng hoặc đã hết hạn.', email_off: 'Chưa bật gửi email. Thầy cô dùng mã khôi phục nhé.', past: 'Giờ đóng đã qua rồi.', too_long: 'Mỗi bài mở tối đa 60 ngày.', no_students: 'Danh sách học sinh đang trống.', too_many_students: 'Mỗi lớp tối đa 80 học sinh.', too_many_classes: 'Mỗi tài khoản tối đa 40 lớp.', started: 'Đã có em bắt đầu làm nên không đổi được mục này.', started_shorter: 'Đã có em bắt đầu làm: chỉ được kéo dài thời gian, không rút ngắn. Muốn dừng sớm, dùng “Đóng bài ngay”.', test_closed: 'Bài kiểm tra đã đóng và đã có em làm, nên không mở lại được (đáp án đã hiện). Thầy cô giao bài kiểm tra mới nhé.', server: 'Máy chủ gặp lỗi. Thầy cô thử lại sau ít phút.' },
     rcTitle: 'Mã khôi phục của thầy cô', rcLead: 'Thầy cô chép lại mã này và cất ở chỗ an toàn (sổ tay, ghi chú trên điện thoại). Khi quên mật khẩu, mã này giúp đặt mật khẩu mới. Mã chỉ hiện một lần trên màn hình.', rcMailed: 'Mã cũng đã được gửi vào email đăng kí của thầy cô (xem cả mục Thư rác nếu chưa thấy).',
     viaMail: 'Nhận mã qua email', viaRc: 'Dùng mã khôi phục', sendCode: 'Gửi mã vào email', code6: 'Mã 6 số trong email', sentCode: function (m) { return 'Nếu email này có tài khoản dùng mật khẩu, Lemonmath vừa gửi một mã 6 số (dùng được trong ' + m + ' phút). Xem cả mục Thư rác.'; }, setPw: 'Đặt mật khẩu mới',
     rcNew: 'Tạo mã khôi phục mới', rcNewLead: 'Làm mất mã khôi phục? Tạo mã mới: mã cũ sẽ không dùng được nữa.', sureRc: 'Tạo mã khôi phục mới? Mã cũ sẽ không dùng được nữa.', rcCopy: 'Sao chép mã', rcSave: 'Tải về máy', rcDone: 'Tôi đã lưu mã', copied: 'Đã sao chép',
@@ -98,6 +98,16 @@
       if (a.mode === 'test') return '📝 Bài kiểm tra: ' + a.title + ' (lớp ' + cls + ')\nBắt đầu lúc ' + t1 + ', làm trong ' + a.duration_min + ' phút. Vào muộn nhất lúc ' + tl + ', sau đó trang không cho vào nữa.\nCác con mở đường dẫn: ' + link + '\nChọn đúng tên mình, nhập mã cá nhân 4 số cô đã phát, rồi bấm Bắt đầu. Đồng hồ chạy từ lúc bấm và không dừng lại khi thoát ra.\nMã bài: ' + a.code + '\nNhờ bố mẹ giúp con có chỗ ngồi yên tĩnh đúng giờ này. Cảm ơn các bố mẹ!';
       return '📚 ' + a.title + ' (lớp ' + cls + ')\nThời gian: từ ' + t1 + ' đến ' + t2 + (a.duration_min ? ', mỗi em làm tối đa ' + a.duration_min + ' phút' : '') + '.\nCác con mở đường dẫn: ' + link + '\nChọn đúng tên mình' + (a.require_pin ? ', nhập mã cá nhân 4 số' : '') + ', rồi làm bài. Nhớ ghi lời giải vào vở nhé!\nMã bài: ' + a.code + '\nNhờ bố mẹ nhắc con làm đúng giờ và khen con khi con cố gắng. Cảm ơn các bố mẹ!'; },
     board: 'Kết quả', refresh: 'Làm mới', closeNow: 'Đóng bài ngay', sureClose: 'Đóng bài ngay bây giờ? Em nào đang làm sẽ được tự nộp với các câu đã làm.', extend: 'Gia hạn', ext: ['+15 phút', '+1 giờ', '+1 ngày'], extT: ['+5 phút', '+15 phút'], extH: ['+1 giờ', '+1 ngày'], adjust: 'Gia hạn hoặc đóng sớm', perStu: function (m) { return 'mỗi em ' + m + ' phút'; }, perMax: function (m) { return 'mỗi em tối đa ' + m + ' phút'; }, due: 'Hạn nộp', opens: 'Mở', qrH: 'Mã QR để chiếu lên bảng', delHwH: 'Xóa bài này', reshare: 'Gửi cho học sinh', delHw: 'Xóa bài', sureDelHw: 'Xóa bài này cùng bài làm của học sinh? Không thể hoàn tác.',
+    editBtn: '✏️ Sửa bài', editH: 'Sửa bài', backHw: '← Về bài', edInfo: 'Thông tin bài', edWhen: 'Lịch làm bài', edOpt: 'Tùy chọn', edSave: 'Lưu thay đổi', edCancel: 'Hủy',
+    edFree: 'Chưa em nào bắt đầu làm, nên thầy cô sửa được mọi mục dưới đây.',
+    edStartedT: function (n) { return 'Đã có ' + n + ' em bắt đầu làm. Để công bằng với các em: giờ bắt đầu giữ nguyên; thời gian làm bài và thời gian cho vào muộn chỉ được tăng, không giảm. Muốn dừng sớm, dùng “Đóng bài ngay” ở trang bài.'; },
+    edStartedH: function (n) { return 'Đã có ' + n + ' em bắt đầu làm, nên giờ mở giữ nguyên; giới hạn phút mỗi em chỉ được tăng hoặc bỏ hẳn. Hạn nộp vẫn đổi được.'; },
+    edFrozen: 'Bài kiểm tra đã đóng và các em đã làm đã xem được đáp án, nên chỉ sửa được tên bài. Muốn cho làm lại, thầy cô giao một bài kiểm tra mới.',
+    edReopen: 'Bài đã đóng. Đặt hạn nộp mới (sau bây giờ) để mở lại cho các em chưa làm.', edReopenKey: ' Lưu ý: các em đã nộp đã xem được đáp án.',
+    edKeep: 'Câu hỏi và loại bài giữ nguyên sau khi giao, để điểm của các em đã làm vẫn đúng. Muốn đổi câu hỏi: giao bài mới, rồi xóa bài này.',
+    edLocked: 'Đã có em bắt đầu làm, giữ nguyên.', edAtLeast: function (m) { return 'Không ít hơn ' + m + ' phút.'; }, edNoNewLimit: 'Đã có em bắt đầu làm, không thêm giới hạn được.',
+    edAwayLocked: 'Chỉ bật được khi chưa em nào bắt đầu (các em cần được báo trước).',
+    edNone: 'Chưa có gì thay đổi.', edSaved: '✓ Đã lưu thay đổi.', edResend: 'Giờ làm bài đã đổi: thầy cô sao chép tin nhắn mới dưới đây và gửi lại vào nhóm Zalo để các em và bố mẹ biết.',
     copyScores: 'Chép bảng điểm', csv: 'Tải CSV', toSc: 'Viết nhận xét gửi phụ huynh →', status: 'Trạng thái', score: 'Điểm', time: 'Thời gian', q: 'Câu',
     s: { none: 'Chưa vào', work: 'Đang làm', done: 'Đã nộp', auto: 'Tự nộp khi hết giờ', late: 'Nộp muộn (mất mạng)', locked: 'Khóa (sai mã nhiều lần)' },
     reset: 'Cho làm lại', unlock: 'Mở khóa', sureReset: function (n) { return 'Xóa bài làm của ' + n + ' để em làm lại từ đầu?'; },
@@ -134,7 +144,7 @@
     email: 'Email', pw: 'Password', pw2: 'Password again', pwNew: 'New password', name: 'Display name', nameHint: 'Students and parents will see it. For example: Ms Lan Nguyen', pwHint: 'At least 8 characters', newAcc: 'Create an account', forgotQ: 'Forgot your password?', backLogin: '← Back to log in', resetH: 'Reset your password', school: 'School (optional)', rc: 'Recovery code (12 characters)',
     agree: 'I am a teacher. I agree that Lemonmath keeps my class list, the personal codes and my students’ answers to mark the work and report to me. Answers are deleted 30 days after an assignment closes. Report scores and submission statuses are kept through the next calendar year after the due date. I can delete a class or the account at any time and will let my students and their parents know. <a href="/privacy/" target="_blank" rel="noopener">Read the privacy policy</a>.',
     needAgree: 'Please tick the agreement box above.', short: 'The password needs at least 8 characters.', mismatch: 'The two passwords are not the same.', fill: 'Please fill in every box.',
-    errs: { bad_login: 'Email or password is not right.', bad_recovery: 'Email or recovery code is not right.', email_taken: 'This email already has an account. Choose Log in and use the method you registered with.', bad_email: 'That email does not look right.', locked: 'Too many wrong tries, so the account is locked for 15 minutes. Please try later.', offline: 'Could not reach the server. Check your connection and try again.', too_many_today: 'You have set many assignments today. Please try tomorrow.', bad_time: 'The closing time must be after the opening time.', need_duration: 'A test needs a time limit (minutes).', bad_code: 'The code is not right or has expired.', email_off: 'Email is not switched on yet. Please use your recovery code.', past: 'The closing time has already passed.', too_long: 'An assignment can stay open for at most 60 days.', no_students: 'The class list is empty.', too_many_students: 'A class can have at most 80 students.', too_many_classes: 'An account can have at most 40 classes.', server: 'The server hit an error. Please try again in a few minutes.' },
+    errs: { bad_login: 'Email or password is not right.', bad_recovery: 'Email or recovery code is not right.', email_taken: 'This email already has an account. Choose Log in and use the method you registered with.', bad_email: 'That email does not look right.', locked: 'Too many wrong tries, so the account is locked for 15 minutes. Please try later.', offline: 'Could not reach the server. Check your connection and try again.', too_many_today: 'You have set many assignments today. Please try tomorrow.', bad_time: 'The closing time must be after the opening time.', need_duration: 'A test needs a time limit (minutes).', bad_code: 'The code is not right or has expired.', email_off: 'Email is not switched on yet. Please use your recovery code.', past: 'The closing time has already passed.', too_long: 'An assignment can stay open for at most 60 days.', no_students: 'The class list is empty.', too_many_students: 'A class can have at most 80 students.', too_many_classes: 'An account can have at most 40 classes.', started: 'A student has already started, so this cannot change.', started_shorter: 'A student has already started: time can be extended, not cut. To stop early, use “Close now”.', test_closed: 'The test has closed and students have taken it, so it cannot reopen (the answers are out). Please set a new test.', server: 'The server hit an error. Please try again in a few minutes.' },
     rcTitle: 'Your recovery code', rcLead: 'Write this code down and keep it somewhere safe (a notebook, a note on your phone). If you forget your password, it lets you set a new one. It is shown on screen only once.', rcMailed: 'It has also been sent to your sign-up email (check the spam folder if you cannot see it).',
     viaMail: 'Get a code by email', viaRc: 'Use my recovery code', sendCode: 'Email me a code', code6: '6-digit code from the email', sentCode: function (m) { return 'If this email has a password account, Lemonmath has just sent a 6-digit code (it works for ' + m + ' minutes). Check the spam folder too.'; }, setPw: 'Set the new password',
     rcNew: 'Make a new recovery code', rcNewLead: 'Lost your recovery code? Make a new one; the old one will stop working.', sureRc: 'Make a new recovery code? The old one will stop working.', rcCopy: 'Copy the code', rcSave: 'Save to this device', rcDone: 'I have saved the code', copied: 'Copied',
@@ -175,6 +185,16 @@
       if (a.mode === 'test') return '📝 Test: ' + a.title + ' (class ' + cls + ')\nStarts at ' + t1 + ', ' + a.duration_min + ' minutes. Start by ' + tl + ' at the latest; after that the page will not let you in.\nOpen: ' + link + '\nChoose your name, type your 4-digit personal code, then press Start. The clock runs from then and does not stop if you leave the page.\nCode: ' + a.code + '\nParents, please help your child find a quiet place at this time. Thank you!';
       return '📚 ' + a.title + ' (class ' + cls + ')\nWhen: ' + t1 + ' to ' + t2 + (a.duration_min ? ', up to ' + a.duration_min + ' minutes each' : '') + '.\nOpen: ' + link + '\nChoose your name' + (a.require_pin ? ', type your 4-digit personal code' : '') + ', then start. Remember to write your working in your book!\nCode: ' + a.code + '\nParents, please remind your child of the time and praise the effort. Thank you!'; },
     board: 'Results', refresh: 'Refresh', closeNow: 'Close now', sureClose: 'Close the assignment now? Students still working are handed in with what they have.', extend: 'Extend', ext: ['+15 min', '+1 hour', '+1 day'], extT: ['+5 min', '+15 min'], extH: ['+1 hour', '+1 day'], adjust: 'Extend or close early', perStu: function (m) { return m + ' minutes each'; }, perMax: function (m) { return 'up to ' + m + ' minutes each'; }, due: 'Due', opens: 'Opens', qrH: 'QR code for the projector', delHwH: 'Delete this assignment', reshare: 'Send to students', delHw: 'Delete', sureDelHw: 'Delete this assignment and the students’ work? This cannot be undone.',
+    editBtn: '✏️ Edit', editH: 'Edit assignment', backHw: '← Back to the assignment', edInfo: 'Details', edWhen: 'Timetable', edOpt: 'Options', edSave: 'Save changes', edCancel: 'Cancel',
+    edFree: 'Nobody has started yet, so you can change everything below.',
+    edStartedT: function (n) { return (n === 1 ? '1 student has' : n + ' students have') + ' started. To be fair to them, the start time stays as it is, and the time allowed and the late window can grow but not shrink. To stop early, use “Close now” on the assignment page.'; },
+    edStartedH: function (n) { return (n === 1 ? '1 student has' : n + ' students have') + ' started, so the opening time stays as it is, and the limit per student can only grow or be removed. The due time can still change.'; },
+    edFrozen: 'The test has closed and the students who took it have seen the answers, so only the title can change. To let them sit it again, set a new test.',
+    edReopen: 'This assignment has closed. Set a new due time (later than now) to reopen it for students who have not done it.', edReopenKey: ' Note: students who handed in have already seen the answers.',
+    edKeep: 'The questions and the kind of assignment stay as they were set, so the marks already given stay right. To change the questions, set a new assignment and delete this one.',
+    edLocked: 'A student has started: kept as it is.', edAtLeast: function (m) { return 'At least ' + m + ' minutes.'; }, edNoNewLimit: 'A student has started: no limit can be added now.',
+    edAwayLocked: 'Can only be switched on before anyone starts (students must be told first).',
+    edNone: 'Nothing has changed.', edSaved: '✓ Changes saved.', edResend: 'The times have changed: copy the new message below and send it to the class group again so students and parents know.',
     copyScores: 'Copy scores', csv: 'Download CSV', toSc: 'Write notes for parents →', status: 'Status', score: 'Score', time: 'Time', q: 'Q',
     s: { none: 'Not started', work: 'Working', done: 'Handed in', auto: 'Handed in when time ran out', late: 'Late (no connection)', locked: 'Locked (wrong code too often)' },
     reset: 'Let them start again', unlock: 'Unlock', sureReset: function (n) { return 'Delete ' + n + '’s work so they can start again?'; },
@@ -270,6 +290,7 @@
     if (!me || !me.token) { if (h[0] === 'khoi-phuc' || h[0] === 'recover') authView('forgot'); else authView(h[0] === 'dang-ki' || h[0] === 'signup' ? 'signup' : 'login'); return; }
     if (h[0] === 'lop' && h[1] && h[2] === 'giao') newHwView(h[1]);
     else if (h[0] === 'lop' && h[1]) classView(h[1], h[2] === 'bao-cao' ? 'report' : h[2] === 'hoc-sinh' ? 'stu' : 'hw', Number(h[3]));
+    else if (h[0] === 'bai' && h[1] && h[2] === 'sua') editView(h[1]);
     else if (h[0] === 'bai' && h[1]) hwView(h[1], h[2] === 'bao-cao' && /^\d{13}$/.test(h[3]) ? h[3] : '');
     else if (h[0] === 'tai-khoan') accountView();
     else homeView();
@@ -1202,11 +1223,16 @@
     if (ex.length) key = key.concat(['<h3 class="lp-h" data-kwn>' + T.exH + '</h3>'], ex);
     return [{ blocks: test, code: a.code, duration: a.mode === 'test' && a.duration_min ? a.duration_min + (vi ? ' phút' : ' minutes') : '' }, { blocks: key, key: true, label: T.keyLbl }];
   }
+  /* still on this assignment's page (and not on its edit form) */
+  function onHw(code) { var h = location.hash; return h.indexOf('#/bai/' + code) === 0 && !/\/sua$/.test(h); }
+  var edited = null;   // { code, resend }: set by the edit form, read once by the assignment page
   function hwView(code, returnWeek) {
     var share = /\/gui$/.test(location.hash), paperOn = share, paperEl = null;   // straight after setting it, the teacher sees the test as a PDF
+    var just = edited && edited.code === code ? edited : null; edited = null;
+    if (just && just.resend) share = true;   // new times: the message for the class group has changed, so it is shown again
     app.innerHTML = top() + '<p>' + T.loading + '</p>';
     var load = function () {
-      return api('GET', '/v1/assignments/' + code).then(function (r) { if (location.hash.indexOf('#/bai/' + code) === 0) draw(r); return r; }).catch(function (e) { app.innerHTML = top() + '<p class="tool-msg">' + errText(e) + '</p>'; });
+      return api('GET', '/v1/assignments/' + code).then(function (r) { if (onHw(code)) draw(r); return r; }).catch(function (e) { if (onHw(code)) app.innerHTML = top() + '<p class="tool-msg">' + errText(e) + '</p>'; });
     };
     var draw = function (r) {
       var a = r.assignment, items = r.items, now = r.now, s = stateOf(a, now), free = a.mode === 'free', test = a.mode === 'test', trackAway = test || a.track_away;
@@ -1248,7 +1274,8 @@
         '<p class="cr-meta"><span class="cr-kb k-' + esc(a.mode) + '">' + esc(T.modes[a.mode] || '') + '</span> <span class="cr-badge cr-' + s + '">' + T.st[s] + '</span> <span>' + esc(r.class.name) + ' · ' + T.code + ' <b>' + a.code + '</b></span></p>' +
         (test ? '<div class="cr-tl cr-tlb">' + timeline(a.open_at, a.close_at - a.duration_min * 60e3, a.close_at, a.duration_min) + '</div>'
           : '<p class="cr-when">' + T.opens + ' <b>' + esc(fmtDT(a.open_at, true)) + '</b> → ' + T.due + ' <b>' + esc(fmtDT(a.close_at, true)) + '</b>' + (a.duration_min ? ' · ' + esc(T.perMax(a.duration_min)) : '') + '</p>') +
-        '<div class="cr-bar2">' + (s !== 'closed' && !share ? '<button type="button" class="btn" id="cr-sh">' + T.reshare + '</button>' : '') + (window.lmPaper ? '<button type="button" class="btn btn-outline" id="cr-pp" aria-expanded="' + paperOn + '">' + (paperOn ? T.paperHide : T.paperShow) + '</button>' : '') + '<button type="button" class="btn btn-outline" id="cr-rf">↻ ' + T.refresh + '</button></div>' +
+        (just ? '<p class="cr-saved" role="status">' + T.edSaved + (just.resend && s !== 'closed' ? ' ' + T.edResend : '') + '</p>' : '') +
+        '<div class="cr-bar2">' + (s !== 'closed' && !share ? '<button type="button" class="btn" id="cr-sh">' + T.reshare + '</button>' : '') + '<a class="btn btn-outline" id="cr-ed" href="#/bai/' + esc(a.code) + '/sua">' + T.editBtn + '</a>' + (window.lmPaper ? '<button type="button" class="btn btn-outline" id="cr-pp" aria-expanded="' + paperOn + '">' + (paperOn ? T.paperHide : T.paperShow) + '</button>' : '') + '<button type="button" class="btn btn-outline" id="cr-rf">↻ ' + T.refresh + '</button></div>' +
         (s !== 'closed' ? '<details class="cr-more"><summary>' + T.adjust + '</summary><p class="cr-chips"><span class="cr-ext-l">' + T.extend + ':</span> ' + (test ? T.extT : T.extH).map(function (t, i) { return '<button type="button" class="cr-chip" data-ext="' + (test ? ['5', '15'][i] : ['60', '1440'][i]) + '">' + t + '</button>'; }).join('') + '</p>' +
           '<p><button type="button" class="btn btn-outline" id="cr-close">' + T.closeNow + '</button></p></details>' : '') +
         (share ? shareHtml(a, r.class.name, r.class.self_join) : '<div id="cr-sharebox"></div>') + '<div id="cr-paperbox"></div>' +
@@ -1314,9 +1341,95 @@
         });
       });
       clearInterval(timer);
-      if (s !== 'closed' || now - a.close_at < 20 * 60e3) timer = setInterval(function () { if (d.visibilityState === 'visible' && location.hash.indexOf('#/bai/' + code) === 0) load(); }, 30000);
+      if (s !== 'closed' || now - a.close_at < 20 * 60e3) timer = setInterval(function () { if (d.visibilityState === 'visible' && onHw(code)) load(); }, 30000);
     };
     load();
+  }
+
+  /* ------------------------------------------------------------ 5b. edit an assignment after setting it
+     Title, timetable and options. The questions and the kind of assignment stay (marks must keep matching them).
+     Once a student has started, the server keeps the start put and never lets time shrink; the form shows those
+     limits before the teacher tries. Only fields that really changed are sent (the form's clock has no seconds). */
+  function editView(code) {
+    var back = '#/bai/' + code, here = back + '/sua';
+    app.innerHTML = top('<a href="' + back + '">' + T.backHw + '</a> · ') + '<p>' + T.loading + '</p>';
+    api('GET', '/v1/assignments/' + code).then(function (r) {
+      if (location.hash !== here) return;
+      var a = r.assignment, now = r.now, test = a.mode === 'test', home = a.mode === 'home';
+      var started = r.attempts.filter(function (x) { return x.started_at; }).length, handed = r.attempts.some(function (x) { return x.submitted_at; });
+      var locked = started > 0, closed = a.close_at <= now, frozen = test && closed && locked;
+      var late0 = test ? Math.max(0, Math.round((a.close_at - a.open_at) / 60e3) - a.duration_min) : 0;
+      var hint = function (on, text) { return on ? '<small class="cr-hint">' + text + '</small>' : ''; };
+      var off = function (on) { return on ? ' disabled' : ''; };
+      var box = function (id, legend, inner) { return '<fieldset class="tool-set cr-step" id="' + id + '"><legend>' + legend + '</legend>' + inner + '</fieldset>'; };
+      var state = frozen ? T.edFrozen : locked ? (test ? T.edStartedT(started) : T.edStartedH(started)) : T.edFree;
+      if (!test && closed) state += ' ' + T.edReopen + (a.show_key === 'close' && handed ? T.edReopenKey : '');
+      var when = frozen ? '' : test
+        ? '<label class="cr-field">' + T.tStart + hint(locked, T.edLocked) + '<input type="datetime-local" id="ed-tstart" value="' + toInput(a.open_at) + '"' + off(locked) + '></label>' +
+          '<div class="cr-two"><label class="cr-field">' + T.tDur + hint(locked, T.edAtLeast(a.duration_min)) + '<input type="number" id="ed-tdur" min="' + (locked ? a.duration_min : 1) + '" max="300" value="' + a.duration_min + '" inputmode="numeric"></label>' +
+          '<label class="cr-field">' + T.tLate + hint(locked, T.edAtLeast(late0)) + '<input type="number" id="ed-tlate" min="' + (locked ? late0 : 0) + '" max="' + Math.max(60, late0) + '" value="' + late0 + '" inputmode="numeric"></label></div>' +
+          '<div class="cr-tl" id="ed-tl" aria-live="polite"></div>'
+        : '<div class="cr-two"><label class="cr-field">' + T.from + hint(locked, T.edLocked) + '<input type="datetime-local" id="ed-open" value="' + toInput(a.open_at) + '"' + off(locked) + '></label>' +
+          '<label class="cr-field">' + T.to + '<input type="datetime-local" id="ed-close" value="' + toInput(a.close_at) + '"></label></div>' +
+          '<label class="cr-field">' + T.durL + hint(locked, a.duration_min ? T.edAtLeast(a.duration_min) : T.edNoNewLimit) + '<input type="number" id="ed-dur" min="' + (locked ? a.duration_min || 0 : 1) + '" max="300" placeholder="' + T.durPh + '" value="' + (a.duration_min || '') + '" inputmode="numeric"' + off(locked && !a.duration_min) + '></label>';
+      var awayOff = locked && !a.track_away;
+      var opts = test ? '<p class="tool-mini cr-edkeep">' + T.testFixedH + ' ' + T.testFixed.join(' · ') + '.</p>'
+        : '<label class="tool-check"><input type="checkbox" id="ed-pin"' + (a.require_pin ? ' checked' : '') + '> ' + T.pinL + '</label>' +
+          '<label class="tool-check"><input type="checkbox" id="ed-shuf"' + (a.shuffle ? ' checked' : '') + '> ' + T.shufL + '</label>' +
+          (home ? '<label class="tool-check"><input type="checkbox" id="ed-away"' + (a.track_away ? ' checked' : '') + off(awayOff) + '> ' + T.trackAwayL + '</label>' + (awayOff ? '<p class="cr-hint">' + T.edAwayLocked + '</p>' : '') : '') +
+          '<label class="cr-field cr-inline">' + T.keyL + '<select id="ed-key">' + ['submit', 'close'].map(function (k) { return '<option value="' + k + '"' + (a.show_key === k ? ' selected' : '') + '>' + T.keyO[k] + '</option>'; }).join('') + '</select></label>';
+      app.innerHTML = top('<a href="' + back + '">' + T.backHw + '</a> · ') + '<section class="tool cr-new cr-edit"><h2>' + T.editH + ' · ' + esc(a.title) + '</h2>' +
+        '<p class="cr-meta"><span class="cr-kb k-' + esc(a.mode) + '">' + esc(T.modes[a.mode] || '') + '</span> <span class="cr-badge cr-' + stateOf(a, now) + '">' + T.st[stateOf(a, now)] + '</span> <span>' + esc(r.class.name) + ' · ' + T.code + ' <b>' + esc(a.code) + '</b></span></p>' +
+        '<p class="cr-edstate' + (locked ? ' lock' : '') + '">' + esc(state) + '</p>' +
+        box('ed-info', T.edInfo, '<label class="cr-field">' + T.hwName + '<input type="text" id="ed-title" maxlength="120" value="' + esc(a.title) + '"></label>') +
+        (frozen ? '' : box('ed-when', T.edWhen, when)) +
+        (frozen ? '' : test ? opts : box('ed-opt', T.edOpt, opts)) +
+        '<p class="tool-mini cr-edkeep">' + T.edKeep + '</p>' +
+        '<p class="tool-actions"><button type="button" class="btn" id="ed-go">' + T.edSave + '</button><a class="btn btn-outline" href="' + back + '">' + T.edCancel + '</a></p>' + msgBox('ed-msg') + '</section>';
+      // an unchanged box keeps the stored time to the second; a changed one is read as typed
+      var timeOf = function (id, old) { var v = $('#' + id).value; return v === toInput(old) ? old : fromInput(v); };
+      var int = function (id) { var v = $('#' + id).value.trim(); return v === '' ? 0 : parseInt(v, 10); };
+      function tw() {
+        var open = timeOf('ed-tstart', a.open_at), dur = int('ed-tdur'), late = int('ed-tlate');
+        return { open: open, dur: dur, late: late, last: open + late * 60e3, close: open + (late + dur) * 60e3 };
+      }
+      function drawTl() { var w = tw(), b = $('#ed-tl'); if (b) b.innerHTML = isNaN(w.open) || !(w.dur >= 1) || isNaN(w.late) ? '' : timeline(w.open, w.last, w.close, w.dur); }
+      if (test && !frozen) { drawTl(); ['ed-tstart', 'ed-tdur', 'ed-tlate'].forEach(function (id) { $('#' + id).addEventListener('input', drawTl); }); }
+      $('#ed-go').addEventListener('click', function () {
+        var btn = this, msg = $('#ed-msg'), body = {}, title = $('#ed-title').value.replace(/\s+/g, ' ').trim();
+        if (title && title !== a.title) body.title = title;
+        if (!frozen && test) {
+          var w = tw();
+          if (isNaN(w.open)) { msg.textContent = T.errs.bad_time; return; }
+          if (!(w.dur >= 1)) { msg.textContent = T.errs.need_duration; return; }
+          if (isNaN(w.late) || w.late < 0) { msg.textContent = T.errs.bad_time; return; }
+          if (locked && (w.dur < a.duration_min || w.late < late0)) { msg.textContent = T.errs.started_shorter; return; }
+          if (w.open !== a.open_at) body.open_at = w.open;
+          if (w.dur !== a.duration_min) body.duration_min = w.dur;
+          if (w.late !== late0) body.late_min = w.late;
+        } else if (!frozen) {
+          var open = timeOf('ed-open', a.open_at), close = timeOf('ed-close', a.close_at), dur = int('ed-dur');
+          if (isNaN(open) || isNaN(close) || !(close > open)) { msg.textContent = T.errs.bad_time; return; }
+          if (isNaN(dur) || dur < 0) { msg.textContent = T.errs.bad_time; return; }
+          if (locked && dur && dur !== a.duration_min && (!a.duration_min || dur < a.duration_min)) { msg.textContent = T.errs.started_shorter; return; }
+          if (open !== a.open_at) body.open_at = open;
+          if (close !== a.close_at) body.close_at = close;
+          if (dur !== a.duration_min) body.duration_min = dur;
+          var pin = $('#ed-pin').checked, shuf = $('#ed-shuf').checked, key = $('#ed-key').value;
+          if (pin !== a.require_pin) body.require_pin = pin;
+          if (shuf !== a.shuffle) body.shuffle = shuf;
+          if (key !== a.show_key) body.show_key = key;
+          if (home && $('#ed-away').checked !== a.track_away) body.track_away = $('#ed-away').checked;
+        }
+        if (!Object.keys(body).length) { msg.textContent = T.edNone; return; }
+        var timeChanged = ['open_at', 'close_at', 'duration_min', 'late_min'].some(function (k) { return k in body; });
+        busy(btn, true); msg.textContent = T.loading;
+        api('PATCH', '/v1/assignments/' + code, body).then(function (x) {
+          edited = { code: code, resend: timeChanged && x.assignment.close_at > Date.now() };
+          go(back);
+        }).catch(function (e) { busy(btn, false); msg.textContent = errText(e); });
+      });
+    }).catch(function (e) { if (location.hash === here) app.innerHTML = top('<a href="' + back + '">' + T.backHw + '</a> · ') + '<p class="tool-msg">' + errText(e) + '</p>'; });
   }
 
   /* ------------------------------------------------------------ 6. account */

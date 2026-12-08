@@ -1028,6 +1028,13 @@ a.off-miss { opacity: .45; }
 .cr-tl b { display: block; font: 800 1.15rem var(--head); } .cr-tl span { font-size: .85rem; color: var(--muted); font-weight: 600; } .cr-tl p { margin: .2em 0 0; text-align: center; font-size: .9rem; font-weight: 600; } .cr-tl:empty { display: none; }
 .cr-fixed { margin: .2em 0; padding: 0; list-style: none; display: grid; gap: 4px; } .cr-fixed li::before { content: '✓ '; color: #16A34A; font-weight: 800; }
 #nw-opt .tool-check { display: flex; margin: .35em 0; }
+/* editing an assignment after setting it */
+#ed-opt .tool-check { display: flex; margin: .35em 0; } #ed-opt > .cr-hint { margin: -.2em 0 .4em 26px; }
+.cr-edit .cr-field input:disabled { opacity: .6; cursor: not-allowed; } #ed-dur { width: 10em; }
+.cr-edstate { margin: .4em 0 .8em; padding: 10px 12px; border: 1px solid var(--line); border-left: 4px solid #16A34A; border-radius: 12px; background: var(--surface); font-weight: 600; line-height: 1.5; }
+.cr-edstate.lock { border-left-color: #D97706; }
+.cr-edkeep { color: var(--muted); }
+.cr-saved { margin: .4em 0 .6em; padding: 9px 12px; border: 1px solid var(--line); border-left: 4px solid #16A34A; border-radius: 12px; background: var(--surface); font-weight: 700; line-height: 1.5; }
 /* results page */
 .cr-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: .2em 0 .6em; font-weight: 600; color: var(--muted); } .cr-meta b { color: var(--ink); letter-spacing: .05em; }
 .cr-kb.k-home, .cr-kb.k-free, .cr-kb.k-class2 { background: #E0F2FE; color: #075985; }
