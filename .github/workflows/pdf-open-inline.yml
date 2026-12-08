@@ -1,0 +1,37 @@
+name: Open exam PDFs in the browser
+
+# 08/12/2026: "Mở PDF đề" on the /d/ lookup pages downloaded 33 revised exam PDFs instead of opening them, because
+# their R2 objects carried "Content-Disposition: attachment". tools/r2/pdf-open-inline.py re-saves the same bytes
+# without it and checks both addresses (plain = open, "?download=1" = download). Safe to run again.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/r2/pdf-open-inline.json'
+      - 'tools/r2/pdf-open-inline.py'
+      - '.github/workflows/pdf-open-inline.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lemonmath-qr-r2
+  cancel-in-progress: false
+
+jobs:
+  inline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - run: npm ci --prefix api --no-audit --no-fund
+      - name: Re-save the PDFs without the forced download
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python3 -u tools/r2/pdf-open-inline.py

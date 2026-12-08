@@ -206,11 +206,14 @@ function libraryCard(row, lang, period) {
   const solutions = related
     ? lookupUrl(row.phieu_on_cung_lop) + '#loi-giai'
     : lookup + (row.slug || row.tep_loi_giai ? '#loi-giai' : '');
-  // A revised PDF keeps its object key and gets a fresh CDN cache key for the download.
-  const pdfQuery = '?download=1' + (row.phien_ban_pdf ? '&v=' + row.phien_ban_pdf : '');
+  // The zone adds "Content-Disposition: attachment" only when the query is exactly "download=1" (08/12/2026), so
+  // the version of a revised PDF travels in data-preview-version (fresh cache key for the quick preview), not in
+  // the download address. Revised objects are stored with Cache-Control: no-store, so the download is never stale.
+  const pdfQuery = '?download=1';
+  const version = row.phien_ban_pdf ? ` data-preview-version="${esc(row.phien_ban_pdf)}"` : '';
   const primaryPreview = row.tep_pdf ? ` data-dropbox-preview="library/${esc(row.tep_pdf)}"` : '';
   const primary = !row.slug
-    ? `<a class="btn" href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + pdfQuery)}" download aria-describedby="${titleId}" data-preview-download>${esc(T.pdf)}</a>
+    ? `<a class="btn" href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + pdfQuery)}" download aria-describedby="${titleId}" data-preview-download${version}>${esc(T.pdf)}</a>
        ${previewButton(lang)}`
     : row.loai === 'de-luyen'
       ? `<a class="btn" href="${lookup}" aria-describedby="${titleId}">${esc(T.onlineExam)}</a>`

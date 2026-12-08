@@ -54,6 +54,7 @@ Xem kết quả: `gh run view --log` (tìm các dòng "==").
   lên bucket; lần đầu hỏi Access Key ID/Secret của R2 token, tạo ở R2 → Manage API tokens → quyền Object Read & Write,
   giới hạn quyền vào bucket `lemonmath-assets`).
 - Không đưa PDF, zip, video vào repo git.
+- Mở và tải (08/12/2026): địa chỉ PDF trơn thì **mở** trên trình duyệt; đúng truy vấn `?download=1` (không thêm `&v=`, không thêm gì khác) thì **tải về**, vì quy tắc tiêu đề của vùng chỉ thêm `Content-Disposition: attachment` cho đúng chuỗi đó. Không bao giờ lưu `Content-Disposition` vào chính object trên R2 (lỗi 03–04/12/2026: 33 đề sửa chân trang bị chép tiêu đề "attachment" nên nút "Mở PDF đề" ở trang /d/ tải luôn file; đã gỡ bằng `tools/r2/pdf-open-inline.py`, workflow `pdf-open-inline.yml`).
 - Chi phí: 10 GB đầu miễn phí, phần vượt 0,015 USD/GB/tháng, tải xuống không mất phí.
 
 ## Ngôn ngữ theo quốc gia (quy tắc chuyển hướng, 1/12/2026)

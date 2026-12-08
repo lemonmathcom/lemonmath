@@ -131,7 +131,7 @@
     url.searchParams.delete('download');
     const entry = {
       trigger, link, url: url.href, title: row.dataset.previewTitle || link.textContent,
-      file: row.dataset.dropboxPreview, version: url.searchParams.get('v')
+      file: row.dataset.dropboxPreview, version: fileLink.dataset.previewVersion || url.searchParams.get('v')
     };
     trigger.hidden = false;
     trigger.addEventListener('click', () => {
