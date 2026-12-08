@@ -52,8 +52,11 @@ def opens_inline(headers):
 
 
 def wrangler(*args):
-    subprocess.run(['npx', '--no-install', 'wrangler', 'r2', 'object', *args, '--remote'],
-                   cwd=ROOT / 'api', check=True, timeout=180, capture_output=True)
+    out = subprocess.run(['npx', '--no-install', 'wrangler', 'r2', 'object', *args, '--remote'],
+                         cwd=ROOT / 'api', timeout=180, capture_output=True, text=True)
+    if out.returncode:
+        tail = ' | '.join((out.stderr + out.stdout).strip().splitlines()[-6:])
+        raise RuntimeError(f'wrangler r2 object {args[0]} failed: {tail}')
 
 
 def fix(row):
@@ -97,13 +100,31 @@ def main():
     rows = json.loads((Path(__file__).with_suffix('.json')).read_text('utf-8'))
     if len({row['key'] for row in rows}) != len(rows):
         raise RuntimeError('Duplicate keys')
+    def attempt(row):
+        try:
+            return fix(row)
+        except Exception as error:   # reported below as a workflow annotation (readable without signing in)
+            return f'error: {row["key"]}: {error}'
+
     with ThreadPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(fix, rows))
+        results = list(pool.map(attempt, rows))
     for line in results:
         print(line, flush=True)
-    print(f'== {sum(r.startswith("fixed") for r in results)} fixed, '
-          f'{sum(r.startswith("already") for r in results)} already opening, {len(rows)} checked')
+    errors = [line for line in results if line.startswith('error')]
+    for line in errors[:5]:
+        print('::error::' + line.replace('\n', ' ')[:900], flush=True)
+    summary = (f'{sum(r.startswith("fixed") for r in results)} fixed, '
+               f'{sum(r.startswith("already") for r in results)} already opening, {len(errors)} errors')
+    print(('::error::' if errors else '::notice::') + summary, flush=True)
+    if errors:
+        raise SystemExit(1)
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except SystemExit:
+        raise
+    except Exception as error:
+        print(f'::error::{error}'[:900], flush=True)
+        raise
