@@ -111,7 +111,9 @@ async function imageFile(node, proxy) {
   const url = URL.createObjectURL(blob);
   try {
     const rect = node.getBoundingClientRect();
-    return await png(url, Math.min(rect.width || 450, 500), 246);
+    // width="…" is the size the picture had in its source (a formula picture from Word is text-sized)
+    const width = !isSvg && Number(node.getAttribute('width')) || rect.width || 450;
+    return await png(url, Math.min(width, 500), 246);
   } finally { URL.revokeObjectURL(url); }
 }
 
@@ -202,6 +204,11 @@ async function measureWorksheetLayout(sections) {
 }
 
 function documentBody(sections, images, optionColumns, tableWidths) {
+  // <p class="img-p"> (tools/render.js), or any paragraph with pictures and no text
+  function figureParagraph(node) {
+    return node.matches('.img-p') || (node.querySelector('img,svg:not(.katex svg)') &&
+      ![...node.childNodes].some((child) => !images.has(child) && child.textContent.trim()));
+  }
   function inline(node, format) {
     if (node.nodeType === 3) return run(node.textContent.replace(/[\t\r\n ]+/g, ' '), format);
     if (node.nodeType !== 1 || node.matches('[hidden],script,style,template,.katex-html')) return '';
@@ -226,8 +233,8 @@ function documentBody(sections, images, optionColumns, tableWidths) {
     let result = '', line = '';
     for (const child of node.childNodes) {
       if (images.has(child) || matches(child, blockSelector)) {
-        if (line && child.matches('p') && child.previousElementSibling?.matches('b') &&
-            node.matches('.tq-stem,.tq-statements > div,.qb-sheet-content') && !child.querySelector('img,svg:not(.katex-html *),.katex-display')) {
+        if (line && child.matches('p') && child.previousElementSibling?.matches('b') && !figureParagraph(child) &&
+            node.matches('.tq-stem,.tq-statements > div,.qb-sheet-content') && !child.querySelector('svg:not(.katex-html *),.katex-display')) {
           line += inlineContent(child);
           continue;
         }
@@ -379,17 +386,9 @@ function documentBody(sections, images, optionColumns, tableWidths) {
     if (node.matches('.ws-sa')) return paragraph(run('☐ ☐ ☐ ☐'));
     if (node.matches('p,figcaption,.katex-display') || images.has(node)) {
       if (node.matches('p') && [...node.children].some((child) => images.has(child))) {
-        let result = '', text = '';
-        for (const child of node.childNodes) {
-          if (images.has(child)) {
-            if (text) result += paragraph(text, { center });
-            result += paragraph(inline(child, {}), { center: true });
-            text = '';
-          } else if (child.nodeType !== 3 || child.textContent.trim() || text) {
-            text += inline(child, {});
-          }
-        }
-        return result + (text ? paragraph(text, { center }) : '');
+        // A picture inside a sentence (a formula picture from Word) stays in its line, as on the page;
+        // a paragraph of pictures only is a figure: one centred line.
+        return paragraph(inlineContent(node), { center: center || figureParagraph(node) });
       }
       return paragraph(images.has(node) || node.matches('.katex-display') ? inline(node, {}) : inlineContent(node),
         { center: center || images.has(node) || node.matches('.katex-display') });

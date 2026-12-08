@@ -350,7 +350,8 @@ function render(md, opts) {
     const o = optStore[+i];
     return '<div class="mc-opts cols-' + optCols(o) + '">' + o.map((x, k) => '<span><b>' + 'ABCD'[k] + '.</b> <span class="opt-t">' + inline(x.replace(/\.\s*$/, '')) + '</span></span>').join('') + '</div>';
   });
-  const parse = (s) => drawOpts(marked.parse(mcOpts(parts(restoreCode(s))).replace(/[ \t]+\n(?=⟦O)/g, '\n'), { gfm: true, breaks: false, async: false }));
+  // opts.breaks: every single line break is a new line (text converted from Word, where each line was its own paragraph)
+  const parse = (s) => drawOpts(marked.parse(mcOpts(parts(restoreCode(s))).replace(/[ \t]+\n(?=⟦O)/g, '\n'), { gfm: true, breaks: !!opts.breaks, async: false }));
 
   const lang = opts.lang === 'vi' ? 'vi' : 'en';
   let html = opts.inline ? inline(restoreCode(text)) : blocks(text, parse, restoreCode, warn, lang, opts.uid || { n: 1 }, opts);
@@ -380,9 +381,25 @@ function render(md, opts) {
 
   html = drawMath(html);
   headings.forEach((h) => { h.html = drawMath(h.html); });
+  html = markPictureParagraphs(html);
   html = html.replace(/<img /g, '<img loading="lazy" decoding="async" ');
 
   return { html, headings, math: store.length };
+}
+
+/* A paragraph holding only pictures is a figure: it gets class "img-p" so print sheets and exam
+ * pages can centre it, while a picture inside a sentence (a formula picture from Word) stays in
+ * the line. A picture written as raw HTML on its own line is not wrapped in <p> by marked: wrap it. */
+function markPictureParagraphs(html) {
+  const onlyPictures = (inner) => /<img\b/.test(inner) && /^(?:\s|<br\s*\/?>|<img\b[^>]*>)+$/.test(inner);
+  html = html.replace(/<p>([\s\S]*?)<\/p>/g, (m, inner) => onlyPictures(inner) ? '<p class="img-p">' + inner.trim() + '</p>' : m);
+  let depth = 0;
+  return html.split('\n').map((line) => {
+    const bare = depth === 0 && /^[ \t]*(?:<img\b[^>]*>[ \t]*)+$/.test(line);
+    depth += (line.match(/<(?:p|pre)[\s>]/g) || []).length - (line.match(/<\/(?:p|pre)>/g) || []).length;
+    if (depth < 0) depth = 0;
+    return bare ? '<p class="img-p">' + line.trim() + '</p>' : line;
+  }).join('\n');
 }
 
 module.exports = { parseQuiz, render, esc, slugify, optCols, LEVELS };

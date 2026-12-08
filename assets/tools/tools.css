@@ -406,7 +406,7 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .mpb-progress, .mpb-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; }
 .mpb-progress h2 { margin: 0; }
 .mpb-content, .mpb-option, .mpb-statement { min-width: 0; overflow-wrap: break-word; }
-.mpb-content img, .mpb-content svg, .mpb-choices img, .mpb-choices svg { max-width: 100%; height: auto; }
+.mpb-content img, .mpb-content svg:not(.katex *), .mpb-choices img, .mpb-choices svg:not(.katex *) { max-width: 100%; height: auto; }
 .mpb-content .katex-display, .mpb-choices .katex-display { overflow: auto; }
 .mpb-content table, .mpb-choices table { display: block; overflow-x: auto; border-collapse: collapse; }
 .mpb-content :is(th, td), .mpb-choices :is(th, td) { padding: .2em .5em; border: 1px solid var(--line); }

@@ -316,7 +316,7 @@
   }
 }
 :is(.qb-card, .qb-quick-dialog) :is(.qb-prompt p, .qb-worked p, .qb-worked li) { color: var(--ink); font-size: 1rem; line-height: 1.6; }
-:is(.qb-card, .qb-quick-dialog) :is(.qb-prompt img, .qb-worked img) { max-width: min(100%, 660px); max-height: 480px; object-fit: contain; }
+:is(.qb-card, .qb-quick-dialog) :is(.qb-prompt img, .qb-worked img) { max-width: min(100%, 660px); max-height: 480px; height: auto; object-fit: contain; vertical-align: middle; }
 :is(.qb-card, .qb-quick-dialog) .katex-display { max-width: 100%; overflow: auto hidden; }
 @media screen {
   :is(.qb-card, .qb-quick-dialog) :is(.qb-prompt, .qb-worked) .katex:not(.katex-display > .katex) {
@@ -722,8 +722,12 @@
 }
 .qb-sheet-question, .qb-sheet-answer { margin: 0 0 1.65mm; }
 .qb-sheet-content { text-align: justify; }
-.qb-sheet-content > b:first-child + p:not(:has(img, svg:not(.katex-html *), .katex-display)) { display: inline; }
-.qb-sheet-content img { display: block; margin: 1mm auto; }
+.qb-sheet-content > b:first-child + p:not(.img-p):not(:has(svg:not(.katex-html *), .katex-display)) { display: inline; }
+/* A picture inside a sentence (formula picture) stays in the line; a paragraph of pictures only
+   (class img-p, set by tools/render.js) is a figure and is centred. */
+.qb-sheet-content img { vertical-align: middle; }
+.qb-print .img-p { margin: 1mm 0; text-align: center; }
+.qb-print .qb-options .img-p { margin: 0; text-align: left; }
 .qb-print .qb-options { display: grid; grid-template-columns: minmax(0, 1fr); gap: .45mm 3mm; margin: .65mm 0 0; }
 .qb-print .qb-options[data-columns="4"] { grid-template-columns: repeat(4, minmax(max-content, 1fr)); }
 .qb-print .qb-options[data-columns="2"] { grid-template-columns: repeat(2, minmax(max-content, 1fr)); }
@@ -735,7 +739,7 @@
 .qb-print .qb-options li div { overflow: visible; }
 .qb-sheet-short-line, .qb-sheet-writing-lines i { display: block; height: 6mm; border-bottom: .6pt dotted #888; }
 .qb-sheet-short-line { width: 58mm; }
-.qb-print img { max-width: 100%; max-height: 84mm; width: auto; height: auto; object-fit: contain; }
+.qb-print img { max-width: 100%; max-height: 84mm; height: auto; object-fit: contain; }
 .qb-print table { width: 100%; border-collapse: collapse; }
 .qb-print :is(td, th) { border: .6pt solid; padding: 1mm 2mm; }
 .qb-print :is(.qb-sheet-question, .qb-sheet-answer) table :is(td, th) {
@@ -759,12 +763,12 @@
 .qb-print .qb-sheet-answer > h3 { display: inline; margin: 0; font-size: inherit; }
 .qb-print .qb-sheet-answer > h3::after { content: "."; }
 .qb-print :is(.qb-sheet-result, .qb-sheet-explanation),
-.qb-print :is(.qb-sheet-result, .qb-sheet-explanation) > p:first-child:not(:has(img, .katex-display)) { display: inline; }
+.qb-print :is(.qb-sheet-result, .qb-sheet-explanation) > p:first-child:not(.img-p):not(:has(.katex-display)) { display: inline; }
 .qb-print .qb-sheet-result { font-weight: 700; }
 .qb-print .qb-sheet-explanation-divider { display: inline; }
 .qb-print .qb-sheet-explanation-divider:has(
-  + .qb-sheet-explanation > :first-child:is(blockquote, figure, ol, pre, table, ul, .katex-display),
-  + .qb-sheet-explanation > p:first-child :is(img, .katex-display)
+  + .qb-sheet-explanation > :first-child:is(blockquote, figure, ol, pre, table, ul, .katex-display, .img-p),
+  + .qb-sheet-explanation > p:first-child .katex-display
 ) { display: none; }
 .qb-sheet-qr { margin: 6mm 0 0; padding-top: 4mm; border-top: .7pt solid #aaa; text-align: center; }
 .qb-print .qb-sheet-qr img { display: block; max-height: none; margin: 0 auto 2mm; }

@@ -294,8 +294,8 @@ const tex = {
   }
 };
 
-function markup(value, code, mathRenderer = tex, paddedInlineMath = false) {
-  const html = render(value, { marked, katex: mathRenderer, lang: 'vi', paper: true, paddedInlineMath,
+function markup(value, code, mathRenderer = tex, paddedInlineMath = false, breaks = false) {
+  const html = render(value, { marked, katex: mathRenderer, lang: 'vi', paper: true, paddedInlineMath, breaks,
     warn: (message) => { throw new Error(code + ' ' + message); }
   }).html.replace(/src="hinh\/([^"]+)"/g, (_, file) => {
     if (!/^[a-zA-Z0-9-]+\.(png|jpe?g|webp)$/.test(file)) throw new Error(`Tên hình không hợp lệ ${code}/${file}`);
@@ -307,9 +307,9 @@ function markup(value, code, mathRenderer = tex, paddedInlineMath = false) {
   return html;
 }
 
-function optionMarkup(value, code, mathRenderer, paddedInlineMath) {
+function optionMarkup(value, code, mathRenderer, paddedInlineMath, breaks) {
   // A bare option such as "500." is a number with punctuation, which Markdown reads as an empty list.
-  return markup(value.replace(/^(\s*\d+)([.)])(?=\s*$)/, '$1\\$2'), code, mathRenderer, paddedInlineMath);
+  return markup(value.replace(/^(\s*\d+)([.)])(?=\s*$)/, '$1\\$2'), code, mathRenderer, paddedInlineMath, breaks);
 }
 
 function parseLabels(source) {
@@ -518,16 +518,30 @@ function sourceQuestions({ documents, questions }, sourceKind, mathRenderer) {
       throw new Error('Câu trích từ tài liệu gốc chưa hợp lệ ' + ref);
     }
     used.add(ref);
+    if (sourceKind === 'archive') {
+      // Pictures from Word: <img … width="…"> where they stood in the line (a formula picture stays inside its
+      // sentence, a figure alone on its line). A Markdown picture padded with blank lines made every picture a
+      // paragraph of its own; a drawing group cut into many pictures showed as a column of pieces (12/2026).
+      for (const text of [prompt, solution, answer, ...options]) {
+        const problem = /!\[[^\]]*\]\(/.test(text) ? 'ảnh Markdown, hãy dùng <img src="…" alt="…" width="…">'
+          : /<img\b(?![^>]*\swidth="\d+")[^>]*>/.test(text) ? 'ảnh thiếu width (rộng như trong Word, px)'
+            : /(?:<img\b[^>]*>\s*){5,}/.test(text) ? '5 ảnh trở lên đứng liền nhau: hình ghép bị tách mảnh, hãy dựng lại thành một ảnh'
+              : '';
+        if (problem) throw new Error('Câu trích từ tài liệu gốc có hình chưa đúng (' + problem + ') ' + ref);
+      }
+    }
     const response = type === 'tf'
       ? [...answer].map((value, i) => 'abcd'[i] + ') ' + (value === 'T' ? 'Đúng' : 'Sai')).join(' · ')
       : answer;
     const paddedInlineMath = Boolean(source.worksheet);
+    // Questions taken from Word files (sourceKind 'archive') keep one Word paragraph per line.
+    const breaks = sourceKind === 'archive';
     return {
       code, grade: source.grade, type, title, anchor, tags: [{ marker: title, lesson, skill, levels }],
-      prompt: markup(prompt, code, mathRenderer, paddedInlineMath),
-      options: options.map((option) => optionMarkup(option, code, mathRenderer, paddedInlineMath)),
-      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, code, mathRenderer, paddedInlineMath) : undefined,
-      explanation: markup(solution, code, mathRenderer, paddedInlineMath), sourceHref: source.href + (source.worksheet ? '#' + anchor : ''), sourceKind, originalSource
+      prompt: markup(prompt, code, mathRenderer, paddedInlineMath, breaks),
+      options: options.map((option) => optionMarkup(option, code, mathRenderer, paddedInlineMath, breaks)),
+      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, code, mathRenderer, paddedInlineMath, breaks) : undefined,
+      explanation: markup(solution, code, mathRenderer, paddedInlineMath, breaks), sourceHref: source.href + (source.worksheet ? '#' + anchor : ''), sourceKind, originalSource
     };
   });
 }

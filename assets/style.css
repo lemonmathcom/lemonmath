@@ -789,7 +789,7 @@ body.menu-open .install-bar { display: none; }
 .tq-fields { display: flex; flex-wrap: wrap; gap: 4px 20px; justify-content: center; align-items: baseline; font-weight: 600; } .tq-fields i { display: inline-block; width: 62mm; border-bottom: 1px dotted #555; } .tq-fields i.s { width: 22mm; }
 .tq-code { padding: 1px 12px; border: 1.5px solid #1f1f24; border-radius: 6px; }
 .tq-part { margin: 12px 0 4px; font: 800 11.5pt/1.3 var(--font); } .tq-part small { display: block; font-weight: 600; font-style: italic; color: #444; }
-.tq-q { margin: 7px 0; break-inside: avoid; } .tq-stem p { margin: .2em 0; } .tq-stem > b + p, .tq-stem p:first-of-type { display: inline; }
+.tq-q { margin: 7px 0; break-inside: avoid; } .tq-stem p { margin: .2em 0; } .tq-stem > b + p:not(.img-p), .tq-stem p:first-of-type:not(.img-p) { display: inline; }
 .tq-opts { display: grid; gap: 2px 14px; margin: 3px 0 0 6px; } .tq-opts.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } .tq-opts.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tq-opts.c1 { grid-template-columns: 1fr; }
 .tq-tf { width: 100%; border-collapse: collapse; margin: 4px 0; display: table; } .tq-tf th, .tq-tf td { border: 1px solid #888; padding: 3px 6px; } .tq-tf th:nth-child(n+2), .tq-tf td:nth-child(n+2) { width: 14mm; text-align: center; } .tq-tf td i { display: inline-block; width: 12px; height: 12px; border: 1.3px solid #333; }
 .tq-ans i { display: inline-block; width: 50mm; border-bottom: 1px dotted #555; }
@@ -829,7 +829,7 @@ body.menu-open .install-bar { display: none; }
 .lp-page .tq-head h2 { color: #1f1f24; line-height: 1.4; }
 .lp-page .tq-opts { align-items: baseline; } .lp-page .tq-opts.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } .lp-page .tq-opts.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .lp-page table:not(.tq-tf) { border-collapse: collapse; margin: 4px 0; display: table; width: auto; } .lp-page table:not(.tq-tf) th, .lp-page table:not(.tq-tf) td { border: 1px solid #888; padding: 2px 8px; text-align: center; }
-.lp-page img, .lp-page svg { max-width: 100%; height: auto; }
+.lp-page img, .lp-page svg:not(.katex *) { max-width: 100%; height: auto; }   /* KaTeX's svg (roots, arrows) keeps KaTeX's height */
 .lp-page .tq-head { margin-bottom: 4px; }
 .lp-page .lm-doc-paper-head { margin-bottom: 1mm; padding-bottom: 0; }
 .lp-page .tq-fields { display: grid; grid-template-columns: minmax(0, 1fr) 44mm; gap: 0; text-align: left; font-weight: bold; }
@@ -843,7 +843,11 @@ body.menu-open .install-bar { display: none; }
 .lp-page .tq-statements { padding-left: 4mm; }
 .lp-page .tq-statements > div { padding-left: 4mm; text-indent: -4mm; margin-top: .6mm; }
 .lp-page .tq-statements p:first-of-type { display: inline; }
-.lp-page .tq-stem :is(img, svg) { display: block; margin: 1mm auto; max-height: 65mm; object-fit: contain; }
+/* A formula picture stays in its line; a paragraph of pictures only (class img-p, tools/render.js) is a centred
+   figure. KaTeX's own svg (square roots, arrows, hats) must keep KaTeX's positioning: no margin on it. */
+.lp-page .tq-stem img { max-height: 65mm; height: auto; object-fit: contain; vertical-align: middle; }
+.lp-page .tq-stem .img-p { margin: 1mm 0; text-align: center; }
+.lp-page .tq-stem svg:not(.katex *) { display: block; margin: 1mm auto; max-height: 65mm; }
 .lp-page .tq-stem table:not(.tq-tf) { margin: 1mm auto; }
 .lp-page .katex { font-size: 1em; }
 .lp-ex { margin: 6px 0; } .lp-exh { margin: 0; font-weight: 700; } .lp-exh small { font-weight: 600; color: #555; } .lp-ex .lp-exb { margin-left: 1.2em; } .lp-ex .lp-exb p { margin: .15em 0; }
@@ -943,7 +947,7 @@ a.off-miss { opacity: .45; }
 .jn-who { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .jn-clock { font: 800 1.25rem var(--head); font-variant-numeric: tabular-nums; } .jn-clock.low { color: #BE123C; } .jn-n { font-size: .92rem; }
 .jn-lost { padding: 8px 12px; border-radius: 10px; background: #FEF3C7; color: #78350F; font-weight: 700; } .jn-lost[hidden] { display: none; }
 .jn-wait { margin: 8vh 0; text-align: center; font-size: 1.15rem; } .jn-art .fb-mascot { width: 110px; height: 110px; animation: bob 2.4s ease-in-out infinite; }
-.jn-q { margin: 0 0 16px; padding: 14px 14px 12px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); } .jn-stem p:first-of-type { display: inline; } .jn-stem img, .jn-stem svg { max-width: 100%; height: auto; }
+.jn-q { margin: 0 0 16px; padding: 14px 14px 12px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); } .jn-stem p:first-of-type { display: inline; } .jn-stem img, .jn-stem svg:not(.katex *) { max-width: 100%; height: auto; }
 .jn-opts { display: grid; gap: 8px; margin-top: 10px; } .jn-opts.c4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .jn-opts.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .jn-opts button, .jn-o { display: flex; gap: .5em; align-items: baseline; min-height: 48px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); font: 600 1.05rem var(--font); text-align: left; }
 .jn-opts button { cursor: pointer; } .jn-opts button[aria-pressed="true"] { background: var(--lemon); color: var(--lemon-ink); box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 6px 18px rgba(0, 0, 0, .05); }
@@ -1485,7 +1489,7 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 .ar-card { margin: 14px 0 12px; padding: 18px 16px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); text-align: center; min-height: 120px; display: grid; align-content: center; }
 .ar-p { margin: 0 0 .2em; color: var(--muted); font-weight: 700; }
 .ar-x2 { font-size: 1.65rem; overflow-x: auto; } .ar-x2 .katex-display { margin: .2em 0; }
-.ar-h { text-align: left; font-size: 1.05rem; } .ar-h p { margin: .2em 0; } .ar-h img, .ar-h svg { max-width: 100%; height: auto; }
+.ar-h { text-align: left; font-size: 1.05rem; } .ar-h p { margin: .2em 0; } .ar-h img, .ar-h svg:not(.katex *) { max-width: 100%; height: auto; }
 .ar-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .ar-opts.stack { grid-template-columns: 1fr; }
 .ar-o { display: flex; align-items: center; gap: .6em; min-height: 64px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); font: 700 1.2rem var(--font); text-align: left; cursor: pointer; box-shadow: 0 1px 2px rgba(0, 0, 0, .05); touch-action: manipulation; }
