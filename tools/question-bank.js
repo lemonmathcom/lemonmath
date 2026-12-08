@@ -20,6 +20,8 @@ const worksheetSupplement = require('../data/question-bank-supplement.json');
 // Câu Lemonmath soạn mới (gói NH, tools/qa/nganhang.py apply): VI + EN, gắn bài học, YCCĐ, dạng, mức
 const lemonmathFile = path.join(__dirname, '..', 'data', 'question-bank-lemonmath.json');
 const lemonmathBank = fs.existsSync(lemonmathFile) ? JSON.parse(fs.readFileSync(lemonmathFile, 'utf8')) : { questions: [] };
+const outlineFile = path.join(__dirname, '..', 'data', 'question-bank-decuong.json');
+const outlineBank = fs.existsSync(outlineFile) ? JSON.parse(fs.readFileSync(outlineFile, 'utf8')) : { documents: {}, questions: [] };
 
 const sections = { mc: 'I', tf: 'II', sa: 'III' };
 const roman = { I: '1', II: '2', III: '3', IV: '4', V: '5' };
@@ -702,6 +704,62 @@ function lemonmathQuestions(grades) {
   return { questions, titles };
 }
 
+// Questions split from school revision outlines (đề cương) whose original file is not online, and the Lemonmath
+// variants written next to them (08/12/2026, data/question-bank-decuong.json, tools in giao-viec/ngan-hang/de-cuong/).
+// An original keeps the school's wording and credits the school (its document title); while the document has no
+// "href", its link opens the lesson. A variant ("variant": true) is Lemonmath's own question: it is filed under its
+// lesson like the questions written for the bank, so the teacher tools do not credit the school for it.
+// Pictures: only figures drawn for these questions, /assets/img/ngan-hang/<name>.svg with a width.
+const OUTLINE_IMG = /^<img src="\/assets\/img\/ngan-hang\/[a-z0-9-]+\.svg" alt="[^"<>]+" width="\d+">$/;
+
+function outlineQuestions(grades) {
+  const index = new Map();
+  for (const grade of grades) {
+    for (const chapter of grade.chapters) {
+      for (const lesson of chapter.lessons) index.set(`g${grade.n}/${lesson.id}`, { grade: grade.n, lesson,
+        href: `/vi/lop-${grade.n}/${chapter.id}/${lesson.id}/` });
+    }
+  }
+  const used = new Set();
+  const titles = {};
+  const questions = outlineBank.questions.map((entry) => {
+    const { code, anchor, type, title, lesson, skill, levels, prompt, options = [], answer, solution, variant } = entry;
+    const doc = outlineBank.documents[code];
+    const where = index.get(lesson);
+    const ref = code + '#' + anchor;
+    const expectedOptions = type === 'mc' || type === 'tf' ? 4 : 0;
+    if (!doc?.title?.trim() || !where || where.grade !== doc.grade || !/^[a-z2-7]{6}$/.test(code) ||
+        !/^[a-z0-9-]+$/.test(anchor) || used.has(ref) || !title?.trim() || !['mc', 'tf', 'sa', 'tl'].includes(type) ||
+        options.length !== expectedOptions || options.some((item) => !item.trim()) || !prompt?.trim() || !answer?.trim() ||
+        !solution?.trim() || !skill?.trim() || !Array.isArray(levels) || levels.length !== (type === 'tf' ? 4 : 1) ||
+        levels.some((level) => !LEVELS.includes(level)) || typeof variant !== 'boolean' ||
+        (type === 'mc' && !/^[A-D]$/.test(answer)) || (type === 'tf' && !/^[TF]{4}$/.test(answer))) {
+      throw new Error('Câu tách từ đề cương chưa hợp lệ ' + ref);
+    }
+    for (const text of [prompt, solution, answer, ...options]) {
+      if (/!\[[^\]]*\]\(/.test(text) || (text.match(/<img\b[^>]*>/g) || []).some((tag) => !OUTLINE_IMG.test(tag))) {
+        throw new Error('Câu tách từ đề cương có hình chưa đúng (chỉ dùng <img src="/assets/img/ngan-hang/….svg" alt="…" width="…">) ' + ref);
+      }
+    }
+    used.add(ref);
+    const owner = variant ? `bai-${where.grade}-${where.lesson.id}` : code;
+    if (variant) titles[owner] = `${where.lesson.vi} · Toán ${where.grade}`;
+    const response = type === 'tf'
+      ? [...answer].map((value, i) => 'abcd'[i] + ') ' + (value === 'T' ? 'Đúng' : 'Sai')).join(' · ')
+      : answer;
+    return {
+      code: owner, grade: doc.grade, type, title, anchor, tags: [{ marker: title, lesson, skill, levels }],
+      prompt: markup(prompt, owner), options: options.map((option) => optionMarkup(option, owner)),
+      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, owner) : undefined,
+      explanation: markup(solution, owner),
+      sourceHref: !variant && doc.href ? doc.href : where.href,
+      sourceKind: variant ? 'lesson' : doc.href ? 'archive' : 'outline',
+      originalSource: variant ? 'Lemonmath · biến thể theo ' + doc.title : undefined
+    };
+  });
+  return { questions, titles };
+}
+
 // Mỗi nhóm có tiền tố riêng để liên kết đến những câu đã xuất bản luôn giữ nguyên.
 function generatedQuestions(grades) {
   const { publicationBatches } = require('./question-gen-publication.js');
@@ -757,12 +815,13 @@ function buildQuestionBank(grades) {
   const fromLemonmath = lemonmathQuestions(grades);
   const online = onlineWorksheets.map(onlineWorksheetBank);
   const fromGenerator = generatedQuestions(grades);
-  Object.assign(fromLessons.titles, fromLemonmath.titles, fromGenerator.titles);
+  const fromOutlines = outlineQuestions(grades);
+  Object.assign(fromLessons.titles, fromLemonmath.titles, fromGenerator.titles, fromOutlines.titles);
   const questions = [...practicalQuestions(exams, libraryByCode), ...challengeQuestions(libraryByCode),
     ...exams, ...reviewQuestions(exams, libraryByCode),
     ...sourceQuestions(archive, 'archive'), ...sourceQuestions(package1300, 'worksheet'),
     ...supplementQuestions(libraryByCode), ...online.flatMap((bank) => sourceQuestions(bank, 'worksheet')),
-    ...fromLessons.questions, ...fromLemonmath.questions, ...fromGenerator.questions]
+    ...fromLessons.questions, ...fromLemonmath.questions, ...fromOutlines.questions, ...fromGenerator.questions]
     .sort((a, b) => a.grade - b.grade);
   const lessons = {};
   for (const question of questions) {
@@ -780,10 +839,11 @@ function buildQuestionBank(grades) {
   }
   const titles = Object.fromEntries([...new Set(questions.map((row) => row.code))]
     .map((code) => [code, fromLessons.titles[code] || libraryByCode.get(code)?.tieu_de ||
-      archive.documents[code]?.title || package1300.documents[code].title]));
+      archive.documents[code]?.title || outlineBank.documents[code]?.title || package1300.documents[code].title]));
   const counts = {
     papers: new Set(questions.filter((row) => !['lesson', 'generated'].includes(row.sourceKind)).map((row) => row.code)).size,
-    lessons: Object.keys(fromLessons.titles).length, questions: questions.length, lemonmath: fromLemonmath.questions.length, generated: fromGenerator.questions.length, skippedLessonQuestions: fromLessons.skipped
+    lessons: Object.keys(fromLessons.titles).length, questions: questions.length, lemonmath: fromLemonmath.questions.length,
+    outlines: fromOutlines.questions.length, generated: fromGenerator.questions.length, skippedLessonQuestions: fromLessons.skipped
   };
   return { papers: titles, questions, lessons, counts };
 }

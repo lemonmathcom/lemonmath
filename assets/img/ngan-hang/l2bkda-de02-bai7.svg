@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 208" width="350" height="208" role="img" font-family="'Be Vietnam Pro', Arial, sans-serif">
+<title>Khoảng sân 10 m × 6 m</title>
+<rect width="350" height="208" fill="#ffffff"/>
+<defs><pattern id="sq" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#2f855a" stroke-width="2"/></pattern></defs>
+<rect x="40" y="20" width="260" height="156" fill="#fafafa" stroke="#1f2937" stroke-width="2"/>
+<rect x="105.0" y="59.0" width="130" height="78" fill="url(#sq)" stroke="#1f2937" stroke-width="1.6"/>
+<text x="170.0" y="196" text-anchor="middle" font-size="15" fill="#1f2937">10 m</text>
+<text x="32" y="103.0" text-anchor="end" font-size="15" fill="#1f2937">6 m</text>
+<text x="170.0" y="53.0" text-anchor="middle" font-size="13" fill="#1f2937">5 m</text>
+<text x="241.0" y="103.0" font-size="13" fill="#1f2937">3 m</text>
+</svg>

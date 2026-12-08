@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 225" width="264" height="225" role="img" font-family="'Be Vietnam Pro', Arial, sans-serif">
+<title>Bồn hoa hình chữ nhật ABCD và hình thoi EFGH</title>
+<rect width="264" height="225" fill="#ffffff"/>
+<polygon points="30.0,25.0 234.0,25.0 234.0,195.0 30.0,195.0" fill="#fafafa" stroke="#1f2937" stroke-width="2"/>
+<polygon points="132.0,25.0 234.0,110.0 132.0,195.0 30.0,110.0" fill="#fde2e4" stroke="#1f2937" stroke-width="2"/>
+<line x1="132.0" y1="25" x2="132.0" y2="195" stroke="#1f2937" stroke-dasharray="5 4"/>
+<line x1="30" y1="110.0" x2="234" y2="110.0" stroke="#1f2937" stroke-dasharray="5 4"/>
+<text x="18.0" y="19.0" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">A</text>
+<text x="246.0" y="19.0" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">B</text>
+<text x="246.0" y="213.0" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">C</text>
+<text x="18.0" y="213.0" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">D</text>
+<text x="132.0" y="17.0" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">E</text>
+<text x="248.0" y="115.0" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">F</text>
+<text x="132.0" y="215.0" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">G</text>
+<text x="16.0" y="115.0" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">H</text>
+</svg>
