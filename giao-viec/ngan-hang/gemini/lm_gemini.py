@@ -24,7 +24,7 @@ import time
 import traceback
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VERSION = '2026-12-08'
+VERSION = '2026-12-09'
 
 DEFAULT_CFG = {
     'thu_muc_nguon': r'C:\TaiLieuToan\MATH 2 KNTT',
@@ -39,6 +39,8 @@ DEFAULT_CFG = {
     'nghi_giua_hai_lan_goi_giay': 15,
     'toi_da_lan_goi_moi_ngay': 0,
     'kiem_tra_cheo': True,
+    'cho_toi_da_giay': 420,
+    'muc_suy_nghi_khi_chep': 'low',
 }
 
 LEVELS = ('NB', 'TH', 'VD', 'VDC')
@@ -405,10 +407,10 @@ class Gemini:
         if cap and used[day] > cap:
             raise DailyQuota(f'đã đủ {cap} lượt gọi trong ngày theo cau-hinh.json')
 
-    def ask(self, contents, schema, model=None, system=SYSTEM):
+    def ask(self, contents, schema, model=None, system=SYSTEM, thinking=None):
         from google.genai import errors
         gap = float(self.cfg.get('nghi_giua_hai_lan_goi_giay') or 0)
-        tries = 0
+        tries = slow = net = 0
         use_schema = True
         while True:
             wait = self.last + gap - time.time()
@@ -418,6 +420,8 @@ class Gemini:
             cfg = {'system_instruction': system, 'response_mime_type': 'application/json', 'temperature': 0.2}
             if use_schema:
                 cfg['response_json_schema'] = schema
+            if thinking and getattr(self, 'thinking_ok', True):
+                cfg['thinking_config'] = {'thinking_level': thinking}
             try:
                 self.last = time.time()
                 r = self.c.models.generate_content(model=model or self.model, contents=contents, config=cfg)
@@ -434,6 +438,10 @@ class Gemini:
                     log(f'  Gemini báo gọi quá nhanh, nghỉ {delay} giây')
                     time.sleep(delay)
                     continue
+                if e.code == 400 and 'thinking_config' in cfg and re.search(r'think', detail + str(e), re.I):
+                    log('  mô hình không nhận mức suy nghĩ, gọi lại bình thường')
+                    self.thinking_ok = False
+                    continue
                 if e.code == 400 and use_schema and re.search(r'schema', detail, re.I):
                     log('  mô hình không nhận mẫu JSON, gọi lại không kèm mẫu')
                     use_schema = False
@@ -442,6 +450,23 @@ class Gemini:
                     tries += 1
                     log(f'  Gemini lỗi tạm thời ({e.code}), thử lại sau {30 * tries} giây')
                     time.sleep(30 * tries)
+                    continue
+                raise
+            except Exception as e:          # no answer in time, or the connection dropped
+                name, text = type(e).__name__, str(e).lower()
+                if 'timeout' in name.lower() or 'timed out' in text:
+                    slow += 1
+                    log(f'  Gemini chưa trả lời sau {int(self.cfg.get("cho_toi_da_giay") or 420)} giây'
+                        + (', thử lại' if slow < 2 else ''))
+                    if slow >= 2:
+                        raise TooLong('Gemini trả lời quá lâu')
+                    continue
+                if any(k in name for k in ('Connect', 'RemoteProtocol', 'ReadError', 'WriteError')) or isinstance(e, ConnectionError):
+                    net += 1
+                    if net > 3:
+                        raise
+                    log('  mất kết nối mạng, thử lại sau 30 giây')
+                    time.sleep(30)
                     continue
                 raise
             return self.parse(r)
@@ -571,7 +596,7 @@ def process(g, cfg, state, path, save):
     # 1. map of the document
     if 'tieu_de' not in doc:
         log('  đọc lướt cả tài liệu')
-        m = g.ask([part, MAP_PROMPT], MAP_SCHEMA)
+        m = g.ask([part, MAP_PROMPT], MAP_SCHEMA, thinking=cfg.get('muc_suy_nghi_khi_chep') or None)
         for k in ('tieu_de', 'lop', 'loai', 'don_vi', 'tac_gia', 'nam_hoc', 'trang_chi_loi_giai', 'trang_khong_co_cau_hoi', 'uoc_so_cau'):
             doc[k] = m.get(k)
         total = doc['so_trang_file']
@@ -592,7 +617,8 @@ def process(g, cfg, state, path, save):
         a, b = piece['trang']
         log(f'  trang {a}–{b}')
         try:
-            data = g.ask([part, extract_prompt(doc, a, b)], EXTRACT_SCHEMA)
+            data = g.ask([part, extract_prompt(doc, a, b)], EXTRACT_SCHEMA,
+                         thinking=cfg.get('muc_suy_nghi_khi_chep') or None)
         except (TooLong, ValueError) as e:
             if b > a:
                 mid = (a + b) // 2
@@ -638,6 +664,8 @@ def process(g, cfg, state, path, save):
                             system='Bạn là giáo viên Toán THCS Việt Nam, giải toán cẩn thận và chính xác. Chỉ trả về JSON.')
             except (TooLong, ValueError) as e:
                 log(f'    không kiểm được nhóm này: {e}')
+                if doc.get('lan_kiem', 0) < 2:          # try this group again on the next run
+                    continue
                 ans = {'tra_loi': []}
             got = {str(x.get('id')): x.get('dap_an', '') for x in ans.get('tra_loi') or []}
             for it in batch:
@@ -645,6 +673,13 @@ def process(g, cfg, state, path, save):
                 it['kiem_tra'] = compare(it, it['dap_an_kiem_tra'])
             write_jsonl(res_path, good)
             save()
+        left = [it for it in good if 'kiem_tra' not in it]
+        if left:
+            doc['lan_kiem'] = doc.get('lan_kiem', 0) + 1
+            doc['trang_thai'] = 'cho-kiem-tra'
+            save()
+            log(f'  còn {len(left)} câu chưa giải lại được, lần chạy sau làm tiếp')
+            return
     # 4. done
     stats = {}
     for it in good:
@@ -708,7 +743,7 @@ def report(cfg, state):
 
 
 # ---------------------------------------------------------------- main
-def make_client():
+def make_client(cfg=None):
     key = os.environ.get('GEMINI_API_KEY') or os.environ.get('GOOGLE_API_KEY')
     kf = os.path.join(HERE, 'khoa-api.txt')
     if not key and os.path.exists(kf):
@@ -716,7 +751,31 @@ def make_client():
     if not key:
         raise SystemExit('Chưa có khoá API Gemini. Chạy CAI-DAT.bat và dán khoá API lấy ở https://aistudio.google.com/apikey')
     from google import genai
-    return genai.Client(api_key=key)
+    wait = int((cfg or {}).get('cho_toi_da_giay') or 420)
+    return genai.Client(api_key=key, http_options={'timeout': wait * 1000})
+
+
+def pid_alive(pid):
+    """Is the program that wrote dang-chay.lock still running? (Closing its window leaves the lock behind.)"""
+    try:
+        pid = int(pid)
+    except (TypeError, ValueError):
+        return False
+    if os.name == 'nt':
+        import ctypes
+        k = ctypes.windll.kernel32
+        h = k.OpenProcess(0x1000, False, pid)
+        if not h:
+            return False
+        code = ctypes.c_ulong()
+        ok = k.GetExitCodeProcess(h, ctypes.byref(code))
+        k.CloseHandle(h)
+        return bool(ok) and code.value == 259
+    try:
+        os.kill(pid, 0)
+        return True
+    except OSError:
+        return False
 
 
 def main(argv):
@@ -732,9 +791,14 @@ def main(argv):
         print(report(cfg, state))
         return 0
     lock = os.path.join(HERE, 'dang-chay.lock')
-    if os.path.exists(lock) and time.time() - os.path.getmtime(lock) < 3 * 3600:
-        print('Chương trình đang chạy ở một cửa sổ khác (dang-chay.lock). Nếu chắc chắn không có, xoá file đó rồi chạy lại.')
-        return 0
+    if os.path.exists(lock):
+        try:
+            other = open(lock).read().strip()
+        except OSError:
+            other = ''
+        if pid_alive(other) and str(os.getpid()) != other:
+            print('Chương trình đang chạy ở một cửa sổ khác. Đợi cửa sổ đó xong, hoặc đóng nó rồi chạy lại.')
+            return 0
     if state.get('nghi_den') and '--kiem-tra' not in argv:
         t = dt.datetime.fromisoformat(state['nghi_den'])
         if t > now_utc():
@@ -743,7 +807,7 @@ def main(argv):
     with open(lock, 'w') as f:
         f.write(str(os.getpid()))
     try:
-        g = Gemini(make_client(), cfg, state)
+        g = Gemini(make_client(cfg), cfg, state)
         model = g.pick_model()
         srcs = list_sources(cfg)
         if '--kiem-tra' in argv:

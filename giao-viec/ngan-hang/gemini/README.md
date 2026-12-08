@@ -19,6 +19,12 @@ qua **khoá API** (Google AI Studio, gói miễn phí), chạy trên máy chủ 
    Chỉ nhận câu đúng mẫu và khớp đáp án khi giải lại; câu lệch được liệt kê để xem tay.
 3. Đọc tay vài câu mỗi tài liệu (đề có đúng tài liệu không, lời giải, mức độ, bài học), `node tools/qa/thieu-cau.js`, `npm run build`, push.
 
+Lần chạy thật đầu tiên (09/12/2026 05:34, gemini-3.5-flash): đọc lướt xong trong 11 giây, nhưng lần chép "trang 4–6" không trả
+lời sau hơn 7 phút (thư viện google-genai mặc định chờ mãi). Đã sửa: chờ tối đa `cho_toi_da_giay` (420) giây, quá giờ thử lại một lần
+rồi chia đôi phần trang; mất mạng thử lại 3 lần; đọc lướt và chép câu dùng `thinking_level` = `muc_suy_nghi_khi_chep` ("low"; mô hình
+không nhận thì tự bỏ); nhóm câu giải lại bị lỗi được làm lại ở lần chạy sau (trạng thái `cho-kiem-tra`, tối đa 3 lần);
+`dang-chay.lock` của cửa sổ đã đóng không còn chặn lần chạy sau (kiểm PID còn sống).
+
 Thử chương trình không cần mạng: Gemini giả lập trong phiên 08/12/2026 (đọc file, chia trang, 429 theo phút và theo ngày,
 câu trả lời bị cắt, giải lại lệch đáp án, chạy tiếp sau khi hết hạn mức) đều chạy đúng; chưa chạy với Gemini thật.
 

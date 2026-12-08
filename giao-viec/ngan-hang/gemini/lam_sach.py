@@ -928,7 +928,9 @@ def clean_all(cfg, redo):
         rel = os.path.relpath(path, cfg['thu_muc_nguon'])
         stem_name = os.path.splitext(os.path.basename(path))[0]
         source_slug = re.search(r'\s+-\s+([a-z0-9]+(?:-[a-z0-9]+)+)$', stem_name)
-        title = g.get('tieu_de') or (stem_name[:source_slug.start()] if source_slug else stem_name).strip()
+        file_title = (stem_name[:source_slug.start()] if source_slug else stem_name).strip()
+        # the file name is usually the better library title; Gemini's reading only when the name says little
+        title = file_title if len(file_title.split()) >= 4 or not g.get('tieu_de') else g['tieu_de']
         grade = g.get('lop') or next((int(x) for x in re.findall(r'(?:Toán|lớp)\s*(\d{1,2})\b', rel, re.I)), 0)
         kind = TYPE_DIR.get(g.get('loai') or '', '') or guess_type(rel)
         year = school_year(g.get('nam_hoc'), title, rel)
@@ -937,6 +939,12 @@ def clean_all(cfg, redo):
         old = manifest.get(code, {})
         if not redo and old.get('khoa') == key and os.path.exists(os.path.join(out_dir, old.get('tep_pdf') or '~')):
             continue
+        for k_old in [old.get('tep_pdf')] + old.get('tep_word', []):      # files of an earlier run of this document
+            if k_old:
+                try:
+                    os.remove(os.path.join(out_dir, *k_old.split('/')))
+                except OSError:
+                    pass
         folder = '/'.join(['tai-lieu', f'lop-{grade:02d}' if grade else 'dung-chung', kind, year, code])
         base = f'lemonmath_L{grade:02d}_{code}_{short_slug(title)}' if grade else f'lemonmath_{code}_{short_slug(title)}'
         os.makedirs(os.path.join(out_dir, *folder.split('/')), exist_ok=True)
