@@ -54,17 +54,113 @@
     window.addEventListener('resize', function () { if (window.innerWidth > 960 && sidebar.classList.contains('open')) setMenu(false); });
   }
 
-  /* ---------- a long formula inside a sentence scrolls on its own, the page never does ---------- */
-  var fitMath = function () {
-    // lay out the answer options first (formulas at full width), then let any formula that still overflows scroll
-    $$('.main .katex-wide').forEach(function (k) { k.classList.remove('katex-wide'); });
-    fitOpts();
-    $$('.main .katex').forEach(function (k) {
-      if (k.parentNode.classList.contains('katex-display')) return;
-      var box = k.parentNode;
+  /* ---------- formulas: never cut in two, never wider than their box ----------
+     A formula does not wrap (style.css: .katex nowrap): it moves to the next line whole. One that is wider than its
+     whole box (a narrow phone, a long equation):
+       1. a chain like  A = B = C  that would need to shrink below 85 % is set again as aligned steps, one "=" per
+          line, the way a textbook writes it (only when the page has KaTeX in the browser; undone when the box grows);
+       2. what is still too wide is drawn smaller, down to 72 % of its size;
+       3. only past that does it scroll sideways on its own (.katex-wide). The page itself never scrolls sideways. */
+  var MATH_MIN = 0.72, MATH_REFLOW = 0.85, reflowed = [];
+  var REL = /^(?:=|<|>|\\(?:approx|leq?|geq?|neq?|to|Rightarrow|Leftrightarrow|equiv|simeq|sim)(?![a-zA-Z]))/;
+  // "A = B = C" -> the positions of its top-level relations, or null (environments, unbalanced brackets, fewer than 2)
+  var relCuts = function (tex) {
+    if (/\\begin|\\\\|&/.test(tex)) return null;
+    var cuts = [], brace = 0, lr = 0, par = 0, i = 0, m;
+    while (i < tex.length) {
+      var c = tex.charAt(i);
+      if (c === '\\') {
+        m = /^\\(?:[a-zA-Z]+|.)/.exec(tex.slice(i));
+        if (m[0] === '\\left') lr++;
+        else if (m[0] === '\\right') lr--;
+        else if (i > 0 && !brace && !lr && !par && REL.test(tex.slice(i))) cuts.push(i);
+        i += m[0].length;
+        continue;
+      }
+      if (c === '{') brace++;
+      else if (c === '}') brace--;
+      else if (c === '(') par++;
+      else if (c === ')') par--;
+      else if (i > 0 && !brace && !lr && !par && (c === '=' || c === '<' || c === '>')) cuts.push(i);
+      if (brace < 0 || par < 0 || lr < 0) return null;
+      i++;
+    }
+    return brace || par || lr || cuts.length < 2 ? null : cuts;
+  };
+  var reflow = function (k, display) {
+    if (!window.katex) return null;
+    var ann = k.querySelector('annotation[encoding="application/x-tex"]');
+    var tex = ann && ann.textContent.trim(), cuts = tex && relCuts(tex);
+    if (!cuts) return null;
+    var st = display ? '' : '\\textstyle ', rows = [], from = 0;
+    if (/^\\displaystyle(?![a-zA-Z])/.test(tex)) { // keep the size the writer asked for, on every line
+      st = '\\displaystyle '; cuts = cuts.map(function (c) { return c - 13; }); tex = tex.slice(13);
+    }
+    // a formula from inside a sentence becomes a block of its own; the bracket and punctuation glued to it
+    // (render.js .mnb) move into the formula, so no line starts with "." or ","
+    var old = display ? k.parentNode : k, pre = '', post = '';
+    if (!display && k.parentNode.classList.contains('mnb')) {
+      old = k.parentNode;
+      var a = k.previousSibling, b = k.nextSibling;
+      pre = a && a.nodeType === 3 ? a.textContent : '';
+      post = b && b.nodeType === 3 ? b.textContent : '';
+    }
+    var txt = function (x) { return x ? '\\text{' + x.replace(/[\\{}]/g, '') + '}' : ''; };
+    cuts.concat(tex.length).forEach(function (at, j) { rows.push((j ? '&' : txt(pre)) + st + tex.slice(from, at).trim()); from = at; });
+    rows[rows.length - 1] += txt(post);
+    var html;
+    try {
+      html = window.katex.renderToString('\\begin{aligned}' + rows[0] + ' ' + rows.slice(1).join(' \\\\ ') + '\\end{aligned}',
+        { displayMode: true, throwOnError: true, strict: 'ignore', trust: false, output: 'htmlAndMathml' });
+    } catch (e) { return null; }
+    var t = d.createElement('template');
+    t.innerHTML = html;
+    var el = t.content.firstChild;
+    el.classList.add('katex-reflow');
+    reflowed.push([el, old]);
+    old.parentNode.replaceChild(el, old);
+    return el.querySelector('.katex');
+  };
+  var mathNeed = function (k) { // [k, available / needed, font size in px, display?] when k is wider than its box
+    if (k.closest('.lp-page')) return null; // A4 paper pages are laid out by assets/paper.js
+    var host = k.parentNode, avail, need, disp = host.classList.contains('katex-display');
+    if (disp) {
+      avail = host.clientWidth; need = host.scrollWidth;
+    } else {
+      var box = host;
       while (box && box !== d.body && getComputedStyle(box).display === 'inline') box = box.parentNode;
-      if (box && k.getBoundingClientRect().width > box.clientWidth + 1) k.classList.add('katex-wide');
+      if (!box) return null;
+      var cs = getComputedStyle(box);
+      avail = box.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0);
+      // (lessons and exams cap an inline formula at its box and let it scroll: its scrollWidth is its real width)
+      need = Math.max(k.getBoundingClientRect().width, k.scrollWidth);
+    }
+    return avail > 0 && need > avail + 1 ? [k, avail / need, parseFloat(getComputedStyle(k).fontSize), disp] : null;
+  };
+  var fitMath = function () {
+    // undo the last pass first: the box may have grown since (phone turned, menu closed)
+    reflowed.forEach(function (x) { if (x[0].parentNode) x[0].parentNode.replaceChild(x[1], x[0]); });
+    reflowed = [];
+    $$('.main .katex-wide, .main .katex-fit').forEach(function (k) { k.classList.remove('katex-wide', 'katex-fit'); k.style.fontSize = ''; });
+    // lay out the answer options first (formulas at full size), then fit what still overflows
+    fitOpts();
+    var todo = [], again = [];
+    $$('.main .katex').forEach(function (k) { var t = mathNeed(k); if (t) todo.push(t); }); // read all, then change
+    todo = todo.filter(function (t) {
+      if (t[1] * 0.985 >= MATH_REFLOW) return true;
+      var k2 = reflow(t[0], t[3]);
+      if (!k2) return true;
+      again.push(k2);
+      return false;
     });
+    again.forEach(function (k) { var t = mathNeed(k); if (t) todo.push(t); });
+    todo.forEach(function (t) {
+      var k = t[0], r = t[1] * 0.985;
+      k.style.fontSize = (t[2] * Math.max(r, MATH_MIN)).toFixed(2) + 'px';
+      k.classList.add('katex-fit');
+      if (r < MATH_MIN && !t[3]) k.classList.add('katex-wide');
+    });
+    d.documentElement.classList.add('lm-fit');
   };
   window.lmFitMath = fitMath; // assets/math.js calls it again after drawing the formulas the build left as TeX
   /* answer options that do not fit side by side: four per row -> two per row -> one per row */
@@ -81,7 +177,7 @@
       for (j = 0; j < parts.length; j++) {
         var formula = parts[j];
         if (formula.getBoundingClientRect().right > r + 1 ||
-            (formula.clientWidth && formula.scrollWidth > formula.clientWidth + 1)) return true;
+            (formula.clientWidth && formula.scrollWidth > formula.clientWidth + 4)) return true; // (a root sign or a vector arrow may stick out 2–3 px)
       }
     }
     return false;
@@ -94,12 +190,30 @@
       g.classList.add('stack');
     });
   };
-  if ($('.main .katex') || $('.mc-opts, .qz-opts')) {
+  var fitT, fitSoon = function () { clearTimeout(fitT); fitT = setTimeout(fitMath, 150); };
+  if ($('.main .katex') || $('.mc-opts, .qz-opts') || $('.lm-m')) {
     fitMath();
     window.addEventListener('load', fitMath);
     if (d.fonts && d.fonts.ready) d.fonts.ready.then(fitMath);
-    var fitT; window.addEventListener('resize', function () { clearTimeout(fitT); fitT = setTimeout(fitMath, 150); });
+    window.addEventListener('resize', fitSoon);
     d.addEventListener('toggle', function () { fitMath(); }, true);
+  }
+  // tools that draw their formulas after the page has loaded (teacher, classroom, homework, arena pages):
+  // fit those too. Lesson pages leave that to assets/math.js, which calls lmFitMath itself.
+  if (window.MutationObserver && $('.main') && !$('.lm-m')) {
+    var mathWatched = false;
+    new MutationObserver(function (list) {
+      for (var i = 0; i < list.length; i++) {
+        for (var j = 0; j < list[i].addedNodes.length; j++) {
+          var n = list[i].addedNodes[j];
+          if (n.nodeType === 1 && (n.classList.contains('katex') || n.querySelector('.katex'))) {
+            if (!mathWatched) { mathWatched = true; window.addEventListener('resize', fitSoon); }
+            fitSoon();
+            return;
+          }
+        }
+      }
+    }).observe($('.main'), { childList: true, subtree: true });
   }
 
   /* ---------- progress (saved in this browser only; shared by both languages) ---------- */

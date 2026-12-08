@@ -2,7 +2,7 @@
 @page { size: A4; margin: 10mm 11mm 13mm; }
 * { box-sizing: border-box; }
 html { background: #EDEAE0; }
-body { margin: 0; color: #1f1f24; font: 400 11.5pt/1.5 "Nunito Variable", "Nunito", system-ui, sans-serif; }
+body { margin: 0; color: #1f1f24; font: 400 11.5pt/1.5 "Be Vietnam Pro", system-ui, sans-serif; }
 .ws-sheet .katex { font-size: 1em; }
 .ws-bar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: center; padding: 12px 16px; background: #FFD43B; border-bottom: 2px solid #2B2A33; font-weight: 700; }
 .ws-bar a { color: #2B2A33; }

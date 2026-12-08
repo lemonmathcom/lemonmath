@@ -146,6 +146,31 @@ function hideMath(text, store, paddedInlineMath) {
   return text;
 }
 
+// True/false explanation "… a) Đúng: … b) Sai: … c) …" -> one paragraph per statement, letter in bold.
+// Only when the letters appear in order (a, b, c, d; at least b and c) after a full stop, semicolon, colon or at the start;
+// text inside $…$ is never touched.
+function splitTfParts(md) {
+  const segs = String(md).split(/(\$[^$\n]*\$)/);
+  const hits = [];
+  segs.forEach((seg, k) => {
+    if (k % 2) return;
+    const re = /(^|[.;:]\s+|\n)([a-d])\)[ \t]+/g;
+    let m;
+    while ((m = re.exec(seg))) {
+      if (!m[1] && (k > 0 || m.index > 0)) continue;
+      hits.push({ k, at: m.index, len: m[0].length, lead: m[1], l: m[2] });
+    }
+  });
+  const letters = hits.map((h) => h.l).join('');
+  if (!/b/.test(letters) || !/c/.test(letters) || letters !== [...new Set(letters)].sort().join('')) return md;
+  for (let j = hits.length - 1; j >= 0; j--) {
+    const h = hits[j], seg = segs[h.k];
+    const lead = h.lead.replace(/\s+$/, '');
+    segs[h.k] = seg.slice(0, h.at) + lead + (h.at === 0 && h.k === 0 && !lead ? '' : '\n\n') + '**' + h.l + ')** ' + seg.slice(h.at + h.len);
+  }
+  return segs.join('');
+}
+
 function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
   const re = /^:::([a-z]+)[ \t]*([^\n]*)\n([\s\S]*?)^:::[ \t]*$/gm;
   const writtenCount = PAPER ? (text.match(/^:::exercise\b/gm) || []).length : 0;
@@ -218,7 +243,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
           }).join('') + '</ul>';
           if (t === 'tf') html += '<table class="qz-tf"><tbody>' + it.opts.map((o, i) => { const c = 'abcd'[i]; return '<tr><td><b>' + c + ')</b> ' + inl(o) + '</td><td><label><input type="radio" name="' + name + c + '" value="T"> ' + L.T + '</label></td><td><label><input type="radio" name="' + name + c + '" value="F"> ' + L.F + '</label></td></tr>'; }).join('') + '</tbody></table>';
           if (t === 'sa') html += '<p class="qz-sa"><input type="text" inputmode="decimal" autocomplete="off" maxlength="8" placeholder="' + L.saPh + '" aria-label="' + L.answer + '"><span class="qz-boxes" aria-hidden="true"><i></i><i></i><i></i><i></i></span></p>';
-          html += '<div class="qz-expl" hidden><b>' + L.answer + ': ' + esc(t === 'tf' ? it.key.split('').map((x, i) => 'abcd'[i] + ') ' + (x === 'T' ? L.T : L.F)).join('; ') : it.key) + '.</b> ' + parse(it.expl) + '</div></div>';
+          html += '<div class="qz-expl" hidden><b>' + L.answer + ': ' + esc(t === 'tf' ? it.key.split('').map((x, i) => 'abcd'[i] + ') ' + (x === 'T' ? L.T : L.F)).join('; ') : it.key) + '.</b> ' + parse(t === 'tf' ? splitTfParts(it.expl) : it.expl) + '</div></div>';
           keys += '<li><b>' + (pi >= 0 ? L.parts[pi].split('.')[0] + ', ' + L.q.toLowerCase() : L.q) + ' ' + (j + 1) + ':</b> ' + esc(t === 'tf' ? it.key.split('').map((x, i) => 'abcd'[i] + ') ' + (x === 'T' ? L.T : L.F)).join('; ') : it.key) + '. ' + inl(it.expl) + '</li>';
         });
         html += '</div>';
@@ -323,7 +348,7 @@ function render(md, opts) {
   const inline = (md) => marked.parseInline(md, { gfm: true });
   const drawOpts = (html) => html.replace(/(?:<p>)?⟦O(\d+)⟧(?:<\/p>)?/g, (m, i) => {
     const o = optStore[+i];
-    return '<div class="mc-opts cols-' + optCols(o) + '">' + o.map((x, k) => '<span><b>' + 'ABCD'[k] + '.</b> ' + inline(x.replace(/\.\s*$/, '')) + '</span>').join('') + '</div>';
+    return '<div class="mc-opts cols-' + optCols(o) + '">' + o.map((x, k) => '<span><b>' + 'ABCD'[k] + '.</b> <span class="opt-t">' + inline(x.replace(/\.\s*$/, '')) + '</span></span>').join('') + '</div>';
   });
   const parse = (s) => drawOpts(marked.parse(mcOpts(parts(restoreCode(s))).replace(/[ \t]+\n(?=⟦O)/g, '\n'), { gfm: true, breaks: false, async: false }));
 
@@ -333,10 +358,13 @@ function render(md, opts) {
   const headings = [];
   html = addHeadingIds(html, store, headings, opts.quizPrefix);
 
-  const drawMath = (s) => s.replace(/⟦M(\d+)⟧/g, (m, i) => {
+  // An inline formula keeps the bracket before it and the punctuation after it on its own line (.mnb, style.css):
+  // the reader never sees a line that starts with "." or "," cut off from its formula.
+  const drawMath = (s) => s.replace(/(\(?)⟦M(\d+)⟧([.,;:!?…)\]%]*)/g, (m, pre, i, post) => {
     const item = store[+i];
+    let html;
     try {
-      return katex.renderToString(item.tex, {
+      html = katex.renderToString(item.tex, {
         displayMode: item.display,
         throwOnError: true,
         strict: 'ignore',
@@ -346,6 +374,8 @@ function render(md, opts) {
     } catch (e) {
       throw new Error('công thức LaTeX bị lỗi: ' + item.tex.slice(0, 80) + ' (' + e.message + ')');
     }
+    // (only for real KaTeX output: the question bank keeps plain <span class="tex"> for the teacher tools)
+    return item.display || (!pre && !post) || html.indexOf('<span class="katex') !== 0 ? pre + html + post : '<span class="mnb">' + pre + html + post + '</span>';
   });
 
   html = drawMath(html);

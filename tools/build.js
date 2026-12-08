@@ -481,7 +481,8 @@ function shell(o) {
     '<link rel="apple-touch-icon" href="' + A('assets/icons/apple-touch-icon.png') + '">',
     '<meta name="apple-mobile-web-app-title" content="' + esc(site.name) + '">',
     '<meta name="mobile-web-app-capable" content="yes">',
-    '<link rel="preload" as="font" type="font/woff2" crossorigin href="' + A('assets/fonts/nunito-latin-wght-normal.woff2') + '">',
+    '<link rel="preload" as="font" type="font/woff2" crossorigin href="' + A('assets/fonts/be-vietnam-pro-latin-400-normal.woff2') + '">',
+    (lang === 'vi' ? '<link rel="preload" as="font" type="font/woff2" crossorigin href="' + A('assets/fonts/be-vietnam-pro-vietnamese-400-normal.woff2') + '">' : ''),
     '<link rel="stylesheet" href="' + A('assets/fonts.css') + '">',
     '<link rel="stylesheet" href="' + A('assets/style.css') + '">',
     ...(o.styles || []).map((file) => '<link rel="stylesheet" href="' + A(file) + '">'),
@@ -1444,7 +1445,8 @@ function copyAssets() {
       '/* perfect-freehand ' + require(path.join(ROOT, 'node_modules', 'perfect-freehand', 'package.json')).version + ' (MIT, Steve Ruiz), wrapped by Lemonmath */\n(function () {\nvar exports = {};\n' + code + '\nwindow.PerfectFreehand = exports;\n})();\n');
   })();
 
-  // Site fonts (Nunito for text, Baloo 2 for headings): Latin + Vietnamese only, self-hosted.
+  // Screen font (04/12/2026, owner chose "phương án B"): Be Vietnam Pro for menus, buttons, headings and lesson text;
+  // Latin + Vietnamese only, self-hosted, woff2 only. Printed papers keep their own fonts (tools/paper-fonts.css).
   const fdest = path.join(OUT, 'assets', 'fonts');
   fs.mkdirSync(fdest, { recursive: true });
   let fontCss = '';
@@ -1457,12 +1459,13 @@ function copyAssets() {
       if (!keep.test(name)) return;
       const file = /url\(\.\/files\/([^)]+\.woff2)\)/.exec(block)[1];
       fs.copyFileSync(path.join(base, 'files', file), path.join(fdest, file));
-      fontCss += block.replace(/\/\* [^*]+ \*\/\s*/, '').replace(/url\(\.\/files\//, 'url(fonts/') + '\n';
+      fontCss += block.replace(/\/\* [^*]+ \*\/\s*/, '')
+        .replace(/,\s*url\(\.\/files\/[^)]+\.woff\)\s*format\('woff'\)/, '')
+        .replace(/url\(\.\/files\//, 'url(fonts/') + '\n';
     });
   };
-  take('@fontsource-variable/nunito', 'wght.css', /^nunito-(latin|latin-ext|vietnamese)-wght-normal$/);
-  take('@fontsource/baloo-2', '700.css', /^baloo-2-(latin|latin-ext|vietnamese)-700-normal$/);
-  take('@fontsource/baloo-2', '800.css', /^baloo-2-(latin|latin-ext|vietnamese)-800-normal$/);
+  ['400', '600', '700', '400-italic'].forEach((w) => take('@fontsource/be-vietnam-pro', w + '.css',
+    /^be-vietnam-pro-(latin|latin-ext|vietnamese)-(400|600|700)-(normal|italic)$/));
   paperFonts.concat(wordFonts).forEach((file) => { if (!fs.existsSync(path.join(OUT, file))) fail('thiếu font ' + file); });
   fs.writeFileSync(path.join(OUT, 'assets', 'fonts.css'), fontCss + fs.readFileSync(path.join(__dirname, 'paper-fonts.css'), 'utf8'));
 }
@@ -1559,8 +1562,7 @@ function writePwa() {
 
   // Files saved on the device at install time, so the app opens with no network.
   const core = ['/', '/vi/', '/offline.html', '/' + offlineDir('en') + '/', '/' + offlineDir('vi') + '/', '/' + journeyDir('en') + '/', '/' + journeyDir('vi') + '/', '/' + journeyDir('en') + '/lessons.json', '/' + journeyDir('vi') + '/lessons.json', '/assets/journey.js', '/offline-data/packs.json', '/assets/style.css', '/assets/print.css', '/assets/site.js', '/assets/fonts.css', '/assets/katex/katex.min.css',
-    '/assets/fonts/nunito-latin-wght-normal.woff2', '/assets/fonts/nunito-vietnamese-wght-normal.woff2',
-    '/assets/fonts/baloo-2-latin-800-normal.woff2', '/assets/fonts/baloo-2-vietnamese-800-normal.woff2',
+    ...['400', '600', '700'].flatMap((w) => ['latin', 'vietnamese'].map((s) => '/assets/fonts/be-vietnam-pro-' + s + '-' + w + '-normal.woff2')),
     '/assets/document-settings.css', '/assets/document-parts.js', '/assets/document-settings.js', '/assets/lemonmath-mark.svg', '/assets/question-bank-qr.js',
     '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];
   if (API_URL) core.push('/assets/student-report.js', '/assets/classwork-priority.js');

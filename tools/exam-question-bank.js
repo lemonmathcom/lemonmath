@@ -118,7 +118,7 @@ function markdown(value, lang, key) {
 function questionOptions(item, type, renderPart) {
   return item.options.map((value, index) => {
     const label = type === 'tf' ? types[index].toLowerCase() + ')' : types[index] + '.';
-    return '<div><b>' + label + '</b> ' + renderPart(value, 'option ' + label).replace(/^<p>|<\/p>\s*$/g, '') + '</div>';
+    return '<div><b>' + label + '</b> <span class="opt-t">' + renderPart(value, 'option ' + label).replace(/^<p>|<\/p>\s*$/g, '') + '</span></div>';
   }).join('');
 }
 

@@ -174,7 +174,7 @@
       else if (i.t === 'c') out.push('<circle cx="' + f2(i.x) + '" cy="' + f2(i.y) + '" r="' + f2(i.r) + '" stroke="' + i.c + '" stroke-width="' + i.w + '"/>');
       else if (i.t === 'd') out.push('<circle cx="' + f2(i.x) + '" cy="' + f2(i.y) + '" r="' + f2(i.r) + '" fill="' + i.c + '"/>');
       else if (i.t === 'p') out.push('<path d="M' + i.pts.map(function (p) { return f2(p[0]) + ' ' + f2(p[1]); }).join('L') + 'Z" fill="' + i.c + '"/>');
-      else if (i.t === 't') out.push('<text x="' + f2(i.x) + '" y="' + f2(i.y) + '" font-size="' + f2(i.size) + '" text-anchor="' + i.a + '" fill="' + i.c + '" font-family="Nunito, Arial, sans-serif"' + (i.i ? ' font-style="italic"' : '') + '>' + xml(i.s) + '</text>');
+      else if (i.t === 't') out.push('<text x="' + f2(i.x) + '" y="' + f2(i.y) + '" font-size="' + f2(i.size) + '" text-anchor="' + i.a + '" fill="' + i.c + '" font-family="Be Vietnam Pro, Arial, sans-serif"' + (i.i ? ' font-style="italic"' : '') + '>' + xml(i.s) + '</text>');
     });
     out.push('</g></svg>');
     return out.join('\n');
@@ -372,7 +372,7 @@ function paperUI(root, GP) {
       }
       var PX = 300 / 25.4;   // pictures for text the PDF fonts cannot spell, at 300 dpi
       blob(new Blob([GP.pdf(paper, function (i) {
-        var cv = d.createElement('canvas'), g = cv.getContext('2d'), fz = i.size * PX, font = (i.i ? 'italic ' : '') + Math.round(fz) + 'px Nunito, Arial, sans-serif';
+        var cv = d.createElement('canvas'), g = cv.getContext('2d'), fz = i.size * PX, font = (i.i ? 'italic ' : '') + Math.round(fz) + 'px "Be Vietnam Pro", Arial, sans-serif';
         g.font = font;
         var w = Math.ceil(g.measureText(i.s).width + fz * 0.2), h = Math.ceil(fz * 1.4);
         cv.width = w; cv.height = h; g.font = font; g.fillStyle = '#fff'; g.fillRect(0, 0, w, h); g.fillStyle = i.c; g.textBaseline = 'alphabetic'; g.fillText(i.s, fz * 0.1, fz * 1.05);

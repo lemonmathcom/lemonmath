@@ -8,7 +8,7 @@
   --shadow: rgba(43, 42, 51, .9);
   --c-curve: #2563EB; --c-pt: #E11D48; --c-region: rgba(99, 102, 241, .22); --c-poly: rgba(255, 212, 59, .38);
   --r: 16px;
-  --font: var(--reading-font, Georgia, "Times New Roman", serif);
+  --font: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --head: var(--font);
   --topbar: 64px;
 }
@@ -306,8 +306,8 @@ a.card:hover { transform: translateY(-3px); }
 .qz-opts { list-style: none; padding: 0; margin: .4em 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 12px; }
 /* multiple-choice options laid out like the national exam paper: 4, 2 or 1 per row */
 .mc-opts { display: grid; gap: 4px 14px; margin: .3em 0 .8em; }
-.mc-opts span { padding: 2px 0; }
-.mc-opts.cols-4 span, .qz-opts.cols-4 li, .qz-opts.cols-4 li label { white-space: nowrap; }
+.mc-opts > * { padding: 2px 0; }
+.mc-opts.cols-4 > *, .qz-opts.cols-4 li, .qz-opts.cols-4 li label { white-space: nowrap; }
 .mc-opts b, .qz-opts b { color: var(--lvl-ink, inherit); }
 .cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1619,3 +1619,37 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 .nav-pop.nav-pop-r { left: auto; right: 0; }
 .side-main a.side-sub { min-height: 38px; padding-left: 30px; font-weight: 600; font-size: .95em; }
 @media print { .teach-parts { display: none; } }
+
+/* ---------- Formulas, answer options, answers and solutions (04/12/2026, owner's request) ----------
+   1. A formula is never cut in two at the end of a line: it moves to the next line whole.
+      A formula wider than its box is shrunk to fit (site.js fitMath), and only scrolls sideways when it would get too small.
+   2. Punctuation after a formula stays with it (render.js wraps both in .mnb), so a line never starts with "." or ",".
+   3. Options: the letter hangs, the text wraps under the text, not under the letter. */
+@media screen {
+  .katex { white-space: nowrap; }
+  .lp-page .katex { white-space: normal; } /* A4 paper pages keep the old wrapping: a page cannot scroll */
+}
+.mnb { white-space: nowrap; }
+/* once site.js has fitted the formulas (html.lm-fit), a formula that fits needs no scroll box of its own: the box
+   would clip the tip of a vector arrow or a hat that sticks out past the last letter. Only .katex-wide still scrolls. */
+.lm-fit .main .katex:not(.katex-wide):not(.katex-display > .katex) { overflow: visible; }
+.mc-opts > * { display: flex; align-items: baseline; gap: .35em; min-width: 0; }
+.mc-opts > * > b { flex: none; }
+.mc-opts > * > .opt-t { min-width: 0; }
+.qz-opts label { align-items: baseline; gap: 6px; }
+.qz-opts label > input { align-self: flex-start; margin-top: .28em; }
+.qz-opts label > b { flex: none; }
+.qz-opts { gap: 2px 12px; }
+.qz-opts li { padding: 1px 6px; }
+.mc-opts { gap: 2px 14px; }
+/* answers and worked solutions: tighter paragraphs, nothing loose at the bottom of the box */
+.qz-expl { line-height: 1.6; }
+.qz-expl > p, .qz-expl > ul, .qz-expl > ol { margin: .35em 0; }
+.qz-expl > :last-child { margin-bottom: 0; }
+.qz-expl > p > strong:first-child { color: var(--lvl-ink, inherit); }
+.ex-sol-b { line-height: 1.6; }
+.ex-sol-b > p, .box-body > p { margin: .5em 0; }
+.ex-sol-b > :last-child { margin-bottom: .5em; }
+.ex-sol-b > :first-child { margin-top: .5em; }
+.katex-display { margin: .45em 0; }
+.katex-display.katex-reflow > .katex { font-size: 1.1em; } /* a long chain set again on several lines (site.js) keeps the size of the text's formulas */
