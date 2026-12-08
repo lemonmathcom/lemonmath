@@ -26,7 +26,7 @@ from uuid import uuid4
 ROOT = Path(__file__).resolve().parents[2]
 BUCKET = 'lemonmath-assets'          # serves https://tai-lieu.lemonmath.com (giao-viec/CLOUDFLARE.md)
 HOST = 'https://tai-lieu.lemonmath.com/'
-KEY = re.compile(r'kho-de-thi/[a-z0-9/_-]+\.pdf')
+KEY = re.compile(r'kho-de-thi/[A-Za-z0-9/_-]+\.pdf')
 
 
 def fetch(key, query):
