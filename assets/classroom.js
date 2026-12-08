@@ -60,6 +60,17 @@
     rcTitle: 'Mã khôi phục của thầy cô', rcLead: 'Thầy cô chép lại mã này và cất ở chỗ an toàn (sổ tay, ghi chú trên điện thoại). Khi quên mật khẩu, mã này giúp đặt mật khẩu mới. Mã chỉ hiện một lần trên màn hình.', rcMailed: 'Mã cũng đã được gửi vào email đăng kí của thầy cô (xem cả mục Thư rác nếu chưa thấy).',
     viaMail: 'Nhận mã qua email', viaRc: 'Dùng mã khôi phục', sendCode: 'Gửi mã vào email', code6: 'Mã 6 số trong email', sentCode: function (m) { return 'Nếu email này có tài khoản dùng mật khẩu, Lemonmath vừa gửi một mã 6 số (dùng được trong ' + m + ' phút). Xem cả mục Thư rác.'; }, setPw: 'Đặt mật khẩu mới',
     rcNew: 'Tạo mã khôi phục mới', rcNewLead: 'Làm mất mã khôi phục? Tạo mã mới: mã cũ sẽ không dùng được nữa.', sureRc: 'Tạo mã khôi phục mới? Mã cũ sẽ không dùng được nữa.', rcCopy: 'Sao chép mã', rcSave: 'Tải về máy', rcDone: 'Tôi đã lưu mã', copied: 'Đã sao chép',
+    ai: {
+      nav: '✨ Trợ lý Gemini', title: 'Trợ lý Gemini cho thầy cô',
+      lead: 'Nhờ Gemini (AI của Google) soạn câu hỏi, viết lời giải chi tiết, gợi ý cách dạy hoặc soát lỗi đề. Chỉ thầy cô đã đăng nhập mới dùng được.',
+      promo: 'Soạn câu hỏi, viết lời giải, gợi ý cách dạy, soát lỗi đề bằng Gemini.',
+      warn: 'Không nhập họ tên hay thông tin cá nhân của học sinh. Nội dung thầy cô gõ được gửi tới Google để tạo câu trả lời; Lemonmath không lưu lại. AI có thể sai: thầy cô đọc kĩ trước khi dùng cho học sinh.',
+      task: 'Việc cần làm', tasks: { question: 'Soạn câu hỏi, bài tập', solution: 'Viết lời giải chi tiết', lesson: 'Gợi ý cách dạy', check: 'Soát lỗi đề, lời giải', free: 'Hỏi tự do' },
+      ph: { question: 'Ví dụ: 5 câu trắc nghiệm về phương trình đường thẳng trong mặt phẳng Oxy, 2 câu Nhận biết, 2 câu Thông hiểu, 1 câu Vận dụng.', solution: 'Dán đề bài cần lời giải, ví dụ: Giải phương trình 2x² − 5x + 2 = 0.', lesson: 'Ví dụ: Dạy bài Xác suất của biến cố (lớp 10) trong 45 phút, lớp học lực trung bình.', check: 'Dán đề hoặc lời giải cần soát lỗi.', free: 'Thầy cô hỏi điều gì về dạy học môn Toán.' },
+      grade: 'Lớp', anyGrade: 'Không chọn', ask: 'Hỏi Gemini', asking: 'Gemini đang soạn… (có thể mất 10–40 giây)', copy: 'Chép câu trả lời', again: 'Hỏi tiếp',
+      left: function (n) { return 'Hôm nay thầy cô còn ' + n + ' lượt.'; }, cut: 'Câu trả lời dài quá nên bị cắt bớt. Thầy cô chia nhỏ yêu cầu rồi hỏi lại nhé.',
+      errs: { ai_off: 'Trợ lý Gemini chưa được bật.', ai_limit: 'Hôm nay thầy cô đã dùng hết lượt hỏi, mai thử lại nhé.', ai_busy: 'Hôm nay trợ lý đã nhận quá nhiều câu hỏi. Thầy cô thử lại vào ngày mai nhé.', ai_blocked: 'Gemini từ chối trả lời câu này. Thầy cô diễn đạt lại nhé.', ai_empty: 'Gemini chưa đưa ra câu trả lời. Thầy cô thử lại nhé.', ai_upstream: 'Chưa kết nối được Gemini. Thầy cô thử lại sau ít phút.', ai_busy_up: 'Gemini đang quá tải. Thầy cô thử lại sau ít phút.', bad_prompt: 'Thầy cô gõ yêu cầu (tối đa 4.000 kí tự) rồi bấm Hỏi Gemini.' }
+    },
     hello: 'Xin chào', classes: 'Lớp của tôi', noClass: 'Thầy cô chưa có lớp nào. Tạo lớp đầu tiên ở dưới.', newClass: 'Tạo lớp mới', className: 'Tên lớp (ví dụ: 10A1)', grade: 'Khối lớp', namesL: 'Danh sách học sinh, mỗi dòng một em, theo thứ tự trong sổ', namesPh: 'Nguyễn Văn An\nTrần Thị Bình\nLê Minh Châu', create: 'Tạo lớp',
     rosterH: 'Danh sách học sinh', ways2: { list: ['Nhập danh sách ngay', 'Dán tên từ sổ điểm hoặc Excel, mỗi dòng một em. Mỗi em có sẵn mã cá nhân để in phát trên lớp.'], self: ['Để học sinh tự nhập tên', 'Không cần nhập gì bây giờ. Lần đầu vào làm bài, mỗi em tự gõ họ tên và nhận mã cá nhân. Thầy cô xem lại và sửa tên sau.'] },
     selfJoinL: 'Cho em chưa có tên trong danh sách tự nhập tên khi vào làm bài', selfJoinHint: 'Tên em tự nhập có dấu “tự thêm” để thầy cô kiểm tra. Khi danh sách đã đủ, bỏ chọn ô này.',
@@ -138,6 +149,17 @@
     rcTitle: 'Your recovery code', rcLead: 'Write this code down and keep it somewhere safe (a notebook, a note on your phone). If you forget your password, it lets you set a new one. It is shown on screen only once.', rcMailed: 'It has also been sent to your sign-up email (check the spam folder if you cannot see it).',
     viaMail: 'Get a code by email', viaRc: 'Use my recovery code', sendCode: 'Email me a code', code6: '6-digit code from the email', sentCode: function (m) { return 'If this email has a password account, Lemonmath has just sent a 6-digit code (it works for ' + m + ' minutes). Check the spam folder too.'; }, setPw: 'Set the new password',
     rcNew: 'Make a new recovery code', rcNewLead: 'Lost your recovery code? Make a new one; the old one will stop working.', sureRc: 'Make a new recovery code? The old one will stop working.', rcCopy: 'Copy the code', rcSave: 'Save to this device', rcDone: 'I have saved the code', copied: 'Copied',
+    ai: {
+      nav: '✨ Gemini assistant', title: 'Gemini assistant for teachers',
+      lead: 'Ask Gemini (Google\'s AI) to write questions, detailed solutions or lesson ideas, or to check a problem for mistakes. Only signed-in teachers can use it.',
+      promo: 'Write questions and solutions, get lesson ideas, check a problem with Gemini.',
+      warn: 'Do not type students\' names or personal details. What you type is sent to Google to produce the answer; Lemonmath does not keep it. AI can be wrong: read the answer carefully before using it with students.',
+      task: 'Task', tasks: { question: 'Write questions', solution: 'Detailed solution', lesson: 'Lesson ideas', check: 'Check a problem or solution', free: 'Ask anything' },
+      ph: { question: 'For example: 5 multiple-choice questions on equations of lines in the plane, 2 recall, 2 understanding, 1 application.', solution: 'Paste the problem, for example: Solve 2x² − 5x + 2 = 0.', lesson: 'For example: Teach the probability of an event (grade 10) in 45 minutes to a mixed-ability class.', check: 'Paste the problem or solution to check.', free: 'Ask anything about teaching mathematics.' },
+      grade: 'Grade', anyGrade: 'Any', ask: 'Ask Gemini', asking: 'Gemini is writing… (this can take 10–40 seconds)', copy: 'Copy the answer', again: 'Ask again',
+      left: function (n) { return n + ' requests left today.'; }, cut: 'The answer was too long and got cut. Split the request into smaller parts and ask again.',
+      errs: { ai_off: 'The Gemini assistant is not switched on yet.', ai_limit: 'You have used all of today\'s requests. Please try again tomorrow.', ai_busy: 'The assistant has had too many requests today. Please try again tomorrow.', ai_blocked: 'Gemini declined to answer this. Please rephrase.', ai_empty: 'Gemini gave no answer. Please try again.', ai_upstream: 'Could not reach Gemini. Please try again in a few minutes.', ai_busy_up: 'Gemini is overloaded. Please try again in a few minutes.', bad_prompt: 'Type your request (up to 4,000 characters), then press Ask Gemini.' }
+    },
     hello: 'Hello', classes: 'My classes', noClass: 'You have no classes yet. Create the first one below.', newClass: 'Create a class', className: 'Class name (e.g. 10A1)', grade: 'Grade', namesL: 'Students, one per line, in register order', rosterH: 'Student list', ways2: { list: ['Enter the list now', 'Paste names from your register or a spreadsheet, one per line. Each student gets a personal code you can print and hand out.'], self: ['Let students type their names', 'Nothing to enter now. The first time they open an assignment, each student types their full name and gets a personal code. You can check and fix names later.'] },
     selfJoinL: 'Let students who are not on the list type their name when they open an assignment', selfJoinHint: 'Names typed by students are marked “added” so you can check them. Untick this once the list is complete.',
     selfBadge: 'added', okName: 'Name is right', stuSelf: 'students type their names',
@@ -272,11 +294,13 @@
     else if (h[0] === 'lop' && h[1]) classView(h[1], h[2] === 'bao-cao' ? 'report' : h[2] === 'hoc-sinh' ? 'stu' : 'hw', Number(h[3]));
     else if (h[0] === 'bai' && h[1]) hwView(h[1], h[2] === 'bao-cao' && /^\d{13}$/.test(h[3]) ? h[3] : '');
     else if (h[0] === 'tai-khoan') accountView();
+    else if (h[0] === 'tro-ly' || h[0] === 'assistant') aiView();
     else homeView();
     window.scrollTo(0, 0);
   }
+  function aiLink() { return '<a class="cr-ai-link" href="#/tro-ly">' + T.ai.nav + '</a> · '; }
   function top(extra) {
-    return '<div class="cr-top"><span class="cr-me">' + T.hello + ', <b>' + esc(me.teacher.name) + '</b></span><span class="cr-links">' + (extra || '') + '<a href="#/tai-khoan">' + T.account + '</a></span></div>';
+    return '<div class="cr-top"><span class="cr-me">' + T.hello + ', <b>' + esc(me.teacher.name) + '</b></span><span class="cr-links">' + (info && info.ai && location.hash.indexOf('#/tro-ly') !== 0 ? aiLink() : '') + (extra || '') + '<a href="#/tai-khoan">' + T.account + '</a></span></div>';
   }
 
   /* ------------------------------------------------------------ 1. log in, sign up, recover */
@@ -460,7 +484,7 @@
     return '<select id="' + id + '">' + o + '</select>';
   }
   function homeView() {
-    app.innerHTML = top() + '<h2>' + T.classes + '</h2><div id="cr-list" class="cr-cards"><p>' + T.loading + '</p></div>' +
+    app.innerHTML = top() + '<div id="cr-ai-promo"></div><h2>' + T.classes + '</h2><div id="cr-list" class="cr-cards"><p>' + T.loading + '</p></div>' +
       '<section class="tool"><h3>' + T.newClass + '</h3><div class="tool-row"><label class="grow">' + T.className + ' <input type="text" id="cr-cn" maxlength="60"></label><label>' + T.grade + ' ' + gradeSelect('cr-cg', 10) + '</label></div>' +
       '<p class="cr-sub">' + T.rosterH + '</p><div class="cr-kinds">' + ['list', 'self'].map(function (w, i) {
         return '<label class="cr-kind"><input type="radio" name="cr-way" value="' + w + '"' + (i === 0 ? ' checked' : '') + '><span><b>' + T.ways2[w][0] + '</b><small>' + T.ways2[w][1] + '</small></span></label>';
@@ -468,6 +492,12 @@
       '<div id="cr-namesbox"><label class="cr-lbl" for="cr-names">' + T.namesL + '</label><textarea id="cr-names" rows="8" placeholder="' + esc(T.namesPh) + '"></textarea></div>' +
       '<p class="tool-actions"><button type="button" class="btn" id="cr-mk">' + T.create + '</button></p>' + msgBox('cr-msg') + '</section>';
     $$('input[name="cr-way"]').forEach(function (r) { r.addEventListener('change', function () { $('#cr-namesbox').hidden = r.value === 'self' && r.checked; }); });
+    getInfo().then(function (i) {
+      var promo = $('#cr-ai-promo'), links = $('.cr-top .cr-links');
+      if (!i.ai || !promo) return;
+      promo.innerHTML = '<a class="cr-card cr-ai-card" href="#/tro-ly"><b>' + T.ai.nav + '</b><span>' + T.ai.promo + '</span></a>';
+      if (links && !$('.cr-ai-link', links)) links.insertAdjacentHTML('afterbegin', aiLink());
+    });
     api('GET', '/v1/classes').then(function (r) {
       var box = $('#cr-list'); if (!box) return;
       box.innerHTML = r.classes.length ? r.classes.map(function (c) {
@@ -482,6 +512,85 @@
       api('POST', '/v1/classes', { name: $('#cr-cn').value, grade: $('#cr-cg').value, students: names, self_join: self }).then(function (r) { go('#/lop/' + r.class.id + '/hoc-sinh'); })
         .catch(function (e) { busy(btn, false); msg.textContent = errText(e); });
     });
+  }
+
+  /* ------------------------------------------------------------ Trợ lý Gemini (teachers only; see api/src/gemini.js) */
+  /* A small Markdown reader for the answer: headings, lists, bold, simple tables, paragraphs; $...$ and $$...$$ go to KaTeX. */
+  function mdLite(text) {
+    var math = [], disp = {};
+    var keep = function (tex, d) {
+      tex = tex.replace(/(\d),(?=\d)/g, '$1{,}');   /* 2,5 is a decimal: no space after the comma */
+      math.push('<span class="tex"' + (d ? ' data-d' : '') + '>' + esc(tex) + '</span>'); if (d) disp[math.length - 1] = 1;
+      return '\u0000' + (math.length - 1) + '\u0000';
+    };
+    var t = String(text || '').replace(/\$\$([\s\S]+?)\$\$/g, function (_, x) { return keep(x.trim(), true); })
+      .replace(/\\\[([\s\S]+?)\\\]/g, function (_, x) { return keep(x.trim(), true); })
+      .replace(/\\\((.+?)\\\)/g, function (_, x) { return keep(x, false); })
+      .replace(/\$([^\s$](?:[^$\n]*[^\s$])?)\$/g, function (_, x) { return keep(x, false); });
+    var inline = function (x) { return esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*?)\*(?!\*)/g, '$1<i>$2</i>').replace(/`([^`]+)`/g, '<code>$1</code>'); };
+    var out = [], list = '', para = [], rows = [];
+    var flushPara = function () { if (para.length) out.push('<p>' + para.map(inline).join('<br>') + '</p>'); para = []; };
+    var flushList = function () { if (list) out.push('</' + list + '>'); list = ''; };
+    var flushRows = function () {
+      if (!rows.length) return;
+      var body = rows.filter(function (r) { return !/^\s*\|?\s*:?-{2,}/.test(r); }).map(function (r, i) {
+        var cells = r.replace(/^\s*\|/, '').replace(/\|\s*$/, '').split('|');
+        var tag = i === 0 ? 'th' : 'td';
+        return '<tr>' + cells.map(function (c) { return '<' + tag + '>' + inline(c.trim()) + '</' + tag + '>'; }).join('') + '</tr>';
+      }).join('');
+      out.push('<table class="cr-ai-table">' + body + '</table>'); rows = [];
+    };
+    t.split('\n').forEach(function (line) {
+      var m;
+      if (/^\s*\|.*\|\s*$/.test(line)) { flushPara(); flushList(); rows.push(line); return; }
+      flushRows();
+      if (!line.trim()) { flushPara(); flushList(); return; }
+      if ((m = /^\s*\u0000(\d+)\u0000\s*$/.exec(line)) && disp[m[1]]) { flushPara(); flushList(); out.push('<div class="cr-ai-dm">' + line.trim() + '</div>'); return; }
+      if ((m = /^\s*#{1,6}\s+(.*)$/.exec(line))) { flushPara(); flushList(); out.push('<h4>' + inline(m[1]) + '</h4>'); return; }
+      if (/^\s*(-{3,}|\*{3,})\s*$/.test(line)) { flushPara(); flushList(); out.push('<hr>'); return; }
+      if ((m = /^\s*[-*•]\s+(.*)$/.exec(line))) { flushPara(); if (list !== 'ul') { flushList(); out.push('<ul>'); list = 'ul'; } out.push('<li>' + inline(m[1]) + '</li>'); return; }
+      if ((m = /^\s*(\d+)[.)]\s+(.*)$/.exec(line))) { flushPara(); if (list !== 'ol') { flushList(); out.push('<ol start="' + m[1] + '">'); list = 'ol'; } out.push('<li>' + inline(m[2]) + '</li>'); return; }
+      flushList(); para.push(line);
+    });
+    flushPara(); flushList(); flushRows();
+    return out.join('').replace(/\u0000(\d+)\u0000/g, function (_, i) { return math[+i]; });
+  }
+  function aiView() {
+    var A = T.ai, grades = '';
+    for (var g = 1; g <= 12; g++) grades += '<option value="' + g + '">' + T.gName(g) + '</option>';
+    app.innerHTML = top('<a href="#/">' + T.back + '</a> · ') + '<section class="tool cr-ai"><h2>' + A.title + '</h2><p>' + A.lead + '</p>' +
+      '<p class="cr-ai-warn">' + A.warn + '</p>' +
+      '<div class="tool-row"><label>' + A.task + ' <select id="ai-task">' + Object.keys(A.tasks).map(function (k) { return '<option value="' + k + '">' + A.tasks[k] + '</option>'; }).join('') + '</select></label>' +
+      '<label>' + A.grade + ' <select id="ai-grade"><option value="">' + A.anyGrade + '</option>' + grades + '</select></label></div>' +
+      '<textarea id="ai-q" rows="6" maxlength="4000"></textarea>' +
+      '<p class="tool-actions"><button type="button" class="btn" id="ai-go">' + A.ask + '</button></p>' + msgBox('ai-msg') +
+      '<div id="ai-out" class="cr-ai-out" hidden></div><p class="tool-actions" id="ai-tools" hidden><button type="button" class="btn btn-outline" id="ai-copy">' + A.copy + '</button></p></section>';
+    var task = $('#ai-task'), q = $('#ai-q'), msg = $('#ai-msg'), out = $('#ai-out'), last = '';
+    var saved = {}; try { saved = JSON.parse(sessionStorage.getItem('lm-ai') || '{}'); } catch (e) {}
+    if (saved.task && A.tasks[saved.task]) task.value = saved.task;
+    if (saved.grade) $('#ai-grade').value = saved.grade;
+    var ph = function () { q.placeholder = A.ph[task.value] || ''; };
+    task.addEventListener('change', ph); ph();
+    getInfo().then(function (i) { if (!i.ai && $('#ai-msg')) msg.textContent = A.errs.ai_off; });
+    $('#ai-go').addEventListener('click', function () {
+      var btn = this, text = q.value.trim();
+      if (!text) { msg.textContent = A.errs.bad_prompt; q.focus(); return; }
+      try { sessionStorage.setItem('lm-ai', JSON.stringify({ task: task.value, grade: $('#ai-grade').value })); } catch (e) {}
+      busy(btn, true); msg.textContent = A.asking;
+      api('POST', '/v1/ai/ask', { task: task.value, grade: Number($('#ai-grade').value) || 0, lang: LANG, prompt: text }).then(function (r) {
+        if (!$('#ai-out')) return;
+        busy(btn, false); last = r.text;
+        out.innerHTML = mdLite(r.text); out.hidden = false; $('#ai-tools').hidden = false; drawMath(out);
+        msg.textContent = (r.cut ? A.cut + ' ' : '') + A.left(r.left);
+        out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }).catch(function (e) {
+        busy(btn, false);
+        if (!$('#ai-msg')) return;
+        var code = e && e.error === 'ai_busy' && e.status === 503 ? 'ai_busy_up' : e && e.error;
+        msg.textContent = A.errs[code] || errText(e);
+      });
+    });
+    $('#ai-copy').addEventListener('click', function () { copyText(last, this, A.copy); });
   }
 
   /* ------------------------------------------------------------ 3. one class: assignments, reports, students */

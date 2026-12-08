@@ -8,6 +8,8 @@ workers_dev = true
 ALLOWED_ORIGINS = "https://lemonmath.com,https://www.lemonmath.com"
 # sender for e-mails (needs the domain verified in Resend; the key is the secret RESEND_API_KEY)
 MAIL_FROM = "Lemonmath <khong-tra-loi@lemonmath.com>"
+# model for the teachers' Gemini assistant (the key is the secret GEMINI_API_KEY; see api/src/gemini.js)
+GEMINI_MODEL = "gemini-3.6-flash"
 
 [[d1_databases]]
 binding = "DB"

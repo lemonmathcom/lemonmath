@@ -109,6 +109,18 @@ jobs:
           if ! printf %s "$K" | grep -Eq '^re_[A-Za-z0-9_]{10,}$'; then echo "::error::RESEND_API_KEY phải bắt đầu bằng re_ (có thể đã dán thừa chữ)."; exit 1; fi
           printf %s "$K" | npx wrangler secret put RESEND_API_KEY
 
+      - name: Gemini key for the teachers' assistant (only when the GEMINI_API_KEY secret exists)
+        if: steps.ready.outputs.ok == 'true'
+        working-directory: api
+        env:
+          GEMINI_RAW: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          K=$(printf %s "$GEMINI_RAW" | tr -d "[:space:]\"'")
+          if [ -z "$K" ]; then echo "No GEMINI_API_KEY: the teachers' Gemini assistant stays off."; exit 0; fi
+          echo "::add-mask::$K"
+          if ! printf %s "$K" | grep -Eq '^[A-Za-z0-9._-]{30,}$'; then echo "::error::GEMINI_API_KEY không đúng dạng (có thể đã dán thừa chữ). Tạo lại secret, chỉ dán đúng chuỗi khoá."; exit 1; fi
+          printf %s "$K" | npx wrangler secret put GEMINI_API_KEY
+
       - name: Google sign-in credentials
         if: steps.ready.outputs.ok == 'true'
         working-directory: api

@@ -22,7 +22,8 @@
  *   POST /v1/hw/:code/join (a student types their own name, when the class allows it)
  *   POST /v1/journey/new | /sync | /view | /delete | /mocks (a student's learning code and saved mock exams)
  *   POST /v1/groups/new | /peek | /join | /sync | /cheer | /room | /admin | /leave | /delete (study groups, no accounts)
- *   GET  /v1/info (e-mail and Google availability)   POST /v1/auth/reset-request | /v1/auth/reset (6-digit code by e-mail)   POST /v1/me/recovery (new recovery code)
+ *   POST /v1/ai/ask ("Trợ lý Gemini": signed-in teachers only, needs the secret GEMINI_API_KEY; nothing stored but a daily count)
+ *   GET  /v1/info (e-mail, Google sign-in and Gemini availability)   POST /v1/auth/reset-request | /v1/auth/reset (6-digit code by e-mail)   POST /v1/me/recovery (new recovery code)
  * Two kinds of assignment: homework (mode "home", any window, time limit optional) and tests (mode "test": a start time,
  * a time limit, a few minutes to come in late, personal code and shuffling always on, answers shown after closing).
  * E-mail (welcome mail with the recovery code, password reset codes) goes through Resend when the secret RESEND_API_KEY
@@ -35,6 +36,7 @@
 import { compareFamilyAttempts, familyReport, familyWork } from './family-report.js';
 import { reportCalendar, reportCalendarPeriod, reportDateRange, reportMonthPeriod, reportSchoolYearPeriod, reportWeeks, summarizeClassReport } from './class-report.js';
 import { generateInsightHint, insightPrompt } from './insight.js';
+import { askGemini, teacherPrompt, DEFAULT_MODEL, FALLBACK_MODEL } from './gemini.js';
 
 const MIN = 60e3, DAY = 864e5;
 const GRACE = 15 * MIN;            // offline students: answers locked before the deadline may arrive this much later
@@ -93,6 +95,7 @@ async function route(req, env, ctx) {
   const [, a, b, c] = p;
   if (a === 'worksheet-image' && !b && m === 'GET') return worksheetImage(req, env, url);
   if (a === 'insight' && b === 'hint' && p.length === 3 && m === 'POST') return insightHint(req, env);
+  if (a === 'ai' && b === 'ask' && p.length === 3 && m === 'POST') return aiAsk(req, env);
   if (a === 'auth') {
     if (m === 'POST' && b === 'signup') return signup(req, env, ctx);
     if (m === 'POST' && b === 'reset-request') return resetRequest(req, env, ctx);
@@ -121,7 +124,7 @@ async function route(req, env, ctx) {
     if (b === 'leave') return groupLeave(req, env);
     if (b === 'delete') return groupDelete(req, env);
   }
-  if (a === 'info' && !b && m === 'GET') return json({ email: !!env.RESEND_API_KEY, google: googleClientId(env), now: Date.now() });
+  if (a === 'info' && !b && m === 'GET') return json({ email: !!env.RESEND_API_KEY, google: googleClientId(env), ai: !!env.GEMINI_API_KEY, now: Date.now() });
   if (a === 'student-report' && !b && m === 'POST') return studentReport(req, env);
   if (a === 'student-report' && b === 'lookup' && !c && m === 'POST') return studentReportLookup(req, env);
   if (a === 'student-report' && b === 'refresh' && !c && m === 'POST') return studentReportRefresh(req, env);
@@ -1838,6 +1841,30 @@ async function insightHint(req, env) {
   try { hint = await generateInsightHint(env.OPENAI_API_KEY, data); } catch { /* the client can still offer a hint */ }
   if (!hint) fail(503, 'insight_unavailable');
   return json({ hint });
+}
+
+/* "Trợ lý Gemini" for teachers. Google's Gemini API terms do not allow services used by people under 18, so this
+ * needs a teacher session and the page shows it only to signed-in teachers. The question and the answer are not stored;
+ * the rate table keeps a count per teacher per day (and one for everyone), removed after 2 days by the daily cleanup. */
+const AI_PER_TEACHER = 40, AI_ALL = 400;
+async function aiAsk(req, env) {
+  const t = await auth(req, env);
+  if (!env.GEMINI_API_KEY) fail(503, 'ai_off');
+  const data = teacherPrompt(await readBody(req, 24000));
+  if (!data) fail(400, 'bad_prompt');
+  const now = Date.now(), day = Math.floor(now / DAY);
+  const reserve = (key, limit) => env.DB.prepare('INSERT INTO rate (k, n, until) VALUES (?, 1, ?) ' +
+    'ON CONFLICT (k) DO UPDATE SET n = n + 1 WHERE n < ? RETURNING n').bind(key, now + 2 * DAY, limit).first();
+  const mine = await reserve('ai:' + t.id + ':' + day, AI_PER_TEACHER);
+  if (!mine) fail(429, 'ai_limit', { limit: AI_PER_TEACHER });
+  if (!await reserve('ai:all:' + day, AI_ALL)) fail(429, 'ai_busy');
+  let r;
+  const model = env.GEMINI_MODEL || DEFAULT_MODEL;
+  const ask = async (m) => { try { return await askGemini(env.GEMINI_API_KEY, m, data); } catch (e) { return { error: 'upstream' }; } };
+  r = await ask(model);
+  if ((r.error === 'busy' || r.error === 'upstream') && model !== FALLBACK_MODEL) r = await ask(FALLBACK_MODEL);
+  if (r.error) fail(r.error === 'blocked' ? 422 : 503, 'ai_' + r.error);
+  return json({ text: r.text, cut: !!r.cut, left: Math.max(0, AI_PER_TEACHER - mine.n), now });
 }
 
 function cleanStats(s) {

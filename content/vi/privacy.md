@@ -3,7 +3,7 @@ title: Chính sách bảo mật
 description: Lemonmath thu những dữ liệu nào, để làm gì, lưu bao lâu, ai được tiếp cận, và bạn xem, sửa, xoá dữ liệu của mình như thế nào. Viết rõ ràng cho học sinh, phụ huynh và thầy cô.
 ---
 
-*Bản cập nhật ngày 04/12/2026.* (Bản trước có hiệu lực từ 03/12/2026. Phần đăng nhập bằng Google áp dụng khi tùy chọn này được bật.)
+*Bản cập nhật ngày 08/12/2026.* (Bản trước có hiệu lực từ 04/12/2026. Phần đăng nhập bằng Google và Trợ lý Gemini áp dụng khi tùy chọn đó được bật.)
 
 Khi chỉ đọc bài, làm bài test và đánh dấu bài đã học, mọi thứ nằm trên chính máy của bạn, Lemonmath không nhận được. Chỉ khi bạn dùng mã học tập, nhóm học tập, phòng đấu, tài khoản giáo viên hay lớp học, Lemonmath mới lưu một ít dữ liệu, đúng phần cần cho việc đó, và tự xoá khi hết cần.
 
@@ -48,6 +48,7 @@ Lemonmath (lemonmath.com) do cá nhân **Nguyễn Văn Chanh** thiết lập và
 - **Truy cập bất kì trang nào:** chỉ số liệu tổng hợp (số lượt xem, trang được xem, quốc gia, loại thiết bị) qua Cloudflare Web Analytics, để biết bài nào được dùng nhiều mà viết tiếp cho tốt.
 - **Gửi email hay báo lỗi cho Lemonmath:** nội dung bạn gửi, để trả lời và sửa bài.
 - **Xin trợ giúp AI khi luyện toán:** Lemonmath gửi đề bài, lời giải mẫu, lớp, mục tiêu, câu trả lời, kết quả gần đây và gợi ý trước đó (nếu có) cho OpenAI để soạn một gợi ý hoặc nhận xét. Tiến độ luyện được lưu trên thiết bị. Bạn có thể luyện và xem lời giải mà không dùng trợ giúp AI.
+- **Trợ lý Gemini (chỉ dành cho giáo viên đã đăng nhập):** nội dung thầy cô gõ (yêu cầu, đề bài, lời giải cần soát), loại việc và lớp được gửi tới Google (Gemini API) để tạo câu trả lời. Lemonmath không lưu nội dung này, chỉ đếm số lượt hỏi mỗi ngày của từng tài khoản. Google xử lý nội dung theo điều khoản Gemini API của Google, có thể lưu và dùng nội dung để cải thiện dịch vụ, nên thầy cô không nhập họ tên hay thông tin cá nhân của học sinh. Học sinh không dùng tính năng này.
 
 Thống kê truy cập của Lemonmath **không dùng cookie** và không nhận diện từng người. Website cũng không dùng cookie quảng cáo hay theo dõi.
 
@@ -74,6 +75,7 @@ Bố mẹ muốn xem hay xoá dữ liệu của con thì làm theo mục "Xem, s
 | Tài khoản giáo viên, gồm mã định danh Google nếu có | Đến khi thầy cô xoá tài khoản (xoá luôn mọi lớp và bài giao) |
 | Phiên đăng nhập | Hết hạn sau 30 ngày rồi tự xoá |
 | Mã đặt lại mật khẩu gửi qua email | Hết hạn sau 15 phút, tự xoá sau 1 ngày |
+| Số lượt hỏi Trợ lý Gemini của giáo viên | Tự xoá sau 2 ngày; nội dung câu hỏi và câu trả lời không được Lemonmath lưu |
 | Hành trình và lịch sử thi thử lưu bằng mã học tập | Đến khi bạn xoá; tự xoá sau **12 tháng** không dùng |
 | Lớp làm bài trực tiếp | Xoá khi thầy cô bấm **Đóng lớp**; lớp quên đóng được Lemonmath dọn định kì |
 | Nhóm học tập | Số liệu của một thành viên xoá ngay khi rời nhóm hoặc bị mời ra; tự rời nhóm sau **60 ngày** không mở trang; nhóm tự xoá sau **90 ngày** không hoạt động hoặc khi trưởng nhóm xoá nhóm |
@@ -88,6 +90,7 @@ Lemonmath không chia sẻ dữ liệu của bạn với ai để họ dùng và
 - **Google Firebase**: lớp làm bài trực tiếp và phòng đấu (máy chủ tại Singapore).
 - **Đăng nhập bằng Google**: xác thực tài khoản giáo viên khi thầy cô chọn dùng Google.
 - **Resend**: gửi email mã khôi phục và mã đặt lại mật khẩu cho thầy cô.
+- **Google (Gemini API)**: tạo câu trả lời cho Trợ lý Gemini của giáo viên, từ nội dung thầy cô gõ.
 - **GitHub**: lưu trữ và phát các trang web; nhận báo lỗi nội dung nếu bạn gửi qua đó.
 
 Máy chủ của các nhà cung cấp này có thể đặt ở ngoài Việt Nam, nên dữ liệu có thể được lưu hoặc chuyển ra nước ngoài. Ngoài ra, Lemonmath chỉ cung cấp dữ liệu cho cơ quan nhà nước có thẩm quyền khi pháp luật yêu cầu.

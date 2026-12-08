@@ -3,7 +3,7 @@ title: Privacy policy
 description: What data Lemonmath keeps, why, for how long, who else can reach it, and how you can see, correct or delete your own. Written plainly for students, parents and teachers.
 ---
 
-*Updated on 4 December 2026.* (The previous version took effect on 3 December 2026. The Google sign-in provisions apply when this option is enabled.)
+*Updated on 8 December 2026.* (The previous version took effect on 4 December 2026. The Google sign-in and Gemini assistant provisions apply when those options are enabled.)
 
 When you only read lessons, take the tests and tick lessons as complete, everything stays on your own device and Lemonmath never receives it. Lemonmath keeps a little data only when you use a learning code, a study group, an arena room, a teacher account or a class, and only what that feature needs. It deletes it once it is no longer needed.
 
@@ -48,6 +48,7 @@ Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private i
 - **Visiting any page:** totals only (page views, which pages, country, type of device) through Cloudflare Web Analytics, so we know which lessons are used and can write the next ones well.
 - **Emailing us or reporting a mistake:** what you send, so we can reply and fix the lesson.
 - **Asking for AI help during practice:** Lemonmath sends the exercise, reference solution, grade, goal, your answer, recent results and any earlier hint to OpenAI to write a hint or feedback. Practice progress is saved on your device. You can practise and review solutions without using AI help.
+- **Gemini assistant (signed-in teachers only):** what the teacher types (the request, a problem or a solution to check), the task and the grade are sent to Google (Gemini API) to produce an answer. Lemonmath does not keep this content; it only counts each account's requests per day. Google handles the content under its Gemini API terms and may keep and use it to improve its services, so teachers should not type students' names or personal details. Students do not use this feature.
 
 Lemonmath's visitor statistics **use no cookies** and do not identify anyone. The site has no advertising or tracking cookies.
 
@@ -74,6 +75,7 @@ Parents who want to see or delete their child's data can follow "See, correct or
 | Teacher account, including the Google account identifier where applicable | Until the teacher deletes it (this deletes every class and assignment too) |
 | Login sessions | Expire after 30 days, then deleted |
 | Password reset codes sent by email | Expire after 15 minutes, deleted after 1 day |
+| A teacher's count of Gemini assistant requests | Deleted after 2 days; Lemonmath does not keep the questions or answers |
 | A journey and mock exam history saved with a learning code | Until you delete them; deleted automatically after **12 months** without use |
 | Live class tests | Deleted when the teacher presses **Close class**; classes left open are cleared out regularly |
 | Study groups | A member's numbers are deleted as soon as they leave or are removed; members leave automatically after **60 days** without opening the page; a group is deleted after **90 days** without activity or when its leader deletes it |
@@ -88,6 +90,7 @@ Lemonmath does not share your data with anyone for their own use. To run the sit
 - **Google Firebase**: live class tests and arena rooms (servers in Singapore).
 - **Sign in with Google**: authenticates teachers who choose to use Google.
 - **Resend**: sending teachers their recovery code and password reset codes.
+- **Google (Gemini API)**: producing answers for the teachers' Gemini assistant from what the teacher types.
 - **GitHub**: hosting the web pages; receiving mistake reports if you send them there.
 
 These providers' servers may be outside Vietnam, so data may be stored in or transferred to other countries. Apart from this, Lemonmath gives data to a competent state authority only when the law requires it.

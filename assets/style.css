@@ -987,9 +987,15 @@ a.off-miss { opacity: .45; }
 .cr-or-email::before, .cr-or-email::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
 .cr-agree { font-weight: 500; font-size: .92rem; line-height: 1.45; }
 .cr-code { margin: .3em 0; font: 800 clamp(1.45rem, 7.4vw, 2.1rem)/1.2 var(--head); letter-spacing: .08em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cr-ai-warn { padding: 8px 12px; border-radius: 10px; background: var(--surface); border: 1px dashed var(--line); font-size: .93rem; }
+.cr-ai textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
+.cr-ai-out { margin-top: 1em; padding: 12px 16px; border: 1px solid var(--line); border-left: 6px solid #7c6cf0; border-radius: 12px; background: var(--surface); overflow-x: auto; }
+.cr-ai-out h4 { margin: .8em 0 .3em; } .cr-ai-out p { margin: .5em 0; } .cr-ai-dm { margin: .2em 0; overflow-x: auto; } .cr-ai-dm .katex-display { margin: .25em 0; }
+.cr-ai-table { border-collapse: collapse; margin: .6em 0; } .cr-ai-table th, .cr-ai-table td { border: 1px solid var(--line); padding: 4px 8px; text-align: left; }
 .cr-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin: .6em 0 1.2em; }
 .cr-card { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border: 1px solid var(--line); border-left: 6px solid var(--lemon); border-radius: 14px; background: var(--surface); color: var(--ink); text-decoration: none; }
 .cr-card b { font-size: 1.12rem; } .cr-card > span { color: var(--muted); font-size: .9rem; font-weight: 600; } .cr-card > .cr-meta { margin: 0; }
+.cr-ai-card { margin: 0 0 1em; border-left-color: #7c6cf0; }
 .cr-stats { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); margin-bottom: .3em; }
 .cr-live { margin: .2em 0 1em; font-size: .9rem; font-weight: 600; color: var(--muted); }
 .cr-card.cr-open { border-left-color: #16A34A; } .cr-card.cr-soon { border-left-color: #2563EB; } .cr-card.cr-closed { border-left-color: var(--line); }
