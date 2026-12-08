@@ -89,6 +89,29 @@
   }
 
   /* docs -> pages, laid out off screen at full size */
+  // Four answer options on one line when they fit, else two per line, else one per line: measured on the
+  // page itself (fonts, formulas and pictures drawn), so the guess made at build time (c4/c2/c1) is corrected.
+  function fitOptions(root) {
+    var lists = Array.prototype.slice.call(root.querySelectorAll('.tq-opts')).filter(function (list) { return list.children.length === 4; });
+    var items = lists.map(function (list) {
+      var kids = Array.prototype.slice.call(list.children);
+      kids.forEach(function (k) { k.style.width = 'max-content'; k.style.maxWidth = 'none'; });
+      return kids;
+    });
+    var sizes = lists.map(function (list, i) {
+      return {
+        room: list.clientWidth, gap: parseFloat(getComputedStyle(list).columnGap) || 0,
+        widest: Math.max.apply(null, items[i].map(function (k) { return k.getBoundingClientRect().width; }))
+      };
+    });
+    lists.forEach(function (list, i) {
+      items[i].forEach(function (k) { k.style.width = ''; k.style.maxWidth = ''; });
+      var x = sizes[i], cols = x.widest <= (x.room - 3 * x.gap) / 4 ? 4 : x.widest <= (x.room - x.gap) / 2 ? 2 : 1;
+      list.classList.remove('c1', 'c2', 'c4');
+      list.classList.add('c' + cols);
+    });
+  }
+
   function layout(docs, settings, options) {
     var language = options.language || d.documentElement.lang;
     var kind = options.kind || 'test';
@@ -119,6 +142,7 @@
     images.forEach(function (image) { image.loading = 'eager'; });
     void stage.offsetHeight;
     return Promise.all([fontsReady(), Promise.allSettled(images.map(function (image) { return image.decode(); }))]).then(function () {
+      fitOptions(stage);
       col.remove();
       var all = [];
       docs.forEach(function (doc, di) {

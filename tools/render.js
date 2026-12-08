@@ -389,17 +389,33 @@ function render(md, opts) {
 
 /* A paragraph holding only pictures is a figure: it gets class "img-p" so print sheets and exam
  * pages can centre it, while a picture inside a sentence (a formula picture from Word) stays in
- * the line. A picture written as raw HTML on its own line is not wrapped in <p> by marked: wrap it. */
+ * the line. A picture written as raw HTML outside any paragraph (an HTML block, which marked does
+ * not wrap and may glue to the next tag) is wrapped the same way. */
+const PICTURE_HOLDERS = new Set(['p', 'pre', 'li', 'td', 'th', 'span', 'a', 'em', 'strong', 'b', 'i', 'u', 'label', 'button',
+  'figure', 'figcaption', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'dt', 'dd', 'summary', 'caption', 'sup', 'sub', 'svg', 'math',
+  'code', 'table', 'select', 'textarea']);
 function markPictureParagraphs(html) {
   const onlyPictures = (inner) => /<img\b/.test(inner) && /^(?:\s|<br\s*\/?>|<img\b[^>]*>)+$/.test(inner);
   html = html.replace(/<p>([\s\S]*?)<\/p>/g, (m, inner) => onlyPictures(inner) ? '<p class="img-p">' + inner.trim() + '</p>' : m);
-  let depth = 0;
-  return html.split('\n').map((line) => {
-    const bare = depth === 0 && /^[ \t]*(?:<img\b[^>]*>[ \t]*)+$/.test(line);
-    depth += (line.match(/<(?:p|pre)[\s>]/g) || []).length - (line.match(/<\/(?:p|pre)>/g) || []).length;
-    if (depth < 0) depth = 0;
-    return bare ? '<p class="img-p">' + line.trim() + '</p>' : line;
-  }).join('\n');
+  const runs = [];
+  const tagRe = /<(\/?)([a-zA-Z][a-zA-Z0-9-]*)\b[^>]*?(\/?)>/g;
+  let depth = 0, m;
+  while ((m = tagRe.exec(html))) {
+    const close = m[1], name = m[2].toLowerCase(), selfClosing = m[3];
+    if (name === 'img') {
+      if (depth) continue;
+      const last = runs[runs.length - 1];
+      if (last && /^\s*$/.test(html.slice(last[1], m.index))) last[1] = tagRe.lastIndex;
+      else runs.push([m.index, tagRe.lastIndex]);
+    } else if (PICTURE_HOLDERS.has(name) && !selfClosing) {
+      depth = Math.max(0, depth + (close ? -1 : 1));
+    }
+  }
+  for (let k = runs.length - 1; k >= 0; k--) {
+    const [a, b] = runs[k];
+    html = html.slice(0, a) + '<p class="img-p">' + html.slice(a, b).trim() + '</p>' + html.slice(b);
+  }
+  return html;
 }
 
 module.exports = { parseQuiz, render, esc, slugify, optCols, LEVELS };

@@ -1533,6 +1533,33 @@
     preferWrap.forEach((list) => { list.dataset.columns = 'wrap'; });
   }
 
+  // The on-screen preview uses the same option layout as the printed page: four options on one line
+  // when they fit, otherwise two per line. Done again when fonts, formulas or pictures change the widths
+  // and when the preview is resized (phone, rotated tablet, dialog).
+  let previewLayoutFrame = 0;
+  function layoutPreview() {
+    cancelAnimationFrame(previewLayoutFrame);
+    previewLayoutFrame = requestAnimationFrame(() => {
+      const sheet = previewContent?.firstElementChild;
+      if (!sheet || preview.hidden || document.body.classList.contains('qb-printing')) return;
+      layoutWorksheet(sheet, { resizeFigures: false });
+    });
+  }
+  function watchPreviewLayout(sheet) {
+    layoutPreview();
+    document.fonts?.ready.then(layoutPreview);
+    for (const image of sheet.querySelectorAll('img')) {
+      if (!image.complete) image.addEventListener('load', layoutPreview, { once: true });
+    }
+  }
+  if (previewContent && window.ResizeObserver) {
+    let lastWidth = 0;
+    new ResizeObserver(([entry]) => {
+      const width = Math.round(entry.contentRect.width);
+      if (width && width !== lastWidth) { lastWidth = width; layoutPreview(); }
+    }).observe(previewContent);
+  }
+
   function makeSheet(questions, draft) {
     const questionMarkup = (question, i) => `<article class="qb-sheet-question" data-question-type="${question.type}">
       <div class="qb-sheet-content" lang="vi"><b>${esc(T.print.question)} ${i + 1}.</b> ${question.prompt}${choices(question)}</div>
@@ -1737,6 +1764,7 @@
       solutions = sheet.querySelector(':scope > .qb-sheet-solutions');
       previewContent.replaceChildren(sheet);
       drawMath(sheet);
+      watchPreviewLayout(sheet);
     } else {
       const header = sheet.querySelector('.qb-sheet-head');
       header.querySelector('h1').textContent = draft.title;
@@ -1808,6 +1836,7 @@
     previewScroll.scrollTop = 0;
     preview.querySelector('h2').focus();
     drawMath(sheet);
+    watchPreviewLayout(sheet);
   }
 
   async function exportWorksheet(mode) {
