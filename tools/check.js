@@ -9,7 +9,7 @@
  */
 const fs = require('fs');
 const path = require('path');
-const katex = require('katex');
+const katex = require('../assets/tex-style.js').patch(require('katex')); // SGK style: a/b -> stacked fraction, range under max/min/lim
 const { marked } = require('marked');
 const { render } = require('./render.js');
 const ROOT = path.resolve(__dirname, '..');

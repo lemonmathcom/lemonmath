@@ -20,7 +20,7 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 const crypto = require('crypto');
 const zlib = require('zlib');
-const katex = require('katex');
+const katex = require('../assets/tex-style.js').patch(require('katex')); // SGK style: a/b -> stacked fraction, range under max/min/lim
 const { marked } = require('marked');
 const { render, esc, parseQuiz, optCols } = require('./render.js');
 const { renderMiniTests } = require('./lesson-mini-tests.js');
@@ -1397,7 +1397,8 @@ function copyAssets() {
   fs.mkdirSync(path.join(dest, 'fonts'), { recursive: true });
   const css = fs.readFileSync(cssFile, 'utf8').replace(/,url\(fonts\/[^)]*\.(?:woff|ttf)\) format\("[a-z]+"\)/g, '');
   fs.writeFileSync(path.join(dest, 'katex.min.css'), css);
-  fs.copyFileSync(path.join(dist, 'katex.min.js'), path.join(dest, 'katex.min.js')); // only the teachers' test builder loads it
+  // KaTeX + assets/tex-style.js in one file: every page that draws formulas in the browser writes them the way the build does
+  fs.writeFileSync(path.join(dest, 'katex.min.js'), fs.readFileSync(path.join(dist, 'katex.min.js'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'assets', 'tex-style.js'), 'utf8'));
   fs.readdirSync(fontsDir).filter((f) => f.endsWith('.woff2')).forEach((f) => fs.copyFileSync(path.join(fontsDir, f), path.join(dest, 'fonts', f)));
   const lic = path.join(dist, '..', 'LICENSE');
   if (fs.existsSync(lic)) fs.copyFileSync(lic, path.join(dest, 'LICENSE.txt'));

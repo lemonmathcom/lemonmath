@@ -1003,18 +1003,18 @@
   var d = document, n = navigator, vi = d.documentElement.lang === 'vi';
   var ok = 'caches' in window && 'serviceWorker' in n && window.fetch && /^https?:$/.test(location.protocol);
   var L = vi ? {
-    pitch: 'Học không cần mạng: tải bài về máy một lần, tắt Wi-Fi vẫn mở được.',
-    ch: 'Tải chương này', all: 'Tải cả ', how: 'Cách dùng', manage: 'Bài đã tải',
-    savedCh: 'Chương này đã nằm trên máy. Tắt mạng vẫn học được.', savedAll: ' đã nằm trên máy. Tắt mạng vẫn học được.',
+    pitch: 'Học không cần mạng', pitchTip: 'Tải bài về máy một lần, tắt Wi-Fi vẫn mở được.',
+    ch: 'Chương này', all: 'Cả ', how: 'Cách dùng', manage: 'Bài đã tải',
+    savedCh: 'Chương này đã lưu trên máy', savedAll: ' đã lưu trên máy', savedTip: 'Tắt mạng vẫn học được.',
     going: 'Đang tải', pages: 'trang', keep: 'Cứ để trang này mở cho đến khi tải xong.',
     fail: 'Mạng chập chờn nên chưa tải hết. Bấm lại để tải tiếp phần còn thiếu.', full: 'Máy không còn đủ chỗ trống để lưu.',
     get: 'Tải về', got: 'Đã lưu', part: 'Đã lưu một phần', rest: 'Tải nốt', upd: 'Cập nhật bản mới', del: 'Xoá', lessons: 'bài',
     used: 'Lemonmath đang dùng khoảng ', onDevice: ' trên máy này.', none: 'Trình duyệt này chưa lưu được bài để học offline. Bạn thử Chrome, Edge hoặc Safari bản mới nhé.',
     chip: 'Mất mạng · bài đã tải vẫn mở được', miss: 'Chưa tải về máy', delAsk: 'Xoá bài đã lưu của ', other: 'Bản tiếng Anh', mb: ' MB'
   } : {
-    pitch: 'Learn with the internet off: save the lessons once and they open with no connection.',
-    ch: 'Save this chapter', all: 'Save all of ', how: 'How it works', manage: 'Saved lessons',
-    savedCh: 'This chapter is saved on this device. It opens with no internet.', savedAll: ' is saved on this device. It opens with no internet.',
+    pitch: 'Learn offline', pitchTip: 'Save the lessons once and they open with no connection.',
+    ch: 'This chapter', all: 'All of ', how: 'How it works', manage: 'Saved lessons',
+    savedCh: 'This chapter is saved on this device', savedAll: ' is saved on this device', savedTip: 'It opens with no internet.',
     going: 'Saving', pages: 'pages', keep: 'Keep this page open until it finishes.',
     fail: 'The connection dropped before everything was saved. Tap again to fetch the rest.', full: 'There is not enough free space on this device.',
     get: 'Save', got: 'Saved', part: 'Partly saved', rest: 'Save the rest', upd: 'Update', del: 'Remove', lessons: 'lessons',
@@ -1087,12 +1087,16 @@
       var m = meta()[key] || {}, haveCh = !!(ch && m.c && m.c[ch]), haveAll = !!m.all, stale = m.v && m.v !== info.v;
       b.textContent = ''; b.hidden = false;
       b.classList.toggle('saved', haveAll || haveCh);
-      var p = el('p', 'off-msg', haveAll ? info.t + L.savedAll : haveCh ? L.savedCh : L.pitch);
+      /* one slim line (09/12/2026, chủ dự án: "nhỏ gọn, tối giản hơn"): ⬇ Học không cần mạng · [Chương này · 0,4 MB] [Cả Toán lớp 7 · 1,7 MB] · Cách dùng */
+      var p = el('span', 'off-msg', haveAll ? info.t + L.savedAll : haveCh ? L.savedCh : L.pitch);
+      p.title = haveAll || haveCh ? L.savedTip : L.pitchTip;
       p.insertBefore(el('span', 'off-ico', haveAll || haveCh ? '✓' : '⬇'), p.firstChild);
+      p.firstChild.setAttribute('aria-hidden', 'true');
       b.appendChild(p);
-      var row = el('p', 'off-row');
+      var row = el('span', 'off-row');
       function btn(label, chapters, force) {
-        var x = el('button', 'btn btn-outline', label); x.type = 'button';
+        var cut = label.lastIndexOf(' · '), x = el('button', 'off-btn', cut > 0 ? label.slice(0, cut) : label); x.type = 'button';
+        if (cut > 0) x.appendChild(el('small', null, label.slice(cut + 3)));
         x.addEventListener('click', function () {
           row.hidden = true;
           download(key, chapters, force, progress(b)).then(function () { draw(); }, function (e) { draw(errText(e)); });
@@ -1104,8 +1108,8 @@
         if (chInfo && !haveCh && !haveAll) btn(L.ch + ' · ' + mb(chInfo.w + info.a), [ch]);
         if (!haveAll) btn(L.all + info.t + ' · ' + mb(info.w), null);
       }
-      var a = el('a', 'off-how', haveAll || haveCh ? L.manage : L.how); a.href = hub; row.appendChild(a);
       b.appendChild(row);
+      var a = el('a', 'off-how', haveAll || haveCh ? L.manage : L.how); a.href = hub; b.appendChild(a);
       if (msg) b.appendChild(el('p', 'off-note off-err', msg));
     }
     draw();

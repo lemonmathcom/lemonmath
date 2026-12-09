@@ -29,6 +29,7 @@ function esc(s) {
 
 const figures = require('./figures.js');
 const documentParts = require('../assets/document-parts.js');
+const { lmTex } = require('../assets/tex-style.js');
 
 const KINDS = {
   en: { definition: 'Definition', theorem: 'Theorem', example: 'Example', note: 'Note', tip: 'Tip', warning: 'Watch out', practice: 'Practice', goals: 'Learning goals', terms: 'Key terms' },
@@ -98,7 +99,7 @@ function parseQuiz(body) {
 let MATH_STORE = [];
 let PAPER = false; // true while rendering a real exam paper (type: paper)
 function texWidth(tex) {
-  let t = String(tex);
+  let t = lmTex(String(tex)); // measured as printed: (2x-1)/(x-1) is a stacked fraction (assets/tex-style.js)
   for (let k = 0; k < 3; k++) t = t.replace(/\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, (m, a, b) => (a.length > b.length ? a : b));
   return t.replace(/\\(left|right|displaystyle|,|;|!|quad)/g, '')
     .replace(/\\(sin|cos|tan|cot|log|ln|lim|sqrt|max|min)\b/g, (m, w) => w)

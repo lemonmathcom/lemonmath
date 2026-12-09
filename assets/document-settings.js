@@ -439,6 +439,20 @@
     await Promise.all([stylesReady, ...loaded]);
   }
 
+  /* html2canvas cuts KaTeX's root sign (an SVG as wide as the radicand) exactly at the radicand's box, while the
+   * browser lets the bar run about 0.1em further. In a PDF the tip of an exponent at the end of the radicand,
+   * √(9 − x²), then stuck out past the bar (chủ dự án gửi ảnh 09/12/2026). The copy that is drawn gets the
+   * browser's longer bar. */
+  function canvasMath(doc) {
+    const view = doc.defaultView || window;
+    for (const svg of doc.querySelectorAll('.katex .hide-tail > svg')) {
+      const width = svg.getBoundingClientRect().width;
+      if (!width) continue;
+      svg.style.width = (width + 0.12 * parseFloat(view.getComputedStyle(svg).fontSize)) + 'px';
+      svg.parentElement.style.overflow = 'visible';
+    }
+  }
+
   let pdfRequest;
   function pdfLibraries() {
     if (!pdfRequest) {
@@ -456,7 +470,16 @@
         if (typeof window.html2canvas !== 'function' || typeof window.jspdf?.jsPDF !== 'function') {
           throw new Error('Could not initialise PDF libraries');
         }
-        return { shot: window.html2canvas, PDF: window.jspdf.jsPDF };
+        // Every page picture of a PDF (worksheets, test papers, Word formula pictures) goes through canvasMath first.
+        const shot = (element, options = {}) => window.html2canvas(element, {
+          ...options,
+          onclone(doc, clone) {
+            const result = options.onclone?.(doc, clone);
+            canvasMath(doc);
+            return result;
+          }
+        });
+        return { shot, PDF: window.jspdf.jsPDF };
       });
       pdfRequest.catch(() => { pdfRequest = undefined; });
     }
