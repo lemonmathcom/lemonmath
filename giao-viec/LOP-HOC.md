@@ -98,7 +98,7 @@ cd api && npm ci
 printf 'PEPPER="local-dev-pepper-0123456789abcdef"\nALLOW_LOCALHOST="1"\nRESEND_API_KEY="re_local_test_key"\nMAIL_DEBUG="1"\n' > .dev.vars   # MAIL_DEBUG chỉ dùng ở máy: trả mã 6 số trong phản hồi
 npx wrangler d1 migrations apply lemonmath --local
 npx wrangler dev --local --port 8787          # cửa sổ 1
-node test/api.test.mjs                         # cửa sổ 2: NN phép thử (gồm cả mã học tập của học sinh)
+node test/api.test.mjs                         # cửa sổ 2: 88 phép thử (gồm cả mã học tập của học sinh)
 node --test test/privacy.test.mjs              # không cần worker: đồng ý, tên viết tắt, tải dữ liệu, tài khoản bỏ không, phòng quên đóng
 cd .. && API_URL=http://127.0.0.1:8787 npm run build && node tools/serve.js   # rồi mở http://localhost:8000/vi/lop-hoc/
 ```
