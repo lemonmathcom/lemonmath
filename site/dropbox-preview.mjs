@@ -1,17 +1,24 @@
 import archive from '../data/library-dropbox.json' with { type: 'json' };
 import downloads from '../data/library-dropbox-downloads.json' with { type: 'json' };
+import clean from '../data/library-dropbox-clean.json' with { type: 'json' };
 import library from '../data/library.json' with { type: 'json' };
 import webPapers from '../data/library-web-papers.json' with { type: 'json' };
 
 const prefix = '/api/dropbox-preview/';
 const archiveRoot = 'tai-lieu/kho-dropbox/';
 const reviewedRoot = 'tai-lieu/kho-dropbox-da-ra-soat-20261204/';
+const cleanRoot = 'tai-lieu/kho-dropbox-sach/';
 const archiveOrigin = 'https://kho-goc.lemonmath.com/';
 const libraryOrigin = 'https://tai-lieu.lemonmath.com/';
 const files = new Map();
 for (const [key, size] of archive) {
-  if (size > 0 && /\.pdf$/i.test(key) && !Object.hasOwn(downloads, key)) {
+  if (size > 0 && /\.pdf$/i.test(key) && !Object.hasOwn(downloads, key) && !Object.hasOwn(clean, key)) {
     files.set('archive/' + key, { key: archiveRoot + key, size, origin: archiveOrigin });
+  }
+}
+for (const { path, bytes } of Object.values(clean)) {
+  if (/^kho-(?:de|phieu|tai-lieu)\/[a-z0-9][a-z0-9._/-]*\.pdf$/.test(path)) {
+    files.set('sach/' + path, { key: cleanRoot + path, size: bytes, origin: archiveOrigin });
   }
 }
 for (const { path, bytes } of Object.values(downloads)) {

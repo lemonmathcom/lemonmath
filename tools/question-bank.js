@@ -11,7 +11,7 @@ const { browserQrcode } = require('./browser-qrcode.js');
 const { figureProblem, imageSources, checkImages, uncheckedImages } = require('./figure-rules.js');
 const library = require('../data/library.json');
 const { onlineWorksheets, onlineWorksheetUrl, onlineWorksheetCredit } = require('./library.js');
-const { dropboxSourceUrl } = require('./library-dropbox.js');
+const { dropboxDownloadUrl } = require('./library-dropbox.js');
 const sources = require('./question-bank-sources.json');
 const review = require('./question-bank-review.json');
 const practicalWorksheets = require('./question-bank-practical-worksheets.json');
@@ -576,7 +576,7 @@ function renderOnlineWorksheet(sheet) {
   // a question whose figure is missing is left out of the page too (numbers close up: Câu 1, 2, … by position)
   const questions = sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex')).filter((q) => !figureProblem(q));
   const credit = onlineWorksheetCredit(sheet);
-  const sourceUrl = dropboxSourceUrl(sheet.sourcePath);
+  const sourceUrl = sheet.sourcePath ? dropboxDownloadUrl(sheet.sourcePath) : undefined;
   const groups = documentParts.group(questions);
   const solutions = `<h2 id="loi-giai">Đáp án và lời giải</h2>
     ${groups.map(({ type, items }) => `<div class="library-paper-part"><h3 class="lm-doc-part">${documentParts.part('vi', type, items.length).title}</h3>

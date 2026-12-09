@@ -6,6 +6,11 @@ const files = require('../data/library-dropbox.json');
 const extraPlacements = require('../data/library-dropbox-placements.json');
 const reviewedDownloads = require('../data/library-dropbox-downloads.json');
 const reviewedOrigin = 'https://kho-goc.lemonmath.com/tai-lieu/kho-dropbox-da-ra-soat-20261204/';
+// 10/12/2026: cleaned copies (source-site headers/footers removed, readable names) uploaded from
+// Dropbox\Lemonmath.com\nhap-kho-dropbox\phan-bo-tu-kho-web to R2 (lemonmath-tailieu, tai-lieu/kho-dropbox-sach/).
+// The download link and quick preview of each listed original use the cleaned copy instead.
+const cleanDownloads = require('../data/library-dropbox-clean.json');
+const cleanOrigin = 'https://kho-goc.lemonmath.com/tai-lieu/kho-dropbox-sach/';
 const editorialTitles = require('../data/library-dropbox-titles.json');
 const classifiedTitles = require('../data/library-dropbox-classified.json');
 const reviewedTitles = { ...classifiedTitles };
@@ -35,6 +40,14 @@ const archiveFiles = files.map(([path, bytes]) => {
   paths.add(path);
   return { path, name, bytes, reviewed: reviewedTitles[path] };
 });
+
+for (const [path, entry] of Object.entries(cleanDownloads)) {
+  if (!paths.has(path) || Object.hasOwn(reviewedDownloads, path) || !Number.isSafeInteger(entry.bytes) || entry.bytes <= 0 ||
+      !/^kho-(?:de|phieu|tai-lieu)\/[a-z0-9][a-z0-9._/-]*\.(?:docx?|pdf|pptx?)$/.test(entry.path) || entry.path.includes('..') ||
+      entry.path.split('.').pop() !== path.split('.').pop().toLowerCase()) {
+    throw new Error('Bản sạch không hợp lệ trong kho Dropbox: ' + path);
+  }
+}
 
 for (const [path, entry] of Object.entries(reviewedTitles)) {
   if (!paths.has(path) || !entry.title || !entry.description ||
@@ -124,12 +137,19 @@ function dropboxSourceUrl(path) {
 
 function dropboxDownloadUrl(path) {
   const reviewed = reviewedDownloads[path];
-  return reviewed ? reviewedOrigin + reviewed.path.split('/').map(encodeURIComponent).join('/') : dropboxSourceUrl(path);
+  if (reviewed) return reviewedOrigin + reviewed.path.split('/').map(encodeURIComponent).join('/');
+  const clean = cleanDownloads[path];
+  return clean ? cleanOrigin + clean.path : dropboxSourceUrl(path);
+}
+
+function downloadBytes(file) {
+  return reviewedDownloads[file.path]?.bytes ?? cleanDownloads[file.path]?.bytes ?? file.bytes;
 }
 
 function previewFor(file) {
   if (!/\.pdf$/i.test(file.path) || file.bytes <= 0) return undefined;
-  return reviewedDownloads[file.path]?.path ?? 'archive/' + file.path;
+  const clean = cleanDownloads[file.path];
+  return reviewedDownloads[file.path]?.path ?? (clean ? 'sach/' + clean.path : 'archive/' + file.path);
 }
 
 function hasDropboxPreviews(page) {
@@ -209,7 +229,7 @@ function renderDropboxPage(lang, page) {
           : sheet.tieu_de;
         return ' <a href="/' + (vi ? 'vi/tai-lieu/' : 'resources/') + sheet.slug + '/">' + esc(label) + '</a>';
       }).join('');
-      const size = new Intl.NumberFormat(vi ? 'vi-VN' : 'en-US', { maximumFractionDigits: 1 }).format((reviewedDownloads[file.path]?.bytes ?? file.bytes) / 1024);
+      const size = new Intl.NumberFormat(vi ? 'vi-VN' : 'en-US', { maximumFractionDigits: 1 }).format(downloadBytes(file) / 1024);
       const title = fileTitle(file);
       const description = file.reviewed ? ` <span lang="vi">${esc(file.reviewed.description)}</span>` : '';
       const companionPath = file.reviewed?.companion;
@@ -223,4 +243,4 @@ function renderDropboxPage(lang, page) {
     }).join('')}</ul>${navigation}</div>${hasDropboxPreviews(page) ? renderPreviewPanel(lang) : ''}`;
 }
 
-module.exports = { dropboxPages, dropboxPageDescription, dropboxSourceUrl, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage };
+module.exports = { dropboxPages, dropboxPageDescription, dropboxDownloadUrl, dropboxSourceUrl, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage };
