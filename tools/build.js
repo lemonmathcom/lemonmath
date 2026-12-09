@@ -765,8 +765,7 @@ function homePage(lang) {
   const body = '<section class="hero">\n<div class="hero-text">\n<h1>' + esc(T.h1) + '</h1>\n' +
     '<p class="hero-actions"><a class="btn" href="#grades">' + esc(T.pickGrade) + '</a> <a class="btn btn-ghost" href="' + relDir(d, insightDir(lang)) + '">' + esc(INSIGHT[lang].name) + '</a> <a class="btn btn-ghost" href="' + relDir(d, libraryDir(lang)) + '">' + esc(libraryText[lang].nav) + '</a></p>\n<nav class="level-jump" aria-label="' + esc(T.pickGrade) + '">' + ['primary', 'middle', 'high'].map((l) => '<a class="btn btn-ghost" href="' + relDir(d, levelDir(lang, l)) + '">' + esc(T.levels[l][0]) + '</a>').join('') + '</nav>\n</div>\n' +
     '<div class="hero-art" aria-hidden="true">' + mascot({ cls: 'hero-mascot', mood: 'wow' }) + '<span class="float f1">x²</span><span class="float f2">π</span><span class="float f3">∑</span><span class="float f4">√</span></div>\n</section>\n' +
-    '<section class="off-promo" aria-labelledby="off-h"><div><h2 id="off-h">' + esc(T.offH) + '</h2><p>' + esc(T.offLead) + '</p></div>' +
-    '<a href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offCta) + ' <span aria-hidden="true">→</span></a></section>\n' +
+    '<p class="off-promo"><a href="' + relDir(d, offlineDir(lang)) + '"><b>' + esc(T.offHome[0]) + '</b> <span>' + esc(T.offHome[1]) + '</span></a></p>\n' +
     '<section id="grades" class="grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.pickGrade) + '</h2>\n' + ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p></section>\n' +
     toolsHome(lang, d) +
     '<section class="features together" aria-labelledby="tg-h"><h2 id="tg-h">' + esc(T.togetherH) + '</h2><div class="cards tg-cards">' +
