@@ -41,10 +41,15 @@ const archiveFiles = files.map(([path, bytes]) => {
   return { path, name, bytes, reviewed: reviewedTitles[path] };
 });
 
+// a cleaned .doc is saved as .docx (LibreOffice), every other file keeps its format
+const sameFormat = (from, to) => {
+  const a = from.split('.').pop().toLowerCase(), b = to.split('.').pop();
+  return a === b || (a === 'doc' && b === 'docx');
+};
 for (const [path, entry] of Object.entries(cleanDownloads)) {
   if (!paths.has(path) || Object.hasOwn(reviewedDownloads, path) || !Number.isSafeInteger(entry.bytes) || entry.bytes <= 0 ||
       !/^kho-(?:de|phieu|tai-lieu)\/[a-z0-9][a-z0-9._/-]*\.(?:docx?|pdf|pptx?)$/.test(entry.path) || entry.path.includes('..') ||
-      entry.path.split('.').pop() !== path.split('.').pop().toLowerCase()) {
+      !sameFormat(path, entry.path)) {
     throw new Error('Bản sạch không hợp lệ trong kho Dropbox: ' + path);
   }
 }

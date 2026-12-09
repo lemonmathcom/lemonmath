@@ -1,0 +1,96 @@
+name: Làm sạch kho Dropbox (tự động)
+
+# 10/12/2026: cleans the Dropbox library files that the site still serves as originals (headers/footers, watermarks
+# and links of document-sharing sites removed; author and school names kept in a new footer), uploads the cleaned
+# copies to R2 (lemonmath-tailieu, tai-lieu/kho-dropbox-sach/), records them in data/library-dropbox-clean.json and
+# rebuilds the site so the download links switch. Runs every 2 hours until nothing is left (then it only checks and
+# stops), or by hand: Actions → "Làm sạch kho Dropbox (tự động)" → Run workflow. "thu" = trial run with before/after
+# pictures in the artifact, nothing uploaded. Also deletes from R2 the printed books removed from the site
+# (data/library-dropbox-go.json). Script and rules: tools/kho/lam_sach_kho.py. Needs CLOUDFLARE_API_TOKEN and
+# CLOUDFLARE_ACCOUNT_ID (same secrets as api.yml).
+
+on:
+  schedule:
+    - cron: '23 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      so_tep:
+        description: 'Số tệp làm sạch trong lượt này'
+        default: '250'
+      thu:
+        description: 'Chạy thử N tệp (không tải lên, chỉ xem ảnh trước/sau). 0 = chạy thật'
+        default: '0'
+
+permissions:
+  contents: write   # to record the cleaned files in data/
+  actions: write    # to start the website build afterwards
+
+concurrency:
+  group: lam-sach-kho
+  cancel-in-progress: false
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v6
+      - name: Anything left to do?
+        id: left
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          d = 'data/'
+          files = [p for p, _ in json.load(open(d + 'library-dropbox.json'))]
+          done = {**json.load(open(d + 'library-dropbox-clean.json')), **json.load(open(d + 'library-dropbox-downloads.json'))}
+          try: hold = json.load(open(d + 'library-dropbox-hold.json'))
+          except FileNotFoundError: hold = {}
+          go = json.load(open(d + 'library-dropbox-go.json'))['go']
+          left = sum(p not in done and p not in hold for p in files)
+          gone = sum(not r.get('da_xoa') for r in go)
+          print(f'left={left}'); print(f'gone={gone}')
+          PY
+          cat "$GITHUB_OUTPUT"
+      - if: steps.left.outputs.left != '0' || steps.left.outputs.gone != '0'
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - if: steps.left.outputs.left != '0' || steps.left.outputs.gone != '0'
+        name: Install tools
+        run: |
+          npm ci --prefix api --no-audit --no-fund
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends libreoffice-writer fonts-dejavu-core >/dev/null
+          pip install -q pymupdf pikepdf fonttools python-docx
+      - if: steps.left.outputs.left != '0' || steps.left.outputs.gone != '0'
+        name: Clean, upload, delete removed books
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          THU: ${{ github.event.inputs.thu || '0' }}
+          SO: ${{ github.event.inputs.so_tep || '250' }}
+        run: |
+          if [ "$THU" != "0" ]; then
+            python3 -u tools/kho/lam_sach_kho.py --thu "$THU"
+          else
+            python3 -u tools/kho/lam_sach_kho.py --xoa --so "$SO"
+          fi
+      - if: always() && (steps.left.outputs.left != '0' || steps.left.outputs.gone != '0')
+        uses: actions/upload-artifact@v4
+        with:
+          name: bao-cao-lam-sach
+          path: bao-cao/
+          retention-days: 14
+      - name: Record and rebuild the site
+        if: always() && (github.event.inputs.thu || '0') == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/; then echo "Không có gì mới."; exit 0; fi
+          n=$(python3 -c "import json;print(len(json.load(open('data/library-dropbox-clean.json'))))")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add data/library-dropbox-clean.json data/library-dropbox-hold.json data/library-dropbox-go.json
+          git commit -m "Thư viện: làm sạch tự động kho Dropbox ($n tệp đã có bản sạch)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 10; done
+          gh workflow run deploy.yml --ref main
