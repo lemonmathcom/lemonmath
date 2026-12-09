@@ -564,6 +564,11 @@
         return fetch(DB + '/live/' + path + '.json', { method: method, body: body === undefined ? undefined : JSON.stringify(body) }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
       }
       function fail() { msg.textContent = L.err; }
+      /* Tell the classroom API about a new room, so a room nobody closes is deleted from Firebase after about a day
+         (Firebase cannot list rooms; see tidyPrivacy in api/src/index.js). text/plain keeps it a simple request. */
+      function registerRoom(api, pin) {
+        if (api) fetch(api + '/v1/live/room', { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ code: pin }), keepalive: true }).catch(function () {});
+      }
       function newPin(k) { var pin = String(Math.floor(100000 + Math.random() * 900000)); return fb('GET', pin + '/meta').then(function (m) { return m && k < 5 ? newPin(k + 1) : pin; }); }
       function create() {
         var ids = chosen();
@@ -581,7 +586,7 @@
         newPin(0).then(function (pin) {
           var layouts = versions.map(function (v) { return { ord: v.ord, perm: v.perm }; });
           return fb('PUT', pin + '/meta', { state: 'lobby', bank: bankId, lang: vi ? 'vi' : 'en', ids: list.map(function (it) { return it.ref; }), versions: layouts, assigned: true, min: 15, left: 0, title: title, t: { '.sv': 'timestamp' } })
-            .then(function () { open({ pin: pin, bankId: bankId, items: list, codes: versions.map(function (v) { return v.code; }), assignments: {}, assigned: true, min: 15, state: 'lobby', left: 0 }); if (skip) msg.textContent = T.liveSkip(skip); });
+            .then(function () { registerRoom((app.getAttribute('data-api') || '').replace(/\/+$/, ''), pin); open({ pin: pin, bankId: bankId, items: list, codes: versions.map(function (v) { return v.code; }), assignments: {}, assigned: true, min: 15, state: 'lobby', left: 0 }); if (skip) msg.textContent = T.liveSkip(skip); });
         }).catch(fail).then(function () { btn.disabled = false; });
       }
       btn.addEventListener('click', function () { if (room) { ov.hidden = false; d.documentElement.classList.add('lv-open'); } else create(); });

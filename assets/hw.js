@@ -47,7 +47,7 @@
     err: 'Chưa kết nối được. Bạn kiểm tra mạng rồi thử lại nhé.', retry: 'Thử lại',
     journeyPin: 'Bạn chọn tên và nhập mã cá nhân để làm bài này.',
     by: function (t, c) { return 'Lớp ' + c + ' · ' + t; },
-    typeName: 'Nhập họ tên của bạn', notListed: 'Chưa có tên trong danh sách?', fullName: 'Họ và tên đầy đủ', fullHint: 'Viết có dấu, đúng như trong sổ điểm. Ví dụ: Nguyễn Văn An', joinGo: 'Tiếp tục', backList: '← Chọn tên trong danh sách',
+    typeName: 'Nhập họ tên của bạn', notListed: 'Chưa có tên trong danh sách?', fullName: 'Họ và tên đầy đủ', fullHint: 'Viết có dấu, đúng như trong sổ điểm. Ví dụ: Nguyễn Văn An. Họ tên đầy đủ chỉ thầy cô của lớp thấy; các bạn khác chỉ thấy tên viết tắt (N. V. An). Đừng ghi ngày sinh hay số điện thoại.', privName: 'Bạn chỉ gõ họ tên thôi, không ghi số điện thoại, ngày sinh hay email nhé.', joinGo: 'Tiếp tục', backList: '← Chọn tên trong danh sách',
     yourPin: 'Mã cá nhân của bạn', pinKeep: 'Ghi mã này vào vở. Lần sau, bạn chọn tên mình trong danh sách và nhập mã này. Quên mã thì hỏi thầy cô.', hiName: function (n) { return 'Chào ' + n + '!'; },
     nameTaken: 'Tên này đã có trong danh sách lớp. Bạn chọn tên mình trong danh sách và nhập mã cá nhân; nếu chưa có mã, hãy hỏi thầy cô.', badName: 'Bạn gõ họ tên đầy đủ, ví dụ: Nguyễn Văn An.', classFull: 'Lớp đã đủ số học sinh. Bạn báo thầy cô nhé.',
     noSelf: 'Lớp này không cho tự nhập tên. Bạn báo thầy cô để được thêm vào danh sách.', emptyNoSelf: 'Lớp chưa có danh sách học sinh. Bạn báo thầy cô nhé.',
@@ -89,7 +89,7 @@
     err: 'Could not connect. Check your connection and try again.', retry: 'Try again',
     journeyPin: 'Choose your name and enter your personal code for this assignment.',
     by: function (t, c) { return 'Class ' + c + ' · ' + t; },
-    typeName: 'Type your name', notListed: 'Not on the list?', fullName: 'Your full name', fullHint: 'Spelled as in the class register. For example: Nguyen Van An', joinGo: 'Continue', backList: '← Choose from the list',
+    typeName: 'Type your name', notListed: 'Not on the list?', fullName: 'Your full name', fullHint: 'Spelled as in the class register. For example: Nguyen Van An. Only your teacher sees your full name; classmates see a short form (N. V. An). Do not add a date of birth or phone number.', privName: 'Type just your name, without a phone number, date of birth or email.', joinGo: 'Continue', backList: '← Choose from the list',
     yourPin: 'Your personal code', pinKeep: 'Write this code in your book. Next time, choose your name from the list and type this code. If you forget it, ask your teacher.', hiName: function (n) { return 'Hello, ' + n + '!'; },
     nameTaken: 'This name is already on the class list. Choose your name from the list and type your personal code; if you have no code, ask your teacher.', badName: 'Type your full name, for example: Nguyen Van An.', classFull: 'The class is full. Please tell your teacher.',
     noSelf: 'This class does not let you type a name. Please ask your teacher to add you to the list.', emptyNoSelf: 'The class has no student list yet. Please tell your teacher.',
@@ -300,7 +300,7 @@
       go.disabled = true; $('#hw-msg').textContent = '…';
       api('POST', '/v1/hw/' + code + '/join', { name: name }).then(function (r) {
         if (r.status === 200) { st.sid = r.sid; keep(); pinCard(r); return; }
-        var m = { name_taken: T.nameTaken, bad_name: T.badName, class_full: T.classFull, no_self_join: T.noSelf, closed: T.closedNo, not_open: T.notOpen }[r.error];
+        var m = { name_taken: T.nameTaken, bad_name: T.badName, private_in_name: T.privName, class_full: T.classFull, no_self_join: T.noSelf, closed: T.closedNo, not_open: T.notOpen }[r.error];
         if (r.error === 'late_start') m = T.lateStart(fmtDT(r.last_start || lastStart()));
         if (r.error === 'name_taken') {     // someone with this name is on the list now: show the fresh list
           api('GET', '/v1/hw/' + code).then(function (x) { if (x.status === 200) { x.roster = x.roster || []; info.roster = x.roster; } who(m, info.roster.length ? 'list' : 'name'); });

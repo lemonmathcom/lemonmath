@@ -3,7 +3,7 @@ import { createHash, createHmac } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import test from 'node:test';
-import worker from '../src/index.js';
+import worker, { _test } from '../src/index.js';
 
 const NOW = Date.parse('2026-12-04T12:00:00+07:00');
 const MINUTE = 60_000;
@@ -44,7 +44,7 @@ function fixture({ beforeUniqueCodes = false } = {}) {
     }
   };
   for (const [id, token] of [['owner', owner], ['other', other]]) {
-    sql.prepare("INSERT INTO teachers (id, email, name, pw, rc, created_at) VALUES (?, ?, ?, '', '', ?)").run(id, id + '@example.com', id, NOW);
+    sql.prepare("INSERT INTO teachers (id, email, name, pw, rc, created_at, consent_ver, consent_at) VALUES (?, ?, ?, '', '', ?, ?, ?)").run(id, id + '@example.com', id, NOW, _test.CONSENT_VER, NOW);
     sql.prepare('INSERT INTO sessions VALUES (?, ?, ?)').run(createHash('sha256').update(token).digest('hex'), id, NOW + DAY);
   }
   sql.prepare("INSERT INTO classes (id, teacher_id, name, created_at) VALUES ('room', 'owner', '8A1', ?)").run(monday - 20 * DAY);
@@ -655,8 +655,8 @@ test('family class reports require student approval and lose access on unlink, P
   }
 
   const proof = await call('classes/room/student-report-link', { sid }, 200, owner);
-  const { code: journeyCode } = await call('journey/new', { data: { nick: 'Con' } });
-  const { code: secondJourney } = await call('journey/new', { data: { nick: 'Em' } });
+  const { code: journeyCode } = await call('journey/new', { consent: true, data: { nick: 'Con' } });
+  const { code: secondJourney } = await call('journey/new', { consent: true, data: { nick: 'Em' } });
   const { code: secondParent } = await call('family/connect', { code: secondJourney });
   const body = { ...proof, pin: '0425', code: journeyCode, consent: true };
   assert.equal((await call('family/class-link', body, 403)).error, 'parent_disabled');

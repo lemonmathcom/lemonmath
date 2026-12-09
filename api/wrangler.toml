@@ -8,6 +8,9 @@ workers_dev = true
 ALLOWED_ORIGINS = "https://lemonmath.com,https://www.lemonmath.com"
 # sender for e-mails (needs the domain verified in Resend; the key is the secret RESEND_API_KEY)
 MAIL_FROM = "Lemonmath <khong-tra-loi@lemonmath.com>"
+# live class tests and arena rooms (same address as "site" -> "live" -> "firebase" in data/curriculum.json);
+# the second cron deletes rooms nobody closed
+LIVE_DB = "https://lemonmathlive-default-rtdb.asia-southeast1.firebasedatabase.app"
 
 [[d1_databases]]
 binding = "DB"
@@ -19,9 +22,10 @@ migrations_dir = "migrations"
 binding = "WORKSHEET_ASSETS"
 bucket_name = "lemonmath-assets"
 
-# 19:17 UTC = 02:17 in Vietnam: archive report data and remove expired work, reports and sessions
+# 19:17 UTC = 02:17 in Vietnam: archive report data and remove expired work, reports and sessions.
+# 19:47 UTC = 02:47 in Vietnam: accounts unused for two years (e-mail, then removal) and live rooms nobody closed.
 [triggers]
-crons = ["17 19 * * *"]
+crons = ["17 19 * * *", "47 19 * * *"]
 
 [observability]
 enabled = true

@@ -3,7 +3,7 @@ title: Privacy policy
 description: What data Lemonmath keeps, why, for how long, who else can reach it, and how you can see, correct or delete your own. Written plainly for students, parents and teachers.
 ---
 
-*Updated on 4 December 2026.* (The previous version took effect on 3 December 2026. The Google sign-in provisions apply when this option is enabled.)
+*Updated on 9 December 2026.* (The previous version took effect on 4 December 2026.) Teachers using My classes should also read the [Terms for teachers](../teacher-terms/).
 
 When you only read lessons, take the tests and tick lessons as complete, everything stays on your own device and Lemonmath never receives it. Lemonmath keeps a little data only when you use a learning code, a study group, an arena room, a teacher account or a class, and only what that feature needs. It deletes it once it is no longer needed.
 
@@ -30,20 +30,20 @@ Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private i
 
 ### On Lemonmath's server
 
-- **Saving your journey with a learning code:** your nickname, lessons done, scores, dates. **No** full name, email or phone number. Used to carry on from another device and let parents follow along.
+- **Saving your journey with a learning code:** your nickname, lessons done, scores, dates, and when you ticked the box saying your parent agrees. **No** full name, email or phone number. Used to carry on from another device and let parents follow along.
 - **Work assigned by parents:** Lemonmath stores the lesson ID or assigned worksheet or test, any note, the due date, the submission time and the score. For online worksheets and tests, answers are stored to resume and mark the assignment. Parents with a child's parent code can assign work and view scores and submitted answers for worksheets and tests. The server stores only a keyed hash of the code. If a parent chooses to remember the connection, the browser stores the code and nickname. The child can revoke sharing from My learning journey. Assigned work is deleted 180 days after the latest of the due date, completion or cancellation, or when the journey is deleted.
 - **Sharing class results with parents:** when a student confirms their student code or personal results link with their 4-digit PIN, Lemonmath records a link between their journey and their class record. The parent dashboard uses that link to read results and show submitted answers after the teacher releases the answer key, while the class retains the submission. The student can unlink from My learning journey. The link is also deleted if the teacher changes the PIN, removes the student, deletes the class, or if the journey is deleted.
 - **Weekly study plan:** Lemonmath stores the week, the goal entered by the parent and which assignments belong to the plan. The goal is visible to the child and anyone with the child's parent code. The plan is deleted when its assignments expire or when the journey is deleted.
 - **Comparing review worksheets:** Lemonmath stores the connection to the previous submission and the selected question numbers. For parent assignments, the earlier answers and points for those questions are kept with the review worksheet. For class assignments, the dashboard reads the earlier results while the class retains the submission and the sharing link is active.
 - **Topic progress:** Lemonmath uses submitted parent worksheets and tests to calculate topic scores and identify repeated mistakes. The summary is kept and deleted with the submission.
 - **Syncing mock exams and practice with a learning code:** the exam, the exam date and target score you enter, the paper version and solutions, the topic and questions practised, the submission date and time taken, scores, and submitted answers, including any written response you enter. Targets and submitted work are stored on the device when you do not use a code. Using a code merges browser data with the data saved under the code so you can review it on another device. Keep personal details out of your answers.
-- **Study groups:** the group name, and for each member a nickname and a picture (one of 16 ready-made ones), practice sessions this week and last week, days practised this week, streak, today's challenge score, and the cheers and nudges members send each other. **No** full names, emails, phone numbers or messages (groups have no chat). Used so the group can follow its shared goal and cheer each other on; only members of the same group see it.
-- **Teacher accounts:** email, display name, school (if given). For password accounts, the password and recovery code are kept only in one-way encrypted form. If you sign up with Google, Lemonmath receives your verified email address, name and account identifier from Google. Lemonmath uses that identifier to recognise your account the next time you sign in.
-- **Work a teacher sets for a class:** Lemonmath keeps students' full names (typed by the teacher or by the student), 4-digit personal codes, answers, scores and hand-in times to mark the work and report to the teacher. It also records how many times the student leaves the page during a test or when the teacher enables this option for homework. Anyone with the assignment code or link can see students' full names in the name picker.
+- **Study groups:** the group name, and for each member a nickname and a picture (one of 16 ready-made ones), practice sessions this week and last week, days practised this week, streak, today's challenge score, the cheers and nudges members send each other, and when the consent box was ticked. **No** full names, emails, phone numbers or messages (groups have no chat). Used so the group can follow its shared goal and cheer each other on; only members of the same group see it.
+- **Teacher accounts:** email, display name, school (if given), when you agreed and to which version of the terms, and when you last used the account (so that abandoned accounts can be deleted). For password accounts, the password and recovery code are kept only in one-way encrypted form. If you sign up with Google, Lemonmath asks Google only for your verified email address and account identifier (the openid and email scopes); it does not take your photo, contacts or any other Google data, and you type your display name yourself. Lemonmath uses that identifier to recognise your account the next time you sign in.
+- **Work a teacher sets for a class:** Lemonmath keeps students' full names (typed by the teacher or by the student), 4-digit personal codes, answers, scores and hand-in times to mark the work and report to the teacher. It also records how many times the student leaves the page during a test or when the teacher enables this option for homework. Anyone with the assignment code or link sees only numbers and short names in the name picker, such as “12. N. V. An”; full names are seen only by the class teacher. Names may not include phone numbers, dates of birth or email addresses: the server refuses them.
 
 ### With our service providers
 
-- **Joining a live class test on the projector:** the name you type and your answers, kept on Firebase (servers in Singapore), to show the class's results on the screen.
+- **Joining a live class test on the projector:** the name you type and your answers, kept on Firebase (servers in Singapore), to show the class's results on the screen. Lemonmath's own server records only the 6-digit room code and when the room opened, so that rooms left open can be deleted.
 - **Arena rooms:** each player's nickname, picture, score and number of questions answered, kept on Firebase (servers in Singapore), to show the room's scoreboard.
 - **Visiting any page:** totals only (page views, which pages, country, type of device) through Cloudflare Web Analytics, so we know which lessons are used and can write the next ones well.
 - **Emailing us or reporting a mistake:** what you send, so we can reply and fix the lesson.
@@ -60,7 +60,7 @@ Most people learning on Lemonmath are under 18, so we keep to three rules:
 - **Learning data on your device.** When you only read lessons, take tests and mark lessons as complete, that data stays on your device.
 - **Learning codes and study groups need a parent's agreement.** Before creating a learning code, or starting or joining a group, the student has to tick a box confirming that both they and their parent or guardian agree. Codes and groups are not linked to a name, email or phone number.
 - **No room for strangers.** Study groups and arena rooms have no chat, no public leaderboard and no matching with strangers; only people with the code can join. Cheers are a few ready-made emojis. A group leader can remove anyone they do not know.
-- **Class data is the teacher's decision.** When setting work, the teacher decides what to enter and what it is for; Lemonmath stores and marks it as the teacher asks. Teachers agree to this when they create an account. Teachers should let students and parents know, and enter only names: no dates of birth, phone numbers or addresses.
+- **Class data is the teacher's decision.** When setting work, the teacher decides what to enter and what it is for; Lemonmath stores and marks it as the teacher asks. When creating an account, teachers agree to the [Terms for teachers](../teacher-terms/): set up classes only for students they teach, have a lawful basis (their school's rules, or the agreement of students and parents), let students and parents know, and enter only names: no dates of birth, phone numbers or addresses.
 
 Parents who want to see or delete their child's data can follow "See, correct or delete your data" below, or ask the child's teacher to delete it from the class.
 
@@ -71,13 +71,14 @@ Parents who want to see or delete their child's data can follow "See, correct or
 | Assignment questions, student work and detailed answers | Deleted automatically **30 days** after the assignment closes |
 | Class report data, including assignment titles, deadlines, scores and submission status | Available to the class teacher through the end of the **next calendar year** after the due date, or until the class or teacher's account is deleted |
 | Classes and class lists | Until the teacher deletes the class or the account |
-| Teacher account, including the Google account identifier where applicable | Until the teacher deletes it (this deletes every class and assignment too) |
+| Teacher account, including the Google account identifier where applicable | Until the teacher deletes it (this deletes every class and assignment too). An account **not used for 2 years** is deleted with all its classes and work; Lemonmath emails the teacher 30 days before, and signing in once keeps it |
+| Record of consent (when, and which version of the terms) | Kept with the teacher account, learning code or group membership, and deleted with it |
 | Login sessions | Expire after 30 days, then deleted |
 | Password reset codes sent by email | Expire after 15 minutes, deleted after 1 day |
 | A journey and mock exam history saved with a learning code | Until you delete them; deleted automatically after **12 months** without use |
-| Live class tests | Deleted when the teacher presses **Close class**; classes left open are cleared out regularly |
+| Live class tests | Deleted when the teacher presses **Close class**; classes left open are deleted automatically after about **12 to 36 hours** |
 | Study groups | A member's numbers are deleted as soon as they leave or are removed; members leave automatically after **60 days** without opening the page; a group is deleted after **90 days** without activity or when its leader deletes it |
-| Arena rooms | Deleted when the host presses **Close the room**; rooms left open are cleared out regularly |
+| Arena rooms | Deleted when the host presses **Close the room**; rooms left open are deleted automatically after about **12 to 36 hours** |
 | Data on your own device | Yours to keep; clear it by deleting this site's data in your browser |
 
 ## Who else can reach the data?
@@ -112,11 +113,11 @@ You can do most of this yourself, straight away:
 - **Data on your device:** open your browser settings and delete the data for lemonmath.com.
 - **Learning code:** [My learning journey](../my-progress/) lets you delete the journey and mock exams linked to the code from the server. Work submitted directly in a browser stays on that device. Anyone with your code can link a device and see the synced work, so share it only with people you trust.
 - **Study groups:** on the [Study groups](../study-groups/) page, press **Leave the group** to delete your numbers in it; the leader has a **Delete the group** button. An arena room is deleted when its host presses **Close the room**.
-- **Teacher account:** delete single assignments, whole classes or the entire account on the [My classes](../classroom/) page. To change your email or display name, email Lemonmath.
+- **Teacher account:** delete single assignments, whole classes or the entire account on the [My classes](../classroom/) page. Under Account, **Download my data** gives a JSON file with your account, classes, class lists, assignments, students' work and the scores still kept. To change your email or display name, email Lemonmath.
 - **Students and parents:** ask the teacher to remove the child's name or work from the class, or contact Lemonmath.
 
 For anything you cannot do yourself, email **[support@lemonmath.com](mailto:support@lemonmath.com)** with your request and a way to find your data (learning code, group code, account email, class name and assignment code). Lemonmath replies within **7 working days**. To protect you, we may ask a few questions to make sure the request comes from the person the data belongs to.
 
 ## When this policy changes
 
-Before Lemonmath adds a feature that collects new data, this page is updated first, with the new date at the top. If a change affects data already stored, we will say so on the site.
+Before Lemonmath adds a feature that collects new data, this page is updated first, with the new date at the top. If a change affects data already stored, we will say so on the site. When the Terms for teachers or this policy change what teachers agreed to, My classes asks for their agreement again before they carry on.

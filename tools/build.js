@@ -116,8 +116,8 @@ if (!/^https:\/\/[^\s/]+$/.test(site.url)) fail('data/curriculum.json: "url" ph�
 
 const LANGS = ['en', 'vi'];
 const LANG = {
-  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', contact: 'contact', paper: 'learn-on-paper', parents: 'parents', week: 'this-week', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
-  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', contact: 'lien-he', paper: 'hoc-tren-giay', parents: 'phu-huynh', week: 'bai-cua-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
+  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', terms: 'teacher-terms', contact: 'contact', paper: 'learn-on-paper', parents: 'parents', week: 'this-week', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
+  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', terms: 'dieu-khoan-giao-vien', contact: 'lien-he', paper: 'hoc-tren-giay', parents: 'phu-huynh', week: 'bai-cua-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
 };
 const LEVEL = (n) => (n <= 5 ? 'primary' : n <= 9 ? 'middle' : 'high');
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -163,6 +163,7 @@ const chapterDir = (lang, ch) => px.join(gradeDir(lang, ch.grade), ch.id);
 const lessonDir = (lang, ls) => px.join(chapterDir(lang, ls.chapter), ls.id);
 const aboutDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].about);
 const privacyDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].privacy);
+const termsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].terms);   // terms for teachers (My classes)
 const contactDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].contact);
 const paperDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].paper);
 const parentsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].parents);
@@ -1117,7 +1118,7 @@ function teachersPage(lang, page, questionBank) {
       teachParts(lang).filter((x) => x.k !== 'home').map((x) => '<a class="tp-card' + (x.k === 'test' ? ' tp-main' : '') + '" href="' + (x.dir === d ? '' : relDir(d, x.dir)) + (x.hash || (x.dir === d ? '#' : '')) + '"><span class="tp-ic" aria-hidden="true">' + x.icon + '</span><span class="tp-t"><b>' + esc(x.name) + '</b><small>' + esc(x.desc) + '</small>' + (x.badge ? '<em>' + esc(x.badge) + '</em>' : '') + '</span></a>').join('') +
     '</div></section>\n' +
     toolsChips(lang, d, TEACH_TOOLS, T.tlTeach, 'teach-tools') +
-    '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '"' +
+    '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang))) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
     '<section id="sc-app" class="tool" hidden></section>\n' +
@@ -1709,9 +1710,9 @@ function report() {
 
 async function main() {
   loadLessons();
-  const about = {}, privacy = {}, contact = {};
+  const about = {}, privacy = {}, terms = {}, contact = {};
   const paper = {}, parents = {}, week = {}, teach = {}, offline = {};
-  LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); contact[l] = loadPage(l, 'contact'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
+  LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
   const examsIntro = {};
   LANGS.forEach((l) => { examsIntro[l] = loadPage(l, 'exams'); });
   LANGS.forEach((l) => { const m = teach[l] && /<h2 id="([^"]+)"[^>]*>[^<]*(trực tiếp|live)/i.exec(teach[l].rendered.html); TEACH_LIVE[l] = m ? m[1] : 'tq-app'; });
@@ -1747,6 +1748,7 @@ async function main() {
     lessons.forEach((ls) => { ls.ws = ls.ws || {}; ls.ws[lang] = worksheetPage(lang, ls); lessonPage(lang, ls); });
     if (about[lang]) aboutPage(lang, about[lang]);
     if (privacy[lang]) aboutPage(lang, privacy[lang], privacyDir);
+    if (terms[lang]) aboutPage(lang, terms[lang], termsDir);
     if (contact[lang]) aboutPage(lang, contact[lang], contactDir);
     if (paper[lang]) aboutPage(lang, paper[lang], paperDir);
     if (parents[lang]) aboutPage(lang, parents[lang], parentsDir);

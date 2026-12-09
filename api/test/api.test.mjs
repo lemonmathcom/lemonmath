@@ -23,12 +23,13 @@ const items = [
 ];
 
 console.log('Accounts');
-let r = await call('POST', '/v1/auth/signup', { email, name: 'Cô Lan', pw: pw('matkhau1') });
+let r = await call('POST', '/v1/auth/signup', { email, name: 'Cô Lan', pw: pw('matkhau1') }); assert.equal(r.error, 'need_agree'); ok('sign up needs the agreement tick');
+r = await call('POST', '/v1/auth/signup', { email, name: 'Cô Lan', pw: pw('matkhau1'), agree: true });
 assert.equal(r.status, 200); assert.match(r.recovery, /^[0-9A-Z]{4}-[0-9A-Z]{4}-[0-9A-Z]{4}$/); token = r.token; const recovery = r.recovery; ok('sign up gives a token and a recovery code');
-r = await call('POST', '/v1/auth/signup', { email, name: 'X', pw: pw('a') }); assert.equal(r.error, 'email_taken'); ok('same email refused');
+r = await call('POST', '/v1/auth/signup', { email, name: 'X', pw: pw('a'), agree: true }); assert.equal(r.error, 'email_taken'); ok('same email refused');
 r = await call('POST', '/v1/auth/login', { email, pw: pw('sai') }, 'none'); assert.equal(r.error, 'bad_login'); ok('wrong password refused');
 r = await call('POST', '/v1/auth/login', { email: email.toUpperCase(), pw: pw('matkhau1') }, 'none'); assert.equal(r.status, 200); token = r.token; ok('log in (email in capitals)');
-r = await call('GET', '/v1/me'); assert.equal(r.teacher.name, 'Cô Lan'); ok('who am I');
+r = await call('GET', '/v1/me'); assert.equal(r.teacher.name, 'Cô Lan'); assert.equal(r.teacher.consent_ok, true); ok('who am I (consent on record)');
 r = await call('POST', '/v1/auth/recover', { email, recovery: recovery.toLowerCase(), pw: pw('matkhau2') }, 'none'); assert.equal(r.status, 200); assert.notEqual(r.recovery, recovery); const oldTok = token; token = r.token; ok('recover with the code, new code issued');
 r = await call('GET', '/v1/me', null, oldTok); assert.equal(r.error, 'login'); ok('old sessions are signed out after recovery');
 r = await call('POST', '/v1/auth/login', { email, pw: pw('matkhau2') }, 'none'); assert.equal(r.status, 200); ok('new password works');
@@ -40,7 +41,7 @@ const cls = r.class.id, st = r.students; ok('class with 3 students, numbered, wi
 r = await call('PATCH', '/v1/classes/' + cls, { add: ['Phạm Thu Dung'], rename: [{ id: st[1].id, name: 'Trần Thị Bình An' }], remove: [st[2].id] });
 assert.equal(r.students.length, 3); assert.equal(r.students[2].no, 4); assert.equal(r.students[1].name, 'Trần Thị Bình An'); ok('add, rename, remove a student');
 r = await call('GET', '/v1/classes'); assert.equal(r.classes[0].n, 3); ok('class list counts students');
-const other = await call('POST', '/v1/auth/signup', { email: 'x' + email, name: 'Thầy Hùng', pw: pw('abc') }, 'none');
+const other = await call('POST', '/v1/auth/signup', { email: 'x' + email, name: 'Thầy Hùng', pw: pw('abc'), agree: true }, 'none');
 r = await call('GET', '/v1/classes/' + cls, null, other.token); assert.equal(r.error, 'no_class'); ok("another teacher cannot see this class");
 
 console.log('Assignment, open now');
@@ -49,12 +50,12 @@ r = await call('POST', '/v1/assignments', { class_id: cls, title: 'Bài về nh�
 assert.equal(r.status, 200); const code = r.assignment.code; assert.match(code, /^[0-9A-Z]{6}$/); ok('assignment created, code ' + code);
 r = await call('GET', '/v1/hw/' + code.toLowerCase(), null, 'none');
 assert.equal(r.title, 'Bài về nhà 1');
-assert.deepEqual(r.roster.map((s) => s.name), ['Nguyễn Văn An', 'Trần Thị Bình An', 'Phạm Thu Dung']);
-assert.equal(r.roster[0].nick, 'An'); assert.equal(r.roster[1].nick, 'An');
+assert.ok(r.roster.every((s) => s.name === undefined));
+assert.deepEqual(r.roster.map((s) => s.nick), ['N. V. An', 'T. T. B. An', 'P. T. Dung']);
 assert.deepEqual(r.roster.map((s) => s.no), [1, 2, 4]);
 assert.ok(r.roster.every((s) => s.pin === undefined));
 assert.equal(r.track_away, false);
-assert.deepEqual(r.parts, { mc: 2, tf: 1, sa: 1 }); ok('students with the assignment code see full roster names and no personal codes');
+assert.deepEqual(r.parts, { mc: 2, tf: 1, sa: 1 }); ok('people with the assignment code see only short names, no personal codes');
 const an = st[0];
 r = await call('POST', '/v1/hw/' + code + '/start', { sid: an.id, pin: '0000' === an.pin ? '1111' : '0000' }, 'none'); assert.equal(r.error, 'bad_pin'); assert.equal(r.left, 7); ok('wrong personal code refused, 7 tries left');
 r = await call('POST', '/v1/hw/' + code + '/start', { sid: an.id, pin: an.pin }, 'none');
@@ -132,7 +133,7 @@ assert.equal(r.assignment.mode, 'test'); assert.equal(r.assignment.require_pin, 
 ok('a test always asks for the personal code, shuffles, and shows answers after closing');
 r = await call('GET', '/v1/hw/' + tcode, null, 'none');
 assert.equal(r.track_away, true);
-assert.equal(r.roster.find((s) => s.id === an.id).name, 'Nguyễn Văn An');
+assert.equal(r.roster.find((s) => s.id === an.id).nick, 'N. V. An');
 r = await call('POST', '/v1/hw/' + tcode + '/start', { sid: an.id, pin: an.pin }, 'none'); assert.ok(r.deadline - Date.now() <= 15 * 60e3 + 2000 && r.deadline - Date.now() > 14 * 60e3); ok('the clock gives 15 minutes from the start');
 const ttok = r.token;
 r = await call('PUT', '/v1/hw/' + tcode + '/save', { token: ttok, answers: {}, away: 2 }, 'none'); assert.equal(r.ok, true);
@@ -206,7 +207,7 @@ const me9 = r; ok('a student types her name and gets a personal code');
 r = await call('POST', '/v1/hw/' + c9 + '/join', { name: 'đỗ hải yến' }, 'none'); assert.equal(r.error, 'name_taken'); ok('the same name again is refused (choose it from the list instead)');
 r = await call('POST', '/v1/hw/' + c9 + '/join', { name: '12' }, 'none'); assert.equal(r.error, 'bad_name'); ok('a name needs letters');
 r = await call('POST', '/v1/hw/' + c9 + '/start', { sid: me9.sid, pin: me9.pin }, 'none'); assert.equal(r.status, 200); assert.equal(r.name, 'Đỗ Hải Yến'); ok('she starts with the code she was given');
-r = await call('GET', '/v1/hw/' + c9, null, 'none'); assert.equal(r.roster.length, 1); assert.equal(r.roster[0].name, 'Đỗ Hải Yến'); ok('next time her full name is on the list');
+r = await call('GET', '/v1/hw/' + c9, null, 'none'); assert.equal(r.roster.length, 1); assert.equal(r.roster[0].nick, 'Đ. H. Yến'); ok('next time her short name is on the list');
 r = await call('GET', '/v1/classes/' + open9); assert.equal(r.students[0].self, 1); ok('the teacher sees she added herself');
 r = await call('PATCH', '/v1/classes/' + open9, { confirm: [me9.sid], self_join: false }); assert.equal(r.students[0].self, 0); assert.equal(r.class.self_join, false); ok('the teacher confirms the name and closes self-joining');
 r = await call('POST', '/v1/hw/' + c9 + '/join', { name: 'Người Lạ' }, 'none'); assert.equal(r.error, 'no_self_join'); ok('then typing a new name is refused');
@@ -214,7 +215,8 @@ r = await call('POST', '/v1/hw/' + c9 + '/join', { name: 'Người Lạ' }, 'non
 console.log('Learning code (no account)');
 const T0 = Date.now(), entry = (t, l, g, m, extra) => Object.assign({ t, l, q: 0, k: 'quiz', g, m }, extra || {});
 const local1 = { nick: 'An lớp 6', nt: T0, goal: 4, gt: T0, done: { 'phan-so': T0 }, log: [entry(T0 - 5e3, 'phan-so', 1, 2.5, { id: 'aaaa1111', v: { NB: [2, 3], VD: [0, 2] } })] };
-r = await call('POST', '/v1/journey/new', { data: local1 }, 'none'); assert.equal(r.status, 200); assert.match(r.code, /^[0-9A-Z]{4}-[0-9A-Z]{4}-[0-9A-Z]{4}$/);
+r = await call('POST', '/v1/journey/new', { data: local1 }, 'none'); assert.equal(r.error, 'consent'); ok('a learning code needs the parent-agrees tick');
+r = await call('POST', '/v1/journey/new', { data: local1, consent: true }, 'none'); assert.equal(r.status, 200); assert.match(r.code, /^[0-9A-Z]{4}-[0-9A-Z]{4}-[0-9A-Z]{4}$/);
 assert.equal(r.data.nick, 'An lớp 6'); assert.equal(r.data.log.length, 1); const jcode = r.code; ok('a journey is saved and gets a 12-character code');
 const local2 = { done: { 'so-nguyen': T0 + 10, 'phan-so': -(T0 + 20) }, log: [entry(T0 + 30, 'so-nguyen', 2, 2.5)] };
 r = await call('POST', '/v1/journey/sync', { code: jcode.toLowerCase().replace(/-/g, ' '), data: local2 }, 'none'); assert.equal(r.status, 200);
@@ -223,7 +225,7 @@ ok('a second device merges: both results kept, the later untick wins, code typed
 r = await call('POST', '/v1/journey/sync', { code: jcode, data: { log: [entry(T0 - 5e3, 'phan-so', 2, 2.5, { id: 'aaaa1111' })] } }, 'none'); assert.equal(r.data.log.length, 2); ok('the same attempt is not counted twice');
 r = await call('POST', '/v1/journey/view', { code: jcode }, 'none'); assert.equal(r.status, 200); assert.equal(r.data.nick, 'An lớp 6'); ok('a parent can view it');
 r = await call('POST', '/v1/journey/view', { code: 'ABCD-EFGH-JKMN' }, 'none'); assert.equal(r.error, 'no_journey'); r = await call('POST', '/v1/journey/view', { code: '123' }, 'none'); assert.equal(r.error, 'bad_code'); ok('a wrong code finds nothing');
-r = await call('POST', '/v1/journey/new', { data: { nick: '<b>x</b>'.repeat(20), goal: 99, done: { 'BAD ID': T0, ok: 'x' }, log: [{ t: 5, g: 1, m: 1 }, entry(T0, 'x', 9, 2), { t: T0, g: 1, m: 0 }] } }, 'none');
+r = await call('POST', '/v1/journey/new', { consent: true, data: { nick: '<b>x</b>'.repeat(20), goal: 99, done: { 'BAD ID': T0, ok: 'x' }, log: [{ t: 5, g: 1, m: 1 }, entry(T0, 'x', 9, 2), { t: T0, g: 1, m: 0 }] } }, 'none');
 assert.equal(r.data.nick.length <= 30, true); assert.equal(r.data.goal, 14); assert.deepEqual(r.data.done, {}); assert.equal(r.data.log.length, 1); assert.equal(r.data.log[0].g, 2);
 ok('rubbish is cleaned away (sizes, ids, impossible scores)');
 r = await call('POST', '/v1/journey/delete', { code: jcode }, 'none'); assert.equal(r.ok, true);

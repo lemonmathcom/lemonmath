@@ -31,6 +31,12 @@
  * A daily cron removes detailed assignments and answers after 30 days, keeping teacher report records through the following calendar year.
  * It also removes expired sessions
  * and tidies study groups (members away 60 days, groups quiet for 90 days).
+ *
+ * Privacy (Luật Bảo vệ dữ liệu cá nhân 2025, Nghị định 356/2025): every consent tick is stored with its time and the
+ * version of the policy (CONSENT_VER); a teacher who agreed to an older version is asked again before using classes
+ * (428 need_consent, POST /v1/me/consent). GET /v1/me/export gives a teacher a copy of everything in the account.
+ * People with an assignment code see only short names ("N. V. An"). A second daily cron removes accounts unused for
+ * two years (warned by e-mail 30 days before) and live rooms on Firebase that nobody closed (POST /v1/live/room).
  */
 
 import { compareFamilyAttempts, familyReport, familyWork } from './family-report.js';
@@ -45,6 +51,11 @@ const MAXP = { mc: 0.25, tf: 1, sa: 0.5 }, TFP = [0, 0.1, 0.25, 0.5, 1];
 const CODE_ABC = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';
 const MAIL_PER_DAY = 90;           // Resend's free plan allows 100 e-mails a day
 const RESET_MIN = 15, RESET_TRIES = 5, RESET_PER_HOUR = 3;
+// Date of the privacy policy and teacher terms in force. Change it (and the "updated" line of both pages) when a change
+// needs fresh consent: teachers then confirm again before they can use their classes.
+const CONSENT_VER = '2026-12-09';
+const IDLE_TEACHER = 730 * DAY, IDLE_WARN = 30 * DAY;   // unused for 2 years: e-mail, then removal 30 days later
+const LIVE_KEEP = 12 * 60 * MIN;   // live rooms registered more than 12 hours ago are deleted from Firebase
 
 class HttpError extends Error {
   constructor(status, code, extra) { super(code); this.status = status; this.code = code; this.extra = extra || {}; }
@@ -65,7 +76,8 @@ export default {
     Object.keys(cors).forEach((k) => res.headers.set(k, cors[k]));
     return res;
   },
-  async scheduled(event, env, ctx) { ctx.waitUntil(cleanup(env)); }
+  // Two crons, so each run stays within the free plan's per-run limits: the classroom tidy-up, then accounts and rooms.
+  async scheduled(event, env, ctx) { ctx.waitUntil(event.cron === '47 19 * * *' ? tidyPrivacy(env, ctx) : cleanup(env)); }
 };
 
 function corsHeaders(env, origin) {
@@ -127,10 +139,13 @@ async function route(req, env, ctx) {
   if (a === 'student-report' && b === 'lookup' && !c && m === 'POST') return studentReportLookup(req, env);
   if (a === 'student-report' && b === 'refresh' && !c && m === 'POST') return studentReportRefresh(req, env);
   if (a === 'me' && b === 'recovery' && m === 'POST') return newRecovery(req, env, ctx);
+  if (a === 'me' && b === 'consent' && !c && m === 'POST') return consentMe(req, env);
+  if (a === 'me' && b === 'export' && !c && m === 'GET') return exportMe(req, env);
   if (a === 'me' && !b) {
-    if (m === 'GET') { const t = await auth(req, env); return json({ teacher: pubTeacher(t), now: Date.now() }); }
+    if (m === 'GET') { const t = await auth(req, env, true); return json({ teacher: pubTeacher(t), now: Date.now() }); }
     if (m === 'DELETE') return deleteMe(req, env);
   }
+  if (a === 'live' && b === 'room' && !c && m === 'POST') return liveRoom(req, env);
   if (a === 'classes') {
     if (!b && m === 'GET') return listClasses(req, env);
     if (!b && m === 'POST') return createClass(req, env);
@@ -202,40 +217,116 @@ const isPwHash = (s) => typeof s === 'string' && /^[0-9a-f]{64}$/.test(s);
 const normRc = (s) => String(s || '').toUpperCase().replace(/[^0-9A-Z]/g, '');
 function num(v, lo, hi, dflt) { const n = Number(v); if (!Number.isFinite(n)) return dflt; return Math.min(hi, Math.max(lo, Math.round(n))); }
 function nickOf(name) { const w = String(name).trim().split(/\s+/); return w[w.length - 1] || name; }
+/* What anyone holding an assignment code sees of a name: initials, then the last word ("Nguyễn Văn An" -> "N. V. An"). */
+function shortName(name) {
+  const w = String(name).trim().split(/\s+/).filter(Boolean);
+  if (w.length < 2) return w[0] || '';
+  return w.slice(0, -1).map((x) => Array.from(x.normalize('NFC'))[0].toUpperCase() + '.').join(' ') + ' ' + w[w.length - 1];
+}
+/* A student's name must not carry other personal data: phone numbers, dates of birth, e-mail or web addresses. */
+function privateBits(name) {
+  const s = String(name);
+  return s.replace(/\D/g, '').length >= 5 || /@|https?:|www\./i.test(s) || /\d{1,2}\s*[\/.\-]\s*\d{1,2}\s*[\/.\-]\s*\d{2,4}/.test(s);
+}
 
 /* ------------------------------------------------------------------ teacher accounts */
 function pubTeacher(t) {
-  const teacher = { id: t.id, email: t.email, name: t.name, school: t.school };
+  const teacher = { id: t.id, email: t.email, name: t.name, school: t.school, consent_ok: t.consent_ver === CONSENT_VER };
   if (t.google_sub) teacher.google = true;
   return teacher;
 }
 
 async function newSession(env, teacherId) {
   const token = hex(randBytes(32)), now = Date.now();
-  await env.DB.prepare('INSERT INTO sessions (token, teacher_id, expires_at) VALUES (?, ?, ?)').bind(await sha256(token), teacherId, now + SESSION_DAYS * DAY).run();
+  await env.DB.batch([
+    env.DB.prepare('INSERT INTO sessions (token, teacher_id, expires_at) VALUES (?, ?, ?)').bind(await sha256(token), teacherId, now + SESSION_DAYS * DAY),
+    env.DB.prepare('UPDATE teachers SET seen_at = ?, warned_at = NULL WHERE id = ?').bind(now, teacherId)
+  ]);
   return token;
 }
 
-async function auth(req, env) {
+/* The signed-in teacher. Unless `any`, the teacher must have agreed to the policy version in force (CONSENT_VER):
+   the classroom page then shows the new terms and asks again (POST /v1/me/consent). */
+async function auth(req, env, any) {
   const h = req.headers.get('authorization') || '', m = /^Bearer ([0-9a-f]{64})$/.exec(h);
   if (!m) fail(401, 'login');
   const row = await env.DB.prepare('SELECT t.* , s.expires_at AS exp FROM sessions s JOIN teachers t ON t.id = s.teacher_id WHERE s.token = ?').bind(await sha256(m[1])).first();
-  if (!row || row.exp < Date.now()) fail(401, 'login');
+  const now = Date.now();
+  if (!row || row.exp < now) fail(401, 'login');
+  if (!(row.seen_at > now - DAY)) await env.DB.prepare('UPDATE teachers SET seen_at = ?, warned_at = NULL WHERE id = ?').bind(now, row.id).run();
+  if (!any && row.consent_ver !== CONSENT_VER) fail(428, 'need_consent', { version: CONSENT_VER });
   return row;
 }
 
 async function signup(req, env, ctx) {
   const b = await readBody(req), email = normEmail(b.email), name = clean(b.name, 80), school = clean(b.school, 120);
+  if (b.agree !== true) fail(400, 'need_agree');
   if (!isEmail(email)) fail(400, 'bad_email');
   if (!name) fail(400, 'bad_name');
   if (!isPwHash(b.pw)) fail(400, 'bad_password');
   const id = randId(16), rc = randCode(12), now = Date.now();
-  const created = await env.DB.prepare('INSERT INTO teachers (id, email, name, school, pw, rc, created_at) VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT(email) DO NOTHING RETURNING id')
-    .bind(id, email, name, school, await hmac(env, 'pw:' + email + ':' + b.pw), await hmac(env, 'rc:' + email + ':' + rc), now).first();
+  const created = await env.DB.prepare('INSERT INTO teachers (id, email, name, school, pw, rc, created_at, consent_ver, consent_at, seen_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(email) DO NOTHING RETURNING id')
+    .bind(id, email, name, school, await hmac(env, 'pw:' + email + ':' + b.pw), await hmac(env, 'rc:' + email + ':' + rc), now, CONSENT_VER, now, now).first();
   if (!created) fail(409, 'email_taken');
   const token = await newSession(env, id), shown = rc.match(/.{4}/g).join('-');
   const mailed = await mailLater(env, ctx, 'welcome', email, mailWelcome(name, shown, b.lang === 'en'));
-  return json({ token, teacher: { id, email, name, school }, recovery: shown, mailed, now });
+  return json({ token, teacher: { id, email, name, school, consent_ok: true }, recovery: shown, mailed, now });
+}
+
+/* A teacher who agreed to an older version of the policy (or before consent was recorded) agrees to the current one. */
+async function consentMe(req, env) {
+  const t = await auth(req, env, true), b = await readBody(req), now = Date.now();
+  if (b.agree !== true) fail(400, 'need_agree');
+  await env.DB.prepare('UPDATE teachers SET consent_ver = ?, consent_at = ? WHERE id = ?').bind(CONSENT_VER, now, t.id).run();
+  return json({ teacher: pubTeacher(Object.assign({}, t, { consent_ver: CONSENT_VER })), now });
+}
+
+/* A copy of everything the account holds (the right to a copy of one's data). Five queries, whatever the size. */
+async function exportMe(req, env) {
+  const t = await auth(req, env, true), all = async (sql) => (await env.DB.prepare(sql).bind(t.id).all()).results;
+  const [classes, students, assignments, attempts, report] = await Promise.all([
+    all('SELECT id, name, grade, self_join, created_at FROM classes WHERE teacher_id = ? ORDER BY created_at'),
+    all(`SELECT s.class_id, s.no, s.name, s.pin, s.active, s.self, s.joined_at FROM students s JOIN classes c ON c.id = s.class_id
+      WHERE c.teacher_id = ? ORDER BY s.class_id, s.no`),
+    all(`SELECT a.class_id, a.id AS code, a.title, a.mode, a.open_at, a.close_at, a.duration_min, a.n, a.created_at, a.purge_at
+      FROM assignments a WHERE a.teacher_id = ? ORDER BY a.open_at`),
+    all(`SELECT x.assignment_id AS code, s.no, s.name, x.started_at, x.submitted_at, x.auto, x.late, x.score, x.max, x.answers
+      FROM attempts x JOIN assignments a ON a.id = x.assignment_id JOIN students s ON s.id = x.student_id
+      WHERE a.teacher_id = ? ORDER BY x.assignment_id, s.no`),
+    all(`SELECT r.class_id, r.id AS code, r.title, r.mode, r.open_at, r.close_at, s.no, s.name, x.submitted_at, x.score, x.max
+      FROM class_report_assignments r JOIN classes c ON c.id = r.class_id JOIN class_report_scores x ON x.assignment_id = r.id
+      JOIN students s ON s.id = x.student_id WHERE c.teacher_id = ? ORDER BY r.close_at, s.no`)
+  ]);
+  const work = {};
+  attempts.forEach((x) => { let answers = {}; try { answers = JSON.parse(x.answers); } catch {} (work[x.code] = work[x.code] || []).push(Object.assign({}, x, { code: undefined, answers })); });
+  const out = classes.map((c) => ({
+    name: c.name, grade: c.grade, students_type_names: !!c.self_join, created_at: c.created_at,
+    students: students.filter((s) => s.class_id === c.id).map(({ class_id, ...s }) => s),
+    assignments: assignments.filter((a) => a.class_id === c.id).map(({ class_id, ...a }) => Object.assign(a, { work: work[a.code] || [] })),
+    report_scores: report.filter((r) => r.class_id === c.id).map(({ class_id, ...r }) => r)
+  }));
+  const body = {
+    exported_at: Date.now(), service: 'lemonmath.com', times: 'milliseconds since 1970-01-01 UTC',
+    teacher: { email: t.email, name: t.name, school: t.school, signed_up_with: t.google_sub ? 'google' : 'password', created_at: t.created_at,
+      consent_version: t.consent_ver, consent_at: t.consent_at, last_used_at: t.seen_at },
+    classes: out
+  };
+  return new Response(JSON.stringify(body, null, 2), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'content-disposition': 'attachment; filename="lemonmath-du-lieu-cua-toi.json"' } });
+}
+
+/* Everything in a teacher's account, removed together (deleting the account, or an account unused for two years). */
+function deleteTeacherStmts(env, id) {
+  return [
+    env.DB.prepare('DELETE FROM attempts WHERE assignment_id IN (SELECT id FROM assignments WHERE teacher_id = ?)').bind(id),
+    env.DB.prepare('DELETE FROM assignments WHERE teacher_id = ?').bind(id),
+    env.DB.prepare('DELETE FROM class_report_scores WHERE assignment_id IN (SELECT r.id FROM class_report_assignments r JOIN classes c ON c.id = r.class_id WHERE c.teacher_id = ?)').bind(id),
+    env.DB.prepare('DELETE FROM class_report_assignments WHERE class_id IN (SELECT id FROM classes WHERE teacher_id = ?)').bind(id),
+    env.DB.prepare('DELETE FROM family_class_links WHERE class_id IN (SELECT id FROM classes WHERE teacher_id = ?)').bind(id),
+    env.DB.prepare('DELETE FROM students WHERE class_id IN (SELECT id FROM classes WHERE teacher_id = ?)').bind(id),
+    env.DB.prepare('DELETE FROM classes WHERE teacher_id = ?').bind(id),
+    env.DB.prepare('DELETE FROM sessions WHERE teacher_id = ?').bind(id),
+    env.DB.prepare('DELETE FROM teachers WHERE id = ?').bind(id)
+  ];
 }
 
 function googleClientId(env) {
@@ -285,10 +376,11 @@ async function googleAuth(req, env) {
     fail(404, 'google_missing');
   }
   if (!t) {
-    const name = clean(b.name, 80) || clean(profile.name, 80) || clean(email.split('@')[0], 80);
+    // Only the openid and email scopes are asked for, so the name is the one the teacher typed (else the e-mail's first part).
+    const name = clean(b.name, 80) || clean(email.split('@')[0], 80), now = Date.now();
     // The empty password and recovery fields disable those methods for Google accounts.
-    await env.DB.prepare("INSERT INTO teachers (id, email, name, school, pw, rc, created_at, google_sub) VALUES (?, ?, ?, ?, '', '', ?, ?) ON CONFLICT DO NOTHING")
-      .bind(randId(16), email, name, clean(b.school, 120), Date.now(), profile.sub).run();
+    await env.DB.prepare("INSERT INTO teachers (id, email, name, school, pw, rc, created_at, google_sub, consent_ver, consent_at, seen_at) VALUES (?, ?, ?, ?, '', '', ?, ?, ?, ?, ?) ON CONFLICT DO NOTHING")
+      .bind(randId(16), email, name, clean(b.school, 120), now, profile.sub, CONSENT_VER, now, now).run();
     t = await findTeacher();
     if (!t) fail(409, 'google_email_taken');
   }
@@ -333,17 +425,10 @@ async function logout(req, env) {
 }
 
 async function deleteMe(req, env) {
-  const t = await auth(req, env);
+  const t = await auth(req, env, true);
   const b = await readBody(req);
   if (normEmail(b.email) !== t.email) fail(400, 'confirm');
-  await env.DB.batch([
-    env.DB.prepare('DELETE FROM attempts WHERE assignment_id IN (SELECT id FROM assignments WHERE teacher_id = ?)').bind(t.id),
-    env.DB.prepare('DELETE FROM assignments WHERE teacher_id = ?').bind(t.id),
-    env.DB.prepare('DELETE FROM students WHERE class_id IN (SELECT id FROM classes WHERE teacher_id = ?)').bind(t.id),
-    env.DB.prepare('DELETE FROM classes WHERE teacher_id = ?').bind(t.id),
-    env.DB.prepare('DELETE FROM sessions WHERE teacher_id = ?').bind(t.id),
-    env.DB.prepare('DELETE FROM teachers WHERE id = ?').bind(t.id)
-  ]);
+  await env.DB.batch(deleteTeacherStmts(env, t.id));
   return json({ ok: true });
 }
 
@@ -356,7 +441,10 @@ async function ownClass(env, t, id) {
 }
 function cleanNames(list) {
   if (!Array.isArray(list)) return [];
-  return list.map((s) => clean(String(s).replace(/^\s*\d+[.)\-:\s]+/, ''), 60)).filter(Boolean).slice(0, 80);
+  const names = list.map((s) => clean(String(s).replace(/^\s*\d+[.)\-:\s]+/, ''), 60)).filter(Boolean).slice(0, 80);
+  const bad = names.find(privateBits);
+  if (bad) fail(400, 'private_in_name', { name: bad });
+  return names;
 }
 const studentCode = (prefix, no) => prefix + '-' + String(no).padStart(2, '0');
 const MAX_STUDENTS = 80;
@@ -415,7 +503,7 @@ async function patchClass(req, env, id) {
   if (b.grade != null) stmts.push(env.DB.prepare('UPDATE classes SET grade = ? WHERE id = ?').bind(clean(b.grade, 12), id));
   if (typeof b.self_join === 'boolean') stmts.push(env.DB.prepare('UPDATE classes SET self_join = ? WHERE id = ?').bind(b.self_join ? 1 : 0, id));
   const all = await studentsOf(env, id, true), mine = new Set(all.map((s) => s.id)), used = new Set(all.map((s) => s.pin));
-  (Array.isArray(b.rename) ? b.rename : []).slice(0, 80).forEach((r) => { const n = clean(r && r.name, 60); if (r && mine.has(r.id) && n) stmts.push(env.DB.prepare('UPDATE students SET name = ?, self = 0 WHERE id = ?').bind(n, r.id)); });
+  (Array.isArray(b.rename) ? b.rename : []).slice(0, 80).forEach((r) => { const n = clean(r && r.name, 60); if (privateBits(n)) fail(400, 'private_in_name', { name: n }); if (r && mine.has(r.id) && n) stmts.push(env.DB.prepare('UPDATE students SET name = ?, self = 0 WHERE id = ?').bind(n, r.id)); });
   (Array.isArray(b.confirm) ? b.confirm : []).slice(0, 80).forEach((sid) => { if (mine.has(sid)) stmts.push(env.DB.prepare('UPDATE students SET self = 0 WHERE id = ?').bind(sid)); });
   (Array.isArray(b.remove) ? b.remove : []).slice(0, 80).forEach((sid) => { if (mine.has(sid)) stmts.push(env.DB.prepare('UPDATE students SET active = 0 WHERE id = ?').bind(sid)); });
   (Array.isArray(b.repin) ? b.repin : []).slice(0, 80).forEach((sid) => { if (mine.has(sid)) stmts.push(env.DB.prepare('UPDATE students SET pin = ? WHERE id = ?').bind(newPin(used), sid)); });
@@ -898,7 +986,8 @@ async function assignmentByCode(env, code, withItems) {
 
 async function hwInfo(env, code) {
   const a = await assignmentByCode(env, code, true), items = JSON.parse(a.items);
-  const roster = (await studentsOf(env, a.class_id, false)).map((s) => ({ id: s.id, no: s.no, name: s.name, nick: nickOf(s.name), code: studentCode(a.student_code_prefix, s.no) }));
+  // Anyone with the code can open this, so full names stay with the teacher: the list shows "12. N. V. An".
+  const roster = (await studentsOf(env, a.class_id, false)).map((s) => ({ id: s.id, no: s.no, nick: shortName(s.name), code: studentCode(a.student_code_prefix, s.no) }));
   const parts = { mc: 0, tf: 0, sa: 0 }; items.forEach((it) => { parts[it.y]++; });
   return json({
     code: a.id, title: a.title, class_name: a.class_name, teacher: a.teacher_name, lang: a.lang, mode: a.mode,
@@ -917,6 +1006,7 @@ async function hwJoin(req, env, code) {
   if (a.mode === 'test' && a.duration_min && now > a.close_at - a.duration_min * MIN + SLACK) fail(410, 'late_start', { last_start: a.close_at - a.duration_min * MIN });
   const name = clean(b.name, 60);
   if (name.length < 3 || !/\p{L}/u.test(name)) fail(400, 'bad_name');
+  if (privateBits(name)) fail(400, 'private_in_name');
   const all = await studentsOf(env, a.class_id, true), act = all.filter((s) => s.active);
   if (act.some((s) => normName(s.name) === normName(name))) fail(409, 'name_taken');
   if (act.length >= MAX_STUDENTS) fail(400, 'class_full');
@@ -1002,7 +1092,8 @@ async function hwStart(req, env, code) {
     att.submitted_at = deadline; att.auto = 1; att.score = sc.score; att.max = sc.max;
   }
   return json({
-    token, name: s ? s.name : '', no: s ? s.no : 0, now, deadline, close_at: a.close_at, started_at: att.started_at, duration_min: a.duration_min, submitted: !!att.submitted_at,
+    // without a personal code anyone could start as anyone, so the page then gets only the given name
+    token, name: s ? (a.require_pin ? s.name : nickOf(s.name)) : '', no: s ? s.no : 0, now, deadline, close_at: a.close_at, started_at: att.started_at, duration_min: a.duration_min, submitted: !!att.submitted_at,
     items: studentItems(items, frame), answers: toDisp(frame, JSON.parse(att.answers || '{}')), away: att.away || 0,
     result: att.submitted_at ? resultOf(a, items, frame, att, now) : null
   });
@@ -1190,13 +1281,14 @@ async function journeyRow(env, code) {
 }
 async function journeyNew(req, env) {
   const b = await readBody(req, 400e3), now = Date.now();
+  if (b.consent !== true) fail(400, 'consent');   // "I have asked, and my parent agrees", stored below with the time
   // at most J_NEW_PER_DAY new codes a day from one network (a school's wifi included)
   const ip = await hmac(env, 'ip:' + (req.headers.get('CF-Connecting-IP') || '')), rk = 'jnew:' + ip.slice(0, 20) + ':' + Math.floor(now / DAY);
   const r = await env.DB.prepare('SELECT n FROM rate WHERE k = ?').bind(rk).first();
   if (r && r.n >= J_NEW_PER_DAY) fail(429, 'too_many');
   await env.DB.prepare('INSERT INTO rate (k, n, until) VALUES (?, 1, ?) ON CONFLICT (k) DO UPDATE SET n = n + 1').bind(rk, now + 2 * DAY).run();
   const doc = cleanDoc(b.data), code = randCode(12), id = await hmac(env, 'jr:' + code);
-  await env.DB.prepare('INSERT INTO journeys (id, data, created_at, updated_at) VALUES (?, ?, ?, ?)').bind(id, JSON.stringify(doc), now, now).run();
+  await env.DB.prepare('INSERT INTO journeys (id, data, created_at, updated_at, consent_ver, consent_at) VALUES (?, ?, ?, ?, ?, ?)').bind(id, JSON.stringify(doc), now, now, CONSENT_VER, now).run();
   return json({ code: code.match(/.{4}/g).join('-'), data: doc, at: now });
 }
 async function journeySync(req, env) {
@@ -1914,8 +2006,8 @@ async function memberOf(env, req, b, now) {
 }
 async function addMember(env, gid, b, now) {
   const { nick, av } = cleanMember(b), mid = randId(12), key = randId(24);
-  await env.DB.prepare('INSERT INTO group_members (gid, mid, key, nick, av, stats, inbox, joined_at, seen_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
-    .bind(gid, mid, await hmac(env, 'gm:' + gid + ':' + key), nick, av, JSON.stringify(cleanStats(b.st)), '[]', now, now).run();
+  await env.DB.prepare('INSERT INTO group_members (gid, mid, key, nick, av, stats, inbox, joined_at, seen_at, consent_ver, consent_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
+    .bind(gid, mid, await hmac(env, 'gm:' + gid + ':' + key), nick, av, JSON.stringify(cleanStats(b.st)), '[]', now, now, CONSENT_VER, now).run();
   return { mid, key };
 }
 /* What a member sees. Counts from an old week are shown as zero; a streak not kept up to yesterday is zero. */
@@ -2079,4 +2171,47 @@ async function cleanup(env) {
   ]);
 }
 
-export const _test = { cleanStats, weekOf, vnDay, cleanDoc, mergeDocs, mark, makeFrame, toCanon, toDisp, studentItems, pts, nickOf, cleanNames };
+/* ------------------------------------------------------------------ privacy upkeep (second daily cron) */
+/* A page that opens a live class test or an arena room on Firebase registers its 6-digit code here. Firebase cannot
+   list rooms, so this is how rooms nobody closed get deleted (the database rules let anyone with the code delete it). */
+async function liveRoom(req, env) {
+  if (!corsHeaders(env, req.headers.get('origin') || '')['Access-Control-Allow-Origin']) fail(403, 'origin');
+  const b = await readBody(req, 200), code = String(b.code || ''), now = Date.now();
+  if (!/^[0-9]{6}$/.test(code)) fail(400, 'bad_code');
+  const k = await rateKey(env, req, 'live', 300, now);
+  await env.DB.prepare('INSERT INTO live_rooms (code, at) VALUES (?, ?) ON CONFLICT (code) DO UPDATE SET at = excluded.at').bind(code, now).run();
+  await rateBump(env, k, now);
+  return json({ ok: true, keep_hours: LIVE_KEEP / 3600e3 });
+}
+
+function mailIdle(name, days) {
+  return {
+    subject: 'Lemonmath: tài khoản giáo viên sắp bị xoá / your teacher account will be deleted',
+    text: 'Chào ' + name + ',\n\nTài khoản giáo viên của thầy cô trên lemonmath.com đã không được dùng trong 2 năm. Để không giữ dữ liệu của học sinh lâu hơn cần thiết, Lemonmath sẽ xoá tài khoản, cùng mọi lớp, danh sách học sinh và bài làm, sau ' + days + ' ngày nữa.\n\nMuốn giữ tài khoản, thầy cô chỉ cần đăng nhập một lần tại https://lemonmath.com/vi/lop-hoc/ trước thời hạn đó. Muốn lưu một bản dữ liệu, sau khi đăng nhập vào mục Tài khoản và bấm "Tải dữ liệu của tôi".\n\n---\n\nHello ' + name + ',\n\nYour Lemonmath teacher account has not been used for 2 years. So that students\' data is not kept longer than needed, Lemonmath will delete the account, with every class, class list and piece of work, in ' + days + ' days.\n\nTo keep it, just sign in once at https://lemonmath.com/classroom/ before then. To keep a copy of your data, sign in, open Account and press "Download my data".\n\nLemonmath · support@lemonmath.com'
+  };
+}
+
+async function tidyPrivacy(env, ctx) {
+  const now = Date.now(), days = Math.round(IDLE_WARN / DAY);
+  // 1. Accounts unused for two years: warn by e-mail (a few a day, within the e-mail quota), remove 30 days after the warning.
+  const warn = await env.DB.prepare('SELECT id, email, name FROM teachers WHERE seen_at < ? AND warned_at IS NULL ORDER BY seen_at LIMIT 5').bind(now - IDLE_TEACHER + IDLE_WARN).all();
+  for (const t of warn.results) {
+    await mailLater(env, null, 'idle', t.email, mailIdle(t.name, days)).catch((e) => console.error('idle mail ' + e));
+    await env.DB.prepare('UPDATE teachers SET warned_at = ? WHERE id = ? AND warned_at IS NULL').bind(now, t.id).run();
+  }
+  const gone = await env.DB.prepare('SELECT id FROM teachers WHERE seen_at < ? AND warned_at IS NOT NULL AND warned_at < ? ORDER BY seen_at LIMIT 3').bind(now - IDLE_TEACHER, now - IDLE_WARN).all();
+  for (const t of gone.results) await env.DB.batch(deleteTeacherStmts(env, t.id));
+  // 2. Live rooms nobody closed.
+  const base = String(env.LIVE_DB || '').replace(/\/+$/, '');
+  if (!/^https:\/\/[a-z0-9.-]+\.(firebasedatabase\.app|firebaseio\.com)$/.test(base)) return;
+  const rooms = await env.DB.prepare('SELECT code FROM live_rooms WHERE at < ? ORDER BY at LIMIT 30').bind(now - LIVE_KEEP).all(), done = [];
+  for (const { code } of rooms.results) {
+    try {
+      const r = await fetch(base + '/live/' + code + '.json', { method: 'DELETE', redirect: 'error', signal: AbortSignal.timeout(8000) });
+      if (r.ok) done.push(code); else console.error('live delete ' + code + ' ' + r.status);
+    } catch (e) { console.error('live delete ' + code + ' ' + e); }
+  }
+  if (done.length) await env.DB.prepare('DELETE FROM live_rooms WHERE code IN (' + done.map(() => '?').join(', ') + ')').bind(...done).run();
+}
+
+export const _test = { CONSENT_VER, shortName, privateBits, cleanStats, weekOf, vnDay, cleanDoc, mergeDocs, mark, makeFrame, toCanon, toDisp, studentItems, pts, nickOf, cleanNames };

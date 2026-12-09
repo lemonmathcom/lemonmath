@@ -517,7 +517,7 @@
       var nick = $('#jr-nick').value.trim();
       if (nick !== (ls('lm-nick') || '')) { ls('lm-nick', nick); ls('lm-nick-t', String(Date.now())); }
       busy(b, true); msg(T.loading);
-      post('/v1/journey/new', { data: J.doc() }).then(function (r) {
+      post('/v1/journey/new', { data: J.doc(), consent: true })   // the server keeps the tick with its time.then(function (r) {
         busy(b, false);
         if (r.status !== 200) { msg(err(r)); return; }
         J.apply(r.data); ls('lm-code', r.code); ls('lm-synced', String(r.at)); fresh = r.code; render();

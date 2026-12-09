@@ -35,7 +35,7 @@ test('family assignment and reporting flow uses separate, revocable parent codes
     return data;
   }
 
-  const { code: student } = await call('journey/new', { data: { nick: 'An', log: [
+  const { code: student } = await call('journey/new', { consent: true, data: { nick: 'An', log: [
     attempt('an001', 'phan-so', 8, clock - 5000), attempt('an002', 'phan-so', 10, clock - 3000),
     attempt('an003', 'hinh-hoc', 15, clock - 1000), attempt('an004', 'so-nguyen', 16, clock + 1000)
   ] } });
@@ -58,7 +58,7 @@ test('family assignment and reporting flow uses separate, revocable parent codes
   const fraction = inbox.work.find((row) => row.lesson_id === 'phan-so');
   const geometry = inbox.work.find((row) => row.lesson_id === 'hinh-hoc');
   assert.equal(fraction.status, 'pending');
-  const { code: otherStudent } = await call('journey/new', { data: { nick: 'Binh' } });
+  const { code: otherStudent } = await call('journey/new', { consent: true, data: { nick: 'Binh' } });
   const { code: otherParent } = await call('family/connect', { code: otherStudent });
   const other = await call('family/view', { code: otherParent });
   assert.deepEqual(other.work, []);
@@ -135,7 +135,7 @@ test('siblings receive separate worksheets and timed tests which are marked on t
     return result;
   }
   async function child(nick) {
-    const { code: student } = await post('journey/new', { data: { nick } });
+    const { code: student } = await post('journey/new', { consent: true, data: { nick } });
     const { code: parent } = await post('family/connect', { code: student });
     return { student, parent };
   }

@@ -47,4 +47,4 @@ Công cụ cần một máy chủ thời gian thực. Dùng Firebase Realtime Da
 
 - 100 kết nối cùng lúc. Chỉ màn hình giáo viên giữ kết nối liên tục (học sinh hỏi lại 3 giây một lần), nên nhiều lớp chạy song song vẫn được.
 - 1 GB lưu trữ, 10 GB tải về mỗi tháng: một lớp 45 học sinh làm 45 phút dùng vài MB.
-- Lớp mà giáo viên quên bấm Đóng lớp sẽ nằm lại trong database. Thỉnh thoảng vào thẻ Data xoá nhánh "live".
+- Lớp mà giáo viên quên bấm Đóng lớp: từ 09/12/2026 tự xoá. Trang tạo phòng (teacher.js, arena.js) báo mã phòng cho máy chủ Lớp học (POST /v1/live/room); cron 02:47 giờ Việt Nam xoá trên Firebase các phòng mở quá 12 giờ (nhờ quy tắc ".write": "!newData.exists()" ở trên). Địa chỉ Firebase nằm ở biến LIVE_DB trong api/wrangler.toml. Các phòng còn sót từ trước ngày này thì vào thẻ Data xoá tay nhánh "live" một lần.

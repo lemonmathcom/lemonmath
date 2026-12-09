@@ -528,7 +528,7 @@
       var msg = $('#ar-hmsg'); msg.textContent = deck.bank ? T.loadBank : '…';
       needs(deck).then(function () { return freePin(0); }).then(function (pin) {
         var id = pid(), meta = { state: 'lobby', bank: 'arena', ids: [0], kind: 'arena', deck: deck.id, mode: mode, n: n, seed: 0, r: 0, host: id, hp: plays, lang: vi ? 'vi' : 'en', t: { '.sv': 'timestamp' } };
-        return fb('PUT', pin + '/meta', meta).then(function () { return plays ? fb('PATCH', pin + '/p/' + id, { n: me.nick, av: me.av, s: 0, i: 0, c: 0, d: false, r: 0 }) : null; }).then(function () {
+        return fb('PUT', pin + '/meta', meta).then(function () { registerRoom(API, pin); return plays ? fb('PATCH', pin + '/p/' + id, { n: me.nick, av: me.av, s: 0, i: 0, c: 0, d: false, r: 0 }) : null; }).then(function () {
           R = { pin: pin, id: id, host: true, plays: plays, meta: null, players: {}, round: -1 }; keepRoom();
           cur.deck = deck; cur.mode = mode; savePref();
           if (gsel !== '' && window.lmGroups) window.lmGroups.room(gl[+gsel], pin, deck.id);
@@ -536,6 +536,11 @@
         });
       }).catch(function (e) { msg.textContent = e && e.message === 'bank' ? T.bankErr : T.err; });
     };
+  }
+  /* Tell the classroom API about a new room, so a room nobody closes is deleted from Firebase after about a day
+     (Firebase cannot list rooms; see tidyPrivacy in api/src/index.js). text/plain keeps it a simple request. */
+  function registerRoom(api, pin) {
+    if (api) fetch(api + '/v1/live/room', { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ code: pin }), keepalive: true }).catch(function () {});
   }
   function freePin(k) {
     var pin = String(100000 + Math.floor(Math.random() * 900000));

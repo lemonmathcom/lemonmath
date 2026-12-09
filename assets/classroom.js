@@ -54,7 +54,12 @@
       google_only: 'Thầy cô dùng tài khoản Google đã đăng ký để đăng nhập lại.'
     },
     email: 'Email', pw: 'Mật khẩu', pw2: 'Nhập lại mật khẩu', pwNew: 'Mật khẩu mới', name: 'Họ tên hiển thị', nameHint: 'Học sinh và phụ huynh sẽ thấy tên này. Ví dụ: Cô Nguyễn Thị Lan', pwHint: 'Ít nhất 8 kí tự', newAcc: 'Tạo tài khoản', forgotQ: 'Quên mật khẩu?', backLogin: '← Quay lại đăng nhập', resetH: 'Đặt lại mật khẩu', school: 'Trường (không bắt buộc)', rc: 'Mã khôi phục (12 kí tự)',
-    agree: 'Tôi là giáo viên. Tôi đồng ý để Lemonmath lưu danh sách học sinh, mã cá nhân và bài làm của lớp tôi để chấm bài và báo kết quả cho tôi. Bài làm tự xóa 30 ngày sau khi bài đóng. Điểm và trạng thái nộp dùng cho báo cáo được lưu đến hết năm dương lịch kế tiếp tính theo hạn nộp. Tôi có thể xóa lớp hoặc tài khoản bất cứ lúc nào và sẽ báo cho học sinh, phụ huynh biết. <a href="/vi/bao-mat/" target="_blank" rel="noopener">Xem Chính sách bảo mật</a>.',
+    agree: 'Tôi là giáo viên. Tôi đồng ý để Lemonmath lưu danh sách học sinh, mã cá nhân và bài làm của lớp tôi để chấm bài và báo kết quả cho tôi. Bài làm tự xóa 30 ngày sau khi bài đóng. Điểm và trạng thái nộp dùng cho báo cáo được lưu đến hết năm dương lịch kế tiếp tính theo hạn nộp. Tôi có thể xóa lớp hoặc tài khoản bất cứ lúc nào và sẽ báo cho học sinh, phụ huynh biết. Tôi đã đọc và đồng ý với <a href="/vi/dieu-khoan-giao-vien/" target="_blank" rel="noopener">Điều khoản dành cho thầy cô</a> và <a href="/vi/bao-mat/" target="_blank" rel="noopener">Chính sách bảo mật</a>.',
+    consentH: 'Điều khoản đã được cập nhật', consentLead: 'Lemonmath vừa cập nhật Điều khoản dành cho thầy cô và Chính sách bảo mật (bản ngày 09/12/2026) theo Luật Bảo vệ dữ liệu cá nhân 2025. Thầy cô đọc và đánh dấu đồng ý để tiếp tục dùng Lớp học. Nếu không đồng ý, thầy cô có thể tải dữ liệu về rồi xóa tài khoản ở mục Tài khoản.', consentGo: 'Đồng ý và tiếp tục',
+    namesHint: 'Chỉ nhập họ tên (hoặc tên thường gọi). Không nhập ngày sinh, số điện thoại, email hay địa chỉ. Ở trang làm bài, người có mã bài chỉ thấy tên viết tắt, ví dụ “12. N. V. An”; họ tên đầy đủ chỉ thầy cô thấy.',
+    privName: function (n) { return 'Dòng “' + n + '” có số điện thoại, ngày sinh, email hoặc địa chỉ web. Thầy cô chỉ để lại họ tên rồi bấm lại nhé.'; },
+    exportH: 'Tải dữ liệu của tôi', exportLead: 'Một tệp JSON gồm thông tin tài khoản, các lớp, danh sách học sinh, bài đã giao, bài làm và điểm còn lưu. Thầy cô cất ở chỗ an toàn vì tệp có họ tên học sinh.', exportGo: 'Tải dữ liệu (JSON)',
+    idleNote: 'Tài khoản không được dùng trong 2 năm sẽ bị xóa cùng mọi lớp và bài làm. Lemonmath gửi email báo trước 30 ngày; chỉ cần đăng nhập lại là tài khoản được giữ.',
     needAgree: 'Thầy cô vui lòng đánh dấu ô đồng ý ở trên.', short: 'Mật khẩu cần ít nhất 8 kí tự.', mismatch: 'Hai mật khẩu chưa giống nhau.', fill: 'Thầy cô điền đủ các ô nhé.',
     errs: { bad_login: 'Email hoặc mật khẩu chưa đúng.', bad_recovery: 'Email hoặc mã khôi phục chưa đúng.', email_taken: 'Email này đã có tài khoản. Thầy cô chọn Đăng nhập và dùng phương thức đã đăng ký nhé.', bad_email: 'Email chưa đúng dạng.', locked: 'Thử sai nhiều lần nên tài khoản tạm khóa 15 phút. Thầy cô thử lại sau nhé.', offline: 'Chưa kết nối được máy chủ. Thầy cô kiểm tra mạng rồi thử lại.', too_many_today: 'Hôm nay thầy cô đã giao nhiều bài, mai thử lại nhé.', bad_time: 'Giờ đóng phải sau giờ mở.', need_duration: 'Bài kiểm tra cần thời gian làm bài (phút).', bad_code: 'Mã chưa đúng hoặc đã hết hạn.', email_off: 'Chưa bật gửi email. Thầy cô dùng mã khôi phục nhé.', past: 'Giờ đóng đã qua rồi.', too_long: 'Mỗi bài mở tối đa 60 ngày.', no_students: 'Danh sách học sinh đang trống.', too_many_students: 'Mỗi lớp tối đa 80 học sinh.', too_many_classes: 'Mỗi tài khoản tối đa 40 lớp.', started: 'Đã có em bắt đầu làm nên không đổi được mục này.', started_shorter: 'Đã có em bắt đầu làm: chỉ được kéo dài thời gian, không rút ngắn. Muốn dừng sớm, dùng “Đóng bài ngay”.', test_closed: 'Bài kiểm tra đã đóng và đã có em làm, nên không mở lại được (đáp án đã hiện). Thầy cô giao bài kiểm tra mới nhé.', server: 'Máy chủ gặp lỗi. Thầy cô thử lại sau ít phút.' },
     rcTitle: 'Mã khôi phục của thầy cô', rcLead: 'Thầy cô chép lại mã này và cất ở chỗ an toàn (sổ tay, ghi chú trên điện thoại). Khi quên mật khẩu, mã này giúp đặt mật khẩu mới. Mã chỉ hiện một lần trên màn hình.', rcMailed: 'Mã cũng đã được gửi vào email đăng kí của thầy cô (xem cả mục Thư rác nếu chưa thấy).',
@@ -142,7 +147,12 @@
       google_only: 'Sign in with the Google account you used to register.'
     },
     email: 'Email', pw: 'Password', pw2: 'Password again', pwNew: 'New password', name: 'Display name', nameHint: 'Students and parents will see it. For example: Ms Lan Nguyen', pwHint: 'At least 8 characters', newAcc: 'Create an account', forgotQ: 'Forgot your password?', backLogin: '← Back to log in', resetH: 'Reset your password', school: 'School (optional)', rc: 'Recovery code (12 characters)',
-    agree: 'I am a teacher. I agree that Lemonmath keeps my class list, the personal codes and my students’ answers to mark the work and report to me. Answers are deleted 30 days after an assignment closes. Report scores and submission statuses are kept through the next calendar year after the due date. I can delete a class or the account at any time and will let my students and their parents know. <a href="/privacy/" target="_blank" rel="noopener">Read the privacy policy</a>.',
+    agree: 'I am a teacher. I agree that Lemonmath keeps my class list, the personal codes and my students’ answers to mark the work and report to me. Answers are deleted 30 days after an assignment closes. Report scores and submission statuses are kept through the next calendar year after the due date. I can delete a class or the account at any time and will let my students and their parents know. I have read and agree to the <a href="/teacher-terms/" target="_blank" rel="noopener">Terms for teachers</a> and the <a href="/privacy/" target="_blank" rel="noopener">Privacy policy</a>.',
+    consentH: 'Our terms have been updated', consentLead: 'Lemonmath has updated its Terms for teachers and Privacy policy (version of 9 December 2026) under Vietnam’s 2025 Personal Data Protection Law. Please read them and tick the box to keep using My classes. If you do not agree, you can download your data and then delete the account under Account.', consentGo: 'Agree and continue',
+    namesHint: 'Names only (or the name they go by). No dates of birth, phone numbers, emails or addresses. On the homework page, people with the code see only short names such as “12. N. V. An”; full names are for you alone.',
+    privName: function (n) { return 'The line “' + n + '” contains a phone number, date of birth, email or web address. Please leave just the name and try again.'; },
+    exportH: 'Download my data', exportLead: 'A JSON file with your account details, classes, class lists, assignments, students’ work and the scores still kept. Store it safely: it contains students’ names.', exportGo: 'Download data (JSON)',
+    idleNote: 'An account not used for 2 years is deleted with all its classes and work. Lemonmath emails you 30 days before; signing in once keeps the account.',
     needAgree: 'Please tick the agreement box above.', short: 'The password needs at least 8 characters.', mismatch: 'The two passwords are not the same.', fill: 'Please fill in every box.',
     errs: { bad_login: 'Email or password is not right.', bad_recovery: 'Email or recovery code is not right.', email_taken: 'This email already has an account. Choose Log in and use the method you registered with.', bad_email: 'That email does not look right.', locked: 'Too many wrong tries, so the account is locked for 15 minutes. Please try later.', offline: 'Could not reach the server. Check your connection and try again.', too_many_today: 'You have set many assignments today. Please try tomorrow.', bad_time: 'The closing time must be after the opening time.', need_duration: 'A test needs a time limit (minutes).', bad_code: 'The code is not right or has expired.', email_off: 'Email is not switched on yet. Please use your recovery code.', past: 'The closing time has already passed.', too_long: 'An assignment can stay open for at most 60 days.', no_students: 'The class list is empty.', too_many_students: 'A class can have at most 80 students.', too_many_classes: 'An account can have at most 40 classes.', started: 'A student has already started, so this cannot change.', started_shorter: 'A student has already started: time can be extended, not cut. To stop early, use “Close now”.', test_closed: 'The test has closed and students have taken it, so it cannot reopen (the answers are out). Please set a new test.', server: 'The server hit an error. Please try again in a few minutes.' },
     rcTitle: 'Your recovery code', rcLead: 'Write this code down and keep it somewhere safe (a notebook, a note on your phone). If you forget your password, it lets you set a new one. It is shown on screen only once.', rcMailed: 'It has also been sent to your sign-up email (check the spam folder if you cannot see it).',
@@ -228,6 +238,8 @@
       return r.json().catch(function () { return {}; }).then(function (j) {
         j.status = r.status;
         if (r.status === 401 && j.error === 'login') { setMe(null); go('#/'); throw j; }
+        // after the caller's own error handling, so the consent screen is what stays on the page
+        if (r.status === 428 && j.error === 'need_consent') { if (me && me.teacher) { me.teacher.consent_ok = false; setMe(me); } setTimeout(consentView, 0); throw { error: 'need_consent' }; }
         if (r.status >= 400) throw j;
         return j;
       });
@@ -235,8 +247,12 @@
   }
   function errText(e) {
     if (e && e.error === 'need_agree') return T.needAgree;
+    if (e && e.error === 'need_consent') return '';
+    if (e && e.error === 'private_in_name') return T.privName(e.name || '');
     return (e && (T.errs[e.error] || T.googleErrors[e.error])) || T.errs.server;
   }
+  /* the server refuses names carrying phone numbers, dates of birth, e-mail or web addresses (privateBits in api/src/index.js) */
+  function privateBits(s) { s = String(s); return s.replace(/\D/g, '').length >= 5 || /@|https?:|www\./i.test(s) || /\d{1,2}\s*[\/.\-]\s*\d{1,2}\s*[\/.\-]\s*\d{2,4}/.test(s); }
   function pwHash(email, pw) {
     var enc = new TextEncoder();
     return crypto.subtle.importKey('raw', enc.encode(pw), 'PBKDF2', false, ['deriveBits']).then(function (k) {
@@ -288,6 +304,7 @@
     if (lead) lead.hidden = h[0] === 'ket-qua' || !!(me && me.token);
     if (h[0] === 'ket-qua') { studentReportView(h[1], h[2]); window.scrollTo(0, 0); return; }
     if (!me || !me.token) { if (h[0] === 'khoi-phuc' || h[0] === 'recover') authView('forgot'); else authView(h[0] === 'dang-ki' || h[0] === 'signup' ? 'signup' : 'login'); return; }
+    if (me.teacher && me.teacher.consent_ok === false && h[0] !== 'tai-khoan') { consentView(); window.scrollTo(0, 0); return; }
     if (h[0] === 'lop' && h[1] && h[2] === 'giao') newHwView(h[1]);
     else if (h[0] === 'lop' && h[1]) classView(h[1], h[2] === 'bao-cao' ? 'report' : h[2] === 'hoc-sinh' ? 'stu' : 'hw', Number(h[3]));
     else if (h[0] === 'bai' && h[1] && h[2] === 'sua') editView(h[1]);
@@ -317,6 +334,8 @@
   async function startGoogle(clientId, mode, form, btn) {
     var msg = $('#cr-google-msg', form), signup = mode === 'signup';
     if (signup && !$('#cr-agree', form).checked) { msg.textContent = T.needAgree; $('#cr-agree', form).focus(); return; }
+    // only openid + email are asked of Google, so the display name comes from this form
+    if (signup && !$('#cr-name', form).value.trim()) { msg.textContent = T.fill; $('#cr-name', form).focus(); return; }
     var submit = $('#cr-go', form);
     busy(btn, true); busy(submit, true); msg.textContent = T.loading;
     try {
@@ -333,7 +352,7 @@
       sessionStorage.setItem(GOOGLE_KEY, JSON.stringify(pending));
       var url = new URL('https://accounts.google.com/o/oauth2/v2/auth');
       url.search = new URLSearchParams({ client_id: clientId, redirect_uri: googleRedirect(), response_type: 'code',
-        scope: 'openid email profile', state: state, code_challenge: base64url(new Uint8Array(digest)), code_challenge_method: 'S256', prompt: 'select_account', hl: LANG });
+        scope: 'openid email', state: state, code_challenge: base64url(new Uint8Array(digest)), code_challenge_method: 'S256', prompt: 'select_account', hl: LANG });
       location.assign(url.href);
     } catch (e) {
       busy(btn, false); busy(submit, false); msg.textContent = T.googleErrors.google_failed;
@@ -425,7 +444,7 @@
       busy(btn, true); busy(google, true); msg.textContent = T.loading;
       pwHash(email, pw).then(function (h) {
         if (mode === 'login') return api('POST', '/v1/auth/login', { email: email, pw: h });
-        if (mode === 'signup') return api('POST', '/v1/auth/signup', { email: email, pw: h, name: $('#cr-name', form).value, school: $('#cr-school', form).value, lang: LANG });
+        if (mode === 'signup') return api('POST', '/v1/auth/signup', { email: email, pw: h, name: $('#cr-name', form).value, school: $('#cr-school', form).value, lang: LANG, agree: true });
         return api('POST', '/v1/auth/recover', { email: email, pw: h, recovery: $('#cr-rc', form).value });
       }).then(function (r) {
         setMe({ token: r.token, teacher: r.teacher });
@@ -486,7 +505,7 @@
       '<p class="cr-sub">' + T.rosterH + '</p><div class="cr-kinds">' + ['list', 'self'].map(function (w, i) {
         return '<label class="cr-kind"><input type="radio" name="cr-way" value="' + w + '"' + (i === 0 ? ' checked' : '') + '><span><b>' + T.ways2[w][0] + '</b><small>' + T.ways2[w][1] + '</small></span></label>';
       }).join('') + '</div>' +
-      '<div id="cr-namesbox"><label class="cr-lbl" for="cr-names">' + T.namesL + '</label><textarea id="cr-names" rows="8" placeholder="' + esc(T.namesPh) + '"></textarea></div>' +
+      '<div id="cr-namesbox"><label class="cr-lbl" for="cr-names">' + T.namesL + '<small class="cr-hint">' + T.namesHint + '</small></label><textarea id="cr-names" rows="8" placeholder="' + esc(T.namesPh) + '"></textarea></div>' +
       '<p class="tool-actions"><button type="button" class="btn" id="cr-mk">' + T.create + '</button></p>' + msgBox('cr-msg') + '</section>';
     $$('input[name="cr-way"]').forEach(function (r) { r.addEventListener('change', function () { $('#cr-namesbox').hidden = r.value === 'self' && r.checked; }); });
     api('GET', '/v1/classes').then(function (r) {
@@ -499,6 +518,7 @@
       var btn = this, msg = $('#cr-msg'), self = ($('input[name="cr-way"]:checked') || {}).value === 'self';
       var names = self ? [] : $('#cr-names').value.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
       if (!$('#cr-cn').value.trim() || (!self && !names.length)) { msg.textContent = T.fill; return; }
+      var bad = names.filter(privateBits)[0]; if (bad) { msg.textContent = T.privName(bad); return; }
       busy(btn, true);
       api('POST', '/v1/classes', { name: $('#cr-cn').value, grade: $('#cr-cg').value, students: names, self_join: self }).then(function (r) { go('#/lop/' + r.class.id + '/hoc-sinh'); })
         .catch(function (e) { busy(btn, false); msg.textContent = errText(e); });
@@ -930,7 +950,7 @@
         list.map(function (s) {
           return '<tr data-id="' + esc(s.id) + '"><td>' + s.no + '</td><td class="l">' + esc(s.name) + (s.self ? ' <span class="cr-selfb">' + T.selfBadge + '</span> <button type="button" class="tool-link" data-do="ok">' + T.okName + '</button>' : '') + '<small class="cr-student-code">' + esc(studentCode(c, s)) + '</small></td><td class="cr-pin">' + esc(s.pin) + '</td><td class="cr-act"><button type="button" class="tool-link" data-do="result">' + SR.link + '</button> <button type="button" class="tool-link" data-do="rename">' + T.rename + '</button> <button type="button" class="tool-link" data-do="repin">' + T.newPin + '</button> <button type="button" class="tool-link" data-do="remove">' + T.remove + '</button></td></tr>';
         }).join('') + '</tbody></table></div>' : '<p class="cr-empty">' + (c.self_join ? T.emptyRoster : T.emptyRosterOff) + '</p>') +
-        '<label class="cr-lbl" for="cr-add">' + T.addStu + '</label><textarea id="cr-add" rows="3"></textarea><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-addgo">' + T.add + '</button></p>' +
+        '<label class="cr-lbl" for="cr-add">' + T.addStu + '<small class="cr-hint">' + T.namesHint + '</small></label><textarea id="cr-add" rows="3"></textarea><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-addgo">' + T.add + '</button></p>' +
         '<details class="cr-dz"><summary>' + T.delClass + '</summary><p class="tool-mini">' + esc(T.sureDelClass(c.name)) + '</p><p><button type="button" class="btn btn-outline cr-danger" id="cr-del">' + T.delClass + '</button></p></details>' + msgBox('cr-msg');
       if ($('#cr-print')) {
         $('#cr-roster-xlsx').addEventListener('click', async function () {
@@ -1433,10 +1453,25 @@
   }
 
   /* ------------------------------------------------------------ 6. account */
+  /* The terms in force were not agreed yet (an account made before consent was recorded, or the terms changed). */
+  function consentView() {
+    if (!me || !me.token) return;
+    app.innerHTML = top() + '<section class="tool cr-consent"><h2>' + T.consentH + '</h2><p>' + T.consentLead + '</p>' +
+      '<label class="tool-check cr-agree"><input type="checkbox" id="cr-agree"> <span>' + T.agree + '</span></label>' +
+      '<p class="tool-actions"><button type="button" class="btn" id="cr-cgo">' + T.consentGo + '</button> <a class="btn btn-outline" href="#/tai-khoan">' + T.account + '</a></p>' + msgBox('cr-msg') + '</section>';
+    $('#cr-cgo').addEventListener('click', function () {
+      var btn = this;
+      if (!$('#cr-agree').checked) { $('#cr-msg').textContent = T.needAgree; return; }
+      busy(btn, true); $('#cr-msg').textContent = T.loading;
+      api('POST', '/v1/me/consent', { agree: true }).then(function (r) { me.teacher = r.teacher; setMe(me); render(); })
+        .catch(function (e) { busy(btn, false); $('#cr-msg').textContent = errText(e); });
+    });
+  }
   function accountView() {
     app.innerHTML = top('<a href="#/">' + T.back + '</a> · ') + '<section class="tool"><h2>' + T.account + '</h2><p><b>' + esc(me.teacher.name) + '</b><br>' + esc(me.teacher.email) + (me.teacher.school ? '<br>' + esc(me.teacher.school) : '') + '</p>' +
       '<p class="tool-actions"><button type="button" class="btn" id="cr-out">' + T.logout + '</button></p></section>' +
       (me.teacher.google ? '' : '<section class="tool"><h3>' + T.rcNew + '</h3><p>' + T.rcNewLead + '</p><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-rcn">' + T.rcNew + '</button></p>' + msgBox('cr-rcmsg') + '</section>') +
+      '<section class="tool"><h3>' + T.exportH + '</h3><p>' + T.exportLead + '</p><p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-export">' + T.exportGo + '</button></p>' + msgBox('cr-exmsg') + '<p class="tool-mini">' + T.idleNote + '</p></section>' +
       '<section class="tool"><h3>' + T.delAcc + '</h3><p>' + T.delAccLead + '</p><div class="tool-row"><label class="grow">' + T.email + ' <input type="text" id="cr-de" autocomplete="off"></label></div><p class="tool-actions"><button type="button" class="btn btn-outline cr-danger" id="cr-dg">' + T.delAccGo + '</button></p>' + msgBox('cr-msg') + '</section>';
     if (!me.teacher.google) $('#cr-rcn').addEventListener('click', function () {
       var btn = this; if (!window.confirm(T.sureRc)) return;
@@ -1444,6 +1479,17 @@
       api('POST', '/v1/me/recovery', { lang: LANG }).then(function (r) { recoveryView(r.recovery, r.mailed); }).catch(function (e) { busy(btn, false); $('#cr-rcmsg').textContent = errText(e); });
     });
     $('#cr-out').addEventListener('click', function () { api('POST', '/v1/auth/logout').catch(function () {}).then(function () { setMe(null); go('#/'); }); });
+    $('#cr-export').addEventListener('click', function () {
+      var btn = this; busy(btn, true); $('#cr-exmsg').textContent = T.loading;
+      fetch(API + '/v1/me/export', { headers: { Authorization: 'Bearer ' + me.token }, cache: 'no-store' }).then(function (r) {
+        if (!r.ok) throw { error: r.status === 401 ? 'login' : 'server' };
+        return r.blob();
+      }).then(function (b) {
+        var a = el('a'); a.href = URL.createObjectURL(b); a.download = 'lemonmath-du-lieu-cua-toi.json'; d.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
+        $('#cr-exmsg').textContent = '';
+      }).catch(function (e) { $('#cr-exmsg').textContent = errText(e); }).then(function () { busy(btn, false); });
+    });
     $('#cr-dg').addEventListener('click', function () {
       if (!window.confirm(T.sureDelAcc)) return;
       api('DELETE', '/v1/me', { email: $('#cr-de').value }).then(function () { setMe(null); go('#/'); }).catch(function (e) { $('#cr-msg').textContent = e && e.error === 'confirm' ? T.fill : errText(e); });

@@ -39,7 +39,7 @@ Người gửi: `Lemonmath <khong-tra-loi@lemonmath.com>` (biến MAIL_FROM tron
 
 ## Bật đăng nhập bằng Google cho giáo viên
 
-1. Trong [Google Auth Platform](https://console.cloud.google.com/auth/overview), cấu hình màn hình đồng ý cho Lemonmath, chọn đối tượng **External** nếu giáo viên dùng tài khoản Google cá nhân, rồi tạo OAuth client loại **Web application**. Dùng phạm vi `openid`, `email` và `profile`.
+1. Trong [Google Auth Platform](https://console.cloud.google.com/auth/overview), cấu hình màn hình đồng ý cho Lemonmath, chọn đối tượng **External** nếu giáo viên dùng tài khoản Google cá nhân, rồi tạo OAuth client loại **Web application**. Dùng phạm vi `openid` và `email` (từ 09/12/2026 trang không xin `profile`).
 2. Thêm các địa chỉ sau vào **Authorized redirect URIs**, gồm cả dấu `/` cuối:
    - `https://lemonmath.com/vi/lop-hoc/`
    - `https://lemonmath.com/classroom/`
@@ -48,9 +48,9 @@ Người gửi: `Lemonmath <khong-tra-loi@lemonmath.com>` (biến MAIL_FROM tron
 
 ## Hoạt động thế nào
 
-- **Giáo viên dùng Google** đánh dấu ô đồng ý khi tạo tài khoản rồi chọn Đăng ký bằng Google. Giáo viên có thể nhập tên hiển thị và trường trước khi đăng ký. Nếu bỏ trống tên, Lemonmath dùng tên từ Google. Lần sau, giáo viên chọn Đăng nhập bằng Google và dùng lại tài khoản Google đó. Mỗi email chỉ gắn với một tài khoản Lemonmath. Nếu email đã dùng để tạo tài khoản bằng mật khẩu, giáo viên tiếp tục đăng nhập bằng mật khẩu.
+- **Giáo viên dùng Google** đánh dấu ô đồng ý khi tạo tài khoản rồi chọn Đăng ký bằng Google. Giáo viên nhập tên hiển thị (bắt buộc) và trường trước khi đăng ký; Lemonmath không lấy tên từ Google. Lần sau, giáo viên chọn Đăng nhập bằng Google và dùng lại tài khoản Google đó. Mỗi email chỉ gắn với một tài khoản Lemonmath. Nếu email đã dùng để tạo tài khoản bằng mật khẩu, giáo viên tiếp tục đăng nhập bằng mật khẩu.
 - **Giáo viên dùng email** tạo tài khoản bằng email và mật khẩu. Mật khẩu được băm (PBKDF2, 150.000 vòng) ngay trên trình duyệt; máy chủ chỉ lưu HMAC của bản băm với khóa bí mật PEPPER. Khi tạo tài khoản, giáo viên nhận một **mã khôi phục 12 kí tự** (hiện một lần trên màn hình; khi đã bật email thì gửi kèm vào email đăng kí). Quên mật khẩu: dùng mã khôi phục, hoặc (khi đã bật email) nhận **mã 6 số qua email**, dùng được 15 phút, sai 5 lần thì hủy, tối đa 3 mã mỗi giờ; trang luôn trả lời giống nhau dù email có tài khoản hay không. Trang Tài khoản có nút "Tạo mã khôi phục mới" (mã cũ hết hiệu lực). Sai mật khẩu 8 lần liền thì tài khoản khóa 15 phút.
-- **Lớp**: dán danh sách học sinh (mỗi dòng một em). Mỗi em được một **mã cá nhân 4 chữ số**; giáo viên in phiếu phát cho từng em. Người có mã hoặc đường dẫn bài giao thấy số thứ tự và họ tên học sinh để chọn đúng tên, ví dụ "12. Nguyễn Văn An". Sai mã cá nhân 8 lần thì tên đó khóa trong bài đó, giáo viên bấm "Mở khóa".
+- **Lớp**: dán danh sách học sinh (mỗi dòng một em). Mỗi em được một **mã cá nhân 4 chữ số**; giáo viên in phiếu phát cho từng em. Người có mã hoặc đường dẫn bài giao thấy số thứ tự và tên viết tắt để chọn đúng tên, ví dụ "12. N. V. An" (từ 09/12/2026; trước đó là họ tên đầy đủ). Sai mã cá nhân 8 lần thì tên đó khóa trong bài đó, giáo viên bấm "Mở khóa".
 - **Hai loại bài, hai mục đích** (chủ dự án yêu cầu 20/11/2026: tách rõ đặc trưng và ý nghĩa):
 
   | | Bài tập về nhà (`mode: home`) | Bài kiểm tra (`mode: test`) |
@@ -76,6 +76,17 @@ Người gửi: `Lemonmath <khong-tra-loi@lemonmath.com>` (biến MAIL_FROM tron
 - **Xem đề dạng PDF** (01/12/2026, chủ dự án yêu cầu: giao bài xong, thầy cô phải thấy ngay đề vừa tạo và tải được bản PDF): trang vừa giao (#/bai/<mã>/gui) hiện, dưới hộp "Gửi cho học sinh", đề + "Đáp án và lời giải" (đáp án, bài học, mức độ và lời giải từng câu) dàn thành trang A4 đúng như file PDF; nút "Tải PDF: Đề và đáp án / Chỉ đề" và "In". Số câu trùng bảng kết quả (thứ tự gốc; mỗi em vẫn nhận thứ tự trộn riêng). Lần sau mở bài: nút "📄 Xem đề (PDF)". PDF làm ngay trên máy giáo viên (assets/paper.js), không gửi gì lên máy chủ.
 - **Dữ liệu**. Bài giao và bài làm tự xóa 30 ngày sau giờ đóng (cron Worker chạy 02:17 giờ Việt Nam). Cơ sở dữ liệu giữ riêng tên bài, hạn nộp, điểm và trạng thái nộp phục vụ báo cáo Excel đến hết năm dương lịch kế tiếp. Xóa lớp hay xóa tài khoản sẽ xóa dữ liệu đi kèm.
 
+## Dữ liệu cá nhân (09/12/2026)
+
+Theo Luật Bảo vệ dữ liệu cá nhân 2025 và Nghị định 356/2025 (chi tiết ở trang Bảo mật và trang Điều khoản dành cho thầy cô /vi/dieu-khoan-giao-vien/):
+
+- **Bằng chứng đồng ý.** Đăng ký (mật khẩu hay Google) phải có `agree: true`; máy chủ lưu `consent_ver` (= CONSENT_VER trong api/src/index.js, ngày của bản điều khoản) và `consent_at`. Tài khoản chưa đồng ý bản hiện hành: mọi API lớp học trả `428 need_consent`, trang hiện "Điều khoản đã được cập nhật", giáo viên đánh dấu rồi `POST /v1/me/consent`. Tài khoản, tải dữ liệu, xoá tài khoản, mã khôi phục vẫn dùng được khi chưa đồng ý.
+- **Trang làm bài chỉ hiện tên viết tắt** "12. N. V. An"; họ tên đầy đủ chỉ giáo viên thấy. Bài không bắt mã cá nhân thì trang chỉ nhận tên gọi ("An").
+- **Tên không được kèm** số điện thoại, ngày sinh, email, địa chỉ web (lỗi `private_in_name`).
+- **Tải dữ liệu của tôi**: `GET /v1/me/export` (JSON: tài khoản, lớp, học sinh, bài giao, bài làm, điểm báo cáo).
+- **Tài khoản bỏ không**: `seen_at` cập nhật mỗi ngày dùng; cron 19:47 UTC gửi email (song ngữ) khi 23 tháng không dùng, xoá sau 30 ngày nếu vẫn không đăng nhập. Đăng nhập lại xoá cảnh báo (`warned_at`).
+- **Google** chỉ xin `openid email` (không lấy tên, ảnh). Màn hình đồng ý trên Google Cloud có thể bỏ phạm vi `profile`.
+
 ## Giới hạn gói miễn phí của Cloudflare
 
 Workers Free: 100.000 lượt gọi mỗi ngày, 10 ms CPU mỗi lượt. D1 Free: 5 triệu dòng đọc và 100.000 dòng ghi mỗi ngày, 5 GB. Một lớp 40 em làm một bài khoảng 3.000 lượt gọi và 1.500 dòng ghi, nên mỗi ngày đủ cho khoảng 30 lượt lớp làm bài. Vượt mức thì nâng lên Workers Paid (5 USD/tháng).
@@ -87,11 +98,12 @@ cd api && npm ci
 printf 'PEPPER="local-dev-pepper-0123456789abcdef"\nALLOW_LOCALHOST="1"\nRESEND_API_KEY="re_local_test_key"\nMAIL_DEBUG="1"\n' > .dev.vars   # MAIL_DEBUG chỉ dùng ở máy: trả mã 6 số trong phản hồi
 npx wrangler d1 migrations apply lemonmath --local
 npx wrangler dev --local --port 8787          # cửa sổ 1
-node test/api.test.mjs                         # cửa sổ 2: 86 phép thử (gồm cả mã học tập của học sinh)
+node test/api.test.mjs                         # cửa sổ 2: NN phép thử (gồm cả mã học tập của học sinh)
+node --test test/privacy.test.mjs              # không cần worker: đồng ý, tên viết tắt, tải dữ liệu, tài khoản bỏ không, phòng quên đóng
 cd .. && API_URL=http://127.0.0.1:8787 npm run build && node tools/serve.js   # rồi mở http://localhost:8000/vi/lop-hoc/
 ```
 
-Thêm bảng hoặc cột: tạo file mới api/migrations/000N_<tên>.sql (đã có 0001 khởi tạo, 0002 email, 0003 số lần rời trang, 0004 học sinh tự nhập tên, 0005 mã học tập (journeys) và bảng đếm rate; không sửa file cũ); workflow tự áp dụng.
+Thêm bảng hoặc cột: tạo file mới api/migrations/000N_<tên>.sql (đã có 0001 khởi tạo, 0002 email, 0003 số lần rời trang, 0004 học sinh tự nhập tên, 0005 mã học tập (journeys) và bảng đếm rate, … 0021 bằng chứng đồng ý, seen_at, live_rooms; không sửa file cũ); workflow tự áp dụng.
 
 ## Việc tiếp theo (theo tài liệu nghiên cứu, chưa làm)
 

@@ -14,7 +14,7 @@ async function call(path, body, status = 200) {
 }
 
 async function newCode() {
-  const { code } = await call('new', { data: {} });
+  const { code } = await call('new', { consent: true, data: {} });
   created.push(code);
   return code;
 }
