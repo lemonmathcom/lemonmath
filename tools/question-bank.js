@@ -8,6 +8,7 @@ const { esc, LEVELS, parseQuiz, render, optCols } = require('./render.js');
 const documentParts = require('../assets/document-parts.js');
 const { mascot } = require('./art.js');
 const { browserQrcode } = require('./browser-qrcode.js');
+const { figureProblem, imageSources, checkImages, uncheckedImages } = require('./figure-rules.js');
 const library = require('../data/library.json');
 const { onlineWorksheets, onlineWorksheetUrl, onlineWorksheetCredit } = require('./library.js');
 const { dropboxSourceUrl } = require('./library-dropbox.js');
@@ -572,7 +573,8 @@ function onlineWorksheetBank(sheet) {
 }
 
 function renderOnlineWorksheet(sheet) {
-  const questions = sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex'));
+  // a question whose figure is missing is left out of the page too (numbers close up: Câu 1, 2, … by position)
+  const questions = sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex')).filter((q) => !figureProblem(q));
   const credit = onlineWorksheetCredit(sheet);
   const sourceUrl = dropboxSourceUrl(sheet.sourcePath);
   const groups = documentParts.group(questions);
@@ -805,7 +807,7 @@ function generatedQuestions(grades) {
   return { questions, titles };
 }
 
-function buildQuestionBank(grades) {
+function gatherQuestionBank(grades) {
   const papers = Object.fromEntries(library.filter((row) => row.loai === 'de-thi').map((paper) => [paper.ma, paper]));
   const codes = new Set(sources.map((source) => source.code));
   if (sources.length !== codes.size || codes.size !== Object.keys(papers).length ||
@@ -829,12 +831,28 @@ function buildQuestionBank(grades) {
   const fromGenerator = generatedQuestions(grades);
   const fromOutlines = outlineQuestions(grades);
   Object.assign(fromLessons.titles, fromLemonmath.titles, fromGenerator.titles, fromOutlines.titles);
-  const questions = [...practicalQuestions(exams, libraryByCode), ...challengeQuestions(libraryByCode),
+  const gathered = [...practicalQuestions(exams, libraryByCode), ...challengeQuestions(libraryByCode),
     ...exams, ...reviewQuestions(exams, libraryByCode),
     ...sourceQuestions(archive, 'archive'), ...sourceQuestions(package1300, 'worksheet'),
     ...supplementQuestions(libraryByCode), ...online.flatMap((bank) => sourceQuestions(bank, 'worksheet')),
     ...fromLessons.questions, ...fromLemonmath.questions, ...fromOutlines.questions, ...fromGenerator.questions]
     .sort((a, b) => a.grade - b.grade);
+  return { gathered, publishedLessons, libraryByCode, fromLessons, fromLemonmath, fromOutlines, fromGenerator };
+}
+
+/* Every picture of every gathered question (for the network check of figures, tools/figure-rules.js). */
+const questionImages = (questions) => questions.flatMap((q) =>
+  [q.prompt, ...q.options, q.explanation, q.answerHtml].flatMap(imageSources));
+
+// A question whose figure is missing (named in the text but absent, or a picture that no longer exists) is taken
+// out of the bank, and so out of the teacher tools built from it (09/12/2026, chủ dự án yêu cầu).
+function finishQuestionBank({ gathered, publishedLessons, libraryByCode, fromLessons, fromLemonmath, fromOutlines, fromGenerator }) {
+  const questions = [], missingFigures = [];
+  for (const question of gathered) {
+    const why = figureProblem(question);
+    if (why) missingFigures.push({ code: question.code, anchor: question.anchor, sourceKind: question.sourceKind || '', why });
+    else questions.push(question);
+  }
   const lessons = {};
   for (const question of questions) {
     if (!question.answerHtml && question.answers.some((answer) => answer.includes('$'))) {
@@ -855,19 +873,26 @@ function buildQuestionBank(grades) {
   const counts = {
     papers: new Set(questions.filter((row) => !['lesson', 'generated'].includes(row.sourceKind)).map((row) => row.code)).size,
     lessons: Object.keys(fromLessons.titles).length, questions: questions.length, lemonmath: fromLemonmath.questions.length,
-    outlines: fromOutlines.questions.length, generated: fromGenerator.questions.length, skippedLessonQuestions: fromLessons.skipped
+    outlines: fromOutlines.questions.length, generated: fromGenerator.questions.length, skippedLessonQuestions: fromLessons.skipped,
+    missingFigures: missingFigures.length
   };
-  return { papers: titles, questions, lessons, counts };
+  return { papers: titles, questions, lessons, counts, missingFigures, unchecked: uncheckedImages(questions).size };
 }
 
-function writeQuestionBank(out, grades) {
-  const bank = buildQuestionBank(grades);
+/* Synchronous: pictures elsewhere count as found unless an earlier network check of this build said otherwise. */
+const buildQuestionBank = (grades) => finishQuestionBank(gatherQuestionBank(grades));
+
+async function writeQuestionBank(out, grades) {
+  const gathered = gatherQuestionBank(grades);
+  await checkImages(questionImages(gathered.gathered));
+  const bank = finishQuestionBank(gathered);
+  const { missingFigures, unchecked, ...shown } = bank;   // the list of dropped questions is for the build log only
   const assets = path.join(out, 'assets');
-  const data = JSON.stringify(bank);
+  const data = JSON.stringify(shown);
   if (Buffer.byteLength(data) <= 8 * 1024 * 1024) {
     fs.writeFileSync(path.join(assets, 'question-bank-data.json'), data);
   } else {
-    const { questions, ...index } = bank;
+    const { questions, ...index } = shown;
     const questionFiles = [];
     for (let i = 0; i < questions.length; i += 500) {
       const group = JSON.stringify(questions.slice(i, i + 500));

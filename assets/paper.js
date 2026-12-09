@@ -24,14 +24,18 @@
     making: function (i, n) { return 'Đang tạo file PDF: trang ' + i + '/' + n + '…'; },
     done: '✓ Đã tạo file PDF. Xem trong mục Tải xuống của máy.', fail: 'Chưa tạo được file PDF (có thể do mất mạng). Thầy cô bấm "In" rồi chọn "Lưu dưới dạng PDF" cũng được.',
     zoom: 'Trên điện thoại, chụm hai ngón tay để phóng to trang, hoặc tải file PDF về để xem rõ hơn.',
-    pagesL: 'Các trang của đề'
+    pagesL: 'Các trang của đề',
+    missing: function (list) { return '⚠ Chưa tải được hình của ' + list + '. Chưa thể tải PDF, Word hay in để đề không bị thiếu hình. Thầy cô kiểm tra mạng rồi bấm "Thử lại", hoặc bỏ câu đó khỏi đề.'; },
+    retry: '↻ Thử lại', missingImg: 'Chưa tải được hình', question: 'câu', and: ' và '
   } : {
     pdf: '⬇ Download PDF', print: '🖨 Print', both: 'Test and answers', test: 'Test only', one: function (k) { return k === 'pdf' ? '⬇ Download the PDF' : '🖨 Print'; },
     laying: 'Laying out the pages…', count: function (a, b) { return b ? 'Test ' + a + (a === 1 ? ' page' : ' pages') + ' · answers ' + b + (b === 1 ? ' page' : ' pages') + ' (A4)' : a + (a === 1 ? ' A4 page' : ' A4 pages'); },
     making: function (i, n) { return 'Making the PDF: page ' + i + ' of ' + n + '…'; },
     done: '✓ PDF ready. Look in your Downloads.', fail: 'The PDF could not be made (perhaps you are offline). Press "Print" and choose "Save as PDF" instead.',
     zoom: 'On a phone, pinch to zoom into a page, or download the PDF to read it more easily.',
-    pagesL: 'Pages of the test'
+    pagesL: 'Pages of the test',
+    missing: function (list) { return '⚠ A picture of ' + list + ' could not be loaded. PDF, Word and printing are paused so the test is never missing a picture. Check your connection and press "Try again", or take that question out.'; },
+    retry: '↻ Try again', missingImg: 'Picture not loaded', question: 'question', and: ' and '
   };
   function el(tag, cls, html) { var e = d.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -112,6 +116,84 @@
     });
   }
 
+  /* Pictures. The PDF is a picture of each page (html2canvas), and html2canvas can only copy a picture its server lets
+     other sites read (CORS). Questions taken from Word keep their figures on tai-lieu.lemonmath.com (R2, no CORS), so
+     those figures came out as blank boxes in the PDF while the screen showed them (09/12/2026, ảnh chủ dự án gửi).
+     Now every picture from another site is fetched through the site's API (/v1/worksheet-image, as the Question bank
+     sheets do) and shown from a local blob: copy, and every picture must be fully loaded before a page is laid out,
+     drawn, printed or put into Word. A picture that still fails after two tries pauses PDF, Word and printing and is
+     marked on the page with its question named, instead of a file with a hole in it. */
+  var copies = {};                       // address -> Promise of a blob: address, for the life of the page
+  function apiBase() { var m = d.querySelector('meta[name="lm-api"]'); return m && m.content ? m.content.replace(/\/+$/, '') : ''; }
+  function fetchPicture(src, tries) {
+    return fetch(src, { credentials: 'omit' }).then(function (r) {
+      if (!r.ok) throw new Error('picture ' + r.status);
+      return r.blob();
+    }).then(function (b) {
+      if (!b.size || !/^image\//.test(b.type || 'image/')) throw new Error('not a picture');
+      return b;
+    }).catch(function (e) {
+      if (tries > 1) return wait(700).then(function () { return fetchPicture(src, tries - 1); });
+      throw e;
+    });
+  }
+  function localCopy(address) {
+    if (!copies[address]) {
+      var u = new URL(address, location.href), src = u.href, api = apiBase();
+      if (u.hostname === 'tai-lieu.lemonmath.com' && api) src = api + '/v1/worksheet-image?path=' + encodeURIComponent(u.pathname);
+      copies[address] = fetchPicture(src, 2).then(function (b) { return URL.createObjectURL(b); });
+      copies[address].catch(function () { delete copies[address]; });   // asked again on "Try again"
+    }
+    return copies[address];
+  }
+  function decoded(image) {
+    var ok = function () { return image.complete && image.naturalWidth > 0; };
+    if (ok()) return Promise.resolve(true);
+    var p = image.decode ? image.decode() : new Promise(function (res, rej) { image.onload = res; image.onerror = rej; });
+    return p.then(ok, function () { return wait(30).then(ok); });
+  }
+  // resolves with the pictures that could not be loaded
+  function loadPictures(images) {
+    return Promise.all(images.map(function (image) {
+      image.loading = 'eager';
+      var raw = image.getAttribute('data-lp-src') || image.getAttribute('src') || '';
+      if (!raw || /^(data|blob):/.test(raw)) return decoded(image).then(function (ok) { return ok ? null : image; });
+      var u;
+      try { u = new URL(raw, location.href); } catch (e) { return image; }
+      var foreign = /^https?:$/.test(u.protocol) && u.origin !== location.origin;
+      var ready = foreign ? localCopy(u.href).then(function (blob) {
+        image.setAttribute('data-lp-src', u.href);
+        image.removeAttribute('srcset');
+        image.src = blob;
+        return decoded(image);
+      }) : decoded(image).then(function (ok) {
+        if (ok) return true;
+        image.src = u.href;                                   // one more try for a picture of this site
+        return decoded(image);
+      });
+      return ready.then(function (ok) { return ok ? null : image; }, function () { return image; });
+    })).then(function (failed) { return failed.filter(Boolean); });
+  }
+  // "câu 6 (phần I)": the question a picture belongs to, for the message (read before the blocks go onto pages)
+  function questionOf(image, stage) {
+    var block = image;
+    while (block.parentElement && block.parentElement !== stage) block = block.parentElement;
+    var m = /(?:Câu|Question)\s*(\d+)/i.exec((block.querySelector('.tq-stem b') || block).textContent);
+    if (!m) return '';
+    var part = '';
+    for (var p = block.previousElementSibling; p && !part; p = p.previousElementSibling) {
+      if (!p.matches('.tq-part, [data-kwn], .lm-doc-part, h3')) continue;
+      var r = /(?:PHẦN|PART)\s+([IVX]+)/i.exec(p.textContent);
+      part = r ? r[1] : ' ';
+    }
+    return T.question + ' ' + m[1] + (part.trim() ? ' (' + (vi ? 'phần ' : 'part ') + part + ')' : '');
+  }
+  function markMissing(image) {
+    image.classList.add('lp-miss');
+    image.alt = T.missingImg;
+    image.title = T.missingImg;
+  }
+
   function layout(docs, settings, options) {
     var language = options.language || d.documentElement.lang;
     var kind = options.kind || 'test';
@@ -139,9 +221,16 @@
     });
     drawMath(stage);
     var images = Array.from(stage.querySelectorAll('img'));
-    images.forEach(function (image) { image.loading = 'eager'; });
     void stage.offsetHeight;
-    return Promise.all([fontsReady(), Promise.allSettled(images.map(function (image) { return image.decode(); }))]).then(function () {
+    var missing = [];
+    return Promise.all([fontsReady(), loadPictures(images)]).then(function (res) {
+      missing = res[1];
+      var names = [];
+      missing.forEach(function (image) {
+        var q = questionOf(image, stage);
+        if (q && names.indexOf(q) < 0) names.push(q);
+        markMissing(image);
+      });
       fitOptions(stage);
       col.remove();
       var all = [];
@@ -174,7 +263,8 @@
         return footer.ready;
       });
       return Promise.all(assets).then(function () {
-        return { host: host, pages: all.map(function (x) { return x.p; }), sections: nodes.map(function (blocks, i) { return { blocks: blocks, key: docs[i].key }; }) };
+        return { host: host, pages: all.map(function (x) { return x.p; }), sections: nodes.map(function (blocks, i) { return { blocks: blocks, key: docs[i].key }; }),
+          missing: missing.length ? (names.length ? names.slice(0, 4).join(', ') + (names.length > 4 ? '…' : '') : missing.length + ' ' + T.question) : '' };
       });
     });
   }
@@ -191,8 +281,9 @@
         say(T.making(i + 1, pages.length));
         var pg = pages[i].cloneNode(true); pg.style.transform = 'none';
         host.textContent = ''; host.appendChild(pg);
-        var logos = Array.from(pg.querySelectorAll('.lm-doc-brand img, .lm-doc-footer img'));
-        return Promise.all(logos.map(function (logo) { return logo.decode(); })).then(function () {
+        var pictures = Array.from(pg.querySelectorAll('img'));
+        return Promise.all(pictures.map(decoded)).then(function (loaded) {
+          if (loaded.indexOf(false) >= 0) throw new Error('A picture of page ' + (i + 1) + ' is not loaded');
           return L.shot(pg, {
             scale: SCALE, backgroundColor: '#ffffff', logging: false, useCORS: true, windowWidth: 1280, windowHeight: 1800, scrollX: 0, scrollY: 0,
             ignoreElements: function (element) { return element.parentElement === d.body && element !== host; },
@@ -228,7 +319,10 @@
     d.head.appendChild(st); d.body.appendChild(area); d.documentElement.classList.add('lp-printing');
     var done = function () { d.title = previousTitle; d.documentElement.classList.remove('lp-printing'); area.remove(); st.remove(); window.removeEventListener('afterprint', done); };
     window.addEventListener('afterprint', done);
-    setTimeout(function () { window.print(); setTimeout(function () { if (d.documentElement.classList.contains('lp-printing') && !window.matchMedia('print').matches) done(); }, 1500); }, 50);
+    // the copies' pictures (local blob: copies) must be drawn before the print dialog takes its snapshot
+    Promise.all(Array.from(area.querySelectorAll('img')).map(function (image) { image.loading = 'eager'; return decoded(image); })).then(function () {
+      setTimeout(function () { window.print(); setTimeout(function () { if (d.documentElement.classList.contains('lp-printing') && !window.matchMedia('print').matches) done(); }, 1500); }, 50);
+    });
   }
 
   function make(o) {
@@ -244,9 +338,9 @@
     };
     var view = el('section', 'lp-view', '<div class="lp-bar">' + group('pdf') + group('word') + group('print') + '</div><p class="lp-info" aria-live="polite">' + T.laying + '</p><p class="lp-zoom" hidden>' + T.zoom + '</p><div class="lp-pages" role="region" aria-label="' + esc(T.pagesL) + '"></div>');
     var box = view.querySelector('.lp-pages'), info = view.querySelector('.lp-info'), zoom = view.querySelector('.lp-zoom');
-    var pages = [], sections = [], pageW = 0, busy = false, updating = true, revision = 0, timer;
+    var pages = [], sections = [], pageW = 0, busy = false, updating = true, revision = 0, timer, missing = '';
     var buttons = Array.from(view.querySelectorAll('[data-lp]'));
-    var syncButtons = function () { buttons.forEach(function (b) { b.disabled = busy || updating || !pages.length; }); };
+    var syncButtons = function () { buttons.forEach(function (b) { b.disabled = busy || updating || !pages.length || !!missing; }); };
     var say = function (t) { info.textContent = t; };
     var summary = function () { var k = pages.filter(function (p) { return p.hasAttribute('data-key'); }).length; return T.count(pages.length - k, k); };
     var fit = function () {
@@ -264,13 +358,21 @@
         if (request !== revision) { r.host.remove(); return pages; }
         pages = r.pages;
         sections = r.sections;
+        missing = r.missing;
         box.replaceChildren();
         pages.forEach(function (p) { var s = el('div', 'lp-slot'); s.appendChild(p); box.appendChild(s); });
         r.host.remove();
         fit();
         updating = false;
         syncButtons();
-        if (!busy) say(summary());
+        info.classList.toggle('lp-warn', !!missing);
+        if (missing) {
+          info.textContent = T.missing(missing) + ' ';
+          var again = el('button', 'btn btn-outline lp-retry', T.retry);
+          again.type = 'button';
+          again.addEventListener('click', function () { again.disabled = true; queueRefresh(documentTools.settings()); });
+          info.appendChild(again);
+        } else if (!busy) say(summary());
         return pages;
       });
     }
@@ -293,7 +395,7 @@
     });
     view.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('[data-lp]') : null;
-      if (!b || b.disabled || busy || !pages.length) return;
+      if (!b || b.disabled || busy || !pages.length || missing) return;
       var testOnly = b.getAttribute('data-w') === 'test';
       var list = testOnly ? pages.filter(function (p) { return !p.hasAttribute('data-key'); }) : pages;
       var action = b.getAttribute('data-lp');

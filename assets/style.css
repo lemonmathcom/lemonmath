@@ -830,6 +830,10 @@ body.menu-open .install-bar { display: none; }
 .lp-page .tq-opts { align-items: baseline; } .lp-page .tq-opts.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } .lp-page .tq-opts.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .lp-page table:not(.tq-tf) { border-collapse: collapse; margin: 4px 0; display: table; width: auto; } .lp-page table:not(.tq-tf) th, .lp-page table:not(.tq-tf) td { border: 1px solid #888; padding: 2px 8px; text-align: center; }
 .lp-page img, .lp-page svg:not(.katex *) { max-width: 100%; height: auto; }   /* KaTeX's svg (roots, arrows) keeps KaTeX's height */
+/* a picture that could not be loaded (assets/paper.js loadPictures): marked on the page; PDF, Word and printing wait */
+.lp-page img.lp-miss { display: inline-block; min-width: 40mm; min-height: 18mm; outline: 2px dashed #c62828; outline-offset: 2px; background: #fdecea; color: #c62828; font: 700 10pt/1.3 system-ui, sans-serif; }
+.lp-info.lp-warn { color: #b71c1c; }
+.lp-info .lp-retry { margin: .3em 0 0 .3em; font-size: .9rem; }
 .lp-page .tq-head { margin-bottom: 4px; }
 .lp-page .lm-doc-paper-head { margin-bottom: 1mm; padding-bottom: 0; }
 .lp-page .tq-fields { display: grid; grid-template-columns: minmax(0, 1fr) 44mm; gap: 0; text-align: left; font-weight: bold; }

@@ -104,9 +104,18 @@ async function imageFile(node, proxy) {
       source = new URL(proxy, document.baseURI);
       source.searchParams.set('path', url.pathname);
     }
-    const response = await fetch(source, { signal: AbortSignal.timeout(25000) });
-    if (!response.ok) throw new Error('Could not download a document image');
-    blob = await response.blob();
+    // one more try after a short wait: a figure must never be dropped from the file because of one network hiccup
+    for (let attempt = 0; ; attempt++) {
+      try {
+        const response = await fetch(source, { signal: AbortSignal.timeout(25000) });
+        if (!response.ok) throw new Error('Could not download a document image');
+        blob = await response.blob();
+        break;
+      } catch (error) {
+        if (attempt) throw error;
+        await new Promise((resolve) => setTimeout(resolve, 700));
+      }
+    }
   }
   const url = URL.createObjectURL(blob);
   try {

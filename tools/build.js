@@ -32,6 +32,7 @@ const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorkshee
 const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-preview.js');
 const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
+const { missingFigure } = require('./figure-rules.js');
 const practiceBank = require('./practice-bank.js');
 const { journeyDiagnostic } = require('./journey-diagnostic.js');
 const { examBankPages, examBankTitle, examTopicPools, examGeneratedPools, schoolGeneratedPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
@@ -978,7 +979,11 @@ function aboutPage(lang, page, dirFn) {
  * holds that chapter's questions, so a live class test only makes students download the chapters it uses.
  */
 const BANK_FIXED = /\b(cả|both|all of|none of|neither|either|above)\b|[A-D]\s*(và|and|hoặc|or|,)\s*[A-D]\b|đáp án|phương án|(ý|câu|khẳng định) trên|option/i;
-const BANK_CONTEXT = /câu (hỏi )?(trên|trước|\d)|(ở|nói|kể|nêu) trên|(bảng|hình|mẫu số liệu|dữ liệu|đề bài|bài toán) (ở )?(trên|trước)|previous|preceding|above|earlier|question \d|same (data|table|situation)/i;
+const CONTEXT_WORDS = /câu (hỏi )?(trên|trước|\d)|(ở|nói|kể|nêu) trên|(bảng|hình|mẫu số liệu|dữ liệu|đề bài|bài toán) (ở )?(trên|trước)|previous|preceding|above|earlier|question \d|same (data|table|situation)/i;
+// A lesson question taken out of its lesson (teacher bank, practice, arena, journey check) must not lean on another
+// question nor on a chart, table or figure that only the lesson shows ("theo biểu đồ trên", "như hình vẽ" without a
+// picture in the question itself; tools/figure-rules.js, 09/12/2026). Same .test() shape as the old regular expression.
+const BANK_CONTEXT = { test: (q) => CONTEXT_WORDS.test(q) || !!missingFigure(q) };
 function writeBank(lang, questionBank) {
   const dir = teachersDir(lang);
   const extra = lang === 'vi' && questionBank ? { ...teacherBankItems(questionBank, BANK_FIXED), titles: questionBank.papers } : null, used = new Set();
@@ -1708,6 +1713,20 @@ function report() {
   }
 }
 
+/* Questions left out of the bank because their figure is missing (tools/figure-rules.js): listed in the build log so
+   the owner can see them; nothing is published about them. */
+function figureReport(bank) {
+  const list = bank.missingFigures || [];
+  if (list.length) {
+    const byKind = {};
+    list.forEach((x) => { byKind[x.sourceKind || 'de-thi'] = (byKind[x.sourceKind || 'de-thi'] || 0) + 1; });
+    console.log('Ngân hàng câu hỏi: bỏ ' + list.length + ' câu thiếu hình (' + Object.entries(byKind).map(([k, n]) => k + ' ' + n).join(', ') + '):');
+    list.slice(0, 60).forEach((x) => console.log('  - ' + x.code + '#' + x.anchor + ': ' + x.why));
+    if (list.length > 60) console.log('  … và ' + (list.length - 60) + ' câu nữa.');
+  }
+  if (bank.unchecked) warn('Ngân hàng câu hỏi: chưa kiểm được ' + bank.unchecked + ' hình qua mạng (mất mạng hoặc LM_FIGURE_CHECK=0); các câu đó vẫn được giữ.');
+}
+
 async function main() {
   loadLessons();
   const about = {}, privacy = {}, terms = {}, contact = {};
@@ -1721,7 +1740,8 @@ async function main() {
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
   copyAssets();
-  const questionBank = writeQuestionBank(OUT, grades);
+  const questionBank = await writeQuestionBank(OUT, grades);
+  figureReport(questionBank);
 
   LANGS.forEach((lang) => {
     homePage(lang);

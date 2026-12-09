@@ -8,7 +8,8 @@
   print.after(tools.footerToggle());
   print.addEventListener('click', async () => {
     await Promise.all([document.fonts?.ready, tools.pageFooterReady()]);
-    window.print();
+    // lmPrint (assets/site.js) loads the lazy pictures first, so no figure prints as an empty box
+    (window.lmPrint || window.print)();
   });
   const oldHeading = sheet.querySelector('.ws-head');
   const title = sheet.querySelector('h1');

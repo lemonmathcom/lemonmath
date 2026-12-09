@@ -175,8 +175,14 @@ module.exports = ({ G, ri, pick, N, fr, round }) => {
     const title = hundredGrid
       ? 'Một ' + (step === 1 ? 'hàng' : 'cột') + ' của bảng số từ 1 đến 100 có các ô dưới đây'
       : 'Các vạch trên tia số được chia đều như hình';
+    // "như hình" needs the picture itself (12/2026: a question that names a figure it does not show is dropped
+    // from the bank, tools/figure-rules.js): five evenly spaced ticks, the missing one marked "?".
+    const ray = hundredGrid ? '' : svg('Tia số có năm vạch chia đều, một vạch ghi dấu hỏi', 316, 58,
+      line(8, 22, 300, 22) + '<polygon points="308,22 298,17 298,27" fill="currentColor"/>' +
+      values.map((v, i) => line(34 + i * 62, 14, 34 + i * 62, 30) +
+        text(34 + i * 62, 50, i === missing ? '?' : N(v))).join(''));
     return number('Điền số vào vị trí còn trống', title + '. Điền số vào dấu hỏi ' +
-      values.map((v,i) => i === missing ? '$?$' : n(v)).join(' – ') + '.',
+      values.map((v,i) => i === missing ? '$?$' : n(v)).join(' – ') + '.' + ray,
     value, 'Mỗi bước hơn bước trước ' + n(step) + '. Số ở dấu hỏi là ' + n(value) + '.', values);
   }
 
