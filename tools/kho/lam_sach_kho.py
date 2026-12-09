@@ -176,6 +176,9 @@ def clean_one(src_path, dst_path, title, name=''):
         if lost > max(3, 0.01 * sum(before.values())):
             raise ValueError(f'word: mất {lost} chữ trong bài (vd. {" ".join(list(missing)[:6])})')
         if e == 'doc':
+            # converting an old .doc (MathType equations, layout) is only worth it when something had to go
+            if not any(k for k in stats if not k.startswith('chân trang mới')):
+                raise ValueError('doc: không có đầu/chân trang hay chữ của trang khác cần bỏ, giữ bản .doc gốc')
             stats['đổi .doc sang .docx'] = 1
         return stats, who
     raise ValueError(f'{e}: chưa làm sạch định dạng này')

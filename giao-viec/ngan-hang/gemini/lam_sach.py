@@ -776,6 +776,10 @@ def clean_docx(src, dst, title, fallback_credit):
                     parent = hl.getparent()
                     idx = parent.index(hl)
                     for k, r in enumerate([c for c in hl if c.tag == qn('w:r')]):
+                        # plain text again: drop the blue underlined "Hyperlink" character style
+                        for st in r.findall(qn('w:rPr') + '/' + qn('w:rStyle')):
+                            if (st.get(qn('w:val')) or '').lower().startswith('hyperlink'):
+                                st.getparent().remove(st)
                         parent.insert(idx + k, r)
                     parent.remove(hl)
                     stats['liên kết tới trang web chia sẻ'] += 1
