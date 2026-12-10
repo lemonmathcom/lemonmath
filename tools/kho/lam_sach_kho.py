@@ -39,6 +39,7 @@ ORIGIN = 'https://kho-goc.lemonmath.com/tai-lieu/'
 BUCKET = 'lemonmath-tailieu'          # kho-goc.lemonmath.com
 SRC_ROOT = 'kho-dropbox/'
 CLEAN_ROOT = 'kho-dropbox-sach/'
+XEM_ROOT = 'kho-dropbox-xem/'      # Word previews (xem-truoc-word.yml)
 MIME = {'pdf': 'application/pdf', 'doc': 'application/msword',
         'docx': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}
 TODAY = dt.date.today().isoformat()
@@ -224,6 +225,20 @@ def main(argv):
                 del clean[row['path']]
                 save_map('library-dropbox-clean.json', clean)
                 changed = True
+            # Word previews (tai-lieu/kho-dropbox-xem/, made by xem-truoc-word.yml) of removed files: checked on
+            # every run, because a preview run that started before the removal can still upload one
+            xem = []
+            if row.get('goc_bytes'):
+                xem.append(f'{XEM_ROOT}goc/{row["path"]}.{row["goc_bytes"]}.pdf')
+            if row.get('sach') and row.get('sach_bytes'):
+                xem.append(f'{XEM_ROOT}sach/{row["sach"]}.{row["sach_bytes"]}.pdf')
+            for k in xem:
+                try:
+                    if curl(ORIGIN + quote(k, safe='/') + f'?v={uuid4().hex}', head=True)[0] == '200':
+                        wrangler('delete', f'{BUCKET}/tai-lieu/{k}')
+                        lines.append(f'ĐÃ XOÁ  bản xem trước {k}')
+                except Exception as err:  # noqa: BLE001
+                    lines.append(f'LỖI XOÁ bản xem trước {k}: {err}')
             if row.get('da_xoa'):
                 continue
             keys = [SRC_ROOT + row['path']] + ([CLEAN_ROOT + row['sach']] if row.get('sach') else [])

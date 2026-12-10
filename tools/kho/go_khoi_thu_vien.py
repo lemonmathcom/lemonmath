@@ -51,7 +51,16 @@ def main(listfile, note):
     go = json.loads((DATA / 'library-dropbox-go.json').read_text('utf-8'))
     have = {r['path'] for r in go['go']}
     go['_ghi_chu'] += ' ' + note
-    go['go'] += [{'path': p, 'sach': gone[p]['path'] if p in gone else None} for p in rm if p not in have]
+    size = dict(files)
+    for p in rm:
+        if p in have:
+            continue
+        row = {'path': p, 'sach': gone[p]['path'] if p in gone else None}
+        if p.lower().endswith(('.doc', '.docx')):   # its Word preview (kho-dropbox-xem/) is deleted too
+            row['goc_bytes'] = size[p]
+            if p in gone:
+                row['sach_bytes'] = gone[p]['bytes']
+        go['go'].append(row)
     (DATA / 'library-dropbox-go.json').write_text(json.dumps(go, ensure_ascii=False, indent=1) + '\n', 'utf-8')
     print(f'Gỡ {len(rm)} tệp ({len(gone)} tệp đã có bản sạch). Danh sách xoá trên R2: {len(go["go"])} tệp.')
 
