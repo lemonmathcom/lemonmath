@@ -29,8 +29,9 @@ on:
 permissions:
   contents: read
 
+# v2 (10/12/2026): own queue, so a run of the old v1 code still going does not hold the new one back
 concurrency:
-  group: xem-truoc-word
+  group: xem-truoc-word-v2
   cancel-in-progress: false
 
 jobs:

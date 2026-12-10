@@ -42,9 +42,9 @@ ROOT = Path(__file__).resolve().parents[2]
 BUCKET = 'lemonmath-tailieu'              # kho-goc.lemonmath.com
 PUBLIC = 'https://kho-goc.lemonmath.com/'
 UA = 'Lemonmath preview maker'
-TIMEOUT = 240                              # seconds for one document
+TIMEOUT = 600                              # seconds for one document (long papers with worked solutions)
 RESTART_EVERY = 120                        # documents per LibreOffice process
-MAX_SHARDS = 4                             # uploads go through the Cloudflare API (~1200 calls / 5 min)
+MAX_SHARDS = 12                            # ~10 files/min per runner; API limit ~1200 calls / 5 min
 
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 V = '{urn:schemas-microsoft-com:vml}'
@@ -310,7 +310,7 @@ def plan(args):
     if args.limit:
         todo = todo[:args.limit]
     Path(args.out).write_text(json.dumps(todo, ensure_ascii=False), 'utf-8')
-    shards = min(MAX_SHARDS, math.ceil(len(todo) / 40)) if todo else 0
+    shards = min(MAX_SHARDS, math.ceil(len(todo) / 60)) if todo else 0
     print(f'{len(jobs)} tệp Word, {len(jobs) - sum(flags)} đã có bản xem trước, lượt này làm {len(todo)} '
           f'({shards} máy)', flush=True)
     if os.environ.get('GITHUB_OUTPUT'):
