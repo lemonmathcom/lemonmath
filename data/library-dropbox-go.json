@@ -393,31 +393,38 @@
   },
   {
    "path": "Tiểu học/180-Days-of-Math-Grade-3.pdf",
-   "sach": null
+   "sach": null,
+   "da_xoa": "2026-12-10"
   },
   {
    "path": "Tiểu học/01 Visual Sequencing 01-20.pdf",
-   "sach": null
+   "sach": null,
+   "da_xoa": "2026-12-10"
   },
   {
    "path": "Tiểu học/02 Action Sequencing.pdf",
-   "sach": null
+   "sach": null,
+   "da_xoa": "2026-12-10"
   },
   {
    "path": "Tiểu học/Sach cho Mit - Ghep file - Final.pdf",
-   "sach": null
+   "sach": null,
+   "da_xoa": "2026-12-10"
   },
   {
    "path": "Lớp 09/TRAC-NGHIEM-TOAN-9-TAP-1.pdf",
-   "sach": "kho-phieu/lop-09/duong-tron/duong-tron-bai-tap-toan-9-co-dap-an.pdf"
+   "sach": "kho-phieu/lop-09/duong-tron/duong-tron-bai-tap-toan-9-co-dap-an.pdf",
+   "da_xoa": "2026-12-10"
   },
   {
    "path": "Lớp 08/Cung co toan 8 tap 1 CT MOI.pdf",
-   "sach": null
+   "sach": null,
+   "da_xoa": "2026-12-10"
   },
   {
    "path": "Lớp 06/nang cao va phat trien toan 6.pdf",
-   "sach": "kho-tai-lieu/lop-06/phan-so/phan-so-chuyen-de-toan-6-747992c0c6.pdf"
+   "sach": "kho-tai-lieu/lop-06/phan-so/phan-so-chuyen-de-toan-6-747992c0c6.pdf",
+   "da_xoa": "2026-12-10"
   }
  ]
 }
