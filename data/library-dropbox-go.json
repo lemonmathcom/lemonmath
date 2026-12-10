@@ -1,5 +1,5 @@
 {
- "_ghi_chu": "10/12/2026: sách in (SGK, SGV, SBT, sách tham khảo thương mại, sách tiếng Anh cho trẻ) gỡ khỏi Thư viện theo quy tắc dự án; file trên R2 (tai-lieu/kho-dropbox/ và bản sạch ở tai-lieu/kho-dropbox-sach/) được xoá bằng workflow lam-sach-kho.yml.",
+ "_ghi_chu": "10/12/2026: sách in (SGK, SGV, SBT, sách tham khảo thương mại, sách tiếng Anh cho trẻ) gỡ khỏi Thư viện theo quy tắc dự án; file trên R2 (tai-lieu/kho-dropbox/ và bản sạch ở tai-lieu/kho-dropbox-sach/) được xoá bằng workflow lam-sach-kho.yml. Thêm 10/12/2026 (chủ dự án đồng ý): 7 tệp sách bài tập tiếng Anh thương mại và phiếu tiếng Anh cho trẻ, sách in hoặc bản đánh máy lại của sách in (Toán 9 Bài tập trắc nghiệm, Củng cố kiến thức Toán 8, Nâng cao và phát triển Toán 6).",
  "go": [
   {
    "path": "Dùng chung/Giới Thiệu Đề Thi Tuyển Sinh Vào Đại Học Năm Học 1997-1998 Đến 2004-2005 Môn Toán Tập 1 - Doãn Minh Cường.pdf",
@@ -390,6 +390,34 @@
    "path": "Tiểu học/Vocabulary-for-kindergarten-full.pdf",
    "sach": null,
    "da_xoa": "2026-12-09"
+  },
+  {
+   "path": "Tiểu học/180-Days-of-Math-Grade-3.pdf",
+   "sach": null
+  },
+  {
+   "path": "Tiểu học/01 Visual Sequencing 01-20.pdf",
+   "sach": null
+  },
+  {
+   "path": "Tiểu học/02 Action Sequencing.pdf",
+   "sach": null
+  },
+  {
+   "path": "Tiểu học/Sach cho Mit - Ghep file - Final.pdf",
+   "sach": null
+  },
+  {
+   "path": "Lớp 09/TRAC-NGHIEM-TOAN-9-TAP-1.pdf",
+   "sach": "kho-phieu/lop-09/duong-tron/duong-tron-bai-tap-toan-9-co-dap-an.pdf"
+  },
+  {
+   "path": "Lớp 08/Cung co toan 8 tap 1 CT MOI.pdf",
+   "sach": null
+  },
+  {
+   "path": "Lớp 06/nang cao va phat trien toan 6.pdf",
+   "sach": "kho-tai-lieu/lop-06/phan-so/phan-so-chuyen-de-toan-6-747992c0c6.pdf"
   }
  ]
 }
