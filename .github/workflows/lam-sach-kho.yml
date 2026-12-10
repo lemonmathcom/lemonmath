@@ -98,10 +98,17 @@ jobs:
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             python3 tools/kho/gop_ket_qua.py "$RUNNER_TEMP/kq" "$base"
+            # files that could not be cleaned are removed from the library and deleted on R2 by the next run
+            # (project owner, 10/12/2026: no need to ask again)
+            python3 tools/kho/go_khoi_thu_vien.py --hold
+            node -e "require('./tools/library-dropbox.js')"
             if git diff --quiet -- data/; then echo "Không có gì mới so với main."; pushed=1; break; fi
             n=$(python3 -c "import json;print(len(json.load(open('data/library-dropbox-clean.json'))))")
-            git add data/library-dropbox-clean.json data/library-dropbox-hold.json data/library-dropbox-go.json
-            git commit -q -m "Thư viện: làm sạch tự động kho Dropbox ($n tệp đã có bản sạch)"
+            g=$(python3 -c "import json;print(sum(1 for r in json.load(open('data/library-dropbox-go.json'))['go'] if not r.get('da_xoa')))")
+            git add data/library-dropbox*.json
+            msg="Thư viện: làm sạch tự động kho Dropbox ($n tệp đã có bản sạch)"
+            if [ "$g" != "0" ]; then msg="$msg, $g tệp không làm sạch được đã gỡ, chờ xoá trên kho"; fi
+            git commit -q -m "$msg"
             if git push -q origin HEAD:main; then pushed=1; break; fi
             sleep 10
           done
@@ -113,5 +120,6 @@ jobs:
           f=[p for p,_ in json.load(open('data/library-dropbox.json'))]
           d={**json.load(open('data/library-dropbox-clean.json')),**json.load(open('data/library-dropbox-downloads.json')),**json.load(open('data/library-dropbox-hold.json'))}
           print(sum(p not in d for p in f))")
-          echo "Còn $left tệp."
-          if [ "$left" != "0" ]; then gh workflow run lam-sach-kho.yml --ref main -f thu=0 -f so_tep=250; fi
+          gone=$(python3 -c "import json;print(sum(1 for r in json.load(open('data/library-dropbox-go.json'))['go'] if not r.get('da_xoa')))")
+          echo "Còn $left tệp, $gone tệp chờ xoá trên kho."
+          if [ "$left" != "0" ] || [ "$gone" != "0" ]; then gh workflow run lam-sach-kho.yml --ref main -f thu=0 -f so_tep=250; fi
