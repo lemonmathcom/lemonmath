@@ -104,7 +104,8 @@ def catalogue():
     titles = dict(load('library-dropbox-classified.json', {}))
     for k, v in load('library-dropbox-titles.json', {}).items():
         titles[k] = {**titles.get(k, {}), **v}
-    todo = [p for p in files if p not in clean and p not in reviewed and p not in hold]
+    gone = {r['path'] for r in load('library-dropbox-go.json', {'go': []})['go']}
+    todo = [p for p in files if p not in clean and p not in reviewed and p not in hold and p not in gone]
     # Codex already reviewed and named the files in targets: those first, then the rest, each in path order
     todo.sort(key=lambda p: (p not in targets, p))
     return files, clean, hold, targets, titles, todo
@@ -213,8 +214,16 @@ def main(argv):
 
     if a.xoa:
         go = load('library-dropbox-go.json', {'go': []})
+        clean = load('library-dropbox-clean.json', {})
         changed = False
         for row in go['go']:
+            # a file removed from the library while a run was cleaning it: drop that cleaned copy too
+            if row['path'] in clean:
+                row['sach'] = row.get('sach') or clean[row['path']]['path']
+                row.pop('da_xoa', None)
+                del clean[row['path']]
+                save_map('library-dropbox-clean.json', clean)
+                changed = True
             if row.get('da_xoa'):
                 continue
             keys = [SRC_ROOT + row['path']] + ([CLEAN_ROOT + row['sach']] if row.get('sach') else [])

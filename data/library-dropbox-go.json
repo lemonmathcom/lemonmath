@@ -1,5 +1,5 @@
 {
- "_ghi_chu": "10/12/2026: sách in (SGK, SGV, SBT, sách tham khảo thương mại, sách tiếng Anh cho trẻ) gỡ khỏi Thư viện theo quy tắc dự án; file trên R2 (tai-lieu/kho-dropbox/ và bản sạch ở tai-lieu/kho-dropbox-sach/) được xoá bằng workflow lam-sach-kho.yml. Thêm 10/12/2026 (chủ dự án đồng ý): 7 tệp sách bài tập tiếng Anh thương mại và phiếu tiếng Anh cho trẻ, sách in hoặc bản đánh máy lại của sách in (Toán 9 Bài tập trắc nghiệm, Củng cố kiến thức Toán 8, Nâng cao và phát triển Toán 6).",
+ "_ghi_chu": "10/12/2026: sách in (SGK, SGV, SBT, sách tham khảo thương mại, sách tiếng Anh cho trẻ) gỡ khỏi Thư viện theo quy tắc dự án; file trên R2 (tai-lieu/kho-dropbox/ và bản sạch ở tai-lieu/kho-dropbox-sach/) được xoá bằng workflow lam-sach-kho.yml. Thêm 10/12/2026 (chủ dự án đồng ý): 7 tệp sách bài tập tiếng Anh thương mại và phiếu tiếng Anh cho trẻ, sách in hoặc bản đánh máy lại của sách in (Toán 9 Bài tập trắc nghiệm, Củng cố kiến thức Toán 8, Nâng cao và phát triển Toán 6). Thêm 10/12/2026 (chủ dự án đồng ý): văn bản nội bộ của trường (kế hoạch dạy học nội bộ/nộp Sở, phân phối chương trình, ma trận đề kiểm tra, quy định tỉ lệ mức độ) và Thông tư 13/2022 – không phải tài liệu học, theo quy tắc 1/12/2026 không đăng văn bản nội bộ.",
  "go": [
   {
    "path": "Dùng chung/Giới Thiệu Đề Thi Tuyển Sinh Vào Đại Học Năm Học 1997-1998 Đến 2004-2005 Môn Toán Tập 1 - Doãn Minh Cường.pdf",
@@ -425,6 +425,158 @@
    "path": "Lớp 06/nang cao va phat trien toan 6.pdf",
    "sach": "kho-tai-lieu/lop-06/phan-so/phan-so-chuyen-de-toan-6-747992c0c6.pdf",
    "da_xoa": "2026-12-10"
+  },
+  {
+   "path": "Lớp 10/KHDH Toán 10 (nội bộ) 2025 - 2026 (16cdca6282-1).docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/KHDH nội bộ khối 10,11 26-27.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/KHDH nộp sở khối 10 - môn toán.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/KHDH-Toan-10-sach-KNTT. Nội bộ.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/KHDH-Toan-10-sach-KNTT.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/MA TRẬN ĐỀ THI (BẢN SỬA BỎ ĐÁNH DẤU).docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/MA TRẬN_CUỐI KÌ II K10.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/Ma trận đề toán 9-PGD.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/Matran- de vao 10- Nghĩa Tân.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/NH. MA TRẬN KIỂM TRA GIỮA KÌ 2 NĂM HỌC 25-26 (43dc1208c0-1).docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/NH. MA TRẬN KIỂM TRA GIỮA KÌ 2 NĂM HỌC 25-26.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/PPCT-Toan-10-Chuyen-De-KNTT.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/PPCT-Toan-10-sach-KNTT. gốc .docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/PPCT-Toan-10-sach-KNTT.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/Toan 10 Ma tran KS 2025-2026.P.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/chốt NH. MA TRẬN KIỂM TRA GIỮA KÌ 2 NĂM HỌC 25-26.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/quy đinh ty le - muc do kt nh 25-26.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/thuvienhoclieu.com-KHDH-Toan-10-KNTT-25-26.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/thuvienhoclieu.com-PPCT-Toan-10-sach-KNTT.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 11/KHDH nộp sở khối 11 - môn toán.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 11/KHDH-Toan-11-sach-KNTT. Nội bộ.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 11/MA TRẬN GK2 TOÁN 11.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 11/MA TRẬN ĐỀ THI.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 11/Ma trận đặc tả giữa kỳ 1 - khối 11 - Toan1.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 11/Matran đề KT Toán 11 giữa kì 1(26-27).docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 11/NH. MA TRẬN KIỂM TRA GIỮA KÌ 2 NĂM HỌC 25-26 (50800d766a-1).docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 11/NH. MA TRẬN KIỂM TRA GIỮA KÌ 2 NĂM HỌC 25-26.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 11/NH_Ma trận đề cuối học kỳ I_Toán 11_Nam 25-26.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 12/12-ma trận ĐK lần 4 - 2025-2026.F.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 12/TOÁN 12- NỘP SỞ.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 12/Toan 12 Ma tran KS 2025-2026.P.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 12/Toan 12 Ma tran ĐK L5-2025-2026.docx",
+   "sach": null
+  },
+  {
+   "path": "THPT/thong-tu-13-2022-tt-bgddt (sửa đổi thông tư 32-2018).doc",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/MA TRẬN ĐẶC TẢ C KII- TOÁN  10.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/MA TRẬN ĐỀ CK TOÁN 10 NĂM 2026 - 2027.docx",
+   "sach": "kho-de/de-luyen/lop-10/de-luyen-toan-10-truong-thpt-nguyen-hue-2026-2027-de-so-40-14b11d23cb.docx"
+  },
+  {
+   "path": "Lớp 10/MA TRẬN ĐỀ ks đn KHỐI 10.docx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 11/NH. MA TRẬN ĐẶC TẢ KIỂM TRA GIỮA KIG II NĂM HỌC 25-26.docx",
+   "sach": null
+  },
+  {
+   "path": "THPT/Ma trận GK2-T10-CTST.docx",
+   "sach": null
   }
  ]
 }

@@ -47,7 +47,8 @@ const sameFormat = (from, to) => {
   return a === b || (a === 'doc' && b === 'docx');
 };
 for (const [path, entry] of Object.entries(cleanDownloads)) {
-  if (!paths.has(path) || Object.hasOwn(reviewedDownloads, path) || !Number.isSafeInteger(entry.bytes) || entry.bytes <= 0 ||
+  if (!paths.has(path)) continue;   // removed from the library after it was cleaned (the cleaner deletes it from R2)
+  if (Object.hasOwn(reviewedDownloads, path) || !Number.isSafeInteger(entry.bytes) || entry.bytes <= 0 ||
       !/^kho-(?:de|phieu|tai-lieu)\/[a-z0-9][a-z0-9._/-]*\.(?:docx?|pdf|pptx?)$/.test(entry.path) || entry.path.includes('..') ||
       !sameFormat(path, entry.path)) {
     throw new Error('Bản sạch không hợp lệ trong kho Dropbox: ' + path);
