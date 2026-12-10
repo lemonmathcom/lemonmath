@@ -61,9 +61,10 @@ jobs:
     needs: plan
     if: needs.plan.outputs.todo != '0'
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 120
     strategy:
       fail-fast: false
+      max-parallel: 12       # ~10 files/min each; the API limit is ~1200 calls / 5 min
       matrix:
         shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     steps:

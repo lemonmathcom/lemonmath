@@ -26,6 +26,8 @@ import math
 import os
 import queue
 import re
+import shutil
+import signal
 import subprocess
 import sys
 import tempfile
@@ -43,8 +45,11 @@ BUCKET = 'lemonmath-tailieu'              # kho-goc.lemonmath.com
 PUBLIC = 'https://kho-goc.lemonmath.com/'
 UA = 'Lemonmath preview maker'
 TIMEOUT = 600                              # seconds for one document (long papers with worked solutions)
-RESTART_EVERY = 120                        # documents per LibreOffice process
-MAX_SHARDS = 12                            # ~10 files/min per runner; API limit ~1200 calls / 5 min
+RESTART_EVERY = 40                         # documents per LibreOffice process (memory, temp files)
+MEMORY_CAP = 24 << 30                      # address space per LibreOffice, only against a runaway: a 43-page file with
+                                           # 2,400 formulas reserves ~11 GB of address space but uses only ~0.6 GB
+                                           # instead of starving the runner (runners were shut down mid-run)
+MAX_SHARDS = 40                            # short jobs, 12 at a time (max-parallel in the workflow)
 
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 V = '{urn:schemas-microsoft-com:vml}'
@@ -179,6 +184,9 @@ def fix_positions(doc, oles, pictures):
 
 
 # ---------------------------------------------------------------- LibreOffice over UNO
+_START = threading.Lock()   # two workers starting LibreOffice / the UNO bridge at once could hang or race
+
+
 class Office:
     def __init__(self, n):
         self.n = n
@@ -189,13 +197,22 @@ class Office:
         self.count = 0
 
     def start(self):
+        with _START:
+            self._start()
+
+    def _start(self):
         import uno  # noqa: F401  (python3-uno)
         self.kill()
+        temp = self.profile.with_name(self.profile.name + '-tmp')     # LibreOffice's own temp files, wiped each start
+        shutil.rmtree(temp, ignore_errors=True)
+        temp.mkdir(parents=True)
+        cap = ['prlimit', f'--as={MEMORY_CAP}'] if shutil.which('prlimit') else []
         self.proc = subprocess.Popen(
-            ['soffice', '--headless', '--invisible', '--norestore', '--nologo', '--nodefault', '--nolockcheck',
-             f'-env:UserInstallation=file://{self.profile}',
-             f'--accept=socket,host=127.0.0.1,port={self.port};urp;StarOffice.ComponentContext'],
-            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            cap + ['soffice', '--headless', '--invisible', '--norestore', '--nologo', '--nodefault', '--nolockcheck',
+                   f'-env:UserInstallation=file://{self.profile}',
+                   f'--accept=socket,host=127.0.0.1,port={self.port};urp;StarOffice.ComponentContext'],
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, env={**os.environ, 'TMPDIR': str(temp)},
+            start_new_session=True)   # soffice is a launcher: soffice.bin runs as its child, killed with the group
         local = uno.getComponentContext()
         resolver = local.ServiceManager.createInstanceWithContext('com.sun.star.bridge.UnoUrlResolver', local)
         for _ in range(120):
@@ -209,8 +226,13 @@ class Office:
         raise RuntimeError('LibreOffice did not start')
 
     def kill(self):
-        if self.proc and self.proc.poll() is None:
-            self.proc.kill()
+        # the whole process group: killing only the launcher left soffice.bin running, and every restart or
+        # timeout then kept another LibreOffice in memory until the runner was shut down (10/12/2026)
+        if self.proc:
+            try:
+                os.killpg(self.proc.pid, signal.SIGKILL)
+            except (ProcessLookupError, PermissionError):
+                pass
             try:
                 self.proc.wait(10)
             except subprocess.TimeoutExpired:
@@ -310,7 +332,7 @@ def plan(args):
     if args.limit:
         todo = todo[:args.limit]
     Path(args.out).write_text(json.dumps(todo, ensure_ascii=False), 'utf-8')
-    shards = min(MAX_SHARDS, math.ceil(len(todo) / 60)) if todo else 0
+    shards = min(MAX_SHARDS, math.ceil(len(todo) / 110)) if todo else 0
     print(f'{len(jobs)} tệp Word, {len(jobs) - sum(flags)} đã có bản xem trước, lượt này làm {len(todo)} '
           f'({shards} máy)', flush=True)
     if os.environ.get('GITHUB_OUTPUT'):
@@ -326,6 +348,7 @@ def run(args):
                 raise SystemExit(f'{name} is unavailable')
             os.environ[name] = value
         os.environ['WRANGLER_SEND_METRICS'] = 'false'
+    import uno  # noqa: F401  load the UNO bridge once, before the worker threads
     jobs = json.loads(Path(args.jobs).read_text('utf-8'))[args.shard::args.of]
     report = Path('bao-cao')
     report.mkdir(exist_ok=True)
@@ -375,7 +398,12 @@ def run(args):
                 if code != 200 or size != job['bytes']:
                     raise RuntimeError(f'tải tệp gốc: HTTP {code}, {size} byte (cần {job["bytes"]})')
                 pdf = Path(tmp.name) / 'xem-truoc.pdf'
-                result = office.convert(src, pdf)
+                try:
+                    result = office.convert(src, pdf)
+                except RuntimeError as exc:          # once more on a fresh LibreOffice (start-up race, leftovers)
+                    if 'quá' in str(exc):
+                        raise
+                    result = office.convert(src, pdf)
                 pages = pdf_pages(pdf) if pdf.exists() else 0
                 if pages < 1:
                     raise RuntimeError('PDF không có trang nào')
