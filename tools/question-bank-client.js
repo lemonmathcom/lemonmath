@@ -1507,18 +1507,7 @@
     return solutions;
   }
 
-  function layoutWorksheet(sheet, { resizeFigures = true } = {}) {
-    if (resizeFigures) {
-      const figures = [...sheet.querySelectorAll(':is(.qb-sheet-question, .qb-sheet-answer) img')];
-      const sizes = figures.map((image) => image.getBoundingClientRect());
-      figures.forEach((image, index) => {
-        const { width, height } = sizes[index];
-        if (width && height) {
-          image.style.width = width * .9 + 'px';
-          image.style.height = 'auto';
-        }
-      });
-    }
+  function layoutWorksheet(sheet) {
     const optionLists = [...sheet.querySelectorAll('.qb-sheet-question[data-question-type="mc"] .qb-sheet-content > .qb-options')]
       .filter((list) => list.childElementCount === 4);
     // Try the widest arrangement first, using the rendered text and math widths.

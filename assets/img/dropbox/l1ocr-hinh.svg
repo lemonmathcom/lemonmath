@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="76" viewBox="0 0 420 76" role="img" aria-label="Năm hình tam giác bên trái và một hình tam giác bên phải">
+  <rect width="420" height="76" rx="10" fill="#fff"/>
+  <g fill="#16b3da" stroke="#087a9d" stroke-width="1.5">
+    <path d="m14 58 23-40 23 40zM67 58l23-40 23 40zM120 58l23-40 23 40zM173 58l23-40 23 40zM226 58l23-40 23 40zM354 58l23-40 23 40z"/>
+  </g>
+  <path d="M307 8 285 67" stroke="#647e87" stroke-width="2.5"/>
+</svg>

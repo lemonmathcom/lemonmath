@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="240" viewBox="0 0 380 240" role="img" aria-label="Sáu cột ô vuông, cao lần lượt một đến sáu ô">
+  <rect width="380" height="240" rx="12" fill="#fff"/>
+  <g fill="#c5edf9" stroke="#4caed0" stroke-width="2">
+    <path d="M12 174h43v34H12zM73 140h43v68H73zM134 106h43v102h-43zM195 72h43v136h-43zM256 38h43v170h-43zM317 4h43v204h-43z"/>
+  </g>
+  <g stroke="#4caed0" stroke-width="1.5">
+    <path d="M73 174h43M134 140h43m-43 34h43M195 106h43m-43 34h43m-43 34h43M256 72h43m-43 34h43m-43 34h43m-43 34h43M317 38h43m-43 34h43m-43 34h43m-43 34h43m-43 34h43"/>
+  </g>
+  <g fill="#fff" stroke="#4caed0" stroke-width="1.5">
+    <path d="M12 214h43v22H12zM73 214h43v22H73zM134 214h43v22h-43zM195 214h43v22h-43zM256 214h43v22h-43zM317 214h43v22h-43z"/>
+  </g>
+  <g fill="#267e9e" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"><text x="33.5" y="231">1</text><text x="94.5" y="231">2</text></g>
+</svg>

@@ -4849,7 +4849,7 @@
           "NB"
         ],
         "sourceNumber": 1,
-        "prompt": "Ghép mỗi chiếc cốc với một chiếc thìa theo hình. Còn thừa gì?\n\n![Các cốc, thìa và các vạch nối từng cặp](/assets/img/dropbox/l1ocr-coc.png)",
+        "prompt": "Ghép mỗi chiếc cốc với một chiếc thìa theo hình. Còn thừa gì?\n\n![Các cốc, thìa và các vạch nối từng cặp](/assets/img/dropbox/l1ocr-coc.svg)",
         "options": [
           "Một chiếc cốc",
           "Một chiếc thìa",
@@ -4867,7 +4867,7 @@
           "NB"
         ],
         "sourceNumber": 2,
-        "prompt": "Cột ngoài cùng bên phải có bao nhiêu ô vuông?\n\n![Các cột ô vuông xếp theo chiều cao tăng dần](/assets/img/dropbox/l1ocr-cot.png)",
+        "prompt": "Cột ngoài cùng bên phải có bao nhiêu ô vuông?\n\n![Các cột ô vuông xếp theo chiều cao tăng dần](/assets/img/dropbox/l1ocr-cot.svg)",
         "options": [],
         "answer": "6",
         "solution": "Đếm lần lượt từ dưới lên trên được 6 ô vuông."
@@ -4880,7 +4880,7 @@
           "TH"
         ],
         "sourceNumber": 3,
-        "prompt": "Hãy viết phép cộng để tìm tổng số bóng bay trong hai nhóm. Nói rõ mỗi số trong phép tính chỉ gì.\n\n![Hai nhóm bóng bay ở hai phía](/assets/img/dropbox/l1ocr-bong.png)",
+        "prompt": "Hãy viết phép cộng để tìm tổng số bóng bay trong hai nhóm. Nói rõ mỗi số trong phép tính chỉ gì.\n\n![Hai nhóm bóng bay ở hai phía](/assets/img/dropbox/l1ocr-bong.svg)",
         "options": [],
         "answer": "$1+2=3$.",
         "solution": "Nhóm trái có 1 quả bóng, nhóm phải có 2 quả. Gộp hai nhóm được 3 quả, nên viết $1+2=3$."
@@ -4896,7 +4896,7 @@
           "TH"
         ],
         "sourceNumber": 4,
-        "prompt": "Quan sát hai nhóm hình tam giác ở hai bên nét gạch chéo.\n\n![Các hình tam giác ở hai bên nét gạch chéo](/assets/img/dropbox/l1ocr-hinh.png)",
+        "prompt": "Quan sát hai nhóm hình tam giác ở hai bên nét gạch chéo.\n\n![Các hình tam giác ở hai bên nét gạch chéo](/assets/img/dropbox/l1ocr-hinh.svg)",
         "options": [
           "Bên trái có 5 hình tam giác.",
           "Bên phải có 2 hình tam giác.",
@@ -4914,7 +4914,7 @@
           "TH"
         ],
         "sourceNumber": 5,
-        "prompt": "Ở hình sau, đồng hồ thứ tư tính từ bên trái chỉ mấy giờ?\n\n![Năm mặt đồng hồ đọc từ trái sang phải](/assets/img/dropbox/l1ocr-dong-ho-lien-tiep.png)",
+        "prompt": "Ở hình sau, đồng hồ thứ tư tính từ bên trái chỉ mấy giờ?\n\n![Năm mặt đồng hồ đọc từ trái sang phải](/assets/img/dropbox/l1ocr-dong-ho-lien-tiep.svg)",
         "options": [
           "9 giờ",
           "1 giờ",

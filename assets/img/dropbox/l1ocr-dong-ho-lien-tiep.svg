@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="140" viewBox="0 0 680 140" role="img" aria-label="Năm đồng hồ từ trái sang phải chỉ 3 giờ, 9 giờ, 1 giờ, 10 giờ và 6 giờ">
+  <defs>
+    <g id="face">
+      <circle r="56" fill="#fff" stroke="#149ac5" stroke-width="4"/>
+      <g stroke="#168fb9" stroke-width="2.5" stroke-linecap="round">
+        <path d="M0-52v7M0 45v7M-52 0h7M45 0h7M-26-45l3 6M23 39l3 6M-45-26l6 3M39 23l6 3M26-45l-3 6M-23 39l-3 6M45-26l-6 3M-39 23l-6 3"/>
+      </g>
+      <g fill="#117fa9" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle" dominant-baseline="central">
+        <text x="0" y="-36">12</text><text x="19" y="-31">1</text><text x="32" y="-19">2</text><text x="38" y="0">3</text><text x="32" y="19">4</text><text x="19" y="32">5</text><text x="0" y="38">6</text><text x="-19" y="32">7</text><text x="-32" y="19">8</text><text x="-38" y="0">9</text><text x="-32" y="-19">10</text><text x="-19" y="-31">11</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="680" height="140" fill="#fff"/>
+  <g fill="none" stroke="#087fae" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(70 70)"><use href="#face"/><path d="M0 0V-29M0 0h27" stroke-width="4"/><circle r="3" fill="#087fae" stroke="none"/></g>
+    <g transform="translate(205 70)"><use href="#face"/><path d="M0 0V-29M0 0h-27" stroke-width="4"/><circle r="3" fill="#087fae" stroke="none"/></g>
+    <g transform="translate(340 70)"><use href="#face"/><path d="M0 0V-29M0 0l14-25" stroke-width="4"/><circle r="3" fill="#087fae" stroke="none"/></g>
+    <g transform="translate(475 70)"><use href="#face"/><path d="M0 0V-29M0 0l-23-16" stroke-width="4"/><circle r="3" fill="#087fae" stroke="none"/></g>
+    <g transform="translate(610 70)"><use href="#face"/><path d="M0 0V-29M0 0v26" stroke-width="4"/><circle r="3" fill="#087fae" stroke="none"/></g>
+  </g>
+</svg>

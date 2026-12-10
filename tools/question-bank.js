@@ -580,20 +580,21 @@ function onlineWorksheetBank(sheet) {
 function renderOnlineWorksheet(sheet) {
   // a question whose figure is missing is left out of the page too (numbers close up: Câu 1, 2, … by position)
   const questions = sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex')).filter((q) => !figureProblem(q));
+  const optionColumns = new Map(sheet.questions.map((question, index) => ['cau-' + (index + 1), optCols(question.options)]));
   const credit = onlineWorksheetCredit(sheet);
   const sourceUrl = sheet.sourcePath ? dropboxDownloadUrl(sheet.sourcePath) : undefined;
   const groups = documentParts.group(questions);
   const solutions = `<h2 id="loi-giai">Đáp án và lời giải</h2>
     ${groups.map(({ type, items }) => `<div class="library-paper-part"><h3 class="lm-doc-part">${documentParts.part('vi', type, items.length).title}</h3>
       ${items.map((q, i) => `<section data-question-type="${q.type}"><h4>Câu ${i + 1}.</h4><div><strong>Đáp án</strong> ${q.answerHtml || esc(q.answers[0])}</div>${q.explanation}</section>`).join('')}</div>`).join('')}`;
-  return `<div class="prose paper-prose" lang="vi">
+  return `<div class="prose paper-prose online-worksheet" lang="vi">
     <p class="library-source-details">${sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. '}${esc(sheet.nguon)}</p>
     ${credit ? `<p class="library-source-print">Nguồn: ${esc(credit)}</p>` : ''}
     ${sourceUrl ? `<p class="library-source-details"><a href="${esc(sourceUrl)}">Tải tài liệu gốc</a></p>` : ''}
     <h2>Đề bài</h2>
     ${groups.map(({ type, items }) => `<div class="library-paper-part">${documentParts.heading('vi', type, items.length)}
       ${items.map((q, i) => `<section aria-labelledby="${q.anchor}" data-question-type="${q.type}"><h4 id="${q.anchor}">Câu ${i + 1}.</h4>
-      ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}</div>`).join('')}
+      ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}" class="worksheet-choice-list${q.type === 'mc' ? ' columns-' + optionColumns.get(q.anchor) : ''}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}</div>`).join('')}
     ${sheet.loai === 'phieu-on-tap' ? `<details class="box box-solution worksheet-answers">
       <summary>Xem đáp án</summary>
       <div class="box-body">${solutions}</div>
