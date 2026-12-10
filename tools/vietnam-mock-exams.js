@@ -125,8 +125,8 @@ function answerFields(q, spec, lang, part) {
 
 function prepare(paper, bankQuestion) {
   for (const question of paper.questions) {
-    if (asksForParameterM(question.vi.prompt + ' ' + (question.vi.options || []).join(' ')) ||
-        asksForParameterM(question.en.prompt + ' ' + (question.en.options || []).join(' '))) {
+    if (asksForParameterM((question.vi?.prompt || '') + ' ' + (question.vi?.options || []).join(' ')) ||
+        asksForParameterM((question.en?.prompt || '') + ' ' + (question.en?.options || []).join(' '))) {
       throw new Error('Câu tìm tham số m trong đề thi thử ' + paper.id);
     }
   }
