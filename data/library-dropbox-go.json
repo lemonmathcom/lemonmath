@@ -1,5 +1,5 @@
 {
- "_ghi_chu": "10/12/2026: sách in (SGK, SGV, SBT, sách tham khảo thương mại, sách tiếng Anh cho trẻ) gỡ khỏi Thư viện theo quy tắc dự án; file trên R2 (tai-lieu/kho-dropbox/ và bản sạch ở tai-lieu/kho-dropbox-sach/) được xoá bằng workflow lam-sach-kho.yml. Thêm 10/12/2026 (chủ dự án đồng ý): 7 tệp sách bài tập tiếng Anh thương mại và phiếu tiếng Anh cho trẻ, sách in hoặc bản đánh máy lại của sách in (Toán 9 Bài tập trắc nghiệm, Củng cố kiến thức Toán 8, Nâng cao và phát triển Toán 6). Thêm 10/12/2026 (chủ dự án đồng ý): văn bản nội bộ của trường (kế hoạch dạy học nội bộ/nộp Sở, phân phối chương trình, ma trận đề kiểm tra, quy định tỉ lệ mức độ) và Thông tư 13/2022 – không phải tài liệu học, theo quy tắc 1/12/2026 không đăng văn bản nội bộ.",
+ "_ghi_chu": "10/12/2026: sách in (SGK, SGV, SBT, sách tham khảo thương mại, sách tiếng Anh cho trẻ) gỡ khỏi Thư viện theo quy tắc dự án; file trên R2 (tai-lieu/kho-dropbox/ và bản sạch ở tai-lieu/kho-dropbox-sach/) được xoá bằng workflow lam-sach-kho.yml. Thêm 10/12/2026 (chủ dự án đồng ý): 7 tệp sách bài tập tiếng Anh thương mại và phiếu tiếng Anh cho trẻ, sách in hoặc bản đánh máy lại của sách in (Toán 9 Bài tập trắc nghiệm, Củng cố kiến thức Toán 8, Nâng cao và phát triển Toán 6). Thêm 10/12/2026 (chủ dự án đồng ý): văn bản nội bộ của trường (kế hoạch dạy học nội bộ/nộp Sở, phân phối chương trình, ma trận đề kiểm tra, quy định tỉ lệ mức độ) và Thông tư 13/2022 – không phải tài liệu học, theo quy tắc 1/12/2026 không đăng văn bản nội bộ. Chủ dự án yêu cầu xoá 10/12/2026: không làm sạch được (PDF mất chữ khi làm sạch, PowerPoint)",
  "go": [
   {
    "path": "Dùng chung/Giới Thiệu Đề Thi Tuyển Sinh Vào Đại Học Năm Học 1997-1998 Đến 2004-2005 Môn Toán Tập 1 - Doãn Minh Cường.pdf",
@@ -654,6 +654,34 @@
    "sach": null,
    "goc_bytes": 19103,
    "da_xoa": "2026-12-10"
+  },
+  {
+   "path": "Dùng chung/VM2C - Tiếp cận một bài toán mô hình - Huy Mai(1).pptx",
+   "sach": null
+  },
+  {
+   "path": "Lớp 08/26-chuyen-de-boi-duong-hoc-sinh-gioi-dai-so-8.pdf",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01. Số gần đúng và sai số_GV.pdf",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01. Số gần đúng và sai số_HS.pdf",
+   "sach": null
+  },
+  {
+   "path": "Lớp 10/chuyen-de-ham-so-y-ax2-a-≠-0-phuong-trinh-bac-hai-mot-an-toan-9-knttvcs.pdf",
+   "sach": null
+  },
+  {
+   "path": "Lớp 12/80-de-on-thi-tot-nghiep-thpt-nam-2026-mon-toan-nguyen-huu-chung-kien.pdf",
+   "sach": null
+  },
+  {
+   "path": "Lớp 12/Chuong III 3 Ung dung cua tich phan trong hinh hoc1 (2).ppt",
+   "sach": null
   }
  ]
 }

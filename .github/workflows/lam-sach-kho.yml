@@ -87,12 +87,25 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- data/; then echo "Không có gì mới."; exit 0; fi
-          n=$(python3 -c "import json;print(len(json.load(open('data/library-dropbox-clean.json'))))")
           git config user.name "github-actions[bot]"
           git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
-          git add data/library-dropbox-clean.json data/library-dropbox-hold.json data/library-dropbox-go.json
-          git commit -m "Thư viện: làm sạch tự động kho Dropbox ($n tệp đã có bản sạch)"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 10; done
+          # main may have changed meanwhile (files removed from the library, hold list edited): instead of a
+          # rebase that can stop on a conflict, apply only what this run changed onto the latest main
+          base=$(git rev-parse HEAD)
+          mkdir -p "$RUNNER_TEMP/kq"
+          cp data/library-dropbox-clean.json data/library-dropbox-hold.json data/library-dropbox-go.json "$RUNNER_TEMP/kq/"
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 tools/kho/gop_ket_qua.py "$RUNNER_TEMP/kq" "$base"
+            if git diff --quiet -- data/; then echo "Không có gì mới so với main."; pushed=1; break; fi
+            n=$(python3 -c "import json;print(len(json.load(open('data/library-dropbox-clean.json'))))")
+            git add data/library-dropbox-clean.json data/library-dropbox-hold.json data/library-dropbox-go.json
+            git commit -q -m "Thư viện: làm sạch tự động kho Dropbox ($n tệp đã có bản sạch)"
+            if git push -q origin HEAD:main; then pushed=1; break; fi
+            sleep 10
+          done
+          if [ "$pushed" != 1 ]; then echo "::error::Không đẩy được kết quả lên main"; exit 1; fi
           gh workflow run deploy.yml --ref main
           # this run made progress: if files are left, start the next run now instead of waiting for the schedule
           left=$(python3 -c "
