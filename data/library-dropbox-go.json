@@ -693,23 +693,32 @@
   {
    "path": "Lớp 10/GA-PP-Toan-10-KNTT-Bai-8-C4-TONG-VA-HIEU-CUA-HAI-VECTO-KNTT.pptx",
    "sach": null,
-   "ly_do": "không làm sạch được: pptx: chưa làm sạch định dạng này"
+   "ly_do": "không làm sạch được: pptx: chưa làm sạch định dạng này",
+   "da_xoa": "2026-12-10"
   },
   {
    "path": "Lớp 11/Ôn tập giữa hk2 - Kết nối tri thức - THPT Số 3 Bảo Yên.docx",
    "sach": null,
    "ly_do": "không làm sạch được: Bad CRC-32 for file 'word/media/image2.png'",
-   "goc_bytes": 228209
+   "goc_bytes": 228209,
+   "da_xoa": "2026-12-10"
   },
   {
    "path": "Lớp 12/Bài 01_Dạng 01. Lý thuyết và tìm khoảng biến thiên của mẫu số liệu ghép nhóm_GV.pdf",
    "sach": null,
-   "ly_do": "không làm sạch được: pdf: mất chữ ngoài phần định bỏ ở trang 1"
+   "ly_do": "không làm sạch được: pdf: mất chữ ngoài phần định bỏ ở trang 1",
+   "da_xoa": "2026-12-10"
   },
   {
    "path": "Lớp 12/Bài 01_Dạng 01. Lý thuyết và tìm khoảng biến thiên của mẫu số liệu ghép nhóm_HS.pdf",
    "sach": null,
-   "ly_do": "không làm sạch được: pdf: mất chữ ngoài phần định bỏ ở trang 1"
+   "ly_do": "không làm sạch được: pdf: mất chữ ngoài phần định bỏ ở trang 1",
+   "da_xoa": "2026-12-10"
+  },
+  {
+   "path": "THPT/Bao cao - Le Tuan Anh.pptx",
+   "sach": null,
+   "ly_do": "không làm sạch được: pptx: chưa làm sạch định dạng này"
   }
  ]
 }
