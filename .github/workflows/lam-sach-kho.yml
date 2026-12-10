@@ -94,3 +94,11 @@ jobs:
           git commit -m "Thư viện: làm sạch tự động kho Dropbox ($n tệp đã có bản sạch)"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 10; done
           gh workflow run deploy.yml --ref main
+          # this run made progress: if files are left, start the next run now instead of waiting for the schedule
+          left=$(python3 -c "
+          import json
+          f=[p for p,_ in json.load(open('data/library-dropbox.json'))]
+          d={**json.load(open('data/library-dropbox-clean.json')),**json.load(open('data/library-dropbox-downloads.json')),**json.load(open('data/library-dropbox-hold.json'))}
+          print(sum(p not in d for p in f))")
+          echo "Còn $left tệp."
+          if [ "$left" != "0" ]; then gh workflow run lam-sach-kho.yml --ref main -f thu=0 -f so_tep=250; fi
