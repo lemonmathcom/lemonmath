@@ -2,6 +2,7 @@
 
 const { models, f, m } = require('./vietnam-math-models.js');
 const { papers, topics } = require('../data/exam-mock-topics.json');
+const { asksForParameterM } = require('./parameter-m-filter.js');
 
 const collectionId = '1000-cau-toan';
 const collectionTitle = { vi: '1.000 câu Toán ôn thi', en: '1,000 maths practice questions' };
@@ -158,6 +159,7 @@ function buildCollection() {
         if (seen.has(premise[0]) || (complex && parts.length !== 4) ||
             (type === 'match' && new Set(parts.map((part) => part.value)).size !== 4)) continue;
         const question = makeQuestion(exam,topic,type,premise,parts,draw);
+        if (asksForParameterM(question.vi.prompt) || asksForParameterM(question.en.prompt)) continue;
         const group = groups[topic];
         group.questions.push({ no: group.questions.length+1, ...question });
         group.families.push(topic + '-' + family);

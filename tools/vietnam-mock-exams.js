@@ -7,6 +7,7 @@ const { createHash } = require('node:crypto');
 const { slim } = require('./slim-math.js');
 const { schoolMockProfiles, samplePaper, STEPS } = require('./school-exam-mocks.js');
 const { selectPaper } = require('../assets/vietnam-mock-generator.js');
+const { asksForParameterM } = require('./parameter-m-filter.js');
 
 const WORDS = {
   vi: {
@@ -123,6 +124,12 @@ function answerFields(q, spec, lang, part) {
 }
 
 function prepare(paper, bankQuestion) {
+  for (const question of paper.questions) {
+    if (asksForParameterM(question.vi.prompt + ' ' + (question.vi.options || []).join(' ')) ||
+        asksForParameterM(question.en.prompt + ' ' + (question.en.options || []).join(' '))) {
+      throw new Error('Câu tìm tham số m trong đề thi thử ' + paper.id);
+    }
+  }
   let number = paper.firstNumber || 1;
   const used = new Set();
   const sections = paper.sections.map((section) => {

@@ -10,6 +10,8 @@ câu trùng đề bị bỏ và liệt kê trong báo cáo. Ghép lại cùng t�
 Ngân hàng đọc file này bằng outlineQuestions (tools/question-bank.js); chương trình và cách giao: giao-viec/ngan-hang/gemini/.
 """
 import json
+import re
+from parameter_m_filter import asks_for_parameter_m
 import os
 import re
 import sys
@@ -44,6 +46,9 @@ def title_of(meta):
 def convert(row, known):
     """bank entry, or (None, reason)"""
     t = row.get('loai')
+    prompt = row.get('de') or ''
+    if asks_for_parameter_m(prompt + ' ' + ' '.join(row.get('phuong_an') or [])):
+        return None, 'câu tìm tham số m để thỏa điều kiện'
     if row.get('van_de') or row.get('can_hinh'):
         return None, 'cần xem / cần hình'
     if row.get('kiem_tra') == 'lech':

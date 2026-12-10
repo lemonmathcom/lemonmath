@@ -6,8 +6,28 @@ const { esc, render } = require('./render.js');
 const { exams: originalExams } = require('../data/question-bank-exams.json');
 const vietnamExams = require('../data/question-bank-vietnam.json');
 const { mockPages, topicPools, generatedMockPools, schoolGeneratedMocks, mockTitle, hasMock } = require('./vietnam-mock-exams.js');
+const { asksForParameterM } = require('./parameter-m-filter.js');
 const mockTopics = require('../data/exam-mock-topics.json');
 const { collection, collectionId, collectionTitle } = require('./vietnam-math-bank.js');
+
+for (const paper of originalExams) {
+  for (const group of Object.values(paper.topics)) {
+    for (const question of group.questions) {
+      if (asksForParameterM(question.vi.prompt + ' ' + (question.vi.options || []).join(' ')) ||
+          asksForParameterM(question.en.prompt + ' ' + (question.en.options || []).join(' '))) {
+        throw new Error('Câu tìm tham số m trong ngân hàng ôn thi ' + paper.id + '/' + question.no);
+      }
+    }
+  }
+}
+for (const paper of vietnamExams) {
+  for (const question of paper.questions) {
+    if (asksForParameterM(question.vi.prompt + ' ' + (question.vi.options || []).join(' ')) ||
+        asksForParameterM(question.en.prompt + ' ' + (question.en.options || []).join(' '))) {
+      throw new Error('Câu tìm tham số m trong ngân hàng ôn thi ' + paper.id + '/cau-hoi-moi/' + question.no);
+    }
+  }
+}
 
 const WORDS = {
   en: {

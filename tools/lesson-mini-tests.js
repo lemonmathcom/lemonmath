@@ -5,6 +5,7 @@ const corrections = require('../data/lesson-mini-test-corrections.json');
 
 const { parseQuiz, LEVELS, render } = require('./render.js');
 const { generateLesson, generateAdvancedLesson, hash, rng } = require('./question-gen.js');
+const { asksForParameterM } = require('./parameter-m-filter.js');
 
 const LABELS = {
   vi: { heading: 'Mini test luyện thêm', similar: 'Đề tương tự', harder: 'Đề nâng cao' },
@@ -32,7 +33,8 @@ function level(item) {
 }
 
 function usable(item) {
-  if (!item.q || CONTEXT.test(item.q)) return false;
+  if (!item.q || CONTEXT.test(item.q) ||
+      asksForParameterM(item.q + ' ' + (item.opts || []).join(' '))) return false;
   if (item.type === 'sa') return /^-?\d+(?:[.,]\d+)?$/.test(item.key) && item.key.length <= 8;
   return item.opts.length === 4 && (item.type === 'mc' ? /^[A-D]$/ : /^[TF]{4}$/).test(item.key);
 }

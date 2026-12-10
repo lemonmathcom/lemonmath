@@ -9,6 +9,7 @@ const documentParts = require('../assets/document-parts.js');
 const { mascot } = require('./art.js');
 const { browserQrcode } = require('./browser-qrcode.js');
 const { figureProblem, imageSources, checkImages, uncheckedImages } = require('./figure-rules.js');
+const { asksForParameterM } = require('./parameter-m-filter.js');
 const library = require('../data/library.json');
 const { onlineWorksheets, onlineWorksheetUrl, onlineWorksheetCredit } = require('./library.js');
 const { dropboxDownloadUrl } = require('./library-dropbox.js');
@@ -853,7 +854,8 @@ const questionImages = (questions) => questions.flatMap((q) =>
 function finishQuestionBank({ gathered, publishedLessons, libraryByCode, fromLessons, fromLemonmath, fromOutlines }) {
   const questions = [], missingFigures = [];
   for (const question of gathered) {
-    if (excludedQuestions.has(question.code + '#' + question.anchor)) continue;
+    if (excludedQuestions.has(question.code + '#' + question.anchor) ||
+        asksForParameterM(question.prompt + ' ' + question.options.join(' '))) continue;
     const why = figureProblem(question);
     if (why) missingFigures.push({ code: question.code, anchor: question.anchor, sourceKind: question.sourceKind || '', why });
     else questions.push(question);

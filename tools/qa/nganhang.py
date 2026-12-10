@@ -17,6 +17,7 @@ Kết quả nộp về Dropbox Lemonmath.com/viec da lam, tên <TÀI KHOẢN>-NH
 """
 import argparse, json, os, re, sys, textwrap
 from collections import Counter, defaultdict
+from parameter_m_filter import asks_for_parameter_m
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 NH = os.path.join(ROOT, 'giao-viec', 'ngan-hang')
@@ -366,6 +367,8 @@ def check_lesson(code, rel, chunk, rep):
                 err(f'{n} {L}: thiếu đề')
             if BANK_CONTEXT.search(P['q']):
                 err(f'{n} {L}: đề có từ khiến câu bị loại khỏi ngân hàng ("{BANK_CONTEXT.search(P["q"]).group(0)}")')
+            if asks_for_parameter_m(P['q'] + ' ' + ' '.join(P['opts'])):
+                err(f'{n} {L}: câu yêu cầu tìm tham số m để thỏa điều kiện')
             whole = P['q'] + '\n' + '\n'.join(P['opts']) + '\n' + P['expl']
             if whole.count('$') % 2:
                 err(f'{n} {L}: số dấu $ lẻ')
