@@ -45,11 +45,11 @@
               "hsa/hsa-so-dai-so/5",
               "hsa/hsa-so-dai-so/8",
               "hsa/hsa-so-dai-so/11",
-              "hsa/hsa-so-dai-so/13",
+              "hsa/hsa-so-dai-so/1",
               "hsa/hsa-ham-so-dao-ham/2",
               "hsa/hsa-ham-so-dao-ham/5",
               "hsa/hsa-ham-so-dao-ham/7",
-              "hsa/hsa-ham-so-dao-ham/10",
+              "hsa/hsa-ham-so-dao-ham/1",
               "hsa/hsa-ham-so-dao-ham/12",
               "hsa/hsa-ham-so-dao-ham/14",
               "hsa/hsa-mu-logarit-day-so/2",
@@ -218,7 +218,7 @@
             "items": [
               "vact/vact-dai-so-phuong-trinh/4",
               "vact/vact-dai-so-phuong-trinh/13",
-              "vact/vact-ham-so-giai-tich/10",
+              "vact/vact-ham-so-giai-tich/1",
               "vact/vact-ham-so-giai-tich/16",
               "vact/vact-mu-logarit-day-so/11",
               "vact/vact-hinh-hoc/5",
@@ -899,7 +899,7 @@
               "tsa/tsa-mu-log-day-so/3",
               "tsa/tsa-mu-log-day-so/6",
               "tsa/tsa-mu-log-day-so/7",
-              "tsa/tsa-mu-log-day-so/9",
+              "tsa/tsa-mu-log-day-so/1",
               "tsa/tsa-hinh-hoc/4",
               "tsa/tsa-hinh-hoc/6",
               "tsa/tsa-hinh-hoc/8",
@@ -1172,10 +1172,10 @@
               "spt/cau-hoi-moi/1",
               "spt/cau-hoi-moi/2",
               "vact/vact-dai-so-phuong-trinh/8",
-              "vact/vact-dai-so-phuong-trinh/12",
+              "vact/vact-dai-so-phuong-trinh/1",
               "vact/vact-ham-so-giai-tich/5",
               "vact/vact-ham-so-giai-tich/11",
-              "vact/vact-ham-so-giai-tich/17",
+              "vact/vact-ham-so-giai-tich/1",
               "vact/vact-mu-logarit-day-so/3",
               "vact/vact-mu-logarit-day-so/7",
               "vact/vact-mu-logarit-day-so/15",
@@ -1233,9 +1233,9 @@
         "groups": [
           {
             "items": [
+              "spt/cau-hoi-moi/5",
               3,
-              4,
-              5
+              4
             ]
           }
         ]
@@ -1290,21 +1290,6 @@
           ],
           "answer": "T F T T",
           "solution": "- **Statement 1 (True):** The acceleration is $a(t) = v'(t) = 6t - 12$. At $t = 3$, $a(3) = 6(3) - 12 = 6\\text{ m/s}^2$.\n- **Statement 2 (False):** Solving $v(t) = 3(t - 1)(t - 3) = 0$ gives $t = 1$ and $t = 3$. Both lie in $(0; 4)$ and $v(t)$ changes sign across both roots, so the particle reverses direction twice.\n- **Statement 3 (True):** The displacement from $t = 0$ to $t = 3$ is:\n\n$$\n\\Delta s = \\int_{0}^{3} (3t^2 - 12t + 9)\\,dt = \\left.\\left(t^3 - 6t^2 + 9t\\right)\\right|_{0}^{3} = (27 - 54 + 27) - 0 = 0\\text{ m}\n$$\n\n- **Statement 4 (True):** The total distance traveled in the first $3$ seconds is:\n\n$$\nS = \\int_{0}^{3} |3t^2 - 12t + 9|\\,dt = \\int_{0}^{1} (3t^2 - 12t + 9)\\,dt + \\int_{1}^{3} (-3t^2 + 12t - 9)\\,dt\n$$\n\n$$\nS = \\left.\\left(t^3 - 6t^2 + 9t\\right)\\right|_{0}^{1} - \\left.\\left(t^3 - 6t^2 + 9t\\right)\\right|_{1}^{3} = (1 - 6 + 9) - (0 - 4) = 4 + 4 = 8\\text{ m}\n$$\n\nThus, the sequence is: **T F T T**."
-        }
-      },
-      {
-        "type": "tl",
-        "vi": {
-          "prompt": "Cho hàm số $y = x^3 - 3mx^2 + 3(m^2 - 1)x - m^3 + 3m \\quad (1)$, với $m$ là tham số thực.\na) Tìm tọa độ các điểm cực trị của đồ thị hàm số $(1)$ theo $m$ và chứng minh rằng khoảng cách giữa hai điểm cực trị đó luôn không đổi khi $m$ thay đổi.\nb) Tìm tất cả các giá trị thực của tham số $m$ để đồ thị hàm số $(1)$ có hai điểm cực trị $A, B$ sao cho tam giác $OAB$ vuông tại $O$ (với $O$ là gốc tọa độ).",
-          "options": [],
-          "answer": "a) Điểm cực đại $A(m - 1; 2)$, điểm cực tiểu $B(m + 1; -2)$, khoảng cách $AB = 2\\sqrt{5}$.\nb) $m = \\sqrt{5}$ hoặc $m = -\\sqrt{5}$.",
-          "solution": "**a) Tìm tọa độ hai điểm cực trị và chứng minh khoảng cách không đổi:**\nTập xác định: $D = \\mathbb{R}$.\nTính đạo hàm:\n\n$$\ny' = 3x^2 - 6mx + 3(m^2 - 1) = 3\\left[(x - m)^2 - 1\\right] = 3(x - m + 1)(x - m - 1)\n$$\n\nGiải phương trình $y' = 0 \\Leftrightarrow \\left[\\begin{array}{l} x_1 = m - 1 \\\\ x_2 = m + 1 \\end{array}\\right.$.\nNhận xét rằng $x_1 < x_2$ với mọi $m \\in \\mathbb{R}$, và dấu của $y'$ đổi từ dương sang âm qua $x_1$, từ âm sang dương qua $x_2$.\nViết lại hàm số $(1)$ dưới dạng:\n\n$$\ny = (x - m)^3 - 3(x - m)\n$$\n\n- Tại $x_1 = m - 1 \\Rightarrow y_1 = (-1)^3 - 3(-1) = 2$. Suy ra điểm cực đại là $A(m - 1; 2)$.\n- Tại $x_2 = m + 1 \\Rightarrow y_2 = 1^3 - 3(1) = -2$. Suy ra điểm cực tiểu là $B(m + 1; -2)$.\n\nTa có vectơ $\\overrightarrow{AB} = (2; -4)$. Do đó độ dài đoạn thẳng $AB$ là:\n\n$$\nAB = \\sqrt{2^2 + (-4)^2} = \\sqrt{20} = 2\\sqrt{5}\n$$\n\nGiá trị này không phụ thuộc vào $m$, suy ra khoảng cách giữa hai điểm cực trị luôn không đổi bằng $2\\sqrt{5}$.\n\n**b) Tìm $m$ để tam giác $OAB$ vuông tại $O$:**\nTa có $\\overrightarrow{OA} = (m - 1; 2)$ và $\\overrightarrow{OB} = (m + 1; -2)$.\nĐiều kiện để ba điểm $O, A, B$ không thẳng hàng là:\n\n$$\n\\frac{m - 1}{2} \\ne \\frac{m + 1}{-2} \\Leftrightarrow -m + 1 \\ne m + 1 \\Leftrightarrow m \\ne 0\n$$\n\nTam giác $OAB$ vuông tại $O$ khi và chỉ khi $\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = 0$ và $m \\ne 0$:\n\n$$\n(m - 1)(m + 1) + 2 \\cdot (-2) = 0 \\Leftrightarrow m^2 - 1 - 4 = 0 \\Leftrightarrow m^2 = 5 \\Leftrightarrow m = \\pm\\sqrt{5}\n$$\n\nCả hai giá trị $m = \\sqrt{5}$ và $m = -\\sqrt{5}$ đều thỏa mãn $m \\ne 0$.\nVậy các giá trị cần tìm là $m = \\sqrt{5}$ và $m = -\\sqrt{5}$."
-        },
-        "en": {
-          "prompt": "Consider the cubic function $y = x^3 - 3mx^2 + 3(m^2 - 1)x - m^3 + 3m \\quad (1)$, where $m$ is a real parameter.\na) Find the coordinates of the local extrema of the graph of $(1)$ in terms of $m$, and prove that the distance between these two extrema remains constant as $m$ varies.\nb) Find all real values of $m$ such that the two local extrema $A$ and $B$ of the graph of $(1)$ form a right triangle $OAB$ with the right angle at the origin $O$.",
-          "options": [],
-          "answer": "a) Local maximum $A(m - 1; 2)$, local minimum $B(m + 1; -2)$, distance $AB = 2\\sqrt{5}$.\nb) $m = \\sqrt{5}$ or $m = -\\sqrt{5}$.",
-          "solution": "**a) Local extrema and constant distance:**\nThe domain is $D = \\mathbb{R}$.\nDifferentiating $(1)$ gives:\n\n$$\ny' = 3x^2 - 6mx + 3(m^2 - 1) = 3\\left[(x - m)^2 - 1\\right] = 3(x - m + 1)(x - m - 1)\n$$\n\nSetting $y' = 0$ yields $x_1 = m - 1$ and $x_2 = m + 1$. Since $x_1 < x_2$ for all $m \\in \\mathbb{R}$, $y'$ changes sign from positive to negative at $x_1$ and from negative to positive at $x_2$.\nRewriting the function $(1)$ as:\n\n$$\ny = (x - m)^3 - 3(x - m)\n$$\n\n- At $x_1 = m - 1 \\Rightarrow y_1 = (-1)^3 - 3(-1) = 2$, giving the local maximum $A(m - 1; 2)$.\n- At $x_2 = m + 1 \\Rightarrow y_2 = 1^3 - 3(1) = -2$, giving the local minimum $B(m + 1; -2)$.\n\nThe vector $\\overrightarrow{AB} = (2; -4)$, so the distance between $A$ and $B$ is:\n\n$$\nAB = \\sqrt{2^2 + (-4)^2} = \\sqrt{20} = 2\\sqrt{5}\n$$\n\nwhich is independent of $m$, proving that the distance is constant.\n\n**b) Condition for $\\triangle OAB$ to be right-angled at $O$:**\nWe have $\\overrightarrow{OA} = (m - 1; 2)$ and $\\overrightarrow{OB} = (m + 1; -2)$.\nPoints $O, A, B$ are non-collinear if and only if:\n\n$$\n\\frac{m - 1}{2} \\ne \\frac{m + 1}{-2} \\Leftrightarrow m \\ne 0\n$$\n\nTriangle $OAB$ has a right angle at $O$ if and only if $\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = 0$ and $m \\ne 0$:\n\n$$\n(m - 1)(m + 1) + 2(-2) = 0 \\Leftrightarrow m^2 - 5 = 0 \\Leftrightarrow m = \\pm\\sqrt{5}\n$$\n\nBoth values satisfy $m \\ne 0$. Hence, $m = \\sqrt{5}$ or $m = -\\sqrt{5}$."
         }
       },
       {
@@ -1380,10 +1365,10 @@
               "vact/vact-ham-so-giai-tich/11",
               "vact/vact-ham-so-giai-tich/13",
               "vact/vact-ham-so-giai-tich/18",
-              "vact/vact-dai-so-phuong-trinh/3",
+              "vact/vact-dai-so-phuong-trinh/1",
               "vact/vact-dai-so-phuong-trinh/7",
               "vact/vact-dai-so-phuong-trinh/11",
-              "vact/vact-dai-so-phuong-trinh/15",
+              "vact/vact-dai-so-phuong-trinh/4",
               "vact/vact-mu-logarit-day-so/4",
               "vact/vact-mu-logarit-day-so/8",
               "vact/vact-mu-logarit-day-so/12",
@@ -1778,8 +1763,8 @@
               1,
               "v-sat/cau-hoi-moi/1",
               "v-sat/cau-hoi-moi/3",
-              "tsa/tsa-dai-so-ham-so/11",
-              "tsa/tsa-dai-so-ham-so/12",
+              "spt/luyen-alg/6",
+              "tsa/tsa-dai-so-ham-so/14",
               "tsa/tsa-giai-tich/12",
               "tsa/tsa-giai-tich/14",
               "tsa/tsa-hinh-hoc/14",

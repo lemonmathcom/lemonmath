@@ -16,6 +16,10 @@ const sources = require('./question-bank-sources.json');
 const review = require('./question-bank-review.json');
 const practicalWorksheets = require('./question-bank-practical-worksheets.json');
 const archive = require('../data/question-bank-archive.json');
+// A source paper can still be read in full. Keep its original anchors, and omit
+// the reviewed parameter questions when building the bank and its derived pools.
+const excludedQuestions = new Set(Object.entries(require('../data/question-bank-exclusions.json'))
+  .flatMap(([code, anchors]) => anchors.map((anchor) => code + '#' + anchor)));
 const package1300 = require('../data/question-bank-package.json');
 const worksheetSupplement = require('../data/question-bank-supplement.json');
 // Câu Lemonmath soạn mới (gói NH, tools/qa/nganhang.py apply): VI + EN, gắn bài học, YCCĐ, dạng, mức
@@ -837,7 +841,7 @@ function gatherQuestionBank(grades) {
     ...supplementQuestions(libraryByCode), ...online.flatMap((bank) => sourceQuestions(bank, 'worksheet')),
     ...fromLessons.questions, ...fromLemonmath.questions, ...fromOutlines.questions, ...fromGenerator.questions]
     .sort((a, b) => a.grade - b.grade);
-  return { gathered, publishedLessons, libraryByCode, fromLessons, fromLemonmath, fromOutlines, fromGenerator };
+  return { gathered, publishedLessons, libraryByCode, fromLessons, fromLemonmath, fromOutlines };
 }
 
 /* Every picture of every gathered question (for the network check of figures, tools/figure-rules.js). */
@@ -846,9 +850,10 @@ const questionImages = (questions) => questions.flatMap((q) =>
 
 // A question whose figure is missing (named in the text but absent, or a picture that no longer exists) is taken
 // out of the bank, and so out of the teacher tools built from it (09/12/2026, chủ dự án yêu cầu).
-function finishQuestionBank({ gathered, publishedLessons, libraryByCode, fromLessons, fromLemonmath, fromOutlines, fromGenerator }) {
+function finishQuestionBank({ gathered, publishedLessons, libraryByCode, fromLessons, fromLemonmath, fromOutlines }) {
   const questions = [], missingFigures = [];
   for (const question of gathered) {
+    if (excludedQuestions.has(question.code + '#' + question.anchor)) continue;
     const why = figureProblem(question);
     if (why) missingFigures.push({ code: question.code, anchor: question.anchor, sourceKind: question.sourceKind || '', why });
     else questions.push(question);
@@ -873,7 +878,7 @@ function finishQuestionBank({ gathered, publishedLessons, libraryByCode, fromLes
   const counts = {
     papers: new Set(questions.filter((row) => !['lesson', 'generated'].includes(row.sourceKind)).map((row) => row.code)).size,
     lessons: Object.keys(fromLessons.titles).length, questions: questions.length, lemonmath: fromLemonmath.questions.length,
-    outlines: fromOutlines.questions.length, generated: fromGenerator.questions.length, skippedLessonQuestions: fromLessons.skipped,
+    outlines: fromOutlines.questions.length, generated: questions.filter((row) => row.sourceKind === 'generated').length, skippedLessonQuestions: fromLessons.skipped,
     missingFigures: missingFigures.length
   };
   return { papers: titles, questions, lessons, counts, missingFigures, unchecked: uncheckedImages(questions).size };
