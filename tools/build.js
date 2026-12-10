@@ -743,8 +743,11 @@ function writeExamBank(lang, questionBank) {
 function questionBankPage(lang, bank) {
   const T = UI[lang], Q = questionBankText[lang], d = questionBankDir(lang), alt = questionBankDir(other(lang));
   const library = relDir(d, libraryDir(lang));
+  const todayDownload = lang === 'vi'
+    ? '<a class="btn btn-ghost" href="/assets/downloads/lemonmath_20261210_today.zip" download>Tải gói câu hỏi mới hôm nay (JSONL + Excel)</a>'
+    : '';
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + library + '">' + esc(libraryText[lang].nav) + '</a></nav>\n' +
-    '<p class="hero-actions"><a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a></p>' +
+    '<p class="hero-actions"><a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a> ' + todayDownload + '</p>' +
     renderQuestionBank(lang, bank, relFile(d, 'assets/question-bank-data.json'), library,
       API_URL && API_URL + '/v1/worksheet-image');
   put(lang, d, alt, shell({
