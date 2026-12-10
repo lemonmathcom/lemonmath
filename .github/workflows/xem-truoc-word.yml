@@ -1,0 +1,100 @@
+name: Bản xem trước tệp Word (Thư viện)
+
+# 10/12/2026: the library shows a scrollable quick preview when the mouse rests on a document link and opens the whole
+# document on the page when it is clicked (download button inside), for Word as well as PDF. Browsers cannot read
+# Word, so every Word file is converted to PDF here (LibreOffice + substitute MathType fonts + Word's formula
+# baseline shift, tools/xem-truoc/) and stored on R2 (lemonmath-tailieu, tai-lieu/kho-dropbox-xem/…), next to the
+# file that the download button gives (the cleaned copy when there is one). The key carries that file's size, so a
+# newly cleaned copy (lam-sach-kho.yml) gets a fresh preview on the next run. Only missing previews are made.
+# Runs every 3 hours, on pushes that change the library lists, or by hand (Actions → Run workflow; "so_tep" = at most
+# N files this run). Needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (same secrets as api.yml).
+
+on:
+  schedule:
+    - cron: '47 1-23/3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'data/library-dropbox.json'
+      - 'data/library-dropbox-clean.json'
+      - 'data/library-dropbox-downloads.json'
+      - 'tools/xem-truoc/**'
+      - '.github/workflows/xem-truoc-word.yml'
+  workflow_dispatch:
+    inputs:
+      so_tep:
+        description: 'Tối đa bao nhiêu tệp trong lượt này (0 = mọi tệp còn thiếu)'
+        default: '0'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: xem-truoc-word
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      todo: ${{ steps.plan.outputs.todo }}
+      shards: ${{ steps.plan.outputs.shards }}
+      of: ${{ steps.plan.outputs.of }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Which Word files have no preview yet?
+        id: plan
+        run: /usr/bin/python3 -u tools/xem-truoc/chuyen.py plan --out viec-xem-truoc.json --limit "${{ github.event.inputs.so_tep || '0' }}"
+      - if: steps.plan.outputs.todo != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: viec-xem-truoc
+          path: viec-xem-truoc.json
+          retention-days: 3
+
+  convert:
+    needs: plan
+    if: needs.plan.outputs.todo != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: viec-xem-truoc
+      - name: Install LibreOffice and fonts
+        run: |
+          npm ci --prefix api --no-audit --no-fund
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends libreoffice-writer python3-uno python3-fonttools \
+            poppler-utils fonts-liberation fonts-dejavu-core fonts-dejavu-extra fonts-crosextra-carlito \
+            fonts-crosextra-caladea fonts-texgyre >/dev/null
+          /usr/bin/python3 tools/xem-truoc/fonts.py ~/.fonts/lm-xem-truoc
+          mkdir -p ~/.config/fontconfig/conf.d
+          cp ~/.fonts/lm-xem-truoc/lm-xem-truoc.conf ~/.config/fontconfig/conf.d/50-lm-xem-truoc.conf
+          fc-cache -f >/dev/null
+          for f in Symbol "MT Extra" "Euclid Symbol" "UTM Centur" Calibri; do echo "$f -> $(fc-match "$f")"; done
+      - name: Convert to PDF and upload
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: >
+          /usr/bin/python3 -u tools/xem-truoc/chuyen.py run --jobs viec-xem-truoc.json
+          --shard ${{ matrix.shard }} --of ${{ needs.plan.outputs.of }} --workers 2
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bao-cao-xem-truoc-${{ matrix.shard }}
+          path: bao-cao/
+          retention-days: 14
