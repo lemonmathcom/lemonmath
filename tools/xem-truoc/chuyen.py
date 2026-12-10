@@ -4,7 +4,7 @@
 Chủ dự án yêu cầu: rê chuột lên tên tài liệu thì hiện ô xem nhanh cuộn được, bấm vào thì mở xem toàn bộ tài liệu
 trên web rồi mới có nút tải về, cho cả Word lẫn PDF. Trình duyệt không đọc được Word, nên mỗi tệp Word được đổi sang
 PDF (đúng tệp mà nút tải về đưa cho người dùng, tức bản sạch nếu đã có) và để trên R2:
-    lemonmath-tailieu/tai-lieu/kho-dropbox-xem/<sach|goc>/<đường dẫn>.<số byte>.pdf
+    lemonmath-tailieu/tai-lieu/kho-dropbox-xem/v2/<sach|goc>/<đường dẫn>.<số byte>.pdf
 Trang web đọc nó qua /api/dropbox-preview/word/<sach|goc>/<đường dẫn> (site/dropbox-preview.mjs).
 
 Chạy trên máy chủ GitHub bằng .github/workflows/xem-truoc-word.yml (không cần máy chủ dự án):
@@ -17,7 +17,8 @@ Chạy trên máy chủ GitHub bằng .github/workflows/xem-truoc-word.yml (khô
   phông thay thế (phải cài trước, xem workflow), nếu không ∞ thành ¥, mũi tên vectơ thành "uuur"…
 - Vị trí công thức: trong .docx, Word hạ mỗi công thức (đối tượng nằm trong dòng) xuống w:position nửa-point;
   LibreOffice bỏ qua giá trị này nên công thức bị lệch lên trên dòng chữ. Ở đây đọc w:position từ document.xml
-  và đặt lại vị trí từng đối tượng trước khi xuất PDF (tệp .doc thì LibreOffice đã tự làm đúng).
+  và đặt lại vị trí từng đối tượng trước khi xuất PDF (tệp .doc thì LibreOffice đã tự làm đúng). Dòng giãn
+  (1,3 dòng…) còn làm LibreOffice đẩy công thức lên đỉnh dòng: cũng đặt lại như Word (đáy trên đường chân chữ).
 """
 import argparse
 import json
@@ -162,11 +163,17 @@ def fix_positions(doc, oles, pictures):
                 continue
             j = match + 1
             lowered = items[match][2]
-            # LibreOffice puts the object's bottom on the baseline (top = -height); only then is Word's shift missing
-            if not lowered or obj.VertOrient != 1 or abs(obj.VertOrientPosition + h) > 30:
+            # LibreOffice imports inline objects as VertOrient TOP: top of the object at the top of the line. On a
+            # plain line that puts the bottom on the baseline, but on a taller line (line spacing 1.3, a big formula
+            # nearby) the object floats up; Word's lowering (w:position) is dropped in both cases. Word itself puts
+            # the bottom on the baseline and then lowers it, so do exactly that.
+            if obj.VertOrient != 1:
+                continue
+            target = int(round(-h + lowered))
+            if abs(obj.VertOrientPosition - target) <= 5:
                 continue
             obj.VertOrient = 0                                       # NONE: VertOrientPosition = top vs baseline
-            obj.VertOrientPosition = int(round(-h + lowered))
+            obj.VertOrientPosition = target
             moved += 1
     return moved
 

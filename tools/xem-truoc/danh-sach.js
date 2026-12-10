@@ -8,7 +8,7 @@ const clean = require('../../data/library-dropbox-clean.json');
 const reviewed = require('../../data/library-dropbox-downloads.json');
 const ARCHIVE = 'https://kho-goc.lemonmath.com/tai-lieu/kho-dropbox/';
 const CLEAN = 'https://kho-goc.lemonmath.com/tai-lieu/kho-dropbox-sach/';
-const ROOT = 'tai-lieu/kho-dropbox-xem/';
+const ROOT = 'tai-lieu/kho-dropbox-xem/v2/';   // v2 (10/12/2026): formulas on tall lines placed as in Word
 
 const jobs = [];
 for (const [path, size] of files) {

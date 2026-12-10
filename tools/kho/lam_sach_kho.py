@@ -39,7 +39,7 @@ ORIGIN = 'https://kho-goc.lemonmath.com/tai-lieu/'
 BUCKET = 'lemonmath-tailieu'          # kho-goc.lemonmath.com
 SRC_ROOT = 'kho-dropbox/'
 CLEAN_ROOT = 'kho-dropbox-sach/'
-XEM_ROOT = 'kho-dropbox-xem/'      # Word previews (xem-truoc-word.yml)
+XEM_ROOTS = ('kho-dropbox-xem/v2/', 'kho-dropbox-xem/')   # Word previews (xem-truoc-word.yml): current v2, old v1
 MIME = {'pdf': 'application/pdf', 'doc': 'application/msword',
         'docx': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}
 TODAY = dt.date.today().isoformat()
@@ -229,9 +229,9 @@ def main(argv):
             # every run, because a preview run that started before the removal can still upload one
             xem = []
             if row.get('goc_bytes'):
-                xem.append(f'{XEM_ROOT}goc/{row["path"]}.{row["goc_bytes"]}.pdf')
+                xem += [f'{r}goc/{row["path"]}.{row["goc_bytes"]}.pdf' for r in XEM_ROOTS]
             if row.get('sach') and row.get('sach_bytes'):
-                xem.append(f'{XEM_ROOT}sach/{row["sach"]}.{row["sach_bytes"]}.pdf')
+                xem += [f'{r}sach/{row["sach"]}.{row["sach_bytes"]}.pdf' for r in XEM_ROOTS]
             for k in xem:
                 try:
                     if curl(ORIGIN + quote(k, safe='/') + f'?v={uuid4().hex}', head=True)[0] == '200':
