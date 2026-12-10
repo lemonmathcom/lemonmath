@@ -21,6 +21,15 @@ for (const { path, bytes } of Object.values(clean)) {
     files.set('sach/' + path, { key: cleanRoot + path, size: bytes, origin: archiveOrigin });
   }
 }
+// Word files: a PDF made from the downloaded file by .github/workflows/xem-truoc-word.yml. Same key as
+// wordPreviewKey in tools/library-dropbox.js (checked by tools/test/word-preview.test.js).
+const wordRoot = 'tai-lieu/kho-dropbox-xem/v2/';
+for (const [key, size] of archive) {
+  if (!(size > 0) || !/\.docx?$/i.test(key) || Object.hasOwn(downloads, key)) continue;
+  const copy = clean[key];
+  const id = copy ? 'sach/' + copy.path : 'goc/' + key;
+  files.set('word/' + id, { key: wordRoot + id + '.' + (copy ? copy.bytes : size) + '.pdf', origin: archiveOrigin });
+}
 for (const { path, bytes } of Object.values(downloads)) {
   if (/^[a-z0-9-]+\.pdf$/i.test(path)) files.set(path, { key: reviewedRoot + path, size: bytes, origin: archiveOrigin });
 }
@@ -53,7 +62,10 @@ export async function serveDropboxPreview(request, archiveBucket, libraryBucket)
   }
 
   const { key, origin } = file;
-  const range = method === 'GET' ? request.headers.get('Range') : null;
+  // "Tải về" in the document viewer (10/12/2026): ?download=1 sends the PDF as a file with its own name, because the
+  // archive host (kho-goc) has no zone rule that turns a plain link into a download.
+  const asFile = new URL(request.url).searchParams.get('download') === '1';
+  const range = method === 'GET' && !asFile ? request.headers.get('Range') : null;
   const match = /^bytes=(\d+)-(\d+)$/.exec(range ?? '');
   const offset = Number(match?.[1]);
   const last = Number(match?.[2]);
@@ -63,6 +75,11 @@ export async function serveDropboxPreview(request, archiveBucket, libraryBucket)
     'X-Robots-Tag': 'noindex',
     'X-Content-Type-Options': 'nosniff',
   });
+  if (asFile) {
+    const name = key.split('/').at(-1).replace(/\.(docx?)\.\d+\.pdf$/i, '.pdf');
+    const ascii = name.normalize('NFD').replace(/[^\x20-\x7e]/g, '').replace(/["\\]/g, '') || 'tai-lieu.pdf';
+    headers.set('Content-Disposition', `attachment; filename="${ascii}"; filename*=UTF-8''${encodeURIComponent(name)}`);
+  }
 
   const bucket = origin === archiveOrigin ? archiveBucket : libraryBucket;
   if (bucket) {

@@ -2,7 +2,7 @@
 
 const { esc } = require('./render.js');
 const { mascot, icon } = require('./art.js');
-const { previewButton, renderPreviewPanel } = require('./library-pdf-preview.js');
+const { renderPreviewPanel } = require('./library-pdf-preview.js');
 const onlineWorksheets = require('../data/library-online.json');
 const printWorksheets = require('../data/library-print.json');
 const originalDocuments = [...onlineWorksheets, ...require('../data/library.json')];
@@ -211,19 +211,18 @@ function libraryCard(row, lang, period) {
   // the download address. Revised objects are stored with Cache-Control: no-store, so the download is never stale.
   const pdfQuery = '?download=1';
   const version = row.phien_ban_pdf ? ` data-preview-version="${esc(row.phien_ban_pdf)}"` : '';
-  const primaryPreview = row.tep_pdf ? ` data-dropbox-preview="library/${esc(row.tep_pdf)}"` : '';
+  const primaryPreview = row.tep_pdf ? ` data-dropbox-preview="library/${esc(row.tep_pdf)}" data-preview-kind="PDF"` : '';
   const primary = !row.slug
-    ? `<a class="btn" href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + pdfQuery)}" download aria-describedby="${titleId}" data-preview-download${version}>${esc(T.pdf)}</a>
-       ${previewButton(lang)}`
+    ? `<a class="btn" href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + pdfQuery)}" download aria-describedby="${titleId}" data-preview-download data-preview-open${version}>${esc(T.pdf)}</a>`
     : row.loai === 'de-luyen'
       ? `<a class="btn" href="${lookup}" aria-describedby="${titleId}">${esc(T.onlineExam)}</a>`
       : '';
   const solutionsLink = `<a class="btn btn-ghost" href="${solutions}" aria-describedby="${titleId}">${esc(related ? T.practiceSolutions : T.solutions)}</a>`;
   const solutionsAction = row.tep_loi_giai ? `
-    <span class="library-pdf-actions" data-dropbox-preview="library/${esc(row.tep_loi_giai)}"
-        data-preview-url="${esc(PDF_ORIGIN + '/' + row.tep_loi_giai)}"
+    <span class="library-pdf-actions" data-dropbox-preview="library/${esc(row.tep_loi_giai)}" data-preview-kind="PDF"
+        data-preview-url="${esc(PDF_ORIGIN + '/' + row.tep_loi_giai + pdfQuery)}"
         data-preview-title="${esc((lang === 'vi' ? 'Lời giải · ' : 'Solutions · ') + row.tieu_de)}">
-      ${solutionsLink} ${previewButton(lang, true)}
+      ${solutionsLink}
     </span>` : solutionsLink;
   const [time, purpose] = studyUse(row, T, period);
   const typeBadge = row.loai === 'phieu-on-tap' ? '' : `<span>${esc(T.types[row.loai])}</span>`;
@@ -256,14 +255,13 @@ function webPaperCard(row, lang, index) {
   const grade = row.dot === 'vao-10' ? P.admissionGrade : T.gradeName(row.lop);
   const preview = row.storage ? 'library/' + row.storage.key : '';
   const url = preview ? '/api/dropbox-preview/' + preview : row.url;
-  const previewAttr = preview ? ` data-dropbox-preview="${esc(preview)}"` : '';
+  const previewAttr = preview ? ` data-dropbox-preview="${esc(preview)}" data-preview-kind="PDF"` : '';
   const actions = preview
-    ? `<a class="btn" href="${esc(url)}" download="${esc(row.storage.key.split('/').at(-1))}" data-preview-download aria-describedby="${titleId}">${esc(T.pdf)}</a>
-      ${previewButton(lang)}`
+    ? `<a class="btn" href="${esc(url)}?download=1" download="${esc(row.storage.key.split('/').at(-1))}" data-preview-download data-preview-open aria-describedby="${titleId}">${esc(T.pdf)}</a>`
     : `<a class="btn" href="${esc(url)}" aria-describedby="${titleId}">${lang === 'vi' ? 'Mở tại TOANMATH' : 'Open on TOANMATH'}</a>`;
   return `<article class="card library-card" data-library-grade="${row.lop}" data-library-type="${esc(row.loai)}" data-library-period="${esc(row.dot)}" aria-labelledby="${titleId}"${previewAttr}>
     <p class="library-meta"><span>${esc(grade)}</span><span>${esc(T.types[row.loai])}</span></p>
-    <h2 id="${titleId}" lang="vi"><a href="${esc(url)}"${preview ? ' data-preview-hover' : ''}>${esc(row.tieu_de)}</a></h2>
+    <h2 id="${titleId}" lang="vi"><a href="${esc(url)}"${preview ? ' data-preview-hover data-preview-open' : ''}>${esc(row.tieu_de)}</a></h2>
     <div class="library-actions">${actions}</div>
   </article>`;
 }

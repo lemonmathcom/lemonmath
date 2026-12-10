@@ -20,13 +20,14 @@ export function openPdf(container, filename, version, update) {
   linkService.setViewer(viewer);
 
   const options = { signal: listeners.signal };
+  let fitted = true;   // page width until the reader zooms; the window changes size between quick and full view
   eventBus.on('pagesinit', () => {
     viewer.currentScaleValue = 'page-width';
     update(1, viewer.pagesCount);
   }, options);
   eventBus.on('pagechanging', ({ pageNumber }) => update(pageNumber, viewer.pagesCount), options);
   const resize = new ResizeObserver(() => {
-    if (viewer.pagesCount) viewer.currentScaleValue = 'page-width';
+    if (viewer.pagesCount && fitted) viewer.currentScaleValue = 'page-width';
   });
   resize.observe(container);
 
@@ -62,6 +63,15 @@ export function openPdf(container, filename, version, update) {
     ready,
     step(direction) {
       if (viewer.pagesCount) viewer.currentPageNumber += direction;
+    },
+    zoom(direction) {
+      if (!viewer.pagesCount) return;
+      fitted = false;
+      viewer.currentScale = Math.min(4, Math.max(0.4, viewer.currentScale * (direction > 0 ? 1.25 : 0.8)));
+    },
+    fit() {
+      fitted = true;
+      if (viewer.pagesCount) viewer.currentScaleValue = 'page-width';
     },
     destroy() {
       listeners.abort();

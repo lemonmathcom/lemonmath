@@ -1,7 +1,7 @@
 'use strict';
 
 const { esc } = require('./render.js');
-const { previewButton, renderPreviewPanel } = require('./library-pdf-preview.js');
+const { renderPreviewPanel, fileSize } = require('./library-pdf-preview.js');
 const files = require('../data/library-dropbox.json');
 const extraPlacements = require('../data/library-dropbox-placements.json');
 const reviewedDownloads = require('../data/library-dropbox-downloads.json');
@@ -152,11 +152,39 @@ function downloadBytes(file) {
   return reviewedDownloads[file.path]?.bytes ?? cleanDownloads[file.path]?.bytes ?? file.bytes;
 }
 
+// 10/12/2026: Word files are previewed through a PDF made from the file that is downloaded (the cleaned copy when
+// there is one), by .github/workflows/xem-truoc-word.yml (tools/xem-truoc/). The R2 key carries the size of that
+// file, so a newly cleaned copy gets a new preview. site/dropbox-preview.mjs builds the same key (wordPreviewKey).
+const WORD_PREVIEW_ROOT = 'tai-lieu/kho-dropbox-xem/v2/';   // bump v2 → v3 to remake every Word preview
+const wordPreviewKey = (id, bytes) => WORD_PREVIEW_ROOT + id + '.' + bytes + '.pdf';
+
+function wordSource(file) {
+  if (!/\.docx?$/i.test(file.path) || file.bytes <= 0 || Object.hasOwn(reviewedDownloads, file.path)) return undefined;
+  const clean = cleanDownloads[file.path];
+  const id = clean ? 'sach/' + clean.path : 'goc/' + file.path;
+  return { id, bytes: clean ? clean.bytes : file.bytes, key: wordPreviewKey(id, clean ? clean.bytes : file.bytes) };
+}
+
 function previewFor(file) {
+  const word = wordSource(file);
+  if (word) return 'word/' + word.id;
   if (!/\.pdf$/i.test(file.path) || file.bytes <= 0) return undefined;
   const clean = cleanDownloads[file.path];
   return reviewedDownloads[file.path]?.path ?? (clean ? 'sach/' + clean.path : 'archive/' + file.path);
 }
+
+// Every Word file listed on the site: where to download it and where its preview PDF goes (tools/xem-truoc/).
+function wordPreviewJobs() {
+  return archiveFiles.map((file) => {
+    const word = wordSource(file);
+    return word && { id: word.id, url: dropboxDownloadUrl(file.path), key: word.key, bytes: word.bytes };
+  }).filter(Boolean);
+}
+
+const fileKind = (file) => {
+  const ext = (cleanDownloads[file.path]?.path ?? reviewedDownloads[file.path]?.path ?? file.path).split('.').pop().toLowerCase();
+  return { doc: 'Word', docx: 'Word', pdf: 'PDF', ppt: 'PowerPoint', pptx: 'PowerPoint' }[ext] || ext.toUpperCase();
+};
 
 function hasDropboxPreviews(page) {
   return page.files?.some(previewFor) ?? false;
@@ -235,18 +263,19 @@ function renderDropboxPage(lang, page) {
           : sheet.tieu_de;
         return ' <a href="/' + (vi ? 'vi/tai-lieu/' : 'resources/') + sheet.slug + '/">' + esc(label) + '</a>';
       }).join('');
-      const size = new Intl.NumberFormat(vi ? 'vi-VN' : 'en-US', { maximumFractionDigits: 1 }).format(downloadBytes(file) / 1024);
+      const size = fileSize(lang, downloadBytes(file));
       const title = fileTitle(file);
       const description = file.reviewed ? ` <span lang="vi">${esc(file.reviewed.description)}</span>` : '';
       const companionPath = file.reviewed?.companion;
       const companion = companionPath
         ? ` <a href="${esc(dropboxDownloadUrl(companionPath))}" lang="vi">${esc(reviewedTitles[companionPath].title)}</a>`
         : '';
+      // hover = scrollable quick preview, click = the whole document with the download button (10/12/2026)
       const preview = previewFor(file);
-      const pdf = preview ? ` data-dropbox-preview="${esc(preview)}"` : '';
-      const button = preview ? ' ' + previewButton(lang) : '';
-      return `<li${pdf}><a href="${esc(download)}" lang="vi">${esc(title)}</a>${button} <span>(${size} KB)</span>${online}${description}${companion}</li>`;
+      const viewer = preview
+        ? ` data-dropbox-preview="${esc(preview)}" data-preview-kind="${esc(fileKind(file))}" data-preview-size="${esc(size)}"` : '';
+      return `<li${viewer}><a href="${esc(download)}"${preview ? ' data-preview-open' : ''} lang="vi">${esc(title)}</a> <span>(${size})</span>${online}${description}${companion}</li>`;
     }).join('')}</ul>${navigation}</div>${hasDropboxPreviews(page) ? renderPreviewPanel(lang) : ''}`;
 }
 
-module.exports = { dropboxPages, dropboxPageDescription, dropboxDownloadUrl, dropboxSourceUrl, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage };
+module.exports = { dropboxPages, dropboxPageDescription, dropboxDownloadUrl, dropboxSourceUrl, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage, wordPreviewJobs, wordPreviewKey };

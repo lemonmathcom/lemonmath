@@ -1,3 +1,7 @@
+// Document viewer of the library pages (10/12/2026, chủ dự án yêu cầu; markup in tools/library-pdf-preview.js).
+// Mouse resting on a document link → small quick preview beside it, scrollable with the wheel.
+// Click / tap on a link that downloads a file → the whole document in a window, with the download button inside.
+// Word files are shown through a PDF made in advance (.github/workflows/xem-truoc-word.yml).
 (() => {
   'use strict';
 
@@ -5,6 +9,7 @@
   if (!panel) return;
 
   const assetRoot = new URL('.', document.currentScript.src);
+  const backdrop = document.querySelector('.dropbox-preview-backdrop');
   const title = panel.querySelector('h2');
   const closeButton = panel.querySelector('.dropbox-preview-close');
   const scroller = panel.querySelector('.dropbox-pdf-scroll');
@@ -13,23 +18,83 @@
   const download = panel.querySelector('.dropbox-preview-download');
   const previous = panel.querySelector('[data-step="-1"]');
   const next = panel.querySelector('[data-step="1"]');
-  let active;
-  let hovered;
+  const HOVER_DELAY = 350;
+  let active;          // { entry, mode: 'hover' | 'full', reader }
+  let hovered;         // entry under the mouse
   let openTimer;
   let closeTimer;
   let readerModule;
+  let pushedState = false;
+  let lastFocus;
+  let pointer = { x: -1, y: -1 };
+  let hoverBlockedAt;  // after the window closes, the link under the cursor must not pop up again until it moves
 
-  function position() {
-    const link = active.link.getBoundingClientRect();
+  // ---------------------------------------------------------------- rows
+  function downloadUrl(row, fileLink, id, kind) {
+    const href = new URL(row.dataset.previewUrl || fileLink.href, document.baseURI);
+    // the archive host has no rule that turns a PDF link into a download: send it through our endpoint instead
+    if (kind === 'PDF' && (href.hostname === 'kho-goc.lemonmath.com' || href.pathname.startsWith('/api/dropbox-preview/'))) {
+      const own = new URL('/api/dropbox-preview/' + id.split('/').map(encodeURIComponent).join('/'), document.baseURI);
+      own.searchParams.set('download', '1');
+      return own.href;
+    }
+    return href.href;
+  }
+
+  const entries = [];
+  for (const row of document.querySelectorAll('[data-dropbox-preview]')) {
+    const hoverLink = row.querySelector('[data-preview-hover]') || row.querySelector('a');
+    if (!hoverLink) continue;
+    const openLinks = [...row.querySelectorAll('[data-preview-open]')];
+    const fileLink = row.querySelector('[data-preview-download]') || openLinks[0] || hoverLink;
+    const kind = row.dataset.previewKind || 'PDF';
+    const id = row.dataset.dropboxPreview;
+    const href = new URL(row.dataset.previewUrl || fileLink.href, document.baseURI);
+    const entry = {
+      row, id, kind, size: row.dataset.previewSize || '',
+      title: row.dataset.previewTitle || hoverLink.textContent.trim(),
+      url: downloadUrl(row, fileLink, id, kind),
+      name: decodeURIComponent(href.pathname.split('/').pop() || ''),
+      version: fileLink.dataset.previewVersion || href.searchParams.get('v')
+    };
+    entries.push(entry);
+    for (const target of new Set([hoverLink, fileLink, ...openLinks])) {
+      target.addEventListener('pointerenter', (event) => {
+        if (hoverBlockedAt && Math.hypot(event.clientX - hoverBlockedAt.x, event.clientY - hoverBlockedAt.y) > 6) hoverBlockedAt = undefined;
+        if (event.pointerType !== 'mouse' || active?.mode === 'full' || hoverBlockedAt) return;
+        hovered = entry;
+        clearTimeout(openTimer);
+        clearTimeout(closeTimer);
+        if (active?.entry !== entry) openTimer = setTimeout(() => reveal(entry, 'hover', target), HOVER_DELAY);
+      });
+      target.addEventListener('pointerleave', (event) => {
+        if (event.pointerType !== 'mouse') return;
+        if (hovered === entry) hovered = undefined;
+        clearTimeout(openTimer);
+        scheduleClose();
+      });
+    }
+    for (const link of openLinks) {
+      link.addEventListener('click', (event) => {
+        if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        lastFocus = link;
+        reveal(entry, 'full', link);
+      });
+    }
+  }
+
+  // ---------------------------------------------------------------- panel
+  function position(anchor) {
+    const link = anchor.getBoundingClientRect();
     const { width, height } = panel.getBoundingClientRect();
-    const gap = 8;
+    const gap = 10;
     const viewport = document.documentElement;
     const right = link.right + gap;
     const left = link.left - width - gap;
-    const side = right + width <= viewport.clientWidth - gap ? right : left;
-    let x = side;
-    let y = link.top;
-    if (side < gap) {
+    let x = right + width <= viewport.clientWidth - gap ? right : left;
+    let y = link.top - 40;
+    if (x < gap) {
       x = link.left;
       const above = link.top - height - gap;
       const below = link.bottom + gap;
@@ -39,158 +104,161 @@
     panel.style.setProperty('--preview-top', `${Math.max(gap, Math.min(y, viewport.clientHeight - height - gap))}px`);
   }
 
-  function center() {
-    const viewport = window.visualViewport;
-    const width = viewport?.width ?? document.documentElement.clientWidth;
-    const height = viewport?.height ?? document.documentElement.clientHeight;
-    panel.style.setProperty('--preview-viewport-width', width + 'px');
-    panel.style.setProperty('--preview-viewport-height', height + 'px');
-    panel.style.setProperty('--preview-center-x', ((viewport?.offsetLeft ?? 0) + width / 2) + 'px');
-    panel.style.setProperty('--preview-center-y', ((viewport?.offsetTop ?? 0) + height / 2) + 'px');
-  }
-
   function showPageNumber(number, total) {
     count.textContent = `${panel.dataset.pageLabel} ${number} / ${total}`;
     previous.disabled = number === 1;
     next.disabled = number === total;
   }
 
-  function dismiss(restoreFocus = false) {
-    clearTimeout(openTimer);
-    clearTimeout(closeTimer);
-    if (!active) return;
-    const { trigger, reader } = active;
-    const focusWasInside = panel.contains(document.activeElement);
-    active = undefined;
-    reader?.destroy();
-    trigger.setAttribute('aria-expanded', 'false');
-    panel.hidden = true;
-    if (restoreFocus && focusWasInside) trigger.focus({ preventScroll: true });
+  function setDownload(entry) {
+    download.href = entry.url;
+    if (entry.name) download.setAttribute('download', entry.name);
+    else download.removeAttribute('download');
+    download.textContent = '⬇ ' + [panel.dataset.download, entry.kind, entry.size].filter(Boolean).join(' · ');
   }
 
-  async function loadReader(entry) {
+  async function loadReader(state) {
     scroller.scrollTop = 0;
     status.textContent = panel.dataset.loading;
     status.hidden = false;
     count.textContent = '';
     previous.disabled = next.disabled = true;
     const update = (page, total) => {
-      if (active === entry) showPageNumber(page, total);
+      if (active === state) showPageNumber(page, total);
     };
     try {
-      readerModule ||= import(new URL('dropbox-pdf-viewer.mjs', assetRoot))
-        .catch((error) => {
-          readerModule = undefined;
-          throw error;
-        });
+      readerModule ||= import(new URL('dropbox-pdf-viewer.mjs', assetRoot)).catch((error) => {
+        readerModule = undefined;
+        throw error;
+      });
       const { openPdf } = await readerModule;
-      if (active !== entry) return;
-      entry.reader = openPdf(scroller, entry.file, entry.version, update);
-      await entry.reader.ready;
-      if (active === entry) status.hidden = true;
+      if (active !== state) return;
+      state.reader = openPdf(scroller, state.entry.id, state.entry.version, update);
+      await state.reader.ready;
+      if (active === state) status.hidden = true;
     } catch {
-      if (active === entry) status.textContent = panel.dataset.error;
+      if (active === state) {
+        status.textContent = panel.dataset.error;
+        panel.dataset.failed = '';
+      }
     }
   }
 
-  function reveal(entry, mode) {
-    clearTimeout(closeTimer);
-    const switched = active?.trigger !== entry.trigger;
-    if (switched) {
-      dismiss();
-      active = { ...entry };
-      entry.trigger.setAttribute('aria-expanded', 'true');
-      title.textContent = entry.title;
-      download.href = entry.url;
-    }
+  function setMode(mode, anchor) {
     active.mode = mode;
     panel.dataset.mode = mode;
+    const full = mode === 'full';
+    panel.setAttribute('role', full ? 'dialog' : 'region');
+    if (full) panel.setAttribute('aria-modal', 'true');
+    else panel.removeAttribute('aria-modal');
+    if (backdrop) backdrop.hidden = !full;
+    document.documentElement.classList.toggle('lm-viewer-open', full);
     panel.hidden = false;
-    if (mode === 'hover') position();
-    else {
-      center();
+    if (full) {
+      panel.style.removeProperty('--preview-left');
+      panel.style.removeProperty('--preview-top');
+      if (!pushedState) {
+        history.pushState({ lmViewer: true }, '');
+        pushedState = true;
+      }
       closeButton.focus({ preventScroll: true });
+      active.reader?.fit();
+    } else {
+      position(anchor || active.entry.row);
     }
-    if (switched) loadReader(active);
+  }
+
+  function reveal(entry, mode, anchor) {
+    clearTimeout(openTimer);
+    clearTimeout(closeTimer);
+    if (active?.entry !== entry) {
+      dismiss();
+      active = { entry };
+      delete panel.dataset.failed;
+      title.textContent = entry.title;
+      setDownload(entry);
+      setMode(mode, anchor);
+      loadReader(active);
+    } else {
+      setMode(mode, anchor);
+    }
+  }
+
+  function dismiss(restoreFocus = false) {
+    clearTimeout(openTimer);
+    clearTimeout(closeTimer);
+    if (!active) return;
+    const wasFull = active.mode === 'full';
+    active.reader?.destroy();
+    active = undefined;
+    panel.hidden = true;
+    if (backdrop) backdrop.hidden = true;
+    document.documentElement.classList.remove('lm-viewer-open');
+    if (wasFull) hoverBlockedAt = { ...pointer };
+    if (wasFull && pushedState) {
+      pushedState = false;
+      history.back();
+    }
+    if (restoreFocus && lastFocus) lastFocus.focus({ preventScroll: true });
   }
 
   function scheduleClose() {
     clearTimeout(closeTimer);
-    if (active?.mode === 'hover' && hovered !== active.trigger) {
+    if (active?.mode === 'hover' && hovered !== active.entry) {
       closeTimer = setTimeout(() => {
-        if (!panel.matches(':hover') && !panel.contains(document.activeElement)) dismiss();
-      }, 240);
+        if (active?.mode === 'hover' && !panel.matches(':hover') && !panel.contains(document.activeElement)) dismiss();
+      }, 260);
     }
   }
 
-  for (const row of document.querySelectorAll('[data-dropbox-preview]')) {
-    const trigger = row.querySelector('.dropbox-preview-trigger');
-    const link = row.querySelector('[data-preview-hover]') || row.querySelector('a');
-    const fileLink = row.querySelector('[data-preview-download]') || link;
-    const url = new URL(row.dataset.previewUrl || fileLink.href, document.baseURI);
-    url.searchParams.delete('download');
-    const entry = {
-      trigger, link, url: url.href, title: row.dataset.previewTitle || link.textContent,
-      file: row.dataset.dropboxPreview, version: fileLink.dataset.previewVersion || url.searchParams.get('v')
-    };
-    trigger.hidden = false;
-    trigger.addEventListener('click', () => {
-      if (active?.trigger === trigger && active.mode === 'button') dismiss(true);
-      else {
-        clearTimeout(openTimer);
-        reveal(entry, 'button');
-      }
-    });
-    for (const target of new Set([link, fileLink, trigger])) {
-      target.addEventListener('pointerenter', (event) => {
-        if (event.pointerType !== 'mouse' || active?.mode === 'button' || panel.contains(document.activeElement)) return;
-        hovered = trigger;
-        clearTimeout(openTimer);
-        clearTimeout(closeTimer);
-        if (active?.trigger !== trigger) openTimer = setTimeout(() => reveal(entry, 'hover'), 300);
-      });
-      target.addEventListener('pointerleave', (event) => {
-        if (event.pointerType !== 'mouse') return;
-        if (hovered === trigger) hovered = undefined;
-        clearTimeout(openTimer);
-        scheduleClose();
-      });
-    }
-  }
-
+  // ---------------------------------------------------------------- events
+  document.addEventListener('pointermove', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    pointer = { x: event.clientX, y: event.clientY };
+    if (hoverBlockedAt && Math.hypot(pointer.x - hoverBlockedAt.x, pointer.y - hoverBlockedAt.y) > 6) hoverBlockedAt = undefined;
+  }, { passive: true });
   panel.addEventListener('pointerenter', () => {
     clearTimeout(openTimer);
     clearTimeout(closeTimer);
   });
   panel.addEventListener('pointerleave', scheduleClose);
-  panel.addEventListener('focusout', (event) => {
-    if (active && !panel.contains(event.relatedTarget) && event.relatedTarget !== active.trigger) dismiss();
+  // a click on the quick preview opens the whole document
+  panel.addEventListener('click', (event) => {
+    if (active?.mode !== 'hover' || event.target.closest('button, a')) return;
+    lastFocus = undefined;
+    setMode('full');
   });
   closeButton.addEventListener('click', () => dismiss(true));
+  backdrop?.addEventListener('click', () => dismiss(true));
   for (const button of [previous, next]) {
-    button.addEventListener('click', () => {
-      scroller.focus({ preventScroll: true });
-      active?.reader?.step(Number(button.dataset.step));
-    });
+    button.addEventListener('click', () => active?.reader?.step(Number(button.dataset.step)));
   }
-  document.addEventListener('pointerdown', (event) => {
-    if (active && !panel.contains(event.target) && !active.trigger.contains(event.target)) dismiss();
+  for (const button of panel.querySelectorAll('[data-zoom]')) {
+    button.addEventListener('click', () => active?.reader?.zoom(Number(button.dataset.zoom)));
+  }
+  window.addEventListener('popstate', () => {
+    if (pushedState) {
+      pushedState = false;
+      if (active?.mode === 'full') dismiss(true);
+    }
   });
   document.addEventListener('keydown', (event) => {
-    if (event.key !== 'Escape' || (!active && hovered === undefined) || event.defaultPrevented) return;
-    event.preventDefault();
-    dismiss(true);
+    if (!active || event.defaultPrevented) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      dismiss(true);
+    } else if (active.mode === 'full' && event.key === 'Tab') {
+      // keep the keyboard inside the window
+      const items = [...panel.querySelectorAll('button:not(:disabled), a[href], [tabindex="0"]')].filter((el) => el.offsetParent);
+      const first = items[0], last = items.at(-1);
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    }
   });
   window.addEventListener('resize', () => {
-    if (active?.mode === 'hover') position();
-    else if (active?.mode === 'button') center();
+    if (active?.mode === 'hover') dismiss();
   });
-  for (const change of ['resize', 'scroll']) {
-    window.visualViewport?.addEventListener(change, () => {
-      if (active?.mode === 'button') center();
-    }, { passive: true });
-  }
   window.addEventListener('scroll', () => {
-    if (active?.mode === 'hover' && !panel.contains(document.activeElement)) dismiss();
+    if (active?.mode === 'hover' && !panel.matches(':hover')) dismiss();
   }, { passive: true });
 })();
