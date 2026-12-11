@@ -255,6 +255,22 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "1522d2c4fe32f8cbbbb1a3b8d83d2b20bb6bb5f7"
+  },
+  "batrng": {
+   "grade": 6,
+   "title": "Hai đề kiểm tra cuối kỳ II Toán 6 năm học 2023 – 2024 Trường THCS Bát Tràng",
+   "source": "Trường THCS Bát Tràng",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "13c23edd9d68f13793aa2c2fbc05c552ffcb1539"
+  },
+  "lythki": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa kỳ I Toán 6 năm học 2025 – 2026 Trường THCS Lý Thường Kiệt",
+   "source": "Trường THCS Lý Thường Kiệt",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "de0435f63e7f69d7e0d5daf14fbc4f2a87038162"
   }
  },
  "questions": [
@@ -9690,6 +9706,111 @@
    ],
    "answer": "C",
    "solution": "Hình vuông có bốn cạnh bằng nhau nên $CD = AB = 5\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "batrng",
+   "type": "mc",
+   "anchor": "de-1-cau-10",
+   "title": "Đề 1 · Câu 10",
+   "lesson": "g6/line-segments",
+   "skill": "Tính độ dài đoạn thẳng theo điểm nằm giữa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho điểm $B$ nằm giữa hai điểm $A$ và $C$. Biết $AB = 5\\text{ cm}$, $AC = 9\\text{ cm}$. Độ dài $BC = {?}$",
+   "options": [
+    "$14\\text{ cm}$",
+    "$4\\text{ cm}$",
+    "$15\\text{ cm}$",
+    "$6\\text{ cm}$"
+   ],
+   "answer": "B",
+   "solution": "Vì điểm $B$ nằm giữa hai điểm $A$ và $C$ nên $AB + BC = AC$.\nSuy ra $BC = AC - AB = 9 - 5 = 4\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "batrng",
+   "type": "mc",
+   "anchor": "de-1-cau-11",
+   "title": "Đề 1 · Câu 11",
+   "lesson": "g6/line-segments",
+   "skill": "Tính độ dài đoạn thẳng từ trung điểm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đoạn thẳng $MB = 4\\text{ cm}$, $M$ là trung điểm của $AB$. Độ dài $AB = {?}$",
+   "options": [
+    "$4\\text{ cm}$",
+    "$6\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$2\\text{ cm}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $M$ là trung điểm của $AB$ nên $AB = 2 \\cdot MB = 2 \\cdot 4 = 8\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "batrng",
+   "type": "mc",
+   "anchor": "de-2-cau-10",
+   "title": "Đề 2 · Câu 10",
+   "lesson": "g6/line-segments",
+   "skill": "Tính độ dài đoạn thẳng theo điểm nằm giữa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho điểm $P$ nằm giữa hai điểm $M$ và $N$. Biết $MP = 4\\text{ cm}$, $MN = 12\\text{ cm}$. Độ dài $NP = {?}$",
+   "options": [
+    "$6\\text{ cm}$",
+    "$7\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$9\\text{ cm}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $P$ nằm giữa $M$ và $N$ nên $MP + NP = MN$.\nSuy ra $NP = MN - MP = 12 - 4 = 8\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "batrng",
+   "type": "mc",
+   "anchor": "de-2-cau-11",
+   "title": "Đề 2 · Câu 11",
+   "lesson": "g6/line-segments",
+   "skill": "Tính độ dài đoạn thẳng từ trung điểm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đoạn thẳng $IC = 3\\text{ cm}$, $I$ là trung điểm của $BC$. Độ dài $BC = {?}$",
+   "options": [
+    "$3\\text{ cm}$",
+    "$5\\text{ cm}$",
+    "$6\\text{ cm}$",
+    "$8\\text{ cm}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $I$ là trung điểm của $BC$ nên $BC = 2 \\cdot IC = 2 \\cdot 3 = 6\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "lythki",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Số dư lớn nhất trong phép chia cho 5",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu lấy một số tự nhiên có hai chữ số chia cho 5 thì số dư lớn nhất có thể có là",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "0"
+   ],
+   "answer": "A",
+   "solution": "Khi chia một số cho 5, số dư có thể là các số từ $0$ đến $4$. Do đó số dư lớn nhất có thể có là $4$.",
    "variant": false
   }
  ]
