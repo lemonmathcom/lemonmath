@@ -976,14 +976,6 @@
    "href": "",
    "sha1": "87c27b759a166ddf60ec43930ab7c41ba3eff9f5"
   },
-  "5v3cs5": {
-   "grade": 9,
-   "title": "Đề tham khảo học kì 1 Toán 9 năm 2024 – 2025 trường THCS Yên Phong – Nam Định",
-   "source": "Trường THCS Yên Phong – Nam Định",
-   "year": "2024-2025",
-   "href": "",
-   "sha1": "9e43e5d425dca59fa478bf621518db1d4c8381a1"
-  },
   "7hiebr": {
    "grade": 7,
    "title": "Đề cuối học kì 1 Toán 7 năm 2025 – 2026 trường THCS Phạm Hữu Lầu – TP HCM",
@@ -15820,27 +15812,6 @@
    ],
    "answer": "B",
    "solution": "V = (1/3)·π·12²·9 = 432π cm³; đơn vị thể tích là cm³.",
-   "variant": false
-  },
-  {
-   "code": "5v3cs5",
-   "type": "mc",
-   "anchor": "cau-6",
-   "title": "Câu 6",
-   "lesson": "g9/acute-angle-trig-ratios",
-   "skill": "Tỉ số lượng giác của góc nhọn",
-   "levels": [
-    "TH"
-   ],
-   "prompt": "Cho tam giác ABC vuông tại A có AB = 6 cm, BC = 10 cm. Giá trị cos B bằng",
-   "options": [
-    "4/5",
-    "3/5",
-    "8/5",
-    "6/5"
-   ],
-   "answer": "B",
-   "solution": "cos B = AB/BC = 6/10 = 3/5. Phân số trong các phương án bị xếp lệch trong văn bản đọc tự động, cần đối chiếu PDF.",
    "variant": false
   },
   {
