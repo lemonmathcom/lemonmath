@@ -367,6 +367,22 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "1f75d1071f3bc596b72bfd152a00f7568fa4460e"
+  },
+  "trungv": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kỳ I Toán 6 năm học 2025 – 2026 Trường THCS Trưng Vương",
+   "source": "Trường THCS Trưng Vương",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "87bf0d69c0b98e4587b07c7f9770094258f241b7"
+  },
+  "nhuecd": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kỳ I Toán 6 năm học 2024 – 2025 Trường THCS Nguyễn Huệ, Châu Đức",
+   "source": "Trường THCS Nguyễn Huệ, Châu Đức",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "d5e481bba40c2ab8b13dd26d7276102c8386ca7f"
   }
  },
  "questions": [
@@ -10789,6 +10805,111 @@
    ],
    "answer": "D",
    "solution": "$x = 3,7 - 2,3 = 1,4$.",
+   "variant": false
+  },
+  {
+   "code": "trungv",
+   "type": "mc",
+   "anchor": "cau-2a",
+   "title": "Câu 2a",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Tìm số tự nhiên lớn nhất trong dãy liên tiếp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tập hợp A gồm 5 số tự nhiên liên tiếp. Nếu phần tử nhỏ nhất của A là 2025 thì phần tử lớn nhất của A là:",
+   "options": [
+    "2027",
+    "2028",
+    "2029",
+    "2030"
+   ],
+   "answer": "C",
+   "solution": "Năm số tự nhiên liên tiếp bắt đầu từ 2025 là 2025, 2026, 2027, 2028, 2029. Vậy số lớn nhất là 2029.",
+   "variant": false
+  },
+  {
+   "code": "trungv",
+   "type": "mc",
+   "anchor": "cau-2b",
+   "title": "Câu 2b",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 2 và 5",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nếu một số tự nhiên chia hết cho 2 nhưng không chia hết cho 5 thì chữ số tận cùng của số đó có thể là:",
+   "options": [
+    "0",
+    "2",
+    "5",
+    "9"
+   ],
+   "answer": "B",
+   "solution": "Số chia hết cho 2 có chữ số tận cùng chẵn. Số không chia hết cho 5 có chữ số tận cùng khác 0 và 5. Trong các lựa chọn chỉ có 2 thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "trungv",
+   "type": "mc",
+   "anchor": "cau-2c",
+   "title": "Câu 2c",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Chu vi tam giác đều và lục giác đều",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết chu vi của một lục giác đều bằng chu vi của một tam giác đều. Nếu độ dài cạnh của tam giác đều bằng 6cm thì độ dài cạnh của lục giác đều bằng:",
+   "options": [
+    "3cm",
+    "4cm",
+    "6cm",
+    "12cm"
+   ],
+   "answer": "A",
+   "solution": "Chu vi tam giác đều là $3\\cdot6=18$ cm. Lục giác đều có 6 cạnh bằng nhau nên mỗi cạnh dài $18:6=3$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhuecd",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 2",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau đây, số nào chia hết cho 2?",
+   "options": [
+    "213",
+    "371",
+    "295",
+    "352"
+   ],
+   "answer": "D",
+   "solution": "Một số chia hết cho 2 khi chữ số tận cùng là số chẵn. Chỉ 352 có chữ số tận cùng chẵn.",
+   "variant": false
+  },
+  {
+   "code": "nhuecd",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào là số nguyên tố",
+   "options": [
+    "21",
+    "51",
+    "41",
+    "81"
+   ],
+   "answer": "C",
+   "solution": "41 chỉ có hai ước dương là 1 và 41. Các số 21, 51 và 81 đều chia hết cho 3.",
    "variant": false
   }
  ]
