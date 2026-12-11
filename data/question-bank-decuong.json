@@ -6327,27 +6327,6 @@
   {
    "code": "nbth24",
    "type": "mc",
-   "anchor": "cau-1",
-   "title": "Câu 1",
-   "lesson": "g6/g6-equivalent-fractions",
-   "skill": "Nhận biết dạng phân số",
-   "levels": [
-    "NB"
-   ],
-   "prompt": "Cách viết đúng nhất của phân số là:",
-   "options": [
-    "$\\frac{-4}{-9}$",
-    "$\\frac{1}{0}$",
-    "$\\frac{12}{8,5}$",
-    "$\\frac{3,2}{6}$"
-   ],
-   "answer": "A",
-   "solution": "Phân số có dạng $\\frac{a}{b}$ với $a, b \\in \\mathbb{Z}$ và $b \\neq 0$. Do đó cách viết $\\frac{-4}{-9}$ là cách viết phân số đúng.",
-   "variant": false
-  },
-  {
-   "code": "nbth24",
-   "type": "mc",
    "anchor": "cau-2",
    "title": "Câu 2",
    "lesson": "g6/g6-equivalent-fractions",
