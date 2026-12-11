@@ -199,6 +199,14 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "0df72eb61d3fea5a9a46c6a6315487d2ea5714c2"
+  },
+  "hungha": {
+   "grade": 6,
+   "title": "Đề khảo sát chất lượng học kì II Toán 6 năm học 2023 – 2024 Phòng GD&ĐT Hưng Hà",
+   "source": "Phòng GD&ĐT Hưng Hà",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "88b6ba4dee6ea52f977f199578ea5b4c95f7bacf"
   }
  },
  "questions": [
@@ -9277,6 +9285,111 @@
    ],
    "answer": "D",
    "solution": "Các số nguyên $x$ thỏa mãn $-2 < x \\le 2$ là $-1; 0; 1; 2$.\nDo đó tập hợp cần tìm là $\\{-1; 0; 1; 2\\}$.",
+   "variant": false
+  },
+  {
+   "code": "hungha",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm mẫu số của hai phân số bằng nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị của $y$ để $\\frac{3}{7} = \\frac{-9}{y}$ là:",
+   "options": [
+    "24",
+    "-21",
+    "21",
+    "-24"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\frac{3}{7} = \\frac{3 \\cdot (-3)}{7 \\cdot (-3)} = \\frac{-9}{-21}$. Do đó $y = -21$.",
+   "variant": false
+  },
+  {
+   "code": "hungha",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "Sắp xếp phân số theo thứ tự tăng dần",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cách sắp xếp theo thứ tự tăng dần nào sau đây là đúng:",
+   "options": [
+    "$\\frac{-1}{2}; \\frac{-2}{3}; 0; \\frac{-3}{-5}$",
+    "$\\frac{-2}{3}; \\frac{-1}{2}; 0; \\frac{-3}{-5}$",
+    "$\\frac{-2}{3}; \\frac{-1}{2}; \\frac{-3}{-5}; 0$",
+    "$\\frac{-1}{2}; \\frac{-2}{3}; \\frac{-3}{-5}; 0$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\frac{-3}{-5} = \\frac{3}{5} > 0$. Các số âm là $\\frac{-1}{2}$ và $\\frac{-2}{3}$. Quy đồng mẫu: $\\frac{-1}{2} = \\frac{-3}{6}$ và $\\frac{-2}{3} = \\frac{-4}{6}$. Vì $\\frac{-4}{6} < \\frac{-3}{6}$ nên $\\frac{-2}{3} < \\frac{-1}{2}$. Vậy thứ tự tăng dần là: $\\frac{-2}{3}; \\frac{-1}{2}; 0; \\frac{3}{5}$ (tức $\\frac{-3}{-5}$).",
+   "variant": false
+  },
+  {
+   "code": "hungha",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân đến hàng phần mười",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Làm tròn số $9,8462$ đến hàng phần mười ta được kết quả là:",
+   "options": [
+    "$9,8$",
+    "$10$",
+    "$9,9$",
+    "$9,846$"
+   ],
+   "answer": "A",
+   "solution": "Chữ số hàng phần mười là $8$, chữ số sau nó là $4 < 5$ nên ta giữ nguyên chữ số hàng phần mười và bỏ các chữ số thập phân sau nó, được $9,8$.",
+   "variant": false
+  },
+  {
+   "code": "hungha",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Tìm số khi biết một phần tư của số đó",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $\\frac{1}{4}$ của bình nước là $5$ lít. Hỏi cả bình nước chứa được bao nhiêu lít nước?",
+   "options": [
+    "$20$ lít",
+    "$15$ lít",
+    "$54$ lít",
+    "$1,25$ lít"
+   ],
+   "answer": "A",
+   "solution": "Cả bình nước chứa số lít nước là: $5 : \\frac{1}{4} = 5 \\cdot 4 = 20$ (lít).",
+   "variant": false
+  },
+  {
+   "code": "ninhh6",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/line-segments",
+   "skill": "Tỉ số hai độ dài sau khi đổi đơn vị",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đoạn thẳng $AB$ có độ dài $3\\text{ cm}$, đoạn thẳng $CD$ có độ dài $2\\text{ dm}$. Tỉ số độ dài của đoạn thẳng $AB$ và đoạn thẳng $CD$ là",
+   "options": [
+    "$\\frac{3}{2}$.",
+    "$\\frac{2}{3}$.",
+    "$\\frac{3}{20}$.",
+    "$\\frac{20}{3}$."
+   ],
+   "answer": "C",
+   "solution": "Đổi $2\\text{ dm} = 20\\text{ cm}$. Tỉ số độ dài của đoạn thẳng $AB$ và đoạn thẳng $CD$ là $\\frac{3}{20}$.",
    "variant": false
   }
  ]
