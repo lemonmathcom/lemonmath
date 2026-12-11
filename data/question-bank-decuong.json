@@ -8039,6 +8039,132 @@
    "answer": "C",
    "solution": "Các số nguyên tố nhỏ hơn $10$ là $2, 3, 5, 7$. Số $1$ không phải là số nguyên tố, số $9$ là hợp số.",
    "variant": false
+  },
+  {
+   "code": "cvanqa",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 3",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tổng $12 + 36 + x$ chia hết cho 3, $x$ là số nào trong các số sau?",
+   "options": [
+    "52",
+    "61",
+    "72",
+    "80"
+   ],
+   "answer": "C",
+   "solution": "Ta có $12 \\vdots 3$ và $36 \\vdots 3$, để tổng $(12 + 36 + x) \\vdots 3$ thì $x$ phải chia hết cho 3.\nTrong các đáp án chỉ có số $72$ chia hết cho 3 ($7 + 2 = 9 \\vdots 3$).",
+   "variant": false
+  },
+  {
+   "code": "cvanqa",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết số chia hết cho 2, 3 và 5",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số sau, số nào chia hết cho cả 2; 3; 5?",
+   "options": [
+    "40",
+    "126",
+    "45",
+    "120"
+   ],
+   "answer": "D",
+   "solution": "Số chia hết cho cả 2 và 5 phải có tận cùng là chữ số 0. Loại các số 126 và 45.\nTrong các số còn lại:\n- Số 40 có tổng các chữ số là $4 + 0 = 4$ (không chia hết cho 3).\n- Số 120 có tổng các chữ số là $1 + 2 + 0 = 3$ (chia hết cho 3).\nVậy số chia hết cho cả 2, 3 và 5 là 120.",
+   "variant": false
+  },
+  {
+   "code": "cvanqa",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Đọc số La Mã",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số La Mã XVIII có giá trị là:",
+   "options": [
+    "14",
+    "16",
+    "18",
+    "26"
+   ],
+   "answer": "C",
+   "solution": "Số La Mã XVIII gồm X ($10$) + V ($5$) + III ($3$) = $18$.",
+   "variant": false
+  },
+  {
+   "code": "cvanqa",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Tính diện tích hình thoi",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hình thoi $ABCD$ có hai đường chéo là $AC$ và $BD$. Công thức tính diện tích $S$ hình thoi $ABCD$ là:",
+   "options": [
+    "$S = AC \\cdot BD$",
+    "$S = \\frac{AC \\cdot BD}{2}$",
+    "$S = 4 \\cdot AC \\cdot BD$",
+    "$S = 2 \\cdot AC \\cdot BD$"
+   ],
+   "answer": "B",
+   "solution": "Diện tích hình thoi bằng tích độ dài hai đường chéo chia cho 2: $S = \\frac{AC \\cdot BD}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "cvanqa",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện phép tính không có ngoặc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đối với biểu thức không có ngoặc và chỉ có các phép tính: cộng, trừ, nhân, chia, lũy thừa, thì thứ tự thực hiện phép tính đúng là",
+   "options": [
+    "Nhân và chia $\\rightarrow$ Lũy thừa $\\rightarrow$ Cộng và trừ.",
+    "Lũy thừa $\\rightarrow$ Nhân và chia $\\rightarrow$ Cộng và trừ.",
+    "Cộng và trừ $\\rightarrow$ Nhân và chia $\\rightarrow$ Lũy thừa.",
+    "Lũy thừa $\\rightarrow$ Cộng và trừ $\\rightarrow$ Nhân và chia."
+   ],
+   "answer": "B",
+   "solution": "Thứ tự thực hiện phép tính đối với biểu thức không có dấu ngoặc là: Lũy thừa $\\rightarrow$ Nhân và chia $\\rightarrow$ Cộng và trừ.",
+   "variant": false
+  },
+  {
+   "code": "cvanqa",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số dưới đây, số nào là số nguyên tố?",
+   "options": [
+    "7",
+    "9",
+    "12",
+    "15"
+   ],
+   "answer": "A",
+   "solution": "Số 7 chỉ có hai ước là 1 và 7 nên 7 là số nguyên tố. Các số 9, 12, 15 là hợp số.",
+   "variant": false
   }
  ]
 }
