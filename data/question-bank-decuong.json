@@ -8165,6 +8165,405 @@
    "answer": "A",
    "solution": "Số 7 chỉ có hai ước là 1 và 7 nên 7 là số nguyên tố. Các số 9, 12, 15 là hợp số.",
    "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết số chia hết cho cả 2 và 5",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số $134; 768; 640; 295$. Số chia hết cho cả $2$ và $5$ là:",
+   "options": [
+    "$134$",
+    "$768$",
+    "$640$",
+    "$295$"
+   ],
+   "answer": "C",
+   "solution": "Số chia hết cho cả $2$ và $5$ phải có chữ số tận cùng là $0$. Do đó số cần tìm là $640$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/prime-numbers",
+   "skill": "Liệt kê các số nguyên tố nhỏ hơn 10",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp các số nguyên tố nhỏ hơn $10$ là",
+   "options": [
+    "$T = \\{3; 5; 7\\}$",
+    "$T = \\{2; 3; 5\\}$",
+    "$T = \\{1; 2; 3; 5; 7\\}$",
+    "$T = \\{2; 3; 5; 7\\}$"
+   ],
+   "answer": "D",
+   "solution": "Các số nguyên tố nhỏ hơn $10$ là: $2, 3, 5, 7$. Do đó $T = \\{2; 3; 5; 7\\}$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Chia hai lũy thừa cùng cơ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $3^{2024} : 3^2$ dưới dạng lũy thừa là:",
+   "options": [
+    "$3^{1012}$",
+    "$3^{2022}$",
+    "$1012$",
+    "$2022$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $3^{2024} : 3^2 = 3^{2024 - 2} = 3^{2022}$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "lesson": "g6/order-of-operations",
+   "skill": "Tính giá trị biểu thức chứa lũy thừa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị của biểu thức $2^3 \\cdot 18 - 2^3 \\cdot 8$ là:",
+   "options": [
+    "$80$",
+    "$60$",
+    "$0$",
+    "$8$"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $2^3 \\cdot 18 - 2^3 \\cdot 8 = 2^3 \\cdot (18 - 8) = 8 \\cdot 10 = 80$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tìm số mũ của lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biết $2^x = 32$. Tìm giá trị của $x$:",
+   "options": [
+    "$16$",
+    "$4$",
+    "$5$",
+    "$64$"
+   ],
+   "answer": "C",
+   "solution": "Vì $32 = 2^5$ nên $2^x = 2^5 \\Rightarrow x = 5$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "lesson": "g6/prime-numbers",
+   "skill": "Phân tích số ra thừa số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân tích số $98$ ra thừa số nguyên tố, ta được:",
+   "options": [
+    "$2^2 \\cdot 3 \\cdot 5$",
+    "$2^3 \\cdot 3$",
+    "$2^2 \\cdot 7$",
+    "$2 \\cdot 7^2$"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $98 = 2 \\cdot 49 = 2 \\cdot 7^2$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Tính tổng các ước của 12",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tổng các ước của $12$ là:",
+   "options": [
+    "$12$",
+    "$6$",
+    "$27$",
+    "$28$"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp các ước của $12$ là $\\text{Ư}(12) = \\{1; 2; 3; 4; 6; 12\\}$.\nTổng các ước của $12$ là: $1 + 2 + 3 + 4 + 6 + 12 = 28$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Tìm bội chung nhỏ nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "$\\text{BCNN}(6, 8, 15)$ bằng?",
+   "options": [
+    "$0$",
+    "$120$",
+    "$240$",
+    "$30$"
+   ],
+   "answer": "B",
+   "solution": "Ta có:\n$6 = 2 \\cdot 3$\n$8 = 2^3$\n$15 = 3 \\cdot 5$\n$\\Rightarrow \\text{BCNN}(6, 8, 15) = 2^3 \\cdot 3 \\cdot 5 = 8 \\cdot 3 \\cdot 5 = 120$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Tìm ước chung lớn nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số tự nhiên $a$ lớn nhất, biết $24 \\vdots a, 36 \\vdots a$",
+   "options": [
+    "$12$",
+    "$24$",
+    "$72$",
+    "$6$"
+   ],
+   "answer": "A",
+   "solution": "Vì $24 \\vdots a$ và $36 \\vdots a$ nên $a \\in \\text{ƯC}(24, 36)$. Do $a$ là số tự nhiên lớn nhất nên $a = \\text{ƯCLN}(24, 36)$.\nTa có $24 = 2^3 \\cdot 3$ và $36 = 2^2 \\cdot 3^2$.\n$\\Rightarrow a = \\text{ƯCLN}(24, 36) = 2^2 \\cdot 3 = 12$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-19",
+   "title": "Câu 19",
+   "lesson": "g6/set-of-integers",
+   "skill": "Nhận biết tập hợp số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phát biểu nào sau đây là **sai**?",
+   "options": [
+    "$\\mathbb{Z}$ là tập hợp các số nguyên",
+    "Tất cả số nguyên âm đều nhỏ hơn số 0",
+    "Không có số nguyên âm nhỏ nhất",
+    "0 là số nguyên dương nhỏ nhất"
+   ],
+   "answer": "D",
+   "solution": "Số $0$ không là số nguyên âm cũng không là số nguyên dương. Do đó phát biểu \"0 là số nguyên dương nhỏ nhất\" là sai.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-20",
+   "title": "Câu 20",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dùng dấu hiệu chia hết cho 9",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số tự nhiên $a$ để $\\overline{37a}$ chia hết cho 9 là:",
+   "options": [
+    "$5$",
+    "$0$",
+    "$8$",
+    "$9$"
+   ],
+   "answer": "C",
+   "solution": "Số $\\overline{37a} \\vdots 9 \\Leftrightarrow (3 + 7 + a) \\vdots 9 \\Leftrightarrow (10 + a) \\vdots 9$.\nVì $a$ là chữ số nên $a \\in \\{0; 1; 2; ...; 9\\}$, suy ra $a = 8$.",
+   "variant": false
+  },
+  {
+   "code": "tumaii",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Cộng hai phân số khác mẫu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả phép tính $\\dfrac{-2}{3} + \\dfrac{5}{6}$ là:",
+   "options": [
+    "$\\dfrac{1}{3}$",
+    "$\\dfrac{-1}{3}$",
+    "$\\dfrac{-1}{6}$",
+    "$\\dfrac{1}{6}$"
+   ],
+   "answer": "D",
+   "solution": "$\\dfrac{-2}{3} + \\dfrac{5}{6} = \\dfrac{-4}{6} + \\dfrac{5}{6} = \\dfrac{1}{6}$.",
+   "variant": false
+  },
+  {
+   "code": "tumaii",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Tính một phần của số cho trước",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "$\\dfrac{3}{8}$ của $24$ là:",
+   "options": [
+    "$\\dfrac{189}{8}$",
+    "$64$",
+    "$24\\dfrac{3}{8}$",
+    "$9$"
+   ],
+   "answer": "D",
+   "solution": "$24 \\cdot \\dfrac{3}{8} = \\dfrac{24 \\cdot 3}{8} = 3 \\cdot 3 = 9$.",
+   "variant": false
+  },
+  {
+   "code": "tumaii",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "lesson": "g6/points-and-lines",
+   "skill": "Đường thẳng qua hai điểm phân biệt",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Có bao nhiêu đường thẳng đi qua hai điểm $A$ và $B$ cho trước?",
+   "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "Vô số đường thẳng"
+   ],
+   "answer": "A",
+   "solution": "Có duy nhất một đường thẳng đi qua hai điểm phân biệt cho trước.",
+   "variant": false
+  },
+  {
+   "code": "tumaii",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tính chất cơ bản của phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho các số nguyên $a, b, m, n$ với $b, m, n \\neq 0$. Khẳng định nào sau đây là sai?",
+   "options": [
+    "$\\dfrac{a}{b} = \\dfrac{a:n}{b:n}$ (với $n$ là ước chung của $a$ và $b$)",
+    "$\\dfrac{a}{b} = \\dfrac{a \\cdot m}{b \\cdot m}$",
+    "$\\dfrac{a}{b} = \\dfrac{-a}{-b}$",
+    "$\\dfrac{a}{b} = \\dfrac{a + m}{b + m}$"
+   ],
+   "answer": "D",
+   "solution": "Tính chất cơ bản của phân số: $\\dfrac{a}{b} = \\dfrac{a \\cdot m}{b \\cdot m}$ (với $m \\neq 0$) hoặc $\\dfrac{a}{b} = \\dfrac{a:n}{b:n}$. Cộng cả tử và mẫu với cùng một số không tạo ra phân số bằng nhau. Do đó D là khẳng định sai.",
+   "variant": false
+  },
+  {
+   "code": "tumaii",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Điều kiện hai phân số bằng nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hai phân số $\\dfrac{a}{b}$ và $\\dfrac{c}{d}$ bằng nhau khi nào?",
+   "options": [
+    "$ab = cd$",
+    "$ac = bd$",
+    "$ad = bc$",
+    "$cd = ab$"
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa hai phân số bằng nhau: $\\dfrac{a}{b} = \\dfrac{c}{d}$ khi và chỉ khi $ad = bc$.",
+   "variant": false
+  },
+  {
+   "code": "tumaii",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "Chuyển hỗn số thành phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hỗn số $3\\dfrac{1}{2}$ được viết dạng phân số là:",
+   "options": [
+    "$\\dfrac{-7}{2}$",
+    "$\\dfrac{7}{-2}$",
+    "$\\dfrac{2}{7}$",
+    "$\\dfrac{7}{2}$"
+   ],
+   "answer": "D",
+   "solution": "$3\\dfrac{1}{2} = \\dfrac{3 \\cdot 2 + 1}{2} = \\dfrac{7}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "tumaii",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/line-segments",
+   "skill": "Độ dài đoạn thẳng khi biết trung điểm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho điểm $I$ là trung điểm của đoạn thẳng $PQ$ và $PI = 5\\text{cm}$. Độ dài đoạn thẳng $PQ$ là:",
+   "options": [
+    "$5\\text{cm}$",
+    "$2,5\\text{cm}$",
+    "$7,5\\text{cm}$",
+    "$10\\text{cm}$"
+   ],
+   "answer": "D",
+   "solution": "Vì $I$ là trung điểm của đoạn thẳng $PQ$ nên $PQ = 2 \\cdot PI = 2 \\cdot 5 = 10\\text{cm}$.",
+   "variant": false
+  },
+  {
+   "code": "tumaii",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "lesson": "g6/line-segments",
+   "skill": "Nhận biết trung điểm của đoạn thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đoạn thẳng $AB$, điểm $M$ là trung điểm của $AB$ nếu:",
+   "options": [
+    "Điểm $M$ nằm giữa 2 điểm $A, B$ và $MA > MB$",
+    "Điểm $M$ nằm giữa 2 điểm $A, B$ và $AM = MB$",
+    "Điểm $M$ cách đều 2 điểm $A$ và $B$",
+    "Điểm $M$ nằm trên đoạn thẳng $AB$"
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa, trung điểm của đoạn thẳng là điểm nằm giữa hai đầu mút và cách đều hai đầu mút đó ($AM = MB$).",
+   "variant": false
   }
  ]
 }
