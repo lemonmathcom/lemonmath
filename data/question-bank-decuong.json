@@ -23,6 +23,14 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "b00cd6171fa916afba22e06e6163cdb0caa2ff4b"
+  },
+  "2hbrkv": {
+   "grade": 6,
+   "title": "Đề cuối học kỳ 2 Toán 6 năm 2023 – 2024 trường THCS Đống Đa – Hà Nội",
+   "source": "Trường THCS Đống Đa, Hà Nội",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "d1c31555a4bffdf7fcaefe26e5c3fa2a334c9537"
   }
  },
  "questions": [
@@ -5825,6 +5833,132 @@
    ],
    "answer": "C",
    "solution": "Số 17 chỉ có 2 ước là 1 và 17 nên 17 là số nguyên tố. Các số 10, 21, 32 là hợp số.",
+   "variant": false
+  },
+  {
+   "code": "2hbrkv",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Cộng số thập phân có dấu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả phép tính: $13,292 + (-2,135)$ là",
+   "options": [
+    "11,55",
+    "11,157",
+    "11,175",
+    "11,75"
+   ],
+   "answer": "B",
+   "solution": "$13,292 + (-2,135) = 13,292 - 2,135 = 11,157$.",
+   "variant": false
+  },
+  {
+   "code": "2hbrkv",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Nhân số thập phân có dấu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả phép tính $(-4,4) \\cdot 3,2$ là",
+   "options": [
+    "-14,8",
+    "-1,48",
+    "-14,08",
+    "14,08"
+   ],
+   "answer": "C",
+   "solution": "$(-4,4) \\cdot 3,2 = -(4,4 \\cdot 3,2) = -14,08$.",
+   "variant": false
+  },
+  {
+   "code": "2hbrkv",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân đến hàng phần trăm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số $56,087$ đến hàng phần trăm, ta được",
+   "options": [
+    "56,08",
+    "56,09",
+    "56",
+    "56,1"
+   ],
+   "answer": "B",
+   "solution": "Chữ số hàng phần nghìn là $7 \\ge 5$ nên ta tăng chữ số hàng phần trăm thêm 1 đơn vị và bỏ các chữ số sau hàng phần trăm, được $56,09$.",
+   "variant": false
+  },
+  {
+   "code": "2hbrkv",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Tính giá trị phân số của một số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "$\\frac{3}{8}$ của $24$ là:",
+   "options": [
+    "3",
+    "9",
+    "64",
+    "8"
+   ],
+   "answer": "B",
+   "solution": "$\\frac{3}{8}$ của $24$ là $24 \\cdot \\frac{3}{8} = 9$.",
+   "variant": false
+  },
+  {
+   "code": "2hbrkv",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tìm một số khi biết phần trăm của số đó",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "$75\\%$ của một số bằng $96$. Số đó là:",
+   "options": [
+    "125",
+    "72",
+    "60",
+    "128"
+   ],
+   "answer": "D",
+   "solution": "Số đó là $96 : 75\\% = 96 : \\frac{3}{4} = 96 \\cdot \\frac{4}{3} = 128$.",
+   "variant": false
+  },
+  {
+   "code": "2hbrkv",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "lesson": "g6/intro-to-angles",
+   "skill": "Phân loại góc theo số đo",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho góc $\\widehat{xOy} = 100^\\circ$. Góc $\\widehat{xOy}$ là góc:",
+   "options": [
+    "Góc nhọn",
+    "Góc vuông",
+    "Góc tù",
+    "Góc bẹt"
+   ],
+   "answer": "C",
+   "solution": "Góc có số đo bằng $100^\\circ$ (lớn hơn $90^\\circ$ và nhỏ hơn $180^\\circ$) là góc tù.",
    "variant": false
   }
  ]
