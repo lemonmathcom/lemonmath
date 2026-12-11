@@ -31,6 +31,14 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "d1c31555a4bffdf7fcaefe26e5c3fa2a334c9537"
+  },
+  "nslb25": {
+   "grade": 6,
+   "title": "Đề kiểm tra học kỳ 1 Toán 6 năm 2024 – 2025 trường THCS Ngô Sĩ Liên – Hà Nội",
+   "source": "Trường THCS Ngô Sĩ Liên, Hà Nội",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "212e4cdb884de12088063d000b5b210ff57251b6"
   }
  },
  "questions": [
@@ -5959,6 +5967,111 @@
    ],
    "answer": "C",
    "solution": "Góc có số đo bằng $100^\\circ$ (lớn hơn $90^\\circ$ và nhỏ hơn $180^\\circ$) là góc tù.",
+   "variant": false
+  },
+  {
+   "code": "nslb25",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/set-of-integers",
+   "skill": "Nhận biết phần tử của tập hợp số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$7,2 \\in \\mathbb{Z}$",
+    "$-20 \\in \\mathbb{N}$",
+    "$-8 \\in \\mathbb{Z}$",
+    "$8,5 \\in \\mathbb{N}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $-8$ là một số nguyên âm nên $-8 \\in \\mathbb{Z}$.",
+   "variant": false
+  },
+  {
+   "code": "nslb25",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/set-of-integers",
+   "skill": "Nhận biết số nguyên dương",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số nguyên sau: $-2021; 2025; 0; -2024$. Số nguyên dương là:",
+   "options": [
+    "$0$",
+    "$-2021$",
+    "$-2024$",
+    "$2025$"
+   ],
+   "answer": "D",
+   "solution": "Số $2025 > 0$ nên $2025$ là số nguyên dương.",
+   "variant": false
+  },
+  {
+   "code": "nslb25",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Mô tả tập hợp số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây là đúng?",
+   "options": [
+    "Số đối của một số nguyên luôn nhỏ hơn chính số nguyên đó.",
+    "Tập hợp số nguyên bao gồm số nguyên âm và số nguyên dương.",
+    "Tập hợp số nguyên bao gồm số tự nhiên và số nguyên âm.",
+    "Số nguyên âm lớn nhất có hai chữ số là $-99$."
+   ],
+   "answer": "C",
+   "solution": "Tập hợp số nguyên gồm các số nguyên âm, số 0 và các số nguyên dương. Tập hợp số tự nhiên gồm số 0 và các số nguyên dương. Vì vậy C đúng.",
+   "variant": false
+  },
+  {
+   "code": "nslb25",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp các số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Các số $2; 11; 0; -7; -5$ được sắp xếp theo thứ tự giảm dần là:",
+   "options": [
+    "$0; 2; 11; -7; -5$",
+    "$11; 2; 0; -5; -7$",
+    "$-7; -5; 0; 2; 11$",
+    "$11; 2; 0; -7; -5$"
+   ],
+   "answer": "B",
+   "solution": "So sánh các số: $11 > 2 > 0 > -5 > -7$.\nVậy dãy số được sắp xếp theo thứ tự giảm dần là: $11; 2; 0; -5; -7$.",
+   "variant": false
+  },
+  {
+   "code": "nslb25",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của một số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số $(-15)$ là:",
+   "options": [
+    "$15$",
+    "$-15$",
+    "$-51$",
+    "$51$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của số $(-15)$ là $15$.",
    "variant": false
   }
  ]
