@@ -182,8 +182,8 @@
 
   function answerMarkup({ answers, answerHtml }) {
     return answerHtml || (answers.length > 1
-      ? `<ul lang="vi">${answers.map((value) => `<li>${esc(value)}</li>`).join('')}</ul>`
-      : `<p lang="vi">${esc(answers[0])}</p>`);
+      ? `<ul lang="${lang}">${answers.map((value) => `<li>${esc(value)}</li>`).join('')}</ul>`
+      : `<p lang="${lang}">${esc(answers[0])}</p>`);
   }
 
   const sourceUrl = ({ code, anchor, sourceHref }) => sourceHref || `/d/${code}#${anchor}`;
@@ -200,14 +200,14 @@
   }
 
   function promptMarkup(question) {
-    return `<div class="qb-prompt prose" lang="vi">${question.prompt}${choices(question)}</div>`;
+    return `<div class="qb-prompt prose" lang="${lang}">${question.prompt}${choices(question)}</div>`;
   }
 
   function solutionMarkup(question) {
     return `<details class="qb-solution"><summary>${esc(T.reveal)}</summary>
       <div class="qb-worked prose"><h3>${esc(T.answer)}</h3>
-        <div lang="vi">${answerMarkup(question)}</div>
-        <h3>${esc(T.solution)}</h3><div lang="vi">${question.explanation}</div></div>
+        <div lang="${lang}">${answerMarkup(question)}</div>
+        <h3>${esc(T.solution)}</h3><div lang="${lang}">${question.explanation}</div></div>
     </details>`;
   }
 
@@ -218,7 +218,7 @@
       const item = bank.lessons[lesson];
       const labels = [...new Set(levels)].map((key) => `<abbr title="${esc(T.levels[key])}">${key}</abbr>`).join(' ');
       return `<li><a href="${esc(item.links[lang])}">${esc(item.title[lang])}</a> ${labels}
-        <span lang="vi">${esc(marker)} · ${esc(skill)}</span></li>`;
+        <span lang="${lang}">${esc(marker)} · ${esc(skill)}</span></li>`;
     }).join('');
     // 'outline': a school outline whose original file is not online; its link opens the lesson
     const sourceLabel = (sourceKind === 'lesson' || sourceKind === 'generated' || sourceKind === 'outline') && T.sourceLesson
@@ -246,19 +246,19 @@
       <button class="btn btn-ghost" type="button" data-qb-move="-1">↑</button>
       <button class="btn btn-ghost" type="button" data-qb-move="1">↓</button>
     </div>` : '';
-    const heading = `<h2 id="${headingId}" lang="vi" data-qb-order-title>${esc(title)}</h2>`;
+    const heading = `<h2 id="${headingId}" lang="${lang}" data-qb-order-title>${esc(title)}</h2>`;
     const contents = `${promptMarkup(question)}
       <ul class="qb-tags" aria-label="${esc(T.lesson)}">${classification}</ul>
       ${solutionMarkup(question)}
-      <p class="qb-source"><a href="${esc(sourceUrl(question))}">${esc(sourceLabel)}</a><span lang="vi">${origin}</span></p>`;
+      <p class="qb-source"><a href="${esc(sourceUrl(question))}">${esc(sourceLabel)}</a><span lang="${lang}">${origin}</span></p>`;
     article.innerHTML = `<div class="qb-card-head">
       <div class="qb-meta"><span>${esc(T.grade)} ${grade}</span><span>${esc(T.types[type])}</span></div>
       <div class="qb-card-actions">${order}${pick}</div>
       </div>${compact ? `<details class="qb-review-details">
-        <summary>${heading}<span class="qb-review-source" lang="vi">${origin}</span></summary>
+        <summary>${heading}<span class="qb-review-source" lang="${lang}">${origin}</span></summary>
         <div class="qb-review-content">${contents}</div>
       </details>` : heading + contents}
-      ${inGallery ? `<div class="qb-card-snippet" lang="vi">${questionPromptFragment(question).firstElementChild?.outerHTML ||
+      ${inGallery ? `<div class="qb-card-snippet" lang="${lang}">${questionPromptFragment(question).firstElementChild?.outerHTML ||
         esc(questionPreviewText(question))}</div>` : ''}`;
     if (pickedCount) {
       const input = article.querySelector('[data-qb-pick]');
@@ -305,7 +305,7 @@
   function openQuickQuestion(question, label) {
     cancelDrag();
     quickTitle.textContent = label;
-    quickBody.innerHTML = `<p class="qb-quick-source" lang="vi">${esc(question.title)} · ${esc(question.originalSource || bank.papers[question.code])}</p>
+    quickBody.innerHTML = `<p class="qb-quick-source" lang="${lang}">${esc(question.title)} · ${esc(question.originalSource || bank.papers[question.code])}</p>
       ${promptMarkup(question)}${solutionMarkup(question)}`;
     quickDialog.showModal();
     quickDialog.scrollTop = 0;
@@ -327,7 +327,7 @@
         <span class="sr" data-qb-tray-label></span>
         <span class="qb-tray-number" data-qb-position aria-hidden="true"></span>
       <span class="qb-tray-look" aria-hidden="true">${esc(T.print.quick)}</span>
-        <span class="qb-tray-snippet" lang="vi">${snippet}</span>
+        <span class="qb-tray-snippet" lang="${lang}">${snippet}</span>
       </button>
       <span data-qb-order-title hidden>${esc(question.title)}</span>
       <div class="qb-tray-actions">
@@ -1488,10 +1488,10 @@
     return questions.map((question, i) => `<article class="qb-sheet-answer">
       <h3>${esc(T.print.question)} ${i + 1}</h3>
       <b class="qb-sheet-answer-label">${esc(T.answer)}</b>
-      <div class="qb-sheet-result" lang="vi">${answerMarkup(question)}</div>
+      <div class="qb-sheet-result" lang="${lang}">${answerMarkup(question)}</div>
       <b class="qb-sheet-answer-label">${esc(T.solution)}</b>
       <span class="qb-sheet-explanation-divider" aria-hidden="true">·</span>
-      <div class="qb-sheet-explanation" lang="vi">${question.explanation}</div>
+      <div class="qb-sheet-explanation" lang="${lang}">${question.explanation}</div>
     </article>`).join('');
   }
 
@@ -1552,7 +1552,7 @@
 
   function makeSheet(questions, draft) {
     const questionMarkup = (question, i) => `<article class="qb-sheet-question" data-question-type="${question.type}">
-      <div class="qb-sheet-content" lang="vi"><b>${esc(T.print.question)} ${i + 1}.</b> ${question.prompt}${choices(question)}</div>
+      <div class="qb-sheet-content" lang="${lang}"><b>${esc(T.print.question)} ${i + 1}.</b> ${question.prompt}${choices(question)}</div>
       ${question.type === 'sa' ? '<div class="qb-sheet-short-line" aria-hidden="true"></div>' : ''}
       ${question.type === 'tl' ? '<div class="qb-sheet-writing-lines" aria-hidden="true"><i></i><i></i></div>' : ''}
     </article>`;
@@ -1730,7 +1730,7 @@
       ${dragHint ? '<span class="qb-drag-handle" data-qb-drag aria-hidden="true"></span>' : ''}
       <div class="qb-preview-order-text">
         <strong data-qb-position data-qb-order-title></strong>
-        <span lang="vi">${esc(questionPreviewText(question))}</span>
+        <span lang="${lang}">${esc(questionPreviewText(question))}</span>
       </div>
       <div class="qb-order">
         <button class="btn btn-ghost" type="button" data-qb-move="-1">↑</button>

@@ -577,29 +577,36 @@ function onlineWorksheetBank(sheet) {
   };
 }
 
-function renderOnlineWorksheet(sheet) {
+function renderOnlineWorksheet(sheet, lang = 'vi', bank) {
+  const en = lang === 'en';
+  if (en && bank?.language !== 'en') throw new Error('English worksheet needs the English question bank');
   // a question whose figure is missing is left out of the page too (numbers close up: Câu 1, 2, … by position)
-  const questions = sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex')).filter((q) => !figureProblem(q));
+  const questions = en ? bank.questions.filter((q) => q.code === sheet.ma).sort((a, b) => a.anchor.localeCompare(b.anchor, 'en', { numeric: true }))
+    : sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex')).filter((q) => !figureProblem(q));
   const optionColumns = new Map(sheet.questions.map((question, index) => ['cau-' + (index + 1), optCols(question.options)]));
-  const credit = onlineWorksheetCredit(sheet);
+  const credit = en ? questions[0]?.originalSource || '' : onlineWorksheetCredit(sheet);
   const sourceUrl = sheet.sourcePath ? dropboxDownloadUrl(sheet.sourcePath) : undefined;
   const groups = documentParts.group(questions);
-  const solutions = `<h2 id="loi-giai">Đáp án và lời giải</h2>
-    ${groups.map(({ type, items }) => `<div class="library-paper-part"><h3 class="lm-doc-part">${documentParts.part('vi', type, items.length).title}</h3>
-      ${items.map((q, i) => `<section data-question-type="${q.type}"><h4>Câu ${i + 1}.</h4><div><strong>Đáp án</strong> ${q.answerHtml || esc(q.answers[0])}</div>${q.explanation}</section>`).join('')}</div>`).join('')}`;
-  return `<div class="prose paper-prose online-worksheet" lang="vi">
-    <p class="library-source-details">${sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. '}${esc(sheet.nguon)}</p>
-    ${credit ? `<p class="library-source-print">Nguồn: ${esc(credit)}</p>` : ''}
-    ${sourceUrl ? `<p class="library-source-details"><a href="${esc(sourceUrl)}">Tải tài liệu gốc</a></p>` : ''}
-    <h2>Đề bài</h2>
-    ${groups.map(({ type, items }) => `<div class="library-paper-part">${documentParts.heading('vi', type, items.length)}
-      ${items.map((q, i) => `<section aria-labelledby="${q.anchor}" data-question-type="${q.type}"><h4 id="${q.anchor}">Câu ${i + 1}.</h4>
+  const questionLabel = en ? 'Question' : 'Câu';
+  const solutions = `<h2 id="loi-giai">${en ? 'Answers and solutions' : 'Đáp án và lời giải'}</h2>
+    ${groups.map(({ type, items }) => `<div class="library-paper-part"><h3 class="lm-doc-part">${documentParts.part(lang, type, items.length).title}</h3>
+      ${items.map((q, i) => `<section data-question-type="${q.type}"><h4>${questionLabel} ${i + 1}.</h4><div><strong>${en ? 'Answer' : 'Đáp án'}</strong> ${q.answerHtml || esc(q.answers[0])}</div>${q.explanation}</section>`).join('')}</div>`).join('')}`;
+  const html = `<div class="prose paper-prose online-worksheet" lang="${lang}">
+    <p class="library-source-details">${en ? (sheet.sourcePath ? 'Digitised and edited by Lemonmath. ' : 'Questions and solutions by Lemonmath. ') : (sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. ')}${esc(en ? credit : sheet.nguon)}</p>
+    ${credit ? `<p class="library-source-print">${en ? 'Source' : 'Nguồn'}: ${esc(credit)}</p>` : ''}
+    ${sourceUrl ? `<p class="library-source-details"><a href="${esc(sourceUrl)}">${en ? 'Download the original document (Vietnamese)' : 'Tải tài liệu gốc'}</a></p>` : ''}
+    <h2>${en ? 'Questions' : 'Đề bài'}</h2>
+    ${groups.map(({ type, items }) => `<div class="library-paper-part">${documentParts.heading(lang, type, items.length)}
+      ${items.map((q, i) => `<section aria-labelledby="${q.anchor}" data-question-type="${q.type}"><h4 id="${q.anchor}">${questionLabel} ${i + 1}.</h4>
       ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}" class="worksheet-choice-list${q.type === 'mc' ? ' columns-' + optionColumns.get(q.anchor) : ''}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}</div>`).join('')}
     ${sheet.loai === 'phieu-on-tap' ? `<details class="box box-solution worksheet-answers">
-      <summary>Xem đáp án</summary>
+      <summary>${en ? 'Show answers' : 'Xem đáp án'}</summary>
       <div class="box-body">${solutions}</div>
     </details>` : solutions}
   </div>`;
+  return en ? html.replace(/<span class="tex"([^>]*)>([\s\S]*?)<\/span>/g, (_, attrs, tex) =>
+    require('katex').renderToString(tex.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&'),
+      { displayMode: attrs.includes('data-d'), throwOnError: false, trust: false })) : html;
 }
 
 function supplementQuestions(libraryByCode) {
@@ -890,26 +897,42 @@ function finishQuestionBank({ gathered, publishedLessons, libraryByCode, fromLes
 /* Synchronous: pictures elsewhere count as found unless an earlier network check of this build said otherwise. */
 const buildQuestionBank = (grades) => finishQuestionBank(gatherQuestionBank(grades));
 
-async function writeQuestionBank(out, grades) {
+// Source worksheets retain some questions deliberately excluded from standalone
+// practice. Translate those too, without adding them back to the public bank.
+function translationSource(bank) {
+  const seen = new Set(bank.questions.map(q => q.code + '#' + q.anchor));
+  const extra = onlineWorksheets.flatMap(sheet => sourceQuestions(onlineWorksheetBank(sheet), 'worksheet'))
+    .filter(q => !figureProblem(q) && !seen.has(q.code + '#' + q.anchor));
+  return { ...bank, papers: { ...bank.papers, ...Object.fromEntries(onlineWorksheets.map(s => [s.ma, s.tieu_de])) },
+    questions: [...bank.questions, ...extra] };
+}
+
+async function prepareQuestionBank(grades) {
   const gathered = gatherQuestionBank(grades);
   await checkImages(questionImages(gathered.gathered));
-  const bank = finishQuestionBank(gathered);
+  return finishQuestionBank(gathered);
+}
+
+async function writeQuestionBank(out, grades, lang = 'vi', original) {
+  const source = original || await prepareQuestionBank(grades);
+  const bank = lang === 'en' && source.language !== 'en' ? require('./question-bank-english').localize(source) : source;
+  const dataName = lang === 'en' ? 'question-bank-data-en' : 'question-bank-data';
   const { missingFigures, unchecked, ...shown } = bank;   // the list of dropped questions is for the build log only
   const assets = path.join(out, 'assets');
   const data = JSON.stringify(shown);
   if (Buffer.byteLength(data) <= 8 * 1024 * 1024) {
-    fs.writeFileSync(path.join(assets, 'question-bank-data.json'), data);
+    fs.writeFileSync(path.join(assets, dataName + '.json'), data);
   } else {
     const { questions, ...index } = shown;
     const questionFiles = [];
     for (let i = 0; i < questions.length; i += 500) {
       const group = JSON.stringify(questions.slice(i, i + 500));
       const digest = createHash('sha256').update(group).digest('hex').slice(0, 16);
-      const filename = 'question-bank-data-' + digest + '.json';
+      const filename = dataName + '-' + digest + '.json';
       fs.writeFileSync(path.join(assets, filename), group);
       questionFiles.push(filename);
     }
-    fs.writeFileSync(path.join(assets, 'question-bank-data.json'), JSON.stringify({ ...index, questionFiles }));
+    fs.writeFileSync(path.join(assets, dataName + '.json'), JSON.stringify({ ...index, questionFiles }));
   }
   fs.copyFileSync(path.join(__dirname, 'question-bank-client.js'), path.join(assets, 'question-bank.js'));
   fs.copyFileSync(path.join(__dirname, 'question-bank.css'), path.join(assets, 'question-bank.css'));
@@ -1164,9 +1187,7 @@ function teacherBankItems(bank, fixed) {
     const opts = q.options.map((o) => plain(o));
     // Generated questions may differ by their diagram and be used in more than
     // one lesson. A question in one lesson must not hide it from another.
-    const twin = q.sourceKind === 'generated'
-      ? JSON.stringify([q.tags[0].lesson, q.type, q.prompt, ...q.options])
-      : [q.grade, q.type, plain(q.prompt).toLowerCase().replace(/\s+/g, ''), ...opts.map((o) => o.toLowerCase().replace(/\s+/g, ''))].join('|');
+    const twin = q.teacherKey || require('./question-bank-english').teacherKey(q);
     if (seen.has(twin)) continue;
     const row = { y: q.type, q: q.prompt.trim(), e: (q.explanation || '').trim() };
     const levels = q.tags.flatMap((tag) => tag.levels);
@@ -1178,10 +1199,10 @@ function teacherBankItems(bank, fixed) {
       row.c = optCols(opts.map((o) => o.replace(/\.\s*$/, '')));
       if (opts.some((o) => fixed.test(o))) row.x = 1;
     } else if (q.type === 'tf') {
-      const said = q.answers.join(' '), marks = said.match(/Đúng|Sai/g) || (/^(?:[a-d]\)\s*[ĐS]\.?\s*){4}$/.test(said) ? said.match(/[ĐS](?=\.?(\s|$))/g).map((m) => m === 'Đ' ? 'Đúng' : 'Sai') : []);
+      const said = q.answers.join(' '), marks = said.match(/Đúng|Sai|True|False/g) || (/^[TF]{4}$/.test(said) ? [...said].map((m) => m === 'T' ? 'True' : 'False') : /^(?:[a-d]\)\s*[ĐS]\.?\s*){4}$/.test(said) ? said.match(/[ĐS](?=\.?(\s|$))/g).map((m) => m === 'Đ' ? 'Đúng' : 'Sai') : []);
       if (q.options.length !== 4 || marks.length !== 4) { skipped++; continue; }
       row.o = q.options.map(unwrap);
-      row.k = marks.map((m) => m === 'Đúng' ? 'T' : 'F').join('');
+      row.k = marks.map((m) => m === 'Đúng' || m === 'True' ? 'T' : 'F').join('');
     } else {
       const raw = q.answers[0].trim().replace(/^\$([^$]*)\$\.?$/, '$1').replace(/\{,\}/g, ',').replace(/[−–]/g, '-')
         .replace(/\.$/, '').replace(/\s+/g, '');
@@ -1207,4 +1228,4 @@ function teacherBankItems(bank, fixed) {
   return { byLesson, skipped };
 }
 
-module.exports = { questionBankDir, questionBankText, buildQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };
+module.exports = { questionBankDir, questionBankText, buildQuestionBank, translationSource, prepareQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };

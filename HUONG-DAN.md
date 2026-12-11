@@ -93,3 +93,20 @@ Dòng **CẢNH BÁO** không làm hỏng website, chỉ là gợi ý (ví dụ m
 - Tên chương, tên bài theo mục lục sách *Kết nối tri thức* và chương trình GDPT 2018; **toàn bộ lời giảng, ví dụ, bài tập là nội dung mới viết**, không sao chép từ sách.
 - Lộ trình lớp 1–9, 11, 12 chỉ tới cấp chương. Nên đối chiếu tên chương với sách giáo khoa bản mới nhất; chỗ nào lệch, sửa trong `data/curriculum.json` (các trường `vi` và `en`).
 - Bạn là giáo viên toán lớp 10: hãy là người duyệt cuối cho mọi bài trước khi giới thiệu rộng rãi.
+
+## Bắt buộc song ngữ khi cập nhật ngân hàng câu hỏi
+
+Mỗi lần thêm hoặc sửa câu hỏi phải cập nhật bản tiếng Anh trong cùng lượt đăng.
+Không bỏ qua bước này: quy trình triển khai sẽ dừng nếu thiếu bản dịch, bản dịch
+không còn khớp nội dung gốc, hoặc kiểm tra công thức/đáp án không đạt.
+
+1. Chạy `node tools/translate-question-bank.js --refresh --audit` để kiểm tra phần thiếu.
+2. Cấu hình `GEMINI_API_KEY` trong môi trường và chạy
+   `node tools/translate-question-bank.js --refresh` để dịch phần mới. Lệnh này gửi
+   nội dung tới Gemini và có thể phát sinh phí; không ghi khóa vào mã nguồn.
+3. Rà soát bản dịch, chạy `node --test tools/test/question-bank-english.test.js`
+   và `node tools/audit-question-bank-english.js`.
+4. Commit dữ liệu câu hỏi cùng `data/question-bank-english.json`, sau đó triển khai.
+
+Nếu kiểm tra không đạt, website giữ phiên bản đã đăng trước đó. Các tài liệu PDF/Word
+nguồn tải về vẫn giữ ngôn ngữ gốc.

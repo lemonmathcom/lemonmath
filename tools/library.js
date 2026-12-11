@@ -182,24 +182,26 @@ function printWorksheetCard(row, lang) {
   </article>`;
 }
 
-function studyUse(row, T, period) {
+function studyUse(row, T, period, title = row.tieu_de) {
   const term = T.periods[period];
-  const parts = row.tieu_de.split(' · ');
+  const parts = title.split(' · ');
   const goals = T.goals;
   if (row.loai === 'de-thi') return [term, goals.exam];
   if (row.loai === 'de-luyen') return [term, (period === 'tn' ? goals.graduation : goals.practice)(row.phut)];
   if (row.loai === 'de-cuong') return [term, goals.guide(parts[3])];
   if (period !== 'topic') return [term, goals.review()];
 
-  const topic = parts[1] || row.tieu_de.split(' - ').at(-1);
+  const topic = parts[1] || title.split(' - ').at(-1);
   if (/^Đề ôn tập Toán/.test(row.tieu_de)) return [T.duringReview, goals.mixed(topic, row.phut)];
   if (/^Phiếu bài toán thực tế/.test(row.tieu_de)) return [T.afterBasics, goals.applied(topic)];
   if (/^Phiếu vận dụng cao/.test(row.tieu_de)) return [T.afterBasics, goals.advanced(topic)];
   return [T.afterTopic, goals.review(topic)];
 }
 
-function libraryCard(row, lang, period) {
+function libraryCard(row, lang, period, titles) {
   const T = libraryText[lang];
+  const title = lang === 'en' && titles?.[row.ma] || row.tieu_de;
+  const titleLang = lang === 'en' && titles?.[row.ma] ? 'en' : 'vi';
   const titleId = 'library-' + row.ma;
   const lookup = row.slug ? onlineWorksheetUrl(lang, row) : lookupUrl(row.ma);
   const related = row.loai === 'de-cuong' && !row.tep_loi_giai;
@@ -224,13 +226,13 @@ function libraryCard(row, lang, period) {
         data-preview-title="${esc((lang === 'vi' ? 'Lời giải · ' : 'Solutions · ') + row.tieu_de)}">
       ${solutionsLink}
     </span>` : solutionsLink;
-  const [time, purpose] = studyUse(row, T, period);
+  const [time, purpose] = studyUse(row, T, period, title);
   const typeBadge = row.loai === 'phieu-on-tap' ? '' : `<span>${esc(T.types[row.loai])}</span>`;
   const onlineWorksheet = row.slug && row.loai === 'phieu-on-tap';
 
   return `<article class="card library-card" data-library-grade="${esc(row.lop)}" data-library-type="${esc(row.loai)}" data-library-period="${esc(period)}" aria-labelledby="${titleId}"${primaryPreview}>
     <p class="library-meta"><span>${esc(T.gradeName(row.lop))}</span>${typeBadge}</p>
-    <h2 id="${titleId}" lang="vi"><a href="${lookup}"${row.tep_pdf ? ' data-preview-hover' : ''}>${esc(row.tieu_de)}</a></h2>
+    <h2 id="${titleId}" lang="${titleLang}"><a href="${lookup}"${row.tep_pdf ? ' data-preview-hover' : ''}>${esc(title)}</a></h2>
     <dl class="library-study">
       <div>
         <dt>${icon('clock', 16)}<span class="library-study-label">${esc(T.period)}</span></dt>
@@ -268,7 +270,7 @@ function webPaperCard(row, lang, index) {
 
 const option = (value, label) => `<option value="${esc(value)}">${esc(label)}</option>`;
 
-function renderLibraryResults(lang, rows, count, searchLabel) {
+function renderLibraryResults(lang, rows, count, searchLabel, titles) {
   const T = libraryText[lang];
   const grades = [...new Set(rows.map((row) => row.lop))].sort((a, b) => a - b);
   const types = [...new Set(rows.map((row) => row.loai))];
@@ -291,19 +293,19 @@ function renderLibraryResults(lang, rows, count, searchLabel) {
   <div class="cards library-grid" id="library-results">
     ${rows.map((row, i) => {
       if (row.url) return webPaperCard(row, lang, i);
-      return row.pdf_in && !row.slug ? printWorksheetCard(row, lang) : libraryCard(row, lang, periods[i]);
+      return row.pdf_in && !row.slug ? printWorksheetCard(row, lang) : libraryCard(row, lang, periods[i], titles);
     }).join('\n')}
   </div>${rows.some((row) => row.tep_pdf || row.storage) ? renderPreviewPanel(lang) : ''}`;
 }
 
-function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle, folders) {
+function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle, folders, titles) {
   const T = libraryText[lang];
   return `<header class="gradehead library-head"><div><h1>${esc(T.title)}</h1><p class="lead">${esc(T.lead)}</p>
     <p class="hero-actions"><a class="btn btn-ghost" href="${esc(bankUrl)}">${esc(bankTitle)}</a>
     <a class="btn btn-ghost" href="${esc(examUrl)}">${esc(examTitle)}</a></p></div>
     ${mascot({ cls: 'grade-mascot', mood: 'happy' })}</header>
   ${folders}
-  ${renderLibraryResults(lang, documents, T.count)}`;
+  ${renderLibraryResults(lang, documents, T.count, undefined, titles)}`;
 }
 
 const renderPastPapers = (lang) => renderLibraryResults(lang, pastPapers, pastPapersText[lang].shown, pastPapersText[lang].search);

@@ -31,7 +31,7 @@ const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorkshee
   pastPaperCount, pastPapersText, renderPastPapers } = require('./library.js');
 const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-preview.js');
 const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage } = require('./library-dropbox.js');
-const { questionBankDir, questionBankText, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
+const { questionBankDir, questionBankText, prepareQuestionBank, translationSource, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const { missingFigure } = require('./figure-rules.js');
 const practiceBank = require('./practice-bank.js');
 const { journeyDiagnostic } = require('./journey-diagnostic.js');
@@ -640,11 +640,11 @@ function examsPage(lang, intro) {
   }), intro.modified);
 }
 
-function libraryPage(lang) {
+function libraryPage(lang, bank) {
   const T = UI[lang], L = libraryText[lang], d = libraryDir(lang), alt = libraryDir(other(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title,
-      relDir(d, examTarget(lang, pastPaperTrack)), pastPaperTrack[lang], renderDropboxCollections(lang, d, 'library'));
+      relDir(d, examTarget(lang, pastPaperTrack)), pastPaperTrack[lang], renderDropboxCollections(lang, d, 'library'), bank.papers);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
     scripts: ['assets/library.js', PDF_PREVIEW_SCRIPT], styles: ['assets/library.css', ...PDF_PREVIEW_STYLES],
@@ -653,20 +653,20 @@ function libraryPage(lang) {
     .map((file) => isoDay(gitDate(file)))));
 }
 
-function onlineWorksheetPage(lang, sheet) {
+function onlineWorksheetPage(lang, sheet, bank) {
   const d = onlineWorksheetDir(lang, sheet), alt = onlineWorksheetDir(other(lang), sheet);
   const library = relDir(d, libraryDir(lang));
-  const title = sheet.tieu_de;
+  const title = lang === 'en' ? bank.papers[sheet.ma] : sheet.tieu_de;
   const description = lang === 'vi' ? `Phiếu luyện Toán lớp ${sheet.lop} có đáp án và lời giải.`
-    : `Vietnamese grade ${sheet.lop} maths worksheet with answers and solutions.`;
+    : `Grade ${sheet.lop} maths worksheet with answers and solutions in English.`;
   const downloads = [
     [sheet.pdf_in, libraryText[lang].pdf],
     [sheet.tep_word, lang === 'vi' ? 'Tải bản Word' : 'Download Word file'],
   ].filter(([file]) => file).map(([file, label]) =>
     `<a class="btn btn-ghost" href="${esc(worksheetDownload(file))}" download>${esc(label)}</a>`);
   const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${library}">${esc(libraryText[lang].nav)}</a></nav>
-    <header class="gradehead"><div><h1 class="paper-title" lang="vi">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
-    ${pageActions(lang, d)}${downloads.length ? `<p class="library-actions">${downloads.join(' ')}</p>` : ''}${renderOnlineWorksheet(sheet)}`;
+    <header class="gradehead"><div><h1 class="paper-title" lang="${lang}">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
+    ${pageActions(lang, d)}${downloads.length ? `<p class="library-actions">${downloads.join(' ')}</p>` : ''}${renderOnlineWorksheet(sheet, lang, bank)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high',
     documentCredit: onlineWorksheetCredit(sheet), documentSlug: sheet.duong_dan_ngan }),
     isoDay(gitDate('data/library-online.json')));
@@ -745,7 +745,7 @@ function questionBankPage(lang, bank) {
   const library = relDir(d, libraryDir(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + library + '">' + esc(libraryText[lang].nav) + '</a></nav>\n' +
     '<p class="hero-actions"><a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a></p>' +
-    renderQuestionBank(lang, bank, relFile(d, 'assets/question-bank-data.json'), library,
+    renderQuestionBank(lang, bank, relFile(d, lang === 'en' ? 'assets/question-bank-data-en.json' : 'assets/question-bank-data.json'), library,
       API_URL && API_URL + '/v1/worksheet-image');
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(Q.title), description: Q.lead(bank.counts.papers, bank.counts.lessons), body, wide: true, level: 'middle', math: true,
@@ -985,7 +985,7 @@ const CONTEXT_WORDS = /câu (hỏi )?(trên|trước|\d)|(ở|nói|kể|nêu) tr
 const BANK_CONTEXT = { test: (q) => CONTEXT_WORDS.test(q) || !!missingFigure(q) };
 function writeBank(lang, questionBank) {
   const dir = teachersDir(lang);
-  const extra = lang === 'vi' && questionBank ? { ...teacherBankItems(questionBank, BANK_FIXED), titles: questionBank.papers } : null, used = new Set();
+  const extra = questionBank ? { ...teacherBankItems(questionBank, BANK_FIXED), titles: questionBank.papers } : null, used = new Set();
   const fake = { renderToString: (tex, o) => '<span class="tex"' + (o && o.displayMode ? ' data-d="1"' : '') + '>' + esc(tex) + '</span>' };
   const uid = { n: 9000 };
   const md = (t, where) => resolveLinks(render(t, { marked, katex: fake, lang, uid, warn: () => {} }).html, dir, lang, where + ' (ngân hàng câu hỏi)').trim();
@@ -1728,7 +1728,9 @@ function figureReport(bank) {
 }
 
 async function main() {
+  console.log('Loading bilingual lessons…');
   loadLessons();
+  console.log(`Loaded ${lessons.length} lessons. Preparing bilingual questions…`);
   const about = {}, privacy = {}, terms = {}, contact = {};
   const paper = {}, parents = {}, week = {}, teach = {}, offline = {};
   LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
@@ -1737,18 +1739,25 @@ async function main() {
   LANGS.forEach((l) => { const m = teach[l] && /<h2 id="([^"]+)"[^>]*>[^<]*(trực tiếp|live)/i.exec(teach[l].rendered.html); TEACH_LIVE[l] = m ? m[1] : 'tq-app'; });
   if (errors.length) report();
 
+  const questionBank = await prepareQuestionBank(grades);
+  const englishSource = require('./question-bank-english').localize(translationSource(questionBank));
+  const englishQuestionBank = { ...englishSource, questions: englishSource.questions.slice(0, questionBank.questions.length) };
+  console.log(`Validated ${questionBank.questions.length} questions in both languages.`);
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
   copyAssets();
-  const questionBank = await writeQuestionBank(OUT, grades);
+  await writeQuestionBank(OUT, grades, 'vi', questionBank);
+  await writeQuestionBank(OUT, grades, 'en', englishQuestionBank);
   figureReport(questionBank);
 
   LANGS.forEach((lang) => {
+    console.log(`Writing ${lang} pages and practice data…`);
+    const localizedBank = lang === 'en' ? englishQuestionBank : questionBank;
     homePage(lang);
-    libraryPage(lang);
+    libraryPage(lang, localizedBank);
     dropboxLibraryPages(lang);
-    onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet));
-    questionBankPage(lang, questionBank);
+    onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
+    questionBankPage(lang, localizedBank);
     examsPage(lang, examsIntro[lang]);
     writeExamBank(lang, questionBank);
     if (lang === 'vi') {
@@ -1773,7 +1782,7 @@ async function main() {
     if (paper[lang]) aboutPage(lang, paper[lang], paperDir);
     if (parents[lang]) aboutPage(lang, parents[lang], parentsDir);
     if (week[lang]) aboutPage(lang, week[lang], weekDir);
-    if (teach[lang]) teachersPage(lang, teach[lang], questionBank);
+    if (teach[lang]) teachersPage(lang, teach[lang], localizedBank);
     if (teach[lang] && LIVE_DB) joinPage(lang);
     if (API_URL) studentResultsPage(lang);
     if (teach[lang] && API_URL) { classroomPage(lang); homeworkPage(lang); }

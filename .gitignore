@@ -3,3 +3,5 @@ dist/
 .DS_Store
 Thumbs.db
 .wrangler/
+/tmp/question-bank-english/
+/data/question-bank-english.json.tmp

@@ -5546,7 +5546,7 @@
       ],
       "prompt": "$P$ là trung điểm của $CD$ khi và chỉ khi điều kiện nào đúng?",
       "options": [],
-      "answer": "PC+PD=CD$ và $PC=PD$",
+      "answer": "$PC+PD=CD$ và $PC=PD$",
       "solution": "Điểm phải nằm trên đoạn thẳng và cách đều hai đầu mút.",
       "variant": false,
       "importId": "LM-971ee1517a",
