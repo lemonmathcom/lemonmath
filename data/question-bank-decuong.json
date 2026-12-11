@@ -495,6 +495,54 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "d4f5afe7cbdd24819cbbe6d804af3cb03adea6e7"
+  },
+  "phuann": {
+   "grade": 6,
+   "title": "Đề học kỳ 1 Toán 6 năm 2025 – 2026 trường THCS Phú An – TP HCM",
+   "source": "Trường THCS Phú An, TP HCM",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "0b321080d6f8df514cb031bbc4b39a5cad7580ad"
+  },
+  "giaqua": {
+   "grade": 6,
+   "title": "Đề giữa học kì 2 Toán 6 năm 2024 – 2025 trường THCS Gia Quất – Hà Nội",
+   "source": "Trường THCS Gia Quất, Hà Nội",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "4e7c6034cbdea37fd5db6811ae4ac7e3b17d2b37"
+  },
+  "lytutr": {
+   "grade": 6,
+   "title": "Đề giữa kỳ 2 Toán 6 năm 2025 – 2026 trường THCS Lý Tự Trọng – Đà Nẵng",
+   "source": "Trường THCS Lý Tự Trọng, Đà Nẵng",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "26f08a2dc9381a73d53937d9bac869d305335397"
+  },
+  "thaibn": {
+   "grade": 6,
+   "title": "Đề học kỳ 1 Toán 6 năm 2024 – 2025 phòng GD&ĐT thành phố Thái Bình",
+   "source": "Phòng GD&ĐT thành phố Thái Bình",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "729a4e7dd5e81a102790c8c9ca17022f3b2fb975"
+  },
+  "thaibm": {
+   "grade": 6,
+   "title": "Đề học kỳ 1 Toán 6 năm 2023 – 2024 phòng GD&ĐT thành phố Thái Bình",
+   "source": "Phòng GD&ĐT thành phố Thái Bình",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "d8529278ad8798060b409ea44542d6d171b50bc7"
+  },
+  "quevon": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ 1 Toán 6 năm 2026 – 2027 trường THCS Quế Võ – Bắc Ninh",
+   "source": "Trường THCS Quế Võ, Bắc Ninh",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "8fb89f41a73de96807fe3915a8075cb0c9ab3790"
   }
  },
  "questions": [
@@ -11841,6 +11889,342 @@
    ],
    "answer": "D",
    "solution": "Nửa chu vi là $120:2=60$ cm; chiều rộng $60-40=20$ cm.",
+   "variant": false
+  },
+  {
+   "code": "phuann",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Giải phương trình cộng số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị nào của x thỏa mãn x + 8 = 5?",
+   "options": [
+    "–3",
+    "3",
+    "13",
+    "–13"
+   ],
+   "answer": "A",
+   "solution": "$x=5-8=-3$.",
+   "variant": false
+  },
+  {
+   "code": "phuann",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 2 và 5",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây chia hết cho cả 2 và 5?",
+   "options": [
+    "590",
+    "77",
+    "82",
+    "721"
+   ],
+   "answer": "A",
+   "solution": "Số chia hết cho cả 2 và 5 có chữ số tận cùng là 0; chỉ có 590.",
+   "variant": false
+  },
+  {
+   "code": "phuann",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số 35 là:",
+   "options": [
+    "–35",
+    "15",
+    "0",
+    "35"
+   ],
+   "answer": "A",
+   "solution": "Số đối của 35 là $-35$.",
+   "variant": false
+  },
+  {
+   "code": "giaqua",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Đếm kết quả có thể khi gieo xúc xắc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Mỗi xúc xắc có sáu mặt, số chấm ở mỗi mặt là một trong các số nguyên dương 1; 2; 3; 4; 5; 6. Gieo xúc xắc một lần. Số kết quả có thể xảy ra đối với mặt xuất hiện của xúc xắc là:",
+   "options": [
+    "6.",
+    "4.",
+    "5.",
+    "3."
+   ],
+   "answer": "A",
+   "solution": "Sáu mặt ghi 1 đến 6 chấm tương ứng sáu kết quả có thể.",
+   "variant": false
+  },
+  {
+   "code": "lytutr",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Cộng hai phân số cùng mẫu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả phép tính 3/2 + 5/2 là",
+   "options": [
+    "2",
+    "-4",
+    "8",
+    "4"
+   ],
+   "answer": "D",
+   "solution": "$3/2+5/2=8/2=4$.",
+   "variant": false
+  },
+  {
+   "code": "lytutr",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm số đối của phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của phân số -1/3 là",
+   "options": [
+    "1/3",
+    "-1/3",
+    "-3/1",
+    "1/(-3)"
+   ],
+   "answer": "A",
+   "solution": "Số đối của $-1/3$ là $1/3$.",
+   "variant": false
+  },
+  {
+   "code": "lytutr",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Tìm số đối của số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của 3,4 là",
+   "options": [
+    "4,3",
+    "– 3,4",
+    "– 4,3",
+    "3,4"
+   ],
+   "answer": "B",
+   "solution": "Số đối của $3,4$ là $-3,4$.",
+   "variant": false
+  },
+  {
+   "code": "thaibn",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 3 và 5",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào dưới đây chia hết cho cả 3 và 5?",
+   "options": [
+    "1930",
+    "1975",
+    "2022",
+    "2025"
+   ],
+   "answer": "D",
+   "solution": "2025 tận cùng là 5 và tổng chữ số bằng 9 nên chia hết cho cả 5 và 3.",
+   "variant": false
+  },
+  {
+   "code": "thaibn",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho các số: 66; 39; 23; 35, trong đó số nguyên tố là:",
+   "options": [
+    "66",
+    "39",
+    "23",
+    "35"
+   ],
+   "answer": "C",
+   "solution": "23 chỉ có hai ước là 1 và 23.",
+   "variant": false
+  },
+  {
+   "code": "thaibn",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/set-of-integers",
+   "skill": "So sánh hai số nguyên âm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khẳng định nào sau đây đúng:",
+   "options": [
+    "-100 > 1",
+    "-13 > -12",
+    "-17 < -16",
+    "0 < -15"
+   ],
+   "answer": "C",
+   "solution": "$-17<-16$ vì $-17$ nằm bên trái $-16$ trên trục số.",
+   "variant": false
+  },
+  {
+   "code": "thaibm",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tính số tiền còn lại",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "An mang 200 000 đồng đi siêu thị. An mua 2 hộp bút, mỗi hộp giá 20 000 đồng, 10 quyển vở, mỗi quyển giá 5 500 đồng. Số tiền còn lại của An là:",
+   "options": [
+    "95 000 đồng",
+    "105 000 đồng",
+    "25 500 đồng",
+    "75 000 đồng"
+   ],
+   "answer": "B",
+   "solution": "Tiền đã mua là $2\\cdot20\\,000+10\\cdot5\\,500=95\\,000$ đồng; còn $105\\,000$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "thaibm",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết tập hợp số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp các số chỉ gồm các số nguyên tố là:",
+   "options": [
+    "{1; 3; 5; 7}",
+    "{3; 5; 7; 9}",
+    "{0; 2; 3; 5}",
+    "{2; 13; 17}"
+   ],
+   "answer": "D",
+   "solution": "Chỉ tập hợp $\\{2;13;17\\}$ gồm toàn số nguyên tố.",
+   "variant": false
+  },
+  {
+   "code": "thaibm",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Điền chữ số thỏa dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Để số 51* chia hết cho cả 2; 3 và 5 thì giá trị của * là:",
+   "options": [
+    "3",
+    "2",
+    "0",
+    "5"
+   ],
+   "answer": "C",
+   "solution": "Chia hết cho 2 và 5 nên chữ số cuối là 0; $5+1+0=6$ chia hết cho 3.",
+   "variant": false
+  },
+  {
+   "code": "quevon",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tính số tiền tiết kiệm trong một tuần",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mỗi ngày An được mẹ cho 25 000 đồng. An ăn sáng hết 10 000 đồng, mua sữa hết 6 000 đồng, số tiền còn lại An để tiết kiệm. Hỏi sau một tuần An có bao nhiêu tiền tiết kiệm?",
+   "options": [
+    "9000 đồng",
+    "36000 đồng",
+    "63000 đồng",
+    "16000 đồng"
+   ],
+   "answer": "C",
+   "solution": "Mỗi ngày tiết kiệm $25\\,000-10\\,000-6\\,000=9\\,000$ đồng; bảy ngày được $63\\,000$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "quevon",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Tính tổng các ước của một số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tổng các ước của 10 là:",
+   "options": [
+    "10",
+    "18",
+    "15",
+    "20"
+   ],
+   "answer": "B",
+   "solution": "Các ước của 10 là $1,2,5,10$, có tổng bằng 18.",
+   "variant": false
+  },
+  {
+   "code": "quevon",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Viết số La Mã",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số 14 được biểu diễn bằng số La Mã là",
+   "options": [
+    "XI",
+    "XV",
+    "XVI",
+    "XIV"
+   ],
+   "answer": "D",
+   "solution": "Số 14 được viết là XIV.",
    "variant": false
   }
  ]
