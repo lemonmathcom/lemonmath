@@ -655,6 +655,38 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "aca0deb01c11eac351d4caed85c669df977568c1"
+  },
+  "votrtn": {
+   "grade": 6,
+   "title": "Đề cuối học kỳ 1 Toán 6 năm 2025 – 2026 trường THCS Võ Trường Toản – TP HCM",
+   "source": "Trường THCS Võ Trường Toản, TP HCM",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "7b16e723c0369a9eb6755b544c7f0c6067427f6e"
+  },
+  "bacnin": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kỳ 2 Toán 6 năm 2023 – 2024 sở GD&ĐT Bắc Ninh",
+   "source": "Sở GD&ĐT Bắc Ninh",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "cbdfe4042b3dff0f60786be6fcfc01b88c7f31d0"
+  },
+  "kyanhh": {
+   "grade": 6,
+   "title": "Đề cuối học kì 1 Toán 6 năm 2024 – 2025 phòng GD&ĐT Kỳ Anh – Hà Tĩnh",
+   "source": "Phòng GD&ĐT Kỳ Anh, Hà Tĩnh",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "b172ec31e77962ce98b6af0c5b9d39d2f55dc1bd"
+  },
+  "giangv": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ 1 Toán 6 năm 2026 – 2027 trường THCS Giảng Võ 2 – Hà Nội",
+   "source": "Trường THCS Giảng Võ 2, Hà Nội",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "33e95731f1dcd385e13b5ff1f13d7ae48577c210"
   }
  },
  "questions": [
@@ -13156,6 +13188,258 @@
    ],
    "answer": "A",
    "solution": "Chữ số thập phân thứ ba là 5 nên làm tròn lên: 12,35.",
+   "variant": false
+  },
+  {
+   "code": "votrtn",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Cộng hai số nguyên trái dấu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính (– 194) + 37 bằng",
+   "options": [
+    "– 231",
+    "– 157",
+    "157",
+    "231"
+   ],
+   "answer": "B",
+   "solution": "(–194) + 37 = –(194 – 37) = –157.",
+   "variant": false
+  },
+  {
+   "code": "votrtn",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm số hạng chưa biết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x, biết x + 4 = – 15",
+   "options": [
+    "x = – 11",
+    "x = 19",
+    "x = – 19",
+    "x = 11"
+   ],
+   "answer": "C",
+   "solution": "x = –15 – 4 = –19.",
+   "variant": false
+  },
+  {
+   "code": "votrtn",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Tính bội chung nhỏ nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "BCNN (70,60) là:",
+   "options": [
+    "420",
+    "4200",
+    "10",
+    "0"
+   ],
+   "answer": "A",
+   "solution": "70 = 2·5·7; 60 = 2²·3·5; BCNN = 2²·3·5·7 = 420.",
+   "variant": false
+  },
+  {
+   "code": "bacnin",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân đến hàng phần mười",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Làm tròn số 356,568 đến hàng phần mười được kết quả là",
+   "options": [
+    "356,6.",
+    "356,5.",
+    "356,57.",
+    "356,56."
+   ],
+   "answer": "A",
+   "solution": "Chữ số hàng phần trăm là 6 (≥ 5) nên làm tròn lên: 356,6.",
+   "variant": false
+  },
+  {
+   "code": "bacnin",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/points-and-lines",
+   "skill": "Đếm đường thẳng qua các cặp điểm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Qua hai điểm ta vẽ được 1 đường thẳng. Qua 4 điểm trong đó không có ba điểm nào thẳng hàng ta vẽ được số đường thẳng là",
+   "options": [
+    "10.",
+    "4.",
+    "6.",
+    "8."
+   ],
+   "answer": "C",
+   "solution": "Số đường thẳng = 4·3/2 = 6.",
+   "variant": false
+  },
+  {
+   "code": "bacnin",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/line-symmetry",
+   "skill": "Nhận biết tâm và trục đối xứng của hình thoi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định nào đúng?",
+   "options": [
+    "Hình vuông có tâm đối xứng, không có trục đối xứng.",
+    "Hình tam giác đều có tâm đối xứng, không có trục đối xứng.",
+    "Hình thang cân có tâm đối xứng và có trục đối xứng.",
+    "Hình thoi có tâm đối xứng và có trục đối xứng."
+   ],
+   "answer": "D",
+   "solution": "Hình thoi có tâm đối xứng (giao hai đường chéo) và có 2 trục đối xứng; A, B, C đều sai.",
+   "variant": false
+  },
+  {
+   "code": "kyanhh",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Nhận biết bội của số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau số nào là bội của 8",
+   "options": [
+    "4",
+    "-4",
+    "1",
+    "-16"
+   ],
+   "answer": "D",
+   "solution": "-16 = 8 · (-2), các số còn lại không chia hết cho 8.",
+   "variant": false
+  },
+  {
+   "code": "kyanhh",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Nhân hai số nguyên khác dấu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính (−5).20 bằng:",
+   "options": [
+    "−100",
+    "100",
+    "−15",
+    "15"
+   ],
+   "answer": "A",
+   "solution": "Tích hai số nguyên khác dấu là số âm: (−5).20 = −100.",
+   "variant": false
+  },
+  {
+   "code": "kyanhh",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 5 và không chia hết cho 2",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số nào sau đây chia hết cho 5 mà không chia hết cho 2",
+   "options": [
+    "124",
+    "320",
+    "635",
+    "799"
+   ],
+   "answer": "C",
+   "solution": "635 tận cùng là 5 nên chia hết cho 5 và không chia hết cho 2.",
+   "variant": false
+  },
+  {
+   "code": "giangv",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Đếm các ước của một số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số 54 có tất cả bao nhiêu ước?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": "C",
+   "solution": "Các ước tự nhiên của 54 là 1, 2, 3, 6, 9, 18, 27, 54, gồm 8 ước.",
+   "variant": false
+  },
+  {
+   "code": "giangv",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Nhận biết tính chất hình thoi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định nào là sai?",
+   "options": [
+    "Hình thoi có hai đường chéo vuông góc.",
+    "Hình thoi có bốn góc bằng nhau.",
+    "Hình thoi có bốn cạnh bằng nhau.",
+    "Hình thoi có các cạnh đối song song."
+   ],
+   "answer": "B",
+   "solution": "Hình thoi nói chung chỉ có các góc đối bằng nhau, không nhất thiết cả bốn góc bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "giangv",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Tính chu vi hình vuông từ diện tích",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hình vuông có diện tích là 64 cm². Chu vi của hình vuông đó là",
+   "options": [
+    "128 cm.",
+    "128 m.",
+    "32 m.",
+    "32 cm."
+   ],
+   "answer": "D",
+   "solution": "Cạnh hình vuông là 8 cm vì 8 · 8 = 64, nên chu vi là 4 · 8 = 32 cm.",
    "variant": false
   }
  ]
