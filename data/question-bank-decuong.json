@@ -7871,6 +7871,174 @@
    "answer": "B",
    "solution": "Hình vuông có bốn góc bằng nhau và bằng $90^\\circ$, do đó khẳng định \"Bốn góc bằng nhau và bằng $60^\\circ$\" là sai.",
    "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Nhân các lũy thừa cùng cơ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $2^3 \\cdot 2^4 \\cdot 2$ bằng",
+   "options": [
+    "$8^8$",
+    "$2^7$",
+    "$8^7$",
+    "$2^8$"
+   ],
+   "answer": "D",
+   "solution": "Áp dụng quy tắc nhân các luỹ thừa cùng cơ số:\n$$2^3 \\cdot 2^4 \\cdot 2 = 2^3 \\cdot 2^4 \\cdot 2^1 = 2^{3 + 4 + 1} = 2^8.$$",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Nhận biết chữ số tận cùng của lũy thừa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chữ số tận cùng của số $2^{2026}$ là",
+   "options": [
+    "$2$",
+    "$4$",
+    "$6$",
+    "$8$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $2^{2026} = 2^{2024 + 2} = (2^4)^{506} \\cdot 2^2 = 16^{506} \\cdot 4$.\nVì luỹ thừa $16^n$ ($n \\in \\mathbb{N}^*$) luôn có chữ số tận cùng là $6$, nên chữ số tận cùng của $(16^{506} \\cdot 4)$ là chữ số tận cùng của tích $6 \\cdot 4 = 24$, tức là chữ số $4$.",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện phép tính có ngoặc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong tập hợp số tự nhiên, đối với các biểu thức có dấu ngoặc, thứ tự thực hiện phép tính là",
+   "options": [
+    "$\\{\\} \\rightarrow [\\,] \\rightarrow (\\,)$",
+    "$(\\,) \\rightarrow [\\,] \\rightarrow \\{\\}$",
+    "$\\{\\} \\rightarrow (\\,) \\rightarrow [\\,]$",
+    "$[\\,] \\rightarrow (\\,) \\rightarrow \\{\\}$"
+   ],
+   "answer": "B",
+   "solution": "Khi thực hiện các phép tính đối với biểu thức có các dấu ngoặc, ta thực hiện trong ngoặc tròn $(\\,)$ trước, rồi đến ngoặc vuông $[\\,]$, cuối cùng đến ngoặc nhọn $\\{\\}$.",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Tính chu vi hình vuông",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hình vuông có độ dài cạnh là $5\\text{ cm}$. Chu vi hình vuông đó bằng",
+   "options": [
+    "$10\\text{ cm}$",
+    "$20\\text{ cm}$",
+    "$25\\text{ cm}$",
+    "$25\\text{ cm}^2$"
+   ],
+   "answer": "B",
+   "solution": "Chu vi hình vuông có cạnh $a = 5\\text{ cm}$ là:\n$$C = 4 \\cdot a = 4 \\cdot 5 = 20\\text{ cm}.$$",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết tổng chia hết cho 4",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tổng nào dưới đây chia hết cho $4$?",
+   "options": [
+    "$4^3 + 1$",
+    "$4^{12} - 2$",
+    "$4^3 + 8$",
+    "$4^3 - 15$"
+   ],
+   "answer": "C",
+   "solution": "Vì $4^3 \\,\\vdots\\, 4$ và $8 \\,\\vdots\\, 4$ nên $(4^3 + 8) \\,\\vdots\\, 4$.\nCác phương án còn lại đều có một số hạng không chia hết cho $4$ nên không chia hết cho $4$.",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết bội của 7",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau số nào là bội của $7$?",
+   "options": [
+    "$36$",
+    "$48$",
+    "$49$",
+    "$55$"
+   ],
+   "answer": "C",
+   "solution": "Vì $49 = 7 \\cdot 7$ nên $49$ là bội của $7$.",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết ước của 33",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây là ước của $33$?",
+   "options": [
+    "$2$",
+    "$6$",
+    "$10$",
+    "$11$"
+   ],
+   "answer": "D",
+   "solution": "Vì $33 \\,\\vdots\\, 11$ ($33 = 11 \\cdot 3$) nên $11$ là ước của $33$.",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "lesson": "g6/prime-numbers",
+   "skill": "Liệt kê số nguyên tố nhỏ hơn 10",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp tất cả các số nguyên tố nhỏ hơn $10$ là",
+   "options": [
+    "$A = \\{1; 2; 3; 5\\}$",
+    "$A = \\{1; 2; 3; 5; 7\\}$",
+    "$A = \\{2; 3; 5; 7\\}$",
+    "$A = \\{2; 3; 5; 7; 9\\}$"
+   ],
+   "answer": "C",
+   "solution": "Các số nguyên tố nhỏ hơn $10$ là $2, 3, 5, 7$. Số $1$ không phải là số nguyên tố, số $9$ là hợp số.",
+   "variant": false
   }
  ]
 }
