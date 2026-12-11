@@ -327,6 +327,46 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "d2fb7e0be492dc96e61b26cb24e7090c99395d37"
+  },
+  "ngoquy": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ I Toán 6 năm học 2024 – 2025 Trường THCS Ngô Quyền",
+   "source": "Trường THCS Ngô Quyền",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "99cd1c2d48ca42d16c6388fd6e85e5eb37a695d5"
+  },
+  "chduog": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ II Toán 6 năm học 2024 – 2025 Trường THCS Chương Dương",
+   "source": "Trường THCS Chương Dương",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "742dfcecf8f933f5d8a4ebb352996e43e00d2867"
+  },
+  "chauvl": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ I Toán 6 năm học 2024 – 2025 Trường THCS Châu Văn Liêm",
+   "source": "Trường THCS Châu Văn Liêm",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "ebfa97b78aac8b11097030517050eb4028e48e1e"
+  },
+  "nghuee": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ II Toán 6 năm học 2024 – 2025 Trường THCS Nguyễn Huệ",
+   "source": "Trường THCS Nguyễn Huệ",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "f01e26f7b2ab30a1f9d984d662e5d70cf04adc6f"
+  },
+  "myhaoo": {
+   "grade": 6,
+   "title": "Đề khảo sát giữa học kỳ II Toán 6 năm học 2024 – 2025 Phòng GD&ĐT Mỹ Hào",
+   "source": "Phòng GD&ĐT Mỹ Hào",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "1f75d1071f3bc596b72bfd152a00f7568fa4460e"
   }
  },
  "questions": [
@@ -10287,6 +10327,468 @@
    ],
    "answer": "D",
    "solution": "Diện tích hình bình hành bằng độ dài cạnh nhân với chiều cao tương ứng ($S = a \\cdot h$).\nDo đó chiều cao là: $h = S : a = 312 : 24 = 13\\text{ (m)}$.",
+   "variant": false
+  },
+  {
+   "code": "ngoquy",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Viết tập hợp bằng tính chất đặc trưng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp $M$ các số tự nhiên lớn hơn $6$ có thể viết là",
+   "options": [
+    "$M = \\{x \\in \\mathbb{N} \\mid x < 7\\}$",
+    "$M = \\{x \\in \\mathbb{N} \\mid x \\le 7\\}$",
+    "$M = \\{x \\in \\mathbb{N} \\mid x > 7\\}$",
+    "$M = \\{x \\in \\mathbb{N} \\mid x \\ge 7\\}$"
+   ],
+   "answer": "D",
+   "solution": "Số tự nhiên lớn hơn 6 có thể viết là $x > 6$ hoặc $x \\ge 7$ với $x \\in \\mathbb{N}$. Do đó $M = \\{x \\in \\mathbb{N} \\mid x \\ge 7\\}$.",
+   "variant": false
+  },
+  {
+   "code": "ngoquy",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Giá trị chữ số trong số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chữ số $5$ trong số $2358$ có giá trị là",
+   "options": [
+    "$5000$",
+    "$500$",
+    "$50$",
+    "$5$"
+   ],
+   "answer": "C",
+   "solution": "Trong số $2358$, chữ số $5$ ở hàng chục nên có giá trị là $50$.",
+   "variant": false
+  },
+  {
+   "code": "ngoquy",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Quan hệ thuộc tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $A = \\{3; 5; 7; 11\\}$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$1 \\in A$",
+    "$3 \\notin A$",
+    "$5 \\notin A$",
+    "$11 \\in A$"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp $A = \\{3; 5; 7; 11\\}$ có các phần tử là $3, 5, 7, 11$. Do đó $11 \\in A$ là khẳng định đúng.",
+   "variant": false
+  },
+  {
+   "code": "ngoquy",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Số liền trước và liền sau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cặp số liền trước và liền sau của $100$ lần lượt là",
+   "options": [
+    "$99$ và $100$",
+    "$101$ và $99$",
+    "$99$ và $101$",
+    "$100$ và $101$"
+   ],
+   "answer": "C",
+   "solution": "Số liền trước của $100$ là $99$, số liền sau của $100$ là $101$.",
+   "variant": false
+  },
+  {
+   "code": "ngoquy",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 2 và 3",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây chia hết cho cả $2$ và $3$?",
+   "options": [
+    "$34$",
+    "$44$",
+    "$54$",
+    "$64$"
+   ],
+   "answer": "C",
+   "solution": "Số chia hết cho cả $2$ và $3$ là số chẵn và có tổng các chữ số chia hết cho $3$. Số $54$ là số chẵn và $5 + 4 = 9 \\vdots 3$.",
+   "variant": false
+  },
+  {
+   "code": "ngoquy",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 5",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tổng $(850 + 115)$ chia hết cho:",
+   "options": [
+    "$2$",
+    "$5$",
+    "$9$",
+    "$6$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $850$ tận cùng là $0$ nên chia hết cho $5$; $115$ tận cùng là $5$ nên chia hết cho $5$. Do đó tổng $(850 + 115)$ chia hết cho $5$.",
+   "variant": false
+  },
+  {
+   "code": "ngoquy",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/prime-numbers",
+   "skill": "Phân tích ra thừa số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích số $75$ ra thừa số nguyên tố là",
+   "options": [
+    "$75 = 3 \\cdot 25$",
+    "$75 = 15 \\cdot 5$",
+    "$75 = 3 \\cdot 5^2$",
+    "$75 = 75 \\cdot 1$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $75 = 3 \\cdot 25 = 3 \\cdot 5^2$, trong đó $3$ và $5$ là các số nguyên tố.",
+   "variant": false
+  },
+  {
+   "code": "chduog",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số tối giản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các phân số sau, phân số tối giản là:",
+   "options": [
+    "$\\frac{-5}{10}$",
+    "$\\frac{31}{-11}$",
+    "$\\frac{4}{6}$",
+    "$\\frac{-18}{-3}$"
+   ],
+   "answer": "B",
+   "solution": "Phân số $\\frac{31}{-11}$ có $\\text{ƯCLN}(31, 11) = 1$ nên là phân số tối giản.",
+   "variant": false
+  },
+  {
+   "code": "chduog",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "Đổi hỗn số thành phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hỗn số $3\\frac{1}{4}$ viết dưới dạng phân số là:",
+   "options": [
+    "$\\frac{11}{4}$",
+    "$\\frac{13}{4}$",
+    "$\\frac{3}{4}$",
+    "1"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $3\\frac{1}{4} = \\frac{3 \\cdot 4 + 1}{4} = \\frac{13}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "chduog",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm số trong hai phân số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị của $x$ để $\\frac{9}{-21} = \\frac{3}{x}$ là:",
+   "options": [
+    "$-3$",
+    "$7$",
+    "$-7$",
+    "$3$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\frac{9}{-21} = \\frac{3}{x} \\implies 9 \\cdot x = 3 \\cdot (-21) \\implies 9x = -63 \\implies x = -7$.",
+   "variant": false
+  },
+  {
+   "code": "chduog",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các phân số sau: $\\frac{-5}{4}; \\frac{-4}{5}; \\frac{4}{5}; \\frac{-1}{-2}$. Phân số nhỏ nhất là:",
+   "options": [
+    "$\\frac{-5}{4}$",
+    "$\\frac{-4}{5}$",
+    "$\\frac{4}{5}$",
+    "$\\frac{-1}{-2}$"
+   ],
+   "answer": "A",
+   "solution": "So sánh hai phân số âm: $\\frac{-5}{4} = -1,25$ và $\\frac{-4}{5} = -0,8$.\nVì $-1,25 < -0,8$ nên $\\frac{-5}{4} < \\frac{-4}{5}$. Do đó phân số nhỏ nhất là $\\frac{-5}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "chduog",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/points-and-lines",
+   "skill": "Nhận biết hai đường thẳng song song",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hai đường thẳng song song có số điểm chung là",
+   "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "Vô số"
+   ],
+   "answer": "A",
+   "solution": "Hai đường thẳng song song là hai đường thẳng không có điểm chung nào (số điểm chung bằng $0$).",
+   "variant": false
+  },
+  {
+   "code": "chduog",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/line-segments",
+   "skill": "Tính độ dài đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho điểm $M$ nằm giữa hai điểm $B$ và $E$. Khẳng định nào sau đây Đúng?",
+   "options": [
+    "Điểm $M$ và $E$ nằm khác phía đối với điểm $B$",
+    "$BM + BE = ME$",
+    "$ME = BE - BM$",
+    "Ba điểm $M, B, E$ không thẳng hàng."
+   ],
+   "answer": "C",
+   "solution": "Vì $M$ nằm giữa $B$ và $E$ nên $BM + ME = BE \\implies ME = BE - BM$.",
+   "variant": false
+  },
+  {
+   "code": "chauvl",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Viết tập hợp số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp các số tự nhiên nhỏ hơn 5 là",
+   "options": [
+    "$A = \\{1; 2; 3; 4; 5\\}$",
+    "$A = \\{0; 1; 3; 4\\}$",
+    "$A = \\{0; 1; 2; 3; 4\\}$",
+    "$A = \\{0; 1; 2; 3; 4; 5\\}$"
+   ],
+   "answer": "C",
+   "solution": "Các số tự nhiên nhỏ hơn 5 là 0; 1; 2; 3; 4. Do đó tập hợp các số tự nhiên nhỏ hơn 5 là $A = \\{0; 1; 2; 3; 4\\}$.",
+   "variant": false
+  },
+  {
+   "code": "chauvl",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Quan hệ thuộc tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $M = \\{1; 3; 5; 7\\}$. Khẳng định nào dưới đây đúng?",
+   "options": [
+    "$5 \\notin M$",
+    "$8 \\in M$",
+    "$1 \\notin M$",
+    "$7 \\in M$"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp $M$ gồm các phần tử $1; 3; 5; 7$. Do đó $7 \\in M$ là khẳng định đúng.",
+   "variant": false
+  },
+  {
+   "code": "chauvl",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tính lũy thừa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $5^2 + 2^3$ bằng",
+   "options": [
+    "13",
+    "15",
+    "33",
+    "16"
+   ],
+   "answer": "C",
+   "solution": "Ta có $5^2 = 25$ và $2^3 = 8$.\n$5^2 + 2^3 = 25 + 8 = 33$.",
+   "variant": false
+  },
+  {
+   "code": "chauvl",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 2 và 5",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số vừa chia hết cho 2, vừa chia hết cho 5 là số nào?",
+   "options": [
+    "123",
+    "132",
+    "135",
+    "130"
+   ],
+   "answer": "D",
+   "solution": "Số vừa chia hết cho 2 vừa chia hết cho 5 là số có tận cùng bằng 0. Trong các số trên, chỉ có 130 tận cùng bằng 0.",
+   "variant": false
+  },
+  {
+   "code": "nghuee",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm phân số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm phân số bằng với phân số $\\frac{2}{-3}$:",
+   "options": [
+    "$\\frac{-1}{6}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{-6}{9}$",
+    "$\\frac{4}{-9}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\frac{2}{-3} = \\frac{2 \\cdot (-3)}{-3 \\cdot (-3)} = \\frac{-6}{9}$.",
+   "variant": false
+  },
+  {
+   "code": "nghuee",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số âm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "So sánh hai phân số $\\frac{-3}{4}$ và $\\frac{2}{-3}$:",
+   "options": [
+    "$\\frac{-3}{4} < \\frac{2}{-3}$",
+    "$\\frac{-3}{4} = \\frac{2}{-3}$",
+    "$\\frac{-3}{4} > \\frac{2}{-3}$",
+    "$\\frac{-3}{4} \\geq \\frac{2}{-3}$"
+   ],
+   "answer": "A",
+   "solution": "Rút gọn hoặc quy đồng mẫu số: $\\frac{2}{-3} = \\frac{-2}{3} = \\frac{-8}{12}$, $\\frac{-3}{4} = \\frac{-9}{12}$. Vì $-9 < -8$ nên $\\frac{-9}{12} < \\frac{-8}{12}$, suy ra $\\frac{-3}{4} < \\frac{2}{-3}$.",
+   "variant": false
+  },
+  {
+   "code": "myhaoo",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số âm và dương",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho các phân số: $\\frac{-1}{6}; \\frac{-1}{12}; \\frac{3}{8}$. So sánh nào sau đây là đúng?",
+   "options": [
+    "$\\frac{3}{8} > \\frac{-1}{6} > \\frac{-1}{12}$",
+    "$\\frac{-1}{6} > \\frac{3}{8} > \\frac{-1}{12}$",
+    "$\\frac{3}{8} > \\frac{-1}{12} > \\frac{-1}{6}$",
+    "$\\frac{-1}{12} > \\frac{-1}{6} > \\frac{3}{8}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\frac{3}{8} > 0$; $\\frac{-1}{12}$ và $\\frac{-1}{6}$ là số âm.\nQuy mẫu hai số âm: $\\frac{-1}{12} = \\frac{-2}{24}$ và $\\frac{-1}{6} = \\frac{-4}{24}$. Vì $-2 > -4$ nên $\\frac{-1}{12} > \\frac{-1}{6}$.\nDo đó $\\frac{3}{8} > \\frac{-1}{12} > \\frac{-1}{6}$.",
+   "variant": false
+  },
+  {
+   "code": "myhaoo",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Cộng hai phân số cùng mẫu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $\\frac{-4}{7} + \\frac{-3}{7}$ là:",
+   "options": [
+    "$-1$",
+    "$1$",
+    "$-\\frac{1}{7}$",
+    "$\\frac{1}{7}$"
+   ],
+   "answer": "A",
+   "solution": "$\\frac{-4}{7} + \\frac{-3}{7} = \\frac{-4 + (-3)}{7} = \\frac{-7}{7} = -1$.",
+   "variant": false
+  },
+  {
+   "code": "myhaoo",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Tìm số hạng chưa biết",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số $x$ thỏa mãn $2,3 + x = 3,7$",
+   "options": [
+    "$1,3$",
+    "$2,3$",
+    "$2,4$",
+    "$1,4$"
+   ],
+   "answer": "D",
+   "solution": "$x = 3,7 - 2,3 = 1,4$.",
    "variant": false
   }
  ]
