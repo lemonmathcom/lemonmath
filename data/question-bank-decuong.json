@@ -271,6 +271,22 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "de0435f63e7f69d7e0d5daf14fbc4f2a87038162"
+  },
+  "trcnnh": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ I Toán 6 năm học 2024 – 2025 Phòng GD&ĐT Trực Ninh",
+   "source": "Phòng GD&ĐT Trực Ninh",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "368053ee11b8a3b73a9f2ea2ed9dcbd6db340dc1"
+  },
+  "quatlu": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ II Toán 6 năm học 2024 – 2025 Trường TH&THCS Quất Lưu",
+   "source": "Trường TH&THCS Quất Lưu",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "2b4a45f04564a66efc1331cde85ee02062376d9a"
   }
  },
  "questions": [
@@ -9832,6 +9848,111 @@
    ],
    "answer": "B",
    "solution": "Chiều dài của sợi dây là:\n$$9 : 75\\% = 9 : \\frac{3}{4} = 9 \\cdot \\frac{4}{3} = 12 \\text{ (mét)}$$",
+   "variant": false
+  },
+  {
+   "code": "trcnnh",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 5 và 9",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây chia hết cho cả 5 và 9?",
+   "options": [
+    "2024.",
+    "2025.",
+    "9025.",
+    "9995."
+   ],
+   "answer": "B",
+   "solution": "Số chia hết cho 5 có chữ số tận cùng là 0 hoặc 5. Trong các lựa chọn đó, 2025 có tổng chữ số là 2 + 0 + 2 + 5 = 9 nên chia hết cho 9. Vậy chọn 2025.",
+   "variant": false
+  },
+  {
+   "code": "trcnnh",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Đọc số La Mã",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số La Mã XXIII biểu diễn số",
+   "options": [
+    "23.",
+    "32.",
+    "13.",
+    "31."
+   ],
+   "answer": "A",
+   "solution": "XXIII = 10 + 10 + 1 + 1 + 1 = 23.",
+   "variant": false
+  },
+  {
+   "code": "trcnnh",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Tính chu vi hình vuông từ diện tích",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hình vuông có diện tích bằng 25 cm². Chu vi của hình vuông đó là",
+   "options": [
+    "5 cm.",
+    "10 cm.",
+    "20 cm.",
+    "25 cm."
+   ],
+   "answer": "C",
+   "solution": "Diện tích hình vuông là 25 cm² nên cạnh dài 5 cm. Chu vi là 4 × 5 = 20 cm.",
+   "variant": false
+  },
+  {
+   "code": "quatlu",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Tìm số đối của số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số 0,12 là:",
+   "options": [
+    "12.",
+    "-0,12.",
+    "-12.",
+    "1,2."
+   ],
+   "answer": "B",
+   "solution": "Số đối của 0,12 là -0,12.",
+   "variant": false
+  },
+  {
+   "code": "quatlu",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân đến hai chữ số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số a = 131,2956 đến chữ số thập phân thứ hai ta được số thập phân nào sau đây?",
+   "options": [
+    "131,29.",
+    "131,30.",
+    "131,31.",
+    "131,00."
+   ],
+   "answer": "B",
+   "solution": "Chữ số thập phân thứ ba là 5 nên làm tròn hàng phần trăm lên. Kết quả là 131,30.",
    "variant": false
   }
  ]
