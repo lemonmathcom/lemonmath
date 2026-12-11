@@ -525,7 +525,7 @@ function sourceQuestions({ documents, questions }, sourceKind, mathRenderer) {
     const root = 'https://tai-lieu.lemonmath.com/';
     const gradeDir = source && 'lop-' + String(source.grade).padStart(2, '0') + '/';
     const sourcePath = source?.worksheet ? onlineWorksheetUrl('vi', source.worksheet) : sourceKind === 'archive'
-      ? root + 'kho-de-thi/nguon-ngan-hang/' + gradeDir + code + '/de-goc.docx'
+      ? root + 'kho-de-thi/nguon-ngan-hang/' + gradeDir + code + (source?.href?.endsWith('/de-goc.pdf') ? '/de-goc.pdf' : '/de-goc.docx')
       : root + 'tai-lieu/' + gradeDir + 'phieu-bai-tap/2025-2026/' + code + '/lemonmath_L' + source?.grade + '_' + code + '_de.pdf';
     if (!source?.title?.trim() || !/^[a-z2-7]{6}$/.test(code) || source.href !== sourcePath ||
         !/^[a-z0-9-]+$/.test(anchor) || used.has(ref) || !title?.trim() ||
