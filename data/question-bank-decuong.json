@@ -231,6 +231,30 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "dd3894130d5e5ee0bc0fbfa73eb7bcae692be271"
+  },
+  "caoloc": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kỳ II Toán 6 năm học 2025 – 2026 Trường THCS Cao Lộc",
+   "source": "Trường THCS Cao Lộc",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "8881fa4a14f45f5aa4098061b6fdf2bdb516d7b5"
+  },
+  "tihaih": {
+   "grade": 6,
+   "title": "Đề khảo sát chất lượng học kỳ II Toán 6 năm học 2023 – 2024 Phòng GD&ĐT Tiền Hải",
+   "source": "Phòng GD&ĐT Tiền Hải",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "53fd06bb153b732f0e476a3b889bd1abca7be18d"
+  },
+  "vubann": {
+   "grade": 6,
+   "title": "Đề khảo sát chất lượng giữa kỳ I Toán 6 năm học 2024 – 2025 Phòng GD&ĐT Vụ Bản",
+   "source": "Phòng GD&ĐT Huyện Vụ Bản",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "1522d2c4fe32f8cbbbb1a3b8d83d2b20bb6bb5f7"
   }
  },
  "questions": [
@@ -9561,6 +9585,111 @@
    ],
    "answer": "B",
    "solution": "Chữ số hàng nghìn là chữ số $6$, chữ số ngay sau nó là chữ số $4$ ($4 < 5$), nên ta giữ nguyên chữ số hàng nghìn và thay các chữ số phía sau bằng số $0$. Ta được $376000$.",
+   "variant": false
+  },
+  {
+   "code": "caoloc",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "lesson": "g6/line-segments",
+   "skill": "Nhận biết định nghĩa đoạn thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đoạn thẳng $AB$ là",
+   "options": [
+    "Hình gồm hai điểm $A, B$ và tất cả những điểm nằm giữa hai điểm $A$ và $B$.",
+    "Hình gồm hai điểm $A, B$ và một điểm cách đều $A$ và $B$.",
+    "Hình gồm tất cả những điểm nằm giữa hai điểm $A$ và $B$.",
+    "Hình gồm hai điểm $A, B$."
+   ],
+   "answer": "A",
+   "solution": "Đoạn thẳng $AB$ là hình gồm điểm $A$, điểm $B$ và tất cả các điểm nằm giữa $A$ và $B$.",
+   "variant": false
+  },
+  {
+   "code": "tihaih",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Viết phân số dưới dạng số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Viết phân số $\\frac{-6}{8}$ dưới dạng số thập phân là:",
+   "options": [
+    "-0,75",
+    "-0,6",
+    "-0,8",
+    "0,75"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $\\frac{-6}{8} = \\frac{-3}{4} = -0,75$.",
+   "variant": false
+  },
+  {
+   "code": "tihaih",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân đến hàng phần trăm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số $22,1648$ đến hàng phần trăm là:",
+   "options": [
+    "22,165",
+    "22,2",
+    "22,16",
+    "22,17"
+   ],
+   "answer": "C",
+   "solution": "Chữ số hàng phần trăm là 6, chữ số sau nó là 4 (nhỏ hơn 5) nên ta giữ nguyên chữ số hàng phần trăm và bỏ các chữ số sau dấu phẩy từ hàng phần nghìn trở đi. Vậy số làm tròn là $22,16$.",
+   "variant": false
+  },
+  {
+   "code": "vubann",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/prime-numbers",
+   "skill": "Tìm số liền trước của số nguyên tố nhỏ nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số liền trước của số nguyên tố nhỏ nhất là số",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "solution": "Số nguyên tố nhỏ nhất là 2. Số liền trước của 2 là 1.",
+   "variant": false
+  },
+  {
+   "code": "phbuca",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Nhận biết độ dài cạnh của hình vuông",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình vuông $ABCD$ có cạnh $AB = 5\\text{ cm}$. Số đo cạnh $CD$ là:",
+   "options": [
+    "$CD = 25\\text{ cm}$",
+    "$CD = 5\\text{ dm}$",
+    "$CD = 5\\text{ cm}$",
+    "$CD = 20\\text{ cm}$"
+   ],
+   "answer": "C",
+   "solution": "Hình vuông có bốn cạnh bằng nhau nên $CD = AB = 5\\text{ cm}$.",
    "variant": false
   }
  ]
