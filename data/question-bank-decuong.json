@@ -591,6 +591,70 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "ee90212353e88725553e6514f9f41d568c4547e7"
+  },
+  "tanbin": {
+   "grade": 6,
+   "title": "Đề giữa học kì 1 Toán 6 năm 2024 – 2025 trường THCS Tân Bình – Hải Dương",
+   "source": "Trường THCS Tân Bình, Hải Dương",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "6c70008e11692a73445a7767778715a206998446"
+  },
+  "gialoc": {
+   "grade": 6,
+   "title": "Đề cuối học kỳ 1 Toán 6 năm 2023 – 2024 phòng GD&ĐT Gia Lộc – Hải Dương",
+   "source": "Phòng GD&ĐT Gia Lộc, Hải Dương",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "0d481b1c5ccbc282148687d2f5de51e2a37e9c52"
+  },
+  "nguyct": {
+   "grade": 6,
+   "title": "Đề giữa học kì 1 Toán 6 năm 2024 – 2025 trường THCS Nguyễn Công Trứ – Hà Nội",
+   "source": "Trường THCS Nguyễn Công Trứ, Hà Nội",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "d7c420dd42292c596a3e6a787acf82296d017388"
+  },
+  "vinhan": {
+   "grade": 6,
+   "title": "Đề học kỳ 2 Toán 6 năm 2023 – 2024 trường THCS Vĩnh An – Tân Liên – Hải Phòng",
+   "source": "Trường THCS Vĩnh An – Tân Liên, Hải Phòng",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "d4042881c934c35bb9200bdc53d3d26ca3c1e392"
+  },
+  "kimthn": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kỳ I Toán 6 năm 2023 – 2024 Phòng GD&ĐT Kim Thành, Hải Dương",
+   "source": "Phòng GD&ĐT Kim Thành, Hải Dương",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "c17d13eda3b0de2aea89ba74d39e1a14c4b22f74"
+  },
+  "hoadie": {
+   "grade": 6,
+   "title": "Đề cuối học kì 2 Toán 6 năm 2023 – 2024 trường THCS Hoàng Diệu – Hải Phòng",
+   "source": "Trường THCS Hoàng Diệu, Hải Phòng",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "de3b03ac41b11aad98849417be2ff77344f6e66b"
+  },
+  "haiduq": {
+   "grade": 6,
+   "title": "Đề cuối kỳ 1 Toán 6 năm 2024 – 2025 phòng GD&ĐT TP Hải Dương",
+   "source": "Phòng GD&ĐT thành phố Hải Dương",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "2c47bb8b263d2cb921c30759ba3979af939a29d0"
+  },
+  "votrtp": {
+   "grade": 6,
+   "title": "Đề cuối học kì 2 Toán 6 năm 2024 – 2025 trường THCS Võ Trường Toản – BR VT",
+   "source": "Trường THCS Võ Trường Toản, Bà Rịa – Vũng Tàu",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "aca0deb01c11eac351d4caed85c669df977568c1"
   }
  },
  "questions": [
@@ -12588,6 +12652,510 @@
    ],
    "answer": "D",
    "solution": "Xúc xắc chỉ có các mặt từ 1 đến 6 chấm, nên số chấm lớn hơn 6 không thể xuất hiện.",
+   "variant": false
+  },
+  {
+   "code": "tanbin",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Viết số La Mã",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu diễn số 22 bằng số La Mã là:",
+   "options": [
+    "XII",
+    "XXIII",
+    "XXII",
+    "IIXX"
+   ],
+   "answer": "C",
+   "solution": "22 = 10 + 10 + 2 = XXII.",
+   "variant": false
+  },
+  {
+   "code": "tanbin",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Tính chất hình thoi và hình chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định nào sai?",
+   "options": [
+    "Trong hình chữ nhật, các cạnh đối song song và bằng nhau.",
+    "Trong hình chữ nhật, các góc bằng nhau và đều là góc vuông.",
+    "Trong hình thoi, các cạnh bằng nhau và các cạnh đối song song với nhau.",
+    "Trong hình thoi, hai đường chéo vuông góc với nhau và bằng nhau."
+   ],
+   "answer": "D",
+   "solution": "Hai đường chéo của hình thoi vuông góc nhưng nói chung không bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "tanbin",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết các số nguyên tố nhỏ hơn 10",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Các số nguyên tố nhỏ hơn 10 là:",
+   "options": [
+    "2; 3; 5; 7",
+    "1; 2; 3; 5; 7",
+    "0; 1; 2; 3; 5; 7",
+    "1; 3; 5; 7; 9"
+   ],
+   "answer": "A",
+   "solution": "Các số nguyên tố nhỏ hơn 10 là 2, 3, 5, 7; 0 và 1 không phải số nguyên tố, 9 chia hết cho 3.",
+   "variant": false
+  },
+  {
+   "code": "gialoc",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Đếm phần tử của tập hợp số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp A = { x ∈ N / x ≤ 4} có bao nhiêu phần tử?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "C",
+   "solution": "A = {0; 1; 2; 3; 4} nên có 5 phần tử.",
+   "variant": false
+  },
+  {
+   "code": "gialoc",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số nguyên 50 là:",
+   "options": [
+    "0",
+    "50",
+    "-50",
+    "25"
+   ],
+   "answer": "C",
+   "solution": "Số đối của 50 là -50 vì 50 + (-50) = 0.",
+   "variant": false
+  },
+  {
+   "code": "gialoc",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Liệt kê ước nguyên của một số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp tất cả các ước nguyên của 3 là:",
+   "options": [
+    "{1;3}",
+    "{ −1;1;3}",
+    "{ −3; −1;3}",
+    "{ −3; −1;1;3}"
+   ],
+   "answer": "D",
+   "solution": "Ước nguyên của 3 gồm cả số dương và số đối của chúng: -3, -1, 1, 3.",
+   "variant": false
+  },
+  {
+   "code": "nguyct",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Xác định phần tử thuộc tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp A = { 8; 9; 10; 11; 12}. Khẳng định sai là:",
+   "options": [
+    "9 ∈ A",
+    "12 ∉ A",
+    "10 ∈ A",
+    "7 ∉ A"
+   ],
+   "answer": "B",
+   "solution": "12 thuộc A nên 12 ∉ A là sai; ba khẳng định còn lại đúng.",
+   "variant": false
+  },
+  {
+   "code": "nguyct",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết bội của một số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào là bội của 4?",
+   "options": [
+    "1",
+    "2",
+    "8",
+    "15"
+   ],
+   "answer": "C",
+   "solution": "8 = 4 . 2 nên 8 là bội của 4; 1, 2, 15 không chia hết cho 4.",
+   "variant": false
+  },
+  {
+   "code": "nguyct",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số 0; 1; 4; 7; 8. Tập hợp có các phần tử là số nguyên tố là:",
+   "options": [
+    "{4; 7}",
+    "{7}",
+    "{4; 8}",
+    "{0; 1; 8}"
+   ],
+   "answer": "B",
+   "solution": "Trong các số đã cho chỉ có 7 là số nguyên tố; 0 và 1 không phải, 4 và 8 là hợp số.",
+   "variant": false
+  },
+  {
+   "code": "vinhan",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân đến hàng phần mười",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả làm tròn số 123,456 đến hàng phần mười là:",
+   "options": [
+    "123,4",
+    "123,45",
+    "123,6",
+    "123,5"
+   ],
+   "answer": "D",
+   "solution": "Chữ số hàng phần trăm là 5 nên làm tròn lên, được 123,5.",
+   "variant": false
+  },
+  {
+   "code": "vinhan",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Tính xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gieo một con xúc xắc 20 lần liên tiếp, có 6 lần xuất hiện mặt 3 chấm thì xác suất thực nghiệm xuất hiện mặt 3 chấm bằng:",
+   "options": [
+    "0,15",
+    "0,3",
+    "0,6",
+    "0,36"
+   ],
+   "answer": "B",
+   "solution": "Xác suất thực nghiệm = 6/20 = 0,3.",
+   "variant": false
+  },
+  {
+   "code": "vinhan",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "lesson": "g6/points-and-lines",
+   "skill": "Nhận biết hai tia đối nhau và trùng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho điểm M nằm giữa 2 điểm N và P. Khẳng định nào sau đây sai?",
+   "options": [
+    "Tia MP và tia MN là hai tia đối nhau",
+    "Tia NM trùng với tia NP",
+    "Tia NM và tia MP là hai tia đối nhau",
+    "Tia PM trùng với tia PN"
+   ],
+   "answer": "C",
+   "solution": "Hai tia đối nhau phải chung gốc. Tia NM có gốc N, tia MP có gốc M nên C sai. A, B, D đúng.",
+   "variant": false
+  },
+  {
+   "code": "kimthn",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của số nguyên âm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số (-15) là",
+   "options": [
+    "-51",
+    "15",
+    "51",
+    "-15"
+   ],
+   "answer": "B",
+   "solution": "Số đối của -15 là 15.",
+   "variant": false
+  },
+  {
+   "code": "kimthn",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 2, 3, 5 và 9",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số nào trong các số sau chia hết cho cả 2, 3, 5 và 9",
+   "options": [
+    "150",
+    "45",
+    "36",
+    "90"
+   ],
+   "answer": "D",
+   "solution": "150 không chia hết cho 9, 45 lẻ, 36 không chia hết cho 5. Chỉ 90 chia hết cho cả 2, 3, 5, 9.",
+   "variant": false
+  },
+  {
+   "code": "kimthn",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số tối giản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nào sau đây là phân số tối giản",
+   "options": [
+    "2/4",
+    "9/6",
+    "2/5",
+    "18/27"
+   ],
+   "answer": "C",
+   "solution": "2/4, 9/6, 18/27 đều rút gọn được (cho 2, 3, 9). 2/5 có ƯCLN(2,5) = 1 nên tối giản.",
+   "variant": false
+  },
+  {
+   "code": "hoadie",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân đến hàng phần mười",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số 3,248 được làm tròn đến hàng phần mười là",
+   "options": [
+    "3,24",
+    "3,25",
+    "3",
+    "3,2"
+   ],
+   "answer": "D",
+   "solution": "Hàng phần mười là chữ số 2, chữ số liền sau là 4 < 5 nên giữ nguyên, được 3,2.",
+   "variant": false
+  },
+  {
+   "code": "hoadie",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/line-segments",
+   "skill": "Tính độ dài đoạn thẳng từ trung điểm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gấp sợi dây lại để hai đầu sợi dây trùng nhau. Đánh dấu điểm A là chỗ bị gấp. Khoảng cách từ điểm A đến mỗi đầu sợi dây là 0,2 m. Độ dài sợi dây là?",
+   "options": [
+    "0,4 cm",
+    "40 m",
+    "40 cm",
+    "0,4 dm"
+   ],
+   "answer": "C",
+   "solution": "Độ dài sợi dây = 2 × 0,2 m = 0,4 m = 40 cm.",
+   "variant": false
+  },
+  {
+   "code": "hoadie",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/line-segments",
+   "skill": "Tính nửa độ dài đoạn thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho I là trung điểm của đoạn thẳng AB. Biết AB = 8cm, độ dài đoạn thẳng IB là",
+   "options": [
+    "16cm",
+    "2cm",
+    "8cm",
+    "4cm"
+   ],
+   "answer": "D",
+   "solution": "I là trung điểm nên IB = AB : 2 = 4 cm.",
+   "variant": false
+  },
+  {
+   "code": "haiduq",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/set-of-integers",
+   "skill": "Nhận biết số nguyên âm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây là số nguyên âm?",
+   "options": [
+    "1",
+    "0",
+    "-3",
+    "- (-12)"
+   ],
+   "answer": "C",
+   "solution": "-3 < 0 là số nguyên âm; 1 và - (-12) = 12 là số dương, 0 không âm.",
+   "variant": false
+  },
+  {
+   "code": "haiduq",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Trừ số nguyên âm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính 28 – (–18) là",
+   "options": [
+    "10.",
+    "–10.",
+    "46.",
+    "– 46."
+   ],
+   "answer": "C",
+   "solution": "28 – (–18) = 28 + 18 = 46.",
+   "variant": false
+  },
+  {
+   "code": "haiduq",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của số nguyên âm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số -2024 là :",
+   "options": [
+    "-2024",
+    "2023",
+    "-2023",
+    "2024"
+   ],
+   "answer": "D",
+   "solution": "Số đối của -2024 là 2024.",
+   "variant": false
+  },
+  {
+   "code": "votrtp",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "Đổi hỗn số dương sang phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Viết hỗn số 3 1/5 dưới dạng phân số",
+   "options": [
+    "4/5",
+    "8/5",
+    "3/5",
+    "16/5"
+   ],
+   "answer": "D",
+   "solution": "3 1/5 = (3×5+1)/5 = 16/5.",
+   "variant": false
+  },
+  {
+   "code": "votrtp",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Đổi số thập phân sang phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết số thập phân 0,25 về dạng phân số ta được:",
+   "options": [
+    "2/5",
+    "5/2",
+    "5/4",
+    "1/4"
+   ],
+   "answer": "D",
+   "solution": "0,25 = 25/100 = 1/4.",
+   "variant": false
+  },
+  {
+   "code": "votrtp",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân đến hàng phần trăm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả làm tròn số 12,345 đến chữ số thập phân thứ hai là",
+   "options": [
+    "12,35",
+    "12,34",
+    "12",
+    "12,3"
+   ],
+   "answer": "A",
+   "solution": "Chữ số thập phân thứ ba là 5 nên làm tròn lên: 12,35.",
    "variant": false
   }
  ]
