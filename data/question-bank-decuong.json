@@ -95,6 +95,30 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "ec1685743a831f379897fa2678c46177829c1fac"
+  },
+  "tumaii": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ 2 Toán 6 năm 2024 – 2025 trường THCS Tư Mại – Bắc Giang",
+   "source": "Trường THCS Tư Mại - Bắc Giang",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "dc367d4dbb2fdc08088d4640b6e9580ab57c408f"
+  },
+  "bnccba": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kỳ 2 Toán 6 năm 2023 – 2024 sở GD&ĐT Bắc Ninh",
+   "source": "Sở GD&ĐT Bắc Ninh",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "5c1c33f3c5b0a3a6ba4473a3b317c3f9feb2d1aa"
+  },
+  "tbsnaa": {
+   "grade": 6,
+   "title": "Đề giữa học kì 1 Toán 6 năm 2025 – 2026 trường THCS Trần Bích San – Ninh Bình",
+   "source": "UBND Phường Nam Định - Trường THCS Trần Bích San",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "6becffb9233e4e95560a6a68f7f499dd99231d03"
   }
  },
  "questions": [
@@ -6695,6 +6719,216 @@
    ],
    "answer": "A",
    "solution": "Số 2020 có chữ số tận cùng là 0 nên chia hết cho 5.",
+   "variant": false
+  },
+  {
+   "code": "tumaii",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Tìm số nghịch đảo của phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nghịch đảo của phân số $\\dfrac{-3}{5}$ là:",
+   "options": [
+    "$\\dfrac{5}{-3}$",
+    "$\\dfrac{5}{3}$",
+    "$\\dfrac{3}{5}$",
+    "$\\dfrac{-3}{5}$"
+   ],
+   "answer": "A",
+   "solution": "Số nghịch đảo của phân số $\\dfrac{a}{b}$ (với $a, b \\neq 0$) là $\\dfrac{b}{a}$. Do đó, số nghịch đảo của $\\dfrac{-3}{5}$ là $\\dfrac{5}{-3}$.",
+   "variant": false
+  },
+  {
+   "code": "tumaii",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết hai phân số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số bằng phân số $\\dfrac{-1}{5}$ là:",
+   "options": [
+    "$\\dfrac{-4}{20}$",
+    "$\\dfrac{-4}{-20}$",
+    "$\\dfrac{-5}{15}$",
+    "$\\dfrac{2}{10}$"
+   ],
+   "answer": "A",
+   "solution": "Rút gọn phân số $\\dfrac{-4}{20}$ ta được $\\dfrac{-4 : 4}{20 : 4} = \\dfrac{-1}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "tumaii",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Rút gọn phân số đến tối giản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Rút gọn phân số $\\dfrac{8}{16}$ ta được phân số tối giản là:",
+   "options": [
+    "$\\dfrac{1}{8}$",
+    "$\\dfrac{1}{4}$",
+    "$\\dfrac{1}{2}$",
+    "$\\dfrac{4}{8}$"
+   ],
+   "answer": "C",
+   "solution": "Chia cả tử và mẫu của $\\dfrac{8}{16}$ cho ước chung lớn nhất của chúng là $8$, ta được $\\dfrac{8:8}{16:8} = \\dfrac{1}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "bnccba",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết hai phân số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai phân số nào sau đây bằng nhau?",
+   "options": [
+    "$\\frac{-1}{4}$ và $\\frac{-3}{12}$",
+    "$\\frac{-1}{5}$ và $\\frac{-3}{12}$",
+    "$\\frac{-1}{5}$ và $\\frac{-4}{12}$",
+    "$\\frac{-6}{12}$ và $\\frac{-3}{5}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\frac{-3}{12} = \\frac{-3:3}{12:3} = \\frac{-1}{4}$. Vậy $\\frac{-1}{4} = \\frac{-3}{12}$.",
+   "variant": false
+  },
+  {
+   "code": "bnccba",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Tìm số nghịch đảo của phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nghịch đảo của $\\frac{-7}{23}$ là:",
+   "options": [
+    "$\\frac{7}{23}$",
+    "$\\frac{-7}{-23}$",
+    "$\\frac{23}{-7}$",
+    "$\\frac{-23}{-7}$"
+   ],
+   "answer": "C",
+   "solution": "Phân số nghịch đảo của $\\frac{a}{b}$ (với $a, b \\neq 0$) là $\\frac{b}{a}$. Do đó phân số nghịch đảo của $\\frac{-7}{23}$ là $\\frac{23}{-7}$.",
+   "variant": false
+  },
+  {
+   "code": "bnccba",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/intro-to-angles",
+   "skill": "So sánh số đo hai góc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\widehat{xOm} = 91^\\circ$ và $\\widehat{yAn}$ là một góc nhọn. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$\\widehat{xOm} = \\widehat{yAn}$",
+    "$\\widehat{xOm} > \\widehat{yAn}$",
+    "$\\widehat{xOm} < \\widehat{yAn}$",
+    "$\\widehat{xOm} \\le \\widehat{yAn}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $\\widehat{xOm} = 91^\\circ$ là góc tù và $\\widehat{yAn}$ là góc nhọn (số đo nhỏ hơn $90^\\circ$) nên $\\widehat{xOm} > \\widehat{yAn}$.",
+   "variant": false
+  },
+  {
+   "code": "tbsnaa",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Nhận biết phần tử thuộc tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $M = \\{2; 4; 6; 8\\}$. Cách viết nào sau đây là đúng?",
+   "options": [
+    "$7 \\in M$",
+    "$8 \\notin M$",
+    "$4 \\in M$",
+    "$6 \\notin M$"
+   ],
+   "answer": "C",
+   "solution": "Ta thấy số $4$ thuộc tập hợp $M$ nên cách viết $4 \\in M$ là đúng.",
+   "variant": false
+  },
+  {
+   "code": "tbsnaa",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Viết số trong hệ La Mã",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số $29$ được viết trong hệ La Mã là",
+   "options": [
+    "IX",
+    "XIV",
+    "XIX",
+    "XXIX"
+   ],
+   "answer": "D",
+   "solution": "Số $29$ được cấu thành từ $20$ (XX) và $9$ (IX), nên viết trong hệ La Mã là XXIX.",
+   "variant": false
+  },
+  {
+   "code": "tbsnaa",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết số chia hết cho 2, 3 và 5",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số nào sau đây chia hết cho $2$, $3$ và $5$?",
+   "options": [
+    "32",
+    "60",
+    "54",
+    "45"
+   ],
+   "answer": "B",
+   "solution": "- Số chia hết cho $2$ và $5$ phải có tận cùng là $0$, loại $32, 54, 45$.\n- Xét số $60$: có tận cùng là $0$ (chia hết cho $2$ và $5$), tổng các chữ số là $6 + 0 = 6$ chia hết cho $3$.\nVậy số $60$ chia hết cho cả $2, 3$ và $5$.",
+   "variant": false
+  },
+  {
+   "code": "tbsnaa",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/prime-numbers",
+   "skill": "Đếm các số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho các số $1; 2; 4; 7; 13; 15$. Số các số nguyên tố là",
+   "options": [
+    "3",
+    "2",
+    "2; 7; 13",
+    "7; 13"
+   ],
+   "answer": "A",
+   "solution": "Trong các số đã cho:\n- Số $1$ không là số nguyên tố cũng không là hợp số.\n- Các số nguyên tố là: $2; 7; 13$ (có $3$ số).\n- Các hợp số là: $4; 15$.",
    "variant": false
   }
  ]
