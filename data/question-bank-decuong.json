@@ -423,6 +423,38 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "7aee3e302a32229fafae72698a91c463c2f9504c"
+  },
+  "noidue": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kỳ I Toán 6 năm học 2025 – 2026 Trường THCS Nội Duệ",
+   "source": "Trường THCS Nội Duệ, Bắc Ninh",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "7bdb084643c2b50a88882fae24f6b7b60936b0db"
+  },
+  "ngogtu": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kỳ I Toán 6 năm học 2023 – 2024 Trường THCS Ngô Gia Tự",
+   "source": "Trường THCS Ngô Gia Tự, Hà Nội",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "df38f150517fdaa7c33aa87543650d40b370aee3"
+  },
+  "tranqc": {
+   "grade": 6,
+   "title": "Đề kiểm tra học kỳ I Toán 6 năm học 2025 – 2026 Trường THCS Trần Quý Cáp",
+   "source": "Trường THCS Trần Quý Cáp, Đà Nẵng",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "178eb13e59c0d510eee71f7a00fd9eb0120e1e9c"
+  },
+  "yyenpg": {
+   "grade": 6,
+   "title": "Đề khảo sát học kỳ I Toán 6 năm học 2023 – 2024 Phòng GD&ĐT Ý Yên",
+   "source": "Phòng GD&ĐT Ý Yên, Nam Định",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "c71d331c75526548f7661b8480d4bf1be6aa60c9"
   }
  },
  "questions": [
@@ -11223,6 +11255,258 @@
    ],
    "answer": "B",
    "solution": "$-5<0<3$.",
+   "variant": false
+  },
+  {
+   "code": "noidue",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Liệt kê phần tử tập hợp số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp P bao gồm các số tự nhiên lớn hơn 4 và nhỏ hơn 10 là",
+   "options": [
+    "P = {4; 5; 6; 7; 8; 9; 10}",
+    "P = {4; 5; 6; 7; 8; 9}",
+    "P = {5; 6; 7; 8}",
+    "P = {5; 6; 7; 8; 9}"
+   ],
+   "answer": "D",
+   "solution": "Các số tự nhiên lớn hơn 4 và nhỏ hơn 10 là $5,6,7,8,9$.",
+   "variant": false
+  },
+  {
+   "code": "noidue",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Giá trị chữ số theo hàng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chữ số 4 trong số 14325 có giá trị là",
+   "options": [
+    "400",
+    "4000",
+    "40",
+    "4"
+   ],
+   "answer": "B",
+   "solution": "Trong số $14325$, chữ số 4 thuộc hàng nghìn nên có giá trị là $4000$.",
+   "variant": false
+  },
+  {
+   "code": "noidue",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 2, 3 và 5",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số tự nhiên sau, số chia hết cho cả ba số 2; 3; 5 là",
+   "options": [
+    "100",
+    "300",
+    "105",
+    "252"
+   ],
+   "answer": "B",
+   "solution": "$300$ tận cùng bằng 0 nên chia hết cho 2 và 5; tổng chữ số bằng 3 nên chia hết cho 3.",
+   "variant": false
+  },
+  {
+   "code": "ngogtu",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Liệt kê phần tử của tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Viết tập hợp sau đây bằng cách liệt kê các phần tử của tập hợp: B = {x ∈ ℕ | 6 < x ≤ 10}",
+   "options": [
+    "B = {7; 8; 9}",
+    "B = {8; 9; 10}",
+    "B = {7; 8; 9; 10}",
+    "B = {8; 9}"
+   ],
+   "answer": "C",
+   "solution": "$6<x\\le10$ và $x$ là số tự nhiên nên $x$ nhận các giá trị $7,8,9,10$.",
+   "variant": false
+  },
+  {
+   "code": "ngogtu",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 3",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phép chia nào sau đây là phép chia hết?",
+   "options": [
+    "357 : 2",
+    "357 : 3",
+    "357 : 5",
+    "357 : 9"
+   ],
+   "answer": "B",
+   "solution": "Tổng các chữ số của $357$ là $3+5+7=15$, chia hết cho 3. Số 357 không chia hết cho 2, 5 hoặc 9.",
+   "variant": false
+  },
+  {
+   "code": "ngogtu",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/set-of-integers",
+   "skill": "Kí hiệu tập hợp số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp số nguyên được kí hiệu như nào?",
+   "options": [
+    "ℕ",
+    "ℤ*",
+    "ℤ",
+    "ℕ*"
+   ],
+   "answer": "C",
+   "solution": "Tập hợp các số nguyên được kí hiệu là $\\mathbb{Z}$.",
+   "variant": false
+  },
+  {
+   "code": "tranqc",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết bội của một số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số tự nhiên nào sau đây là bội của 16?",
+   "options": [
+    "2",
+    "4",
+    "16",
+    "8"
+   ],
+   "answer": "C",
+   "solution": "$16=16\\cdot1$ nên 16 là bội của 16; các số 2, 4, 8 không là bội của 16.",
+   "variant": false
+  },
+  {
+   "code": "tranqc",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của -5 là",
+   "options": [
+    "5",
+    "0",
+    "-5",
+    "5 và -5"
+   ],
+   "answer": "A",
+   "solution": "Số đối của $-5$ là $5$ vì $-5+5=0$.",
+   "variant": false
+  },
+  {
+   "code": "tranqc",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Liệt kê ước nguyên của một số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp tất cả các ước số nguyên của 5 là",
+   "options": [
+    "{-5; -1; 1; 5}",
+    "{-5; -1; 0; 1; 5}",
+    "{-1; -5}",
+    "{1; 5}"
+   ],
+   "answer": "A",
+   "solution": "Các ước nguyên của 5 là $-5,-1,1,5$.",
+   "variant": false
+  },
+  {
+   "code": "yyenpg",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/set-of-integers",
+   "skill": "Biểu diễn năm trước Công nguyên bằng số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Năm 208 trước công nguyên, Thục Phán lên làm vua xưng là An Dương Vương, lập ra nhà nước Âu Lạc. Số nguyên âm nào được dùng để chỉ năm nhà nước Âu Lạc ra đời?",
+   "options": [
+    "–28",
+    "–82",
+    "–280",
+    "– 208"
+   ],
+   "answer": "D",
+   "solution": "Năm 208 trước Công nguyên được biểu diễn bằng số nguyên $-208$.",
+   "variant": false
+  },
+  {
+   "code": "yyenpg",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Đọc số La Mã",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cuối thế kỉ XIX, xe ô tô được đưa vào sử dụng nhờ phát minh về động cơ đốt trong. Số La Mã XIX biểu diễn số tự nhiên nào sau đây?",
+   "options": [
+    "21",
+    "20",
+    "19",
+    "11"
+   ],
+   "answer": "C",
+   "solution": "$XIX=X+IX=10+9=19$.",
+   "variant": false
+  },
+  {
+   "code": "yyenpg",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/line-symmetry",
+   "skill": "Nhận biết hình có tâm đối xứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hình sau đây, hình nào là hình có tâm đối xứng?",
+   "options": [
+    "Hình thang cân",
+    "Hình tròn",
+    "Hình tam giác đều",
+    "Hình tam giác vuông"
+   ],
+   "answer": "B",
+   "solution": "Hình tròn có tâm đối xứng là tâm hình tròn.",
    "variant": false
   }
  ]
