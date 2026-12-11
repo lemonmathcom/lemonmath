@@ -9812,6 +9812,27 @@
    "answer": "A",
    "solution": "Khi chia một số cho 5, số dư có thể là các số từ $0$ đến $4$. Do đó số dư lớn nhất có thể có là $4$.",
    "variant": false
+  },
+  {
+   "code": "nbth24",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tìm một số khi biết giá trị phần trăm của nó",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $75\\%$ của một sợi dây là $9$ mét thì sợi dây có chiều dài là:",
+   "options": [
+    "$6,75$ mét",
+    "$12$ mét",
+    "$5,41$ mét",
+    "$6,85$ mét"
+   ],
+   "answer": "B",
+   "solution": "Chiều dài của sợi dây là:\n$$9 : 75\\% = 9 : \\frac{3}{4} = 9 \\cdot \\frac{4}{3} = 12 \\text{ (mét)}$$",
+   "variant": false
   }
  ]
 }
