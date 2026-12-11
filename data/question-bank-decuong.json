@@ -9215,6 +9215,69 @@
    "answer": "C",
    "solution": "Vì diện tích hình vuông là $25\\text{cm}^2$ và $5 \\cdot 5 = 25$ nên độ dài cạnh hình vuông là $5\\text{cm}$. Chu vi hình vuông là: $5 \\cdot 4 = 20\\text{ (cm)}$.",
    "variant": false
+  },
+  {
+   "code": "unghoa",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Tính chất chia hết của một tổng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tổng $156 + 18 + 3$ chia hết cho:",
+   "options": [
+    "$8$",
+    "$5$",
+    "$3$",
+    "$7$"
+   ],
+   "answer": "C",
+   "solution": "Vì $156 \\vdots 3$, $18 \\vdots 3$, $3 \\vdots 3$ nên theo tính chất chia hết của một tổng, $156 + 18 + 3$ chia hết cho $3$.",
+   "variant": false
+  },
+  {
+   "code": "unghoa",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Chia hai lũy thừa cùng cơ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $3^{15} : 3^5$ là:",
+   "options": [
+    "$1^3$",
+    "$3^3$",
+    "$3^{20}$",
+    "$3^{10}$"
+   ],
+   "answer": "D",
+   "solution": "$3^{15} : 3^5 = 3^{15 - 5} = 3^{10}$.",
+   "variant": false
+  },
+  {
+   "code": "tienh6",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/set-of-integers",
+   "skill": "Liệt kê số nguyên thỏa bất đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp tất cả các số nguyên $x$ thỏa mãn: $-2 < x \\le 2$ là:",
+   "options": [
+    "$\\{-2; -1; 0; 1; 2\\}$",
+    "$\\{-1; 0; 1\\}$",
+    "$\\{-1; 1; 2\\}$",
+    "$\\{-1; 0; 1; 2\\}$"
+   ],
+   "answer": "D",
+   "solution": "Các số nguyên $x$ thỏa mãn $-2 < x \\le 2$ là $-1; 0; 1; 2$.\nDo đó tập hợp cần tìm là $\\{-1; 0; 1; 2\\}$.",
+   "variant": false
   }
  ]
 }
