@@ -207,6 +207,30 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "88b6ba4dee6ea52f977f199578ea5b4c95f7bacf"
+  },
+  "haihau": {
+   "grade": 6,
+   "title": "Đề khảo sát chất lượng học kỳ I Toán 6 năm học 2023 – 2024 Phòng GD&ĐT Hải Hậu",
+   "source": "Phòng GD&ĐT Hải Hậu",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "bb905066b2458b7135c1abf19a4d9b1a4bfb68c8"
+  },
+  "phcloi": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối kỳ II Toán 6 năm học 2024 – 2025 Trường THCS Phúc Lợi",
+   "source": "Trường THCS Phúc Lợi",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "b1d5dae1fbc8a4881b9532dcc6945a22d986107b"
+  },
+  "tayhoh": {
+   "grade": 6,
+   "title": "Đề kiểm tra học kỳ II Toán 6 năm học 2023 – 2024 Phòng GD&ĐT Tây Hồ",
+   "source": "Phòng GD&ĐT Tây Hồ",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "dd3894130d5e5ee0bc0fbfa73eb7bcae692be271"
   }
  },
  "questions": [
@@ -9390,6 +9414,153 @@
    ],
    "answer": "C",
    "solution": "Đổi $2\\text{ dm} = 20\\text{ cm}$. Tỉ số độ dài của đoạn thẳng $AB$ và đoạn thẳng $CD$ là $\\frac{3}{20}$.",
+   "variant": false
+  },
+  {
+   "code": "haihau",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Nhận biết ba cạnh của tam giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ba độ dài nào sau đây là độ dài ba cạnh của một tam giác đều?",
+   "options": [
+    "5cm; 5dm; 5cm.",
+    "5cm; 5cm; 5cm.",
+    "5dm; 5m; 5cm.",
+    "3cm; 4cm; 5cm."
+   ],
+   "answer": "B",
+   "solution": "Tam giác đều là tam giác có ba cạnh bằng nhau. Do đó, bộ ba độ dài cạnh là $5\\text{cm}; 5\\text{cm}; 5\\text{cm}$.",
+   "variant": false
+  },
+  {
+   "code": "haihau",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của các số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số đối của các số $15; -8; 0; -(-3)$ lần lượt là",
+   "options": [
+    "-15; 8; 0; -3.",
+    "-15; 8; 0; 3.",
+    "15; -8; 0; 3.",
+    "-15; -8; 0; -3."
+   ],
+   "answer": "A",
+   "solution": "- Số đối của $15$ là $-15$.\n- Số đối của $-8$ là $8$.\n- Số đối của $0$ là $0$.\n- Số đối của $-(-3) = 3$ là $-3$.\nVậy các số đối lần lượt là $-15; 8; 0; -3$.",
+   "variant": false
+  },
+  {
+   "code": "phcloi",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Viết số thập phân dưới dạng phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết số thập phân $0,75$ dưới dạng phân số ta được",
+   "options": [
+    "$\\dfrac{3}{4}$",
+    "$\\dfrac{2}{5}$",
+    "$\\dfrac{1}{5}$",
+    "$\\dfrac{5}{2}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $0,75 = \\dfrac{75}{100} = \\dfrac{75 : 25}{100 : 25} = \\dfrac{3}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "phcloi",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/line-segments",
+   "skill": "Tính nửa độ dài đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đoạn thẳng $CD$ dài $10\\text{ cm}$, $K$ là trung điểm của đoạn thẳng $CD$. Khi đó, độ dài của đoạn thẳng $CK$ bằng",
+   "options": [
+    "$5\\text{ dm}.$",
+    "$10\\text{ cm}.$",
+    "$5\\text{ m}.$",
+    "$5\\text{ cm}.$"
+   ],
+   "answer": "D",
+   "solution": "Vì $K$ là trung điểm của đoạn thẳng $CD$ nên $CK = KD = \\dfrac{CD}{2} = \\dfrac{10}{2} = 5\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "phcloi",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/line-segments",
+   "skill": "Đếm đoạn thẳng tạo bởi ba điểm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $3$ điểm không thẳng hàng. Số đoạn thẳng vẽ được với $3$ điểm đã cho là",
+   "options": [
+    "$3.$",
+    "$4.$",
+    "$2.$",
+    "$6.$"
+   ],
+   "answer": "A",
+   "solution": "Gọi 3 điểm không thẳng hàng là $A, B, C$. Các đoạn thẳng nối hai điểm trong ba điểm đó là: $AB, BC, CA$. Vậy có tất cả $3$ đoạn thẳng.",
+   "variant": false
+  },
+  {
+   "code": "tayhoh",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Sắp xếp số thập phân theo thứ tự tăng dần",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số thập phân sau $-6,9; 0,8; -7,3; 1,2; 3,14$ theo thứ tự tăng dần:",
+   "options": [
+    "$3,14; 1,2; 0,8; -6,9; -7,3$",
+    "$-7,3; -6,9; 0,8; 1,2; 3,14$",
+    "$-7,3; -6,9; 1,2; 3,14; 0,8$",
+    "$-6,9; -7,3; 0,8; 1,2; 3,14$"
+   ],
+   "answer": "B",
+   "solution": "Ta so sánh các số âm trước: $-7,3 < -6,9$. Các số dương: $0,8 < 1,2 < 3,14$. Vậy thứ tự tăng dần là: $-7,3; -6,9; 0,8; 1,2; 3,14$.",
+   "variant": false
+  },
+  {
+   "code": "tayhoh",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số tự nhiên đến hàng nghìn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một hóa đơn tiền điện có ghi số tiền là $376431$ đồng. Hãy làm tròn đến chữ số hàng nghìn",
+   "options": [
+    "$377000$",
+    "$376000$",
+    "$370000$",
+    "$380000$"
+   ],
+   "answer": "B",
+   "solution": "Chữ số hàng nghìn là chữ số $6$, chữ số ngay sau nó là chữ số $4$ ($4 < 5$), nên ta giữ nguyên chữ số hàng nghìn và thay các chữ số phía sau bằng số $0$. Ta được $376000$.",
    "variant": false
   }
  ]
