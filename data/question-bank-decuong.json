@@ -79,6 +79,22 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "eeef8fe567b1cc5a994900136bf8bde1b2df6228"
+  },
+  "sddcea": {
+   "grade": 6,
+   "title": "Đề giữa học kì 1 Toán 6 năm 2024 – 2025 phòng GD&ĐT Sơn Động – Bắc Giang",
+   "source": "Phòng GD&ĐT Sơn Động",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "6c8c4a6bfe1f70422f3d48abd58ea1cdf4da42e6"
+  },
+  "vlccba": {
+   "grade": 6,
+   "title": "Đề cuối học kì 1 Toán 6 năm 2023 – 2024 phòng GD&ĐT Vũng Liêm – Vĩnh Long",
+   "source": "Phòng GD&ĐT Vũng Liêm",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "ec1685743a831f379897fa2678c46177829c1fac"
   }
  },
  "questions": [
@@ -6469,6 +6485,216 @@
    ],
    "answer": "D",
    "solution": "Giá trị $25\\%$ của $80$ là: $80 \\cdot 25\\% = 80 \\cdot \\frac{25}{100} = 20$.",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tính thương hai lũy thừa cùng cơ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $2024^{10} : 2024^2$ là",
+   "options": [
+    "$1^5$",
+    "$1^8$",
+    "$2024^5$",
+    "$2024^8$"
+   ],
+   "answer": "D",
+   "solution": "Áp dụng công thức chia hai luỹ thừa cùng cơ số: $a^m : a^n = a^{m-n}$ ($a \\ne 0, m \\ge n$), ta có:\n$$2024^{10} : 2024^2 = 2024^{10 - 2} = 2024^8.$$",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Tìm số tự nhiên liền trước",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số liền trước của số $2024$ là số",
+   "options": [
+    "$2022$",
+    "$2023$",
+    "$2025$",
+    "$2026$"
+   ],
+   "answer": "B",
+   "solution": "Số liền trước của một số tự nhiên là số nhỏ hơn nó $1$ đơn vị. Do đó, số liền trước của $2024$ là:\n$$2024 - 1 = 2023.$$",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Đếm phần tử của tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $M = \\{0; 1; 4; 5\\}$. Số phần tử của tập hợp $M$ là",
+   "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "answer": "C",
+   "solution": "Tập hợp $M$ gồm có $4$ phần tử là $0, 1, 4, 5$.",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Nhận biết góc của tam giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong tam giác đều số đo mỗi góc bằng",
+   "options": [
+    "$30^\\circ$",
+    "$40^\\circ$",
+    "$60^\\circ$",
+    "$90^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Trong tam giác đều, ba góc bằng nhau và mỗi góc có số đo bằng $60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tìm số hạng chưa biết trong phép cộng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biết $20 + x = 31$, giá trị của $x$ là",
+   "options": [
+    "$10$",
+    "$11$",
+    "$51$",
+    "$50$"
+   ],
+   "answer": "B",
+   "solution": "Ta có:\n$$\\begin{aligned} 20 + x &= 31 \\\\ x &= 31 - 20 \\\\ x &= 11. \\end{aligned}$$",
+   "variant": false
+  },
+  {
+   "code": "vlccba",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Nhận biết cách viết tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cách viết tập hợp nào sau đây là đúng?",
+   "options": [
+    "$A = [0; 1; 2; 3]$",
+    "$A = (0; 1; 2; 3)$",
+    "$A = 1; 2; 3$",
+    "$A = \\{0; 1; 2; 3\\}$"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp được viết bằng các phần tử nằm trong cặp dấu ngoặc nhọn $\\{\\}$. Do đó cách viết đúng là $A = \\{0; 1; 2; 3\\}$.",
+   "variant": false
+  },
+  {
+   "code": "vlccba",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/prime-numbers",
+   "skill": "Phân tích số ra thừa số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân tích số 30 ra thừa số nguyên tố.",
+   "options": [
+    "$30 = 6 \\cdot 5$",
+    "$30 = 2 \\cdot 3 \\cdot 5$",
+    "$30 = 3 \\cdot 10$",
+    "$30 = 2 \\cdot 15$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $30 = 2 \\cdot 3 \\cdot 5$, trong đó $2, 3, 5$ đều là các số nguyên tố.",
+   "variant": false
+  },
+  {
+   "code": "vlccba",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Nhận biết số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Câu nào sau đây là đúng?",
+   "options": [
+    "$-2 \\in \\mathbb{Z}$",
+    "$2,5 \\in \\mathbb{Z}$",
+    "$\\frac{1}{4} \\in \\mathbb{Z}$",
+    "$-4,2 \\in \\mathbb{Z}$"
+   ],
+   "answer": "A",
+   "solution": "$-2$ là một số nguyên âm nên $-2 \\in \\mathbb{Z}$. Các số $2,5; \\frac{1}{4}; -4,2$ không phải là số nguyên.",
+   "variant": false
+  },
+  {
+   "code": "vlccba",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Viết tích dưới dạng lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết tích $2^3 \\cdot 2$ dưới dạng một lũy thừa:",
+   "options": [
+    "$2^3$",
+    "$2^4$",
+    "$2^5$",
+    "$2^6$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $2^3 \\cdot 2 = 2^{3 + 1} = 2^4$.",
+   "variant": false
+  },
+  {
+   "code": "vlccba",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết số chia hết cho 5",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây chia hết cho 5?",
+   "options": [
+    "2020",
+    "2021",
+    "2023",
+    "2024"
+   ],
+   "answer": "A",
+   "solution": "Số 2020 có chữ số tận cùng là 0 nên chia hết cho 5.",
    "variant": false
   }
  ]
