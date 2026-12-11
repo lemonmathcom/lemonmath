@@ -287,6 +287,22 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "2b4a45f04564a66efc1331cde85ee02062376d9a"
+  },
+  "hoangd": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ II Toán 6 năm học 2024 – 2025 Trường THCS Hoàng Diệu",
+   "source": "Trường THCS Hoàng Diệu",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "4a2584abfff95c3b80e8240ba85b04c72b1afdfe"
+  },
+  "nongcg": {
+   "grade": 6,
+   "title": "Đề khảo sát học kỳ I Toán 6 năm học 2023 – 2024 Phòng GD&ĐT Nông Cống",
+   "source": "Phòng GD&ĐT Nông Cống",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "6899a985b5ea7cc725a3e11c42647107f90f0a05"
   }
  },
  "questions": [
@@ -9953,6 +9969,132 @@
    ],
    "answer": "B",
    "solution": "Chữ số thập phân thứ ba là 5 nên làm tròn hàng phần trăm lên. Kết quả là 131,30.",
+   "variant": false
+  },
+  {
+   "code": "hoangd",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "lesson": "g6/line-segments",
+   "skill": "Tính độ dài đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho điểm M thuộc đoạn thẳng AB sao cho: $AM = 6\\text{cm}$, $AB = 10\\text{cm}$ thì:",
+   "options": [
+    "MB = 3cm",
+    "MB = 4cm",
+    "MB = 5cm",
+    "MB = 6cm"
+   ],
+   "answer": "B",
+   "solution": "Vì điểm M thuộc đoạn thẳng AB nên điểm M nằm giữa hai điểm A và B. Ta có: $AM + MB = AB$, suy ra $MB = AB - AM = 10 - 6 = 4\\text{ (cm)}$.",
+   "variant": false
+  },
+  {
+   "code": "nongcg",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/line-symmetry",
+   "skill": "Nhận biết trục đối xứng của hình chữ nhật",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số trục đối xứng của hình chữ nhật là:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "solution": "Hình chữ nhật có 2 trục đối xứng (là hai đường trung trực của hai cặp cạnh đối diện).",
+   "variant": false
+  },
+  {
+   "code": "hoangd",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn đến hàng chục",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số $387,839$ làm tròn đến hàng chục được:",
+   "options": [
+    "387",
+    "388",
+    "390",
+    "380"
+   ],
+   "answer": "C",
+   "solution": "Chữ số hàng chục là $8$, chữ số ngay bên phải là $7 \\ge 5$ nên ta cộng thêm $1$ vào hàng chục và thay phần nguyên bằng số $0$, bỏ phần thập phân, ta được $390$.",
+   "variant": false
+  },
+  {
+   "code": "nongcg",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/set-of-integers",
+   "skill": "So sánh số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "So sánh ba số $5; -13; 0$, kết quả đúng là:",
+   "options": [
+    "$0 < 5 < -13$",
+    "$0 < -13 < 5$",
+    "$-13 < 0 < 5$",
+    "$5 < -13 < 0$"
+   ],
+   "answer": "C",
+   "solution": "Vì số nguyên âm luôn nhỏ hơn $0$ và $0$ nhỏ hơn số nguyên dương nên $-13 < 0 < 5$.",
+   "variant": false
+  },
+  {
+   "code": "hoangd",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Nhân số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện các phép tính $(-45,5) \\cdot 0,4$ ta được kết quả là:",
+   "options": [
+    "18,2",
+    "-18,2",
+    "-182",
+    "-1,82"
+   ],
+   "answer": "B",
+   "solution": "$(-45,5) \\cdot 0,4 = -18,2$.",
+   "variant": false
+  },
+  {
+   "code": "nongcg",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số tối giản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số tối giản là:",
+   "options": [
+    "$\\dfrac{2}{4}$",
+    "$\\dfrac{4}{8}$",
+    "$\\dfrac{3}{5}$",
+    "$\\dfrac{10}{25}$"
+   ],
+   "answer": "C",
+   "solution": "Phân số $\\dfrac{3}{5}$ có tử số và mẫu số có ước chung lớn nhất bằng $1$, nên là phân số tối giản.",
    "variant": false
   }
  ]
