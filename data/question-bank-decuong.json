@@ -303,6 +303,30 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "6899a985b5ea7cc725a3e11c42647107f90f0a05"
+  },
+  "giaoth": {
+   "grade": 6,
+   "title": "Đề khảo sát giữa học kỳ II Toán 6 năm học 2024 – 2025 Phòng GD&ĐT Giao Thủy",
+   "source": "Phòng GD&ĐT Giao Thủy",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "d74933043b81723c68d6b6ed9a77a6448f226db4"
+  },
+  "ngctru": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ II Toán 6 năm học 2024 – 2025 Trường THCS Nguyễn Công Trứ",
+   "source": "Trường THCS Nguyễn Công Trứ",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "8fb729f865284a9ab8f6073845040ae63425b9ca"
+  },
+  "nghiah": {
+   "grade": 6,
+   "title": "Đề khảo sát học kỳ I Toán 6 năm học 2023 – 2024 Phòng GD&ĐT Nghĩa Hưng",
+   "source": "Phòng GD&ĐT Nghĩa Hưng",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "d2fb7e0be492dc96e61b26cb24e7090c99395d37"
   }
  },
  "questions": [
@@ -10095,6 +10119,174 @@
    ],
    "answer": "C",
    "solution": "Phân số $\\dfrac{3}{5}$ có tử số và mẫu số có ước chung lớn nhất bằng $1$, nên là phân số tối giản.",
+   "variant": false
+  },
+  {
+   "code": "giaoth",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm mẫu số của hai phân số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho biết $\\dfrac{12}{18} = \\dfrac{2}{x}$, giá trị của $x$ là",
+   "options": [
+    "3",
+    "12",
+    "2",
+    "18"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{12}{18} = \\dfrac{12:6}{18:6} = \\dfrac{2}{3}$. Suy ra $\\dfrac{2}{3} = \\dfrac{2}{x}$, do đó $x = 3$.",
+   "variant": false
+  },
+  {
+   "code": "ngctru",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm mẫu số trong đẳng thức phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$ biết $\\frac{2}{x} = \\frac{-4}{6} \\quad (x \\neq 0)$",
+   "options": [
+    "$-3$",
+    "$4$",
+    "$12$",
+    "$-12$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\frac{2}{x} = \\frac{-2}{3} \\implies -2x = 2 \\cdot 3 \\implies -2x = 6 \\implies x = 6 : (-2) = -3$.",
+   "variant": false
+  },
+  {
+   "code": "ngctru",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Đổi phân số thập phân ra số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết phân số $\\frac{-124}{100}$ dưới dạng số thập phân ta được số:",
+   "options": [
+    "$-12,4$",
+    "$0,124$",
+    "$-1,24$",
+    "$-0,124$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\frac{-124}{100} = -1,24$.",
+   "variant": false
+  },
+  {
+   "code": "ngctru",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tính tỉ số phần trăm của một số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $15\\%$ của $-32,5$ là :",
+   "options": [
+    "$-4,9$",
+    "$4,875$",
+    "$-4,875$",
+    "$-216$"
+   ],
+   "answer": "C",
+   "solution": "$15\\%$ của $-32,5$ là $(-32,5) \\cdot \\frac{15}{100} = -32,5 \\cdot 0,15 = -4,875$.",
+   "variant": false
+  },
+  {
+   "code": "ngctru",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn đến hàng đơn vị",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Làm tròn số $122,763$ đến hàng đơn vị là số ?",
+   "options": [
+    "$122,8$",
+    "$123$",
+    "$120$",
+    "$122$"
+   ],
+   "answer": "B",
+   "solution": "Chữ số sau hàng đơn vị là $7 \\ge 5$ nên ta làm tròn lên, được $123$.",
+   "variant": false
+  },
+  {
+   "code": "ngctru",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Trừ hai số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một đoạn dây điện dài $12,51\\text{m}$ được cắt đi một đoạn $3,75\\text{m}$ thì còn lại bao nhiêu mét?",
+   "options": [
+    "$8,76\\text{m}$",
+    "$16,26\\text{m}$",
+    "$11,24\\text{m}$",
+    "$9,24\\text{m}$"
+   ],
+   "answer": "A",
+   "solution": "Độ dài đoạn dây còn lại là: $12,51 - 3,75 = 8,76\\text{ (m)}$.",
+   "variant": false
+  },
+  {
+   "code": "nghiah",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết bội của một số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số sau: $0; 8; 10; 17; 32$. Có bao nhiêu số là bội của $4$?",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "2"
+   ],
+   "answer": "C",
+   "solution": "Các số là bội của $4$ là các số chia hết cho $4$: $0; 8; 32$. Vậy có $3$ số.",
+   "variant": false
+  },
+  {
+   "code": "nghiah",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Tính chiều cao hình bình hành từ diện tích",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình bình hành có diện tích là $312\\text{ m}^2$. Khi đó đường cao tương ứng với cạnh có độ dài $24\\text{ m}$ là:",
+   "options": [
+    "17m",
+    "30m",
+    "37m",
+    "13m"
+   ],
+   "answer": "D",
+   "solution": "Diện tích hình bình hành bằng độ dài cạnh nhân với chiều cao tương ứng ($S = a \\cdot h$).\nDo đó chiều cao là: $h = S : a = 312 : 24 = 13\\text{ (m)}$.",
    "variant": false
   }
  ]
