@@ -8564,6 +8564,237 @@
    "answer": "B",
    "solution": "Theo định nghĩa, trung điểm của đoạn thẳng là điểm nằm giữa hai đầu mút và cách đều hai đầu mút đó ($AM = MB$).",
    "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Tìm số nhóm nhiều nhất bằng ước chung lớn nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Lớp 6A có $24$ bạn nam và $16$ bạn nữ. Cô giáo chia học sinh của lớp thành các nhóm sao cho số học sinh nữ ở mỗi nhóm bằng nhau và số học sinh nam ở mỗi nhóm cũng bằng nhau. Hỏi cô giáo có thể chia được nhiều nhất bao nhiêu nhóm như vậy?",
+   "options": [
+    "6",
+    "16",
+    "8",
+    "4"
+   ],
+   "answer": "C",
+   "solution": "Số nhóm chia được nhiều nhất là $\\text{ƯCLN}(24, 16)$.\nTa có:\n$24 = 2^3 \\cdot 3$\n$16 = 2^4$\n$\\text{ƯCLN}(24, 16) = 2^3 = 8$.\nVậy cô giáo có thể chia được nhiều nhất $8$ nhóm.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/set-of-integers",
+   "skill": "Nhận biết phần tử thuộc tập hợp số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định nào đúng?",
+   "options": [
+    "$-5 \\in \\mathbb{Z}$",
+    "$0 \\notin \\mathbb{Z}$",
+    "$-1 \\in \\mathbb{N}$",
+    "$3 \\notin \\mathbb{Z}$"
+   ],
+   "answer": "A",
+   "solution": "- $-5$ là số nguyên âm nên $-5 \\in \\mathbb{Z}$ là khẳng định đúng.\n- $0 \\in \\mathbb{Z}$, $-1 \\notin \\mathbb{N}$, $3 \\in \\mathbb{Z}$ nên các khẳng định còn lại đều sai.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Tính diện tích hình thoi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một miếng bìa hình thoi có độ dài hai đường chéo là $15\\text{ cm}$ và $8\\text{ cm}$. Diện tích của miếng bìa đó bằng bao nhiêu?",
+   "options": [
+    "$120\\text{ cm}^2$",
+    "$30\\text{ cm}^2$",
+    "$240\\text{ cm}^2$",
+    "$60\\text{ cm}^2$"
+   ],
+   "answer": "D",
+   "solution": "Diện tích hình thoi bằng nửa tích độ dài hai đường chéo:\n$$S = \\frac{1}{2} \\cdot 15 \\cdot 8 = 60\\text{ cm}^2.$$",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp các số nguyên theo thứ tự tăng dần",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Sắp xếp các số nguyên sau theo thứ tự tăng dần: $-3; -1; 8; 0; -2025$.",
+   "options": [
+    "$-1; -3; -2025; 0; 8$",
+    "$-2025; -3; -1; 0; 8$",
+    "$8; 0; -1; -3; -2025$",
+    "$0; -1; -3; 8; -2025$"
+   ],
+   "answer": "B",
+   "solution": "Ta so sánh các số nguyên:\n$$-2025 < -3 < -1 < 0 < 8.$$",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Liệt kê và nhận biết phần tử của tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $A = \\{x \\in \\mathbb{N} \\mid 3 < x \\le 6\\}$. Trong các khẳng định sau, khẳng định nào sai?",
+   "options": [
+    "$6 \\notin A$",
+    "$3 \\notin A$",
+    "$5 \\in A$",
+    "$4 \\in A$"
+   ],
+   "answer": "A",
+   "solution": "Viết tập hợp $A$ dưới dạng liệt kê các phần tử: $A = \\{4; 5; 6\\}$.\nDo đó $6 \\in A$, khẳng định $6 \\notin A$ là sai.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của một số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số $15$ là",
+   "options": [
+    "$-15$",
+    "$\\dfrac{1}{15}$",
+    "$15$",
+    "$-\\dfrac{1}{15}$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của số $15$ là $-15$.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Đếm các ước của 10 lớn hơn 2",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu số tự nhiên $x$ thoả mãn $10 \\,\\vdots\\, x$ và $x > 2$?",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": "D",
+   "solution": "Vì $10 \\,\\vdots\\, x$ và $x \\in \\mathbb{N}$ nên $x \\in \\text{Ư}(10) = \\{1; 2; 5; 10\\}$.\nKết hợp điều kiện $x > 2$, ta có $x \\in \\{5; 10\\}$.\nVậy có $2$ số tự nhiên $x$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Đọc số La Mã XXIV",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số La Mã $\\text{XXIV}$ biểu diễn số tự nhiên nào sau đây?",
+   "options": [
+    "21",
+    "24",
+    "26",
+    "14"
+   ],
+   "answer": "B",
+   "solution": "Số La Mã $\\text{XXIV} = 10 + 10 + 4 = 24$.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-18",
+   "title": "Câu 18",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Nhận biết các cạnh của tam giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$ đều, có cạnh bằng $6\\text{ cm}$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$AB = 6\\text{ cm}, BC > AC$.",
+    "$AC < 6\\text{ cm}$.",
+    "$BC = 6\\text{ cm}$.",
+    "$AB > 6\\text{ cm}$."
+   ],
+   "answer": "C",
+   "solution": "Tam giác $ABC$ đều có ba cạnh bằng nhau nên $AB = BC = CA = 6\\text{ cm}$.\nDo đó khẳng định đúng là $BC = 6\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-19",
+   "title": "Câu 19",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Nhân hai lũy thừa cùng cơ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $3^{16} \\cdot 3^8$ bằng",
+   "options": [
+    "$9^{24}$",
+    "$3^{108}$",
+    "$3^{24}$",
+    "$9^{108}$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng quy tắc nhân hai lũy thừa cùng cơ số: $3^{16} \\cdot 3^8 = 3^{16 + 8} = 3^{24}$.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-20",
+   "title": "Câu 20",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Trừ hai số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $(-5) - 7$ bằng",
+   "options": [
+    "12",
+    "2",
+    "$-2$",
+    "$-12$"
+   ],
+   "answer": "D",
+   "solution": "$(-5) - 7 = (-5) + (-7) = -(5 + 7) = -12$.",
+   "variant": false
   }
  ]
 }
