@@ -39,6 +39,22 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "212e4cdb884de12088063d000b5b210ff57251b6"
+  },
+  "aaff56": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kì 1 Toán 6 năm học 2024 – 2025 phòng GD&ĐT Lập Thạch",
+   "source": "Phòng GD&ĐT Lập Thạch",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "5df75772c615d2114c725c3f99b1aa6eb422bc11"
+  },
+  "lysbt6": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối kì 1 Toán 6 năm 2025 – 2026 trường THCS Lý Sơn – Hà Nội",
+   "source": "Trường THCS Lý Sơn, Hà Nội",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "233ab3ecfe30175dad974951d47dca62eb57cd46"
   }
  },
  "questions": [
@@ -6072,6 +6088,111 @@
    ],
    "answer": "A",
    "solution": "Số đối của số $(-15)$ là $15$.",
+   "variant": false
+  },
+  {
+   "code": "aaff56",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Liệt kê tập hợp số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp $P$ các số tự nhiên nhỏ hơn 6 là:",
+   "options": [
+    "$P = \\{1; 2; 3; 4; 5\\}$",
+    "$P = \\{1; 2; 3; 4; 5; 6\\}$",
+    "$P = \\{0; 1; 2; 3; 4; 5\\}$",
+    "$P = \\{0; 1; 2; 3; 4; 5; 6\\}$"
+   ],
+   "answer": "C",
+   "solution": "Các số tự nhiên nhỏ hơn 6 bắt đầu từ 0 và kết thúc ở 5. Vậy tập hợp $P$ là $P = \\{0; 1; 2; 3; 4; 5\\}$.",
+   "variant": false
+  },
+  {
+   "code": "aaff56",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết tổng và hiệu chia hết cho 5",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Không thực hiện phép tính, hãy cho biết tổng (hiệu) nào chia hết cho 5?",
+   "options": [
+    "$123 + 70$",
+    "$2300 + 37 + 250$",
+    "$12760 - 405$",
+    "$875 - 274 - 120$"
+   ],
+   "answer": "C",
+   "solution": "Xét hiệu $12760 - 405$: Số $12760$ có tận cùng là $0$ nên chia hết cho $5$; số $405$ có tận cùng là $5$ nên chia hết cho $5$. Do đó hiệu $12760 - 405$ chia hết cho $5$.",
+   "variant": false
+  },
+  {
+   "code": "lysbt6",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Cộng số nguyên trong bài toán nhiệt độ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nhiệt độ buổi sáng của phòng ướp lạnh là $-9^\\circ\\text{C}$. Nhiệt độ buổi chiều của phòng ướp lạnh đó là bao nhiêu, biết nhiệt độ tăng $4^\\circ\\text{C}$ so với buổi sáng?",
+   "options": [
+    "$13^\\circ\\text{C}$",
+    "$-13^\\circ\\text{C}$",
+    "$5^\\circ\\text{C}$",
+    "$-5^\\circ\\text{C}$"
+   ],
+   "answer": "D",
+   "solution": "Nhiệt độ buổi chiều là $-9+4=-5^\\circ\\text{C}$. Vậy chọn D.",
+   "variant": false
+  },
+  {
+   "code": "lysbt6",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của $-496$ là",
+   "options": [
+    "$496$",
+    "$-496$",
+    "$-694$",
+    "$694$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của $-496$ là $496$.\nChọn đáp án A.",
+   "variant": false
+  },
+  {
+   "code": "lysbt6",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết hợp số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây không phải là số nguyên tố?",
+   "options": [
+    "$43$",
+    "$47$",
+    "$24$",
+    "$13$"
+   ],
+   "answer": "C",
+   "solution": "Số $24$ ngoài ước $1$ và $24$ còn có các ước khác như $2; 3; 4; 6; 8; 12$ nên $24$ là hợp số, không phải số nguyên tố.\nChọn đáp án C.",
    "variant": false
   }
  ]
