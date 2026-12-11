@@ -159,6 +159,46 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "d1a645bf6cbb9b6ea7ae1fcb6d9b39098fe87edb"
+  },
+  "phbuca": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ 1 Toán 6 năm 2025 – 2026 trường THCS Phước Bửu – TP HCM (Đề chẵn)",
+   "source": "Trường THCS Phước Bửu",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "6e9b487a1356ad40e7a891d7e327a5e33ddea5e9"
+  },
+  "camthy": {
+   "grade": 6,
+   "title": "Đề cuối học kỳ 1 Toán 6 năm 2023 – 2024 phòng GD&ĐT Cẩm Thủy – Thanh Hóa",
+   "source": "Phòng GD&ĐT Cẩm Thủy",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "7053a7d22790260f658899ec77a94f0d9b913057"
+  },
+  "hhoaba": {
+   "grade": 6,
+   "title": "Đề giữa học kì 1 Toán 6 năm 2024 – 2025 phòng GD&ĐT Hiệp Hòa – Bắc Giang",
+   "source": "Phòng GD&ĐT Hiệp Hòa",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "fe9d4d7aa5a9f808d7060152ba6decb3aca16b8e"
+  },
+  "tnqcto": {
+   "grade": 6,
+   "title": "Đề cuối kì 1 Toán 6 năm 2023 – 2024 trường THCS Trần Ngọc Quế – Cần Thơ",
+   "source": "Trường THCS Trần Ngọc Quế - Ninh Kiều – Cao Văn Liêm",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "de86845bb2e9dfe685ae491144a498875f494f96"
+  },
+  "bnsoaa": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kỳ 1 Toán 6 năm 2025 – 2026 sở GD&ĐT Bắc Ninh - de-kiem-tra-cuoi-hoc-ky-1-toan-",
+   "source": "Sở Giáo dục và Đào tạo Tỉnh Bắc Ninh",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "0df72eb61d3fea5a9a46c6a6315487d2ea5714c2"
   }
  },
  "questions": [
@@ -7410,6 +7450,426 @@
    ],
    "answer": "D",
    "solution": "Ta có: $0,25 = \\frac{25}{100} = \\frac{1}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "phbuca",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1 (Đề chẵn)",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Liệt kê phần tử của tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hãy chọn cách viết tập hợp $A$ các số tự nhiên nhỏ hơn $5$:",
+   "options": [
+    "$A = \\{1; 2; 3; 4; 5\\}$",
+    "$A = \\{0; 1; 2; 3; 4; 5\\}$",
+    "$A = \\{0; 1; 2; 3; 4\\}$",
+    "$A = (0, 1, 2, 3, 4)$"
+   ],
+   "answer": "C",
+   "solution": "Các số tự nhiên nhỏ hơn $5$ là $0; 1; 2; 3; 4$. Do đó tập hợp $A = \\{0; 1; 2; 3; 4\\}$.",
+   "variant": false
+  },
+  {
+   "code": "phbuca",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2 (Đề chẵn)",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Nhận biết phần tử thuộc tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $B = \\{18; 19; 20; 21; 22\\}$. Hãy chọn đáp án sai?",
+   "options": [
+    "$19 \\in B$",
+    "$22 \\notin B$",
+    "$23 \\notin B$",
+    "$22 \\in B$"
+   ],
+   "answer": "B",
+   "solution": "Vì $22$ thuộc tập hợp $B$ nên khẳng định $22 \\notin B$ là sai.",
+   "variant": false
+  },
+  {
+   "code": "phbuca",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3 (Đề chẵn)",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Chia hai lũy thừa cùng cơ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả phép tính $9^8 : 9^2$ viết dưới dạng một lũy thừa là:",
+   "options": [
+    "$9^{16}$",
+    "$9^4$",
+    "$9^6$",
+    "$9^{10}$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng quy tắc chia hai lũy thừa cùng cơ số: $9^8 : 9^2 = 9^{8 - 2} = 9^6$.",
+   "variant": false
+  },
+  {
+   "code": "phbuca",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5 (Đề chẵn)",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết số chia hết cho 5",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào chia hết cho $5$?",
+   "options": [
+    "$2021$",
+    "$2022$",
+    "$2023$",
+    "$2025$"
+   ],
+   "answer": "D",
+   "solution": "Các số có chữ số tận cùng là $0$ hoặc $5$ thì chia hết cho $5$. Vậy số $2025$ chia hết cho $5$.",
+   "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Viết tập hợp bằng tính chất đặc trưng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp A các số tự nhiên khác 0 và nhỏ hơn 7 được viết là:",
+   "options": [
+    "$A = \\{x \\in \\mathbb{N} / x < 7\\}$",
+    "$A = \\{x \\in \\mathbb{N} / x \\le 7\\}$",
+    "$A = \\{x \\in \\mathbb{N}^* / x < 7\\}$",
+    "$A = \\{x \\in \\mathbb{N}^* / x \\le 7\\}$"
+   ],
+   "answer": "C",
+   "solution": "Tập hợp các số tự nhiên khác 0 kí hiệu là $\\mathbb{N}^*$. Các số tự nhiên khác 0 và nhỏ hơn 7 thỏa mãn điều kiện $x \\in \\mathbb{N}^*$ và $x < 7$. Do đó tập hợp A được viết là $A = \\{x \\in \\mathbb{N}^* / x < 7\\}$.",
+   "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Chia hai lũy thừa cùng cơ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $2023^{2024} : 2023^{2024}$ là:",
+   "options": [
+    "$2023^{4048}$",
+    "$2023^{2024}$",
+    "$2023$",
+    "$1$"
+   ],
+   "answer": "D",
+   "solution": "Áp dụng công thức chia hai lũy thừa cùng cơ số: $a^m : a^m = 1$ (với $a \\neq 0$). Ta có $2023^{2024} : 2023^{2024} = 1$.",
+   "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tính tổng các lũy thừa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tổng $1^3 + 2^3 + 3^3 + 4^3$ có giá trị bằng:",
+   "options": [
+    "$28$",
+    "$100$",
+    "$9^3$",
+    "$10^3$"
+   ],
+   "answer": "B",
+   "solution": "Ta tính từng lũy thừa:\n$1^3 = 1$\n$2^3 = 8$\n$3^3 = 27$\n$4^3 = 64$\nTổng là: $1 + 8 + 27 + 64 = 100$.",
+   "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Tìm ước chung lớn nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $x$ là số tự nhiên lớn nhất và $32 \\vdots x; 50 \\vdots x$ thì $x$ bằng:",
+   "options": [
+    "$10$",
+    "$5$",
+    "$4$",
+    "$2$"
+   ],
+   "answer": "D",
+   "solution": "Vì $32 \\vdots x$ và $50 \\vdots x$ nên $x$ là ước chung của $32$ và $50$. Vì $x$ là số tự nhiên lớn nhất thỏa mãn nên $x = \\text{ƯCLN}(32, 50)$.\nTa có:\n$32 = 2^5$\n$50 = 2 \\cdot 5^2$\nDo đó $\\text{ƯCLN}(32, 50) = 2$. Vậy $x = 2$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Nhận biết phần tử thuộc tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $M = \\{x, y, z, t\\}$ khẳng định nào sau đây là **sai**?",
+   "options": [
+    "$a \\notin M$",
+    "$y \\in M$",
+    "$1 \\notin M$",
+    "$b \\in M$"
+   ],
+   "answer": "D",
+   "solution": "Vì $b$ không phải là một phần tử của tập hợp $M$ nên $b \\in M$ là khẳng định sai.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Nhân các lũy thừa cùng cơ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tích $8^2 \\cdot 8^4 \\cdot 8^6$ bằng:",
+   "options": [
+    "$24^6$",
+    "$64^{12}$",
+    "$8^{12}$",
+    "$8^{48}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $8^2 \\cdot 8^4 \\cdot 8^6 = 8^{2 + 4 + 6} = 8^{12}$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Liệt kê phần tử của tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp $M = \\{x \\in \\mathbb{N}^* \\mid x \\le 5\\}$, được viết là",
+   "options": [
+    "$M = \\{0; 1; 2; 3; 4\\}$",
+    "$M = \\{1; 2; 3; 4; 5\\}$",
+    "$M = \\{0; 1; 2; 3; 4; 5\\}$",
+    "$M = \\{1; 2; 3; 4\\}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $x \\in \\mathbb{N}^*$ và $x \\le 5$ nên $x \\in \\{1; 2; 3; 4; 5\\}$. Vậy $M = \\{1; 2; 3; 4; 5\\}$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp số nguyên tăng dần",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Sắp xếp các số sau theo thứ tự tăng dần: $-10; -15; 4; 0$",
+   "options": [
+    "$-15; -10; 0; 4$",
+    "$-10; -15; 0; 4$",
+    "$4; 0; -10; -15$",
+    "$0; -15; -10; 4$"
+   ],
+   "answer": "A",
+   "solution": "Vì $-15 < -10 < 0 < 4$ nên dãy số sắp xếp theo thứ tự tăng dần là: $-15; -10; 0; 4$.",
+   "variant": false
+  },
+  {
+   "code": "hhoaba",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện phép tính có ngoặc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Thứ tự các phép tính nào sau đây đúng với biểu thức khi có dấu ngoặc?",
+   "options": [
+    "$[ ] \\rightarrow ( ) \\rightarrow \\{ \\}$",
+    "$( ) \\rightarrow [ ] \\rightarrow \\{ \\}$",
+    "$\\{ \\} \\rightarrow [ ] \\rightarrow ( )$",
+    "$[ ] \\rightarrow \\{ \\} \\rightarrow ( )$"
+   ],
+   "answer": "B",
+   "solution": "Thứ tự thực hiện phép tính có dấu ngoặc là: $( ) \\rightarrow [ ] \\rightarrow \\{ \\}$.",
+   "variant": false
+  },
+  {
+   "code": "tnqcto",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Viết số tự nhiên thỏa điều kiện",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số tự nhiên lẻ nhỏ nhất có $4$ chữ số khác nhau là",
+   "options": [
+    "1035",
+    "1357",
+    "1001",
+    "1023"
+   ],
+   "answer": "D",
+   "solution": "Số tự nhiên lẻ nhỏ nhất có $4$ chữ số khác nhau phải có chữ số hàng nghìn là $1$, hàng trăm là $0$, hàng chục là $2$, và chữ số hàng đơn vị là số lẻ nhỏ nhất khác các chữ số trên, tức là $3$. Vậy số đó là $1023$.",
+   "variant": false
+  },
+  {
+   "code": "tnqcto",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Viết số trong hệ La Mã",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số tự nhiên $29$ được viết bằng số La Mã là",
+   "options": [
+    "XXVIIII",
+    "XIX",
+    "XXIV",
+    "XXIX"
+   ],
+   "answer": "D",
+   "solution": "Số $29 = 20 + 9$, viết bằng số La Mã là $\\text{XXIX}$.",
+   "variant": false
+  },
+  {
+   "code": "tnqcto",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện nhân trước trừ sau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $5 \\cdot 6 - 4$ là",
+   "options": [
+    "26",
+    "27",
+    "10",
+    "11"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $5 \\cdot 6 - 4 = 30 - 4 = 26$.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết số chia hết cho 2, 3 và 5",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào chia hết cho cả $2; 3$ và $5$?",
+   "options": [
+    "670",
+    "570",
+    "710",
+    "430"
+   ],
+   "answer": "B",
+   "solution": "Số chia hết cho cả $2$ và $5$ có chữ số tận cùng là $0$. Cả bốn phương án đều có tận cùng là $0$.\nXét tính chia hết cho $3$ (tổng các chữ số chia hết cho $3$):\n- Số $670$ có tổng các chữ số là $6 + 7 + 0 = 13$, không chia hết cho $3$.\n- Số $570$ có tổng các chữ số là $5 + 7 + 0 = 12$ chia hết cho $3$.\n- Số $710$ có tổng các chữ số là $7 + 1 + 0 = 8$, không chia hết cho $3$.\n- Số $430$ có tổng các chữ số là $4 + 3 + 0 = 7$, không chia hết cho $3$.\nVậy số chia hết cho cả $2; 3$ và $5$ là $570$.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết hợp số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào không là số nguyên tố?",
+   "options": [
+    "67",
+    "51",
+    "17",
+    "29"
+   ],
+   "answer": "B",
+   "solution": "Ta có $51$ chia hết cho $1; 3; 17; 51$ (vì $5 + 1 = 6$ chia hết cho $3$) nên $51$ là hợp số, không phải là số nguyên tố.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/line-symmetry",
+   "skill": "Đếm trục đối xứng của hình thang cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình thang cân có tất cả bao nhiêu trục đối xứng?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "answer": "D",
+   "solution": "Hình thang cân có duy nhất $1$ trục đối xứng là đường thẳng đi qua trung điểm của hai đáy.",
+   "variant": false
+  },
+  {
+   "code": "bnsoaa",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Nhận biết tính chất của hình vuông",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình vuông không có tính chất nào sau đây?",
+   "options": [
+    "Hai đường chéo bằng nhau.",
+    "Bốn góc bằng nhau và bằng $60^\\circ$.",
+    "Các góc đều là góc vuông.",
+    "Bốn cạnh bằng nhau."
+   ],
+   "answer": "B",
+   "solution": "Hình vuông có bốn góc bằng nhau và bằng $90^\\circ$, do đó khẳng định \"Bốn góc bằng nhau và bằng $60^\\circ$\" là sai.",
    "variant": false
   }
  ]
