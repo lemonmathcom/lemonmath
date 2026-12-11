@@ -1,5 +1,5 @@
 {
- "about": "Câu tách từ đề cương (đề cương ôn tập của trường) và câu biến thể Lemonmath soạn theo đề cương đó. Câu gốc giữ lời đề của trường; câu biến thể (\"variant\": true) là của Lemonmath. Tạo bằng công cụ trong giao-viec/ngan-hang/de-cuong/ (đáp án tính bằng mã, không chép từ bản trích).",
+ "about": "Câu tách từ tài liệu gốc của trường (đề cương và đề kiểm tra) và câu biến thể Lemonmath soạn theo đề cương. Câu gốc giữ lời đề của trường; câu biến thể (\"variant\": true) là của Lemonmath.",
  "documents": {
   "l2bkda": {
    "grade": 6,
@@ -7,6 +7,22 @@
    "source": "Trường THCS Long Toàn, TP Bà Rịa",
    "year": "2024-2025",
    "href": ""
+  },
+  "smkif4": {
+   "grade": 6,
+   "title": "Đề cuối học kì 1 Toán 6 năm 2025 – 2026 trường THCS Phạm Hữu Lầu – TP HCM",
+   "source": "Trường THCS Phạm Hữu Lầu, TP HCM",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "931482f2a869c14ac4800691a3aa9e06085d5f10"
+  },
+  "wagnmf": {
+   "grade": 6,
+   "title": "Đề học kì 1 Toán 6 năm 2025 – 2026 trường THCS Lý Thánh Tông – TP HCM",
+   "source": "Trường THCS Lý Thánh Tông, TP HCM",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "b00cd6171fa916afba22e06e6163cdb0caa2ff4b"
   }
  },
  "questions": [
@@ -5705,6 +5721,111 @@
    "answer": "a) $140\\ \\mathrm{m}^2$.\n\nb) $16\\,800\\,000$ đồng.",
    "solution": "a) Diện tích khu vườn là $14\\cdot 10=140\\ (\\mathrm{m}^2)$.\n\nb) Phần vườn ở giữa, phía trong dải cỏ, là hình chữ nhật có chiều dài $14-2\\cdot 1=12$ (m) và chiều rộng $10-2\\cdot 1=8$ (m), nên có diện tích $12\\cdot 8=96\\ (\\mathrm{m}^2)$.\n\nDiện tích cả dải đất sát hàng rào là $140-96=44\\ (\\mathrm{m}^2)$.\n\nBỏ phần lối vào $2\\cdot 1=2\\ (\\mathrm{m}^2)$, diện tích trồng cỏ là $44-2=42\\ (\\mathrm{m}^2)$.\n\nSố tiền mua cỏ là $42\\cdot 400\\,000=16\\,800\\,000$ (đồng).\n\nVậy khu vườn có diện tích $140\\ \\mathrm{m}^2$ và cần $16\\,800\\,000$ đồng để mua cỏ.",
    "variant": true
+  },
+  {
+   "code": "smkif4",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Nhân hai lũy thừa cùng cơ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $5^3 \\cdot 5^2$ là:",
+   "options": [
+    "$5$",
+    "$5^6$",
+    "$5^5$",
+    "$10^5$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng công thức nhân hai lũy thừa cùng cơ số: $a^m \\cdot a^n = a^{m+n}$. Ta có: $5^3 \\cdot 5^2 = 5^{3+2} = 5^5$.",
+   "variant": false
+  },
+  {
+   "code": "smkif4",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 2 và 5",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây chia hết cho cả $2$ và $5$?",
+   "options": [
+    "$60$",
+    "$21$",
+    "$75$",
+    "$38$"
+   ],
+   "answer": "A",
+   "solution": "Các số chia hết cho cả $2$ và $5$ phải có tận cùng là chữ số $0$. Trong các đáp án, chỉ có số $60$ có chữ số tận cùng là $0$.",
+   "variant": false
+  },
+  {
+   "code": "smkif4",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số nguyên $-12$ là:",
+   "options": [
+    "$0$",
+    "$4$",
+    "$-12$",
+    "$12$"
+   ],
+   "answer": "D",
+   "solution": "Số đối của số nguyên $-12$ là $12$.",
+   "variant": false
+  },
+  {
+   "code": "wagnmf",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Liệt kê tập hợp số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp các số tự nhiên lớn hơn 6 và nhỏ hơn 10 là:",
+   "options": [
+    "\\{7; 8; 9; 10\\}",
+    "\\{8; 9; 10\\}",
+    "\\{7; 8; 9\\}",
+    "\\{6; 7; 8; 9; 10\\}"
+   ],
+   "answer": "C",
+   "solution": "Các số tự nhiên lớn hơn 6 và nhỏ hơn 10 là: 7, 8, 9. Vậy tập hợp cần tìm là \\{7; 8; 9\\}.",
+   "variant": false
+  },
+  {
+   "code": "wagnmf",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào là số nguyên tố?",
+   "options": [
+    "10.",
+    "21.",
+    "17.",
+    "32."
+   ],
+   "answer": "C",
+   "solution": "Số 17 chỉ có 2 ước là 1 và 17 nên 17 là số nguyên tố. Các số 10, 21, 32 là hợp số.",
+   "variant": false
   }
  ]
 }
