@@ -1,0 +1,4031 @@
+[
+  {
+    "source": "/assets/img/dropbox/kkx6eq-184.png",
+    "replacement": "/assets/img/dropbox/kkx6eq-184.svg",
+    "facts": {
+      "kind": "table",
+      "rows": [
+        [
+          "Cân nặng (kg)",
+          "[4; 6)",
+          "[6; 8)",
+          "[8; 10)",
+          "[10; 12)",
+          "[12; 14)"
+        ],
+        [
+          "Số quả mít",
+          "6",
+          "x",
+          "19",
+          "9",
+          "4"
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/ct0116-doanh-thu.png",
+    "replacement": "/assets/img/dropbox/ct0116-doanh-thu.svg",
+    "facts": {
+      "kind": "table",
+      "rows": [
+        [
+          "Doanh thu (triệu đồng)",
+          "[15; 20)",
+          "[20; 25)",
+          "[25; 30)",
+          "[30; 35)"
+        ],
+        [
+          "Số tháng năm 2024",
+          "1",
+          "5",
+          "4",
+          "2"
+        ],
+        [
+          "Số tháng năm 2025",
+          "3",
+          "4",
+          "3",
+          "2"
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/ag0102-cuoc-goi.png",
+    "replacement": "/assets/img/dropbox/ag0102-cuoc-goi.svg",
+    "facts": {
+      "kind": "table",
+      "rows": [
+        [
+          "Nhóm",
+          "[0; 40)",
+          "[40; 80)",
+          "[80; 120)",
+          "[120; 160)",
+          "[160; 200)",
+          "[200; 240)"
+        ],
+        [
+          "Tần số",
+          "8",
+          "10",
+          "12",
+          "6",
+          "3",
+          "1"
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/gl0101-tan-so.png",
+    "replacement": "/assets/img/dropbox/gl0101-tan-so.svg",
+    "facts": {
+      "kind": "table",
+      "rows": [
+        [
+          "Nhóm",
+          "[40; 50)",
+          "[50; 60)",
+          "[60; 70)",
+          "[70; 80)",
+          "[80; 90)",
+          ""
+        ],
+        [
+          "Tần số",
+          "3",
+          "6",
+          "19",
+          "23",
+          "9",
+          "n = 60"
+        ],
+        [
+          "Tần số tích lũy",
+          "3",
+          "9",
+          "28",
+          "51",
+          "60",
+          ""
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/hue1001-di-bo.png",
+    "replacement": "/assets/img/dropbox/hue1001-di-bo.svg",
+    "facts": {
+      "kind": "table",
+      "rows": [
+        [
+          "Quãng đường",
+          "[2; 3)",
+          "[3; 4)",
+          "[4; 5)",
+          "[5; 6)",
+          "[6; 7)"
+        ],
+        [
+          "Số ngày",
+          "3",
+          "6",
+          "5",
+          "4",
+          "2"
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/bn0102-tan-so.png",
+    "replacement": "/assets/img/dropbox/bn0102-tan-so.svg",
+    "facts": {
+      "kind": "table",
+      "rows": [
+        [
+          "Nhóm",
+          "[0; 4)",
+          "[4; 8)",
+          "[8; 12)",
+          "[12; 16)",
+          "[16; 20)"
+        ],
+        [
+          "Tần số",
+          "6",
+          "12",
+          "14",
+          "8",
+          "5"
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/md0107-thoi-gian.png",
+    "replacement": "/assets/img/dropbox/md0107-thoi-gian.svg",
+    "facts": {
+      "kind": "table",
+      "rows": [
+        [
+          "Thời gian (phút)",
+          "[0; 20)",
+          "[20; 40)",
+          "[40; 60)",
+          "[60; 80)",
+          "[80; 100)"
+        ],
+        [
+          "Số học sinh",
+          "5",
+          "9",
+          "12",
+          "10",
+          "6"
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/na0121-diem.png",
+    "replacement": "/assets/img/dropbox/na0121-diem.svg",
+    "facts": {
+      "kind": "table",
+      "rows": [
+        [
+          "Điểm",
+          "[0; 2)",
+          "[2; 4)",
+          "[4; 6)",
+          "[6; 8)",
+          "[8; 10]"
+        ],
+        [
+          "Số học sinh",
+          "0",
+          "2",
+          "10",
+          "18",
+          "10"
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/na0121-dien-thoai.png",
+    "replacement": "/assets/img/dropbox/na0121-dien-thoai.svg",
+    "facts": {
+      "kind": "table",
+      "rows": [
+        [
+          "Thời gian (phút)",
+          "[0; 20)",
+          "[20; 40)",
+          "[40; 60)",
+          "[60; 80)",
+          "[80; 100)"
+        ],
+        [
+          "Số học sinh",
+          "7",
+          "a",
+          "b",
+          "6",
+          "3"
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-sbtcd-bdt-aqi.png",
+    "replacement": "/assets/img/dropbox/tn9-sbtcd-bdt-aqi.svg",
+    "facts": {
+      "kind": "table",
+      "rows": [
+        [
+          "Khoảng giá trị AQI",
+          "Chất lượng không khí",
+          "Màu sắc"
+        ],
+        [
+          "0 – 50",
+          "Tốt",
+          "Xanh"
+        ],
+        [
+          "51 – 100",
+          "Trung bình",
+          "Vàng"
+        ],
+        [
+          "101 – 150",
+          "Kém",
+          "Da cam"
+        ],
+        [
+          "151 – 200",
+          "Xấu",
+          "Đỏ"
+        ],
+        [
+          "201 – 300",
+          "Rất xấu",
+          "Tím"
+        ],
+        [
+          "301 – 500",
+          "Nguy hại",
+          "Nâu"
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-sbtcd-bpt-cuoc-taxi.png",
+    "replacement": "/assets/img/dropbox/tn9-sbtcd-bpt-cuoc-taxi.svg",
+    "facts": {
+      "kind": "table",
+      "rows": [
+        [
+          "Loại xe",
+          "Giá mở cửa\n(0 km đến 1 km)",
+          "Giá cước 29 km tiếp theo\n(trên 1 km đến 30 km)",
+          "Giá cước từ kilômét thứ 31\n(trên 30 km)"
+        ],
+        [
+          "Xe 4 chỗ",
+          "11 000 đồng",
+          "14 500 đồng/km",
+          "11 600 đồng/km"
+        ],
+        [
+          "Xe 7 chỗ",
+          "11 000 đồng",
+          "15 500 đồng/km",
+          "13 600 đồng/km"
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/wgg2ty-65.png",
+    "replacement": "/assets/img/dropbox/wgg2ty-65.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "1",
+        "2",
+        "+∞"
+      ],
+      "signs": [],
+      "values": [
+        [
+          "−∞",
+          "low"
+        ],
+        [
+          "3",
+          "high"
+        ],
+        [
+          "0",
+          "low"
+        ],
+        [
+          "+∞",
+          "high"
+        ]
+      ],
+      "markers": [
+        "",
+        ""
+      ],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/ct0116-bang-bien-thien.png",
+    "replacement": "/assets/img/dropbox/ct0116-bang-bien-thien.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−2",
+        "2",
+        "+∞"
+      ],
+      "signs": [
+        "−",
+        "+",
+        "−"
+      ],
+      "values": [
+        [
+          "+∞",
+          "high"
+        ],
+        [
+          "−3",
+          "low"
+        ],
+        [
+          "5",
+          "high"
+        ],
+        [
+          "−∞",
+          "low"
+        ]
+      ],
+      "markers": [],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/hue1001-bien-thien.png",
+    "replacement": "/assets/img/dropbox/hue1001-bien-thien.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "1",
+        "3",
+        "+∞"
+      ],
+      "signs": [
+        "+",
+        "+",
+        "−"
+      ],
+      "values": [
+        [
+          "−1",
+          "low"
+        ],
+        {
+          "left": [
+            "+∞",
+            "high"
+          ],
+          "right": [
+            "−∞",
+            "low"
+          ]
+        },
+        [
+          "2",
+          "high"
+        ],
+        [
+          "−∞",
+          "low"
+        ]
+      ],
+      "markers": [
+        "||",
+        "0"
+      ],
+      "label": "y"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/bn0102-bien-thien.png",
+    "replacement": "/assets/img/dropbox/bn0102-bien-thien.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−1",
+        "1",
+        "3",
+        "+∞"
+      ],
+      "signs": [
+        "+",
+        "−",
+        "−",
+        "+"
+      ],
+      "values": [
+        [
+          "−∞",
+          "low"
+        ],
+        [
+          "−4",
+          "high"
+        ],
+        {
+          "left": [
+            "−∞",
+            "low"
+          ],
+          "right": [
+            "+∞",
+            "high"
+          ]
+        },
+        [
+          "4",
+          "low"
+        ],
+        [
+          "+∞",
+          "high"
+        ]
+      ],
+      "markers": [
+        "0",
+        "||",
+        "0"
+      ],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/md0107-bien-thien.png",
+    "replacement": "/assets/img/dropbox/md0107-bien-thien.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−1",
+        "2",
+        "+∞"
+      ],
+      "signs": [
+        "+",
+        "−",
+        "+"
+      ],
+      "values": [
+        [
+          "−∞",
+          "low"
+        ],
+        [
+          "1",
+          "high"
+        ],
+        [
+          "−2",
+          "low"
+        ],
+        [
+          "+∞",
+          "high"
+        ]
+      ],
+      "markers": [],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/na0121-bien-thien-1.png",
+    "replacement": "/assets/img/dropbox/na0121-bien-thien-1.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−2",
+        "1",
+        "+∞"
+      ],
+      "signs": [
+        "−",
+        "+",
+        "−"
+      ],
+      "values": [
+        [
+          "+∞",
+          "high"
+        ],
+        [
+          "−2",
+          "low"
+        ],
+        [
+          "3",
+          "high"
+        ],
+        [
+          "−∞",
+          "low"
+        ]
+      ],
+      "markers": [],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/na0121-bien-thien-2.png",
+    "replacement": "/assets/img/dropbox/na0121-bien-thien-2.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−1",
+        "1",
+        "+∞"
+      ],
+      "signs": [
+        "+",
+        "+",
+        "−"
+      ],
+      "values": [
+        [
+          "2",
+          "low"
+        ],
+        {
+          "left": [
+            "4",
+            "high"
+          ],
+          "right": [
+            "−∞",
+            "low"
+          ]
+        },
+        [
+          "3",
+          "high"
+        ],
+        [
+          "−1",
+          "low"
+        ]
+      ],
+      "markers": [
+        "||",
+        "0"
+      ],
+      "label": "y"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/na0121-bien-thien-3.png",
+    "replacement": "/assets/img/dropbox/na0121-bien-thien-3.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−3",
+        "−2",
+        "1",
+        "+∞"
+      ],
+      "signs": [
+        "−",
+        "+",
+        "+",
+        "−"
+      ],
+      "values": [
+        [
+          "+∞",
+          "high"
+        ],
+        [
+          "5",
+          "low"
+        ],
+        {
+          "left": [
+            "+∞",
+            "high"
+          ],
+          "right": [
+            "−∞",
+            "low"
+          ]
+        },
+        [
+          "0",
+          "high"
+        ],
+        [
+          "−∞",
+          "low"
+        ]
+      ],
+      "markers": [
+        "0",
+        "||",
+        "0"
+      ],
+      "label": "y"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/na0121-bien-thien-4.png",
+    "replacement": "/assets/img/dropbox/na0121-bien-thien-4.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "0",
+        "3",
+        "+∞"
+      ],
+      "signs": [
+        "+",
+        "−",
+        "+"
+      ],
+      "values": [
+        [
+          "−∞",
+          "low"
+        ],
+        [
+          "2",
+          "high"
+        ],
+        [
+          "−4",
+          "low"
+        ],
+        [
+          "+∞",
+          "high"
+        ]
+      ],
+      "markers": [],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/cb001-bang-dao-ham.png",
+    "replacement": "/assets/img/dropbox/cb001-bang-dao-ham.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−3",
+        "−1",
+        "0",
+        "2",
+        "+∞"
+      ],
+      "signs": [
+        "+",
+        "+",
+        "−",
+        "+",
+        "−"
+      ],
+      "values": null,
+      "markers": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/cb001-dau-bac-ba.png",
+    "replacement": "/assets/img/dropbox/cb001-dau-bac-ba.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "x₁",
+        "x₂",
+        "0",
+        "+∞"
+      ],
+      "signs": [
+        "+",
+        "−",
+        "+",
+        "+"
+      ],
+      "values": null,
+      "markers": [
+        "0",
+        "0",
+        ""
+      ],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/cb001-bang-doc-cuc-tieu.png",
+    "replacement": "/assets/img/dropbox/cb001-bang-doc-cuc-tieu.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "1",
+        "3",
+        "+∞"
+      ],
+      "signs": [
+        "+",
+        "−",
+        "+"
+      ],
+      "values": [
+        [
+          "−∞",
+          "low"
+        ],
+        [
+          "3",
+          "high"
+        ],
+        [
+          "−1",
+          "low"
+        ],
+        [
+          "+∞",
+          "high"
+        ]
+      ],
+      "markers": [],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/ol10tx-bien-thien.png",
+    "replacement": "/assets/img/dropbox/ol10tx-bien-thien.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "2",
+        "+∞"
+      ],
+      "signs": [],
+      "values": [
+        [
+          "+∞",
+          "high"
+        ],
+        [
+          "−1",
+          "low"
+        ],
+        [
+          "+∞",
+          "high"
+        ]
+      ],
+      "markers": [
+        ""
+      ],
+      "label": "y"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/nt889-bien-thien.png",
+    "replacement": "/assets/img/dropbox/nt889-bien-thien.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−1",
+        "1",
+        "+∞"
+      ],
+      "signs": [
+        "−",
+        "+",
+        "−"
+      ],
+      "values": [
+        [
+          "+∞",
+          "high"
+        ],
+        [
+          "0",
+          "low"
+        ],
+        [
+          "4",
+          "high"
+        ],
+        [
+          "−∞",
+          "low"
+        ]
+      ],
+      "markers": [
+        "0",
+        "0"
+      ],
+      "label": "y"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/gl-2021-de03-cau03-bang.png",
+    "replacement": "/assets/img/dropbox/gl-2021-de03-cau03-bang.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "0",
+        "1",
+        "+∞"
+      ],
+      "signs": [
+        "−",
+        "+",
+        "−"
+      ],
+      "values": [
+        [
+          "+∞",
+          "high"
+        ],
+        {
+          "left": [
+            "−1",
+            "low"
+          ],
+          "right": [
+            "−∞",
+            "low"
+          ]
+        },
+        [
+          "2",
+          "high"
+        ],
+        [
+          "−∞",
+          "low"
+        ]
+      ],
+      "markers": [
+        "||",
+        "0"
+      ],
+      "label": "y"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/gl-2021-de03-cau04-bang.png",
+    "replacement": "/assets/img/dropbox/gl-2021-de03-cau04-bang.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "0",
+        "1",
+        "+∞"
+      ],
+      "signs": [
+        "−",
+        "+",
+        "−"
+      ],
+      "values": [
+        [
+          "+∞",
+          "high"
+        ],
+        [
+          "4",
+          "low"
+        ],
+        [
+          "5",
+          "high"
+        ],
+        [
+          "−∞",
+          "low"
+        ]
+      ],
+      "markers": [
+        "0",
+        "||"
+      ],
+      "label": "y"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/gl-2021-de03-cau05-bang.png",
+    "replacement": "/assets/img/dropbox/gl-2021-de03-cau05-bang.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−2",
+        "0",
+        "1",
+        "2",
+        "+∞"
+      ],
+      "signs": [
+        "−",
+        "−",
+        "+",
+        "−",
+        "+"
+      ],
+      "values": null,
+      "markers": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/qb-2022-2023-8.png",
+    "replacement": "/assets/img/dropbox/qb-2022-2023-8.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "0",
+        "1",
+        "+∞"
+      ],
+      "signs": [
+        "−",
+        "−",
+        "+"
+      ],
+      "values": [
+        [
+          "3",
+          "high"
+        ],
+        {
+          "left": [
+            "−5",
+            "low"
+          ],
+          "right": [
+            "+∞",
+            "high"
+          ]
+        },
+        [
+          "0",
+          "low"
+        ],
+        [
+          "+∞",
+          "high"
+        ]
+      ],
+      "markers": [
+        "||",
+        "0"
+      ],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/qb-2022-2023-10.png",
+    "replacement": "/assets/img/dropbox/qb-2022-2023-10.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−1",
+        "2",
+        "+∞"
+      ],
+      "signs": [
+        "+",
+        "−",
+        "+"
+      ],
+      "values": [
+        [
+          "2",
+          "low"
+        ],
+        [
+          "5",
+          "high"
+        ],
+        [
+          "−6",
+          "low"
+        ],
+        [
+          "2",
+          "high"
+        ]
+      ],
+      "markers": [],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/qb-2022-2023-38.png",
+    "replacement": "/assets/img/dropbox/qb-2022-2023-38.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−2",
+        "0",
+        "2",
+        "+∞"
+      ],
+      "signs": [],
+      "values": [
+        [
+          "+∞",
+          "high"
+        ],
+        [
+          "1",
+          "low"
+        ],
+        [
+          "5",
+          "high"
+        ],
+        [
+          "−1",
+          "low"
+        ],
+        [
+          "+∞",
+          "high"
+        ]
+      ],
+      "markers": [
+        "",
+        "",
+        ""
+      ],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/nam-dinh-132-bang-bien-thien.png",
+    "replacement": "/assets/img/dropbox/nam-dinh-132-bang-bien-thien.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−1",
+        "0",
+        "1",
+        "+∞"
+      ],
+      "signs": [
+        "−",
+        "−",
+        "−",
+        "−"
+      ],
+      "values": [
+        [
+          "−3",
+          "mid"
+        ],
+        {
+          "left": [
+            "−∞",
+            "low"
+          ],
+          "right": [
+            "+∞",
+            "high"
+          ]
+        },
+        [
+          "2",
+          "mid"
+        ],
+        {
+          "left": [
+            "−∞",
+            "low"
+          ],
+          "right": [
+            "+∞",
+            "high"
+          ]
+        },
+        [
+          "3",
+          "mid"
+        ]
+      ],
+      "markers": [
+        "||",
+        "||",
+        "||"
+      ],
+      "label": "y"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tan-yen-2018-ca4.png",
+    "replacement": "/assets/img/dropbox/tan-yen-2018-ca4.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−1",
+        "0",
+        "1",
+        "+∞"
+      ],
+      "signs": [
+        "−",
+        "+",
+        "−",
+        "+"
+      ],
+      "values": [
+        [
+          "+∞",
+          "high"
+        ],
+        [
+          "0",
+          "low"
+        ],
+        [
+          "5/2",
+          "high"
+        ],
+        [
+          "0",
+          "low"
+        ],
+        [
+          "+∞",
+          "high"
+        ]
+      ],
+      "markers": [
+        "0",
+        "0",
+        "0"
+      ],
+      "label": "y"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tan-yen-2018-ca8.png",
+    "replacement": "/assets/img/dropbox/tan-yen-2018-ca8.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−1",
+        "0",
+        "1",
+        "+∞"
+      ],
+      "signs": [
+        "+",
+        "−",
+        "+",
+        "−"
+      ],
+      "values": [
+        [
+          "−∞",
+          "low"
+        ],
+        [
+          "4",
+          "high"
+        ],
+        [
+          "3",
+          "low"
+        ],
+        [
+          "4",
+          "high"
+        ],
+        [
+          "−∞",
+          "low"
+        ]
+      ],
+      "markers": [
+        "0",
+        "0",
+        "0"
+      ],
+      "label": "f(x)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tan-yen-2018-cau-15.png",
+    "replacement": "/assets/img/dropbox/tan-yen-2018-cau-15.svg",
+    "facts": {
+      "kind": "variation",
+      "xs": [
+        "−∞",
+        "−1",
+        "0",
+        "1",
+        "+∞"
+      ],
+      "signs": [
+        "+",
+        "−",
+        "+",
+        "−"
+      ],
+      "values": [
+        [
+          "−∞",
+          "low"
+        ],
+        [
+          "3",
+          "high"
+        ],
+        [
+          "1",
+          "low"
+        ],
+        [
+          "3",
+          "high"
+        ],
+        [
+          "−∞",
+          "low"
+        ]
+      ],
+      "markers": [
+        "0",
+        "0",
+        "0"
+      ],
+      "label": "y"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/gl0101-cuc-tri.png",
+    "replacement": "/assets/img/dropbox/gl0101-cuc-tri.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -2.5,
+        2.7,
+        -5,
+        5
+      ],
+      "xticks": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "yticks": [
+        -4,
+        -2,
+        2,
+        4
+      ],
+      "points": [],
+      "guides": [
+        [
+          -2,
+          -4
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>x<-1?2-6*(x+1)**2:x>1?-2+6*(x-1)**2:x*x*x-3*x"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/hue1001-tiem-can.png",
+    "replacement": "/assets/img/dropbox/hue1001-tiem-can.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -4,
+        4,
+        -4,
+        4
+      ],
+      "xticks": [
+        -3,
+        -1,
+        1
+      ],
+      "yticks": [
+        -2,
+        -1,
+        1
+      ],
+      "points": [],
+      "guides": [
+        [
+          -3,
+          -2
+        ]
+      ],
+      "asymptotes": [
+        [
+          "x",
+          -1
+        ],
+        [
+          "y",
+          -1
+        ]
+      ],
+      "formula": "x=>-1+2/(x+1)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/hue1001-cuc-tri.png",
+    "replacement": "/assets/img/dropbox/hue1001-cuc-tri.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -2.5,
+        2,
+        -5,
+        2
+      ],
+      "xticks": [
+        -2,
+        -1,
+        1
+      ],
+      "yticks": [
+        -4,
+        -2
+      ],
+      "points": [],
+      "guides": [
+        [
+          -1,
+          -4
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>-x*x*x+3*x-2"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/bn0102-do-thi.png",
+    "replacement": "/assets/img/dropbox/bn0102-do-thi.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -2.5,
+        2.4,
+        -1,
+        5
+      ],
+      "xticks": [
+        -2,
+        -1,
+        1
+      ],
+      "yticks": [
+        4
+      ],
+      "points": [],
+      "guides": [
+        [
+          -1,
+          4
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>x*x*x-3*x+2"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/cb001-ham-hop.png",
+    "replacement": "/assets/img/dropbox/cb001-ham-hop.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -2.1,
+        2.1,
+        -1.5,
+        2.8
+      ],
+      "xticks": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "yticks": [
+        -1,
+        1,
+        2
+      ],
+      "points": [],
+      "guides": [],
+      "asymptotes": [],
+      "formula": "x=>-(x**4)+2*x*x+1"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn23-ba-giao-diem.png",
+    "replacement": "/assets/img/dropbox/tn23-ba-giao-diem.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -2.4,
+        2.4,
+        -4,
+        2
+      ],
+      "xticks": [
+        -1,
+        1
+      ],
+      "yticks": [
+        -3,
+        1
+      ],
+      "points": [],
+      "guides": [
+        [
+          -1,
+          -3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>-x*x*x+3*x-1"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/ha-tinh-2019-2020-do-thi.png",
+    "replacement": "/assets/img/dropbox/ha-tinh-2019-2020-do-thi.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -0.5,
+        5.8,
+        -3.8,
+        3.8
+      ],
+      "xticks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "yticks": [
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3
+      ],
+      "points": [],
+      "guides": [],
+      "asymptotes": [],
+      "formula": "x=>(x-3)**4-2*(x-3)**2-2"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tan-yen-2018-cau-12.png",
+    "replacement": "/assets/img/dropbox/tan-yen-2018-cau-12.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -1.5,
+        1.5,
+        -3,
+        5
+      ],
+      "xticks": [],
+      "yticks": [],
+      "points": [],
+      "guides": [],
+      "asymptotes": [],
+      "formula": "x=>2*x**4+3*x*x-2"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tan-yen-2018-cau-31.png",
+    "replacement": "/assets/img/dropbox/tan-yen-2018-cau-31.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -0.5,
+        3.3,
+        -1,
+        3
+      ],
+      "xticks": [
+        1,
+        2
+      ],
+      "yticks": [
+        2
+      ],
+      "points": [],
+      "guides": [],
+      "asymptotes": [],
+      "formula": "x=>(x-1)*(x-2)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/phu-tho-2018-cau-15.png",
+    "replacement": "/assets/img/dropbox/phu-tho-2018-cau-15.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -2.1,
+        4,
+        -3,
+        4
+      ],
+      "xticks": [
+        2
+      ],
+      "yticks": [
+        -2,
+        2
+      ],
+      "points": [],
+      "guides": [
+        [
+          2,
+          -2
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>x*x*x-3*x*x+2"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/ha-tinh-2018-bac-ba.png",
+    "replacement": "/assets/img/dropbox/ha-tinh-2018-bac-ba.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -4.8,
+        0.7,
+        -1,
+        3.3
+      ],
+      "xticks": [
+        -3,
+        -1
+      ],
+      "yticks": [
+        2
+      ],
+      "points": [],
+      "guides": [
+        [
+          -1,
+          2
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>-((x+3)**2)*(x+.5)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-t1-ham-so-7.png",
+    "replacement": "/assets/img/dropbox/tn9-t1-ham-so-7.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -1.5,
+        4,
+        -5,
+        2
+      ],
+      "xticks": [
+        3
+      ],
+      "yticks": [
+        -4
+      ],
+      "points": [
+        [
+          3,
+          -4,
+          "M"
+        ]
+      ],
+      "guides": [
+        [
+          3,
+          -4
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>-4*x/3"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-t2-parabol-1.png",
+    "replacement": "/assets/img/dropbox/tn9-t2-parabol-1.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -3.2,
+        3.2,
+        -1,
+        4
+      ],
+      "xticks": [
+        -2,
+        2
+      ],
+      "yticks": [
+        2
+      ],
+      "points": [
+        [
+          2,
+          2,
+          "A"
+        ]
+      ],
+      "guides": [
+        [
+          -2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>x*x/2"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-t2-parabol-2.png",
+    "replacement": "/assets/img/dropbox/tn9-t2-parabol-2.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -2.8,
+        2.8,
+        -3,
+        1
+      ],
+      "xticks": [
+        [
+          -1.4142135623730951,
+          "−√2"
+        ],
+        [
+          1.4142135623730951,
+          "√2"
+        ]
+      ],
+      "yticks": [
+        -1
+      ],
+      "points": [],
+      "guides": [
+        [
+          -1.4142135623730951,
+          -1
+        ],
+        [
+          1.4142135623730951,
+          -1
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>-x*x/2"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-t1-doc-do-thi-2.png",
+    "replacement": "/assets/img/dropbox/tn9-t1-doc-do-thi-2.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -1.2,
+        3.6,
+        -2,
+        4.4
+      ],
+      "xticks": [
+        2
+      ],
+      "yticks": [
+        3
+      ],
+      "points": [
+        [
+          0,
+          3,
+          "A",
+          -24,
+          -12
+        ],
+        [
+          2,
+          0,
+          "B",
+          15,
+          -14
+        ]
+      ],
+      "guides": [],
+      "asymptotes": [],
+      "formula": "x=>-1.5*x+3"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-oniv-parabol-1.png",
+    "replacement": "/assets/img/dropbox/tn9-oniv-parabol-1.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -4,
+        4,
+        -5.5,
+        1
+      ],
+      "xticks": [
+        -3,
+        3
+      ],
+      "yticks": [
+        -4
+      ],
+      "points": [
+        [
+          3,
+          -4,
+          "M",
+          16,
+          5
+        ]
+      ],
+      "guides": [
+        [
+          -3,
+          -4
+        ],
+        [
+          3,
+          -4
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>-4*x*x/9"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/ct0116-hinh-chop.png",
+    "replacement": "/assets/img/dropbox/ct0116-hinh-chop.svg",
+    "facts": {
+      "kind": "pyramid",
+      "diagonals": false,
+      "triangle": false,
+      "points": {
+        "S": [
+          125,
+          30,
+          0,
+          -10
+        ],
+        "A": [
+          125,
+          185,
+          -17,
+          -5
+        ],
+        "B": [
+          45,
+          275,
+          -15,
+          18
+        ],
+        "C": [
+          275,
+          275,
+          8,
+          20
+        ],
+        "D": [
+          355,
+          185,
+          17,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/ag0102-hinh-chop.png",
+    "replacement": "/assets/img/dropbox/ag0102-hinh-chop.svg",
+    "facts": {
+      "kind": "pyramid",
+      "diagonals": "O",
+      "triangle": false,
+      "points": {
+        "S": [
+          125,
+          30,
+          0,
+          -10
+        ],
+        "A": [
+          125,
+          185,
+          -17,
+          -5
+        ],
+        "B": [
+          45,
+          275,
+          -15,
+          18
+        ],
+        "C": [
+          275,
+          275,
+          8,
+          20
+        ],
+        "D": [
+          355,
+          185,
+          17,
+          2
+        ],
+        "O": [
+          200,
+          230,
+          0,
+          -12
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/hue1001-hinh-chop.png",
+    "replacement": "/assets/img/dropbox/hue1001-hinh-chop.svg",
+    "facts": {
+      "kind": "pyramid",
+      "diagonals": true,
+      "triangle": false,
+      "points": {
+        "S": [
+          125,
+          30,
+          0,
+          -10
+        ],
+        "A": [
+          125,
+          185,
+          -17,
+          -5
+        ],
+        "B": [
+          45,
+          275,
+          -15,
+          18
+        ],
+        "C": [
+          275,
+          275,
+          8,
+          20
+        ],
+        "D": [
+          355,
+          185,
+          17,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/bn0102-chop.png",
+    "replacement": "/assets/img/dropbox/bn0102-chop.svg",
+    "facts": {
+      "kind": "pyramid",
+      "diagonals": false,
+      "triangle": false,
+      "points": {
+        "S": [
+          125,
+          30,
+          0,
+          -10
+        ],
+        "A": [
+          125,
+          185,
+          -17,
+          -5
+        ],
+        "B": [
+          45,
+          275,
+          -15,
+          18
+        ],
+        "C": [
+          275,
+          275,
+          8,
+          20
+        ],
+        "D": [
+          355,
+          185,
+          17,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn23-nhi-dien.png",
+    "replacement": "/assets/img/dropbox/tn23-nhi-dien.svg",
+    "facts": {
+      "kind": "pyramid",
+      "diagonals": false,
+      "triangle": true,
+      "points": {
+        "S": [
+          125,
+          30,
+          0,
+          -10
+        ],
+        "A": [
+          125,
+          185,
+          -17,
+          -5
+        ],
+        "B": [
+          45,
+          275,
+          -15,
+          18
+        ],
+        "C": [
+          345,
+          195,
+          15,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/ag0102-lap-phuong.png",
+    "replacement": "/assets/img/dropbox/ag0102-lap-phuong.svg",
+    "facts": {
+      "kind": "box",
+      "points": {
+        "A′": [
+          65,
+          135,
+          -15,
+          -10
+        ],
+        "B′": [
+          255,
+          135,
+          15,
+          -10
+        ],
+        "B": [
+          255,
+          300,
+          15,
+          22
+        ],
+        "A": [
+          65,
+          300,
+          -15,
+          22
+        ],
+        "D′": [
+          145,
+          55,
+          -15,
+          -10
+        ],
+        "C′": [
+          335,
+          55,
+          15,
+          -10
+        ],
+        "C": [
+          335,
+          220,
+          15,
+          -10
+        ],
+        "D": [
+          145,
+          220,
+          -15,
+          -10
+        ]
+      },
+      "diagonal": true
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/bn0102-hop.png",
+    "replacement": "/assets/img/dropbox/bn0102-hop.svg",
+    "facts": {
+      "kind": "box",
+      "points": {
+        "A′": [
+          65,
+          135,
+          -15,
+          -10
+        ],
+        "B′": [
+          255,
+          135,
+          15,
+          -10
+        ],
+        "B": [
+          255,
+          300,
+          15,
+          22
+        ],
+        "A": [
+          65,
+          300,
+          -15,
+          22
+        ],
+        "D′": [
+          145,
+          55,
+          -15,
+          -10
+        ],
+        "C′": [
+          335,
+          55,
+          15,
+          -10
+        ],
+        "C": [
+          335,
+          220,
+          15,
+          -10
+        ],
+        "D": [
+          145,
+          220,
+          -15,
+          -10
+        ]
+      },
+      "diagonal": false
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/na0121-hop.png",
+    "replacement": "/assets/img/dropbox/na0121-hop.svg",
+    "facts": {
+      "kind": "box",
+      "points": {
+        "A": [
+          65,
+          135,
+          -15,
+          -10
+        ],
+        "D": [
+          255,
+          135,
+          15,
+          -10
+        ],
+        "D′": [
+          255,
+          300,
+          15,
+          22
+        ],
+        "A′": [
+          65,
+          300,
+          -15,
+          22
+        ],
+        "B": [
+          145,
+          55,
+          -15,
+          -10
+        ],
+        "C": [
+          335,
+          55,
+          15,
+          -10
+        ],
+        "C′": [
+          335,
+          220,
+          15,
+          -10
+        ],
+        "B′": [
+          145,
+          220,
+          -15,
+          -10
+        ]
+      },
+      "diagonal": false
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/thai-nguyen-0121-lap-phuong.png",
+    "replacement": "/assets/img/dropbox/thai-nguyen-0121-lap-phuong.svg",
+    "facts": {
+      "kind": "box",
+      "points": {
+        "A": [
+          65,
+          135,
+          -15,
+          -10
+        ],
+        "B": [
+          255,
+          135,
+          15,
+          -10
+        ],
+        "B′": [
+          255,
+          300,
+          15,
+          22
+        ],
+        "A′": [
+          65,
+          300,
+          -15,
+          22
+        ],
+        "D": [
+          145,
+          55,
+          -15,
+          -10
+        ],
+        "C": [
+          335,
+          55,
+          15,
+          -10
+        ],
+        "C′": [
+          335,
+          220,
+          15,
+          -10
+        ],
+        "D′": [
+          145,
+          220,
+          -15,
+          -10
+        ]
+      },
+      "diagonal": false
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-hg-1-q1.png",
+    "replacement": "/assets/img/dropbox/tn9-hg-1-q1.svg",
+    "facts": {
+      "kind": "right-triangle",
+      "names": [
+        "A",
+        "B",
+        "C",
+        "H"
+      ],
+      "bh": 9,
+      "hc": 16,
+      "notes": [],
+      "points": {
+        "A": [
+          163.8,
+          86.60000000000002,
+          0,
+          -15
+        ],
+        "B": [
+          45,
+          245,
+          -15,
+          18
+        ],
+        "C": [
+          375,
+          245,
+          14,
+          18
+        ],
+        "H": [
+          163.8,
+          245,
+          0,
+          25
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-hg-1-q2.png",
+    "replacement": "/assets/img/dropbox/tn9-hg-1-q2.svg",
+    "facts": {
+      "kind": "right-triangle",
+      "names": [
+        "M",
+        "N",
+        "P",
+        "H"
+      ],
+      "bh": 9,
+      "hc": 16,
+      "notes": [],
+      "points": {
+        "M": [
+          163.8,
+          86.60000000000002,
+          0,
+          -15
+        ],
+        "N": [
+          45,
+          245,
+          -15,
+          18
+        ],
+        "P": [
+          375,
+          245,
+          14,
+          18
+        ],
+        "H": [
+          163.8,
+          245,
+          0,
+          25
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-hg-1-q3.png",
+    "replacement": "/assets/img/dropbox/tn9-hg-1-q3.svg",
+    "facts": {
+      "kind": "right-triangle",
+      "names": [
+        "A",
+        "B",
+        "C",
+        "H"
+      ],
+      "bh": 5.4,
+      "hc": 9.6,
+      "notes": [
+        [
+          "left",
+          "9 cm"
+        ],
+        [
+          "right",
+          "12 cm"
+        ]
+      ],
+      "points": {
+        "A": [
+          163.8,
+          86.6,
+          0,
+          -15
+        ],
+        "B": [
+          45,
+          245,
+          -15,
+          18
+        ],
+        "C": [
+          375,
+          245,
+          14,
+          18
+        ],
+        "H": [
+          163.8,
+          245,
+          0,
+          25
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-hg-1-q5.png",
+    "replacement": "/assets/img/dropbox/tn9-hg-1-q5.svg",
+    "facts": {
+      "kind": "right-triangle",
+      "names": [
+        "A",
+        "B",
+        "C",
+        "I"
+      ],
+      "bh": 5,
+      "hc": 28.8,
+      "notes": [
+        [
+          "left",
+          "13 cm"
+        ],
+        [
+          "height",
+          "12 cm"
+        ]
+      ],
+      "points": {
+        "A": [
+          93.81656804733728,
+          127.84023668639053,
+          0,
+          -15
+        ],
+        "B": [
+          45,
+          245,
+          -15,
+          18
+        ],
+        "C": [
+          375,
+          245,
+          14,
+          18
+        ],
+        "I": [
+          93.81656804733728,
+          245,
+          0,
+          25
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-hgx-1-q1.png",
+    "replacement": "/assets/img/dropbox/tn9-hgx-1-q1.svg",
+    "facts": {
+      "kind": "right-triangle",
+      "names": [
+        "I",
+        "E",
+        "K",
+        "H"
+      ],
+      "bh": 9,
+      "hc": 16,
+      "notes": [],
+      "points": {
+        "I": [
+          163.8,
+          86.60000000000002,
+          0,
+          -15
+        ],
+        "E": [
+          45,
+          245,
+          -15,
+          18
+        ],
+        "K": [
+          375,
+          245,
+          14,
+          18
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-onhinh-2.png",
+    "replacement": "/assets/img/dropbox/tn9-onhinh-2.svg",
+    "facts": {
+      "kind": "right-triangle",
+      "names": [
+        "O",
+        "E",
+        "F",
+        "M"
+      ],
+      "bh": 5,
+      "hc": 11,
+      "notes": [
+        [
+          "left",
+          "x"
+        ],
+        [
+          "right",
+          "y"
+        ],
+        [
+          "bh",
+          "5 cm"
+        ],
+        [
+          "hc",
+          "11 cm"
+        ]
+      ],
+      "points": {
+        "O": [
+          148.125,
+          92.04090620365196,
+          0,
+          -15
+        ],
+        "E": [
+          45,
+          245,
+          -15,
+          18
+        ],
+        "F": [
+          375,
+          245,
+          14,
+          18
+        ],
+        "M": [
+          148.125,
+          245,
+          0,
+          25
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-hg-1-q4.png",
+    "replacement": "/assets/img/dropbox/tn9-hg-1-q4.svg",
+    "facts": {
+      "kind": "corner-triangle",
+      "names": [
+        "O",
+        "E",
+        "F",
+        "I"
+      ],
+      "a": 1,
+      "b": 2,
+      "notes": [
+        [
+          107,
+          100,
+          "3 cm"
+        ],
+        [
+          265,
+          175,
+          "12 cm"
+        ]
+      ],
+      "points": {
+        "O": [
+          65,
+          260,
+          -18,
+          20
+        ],
+        "E": [
+          65,
+          100,
+          0,
+          -14
+        ],
+        "F": [
+          385,
+          260,
+          14,
+          16
+        ],
+        "I": [
+          129,
+          132,
+          12,
+          -8
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-onhinh-1.png",
+    "replacement": "/assets/img/dropbox/tn9-onhinh-1.svg",
+    "facts": {
+      "kind": "corner-triangle",
+      "names": [
+        "I",
+        "H",
+        "K",
+        "O"
+      ],
+      "a": 3.6,
+      "b": 4.8,
+      "notes": [
+        [
+          33,
+          155,
+          "3,6 cm"
+        ],
+        [
+          225,
+          291,
+          "4,8 cm"
+        ],
+        [
+          114,
+          193,
+          "x"
+        ],
+        [
+          280,
+          161,
+          "y"
+        ]
+      ],
+      "points": {
+        "I": [
+          65,
+          260,
+          -18,
+          20
+        ],
+        "H": [
+          65,
+          19.99999999999997,
+          0,
+          -14
+        ],
+        "K": [
+          385,
+          260,
+          14,
+          16
+        ],
+        "O": [
+          180.20000000000002,
+          106.39999999999999,
+          12,
+          -8
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-onhinh-5.png",
+    "replacement": "/assets/img/dropbox/tn9-onhinh-5.svg",
+    "facts": {
+      "kind": "corner-triangle",
+      "names": [
+        "A",
+        "B",
+        "C",
+        "H"
+      ],
+      "a": 1,
+      "b": 1.7320508075688772,
+      "notes": [
+        [
+          35,
+          175,
+          "a"
+        ],
+        [
+          220,
+          292,
+          "a√3"
+        ],
+        [
+          260,
+          145,
+          "2a"
+        ],
+        [
+          82,
+          216,
+          "α"
+        ],
+        [
+          335,
+          250,
+          "30°"
+        ]
+      ],
+      "points": {
+        "A": [
+          65,
+          260,
+          -18,
+          20
+        ],
+        "B": [
+          65,
+          75.24791385931974,
+          0,
+          -14
+        ],
+        "C": [
+          385,
+          260,
+          14,
+          16
+        ],
+        "H": [
+          145,
+          121.4359353944898,
+          12,
+          -8
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-hgx-1-q3.png",
+    "replacement": "/assets/img/dropbox/tn9-hgx-1-q3.svg",
+    "facts": {
+      "kind": "triangle",
+      "AB": 10,
+      "B": 60,
+      "C": 45
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/ol10tx-hinh-chu-nhat.png",
+    "replacement": "/assets/img/dropbox/ol10tx-hinh-chu-nhat.svg",
+    "facts": {
+      "kind": "rectangle-triangle",
+      "D": "midpoint AC",
+      "K": "AI intersection BC"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/l6ocr-doan-thang.png",
+    "replacement": "/assets/img/dropbox/l6ocr-doan-thang.svg",
+    "facts": {
+      "kind": "segments",
+      "segments": [
+        [
+          "A",
+          "B",
+          35,
+          180,
+          131,
+          52
+        ],
+        [
+          "M",
+          "N",
+          208,
+          180,
+          166,
+          36
+        ],
+        [
+          "G",
+          "H",
+          260,
+          100,
+          410,
+          100
+        ],
+        [
+          "I",
+          "K",
+          300,
+          180,
+          390,
+          150
+        ],
+        [
+          "P",
+          "Q",
+          460,
+          52,
+          556,
+          180
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tbhsg-hinh-vuong.png",
+    "replacement": "/assets/img/dropbox/tbhsg-hinh-vuong.svg",
+    "facts": {
+      "kind": "square",
+      "M": "midpoint BC",
+      "CNoverND": 2
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/thai-nguyen-0121-nua-duong-tron.png",
+    "replacement": "/assets/img/dropbox/thai-nguyen-0121-nua-duong-tron.svg",
+    "facts": {
+      "kind": "semicircle-rectangle"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/ht11-2019-luoi.png",
+    "replacement": "/assets/img/dropbox/ht11-2019-luoi.svg",
+    "facts": {
+      "kind": "grid",
+      "sizes": [
+        3,
+        2
+      ],
+      "C": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/phu-tho-2018-luoi-hai-kien.png",
+    "replacement": "/assets/img/dropbox/phu-tho-2018-luoi-hai-kien.svg",
+    "facts": {
+      "kind": "grid",
+      "sizes": [
+        4
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-onhinh-3.png",
+    "replacement": "/assets/img/dropbox/tn9-onhinh-3.svg",
+    "facts": {
+      "kind": "circle-altitude",
+      "full": true,
+      "bh": 1,
+      "hc": 3,
+      "names": [
+        "A",
+        "B",
+        "M",
+        "I"
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-onhinh-4.png",
+    "replacement": "/assets/img/dropbox/tn9-onhinh-4.svg",
+    "facts": {
+      "kind": "circle-altitude",
+      "full": false,
+      "bh": 4,
+      "hc": 9,
+      "names": [
+        "M",
+        "N",
+        "P",
+        "Q"
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-onhinh-13.png",
+    "replacement": "/assets/img/dropbox/tn9-onhinh-13.svg",
+    "facts": {
+      "kind": "elevation",
+      "BC": 2,
+      "angles": [
+        38,
+        47
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-onhinh-14.png",
+    "replacement": "/assets/img/dropbox/tn9-onhinh-14.svg",
+    "facts": {
+      "kind": "river",
+      "width": 280,
+      "angle": null,
+      "distance": 340
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-onhinh-15.png",
+    "replacement": "/assets/img/dropbox/tn9-onhinh-15.svg",
+    "facts": {
+      "kind": "river",
+      "width": 320,
+      "angle": 35,
+      "distance": null
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-trunoncau-1.png",
+    "replacement": "/assets/img/dropbox/tn9-trunoncau-1.svg",
+    "facts": {
+      "kind": "cylinder",
+      "diameter": 10,
+      "height": 16
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/mguide-dem-ghe.png",
+    "replacement": "/assets/img/dropbox/mguide-dem-ghe.svg",
+    "facts": {
+      "kind": "count",
+      "object": "chair",
+      "rows": [
+        6,
+        5
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/mguide-dem-goi.png",
+    "replacement": "/assets/img/dropbox/mguide-dem-goi.svg",
+    "facts": {
+      "kind": "count",
+      "object": "pillow",
+      "rows": [
+        5,
+        5,
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/g1-bridge-dem-bi.png",
+    "replacement": "/assets/img/dropbox/g1-bridge-dem-bi.svg",
+    "facts": {
+      "kind": "count",
+      "object": "marble",
+      "groups": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/g1-bridge-dem-robot.png",
+    "replacement": "/assets/img/dropbox/g1-bridge-dem-robot.svg",
+    "facts": {
+      "kind": "count",
+      "object": "robot",
+      "groups": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/book10-banh-mi.png",
+    "replacement": "/assets/img/dropbox/book10-banh-mi.svg",
+    "facts": {
+      "kind": "count",
+      "object": "sandwich",
+      "rows": [
+        5
+      ],
+      "halves": 10
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/book07-keo-mut.png",
+    "replacement": "/assets/img/dropbox/book07-keo-mut.svg",
+    "facts": {
+      "kind": "count",
+      "object": "lollipop",
+      "rows": [
+        5
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/book01-bau-troi.png",
+    "replacement": "/assets/img/dropbox/book01-bau-troi.svg",
+    "facts": {
+      "kind": "count",
+      "object": "star",
+      "rows": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/nt889-dien-tich.png",
+    "replacement": "/assets/img/dropbox/nt889-dien-tich.svg",
+    "facts": {
+      "kind": "integral-area",
+      "curves": [
+        "abs(x*x-4*x+3)",
+        "x+3"
+      ],
+      "intersections": [
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "zeroes": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/thai-nguyen-0121-robot.png",
+    "replacement": "/assets/img/dropbox/thai-nguyen-0121-robot.svg",
+    "facts": {
+      "kind": "grid",
+      "sizes": [
+        4
+      ],
+      "directionsA": [
+        "right",
+        "up"
+      ],
+      "directionsB": [
+        "left",
+        "down"
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/vp11-2019-cuon-vai.png",
+    "replacement": "/assets/img/dropbox/vp11-2019-cuon-vai.svg",
+    "facts": {
+      "kind": "concentric-roll",
+      "coreRadius": 5,
+      "thickness": 0.3,
+      "layers": 100
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/gl0101-tiem-can.png",
+    "replacement": "/assets/img/dropbox/gl0101-tiem-can.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -3,
+        5,
+        -4,
+        5
+      ],
+      "xticks": [],
+      "yticks": [],
+      "points": [],
+      "guides": [],
+      "asymptotes": [
+        [
+          "x",
+          1
+        ],
+        [
+          "y",
+          1
+        ]
+      ],
+      "formula": "x=>1+2/(x-1)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/na0121-bac-ba.png",
+    "replacement": "/assets/img/dropbox/na0121-bac-ba.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -2.5,
+        2.5,
+        -3,
+        4.5
+      ],
+      "xticks": [],
+      "yticks": [
+        1
+      ],
+      "points": [],
+      "guides": [],
+      "asymptotes": [],
+      "formula": "x=>-x*x*x+3*x+1"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/na0121-phan-thuc.png",
+    "replacement": "/assets/img/dropbox/na0121-phan-thuc.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -3,
+        5,
+        -4,
+        4
+      ],
+      "xticks": [
+        1,
+        2
+      ],
+      "yticks": [
+        -2,
+        -1
+      ],
+      "points": [],
+      "guides": [],
+      "asymptotes": [
+        [
+          "x",
+          1
+        ],
+        [
+          "y",
+          -1
+        ]
+      ],
+      "formula": "x=>-1+1/(x-1)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/cb001-bac-bon-nghiem.png",
+    "replacement": "/assets/img/dropbox/cb001-bac-bon-nghiem.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -3.1,
+        3.1,
+        -7,
+        4
+      ],
+      "xticks": [
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3
+      ],
+      "yticks": [
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3
+      ],
+      "points": [],
+      "guides": [],
+      "asymptotes": [],
+      "formula": "x=>x**4-6*x*x+3"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/nt889-phan-thuc.png",
+    "replacement": "/assets/img/dropbox/nt889-phan-thuc.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -3,
+        5,
+        -4,
+        5
+      ],
+      "xticks": [],
+      "yticks": [],
+      "points": [],
+      "guides": [],
+      "asymptotes": [],
+      "formula": "x=>1+2/(x-1)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/qb-2022-2023-11.png",
+    "replacement": "/assets/img/dropbox/qb-2022-2023-11.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -0.3,
+        3.6,
+        -2,
+        3
+      ],
+      "xticks": [],
+      "yticks": [],
+      "points": [],
+      "guides": [],
+      "asymptotes": [],
+      "formula": "x=>-(x-.4)*(x-1.5)*(x-3)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/qb-2022-2023-32.png",
+    "replacement": "/assets/img/dropbox/qb-2022-2023-32.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -2.5,
+        2.5,
+        -3.5,
+        3.5
+      ],
+      "xticks": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "yticks": [
+        -2,
+        2
+      ],
+      "points": [],
+      "guides": [
+        [
+          -2,
+          -2
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>x*x*x-3*x"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/qb-2022-2023-35.png",
+    "replacement": "/assets/img/dropbox/qb-2022-2023-35.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -3.1,
+        2,
+        -6,
+        3
+      ],
+      "xticks": [
+        -2
+      ],
+      "yticks": [
+        -5
+      ],
+      "points": [],
+      "guides": [
+        [
+          -2,
+          -5
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>2*(x**4/4+x**3/3-x*x)+1/3"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/bac-giang-106-cau-17.png",
+    "replacement": "/assets/img/dropbox/bac-giang-106-cau-17.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -2.6,
+        2.6,
+        -4,
+        4
+      ],
+      "xticks": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "yticks": [
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3,
+        4
+      ],
+      "points": [],
+      "guides": [],
+      "asymptotes": [],
+      "formula": "x=>-(x**4)+5*x*x-3"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/bac-giang-106-cau-25.png",
+    "replacement": "/assets/img/dropbox/bac-giang-106-cau-25.svg",
+    "facts": {
+      "kind": "graph",
+      "range": [
+        -2.7,
+        2.4,
+        -2,
+        7
+      ],
+      "xticks": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "yticks": [
+        -1,
+        6
+      ],
+      "points": [],
+      "guides": [
+        [
+          2,
+          6
+        ]
+      ],
+      "asymptotes": [],
+      "formula": "x=>(x+2)*(x+1)*(x-1)/2"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/nam-dinh-122-2018-ham-mu.png",
+    "replacement": "/assets/img/dropbox/nam-dinh-122-2018-ham-mu.svg",
+    "facts": {
+      "kind": "multi-graph",
+      "range": [
+        -3,
+        3,
+        -0.5,
+        6
+      ],
+      "curves": [
+        "0.5**x",
+        "2**x",
+        "3**x"
+      ],
+      "order": "0<a<1<b<c",
+      "anchors": [
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-t2-parabol-3.png",
+    "replacement": "/assets/img/dropbox/tn9-t2-parabol-3.svg",
+    "facts": {
+      "kind": "multi-graph",
+      "range": [
+        -3.8,
+        3.8,
+        -4.2,
+        4.5
+      ],
+      "curves": [
+        "2*x*x",
+        "x*x/3",
+        "-x*x/2",
+        "-3*x*x/4"
+      ],
+      "markedPoints": [
+        [
+          1,
+          2
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          -2,
+          -3
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-oniv-parabol-3.png",
+    "replacement": "/assets/img/dropbox/tn9-oniv-parabol-3.svg",
+    "facts": {
+      "kind": "multi-graph",
+      "range": [
+        -3.1,
+        2.5,
+        -3,
+        5.7
+      ],
+      "curves": [
+        "x*x",
+        "-2*x"
+      ],
+      "intentionalIncorrectLine": true,
+      "intersections": [
+        [
+          -2,
+          4
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-t2-line-5.png",
+    "replacement": "/assets/img/dropbox/tn9-t2-line-5.svg",
+    "facts": {
+      "kind": "multi-graph",
+      "range": [
+        -3,
+        2,
+        -1,
+        3
+      ],
+      "verticalLine": -1.5
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-t1-goc-nghieng.png",
+    "replacement": "/assets/img/dropbox/tn9-t1-goc-nghieng.svg",
+    "facts": {
+      "kind": "multi-graph",
+      "range": [
+        -2.2,
+        3,
+        -1.5,
+        3
+      ],
+      "slopeSign": "negative",
+      "angleRange": [
+        90,
+        180
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/md0107-dien-tich.png",
+    "replacement": "/assets/img/dropbox/md0107-dien-tich.svg",
+    "facts": {
+      "kind": "multi-graph",
+      "range": [
+        -0.3,
+        2.6,
+        -0.7,
+        10
+      ],
+      "upper": "3**x",
+      "lower": "3",
+      "interval": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tan-yen-2018-cau-23.png",
+    "replacement": "/assets/img/dropbox/tan-yen-2018-cau-23.svg",
+    "facts": {
+      "kind": "multi-graph",
+      "range": [
+        -1.8,
+        1.8,
+        -1.5,
+        2
+      ],
+      "upper": "sqrt(2-x*x)",
+      "lower": "2*x*x-1",
+      "interval": [
+        -1,
+        1
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/gl-2021-de03-dien-tich.png",
+    "replacement": "/assets/img/dropbox/gl-2021-de03-dien-tich.svg",
+    "facts": {
+      "kind": "multi-graph",
+      "range": [
+        -2.6,
+        1.6,
+        -3,
+        3.2
+      ],
+      "curves": [
+        "2*x*x*x+3*x*x-2*x-2",
+        "-x*x+2"
+      ],
+      "intersections": [
+        [
+          -2,
+          -2
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "difference": "2*(x+2)*(x+1)*(x-1)"
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/md0107-dong-ho.png",
+    "replacement": "/assets/img/dropbox/md0107-dong-ho.svg",
+    "facts": {
+      "kind": "solid-of-revolution",
+      "curve": "2*sqrt(x)",
+      "interval": [
+        0,
+        9
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-hg-1-q8.png",
+    "replacement": "/assets/img/dropbox/tn9-hg-1-q8.svg",
+    "facts": {
+      "kind": "bisectors",
+      "AB": 18,
+      "AC": 24,
+      "AM": 9,
+      "AN": 36,
+      "points": {
+        "A": [
+          256,
+          163
+        ],
+        "B": [
+          256,
+          55
+        ],
+        "C": [
+          400,
+          163
+        ],
+        "M": [
+          310,
+          163
+        ],
+        "N": [
+          40,
+          163
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-xddtr-9.png",
+    "replacement": "/assets/img/dropbox/tn9-xddtr-9.svg",
+    "facts": {
+      "kind": "circumcenter",
+      "points": {
+        "A": [
+          160,
+          46.90911978745817
+        ],
+        "B": [
+          85,
+          280
+        ],
+        "C": [
+          325,
+          280
+        ],
+        "O": [
+          205,
+          190
+        ],
+        "H": [
+          122.5,
+          163.45455989372908
+        ],
+        "K": [
+          205,
+          280
+        ]
+      },
+      "radius": 150
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-daytam-4.png",
+    "replacement": "/assets/img/dropbox/tn9-daytam-4.svg",
+    "facts": {
+      "kind": "chord-midpoint",
+      "points": {
+        "O": [
+          190,
+          185
+        ],
+        "A": [
+          45,
+          185
+        ],
+        "B": [
+          335,
+          185
+        ],
+        "I": [
+          262.5,
+          185
+        ],
+        "C": [
+          262.5,
+          59.4263164512564
+        ],
+        "D": [
+          262.5,
+          310.5736835487436
+        ]
+      },
+      "radius": 145
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-daytam-7.png",
+    "replacement": "/assets/img/dropbox/tn9-daytam-7.svg",
+    "facts": {
+      "kind": "chord-length",
+      "radius": 6.5,
+      "MP": 12,
+      "MN": 13,
+      "PQ": 9.23076923076923,
+      "points": {
+        "O": [
+          195,
+          180
+        ],
+        "M": [
+          45.5,
+          180
+        ],
+        "N": [
+          344.5,
+          180
+        ],
+        "H": [
+          300.2692307692308,
+          180
+        ],
+        "P": [
+          300.2692307692308,
+          73.84615384615385
+        ],
+        "Q": [
+          300.2692307692308,
+          286.15384615384613
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-daytam-9.png",
+    "replacement": "/assets/img/dropbox/tn9-daytam-9.svg",
+    "facts": {
+      "kind": "circle-line-intersection",
+      "radius": 145,
+      "points": {
+        "O": [
+          190,
+          185
+        ],
+        "A": [
+          45,
+          185
+        ],
+        "B": [
+          335,
+          185
+        ],
+        "C": [
+          190,
+          40
+        ],
+        "D": [
+          190,
+          330
+        ],
+        "I": [
+          141.66666666666666,
+          185
+        ],
+        "E": [
+          103,
+          301
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-quat-7.png",
+    "replacement": "/assets/img/dropbox/tn9-quat-7.svg",
+    "facts": {
+      "kind": "tangent-sector",
+      "radius": 140,
+      "points": {
+        "O": [
+          180,
+          200
+        ],
+        "A": [
+          180,
+          60
+        ],
+        "B": [
+          320,
+          200
+        ],
+        "T": [
+          320,
+          60
+        ]
+      },
+      "angle": 90
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-haidtr-2.png",
+    "replacement": "/assets/img/dropbox/tn9-haidtr-2.svg",
+    "facts": {
+      "kind": "intersecting-circles",
+      "radii": [
+        13,
+        15
+      ],
+      "centerDistance": 14,
+      "chord": 24,
+      "points": {
+        "O": [
+          145,
+          180
+        ],
+        "Oprime": [
+          271,
+          180
+        ],
+        "A": [
+          190,
+          72
+        ],
+        "B": [
+          190,
+          288
+        ],
+        "I": [
+          190,
+          180
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-haidtr-8.png",
+    "replacement": "/assets/img/dropbox/tn9-haidtr-8.svg",
+    "facts": {
+      "kind": "equal-intersecting-circles",
+      "radius": 110,
+      "centerDistance": 110,
+      "points": {
+        "O": [
+          145,
+          175
+        ],
+        "Oprime": [
+          255,
+          175
+        ],
+        "A": [
+          200,
+          79.73720558371176
+        ],
+        "B": [
+          200,
+          270.2627944162882
+        ],
+        "I": [
+          200,
+          175
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-trunoncau-2.png",
+    "replacement": "/assets/img/dropbox/tn9-trunoncau-2.svg",
+    "facts": {
+      "kind": "cylinder-diagonal",
+      "height": 12,
+      "diagonal": 13,
+      "radius": 5
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-trunoncau-8.png",
+    "replacement": "/assets/img/dropbox/tn9-trunoncau-8.svg",
+    "facts": {
+      "kind": "cone",
+      "slant": 12,
+      "baseAngle": 60,
+      "radius": 6,
+      "height": 10.392304845413264
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-trunoncau-9.png",
+    "replacement": "/assets/img/dropbox/tn9-trunoncau-9.svg",
+    "facts": {
+      "kind": "cone-in-cylinder",
+      "radius": 2,
+      "height": 6
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-trunoncau-12.png",
+    "replacement": "/assets/img/dropbox/tn9-trunoncau-12.svg",
+    "facts": {
+      "kind": "equilateral-incircle",
+      "side": 10,
+      "radius": 2.8867513459481287,
+      "points": {
+        "A": [
+          200,
+          35
+        ],
+        "B": [
+          55,
+          286.147
+        ],
+        "C": [
+          345,
+          286.147
+        ],
+        "H": [
+          200,
+          286.147
+        ],
+        "O": [
+          200,
+          202.431
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-trunoncau-13.png",
+    "replacement": "/assets/img/dropbox/tn9-trunoncau-13.svg",
+    "facts": {
+      "kind": "hemisphere-cavities",
+      "radius": 4,
+      "height": 8
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-trunoncau-15.png",
+    "replacement": "/assets/img/dropbox/tn9-trunoncau-15.svg",
+    "facts": {
+      "kind": "sphere-in-cylinder",
+      "cylinderRadius": 12,
+      "height": 18,
+      "sphereRadius": 6
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-sbtcd-datvuon.png",
+    "replacement": "/assets/img/dropbox/tn9-sbtcd-datvuon.svg",
+    "facts": {
+      "kind": "garden-path",
+      "border": 1,
+      "stripBase": 1
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-sbtcd-haimanhdat.png",
+    "replacement": "/assets/img/dropbox/tn9-sbtcd-haimanhdat.svg",
+    "facts": {
+      "kind": "adjacent-plots",
+      "square": true,
+      "relativeWidths": [
+        1,
+        0.5
+      ]
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-sbtcd-cuasothang.png",
+    "replacement": "/assets/img/dropbox/tn9-sbtcd-cuasothang.svg",
+    "facts": {
+      "kind": "trapezoid-window",
+      "bases": [
+        7,
+        11
+      ],
+      "windowWidth": 4
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-sbtcd-haichop.png",
+    "replacement": "/assets/img/dropbox/tn9-sbtcd-haichop.svg",
+    "facts": {
+      "kind": "regular-pyramids",
+      "height": 30
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-sbtcd-bdt-tugiac.png",
+    "replacement": "/assets/img/dropbox/tn9-sbtcd-bdt-tugiac.svg",
+    "facts": {
+      "kind": "quadrilateral-altitudes",
+      "points": {
+        "A": [
+          90,
+          90
+        ],
+        "B": [
+          180,
+          40
+        ],
+        "C": [
+          300,
+          285
+        ],
+        "D": [
+          40,
+          285
+        ],
+        "H": [
+          167.68867924528303,
+          46.839622641509436
+        ],
+        "K": [
+          90,
+          285
+        ]
+      }
+    }
+  },
+  {
+    "source": "/assets/img/dropbox/tn9-sbtcd-bpt-hinhthang.png",
+    "replacement": "/assets/img/dropbox/tn9-sbtcd-bpt-hinhthang.svg",
+    "facts": {
+      "kind": "trapezoid-strip",
+      "bases": [
+        15,
+        25
+      ],
+      "height": 18
+    }
+  }
+]
