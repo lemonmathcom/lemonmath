@@ -55,6 +55,14 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "233ab3ecfe30175dad974951d47dca62eb57cd46"
+  },
+  "tienh6": {
+   "grade": 6,
+   "title": "Đề kiểm tra chất lượng học kì 1 Toán 6 năm học 2023 – 2024 Phòng GD&ĐT Tiền Hải",
+   "source": "Phòng GD&ĐT Tiền Hải",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "d62d77cb102fb69e0927289afc340462b0dc3c33"
   }
  },
  "questions": [
@@ -6193,6 +6201,111 @@
    ],
    "answer": "C",
    "solution": "Số $24$ ngoài ước $1$ và $24$ còn có các ước khác như $2; 3; 4; 6; 8; 12$ nên $24$ là hợp số, không phải số nguyên tố.\nChọn đáp án C.",
+   "variant": false
+  },
+  {
+   "code": "tienh6",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Nhân hai lũy thừa cùng cơ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả phép tính $5^5 \\cdot 5^2$ bằng:",
+   "options": [
+    "$5^{10}$",
+    "$5^7$",
+    "$5^5$",
+    "$5^3$"
+   ],
+   "answer": "B",
+   "solution": "Áp dụng công thức nhân hai lũy thừa cùng cơ số: $a^m \\cdot a^n = a^{m+n}$.\nTa có: $5^5 \\cdot 5^2 = 5^{5+2} = 5^7$.",
+   "variant": false
+  },
+  {
+   "code": "tienh6",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Liệt kê các phần tử của tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp $A = \\{x \\in \\mathbb{N} \\mid 8 < x < 12\\}$ là:",
+   "options": [
+    "$\\{8; 9; 10; 11\\}$",
+    "$\\{9; 10; 11; 12\\}$",
+    "$\\{9; 10; 11\\}$",
+    "$\\{8; 9; 10; 11; 12\\}$"
+   ],
+   "answer": "C",
+   "solution": "Các số tự nhiên lớn hơn $8$ và nhỏ hơn $12$ là $9; 10; 11$.\nVậy $A = \\{9; 10; 11\\}$.",
+   "variant": false
+  },
+  {
+   "code": "tienh6",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/prime-numbers",
+   "skill": "Đếm các số nguyên tố nhỏ hơn 20",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp $B$ các số nguyên tố nhỏ hơn $20$, hỏi tập hợp $B$ có bao nhiêu phần tử?",
+   "options": [
+    "$5$",
+    "$6$",
+    "$7$",
+    "$8$"
+   ],
+   "answer": "D",
+   "solution": "Các số nguyên tố nhỏ hơn $20$ là: $2; 3; 5; 7; 11; 13; 17; 19$.\nVậy tập hợp $B$ có $8$ phần tử.",
+   "variant": false
+  },
+  {
+   "code": "tienh6",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết số chia hết cho 3 và 5",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây vừa chia hết cho $3$ vừa chia hết cho $5$?",
+   "options": [
+    "$425$",
+    "$693$",
+    "$660$",
+    "$256$"
+   ],
+   "answer": "C",
+   "solution": "Số chia hết cho cả $3$ và $5$ phải có chữ số tận cùng là $0$ hoặc $5$, và tổng các chữ số chia hết cho $3$.\n- Số $660$ có chữ số tận cùng là $0$ nên chia hết cho $5$.\n- Tổng các chữ số: $6 + 6 + 0 = 12$ chia hết cho $3$ nên $660$ chia hết cho $3$.\nVậy $660$ chia hết cho cả $3$ và $5$.",
+   "variant": false
+  },
+  {
+   "code": "tienh6",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/order-of-operations",
+   "skill": "Tính giá trị biểu thức có lũy thừa và dấu ngoặc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính: $320 - \\left[32 - 2 \\cdot (5 - 2)^2\\right]$ là:",
+   "options": [
+    "$50$",
+    "$306$",
+    "$320$",
+    "$330$"
+   ],
+   "answer": "B",
+   "solution": "Ta có:\n$$320 - \\left[32 - 2 \\cdot (5 - 2)^2\\right] = 320 - \\left[32 - 2 \\cdot 3^2\\right]$$\n$$= 320 - [32 - 2 \\cdot 9] = 320 - [32 - 18] = 320 - 14 = 306.$$",
    "variant": false
   }
  ]
