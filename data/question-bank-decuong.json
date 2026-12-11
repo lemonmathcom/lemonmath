@@ -383,6 +383,14 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "d5e481bba40c2ab8b13dd26d7276102c8386ca7f"
+  },
+  "luongtv": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối kỳ I Toán 6 năm học 2025 – 2026 Trường THPT Lương Thế Vinh",
+   "source": "Trường THPT Lương Thế Vinh, TP HCM",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "32f5bf3506d42c20d7d4d6822046159dea0d47c2"
   }
  },
  "questions": [
@@ -10910,6 +10918,69 @@
    ],
    "answer": "C",
    "solution": "41 chỉ có hai ước dương là 1 và 41. Các số 21, 51 và 81 đều chia hết cho 3.",
+   "variant": false
+  },
+  {
+   "code": "luongtv",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Cộng số nguyên trong tình huống lãi lỗ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cửa hàng bán hoa của cô Hồng tháng một bán lỗ 3 triệu đồng, tháng hai bán lời 10 triệu đồng, sang tháng ba bán lời 4 triệu đồng. Tổng lợi nhuận cả 3 tháng của cửa hàng hoa của cô Hồng là bao nhiêu?",
+   "options": [
+    "+17 triệu đồng",
+    "– 17 triệu đồng",
+    "4 triệu đồng",
+    "11 triệu đồng"
+   ],
+   "answer": "D",
+   "solution": "Tổng lợi nhuận ba tháng là $-3+10+4=11$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "luongtv",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Tìm bội chung nhỏ nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "BCNN(9;15) là:",
+   "options": [
+    "45",
+    "3",
+    "1",
+    "145"
+   ],
+   "answer": "A",
+   "solution": "$9=3^2$ và $15=3\\cdot5$ nên $\\operatorname{BCNN}(9,15)=3^2\\cdot5=45$.",
+   "variant": false
+  },
+  {
+   "code": "luongtv",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/set-of-integers",
+   "skill": "So sánh các số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chọn câu đúng:",
+   "options": [
+    "–24 > + 2",
+    "5 < –9",
+    "– 12 < –1",
+    "0 > 4"
+   ],
+   "answer": "C",
+   "solution": "Trong bốn khẳng định chỉ $-12<-1$ đúng.",
    "variant": false
   }
  ]
