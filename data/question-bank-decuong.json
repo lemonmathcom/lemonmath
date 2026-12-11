@@ -63,6 +63,22 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "d62d77cb102fb69e0927289afc340462b0dc3c33"
+  },
+  "nbth24": {
+   "grade": 6,
+   "title": "Đề kiểm tra chất lượng học kì 2 Toán 6 năm học 2023 – 2024 Phòng GD&ĐT Thành phố Ninh Bình",
+   "source": "Phòng GD&ĐT Thành phố Ninh Bình",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "9ec200441bb88d08076e1b966a7a002621a73f35"
+  },
+  "ninhh6": {
+   "grade": 6,
+   "title": "Đề kiểm tra học kì 2 Toán 6 năm học 2023 – 2024 Phòng GD&ĐT Thị xã Ninh Hòa",
+   "source": "Phòng GD&ĐT Thị xã Ninh Hòa",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "eeef8fe567b1cc5a994900136bf8bde1b2df6228"
   }
  },
  "questions": [
@@ -6306,6 +6322,174 @@
    ],
    "answer": "B",
    "solution": "Ta có:\n$$320 - \\left[32 - 2 \\cdot (5 - 2)^2\\right] = 320 - \\left[32 - 2 \\cdot 3^2\\right]$$\n$$= 320 - [32 - 2 \\cdot 9] = 320 - [32 - 18] = 320 - 14 = 306.$$",
+   "variant": false
+  },
+  {
+   "code": "nbth24",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết dạng phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cách viết đúng nhất của phân số là:",
+   "options": [
+    "$\\frac{-4}{-9}$",
+    "$\\frac{1}{0}$",
+    "$\\frac{12}{8,5}$",
+    "$\\frac{3,2}{6}$"
+   ],
+   "answer": "A",
+   "solution": "Phân số có dạng $\\frac{a}{b}$ với $a, b \\in \\mathbb{Z}$ và $b \\neq 0$. Do đó cách viết $\\frac{-4}{-9}$ là cách viết phân số đúng.",
+   "variant": false
+  },
+  {
+   "code": "nbth24",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Rút gọn phân số đến tối giản",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn phân số $\\frac{-27}{63}$ đến phân số tối giản là:",
+   "options": [
+    "$\\frac{9}{21}$",
+    "$-\\frac{9}{21}$",
+    "$\\frac{3}{7}$",
+    "$-\\frac{3}{7}$"
+   ],
+   "answer": "D",
+   "solution": "Chia cả tử và mẫu của phân số cho ước chung lớn nhất của chúng là 9:\n$$\\frac{-27}{63} = \\frac{-27 : 9}{63 : 9} = \\frac{-3}{7}$$",
+   "variant": false
+  },
+  {
+   "code": "nbth24",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân đến hàng phần mười",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số $76,421$ đến hàng phần mười ta được kết quả là:",
+   "options": [
+    "$76$",
+    "$76,5$",
+    "$76,4$",
+    "$76,42$"
+   ],
+   "answer": "C",
+   "solution": "Chữ số hàng phần mười là $4$, chữ số sau nó là $2 < 5$ nên ta giữ nguyên chữ số hàng phần mười và bỏ các chữ số thập phân sau đó, được kết quả là $76,4$.",
+   "variant": false
+  },
+  {
+   "code": "nbth24",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh hai phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "So sánh hai phân số $\\frac{2}{3}$ và $\\frac{3}{4}$ ta được kết quả là:",
+   "options": [
+    "$\\frac{2}{3} = \\frac{3}{4}$",
+    "$\\frac{2}{3} > \\frac{3}{4}$",
+    "$\\frac{2}{3} < \\frac{3}{4}$",
+    "$\\frac{2}{3} \\ge \\frac{3}{4}$"
+   ],
+   "answer": "C",
+   "solution": "Quy đồng mẫu số hai phân số với mẫu chung là 12:\n$$\\frac{2}{3} = \\frac{8}{12}; \\quad \\frac{3}{4} = \\frac{9}{12}$$\nVì $\\frac{8}{12} < \\frac{9}{12}$ nên $\\frac{2}{3} < \\frac{3}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "nbth24",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tính tỉ số giữa hai số lượng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một lớp $42$ học sinh gồm $24$ học sinh nam, còn lại là học sinh nữ. Tỉ số giữa số học sinh nữ với số học sinh nam trong lớp là:",
+   "options": [
+    "$\\frac{4}{7}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{3}{7}$",
+    "$\\frac{4}{3}$"
+   ],
+   "answer": "B",
+   "solution": "Số học sinh nữ của lớp là: $42 - 24 = 18$ (học sinh).\nTỉ số giữa số học sinh nữ với số học sinh nam là: $\\frac{18}{24} = \\frac{3}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "ninhh6",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Đổi phân số âm ra số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các phát biểu sau, phát biểu nào đúng?",
+   "options": [
+    "$-\\frac{1}{4} = 0,25$.",
+    "$-\\frac{1}{4} = -0,25$.",
+    "$-\\frac{1}{4} = -0,205$.",
+    "$-\\frac{1}{4} = -0,025$."
+   ],
+   "answer": "B",
+   "solution": "Ta có $-\\frac{1}{4} = -0,25$.",
+   "variant": false
+  },
+  {
+   "code": "ninhh6",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Cộng hai phân số cùng mẫu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $a, b, m$ là các số nguyên, $m$ khác $0$. Tổng $\\frac{a}{m} + \\frac{b}{m}$ bằng",
+   "options": [
+    "$\\frac{a+b}{m}$.",
+    "$\\frac{a+b}{m.m}$.",
+    "$\\frac{a+b}{m+m}$.",
+    "$a+b$."
+   ],
+   "answer": "A",
+   "solution": "Cộng hai phân số cùng mẫu: $\\frac{a}{m} + \\frac{b}{m} = \\frac{a+b}{m}$.",
+   "variant": false
+  },
+  {
+   "code": "ninhh6",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tính phần trăm của một số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị $25\\%$ của $80$ là",
+   "options": [
+    "$250$.",
+    "$25$.",
+    "$200$.",
+    "$20$."
+   ],
+   "answer": "D",
+   "solution": "Giá trị $25\\%$ của $80$ là: $80 \\cdot 25\\% = 80 \\cdot \\frac{25}{100} = 20$.",
    "variant": false
   }
  ]
