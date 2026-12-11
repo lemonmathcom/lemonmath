@@ -575,6 +575,22 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "39077a3d32eef2f22c485ae104c3d7bd2d9d19be"
+  },
+  "thaibp": {
+   "grade": 6,
+   "title": "Đề học kỳ 2 Toán 6 năm 2023 – 2024 phòng GD&ĐT thành phố Thái Bình",
+   "source": "Phòng GD&ĐT thành phố Thái Bình",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "cf6bfc70d65b8ac5af270846a7afac3301c2ba1a"
+  },
+  "lequyd": {
+   "grade": 6,
+   "title": "Đề học kỳ 2 Toán 6 năm 2023 – 2024 trường THCS Lê Quý Đôn – Hà Nội",
+   "source": "Trường THCS Lê Quý Đôn, Hà Nội",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "ee90212353e88725553e6514f9f41d568c4547e7"
   }
  },
  "questions": [
@@ -12509,6 +12525,69 @@
    ],
    "answer": "B",
    "solution": "$9>2>0>-4>-15$.",
+   "variant": false
+  },
+  {
+   "code": "thaibp",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/decimal-numbers",
+   "skill": "So sánh số thập phân âm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số: – 0,101; – 19,2; – 0,012; – 19,09, số lớn nhất là:",
+   "options": [
+    "-0,101",
+    "-0,012",
+    "-19,2",
+    "-19,09"
+   ],
+   "answer": "B",
+   "solution": "Trong các số âm, số có giá trị tuyệt đối nhỏ nhất là số lớn nhất; đó là $-0,012$.",
+   "variant": false
+  },
+  {
+   "code": "lequyd",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân đến hàng phần trăm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Làm tròn số 2024,365 đến hàng phần trăm ta được kết quả là",
+   "options": [
+    "2024,36",
+    "2000",
+    "2024,4",
+    "2024,37"
+   ],
+   "answer": "D",
+   "solution": "Chữ số hàng phần nghìn là 5 nên tăng chữ số hàng phần trăm lên một đơn vị: $2024,37$.",
+   "variant": false
+  },
+  {
+   "code": "lequyd",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Nhận biết sự kiện không thể khi gieo xúc xắc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khi tung một con xúc xắc cân đối và quan sát số chấm xuất hiện. Trong các sự kiện sau, sự kiện không thể xảy ra là",
+   "options": [
+    "số chấm xuất hiện là 4",
+    "số chấm xuất hiện là số lẻ",
+    "số chấm xuất hiện nhỏ hơn 6",
+    "số chấm xuất hiện lớn hơn 6"
+   ],
+   "answer": "D",
+   "solution": "Xúc xắc chỉ có các mặt từ 1 đến 6 chấm, nên số chấm lớn hơn 6 không thể xuất hiện.",
    "variant": false
   }
  ]
