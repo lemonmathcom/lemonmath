@@ -9131,6 +9131,90 @@
    "answer": "C",
    "solution": "Vì $159$ chia hết cho $3$ nên $159$ là bội của $3$ và $3$ là ước của $159$.",
    "variant": false
+  },
+  {
+   "code": "tbsnaa",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Nhận biết cạnh tam giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác đều $ABC$, biết $AB = 3\\text{ cm}$. Khi đó $AC$ có độ dài là",
+   "options": [
+    "$3\\text{ dm}$",
+    "$4\\text{ cm}$",
+    "$5\\text{ cm}$",
+    "$3\\text{ cm}$"
+   ],
+   "answer": "D",
+   "solution": "Tam giác đều $ABC$ có ba cạnh bằng nhau nên $AC = AB = 3\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "tbsnaa",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Tính chu vi hình vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một mảnh vườn hình vuông có chiều dài cạnh là $24\\text{ m}$. Khi đó chu vi mảnh vườn là",
+   "options": [
+    "$96\\text{ m}^2$",
+    "$96\\text{ m}$",
+    "$576\\text{ m}$",
+    "$48\\text{ m}$"
+   ],
+   "answer": "B",
+   "solution": "Chu vi mảnh vườn hình vuông là: $24 \\cdot 4 = 96\\text{ (m)}$.",
+   "variant": false
+  },
+  {
+   "code": "tvtran",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Nhận biết cạnh tam giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác đều $ABC$ có cạnh $AB = 3\\text{cm}$, khi đó độ dài cạnh $AC$ là:",
+   "options": [
+    "$3\\text{cm}$",
+    "$2\\text{cm}$",
+    "$6\\text{cm}$",
+    "$3\\text{m}$"
+   ],
+   "answer": "A",
+   "solution": "Tam giác đều có ba cạnh bằng nhau nên $AC = AB = 3\\text{cm}$.",
+   "variant": false
+  },
+  {
+   "code": "tvtran",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Tính chu vi hình vuông từ diện tích",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hình vuông có diện tích bằng $25\\text{cm}^2$. Chu vi của hình vuông đó là:",
+   "options": [
+    "$5\\text{cm}$",
+    "$10\\text{cm}$",
+    "$20\\text{ cm}$",
+    "$25\\text{cm}$"
+   ],
+   "answer": "C",
+   "solution": "Vì diện tích hình vuông là $25\\text{cm}^2$ và $5 \\cdot 5 = 25$ nên độ dài cạnh hình vuông là $5\\text{cm}$. Chu vi hình vuông là: $5 \\cdot 4 = 20\\text{ (cm)}$.",
+   "variant": false
   }
  ]
 }
