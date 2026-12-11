@@ -391,6 +391,38 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "32f5bf3506d42c20d7d4d6822046159dea0d47c2"
+  },
+  "ngcotu": {
+   "grade": 6,
+   "title": "Đề kiểm tra học kỳ I Toán 6 năm học 2024 – 2025 Trường THCS Nguyễn Công Trứ",
+   "source": "Trường THCS Nguyễn Công Trứ, Đà Nẵng",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "9b7dac6d16508fadc43c5270f6db5786aed26dfd"
+  },
+  "ngosil": {
+   "grade": 6,
+   "title": "Đề kiểm tra học kỳ I Toán 6 năm học 2025 – 2026 Trường THCS Ngô Sĩ Liên",
+   "source": "Trường THCS Ngô Sĩ Liên, Hà Nội",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "cc92052d1ff13945ba784b16fbf784183815ea62"
+  },
+  "giapbt": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kỳ I Toán 6 năm học 2023 – 2024 Trường THCS Giáp Bát",
+   "source": "Trường THCS Giáp Bát, Hà Nội",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "9d5c7241c8b679306c5e4e007324c6aed5387fb3"
+  },
+  "ngoclm": {
+   "grade": 6,
+   "title": "Đề học kỳ I Toán 6 năm học 2025 – 2026 Trường THCS Ngọc Lâm",
+   "source": "Trường THCS Ngọc Lâm, Hà Nội",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "7aee3e302a32229fafae72698a91c463c2f9504c"
   }
  },
  "questions": [
@@ -10981,6 +11013,216 @@
    ],
    "answer": "C",
    "solution": "Trong bốn khẳng định chỉ $-12<-1$ đúng.",
+   "variant": false
+  },
+  {
+   "code": "ngcotu",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số nguyên liền sau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số liền sau số − 999",
+   "options": [
+    "−998",
+    "−1000",
+    "998",
+    "1000"
+   ],
+   "answer": "A",
+   "solution": "Số liền sau $-999$ là $-999+1=-998$.",
+   "variant": false
+  },
+  {
+   "code": "ngcotu",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Nhận biết hai số nguyên tố cùng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cặp nào sau đây là hai số nguyên tố cùng nhau :",
+   "options": [
+    "13 và 52",
+    "22 và 55",
+    "60 và 20",
+    "25 và 36"
+   ],
+   "answer": "D",
+   "solution": "$\\operatorname{ƯCLN}(25,36)=1$, nên 25 và 36 là hai số nguyên tố cùng nhau. Các cặp còn lại có ước chung lớn hơn 1.",
+   "variant": false
+  },
+  {
+   "code": "ngcotu",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết cho 3 và 5",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tổng 60 + 45 chia hết cho các số nào sau đây ?",
+   "options": [
+    "4 và 9",
+    "6 và 8",
+    "3 và 5",
+    "10 và 6"
+   ],
+   "answer": "C",
+   "solution": "$60+45=105$, chia hết cho cả 3 và 5.",
+   "variant": false
+  },
+  {
+   "code": "ngosil",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/line-symmetry",
+   "skill": "Nhận biết chữ cái không có trục đối xứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho các chữ cái sau: H, M, Z, E. Hình chữ cái không có trục đối xứng là:",
+   "options": [
+    "Chữ H",
+    "Chữ M",
+    "Chữ Z",
+    "Chữ E"
+   ],
+   "answer": "C",
+   "solution": "Trong các chữ H, M, Z, E dạng in như đề, chỉ chữ Z không có trục đối xứng.",
+   "variant": false
+  },
+  {
+   "code": "ngosil",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp số nguyên theo thứ tự giảm dần",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số 3; -12; 9; 0; -45; -6; 17 theo thứ tự giảm dần ta được:",
+   "options": [
+    "17; 9; 3; 0; -6; -12; -45",
+    "-45; -12; -6; 0; 3; 9; 17",
+    "17; 9; 3; 0; -45; -12; -6",
+    "-45; 17; -12; 9; -6; 3; 0"
+   ],
+   "answer": "A",
+   "solution": "Thứ tự giảm dần là $17>9>3>0>-6>-12>-45$.",
+   "variant": false
+  },
+  {
+   "code": "giapbt",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết tập hợp gồm toàn số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các tập hợp sau, tập hợp nào có các phần tử đều là số nguyên tố?",
+   "options": [
+    "{1;3;5;7;11}",
+    "{3;5;7;11;29}",
+    "{3;5;7;11;111}",
+    "{0;3;5;7;13}"
+   ],
+   "answer": "B",
+   "solution": "Chỉ tập hợp $\\{3;5;7;11;29\\}$ gồm toàn số nguyên tố. 0 và 1 không là số nguyên tố; $111$ chia hết cho 3.",
+   "variant": false
+  },
+  {
+   "code": "giapbt",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/set-of-integers",
+   "skill": "Nhận biết tập hợp các số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp các số nguyên gồm:",
+   "options": [
+    "các số nguyên âm, số 0 và các số nguyên dương",
+    "số 0 và các số nguyên âm",
+    "các số nguyên âm và các số nguyên dương",
+    "số 0 và các số nguyên dương"
+   ],
+   "answer": "A",
+   "solution": "Tập hợp số nguyên gồm số nguyên âm, số 0 và số nguyên dương.",
+   "variant": false
+  },
+  {
+   "code": "giapbt",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của (-19) là:",
+   "options": [
+    "-91",
+    "-19",
+    "91",
+    "19"
+   ],
+   "answer": "D",
+   "solution": "Số đối của $-19$ là $19$.",
+   "variant": false
+  },
+  {
+   "code": "ngoclm",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số 2; 15; 39; 51, số nào là số nguyên tố?",
+   "options": [
+    "2",
+    "15",
+    "39",
+    "51"
+   ],
+   "answer": "A",
+   "solution": "$2$ là số nguyên tố. Các số 15, 39 và 51 đều chia hết cho 3.",
+   "variant": false
+  },
+  {
+   "code": "ngoclm",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/set-of-integers",
+   "skill": "So sánh ba số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "So sánh ba số 0; 3; -5 ta có:",
+   "options": [
+    "0 < 3 < -5",
+    "-5 < 0 < 3",
+    "3 < -5 < 0",
+    "-5 < 3 < 0"
+   ],
+   "answer": "B",
+   "solution": "$-5<0<3$.",
    "variant": false
   }
  ]
