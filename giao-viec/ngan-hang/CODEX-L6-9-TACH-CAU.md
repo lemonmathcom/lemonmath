@@ -55,3 +55,4 @@ Cách giao (chủ dự án): mở Codex trong repo `lemonmathcom/lemonmath`, gõ
 | Ngày | Lớp | Số đề | Số câu thêm | Còn thiếu (lớp đó) | Commit |
 |---|---|---|---|---|---|
 | 1/12/2026 | (bắt đầu) | | | L6 280 · L7 358 · L8 445 · L9 715 | |
+| 11/12/2026 | 6 | 1 | 11 | L6: 3 → 1 | f0141f50 |
