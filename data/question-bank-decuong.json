@@ -8900,6 +8900,174 @@
    "answer": "B",
    "solution": "Bốn cạnh của hình vuông $ABCD$ lần lượt là $AB, BC, CD, DA$.",
    "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết tập hợp chỉ gồm hợp số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các tập hợp sau, tập hợp các phần tử chỉ gồm các hợp số là:",
+   "options": [
+    "\\{2; 4; 6; 8\\}",
+    "\\{11; 22; 33; 44\\}",
+    "\\{0; 10; 100; 1000\\}",
+    "\\{4; 27; 39; 201\\}"
+   ],
+   "answer": "D",
+   "solution": "- Tập A có số $2$ là số nguyên tố.\n- Tập B có số $11$ là số nguyên tố.\n- Tập C có số $0$ không phải số nguyên tố cũng không phải hợp số.\n- Tập D: $4, 27, 39, 201$ đều là các hợp số (vì đều có nhiều hơn 2 ước).\nVậy tập hợp chỉ gồm các hợp số là $\\{4; 27; 39; 201\\}$.",
+   "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Tìm bội chung nhỏ nhất từ phân tích thừa số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $36 = 2^2 \\cdot 3^2; 60 = 2^2 \\cdot 3 \\cdot 5; 72 = 2^3 \\cdot 3^2$. Ta có $\\text{BCNN}(36; 60; 72)$ là:",
+   "options": [
+    "$2^2 \\cdot 3$",
+    "$2^2 \\cdot 3 \\cdot 5$",
+    "$2^3 \\cdot 3^2 \\cdot 5$",
+    "$2^3 \\cdot 3^2$"
+   ],
+   "answer": "C",
+   "solution": "Để tìm bội chung nhỏ nhất của ba số, ta lập tích các thừa số nguyên tố chung và riêng với số mũ lớn nhất:\n$\\text{BCNN}(36; 60; 72) = 2^3 \\cdot 3^2 \\cdot 5$.",
+   "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp số nguyên theo thứ tự giảm dần",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả sắp xếp các số $-11; 6; 0; -2$ theo thứ tự giảm dần ta được:",
+   "options": [
+    "$6; 0; -11; -2$",
+    "$-11; 6; -2; 0$",
+    "$6; 0; -2; -11$",
+    "$-2; -11; 0; 6$"
+   ],
+   "answer": "C",
+   "solution": "Thứ tự từ lớn đến bé (giảm dần) của các số là: $6$ (số dương lớn nhất), $0$, $-2$ (số âm lớn hơn), $-11$ (số âm nhỏ nhất).\nVậy dãy sắp xếp theo thứ tự giảm dần là: $6; 0; -2; -11$.",
+   "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tính dấu của tổng hai số nguyên âm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tổng của hai số nguyên âm là:",
+   "options": [
+    "$-1$",
+    "$0$",
+    "số nguyên âm",
+    "số nguyên dương"
+   ],
+   "answer": "C",
+   "solution": "Cộng hai số nguyên âm ta cộng hai giá trị tuyệt đối của chúng rồi đặt dấu trừ đằng trước. Kết quả luôn là một số nguyên âm.",
+   "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Nhận biết đường chéo của hình chữ nhật",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hình sau, hình có hai đường chéo bằng nhau là:",
+   "options": [
+    "Hình thang",
+    "Hình bình hành",
+    "Hình chữ nhật",
+    "Hình thoi"
+   ],
+   "answer": "C",
+   "solution": "Trong các hình đã học, hình chữ nhật là hình có hai đường chéo bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Tính chu vi hình bình hành",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Công thức tính chu vi của hình bình hành có độ dài hai cạnh $m$ và $n$ là:",
+   "options": [
+    "$m \\cdot n$",
+    "$(m - n) \\cdot 2$",
+    "$(m + n) : 2$",
+    "$(m + n) \\cdot 2$"
+   ],
+   "answer": "D",
+   "solution": "Chu vi hình bình hành bằng tổng độ dài của 4 cạnh, hay bằng 2 lần tổng độ dài hai cạnh kề: $(m + n) \\cdot 2$.",
+   "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "lesson": "g6/line-symmetry",
+   "skill": "Đếm trục đối xứng của hình vuông và tam giác đều",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tổng số trục đối xứng của hình vuông và của tam giác đều là:",
+   "options": [
+    "$7$",
+    "$6$",
+    "$5$",
+    "$4$"
+   ],
+   "answer": "A",
+   "solution": "Hình vuông có $4$ trục đối xứng.\nTam giác đều có $3$ trục đối xứng.\nTổng số trục đối xứng là: $4 + 3 = 7$.",
+   "variant": false
+  },
+  {
+   "code": "camthy",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "lesson": "g6/line-symmetry",
+   "skill": "Nhận biết trục đối xứng của hình thang cân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các hình sau, hình có một trục đối xứng là:",
+   "options": [
+    "Hình bình hành",
+    "Hình thoi",
+    "Hình chữ nhật",
+    "Hình thang cân"
+   ],
+   "answer": "D",
+   "solution": "- Hình bình hành: không có trục đối xứng.\n- Hình thoi: có 2 trục đối xứng.\n- Hình chữ nhật: có 2 trục đối xứng.\n- Hình thang cân: có 1 trục đối xứng.",
+   "variant": false
   }
  ]
 }
