@@ -9068,6 +9068,69 @@
    "answer": "D",
    "solution": "- Hình bình hành: không có trục đối xứng.\n- Hình thoi: có 2 trục đối xứng.\n- Hình chữ nhật: có 2 trục đối xứng.\n- Hình thang cân: có 1 trục đối xứng.",
    "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết số nguyên tố nhỏ nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nguyên tố nhỏ nhất có một chữ số là",
+   "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$5$"
+   ],
+   "answer": "B",
+   "solution": "Số nguyên tố nhỏ nhất là số $2$.",
+   "variant": false
+  },
+  {
+   "code": "sddcea",
+   "type": "mc",
+   "anchor": "cau-18",
+   "title": "Câu 18",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Số đo góc trong lục giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đo mỗi góc trong hình lục giác đều bằng",
+   "options": [
+    "$60^\\circ$",
+    "$90^\\circ$",
+    "$100^\\circ$",
+    "$120^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Trong hình lục giác đều, sáu góc ở các đỉnh bằng nhau và mỗi góc có số đo bằng $120^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "cvanqa",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Nhận biết bội và ước của 3",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số $159 \\vdots 3$ khi đó:",
+   "options": [
+    "3 là bội của 159",
+    "159 là ước của 3",
+    "159 là bội của 3",
+    "3 là thương của 159"
+   ],
+   "answer": "C",
+   "solution": "Vì $159$ chia hết cho $3$ nên $159$ là bội của $3$ và $3$ là ước của $159$.",
+   "variant": false
   }
  ]
 }
