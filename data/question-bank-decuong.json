@@ -543,6 +543,38 @@
    "year": "2026-2027",
    "href": "",
    "sha1": "8fb89f41a73de96807fe3915a8075cb0c9ab3790"
+  },
+  "tanyen": {
+   "grade": 6,
+   "title": "Đề giữa học kì 1 Toán 6 năm 2024 – 2025 phòng GD&ĐT Tân Yên – Bắc Giang",
+   "source": "Phòng GD&ĐT Tân Yên, Bắc Giang",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "79af8efc107a149774ac6ade82976fdb72a1d387"
+  },
+  "phudie": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kì I Toán 6 năm 2026 – 2027 Trường THCS Phú Diễn, Hà Nội (phần hiệu 2)",
+   "source": "Trường THCS Phú Diễn, Hà Nội",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "54a6cce369c4668601f3402a276caa181f4ededb"
+  },
+  "votrto": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ 2 Toán 6 năm 2025 – 2026 trường THCS Võ Trường Toản – TP HCM",
+   "source": "Trường THCS Võ Trường Toản, TP HCM",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "06a3d4b25fb7b2049f6b37b26cc99264995d5b93"
+  },
+  "thanqu": {
+   "grade": 6,
+   "title": "Đề học kì 1 Toán 6 năm 2023 – 2024 trường THCS Thanh Quan – Hà Nội",
+   "source": "Trường THCS Thanh Quan, Hà Nội",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "39077a3d32eef2f22c485ae104c3d7bd2d9d19be"
   }
  },
  "questions": [
@@ -12225,6 +12257,258 @@
    ],
    "answer": "D",
    "solution": "Số 14 được viết là XIV.",
+   "variant": false
+  },
+  {
+   "code": "tanyen",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Liệt kê tập hợp số tự nhiên theo điều kiện",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp P bao gồm các số tự nhiên lớn hơn 4 và nhỏ hơn 10 là",
+   "options": [
+    "P = {4;5;6;7;8;9;10}",
+    "P = {4;5;6;7;8;9}",
+    "P = {5;6;7;8}",
+    "P = {5;6;7;8;9}"
+   ],
+   "answer": "D",
+   "solution": "Các số tự nhiên lớn hơn 4 và nhỏ hơn 10 là $5,6,7,8,9$.",
+   "variant": false
+  },
+  {
+   "code": "tanyen",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Nhân số tự nhiên trong bài toán thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một trường THCS có 25 phòng học, mỗi phòng học có 20 bộ bàn ghế, mỗi bộ bàn ghế có thể xếp tối đa cho 2 học sinh ngồi. Hỏi trường có thể nhận nhiều nhất bao nhiêu học sinh?",
+   "options": [
+    "1500",
+    "500",
+    "1000",
+    "800"
+   ],
+   "answer": "C",
+   "solution": "Số chỗ ngồi tối đa là $25\\cdot20\\cdot2=1000$.",
+   "variant": false
+  },
+  {
+   "code": "tanyen",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tìm số hạng chưa biết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số thích hợp được điền vào dấu ? trong biểu thức ? − 26 = 74 + 35 là",
+   "options": [
+    "83",
+    "65",
+    "153",
+    "135"
+   ],
+   "answer": "D",
+   "solution": "$74+35=109$, nên số cần tìm bằng $109+26=135$.",
+   "variant": false
+  },
+  {
+   "code": "phudie",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Nhận biết tập hợp bội của một số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm tập hợp B(4)?",
+   "options": [
+    "{1; 2; 4}",
+    "{1; 4; 8; 12; 16; 20;…}",
+    "{0; 4; 8; 12; 16; 20;…}",
+    "{0; 4; 8; 12; 14; 20;…}"
+   ],
+   "answer": "C",
+   "solution": "Các bội của 4 là $0,4,8,12,16,20,\\ldots$.",
+   "variant": false
+  },
+  {
+   "code": "phudie",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Tính đường chéo hình thoi từ diện tích",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hình thoi có diện tích là 100cm² và độ dài đường chéo lớn là 25cm. Độ dài đường chéo nhỏ là:",
+   "options": [
+    "8cm",
+    "10cm",
+    "12cm",
+    "15cm"
+   ],
+   "answer": "A",
+   "solution": "Đường chéo nhỏ bằng $2\\cdot100:25=8$ cm.",
+   "variant": false
+  },
+  {
+   "code": "phudie",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Tính chất đường chéo hình chữ nhật",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong hình chữ nhật thì:",
+   "options": [
+    "hai đường chéo bằng nhau và cắt nhau tại trung điểm mỗi đường.",
+    "hai đường chéo vuông góc với nhau.",
+    "hai đường chéo song song.",
+    "hai đường chéo song song và cắt nhau tại trung điểm mỗi đường."
+   ],
+   "answer": "A",
+   "solution": "Hai đường chéo hình chữ nhật bằng nhau và cắt nhau tại trung điểm mỗi đường.",
+   "variant": false
+  },
+  {
+   "code": "votrto",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Đọc và viết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số “Năm phần ba” được viết là:",
+   "options": [
+    "-3/5",
+    "3/5",
+    "-5/3",
+    "5/3"
+   ],
+   "answer": "D",
+   "solution": "“Năm phần ba” có tử số 5, mẫu số 3, viết là $5/3$.",
+   "variant": false
+  },
+  {
+   "code": "votrto",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm số đối của phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của phân số -5/8 là",
+   "options": [
+    "8/(-5)",
+    "-8/5",
+    "5/8",
+    "5/(-8)"
+   ],
+   "answer": "C",
+   "solution": "Số đối của $-5/8$ là $5/8$.",
+   "variant": false
+  },
+  {
+   "code": "votrto",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "Đổi hỗn số dương sang phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hỗn số 2 3/4 bằng phân số nào?",
+   "options": [
+    "5/4",
+    "8/4",
+    "10/4",
+    "11/4"
+   ],
+   "answer": "D",
+   "solution": "$2\\dfrac34=(2\\cdot4+3)/4=11/4$.",
+   "variant": false
+  },
+  {
+   "code": "thanqu",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Tìm bội chung nhỏ nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bội chung nhỏ nhất của 12 và 36 là:",
+   "options": [
+    "12",
+    "6",
+    "36",
+    "72"
+   ],
+   "answer": "C",
+   "solution": "36 là bội của 12 nên $\\operatorname{BCNN}(12,36)=36$.",
+   "variant": false
+  },
+  {
+   "code": "thanqu",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối của số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số 53 là:",
+   "options": [
+    "-53",
+    "-35",
+    "31",
+    "13"
+   ],
+   "answer": "A",
+   "solution": "Số đối của 53 là $-53$.",
+   "variant": false
+  },
+  {
+   "code": "thanqu",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp số nguyên theo thứ tự giảm dần",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Các số 2; 9; 0; −15; −4 được sắp xếp theo thứ tự giảm dần là:",
+   "options": [
+    "0; 2; 9; −4; −15",
+    "9; 2; 0; −4; −15",
+    "−15; −4; 0; 2; 9",
+    "2; 9; 0; −4; −15"
+   ],
+   "answer": "B",
+   "solution": "$9>2>0>-4>-15$.",
    "variant": false
   }
  ]
