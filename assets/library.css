@@ -72,14 +72,9 @@
 .library-meta span { display: inline-flex; align-items: center; gap: 4px; }
 .library-meta .library-date { flex-basis: 100%; font-size: 1rem; font-variant-numeric: tabular-nums; }
 .library-actions { display: flex; flex-wrap: wrap; column-gap: 12px; margin-top: 3px; }
-.library-actions a, .library-study summary { padding-block: 4px; font-size: .85rem; line-height: 1.4; }
+.library-actions a { padding-block: 4px; font-size: .85rem; line-height: 1.4; }
 .library-actions a { display: inline-block; font-weight: 700; }
-.library-study { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.4; }
 .library-description { margin: 4px 0 0; color: var(--muted); font-size: .875rem; line-height: 1.4; }
-.library-study summary { width: fit-content; cursor: pointer; }
-.library-study dl { margin: 2px 0 0; }
-.library-study dt { color: var(--ink); font-weight: 700; }
-.library-study dd { margin: 2px 0 6px; }
 .library-filters .btn { min-height: 44px; padding: 7px 13px; font-size: .9rem; }
 .library-filters[hidden], .library-card[hidden] { display: none; }
 

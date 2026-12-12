@@ -228,21 +228,6 @@ function printWorksheetCard(row, lang) {
   });
 }
 
-function studyUse(row, T, period, title = row.tieu_de) {
-  const term = T.periods[period];
-  const parts = title.split(' · ');
-  const goals = T.goals;
-  if (row.loai === 'de-thi') return [term, goals.exam];
-  if (row.loai === 'de-luyen') return [term, (period === 'tn' ? goals.graduation : goals.practice)(row.phut)];
-  if (row.loai === 'de-cuong') return [term, goals.guide(parts[3])];
-  if (period !== 'topic') return [term, goals.review()];
-
-  const topic = parts[1] || title.split(' - ').at(-1);
-  if (/^Đề ôn tập Toán/.test(row.tieu_de)) return [T.duringReview, goals.mixed(topic, row.phut)];
-  if (/^Phiếu bài toán thực tế/.test(row.tieu_de)) return [T.afterBasics, goals.applied(topic)];
-  if (/^Phiếu vận dụng cao/.test(row.tieu_de)) return [T.afterBasics, goals.advanced(topic)];
-  return [T.afterTopic, goals.review(topic)];
-}
 
 function libraryCard(row, lang, period, titles) {
   const T = libraryText[lang];
@@ -272,22 +257,12 @@ function libraryCard(row, lang, period, titles) {
         data-preview-title="${esc((lang === 'vi' ? 'Lời giải · ' : 'Solutions · ') + row.tieu_de)}">
       ${solutionsLink}
     </span>` : solutionsLink;
-  const [time, purpose] = studyUse(row, T, period, title);
   const onlineWorksheet = row.slug && row.loai === 'phieu-on-tap';
 
   return renderLibraryCard(row, lang, {
     titleId, title, titleLang, period, href: lookup, preview: primaryPreview,
     titlePreview: row.tep_pdf ? ' data-preview-hover' : '',
     actions: onlineWorksheet ? '' : primary + (row.pdfOnly ? '' : solutionsAction),
-    details: `<details class="library-study">
-      <summary>${lang === 'vi' ? 'Cách ôn tập' : 'Study tips'}</summary>
-      <dl>
-        <dt>${esc(T.period)}</dt>
-        <dd>${esc(time)}</dd>
-        <dt>${esc(T.purpose)}</dt>
-        <dd>${esc(purpose)}</dd>
-      </dl>
-    </details>`
   });
 }
 
