@@ -1,5 +1,6 @@
 'use strict';
 
+const { createHash } = require('node:crypto');
 const { existsSync } = require('node:fs');
 const path = require('node:path');
 const { esc } = require('./render.js');
@@ -166,15 +167,21 @@ function studyPeriod(row) {
 }
 
 const thumbnailPath = (code) => 'assets/img/library/' + code + '.jpg';
-const thumbnails = new Set(originalDocuments.filter((row) => existsSync(path.join(__dirname, '..', thumbnailPath(row.ma)))).map((row) => row.ma));
+// External papers have no catalogue code. Keep their filenames stable across sorting and filtering.
+const thumbnails = new Map();
+for (const row of documents) {
+  const code = row.ma || createHash('sha256').update(row.url).digest('hex').slice(0, 16);
+  const file = thumbnailPath(code);
+  if (existsSync(path.join(__dirname, '..', file))) thumbnails.set(row, file);
+}
 const dateFormat = {
   en: new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeZone: 'UTC' }),
   vi: new Intl.DateTimeFormat('vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'UTC' })
 };
 
 function libraryThumbnail(row, title, lang) {
-  if (thumbnails.has(row.ma)) {
-    return `<img class="library-thumbnail" src="/${thumbnailPath(row.ma)}" alt="" loading="lazy" decoding="async">`;
+  if (thumbnails.has(row)) {
+    return `<img class="library-thumbnail" src="/${thumbnails.get(row)}" alt="" loading="lazy" decoding="async">`;
   }
   const topics = (row.questions ?? []).slice(0, 4).map((question) => question.skill).filter(Boolean);
   const pdf = row.tep_pdf || row.pdf_in || row.storage;
