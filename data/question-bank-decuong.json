@@ -1455,6 +1455,38 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "79fa349229b516360a90751ab9be3e004159543d"
+  },
+  "yugexu": {
+   "grade": 6,
+   "title": "Đề khảo sát chất lượng học kì 1 Toán 6 năm 2023-2024 phòng GD&ĐT Vũ Thư",
+   "source": "Phòng GD&ĐT huyện Vũ Thư",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "7c73efab722f785cbfdfa2cb8462accad7e8d92e"
+  },
+  "qt3mkj": {
+   "grade": 6,
+   "title": "Đề kiểm tra học kì 1 Toán 6 năm 2025 – 2026 trường THCS Đỗ Ngọc Du",
+   "source": "TRƯỜNG THCS ĐỖ NGỌC DU",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "5ee4493909024e4b7dfc9d88a108c5b26e0007b7"
+  },
+  "evycj7": {
+   "grade": 6,
+   "title": "Đề khảo sát chất lượng học kì I Toán 6 năm học 2023 - 2024 phòng GD&ĐT Nho Quan",
+   "source": "Phòng GD&ĐT Nho Quan",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "719dcb694693256feea9d349484f7cd02f6469ca"
+  },
+  "qt2iy2": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa kì 1 Toán 6 năm 2024-2025 trường THCS thị trấn Cái Rồng - Quảng Ninh",
+   "source": "Trường THCS thị trấn Cái Rồng - Quảng Ninh",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "63607edade88d089b4487eefc7dc931becfde312"
   }
  },
  "questions": [
@@ -18261,6 +18293,90 @@
    ],
    "answer": "B",
    "solution": "Chiều dài sợi dây là 9 : 0,75 = 12 mét.",
+   "variant": false
+  },
+  {
+   "code": "yugexu",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tập hợp các số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chọn câu sai?",
+   "options": [
+    "$-5 < 0$",
+    "$-6 < 5$",
+    "$-2 < -5$",
+    "$-8 < -6$"
+   ],
+   "answer": "C",
+   "solution": "Vì $2 < 5$ nên $-2 > -5$. Do đó câu C là câu sai.",
+   "variant": false
+  },
+  {
+   "code": "qt3mkj",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/line-symmetry",
+   "skill": "Hình có trục đối xứng. Hình có tâm đối xứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số trục đối xứng của hình thoi là:",
+   "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$"
+   ],
+   "answer": "B",
+   "solution": "Hình thoi có $2$ trục đối xứng là hai đường chéo của nó.",
+   "variant": false
+  },
+  {
+   "code": "evycj7",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/line-symmetry",
+   "skill": "Hình có trục đối xứng. Hình có tâm đối xứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình nào trong các hình sau không có trục đối xứng:",
+   "options": [
+    "Hình tam giác đều",
+    "Hình lục giác đều",
+    "Hình thang cân",
+    "Hình bình hành"
+   ],
+   "answer": "D",
+   "solution": "Hình bình hành tổng quát không có trục đối xứng (nó chỉ có tâm đối xứng).",
+   "variant": false
+  },
+  {
+   "code": "qt2iy2",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào là hợp số?",
+   "options": [
+    "$24$",
+    "$19$",
+    "$23$",
+    "$29$"
+   ],
+   "answer": "A",
+   "solution": "Số $24$ ngoài $1$ và $24$ còn có các ước khác như $2, 3, 4, 6, 8, 12$ nên $24$ là hợp số. Các số $19, 23, 29$ đều là các số nguyên tố.",
    "variant": false
   }
  ]

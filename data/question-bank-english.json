@@ -53990,6 +53990,18 @@
     "af74fb911e3b0b5c5ee67943": {"source":"[[LM0]]Biết [[LM1]]% của một sợi dây là [[LM2]] mét thì sợi dây có chiều dài là[[LM3]]\n","en":"[[LM0]]If [[LM1]]% of a rope is [[LM2]] metres long, what is the full length of the rope?[[LM3]]\n"},
     "ce14ac0c9fcaaa72b71551ad": {"source":"[[LM0]][[LM1]] mét.[[LM2]]\n","en":"[[LM0]][[LM1]] metres.[[LM2]]\n"},
     "62a5fa5addbef2ec03d37f7e": {"source":"[[LM0]][[LM1]]mét.[[LM2]]\n","en":"[[LM0]][[LM1]] metres.[[LM2]]\n"},
-    "f20da768c1c2cb4f14ccfae6": {"source":"[[LM0]]Chiều dài sợi dây là [[LM1]] : [[LM2]] = [[LM3]] mét.[[LM4]]\n","en":"[[LM0]]The full length is [[LM1]] ÷ [[LM2]] = [[LM3]] metres.[[LM4]]\n"}
+    "f20da768c1c2cb4f14ccfae6": {"source":"[[LM0]]Chiều dài sợi dây là [[LM1]] : [[LM2]] = [[LM3]] mét.[[LM4]]\n","en":"[[LM0]]The full length is [[LM1]] ÷ [[LM2]] = [[LM3]] metres.[[LM4]]\n"},
+    "fca1f7f1abec43d41a1ce90c": {"source":"Đề khảo sát chất lượng học kì [[LMONE0]] Toán [[LM1]] năm [[LM2]]-[[LM3]] phòng GD&ĐT Vũ Thư","en":"Grade [[LM1]] semester [[LMONE0]] mathematics survey exam, [[LM2]]–[[LM3]], Vu Thu Education Office"},
+    "bb16f6638a38d357a8cc18b5": {"source":"Đề kiểm tra học kì [[LMONE0]] Toán [[LM1]] năm [[LM2]] – [[LM3]] trường THCS Đỗ Ngọc Du","en":"Grade [[LM1]] semester [[LMONE0]] mathematics exam, [[LM2]]–[[LM3]], Do Ngoc Du Secondary School"},
+    "e2cda9904bd6a47e839e66e5": {"source":"Đề khảo sát chất lượng học kì I Toán [[LM0]] năm học [[LM1]] - [[LM2]] phòng GD&ĐT Nho Quan","en":"Grade [[LM0]] semester I mathematics survey exam, [[LM1]]–[[LM2]], Nho Quan Education Office"},
+    "40046c39684bf510c5f0879c": {"source":"Đề kiểm tra giữa kì [[LMONE0]] Toán [[LM1]] năm [[LM2]]-[[LM3]] trường THCS thị trấn Cái Rồng - Quảng Ninh","en":"Grade [[LM1]] midterm [[LMONE0]] mathematics exam, [[LM2]]–[[LM3]], Cai Rong Town Secondary School, Quang Ninh"},
+    "b32c33f063b38d778817a3d8": {"source":"[[LM0]]Chọn câu sai?[[LM1]]\n","en":"[[LM0]]Which statement is false?[[LM1]]\n"},
+    "cfc87c298b937524c66b9ee3": {"source":"[[LM0]]Vì [[LM1]] nên [[LM2]]. Do đó câu C là câu sai.[[LM3]]\n","en":"[[LM0]]Since [[LM1]], we have [[LM2]]. Therefore statement C is false.[[LM3]]\n"},
+    "8d209d933439cd94b47ecf79": {"source":"[[LM0]]Số trục đối xứng của hình thoi là:[[LM1]]\n","en":"[[LM0]]How many axes of symmetry does a rhombus have?[[LM1]]\n"},
+    "07c6891af7eac353b4c18f32": {"source":"[[LM0]]Hình thoi có [[LM1]] trục đối xứng là hai đường chéo của nó.[[LM2]]\n","en":"[[LM0]]A rhombus has [[LM1]] axes of symmetry: its two diagonals.[[LM2]]\n"},
+    "75277b8022cfe9e1951171d7": {"source":"[[LM0]]Hình nào trong các hình sau không có trục đối xứng:[[LM1]]\n","en":"[[LM0]]Which of the following shapes has no axis of symmetry?[[LM1]]\n"},
+    "733db2980b3a62691b702edf": {"source":"[[LM0]]Hình bình hành tổng quát không có trục đối xứng (nó chỉ có tâm đối xứng).[[LM1]]\n","en":"[[LM0]]A general parallelogram has no axis of symmetry; it has only a centre of symmetry.[[LM1]]\n"},
+    "28a7f2708780faaa077d5a23": {"source":"[[LM0]]Trong các số sau, số nào là hợp số?[[LM1]]\n","en":"[[LM0]]Which of the following numbers is composite?[[LM1]]\n"},
+    "8d9e1c4c357552c110d722ef": {"source":"[[LM0]]Số [[LM1]] ngoài [[LMONE2]] và [[LM3]] còn có các ước khác như [[LM4]] nên [[LM5]] là hợp số. Các số [[LM6]] đều là các số nguyên tố.[[LM7]]\n","en":"[[LM0]]Besides [[LMONE2]] and [[LM3]], the number [[LM1]] has other divisors such as [[LM4]], so [[LM5]] is composite. The numbers [[LM6]] are all prime.[[LM7]]\n"}
   }
 }
