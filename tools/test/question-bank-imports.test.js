@@ -1,0 +1,37 @@
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const archive = require('../../data/question-bank-archive.json');
+const worksheets = require('../../data/question-bank-package.json');
+const materials = require('../../data/question-bank-tailieu.json');
+
+test('prose after an imported Markdown table starts outside the final row', () => {
+  for (const bank of [archive, worksheets, materials]) {
+    for (const q of bank.questions) {
+      for (const field of ['prompt', 'solution']) {
+        const text = q[field] || '';
+        if (!/^\|\s*:?-{3,}:?\s*\|/m.test(text)) continue;
+        assert.doesNotMatch(text, /^\|[^\n]*\|\r?\n(?=[^|\s])/m, q.code + '#' + q.anchor + ' ' + field);
+      }
+    }
+  }
+});
+
+test('imported worksheets include the reasoning after the question', () => {
+  for (const q of worksheets.questions) {
+    assert.notEqual(q.solution.trim(), q.prompt.trim(), q.code + '#' + q.anchor);
+    assert.doesNotMatch(q.solution.trim(), /\bLời giải\s*[:.]?$/i, q.code + '#' + q.anchor);
+  }
+});
+
+test('a solution does not include another numbered question or a second short answer', () => {
+  for (const q of archive.questions) {
+    const ref = q.code + '#' + q.anchor;
+    assert.doesNotMatch(q.solution, /(?:^|\n)\s*Câu\s+\d+\s*:/u, ref);
+    if (q.type === 'sa') {
+      const keys = q.solution.match(/(?:^|\n)\s*(?:Trả lời|Đáp số|Đáp án)\s*:/giu) || [];
+      assert.ok(keys.length <= 1, ref);
+    }
+  }
+});

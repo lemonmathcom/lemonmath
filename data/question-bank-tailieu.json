@@ -43628,7 +43628,7 @@
       "levels": [
         "NB"
       ],
-      "prompt": "Các dụng cụ y tế được cung cấp hỗ trợ y tế dự phòng cho khu cách ly do dịch Covid – 19 tại quận 7 được ghi trong bảng sau:\n| Tên dụng cụ y tế | Khẩu trang (thùng) | Kính bảo hộ (cái) | Bộ đồ phòng chống bảo hộ (bộ) | Thuốc xịt khuẩn (thùng) |\n|---|---|---|---|---|\n| Số lượng | 40 | A | -76 | 35 |\nThông tin không hợp lí của bảng dữ liệu là:",
+      "prompt": "Các dụng cụ y tế được cung cấp hỗ trợ y tế dự phòng cho khu cách ly do dịch Covid – 19 tại quận 7 được ghi trong bảng sau:\n| Tên dụng cụ y tế | Khẩu trang (thùng) | Kính bảo hộ (cái) | Bộ đồ phòng chống bảo hộ (bộ) | Thuốc xịt khuẩn (thùng) |\n|---|---|---|---|---|\n| Số lượng | 40 | A | -76 | 35 |\n\nThông tin không hợp lí của bảng dữ liệu là:",
       "options": [
         "$40$",
         "$A$",
@@ -43772,7 +43772,7 @@
       "levels": [
         "NB"
       ],
-      "prompt": "Số lượng sách quyên góp được của các tổ lớp 8A được ghi trong bảng sau:\n| Tổ | Tổ 1 | Tổ 2 | Tổ 3 | Tổ 4 |\n|---|---|---|---|---|\n| Số quyển sách | 25 | $-12$ | 30 | $x$ |\nThông tin không hợp lí trong bảng dữ liệu trên là:",
+      "prompt": "Số lượng sách quyên góp được của các tổ lớp 8A được ghi trong bảng sau:\n| Tổ | Tổ 1 | Tổ 2 | Tổ 3 | Tổ 4 |\n|---|---|---|---|---|\n| Số quyển sách | 25 | $-12$ | 30 | $x$ |\n\nThông tin không hợp lí trong bảng dữ liệu trên là:",
       "options": [
         "$25$",
         "$-12$",
@@ -43815,7 +43815,7 @@
       "levels": [
         "TH"
       ],
-      "prompt": "Bảng thống kê sau cho biết tỉ số phần trăm học sinh lựa chọn đối với ba hãng ba lô học sinh:\n| Hãng ba lô | Tỉ số phần trăm |\n|---|---|\n| M | $18\\%$ |\n| N | $22\\%$ |\n| P | $60\\%$ |\nXét tính hợp lí của các quảng cáo sau đây đối với nhãn hiệu ba lô P:\na) Được $100\\%$ học sinh yêu thích.\nb) Là nhãn hiệu ba lô được học sinh ưa chuộng nhất.",
+      "prompt": "Bảng thống kê sau cho biết tỉ số phần trăm học sinh lựa chọn đối với ba hãng ba lô học sinh:\n| Hãng ba lô | Tỉ số phần trăm |\n|---|---|\n| M | $18\\%$ |\n| N | $22\\%$ |\n| P | $60\\%$ |\n\nXét tính hợp lí của các quảng cáo sau đây đối với nhãn hiệu ba lô P:\na) Được $100\\%$ học sinh yêu thích.\nb) Là nhãn hiệu ba lô được học sinh ưa chuộng nhất.",
       "options": [],
       "answer": "a) Không hợp lí; b) Hợp lí.",
       "solution": "a) Không hợp lí vì chỉ có $60\\%$ học sinh chọn hãng P, vẫn còn $40\\%$ học sinh chọn hãng M và N.\nb) Hợp lí vì hãng P chiếm tỉ lệ lựa chọn cao nhất ($60\\%$).",
@@ -43834,7 +43834,7 @@
       "levels": [
         "TH"
       ],
-      "prompt": "Cho bảng số liệu về kết quả khảo sát mức độ yêu thích môn Toán của 40 học sinh lớp 8A:\n| Mức độ | Rất thích | Thích | Bình thường | Không thích |\n|---|---|---|---|---|\n| Số học sinh | 10 | 20 | 8 | 2 |\na) Nêu cách vẽ biểu đồ cột biểu diễn bảng số liệu trên.\nb) Tính tỉ lệ phần trăm của từng trường hợp: Rất thích, Thích, Bình thường.",
+      "prompt": "Cho bảng số liệu về kết quả khảo sát mức độ yêu thích môn Toán của 40 học sinh lớp 8A:\n| Mức độ | Rất thích | Thích | Bình thường | Không thích |\n|---|---|---|---|---|\n| Số học sinh | 10 | 20 | 8 | 2 |\n\na) Nêu cách vẽ biểu đồ cột biểu diễn bảng số liệu trên.\nb) Tính tỉ lệ phần trăm của từng trường hợp: Rất thích, Thích, Bình thường.",
       "options": [],
       "answer": "a) Biểu đồ cột gồm 4 cột chiều cao 10, 20, 8, 2; b) Rất thích: $25\\%$, Thích: $50\\%$, Bình thường: $20\\%$.",
       "solution": "a) Trục ngang ghi các mức độ yêu thích, trục đứng ghi số học sinh, vẽ 4 cột cách đều có chiều cao lần lượt là $10; 20; 8; 2$.\nb) Tổng số học sinh: $10 + 20 + 8 + 2 = 40$.\n- Rất thích chiếm: $\\frac{10}{40} \\cdot 100\\% = 25\\%$.\n- Thích chiếm: $\\frac{20}{40} \\cdot 100\\% = 50\\%$.\n- Bình thường chiếm: $\\frac{8}{40} \\cdot 100\\% = 20\\%$.",
@@ -43856,7 +43856,7 @@
       "prompt": "Tỉ lệ xuất khẩu các mặt hàng nông sản chủ lực của một doanh nghiệp trong năm qua được thống kê như sau: Cà phê chiếm $40\\%$, Hồ tiêu chiếm $25\\%$, Điều chiếm $20\\%$, Nông sản khác chiếm $15\\%$.\na) Lập bảng thống kê biểu diễn tỉ lệ phần trăm các mặt hàng trên.\nb) Mặt hàng nào chiếm tỉ lệ cao nhất và thấp nhất, chiếm bao nhiêu phần trăm?\nc) Biết tổng sản lượng xuất khẩu là $4,8$ nghìn tấn. Tính khối lượng hồ tiêu doanh nghiệp đã xuất khẩu.",
       "options": [],
       "answer": "a) Bảng thống kê tỉ lệ 4 mặt hàng; b) Cao nhất: Cà phê (40%), thấp nhất: Nông sản khác (15%); c) $1,2$ nghìn tấn.",
-      "solution": "a) Bảng thống kê:\n| Mặt hàng | Cà phê | Hồ tiêu | Điều | Nông sản khác |\n|---|---|---|---|---|\n| Tỉ lệ phần trăm | $40\\%$ | $25\\%$ | $20\\%$ | $15\\%$ |\nb) Mặt hàng chiếm tỉ lệ cao nhất là Cà phê ($40\\%$) và thấp nhất là Nông sản khác ($15\\%$). \nc) Khối lượng hồ tiêu xuất khẩu là: $4,8 \\cdot 25\\% = 1,2$ (nghìn tấn).",
+      "solution": "a) Bảng thống kê:\n| Mặt hàng | Cà phê | Hồ tiêu | Điều | Nông sản khác |\n|---|---|---|---|---|\n| Tỉ lệ phần trăm | $40\\%$ | $25\\%$ | $20\\%$ | $15\\%$ |\n\nb) Mặt hàng chiếm tỉ lệ cao nhất là Cà phê ($40\\%$) và thấp nhất là Nông sản khác ($15\\%$). \nc) Khối lượng hồ tiêu xuất khẩu là: $4,8 \\cdot 25\\% = 1,2$ (nghìn tấn).",
       "variant": true,
       "importId": "LM-69549a0580",
       "variantOf": "LM-b95c71739a",
@@ -43872,7 +43872,7 @@
       "levels": [
         "TH"
       ],
-      "prompt": "Bảng thống kê sau cho biết sự lựa chọn của 100 học sinh về bốn nhãn hiệu vở viết:\n| Nhãn hiệu vở | Số học sinh |\n|---|---|\n| X | 12 |\n| Y | 68 |\n| Z | 15 |\n| T | 5 |\nXét tính hợp lý của các quảng cáo sau đây đối với nhãn hiệu vở Y:\na) Được tất cả học sinh tin dùng.\nb) Là sự lựa chọn phổ biến nhất của học sinh.",
+      "prompt": "Bảng thống kê sau cho biết sự lựa chọn của 100 học sinh về bốn nhãn hiệu vở viết:\n| Nhãn hiệu vở | Số học sinh |\n|---|---|\n| X | 12 |\n| Y | 68 |\n| Z | 15 |\n| T | 5 |\n\nXét tính hợp lý của các quảng cáo sau đây đối với nhãn hiệu vở Y:\na) Được tất cả học sinh tin dùng.\nb) Là sự lựa chọn phổ biến nhất của học sinh.",
       "options": [],
       "answer": "a) Không hợp lí; b) Hợp lí.",
       "solution": "a) Không hợp lí vì chỉ có $68$ trên $100$ học sinh chọn nhãn hiệu Y, vẫn còn $32$ học sinh chọn các nhãn hiệu khác.\nb) Hợp lí vì nhãn hiệu Y có số học sinh lựa chọn nhiều nhất ($68$ học sinh, chiếm $68\\%$).",
@@ -43948,7 +43948,7 @@
       "levels": [
         "TH"
       ],
-      "prompt": "Kết quả xếp loại học lực cuối kì của lớp 8A ở một trường THCS chỉ gồm: Giỏi, Khá và Đạt được cho trong bảng thống kê dưới đây:\n| Xếp loại | Giỏi | Khá | Đạt |\n|---|---|---|---|\n| Tỉ lệ | $35\\%$ | $45\\%$ | $x\\%$ |\na) Xếp loại học lực nào thấp nhất và chiếm tỉ lệ bao nhiêu phần trăm?\nb) Hãy lựa chọn và vẽ biểu đồ thích hợp biểu diễn các dữ liệu ở bảng thống kê trên.",
+      "prompt": "Kết quả xếp loại học lực cuối kì của lớp 8A ở một trường THCS chỉ gồm: Giỏi, Khá và Đạt được cho trong bảng thống kê dưới đây:\n| Xếp loại | Giỏi | Khá | Đạt |\n|---|---|---|---|\n| Tỉ lệ | $35\\%$ | $45\\%$ | $x\\%$ |\n\na) Xếp loại học lực nào thấp nhất và chiếm tỉ lệ bao nhiêu phần trăm?\nb) Hãy lựa chọn và vẽ biểu đồ thích hợp biểu diễn các dữ liệu ở bảng thống kê trên.",
       "options": [],
       "answer": "a) Xếp loại Đạt thấp nhất, chiếm $20\\%$; b) Biểu đồ hình quạt tròn (hoặc biểu đồ cột).",
       "solution": "a) Tổng tỉ lệ phần trăm của ba loại học lực là $100\\%$ nên:\n$x\\% = 100\\% - (35\\% + 45\\%) = 20\\%$.\nVậy xếp loại học lực Đạt có tỉ lệ thấp nhất và chiếm $20\\%$.\nb) Vì bảng thống kê biểu diễn tỉ lệ phần trăm các thành phần trong một tổng thể nên biểu đồ hình quạt tròn là thích hợp nhất (vẽ hình tròn chia thành 3 hình quạt có góc ở tâm lần lượt là $35\\% \\cdot 360^{\\circ} = 126^{\\circ}$, $45\\% \\cdot 360^{\\circ} = 162^{\\circ}$, $20\\% \\cdot 360^{\\circ} = 72^{\\circ}$).",
@@ -43967,7 +43967,7 @@
       "levels": [
         "TH"
       ],
-      "prompt": "Bảng thống kê sau cho biết sự lựa chọn của 100 học sinh về bốn nhãn hiệu bút bi:\n| Nhãn hiệu bút bi | Số học sinh |\n|---|---|\n| A | 10 |\n| B | 5 |\n| C | 13 |\n| D | 72 |\nXét tính hợp lý của các quảng cáo sau đây đối với nhãn hiệu bút bi D:\na) Là sự lựa chọn của mọi học sinh.\nb) Là sự lựa chọn hàng đầu của học sinh.",
+      "prompt": "Bảng thống kê sau cho biết sự lựa chọn của 100 học sinh về bốn nhãn hiệu bút bi:\n| Nhãn hiệu bút bi | Số học sinh |\n|---|---|\n| A | 10 |\n| B | 5 |\n| C | 13 |\n| D | 72 |\n\nXét tính hợp lý của các quảng cáo sau đây đối với nhãn hiệu bút bi D:\na) Là sự lựa chọn của mọi học sinh.\nb) Là sự lựa chọn hàng đầu của học sinh.",
       "options": [],
       "answer": "a) Không hợp lí; b) Hợp lí.",
       "solution": "a) Quảng cáo không hợp lí vì trong 100 học sinh khảo sát chỉ có 72 học sinh chọn nhãn hiệu D (vẫn còn 28 học sinh chọn nhãn hiệu A, B, C) nên không phải là sự lựa chọn của mọi học sinh.\nb) Quảng cáo hợp lí vì số học sinh chọn nhãn hiệu D là $72$ (chiếm $72\\%$), cao hơn hẳn so với các nhãn hiệu còn lại.",
@@ -44024,7 +44024,7 @@
       "levels": [
         "TH"
       ],
-      "prompt": "Cho bảng số liệu về chất lượng đánh giá sản phẩm của khách hàng của một cửa hàng bán đồ điện tử:\n| Đánh giá | Rất tốt | Tốt | Trung bình | Không tốt |\n|---|---|---|---|---|\n| Số lượng | 6 | 30 | 10 | 4 |\na) Vẽ biểu đồ cột để biểu diễn số liệu trên.\nb) Hãy tính xem với đánh giá rất tốt, tốt, trung bình, mỗi trường hợp chiếm bao nhiêu $\\%$?",
+      "prompt": "Cho bảng số liệu về chất lượng đánh giá sản phẩm của khách hàng của một cửa hàng bán đồ điện tử:\n| Đánh giá | Rất tốt | Tốt | Trung bình | Không tốt |\n|---|---|---|---|---|\n| Số lượng | 6 | 30 | 10 | 4 |\n\na) Vẽ biểu đồ cột để biểu diễn số liệu trên.\nb) Hãy tính xem với đánh giá rất tốt, tốt, trung bình, mỗi trường hợp chiếm bao nhiêu $\\%$?",
       "options": [],
       "answer": "a) Biểu đồ cột gồm 4 cột tương ứng 4 mức đánh giá với chiều cao 6, 30, 10, 4; b) Rất tốt: $12\\%$, Tốt: $60\\%$, Trung bình: $20\\%$.",
       "solution": "a) Vẽ hệ trục tọa độ: trục ngang biểu diễn các mức đánh giá (Rất tốt, Tốt, Trung bình, Không tốt), trục đứng biểu diễn số lượng khách hàng; dựng các cột có độ rộng bằng nhau và chiều cao lần lượt là $6; 30; 10; 4$.\nb) Tổng số lượt đánh giá là: $6 + 30 + 10 + 4 = 50$ (lượt).\n- Đánh giá Rất tốt chiếm: $\\frac{6}{50} \\cdot 100\\% = 12\\%$.\n- Đánh giá Tốt chiếm: $\\frac{30}{50} \\cdot 100\\% = 60\\%$.\n- Đánh giá Trung bình chiếm: $\\frac{10}{50} \\cdot 100\\% = 20\\%$.",
@@ -44062,7 +44062,7 @@
       "levels": [
         "TH"
       ],
-      "prompt": "Kết quả xếp loại hạnh kiểm cuối kì của lớp 8B chỉ gồm: Tốt, Khá và Đạt được cho trong bảng sau:\n| Xếp loại | Tốt | Khá | Đạt |\n|---|---|---|---|\n| Tỉ lệ | $60\\%$ | $30\\%$ | $x\\%$ |\na) Xếp loại hạnh kiểm nào chiếm tỉ lệ thấp nhất và bằng bao nhiêu phần trăm?\nb) Hãy lựa chọn loại biểu đồ thích hợp nhất để biểu diễn các dữ liệu trên và nêu số đo góc ở tâm của từng hình quạt.",
+      "prompt": "Kết quả xếp loại hạnh kiểm cuối kì của lớp 8B chỉ gồm: Tốt, Khá và Đạt được cho trong bảng sau:\n| Xếp loại | Tốt | Khá | Đạt |\n|---|---|---|---|\n| Tỉ lệ | $60\\%$ | $30\\%$ | $x\\%$ |\n\na) Xếp loại hạnh kiểm nào chiếm tỉ lệ thấp nhất và bằng bao nhiêu phần trăm?\nb) Hãy lựa chọn loại biểu đồ thích hợp nhất để biểu diễn các dữ liệu trên và nêu số đo góc ở tâm của từng hình quạt.",
       "options": [],
       "answer": "a) Xếp loại Đạt thấp nhất, chiếm $10\\%$; b) Biểu đồ hình quạt tròn với các góc ở tâm $216^{\\circ}$, $108^{\\circ}$, $36^{\\circ}$.",
       "solution": "a) Ta có $x\\% = 100\\% - (60\\% + 30\\%) = 10\\%$. Vậy xếp loại Đạt chiếm tỉ lệ thấp nhất ($10\\%$). \nb) Nên chọn biểu đồ hình quạt tròn. Số đo góc ở tâm tương ứng: Tốt là $60\\% \\cdot 360^{\\circ} = 216^{\\circ}$; Khá là $30\\% \\cdot 360^{\\circ} = 108^{\\circ}$; Đạt là $10\\% \\cdot 360^{\\circ} = 36^{\\circ}$.",
@@ -44081,7 +44081,7 @@
       "levels": [
         "TH"
       ],
-      "prompt": "Bảng thống kê sau cho biết tỉ số phần trăm học sinh lựa chọn đối với ba hãng giày:\n| Hãng giày | Tỉ số phần trăm |\n|---|---|\n| A | $25\\%$ |\n| B | $55\\%$ |\n| C | $20\\%$ |\nXét tính hợp lí của các quảng cáo sau đây đối với nhãn hiệu giày B:\na) Là sự lựa chọn của mọi học sinh.\nb) Là sự lựa chọn hàng đầu của học sinh.",
+      "prompt": "Bảng thống kê sau cho biết tỉ số phần trăm học sinh lựa chọn đối với ba hãng giày:\n| Hãng giày | Tỉ số phần trăm |\n|---|---|\n| A | $25\\%$ |\n| B | $55\\%$ |\n| C | $20\\%$ |\n\nXét tính hợp lí của các quảng cáo sau đây đối với nhãn hiệu giày B:\na) Là sự lựa chọn của mọi học sinh.\nb) Là sự lựa chọn hàng đầu của học sinh.",
       "options": [],
       "answer": "a) Không hợp lí; b) Hợp lí.",
       "solution": "a) Quảng cáo không hợp lí vì hãng giày B chỉ chiếm $55\\%$ số học sinh lựa chọn (vẫn còn $45\\%$ học sinh chọn hãng A hoặc hãng C) nên không phải là sự lựa chọn của mọi học sinh.\nb) Quảng cáo hợp lí vì tỉ lệ học sinh lựa chọn hãng B là $55\\%$, cao nhất trong ba hãng giày.",
