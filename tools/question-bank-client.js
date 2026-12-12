@@ -48,6 +48,11 @@
   const templateFeedback = suggestForm?.querySelector('[data-qb-suggest-template-feedback]');
   const importTemplateButton = suggestForm?.querySelector('[data-qb-suggest-import-template]');
   const exportTemplateButton = suggestForm?.querySelector('[data-qb-suggest-export-template]');
+  const shareTemplateButton = suggestForm?.querySelector('[data-qb-share-template]');
+  const templateLinkField = suggestForm?.querySelector('[data-qb-template-link]');
+  const templateLinkUrl = suggestForm?.querySelector('[data-qb-template-link-url]');
+  const sharedTemplate = suggestForm?.querySelector('[data-qb-shared-template]');
+  const sharedTemplateName = suggestForm?.querySelector('[data-qb-shared-template-name]');
   const templateFile = suggestForm?.querySelector('[data-qb-suggest-template-file]');
   const templateConflict = suggestForm?.querySelector('[data-qb-suggest-template-conflict]');
   const printDialog = root.querySelector('.qb-print-dialog');
@@ -93,6 +98,8 @@
   const templateFormat = 'lemonmath-worksheet-template';
   const templateVersion = 1;
   const maxTemplateFileBytes = 16 * 1024;
+  const templateHash = '#mau-phieu=';
+  const filterKey = 'lm-qb-filters-v1';
   const shareHash = '#phieu-nhap=';
   const studentHash = '#dap-an-phieu=';
   const compressedShare = 'z1.';
@@ -912,13 +919,18 @@
     }
   }
 
+  function decodeLinkBytes(encoded, limit) {
+    if (encoded.length > Math.ceil(limit * 4 / 3) || !/^[A-Za-z0-9_-]+$/.test(encoded)) return null;
+    const data = atob(encoded.replace(/-/g, '+').replace(/_/g, '/'));
+    return Uint8Array.from(data, (byte) => byte.charCodeAt(0));
+  }
+
   async function decodeSharedDraft(value) {
     const compressed = value.startsWith(compressedShare);
     const encoded = compressed ? value.slice(compressedShare.length) : value;
-    if (encoded.length > Math.ceil(maxDraftFileBytes * 4 / 3) || !/^[A-Za-z0-9_-]+$/.test(encoded)) return null;
     try {
-      const data = atob(encoded.replace(/-/g, '+').replace(/_/g, '/'));
-      const bytes = Uint8Array.from(data, (byte) => byte.charCodeAt(0));
+      const bytes = decodeLinkBytes(encoded, maxDraftFileBytes);
+      if (!bytes) return null;
       const json = compressed ? await readCompressedDraft(bytes) : new TextDecoder('utf-8', { fatal: true }).decode(bytes);
       const payload = JSON.parse(json);
       if (knownDraftFormat(payload?.format) && payload.version === draftVersion && validDraft(payload.draft)) return payload.draft;
@@ -1246,6 +1258,9 @@
     if (!suggestTemplate) return;
     suggestTemplate.value = key;
     if (exportTemplateButton) exportTemplateButton.disabled = !suggestTemplate.value;
+    if (shareTemplateButton) shareTemplateButton.disabled = !suggestTemplate.value;
+    if (templateLinkField) templateLinkField.hidden = true;
+    if (key) dismissSharedTemplate();
   }
 
   function refreshSuggestionTemplates(selected = suggestTemplate?.value) {
@@ -1319,7 +1334,7 @@
     fillSuggestionTemplate(template);
   }
 
-  function fillSuggestionTemplate(template) {
+  function fillSuggestionTemplate(template, update = true) {
     if (!template) {
       refreshSuggestionTemplates('');
       setFeedback(templateFeedback, T.suggest.templateMissing);
@@ -1331,10 +1346,10 @@
     templateName.value = '';
     templateSaveDetails.open = false;
     suggestMode.value = 'custom';
-    updateSuggestionMode();
+    if (update) updateSuggestionMode();
   }
 
-  function exportSuggestionTemplate() {
+  function selectedTemplatePayload() {
     clearTemplateConflict();
     let template;
     try {
@@ -1348,12 +1363,78 @@
       setFeedback(templateFeedback, T.suggest.templateMissing);
       return;
     }
-    const contents = JSON.stringify({
-      format: templateFormat, version: templateVersion, template: suggestionTemplateRecord(template)
-    }, null, 2) + '\n';
+    return { format: templateFormat, version: templateVersion, template: suggestionTemplateRecord(template) };
+  }
+
+  function exportSuggestionTemplate() {
+    const payload = selectedTemplatePayload();
+    if (!payload) return;
+    const { template } = payload;
+    const contents = JSON.stringify(payload, null, 2) + '\n';
     downloadFile(new Blob([contents], { type: 'application/json;charset=utf-8' }),
       draftFilename({ title: template.name }, 'mau-phieu', 'json'), suggestDialog);
     setFeedback(templateFeedback, suggestionText('templateExported', { name: template.name }));
+  }
+
+  async function shareSuggestionTemplate() {
+    const payload = selectedTemplatePayload();
+    if (!payload) return;
+    const link = shareLink(new TextEncoder().encode(JSON.stringify(payload)), templateHash);
+    const feedback = templateLinkField.querySelector('[data-qb-template-link-status]');
+    setFeedback(templateFeedback, '');
+    setFeedback(feedback, '');
+    templateLinkUrl.value = link;
+    templateLinkField.hidden = false;
+    const visible = () => suggestDialog.open && !templateLinkField.hidden && templateLinkUrl.value === link;
+    try {
+      await navigator.clipboard.writeText(link);
+      if (visible()) setFeedback(feedback, suggestionText('linkCopied', { name: payload.template.name }));
+    } catch {
+      if (!visible()) return;
+      templateLinkUrl.focus();
+      templateLinkUrl.select();
+      setFeedback(feedback, T.suggest.linkManual);
+    }
+  }
+
+  function readLinkedTemplate(encoded) {
+    try {
+      const bytes = decodeLinkBytes(encoded, maxTemplateFileBytes);
+      if (!bytes) return null;
+      const payload = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+      if (payload?.format !== templateFormat || payload.version !== templateVersion) return null;
+      const { types, levels } = payload.template || {};
+      if (!Object.keys(T.types).every((key) => types?.[key] !== undefined) ||
+          !Object.keys(T.levels).every((key) => levels?.[key] !== undefined)) return null;
+      return normalizeSuggestionTemplate(payload.template);
+    } catch {
+      return null;
+    }
+  }
+
+  function dismissSharedTemplate() {
+    if (!sharedTemplate || sharedTemplate.hidden) return;
+    sharedTemplate.hidden = true;
+    if (templateName.value === sharedTemplateName.textContent) templateName.value = '';
+    setFeedback(sharedDraftStatus, '');
+    if (location.hash.startsWith(templateHash)) history.replaceState(history.state, '', location.pathname + location.search);
+  }
+
+  function openLinkedTemplate() {
+    const template = readLinkedTemplate(location.hash.slice(templateHash.length));
+    for (const dialog of [printDialog, draftsDialog, quickDialog, suggestDialog]) {
+      if (dialog?.open) dialog.close();
+    }
+    if (!template) {
+      dismissSharedTemplate();
+      setFeedback(sharedDraftStatus, T.suggest.linkInvalid);
+      return;
+    }
+    // Keep the received template transient until the recipient explicitly saves it.
+    selectSuggestionTemplate('');
+    sharedTemplateName.textContent = template.name;
+    sharedTemplate.hidden = false;
+    openSuggestions(template);
   }
 
   function clearTemplateConflict() {
@@ -1426,6 +1507,7 @@
       return;
     }
     selectSuggestionTemplate('');
+    dismissSharedTemplate();
     clearTemplateConflict();
     setFeedback(templateFeedback, '');
     setFeedback(suggestFeedback, '');
@@ -1456,8 +1538,14 @@
     updateSuggestionMode();
   }
 
-  function openSuggestions() {
+  function openSuggestions(linkedTemplate) {
     cancelDrag();
+    if (sharedTemplate && !sharedTemplate.hidden) {
+      setFeedback(sharedDraftStatus, '');
+      const captions = [T.lesson, T.type, T.level];
+      sharedTemplate.querySelector('[data-qb-shared-filters]').textContent = multiFilters.map((filter, i) =>
+        captions[i] + ' · ' + (filter.summary.title || T.all)).join('  /  ');
+    }
     pendingTemplateFile = null;
     if (importTemplateButton) importTemplateButton.disabled = false;
     const grades = grade.value ? [Number(grade.value)] :
@@ -1469,6 +1557,10 @@
     setFeedback(templateFeedback, '');
     clearTemplateConflict();
     refreshSuggestionTemplates();
+    if (linkedTemplate) {
+      fillSuggestionTemplate(linkedTemplate, false);
+      templateName.value = linkedTemplate.name;
+    }
     updateSuggestionChoices();
     suggestDialog.showModal();
     const body = suggestDialog.querySelector('.qb-suggest-body');
@@ -2100,12 +2192,35 @@
     selectChoices(lesson, values);
   }
 
+  // Shared links carry no filters. A new tab can reuse the recipient's current bank selection.
+  function rememberFilters() {
+    const query = new URLSearchParams();
+    if (grade.value) query.set(grade.name, grade.value);
+    for (const filter of multiFilters) {
+      for (const value of filterValues(filter)) query.append(filter.name, value);
+    }
+    try {
+      localStorage.setItem(filterKey, query.toString());
+    } catch {
+      // The recipient can still choose filters manually when storage is disabled.
+    }
+  }
+
   function readFilters() {
-    const query = new URLSearchParams(location.search);
+    let query = new URLSearchParams(location.search);
+    const explicit = [grade, ...multiFilters].some(({ name }) => query.has(name));
+    if (!explicit && location.hash.startsWith(templateHash)) {
+      try {
+        query = new URLSearchParams(localStorage.getItem(filterKey) || '');
+      } catch {
+        // Start with an unfiltered bank.
+      }
+    }
     grade.value = query.get(grade.name) || '';
     if (grade.selectedIndex < 0) grade.value = '';
     for (const filter of [type, level]) selectChoices(filter, query.getAll(filter.name));
     setLessonOptions(query.getAll(lesson.name));
+    if (explicit) rememberFilters();
     listQuestions();
   }
 
@@ -2118,6 +2233,7 @@
       for (const value of filterValues(filter)) url.searchParams.append(filter.name, value);
     }
     history.replaceState(history.state, '', url);
+    rememberFilters();
     listQuestions();
   }
 
@@ -2136,6 +2252,7 @@
       }
     }
     if (!bank) return;
+    if (!location.hash.startsWith(templateHash)) dismissSharedTemplate();
     if (showStudent) {
       openStudentAnswers();
       return;
@@ -2144,7 +2261,8 @@
       readFilters();
       form.hidden = false;
     }
-    openSharedDraft();
+    if (sharedTemplate && location.hash.startsWith(templateHash)) openLinkedTemplate();
+    else openSharedDraft();
   }
 
   async function loadBank() {
@@ -2235,7 +2353,7 @@
     new ResizeObserver(() => document.body.style.setProperty('--qb-tray-height', `${tray.offsetHeight}px`)).observe(tray);
   }
   if (suggestDialog) {
-    suggestButton.addEventListener('click', openSuggestions);
+    suggestButton.addEventListener('click', () => openSuggestions());
     suggestForm.addEventListener('change', (event) => {
       if (event.target === suggestGrade) updateSuggestionChoices();
       else if (event.target === suggestTemplate) loadSuggestionTemplate();
@@ -2245,11 +2363,24 @@
       clearTemplateConflict();
       setFeedback(templateFeedback, '');
       if (event.target.type !== 'number') return;
+      dismissSharedTemplate();
       selectSuggestionTemplate('');
       updateCustomSuggestion();
     });
     templateForm?.addEventListener('submit', saveSuggestionTemplate);
     exportTemplateButton?.addEventListener('click', exportSuggestionTemplate);
+    shareTemplateButton?.addEventListener('click', shareSuggestionTemplate);
+    templateLinkUrl?.addEventListener('click', () => templateLinkUrl.select());
+    sharedTemplate?.querySelector('[data-qb-template-filters]').addEventListener('click', () => {
+      suggestDialog.close();
+      if (suggestGrade.value && grade.value !== suggestGrade.value) {
+        grade.value = suggestGrade.value;
+        setLessonOptions(filterValues(lesson));
+        updateFilters();
+      }
+      setFeedback(sharedDraftStatus, suggestionText('returnToTemplate', { name: sharedTemplateName.textContent }));
+      grade.focus();
+    });
     importTemplateButton?.addEventListener('click', () => templateFile.click());
     templateFile?.addEventListener('change', importSuggestionTemplate);
     templateConflict?.querySelector('[data-qb-suggest-template-keep]').addEventListener('click', () => {

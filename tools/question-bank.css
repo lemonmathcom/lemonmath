@@ -443,6 +443,20 @@
 }
 .qb-suggest-template-picker select { font-size: 1rem; }
 .qb-template-transfer { display: flex; flex-wrap: wrap; gap: 8px; }
+.qb-suggest-dialog .qb-template-transfer .btn { flex: 1 0 auto; justify-content: center; padding-inline: 10px; }
+.qb-suggest-body [data-qb-template-link] { min-width: 0; }
+.qb-shared-template:not([hidden]) {
+  display: grid;
+  justify-items: start;
+  gap: 5px;
+  padding: 10px 12px;
+  background: var(--surface2);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+.qb-shared-template span { font-size: .85rem; color: var(--muted); }
+.qb-shared-template .btn { font-size: .9rem; }
 .qb-suggest-dialog :is(.qb-template-transfer, .qb-template-conflict) .btn { font-size: .9rem; }
 .qb-template-conflict[hidden] { display: none; }
 .qb-suggest-option {

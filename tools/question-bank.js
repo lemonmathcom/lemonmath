@@ -109,6 +109,12 @@ const questionBankText = {
       templateMissing: 'Không tìm thấy mẫu này trên trình duyệt.',
       templateUnavailable: 'Không truy cập được bộ nhớ của trình duyệt để lưu hoặc mở mẫu.',
       exportTemplate: 'Xuất mẫu', importTemplate: 'Nhập mẫu', templateFile: 'Tệp mẫu JSON',
+      shareTemplate: 'Chia sẻ mẫu', templateLink: 'Link chia sẻ mẫu',
+      linkCopied: 'Đã sao chép link chia sẻ mẫu “{name}”.',
+      linkManual: 'Chọn và sao chép link trong ô Link chia sẻ mẫu.',
+      linkInvalid: 'Link mẫu chưa hợp lệ hoặc đã bị cắt ngắn. Hãy kiểm tra lại link.',
+      sharedTemplate: 'Mẫu được chia sẻ', filterLessons: 'Chọn lớp và bài học',
+      returnToTemplate: 'Sau khi lọc, bấm Gợi ý phiếu để dùng lại mẫu “{name}”.',
       templateExported: 'Đã xuất mẫu “{name}” thành tệp JSON.',
       templateImported: 'Đã nhập mẫu “{name}”. Bấm Dùng bộ này để ghép câu theo bộ lọc.',
       templateFileInvalid: 'Tệp chưa đúng định dạng mẫu Lemonmath hoặc có phân bổ chưa hợp lệ.',
@@ -241,6 +247,12 @@ const questionBankText = {
       templateMissing: 'This template could not be found in this browser.',
       templateUnavailable: 'Browser storage is unavailable for saving or opening templates.',
       exportTemplate: 'Export template', importTemplate: 'Import template', templateFile: 'JSON template file',
+      shareTemplate: 'Share template', templateLink: 'Template share link',
+      linkCopied: 'Copied the share link for “{name}”.',
+      linkManual: 'Select and copy the URL in the template share link field.',
+      linkInvalid: 'This template link is invalid or incomplete. Check the link and try again.',
+      sharedTemplate: 'Shared template', filterLessons: 'Choose grade and lessons',
+      returnToTemplate: 'After filtering, select Worksheet suggestions to use “{name}” again.',
       templateExported: 'Exported “{name}” as a JSON file.',
       templateImported: 'Imported “{name}”. Select Use this set to build from the current filters.',
       templateFileInvalid: 'This file is not a valid Lemonmath template or has an invalid allocation.',
@@ -1033,6 +1045,12 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
       <form>
         <div class="qb-suggest-body">
           <h2 id="qb-suggest-title">${esc(T.suggest.open)}</h2>
+          <section class="qb-shared-template" data-qb-shared-template hidden>
+            <span>${esc(T.suggest.sharedTemplate)}</span>
+            <strong data-qb-shared-template-name></strong>
+            <span data-qb-shared-filters></span>
+            <button class="btn btn-ghost" type="button" data-qb-template-filters>${esc(T.suggest.filterLessons)}</button>
+          </section>
           <p class="qb-status">${esc(T.suggest.filters)}</p>
           <label class="qb-suggest-grade">${esc(T.grade)}
             <select name="grade" required autofocus></select>
@@ -1049,8 +1067,14 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
           <div class="qb-template-transfer">
             <button class="btn btn-ghost" type="button" data-qb-suggest-import-template>${esc(T.suggest.importTemplate)}</button>
             <button class="btn btn-ghost" type="button" data-qb-suggest-export-template disabled>${esc(T.suggest.exportTemplate)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-share-template disabled>${esc(T.suggest.shareTemplate)}</button>
             <input type="file" data-qb-suggest-template-file accept=".json,application/json" aria-label="${esc(T.suggest.templateFile)}" hidden>
           </div>
+          <label class="qb-draft-share" data-qb-template-link hidden>
+            ${esc(T.suggest.templateLink)}
+            <input type="url" data-qb-template-link-url readonly>
+            <span class="qb-status" data-qb-template-link-status role="status"></span>
+          </label>
           <fieldset data-qb-suggest-presets>
             <legend class="sr">${esc(T.suggest.choosePreset)}</legend>
             ${suggestOptions}
