@@ -2575,6 +2575,14 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "0975df16ae5cdace5849eec48e6b323c9a68c819"
+  },
+  "arcnmy": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ II Toán 6 năm 2023–2024, Trường THCS Nguyễn Bỉnh Khiêm, Hà Nội (mã đề 601)",
+   "source": "Trường THCS Nguyễn Bỉnh Khiêm",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "f73429b0d9ac1068b58b7611ad537f2c63f2a2a7"
   }
  },
  "questions": [
@@ -28031,6 +28039,69 @@
    "answer": "A",
    "solution": "Phương trình bậc hai một ẩn có dạng $ax^2 + bx + c = 0$ với $a \\neq 0$. Chỉ có $x^2 + 2x + 1 = 0$ thỏa mãn.",
    "lesson": "g9/quadratic-equations",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "arcnmy",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh",
+   "variant": false,
+   "prompt": "Trong các dữ liệu sau, dữ liệu nào là số liệu?",
+   "options": [
+    "Màu sắc yêu thích của các học sinh trong lớp.",
+    "Quốc tịch của các học sinh trong một trường quốc tế.",
+    "Môn thể thao yêu thích của các học sinh trong khối.",
+    "Số học sinh đeo kính trong một lớp học (đơn vị tính là học sinh)."
+   ],
+   "answer": "D",
+   "solution": "Số học sinh đeo kính là kết quả của phép đếm nên là số liệu. Màu sắc, quốc tịch và môn thể thao yêu thích đều là tên của các nhóm.",
+   "lesson": "g6/data-collection",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "arcnmy",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh",
+   "variant": false,
+   "prompt": "Số học sinh của các lớp khối 6 trong một trường THCS được ghi lại trong bảng dưới đây:\n\n| Lớp | 6A1 | 6A2 | 6A3 | 6A4 | 6A5 | 6A6 | 6A7 | 6A8 |\n|---|---|---|---|---|---|---|---|---|\n| Số học sinh | 43 | 42 | 40 | 44 | 41 | 43 | 42 | 41 |\n\nĐối tượng thống kê là?",
+   "options": [
+    "Số học sinh các lớp khối 6",
+    "Các lớp khối 6",
+    "Số học sinh nam các lớp khối 6",
+    "Các lớp của trường THCS"
+   ],
+   "answer": "B",
+   "solution": "Mỗi lớp từ 6A1 đến 6A8 là một đối tượng được khảo sát. Số học sinh là thông tin được ghi nhận cho từng lớp. Vì vậy, đối tượng thống kê là các lớp khối 6.",
+   "lesson": "g6/data-collection",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "arcnmy",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+   "variant": false,
+   "prompt": "Một hộp chứa có 3 chiếc bút cùng kích cỡ với 3 màu khác nhau: xanh, đỏ, tím. Lấy ngẫu nhiên 1 bút. Tập hợp các kết quả có thể xảy ra đối với màu của chiếc bút lấy ra là:",
+   "options": [
+    "{xanh; đỏ; vàng}",
+    "{xanh; đỏ}",
+    "{xanh; đỏ; tím}",
+    "{đỏ; vàng}"
+   ],
+   "answer": "C",
+   "solution": "Mỗi chiếc bút có một màu khác nhau. Lấy một chiếc bút có thể được màu xanh, đỏ hoặc tím. Tập hợp các kết quả có thể xảy ra là {xanh; đỏ; tím}.",
+   "lesson": "g6/outcomes-and-events",
    "levels": [
     "NB"
    ]
