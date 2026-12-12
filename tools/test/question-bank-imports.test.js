@@ -35,3 +35,16 @@ test('a solution does not include another numbered question or a second short an
     }
   }
 });
+
+test('imported questions have resolved answers and distinct, nonempty choices', () => {
+  for (const bank of [archive, worksheets, materials]) {
+    for (const q of bank.questions) {
+      const ref = q.code + '#' + q.anchor;
+      assert.doesNotMatch(String(q.answer), /CAN_KIEM_TRA/, ref);
+      if (q.type !== 'mc') continue;
+      const choices = q.options.map(option => option.replace(/[\s$]/g, '').replace(/\.$/, ''));
+      assert.ok(choices.every(Boolean), ref);
+      assert.equal(new Set(choices).size, choices.length, ref);
+    }
+  }
+});

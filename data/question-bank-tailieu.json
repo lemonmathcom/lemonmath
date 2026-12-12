@@ -3540,7 +3540,7 @@
       "options": [
         "$\\overrightarrow{Ay},\\overrightarrow{Bx}$",
         "$\\overrightarrow{Ax},\\overrightarrow{By}$",
-        "$\\overrightarrow{Ay},\\overrightarrow{Bx}$",
+        "$\\overrightarrow{Ax},\\overrightarrow{AB}$",
         "$\\overrightarrow{Ax},\\overrightarrow{Ay}$"
       ],
       "answer": "D",
@@ -10568,7 +10568,7 @@
       "options": [
         "$-3/15$",
         "$-1/5$",
-        "$-3/15$",
+        "$-5$",
         "$1/5$"
       ],
       "answer": "B",
@@ -10695,8 +10695,8 @@
       ],
       "prompt": "Tìm $x$: 1) $x/7=5/21$; 2) $x:(8/11)=11/3$; 3) $-9/4-x=-5/12-7/3$; 4) $x/2-(2/3):(4/9)=2/(-5)$; 5) $(4x-1)(5x/4-6)=0$; 6) $(2/5-1\\frac23):x-3/5=2/5$; 7) $2/3+(1/3):(3x)=20\\%$; 8) $(x+1{,}5):3\\frac15=-5/8$; 9) $2(1/2-x)-3(x-1/3)=7/2$; 10) $(3-x)/(5-x)=6/11$; 11) $(x+1)/6=2/x$; 12) $-1/4:(-3/4)+0{,}5<x<7/8-50\\%:(-5/6)$.",
       "options": [],
-      "answer": "1) $5/3$; 2) $8/3$; 3) $1/2$; 4) $11/5$; 5) $x=1/4$ hoặc $24/5$; 6) $-19/15$; 7) CAN_KIEM_TRA; 8) $-7/2$; 9) $-3/10$; 10) $3/5$; 11) $x=3$ hoặc $-4$; 12) $5/6<x<59/40$.",
-      "solution": "Giải từng phương trình bằng phép biến đổi tương đương; câu 5 dùng tính chất tích bằng 0, câu 11 đưa về $x^2+x-12=0$; câu 12 tính hai cận. Riêng câu 7, cách ghi phép chia trong bản quét chưa đủ rõ để chốt đáp án.",
+      "answer": "1) $5/3$. 2) $8/3$. 3) $1/2$. 4) $11/5$. 5) $1/4$ hoặc $24/5$. 6) $-19/15$. 7) $-5/21$. 8) $-7/2$. 9) $-3/10$. 10) $3/5$. 11) $3$ hoặc $-4$. 12) $5/6<x<59/40$.",
+      "solution": "1) $x=7\\cdot5/21=5/3$. 2) $x=(8/11)(11/3)=8/3$. 3) $x=-9/4+5/12+7/3=1/2$. 4) $x/2=3/2-2/5=11/10$, nên $x=11/5$.\n\n5) Một trong hai thừa số bằng không, nên $x=1/4$ hoặc $x=24/5$. 6) Vì $2/5-5/3=-19/15$ và $(-19/15):x=1$, ta có $x=-19/15$.\n\n7) Với $x\\ne0$, ta có $\\dfrac{1}{9x}=\\dfrac15-\\dfrac23=-\\dfrac7{15}$, suy ra $x=-5/21$. 8) $x+1{,}5=(-5/8)(16/5)=-2$, nên $x=-7/2$.\n\n9) $2-5x=7/2$ cho $x=-3/10$. 10) Với $x\\ne5$, ta có $33-11x=30-6x$, nên $x=3/5$. 11) Với $x\\ne0$, ta có $(x-3)(x+4)=0$, nên $x=3$ hoặc $x=-4$. 12) Hai cận là $1/3+1/2=5/6$ và $7/8+3/5=59/40$.",
       "variant": false,
       "importId": "LM-1d6d35ae7a",
       "variantOf": "",
@@ -10863,7 +10863,7 @@
       "prompt": "Sắp xếp $\\frac{31}{48},\\frac{30}{49},\\frac{31}{49}$ theo thứ tự tăng dần.",
       "options": [
         "$31/48;31/49;30/49$",
-        "$31/48;31/49;30/49$",
+        "$30/49;31/48;31/49$",
         "$30/49;31/49;31/48$",
         "$31/48;30/49;31/49$"
       ],
@@ -10999,10 +10999,10 @@
         "Hỗn số gồm phần nguyên và phần phân số.",
         "Có thể đổi phân số lớn hơn 1 thành hỗn số bằng cách chia tử cho mẫu.",
         "Số đối của một hỗn số vẫn là một hỗn số.",
-        "Muốn đổi hỗn số thành phân số, lấy mẫu nhân phần nguyên rồi cộng tử."
+        "Để đổi một hỗn số dương thành phân số, ta nhân phần nguyên với mẫu rồi trừ tử, giữ nguyên mẫu."
       ],
       "answer": "D",
-      "solution": "Đổi hỗn số thành phân số bằng mẫu nhân phần nguyên cộng tử; do đó D nêu sai quy tắc.",
+      "solution": "Với $a,b,c$ nguyên dương và $b<c$, ta có $a\\dfrac bc=\\dfrac{ac+b}{c}$. Phải cộng tử số vào tích của phần nguyên và mẫu số. Mệnh đề D dùng phép trừ nên sai.",
       "variant": true,
       "importId": "LM-388d7759bd",
       "variantOf": "LM-2ad7d0c74b",
@@ -15239,8 +15239,8 @@
       ],
       "prompt": "Tìm số tự nhiên $x$: a) $48\\mid x$ và $6\\le x<20$; b) $8\\mid x$ và $24<x\\le48$; c) $168\\mid x, 240\\mid x, 312\\mid x$ và $x>10$; d) $12\\mid x,15\\mid x,18\\mid x$ và $x<150$.",
       "options": [],
-      "answer": "a) Không có số dương nào; b) $32,40,48$; c) CAN_KIEM_TRA; d) Không có số dương nào.",
-      "solution": "a) Bội nhỏ nhất dương của 48 là 48. b) Liệt kê các bội của 8 trong khoảng. c) Bội chung nhỏ nhất vượt quá 10 cho các số đã cho; giá trị BCNN cần tính. d) BCNN(12,15,18)=180 nên không có bội dương nhỏ hơn 150.",
+      "answer": "a) Không có nghiệm. b) $32,40,48$. c) $x=21840k$ với $k=1,2,3,\\ldots$. d) $x=0$.",
+      "solution": "Kí hiệu $a\\mid x$ nghĩa là $x$ chia hết cho $a$.\na) Không có bội của $48$ trong $[6;20)$.\nb) Các bội của $8$ trong $(24;48]$ là $32,40,48$.\nc) Bội chung nhỏ nhất của $168,240,312$ là $2^4\\cdot3\\cdot5\\cdot7\\cdot13=21840$. Mọi bội dương của số này đều lớn hơn $10$.\nd) Bội chung nhỏ nhất của $12,15,18$ là $180$. Bội tự nhiên duy nhất nhỏ hơn $150$ là $0$.",
       "variant": false,
       "importId": "LM-389199258d",
       "variantOf": "",
@@ -19747,7 +19747,7 @@
       "options": [
         "$0{,}8$",
         "$0{,}09$",
-        "$0{,}8$",
+        "$0{,}008$",
         "$0{,}08$"
       ],
       "answer": "D",
@@ -19881,7 +19881,7 @@
       "options": [
         "$\\frac{407}{100}$",
         "$\\frac{47}{1000}$",
-        "$\\frac{407}{100}$",
+        "$\\frac{407}{10000}$",
         "$\\frac{407}{1000}$"
       ],
       "answer": "D",
@@ -23463,8 +23463,8 @@
       ],
       "prompt": "Thực hiện phép tính: a) $132+57+268+143$; b) $16\\cdot25\\cdot125\\cdot12$; c) $23\\cdot47+53\\cdot23$; d) $43\\cdot157-43\\cdot57$; e) $18\\cdot34+9\\cdot2\\cdot27+3\\cdot6\\cdot39$; f) $164\\cdot93+82\\cdot106-41\\cdot184$; g) $16\\cdot122-(4\\cdot232-509\\cdot4)$; h) $475\\cdot7-(9292-4927):45+272$; i) $43\\cdot35-52\\cdot23+197:195$; j) $104:13-(56-220:4)\\cdot23$.",
       "options": [],
-      "answer": "a) $600$; b) $600\\,000$; c) $2300$; d) $4300$; e) $1800$; f) $8856$; g) $3060$; h) $3500$; i) CAN_KIEM_TRA; j) $-15$.",
-      "solution": "Nhóm thừa số chung để tính nhanh. Câu i) có phép chia $197:195$ theo OCR, có thể lỗi nhận dạng nên chưa kết luận đáp án.",
+      "answer": "a) $600$. b) $600\\,000$. c) $2300$. d) $4300$. e) $1800$. f) $16400$. g) $3060$. h) $3500$. i) $310+\\dfrac2{195}$. j) $-15$.",
+      "solution": "a) $(132+268)+(57+143)=600$. b) $(16\\cdot125)(25\\cdot12)=2000\\cdot300=600000$.\n\nc) $23(47+53)=2300$. d) $43(157-57)=4300$. e) $18(34+27+39)=1800$.\n\nf) $41(4\\cdot93+2\\cdot106-184)=41\\cdot400=16400$. g) $16\\cdot122+4(509-232)=1952+1108=3060$.\n\nh) $3325-4365:45+272=3500$. i) $1505-1196+\\dfrac{197}{195}=309+1+\\dfrac2{195}=310+\\dfrac2{195}$. j) $8-(56-55)\\cdot23=-15$.",
       "variant": false,
       "importId": "LM-842a8fe9c7",
       "variantOf": "",
@@ -23939,8 +23939,8 @@
       ],
       "prompt": "Tìm số tự nhiên $x$: a) $3x+23=38$; b) $42-5x=17$; c) $16:x-2=6$; d) $(x-1)(2x+4)=0$; e) $(7x+38):12=828$; f) $119-(x-6)=2448:24$; g) $72-(84-9x):7=69$; h) $275-(113-x)\\cdot2+63=158$; i) $(x+3)^2=81$; j) $(2x-1)^3=27$; k) $3^{x+1}-2^3=58$; l) $7^x\\cdot7^4:7^5+587=472\\cdot3-5991$.",
       "options": [],
-      "answer": "a) $5$; b) $5$; c) $2$; d) $x=1$; e) CAN_KIEM_TRA; f) $x=23$; g) $7$; h) $x=23$; i) $x=6$; j) $x=2$; k) CAN_KIEM_TRA; l) CAN_KIEM_TRA.",
-      "solution": "Giải từng phương trình bằng phép biến đổi tương đương. Một vài vế phải/dấu phép tính ở bản trích xuất bị vỡ nên các câu e, f, h, l cần đối chiếu bản gốc.",
+      "answer": "a) $5$. b) $5$. c) $2$. d) $1$. e) $1414$. f) $23$. g) $7$. h) $23$. i) $6$. j) $2$. k) và l) Không có nghiệm tự nhiên.",
+      "solution": "a) $3x=15$, nên $x=5$. b) $5x=25$, nên $x=5$. c) $16:x=8$, nên $x=2$. d) Vì $2x+4>0$ nên $x-1=0$, tức là $x=1$.\n\ne) $7x+38=828\\cdot12=9936$, nên $x=9898:7=1414$. f) $125-x=102$, nên $x=23$. g) $84-9x=21$, nên $x=7$. h) $112+2x=158$, nên $x=23$.\n\ni) Vì $x$ là số tự nhiên, $x+3=9$, nên $x=6$. j) $2x-1=3$, nên $x=2$.\n\nk) $3^{x+1}=66$ vô nghiệm vì $3^3<66<3^4$. l) Vế trái $7^{x-1}+587$ dương, còn vế phải $472\\cdot3-5991=-4575$ âm nên không có nghiệm.",
       "variant": false,
       "importId": "LM-c8b5f2c973",
       "variantOf": "",
@@ -25477,8 +25477,8 @@
       ],
       "prompt": "Tìm số tự nhiên $x$: a) $70-5(x-3)=45$; b) $(x-120):35=5$; c) $x:2+x:3+x:6=255$; d) $[195-(15x-27)]\\cdot39=4212$; e) $2^x-10=22$; f) $5\\cdot3^{x-1}=12\\cdot3^{12}+3^{13}$.",
       "options": [],
-      "answer": "a) $x=8$; b) $x=295$; c) $x=255$; d) CAN_KIEM_TRA; e) $x=5$; f) $x=14$.",
-      "solution": "a) $5(x-3)=25$, nên $x=8$. b) $x-120=175$, nên $x=295$. c) Nhân hai vế với $6$: $3x+2x+x=1530$, nên $x=255$. d) Theo đúng phép nhân in trên đề, $4212:39=108$ và $195-(15x-27)=222-15x=108$, suy ra $x=7{,}6$, không phải số tự nhiên; có thể đề sai dữ kiện. e) $2^x=32=2^5$, nên $x=5$. f) Vế phải bằng $(12+3)3^{12}=5\\cdot3^{13}$; do đó $3^{x-1}=3^{13}$ và $x=14$.",
+      "answer": "a) $8$. b) $295$. c) $255$. d) Không có nghiệm tự nhiên. e) $5$. f) $14$.",
+      "solution": "a) $5(x-3)=25$, nên $x=8$. b) $x-120=175$, nên $x=295$. c) Vì $\\frac12+\\frac13+\\frac16=1$ nên $x=255$.\n\nd) Ta có $222-15x=4212:39=108$, suy ra $x=114/15=7{,}6$. Giá trị này không phải số tự nhiên nên phương trình không có nghiệm tự nhiên.\n\ne) $2^x=32=2^5$, nên $x=5$. f) Ta có $12\\cdot3^{12}+3^{13}=5\\cdot3^{13}$, suy ra $x-1=13$ và $x=14$.",
       "variant": false,
       "importId": "LM-02c79fb23f",
       "variantOf": "",
@@ -25871,7 +25871,7 @@
         "$\\frac49$",
         "$-\\frac94$",
         "$-\\frac49$",
-        "$\\frac49$"
+        "$\\frac94$"
       ],
       "answer": "C",
       "solution": "Số đối của $4/9$ là $-4/9$.",
@@ -30736,7 +30736,7 @@
         "$\\frac52$",
         "$\\frac25$",
         "$\\frac32$",
-        "$\\frac52$"
+        "$\\frac{3}{20}$"
       ],
       "answer": "A",
       "solution": "$\\frac32$ m $=150$ cm, nên tỉ số $150:60=\\frac52$.",
@@ -32995,7 +32995,7 @@
       ],
       "prompt": "Hộp có 8 thẻ đánh số từ 1 đến 8. Rút một thẻ. Viết tập hợp kết quả có thể xảy ra.",
       "options": [
-        "$\\{1;2;3;4;5;6;7;8\\}$",
+        "$\\{0;1;2;3;4;5;6;7;8\\}$",
         "$\\{8\\}$",
         "$\\{1;2;3;4;5;6;7;8\\}$",
         "$8$"
@@ -35393,15 +35393,15 @@
       "levels": [
         "TH"
       ],
-      "prompt": "Kết quả của phép tính $\\dfrac{3}{5} + \\dfrac{7}{20} \\cdot \\left(-\\dfrac{1}{4}\\right)$ (hoặc biểu thức phân số bị trôi vị trí ở cuối trang 3) là:",
+      "prompt": "Tính giá trị biểu thức $\\dfrac35+\\dfrac7{20}\\cdot\\left(-\\dfrac14\\right)$.",
       "options": [
         "$\\dfrac{6}{20}$",
         "$\\dfrac{7}{20}$",
         "$\\dfrac{8}{20}$",
-        "$\\dfrac{9}{20}$"
+        "$\\dfrac{41}{80}$"
       ],
       "answer": "D",
-      "solution": "Dựa vào các mảnh ký tự bị trôi ở cuối trang 3: phép tính $\\dfrac{3}{5} + \\left(-\\dfrac{1}{4}\\right) = \\dfrac{12}{20} - \\dfrac{5}{20} = \\dfrac{7}{20}$ hoặc $\\dfrac{7}{10} + \\left(-\\dfrac{1}{4}\\right) = \\dfrac{14}{20} - \\dfrac{5}{20} = \\dfrac{9}{20}$. Các phương án là $\\dfrac{6}{20}, \\dfrac{7}{20}, \\dfrac{8}{20}, \\dfrac{9}{20}$. Nếu phép tính là $\\dfrac{7}{10} + \\left(-\\dfrac{1}{4}\\right)$ thì chọn D ($\\dfrac{9}{20}$); nếu là $\\dfrac{3}{5} + \\left(-\\dfrac{1}{4}\\right)$ thì chọn B ($\\dfrac{7}{20}$). Do OCR trôi vị trí nên cần lưu ý kiểm tra lại.",
+      "solution": "Thực hiện phép nhân trước rồi quy đồng mẫu số, ta được $\\dfrac35-\\dfrac7{80}=\\dfrac{48-7}{80}=\\dfrac{41}{80}$.",
       "variant": false,
       "importId": "LM-a3cde4ff75",
       "variantOf": "",
@@ -37094,7 +37094,7 @@
         "$\\dfrac{8}{15}$"
       ],
       "answer": "C",
-      "solution": "Ta có $\\left(\\dfrac{2}{5}\\right)^3 = \\dfrac{2^3}{5^3} = \\dfrac{8}{125}$. (Lưu ý: Đề gốc bị mất phần cơ số và số mũ do lỗi OCR, khôi phục theo các phương án trả lời).",
+      "solution": "Nâng cả tử và mẫu lên lũy thừa bậc ba, ta được $\\left(\\dfrac25\\right)^3=\\dfrac{2^3}{5^3}=\\dfrac8{125}$.",
       "variant": false,
       "importId": "LM-e3d8cfce5f",
       "variantOf": "",
