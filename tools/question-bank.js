@@ -108,6 +108,13 @@ const questionBankText = {
       templateSaved: 'Đã lưu mẫu “{name}” trên trình duyệt này.',
       templateMissing: 'Không tìm thấy mẫu này trên trình duyệt.',
       templateUnavailable: 'Không truy cập được bộ nhớ của trình duyệt để lưu hoặc mở mẫu.',
+      exportTemplate: 'Xuất mẫu', importTemplate: 'Nhập mẫu', templateFile: 'Tệp mẫu JSON',
+      templateExported: 'Đã xuất mẫu “{name}” thành tệp JSON.',
+      templateImported: 'Đã nhập mẫu “{name}”. Bấm Dùng bộ này để ghép câu theo bộ lọc.',
+      templateFileInvalid: 'Tệp chưa đúng định dạng mẫu Lemonmath hoặc có phân bổ chưa hợp lệ.',
+      templateFileVersion: 'Phiên bản tệp mẫu này chưa được hỗ trợ.',
+      templateConflict: 'Mẫu “{name}” đã có với cấu hình khác.',
+      keepTemplate: 'Giữ mẫu đang có', replaceTemplate: 'Thay bằng mẫu nhập',
       customHint: 'Ô trống hiện số câu web dự kiến chọn. Nhập 0 để bỏ một dạng hoặc mức độ.',
       levelHint: 'Câu có nhiều mức được tính theo mức cao nhất trong bộ lọc.',
       available: 'Có {count}', maxTotal: 'Tối đa {limit} câu',
@@ -233,6 +240,13 @@ const questionBankText = {
       templateSaved: 'Saved “{name}” in this browser.',
       templateMissing: 'This template could not be found in this browser.',
       templateUnavailable: 'Browser storage is unavailable for saving or opening templates.',
+      exportTemplate: 'Export template', importTemplate: 'Import template', templateFile: 'JSON template file',
+      templateExported: 'Exported “{name}” as a JSON file.',
+      templateImported: 'Imported “{name}”. Select Use this set to build from the current filters.',
+      templateFileInvalid: 'This file is not a valid Lemonmath template or has an invalid allocation.',
+      templateFileVersion: 'This template file version is unsupported.',
+      templateConflict: '“{name}” already exists with a different allocation.',
+      keepTemplate: 'Keep saved template', replaceTemplate: 'Replace with imported template',
       customHint: 'Blank fields show how many questions Lemonmath will pick. Enter 0 to exclude a type or level.',
       levelHint: 'Questions with several levels count at the highest level within the current filters.',
       available: '{count} available', maxTotal: 'Up to {limit} questions',
@@ -1032,6 +1046,11 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
             <span id="qb-suggest-templates-label">${esc(T.suggest.templates)}</span>
             <select data-qb-suggest-template aria-labelledby="qb-suggest-templates-label"></select>
           </label>
+          <div class="qb-template-transfer">
+            <button class="btn btn-ghost" type="button" data-qb-suggest-import-template>${esc(T.suggest.importTemplate)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-suggest-export-template disabled>${esc(T.suggest.exportTemplate)}</button>
+            <input type="file" data-qb-suggest-template-file accept=".json,application/json" aria-label="${esc(T.suggest.templateFile)}" hidden>
+          </div>
           <fieldset data-qb-suggest-presets>
             <legend class="sr">${esc(T.suggest.choosePreset)}</legend>
             ${suggestOptions}
@@ -1063,6 +1082,10 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
         <div class="qb-suggest-footer">
           <p class="qb-status" role="status" data-qb-suggest-feedback hidden></p>
           <p class="qb-status" role="status" data-qb-suggest-template-feedback hidden></p>
+          <div class="qb-print-actions qb-template-conflict" data-qb-suggest-template-conflict hidden>
+            <button class="btn btn-ghost" type="button" data-qb-suggest-template-keep>${esc(T.suggest.keepTemplate)}</button>
+            <button class="btn btn-ghost" type="button" data-qb-suggest-template-replace>${esc(T.suggest.replaceTemplate)}</button>
+          </div>
           <p class="qb-status" data-qb-suggest-replace hidden></p>
           <div class="qb-print-actions">
             <button class="btn btn-ghost" type="button" data-qb-suggest-close>${esc(T.print.cancel)}</button>

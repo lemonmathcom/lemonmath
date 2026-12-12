@@ -442,6 +442,9 @@
   font: inherit;
 }
 .qb-suggest-template-picker select { font-size: 1rem; }
+.qb-template-transfer { display: flex; flex-wrap: wrap; gap: 8px; }
+.qb-suggest-dialog :is(.qb-template-transfer, .qb-template-conflict) .btn { font-size: .9rem; }
+.qb-template-conflict[hidden] { display: none; }
 .qb-suggest-option {
   display: flex;
   align-items: start;
