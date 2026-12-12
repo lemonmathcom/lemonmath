@@ -175,9 +175,12 @@ const levelDir = (lang, lvl) => px.join(LANG[lang].prefix, LANG[lang].levels[lvl
 /* Offline packs: one per language and grade (or exam track), e.g. "vi-g9", "en-sat". See writePwa(). */
 const packKey = (lang, g) => lang + '-' + (g.exam ? g.id : 'g' + g.n);
 const isFull = (g) => g.status === 'full' && g.chapters.some((c) => c.lessons.length);
-/* The "save for offline" box; assets/site.js fills it in (it stays hidden where the browser cannot save pages). */
+/* Download controls opened from the same prompt shown on the home page. */
 function offBox(lang, d, g, ch) {
-  return '<div class="off-box" data-pack="' + packKey(lang, g) + '"' + (ch ? ' data-ch="' + ch.id + '"' : '') + ' data-hub="' + relDir(d, offlineDir(lang)) + '" hidden></div>\n';
+  const T = UI[lang];
+  return '<details class="off-box" data-pack="' + packKey(lang, g) + '"' + (ch ? ' data-ch="' + ch.id + '"' : '') + ' data-hub="' + relDir(d, offlineDir(lang)) + '" hidden>' +
+    '<summary class="off-promo"><span class="off-link">' + esc(T.offHome[0]) + '</span> ' + esc(T.offHome[1]) + '</summary>' +
+    '<div class="off-content"></div></details>\n';
 }
 const joinDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].join);
 /* Live class test: address of the realtime database (Firebase Realtime Database, used through its REST API). Empty = the tool stays hidden. */
@@ -765,7 +768,7 @@ function homePage(lang) {
   const body = '<section class="hero">\n<div class="hero-text">\n<h1>' + esc(T.h1) + '</h1>\n' +
     '<p class="hero-actions"><a class="btn" href="#grades">' + esc(T.pickGrade) + '</a> <a class="btn btn-ghost" href="' + relDir(d, insightDir(lang)) + '">' + esc(INSIGHT[lang].name) + '</a> <a class="btn btn-ghost" href="' + relDir(d, libraryDir(lang)) + '">' + esc(libraryText[lang].nav) + '</a></p>\n<nav class="level-jump" aria-label="' + esc(T.pickGrade) + '">' + ['primary', 'middle', 'high'].map((l) => '<a class="btn btn-ghost" href="' + relDir(d, levelDir(lang, l)) + '">' + esc(T.levels[l][0]) + '</a>').join('') + '</nav>\n</div>\n' +
     '<div class="hero-art" aria-hidden="true">' + mascot({ cls: 'hero-mascot', mood: 'wow' }) + '<span class="float f1">x²</span><span class="float f2">π</span><span class="float f3">∑</span><span class="float f4">√</span></div>\n</section>\n' +
-    '<p class="off-promo"><a href="' + relDir(d, offlineDir(lang)) + '"><b>' + esc(T.offHome[0]) + '</b> <span>' + esc(T.offHome[1]) + '</span></a></p>\n' +
+    '<p class="off-promo"><a class="off-link" href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offHome[0]) + '</a> ' + esc(T.offHome[1]) + '</p>\n' +
     '<section id="grades" class="grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.pickGrade) + '</h2>\n' + ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p></section>\n' +
     toolsHome(lang, d) +
     '<section class="features together" aria-labelledby="tg-h"><h2 id="tg-h">' + esc(T.togetherH) + '</h2><div class="cards tg-cards">' +

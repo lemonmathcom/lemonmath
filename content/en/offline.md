@@ -1,10 +1,10 @@
 ---
 title: Learn maths with no internet
 description: Save maths lessons, worked solutions, quizzes and exam papers for grades 1–12 to use offline.
-lead: Choose a grade and press Save. Once it finishes, turn off Wi-Fi and mobile data, then reopen the lessons on this device.
+lead: Choose a grade and press Download. Once the download finishes, turn off Wi-Fi and mobile data, then reopen the lessons on this device.
 ---
 
-Only need one chapter? Open it while online and press **Save this chapter**.
+Only need one chapter? Open it while online and press **Download this chapter**.
 
 <details class="off-guide">
 <summary>Opening and managing saved lessons</summary>

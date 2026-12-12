@@ -1003,8 +1003,7 @@
   var d = document, n = navigator, vi = d.documentElement.lang === 'vi';
   var ok = 'caches' in window && 'serviceWorker' in n && window.fetch && /^https?:$/.test(location.protocol);
   var L = vi ? {
-    pitch: 'Học không cần mạng', pitchTip: 'Tải bài về máy một lần, tắt Wi-Fi vẫn mở được.',
-    ch: 'Chương này', all: 'Cả ', how: 'Cách dùng', manage: 'Bài đã tải',
+    ch: 'Tải chương này', all: 'Tải cả ', how: 'Cách dùng', manage: 'Bài đã tải',
     savedCh: 'Chương này đã lưu trên máy', savedAll: ' đã lưu trên máy', savedTip: 'Tắt mạng vẫn học được.',
     going: 'Đang tải', pages: 'trang', keep: 'Cứ để trang này mở cho đến khi tải xong.',
     fail: 'Mạng chập chờn nên chưa tải hết. Bấm lại để tải tiếp phần còn thiếu.', full: 'Máy không còn đủ chỗ trống để lưu.',
@@ -1012,12 +1011,11 @@
     used: 'Lemonmath đang dùng khoảng ', onDevice: ' trên máy này.', none: 'Trình duyệt này chưa lưu được bài để học offline. Bạn thử Chrome, Edge hoặc Safari bản mới nhé.',
     chip: 'Mất mạng · bài đã tải vẫn mở được', miss: 'Chưa tải về máy', delAsk: 'Xoá bài đã lưu của ', other: 'Bản tiếng Anh', mb: ' MB'
   } : {
-    pitch: 'Learn offline', pitchTip: 'Save the lessons once and they open with no connection.',
-    ch: 'This chapter', all: 'All of ', how: 'How it works', manage: 'Saved lessons',
+    ch: 'Download this chapter', all: 'Download all of ', how: 'How it works', manage: 'Saved lessons',
     savedCh: 'This chapter is saved on this device', savedAll: ' is saved on this device', savedTip: 'It opens with no internet.',
-    going: 'Saving', pages: 'pages', keep: 'Keep this page open until it finishes.',
+    going: 'Downloading', pages: 'pages', keep: 'Keep this page open until it finishes.',
     fail: 'The connection dropped before everything was saved. Tap again to fetch the rest.', full: 'There is not enough free space on this device.',
-    get: 'Save', got: 'Saved', part: 'Partly saved', rest: 'Save the rest', upd: 'Update', del: 'Remove', lessons: 'lessons',
+    get: 'Download', got: 'Saved', part: 'Partly saved', rest: 'Download the rest', upd: 'Update', del: 'Remove', lessons: 'lessons',
     used: 'Lemonmath is using about ', onDevice: ' on this device.', none: 'This browser cannot save lessons for offline use. Try a recent Chrome, Edge or Safari.',
     chip: 'No internet · saved lessons still open', miss: 'Not saved on this device', delAsk: 'Remove the saved lessons of ', other: 'Vietnamese edition', mb: ' MB'
   };
@@ -1081,25 +1079,19 @@
   /* ---- the box on grade, chapter and lesson pages ---- */
   function box(b, idx) {
     var key = b.getAttribute('data-pack'), ch = b.getAttribute('data-ch'), hub = b.getAttribute('data-hub'), info = idx[key];
-    if (!info) return;
+    var content = b.querySelector('.off-content');
+    if (!info || !content) return;
     var chInfo = ch && info.c.filter(function (x) { return x.id === ch; })[0];
     function draw(msg) {
       var m = meta()[key] || {}, haveCh = !!(ch && m.c && m.c[ch]), haveAll = !!m.all, stale = m.v && m.v !== info.v;
-      b.textContent = ''; b.hidden = false;
-      b.classList.toggle('saved', haveAll || haveCh);
-      /* one slim line (09/12/2026, chủ dự án: "nhỏ gọn, tối giản hơn"): ⬇ Học không cần mạng · [Chương này · 0,4 MB] [Cả Toán lớp 7 · 1,7 MB] · Cách dùng */
-      var p = el('span', 'off-msg', haveAll ? info.t + L.savedAll : haveCh ? L.savedCh : L.pitch);
-      p.title = haveAll || haveCh ? L.savedTip : L.pitchTip;
-      p.insertBefore(el('span', 'off-ico', haveAll || haveCh ? '✓' : '⬇'), p.firstChild);
-      p.firstChild.setAttribute('aria-hidden', 'true');
-      b.appendChild(p);
-      var row = el('span', 'off-row');
+      content.textContent = '';
+      if (haveAll || haveCh) content.appendChild(el('p', 'off-note', (haveAll ? info.t + L.savedAll : L.savedCh) + '. ' + L.savedTip));
+      var row = el('p', 'off-row');
       function btn(label, chapters, force) {
-        var cut = label.lastIndexOf(' · '), x = el('button', 'off-btn', cut > 0 ? label.slice(0, cut) : label); x.type = 'button';
-        if (cut > 0) x.appendChild(el('small', null, label.slice(cut + 3)));
+        var x = el('button', 'off-link', label); x.type = 'button';
         x.addEventListener('click', function () {
           row.hidden = true;
-          download(key, chapters, force, progress(b)).then(function () { draw(); }, function (e) { draw(errText(e)); });
+          download(key, chapters, force, progress(content)).then(function () { draw(); }, function (e) { draw(errText(e)); });
         });
         row.appendChild(x);
       }
@@ -1108,11 +1100,12 @@
         if (chInfo && !haveCh && !haveAll) btn(L.ch + ' · ' + mb(chInfo.w + info.a), [ch]);
         if (!haveAll) btn(L.all + info.t + ' · ' + mb(info.w), null);
       }
-      b.appendChild(row);
-      var a = el('a', 'off-how', haveAll || haveCh ? L.manage : L.how); a.href = hub; b.appendChild(a);
-      if (msg) b.appendChild(el('p', 'off-note off-err', msg));
+      var a = el('a', 'off-how', haveAll || haveCh ? L.manage : L.how); a.href = hub; row.appendChild(a);
+      content.appendChild(row);
+      if (msg) content.appendChild(el('p', 'off-note off-err', msg));
     }
     draw();
+    b.hidden = false;
   }
 
   /* ---- the list on the "Learn offline" page ---- */
