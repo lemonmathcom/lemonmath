@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="553" height="111" viewBox="0 0 553 111" role="img" aria-labelledby="title">
+<title id="title">Maximum total number of notebooks and pens</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="553" height="37" fill="#e7f0f7"/>
+<rect x="0" y="0" width="163" height="111" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V111"/>
+<text x="81.5" y="24" font-size="16">y</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M163.5 0V111"/>
+<text x="202" y="24" font-size="16">2</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M241.5 0V111"/>
+<text x="280" y="24" font-size="16">3</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M319.5 0V111"/>
+<text x="358" y="24" font-size="16">4</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M397.5 0V111"/>
+<text x="436" y="24" font-size="16">5</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M475.5 0V111"/>
+<text x="514" y="24" font-size="16">6</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H553"/>
+<text x="81.5" y="61" font-size="16">x</text>
+<text x="202" y="61" font-size="16">x ≤ 6</text>
+<text x="280" y="61" font-size="16">x ≤ 5</text>
+<text x="358" y="61" font-size="16">x ≤ 3</text>
+<text x="436" y="61" font-size="16">x ≤ 1</text>
+<text x="514" y="61" font-size="16">x ≤ 0</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 37.5H553"/>
+<text x="81.5" y="98" font-size="16">Maximum T = x + y</text>
+<text x="202" y="98" font-size="16">T = 8</text>
+<text x="280" y="98" font-size="16">T = 8</text>
+<text x="358" y="98" font-size="16">T = 7</text>
+<text x="436" y="98" font-size="16">T = 6</text>
+<text x="514" y="98" font-size="16">T = 6</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 74.5H553"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M552.5 0V110.5H0"/>
+</g>
+</svg>

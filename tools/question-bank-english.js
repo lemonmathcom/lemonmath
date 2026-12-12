@@ -89,6 +89,8 @@ function refine(source, target) {
 // Word imports sometimes encode Vietnamese prose as one \mathrm group per
 // letter. Decode only runs that are recognisably prose, never algebra.
 function normalizeFormulaProse(value) {
+  // Word imports can encode an entire figure reference as a formula.
+  value = value.replace(/^(<span class="tex">)?\(\s*Hinh\s*(\d+)\s*\)(<\/span>)?$/i, '$1(\\text{Figure $2})$3');
   if (!/\{\s*\\mathrm\s*\{/.test(value)) return value;
   const groupEnd = (text, start) => {
     let depth = 0;

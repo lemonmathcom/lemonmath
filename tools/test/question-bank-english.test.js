@@ -103,6 +103,16 @@ test('English online worksheets render translated prompts, solutions and mathema
   assert.throws(() => renderOnlineWorksheet(sheet, 'en', bank), /English question bank/);
 });
 
+test('English solutions translate imported figure references and preserve adjacent formulas', () => {
+  const url = 'https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-10/g47k4s/hinh/image593.png';
+  const formula = '<span class="tex">A\\cap B</span>';
+  const explanation = '<span class="tex">(Hinh2)</span><img src="' + url + '">' + formula;
+  const source = { ...bank, questions: [{ ...question, explanation }] };
+  const en = localize(source, dictionaryFor(source)).questions[0];
+  assert.equal(en.explanation, '<span class="tex">(\\text{Figure 2})</span><img src="/assets/question-bank-figures/en/solution-performances.svg">' + formula);
+  assert.equal(source.questions[0].explanation, explanation);
+});
+
 test('English figures translate visible SVG labels and use English image assets throughout the question', () => {
   const fs = require('node:fs');
   const path = require('node:path');

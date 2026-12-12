@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="364" height="320" viewBox="0 0 364 320" role="img" aria-labelledby="title">
+<title id="title">Probabilities of failure and success in two experiments</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<text x="182" y="23" font-size="21">Experiment</text>
+<path fill="none" stroke="#197799" stroke-width="2" d="M182 44L91 138L46 250M91 138L136 250M182 44L273 138L228 250M273 138L318 250"/>
+<circle cx="182" cy="44" r="6" fill="#a75414"/>
+<text x="105" y="87" font-size="19">3/10</text>
+<text x="259" y="87" font-size="19">7/10</text>
+<text x="41" y="198" font-size="19">6/10</text>
+<text x="140" y="198" font-size="19">4/10</text>
+<text x="223" y="198" font-size="19">1/10</text>
+<text x="322" y="198" font-size="19">9/10</text>
+<circle cx="91" cy="138" r="6" fill="#a75414"/>
+<rect x="49" y="144" width="84" height="28" fill="white"/>
+<text x="91" y="165" font-size="19">Failure</text>
+<circle cx="273" cy="138" r="6" fill="#3b6c58"/>
+<rect x="231" y="144" width="84" height="28" fill="white"/>
+<text x="273" y="165" font-size="19">Success</text>
+<circle cx="46" cy="250" r="6" fill="#a75414"/>
+<rect x="4" y="256" width="84" height="28" fill="white"/>
+<text x="46" y="277" font-size="19">Failure</text>
+<circle cx="136" cy="250" r="6" fill="#3b6c58"/>
+<rect x="94" y="256" width="84" height="28" fill="white"/>
+<text x="136" y="277" font-size="19">Success</text>
+<circle cx="228" cy="250" r="6" fill="#a75414"/>
+<rect x="186" y="256" width="84" height="28" fill="white"/>
+<text x="228" y="277" font-size="19">Failure</text>
+<circle cx="318" cy="250" r="6" fill="#3b6c58"/>
+<rect x="276" y="256" width="84" height="28" fill="white"/>
+<text x="318" y="277" font-size="19">Success</text>
+<text x="46" y="309" font-size="19">F₁–F₂</text>
+<text x="136" y="309" font-size="19">F₁–S₂</text>
+<text x="228" y="309" font-size="19">S₁–F₂</text>
+<text x="318" y="309" font-size="19">S₁–S₂</text>
+</g>
+</svg>
