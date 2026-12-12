@@ -1279,6 +1279,94 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "fffa0112e91d637a92bb656723471591bd1faa08"
+  },
+  "tbndfl": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kì 1 Toán 6 năm học 2024-2025 phòng GD&ĐT Sơn Tịnh",
+   "source": "Phòng GD&ĐT Sơn Tịnh",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "9f366108c1dc98f0ce873345c40a1392fe0dc8ae"
+  },
+  "f4pl5r": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa kỳ 1 môn Toán 6 năm học 2025-2026 - Trường THCS Trần Quý Cáp",
+   "source": "Trường THCS Trần Quý Cáp - Đà Nẵng – Lê Thị Mận",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "f7c333ffd519226adcfbac3b9261b028fe4f1cf4"
+  },
+  "iydadh": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối kì 1 Toán 6 năm học 2024-2025 phòng GD&ĐT Chương Mỹ",
+   "source": "Phòng GD&ĐT Huyện Chương Mỹ",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "226f2688146cdab2cef5de31a072636e790ba463"
+  },
+  "nyoo5y": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kỳ 1 môn Toán 6 năm học 2026-2027 trường THCS Đồng Hỷ",
+   "source": "Trường THCS Đồng Hỷ",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "620413edf904c0a15ee15b1fb64facc3c1ae82da"
+  },
+  "ubyr6a": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kỳ 1 Toán 6 năm học 2023 - 2024 phòng GD&ĐT Bảo Lộc",
+   "source": "Phòng GD&ĐT Thành phố Bảo Lộc",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "56e97a4cf26b95312703c11a3575dd3a8233bd35"
+  },
+  "ns6aqb": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kỳ 1 Toán 6 năm học 2023 - 2024 trường THCS Lý Thường Kiệt - TP HCM",
+   "source": "TRƯỜNG THCS LÝ THƯỜNG KIỆT",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "4423168c4862c94e3112fb3570b2c28e68abcf0d"
+  },
+  "zhzs46": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối kì 1 Toán 6 năm 2023 - 2024 trường THCS Trần Đăng Ninh - Hà Nội",
+   "source": "Trường THCS Trần Đăng Ninh - Hà Nội",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "b35db481d10c4338a4247ae7d0ca567e633028e2"
+  },
+  "ztzkcx": {
+   "grade": 6,
+   "title": "Đề giữa học kì 1 Toán 6 năm 2024 - 2025 trường THCS Phúc Lộc",
+   "source": "TRƯỜNG THCS PHÚC LỘC",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "e5d6d78e4e07b0f9201a8926ea04fc97b33ff1d8"
+  },
+  "ymw3ci": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa kỳ 1 môn Toán 6 năm học 2025-2026 - Trường THCS Ngô Gia Tự",
+   "source": "Trường THCS Ngô Gia Tự – Nguyễn Thị Thoa",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "4cd23add5e1af6c1658613f7e74b5e1cbe024182"
+  },
+  "g5kknn": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kì 2 môn Toán 6 năm 2023 - 2024 phòng GD&ĐT Tân Yên",
+   "source": "Phòng GD&ĐT huyện Tân Yên",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "05e642ad91cbbec876090a97230e21fe1b789599"
+  },
+  "7f7rj7": {
+   "grade": 6,
+   "title": "Đề kiểm tra học kì 1 môn Toán lớp 6 năm học 2023 - 2024 Phòng GD&ĐT Kim Bôi",
+   "source": "Phòng GD&ĐT Huyện Kim Bôi",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "278a95d22039aeec1223335dfa38caad12e40bc8"
   }
  },
  "questions": [
@@ -17203,6 +17291,552 @@
    ],
    "answer": "C",
    "solution": "(1) là số liệu; (2) không phải số liệu và không sắp thứ tự được; (3) không phải số liệu nhưng sắp thứ tự được theo mức độ đánh giá.",
+   "variant": false
+  },
+  {
+   "code": "tbndfl",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong hình bình hành nhận xét nào sau đây là sai?",
+   "options": [
+    "Các cạnh đối bằng nhau.",
+    "Các góc đối bằng nhau.",
+    "Hai đường chéo vuông góc.",
+    "Các cạnh đối song song với nhau."
+   ],
+   "answer": "C",
+   "solution": "Trong hình bình hành, hai đường chéo cắt nhau tại trung điểm của mỗi đường và không nhất thiết phải vuông góc với nhau (chỉ có hình thoi, hình vuông mới có hai đường chéo vuông góc). Do đó nhận xét 'Hai đường chéo vuông góc' là sai.",
+   "variant": false
+  },
+  {
+   "code": "tbndfl",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tập hợp các số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp các số nguyên gồm",
+   "options": [
+    "các số nguyên âm và các số nguyên dương.",
+    "số 0 và các số nguyên dương.",
+    "các số nguyên âm, số 0 và các số nguyên dương.",
+    "số 0 và các số nguyên âm."
+   ],
+   "answer": "C",
+   "solution": "Tập hợp các số nguyên bao gồm các số nguyên âm, số 0 và các số nguyên dương.",
+   "variant": false
+  },
+  {
+   "code": "tbndfl",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong hình chữ nhật có",
+   "options": [
+    "hai đường chéo vuông góc.",
+    "hai đường chéo bằng nhau và cắt nhau tại trung điểm mỗi đường.",
+    "hai đường chéo song song.",
+    "hai đường chéo song song và cắt nhau tại trung điểm mỗi đường."
+   ],
+   "answer": "B",
+   "solution": "Theo tính chất của hình chữ nhật, hai đường chéo bằng nhau và cắt nhau tại trung điểm của mỗi đường.",
+   "variant": false
+  },
+  {
+   "code": "tbndfl",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tập hợp các số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây sai?",
+   "options": [
+    "$-54 < -34$",
+    "$1197 > 1179$",
+    "$87 < 97$",
+    "$-3179 < -3279$"
+   ],
+   "answer": "D",
+   "solution": "Vì $3179 < 3279$ nên $-3179 > -3279$. Do đó khẳng định $-3179 < -3279$ là sai.",
+   "variant": false
+  },
+  {
+   "code": "f4pl5r",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các tập hợp sau, tập hợp nào có các phần tử đều là số nguyên tố?",
+   "options": [
+    "$\\{0; 2; 3; 5\\}$",
+    "$\\{1; 7; 11; 13\\}$",
+    "$\\{2; 13; 17; 35\\}$",
+    "$\\{2; 13; 23; 29\\}$"
+   ],
+   "answer": "D",
+   "solution": "- Tập hợp $\\{0; 2; 3; 5\\}$ chứa $0$ không phải số nguyên tố.\n- Tập hợp $\\{1; 7; 11; 13\\}$ chứa $1$ không phải số nguyên tố.\n- Tập hợp $\\{2; 13; 17; 35\\}$ chứa $35$ là hợp số.\n- Tập hợp $\\{2; 13; 23; 29\\}$ có tất cả các số đều là số nguyên tố.",
+   "variant": false
+  },
+  {
+   "code": "f4pl5r",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình lục giác đều có:",
+   "options": [
+    "Năm cạnh bằng nhau",
+    "Sáu góc bằng nhau, mỗi góc bằng $120^\\circ$",
+    "Sáu góc bằng nhau, mỗi góc bằng $60^\\circ$",
+    "Ba đường chéo chính không bằng nhau."
+   ],
+   "answer": "B",
+   "solution": "Hình lục giác đều có 6 cạnh bằng nhau, 6 góc bằng nhau và mỗi góc bằng $120^\\circ$, ba đường chéo chính bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "f4pl5r",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khi mô tả các yếu tố của hình thoi, khẳng định nào sau đây sai?",
+   "options": [
+    "Hình thoi có bốn cạnh bằng nhau;",
+    "Hình thoi có bốn góc bằng nhau;",
+    "Hình thoi có các cạnh đối song song với nhau;",
+    "Hình thoi có hai đường chéo vuông góc với nhau."
+   ],
+   "answer": "B",
+   "solution": "Hình thoi có các góc đối bằng nhau chứ không nhất thiết bốn góc bằng nhau (chỉ bằng nhau khi nó là hình vuông). Do đó khẳng định \"Hình thoi có bốn góc bằng nhau\" là sai.",
+   "variant": false
+  },
+  {
+   "code": "iydadh",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/line-symmetry",
+   "skill": "Hình có trục đối xứng. Hình có tâm đối xứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chọn đáp án SAI trong các đáp án sau: Hình có tâm đối xứng là:",
+   "options": [
+    "Hình thoi.",
+    "Hình thang cân.",
+    "Hình bình hành.",
+    "Hình vuông."
+   ],
+   "answer": "B",
+   "solution": "Hình thang cân là hình chỉ có trục đối xứng nhưng không có tâm đối xứng. Các hình thoi, hình bình hành, hình vuông đều có tâm đối xứng. Do đó đáp án SAI là hình thang cân.",
+   "variant": false
+  },
+  {
+   "code": "nyoo5y",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau số nào là số nguyên tố?",
+   "options": [
+    "$17$",
+    "$99$",
+    "$123$",
+    "$121$"
+   ],
+   "answer": "A",
+   "solution": "Số $17$ chỉ có hai ước là $1$ và $17$ nên là số nguyên tố. Các số $99$ ($99 \\vdots 9$), $123$ ($123 \\vdots 3$), $121$ ($121 = 11^2$) là hợp số.",
+   "variant": false
+  },
+  {
+   "code": "nyoo5y",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình bình hành không có tính chất nào dưới đây?",
+   "options": [
+    "Hai cạnh đối bằng nhau.",
+    "Hai cạnh đối song song với nhau.",
+    "Hai góc đối bằng nhau.",
+    "Bốn cạnh bằng nhau."
+   ],
+   "answer": "D",
+   "solution": "Hình bình hành có các cạnh đối bằng nhau, các cạnh đối song song và các góc đối bằng nhau. Bốn cạnh bằng nhau là tính chất của hình thoi và hình vuông.",
+   "variant": false
+  },
+  {
+   "code": "nyoo5y",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình lục giác đều có",
+   "options": [
+    "$6$ cạnh bằng nhau.",
+    "$6$ góc bằng nhau.",
+    "các đường chéo chính bằng nhau.",
+    "Cả A, B, C đều đúng."
+   ],
+   "answer": "D",
+   "solution": "Hình lục giác đều có $6$ cạnh bằng nhau, $6$ góc bằng nhau và các đường chéo chính bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "ubyr6a",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số La Mã XXIX viết dưới dạng số trong hệ thập phân là:",
+   "options": [
+    "290",
+    "29",
+    "30",
+    "31"
+   ],
+   "answer": "B",
+   "solution": "Số La Mã XXIX gồm XX ($20$) và IX ($9$), ta có $20 + 9 = 29$.",
+   "variant": false
+  },
+  {
+   "code": "ubyr6a",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Phép cộng và phép trừ số nguyên. Quy tắc dấu ngoặc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ông Py-ta-go sinh năm 570 TCN và mất năm 495 TCN. Tuổi thọ của ông là:",
+   "options": [
+    "74",
+    "75",
+    "76",
+    "77"
+   ],
+   "answer": "B",
+   "solution": "Tuổi thọ của ông Py-ta-go là: $570 - 495 = 75$ (tuổi).",
+   "variant": false
+  },
+  {
+   "code": "ns6aqb",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/data-collection",
+   "skill": "Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các dữ liệu sau, dữ liệu nào không phải là số liệu?",
+   "options": [
+    "Những môn học có điểm tổng kết trên 8,0 của bạn Vy.",
+    "Cân nặng của trẻ sơ sinh (đơn vị tính là gam).",
+    "Chiều cao trung bình của một số loại cây thân gỗ (đơn vị tính là mét).",
+    "Số học sinh thích uống trà sữa."
+   ],
+   "answer": "A",
+   "solution": "Những môn học có điểm tổng kết trên 8,0 của bạn Vy là danh sách tên các môn học (dữ liệu chữ/danh từ), không phải là số liệu.",
+   "variant": false
+  },
+  {
+   "code": "zhzs46",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tập hợp các số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khẳng định nào sau đây sai?",
+   "options": [
+    "Tập hợp số nguyên âm được kí hiệu là N.",
+    "Số 0 không là số nguyên dương cũng không là số nguyên âm.",
+    "6 là số nguyên dương.",
+    "– 8 là số nguyên âm."
+   ],
+   "answer": "A",
+   "solution": "Kí hiệu $\\mathbb{N}$ là tập hợp các số tự nhiên, không phải tập hợp các số nguyên âm. Do đó A là khẳng định sai.",
+   "variant": false
+  },
+  {
+   "code": "zhzs46",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tập hợp các số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Các số sắp xếp sau theo thứ tự tăng dần là:",
+   "options": [
+    "$0; -20; -15; -12; 8$",
+    "$-20; -15; -12; 0; 8$",
+    "$8; 0; -12; -15; -20$",
+    "$-15; -12; -20; 0; 8$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $-20 < -15 < -12 < 0 < 8$. Do đó các số được sắp xếp theo thứ tự tăng dần là $-20; -15; -12; 0; 8$.",
+   "variant": false
+  },
+  {
+   "code": "zhzs46",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các phát biểu sau, phát biểu nào là đúng?",
+   "options": [
+    "Trong hình thang cân, hai cạnh bên song song với nhau.",
+    "Trong hình thang cân, hai góc kề một cạnh bên bằng nhau.",
+    "Trong hình thang cân, hai đường chéo bằng nhau.",
+    "Trong hình thang cân, cạnh bên bằng đường chéo."
+   ],
+   "answer": "C",
+   "solution": "Theo tính chất của hình thang cân, hai đường chéo bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "ztzkcx",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số La Mã XIX biểu diễn số tự nhiên nào?",
+   "options": [
+    "$21$",
+    "$11$",
+    "$20$",
+    "$19$"
+   ],
+   "answer": "D",
+   "solution": "Số La Mã XIX biểu diễn số $19$.",
+   "variant": false
+  },
+  {
+   "code": "ztzkcx",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nguyên tố trong các số tự nhiên sau là",
+   "options": [
+    "$19$",
+    "$15$",
+    "$1$",
+    "$33$"
+   ],
+   "answer": "A",
+   "solution": "$19$ là số nguyên tố vì chỉ có hai ước là $1$ và $19$.",
+   "variant": false
+  },
+  {
+   "code": "ztzkcx",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nguyên tố là các số tự nhiên",
+   "options": [
+    "chỉ có hai ước là 1 và chính nó.",
+    "lớn hơn 1, chỉ có hai ước là 1 và chính nó.",
+    "có nhiều hơn 2 ước.",
+    "lớn hơn 1 và có nhiều hơn 2 ước."
+   ],
+   "answer": "B",
+   "solution": "Số nguyên tố là số tự nhiên lớn hơn $1$, chỉ có hai ước là $1$ và chính nó.",
+   "variant": false
+  },
+  {
+   "code": "ymw3ci",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số 19 được biểu diễn dưới dạng số La Mã là:",
+   "options": [
+    "XIV",
+    "XVI",
+    "XIX",
+    "XXI"
+   ],
+   "answer": "C",
+   "solution": "Số 19 trong số La Mã được viết là $10 + 9 = \\text{X} + \\text{IX} = \\text{XIX}$.",
+   "variant": false
+  },
+  {
+   "code": "ymw3ci",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các tổng sau, tổng nào chia hết cho 5?",
+   "options": [
+    "5 + 143",
+    "31 + 55",
+    "145 + 280",
+    "164 + 30"
+   ],
+   "answer": "C",
+   "solution": "Ta xét tổng $145 + 280$: Số 145 có tận cùng là 5 nên chia hết cho 5, số 280 có tận cùng là 0 nên chia hết cho 5. Do đó tổng $145 + 280$ chia hết cho 5.",
+   "variant": false
+  },
+  {
+   "code": "ymw3ci",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khẳng định nào dưới đây là đúng khi nói về hình thoi?",
+   "options": [
+    "Hai đường chéo bằng nhau.",
+    "Hai đường chéo vuông góc với nhau.",
+    "Các cạnh đối không bằng nhau.",
+    "Bốn góc đều là góc vuông."
+   ],
+   "answer": "B",
+   "solution": "Trong hình thoi, hai đường chéo vuông góc với nhau là khẳng định đúng.",
+   "variant": false
+  },
+  {
+   "code": "g5kknn",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Hai bài toán về phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có một công việc, nếu đội I làm một mình thì mất 10 ngày, đội II làm một mình cần 15 ngày. Hỏi nếu cả hai đội cùng làm thì bao nhiêu ngày xong công việc đó.",
+   "options": [
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$"
+   ],
+   "answer": "A",
+   "solution": "Trong 1 ngày, đội I làm được $\\frac{1}{10}$ công việc, đội II làm được $\\frac{1}{15}$ công việc. Cả hai đội làm được $\\frac{1}{10} + \\frac{1}{15} = \\frac{5}{30} = \\frac{1}{6}$ công việc. Thời gian cả hai đội cùng làm là $1 : \\frac{1}{6} = 6$ ngày.",
+   "variant": false
+  },
+  {
+   "code": "7f7rj7",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tập hợp các số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phát biểu nào sau đây đúng?",
+   "options": [
+    "-5 > 0",
+    "-12 < -11",
+    "-12 > 8",
+    "-7 < -8"
+   ],
+   "answer": "B",
+   "solution": "- $-5 > 0$ là sai vì mọi số âm đều nhỏ hơn $0$.\n- $-12 < -11$ là đúng vì trên trục số điểm $-12$ nằm bên trái điểm $-11$.\n- $-12 > 8$ là sai vì số âm nhỏ hơn số dương.\n- $-7 < -8$ là sai vì $-7 > -8$.",
+   "variant": false
+  },
+  {
+   "code": "7f7rj7",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "lesson": "g6/line-symmetry",
+   "skill": "Hình có trục đối xứng. Hình có tâm đối xứng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình nào không có tâm đối xứng trong các hình sau?",
+   "options": [
+    "Hình chữ nhật",
+    "Hình vuông",
+    "Hình thoi",
+    "Tam giác cân"
+   ],
+   "answer": "D",
+   "solution": "- Hình chữ nhật, hình vuông, hình thoi đều có tâm đối xứng là giao điểm của hai đường chéo.\n- Tam giác cân chỉ có trục đối xứng (đường cao ứng với cạnh đáy) và không có tâm đối xứng.",
    "variant": false
   }
  ]
