@@ -53982,6 +53982,14 @@
     "8a83923c75d36fbde10f6285": {"source":"[[LM0]]Số chấm là số lẻ chắc chắn xảy ra.[[LM1]]\n","en":"[[LM0]]An odd result is certain.[[LM1]]\n"},
     "3ef7e49ff765c2bf6b0d173a": {"source":"[[LM0]]Các mặt của xúc xắc có số chấm từ [[LMONE1]] đến [[LM2]]. Việc xuất hiện mặt có số chấm là số lẻ chỉ là sự kiện [[LM3]]có thể xảy ra[[LM4]] chứ không phải [[LM5]]chắc chắn xảy ra[[LM6]]. Vậy phát biểu D là sai.[[LM7]]\n","en":"[[LM0]]The die has results from [[LMONE1]] to [[LM2]]. An odd result [[LM3]]may occur[[LM4]] but is not [[LM5]]certain[[LM6]]. Thus statement D is false.[[LM7]]\n"},
     "14b2f092867cf165d70e15d4": {"source":"[[LM0]]Chọn đáp án đúng:[[LM1]]\n","en":"[[LM0]]Choose the correct answer:[[LM1]]\n"},
-    "24e1a2add06e6f17dd68b6f3": {"source":"[[LM0]]Vì [[LM1]] nên [[LM2]]. Vậy đáp án D là đúng.[[LM3]]\n","en":"[[LM0]]Since [[LM1]], we have [[LM2]]. Thus D is correct.[[LM3]]\n"}
+    "24e1a2add06e6f17dd68b6f3": {"source":"[[LM0]]Vì [[LM1]] nên [[LM2]]. Vậy đáp án D là đúng.[[LM3]]\n","en":"[[LM0]]Since [[LM1]], we have [[LM2]]. Thus D is correct.[[LM3]]\n"},
+    "b6e079c9d618e36c9060b6b8": {"source":"Đề kiểm tra Toán [[LM0]] đầu năm [[LM1]] – [[LM2]] trường THCS Ninh Bình – Bạc Liêu – Ninh Bình","en":"Grade [[LM0]] mathematics assessment at the start of the [[LM1]]–[[LM2]] school year, Ninh Binh Secondary School, Bac Lieu"},
+    "c6ae6988a618d4eba7b5bce3": {"source":"[[LM0]]Chữ số hàng phần trăm là [[LM1]] ([[LM2]] [[LM3]]) nên giữ nguyên hàng phần mười, được [[LM4]].[[LM5]]\n","en":"[[LM0]]The hundredths digit is [[LM1]] ([[LM2]] [[LM3]]), so the tenths digit stays the same, giving [[LM4]].[[LM5]]\n"},
+    "0e1293c06c10d578da89a407": {"source":"[[LM0]]Một lớp [[LM1]] học sinh gồm [[LM2]] học sinh nam, còn lại là học sinh nữ. Tỉ số giữa số học sinh nữ với số học sinh nam trong lớp là[[LM3]]\n","en":"[[LM0]]A class has [[LM1]] students, including [[LM2]] boys. The rest are girls. What is the ratio of girls to boys?[[LM3]]\n"},
+    "ab7f10edc552c5d54115a46c": {"source":"[[LM0]]Số học sinh nữ là [[LM1]] − [[LM2]] = [[LM3]]. Tỉ số nữ : nam = [[LM4]]/[[LM5]] = [[LM6]]/[[LM7]].[[LM8]]\n","en":"[[LM0]]There are [[LM1]] − [[LM2]] = [[LM3]] girls. The ratio of girls to boys is [[LM4]]/[[LM5]] = [[LM6]]/[[LM7]].[[LM8]]\n"},
+    "af74fb911e3b0b5c5ee67943": {"source":"[[LM0]]Biết [[LM1]]% của một sợi dây là [[LM2]] mét thì sợi dây có chiều dài là[[LM3]]\n","en":"[[LM0]]If [[LM1]]% of a rope is [[LM2]] metres long, what is the full length of the rope?[[LM3]]\n"},
+    "ce14ac0c9fcaaa72b71551ad": {"source":"[[LM0]][[LM1]] mét.[[LM2]]\n","en":"[[LM0]][[LM1]] metres.[[LM2]]\n"},
+    "62a5fa5addbef2ec03d37f7e": {"source":"[[LM0]][[LM1]]mét.[[LM2]]\n","en":"[[LM0]][[LM1]] metres.[[LM2]]\n"},
+    "f20da768c1c2cb4f14ccfae6": {"source":"[[LM0]]Chiều dài sợi dây là [[LM1]] : [[LM2]] = [[LM3]] mét.[[LM4]]\n","en":"[[LM0]]The full length is [[LM1]] ÷ [[LM2]] = [[LM3]] metres.[[LM4]]\n"}
   }
 }

@@ -1447,6 +1447,14 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "18e1671eb36c07182ecc8fe6bdb39e892577e9a4"
+  },
+  "jh2twq": {
+   "grade": 7,
+   "title": "Đề kiểm tra Toán 7 đầu năm 2024 – 2025 trường THCS Ninh Bình – Bạc Liêu – Ninh Bình",
+   "source": "Trường THCS Ninh Bình",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "79fa349229b516360a90751ab9be3e004159543d"
   }
  },
  "questions": [
@@ -18190,6 +18198,69 @@
    ],
    "answer": "D",
    "solution": "Vì $4 > 3$ nên $-4 < -3$. Vậy đáp án D là đúng.",
+   "variant": false
+  },
+  {
+   "code": "jh2twq",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Tập hợp các số thực",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số 76,421 đến hàng phần mười ta được kết quả là",
+   "options": [
+    "76",
+    "76,5",
+    "76,4",
+    "76,42"
+   ],
+   "answer": "C",
+   "solution": "Chữ số hàng phần trăm là 2 (< 5) nên giữ nguyên hàng phần mười, được 76,4.",
+   "variant": false
+  },
+  {
+   "code": "jh2twq",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một lớp 42 học sinh gồm 24 học sinh nam, còn lại là học sinh nữ. Tỉ số giữa số học sinh nữ với số học sinh nam trong lớp là",
+   "options": [
+    "4/7",
+    "3/4",
+    "3/7",
+    "4/3"
+   ],
+   "answer": "B",
+   "solution": "Số học sinh nữ là 42 − 24 = 18. Tỉ số nữ : nam = 18/24 = 3/4.",
+   "variant": false
+  },
+  {
+   "code": "jh2twq",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết 75% của một sợi dây là 9 mét thì sợi dây có chiều dài là",
+   "options": [
+    "6,75 mét.",
+    "12 mét.",
+    "5,41mét.",
+    "6,85mét."
+   ],
+   "answer": "B",
+   "solution": "Chiều dài sợi dây là 9 : 0,75 = 12 mét.",
    "variant": false
   }
  ]
