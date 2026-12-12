@@ -164,34 +164,67 @@
   };
   window.lmFitMath = fitMath; // assets/math.js calls it again after drawing the formulas the build left as TeX
   /* answer options that do not fit side by side: four per row -> two per row -> one per row */
-  var optsOverflow = function (g) {
-    var kids = g.children, i, j, c, w, r, parts;
-    for (i = 0; i < kids.length; i++) {
-      c = kids[i].firstElementChild && kids[i].firstElementChild.tagName === 'LABEL' ? kids[i].firstElementChild : kids[i];
-      w = kids[i].clientWidth;
-      if (!w) continue;
-      if (c.scrollWidth > w + 1 || kids[i].scrollWidth > w + 1) return true;
-      // a formula that cannot wrap may stick out of a flex label without changing scrollWidth: compare edges
-      r = kids[i].getBoundingClientRect().right;
-      parts = kids[i].querySelectorAll('.katex');
-      for (j = 0; j < parts.length; j++) {
-        var formula = parts[j];
-        if (formula.getBoundingClientRect().right > r + 1 ||
-            (formula.clientWidth && formula.scrollWidth > formula.clientWidth + 4)) return true; // (a root sign or a vector arrow may stick out 2–3 px)
+  const optionSelector = [
+    '.mc-opts', '.qz-opts', '.qb-prompt .qb-options', '.worksheet-choice-list[type="A"]',
+    '.mock-choices', '.mpb-choices', '.in-choices', '.jr-plan-options', '.jn-opts', '.ar-opts',
+    '.tq-opts', '.lv-opts', '.ws-mc'
+  ].join(',');
+  function isMultipleChoice(group) {
+    if (group.closest('.qb-print, .lp-page')) return false;
+    if (group.matches('.jr-plan-options')) return group.children.length === 5; // includes “unsure”
+    if (group.children.length !== 4) return false;
+    if (group.matches('.mc-opts, .qb-options, .mock-choices')) return group.firstElementChild.querySelector('b')?.textContent === 'A.';
+    if (group.matches('.mpb-choices, .in-choices')) return group.firstElementChild.matches('label');
+    return true;
+  }
+  // Let the grid size each track to its longest answer. Test all grids together
+  // so a long worksheet needs only one layout pass per candidate column count.
+  function fitOpts(groups = d.querySelectorAll(optionSelector)) {
+    let pending = Array.from(groups).filter(isMultipleChoice);
+    for (const count of [4, 2, 1]) {
+      pending.forEach(group => group.dataset.mcColumns = count);
+      if (count > 1) pending = pending.filter(group => group.scrollWidth > group.clientWidth);
+    }
+  }
+  const widths = new WeakMap();
+  const observer = window.ResizeObserver && new ResizeObserver(entries => {
+    const changed = [];
+    for (const { target, contentRect } of entries) {
+      if (widths.get(target) === contentRect.width) continue;
+      widths.set(target, contentRect.width);
+      if (contentRect.width) changed.push(target);
+    }
+    fitOpts(changed);
+  });
+  function watchOptions(group) {
+    if (observer) observer.observe(group);
+  }
+  d.querySelectorAll(optionSelector).forEach(watchOptions);
+  new MutationObserver(records => {
+    const changed = new Set();
+    for (const record of records) {
+      const parent = record.target.parentElement?.closest(optionSelector);
+      const group = record.target.matches?.(optionSelector) ? record.target : parent;
+      if (group) changed.add(group);
+      for (const node of record.addedNodes) {
+        if (node.nodeType !== 1 || group || !node.isConnected) continue;
+        if (node.matches(optionSelector)) changed.add(node);
+        if (node.childElementCount) node.querySelectorAll(optionSelector).forEach(item => changed.add(item));
       }
     }
-    return false;
-  };
-  var fitOpts = function () {
-    $$('.mc-opts, .qz-opts').forEach(function (g) {
-      g.classList.remove('stack', 'half');
-      if (!optsOverflow(g)) return;
-      if (g.classList.contains('cols-4')) { g.classList.add('half'); if (!optsOverflow(g)) return; g.classList.remove('half'); }
-      g.classList.add('stack');
+    changed.forEach(item => {
+      watchOptions(item);
+      if (!isMultipleChoice(item)) delete item.dataset.mcColumns;
     });
-  };
+    if (changed.size) fitOpts(changed);
+  }).observe(d.body, { subtree: true, childList: true, characterData: true });
+  d.addEventListener('load', event => {
+    const group = event.target.closest?.(optionSelector);
+    if (group) fitOpts([group]);
+  }, true);
+  if (d.fonts) d.fonts.addEventListener('loadingdone', () => fitOpts());
   var fitT, fitSoon = function () { clearTimeout(fitT); fitT = setTimeout(fitMath, 150); };
-  if ($('.main .katex') || $('.mc-opts, .qz-opts') || $('.lm-m')) {
+  if ($('.main .katex') || $(optionSelector) || $('.lm-m') || !observer) {
     fitMath();
     window.addEventListener('load', fitMath);
     if (d.fonts && d.fonts.ready) d.fonts.ready.then(fitMath);

@@ -1681,3 +1681,20 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 .ex-sol-b > :first-child { margin-top: .5em; }
 .katex-display { margin: .45em 0; }
 .katex-display.katex-reflow > .katex { font-size: 1.1em; } /* a long chain set again on several lines (site.js) keeps the size of the text's formulas */
+
+/* Screen layout follows the rendered answers, including math and controls. */
+@media screen {
+  [data-mc-columns] {
+    display: grid !important;
+    min-width: 0;
+    column-gap: max(.8em, 10px);
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  [data-mc-columns="4"] { grid-template-columns: repeat(4, minmax(max-content, 1fr)) !important; }
+  [data-mc-columns="2"] { grid-template-columns: repeat(2, minmax(max-content, 1fr)) !important; }
+  [data-mc-columns] > * { min-width: 0; }
+  [data-mc-columns="1"] > * { white-space: normal !important; overflow-wrap: anywhere; }
+  .qz-opts[data-mc-columns="1"] li label { white-space: normal; }
+  .online-worksheet .worksheet-choice-list[data-mc-columns] { column-gap: 2em; }
+}
+@media screen { .jr-plan-options[data-mc-columns] > :last-child { grid-column: 1 / -1; } }
