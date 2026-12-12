@@ -88,3 +88,22 @@ test('multiline numbered lists do not mix inline and automatic numbering', () =>
     }
   }
 });
+
+test('multi-digit upper limits and Newton binomial coefficients survive import', () => {
+  for (const bank of [archive, worksheets, materials]) {
+    for (const q of bank.questions) {
+      for (const field of [q.prompt, q.solution, q.answer, ...q.options]) {
+        assert.doesNotMatch(field, /\\sum(?:\s*\\limits)?\s*_\s*\{[^{}]*\}\s*\^\s*\d{2}/, q.code + '#' + q.anchor);
+      }
+    }
+  }
+  const q = worksheets.questions.find(item => item.code === 'jg2uvh' && item.anchor === 'goi-1300-cau-9');
+  // Repeatedly multiply 1 + 2x by 3 + x, retaining terms through degree 9.
+  const coefficients = [1, 2, ...Array(8).fill(0)];
+  for (let i = 0; i < 11; i++) {
+    for (let j = 9; j >= 0; j--) {
+      coefficients[j] = 3 * coefficients[j] + (j ? coefficients[j - 1] : 0);
+    }
+  }
+  assert.equal(q.answer, String(coefficients[9]));
+});
