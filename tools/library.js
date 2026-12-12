@@ -8,7 +8,7 @@ const { mascot, icon } = require('./art.js');
 const { renderPreviewPanel } = require('./library-pdf-preview.js');
 const onlineWorksheets = require('../data/library-online.json');
 const printWorksheets = require('../data/library-print.json');
-const originalDocuments = [...onlineWorksheets, ...require('../data/library.json'), ...require('../data/library-pdf.json')];
+const originalDocuments = [...onlineWorksheets, ...require('../data/library.json'), ...require('../data/library-pdf.json').map(row => ({ ...row, pdfOnly: true }))];
 const webPapers = require('../data/library-web-papers.json').map((row) => ({ ...row, loai: row.loai ?? 'de-thi' }));
 const documents = [...originalDocuments, ...printWorksheets, ...webPapers];
 const pastPapers = [...webPapers, ...originalDocuments.filter((row) => row.loai === 'de-thi')];
@@ -248,7 +248,7 @@ function libraryCard(row, lang, period, titles) {
   const title = lang === 'en' && titles?.[row.ma] || row.tieu_de;
   const titleLang = lang === 'en' && titles?.[row.ma] ? 'en' : 'vi';
   const titleId = 'library-' + row.ma;
-  const lookup = row.slug ? onlineWorksheetUrl(lang, row) : lookupUrl(row.ma);
+  const lookup = row.pdfOnly ? PDF_ORIGIN + '/' + row.tep_pdf : row.slug ? onlineWorksheetUrl(lang, row) : lookupUrl(row.ma);
   const related = row.loai === 'de-cuong' && !row.tep_loi_giai;
   const solutions = related
     ? lookupUrl(row.phieu_on_cung_lop) + '#loi-giai'
@@ -277,7 +277,7 @@ function libraryCard(row, lang, period, titles) {
   return renderLibraryCard(row, lang, {
     titleId, title, titleLang, period, href: lookup, preview: primaryPreview,
     titlePreview: row.tep_pdf ? ' data-preview-hover' : '',
-    actions: onlineWorksheet ? '' : primary + solutionsAction,
+    actions: onlineWorksheet ? '' : primary + (row.pdfOnly ? '' : solutionsAction),
     details: `<details class="library-study">
       <summary>${lang === 'vi' ? 'Cách ôn tập' : 'Study tips'}</summary>
       <dl>
