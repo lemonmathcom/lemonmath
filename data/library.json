@@ -1,6 +1,7 @@
 [
   {
     "ma": "pf7o25",
+    "ngay_dang": "2026-11-30",
     "lop": 9,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện cuối học kỳ I Toán 9 - Kết nối tri thức",
@@ -11,6 +12,7 @@
   },
   {
     "ma": "nvf2hp",
+    "ngay_dang": "2026-11-30",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện cuối học kỳ I Toán 12 - Kết nối tri thức",
@@ -21,6 +23,7 @@
   },
   {
     "ma": "zga4uh",
+    "ngay_dang": "2026-11-30",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện cuối học kỳ I Toán 10 - Kết nối tri thức",
@@ -31,6 +34,7 @@
   },
   {
     "ma": "c4xk5y",
+    "ngay_dang": "2026-11-30",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện cuối học kỳ I Toán 11 - Kết nối tri thức",
@@ -41,6 +45,7 @@
   },
   {
     "ma": "g5nx4c",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "tieu_de": "Đề kiểm tra giữa học kì I Toán 6 năm học 2026–2027, Trường THCS Tiên Du 1 (Bắc Ninh)",
     "loai": "de-thi",
@@ -48,6 +53,7 @@
   },
   {
     "ma": "zhkck7",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "tieu_de": "Đề kiểm tra giữa học kì I Toán 9 năm học 2026–2027, Trường THCS Lam Sơn (Lâm Đồng)",
     "loai": "de-thi",
@@ -56,6 +62,7 @@
   },
   {
     "ma": "py3gqz",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "tieu_de": "Đề kiểm tra cuối kì I Toán 11 năm học 2025–2026, Trường THPT Hòa Vang (Đà Nẵng)",
     "loai": "de-thi",
@@ -64,6 +71,7 @@
   },
   {
     "ma": "dca74v",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "tieu_de": "Đề thi tốt nghiệp THPT môn Toán năm 2026 lần 2, mã đề 0110",
     "loai": "de-thi",
@@ -72,6 +80,7 @@
   },
   {
     "ma": "dgenkb",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 6 - Bộ 3 - Đọc biểu đồ, đo đạc và chuẩn bị chuyến đi",
@@ -79,6 +88,7 @@
   },
   {
     "ma": "z4eoxq",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 7 - Bộ 3 - Xác suất, biểu đồ và thiết kế đồ đựng",
@@ -86,6 +96,7 @@
   },
   {
     "ma": "k3kcsv",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 8 - Bộ 3 - Số liệu, đất đai và vật liệu",
@@ -93,6 +104,7 @@
   },
   {
     "ma": "afwq5o",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 9 - Bộ 3 - Giao thông, khảo sát và tính điểm",
@@ -100,6 +112,7 @@
   },
   {
     "ma": "4b2j6h",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 10 - Bộ 3 - Mua sắm, thống kê và vùng phủ sóng",
@@ -107,6 +120,7 @@
   },
   {
     "ma": "bljjdk",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 11 - Bộ 3 - Tăng trưởng, số liệu và các mô hình theo thời gian",
@@ -114,6 +128,7 @@
   },
   {
     "ma": "j4lcv6",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 12 - Bộ 3 - Kiểm tra chất lượng, tọa độ và tối ưu",
@@ -121,6 +136,7 @@
   },
   {
     "ma": "zvjvk4",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 6 - Bộ 2 - Nhiệt độ, chi phí và số liệu ở trường",
@@ -128,6 +144,7 @@
   },
   {
     "ma": "ykwcnv",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 7 - Bộ 2 - Tỉ lệ, dữ liệu và dung tích",
@@ -135,6 +152,7 @@
   },
   {
     "ma": "koe2uh",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 8 - Bộ 2 - Đi lại, đo đạc và đọc số liệu",
@@ -142,6 +160,7 @@
   },
   {
     "ma": "wj5gaf",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 9 - Bộ 2 - Thể thao, chuyển động và quyên góp",
@@ -149,6 +168,7 @@
   },
   {
     "ma": "p4h46x",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 10 - Bộ 2 - Số liệu, xác suất và đo đường đi",
@@ -156,6 +176,7 @@
   },
   {
     "ma": "ea7l57",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 11 - Bộ 2 - Thủy triều, quỹ từ thiện và xác suất",
@@ -163,6 +184,7 @@
   },
   {
     "ma": "bfiyhi",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 12 - Bộ 2 - Thiết kế, chuyển động và phân tích dữ liệu",
@@ -170,6 +192,7 @@
   },
   {
     "ma": "bijhls",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 6 - Số liệu, sinh hoạt và mua sắm",
@@ -177,6 +200,7 @@
   },
   {
     "ma": "syy5u2",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 7 - Đọc biểu đồ, tính tỉ lệ và đo thể tích",
@@ -184,6 +208,7 @@
   },
   {
     "ma": "jg4upd",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 8 - Đi lại, mua sắm và đo đạc",
@@ -191,6 +216,7 @@
   },
   {
     "ma": "55vcof",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 9 - Chuyển động, đo khoảng cách và lập kế hoạch",
@@ -198,6 +224,7 @@
   },
   {
     "ma": "mizh7z",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 10 - Đo đạc, mô hình và xác suất",
@@ -205,6 +232,7 @@
   },
   {
     "ma": "zuqgkn",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 11 - Thống kê, sản xuất và đo lường",
@@ -212,6 +240,7 @@
   },
   {
     "ma": "oryxwp",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu bài toán thực tế Toán 12 - Sản xuất, chuyển động và không gian",
@@ -219,6 +248,7 @@
   },
   {
     "ma": "djtj7l",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu vận dụng cao Toán 6 - Số học và bài toán nhiều bước",
@@ -226,6 +256,7 @@
   },
   {
     "ma": "zse6bt",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu vận dụng cao Toán 7 - Tỉ lệ, hình học và bài toán tối ưu",
@@ -233,6 +264,7 @@
   },
   {
     "ma": "7hzjpi",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu vận dụng cao Toán 8 - Mô hình hóa và tìm giá trị tối ưu",
@@ -240,6 +272,7 @@
   },
   {
     "ma": "ebohok",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu vận dụng cao Toán 9 - Tối ưu thời gian, đường đi và chi phí",
@@ -247,6 +280,7 @@
   },
   {
     "ma": "afu2z2",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu vận dụng cao Toán 10 - Vectơ, tọa độ và tối ưu trong thực tế",
@@ -254,6 +288,7 @@
   },
   {
     "ma": "geqjuh",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu vận dụng cao Toán 11 - Dữ liệu, xác suất và hình không gian",
@@ -261,6 +296,7 @@
   },
   {
     "ma": "6vo7rg",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu vận dụng cao Toán 12 - Tối ưu, tích phân và tọa độ trong thực tế",
@@ -268,6 +304,7 @@
   },
   {
     "ma": "paqmrn",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu luyện Toán 6 - Tỉ số, phần trăm và đọc biểu đồ",
@@ -275,6 +312,7 @@
   },
   {
     "ma": "ifrhdo",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu luyện Toán 7 - Đa thức một biến và ứng dụng",
@@ -282,6 +320,7 @@
   },
   {
     "ma": "dqu7qw",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu luyện Toán 8 - Tam giác đồng dạng và đo gián tiếp",
@@ -289,6 +328,7 @@
   },
   {
     "ma": "ytn22c",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu luyện Toán 9 - Diện tích và thể tích trong thực tế",
@@ -296,6 +336,7 @@
   },
   {
     "ma": "u5bbgn",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu luyện Toán 10 - Quy tắc đếm, tổ hợp và xác suất",
@@ -303,6 +344,7 @@
   },
   {
     "ma": "5z3hgi",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu luyện Toán 11 - Đạo hàm, tiếp tuyến và chuyển động",
@@ -310,6 +352,7 @@
   },
   {
     "ma": "pau6uh",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu luyện Toán 12 - Tích phân, diện tích và thể tích",
@@ -317,6 +360,7 @@
   },
   {
     "ma": "anbcmq",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 10 năm học 2025–2026, Trường THPT Lê Quý Đôn (Quảng Trị)",
@@ -325,6 +369,7 @@
   },
   {
     "ma": "b46aan",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 10 năm học 2025–2026, Trường THPT Thiệu Hóa (Thanh Hóa)",
@@ -333,6 +378,7 @@
   },
   {
     "ma": "kr34dg",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 10 năm học 2025–2026, Trường THPT Trần Nguyên Hãn (TP HCM)",
@@ -340,6 +386,7 @@
   },
   {
     "ma": "vxn4jt",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 10 năm học 2025–2026, Trường THPT Hùng Vương (Đồng Nai)",
@@ -347,6 +394,7 @@
   },
   {
     "ma": "a2t6zm",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 11 năm học 2025–2026, Trường THPT Bình Chiểu (TP HCM)",
@@ -354,6 +402,7 @@
   },
   {
     "ma": "rstzba",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 11 năm học 2025–2026, Trường THPT Lê Quý Đôn (Quảng Trị)",
@@ -362,6 +411,7 @@
   },
   {
     "ma": "wyo5zl",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 11 năm học 2025–2026, Trường THPT Phan Châu Trinh (Đà Nẵng)",
@@ -370,6 +420,7 @@
   },
   {
     "ma": "z56eq3",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 11 năm học 2025–2026, Sở GD&ĐT Bắc Ninh (Bắc Ninh)",
@@ -377,6 +428,7 @@
   },
   {
     "ma": "ozyl4t",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 12 năm học 2025–2026, Trường THPT Đông Hà (Quảng Trị)",
@@ -385,6 +437,7 @@
   },
   {
     "ma": "pcfpz6",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 12 năm học 2025–2026, Trường THPT Lê Quý Đôn (Hải Phòng)",
@@ -393,6 +446,7 @@
   },
   {
     "ma": "u5gtmc",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 12 năm học 2025–2026, Trường THPT Ngô Gia Tự (Đắk Lắk)",
@@ -401,6 +455,7 @@
   },
   {
     "ma": "zzbxb4",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 12 năm học 2025–2026, Trường THPT Đỗ Đăng Tuyển (Đà Nẵng)",
@@ -409,6 +464,7 @@
   },
   {
     "ma": "3ndjva",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 6 năm học 2025–2026, Trường THCS Tam Hưng (Hà Nội)",
@@ -416,6 +472,7 @@
   },
   {
     "ma": "i3c5wz",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 6 năm học 2025–2026, Trường THCS Phước Bửu (TP HCM)",
@@ -423,6 +480,7 @@
   },
   {
     "ma": "kcdkvx",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 6 năm học 2025–2026, Trường THCS Nguyễn Thị Thập (TP HCM)",
@@ -430,6 +488,7 @@
   },
   {
     "ma": "sejlxh",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 6 năm học 2025–2026, Trường THCS Trần Quốc Tuấn (TP HCM)",
@@ -437,6 +496,7 @@
   },
   {
     "ma": "5dvzve",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 7 năm học 2025–2026, Trường THCS Nguyễn Thị Thập (TP HCM)",
@@ -444,6 +504,7 @@
   },
   {
     "ma": "khumou",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 7 năm học 2025–2026, Trường THCS Võ Trường Toản (TP HCM)",
@@ -451,6 +512,7 @@
   },
   {
     "ma": "wbanqx",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 7 năm học 2025–2026, Trường THCS Trần Phú (Hải Phòng)",
@@ -458,6 +520,7 @@
   },
   {
     "ma": "we3wn5",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 7 năm học 2025–2026, Trường THCS Chúc Sơn (Hà Nội)",
@@ -465,6 +528,7 @@
   },
   {
     "ma": "5jokqw",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 8 năm học 2025–2026, Trường THCS xã Việt Xuyên (Hà Tĩnh)",
@@ -472,6 +536,7 @@
   },
   {
     "ma": "imjkrx",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 8 năm học 2025–2026, Trường THCS Lê Ngọc Hân (Hà Nội)",
@@ -479,6 +544,7 @@
   },
   {
     "ma": "uctv3y",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 8 năm học 2025–2026, Trường THCS Nguyễn Thị Thập (TP HCM)",
@@ -486,6 +552,7 @@
   },
   {
     "ma": "utsqzz",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 8 năm học 2025–2026, Trường THCS Chúc Sơn (Hà Nội)",
@@ -493,6 +560,7 @@
   },
   {
     "ma": "apfb6a",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 9 năm học 2025–2026, Trường THCS Đại Áng (Hà Nội)",
@@ -500,6 +568,7 @@
   },
   {
     "ma": "gtprvl",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 9 năm học 2025–2026, Trường THCS Mai Dịch (Hà Nội)",
@@ -507,6 +576,7 @@
   },
   {
     "ma": "ig7uyp",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 9 năm học 2025–2026, Trường THCS Nguyễn Thị Thập (TP HCM)",
@@ -514,6 +584,7 @@
   },
   {
     "ma": "tdfe6x",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 9 năm học 2025–2026, Trường THCS Phước Bửu (TP HCM)",
@@ -521,6 +592,7 @@
   },
   {
     "ma": "z2ti3o",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 6 năm học 2025–2026, Trường THCS Chúc Sơn (Hà Nội)",
@@ -529,6 +601,7 @@
   },
   {
     "ma": "5qxkeb",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 7 năm học 2025–2026, Trường THCS Chu Văn An (Gia Lai)",
@@ -536,6 +609,7 @@
   },
   {
     "ma": "qw3wev",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 8 năm học 2025–2026, Trường THCS Phước Bửu (TP HCM)",
@@ -543,6 +617,7 @@
   },
   {
     "ma": "kvqood",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 9 năm học 2025–2026, Trường THCS Phan Đình Phùng (Đà Nẵng)",
@@ -550,6 +625,7 @@
   },
   {
     "ma": "gykbp5",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 10 năm học 2025–2026, Trường THPT Giao Thủy (Ninh Bình)",
@@ -558,6 +634,7 @@
   },
   {
     "ma": "4aty47",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 11 năm học 2025–2026, Trường THPT Đông Hà (Quảng Trị)",
@@ -566,6 +643,7 @@
   },
   {
     "ma": "35heli",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì II Toán 12 năm học 2025–2026, Trường THPT Kiến An (Hải Phòng)",
@@ -574,6 +652,7 @@
   },
   {
     "ma": "kwb5eg",
+    "ngay_dang": "2026-11-27",
     "lop": 6,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 6 năm học 2025–2026, Trường THCS Ngô Sĩ Liên (Hà Nội)",
@@ -581,6 +660,7 @@
   },
   {
     "ma": "jfk7r6",
+    "ngay_dang": "2026-11-27",
     "lop": 6,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 6 năm học 2025–2026, Trường THCS Phạm Hữu Lầu (TP. Hồ Chí Minh)",
@@ -588,6 +668,7 @@
   },
   {
     "ma": "uzgrah",
+    "ngay_dang": "2026-11-27",
     "lop": 6,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 6 năm học 2025–2026, Trường THCS Tân Triều (Hà Nội)",
@@ -595,6 +676,7 @@
   },
   {
     "ma": "aqp6me",
+    "ngay_dang": "2026-11-27",
     "lop": 6,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 6 năm học 2025–2026, Trường THCS Võ Trường Toản (TP. Hồ Chí Minh)",
@@ -602,6 +684,7 @@
   },
   {
     "ma": "t6gndl",
+    "ngay_dang": "2026-11-27",
     "lop": 6,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 6 năm học 2025–2026, Trường THCS Ái Mộ (Hà Nội)",
@@ -609,6 +692,7 @@
   },
   {
     "ma": "zejdiq",
+    "ngay_dang": "2026-11-27",
     "lop": 6,
     "loai": "de-cuong",
     "tieu_de": "Đề cương ôn tập cuối học kì 1 Toán 6 năm học 2025–2026, Trường THCS Nguyễn Trãi (Hà Nội)",
@@ -617,6 +701,7 @@
   },
   {
     "ma": "3qztsc",
+    "ngay_dang": "2026-11-27",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập cuối học kì 1 Toán 6 năm học 2025–2026",
@@ -624,6 +709,7 @@
   },
   {
     "ma": "j4eb2m",
+    "ngay_dang": "2026-11-27",
     "lop": 7,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 7 năm học 2025–2026, Trường PTDTBT THCS Thái Niên (Lào Cai)",
@@ -632,6 +718,7 @@
   },
   {
     "ma": "zw7vgc",
+    "ngay_dang": "2026-11-27",
     "lop": 7,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 7 năm học 2025–2026, Trường THCS Ngô Sĩ Liên (Hà Nội)",
@@ -639,6 +726,7 @@
   },
   {
     "ma": "2oy65e",
+    "ngay_dang": "2026-11-27",
     "lop": 7,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 7 năm học 2025–2026, Trường THCS Phạm Hữu Lầu (TP. Hồ Chí Minh)",
@@ -646,6 +734,7 @@
   },
   {
     "ma": "ssczjl",
+    "ngay_dang": "2026-11-27",
     "lop": 7,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 7 năm học 2025–2026, Trường THCS Võ Trường Toản (TP. Hồ Chí Minh)",
@@ -653,6 +742,7 @@
   },
   {
     "ma": "hjy6y5",
+    "ngay_dang": "2026-11-27",
     "lop": 7,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 7 năm học 2025–2026, Trường THCS Ái Mộ (Hà Nội)",
@@ -660,6 +750,7 @@
   },
   {
     "ma": "4ld3pc",
+    "ngay_dang": "2026-11-27",
     "lop": 7,
     "loai": "de-cuong",
     "tieu_de": "Đề cương ôn tập cuối học kì 1 Toán 7 năm học 2025–2026, Trường THCS Hoàng Hoa Thám (TP. Hồ Chí Minh)",
@@ -668,6 +759,7 @@
   },
   {
     "ma": "j47aet",
+    "ngay_dang": "2026-11-27",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập cuối học kì 1 Toán 7 năm học 2025–2026",
@@ -675,6 +767,7 @@
   },
   {
     "ma": "ejhv4z",
+    "ngay_dang": "2026-11-27",
     "lop": 8,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 8 năm học 2025–2026, Trường PTDTBT THCS Nậm Mòn (Lào Cai)",
@@ -683,6 +776,7 @@
   },
   {
     "ma": "ozbgpp",
+    "ngay_dang": "2026-11-27",
     "lop": 8,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 8 năm học 2025–2026, Trường THCS Ngô Sĩ Liên (Hà Nội)",
@@ -690,6 +784,7 @@
   },
   {
     "ma": "cselll",
+    "ngay_dang": "2026-11-27",
     "lop": 8,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 8 năm học 2025–2026, Trường THCS Ngọc Thụy (Hà Nội)",
@@ -697,6 +792,7 @@
   },
   {
     "ma": "3fj5bx",
+    "ngay_dang": "2026-11-27",
     "lop": 8,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 8 năm học 2025–2026, Trường THCS Phạm Hữu Lầu (TP. Hồ Chí Minh)",
@@ -704,6 +800,7 @@
   },
   {
     "ma": "m5z5pq",
+    "ngay_dang": "2026-11-27",
     "lop": 8,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 8 năm học 2025–2026, Trường THCS Võ Trường Toản (TP. Hồ Chí Minh)",
@@ -711,6 +808,7 @@
   },
   {
     "ma": "iur6rf",
+    "ngay_dang": "2026-11-27",
     "lop": 8,
     "loai": "de-cuong",
     "tieu_de": "Đề cương ôn tập cuối học kì 1 Toán 8 năm học 2025–2026, Trường THCS Nguyễn Du (Lâm Đồng)",
@@ -719,6 +817,7 @@
   },
   {
     "ma": "b7zkgx",
+    "ngay_dang": "2026-11-27",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập cuối học kì 1 Toán 8 năm học 2025–2026",
@@ -726,6 +825,7 @@
   },
   {
     "ma": "gdqtpi",
+    "ngay_dang": "2026-11-27",
     "lop": 9,
     "loai": "de-thi",
     "tieu_de": "Đề khảo sát cuối học kì 1 Toán 9 năm học 2025–2026, Sở Giáo dục và Đào tạo Hưng Yên (Hưng Yên)",
@@ -734,6 +834,7 @@
   },
   {
     "ma": "ngezaq",
+    "ngay_dang": "2026-11-27",
     "lop": 9,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 9 năm học 2025–2026, Trường THCS Ngô Sĩ Liên (Hà Nội)",
@@ -741,6 +842,7 @@
   },
   {
     "ma": "qr33hp",
+    "ngay_dang": "2026-11-27",
     "lop": 9,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 9 năm học 2025–2026, Trường THCS Phạm Hữu Lầu (TP. Hồ Chí Minh)",
@@ -748,6 +850,7 @@
   },
   {
     "ma": "fukr3a",
+    "ngay_dang": "2026-11-27",
     "lop": 9,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 9 năm học 2025–2026, Trường THCS Quán Toan (Hải Phòng)",
@@ -755,6 +858,7 @@
   },
   {
     "ma": "qeiga6",
+    "ngay_dang": "2026-11-27",
     "lop": 9,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 9 năm học 2025–2026, Trường THCS Trưng Vương (Hà Nội)",
@@ -762,6 +866,7 @@
   },
   {
     "ma": "qk3lo5",
+    "ngay_dang": "2026-11-27",
     "lop": 9,
     "loai": "de-cuong",
     "tieu_de": "Đề cương ôn tập cuối học kì 1 Toán 9 năm học 2025–2026, Trường THCS Nguyễn Văn Linh (TP. Hồ Chí Minh)",
@@ -770,6 +875,7 @@
   },
   {
     "ma": "nfdi54",
+    "ngay_dang": "2026-11-27",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập cuối học kì 1 Toán 9 năm học 2025–2026",
@@ -777,6 +883,7 @@
   },
   {
     "ma": "yiki36",
+    "ngay_dang": "2026-11-27",
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề khảo sát cuối học kì 1 Toán 10 năm học 2025–2026, Sở Giáo dục và Đào tạo Hưng Yên (Hưng Yên)",
@@ -785,6 +892,7 @@
   },
   {
     "ma": "snorg2",
+    "ngay_dang": "2026-11-27",
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 10 năm học 2025–2026, Trường THPT Hòa Vang (Đà Nẵng)",
@@ -793,6 +901,7 @@
   },
   {
     "ma": "l3ykrf",
+    "ngay_dang": "2026-11-27",
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 10 năm học 2025–2026, Trường THPT Vạn Xuân - HĐ (Hà Nội)",
@@ -801,6 +910,7 @@
   },
   {
     "ma": "4idahd",
+    "ngay_dang": "2026-11-27",
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 10 năm học 2025–2026, Trường THPT số 1 Ngô Gia Tự (Đắk Lắk)",
@@ -809,6 +919,7 @@
   },
   {
     "ma": "7hxgmw",
+    "ngay_dang": "2026-11-27",
     "lop": 10,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 10 năm học 2025–2026, Trường THPT Đô Lương 1 (Nghệ An)",
@@ -817,6 +928,7 @@
   },
   {
     "ma": "wi534s",
+    "ngay_dang": "2026-11-27",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương ôn tập cuối học kì 1 Toán 10 năm học 2025–2026, Trường THPT Trần Phú – Hoàn Kiếm (Hà Nội)",
@@ -825,6 +937,7 @@
   },
   {
     "ma": "m7hl4j",
+    "ngay_dang": "2026-11-27",
     "lop": 10,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập cuối học kì 1 Toán 10 năm học 2025–2026",
@@ -832,6 +945,7 @@
   },
   {
     "ma": "a5qfs2",
+    "ngay_dang": "2026-11-27",
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề khảo sát cuối học kì 1 Toán 11 năm học 2025–2026, Sở Giáo dục và Đào tạo Hưng Yên (Hưng Yên)",
@@ -840,6 +954,7 @@
   },
   {
     "ma": "6zsuhg",
+    "ngay_dang": "2026-11-27",
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 11 năm học 2025–2026, Trường THPT Cù Chính Lan (Phú Thọ)",
@@ -848,6 +963,7 @@
   },
   {
     "ma": "r26dly",
+    "ngay_dang": "2026-11-27",
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 11 năm học 2025–2026, Trường THPT Duy Tân (Quảng Ngãi)",
@@ -856,6 +972,7 @@
   },
   {
     "ma": "u6kuvd",
+    "ngay_dang": "2026-11-27",
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 11 năm học 2025–2026, Trường THPT Krông Bông (Đắk Lắk)",
@@ -864,6 +981,7 @@
   },
   {
     "ma": "irxj63",
+    "ngay_dang": "2026-11-27",
     "lop": 11,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 11 năm học 2025–2026, Trường THPT Nguyễn Thái Bình (TP. Hồ Chí Minh)",
@@ -872,6 +990,7 @@
   },
   {
     "ma": "gmambr",
+    "ngay_dang": "2026-11-27",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương ôn tập cuối học kì 1 Toán 11 năm học 2025–2026, Trường THPT Hoàng Văn Thụ (Hà Nội)",
@@ -880,6 +999,7 @@
   },
   {
     "ma": "4q7qfu",
+    "ngay_dang": "2026-11-27",
     "lop": 11,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập cuối học kì 1 Toán 11 năm học 2025–2026",
@@ -887,6 +1007,7 @@
   },
   {
     "ma": "hnlqgp",
+    "ngay_dang": "2026-11-27",
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 12 năm học 2025–2026, Sở Giáo dục và Đào tạo thành phố Cần Thơ (Cần Thơ)",
@@ -895,6 +1016,7 @@
   },
   {
     "ma": "n7r7fh",
+    "ngay_dang": "2026-11-27",
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 12 năm học 2025–2026, Trường THPT Nguyễn Thái Bình (TP. Hồ Chí Minh)",
@@ -903,6 +1025,7 @@
   },
   {
     "ma": "y5yix3",
+    "ngay_dang": "2026-11-27",
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 12 năm học 2025–2026, Trường THPT Nhữ Văn Lan (Hải Phòng)",
@@ -911,6 +1034,7 @@
   },
   {
     "ma": "adrh34",
+    "ngay_dang": "2026-11-27",
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 12 năm học 2025–2026, Trường THPT chuyên Lê Khiết (Quảng Ngãi)",
@@ -919,6 +1043,7 @@
   },
   {
     "ma": "wlb4r7",
+    "ngay_dang": "2026-11-27",
     "lop": 12,
     "loai": "de-thi",
     "tieu_de": "Đề kiểm tra cuối học kì 1 Toán 12 năm học 2025–2026, Trường THPT số 1 Ngô Gia Tự (Đắk Lắk)",
@@ -927,6 +1052,7 @@
   },
   {
     "ma": "4atuzh",
+    "ngay_dang": "2026-11-27",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương ôn tập cuối học kì 1 Toán 12 năm học 2025–2026, Trường THPT Bắc Thăng Long (Hà Nội)",
@@ -935,6 +1061,7 @@
   },
   {
     "ma": "wl7iag",
+    "ngay_dang": "2026-11-27",
     "lop": 12,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập cuối học kì 1 Toán 12 năm học 2025–2026",
@@ -942,6 +1069,7 @@
   },
   {
     "ma": "fa65e2",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 6 · Số học",
@@ -950,6 +1078,7 @@
   },
   {
     "ma": "spm4dj",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 6 · Đếm đường thẳng và giao điểm",
@@ -958,6 +1087,7 @@
   },
   {
     "ma": "suymum",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Đề ôn tập Toán 6 · Phân số, chia hết và đếm đường thẳng",
@@ -967,6 +1097,7 @@
   },
   {
     "ma": "4rwunc",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 7 · Biến đổi biểu thức",
@@ -975,6 +1106,7 @@
   },
   {
     "ma": "m2gd6j",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 7 · Tìm số và mô hình hóa",
@@ -983,6 +1115,7 @@
   },
   {
     "ma": "45aqrk",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 7 · Xác suất",
@@ -991,6 +1124,7 @@
   },
   {
     "ma": "ayqgyy",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Đề ôn tập Toán 7 · Lũy thừa, tỉ lệ thức, xác suất và số nguyên",
@@ -1000,6 +1134,7 @@
   },
   {
     "ma": "k4wapb",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Phân thức đại số",
@@ -1008,6 +1143,7 @@
   },
   {
     "ma": "yxidiw",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Tam giác đồng dạng và vuông",
@@ -1016,6 +1152,7 @@
   },
   {
     "ma": "jf3wwm",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Lập phương trình từ năng suất",
@@ -1024,6 +1161,7 @@
   },
   {
     "ma": "izawto",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Đề ôn lập phương trình số 1 · 35 phút",
@@ -1032,6 +1170,7 @@
   },
   {
     "ma": "p4sf6r",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Đề ôn lập phương trình số 2 · 35 phút",
@@ -1040,6 +1179,7 @@
   },
   {
     "ma": "qfqxz4",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Đề ôn tập Toán 8 · Phân thức, hình học và lập phương trình",
@@ -1049,6 +1189,7 @@
   },
   {
     "ma": "kpb46w",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Thêm bớt và chuyển lượng",
@@ -1057,6 +1198,7 @@
   },
   {
     "ma": "gztrif",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Tìm số và phân số",
@@ -1065,6 +1207,7 @@
   },
   {
     "ma": "a43e7f",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Số có hai chữ số",
@@ -1073,6 +1216,7 @@
   },
   {
     "ma": "a6ykdr",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Tuổi ở các thời điểm",
@@ -1081,6 +1225,7 @@
   },
   {
     "ma": "oyt2jk",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Năng suất và chuyển động",
@@ -1089,6 +1234,7 @@
   },
   {
     "ma": "vq4ojj",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Phương trình, bất phương trình và căn thức",
@@ -1097,6 +1243,7 @@
   },
   {
     "ma": "6xw7ma",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Hình học và đo lường",
@@ -1105,6 +1252,7 @@
   },
   {
     "ma": "5jbtlp",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Đề ôn tập Toán 9 · Phương trình, căn thức và hình học",
@@ -1114,6 +1262,7 @@
   },
   {
     "ma": "wedaxe",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 6 · Chia hết, ước chung và bội chung",
@@ -1122,6 +1271,7 @@
   },
   {
     "ma": "3wkrrh",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 6 · Số nguyên và phép tính có dấu",
@@ -1130,6 +1280,7 @@
   },
   {
     "ma": "7kn2wa",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 6 · Phân số và bài toán về phần của một lượng",
@@ -1138,6 +1289,7 @@
   },
   {
     "ma": "vx5end",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 6 · Số thập phân và tỉ số phần trăm",
@@ -1146,6 +1298,7 @@
   },
   {
     "ma": "y6e4eq",
+    "ngay_dang": "2026-11-28",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 6 · Điểm, đường thẳng và đoạn thẳng",
@@ -1154,6 +1307,7 @@
   },
   {
     "ma": "vql2ij",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 7 · Số hữu tỉ và lũy thừa",
@@ -1162,6 +1316,7 @@
   },
   {
     "ma": "bizig6",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 7 · Số thực, căn bậc hai và giá trị tuyệt đối",
@@ -1170,6 +1325,7 @@
   },
   {
     "ma": "ejrnpg",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 7 · Tỉ lệ thức và dãy tỉ số bằng nhau",
@@ -1178,6 +1334,7 @@
   },
   {
     "ma": "traxo6",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 7 · Đại lượng tỉ lệ thuận và tỉ lệ nghịch",
@@ -1186,6 +1343,7 @@
   },
   {
     "ma": "q4hep4",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 7 · Đa thức một biến và nghiệm",
@@ -1194,6 +1352,7 @@
   },
   {
     "ma": "betafk",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 7 · Đường thẳng song song và góc",
@@ -1202,6 +1361,7 @@
   },
   {
     "ma": "niafuc",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 7 · Tam giác bằng nhau và tam giác cân",
@@ -1210,6 +1370,7 @@
   },
   {
     "ma": "dh5b7c",
+    "ngay_dang": "2026-11-28",
     "lop": 7,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 7 · Xác suất của biến cố",
@@ -1218,6 +1379,7 @@
   },
   {
     "ma": "5kf56n",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Đa thức nhiều biến",
@@ -1226,6 +1388,7 @@
   },
   {
     "ma": "pc63oq",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Hằng đẳng thức và phân tích thành nhân tử",
@@ -1234,6 +1397,7 @@
   },
   {
     "ma": "v3vwdb",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Phân thức đại số",
@@ -1242,6 +1406,7 @@
   },
   {
     "ma": "2dme4f",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Phương trình bậc nhất một ẩn",
@@ -1250,6 +1415,7 @@
   },
   {
     "ma": "ueg4bm",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Giải toán bằng cách lập phương trình",
@@ -1258,6 +1424,7 @@
   },
   {
     "ma": "ysrmom",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Hàm số bậc nhất và đồ thị",
@@ -1266,6 +1433,7 @@
   },
   {
     "ma": "hat2e2",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Tứ giác và dấu hiệu nhận biết",
@@ -1274,6 +1442,7 @@
   },
   {
     "ma": "jkvxjp",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Định lí Thalès và đường trung bình",
@@ -1282,6 +1451,7 @@
   },
   {
     "ma": "4h67hg",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Tam giác đồng dạng và ứng dụng",
@@ -1290,6 +1460,7 @@
   },
   {
     "ma": "2c37nx",
+    "ngay_dang": "2026-11-28",
     "lop": 8,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 8 · Định lí Pythagore và định lí đảo",
@@ -1298,6 +1469,7 @@
   },
   {
     "ma": "fux66e",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Căn thức và điều kiện xác định",
@@ -1306,6 +1478,7 @@
   },
   {
     "ma": "wxvu4p",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Biến đổi biểu thức chứa căn",
@@ -1314,6 +1487,7 @@
   },
   {
     "ma": "ybiukn",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Phương trình tích và phương trình chứa ẩn ở mẫu",
@@ -1322,6 +1496,7 @@
   },
   {
     "ma": "eoq4x5",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Bất phương trình bậc nhất một ẩn",
@@ -1330,6 +1505,7 @@
   },
   {
     "ma": "bo7v75",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Hệ hai phương trình bậc nhất hai ẩn",
@@ -1338,6 +1514,7 @@
   },
   {
     "ma": "rqvpiu",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Giải bài toán bằng cách lập hệ",
@@ -1346,6 +1523,7 @@
   },
   {
     "ma": "z5kgsn",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Hàm số y = ax² và đồ thị",
@@ -1354,6 +1532,7 @@
   },
   {
     "ma": "omwegs",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Phương trình bậc hai và hệ thức Viète",
@@ -1362,6 +1541,7 @@
   },
   {
     "ma": "mmvfip",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Tỉ số lượng giác trong tam giác vuông",
@@ -1370,6 +1550,7 @@
   },
   {
     "ma": "c7dd7v",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Đường tròn, dây và tiếp tuyến",
@@ -1378,6 +1559,7 @@
   },
   {
     "ma": "ov4bi3",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Góc nội tiếp và tứ giác nội tiếp",
@@ -1386,6 +1568,7 @@
   },
   {
     "ma": "dohdeg",
+    "ngay_dang": "2026-11-28",
     "lop": 9,
     "loai": "phieu-on-tap",
     "tieu_de": "Toán 9 · Hình trụ, hình nón và hình cầu",
@@ -1394,6 +1577,7 @@
   },
   {
     "ma": "35eo4s",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì I · 02 · Tập hợp và các phép toán trên tập hợp và số gần đúng và sai số",
@@ -1402,6 +1586,7 @@
   },
   {
     "ma": "a6rauf",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì I · 07 · Các khái niệm mở đầu",
@@ -1410,6 +1595,7 @@
   },
   {
     "ma": "ctvh3g",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì I · 10 · Vectơ trong mặt phẳng toạ độ",
@@ -1418,6 +1604,7 @@
   },
   {
     "ma": "e7zjvu",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì I · 04 · Hệ bất phương trình bậc nhất hai ẩn và các số đặc trưng đo độ phân tán",
@@ -1426,6 +1613,7 @@
   },
   {
     "ma": "forjxi",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì I · 05 · Giá trị lượng giác của một góc từ 0° đến 180°",
@@ -1434,6 +1622,7 @@
   },
   {
     "ma": "my7jee",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì I · 03 · Bất phương trình bậc nhất hai ẩn và các số đặc trưng đo xu thế trung tâm",
@@ -1442,6 +1631,7 @@
   },
   {
     "ma": "uaikck",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì I · 09 · Tích vectơ với một số",
@@ -1450,6 +1640,7 @@
   },
   {
     "ma": "y5s5c5",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì I · 08 · Tổng và hiệu của hai vectơ",
@@ -1458,6 +1649,7 @@
   },
   {
     "ma": "yrputj",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì I · 01 · Mệnh đề và tích vô hướng của hai vectơ",
@@ -1466,6 +1658,7 @@
   },
   {
     "ma": "zc7qaf",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì I · 06 · Hệ thức lượng trong tam giác",
@@ -1474,6 +1667,7 @@
   },
   {
     "ma": "26pl7k",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì II · 05 · Phương trình đường thẳng",
@@ -1482,6 +1676,7 @@
   },
   {
     "ma": "ahxjtl",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì II · 04 · Phương trình quy về phương trình bậc hai",
@@ -1490,6 +1685,7 @@
   },
   {
     "ma": "dq2rwe",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì II · 02 · Hàm số bậc hai và biến cố và định nghĩa cổ điển của xác suất",
@@ -1498,6 +1694,7 @@
   },
   {
     "ma": "dztgaz",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì II · 01 · Hàm số và nhị thức Newton",
@@ -1506,6 +1703,7 @@
   },
   {
     "ma": "gjihhi",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì II · 03 · Dấu của tam thức bậc hai và thực hành tính xác suất theo định nghĩa cổ điển",
@@ -1514,6 +1712,7 @@
   },
   {
     "ma": "gocskw",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì II · 10 · Hoán vị, chỉnh hợp và tổ hợp",
@@ -1522,6 +1721,7 @@
   },
   {
     "ma": "ihwbel",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì II · 08 · Ba đường conic",
@@ -1530,6 +1730,7 @@
   },
   {
     "ma": "pykezz",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì II · 09 · Quy tắc đếm",
@@ -1538,6 +1739,7 @@
   },
   {
     "ma": "si6ios",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì II · 06 · Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách",
@@ -1546,6 +1748,7 @@
   },
   {
     "ma": "ylcmf6",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Cuối học kì II · 07 · Đường tròn trong mặt phẳng toạ độ",
@@ -1554,6 +1757,7 @@
   },
   {
     "ma": "34mtad",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì I · 01 · Mệnh đề",
@@ -1562,6 +1766,7 @@
   },
   {
     "ma": "7r5cq2",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì I · 07 · Mệnh đề và tập hợp và các phép toán trên tập hợp",
@@ -1570,6 +1775,7 @@
   },
   {
     "ma": "enaapy",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì I · 03 · Bất phương trình bậc nhất hai ẩn",
@@ -1578,6 +1784,7 @@
   },
   {
     "ma": "h7brxq",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì I · 02 · Tập hợp và các phép toán trên tập hợp",
@@ -1586,6 +1793,7 @@
   },
   {
     "ma": "osaxdb",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì I · 06 · Hệ thức lượng trong tam giác",
@@ -1594,6 +1802,7 @@
   },
   {
     "ma": "ucsu6p",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì I · 10 · Hệ bất phương trình bậc nhất hai ẩn và giá trị lượng giác của một góc từ 0° đến 180°",
@@ -1602,6 +1811,7 @@
   },
   {
     "ma": "vvmdse",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì I · 04 · Hệ bất phương trình bậc nhất hai ẩn",
@@ -1610,6 +1820,7 @@
   },
   {
     "ma": "waaroo",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì I · 09 · Bất phương trình bậc nhất hai ẩn và hệ bất phương trình bậc nhất hai ẩn",
@@ -1618,6 +1829,7 @@
   },
   {
     "ma": "wrkwfa",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì I · 05 · Giá trị lượng giác của một góc từ 0° đến 180°",
@@ -1626,6 +1838,7 @@
   },
   {
     "ma": "yob3jo",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì I · 08 · Tập hợp và các phép toán trên tập hợp và bất phương trình bậc nhất hai ẩn",
@@ -1634,6 +1847,7 @@
   },
   {
     "ma": "2h7yql",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì II · 02 · Hàm số bậc hai",
@@ -1642,6 +1856,7 @@
   },
   {
     "ma": "6uexw3",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì II · 04 · Phương trình quy về phương trình bậc hai",
@@ -1650,6 +1865,7 @@
   },
   {
     "ma": "7tob5l",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì II · 09 · Hàm số và hàm số bậc hai",
@@ -1658,6 +1874,7 @@
   },
   {
     "ma": "gwqwkl",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì II · 06 · Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách",
@@ -1666,6 +1883,7 @@
   },
   {
     "ma": "itaefa",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì II · 07 · Đường tròn trong mặt phẳng toạ độ",
@@ -1674,6 +1892,7 @@
   },
   {
     "ma": "kcj6ah",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì II · 01 · Hàm số",
@@ -1682,6 +1901,7 @@
   },
   {
     "ma": "m7jclt",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì II · 03 · Dấu của tam thức bậc hai",
@@ -1690,6 +1910,7 @@
   },
   {
     "ma": "omwq5m",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì II · 08 · Ba đường conic",
@@ -1698,6 +1919,7 @@
   },
   {
     "ma": "wcunhq",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì II · 05 · Phương trình đường thẳng",
@@ -1706,6 +1928,7 @@
   },
   {
     "ma": "wjb7x3",
+    "ngay_dang": "2026-11-28",
     "lop": 10,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 10 · Giữa học kì II · 10 · Hàm số bậc hai và dấu của tam thức bậc hai",
@@ -1714,6 +1937,7 @@
   },
   {
     "ma": "3nuurp",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì I · 09 · Các số đặc trưng đo xu thế trung tâm",
@@ -1722,6 +1946,7 @@
   },
   {
     "ma": "3romju",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì I · 10 · Đường thẳng và mặt phẳng trong không gian",
@@ -1730,6 +1955,7 @@
   },
   {
     "ma": "5tpgl4",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì I · 02 · Công thức lượng giác và đường thẳng và mặt phẳng song song",
@@ -1738,6 +1964,7 @@
   },
   {
     "ma": "bb7dlt",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì I · 08 · Mẫu số liệu ghép nhóm",
@@ -1746,6 +1973,7 @@
   },
   {
     "ma": "gllchf",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì I · 04 · Phương trình lượng giác cơ bản và phép chiếu song song",
@@ -1754,6 +1982,7 @@
   },
   {
     "ma": "ibqevs",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì I · 01 · Giá trị lượng giác của góc lượng giác và hai đường thẳng song song",
@@ -1762,6 +1991,7 @@
   },
   {
     "ma": "ofgkxi",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì I · 03 · Hàm số lượng giác và hai mặt phẳng song song",
@@ -1770,6 +2000,7 @@
   },
   {
     "ma": "te2qbn",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì I · 06 · Cấp số cộng và giới hạn của hàm số",
@@ -1778,6 +2009,7 @@
   },
   {
     "ma": "vol3bx",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì I · 05 · Dãy số và giới hạn của dãy số",
@@ -1786,6 +2018,7 @@
   },
   {
     "ma": "vz2yyn",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì I · 07 · Cấp số nhân và hàm số liên tục",
@@ -1794,6 +2027,7 @@
   },
   {
     "ma": "a3s2xq",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì II · 06 · Các quy tắc tính đạo hàm và công thức nhân xác suất cho hai biến cố độc lập",
@@ -1802,6 +2036,7 @@
   },
   {
     "ma": "auamzj",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì II · 04 · Phương trình, bất phương trình mũ và lôgarit và biến cố hợp, biến cố giao, biến cố độc lập",
@@ -1810,6 +2045,7 @@
   },
   {
     "ma": "bgj7p2",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì II · 02 · Lôgarit và khoảng cách trong không gian",
@@ -1818,6 +2054,7 @@
   },
   {
     "ma": "iv2bmu",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì II · 03 · Hàm số mũ và hàm số lôgarit và thể tích",
@@ -1826,6 +2063,7 @@
   },
   {
     "ma": "jzbidu",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì II · 10 · Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng",
@@ -1834,6 +2072,7 @@
   },
   {
     "ma": "lapdhm",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì II · 08 · Hai đường thẳng vuông góc",
@@ -1842,6 +2081,7 @@
   },
   {
     "ma": "lbilad",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì II · 07 · Đạo hàm cấp hai",
@@ -1850,6 +2090,7 @@
   },
   {
     "ma": "mqdgte",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì II · 09 · Đường thẳng vuông góc với mặt phẳng",
@@ -1858,6 +2099,7 @@
   },
   {
     "ma": "xv3tmy",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì II · 05 · Đạo hàm và công thức cộng xác suất",
@@ -1866,6 +2108,7 @@
   },
   {
     "ma": "yr74tl",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Cuối học kì II · 01 · Luỹ thừa với số mũ thực và hai mặt phẳng vuông góc",
@@ -1874,6 +2117,7 @@
   },
   {
     "ma": "4pa5gh",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì I · 09 · Công thức lượng giác và hàm số lượng giác",
@@ -1882,6 +2126,7 @@
   },
   {
     "ma": "6db5lj",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì I · 08 · Giá trị lượng giác của góc lượng giác và công thức lượng giác",
@@ -1890,6 +2135,7 @@
   },
   {
     "ma": "are4wc",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì I · 10 · Hàm số lượng giác và phương trình lượng giác cơ bản",
@@ -1898,6 +2144,7 @@
   },
   {
     "ma": "b23iyy",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì I · 04 · Phương trình lượng giác cơ bản",
@@ -1906,6 +2153,7 @@
   },
   {
     "ma": "ba34fs",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì I · 07 · Cấp số nhân",
@@ -1914,6 +2162,7 @@
   },
   {
     "ma": "chnyy7",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì I · 03 · Hàm số lượng giác",
@@ -1922,6 +2171,7 @@
   },
   {
     "ma": "f5s3ga",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì I · 06 · Cấp số cộng",
@@ -1930,6 +2180,7 @@
   },
   {
     "ma": "ov7ixw",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì I · 02 · Công thức lượng giác",
@@ -1938,6 +2189,7 @@
   },
   {
     "ma": "ulur3x",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì I · 05 · Dãy số",
@@ -1946,6 +2198,7 @@
   },
   {
     "ma": "zcnpnw",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì I · 01 · Giá trị lượng giác của góc lượng giác",
@@ -1954,6 +2207,7 @@
   },
   {
     "ma": "66bswq",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì II · 01 · Luỹ thừa với số mũ thực",
@@ -1962,6 +2216,7 @@
   },
   {
     "ma": "6ij7tx",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì II · 10 · Thể tích",
@@ -1970,6 +2225,7 @@
   },
   {
     "ma": "debop7",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì II · 03 · Hàm số mũ và hàm số lôgarit",
@@ -1978,6 +2234,7 @@
   },
   {
     "ma": "hkkrh2",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì II · 05 · Hai đường thẳng vuông góc",
@@ -1986,6 +2243,7 @@
   },
   {
     "ma": "ilkr6v",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì II · 08 · Hai mặt phẳng vuông góc",
@@ -1994,6 +2252,7 @@
   },
   {
     "ma": "ipse5m",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì II · 06 · Đường thẳng vuông góc với mặt phẳng",
@@ -2002,6 +2261,7 @@
   },
   {
     "ma": "jzu6nl",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì II · 07 · Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng",
@@ -2010,6 +2270,7 @@
   },
   {
     "ma": "oegjpn",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì II · 04 · Phương trình, bất phương trình mũ và lôgarit",
@@ -2018,6 +2279,7 @@
   },
   {
     "ma": "oro4bn",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì II · 09 · Khoảng cách trong không gian",
@@ -2026,6 +2288,7 @@
   },
   {
     "ma": "wjwsvk",
+    "ngay_dang": "2026-11-28",
     "lop": 11,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 11 · Giữa học kì II · 02 · Lôgarit",
@@ -2034,6 +2297,7 @@
   },
   {
     "ma": "2eb3oe",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì I · 05 · Ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn",
@@ -2042,6 +2306,7 @@
   },
   {
     "ma": "2rjehv",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì I · 09 · Khoảng biến thiên và khoảng tứ phân vị",
@@ -2050,6 +2315,7 @@
   },
   {
     "ma": "fdfnny",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì I · 03 · Đường tiệm cận của đồ thị hàm số",
@@ -2058,6 +2324,7 @@
   },
   {
     "ma": "hxf35d",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì I · 04 · Khảo sát và vẽ đồ thị hàm số",
@@ -2066,6 +2333,7 @@
   },
   {
     "ma": "je3m6q",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì I · 10 · Phương sai và độ lệch chuẩn",
@@ -2074,6 +2342,7 @@
   },
   {
     "ma": "knxwhn",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì I · 07 · Hệ trục toạ độ trong không gian",
@@ -2082,6 +2351,7 @@
   },
   {
     "ma": "r3nptq",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì I · 02 · Giá trị lớn nhất và giá trị nhỏ nhất của hàm số",
@@ -2090,6 +2360,7 @@
   },
   {
     "ma": "rrttvh",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì I · 06 · Vectơ và các phép toán trong không gian",
@@ -2098,6 +2369,7 @@
   },
   {
     "ma": "sx5cum",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì I · 08 · Biểu thức toạ độ của các phép toán vectơ",
@@ -2106,6 +2378,7 @@
   },
   {
     "ma": "vkngog",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì I · 01 · Tính đơn điệu và cực trị của hàm số",
@@ -2114,6 +2387,7 @@
   },
   {
     "ma": "4otzv4",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì II · 02 · Tích phân",
@@ -2122,6 +2396,7 @@
   },
   {
     "ma": "6fqd2o",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì II · 08 · Xác suất có điều kiện",
@@ -2130,6 +2405,7 @@
   },
   {
     "ma": "6ldjr7",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì II · 06 · Công thức tính góc trong không gian",
@@ -2138,6 +2414,7 @@
   },
   {
     "ma": "covyqn",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì II · 01 · Nguyên hàm",
@@ -2146,6 +2423,7 @@
   },
   {
     "ma": "evv2ry",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì II · 03 · Ứng dụng hình học của tích phân",
@@ -2154,6 +2432,7 @@
   },
   {
     "ma": "jw2tco",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì II · 07 · Phương trình mặt cầu",
@@ -2162,6 +2441,7 @@
   },
   {
     "ma": "mtno7o",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì II · 04 · Phương trình mặt phẳng",
@@ -2170,6 +2450,7 @@
   },
   {
     "ma": "obzvbx",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì II · 05 · Phương trình đường thẳng trong không gian",
@@ -2178,6 +2459,7 @@
   },
   {
     "ma": "pq6zb3",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì II · 10 · Nguyên hàm và tích phân",
@@ -2186,6 +2468,7 @@
   },
   {
     "ma": "veabjw",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Cuối học kì II · 09 · Công thức xác suất toàn phần và công thức Bayes",
@@ -2194,6 +2477,7 @@
   },
   {
     "ma": "3w3anm",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì I · 05 · Ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn",
@@ -2202,6 +2486,7 @@
   },
   {
     "ma": "4gt65g",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì I · 04 · Khảo sát và vẽ đồ thị hàm số",
@@ -2210,6 +2495,7 @@
   },
   {
     "ma": "e444dp",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì I · 10 · Ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn và tính đơn điệu và cực trị của hàm số",
@@ -2218,6 +2504,7 @@
   },
   {
     "ma": "f4hwku",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì I · 08 · Đường tiệm cận của đồ thị hàm số và khảo sát và vẽ đồ thị hàm số",
@@ -2226,6 +2513,7 @@
   },
   {
     "ma": "kcdpda",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì I · 03 · Đường tiệm cận của đồ thị hàm số",
@@ -2234,6 +2522,7 @@
   },
   {
     "ma": "n6bwgd",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì I · 02 · Giá trị lớn nhất và giá trị nhỏ nhất của hàm số",
@@ -2242,6 +2531,7 @@
   },
   {
     "ma": "naphjc",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì I · 06 · Tính đơn điệu và cực trị của hàm số và giá trị lớn nhất và giá trị nhỏ nhất của hàm số",
@@ -2250,6 +2540,7 @@
   },
   {
     "ma": "plwkgz",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì I · 09 · Khảo sát và vẽ đồ thị hàm số và ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn",
@@ -2258,6 +2549,7 @@
   },
   {
     "ma": "qsn6xi",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì I · 01 · Tính đơn điệu và cực trị của hàm số",
@@ -2266,6 +2558,7 @@
   },
   {
     "ma": "vah5xg",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì I · 07 · Giá trị lớn nhất và giá trị nhỏ nhất của hàm số và đường tiệm cận của đồ thị hàm số",
@@ -2274,6 +2567,7 @@
   },
   {
     "ma": "dreltp",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì II · 02 · Tích phân",
@@ -2282,6 +2576,7 @@
   },
   {
     "ma": "ezqe3q",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì II · 03 · Ứng dụng hình học của tích phân",
@@ -2290,6 +2585,7 @@
   },
   {
     "ma": "gbtebm",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì II · 07 · Phương trình mặt cầu",
@@ -2298,6 +2594,7 @@
   },
   {
     "ma": "kusdum",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì II · 10 · Ứng dụng hình học của tích phân và phương trình mặt phẳng",
@@ -2306,6 +2603,7 @@
   },
   {
     "ma": "oplpfd",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì II · 04 · Phương trình mặt phẳng",
@@ -2314,6 +2612,7 @@
   },
   {
     "ma": "spuz3e",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì II · 08 · Nguyên hàm và tích phân",
@@ -2322,6 +2621,7 @@
   },
   {
     "ma": "tto2mu",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì II · 06 · Công thức tính góc trong không gian",
@@ -2330,6 +2630,7 @@
   },
   {
     "ma": "xqt3nl",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì II · 01 · Nguyên hàm",
@@ -2338,6 +2639,7 @@
   },
   {
     "ma": "yyandt",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì II · 09 · Tích phân và ứng dụng hình học của tích phân",
@@ -2346,6 +2648,7 @@
   },
   {
     "ma": "zvskyo",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Giữa học kì II · 05 · Phương trình đường thẳng trong không gian",
@@ -2354,6 +2657,7 @@
   },
   {
     "ma": "37nzj2",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Ôn thi tốt nghiệp THPT · 10 · Ôn tập: lượng giác, mũ – lôgarit, cấp số và ôn tập: phương pháp toạ độ trong không gian",
@@ -2362,6 +2666,7 @@
   },
   {
     "ma": "5d6mz2",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Ôn thi tốt nghiệp THPT · 04 · Biểu thức toạ độ của các phép toán vectơ và hệ trục toạ độ trong không gian",
@@ -2370,6 +2675,7 @@
   },
   {
     "ma": "63cdp6",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Ôn thi tốt nghiệp THPT · 06 · Ứng dụng hình học của tích phân và nguyên hàm",
@@ -2378,6 +2684,7 @@
   },
   {
     "ma": "6f3icy",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Ôn thi tốt nghiệp THPT · 03 · Khảo sát và vẽ đồ thị hàm số và đường tiệm cận của đồ thị hàm số",
@@ -2386,6 +2693,7 @@
   },
   {
     "ma": "bqud6j",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Ôn thi tốt nghiệp THPT · 07 · Phương trình mặt phẳng và phương trình đường thẳng trong không gian",
@@ -2394,6 +2702,7 @@
   },
   {
     "ma": "mqmxw4",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Ôn thi tốt nghiệp THPT · 08 · Phương trình mặt cầu và ôn tập: hình học không gian",
@@ -2402,6 +2711,7 @@
   },
   {
     "ma": "nji4al",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Ôn thi tốt nghiệp THPT · 02 · Giá trị lớn nhất và giá trị nhỏ nhất của hàm số và ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn",
@@ -2410,6 +2720,7 @@
   },
   {
     "ma": "nk3njc",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Ôn thi tốt nghiệp THPT · 09 · Công thức xác suất toàn phần và công thức Bayes và xác suất có điều kiện",
@@ -2418,6 +2729,7 @@
   },
   {
     "ma": "vqemfk",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Ôn thi tốt nghiệp THPT · 01 · Tính đơn điệu và cực trị của hàm số và đường tiệm cận của đồ thị hàm số",
@@ -2426,6 +2738,7 @@
   },
   {
     "ma": "xt3i3i",
+    "ngay_dang": "2026-11-28",
     "lop": 12,
     "loai": "de-cuong",
     "tieu_de": "Đề cương Toán 12 · Ôn thi tốt nghiệp THPT · 05 · Phương sai và độ lệch chuẩn và khoảng biến thiên và khoảng tứ phân vị",
@@ -2434,6 +2747,7 @@
   },
   {
     "ma": "2cuqvq",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 16",
@@ -2444,6 +2758,7 @@
   },
   {
     "ma": "5s2r7q",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 06",
@@ -2454,6 +2769,7 @@
   },
   {
     "ma": "6hatzd",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 08",
@@ -2464,6 +2780,7 @@
   },
   {
     "ma": "bbtjde",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 03",
@@ -2474,6 +2791,7 @@
   },
   {
     "ma": "bev2ml",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 19",
@@ -2484,6 +2802,7 @@
   },
   {
     "ma": "cgj6x6",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 09",
@@ -2494,6 +2813,7 @@
   },
   {
     "ma": "edkiuk",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 14",
@@ -2504,6 +2824,7 @@
   },
   {
     "ma": "elfmdu",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 05",
@@ -2514,6 +2835,7 @@
   },
   {
     "ma": "fgh4g2",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 20",
@@ -2524,6 +2846,7 @@
   },
   {
     "ma": "gkkjwt",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 18",
@@ -2534,6 +2857,7 @@
   },
   {
     "ma": "iezafc",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 15",
@@ -2544,6 +2868,7 @@
   },
   {
     "ma": "jb2eb5",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 02",
@@ -2554,6 +2879,7 @@
   },
   {
     "ma": "nioluf",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 13",
@@ -2564,6 +2890,7 @@
   },
   {
     "ma": "py3url",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 12",
@@ -2574,6 +2901,7 @@
   },
   {
     "ma": "sdmyt2",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 17",
@@ -2584,6 +2912,7 @@
   },
   {
     "ma": "wubyij",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 11",
@@ -2594,6 +2923,7 @@
   },
   {
     "ma": "x6mf3b",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 07",
@@ -2604,6 +2934,7 @@
   },
   {
     "ma": "xglbfn",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 04",
@@ -2614,6 +2945,7 @@
   },
   {
     "ma": "ytunjb",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 10",
@@ -2624,6 +2956,7 @@
   },
   {
     "ma": "zoxjsm",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 10 số 01",
@@ -2634,6 +2967,7 @@
   },
   {
     "ma": "2hynwm",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 04",
@@ -2644,6 +2978,7 @@
   },
   {
     "ma": "4ksvtf",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 18",
@@ -2654,6 +2989,7 @@
   },
   {
     "ma": "4qzrc6",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 16",
@@ -2664,6 +3000,7 @@
   },
   {
     "ma": "4vshvf",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 12",
@@ -2674,6 +3011,7 @@
   },
   {
     "ma": "6pt7ur",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 03",
@@ -2684,6 +3022,7 @@
   },
   {
     "ma": "aeo2jg",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 08",
@@ -2694,6 +3033,7 @@
   },
   {
     "ma": "cseybh",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 06",
@@ -2704,6 +3044,7 @@
   },
   {
     "ma": "e3fvjx",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 02",
@@ -2714,6 +3055,7 @@
   },
   {
     "ma": "hfrh5g",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 15",
@@ -2724,6 +3066,7 @@
   },
   {
     "ma": "jggj45",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 01",
@@ -2734,6 +3077,7 @@
   },
   {
     "ma": "n6y52e",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 11",
@@ -2744,6 +3088,7 @@
   },
   {
     "ma": "oz7pzd",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 10",
@@ -2754,6 +3099,7 @@
   },
   {
     "ma": "pzod55",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 07",
@@ -2764,6 +3110,7 @@
   },
   {
     "ma": "rdjvsx",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 05",
@@ -2774,6 +3121,7 @@
   },
   {
     "ma": "tln3u4",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 09",
@@ -2784,6 +3132,7 @@
   },
   {
     "ma": "u3gjrv",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 17",
@@ -2794,6 +3143,7 @@
   },
   {
     "ma": "ueduur",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 14",
@@ -2804,6 +3154,7 @@
   },
   {
     "ma": "ufr53m",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 13",
@@ -2814,6 +3165,7 @@
   },
   {
     "ma": "v6xfzu",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 19",
@@ -2824,6 +3176,7 @@
   },
   {
     "ma": "xky74m",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 10 số 20",
@@ -2834,6 +3187,7 @@
   },
   {
     "ma": "2a7l4k",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 01",
@@ -2844,6 +3198,7 @@
   },
   {
     "ma": "2f3q4y",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 09",
@@ -2854,6 +3209,7 @@
   },
   {
     "ma": "5oyknj",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 18",
@@ -2864,6 +3220,7 @@
   },
   {
     "ma": "7r77om",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 17",
@@ -2874,6 +3231,7 @@
   },
   {
     "ma": "7zunpv",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 19",
@@ -2884,6 +3242,7 @@
   },
   {
     "ma": "elexmi",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 04",
@@ -2894,6 +3253,7 @@
   },
   {
     "ma": "fyr5cv",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 07",
@@ -2904,6 +3264,7 @@
   },
   {
     "ma": "l5ub3d",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 05",
@@ -2914,6 +3275,7 @@
   },
   {
     "ma": "lg3cq2",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 15",
@@ -2924,6 +3286,7 @@
   },
   {
     "ma": "lgno7o",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 14",
@@ -2934,6 +3297,7 @@
   },
   {
     "ma": "ll44xv",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 03",
@@ -2944,6 +3308,7 @@
   },
   {
     "ma": "pbhmx6",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 13",
@@ -2954,6 +3319,7 @@
   },
   {
     "ma": "qlg7l5",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 06",
@@ -2964,6 +3330,7 @@
   },
   {
     "ma": "ri6mro",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 12",
@@ -2974,6 +3341,7 @@
   },
   {
     "ma": "sgajxj",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 10",
@@ -2984,6 +3352,7 @@
   },
   {
     "ma": "vwz7gw",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 11",
@@ -2994,6 +3363,7 @@
   },
   {
     "ma": "x47x4l",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 20",
@@ -3004,6 +3374,7 @@
   },
   {
     "ma": "ybzy3n",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 02",
@@ -3014,6 +3385,7 @@
   },
   {
     "ma": "yqsryj",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 16",
@@ -3024,6 +3396,7 @@
   },
   {
     "ma": "zdhblb",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 10 số 08",
@@ -3034,6 +3407,7 @@
   },
   {
     "ma": "2mwc4m",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 20",
@@ -3044,6 +3418,7 @@
   },
   {
     "ma": "3lxuxz",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 13",
@@ -3054,6 +3429,7 @@
   },
   {
     "ma": "3yjziq",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 05",
@@ -3064,6 +3440,7 @@
   },
   {
     "ma": "4lddd4",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 01",
@@ -3074,6 +3451,7 @@
   },
   {
     "ma": "4xot7l",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 10",
@@ -3084,6 +3462,7 @@
   },
   {
     "ma": "5ryg3h",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 16",
@@ -3094,6 +3473,7 @@
   },
   {
     "ma": "6opmin",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 07",
@@ -3104,6 +3484,7 @@
   },
   {
     "ma": "7lh7oy",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 17",
@@ -3114,6 +3495,7 @@
   },
   {
     "ma": "botseq",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 14",
@@ -3124,6 +3506,7 @@
   },
   {
     "ma": "ezsewi",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 06",
@@ -3134,6 +3517,7 @@
   },
   {
     "ma": "hxrxdn",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 15",
@@ -3144,6 +3528,7 @@
   },
   {
     "ma": "keiqxh",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 08",
@@ -3154,6 +3539,7 @@
   },
   {
     "ma": "mfx5qv",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 12",
@@ -3164,6 +3550,7 @@
   },
   {
     "ma": "pdpqkz",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 04",
@@ -3174,6 +3561,7 @@
   },
   {
     "ma": "pvk34j",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 02",
@@ -3184,6 +3572,7 @@
   },
   {
     "ma": "q5ysuh",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 03",
@@ -3194,6 +3583,7 @@
   },
   {
     "ma": "r74isg",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 19",
@@ -3204,6 +3594,7 @@
   },
   {
     "ma": "tdeph3",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 09",
@@ -3214,6 +3605,7 @@
   },
   {
     "ma": "tqg5bb",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 11",
@@ -3224,6 +3616,7 @@
   },
   {
     "ma": "uvvm3a",
+    "ngay_dang": "2026-11-29",
     "lop": 10,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 10 số 18",
@@ -3234,6 +3627,7 @@
   },
   {
     "ma": "54eay3",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 15",
@@ -3244,6 +3638,7 @@
   },
   {
     "ma": "5dzeji",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 03",
@@ -3254,6 +3649,7 @@
   },
   {
     "ma": "5hnyfl",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 01",
@@ -3264,6 +3660,7 @@
   },
   {
     "ma": "6dcrwi",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 16",
@@ -3274,6 +3671,7 @@
   },
   {
     "ma": "7zima2",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 19",
@@ -3284,6 +3682,7 @@
   },
   {
     "ma": "clqj6h",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 05",
@@ -3294,6 +3693,7 @@
   },
   {
     "ma": "ctczlb",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 09",
@@ -3304,6 +3704,7 @@
   },
   {
     "ma": "culkba",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 11",
@@ -3314,6 +3715,7 @@
   },
   {
     "ma": "fa7ww2",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 08",
@@ -3324,6 +3726,7 @@
   },
   {
     "ma": "h4mfbc",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 18",
@@ -3334,6 +3737,7 @@
   },
   {
     "ma": "hvfrpz",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 02",
@@ -3344,6 +3748,7 @@
   },
   {
     "ma": "iudrg2",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 17",
@@ -3354,6 +3759,7 @@
   },
   {
     "ma": "kjdb7s",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 13",
@@ -3364,6 +3770,7 @@
   },
   {
     "ma": "mjlyj7",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 10",
@@ -3374,6 +3781,7 @@
   },
   {
     "ma": "p2beyn",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 04",
@@ -3384,6 +3792,7 @@
   },
   {
     "ma": "qc3toe",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 20",
@@ -3394,6 +3803,7 @@
   },
   {
     "ma": "sgb7k5",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 06",
@@ -3404,6 +3814,7 @@
   },
   {
     "ma": "v36hnp",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 07",
@@ -3414,6 +3825,7 @@
   },
   {
     "ma": "xfdd4a",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 14",
@@ -3424,6 +3836,7 @@
   },
   {
     "ma": "ztpfd4",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 11 số 12",
@@ -3434,6 +3847,7 @@
   },
   {
     "ma": "3gmlos",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 20",
@@ -3444,6 +3858,7 @@
   },
   {
     "ma": "3mgxax",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 15",
@@ -3454,6 +3869,7 @@
   },
   {
     "ma": "4ex5yw",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 10",
@@ -3464,6 +3880,7 @@
   },
   {
     "ma": "5isimb",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 09",
@@ -3474,6 +3891,7 @@
   },
   {
     "ma": "apt5pi",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 18",
@@ -3484,6 +3902,7 @@
   },
   {
     "ma": "bb26t5",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 03",
@@ -3494,6 +3913,7 @@
   },
   {
     "ma": "btv55v",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 05",
@@ -3504,6 +3924,7 @@
   },
   {
     "ma": "cwhizv",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 19",
@@ -3514,6 +3935,7 @@
   },
   {
     "ma": "hlxnkn",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 08",
@@ -3524,6 +3946,7 @@
   },
   {
     "ma": "jqhhy7",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 11",
@@ -3534,6 +3957,7 @@
   },
   {
     "ma": "kciyrc",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 06",
@@ -3544,6 +3968,7 @@
   },
   {
     "ma": "kevjsm",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 14",
@@ -3554,6 +3979,7 @@
   },
   {
     "ma": "kvjoqx",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 02",
@@ -3564,6 +3990,7 @@
   },
   {
     "ma": "m3chyn",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 17",
@@ -3574,6 +4001,7 @@
   },
   {
     "ma": "oygpw2",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 01",
@@ -3584,6 +4012,7 @@
   },
   {
     "ma": "qlvz3g",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 12",
@@ -3594,6 +4023,7 @@
   },
   {
     "ma": "t4xdoj",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 13",
@@ -3604,6 +4034,7 @@
   },
   {
     "ma": "v2uwyj",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 07",
@@ -3614,6 +4045,7 @@
   },
   {
     "ma": "zayu4f",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 04",
@@ -3624,6 +4056,7 @@
   },
   {
     "ma": "zjs2k2",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 11 số 16",
@@ -3634,6 +4067,7 @@
   },
   {
     "ma": "2xaoce",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 16",
@@ -3644,6 +4078,7 @@
   },
   {
     "ma": "3aheyv",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 14",
@@ -3654,6 +4089,7 @@
   },
   {
     "ma": "4z4jgi",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 06",
@@ -3664,6 +4100,7 @@
   },
   {
     "ma": "7edl6o",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 15",
@@ -3674,6 +4111,7 @@
   },
   {
     "ma": "7jdzxb",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 20",
@@ -3684,6 +4122,7 @@
   },
   {
     "ma": "7kuwi5",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 02",
@@ -3694,6 +4133,7 @@
   },
   {
     "ma": "cfmivx",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 03",
@@ -3704,6 +4144,7 @@
   },
   {
     "ma": "cjgay4",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 11",
@@ -3714,6 +4155,7 @@
   },
   {
     "ma": "eruq4p",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 19",
@@ -3724,6 +4166,7 @@
   },
   {
     "ma": "ew6wgk",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 01",
@@ -3734,6 +4177,7 @@
   },
   {
     "ma": "fjlnzc",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 18",
@@ -3744,6 +4188,7 @@
   },
   {
     "ma": "ie432u",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 17",
@@ -3754,6 +4199,7 @@
   },
   {
     "ma": "lzfxta",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 08",
@@ -3764,6 +4210,7 @@
   },
   {
     "ma": "nv74kf",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 09",
@@ -3774,6 +4221,7 @@
   },
   {
     "ma": "ovb2b2",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 12",
@@ -3784,6 +4232,7 @@
   },
   {
     "ma": "p3lrod",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 05",
@@ -3794,6 +4243,7 @@
   },
   {
     "ma": "vgfsf7",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 10",
@@ -3804,6 +4254,7 @@
   },
   {
     "ma": "vrgtll",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 07",
@@ -3814,6 +4265,7 @@
   },
   {
     "ma": "vwsue4",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 13",
@@ -3824,6 +4276,7 @@
   },
   {
     "ma": "xkj7m7",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 11 số 04",
@@ -3834,6 +4287,7 @@
   },
   {
     "ma": "2r2y6n",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 16",
@@ -3844,6 +4298,7 @@
   },
   {
     "ma": "2wjpks",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 03",
@@ -3854,6 +4309,7 @@
   },
   {
     "ma": "3nbtd4",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 08",
@@ -3864,6 +4320,7 @@
   },
   {
     "ma": "7isu62",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 09",
@@ -3874,6 +4331,7 @@
   },
   {
     "ma": "cmhbxx",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 11",
@@ -3884,6 +4342,7 @@
   },
   {
     "ma": "datpxo",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 17",
@@ -3894,6 +4353,7 @@
   },
   {
     "ma": "djmxsq",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 13",
@@ -3904,6 +4364,7 @@
   },
   {
     "ma": "ezzjsv",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 06",
@@ -3914,6 +4375,7 @@
   },
   {
     "ma": "foz5xz",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 01",
@@ -3924,6 +4386,7 @@
   },
   {
     "ma": "hyuw54",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 05",
@@ -3934,6 +4397,7 @@
   },
   {
     "ma": "jtwjrl",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 15",
@@ -3944,6 +4408,7 @@
   },
   {
     "ma": "k3cvar",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 14",
@@ -3954,6 +4419,7 @@
   },
   {
     "ma": "lcltf7",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 02",
@@ -3964,6 +4430,7 @@
   },
   {
     "ma": "lgyfuw",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 10",
@@ -3974,6 +4441,7 @@
   },
   {
     "ma": "qjavtc",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 20",
@@ -3984,6 +4452,7 @@
   },
   {
     "ma": "qzkyeq",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 07",
@@ -3994,6 +4463,7 @@
   },
   {
     "ma": "rmlmtb",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 18",
@@ -4004,6 +4474,7 @@
   },
   {
     "ma": "vpscqz",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 19",
@@ -4014,6 +4485,7 @@
   },
   {
     "ma": "vr6r7k",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 04",
@@ -4024,6 +4496,7 @@
   },
   {
     "ma": "ztnyhs",
+    "ngay_dang": "2026-11-29",
     "lop": 11,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 11 số 12",
@@ -4034,6 +4507,7 @@
   },
   {
     "ma": "4kjjh3",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 19",
@@ -4044,6 +4518,7 @@
   },
   {
     "ma": "aonuop",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 03",
@@ -4054,6 +4529,7 @@
   },
   {
     "ma": "cn6c4w",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 07",
@@ -4064,6 +4540,7 @@
   },
   {
     "ma": "cw724g",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 01",
@@ -4074,6 +4551,7 @@
   },
   {
     "ma": "dmdttj",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 18",
@@ -4084,6 +4562,7 @@
   },
   {
     "ma": "dunwgg",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 14",
@@ -4094,6 +4573,7 @@
   },
   {
     "ma": "epk5el",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 13",
@@ -4104,6 +4584,7 @@
   },
   {
     "ma": "ghilki",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 15",
@@ -4114,6 +4595,7 @@
   },
   {
     "ma": "hribjz",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 10",
@@ -4124,6 +4606,7 @@
   },
   {
     "ma": "iclv3q",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 04",
@@ -4134,6 +4617,7 @@
   },
   {
     "ma": "ierga6",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 12",
@@ -4144,6 +4628,7 @@
   },
   {
     "ma": "iew2da",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 16",
@@ -4154,6 +4639,7 @@
   },
   {
     "ma": "kqf6dd",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 09",
@@ -4164,6 +4650,7 @@
   },
   {
     "ma": "lfs6m2",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 20",
@@ -4174,6 +4661,7 @@
   },
   {
     "ma": "lh2hnu",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 02",
@@ -4184,6 +4672,7 @@
   },
   {
     "ma": "pjv3hu",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 08",
@@ -4194,6 +4683,7 @@
   },
   {
     "ma": "po2fah",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 17",
@@ -4204,6 +4694,7 @@
   },
   {
     "ma": "splxki",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 11",
@@ -4214,6 +4705,7 @@
   },
   {
     "ma": "xaisaf",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 05",
@@ -4224,6 +4716,7 @@
   },
   {
     "ma": "ypeyxd",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì I Toán 12 số 06",
@@ -4234,6 +4727,7 @@
   },
   {
     "ma": "5tk5ob",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 05",
@@ -4244,6 +4738,7 @@
   },
   {
     "ma": "7wygup",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 19",
@@ -4254,6 +4749,7 @@
   },
   {
     "ma": "ag3xu3",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 03",
@@ -4264,6 +4760,7 @@
   },
   {
     "ma": "ebfs3f",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 08",
@@ -4274,6 +4771,7 @@
   },
   {
     "ma": "fqczsp",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 20",
@@ -4284,6 +4782,7 @@
   },
   {
     "ma": "gjrmx4",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 06",
@@ -4294,6 +4793,7 @@
   },
   {
     "ma": "gwyypw",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 18",
@@ -4304,6 +4804,7 @@
   },
   {
     "ma": "hbbrta",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 10",
@@ -4314,6 +4815,7 @@
   },
   {
     "ma": "jkpt7j",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 01",
@@ -4324,6 +4826,7 @@
   },
   {
     "ma": "lxbv5j",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 02",
@@ -4334,6 +4837,7 @@
   },
   {
     "ma": "mianuc",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 14",
@@ -4344,6 +4848,7 @@
   },
   {
     "ma": "ntpqr4",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 04",
@@ -4354,6 +4859,7 @@
   },
   {
     "ma": "nu22l7",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 12",
@@ -4364,6 +4870,7 @@
   },
   {
     "ma": "ohwjnh",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 07",
@@ -4374,6 +4881,7 @@
   },
   {
     "ma": "osp3sm",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 15",
@@ -4384,6 +4892,7 @@
   },
   {
     "ma": "pejclf",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 09",
@@ -4394,6 +4903,7 @@
   },
   {
     "ma": "qc4yku",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 11",
@@ -4404,6 +4914,7 @@
   },
   {
     "ma": "r5l73r",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 16",
@@ -4414,6 +4925,7 @@
   },
   {
     "ma": "umti6k",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 17",
@@ -4424,6 +4936,7 @@
   },
   {
     "ma": "zemmae",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập cuối học kì II Toán 12 số 13",
@@ -4434,6 +4947,7 @@
   },
   {
     "ma": "2r6vzh",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 19",
@@ -4444,6 +4958,7 @@
   },
   {
     "ma": "5c5ovg",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 02",
@@ -4454,6 +4969,7 @@
   },
   {
     "ma": "5jp42j",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 17",
@@ -4464,6 +4980,7 @@
   },
   {
     "ma": "5slhhl",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 04",
@@ -4474,6 +4991,7 @@
   },
   {
     "ma": "63otnr",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 06",
@@ -4484,6 +5002,7 @@
   },
   {
     "ma": "6fwdbq",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 03",
@@ -4494,6 +5013,7 @@
   },
   {
     "ma": "djk3fi",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 18",
@@ -4504,6 +5024,7 @@
   },
   {
     "ma": "fsq7uk",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 09",
@@ -4514,6 +5035,7 @@
   },
   {
     "ma": "jb34jb",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 05",
@@ -4524,6 +5046,7 @@
   },
   {
     "ma": "knglnn",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 08",
@@ -4534,6 +5057,7 @@
   },
   {
     "ma": "meetg6",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 15",
@@ -4544,6 +5068,7 @@
   },
   {
     "ma": "msjz4m",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 11",
@@ -4554,6 +5079,7 @@
   },
   {
     "ma": "p6ilve",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 12",
@@ -4564,6 +5090,7 @@
   },
   {
     "ma": "pmmjs3",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 13",
@@ -4574,6 +5101,7 @@
   },
   {
     "ma": "rrpu5g",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 14",
@@ -4584,6 +5112,7 @@
   },
   {
     "ma": "vr7wjm",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 20",
@@ -4594,6 +5123,7 @@
   },
   {
     "ma": "x7ubie",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 07",
@@ -4604,6 +5134,7 @@
   },
   {
     "ma": "xqfizd",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 01",
@@ -4614,6 +5145,7 @@
   },
   {
     "ma": "ysqsqp",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 16",
@@ -4624,6 +5156,7 @@
   },
   {
     "ma": "zem6k4",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì I Toán 12 số 10",
@@ -4634,6 +5167,7 @@
   },
   {
     "ma": "7q56kz",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 17",
@@ -4644,6 +5178,7 @@
   },
   {
     "ma": "7trbq6",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 19",
@@ -4654,6 +5189,7 @@
   },
   {
     "ma": "b35gur",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 14",
@@ -4664,6 +5200,7 @@
   },
   {
     "ma": "blghqo",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 07",
@@ -4674,6 +5211,7 @@
   },
   {
     "ma": "dpe4mu",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 11",
@@ -4684,6 +5222,7 @@
   },
   {
     "ma": "e2434x",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 04",
@@ -4694,6 +5233,7 @@
   },
   {
     "ma": "eyklih",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 03",
@@ -4704,6 +5244,7 @@
   },
   {
     "ma": "igbo72",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 05",
@@ -4714,6 +5255,7 @@
   },
   {
     "ma": "l2cp3u",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 02",
@@ -4724,6 +5266,7 @@
   },
   {
     "ma": "lwlvfd",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 01",
@@ -4734,6 +5277,7 @@
   },
   {
     "ma": "mfxctx",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 09",
@@ -4744,6 +5288,7 @@
   },
   {
     "ma": "oiltc2",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 06",
@@ -4754,6 +5299,7 @@
   },
   {
     "ma": "py72ve",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 08",
@@ -4764,6 +5310,7 @@
   },
   {
     "ma": "qdkt5x",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 13",
@@ -4774,6 +5321,7 @@
   },
   {
     "ma": "qkwfk2",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 18",
@@ -4784,6 +5332,7 @@
   },
   {
     "ma": "r3qicc",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 10",
@@ -4794,6 +5343,7 @@
   },
   {
     "ma": "rcvocl",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 12",
@@ -4804,6 +5354,7 @@
   },
   {
     "ma": "sww7qm",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 20",
@@ -4814,6 +5365,7 @@
   },
   {
     "ma": "uewlyq",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 16",
@@ -4824,6 +5376,7 @@
   },
   {
     "ma": "ywuksc",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện tập giữa học kì II Toán 12 số 15",
@@ -4834,6 +5387,7 @@
   },
   {
     "ma": "2sqwbx",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 19",
@@ -4844,6 +5398,7 @@
   },
   {
     "ma": "2yi4sx",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 11",
@@ -4854,6 +5409,7 @@
   },
   {
     "ma": "3bbkq5",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 05",
@@ -4864,6 +5420,7 @@
   },
   {
     "ma": "5rvebw",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 06",
@@ -4874,6 +5431,7 @@
   },
   {
     "ma": "6bu2nx",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 17",
@@ -4884,6 +5442,7 @@
   },
   {
     "ma": "6bzv6x",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 02",
@@ -4894,6 +5453,7 @@
   },
   {
     "ma": "6nfgv3",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 12",
@@ -4904,6 +5464,7 @@
   },
   {
     "ma": "adxupn",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 08",
@@ -4914,6 +5475,7 @@
   },
   {
     "ma": "dskb3f",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 07",
@@ -4924,6 +5486,7 @@
   },
   {
     "ma": "dsqeld",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 01",
@@ -4934,6 +5497,7 @@
   },
   {
     "ma": "eyorbc",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 14",
@@ -4944,6 +5508,7 @@
   },
   {
     "ma": "fu4zrn",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 16",
@@ -4954,6 +5519,7 @@
   },
   {
     "ma": "kvz6zd",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 09",
@@ -4964,6 +5530,7 @@
   },
   {
     "ma": "nk77t3",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 10",
@@ -4974,6 +5541,7 @@
   },
   {
     "ma": "nqjzun",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 04",
@@ -4984,6 +5552,7 @@
   },
   {
     "ma": "pvvylq",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 20",
@@ -4994,6 +5563,7 @@
   },
   {
     "ma": "sqkmjl",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 13",
@@ -5004,6 +5574,7 @@
   },
   {
     "ma": "t5lwpc",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 03",
@@ -5014,6 +5585,7 @@
   },
   {
     "ma": "uoumzm",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 15",
@@ -5024,6 +5596,7 @@
   },
   {
     "ma": "vvgw62",
+    "ngay_dang": "2026-11-29",
     "lop": 12,
     "loai": "de-luyen",
     "tieu_de": "Đề luyện thi tốt nghiệp THPT môn Toán số 18",

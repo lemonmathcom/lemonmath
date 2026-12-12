@@ -1,6 +1,7 @@
 [
   {
     "ma": "bpt3zf",
+    "ngay_dang": "2026-12-05",
     "lop": 3,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tổng hợp Toán 3, bộ 2",
@@ -9,6 +10,7 @@
   },
   {
     "ma": "dpr6az",
+    "ngay_dang": "2026-12-05",
     "lop": 6,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu phân số Toán 6, bài tập tự luận",
@@ -18,6 +20,7 @@
   },
   {
     "ma": "gk6paz",
+    "ngay_dang": "2026-12-05",
     "lop": 10,
     "loai": "phieu-on-tap",
     "tieu_de": "Đề ôn tập Toán 10, 15 câu",
@@ -26,6 +29,7 @@
   },
   {
     "ma": "my4wbt",
+    "ngay_dang": "2026-12-05",
     "lop": 10,
     "loai": "phieu-on-tap",
     "tieu_de": "Đề ôn tập Toán 10, 42 câu",
@@ -35,6 +39,7 @@
   },
   {
     "ma": "vxg2qa",
+    "ngay_dang": "2026-12-05",
     "lop": 10,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập Toán 10, 20 câu",
@@ -43,6 +48,7 @@
   },
   {
     "ma": "xym7cv",
+    "ngay_dang": "2026-12-05",
     "lop": 12,
     "loai": "phieu-on-tap",
     "tieu_de": "Đề tự luyện Toán 12, 25 câu",
@@ -51,6 +57,7 @@
   },
   {
     "ma": "ta7fqw",
+    "ngay_dang": "2026-12-05",
     "lop": 10,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập Toán 10, bộ 1",
@@ -60,6 +67,7 @@
   },
   {
     "ma": "qwr5ay",
+    "ngay_dang": "2026-12-05",
     "lop": 11,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập Toán 11, bộ 1",
@@ -69,6 +77,7 @@
   },
   {
     "ma": "qws5ay",
+    "ngay_dang": "2026-12-05",
     "lop": 11,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập Toán 11, bộ 2",
@@ -78,6 +87,7 @@
   },
   {
     "ma": "mbx7dy",
+    "ngay_dang": "2026-12-05",
     "lop": 12,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập Toán 12, bộ 1",
@@ -87,6 +97,7 @@
   },
   {
     "ma": "mby7dy",
+    "ngay_dang": "2026-12-05",
     "lop": 12,
     "loai": "phieu-on-tap",
     "tieu_de": "Phiếu ôn tập Toán 12, bộ 2",
@@ -96,6 +107,7 @@
   },
   {
     "ma": "o3v2sk",
+    "ngay_dang": "2026-12-06",
     "lop": 12,
     "loai": "phieu-on-tap",
     "tieu_de": "Đề ôn tập Toán 12 về vectơ trong không gian",

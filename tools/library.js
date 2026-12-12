@@ -174,10 +174,9 @@ for (const row of documents) {
   const file = thumbnailPath(code);
   if (existsSync(path.join(__dirname, '..', file))) thumbnails.set(row, file);
 }
-const dateFormat = {
-  en: new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeZone: 'UTC' }),
-  vi: new Intl.DateTimeFormat('vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'UTC' })
-};
+const dateFormat = new Intl.DateTimeFormat('en-GB', {
+  day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'UTC'
+});
 
 function libraryThumbnail(row, title, lang) {
   if (thumbnails.has(row)) {
@@ -199,7 +198,7 @@ function renderLibraryCard(row, lang, { titleId, title = row.tieu_de, titleLang 
   const T = libraryText[lang];
   const published = /^\d{4}-\d{2}-\d{2}$/.test(row.ngay_dang) ? new Date(row.ngay_dang) : null;
   const date = published && !Number.isNaN(published.getTime()) && published.toISOString().slice(0, 10) === row.ngay_dang
-    ? `<span>${icon('clock', 14)}<time datetime="${esc(row.ngay_dang)}">${esc(dateFormat[lang].format(published))}</time></span>`
+    ? `<span class="library-date">${icon('clock', 16)}<time datetime="${esc(row.ngay_dang)}" aria-label="${lang === 'vi' ? 'Ngày đăng' : 'Published'} ${dateFormat.format(published)}">${dateFormat.format(published)}</time></span>`
     : '';
 
   return `<article class="library-card" data-library-grade="${esc(row.lop)}" data-library-type="${esc(row.loai)}" data-library-period="${esc(period)}" aria-labelledby="${titleId}"${preview}>
