@@ -48,3 +48,16 @@ test('imported questions have resolved answers and distinct, nonempty choices', 
     }
   }
 });
+
+test('multiline numbered lists do not mix inline and automatic numbering', () => {
+  for (const bank of [archive, worksheets, materials]) {
+    for (const q of bank.questions) {
+      for (const field of ['prompt', 'solution']) {
+        const text = q[field] || '';
+        if ((text.match(/^\d+\) /gm) || []).length < 2) continue;
+        const prose = text.replace(/\$[^$\n]*\$/g, '');
+        assert.doesNotMatch(prose, /^\d+\) .*?[ \t]\d+\) /m, q.code + '#' + q.anchor + ' ' + field);
+      }
+    }
+  }
+});
