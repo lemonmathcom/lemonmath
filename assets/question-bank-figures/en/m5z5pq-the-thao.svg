@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="740" height="365" viewBox="0 0 740 365" role="img" aria-labelledby="title">
+<title id="title">Favorite sports in class 8A</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<text x="370" y="25" font-size="20" font-weight="bold">Favorite sports in class 8A</text>
+<text x="370" y="354" font-size="17">Sport</text>
+<text x="0" y="0" font-size="17" transform="translate(19 180) rotate(-90)">Students</text>
+<text x="54" y="300" font-size="15">0</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 295H708"/>
+<text x="54" y="268.57142857142856" font-size="15">5</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 263.57142857142856H708"/>
+<text x="54" y="237.14285714285714" font-size="15">10</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 232.14285714285714H708"/>
+<text x="54" y="205.71428571428572" font-size="15">15</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 200.71428571428572H708"/>
+<text x="54" y="174.28571428571428" font-size="15">20</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 169.28571428571428H708"/>
+<text x="54" y="142.85714285714286" font-size="15">25</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 137.85714285714286H708"/>
+<text x="54" y="111.42857142857142" font-size="15">30</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 106.42857142857142H708"/>
+<text x="54" y="80" font-size="15">35</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 75H708"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M82 53V295H708"/>
+<text x="160.25" y="319" font-size="16">Volleyball</text>
+<rect x="130.25" y="232.14285714285714" width="60" height="62.85714285714286" fill="#257f62"/>
+<text x="160.25" y="222.14285714285714" font-size="16">10</text>
+<text x="312.75" y="319" font-size="16">Badminton</text>
+<rect x="282.75" y="200.71428571428572" width="60" height="94.28571428571428" fill="#257f62"/>
+<text x="312.75" y="190.71428571428572" font-size="16">15</text>
+<text x="465.25" y="319" font-size="16">Soccer</text>
+<rect x="435.25" y="169.28571428571428" width="60" height="125.71428571428572" fill="#257f62"/>
+<text x="465.25" y="159.28571428571428" font-size="16">20</text>
+<text x="617.75" y="319" font-size="16">Swimming</text>
+<rect x="587.75" y="263.57142857142856" width="60" height="31.428571428571445" fill="#257f62"/>
+<text x="617.75" y="253.57142857142856" font-size="16">5</text>
+</g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="725" height="72" viewBox="0 0 725 72" role="img" aria-labelledby="title">
+<title id="title">Month — Profit (million VND)</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="725" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="197" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="98.5" y="23" font-size="16">Month</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M197.5 0V72"/>
+<text x="219" y="23" font-size="16">1</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M241.5 0V72"/>
+<text x="263" y="23" font-size="16">2</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M285.5 0V72"/>
+<text x="307" y="23" font-size="16">3</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M329.5 0V72"/>
+<text x="351" y="23" font-size="16">4</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M373.5 0V72"/>
+<text x="395" y="23" font-size="16">5</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M417.5 0V72"/>
+<text x="439" y="23" font-size="16">6</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M461.5 0V72"/>
+<text x="483" y="23" font-size="16">7</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M505.5 0V72"/>
+<text x="527" y="23" font-size="16">8</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M549.5 0V72"/>
+<text x="571" y="23" font-size="16">9</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M593.5 0V72"/>
+<text x="615" y="23" font-size="16">10</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M637.5 0V72"/>
+<text x="659" y="23" font-size="16">11</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M681.5 0V72"/>
+<text x="703" y="23" font-size="16">12</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H725"/>
+<text x="98.5" y="59" font-size="16">Profit (million VND)</text>
+<text x="219" y="59" font-size="16">12</text>
+<text x="263" y="59" font-size="16">15</text>
+<text x="307" y="59" font-size="16">18</text>
+<text x="351" y="59" font-size="16">13</text>
+<text x="395" y="59" font-size="16">13</text>
+<text x="439" y="59" font-size="16">16</text>
+<text x="483" y="59" font-size="16">18</text>
+<text x="527" y="59" font-size="16">14</text>
+<text x="571" y="59" font-size="16">15</text>
+<text x="615" y="59" font-size="16">17</text>
+<text x="659" y="59" font-size="16">20</text>
+<text x="703" y="59" font-size="16">17</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H725"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M724.5 0V71.5H0"/>
+</g>
+</svg>

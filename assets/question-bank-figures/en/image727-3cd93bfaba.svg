@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="472" height="108" viewBox="0 0 472 108" role="img" aria-labelledby="title">
+<title id="title">Car rental rates</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="472" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="189" height="108" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V108"/>
+<text x="94.5" y="23" font-size="16"></text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M189.5 0V108"/>
+<text x="240.5" y="23" font-size="16">Fixed fee</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M292.5 0V108"/>
+<text x="382" y="23" font-size="16">Distance-based fee</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H472"/>
+<text x="94.5" y="59" font-size="16">Monday to Friday</text>
+<text x="240.5" y="59" font-size="16">800</text>
+<text x="382" y="59" font-size="16">6</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H472"/>
+<text x="94.5" y="95" font-size="16">Saturday and Sunday</text>
+<text x="240.5" y="95" font-size="16">1200</text>
+<text x="382" y="95" font-size="16">9</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 72.5H472"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M471.5 0V107.5H0"/>
+</g>
+</svg>

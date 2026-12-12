@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="270" viewBox="0 0 400 270" role="img" aria-labelledby="title">
+<title id="title">Welcome arch</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<defs><path id="arch" d="M40 213Q200 -130 360 213"/></defs>
+<path fill="none" stroke="#192e40" stroke-width="3" d="M10 210Q200 -198 390 210Z M48 210Q200 -100 352 210"/>
+<text x="200" y="41" font-size="18" letter-spacing="1">WELCOME</text>
+<path d="M48 210H352L389 260H11Z" fill="#ccc" stroke="#192e40" stroke-width="2"/>
+</g>
+</svg>

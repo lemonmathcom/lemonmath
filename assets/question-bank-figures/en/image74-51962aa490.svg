@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="581" height="72" viewBox="0 0 581 72" role="img" aria-labelledby="title">
+<title id="title">Time (min) — Frequency</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="581" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="111" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="55.5" y="23" font-size="16">Time (min)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M111.5 0V72"/>
+<text x="158" y="23" font-size="16">[19; 21)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M205.5 0V72"/>
+<text x="252" y="23" font-size="16">[21; 23)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M299.5 0V72"/>
+<text x="346" y="23" font-size="16">[23; 25)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M393.5 0V72"/>
+<text x="440" y="23" font-size="16">[25; 27)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M487.5 0V72"/>
+<text x="534" y="23" font-size="16">[27; 29)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H581"/>
+<text x="55.5" y="59" font-size="16">Frequency</text>
+<text x="158" y="59" font-size="16">5</text>
+<text x="252" y="59" font-size="16">8</text>
+<text x="346" y="59" font-size="16">7</text>
+<text x="440" y="59" font-size="16">9</text>
+<text x="534" y="59" font-size="16">6</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H581"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M580.5 0V71.5H0"/>
+</g>
+</svg>

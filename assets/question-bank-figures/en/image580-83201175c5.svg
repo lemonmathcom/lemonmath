@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="564" height="72" viewBox="0 0 564 72" role="img" aria-labelledby="title">
+<title id="title">Age — Patients</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="564" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="94" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="47" y="23" font-size="16">Age</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M94.5 0V72"/>
+<text x="141" y="23" font-size="16">[15; 25)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M188.5 0V72"/>
+<text x="235" y="23" font-size="16">[25; 35)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M282.5 0V72"/>
+<text x="329" y="23" font-size="16">[35; 45)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M376.5 0V72"/>
+<text x="423" y="23" font-size="16">[45; 55)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M470.5 0V72"/>
+<text x="517" y="23" font-size="16">[55; 65)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H564"/>
+<text x="47" y="59" font-size="16">Patients</text>
+<text x="141" y="59" font-size="16">10</text>
+<text x="235" y="59" font-size="16">12</text>
+<text x="329" y="59" font-size="16">14</text>
+<text x="423" y="59" font-size="16">9</text>
+<text x="517" y="59" font-size="16">5</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H564"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M563.5 0V71.5H0"/>
+</g>
+</svg>

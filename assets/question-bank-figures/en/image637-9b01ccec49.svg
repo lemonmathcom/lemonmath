@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="599" height="72" viewBox="0 0 599 72" role="img" aria-labelledby="title">
+<title id="title">Lifetime (days) — Quantity</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="599" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="154" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="77" y="23" font-size="16">Lifetime (days)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M154.5 0V72"/>
+<text x="192.5" y="23" font-size="16">[0; 5)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M231.5 0V72"/>
+<text x="274" y="23" font-size="16">[5; 10)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M317.5 0V72"/>
+<text x="364" y="23" font-size="16">[10; 15)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M411.5 0V72"/>
+<text x="458" y="23" font-size="16">[15; 20)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M505.5 0V72"/>
+<text x="552" y="23" font-size="16">[20; 25)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H599"/>
+<text x="77" y="59" font-size="16">Quantity</text>
+<text x="192.5" y="59" font-size="16">5</text>
+<text x="274" y="59" font-size="16">10</text>
+<text x="364" y="59" font-size="16">25</text>
+<text x="458" y="59" font-size="16">33</text>
+<text x="552" y="59" font-size="16">27</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H599"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M598.5 0V71.5H0"/>
+</g>
+</svg>

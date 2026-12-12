@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="740" height="365" viewBox="0 0 740 365" role="img" aria-labelledby="title">
+<title id="title">Academic performance in class 7A</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<text x="370" y="25" font-size="20" font-weight="bold">Academic performance in class 7A</text>
+<text x="370" y="354" font-size="17">Performance level</text>
+<text x="0" y="0" font-size="17" transform="translate(19 180) rotate(-90)">Students</text>
+<text x="54" y="300" font-size="15">0</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 295H708"/>
+<text x="54" y="256" font-size="15">3</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 251H708"/>
+<text x="54" y="212" font-size="15">6</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 207H708"/>
+<text x="54" y="168" font-size="15">9</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 163H708"/>
+<text x="54" y="124" font-size="15">12</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 119H708"/>
+<text x="54" y="80" font-size="15">15</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 75H708"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M82 53V295H708"/>
+<path fill="none" stroke="#126f68" stroke-width="3" d="M160.25 119 L312.75 89.66666666666666 L465.25 119 L617.75 265.6666666666667"/>
+<text x="160.25" y="319" font-size="16">Excellent</text>
+<circle cx="160.25" cy="119" r="5" fill="#126f68"/>
+<text x="160.25" y="109" font-size="16">12</text>
+<text x="312.75" y="319" font-size="16">Good</text>
+<circle cx="312.75" cy="89.66666666666666" r="5" fill="#126f68"/>
+<text x="312.75" y="79.66666666666666" font-size="16">14</text>
+<text x="465.25" y="319" font-size="16">Met</text>
+<circle cx="465.25" cy="119" r="5" fill="#126f68"/>
+<text x="465.25" y="109" font-size="16">12</text>
+<text x="617.75" y="319" font-size="16">Not Yet Met</text>
+<circle cx="617.75" cy="265.6666666666667" r="5" fill="#126f68"/>
+<text x="617.75" y="255.66666666666669" font-size="16">2</text>
+</g>
+</svg>

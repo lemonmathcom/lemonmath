@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="894" height="72" viewBox="0 0 894 72" role="img" aria-labelledby="title">
+<title id="title">Weight (kg) — Students</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="894" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="120" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="60" y="23" font-size="16">Weight (kg)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M120.5 0V72"/>
+<text x="184.5" y="23" font-size="16">[40.5; 45.5)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M249.5 0V72"/>
+<text x="313.5" y="23" font-size="16">[45.5; 50.5)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M378.5 0V72"/>
+<text x="442.5" y="23" font-size="16">[50.5; 55.5)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M507.5 0V72"/>
+<text x="571.5" y="23" font-size="16">[55.5; 60.5)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M636.5 0V72"/>
+<text x="700.5" y="23" font-size="16">[60.5; 65.5)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M765.5 0V72"/>
+<text x="829.5" y="23" font-size="16">[65.5; 70.5)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H894"/>
+<text x="60" y="59" font-size="16">Students</text>
+<text x="184.5" y="59" font-size="16">10</text>
+<text x="313.5" y="59" font-size="16">7</text>
+<text x="442.5" y="59" font-size="16">16</text>
+<text x="571.5" y="59" font-size="16">4</text>
+<text x="700.5" y="59" font-size="16">2</text>
+<text x="829.5" y="59" font-size="16">3</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H894"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M893.5 0V71.5H0"/>
+</g>
+</svg>

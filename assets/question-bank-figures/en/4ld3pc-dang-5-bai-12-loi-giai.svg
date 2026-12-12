@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="740" height="365" viewBox="0 0 740 365" role="img" aria-labelledby="title">
+<title id="title">Milk tea sales</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<text x="370" y="25" font-size="20" font-weight="bold">Milk tea sales</text>
+<text x="370" y="354" font-size="17">Day</text>
+<text x="0" y="0" font-size="17" transform="translate(19 180) rotate(-90)">Cups</text>
+<text x="54" y="300" font-size="15">0</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 295H708"/>
+<text x="54" y="256" font-size="15">15</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 251H708"/>
+<text x="54" y="212" font-size="15">30</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 207H708"/>
+<text x="54" y="168" font-size="15">45</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 163H708"/>
+<text x="54" y="124" font-size="15">60</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 119H708"/>
+<text x="54" y="80" font-size="15">75</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 75H708"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M82 53V295H708"/>
+<path fill="none" stroke="#126f68" stroke-width="3" d="M127.57142857142857 163 L214.71428571428572 177.66666666666669 L301.85714285714283 221.66666666666669 L389 177.66666666666669 L476.1428571428571 148.33333333333334 L563.2857142857142 104.33333333333334 L650.4285714285714 133.66666666666666"/>
+<text x="127.57142857142857" y="319" font-size="16">Mon</text>
+<circle cx="127.57142857142857" cy="163" r="5" fill="#126f68"/>
+<text x="127.57142857142857" y="153" font-size="16">45</text>
+<text x="214.71428571428572" y="319" font-size="16">Tue</text>
+<circle cx="214.71428571428572" cy="177.66666666666669" r="5" fill="#126f68"/>
+<text x="214.71428571428572" y="167.66666666666669" font-size="16">40</text>
+<text x="301.85714285714283" y="319" font-size="16">Wed</text>
+<circle cx="301.85714285714283" cy="221.66666666666669" r="5" fill="#126f68"/>
+<text x="301.85714285714283" y="211.66666666666669" font-size="16">25</text>
+<text x="389" y="319" font-size="16">Thu</text>
+<circle cx="389" cy="177.66666666666669" r="5" fill="#126f68"/>
+<text x="389" y="167.66666666666669" font-size="16">40</text>
+<text x="476.1428571428571" y="319" font-size="16">Fri</text>
+<circle cx="476.1428571428571" cy="148.33333333333334" r="5" fill="#126f68"/>
+<text x="476.1428571428571" y="138.33333333333334" font-size="16">50</text>
+<text x="563.2857142857142" y="319" font-size="16">Sat</text>
+<circle cx="563.2857142857142" cy="104.33333333333334" r="5" fill="#126f68"/>
+<text x="563.2857142857142" y="94.33333333333334" font-size="16">65</text>
+<text x="650.4285714285714" y="319" font-size="16">Sun</text>
+<circle cx="650.4285714285714" cy="133.66666666666666" r="5" fill="#126f68"/>
+<text x="650.4285714285714" y="123.66666666666666" font-size="16">55</text>
+</g>
+</svg>

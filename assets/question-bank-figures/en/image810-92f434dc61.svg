@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="454" height="72" viewBox="0 0 454 72" role="img" aria-labelledby="title">
+<title id="title">Score — Matches</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="454" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="86" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="43" y="23" font-size="16">Score</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M86.5 0V72"/>
+<text x="129" y="23" font-size="16">[6; 10)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M172.5 0V72"/>
+<text x="219" y="23" font-size="16">[11; 15)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M266.5 0V72"/>
+<text x="313" y="23" font-size="16">[16; 20)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M360.5 0V72"/>
+<text x="407" y="23" font-size="16">[21; 25)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H454"/>
+<text x="43" y="59" font-size="16">Matches</text>
+<text x="129" y="59" font-size="16">4</text>
+<text x="219" y="59" font-size="16">8</text>
+<text x="313" y="59" font-size="16">2</text>
+<text x="407" y="59" font-size="16">6</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H454"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M453.5 0V71.5H0"/>
+</g>
+</svg>

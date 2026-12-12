@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="735" height="108" viewBox="0 0 735 108" role="img" aria-labelledby="title">
+<title id="title">Weight (g) — Oranges in batch A, Oranges in batch B</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="735" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="180" height="108" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V108"/>
+<text x="90" y="23" font-size="16">Weight (g)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M180.5 0V108"/>
+<text x="235.5" y="23" font-size="16">[150; 155)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M291.5 0V108"/>
+<text x="346.5" y="23" font-size="16">[155; 160)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M402.5 0V108"/>
+<text x="457.5" y="23" font-size="16">[160; 165)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M513.5 0V108"/>
+<text x="568.5" y="23" font-size="16">[165; 170)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M624.5 0V108"/>
+<text x="679.5" y="23" font-size="16">[170; 175)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H735"/>
+<text x="90" y="59" font-size="16">Oranges in batch A</text>
+<text x="235.5" y="59" font-size="16">2</text>
+<text x="346.5" y="59" font-size="16">6</text>
+<text x="457.5" y="59" font-size="16">12</text>
+<text x="568.5" y="59" font-size="16">4</text>
+<text x="679.5" y="59" font-size="16">1</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H735"/>
+<text x="90" y="95" font-size="16">Oranges in batch B</text>
+<text x="235.5" y="95" font-size="16">1</text>
+<text x="346.5" y="95" font-size="16">3</text>
+<text x="457.5" y="95" font-size="16">7</text>
+<text x="568.5" y="95" font-size="16">10</text>
+<text x="679.5" y="95" font-size="16">4</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 72.5H735"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M734.5 0V107.5H0"/>
+</g>
+</svg>

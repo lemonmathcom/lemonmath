@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="659" height="144" viewBox="0 0 659 144" role="img" aria-labelledby="title">
+<title id="title">Amount (billion VND) — Bank A customers, Bank B customers</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="659" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="197" height="144" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V144"/>
+<text x="98.5" y="23" font-size="16">Amount (billion VND)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M197.5 0V144"/>
+<text x="235.5" y="23" font-size="16">[1; 2)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M274.5 0V144"/>
+<text x="312.5" y="23" font-size="16">[2; 3)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M351.5 0V144"/>
+<text x="389.5" y="23" font-size="16">[3; 4)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M428.5 0V144"/>
+<text x="466.5" y="23" font-size="16">[4; 5)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M505.5 0V144"/>
+<text x="543.5" y="23" font-size="16">[5; 6)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M582.5 0V144"/>
+<text x="620.5" y="23" font-size="16">[6; 7)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H659"/>
+<text x="98.5" y="59" font-size="16">Class midpoint</text>
+<text x="235.5" y="59" font-size="16">1.5</text>
+<text x="312.5" y="59" font-size="16">2.5</text>
+<text x="389.5" y="59" font-size="16">3.5</text>
+<text x="466.5" y="59" font-size="16">4.5</text>
+<text x="543.5" y="59" font-size="16">5.5</text>
+<text x="620.5" y="59" font-size="16">6.5</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H659"/>
+<text x="98.5" y="95" font-size="16">Bank A customers</text>
+<text x="235.5" y="95" font-size="16">6</text>
+<text x="312.5" y="95" font-size="16">7</text>
+<text x="389.5" y="95" font-size="16">9</text>
+<text x="466.5" y="95" font-size="16">10</text>
+<text x="543.5" y="95" font-size="16">5</text>
+<text x="620.5" y="95" font-size="16">1</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 72.5H659"/>
+<text x="98.5" y="131" font-size="16">Bank B customers</text>
+<text x="235.5" y="131" font-size="16">8</text>
+<text x="312.5" y="131" font-size="16">6</text>
+<text x="389.5" y="131" font-size="16">8</text>
+<text x="466.5" y="131" font-size="16">9</text>
+<text x="543.5" y="131" font-size="16">5</text>
+<text x="620.5" y="131" font-size="16">2</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 108.5H659"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M658.5 0V143.5H0"/>
+</g>
+</svg>

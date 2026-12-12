@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="740" height="365" viewBox="0 0 740 365" role="img" aria-labelledby="title">
+<title id="title">Notebooks donated by class 7A4</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<text x="370" y="25" font-size="20" font-weight="bold">Notebooks donated by class 7A4</text>
+<text x="370" y="354" font-size="17">Day</text>
+<text x="0" y="0" font-size="17" transform="translate(19 180) rotate(-90)">Notebooks</text>
+<text x="54" y="300" font-size="15">0</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 295H708"/>
+<text x="54" y="263.3333333333333" font-size="15">10</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 258.3333333333333H708"/>
+<text x="54" y="226.66666666666669" font-size="15">20</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 221.66666666666669H708"/>
+<text x="54" y="190" font-size="15">30</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 185H708"/>
+<text x="54" y="153.33333333333334" font-size="15">40</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 148.33333333333334H708"/>
+<text x="54" y="116.66666666666666" font-size="15">50</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 111.66666666666666H708"/>
+<text x="54" y="80" font-size="15">60</text>
+<path fill="none" stroke="#dce5ec" stroke-width="1" d="M82 75H708"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M82 53V295H708"/>
+<path fill="none" stroke="#126f68" stroke-width="3" d="M134.83333333333334 221.66666666666669 L236.5 185 L338.1666666666667 166.66666666666666 L439.83333333333337 148.33333333333334 L541.5 258.3333333333333 L643.1666666666667 111.66666666666666"/>
+<text x="134.83333333333334" y="319" font-size="16">Mon</text>
+<circle cx="134.83333333333334" cy="221.66666666666669" r="5" fill="#126f68"/>
+<text x="134.83333333333334" y="211.66666666666669" font-size="16">20</text>
+<text x="236.5" y="319" font-size="16">Tue</text>
+<circle cx="236.5" cy="185" r="5" fill="#126f68"/>
+<text x="236.5" y="175" font-size="16">30</text>
+<text x="338.1666666666667" y="319" font-size="16">Wed</text>
+<circle cx="338.1666666666667" cy="166.66666666666666" r="5" fill="#126f68"/>
+<text x="338.1666666666667" y="156.66666666666666" font-size="16">35</text>
+<text x="439.83333333333337" y="319" font-size="16">Thu</text>
+<circle cx="439.83333333333337" cy="148.33333333333334" r="5" fill="#126f68"/>
+<text x="439.83333333333337" y="138.33333333333334" font-size="16">40</text>
+<text x="541.5" y="319" font-size="16">Fri</text>
+<circle cx="541.5" cy="258.3333333333333" r="5" fill="#126f68"/>
+<text x="541.5" y="248.33333333333331" font-size="16">10</text>
+<text x="643.1666666666667" y="319" font-size="16">Sat</text>
+<circle cx="643.1666666666667" cy="111.66666666666666" r="5" fill="#126f68"/>
+<text x="643.1666666666667" y="101.66666666666666" font-size="16">50</text>
+</g>
+</svg>

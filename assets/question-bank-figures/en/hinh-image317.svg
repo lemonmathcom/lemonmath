@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343" height="320" viewBox="0 0 343 320" role="img" aria-labelledby="title">
+<title id="title">Table 21. Grouped age data</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="343" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="94" height="288" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V288"/>
+<text x="47" y="23" font-size="16">Group</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M94.5 0V288"/>
+<text x="167" y="23" font-size="16">Class midpoint</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M240.5 0V288"/>
+<text x="291.5" y="23" font-size="16">Frequency</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H343"/>
+<text x="47" y="59" font-size="16">[20; 30)</text>
+<text x="167" y="59" font-size="16">25</text>
+<text x="291.5" y="59" font-size="16">25</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H343"/>
+<text x="47" y="95" font-size="16">[30; 40)</text>
+<text x="167" y="95" font-size="16">35</text>
+<text x="291.5" y="95" font-size="16">20</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 72.5H343"/>
+<text x="47" y="131" font-size="16">[40; 50)</text>
+<text x="167" y="131" font-size="16">45</text>
+<text x="291.5" y="131" font-size="16">20</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 108.5H343"/>
+<text x="47" y="167" font-size="16">[50; 60)</text>
+<text x="167" y="167" font-size="16">55</text>
+<text x="291.5" y="167" font-size="16">15</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 144.5H343"/>
+<text x="47" y="203" font-size="16">[60; 70)</text>
+<text x="167" y="203" font-size="16">65</text>
+<text x="291.5" y="203" font-size="16">14</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 180.5H343"/>
+<text x="47" y="239" font-size="16">[70; 80)</text>
+<text x="167" y="239" font-size="16">75</text>
+<text x="291.5" y="239" font-size="16">6</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 216.5H343"/>
+<text x="47" y="275" font-size="16"></text>
+<text x="167" y="275" font-size="16"></text>
+<text x="291.5" y="275" font-size="16">n = 100</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 252.5H343"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M342.5 0V287.5H0"/>
+<text x="171.5" y="311" font-size="17">Table 21</text>
+</g>
+</svg>

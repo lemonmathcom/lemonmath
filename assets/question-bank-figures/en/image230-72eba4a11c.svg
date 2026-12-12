@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="693" height="108" viewBox="0 0 693 108" role="img" aria-labelledby="title">
+<title id="title">Height (m) — Trees</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="693" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="146" height="108" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V108"/>
+<text x="73" y="23" font-size="16">Height (m)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M146.5 0V108"/>
+<text x="201.5" y="23" font-size="16">[8.5; 8.8)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M257.5 0V108"/>
+<text x="312.5" y="23" font-size="16">[8.8; 9.1)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M368.5 0V108"/>
+<text x="423.5" y="23" font-size="16">[9.1; 9.4)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M479.5 0V108"/>
+<text x="534.5" y="23" font-size="16">[9.4; 9.7)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M590.5 0V108"/>
+<text x="641.5" y="23" font-size="16">[9.7; 10)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H693"/>
+<text x="73" y="59" font-size="16">Class midpoint</text>
+<text x="201.5" y="59" font-size="16">8.65</text>
+<text x="312.5" y="59" font-size="16">8.95</text>
+<text x="423.5" y="59" font-size="16">9.25</text>
+<text x="534.5" y="59" font-size="16">9.55</text>
+<text x="641.5" y="59" font-size="16">9.85</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H693"/>
+<text x="73" y="95" font-size="16">Trees</text>
+<text x="201.5" y="95" font-size="16">36</text>
+<text x="312.5" y="95" font-size="16">45</text>
+<text x="423.5" y="95" font-size="16">83</text>
+<text x="534.5" y="95" font-size="16">65</text>
+<text x="641.5" y="95" font-size="16">21</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 72.5H693"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M692.5 0V107.5H0"/>
+</g>
+</svg>

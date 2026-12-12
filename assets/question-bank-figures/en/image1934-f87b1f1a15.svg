@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="574" height="72" viewBox="0 0 574 72" role="img" aria-labelledby="title">
+<title id="title">Annual interest rates</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="574" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="137" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="68.5" y="23" font-size="16"></text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M137.5 0V72"/>
+<text x="218.5" y="23" font-size="16">Government bonds</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M300.5 0V72"/>
+<text x="360" y="23" font-size="16">Bank bonds</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M420.5 0V72"/>
+<text x="497" y="23" font-size="16">Corporate bonds</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H574"/>
+<text x="68.5" y="59" font-size="16">Interest rate</text>
+<text x="218.5" y="59" font-size="16">7% per year</text>
+<text x="360" y="59" font-size="16">8% per year</text>
+<text x="497" y="59" font-size="16">12% per year</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H574"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M573.5 0V71.5H0"/>
+</g>
+</svg>

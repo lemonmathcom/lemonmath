@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="756" height="72" viewBox="0 0 756 72" role="img" aria-labelledby="title">
+<title id="title">Time (min) — Calls</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="756" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="111" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="55.5" y="23" font-size="16">Time (min)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M111.5 0V72"/>
+<text x="175.5" y="23" font-size="16">0 ≤ t &lt; 1</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M240.5 0V72"/>
+<text x="304.5" y="23" font-size="16">1 ≤ t &lt; 2</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M369.5 0V72"/>
+<text x="433.5" y="23" font-size="16">2 ≤ t &lt; 3</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M498.5 0V72"/>
+<text x="562.5" y="23" font-size="16">3 ≤ t &lt; 4</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M627.5 0V72"/>
+<text x="691.5" y="23" font-size="16">4 ≤ t &lt; 5</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H756"/>
+<text x="55.5" y="59" font-size="16">Calls</text>
+<text x="175.5" y="59" font-size="16">8</text>
+<text x="304.5" y="59" font-size="16">17</text>
+<text x="433.5" y="59" font-size="16">25</text>
+<text x="562.5" y="59" font-size="16">20</text>
+<text x="691.5" y="59" font-size="16">10</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H756"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M755.5 0V71.5H0"/>
+</g>
+</svg>

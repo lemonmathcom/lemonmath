@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="710" height="338" viewBox="0 0 710 338" role="img" aria-labelledby="title">
+<title id="title">Frequency and percentage of 100 m running times</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<path fill="none" stroke="#324858" stroke-width="1" d="M58 26V266H324"/>
+<text x="185" y="322" font-size="17">Time (seconds)</text>
+<text x="0" y="0" font-size="17" transform="translate(17 150) rotate(-90)">Frequency</text>
+<text x="40" y="272" font-size="16">0</text>
+<path fill="none" stroke="#9fb2be" stroke-width="0.6" d="M58 266H324"/>
+<text x="40" y="232" font-size="16">2</text>
+<path fill="none" stroke="#9fb2be" stroke-width="0.6" d="M58 226H324"/>
+<text x="40" y="192" font-size="16">4</text>
+<path fill="none" stroke="#9fb2be" stroke-width="0.6" d="M58 186H324"/>
+<text x="40" y="152" font-size="16">6</text>
+<path fill="none" stroke="#9fb2be" stroke-width="0.6" d="M58 146H324"/>
+<text x="40" y="112" font-size="16">8</text>
+<path fill="none" stroke="#9fb2be" stroke-width="0.6" d="M58 106H324"/>
+<text x="40" y="72" font-size="16">10</text>
+<path fill="none" stroke="#9fb2be" stroke-width="0.6" d="M58 66H324"/>
+<text x="40" y="32" font-size="16">12</text>
+<path fill="none" stroke="#9fb2be" stroke-width="0.6" d="M58 26H324"/>
+<rect x="75" y="166" width="54" height="100" fill="#197799"/>
+<text x="102" y="156" font-size="16">5</text>
+<text x="102" y="292" font-size="16">14</text>
+<rect x="163" y="66" width="54" height="200" fill="#a75414"/>
+<text x="190" y="56" font-size="16">10</text>
+<text x="190" y="292" font-size="16">15</text>
+<rect x="251" y="166" width="54" height="100" fill="#3b6c58"/>
+<text x="278" y="156" font-size="16">5</text>
+<text x="278" y="292" font-size="16">16</text>
+<circle cx="536" cy="156" r="107" fill="#a75414"/>
+<path fill="#197799" d="M536 156V49A107 107 0 0 1 643 156Z"/><path fill="#3b6c58" d="M536 156H643A107 107 0 0 1 536 263Z"/>
+<text x="396" y="161" font-size="16">15 s</text>
+<text x="668" y="81" font-size="16">14 s</text>
+<text x="668" y="241" font-size="16">16 s</text>
+<text x="482" y="161" font-size="17" fill="white">50%</text>
+<text x="583" y="118" font-size="17" fill="white">25%</text>
+<text x="583" y="201" font-size="17" fill="white">25%</text>
+</g>
+</svg>

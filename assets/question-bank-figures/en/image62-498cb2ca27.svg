@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="633" height="72" viewBox="0 0 633 72" role="img" aria-labelledby="title">
+<title id="title">Temperature (°C) — Frequency</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="633" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="163" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="81.5" y="23" font-size="16">Temperature (°C)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M163.5 0V72"/>
+<text x="210" y="23" font-size="16">[12; 14)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M257.5 0V72"/>
+<text x="304" y="23" font-size="16">[14; 16)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M351.5 0V72"/>
+<text x="398" y="23" font-size="16">[16; 18)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M445.5 0V72"/>
+<text x="492" y="23" font-size="16">[18; 20)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M539.5 0V72"/>
+<text x="586" y="23" font-size="16">[20; 22)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H633"/>
+<text x="81.5" y="59" font-size="16">Frequency</text>
+<text x="210" y="59" font-size="16">1</text>
+<text x="304" y="59" font-size="16">3</text>
+<text x="398" y="59" font-size="16">12</text>
+<text x="492" y="59" font-size="16">9</text>
+<text x="586" y="59" font-size="16">5</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H633"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M632.5 0V71.5H0"/>
+</g>
+</svg>

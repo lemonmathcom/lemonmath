@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="216" viewBox="0 0 480 216" role="img" aria-labelledby="title">
+<title id="title">Study time</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="480" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="180" height="216" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V216"/>
+<text x="90" y="23" font-size="16">Study time (hours)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M180.5 0V216"/>
+<text x="231.5" y="23" font-size="16">Frequency</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M283.5 0V216"/>
+<text x="381.5" y="23" font-size="16">Cumulative frequency</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H480"/>
+<text x="90" y="59" font-size="16">[1; 2)</text>
+<text x="231.5" y="59" font-size="16">8</text>
+<text x="381.5" y="59" font-size="16">8</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H480"/>
+<text x="90" y="95" font-size="16">[2; 3)</text>
+<text x="231.5" y="95" font-size="16">10</text>
+<text x="381.5" y="95" font-size="16">18</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 72.5H480"/>
+<text x="90" y="131" font-size="16">[3; 4)</text>
+<text x="231.5" y="131" font-size="16">12</text>
+<text x="381.5" y="131" font-size="16">30</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 108.5H480"/>
+<text x="90" y="167" font-size="16">[4; 5)</text>
+<text x="231.5" y="167" font-size="16">9</text>
+<text x="381.5" y="167" font-size="16">39</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 144.5H480"/>
+<text x="90" y="203" font-size="16">[5; 6)</text>
+<text x="231.5" y="203" font-size="16">3</text>
+<text x="381.5" y="203" font-size="16">42</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 180.5H480"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M479.5 0V215.5H0"/>
+</g>
+</svg>

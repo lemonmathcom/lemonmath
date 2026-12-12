@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="556" height="72" viewBox="0 0 556 72" role="img" aria-labelledby="title">
+<title id="title">Score — People</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="556" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="77" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="38.5" y="23" font-size="16">Score</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M77.5 0V72"/>
+<text x="124" y="23" font-size="16">[50; 60)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M171.5 0V72"/>
+<text x="218" y="23" font-size="16">[60; 70)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M265.5 0V72"/>
+<text x="312" y="23" font-size="16">[70; 80)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M359.5 0V72"/>
+<text x="406" y="23" font-size="16">[80; 90)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M453.5 0V72"/>
+<text x="504.5" y="23" font-size="16">[90; 100)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H556"/>
+<text x="38.5" y="59" font-size="16">People</text>
+<text x="124" y="59" font-size="16">4</text>
+<text x="218" y="59" font-size="16">7</text>
+<text x="312" y="59" font-size="16">9</text>
+<text x="406" y="59" font-size="16">18</text>
+<text x="504.5" y="59" font-size="16">12</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H556"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M555.5 0V71.5H0"/>
+</g>
+</svg>

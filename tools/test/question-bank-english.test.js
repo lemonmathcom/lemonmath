@@ -141,3 +141,20 @@ test('long labels fit the columns of English pictographs', () => {
   assert.match(en.prompt, /textLength="74" lengthAdjust="spacingAndGlyphs">counting stick</);
   assert.match(en.prompt, /textLength="74" lengthAdjust="spacingAndGlyphs">notebook labels</);
 });
+
+test('small labels stay legible and use the terms from the English question', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const images = require('../../data/question-bank-english-figures.json');
+  const grade11 = 'https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-11/phqpc5/hinh/';
+  for (const [original, labels] of [
+    ['/assets/question-bank-figures/iur6rf/tk-tl-8-loi-giai.webp', ['Time (seconds)', 'Frequency', '15 s']],
+    ['/d/assets/hinh/tdfe6x/tan-so-mon-an.png', ['Kimbap', '45%']],
+    [grade11 + 'image729.png', ['Diameter (cm)', 'Trees']],
+    [grade11 + 'image58.png', ['Class 11A', 'Class 11B']],
+    ['/d/assets/hinh/adrh34/khinh-khi-cau.png', ['East', 'West', 'North', 'South']]
+  ]) {
+    const content = fs.readFileSync(path.join(__dirname, '../..', images[original]), 'utf8');
+    for (const label of labels) assert.ok(content.includes('>' + label + '</text>'), original + ' ' + label);
+  }
+});

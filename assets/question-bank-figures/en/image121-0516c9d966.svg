@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="574" height="72" viewBox="0 0 574 72" role="img" aria-labelledby="title">
+<title id="title">Time (hours) — Students</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="574" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="129" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="64.5" y="23" font-size="16">Time (hours)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M129.5 0V72"/>
+<text x="167.5" y="23" font-size="16">[0; 5)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M206.5 0V72"/>
+<text x="249" y="23" font-size="16">[5; 10)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M292.5 0V72"/>
+<text x="339" y="23" font-size="16">[10; 15)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M386.5 0V72"/>
+<text x="433" y="23" font-size="16">[15; 20)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M480.5 0V72"/>
+<text x="527" y="23" font-size="16">[20; 25)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H574"/>
+<text x="64.5" y="59" font-size="16">Students</text>
+<text x="167.5" y="59" font-size="16">8</text>
+<text x="249" y="59" font-size="16">16</text>
+<text x="339" y="59" font-size="16">4</text>
+<text x="433" y="59" font-size="16">2</text>
+<text x="527" y="59" font-size="16">2</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H574"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M573.5 0V71.5H0"/>
+</g>
+</svg>

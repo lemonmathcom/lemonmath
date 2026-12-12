@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="676" height="72" viewBox="0 0 676 72" role="img" aria-labelledby="title">
+<title id="title">Score — Frequency</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="676" height="36" fill="#e7f0f7"/>
+<rect x="0" y="0" width="103" height="72" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V72"/>
+<text x="51.5" y="23" font-size="16">Score</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M103.5 0V72"/>
+<text x="150" y="23" font-size="16">[40; 50)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M197.5 0V72"/>
+<text x="244" y="23" font-size="16">[50; 60)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M291.5 0V72"/>
+<text x="338" y="23" font-size="16">[60; 70)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M385.5 0V72"/>
+<text x="432" y="23" font-size="16">[70; 80)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M479.5 0V72"/>
+<text x="526" y="23" font-size="16">[80; 90)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M573.5 0V72"/>
+<text x="624.5" y="23" font-size="16">[90; 100)</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H676"/>
+<text x="51.5" y="59" font-size="16">Frequency</text>
+<text x="150" y="59" font-size="16">4</text>
+<text x="244" y="59" font-size="16">6</text>
+<text x="338" y="59" font-size="16">11</text>
+<text x="432" y="59" font-size="16">6</text>
+<text x="526" y="59" font-size="16">3</text>
+<text x="624.5" y="59" font-size="16">2</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 36.5H676"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M675.5 0V71.5H0"/>
+</g>
+</svg>

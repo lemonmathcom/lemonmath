@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="798" height="123" viewBox="0 0 798 123" role="img" aria-labelledby="title">
+<title id="title">Number of ordered pairs</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="0" y="0" width="798" height="41" fill="#e7f0f7"/>
+<rect x="0" y="0" width="154" height="123" fill="#e7f0f7"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0.5 0V123"/>
+<text x="77" y="26" font-size="16">x</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M154.5 0V123"/>
+<text x="216" y="26" font-size="16">0</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M278.5 0V123"/>
+<text x="346" y="26" font-size="16">1</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M414.5 0V123"/>
+<text x="476" y="26" font-size="16">2</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M538.5 0V123"/>
+<text x="606" y="26" font-size="16">3</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M674.5 0V123"/>
+<text x="736" y="26" font-size="16">4</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H798"/>
+<text x="77" y="67" font-size="16">y</text>
+<text x="216" y="67" font-size="16">y ≤ 2, y ∈ ℕ</text>
+<text x="346" y="67" font-size="16">y ≤ 3/2, y ∈ ℕ</text>
+<text x="476" y="67" font-size="16">y ≤ 1, y ∈ ℕ</text>
+<text x="606" y="67" font-size="16">y ≤ 1/2, y ∈ ℕ</text>
+<text x="736" y="67" font-size="16">y ≤ 0, y ∈ ℕ</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 41.5H798"/>
+<text x="77" y="108" font-size="16">Number of pairs</text>
+<text x="216" y="108" font-size="16">3</text>
+<text x="346" y="108" font-size="16">2</text>
+<text x="476" y="108" font-size="16">2</text>
+<text x="606" y="108" font-size="16">1</text>
+<text x="736" y="108" font-size="16">1</text>
+<path fill="none" stroke="#324858" stroke-width="1" d="M0 82.5H798"/>
+<path fill="none" stroke="#324858" stroke-width="1" d="M797.5 0V122.5H0"/>
+</g>
+</svg>

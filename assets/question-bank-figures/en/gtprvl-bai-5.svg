@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+<title id="title">Grass and flower beds in a square garden</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<rect x="8" y="8" width="384" height="384" fill="#d4d9dd" stroke="#172c40" stroke-width="2"/>
+<circle cx="200" cy="200" r="192" fill="white"/>
+<ellipse cx="200" cy="200" rx="192" ry="192" stroke="#192e40" stroke-width="2" fill="none"/>
+<ellipse cx="125" cy="200" rx="117" ry="117" stroke="#192e40" stroke-width="2" fill="none"/>
+<ellipse cx="317" cy="200" rx="75" ry="75" stroke="#192e40" stroke-width="2" fill="none"/>
+<path fill="#d4d9dd" stroke="#192e40" stroke-width="2" d="M8 200H242A117 117 0 0 1 8 200 M242 200H392A75 75 0 0 0 242 200"/>
+<text x="43" y="41" font-size="18">Grass</text>
+<text x="357" y="41" font-size="18">Grass</text>
+<text x="43" y="376" font-size="18">Grass</text>
+<text x="357" y="376" font-size="18">Grass</text>
+<text x="125" y="250" font-size="18">Grass</text>
+<text x="317" y="175" font-size="18">Grass</text>
+<text x="218" y="73" font-size="19">Flowers</text>
+<text x="249" y="325" font-size="19">Flowers</text>
+</g>
+</svg>

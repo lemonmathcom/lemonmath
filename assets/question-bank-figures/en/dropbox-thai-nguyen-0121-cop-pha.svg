@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="550" height="416" viewBox="0 0 550 416" role="img" aria-labelledby="title">
+<title id="title">Wall bases and corner post</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#192e40">
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#d2dce6"/></pattern></defs>
+<path d="M40 385L222 48L510 220Z" fill="url(#grid)" stroke="#193a52" stroke-width="2"/>
+<path fill="none" stroke="#193a52" stroke-width="2" d="M222 8V48 M40 385L16 407 M510 220H541 M222 110L286 173L510 220"/>
+<path fill="none" stroke="#193a52" stroke-width="2" d="M222 48V236L510 220 M222 236L40 385 M222 236L286 299V173 M286 299L153 293 M286 299L355 229" stroke-dasharray="6 5"/>
+<text x="210" y="43" font-size="19">C</text>
+<text x="521" y="213" font-size="19">A</text>
+<text x="26" y="386" font-size="19">B</text>
+<text x="207" y="235" font-size="19">O</text>
+<text x="303" y="170" font-size="19">M</text>
+<text x="378" y="214" font-size="16">Base of wall 1</text>
+<text x="0" y="0" font-size="16" transform="translate(117 304) rotate(-39)">Base of wall 2</text>
+<text x="0" y="0" font-size="16" transform="translate(214 154) rotate(-90)">Corner post</text>
+<text x="271" y="247" font-size="16">1 m</text>
+<text x="221" y="287" font-size="16">1 m</text>
+<text x="343" y="278" font-size="16">1 m</text>
+</g>
+</svg>
