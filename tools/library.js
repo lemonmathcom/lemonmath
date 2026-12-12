@@ -330,10 +330,12 @@ function renderLibraryResults(lang, rows, count, searchLabel, titles) {
   <p class="library-count" role="status" data-library-count="${esc(count('{shown}', rows.length))}">${esc(count(rows.length, rows.length))}</p>
   <p class="library-empty" data-library-empty hidden>${esc(T.empty)}</p>
   <div class="library-grid" id="library-results">
-    ${rows.map((row, i) => {
-      if (row.url) return webPaperCard(row, lang, i);
-      return row.pdf_in && !row.slug ? printWorksheetCard(row, lang) : libraryCard(row, lang, periods[i], titles);
-    }).join('\n')}
+    ${rows.map((row, i) => ({ row, i }))
+      .sort((a, b) => (b.row.ngay_dang || '').localeCompare(a.row.ngay_dang || ''))
+      .map(({ row, i }) => {
+        if (row.url) return webPaperCard(row, lang, i);
+        return row.pdf_in && !row.slug ? printWorksheetCard(row, lang) : libraryCard(row, lang, periods[i], titles);
+      }).join('\n')}
   </div>${rows.some((row) => row.tep_pdf || row.storage) ? renderPreviewPanel(lang) : ''}`;
 }
 
