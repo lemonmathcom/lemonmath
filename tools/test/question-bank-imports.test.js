@@ -6,6 +6,33 @@ const archive = require('../../data/question-bank-archive.json');
 const worksheets = require('../../data/question-bank-package.json');
 const materials = require('../../data/question-bank-tailieu.json');
 
+test('grade 6 imports preserve ordinary digits, exponents and signed terms', () => {
+  const cases = [
+    ['lm-f818c0f9d3', '102\\cdot17', 'c) $1700$'],
+    ['lm-f818c0f9d3', '72-54:9\\cdot3+7', 'd) $61$'],
+    ['lm-f818c0f9d3', '+2^7:2^4', 'f) $2165$'],
+    ['lm-a7e2618c02', '5\\cdot3^2-32:4^2', 'i) $43$'],
+    ['lm-20ecb4d1d6', '-52-(34-52)+(-65+34)', 'd) $-65$'],
+  ];
+  for (const [anchor, expression, result] of cases) {
+    const q = materials.questions.find(item => item.anchor === anchor);
+    assert.ok(q.prompt.includes(expression), anchor + ' ' + expression);
+    assert.ok(q.answer.includes(result), anchor + ' ' + result);
+  }
+  const mc = materials.questions.find(q => q.anchor === 'lm-6f673156d1');
+  assert.ok(mc.prompt.includes('17+3\\cdot2^3'));
+  assert.equal(mc.options['ABCD'.indexOf(mc.answer)], '$41$');
+});
+
+test('grade 6 divisibility includes both zero and negative dividends', () => {
+  const q = materials.questions.find(item => item.anchor === 'lm-cc4e9e5fcc');
+  assert.ok(q.prompt.includes('d) $28-7n$ chia hết cho $n+3$'));
+  // n + 3 must divide 49, so 46 is the largest possible n.
+  const solutions = Array.from({ length: 47 }, (_, n) => n)
+    .filter(n => (28 - 7 * n) % (n + 3) === 0);
+  assert.ok(q.answer.includes('d) $n\\in\\{' + solutions.join(',') + '\\}$'));
+});
+
 test('prose after an imported Markdown table starts outside the final row', () => {
   for (const bank of [archive, worksheets, materials]) {
     for (const q of bank.questions) {
