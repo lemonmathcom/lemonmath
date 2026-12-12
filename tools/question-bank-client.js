@@ -216,7 +216,10 @@
     const headingId = `${code}-${anchor}`;
     const classification = tags.map(({ marker, lesson, skill, levels }) => {
       const item = bank.lessons[lesson];
-      const labels = [...new Set(levels)].map((key) => `<abbr title="${esc(T.levels[key])}">${key}</abbr>`).join(' ');
+      const labels = [...new Set(levels)].map((key) => {
+        const abbreviation = T.levelAbbreviations?.[key] ?? key;
+        return `<abbr title="${esc(T.levels[key])}">${esc(abbreviation)}</abbr>`;
+      }).join(' ');
       return `<li><a href="${esc(item.links[lang])}">${esc(item.title[lang])}</a> ${labels}
         <span lang="${lang}">${esc(marker)} · ${esc(skill)}</span></li>`;
     }).join('');

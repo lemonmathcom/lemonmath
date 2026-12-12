@@ -183,6 +183,7 @@ const questionBankText = {
     selected: '{count} selected', clearChoices: 'Clear these selections',
     types: { mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written response' },
     levels: { NB: 'Recall', TH: 'Understanding', VD: 'Application', VDC: 'Advanced application' },
+    levelAbbreviations: { NB: 'R', TH: 'U', VD: 'A', VDC: 'AA' },
     clear: 'Clear filters', loading: 'Loading questions…', error: 'The questions could not load. Try again.', retry: 'Try again',
     count: '{count} questions', empty: 'No questions match these filters.', more: 'Show more questions',
     source: 'Original paper', sourceDocument: 'Original document', sourceWorksheet: 'Original worksheet', sourceLesson: 'Open the lesson',
