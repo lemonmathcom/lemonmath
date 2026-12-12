@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 50274,
+  "questionCount": 50268,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "487c952c850bec3be0abbc21": {"source":"[[LM0]]Khai triển theo công thức cộng, ta được [[LM1]]. Do đó các đẳng thức ([[LM2]]) và ([[LM3]]) đúng với mọi [[LM4]]. Đẳng thức ([[LMONE5]]) sai khi [[LM6]], còn ([[LM7]]) sai khi [[LM8]]. Vậy có hai đồng nhất thức.[[LM9]]\n","en":"[[LM0]]The angle addition formulas give [[LM1]]. Thus ([[LM2]]) and ([[LM3]]) hold for every [[LM4]]. Equation ([[LMONE5]]) fails at [[LM6]], and ([[LM7]]) fails at [[LM8]]. There are two identities.[[LM9]]\n"},

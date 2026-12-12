@@ -20223,27 +20223,6 @@
   {
    "code": "a66faq",
    "type": "mc",
-   "anchor": "cau-9",
-   "title": "Câu 9",
-   "skill": "Số thập phân. Tính toán với số thập phân",
-   "variant": false,
-   "prompt": "Chia một số thập phân âm cho một số thập phân dương ta được kết quả là:",
-   "options": [
-    "Một số thập phân âm",
-    "Một số thập phân dương",
-    "Số 0",
-    "Số 1"
-   ],
-   "answer": "A",
-   "solution": "Thương của hai số khác dấu là một số âm. Do đó chia một số thập phân âm cho một số thập phân dương ta được kết quả là một số thập phân âm.",
-   "lesson": "g6/decimal-numbers",
-   "levels": [
-    "NB"
-   ]
-  },
-  {
-   "code": "a66faq",
-   "type": "mc",
    "anchor": "cau-10",
    "title": "Câu 10",
    "skill": "Làm tròn và ước lượng",
@@ -21084,27 +21063,6 @@
   {
    "code": "vbgi6r",
    "type": "mc",
-   "anchor": "cau-1",
-   "title": "Câu 1",
-   "skill": "Mở rộng phân số. Phân số bằng nhau",
-   "variant": false,
-   "prompt": "Trong các cách viết sau, cách viết nào không phải là phân số?",
-   "options": [
-    "$-7$",
-    "$\\frac{1,6}{23}$",
-    "$\\frac{0}{6}$",
-    "$\\frac{-5}{17}$"
-   ],
-   "answer": "B",
-   "solution": "Phân số có dạng $\\frac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Vì $1,6 \\notin \\mathbb{Z}$ nên $\\frac{1,6}{23}$ không phải là phân số.",
-   "lesson": "g6/g6-equivalent-fractions",
-   "levels": [
-    "NB"
-   ]
-  },
-  {
-   "code": "vbgi6r",
-   "type": "mc",
    "anchor": "cau-3",
    "title": "Câu 3",
    "skill": "So sánh phân số. Hỗn số dương",
@@ -21856,27 +21814,6 @@
    "lesson": "g6/quadrilateral-perimeter-area",
    "levels": [
     "TH"
-   ]
-  },
-  {
-   "code": "jkr53q",
-   "type": "mc",
-   "anchor": "cau-13",
-   "title": "Câu 13",
-   "skill": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
-   "variant": false,
-   "prompt": "Chọn câu sai trong các câu sau. Nếu $a \\vdots m$ và $b \\vdots m$ thì",
-   "options": [
-    "$a + b \\vdots m$",
-    "$a - b \\vdots m$",
-    "$a \\cdot b \\vdots m$",
-    "$a + b \\not\\vdots m$"
-   ],
-   "answer": "D",
-   "solution": "Nếu $a \\vdots m$ và $b \\vdots m$ thì tổng $a + b$ phải chia hết cho $m$. Do đó phát biểu $a + b \\not\\vdots m$ là sai.",
-   "lesson": "g6/divisibility-and-properties",
-   "levels": [
-    "NB"
    ]
   },
   {
@@ -22888,48 +22825,6 @@
    ]
   },
   {
-   "code": "aizjfg",
-   "type": "mc",
-   "anchor": "cau-4",
-   "title": "Câu 4",
-   "skill": "Số thập phân. Tính toán với số thập phân",
-   "variant": false,
-   "prompt": "Đổi $3\\text{ dm}^3\\; 5\\text{ cm}^3$ bằng bao nhiêu $\\text{cm}^3$",
-   "options": [
-    "305",
-    "3005",
-    "35",
-    "3500"
-   ],
-   "answer": "B",
-   "solution": "Ta có $1\\text{ dm}^3 = 1000\\text{ cm}^3$, nên $3\\text{ dm}^3 = 3000\\text{ cm}^3$. Vậy $3\\text{ dm}^3\\; 5\\text{ cm}^3 = 3000\\text{ cm}^3 + 5\\text{ cm}^3 = 3005\\text{ cm}^3$.",
-   "lesson": "g6/decimal-numbers",
-   "levels": [
-    "TH"
-   ]
-  },
-  {
-   "code": "762r64",
-   "type": "mc",
-   "anchor": "cau-1",
-   "title": "Câu 1",
-   "skill": "Tập hợp",
-   "variant": false,
-   "prompt": "Tập hợp $T$ các chữ cái trong từ “KHAI GIẢNG”.",
-   "options": [
-    "$T = \\{K; H; A; I; G; N; G\\}$",
-    "$T = \\{K; H; A; I; G; N\\}$",
-    "$T = \\{K; H; A; I; G; A; N\\}$",
-    "$T = \\{K; H; A; I; G; I; A; N; G\\}$"
-   ],
-   "answer": "B",
-   "solution": "Trong từ “KHAI GIẢNG” các chữ cái xuất hiện gồm: K, H, A, I, G, N. Mỗi phần tử chỉ liệt kê một lần.\nDo đó $T = \\{K; H; A; I; G; N\\}$.",
-   "lesson": "g6/intro-to-sets",
-   "levels": [
-    "NB"
-   ]
-  },
-  {
    "code": "762r64",
    "type": "mc",
    "anchor": "cau-2",
@@ -23368,27 +23263,6 @@
    "lesson": "g6/line-segments",
    "levels": [
     "VD"
-   ]
-  },
-  {
-   "code": "k37ehz",
-   "type": "mc",
-   "anchor": "cau-11",
-   "title": "Câu 11",
-   "skill": "Góc. Số đo góc",
-   "variant": false,
-   "prompt": "Góc nhọn có số đo:",
-   "options": [
-    "Bằng $0^0$.",
-    "Lớn hơn $90^0$ và nhỏ hơn $180^0$.",
-    "Lớn hơn $0^0$ và nhỏ hơn $90^0$.",
-    "Bằng $180^0$."
-   ],
-   "answer": "C",
-   "solution": "Góc nhọn là góc có số đo lớn hơn $0^0$ và nhỏ hơn $90^0$.",
-   "lesson": "g6/intro-to-angles",
-   "levels": [
-    "NB"
    ]
   },
   {
