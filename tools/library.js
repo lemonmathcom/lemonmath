@@ -8,7 +8,7 @@ const { mascot, icon } = require('./art.js');
 const { renderPreviewPanel } = require('./library-pdf-preview.js');
 const onlineWorksheets = require('../data/library-online.json');
 const printWorksheets = require('../data/library-print.json');
-const originalDocuments = [...onlineWorksheets, ...require('../data/library.json')];
+const originalDocuments = [...onlineWorksheets, ...require('../data/library.json'), ...require('../data/library-pdf.json')];
 const webPapers = require('../data/library-web-papers.json').map((row) => ({ ...row, loai: row.loai ?? 'de-thi' }));
 const documents = [...originalDocuments, ...printWorksheets, ...webPapers];
 const pastPapers = [...webPapers, ...originalDocuments.filter((row) => row.loai === 'de-thi')];
