@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="924" height="102" viewBox="0 0 924 102" role="img" aria-labelledby="title">
+<title id="title">Subject scores for An and Binh</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172b3a" font-size="16" text-anchor="middle">
+<rect width="924" height="34" fill="#e6eef8"/>
+<rect width="60" height="102" fill="#e6eef8"/>
+<path fill="none" stroke="#374b61" d="M1 1V101"/>
+<text x="30" y="21.76" font-size="14"></text>
+<text x="30" y="55.76" font-size="14">An</text>
+<text x="30" y="89.76" font-size="14">Binh</text>
+<path fill="none" stroke="#374b61" d="M61 1V101"/>
+<text x="91.5" y="21.76" font-size="14">Math</text>
+<text x="91.5" y="55.76" font-size="14">8</text>
+<text x="91.5" y="89.76" font-size="14">8.5</text>
+<path fill="none" stroke="#374b61" d="M124 1V101"/>
+<text x="160" y="21.76" font-size="14">Physics</text>
+<text x="160" y="55.76" font-size="14">7.5</text>
+<text x="160" y="89.76" font-size="14">9.5</text>
+<path fill="none" stroke="#374b61" d="M198 1V101"/>
+<text x="242" y="21.76" font-size="14">Chemistry</text>
+<text x="242" y="55.76" font-size="14">7.8</text>
+<text x="242" y="89.76" font-size="14">9.5</text>
+<path fill="none" stroke="#374b61" d="M288 1V101"/>
+<text x="322" y="21.76" font-size="14">Biology</text>
+<text x="322" y="55.76" font-size="14">8.3</text>
+<text x="322" y="89.76" font-size="14">8.5</text>
+<path fill="none" stroke="#374b61" d="M358 1V101"/>
+<text x="392" y="21.76" font-size="14">English</text>
+<text x="392" y="55.76" font-size="14">9</text>
+<text x="392" y="89.76" font-size="14">9</text>
+<path fill="none" stroke="#374b61" d="M428 1V101"/>
+<text x="472" y="21.76" font-size="14">Literature</text>
+<text x="472" y="55.76" font-size="14">7</text>
+<text x="472" y="89.76" font-size="14">5</text>
+<path fill="none" stroke="#374b61" d="M518 1V101"/>
+<text x="551" y="21.76" font-size="14">History</text>
+<text x="551" y="55.76" font-size="14">8</text>
+<text x="551" y="89.76" font-size="14">5.5</text>
+<path fill="none" stroke="#374b61" d="M586 1V101"/>
+<text x="632.5" y="21.76" font-size="14">Geography</text>
+<text x="632.5" y="55.76" font-size="14">8.2</text>
+<text x="632.5" y="89.76" font-size="14">6</text>
+<path fill="none" stroke="#374b61" d="M681 1V101"/>
+<text x="709" y="21.76" font-size="14">Civics</text>
+<text x="709" y="55.76" font-size="14">9</text>
+<text x="709" y="89.76" font-size="14">10</text>
+<path fill="none" stroke="#374b61" d="M739 1V101"/>
+<text x="783" y="21.76" font-size="14">Informatics</text>
+<text x="783" y="55.76" font-size="14">8</text>
+<text x="783" y="89.76" font-size="14">9</text>
+<path fill="none" stroke="#374b61" d="M829 1V101"/>
+<text x="876" y="21.76" font-size="14">Technology</text>
+<text x="876" y="55.76" font-size="14">8.3</text>
+<text x="876" y="89.76" font-size="14">8.5</text>
+<path fill="none" stroke="#374b61" d="M923 1V101"/>
+<path fill="none" stroke="#374b61" d="M1 1H923"/>
+<path fill="none" stroke="#374b61" d="M1 35H923"/>
+<path fill="none" stroke="#374b61" d="M1 69H923"/>
+<path fill="none" stroke="#374b61" d="M1 101H923"/>
+</g>
+</svg>

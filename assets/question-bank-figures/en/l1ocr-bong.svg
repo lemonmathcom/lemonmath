@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="230" viewBox="0 0 280 230" role="img" aria-label="One balloon on the left and two on the right">
+  <defs>
+    <radialGradient id="pale" cx="35%" cy="28%"><stop stop-color="#fff"/><stop offset="1" stop-color="#bfe6f3"/></radialGradient>
+    <radialGradient id="blue" cx="35%" cy="28%"><stop stop-color="#bff3ff"/><stop offset="1" stop-color="#00a8df"/></radialGradient>
+  </defs>
+  <rect width="280" height="230" rx="12" fill="#fff"/>
+  <g stroke="#4186a0" stroke-width="2" fill="none"><path d="M55 116q5 46 28 106M196 101q-5 52-32 119M233 88q-18 59-68 132"/></g>
+  <ellipse cx="55" cy="67" rx="34" ry="49" transform="rotate(-13 55 67)" fill="url(#pale)" stroke="#377e97" stroke-width="2"/>
+  <ellipse cx="196" cy="55" rx="33" ry="47" transform="rotate(12 196 55)" fill="url(#blue)" stroke="#0878aa" stroke-width="2"/>
+  <ellipse cx="235" cy="46" rx="31" ry="44" transform="rotate(-10 235 46)" fill="url(#blue)" stroke="#0878aa" stroke-width="2"/>
+  <g fill="#459ab8"><path d="m51 114-5 9h16l-5-9zM193 99l-5 9h16l-5-9zM232 88l-5 9h16l-5-9z"/></g>
+</svg>

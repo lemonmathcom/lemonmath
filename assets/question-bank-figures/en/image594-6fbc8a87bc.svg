@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="647" height="76" viewBox="0 0 647 76" role="img" aria-labelledby="title">
+<title id="title">Distribution of scores</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172b3a" font-size="16" text-anchor="middle">
+<rect width="647" height="38" fill="#e6eef8"/>
+<rect width="112" height="76" fill="#e6eef8"/>
+<path fill="none" stroke="#374b61" d="M1 1V75"/>
+<text x="56" y="24.44" font-size="16">Score</text>
+<text x="56" y="62.44" font-size="16">Frequency</text>
+<path fill="none" stroke="#374b61" d="M113 1V75"/>
+<text x="132" y="24.44" font-size="16">0</text>
+<text x="132" y="62.44" font-size="16">1</text>
+<path fill="none" stroke="#374b61" d="M153 1V75"/>
+<text x="172" y="24.44" font-size="16">1</text>
+<text x="172" y="62.44" font-size="16">1</text>
+<path fill="none" stroke="#374b61" d="M193 1V75"/>
+<text x="212" y="24.44" font-size="16">2</text>
+<text x="212" y="62.44" font-size="16">3</text>
+<path fill="none" stroke="#374b61" d="M233 1V75"/>
+<text x="252" y="24.44" font-size="16">3</text>
+<text x="252" y="62.44" font-size="16">5</text>
+<path fill="none" stroke="#374b61" d="M273 1V75"/>
+<text x="292" y="24.44" font-size="16">4</text>
+<text x="292" y="62.44" font-size="16">8</text>
+<path fill="none" stroke="#374b61" d="M313 1V75"/>
+<text x="332" y="24.44" font-size="16">5</text>
+<text x="332" y="62.44" font-size="16">13</text>
+<path fill="none" stroke="#374b61" d="M353 1V75"/>
+<text x="372" y="24.44" font-size="16">6</text>
+<text x="372" y="62.44" font-size="16">19</text>
+<path fill="none" stroke="#374b61" d="M393 1V75"/>
+<text x="412" y="24.44" font-size="16">7</text>
+<text x="412" y="62.44" font-size="16">24</text>
+<path fill="none" stroke="#374b61" d="M433 1V75"/>
+<text x="452" y="24.44" font-size="16">8</text>
+<text x="452" y="62.44" font-size="16">14</text>
+<path fill="none" stroke="#374b61" d="M473 1V75"/>
+<text x="492" y="24.44" font-size="16">9</text>
+<text x="492" y="62.44" font-size="16">10</text>
+<path fill="none" stroke="#374b61" d="M513 1V75"/>
+<text x="532" y="24.44" font-size="16">10</text>
+<text x="532" y="62.44" font-size="16">2</text>
+<path fill="none" stroke="#374b61" d="M553 1V75"/>
+<text x="599.5" y="24.44" font-size="16"></text>
+<text x="599.5" y="62.44" font-size="16">N = 100</text>
+<path fill="none" stroke="#374b61" d="M646 1V75"/>
+<path fill="none" stroke="#374b61" d="M1 1H646"/>
+<path fill="none" stroke="#374b61" d="M1 39H646"/>
+<path fill="none" stroke="#374b61" d="M1 75H646"/>
+</g>
+</svg>

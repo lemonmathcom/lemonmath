@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="280" viewBox="0 0 240 280" role="img" aria-label="Five cups paired with four spoons">
+  <defs>
+    <symbol id="cup" viewBox="0 0 48 42">
+      <path d="M7 8h29l-3 27H11Z" fill="#33b5d8" stroke="#116a8b" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M36 13h5c8 0 8 14 0 14h-6" fill="none" stroke="#116a8b" stroke-width="3"/>
+      <path d="M8 8h27M15 14v15M23 14v15" fill="none" stroke="#c9f5fb" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="21.5" cy="8" rx="15" ry="3.2" fill="#a1e6f1" stroke="#116a8b" stroke-width="1.7"/>
+    </symbol>
+    <symbol id="spoon" viewBox="0 0 52 23">
+      <ellipse cx="10" cy="12" rx="8" ry="5" fill="#e4f3f7" stroke="#678c9c" stroke-width="2"/>
+      <path d="M18 12h31" fill="none" stroke="#678c9c" stroke-width="4" stroke-linecap="round"/>
+      <path d="M22 10h24" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+  <rect width="240" height="280" rx="12" fill="#fff"/>
+  <g stroke="#91a9b1" stroke-width="1.8" stroke-dasharray="4 4">
+    <path d="M68 38h82M68 89h82M68 140h82M68 191h82"/>
+  </g>
+  <g>
+    <use href="#cup" x="20" y="17" width="48" height="42"/>
+    <use href="#cup" x="20" y="68" width="48" height="42"/>
+    <use href="#cup" x="20" y="119" width="48" height="42"/>
+    <use href="#cup" x="20" y="170" width="48" height="42"/>
+    <use href="#cup" x="20" y="221" width="48" height="42"/>
+    <use href="#spoon" x="150" y="27" width="52" height="23"/>
+    <use href="#spoon" x="150" y="78" width="52" height="23"/>
+    <use href="#spoon" x="150" y="129" width="52" height="23"/>
+    <use href="#spoon" x="150" y="180" width="52" height="23"/>
+  </g>
+</svg>

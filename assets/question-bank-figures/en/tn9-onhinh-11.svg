@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="281" viewBox="0 0 380 281" role="img" aria-labelledby="title">
+<title id="title">Flagpole and its 15 m shadow</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172b3a" font-size="16" text-anchor="middle">
+<path d="M8 238H374 M50 238L266 43V238 M253 238V225H266 M147 141l5 -14m-5 14l15 -3" fill="none" stroke="#172b3a" stroke-width="1.8"/>
+<text x="278" y="26" font-size="26">☀</text>
+<text x="83" y="231" font-size="16">42°</text>
+<text x="314" y="154" font-size="16">Flagpole</text>
+<text x="320" y="229" font-size="16">Ground</text>
+<text x="158" y="262" font-size="16">15 m</text>
+<text x="44" y="262" font-size="16">Figure 9</text>
+</g>
+</svg>

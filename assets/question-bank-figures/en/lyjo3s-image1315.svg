@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="383" viewBox="0 0 610 383" role="img" aria-labelledby="title">
+<title id="title">Students taking the Math, Physics and Chemistry exams</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172b3a" font-size="16" text-anchor="middle">
+<g fill-opacity=".38" stroke-width="1.5"><ellipse cx="122" cy="137" rx="108" ry="101" stroke="#b83030" fill="#e33b37"/><ellipse cx="310" cy="155" rx="136" ry="113" stroke="#267651" fill="#57a358"/><ellipse cx="164" cy="248" rx="112" ry="105" stroke="#6b39b6" fill="#9043e2"/></g>
+<text x="125" y="24" font-size="16">Math</text>
+<text x="525" y="165" font-size="15">Chemistry (15)</text>
+<text x="156" y="375" font-size="16">Physics (14)</text>
+<text x="100" y="110" font-size="19">12</text>
+<text x="231" y="234" font-size="19">3</text>
+</g>
+</svg>

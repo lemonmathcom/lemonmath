@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="509" height="224" viewBox="0 0 509 224" role="img" aria-labelledby="title">
+<title id="title">Tower, rock and angle of depression</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172b3a" font-size="16" text-anchor="middle">
+<path d="M6 189H501 M66 189L317 44H181 M317 44V78 M284 78H350V100H284Z M293 100V159L267 168L256 189H392L380 166L342 159V100 M29 189V170L47 156L65 168V189 M411 44V189 M405 54L411 44L417 54 M405 179L411 189L417 179 M291 44A26 26 0 0 0 294.5 57" fill="none" stroke="#172b3a" stroke-width="1.8"/>
+<text x="266" y="65" font-size="16">30°</text>
+<text x="444" y="120" font-size="16">26 m</text>
+<text x="463" y="181" font-size="16">Ground</text>
+<text x="247" y="215" font-size="16">Figure 10</text>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 172" width="600" height="172" role="img" font-family="'Be Vietnam Pro', Arial, sans-serif">
+<title>Figures for test 6, question 6</title>
+<rect width="600" height="172" fill="#ffffff"/>
+<g transform="translate(0 0)"><polygon points="35.0,40.0 165.0,40.0 165.0,110.0 35.0,110.0" fill="#fff4c2" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<text x="23.6" y="38.8" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">A</text>
+<text x="176.4" y="38.8" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">B</text>
+<text x="176.4" y="121.2" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">C</text>
+<text x="23.6" y="121.2" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">D</text>
+<text x="100.0" y="164" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2937">Figure 1</text></g>
+<g transform="translate(0 0)"><polygon points="260.0,33.0 340.0,33.0 340.0,113.0 260.0,113.0" fill="#fff4c2" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<text x="250.8" y="28.8" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">E</text>
+<text x="349.2" y="28.8" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">F</text>
+<text x="349.2" y="127.2" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">G</text>
+<text x="250.8" y="127.2" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">H</text>
+<text x="300.0" y="164" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2937">Figure 2</text></g>
+<g transform="translate(0 0)"><polygon points="472.0,40.0 568.0,40.0 528.0,110.0 432.0,110.0" fill="#fff4c2" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<text x="463.9" y="34.8" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">I</text>
+<text x="579.6" y="39.1" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">J</text>
+<text x="536.1" y="125.2" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">K</text>
+<text x="420.4" y="120.9" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">L</text>
+<text x="500.0" y="164" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2937">Figure 3</text></g>
+</svg>

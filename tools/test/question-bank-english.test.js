@@ -1,7 +1,7 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { mask, collect, localize, validate, refine, repairParagraphTokens, normalizeFormulaProse } = require('../question-bank-english');
+const { VI, mask, collect, localize, validate, refine, repairParagraphTokens, normalizeFormulaProse } = require('../question-bank-english');
 
 const question = {
   code: 'bai-3-test', anchor: 'tu-sinh-01', grade: 3, type: 'mc', title: 'Câu 1',
@@ -101,4 +101,43 @@ test('English online worksheets render translated prompts, solutions and mathema
   assert.match(html, /class="katex"/);
   assert.doesNotMatch(html, /Câu|Đáp án|Lời giải|class="tex"/);
   assert.throws(() => renderOnlineWorksheet(sheet, 'en', bank), /English question bank/);
+});
+
+test('English figures translate visible SVG labels and use English image assets throughout the question', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const images = require('../../data/question-bank-english-figures.json');
+  const original = '/d/assets/hinh/j4eb2m/phuong-tien.png';
+  const svg = '<svg viewBox="0 0 100 40"><text x="25" y="20">viên bi</text><text x="50" y="20">Bình</text><text x="75" y="20">A</text><text x="90" y="20">5</text></svg>';
+  const image = `<img src="${original}" alt="Transport chart">`;
+  const sourceQuestion = { ...question, prompt: svg, options: [image], answers: [image], answerHtml: image,
+    explanation: '<img src="/assets/unlabelled.png" alt=""> ' + image };
+  const source = { ...bank, questions: [sourceQuestion] };
+  const en = localize(source, dictionaryFor(source)).questions[0];
+  assert.equal(en.prompt, svg.replace('viên bi', 'marble').replace('Bình', 'Binh'));
+  assert.ok(images[original]);
+  const translated = image.replace(original, images[original]);
+  assert.deepEqual(en.options, [translated]);
+  assert.deepEqual(en.answers, [translated]);
+  assert.equal(en.answerHtml, translated);
+  assert.equal(en.explanation, '<img src="/assets/unlabelled.png" alt=""> ' + translated);
+  assert.equal(sourceQuestion.options[0], image);
+  assert.equal(sourceQuestion.prompt, svg);
+  for (const asset of Object.values(images)) {
+    assert.match(asset, /^\/assets\/question-bank-figures\/en\//);
+    const file = path.join(__dirname, '../..', asset.slice(1));
+    assert.ok(fs.statSync(file).isFile(), asset);
+    if (asset.endsWith('.svg')) {
+      const svg = fs.readFileSync(file, 'utf8');
+      assert.doesNotMatch(svg, VI, asset);
+    }
+  }
+});
+
+test('long labels fit the columns of English pictographs', () => {
+  const prompt = '<svg><text x="10">que tính</text><text x="92">notebook labels</text></svg>';
+  const source = { ...bank, questions: [{ ...question, prompt }] };
+  const en = localize(source, dictionaryFor(source)).questions[0];
+  assert.match(en.prompt, /textLength="74" lengthAdjust="spacingAndGlyphs">counting stick</);
+  assert.match(en.prompt, /textLength="74" lengthAdjust="spacingAndGlyphs">notebook labels</);
 });

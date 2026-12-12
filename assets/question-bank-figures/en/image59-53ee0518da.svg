@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="555" height="152" viewBox="0 0 555 152" role="img" aria-labelledby="title">
+<title id="title">Test scores for classes 11A and 11B</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172b3a" font-size="16" text-anchor="middle">
+<rect width="555" height="38" fill="#e6eef8"/>
+<rect width="165" height="152" fill="#e6eef8"/>
+<path fill="none" stroke="#374b61" d="M1 1V151"/>
+<text x="82.5" y="24.44" font-size="16">Test score</text>
+<text x="82.5" y="62.44" font-size="16">Score midpoint</text>
+<text x="82.5" y="100.44" font-size="16">Class 11A</text>
+<text x="82.5" y="138.44" font-size="16">Class 11B</text>
+<path fill="none" stroke="#374b61" d="M166 1V151"/>
+<text x="204" y="24.44" font-size="16">[0; 2)</text>
+<text x="204" y="62.44" font-size="16">1</text>
+<text x="204" y="100.44" font-size="16">2</text>
+<text x="204" y="138.44" font-size="16">4</text>
+<path fill="none" stroke="#374b61" d="M244 1V151"/>
+<text x="282" y="24.44" font-size="16">[2; 4)</text>
+<text x="282" y="62.44" font-size="16">3</text>
+<text x="282" y="100.44" font-size="16">4</text>
+<text x="282" y="138.44" font-size="16">10</text>
+<path fill="none" stroke="#374b61" d="M322 1V151"/>
+<text x="360" y="24.44" font-size="16">[4; 6)</text>
+<text x="360" y="62.44" font-size="16">5</text>
+<text x="360" y="100.44" font-size="16">12</text>
+<text x="360" y="138.44" font-size="16">17</text>
+<path fill="none" stroke="#374b61" d="M400 1V151"/>
+<text x="438" y="24.44" font-size="16">[6; 8)</text>
+<text x="438" y="62.44" font-size="16">7</text>
+<text x="438" y="100.44" font-size="16">28</text>
+<text x="438" y="138.44" font-size="16">14</text>
+<path fill="none" stroke="#374b61" d="M478 1V151"/>
+<text x="516" y="24.44" font-size="16">[8; 10)</text>
+<text x="516" y="62.44" font-size="16">9</text>
+<text x="516" y="100.44" font-size="16">4</text>
+<text x="516" y="138.44" font-size="16">5</text>
+<path fill="none" stroke="#374b61" d="M554 1V151"/>
+<path fill="none" stroke="#374b61" d="M1 1H554"/>
+<path fill="none" stroke="#374b61" d="M1 39H554"/>
+<path fill="none" stroke="#374b61" d="M1 77H554"/>
+<path fill="none" stroke="#374b61" d="M1 115H554"/>
+<path fill="none" stroke="#374b61" d="M1 151H554"/>
+</g>
+</svg>

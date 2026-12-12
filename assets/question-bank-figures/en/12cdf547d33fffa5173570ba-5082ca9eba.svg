@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="602" height="308" viewBox="0 0 602 308" role="img" aria-labelledby="title">
+<title id="title">Outcomes of dice rolls by Nam and Viet</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172b3a" font-size="16" text-anchor="middle">
+<rect width="602" height="44" fill="#e6eef8"/>
+<rect width="86" height="308" fill="#e6eef8"/>
+<path fill="none" stroke="#374b61" d="M1 1L86 44"/>
+<text x="62" y="17" font-size="14">Viet</text>
+<text x="23" y="37" font-size="14">Nam</text>
+<path fill="none" stroke="#374b61" d="M1 1V307"/>
+<text x="43" y="27.44" font-size="16"></text>
+<text x="43" y="71.44" font-size="16">1 pip</text>
+<text x="43" y="115.44" font-size="16">2 pips</text>
+<text x="43" y="159.44" font-size="16">3 pips</text>
+<text x="43" y="203.44" font-size="16">4 pips</text>
+<text x="43" y="247.44" font-size="16">5 pips</text>
+<text x="43" y="291.44" font-size="16">6 pips</text>
+<path fill="none" stroke="#374b61" d="M87 1V307"/>
+<text x="129" y="27.44" font-size="16">1 pip</text>
+<text x="129" y="71.44" font-size="16">(1; 1)</text>
+<text x="129" y="115.44" font-size="16">(2; 1)</text>
+<text x="129" y="159.44" font-size="16">(3; 1)</text>
+<text x="129" y="203.44" font-size="16">(4; 1)</text>
+<text x="129" y="247.44" font-size="16">(5; 1)</text>
+<text x="129" y="291.44" font-size="16">(6; 1)</text>
+<path fill="none" stroke="#374b61" d="M173 1V307"/>
+<text x="215" y="27.44" font-size="16">2 pips</text>
+<text x="215" y="71.44" font-size="16">(1; 2)</text>
+<text x="215" y="115.44" font-size="16">(2; 2)</text>
+<text x="215" y="159.44" font-size="16">(3; 2)</text>
+<text x="215" y="203.44" font-size="16">(4; 2)</text>
+<text x="215" y="247.44" font-size="16">(5; 2)</text>
+<text x="215" y="291.44" font-size="16">(6; 2)</text>
+<path fill="none" stroke="#374b61" d="M259 1V307"/>
+<text x="301" y="27.44" font-size="16">3 pips</text>
+<text x="301" y="71.44" font-size="16">(1; 3)</text>
+<text x="301" y="115.44" font-size="16">(2; 3)</text>
+<text x="301" y="159.44" font-size="16">(3; 3)</text>
+<text x="301" y="203.44" font-size="16">(4; 3)</text>
+<text x="301" y="247.44" font-size="16">(5; 3)</text>
+<text x="301" y="291.44" font-size="16">(6; 3)</text>
+<path fill="none" stroke="#374b61" d="M345 1V307"/>
+<text x="387" y="27.44" font-size="16">4 pips</text>
+<text x="387" y="71.44" font-size="16">(1; 4)</text>
+<text x="387" y="115.44" font-size="16">(2; 4)</text>
+<text x="387" y="159.44" font-size="16">(3; 4)</text>
+<text x="387" y="203.44" font-size="16">(4; 4)</text>
+<text x="387" y="247.44" font-size="16">(5; 4)</text>
+<text x="387" y="291.44" font-size="16">(6; 4)</text>
+<path fill="none" stroke="#374b61" d="M431 1V307"/>
+<text x="473" y="27.44" font-size="16">5 pips</text>
+<text x="473" y="71.44" font-size="16">(1; 5)</text>
+<text x="473" y="115.44" font-size="16">(2; 5)</text>
+<text x="473" y="159.44" font-size="16">(3; 5)</text>
+<text x="473" y="203.44" font-size="16">(4; 5)</text>
+<text x="473" y="247.44" font-size="16">(5; 5)</text>
+<text x="473" y="291.44" font-size="16">(6; 5)</text>
+<path fill="none" stroke="#374b61" d="M517 1V307"/>
+<text x="559" y="27.44" font-size="16">6 pips</text>
+<text x="559" y="71.44" font-size="16">(1; 6)</text>
+<text x="559" y="115.44" font-size="16">(2; 6)</text>
+<text x="559" y="159.44" font-size="16">(3; 6)</text>
+<text x="559" y="203.44" font-size="16">(4; 6)</text>
+<text x="559" y="247.44" font-size="16">(5; 6)</text>
+<text x="559" y="291.44" font-size="16">(6; 6)</text>
+<path fill="none" stroke="#374b61" d="M601 1V307"/>
+<path fill="none" stroke="#374b61" d="M1 1H601"/>
+<path fill="none" stroke="#374b61" d="M1 45H601"/>
+<path fill="none" stroke="#374b61" d="M1 89H601"/>
+<path fill="none" stroke="#374b61" d="M1 133H601"/>
+<path fill="none" stroke="#374b61" d="M1 177H601"/>
+<path fill="none" stroke="#374b61" d="M1 221H601"/>
+<path fill="none" stroke="#374b61" d="M1 265H601"/>
+<path fill="none" stroke="#374b61" d="M1 307H601"/>
+</g>
+</svg>

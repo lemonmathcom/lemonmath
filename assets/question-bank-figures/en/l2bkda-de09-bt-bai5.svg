@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 516 316" width="516" height="316" role="img" font-family="'Be Vietnam Pro', Arial, sans-serif">
+<title>Double bar chart for test 9, question 5</title>
+<rect width="516" height="316" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" fill="#1f2937">Students</text>
+<line x1="56" y1="260.0" x2="496" y2="260.0" stroke="#e5e7eb"/>
+<text x="50" y="264.0" text-anchor="end" font-size="12" fill="#1f2937">0</text>
+<line x1="56" y1="232.5" x2="496" y2="232.5" stroke="#e5e7eb"/>
+<text x="50" y="236.5" text-anchor="end" font-size="12" fill="#1f2937">2</text>
+<line x1="56" y1="205.0" x2="496" y2="205.0" stroke="#e5e7eb"/>
+<text x="50" y="209.0" text-anchor="end" font-size="12" fill="#1f2937">4</text>
+<line x1="56" y1="177.5" x2="496" y2="177.5" stroke="#e5e7eb"/>
+<text x="50" y="181.5" text-anchor="end" font-size="12" fill="#1f2937">6</text>
+<line x1="56" y1="150.0" x2="496" y2="150.0" stroke="#e5e7eb"/>
+<text x="50" y="154.0" text-anchor="end" font-size="12" fill="#1f2937">8</text>
+<line x1="56" y1="122.5" x2="496" y2="122.5" stroke="#e5e7eb"/>
+<text x="50" y="126.5" text-anchor="end" font-size="12" fill="#1f2937">10</text>
+<line x1="56" y1="95.0" x2="496" y2="95.0" stroke="#e5e7eb"/>
+<text x="50" y="99.0" text-anchor="end" font-size="12" fill="#1f2937">12</text>
+<line x1="56" y1="67.5" x2="496" y2="67.5" stroke="#e5e7eb"/>
+<text x="50" y="71.5" text-anchor="end" font-size="12" fill="#1f2937">14</text>
+<line x1="56" y1="40.0" x2="496" y2="40.0" stroke="#e5e7eb"/>
+<text x="50" y="44.0" text-anchor="end" font-size="12" fill="#1f2937">16</text>
+<line x1="56" y1="40" x2="56" y2="260" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="56" y1="260" x2="496" y2="260" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="78.0" y="53.8" width="30" height="206.2" fill="#2b6cb0"/>
+<text x="93.0" y="48.8" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">15</text>
+<rect x="114.0" y="205.0" width="30" height="55.0" fill="#f6ad55"/>
+<text x="129.0" y="200.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">4</text>
+<text x="111.0" y="278" text-anchor="middle" font-size="13" fill="#1f2937">Soccer</text>
+<rect x="188.0" y="177.5" width="30" height="82.5" fill="#2b6cb0"/>
+<text x="203.0" y="172.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">6</text>
+<rect x="224.0" y="150.0" width="30" height="110.0" fill="#f6ad55"/>
+<text x="239.0" y="145.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">8</text>
+<text x="221.0" y="278" text-anchor="middle" font-size="13" fill="#1f2937">Table tennis</text>
+<rect x="298.0" y="122.5" width="30" height="137.5" fill="#2b6cb0"/>
+<text x="313.0" y="117.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">10</text>
+<rect x="334.0" y="191.2" width="30" height="68.8" fill="#f6ad55"/>
+<text x="349.0" y="186.2" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">5</text>
+<text x="331.0" y="278" text-anchor="middle" font-size="13" fill="#1f2937">Basketball</text>
+<rect x="408.0" y="218.8" width="30" height="41.2" fill="#2b6cb0"/>
+<text x="423.0" y="213.8" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">3</text>
+<rect x="444.0" y="136.2" width="30" height="123.8" fill="#f6ad55"/>
+<text x="459.0" y="131.2" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">9</text>
+<text x="441.0" y="278" text-anchor="middle" font-size="13" fill="#1f2937">Badminton</text>
+<rect x="56" y="294" width="14" height="14" fill="#2b6cb0"/>
+<text x="76" y="306" font-size="13" fill="#1f2937">Boys</text>
+<rect x="110" y="294" width="14" height="14" fill="#f6ad55"/>
+<text x="130" y="306" font-size="13" fill="#1f2937">Girls</text>
+</svg>

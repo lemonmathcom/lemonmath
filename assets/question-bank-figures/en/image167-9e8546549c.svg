@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="570" height="114" viewBox="0 0 570 114" role="img" aria-labelledby="title">
+<title id="title">Orange weights in two batches</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172b3a" font-size="16" text-anchor="middle">
+<rect width="570" height="38" fill="#e6eef8"/>
+<rect width="200" height="114" fill="#e6eef8"/>
+<path fill="none" stroke="#374b61" d="M1 1V113"/>
+<text x="100" y="24.44" font-size="16">Midpoint weight (g)</text>
+<text x="100" y="62.44" font-size="16">Oranges in batch A</text>
+<text x="100" y="100.44" font-size="16">Oranges in batch B</text>
+<path fill="none" stroke="#374b61" d="M201 1V113"/>
+<text x="237" y="24.44" font-size="16">152.5</text>
+<text x="237" y="62.44" font-size="16">2</text>
+<text x="237" y="100.44" font-size="16">1</text>
+<path fill="none" stroke="#374b61" d="M275 1V113"/>
+<text x="311" y="24.44" font-size="16">157.5</text>
+<text x="311" y="62.44" font-size="16">6</text>
+<text x="311" y="100.44" font-size="16">3</text>
+<path fill="none" stroke="#374b61" d="M349 1V113"/>
+<text x="385" y="24.44" font-size="16">162.5</text>
+<text x="385" y="62.44" font-size="16">12</text>
+<text x="385" y="100.44" font-size="16">7</text>
+<path fill="none" stroke="#374b61" d="M423 1V113"/>
+<text x="459" y="24.44" font-size="16">167.5</text>
+<text x="459" y="62.44" font-size="16">4</text>
+<text x="459" y="100.44" font-size="16">10</text>
+<path fill="none" stroke="#374b61" d="M497 1V113"/>
+<text x="533" y="24.44" font-size="16">172.5</text>
+<text x="533" y="62.44" font-size="16">1</text>
+<text x="533" y="100.44" font-size="16">4</text>
+<path fill="none" stroke="#374b61" d="M569 1V113"/>
+<path fill="none" stroke="#374b61" d="M1 1H569"/>
+<path fill="none" stroke="#374b61" d="M1 39H569"/>
+<path fill="none" stroke="#374b61" d="M1 77H569"/>
+<path fill="none" stroke="#374b61" d="M1 113H569"/>
+</g>
+</svg>

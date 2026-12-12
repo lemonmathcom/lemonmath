@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 406 316" width="406" height="316" role="img" font-family="'Be Vietnam Pro', Arial, sans-serif">
+<title>Double bar chart for test 11, question 5</title>
+<rect width="406" height="316" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" fill="#1f2937">Medals</text>
+<line x1="56" y1="260.0" x2="386" y2="260.0" stroke="#e5e7eb"/>
+<text x="50" y="264.0" text-anchor="end" font-size="12" fill="#1f2937">0</text>
+<line x1="56" y1="238.0" x2="386" y2="238.0" stroke="#e5e7eb"/>
+<text x="50" y="242.0" text-anchor="end" font-size="12" fill="#1f2937">2</text>
+<line x1="56" y1="216.0" x2="386" y2="216.0" stroke="#e5e7eb"/>
+<text x="50" y="220.0" text-anchor="end" font-size="12" fill="#1f2937">4</text>
+<line x1="56" y1="194.0" x2="386" y2="194.0" stroke="#e5e7eb"/>
+<text x="50" y="198.0" text-anchor="end" font-size="12" fill="#1f2937">6</text>
+<line x1="56" y1="172.0" x2="386" y2="172.0" stroke="#e5e7eb"/>
+<text x="50" y="176.0" text-anchor="end" font-size="12" fill="#1f2937">8</text>
+<line x1="56" y1="150.0" x2="386" y2="150.0" stroke="#e5e7eb"/>
+<text x="50" y="154.0" text-anchor="end" font-size="12" fill="#1f2937">10</text>
+<line x1="56" y1="128.0" x2="386" y2="128.0" stroke="#e5e7eb"/>
+<text x="50" y="132.0" text-anchor="end" font-size="12" fill="#1f2937">12</text>
+<line x1="56" y1="106.0" x2="386" y2="106.0" stroke="#e5e7eb"/>
+<text x="50" y="110.0" text-anchor="end" font-size="12" fill="#1f2937">14</text>
+<line x1="56" y1="84.0" x2="386" y2="84.0" stroke="#e5e7eb"/>
+<text x="50" y="88.0" text-anchor="end" font-size="12" fill="#1f2937">16</text>
+<line x1="56" y1="62.0" x2="386" y2="62.0" stroke="#e5e7eb"/>
+<text x="50" y="66.0" text-anchor="end" font-size="12" fill="#1f2937">18</text>
+<line x1="56" y1="40.0" x2="386" y2="40.0" stroke="#e5e7eb"/>
+<text x="50" y="44.0" text-anchor="end" font-size="12" fill="#1f2937">20</text>
+<line x1="56" y1="40" x2="56" y2="260" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="56" y1="260" x2="386" y2="260" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="78.0" y="194.0" width="30" height="66.0" fill="#2b6cb0"/>
+<text x="93.0" y="189.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">6</text>
+<rect x="114.0" y="205.0" width="30" height="55.0" fill="#f6ad55"/>
+<text x="129.0" y="200.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">5</text>
+<text x="111.0" y="278" text-anchor="middle" font-size="13" fill="#1f2937">Gold</text>
+<rect x="188.0" y="150.0" width="30" height="110.0" fill="#2b6cb0"/>
+<text x="203.0" y="145.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">10</text>
+<rect x="224.0" y="128.0" width="30" height="132.0" fill="#f6ad55"/>
+<text x="239.0" y="123.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">12</text>
+<text x="221.0" y="278" text-anchor="middle" font-size="13" fill="#1f2937">Silver</text>
+<rect x="298.0" y="128.0" width="30" height="132.0" fill="#2b6cb0"/>
+<text x="313.0" y="123.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">12</text>
+<rect x="334.0" y="62.0" width="30" height="198.0" fill="#f6ad55"/>
+<text x="349.0" y="57.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">18</text>
+<text x="331.0" y="278" text-anchor="middle" font-size="13" fill="#1f2937">Bronze</text>
+<rect x="56" y="294" width="14" height="14" fill="#2b6cb0"/>
+<text x="76" y="306" font-size="13" fill="#1f2937">Nguyen Duc Canh</text>
+<rect x="246" y="294" width="14" height="14" fill="#f6ad55"/>
+<text x="266" y="306" font-size="13" fill="#1f2937">Le Quy Don</text>
+</svg>

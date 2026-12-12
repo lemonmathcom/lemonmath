@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292 254" width="292" height="254" role="img" font-family="'Be Vietnam Pro', Arial, sans-serif">
+<title>Pictograph for test 5, question 5</title>
+<rect width="292" height="254" fill="#ffffff"/>
+<text x="10" y="24" font-size="15" font-weight="600" fill="#1f2937">Class</text>
+<line x1="0" y1="64" x2="292" y2="64" stroke="#d1d5db"/>
+<text x="10" y="51" font-size="15" fill="#1f2937">6A</text>
+<circle cx="90" cy="46" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<circle cx="122" cy="46" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<circle cx="154" cy="46" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<circle cx="186" cy="46" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<line x1="0" y1="100" x2="292" y2="100" stroke="#d1d5db"/>
+<text x="10" y="87" font-size="15" fill="#1f2937">6B</text>
+<circle cx="90" cy="82" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<circle cx="122" cy="82" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<circle cx="154" cy="82" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<path d="M 186 69 A 13 13 0 0 0 186 95 Z" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<line x1="0" y1="136" x2="292" y2="136" stroke="#d1d5db"/>
+<text x="10" y="123" font-size="15" fill="#1f2937">6C</text>
+<circle cx="90" cy="118" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<circle cx="122" cy="118" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<circle cx="154" cy="118" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<circle cx="186" cy="118" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<circle cx="218" cy="118" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<line x1="0" y1="172" x2="292" y2="172" stroke="#d1d5db"/>
+<text x="10" y="159" font-size="15" fill="#1f2937">6D</text>
+<circle cx="90" cy="154" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<circle cx="122" cy="154" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<path d="M 154 141 A 13 13 0 0 0 154 167 Z" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<circle cx="22" cy="194" r="13" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<text x="42" y="199" font-size="14" fill="#1f2937">= 20 books</text>
+<path d="M 22 216 A 13 13 0 0 0 22 242 Z" fill="#f6c343" stroke="#b7791f" stroke-width="1.5"/>
+<text x="42" y="234" font-size="14" fill="#1f2937">= 10 books</text>
+</svg>

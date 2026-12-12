@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="460" height="220" viewBox="0 0 460 220" role="img" aria-labelledby="title">
+<title id="title">Math and Literature</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172b3a" font-size="16" text-anchor="middle">
+<ellipse cx="150" cy="110" rx="136" ry="90" fill="#2166ad" fill-opacity=".09" stroke="#2166ad" stroke-width="2"/>
+<ellipse cx="310" cy="110" rx="136" ry="90" fill="#247450" fill-opacity=".09" stroke="#247450" stroke-width="2"/>
+<text x="106" y="88" font-size="19">Math</text>
+<text x="354" y="88" font-size="19">Literature</text>
+<text x="106" y="135" font-size="22">22</text>
+<text x="230" y="120" font-size="22">?</text>
+<text x="354" y="135" font-size="22">15</text>
+</g>
+</svg>

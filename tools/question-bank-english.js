@@ -193,7 +193,35 @@ function localize(bank, dictionary = JSON.parse(fs.readFileSync(FILE, 'utf8'))) 
     return en.replace(TOKEN, (token) => item.values[Number(token.match(/\d+/)[0])]);
   });
   if (missing.size) throw new Error(`English question bank is incomplete: ${missing.size} missing text templates. Run tools/translate-question-bank.js.`);
-  return output;
+  return { ...output, questions: output.questions.map(localizeQuestionFigures) };
+}
+
+const figureImages = require('../data/question-bank-english-figures.json');
+const figureLabels = {
+  'Bình': 'Binh', 'Dũng': 'Dung', 'Hà': 'Ha',
+  'ngôi sao': 'star', 'quả cam': 'orange', 'chiếc lá': 'leaf',
+  'nhãn vở': 'notebook label', 'que tính': 'counting stick', 'bông hoa': 'flower',
+  'quả bóng': 'ball', 'cây bút': 'pen', 'chiếc cốc': 'cup', 'viên bi': 'marble'
+};
+
+function localizeQuestionFigures(question) {
+  const localizeField = (html) => typeof html === 'string' ? html
+    .replace(/<svg\b[\s\S]*?<\/svg>/gi, (svg) =>
+      svg.replace(/(<(?:text|tspan)\b[^>]*>)([^<]+)(?=<)/gi, (match, tag, label) => {
+        const key = label.trim();
+        const en = Object.hasOwn(figureLabels, key) ? figureLabels[key] : key;
+        // Keep long labels within the space before the first dot or the next bar.
+        if (/^(?:counting (?:stick|rod)s?|notebook labels?)$/i.test(en) && !/\btextLength=/i.test(tag)) {
+          tag = tag.replace(/>$/, ' textLength="74" lengthAdjust="spacingAndGlyphs">');
+        }
+        return tag + label.replace(key, en);
+      }))
+    .replace(/(<img\b[^>]*?\s+src=")([^"]+)(")/gi, (match, open, url, close) =>
+      Object.hasOwn(figureImages, url) ? open + figureImages[url] + close : match)
+    : html;
+  return { ...question, prompt: localizeField(question.prompt), options: question.options.map(localizeField),
+    answers: question.answers.map(localizeField), answerHtml: localizeField(question.answerHtml),
+    explanation: localizeField(question.explanation) };
 }
 
 module.exports = { FILE, VI, mask, validate, refine, repairParagraphTokens, normalizeFormulaProse, teacherKey, collect, localize };

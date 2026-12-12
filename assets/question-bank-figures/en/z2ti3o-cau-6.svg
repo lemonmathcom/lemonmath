@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="530" height="205" viewBox="0 0 530 205" role="img" aria-labelledby="title">
+<title id="title">Transport to school</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172b3a" font-size="16" text-anchor="middle">
+<defs><g id="face" fill="none" stroke="#203750" stroke-width="2"><circle r="16"/><circle cx="-6" cy="-4" r="1.5"/><circle cx="6" cy="-4" r="1.5"/><path d="M-8 4Q0 12 8 4"/></g></defs>
+<path fill="none" stroke="#374b61" d="M1 1H529V166H1Z M1 56H529 M1 111H529 M252 1V166"/>
+<text x="126" y="35" font-size="18">Bicycle</text>
+<use xlink:href="#face" x="282" y="28"/>
+<use xlink:href="#face" x="334" y="28"/>
+<use xlink:href="#face" x="386" y="28"/>
+<text x="126" y="90" font-size="18">Motorbike (with a parent)</text>
+<use xlink:href="#face" x="282" y="83"/>
+<use xlink:href="#face" x="334" y="83"/>
+<use xlink:href="#face" x="386" y="83"/>
+<use xlink:href="#face" x="438" y="83"/>
+<use xlink:href="#face" x="490" y="83"/>
+<text x="126" y="145" font-size="18">Other transport</text>
+<use xlink:href="#face" x="282" y="138"/>
+<use xlink:href="#face" x="334" y="138"/>
+<text x="265" y="193" font-size="16">Each smiley represents 2 school sessions.</text>
+</g>
+</svg>

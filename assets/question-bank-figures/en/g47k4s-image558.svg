@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="330" viewBox="0 0 500 330" role="img" aria-labelledby="title">
+<title id="title">Math and Literature, 45 students in total</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172b3a" font-size="16" text-anchor="middle">
+<rect x="8" y="34" width="484" height="284" rx="36" fill="white" stroke="#b42e33"/>
+<text x="250" y="23" font-size="18">45 students in total</text>
+<ellipse cx="172" cy="165" rx="112" ry="100" fill="#2166ad" fill-opacity=".09" stroke="#2166ad" stroke-width="2"/>
+<ellipse cx="320" cy="165" rx="122" ry="80" fill="#247450" fill-opacity=".09" stroke="#247450" stroke-width="2"/>
+<text x="120" y="124" font-size="16">Math</text>
+<text x="355" y="124" font-size="16">Literature</text>
+<text x="120" y="180" font-size="20">13</text>
+<text x="240" y="180" font-size="20">15</text>
+<text x="355" y="180" font-size="20">6</text>
+<text x="250" y="291" font-size="20">11</text>
+</g>
+</svg>
