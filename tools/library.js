@@ -9,7 +9,8 @@ const { renderPreviewPanel } = require('./library-pdf-preview.js');
 const onlineWorksheets = require('../data/library-online.json');
 const printWorksheets = require('../data/library-print.json');
 const originalDocuments = [...onlineWorksheets, ...require('../data/library.json'), ...require('../data/library-pdf.json').map(row => ({ ...row, pdfOnly: true }))];
-const webPapers = require('../data/library-web-papers.json').map((row) => ({ ...row, loai: row.loai ?? 'de-thi' }));
+const replacedPdfs = new Set(originalDocuments.map(row => row.thay_the_pdf).filter(Boolean));
+const webPapers = require('../data/library-web-papers.json').filter(row => !replacedPdfs.has(row.storage?.key)).map((row) => ({ ...row, loai: row.loai ?? 'de-thi' }));
 const documents = [...originalDocuments, ...printWorksheets, ...webPapers];
 const pastPapers = [...webPapers, ...originalDocuments.filter((row) => row.loai === 'de-thi')];
 const pastPapersText = {
