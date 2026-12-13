@@ -52,7 +52,8 @@ const libraryText = {
       gk1: 'Before the first-semester midterm', ck1: 'Before the first-semester final',
       gk2: 'Before the second-semester midterm', ck2: 'Before the second-semester final',
       'vao-10': 'Before the grade 10 entrance exam',
-      tn: 'Before the high school graduation exam', topic: 'By lesson or topic'
+      tn: 'Before the high school graduation exam', hsg: 'Before maths competitions',
+      start: 'Start of the school year', assessment: 'Before other assessments', topic: 'By lesson or topic'
     },
     afterTopic: 'After learning the topic', afterBasics: 'After practising the basics',
     duringReview: 'During a mixed-topic revision session',
@@ -81,7 +82,8 @@ const libraryText = {
       gk1: 'Trước kiểm tra giữa học kì I', ck1: 'Trước kiểm tra cuối học kì I',
       gk2: 'Trước kiểm tra giữa học kì II', ck2: 'Trước kiểm tra cuối học kì II',
       'vao-10': 'Trước kì thi tuyển sinh vào lớp 10',
-      tn: 'Trước kì thi tốt nghiệp THPT', topic: 'Theo bài học hoặc chuyên đề'
+      tn: 'Trước kì thi tốt nghiệp THPT', hsg: 'Trước kì thi học sinh giỏi',
+      start: 'Đầu năm học', assessment: 'Trước kiểm tra, khảo sát khác', topic: 'Theo bài học hoặc chuyên đề'
     },
     afterTopic: 'Sau khi học chủ đề', afterBasics: 'Sau khi làm được bài cơ bản',
     duringReview: 'Trong buổi ôn tập tổng hợp',
@@ -156,15 +158,24 @@ for (const row of webPapers) {
 
 function studyPeriod(row) {
   if (row.url) return row.dot;
-  if (row.pdf_in && !row.slug) return 'topic';
-  if (row.slug) return /tốt nghiệp THPT/i.test(row.tieu_de) ? 'tn' : 'topic';
-  const folder = row.tep_pdf.split('/')[2];
+  const folder = row.tep_pdf?.split('/')[2];
   if (Object.hasOwn(termPaths, folder)) return termPaths[folder];
-  if (/tốt nghiệp THPT/i.test(row.tieu_de)) return 'tn';
-  const term = /\b(giữa|cuối)\s+học\s+k[ìỳ]\s+(II|I|[12])\b/i.exec(row.tieu_de);
-  if (!term) return 'topic';
-  const half = term[1].toLowerCase() === 'giữa' ? 'gk' : 'ck';
-  return half + (/^(II|2)$/i.test(term[2]) ? '2' : '1');
+
+  // Use the same title rules for online worksheets, print sheets and PDFs.
+  const title = row.tieu_de.normalize('NFC').toLowerCase();
+  if (/(?:tuyển sinh(?: vào)?|vào) (?:lớp )?10\b/.test(title)) return 'vao-10';
+  if (/tốt nghiệp/.test(title)) return 'tn';
+  if (/học sinh giỏi|\bhsg\b|olympic|chọn đội (?:dự )?tuyển/.test(title)) return 'hsg';
+  if (/đầu năm/.test(title)) return 'start';
+  if (/cuối năm/.test(title)) return 'ck2';
+  // A numbered classroom test is not necessarily a midterm or final.
+  if (/^đề kiểm tra .*hk[12] lần /.test(title)) return 'assessment';
+  const term = /(giữa|cuối)\s+(?:học\s+)?k[ìỳ]\s*(ii|i|[12])\b/.exec(title);
+  if (term) return (term[1] === 'giữa' ? 'gk' : 'ck') + (/^(ii|2)$/.test(term[2]) ? '2' : '1');
+  const semester = /(?:học k[ìỳ]|\bhk)\s*(ii|i|[12])\b/.exec(title);
+  if (semester) return /^(ii|2)$/.test(semester[1]) ? 'ck2' : 'ck1';
+  if (/^đề (khảo sát|đánh giá chất lượng|kiểm tra)/.test(title)) return 'assessment';
+  return 'topic';
 }
 
 const thumbnailPath = (code) => 'assets/img/library/' + code + '.jpg';
