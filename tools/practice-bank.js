@@ -47,6 +47,7 @@ function practiceBank(base, extra, needsContext) {
   return {
     sources: index?.src || [],
     chapters: chapters.map((ch) => ({
+      id: ch.id,
       title: ch.t,
       lessons: ch.lessons.filter((ls) => topicItems.has(ls.i)).map((ls) => ({
         title: ls.t,

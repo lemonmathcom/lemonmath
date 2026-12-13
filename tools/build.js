@@ -860,7 +860,7 @@ function chapterPage(lang, ch) {
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
     '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(ch.summary[lang]) + '</p></div></header>\n' + pageActions(lang, d) + offBox(lang, d, g, ch) +
     (hasReview(ch) ? '<a class="review-card" href="' + relDir(d, reviewDir(lang, ch)) + '"><b>📝 ' + esc(T.review.cardH) + '</b><span>' + esc(T.review.cardText) + '</span></a>\n' : '') +
-    '<ol class="lesson-list">\n' + items + '\n</ol>';
+    '<ol class="lesson-list">\n' + items + '\n</ol>\n' + levelPractice(lang, d, ch, 'lp-chapter');
   const title = seoTitle(g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: clip(ch.summary[lang] + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160), body, level: g.level,
@@ -943,7 +943,7 @@ function chapterReviewPage(lang, ch) {
   const toc = r.headings.length >= 2 ? '<nav class="toc" aria-label="' + esc(T.onThisPage) + '"><p class="toc-title">' + esc(T.onThisPage) + '</p><ol>' + r.headings.map((h) => '<li><a href="#' + h.id + '">' + h.html + '</a></li>').join('') + '</ol></nav>' : '';
   const body = '<article class="lesson chapter-review" data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, chapterDir(lang, ch)) + '">' + esc(name) + '</a></nav>\n' +
     '<h1>' + esc(R.h1(ch.number, ch[lang])) + '</h1>\n<p class="lead">' + esc(R.lead(ch.lessons.length, quiz.length >= 4 ? quiz.length : 0)) + '</p>\n' +
-    pageActions(lang, d) + toc + '\n<div class="prose">\n' + resolveLinks(r.html, d, lang, d) + '\n</div>\n' +
+    pageActions(lang, d) + toc + '\n<div class="prose">\n' + resolveLinks(r.html, d, lang, d) + '\n</div>\n' + levelPractice(lang, d, ch) +
     '<div class="lesson-actions"><a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a></div>\n</article>';
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(R.title(ch.number, ch[lang], g.n)), description: clip(R.desc(ch[lang], g.n), 160), body,
@@ -1091,6 +1091,18 @@ const CONTEXT_WORDS = /câu (hỏi )?(trên|trước|\d)|(ở|nói|kể|nêu) tr
 // question nor on a chart, table or figure that only the lesson shows ("theo biểu đồ trên", "như hình vẽ" without a
 // picture in the question itself; tools/figure-rules.js, 09/12/2026). Same .test() shape as the old regular expression.
 const BANK_CONTEXT = { test: (q) => CONTEXT_WORDS.test(q) || !!missingFigure(q) };
+const PRACTICE_COUNTS = { vi: new Map(), en: new Map() }, BANK_TOTALS = {};
+/* Practice by level for one chapter (13/12/2026): links into the self-paced practice tool, opened on this chapter and level. */
+function levelPractice(lang, d, ch, cls) {
+  const tool = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
+  const n = !ch.grade.exam && PRACTICE_COUNTS[lang].get('g' + ch.grade.n + '/' + ch.id);
+  if (!tool || !n || n.all < 5) return '';
+  const R = UI[lang].review, base = relDir(d, toolDir(lang, tool)) + '?grade=g' + ch.grade.n + '&chapter=' + encodeURIComponent(ch.id);
+  const links = ['NB', 'TH', 'VD', 'VDC'].filter((lv) => n[lv] >= 3).map((lv, i) =>
+    '<a class="lp-level lp-' + lv.toLowerCase() + '" href="' + base + '&level=' + lv + '"><b>' + esc(R.levels[lv]) + '</b><span>' + esc(R.count(n[lv])) + '</span></a>');
+  links.push('<a class="lp-level lp-all" href="' + base + '"><b>' + esc(R.allLevels) + '</b><span>' + esc(R.count(n.all)) + '</span></a>');
+  return '<section class="level-practice' + (cls ? ' ' + cls : '') + '" aria-labelledby="lp-' + ch.id + '"><h2 id="lp-' + ch.id + '">' + esc(R.practiceH) + '</h2><p>' + esc(R.practiceLead) + '</p><div class="lp-grid">' + links.join('') + '</div></section>\n';
+}
 function writeBank(lang, questionBank) {
   const dir = teachersDir(lang);
   const extra = questionBank ? { ...teacherBankItems(questionBank, BANK_FIXED), titles: questionBank.papers } : null, used = new Set();
@@ -1137,7 +1149,15 @@ function writeBank(lang, questionBank) {
     if (!g.exam) {
       const practiceDir = path.join(OUT, dir, 'bank', 'practice');
       fs.mkdirSync(practiceDir, { recursive: true });
-      fs.writeFileSync(path.join(practiceDir, key + '.json'), JSON.stringify(practiceBank(out, extended, BANK_CONTEXT)));
+      const practice = practiceBank(out, extended, BANK_CONTEXT);
+      fs.writeFileSync(path.join(practiceDir, key + '.json'), JSON.stringify(practice));
+      practice.chapters.forEach((pc) => {
+        const seen = new Map();
+        pc.lessons.forEach((pl) => pl.items.forEach((it) => { if (!seen.has(it.id)) seen.set(it.id, it.level); }));
+        const n = { NB: 0, TH: 0, VD: 0, VDC: 0, all: seen.size };
+        seen.forEach((lv) => { if (lv in n) n[lv]++; });
+        PRACTICE_COUNTS[lang].set(key + '/' + pc.id, n);
+      });
     }
     // a teacher's tool downloads the whole file of a grade: past 1 MB it is time to split it by chapter or serve it from D1 (stage 2)
     if (lang === 'vi' && Buffer.byteLength(json) > 1048576) warn('ngân hàng câu hỏi ' + key + '.json nặng ' + (Buffer.byteLength(json) / 1048576).toFixed(1) + ' MB (trên 1 MB): nên chia theo chương hoặc đưa vào D1.');
@@ -1221,7 +1241,7 @@ function toolsChips(lang, d, ids, label, id) {
 
 function teachersPage(lang, page, questionBank) {
   const T = UI[lang], d = teachersDir(lang), alt = teachersDir(other(lang));
-  const total = writeBank(lang, questionBank);
+  const total = BANK_TOTALS[lang] || writeBank(lang, questionBank);
   const body = '<article class="lesson about teach"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' +
     (page.meta.subtitle ? '<p class="teach-sub">' + esc(page.meta.subtitle) + '</p>\n' : '') +   // the line under the title (owner's wording, 01/12/2026: "Trợ lý Giảng dạy Toán")
     '<p class="lead">' + esc(page.meta.lead || page.meta.description) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
@@ -1877,6 +1897,8 @@ async function main() {
       }), isoDay(gitDate('data/skill-practice.json')));
       fs.writeFileSync(path.join(OUT, dir, 'bai-luyen.json'), JSON.stringify(skillPractice.bank()));
     }
+    // the practice data is written before the chapter pages, which link into it by level
+    if (teach[lang]) BANK_TOTALS[lang] = writeBank(lang, localizedBank);
     ['primary', 'middle', 'high'].forEach((l) => levelPage(lang, l));
     tracks.forEach((g) => {
       gradePage(lang, g);

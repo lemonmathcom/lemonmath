@@ -75,6 +75,11 @@
     const bankUrl = new URL(url, root.location.href);
     const bankPage = new URL('../', bankUrl);
     const settings = ctx.store.get('bank-settings', {}) || {};
+    // A link from a chapter page (13/12/2026) opens the tool on that chapter and level: ?grade=g10&chapter=<chapter id>&level=VD
+    const linked = new URLSearchParams(root.location.search);
+    const linkedChapter = linked.get('chapter') || '';
+    if (/^g(?:[1-9]|1[0-2])$/.test(linked.get('grade') || '')) { settings.grade = linked.get('grade'); settings.topic = ''; }
+    if (linked.has('level')) settings.level = levels.includes(linked.get('level')) ? linked.get('level') : '';
     const cache = new Map();
     const fmt = new Intl.NumberFormat(ctx.vi ? 'vi' : 'en', { maximumFractionDigits: 2 });
     let topics = new Map(), index, pool = [], questions = [], answers = [], previous = new Set(), current = 0, topicLoad = 0;
@@ -196,6 +201,8 @@
           all.push(...chapterItems);
         });
         topics.set('', all);
+        const linkedAt = linkedChapter && selected === settings.grade ? data.chapters.findIndex((chapter) => chapter.id === linkedChapter) : -1;
+        if (linkedAt >= 0) preferred = String(linkedAt);
         topic.value = topics.has(preferred) ? preferred : '';
         topic.disabled = !all.length;
         updatePool();
