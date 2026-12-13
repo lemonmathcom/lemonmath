@@ -2919,6 +2919,22 @@
    "year": "2026-2027",
    "href": "",
    "sha1": "098e2007b61234465cdd286b91c99af85140371d"
+  },
+  "lh7ljg": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì 1 Toán 8 năm 2024 – 2025 Sở GD&ĐT Bắc Ninh",
+   "source": "Sở GD&ĐT Bắc Ninh",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "ef50194c3a3fc6ad431f67acf98be4e067fe8d70"
+  },
+  "4xvqdn": {
+   "grade": 9,
+   "title": "Đề cuối học kì 1 Toán 9 năm 2023 – 2024 Phòng GD&ĐT huyện Ứng Hòa – Hà Nội",
+   "source": "Phòng GD&ĐT huyện Ứng Hòa",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "76312984032a2ed7617d942a79d757e6ee8bffad"
   }
  },
  "questions": [
@@ -33557,6 +33573,127 @@
    "lesson": "g7/powers-of-rational-numbers",
    "levels": [
     "NB"
+   ]
+  },
+  {
+   "code": "lh7ljg",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Đẳng thức nào sau đây là hằng đẳng thức?",
+   "options": [
+    "$x + 2 = 3x - 1$.",
+    "$x(x - 2y) = x^2 + 2xy$.",
+    "$a(a + 1) = a^2 + 1$.",
+    "$2a + 2 = 2(a + 1)$."
+   ],
+   "answer": "D",
+   "solution": "Hằng đẳng thức là đẳng thức mà hai vế của nó luôn cùng nhận một giá trị với cùng các giá trị của biến. Ta có $2a + 2 = 2(a + 1)$ luôn đúng với mọi số thực $a$ nên đây là hằng đẳng thức.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "lh7ljg",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
+   "variant": false,
+   "prompt": "Cho đẳng thức $(x + 2)^3 = x^3 + ax^2 + 12x + b$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$a = 6$.",
+    "$b = 6$.",
+    "$a = 8$.",
+    "$b = 9$."
+   ],
+   "answer": "A",
+   "solution": "Khai triển vế trái bằng hằng đẳng thức lập phương của một tổng:\n$(x + 2)^3 = x^3 + 3.x^2.2 + 3.x.2^2 + 2^3 = x^3 + 6x^2 + 12x + 8$.\nSo sánh với vế phải $x^3 + ax^2 + 12x + b$, ta được $a = 6$ và $b = 8$. Vậy khẳng định $a = 6$ là đúng.",
+   "lesson": "g8/cubes-of-sums-differences",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lh7ljg",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "variant": false,
+   "prompt": "Đa thức $x^3 + x$ được phân tích thành tích của hai đa thức",
+   "options": [
+    "$x$ và $x + 1$.",
+    "$x$ và $x^2 + 1$.",
+    "$x^3$ và $x$.",
+    "$x^2$ và $x + 1$."
+   ],
+   "answer": "B",
+   "solution": "Ta có: $x^3 + x = x(x^2 + 1)$. Vậy đa thức được phân tích thành tích của hai đa thức là $x$ và $x^2 + 1$.",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lh7ljg",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Dữ liệu thu được cho câu hỏi “Bạn nặng bao nhiêu kg?” thuộc loại nào?",
+   "options": [
+    "Số liệu rời rạc.",
+    "Số liệu liên tục.",
+    "Dữ liệu không là số, không thể sắp thứ tự.",
+    "Dữ liệu không là số, có thể sắp thứ tự."
+   ],
+   "answer": "B",
+   "solution": "Cân nặng là số đo có thể nhận bất kì giá trị nào trong một khoảng và được đo bằng số thực, do đó dữ liệu này thuộc loại số liệu liên tục.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "lh7ljg",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Đường trung bình của tam giác",
+   "variant": false,
+   "prompt": "Tam giác $ABC$ nhọn có $M$ và $N$ lần lượt là trung điểm của $AB$ và $BC$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$MN \\parallel AB$.",
+    "$MN \\parallel BC$.",
+    "$MN \\parallel AC$.",
+    "$MN \\perp AC$."
+   ],
+   "answer": "C",
+   "solution": "Vì $M, N$ lần lượt là trung điểm của $AB$ và $BC$ nên $MN$ là đường trung bình của tam giác $ABC$. Theo tính chất đường trung bình, ta có $MN \\parallel AC$.",
+   "lesson": "g8/triangle-midline",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4xvqdn",
+   "type": "tl",
+   "anchor": "bai-3-2",
+   "title": "Bài 3.2",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Cho hai hàm số bậc nhất $(d_1): y = 2x - 3$ và $(d_2): y = -x$. Tìm tọa độ giao điểm $A$ của $(d_1)$ và $(d_2)$ bằng phép tính.",
+   "options": [],
+   "answer": "$A(1; -1)$",
+   "solution": "Phương trình hoành độ giao điểm của $(d_1)$ và $(d_2)$ là:\n$$2x - 3 = -x \\iff 3x = 3 \\iff x = 1$$\nThay $x = 1$ vào phương trình hàm số $(d_2): y = -x$, ta được $y = -1$.\nVậy tọa độ giao điểm $A$ của $(d_1)$ và $(d_2)$ là $A(1; -1)$.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
    ]
   }
  ]
