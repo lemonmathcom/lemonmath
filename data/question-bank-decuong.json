@@ -2775,6 +2775,38 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "f23d6187e2f87f1e9c6eec248427373bf5c48d43"
+  },
+  "7ama5b": {
+   "grade": 9,
+   "title": "Đề cuối học kì 1 Toán 9 năm 2023–2024, Phòng GD&ĐT Thạch Thất, Hà Nội",
+   "source": "Phòng GD&ĐT Thạch Thất",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "39957acdba5508b149dbdd61f3e4f8e7442ae9e3"
+  },
+  "gyl7ms": {
+   "grade": 8,
+   "title": "Đề cuối học kì 1 Toán 8 năm 2023–2024, Phòng GD&ĐT Nghĩa Hưng, Nam Định",
+   "source": "Phòng GD&ĐT Nghĩa Hưng",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "253a930ebe2f467ff6351aced03bd9b3a0ac8b20"
+  },
+  "rel6jl": {
+   "grade": 8,
+   "title": "Đề giữa học kì 2 Toán 8 năm 2023–2024, Phòng GD&ĐT Hiệp Hòa, Bắc Giang",
+   "source": "Phòng GD&ĐT Hiệp Hòa",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "1885bd30b7d3b3f65a9ce8aec678cefcb0de9306"
+  },
+  "lsgdgf": {
+   "grade": 7,
+   "title": "Đề cuối học kì 1 Toán 7 năm 2025–2026, Trường THCS Đức Giang, Hà Nội",
+   "source": "Trường THCS Đức Giang",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "7eb1b36a0befc5793faddb47d22384f8ef3a8a59"
   }
  },
  "questions": [
@@ -30727,6 +30759,332 @@
    "lesson": "g8/squares-identities",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "7ama5b",
+   "type": "tl",
+   "anchor": "cau-2-1",
+   "title": "Câu 2.1",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Cho hai biểu thức: $A = \\frac{\\sqrt{x}-2}{\\sqrt{x}}$ và $B = \\frac{2\\sqrt{x}}{\\sqrt{x}+3} + \\frac{\\sqrt{x}}{\\sqrt{x}-3} - \\frac{2x}{x-9}$ (với $x > 0; x \\neq 9$). Tính giá trị của biểu thức $A$ tại $x = 16$.",
+   "options": [],
+   "answer": "$1/2$",
+   "solution": "Thay $x = 16$ (thỏa mãn điều kiện) vào biểu thức $A$, ta được: $A = \\frac{\\sqrt{16}-2}{\\sqrt{16}} = \\frac{4-2}{4} = \\frac{2}{4} = \\frac{1}{2}$.",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "gyl7ms",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Đơn thức nào đồng dạng với đơn thức $5xy^2$ ?",
+   "options": [
+    "$5xy$",
+    "$5x^2y$",
+    "$5x^2y^2$",
+    "$-xy^2$"
+   ],
+   "answer": "D",
+   "solution": "Hai đơn thức đồng dạng là hai đơn thức có hệ số khác 0 và có cùng phần biến. Đơn thức $-xy^2$ có phần biến là $xy^2$, giống với phần biến của đơn thức $5xy^2$.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "gyl7ms",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Kết quả phép tính $\\left(-\\dfrac{1}{3}xy^2\\right) \\cdot (9x^2y^2z)$ là:",
+   "options": [
+    "$-3x^3y^4z$",
+    "$3x^3y^4z$",
+    "$-3x^2y^4z$",
+    "$3x^3y^4$"
+   ],
+   "answer": "A",
+   "solution": "Nhân hệ số với hệ số và phần biến với phần biến: $\\left(-\\dfrac{1}{3} \\cdot 9\\right) \\cdot (x \\cdot x^2) \\cdot (y^2 \\cdot y^2) \\cdot z = -3x^3y^4z$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "gyl7ms",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hình thang cân",
+   "variant": false,
+   "prompt": "Cho tứ giác $ABCD$ là hình thang cân có $AB$ là một đáy. Kết luận nào sau đây \"sai\"?",
+   "options": [
+    "$\\widehat{ABD} = \\widehat{BCD}$",
+    "$AD = BC$",
+    "$AC = BD$",
+    "$\\widehat{ADC} = \\widehat{BCD}$"
+   ],
+   "answer": "A",
+   "solution": "Vì $ABCD$ là hình thang cân có $AB\\parallel CD$ nên $AD=BC$, $AC=BD$ và $\\widehat{ADC}=\\widehat{BCD}$. Đẳng thức ở A không đúng nói chung. Chẳng hạn, nếu $ABCD$ là hình vuông thì $\\widehat{ABD}=45^\\circ$ còn $\\widehat{BCD}=90^\\circ$.",
+   "lesson": "g8/isosceles-trapeziums",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "gyl7ms",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Cho hình chóp tam giác đều $S.ABC$ có $SA = 5\\text{cm}, AC = 4\\text{cm}$. Chu vi $\\Delta SAB$ bằng:",
+   "options": [
+    "$12\\text{cm}$",
+    "$13\\text{cm}$",
+    "$14\\text{cm}$",
+    "$15\\text{cm}$"
+   ],
+   "answer": "C",
+   "solution": "Hình chóp tam giác đều $S.ABC$ có các mặt bên là các tam giác cân bằng nhau. Cạnh đáy $AB = AC = 4\\text{cm}$. Các cạnh bên $SA = SB = SC = 5\\text{cm}$. Chu vi tam giác $SAB$ là: $SA + SB + AB = 5 + 5 + 4 = 14\\text{cm}$.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "gyl7ms",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Kết quả 4 bài kiểm tra môn Toán của bạn Nam lần lượt là: $0; 7; -8; 9$. Dữ liệu không hợp lí trong những dữ liệu trên là:",
+   "options": [
+    "$-8$",
+    "$7$",
+    "$0$",
+    "$9$"
+   ],
+   "answer": "A",
+   "solution": "Điểm số bài kiểm tra môn Toán chỉ nhận các giá trị từ $0$ đến $10$. Do đó giá trị $-8$ là dữ liệu không hợp lí.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "rel6jl",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Cách viết nào sau đây không cho một phân thức?",
+   "options": [
+    "$\\frac{0}{x-1}$",
+    "$\\frac{xy}{-5}$",
+    "$\\frac{x+y}{0}$",
+    "$x - xy$"
+   ],
+   "answer": "C",
+   "solution": "Phân thức đại số là biểu thức có dạng $\\frac{A}{B}$, trong đó $A, B$ là những đa thức và $B \\neq 0$. Ở đáp án C, mẫu thức bằng $0$ nên không phải là phân thức.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "rel6jl",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Trang $x$ tuổi, anh trai Trang hơn Trang $3$ tuổi, tuổi anh trai Trang được tính theo tuổi Trang là:",
+   "options": [
+    "$15$",
+    "$x + 3$",
+    "$3x$",
+    "$12$"
+   ],
+   "answer": "B",
+   "solution": "Vì Trang $x$ tuổi và anh trai hơn Trang $3$ tuổi nên tuổi của anh trai Trang là $x + 3$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "rel6jl",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Điều kiện của biến $x$ để phân thức $\\frac{x-2}{x^2-4}$ được xác định là",
+   "options": [
+    "$x \\neq \\pm 2$",
+    "$x \\neq 2$",
+    "$x \\neq -2$",
+    "$x \\neq 0$ và $x \\neq \\pm 2$"
+   ],
+   "answer": "A",
+   "solution": "Phân thức được xác định khi mẫu thức khác $0$, tức là $x^2 - 4 \\neq 0 \\iff (x-2)(x+2) \\neq 0 \\iff x \\neq \\pm 2$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "rel6jl",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Giá trị của phân thức $\\frac{x^2+1}{x-1}$ tại $x = -1$ là",
+   "options": [
+    "$0$",
+    "$\\frac{2}{0}$",
+    "$-1$",
+    "$1$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = -1$ vào phân thức ta có: $\\frac{(-1)^2 + 1}{-1 - 1} = \\frac{1 + 1}{-2} = \\frac{2}{-2} = -1$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "rel6jl",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Nếu $\\triangle ABC \\sim \\triangle DEF$ thì ta có:",
+   "options": [
+    "$\\frac{AB}{DE} = \\frac{BC}{DF}$",
+    "$\\frac{AB}{DE} = \\frac{AC}{EF}$",
+    "$\\frac{AB}{DE} = \\frac{AC}{ED}$",
+    "$\\frac{AB}{DE} = \\frac{BC}{EF}$"
+   ],
+   "answer": "D",
+   "solution": "Nếu $\\triangle ABC \\sim \\triangle DEF$ thì các tỉ số đồng dạng là $\\frac{AB}{DE} = \\frac{BC}{EF} = \\frac{AC}{DF}$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "rel6jl",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Đường trung bình của tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ có $AC = 5\\text{cm}$, biết $D, E$ thứ tự là trung điểm của $AB, BC$. Độ dài đoạn thẳng $DE$ bằng:",
+   "options": [
+    "$1\\text{cm}$",
+    "$2,5\\text{cm}$",
+    "$2\\text{cm}$",
+    "$1,5\\text{cm}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $D, E$ là trung điểm của $AB, BC$ nên $DE$ là đường trung bình của tam giác $ABC$.\nDo đó $DE = \\frac{1}{2}AC = \\frac{5}{2} = 2,5\\text{cm}$.",
+   "lesson": "g8/triangle-midline",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "rel6jl",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Tính chất đường phân giác của tam giác",
+   "variant": false,
+   "prompt": "Cho $\\triangle ABC$, $AC = 2AB$, $AD$ là đường phân giác của $\\triangle ABC$, khi đó $\\frac{BD}{CD} =$ ?",
+   "options": [
+    "$1$",
+    "$\\frac{1}{2}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{3}$"
+   ],
+   "answer": "B",
+   "solution": "Theo tính chất đường phân giác trong tam giác, ta có:\n$\\frac{BD}{CD} = \\frac{AB}{AC}$.\nVì $AC = 2AB$ nên $\\frac{AB}{AC} = \\frac{AB}{2AB} = \\frac{1}{2}$. Vậy $\\frac{BD}{CD} = \\frac{1}{2}$.",
+   "lesson": "g8/angle-bisector-theorem",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "rel6jl",
+   "type": "mc",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả phép tính: $\\frac{3xy-3}{7} - \\frac{3xy-5}{7}$",
+   "options": [
+    "$\\frac{2}{7}$",
+    "$\\frac{6xy-8}{7}$",
+    "$\\frac{-8}{7}$",
+    "$\\frac{6xy+8}{7}$"
+   ],
+   "answer": "A",
+   "solution": "$\\frac{3xy - 3 - (3xy - 5)}{7} = \\frac{3xy - 3 - 3xy + 5}{7} = \\frac{2}{7}$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lsgdgf",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ là $10$. Biết $x = -5$ thì $y$ bằng:",
+   "options": [
+    "50",
+    "-50",
+    "2",
+    "-2"
+   ],
+   "answer": "D",
+   "solution": "Vì $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $10$ nên $y = \\frac{10}{x}$. Thay $x = -5$ vào ta được $y = \\frac{10}{-5} = -2$.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lsgdgf",
+   "type": "tl",
+   "anchor": "bai-3",
+   "title": "Bài 3",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Hưởng ứng ủng hộ bão lũ, lớp 7A, 7B và 7C của một trường đã quyên góp được tổng cộng $210$ quyển vở. Biết lớp 7A có $35$ học sinh, lớp 7B có $36$ học sinh, lớp 7C có $34$ học sinh và số vở ba lớp quyên góp được tỉ lệ thuận với số học sinh của mỗi lớp. Hỏi mỗi lớp quyên góp được bao nhiêu quyển vở?",
+   "options": [],
+   "answer": "70, 72, 68",
+   "solution": "Gọi số vở lớp 7A, 7B, 7C quyên góp lần lượt là $x,y,z$. Theo tính chất của dãy tỉ số bằng nhau, $\\frac{x}{35}=\\frac{y}{36}=\\frac{z}{34}=\\frac{x+y+z}{35+36+34}=\\frac{210}{105}=2$. Vậy ba lớp lần lượt quyên góp $70$, $72$, $68$ quyển vở.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "VD"
    ]
   }
  ]
