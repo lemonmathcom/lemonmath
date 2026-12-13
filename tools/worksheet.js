@@ -246,7 +246,7 @@ const PT = {
       'Mỗi bài gồm phần Ghi nhớ, Sai lầm thường gặp và tối đa ' + PACK_EX + ' bài tập có chỗ trống để học sinh trình bày.',
       'Bài kiểm tra cả chương ở cuối dùng cho buổi ôn tập hoặc kiểm tra 20 phút.',
       'Lời giải và đáp án nằm ở các trang cuối, có thể không in nếu phát cho học sinh. Phiếu tự học của từng bài có đầy đủ bài tập hơn.'],
-    test: 'Kiểm tra cả chương', testNote: 'Làm trong 20 phút, không xem lại bài. Phần I khoanh một chữ cái; Phần II ghi Đ hoặc S cho từng ý; Phần III ghi đáp số vào ô.',
+    test: 'Kiểm tra cả chương', testNote: 'Làm trong 20 phút, không xem lại bài.', partNote: { mc: 'Phần I khoanh một chữ cái.', tf: 'Phần II ghi Đ hoặc S cho từng ý.', sa: 'Phần III ghi đáp số vào ô.' },
     keys: 'Lời giải và đáp án', keyNote: 'Chỉ xem sau khi đã làm xong.', exKeys: 'Lời giải bài tập', testKeys: 'Đáp án kiểm tra cả chương',
     print: 'In gói / Lưu PDF', back: 'Quay lại chương', title: (t) => 'Gói in theo chương: ' + t },
   en: { dir: 'print-pack', kicker: 'Printable chapter pack', chapter: (n) => 'Chapter ' + n, mistakes: 'Common mistakes',
@@ -254,7 +254,7 @@ const PT = {
       'Each lesson has its summary, its common mistakes and up to ' + PACK_EX + ' exercises with space for students to write their working.',
       'The chapter test at the end suits a review lesson or a 20-minute quiz.',
       'Worked solutions and answers are on the last pages, so you can leave them out when printing for students. Each lesson\'s self-study sheet has more exercises.'],
-    test: 'Chapter test', testNote: 'Allow 20 minutes, no notes. Part I: circle one letter; Part II: write T or F for each statement; Part III: write the answer in the boxes.',
+    test: 'Chapter test', testNote: 'Allow 20 minutes, no notes.', partNote: { mc: 'Part I: circle one letter.', tf: 'Part II: write T or F for each statement.', sa: 'Part III: write the answer in the boxes.' },
     keys: 'Solutions and answers', keyNote: 'Look only after finishing.', exKeys: 'Exercise solutions', testKeys: 'Chapter test answers',
     print: 'Print / Save as PDF', back: 'Back to the chapter', title: (t) => 'Printable chapter pack: ' + t }
 };
@@ -281,7 +281,7 @@ function chapterPack(o) {
   const quiz = o.quizMd ? parseQuiz(o.quizMd) : [];
   let qz = '', qKeys = '';
   if (quiz.length >= 4) {
-    qz = '<section class="ws-quiz"><h2 class="ws-h2">' + P.test + '</h2><p class="ws-qnote">' + P.testNote + '</p>';
+    qz = '<section class="ws-quiz"><h2 class="ws-h2">' + P.test + '</h2><p class="ws-qnote">' + [P.testNote, ...['mc', 'tf', 'sa'].filter((t) => quiz.some((it) => it.type === t)).map((t) => P.partNote[t])].join(' ') + '</p>';
     documentParts.group(quiz).forEach(({ type: t, items: list }) => {
       qz += documentParts.heading(o.lang, t, list.length);
       qKeys += '<h3 class="lm-doc-part">' + documentParts.part(o.lang, t, list.length).title + '</h3><ol class="pa-keys">';
