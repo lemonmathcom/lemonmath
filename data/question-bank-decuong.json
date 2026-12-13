@@ -2895,6 +2895,30 @@
    "year": "2023-2024",
    "href": "https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-08/vqo4ry/de-goc.pdf",
    "sha1": "c348a5dcf9961d77283faf6049d36ab0f073e883"
+  },
+  "gm3ygi": {
+   "grade": 9,
+   "title": "Đề giữa học kì 2 Toán 9 năm 2024 – 2025 phòng GD&ĐT Thuận Thành – Bắc Ninh",
+   "source": "Phòng GD&ĐT Thuận Thành, Bắc Ninh",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "7ca1c1c58421effcb842fd27e88610a14a2cebe3"
+  },
+  "hz56vj": {
+   "grade": 8,
+   "title": "Đề giữa học kì 1 Toán 8 năm 2026 – 2027 trường THCS Long Xuyên – Hải Phòng, đề số 1",
+   "source": "Trường THCS Long Xuyên, Hải Phòng",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "b8a213bc99541397a583f0bf00952e0589220695"
+  },
+  "mvfbop": {
+   "grade": 7,
+   "title": "Đề giữa học kì 1 Toán 7 năm 2026 – 2027 trường THCS Quế Võ – Bắc Ninh",
+   "source": "Trường THCS Quế Võ, Bắc Ninh",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "098e2007b61234465cdd286b91c99af85140371d"
   }
  },
  "questions": [
@@ -32934,6 +32958,605 @@
    "lesson": "g8/squares-identities",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "gm3ygi",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào dưới đây là phương trình bậc hai một ẩn.",
+   "options": [
+    "$x^2 - 2025 = 0$",
+    "$x^2 + 5\\sqrt{x} - 6 = 0$",
+    "$3x + y - 1 = 0$",
+    "$2x + 3 = 0$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình bậc hai một ẩn có dạng $ax^2 + bx + c = 0$ (với $a \\neq 0$). Do đó, $x^2 - 2025 = 0$ là phương trình bậc hai một ẩn.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "gm3ygi",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Điểm $M(-1; 4)$ thuộc đồ thị hàm số $y = ax^2$ ($a \\neq 0$) khi $a$ bằng:",
+   "options": [
+    "$a = -4$",
+    "$a = 4$",
+    "$a = 16$",
+    "$a = -2$"
+   ],
+   "answer": "B",
+   "solution": "Thay tọa độ điểm $M(-1; 4)$ vào hàm số $y = ax^2$, ta được: $4 = a \\cdot (-1)^2 \\Rightarrow a = 4$.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "gm3ygi",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC$ có độ dài các cạnh $AB = 6\\text{cm}$, $AC = 8\\text{cm}$, $BC = 10\\text{cm}$. Bán kính đường tròn ngoại tiếp $\\Delta ABC$ là:",
+   "options": [
+    "$10\\text{cm}$",
+    "$\\sqrt{10}\\text{cm}$",
+    "$5\\text{cm}$",
+    "$8\\text{cm}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $AB^2 + AC^2 = 6^2 + 8^2 = 36 + 64 = 100 = BC^2$. Theo định lý Pythagore đảo, $\\Delta ABC$ vuông tại $A$. Bán kính đường tròn ngoại tiếp tam giác vuông bằng nửa cạnh huyền: $R = \\frac{BC}{2} = \\frac{10}{2} = 5\\text{cm}$.",
+   "lesson": "g9/circumcircle-incircle",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "5nngjh",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Một hình lập phương có độ dài cạnh là $x(cm)$ và thể tích là $V(cm^3)$",
+   "options": [
+    "$V= x^2$, V là hàm số của biến số x",
+    "$V= x^2$, V không là hàm số của biến số x",
+    "$V= x^3$, V là hàm số của biến số x",
+    "$V= x^3$, V không là hàm số của biến số x"
+   ],
+   "answer": "C",
+   "solution": "Thể tích hình lập phương là $V = x^3$. Với mỗi giá trị của $x$, ta chỉ xác định được duy nhất một giá trị của $V$, nên $V$ là hàm số của biến số $x$.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "5nngjh",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Cho điểm $M(2;3)$",
+   "options": [
+    "Điểm M có hoành độ là 2, tung độ là 3",
+    "Điểm M có hoành độ là 3, tung độ là 2",
+    "Cả A và B đều đúng",
+    "Cả A và B đều sai"
+   ],
+   "answer": "A",
+   "solution": "Trong hệ tọa độ $Oxy$, điểm $M(x_M; y_M)$ có hoành độ là $x_M$ và tung độ là $y_M$. Vậy điểm $M(2;3)$ có hoành độ bằng 2 và tung độ bằng 3.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "5nngjh",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Một người bắt đầu mở một vòi nước vào một cái bể đã chứa sẵn $3m^3$ nước, mỗi giờ chảy được $2m^3$ nước. Thể tích $y(m^3)$ của nước trong bể sau $x$ giờ bằng",
+   "options": [
+    "x + 6",
+    "3x + 2",
+    "2x + 3",
+    "6x"
+   ],
+   "answer": "C",
+   "solution": "Sau $x$ giờ, lượng nước chảy thêm vào bể là $2x$ ($m^3$).\nVì bể đã có sẵn $3m^3$ nước nên tổng thể tích nước trong bể là $y = 2x + 3$ ($m^3$).",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "5nngjh",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Hệ số góc của đường thẳng",
+   "variant": false,
+   "prompt": "Đường thẳng $y = -2x + 1$ có hệ số góc là:",
+   "options": [
+    "1/2",
+    "1",
+    "-2",
+    "-1/2"
+   ],
+   "answer": "C",
+   "solution": "Đường thẳng $y = ax + b$ có hệ số góc là $a$. Với đường thẳng $y = -2x + 1$, hệ số góc là $-2$.",
+   "lesson": "g8/gradient-of-a-line",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "5nngjh",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "skill": "Hệ số góc của đường thẳng",
+   "variant": false,
+   "prompt": "Đường thẳng $y = (m+2)x - 1$ có hệ số góc là $-4$ khi $m$ bằng",
+   "options": [
+    "-3",
+    "-4",
+    "-5",
+    "-6"
+   ],
+   "answer": "D",
+   "solution": "Hệ số góc của đường thẳng $y = (m+2)x - 1$ là $m + 2$.\nTheo đề bài ta có: $m + 2 = -4 \\Rightarrow m = -4 - 2 = -6$.",
+   "lesson": "g8/gradient-of-a-line",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "5nngjh",
+   "type": "mc",
+   "anchor": "cau-21",
+   "title": "Câu 21",
+   "skill": "Đường trung bình của tam giác",
+   "variant": false,
+   "prompt": "Phát biểu nào sau đây đúng về đường trung bình của tam giác?",
+   "options": [
+    "Đường trung bình của tam giác là đường nối trung điểm ba cạnh của hình tam giác.",
+    "Đường trung bình của tam giác là đoạn thẳng nối trung điểm hai cạnh của tam giác.",
+    "Trong một tam giác chỉ có một đường trung bình.",
+    "Đường trung bình của tam giác là đoạn thẳng nối một đỉnh đến trung điểm cạnh đối diện."
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa, đường trung bình của tam giác là đoạn thẳng nối trung điểm hai cạnh của tam giác đó.",
+   "lesson": "g8/triangle-midline",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "hz56vj",
+   "type": "tl",
+   "anchor": "cau-4b",
+   "title": "Câu 4b",
+   "skill": "Hình chữ nhật",
+   "variant": false,
+   "prompt": "Tứ giác $ABCD$ có $AB \\parallel CD$ và $AB = CD$, $\\widehat{A} = 90^\\circ$ thì tứ giác $ABCD$ là hình gì? Vì sao?",
+   "options": [],
+   "answer": "Hình chữ nhật",
+   "solution": "Tứ giác $ABCD$ có $AB \\parallel CD$ và $AB = CD$ nên $ABCD$ là hình bình hành. Lại có $\\widehat{A} = 90^\\circ$ nên hình bình hành $ABCD$ là hình chữ nhật.",
+   "lesson": "g8/rectangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "hz56vj",
+   "type": "tl",
+   "anchor": "cau-5b",
+   "title": "Câu 5b",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Tính giá trị của đa thức $Q = x^3 - 2y^2$ tại $x = 1, y = -2$.",
+   "options": [],
+   "answer": "-7",
+   "solution": "Thay $x = 1, y = -2$ vào đa thức $Q$, ta được: $Q = 1^3 - 2(-2)^2 = 1 - 2(4) = 1 - 8 = -7$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Cặp phân số nào sau đây bằng nhau?",
+   "options": [
+    "$\\frac{2}{3}$ và $\\frac{4}{9}$",
+    "$\\frac{-3}{4}$ và $\\frac{6}{-8}$",
+    "$\\frac{-1}{5}$ và $\\frac{1}{-4}$",
+    "$\\frac{5}{6}$ và $\\frac{6}{5}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\frac{6}{-8} = \\frac{6 : (-2)}{-8 : (-2)} = \\frac{-3}{4}$. Do đó hai phân số $\\frac{-3}{4}$ và $\\frac{6}{-8}$ bằng nhau.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+   "variant": false,
+   "prompt": "Cho hai góc đối đỉnh $\\widehat{xOy}$ và $\\widehat{x'Oy'}$. Khẳng định nào đúng?",
+   "options": [
+    "Hai góc đó bằng nhau",
+    "Hai góc đó bù nhau",
+    "Hai góc đó có số đo khác nhau",
+    "Hai góc đó phụ nhau"
+   ],
+   "answer": "A",
+   "solution": "Theo tính chất của hai góc đối đỉnh, hai góc đối đỉnh thì bằng nhau.",
+   "lesson": "g7/angle-pairs-bisectors",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của $\\frac{2}{5} + \\frac{-3}{10}$ là",
+   "options": [
+    "$\\frac{-1}{5}$",
+    "$\\frac{1}{10}$",
+    "$\\frac{-1}{10}$",
+    "$\\frac{1}{5}$"
+   ],
+   "answer": "B",
+   "solution": "$\\frac{2}{5} + \\frac{-3}{10} = \\frac{4}{10} + \\frac{-3}{10} = \\frac{1}{10}$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Giá trị của biểu thức $\\left(\\frac{-2}{3}\\right)^2 \\cdot \\frac{9}{4}$ là",
+   "options": [
+    "$\\frac{9}{4}$",
+    "$1$",
+    "$\\frac{4}{9}$",
+    "$-1$"
+   ],
+   "answer": "B",
+   "solution": "$\\left(\\frac{-2}{3}\\right)^2 \\cdot \\frac{9}{4} = \\frac{4}{9} \\cdot \\frac{9}{4} = 1$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hai đường thẳng song song và dấu hiệu nhận biết. Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+   "variant": false,
+   "prompt": "Đường thẳng $c$ cắt hai đường thẳng $a, b$ và tạo thành cặp góc so le trong bằng nhau. Khi đó",
+   "options": [
+    "$a$ trùng $b$",
+    "$a \\parallel b$",
+    "$a \\perp b$",
+    "$a$ cắt $b$ tại một điểm"
+   ],
+   "answer": "B",
+   "solution": "Theo dấu hiệu nhận biết hai đường thẳng song song: Nếu đường thẳng $c$ cắt hai đường thẳng $a, b$ và trong các góc tạo thành có một cặp góc so le trong bằng nhau thì $a \\parallel b$.",
+   "lesson": "g7/identifying-parallel-lines",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Giá trị của $\\left(-\\frac{1}{2}\\right)^3$ là",
+   "options": [
+    "$\\frac{1}{8}$",
+    "$-\\frac{3}{2}$",
+    "$-\\frac{1}{6}$",
+    "$-\\frac{1}{8}$"
+   ],
+   "answer": "D",
+   "solution": "$\\left(-\\frac{1}{2}\\right)^3 = \\frac{(-1)^3}{2^3} = -\\frac{1}{8}$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Số $\\frac{3}{8}$ viết dưới dạng số thập phân là",
+   "options": [
+    "$0,(3)$",
+    "$0,83$",
+    "$0,375$",
+    "$0,38$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $3 : 8 = 0,375$.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+   "variant": false,
+   "prompt": "Tìm $x$, biết $x - \\frac{1}{3} = \\frac{-1}{2}$",
+   "options": [
+    "$-\\frac{5}{6}$",
+    "$\\frac{5}{6}$",
+    "$\\frac{1}{6}$",
+    "$-\\frac{1}{6}$"
+   ],
+   "answer": "D",
+   "solution": "$x - \\frac{1}{3} = \\frac{-1}{2} \\Rightarrow x = \\frac{-1}{2} + \\frac{1}{3} = \\frac{-3}{6} + \\frac{2}{6} = -\\frac{1}{6}$.",
+   "lesson": "g7/operations-and-transposition",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+   "variant": false,
+   "prompt": "Góc $\\widehat{B}$ kề bù với góc $\\widehat{A}$, biết $\\widehat{A} = 65^\\circ$. Số đo góc $\\widehat{B}$ là",
+   "options": [
+    "$65^\\circ$",
+    "$25^\\circ$",
+    "$115^\\circ$",
+    "$125^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Vì góc $\\widehat{B}$ kề bù với góc $\\widehat{A}$ nên $\\widehat{A} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{B} = 180^\\circ - 65^\\circ = 115^\\circ$.",
+   "lesson": "g7/angle-pairs-bisectors",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Số đối của $\\frac{-4}{7}$ là",
+   "options": [
+    "$\\frac{4}{7}$",
+    "$-\\frac{7}{4}$",
+    "$\\frac{7}{4}$",
+    "$-\\frac{4}{7}$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của $\\frac{-4}{7}$ là $-\\left(\\frac{-4}{7}\\right) = \\frac{4}{7}$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của $2^5 \\cdot 2^3$ là",
+   "options": [
+    "$2^2$",
+    "$2^{15}$",
+    "$2^8$",
+    "$4^8$"
+   ],
+   "answer": "C",
+   "solution": "$2^5 \\cdot 2^3 = 2^{5+3} = 2^8$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Hai đường thẳng song song và dấu hiệu nhận biết. Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+   "variant": false,
+   "prompt": "Hai đường thẳng không có điểm chung thì",
+   "options": [
+    "song song với nhau",
+    "cắt nhau",
+    "trùng nhau",
+    "vuông góc với nhau"
+   ],
+   "answer": "A",
+   "solution": "Định nghĩa hai đường thẳng song song là hai đường thẳng phân biệt không có điểm chung.",
+   "lesson": "g7/identifying-parallel-lines",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của $\\frac{-2}{5} \\cdot \\frac{15}{4}$ là",
+   "options": [
+    "$-\\frac{17}{20}$",
+    "$\\frac{3}{2}$",
+    "$-\\frac{3}{10}$",
+    "$-\\frac{3}{2}$"
+   ],
+   "answer": "D",
+   "solution": "$\\frac{-2}{5} \\cdot \\frac{15}{4} = \\frac{-2 \\cdot 15}{5 \\cdot 4} = \\frac{-30}{20} = -\\frac{3}{2}$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Hai đường thẳng song song và dấu hiệu nhận biết. Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+   "variant": false,
+   "prompt": "Cho $a \\parallel b$, đường thẳng $c$ cắt $a$ và $b$. Tổng số đo hai góc trong cùng phía tạo thành là",
+   "options": [
+    "$90^\\circ$",
+    "$360^\\circ$",
+    "$180^\\circ$",
+    "$120^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Nếu một đường thẳng cắt hai đường thẳng song song thì hai góc trong cùng phía bù nhau, tức là có tổng số đo bằng $180^\\circ$.",
+   "lesson": "g7/identifying-parallel-lines",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Phân số tối giản của $\\frac{-12}{18}$ là",
+   "options": [
+    "$-\\frac{6}{9}$",
+    "$-\\frac{2}{3}$",
+    "$-\\frac{4}{6}$",
+    "$\\frac{2}{3}$"
+   ],
+   "answer": "B",
+   "solution": "Chia cả tử và mẫu cho $6$, ta được: $\\frac{-12}{18} = \\frac{-12 : 6}{18 : 6} = -\\frac{2}{3}$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Trong các phân số sau, phân số nào viết được dưới dạng số thập phân vô hạn tuần hoàn là",
+   "options": [
+    "$\\frac{2}{5}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{6}$",
+    "$\\frac{3}{8}$"
+   ],
+   "answer": "C",
+   "solution": "Mẫu số của phân số $\\frac{1}{6}$ là $6 = 2 \\cdot 3$, có chứa thừa số nguyên tố $3$ (khác 2 và 5) nên phân số này viết được dưới dạng số thập phân vô hạn tuần hoàn ($\\frac{1}{6} = 0,1(6)$).",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-18",
+   "title": "Câu 18",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Một kho có $36\\text{ kg}$ gạo. Lần thứ nhất bán $\\frac{1}{3}$ số gạo; lần thứ hai bán $\\frac{1}{4}$ số gạo còn lại sau lần thứ nhất. Số gạo còn lại trong kho là",
+   "options": [
+    "$24\\text{ kg}$",
+    "$9\\text{ kg}$",
+    "$18\\text{ kg}$",
+    "$12\\text{ kg}$"
+   ],
+   "answer": "C",
+   "solution": "Lần thứ nhất bán được số gạo là: $36 \\cdot \\frac{1}{3} = 12\\text{ (kg)}$.\nSố gạo còn lại sau lần thứ nhất là: $36 - 12 = 24\\text{ (kg)}$.\nLần thứ hai bán được số gạo là: $24 \\cdot \\frac{1}{4} = 6\\text{ (kg)}$.\nSố gạo còn lại trong kho là: $24 - 6 = 18\\text{ (kg)}$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvfbop",
+   "type": "mc",
+   "anchor": "cau-20",
+   "title": "Câu 20",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Giá trị của biểu thức $\\frac{2^{10}}{2^7}$ là",
+   "options": [
+    "$2^{17}$",
+    "$16$",
+    "$4$",
+    "$8$"
+   ],
+   "answer": "D",
+   "solution": "$\\frac{2^{10}}{2^7} = 2^{10 - 7} = 2^3 = 8$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "NB"
    ]
   }
  ]
