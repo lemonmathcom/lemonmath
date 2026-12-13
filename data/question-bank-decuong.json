@@ -2951,6 +2951,30 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "25df3d6c3bf85e56f0a09ef09641b40f74f8c489"
+  },
+  "uazwlg": {
+   "grade": 9,
+   "title": "Đề kiểm tra giữa học kỳ 2 Toán 9 năm 2023 – 2024 Sở GD&ĐT Bắc Ninh",
+   "source": "Sở GD&ĐT Bắc Ninh",
+   "year": "2023-2024",
+   "href": "https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-09/uazwlg/de-goc.pdf",
+   "sha1": "cbd76271cc7860088998b3fd9be41ce9136ab587"
+  },
+  "bqd6je": {
+   "grade": 9,
+   "title": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024 – 2025 Sở GD&ĐT Bắc Ninh",
+   "source": "Sở GD&ĐT Bắc Ninh",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "f0ad5562cb912dd641430886f65a3e70702b017b"
+  },
+  "levzni": {
+   "grade": 9,
+   "title": "Đề giữa kì 1 Toán 9 năm 2025 – 2026 trường THCS Nguyễn Trường Tộ – Hà Nội",
+   "source": "Trường THCS Nguyễn Trường Tộ",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "837e54955733d414c69c9e8fe1095b93adc0618d"
   }
  },
  "questions": [
@@ -33842,6 +33866,264 @@
    "lesson": "g8/cubes-of-sums-differences",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "e73c3u",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Biểu thức $x^2 + 2xy + y^2$ viết gọn là:",
+   "options": [
+    "$x^2 + y^2$",
+    "$(x + y)^2$",
+    "$x^2 - y^2$",
+    "$(x - y)^2$"
+   ],
+   "answer": "B",
+   "solution": "Áp dụng hằng đẳng thức bình phương của một tổng: $x^2 + 2xy + y^2 = (x + y)^2$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "e73c3u",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
+   "variant": false,
+   "prompt": "Biểu thức $x^3 - 3x^2y + 3xy^2 - y^3$ viết gọn là:",
+   "options": [
+    "$(x - y)^3$",
+    "$(x + y)^3$",
+    "$x^3 + y^3$",
+    "$x^3 - y^3$"
+   ],
+   "answer": "A",
+   "solution": "Áp dụng hằng đẳng thức lập phương của một hiệu: $x^3 - 3x^2y + 3xy^2 - y^3 = (x - y)^3$.",
+   "lesson": "g8/cubes-of-sums-differences",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "e73c3u",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
+   "variant": false,
+   "prompt": "Khi phân tích $x^3 + y^3$ ta được:",
+   "options": [
+    "$(x + y)^3$",
+    "$(x + y)(x^2 - xy + y^2)$",
+    "$(x + y)(x^2 + xy + y^2)$",
+    "$(x - y)(x + y)$"
+   ],
+   "answer": "B",
+   "solution": "Áp dụng hằng đẳng thức tổng hai lập phương: $x^3 + y^3 = (x + y)(x^2 - xy + y^2)$.",
+   "lesson": "g8/cubes-of-sums-differences",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "e73c3u",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Tứ giác",
+   "variant": false,
+   "prompt": "Cho hình thang $ABCD$ vuông tại $A$ và $D$ có $\\widehat{A} = \\widehat{D} = 90^\\circ$, $AB = AD = 2\\text{ cm}$, $DC = 4\\text{ cm}$. Tính góc $\\widehat{ABC}$ của hình thang.",
+   "options": [
+    "$137^\\circ$",
+    "$136^\\circ$",
+    "$36^\\circ$",
+    "$135^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Kẻ đường cao $BH \\perp CD$ tại $H$.\nTứ giác $ABHD$ có $\\widehat{A} = \\widehat{D} = \\widehat{H} = 90^\\circ$ và $AB = AD = 2\\text{ cm}$ nên $ABHD$ là hình vuông.\nSuy ra $BH = DH = AB = 2\\text{ cm}$ và $\\widehat{ABH} = 90^\\circ$.\nTa có: $HC = DC - DH = 4 - 2 = 2\\text{ cm}$.\nTam giác $BHC$ vuông tại $H$ có $BH = HC = 2\\text{ cm}$ nên là tam giác vuông cân tại $H$.\nDo đó $\\widehat{HBC} = 45^\\circ$.\nVậy $\\widehat{ABC} = \\widehat{ABH} + \\widehat{HBC} = 90^\\circ + 45^\\circ = 135^\\circ$.",
+   "lesson": "g8/quadrilaterals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "e73c3u",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Định lí Thalès trong tam giác",
+   "variant": false,
+   "prompt": "Cho biết $M$ thuộc đoạn thẳng $AB$ thỏa mãn $\\dfrac{AM}{MB} = \\dfrac{3}{8}$. Tính tỉ số $\\dfrac{AM}{AB}$?",
+   "options": [
+    "$\\dfrac{AM}{AB} = \\dfrac{5}{8}$",
+    "$\\dfrac{AM}{AB} = \\dfrac{5}{11}$",
+    "$\\dfrac{AM}{AB} = \\dfrac{3}{11}$",
+    "$\\dfrac{AM}{AB} = \\dfrac{8}{11}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $M$ thuộc đoạn thẳng $AB$ nên $AB = AM + MB$.\nTừ $\\dfrac{AM}{MB} = \\dfrac{3}{8}$, ta có $\\dfrac{AM}{AM + MB} = \\dfrac{3}{3 + 8} = \\dfrac{3}{11}$.\nVậy $\\dfrac{AM}{AB} = \\dfrac{3}{11}$.",
+   "lesson": "g8/thales-theorem-triangle",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "uazwlg",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Cặp $(x; y)$ nào sau đây là nghiệm của phương trình $2x - y = 5$?",
+   "options": [
+    "$(2; -1)$",
+    "$(2; 1)$",
+    "$(-1; 2)$",
+    "$(3; -1)$"
+   ],
+   "answer": "A",
+   "solution": "Thay cặp $(2; -1)$ vào phương trình $2x - y = 5$, ta có: $2(2) - (-1) = 4 + 1 = 5$ (đúng). Vậy $(2; -1)$ là nghiệm của phương trình.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "uazwlg",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Góc nội tiếp",
+   "variant": false,
+   "prompt": "Cho đường tròn tâm $O$ ngoại tiếp tam giác đều $BCD$. Lấy điểm $E$ thuộc cung nhỏ $CD$. Số đo góc $BEC$ là",
+   "options": [
+    "$90^\\circ$",
+    "$120^\\circ$",
+    "$30^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Góc $BEC$ là góc nội tiếp chắn cung $BC$. Vì $BCD$ là tam giác đều nội tiếp $(O)$, cung $BC$ có số đo bằng $360^\\circ / 3 = 120^\\circ$. Do đó góc nội tiếp $BEC = 120^\\circ / 2 = 60^\\circ$.",
+   "lesson": "g9/inscribed-angles",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "bqd6je",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào sau đây không là phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$2x + 3y = 5$",
+    "$0x + 2y = 8$",
+    "$-2x + 0y = 0$",
+    "$0x - 0y = 2024$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình bậc nhất hai ẩn $x$ và $y$ là phương trình có dạng $ax + by = c$, trong đó $a, b, c$ là các số đã biết và $a$ hoặc $b$ khác $0$. Ở đáp án D, cả $a = 0$ và $b = 0$ nên đây không phải là phương trình bậc nhất hai ẩn.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "bqd6je",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phương trình $\\dfrac{x}{x-1} - \\dfrac{2}{2x+3} = \\dfrac{5x}{(x-1)(2x+3)}$ là",
+   "options": [
+    "$x \\neq 1$",
+    "$x \\neq -\\dfrac{3}{2}$",
+    "$x \\neq 1$ hoặc $x \\neq -\\dfrac{3}{2}$",
+    "$x \\neq 1$ và $x \\neq -\\dfrac{3}{2}$"
+   ],
+   "answer": "D",
+   "solution": "Điều kiện xác định của phương trình là các mẫu thức khác 0:\n$\\begin{cases} x - 1 \\neq 0 \\\\ 2x + 3 \\neq 0 \\end{cases} \\Leftrightarrow \\begin{cases} x \\neq 1 \\\\ x \\neq -\\dfrac{3}{2} \\end{cases}$",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "bqd6je",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Cho $\\alpha$ là góc nhọn bất kì có $\\tan \\alpha = \\dfrac{1}{3}$, khi đó $\\cot \\alpha$ bằng",
+   "options": [
+    "$-\\dfrac{1}{3}$",
+    "$\\dfrac{1}{3}$",
+    "$3$",
+    "$-3$"
+   ],
+   "answer": "C",
+   "solution": "Ta có hệ thức $\\cot \\alpha = \\dfrac{1}{\\tan \\alpha} = \\dfrac{1}{\\frac{1}{3}} = 3$.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "levzni",
+   "type": "tl",
+   "anchor": "bai-i-1b",
+   "title": "Bài I.1b",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình sau: $\\frac{3x - 1}{x - 2} - \\frac{2x - 3}{x + 2} + \\frac{2x^2 + 7x - 2}{4 - x^2} = 0$.",
+   "options": [],
+   "answer": "$x = 3$",
+   "solution": "Điều kiện xác định: $x \\neq \\pm 2$.\n\nPhương trình đã cho tương đương với:\n$$\\frac{3x - 1}{x - 2} - \\frac{2x - 3}{x + 2} - \\frac{2x^2 + 7x - 2}{x^2 - 4} = 0$$\n$$\\Rightarrow (3x - 1)(x + 2) - (2x - 3)(x - 2) - (2x^2 + 7x - 2) = 0$$\n$$\\Leftrightarrow (3x^2 + 5x - 2) - (2x^2 - 7x + 6) - (2x^2 + 7x - 2) = 0$$\n$$\\Leftrightarrow 3x^2 + 5x - 2 - 2x^2 + 7x - 6 - 2x^2 - 7x + 2 = 0$$\n$$\\Leftrightarrow -x^2 + 5x - 6 = 0$$\n$$\\Leftrightarrow x^2 - 5x + 6 = 0$$\n$$\\Leftrightarrow (x - 2)(x - 3) = 0$$\nSuy ra $x = 2$ hoặc $x = 3$. Loại $x = 2$ vì mẫu bằng không. Vậy nghiệm duy nhất là $x = 3$.",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "levzni",
+   "type": "tl",
+   "anchor": "bai-i-1c",
+   "title": "Bài I.1c",
+   "skill": "Bất phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải bất phương trình sau: $\\frac{2x - 11}{-7} < \\frac{3x + 5}{11}$.",
+   "options": [],
+   "answer": "$x > 2$",
+   "solution": "Ta có:\n$$\\frac{2x - 11}{-7} < \\frac{3x + 5}{11} \\Leftrightarrow \\frac{11 - 2x}{7} < \\frac{3x + 5}{11}$$\nNhân cả hai vế với $77 > 0$, ta được:\n$$11(11 - 2x) < 7(3x + 5)$$\n$$\\Leftrightarrow 121 - 22x < 21x + 35$$\n$$\\Leftrightarrow -22x - 21x < 35 - 121$$\n$$\\Leftrightarrow -43x < -86$$\n$$\\Leftrightarrow x > 2$$\nVậy nghiệm của bất phương trình là $x > 2$.",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "levzni",
+   "type": "tl",
+   "anchor": "bai-i-2a",
+   "title": "Bài I.2a",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Giải hệ phương trình sau: $\\begin{cases} 7x - 2y = 13 \\\\ 3x + 5y = 29 \\end{cases}$.",
+   "options": [],
+   "answer": "$(x; y) = (3; 4)$",
+   "solution": "Ta có:\n$$\\begin{cases} 7x - 2y = 13 \\\\ 3x + 5y = 29 \\end{cases} \\Leftrightarrow \\begin{cases} 35x - 10y = 65 \\\\ 6x + 10y = 58 \\end{cases}$$\nCộng từng vế hai phương trình, ta được:\n$$41x = 123 \\Leftrightarrow x = 3$$\nThay $x = 3$ vào phương trình $7x - 2y = 13$, ta có:\n$$7 \\cdot 3 - 2y = 13 \\Leftrightarrow 2y = 8 \\Leftrightarrow y = 4$$\nVậy hệ phương trình có nghiệm duy nhất là $(x; y) = (3; 4)$.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "NB"
    ]
   }
  ]
