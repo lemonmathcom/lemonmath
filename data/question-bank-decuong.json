@@ -2623,6 +2623,62 @@
    "year": "2026-2027",
    "href": "",
    "sha1": "1ea3cef2a4111112da523a7f7c125c5d8d545ca2"
+  },
+  "jqrgem": {
+   "grade": 7,
+   "title": "Đề giữa học kỳ II Toán 7 năm 2024–2025, Trường THCS Nguyễn Bỉnh Khiêm, Hà Nội (mã đề 701)",
+   "source": "Trường THCS Nguyễn Bỉnh Khiêm",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "0c9c083a899a9041c37cbfe6c8e8868a5ca83692"
+  },
+  "2la74y": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ I Toán 6 năm 2026–2027, Trường THCS Văn Yên, Hà Nội",
+   "source": "Trường THCS Văn Yên",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "f5f6d638db582ad789fb4bd7400d86ad1fa01308"
+  },
+  "eord2t": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ I Toán 6 năm 2026–2027, Trường THCS Huỳnh Thúc Kháng, Đà Nẵng (mã đề 2)",
+   "source": "Trường THCS Huỳnh Thúc Kháng",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "b6a0f443097202fe52186bcf1fe536ee9dc3a714"
+  },
+  "7aaq7t": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ II Toán 6 năm 2025–2026, Trường THCS Bình Thắng, Vĩnh Long",
+   "source": "Trường THCS Bình Thắng",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "5658162901dabdd96fa58101fe80e8c1fe6c9124"
+  },
+  "btmssa": {
+   "grade": 8,
+   "title": "Đề giữa học kỳ II Toán 8 năm 2025–2026, Trường THCS Đức Giang, Hà Nội",
+   "source": "Trường THCS Đức Giang",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "495825ce8c28ef3c4c553009388083009ea98273"
+  },
+  "vpuwzd": {
+   "grade": 9,
+   "title": "Đề giữa học kỳ II Toán 9 năm 2023–2024, Trường THCS Nguyễn Bỉnh Khiêm, Hà Nội (mã đề 901)",
+   "source": "Trường THCS Nguyễn Bỉnh Khiêm",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "4b1e17737d89dc5b36b24a1549310bd53c7e67ed"
+  },
+  "ucczb5": {
+   "grade": 9,
+   "title": "Đề cuối học kỳ II Toán 9 năm 2024–2025, Trường THCS Phúc Lợi, Hà Nội (mã đề 901)",
+   "source": "Trường THCS Phúc Lợi",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "cd01b8fb6bc8d88ad67b99a6dd922f6b41dff7ce"
   }
  },
  "questions": [
@@ -28491,6 +28547,962 @@
    "lesson": "g9/solving-simultaneous-equations",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "jqrgem",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Chọn ngẫu nhiên $1$ số trong $4$ số sau: $7; 8; 26; 101$. Số kết quả thuận lợi cho biến cố “Số được chọn là số chia hết cho $4$” là:",
+   "options": [
+    "0.",
+    "1.",
+    "2.",
+    "4."
+   ],
+   "answer": "B",
+   "solution": "Trong các số $7; 8; 26; 101$, chỉ có số $8$ chia hết cho $4$. Vậy số kết quả thuận lợi cho biến cố là $1$.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jqrgem",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Quan hệ giữa ba cạnh của một tam giác",
+   "variant": false,
+   "prompt": "Dựa vào bất đẳng thức tam giác, kiểm tra xem bộ ba số nào trong các bộ ba đoạn thẳng có độ dài cho sau đây là ba cạnh của một tam giác?",
+   "options": [
+    "$1\\text{m}, 2\\text{m}, 3\\text{m}$.",
+    "$1\\text{m}, 5\\text{m}, 7\\text{m}$.",
+    "$4\\text{m}, 2\\text{m}, 3\\text{m}$.",
+    "$1\\text{m}, 3\\text{m}, 5\\text{m}$."
+   ],
+   "answer": "C",
+   "solution": "Để lập được tam giác, tổng hai cạnh ngắn hơn phải lớn hơn cạnh dài nhất. Chỉ bộ ở phương án C thỏa mãn vì $2+3>4$. Các bộ còn lại có $1+2=3$, $1+5<7$ và $1+3<5$.",
+   "lesson": "g7/triangle-inequality",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jqrgem",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Quan hệ giữa góc và cạnh đối diện trong một tam giác. Quan hệ giữa đường vuông góc và đường xiên",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ biết $\\widehat{A} = 60^\\circ, \\widehat{C} = 80^\\circ$, chọn khẳng định đúng trong các khẳng định dưới đây:",
+   "options": [
+    "$\\widehat{C} > \\widehat{B} > \\widehat{A}$.",
+    "$\\widehat{C} < \\widehat{B} > \\widehat{A}$.",
+    "$AB > AC > BC$.",
+    "$AC < BC < AB$."
+   ],
+   "answer": "D",
+   "solution": "Trong tam giác $ABC$, ta có tổng ba góc bằng $180^\\circ$ nên:\n$\\widehat{B} = 180^\\circ - (60^\\circ + 80^\\circ) = 40^\\circ$.\nSuy ra $\\widehat{A} = 60^\\circ, \\widehat{B} = 40^\\circ, \\widehat{C} = 80^\\circ \\implies \\widehat{B} < \\widehat{A} < \\widehat{C}$.\nDựa vào quan hệ giữa góc và cạnh đối diện trong tam giác, ta có:\n$AC < BC < AB$.",
+   "lesson": "g7/angles-and-opposite-sides",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "2la74y",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+   "variant": false,
+   "prompt": "Tổng $35 + 84 + 70$ chia hết cho số nào:",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": "D",
+   "solution": "Ta thấy $35 \\vdots 7$, $84 \\vdots 7$, $70 \\vdots 7$. Do đó tổng $(35 + 84 + 70) \\vdots 7$.",
+   "lesson": "g6/divisibility-and-properties",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "2la74y",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tập hợp",
+   "variant": false,
+   "prompt": "Cho tập hợp $A = \\{2; 4; 6; 8; 10\\}$. Khẳng định nào sau đây là sai?",
+   "options": [
+    "$7 \\in A$",
+    "$3 \\notin A$",
+    "$4 \\in A$",
+    "$1 \\notin A$"
+   ],
+   "answer": "A",
+   "solution": "Vì $7$ không thuộc tập hợp $A$ nên khẳng định '$7 \\in A$' là sai.",
+   "lesson": "g6/intro-to-sets",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "2la74y",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Tập hợp",
+   "variant": false,
+   "prompt": "Tập hợp $M$ các số tự nhiên khác $0$ và nhỏ hơn $5$ là:",
+   "options": [
+    "$\\{0; 1; 2; 3; 4\\}$",
+    "$\\{1; 2; 3; 4\\}$",
+    "$\\{1; 2; 3; 4; 5\\}$",
+    "$\\{0; 1; 2; 3\\}$"
+   ],
+   "answer": "B",
+   "solution": "Số tự nhiên khác $0$ và nhỏ hơn $5$ gồm các số: $1, 2, 3, 4$. Vậy $M = \\{1; 2; 3; 4\\}$.",
+   "lesson": "g6/intro-to-sets",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "2la74y",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Lũy thừa với số mũ tự nhiên",
+   "variant": false,
+   "prompt": "Viết kết quả của phép tính $5^{10} \\cdot 25$ dưới dạng một lũy thừa:",
+   "options": [
+    "$5^{12}$",
+    "$5^{20}$",
+    "$5^8$",
+    "$5^{35}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $5^{10} \\cdot 25 = 5^{10} \\cdot 5^2 = 5^{10 + 2} = 5^{12}$.",
+   "lesson": "g6/powers-natural-exponents",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "2la74y",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Số nguyên tố",
+   "variant": false,
+   "prompt": "Khi phân tích $240$ ra thừa số nguyên tố thì kết quả đúng là:",
+   "options": [
+    "$2^4 \\cdot 3^2 \\cdot 5$",
+    "$16 \\cdot 3 \\cdot 5$",
+    "$2^2 \\cdot 3^2 \\cdot 5$",
+    "$2^4 \\cdot 3 \\cdot 5$"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $240 = 24 \\cdot 10 = (2^3 \\cdot 3) \\cdot (2 \\cdot 5) = 2^4 \\cdot 3 \\cdot 5$.",
+   "lesson": "g6/prime-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eord2t",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp",
+   "variant": false,
+   "prompt": "Tập hợp các số tự nhiên được kí hiệu là:",
+   "options": [
+    "$\\mathbb{Q}$",
+    "$\\mathbb{N}^*$",
+    "$\\mathbb{Z}$",
+    "$\\mathbb{N}$"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp các số tự nhiên được kí hiệu là $\\mathbb{N}$.",
+   "lesson": "g6/intro-to-sets",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "eord2t",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+   "variant": false,
+   "prompt": "Số 20 được viết dưới dạng số La Mã là:",
+   "options": [
+    "XX",
+    "X",
+    "XIX",
+    "IX"
+   ],
+   "answer": "A",
+   "solution": "Số 20 trong hệ số La Mã được viết là XX.",
+   "lesson": "g6/writing-natural-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eord2t",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Thứ tự thực hiện các phép tính",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $25 + 15 : 5$ là:",
+   "options": [
+    "8",
+    "28",
+    "20",
+    "30"
+   ],
+   "answer": "B",
+   "solution": "Thực hiện phép tính nhân chia trước, cộng trừ sau: $25 + 15 : 5 = 25 + 3 = 28$.",
+   "lesson": "g6/order-of-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eord2t",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Thứ tự thực hiện các phép tính",
+   "variant": false,
+   "prompt": "Số tự nhiên $x$ thỏa mãn $(25 - x) \\cdot 3 = 0$ là:",
+   "options": [
+    "0",
+    "28",
+    "22",
+    "25"
+   ],
+   "answer": "D",
+   "solution": "Ta có $(25 - x) \\cdot 3 = 0 \\Rightarrow 25 - x = 0 \\Rightarrow x = 25$.",
+   "lesson": "g6/order-of-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eord2t",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+   "variant": false,
+   "prompt": "Với $a, b, k$ là các số tự nhiên, nếu $a = k \\cdot b$ ($b \\neq 0$), khẳng định nào sau đây là SAI?",
+   "options": [
+    "$a$ là bội của $b$",
+    "$b$ là ước của $a$",
+    "$a$ chia hết cho $b$",
+    "$a$ là ước của $b$"
+   ],
+   "answer": "D",
+   "solution": "Từ $a=k\\cdot b$ và $b\\ne 0$ suy ra $a$ chia hết cho $b$, nên $a$ là bội của $b$ và $b$ là ước của $a$. Chiều ngược lại không luôn đúng. Chẳng hạn $6=2\\cdot 3$ nhưng $6$ không phải là ước của $3$.",
+   "lesson": "g6/divisibility-and-properties",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eord2t",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+   "variant": false,
+   "prompt": "Số nào dưới đây là ước của $6$?",
+   "options": [
+    "2",
+    "18",
+    "0",
+    "12"
+   ],
+   "answer": "A",
+   "solution": "Các ước của 6 là 1, 2, 3, 6. Do đó số 2 là ước của 6.",
+   "lesson": "g6/divisibility-and-properties",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "eord2t",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Số nguyên tố",
+   "variant": false,
+   "prompt": "Phân tích số $60$ ra thừa số nguyên tố ta được kết quả $60 = 2^x \\cdot 3^y \\cdot 5^z$. Tổng $x + y + z$ là:",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "10"
+   ],
+   "answer": "A",
+   "solution": "Ta có $60 = 4 \\cdot 15 = 2^2 \\cdot 3^1 \\cdot 5^1$. Suy ra $x = 2, y = 1, z = 1$. Tổng $x + y + z = 2 + 1 + 1 = 4$.",
+   "lesson": "g6/prime-numbers",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "eord2t",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Số nguyên tố",
+   "variant": false,
+   "prompt": "Số nào trong các số sau không là hợp số?",
+   "options": [
+    "18",
+    "114",
+    "235",
+    "0"
+   ],
+   "answer": "D",
+   "solution": "Các số $18=2\\cdot9$, $114=2\\cdot57$ và $235=5\\cdot47$ đều là hợp số. Số $0$ không phải là hợp số vì hợp số phải lớn hơn $1$.",
+   "lesson": "g6/prime-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eord2t",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Ước chung. Ước chung lớn nhất",
+   "variant": false,
+   "prompt": "Chọn khẳng định ĐÚNG trong các khẳng định sau:",
+   "options": [
+    "ƯCLN của $a$ và $b$ là số lớn nhất trong tập hợp các ước chung của $a$ và $b$.",
+    "$\\text{ƯCLN}(a, b, 1) = \\text{ƯCLN}(a, b)$.",
+    "Nếu $m \\vdots n$ thì $\\text{ƯCLN}(m, n) = m$.",
+    "Nếu $\\text{ƯCLN}(x, y) = 1$ thì $\\text{BCNN}(x, y) = 1$."
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, Ước chung lớn nhất của hai hay nhiều số là số lớn nhất trong tập hợp các ước chung của các số đó. Khẳng định A đúng.",
+   "lesson": "g6/highest-common-factor",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eord2t",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Mở rộng phân số. Phân số bằng nhau",
+   "variant": false,
+   "prompt": "Điền phân số tối giản thích hợp vào chỗ trống sau: $30$ giây = .... phút",
+   "options": [
+    "$\\frac{3}{6}$",
+    "$\\frac{30}{60}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{60}{30}$"
+   ],
+   "answer": "C",
+   "solution": "$30$ giây $= \\frac{30}{60}$ phút $= \\frac{1}{2}$ phút.",
+   "lesson": "g6/g6-equivalent-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Trong các câu sau câu nào đúng?",
+   "options": [
+    "$-3 \\in \\mathbb{N}$.",
+    "$3,4 \\in \\mathbb{Z}$.",
+    "$-2,5 \\in \\mathbb{Q}$.",
+    "$0 \\in \\mathbb{N}^*$."
+   ],
+   "answer": "C",
+   "solution": "Ta có $-2,5$ là số hữu tỉ nên $-2,5 \\in \\mathbb{Q}$ là khẳng định đúng.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Số đối của số hữu tỉ $\\dfrac{-3}{4}$ là:",
+   "options": [
+    "$\\dfrac{3}{4}$.",
+    "$\\dfrac{-4}{3}$.",
+    "$\\dfrac{-3}{4}$.",
+    "$\\dfrac{4}{3}$."
+   ],
+   "answer": "A",
+   "solution": "Số đối của số hữu tỉ $\\dfrac{-3}{4}$ là $-\\left(\\dfrac{-3}{4}\\right) = \\dfrac{3}{4}$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\dfrac{2}{5} : \\dfrac{3}{10}$ là:",
+   "options": [
+    "$\\dfrac{4}{3}$.",
+    "$\\dfrac{3}{4}$.",
+    "$\\dfrac{3}{25}$.",
+    "$\\dfrac{25}{3}$."
+   ],
+   "answer": "A",
+   "solution": "$\\dfrac{2}{5} : \\dfrac{3}{10} = \\dfrac{2}{5} \\cdot \\dfrac{10}{3} = \\dfrac{2 \\cdot 2}{1 \\cdot 3} = \\dfrac{4}{3}$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Trong các số sau, số nào là số thập phân hữu hạn?",
+   "options": [
+    "$\\sqrt{3}$.",
+    "$1,(3)$.",
+    "$0,2$.",
+    "$3,1415926535...$"
+   ],
+   "answer": "C",
+   "solution": "$0,2$ là số thập phân hữu hạn.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Viết các số thập phân $6,343434...$ dưới dạng thu gọn (có chu kì trong dấu ngoặc):",
+   "options": [
+    "$6,(3)$.",
+    "$6,(34)$.",
+    "$6,(343)$.",
+    "$6,3(4)$."
+   ],
+   "answer": "B",
+   "solution": "Số thập phân $6,343434...$ có chu kì là $34$ lặp lại liên tục, viết gọn là $6,(34)$.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Phép tính nào sau đây là sai?",
+   "options": [
+    "$x^8 : x^6 = x^2 \\, (x \\neq 0)$.",
+    "$x^4 \\cdot x^3 = x^7$.",
+    "$x^2 \\cdot x^4 = x^8$.",
+    "$(x^3)^4 = x^{12}$."
+   ],
+   "answer": "C",
+   "solution": "Ta có $x^2 \\cdot x^4 = x^{2+4} = x^6$, do đó phép tính ở phương án C sai.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Số $\\sqrt{2}$ thuộc tập hợp số nào dưới đây?",
+   "options": [
+    "$I$.",
+    "$N$.",
+    "$Z$.",
+    "$Q$."
+   ],
+   "answer": "A",
+   "solution": "$\\sqrt{2}$ là số vô tỉ, thuộc tập hợp số vô tỉ $I$.",
+   "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+   "variant": false,
+   "prompt": "Giá trị $x$ thỏa mãn $\\dfrac{1}{3}x - \\dfrac{3}{4} = \\dfrac{1}{4}$ là:",
+   "options": [
+    "$x = 3$.",
+    "$x = \\dfrac{-1}{3}$.",
+    "$x = \\dfrac{1}{3}$.",
+    "$x = -2$."
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{x}{3}=\\dfrac{1}{4}+\\dfrac{3}{4}=1$, suy ra $x=3$.",
+   "lesson": "g7/operations-and-transposition",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả phép tính $\\left(\\dfrac{1}{5}\\right)^3 \\cdot 5^3$ bằng:",
+   "options": [
+    "$3$.",
+    "$\\dfrac{1}{5}$.",
+    "$5$.",
+    "$1$."
+   ],
+   "answer": "D",
+   "solution": "$\\left(\\dfrac{1}{5}\\right)^3 \\cdot 5^3 = \\left(\\dfrac{1}{5} \\cdot 5\\right)^3 = 1^3 = 1$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Cho $2^{10} = 2^a$. Giá trị của biểu thức $a$ là:",
+   "options": [
+    "$5$.",
+    "$8$.",
+    "$10$.",
+    "$12$."
+   ],
+   "answer": "C",
+   "solution": "Do $2^{10} = 2^a$ nên $a = 10$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Hình hộp chữ nhật có ba kích thước lần lượt là: $2, 3, 5$ thể tích của hình hộp chữ nhật đó là:",
+   "options": [
+    "$16$.",
+    "$12$.",
+    "$10$.",
+    "$30$."
+   ],
+   "answer": "D",
+   "solution": "Thể tích hình hộp chữ nhật là: $V = 2 \\cdot 3 \\cdot 5 = 30$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Bạn An làm một chiếc hộp đựng quà hình lập phương có cạnh bằng $10\\text{ cm}$. Bỏ qua các mép gấp, diện tích giấy mà bạn An cần dùng là",
+   "options": [
+    "$60\\text{ cm}^2$.",
+    "$100\\text{ cm}^2$.",
+    "$600\\text{ cm}^2$.",
+    "$1000\\text{ cm}^3$."
+   ],
+   "answer": "C",
+   "solution": "Diện tích toàn phần của hình lập phương (diện tích giấy cần dùng) là: $S_{tp} = 6 \\cdot a^2 = 6 \\cdot 10^2 = 600\\text{ cm}^2$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-18",
+   "title": "Câu 18",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Một mảnh vườn hình chữ nhật có diện tích là $68\\text{ m}^2$. Biết $1\\text{ m}^2$ thu hoạch được $4\\text{ kg}$ rau. Khối lượng rau thu hoạch được trên cả thửa ruộng đó là $\\dots\\dots\\dots\\text{kg}$",
+   "options": [
+    "$272$.",
+    "$273$.",
+    "$274$.",
+    "$275$."
+   ],
+   "answer": "A",
+   "solution": "Khối lượng rau thu hoạch được là: $68 \\cdot 4 = 272\\text{ (kg)}$.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nrwbxu",
+   "type": "mc",
+   "anchor": "cau-19",
+   "title": "Câu 19",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Một hình lăng trụ đứng có thể tích là $800\\text{ cm}^3$, diện tích đáy là $40\\text{ cm}^2$. Chiều cao của hình lăng trụ đứng đó là:",
+   "options": [
+    "$10\\text{ cm}$.",
+    "$20\\text{ cm}$.",
+    "$40\\text{ cm}$.",
+    "$50\\text{ cm}$."
+   ],
+   "answer": "B",
+   "solution": "Chiều cao hình lăng trụ là: $h = \\dfrac{V}{S} = \\dfrac{800}{40} = 20\\text{ (cm)}$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7aaq7t",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+   "variant": false,
+   "prompt": "Nếu tung một đồng xu 12 lần liên tiếp thì có 5 lần xuất hiện mặt N thì xác suất thực nghiệm xuất hiện mặt N bằng bao nhiêu?",
+   "options": [
+    "$\\dfrac{5}{12}$",
+    "$\\dfrac{12}{5}$",
+    "$\\dfrac{12}{7}$",
+    "$\\dfrac{7}{12}$"
+   ],
+   "answer": "A",
+   "solution": "Xác suất thực nghiệm xuất hiện mặt N bằng số lần xuất hiện mặt N chia cho tổng số lần tung, tức là $\\dfrac{5}{12}$.",
+   "lesson": "g6/outcomes-and-events",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7aaq7t",
+   "type": "tl",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+   "variant": false,
+   "prompt": "Dùng kí hiệu $\\in, \\notin$ để ghi lại cách diễn đạt sau: “Đường thẳng a chứa điểm M và không chứa điểm P. Điểm O thuộc đường thẳng a và không thuộc đường thẳng b.”",
+   "options": [],
+   "answer": "$M \\in a, P \\notin a, O \\in a, O \\notin b$",
+   "solution": "Theo đề bài ta kí hiệu:\n- Đường thẳng $a$ chứa điểm $M$: $M \\in a$\n- Đường thẳng $a$ không chứa điểm $P$: $P \\notin a$\n- Điểm $O$ thuộc đường thẳng $a$: $O \\in a$\n- Điểm $O$ không thuộc đường thẳng $b$: $O \\notin b$",
+   "lesson": "g6/points-and-lines",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "btmssa",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Một số môn học của học sinh THCS: Toán, Ngữ Văn, Thiết kế đồ họa, Thể Dục, Tin học, Mỹ thuật. Dữ liệu nào không hợp lý trong dãy dữ liệu trên?",
+   "options": [
+    "Thiết kế đồ họa",
+    "Toán",
+    "Tin học",
+    "Thể Dục"
+   ],
+   "answer": "A",
+   "solution": "Trong chương trình THCS phổ thông, các môn học cơ bản bao gồm Toán, Ngữ văn, Thể dục, Tin học, Mỹ thuật,... 'Thiết kế đồ họa' không phải là môn học phổ thông cơ bản trong danh sách này.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "btmssa",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Số tiền lãi của một cửa hàng trong tháng 1; 2; 3 năm 2025 lần lượt là $10$ triệu đồng; $30$ triệu đồng; $15$ triệu đồng. Số tiền lãi trong tháng 2 gấp bao nhiêu lần số tiền lãi trong tháng 1?",
+   "options": [
+    "2 lần",
+    "3 lần",
+    "4 lần",
+    "5 lần"
+   ],
+   "answer": "B",
+   "solution": "Số tiền lãi tháng 2 là $30$ triệu đồng, số tiền lãi tháng 1 là $10$ triệu đồng. Vậy số tiền lãi tháng 2 gấp số tiền lãi tháng 1 số lần là: $30 : 10 = 3$ (lần).",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "btmssa",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số",
+   "variant": false,
+   "prompt": "Viết ngẫu nhiên một số tự nhiên có hai chữ số lớn hơn $10$ và nhỏ hơn $20$. Xác suất của biến cố: “Số tự nhiên được viết ra là số nguyên tố” là:",
+   "options": [
+    "$\\frac{1}{3}$",
+    "$\\frac{9}{4}$",
+    "$3$",
+    "$\\frac{4}{9}$"
+   ],
+   "answer": "D",
+   "solution": "Các số tự nhiên lớn hơn $10$ và nhỏ hơn $20$ là: $11, 12, 13, 14, 15, 16, 17, 18, 19$ (có $9$ số).\nCác số nguyên tố trong các số trên là: $11, 13, 17, 19$ (có $4$ số).\nVậy xác suất của biến cố là $\\frac{4}{9}$.",
+   "lesson": "g8/possible-favourable-outcomes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "btmssa",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Định lí Thalès trong tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$, đường thẳng song song với $BC$ cắt $AB, AC$ lần lượt tại $M$ và $N$. Biết $AM = 2\\text{cm}$, $MB = 3\\text{cm}$, $AN = 1,5\\text{cm}$. Độ dài đoạn thẳng $NC$ là:",
+   "options": [
+    "$2,5\\text{cm}$",
+    "$5,2\\text{cm}$",
+    "$4\\text{cm}$",
+    "$2,25\\text{cm}$"
+   ],
+   "answer": "D",
+   "solution": "Vì $MN \\parallel BC$, theo định lí Thalès trong tam giác $ABC$ ta có:\n$$\\frac{AM}{MB} = \\frac{AN}{NC} \\Rightarrow \\frac{2}{3} = \\frac{1,5}{NC} \\Rightarrow NC = \\frac{3 \\times 1,5}{2} = 2,25\\text{cm}$$",
+   "lesson": "g8/thales-theorem-triangle",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "btmssa",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Tính chất đường phân giác của tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ có $AD$ là đường phân giác. Biết $AB = 3,5\\text{cm}$; $AC = 7,5\\text{cm}$. Tỉ số $BD:DC$ bằng?",
+   "options": [
+    "$7:15$",
+    "$1:7$",
+    "$15:7$",
+    "$1:15$"
+   ],
+   "answer": "A",
+   "solution": "Theo tính chất đường phân giác trong tam giác, ta có:\n$$\\frac{BD}{DC} = \\frac{AB}{AC} = \\frac{3,5}{7,5} = \\frac{7}{15}$$",
+   "lesson": "g8/angle-bisector-theorem",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "btmssa",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Đường trung bình của tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $DEF$ vuông tại $D$, có $M, N$ lần lượt là trung điểm của $DE$ và $DF$. Biết $EF = 10\\text{cm}$, độ dài đoạn thẳng $MN$ là:",
+   "options": [
+    "$20\\text{cm}$",
+    "$5\\text{cm}$",
+    "$15\\text{cm}$",
+    "$10\\text{cm}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $M, N$ lần lượt là trung điểm của $DE$ và $DF$ nên $MN$ là đường trung bình của tam giác $DEF$.\nDo đó: $MN = \\frac{1}{2}EF = \\frac{1}{2} \\times 10 = 5\\text{cm}$.",
+   "lesson": "g8/triangle-midline",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "btmssa",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Đường trung bình của tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ có $I$ là trung điểm của $AB$, đường thẳng qua $I$ song song với $BC$ cắt $AC$ tại $K$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$AK = 2AC$",
+    "$AK = AC$",
+    "$AK = KC$",
+    "$CK = AC$"
+   ],
+   "answer": "C",
+   "solution": "Vì $I$ là trung điểm của $AB$ và $IK \\parallel BC$, theo định lí đường trung bình của tam giác thì $K$ là trung điểm của $AC$.\nDo đó $AK = KC$.",
+   "lesson": "g8/triangle-midline",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vpuwzd",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Hệ phương trình nào sau đây là hệ phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$\\left\\{\\begin{matrix} x^2+y=3 \\\\ x-y=5 \\end{matrix}\\right.$",
+    "$\\left\\{\\begin{matrix} x-y=7 \\\\ 6x+y=5 \\end{matrix}\\right.$",
+    "$\\left\\{\\begin{matrix} xy-5y=3 \\\\ x+y=1 \\end{matrix}\\right.$",
+    "$\\left\\{\\begin{matrix} 3x+y^2=4 \\\\ x-y=1 \\end{matrix}\\right.$"
+   ],
+   "answer": "B",
+   "solution": "Hệ phương trình bậc nhất hai ẩn là hệ phương trình có dạng $\\left\\{\\begin{matrix} ax+by=c \\\\ a'x+b'y=c' \\end{matrix}\\right.$, trong đó $a, b, c, a', b', c'$ là các số thực và $(a,b) \\neq (0,0)$, $(a',b') \\neq (0,0)$. Quan sát các đáp án, ta thấy hệ ở phương án B là hệ phương trình bậc nhất hai ẩn.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "vpuwzd",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Hệ phương trình $\\left\\{\\begin{matrix} x-y=5 \\\\ x+y=1 \\end{matrix}\\right.$ có nghiệm là cặp số $(x; y)$ nào sau đây:",
+   "options": [
+    "$(3; 2)$",
+    "$(-3; -2)$",
+    "$(-3; 2)$",
+    "$(3; -2)$"
+   ],
+   "answer": "D",
+   "solution": "Cộng vế với vế của hai phương trình ta được: $2x = 6 \\Rightarrow x = 3$.\nThay $x = 3$ vào phương trình thứ hai ta được: $3 + y = 1 \\Rightarrow y = -2$.\nVậy nghiệm của hệ phương trình là $(3; -2)$.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vpuwzd",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "$x=\\pm 2$ là nghiệm của phương trình:",
+   "options": [
+    "$x^2-x-2=0$",
+    "$x^2+x-2=0$",
+    "$x^2+4x+4=0$",
+    "$x^2-4=0$"
+   ],
+   "answer": "D",
+   "solution": "Thay $x = 2$ và $x = -2$ vào các phương trình:\n- Đáp án D: $2^2 - 4 = 0$ và $(-2)^2 - 4 = 0$ đều thỏa mãn.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vpuwzd",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Góc nội tiếp",
+   "variant": false,
+   "prompt": "Trong một đường tròn",
+   "options": [
+    "Hai góc nội tiếp cùng chắn một cung thì bằng nhau.",
+    "Hai góc nội tiếp luôn bằng nhau.",
+    "Góc nội tiếp bằng góc ở tâm cùng chắn một cung.",
+    "Góc nội tiếp bằng góc tạo bởi tia tiếp tuyến và dây cung."
+   ],
+   "answer": "A",
+   "solution": "Theo tính chất của góc nội tiếp: Các góc nội tiếp cùng chắn một cung hoặc chắn các cung bằng nhau thì bằng nhau.",
+   "lesson": "g9/inscribed-angles",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ucczb5",
+   "type": "tl",
+   "anchor": "bai-2-1",
+   "title": "Bài 2.1",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Cho hai biểu thức $A = \\frac{2}{\\sqrt{x}-2}$ và $B = \\frac{\\sqrt{x}}{x-4} + \\frac{1}{\\sqrt{x}-2}$ với $x \\ge 0, x \\neq 4$. Tính giá trị của biểu thức $A$ khi $x = 9$.",
+   "options": [],
+   "answer": "2",
+   "solution": "Thay $x = 9$ (thỏa mãn điều kiện $x \\ge 0, x \\neq 4$) vào biểu thức $A$, ta có:\n$A = \\frac{2}{\\sqrt{9}-2} = \\frac{2}{3-2} = \\frac{2}{1} = 2$.",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "NB"
    ]
   }
  ]
