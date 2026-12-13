@@ -28150,5 +28150,442 @@
       }
     ],
     "pdf_in": "h3rt7m/phieu-on-tong-hop-toan-lop-3.pdf"
+  },
+  {
+    "ma": "7jvzmj",
+    "ngay_dang": "2026-12-13",
+    "lop": 10,
+    "loai": "phieu-on-tap",
+    "slug": "bat-phuong-trinh-bac-nhat-hai-an-10",
+    "tieu_de": "Bất phương trình và hệ bất phương trình bậc nhất hai ẩn",
+    "nguon": "Bài tập bất phương trình và hệ bất phương trình bậc nhất hai ẩn của thầy Nguyễn Xuân Nam. Tham khảo các dạng nhận biết bất phương trình, kiểm tra nghiệm, xác định miền nghiệm và bài toán tối ưu thực tế.",
+    "nguon_chan_trang": "Bài tập bất phương trình bậc nhất hai ẩn, Nguyễn Xuân Nam",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g10/linear-inequality-two-variables",
+        "skill": "Nhận biết bất phương trình bậc nhất hai ẩn",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?",
+        "options": [
+          "$x^2+y>1$",
+          "$3x-5y<7$",
+          "$\\dfrac{1}{x}+y\\le 2$",
+          "$xy-3\\ge 0$"
+        ],
+        "answer": "B",
+        "solution": "Bất phương trình bậc nhất hai ẩn có dạng $ax+by<c$ (hoặc $>$, $\\le$, $\\ge$) với $a$, $b$ không đồng thời bằng $0$. Các phương án A, C, D lần lượt chứa $x^2$, $\\dfrac1x$ và $xy$ nên không có dạng này. Chỉ $3x-5y<7$ thỏa mãn, với $a=3$, $b=-5$, $c=7$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g10/linear-inequality-two-variables",
+        "skill": "Kiểm tra một cặp số có là nghiệm",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Cặp số $(x;\\,y)$ nào sau đây **không** là nghiệm của bất phương trình $3x+y-4\\le 0$?",
+        "options": [
+          "$(0;\\,0)$",
+          "$(1;\\,1)$",
+          "$(2;\\,-1)$",
+          "$(-1;\\,5)$"
+        ],
+        "answer": "C",
+        "solution": "Thay từng cặp số vào vế trái $3x+y-4$:\n\n- $(0;\\,0)$: $-4\\le 0$, thỏa mãn.\n- $(1;\\,1)$: $3+1-4=0\\le 0$, thỏa mãn.\n- $(2;\\,-1)$: $6-1-4=1>0$, không thỏa mãn.\n- $(-1;\\,5)$: $-3+5-4=-2\\le 0$, thỏa mãn.\n\nVậy cặp $(2;\\,-1)$ không là nghiệm."
+      },
+      {
+        "type": "mc",
+        "lesson": "g10/linear-inequality-two-variables",
+        "skill": "Điểm thuộc miền nghiệm của bất phương trình",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Miền nghiệm của bất phương trình $2x-y>3$ chứa điểm nào sau đây?",
+        "options": [
+          "$(0;\\,0)$",
+          "$(1;\\,-2)$",
+          "$(2;\\,1)$",
+          "$(-1;\\,-4)$"
+        ],
+        "answer": "B",
+        "solution": "Tính $2x-y$ tại từng điểm rồi so sánh với $3$: tại $(0;\\,0)$ được $0$; tại $(1;\\,-2)$ được $2+2=4$; tại $(2;\\,1)$ được $4-1=3$; tại $(-1;\\,-4)$ được $-2+4=2$. Chỉ có $4>3$, nên miền nghiệm chứa điểm $(1;\\,-2)$. Chú ý điểm $(2;\\,1)$ cho đúng $3$, nằm trên đường biên nên không thuộc miền nghiệm của bất phương trình chặt."
+      },
+      {
+        "type": "mc",
+        "lesson": "g10/linear-inequality-two-variables",
+        "skill": "Thu gọn bất phương trình rồi xác định miền nghiệm",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Miền nghiệm của bất phương trình $3(x-1)+2(y+1)\\ge x+2y$ là nửa mặt phẳng **không** chứa điểm nào sau đây?",
+        "options": [
+          "$(0;\\,5)$",
+          "$(1;\\,0)$",
+          "$(2;\\,-3)$",
+          "$(3;\\,-1)$"
+        ],
+        "answer": "A",
+        "solution": "Khai triển vế trái: $3x-3+2y+2\\ge x+2y$, tức $2x-1\\ge 0$, hay $x\\ge\\dfrac12$. Miền nghiệm là nửa mặt phẳng gồm các điểm có hoành độ không nhỏ hơn $\\dfrac12$. Các điểm $(1;\\,0)$, $(2;\\,-3)$, $(3;\\,-1)$ đều có hoành độ lớn hơn $\\dfrac12$. Điểm $(0;\\,5)$ có hoành độ $0<\\dfrac12$ nên không thuộc miền nghiệm."
+      },
+      {
+        "type": "mc",
+        "lesson": "g10/linear-inequality-two-variables",
+        "skill": "Tìm bất phương trình nhận một điểm làm nghiệm",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Điểm $M(2;\\,-1)$ thuộc miền nghiệm của bất phương trình nào sau đây?",
+        "options": [
+          "$x-2y\\ge 4$",
+          "$x+3y>0$",
+          "$2x-y<4$",
+          "$y-x>0$"
+        ],
+        "answer": "A",
+        "solution": "Thay $x=2$, $y=-1$ vào từng bất phương trình:\n\n- $x-2y=2+2=4\\ge 4$, thỏa mãn.\n- $x+3y=2-3=-1$, không lớn hơn $0$.\n- $2x-y=4+1=5$, không nhỏ hơn $4$.\n- $y-x=-1-2=-3$, không lớn hơn $0$.\n\nVậy $M$ thuộc miền nghiệm của $x-2y\\ge 4$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g10/systems-linear-inequalities",
+        "skill": "Nhận biết hệ bất phương trình bậc nhất hai ẩn",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Hệ nào sau đây là hệ bất phương trình bậc nhất hai ẩn?",
+        "options": [
+          "$\\begin{cases}x+y>1\\\\x^2-y\\le 0\\end{cases}$",
+          "$\\begin{cases}xy\\ge 2\\\\x+y<5\\end{cases}$",
+          "$\\begin{cases}x+\\dfrac{1}{y}>0\\\\x-y\\le 3\\end{cases}$",
+          "$\\begin{cases}2x-y\\le 3\\\\x+4y>-1\\end{cases}$"
+        ],
+        "answer": "D",
+        "solution": "Một hệ bất phương trình bậc nhất hai ẩn gồm các bất phương trình mà mỗi bất phương trình đều bậc nhất đối với $x$ và $y$. Các hệ ở A, B, C lần lượt có $x^2$, $xy$ và $\\dfrac1y$. Chỉ hệ ở D gồm hai bất phương trình bậc nhất."
+      },
+      {
+        "type": "tl",
+        "lesson": "g10/linear-inequality-two-variables",
+        "skill": "Lập bất phương trình từ bài toán thực tế",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một cửa hàng có tối đa $90$ triệu đồng để nhập quạt điện và nồi cơm điện. Mỗi chiếc quạt giá $0{,}8$ triệu đồng, mỗi chiếc nồi cơm giá $1{,}5$ triệu đồng. Gọi $x$ là số quạt, $y$ là số nồi cơm cửa hàng nhập về.\n\na) Viết bất phương trình biểu thị điều kiện về số tiền.\n\nb) Cửa hàng có thể nhập $60$ chiếc quạt và $30$ chiếc nồi cơm được không? Vì sao?",
+        "options": [],
+        "answer": "a) $0{,}8x+1{,}5y\\le 90$ với $x$, $y$ là các số nguyên không âm. b) Không được, vì cần $93$ triệu đồng, vượt quá $90$ triệu đồng.",
+        "solution": "a) Tiền nhập $x$ chiếc quạt là $0{,}8x$ triệu đồng, tiền nhập $y$ chiếc nồi cơm là $1{,}5y$ triệu đồng. Tổng số tiền không vượt quá $90$ triệu đồng nên\n\n$$0{,}8x+1{,}5y\\le 90,$$\n\ntrong đó $x$, $y$ là các số nguyên không âm.\n\nb) Với $x=60$, $y=30$ ta có $0{,}8\\cdot 60+1{,}5\\cdot 30=48+45=93>90$. Cặp số $(60;\\,30)$ không thỏa mãn bất phương trình, nên cửa hàng không đủ tiền nhập số hàng này."
+      },
+      {
+        "type": "mc",
+        "lesson": "g10/systems-linear-inequalities",
+        "skill": "Giá trị lớn nhất của biểu thức trên miền nghiệm",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $x$, $y$ thỏa mãn $x\\ge 0$, $y\\ge 0$, $x+y\\le 6$ và $2x+y\\le 8$. Giá trị lớn nhất của biểu thức $P=3x+2y$ là",
+        "options": [
+          "$12$",
+          "$14$",
+          "$16$",
+          "$18$"
+        ],
+        "answer": "B",
+        "solution": "Miền nghiệm của hệ là tứ giác có các đỉnh $O(0;\\,0)$, $(4;\\,0)$, $(0;\\,6)$ và giao điểm của hai đường $x+y=6$, $2x+y=8$. Trừ hai phương trình được $x=2$, suy ra $y=4$, nên đỉnh thứ tư là $(2;\\,4)$.\n\nGiá trị lớn nhất của $P$ đạt tại một đỉnh. Ta có $P(0;\\,0)=0$, $P(4;\\,0)=12$, $P(0;\\,6)=12$, $P(2;\\,4)=6+8=14$. Vậy giá trị lớn nhất của $P$ là $14$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g10/systems-linear-inequalities",
+        "skill": "Giá trị nhỏ nhất trên miền nghiệm không bị chặn",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $x$, $y$ thỏa mãn $x\\ge 0$, $y\\ge 0$, $x+y\\ge 4$ và $x+3y\\ge 6$. Giá trị nhỏ nhất của biểu thức $F=2x+3y$ là",
+        "options": [
+          "$6$",
+          "$8$",
+          "$9$",
+          "$12$"
+        ],
+        "answer": "C",
+        "solution": "Miền nghiệm là phần mặt phẳng không bị chặn, có các đỉnh $(0;\\,4)$, $(6;\\,0)$ và giao điểm của $x+y=4$ với $x+3y=6$. Trừ hai phương trình được $2y=2$, nên $y=1$, $x=3$.\n\nVì $F$ có các hệ số dương, giá trị nhỏ nhất đạt tại một đỉnh: $F(0;\\,4)=12$, $F(3;\\,1)=6+3=9$, $F(6;\\,0)=12$. Vậy giá trị nhỏ nhất của $F$ là $9$, đạt khi $x=3$, $y=1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g10/systems-linear-inequalities",
+        "skill": "Bài toán tối ưu lợi nhuận sản xuất",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một xưởng mộc làm bàn và ghế. Mỗi chiếc bàn cần $2$ giờ cắt gỗ và $1$ giờ sơn, mỗi chiếc ghế cần $1$ giờ cắt gỗ và $1$ giờ sơn. Mỗi tuần xưởng có tối đa $40$ giờ cắt gỗ và $30$ giờ sơn. Mỗi chiếc bàn lãi $300$ nghìn đồng, mỗi chiếc ghế lãi $200$ nghìn đồng. Tiền lãi lớn nhất xưởng có thể thu được trong một tuần là",
+        "options": [
+          "$6$ triệu đồng",
+          "$6{,}5$ triệu đồng",
+          "$6{,}8$ triệu đồng",
+          "$7$ triệu đồng"
+        ],
+        "answer": "D",
+        "solution": "Gọi $x$, $y$ lần lượt là số bàn và số ghế làm trong tuần ($x$, $y\\ge 0$). Điều kiện về thời gian:\n\n$$\\begin{cases}2x+y\\le 40\\\\x+y\\le 30.\\end{cases}$$\n\nTiền lãi (nghìn đồng) là $L=300x+200y$. Miền nghiệm có các đỉnh $(0;\\,0)$, $(20;\\,0)$, $(0;\\,30)$ và $(10;\\,20)$ (giao của hai đường biên). Ta có $L(20;\\,0)=6000$, $L(0;\\,30)=6000$, $L(10;\\,20)=3000+4000=7000$. Vậy lãi lớn nhất là $7000$ nghìn đồng, tức $7$ triệu đồng, khi làm $10$ bàn và $20$ ghế."
+      },
+      {
+        "type": "tf",
+        "lesson": "g10/systems-linear-inequalities",
+        "skill": "Miền nghiệm và giá trị lớn nhất, nhỏ nhất của biểu thức",
+        "levels": [
+          "NB",
+          "TH",
+          "VD",
+          "TH"
+        ],
+        "prompt": "Cho hệ bất phương trình $\\begin{cases}x\\ge 0\\\\y\\ge 0\\\\x+2y\\le 8\\\\3x+y\\le 9.\\end{cases}$ Xét tính đúng sai của các khẳng định sau.",
+        "options": [
+          "Điểm $(1;\\,2)$ thuộc miền nghiệm của hệ.",
+          "Miền nghiệm của hệ là tứ giác có các đỉnh $(0;\\,0)$, $(3;\\,0)$, $(2;\\,3)$, $(0;\\,4)$.",
+          "Giá trị lớn nhất của $F=x+3y$ trên miền nghiệm bằng $11$.",
+          "Giá trị nhỏ nhất của $G=x-y$ trên miền nghiệm bằng $-4$."
+        ],
+        "answer": "TTFT",
+        "solution": "a) Đúng. Ta có $1+4=5\\le 8$ và $3+2=5\\le 9$, cùng với $x$, $y\\ge 0$.\n\nb) Đúng. Giao của $x+2y=8$ và $3x+y=9$: từ phương trình sau, $y=9-3x$; thay vào được $x+18-6x=8$, nên $x=2$, $y=3$. Hai đường biên cắt các trục tại $(0;\\,4)$ và $(3;\\,0)$.\n\nc) Sai. Tại các đỉnh, $F$ nhận các giá trị $0$, $3$, $11$, $12$. Giá trị lớn nhất là $12$, đạt tại $(0;\\,4)$.\n\nd) Đúng. Tại các đỉnh, $G$ nhận các giá trị $0$, $3$, $-1$, $-4$. Giá trị nhỏ nhất là $-4$, đạt tại $(0;\\,4)$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g10/systems-linear-inequalities",
+        "skill": "Bài toán tối ưu trong trồng trọt",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Bác An có $8$ sào đất để trồng cà chua và dưa leo. Mỗi sào cà chua cần $20$ công lao động, mỗi sào dưa leo cần $30$ công, và bác có tối đa $180$ công. Mỗi sào cà chua lãi $3$ triệu đồng, mỗi sào dưa leo lãi $4$ triệu đồng. Tiền lãi lớn nhất bác An thu được là bao nhiêu triệu đồng?",
+        "options": [],
+        "answer": "26",
+        "solution": "Gọi $x$, $y$ lần lượt là số sào trồng cà chua và dưa leo ($x$, $y\\ge 0$). Ta có $x+y\\le 8$ và $20x+30y\\le 180$, tức $2x+3y\\le 18$. Tiền lãi là $L=3x+4y$ (triệu đồng).\n\nMiền nghiệm có các đỉnh $(0;\\,0)$, $(8;\\,0)$, $(0;\\,6)$ và giao điểm của $x+y=8$ với $2x+3y=18$, là $(6;\\,2)$. Ta có $L(8;\\,0)=24$, $L(0;\\,6)=24$, $L(6;\\,2)=18+8=26$. Vậy lãi lớn nhất là $26$ triệu đồng, khi trồng $6$ sào cà chua và $2$ sào dưa leo."
+      }
+    ]
+  },
+  {
+    "ma": "7erszo",
+    "ngay_dang": "2026-12-13",
+    "lop": 12,
+    "loai": "phieu-on-tap",
+    "slug": "on-tap-ham-so-va-toa-do-khong-gian-12",
+    "tieu_de": "Ôn tập hàm số, tích phân và tọa độ trong không gian",
+    "nguon": "Đề khảo sát chất lượng Toán 12 của Sở GD&ĐT Hà Nội và đề kiểm tra giữa học kì 1 Toán 12 của THPT Hà Huy Giáp, Cần Thơ, năm học 2024–2025. Tham khảo các dạng tiệm cận, cực trị, tích phân, vectơ và phương trình mặt phẳng.",
+    "nguon_chan_trang": "Sở GD&ĐT Hà Nội; THPT Hà Huy Giáp, Cần Thơ; năm học 2024–2025",
+    "questions": [
+      {
+        "type": "mc",
+        "lesson": "g12/vectors-in-space",
+        "skill": "Tích vô hướng của hai vectơ",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Trong không gian, cho hai vectơ $\\vec a$, $\\vec b$ có $|\\vec a|=6$, $|\\vec b|=5$ và $\\cos(\\vec a,\\vec b)=-\\dfrac13$. Tích vô hướng $\\vec a\\cdot\\vec b$ bằng",
+        "options": [
+          "$10$",
+          "$-10$",
+          "$-15$",
+          "$30$"
+        ],
+        "answer": "B",
+        "solution": "Theo định nghĩa, $\\vec a\\cdot\\vec b=|\\vec a|\\cdot|\\vec b|\\cdot\\cos(\\vec a,\\vec b)=6\\cdot 5\\cdot\\left(-\\dfrac13\\right)=-10$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Tiệm cận đứng của hàm phân thức",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tiệm cận đứng của đồ thị hàm số $y=\\dfrac{2x+5}{x-3}$ là đường thẳng",
+        "options": [
+          "$x=-3$",
+          "$x=2$",
+          "$y=2$",
+          "$x=3$"
+        ],
+        "answer": "D",
+        "solution": "Mẫu số bằng $0$ khi $x=3$, còn tử số tại $x=3$ bằng $11\\ne 0$. Do đó $\\displaystyle\\lim_{x\\to 3^+}y=+\\infty$, và đường thẳng $x=3$ là tiệm cận đứng. Đường $y=2$ là tiệm cận ngang, không phải tiệm cận đứng."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/vectors-in-space",
+        "skill": "Quy tắc hình hộp",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cho hình lập phương $ABCD.A'B'C'D'$. Vectơ $\\overrightarrow{BA}+\\overrightarrow{BC}+\\overrightarrow{BB'}$ bằng",
+        "options": [
+          "$\\overrightarrow{BD}$",
+          "$\\overrightarrow{BD'}$",
+          "$\\overrightarrow{BC'}$",
+          "$\\overrightarrow{BA'}$"
+        ],
+        "answer": "B",
+        "solution": "Ba vectơ $\\overrightarrow{BA}$, $\\overrightarrow{BC}$, $\\overrightarrow{BB'}$ chung gốc $B$ và nằm trên ba cạnh của hình hộp. Theo quy tắc hình hộp, tổng của chúng là vectơ đường chéo xuất phát từ $B$, tức $\\overrightarrow{BD'}$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/vector-coordinate-operations",
+        "skill": "Tọa độ trọng tâm tam giác",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Trong không gian $Oxyz$, cho hai điểm $A(3;\\,-1;\\,2)$ và $B(0;\\,4;\\,4)$. Trọng tâm của tam giác $OAB$ có tọa độ là",
+        "options": [
+          "$(1;\\,1;\\,2)$",
+          "$(3;\\,3;\\,6)$",
+          "$\\left(\\dfrac32;\\,\\dfrac32;\\,3\\right)$",
+          "$(1;\\,-1;\\,2)$"
+        ],
+        "answer": "A",
+        "solution": "Trọng tâm có tọa độ bằng trung bình cộng tọa độ ba đỉnh $O(0;\\,0;\\,0)$, $A$, $B$: $\\left(\\dfrac{0+3+0}{3};\\,\\dfrac{0-1+4}{3};\\,\\dfrac{0+2+4}{3}\\right)=(1;\\,1;\\,2)$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/plane-equation",
+        "skill": "Viết phương trình mặt phẳng qua điểm và có vectơ pháp tuyến",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Trong không gian $Oxyz$, mặt phẳng đi qua điểm $M(2;\\,1;\\,-1)$ và có vectơ pháp tuyến $\\vec n=(1;\\,-3;\\,2)$ có phương trình là",
+        "options": [
+          "$x-3y+2z-3=0$",
+          "$2x+y-z+3=0$",
+          "$x-3y+2z+3=0$",
+          "$x-3y+2z+1=0$"
+        ],
+        "answer": "C",
+        "solution": "Phương trình mặt phẳng là $1(x-2)-3(y-1)+2(z+1)=0$. Khai triển: $x-2-3y+3+2z+2=0$, tức $x-3y+2z+3=0$. Có thể kiểm tra lại: thay $M$ vào được $2-3-2+3=0$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/asymptotes",
+        "skill": "Tiệm cận xiên của hàm phân thức",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tiệm cận xiên của đồ thị hàm số $y=\\dfrac{x^2+3x+1}{x+2}$ là đường thẳng có phương trình",
+        "options": [
+          "$y=x+1$",
+          "$y=x-1$",
+          "$y=x+3$",
+          "$y=x+2$"
+        ],
+        "answer": "A",
+        "solution": "Chia đa thức: $x^2+3x+1=(x+2)(x+1)-1$, nên $y=x+1-\\dfrac{1}{x+2}$. Khi $x\\to\\pm\\infty$, $\\dfrac{1}{x+2}\\to 0$, nên $y-(x+1)\\to 0$. Vậy tiệm cận xiên là $y=x+1$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/antiderivatives",
+        "skill": "Nguyên hàm của hàm số mũ",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Họ nguyên hàm của hàm số $f(x)=2^x$ là",
+        "options": [
+          "$2^x\\ln 2+C$",
+          "$\\dfrac{2^x}{\\ln 2}+C$",
+          "$\\dfrac{2^{x+1}}{x+1}+C$",
+          "$x\\cdot 2^{x-1}+C$"
+        ],
+        "answer": "B",
+        "solution": "Vì $\\left(\\dfrac{2^x}{\\ln 2}\\right)'=\\dfrac{2^x\\ln 2}{\\ln 2}=2^x$, nên $\\displaystyle\\int 2^x\\,dx=\\dfrac{2^x}{\\ln 2}+C$. Phương án C là sai lầm thường gặp khi dùng nhầm công thức nguyên hàm của $x^n$."
+      },
+      {
+        "type": "mc",
+        "lesson": "g12/definite-integrals",
+        "skill": "Tính chất của tích phân",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Nếu $\\displaystyle\\int_1^3 f(x)\\,dx=5$ thì $\\displaystyle\\int_1^3\\left[2f(x)-1\\right]dx$ bằng",
+        "options": [
+          "$9$",
+          "$10$",
+          "$4$",
+          "$8$"
+        ],
+        "answer": "D",
+        "solution": "Theo tính chất của tích phân, $\\displaystyle\\int_1^3\\left[2f(x)-1\\right]dx=2\\int_1^3 f(x)\\,dx-\\int_1^3 1\\,dx=2\\cdot 5-(3-1)=8$."
+      },
+      {
+        "type": "tf",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Đạo hàm, tính đơn điệu, cực trị và giá trị lớn nhất, nhỏ nhất",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho hàm số $f(x)=x^3-3x^2-9x+1$. Xét tính đúng sai của các khẳng định sau.",
+        "options": [
+          "$f'(x)=3x^2-6x-9$.",
+          "Hàm số nghịch biến trên khoảng $(-1;\\,3)$.",
+          "Giá trị cực đại của hàm số bằng $3$.",
+          "Giá trị nhỏ nhất của hàm số trên đoạn $[0;\\,4]$ bằng $-19$."
+        ],
+        "answer": "TTFF",
+        "solution": "a) Đúng. Đạo hàm từng hạng tử được $f'(x)=3x^2-6x-9$.\n\nb) Đúng. $f'(x)=3(x^2-2x-3)=3(x+1)(x-3)$, âm khi $-1<x<3$.\n\nc) Sai. $f'$ đổi dấu từ dương sang âm tại $x=-1$, nên hàm số đạt cực đại tại đó, với giá trị cực đại $f(-1)=-1-3+9+1=6$.\n\nd) Sai. Trên $[0;\\,4]$, ta so sánh $f(0)=1$, $f(3)=27-27-27+1=-26$ và $f(4)=64-48-36+1=-19$. Giá trị nhỏ nhất là $-26$, đạt tại $x=3$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Khoảng đồng biến của hàm bậc ba",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hàm số $y=-x^3+6x^2-5$ đồng biến trên khoảng $(a;\\,b)$, với $b-a$ lớn nhất. Tính $a+b$.",
+        "options": [],
+        "answer": "4",
+        "solution": "Ta có $y'=-3x^2+12x=-3x(x-4)$. Đạo hàm dương khi $0<x<4$, nên khoảng đồng biến rộng nhất là $(0;\\,4)$. Vậy $a=0$, $b=4$ và $a+b=4$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/asymptotes",
+        "skill": "Giao điểm hai đường tiệm cận",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Gọi $I(a;\\,b)$ là giao điểm hai đường tiệm cận của đồ thị hàm số $y=\\dfrac{3x+1}{x-2}$. Tính $T=a+2b$.",
+        "options": [],
+        "answer": "8",
+        "solution": "Tiệm cận đứng là $x=2$ (mẫu bằng $0$, tử bằng $7\\ne 0$). Tiệm cận ngang là $y=3$, tỉ số hai hệ số của $x$. Giao điểm là $I(2;\\,3)$, nên $T=2+2\\cdot 3=8$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/monotonicity-extrema",
+        "skill": "Tìm giá trị cực đại của hàm bậc ba",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm giá trị cực đại của hàm số $f(x)=x^3-6x^2+9x+10$.",
+        "options": [],
+        "answer": "14",
+        "solution": "Ta có $f'(x)=3x^2-12x+9=3(x-1)(x-3)$. Đạo hàm đổi dấu từ dương sang âm khi đi qua $x=1$, nên hàm số đạt cực đại tại $x=1$. Giá trị cực đại là $f(1)=1-6+9+10=14$."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/derivative-real-problems",
+        "skill": "Tối ưu diện tích bể chứa không nắp",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một bể chứa nước không nắp có dạng hình hộp chữ nhật với đáy là hình vuông và thể tích $32$ m³. Hỏi tổng diện tích đáy và bốn mặt bên nhỏ nhất bằng bao nhiêu mét vuông?",
+        "options": [],
+        "answer": "48",
+        "solution": "Gọi cạnh đáy là $x$ (m), $x>0$. Chiều cao là $h=\\dfrac{32}{x^2}$. Tổng diện tích đáy và bốn mặt bên là\n\n$$S(x)=x^2+4xh=x^2+\\dfrac{128}{x}.$$\n\nTa có $S'(x)=2x-\\dfrac{128}{x^2}=\\dfrac{2(x^3-64)}{x^2}$, bằng $0$ khi $x=4$. $S'$ âm khi $0<x<4$ và dương khi $x>4$, nên $S$ nhỏ nhất tại $x=4$: $S(4)=16+32=48$ (m²). Khi đó bể cao $2$ m."
+      },
+      {
+        "type": "sa",
+        "lesson": "g12/vector-coordinate-operations",
+        "skill": "Độ dài đường chéo hình hộp theo tọa độ",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Trong không gian $Oxyz$, cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $A$ trùng gốc tọa độ, $B(6;\\,0;\\,0)$, $D(0;\\,8;\\,0)$ và $A'(0;\\,0;\\,24)$. Tính độ dài đường chéo $AC'$.",
+        "options": [],
+        "answer": "26",
+        "solution": "Ta có $\\overrightarrow{AC'}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}=(6;\\,8;\\,24)$, nên $C'(6;\\,8;\\,24)$. Do đó $AC'=\\sqrt{6^2+8^2+24^2}=\\sqrt{36+64+576}=\\sqrt{676}=26$."
+      }
+    ]
   }
 ]
