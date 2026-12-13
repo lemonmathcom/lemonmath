@@ -66,6 +66,10 @@ Grades that are not complete yet get new lessons every week.
 
 The [This week](../this-week/) page always points to the topic Lemonmath is sharing this week, with a printable sheet and tips for helping your child. If you only have time for one lesson a week, start there.
 
+## When your child uses AI for maths
+
+ChatGPT or Gemini can do every homework problem in seconds. A 2025 study of nearly 1,000 high school students found that students who used AI to get answers did better on practice, but 17% worse on the exam taken without AI; when the AI only gave hints, results did not drop. You can agree a simple rule together: **work on paper first, ask AI only for hints, then explain it back to you**. Sample prompts and the signs that a child is copying answers are in [How to learn maths with AI, the smart way](../learning-with-ai/).
+
 ## Questions parents ask
 
 **My child follows a different curriculum. Is it still useful?** Yes. The maths is the same everywhere; use the grade pages to find the topic your child is studying. Grade numbers follow Vietnam's system, where grade 1 starts at age 6.

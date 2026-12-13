@@ -68,7 +68,11 @@ Trang [Bài của tuần](../bai-cua-tuan/) luôn chỉ tới chủ đề Lemonm
 
 ## Cộng đồng phụ huynh
 
-Các nhóm phụ huynh Lemonmath trên Facebook và Zalo sẽ mở từ cuối tháng 11/2026. Mỗi tuần nhóm sẽ chia sẻ một phiếu học, gợi ý kèm con và giải đáp thắc mắc. Đường dẫn vào nhóm sẽ được cập nhật tại trang này.
+Các nhóm phụ huynh Lemonmath trên Facebook và Zalo đang được chuẩn bị. Mỗi tuần nhóm sẽ chia sẻ một phiếu học, gợi ý kèm con và giải đáp thắc mắc. Trong lúc chờ, bạn có thể theo dõi [trang Facebook của Lemonmath](https://www.facebook.com/lemonmathcom); đường dẫn vào nhóm sẽ được cập nhật tại trang này.
+
+## Khi con dùng AI để học Toán
+
+ChatGPT, Gemini có thể giải hộ con mọi bài tập về nhà trong vài giây. Một nghiên cứu năm 2025 với gần 1.000 học sinh THPT cho thấy học sinh dùng AI để lấy đáp án làm bài luyện tập tốt hơn, nhưng đến bài kiểm tra không có AI thì làm kém hơn 17%; còn khi AI chỉ gợi ý, kết quả không bị giảm. Bố mẹ có thể cùng con thống nhất: **tự làm trên giấy trước, chỉ hỏi AI để xin gợi ý, rồi giảng lại cho bố mẹ nghe**. Câu lệnh mẫu và các dấu hiệu con đang chép đáp án có trong bài [Học Toán cùng AI sao cho đúng?](../hoc-cung-ai/).
 
 ## Câu hỏi thường gặp
 

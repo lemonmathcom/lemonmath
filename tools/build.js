@@ -117,8 +117,8 @@ if (!/^https:\/\/[^\s/]+$/.test(site.url)) fail('data/curriculum.json: "url" ph�
 
 const LANGS = ['en', 'vi'];
 const LANG = {
-  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', terms: 'teacher-terms', contact: 'contact', paper: 'learn-on-paper', parents: 'parents', week: 'this-week', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
-  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', terms: 'dieu-khoan-giao-vien', contact: 'lien-he', paper: 'hoc-tren-giay', parents: 'phu-huynh', week: 'bai-cua-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
+  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', terms: 'teacher-terms', contact: 'contact', ai: 'learning-with-ai', paper: 'learn-on-paper', parents: 'parents', week: 'this-week', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
+  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', terms: 'dieu-khoan-giao-vien', contact: 'lien-he', ai: 'hoc-cung-ai', paper: 'hoc-tren-giay', parents: 'phu-huynh', week: 'bai-cua-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
 };
 const LEVEL = (n) => (n <= 5 ? 'primary' : n <= 9 ? 'middle' : 'high');
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -166,6 +166,7 @@ const aboutDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].about);
 const privacyDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].privacy);
 const termsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].terms);   // terms for teachers (My classes)
 const contactDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].contact);
+const aiDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].ai);   // Learning maths with AI (content/<lang>/learning-with-ai.md)
 const paperDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].paper);
 const parentsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].parents);
 const weekDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].week);
@@ -445,6 +446,13 @@ function spreadHtml(lang, url, title) {
     '<button type="button" class="btn btn-outline copy-link" data-copied="' + esc(T.copied) + '" hidden>' + esc(T.spreadCopy) + '</button></p></div></div>\n</section>\n';
 }
 
+// "Report a mistake" in the footer: an email to Lemonmath with the page's title and address filled in, so a parent or
+// student can report a mistake without a GitHub account (13/12/2026; before, the link went to GitHub issues).
+function reportHref(lang, url, title) {
+  const mail = (site.contact && site.contact.email) || 'support@lemonmath.com';
+  return 'mailto:' + mail + '?subject=' + encodeURIComponent(UI[lang].reportSubject + ': ' + title) + '&body=' + encodeURIComponent(UI[lang].reportBody + '\n' + url + '\n\n');
+}
+
 function shell(o) {
   const lang = o.lang, d = o.dir, T = UI[lang], L = LANG[lang];
   const A = (f) => relFile(d, f);
@@ -551,7 +559,7 @@ function shell(o) {
     '  <main id="main" class="main" tabindex="-1">\n    <div class="page' + (o.wide ? ' wide' : '') + '">\n' + o.body + '\n    </div>\n  </main>\n</div>\n' +
     spreadHtml(lang, canonical, o.title) +
     '<footer class="footer">\n  ' + mascot({ cls: 'foot-mark' }) + '\n  <p>© ' + YEAR + ' ' + esc(site.name) + '</p>\n' +
-    '  <nav aria-label="' + esc(T.aboutNav) + '"><a href="' + relDir(d, aboutDir(lang)) + '">' + esc(T.about) + '</a> · <a href="' + relDir(d, contactDir(lang)) + '">' + esc(T.contact) + '</a> · <a href="' + relDir(d, privacyDir(lang)) + '">' + esc(T.privacy) + '</a> · <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>' + (TOOLS ? ' · <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a>' : '') + ' · <a href="https://github.com/lemonmathcom/lemonmath/issues">' + esc(T.report) + '</a> · <button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></nav>\n</footer>\n' +
+    '  <nav aria-label="' + esc(T.aboutNav) + '"><a href="' + relDir(d, aboutDir(lang)) + '">' + esc(T.about) + '</a> · <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiNav) + '</a> · <a href="' + relDir(d, contactDir(lang)) + '">' + esc(T.contact) + '</a> · <a href="' + relDir(d, privacyDir(lang)) + '">' + esc(T.privacy) + '</a> · <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>' + (TOOLS ? ' · <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a>' : '') + ' · <a href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a> · <button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></nav>\n</footer>\n' +
     '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
 }
 
@@ -660,15 +668,20 @@ function onlineWorksheetPage(lang, sheet, bank) {
   const d = onlineWorksheetDir(lang, sheet), alt = onlineWorksheetDir(other(lang), sheet);
   const library = relDir(d, libraryDir(lang));
   const title = lang === 'en' ? bank.papers[sheet.ma] : sheet.tieu_de;
-  const description = lang === 'vi' ? `Phiếu luyện Toán lớp ${sheet.lop} có đáp án và lời giải.`
-    : `Grade ${sheet.lop} maths worksheet with answers and solutions in English.`;
+  const count = (sheet.questions || []).length;
+  const lead = lang === 'vi'
+    ? `Phiếu luyện Toán lớp ${sheet.lop}${count ? ' gồm ' + count + ' câu' : ''} có đáp án và lời giải từng bước.`
+    : `Grade ${sheet.lop} maths worksheet${count ? ' with ' + count + ' questions,' : ''} answers and step-by-step solutions in English.`;
+  // the meta description names the sheet and its source, so search results tell the sheets apart (13/12/2026)
+  const description = title + ': ' + lead.charAt(0).toLowerCase() + lead.slice(1) +
+    (lang === 'vi' && sheet.nguon_chan_trang && sheet.nguon_chan_trang !== title ? ' Nguồn: ' + sheet.nguon_chan_trang + '.' : '');
   const downloads = [
     [sheet.pdf_in, libraryText[lang].pdf],
     [sheet.tep_word, lang === 'vi' ? 'Tải bản Word' : 'Download Word file'],
   ].filter(([file]) => file).map(([file, label]) =>
     `<a class="btn btn-ghost" href="${esc(worksheetDownload(file))}" download>${esc(label)}</a>`);
   const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${library}">${esc(libraryText[lang].nav)}</a></nav>
-    <header class="gradehead"><div><h1 class="paper-title" lang="${lang}">${esc(title)}</h1><p class="lead">${esc(description)}</p></div></header>
+    <header class="gradehead"><div><h1 class="paper-title" lang="${lang}">${esc(title)}</h1><p class="lead">${esc(lead)}</p></div></header>
     ${pageActions(lang, d)}${downloads.length ? `<p class="library-actions">${downloads.join(' ')}</p>` : ''}${renderOnlineWorksheet(sheet, lang, bank)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high',
     documentCredit: onlineWorksheetCredit(sheet), documentSlug: sheet.duong_dan_ngan }),
@@ -765,12 +778,15 @@ function homePage(lang) {
     return '<section class="level lvl-' + lvl + '" id="cap-' + lvl + '" aria-labelledby="lv-' + lvl + '"><div class="level-head"><h3 id="lv-' + lvl + '">' + esc(T.levels[lvl][0]) + '</h3><p>' + esc(T.levels[lvl][1]) + '</p></div>' +
       '<div class="gtiles">' + gs.map((g) => gradeTile(lang, d, g)).join('') + '</div></section>';
   };
-  const body = '<section class="hero">\n<div class="hero-text">\n<h1>' + esc(T.h1) + '</h1>\n' +
+  const aiRole = '<section class="features ai-role" aria-labelledby="ai-h"><h2 id="ai-h">' + esc(T.aiH) + '</h2><p class="lead">' + esc(T.aiLead) + '</p><ul class="feat-grid">' +
+    T.aiCards.map((c) => '<li class="feat"><span class="feat-ico" aria-hidden="true">' + c[0] + '</span><h3>' + esc(c[1]) + '</h3><p>' + esc(c[2]) + '</p></li>').join('') + '</ul>' +
+    '<p class="loop-teach">' + esc(T.aiMore) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiMoreLink) + ' →</a></p></section>\n';
+  const body = '<section class="hero">\n<div class="hero-text">\n<h1>' + esc(T.h1) + '</h1>\n<p class="lead hero-lead">' + esc(T.heroLead) + '</p>\n' +
     '<p class="hero-actions"><a class="btn" href="#grades">' + esc(T.pickGrade) + '</a> <a class="btn btn-ghost" href="' + relDir(d, insightDir(lang)) + '">' + esc(INSIGHT[lang].name) + '</a> <a class="btn btn-ghost" href="' + relDir(d, libraryDir(lang)) + '">' + esc(libraryText[lang].nav) + '</a></p>\n<nav class="level-jump" aria-label="' + esc(T.pickGrade) + '">' + ['primary', 'middle', 'high'].map((l) => '<a class="btn btn-ghost" href="' + relDir(d, levelDir(lang, l)) + '">' + esc(T.levels[l][0]) + '</a>').join('') + '</nav>\n</div>\n' +
     '<div class="hero-art" aria-hidden="true">' + mascot({ cls: 'hero-mascot', mood: 'wow' }) + '<span class="float f1">x²</span><span class="float f2">π</span><span class="float f3">∑</span><span class="float f4">√</span></div>\n</section>\n' +
     '<p class="off-promo"><a class="off-link" href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offHome[0]) + '</a> ' + esc(T.offHome[1]) + '</p>\n' +
     '<section id="grades" class="grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.pickGrade) + '</h2>\n' + ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p></section>\n' +
-    toolsHome(lang, d) +
+    aiRole + toolsHome(lang, d) +
     '<section class="features together" aria-labelledby="tg-h"><h2 id="tg-h">' + esc(T.togetherH) + '</h2><div class="cards tg-cards">' +
     '<a class="card" href="' + relDir(d, arenaDir(lang)) + '"><span class="cicon tg-ico" aria-hidden="true">🏟️</span><h3>' + esc(T.arTitle) + '</h3><p>' + esc(T.togetherAr) + '</p></a>' +
     (API_URL ? '<a class="card" href="' + relDir(d, groupsDir(lang)) + '"><span class="cicon tg-ico" aria-hidden="true">👥</span><h3>' + esc(T.grTitle) + '</h3><p>' + esc(T.togetherGr) + '</p></a>' : '') + '</div></section>\n' +
@@ -782,7 +798,9 @@ function homePage(lang) {
     '<section class="featured" aria-labelledby="g10-h"><h2 id="g10-h">' + esc(T.featuredG10) + '</h2><div class="cards">' + g10.chapters.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div></section>';
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: T.homeTitle, description: T.homeDesc, body, wide: true,
-    jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(homeDir('en')), inLanguage: LANGS }]
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(homeDir('en')), inLanguage: LANGS },
+      { '@context': 'https://schema.org', '@type': 'EducationalOrganization', name: site.name, url: site.url + '/', logo: site.url + '/assets/icons/icon-512.png',
+        email: (site.contact || {}).email, sameAs: Object.entries((site.contact || {}).social || {}).filter(([k]) => ['facebook', 'x'].includes(k)).map(([, v]) => v) }]
   }), maxDay(lessons.map((l) => l.content[lang].modified)));
 }
 
@@ -904,10 +922,12 @@ function lessonPage(lang, ls) {
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a></div>\n' + offBox(lang, d, g, ch) +
+    (isPaper ? '' : '<p class="ai-tip">🤖 ' + esc(T.aiTip) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiTipLink) + ' →</a></p>\n') +
     '</article>\n' + pager;
   const learning = {
     '@context': 'https://schema.org', '@type': 'LearningResource', name: meta.title, description: meta.description, url: abs(d),
     inLanguage: LANG[lang].htmlLang, learningResourceType: isPaper ? 'exam paper' : 'lesson', educationalLevel: gName(lang, g),
+    author: { '@type': 'Organization', name: site.name, url: site.url + '/' },
     isPartOf: { '@type': 'Course', name: ch[lang], url: abs(chapterDir(lang, ch)), provider: { '@type': 'Organization', name: site.name, url: abs(homeDir(lang)) } }
   };
   if (meta.minutes) learning.timeRequired = 'PT' + meta.minutes + 'M';
@@ -1734,9 +1754,9 @@ async function main() {
   console.log('Loading bilingual lessons…');
   loadLessons();
   console.log(`Loaded ${lessons.length} lessons. Preparing bilingual questions…`);
-  const about = {}, privacy = {}, terms = {}, contact = {};
+  const about = {}, privacy = {}, terms = {}, contact = {}, aiGuide = {};
   const paper = {}, parents = {}, week = {}, teach = {}, offline = {};
-  LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
+  LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); aiGuide[l] = loadPage(l, 'learning-with-ai'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
   const examsIntro = {};
   LANGS.forEach((l) => { examsIntro[l] = loadPage(l, 'exams'); });
   LANGS.forEach((l) => { const m = teach[l] && /<h2 id="([^"]+)"[^>]*>[^<]*(trực tiếp|live)/i.exec(teach[l].rendered.html); TEACH_LIVE[l] = m ? m[1] : 'tq-app'; });
@@ -1782,6 +1802,7 @@ async function main() {
     if (privacy[lang]) aboutPage(lang, privacy[lang], privacyDir);
     if (terms[lang]) aboutPage(lang, terms[lang], termsDir);
     if (contact[lang]) aboutPage(lang, contact[lang], contactDir);
+    if (aiGuide[lang]) aboutPage(lang, aiGuide[lang], aiDir);
     if (paper[lang]) aboutPage(lang, paper[lang], paperDir);
     if (parents[lang]) aboutPage(lang, parents[lang], parentsDir);
     if (week[lang]) aboutPage(lang, week[lang], weekDir);

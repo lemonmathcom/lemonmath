@@ -153,7 +153,9 @@ function examBankPages(lang, root, examRoot, journeyUrl, schoolMocks) {
   const collectionLink = link(collectionUrl, collectionTitle[lang]);
   pages.push({
     suffix: '', title: labels.title,
-    description: labels.count(uniqueQuestionCount),
+    description: labels.title + ': ' + labels.count(uniqueQuestionCount) + (lang === 'vi'
+      ? ' cho các kì thi Toán trong nước và quốc tế, luyện theo chủ đề, mỗi câu có đáp án và lời giải chi tiết.'
+      : ' for Vietnamese and international maths exams, by topic, each with an answer and a worked solution.'),
     body: crumb(link(examRoot, labels.examPrep)) + '<header class="gradehead"><div><h1>' + esc(labels.title) + '</h1><p class="lead">' +
       esc(labels.count(uniqueQuestionCount)) + '</p></div></header><div class="prose"><p>' +
       collectionLink + ' · ' + link(root + 'de-thi-thu/', mockTitle(lang)) + '</p>' +
@@ -188,7 +190,9 @@ function examBankPages(lang, root, examRoot, journeyUrl, schoolMocks) {
       ? '<h2>' + esc(labels.sources) + '</h2>' + linkList(exam.sources.map((source) => link(source.url, source.title[lang])))
       : '';
     pages.push({
-      suffix: exam.id, title: exam.title[lang], description: labels.count(questionCount(exam)),
+      suffix: exam.id, title: exam.title[lang], description: (lang === 'vi'
+        ? exam.title[lang] + ': ' + labels.count(questionCount(exam)) + ' luyện theo chủ đề, mỗi câu có đáp án và lời giải chi tiết.'
+        : exam.title[lang] + ': ' + labels.count(questionCount(exam)) + ' to practise by topic, each with an answer and a worked solution.'),
       body: crumb(link(root, labels.title)) + '<header class="gradehead"><div><h1>' + esc(exam.title[lang]) +
         '</h1><p class="lead">' + esc(labels.count(questionCount(exam))) + '</p></div></header><div class="prose">' + mockLink + expanded +
         '<h2>' + esc(labels.topics) + '</h2>' + topicLinks(topics.filter(([id]) => !more?.[id])) + sources + '</div>'
@@ -208,7 +212,9 @@ function examBankPages(lang, root, examRoot, journeyUrl, schoolMocks) {
           '</div></details>' + sourceLink + '</div></section>';
       });
       pages.push({
-        suffix: exam.id + '/' + id, title: topic.title[lang], description: exam.title[lang] + ' · ' + labels.count(topic.questions.length),
+        suffix: exam.id + '/' + id, title: topic.title[lang] + ' · ' + exam.title[lang], description: (lang === 'vi'
+          ? exam.title[lang] + ', chủ đề ' + topic.title[lang] + ': ' + labels.count(topic.questions.length) + ' có đáp án và lời giải chi tiết.'
+          : exam.title[lang] + ', ' + topic.title[lang] + ': ' + labels.count(topic.questions.length) + ' with answers and worked solutions.'),
         body: crumb(link(root, labels.title), link(examUrl, exam.title[lang])) +
           '<header class="gradehead"><div><h1>' + esc(topic.title[lang]) + '</h1></div></header><div class="prose">' +
           questions.join('\n') + '</div>'
