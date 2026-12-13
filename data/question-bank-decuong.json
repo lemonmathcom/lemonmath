@@ -2807,6 +2807,46 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "7eb1b36a0befc5793faddb47d22384f8ef3a8a59"
+  },
+  "u5uhc7": {
+   "grade": 7,
+   "title": "Đề giữa học kì 2 Toán 7 năm 2023–2024, Trường THCS Bát Tràng, Hà Nội (mã đề I)",
+   "source": "Trường THCS Bát Tràng",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "342d45fefbe7ed182b0344333070e0f1862acf1e"
+  },
+  "ejkinx": {
+   "grade": 8,
+   "title": "Đề giữa học kì 1 Toán 8 năm 2026–2027, Trường THCS Trường Chinh, TP HCM (mã đề B)",
+   "source": "Trường THCS Trường Chinh",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "de83eca7a7ca0c41d001648a62c3c0e4b8afd29e"
+  },
+  "c6xr3b": {
+   "grade": 8,
+   "title": "Đề cuối học kì 2 Toán 8 năm 2023–2024, Phòng GD&ĐT thành phố Thái Bình, Thái Bình",
+   "source": "Phòng GD&ĐT thành phố Thái Bình",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "a03dda756a23af865f6bc13bdb5d85319e712a57"
+  },
+  "se6nw5": {
+   "grade": 9,
+   "title": "Đề giữa học kì 2 Toán 9 năm 2023–2024, Trường THCS Bát Tràng, Hà Nội",
+   "source": "Trường THCS Bát Tràng",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "8ef3c378ba2edd2f2c696d02d33376595e7e4e39"
+  },
+  "tb3wfh": {
+   "grade": 8,
+   "title": "Đề cuối học kì 1 Toán 8 năm 2024–2025, Trường THCS Phan Đình Giót, Hà Nội",
+   "source": "Trường THCS Phan Đình Giót",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "b3723973a2aee9163315fc167d6a56e76a34f39d"
   }
  },
  "questions": [
@@ -31085,6 +31125,370 @@
    "lesson": "g7/proportions",
    "levels": [
     "VD"
+   ]
+  },
+  {
+   "code": "u5uhc7",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Cho $x, y$ là hai đại lượng tỉ lệ nghịch với nhau, biết $x_1, y_1$ và $x_2, y_2$ là các cặp giá trị tương ứng của chúng. Khẳng định nào sau đây là SAI?",
+   "options": [
+    "$\\frac{y_1}{x_1} = \\frac{y_2}{x_2}$",
+    "$\\frac{x_2}{x_1} = \\frac{y_1}{y_2}$",
+    "$x_1 y_1 = x_2 y_2$",
+    "$\\frac{x_1}{x_2} = \\frac{y_2}{y_1}$"
+   ],
+   "answer": "A",
+   "solution": "Vì $x$ và $y$ là hai đại lượng tỉ lệ nghịch nên ta có tính chất:\n- $x_1 y_1 = x_2 y_2$\n- $\\frac{x_1}{x_2} = \\frac{y_2}{y_1}$ hoặc $\\frac{x_2}{x_1} = \\frac{y_1}{y_2}$\nDo đó khẳng định $\\frac{y_1}{x_1} = \\frac{y_2}{x_2}$ là SAI.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "u5uhc7",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Cho biết $x$ và $y$ là hai đại lượng tỉ lệ nghịch với nhau. Khi $x = -\\frac{1}{2}$ và $y = 8$. Khi đó hệ số tỉ lệ $a$ của $y$ và $x$ là:",
+   "options": [
+    "$a = 4$",
+    "$a = 8$",
+    "$a = -16$",
+    "$a = -4$"
+   ],
+   "answer": "D",
+   "solution": "Vì $x$ và $y$ là hai đại lượng tỉ lệ nghịch nên công thức tổng quát là $y = \\frac{a}{x}$ hay hệ số tỉ lệ $a = x \\cdot y$.\nThay $x = -\\frac{1}{2}$ và $y = 8$ vào ta được: $a = \\left(-\\frac{1}{2}\\right) \\cdot 8 = -4$.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "u5uhc7",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Quan hệ giữa ba cạnh của một tam giác",
+   "variant": false,
+   "prompt": "Ba độ dài nào dưới đây là độ dài ba cạnh của một tam giác?",
+   "options": [
+    "4cm, 7cm, 2cm",
+    "5cm, 3cm, 7cm",
+    "2cm, 4cm, 6cm",
+    "2cm, 13cm, 9cm"
+   ],
+   "answer": "B",
+   "solution": "Áp dụng bất đẳng thức tam giác (tổng hai cạnh bất kỳ luôn lớn hơn cạnh còn lại):\n- Đáp án A: $2 + 4 = 6 < 7$ (loại).\n- Đáp án B: $3 + 5 = 8 > 7$ (thỏa mãn).\n- Đáp án C: $2 + 4 = 6$ (không lớn hơn 6, loại).\n- Đáp án D: $2 + 9 = 11 < 13$ (loại).",
+   "lesson": "g7/triangle-inequality",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "u5uhc7",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ có đường trung tuyến $AM$ và trọng tâm $G$. Khi đó tỉ số $\\frac{AG}{GM}$ bằng:",
+   "options": [
+    "$\\frac{1}{2}$",
+    "2",
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{3}$"
+   ],
+   "answer": "B",
+   "solution": "Theo tính chất trọng tâm của tam giác, khoảng cách từ trọng tâm đến mỗi đỉnh bằng $\\frac{2}{3}$ độ dài đường trung tuyến ứng với đỉnh đó. Do đó $AG = \\frac{2}{3}AM$, suy ra $AG = 2GM$ hay $\\frac{AG}{GM} = 2$.",
+   "lesson": "g7/medians-angle-bisectors",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "u5uhc7",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+   "variant": false,
+   "prompt": "Giao điểm của ba đường phân giác trong một tam giác là",
+   "options": [
+    "Trọng tâm của tam giác đó",
+    "Điểm luôn thuộc một cạnh của tam giác đó",
+    "Điểm cách đều 3 đỉnh của tam giác đó",
+    "Điểm cách đều 3 cạnh của tam giác đó"
+   ],
+   "answer": "D",
+   "solution": "Giao điểm của ba đường phân giác trong một tam giác là điểm cách đều ba cạnh của tam giác đó.",
+   "lesson": "g7/medians-angle-bisectors",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "u5uhc7",
+   "type": "tl",
+   "anchor": "bai-1",
+   "title": "Bài 1",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Tìm $x, y$ biết:\na) $\\frac{x}{-18} = \\frac{20}{36}$\nb) $\\frac{x}{9} = \\frac{y}{8}$ và $x + y = -85$",
+   "options": [],
+   "answer": "a) x = -10; b) x = -45, y = -40",
+   "solution": "a) $\\frac{x}{-18} = \\frac{20}{36} \\Rightarrow x = \\frac{20 \\cdot (-18)}{36} = \\frac{-360}{36} = -10$.\nb) Áp dụng tính chất dãy tỉ số bằng nhau:\n$\\frac{x}{9} = \\frac{y}{8} = \\frac{x + y}{9 + 8} = \\frac{-85}{17} = -5$.\nSuy ra:\n$x = -5 \\cdot 9 = -45$\n$y = -5 \\cdot 8 = -40$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ejkinx",
+   "type": "tl",
+   "anchor": "cau-1a",
+   "title": "Câu 1a",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Thu gọn đơn thức sau: $N = 7xy^3 \\cdot (-4x^2y)$",
+   "options": [],
+   "answer": "$-28x^3y^4$",
+   "solution": "$N = 7xy^3 \\cdot (-4x^2y) = [7 \\cdot (-4)] \\cdot (x \\cdot x^2) \\cdot (y^3 \\cdot y) = -28x^3y^4$",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ejkinx",
+   "type": "tl",
+   "anchor": "cau-1b",
+   "title": "Câu 1b",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Thực hiện phép chia: $(24x^2y^2 + 16x^2y - 32xy^2) : 8xy$",
+   "options": [],
+   "answer": "$3xy + 2x - 4y$",
+   "solution": "$(24x^2y^2 + 16x^2y - 32xy^2) : 8xy = 24x^2y^2 : 8xy + 16x^2y : 8xy - 32xy^2 : 8xy = 3xy + 2x - 4y$",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ejkinx",
+   "type": "tl",
+   "anchor": "cau-1c",
+   "title": "Câu 1c",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Thực hiện phép nhân và thu gọn: $(3x - 2y)(3x + 2y)$",
+   "options": [],
+   "answer": "$9x^2 - 4y^2$",
+   "solution": "Áp dụng hằng đẳng thức hiệu hai bình phương: $(3x - 2y)(3x + 2y) = (3x)^2 - (2y)^2 = 9x^2 - 4y^2$",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ejkinx",
+   "type": "tl",
+   "anchor": "cau-2a",
+   "title": "Câu 2a",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Cho đa thức: $P = 2x^2y - 3xy + 7 + 3x^2y + 5xy$. Thu gọn đa thức $P$.",
+   "options": [],
+   "answer": "$5x^2y + 2xy + 7$",
+   "solution": "$P = 2x^2y - 3xy + 7 + 3x^2y + 5xy = (2x^2y + 3x^2y) + (-3xy + 5xy) + 7 = 5x^2y + 2xy + 7$",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "c6xr3b",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Biểu thức nào sau đây không phải là phân thức đại số?",
+   "options": [
+    "$3x - 4$",
+    "$\\sqrt{3}$",
+    "$\\frac{1 - x}{1 + \\sqrt{x}}$",
+    "$2 + \\frac{3}{x}$"
+   ],
+   "answer": "C",
+   "solution": "Phân thức đại số là một biểu thức có dạng $\\frac{A}{B}$, trong đó $A, B$ là những đa thức và $B \\neq 0$. Biểu thức $\\frac{1 - x}{1 + \\sqrt{x}}$ chứa căn thức ở mẫu, không phải là đa thức nên không phải là phân thức đại số.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "c6xr3b",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phân thức $\\frac{x - 1}{x - 2}$ là:",
+   "options": [
+    "$x \\neq 1$",
+    "$x \\neq 2$",
+    "$x \\neq 1$ và $x \\neq 2$",
+    "$x \\in \\mathbb{R}$"
+   ],
+   "answer": "B",
+   "solution": "Phân thức xác định khi mẫu thức khác 0, tức là $x - 2 \\neq 0 \\Leftrightarrow x \\neq 2$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "c6xr3b",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả rút gọn biểu thức $(x - 1)\\left(1 + \\frac{1}{x - 1}\\right)$ là:",
+   "options": [
+    "$x$",
+    "$x - 1$",
+    "$x - 2$",
+    "$x(x - 1)$"
+   ],
+   "answer": "A",
+   "solution": "Với $x\\ne 1$, ta có $(x-1)\\left(1+\\frac{1}{x-1}\\right)=x-1+1=x$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "c6xr3b",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào sau đây không là phương trình bậc nhất một ẩn?",
+   "options": [
+    "$2x - 2023 = 0$",
+    "$3x = 0$",
+    "$2x + \\sqrt{3} = 0$",
+    "$(x - 2)(x + 2) = 0$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình $(x - 2)(x + 2) = 0 \\Leftrightarrow x^2 - 4 = 0$ là phương trình bậc hai một ẩn, không phải phương trình bậc nhất một ẩn.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "c6xr3b",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Cho $\\triangle ABC \\sim \\triangle DEF$ theo tỷ số đồng dạng bằng $\\sqrt{3}$. Khi đó $\\triangle DEF \\sim \\triangle ABC$ theo tỷ số đồng dạng là:",
+   "options": [
+    "$\\sqrt{3}$",
+    "$\\frac{1}{\\sqrt{3}}$",
+    "$\\frac{1}{3}$",
+    "$3$"
+   ],
+   "answer": "B",
+   "solution": "Nếu $\\triangle ABC \\sim \\triangle DEF$ theo tỷ số $k = \\sqrt{3}$ thì $\\triangle DEF \\sim \\triangle ABC$ theo tỷ số $\\frac{1}{k} = \\frac{1}{\\sqrt{3}}$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "c6xr3b",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Cho hình chóp tam giác đều $S.ABC$ có cạnh đáy bằng $4\\text{cm}$, độ dài trung đoạn bằng $5\\text{cm}$. Diện tích xung quanh của hình chóp là:",
+   "options": [
+    "$60\\text{cm}^2$",
+    "$20\\text{cm}^2$",
+    "$30\\text{cm}^2$",
+    "$15\\text{cm}^2$"
+   ],
+   "answer": "C",
+   "solution": "Chu vi đáy của hình chóp tam giác đều là: $C = 4 \\cdot 3 = 12\\text{cm}$. Diện tích xung quanh là: $S_{xq} = \\frac{1}{2} \\cdot C \\cdot d = \\frac{1}{2} \\cdot 12 \\cdot 5 = 30\\text{cm}^2$.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "c6xr3b",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số",
+   "variant": false,
+   "prompt": "Đội văn nghệ khối 8 của một trường có 3 học sinh nam lớp 8A, 3 học sinh nữ lớp 8B, 1 học sinh nam lớp 8C và 2 học sinh nữ lớp 8C. Chọn ngẫu nhiên 1 học sinh trong đội văn nghệ khối 8 để tham gia chương trình văn nghệ của nhà trường. Số kết quả có thể là:",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": "D",
+   "solution": "Tổng số học sinh trong đội văn nghệ khối 8 là: $3 + 3 + 1 + 2 = 9$ học sinh. Do đó số kết quả có thể khi chọn ngẫu nhiên 1 học sinh là 9.",
+   "lesson": "g8/possible-favourable-outcomes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "se6nw5",
+   "type": "tl",
+   "anchor": "cau-1b",
+   "title": "Câu 1b",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình $4x^2 - 3x - 1 = 0$",
+   "options": [],
+   "answer": "x = 1 hoặc x = -1/4",
+   "solution": "Phương trình $4x^2 - 3x - 1 = 0$ có các hệ số $a = 4, b = -3, c = -1$.\nVì $a + b + c = 4 + (-3) + (-1) = 0$ nên phương trình có hai nghiệm phân biệt:\n$x_1 = 1$\n$x_2 = \\frac{c}{a} = -\\frac{1}{4}$.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "tb3wfh",
+   "type": "tl",
+   "anchor": "bai-5",
+   "title": "Bài 5",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Một miếng đất hình chữ nhật có chiều dài bằng $20\\text{ m}$, chiều rộng bằng nửa chiều dài. Người ta giảm chiều dài đi $x\\text{ (m)}$ và tăng chiều rộng thêm $x\\text{ (m)}$. Tìm $x$ để diện tích miếng đất thu được là lớn nhất.",
+   "options": [],
+   "answer": "$x = 5$",
+   "solution": "Chiều rộng ban đầu là $20 : 2 = 10\\text{ (m)}$.\nChiều dài mới là $20 - x\\text{ (m)}$.\nChiều rộng mới là $10 + x\\text{ (m)}$.\nDiện tích miếng đất mới là: $S = (20 - x)(10 + x) = 200 + 20x - 10x - x^2 = -x^2 + 10x + 200 = -(x - 5)^2 + 225$.\nVì $-(x - 5)^2 \\le 0$ với mọi $x$, nên $S \\le 225$.\nDấu \"=\" xảy ra khi $x - 5 = 0 \\Leftrightarrow x = 5$.\nVậy $x = 5\\text{ m}$ thì diện tích lớn nhất bằng $225\\text{ m}^2$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "VDC"
    ]
   }
  ]
