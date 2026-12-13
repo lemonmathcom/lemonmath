@@ -27,7 +27,8 @@ bucket_name = "lemonmath-assets"
 # 19:17 UTC = 02:17 in Vietnam: archive report data and remove expired work, reports and sessions.
 # 19:47 UTC = 02:47 in Vietnam: accounts unused for two years (e-mail, then removal) and live rooms nobody closed.
 [triggers]
-crons = ["17 19 * * *", "47 19 * * *"]
+# 01:07 UTC = 08:07 in Vietnam: the next batch of a mail about new materials, if one is still going out.
+crons = ["17 19 * * *", "47 19 * * *", "7 1 * * *"]
 
 [observability]
 enabled = true

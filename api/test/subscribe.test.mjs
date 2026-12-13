@@ -2,6 +2,7 @@
 // Double opt-in through the site page, the same answer for any address, unsubscribe deletes the row,
 // unconfirmed addresses go after 7 days, a daily cap keeps Resend's allowance for teachers.
 import assert from 'node:assert/strict';
+import { createHmac } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import test from 'node:test';
@@ -102,4 +103,88 @@ test('unconfirmed addresses go after 7 days; limits per network and per day', as
   const busy = await f.call('/v1/subscribe', { email: 'late@example.com', agree: true }, '8.8.8.8');
   assert.equal(busy.error, 'mail_busy');
   assert.equal(f.sql.prepare("SELECT count(*) AS n FROM subscribers WHERE email = 'late@example.com'").get().n, 0);
+});
+
+// ---------------------------------------------------------------- mails about new materials (the owner's workflow)
+const KEY = 'k'.repeat(40);
+async function admin(f, body, key = KEY) {
+  const r = await worker.fetch(new Request('https://api.invalid/v1/admin/newsletter', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + key }, body: JSON.stringify(body) }), f.env, {});
+  return Object.assign({ status: r.status }, await r.json());
+}
+const hm = (f, s) => createHmac('sha256', f.env.PEPPER).update(s).digest('hex');
+function addSubs(f, list, at) {
+  for (const [email, lang, grade, confirmed] of list) {
+    const leave = hm(f, 'sub:' + hm(f, 'subleave:' + email).slice(0, 24));
+    f.sql.prepare("INSERT INTO subscribers (email, lang, grade, token, leave_token, consent_ver, consent_at, confirmed_at, created_at) VALUES (?, ?, ?, ?, ?, '2026-12-13', ?, ?, ?)")
+      .run(email, lang, grade, 't' + email, leave, at, confirmed ? at : null, at);
+  }
+}
+function mockBatch(t, batches) {
+  t.mock.method(globalThis, 'fetch', async (url, init) => { if (String(url).endsWith('/emails/batch')) batches.push(JSON.parse(init.body)); return new Response('{}', { status: 200 }); });
+}
+const MAIL = { ref: '2026-12-20-on-tap.md', subject_vi: 'Tài liệu mới', body_vi: 'Trang ôn tập mới: https://lemonmath.com/vi/lop-7/.', subject_en: 'New materials', body_en: 'New review page: https://lemonmath.com/grade-7/.' };
+
+test('only the workflow key opens the newsletter tool; count and test send nothing to the list', async (t) => {
+  t.mock.method(Date, 'now', () => NOW);
+  const f = fixture({ NEWSLETTER_KEY: KEY }), batches = []; mockBatch(t, batches);
+  addSubs(f, [['a@example.com', 'vi', 7, true], ['b@example.com', 'en', null, true], ['c@example.com', 'vi', 9, true], ['p@example.com', 'vi', null, false]], NOW - DAY);
+  assert.equal((await admin(f, { mode: 'count' }, 'wrong'.repeat(8))).status, 404);
+  assert.equal((await admin(fixture(), { mode: 'count' })).status, 404);   // no key set: the tool does not exist
+  const c = await admin(f, { mode: 'count' });
+  assert.deepEqual(c.reach, { vi: 2, en: 1 });
+  assert.equal(c.pending, 1);
+  assert.deepEqual((await admin(f, { mode: 'count', grade: 7 })).reach, { vi: 1, en: 1 });   // grade 7 and "any grade"
+  const tst = await admin(f, Object.assign({ mode: 'test', to: 'owner@example.com' }, MAIL));
+  assert.equal(tst.test, 2);
+  assert.equal(batches.length, 1);
+  assert.deepEqual(batches[0].map((m) => m.to[0]), ['owner@example.com', 'owner@example.com']);
+  assert.equal(batches[0][1].subject, 'New materials');
+  assert.match(batches[0][0].text, /#leave=[0-9a-f]{24}$/);
+  assert.match(batches[0][0].html, /<a href="https:\/\/lemonmath\.com\/vi\/lop-7\/">/);
+  assert.equal(batches[0][0].reply_to, 'support@lemonmath.com');
+  assert.equal(f.sql.prepare('SELECT count(*) AS n FROM newsletters').get().n, 0);
+});
+
+test('send reaches each confirmed sign-up once, in their language, with a working stop link', async (t) => {
+  t.mock.method(Date, 'now', () => NOW);
+  const f = fixture({ NEWSLETTER_KEY: KEY }), batches = []; mockBatch(t, batches);
+  addSubs(f, [['a@example.com', 'vi', 7, true], ['b@example.com', 'en', null, true], ['p@example.com', 'vi', null, false]], NOW - DAY);
+  const r = await admin(f, Object.assign({ mode: 'send' }, MAIL));
+  assert.equal(r.sent, 2);
+  assert.equal(r.left, 0);
+  const sent = Object.fromEntries(batches[0].map((m) => [m.to[0], m]));
+  assert.deepEqual(Object.keys(sent).sort(), ['a@example.com', 'b@example.com']);
+  assert.equal(sent['b@example.com'].subject, 'New materials');
+  assert.match(sent['a@example.com'].text, /lemonmath\.com\/vi\/nhan-tai-lieu\/#leave=/);
+  assert.ok(f.sql.prepare('SELECT done_at FROM newsletters').get().done_at);
+  assert.equal(f.sql.prepare('SELECT count(*) AS n FROM newsletter_sent').get().n, 0, 'who got it is forgotten once done');
+  // the same file again sends nothing
+  assert.equal((await admin(f, Object.assign({ mode: 'send' }, MAIL))).already, true);
+  assert.equal(batches.length, 1);
+  // the stop link in the mail works
+  const key = sent['a@example.com'].text.match(/#leave=([0-9a-f]{24})$/)[1];
+  assert.equal((await f.call('/v1/subscribe/leave', { t: key })).ok, true);
+  assert.equal(f.sql.prepare("SELECT count(*) AS n FROM subscribers WHERE email = 'a@example.com'").get().n, 0);
+});
+
+test('a long list goes out in batches within the daily allowance; the morning cron sends the rest', async (t) => {
+  let now = NOW; t.mock.method(Date, 'now', () => now);
+  const f = fixture({ NEWSLETTER_KEY: KEY }), batches = []; mockBatch(t, batches);
+  addSubs(f, Array.from({ length: 120 }, (_, i) => ['s' + i + '@example.com', 'vi', null, true]), NOW - DAY);
+  const first = await admin(f, Object.assign({ mode: 'send' }, MAIL));
+  assert.equal(first.sent, 50);
+  now += DAY / 2;   // 50 mails in the last day: room for 15 more (90 less 25 kept free)
+  await worker.scheduled({ cron: '7 1 * * *' }, f.env, { waitUntil: async (p) => p });
+  await new Promise((r) => setTimeout(r, 10));
+  assert.equal(batches[1].length, 15);
+  now += DAY + 1;
+  const jobs = []; await worker.scheduled({ cron: '7 1 * * *' }, f.env, { waitUntil: (p) => jobs.push(p) }); await Promise.all(jobs);
+  assert.equal(batches[2].length, 50);
+  now += DAY + 1;
+  const jobs2 = []; await worker.scheduled({ cron: '7 1 * * *' }, f.env, { waitUntil: (p) => jobs2.push(p) }); await Promise.all(jobs2);
+  assert.equal(batches[3].length, 5);
+  const all = batches.flat().map((m) => m.to[0]);
+  assert.equal(all.length, 120);
+  assert.equal(new Set(all).size, 120, 'nobody gets it twice');
+  assert.ok(f.sql.prepare('SELECT done_at FROM newsletters').get().done_at);
 });

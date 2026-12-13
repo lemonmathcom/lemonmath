@@ -57,6 +57,9 @@ const CONSENT_VER = '2026-12-09';
 // New-materials mail list (13/12/2026): consent text version, confirmation mails a day (the rest of the Resend
 // allowance stays for teachers' codes), sign-ups a day from one network, one confirmation mail an hour per address.
 const SUB_CONSENT_VER = '2026-12-13', SUB_MAIL_PER_DAY = 30, SUB_PER_IP = 10, SUB_RESEND = 60 * MIN, SUB_PENDING = 7 * DAY;
+// Mails about new materials go out in batches: at most NEWS_BATCH per run (one Resend batch call), and only while the
+// day's mail count leaves NEWS_RESERVE free for teachers' codes and confirmation mails.
+const NEWS_BATCH = 50, NEWS_RESERVE = 25, NEWS_CRON = '7 1 * * *';
 const IDLE_TEACHER = 730 * DAY, IDLE_WARN = 30 * DAY;   // unused for 2 years: e-mail, then removal 30 days later
 const LIVE_KEEP = 12 * 60 * MIN;   // live rooms registered more than 12 hours ago are deleted from Firebase
 
@@ -80,7 +83,8 @@ export default {
     return res;
   },
   // Two crons, so each run stays within the free plan's per-run limits: the classroom tidy-up, then accounts and rooms.
-  async scheduled(event, env, ctx) { ctx.waitUntil(event.cron === '47 19 * * *' ? tidyPrivacy(env, ctx) : cleanup(env)); }
+  // A third, in the morning, sends the next batch of a mail about new materials (newsletterBatch).
+  async scheduled(event, env, ctx) { ctx.waitUntil(event.cron === NEWS_CRON ? newsletterBatch(env) : event.cron === '47 19 * * *' ? tidyPrivacy(env, ctx) : cleanup(env)); }
 };
 
 function corsHeaders(env, origin) {
@@ -142,6 +146,7 @@ async function route(req, env, ctx) {
     if (b === 'confirm') return subscribeConfirm(req, env);
     if (b === 'leave') return subscribeLeave(req, env);
   }
+  if (a === 'admin' && b === 'newsletter' && !c && m === 'POST') return newsletterAdmin(req, env);
   if (a === 'info' && !b && m === 'GET') return json({ email: !!env.RESEND_API_KEY, google: googleClientId(env), now: Date.now() });
   if (a === 'student-report' && !b && m === 'POST') return studentReport(req, env);
   if (a === 'student-report' && b === 'lookup' && !c && m === 'POST') return studentReportLookup(req, env);
@@ -1249,8 +1254,91 @@ async function subscribeConfirm(req, env) {
 }
 async function subscribeLeave(req, env) {
   const { token } = await subscriber(req, env);
-  await env.DB.prepare('DELETE FROM subscribers WHERE leave_token = ?').bind(token).run();
+  const gone = await env.DB.prepare('DELETE FROM subscribers WHERE leave_token = ? RETURNING email').bind(token).first();
+  if (gone) await env.DB.prepare('DELETE FROM newsletter_sent WHERE email = ?').bind(gone.email).run();
   return json({ ok: true, now: Date.now() });   // the same answer when the address was already gone
+}
+
+/* The owner's mail about new materials, started by the "Send new-materials email" workflow
+   (.github/workflows/newsletter.yml, tools/newsletter.js), which sets a fresh NEWSLETTER_KEY secret for each run and
+   replaces it when done. mode "count": how many confirmed sign-ups it would reach; "test": the mail to one address only;
+   "send": record the mail (once per ref) and send the first batch; the morning cron sends the rest, day by day. */
+const NEWS_FOOT = {
+  vi: (page, key) => '\n\n--\nBạn nhận thư này vì đã đăng ký nhận tài liệu mới ở lemonmath.com. Muốn thôi nhận, mở liên kết này: ' + page + '#leave=' + key,
+  en: (page, key) => '\n\n--\nYou get this mail because you signed up for new materials at lemonmath.com. To stop, open this link: ' + page + '#leave=' + key
+};
+async function newsletterMail(env, n, sub) {
+  const en = sub.lang === 'en' && n.subject_en && n.body_en, lang = en ? 'en' : 'vi';
+  return { to: sub.email, subject: en ? n.subject_en : n.subject_vi, text: (en ? n.body_en : n.body_vi) + NEWS_FOOT[lang](subPage(env, lang), await subLeaveKey(env, sub.email)) };
+}
+const linkify = (t) => escH(t).replace(/https:\/\/[^\s<]+[^\s<.,;:!?)]/g, (u) => '<a href="' + u + '">' + u + '</a>').replace(/\n/g, '<br>');
+async function resendBatch(env, mails) {
+  const from = env.MAIL_FROM || 'Lemonmath <khong-tra-loi@lemonmath.com>';
+  const r = await fetch('https://api.resend.com/emails/batch', {
+    method: 'POST', headers: { Authorization: 'Bearer ' + env.RESEND_API_KEY, 'Content-Type': 'application/json' },
+    body: JSON.stringify(mails.map((x) => ({ from, to: [x.to], reply_to: 'support@lemonmath.com', subject: x.subject, text: x.text, html: '<div style="font:16px/1.6 sans-serif">' + linkify(x.text) + '</div>' })))
+  });
+  if (!r.ok) { console.error('resend batch ' + r.status + ' ' + (await r.text()).slice(0, 300)); return false; }
+  return true;
+}
+const newsAudience = "FROM subscribers s WHERE s.confirmed_at IS NOT NULL AND s.confirmed_at <= ? AND (? IS NULL OR s.grade IS NULL OR s.grade = ?)";
+/* One batch of an unfinished mail (the oldest first); returns { sent, left }. */
+async function newsletterBatch(env) {
+  const n = await env.DB.prepare('SELECT * FROM newsletters WHERE done_at IS NULL ORDER BY id LIMIT 1').first();
+  if (!n || !env.RESEND_API_KEY) return { sent: 0, left: 0 };
+  const now = Date.now(), day = await env.DB.prepare('SELECT count(*) AS n FROM mail_log WHERE at > ?').bind(now - DAY).first();
+  const room = Math.min(NEWS_BATCH, MAIL_PER_DAY - NEWS_RESERVE - day.n);
+  const all = (await env.DB.prepare('SELECT s.email, s.lang ' + newsAudience + ' AND NOT EXISTS (SELECT 1 FROM newsletter_sent x WHERE x.newsletter_id = ? AND x.email = s.email) ORDER BY s.confirmed_at LIMIT ?')
+    .bind(n.created_at, n.grade, n.grade, n.id, NEWS_BATCH + 1).all()).results;
+  if (!all.length) {
+    await env.DB.batch([env.DB.prepare('UPDATE newsletters SET done_at = ? WHERE id = ?').bind(now, n.id), env.DB.prepare('DELETE FROM newsletter_sent WHERE newsletter_id = ?').bind(n.id)]);
+    return { sent: 0, left: 0 };
+  }
+  if (room <= 0) return { sent: 0, left: all.length };
+  const batch = all.slice(0, room), mails = [];
+  for (const sub of batch) mails.push(await newsletterMail(env, n, sub));
+  if (!await resendBatch(env, mails)) return { sent: 0, left: all.length, error: 'resend' };
+  const marks = batch.map(() => '(?, ?, ?)').join(', '), logs = batch.map(() => "('news', ?)").join(', ');
+  await env.DB.batch([
+    env.DB.prepare('INSERT OR IGNORE INTO newsletter_sent (newsletter_id, email, at) VALUES ' + marks).bind(...batch.flatMap((x) => [n.id, x.email, now])),
+    env.DB.prepare('INSERT INTO mail_log (kind, at) VALUES ' + logs).bind(...batch.map(() => now))
+  ]);
+  const left = all.length - batch.length;
+  if (!left && all.length <= NEWS_BATCH) {
+    await env.DB.batch([env.DB.prepare('UPDATE newsletters SET done_at = ? WHERE id = ?').bind(now, n.id), env.DB.prepare('DELETE FROM newsletter_sent WHERE newsletter_id = ?').bind(n.id)]);
+  }
+  return { sent: batch.length, left };
+}
+async function newsletterAdmin(req, env) {
+  const auth = String(req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
+  if (!env.NEWSLETTER_KEY || String(env.NEWSLETTER_KEY).length < 32 || !same(auth, String(env.NEWSLETTER_KEY))) fail(404, 'not_found');
+  const b = await readBody(req, 100e3), now = Date.now(), mode = b.mode;
+  const ref = clean(b.ref, 120), g = Number(b.grade), grade = Number.isInteger(g) && g >= 1 && g <= 12 ? g : null;
+  const n = { ref, grade, subject_vi: clean(b.subject_vi, 150), body_vi: String(b.body_vi || '').trim().slice(0, 20000), subject_en: clean(b.subject_en, 150) || null, body_en: String(b.body_en || '').trim().slice(0, 20000) || null, created_at: now };
+  const counts = (await env.DB.prepare("SELECT s.lang, count(*) AS n " + newsAudience + " GROUP BY s.lang").bind(now, grade, grade).all()).results;
+  const reach = { vi: 0, en: 0 }; counts.forEach((r) => { reach[r.lang === 'en' ? 'en' : 'vi'] += r.n; });
+  if (mode === 'count') {
+    const pending = (await env.DB.prepare('SELECT count(*) AS n FROM subscribers WHERE confirmed_at IS NULL').first()).n;
+    return json({ ok: true, reach, pending, now });
+  }
+  if (!ref || !n.subject_vi || !n.body_vi) fail(400, 'need_content');
+  if (!env.RESEND_API_KEY) fail(503, 'email_off');
+  if (mode === 'test') {
+    const to = normEmail(b.to);
+    if (!isEmail(to)) fail(400, 'bad_email');
+    const mails = [await newsletterMail(env, n, { email: to, lang: 'vi' })];
+    if (n.subject_en && n.body_en) mails.push(await newsletterMail(env, n, { email: to, lang: 'en' }));
+    if (!await resendBatch(env, mails)) fail(502, 'resend');
+    await env.DB.prepare('INSERT INTO mail_log (kind, at) VALUES ' + mails.map(() => "('news-test', ?)").join(', ')).bind(...mails.map(() => now)).run();
+    return json({ ok: true, test: mails.length, reach, now });
+  }
+  if (mode !== 'send') fail(400, 'bad_mode');
+  const old = await env.DB.prepare('SELECT id, done_at FROM newsletters WHERE ref = ?').bind(ref).first();
+  if (old && old.done_at) return json({ ok: true, already: true, now });
+  if (!old) await env.DB.prepare('INSERT INTO newsletters (ref, subject_vi, body_vi, subject_en, body_en, grade, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)')
+    .bind(ref, n.subject_vi, n.body_vi, n.subject_en, n.body_en, grade, now).run();
+  const r = await newsletterBatch(env);
+  return json(Object.assign({ ok: true, continued: !!old, reach }, r, { now }));
 }
 
 /* Forgot password, by e-mail: always answers the same, whether or not the address has an account. */
@@ -2286,4 +2374,4 @@ async function tidyPrivacy(env, ctx) {
   if (done.length) await env.DB.prepare('DELETE FROM live_rooms WHERE code IN (' + done.map(() => '?').join(', ') + ')').bind(...done).run();
 }
 
-export const _test = { CONSENT_VER, subLeaveKey, shortName, privateBits, cleanStats, weekOf, vnDay, cleanDoc, mergeDocs, mark, makeFrame, toCanon, toDisp, studentItems, pts, nickOf, cleanNames };
+export const _test = { CONSENT_VER, subLeaveKey, linkify, shortName, privateBits, cleanStats, weekOf, vnDay, cleanDoc, mergeDocs, mark, makeFrame, toCanon, toDisp, studentItems, pts, nickOf, cleanNames };
