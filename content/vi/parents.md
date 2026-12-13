@@ -14,6 +14,8 @@ Dành 15 phút mỗi ngày để cùng con đọc một ví dụ, rồi để co
 
 Khi con làm sai, bạn đừng vội chỉ đáp án. Sai là một phần rất bình thường của việc học. Mỗi bài có mục **Những lỗi hay gặp**: bạn cùng con đọc và hỏi con xem mình có mắc lỗi nào trong đó không. Lỗi con tự tìm ra, con sẽ nhớ lâu hơn nhiều so với lỗi được người khác sửa giúp.
 
+[[parent-articles]]
+
 ## Đọc lời nhận xét sau bài kiểm tra cùng con
 
 Cuối mỗi bài có một bài kiểm tra mini. Con nộp bài là trang chấm ngay và hiện mức điểm, lời nhận xét, những câu cần xem lại và việc nên làm tiếp. Dưới lời nhận xét có một dòng gợi ý dành riêng cho bố mẹ.

@@ -392,11 +392,12 @@ const ANALYTICS = (function () {
 function resolveLinks(html, dir, lang, where) {
   const assetsPrefix = px.relative(dir || '.', 'assets') + '/';
   html = html.replace(/(src|href)="\/?assets\//g, (m, attr) => attr + '="' + assetsPrefix);
-  return html.replace(/href="(lesson|grade|exam):([^"]*)"/g, (m, kind, id) => {
+  return html.replace(/href="(lesson|grade|exam|review):([^"]*)"/g, (m, kind, id) => {
     let target;
     if (kind === 'lesson' && byId[id] && lessons.indexOf(byId[id]) !== -1) target = lessonDir(lang, byId[id]);
     if (kind === 'grade') { const g = grades.find((x) => String(x.n) === id); if (g) target = gradeDir(lang, g); }
     if (kind === 'exam') { const e = exams.find((x) => x.id === id); if (id === '') target = examsDir(lang); else if (e) target = examTarget(lang, e); }
+    if (kind === 'review') { const ch = [].concat(...grades.map((x) => x.chapters)).find((c) => c.id === id); if (ch && hasReview(ch)) target = reviewDir(lang, ch); }
     if (target === undefined) {
       fail(where + ': liên kết "' + kind + ':' + id + '" trỏ tới trang không tồn tại.');
       return 'href="#"';
@@ -1086,10 +1087,80 @@ function aboutPage(lang, page, dirFn) {
   const T = UI[lang], d = dirFn(lang), alt = dirFn(other(lang));
   const family = dirFn === parentsDir && API_URL;
   const dashboard = family ? '<section id="pa-app" class="pa-panel" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-journey="' + relDir(d, journeyDir(lang)) + '" aria-label="' + (lang === 'vi' ? 'Bảng theo dõi của gia đình' : 'Family learning dashboard') + '"><noscript><p>' + esc(T.noJs) + '</p></noscript></section>' : '';
-  const body = '<article class="lesson about"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + dashboard + pageActions(lang, d) + '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'about').replace('<p>[[contact]]</p>', () => contactBlock(lang)) + '\n</div></article>';
+  const body = '<article class="lesson about"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + dashboard + pageActions(lang, d) + '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'about').replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family,
     styles: family ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js'] : [],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
+}
+
+/*
+ * Articles for parents (13/12/2026): content/<lang>/parent-articles/<id>.md, one file per article with the same <id> in
+ * both languages. Frontmatter: title, seotitle, description, slug (the address in that language, under the parents
+ * page: /vi/phu-huynh/<slug>/, /parents/<slug>/), order (position in the list), date (YYYY-MM-DD, first published).
+ * The parents page lists them where it says [[parent-articles]], together with the printable guide for parents
+ * (assets/guides/, made by tools/guide/make_guide.py). Each article ends with the guide and the other articles.
+ */
+const GUIDE_PDF = { vi: 'assets/guides/cam-nang-dong-hanh-cung-con-hoc-toan.pdf', en: 'assets/guides/parents-guide-to-maths-at-home.pdf' };
+const PARENT_ARTICLES = { vi: [], en: [] };
+function loadParentArticles() {
+  const ids = {};
+  LANGS.forEach((lang) => {
+    const dir = path.join(ROOT, 'content', lang, 'parent-articles');
+    if (!fs.existsSync(dir)) return;
+    fs.readdirSync(dir).filter((f) => f.endsWith('.md')).forEach((f) => { (ids[f] = ids[f] || []).push(lang); });
+  });
+  Object.keys(ids).forEach((f) => {
+    if (ids[f].length !== LANGS.length) { fail('content/*/parent-articles/' + f + ': cần có đủ bản ở cả hai ngôn ngữ.'); return; }
+    const pages = {};
+    LANGS.forEach((lang) => {
+      const rel = 'content/' + lang + '/parent-articles/' + f;
+      const { meta, body } = parseFront(fs.readFileSync(path.join(ROOT, rel), 'utf8'), rel);
+      if (!meta.title || !meta.slug || !/^[a-z0-9-]+$/.test(meta.slug)) { fail(rel + ': cần "title" và "slug" (chữ thường, số, gạch nối).'); return; }
+      try {
+        pages[lang] = { id: f.replace(/\.md$/, ''), meta, rel, words: body.split(/\s+/).length, order: Number(meta.order) || 99,
+          rendered: render(body, { marked, katex, lang, warn: (m) => warn(rel + ': ' + m) }), modified: isoDay(gitDate(rel)) };
+      } catch (e) { fail(rel + ': ' + e.message); }
+    });
+    if (LANGS.every((l) => pages[l])) LANGS.forEach((l) => { pages[l].pair = pages; PARENT_ARTICLES[l].push(pages[l]); });
+  });
+  LANGS.forEach((l) => PARENT_ARTICLES[l].sort((a, b) => a.order - b.order || a.id.localeCompare(b.id)));
+}
+const articleDir = (lang, a) => px.join(parentsDir(lang), a.meta.slug);
+const PA_TEXT = {
+  vi: { listH: 'Bài viết cho bố mẹ', listP: 'Mỗi bài trả lời một câu hỏi bố mẹ hay gặp khi kèm con học Toán, dựa trên nghiên cứu có nguồn rõ ràng.',
+    guideH: 'Cẩm nang “Đồng hành cùng con học Toán”', guideP: '4 trang A4, in hai mặt trên 2 tờ giấy: nếp 15 phút mỗi ngày, câu hỏi gợi mở khi con bí bài, lời khen đúng cách, lịch ôn và bảng theo dõi tuần.',
+    guideBtn: 'Tải cẩm nang (PDF)', moreH: 'Bố mẹ đọc thêm', back: 'Tất cả bài viết cho bố mẹ', mins: (n) => n + ' phút đọc', by: 'Lemonmath' },
+  en: { listH: 'Articles for parents', listP: 'Each article answers one question parents often have when helping with maths at home, built on research with clear sources.',
+    guideH: 'The guide “Maths at home with your child”', guideP: '4 A4 pages, two sheets printed on both sides: a 15-minute daily habit, questions to ask when your child is stuck, praise that helps, a review schedule and a weekly tracker.',
+    guideBtn: 'Download the guide (PDF)', moreH: 'More for parents', back: 'All articles for parents', mins: (n) => n + ' min read', by: 'Lemonmath' }
+};
+function guideCard(lang, d) {
+  const P = PA_TEXT[lang];
+  return '<div class="par-guide"><span class="par-guide-ic" aria-hidden="true">📘</span><div><h3>' + esc(P.guideH) + '</h3><p>' + esc(P.guideP) + '</p>' +
+    '<p><a class="btn" href="' + esc(relFile(d, GUIDE_PDF[lang])) + '" download>⬇ ' + esc(P.guideBtn) + '</a></p></div></div>\n';
+}
+function articleList(lang, d, skip) {
+  const P = PA_TEXT[lang];
+  return '<ul class="par-list">' + PARENT_ARTICLES[lang].filter((a) => a !== skip).map((a) =>
+    '<li><a href="' + relDir(d, articleDir(lang, a)) + '"><b>' + esc(a.meta.title) + '</b><span>' + esc(a.meta.description || '') + '</span><small>' + esc(P.mins(Math.max(3, Math.round(a.words / 220)))) + '</small></a></li>').join('') + '</ul>\n';
+}
+function parentArticlesBlock(lang, d) {
+  const P = PA_TEXT[lang];
+  return '<section class="par-articles" id="bai-viet"><h2>' + esc(P.listH) + '</h2><p>' + esc(P.listP) + '</p>' + guideCard(lang, d) + articleList(lang, d) + '</section>';
+}
+function parentArticlePage(lang, a) {
+  const T = UI[lang], P = PA_TEXT[lang], d = articleDir(lang, a), alt = articleDir(other(lang), a.pair[other(lang)]), pd = parentsDir(lang);
+  const meta = a.meta, date = meta.date || a.modified;
+  const dateText = date ? new Date(date + 'T00:00:00Z').toLocaleDateString(LANG[lang].locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
+  const body = '<article class="lesson about par-article"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, pd) + '">' + esc(T.parents) + '</a></nav>\n' +
+    '<h1>' + esc(meta.title) + '</h1>\n<p class="par-meta">' + esc(P.by) + (dateText ? ' · ' + esc(dateText) : '') + ' · ' + esc(P.mins(Math.max(3, Math.round(a.words / 220)))) + '</p>\n' + pageActions(lang, d) +
+    '<div class="prose">\n' + resolveLinks(a.rendered.html, d, lang, a.rel) + '\n</div>\n' +
+    '<section class="par-more"><h2>' + esc(P.moreH) + '</h2>' + guideCard(lang, d) + articleList(lang, d, a) + '<p><a href="' + relDir(d, pd) + '#bai-viet">← ' + esc(P.back) + '</a></p></section></article>';
+  const article = { '@context': 'https://schema.org', '@type': 'Article', headline: meta.title, description: meta.description, inLanguage: LANG[lang].htmlLang,
+    datePublished: date || undefined, dateModified: a.modified || date || undefined, mainEntityOfPage: abs(d),
+    author: { '@type': 'Organization', name: site.name, url: site.url }, publisher: { '@type': 'Organization', name: site.name, url: site.url } };
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || (meta.title + ' | ' + site.name), description: meta.description, body, ogType: 'article',
+    jsonld: [article, crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.parents, url: abs(pd) }, { name: meta.title, url: abs(d) }])] }), a.modified || date);
 }
 
 /*
@@ -1880,6 +1951,7 @@ async function main() {
   const about = {}, privacy = {}, terms = {}, contact = {}, aiGuide = {};
   const paper = {}, parents = {}, week = {}, teach = {}, offline = {};
   LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); aiGuide[l] = loadPage(l, 'learning-with-ai'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
+  loadParentArticles();
   const examsIntro = {};
   LANGS.forEach((l) => { examsIntro[l] = loadPage(l, 'exams'); });
   LANGS.forEach((l) => { const m = teach[l] && /<h2 id="([^"]+)"[^>]*>[^<]*(trực tiếp|live)/i.exec(teach[l].rendered.html); TEACH_LIVE[l] = m ? m[1] : 'tq-app'; });
@@ -1929,7 +2001,7 @@ async function main() {
     if (contact[lang]) aboutPage(lang, contact[lang], contactDir);
     if (aiGuide[lang]) aboutPage(lang, aiGuide[lang], aiDir);
     if (paper[lang]) aboutPage(lang, paper[lang], paperDir);
-    if (parents[lang]) aboutPage(lang, parents[lang], parentsDir);
+    if (parents[lang]) { aboutPage(lang, parents[lang], parentsDir); PARENT_ARTICLES[lang].forEach((a) => parentArticlePage(lang, a)); }
     if (week[lang]) aboutPage(lang, week[lang], weekDir);
     if (teach[lang]) teachersPage(lang, teach[lang], localizedBank);
     if (teach[lang] && LIVE_DB) joinPage(lang);

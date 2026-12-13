@@ -14,6 +14,8 @@ Spend 15 minutes a day reading a worked example with your child, then let them t
 
 When your child gets something wrong, try not to rush to the answer. Mistakes are a normal part of learning. Every lesson has a **Mistakes to watch out for** box: read it together and ask whether they made one of those mistakes. A mistake a child finds for themselves stays with them far longer than one someone else corrects.
 
+[[parent-articles]]
+
 ## Read the feedback after a test together
 
 Every lesson ends with a mini test. It is marked the moment your child submits, and the page shows the level, a remark, the questions to look at again and what to do next. Under the feedback there is one line of advice just for parents.

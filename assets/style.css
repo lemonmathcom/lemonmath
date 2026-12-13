@@ -1721,3 +1721,20 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 
 .pack-link{margin:-.5rem 0 1.25rem}.pack-link small{display:block;color:var(--muted)}
 @media print{.pack-link{display:none}}
+
+/* Articles for parents and the printable guide (parents page, /vi/phu-huynh/<bài>/, 13/12/2026) */
+.par-meta { margin: -.4em 0 1em; color: var(--muted); font-size: .95rem; }
+.par-guide { display: flex; gap: 16px; align-items: flex-start; margin: 1.2em 0; padding: 18px 20px; border: 2px solid var(--line); border-radius: 18px; background: var(--surface2); }
+.par-guide-ic { font-size: 2.2rem; line-height: 1; }
+.par-guide h3 { margin: 0 0 .3em; font-size: 1.1rem; }
+.par-guide p { margin: .3em 0; }
+.par-list { display: grid; gap: 12px; margin: 1em 0; padding: 0 !important; list-style: none; }
+.par-list li { margin: 0 !important; }
+.par-list a { display: grid; gap: 4px; padding: 14px 18px; border: 2px solid var(--line); border-radius: 16px; background: var(--surface); color: var(--ink); text-decoration: none; transition: transform .08s, border-color .08s; }
+.par-list a:hover { transform: translateY(-2px); border-color: var(--lemon); }
+.par-list b { font-size: 1.05rem; }
+.par-list span { color: var(--muted); font-size: .95rem; }
+.par-list small { color: var(--muted); font-size: .85rem; }
+.par-more { margin-top: 2.5em; }
+@media (min-width: 760px) { .par-list { grid-template-columns: 1fr 1fr; } }
+@media print { .par-more, .par-articles .par-list, .par-guide .btn { display: none; } }
