@@ -859,6 +859,7 @@ function chapterPage(lang, ch) {
     '<span class="sr" data-done-label hidden> ' + T.completed + '</span></a></li>').join('\n');
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
     '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(ch.summary[lang]) + '</p></div></header>\n' + pageActions(lang, d) + offBox(lang, d, g, ch) +
+    (hasReview(ch) ? '<a class="review-card" href="' + relDir(d, reviewDir(lang, ch)) + '"><b>📝 ' + esc(T.review.cardH) + '</b><span>' + esc(T.review.cardText) + '</span></a>\n' : '') +
     '<ol class="lesson-list">\n' + items + '\n</ol>';
   const title = seoTitle(g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
   put(lang, d, alt, shell({
@@ -866,6 +867,90 @@ function chapterPage(lang, ch) {
     side: { grade: g, chapter: ch.id },
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(d) }])]
   }), maxDay(ch.lessons.map((l) => l.content[lang].modified)));
+}
+
+/*
+ * Chapter review page (13/12/2026, owner asked for content and features that help learners): one page per chapter at
+ * <chapter>/on-tap/ (vi) and <chapter>/review/ (en) that gathers, from the chapter's own lessons, the key ideas
+ * ("## Tóm tắt" / "## Summary" lists), the common mistakes (:::warning boxes) and a chapter test made of questions
+ * taken from the lessons' mini tests (one easier NB/TH and one harder VD/VDC question per lesson, the same questions
+ * in both languages). Nothing new is written here, so the page stays as checked as the lessons it comes from.
+ */
+const REVIEW_SLUG = { vi: 'on-tap', en: 'review' };
+const reviewDir = (lang, ch) => px.join(chapterDir(lang, ch), REVIEW_SLUG[lang]);
+const hasReview = (ch) => {
+  if (ch._hasReview === undefined) ch._hasReview = !ch.grade.exam && ch.lessons.length >= 2 &&
+    ['vi', 'en'].every((l) => ch.lessons.some((ls) => ls.content[l] && (() => { const p = reviewParts(ls.content[l].body); return p.summary || p.mistakes; })()));
+  return ch._hasReview;
+};
+function reviewParts(body) {
+  const lines = body.split('\n');
+  // key ideas: the list right under "## Tóm tắt" / "## Summary"
+  const summary = [];
+  const si = lines.findIndex((l) => /^## (Tóm tắt|Summary)\s*$/.test(l));
+  if (si >= 0) {
+    let started = false;
+    for (let i = si + 1; i < lines.length && !/^#{1,2} /.test(lines[i]); i++) {
+      const l = lines[i];
+      if (/^- /.test(l) || (started && /^\s{2,}\S/.test(l))) { summary.push(l); started = true; }
+      else if (started && l.trim() !== '') break;
+    }
+  }
+  // common mistakes: every line inside the first :::warning box
+  const mistakes = [];
+  const wi = lines.findIndex((l) => /^:::warning\b/.test(l));
+  if (wi >= 0) for (let i = wi + 1; i < lines.length && !/^:::\s*$/.test(lines[i]); i++) mistakes.push(lines[i]);
+  // mini test questions: chunks of the first :::quiz box after "## Kiểm tra mini" / "## Mini test"
+  const questions = [];
+  const qh = lines.findIndex((l) => /^## (Kiểm tra mini|Mini test)\s*$/.test(l));
+  const qi = qh >= 0 ? lines.findIndex((l, i) => i > qh && /^:::quiz\s*$/.test(l)) : -1;
+  if (qi >= 0) {
+    let cur = null;
+    for (let i = qi + 1; i < lines.length && !/^:::\s*$/.test(lines[i]); i++) {
+      const m = /^::(mc|tf|sa)\b(.*)$/.exec(lines[i]);
+      if (m) { cur = { type: m[1], levels: m[2].trim().split(/\s+/).filter(Boolean), lines: [lines[i]] }; questions.push(cur); }
+      else if (cur) cur.lines.push(lines[i]);
+    }
+  }
+  return { summary: summary.join('\n').trim(), mistakes: mistakes.join('\n').trim(), questions };
+}
+function reviewPick(ls) {
+  const qs = { vi: reviewParts(ls.content.vi.body).questions, en: reviewParts(ls.content.en.body).questions };
+  if (!qs.vi.length || qs.vi.length !== qs.en.length) return [];
+  const ok = (i) => [qs.vi[i], qs.en[i]].every((q) => { const t = q.lines.join('\n'); return !/!\[/.test(t) && !BANK_CONTEXT.test(t); });
+  const idx = qs.vi.map((q, i) => i).filter(ok);
+  const hard = (i) => qs.vi[i].levels.some((v) => v === 'VD' || v === 'VDC');
+  const easy = idx.find((i) => !hard(i)), harder = idx.find((i) => hard(i));
+  const pick = [easy, harder].filter((i) => i !== undefined);
+  if (pick.length < 2) { const more = idx.find((i) => !pick.includes(i)); if (more !== undefined) pick.push(more); }
+  return pick.sort((a, b) => a - b).map((i) => ({ vi: qs.vi[i].lines.join('\n').trim(), en: qs.en[i].lines.join('\n').trim() }));
+}
+function chapterReviewPage(lang, ch) {
+  const T = UI[lang], R = T.review, d = reviewDir(lang, ch), alt = reviewDir(other(lang), ch), g = ch.grade;
+  const parts = ch.lessons.map((ls) => ({ ls, ...reviewParts(ls.content[lang].body), pick: reviewPick(ls) }));
+  const head = (p) => '### [' + p.ls.number + '. ' + p.ls.content[lang].meta.title.replace(/[\[\]]/g, '') + '](lesson:' + p.ls.id + ')';
+  const ideas = parts.filter((p) => p.summary);
+  const errs = parts.filter((p) => p.mistakes);
+  const quiz = parts.flatMap((p) => p.pick.map((q) => q[lang]));
+  let md = '';
+  if (ideas.length) md += '## ' + R.ideasH + '\n\n' + ideas.map((p) => head(p) + '\n\n' + p.summary).join('\n\n') + '\n\n';
+  if (errs.length) md += '## ' + R.mistakesH + '\n\n' + R.mistakesLead + '\n\n' + errs.map((p) => head(p) + '\n\n' + p.mistakes).join('\n\n') + '\n\n';
+  if (quiz.length >= 4) md += '## ' + R.testH + '\n\n' + R.testLead(quiz.length) + '\n\n:::quiz ' + R.quizTitle + '\n' + quiz.join('\n\n') + '\n:::\n\n';
+  md += '## ' + R.nextH + '\n\n' + R.next + '\n';
+  let r;
+  try { r = render(md, { marked, katex, lang, warn: (m) => warn(d + ': ' + m) }); } catch (e) { fail(d + ': ' + e.message); return false; }
+  const name = T.chapterN(ch.number) + ': ' + ch[lang];
+  const toc = r.headings.length >= 2 ? '<nav class="toc" aria-label="' + esc(T.onThisPage) + '"><p class="toc-title">' + esc(T.onThisPage) + '</p><ol>' + r.headings.map((h) => '<li><a href="#' + h.id + '">' + h.html + '</a></li>').join('') + '</ol></nav>' : '';
+  const body = '<article class="lesson chapter-review" data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, chapterDir(lang, ch)) + '">' + esc(name) + '</a></nav>\n' +
+    '<h1>' + esc(R.h1(ch.number, ch[lang])) + '</h1>\n<p class="lead">' + esc(R.lead(ch.lessons.length, quiz.length >= 4 ? quiz.length : 0)) + '</p>\n' +
+    pageActions(lang, d) + toc + '\n<div class="prose">\n' + resolveLinks(r.html, d, lang, d) + '\n</div>\n' +
+    '<div class="lesson-actions"><a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a></div>\n</article>';
+  put(lang, d, alt, shell({
+    lang, dir: d, altDir: alt, title: seoTitle(R.title(ch.number, ch[lang], g.n)), description: clip(R.desc(ch[lang], g.n), 160), body,
+    math: true, level: g.level, side: { grade: g, chapter: ch.id },
+    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: R.short, url: abs(d) }])]
+  }), maxDay(ch.lessons.map((l) => l.content[lang].modified)));
+  return true;
 }
 
 /* Real exam paper (type: paper): where it comes from, how long it takes, and a timer to sit it like the real exam. */
@@ -921,7 +1006,7 @@ function lessonPage(lang, ls) {
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + toc + '\n' +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
-    '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a></div>\n' + offBox(lang, d, g, ch) +
+    '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + '</div>\n' + offBox(lang, d, g, ch) +
     (isPaper ? '' : '<p class="ai-tip">🤖 ' + esc(T.aiTip) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiTipLink) + ' →</a></p>\n') +
     '</article>\n' + pager;
   const learning = {
@@ -1795,7 +1880,7 @@ async function main() {
     ['primary', 'middle', 'high'].forEach((l) => levelPage(lang, l));
     tracks.forEach((g) => {
       gradePage(lang, g);
-      if (g.status === 'full') g.chapters.filter((c) => c.lessons.length).forEach((c) => chapterPage(lang, c));
+      if (g.status === 'full') g.chapters.filter((c) => c.lessons.length).forEach((c) => { if (hasReview(c)) chapterReviewPage(lang, c); chapterPage(lang, c); });
     });
     lessons.forEach((ls) => { ls.ws = ls.ws || {}; ls.ws[lang] = worksheetPage(lang, ls); lessonPage(lang, ls); });
     if (about[lang]) aboutPage(lang, about[lang]);

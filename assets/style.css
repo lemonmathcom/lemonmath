@@ -1701,3 +1701,9 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
   .online-worksheet .worksheet-choice-list[data-mc-columns] { column-gap: 2em; }
 }
 @media screen { .jr-plan-options[data-mc-columns] > :last-child { grid-column: 1 / -1; } }
+
+/* Chapter review card on chapter pages (13/12/2026) */
+.review-card{display:flex;flex-direction:column;gap:.25rem;margin:1rem 0 1.25rem;padding:.9rem 1.1rem;border:1px solid var(--line,#e5e2d6);border-left:4px solid var(--lemon,#f5c518);border-radius:12px;text-decoration:none;color:inherit;background:var(--card,transparent)}
+.review-card:hover{border-color:var(--lemon,#f5c518)}
+.review-card span{color:var(--muted,#666);font-size:.95em}
+@media print{.review-card{display:none}}
