@@ -1450,5 +1450,13 @@
     "tieu_de": "Đề chọn học sinh giỏi Toán 12 THPT năm 2024 – 2025 sở GD&ĐT Hà Nội",
     "loai": "de-thi",
     "tep_pdf": "kho-de-thi/nguon-ngan-hang/lop-12/ydrsc6/de-goc.pdf"
+  },
+  {
+    "ma": "zzhoft",
+    "ngay_dang": "2026-12-13",
+    "lop": 11,
+    "tieu_de": "Đề kiểm tra HSG Toán 11 năm 2023 – 2024 trường THPT Nghèn – Hà Tĩnh",
+    "loai": "de-thi",
+    "tep_pdf": "kho-de-thi/nguon-ngan-hang/lop-11/zzhoft/de-goc.pdf"
   }
 ]
