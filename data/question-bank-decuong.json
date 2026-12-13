@@ -2743,6 +2743,38 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "368f502ec97016d737b1e3e09521b83bc10306de"
+  },
+  "ieyq2b": {
+   "grade": 9,
+   "title": "Đề cuối học kì 1 Toán 9 năm 2024–2025, Phòng GD&ĐT Hoài Đức, Hà Nội",
+   "source": "Phòng GD&ĐT Hoài Đức",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "a3692385125c463694dd9b615a6570aba4d06b81"
+  },
+  "qb6rxy": {
+   "grade": 9,
+   "title": "Đề cuối học kì 1 Toán 9 năm 2025–2026, Trường THCS Ngô Sĩ Liên, Hà Nội",
+   "source": "Trường THCS Ngô Sĩ Liên",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "acce1442bafd403f29f354d978197d92796b8a05"
+  },
+  "yqq4j6": {
+   "grade": 7,
+   "title": "Đề giữa học kì 2 Toán 7 năm 2024–2025, Trường THCS Thạch Đồng, Phú Thọ",
+   "source": "Trường THCS Thạch Đồng",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "210cd0b63cca042fbfc35a5ce93a76752660a23f"
+  },
+  "3vg576": {
+   "grade": 8,
+   "title": "Đề giữa học kì 1 Toán 8 năm 2024–2025, Phòng GD&ĐT Hiệp Hòa, Bắc Giang",
+   "source": "Phòng GD&ĐT Hiệp Hòa",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "f23d6187e2f87f1e9c6eec248427373bf5c48d43"
   }
  },
  "questions": [
@@ -30274,6 +30306,427 @@
    "lesson": "g8/factorising-polynomials",
    "levels": [
     "VD"
+   ]
+  },
+  {
+   "code": "ieyq2b",
+   "type": "tl",
+   "anchor": "cau-1a",
+   "title": "Câu 1a",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình: $2x(x - 3) + x - 3 = 0$",
+   "options": [],
+   "answer": "x = 3 hoặc x = -1/2",
+   "solution": "$2x(x - 3) + x - 3 = 0 \\Leftrightarrow (x - 3)(2x + 1) = 0 \\Leftrightarrow \\left[\\begin{array}{l} x - 3 = 0 \\\\ 2x + 1 = 0 \\end{array}\\right. \\Leftrightarrow \\left[\\begin{array}{l} x = 3 \\\\ x = -\\frac{1}{2} \\end{array}\\right.$",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w4pphr",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính: $\\frac{21}{12} : \\left(\\frac{2}{3} - \\frac{5}{4}\\right)$ là:",
+   "options": [
+    "3",
+    "-3",
+    "-2",
+    "-4"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\frac{21}{12} = \\frac{7}{4}$.\n$\\frac{2}{3} - \\frac{5}{4} = \\frac{8}{12} - \\frac{15}{12} = \\frac{-7}{12}$.\n$\\frac{7}{4} : \\left(\\frac{-7}{12}\\right) = \\frac{7}{4} \\cdot \\frac{12}{-7} = -3$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w4pphr",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Viết số thập phân vô hạn tuần hoàn $0,(35)$ dưới dạng phân số",
+   "options": [
+    "$\\frac{35}{99}$",
+    "$\\frac{35}{9}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{5}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Đặt $x=0,(35)$. Khi đó $100x=35,(35)$ nên $99x=35$. Vậy $x=\\frac{35}{99}$.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w4pphr",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Tổng các góc trong một tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC$ vuông tại $A$, biết $\\widehat{B} = 30^\\circ$. Tia phân giác của $\\widehat{C}$ cắt $AB$ tại $D$. Số đo của $\\widehat{BCD}$ là",
+   "options": [
+    "120°",
+    "90°",
+    "60°",
+    "30°"
+   ],
+   "answer": "D",
+   "solution": "Xét tam giác vuông $ABC$ có $\\widehat{A} = 90^\\circ, \\widehat{B} = 30^\\circ$.\nSuy ra $\\widehat{C} = 90^\\circ - 30^\\circ = 60^\\circ$.\nVì $CD$ là tia phân giác của $\\widehat{C}$ nên $\\widehat{BCD} = \\frac{\\widehat{C}}{2} = \\frac{60^\\circ}{2} = 30^\\circ$.",
+   "lesson": "g7/triangle-angle-sum",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w4pphr",
+   "type": "sa",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $64^5 : 16^5$",
+   "options": [],
+   "answer": "1024",
+   "solution": "$64^5 : 16^5 = (64 : 16)^5 = 4^5 = 1024$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w4pphr",
+   "type": "sa",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Cho các số sau: $0,(01); -0,1(235); \\frac{1}{12}; \\frac{-125}{5}; \\sqrt{81}; -1,99; 0,212121...$. Hỏi trong các số trên, có bao nhiêu số viết được dưới dạng số thập phân vô hạn tuần hoàn?",
+   "options": [],
+   "answer": "4",
+   "solution": "- $0,(01)$ là số thập phân vô hạn tuần hoàn.\n- $-0,1(235)$ là số thập phân vô hạn tuần hoàn.\n- $\\frac{1}{12} = 0,08333... = 0,08(3)$ là số thập phân vô hạn tuần hoàn.\n- $\\frac{-125}{5} = -25$ là số thập phân hữu hạn.\n- $\\sqrt{81} = 9$ là số nguyên.\n- $-1,99$ là số thập phân hữu hạn.\n- $0,212121... = 0,(21)$ là số thập phân vô hạn tuần hoàn.\nVậy có 4 số viết được dưới dạng số thập phân vô hạn tuần hoàn.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "qb6rxy",
+   "type": "tl",
+   "anchor": "cau-3a",
+   "title": "Câu 3a",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Cho biểu thức $C = \\frac{\\sqrt{x}+2}{\\sqrt{x}-3}$ và $D = \\frac{3-2\\sqrt{x}}{\\sqrt{x}-2} + \\frac{2x-4}{x-4}$ với $x \\ge 0; x \\neq 9$ và $x \\neq 4$. Tính giá trị của biểu thức $C$ khi $x = 1$.",
+   "options": [],
+   "answer": "$-3/2$",
+   "solution": "Thay $x = 1$ (thỏa mãn điều kiện) vào biểu thức $C$, ta có: $C = \\frac{\\sqrt{1}+2}{\\sqrt{1}-3} = \\frac{1+2}{1-3} = \\frac{3}{-2} = -\\frac{3}{2}$.",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "yqq4j6",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Cho ba số $a; b; c$ tỉ lệ với $2; 5; 3$ ta có dãy tỉ số:",
+   "options": [
+    "$\\frac{a}{2} = \\frac{b}{3} = \\frac{c}{5}$",
+    "$\\frac{a}{5} = \\frac{b}{3} = \\frac{c}{2}$",
+    "$\\frac{a}{3} = \\frac{b}{5} = \\frac{c}{2}$",
+    "$\\frac{a}{2} = \\frac{b}{5} = \\frac{c}{3}$"
+   ],
+   "answer": "D",
+   "solution": "Ba số $a, b, c$ tỉ lệ với $2, 5, 3$ nghĩa là $\\frac{a}{2} = \\frac{b}{5} = \\frac{c}{3}$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "yqq4j6",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Biết $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k = 2$. Khi $x = -3$ thì giá trị của $y$ bằng bao nhiêu?",
+   "options": [
+    "$-6$",
+    "$0$",
+    "$-9$",
+    "$-1$"
+   ],
+   "answer": "A",
+   "solution": "Vì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k = 2$ nên $y = kx = 2x$. Khi $x = -3$ thì $y = 2 \\cdot (-3) = -6$.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yqq4j6",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Cứ $100\\text{ kg}$ thóc thì cho $60\\text{ kg}$ gạo. Khi đó, $2$ tấn thóc cho số kilogram gạo là:",
+   "options": [
+    "$200\\text{ kg}$",
+    "$12\\text{ kg}$",
+    "$120\\text{ kg}$",
+    "$1200\\text{ kg}$"
+   ],
+   "answer": "D",
+   "solution": "Đổi $2\\text{ tấn} = 2000\\text{ kg}$.\nSố kilogam gạo thu được từ $2000\\text{ kg}$ thóc là:\n$\\frac{2000 \\cdot 60}{100} = 1200\\text{ (kg)}$.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yqq4j6",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Từ tỉ lệ thức $\\frac{x}{3} = \\frac{4}{5}$, suy ra:",
+   "options": [
+    "$x = \\frac{5 \\cdot 3}{4}$",
+    "$x = \\frac{3 \\cdot 4}{5}$",
+    "$x = \\frac{4}{3 \\cdot 5}$",
+    "$x = \\frac{5}{4 \\cdot 3}$"
+   ],
+   "answer": "B",
+   "solution": "Từ $\\frac{x}{3} = \\frac{4}{5}$, áp dụng tính chất tỉ lệ thức ta có $x = \\frac{3 \\cdot 4}{5}$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "yqq4j6",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta DEF = \\Delta MNP$, biết $\\widehat{E} = 65^\\circ$. Khi đó, ta có:",
+   "options": [
+    "$\\widehat{P} = 65^\\circ$",
+    "$\\widehat{M} = 65^\\circ$",
+    "$\\widehat{N} = 65^\\circ$",
+    "$\\widehat{N} = 35^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Vì $\\Delta DEF = \\Delta MNP$ nên các góc tương ứng bằng nhau: $\\widehat{E} = \\widehat{N} = 65^\\circ$.",
+   "lesson": "g7/congruent-triangles-sss",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "yqq4j6",
+   "type": "mc",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+   "variant": false,
+   "prompt": "Giao điểm của ba đường trung tuyến trong một tam giác:",
+   "options": [
+    "cách đều 3 cạnh của tam giác đó.",
+    "là trực tâm của tam giác đó.",
+    "cách đều 3 đỉnh của tam giác đó.",
+    "là trọng tâm của tam giác đó."
+   ],
+   "answer": "D",
+   "solution": "Theo tính chất, giao điểm của ba đường trung tuyến trong một tam giác là trọng tâm của tam giác đó.",
+   "lesson": "g7/medians-angle-bisectors",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "yqq4j6",
+   "type": "mc",
+   "anchor": "cau-18",
+   "title": "Câu 18",
+   "skill": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $MNP$ có đường trung tuyến $ME$ và trọng tâm $G$. Khi đó tỉ số $\\frac{ME}{MG}$ bằng:",
+   "options": [
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{2}$",
+    "$\\frac{5}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Trọng tâm $G$ chia đường trung tuyến $ME$ theo tỉ số $\\frac{MG}{ME} = \\frac{2}{3}$, suy ra tỉ số ngược lại là $\\frac{ME}{MG} = \\frac{3}{2}$.",
+   "lesson": "g7/medians-angle-bisectors",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yqq4j6",
+   "type": "mc",
+   "anchor": "cau-20",
+   "title": "Câu 20",
+   "skill": "Quan hệ giữa ba cạnh của một tam giác",
+   "variant": false,
+   "prompt": "Độ dài hai cạnh của một tam giác là $1\\text{ cm}$ và $7\\text{ cm}$. Trong các số đo sau, số đo nào sau đây là độ dài cạnh thứ 3 của tam giác:",
+   "options": [
+    "$8\\text{ cm}$",
+    "$9\\text{ cm}$",
+    "$6\\text{ cm}$",
+    "$7\\text{ cm}$"
+   ],
+   "answer": "D",
+   "solution": "Gọi độ dài cạnh thứ 3 là $x$. Theo bất đẳng thức tam giác:\n$7 - 1 < x < 7 + 1 \\iff 6 < x < 8$.\nTrong các đáp án, chỉ có $7\\text{ cm}$ thỏa mãn.",
+   "lesson": "g7/triangle-inequality",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3vg576",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Thu gọn đa thức $-4x^2y + x^3y^2 - 10x^2y + 4x^3y^2$ ta được",
+   "options": [
+    "$14x^2y + 5x^3y^2$",
+    "$-14x^2y - 3x^3y^2$",
+    "$6x^2y - 10x^3y^2$",
+    "$-14x^2y + 5x^3y^2$"
+   ],
+   "answer": "D",
+   "solution": "Ta nhóm các hạng tử đồng dạng lại với nhau:\n$(-4x^2y - 10x^2y) + (x^3y^2 + 4x^3y^2) = -14x^2y + 5x^3y^2$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3vg576",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Kết quả của tích $6xy(2x^2 - 3y)$ là",
+   "options": [
+    "$12x^2y + 18xy^2$",
+    "$12x^3y - 18xy^2$",
+    "$12x^3y + 18xy^2$",
+    "$12x^2y - 18xy^2$"
+   ],
+   "answer": "B",
+   "solution": "$6xy(2x^2 - 3y) = 6xy \\cdot 2x^2 - 6xy \\cdot 3y = 12x^3y - 18xy^2$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3vg576",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Giá trị của đa thức $C = xy + x^2y^2 + x^3y^3 + ... + x^{100}y^{100}$ tại $x = -1; y = -1$ là",
+   "options": [
+    "$C = 10$",
+    "$C = 99$",
+    "$C = 100$",
+    "$C = 1000$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = -1, y = -1$ ta có $xy = (-1)(-1) = 1$.\nDo đó mỗi số hạng trong tổng đều bằng $(xy)^k = 1^k = 1$ với $k$ từ $1$ đến $100$.\nSố các số hạng từ $1$ đến $100$ là $100$ số hạng.\nVậy $C = 1 + 1 + ... + 1 = 100$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "VDC"
+   ]
+  },
+  {
+   "code": "3vg576",
+   "type": "mc",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Một số con vật sống trên cạn: cá voi, chó, mèo, ngựa. Trong các dữ liệu trên, dữ liệu chưa hợp lí là:",
+   "options": [
+    "Cá voi",
+    "Chó",
+    "Mèo",
+    "Ngựa"
+   ],
+   "answer": "A",
+   "solution": "Cá voi là động vật sống dưới nước, không phải sống trên cạn, nên dữ liệu này chưa hợp lí.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "3vg576",
+   "type": "mc",
+   "anchor": "cau-19",
+   "title": "Câu 19",
+   "skill": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
+   "variant": false,
+   "prompt": "Để biểu thức $x^3 + 6x^2 + 12x + m$ là lập phương của một tổng thì giá trị của m là",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "16"
+   ],
+   "answer": "A",
+   "solution": "Ta có hằng đẳng thức lập phương của một tổng: $(x + 2)^3 = x^3 + 3 \\cdot x^2 \\cdot 2 + 3 \\cdot x \\cdot 2^2 + 2^3 = x^3 + 6x^2 + 12x + 8$.\nDo đó để $x^3 + 6x^2 + 12x + m$ là lập phương của tổng $(x+2)^3$ thì $m = 8$.",
+   "lesson": "g8/cubes-of-sums-differences",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3vg576",
+   "type": "mc",
+   "anchor": "cau-20",
+   "title": "Câu 20",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Chọn câu sai.",
+   "options": [
+    "$4x^2 + 4x + 1 = (2x + 1)^2$",
+    "$9x^2 - 24xy + 16y^2 = (3x - 4y)^2$",
+    "$\\frac{x^2}{4} + 2xy + 4y^2 = \\left(\\frac{x}{2} + 2y\\right)^2$",
+    "$\\frac{x^2}{4} - 2xy + 4y^2 = \\left(\\frac{x}{4} - 2y\\right)^2$"
+   ],
+   "answer": "D",
+   "solution": "Xét ý D: $\\left(\\frac{x}{4} - 2y\\right)^2 = \\frac{x^2}{16} - 2 \\cdot \\frac{x}{4} \\cdot 2y + 4y^2 = \\frac{x^2}{16} - xy + 4y^2 \\neq \\frac{x^2}{4} - 2xy + 4y^2$. Vậy D là câu sai.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
    ]
   }
  ]
