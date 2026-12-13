@@ -2847,6 +2847,22 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "b3723973a2aee9163315fc167d6a56e76a34f39d"
+  },
+  "377j3y": {
+   "grade": 7,
+   "title": "Đề cuối học kì 1 Toán 7 năm 2023–2024, Phòng GD&ĐT Thạch Thất, Hà Nội",
+   "source": "Phòng GD&ĐT Thạch Thất",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "ed8b7e481f794ac86d39cf31ef414b45690c774b"
+  },
+  "l7gaiq": {
+   "grade": 8,
+   "title": "Đề giữa học kì 2 Toán 8 năm 2025–2026, Trường THCS Cao Lộc, Lạng Sơn",
+   "source": "Trường THCS Cao Lộc",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "782a68dbc1997543f09f4761a5ddfb7fe5f0c5c9"
   }
  },
  "questions": [
@@ -31489,6 +31505,442 @@
    "lesson": "g8/g8-multiplying-polynomials",
    "levels": [
     "VDC"
+   ]
+  },
+  {
+   "code": "eo7cd5",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Giá trị của $x$ thỏa mãn tỉ lệ thức $\\frac{15}{x} = \\frac{3}{2}$ là:",
+   "options": [
+    "$x = 12$",
+    "$x = 6$",
+    "$x = 30$",
+    "$x = 10$"
+   ],
+   "answer": "D",
+   "solution": "Từ tỉ lệ thức $\\frac{15}{x} = \\frac{3}{2}$, ta suy ra $3x = 15 \\cdot 2 \\Rightarrow 3x = 30 \\Rightarrow x = 10$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eo7cd5",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Cho $x, y$ là hai đại lượng tỉ lệ thuận theo hệ số tỉ lệ $-2$. Công thức biểu diễn $y$ theo $x$ là:",
+   "options": [
+    "$y = -\\frac{2}{x}$",
+    "$y = \\frac{x}{2}$",
+    "$y = -\\frac{1}{2}x$",
+    "$y = -2x$"
+   ],
+   "answer": "D",
+   "solution": "Vì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $-2$ nên ta có công thức $y = -2x$.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "eo7cd5",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Biểu thức đại số biểu thị số tiền phải trả khi mua 8 cái bánh giá $x$ nghìn đồng và 6 cái kẹo giá $y$ nghìn đồng là:",
+   "options": [
+    "$x + y$",
+    "$8x + 6y$",
+    "$6x + 8y$",
+    "$8x - 6y$"
+   ],
+   "answer": "B",
+   "solution": "Số tiền mua 8 cái bánh là $8x$ (nghìn đồng). Số tiền mua 6 cái kẹo là $6y$ (nghìn đồng). Tổng số tiền là $8x + 6y$ (nghìn đồng).",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eo7cd5",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Trong các đa thức sau, đa thức nào là đa thức một biến?",
+   "options": [
+    "$2x^2 + 3y + 5$",
+    "$5xy + x^3 - 1$",
+    "$2x^3 - x^2 + 5$",
+    "$xyz - 2xy + 5$"
+   ],
+   "answer": "C",
+   "solution": "Đa thức một biến là đa thức chỉ chứa một biến (ở đây là biến $x$). Vậy đa thức $2x^3 - x^2 + 5$ là đa thức một biến.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "eo7cd5",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Phép cộng và phép trừ đa thức một biến. Phép nhân đa thức một biến",
+   "variant": false,
+   "prompt": "Tính tổng $3x^3 + 5x^3 + \\left(-\\frac{1}{2}\\right)x^3$",
+   "options": [
+    "$\\frac{15}{2}x^3$",
+    "$15x^3$",
+    "$\\frac{7}{2}x^3$",
+    "$7x^3$"
+   ],
+   "answer": "A",
+   "solution": "$3x^3 + 5x^3 + \\left(-\\frac{1}{2}\\right)x^3 = \\left(3 + 5 - \\frac{1}{2}\\right)x^3 = \\left(8 - \\frac{1}{2}\\right)x^3 = \\frac{15}{2}x^3$.",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eo7cd5",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Gieo một con xúc xắc cân đối. Xét các biến cố sau, biến cố nào là biến cố chắc chắn?",
+   "options": [
+    "“Mặt xuất hiện có số chấm nhỏ hơn 7”.",
+    "“Mặt xuất hiện có số chấm chia hết cho 7”.",
+    "“Mặt xuất hiện có số chấm lớn hơn 4”.",
+    "“Mặt xuất hiện có số chấm nhỏ hơn 2”."
+   ],
+   "answer": "A",
+   "solution": "Con xúc xắc có các mặt từ 1 đến 6 chấm, nên số chấm xuất hiện luôn nhỏ hơn 7. Do đó đây là biến cố chắc chắn.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "eo7cd5",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Làm quen với xác suất của biến cố",
+   "variant": false,
+   "prompt": "Bạn An tung ngẫu nhiên một con xúc xắc. Xác suất của biến cố: “Xuất hiện mặt 6 chấm” là:",
+   "options": [
+    "$\\frac{1}{2}$",
+    "$\\frac{1}{6}$",
+    "$\\frac{2}{6}$",
+    "$\\frac{5}{6}$"
+   ],
+   "answer": "B",
+   "solution": "Con xúc xắc có 6 mặt, số kết quả có thể là 6. Số kết quả thuận lợi cho biến cố xuất hiện mặt 6 chấm là 1. Xác suất là $\\frac{1}{6}$.",
+   "lesson": "g7/intro-to-probability",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eo7cd5",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác",
+   "variant": false,
+   "prompt": "Vịnh Hạ Long là một trong bảy kì quan thiên nhiên của thế giới, giả sử 3 hòn núi đá tạo thành một tam giác, người ta muốn xây dựng một cột đèn để chiếu sáng cả ba hòn núi trên sao cho cột đèn cách đều 3 điểm được đánh dấu trên hòn núi đá. Khi đó vị trí cột đèn sẽ nằm ở:",
+   "options": [
+    "Trọng tâm của tam giác",
+    "Trực tâm của tam giác",
+    "Tâm đường tròn nội tiếp tam giác",
+    "Tâm đường tròn ngoại tiếp tam giác"
+   ],
+   "answer": "D",
+   "solution": "Điểm cách đều ba đỉnh của một tam giác là giao điểm của ba đường trung trực, đồng thời là tâm đường tròn ngoại tiếp tam giác đó.",
+   "lesson": "g7/perpendicular-bisectors-altitudes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eo7cd5",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "skill": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+   "variant": false,
+   "prompt": "Các đường phân giác của tam giác $ABC$ cắt nhau tại điểm $O$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "Điểm $O$ là trọng tâm của tam giác $ABC$.",
+    "Điểm $O$ cách đều ba đỉnh $A, B, C$.",
+    "Điểm $O$ cách đều ba cạnh tam giác $ABC$.",
+    "Điểm $O$ là trực tâm của tam giác $ABC$."
+   ],
+   "answer": "C",
+   "solution": "Giao điểm của ba đường phân giác trong tam giác là tâm đường tròn nội tiếp tam giác, nên điểm $O$ cách đều ba cạnh của tam giác.",
+   "lesson": "g7/medians-angle-bisectors",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "eo7cd5",
+   "type": "tl",
+   "anchor": "bai-2",
+   "title": "Bài 2",
+   "skill": "Làm quen với xác suất của biến cố",
+   "variant": false,
+   "prompt": "1) Gieo ngẫu nhiên một con xúc xắc. Tính xác suất của các biến cố sau:\n    a) A: “Số chấm xuất hiện là số chẵn”.\n    b) B: “Số chấm xuất hiện là số vừa chia hết cho 2, vừa chia hết cho 3”.\n2) Trong buổi lễ khai giảng năm học mới, học sinh khối Bảy cùng mua một chùm bóng bay gồm 13 quả bóng được đánh số 1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12; 13 đại diện cho 13 lớp của khối. Bạn An lấy ngẫu nhiên một quả để kiểm tra chất lượng. Tính xác suất của biến cố: “Quả bóng được lấy là số chia hết cho 5”.",
+   "options": [],
+   "answer": "1a) 1/2; 1b) 1/6; 2) 2/13",
+   "solution": "1) Số kết quả có thể khi gieo xúc xắc là 6.\n    a) Các kết quả thuận lợi cho biến cố A là: 2, 4, 6 (có 3 kết quả). Xác suất là $\\frac{3}{6} = \\frac{1}{2}$.\n    b) Số vừa chia hết cho 2 vừa chia hết cho 3 là số chia hết cho 6. Kết quả thuận lợi là 6 (có 1 kết quả). Xác suất là $\\frac{1}{6}$.\n2) Tổng số quả bóng là 13.\n    Các quả bóng mang số chia hết cho 5 là: 5, 10 (có 2 quả).\n    Xác suất của biến cố là $\\frac{2}{13}$.",
+   "lesson": "g7/intro-to-probability",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "woiahy",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Tập nghiệm của phương trình $3x - 9 = 0$ là:",
+   "options": [
+    "$S = \\{0\\}$",
+    "$S = \\{3\\}$",
+    "$S = \\{-3; 0\\}$",
+    "$S = \\{-3\\}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $3x - 9 = 0 \\Leftrightarrow 3x = 9 \\Leftrightarrow x = 3$. Vậy tập nghiệm là $S = \\{3\\}$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "woiahy",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Hình chóp tam giác đều có mấy mặt bên?",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "1"
+   ],
+   "answer": "C",
+   "solution": "Hình chóp tam giác đều có đáy là tam giác nên có 3 mặt bên là các tam giác cân.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "woiahy",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Thể tích của hình chóp là",
+   "options": [
+    "tích nửa chu vi đáy và đường cao của hình chóp",
+    "tích nửa chu vi đáy và trung đoạn",
+    "một phần ba tích diện tích đáy và chiều cao",
+    "một phần ba tích diện tích đáy và trung đoạn"
+   ],
+   "answer": "C",
+   "solution": "Thể tích của hình chóp bằng một phần ba tích diện tích đáy và chiều cao: $V = \\frac{1}{3}S \\cdot h$.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "woiahy",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số",
+   "variant": false,
+   "prompt": "Gieo một con xúc xắc cân đối đồng chất. Gọi A là biến cố “Gieo được mặt có số chấm là số lẻ”. Xác suất của biến cố A bằng:",
+   "options": [
+    "$\\frac{1}{2}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{5}$"
+   ],
+   "answer": "A",
+   "solution": "Số kết quả có thể là 6 (các mặt từ 1 đến 6). Các kết quả thuận lợi cho biến cố A là các mặt 1, 3, 5 (có 3 kết quả). Xác suất là $P = \\frac{3}{6} = \\frac{1}{2}$.",
+   "lesson": "g8/possible-favourable-outcomes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "woiahy",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "skill": "Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng",
+   "variant": false,
+   "prompt": "Hà rút ngẫu nhiên một lá từ bộ bài 52 lá. Sau khi rút ngẫu nhiên 40 lần, Hà thấy có 9 lần rút được lá cơ, 12 lần rút được lá rô, 8 lần rút được lá tép. Tính xác suất thực nghiệm của biến cố “Rút được lá cơ”",
+   "options": [
+    "$\\frac{9}{52}$",
+    "$\\frac{9}{40}$",
+    "$\\frac{3}{10}$",
+    "$\\frac{1}{5}$"
+   ],
+   "answer": "B",
+   "solution": "Xác suất thực nghiệm của biến cố “Rút được lá cơ” bằng số lần rút được lá cơ chia cho tổng số lần rút: $\\frac{9}{40}$.",
+   "lesson": "g8/experimental-theoretical-probability",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "377j3y",
+   "type": "mc",
+   "anchor": "cau-1-4",
+   "title": "Câu 1.4",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Cho $x \\in Q$ và $m, n \\in N^*$. Ta có:",
+   "options": [
+    "$x^m \\cdot x^n = x^{m+n}$",
+    "$x^m \\cdot x^n = x^{m \\cdot n}$",
+    "$x^m \\cdot x^n = (x^m)^n$",
+    "$x^m \\cdot x^n = x^{m-n}$"
+   ],
+   "answer": "A",
+   "solution": "Khi nhân hai lũy thừa cùng cơ số, ta giữ nguyên cơ số và cộng các số mũ: $x^m \\cdot x^n = x^{m+n}$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "l7gaiq",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\frac{3x+y}{2y} + \\frac{2x-y}{2y}$ là:",
+   "options": [
+    "$\\frac{5x}{4y}$",
+    "$\\frac{5x-2y}{4y^2}$",
+    "$\\frac{5x+2y}{2y}$",
+    "$\\frac{5x}{2y}$"
+   ],
+   "answer": "D",
+   "solution": "$\\frac{3x+y}{2y} + \\frac{2x-y}{2y} = \\frac{3x+y+2x-y}{2y} = \\frac{5x}{2y}$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "l7gaiq",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Hai phân thức $\\frac{A}{B}$ và $\\frac{C}{D}$ bằng nhau khi:",
+   "options": [
+    "$A.C = B.D$",
+    "$A.B = C.D$",
+    "$A.D = C.B$",
+    "$A.D = A.B$"
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa hai phân thức bằng nhau: $\\frac{A}{B} = \\frac{C}{D}$ khi $A.D = B.C$ (tức $AD = CB$).",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "l7gaiq",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Cho $\\triangle ABC \\sim \\triangle MNP$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$\\widehat{B} = \\widehat{N}$",
+    "$\\widehat{A} = \\widehat{N}$",
+    "$\\widehat{C} = \\widehat{N}$",
+    "$\\widehat{B} = \\widehat{P}$"
+   ],
+   "answer": "A",
+   "solution": "Vì $\\triangle ABC \\sim \\triangle MNP$ nên các góc tương ứng bằng nhau: $\\widehat{A}=\\widehat{M}, \\widehat{B}=\\widehat{N}, \\widehat{C}=\\widehat{P}$. Vậy $\\widehat{B}=\\widehat{N}$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "l7gaiq",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Phép nhân và phép chia phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả khi tính phép nhân $\\frac{x-2}{x-3} \\cdot \\frac{x+3}{x-2}$ là:",
+   "options": [
+    "$\\frac{x+3}{x-3}$",
+    "$1$",
+    "$\\frac{2x+1}{(x-3)(x-2)}$",
+    "$\\frac{x-3}{x+3}$"
+   ],
+   "answer": "A",
+   "solution": "Với $x \\ne 2$ và $x \\ne 3$, ta có $\\frac{x-2}{x-3} \\cdot \\frac{x+3}{x-2} = \\frac{(x-2)(x+3)}{(x-3)(x-2)} = \\frac{x+3}{x-3}$.",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "l7gaiq",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Ba trường hợp đồng dạng của hai tam giác",
+   "variant": false,
+   "prompt": "Cho $\\triangle ABC$ và $\\triangle DEF$ có $\\widehat{B}=\\widehat{E}$, cần thêm điều kiện gì dưới đây để $\\triangle ABC \\sim \\triangle DEF$ (g.g)?",
+   "options": [
+    "$\\widehat{C}=\\widehat{F}$",
+    "$\\widehat{C}=\\widehat{E}$",
+    "$\\widehat{B}=\\widehat{D}$",
+    "$\\widehat{A}=\\widehat{E}$"
+   ],
+   "answer": "A",
+   "solution": "Theo trường hợp đồng dạng góc - góc (g.g), để hai tam giác đồng dạng theo trường hợp đã có $\\widehat{B}=\\widehat{E}$, ta cần thêm một cặp góc bằng nhau nữa, chẳng hạn $\\widehat{C}=\\widehat{F}$ hoặc $\\widehat{A}=\\widehat{D}$.",
+   "lesson": "g8/triangle-similarity-conditions",
+   "levels": [
+    "TH"
    ]
   }
  ]
