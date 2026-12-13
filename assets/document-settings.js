@@ -205,7 +205,7 @@
       const generic = (name) => genericTitle && (name === genericTitle || name === (isVi ? 'ĐỀ KIỂM TRA' : 'MATHS TEST'));
       if (!generic(examName || titleUpper)) add(exam, 'strong', examName || titleUpper);
       if (examName && examName !== titleUpper && !generic(titleUpper)) add(exam, 'strong', title);
-      add(exam, 'strong', genericTitle);
+      if (!isVi) add(exam, 'strong', genericTitle);
       const subject = details('subject') || (kind === 'test' ? (isVi ? 'Toán' : 'Mathematics') : '');
       const lines = [subject && `${labels.subject}: ${subject.toLocaleUpperCase(language)}`, details('grade') && `${labels.grade}: ${details('grade')}`];
       add(exam, 'strong', lines.filter(Boolean).join(' – '));
