@@ -222,6 +222,24 @@
       "title": "THCS Thành Công – Ôn tập giữa HK1 Toán 8 (2024–2025)",
       "source": "THCS Thành Công – Ôn tập giữa HK1 Toán 8 (2024–2025)",
       "href": ""
+    },
+    "nxnbpt": {
+      "grade": 0,
+      "title": "Bài tập bất phương trình và hệ bất phương trình bậc nhất hai ẩn, lớp 10 – Nguyễn Xuân Nam",
+      "source": "Nguyễn Xuân Nam",
+      "href": ""
+    },
+    "hhgkme": {
+      "grade": 0,
+      "title": "Đề kiểm tra giữa học kì 1 Toán 12, Trường THPT Hà Huy Giáp, Cần Thơ, năm học 2024–2025",
+      "source": "Trường THPT Hà Huy Giáp, Cần Thơ",
+      "href": ""
+    },
+    "hnkszt": {
+      "grade": 0,
+      "title": "Đề khảo sát chất lượng Toán 12, Sở GD&ĐT Hà Nội, năm học 2024–2025",
+      "source": "Sở GD&ĐT Hà Nội",
+      "href": ""
     }
   },
   "questions": [
@@ -47280,6 +47298,755 @@
       "importId": "LM-b4d1ef67f7",
       "variantOf": "LM-651475a163",
       "importPackage": "lemonmath_20261210_bo_sung_final.zip"
+    },
+    {
+      "code": "nxnbpt",
+      "anchor": "nxnbpt-001-01",
+      "type": "mc",
+      "title": "Nhận biết bất phương trình bậc nhất hai ẩn",
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Nhận biết bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?",
+      "options": [
+        "$x^2+x>0$",
+        "$xy+x+y>1$",
+        "$x+y^2\\le 12$",
+        "$x+y\\le 10$"
+      ],
+      "answer": "D",
+      "solution": "Bất phương trình bậc nhất hai ẩn có dạng $ax+by+c<0$ (hoặc $>$, $\\le$, $\\ge$) với $a$, $b$ không đồng thời bằng $0$.\n\nChỉ $x+y\\le 10$ có dạng này; các bất phương trình còn lại chứa $x^2$, $xy$ hoặc $y^2$.",
+      "variant": false
+    },
+    {
+      "code": "nxnbpt",
+      "anchor": "nxnbpt-001-02",
+      "type": "mc",
+      "title": "Số nghiệm của bất phương trình bậc nhất hai ẩn",
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Số nghiệm của bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Cho bất phương trình $2x+3y\\le 6$. Số nghiệm của bất phương trình đã cho là",
+      "options": [
+        "$1$",
+        "$0$",
+        "vô số",
+        "$2$"
+      ],
+      "answer": "C",
+      "solution": "Mỗi điểm thuộc nửa mặt phẳng bờ là đường thẳng $2x+3y=6$ chứa gốc $O$ (kể cả bờ) cho một nghiệm, chẳng hạn $(0;\\,0)$, $(1;\\,1)$, $(-1;\\,0)$… Vậy bất phương trình có vô số nghiệm.",
+      "variant": false
+    },
+    {
+      "code": "nxnbpt",
+      "anchor": "nxnbpt-001-03",
+      "type": "mc",
+      "title": "Cặp số không là nghiệm",
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Kiểm tra một cặp số có là nghiệm",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Cặp số nào sau đây không là nghiệm của bất phương trình $x-2y+5>0$?",
+      "options": [
+        "$(-2;\\,1)$",
+        "$(1;\\,-2)$",
+        "$(0;\\,2)$",
+        "$(1;\\,3)$"
+      ],
+      "answer": "D",
+      "solution": "Thay từng cặp vào $x-2y+5$:\n\n$(-2;\\,1)$: $-2-2+5=1>0$; $(1;\\,-2)$: $1+4+5=10>0$; $(0;\\,2)$: $0-4+5=1>0$; $(1;\\,3)$: $1-6+5=0$, không lớn hơn $0$.\n\nVậy $(1;\\,3)$ không là nghiệm.",
+      "variant": false
+    },
+    {
+      "code": "nxnbpt",
+      "anchor": "nxnbpt-001-04",
+      "type": "mc",
+      "title": "Điểm thuộc miền nghiệm",
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Kiểm tra điểm thuộc miền nghiệm",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Miền nghiệm của bất phương trình $x+2y<-4$ chứa điểm nào sau đây?",
+      "options": [
+        "$(0;\\,2)$",
+        "$(-4;\\,2)$",
+        "$(-1;\\,-2)$",
+        "$(-5;\\,1)$"
+      ],
+      "answer": "C",
+      "solution": "Thay từng điểm vào $x+2y$: $(0;\\,2)$ cho $4$; $(-4;\\,2)$ cho $0$; $(-1;\\,-2)$ cho $-5$; $(-5;\\,1)$ cho $-3$.\n\nChỉ $-5<-4$, nên miền nghiệm chứa điểm $(-1;\\,-2)$.",
+      "variant": false
+    },
+    {
+      "code": "nxnbpt",
+      "anchor": "nxnbpt-001-05",
+      "type": "mc",
+      "title": "Điểm không thuộc nửa mặt phẳng nghiệm",
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Biến đổi rồi kiểm tra điểm",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Miền nghiệm của bất phương trình $-x+2+2(y-2)<2(1-x)$ là nửa mặt phẳng không chứa điểm nào trong các điểm sau?",
+      "options": [
+        "$(3;\\,0)$",
+        "$(1;\\,1)$",
+        "$(-2;\\,2)$",
+        "$(0;\\,3)$"
+      ],
+      "answer": "D",
+      "solution": "Biến đổi: $-x+2+2y-4<2-2x\\Leftrightarrow x+2y-4<0$.\n\nThay các điểm vào $x+2y-4$: $(3;\\,0)$ cho $-1$; $(1;\\,1)$ cho $-1$; $(-2;\\,2)$ cho $-2$; $(0;\\,3)$ cho $2>0$.\n\nVậy miền nghiệm không chứa điểm $(0;\\,3)$.",
+      "variant": false
+    },
+    {
+      "code": "nxnbpt",
+      "anchor": "nxnbpt-001-06",
+      "type": "mc",
+      "title": "Bất phương trình nhận một điểm cho trước làm nghiệm",
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Tìm bất phương trình có điểm cho trước trong miền nghiệm",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Điểm $A(-1;\\,3)$ thuộc miền nghiệm của bất phương trình nào sau đây?",
+      "options": [
+        "$-3x+2y-4>0$",
+        "$x+y<0$",
+        "$2x-y+2>0$",
+        "$x-2y+3>0$"
+      ],
+      "answer": "A",
+      "solution": "Thay $x=-1$, $y=3$: $-3x+2y-4=3+6-4=5>0$ (đúng); $x+y=2$, không nhỏ hơn $0$; $2x-y+2=-3$, không lớn hơn $0$; $x-2y+3=-4$, không lớn hơn $0$.\n\nVậy chọn $-3x+2y-4>0$.",
+      "variant": false
+    },
+    {
+      "code": "nxnbpt",
+      "anchor": "nxnbpt-001-07",
+      "type": "tl",
+      "title": "Lập bất phương trình về diện tích gian hàng",
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Lập bất phương trình bậc nhất hai ẩn từ bài toán thực tế",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Một gian hàng trưng bày bàn và ghế rộng $60$ m². Diện tích để kê một chiếc ghế là $0{,}5$ m², một chiếc bàn là $1{,}2$ m². Gọi $x$ là số chiếc ghế, $y$ là số chiếc bàn được kê. Viết bất phương trình bậc nhất hai ẩn $x$, $y$ để phần diện tích mặt sàn còn lại dành cho lưu thông tối thiểu là $12$ m².",
+      "options": [],
+      "answer": "$0{,}5x+1{,}2y\\le 48$",
+      "solution": "Diện tích dùng để kê bàn ghế là $0{,}5x+1{,}2y$ (m²). Phần còn lại là $60-(0{,}5x+1{,}2y)$ và phải ít nhất $12$ m²:\n\n$60-(0{,}5x+1{,}2y)\\ge 12\\Leftrightarrow 0{,}5x+1{,}2y\\le 48$.",
+      "variant": false
+    },
+    {
+      "code": "nxnbpt",
+      "anchor": "nxnbpt-001-08",
+      "type": "mc",
+      "title": "Giá trị lớn nhất của biểu thức trên miền nghiệm",
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Tìm giá trị lớn nhất của biểu thức bậc nhất trên miền đa giác",
+      "levels": [
+        "VD"
+      ],
+      "prompt": "Cho $x$, $y$ thỏa mãn $x\\ge 0$, $y\\ge 0$, $x+2y-100\\le 0$ và $2x+y-80\\le 0$. Giá trị lớn nhất của biểu thức $P=4x+3y$ là",
+      "options": [
+        "$200$",
+        "$240$",
+        "$180$",
+        "$160$"
+      ],
+      "answer": "A",
+      "solution": "Miền nghiệm là tứ giác có các đỉnh $O(0;\\,0)$, $(40;\\,0)$, $(20;\\,40)$ (giao của $x+2y=100$ và $2x+y=80$) và $(0;\\,50)$.\n\nTại các đỉnh: $P=0$; $P=160$; $P=80+120=200$; $P=150$.\n\nGiá trị lớn nhất của $P$ là $200$, đạt tại $x=20$, $y=40$.",
+      "variant": false
+    },
+    {
+      "code": "nxnbpt",
+      "anchor": "nxnbpt-001-09",
+      "type": "mc",
+      "title": "Pha chế nước trái cây để được điểm cao nhất",
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Bài toán tối ưu với hệ bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "VD"
+      ],
+      "prompt": "Trong một cuộc thi pha chế, mỗi đội được dùng tối đa $24$ g hương liệu, $9$ lít nước và $210$ g đường để pha nước cam và nước táo. Pha $1$ lít nước cam cần $30$ g đường, $1$ lít nước và $1$ g hương liệu; pha $1$ lít nước táo cần $10$ g đường, $1$ lít nước và $4$ g hương liệu. Mỗi lít nước cam được $60$ điểm thưởng, mỗi lít nước táo được $80$ điểm thưởng. Cần pha bao nhiêu lít mỗi loại để đạt số điểm cao nhất?",
+      "options": [
+        "$5$ lít nước cam và $4$ lít nước táo",
+        "$6$ lít nước cam và $5$ lít nước táo",
+        "$4$ lít nước cam và $5$ lít nước táo",
+        "$4$ lít nước cam và $6$ lít nước táo"
+      ],
+      "answer": "C",
+      "solution": "Gọi $x$, $y$ là số lít nước cam và nước táo. Ta có $x\\ge 0$, $y\\ge 0$, $30x+10y\\le 210$, $x+y\\le 9$, $x+4y\\le 24$; cần làm $F=60x+80y$ lớn nhất.\n\nMiền nghiệm là ngũ giác có các đỉnh $(0;\\,0)$, $(7;\\,0)$, $(6;\\,3)$, $(4;\\,5)$, $(0;\\,6)$. Tại các đỉnh: $F=0;\\ 420;\\ 600;\\ 640;\\ 480$.\n\n$F$ lớn nhất bằng $640$ khi pha $4$ lít nước cam và $5$ lít nước táo.",
+      "variant": false
+    },
+    {
+      "code": "nxnbpt",
+      "anchor": "nxnbpt-001-10",
+      "type": "mc",
+      "title": "Tiền lãi cao nhất của phân xưởng",
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Bài toán tối ưu với hệ bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "VD"
+      ],
+      "prompt": "Một phân xưởng có hai máy đặc chủng A, B sản xuất hai loại sản phẩm I và II. Một tấn sản phẩm loại I lãi $2$ triệu đồng, một tấn sản phẩm loại II lãi $1{,}6$ triệu đồng. Sản xuất $1$ tấn sản phẩm loại I cần dùng máy A trong $3$ giờ và máy B trong $1$ giờ; sản xuất $1$ tấn sản phẩm loại II cần dùng máy A trong $1$ giờ và máy B trong $1$ giờ. Mỗi máy không sản xuất đồng thời hai loại sản phẩm. Mỗi ngày máy A làm việc không quá $6$ giờ, máy B không quá $4$ giờ. Số tiền lãi cao nhất trong một ngày là",
+      "options": [
+        "$6{,}8$ triệu đồng",
+        "$6{,}4$ triệu đồng",
+        "$7{,}5$ triệu đồng",
+        "$7{,}2$ triệu đồng"
+      ],
+      "answer": "A",
+      "solution": "Gọi $x$, $y$ (tấn) là lượng sản phẩm loại I, II sản xuất mỗi ngày. Ta có $x\\ge 0$, $y\\ge 0$, $3x+y\\le 6$, $x+y\\le 4$; tiền lãi $L=2x+1{,}6y$ (triệu đồng).\n\nMiền nghiệm có các đỉnh $(0;\\,0)$, $(2;\\,0)$, $(1;\\,3)$, $(0;\\,4)$. Tại các đỉnh: $L=0;\\ 4;\\ 6{,}8;\\ 6{,}4$.\n\nTiền lãi cao nhất là $6{,}8$ triệu đồng.",
+      "variant": false
+    },
+    {
+      "code": "nxnbpt",
+      "anchor": "nxnbpt-001-11",
+      "type": "mc",
+      "title": "Kế hoạch sản xuất radio để lãi nhiều nhất",
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Bài toán tối ưu với hệ bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "VD"
+      ],
+      "prompt": "Một công ty sản xuất hai kiểu radio trên hai dây chuyền độc lập. Dây chuyền một sản xuất radio kiểu A với công suất tối đa $45$ chiếc/ngày, dây chuyền hai sản xuất radio kiểu B với công suất tối đa $80$ chiếc/ngày. Một radio kiểu A cần $12$ linh kiện, một radio kiểu B cần $9$ linh kiện, và mỗi ngày dùng tối đa $900$ linh kiện. Tiền lãi khi bán một radio kiểu A là $250\\,000$ đồng, một radio kiểu B là $180\\,000$ đồng. Cần sản xuất thế nào để tiền lãi mỗi ngày nhiều nhất?",
+      "options": [
+        "$15$ radio kiểu A và $80$ radio kiểu B",
+        "$45$ radio kiểu A và $40$ radio kiểu B",
+        "$30$ radio kiểu A và $60$ radio kiểu B",
+        "$36$ radio kiểu A và $52$ radio kiểu B"
+      ],
+      "answer": "B",
+      "solution": "Gọi $x$, $y$ là số radio kiểu A, B mỗi ngày: $0\\le x\\le 45$, $0\\le y\\le 80$, $12x+9y\\le 900$; tiền lãi $L=250x+180y$ (nghìn đồng).\n\nMiền nghiệm có các đỉnh $(0;\\,0)$, $(45;\\,0)$, $(45;\\,40)$, $(15;\\,80)$, $(0;\\,80)$. Tại các đỉnh: $L=0;\\ 11\\,250;\\ 18\\,450;\\ 18\\,150;\\ 14\\,400$.\n\nLãi nhiều nhất khi sản xuất $45$ radio kiểu A và $40$ radio kiểu B.",
+      "variant": false
+    },
+    {
+      "code": "hhgkme",
+      "anchor": "hhgkme-001-01",
+      "type": "mc",
+      "title": "Tích vô hướng của hai vectơ",
+      "lesson": "g12/vectors-in-space",
+      "skill": "Tính tích vô hướng từ độ dài và góc",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Trong không gian, cho hai vectơ $\\vec{a}$, $\\vec{b}$ có $|\\vec{a}|=20$, $|\\vec{b}|=24$ và $\\cos(\\vec{a},\\vec{b})=\\dfrac{2}{3}$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng",
+      "options": [
+        "$320$",
+        "$480$",
+        "$160$",
+        "$240$"
+      ],
+      "answer": "A",
+      "solution": "$\\vec{a}\\cdot\\vec{b}=|\\vec{a}|\\cdot|\\vec{b}|\\cdot\\cos(\\vec{a},\\vec{b})=20\\cdot 24\\cdot\\dfrac{2}{3}=320$.",
+      "variant": false
+    },
+    {
+      "code": "hhgkme",
+      "anchor": "hhgkme-001-02",
+      "type": "mc",
+      "title": "Tiệm cận đứng của hàm phân thức bậc nhất",
+      "lesson": "g12/asymptotes",
+      "skill": "Tìm tiệm cận đứng",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Tiệm cận đứng của đồ thị hàm số $y=\\dfrac{3x-1}{x+2}$ là đường thẳng",
+      "options": [
+        "$x=3$",
+        "$y=3$",
+        "$x=2$",
+        "$x=-2$"
+      ],
+      "answer": "D",
+      "solution": "Vì $\\displaystyle\\lim_{x\\to -2^+}\\dfrac{3x-1}{x+2}=-\\infty$ (và $\\displaystyle\\lim_{x\\to -2^-}\\dfrac{3x-1}{x+2}=+\\infty$) nên tiệm cận đứng là $x=-2$.",
+      "variant": false
+    },
+    {
+      "code": "hhgkme",
+      "anchor": "hhgkme-001-03",
+      "type": "mc",
+      "title": "Quy tắc ba điểm",
+      "lesson": "g12/vectors-in-space",
+      "skill": "Cộng vectơ theo quy tắc ba điểm",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Cho ba điểm $M$, $N$, $P$ trong không gian. Vectơ $\\overrightarrow{MN}+\\overrightarrow{NP}$ bằng",
+      "options": [
+        "$\\overrightarrow{MP}$",
+        "$\\overrightarrow{PM}$",
+        "$\\overrightarrow{NM}$",
+        "$\\overrightarrow{PN}$"
+      ],
+      "answer": "A",
+      "solution": "Theo quy tắc ba điểm, $\\overrightarrow{MN}+\\overrightarrow{NP}=\\overrightarrow{MP}$.",
+      "variant": false
+    },
+    {
+      "code": "hhgkme",
+      "anchor": "hhgkme-001-04",
+      "type": "mc",
+      "title": "Quy tắc hình hộp",
+      "lesson": "g12/vectors-in-space",
+      "skill": "Cộng vectơ theo quy tắc hình hộp",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Cho hình lập phương $ABCD.A'B'C'D'$. Vectơ $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}$ bằng",
+      "options": [
+        "$\\overrightarrow{AC}$",
+        "$\\overrightarrow{AD'}$",
+        "$\\overrightarrow{AC'}$",
+        "$\\overrightarrow{AB'}$"
+      ],
+      "answer": "C",
+      "solution": "Theo quy tắc hình bình hành, $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$. Vì $ACC'A'$ là hình bình hành nên $\\overrightarrow{AC}+\\overrightarrow{AA'}=\\overrightarrow{AC'}$.\n\nVậy $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}=\\overrightarrow{AC'}$.",
+      "variant": false
+    },
+    {
+      "code": "hhgkme",
+      "anchor": "hhgkme-001-05",
+      "type": "sa",
+      "title": "Khoảng đồng biến của hàm bậc ba",
+      "lesson": "g12/monotonicity-extrema",
+      "skill": "Tìm khoảng đồng biến",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Hàm số $y=-x^3+3x^2-4$ đồng biến trên khoảng $(a;\\,b)$ với $a<b$ và $b-a$ lớn nhất. Tính $P=\\dfrac{a-b}{4}$.",
+      "options": [],
+      "answer": "-0,5",
+      "solution": "$y'=-3x^2+6x=-3x(x-2)$; $y'>0\\Leftrightarrow 0<x<2$. Hàm số đồng biến trên $(0;\\,2)$, nên $a=0$, $b=2$.\n\n$P=\\dfrac{0-2}{4}=-0{,}5$.",
+      "variant": false
+    },
+    {
+      "code": "hhgkme",
+      "anchor": "hhgkme-001-06",
+      "type": "sa",
+      "title": "Giao điểm hai đường tiệm cận",
+      "lesson": "g12/asymptotes",
+      "skill": "Tìm giao điểm của tiệm cận đứng và tiệm cận ngang",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Gọi $I(a;\\,b)$ là giao điểm của hai đường tiệm cận của đồ thị hàm số $y=\\dfrac{x-3}{2x+8}$. Tính $T=a\\cdot b$.",
+      "options": [],
+      "answer": "-2",
+      "solution": "Tiệm cận đứng: $2x+8=0\\Leftrightarrow x=-4$ (tử số $x-3\\ne 0$ tại $x=-4$). Tiệm cận ngang: $y=\\dfrac{1}{2}$.\n\nDo đó $I\\left(-4;\\,\\dfrac{1}{2}\\right)$ và $T=(-4)\\cdot\\dfrac{1}{2}=-2$.",
+      "variant": false
+    },
+    {
+      "code": "hhgkme",
+      "anchor": "hhgkme-001-07",
+      "type": "sa",
+      "title": "Giá trị cực đại của hàm bậc ba",
+      "lesson": "g12/monotonicity-extrema",
+      "skill": "Tìm giá trị cực đại",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Tìm giá trị cực đại của hàm số $f(x)=2x^3-5x^2-16x+2024$.",
+      "options": [],
+      "answer": "2033",
+      "solution": "$f'(x)=6x^2-10x-16$; $f'(x)=0\\Leftrightarrow x=-1$ hoặc $x=\\dfrac{8}{3}$.\n\nVì hệ số của $x^3$ dương nên $f'$ đổi dấu từ dương sang âm tại $x=-1$: hàm số đạt cực đại tại $x=-1$.\n\nGiá trị cực đại $f(-1)=-2-5+16+2024=2033$.",
+      "variant": false
+    },
+    {
+      "code": "hhgkme",
+      "anchor": "hhgkme-001-08",
+      "type": "sa",
+      "title": "Chi phí xây tường nhà kho ít nhất",
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu chu vi khi biết diện tích",
+      "levels": [
+        "VD"
+      ],
+      "prompt": "Một nhà kho hình hộp chữ nhật có diện tích mặt sàn $648$ m², chiều cao $4$ m, được ngăn thành $3$ phòng bằng nhau bởi hai bức tường bên trong song song với một cạnh của sàn. Các bức tường (bốn tường bao quanh và hai tường ngăn) được xây với chi phí $100\\,000$ đồng/m², riêng phần cửa ra vào có diện tích $12$ m² thì không xây. Chi phí xây tường ít nhất là bao nhiêu triệu đồng?",
+      "options": [],
+      "answer": "56,4",
+      "solution": "Gọi $x$ (m) là độ dài cạnh sàn song song với hai tường ngăn, $y$ (m) là cạnh còn lại, $xy=648$.\n\nTổng chiều dài tường là $4x+2y$. Theo bất đẳng thức Cô-si, $4x+2y\\ge 2\\sqrt{8xy}=2\\sqrt{5184}=144$, dấu bằng khi $4x=2y$, tức là $x=18$, $y=36$.\n\nDiện tích tường cần xây ít nhất là $144\\cdot 4-12=564$ (m²), chi phí $564\\cdot 100\\,000=56\\,400\\,000$ đồng, tức là $56{,}4$ triệu đồng.",
+      "variant": false
+    },
+    {
+      "code": "hhgkme",
+      "anchor": "hhgkme-001-09",
+      "type": "sa",
+      "title": "Đường chéo hình hộp chữ nhật trong hệ tọa độ",
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Tìm tọa độ đỉnh và độ dài vectơ",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Trong không gian $Oxyz$, cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $A$ trùng gốc tọa độ, $B(10;\\,0;\\,0)$, $D(0;\\,15;\\,0)$ và $A'(0;\\,0;\\,30)$. Tính $AC'^2$.",
+      "options": [],
+      "answer": "1225",
+      "solution": "$\\overrightarrow{AC'}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}=(10;\\,15;\\,30)$, nên $C'(10;\\,15;\\,30)$.\n\n$AC'^2=10^2+15^2+30^2=100+225+900=1225$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-01",
+      "type": "mc",
+      "title": "Đếm nghiệm nguyên của bất phương trình mũ",
+      "lesson": "g11/exp-log-equations",
+      "skill": "Giải bất phương trình mũ cơ số nhỏ hơn 1",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Bất phương trình $\\left(\\dfrac{1}{3}\\right)^{x^2-3x}\\ge 1$ có tất cả bao nhiêu nghiệm nguyên?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$1$"
+      ],
+      "answer": "C",
+      "solution": "Vì $1=\\left(\\dfrac{1}{3}\\right)^0$ và cơ số $\\dfrac{1}{3}<1$ nên bất phương trình tương đương $x^2-3x\\le 0\\Leftrightarrow 0\\le x\\le 3$.\n\nCác nghiệm nguyên là $0;\\,1;\\,2;\\,3$, tức là có $4$ nghiệm nguyên.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-02",
+      "type": "mc",
+      "title": "Tọa độ trọng tâm tam giác OAB",
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Tìm tọa độ trọng tâm tam giác",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Trong không gian $Oxyz$, cho hai điểm $A(1;\\,2;\\,-1)$ và $B(2;\\,4;\\,1)$. Trọng tâm của tam giác $OAB$ có tọa độ là",
+      "options": [
+        "$(-1;\\,-2;\\,0)$",
+        "$(1;\\,2;\\,0)$",
+        "$(3;\\,6;\\,0)$",
+        "$(1;\\,3;\\,0)$"
+      ],
+      "answer": "B",
+      "solution": "Trọng tâm $G$ của tam giác $OAB$ có tọa độ\n\n$x_G=\\dfrac{0+1+2}{3}=1$, $y_G=\\dfrac{0+2+4}{3}=2$, $z_G=\\dfrac{0+(-1)+1}{3}=0$.\n\nVậy $G(1;\\,2;\\,0)$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-03",
+      "type": "mc",
+      "title": "Khoảng biến thiên của thu nhập bình quân",
+      "lesson": "g10/dispersion",
+      "skill": "Tính khoảng biến thiên của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Bảng dưới đây cho biết thu nhập bình quân đầu người mỗi tháng của người dân Hà Nội (đơn vị: triệu đồng) từ năm 2018 đến năm 2024.\n\n| Năm | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |\n|---|---|---|---|---|---|---|---|\n| Thu nhập | 5,901 | 6,403 | 6,203 | 6,002 | 6,423 | 6,896 | 7,546 |\n\nKhoảng biến thiên của mẫu số liệu trên bằng bao nhiêu triệu đồng?",
+      "options": [
+        "$2{,}290$",
+        "$2{,}660$",
+        "$0{,}867$",
+        "$1{,}645$"
+      ],
+      "answer": "D",
+      "solution": "Giá trị lớn nhất là $7{,}546$, giá trị nhỏ nhất là $5{,}901$.\n\nKhoảng biến thiên: $R=7{,}546-5{,}901=1{,}645$ (triệu đồng).",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-04",
+      "type": "mc",
+      "title": "Phương trình mặt phẳng qua một điểm có vectơ pháp tuyến cho trước",
+      "lesson": "g12/plane-equation",
+      "skill": "Viết phương trình mặt phẳng biết điểm và vectơ pháp tuyến",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Trong không gian $Oxyz$, phương trình mặt phẳng đi qua điểm $M(1;\\,-2;\\,3)$ và có vectơ pháp tuyến $\\vec{n}=(2;\\,0;\\,1)$ là",
+      "options": [
+        "$2x+y=0$",
+        "$2y+z+1=0$",
+        "$2x-y+3z-5=0$",
+        "$2x+z-5=0$"
+      ],
+      "answer": "D",
+      "solution": "Mặt phẳng cần tìm có phương trình $2(x-1)+0\\cdot(y+2)+1\\cdot(z-3)=0\\Leftrightarrow 2x+z-5=0$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-05",
+      "type": "mc",
+      "title": "Góc giữa đường trung bình và cạnh đáy của hình chóp",
+      "lesson": "g11/perpendicular-lines-space",
+      "skill": "Tính góc giữa hai đường thẳng nhờ đường thẳng song song",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông cân tại $A$. Gọi $M$, $N$ lần lượt là trung điểm của $SB$ và $SC$. Góc giữa hai đường thẳng $MN$ và $AB$ bằng",
+      "options": [
+        "$90^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$30^\\circ$"
+      ],
+      "answer": "B",
+      "solution": "$MN$ là đường trung bình của tam giác $SBC$ nên $MN\\parallel BC$. Do đó góc giữa $MN$ và $AB$ bằng góc giữa $BC$ và $AB$, tức là $\\widehat{ABC}$.\n\nTam giác $ABC$ vuông cân tại $A$ nên $\\widehat{ABC}=45^\\circ$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-06",
+      "type": "mc",
+      "title": "Tính chất của tích phân",
+      "lesson": "g12/definite-integrals",
+      "skill": "Dùng tính chất tuyến tính của tích phân",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Nếu $\\displaystyle\\int_0^2 f(x)\\,dx=3$ thì $\\displaystyle\\int_0^2\\left[f(x)+2\\right]dx$ bằng",
+      "options": [
+        "$10$",
+        "$7$",
+        "$6$",
+        "$5$"
+      ],
+      "answer": "B",
+      "solution": "$\\displaystyle\\int_0^2\\left[f(x)+2\\right]dx=\\int_0^2 f(x)\\,dx+\\int_0^2 2\\,dx=3+2\\cdot 2=7$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-07",
+      "type": "mc",
+      "title": "Tiệm cận xiên của hàm phân thức",
+      "lesson": "g12/asymptotes",
+      "skill": "Tìm tiệm cận xiên của đồ thị hàm số",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Tiệm cận xiên của đồ thị hàm số $y=\\dfrac{x^2-2}{x+1}$ là đường thẳng có phương trình",
+      "options": [
+        "$y=-x+1$",
+        "$y=-x-1$",
+        "$y=x-1$",
+        "$y=x+1$"
+      ],
+      "answer": "C",
+      "solution": "Chia đa thức: $y=\\dfrac{x^2-2}{x+1}=x-1-\\dfrac{1}{x+1}$.\n\nVì $\\displaystyle\\lim_{x\\to\\pm\\infty}\\left[y-(x-1)\\right]=\\lim_{x\\to\\pm\\infty}\\left(-\\dfrac{1}{x+1}\\right)=0$ nên tiệm cận xiên là $y=x-1$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-08",
+      "type": "mc",
+      "title": "Số trung bình của mẫu số liệu ghép nhóm",
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Tính số trung bình của mẫu số liệu ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Cân nặng (đơn vị: kg) của $50$ quả mít trong một đợt thu hoạch được thống kê như sau.\n\n| Cân nặng (kg) | $[4;\\,6)$ | $[6;\\,8)$ | $[8;\\,10)$ | $[10;\\,12)$ | $[12;\\,14)$ |\n|---|---|---|---|---|---|\n| Số quả | 6 | 12 | 19 | 9 | 4 |\n\nCân nặng trung bình của $50$ quả mít trên bằng",
+      "options": [
+        "$8{,}72$ kg",
+        "$9{,}12$ kg",
+        "$8{,}82$ kg",
+        "$8{,}52$ kg"
+      ],
+      "answer": "A",
+      "solution": "Giá trị đại diện của các nhóm lần lượt là $5;\\,7;\\,9;\\,11;\\,13$.\n\n$\\overline{x}=\\dfrac{5\\cdot 6+7\\cdot 12+9\\cdot 19+11\\cdot 9+13\\cdot 4}{50}=\\dfrac{436}{50}=8{,}72$ (kg).",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-09",
+      "type": "mc",
+      "title": "Thể tích lăng trụ đứng có đáy vuông cân",
+      "lesson": "g11/volumes",
+      "skill": "Tính thể tích khối lăng trụ",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Cho khối lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông cân tại $A$, $AB=AC=1$, $AA'=2$. Thể tích của khối lăng trụ đã cho bằng",
+      "options": [
+        "$\\dfrac{2}{3}$",
+        "$2$",
+        "$1$",
+        "$\\dfrac{1}{3}$"
+      ],
+      "answer": "C",
+      "solution": "Diện tích đáy $S=\\dfrac{1}{2}AB\\cdot AC=\\dfrac{1}{2}$, chiều cao $AA'=2$.\n\nThể tích $V=S\\cdot AA'=\\dfrac{1}{2}\\cdot 2=1$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-10",
+      "type": "mc",
+      "title": "Tìm số hạng của cấp số nhân",
+      "lesson": "g11/geometric-progressions",
+      "skill": "Dùng công bội để tìm số hạng liền trước",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Cho cấp số nhân $(u_n)$ với $u_3=8$ và công bội $q=-2$. Giá trị của $u_2$ bằng",
+      "options": [
+        "$10$",
+        "$-4$",
+        "$-16$",
+        "$6$"
+      ],
+      "answer": "B",
+      "solution": "Vì $u_3=u_2\\cdot q$ nên $u_2=\\dfrac{u_3}{q}=\\dfrac{8}{-2}=-4$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-11",
+      "type": "mc",
+      "title": "Nguyên hàm của hàm số mũ",
+      "lesson": "g12/antiderivatives",
+      "skill": "Tìm nguyên hàm của hàm số mũ",
+      "levels": [
+        "NB"
+      ],
+      "prompt": "Nguyên hàm của hàm số $f(x)=3^x$ là",
+      "options": [
+        "$\\dfrac{3^{x+1}}{x+1}+C$",
+        "$3^x+C$",
+        "$\\dfrac{3^x}{\\ln 3}+C$",
+        "$3^x\\ln 3+C$"
+      ],
+      "answer": "C",
+      "solution": "Theo công thức $\\displaystyle\\int a^x\\,dx=\\dfrac{a^x}{\\ln a}+C$ $(0<a\\ne 1)$, ta có $\\displaystyle\\int 3^x\\,dx=\\dfrac{3^x}{\\ln 3}+C$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-12",
+      "type": "tf",
+      "title": "Hình chóp có đáy chữ nhật trong hệ tọa độ",
+      "lesson": "g12/plane-equation",
+      "skill": "Tọa độ, tích có hướng, phương trình mặt phẳng và khoảng cách",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật, cạnh $SA$ vuông góc với mặt phẳng đáy, $AB=1$, $AD=2$ và $SA=3$. Xét hệ trục tọa độ $Oxyz$ có gốc $O$ trùng $A$, các tia $Ox$, $Oy$, $Oz$ lần lượt trùng với các tia $AB$, $AD$, $AS$.",
+      "options": [
+        "Tọa độ điểm $C$ là $(1;\\,2;\\,0)$.",
+        "$\\left[\\overrightarrow{SC},\\overrightarrow{BD}\\right]=(6;\\,3;\\,-4)$.",
+        "Gọi $(P)$ là mặt phẳng chứa đường thẳng $SC$ và song song với đường thẳng $BD$. Phương trình mặt phẳng $(P)$ là $6x+3y+4z-12=0$.",
+        "Khoảng cách giữa đường thẳng $BD$ và mặt phẳng $(P)$ bằng $\\dfrac{6}{61}$."
+      ],
+      "answer": "TFTF",
+      "solution": "Ta có $A(0;\\,0;\\,0)$, $B(1;\\,0;\\,0)$, $D(0;\\,2;\\,0)$, $S(0;\\,0;\\,3)$.\n\na) Đúng. $ABCD$ là hình chữ nhật nên $C(1;\\,2;\\,0)$.\n\nb) Sai. $\\overrightarrow{SC}=(1;\\,2;\\,-3)$, $\\overrightarrow{BD}=(-1;\\,2;\\,0)$ nên $\\left[\\overrightarrow{SC},\\overrightarrow{BD}\\right]=(2\\cdot 0-(-3)\\cdot 2;\\ (-3)\\cdot(-1)-1\\cdot 0;\\ 1\\cdot 2-2\\cdot(-1))=(6;\\,3;\\,4)$.\n\nc) Đúng. $(P)$ có vectơ pháp tuyến $\\vec{n}=(6;\\,3;\\,4)$ và đi qua $S(0;\\,0;\\,3)$ nên $(P)\\colon 6x+3y+4(z-3)=0\\Leftrightarrow 6x+3y+4z-12=0$.\n\nd) Sai. $BD\\parallel(P)$ nên $d(BD,(P))=d(B,(P))=\\dfrac{|6-12|}{\\sqrt{36+9+16}}=\\dfrac{6}{\\sqrt{61}}$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-13",
+      "type": "tf",
+      "title": "Tính đơn điệu và cực trị của hàm số mũ",
+      "lesson": "g12/monotonicity-extrema",
+      "skill": "Đạo hàm, xét dấu và tìm cực trị",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "prompt": "Cho hàm số $f(x)=e^{2x}-2x$.",
+      "options": [
+        "Hàm số có tập xác định là $\\mathbb{R}$.",
+        "Đạo hàm của hàm số đã cho là $f'(x)=2e^{2x}-2$.",
+        "Tập nghiệm của bất phương trình $f'(x)>0$ là $S=(0;\\,+\\infty)$.",
+        "Hàm số đã cho có giá trị cực tiểu bằng $0$."
+      ],
+      "answer": "TTTF",
+      "solution": "a) Đúng. $e^{2x}$ và $2x$ xác định với mọi $x\\in\\mathbb{R}$.\n\nb) Đúng. $f'(x)=2e^{2x}-2$.\n\nc) Đúng. $f'(x)>0\\Leftrightarrow e^{2x}>1\\Leftrightarrow 2x>0\\Leftrightarrow x>0$.\n\nd) Sai. $f'(x)$ đổi dấu từ âm sang dương khi đi qua $x=0$ nên hàm số đạt cực tiểu tại $x=0$, giá trị cực tiểu là $f(0)=e^0-0=1$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-14",
+      "type": "sa",
+      "title": "Mua đất bằng vốn vay lãi kép",
+      "lesson": "g11/real-exponents",
+      "skill": "Bài toán lãi kép",
+      "levels": [
+        "VD"
+      ],
+      "prompt": "Anh Thắng có $500$ triệu đồng và vay thêm ngân hàng $400$ triệu đồng với lãi suất $8\\%$/năm theo thể thức lãi kép, kì hạn $1$ năm. Anh dùng toàn bộ $900$ triệu đồng này để mua một mảnh đất với giá $20$ triệu đồng/m². Sau đúng $2$ năm, anh bán mảnh đất đó với giá $29$ triệu đồng/m² và dùng số tiền thu được trả hết nợ ngân hàng. Sau khi trả nợ xong, anh lãi bao nhiêu triệu đồng so với số vốn $500$ triệu đồng ban đầu (làm tròn kết quả đến hàng đơn vị)?",
+      "options": [],
+      "answer": "338",
+      "solution": "Sau $2$ năm, số tiền anh phải trả ngân hàng là $400\\cdot(1+0{,}08)^2=466{,}56$ (triệu đồng).\n\nDiện tích mảnh đất là $900:20=45$ (m²), số tiền bán đất là $45\\cdot 29=1305$ (triệu đồng).\n\nSố tiền lãi so với vốn ban đầu là $1305-466{,}56-500=338{,}44\\approx 338$ (triệu đồng).",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-15",
+      "type": "sa",
+      "title": "Số ngày nhập hàng để chi phí trung bình thấp nhất",
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu chi phí trung bình mỗi ngày",
+      "levels": [
+        "VD"
+      ],
+      "prompt": "Một đại lí nhập khẩu trái cây tươi để phân phối cho các cửa hàng. Mỗi lần nhập hàng, chi phí vận chuyển khoán là $25$ triệu đồng. Chi phí bảo quản mỗi tạ trái cây còn trong kho là $80$ nghìn đồng/ngày, và trái cây chỉ được bảo quản trong kho tối đa $10$ ngày. Kể từ ngày đầu tiên nhập hàng, mỗi ngày đại lí phân phối $25$ tạ trái cây tới các cửa hàng. Mỗi lần nhập hàng, đại lí cần nhập đủ trái cây cho bao nhiêu ngày phân phối để chi phí trung bình mỗi ngày (gồm chi phí vận chuyển và chi phí bảo quản) là thấp nhất?",
+      "options": [],
+      "answer": "5",
+      "solution": "Giả sử mỗi lần nhập đủ hàng cho $x$ ngày, $x\\in\\mathbb{N}^*$, $x\\le 10$, tức là $25x$ tạ.\n\nSau ngày thứ $k$ $(1\\le k\\le x-1)$, trong kho còn $25(x-k)$ tạ, chi phí bảo quản ngày đó là $0{,}08\\cdot 25(x-k)=2(x-k)$ (triệu đồng).\n\nTổng chi phí là $25+2\\left[(x-1)+(x-2)+\\dots+1\\right]=25+x(x-1)=x^2-x+25$ (triệu đồng).\n\nChi phí trung bình mỗi ngày là $f(x)=x-1+\\dfrac{25}{x}$. Ta có $f(4)=9{,}25$, $f(5)=9$, $f(6)\\approx 9{,}17$, và $f$ giảm trên $[1;\\,5]$, tăng trên $[5;\\,10]$ (vì $f'(x)=1-\\dfrac{25}{x^2}$).\n\nVậy cần nhập đủ hàng cho $5$ ngày.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-16",
+      "type": "sa",
+      "title": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "skill": "Tính góc giữa đường thẳng và mặt phẳng",
+      "levels": [
+        "VD"
+      ],
+      "prompt": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông tại $B$, cạnh bên $SA$ vuông góc với mặt phẳng đáy. Biết $AB=1$, $BC=\\sqrt{2}$ và góc giữa hai mặt phẳng $(SBC)$ và $(ABC)$ bằng $45^\\circ$. Góc giữa đường thẳng $SC$ và mặt phẳng $(ABC)$ bằng bao nhiêu độ?",
+      "options": [],
+      "answer": "30",
+      "solution": "Vì $BC\\perp AB$ và $BC\\perp SA$ nên $BC\\perp(SAB)$, suy ra $BC\\perp SB$. Do đó góc giữa $(SBC)$ và $(ABC)$ là $\\widehat{SBA}=45^\\circ$, nên tam giác $SAB$ vuông cân tại $A$ và $SA=AB=1$.\n\n$AC=\\sqrt{AB^2+BC^2}=\\sqrt{3}$. Hình chiếu của $SC$ trên $(ABC)$ là $AC$ nên góc cần tìm là $\\widehat{SCA}$ với $\\tan\\widehat{SCA}=\\dfrac{SA}{AC}=\\dfrac{1}{\\sqrt{3}}$.\n\nVậy góc giữa $SC$ và $(ABC)$ bằng $30^\\circ$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-17",
+      "type": "sa",
+      "title": "Khoảng cách an toàn giữa hai máy bay",
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Chuyển động thẳng đều trong hệ tọa độ",
+      "levels": [
+        "VDC"
+      ],
+      "prompt": "Trong không gian $Oxyz$ (đơn vị: kilômét), tại cùng một thời điểm, máy bay thứ nhất ở $A(0;\\,35;\\,10)$, bay theo hướng vectơ $\\vec{v}_1=(3;\\,4;\\,0)$ với tốc độ không đổi $900$ km/h; máy bay thứ hai ở $B(31;\\,10;\\,11)$, bay theo hướng vectơ $\\vec{v}_2=(5;\\,12;\\,0)$ với tốc độ không đổi $910$ km/h. Khoảng cách an toàn tối thiểu giữa hai máy bay là $9{,}3$ km. Nếu hai máy bay giữ nguyên hướng và tốc độ thì sau ít nhất bao nhiêu phút kể từ thời điểm trên, hai máy bay vi phạm khoảng cách an toàn (làm tròn kết quả đến hàng phần trăm)?",
+      "options": [],
+      "answer": "8,42",
+      "solution": "Đổi tốc độ: $900$ km/h $=15$ km/phút, $910$ km/h $=\\dfrac{91}{6}$ km/phút.\n\nVectơ vận tốc (mỗi phút) của máy bay thứ nhất cùng hướng $(3;\\,4;\\,0)$, độ dài $15$: $\\vec{u}_1=(9;\\,12;\\,0)$. Của máy bay thứ hai cùng hướng $(5;\\,12;\\,0)$, độ dài $\\dfrac{91}{6}$: $\\vec{u}_2=\\left(\\dfrac{35}{6};\\,14;\\,0\\right)$.\n\nSau $t$ phút: $M(9t;\\,35+12t;\\,10)$, $N\\left(31+\\dfrac{35}{6}t;\\,10+14t;\\,11\\right)$, nên\n\n$MN^2=\\left(31-\\dfrac{19}{6}t\\right)^2+(2t-25)^2+1$.\n\nGiải $MN=9{,}3$ được nghiệm dương nhỏ nhất $t\\approx 8{,}42$ (phút). Trước thời điểm đó $MN>9{,}3$.",
+      "variant": false
+    },
+    {
+      "code": "hnkszt",
+      "anchor": "hnkszt-001-18",
+      "type": "sa",
+      "title": "Khoảng cách giữa hai điểm cực trị",
+      "lesson": "g12/monotonicity-extrema",
+      "skill": "Tìm điểm cực trị của hàm phân thức",
+      "levels": [
+        "TH"
+      ],
+      "prompt": "Đồ thị hàm số $y=\\dfrac{x^2}{x+1}$ có hai điểm cực trị $A$ và $B$. Độ dài đoạn thẳng $AB$ bằng bao nhiêu (làm tròn kết quả đến hàng phần chục)?",
+      "options": [],
+      "answer": "4,5",
+      "solution": "Tập xác định $\\mathbb{R}\\setminus\\{-1\\}$, $y'=\\dfrac{x^2+2x}{(x+1)^2}$; $y'=0\\Leftrightarrow x=0$ hoặc $x=-2$, và $y'$ đổi dấu tại cả hai điểm.\n\n$y(0)=0$, $y(-2)=-4$ nên hai điểm cực trị là $(0;\\,0)$ và $(-2;\\,-4)$.\n\n$AB=\\sqrt{4+16}=\\sqrt{20}\\approx 4{,}5$.",
+      "variant": false
     }
   ]
 }
