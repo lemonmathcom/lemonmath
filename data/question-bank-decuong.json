@@ -2991,6 +2991,14 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "35259408cd3e9cd39dc90f1b2241c5cce7317f23"
+  },
+  "eb2ndl": {
+   "grade": 8,
+   "title": "Đề kiểm tra giữa học kì II Toán 8 năm học 2023 – 2024",
+   "source": "Trường THCS Chương Dương, quận Hoàn Kiếm",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "6d4e5f126fb32d64450ea5fca299d12eaf0dc1bc"
   }
  },
  "questions": [
@@ -34527,6 +34535,27 @@
    "answer": "B",
    "solution": "Trong $\\Delta ABC$ vuông tại $A$:\nCạnh góc vuông $AB$ đối diện với góc $C$.\nTheo hệ thức giữa cạnh và góc trong tam giác vuông: $AB = BC \\cdot \\sin C$.",
    "lesson": "g9/right-triangle-side-angle-relations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "eb2ndl",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Cho hàm số $y = f(x) = 3 - 2x$, có đồ thị là đường thẳng (d). Khẳng định nào sau đây ĐÚNG?",
+   "options": [
+    "$f(-1) = 1$",
+    "Hệ số góc của đường thẳng (d) là 3",
+    "Đường thẳng (d) cắt trục Ox tại điểm có hoành độ là 1,5",
+    "Đường thẳng (d) cắt trục Oy tại điểm có tung độ là -2"
+   ],
+   "answer": "C",
+   "solution": "Xét hàm số $y = f(x) = 3 - 2x$:\n- $f(-1) = 3 - 2(-1) = 3 + 2 = 5 \\neq 1$, loại A.\n- Hệ số góc của đường thẳng $y = -2x + 3$ là $a = -2$, loại B.\n- Đường thẳng cắt trục Ox tại điểm có tung độ $y = 0 \\Rightarrow 3 - 2x = 0 \\Rightarrow x = 1,5$, vậy hoành độ giao điểm với Ox là 1,5, chọn C.\n- Đường thẳng cắt trục Oy tại điểm có hoành độ $x = 0 \\Rightarrow y = 3$, vậy tung độ giao điểm với Oy là 3, loại D.",
+   "lesson": "g8/linear-functions-graphs",
    "levels": [
     "TH"
    ]

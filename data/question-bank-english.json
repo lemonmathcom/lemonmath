@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 50793,
+  "questionCount": 50794,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -56274,6 +56274,12 @@
     "5dc7845d146509b309ff6ac3": {"source":"[[LM0]]Cho góc nhọn [[LM1]] và [[LM2]]. Giá trị của biểu thức [[LM3]] bằng:[[LM4]]\n","en":"[[LM0]]Given an acute angle [[LM1]] with [[LM2]], find the value of [[LM3]].[[LM4]]\n"},
     "b655d4e1954e985620a7e0a2": {"source":"[[LM0]]Ta có [[LM1]].\nBình phương hai vế:\n[[LM2]]\n[[LM3]]\n[[LM4]]\n[[LM5]].[[LM6]]\n","en":"[[LM0]]We have [[LM1]].\nSquaring both sides gives\n[[LM2]]\n[[LM3]]\n[[LM4]]\n[[LM5]].[[LM6]]\n"},
     "de6f2e107b3a215072d9b595": {"source":"[[LM0]]Cho [[LM1]] vuông tại [[LM2]]. Khẳng định nào sau đây là đúng?[[LM3]]\n","en":"[[LM0]]In [[LM1]] with a right angle at [[LM2]], which statement is true?[[LM3]]\n"},
-    "06c695fc1f04404a6bec895c": {"source":"[[LM0]]Trong [[LM1]] vuông tại [[LM2]]:\nCạnh góc vuông [[LM3]] đối diện với góc [[LM4]].\nTheo hệ thức giữa cạnh và góc trong tam giác vuông: [[LM5]].[[LM6]]\n","en":"[[LM0]]In [[LM1]] with a right angle at [[LM2]],\nthe leg [[LM3]] is opposite angle [[LM4]].\nBy the definition of sine, [[LM5]].[[LM6]]\n"}
+    "06c695fc1f04404a6bec895c": {"source":"[[LM0]]Trong [[LM1]] vuông tại [[LM2]]:\nCạnh góc vuông [[LM3]] đối diện với góc [[LM4]].\nTheo hệ thức giữa cạnh và góc trong tam giác vuông: [[LM5]].[[LM6]]\n","en":"[[LM0]]In [[LM1]] with a right angle at [[LM2]],\nthe leg [[LM3]] is opposite angle [[LM4]].\nBy the definition of sine, [[LM5]].[[LM6]]\n"},
+    "4332f54c17ebf95c3a3039cb": {"source":"Đề kiểm tra giữa học kì II Toán [[LM0]] năm học [[LM1]] – [[LM2]]","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester II, [[LM1]]–[[LM2]]"},
+    "1e62aceec35cf7483c76fa6c": {"source":"[[LM0]]Cho hàm số [[LM1]], có đồ thị là đường thẳng (d). Khẳng định nào sau đây ĐÚNG?[[LM2]]\n","en":"[[LM0]]The graph of [[LM1]] is the line (d). Which statement is TRUE? A comma denotes the decimal separator.[[LM2]]\n"},
+    "e6c2afddab060ef03e7b3305": {"source":"[[LM0]]Hệ số góc của đường thẳng (d) là [[LM1]][[LM2]]\n","en":"[[LM0]]The slope of line (d) is [[LM1]][[LM2]]\n"},
+    "037da734f6fd04b6ea317a5f": {"source":"[[LM0]]Đường thẳng (d) cắt trục Ox tại điểm có hoành độ là [[LM1]][[LM2]]\n","en":"[[LM0]]Line (d) crosses the x-axis at the point with x-coordinate [[LM1]][[LM2]]\n"},
+    "95d548a898565a75e106cc92": {"source":"[[LM0]]Đường thẳng (d) cắt trục Oy tại điểm có tung độ là -[[LM1]][[LM2]]\n","en":"[[LM0]]Line (d) crosses the y-axis at the point with y-coordinate -[[LM1]][[LM2]]\n"},
+    "9ad4c3d6841dc9e694f9bee9": {"source":"[[LM0]]Xét hàm số [[LM1]]:[[LM2]]\n[[LM3]]\n[[LM4]][[LM5]], loại A.[[LM6]]\n[[LM7]]Hệ số góc của đường thẳng [[LM8]] là [[LM9]], loại B.[[LM10]]\n[[LM11]]Đường thẳng cắt trục Ox tại điểm có tung độ [[LM12]], vậy hoành độ giao điểm với Ox là [[LM13]], chọn C.[[LM14]]\n[[LM15]]Đường thẳng cắt trục Oy tại điểm có hoành độ [[LM16]], vậy tung độ giao điểm với Oy là [[LM17]], loại D.[[LM18]]\n[[LM19]]\n","en":"[[LM0]]Consider the function [[LM1]].[[LM2]]\n[[LM3]]\n[[LM4]][[LM5]], so A is incorrect.[[LM6]]\n[[LM7]]The slope of the line [[LM8]] is [[LM9]], so B is incorrect.[[LM10]]\n[[LM11]]At the x-intercept, [[LM12]], so the x-coordinate is [[LM13]]. Thus C is correct.[[LM14]]\n[[LM15]]At the y-intercept, [[LM16]], so the y-coordinate is [[LM17]]. Thus D is incorrect.[[LM18]]\n[[LM19]]\n"}
   }
 }
