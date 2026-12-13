@@ -1328,6 +1328,19 @@ function toolsChips(lang, d, ids, label, id) {
   return list.length ? '<p class="tl-chips"' + (id ? ' id="' + id + '"' : '') + '><b>' + esc(label) + '</b> ' + list.map((t) => '<a href="' + relDir(d, toolDir(lang, t)) + '"><span aria-hidden="true">' + esc(t.icon) + '</span> ' + esc((t.nameShort || t.name)[lang]) + '</a>').join('') + '</p>\n' : '';
 }
 
+/* The printable chapter packs by grade on the Teachers page (13/12/2026, owner's request): one closed <details> per grade. */
+function packIndex(lang, d) {
+  const R = UI[lang].review;
+  const rows = tracks.filter((g) => !g.exam && g.status === 'full').map((g) => {
+    const chs = g.chapters.filter((c) => c.pack && c.pack[lang]);
+    if (!chs.length) return '';
+    return '<details class="pk-grade"><summary>' + esc(gName(lang, g)) + ' <small>' + esc(R.packCount(chs.length)) + '</small></summary><ol class="pk-list">' +
+      chs.map((c) => '<li><a href="' + relDir(d, packDir(lang, c)) + '">' + esc(UI[lang].chapterN(c.number) + ': ' + c[lang]) + '</a> <a class="pk-review" href="' + relDir(d, reviewDir(lang, c)) + '">' + esc(R.short) + '</a></li>').join('') +
+      '</ol></details>';
+  }).filter(Boolean);
+  if (!rows.length) return '';
+  return '<section class="pack-index" id="' + (lang === 'vi' ? 'goi-in' : 'print-packs') + '" aria-labelledby="pk-h"><h2 id="pk-h">🖨 ' + esc(R.packIndexH) + '</h2><p>' + esc(R.packIndexLead) + '</p>' + rows.join('\n') + '</section>\n';
+}
 function teachersPage(lang, page, questionBank) {
   const T = UI[lang], d = teachersDir(lang), alt = teachersDir(other(lang));
   const total = BANK_TOTALS[lang] || writeBank(lang, questionBank);
@@ -1339,6 +1352,7 @@ function teachersPage(lang, page, questionBank) {
       teachParts(lang).filter((x) => x.k !== 'home').map((x) => '<a class="tp-card' + (x.k === 'test' ? ' tp-main' : '') + '" href="' + (x.dir === d ? '' : relDir(d, x.dir)) + (x.hash || (x.dir === d ? '#' : '')) + '"><span class="tp-ic" aria-hidden="true">' + x.icon + '</span><span class="tp-t"><b>' + esc(x.name) + '</b><small>' + esc(x.desc) + '</small>' + (x.badge ? '<em>' + esc(x.badge) + '</em>' : '') + '</span></a>').join('') +
     '</div></section>\n' +
     toolsChips(lang, d, TEACH_TOOLS, T.tlTeach, 'teach-tools') +
+    packIndex(lang, d) +
     '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang))) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +

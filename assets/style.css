@@ -1738,3 +1738,14 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 .par-more { margin-top: 2.5em; }
 @media (min-width: 760px) { .par-list { grid-template-columns: 1fr 1fr; } }
 @media print { .par-more, .par-articles .par-list, .par-guide .btn { display: none; } }
+
+/* Printable chapter packs by grade on the Teachers page (13/12/2026) */
+.pack-index{margin:1.75rem 0}
+.pack-index>p{color:var(--muted)}
+.pk-grade{border:1px solid var(--line);border-radius:10px;margin:.45rem 0;padding:.5rem .9rem}
+.pk-grade summary{cursor:pointer;font-weight:600}
+.pk-grade summary small{font-weight:400;color:var(--muted);margin-left:.4rem}
+.pk-list{margin:.5rem 0 .2rem;padding-left:1.4rem}
+.pk-list li{margin:.25rem 0}
+.pk-review{font-size:.9em;margin-left:.4rem;color:var(--muted)}
+@media print{.pack-index{display:none}}
