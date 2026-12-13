@@ -263,7 +263,7 @@
       label: link.replace(/^https:\/\//, '').replace(/\/$/, ''),
       prompt: vietnamese ? 'Tải tài liệu, đáp án, lời giải: ' : 'Resources, answers and solutions: ',
       note: credit.trim() ? fitFooterNote(`${vietnamese ? 'Nguồn' : 'Source'}: ${credit.trim()}`, 132) :
-        vietnamese ? 'Học với lòng hăng say và niềm phấn khởi' : 'Learn maths with curiosity and enthusiasm'
+        vietnamese ? '' : 'Learn maths with curiosity and enthusiasm'
     };
   }
 
@@ -299,7 +299,8 @@
     const [link, qr] = foot.querySelectorAll('a');
     link.href = qr.href = info.url;
     link.textContent = info.label;
-    foot.querySelector('.lm-doc-footer-note').textContent = width < 150 ? fitFooterNote(info.note, width - 49) : info.note;
+    if (!info.note) foot.querySelector('.lm-doc-footer-note').remove();
+    else foot.querySelector('.lm-doc-footer-note').textContent = width < 150 ? fitFooterNote(info.note, width - 49) : info.note;
     if (index) {
       const page = foot.querySelector('.lm-doc-footer-page');
       page.textContent = pageLabel(index, count, '', info.language);
