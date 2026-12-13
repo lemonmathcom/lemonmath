@@ -2935,6 +2935,22 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "76312984032a2ed7617d942a79d757e6ee8bffad"
+  },
+  "2nlt2q": {
+   "grade": 8,
+   "title": "Đề giữa học kì 2 Toán 8 năm 2023 – 2024 trường THCS Nguyễn Bỉnh Khiêm – Long Biên, Hà Nội, mã đề 801",
+   "source": "Trường THCS Nguyễn Bỉnh Khiêm",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "c925cafd01ac23b0ce91795b52f5fb8eb3127cba"
+  },
+  "ef2rwi": {
+   "grade": 8,
+   "title": "Đề kiểm tra học kì 1 Toán 8 Phòng GD&ĐT huyện Thanh Trì – Hà Nội",
+   "source": "Phòng GD&ĐT huyện Thanh Trì",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "25df3d6c3bf85e56f0a09ef09641b40f74f8c489"
   }
  },
  "questions": [
@@ -33692,6 +33708,138 @@
    "answer": "$A(1; -1)$",
    "solution": "Phương trình hoành độ giao điểm của $(d_1)$ và $(d_2)$ là:\n$$2x - 3 = -x \\iff 3x = 3 \\iff x = 1$$\nThay $x = 1$ vào phương trình hàm số $(d_2): y = -x$, ta được $y = -1$.\nVậy tọa độ giao điểm $A$ của $(d_1)$ và $(d_2)$ là $A(1; -1)$.",
    "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "2nlt2q",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Hôm nay, lớp bạn Minh trực cổng trường. Bạn Minh ngồi trước cổng trường để nhìn và hỏi tên rồi ghi lại các bạn học sinh đi học trễ. Hỏi bạn Minh đã thu thập dữ liệu theo phương pháp nào sau đây?",
+   "options": [
+    "Từ nguồn có sẵn",
+    "Quan sát và phỏng vấn",
+    "Lập bảng hỏi",
+    "Nghiên cứu."
+   ],
+   "answer": "B",
+   "solution": "Bạn Minh nhìn (quan sát) và hỏi tên (phỏng vấn) các bạn học sinh đi học muộn để ghi lại số liệu, nên đây là phương pháp quan sát và phỏng vấn.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "2nlt2q",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Bạn lớp trưởng lớp 8A của một trường THCS thu thập được một số thông tin của học sinh lớp 8A như sau:\n- Điểm kiểm tra môn Văn của một số bạn lớp 8A: $7; 8; 7,5; 3; 5; \\dots$\n- Chiều cao (tính bằng $\\text{cm}$) của một số bạn học sinh lớp 8A: $151,5; 149,4; 159,7; 160; 162,5; \\dots$\n- Xếp loại học tập của một số bạn học sinh lớp 8A: tốt, khá, đạt, chưa đạt, $\\dots$\n- Điểm kiểm tra môn Toán của một số bạn học sinh lớp 8A: $3; 7; 10; 8; \\dots$\nTrong các dữ liệu thu thập được, đâu là dữ liệu định tính?",
+   "options": [
+    "Điểm kiểm tra môn toán và chiều cao của một số bạn học sinh",
+    "Xếp loại học tập của một số bạn học sinh",
+    "Điểm kiểm tra môn toán của một số bạn học sinh",
+    "Chiều cao của một số bạn học sinh"
+   ],
+   "answer": "B",
+   "solution": "Dữ liệu định tính là dữ liệu không biểu diễn bằng số thực mà biểu diễn bằng từ ngữ, chữ cái, kí hiệu. Do đó, \"Xếp loại học tập của một số bạn học sinh\" (tốt, khá, đạt, chưa đạt) là dữ liệu định tính.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "2nlt2q",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hệ số góc của đường thẳng",
+   "variant": false,
+   "prompt": "Hệ số góc của đường thẳng $y = 5 - 2x$ là:",
+   "options": [
+    "-2",
+    "5",
+    "-5",
+    "2"
+   ],
+   "answer": "A",
+   "solution": "Viết lại hàm số dưới dạng $y = ax + b$: $y = -2x + 5$.\nDo đó hệ số góc của đường thẳng là $a = -2$.",
+   "lesson": "g8/gradient-of-a-line",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "2nlt2q",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Định lí Thalès trong tam giác",
+   "variant": false,
+   "prompt": "Cho $AB = 10\\text{ cm}$, $CD = 3\\text{ dm}$. Tính tỉ số $\\frac{AB}{CD}$?",
+   "options": [
+    "$\\frac{AB}{CD} = \\frac{10}{3}$",
+    "$\\frac{AB}{CD} = \\frac{3}{10}$",
+    "$\\frac{AB}{CD} = \\frac{1}{3}$",
+    "$\\frac{AB}{CD} = 3$"
+   ],
+   "answer": "C",
+   "solution": "Đổi $CD = 3\\text{ dm} = 30\\text{ cm}$.\nTỉ số $\\frac{AB}{CD} = \\frac{10}{30} = \\frac{1}{3}$.",
+   "lesson": "g8/thales-theorem-triangle",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ef2rwi",
+   "type": "tl",
+   "anchor": "cau-1a",
+   "title": "Câu 1a",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Cho hai biểu thức $A = x - y$ và $B = x + y + 2$. Tính giá trị biểu thức $B$ tại $x = 2; y = -1$.",
+   "options": [],
+   "answer": "3",
+   "solution": "Thay $x = 2$ và $y = -1$ vào biểu thức $B$, ta được:\n$B = 2 + (-1) + 2 = 3$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ef2rwi",
+   "type": "tl",
+   "anchor": "cau-2a",
+   "title": "Câu 2a",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Tính nhanh: $88^2 + 24 \\cdot 88 + 12^2$.",
+   "options": [],
+   "answer": "10000",
+   "solution": "$88^2 + 24 \\cdot 88 + 12^2 = 88^2 + 2 \\cdot 88 \\cdot 12 + 12^2 = (88 + 12)^2 = 100^2 = 10000$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ef2rwi",
+   "type": "tl",
+   "anchor": "cau-2c",
+   "title": "Câu 2c",
+   "skill": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
+   "variant": false,
+   "prompt": "Đơn giản biểu thức: $(x - 3)(x^2 + 3x + 9)$.",
+   "options": [],
+   "answer": "$x^3 - 27$",
+   "solution": "$(x - 3)(x^2 + 3x + 9) = x^3 - 3^3 = x^3 - 27$.",
+   "lesson": "g8/cubes-of-sums-differences",
    "levels": [
     "TH"
    ]
