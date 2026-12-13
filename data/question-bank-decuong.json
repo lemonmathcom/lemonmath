@@ -2727,6 +2727,22 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "4f3930e1b8d391f50ea9de7331d4896d4c714864"
+  },
+  "46obuc": {
+   "grade": 8,
+   "title": "Đề giữa học kỳ I Toán 8 năm 2026–2027, Trường THCS Văn Yên, Hà Nội",
+   "source": "Trường THCS Văn Yên",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "555b1cfdc965310039630573e02c20edb6914ab7"
+  },
+  "loqtrb": {
+   "grade": 9,
+   "title": "Đề cuối học kỳ I Toán 9 năm 2024–2025, Trường THCS Phan Đình Giót, Hà Nội",
+   "source": "Trường THCS Phan Đình Giót",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "368f502ec97016d737b1e3e09521b83bc10306de"
   }
  },
  "questions": [
@@ -29831,6 +29847,433 @@
    "lesson": "g9/linear-inequalities-one-unknown",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "46obuc",
+   "type": "tl",
+   "anchor": "cau-1b",
+   "title": "Câu 1b",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức sau: $(15x^4y^3 - 4x^3y^4 + 20x^2y) : 5x^2y$",
+   "options": [],
+   "answer": "$3x^2y^2 - \\frac{4}{5}xy^3 + 4$",
+   "solution": "$(15x^4y^3 - 4x^3y^4 + 20x^2y) : 5x^2y = 15x^4y^3 : 5x^2y - 4x^3y^4 : 5x^2y + 20x^2y : 5x^2y = 3x^2y^2 - \\frac{4}{5}xy^3 + 4$",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "46obuc",
+   "type": "tl",
+   "anchor": "cau-1c",
+   "title": "Câu 1c",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức sau: $3x^2y(2x^3 - 3y^2 + xy)$",
+   "options": [],
+   "answer": "$6x^5y - 9x^2y^3 + 3x^3y^2$",
+   "solution": "$3x^2y(2x^3 - 3y^2 + xy) = 3x^2y \\cdot 2x^3 - 3x^2y \\cdot 3y^2 + 3x^2y \\cdot xy = 6x^5y - 9x^2y^3 + 3x^3y^2$",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "5pjoqe",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Căn bậc ba và căn thức bậc ba",
+   "variant": false,
+   "prompt": "$\\sqrt[3]{-8}$ có giá trị bằng",
+   "options": [
+    "$3$",
+    "$-2$",
+    "$\\pm 3$",
+    "$9$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\sqrt[3]{-8} = \\sqrt[3]{(-2)^3} = -2$.",
+   "lesson": "g9/cube-roots",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "5pjoqe",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Biểu thức $\\sqrt{5-x}$ có nghĩa khi:",
+   "options": [
+    "$x \\ge -5$",
+    "$x > -5$",
+    "$x \\le 5$",
+    "$x < 5$"
+   ],
+   "answer": "C",
+   "solution": "Biểu thức $\\sqrt{5-x}$ có nghĩa khi $5 - x \\ge 0 \\iff x \\le 5$.",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "5pjoqe",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ vuông ở $A$ có $AB = 4\\text{ cm}$, $BC = 5\\text{ cm}$. Giá trị của $\\cos B$ là:",
+   "options": [
+    "$\\frac{4}{3}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{5}$",
+    "$\\frac{5}{4}$"
+   ],
+   "answer": "C",
+   "solution": "Trong tam giác $ABC$ vuông tại $A$, ta có $\\cos B = \\frac{AB}{BC} = \\frac{4}{5}$.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "5pjoqe",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$ có $AB = 3\\text{ cm}$, $AC = 4\\text{ cm}$, $BC = 5\\text{ cm}$. Tính độ dài đường cao $AH$ ứng với cạnh huyền:",
+   "options": [
+    "4,2 cm",
+    "2,4 cm",
+    "0,8 cm",
+    "3,4 cm"
+   ],
+   "answer": "B",
+   "solution": "Áp dụng hệ thức lượng trong tam giác vuông $ABC$: $AB \\cdot AC = AH \\cdot BC \\iff 3 \\cdot 4 = AH \\cdot 5 \\iff AH = \\frac{12}{5} = 2,4\\text{ cm}$.",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "oyk5be",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phân thức $\\frac{x-3}{x-5}$ là:",
+   "options": [
+    "$x \\neq 3$",
+    "$x \\neq 5$",
+    "$x \\neq -3$",
+    "$x \\neq -5$"
+   ],
+   "answer": "B",
+   "solution": "Điều kiện xác định của phân thức $\\frac{x-3}{x-5}$ là mẫu thức khác 0: $x - 5 \\neq 0 \\iff x \\neq 5$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "oyk5be",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Biểu thức nào sau đây không phải là phân thức đại số?",
+   "options": [
+    "$\\frac{3x}{y}$",
+    "$\\frac{-5}{x-7}$",
+    "$\\frac{7x+1}{2}$",
+    "$\\frac{2x-4}{0}$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức đại số là một biểu thức có dạng $\\frac{A}{B}$, trong đó $A, B$ là những đa thức và $B$ phải khác đa thức 0. Do đó biểu thức $\\frac{2x-4}{0}$ không phải là phân thức đại số vì mẫu bằng 0.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "oyk5be",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Mẫu của phân thức $\\frac{2x+1}{x-3}$ là:",
+   "options": [
+    "$2x + 1$",
+    "$x$",
+    "$x - 3$",
+    "$2x$"
+   ],
+   "answer": "C",
+   "solution": "Phân thức $\\frac{2x+1}{x-3}$ có tử thức là $2x+1$ và mẫu thức là $x-3$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "oyk5be",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả rút gọn phân thức $\\frac{14x^3y^2}{21xy^6}$ là:",
+   "options": [
+    "$\\frac{2x^2}{3y^4}$",
+    "$\\frac{2x^3}{3y^3}$",
+    "$\\frac{2(x+5)}{3(y+5)}$",
+    "$\\frac{2x^2y^4}{3y}$"
+   ],
+   "answer": "A",
+   "solution": "Rút gọn phân thức: $\\frac{14x^3y^2}{21xy^6} = \\frac{14}{21} \\cdot \\frac{x^3}{x} \\cdot \\frac{y^2}{y^6} = \\frac{2}{3}x^2 \\cdot \\frac{1}{y^4} = \\frac{2x^2}{3y^4}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "oyk5be",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Trong các hàm số sau, hàm số nào là hàm số bậc nhất?",
+   "options": [
+    "$y = (x-2)(x+1)$",
+    "$y = 3x - 5$",
+    "$y = -x^2 + 5$",
+    "$y = \\frac{1}{x}$"
+   ],
+   "answer": "B",
+   "solution": "Hàm số bậc nhất là hàm số được cho bởi công thức $y = ax + b$ trong đó $a, b$ là các số cho trước và $a \\neq 0$. Do đó $y = 3x - 5$ là hàm số bậc nhất.",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "oyk5be",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Đồ thị hàm số $y = ax \\quad (a \\neq 0)$ là đường thẳng luôn đi qua:",
+   "options": [
+    "Điểm A(1; 0)",
+    "Điểm B(0; 1)",
+    "Gốc toạ độ O(0; 0)",
+    "Điểm C(0; -1)"
+   ],
+   "answer": "C",
+   "solution": "Đồ thị hàm số $y = ax$ luôn đi qua gốc tọa độ $O(0; 0)$ vì khi $x = 0$ thì $y = a \\cdot 0 = 0$.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "loqtrb",
+   "type": "tl",
+   "anchor": "bai-i-b",
+   "title": "Bài I.b",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Giải phương trình: $\\sqrt{25x+50} + 3\\sqrt{x+2} - \\frac{2}{3}\\sqrt{9x+18} = 12$",
+   "options": [],
+   "answer": "$x = 2$",
+   "solution": "ĐK: $x \\ge -2$.\nPhương trình tương đương:\n$5\\sqrt{x+2} + 3\\sqrt{x+2} - \\frac{2}{3} \\cdot 3\\sqrt{x+2} = 12$\n$\\Leftrightarrow 5\\sqrt{x+2} + 3\\sqrt{x+2} - 2\\sqrt{x+2} = 12$\n$\\Leftrightarrow 6\\sqrt{x+2} = 12$\n$\\Leftrightarrow \\sqrt{x+2} = 2$\n$\\Leftrightarrow x + 2 = 4$\n$\\Leftrightarrow x = 2$ (thỏa mãn).\nVậy $x = 2$.",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "r3mhyy",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Thể tích của hình lập phương có độ dài một cạnh bằng $3 \\text{ (cm)}$ là",
+   "options": [
+    "$3 \\text{ (cm}^3\\text{)}$",
+    "$9 \\text{ (cm}^3\\text{)}$",
+    "$27 \\text{ (cm}^3\\text{)}$",
+    "$1 \\text{ (cm}^3\\text{)}$"
+   ],
+   "answer": "C",
+   "solution": "Thể tích hình lập phương là $V = 3^3 = 27 \\text{ (cm}^3\\text{)}$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "r3mhyy",
+   "type": "tl",
+   "anchor": "cau-13c",
+   "title": "Câu 13c",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Thực hiện phép tính: $(-3)^3 - \\sqrt{25} + |1,2|$",
+   "options": [],
+   "answer": "-30,8",
+   "solution": "$(-3)^3 - \\sqrt{25} + |1,2| = -27 - 5 + 1,2 = -32 + 1,2 = -30,8$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "r3mhyy",
+   "type": "tl",
+   "anchor": "cau-14b",
+   "title": "Câu 14b",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Tìm $x$, biết: $\\frac{36}{x} = \\frac{18}{5}$",
+   "options": [],
+   "answer": "10",
+   "solution": "$\\frac{36}{x} = \\frac{18}{5} \\Rightarrow 18x = 36 \\cdot 5 \\Rightarrow 18x = 180 \\Rightarrow x = 10$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3et2tn",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Trong các biểu thức sau biểu thức nào là đơn thức?",
+   "options": [
+    "$3x^2 - y$",
+    "$5xy^2$",
+    "$4x^2(x + 2y)$",
+    "$7xyz - x^2$"
+   ],
+   "answer": "B",
+   "solution": "Đơn thức là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc một tích giữa các số và các biến. Biểu thức $5xy^2$ là một đơn thức. Các biểu thức còn lại là đa thức.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "3et2tn",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Tính hiệu hai đa thức $(4xy + 5 - 3y^2) - (4xy - 3y^2)$, ta được kết quả là:",
+   "options": [
+    "$8xy + 5$",
+    "$5 - 6y^2$",
+    "$5$",
+    "$5 - 3y^2$"
+   ],
+   "answer": "C",
+   "solution": "$(4xy + 5 - 3y^2) - (4xy - 3y^2) = 4xy + 5 - 3y^2 - 4xy + 3y^2 = (4xy - 4xy) + (3y^2 - 3y^2) + 5 = 5$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3et2tn",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Chia đơn thức $-15x^4y^3$ cho đơn thức $5xy^2$ ta được kết quả là:",
+   "options": [
+    "$-3x^3y$",
+    "$-15x^3y - 3$",
+    "$3x^3y^2$",
+    "$-5x^3y$"
+   ],
+   "answer": "A",
+   "solution": "$(-15x^4y^3) : (5xy^2) = (-15 : 5) \\cdot (x^4 : x) \\cdot (y^3 : y^2) = -3x^3y$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3et2tn",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Một hình chóp tứ giác đều có diện tích xung quanh bằng $120\\text{ cm}^2$, độ dài trung đoạn bằng $6\\text{ cm}$. Độ dài cạnh đáy của hình chóp tứ giác đều đó là:",
+   "options": [
+    "$7\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$9\\text{ cm}$",
+    "$10\\text{ cm}$"
+   ],
+   "answer": "D",
+   "solution": "Diện tích xung quanh của hình chóp tứ giác đều là: $S_{xq} = p \\cdot d$, với $p$ là nửa chu vi đáy, $d$ là trung đoạn.\nChu vi đáy là: $P = \\frac{2S_{xq}}{d} = \\frac{2 \\cdot 120}{6} = 40\\text{ cm}$.\nĐộ dài cạnh đáy là: $40 : 4 = 10\\text{ cm}$.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3et2tn",
+   "type": "tl",
+   "anchor": "bai-1",
+   "title": "Bài 1",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Thực hiện phép tính:\na) $3x(x^2 - 5x + 2)$\nb) $(12x^4y^3 + 4x^3y^4 - 8x^3y^3) : (4xy^2)$",
+   "options": [],
+   "answer": "a) $3x^3 - 15x^2 + 6x$; b) $3x^3y + x^2y^2 - 2x^2y$",
+   "solution": "a) $3x(x^2 - 5x + 2) = 3x \\cdot x^2 - 3x \\cdot 5x + 3x \\cdot 2 = 3x^3 - 15x^2 + 6x$.\nb) $(12x^4y^3 + 4x^3y^4 - 8x^3y^3) : (4xy^2) = 12x^4y^3 : (4xy^2) + 4x^3y^4 : (4xy^2) - 8x^3y^3 : (4xy^2) = 3x^3y + x^2y^2 - 2x^2y$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3et2tn",
+   "type": "tl",
+   "anchor": "bai-4",
+   "title": "Bài 4",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "variant": false,
+   "prompt": "Phân tích đa thức thành nhân tử:\na) $5x^2 - 4xy$\nb) $(3x - y)^2 - x^2$\nc) $x^2 - 4xy + 4y^2 + x - 2y$",
+   "options": [],
+   "answer": "a) $x(5x - 4y)$; b) $(2x - y)(4x - y)$; c) $(x - 2y)(x - 2y + 1)$",
+   "solution": "a) $5x^2 - 4xy = x(5x - 4y)$.\nb) $(3x - y)^2 - x^2 = [(3x - y) - x][(3x - y) + x] = (2x - y)(4x - y)$.\nc) $x^2 - 4xy + 4y^2 + x - 2y = (x - 2y)^2 + (x - 2y) = (x - 2y)(x - 2y + 1)$.",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "VD"
    ]
   }
  ]
