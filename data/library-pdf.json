@@ -1394,5 +1394,21 @@
     "tieu_de": "Đề học sinh giỏi Toán 10 năm 2023 – 2024 trường THPT Yên Phong 2 – Bắc Ninh",
     "loai": "de-thi",
     "tep_pdf": "kho-de-thi/nguon-ngan-hang/lop-10/nm6zs2/de-goc.pdf"
+  },
+  {
+    "ma": "lq2pmf",
+    "ngay_dang": "2026-12-13",
+    "lop": 12,
+    "tieu_de": "Đề học sinh giỏi Toán 12 cấp tỉnh năm 2023 – 2024 sở GD&ĐT Đồng Nai",
+    "loai": "de-thi",
+    "tep_pdf": "kho-de-thi/nguon-ngan-hang/lop-12/lq2pmf/de-goc.pdf"
+  },
+  {
+    "ma": "npnlws",
+    "ngay_dang": "2026-12-13",
+    "lop": 11,
+    "tieu_de": "Đề giữa học kì 2 Toán 11 năm 2023 – 2024 trường THPT Nguyễn Tất Thành – TP HCM",
+    "loai": "de-thi",
+    "tep_pdf": "kho-de-thi/nguon-ngan-hang/lop-11/npnlws/de-goc.pdf"
   }
 ]
