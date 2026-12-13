@@ -26,7 +26,7 @@ const { render, esc, parseQuiz, optCols } = require('./render.js');
 const { renderMiniTests } = require('./lesson-mini-tests.js');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
-const { worksheet, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
+const { worksheet, chapterPack, PACK_DIR, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetCredit, worksheetDownload,
   pastPaperCount, pastPapersText, renderPastPapers } = require('./library.js');
 const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-preview.js');
@@ -860,6 +860,7 @@ function chapterPage(lang, ch) {
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
     '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(ch.summary[lang]) + '</p></div></header>\n' + pageActions(lang, d) + offBox(lang, d, g, ch) +
     (hasReview(ch) ? '<a class="review-card" href="' + relDir(d, reviewDir(lang, ch)) + '"><b>📝 ' + esc(T.review.cardH) + '</b><span>' + esc(T.review.cardText) + '</span></a>\n' : '') +
+    (ch.pack && ch.pack[lang] ? '<p class="pack-link"><a href="' + relDir(d, packDir(lang, ch)) + '">🖨 ' + esc(T.review.packLink) + '</a> <small>' + esc(T.review.packNote) + '</small></p>\n' : '') +
     '<ol class="lesson-list">\n' + items + '\n</ol>\n' + levelPractice(lang, d, ch, 'lp-chapter');
   const title = seoTitle(g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
   put(lang, d, alt, shell({
@@ -943,7 +944,7 @@ function chapterReviewPage(lang, ch) {
   const toc = r.headings.length >= 2 ? '<nav class="toc" aria-label="' + esc(T.onThisPage) + '"><p class="toc-title">' + esc(T.onThisPage) + '</p><ol>' + r.headings.map((h) => '<li><a href="#' + h.id + '">' + h.html + '</a></li>').join('') + '</ol></nav>' : '';
   const body = '<article class="lesson chapter-review" data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, chapterDir(lang, ch)) + '">' + esc(name) + '</a></nav>\n' +
     '<h1>' + esc(R.h1(ch.number, ch[lang])) + '</h1>\n<p class="lead">' + esc(R.lead(ch.lessons.length, quiz.length >= 4 ? quiz.length : 0)) + '</p>\n' +
-    pageActions(lang, d) + toc + '\n<div class="prose">\n' + resolveLinks(r.html, d, lang, d) + '\n</div>\n' + levelPractice(lang, d, ch) +
+    pageActions(lang, d, ch.pack && ch.pack[lang] ? { before: '<a class="btn btn-outline" href="' + relDir(d, packDir(lang, ch)) + '">🖨 ' + esc(R.packLink) + '</a> ' } : undefined) + toc + '\n<div class="prose">\n' + resolveLinks(r.html, d, lang, d) + '\n</div>\n' + levelPractice(lang, d, ch) +
     '<div class="lesson-actions"><a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a></div>\n</article>';
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(R.title(ch.number, ch[lang], g.n)), description: clip(R.desc(ch[lang], g.n), 160), body,
@@ -1027,6 +1028,23 @@ function lessonPage(lang, ls) {
   }), C.modified);
 }
 
+/* Printable chapter pack for teachers (13/12/2026, see chapterPack in tools/worksheet.js). Returns true when written. */
+const packDir = (lang, ch) => px.join(chapterDir(lang, ch), PACK_DIR[lang]);
+function chapterPackPage(lang, ch) {
+  if (!hasReview(ch)) return false;
+  const d = packDir(lang, ch), cd = chapterDir(lang, ch);
+  const quizMd = ch.lessons.flatMap((ls) => reviewPick(ls).map((q) => q[lang])).join('\n\n');
+  const r = chapterPack({
+    lang, title: ch[lang], number: ch.number, gradeLabel: gName(lang, ch.grade), canonical: abs(reviewDir(lang, ch)), backHref: '../',
+    footerUrl: documentLink(cd, lang), assets: relFile(d, 'assets') + '/', quizMd,
+    lessons: ch.lessons.map((ls) => ({ number: ls.number, title: ls.content[lang].meta.title, md: ls.content[lang].body, summary: reviewParts(ls.content[lang].body).summary })),
+    renderMd: (md) => resolveLinks(render(md, { marked, katex, lang, warn: (m) => warn(d + ' (gói in): ' + m) }).html, d, lang, d + ' (gói in)')
+  });
+  if (!r) return false;
+  fs.mkdirSync(path.join(OUT, d), { recursive: true });
+  fs.writeFileSync(path.join(OUT, d, 'index.html'), r.html);
+  return true;
+}
 function worksheetPage(lang, ls) {
   const C = ls.content[lang], d = lessonDir(lang, ls);
   const r = worksheet({
@@ -1902,7 +1920,7 @@ async function main() {
     ['primary', 'middle', 'high'].forEach((l) => levelPage(lang, l));
     tracks.forEach((g) => {
       gradePage(lang, g);
-      if (g.status === 'full') g.chapters.filter((c) => c.lessons.length).forEach((c) => { if (hasReview(c)) chapterReviewPage(lang, c); chapterPage(lang, c); });
+      if (g.status === 'full') g.chapters.filter((c) => c.lessons.length).forEach((c) => { c.pack = c.pack || {}; c.pack[lang] = chapterPackPage(lang, c); if (hasReview(c)) chapterReviewPage(lang, c); chapterPage(lang, c); });
     });
     lessons.forEach((ls) => { ls.ws = ls.ws || {}; ls.ws[lang] = worksheetPage(lang, ls); lessonPage(lang, ls); });
     if (about[lang]) aboutPage(lang, about[lang]);

@@ -1718,3 +1718,6 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 .lp-level span{font-size:.9em;color:var(--muted)}
 .lp-nb{border-left:4px solid #7CC47F}.lp-th{border-left:4px solid #5DA9E9}.lp-vd{border-left:4px solid #F2A541}.lp-vdc{border-left:4px solid #E5625E}.lp-all{border-left:4px solid var(--lemon)}
 @media print{.level-practice{display:none}}
+
+.pack-link{margin:-.5rem 0 1.25rem}.pack-link small{display:block;color:var(--muted)}
+@media print{.pack-link{display:none}}

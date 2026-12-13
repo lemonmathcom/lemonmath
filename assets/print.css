@@ -101,3 +101,8 @@ img, svg { max-width: 100%; height: auto; }
   .ws-fields i { width: 48mm; max-width: 60vw; }
   .ws-foot, .ws-qrbox { font-size: 9.5pt; }
 }
+
+/* Printable chapter pack (13/12/2026) */
+.ws-pack .ws-box h3 { margin: 2px 0 4px; font-size: 11pt; }
+.ws-pack-lesson { margin-top: 14px; }
+.ws-pack-lesson > .ws-h2 { break-after: avoid; }
