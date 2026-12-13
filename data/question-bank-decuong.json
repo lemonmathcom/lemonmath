@@ -2863,6 +2863,38 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "782a68dbc1997543f09f4761a5ddfb7fe5f0c5c9"
+  },
+  "lsfbku": {
+   "grade": 9,
+   "title": "Đề giữa học kì 2 Toán 9 năm 2024 – 2025 trường THCS Cầu Giấy – Hà Nội",
+   "source": "Trường THCS Cầu Giấy, Hà Nội",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "8c16b464b25b5cc189a6922db62ea82875685d98"
+  },
+  "7jyqql": {
+   "grade": 7,
+   "title": "Đề học kì 1 Toán 7 năm 2024 – 2025 trường THCS Đồng Khởi – TP HCM",
+   "source": "Trường THCS Đồng Khởi, TP HCM",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "24dbcf19d311d86ad493d6fe69cda14740cc3916"
+  },
+  "soxn4r": {
+   "grade": 8,
+   "title": "Đề giữa học kì 1 Toán 8 năm 2024 – 2025 phòng GD&ĐT Mỹ Hào – Hưng Yên",
+   "source": "Phòng GD&ĐT thị xã Mỹ Hào, Hưng Yên",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "caee4cec1a011ce078943cc10d3b7104c0c11d31"
+  },
+  "vqo4ry": {
+   "grade": 8,
+   "title": "Đề khảo sát chất lượng học kì 1 Toán 8 năm 2023 – 2024 phòng GD&ĐT Hưng Hà",
+   "source": "Phòng GD&ĐT Hưng Hà, Thái Bình",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "182f3b81d84efb25b05b5c018313620e00a2a76d"
   }
  },
  "questions": [
@@ -31941,6 +31973,946 @@
    "lesson": "g8/triangle-similarity-conditions",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "lsfbku",
+   "type": "tl",
+   "anchor": "cau-1-1",
+   "title": "Câu 1.1",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Cho hai biểu thức: $A = \\dfrac{3}{\\sqrt{x} - 3} - \\dfrac{\\sqrt{x} + 15}{x - 9}$ và $B = \\dfrac{\\sqrt{x} + 3}{\\sqrt{x} - 3}$ với $x \\ge 0; x \\neq 9$.\n1) Tính giá trị của $B$ tại $x = 4$.",
+   "options": [],
+   "answer": "-5",
+   "solution": "Điều kiện: $x \\ge 0, x \\neq 9$.\nThay $x = 4$ (thỏa mãn điều kiện) vào biểu thức $B$, ta có:\n$B = \\dfrac{\\sqrt{4} + 3}{\\sqrt{4} - 3} = \\dfrac{2 + 3}{2 - 3} = \\dfrac{5}{-1} = -5$.\nVậy tại $x = 4$, $B = -5$.",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7jyqql",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Tập hợp các số thực được ký hiệu là:",
+   "options": [
+    "$\\mathbb{N}$",
+    "$\\mathbb{Q}$",
+    "$\\mathbb{R}$",
+    "$\\mathbb{Z}$"
+   ],
+   "answer": "C",
+   "solution": "Tập hợp các số thực được ký hiệu là $\\mathbb{R}$.",
+   "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "7jyqql",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Giá trị gần đúng khi làm tròn đến hàng phần trăm của $\\sqrt{47}$ là:",
+   "options": [
+    "$6,8$",
+    "$6,9$",
+    "$6,85$",
+    "$6,86$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\sqrt{47} \\approx 6,85565...$ Làm tròn đến hàng phần trăm (hai chữ số thập phân) ta được $6,86$.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7jyqql",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Viết biểu thức $\\left[\\left(-\\frac{1}{2}\\right)^3\\right]^2$ dưới dạng lũy thừa của một số hữu tỉ:",
+   "options": [
+    "$\\left(-\\frac{1}{2}\\right)^6$",
+    "$\\left(-\\frac{1}{2}\\right)^5$",
+    "$\\left(-\\frac{1}{2}\\right)^3$",
+    "$\\left(-\\frac{1}{2}\\right)^2$"
+   ],
+   "answer": "A",
+   "solution": "Áp dụng công thức lũy thừa của lũy thừa: $\\left(a^m\\right)^n = a^{m \\cdot n}$, ta có: $\\left[\\left(-\\frac{1}{2}\\right)^3\\right]^2 = \\left(-\\frac{1}{2}\\right)^{3 \\cdot 2} = \\left(-\\frac{1}{2}\\right)^6$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7jyqql",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Giá trị của $\\sqrt{196}$ là:",
+   "options": [
+    "$98$",
+    "$-98$",
+    "$14$",
+    "$-14$"
+   ],
+   "answer": "C",
+   "solution": "Vì $14^2 = 196$ và căn bậc hai số học của một số không âm là số không âm nên $\\sqrt{196} = 14$.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "7jyqql",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Hộp đựng quà có dạng hình lập phương với cạnh là $40\\text{ cm}$. Thể tích của hộp quà là:",
+   "options": [
+    "$64000\\text{ cm}^3$",
+    "$1600\\text{ cm}^2$",
+    "$6400\\text{ cm}^3$",
+    "$6400\\text{ cm}^2$"
+   ],
+   "answer": "A",
+   "solution": "Thể tích hình lập phương là: $V = 40^3 = 64000\\text{ (cm}^3\\text{)}$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7jyqql",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+   "variant": false,
+   "prompt": "Cho tia $Oz$ là tia phân giác của $\\widehat{xOy}$. Biết $\\widehat{xOy} = 60^o$. Số đo của $\\widehat{xOz}$ là:",
+   "options": [
+    "$30^\\circ$",
+    "$160^\\circ$",
+    "$120^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Vì $Oz$ là tia phân giác của $\\widehat{xOy}$ nên $\\widehat{xOz} = \\frac{\\widehat{xOy}}{2} = \\frac{60^\\circ}{2} = 30^\\circ$.",
+   "lesson": "g7/angle-pairs-bisectors",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Khai triển hằng đẳng thức $(y^2 - 5^2)$ được kết quả là",
+   "options": [
+    "$(y - 5)(y - 5)$",
+    "$(y + 25)(y - 25)$",
+    "$(y + 5)(y - 5)$",
+    "$(y + 5)(y + 5)$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$, ta có:\n$$y^2 - 5^2 = (y - 5)(y + 5) = (y + 5)(y - 5)$$",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Kết quả của phép chia $(20x^4y - 25x^2y^2 - 5x^2y) : 5x^2y$ là:",
+   "options": [
+    "$4x^2 + 5y - 1$",
+    "$-4x^2 - 5y - 1$",
+    "$4x^2 - 5y$",
+    "$4x^2 - 5y - 1$"
+   ],
+   "answer": "D",
+   "solution": "Ta thực hiện chia từng hạng tử của đa thức cho đơn thức:\n$$\\begin{aligned} (20x^4y - 25x^2y^2 - 5x^2y) : 5x^2y &= (20x^4y : 5x^2y) - (25x^2y^2 : 5x^2y) - (5x^2y : 5x^2y) \\\\ &= 4x^2 - 5y - 1 \\end{aligned}$$",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Đa thức $15xyz - 3x^5 + 7y^4$ có bao nhiêu hạng tử?",
+   "options": [
+    "$3$",
+    "$4$",
+    "$2$",
+    "$1$"
+   ],
+   "answer": "A",
+   "solution": "Đa thức $15xyz - 3x^5 + 7y^4$ gồm $3$ hạng tử là $15xyz$, $-3x^5$ và $7y^4$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $3x \\cdot (2 - 5xy^2)$ là:",
+   "options": [
+    "$6x + 15x^2y^2$",
+    "$5x + 8x^2y^2$",
+    "$6x - 15x^2y^2$",
+    "$5x - 8x^2y^2$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $3x \\cdot (2 - 5xy^2) = 3x \\cdot 2 - 3x \\cdot 5xy^2 = 6x - 15x^2y^2$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Trong các cặp đơn thức sau, những cặp nào đồng dạng",
+   "options": [
+    "$-8xy$ và $-12xy$",
+    "$-6x^2y^2$ và $-6x^2y$",
+    "$9x^4$ và $9x^2$",
+    "$-9x^2y$ và $9y^2x$"
+   ],
+   "answer": "A",
+   "solution": "Hai đơn thức $-8xy$ và $-12xy$ có hệ số khác $0$ và có cùng phần biến $xy$ nên chúng là hai đơn thức đồng dạng.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Kết quả của phép chia $(9x^2 - 25) : (3x + 5)$ là",
+   "options": [
+    "$3x + 5$",
+    "$9x - 5$",
+    "$3x - 5$",
+    "$3x - 25$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $9x^2 - 25 = (3x)^2 - 5^2 = (3x - 5)(3x + 5)$.\nDo đó $(9x^2 - 25) : (3x + 5) = \\frac{(3x - 5)(3x + 5)}{3x + 5} = 3x - 5$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Thực hiện phép tính nhân $(a - 1)(a + 2)$ ta được kết quả:",
+   "options": [
+    "$a^2 - 4a + 3$",
+    "$a^2 + a - 2$",
+    "$a^2 - 3$",
+    "$a^2 + 3$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $(a - 1)(a + 2) = a \\cdot a + a \\cdot 2 - 1 \\cdot a - 1 \\cdot 2 = a^2 + 2a - a - 2 = a^2 + a - 2$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hình chữ nhật",
+   "variant": false,
+   "prompt": "Hãy chọn câu trả lời đúng. Hình thang cân $ABCD$ là hình chữ nhật khi:",
+   "options": [
+    "$AB = BC$",
+    "$\\hat{C} = 90^\\circ$",
+    "$AC = BD$",
+    "$BC = CD$"
+   ],
+   "answer": "B",
+   "solution": "Hình thang cân có một góc vuông là hình chữ nhật.",
+   "lesson": "g8/rectangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Viết biểu thức $(x^2 + 4x + 5 + y^2 - 2y)$ dưới dạng tổng hai bình phương được kết quả là",
+   "options": [
+    "$(x + 2)^2 - (y + 1)^2$",
+    "$(x + 2)^2 + (y - 1)^2$",
+    "$(x + 2)^2 + (y + 1)^2$",
+    "$(x + 2)^2 - (y - 1)^2$"
+   ],
+   "answer": "B",
+   "solution": "Biến đổi biểu thức:\n$$\\begin{aligned} x^2 + 4x + 5 + y^2 - 2y &= (x^2 + 4x + 4) + (y^2 - 2y + 1) \\\\ &= (x + 2)^2 + (y - 1)^2 \\end{aligned}$$",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Kết quả của phép chia $2(x^2 + 1)^3 : \\frac{1}{3}(x^2 + 1)$ là:",
+   "options": [
+    "$\\frac{1}{6}(x^2 + 1)$",
+    "$6(x^2 + 1)^2$",
+    "$6(x^2 + 1)^4$",
+    "$\\frac{2}{3}(x^2 + 1)^2$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $2(x^2 + 1)^3 : \\frac{1}{3}(x^2 + 1) = \\left(2 : \\frac{1}{3}\\right) \\cdot (x^2 + 1)^{3 - 1} = 6(x^2 + 1)^2$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Áp dụng hằng đẳng thức ta có $(2x - 3y)^2 = 4x^2 - ... + 9y^2$. Biểu thức điền vào ... là",
+   "options": [
+    "$4xy$",
+    "$2xy$",
+    "$12xy$",
+    "$36xy$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $(2x - 3y)^2 = (2x)^2 - 2 \\cdot 2x \\cdot 3y + (3y)^2 = 4x^2 - 12xy + 9y^2$.\nVậy biểu thức điền vào dấu ... là $12xy$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-20",
+   "title": "Câu 20",
+   "skill": "Tứ giác",
+   "variant": false,
+   "prompt": "Cho hình thang $ABCD$ có $AB // CD$. Biết $\\hat{A} = 100^\\circ$, tính $\\hat{D}$.",
+   "options": [
+    "$80^\\circ$",
+    "$100^\\circ$",
+    "$90^\\circ$",
+    "$50^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Vì $AB // CD$ nên hai góc $\\hat{A}$ và $\\hat{D}$ ở vị trí trong cùng phía, do đó:\n$$\\hat{A} + \\hat{D} = 180^\\circ \\Rightarrow \\hat{D} = 180^\\circ - 100^\\circ = 80^\\circ$$",
+   "lesson": "g8/quadrilaterals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-23",
+   "title": "Câu 23",
+   "skill": "Tứ giác",
+   "variant": false,
+   "prompt": "Tổng các góc của một tứ giác bằng",
+   "options": [
+    "$270^\\circ$",
+    "$180^\\circ$",
+    "$360^\\circ$",
+    "$720^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Tổng các góc trong một tứ giác luôn bằng $360^\\circ$.",
+   "lesson": "g8/quadrilaterals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-24",
+   "title": "Câu 24",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Chọn câu trả lời đúng. Thu gọn $(12x^2y - 7xy + 2) - (x^3y + 5xy - 6)$ ta được đa thức",
+   "options": [
+    "$-x^3y + 12xy + 8$",
+    "$-x^3y - 12x^2y - 12xy - 8$",
+    "$-x^3y + 12x^2y - 12xy + 8$",
+    "$-x^3y - 12x^2y - 12xy$"
+   ],
+   "answer": "C",
+   "solution": "Bỏ dấu ngoặc và thu gọn:\n$$\\begin{aligned} (12x^2y - 7xy + 2) - (x^3y + 5xy - 6) &= 12x^2y - 7xy + 2 - x^3y - 5xy + 6 \\\\ &= -x^3y + 12x^2y - 12xy + 8 \\end{aligned}$$",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-27",
+   "title": "Câu 27",
+   "skill": "Hình bình hành",
+   "variant": false,
+   "prompt": "Hãy chọn khẳng định SAI. Hình bình hành $ABCD$ có:",
+   "options": [
+    "$AB = CD$",
+    "$AC = BD$",
+    "$\\hat{A} = \\hat{C}; \\hat{B} = \\hat{D}$",
+    "$AD = BC$"
+   ],
+   "answer": "B",
+   "solution": "Trong hình bình hành, hai đường chéo $AC$ và $BD$ chưa chắc bằng nhau (chúng bằng nhau khi là hình chữ nhật). Do đó B là khẳng định sai.",
+   "lesson": "g8/parallelograms",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-28",
+   "title": "Câu 28",
+   "skill": "Hình thoi và hình vuông",
+   "variant": false,
+   "prompt": "Cho hình thoi $ABCD$ có hai đường chéo $AC$ và $BD$ cắt nhau tại $O$ thì $\\widehat{BOC}$ là",
+   "options": [
+    "Góc vuông.",
+    "Góc nhọn.",
+    "Góc bẹt.",
+    "Góc tù."
+   ],
+   "answer": "A",
+   "solution": "Hình thoi có hai đường chéo vuông góc với nhau tại trung điểm của mỗi đường, nên $AC \\perp BD$ tại $O \\Rightarrow \\widehat{BOC} = 90^\\circ$ (góc vuông).",
+   "lesson": "g8/rhombuses-and-squares",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-29",
+   "title": "Câu 29",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Khai triển hằng đẳng thức $(x + 2)^2$ được kết quả là",
+   "options": [
+    "$x^2 + 4x - 4$",
+    "$x^2 + 2x + 2$",
+    "$x^2 + 4x + 4$",
+    "$x^2 - 4x + 4$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $(x + 2)^2 = x^2 + 2 \\cdot x \\cdot 2 + 2^2 = x^2 + 4x + 4$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-30",
+   "title": "Câu 30",
+   "skill": "Hình bình hành",
+   "variant": false,
+   "prompt": "Cho hình bình hành $ABCD$ có $\\hat{A} - \\hat{B} = 20^\\circ$. Xác định số đo $\\hat{A}; \\hat{B}$",
+   "options": [
+    "$\\hat{A} = 80^\\circ, \\hat{B} = 60^\\circ$",
+    "$\\hat{A} = 100^\\circ, \\hat{B} = 80^\\circ$",
+    "$\\hat{A} = 80^\\circ, \\hat{B} = 100^\\circ$",
+    "$\\hat{A} = 120^\\circ, \\hat{B} = 100^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Vì $ABCD$ là hình bình hành nên hai góc kề một cạnh bù nhau: $\\hat{A} + \\hat{B} = 180^\\circ$.\nKết hợp với $\\hat{A} - \\hat{B} = 20^\\circ$, ta có:\n$$\\hat{A} = \\frac{180^\\circ + 20^\\circ}{2} = 100^\\circ, \\quad \\hat{B} = 180^\\circ - 100^\\circ = 80^\\circ$$",
+   "lesson": "g8/parallelograms",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-31",
+   "title": "Câu 31",
+   "skill": "Hình thoi và hình vuông",
+   "variant": false,
+   "prompt": "Cho hình vuông có chu vi $28\\text{ cm}$. Diện tích hình vuông là",
+   "options": [
+    "$28\\text{ cm}^2$",
+    "$14\\text{ cm}^2$",
+    "$4\\text{ cm}^2$",
+    "$49\\text{ cm}^2$"
+   ],
+   "answer": "D",
+   "solution": "Độ dài cạnh hình vuông là $a = 28 : 4 = 7\\text{ cm}$.\nDiện tích hình vuông là $S = a^2 = 7^2 = 49\\text{ cm}^2$.",
+   "lesson": "g8/rhombuses-and-squares",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-33",
+   "title": "Câu 33",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Trong các biểu thức đại số sau, biểu thức nào không phải đơn thức?",
+   "options": [
+    "$8$",
+    "$-3x + 6$",
+    "$5x^7y^2z$",
+    "$x^5y^2$"
+   ],
+   "answer": "B",
+   "solution": "Biểu thức $-3x + 6$ có chứa phép cộng hai hạng tử nên là một đa thức, không phải đơn thức.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-34",
+   "title": "Câu 34",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Cho đa thức $P = x^2 - 2y + xy + 1$ và $Q = x^2 + y - x^2y^2 - 1$. Đa thức $G$ sao cho $G + P = Q$ là",
+   "options": [
+    "$G = 3y - x^2y^2 - xy - 2$",
+    "$G = 3y + x^2y^2 - xy - 2$",
+    "$G = 3y + x^2y^2 - 2xy - 2$",
+    "$G = 3y - x^2y^2 - 2xy - 2$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $G = Q - P$:\n$$\\begin{aligned} G &= (x^2 + y - x^2y^2 - 1) - (x^2 - 2y + xy + 1) \\\\ &= x^2 + y - x^2y^2 - 1 - x^2 + 2y - xy - 1 \\\\ &= 3y - x^2y^2 - xy - 2 \\end{aligned}$$",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-35",
+   "title": "Câu 35",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Tích $(-9xy) \\cdot \\frac{1}{9}y \\cdot x^2$ bằng",
+   "options": [
+    "$-x^3y^2$",
+    "$-81x^3y^2$",
+    "$18x^3y^2$",
+    "$-9x^3y^2$"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $(-9xy) \\cdot \\frac{1}{9}y \\cdot x^2 = \\left(-9 \\cdot \\frac{1}{9}\\right) \\cdot (x \\cdot x^2) \\cdot (y \\cdot y) = -x^3y^2$.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-37",
+   "title": "Câu 37",
+   "skill": "Hình bình hành",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ nhọn, có trực tâm $H$. Các đường thẳng vuông góc với $AB$ tại $B$, vuông góc với $AC$ tại $C$ cắt nhau ở $D$. Khẳng định nào sau đây là SAI",
+   "options": [
+    "$CH // BD$",
+    "$BH = CD$",
+    "$HB = HC$",
+    "$BH // CD$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $CH \\perp AB$ và $BD \\perp AB \\Rightarrow CH // BD$.\nLại có $BH \\perp AC$ và $CD \\perp AC \\Rightarrow BH // CD$.\nDo đó tứ giác $BHCD$ là hình bình hành $\\Rightarrow BH = CD$ và $CH = BD$.\nKhẳng định $HB = HC$ chưa chắc đúng vì tam giác $ABC$ chưa chắc cân.",
+   "lesson": "g8/parallelograms",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-38",
+   "title": "Câu 38",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Giá trị của biểu thức $B = 9m^2 - 6mn + n^2$ tại $3m - n - 2 = 0$ là",
+   "options": [
+    "$9$",
+    "$4$",
+    "$2$",
+    "$0$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $B = (3m - n)^2$.\nTừ $3m - n - 2 = 0 \\Rightarrow 3m - n = 2$.\nThay vào biểu thức ta được $B = 2^2 = 4$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-39",
+   "title": "Câu 39",
+   "skill": "Hình thoi và hình vuông",
+   "variant": false,
+   "prompt": "Cho hình thoi $ABCD$ có $\\hat{D} = 60^\\circ, AB = 9\\text{ cm}$. Khi đó độ dài $AC$ bằng",
+   "options": [
+    "$9\\text{ cm}$",
+    "$18\\text{ cm}$",
+    "$4,5\\text{ cm}$",
+    "$3\\text{ cm}$"
+   ],
+   "answer": "A",
+   "solution": "Tam giác $ADC$ có $AD = DC = AB = 9\\text{ cm}$ (tính chất hình thoi) và $\\hat{D} = 60^\\circ$ nên $\\triangle ADC$ là tam giác đều.\nDo đó $AC = AD = 9\\text{ cm}$.",
+   "lesson": "g8/rhombuses-and-squares",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-40",
+   "title": "Câu 40",
+   "skill": "Hình chữ nhật",
+   "variant": false,
+   "prompt": "Hãy chọn câu trả lời đúng. Hình bình hành $ABCD$ là hình chữ nhật khi:",
+   "options": [
+    "$AB = BC$",
+    "$BC = CD$",
+    "$AC \\perp BD$",
+    "$AC = BD$"
+   ],
+   "answer": "D",
+   "solution": "Hình bình hành có hai đường chéo bằng nhau ($AC = BD$) là hình chữ nhật.",
+   "lesson": "g8/rectangles",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-42",
+   "title": "Câu 42",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Bậc của đa thức $x^2y^2 + xy^5 - x^2y^4$ là",
+   "options": [
+    "$6$",
+    "$7$",
+    "$5$",
+    "$4$"
+   ],
+   "answer": "A",
+   "solution": "Các hạng tử trong đa thức có bậc lần lượt là:\n- $x^2y^2$ có bậc $2 + 2 = 4$\n- $xy^5$ có bậc $1 + 5 = 6$\n- $-x^2y^4$ có bậc $2 + 4 = 6$\nHạng tử có bậc cao nhất là $6$ nên bậc của đa thức là $6$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-43",
+   "title": "Câu 43",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Viết biểu thức $x^2 - 18x + 81$ dưới dạng bình phương của một hiệu được kết quả là",
+   "options": [
+    "$(9 - x)^2$",
+    "$(x + 81)^2$",
+    "$(x - 81)^2$",
+    "$(9 + x)^2$"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $x^2 - 18x + 81 = x^2 - 2 \\cdot x \\cdot 9 + 9^2 = (x - 9)^2 = (9 - x)^2$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-44",
+   "title": "Câu 44",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Kết quả của phép chia $20a^2b^2c^3 : 5ab^2c$ là:",
+   "options": [
+    "$20ac^2$",
+    "$20ac$",
+    "$4ac^2$",
+    "$4abc^2$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $20a^2b^2c^3 : 5ab^2c = (20:5) \\cdot (a^2:a) \\cdot (b^2:b^2) \\cdot (c^3:c) = 4ac^2$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-45",
+   "title": "Câu 45",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Thu gọn đa thức $25x - 3y - 2^5x + 7$ ta được:",
+   "options": [
+    "$-7x - 3y + 7$",
+    "$15x - 3y + 7$",
+    "$25x - 3y + 7$",
+    "$-23x - 3y + 7$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $2^5 = 32$.\nBiểu thức thu gọn: $(25x - 32x) - 3y + 7 = -7x - 3y + 7$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-46",
+   "title": "Câu 46",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Giá trị của biểu thức $(a - b)^2$ khi $a + b = 7; ab = 12$ là",
+   "options": [
+    "$0$",
+    "$2$",
+    "$3$",
+    "$1$"
+   ],
+   "answer": "D",
+   "solution": "Biến đổi $(a - b)^2 = (a + b)^2 - 4ab$.\nThay $a + b = 7$ và $ab = 12$ vào, ta được:\n$$(a - b)^2 = 7^2 - 4 \\cdot 12 = 49 - 48 = 1$$",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-47",
+   "title": "Câu 47",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Cho đa thức $A = x^2 - 5xy$ và đa thức $B = y + 5xy$. Khi đó $A + B = ?$",
+   "options": [
+    "$x^2 + y$",
+    "$x^2 - y - 10xy$",
+    "$x^2 - y$",
+    "$x^2 + y - 10xy$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $A + B = (x^2 - 5xy) + (y + 5xy) = x^2 + (-5xy + 5xy) + y = x^2 + y$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "soxn4r",
+   "type": "mc",
+   "anchor": "cau-48",
+   "title": "Câu 48",
+   "skill": "Hình bình hành",
+   "variant": false,
+   "prompt": "Cho hình bình hành $ABCD$ có $AB = 5\\text{ cm}, AD = 7\\text{ cm}$. Chu vi hình bình hành $ABCD$ là:",
+   "options": [
+    "$48\\text{ cm}$",
+    "$24\\text{ cm}$",
+    "$36\\text{ cm}$",
+    "$12\\text{ cm}$"
+   ],
+   "answer": "B",
+   "solution": "Chu vi hình bình hành $ABCD$ là $C = 2 \\cdot (AB + AD) = 2 \\cdot (5 + 7) = 24\\text{ cm}$.",
+   "lesson": "g8/parallelograms",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "vqo4ry",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Trong 4 biểu thức sau: $2xy$; $-5$; $3x^2 + x$; $x - 2y$, có mấy biểu thức là đơn thức?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "solution": "Biểu thức đơn thức là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc một tích giữa các số và các biến.\n- $2xy$ là đơn thức.\n- $-5$ là đơn thức.\n- $3x^2 + x$ là tổng của hai đơn thức (đa thức).\n- $x - 2y$ là hiệu của hai đơn thức (đa thức).\nVậy có 2 biểu thức là đơn thức.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "vqo4ry",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Đa thức $5x^5 - \\frac{1}{2}x^3 + \\frac{3}{4}x^2y^2 - 5x^5 + 8y^2 - 7$ có bậc:",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "8"
+   ],
+   "answer": "A",
+   "solution": "Thu gọn đa thức:\n$5x^5 - \\frac{1}{2}x^3 + \\frac{3}{4}x^2y^2 - 5x^5 + 8y^2 - 7$\n$= (5x^5 - 5x^5) - \\frac{1}{2}x^3 + \\frac{3}{4}x^2y^2 + 8y^2 - 7$\n$= - \\frac{1}{2}x^3 + \\frac{3}{4}x^2y^2 + 8y^2 - 7$.\nCác hạng tử có bậc lần lượt là: 3; $2+2=4$ (bậc của $\\frac{3}{4}x^2y^2$); 2; 0.\nBậc của đa thức là bậc của hạng tử có bậc cao nhất, bằng 4.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vqo4ry",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Đa thức $x^2 - 5x - 6$ là kết quả của phép nhân",
+   "options": [
+    "$(x - 5)(x - 6)$",
+    "$(x - 6)(x + 1)$",
+    "$(x - 3)(x + 2)$",
+    "$(x + 3)(x - 2)$"
+   ],
+   "answer": "B",
+   "solution": "Thực hiện nhân đa thức ở đáp án B:\n$(x - 6)(x + 1) = x^2 + x - 6x - 6 = x^2 - 5x - 6$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vqo4ry",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Hãy chọn đẳng thức sai",
+   "options": [
+    "$(x + y)^2 = x^2 + 2xy + y^2$",
+    "$(x - y)^3 = x^3 - 3x^2y + 3xy^2 - y^3$",
+    "$x^2 + y^2 = (x + y)(x - y)$",
+    "$x^3 - y^3 = (x - y)(x^2 + xy + y^2)$"
+   ],
+   "answer": "C",
+   "solution": "Ta có hằng đẳng thức hiệu hai bình phương là: $x^2 - y^2 = (x + y)(x - y)$.\nDo đó đẳng thức $x^2 + y^2 = (x + y)(x - y)$ ở câu C là sai.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "vqo4ry",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Đa thức $4x^2 - 4x + 1$ được viết dưới dạng bình phương là",
+   "options": [
+    "$(4x + 1)^2$",
+    "$(4x - 1)^2$",
+    "$(2x + 1)^2$",
+    "$(2x - 1)^2$"
+   ],
+   "answer": "D",
+   "solution": "$4x^2 - 4x + 1 = (2x)^2 - 2 \\cdot 2x \\cdot 1 + 1^2 = (2x - 1)^2$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "NB"
    ]
   }
  ]
