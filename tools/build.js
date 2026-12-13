@@ -576,10 +576,15 @@ function put(lang, dir, altDir, html, lastmod, noindex) {
 /* Pages                                                               */
 /* ------------------------------------------------------------------ */
 
-function gradeTile(lang, d, g) {
+function gradeTile(lang, d, g, compact = false) {
   const T = UI[lang];
   const full = g.status === 'full' && g.chapters.some((c) => c.lessons.length);
   const ids = [].concat(...g.chapters.map((c) => c.lessons.map((l) => l.id)));
+  if (compact && full) {
+    return '<a class="home-grade" href="' + relDir(d, gradeDir(lang, g)) + '" data-lessons="' + ids.join(',') + '">' +
+      '<span class="sr">' + esc(gName(lang, g)) + '</span><span aria-hidden="true">' + g.n + '</span>' +
+      '<span class="gbadge"></span></a>';
+  }
   return '<a class="gtile lvl-' + g.level + (full ? ' full' : '') + '" href="' + relDir(d, gradeDir(lang, g)) + '" data-lessons="' + ids.join(',') + '">' +
     '<span class="sr">' + esc(gName(lang, g)) + '</span>' +
     '<span class="gnum" aria-hidden="true">' + g.n + '</span><span class="glabel" aria-hidden="true">' + esc(T.gradeWord) + '</span>' +
@@ -777,27 +782,52 @@ function homePage(lang) {
   const g10 = grades.find((g) => g.n === 10);
   const levelBlock = (lvl) => {
     const gs = grades.filter((g) => g.level === lvl);
-    return '<section class="level lvl-' + lvl + '" id="cap-' + lvl + '" aria-labelledby="lv-' + lvl + '"><div class="level-head"><h3 id="lv-' + lvl + '">' + esc(T.levels[lvl][0]) + '</h3><p>' + esc(T.levels[lvl][1]) + '</p></div>' +
-      '<div class="gtiles">' + gs.map((g) => gradeTile(lang, d, g)).join('') + '</div></section>';
+    return '<section class="home-level lvl-' + lvl + '" id="cap-' + lvl + '" aria-labelledby="lv-' + lvl + '">' +
+      '<h3 id="lv-' + lvl + '"><a href="' + relDir(d, levelDir(lang, lvl)) + '">' + esc(T.levels[lvl][0]) + ' <span aria-hidden="true">›</span></a></h3>' +
+      '<div class="home-numbers">' + gs.map((g) => gradeTile(lang, d, g, true)).join('') + '</div></section>';
   };
+  const shortcut = (dir, label, symbol) => '<a href="' + relDir(d, dir) + '">' + icon(symbol, 24) + '<span>' + esc(label) + '</span></a>';
+  const toolShortcut = (id, symbol, label) => {
+    const t = TOOLS && TOOLS.live.find((tool) => tool.id === id);
+    return t ? shortcut(toolDir(lang, t), label || (t.nameShort || t.name)[lang], symbol) : '';
+  };
+  const quickLinks = '<nav class="home-quick" id="quick-links" tabindex="-1" aria-label="' + esc(T.quickLinks) + '">' +
+    shortcut(examTarget(lang, pastPaperTrack), pastPaperTrack[lang], 'search') +
+    toolShortcut('math-practice', 'target', T.practiceTopic) + toolShortcut('worksheet-generator', 'ruler') +
+    shortcut(libraryDir(lang), T.readyLibrary, 'shapes') + '</nav>';
+  // The past papers bank already has a direct shortcut above the exam tracks.
+  const featured = new Set(['vao-10', 'thpt', 'danh-gia-nang-luc']);
+  const examCards = (list) => '<div class="cards">' + list.map((e) => examCard(lang, d, e)).join('\n') + '</div>';
+  const more = exams.filter((e) => e !== pastPaperTrack && !featured.has(e.id));
+  const examSection = '<section id="exams" class="grades home-exams" aria-labelledby="exams-h">' +
+    '<div class="home-heading"><h2 id="exams-h">' + esc(T.examsHome) + '</h2><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsAll) + ' →</a></div>' +
+    examCards(exams.filter((e) => featured.has(e.id))) +
+    (more.length ? '<details class="home-more"><summary>' + esc(T.moreExams(more.length)) + '</summary>' + examCards(more) + '</details>' : '') +
+    '</section>\n';
+
   const aiRole = '<section class="features ai-role" aria-labelledby="ai-h"><h2 id="ai-h">' + esc(T.aiH) + '</h2><p class="lead">' + esc(T.aiLead) + '</p><ul class="feat-grid">' +
     T.aiCards.map((c) => '<li class="feat"><span class="feat-ico" aria-hidden="true">' + c[0] + '</span><h3>' + esc(c[1]) + '</h3><p>' + esc(c[2]) + '</p></li>').join('') + '</ul>' +
     '<p class="loop-teach">' + esc(T.aiMore) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiMoreLink) + ' →</a></p></section>\n';
-  const body = '<section class="hero">\n<div class="hero-text">\n<h1>' + esc(T.h1) + '</h1>\n<p class="lead hero-lead">' + esc(T.heroLead) + '</p>\n' +
-    '<p class="hero-actions"><a class="btn" href="#grades">' + esc(T.pickGrade) + '</a> <a class="btn btn-ghost" href="' + relDir(d, insightDir(lang)) + '">' + esc(INSIGHT[lang].name) + '</a> <a class="btn btn-ghost" href="' + relDir(d, libraryDir(lang)) + '">' + esc(libraryText[lang].nav) + '</a></p>\n<nav class="level-jump" aria-label="' + esc(T.pickGrade) + '">' + ['primary', 'middle', 'high'].map((l) => '<a class="btn btn-ghost" href="' + relDir(d, levelDir(lang, l)) + '">' + esc(T.levels[l][0]) + '</a>').join('') + '</nav>\n</div>\n' +
-    '<div class="hero-art" aria-hidden="true">' + mascot({ cls: 'hero-mascot', mood: 'wow' }) + '<span class="float f1">x²</span><span class="float f2">π</span><span class="float f3">∑</span><span class="float f4">√</span></div>\n</section>\n' +
-    '<p class="off-promo"><a class="off-link" href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offHome[0]) + '</a> ' + esc(T.offHome[1]) + '</p>\n' +
-    '<section id="grades" class="grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.pickGrade) + '</h2>\n' + ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p></section>\n' +
-    aiRole + toolsHome(lang, d) +
+  const body = '<div class="hero home-start"><div class="hero-text">' +
+    '<div class="home-title"><span aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) + '</span><h1>' + esc(T.h1) + '</h1></div>' +
+    '<p class="lead hero-lead">' + esc(T.heroLead) + '</p>' +
+    '<a class="btn home-practice" href="' + relDir(d, insightDir(lang)) + '">' + esc(T.practiceLevel) + ' <span aria-hidden="true">→</span></a></div>' +
+    '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.pickGrade) + '</h2>' +
+    '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
+    ['primary', 'middle', 'high'].map(levelBlock).join('\n') +
+    '<p class="home-progress">' + esc(T.gradeProgress) + '</p></section></div>\n' +
+    quickLinks + examSection + toolsHome(lang, d) +
+    '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p>\n' +
     '<section class="features together" aria-labelledby="tg-h"><h2 id="tg-h">' + esc(T.togetherH) + '</h2><div class="cards tg-cards">' +
     '<a class="card" href="' + relDir(d, arenaDir(lang)) + '"><span class="cicon tg-ico" aria-hidden="true">🏟️</span><h3>' + esc(T.arTitle) + '</h3><p>' + esc(T.togetherAr) + '</p></a>' +
     (API_URL ? '<a class="card" href="' + relDir(d, groupsDir(lang)) + '"><span class="cicon tg-ico" aria-hidden="true">👥</span><h3>' + esc(T.grTitle) + '</h3><p>' + esc(T.togetherGr) + '</p></a>' : '') + '</div></section>\n' +
-    '<section id="exams" class="grades" aria-labelledby="exams-h"><h2 id="exams-h">' + esc(T.examsHome) + '</h2>\n<p class="lead">' + esc(T.examsHomeLead) + ' <a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsAll) + ' →</a></p>\n<div class="cards">' + exams.map((e) => examCard(lang, d, e)).join('\n') + '</div></section>\n' +
     '<section class="features loop" aria-labelledby="loop-h"><h2 id="loop-h">' + esc(T.loopH) + '</h2><ol class="feat-grid loop-grid">' +
     T.loop.map((f, i) => '<li class="feat"><span class="feat-ico loop-n">' + (i + 1) + '</span><h3>' + esc(f[0]) + '</h3><p>' + esc(f[1]) + '</p></li>').join('') + '</ol>' +
     '<p class="loop-teach">' + esc(T.loopParent) + ' <a href="' + relDir(d, parentsDir(lang)) + '">' + esc(T.loopParentLink) + ' →</a></p>' +
     '<p class="loop-teach">' + esc(T.loopTeach) + ' <a href="' + relDir(d, teachersDir(lang)) + '">' + esc(T.teachTitle) + ' →</a></p></section>\n' +
-    '<section class="featured" aria-labelledby="g10-h"><h2 id="g10-h">' + esc(T.featuredG10) + '</h2><div class="cards">' + g10.chapters.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div></section>';
+    aiRole +
+    '<p class="off-promo"><a class="off-link" href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offHome[0]) + '</a> ' + esc(T.offHome[1]) + '</p>\n' +
+    '<details class="featured home-more"><summary id="g10-h">' + esc(T.featuredG10) + '</summary><div class="cards">' + g10.chapters.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div></details>';
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: T.homeTitle, description: T.homeDesc, body, wide: true,
     jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(homeDir('en')), inLanguage: LANGS },
@@ -1330,7 +1360,7 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
 }
 
 // a few maths tools on the home page, so they are easy to find (owner's request, 01/12/2026)
-const HOME_TOOLS = ['math-practice', 'graphing-calculator', 'fraction-calculator', 'worksheet-generator', 'variation-table', 'probability-simulator'];
+const HOME_TOOLS = ['graphing-calculator', 'fraction-calculator', 'variation-table', 'probability-simulator'];
 const TEACH_TOOLS = ['whiteboard', 'worksheet-generator', 'graph-paper-generator', 'variation-table', 'equation-editor', 'classroom-timer', 'random-name-picker', 'random-group-maker'];
 function toolsHome(lang, d) {
   if (!TOOLS || !TOOLS.live.length) return '';
