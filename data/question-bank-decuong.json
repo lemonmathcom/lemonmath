@@ -2583,6 +2583,46 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "f73429b0d9ac1068b58b7611ad537f2c63f2a2a7"
+  },
+  "w7ar45": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ II Toán 6 năm 2023–2024, Trường THCS Trần Hưng Đạo, Châu Đức",
+   "source": "Trường THCS Trần Hưng Đạo",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "78be4866612fd2745ade18e8c497638f5885e1e4"
+  },
+  "qiq3vq": {
+   "grade": 7,
+   "title": "Đề cuối học kỳ I Toán 7 năm 2025–2026, Trường THCS Ngọc Thụy, Hà Nội (mã T7-CK1-711)",
+   "source": "Trường THCS Ngọc Thụy",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "9cde3c4678b13ba942fdb5e48a4df26548ead367"
+  },
+  "aycyo6": {
+   "grade": 6,
+   "title": "Đề khảo sát chất lượng học kỳ I Toán 6 năm 2023–2024, Sở Giáo dục và Đào tạo Hà Nam (mã đề 103)",
+   "source": "Sở Giáo dục và Đào tạo Hà Nam",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "4a1d4d550ca1047d33f1f29d35f87e49e5588395"
+  },
+  "2v4fcm": {
+   "grade": 7,
+   "title": "Đề giữa học kỳ I Toán 7 năm 2025–2026, Trường THCS Trưng Vương",
+   "source": "Trường THCS Trưng Vương",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "0bca249d330388f81e32eb83b5bc4deeb2691397"
+  },
+  "j7czjn": {
+   "grade": 9,
+   "title": "Đề kiểm tra thường xuyên Toán 9 học kỳ I lần 1, Trường THCS Lương Thế Vinh (đề số 2)",
+   "source": "Trường THCS Lương Thế Vinh",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "1ea3cef2a4111112da523a7f7c125c5d8d545ca2"
   }
  },
  "questions": [
@@ -28104,6 +28144,353 @@
    "lesson": "g6/outcomes-and-events",
    "levels": [
     "NB"
+   ]
+  },
+  {
+   "code": "w7ar45",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Mở rộng phân số. Phân số bằng nhau",
+   "variant": false,
+   "prompt": "Trong cách viết sau đây, cách viết nào cho ta phân số?",
+   "options": [
+    "$\\frac{4}{7}$",
+    "$\\frac{0,25}{-3}$",
+    "$\\frac{5}{0}$",
+    "$\\frac{6,23}{7,4}$"
+   ],
+   "answer": "A",
+   "solution": "Phân số có dạng $\\frac{a}{b}$ với $a, b \\in \\mathbb{Z}$ và $b \\neq 0$. Do đó chỉ có cách viết $\\frac{4}{7}$ là phân số.",
+   "lesson": "g6/g6-equivalent-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "w7ar45",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Mở rộng phân số. Phân số bằng nhau",
+   "variant": false,
+   "prompt": "Phân số đối của phân số $-\\frac{16}{25}$ là?",
+   "options": [
+    "$\\frac{10}{75}$",
+    "$\\frac{25}{16}$",
+    "$\\frac{6}{8}$",
+    "$\\frac{16}{25}$"
+   ],
+   "answer": "D",
+   "solution": "Phân số đối của phân số $-\\frac{16}{25}$ là $-\\left(-\\frac{16}{25}\\right) = \\frac{16}{25}$.",
+   "lesson": "g6/g6-equivalent-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "w7ar45",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "So sánh phân số. Hỗn số dương",
+   "variant": false,
+   "prompt": "Hỗn số $5 \\frac{2}{3}$ được viết dưới dạng phân số:",
+   "options": [
+    "$\\frac{3}{17}$",
+    "$\\frac{17}{3}$",
+    "$\\frac{5}{3}$",
+    "$\\frac{4}{3}$"
+   ],
+   "answer": "B",
+   "solution": "Ta chuyển hỗn số thành phân số bằng cách: $5 \\frac{2}{3} = \\frac{5 \\cdot 3 + 2}{3} = \\frac{17}{3}$.",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w7ar45",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Hình có trục đối xứng. Hình có tâm đối xứng",
+   "variant": false,
+   "prompt": "Các chữ cái in hoa, chữ nào sau đây có trục đối xứng?",
+   "options": [
+    "F",
+    "N",
+    "A",
+    "S"
+   ],
+   "answer": "C",
+   "solution": "Chữ cái A in hoa có một trục đối xứng dọc đi qua đỉnh.",
+   "lesson": "g6/line-symmetry",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "w7ar45",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+   "variant": false,
+   "prompt": "Điểm $A$ không thuộc đường thẳng $d$ được kí hiệu là?",
+   "options": [
+    "$d \\in A$",
+    "$A \\in d$",
+    "$A \\notin d$",
+    "$A \\subset d$"
+   ],
+   "answer": "C",
+   "solution": "Điểm $A$ không thuộc đường thẳng $d$ được kí hiệu là $A \\notin d$.",
+   "lesson": "g6/points-and-lines",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "qiq3vq",
+   "type": "tl",
+   "anchor": "cau-2b",
+   "title": "Câu 2b",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Tìm $x, y$ biết:\n$$\\frac{x}{7} = \\frac{y}{5} \\quad \\text{và} \\quad x + y = 24$$",
+   "options": [],
+   "answer": "x = 14, y = 10",
+   "solution": "Áp dụng tính chất dãy tỉ số bằng nhau, ta có:\n$$\\frac{x}{7} = \\frac{y}{5} = \\frac{x + y}{7 + 5} = \\frac{24}{12} = 2$$\nTừ đó suy ra:\n$$x = 2 \\cdot 7 = 14$$\n$$y = 2 \\cdot 5 = 10$$",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "aycyo6",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phép cộng và phép trừ phân số",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\frac{19}{48} - \\frac{3}{40}$ là",
+   "options": [
+    "$\\frac{5}{95}$",
+    "$\\frac{77}{48}$",
+    "$\\frac{18}{40}$",
+    "$\\frac{77}{240}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\frac{19}{48} - \\frac{3}{40} = \\frac{19 \\cdot 5}{48 \\cdot 5} - \\frac{3 \\cdot 6}{40 \\cdot 6} = \\frac{95}{240} - \\frac{18}{240} = \\frac{77}{240}$.",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "aycyo6",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Tập hợp",
+   "variant": false,
+   "prompt": "Cho $M$ là tập hợp các chữ cái xuất hiện trong từ \"ĐÔNG ĐÔ\". Viết tập hợp $M$ bằng cách liệt kê các phần tử thì tập hợp $M$ là",
+   "options": [
+    "$M = \\{\\text{Đ; Ô; N; G}\\}$",
+    "$M = \\{\\text{Đ; Ô; N}\\}$",
+    "$M = \\{\\text{Ô; N; G}\\}$",
+    "$M = \\{\\text{N; G}\\}$"
+   ],
+   "answer": "A",
+   "solution": "Các chữ cái trong từ \"ĐÔNG ĐÔ\" gồm: Đ, Ô, N, G, Đ, Ô. Mỗi phần tử trong tập hợp chỉ được liệt kê một lần, do đó $M = \\{\\text{Đ; Ô; N; G}\\}$.",
+   "lesson": "g6/intro-to-sets",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "aycyo6",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Lũy thừa với số mũ tự nhiên",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $10^3 \\cdot 10 ⋅ 10^4$ là",
+   "options": [
+    "$8^8$",
+    "$10^6$",
+    "$10^8$",
+    "$8^6$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $10^3 \\cdot 10 \\cdot 10^4 = 10^3 \\cdot 10^1 \\cdot 10^4 = 10^{3+1+4} = 10^8$.",
+   "lesson": "g6/powers-natural-exponents",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "aycyo6",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Số nguyên tố",
+   "variant": false,
+   "prompt": "Số nào sau đây là số nguyên tố?",
+   "options": [
+    "1",
+    "2",
+    "39",
+    "81"
+   ],
+   "answer": "B",
+   "solution": "Số 2 là số nguyên tố chẵn duy nhất. Số 1 không phải số nguyên tố cũng không phải hợp số. Số $39 = 3 \\cdot 13$ và $81 = 9^2$ là hợp số.",
+   "lesson": "g6/prime-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "aycyo6",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Chu vi và diện tích của một số tứ giác đã học",
+   "variant": false,
+   "prompt": "Cho hình thang cân $ABCD$ có độ dài đáy $AB = 10\\text{cm}$, độ dài đáy $CD = 4\\text{cm}$, độ dài cạnh bên $AD = 5\\text{cm}$. Chu vi của hình thang cân đã cho là",
+   "options": [
+    "$42\\text{cm}$",
+    "$24\\text{cm}$",
+    "$20\\text{cm}$",
+    "$16\\text{cm}$"
+   ],
+   "answer": "B",
+   "solution": "Hình thang cân có hai cạnh bên bằng nhau nên $BC = AD = 5\\text{cm}$. Chu vi hình thang cân là: $AB + CD + AD + BC = 10 + 4 + 5 + 5 = 24\\text{cm}$.",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "aycyo6",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Chu vi và diện tích của một số tứ giác đã học",
+   "variant": false,
+   "prompt": "Cho hình thoi $ABCD$ có chu vi là $40\\text{cm}$. Độ dài cạnh hình thoi này là",
+   "options": [
+    "$1\\text{dm}$",
+    "$20\\text{cm}$",
+    "$10\\text{dm}$",
+    "$40\\text{cm}$"
+   ],
+   "answer": "A",
+   "solution": "Hình thoi có 4 cạnh bằng nhau nên độ dài cạnh hình thoi là: $40 : 4 = 10\\text{cm} = 1\\text{dm}$.",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "aycyo6",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Phép cộng và phép trừ số nguyên. Quy tắc dấu ngoặc",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $(-8) + (-6)$ là",
+   "options": [
+    "-14",
+    "14",
+    "8",
+    "6"
+   ],
+   "answer": "A",
+   "solution": "$(-8) + (-6) = -(8 + 6) = -14$.",
+   "lesson": "g6/add-subtract-integers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "2v4fcm",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Chọn khẳng định đúng:",
+   "options": [
+    "Nếu $a \\in \\mathbb{R}$ thì $a \\in \\mathbb{N}$.",
+    "$-1, (35) \\notin \\mathbb{Q}$.",
+    "$\\sqrt{2} \\in \\mathbb{Z}$.",
+    "$\\sqrt{100} \\in \\mathbb{Q}$."
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\sqrt{100} = 10 \\in \\mathbb{Q}$ nên D đúng. Mệnh đề A sai vì $1,5$ là số thực nhưng không phải số tự nhiên. Mệnh đề B sai vì $-1,(35)$ là số thập phân vô hạn tuần hoàn nên là số hữu tỉ. Mệnh đề C sai vì $1 < \\sqrt{2} < 2$.",
+   "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "2v4fcm",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\left[(1,2)^2\\right]^5 \\cdot 1,2$ được viết dưới dạng một lũy thừa là:",
+   "options": [
+    "$(1,2)^8$",
+    "$(1,2)^9$",
+    "$(1,2)^{10}$",
+    "$(1,2)^{11}$"
+   ],
+   "answer": "D",
+   "solution": "Áp dụng quy tắc lũy thừa của một lũy thừa và nhân hai lũy thừa cùng cơ số, ta được $\\left[(1,2)^2\\right]^5 \\cdot 1,2 = (1,2)^{2 \\cdot 5 + 1} = (1,2)^{11}$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "2v4fcm",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Trong các phân số $\\dfrac{15}{60}; \\dfrac{-11}{20}; \\dfrac{16}{6}; \\dfrac{-5}{8}$; phân số biểu diễn được dưới dạng số thập phân vô hạn tuần hoàn là:",
+   "options": [
+    "$\\dfrac{15}{60}$",
+    "$\\dfrac{-11}{20}$",
+    "$\\dfrac{16}{6}$",
+    "$\\dfrac{-5}{8}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{16}{6}=\\dfrac{8}{3}=2,(6)$ là số thập phân vô hạn tuần hoàn. Ba phân số còn lại đều viết được dưới dạng số thập phân hữu hạn vì $\\dfrac{15}{60}=0,25$, $\\dfrac{-11}{20}=-0,55$ và $\\dfrac{-5}{8}=-0,625$.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "j7czjn",
+   "type": "tl",
+   "anchor": "cau-2b",
+   "title": "Câu 2b",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Giải hệ phương trình sau: $\\left\\{\\begin{matrix} 3x + y = 1 \\\\ 5x - 3y = 25 \\end{matrix}\\right.$",
+   "options": [],
+   "answer": "(2; -5)",
+   "solution": "Từ phương trình thứ nhất, ta có $y = 1 - 3x$. Thế vào phương trình thứ hai, ta được:\n$$5x - 3(1 - 3x) = 25$$\n$$\\Leftrightarrow 5x - 3 + 9x = 25$$\n$$\\Leftrightarrow 14x = 28$$\n$$\\Leftrightarrow x = 2$$\n\nVới $x = 2$, ta tính được: $y = 1 - 3(2) = 1 - 6 = -5$.\n\nVậy hệ phương trình có nghiệm duy nhất là $(x; y) = (2; -5)$.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
    ]
   }
  ]
