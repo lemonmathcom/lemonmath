@@ -810,7 +810,6 @@ function homePage(lang) {
     '<p class="loop-teach">' + esc(T.aiMore) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiMoreLink) + ' →</a></p></section>\n';
   const body = '<div class="hero home-start"><div class="hero-text">' +
     '<div class="home-title"><span aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) + '</span><h1>' + esc(T.h1) + '</h1></div>' +
-    '<p class="lead hero-lead">' + esc(T.heroLead) + '</p>' +
     '<a class="btn home-practice" href="' + relDir(d, insightDir(lang)) + '">' + esc(T.practiceLevel) + ' <span aria-hidden="true">→</span></a></div>' +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.pickGrade) + '</h2>' +
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +

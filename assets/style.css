@@ -710,7 +710,6 @@ body.menu-open .install-bar { display: none; }
 .loop-n { font: 800 1.5rem/1 var(--head); }
 .loop-teach { margin-top: 1em; font-weight: 700; }
 .ai-tip { margin: 1.2em 0 0; padding: 10px 14px; border-left: 4px solid var(--lemon); background: var(--surface); color: var(--muted); font-size: .98rem; border-radius: 0 var(--r) var(--r) 0; }
-.hero-lead { margin: 0 0 .8em; }
 @media print { .ai-tip { display: none; } }
 
 /* ---------- teachers' corner ---------- */
@@ -1777,8 +1776,7 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 .home-title > span { display: flex; flex: none; }
 .home-lemon { width: 112px; height: auto; }
 .home-title h1 { font-size: clamp(2.1rem, 4vw, 3.15rem); text-wrap: balance; margin: 0; }
-.home-start .hero-lead { font-size: 1.1rem; line-height: 1.6; margin: 14px 0 20px; }
-.home-practice { min-height: 46px; }
+.home-practice { margin-top: 20px; min-height: 46px; }
 .home-grades { position: relative; border-radius: 24px; padding: 20px 24px 24px; background: var(--surface); border: 1px solid var(--line); }
 .home-grades h2 { margin: 0 0 10px; font-size: 1.45rem; }
 .home-level + .home-level { margin-top: 8px; }
@@ -1810,8 +1808,7 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
   .home-title { flex-direction: row; align-items: center; }
   .home-title h1 { font-size: clamp(1.55rem, 6vw, 2rem); }
   .home-lemon { width: 54px; flex: none; }
-  .home-start .hero-lead { margin: 4px 0 6px; font-size: 1rem; line-height: 1.45; }
-  .home-practice { min-height: 44px; padding: 8px 16px; font-size: .95rem; }
+  .home-practice { margin-top: 10px; min-height: 44px; padding: 8px 16px; font-size: .95rem; }
   .home-grades { padding: 14px 16px 16px; border-radius: 18px; }
   .home-grades h2 { font-size: 1.2rem; margin-bottom: 2px; }
   .home-level + .home-level { margin-top: 4px; }
@@ -1833,7 +1830,6 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
   .home-title > span { display: none; }
   .home-start { gap: 8px; }
   .home-title h1 { font-size: 1.4rem; }
-  .home-start .hero-lead { margin: 2px 0 4px; }
 }
 @media print {
   .home-start { display: block; }
