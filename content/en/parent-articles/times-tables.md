@@ -20,7 +20,7 @@ This discovery cuts the memory work almost in half. For the numbers 2 to 9, once
 1. **2, 5 and 10.** The 2s are "doubles". The 5s end in 0 or 5, like the minute hand on a clock. The 10s just add a zero.
 2. **3 and 4.** The 4s are double the 2s: 4 × 7 = double 14 = 28.
 3. **9.** The digits of each answer add up to 9 (18, 27, 36…), and the tens digit is one less than the other factor: 9 × 7 = **6**3. Or use the ten-finger trick: hold up both hands, fold down the 7th finger, there are 6 fingers on the left and 3 on the right: 63.
-4. **6, 7 and 8.** By now very few "hard" facts remain: among 3, 4, 6, 7 and 8 there are only **15 pairs**, and most are already in the 3 and 4 tables.
+4. **6, 7 and 8.** By now very few "hard" facts remain: multiplying any two of 3, 4, 6, 7 and 8 (including a number by itself, like 7 × 7) gives only **15 facts**, and most are already in the 3 and 4 tables.
 
 ## Work out hard facts from easy ones
 

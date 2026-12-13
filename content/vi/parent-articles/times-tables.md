@@ -20,7 +20,7 @@ Phát hiện này giúp con bớt được gần một nửa việc phải nhớ
 1. **Bảng 2, bảng 5, bảng 10.** Bảng 2 là “gấp đôi”. Bảng 5 có kết quả tận cùng 0 hoặc 5, như kim phút trên đồng hồ. Bảng 10 chỉ cần thêm chữ số 0.
 2. **Bảng 3 và bảng 4.** Bảng 4 là gấp đôi bảng 2: 4 × 7 = gấp đôi của 14 = 28.
 3. **Bảng 9.** Hai chữ số của kết quả cộng lại bằng 9 (18, 27, 36…), và chữ số hàng chục kém thừa số kia 1 đơn vị: 9 × 7 = **6**3. Hay dùng mẹo mười ngón tay: xòe hai bàn tay, gập ngón thứ 7, bên trái còn 6 ngón, bên phải còn 3 ngón, được 63.
-4. **Bảng 6, 7, 8.** Khi đã thuộc các bảng trên, những phép “khó” chỉ còn lại rất ít: giữa các số 3, 4, 6, 7, 8 có **15 cặp** phép nhân, và phần lớn đã nằm trong bảng 3, bảng 4.
+4. **Bảng 6, 7, 8.** Khi đã thuộc các bảng trên, những phép “khó” chỉ còn lại rất ít: nhân hai số bất kì trong 3, 4, 6, 7, 8 (kể cả nhân một số với chính nó, như 7 × 7) chỉ có **15 phép**, và phần lớn đã nằm trong bảng 3, bảng 4.
 
 ## Suy ra phép khó từ phép dễ
 
