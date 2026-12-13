@@ -2975,6 +2975,22 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "837e54955733d414c69c9e8fe1095b93adc0618d"
+  },
+  "46arft": {
+   "grade": 9,
+   "title": "Đề kiểm tra giữa kì II Toán 9 năm học 2024 – 2025",
+   "source": "Trường THCS Nghĩa Tân, quận Cầu Giấy",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "50c20d724d15794096a5b544036a8873c9a44cc7"
+  },
+  "ee4ytj": {
+   "grade": 9,
+   "title": "Đề khảo sát chất lượng giữa kỳ I Toán 9 năm học 2024 – 2025, mã đề 101",
+   "source": "Phòng GD&ĐT thị xã Mỹ Hào",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "35259408cd3e9cd39dc90f1b2241c5cce7317f23"
   }
  },
  "questions": [
@@ -34124,6 +34140,395 @@
    "lesson": "g9/solving-simultaneous-equations",
    "levels": [
     "NB"
+   ]
+  },
+  {
+   "code": "46arft",
+   "type": "tl",
+   "anchor": "bai-i-1",
+   "title": "Bài I.1",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Cho hai biểu thức $C = \\frac{2\\sqrt{x}+1}{\\sqrt{x}-1}$ và $R = \\frac{\\sqrt{x}}{\\sqrt{x}-1} - \\frac{3}{\\sqrt{x}+1} + \\frac{2}{1-x}$ với $x \\ge 0; x \\neq 1$.\n1) Tính giá trị của biểu thức $C$ khi $x = 9$.",
+   "options": [],
+   "answer": "$\\frac{7}{2}$",
+   "solution": "Thay $x = 9$ (thỏa mãn điều kiện $x \\ge 0; x \\neq 1$) vào biểu thức $C$, ta được:\n$C = \\frac{2\\sqrt{9}+1}{\\sqrt{9}-1} = \\frac{2 \\cdot 3 + 1}{3 - 1} = \\frac{6 + 1}{2} = \\frac{7}{2}$.\nVậy khi $x = 9$ thì $C = \\frac{7}{2}$.",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "46arft",
+   "type": "tl",
+   "anchor": "bai-ii",
+   "title": "Bài II",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "variant": false,
+   "prompt": "Một người đi xe máy từ $A$ đến $B$ trên quãng đường dài $90\\text{ km}$. Lúc quay lại từ $B$ về $A$, người đó đi một đường khác dài $100\\text{ km}$ với vận tốc lớn hơn vận tốc lúc đi $10\\text{ km/h}$. Tính vận tốc của người đó lúc đi từ $A$ đến $B$, biết rằng thời gian lúc về ít hơn thời gian lúc đi 15 phút.",
+   "options": [],
+   "answer": "40 km/h",
+   "solution": "Gọi vận tốc lúc đi từ $A$ đến $B$ là $x$ (km/h) (ĐK: $x > 0$).\nVận tốc lúc về là $x + 10$ (km/h).\nThời gian lúc đi từ $A$ đến $B$ là: $\\frac{90}{x}$ (giờ).\nThời gian lúc về từ $B$ về $A$ là: $\\frac{100}{x+10}$ (giờ).\nĐổi 15 phút = $\\frac{1}{4}$ giờ.\nVì thời gian lúc về ít hơn thời gian lúc đi 15 phút nên ta có phương trình:\n$$\\frac{90}{x} - \\frac{100}{x+10} = \\frac{1}{4}$$\n$$\\Leftrightarrow \\frac{90(x+10) - 100x}{x(x+10)} = \\frac{1}{4}$$\n$$\\Leftrightarrow \\frac{-10x + 900}{x^2 + 10x} = \\frac{1}{4}$$\n$$\\Leftrightarrow x^2 + 10x = 4(-10x + 900)$$\n$$\\Leftrightarrow x^2 + 10x = -40x + 3600$$\n$$\\Leftrightarrow x^2 + 50x - 3600 = 0$$\nTa có $\\Delta = 50^2 - 4 \\cdot 1 \\cdot (-3600) = 2500 + 14400 = 16900 > 0$, $\\sqrt{\\Delta} = 130$.\nPhương trình có 2 nghiệm:\n$x_1 = \\frac{-50 + 130}{2} = 40$ (thỏa mãn)\n$x_2 = \\frac{-50 - 130}{2} = -90$ (loại).\nVậy vận tốc của người đó lúc đi từ $A$ đến $B$ là $40\\text{ km/h}$.",
+   "lesson": "g9/g9-equation-word-problems",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Tổng bình phương các nghiệm nguyên của phương trình $(x-3)^2 + 2(x-3) = 0$ là",
+   "options": [
+    "$-10$",
+    "$10$",
+    "$-8$",
+    "$16$"
+   ],
+   "answer": "B",
+   "solution": "Đặt $t = x - 3$. Phương trình trở thành: $t^2 + 2t = 0 \\Leftrightarrow t(t + 2) = 0 \\Leftrightarrow \\left[\\begin{array}{l} t = 0 \\\\ t = -2 \\end{array}\\right.$\nVới $t = 0 \\Rightarrow x - 3 = 0 \\Leftrightarrow x = 3$ (nghiệm nguyên).\nVới $t = -2 \\Rightarrow x - 3 = -2 \\Leftrightarrow x = 1$ (nghiệm nguyên).\nTổng bình phương các nghiệm nguyên là: $3^2 + 1^2 = 9 + 1 = 10$.",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng",
+   "variant": false,
+   "prompt": "Một ngọn tháp cao $15\\text{ m}$ có bóng trên mặt đất dài $50\\text{ m}$. Khi đó, góc mà tia sáng mặt trời tạo với mặt đất (làm tròn đến độ) là",
+   "options": [
+    "$17^\\circ$",
+    "$73^\\circ$",
+    "$74^\\circ$",
+    "$16^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Gọi góc mà tia sáng mặt trời tạo với mặt đất là $\\alpha$.\nTa có tam giác vuông biểu diễn ngọn tháp, bóng tháp và tia sáng với chiều cao tháp (cạnh đối) là $15\\text{ m}$, bóng trên mặt đất (cạnh kề) là $50\\text{ m}$.\n$\\tan \\alpha = \\frac{15}{50} = 0,3 \\Rightarrow \\alpha \\approx 17^\\circ$.",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Cho $\\tan a = 3$. Khi đó $\\cot a$ bằng",
+   "options": [
+    "$3$",
+    "$\\frac{1}{2}$",
+    "$\\frac{1}{3}$",
+    "$\\sqrt{3}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có hệ thức $\\cot a = \\frac{1}{\\tan a}$.\nVì $\\tan a = 3$ nên $\\cot a = \\frac{1}{3}$.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Trong các hệ phương trình sau, hệ phương trình nào có vô số nghiệm?",
+   "options": [
+    "$\\left\\{\\begin{array}{l} 3x - 2y = 5 \\\\ 6x - 4y = 10 \\end{array}\\right.$",
+    "$\\left\\{\\begin{array}{l} x - y = 1 \\\\ 3x - 3y = 2 \\end{array}\\right.$",
+    "$\\left\\{\\begin{array}{l} 5x - 3y = 1 \\\\ 5x + 2y = 2 \\end{array}\\right.$",
+    "$\\left\\{\\begin{array}{l} 3x - 2y = 5 \\\\ 5x - 3y = 1 \\end{array}\\right.$"
+   ],
+   "answer": "A",
+   "solution": "Hệ phương trình có vô số nghiệm khi các hệ số thỏa mãn $\\frac{a}{a'} = \\frac{b}{b'} = \\frac{c}{c'}$.\nXét hệ A: $\\frac{3}{6} = \\frac{-2}{-4} = \\frac{5}{10} = \\frac{1}{2}$, vậy hệ có vô số nghiệm.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Cho $\\alpha = 33^\\circ$; $\\beta = 57^\\circ$. Khẳng định nào sau đây là sai?",
+   "options": [
+    "$\\sin \\alpha = \\sin \\beta$",
+    "$\\tan \\alpha = \\cot \\beta$",
+    "$\\sin \\alpha = \\cos \\beta$",
+    "$\\cos \\alpha = \\sin \\beta$"
+   ],
+   "answer": "A",
+   "solution": "Vì $\\alpha + \\beta = 33^\\circ + 57^\\circ = 90^\\circ$ nên $\\alpha$ và $\\beta$ là hai góc phụ nhau.\nTa có các tính chất của hai góc phụ nhau:\n- $\\sin \\alpha = \\cos \\beta$\n- $\\cos \\alpha = \\sin \\beta$\n- $\\tan \\alpha = \\cot \\beta$\nDo đó khẳng định $\\sin \\alpha = \\sin \\beta$ là sai.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào sau đây là phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$x^2 + 2y = 1$",
+    "$x + \\frac{3}{y} = 0$",
+    "$0x - 9y = 14$",
+    "$xy + x = 3$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình bậc nhất hai ẩn là phương trình có dạng $ax + by = c$, trong đó $a, b, c$ là các số thực và $a, b$ không đồng thời bằng $0$.\n- $x^2 + 2y = 1$: chứa $x^2$ (không phải bậc nhất).\n- $x + \\frac{3}{y} = 0$: chứa ẩn ở mẫu.\n- $0x - 9y = 14$: là phương trình bậc nhất hai ẩn với $a = 0, b = -9, c = 14$.\n- $xy + x = 3$: chứa tích hai ẩn $xy$.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Cho phương trình $x + 2y = -2$ (1), phương trình nào trong các phương trình sau đây khi kết hợp với (1) để được hệ phương trình vô số nghiệm?",
+   "options": [
+    "$2x - 3y = 3$",
+    "$\\frac{1}{2}x + y = -1$",
+    "$-\\frac{1}{2}x + y = 1$",
+    "$2x - 4y = -4$"
+   ],
+   "answer": "B",
+   "solution": "Để hệ phương trình gồm hai phương trình bậc nhất hai ẩn có vô số nghiệm thì hai phương trình phải tương đương (tỉ lệ các hệ số bằng nhau).\nPhương trình (1): $x + 2y = -2$.\nXét phương trình ở đáp án B: $\\frac{1}{2}x + y = -1$, nhân cả hai vế với $2$ ta được $x + 2y = -2$, trùng với phương trình (1). Do đó hệ sẽ có vô số nghiệm.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-18",
+   "title": "Câu 18",
+   "skill": "Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC$ vuông tại $C$ có $AB = 12$, $\\sin A = \\frac{3}{4}$. Độ dài cạnh $BC$ là",
+   "options": [
+    "$16$",
+    "$9$",
+    "$32,5$",
+    "$14,6$"
+   ],
+   "answer": "B",
+   "solution": "Trong $\\Delta ABC$ vuông tại $C$, cạnh huyền là $AB = 12$.\nCạnh đối diện với góc $A$ là $BC$.\nTa có $\\sin A = \\frac{BC}{AB} \\Rightarrow BC = AB \\cdot \\sin A = 12 \\cdot \\frac{3}{4} = 9$.",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-21",
+   "title": "Câu 21",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Cho hai góc phụ nhau thì",
+   "options": [
+    "sin hai góc bằng nhau.",
+    "tan góc này bằng sin góc kia.",
+    "sin góc này bằng cosin góc kia.",
+    "tan góc này bằng cosin góc kia."
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa và tính chất của hai góc phụ nhau ($\\alpha + \\beta = 90^\\circ$), ta có $\\sin \\alpha = \\cos \\beta$, $\\cos \\alpha = \\sin \\beta$, $\\tan \\alpha = \\cot \\beta$, $\\cot \\alpha = \\tan \\beta$.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-24",
+   "title": "Câu 24",
+   "skill": "Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ cân tại $A$, biết $AB = 20\\text{ cm}$, góc ở đáy là $50^\\circ$. Độ dài cạnh đáy $BC$ của tam giác cân là (kết quả làm tròn đến độ chính xác $0,05$).",
+   "options": [
+    "$26\\text{ cm}$",
+    "$25\\text{ cm}$",
+    "$12,9\\text{ cm}$",
+    "$25,7\\text{ cm}$"
+   ],
+   "answer": "D",
+   "solution": "Kẻ đường cao $AH$ xuống đáy $BC$. Vì tam giác $ABC$ cân tại $A$ nên $AH$ đồng thời là đường trung tuyến, phân giác.\nXét tam giác vuông $AHB$ tại $H$, ta có $AB = 20\\text{ cm}$, góc ở đáy $\\angle B = 50^\\circ$.\nCạnh nửa đáy $HB = AB \\cdot \\cos B = 20 \\cdot \\cos 50^\\circ$.\nĐộ dài cạnh đáy $BC = 2 \\cdot HB = 2 \\cdot 20 \\cdot \\cos 50^\\circ = 40 \\cdot \\cos 50^\\circ \\approx 25,71\\text{ cm}$ (làm tròn thành $25,7\\text{ cm}$).",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-26",
+   "title": "Câu 26",
+   "skill": "Giải bài toán bằng cách lập hệ phương trình",
+   "variant": false,
+   "prompt": "Bác Bình đầu tư $600$ triệu đồng vào hai khoản: Mua trái phiếu với lãi suất $8\\%$ một năm và gửi tiết kiệm ngân hàng với lãi suất $6\\%$ một năm. Cuối năm bác nhận được $44$ triệu đồng tiền lãi. Gọi số tiền bác Bình đầu tư mua trái phiếu là $x$ (triệu đồng), số tiền gửi tiết kiệm ngân hàng là $y$ (triệu đồng) ($0 < x, y < 600$). Hệ phương trình nào sau đây sẽ tìm được số tiền đầu tư cho mỗi khoản?",
+   "options": [
+    "$\\left\\{\\begin{array}{l} x + y = 600 \\\\ 0,08x + 0,06y = 44 \\end{array}\\right.$",
+    "$\\left\\{\\begin{array}{l} x + y = 600 \\\\ 0,8x + 0,6y = 44 \\end{array}\\right.$",
+    "$\\left\\{\\begin{array}{l} x + y = 600 \\\\ 8x + 6y = 44 \\end{array}\\right.$",
+    "$\\left\\{\\begin{array}{l} x + y = 400 \\\\ 0,8x + 0,6y = 600 \\end{array}\\right.$"
+   ],
+   "answer": "A",
+   "solution": "- Tổng số tiền đầu tư là $600$ triệu đồng nên $x + y = 600$.\n- Tổng tiền lãi nhận được là $44$ triệu đồng, với lãi suất trái phiếu là $8\\%$ và tiết kiệm là $6\\%$, ta có phương trình tiền lãi: $0,08x + 0,06y = 44$.\nVậy hệ phương trình là $\\left\\{\\begin{array}{l} x + y = 600 \\\\ 0,08x + 0,06y = 44 \\end{array}\\right.$.",
+   "lesson": "g9/simultaneous-equation-problems",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-27",
+   "title": "Câu 27",
+   "skill": "Bất đẳng thức và tính chất",
+   "variant": false,
+   "prompt": "Dùng kí hiệu để thể hiện số thực $a$ nhỏ hơn $15$ và lớn hơn hoặc bằng $-3$.",
+   "options": [
+    "$-3 < a \\le 15$",
+    "$-3 < a < 15$",
+    "$-3 \\le a \\le 15$",
+    "$-3 \\le a < 15$"
+   ],
+   "answer": "D",
+   "solution": "Số thực $a$ lớn hơn hoặc bằng $-3$ được viết là $-3 \\le a$.\nSố thực $a$ nhỏ hơn $15$ được viết là $a < 15$.\nKết hợp lại ta được $-3 \\le a < 15$.",
+   "lesson": "g9/inequalities-and-properties",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-34",
+   "title": "Câu 34",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Số nghiệm của hệ phương trình $\\left\\{\\begin{array}{l} 2x + 3y = 6 \\\\ 2x - 3y = 6 \\end{array}\\right.$ là",
+   "options": [
+    "vô số nghiệm.",
+    "một nghiệm.",
+    "vô nghiệm.",
+    "hai nghiệm."
+   ],
+   "answer": "B",
+   "solution": "Xét tỉ số các hệ số của hệ phương trình:\n$\\frac{2}{2} \\neq \\frac{3}{-3}$ ($1 \\neq -1$).\nDo đó hệ phương trình có duy nhất một nghiệm (một nghiệm).",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-37",
+   "title": "Câu 37",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Cho tam giác $DEG$ có $DE = 5$, $DG = 12$, $EG = 13$ thì $\\cos E$ bằng",
+   "options": [
+    "$\\frac{12}{13}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{5}{13}$",
+    "$\\frac{12}{5}$"
+   ],
+   "answer": "C",
+   "solution": "Ta thấy $DE^2 + DG^2 = 5^2 + 12^2 = 25 + 144 = 169 = 13^2 = EG^2$.\nTheo định lý Pythagore đảo, tam giác $DEG$ vuông tại $D$.\nKhi đó, $\\cos E = \\frac{DE}{EG} = \\frac{5}{13}$.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-40",
+   "title": "Câu 40",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Cặp số $(3; -2)$ là nghiệm của phương trình nào trong các phương trình sau đây?",
+   "options": [
+    "$0x + 2y = 4$",
+    "$x - y = 1$",
+    "$x - 2y = 7$",
+    "$3x + 0y = -9$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = 3, y = -2$ vào các phương trình:\n- Đáp án C: $3 - 2(-2) = 3 + 4 = 7$ (đúng).",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-43",
+   "title": "Câu 43",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Cho góc nhọn $\\alpha$ và $\\sin \\alpha \\cdot \\cos \\alpha = \\frac{1}{4}$. Giá trị của biểu thức $\\sin^4 \\alpha + \\cos^4 \\alpha$ bằng:",
+   "options": [
+    "$\\frac{7}{8}$",
+    "$1$",
+    "$\\frac{9}{8}$",
+    "$2$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\sin^2 \\alpha + \\cos^2 \\alpha = 1$.\nBình phương hai vế:\n$(\\sin^2 \\alpha + \\cos^2 \\alpha)^2 = 1^2 \\Leftrightarrow \\sin^4 \\alpha + \\cos^4 \\alpha + 2\\sin^2 \\alpha \\cos^2 \\alpha = 1$\n$\\Leftrightarrow \\sin^4 \\alpha + \\cos^4 \\alpha + 2(\\sin \\alpha \\cos \\alpha)^2 = 1$\n$\\Leftrightarrow \\sin^4 \\alpha + \\cos^4 \\alpha + 2\\left(\\frac{1}{4}\\right)^2 = 1$\n$\\Leftrightarrow \\sin^4 \\alpha + \\cos^4 \\alpha + \\frac{1}{8} = 1 \\Leftrightarrow \\sin^4 \\alpha + \\cos^4 \\alpha = 1 - \\frac{1}{8} = \\frac{7}{8}$.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "ee4ytj",
+   "type": "mc",
+   "anchor": "cau-49",
+   "title": "Câu 49",
+   "skill": "Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC$ vuông tại $A$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$AB = AC \\cdot \\sin B$",
+    "$AB = BC \\cdot \\sin C$",
+    "$AB = AC \\cdot \\sin C$",
+    "$AB = BC \\cdot \\sin B$"
+   ],
+   "answer": "B",
+   "solution": "Trong $\\Delta ABC$ vuông tại $A$:\nCạnh góc vuông $AB$ đối diện với góc $C$.\nTheo hệ thức giữa cạnh và góc trong tam giác vuông: $AB = BC \\cdot \\sin C$.",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "levels": [
+    "TH"
    ]
   }
  ]
