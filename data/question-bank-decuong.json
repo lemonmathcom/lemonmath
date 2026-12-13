@@ -2679,6 +2679,54 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "cd01b8fb6bc8d88ad67b99a6dd922f6b41dff7ce"
+  },
+  "7wbzx6": {
+   "grade": 9,
+   "title": "Đề cuối học kỳ I Toán 9 năm 2025–2026, Trường THCS Ngọc Thụy, Hà Nội (mã đề T9-G1-901)",
+   "source": "Trường THCS Ngọc Thụy",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "8ccaacfa70c18125790e75873267b3a8036f7a0f"
+  },
+  "lkzrid": {
+   "grade": 9,
+   "title": "Đề giữa học kỳ I Toán 9 năm 2025–2026, Trường THCS Đại Áng, Hà Nội",
+   "source": "Trường THCS Đại Áng",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "152a2bdd649a0700867f402dbe872ec83a52006e"
+  },
+  "kwsacx": {
+   "grade": 9,
+   "title": "Đề giữa học kỳ II Toán 9 năm 2025–2026, Trường THCS Đức Giang, Hà Nội",
+   "source": "Trường THCS Đức Giang",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "063a7efb4de6cc1ff2b5e96027e7826f3fed6866"
+  },
+  "a6fig2": {
+   "grade": 8,
+   "title": "Đề giữa học kỳ II Toán 8 năm 2024–2025, Trường THCS Nguyễn Bỉnh Khiêm, Hà Nội (mã đề 801)",
+   "source": "Trường THCS Nguyễn Bỉnh Khiêm",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "5b97952fdd118ed367665b609c25cb33fe220762"
+  },
+  "c5ct5q": {
+   "grade": 8,
+   "title": "Đề cuối học kỳ I Toán 8 năm 2025–2026, Trường THCS Đức Giang, Hà Nội",
+   "source": "Trường THCS Đức Giang",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "ac080524253b3f5eadff1904e414a694cf12ccf5"
+  },
+  "fx54d6": {
+   "grade": 9,
+   "title": "Đề cuối học kỳ I Toán 9 năm 2024–2025, Trường THCS Hiệp Phú, TP. Hồ Chí Minh",
+   "source": "Trường THCS Hiệp Phú",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "4f3930e1b8d391f50ea9de7331d4896d4c714864"
   }
  },
  "questions": [
@@ -29503,6 +29551,286 @@
    "lesson": "g9/simplifying-root-expressions",
    "levels": [
     "NB"
+   ]
+  },
+  {
+   "code": "7wbzx6",
+   "type": "tl",
+   "anchor": "bai-i-2-a",
+   "title": "Bài I.2.a",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình: $\\sqrt{x-2} + 3\\sqrt{9x-18} = 10$",
+   "options": [],
+   "answer": "$x = 3$",
+   "solution": "Điều kiện: $x \\ge 2$.\nPhương trình tương đương với: $\\sqrt{x-2} + 3\\sqrt{9(x-2)} = 10$\n$\\Leftrightarrow \\sqrt{x-2} + 9\\sqrt{x-2} = 10$\n$\\Leftrightarrow 10\\sqrt{x-2} = 10$\n$\\Leftrightarrow \\sqrt{x-2} = 1$\n$\\Leftrightarrow x - 2 = 1 \\Leftrightarrow x = 3$ (thoả mãn điều kiện).\nVậy $x = 3$.",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "7wbzx6",
+   "type": "tl",
+   "anchor": "bai-i-2-b",
+   "title": "Bài I.2.b",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Giải hệ phương trình: $\\begin{cases} 2x - 3y = -5 \\\\ -x + 2y = 3 \\end{cases}$",
+   "options": [],
+   "answer": "$(x; y) = (-1; 1)$",
+   "solution": "Hệ phương trình tương đương:\n$\\begin{cases} 2x - 3y = -5 \\\\ -2x + 4y = 6 \\end{cases} \\Leftrightarrow \\begin{cases} y = 1 \\\\ 2x - 3(1) = -5 \\end{cases} \\Leftrightarrow \\begin{cases} y = 1 \\\\ 2x = -2 \\end{cases} \\Leftrightarrow \\begin{cases} x = -1 \\\\ y = 1 \\end{cases}$\nVậy hệ có nghiệm duy nhất $(-1; 1)$.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lkzrid",
+   "type": "tl",
+   "anchor": "cau-1-2",
+   "title": "Câu 1.2",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình: $(2x + 1)^2 = 49$",
+   "options": [],
+   "answer": "x = 3 hoặc x = -4",
+   "solution": "Ta có $(2x + 1)^2 = 49 \\Leftrightarrow \\left[\\begin{array}{l} 2x + 1 = 7 \\\\ 2x + 1 = -7 \\end{array}\\right. \\Leftrightarrow \\left[\\begin{array}{l} 2x = 6 \\\\ 2x = -8 \\end{array}\\right. \\Leftrightarrow \\left[\\begin{array}{l} x = 3 \\\\ x = -4 \\end{array}\\right.$",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lkzrid",
+   "type": "tl",
+   "anchor": "cau-2-2",
+   "title": "Câu 2.2",
+   "skill": "Bất phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải bất phương trình: $4x - 3 > 3(x - 2)$",
+   "options": [],
+   "answer": "x > -3",
+   "solution": "Ta có: $4x - 3 > 3(x - 2) \\Leftrightarrow 4x - 3 > 3x - 6 \\Leftrightarrow 4x - 3x > 3 - 6 \\Leftrightarrow x > -3$.\nVậy nghiệm của bất phương trình là $x > -3$.",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "kwsacx",
+   "type": "tl",
+   "anchor": "cau-2-1",
+   "title": "Câu 2.1",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Cho biểu thức $B = \\frac{\\sqrt{x}-5}{\\sqrt{x}}$ với $x > 0; x \\neq 9$. Tính giá trị biểu thức $B$ khi $x = 81$.",
+   "options": [],
+   "answer": "4/9",
+   "solution": "Điều kiện: $x > 0; x \\neq 9$.\nThay $x = 81$ (thỏa mãn điều kiện) vào biểu thức $B$, ta được:\n$$B = \\frac{\\sqrt{81}-5}{\\sqrt{81}} = \\frac{9-5}{9} = \\frac{4}{9}$$",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "a6fig2",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Bạn lớp trưởng lớp 8A của một trường THCS thu thập được một số thông tin của học sinh lớp 8A như sau:\n\n- Môn thể thao yêu thích của một số bạn học sinh lớp 8A: Bơi lội, Cờ vua, Bóng rổ, ...\n- Chiều cao (tính bằng cm) của một số bạn học sinh lớp 8A: 121,5; 139,4; 119,7; ...\n- Điểm kiểm tra môn Sinh của một số bạn lớp 8A: 7; 8; 9,5; 4; 3,25 ...\n- Điểm kiểm tra môn Toán của một số bạn học sinh lớp 8A: 9; 5; 10; 8; ...\n\nTrong các dữ liệu thu thập được, đâu là dữ liệu định tính?",
+   "options": [
+    "Điểm kiểm tra môn toán và chiều cao của một số bạn học sinh",
+    "Môn thể thao yêu thích của một số bạn học sinh",
+    "Điểm kiểm tra môn toán của một số bạn học sinh",
+    "Chiều cao của một số bạn học sinh"
+   ],
+   "answer": "B",
+   "solution": "Dữ liệu định tính là dữ liệu không thể đo lường bằng số mà dùng để phân loại. Trong các dữ liệu trên, \"Môn thể thao yêu thích\" là dữ liệu định tính, còn điểm số và chiều cao là dữ liệu định lượng.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "a6fig2",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Thống kê số môn thể thao yêu thích của học sinh lớp 8A được cho trong bảng sau:\n\n| STT | Môn thể thao | Số học sinh |\n| :---: | :--- | :---: |\n| 1 | Bóng đá | 15 |\n| 2 | Cầu lông | 10 |\n| 3 | Bóng chuyền | 20 |\n| 4 | Bóng bàn | 5 |\n\nSố học sinh thích bóng chuyền nhiều hơn số học sinh thích bóng bàn bao nhiêu học sinh?",
+   "options": [
+    "10 học sinh",
+    "15 học sinh",
+    "5 học sinh",
+    "20 học sinh"
+   ],
+   "answer": "B",
+   "solution": "Số học sinh thích bóng chuyền là 20 học sinh.\nSố học sinh thích bóng bàn là 5 học sinh.\nSố học sinh thích bóng chuyền nhiều hơn bóng bàn là: $20 - 5 = 15$ học sinh.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "a6fig2",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Thống kê xếp loại học lực của học sinh lớp 8B được cho trong bảng sau:\n\n| Xếp loại học lực | Tốt | Khá | Đạt | Chưa đạt |\n| :--- | :---: | :---: | :---: | :---: |\n| Số học sinh | 10 | 15 | 10 | 5 |\n\nSố học sinh xếp loại học lực Tốt chiếm bao nhiêu % của cả lớp?",
+   "options": [
+    "25%",
+    "12,5%",
+    "5%",
+    "10%"
+   ],
+   "answer": "A",
+   "solution": "Tổng số học sinh lớp 8B là: $10 + 15 + 10 + 5 = 40$ (học sinh).\nSố học sinh xếp loại Tốt là 10 học sinh.\nTỉ lệ % học sinh xếp loại Tốt là: $\\frac{10}{40} \\cdot 100\\% = 25\\%.$",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "a6fig2",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Cho bảng thống kê tỉ lệ các loại mẫu vật trong bảo tàng sinh vật của một trường đại học về những lớp động vật có xương sống: Cá, Lưỡng cư, Bò sát, Chim, Thú. Giá trị chưa hợp lí trong bảng dữ liệu là:\n\n| Lớp động vật | Tỉ lệ mẫu vật (%) |\n| :--- | :---: |\n| Cá | 15% |\n| Lưỡng cư | 10% |\n| Bò sát | 20% |\n| Chim | 25% |\n| Thú | 30% |\n| Tổng | 101% |",
+   "options": [
+    "Dữ liệu về tỉ lệ mẫu vật lớp Cá",
+    "Dữ liệu về tỉ lệ mẫu vật lớp Bò sát",
+    "Dữ liệu về tỉ lệ mẫu vật lớp Thú",
+    "Dữ liệu về tổng tỉ lệ mẫu vật."
+   ],
+   "answer": "D",
+   "solution": "Tổng tỉ lệ phần trăm của tất cả các loại mẫu vật phải bằng $100\\%$, nhưng trong bảng tổng là $101\\%$, do đó dữ liệu về tổng tỉ lệ mẫu vật là chưa hợp lí.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "c5ct5q",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Với điều kiện nào của $x$ thì phân thức $\\frac{x-4}{x+4}$ có nghĩa?",
+   "options": [
+    "$x \\neq -4$",
+    "$x \\neq 0$",
+    "$x \\neq 4$",
+    "$x \\neq -4; x \\neq 4$"
+   ],
+   "answer": "A",
+   "solution": "Phân thức $\\frac{x-4}{x+4}$ có nghĩa khi mẫu thức khác 0, tức là $x + 4 \\neq 0 \\Leftrightarrow x \\neq -4$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "c5ct5q",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Diện tích xung quanh của hình chóp tam giác đều có độ dài trung đoạn $12\\text{cm}$, cạnh đáy $5\\text{cm}$ là:",
+   "options": [
+    "$180\\text{cm}^2$",
+    "$60\\text{cm}^2$",
+    "$90\\text{cm}^2$",
+    "$360\\text{cm}^2$"
+   ],
+   "answer": "C",
+   "solution": "Chu vi đáy của hình chóp tam giác đều là: $C = 3 \\times 5 = 15\\text{ (cm)}$.\nDiện tích xung quanh của hình chóp tam giác đều là: $S_{xq} = \\frac{1}{2} \\times C \\times d = \\frac{1}{2} \\times 15 \\times 12 = 90\\text{ (cm}^2\\text{)}$.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "c5ct5q",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Điểm nằm trên trục hoành sẽ có tung độ là bao nhiêu?",
+   "options": [
+    "-1",
+    "1",
+    "0",
+    "5"
+   ],
+   "answer": "C",
+   "solution": "Mọi điểm nằm trên trục hoành (trục $Ox$) đều có tung độ bằng $0$.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "c5ct5q",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Hệ số góc của đường thẳng",
+   "variant": false,
+   "prompt": "Hệ số góc của đường thẳng $y = -3x + 5$ là:",
+   "options": [
+    "$5$",
+    "$-3x$",
+    "$3$",
+    "$-3$"
+   ],
+   "answer": "D",
+   "solution": "Đường thẳng có dạng $y = ax + b$ thì hệ số góc là $a$. Vậy hệ số góc của đường thẳng $y = -3x + 5$ là $-3$.",
+   "lesson": "g8/gradient-of-a-line",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "fx54d6",
+   "type": "tl",
+   "anchor": "cau-1b",
+   "title": "Câu 1b",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Thực hiện phép tính: $\\sqrt{(\\sqrt{3} - 1)^2} - \\sqrt{(3 + \\sqrt{3})^2}$",
+   "options": [],
+   "answer": "-4",
+   "solution": "$\\sqrt{(\\sqrt{3} - 1)^2} - \\sqrt{(3 + \\sqrt{3})^2} = |\\sqrt{3} - 1| - |3 + \\sqrt{3}| = (\\sqrt{3} - 1) - (3 + \\sqrt{3}) = \\sqrt{3} - 1 - 3 - \\sqrt{3} = -4$",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fx54d6",
+   "type": "tl",
+   "anchor": "cau-2b",
+   "title": "Câu 2b",
+   "skill": "Bất phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải bất phương trình: $2x - 8 > 0$",
+   "options": [],
+   "answer": "x > 4",
+   "solution": "$2x - 8 > 0 \\Leftrightarrow 2x > 8 \\Leftrightarrow x > 4$",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "levels": [
+    "TH"
    ]
   }
  ]
