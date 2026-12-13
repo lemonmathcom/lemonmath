@@ -8,7 +8,8 @@ const { mascot, icon } = require('./art.js');
 const { renderPreviewPanel } = require('./library-pdf-preview.js');
 const onlineWorksheets = require('../data/library-online.json');
 const printWorksheets = require('../data/library-print.json');
-const originalDocuments = [...onlineWorksheets, ...require('../data/library.json'), ...require('../data/library-pdf.json').map(row => ({ ...row, pdfOnly: true }))];
+const wordDocuments = require('../data/library-word.json').map(row => ({ ...row, wordOnly: true }));
+const originalDocuments = [...wordDocuments, ...onlineWorksheets, ...require('../data/library.json'), ...require('../data/library-pdf.json').map(row => ({ ...row, pdfOnly: true }))];
 const replacedPdfs = new Set(originalDocuments.map(row => row.thay_the_pdf).filter(Boolean));
 const webPapers = require('../data/library-web-papers.json').filter(row => !replacedPdfs.has(row.storage?.key)).map((row) => ({ ...row, loai: row.loai ?? 'de-thi' }));
 const documents = [...originalDocuments, ...printWorksheets, ...webPapers];
@@ -111,11 +112,15 @@ if (new Set(onlineWorksheets.map((row) => row.slug)).size !== onlineWorksheets.l
   throw new Error('data/library-online.json contains duplicate worksheet paths');
 }
 for (const row of originalDocuments) {
-  const validFile = row.slug
+  const validFile = row.wordOnly
+    ? Number.isInteger(row.lop) && row.lop >= 1 && row.lop <= 12 &&
+      row.tep_word === `kho-de-thi/nguon-ngan-hang/lop-${String(row.lop).padStart(2, '0')}/${row.ma}/de-goc.docx` &&
+      !row.slug && !row.tep_pdf && !row.tep_loi_giai && !row.pdfOnly
+    : row.slug
     ? (row.loai === 'phieu-on-tap' || row.loai === 'de-luyen' && Number.isInteger(row.phut) && row.phut > 0) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)
     : validPdf.test(row.tep_pdf) && (!row.tep_loi_giai || validPdf.test(row.tep_loi_giai));
   if (!/^[a-z2-7]{6}$/.test(row.ma) || !Object.hasOwn(libraryText.vi.types, row.loai) ||
-      !validFile || (row.tep_word != null && (!row.slug || !validWorksheetWord.test(row.tep_word))) ||
+      !validFile || (!row.wordOnly && row.tep_word != null && (!row.slug || !validWorksheetWord.test(row.tep_word))) ||
       (row.pdf_in != null && (!row.slug || !validWorksheetPdf.test(row.pdf_in))) ||
       (row.phien_ban_pdf != null && (!row.tep_pdf || !/^[a-f0-9]{8}$/.test(row.phien_ban_pdf)))) {
     throw new Error('Invalid library entry in data/library.json: ' + row.ma);
@@ -197,6 +202,7 @@ function libraryThumbnail(row, title, lang) {
   const topics = (row.questions ?? []).slice(0, 4).map((question) => question.skill).filter(Boolean);
   const pdf = row.tep_pdf || row.pdf_in || row.storage;
   const detail = topics.length ? `<ol>${topics.map((topic) => `<li>${esc(topic)}</li>`).join('')}</ol>`
+    : row.wordOnly ? '<span class="library-cover-format">DOCX</span>'
     : pdf ? '<span class="library-cover-format">PDF</span>' : '';
   return `<div class="library-thumbnail library-cover" aria-hidden="true">
     <p class="library-cover-type">${esc(libraryText[lang].types[row.loai])}</p>
@@ -245,6 +251,13 @@ function libraryCard(row, lang, period, titles) {
   const title = lang === 'en' && titles?.[row.ma] || row.tieu_de;
   const titleLang = lang === 'en' && titles?.[row.ma] ? 'en' : 'vi';
   const titleId = 'library-' + row.ma;
+  if (row.wordOnly) {
+    const href = PDF_ORIGIN + '/' + row.tep_word + '?download=1';
+    return renderLibraryCard(row, lang, {
+      titleId, title, titleLang, period, href,
+      actions: `<a href="${esc(href)}" download aria-describedby="${titleId}">${lang === 'vi' ? 'Tải Word' : 'Download Word'}</a>`,
+    });
+  }
   const lookup = row.pdfOnly ? PDF_ORIGIN + '/' + row.tep_pdf : row.slug ? onlineWorksheetUrl(lang, row) : lookupUrl(row.ma);
   const related = row.loai === 'de-cuong' && !row.tep_loi_giai;
   const solutions = related
