@@ -8,6 +8,8 @@ workers_dev = true
 ALLOWED_ORIGINS = "https://lemonmath.com,https://www.lemonmath.com"
 # sender for e-mails (needs the domain verified in Resend; the key is the secret RESEND_API_KEY)
 MAIL_FROM = "Lemonmath <khong-tra-loi@lemonmath.com>"
+# the site, for links in e-mails (new-materials confirmation page)
+SITE_URL = "https://lemonmath.com"
 # live class tests and arena rooms (same address as "site" -> "live" -> "firebase" in data/curriculum.json);
 # the second cron deletes rooms nobody closed
 LIVE_DB = "https://lemonmathlive-default-rtdb.asia-southeast1.firebasedatabase.app"

@@ -117,8 +117,8 @@ if (!/^https:\/\/[^\s/]+$/.test(site.url)) fail('data/curriculum.json: "url" ph�
 
 const LANGS = ['en', 'vi'];
 const LANG = {
-  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', terms: 'teacher-terms', contact: 'contact', ai: 'learning-with-ai', paper: 'learn-on-paper', parents: 'parents', week: 'this-week', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
-  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', terms: 'dieu-khoan-giao-vien', contact: 'lien-he', ai: 'hoc-cung-ai', paper: 'hoc-tren-giay', parents: 'phu-huynh', week: 'bai-cua-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
+  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', terms: 'teacher-terms', contact: 'contact', ai: 'learning-with-ai', paper: 'learn-on-paper', parents: 'parents', news: 'new-materials', week: 'this-week', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
+  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', terms: 'dieu-khoan-giao-vien', contact: 'lien-he', ai: 'hoc-cung-ai', paper: 'hoc-tren-giay', parents: 'phu-huynh', news: 'nhan-tai-lieu', week: 'bai-cua-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
 };
 const LEVEL = (n) => (n <= 5 ? 'primary' : n <= 9 ? 'middle' : 'high');
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -169,6 +169,7 @@ const contactDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].contact);
 const aiDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].ai);   // Learning maths with AI (content/<lang>/learning-with-ai.md)
 const paperDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].paper);
 const parentsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].parents);
+const newsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].news);
 const weekDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].week);
 const teachersDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].teachers);
 const offlineDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].offline);
@@ -560,7 +561,7 @@ function shell(o) {
     '  <main id="main" class="main" tabindex="-1">\n    <div class="page' + (o.wide ? ' wide' : '') + '">\n' + o.body + '\n    </div>\n  </main>\n</div>\n' +
     spreadHtml(lang, canonical, o.title) +
     '<footer class="footer">\n  ' + mascot({ cls: 'foot-mark' }) + '\n  <p>© ' + YEAR + ' ' + esc(site.name) + '</p>\n' +
-    '  <nav aria-label="' + esc(T.aboutNav) + '"><a href="' + relDir(d, aboutDir(lang)) + '">' + esc(T.about) + '</a> · <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiNav) + '</a> · <a href="' + relDir(d, contactDir(lang)) + '">' + esc(T.contact) + '</a> · <a href="' + relDir(d, privacyDir(lang)) + '">' + esc(T.privacy) + '</a> · <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>' + (TOOLS ? ' · <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a>' : '') + ' · <a href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a> · <button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></nav>\n</footer>\n' +
+    '  <nav aria-label="' + esc(T.aboutNav) + '"><a href="' + relDir(d, aboutDir(lang)) + '">' + esc(T.about) + '</a> · <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiNav) + '</a> · <a href="' + relDir(d, contactDir(lang)) + '">' + esc(T.contact) + '</a>' + (API_URL ? ' · <a href="' + relDir(d, newsDir(lang)) + '">📬 ' + esc(T.sub.nav) + '</a>' : '') + ' · <a href="' + relDir(d, privacyDir(lang)) + '">' + esc(T.privacy) + '</a> · <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>' + (TOOLS ? ' · <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a>' : '') + ' · <a href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a> · <button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></nav>\n</footer>\n' +
     '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
 }
 
@@ -1082,14 +1083,45 @@ function contactBlock(lang) {
   return h + '</div>';
 }
 
+/*
+ * New materials by email (13/12/2026, chủ dự án: "Làm ô đăng ký"): a form that posts to the API's /v1/subscribe
+ * (api/migrations/0022_subscribers.sql). The API mails a link to /vi/nhan-tai-lieu/#confirm=<key> (/new-materials/),
+ * whose script (assets/signup.js) confirms; every later mail carries #leave=<key>. Only when the site has an API.
+ * The box sits on the parents page and on its own page; the footer and the Teachers page link to it.
+ */
+const SUB_MSG = (S) => { const o = {}; ['button', 'sending', 'ok', 'errEmail', 'errAgree', 'errMany', 'errBusy', 'errOff', 'errNet', 'confirming', 'confirmed', 'leaveLink', 'leaving', 'left', 'badLink'].forEach((k) => { o[k] = S[k]; }); return o; };
+function signupBox(lang, d, own) {
+  if (!API_URL) return '';
+  const S = UI[lang].sub, id = own ? 'sg-h' : 'sg-h2';
+  const grades = '<option value="">' + esc(S.gradeAny) + '</option>' + Array.from({ length: 12 }, (_, i) => '<option value="' + (i + 1) + '">' + esc(S.gradeN(i + 1)) + '</option>').join('');
+  return '<section class="sg-box" id="' + (own ? 'dang-ky' : 'nhan-tai-lieu') + '" aria-labelledby="' + id + '">' + (own ? '' : '<h2 id="' + id + '">📬 ' + esc(S.h) + '</h2><p>' + esc(S.lead) + '</p>') +
+    '<form class="sg-form" data-api="' + esc(API_URL) + '" data-lang="' + lang + '" data-msg="' + esc(JSON.stringify(SUB_MSG(S))) + '" novalidate' + (own ? ' aria-labelledby="' + id + '"' : '') + '>' +
+    '<label class="sg-f"><span>' + esc(S.email) + '</span><input type="email" name="email" required autocomplete="email" inputmode="email" maxlength="254"></label>' +
+    '<label class="sg-f sg-g"><span>' + esc(S.grade) + '</span><select name="grade">' + grades + '</select></label>' +
+    '<label class="sg-hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>' +
+    '<label class="sg-agree"><input type="checkbox" name="agree" required> <span>' + esc(S.agreeA) + '<a href="' + relDir(d, privacyDir(lang)) + '">' + esc(S.agreeLink) + '</a>' + esc(S.agreeB) + '</span></label>' +
+    '<button type="submit" class="btn sg-btn">' + esc(S.button) + '</button><p class="sg-msg" role="status" aria-live="polite"></p></form>' +
+    (own ? '' : '<p class="sg-more"><a href="' + relDir(d, newsDir(lang)) + '">' + esc(S.more) + '</a></p>') + '</section>\n';
+}
+function newsPage(lang) {
+  const T = UI[lang], S = T.sub, d = newsDir(lang), alt = newsDir(other(lang));
+  const list = (h, xs) => '<h2>' + esc(h) + '</h2><ul>' + xs.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>';
+  const body = '<article class="lesson about news"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, parentsDir(lang)) + '">' + esc(T.parents) + '</a></nav>\n' +
+    '<h1 id="sg-h">📬 ' + esc(S.title) + '</h1>\n<p class="lead">' + esc(S.pageLead) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
+    '<div class="sg-link" role="status" aria-live="polite" hidden></div>\n' + signupBox(lang, d, true) +
+    '<div class="prose">' + list(S.whatH, S.what) + list(S.promiseH, S.promise) + '</div></article>';
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: S.title + ' | ' + site.name, description: S.desc, body, scripts: ['assets/signup.js'],
+    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.parents, url: abs(parentsDir(lang)) }, { name: S.title, url: abs(d) }])] }), null);
+}
+
 function aboutPage(lang, page, dirFn) {
   dirFn = dirFn || aboutDir;
   const T = UI[lang], d = dirFn(lang), alt = dirFn(other(lang));
   const family = dirFn === parentsDir && API_URL;
   const dashboard = family ? '<section id="pa-app" class="pa-panel" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-journey="' + relDir(d, journeyDir(lang)) + '" aria-label="' + (lang === 'vi' ? 'Bảng theo dõi của gia đình' : 'Family learning dashboard') + '"><noscript><p>' + esc(T.noJs) + '</p></noscript></section>' : '';
-  const body = '<article class="lesson about"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + dashboard + pageActions(lang, d) + '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'about').replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div></article>';
+  const body = '<article class="lesson about"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + dashboard + pageActions(lang, d) + '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'about').replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div>' + (family ? signupBox(lang, d) : '') + '</article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family,
-    styles: family ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js'] : [],
+    styles: family ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js', 'assets/signup.js'] : [],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
 }
 
@@ -1353,6 +1385,7 @@ function teachersPage(lang, page, questionBank) {
     '</div></section>\n' +
     toolsChips(lang, d, TEACH_TOOLS, T.tlTeach, 'teach-tools') +
     packIndex(lang, d) +
+    (API_URL ? '<p class="sg-teach">📬 <a href="' + relDir(d, newsDir(lang)) + '">' + esc(T.sub.h) + '</a></p>\n' : '') +
     '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang))) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
@@ -2025,7 +2058,7 @@ async function main() {
     insightPage(lang);
     arenaPage(lang);
     calcPage(lang);
-    if (API_URL) groupsPage(lang);
+    if (API_URL) { groupsPage(lang); newsPage(lang); }
     formulasPage(lang);
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);

@@ -3,9 +3,9 @@ title: Chính sách bảo mật
 description: Lemonmath thu những dữ liệu nào, để làm gì, lưu bao lâu, ai được tiếp cận, và bạn xem, sửa, xoá dữ liệu của mình như thế nào. Viết rõ ràng cho học sinh, phụ huynh và thầy cô.
 ---
 
-*Bản cập nhật ngày 09/12/2026.* (Bản trước có hiệu lực từ 04/12/2026.) Thầy cô dùng Lớp học của tôi xem thêm [Điều khoản dành cho thầy cô](../dieu-khoan-giao-vien/).
+*Bản cập nhật ngày 13/12/2026.* (Bản trước có hiệu lực từ 09/12/2026.) Thầy cô dùng Lớp học của tôi xem thêm [Điều khoản dành cho thầy cô](../dieu-khoan-giao-vien/).
 
-Khi chỉ đọc bài, làm bài test và đánh dấu bài đã học, mọi thứ nằm trên chính máy của bạn, Lemonmath không nhận được. Chỉ khi bạn dùng mã học tập, nhóm học tập, phòng đấu, tài khoản giáo viên hay lớp học, Lemonmath mới lưu một ít dữ liệu, đúng phần cần cho việc đó, và tự xoá khi hết cần.
+Khi chỉ đọc bài, làm bài test và đánh dấu bài đã học, mọi thứ nằm trên chính máy của bạn, Lemonmath không nhận được. Chỉ khi bạn dùng mã học tập, nhóm học tập, phòng đấu, tài khoản giáo viên, lớp học hay đăng ký nhận email tài liệu mới, Lemonmath mới lưu một ít dữ liệu, đúng phần cần cho việc đó, và tự xoá khi hết cần.
 
 Trang này viết theo Luật Bảo vệ dữ liệu cá nhân năm 2025 và Nghị định 356/2025/NĐ-CP.
 
@@ -40,6 +40,7 @@ Lemonmath (lemonmath.com) do cá nhân **Nguyễn Văn Chanh** thiết lập và
 - **Nhóm học tập:** tên nhóm, biệt danh và hình đại diện (chọn trong 16 hình có sẵn) của từng thành viên, số bài luyện tuần này và tuần trước, các ngày đã học trong tuần, chuỗi ngày, điểm Thử thách hôm nay, lượt cổ vũ và nhắc nhẹ giữa các thành viên, thời điểm đánh dấu ô đồng ý. **Không** có họ tên, email, số điện thoại hay nội dung trò chuyện (nhóm không có ô chat). Dùng để cả nhóm theo dõi mục tiêu chung và cổ vũ nhau; chỉ thành viên cùng nhóm thấy.
 - **Tài khoản giáo viên:** email, tên hiển thị, tên trường (nếu điền), thời điểm thầy cô đồng ý và phiên bản điều khoản đã đồng ý, lần dùng gần nhất (để xoá tài khoản bỏ không). Với tài khoản dùng mật khẩu, mật khẩu và mã khôi phục chỉ lưu dạng đã mã hoá một chiều. Nếu đăng ký bằng Google, Lemonmath chỉ xin quyền xem email đã xác minh và mã định danh tài khoản (phạm vi openid và email); Lemonmath không lấy ảnh, danh bạ hay dữ liệu Google nào khác, tên hiển thị do thầy cô tự gõ. Lemonmath dùng mã định danh để nhận ra tài khoản khi thầy cô đăng nhập lại.
 - **Thầy cô giao bài cho lớp:** Lemonmath lưu họ tên học sinh (thầy cô nhập hoặc em tự nhập), mã cá nhân 4 số, câu trả lời, điểm và giờ nộp để chấm bài và báo kết quả cho thầy cô. Lemonmath còn lưu số lần em rời trang khi đang làm bài kiểm tra hoặc bài tập về nhà có bật tùy chọn này. Người có mã hoặc đường dẫn bài giao chỉ thấy số thứ tự và tên viết tắt trong danh sách chọn tên, ví dụ “12. N. V. An”; họ tên đầy đủ chỉ thầy cô của lớp thấy. Tên học sinh không được kèm số điện thoại, ngày sinh hay email: máy chủ từ chối những tên như vậy.
+- **Nhận email khi có tài liệu mới:** email, lớp bạn chọn (nếu có), ngôn ngữ của trang, thời điểm đồng ý và thời điểm xác nhận. Lemonmath chỉ dùng email này để gửi tài liệu mới (trang ôn tập, gói in, đề kiểm tra, bài viết cho phụ huynh): không quảng cáo, không chia sẻ cho ai. Email chỉ được dùng sau khi bạn bấm liên kết xác nhận trong thư Lemonmath gửi; thư nào cũng có liên kết thôi nhận. Ô đăng ký dành cho phụ huynh và thầy cô.
 
 ### Lưu ở nhà cung cấp dịch vụ
 
@@ -51,7 +52,7 @@ Lemonmath (lemonmath.com) do cá nhân **Nguyễn Văn Chanh** thiết lập và
 
 Thống kê truy cập của Lemonmath **không dùng cookie** và không nhận diện từng người. Website cũng không dùng cookie quảng cáo hay theo dõi.
 
-Lemonmath chỉ dùng dữ liệu vào đúng những mục đích kể trên. Lemonmath **không bán** dữ liệu, **không chạy quảng cáo nhắm theo người dùng**, không gửi email quảng cáo tới địa chỉ thầy cô dùng để đăng kí, và không bao giờ hỏi số căn cước, số điện thoại hay địa chỉ nhà của học sinh.
+Lemonmath chỉ dùng dữ liệu vào đúng những mục đích kể trên. Lemonmath **không bán** dữ liệu, **không chạy quảng cáo nhắm theo người dùng**, không gửi email quảng cáo tới địa chỉ thầy cô dùng để đăng kí hay tới email nhận tài liệu mới, và không bao giờ hỏi số căn cước, số điện thoại hay địa chỉ nhà của học sinh.
 
 ## Dữ liệu của học sinh, nhất là các em nhỏ
 
@@ -72,7 +73,8 @@ Bố mẹ muốn xem hay xoá dữ liệu của con thì làm theo mục "Xem, s
 | Dữ liệu báo cáo lớp gồm tên bài, thời hạn, điểm và trạng thái nộp | Giáo viên của lớp xem được đến hết **năm dương lịch kế tiếp** tính theo hạn nộp, hoặc đến khi lớp hay tài khoản giáo viên bị xoá |
 | Lớp học, danh sách học sinh | Đến khi thầy cô xoá lớp hoặc xoá tài khoản |
 | Tài khoản giáo viên, gồm mã định danh Google nếu có | Đến khi thầy cô xoá tài khoản (xoá luôn mọi lớp và bài giao). Tài khoản **không dùng 2 năm** bị xoá cùng mọi lớp và bài làm; Lemonmath gửi email báo trước 30 ngày, đăng nhập lại là giữ được |
-| Bằng chứng đồng ý (thời điểm, phiên bản điều khoản) | Lưu cùng tài khoản giáo viên, mã học tập hoặc thành viên nhóm, và xoá cùng lúc |
+| Bằng chứng đồng ý (thời điểm, phiên bản điều khoản) | Lưu cùng tài khoản giáo viên, mã học tập, thành viên nhóm hoặc email nhận tài liệu mới, và xoá cùng lúc |
+| Email nhận tài liệu mới | Đến khi bạn bấm **thôi nhận** (xoá ngay); email chưa xác nhận tự xoá sau **7 ngày** |
 | Phiên đăng nhập | Hết hạn sau 30 ngày rồi tự xoá |
 | Mã đặt lại mật khẩu gửi qua email | Hết hạn sau 15 phút, tự xoá sau 1 ngày |
 | Hành trình và lịch sử thi thử lưu bằng mã học tập | Đến khi bạn xoá; tự xoá sau **12 tháng** không dùng |
@@ -85,10 +87,10 @@ Bố mẹ muốn xem hay xoá dữ liệu của con thì làm theo mục "Xem, s
 
 Lemonmath không chia sẻ dữ liệu của bạn với ai để họ dùng vào việc riêng. Để website chạy được, chúng tôi dùng một số nhà cung cấp dịch vụ, và họ chỉ xử lý dữ liệu theo đúng việc được giao:
 
-- **Cloudflare**: máy chủ, cơ sở dữ liệu cho lớp học, mã học tập và nhóm học tập, thống kê truy cập.
+- **Cloudflare**: máy chủ, cơ sở dữ liệu cho lớp học, mã học tập, nhóm học tập và danh sách email nhận tài liệu mới, thống kê truy cập.
 - **Google Firebase**: lớp làm bài trực tiếp và phòng đấu (máy chủ tại Singapore).
 - **Đăng nhập bằng Google**: xác thực tài khoản giáo viên khi thầy cô chọn dùng Google.
-- **Resend**: gửi email mã khôi phục và mã đặt lại mật khẩu cho thầy cô.
+- **Resend**: gửi email mã khôi phục và mã đặt lại mật khẩu cho thầy cô, thư xác nhận và thư báo tài liệu mới cho người đăng ký nhận.
 - **GitHub**: lưu trữ và phát các trang web; nhận báo lỗi nội dung nếu bạn gửi qua đó.
 
 Máy chủ của các nhà cung cấp này có thể đặt ở ngoài Việt Nam, nên dữ liệu có thể được lưu hoặc chuyển ra nước ngoài. Ngoài ra, Lemonmath chỉ cung cấp dữ liệu cho cơ quan nhà nước có thẩm quyền khi pháp luật yêu cầu.
@@ -114,6 +116,7 @@ Phần lớn việc này bạn tự làm được ngay:
 - **Mã học tập:** trang [Hành trình học của tôi](../hanh-trinh/) có nút xoá toàn bộ hành trình và bài thi thử đã lưu bằng mã trên máy chủ. Các bài nộp trực tiếp trên trình duyệt vẫn được lưu trên thiết bị. Ai có mã có thể gắn mã vào một thiết bị và xem các bài đã đồng bộ, nên chỉ chia sẻ mã với người em tin cậy.
 - **Nhóm học tập:** trên trang [Nhóm học tập](../nhom-hoc/), bấm **Rời nhóm** để xoá số liệu của bạn trong nhóm; trưởng nhóm có nút **Xoá nhóm**. Phòng đấu xoá khi chủ phòng bấm **Đóng phòng**.
 - **Tài khoản giáo viên:** xoá từng bài giao, từng lớp, hoặc xoá cả tài khoản ngay trong trang [Lớp học của tôi](../lop-hoc/). Mục Tài khoản có nút **Tải dữ liệu của tôi** (tệp JSON gồm tài khoản, lớp, danh sách học sinh, bài giao, bài làm và điểm còn lưu). Muốn đổi email hay tên hiển thị, thầy cô gửi email cho Lemonmath.
+- **Email nhận tài liệu mới:** bấm liên kết thôi nhận trong bất kì thư nào, email bị xoá ngay. Muốn đổi lớp, bạn đăng ký lại bằng chính email đó ở trang [Nhận tài liệu mới](../nhan-tai-lieu/).
 - **Học sinh, phụ huynh:** nhờ thầy cô xoá tên hay bài làm của con trong lớp, hoặc liên hệ Lemonmath.
 
 Việc gì không tự làm được, bạn gửi email tới **[support@lemonmath.com](mailto:support@lemonmath.com)**, ghi rõ yêu cầu và cách nhận ra dữ liệu của bạn (mã học tập, mã nhóm, email tài khoản, tên lớp và mã bài). Lemonmath trả lời trong vòng **7 ngày làm việc**. Để bảo vệ bạn, chúng tôi có thể hỏi thêm vài thông tin để chắc chắn người yêu cầu đúng là chủ của dữ liệu.

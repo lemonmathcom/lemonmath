@@ -3,9 +3,9 @@ title: Privacy policy
 description: What data Lemonmath keeps, why, for how long, who else can reach it, and how you can see, correct or delete your own. Written plainly for students, parents and teachers.
 ---
 
-*Updated on 9 December 2026.* (The previous version took effect on 4 December 2026.) Teachers using My classes should also read the [Terms for teachers](../teacher-terms/).
+*Updated on 13 December 2026.* (The previous version took effect on 9 December 2026.) Teachers using My classes should also read the [Terms for teachers](../teacher-terms/).
 
-When you only read lessons, take the tests and tick lessons as complete, everything stays on your own device and Lemonmath never receives it. Lemonmath keeps a little data only when you use a learning code, a study group, an arena room, a teacher account or a class, and only what that feature needs. It deletes it once it is no longer needed.
+When you only read lessons, take the tests and tick lessons as complete, everything stays on your own device and Lemonmath never receives it. Lemonmath keeps a little data only when you use a learning code, a study group, an arena room, a teacher account or a class, or sign up for new-materials emails, and only what that feature needs. It deletes it once it is no longer needed.
 
 This page follows Vietnam's Personal Data Protection Law 2025 and Decree 356/2025/ND-CP.
 
@@ -40,6 +40,7 @@ Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private i
 - **Study groups:** the group name, and for each member a nickname and a picture (one of 16 ready-made ones), practice sessions this week and last week, days practised this week, streak, today's challenge score, the cheers and nudges members send each other, and when the consent box was ticked. **No** full names, emails, phone numbers or messages (groups have no chat). Used so the group can follow its shared goal and cheer each other on; only members of the same group see it.
 - **Teacher accounts:** email, display name, school (if given), when you agreed and to which version of the terms, and when you last used the account (so that abandoned accounts can be deleted). For password accounts, the password and recovery code are kept only in one-way encrypted form. If you sign up with Google, Lemonmath asks Google only for your verified email address and account identifier (the openid and email scopes); it does not take your photo, contacts or any other Google data, and you type your display name yourself. Lemonmath uses that identifier to recognise your account the next time you sign in.
 - **Work a teacher sets for a class:** Lemonmath keeps students' full names (typed by the teacher or by the student), 4-digit personal codes, answers, scores and hand-in times to mark the work and report to the teacher. It also records how many times the student leaves the page during a test or when the teacher enables this option for homework. Anyone with the assignment code or link sees only numbers and short names in the name picker, such as “12. N. V. An”; full names are seen only by the class teacher. Names may not include phone numbers, dates of birth or email addresses: the server refuses them.
+- **Emails about new materials:** your email, the grade you chose (if any), the page language, when you agreed and when you confirmed. Lemonmath uses this address only to send new materials (chapter reviews, printable packs, tests, articles for parents): no advertising, never shared. The address is used only after you open the confirmation link in the mail Lemonmath sends, and every mail has a link to stop. The sign-up box is for parents and teachers.
 
 ### With our service providers
 
@@ -51,7 +52,7 @@ Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private i
 
 Lemonmath's visitor statistics **use no cookies** and do not identify anyone. The site has no advertising or tracking cookies.
 
-Lemonmath uses data only for the purposes listed above. Lemonmath **does not sell** data, **does not run targeted advertising**, does not send marketing email to the addresses teachers sign up with, and never asks for a student's ID number, phone number or home address.
+Lemonmath uses data only for the purposes listed above. Lemonmath **does not sell** data, **does not run targeted advertising**, does not send marketing email to the addresses teachers sign up with or to new-materials subscribers, and never asks for a student's ID number, phone number or home address.
 
 ## Students' data, especially young children
 
@@ -72,7 +73,8 @@ Parents who want to see or delete their child's data can follow "See, correct or
 | Class report data, including assignment titles, deadlines, scores and submission status | Available to the class teacher through the end of the **next calendar year** after the due date, or until the class or teacher's account is deleted |
 | Classes and class lists | Until the teacher deletes the class or the account |
 | Teacher account, including the Google account identifier where applicable | Until the teacher deletes it (this deletes every class and assignment too). An account **not used for 2 years** is deleted with all its classes and work; Lemonmath emails the teacher 30 days before, and signing in once keeps it |
-| Record of consent (when, and which version of the terms) | Kept with the teacher account, learning code or group membership, and deleted with it |
+| Record of consent (when, and which version of the terms) | Kept with the teacher account, learning code, group membership or new-materials email, and deleted with it |
+| Email for new materials | Until you tap **stop** (deleted at once); unconfirmed addresses are deleted after **7 days** |
 | Login sessions | Expire after 30 days, then deleted |
 | Password reset codes sent by email | Expire after 15 minutes, deleted after 1 day |
 | A journey and mock exam history saved with a learning code | Until you delete them; deleted automatically after **12 months** without use |
@@ -85,10 +87,10 @@ Parents who want to see or delete their child's data can follow "See, correct or
 
 Lemonmath does not share your data with anyone for their own use. To run the site we rely on a few service providers, who handle data only for the job they do for us:
 
-- **Cloudflare**: servers, the database for classes, learning codes and study groups, visitor statistics.
+- **Cloudflare**: servers, the database for classes, learning codes, study groups and the new-materials email list, visitor statistics.
 - **Google Firebase**: live class tests and arena rooms (servers in Singapore).
 - **Sign in with Google**: authenticates teachers who choose to use Google.
-- **Resend**: sending teachers their recovery code and password reset codes.
+- **Resend**: sending teachers their recovery code and password reset codes, and sending subscribers the confirmation mail and new-materials emails.
 - **GitHub**: hosting the web pages; receiving mistake reports if you send them there.
 
 These providers' servers may be outside Vietnam, so data may be stored in or transferred to other countries. Apart from this, Lemonmath gives data to a competent state authority only when the law requires it.
@@ -114,6 +116,7 @@ You can do most of this yourself, straight away:
 - **Learning code:** [My learning journey](../my-progress/) lets you delete the journey and mock exams linked to the code from the server. Work submitted directly in a browser stays on that device. Anyone with your code can link a device and see the synced work, so share it only with people you trust.
 - **Study groups:** on the [Study groups](../study-groups/) page, press **Leave the group** to delete your numbers in it; the leader has a **Delete the group** button. An arena room is deleted when its host presses **Close the room**.
 - **Teacher account:** delete single assignments, whole classes or the entire account on the [My classes](../classroom/) page. Under Account, **Download my data** gives a JSON file with your account, classes, class lists, assignments, students' work and the scores still kept. To change your email or display name, email Lemonmath.
+- **New-materials emails:** tap the stop link in any of the mails and your address is deleted at once. To change the grade, sign up again with the same email on the [New materials](../new-materials/) page.
 - **Students and parents:** ask the teacher to remove the child's name or work from the class, or contact Lemonmath.
 
 For anything you cannot do yourself, email **[support@lemonmath.com](mailto:support@lemonmath.com)** with your request and a way to find your data (learning code, group code, account email, class name and assignment code). Lemonmath replies within **7 working days**. To protect you, we may ask a few questions to make sure the request comes from the person the data belongs to.

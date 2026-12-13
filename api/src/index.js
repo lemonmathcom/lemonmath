@@ -54,6 +54,9 @@ const RESET_MIN = 15, RESET_TRIES = 5, RESET_PER_HOUR = 3;
 // Date of the privacy policy and teacher terms in force. Change it (and the "updated" line of both pages) when a change
 // needs fresh consent: teachers then confirm again before they can use their classes.
 const CONSENT_VER = '2026-12-09';
+// New-materials mail list (13/12/2026): consent text version, confirmation mails a day (the rest of the Resend
+// allowance stays for teachers' codes), sign-ups a day from one network, one confirmation mail an hour per address.
+const SUB_CONSENT_VER = '2026-12-13', SUB_MAIL_PER_DAY = 30, SUB_PER_IP = 10, SUB_RESEND = 60 * MIN, SUB_PENDING = 7 * DAY;
 const IDLE_TEACHER = 730 * DAY, IDLE_WARN = 30 * DAY;   // unused for 2 years: e-mail, then removal 30 days later
 const LIVE_KEEP = 12 * 60 * MIN;   // live rooms registered more than 12 hours ago are deleted from Firebase
 
@@ -133,6 +136,11 @@ async function route(req, env, ctx) {
     if (b === 'admin') return groupAdmin(req, env);
     if (b === 'leave') return groupLeave(req, env);
     if (b === 'delete') return groupDelete(req, env);
+  }
+  if (a === 'subscribe' && m === 'POST' && p.length <= 3) {
+    if (!b) return subscribe(req, env, ctx);
+    if (b === 'confirm') return subscribeConfirm(req, env);
+    if (b === 'leave') return subscribeLeave(req, env);
   }
   if (a === 'info' && !b && m === 'GET') return json({ email: !!env.RESEND_API_KEY, google: googleClientId(env), now: Date.now() });
   if (a === 'student-report' && !b && m === 'POST') return studentReport(req, env);
@@ -1182,6 +1190,69 @@ async function mailLater(env, ctx, kind, to, msg) {
   return true;
 }
 
+/* ------------------------------------------------------------------ new-materials mail list */
+/* A parent or teacher leaves an e-mail to hear when new materials come out. Double opt-in: the address is kept only
+   once the link in the confirmation mail is opened (on the site page, which posts the key here, so a mail scanner
+   that opens links does not confirm or unsubscribe anyone). The answer is the same whether or not the address is
+   already on the list. */
+// The unsubscribe key of an address: the same every time, so any mail to the list can carry it.
+const subLeaveKey = async (env, email) => (await hmac(env, 'subleave:' + email)).slice(0, 24);
+const subPage = (env, lang) => String(env.SITE_URL || 'https://lemonmath.com').replace(/\/+$/, '') + (lang === 'en' ? '/new-materials/' : '/vi/nhan-tai-lieu/');
+function mailSubscribe(env, lang, key) {
+  const page = subPage(env, lang);
+  return lang === 'en' ? {
+    subject: 'Confirm: new materials from Lemonmath',
+    text: 'Hello,\n\nSomeone (probably you) asked for an e-mail when Lemonmath publishes new materials, using this address. To confirm, open this link:\n' + page + '#confirm=' + key +
+      '\n\nIf it was not you, just ignore this mail: the address is deleted by itself after 7 days.\n\nLemonmath uses this address only to send new materials: no advertising, never shared. Every mail has a link to stop them.\n\nLemonmath'
+  } : {
+    subject: 'Xác nhận nhận tài liệu mới từ Lemonmath',
+    text: 'Chào bạn,\n\nCó người (có lẽ là bạn) vừa đăng ký nhận email khi Lemonmath có tài liệu mới bằng địa chỉ này. Để xác nhận, bạn mở liên kết:\n' + page + '#confirm=' + key +
+      '\n\nNếu không phải bạn, cứ bỏ qua thư này: địa chỉ sẽ tự xoá sau 7 ngày.\n\nLemonmath chỉ dùng địa chỉ này để gửi tài liệu mới, không quảng cáo, không chia sẻ cho ai. Thư nào cũng có liên kết để thôi nhận.\n\nLemonmath'
+  };
+}
+async function subscribe(req, env, ctx) {
+  const b = await readBody(req, 4000), email = normEmail(b.email), now = Date.now();
+  const lang = b.lang === 'en' ? 'en' : 'vi', g = Number(b.grade), grade = Number.isInteger(g) && g >= 1 && g <= 12 ? g : null;
+  if (b.website) return json({ ok: true, now });   // a field people never see: only robots fill it
+  if (b.agree !== true) fail(400, 'need_agree');
+  if (!isEmail(email)) fail(400, 'bad_email');
+  if (!env.RESEND_API_KEY) fail(503, 'email_off');
+  const rk = await rateKey(env, req, 'sub', SUB_PER_IP, now);
+  await rateBump(env, rk, now);
+  const row = await env.DB.prepare('SELECT confirmed_at, mailed_at FROM subscribers WHERE email = ?').bind(email).first();
+  if (row && row.confirmed_at) {   // already on the list: keep the old links working, only note a new grade
+    if (grade) await env.DB.prepare('UPDATE subscribers SET grade = ? WHERE email = ?').bind(grade, email).run();
+    return json({ ok: true, now });
+  }
+  if (row && row.mailed_at > now - SUB_RESEND) return json({ ok: true, now });
+  const sent = await env.DB.prepare("SELECT count(*) AS n FROM mail_log WHERE kind = 'subscribe' AND at > ?").bind(now - DAY).first();
+  if (sent.n >= SUB_MAIL_PER_DAY) fail(503, 'mail_busy');
+  const key = randId(24);
+  await env.DB.prepare(`INSERT INTO subscribers (email, lang, grade, token, leave_token, consent_ver, consent_at, mailed_at, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+    ON CONFLICT (email) DO UPDATE SET lang = excluded.lang, grade = excluded.grade, token = excluded.token, consent_ver = excluded.consent_ver,
+    consent_at = excluded.consent_at, mailed_at = excluded.mailed_at, created_at = excluded.created_at`)
+    .bind(email, lang, grade, await hmac(env, 'sub:' + key), await hmac(env, 'sub:' + await subLeaveKey(env, email)), SUB_CONSENT_VER, now, now, now).run();
+  if (!await mailLater(env, ctx, 'subscribe', email, mailSubscribe(env, lang, key))) fail(503, 'mail_busy');
+  if (env.MAIL_DEBUG === '1') return json({ ok: true, now, debug_key: key });   // local tests only (.dev.vars)
+  return json({ ok: true, now });
+}
+async function subscriber(req, env) {
+  const b = await readBody(req, 1000), key = String(b.t || '');
+  if (!/^[a-z0-9]{24}$/.test(key)) fail(400, 'bad_link');
+  return { token: await hmac(env, 'sub:' + key) };
+}
+async function subscribeConfirm(req, env) {
+  const { token } = await subscriber(req, env), now = Date.now();
+  const r = await env.DB.prepare('UPDATE subscribers SET confirmed_at = COALESCE(confirmed_at, ?) WHERE token = ? RETURNING email, lang, grade').bind(now, token).first();
+  if (!r) fail(404, 'bad_link');
+  return json({ ok: true, lang: r.lang, grade: r.grade, leave: await subLeaveKey(env, r.email), now });   // the page offers "stop" at once
+}
+async function subscribeLeave(req, env) {
+  const { token } = await subscriber(req, env);
+  await env.DB.prepare('DELETE FROM subscribers WHERE leave_token = ?').bind(token).run();
+  return json({ ok: true, now: Date.now() });   // the same answer when the address was already gone
+}
+
 /* Forgot password, by e-mail: always answers the same, whether or not the address has an account. */
 async function resetRequest(req, env, ctx) {
   const b = await readBody(req), email = normEmail(b.email), now = Date.now();
@@ -2159,6 +2230,7 @@ async function cleanup(env) {
     env.DB.prepare('DELETE FROM sessions WHERE expires_at < ?').bind(now),
     env.DB.prepare('DELETE FROM resets WHERE expires_at < ?').bind(now - DAY),
     env.DB.prepare('DELETE FROM mail_log WHERE at < ?').bind(now - 2 * DAY),
+    env.DB.prepare('DELETE FROM subscribers WHERE confirmed_at IS NULL AND created_at < ?').bind(now - SUB_PENDING),
     env.DB.prepare('DELETE FROM journeys WHERE updated_at < ?').bind(now - J_IDLE),
     env.DB.prepare('DELETE FROM family_assignments WHERE MAX(due_at, COALESCE(cancelled_at, 0), COALESCE(completed_at, 0)) < ?').bind(now - FAMILY_KEEP),
     env.DB.prepare('DELETE FROM family_week_plans WHERE NOT EXISTS (SELECT 1 FROM family_assignments a WHERE a.plan_id = family_week_plans.id)'),
@@ -2214,4 +2286,4 @@ async function tidyPrivacy(env, ctx) {
   if (done.length) await env.DB.prepare('DELETE FROM live_rooms WHERE code IN (' + done.map(() => '?').join(', ') + ')').bind(...done).run();
 }
 
-export const _test = { CONSENT_VER, shortName, privateBits, cleanStats, weekOf, vnDay, cleanDoc, mergeDocs, mark, makeFrame, toCanon, toDisp, studentItems, pts, nickOf, cleanNames };
+export const _test = { CONSENT_VER, subLeaveKey, shortName, privateBits, cleanStats, weekOf, vnDay, cleanDoc, mergeDocs, mark, makeFrame, toCanon, toDisp, studentItems, pts, nickOf, cleanNames };

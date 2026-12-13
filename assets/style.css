@@ -1749,3 +1749,24 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 .pk-list li{margin:.25rem 0}
 .pk-review{font-size:.9em;margin-left:.4rem;color:var(--muted)}
 @media print{.pack-index{display:none}}
+/* New materials by email (signupBox in tools/build.js, assets/signup.js) */
+.sg-box{margin:2rem 0;padding:1.25rem 1.25rem 1rem;border:1px solid var(--line);border-radius:var(--r);background:var(--surface2)}
+.sg-box h2{margin-top:0}
+.news .sg-box{background:var(--surface)}
+.sg-form{display:grid;gap:.75rem;max-width:34rem}
+.sg-f{display:grid;gap:.3rem;font-weight:700}
+.sg-f input,.sg-f select{font:inherit;font-weight:400;padding:.6rem .8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);min-height:44px}
+.sg-agree{display:flex;gap:.55rem;align-items:flex-start;font-size:.95rem;color:var(--muted)}
+.sg-agree input{margin-top:.25rem;width:1.15rem;height:1.15rem;flex:none}
+.sg-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.sg-btn{justify-self:start}
+.sg-btn:disabled{opacity:.6;cursor:wait;transform:none}
+.sg-msg{margin:0;min-height:1.4em}
+.sg-msg.sg-ok,.sg-link.sg-ok{color:#047857}.sg-msg.sg-err,.sg-link.sg-err{color:#B91C1C}
+:root[data-theme="dark"] .sg-msg.sg-ok,:root[data-theme="dark"] .sg-link.sg-ok{color:#6EE7B7}:root[data-theme="dark"] .sg-msg.sg-err,:root[data-theme="dark"] .sg-link.sg-err{color:#FCA5A5}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sg-msg.sg-ok,:root:not([data-theme="light"]) .sg-link.sg-ok{color:#6EE7B7}:root:not([data-theme="light"]) .sg-msg.sg-err,:root:not([data-theme="light"]) .sg-link.sg-err{color:#FCA5A5}}
+.sg-link{margin:1rem 0;padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;background:var(--surface2);font-weight:700}
+.sg-link a{margin-left:.25rem;font-weight:400}
+.sg-more{margin:.75rem 0 0;font-size:.95rem}
+.sg-teach{margin:-.5rem 0 1.5rem}
+@media print{.sg-box,.sg-teach{display:none}}
