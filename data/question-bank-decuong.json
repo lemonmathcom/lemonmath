@@ -32914,6 +32914,27 @@
    "levels": [
     "NB"
    ]
+  },
+  {
+   "code": "vqo4ry",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Kết quả của khai triển $(x + 3y)(x - 3y)$ là:",
+   "options": [
+    "$x^2 + 9y^2$",
+    "$x^2 - 9y^2$",
+    "$x^2 + 3y^2$",
+    "$x^2 - 3y^2$"
+   ],
+   "answer": "B",
+   "solution": "Áp dụng hằng đẳng thức hiệu hai bình phương:\n$(x + 3y)(x - 3y) = x^2 - (3y)^2 = x^2 - 9y^2$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
   }
  ]
 }

@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 50718,
+  "questionCount": 50719,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -56106,6 +56106,8 @@
     "2b7cdaaab43060af7d24325e": {"source":"[[LM0]]Ta có hằng đẳng thức hiệu hai bình phương là: [[LM1]].\nDo đó đẳng thức [[LM2]] ở câu C là sai.[[LM3]]\n","en":"[[LM0]]The difference of squares identity is [[LM1]].\nTherefore, the equality [[LM2]] in option C is incorrect.[[LM3]]\n"},
     "26d734a95a9e4b2374501a22": {"source":"[[LM0]]Đa thức [[LM1]] được viết dưới dạng bình phương là[[LM2]]\n","en":"[[LM0]]Write the polynomial [[LM1]] as a perfect square.[[LM2]]\n"},
     "5aa66c4b224a061a537a615f": {"source":"[[LM0]]Cho hai biểu thức: [[LM1]] và [[LM2]] với [[LM3]].[[LM4]]\n[[LM5]]\n[[LM6]]Tính giá trị của [[LM7]] tại [[LM8]].[[LM9]]\n[[LM10]]\n","en":"[[LM0]]Consider the expressions [[LM1]] and [[LM2]], where [[LM3]].[[LM4]]\n[[LM5]]\n[[LM6]]Evaluate [[LM7]] at [[LM8]].[[LM9]]\n[[LM10]]\n"},
-    "73f3213f5e4f18b4ccb39201": {"source":"[[LM0]]Điều kiện: [[LM1]].\nThay [[LM2]] (thỏa mãn điều kiện) vào biểu thức [[LM3]], ta có:\n[[LM4]].\nVậy tại [[LM5]], [[LM6]].[[LM7]]\n","en":"[[LM0]]The domain restriction is [[LM1]].\nSubstituting [[LM2]] (which satisfies the restriction) into [[LM3]] gives\n[[LM4]].\nThus, at [[LM5]], [[LM6]].[[LM7]]\n"}
+    "73f3213f5e4f18b4ccb39201": {"source":"[[LM0]]Điều kiện: [[LM1]].\nThay [[LM2]] (thỏa mãn điều kiện) vào biểu thức [[LM3]], ta có:\n[[LM4]].\nVậy tại [[LM5]], [[LM6]].[[LM7]]\n","en":"[[LM0]]The domain restriction is [[LM1]].\nSubstituting [[LM2]] (which satisfies the restriction) into [[LM3]] gives\n[[LM4]].\nThus, at [[LM5]], [[LM6]].[[LM7]]\n"},
+    "f071ca19c72955aba89ba87c": {"source":"[[LM0]]Kết quả của khai triển [[LM1]] là:[[LM2]]\n","en":"[[LM0]]Expand [[LM1]].[[LM2]]\n"},
+    "86ad8e1b0714511010935588": {"source":"[[LM0]]Áp dụng hằng đẳng thức hiệu hai bình phương:\n[[LM1]].[[LM2]]\n","en":"[[LM0]]Using the difference of squares identity, we obtain\n[[LM1]].[[LM2]]\n"}
   }
 }
