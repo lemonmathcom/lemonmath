@@ -1367,11 +1367,13 @@ function loadHandbooks() {
       const grade = grades.find((g) => String(g.n) === String(meta.grade));
       if (!meta.title || !meta.slug || !/^[a-z0-9-]+$/.test(meta.slug)) { fail(rel + ': cần "title" và "slug" (chữ thường, số, gạch nối).'); return; }
       if (!grade) { fail(rel + ': "grade" phải là một lớp có trong data/curriculum.json (1–12).'); return; }
-      if (meta.chapter && !chapters.has(meta.chapter)) { fail(rel + ': "chapter" ' + meta.chapter + ' không có trong data/curriculum.json.'); return; }
+      const chIds = [meta.chapter].concat(String(meta.chapters || '').replace(/[\[\]"']/g, '').split(/[\s,]+/)).filter((c, k, a) => c && a.indexOf(c) === k);
+      const badCh = chIds.find((c) => !chapters.has(c));
+      if (badCh) { fail(rel + ': chương "' + badCh + '" (chapter/chapters) không có trong data/curriculum.json.'); return; }
       const id = f.replace(/\.md$/, ''), pdf = 'assets/handbooks/' + lang + '/' + id + '.pdf';
       try {
         const rendered = render(body, { marked, katex, lang, warn: (m) => warn(rel + ': ' + m) });
-        pages[lang] = { id, meta, rel, grade, chapter: meta.chapter ? chapters.get(meta.chapter) : null, order: Number(meta.order) || 99, rendered,
+        pages[lang] = { id, meta, rel, grade, chapter: chIds.length ? chapters.get(chIds[0]) : null, chapters: chIds.map((c) => chapters.get(c)), order: Number(meta.order) || 99, rendered,
           exercises: (body.match(/^:::exercise\b/gm) || []).length, pdf: fs.existsSync(path.join(ROOT, pdf)) ? pdf : '', modified: isoDay(gitDate(rel)) };
       } catch (e) { fail(rel + ': ' + e.message); }
     });
@@ -1384,7 +1386,7 @@ function loadHandbooks() {
 const hbGradeId = (lang, n) => (lang === 'vi' ? 'lop-' : 'grade-') + n;
 /* "📘 Topic handbook" links on a chapter page (chapterPage) */
 function chapterHandbookLinks(lang, d, ch) {
-  const H = HB_TEXT[lang], list = HANDBOOKS[lang].filter((h) => h.chapter === ch);
+  const H = HB_TEXT[lang], list = HANDBOOKS[lang].filter((h) => h.chapters.includes(ch));
   return list.map((h) => '<p class="pack-link hb-link"><a href="' + relDir(d, handbookDir(lang, h)) + '">📘 ' + esc(H.chapterLink + ': ' + h.meta.title) + '</a> <small>' + esc(H.chapterNote) + '</small></p>\n').join('');
 }
 function handbookCard(lang, d, h) {
