@@ -3375,6 +3375,22 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "5239eab74b9e35292227a19d9664c31134f81b0a"
+  },
+  "5joozs": {
+   "grade": 9,
+   "title": "Đề giữa kỳ 1 Toán 9 năm 2026 – 2027 trường THPT Lương Thế Vinh – TP HCM",
+   "source": "Trường THPT Lương Thế Vinh",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "8dab7dd6a8952542b4df9f88dc38100033dc1acc"
+  },
+  "7ppzhb": {
+   "grade": 8,
+   "title": "Đề học kì 2 Toán 8 năm 2023 – 2024 phòng GD&ĐT Vũ Thư – Thái Bình",
+   "source": "Phòng GD&ĐT huyện Vũ Thư",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "38f6a037b88133a1404940e8ea6eae316d5660aa"
   }
  },
  "questions": [
@@ -44984,6 +45000,279 @@
    "lesson": "g7/operations-and-transposition",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "5joozs",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Hệ phương trình nào sau đây không phải là hệ hai phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$\\begin{cases} 2x = 3 \\\\ x + y = 1 \\end{cases}$",
+    "$\\begin{cases} x + y = 2 \\\\ x - y = 0 \\end{cases}$",
+    "$\\begin{cases} 0x + 2y = 4 \\\\ x - y = 1 \\end{cases}$",
+    "$\\begin{cases} x^2 - y = 1 \\\\ x + y = 3 \\end{cases}$"
+   ],
+   "answer": "D",
+   "solution": "Hệ hai phương trình bậc nhất hai ẩn là hệ gồm hai phương trình trong đó mỗi phương trình là phương trình bậc nhất hai ẩn. Xét các đáp án:\n- Các hệ ở A, B, C đều có các phương trình là phương trình bậc nhất hai ẩn.\n- Hệ ở D có phương trình $x^2 - y = 1$ chứa $x^2$ nên không phải là phương trình bậc nhất hai ẩn. Do đó hệ ở D không phải là hệ hai phương trình bậc nhất hai ẩn.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "5joozs",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$. Khi đó $\\cos B$ bằng",
+   "options": [
+    "$\\frac{AB}{AC}$",
+    "$\\frac{AB}{BC}$",
+    "$\\frac{AC}{AB}$",
+    "$\\frac{AC}{BC}$"
+   ],
+   "answer": "B",
+   "solution": "Với góc $B$, cạnh kề là $AB$ và cạnh huyền là $BC$. Do đó $\\cos B = \\frac{AB}{BC}$.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "5joozs",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Cặp số nào sau đây là nghiệm của hệ phương trình $\\begin{cases} 2x + y = 5 \\\\ x - y = 1 \\end{cases}$?",
+   "options": [
+    "$(3; -1)$",
+    "$(1; 0)$",
+    "$(1; 2)$",
+    "$(2; 1)$"
+   ],
+   "answer": "D",
+   "solution": "Thay $(2;1)$ vào hệ, ta có $2(2)+1=5$ và $2-1=1$. Vậy $(2;1)$ là nghiệm của hệ.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "5joozs",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$\\tan 35^\\circ = \\tan 55^\\circ$",
+    "$\\sin 35^\\circ = \\cos 35^\\circ$",
+    "$\\sin 35^\\circ = \\cos 55^\\circ$",
+    "$\\sin 35^\\circ = \\sin 55^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Theo tính chất của tỉ số lượng giác của hai góc phụ nhau ($35^\\circ + 55^\\circ = 90^\\circ$), ta có:\n$$\\sin 35^\\circ = \\cos(90^\\circ - 35^\\circ) = \\cos 55^\\circ$$\nDo đó khẳng định ở C là đúng.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7ppzhb",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Biểu thức nào sau đây không phải là phân thức đại số?",
+   "options": [
+    "$\\frac{3x}{y}$",
+    "$\\frac{3}{x+4}$",
+    "$\\frac{1}{2}x+1$",
+    "$\\frac{x-2}{0}$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức đại số là một biểu thức có dạng $\\frac{A}{B}$, trong đó $A, B$ là những đa thức và $B \\neq 0$. Biểu thức $\\frac{x-2}{0}$ có mẫu bằng $0$ nên không phải là phân thức đại số.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "7ppzhb",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phép nhân và phép chia phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả của tích $\\frac{10x^3}{11y^2} \\cdot \\frac{121y^5}{25x}$ là:",
+   "options": [
+    "$\\frac{11x^2y^3}{5}$",
+    "$\\frac{22x^2y^3}{5}$",
+    "$\\frac{22x^2y^3}{25}$",
+    "$\\frac{22x^3y^3}{5}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\frac{10x^3}{11y^2} \\cdot \\frac{121y^5}{25x} = \\frac{10x^3 \\cdot 121y^5}{11y^2 \\cdot 25x} = \\frac{2x^2 \\cdot 11y^3}{1 \\cdot 5} = \\frac{22x^2y^3}{5}$.",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7ppzhb",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Hàm số nào sau đây là hàm số bậc nhất?",
+   "options": [
+    "$y = -2x-5$",
+    "$y = 0.x+2$",
+    "$y = -2x^2+1$",
+    "$y = \\frac{1}{x}+3$"
+   ],
+   "answer": "A",
+   "solution": "Hàm số bậc nhất là hàm số được cho bởi công thức $y = ax + b$, trong đó $a, b$ là các số cho trước và $a \\neq 0$. Do đó $y = -2x-5$ là hàm số bậc nhất.",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "7ppzhb",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hệ số góc của đường thẳng",
+   "variant": false,
+   "prompt": "Cho biết đồ thị hàm số $y = 2x + 1$ và đồ thị hàm số $y = ax + 3$ là hai đường thẳng song song, khi đó hệ số $a$ bằng:",
+   "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$0$"
+   ],
+   "answer": "B",
+   "solution": "Hai đường thẳng $y = ax + b$ ($a \\neq 0$) và $y = a'x + b'$ ($a' \\neq 0$) song song với nhau khi và chỉ khi $a = a'$ và $b \\neq b'$. Ở đây $a = 2$ và $1 \\neq 3$, thỏa mãn điều kiện.",
+   "lesson": "g8/gradient-of-a-line",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7ppzhb",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số",
+   "variant": false,
+   "prompt": "Lớp 8C có 38 học sinh, trong đó có 17 học sinh nữ. Xác suất để chọn ngẫu nhiên một học sinh nam làm sao đỏ là:",
+   "options": [
+    "$\\frac{17}{38}$",
+    "$\\frac{13}{38}$",
+    "$\\frac{11}{38}$",
+    "$\\frac{21}{38}$"
+   ],
+   "answer": "D",
+   "solution": "Số học sinh nam của lớp 8C là: $38 - 17 = 21$ (học sinh).\nSố kết quả thuận lợi cho việc chọn học sinh nam là $21$.\nTổng số kết quả có thể là $38$.\nVậy xác suất cần tìm là $\\frac{21}{38}$.",
+   "lesson": "g8/possible-favourable-outcomes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7ppzhb",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Nếu $\\Delta ABC \\sim \\Delta MNP$ theo tỉ số $k = \\frac{3}{2}$ thì $\\Delta MNP \\sim \\Delta ABC$ theo tỉ số:",
+   "options": [
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{2}$",
+    "$\\frac{9}{4}$",
+    "$\\frac{4}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Nếu tam giác $ABC$ đồng dạng với tam giác $MNP$ theo tỉ số $k = \\frac{3}{2}$ thì tam giác $MNP$ đồng dạng với tam giác $ABC$ theo tỉ số nghịch đảo là $\\frac{1}{k} = \\frac{2}{3}$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7ppzhb",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Cho tam giác $\\Delta ABC$ đồng dạng với $\\Delta A'B'C'$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$\\widehat{B} = \\widehat{C'}$",
+    "$\\widehat{A} = \\widehat{B'}$",
+    "$\\widehat{C} = \\widehat{B'}$",
+    "$\\widehat{C} = \\widehat{C'}$"
+   ],
+   "answer": "D",
+   "solution": "Nếu $\\Delta ABC \\sim \\Delta A'B'C'$ thì các góc tương ứng bằng nhau: $\\widehat{A} = \\widehat{A'}, \\widehat{B} = \\widehat{B'}, \\widehat{C} = \\widehat{C'}$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "7ppzhb",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Đường cao của hình chóp tam giác đều là:",
+   "options": [
+    "Đoạn thẳng nối đỉnh của hình chóp và trọng tâm của tam giác đáy.",
+    "Đoạn thẳng nối đỉnh của hình chóp và trung điểm của một cạnh đáy.",
+    "Đoạn thẳng nối đỉnh của hình chóp và một điểm tùy ý nằm trong mặt đáy.",
+    "Đoạn thẳng nối đỉnh của hình chóp và một điểm bất kì trên cạnh bên của hình chóp."
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, đường cao của hình chóp đều là đoạn thẳng vuông góc kẻ từ đỉnh xuống mặt đáy, đối với hình chóp tam giác đều, chân đường cao trùng với trọng tâm của tam giác đáy.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "7ppzhb",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Các mặt bên của hình chóp tứ giác đều là hình gì?",
+   "options": [
+    "Tam giác cân",
+    "Tam giác đều",
+    "Tam giác nhọn",
+    "Tam giác vuông"
+   ],
+   "answer": "A",
+   "solution": "Các mặt bên của hình chóp tứ giác đều là các tam giác cân bằng nhau có chung đỉnh là đỉnh của hình chóp.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "NB"
    ]
   }
  ]
