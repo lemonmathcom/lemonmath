@@ -622,6 +622,9 @@ So the mean is about $16$ students per club, and the Music club is closest to it
 :::quiz
 ::mc NB
 Using the chart "Number of students in the school clubs", the club with the most students is
+
+<img src="/assets/question-bank-figures/en/bank-clubs.svg" alt="Maths 12, English 18, football 24, art 9, music 15 pupils" width="460">
+
 A. English.
 B. Maths.
 C. Football.
@@ -630,7 +633,10 @@ D. Music.
 The Football bar is the tallest, with $24$ students.
 
 ::mc NB
-Using the same chart, how many students are in the Art club?
+How many pupils are in the Art club?
+
+<img src="/assets/question-bank-figures/en/bank-clubs.svg" alt="Maths 12, English 18, football 24, art 9, music 15 pupils" width="460">
+
 A. $9$.
 B. $3$.
 C. $12$.
@@ -640,6 +646,9 @@ The value on top of the Art bar is $9$. B reads the bar's height in drawing squa
 
 ::mc TH
 Using the chart "Favourite sports of the students in classes 6A and 6B", the sport liked by more students in 6B than in 6A is
+
+<img src="/assets/question-bank-figures/en/bank-sports.svg" alt="Classes 6A and 6B respectively, football 15 and 12, badminton 10 and 14, swimming 5 and 8, basketball 10 and 6" width="460">
+
 A. Football.
 B. Badminton.
 C. Basketball.
@@ -658,6 +667,9 @@ Each category has two bars side by side to compare two data sets.
 
 ::tf NB TH TH TH
 Using the chart "Favourite sports of the students in classes 6A and 6B", decide whether each statement is true or false.
+
+<img src="/assets/question-bank-figures/en/bank-sports.svg" alt="Classes 6A and 6B respectively, football 15 and 12, badminton 10 and 14, swimming 5 and 8, basketball 10 and 6" width="460">
+
 a) Class 6B has $15$ students who like football.
 b) More students in 6B than in 6A like swimming.
 c) The total number of students in both classes who like badminton is $22$.
@@ -667,11 +679,17 @@ a) False: 6B has $12$; $15$ is 6A's value. b) True: $8>5$. c) False: $10+14=24$.
 
 ::sa TH
 Using the chart "Number of students in the school clubs", how many club places are there altogether in the five clubs?
+
+<img src="/assets/question-bank-figures/en/bank-clubs.svg" alt="Maths 12, English 18, football 24, art 9, music 15 pupils" width="460">
+
 ::key 78
 $12+18+24+9+15=78$.
 
 ::sa TH
 Using the chart "Favourite sports of the students in classes 6A and 6B", how many students in the two classes like football altogether?
+
+<img src="/assets/question-bank-figures/en/bank-sports.svg" alt="Classes 6A and 6B respectively, football 15 and 12, badminton 10 and 14, swimming 5 and 8, basketball 10 and 6" width="460">
+
 ::key 27
 $15+12=27$.
 :::

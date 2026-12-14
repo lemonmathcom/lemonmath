@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="226" viewBox="0 0 380 226">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#122e42">
+<line x1="20" y1="48" x2="354" y2="48" stroke="#29485a" stroke-width="2" />
+<line x1="20" y1="165" x2="354" y2="165" stroke="#29485a" stroke-width="2" />
+<line x1="93" y1="14" x2="93" y2="200" stroke="#29485a" stroke-width="2" />
+<line x1="197" y1="205" x2="266" y2="15" stroke="#235584" stroke-width="2.5" />
+<path d="M93 60 H105 V48 M93 153 H105 V165" stroke="#244659" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M181 165 A31 31 0 0 1 222.5 135.87" stroke="#bc5320" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="20" y="38" text-anchor="middle" font-size="16" fill="#122e42">x</text>
+<text x="355" y="38" text-anchor="middle" font-size="16" fill="#122e42">y</text>
+<text x="20" y="185" text-anchor="middle" font-size="16" fill="#122e42">z</text>
+<text x="355" y="185" text-anchor="middle" font-size="16" fill="#122e42">t</text>
+<text x="79" y="39" text-anchor="middle" font-size="16" fill="#122e42">K</text>
+<text x="80" y="185" text-anchor="middle" font-size="16" fill="#122e42">H</text>
+<text x="239" y="38" text-anchor="middle" font-size="16" fill="#122e42">A</text>
+<text x="225" y="186" text-anchor="middle" font-size="16" fill="#122e42">B</text>
+<text x="185" y="130" text-anchor="middle" font-size="16" fill="#122e42">110°</text>
+</g></svg>

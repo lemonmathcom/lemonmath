@@ -563,6 +563,9 @@ Cả bốn thẻ đều ghi số chẵn. A và C không thể xảy ra; B cũng 
 
 ::tf NB TH TH VD
 Dựa vào biểu đồ "Số lần xuất hiện mỗi mặt trong $50$ lần gieo xúc xắc". Xét tính đúng sai của các mệnh đề sau:
+
+<img src="/assets/question-bank-figures/bank-dice.svg" alt="Các mặt từ 1 đến 6 xuất hiện lần lượt 7, 9, 8, 10, 6, 10 lần" width="460">
+
 a) Mặt $4$ xuất hiện $10$ lần.
 b) Xác suất thực nghiệm của sự kiện "xuất hiện mặt $5$" là $6$.
 c) Tổng số lần xuất hiện mặt $1$ và mặt $2$ là $15$.

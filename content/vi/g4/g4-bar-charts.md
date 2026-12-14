@@ -393,6 +393,9 @@ $6+10+8+12+4=40$. Phương án D bỏ sót cột Thứ Sáu, B là trung bình m
 
 ::tf NB NB TH TH
 Em xét biểu đồ số quyển sách mượn.
+
+<img src="/assets/question-bank-figures/bank-books.svg" alt="Số sách mượn từ thứ Hai đến thứ Sáu lần lượt là 6, 10, 8, 12 và 4 quyển" width="460">
+
 a) Thứ Ba mượn $10$ quyển.
 b) Thứ Sáu là ngày mượn ít nhất.
 c) Có $3$ ngày mượn nhiều hơn $8$ quyển.

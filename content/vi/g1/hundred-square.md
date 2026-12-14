@@ -394,6 +394,9 @@ D. $62$.
 
 ::tf TH TH NB NB
 Em nhìn bảng các số từ 1 đến 100.
+
+<img src="/assets/question-bank-figures/bank-hundred.svg" alt="Bảng số gồm mười hàng, mỗi hàng mười số" width="360">
+
 a) Từ một số, đi xuống ô ngay dưới thì số đó tăng thêm 1.
 b) Các số 6, 16, 26, 36 nằm trong cùng một cột.
 c) Số liền trước của 70 là 69.

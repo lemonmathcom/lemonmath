@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="314" viewBox="0 0 440 314">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#122e42">
+<path d="M22 293 H418 M38 293 V207 H67 V293 M238.85 293 V62.8 H393 V293" stroke="#235584" stroke-width="2" fill="#edf4f8" stroke-linejoin="round"/>
+<line x1="238.85" y1="62.8" x2="238.85" y2="2.2" stroke="#0b7776" stroke-width="4" />
+<line x1="67" y1="207" x2="238.85" y2="2.2" stroke="#235584" stroke-width="2" />
+<line x1="67" y1="207" x2="238.85" y2="62.8" stroke="#235584" stroke-width="2" />
+<line x1="67" y1="207" x2="238.85" y2="207" stroke="#0b7776" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M225.85 207 V194 H238.85 M165 207 A98 98 0 0 0 141.8 143.7 M207 207 A140 140 0 0 0 156.99 99.75" stroke="#bc5320" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="56" y="199" text-anchor="middle" font-size="16" fill="#122e42">A</text>
+<text x="263" y="17" text-anchor="middle" font-size="16" fill="#122e42">B</text>
+<text x="256" y="56" text-anchor="middle" font-size="16" fill="#122e42">C</text>
+<text x="261" y="211" text-anchor="middle" font-size="16" fill="#122e42">D</text>
+<text x="295" y="37" text-anchor="middle" font-size="16" fill="#122e42">5 m</text>
+<text x="89" y="257" text-anchor="middle" font-size="16" fill="#122e42">7 m</text>
+<text x="133" y="193" text-anchor="middle" font-size="16" fill="#122e42">40°</text>
+<text x="216" y="146" text-anchor="middle" font-size="16" fill="#122e42">50°</text>
+</g></svg>

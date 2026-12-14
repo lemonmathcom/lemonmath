@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="240" viewBox="0 0 452 240">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#122e42">
+<path d="M119 120 L119.0 9.0 A111 111 0 0 1 119.0 231.0 Z" stroke="white" stroke-width="2" fill="#0b7776" stroke-linejoin="round"/>
+<text x="186.0" y="125.0" text-anchor="middle" font-size="15" fill="white">50%</text>
+<circle cx="259" cy="56" r="9" fill="#0b7776" stroke="none" stroke-width="2"/>
+<text x="280" y="61" text-anchor="start" font-size="16" fill="#122e42">Xe đạp</text>
+<text x="436" y="61" text-anchor="end" font-size="16" fill="#122e42">50%</text>
+<path d="M119 120 L119.0 231.0 A111 111 0 0 1 8.0 120.0 Z" stroke="white" stroke-width="2" fill="#235584" stroke-linejoin="round"/>
+<text x="71.62" y="172.38" text-anchor="middle" font-size="15" fill="white">25%</text>
+<circle cx="259" cy="99" r="9" fill="#235584" stroke="none" stroke-width="2"/>
+<text x="280" y="104" text-anchor="start" font-size="16" fill="#122e42">Xe máy</text>
+<text x="436" y="104" text-anchor="end" font-size="16" fill="#122e42">25%</text>
+<path d="M119 120 L8.0 120.0 A111 111 0 0 1 29.2 54.76 Z" stroke="white" stroke-width="2" fill="#bc5320" stroke-linejoin="round"/>
+<text x="44.82" y="100.9" text-anchor="middle" font-size="15" fill="white">10%</text>
+<circle cx="259" cy="142" r="9" fill="#bc5320" stroke="none" stroke-width="2"/>
+<text x="280" y="147" text-anchor="start" font-size="16" fill="#122e42">Xe buýt</text>
+<text x="436" y="147" text-anchor="end" font-size="16" fill="#122e42">10%</text>
+<path d="M119 120 L29.2 54.76 A111 111 0 0 1 119.0 9.0 Z" stroke="white" stroke-width="2" fill="#724490" stroke-linejoin="round"/>
+<text x="83.59" y="55.5" text-anchor="middle" font-size="15" fill="white">15%</text>
+<circle cx="259" cy="185" r="9" fill="#724490" stroke="none" stroke-width="2"/>
+<text x="280" y="190" text-anchor="start" font-size="16" fill="#122e42">Ô tô</text>
+<text x="436" y="190" text-anchor="end" font-size="16" fill="#122e42">15%</text>
+</g></svg>

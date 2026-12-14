@@ -620,6 +620,9 @@ Vậy trung bình mỗi câu lạc bộ có khoảng $16$ học sinh; câu lạc
 :::quiz
 ::mc NB
 Theo biểu đồ "Số học sinh tham gia các câu lạc bộ của trường", câu lạc bộ có nhiều học sinh nhất là
+
+<img src="/assets/question-bank-figures/bank-clubs.svg" alt="Toán 12, Tiếng Anh 18, Bóng đá 24, Mĩ thuật 9, Âm nhạc 15 học sinh" width="460">
+
 A. Tiếng Anh.
 B. Toán.
 C. Bóng đá.
@@ -628,7 +631,10 @@ D. Âm nhạc.
 Cột Bóng đá cao nhất, $24$ học sinh.
 
 ::mc NB
-Theo biểu đồ trên, câu lạc bộ Mĩ thuật có bao nhiêu học sinh?
+Câu lạc bộ Mĩ thuật có bao nhiêu học sinh?
+
+<img src="/assets/question-bank-figures/bank-clubs.svg" alt="Toán 12, Tiếng Anh 18, Bóng đá 24, Mĩ thuật 9, Âm nhạc 15 học sinh" width="460">
+
 A. $9$.
 B. $3$.
 C. $12$.
@@ -638,6 +644,9 @@ Số liệu trên đầu cột Mĩ thuật là $9$. B đọc chiều cao cột t
 
 ::mc TH
 Theo biểu đồ "Môn thể thao yêu thích của học sinh hai lớp 6A và 6B", môn mà lớp 6B có nhiều bạn yêu thích hơn lớp 6A là
+
+<img src="/assets/question-bank-figures/bank-sports.svg" alt="Lớp 6A và 6B lần lượt có 15 và 12 bạn thích bóng đá, 10 và 14 thích cầu lông, 5 và 8 thích bơi, 10 và 6 thích bóng rổ" width="460">
+
 A. Bóng đá.
 B. Cầu lông.
 C. Bóng rổ.
@@ -656,6 +665,9 @@ Mỗi đối tượng có hai cột cạnh nhau để so sánh hai bộ dữ li�
 
 ::tf NB TH TH TH
 Theo biểu đồ "Môn thể thao yêu thích của học sinh hai lớp 6A và 6B". Xét tính đúng sai của các mệnh đề sau:
+
+<img src="/assets/question-bank-figures/bank-sports.svg" alt="Lớp 6A và 6B lần lượt có 15 và 12 bạn thích bóng đá, 10 và 14 thích cầu lông, 5 và 8 thích bơi, 10 và 6 thích bóng rổ" width="460">
+
 a) Lớp 6B có $15$ bạn thích bóng đá.
 b) Lớp 6B có nhiều bạn thích bơi hơn lớp 6A.
 c) Tổng số bạn thích cầu lông của hai lớp là $22$.
@@ -665,11 +677,17 @@ a) Sai: 6B có $12$ bạn, $15$ là của 6A. b) Đúng: $8>5$. c) Sai: $10+14=2
 
 ::sa TH
 Theo biểu đồ "Số học sinh tham gia các câu lạc bộ của trường", có tất cả bao nhiêu lượt học sinh tham gia năm câu lạc bộ?
+
+<img src="/assets/question-bank-figures/bank-clubs.svg" alt="Toán 12, Tiếng Anh 18, Bóng đá 24, Mĩ thuật 9, Âm nhạc 15 học sinh" width="460">
+
 ::key 78
 $12+18+24+9+15=78$.
 
 ::sa TH
 Theo biểu đồ "Môn thể thao yêu thích của học sinh hai lớp 6A và 6B", có tất cả bao nhiêu bạn của hai lớp thích bóng đá?
+
+<img src="/assets/question-bank-figures/bank-sports.svg" alt="Lớp 6A và 6B lần lượt có 15 và 12 bạn thích bóng đá, 10 và 14 thích cầu lông, 5 và 8 thích bơi, 10 và 6 thích bóng rổ" width="460">
+
 ::key 27
 $15+12=27$.
 :::

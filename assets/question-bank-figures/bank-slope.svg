@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="156" viewBox="0 0 460 156">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#122e42">
+<path d="M30 109 L190 27 L430 109 Z" stroke="#235584" stroke-width="2.3" fill="#eef7f9" stroke-linejoin="round"/>
+<line x1="190" y1="27" x2="190" y2="109" stroke="#0b7776" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M190 96 H203 V109" stroke="#244659" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="21" y="115" text-anchor="middle" font-size="16" fill="#122e42">A</text>
+<text x="443" y="115" text-anchor="middle" font-size="16" fill="#122e42">B</text>
+<text x="190" y="20" text-anchor="middle" font-size="16" fill="#122e42">C</text>
+<text x="190" y="132" text-anchor="middle" font-size="16" fill="#122e42">H</text>
+<text x="85" y="102" text-anchor="middle" font-size="16" fill="#122e42">6°</text>
+<text x="362" y="103" text-anchor="middle" font-size="16" fill="#122e42">4°</text>
+<text x="296" y="135" text-anchor="middle" font-size="16" fill="#122e42">AB = 762 m</text>
+</g></svg>

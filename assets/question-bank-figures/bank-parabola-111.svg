@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="358" height="282" viewBox="0 0 358 282">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#122e42">
+<line x1="61" y1="16" x2="61" y2="265" stroke="#cad9df" stroke-width="1" />
+<text x="61" y="245" text-anchor="middle" font-size="14" fill="#122e42">-3</text>
+<line x1="114" y1="16" x2="114" y2="265" stroke="#cad9df" stroke-width="1" />
+<text x="114" y="245" text-anchor="middle" font-size="14" fill="#122e42">-2</text>
+<line x1="167" y1="16" x2="167" y2="265" stroke="#cad9df" stroke-width="1" />
+<text x="167" y="245" text-anchor="middle" font-size="14" fill="#122e42">-1</text>
+<line x1="220" y1="16" x2="220" y2="265" stroke="#cad9df" stroke-width="1" />
+<line x1="273" y1="16" x2="273" y2="265" stroke="#cad9df" stroke-width="1" />
+<text x="273" y="245" text-anchor="middle" font-size="14" fill="#122e42">1</text>
+<line x1="326" y1="16" x2="326" y2="265" stroke="#cad9df" stroke-width="1" />
+<text x="326" y="245" text-anchor="middle" font-size="14" fill="#122e42">2</text>
+<line x1="15" y1="182" x2="341" y2="182" stroke="#cad9df" stroke-width="1" />
+<text x="206" y="187" text-anchor="middle" font-size="14" fill="#122e42">1</text>
+<line x1="15" y1="138" x2="341" y2="138" stroke="#cad9df" stroke-width="1" />
+<text x="206" y="143" text-anchor="middle" font-size="14" fill="#122e42">2</text>
+<line x1="15" y1="94" x2="341" y2="94" stroke="#cad9df" stroke-width="1" />
+<text x="206" y="99" text-anchor="middle" font-size="14" fill="#122e42">3</text>
+<line x1="15" y1="50" x2="341" y2="50" stroke="#cad9df" stroke-width="1" />
+<text x="206" y="55" text-anchor="middle" font-size="14" fill="#122e42">4</text>
+<path d="M15 226 H342 l-7 -4 m7 4 l-7 4 M220 266 V12 l-4 7 m4 -7 l4 7" stroke="#244659" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="344" y="216" text-anchor="middle" font-size="16" fill="#122e42">x</text>
+<text x="233" y="16" text-anchor="middle" font-size="16" fill="#122e42">y</text>
+<text x="208" y="245" text-anchor="middle" font-size="14" fill="#122e42">O</text>
+<path d="M61 50 Q167 402 273 50" stroke="#0b7776" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<circle cx="167" cy="226" r="3" fill="#18384d" stroke="none" stroke-width="2"/>
+<circle cx="220" cy="182" r="3" fill="#18384d" stroke="none" stroke-width="2"/>
+</g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="258" viewBox="0 0 324 258">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#122e42">
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#124c6c" stroke-width="2"/></pattern><clipPath id="a"><circle cx="113" cy="96" r="79"/></clipPath></defs>
+<circle cx="209" cy="96" r="79" fill="url(#h)" clip-path="url(#a)"/>
+<circle cx="161" cy="171" r="79" fill="white" stroke="none" stroke-width="2"/>
+<circle cx="113" cy="96" r="79" fill="none" stroke="#235584" stroke-width="2"/>
+<circle cx="209" cy="96" r="79" fill="none" stroke="#235584" stroke-width="2"/>
+<circle cx="161" cy="171" r="79" fill="none" stroke="#235584" stroke-width="2"/>
+<text x="71" y="70" text-anchor="middle" font-size="20" fill="#122e42">A</text>
+<text x="253" y="70" text-anchor="middle" font-size="20" fill="#122e42">B</text>
+<text x="161" y="214" text-anchor="middle" font-size="20" fill="#122e42">C</text>
+</g></svg>

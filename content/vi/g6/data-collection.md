@@ -532,6 +532,9 @@ $4+7+3+1=15$. B là số bạn nhiều nhất; C cộng nhầm các cỡ giày; 
 
 ::tf TH TH TH VD
 Dựa vào biểu đồ tranh "Môn thể thao yêu thích của học sinh lớp 6A" (mỗi hình tròn ứng với $5$ bạn). Xét tính đúng sai của các mệnh đề sau:
+
+<img src="/assets/question-bank-figures/bank-pictogram.svg" alt="Bóng đá 3 hình tròn, cầu lông 2, bơi 1, bóng rổ 2. Mỗi hình ứng với 5 học sinh" width="360">
+
 a) Có $15$ bạn thích bóng đá.
 b) Số bạn thích cầu lông bằng số bạn thích bóng rổ.
 c) Lớp 6A có $8$ học sinh.

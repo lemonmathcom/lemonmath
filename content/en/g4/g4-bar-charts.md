@@ -393,6 +393,9 @@ $6+10+8+12+4=40$. Option D leaves out the Friday bar, and B is the mean per day.
 
 ::tf NB NB TH TH
 Look at the chart of books borrowed.
+
+<img src="/assets/question-bank-figures/en/bank-books.svg" alt="Books borrowed Monday to Friday, respectively 6, 10, 8, 12 and 4" width="460">
+
 a) $10$ books were borrowed on Tuesday.
 b) Friday had the fewest books borrowed.
 c) There were $3$ days with more than $8$ books borrowed.

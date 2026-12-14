@@ -394,6 +394,9 @@ Moving up 1 row subtracts 10: $72-10=62$. Option A is the square just below, and
 
 ::tf TH TH NB NB
 Look at the hundred square.
+
+<img src="/assets/question-bank-figures/bank-hundred.svg" alt="Numbers 1 to 100 in ten rows of ten" width="360">
+
 a) Moving to the square just below a number adds 1 to it.
 b) The numbers 6, 16, 26 and 36 are in the same column.
 c) The number before 70 is 69.

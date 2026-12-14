@@ -532,6 +532,9 @@ $4+7+3+1=15$. B is the largest count; C adds the shoe sizes by mistake; A is the
 
 ::tf TH TH TH VD
 Use the pictogram "Favourite sports of the students in class 6A" (each circle stands for $5$ students). Decide whether each statement is true or false.
+
+<img src="/assets/question-bank-figures/en/bank-pictogram.svg" alt="Football 3 circles, badminton 2, swimming 1, basketball 2. Each circle represents 5 pupils" width="360">
+
 a) $15$ students like football.
 b) The number of students who like badminton equals the number who like basketball.
 c) Class 6A has $8$ students.

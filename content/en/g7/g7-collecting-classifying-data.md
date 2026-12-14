@@ -635,6 +635,9 @@ $72^\circ\div3.6=20$, so the sector is $20\%$ (because $\dfrac{72}{360}=\dfrac15
 
 ::tf TH TH NB VD
 Use the pie chart "How the $40$ pupils of Class 7A get to school" (on foot $10\%$, bicycle $30\%$, bus $20\%$, motorbike $40\%$). Decide whether each statement is true or false.
+
+<img src="/assets/question-bank-figures/en/bank-commute.svg" alt="Walking 10%, bicycle 30%, bus 20%, motorbike 40%" width="452">
+
 a) The motorbike sector has an angle at the centre of $40^\circ$.
 b) $12$ pupils come by bicycle.
 c) The on-foot and bus groups together make up $30\%$.

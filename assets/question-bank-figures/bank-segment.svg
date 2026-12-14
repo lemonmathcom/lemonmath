@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="302" viewBox="0 0 330 302">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#122e42">
+<circle cx="165" cy="150" r="123" fill="white" stroke="#0b7776" stroke-width="2"/>
+<path d="M252 63 A123 123 0 0 1 252 237 Z" stroke="#235584" stroke-width="2" fill="#c5e9ea" stroke-linejoin="round"/>
+<path d="M252 63 L42 150 L252 237 L165 27 Z M252 63 L165 150 L252 237 M175 140 L185 150 L175 160" stroke="#235584" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+<text x="268" y="56" text-anchor="middle" font-size="16" fill="#122e42">N</text>
+<text x="268" y="253" text-anchor="middle" font-size="16" fill="#122e42">P</text>
+<text x="24" y="156" text-anchor="middle" font-size="16" fill="#122e42">M</text>
+<text x="165" y="20" text-anchor="middle" font-size="16" fill="#122e42">Q</text>
+<text x="150" y="156" text-anchor="middle" font-size="16" fill="#122e42">O</text>
+</g></svg>

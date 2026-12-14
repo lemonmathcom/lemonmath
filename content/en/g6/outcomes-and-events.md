@@ -563,6 +563,9 @@ All four cards show even numbers. A and C are impossible; B is impossible too.
 
 ::tf NB TH TH VD
 Using the chart "Number of times each face came up in $50$ rolls of a dice", decide whether each statement is true or false.
+
+<img src="/assets/question-bank-figures/bank-dice.svg" alt="Faces 1 to 6 occurred 7, 9, 8, 10, 6 and 10 times respectively" width="460">
+
 a) Face $4$ came up $10$ times.
 b) The experimental probability of the event "face $5$ comes up" is $6$.
 c) Faces $1$ and $2$ came up $15$ times altogether.

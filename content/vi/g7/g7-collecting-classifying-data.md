@@ -635,6 +635,9 @@ $72^\circ:3{,}6=20$, nên hình quạt chiếm $20\%$ (vì $\dfrac{72}{360}=\dfr
 
 ::tf TH TH NB VD
 Theo biểu đồ "Cách đến trường của $40$ học sinh lớp 7A" (đi bộ $10\%$, xe đạp $30\%$, xe buýt $20\%$, xe máy $40\%$). Xét tính đúng sai của các mệnh đề sau:
+
+<img src="/assets/question-bank-figures/bank-commute.svg" alt="Đi bộ 10%, xe đạp 30%, xe buýt 20%, xe máy 40%" width="452">
+
 a) Hình quạt xe máy có góc ở tâm là $40^\circ$.
 b) Có $12$ bạn đi xe đạp.
 c) Hai nhóm đi bộ và đi xe buýt chiếm $30\%$.
