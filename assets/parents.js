@@ -253,6 +253,7 @@
       <div class="pa-actions"><button class="btn" type="submit">${T.connect}</button>${current ? button('close-add', T.cancelEdit) : ''}</div></form>`;
   }
   app.addEventListener('input', ({ target }) => {
+    if (target.name === 'count' && target.form?.id === 'pa-assignment') suggestCount(target.form);
     if (target.name === 'showCode') target.form.elements.code.type = target.checked ? 'text' : 'password';
     if (target.name !== 'code') return;
     const code = codeOf(target.value);
@@ -332,15 +333,24 @@
     form.querySelector('[data-picked-count]').textContent = T.chosen(draftFor(form).selected.size);
     form.querySelector('[data-act="retry-questions"]').hidden = message !== T.paperError;
   }
+  function suggestCount(form) {
+    const draft = draftFor(form), count = form.elements.count;
+    const available = matchingRows(form, draft).length;
+    const fix = form.querySelector('[data-act="use-available"]');
+    fix.hidden = count.disabled || draft.loading || !available || available > MAX_PAPER || !(count.valueAsNumber > available);
+    if (!fix.hidden) fix.textContent = vi ? 'Dùng ' + available + ' câu hiện có' : 'Use all ' + available + ' available';
+  }
   function drawPicker(form) {
     const draft = draftFor(form), manual = form.elements.selectWay.value === 'manual';
     form.querySelector('[data-pa-manual]').hidden = !manual;
     form.querySelector('[data-pa-random]').hidden = manual;
     form.elements.count.disabled = manual;
     const matching = matchingRows(form, draft);
-    const rows = form.elements.onlyPicked.checked ? [...draft.selected.values()] : matching;
+    const reviewing = manual && form.elements.onlyPicked.checked;
+    const rows = reviewing ? [...draft.selected.values()] : matching;
     draft.visible = rows.slice(0, draft.limit);
-    form.querySelector('[data-pa-match]').textContent = T.matches(matching.length);
+    form.querySelector('[data-pa-match]').textContent = reviewing ? '' : T.matches(matching.length);
+    suggestCount(form);
     const list = form.querySelector('[data-pa-questions]');
     if (manual) {
       const P = window.lmFamilyPaper;
@@ -349,7 +359,9 @@
           <span><span class="pa-meta">${T.levels[row.level]} · ${T.questionTypes[row.item.y]} · ${esc(row.topic)}</span>
           <span class="pa-question-stem">${P.format(row.item.q)}</span></span></label>
           <details><summary>${T.seeQuestion}</summary>${P.questions([row.item], {}, false)}</details></li>`
-      ).join('') + '</ul>' + (rows.length > draft.limit ? button('more-questions', T.showMore) : '') : `<p>${T.noQuestions}</p>`;
+      ).join('') + '</ul>' + (rows.length > draft.limit ? button('more-questions', T.showMore) : '') : reviewing
+          ? `<p>${vi ? 'Chưa chọn câu nào.' : 'No questions selected.'}</p>${button('resume-picking', vi ? 'Quay lại chọn câu' : 'Back to question list')}`
+          : `<p>${T.noQuestions}</p>`;
     }
     pickerStatus(form, draft.loading ? T.load : '');
   }
@@ -460,8 +472,11 @@
         <p class="pa-meta" data-pa-match></p>
         <div data-pa-manual><div class="pa-between"><strong data-picked-count></strong>
         <label class="pa-check"><input type="checkbox" name="onlyPicked"> ${T.showChosen}</label></div>
-        <div data-pa-questions></div></div>
-        <div data-pa-random hidden><label>${T.count}<input type="number" name="count" min="1" max="${MAX_PAPER}" value="8" required disabled></label></div>
+        <button type="button" class="tool-link" data-act="jump-title">${vi ? 'Đến tên bài và hạn nộp ↓' : 'Go to title and due date ↓'}</button>
+        <div data-pa-questions></div>
+        <button type="button" class="tool-link" data-act="jump-picks">${vi ? '↑ Xem lại câu đã chọn' : '↑ Review selected questions'}</button></div>
+        <div data-pa-random hidden><label>${T.count}<input type="number" name="count" min="1" max="${MAX_PAPER}" value="8" required disabled></label>
+        <button type="button" class="tool-link" data-act="use-available" hidden></button></div>
         <p class="pa-status" data-picker-status role="status"></p>
         <button class="btn btn-outline" type="button" data-act="retry-questions" hidden>${T.retry}</button>
         <label>${T.titleField}<input name="title" required maxlength="90"></label></fieldset>
@@ -490,6 +505,7 @@
     form.querySelector('[data-pa-editor]').hidden = true;
     panel.innerHTML = `<h3 id="pa-preview-heading" tabindex="-1">${T.previewHeading}</h3>
       <p>${T.to} <strong>${esc(child)}</strong>${grade ? ' · ' + esc(grade) : ''}</p>
+      ${lesson ? '' : button('edit-title', vi ? 'Sửa tên bài hoặc hạn nộp' : 'Edit title or due date')}
       <div class="pa-paper"><h4>${esc(body.title)}</h4>
       <p>${esc(summary)}</p>${byLevel ? `<p class="pa-meta">${esc(byLevel)}</p>` : ''}${body.review_of || body.review_picks ? `<p class="pa-meta">${T.compareLinked}</p>` : ''}
       ${note ? `<p class="pa-preview-note">${esc(note)}</p>` : ''}
@@ -503,7 +519,8 @@
     preview = undefined;
     form.querySelector('[data-pa-preview]').hidden = true;
     form.querySelector('[data-pa-editor]').hidden = false;
-    form.querySelector('[type="submit"]').focus();
+    const title = form.elements.namedItem('title');
+    (title && !title.matches(':disabled') ? title : form.elements.due).focus();
   }
   function trend(weeks, selected) {
     return `<h3>${T.trend}</h3><ol class="pa-trend">${weeks.map((w) => `<li${w === selected ? ' class="pa-selected"' : ''}>
@@ -949,7 +966,9 @@
         else draft.selected.delete(row.key);
         if (form.elements.onlyPicked.checked) {
           drawPicker(form);
-          (form.querySelector('input[name="pickQuestion"]') || form.elements.onlyPicked).focus();
+          const remaining = form.querySelectorAll('input[name="pickQuestion"]');
+          (remaining[Math.min(Number(input.value), remaining.length - 1)] ||
+            form.querySelector('[data-act="resume-picking"]') || form.elements.onlyPicked).focus();
         } else pickerStatus(form);
         break;
       }
@@ -1026,6 +1045,26 @@
       case 'topic-rounds': topicState.showRounds = true; drawTopicPanel(); app.querySelector('[name="progressTopic"]').focus(); break;
       case 'topic-issues': topicState.showIssues = !topicState.showIssues; drawTopicPanel(); app.querySelector('[data-act="topic-issues"]')?.focus(); break;
       case 'topic-assign': await assignTopicReview(control); break;
+      case 'jump-title': control.form.elements.namedItem('title').focus(); break;
+      case 'jump-picks':
+      case 'resume-picking': {
+        const form = control.form;
+        form.elements.onlyPicked.checked = control.dataset.act === 'jump-picks' && draftFor(form).selected.size > 0;
+        drawPicker(form);
+        form.elements.onlyPicked.focus();
+        break;
+      }
+      case 'use-available': {
+        const form = control.form, draft = draftFor(form);
+        const n = matchingRows(form, draft).length;
+        if (!draft.loading && n > 0 && n <= MAX_PAPER && form.elements.count.valueAsNumber > n) {
+          form.elements.count.value = n;
+          suggestCount(form);
+          pickerStatus(form);
+          form.elements.count.focus();
+        }
+        break;
+      }
       case 'more-questions': {
         const form = control.form, draft = draftFor(form), firstNew = draft.limit;
         draft.limit += QUESTION_PAGE;
@@ -1039,6 +1078,7 @@
         else topics(form);
         break;
       }
+      case 'edit-title':
       case 'back-to-editor': backToEditor(control.form); break;
       case 'print-preview':
         if (preview?.form === control.form && preview.recipient === current) window.lmFamilyPaper.print(preview.printable);

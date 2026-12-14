@@ -109,7 +109,7 @@
     '<button type="button" id="in-reveal" class="in-subtle in-inline">' + copy.reveal + '</button></div></div>',
     '</form><div class="in-hint" id="in-hint-box" role="status" hidden></div>',
     api ? '<p class="in-privacy" id="in-sharing">' + copy.sharing + '</p>' : '',
-    '<div id="in-feedback" hidden><p id="in-outcome" class="in-outcome" role="status"></p><div id="in-solution"></div>',
+    '<div id="in-feedback" hidden><p id="in-outcome" class="in-outcome" role="status"></p><div id="in-comparison"></div><div id="in-solution"></div>',
     '<div class="in-actions"><button class="in-primary" type="button" id="in-next"></button>',
     api ? '<button class="in-quiet" type="button" id="in-ai-feedback" aria-controls="in-feedback-hint">' + copy.feedback + '</button>' : '',
     '</div><div class="in-hint" id="in-feedback-hint" role="status" hidden></div>',
@@ -379,7 +379,27 @@
   function displayAnswer(item, answer) {
     if (item.y === 'mc') return answer + '. ' + item.o[letters.indexOf(answer)];
     if (item.y === 'tf') return [...answer].map((v, i) => letters[i].toLowerCase() + ') ' + copy[v]).join(' · ');
-    return answer;
+    const text = document.createElement('span');
+    text.textContent = answer;
+    return text.innerHTML;
+  }
+
+  function comparison({ item, answer, correct }, history = false) {
+    if (item.y !== 'tf') {
+      return answer && (!correct || history)
+        ? '<p><strong>' + copy.yours + '</strong> · ' + displayAnswer(item, answer) + '</p>' : '';
+    }
+    const missed = item.o.flatMap((_, i) => answer && answer[i] !== item.k[i] ? [letters[i].toLowerCase()] : []);
+    const title = missed.length ? (vi ? 'Xem lại ý ' : 'Review parts ') + missed.join(', ')
+      : (vi ? 'Đối chiếu từng ý' : 'Review statements');
+    return '<details class="in-compare"' + (missed.length && !history ? ' open' : '') + '><summary>' + title +
+      '</summary><ol type="a">' + item.o.map((statement, i) => {
+        const mismatch = answer && answer[i] !== item.k[i];
+        const choice = answer ? (vi ? 'Bạn chọn “' : 'You chose “') + copy[answer[i]] + '”' : '';
+        const key = copy.answer + ' “' + copy[item.k[i]] + '”';
+        return '<li>' + statement + '<div>' + (mismatch ? '<strong>' + choice + ' · ' + key + '</strong>'
+          : answer ? choice + (vi ? ' · Chính xác' : ' · Correct') : key) + '</div></li>';
+      }).join('') + '</ol></details>';
   }
 
   function explanation(question, open = false) {
@@ -506,8 +526,7 @@
       const { item, correct, answer } = result;
       return '<article><h3>' + copy.position(i + 1, results.length) + ' · ' + (correct ? copy.right : answer ? copy.wrong : copy.passed) +
         '</h3><div class="in-question">' + item.q + '</div>' +
-        (item.y === 'tf' ? '<ol type="a">' + item.o.map((option) => '<li>' + option + '</li>').join('') + '</ol>' : '') +
-        (answer ? '<p><strong>' + copy.yours + '</strong> · ' + displayAnswer(item, answer) + '</p>' : '') + explanation(result) + '</article>';
+        comparison(result, true) + explanation(result) + '</article>';
     }).join(''));
     results.forEach((result, i) => addSource(history.children[i], result));
     view('finish', 'finish-title');
@@ -567,6 +586,7 @@
     $('outcome').classList.toggle('is-right', correct);
     $('feedback').hidden = false;
     $('outcome').textContent = correct ? copy.right : answer ? copy.wrong : copy.skipped;
+    render($('comparison'), comparison(current));
     render($('solution'), explanation(current, !correct));
     addSource($('solution'), current);
     if (correct) next.focus();

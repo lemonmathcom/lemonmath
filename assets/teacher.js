@@ -137,7 +137,7 @@
       '<div class="tq-pbar"><b id="tq-pc"></b><span id="tq-pp" class="tq-pp"></span><span class="tq-pbtns">' +
       '<button type="button" class="btn btn-outline" id="tq-fill">' + T.fill + '</button><button type="button" class="tool-link" id="tq-unpick">' + T.clearPick + '</button>' +
       '<button type="button" class="btn" id="tq-make2">' + T.makeN(0) + '</button></span><p class="tq-pmsg" id="tq-pmsg" aria-live="polite"></p></div>' +
-      '<p class="tool-mini tq-pinfo" id="tq-pinfo"></p>' +
+      '<p class="tool-mini tq-pinfo" id="tq-pinfo" role="status"></p>' +
       '<div class="tq-plist" id="tq-plist"></div><p class="tq-morep"><button type="button" class="btn btn-ghost" id="tq-more" hidden>' + T.more + '</button></p></div></section>' +
       '<fieldset id="tq-ver" class="tool-set" hidden><legend>' + T.verH + '</legend>' +
       '<div class="tool-row"><label>' + T.codes + ' <select id="tq-codes"><option>1</option><option>2</option><option>3</option><option>4</option></select></label></div>' +
@@ -202,7 +202,23 @@
     function onMap() { var m = {}; chosen().forEach(function (i) { m[i] = 1; }); return m; }
     function pickedOf(k, on) { on = on || onMap(); return bank ? bank.items.filter(function (it) { return it.$p && on[it.l] && (!k || it.y === k); }) : []; }
     function lessonTitle(i) { return bank.lt[i] || ''; }
+    // Save the inputs that produced this particular set of shuffled pages.
+    var printedSettings = '', printedMessage = '';
+    function settings() {
+      var fields = $$('#tq-ver input, #tq-ver select, #tq-opts input', app).map(function (field) {
+        return field.type === 'checkbox' ? field.checked : field.value;
+      });
+      return JSON.stringify([chosen(), hand(), hand() ? pickedOf().map(function (it) { return it.ref; }) : [], fields]);
+    }
+    function checkPaper() {
+      if (!printedSettings) return;
+      out.hidden = settings() !== printedSettings;
+      msg.textContent = out.hidden ? (vi ? 'Đã thay đổi thiết lập. Tạo lại đề trước khi in.' :
+        'Settings changed. Generate the test again before printing.') : printedMessage;
+    }
+    $('#tq-ver').addEventListener('input', checkPaper);
     function avail() {
+      checkPaper();
       var on = onMap(), n = { mc: 0, tf: 0, sa: 0, tl: 0 }, nl = {}, p = { mc: 0, tf: 0, sa: 0, tl: 0 };
       if (bank) bank.items.forEach(function (it) { if (on[it.l]) { n[it.y]++; var key = it.y + (lvOf(it) || '?'); nl[key] = (nl[key] || 0) + 1; if (it.$p) p[it.y]++; } });
       var h = hand();
@@ -289,7 +305,7 @@
       $('#tq-intro').hidden = !!gradeSel.value;
       $('#tq-steps').hidden = !gradeSel.value;
       $('#tq-summary').textContent = '';
-      var id = gradeSel.value; bank = null; out.hidden = true; out.innerHTML = ''; msg.textContent = ''; pmsg.textContent = '';
+      var id = gradeSel.value; bank = null; printedSettings = ''; out.hidden = true; out.innerHTML = ''; msg.textContent = ''; pmsg.textContent = '';
       $('#tq-lessons').hidden = $('#tq-opts').hidden = $('#tq-way').hidden = $('#tq-ver').hidden = !id;
       if (!id) return;
       tree.textContent = T.loading; list.innerHTML = ''; moreBtn.hidden = true;
@@ -340,18 +356,28 @@
       return bank.items.filter(function (it) {
         if (!on[it.l]) return false;
         inLessons++;
+        if (F.only) return !!it.$p;
         if (F.y.length && F.y.indexOf(it.y) === -1) return false;
         if (F.v.length && F.v.indexOf(lvOf(it)) === -1) return false;
-        if (F.only && !it.$p) return false;
         if (words.length) { var h = hay(it); for (var i = 0; i < words.length; i++) if (h.indexOf(words[i]) === -1) return false; }
         return true;
       });
     }
     function drawList() {
       if (!bank || !hand()) return;
+      $$('.tq-chips button, #tq-q', app).forEach(function (field) { field.disabled = F.only; });
       shown = filtered(); drawn = 0; lastPos = -1; list.innerHTML = '';
       if (!chosen().length) list.appendChild(el('p', 'tq-none', T.noLesson));
-      else if (!shown.length) {
+      else if (F.only && !shown.length) {
+        list.appendChild(el('p', 'tq-none', vi ? 'Chưa chọn câu nào.' : 'No questions selected.'));
+        var resume = el('button', 'btn btn-outline', vi ? 'Quay lại chọn câu' : 'Back to question list');
+        resume.type = 'button'; resume.id = 'tq-resume';
+        resume.onclick = function () {
+          $('#tq-only').checked = F.only = false;
+          drawList(); $('#tq-only').focus();
+        };
+        list.appendChild(resume);
+      } else if (!shown.length) {
         list.appendChild(el('p', 'tq-none', T.none3));
         var reset = el('button', 'btn btn-outline', vi ? 'Xóa bộ lọc, giữ câu đã chọn' : 'Clear filters and keep picks');
         reset.id = 'tq-reset-filters';
@@ -365,7 +391,9 @@
         };
         list.appendChild(reset);
       }
-      $('#tq-pinfo').textContent = shown.length ? T.shown(shown.length, inLessons) + ' ' + T.help : '';
+      $('#tq-pinfo').textContent = F.only && chosen().length
+        ? (vi ? 'Đang xem tất cả câu đã chọn. Tắt chế độ này để dùng lại bộ lọc.' : 'Showing all picks. Turn this off to restore your filters.')
+        : shown.length ? T.shown(shown.length, inLessons) + ' ' + T.help : '';
       more();
     }
     function optLine(it) {
@@ -419,6 +447,14 @@
       return el('div', 'tq-rd', body + '<p class="tq-rdm">' + m.join(' · ') + '</p>');
     }
     function syncRows() { $$('.tq-r', list).forEach(function (r) { var on = !!shown[+r.getAttribute('data-i')].$p; r.classList.toggle('on', on); $('input', r).checked = on; }); }
+    list.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      var panel = e.target.closest('.tq-rd');
+      var toggle = panel ? $('.tq-rx', panel.previousElementSibling) : e.target.closest('.tq-rx');
+      if (!toggle || toggle.getAttribute('aria-expanded') !== 'true') return;
+      e.preventDefault();
+      toggle.click(); toggle.focus();
+    });
     list.addEventListener('click', function (e) {
       var t = e.target, r = t.closest ? t.closest('.tq-r') : null;
       if (!r) return;
@@ -438,6 +474,13 @@
         var sel = window.getSelection && window.getSelection(); if (sel && sel.removeAllRanges) sel.removeAllRanges();
       } else { shown[i].$p = on ? 1 : 0; r.classList.toggle('on', on); }
       lastPos = i; pmsg.textContent = ''; avail();
+      if (F.only && !on) {
+        drawList();
+        var index = Math.min(i, shown.length - 1);
+        while (index >= drawn) more();
+        var target = index < 0 ? $('#tq-resume') : $('.tq-r[data-i="' + index + '"] input', list);
+        (target || $('#tq-only')).focus();
+      }
     });
     /* fill up: keep what is ticked, add at random until each part (or each matrix cell) has its number of questions */
     $('#tq-fill').addEventListener('click', function () {
@@ -589,6 +632,7 @@
       out.hidden = false;
       $('#tq-make').textContent = h ? T.again2 : T.again;
       msg.textContent = (notes.length ? notes.join(' ') + ' ' : '') + T.ready(total, codes); pmsg.textContent = '';
+      printedSettings = settings(); printedMessage = msg.textContent;
       out.scrollIntoView({ block: 'start' });
     }
     $('#tq-make').addEventListener('click', build);

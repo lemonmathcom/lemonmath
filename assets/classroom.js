@@ -1164,15 +1164,43 @@
         }
         return res.sort(function (a, b) { return a.l - b.l; });
       }
+      var invalidField;
+      function clearProblem() {
+        if (!invalidField) return;
+        invalidField.removeAttribute('aria-invalid');
+        invalidField.removeAttribute('aria-describedby');
+        invalidField = null;
+        $('#nw-problem').remove();
+      }
+      function problem(field, message) {
+        var note = el('p', 'tool-msg');
+        note.id = 'nw-problem';
+        note.textContent = message;
+        var group = field.closest('#nw-tree, .cr-field') || field.parentElement;
+        group.parentNode.insertBefore(note, group);
+        invalidField = field;
+        field.setAttribute('aria-invalid', 'true');
+        field.setAttribute('aria-describedby', note.id);
+        field.focus({ preventScroll: true });
+        field.scrollIntoView({ block: 'center' });
+      }
+      var editor = $('#nw-go').closest('section');
+      editor.addEventListener('input', clearProblem);
+      editor.addEventListener('click', function (e) {
+        if (e.target.closest('button:not(#nw-go)')) clearProblem();
+      });
       $('#nw-go').addEventListener('click', function () {
+        clearProblem();
         var btn = this, msg = $('#nw-msg'), ids = chosen(), list = [];
-        if (!bank || !ids.length) { msg.textContent = T.needLesson; return; }
+        if (!bank) return problem($('#nw-bank'), msg.textContent === T.loadErr ? T.loadErr : T.needLesson);
+        msg.textContent = '';
+        if (!ids.length) return problem($('input[data-ch]', tree) || $('#nw-bank'), T.needLesson);
         ['mc', 'tf', 'sa'].forEach(function (k) { var n = Math.max(0, Math.min(40, parseInt($('#nw-' + k).value, 10) || 0)); if (n) list = list.concat(take(k, n, ids)); });
-        if (!list.length) { msg.textContent = T.needCount; return; }
+        if (!list.length) return problem($('#nw-mc'), T.needCount);
         var mode = kind(), test = mode === 'test', tw = testWin();
         var open = test ? tw.open : fromInput($('#nw-open').value), close = test ? tw.close : fromInput($('#nw-close').value);
-        if (test && !(tw.dur >= 1)) { msg.textContent = T.errs.need_duration; return; }
-        if (!(close > open)) { msg.textContent = T.errs.bad_time; return; }
+        if (test && !(tw.dur >= 1)) return problem($('#nw-tdur'), T.errs.need_duration);
+        if (!(close > open)) return problem($(test ? '#nw-tstart' : isNaN(open) ? '#nw-open' : '#nw-close'), T.errs.bad_time);
         busy(btn, true); msg.textContent = T.loading;
         api('POST', '/v1/assignments', {
           class_id: classId, title: $('#nw-title').value, lang: vi ? 'vi' : 'en', bank: $('#nw-bank').value, mode: mode,

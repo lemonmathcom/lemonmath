@@ -4,7 +4,7 @@
   var d = document, vi = d.documentElement.lang === 'vi';
   var hint = vi ? 'Dùng dấu chấm hoặc dấu phẩy cho số thập phân, ví dụ -2,5 hoặc -2.5.' :
     'Use a dot or comma for decimals, for example -2.5 or -2,5.';
-  var labels = vi ? ['Dấu trừ', 'Dấu chấm', 'Dấu phẩy'] : ['Minus sign', 'Decimal point', 'Decimal comma'];
+  var labels = vi ? ['Thêm hoặc bỏ dấu trừ ở đầu số', 'Dấu chấm', 'Dấu phẩy'] : ['Toggle leading minus sign', 'Decimal point', 'Decimal comma'];
 
   function esc(value) {
     return String(value).replace(/[&<>"]/g, function (c) {
@@ -34,8 +34,19 @@
       var input = key.parentNode.querySelector('input');
       var start = input.selectionStart, end = input.selectionEnd;
       input.focus();
-      if (input.value.length - (end - start) >= input.maxLength) return;
-      input.setRangeText(key.getAttribute('data-sign'), start, end, 'end');
+      var sign = key.getAttribute('data-sign');
+      if (sign === '-') {
+        var prefix = input.value.match(/^\s*/)[0].length;
+        var first = input.value.charAt(prefix);
+        var hasMinus = first === '-' || first === '−';
+        var replace = hasMinus || first === '+';
+        if (!replace && input.value.length >= input.maxLength) return;
+        input.setRangeText(hasMinus ? '' : '-', prefix, prefix + Number(replace), 'preserve');
+        if (!replace && start === prefix && end === start) input.setSelectionRange(start + 1, start + 1);
+      } else {
+        if (input.value.length - (end - start) >= input.maxLength) return;
+        input.setRangeText(sign, start, end, 'end');
+      }
       input.dispatchEvent(new Event('input', { bubbles: true }));
     });
   }

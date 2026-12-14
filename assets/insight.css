@@ -221,3 +221,9 @@
 #in-filter:not([hidden]) { display: block; min-height: 2.75rem; padding-block: .6rem; cursor: pointer; }
 #in-filter input { vertical-align: middle; width: 1.15rem; height: 1.15rem; }
 #in-outcome { scroll-margin-top: 5rem; }
+
+.in-compare summary { cursor: pointer; padding-block: .65rem; font-weight: 700; }
+.in-compare ol { margin: 0 0 .8rem; padding-inline-start: 1.6rem; }
+.in-compare li { padding-block: .35rem; overflow-wrap: anywhere; }
+.in-compare li > div:last-child { font-size: .92em; }
+.in-compare li > div:last-child > strong { border-inline-start: .24rem solid #d69716; padding-inline-start: .45rem; display: block; }

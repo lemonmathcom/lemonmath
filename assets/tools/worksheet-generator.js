@@ -418,6 +418,14 @@ function wsUI(root, B) {
     }
     function setSheet(sheet) {
       current = sheet;
+      var label = vi ? 'Xem phiếu và in' : 'Preview and print';
+      if (sheet && sheet.ids) {
+        var actual = sheet.ids.length;
+        var target = shared ? actual : B.KINDS.reduce(function (n, k) { return n + o.n[k]; }, 0);
+        label += ' · ' + actual + (target > actual ? '/' + target : '') +
+          (vi ? ' câu' : target === 1 ? ' question' : ' questions');
+      }
+      $('ws-preview').textContent = label;
       $('ws-paper').replaceChildren();
       $('ws-study').replaceChildren();
       showMode(mode);
