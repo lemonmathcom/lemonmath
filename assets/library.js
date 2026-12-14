@@ -3,30 +3,39 @@
 function createLibraryPager(count, refresh) {
   const pageSize = 12;
   const vi = document.documentElement.lang.startsWith('vi');
-  const pager = document.createElement('nav');
-  pager.className = 'library-pages';
-  pager.setAttribute('aria-label', vi ? 'Phân trang tài liệu' : 'Resource pages');
-  document.getElementById('library-results').after(pager);
+  const grid = document.getElementById('library-results');
+  const top = createControls(vi ? 'Phân trang đầu danh sách' : 'Resource pages above results');
+  const bottom = createControls(vi ? 'Phân trang cuối danh sách' : 'Resource pages below results');
+  grid.before(top.pager);
+  grid.after(bottom.pager);
   count.tabIndex = -1;
 
-  const jump = document.createElement('form');
-  jump.className = 'library-jump';
-  const input = document.createElement('input');
-  input.type = 'number';
-  input.inputMode = 'numeric';
-  input.min = '1';
-  input.required = true;
-  input.setAttribute('aria-label', vi ? 'Số trang' : 'Page number');
-  input.addEventListener('focus', () => input.select());
-  const total = document.createElement('span');
-  const submit = document.createElement('button');
-  submit.type = 'submit';
-  submit.textContent = vi ? 'Đến trang' : 'Go to page';
-  jump.append(input, total, submit);
-  jump.addEventListener('submit', (event) => {
-    event.preventDefault();
-    navigate(pageUrl(input.valueAsNumber).href);
-  });
+  function createControls(label) {
+    const pager = document.createElement('nav');
+    pager.className = 'library-pages';
+    pager.setAttribute('aria-label', label);
+    pager.addEventListener('click', handlePageClick);
+
+    const jump = document.createElement('form');
+    jump.className = 'library-jump';
+    const input = document.createElement('input');
+    input.type = 'number';
+    input.inputMode = 'numeric';
+    input.min = '1';
+    input.required = true;
+    input.setAttribute('aria-label', vi ? 'Số trang' : 'Page number');
+    input.addEventListener('focus', () => input.select());
+    const total = document.createElement('span');
+    const submit = document.createElement('button');
+    submit.type = 'submit';
+    submit.textContent = vi ? 'Đến trang' : 'Go to page';
+    jump.append(input, total, submit);
+    jump.addEventListener('submit', (event) => {
+      event.preventDefault();
+      navigate(pageUrl(input.valueAsNumber).href);
+    });
+    return { pager, jump, input, total };
+  }
 
   function pageUrl(page) {
     const url = new URL(location.href);
@@ -36,7 +45,7 @@ function createLibraryPager(count, refresh) {
     return url;
   }
 
-  function renderPager(page, pages) {
+  function renderPager({ pager, jump, input, total }, page, pages) {
     pager.replaceChildren();
     pager.hidden = pages < 2;
     if (pager.hidden) return;
@@ -75,13 +84,13 @@ function createLibraryPager(count, refresh) {
     count.scrollIntoView({ block: 'start', behavior: 'instant' });
   }
 
-  pager.addEventListener('click', (event) => {
+  function handlePageClick(event) {
     const link = event.target.closest('a');
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     if (link.hasAttribute('aria-current')) return;
     navigate(link.href);
-  });
+  }
 
   return function pageItems(matches) {
     const params = new URLSearchParams(location.search);
@@ -93,7 +102,8 @@ function createLibraryPager(count, refresh) {
     const items = matches.slice(start, start + pageSize);
     const range = items.length ? (start + 1) + '–' + (start + items.length) : '0';
     count.textContent = count.dataset.libraryCount.replace('{shown}', range).replace('{total}', matches.length);
-    renderPager(page, pages);
+    renderPager(top, page, pages);
+    renderPager(bottom, page, pages);
     const url = pageUrl(page);
     if (url.href !== location.href) history.replaceState(history.state, '', url);
     return items;
