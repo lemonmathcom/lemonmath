@@ -3247,6 +3247,22 @@
    "year": "2026-2027",
    "href": "",
    "sha1": "d52b97665b275acc4c97b115bad3dc5302e990c0"
+  },
+  "poq53u": {
+   "grade": 7,
+   "title": "Đề cuối kỳ 1 Toán 7 năm 2025 – 2026 trường THCS Tương Bình Hiệp – TP HCM",
+   "source": "Trường THCS Tương Bình Hiệp",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "d8d3e4868c749410909514f43a2d660f7d69a33b"
+  },
+  "yjqgpb": {
+   "grade": 9,
+   "title": "Đề cuối học kỳ 1 Toán 9 năm 2024 – 2025 phòng GD&ĐT Châu Đức – BR VT",
+   "source": "Phòng GD&ĐT Châu Đức",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "5d43397ae06075038a416c4462f3d15568b99638"
   }
  },
  "questions": [
@@ -42122,6 +42138,238 @@
    "answer": "$-5x^2y + \\frac{10}{3}xy - 7$",
    "solution": "$(15x^4y^3 - 10x^3y^3 + 21x^2y^2) : (-3x^2y^2)$\n$= 15x^4y^3 : (-3x^2y^2) - 10x^3y^3 : (-3x^2y^2) + 21x^2y^2 : (-3x^2y^2)$\n$= -5x^2y + \\frac{10}{3}xy - 7$.",
    "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "poq53u",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Giá trị của $\\sqrt{225}$ là:",
+   "options": [
+    "-15",
+    "15",
+    "225",
+    "-225"
+   ],
+   "answer": "B",
+   "solution": "Ta có $15^2 = 225$ và $15 > 0$ nên $\\sqrt{225} = 15$.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "poq53u",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Mỗi mặt bên của hình lăng trụ đứng tam giác là:",
+   "options": [
+    "Tam giác",
+    "Hình thang cân",
+    "Hình vuông",
+    "Hình chữ nhật"
+   ],
+   "answer": "D",
+   "solution": "Mỗi mặt bên của hình lăng trụ đứng tam giác là một hình chữ nhật.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "poq53u",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hai đường thẳng song song và dấu hiệu nhận biết. Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+   "variant": false,
+   "prompt": "Phát biểu đúng nhất của \"Tiên đề Euclid\" là:",
+   "options": [
+    "Qua một điểm ở ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó",
+    "Qua một điểm ở ngoài một đường thẳng có vô số đường thẳng song song với đường thẳng đó",
+    "Qua một điểm ở ngoài một đường thẳng có ít nhất một đường thẳng song song với đường thẳng đó",
+    "Chỉ có một đường thẳng song song với đường thẳng cho trước"
+   ],
+   "answer": "A",
+   "solution": "Tiên đề Euclid: Qua một điểm ở ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó.",
+   "lesson": "g7/identifying-parallel-lines",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "poq53u",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Định lí và chứng minh định lí",
+   "variant": false,
+   "prompt": "Giả thiết của định lí \"Nếu hai đường thẳng phân biệt cùng vuông góc với một đường thẳng khác thì hai đường thẳng đó song song với nhau\" là:",
+   "options": [
+    "\"hai đường thẳng đó song song với nhau\"",
+    "\"hai đường thẳng phân biệt cùng vuông góc với một đường thẳng khác thì hai đường thẳng đó song song với nhau\"",
+    "\"hai đường thẳng phân biệt cùng vuông góc\"",
+    "\"hai đường thẳng phân biệt cùng vuông góc với một đường thẳng khác\""
+   ],
+   "answer": "D",
+   "solution": "Giả thiết của định lí là phần nằm giữa từ \"Nếu\" và từ \"thì\", cụ thể là: \"hai đường thẳng phân biệt cùng vuông góc với một đường thẳng khác\".",
+   "lesson": "g7/theorems-and-proofs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "xinotg",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số",
+   "variant": false,
+   "prompt": "Lớp 8C có 40 bạn, trong đó có 19 nữ. Cô giáo chủ nhiệm chọn ngẫu nhiên một bạn làm lớp trưởng. Xác suất cô chọn trúng một bạn nam là:",
+   "options": [
+    "$\\frac{19}{40}$",
+    "$\\frac{19}{59}$",
+    "$\\frac{21}{61}$",
+    "$\\frac{21}{40}$"
+   ],
+   "answer": "D",
+   "solution": "Số bạn nam trong lớp 8C là: $40 - 19 = 21$ (bạn). Xác suất cô chọn trúng một bạn nam là: $\\frac{21}{40}$.",
+   "lesson": "g8/possible-favourable-outcomes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xinotg",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Trong các phương trình sau, phương trình bậc nhất một ẩn là:",
+   "options": [
+    "$x^2 + x = 0$",
+    "$x - 3 = 0$",
+    "$\\frac{x}{x+2} - x = 1$",
+    "$2x - 3y = 0$"
+   ],
+   "answer": "B",
+   "solution": "Phương trình bậc nhất một ẩn có dạng $ax + b = 0$ với $a \\neq 0$. Do đó, $x - 3 = 0$ là phương trình bậc nhất một ẩn.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "xinotg",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình $4x - 1 = 7$ có nghiệm là:",
+   "options": [
+    "$x = 2$",
+    "$x = 3$",
+    "$x = \\frac{2}{3}$",
+    "$x = \\frac{3}{2}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $4x - 1 = 7 \\Leftrightarrow 4x = 8 \\Leftrightarrow x = 2$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "xinotg",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình $5x + 1 = 3x - 2$ biến đổi về phương trình bậc nhất một ẩn là:",
+   "options": [
+    "$2x - 3 = 0$",
+    "$2x + 3 = 0$",
+    "$2x + 1 = 0$",
+    "$2x - 1 = 0$"
+   ],
+   "answer": "B",
+   "solution": "Chuyển vế ta có: $5x - 3x + 1 + 2 = 0 \\Leftrightarrow 2x + 3 = 0$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yjqgpb",
+   "type": "tl",
+   "anchor": "bai-1a",
+   "title": "Bài 1a",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức sau:\n$$\\sqrt{100} + \\sqrt{225}$$",
+   "options": [],
+   "answer": "25",
+   "solution": "Ta có:\n$$\\sqrt{100} + \\sqrt{225} = 10 + 15 = 25.$$",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "yjqgpb",
+   "type": "tl",
+   "anchor": "bai-1b",
+   "title": "Bài 1b",
+   "skill": "Căn bậc ba và căn thức bậc ba",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức sau:\n$$\\sqrt{3} \\cdot \\sqrt{12} - \\frac{\\sqrt{27}}{\\sqrt{3}} + \\sqrt[3]{-8}$$",
+   "options": [],
+   "answer": "1",
+   "solution": "Ta có:\n$$\\begin{aligned} \\sqrt{3} \\cdot \\sqrt{12} - \\frac{\\sqrt{27}}{\\sqrt{3}} + \\sqrt[3]{-8} &= \\sqrt{3 \\cdot 12} - \\sqrt{\\frac{27}{3}} + (-2) \\\\ &= \\sqrt{36} - \\sqrt{9} - 2 \\\\ &= 6 - 3 - 2 = 1. \\end{aligned}$$",
+   "lesson": "g9/cube-roots",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yjqgpb",
+   "type": "tl",
+   "anchor": "bai-1c",
+   "title": "Bài 1c",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức sau:\n$$\\frac{\\sqrt{12} - \\sqrt{3}}{\\sqrt{3}} + \\frac{2}{\\sqrt{3} - 1} - \\sqrt{(\\sqrt{3} + 2)^2}$$",
+   "options": [],
+   "answer": "0",
+   "solution": "Ta có:\n$$\\frac{\\sqrt{12} - \\sqrt{3}}{\\sqrt{3}} = \\frac{2\\sqrt{3} - \\sqrt{3}}{\\sqrt{3}} = \\frac{\\sqrt{3}}{\\sqrt{3}} = 1$$\n$$\\frac{2}{\\sqrt{3} - 1} = \\frac{2(\\sqrt{3} + 1)}{(\\sqrt{3}-1)(\\sqrt{3}+1)} = \\frac{2(\\sqrt{3}+1)}{3 - 1} = \\sqrt{3} + 1$$\n$$\\sqrt{(\\sqrt{3} + 2)^2} = |\\sqrt{3} + 2| = \\sqrt{3} + 2$$\nDo đó:\n$$\\frac{\\sqrt{12} - \\sqrt{3}}{\\sqrt{3}} + \\frac{2}{\\sqrt{3} - 1} - \\sqrt{(\\sqrt{3} + 2)^2} = 1 + (\\sqrt{3} + 1) - (\\sqrt{3} + 2) = 1 + \\sqrt{3} + 1 - \\sqrt{3} - 2 = 0.$$",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yjqgpb",
+   "type": "tl",
+   "anchor": "bai-2a",
+   "title": "Bài 2a",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Cho biểu thức $P = \\sqrt{48x} - \\frac{1}{2}\\sqrt{12x}$, với $x \\ge 0$. Rút gọn $P$.",
+   "options": [],
+   "answer": "$3\\sqrt{3x}$",
+   "solution": "Với $x \\ge 0$, ta có:\n$$\\begin{aligned} P &= \\sqrt{16 \\cdot 3x} - \\frac{1}{2}\\sqrt{4 \\cdot 3x} \\\\ &= 4\\sqrt{3x} - \\frac{1}{2} \\cdot 2\\sqrt{3x} \\\\ &= 4\\sqrt{3x} - \\sqrt{3x} \\\\ &= 3\\sqrt{3x}. \\end{aligned}$$",
+   "lesson": "g9/simplifying-root-expressions",
    "levels": [
     "TH"
    ]
