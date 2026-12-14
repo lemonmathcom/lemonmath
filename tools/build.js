@@ -431,7 +431,7 @@ const urls = []; // for the sitemap: {dir, alt:{en,vi}, lastmod}
 function pageActions(lang, d, o) {
   const T = UI[lang]; o = o || {};
   return '<p class="ws-link">' + (o.before || '') +
-    '<button type="button" class="btn btn-outline print-lesson" onclick="window.lmPrint?lmPrint():print()">' + (o.before ? '📄 ' : '🖨 ') + esc(o.lesson ? T.printLesson : T.printPage) + '</button> ' +
+    '<button type="button" class="btn btn-outline print-lesson" onclick="window.lmPrint?lmPrint():print()">' + (o.before ? '📄 ' : '🖨 ') + esc(o.lesson ? T.printLesson : o.printLabel || T.printPage) + '</button> ' +
     '<button type="button" class="btn btn-outline share-lesson" data-copied="' + esc(T.copied) + '">🔗 ' + esc(T.share) + '</button>' +
     (o.why ? ' <a class="ws-why" href="' + relDir(d, paperDir(lang)) + '">' + esc(T.paperWhy) + '</a>' : '') + '</p>\n';
 }
@@ -808,10 +808,13 @@ function homePage(lang) {
   const aiRole = '<section class="features ai-role" aria-labelledby="ai-h"><h2 id="ai-h">' + esc(T.aiH) + '</h2><p class="lead">' + esc(T.aiLead) + '</p><ul class="feat-grid">' +
     T.aiCards.map((c) => '<li class="feat"><span class="feat-ico" aria-hidden="true">' + c[0] + '</span><h3>' + esc(c[1]) + '</h3><p>' + esc(c[2]) + '</p></li>').join('') + '</ul>' +
     '<p class="loop-teach">' + esc(T.aiMore) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiMoreLink) + ' →</a></p></section>\n';
+  const audienceLink = (dir, [title, task]) => '<a href="' + relDir(d, dir) + '"><strong>' + esc(title) +
+    '</strong><span>' + esc(task) + '</span><b aria-hidden="true">→</b></a>';
   const body = '<div class="hero home-start"><div class="hero-text">' +
     '<div class="home-title"><span aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) + '</span><h1>' + esc(T.h1) + '</h1></div>' +
-    '<a class="btn home-practice" href="' + relDir(d, insightDir(lang)) + '">' + esc(T.practiceLevel) + ' <span aria-hidden="true">→</span></a></div>' +
-    '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.pickGrade) + '</h2>' +
+    '<nav class="home-audiences" aria-label="' + esc(T.audiences) + '">' + audienceLink(insightDir(lang), T.studentLink) +
+    audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) + '</nav></div>' +
+    '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') +
     '<p class="home-progress">' + esc(T.gradeProgress) + '</p></section></div>\n' +
@@ -852,17 +855,30 @@ function pastPapersPage(lang, g) {
     }), maxDay(['data/library.json', 'data/library-web-papers.json'].map((file) => isoDay(gitDate(file)))));
 }
 
+function gradeTools(lang, d, g) {
+  if (!TOOLS || g.exam) return '';
+  const T = UI[lang];
+  function link(id, label, cls, query) {
+    const tool = TOOLS.live.find(t => t.id === id);
+    return tool ? '<a class="btn' + cls + '" href="' + relDir(d, toolDir(lang, tool)) + '?grade=g' + g.n + query + '">' + esc(label) + '</a>' : '';
+  }
+  const links = link('math-practice', T.gradePractice(g.n), '', '&amp;level=') +
+    link('worksheet-generator', T.gradeWorksheet(g.n), ' btn-outline', '');
+  return links ? '<nav class="grade-tools" aria-label="' + esc(T.quickLinks) + '">' + links + '</nav>' : '';
+}
+
 function gradePage(lang, g) {
   if (g === pastPaperTrack && pastPaperCount) return pastPapersPage(lang, g);
   const T = UI[lang], d = gradeDir(lang, g), alt = gradeDir(other(lang), g);
   const full = g.status === 'full' && g.chapters.some((c) => c.lessons.length);
+  const actions = full ? gradeTools(lang, d, g) : '';
   const ix = examTracks.indexOf(g);
   const prev = g.exam ? examTracks[ix - 1] : grades.find((x) => x.n === g.n - 1), next = g.exam ? examTracks[ix + 1] : grades.find((x) => x.n === g.n + 1);
   const total = [].concat(...g.chapters.map((c) => c.lessons)).length;
   const upCrumb = g.exam ? '<span aria-hidden="true">›</span><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsNav) + '</a>' : '';
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a>' + upCrumb + '</nav>\n' +
-    '<header class="gradehead"><div><p class="eyebrow">' + esc(T.levels[g.level][0]) + '</p><h1>' + esc(gName(lang, g)) + '</h1>' +
-    '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: full ? 'happy' : 'wow' }) + '</header>\n' + pageActions(lang, d) + (full ? offBox(lang, d, g) : '') +
+    '<header class="gradehead' + (actions ? ' grade-with-tools' : '') + '"><div><p class="eyebrow">' + esc(T.levels[g.level][0]) + '</p><h1>' + esc(gName(lang, g)) + '</h1>' +
+    '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: full ? 'happy' : 'wow' }) + '</header>\n' + actions + pageActions(lang, d, actions ? { printLabel: T.printChapters } : null) + (full ? offBox(lang, d, g) : '') +
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +
     '<nav class="pager" aria-label="' + esc(T.gradeNav) + '">' +

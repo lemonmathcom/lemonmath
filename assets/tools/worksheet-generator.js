@@ -127,8 +127,11 @@ function wsUI(root, B) {
     var RANGES = [10, 20, 50, 100, 1000, 10000, 100000];
     var initialHash = root.location.hash, shared = null, invalid = false;
     try { shared = U.readHash(initialHash, E); } catch (e) { invalid = true; }
+    // Grade links start a clean draft. Opening one must not overwrite the last saved worksheet.
+    var gradeParam = new URLSearchParams(root.location.search).get('grade');
+    var freshGrade = bankUrl && !shared && /^g(?:[1-9]|1[0-2])$/.test(gradeParam);
     var o = Object.assign({ src: bankUrl ? 'bank' : 'gen', grade: 0, topic: 'add', kind: 'mix', level: 1, count: 20, max: 20, cols: 3, space: 0, nice: true, key: true, lang: vi ? 'vi' : 'en', title: '', info: true, versions: 1, seed: 0,
-      bg: '', ls: [], n: { mc: 10, tf: 0, sa: 0, tl: 0 }, lv: B.LV.slice(), expl: false }, store.get('opts', {}) || {}, shared || {});
+      bg: '', ls: [], n: { mc: 10, tf: 0, sa: 0, tl: 0 }, lv: B.LV.slice(), expl: false }, shared || (freshGrade ? { bg: gradeParam } : store.get('opts', {})) || {});
     if (!bankUrl) o.src = 'gen';
     if (!o.seed) o.seed = 1000 + L.randInt(900000);
     if (!o.n || typeof o.n !== 'object') o.n = { mc: 10, tf: 0, sa: 0, tl: 0 };
@@ -373,6 +376,7 @@ function wsUI(root, B) {
     var bankPage = bankUrl ? new URL('../', new URL(bankUrl, root.location.href)) : null;
     var newUrl = new URL(root.location.href);
     newUrl.hash = '';
+    newUrl.searchParams.delete('grade');
     $('ws-new').href = newUrl.href;
 
     function shareStatus(message, clearLink) {
@@ -418,7 +422,7 @@ function wsUI(root, B) {
       timer = 0;
       if (!shared) {
         read(); fillTopic();
-        store.set('opts', o);
+        if (!freshGrade) store.set('opts', o);
         if (o.src === 'bank') syncHave(cache[o.bg]);
       }
       var r = o.src === 'bank' ? bankDocs() : genDocs();
@@ -472,6 +476,17 @@ function wsUI(root, B) {
     root.addEventListener('hashchange', function () {
       if (root.location.hash !== initialHash && (shared || invalid || root.location.hash.startsWith('#worksheet='))) root.location.reload();
     });
+    // Resume normal autosave on the first edit. Reloading then restores the edited draft.
+    function beginDraft() {
+      if (!freshGrade) return;
+      freshGrade = false;
+      root.history.replaceState(root.history.state, '', newUrl.href);
+    }
+    form.addEventListener('input', beginDraft);
+    form.addEventListener('change', beginDraft);
+    form.addEventListener('click', function (e) {
+      if (e.target.closest('#ws-src button, #ws-level button, #ws-again, #ws-lall, #ws-lnone')) beginDraft();
+    }, true);
     form.addEventListener('change', function (e) {
       var t = e.target;
       if (t.id === 'ws-grade') { read(); fillTopic(); }
