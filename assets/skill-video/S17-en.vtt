@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:08.467
+The bars represent one hundred and one hundred and ten. Starting the axis at zero shows the full values.
+
+00:00:08.933 --> 00:00:14.133
+Now move the baseline up to ninety. The original values stay the same.
+
+00:00:14.600 --> 00:00:22.533
+Above ninety, the first bar spans ten units and the second spans twenty. The visible height ratio is two.
+
+00:00:23.000 --> 00:00:31.133
+But one hundred and ten divided by one hundred is only one point one. Check the baseline before comparing bars.

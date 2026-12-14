@@ -1,0 +1,17 @@
+Lemonmath · Narrated maths examples / Video minh họa Toán
+
+Original scripts and visual models / Lời giải và hình minh họa: Lemonmath.
+Synthetic voices generated locally with Piper. The models are not bundled.
+Giọng đọc tổng hợp bằng Piper. Các tệp mô hình giọng nói không nằm trong bộ video.
+
+Vietnamese · VAIS1000, vi_VN-vais1000-medium
+https://huggingface.co/rhasspy/piper-voices/blob/main/vi/vi_VN/vais1000/medium/MODEL_CARD
+VAIS-1000 Vietnamese Speech Synthesis Corpus · VAIS
+https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+New narration was synthesized, normalized and synchronized with original illustrations.
+
+English · LJSpeech, en_US-ljspeech-medium
+https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD
+The LJ Speech Dataset · Keith Ito and Linda Johnson, public domain
+https://keithito.com/LJ-Speech-Dataset/

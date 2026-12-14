@@ -1,0 +1,42 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const skills=require('../../data/core-skills.json');
+const video=require('../../data/skill-video.json');
+const core=require('../core-skills.js');
+const folder=path.join(__dirname,'../../assets/skill-video');
+test('All skill videos have paired languages, captions, previews and transcripts',()=>{
+  assert.deepEqual(Object.keys(video),skills.map(s=>s.id));
+  for(const skill of skills)for(const l of ['vi','en']){
+    const name=skill.id+'-'+l;
+    const info=video[skill.id][l];
+    assert.equal(info.lines.length,4);
+    assert.ok(info.duration>12 && info.duration<90);
+    const file=ext=>path.join(folder,name+'.'+ext);
+    assert.ok(fs.statSync(file('mp4')).size>100000);
+    assert.ok(fs.statSync(file('jpg')).size>4000);
+    const captions=fs.readFileSync(file('vtt'),'utf8');
+    assert.ok(captions.startsWith('WEBVTT'));
+    assert.equal((captions.match(/-->/g)||[]).length,4);
+    info.lines.forEach(line=>assert.ok(captions.includes(line)));
+    const block=core.lessonVideo(l,skill.lesson);
+    assert.equal((block.match(/<video /g)||[]).length,2);
+    assert.equal((block.match(/<track kind="captions"/g)||[]).length,2);
+    assert.ok(block.includes('id="video-'+skill.id+'"'));
+    assert.ok(block.includes('data-lang="'+l+'" aria-pressed="true"'));
+    assert.ok(block.includes('class="sv-panel" lang="'+l+'">'));
+    assert.doesNotMatch(block,/autoplay/);
+  }
+});
+test('Video on B only, no remote assets on offline pages or unrelated lessons',()=>{
+  for(const l of ['en','vi']){
+    assert.equal(core.lessonVideo(l,'unknown'),'');
+    assert.doesNotMatch(core.offline(l),/<video|<track|skill-video/);
+    const pages=[];
+    core.write({lang:l,lessons:skills.map(s=>({id:s.lesson})),lessonDir:(_,s)=>s.id,relDir:(_,d)=>d,other:()=>l==='en'?'vi':'en',put:(_,d,alt,body)=>pages.push(body),shell:({body})=>body});
+    const tasks=pages[0].split('<details class="c-task"').slice(1);
+    assert.equal(tasks.length,36);
+    for(const task of tasks)assert.equal(task.includes('class="skill-video"'),task.split('>')[0].endsWith('-B"'));
+  }
+});

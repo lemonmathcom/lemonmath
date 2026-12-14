@@ -3,6 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const skills = require('../data/core-skills.json');
+const renderVideo = require('./skill-video.js');
 const dir = lang => lang === 'vi' ? 'vi/12-ky-nang' : 'core-skills';
 const esc = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const range = n => Array.from({length:n}, (_, i) => i);
@@ -13,6 +14,10 @@ const link = (lang,id,url) => {
   const text = skill ? skill.title[lang === 'vi' ? 0 : 1] : (lang === 'vi' ? '12 kỹ năng Toán và phiếu in' : '12 maths skills and printable tasks');
   return '<p class="core-invite"><a href="' + url + (skill ? '#' + skill.id : '') + '">' + label + esc(text) + ' →</a></p>\n';
 };
+
+function lessonVideo(lang,id) {
+  return renderVideo(lang, skills.find(s=>s.lesson===id));
+}
 
 function diagram(spec,t) {
   if (!spec) return '';
@@ -122,7 +127,7 @@ function render(lang, lessonUrl) {
         <div class="c-actions"><button type="button" data-check>${t('Kiểm tra lựa chọn','Check choice')}</button>
         <button type="button" data-print>${print} ${'ABC'[j]}</button>
         <button type="button" data-reset>${t('Làm lại','Reset')}</button></div>
-        <div role="status" aria-live="polite"></div></div></details>`;
+        <div role="status" aria-live="polite"></div></div>${j===1 && lessonUrl ? renderVideo(lang,s) : ''}</details>`;
     }).join('');
     const keys = s.items.map((q,j)=>`<li><b>${'ABC'[j]} · ${esc(q.choices[0])}</b> — ${esc(q.why[l])}</li>`).join('');
     return `<section id="${s.id}" tabindex="-1"><h2>${head}</h2>${items}
@@ -158,7 +163,7 @@ function write({lang,lessons,lessonDir,relDir,other,put,shell}) {
     return relDir(d,lessonDir(lang,found[0]));
   });
   put(lang,d,alt,shell({...page,lang,dir:d,altDir:alt,noindex:true,wide:true,
-    styles:['assets/core-skills.css'],scripts:['assets/core-skills.js']}),null,true);
+    styles:['assets/core-skills.css','assets/skill-video/player.css'],scripts:['assets/core-skills.js','assets/skill-video/player.js']}),null,true);
   put(lang,d+'/offline',alt+'/offline',offline(lang),null,true);
 }
-module.exports={dir,link,write,offline};
+module.exports={dir,link,write,offline,lessonVideo};

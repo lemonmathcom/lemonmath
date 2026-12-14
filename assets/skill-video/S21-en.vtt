@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:09.867
+Find the smallest whole number that makes plan A cheaper than plan B. Each step adds two to A and five to B.
+
+00:00:10.333 --> 00:00:16.800
+At four, both plans cost twenty. A tie does not make plan A cheaper.
+
+00:00:17.267 --> 00:00:24.867
+At five, plan A costs twenty two. That is less than the twenty five charged by plan B.
+
+00:00:25.333 --> 00:00:34.333
+Plan B gains three more units than A at each step. So five is the smallest whole number that works.
