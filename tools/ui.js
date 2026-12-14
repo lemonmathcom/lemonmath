@@ -346,7 +346,7 @@ const UI = {
     homeDesc: 'Toán lớp 1–12 theo chương trình GDPT 2018. Học sinh luyện tập, giáo viên soạn đề và giao bài, phụ huynh cùng con học ở nhà. Song ngữ Việt – Anh.',
     h1: 'Dạy và học Toán', homeGrades: 'Chọn lớp',
     audiences: 'Cách dùng LemonMath', printChapters: 'In danh sách chương',
-    studentLink: ['Người học', 'Luyện theo mục tiêu'], teacherLink: ['Giáo viên', 'Soạn đề, giao bài'], parentLink: ['Phụ huynh', '15 phút học cùng con'],
+    studentLink: ['Học sinh', 'Luyện theo mục tiêu'], teacherLink: ['Giáo viên', 'Soạn đề, giao bài'], parentLink: ['Phụ huynh', '15 phút học cùng con'],
     gradePractice: n => 'Luyện tập lớp ' + n, gradeWorksheet: n => 'Tạo phiếu lớp ' + n,
     practiceTopic: 'Luyện theo chủ đề',
     readyLibrary: 'Tài liệu có sẵn', gradeProgress: '% bài đã học trên trình duyệt này. Người dùng chung trình duyệt sẽ thấy cùng tiến độ.',
