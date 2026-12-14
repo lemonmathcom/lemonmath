@@ -25,8 +25,7 @@
     if (cls) node.className = cls;
     return node;
   };
-  const more = el('button', vi ? 'Xem thêm tài liệu' : 'Show more resources', 'btn btn-ghost lc-more');
-  grid.after(more);
+  const pageItems = createLibraryPager(count, read);
   const normalize = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd')
     .replace(/[^a-z0-9]+/g, ' ').replace(/hoc k[iy]/g, 'hk').replace(/hk *(ii|2)\b/g, 'hk2')
     .replace(/hk *(i|1)\b/g, 'hk1').replace(/(giua|cuoi) k[iy] *([12])\b/g, '$1 hk$2')
@@ -41,7 +40,6 @@
     const d = card.dataset;
     return entry(d.libraryGrade, d.libraryType, d.libraryPeriod, card.querySelector('h2').textContent, d.format, card);
   });
-  const initialCount = rows.length;
   for (const file of archive) rows.push(entry(file[0], file[1], file[7], file[2], file[4], null, file));
   function fileCard(row) {
     const [, , title, url, format, preview, size, , note] = row.file;
@@ -68,30 +66,26 @@
     node.append(el('span', format, 'lc-format'), body);
     return node;
   }
-  let state, legacy, results, shown, current;
-  const batch = 24;
-  function append(n) {
+  let state, legacy, current;
+  function showPage(items) {
     const frag = document.createDocumentFragment();
     const previews = [];
-    for (const row of results.slice(shown, shown+n)) {
+    for (const row of items) {
       if (!row.node) {
         row.node = fileCard(row);
         if (row.node.dataset.dropboxPreview) previews.push(row.node);
       }
       frag.append(row.node);
-      shown++;
     }
-    grid.append(frag);
+    grid.replaceChildren(frag);
     for (const node of previews) node.dispatchEvent(new Event('library:preview', { bubbles:true }));
-    more.hidden = shown === results.length;
-    more.textContent = (vi ? 'Xem thêm' : 'Show more') + ' (' + shown + '/' + results.length + ')';
   }
-  function filter(limit = batch) {
+  function filter() {
     const query = normalize(state.q || '');
     const words = query.split(' ').filter(Boolean);
     const entrance = /\bvao 10\b/.test(query);
     const { lop, nhom, dot, loai, dinhdang } = state;
-    results = rows.filter(row => {
+    const results = rows.filter(row => {
       if (legacy && row.file) return false;
       if (lop && lop !== row.grade) return false;
       if (nhom && !kinds[nhom].includes(row.type)) return false;
@@ -128,8 +122,6 @@
       for (const q of ['chính thức','thi thử']) chip(vi ? 'Tìm “' + q + '”' : 'Find “' + q + '”', () => { state.q = q; });
     }
     if (dot === 'vao-10' && lop) chip(vi ? 'Xem cả hai lớp' : 'Show both grades', () => { delete state.lop; });
-    const total = legacy ? initialCount : rows.length;
-    count.textContent = results.length + (vi ? ' trên ' : ' of ') + total + (vi ? ' tài liệu' : ' resources');
     empty.hidden = results.length > 0;
     empty.textContent = originalEmpty + (vi ? ' Bỏ bớt một điều kiện ở trên.' : ' Remove a filter above.');
     if (!results.length && lop && lop !== '0') {
@@ -137,9 +129,8 @@
       lesson.href = (vi ? '/vi/lop-' : '/grade-') + lop + '/';
       empty.append(' ', lesson);
     }
-    shown = 0;
-    grid.replaceChildren();
-    append(limit);
+    showPage(pageItems(results));
+    current = location.search;
   }
   function update(replace = false) {
     const url = new URL(location.href);
@@ -150,13 +141,12 @@
     if (legacy || !keys.some(k => state[k])) url.searchParams.delete('kho');
     else url.searchParams.set('kho','all');
     url.searchParams.delete('hien');
-    current = url.search;
+    url.searchParams.delete('page');
     history[replace ? 'replaceState' : 'pushState'](history.state, '', url);
     filter();
   }
   function read() {
     const params = new URLSearchParams(location.search);
-    current = location.search;
     state = {};
     for (const key of keys) {
       const value = params.get(key);
@@ -165,7 +155,7 @@
     legacy = !params.has('kho') && !state.nhom && !state.q && !state.dinhdang &&
       (['lop','loai','dot'].some(k => state[k])) && (!state.lop || !['0','2','4','5'].includes(state.lop)) &&
       (!state.loai || ['de-thi','de-luyen','de-cuong','phieu-on-tap'].includes(state.loai));
-    filter(Math.min(rows.length, Math.max(batch, parseInt(params.get('hien'),10) || 0)));
+    filter();
   }
   form.addEventListener('click', e => {
     const b = e.target.closest('button');
@@ -192,15 +182,6 @@
   form.addEventListener('submit', e => e.preventDefault());
   form.addEventListener('reset', e => { e.preventDefault(); legacy = false; state = {}; update(); search.focus(); });
   search.addEventListener('input', () => { legacy = false; state.q = search.value; update(true); });
-  more.addEventListener('click', () => {
-    const first = shown;
-    append(batch);
-    const url = new URL(location.href);
-    url.searchParams.set('hien', shown);
-    current = url.search;
-    history.replaceState(history.state, '', url);
-    grid.children[first]?.querySelector('a')?.focus();
-  });
   window.addEventListener('popstate', () => { if (location.search !== current) read(); });
   read();
   form.hidden = false;

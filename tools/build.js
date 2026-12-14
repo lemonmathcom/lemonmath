@@ -666,7 +666,7 @@ function libraryPage(lang, bank) {
       relDir(d, examTarget(lang, pastPaperTrack)), pastPaperTrack[lang], renderDropboxCollections(lang, d, 'library'), bank.papers);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
-    scripts: [PDF_PREVIEW_SCRIPT, 'assets/library-catalog.js'], styles: ['assets/library.css', 'assets/library-catalog.css', ...PDF_PREVIEW_STYLES],
+    scripts: [PDF_PREVIEW_SCRIPT, 'assets/library.js', 'assets/library-catalog.js'], styles: ['assets/library.css', 'assets/library-catalog.css', ...PDF_PREVIEW_STYLES],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: L.nav, url: abs(d) }])]
   }), maxDay(['data/library.json', 'data/library-web-papers.json', 'data/library-online.json', 'data/library-print.json',
     'data/library-dropbox-titles.json', 'data/library-dropbox-classified.json', 'data/library-pdf.json', 'data/library-word.json']

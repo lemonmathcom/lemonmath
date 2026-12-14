@@ -341,7 +341,7 @@ function renderLibraryResults(lang, rows, count, searchLabel, titles) {
     <button class="btn btn-ghost" type="button" data-library-clear>${esc(T.clear)}</button>
   </form>`;
   return `${searchLabel ? form : catalogFilters(lang, T, libraryArchive(lang))}
-  <p class="library-count" role="status" data-library-count="${esc(count('{shown}', rows.length))}">${esc(count(rows.length, rows.length))}</p>
+  <p class="library-count" role="status" data-library-count="${esc(count('{shown}', '{total}'))}">${esc(count(rows.length, rows.length))}</p>
   <p class="library-empty" data-library-empty hidden>${esc(T.empty)}</p>
   <div class="library-grid" id="library-results">
     ${rows.map((row, i) => ({ row, i }))

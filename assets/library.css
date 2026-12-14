@@ -77,6 +77,30 @@
 .library-description { margin: 4px 0 0; color: var(--muted); font-size: .875rem; line-height: 1.4; }
 .library-filters .btn { min-height: 44px; padding: 7px 13px; font-size: .9rem; }
 .library-filters[hidden], .library-card[hidden] { display: none; }
+.library-pages:not([hidden]) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(3px, 1vw, 8px);
+  margin: 24px 0;
+  color: var(--muted);
+  font-size: .95rem;
+}
+.library-pages a {
+  display: grid;
+  place-items: center;
+  width: clamp(32px, 9vw, 44px);
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+.library-pages a:hover { border-color: var(--link); }
+.library-pages a[aria-current] { background: var(--lemon); color: var(--lemon-ink); }
 
 @media (max-width: 760px) {
   .library-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
