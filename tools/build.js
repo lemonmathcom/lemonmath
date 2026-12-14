@@ -511,32 +511,65 @@ function shell(o) {
 
   // the top menu shows the main places and keeps the rest under "More"; the drawer (phones, tablets) lists everything.
   // The maths tools sit in the top menu itself (owner's request, 01/12/2026: under "More" they were hard to find).
-  const NL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
-  const questionBankLink = NL(questionBankDir(lang), questionBankText[lang].title);
-  const libraryLink = NL(libraryDir(lang), libraryText[lang].nav);
   // The top menu is grouped by what people want to do, each group with a plain name (owner's request, 01/12/2026: no "More",
   // and the maths tools must be easy to find): Grades · Exams · Practice ▾ · Resources ▾ · Tools · Parents · Teachers.
   // The drawer (phones, tablets) lists the same groups with small headings.
   const practiceTool = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
   const worksheetTool = TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator');
   const D = T.navDesc;
-  const item = (dir, text, desc, hash) => '<a href="' + relDir(d, dir) + (hash || '') + '"><b>' + esc(text) + '</b><small>' + esc(desc) + '</small></a>';
-  const practiceItems = [item(insightDir(lang), INSIGHT[lang].name, INSIGHT[lang].menu), item(journeyDir(lang), T.jrNav, D.journey), API_URL ? item(studentResultsDir(lang), T.studentResults, T.studentResultsDesc) : '',
-    practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '',
-    worksheetTool ? item(toolDir(lang, worksheetTool), worksheetTool.name[lang], D.worksheet) : '', item(arenaDir(lang), T.arNav, D.arena),
-    API_URL ? item(groupsDir(lang), T.grNav, D.groups) : '', item(questionBankDir(lang), questionBankText[lang].title, D.bank)].filter(Boolean);
-  const resourceItems = [item(libraryDir(lang), libraryText[lang].nav, D.library), item(formulasDir(lang), T.fcTitle, D.formulas), item(paperDir(lang), T.paper, D.paper), item(offlineDir(lang), T.offlineNav, D.offline)];
-  const group = (label, items, right) => '<details class="nav-more"><summary>' + esc(label) + '</summary><div class="nav-pop' + (right ? ' nav-pop-r' : '') + '">' + items.join('') + '</div></details>';
+  // Which top-menu group holds this page (14/12/2026): the longest menu address that contains it wins, so the practice
+  // tool (under Tools) lights up "Practice" and a lesson lights up "Grades". The group gets class "here"; the link to
+  // this very page gets aria-current="page".
+  const within = (dir) => dir === d || (dir !== homeDir(lang) && d.startsWith(dir + '/'));
+  const here = (() => {
+    const owners = [['grades', levelDir(lang, 'primary')], ['grades', levelDir(lang, 'middle')], ['grades', levelDir(lang, 'high')], ['exams', examsDir(lang)], ['tools', toolsDir(lang)],
+      ['parents', parentsDir(lang)], ['teach', teachersDir(lang)], ['teach', questionBankDir(lang)], ['practice', insightDir(lang)], ['practice', journeyDir(lang)], ['practice', arenaDir(lang)],
+      ['resources', libraryDir(lang)], ['resources', formulasDir(lang)], ['resources', paperDir(lang)], ['resources', offlineDir(lang)]]
+      .concat(grades.map((g) => ['grades', gradeDir(lang, g)]))
+      .concat(API_URL ? [['practice', studentResultsDir(lang)], ['practice', groupsDir(lang)], ['teach', classroomDir(lang)], ['parents', newsDir(lang)]] : [])
+      .concat(practiceTool ? [['practice', toolDir(lang, practiceTool)]] : []).concat(worksheetTool ? [['resources', toolDir(lang, worksheetTool)]] : []);
+    let best = null;
+    owners.forEach(([k, dir]) => { if (within(dir) && (!best || dir.length > best[1].length)) best = [k, dir]; });
+    return best ? best[0] : '';
+  })();
+  const cur = (dir, hash) => (!hash && dir === d ? ' aria-current="page"' : '');
+  const item = (dir, text, desc, hash) => '<a href="' + relDir(d, dir) + (hash || '') + '"' + cur(dir, hash) + '><b>' + esc(text) + '</b><small>' + esc(desc) + '</small></a>';
+  const NLh = (key, dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '"' + cur(dir, extra) + (here === key ? ' class="here"' : '') + '>' + esc(text) + '</a>';
+  // Grades open as a panel with the three school levels side by side (14/12/2026), so any grade is two clicks away from every page.
+  const gradeCols = ['primary', 'middle', 'high'].map((lvl) => '<div class="nav-col"><a class="nav-col-h" href="' + relDir(d, levelDir(lang, lvl)) + '"' + cur(levelDir(lang, lvl)) + '>' + esc(T.levels[lvl][0]) + '</a>' +
+    grades.filter((g) => g.level === lvl).map((g) => '<a href="' + relDir(d, gradeDir(lang, g)) + '"' + cur(gradeDir(lang, g)) + '>' + esc(gName(lang, g)) + '</a>').join('') + '</div>').join('');
+  const gradesMenu = '<details class="nav-more' + (here === 'grades' ? ' here' : '') + '"><summary>' + esc(T.allGrades) + '</summary><div class="nav-pop nav-grades">' + gradeCols +
+    '<a class="nav-all" href="' + relDir(d, homeDir(lang)) + '#grades">' + esc(T.navGradesAll) + ' →</a></div></details>';
+  // Practice is for students only; things to download, print or make sit under Resources (14/12/2026).
+  const practiceItems = [item(insightDir(lang), INSIGHT[lang].name, INSIGHT[lang].menu), practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '',
+    item(journeyDir(lang), T.jrNav, D.journey), item(arenaDir(lang), T.arNav, D.arena), API_URL ? item(groupsDir(lang), T.grNav, D.groups) : '',
+    API_URL ? item(studentResultsDir(lang), T.studentResults, T.studentResultsDesc) : ''].filter(Boolean);
+  const examBank = pastPaperTrack ? examTarget(lang, pastPaperTrack) : null;
+  const resourceItems = [item(libraryDir(lang), libraryText[lang].nav, D.library), examBank ? item(examBank, pastPaperTrack[lang], T.navExamBank) : '',
+    item(questionBankDir(lang), questionBankText[lang].title, D.bank), item(formulasDir(lang), T.fcTitle, D.formulas),
+    worksheetTool ? item(toolDir(lang, worksheetTool), worksheetTool.name[lang], D.worksheet) : '', item(paperDir(lang), T.paper, D.paper), item(offlineDir(lang), T.offlineNav, D.offline)].filter(Boolean);
+  const group = (key, label, items, right) => '<details class="nav-more' + (here === key ? ' here' : '') + '"><summary>' + esc(label) + '</summary><div class="nav-pop' + (right ? ' nav-pop-r' : '') + '">' + items.join('') + '</div></details>';
   const teach = teachParts(lang);
-  const topLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + group(T.navPractice, practiceItems) + group(T.navResources, resourceItems) +
-    (TOOLS ? NL(toolsDir(lang), T.tlTop) : '') + NL(parentsDir(lang), T.parents) + group(T.teachMenuH, teach.map((x) => item(x.dir, x.name, x.desc, x.hash)), true);   // "About" stays in the footer
+  const packItem = { dir: teachersDir(lang), name: T.review.packIndexH, desc: T.review.packNote, hash: lang === 'vi' ? '#goi-in' : '#print-packs' };
+  const teachItems = teach.concat([packItem]);
+  const topLinks = gradesMenu + NLh('exams', examsDir(lang), T.examsNav) + group('practice', T.navPractice, practiceItems) + group('resources', T.navResources, resourceItems) +
+    (TOOLS ? NLh('tools', toolsDir(lang), T.tlTop) : '') + NLh('parents', parentsDir(lang), T.parents) + group('teach', T.teachMenuH, teachItems.map((x) => item(x.dir, x.name, x.desc, x.hash)), true);   // "About" stays in the footer
   const sideHead = (text) => '<p class="side-h">' + esc(text) + '</p>';
+  const NL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '"' + cur(dir, extra) + '>' + esc(text) + '</a>';
   const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') +
-    sideHead(T.navPractice) + NL(insightDir(lang), INSIGHT[lang].name) + NL(journeyDir(lang), T.jrNav) + (API_URL ? NL(studentResultsDir(lang), T.studentResults) : '') +
-    (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') +
-    (worksheetTool ? NL(toolDir(lang, worksheetTool), worksheetTool.name[lang]) : '') + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) : '') + questionBankLink +
-    sideHead(T.navResources) + libraryLink + NL(formulasDir(lang), T.fcTitle) + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
-    sideHead(T.navFor) + NL(parentsDir(lang), T.parents) + teach.map((x) => x.k === 'home' ? NL(x.dir, x.name) : '<a class="side-sub" href="' + relDir(d, x.dir) + x.hash + '">' + esc(x.name) + '</a>').join('');
+    sideHead(T.navPractice) + NL(insightDir(lang), INSIGHT[lang].name) + (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') +
+    NL(journeyDir(lang), T.jrNav) + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) + NL(studentResultsDir(lang), T.studentResults) : '') +
+    sideHead(T.navResources) + NL(libraryDir(lang), libraryText[lang].nav) + (examBank ? NL(examBank, pastPaperTrack[lang]) : '') + NL(questionBankDir(lang), questionBankText[lang].title) +
+    NL(formulasDir(lang), T.fcTitle) + (worksheetTool ? NL(toolDir(lang, worksheetTool), worksheetTool.name[lang]) : '') + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
+    sideHead(T.navFor) + NL(parentsDir(lang), T.parents) + teachItems.map((x) => x.k === 'home' ? NL(x.dir, x.name) : '<a class="side-sub" href="' + relDir(d, x.dir) + x.hash + '">' + esc(x.name) + '</a>').join('');
+  // Footer in four labelled columns (14/12/2026, grouped links read faster than one long row); the report link and print button stay.
+  const fcol = (title, links) => '<div class="foot-col"><p class="foot-h">' + esc(title) + '</p>' + links.filter(Boolean).join('') + '</div>';
+  const FL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
+  const footCols = '<nav class="foot-cols" aria-label="' + esc(T.aboutNav) + '">' +
+    fcol(T.footCols[0], [FL(homeDir(lang), T.allGrades, '#grades'), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
+    fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
+    fcol(T.footCols[2], [FL(parentsDir(lang), T.parents), FL(teachersDir(lang), T.teachMenuH), FL(packItem.dir, packItem.name, packItem.hash), API_URL ? FL(newsDir(lang), '📬 ' + T.sub.nav) : '']) +
+    fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
   // the drawer (phones, tablets held upright): the main menu first, then the lessons of this grade
   const drawerTop = '<div class="side-top"><span>Menu</span><button id="menu-close" class="icon-btn side-close" type="button" aria-label="' + esc(T.closeMenu) + '" hidden>✕</button></div>\n<nav class="side-main" aria-label="' + esc(T.mainNav) + '">' + mainLinks + '</nav>\n';
   const side = (o.side
@@ -561,8 +594,8 @@ function shell(o) {
     '<div class="layout">\n' + side +
     '  <main id="main" class="main" tabindex="-1">\n    <div class="page' + (o.wide ? ' wide' : '') + '">\n' + o.body + '\n    </div>\n  </main>\n</div>\n' +
     spreadHtml(lang, canonical, o.title) +
-    '<footer class="footer">\n  ' + mascot({ cls: 'foot-mark' }) + '\n  <p>© ' + YEAR + ' ' + esc(site.name) + '</p>\n' +
-    '  <nav aria-label="' + esc(T.aboutNav) + '"><a href="' + relDir(d, aboutDir(lang)) + '">' + esc(T.about) + '</a> · <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiNav) + '</a> · <a href="' + relDir(d, contactDir(lang)) + '">' + esc(T.contact) + '</a>' + (API_URL ? ' · <a href="' + relDir(d, newsDir(lang)) + '">📬 ' + esc(T.sub.nav) + '</a>' : '') + ' · <a href="' + relDir(d, privacyDir(lang)) + '">' + esc(T.privacy) + '</a> · <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>' + (TOOLS ? ' · <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a>' : '') + ' · <a href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a> · <button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></nav>\n</footer>\n' +
+    '<footer class="footer">\n  ' + footCols + '\n  <div class="foot-base">' + mascot({ cls: 'foot-mark' }) + '<p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
+    '<button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></div>\n</footer>\n' +
     '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
 }
 
@@ -810,6 +843,22 @@ function homePage(lang) {
   const aiRole = '<section class="features ai-role" aria-labelledby="ai-h"><h2 id="ai-h">' + esc(T.aiH) + '</h2><p class="lead">' + esc(T.aiLead) + '</p><ul class="feat-grid">' +
     T.aiCards.map((c) => '<li class="feat"><span class="feat-ico" aria-hidden="true">' + c[0] + '</span><h3>' + esc(c[1]) + '</h3><p>' + esc(c[2]) + '</p></li>').join('') + '</ul>' +
     '<p class="loop-teach">' + esc(T.aiMore) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiMoreLink) + ' →</a></p></section>\n';
+  // What the site offers, counted at build time (14/12/2026, owner asked the home page to show Lemonmath's strengths).
+  // Each item links to where it is; an item with nothing to count is left out.
+  const num = (n) => Number(n || 0).toLocaleString(lang === 'vi' ? 'vi-VN' : 'en-GB');
+  const practice = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
+  const packs = tracks.reduce((a, g) => a + g.chapters.filter((c) => c.pack && c.pack[lang]).length, 0);
+  const qTotal = BANK_TOTALS[lang] ? BANK_TOTALS[lang].n : 0;
+  const counts = { lessons: num(lessons.length), questions: num(qTotal), papers: num(pastPaperCount), packs: num(packs), tools: num(TOOLS ? TOOLS.live.length : 0) };
+  const targets = [[homeDir(lang), '#grades', lessons.length], [practice ? toolDir(lang, practice) : null, '', qTotal], [pastPaperTrack ? examTarget(lang, pastPaperTrack) : null, '', pastPaperCount],
+    [teachersDir(lang), lang === 'vi' ? '#goi-in' : '#print-packs', packs], [TOOLS ? toolsDir(lang) : null, '', TOOLS && TOOLS.live.length], [offlineDir(lang), '', 1]];
+  const strengths = '<section class="home-strengths" aria-labelledby="st-h"><h2 id="st-h">' + esc(T.strengthsH) + '</h2><ul>' +
+    T.strengths(counts).map(([big, small], i) => {
+      const [to, hash, n] = targets[i];
+      if (!n) return '';
+      const inner = '<b>' + esc(big) + '</b><small>' + esc(small) + '</small>';
+      return '<li>' + (to ? '<a href="' + relDir(d, to) + hash + '">' + inner + '</a>' : '<span>' + inner + '</span>') + '</li>';
+    }).join('') + '</ul></section>\n';
   const audienceLink = (dir, [title, task]) => '<a href="' + relDir(d, dir) + '"><strong>' + esc(title) +
     '</strong><span class="sr"> ' + esc(task) + '</span><b aria-hidden="true">→</b></a>';
   const body = '<div class="hero home-start"><div class="hero-text">' +
@@ -820,7 +869,7 @@ function homePage(lang) {
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') +
     '<p class="home-progress">' + esc(T.gradeProgress) + '</p></section></div>\n' +
-    quickLinks + examSection + toolsHome(lang, d) +
+    quickLinks + strengths + examSection + toolsHome(lang, d) +
     '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p>\n' +
     '<section class="features together" aria-labelledby="tg-h"><h2 id="tg-h">' + esc(T.togetherH) + '</h2><div class="cards tg-cards">' +
     '<a class="card" href="' + relDir(d, arenaDir(lang)) + '"><span class="cicon tg-ico" aria-hidden="true">🏟️</span><h3>' + esc(T.arTitle) + '</h3><p>' + esc(T.togetherAr) + '</p></a>' +
@@ -907,10 +956,13 @@ function chapterPage(lang, ch) {
     '<span class="ll-meta">' + (l.content[lang].meta.minutes ? l.content[lang].meta.minutes + ' ' + T.min : '') + '</span>' +
     '<span class="sr" data-done-label hidden> ' + T.completed + '</span></a></li>').join('\n');
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
-    '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(ch.summary[lang]) + '</p></div></header>\n' + pageActions(lang, d) + offBox(lang, d, g, ch) +
+    '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(ch.summary[lang]) + '</p></div></header>\n' + pageActions(lang, d) +
+    // the lessons come first, then review and practice for the whole chapter, then printing and offline (14/12/2026)
+    '<ol class="lesson-list">\n' + items + '\n</ol>\n' +
     (hasReview(ch) ? '<a class="review-card" href="' + relDir(d, reviewDir(lang, ch)) + '"><b>📝 ' + esc(T.review.cardH) + '</b><span>' + esc(T.review.cardText) + '</span></a>\n' : '') +
+    levelPractice(lang, d, ch, 'lp-chapter') +
     (ch.pack && ch.pack[lang] ? '<p class="pack-link"><a href="' + relDir(d, packDir(lang, ch)) + '">🖨 ' + esc(T.review.packLink) + '</a> <small>' + esc(T.review.packNote) + '</small></p>\n' : '') +
-    '<ol class="lesson-list">\n' + items + '\n</ol>\n' + levelPractice(lang, d, ch, 'lp-chapter');
+    offBox(lang, d, g, ch);
   const title = seoTitle(g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: clip(ch.summary[lang] + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160), body, level: g.level,
@@ -1059,7 +1111,7 @@ function lessonPage(lang, ls) {
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
-    '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + '</div>\n' + offBox(lang, d, g, ch) +
+    '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
     (isPaper ? '' : '<p class="ai-tip">🤖 ' + esc(T.aiTip) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiTipLink) + ' →</a></p>\n') +
     '</article>\n' + pager;
   const learning = {
@@ -1283,6 +1335,13 @@ const CONTEXT_WORDS = /câu (hỏi )?(trên|trước|\d)|(ở|nói|kể|nêu) tr
 const BANK_CONTEXT = { test: (q) => CONTEXT_WORDS.test(q) || !!missingFigure(q) };
 const PRACTICE_COUNTS = { vi: new Map(), en: new Map() }, BANK_TOTALS = {};
 /* Practice by level for one chapter (13/12/2026): links into the self-paced practice tool, opened on this chapter and level. */
+/* One link from the end of a lesson to practice on its whole chapter (14/12/2026), when the chapter has enough questions. */
+function chapterPracticeLink(lang, d, ch) {
+  const tool = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
+  const n = ch && !ch.grade.exam && PRACTICE_COUNTS[lang].get('g' + ch.grade.n + '/' + ch.id);
+  if (!tool || !n || n.all < 5) return '';
+  return ' <a class="jr-link" href="' + relDir(d, toolDir(lang, tool)) + '?grade=g' + ch.grade.n + '&chapter=' + encodeURIComponent(ch.id) + '">🎯 ' + esc(UI[lang].review.practiceShort) + '</a>';
+}
 function levelPractice(lang, d, ch, cls) {
   const tool = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
   const n = !ch.grade.exam && PRACTICE_COUNTS[lang].get('g' + ch.grade.n + '/' + ch.id);
@@ -2112,7 +2171,6 @@ async function main() {
   LANGS.forEach((lang) => {
     console.log(`Writing ${lang} pages and practice data…`);
     const localizedBank = lang === 'en' ? englishQuestionBank : questionBank;
-    homePage(lang);
     coreSkills.write({ lang, lessons, lessonDir, relDir, other, put, shell });
     libraryPage(lang, localizedBank);
     dropboxLibraryPages(lang);
@@ -2157,6 +2215,7 @@ async function main() {
     formulasPage(lang);
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
+    homePage(lang);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);
   });
 

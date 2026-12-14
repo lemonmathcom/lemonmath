@@ -13,7 +13,7 @@
     remove: 'Gỡ logo', invalid: 'Chọn ảnh PNG, JPG hoặc WebP có dung lượng tối đa 4 MB.',
     saved: 'Thông tin được lưu trên trình duyệt này.', failed: 'Trình duyệt không lưu được cài đặt. Thay đổi vẫn dùng được trên trang này.',
     word: 'Tải Word (.docx)', wordBusy: 'Đang tạo file Word…', wordError: 'Chưa tạo được file Word. Hãy thử lại.',
-    pdfError: 'Chưa tạo được file PDF. Hãy thử lại.', footer: 'Chân trang Lemonmath'
+    pdfError: 'Chưa tạo được file PDF. Hãy thử lại.', footer: 'In kèm chân trang Lemonmath'
   } : {
     options: 'Document heading and branding', exam: 'Use a school or education authority exam heading', brand: 'Add personal branding',
     authority: 'Education authority', school: 'School or examining body', examName: 'Exam name', year: 'School year',
@@ -22,7 +22,7 @@
     remove: 'Remove logo', invalid: 'Choose a PNG, JPEG or WebP image up to 4 MB.',
     saved: 'These settings are saved in this browser.', failed: 'The browser could not save the settings. You can still use them on this page.',
     word: 'Download Word (.docx)', wordBusy: 'Creating the Word file…', wordError: 'The Word file could not be created. Please try again.',
-    pdfError: 'The PDF could not be created. Please try again.', footer: 'Lemonmath footer'
+    pdfError: 'The PDF could not be created. Please try again.', footer: 'Print with the Lemonmath footer'
   };
   const examFields = ['authority', 'school', 'examName', 'year', 'subject', 'grade', 'duration'];
   const brandFields = ['name', 'line'];
