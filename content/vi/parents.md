@@ -3,11 +3,9 @@ title: Dành cho phụ huynh
 description: Cùng con học Toán tại nhà 15 phút mỗi ngày. Xem cách hỏi khi con bí bài, chọn bài theo lớp, dùng phiếu tự học và đọc nhận xét cùng con.
 ---
 
-Dành 15 phút mỗi ngày để cùng con đọc một ví dụ, rồi để con tự làm bài trên phiếu in.
-
 ## Kèm con 15 phút mỗi ngày
 
-1. **Chọn bài.** Mở lớp của con bên dưới, tìm bài trùng với bài con đang học ở trường (tên bài theo sách *Kết nối tri thức*).
+1. **Chọn bài.** Mở lớp của con ở đầu trang, tìm bài trùng với bài con đang học ở trường (tên bài theo sách *Kết nối tri thức*).
 2. **Đọc cùng con 5 phút.** Mỗi bài mở đầu bằng một tình huống đời thường, rồi giải thích từng bước. Bạn chỉ cần hỏi con: "Con giải thích lại cho bố/mẹ nghe được không?"
 3. **In phiếu tự học, cho con tự làm 10 phút.** Nút **In phiếu tự học** nằm ngay đầu mỗi bài. Con làm không nhìn lời giải; xong mới lật đáp án ở cuối phiếu để tự chấm.
 4. **Làm lại sau 1, 3 và 7 ngày.** Cuối phiếu có ô để con làm lại. Làm lại cách quãng giúp con nhớ lâu hơn đọc lại nhiều lần ([vì sao nên học trên giấy](../hoc-tren-giay/)).
@@ -26,7 +24,7 @@ Bố mẹ không cần chấm lại. Chỉ cần ngồi cùng con năm phút, nh
 
 Trang [Hành trình học của tôi](../hanh-trinh/) cho biết con nên học gì tiếp, bài nào đến lúc ôn lại, điểm qua từng lần làm và con đang vững hay còn yếu ở mức câu hỏi nào. Trên máy con học, bố mẹ mở trang này là xem được ngay.
 
-Để theo dõi từ thiết bị của bố mẹ, trên máy con hãy lưu hành trình bằng mã học tập, rồi vào **Bài bố mẹ giao** và tạo **mã phụ huynh**. Nhập mã đó ở đầu trang này. Mỗi con có một mã riêng. Con có thể đổi mã hoặc ngừng chia sẻ trong Hành trình học.
+Để theo dõi từ thiết bị của bố mẹ, trên máy con hãy lưu hành trình bằng mã học tập, rồi vào **Bài bố mẹ giao** và tạo **mã phụ huynh**. Nhập mã đó trong bảng theo dõi của gia đình. Mỗi con có một mã riêng. Con có thể đổi mã hoặc ngừng chia sẻ trong Hành trình học.
 
 Trong **Giao bài**, chọn con rồi chọn **Bài học có sẵn**, **Phiếu bài tập** hoặc **Bài kiểm tra có thời gian**. Khi tạo phiếu hay đề, bố mẹ chọn lớp, chủ đề và mức độ, rồi tự chọn từng câu hoặc để Lemonmath chọn ngẫu nhiên. Bấm **Xem trước** để kiểm tra người nhận, nội dung và hạn nộp. Bố mẹ có thể in bản xem trước hoặc quay lại chỉnh sửa rồi mới giao. Con mở **Hành trình học** để làm bài và nhận điểm.
 
@@ -55,14 +53,6 @@ Chi tiết bài của lớp hiện theo lịch mở đáp án của thầy cô v
 Trẻ học bền hơn khi có người cùng đi. Ở trang [Nhóm học tập](../nhom-hoc/), bố mẹ lập một nhóm cho anh chị em trong nhà (hoặc cho con và vài bạn cùng lớp), đặt biệt danh "Mẹ", "Bố" để vào cùng. Cả nhóm có một mục tiêu chung mỗi tuần; mỗi bài test, mỗi trận ở [Đấu trường Lemon](../dau-truong/) của các con đều được cộng vào. Bố mẹ thấy hôm nay con đã học chưa, chuỗi ngày học dài bao nhiêu, và bấm 👏 💪 🌟 🍋 để cổ vũ con ngay trên điện thoại của mình.
 
 Nhóm không có ô chat và không có bảng xếp hạng công khai; chỉ người có mã nhóm mới vào được. Một lời khen nhỏ mỗi tối thường có tác dụng hơn một lời nhắc dài.
-
-## Chọn lớp của con
-
-- **Tiểu học:** [lớp 1](grade:1) · [lớp 2](grade:2) · [lớp 3](grade:3) · [lớp 4](grade:4) · [lớp 5](grade:5)
-- **Trung học cơ sở:** [lớp 6](grade:6) · [lớp 7](grade:7) · [lớp 8](grade:8) · [lớp 9](grade:9)
-- **Trung học phổ thông:** [lớp 10](grade:10) · [lớp 11](grade:11) · [lớp 12](grade:12)
-
-Lớp nào chưa có đủ bài sẽ được bổ sung dần mỗi tuần.
 
 ## Mỗi tuần một chủ đề
 

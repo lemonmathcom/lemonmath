@@ -1,3 +1,23 @@
+.family-start, #pa-app, .family-start h2, .family-start ~ .prose h2 { scroll-margin-top: 6rem; }
+.family-start { margin: .4rem 0 1.25rem; overflow-wrap: anywhere; }
+.family-jump, .family-links a { display: inline-flex; align-items: center; gap: .45rem; min-height: 48px; font-weight: 700; line-height: 1.35; }
+.family-start h2, .family-guide h3 { margin: .55rem 0 .25rem; line-height: 1.25; }
+.family-start h2 { font-size: 1.35rem; }
+.family-start p { margin: .25rem 0; line-height: 1.5; }
+.family-grades { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; margin: .9rem 0 1.15rem; }
+.family-grades a { display: grid; place-items: center; min-height: 48px; border-radius: .85rem; font-weight: 800; text-decoration: none; background: var(--surface); border: 1px solid var(--line); color: var(--ink); line-height: 1.25; text-align: center; }
+.family-grades a:is(:hover, :focus-visible) { background: var(--lemon); color: #262330; }
+.family-guide { padding: 1rem; border: 1px solid var(--line); background: var(--surface); border-radius: 1.15rem; }
+.family-guide h3 { font-size: 1.2rem; margin-top: 0; }
+.family-guide b { display: inline-block; margin-right: .25rem; padding: .05em .45em; border-radius: .5em; background: var(--bg); color: var(--ink); }
+.family-guide p + p { margin-top: .5rem; }
+.family-links { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1rem; margin-top: .75rem; }
+.family-links .btn { padding: .65rem .95rem; white-space: normal; }
+@media (min-width: 42em) { .family-grades { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+@media (max-width: 23em) { .family-grades { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 17em) { .family-grades { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media print { .family-jump, .family-links { display: none; } }
+
 .pa-panel {
   --pa-good: #21664d;
   --pa-warn: #8a4209;

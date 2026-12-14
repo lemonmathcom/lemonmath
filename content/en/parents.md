@@ -3,11 +3,9 @@ title: For parents
 description: Help your child with maths for 15 minutes a day. Pick a lesson for grades 1–12, print its self-study sheet and revisit it after 1, 3 and 7 days.
 ---
 
-Spend 15 minutes a day reading a worked example with your child, then let them try a printable exercise on their own.
-
 ## Fifteen minutes a day
 
-1. **Pick the lesson.** Open your child's grade below and find the lesson that matches what they are doing at school.
+1. **Pick the lesson.** Open your child's grade at the top of this page and find the lesson that matches what they are doing at school.
 2. **Read it together for 5 minutes.** Each lesson starts with an everyday situation, then explains the idea step by step. Ask your child: "Can you explain it back to me?"
 3. **Print the self-study sheet and let them work alone for 10 minutes.** The **Print a self-study sheet** button sits at the top of every lesson. Your child works without looking at the solutions, then checks the answers at the end of the sheet.
 4. **Redo it after 1, 3 and 7 days.** The sheet has boxes for this. Spaced practice helps children remember far longer than rereading ([why learn on paper](../learn-on-paper/)).
@@ -26,7 +24,7 @@ You do not need to mark anything. Sit with your child for five minutes, ask them
 
 The [My learning journey](../my-progress/) page shows what your child should learn next, which lessons are due for review, their scores over time, and which kinds of questions they handle well or still find hard. On the device your child uses, just open the page.
 
-To follow along from your device, save the journey on your child's device with a learning code. Then open **Work from your parents** and create a **parent code**. Enter it at the top of this page. Each child has their own code. They can replace the code or stop sharing from My learning journey.
+To follow along from your device, save the journey on your child's device with a learning code. Then open **Work from your parents** and create a **parent code**. Enter it on the family learning dashboard. Each child has their own code. They can replace the code or stop sharing from My learning journey.
 
 In **Assign work**, choose a child and select **Existing lesson**, **Worksheet** or **Timed test**. For a worksheet or test, choose the grade, topic and difficulty. Select questions individually or let Lemonmath choose at random. Select **Preview** to check the recipient, questions and due date. You can print the preview or go back and edit before assigning it. Your child opens **My learning journey** to complete the work and receive a score.
 
@@ -55,14 +53,6 @@ Detailed class answers follow the teacher’s release time and are available whi
 Children keep going when someone goes with them. On the [Study groups](../study-groups/) page, start a group for the brothers and sisters at home (or for your child and a few classmates) and join it yourself as "Mum" or "Dad". The group has one shared goal each week; every test and every [Lemon Arena](../arena/) game your children play counts towards it. You can see whether your child has practised today and how long their streak is, and send 👏 💪 🌟 🍋 from your own phone.
 
 Groups have no chat and no public leaderboard; only people with the group code can join. A small word of praise each evening often does more than a long reminder.
-
-## Choose your child's grade
-
-- **Primary:** [grade 1](grade:1) · [grade 2](grade:2) · [grade 3](grade:3) · [grade 4](grade:4) · [grade 5](grade:5)
-- **Lower secondary:** [grade 6](grade:6) · [grade 7](grade:7) · [grade 8](grade:8) · [grade 9](grade:9)
-- **Upper secondary:** [grade 10](grade:10) · [grade 11](grade:11) · [grade 12](grade:12)
-
-Grades that are not complete yet get new lessons every week.
 
 ## One topic a week
 

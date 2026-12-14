@@ -196,8 +196,8 @@ const studentResultsDir = (lang) => px.join(LANG[lang].prefix, lang === 'vi' ? '
 const journeyDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].journey);
 const insightDir = (lang) => px.join(LANG[lang].prefix, 'insight');
 const INSIGHT = {
-  vi: { name: 'Bài luyện của bạn', desc: 'Toán lớp 1–12. Bài luyện vừa sức, gợi ý từng bước.', headline: 'Học toán theo nhịp của bạn.', menu: 'Bài luyện theo sức học của bạn' },
-  en: { name: 'Your practice', desc: 'Math for grades 1–12. Practice at your level, with step-by-step hints.', headline: 'Math at your own pace.', menu: 'Practice that adapts to you' }
+  vi: { name: 'Bài luyện của bạn', desc: 'Toán lớp 1–12. Bài luyện vừa sức, gợi ý từng bước.', headline: 'Luyện toán theo sức mình', menu: 'Bài luyện theo sức học của bạn' },
+  en: { name: 'Your practice', desc: 'Math for grades 1–12. Practice at your level, with step-by-step hints.', headline: 'Practise at your pace', menu: 'Practice that adapts to you' }
 };
 const formulasDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].formulas);
 const arenaDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].arena);
@@ -1159,14 +1159,32 @@ function newsPage(lang) {
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.parents, url: abs(parentsDir(lang)) }, { name: S.title, url: abs(d) }])] }), null);
 }
 
+function familyStart(lang, d, dashboard) {
+  const vi = lang === 'vi';
+  const anchor = vi ? 'chon-lop-cua-con' : 'choose-your-child-39-s-grade';
+  const tool = TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator');
+  const links = grades.map((g) => '<a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a>').join('');
+  return '<section class="family-start" aria-labelledby="' + anchor + '">' +
+    (dashboard ? '<a class="family-jump" href="#pa-app">' + (vi ? 'Xem kết quả và giao bài bằng mã' : 'Use a parent code to see results and set work') + ' <span aria-hidden="true">↓</span></a>' : '') +
+    '<h2 id="' + anchor + '">' + (vi ? 'Chọn lớp của con' : 'Choose your child’s grade') + '</h2>' +
+    '<p>' + (vi ? 'Mở bài con đang học ở trường. Không cần mã.' : 'Find the lesson your child is studying. No code needed.') + '</p>' +
+    '<div class="family-grades">' + links + '</div>' +
+    '<div class="family-guide"><h3>' + (vi ? '15 phút học cùng con' : '15 minutes together') + '</h3>' +
+    (vi ? '<p><b>5 phút</b> Cùng đọc một ví dụ. Hỏi con “Con sẽ bắt đầu từ đâu?”</p><p><b>10 phút</b> Để con tự làm rồi cùng xem lời giải.</p>'
+        : '<p><b>5 min</b> Read an example together. Ask “Where would you start?”</p><p><b>10 min</b> Let your child try, then check the solution together.</p>') +
+    '<div class="family-links">' +
+    (tool ? '<a class="btn" href="' + relDir(d, toolDir(lang, tool)) + '">' + (vi ? 'Tạo phiếu bài tập' : 'Make a worksheet') + '</a>' : '') +
+    '<a href="#' + (vi ? 'kem-con-15-phut-moi-ngay' : 'fifteen-minutes-a-day') + '">' + (vi ? 'Cách kèm con' : 'How to help') + '</a></div></div></section>';
+}
+
 function aboutPage(lang, page, dirFn) {
   dirFn = dirFn || aboutDir;
   const T = UI[lang], d = dirFn(lang), alt = dirFn(other(lang));
   const family = dirFn === parentsDir && API_URL;
   const dashboard = family ? '<section id="pa-app" class="pa-panel" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-journey="' + relDir(d, journeyDir(lang)) + '" aria-label="' + (lang === 'vi' ? 'Bảng theo dõi của gia đình' : 'Family learning dashboard') + '"><noscript><p>' + esc(T.noJs) + '</p></noscript></section>' : '';
-  const body = '<article class="lesson about"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + dashboard + pageActions(lang, d) + '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'about').replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div>' + (family ? signupBox(lang, d) : '') + '</article>';
+  const body = '<article class="lesson about"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + (dirFn === parentsDir ? familyStart(lang, d, dashboard) : '') + dashboard + pageActions(lang, d) + '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'about').replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div>' + (family ? signupBox(lang, d) : '') + '</article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family,
-    styles: family ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js', 'assets/signup.js'] : [],
+    styles: dirFn === parentsDir ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js', 'assets/signup.js'] : [],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
 }
 
@@ -1418,23 +1436,47 @@ function packIndex(lang, d) {
   if (!rows.length) return '';
   return '<section class="pack-index" id="' + (lang === 'vi' ? 'goi-in' : 'print-packs') + '" aria-labelledby="pk-h"><h2 id="pk-h">🖨 ' + esc(R.packIndexH) + '</h2><p>' + esc(R.packIndexLead) + '</p>' + rows.join('\n') + '</section>\n';
 }
+function teacherTasks(lang, d, packs) {
+  const vi = lang === 'vi';
+  const parts = teachParts(lang);
+  const tool = TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator');
+  const tasks = [
+    ['test', 'Soạn đề kiểm tra', 'Create a test'],
+    ['classes', 'Giao bài cho lớp', 'Set classwork'],
+    ['sheet', 'Tự tạo phiếu', 'Make a worksheet', tool && relDir(d, toolDir(lang, tool))],
+    ['packs', 'Gói in có sẵn', 'Ready-to-print packs', packs && (vi ? '#goi-in' : '#print-packs')],
+    ['live', 'Cả lớp làm bài trực tiếp', 'Run a live test'],
+    ['scores', 'Phân tích điểm lớp', 'Analyse class scores'],
+    ['bank', 'Ngân hàng đề', 'Question bank'],
+    ['tools', 'Công cụ khác', 'More tools']
+  ];
+  const links = tasks.map(([key, label, english, url]) => {
+    const part = parts.find((p) => p.k === key);
+    if (!part && !url) return '';
+    const href = url || (part.dir === d ? '' : relDir(d, part.dir)) + part.hash;
+    const style = key === 'test' ? ' tp-main' : key === 'classes' ? ' tp-class' : '';
+    return '<a class="tp-card' + style + '" href="' + href + '">' + esc(vi ? label : english) + '</a>';
+  });
+  return '<nav class="teach-parts" aria-labelledby="tp-h"><h2 id="tp-h">' + (vi ? 'Thầy cô muốn làm gì?' : 'What would you like to do?') +
+    '</h2><div class="tp-grid">' + links.join('') + '</div></nav>';
+}
+
 function teachersPage(lang, page, questionBank) {
   const T = UI[lang], d = teachersDir(lang), alt = teachersDir(other(lang));
   const total = BANK_TOTALS[lang] || writeBank(lang, questionBank);
+  const packs = packIndex(lang, d);
   const body = '<article class="lesson about teach"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' +
     (page.meta.subtitle ? '<p class="teach-sub">' + esc(page.meta.subtitle) + '</p>\n' : '') +   // the line under the title (owner's wording, 01/12/2026: "Trợ lý Giảng dạy Toán")
-    '<p class="lead">' + esc(page.meta.lead || page.meta.description) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
-    (API_URL ? '<p>' + esc(T.teachClassLead) + ' <a href="' + relDir(d, classroomDir(lang)) + '#/dang-ki">' + esc(T.teachClassSignup) + '</a></p>\n' : '') +
-    '<section class="teach-parts" aria-labelledby="tp-h"><h2 id="tp-h">' + esc(T.teachPartsH) + '</h2><div class="tp-grid">' +
-      teachParts(lang).filter((x) => x.k !== 'home').map((x) => '<a class="tp-card' + (x.k === 'test' ? ' tp-main' : '') + '" href="' + (x.dir === d ? '' : relDir(d, x.dir)) + (x.hash || (x.dir === d ? '#' : '')) + '"><span class="tp-ic" aria-hidden="true">' + x.icon + '</span><span class="tp-t"><b>' + esc(x.name) + '</b><small>' + esc(x.desc) + '</small>' + (x.badge ? '<em>' + esc(x.badge) + '</em>' : '') + '</span></a>').join('') +
-    '</div></section>\n' +
-    toolsChips(lang, d, TEACH_TOOLS, T.tlTeach, 'teach-tools') +
-    packIndex(lang, d) +
-    (API_URL ? '<p class="sg-teach">📬 <a href="' + relDir(d, newsDir(lang)) + '">' + esc(T.sub.h) + '</a></p>\n' : '') +
+    '<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
+    teacherTasks(lang, d, packs) +
     '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang))) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
     '<section id="sc-app" class="tool" hidden></section>\n' +
+    toolsChips(lang, d, TEACH_TOOLS.filter((id) => id !== 'worksheet-generator'), T.tlTeach, 'teach-tools') +
+    packs +
+    (API_URL ? '<p>' + esc(T.teachClassLead) + ' <a href="' + relDir(d, classroomDir(lang)) + '#/dang-ki">' + esc(T.teachClassSignup) + '</a></p>\n' : '') +
+    (API_URL ? '<p class="sg-teach">📬 <a href="' + relDir(d, newsDir(lang)) + '">' + esc(T.sub.h) + '</a></p>\n' : '') +
     '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'teachers') + '\n</div></article>\n<div id="tq-out" hidden></div>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.title + ' | ' + site.name, description: page.meta.description, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/teacher.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
@@ -1522,10 +1564,10 @@ function insightPage(lang) {
   const d = insightDir(lang), alt = insightDir(other(lang)), copy = INSIGHT[lang];
   const body = `<article class="insight">
     <header class="in-hero">
-      <div class="in-intro"><h1>${esc(copy.headline)}</h1><p>${esc(copy.desc)}</p></div>
+      <div class="in-intro"><h1>${esc(copy.headline)}</h1><p>${lang === 'vi' ? 'Chọn lớp để nhận bài gợi ý hoặc tự chọn chủ đề.' : 'Choose a grade for suggested practice or pick a topic.'}</p></div>
       <div class="in-art" aria-hidden="true"><div class="in-orbit"></div><span class="in-formula">y = x²</span><span class="in-pi">π</span><span class="in-sqrt">√</span><span class="in-spark">✧</span></div>
     </header>
-    <noscript><p>${esc(UI[lang].noJs)}</p></noscript>
+    <noscript><p>${esc(UI[lang].noJs)} <a href="${relDir(d, homeDir(lang))}">${esc(UI[lang].home)}</a></p></noscript>
     <div id="insight-app" data-bank="${relDir(d, teachersDir(lang))}bank/" data-api="${esc(API_URL)}"></div>
   </article>`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: copy.name + ' | ' + site.name,

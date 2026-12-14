@@ -5,9 +5,9 @@
   if (!app) return;
   const vi = document.documentElement.lang === 'vi';
   const copy = vi ? {
-    plan: 'Bài luyện của bạn', grade: 'Lớp', chooseGrade: 'Chọn lớp', topic: 'Chủ đề', any: 'Insight chọn cho bạn',
-    goal: 'Mục tiêu hôm nay', goals: ['Củng cố', 'Học đều', 'Thử thách'],
-    goalNotes: ['Ôn kiến thức nền', 'Luyện vừa sức', 'Thử bài khó hơn'],
+    plan: 'Bài luyện của bạn', grade: 'Lớp', chooseGrade: 'Chọn lớp', topic: 'Chủ đề', any: 'Gợi ý cho bạn', missing: 'Hãy chọn lớp để bắt đầu.',
+    goal: 'Mục tiêu hôm nay', goals: ['Ôn lại', 'Luyện tập', 'Thử sức'],
+    goalNotes: ['Nhớ lại kiến thức', 'Bài vừa sức', 'Bài khó hơn'],
     length: 'Số câu', start: (n) => n ? 'Luyện ' + n + ' câu' : 'Bắt đầu luyện',
     progress: 'Tiến độ của bạn', answered: 'Câu đã luyện', accuracy: 'Trả lời đúng',
     saved: 'Lưu trên thiết bị này.', suggested: 'Chủ đề nên ôn',
@@ -36,10 +36,10 @@
     review: 'Nên ôn lại', extend: 'Thử thêm một lượt để luyện vững hơn.',
     again: 'Luyện tiếp', reviewTopic: 'Ôn chủ đề này', history: 'Xem lại các câu'
   } : {
-    plan: 'Your practice', grade: 'Grade', chooseGrade: 'Choose a grade', topic: 'Topic', any: 'Let Insight choose',
-    goal: 'Today’s goal', goals: ['Review', 'Build confidence', 'Stretch'],
-    goalNotes: ['Refresh the basics', 'Practise at your pace', 'Try harder problems'],
-    length: 'Questions', start: (n) => n ? 'Start ' + n + (n === 1 ? ' question' : ' questions') : 'Start practice',
+    plan: 'Your practice', grade: 'Grade', chooseGrade: 'Choose', topic: 'Topic', any: 'Suggest a topic', missing: 'Choose your grade to start.',
+    goal: 'Today’s goal', goals: ['Review', 'Practise', 'Stretch'],
+    goalNotes: ['Revisit the basics', 'At your pace', 'Harder problems'],
+    length: 'Questions', start: (n) => n ? n + (n === 1 ? ' question' : ' questions') : 'Start practice',
     progress: 'Your progress', answered: 'Questions tried', accuracy: 'Correct answers',
     saved: 'Saved on this device.', suggested: 'Suggested review',
     loading: 'Loading practice…', retry: 'Try again', error: 'Practice could not load. Please try again.',
@@ -84,10 +84,11 @@
     '<div class="in-layout"><div class="in-stage">',
     '<form class="in-card" id="in-setup" aria-labelledby="in-plan"><h2 id="in-plan">' + copy.plan + '</h2>',
     '<fieldset id="in-fields"><div class="in-selects">',
-    '<label>' + copy.grade + '<span class="in-select"><select id="in-grade" disabled></select></span></label>',
-    '<label>' + copy.topic + '<span class="in-select"><select id="in-topic" disabled></select></span></label>',
+    '<label>' + copy.grade + '<span class="in-select"><select id="in-grade" aria-describedby="in-status" disabled></select></span></label>',
     '<label>' + copy.length + '<span class="in-select"><select id="in-length">' +
-      lengths.map((n) => '<option' + (n === 5 ? ' selected' : '') + '>' + n + '</option>').join('') + '</select></span></label></div>',
+      lengths.map((n) => '<option' + (n === 5 ? ' selected' : '') + '>' + n + '</option>').join('') + '</select></span></label>',
+    '<label class="in-topic-label">' + copy.topic + '<span class="in-select"><select id="in-topic" disabled></select></span></label></div>',
+    '<p id="in-topic-name" hidden></p>',
     '<fieldset class="in-goal"><legend>' + copy.goal + '</legend><div class="in-goals">',
     ...goals.map((goal, i) => '<label class="in-goal-choice"><input type="radio" name="goal" value="' + goal + '"><span><strong>' +
       copy.goals[i] + '</strong><small>' + copy.goalNotes[i] + '</small></span></label>'),
@@ -202,16 +203,24 @@
 
   function refreshSetup() {
     const n = count();
-    $('start').disabled = n === 0;
-    $('start').textContent = copy.start(n);
-    $('status').textContent = topicState && !n ? copy.empty : '';
+    $('start').disabled = n === 0 && (grade.disabled || !!grade.value);
+    $('topic-name').textContent = topic.value ? topic.selectedOptions[0].textContent : '';
+    $('topic-name').hidden = !topic.value;
+    const summary = n ? grade.selectedOptions[0].textContent + ' · ' + copy.start(n) : copy.empty;
+    $('status').textContent = topicState ? summary : copy.missing;
     refreshSuggestion();
   }
 
   function retryLoad(action) {
     $('status').textContent = copy.error;
     $('retry').hidden = false;
-    $('retry').onclick = action;
+    $('retry').onclick = async () => {
+      await action();
+      if (document.activeElement !== document.body) return;
+      if (!$('retry').hidden) $('retry').focus();
+      else if (!grade.value) grade.focus();
+      else if (!topic.disabled) topic.focus();
+    };
   }
 
   async function loadGrades() {
@@ -222,7 +231,8 @@
       const index = await getJSON('index.json');
       const grades = index.filter((row) => /^g(?:[1-9]|1[0-2])$/.test(row.id));
       grade.append(...grades.map((row) => new Option(row.name, row.id)));
-      grade.disabled = !grades.length;
+      if (!grades.length) throw new Error('No grades');
+      grade.disabled = false;
       const saved = profile.settings || {};
       grade.value = grades.some((row) => row.id === saved.grade) ? saved.grade : '';
       setup.elements.goal.value = goals.includes(saved.goal) ? saved.goal : 'steady';
@@ -234,6 +244,7 @@
   async function loadTopics(selected = '', key) {
     const ticket = ++topicLoad;
     topicState = null;
+    $('topic-name').hidden = true;
     topic.replaceChildren(new Option(copy.any, ''));
     $('retry').hidden = true;
     topic.disabled = $('start').disabled = true;
@@ -416,6 +427,12 @@
   }
 
   async function begin() {
+    if (!grade.value && !grade.disabled) {
+      $('status').textContent = copy.missing;
+      grade.focus();
+      grade.scrollIntoView({ block: 'center' });
+      return;
+    }
     if (!count() || $('fields').disabled) return;
     const settings = { grade: grade.value, topic: topic.value, topicKey: topicState.keys.get(topic.value),
       goal: setup.elements.goal.value, length: Number(length.value) };
@@ -468,7 +485,7 @@
   setup.onsubmit = (event) => { event.preventDefault(); begin(); };
   grade.onchange = () => loadTopics();
   topic.onchange = refreshSetup;
-  length.onchange = refreshSetup;
+  length.onchange = () => { if (topicState) refreshSetup(); };
   $('hint').onclick = () => tutor('hint');
   if (api) $('ai-feedback').onclick = () => tutor('feedback');
   window.lmShortAnswer.bind(answers);

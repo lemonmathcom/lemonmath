@@ -5,7 +5,7 @@
   const vi = document.documentElement.lang === 'vi';
   const T = vi ? {
     title: 'Bảng theo dõi của gia đình', lead: 'Xem kết quả từng con, giao bài và biết lúc nào con cần hỗ trợ.',
-    add: 'Thêm con', child: 'Chọn con', childName: 'Con', connect: 'Kết nối', code: 'Mã phụ huynh', remember: 'Ghi nhớ trên trình duyệt này',
+    add: 'Thêm con', child: 'Chọn con', childName: 'Con', connect: 'Kết nối', code: 'Mã phụ huynh (20 ký tự)', shared: 'Nếu dùng chung máy, hãy bỏ trống ô này.', remember: 'Ghi nhớ mã trên máy riêng',
     setup: 'Trên thiết bị của con, mở Hành trình học, lưu bằng mã học tập rồi chọn Tạo mã phụ huynh trong mục Bài bố mẹ giao.',
     journey: 'Mở Hành trình học', remove: 'Bỏ khỏi thiết bị này', refresh: 'Cập nhật', synced: 'Con đồng bộ lúc',
     load: 'Đang tải…', network: 'Chưa kết nối được. Hãy thử lại.', bad_parent_code: 'Nhập mã phụ huynh gồm 20 ký tự.',
@@ -86,7 +86,7 @@
     classStates: { submitted: 'Đã nộp', pending: 'Chưa nộp', overdue: 'Quá hạn', optional: 'Tự chọn' }
   } : {
     title: 'Family learning dashboard', lead: 'See each child’s results, assign work and find where they could use support.',
-    add: 'Add child', child: 'Choose a child', childName: 'Child', connect: 'Connect', code: 'Parent code', remember: 'Remember on this browser',
+    add: 'Add child', child: 'Choose a child', childName: 'Child', connect: 'Connect', code: 'Parent code (20 characters)', shared: 'Leave this unticked on a shared device.', remember: 'Remember the code on a private device',
     setup: 'On your child’s device, open My learning journey, save with a learning code and choose Create parent code under Work from your parents.',
     journey: 'Open My learning journey', remove: 'Remove from this device', refresh: 'Refresh', synced: 'Last synced by your child',
     load: 'Loading…', network: 'Could not connect. Please try again.', bad_parent_code: 'Enter the 20-character parent code.',
@@ -243,8 +243,9 @@
   function addForm() {
     if (!openAdd) return '';
     return `<form id="pa-connect" class="pa-form"><p>${T.setup} <a href="${esc(journal)}#jr-family">${T.journey}</a></p>
-      <label>${T.code}<input name="code" required maxlength="24" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
-      <label class="pa-check"><input name="remember" type="checkbox"> ${T.remember}</label>
+      <label>${T.code}<input name="code" required maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+      <label class="pa-check"><input name="remember" type="checkbox" aria-describedby="pa-shared"> ${T.remember}</label>
+      <small id="pa-shared">${T.shared}</small>
       <div class="pa-actions"><button class="btn" type="submit">${T.connect}</button>${current ? button('close-add', T.cancelEdit) : ''}</div></form>`;
   }
   function lessonOptions(index) {

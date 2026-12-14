@@ -112,8 +112,9 @@
     app.hidden = false;
     if (location.hash === '#tq-app') setTimeout(function () { app.scrollIntoView({ block: 'start' }); }, 0);   // "create a test now" links
     var mxRow = function (k) { return '<tr' + (k === 'tl' ? ' class="tq-tl" hidden' : '') + '><th>' + T[k] + '</th>' + LV.concat(['*']).map(function (l) { return '<td><input type="number" min="0" max="60" value="0" inputmode="numeric" data-mk="' + k + '" data-ml="' + l + '" aria-label="' + esc(T[k] + ' · ' + (l === '*' ? T.mxAny : T.lvN[l])) + '"><small data-mh="' + k + l + '"></small></td>'; }).join('') + '</tr>'; };
-    app.innerHTML = '<h2>' + T.tqH + '</h2><p>' + T.tqLead(+app.getAttribute('data-total') || 0, +app.getAttribute('data-nh') || 0) + '</p>' +
-      '<div class="tool-row"><label>' + T.grade + ' <select id="tq-grade"><option value="">' + T.pick + '</option></select></label></div>' +
+    app.innerHTML = '<h2>' + T.tqH + '</h2>' +
+      '<div class="tool-row"><label class="grow">' + T.grade + ' <select id="tq-grade"><option value="">' + T.pick + '</option></select></label></div>' +
+      '<p class="tool-mini" id="tq-intro">' + T.tqLead(+app.getAttribute('data-total') || 0, +app.getAttribute('data-nh') || 0) + '</p>' +
       '<fieldset id="tq-lessons" class="tool-set" hidden><legend>' + T.lessons + '</legend><p class="tool-mini"><button type="button" class="tool-link" id="tq-all">' + T.all + '</button> · <button type="button" class="tool-link" id="tq-none">' + T.none + '</button></p><div id="tq-tree"></div></fieldset>' +
       '<fieldset id="tq-opts" class="tool-set" hidden><legend>' + T.count + '</legend><div class="tool-row">' +
       KINDS.map(function (k, i) { return '<label' + (k === 'tl' ? ' class="tq-tl" hidden' : '') + '>' + T[k] + ' <input type="number" id="tq-n-' + k + '" min="0" max="60" value="' + [10, 0, 0, 0][i] + '" inputmode="numeric"> <small id="tq-h-' + k + '"></small></label>'; }).join('') + '</div>' +
@@ -245,6 +246,7 @@
       });
     });
     gradeSel.addEventListener('change', function () {
+      $('#tq-intro').hidden = !!gradeSel.value;
       var id = gradeSel.value; bank = null; out.hidden = true; out.innerHTML = ''; msg.textContent = ''; pmsg.textContent = '';
       $('#tq-lessons').hidden = $('#tq-opts').hidden = $('#tq-way').hidden = $('#tq-ver').hidden = !id;
       if (!id) return;
