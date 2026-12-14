@@ -627,8 +627,8 @@
       "Reading a chart scale"
     ],
     "teach": [
-      "Chỉ vào hai mốc đã ghi số. Đếm khoảng trống giữa các vạch rồi tính giá trị mỗi khoảng. Cho học sinh dùng cạnh giấy dóng từ đầu thanh đến trục.",
-      "Point to the labelled marks. Count spaces between the marks and calculate one step. Use the edge of a sheet to line up the end of the bar with the scale."
+      "Dùng dây có 6 nút cách đều. Gắn thẻ 20 và 50 ở hai đầu. Cho học sinh lần tay qua 5 khoảng, chia 30 hạt vào 5 cốc rồi giải thích giá trị tại mỗi nút.",
+      "Tie 6 equally spaced knots in a cord. Label the ends 20 and 50. Trace the 5 gaps, share 30 counters equally among 5 cups and explain the value at each knot."
     ],
     "home": [
       "Mốc đầu là bao nhiêu? Mỗi bước làm giá trị tăng bao nhiêu?",
@@ -657,8 +657,8 @@
       },
       {
         "q": [
-          "Thang từ 20 đến 50 chia 5 khoảng đều. Thanh kết thúc sau 2 khoảng tính từ 20. Đọc giá trị.",
-          "A scale from 20 to 50 has 5 equal intervals. Read the value 2 intervals after 20 at the end of the bar."
+          "Thang từ 20 đến 50 có 5 khoảng bằng nhau. Đầu bên phải của thanh cách mốc 20 đúng 2 khoảng. Đó là giá trị nào?",
+          "The scale from 20 to 50 has 5 equal intervals. The right end of the bar is 2 intervals to the right of 20. What value does it show?"
         ],
         "choices": [
           "32",
@@ -666,24 +666,34 @@
           "12"
         ],
         "why": [
-          "Một bước là 30 ÷ 5 = 6. Hai bước từ 20 đến 20 + 12 = 32.",
-          "One step is 30 ÷ 5 = 6. Two steps take you from 20 to 20 + 12 = 32."
+          "Mỗi khoảng là (50 − 20) ÷ 5 = 6. Sau 2 khoảng, giá trị tăng 12 nên đầu thanh ở 20 + 12 = 32.",
+          "One interval is (50 − 20) ÷ 5 = 6. Two intervals add 12, so the bar ends at 20 + 12 = 32."
         ],
-        "chart": "scale:20:50:5:2"
+        "chart": "scale:20:50:5:2",
+        "feedback": [
+          [
+            "Đặt ngón tay ở 20 rồi đi đến 26. Em đã đi qua bao nhiêu khoảng? So với yêu cầu của đề.",
+            "Start at 20 and move to 26. How many intervals did you cross? Compare that with the question."
+          ],
+          [
+            "12 nằm trong hay ngoài thang từ 20 đến 50? Hãy phân biệt số tăng thêm và giá trị ở đầu thanh.",
+            "Is 12 on the scale from 20 to 50? Distinguish the increase from the reading at the end of the bar."
+          ]
+        ]
       },
       {
         "q": [
-          "Thang số sách từ 100 đến 140 chia 4 khoảng đều. Thanh kết thúc sau 3 khoảng tính từ 100. Có bao nhiêu cuốn?",
-          "A scale for books runs from 100 to 140 in 4 equal intervals. The bar ends 3 intervals after 100. How many books are there?"
+          "Biểu đồ số sách của một lớp có thang từ 100 đến 140, chia thành 4 khoảng bằng nhau. Đầu bên phải của thanh cách mốc 100 đúng 3 khoảng. Lớp có bao nhiêu cuốn sách?",
+          "A chart shows the number of books in a class. Its scale runs from 100 to 140 in 4 equal intervals. The bar ends 3 intervals to the right of 100. How many books does the class have?"
         ],
         "choices": [
           "130",
           "120",
-          "30"
+          "124"
         ],
         "why": [
-          "Mỗi khoảng ứng với 10 cuốn. Từ 100 đi thêm 30 là 130 cuốn.",
-          "Each interval means 10 books. Add 30 to 100 to get 130 books."
+          "Mỗi khoảng ứng với (140 − 100) ÷ 4 = 10 cuốn. Tính từ trái được 100 + 3 × 10 = 130 cuốn. Từ phải cũng được 140 − 10 = 130 cuốn.",
+          "Each interval represents (140 − 100) ÷ 4 = 10 books. Count from the left to get 100 + 3 × 10 = 130 books, or from the right to get 140 − 10 = 130."
         ],
         "chart": "scale:100:140:4:3"
       }
@@ -697,8 +707,8 @@
       "When a chart axis is truncated"
     ],
     "teach": [
-      "Đặt bảng số cạnh biểu đồ. Cho hai nhóm tính tỉ số chiều cao nhìn thấy và tỉ số số liệu. Vẽ lại từ 0 để kiểm tra điều gì thay đổi.",
-      "Place the data table beside the chart. Compare the ratio of visible heights with the ratio of actual values. Redraw from zero to see what changes."
+      "Làm hai dải dài 100 và 110 đơn vị, đặt chung gốc. Che 90 đơn vị đầu ở cả hai rồi lần tay dọc phần còn lại. So tỉ số phần lộ ra với tỉ số ban đầu.",
+      "Align two strips 100 and 110 units long. Cover the first 90 units of each. Trace the exposed lengths and compare their ratio with the original ratio."
     ],
     "home": [
       "Nếu thay mốc bắt đầu, số liệu nào trong bảng sẽ thay đổi?",
@@ -727,8 +737,8 @@
       },
       {
         "q": [
-          "Với mốc 90, hãy chọn tỉ số chiều cao nhìn thấy B/A rồi so với tỉ số số liệu.",
-          "With a baseline of 90, select the visible height ratio B/A and compare it with the actual ratio."
+          "Trục đứng bắt đầu ở 90. Chọn tỉ số chiều cao nhìn thấy của cột B so với cột A. Tỉ số hai giá trị B/A có bằng tỉ số này không?",
+          "The vertical axis starts at 90. Select the visible height of B divided by the visible height of A. Is the ratio of the actual values B/A the same?"
         ],
         "choices": [
           "2",
@@ -736,26 +746,36 @@
           "10"
         ],
         "why": [
-          "Chiều cao tính từ 90 là 20 và 10, tỉ số 2. Số liệu có tỉ số 110/100 = 11/10.",
-          "From 90 the heights are 20 and 10, a ratio of 2. The actual ratio is 110/100 = 11/10."
+          "Từ mốc 90, A cao 100 − 90 = 10 đơn vị và B cao 110 − 90 = 20 đơn vị. Tỉ số chiều cao là 20/10 = 2, còn tỉ số số liệu là 110/100 = 11/10.",
+          "Above 90, A spans 100 − 90 = 10 units and B spans 110 − 90 = 20. The height ratio is 20/10 = 2, while the data ratio is 110/100 = 11/10."
         ],
-        "chart": "bars:90:100:110"
+        "chart": "bars:90:100:110",
+        "feedback": [
+          [
+            "11/10 so sánh hai số nào? Thử đặt ngón tay ở mốc 90 và tìm phần của từng cột nằm phía trên mốc đó.",
+            "Which two numbers does 11/10 compare? Start at 90 and find how far each bar extends above that mark."
+          ],
+          [
+            "Hãy ghi chiều cao nhìn thấy của từng cột. Muốn biết B cao gấp mấy lần A, em cần tính hiệu hay thương?",
+            "Write the two visible heights. To find how many times as tall B is as A, should you subtract or divide?"
+          ]
+        ]
       },
       {
         "q": [
-          "Biểu đồ số sách bắt đầu ở 30. Chọn tỉ số chiều cao nhìn thấy B/A. Có thể dùng tỉ số này để so sánh số sách không? Giải thích.",
-          "The books chart starts at 30. Select the visible height ratio B/A. Can we use this ratio to compare the numbers of books? Explain."
+          "Trục đứng của biểu đồ số sách bắt đầu ở 30. Chọn tỉ số chiều cao nhìn thấy B/A. Số sách của B có gấp đúng từng ấy lần số sách của A không? Dùng số liệu để giải thích.",
+          "The vertical axis of the book chart starts at 30. Select the visible height ratio B/A. Is the ratio of book counts B/A the same? Use the data to explain."
         ],
         "choices": [
-          "3",
-          "9/7",
-          "10"
+          "5/2",
+          "5/4",
+          "9"
         ],
         "why": [
-          "Hai chiều cao là 15 và 5 nên tỉ số là 3. Số sách có tỉ số 45/35 = 9/7. Dùng chiều cao sẽ phóng đại sự khác biệt.",
-          "Heights of 15 and 5 give 3. The book counts give 45/35 = 9/7. Using heights overstates the difference."
+          "Từ mốc 30, tỉ số chiều cao là (45 − 30)/(36 − 30) = 15/6 = 5/2. Tỉ số số sách chỉ là 45/36 = 5/4. B có nhiều sách hơn A nhưng chiều cao phóng đại tỉ lệ này.",
+          "Above 30, the visible height ratio is (45 − 30)/(36 − 30) = 15/6 = 5/2. The book count ratio is only 45/36 = 5/4. B has more books, but the bars exaggerate the ratio."
         ],
-        "chart": "bars:30:35:45"
+        "chart": "bars:30:36:45"
       }
     ]
   },
@@ -767,8 +787,8 @@
       "Keeping equations equivalent"
     ],
     "teach": [
-      "Yêu cầu ghi phép tính ở cả hai vế trên mỗi dòng. Đổi vở để kiểm tra bằng cách thay nghiệm vào phương trình ban đầu.",
-      "Write the operation on each side at every step. Swap papers and substitute the solution into the original equation."
+      "Dùng bốn túi giống nhau, mỗi túi có x hạt. Lấy đi tổng cộng 3 hạt thì còn 21 hạt. Đặt lại 3 hạt rồi chia đều vào 4 túi. Ghi mỗi phép tính ở cả hai vế và thử lại.",
+      "Four bags each hold x counters. Removing 3 counters in total leaves 21. Put the 3 back and share equally among the 4 bags. Show each operation on both sides and check."
     ],
     "home": [
       "Con đã làm cùng một phép tính gì ở hai vế? Khi thay lại, mỗi vế bằng mấy?",
@@ -805,14 +825,24 @@
           "9/2"
         ],
         "why": [
-          "Cộng 3 ở hai vế rồi chia cả hai cho 4. Ta có x = 6 và 4 × 6 − 3 = 21.",
-          "Add 3 to both sides and divide both by 4. Then x = 6 and 4 × 6 − 3 = 21."
+          "Cộng 3 vào hai vế được 4x = 24. Chia cả hai vế cho 4 được x = 6. Thay lại, 4 × 6 − 3 = 21.",
+          "Add 3 to both sides to get 4x = 24. Divide both sides by 4 to get x = 6. Check that 4 × 6 − 3 = 21."
+        ],
+        "feedback": [
+          [
+            "Sau khi cộng 3 vào hai vế, bên trái là x hay 4x? Thử thay số em chọn vào phương trình ban đầu.",
+            "After adding 3 to both sides, is the left side x or 4x? Try your choice in the original equation."
+          ],
+          [
+            "Thay 9/2 vào 4x − 3 rồi so với 21. Phép tính nào sẽ triệt tiêu −3 nếu em làm ở cả hai vế?",
+            "Substitute 9/2 in 4x − 3 and compare with 21. Which operation on both sides would cancel the −3?"
+          ]
         ]
       },
       {
         "q": [
-          "26 − 3x = 5. Tìm x và kiểm tra dấu của nghiệm bằng cách thay lại.",
-          "Solve 26 − 3x = 5. Check the sign of the solution by substitution."
+          "Giải phương trình 26 − 3x = 5. Ghi phép toán thực hiện ở cả hai vế và thay nghiệm vào phương trình ban đầu để kiểm tra.",
+          "Solve 26 − 3x = 5. Show the operation on both sides at each step, then check by substituting into the original equation."
         ],
         "choices": [
           "7",
@@ -834,8 +864,8 @@
       "Finding a whole-number threshold"
     ],
     "teach": [
-      "Lập bảng chi phí hai gói ở ba số nguyên liên tiếp quanh điểm bằng giá. Hỏi vì sao bằng giá chưa thỏa đề.",
-      "Tabulate both costs for three consecutive integers around the tie. Ask why equal prices do not qualify."
+      "Xếp 12 khối cho A, chưa có khối nào cho B. Mỗi lượt thêm 2 khối vào A và 5 khối vào B. Tìm lúc hai hàng bằng nhau rồi tiếp tục một lượt. Giải thích vì sao A chưa rẻ hơn ở mọi lượt trước.",
+      "Start A with 12 blocks and B with none. Add 2 to A and 5 to B each turn. Find the tie and take one more turn. Explain why A could not have been cheaper earlier."
     ],
     "home": [
       "Con hãy thử số ngay trước đáp án. Vì sao số đó chưa đạt?",
@@ -863,8 +893,8 @@
       },
       {
         "q": [
-          "A = 12 + 2x, B = 5x. Tìm số nguyên không âm nhỏ nhất để A < B. Kiểm tra số liền trước.",
-          "A = 12 + 2x and B = 5x. Find the least nonnegative integer for which A < B. Check the preceding integer."
+          "Hai gói có chi phí A = 12 + 2x và B = 5x. Tìm số nguyên không âm x nhỏ nhất để A < B. So sánh hai chi phí tại x và x − 1.",
+          "Two plans cost A = 12 + 2x and B = 5x. Find the least nonnegative integer x for which A < B. Compare the costs at x and x − 1."
         ],
         "choices": [
           "5",
@@ -872,23 +902,33 @@
           "3"
         ],
         "why": [
-          "12 < 3x nên x > 4. Tại 4 cả hai là 20. Tại 5, 22 < 25.",
-          "12 < 3x gives x > 4. At 4 both are 20. At 5 we have 22 < 25."
+          "12 + 2x < 5x tương đương 12 < 3x, tức x > 4. Tại 4, cả hai là 20. Tại 5, A là 22 và B là 25. Vậy 5 là số nguyên nhỏ nhất thỏa mãn.",
+          "12 + 2x < 5x gives 12 < 3x, so x > 4. At 4 both cost 20. At 5, A costs 22 and B costs 25. Thus 5 is the least integer that works."
+        ],
+        "feedback": [
+          [
+            "Thay 4 vào cả hai công thức. Nếu hai giá bằng nhau thì có thỏa điều kiện “rẻ hơn” không?",
+            "Substitute 4 into both formulas. Does a tie meet the condition “cheaper”?"
+          ],
+          [
+            "Tính riêng A và B khi x = 3. Gói nào có giá thấp hơn? Đề yêu cầu gói nào rẻ hơn?",
+            "Calculate A and B separately at x = 3. Which costs less? Which one does the question require to be cheaper?"
+          ]
         ]
       },
       {
         "q": [
-          "Gọi x phút tròn. Gói A thu 60 000 đồng cộng 1 000 đồng mỗi phút. B chỉ thu 2 500 đồng mỗi phút. Ít nhất mấy phút để A rẻ hơn B? So sánh cả phút liền trước.",
-          "For x whole minutes plan A charges 60 000 dong plus 1 000 per minute. B charges only 2 500 per minute. When is A first cheaper? Compare the previous minute too."
+          "Gói A có phí cố định 61 000 đồng cộng 1 000 đồng mỗi phút. Gói B chỉ tính 2 500 đồng mỗi phút. Với số phút nguyên không âm, từ bao nhiêu phút thì A rẻ hơn B? Tính giá cả hai gói ở số phút đó và ở số phút liền trước.",
+          "Plan A costs 61 000 dong plus 1 000 dong per minute. Plan B costs only 2 500 dong per minute. For whole numbers of minutes, when is A first cheaper than B? Calculate both costs at that number of minutes and one minute earlier."
         ],
         "choices": [
           "41",
           "40",
-          "39"
+          "42"
         ],
         "why": [
-          "60 000 < 1 500x nên x > 40. Ở 40 phút cả hai tốn 100 000 đồng. Ở 41 phút A tốn 101 000, B tốn 102 500 đồng.",
-          "60 000 < 1 500x gives x > 40. At 40 both cost 100 000 dong. At 41 the costs are 101 000 and 102 500 dong."
+          "61 000 + 1 000x < 2 500x khi x > 61 000/1 500 = 40⅔. Ở 40 phút, A là 101 000 đồng, B là 100 000 đồng. Ở 41 phút, A là 102 000 đồng, B là 102 500 đồng. Vậy cần ít nhất 41 phút.",
+          "61 000 + 1 000x < 2 500x gives x > 61 000/1 500 = 40⅔. At 40 minutes A costs 101 000 dong and B costs 100 000 dong. At 41 minutes A costs 102 000 dong and B costs 102 500 dong. Thus 41 is the minimum."
         ]
       }
     ]

@@ -55,7 +55,15 @@ function practiceLab(skill,t) {
     S09: [10,t('Số ô thêm','Extra cells'),
       t('Mỗi bảng có 100 ô và đã tô 7 hàng. Thêm ô vào bảng bên trái để được 0,75. Lúc nào hai bảng có số ô đã tô bằng nhau?','Each grid has 100 cells with 7 rows shaded. Add cells on the left to reach 0.75. When do the shaded counts match?')],
     S10: [5,t('Số phần giảm','Parts off'),
-      t('Cả thanh là 120 000 đồng, chia 5 phần bằng nhau. Gạch từng phần cho tới khi mức giảm là 20%. Mỗi phần ứng với bao nhiêu đồng?','The bar represents 120 000 dong in 5 equal parts. Cross out parts until the discount is 20%. How much is each part worth?')]
+      t('Cả thanh là 120 000 đồng, chia 5 phần bằng nhau. Gạch từng phần cho tới khi mức giảm là 20%. Mỗi phần ứng với bao nhiêu đồng?','The bar represents 120 000 dong in 5 equal parts. Cross out parts until the discount is 20%. How much is each part worth?')],
+    S16: [5,t('Số khoảng','Intervals'),
+      t('Bắt đầu ở 20. Dự đoán mỗi bước tăng bao nhiêu, rồi đưa mũi tên qua từng khoảng đến đầu thanh.','Start at 20. Predict the size of one step, then move the arrow one interval at a time to the end of the bar.')],
+    S17: [3,t('Mốc đầu trục','Baseline'),
+      t('Đổi mốc đầu từ 0 qua 50, 80 và 90. So chiều cao hai cột sau mỗi lần đổi. Hai giá trị trong bảng có đổi không?','Move the baseline from 0 to 50, 80 and 90. Compare the bar heights each time. Do the two values in the table change?')],
+    S20: [3,t('Bước giải','Solution step'),
+      t('Trước mỗi bước, dự đoán phép toán cần làm ở cả hai vế. Ở bước cuối, thay x vào phương trình ban đầu.','Before each step, predict the operation to apply to both sides. The last step checks the solution.')],
+    S21: [8,t('Giá trị x','Value of x'),
+      t('Tăng x từ 0. So chi phí A, B ở từng bước. Tìm lần đầu A rẻ hơn và kiểm tra lại bước trước.','Increase x from 0. Compare the two costs each time. Find the first time A is cheaper, then check the previous step.')]
   };
   const spec=specs[skill.id];
   if (!spec) return '';
@@ -92,6 +100,7 @@ function render(lang, lessonUrl) {
     S09:t('Nêu giá trị từng hàng hoặc dùng cùng một đơn vị để so sánh.','Compare place values or use a common unit.'),
     S10:t('Nêu cả khoản tiết kiệm và số tiền trả.','State both the saving and the final price.'),
     S16:t('Ghi mốc đầu và giá trị mỗi khoảng.','Give the starting value and step size.'),
+    S17:t('Ghi rõ đại lượng nào ở tử và ở mẫu của mỗi tỉ số.','Identify the numerator and denominator of each ratio.'),
     S20:t('Ghi phép tính ở cả hai vế.','Show the operation on both sides.'),
     S21:t('Giải bất phương trình rồi kiểm tra hai giá trị liên tiếp.','Solve the inequality and check consecutive values.')
   };
@@ -104,7 +113,7 @@ function render(lang, lessonUrl) {
       const order = [[0,1,2],[1,0,2],[1,2,0]][[1,2,0,0,2,1,2,1,0,1,0,2,2,2,1,0,1,0,1,0,2,0,2,1,2,1,0,1,2,0,0,1,2,2,0,1][3*i+j]];
       const choices = order.map(m=>`<label><input type="radio" name="${id}" value="${m}"${s.id==='S09' ? ' aria-label="'+signName[q.choices[m]]+'"' : ''}${q.feedback && m ? ' data-feedback="'+esc(q.feedback[m-1][l])+'"' : ''} required> <span>${esc(q.choices[m])}</span></label>`).join('');
       return `<details class="c-task" id="${id}"><summary>${stage}</summary>
-        <div class="c-printable"><h3 class="c-paper">Lemonmath 1.2 · ${head} · ${stage}</h3>
+        <div class="c-printable"><h3 class="c-paper">Lemonmath 1.3 · ${head} · ${stage}</h3>
         <fieldset><legend${q.q[l].includes('□') ? ' aria-label="'+esc(q.q[l].replace('□',t('ô trống','blank')))+'"' : ''}>${esc(q.q[l])}</legend>${diagram(q.chart,t)}
         <div class="c-options">${choices}</div></fieldset>
         <p>${t('Giải thích bằng lời, phép tính hoặc hình vẽ.','Explain with words, working or a drawing.')} ${reason[s.id]||''}</p>
@@ -118,7 +127,7 @@ function render(lang, lessonUrl) {
     const keys = s.items.map((q,j)=>`<li><b>${'ABC'[j]} · ${esc(q.choices[0])}</b> — ${esc(q.why[l])}</li>`).join('');
     return `<section id="${s.id}" tabindex="-1"><h2>${head}</h2>${items}
       <details class="c-guide"><summary>${guide}</summary><div class="c-printable">
-      <h3 class="c-paper">1.2 · ${head} · ${guide}</h3>
+      <h3 class="c-paper">1.3 · ${head} · ${guide}</h3>
       <p>${t('Cho làm A độc lập trong 3 phút. Dùng 7 phút cho B. Sau 9–11 ngày, cho làm C trong 3 phút, không gợi ý.','Allow 3 minutes for A alone. Spend 7 minutes on B. After 9–11 days allow 3 minutes for C without hints.')}</p>
       <p>${s.teach[l]}</p><p><b>${t('Gợi ý khi luyện','Practice hint')}</b> · ${s.hint[l]}</p>
       <ul>${keys}</ul><p>${t('Chấm riêng A và C. 0 điểm nếu sai, 1 nếu đúng nhưng chưa giải thích đủ, 2 nếu đúng và lập luận đủ như lời giải hoặc cách tương đương. Ghi riêng lượt thiếu, có trợ giúp hoặc đã thấy đáp án.','Score A and C separately. Give 0 for incorrect, 1 for correct with incomplete reasoning, 2 for correct with complete reasoning as above or an equivalent method. Flag missing, assisted or previously exposed attempts separately.')}</p>
@@ -127,7 +136,7 @@ function render(lang, lessonUrl) {
       <div class="c-end">${lessonUrl ? '<a href="'+lessonUrl(s)+'">'+t('Xem bài học','Open lesson')+'</a>':''}<a href="#c-top">↑ ${title}</a></div></section>`;
   };
   return {title,description:intro,body:`<article class="core12" id="c-top">
-    <small>LEMONMATH &nbsp; / &nbsp; ${t('THỬ NGHIỆM','PILOT')} &nbsp; 1.2</small>
+    <small>LEMONMATH &nbsp; / &nbsp; ${t('THỬ NGHIỆM','PILOT')} &nbsp; 1.3</small>
     <h1>${title}</h1><p>${intro}</p>
     <nav aria-label="${title}">${list}</nav>
     <aside>${t('Máy chỉ kiểm tra lựa chọn. Hãy trình bày cách làm trước khi xem kết quả. Khi đánh giá trên lớp, giáo viên in riêng từng phiếu và giữ lại C.','Only the selected answer is checked. Explain first. For classroom assessment, print separate tasks and hold C back.')}

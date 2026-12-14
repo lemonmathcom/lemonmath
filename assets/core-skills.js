@@ -72,6 +72,47 @@
         text=t('Gạch chéo · giảm ','Hatched · save ')+(20*n)+'% = '+price(n)+t(' đồng. Phần đặc · trả ',' dong. Solid · pay ')+price(5-n)+t(' đồng.',' dong.');
         break;
       }
+      case 'S16': {
+        const x=20+52*n;
+        html='<svg viewBox="0 0 300 88"><path d="M20 43H280" stroke="currentColor" stroke-width="2"/>'+
+          Array.from({length:6},(_,i)=>'<path d="M'+(20+52*i)+' 34v18" stroke="currentColor" stroke-width="2"/>'+
+            (i===0||i===5||i===n?'<text x="'+(20+52*i)+'" y="76" text-anchor="middle" fill="currentColor">'+(20+6*i)+'</text>':'')).join('')+
+          '<path d="M'+x+' 31l-8 -14h16z" fill="currentColor"/></svg>';
+        text=t('Số khoảng','Intervals')+' · '+n+'/5. 20 + '+n+' × 6 = '+(20+6*n)+'.';
+        break;
+      }
+      case 'S17': {
+        const start=[0,50,80,90][n],a=100-start,b=110-start;
+        html='<svg viewBox="0 0 300 160"><path d="M44 10V130H282" stroke="currentColor" fill="none"/>'+
+          '<text x="38" y="135" text-anchor="end" fill="currentColor">'+start+'</text>'+
+          [a,b].map((h,i)=>'<rect x="'+(74+i*109)+'" y="'+(130-h)+'" width="58" height="'+h+'" fill="currentColor"/>'+
+            '<text x="'+(103+i*109)+'" y="'+(123-h)+'" fill="currentColor" text-anchor="middle">'+(start+h)+'</text>'+
+            '<text x="'+(103+i*109)+'" y="151" fill="currentColor" text-anchor="middle">'+'AB'[i]+'</text>').join('')+'</svg>';
+        text=t('Mốc ','Baseline ')+start+t('. Chiều cao hiện ra','. Visible heights')+' · A = '+a+', B = '+b+'. '+
+          t('Tỉ số chiều cao','Height ratio')+' B/A = '+b+'/'+a+'. '+t('Số liệu','Data')+' · 110/100.';
+        break;
+      }
+      case 'S20': {
+        const steps=[
+          [t('Phương trình ban đầu','Original equation'),'4x − 3 = 21'],
+          [t('Cộng 3 vào hai vế','Add 3 to both sides'),'4x − 3 + 3 = 21 + 3','4x = 24'],
+          [t('Chia hai vế cho 4','Divide both sides by 4'),'4x ÷ 4 = 24 ÷ 4','x = 6'],
+          [t('Thay x = 6','Substitute x = 6'),'4 × 6 − 3 = 21','21 = 21']
+        ][n];
+        html=steps.slice(1).map(eq=>'<div class="c-eq">'+eq+'</div>').join('');
+        text=steps.join('. ')+'.';
+        break;
+      }
+      case 'S21': {
+        const cost=k=>[12+2*k,5*k];
+        const compare=k=>{
+          const [a,b]=cost(k);
+          return 'x = '+k+' · A = '+a+', B = '+b+'. '+(a===b?t('Bằng giá.','Equal cost.'):a<b?t('A rẻ hơn.','A costs less.'):t('B rẻ hơn.','B costs less.'));
+        };
+        html=cost(n).map((v,i)=>'<div class="c-cost"><b>'+'AB'[i]+'</b><div><i style="width:'+v*2.5+'%"></i></div><b>'+v+'</b></div>').join('');
+        text=compare(n)+(n?t(' Trước đó, ',' Previous, ')+compare(n-1):'');
+        break;
+      }
     }
     view.innerHTML=html;
     out.textContent=text;
