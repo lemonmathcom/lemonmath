@@ -280,6 +280,174 @@
    "chapter": "g9-solids",
    "vi": "Hình trụ, hình nón và hình cầu",
    "en": "Cylinders, cones and spheres"
+  },
+  {
+   "id": "g10-sets",
+   "grade": 10,
+   "chapter": "statements-sets",
+   "vi": "Mệnh đề và tập hợp",
+   "en": "Statements and sets"
+  },
+  {
+   "id": "g10-linear-inequalities",
+   "grade": 10,
+   "chapter": "linear-inequalities",
+   "vi": "Bất phương trình bậc nhất hai ẩn",
+   "en": "Linear inequalities in two variables"
+  },
+  {
+   "id": "g10-triangles",
+   "grade": 10,
+   "chapter": "triangle-relations",
+   "vi": "Hệ thức lượng trong tam giác",
+   "en": "Solving triangles"
+  },
+  {
+   "id": "g10-vectors",
+   "grade": 10,
+   "chapter": "vectors",
+   "vi": "Vectơ",
+   "en": "Vectors"
+  },
+  {
+   "id": "g10-statistics",
+   "grade": 10,
+   "chapter": "statistics",
+   "vi": "Số đặc trưng của mẫu số liệu",
+   "en": "Summary statistics"
+  },
+  {
+   "id": "g10-quadratics",
+   "grade": 10,
+   "chapter": "functions-quadratics",
+   "vi": "Hàm số bậc hai và tam thức bậc hai",
+   "en": "Quadratic functions"
+  },
+  {
+   "id": "g10-plane-coordinates",
+   "grade": 10,
+   "chapter": "coordinate-geometry",
+   "vi": "Toạ độ trong mặt phẳng",
+   "en": "Coordinate geometry in the plane"
+  },
+  {
+   "id": "g10-combinatorics",
+   "grade": 10,
+   "chapter": "combinatorics",
+   "vi": "Đại số tổ hợp",
+   "en": "Counting and combinatorics"
+  },
+  {
+   "id": "g10-probability",
+   "grade": 10,
+   "chapter": "probability",
+   "vi": "Xác suất cổ điển",
+   "en": "Classical probability"
+  },
+  {
+   "id": "g11-trigonometry",
+   "grade": 11,
+   "chapter": "trig-functions",
+   "vi": "Lượng giác",
+   "en": "Trigonometry"
+  },
+  {
+   "id": "g11-sequences",
+   "grade": 11,
+   "chapter": "sequences",
+   "vi": "Dãy số, cấp số cộng và cấp số nhân",
+   "en": "Sequences and progressions"
+  },
+  {
+   "id": "g11-grouped-data",
+   "grade": 11,
+   "chapter": "grouped-central",
+   "vi": "Mẫu số liệu ghép nhóm: số đo xu thế trung tâm",
+   "en": "Grouped data: measures of centre"
+  },
+  {
+   "id": "g11-parallel-space",
+   "grade": 11,
+   "chapter": "parallel-space",
+   "vi": "Quan hệ song song trong không gian",
+   "en": "Parallel lines and planes in space"
+  },
+  {
+   "id": "g11-limits",
+   "grade": 11,
+   "chapter": "limits",
+   "vi": "Giới hạn và hàm số liên tục",
+   "en": "Limits and continuity"
+  },
+  {
+   "id": "g11-exp-log",
+   "grade": 11,
+   "chapter": "exp-log",
+   "vi": "Hàm số mũ và hàm số lôgarit",
+   "en": "Exponentials and logarithms"
+  },
+  {
+   "id": "g11-derivatives",
+   "grade": 11,
+   "chapter": "derivatives",
+   "vi": "Đạo hàm",
+   "en": "Derivatives"
+  },
+  {
+   "id": "g11-perpendicular-space",
+   "grade": 11,
+   "chapter": "perpendicular-space",
+   "vi": "Quan hệ vuông góc: góc, khoảng cách, thể tích",
+   "en": "Perpendicularity, angles, distances and volumes"
+  },
+  {
+   "id": "g11-probability-rules",
+   "grade": 11,
+   "chapter": "probability-rules",
+   "vi": "Quy tắc tính xác suất",
+   "en": "Probability rules"
+  },
+  {
+   "id": "g12-function-analysis",
+   "grade": 12,
+   "chapter": "derivative-applications",
+   "vi": "Ứng dụng đạo hàm khảo sát hàm số",
+   "en": "Curve sketching with derivatives"
+  },
+  {
+   "id": "g12-space-vectors",
+   "grade": 12,
+   "chapter": "vectors-space",
+   "vi": "Vectơ và hệ trục toạ độ trong không gian",
+   "en": "Vectors in space"
+  },
+  {
+   "id": "g12-grouped-spread",
+   "grade": 12,
+   "chapter": "grouped-spread",
+   "vi": "Mẫu số liệu ghép nhóm: số đo độ phân tán",
+   "en": "Grouped data: measures of spread"
+  },
+  {
+   "id": "g12-integrals",
+   "grade": 12,
+   "chapter": "integrals",
+   "vi": "Nguyên hàm và tích phân",
+   "en": "Integration"
+  },
+  {
+   "id": "g12-space-coordinates",
+   "grade": 12,
+   "chapter": "coordinates-space",
+   "vi": "Phương pháp toạ độ trong không gian",
+   "en": "Coordinate geometry in space"
+  },
+  {
+   "id": "g12-conditional-probability",
+   "grade": 12,
+   "chapter": "conditional-probability",
+   "vi": "Xác suất có điều kiện",
+   "en": "Conditional probability"
   }
  ]
 }
