@@ -31,9 +31,7 @@ module.exports = function ({ int, pick, f, numeric }) {
     const a = int(r, 1, 9), b = int(r, 2, 7), k = int(r, 1, 5), value = (2 * b + 1) * k;
     const m = 4 * b * k, n = (2 * b - 1) * k;
     return numeric('Ghép một giới hạn cần liên hợp với một giới hạn cần phân tích nhân tử',
-      `Cho $f(x)=\\begin{cases}
-      m\\dfrac{\\sqrt{${b*b}+x-${a}}-${b}}{x-${a}}+n & ${a-b*b}\\le x\\lt ${a},\\\\ ${value} & x=${a},\\\\ \\dfrac{(x-${a})^2+m(x-${a})}{x-${a}}-n & x\\gt ${a}.
-      \\end{cases}$ Nếu $f$ liên tục tại $x=${a}$, tính $m+n$.`,
+      `Cho $f(x)=\\begin{cases}m\\dfrac{\\sqrt{${b*b}+x-${a}}-${b}}{x-${a}}+n & ${a-b*b}\\le x\\lt ${a},\\\\ ${value} & x=${a},\\\\ \\dfrac{(x-${a})^2+m(x-${a})}{x-${a}}-n & x\\gt ${a}.\\end{cases}$ Nếu $f$ liên tục tại $x=${a}$, tính $m+n$.`,
       m + n,
       `Nhân liên hợp ở nhánh trái cho giới hạn $m/${2*b}+n$. Rút gọn nhánh phải còn $x-${a}+m-n$, có giới hạn $m-n$. Cả hai phải bằng $${value}$. Cộng hai phương trình được $(1+1/${2*b})m=${2*value}$, suy ra $m=${m}$ và $n=${n}$. Vậy $m+n=${m+n}$.`,
       [m, n, value]);

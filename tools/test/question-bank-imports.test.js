@@ -107,3 +107,27 @@ test('multi-digit upper limits and Newton binomial coefficients survive import',
   }
   assert.equal(q.answer, String(coefficients[9]));
 });
+
+test('imported questions retain signs, data rows and adjacent formulas', () => {
+  for (const bank of [archive, worksheets, materials]) {
+    for (const q of bank.questions) {
+      const ref = q.code + '#' + q.anchor;
+      for (const text of [q.prompt, q.solution, q.answer, ...q.options]) {
+        assert.equal((text.match(/\$/g) || []).length % 2, 0, ref);
+        assert.doesNotMatch(text, /\\begin\{array\}\{[^{}]*\}\s*\\end/, ref);
+        if (bank !== materials) assert.doesNotMatch(text, /\$\$/, ref);
+      }
+    }
+  }
+  const outline = require('../../data/question-bank-decuong.json');
+  const item = (bank, id) => bank.questions.find(q => q.code + '#' + q.anchor === id);
+  assert.equal(item(outline, 'tqcjdi#cau-1').options[0], '$-2$');
+  const orders = item(archive, '3xxdns#cau-sa-596-13');
+  const values = orders.prompt.match(/\d+/g).map(Number);
+  assert.equal(values.length, 12);
+  assert.equal(values.reduce((a, b) => a + b, 0) / values.length, +orders.answer);
+  const cables = Array.from({ length: 21 }, (_, i) => 0.8 + (5 - 0.8) * ((i - 10) / 10) ** 2);
+  const total = 2 * 1.05 * cables.reduce((a, b) => a + b, 0);
+  assert.equal(total.toFixed(1).replace('.', ','), item(archive, 'x4gwri#cau-sa-842-2').answer);
+  assert.equal(item(archive, '6il34c#cau-tf-73-5').answer, 'TFFF');
+});

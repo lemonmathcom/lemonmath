@@ -15575,7 +15575,7 @@
     "1",
     "0",
     "-3",
-    "- (-12)"
+    "$-(-12)$"
    ],
    "answer": "C",
    "solution": "-3 < 0 là số nguyên âm; 1 và - (-12) = 12 là số dương, 0 không âm.",
@@ -24223,7 +24223,7 @@
    "options": [
     "$4 \\cdot 5 \\cdot 7$",
     "$2^2 \\cdot 5 \\cdot 7$",
-    "$2 \\cdot 2 \\cdot 5 \\cdot 7$",
+    "$2\\cdot 5^2\\cdot 7$",
     "$2 \\cdot 70$"
    ],
    "answer": "B",
@@ -26804,8 +26804,8 @@
    "variant": false,
    "prompt": "Biết x và y là hai đại lượng tỉ lệ thuận và khi x = 2 thì y = - 4. Hệ số tỉ lệ a trong công thức y = ax là:",
    "options": [
-    "- 2",
-    "- 8",
+    "$-2$",
+    "$-8$",
     "2",
     "6"
    ],
