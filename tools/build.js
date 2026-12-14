@@ -549,7 +549,7 @@ function shell(o) {
     '<a class="skip" href="#main">' + esc(T.skip) + '</a>\n' +
     '<header class="topbar">\n' +
     '  <button id="menu-btn" class="icon-btn" type="button" aria-label="' + esc(o.side ? T.menu : T.openMenu) + '" aria-expanded="false" aria-controls="sidebar" hidden>☰</button>\n' +
-    '  <a class="brand" href="' + relDir(d, homeDir(lang)) + '">' + mascot({ cls: 'brand-mark' }) + '<span>Lemon<b>math</b></span></a>\n' +
+    '  <a class="brand" href="' + relDir(d, homeDir(lang)) + '" aria-label="Lemonmath – ' + esc(T.home) + '">' + mascot({ cls: 'brand-mark' }) + '<span>Lemon<b>math</b></span></a>\n' +
     '  <nav class="topnav" aria-label="' + esc(T.mainNav) + '">' + topLinks + '</nav>\n' +
     '  <div class="spacer"></div>\n' +
     '  <button id="search-btn" class="icon-btn" type="button" aria-label="' + esc(T.search) + '" aria-expanded="false" hidden>' + icon('search', 20) + '</button>\n' +
@@ -812,7 +812,7 @@ function homePage(lang) {
   const audienceLink = (dir, [title, task]) => '<a href="' + relDir(d, dir) + '"><strong>' + esc(title) +
     '</strong><span class="sr"> ' + esc(task) + '</span><b aria-hidden="true">→</b></a>';
   const body = '<div class="hero home-start"><div class="hero-text">' +
-    '<h1 class="sr">' + esc(T.h1) + '</h1><span class="home-title" aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) + '</span>' +
+    '<h1 class="sr">' + esc(T.h1) + '</h1><span class="home-title" aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) + '<span class="home-wordmark">Lemonmath</span></span>' +
     '<nav class="home-audiences" aria-label="' + esc(T.audiences) + '">' + audienceLink(insightDir(lang), T.studentLink) +
     audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) + '</nav></div>' +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +

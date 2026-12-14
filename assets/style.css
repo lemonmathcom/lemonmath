@@ -1801,6 +1801,7 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 .home-start { grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 64px); padding: 6px 0; }
 .home-title { display: flex; justify-content: center; }
 .home-lemon { width: 126px; height: auto; }
+.home-wordmark { display: none; }
 .home-audiences { display: grid; gap: 12px; margin-top: 14px; }
 .home-audiences a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 76px; padding: 12px clamp(14px, 1.7vw, 24px); background: var(--surface2); color: var(--ink); border: 1px solid var(--line); border-radius: 16px; text-decoration: none; font-size: clamp(1.5rem, 2vw, 1.75rem); line-height: 1.3; }
 .home-audiences b { color: var(--link); font-size: 1.15em; line-height: 1; }
@@ -1846,6 +1847,10 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
   .home-quick { margin: 14px 0 24px; gap: 8px; grid-template-columns: repeat(auto-fit,minmax(min(100%,max(8.5rem, 45%)),1fr)); }
   .home-quick a { min-height: 56px; justify-content: flex-start; font-size: .95rem; gap: 8px; }
   .home-exams .cards { grid-template-columns: 1fr; }
+}
+@media screen and (max-width: 760px) {
+  .home-title { flex-direction: column; align-items: center; gap: 4px; }
+  .home-wordmark { display: block; font-size: min(3.6vw, 14px); font-weight: 700; }
 }
 @media (max-width: 420px) {
   .home-grades { padding: 12px; }
