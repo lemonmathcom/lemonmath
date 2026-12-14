@@ -3071,6 +3071,22 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "a1bec6031ae58f2629fd5409fd7416537ed430ca"
+  },
+  "5v7ymb": {
+   "grade": 9,
+   "title": "Đề học kỳ 1 Toán 9 năm 2024 – 2025 trường THCS Nhật Tân – Hà Nội",
+   "source": "Trường THCS Nhật Tân",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "c2f20b87526a4c7f700acc36341dbc99129769f6"
+  },
+  "3gadwl": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ 2 Toán 6 năm 2024 – 2025 trường THCS Nội Duệ – Bắc Ninh",
+   "source": "Trường THCS Nội Duệ",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "9e486ea6380aac54cad283f3b6a8816c82f11b83"
   }
  },
  "questions": [
@@ -36029,6 +36045,474 @@
    "lesson": "g8/linear-equations-one-unknown",
    "levels": [
     "NB"
+   ]
+  },
+  {
+   "code": "urd7il",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phương trình $\\frac{2x+5}{2x} - \\frac{x}{x+5} = 0$ là:",
+   "options": [
+    "$x \\neq 0$ và $x \\geq -5$",
+    "$x \\neq 5$",
+    "$x \\neq 0$ và $x \\neq -5$",
+    "$x \\geq 0$ và $x \\geq -5$"
+   ],
+   "answer": "C",
+   "solution": "Hai mẫu phải khác không, nên $2x\\ne 0$ và $x+5\\ne 0$. Vậy $x\\ne 0$ và $x\\ne -5$.",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "urd7il",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Hệ phương trình nào dưới đây là hệ hai phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$\\left\\{\\begin{matrix} -x+y=1 \\\\ 2y=1 \\end{matrix}\\right.$",
+    "$\\left\\{\\begin{matrix} x+2y=3 \\\\ x-y^2=-1 \\end{matrix}\\right.$",
+    "$\\left\\{\\begin{matrix} x+y=1 \\\\ y+z=-3 \\end{matrix}\\right.$",
+    "$\\left\\{\\begin{matrix} x-y=2 \\\\ 0x+0y=0 \\end{matrix}\\right.$"
+   ],
+   "answer": "A",
+   "solution": "Chỉ hệ A gồm hai phương trình bậc nhất theo $x,y$. Hệ B chứa $y^2$, hệ C có ba ẩn và hệ D chứa $0x+0y=0$.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "urd7il",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Hệ phương trình $\\left\\{\\begin{matrix} 2x+y=3 \\\\ x-y=6 \\end{matrix}\\right.$ có nghiệm là:",
+   "options": [
+    "$(-3; 3)$",
+    "$(3; -3)$",
+    "$(6; -6)$",
+    "$(-6; 6)$"
+   ],
+   "answer": "B",
+   "solution": "Cộng hai phương trình được $3x=9$, suy ra $x=3$. Thế vào phương trình thứ hai được $y=-3$.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "urd7il",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Nghiệm của phương trình $(x-2)(4-3x)=0$ là:",
+   "options": [
+    "$x=2$ và $x=\\frac{-4}{3}$",
+    "$x=-2$ hoặc $x=\\frac{4}{3}$",
+    "$x=-2$ và $x=\\frac{-4}{3}$",
+    "$x=2$ và $x=\\frac{4}{3}$"
+   ],
+   "answer": "D",
+   "solution": "Tích bằng không khi $x-2=0$ hoặc $4-3x=0$. Vậy $x=2$ hoặc $x=\\frac43$.",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "urd7il",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Bất phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Bất phương trình nào sau đây là bất phương trình bậc nhất một ẩn?",
+   "options": [
+    "$0x + \\frac{2}{3} \\leq 0$",
+    "$\\frac{5}{3}x - 2 > 0$",
+    "$x^2 + 1 > \\frac{1}{4}$",
+    "$\\frac{1}{x} + 2 < 0$"
+   ],
+   "answer": "B",
+   "solution": "Chỉ bất phương trình $\\frac53x-2>0$ có dạng bậc nhất một ẩn với hệ số của $x$ khác không.",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "urd7il",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức $2\\sqrt{18} - \\frac{1}{5}\\sqrt{50} + \\sqrt{32}$, ta có kết quả",
+   "options": [
+    "$9\\sqrt{2}$",
+    "$9\\sqrt{3}$",
+    "$-2\\sqrt{3}$",
+    "$-4\\sqrt{3}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $2\\sqrt{18}-\\frac15\\sqrt{50}+\\sqrt{32}=(6-1+4)\\sqrt2=9\\sqrt2$.",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "urd7il",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Giá trị của biểu thức: $B = \\sqrt{(3 - 2\\sqrt{5})^2} - \\sqrt{20}$ là:",
+   "options": [
+    "$3$",
+    "$2$",
+    "$-3$",
+    "$3 - 4\\sqrt{5}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $3<2\\sqrt5$ nên $\\sqrt{(3-2\\sqrt5)^2}=2\\sqrt5-3$. Do đó $B=2\\sqrt5-3-2\\sqrt5=-3$.",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "urd7il",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$ có góc nhọn $C$ bằng $\\alpha$. Khi đó $\\cos\\alpha$ bằng:",
+   "options": [
+    "$\\cos\\alpha = \\frac{AB}{AC}$",
+    "$\\cos\\alpha = \\frac{AB}{BC}$",
+    "$\\cos\\alpha = \\frac{AC}{BC}$",
+    "$\\cos\\alpha = \\frac{AC}{AB}$"
+   ],
+   "answer": "C",
+   "solution": "Cạnh kề của góc $C$ là $AC$ và cạnh huyền là $BC$, nên $\\cos\\alpha=\\frac{AC}{BC}$.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "urd7il",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên",
+   "variant": false,
+   "prompt": "Hình quạt tròn bán kính $R$, ứng với cung $60^o$ có diện tích bằng",
+   "options": [
+    "$\\pi R^2$",
+    "$\\frac{\\pi R^2}{6}$",
+    "$\\frac{\\pi R^2}{3}$",
+    "$\\frac{\\pi R^2}{12}$"
+   ],
+   "answer": "B",
+   "solution": "Góc ở tâm bằng một phần sáu góc tròn nên diện tích hình quạt là $S=\\frac{\\pi R^2}{6}$.",
+   "lesson": "g9/arc-length-sector-area",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "sqeu4v",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Hãy chỉ ra đại lượng là hàm số, đại lượng là biến số trong mô hình sau: quãng đường $s$ (km) xe ô tô chạy với vận tốc $50\\text{km/h}$ trong $t$ (giờ) có công thức $s = 50t$",
+   "options": [
+    "Hàm số : số giờ $t$; biến số: vận tốc $50\\text{km/h}$.",
+    "Hàm số: số giờ $t$ ; biến số: quãng đường $s$.",
+    "Hàm số: quãng đường $s$; biến số: vận tốc $50\\text{km/h}$.",
+    "Hàm số: quãng đường $s$; biến số: số giờ $t$"
+   ],
+   "answer": "D",
+   "solution": "Trong công thức $s = 50t$, với mỗi giá trị của số giờ $t$ (biến số), ta xác định được duy nhất một giá trị của quãng đường $s$ (hàm số). Vậy hàm số là $s$, biến số là $t$.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "sqeu4v",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Trong những điểm sau, điểm nào thuộc đồ thị hàm số $y = -4x + 2$",
+   "options": [
+    "$(1; 1)$",
+    "$(1; -1)$",
+    "$(2; 0)$",
+    "$(1; -2)$"
+   ],
+   "answer": "D",
+   "solution": "Tại $x=1$ ta có $y=-4+2=-2$. Tại $x=2$ ta có $y=-8+2=-6$. Chỉ điểm $(1;-2)$ thuộc đồ thị.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sqeu4v",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Trong các hàm số sau, hàm số nào là hàm số bậc nhất:",
+   "options": [
+    "$y = 2x^2 + 1$",
+    "$y = \\frac{1}{x} + 5$",
+    "$y = 0x + 4$",
+    "$y = 2x + 1$"
+   ],
+   "answer": "D",
+   "solution": "Hàm số bậc nhất là hàm số được cho bởi công thức $y = ax + b$, trong đó $a$ và $b$ là các số cho trước và $a \\neq 0$. Trong các đáp án trên, chỉ có $y = 2x + 1$ thỏa mãn với $a = 2 \\neq 0$ và $b = 1$.",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "sqeu4v",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hệ số góc của đường thẳng",
+   "variant": false,
+   "prompt": "Hệ số góc của đường thẳng $y = 2x + 3$ là:",
+   "options": [
+    "$3$",
+    "$2$",
+    "$\\frac{3}{2}$",
+    "$\\frac{2}{3}$"
+   ],
+   "answer": "B",
+   "solution": "Đường thẳng $y = ax + b$ có hệ số góc là $a$. Đối với đường thẳng $y = 2x + 3$, ta có $a = 2$, vậy hệ số góc là $2$.",
+   "lesson": "g8/gradient-of-a-line",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "sqeu4v",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hệ số góc của đường thẳng",
+   "variant": false,
+   "prompt": "Trong các đường thẳng dưới đây, đường thẳng nào tạo với trục $Ox$ một góc nhọn?",
+   "options": [
+    "$y = 1 - 3x$",
+    "$y = -x$",
+    "$y = 3x - 2$",
+    "$y = -2x + 2$"
+   ],
+   "answer": "C",
+   "solution": "Góc nhọn tương ứng với hệ số góc dương. Chỉ đường thẳng $y=3x-2$ có hệ số góc dương.",
+   "lesson": "g8/gradient-of-a-line",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sqeu4v",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Cho hai đường thẳng $(d): y = 5x + 3$ và $(d'): y = 3x + 5$. Khi đó hai đường thẳng $(d)$ và $(d')$:",
+   "options": [
+    "cắt nhau",
+    "song song.",
+    "trùng nhau",
+    "không cắt nhau"
+   ],
+   "answer": "A",
+   "solution": "Đường thẳng $(d): y = 5x + 3$ có hệ số góc $a = 5$ và đường thẳng $(d'): y = 3x + 5$ có hệ số góc $a' = 3$. Vì $a \\neq a'$ ($5 \\neq 3$) nên hai đường thẳng này cắt nhau.",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "5v7ymb",
+   "type": "tl",
+   "anchor": "bai-i-b",
+   "title": "Bài I.b",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Giải hệ phương trình: $\\begin{cases} 2x + y = 5 \\\\ 5x - 2y = 8 \\end{cases}$",
+   "options": [],
+   "answer": "$x = 2, y = 1$",
+   "solution": "Từ phương trình thứ nhất có $y=5-2x$. Thế vào phương trình thứ hai được $5x-2(5-2x)=8$, suy ra $9x=18$. Vậy $x=2$ và $y=1$.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "5v7ymb",
+   "type": "tl",
+   "anchor": "bai-ii-1",
+   "title": "Bài II.1",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "variant": false,
+   "prompt": "Vào dịp nghỉ lễ bác Mai đi ô tô đi từ Mộc Châu đến Hà Nội để tham quan với vận tốc $60 \\text{ km/h}$, rồi từ Hà Nội về Mộc Châu với vận tốc $50 \\text{ km/h}$. Thời gian lúc đi ít hơn thời gian lúc về $40$ phút. Tính quãng đường từ Mộc Châu đến Hà Nội.",
+   "options": [],
+   "answer": "200 km",
+   "solution": "Gọi quãng đường là $x$ (km). Thời gian về nhiều hơn thời gian đi $40$ phút, tức $\\frac23$ giờ. Ta có $\\frac{x}{50}-\\frac{x}{60}=\\frac23$, suy ra $x=200$ (km).",
+   "lesson": "g9/g9-equation-word-problems",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "5v7ymb",
+   "type": "tl",
+   "anchor": "bai-iii-1",
+   "title": "Bài III.1",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Cho hai biểu thức $A = \\dfrac{\\sqrt{x}+4}{\\sqrt{x}}$ và $B = \\dfrac{2}{\\sqrt{x}+2} + \\dfrac{x+4}{x-4}$ với $x > 0, x \\neq 4$.\nTính giá trị của biểu thức $A$ khi $x = 9$.",
+   "options": [],
+   "answer": "$7/3$",
+   "solution": "Thay $x=9$ vào biểu thức ta được $A=\\frac{3+4}{3}=\\frac73$.",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "3gadwl",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Mở rộng phân số. Phân số bằng nhau",
+   "variant": false,
+   "prompt": "Trong các cách viết sau đây, cách viết nào cho ta phân số?",
+   "options": [
+    "$\\frac{-2}{0}$",
+    "$\\frac{3}{0,25}$",
+    "$\\frac{-2}{3}$",
+    "$\\frac{2,4}{11,5}$"
+   ],
+   "answer": "C",
+   "solution": "Phân số có dạng $\\frac{a}{b}$ với $a, b \\in \\mathbb{Z}$ và $b \\neq 0$. Do đó $\\frac{-2}{3}$ là phân số.",
+   "lesson": "g6/g6-equivalent-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "3gadwl",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Mở rộng phân số. Phân số bằng nhau",
+   "variant": false,
+   "prompt": "Cho $\\frac{x}{12} = \\frac{-3}{4}$. Giá trị của $x$ là:",
+   "options": [
+    "$-9$",
+    "$16$",
+    "$-16$",
+    "$9$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\frac{x}{12} = \\frac{-3}{4} \\Rightarrow x = \\frac{-3 \\cdot 12}{4} = \\frac{-36}{4} = -9$.",
+   "lesson": "g6/g6-equivalent-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3gadwl",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Làm tròn và ước lượng",
+   "variant": false,
+   "prompt": "Số $3,148$ được làm tròn đến hàng phần mười là:",
+   "options": [
+    "$3,3$",
+    "$3,1$",
+    "$3,2$",
+    "$3,5$"
+   ],
+   "answer": "B",
+   "solution": "Chữ số hàng phần mười là $1$. Chữ số ngay sau nó là $4 < 5$, nên ta giữ nguyên chữ số hàng phần mười và bỏ các chữ số thập phân sau nó, được kết quả là $3,1$.",
+   "lesson": "g6/rounding-and-estimating",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3gadwl",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+   "variant": false,
+   "prompt": "Điểm $A$ không thuộc đường thẳng $d$ được kí hiệu:",
+   "options": [
+    "$d \\in A$",
+    "$A \\in d$",
+    "$A \\notin d$",
+    "$d \\notin A$"
+   ],
+   "answer": "C",
+   "solution": "Điểm $A$ không thuộc đường thẳng $d$ được kí hiệu là $A \\notin d$.",
+   "lesson": "g6/points-and-lines",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "3gadwl",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Phép nhân và phép chia phân số",
+   "variant": false,
+   "prompt": "Quãng đường từ nhà bạn Minh đến trường dài $2\\text{km}$. Hàng ngày bạn Minh đi học với vận tốc $\\frac{32}{3}\\text{km/h}$. Thời gian bạn Minh đi từ nhà đến trường là:",
+   "options": [
+    "$\\frac{64}{3}$ (h)",
+    "$\\frac{3}{64}$ (h)",
+    "$\\frac{16}{3}$ (h)",
+    "$\\frac{3}{16}$ (h)"
+   ],
+   "answer": "D",
+   "solution": "Thời gian đi từ nhà đến trường là: $t = \\frac{s}{v} = \\frac{2}{\\frac{32}{3}} = 2 \\cdot \\frac{3}{32} = \\frac{3}{16}$ (h).",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "levels": [
+    "VD"
    ]
   }
  ]
