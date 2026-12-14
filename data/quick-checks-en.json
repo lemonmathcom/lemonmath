@@ -1,0 +1,273 @@
+{
+  "choose": "Choose an answer to see the reasoning.",
+  "right": "Correct.",
+  "retry": "Try again.",
+  "tryIt": "Try a question",
+  "tableTitle": "Seven algebraic identities for Grade 8",
+  "compare": "Try a = 5 and b = 2. The square of the difference is (5 − 2)² = 9. The difference of the squares is 5² − 2² = 21. The brackets tell you what gets squared.",
+  "show": "See all seven identities and open a worked example",
+  "names": [
+    "Square of a sum",
+    "Square of a difference",
+    "Difference of two squares",
+    "Cube of a sum",
+    "Cube of a difference",
+    "Sum of two cubes",
+    "Difference of two cubes"
+  ],
+  "factor": "Try factorising 3x³ − 12x",
+  "hubTitle": "What are you finding difficult?",
+  "skills": {
+    "evidence-based-revision": "I forget as soon as I close the book",
+    "revision-plan": "I have three study sessions left",
+    "error-log": "I keep making the same sign error",
+    "exam-day-strategy": "I get stuck with little time left",
+    "calculator-skills": "My calculator gives a different result",
+    "calm-under-pressure": "I have read the question twice and feel stuck"
+  },
+  "hubDesc": "Practise six maths revision and exam situations. Plan your time, recall a formula, correct mistakes, check calculator input and tackle a difficult question.",
+  "chapterDesc": "Six guides to revising maths. Try a decision in each guide, check the reasoning and apply it to a new situation.",
+  "identityDesc": "Explore seven Grade 8 algebraic identities with examples. Compare (a − b)² with a² − b² and practise factorising polynomials.",
+  "checks": {
+    "squares-identities": {
+      "title": "Where did the middle term go?",
+      "question": "Expand (x − 4)². Which expression is correct for every value of x?",
+      "answer": 1,
+      "options": [
+        [
+          "x² − 16",
+          "This equals (x − 4)(x + 4). At x = 0 the original square is 16, but this expression gives −16."
+        ],
+        [
+          "x² − 8x + 16",
+          "In (x − 4)(x − 4) both cross products equal −4x. Together they give −8x, and (−4)² = 16."
+        ],
+        [
+          "x² − 4x + 16",
+          "There are two cross products. Both x times −4 and −4 times x give −4x."
+        ]
+      ],
+      "follow": "When does (a − b)² equal a² − b²?",
+      "solution": "Subtract the right side from the left to get 2b(b − a). This is zero when b = 0 or a = b. Testing only a = b = 3 could mislead you into thinking the expressions always agree.",
+      "to": "factorising-polynomials",
+      "link": "Factorise using the difference of two squares",
+      "description": "Compare (a − b)² with a² − b², find the missing term in (x − 4)² and practise expanding and simplifying with three Grade 8 identities."
+    },
+    "cubes-of-sums-differences": {
+      "title": "Which sign goes before 2x?",
+      "question": "Since 8 = 2³, one factor of x³ + 8 is x + 2. What is the other factor?",
+      "answer": 2,
+      "options": [
+        [
+          "x² + 2x + 4",
+          "Multiplying back gives two terms of 2x². They add to 4x², but x³ + 8 has no x² term."
+        ],
+        [
+          "x² − 2x − 4",
+          "The constant term would be 2 × (−4) = −8. The original constant is +8."
+        ],
+        [
+          "x² − 2x + 4",
+          "On expansion, −2x² cancels with 2x², and 4x cancels with −4x. Only x³ + 8 remains."
+        ]
+      ],
+      "follow": "What changes for x³ − 8?",
+      "solution": "We get x³ − 8 = (x − 2)(x² + 2x + 4). Compare this with (x − 2)³ at x = 1. The values are −7 and −1 respectively.",
+      "to": "factorising-polynomials",
+      "link": "Practise taking out a common factor",
+      "description": "Compare a sum of cubes with the cube of a sum. Factorise x³ + 8, check the signs by multiplying back and practise four cubic identities."
+    },
+    "factorising-polynomials": {
+      "title": "Which factor comes out first?",
+      "question": "Factorise 3x³ − 12x. Which answer gives the complete product of linear factors?",
+      "answer": 0,
+      "options": [
+        [
+          "3x(x − 2)(x + 2)",
+          "Taking out 3x gives 3x(x² − 4). Since 4 = 2², the remaining factor is (x − 2)(x + 2)."
+        ],
+        [
+          "3x(x − 2)²",
+          "Expanding the square adds a −4x term inside the brackets. At x = −2 the original is 0, but this gives −96."
+        ],
+        [
+          "3x(x² − 4)",
+          "A good first step. You can still factorise the difference of two squares inside the brackets."
+        ]
+      ],
+      "follow": "Try 2x³ − 18x next",
+      "solution": "Take out 2x to get 2x(x² − 9) = 2x(x − 3)(x + 3). Multiply back to check both coefficients.",
+      "to": "squares-identities",
+      "link": "Review the difference of two squares",
+      "description": "Take out a common factor and use the difference of two squares to factorise 3x³ − 12x. Check by expanding and substituting a value."
+    },
+    "lowest-common-multiple": {
+      "title": "Must the lights flash together after 12 seconds?",
+      "question": "Light A flashes at 0 seconds and every 4 seconds after that. Light B first flashes at 2 seconds and then every 6 seconds. When do they first flash together?",
+      "answer": 1,
+      "options": [
+        [
+          "6 seconds",
+          "B flashes at 2 seconds and then at 8 seconds. A does not flash at 6 seconds either."
+        ],
+        [
+          "8 seconds",
+          "A flashes at 0, 4, 8, 12, 16 and 20 seconds. B flashes at 2, 8, 14 and 20 seconds. The first two shared times are 8 and 20. The LCM of 4 and 6 is 12, the gap between shared flashes."
+        ],
+        [
+          "12 seconds",
+          "If both flashed at 0, the next shared flash would be at 12 seconds. Here B flashes at 8 and then 14 seconds, skipping 12."
+        ]
+      ],
+      "follow": "What if B first flashes at 1 second?",
+      "solution": "A flashes only at even times. B flashes at 1, 7, 13, 19 and so on, all odd. They never flash together. For different starting times, find a shared time before adding the LCM.",
+      "to": "highest-common-factor",
+      "link": "Compare with the HCF for equal groups",
+      "description": "Find the lowest common multiple (LCM) by listing multiples and using prime factors. Explore two flashing lights with different starting times."
+    },
+    "evidence-based-revision": {
+      "title": "Can you recall the formula with the book closed?",
+      "question": "You have just seen how to expand (x − 3)². Which action checks whether you can solve a similar problem independently?",
+      "answer": 2,
+      "options": [
+        [
+          "Read and underline the solution",
+          "The steps may look familiar with the book open. Cover them to check whether you can reproduce them."
+        ],
+        [
+          "Copy the example accurately",
+          "This gives you a record, but the model is still in view. Change a number and start from scratch."
+        ],
+        [
+          "Close the book and expand (x − 5)²",
+          "Try it, then compare with x² − 10x + 25. If you missed −10x, write (x − 5)(x − 5) and find both cross products."
+        ]
+      ],
+      "follow": "Tomorrow, try (2x − 3)²",
+      "solution": "The answer is 4x² − 12x + 9. Explain why the middle term is −12x before counting the formula as learned.",
+      "to": "squares-identities",
+      "link": "Try another square of a difference",
+      "description": "Practise recall, spaced revision and mixed maths questions. Test an identity with the book closed today and try a variation tomorrow."
+    },
+    "revision-plan": {
+      "title": "Three sessions of 25 minutes each",
+      "question": "You can study on Monday, Wednesday and Friday. Sign errors keep appearing in expansions. Which plan checks that you can avoid them by the end of the week?",
+      "answer": 0,
+      "options": [
+        [
+          "Correct one error, retry two days later, then mix topics",
+          "On Monday spend 10 minutes finding the error and 15 reworking the problem. On Wednesday solve two new questions. On Friday mix expansion with factorisation, then check signs."
+        ],
+        [
+          "Read solutions during all three sessions",
+          "You will have no independent work to compare with your earlier error. Reserve a session for solving before checking."
+        ],
+        [
+          "Leave all corrections until Friday",
+          "That leaves no session this week to check what you remember after a break."
+        ]
+      ],
+      "follow": "What if you miss Wednesday?",
+      "solution": "Keep Friday to 25 minutes. Spend 10 on the original question, 10 on a new one and 5 recording what still needs work. Revisit it early next week.",
+      "to": "error-log",
+      "link": "Log a mistake to plan your next session",
+      "description": "Build a 12-week maths revision plan. Try scheduling three 25-minute sessions, checking a weak topic and adjusting when you miss a day."
+    },
+    "error-log": {
+      "title": "What will help you spot the error next time?",
+      "question": "You solve −2x > 6 and write x > −3. Which note pinpoints the step to fix?",
+      "answer": 1,
+      "options": [
+        [
+          "Be more careful",
+          "This gives you no operation to check. Circle −2 at the division step."
+        ],
+        [
+          "Reverse the inequality when dividing by a negative number",
+          "The solution is x < −3. At x = −4 you get 8 > 6, which is true. At x = 0 you get 0 > 6, which is false."
+        ],
+        [
+          "Reverse the inequality whenever a negative number appears",
+          "Adding or subtracting the same negative number on both sides keeps the direction. Here the reversal comes from dividing both sides by a negative number."
+        ]
+      ],
+      "follow": "Write a four-line entry for −3x ≤ 12",
+      "solution": "The problem is −3x ≤ 12. The error is x ≤ −4. Correct it to x ≥ −4. The cue is division by −3 on both sides. Test x = 0 to check.",
+      "to": "revision-plan",
+      "link": "Plan a second attempt",
+      "description": "Keep a four-line maths error log. Practise reversing an inequality after division by a negative number, then check by substitution."
+    },
+    "exam-day-strategy": {
+      "title": "Which question gets your last 12 minutes?",
+      "question": "A practice paper allows you to return to questions. Two easy ones need about 3 minutes each. You are stuck on a third. You want 2 minutes for final checks.",
+      "answer": 1,
+      "options": [
+        [
+          "Spend 8 minutes on the difficult one first",
+          "That leaves 4 minutes for the easy questions and checks. You estimated 8 minutes for those tasks."
+        ],
+        [
+          "Do both easy questions, then spend 4 minutes on the hard one",
+          "The easy questions take about 6 minutes. That leaves 4 for the difficult one and 2 for checks. Note the switch time on scrap paper if allowed."
+        ],
+        [
+          "Spend all 12 minutes on the easy questions",
+          "You estimated about 3 minutes each. Check the clock after finishing them and leave time for the hard question and final checks."
+        ]
+      ],
+      "follow": "What if the system will not let you go back?",
+      "solution": "Check the rules before moving on. If the current question will lock, complete what you can and check your response before leaving it. A two-pass strategy depends on being able to return.",
+      "to": "calm-under-pressure",
+      "link": "Find a first step when you feel stuck",
+      "description": "Plan the last 12 minutes of a maths paper. Choose which question to tackle, leave time to check and adapt when you cannot go back."
+    },
+    "calculator-skills": {
+      "title": "One pair of brackets changes the answer",
+      "question": "Divide the sum of 12 and 8 by the difference between 7 and 2. Which input groups both parts correctly?",
+      "answer": 2,
+      "options": [
+        [
+          "12 + 8 ÷ (7 − 2)",
+          "This divides 8 by 5 before adding 12, giving 13.6. The 12 belongs inside the numerator too."
+        ],
+        [
+          "(12 + 8) ÷ 7 − 2",
+          "This divides 20 by 7 before subtracting 2. Group the whole difference 7 − 2 in the denominator."
+        ],
+        [
+          "(12 + 8) ÷ (7 − 2)",
+          "The numerator is 20 and the denominator is 5. The quotient is 4. Check by multiplying 4 × 5 = 20."
+        ]
+      ],
+      "follow": "Try the sum of 18 and 6 divided by the difference between 10 and 2",
+      "solution": "Enter (18 + 6) ÷ (10 − 2). Before pressing equals, predict the result mentally using 24 ÷ 8 = 3.",
+      "to": "error-log",
+      "link": "Log a missing pair of brackets",
+      "description": "Practise entering fractions with brackets, estimating and checking results. Explore calculator and Desmos techniques when these tools are permitted."
+    },
+    "calm-under-pressure": {
+      "title": "Start again with the last sentence",
+      "question": "You read the problem twice and feel stuck. A rectangle has perimeter 30 cm and length 9 cm. You need its area. Which line helps you find the missing dimension?",
+      "answer": 0,
+      "options": [
+        [
+          "Length + width = 30 ÷ 2 = 15 cm",
+          "Half the perimeter gives you the width after subtracting the length. The width is 15 − 9 = 6 cm. The area is 9 × 6 = 54 cm². Start with one relationship you know."
+        ],
+        [
+          "Area = 30 × 9",
+          "The 30 cm is a perimeter. Area needs length and width. Draw two blanks for these dimensions and fill in the one you know."
+        ],
+        [
+          "Width = 30 − 9",
+          "The perimeter includes two lengths and two widths. Halve it before subtracting one length."
+        ]
+      ],
+      "follow": "Change the perimeter to 34 cm and keep the length at 9 cm",
+      "solution": "Write the target on scrap paper, then one calculation for the width. It is 34 ÷ 2 − 9 = 8 cm. The area is 72 cm².",
+      "to": "exam-day-strategy",
+      "link": "Choose a question when time is short",
+      "description": "Practise finding a first step when a maths question feels overwhelming. Identify what you need to find, write the known quantities and check units."
+    }
+  }
+}

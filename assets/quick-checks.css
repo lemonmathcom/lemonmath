@@ -1,0 +1,36 @@
+/* Native disclosures keep the questions and explanations available offline. */
+.quick-check {
+  margin: 1rem 0 1.4rem; padding: clamp(.8rem, 3vw, 1.3rem);
+  background: var(--surface); color: var(--ink);
+  border: 1px solid var(--line); border-top: 4px solid var(--lvl);
+  border-radius: var(--r); overflow-wrap: anywhere; scroll-margin-top: 1.5rem;
+}
+.quick-check h2 { margin: 0 0 .6rem; color: var(--lvl-ink); font-size: 1.25em; line-height: 1.35; }
+.quick-check p { margin: .4rem 0 .75rem; }
+.quick-check .qc-instruction, .qc-preview { color: var(--muted); font-size: .9em; font-weight: 400; }
+.qc-preview { display: block; margin-top: .35em; }
+.quick-check summary, .quick-check a { min-height: 44px; line-height: 1.5; font-weight: 700; }
+.quick-check summary { padding: .65rem .8rem; cursor: pointer; }
+.quick-check :is(a,summary):focus-visible { outline: 3px solid var(--lvl); outline-offset: 2px; border-radius: 8px; }
+.quick-check summary::marker { color: var(--lvl-ink); }
+.qc-choice, .qc-formula { border: 1px solid var(--line); margin: .5rem 0; border-radius: 12px; }
+.qc-choice summary { display: flex; align-items: center; gap: .65rem; list-style: none; }
+.qc-choice summary::-webkit-details-marker { display: none; }
+.qc-choice summary span { flex: none; width: 1.8em; line-height: 1.8; border-radius: 50%; text-align: center; color: var(--lvl-ink); background: var(--lvl-soft); }
+.qc-choice[open], .qc-formula[open] { border-color: var(--lvl); }
+.qc-choice[open] summary span { color: var(--surface); background: var(--lvl-ink); }
+.qc-choice p, .qc-formula p, .qc-formula .qc-link { margin: .25rem .85rem .8rem; }
+.qc-more { margin-top: .75rem; }
+.qc-more > summary, .qc-grid a { background: var(--lvl-soft); color: var(--lvl-ink); border-radius: 10px; }
+.qc-more > p { margin-top: .8rem; }
+.quick-check .qc-link { display: inline-block; padding-top: .75rem; text-underline-offset: .2em; }
+.qc-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap: .6rem; }
+.qc-grid a { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .8rem 1rem; text-decoration: none; }
+.qc-grid a:hover, .quick-check summary:hover { text-decoration: underline; text-underline-offset: .2em; }
+/* Until the math renderer loads, keep long TeX and its punctuation together within the lesson. */
+@media screen {
+  .lesson > .quick-check ~ .prose .mnb:has(> .lm-m) {
+    display: inline-block; max-width: 100%; overflow-x: auto; vertical-align: middle;
+  }
+}
+@media print { .quick-check, .qc-preview { display: none; } }

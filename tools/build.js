@@ -40,6 +40,7 @@ const skillPractice = require('./skill-practice.js');
 const coreSkills = require('./core-skills.js');
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
+const checks = require('./quick-checks.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT = path.resolve(ROOT, process.env.OUT_DIR || 'dist');
@@ -242,6 +243,16 @@ function writeDocumentLinks() {
   }
 }
 const other = (lang) => (lang === 'en' ? 'vi' : 'en');
+const checkDate = Object.fromEntries(['vi', 'en'].map(lang =>
+  [lang, isoDay(gitDate('data/quick-checks-' + lang + '.json'))]));
+
+function checkHref(lang, from) {
+  return id => {
+    const target = byId[id];
+    if (!target || !lessons.includes(target)) throw new Error('Missing quick check link: ' + id);
+    return relDir(from, lessonDir(lang, target));
+  };
+}
 
 /*
  * How formulas reach the reader (26/11/2026), "site" → "math" in data/curriculum.json:
@@ -282,6 +293,8 @@ function loadLessons() {
             return;
           }
           const { meta, body } = parseFront(fs.readFileSync(file, 'utf8'), rel);
+          const quick = checks.copy[lang].checks[ls.id];
+          if (quick) meta.description = quick.description;
           if (!meta.title) fail(rel + ': thiếu "title" ở phần đầu.');
           if (!meta.description) fail(rel + ': thiếu "description" ở phần đầu.');
           else if (meta.description.length > 160) warn(rel + ': "description" dài ' + meta.description.length + ' ký tự (nên ≤ 160).');
@@ -290,7 +303,8 @@ function loadLessons() {
           try {
             rendered = render(body, { marked, katex, lang, paper: meta.type === 'paper', warn: (m) => warn(rel + ': ' + m) });
           } catch (e) { fail(rel + ': ' + e.message); return; }
-          ls.content[lang] = { meta, rendered, rel, body, modified: isoDay(gitDate(rel)), words: body.length };
+          const modified = maxDay([isoDay(gitDate(rel)), quick && checkDate[lang]]);
+          ls.content[lang] = { meta, rendered, rel, body, modified, words: body.length };
         });
         return ok && ls.content.en && ls.content.vi;
       });
@@ -921,7 +935,9 @@ function gradePage(lang, g) {
   // Try a worked example on the English Grade 10 index only.
   const vectors = full && !g.exam && lang === 'en' && g.n === 10 &&
     g.chapters.find(c => c.id === 'vectors')?.lessons.find(l => l.id === 'vector-sum-difference');
-  const starter = vectors && require('./grade-10-starter.js')(esc(relDir(d, lessonDir(lang, vectors))));
+  const skills = full && g.id === 'study-skills';
+  const starter = skills ? { html: checks.study(lang, checkHref(lang, d)), description: checks.copy[lang].hubDesc }
+    : vectors && require('./grade-10-starter.js')(esc(relDir(d, lessonDir(lang, vectors))));
   const ix = examTracks.indexOf(g);
   const prev = g.exam ? examTracks[ix - 1] : grades.find((x) => x.n === g.n - 1), next = g.exam ? examTracks[ix + 1] : grades.find((x) => x.n === g.n + 1);
   const total = [].concat(...g.chapters.map((c) => c.lessons)).length;
@@ -942,23 +958,29 @@ function gradePage(lang, g) {
   const desc = starter ? starter.description : g.exam ? clip(g.facts[lang] + ' ' + g.summary[lang], 160) : full ? T.gradeFullDesc(g.n, total, g.chapters.length) : T.gradeRoadmapDesc(g.n, g.chapters.length);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: desc, body, level: g.level, noindex: !full,
+    styles: skills ? [checks.style] : [],
     side: full ? { grade: g } : null,
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(d) }])].concat(full ? [{
       '@context': 'https://schema.org', '@type': 'Course', name: gTitle, description: desc, url: abs(d), inLanguage: LANG[lang].htmlLang,
       provider: { '@type': 'Organization', name: site.name, url: abs(homeDir(lang)) }
     }] : [])
-  }), maxDay([starter && isoDay(gitDate('tools/grade-10-starter.js'))].concat(...g.chapters.map((c) => c.lessons.map((l) => l.content[lang].modified)))), !full);
+  }), maxDay([vectors && isoDay(gitDate('tools/grade-10-starter.js'))].concat(...g.chapters.map((c) => c.lessons.map((l) => l.content[lang].modified)))), !full);
 }
 
 function chapterPage(lang, ch) {
   const T = UI[lang], d = chapterDir(lang, ch), alt = chapterDir(other(lang), ch), g = ch.grade;
+  const formulas = checks.chapter(lang, ch.id, checkHref(lang, d));
+  const skills = ch.id === 'skills-core';
+  const intro = skills ? checks.copy[lang].chapterDesc : ch.summary[lang];
   const items = ch.lessons.map((l) =>
     '<li><a href="' + relDir(d, lessonDir(lang, l)) + '" data-lesson="' + l.id + '"><span class="tick" aria-hidden="true"></span>' +
-    '<span class="ll-title"><b>' + l.number + '</b> ' + esc(l.content[lang].meta.title) + '</span>' +
+    '<span class="ll-title"><b>' + l.number + '</b> ' + esc(l.content[lang].meta.title) +
+    (skills ? '<small class="qc-preview">' + esc(checks.copy[lang].checks[l.id].title) + '</small>' : '') + '</span>' +
     '<span class="ll-meta">' + (l.content[lang].meta.minutes ? l.content[lang].meta.minutes + ' ' + T.min : '') + '</span>' +
     '<span class="sr" data-done-label hidden> ' + T.completed + '</span></a></li>').join('\n');
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
-    '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(ch.summary[lang]) + '</p></div></header>\n' + pageActions(lang, d) +
+    '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(intro) + '</p></div></header>\n' + pageActions(lang, d) +
+    formulas +
     // the lessons come first, then review and practice for the whole chapter, then printing and offline (14/12/2026)
     '<ol class="lesson-list">\n' + items + '\n</ol>\n' +
     (hasReview(ch) ? '<a class="review-card" href="' + relDir(d, reviewDir(lang, ch)) + '"><b>📝 ' + esc(T.review.cardH) + '</b><span>' + esc(T.review.cardText) + '</span></a>\n' : '') +
@@ -968,7 +990,8 @@ function chapterPage(lang, ch) {
     offBox(lang, d, g, ch);
   const title = seoTitle(g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
   put(lang, d, alt, shell({
-    lang, dir: d, altDir: alt, title, description: clip(ch.summary[lang] + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160), body, level: g.level,
+    lang, dir: d, altDir: alt, title, description: formulas ? checks.copy[lang].identityDesc : clip(intro + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160), body, level: g.level,
+    styles: formulas || skills ? [checks.style] : [],
     side: { grade: g, chapter: ch.id },
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(d) }])]
   }), maxDay(ch.lessons.map((l) => l.content[lang].modified)));
@@ -1107,9 +1130,10 @@ function lessonPage(lang, ls) {
     (next ? '<a class="pager-next" href="' + link(lessonDir(lang, next)) + '"><small>' + esc(T.next) + ' →</small><span>' + esc(next.content[lang].meta.title) + '</span></a>'
       : '<a class="pager-next" href="' + link(gradeDir(lang, g)) + '"><small>' + esc(T.end) + '</small><span>' + esc(T.backToGrade) + '</span></a>') + '\n</nav>';
   const video = coreSkills.lessonVideo(lang, ls.id);
+  const quick = checks.lesson(lang, ls.id, checkHref(lang, d));
   const body = '<article class="lesson" data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
-    pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + toc + '\n' +
+    pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
     video +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
@@ -1130,7 +1154,7 @@ function lessonPage(lang, ls) {
     math: r.math > 0 || !!miniTests?.math, level: g.level, side: { grade: g, lesson: ls.id, chapter: ch.id },
     documentCredit: meta.source && meta.source + (meta.year ? ' (' + meta.year + ')' : ''),
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
-    styles: video ? ['assets/skill-video/player.css'] : [],
+    styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : []),
     scripts: (video ? ['assets/skill-video/player.js'] : []).concat(r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
   }), C.modified);
@@ -2080,6 +2104,7 @@ function writePwa() {
         if (!fs.existsSync(f)) return null;
         const html = fs.readFileSync(f, 'utf8');
         h.update(u); h.update(html);
+        if (html.includes(checks.style)) assets.add('/' + checks.style);
         html.replace(/src="([^"#?]+\.(?:svg|png|jpe?g|webp|gif))"/g, (m, src) => { if (!/^[a-z]+:/.test(src)) assets.add(px.join('/', dir, src)); return m; });
         const w = gz(f); wire += w;
         return { u, w };

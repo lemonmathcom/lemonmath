@@ -1,0 +1,273 @@
+{
+  "choose": "Chọn một phương án để xem cách giải thích.",
+  "right": "Đúng rồi.",
+  "retry": "Thử lại nhé.",
+  "tryIt": "Thử một câu",
+  "tableTitle": "7 hằng đẳng thức đáng nhớ lớp 8",
+  "compare": "Thử thay a = 5 và b = 2. Bình phương của hiệu là (5 − 2)² = 9, còn hiệu hai bình phương là 5² − 2² = 21. Dấu ngoặc cho biết phần nào được bình phương.",
+  "show": "Xem 7 công thức và mở từng ví dụ",
+  "names": [
+    "Bình phương của một tổng",
+    "Bình phương của một hiệu",
+    "Hiệu hai bình phương",
+    "Lập phương của một tổng",
+    "Lập phương của một hiệu",
+    "Tổng hai lập phương",
+    "Hiệu hai lập phương"
+  ],
+  "factor": "Thử phân tích 3x³ − 12x thành nhân tử",
+  "hubTitle": "Bạn đang vướng ở đâu?",
+  "skills": {
+    "evidence-based-revision": "Đọc thì hiểu, gấp sách lại thì quên",
+    "revision-plan": "Chỉ còn ba buổi để ôn",
+    "error-log": "Lần nào cũng sai cùng một dấu",
+    "exam-day-strategy": "Gặp câu khó khi sắp hết giờ",
+    "calculator-skills": "Máy tính ra kết quả khác bài làm",
+    "calm-under-pressure": "Đọc đề hai lần vẫn chưa biết bắt đầu"
+  },
+  "hubDesc": "Chọn một trong sáu tình huống ôn thi Toán để tập nhớ công thức, chia thời gian, sửa lỗi, kiểm tra máy tính và xử lí câu khó trong phòng thi.",
+  "chapterDesc": "Sáu bài hướng dẫn ôn Toán. Thử một tình huống trong mỗi bài, chọn cách xử lí và xem vì sao cách đó phù hợp.",
+  "identityDesc": "Tra 7 hằng đẳng thức đáng nhớ lớp 8, mở ví dụ từng công thức, phân biệt (a − b)² với a² − b² và luyện phân tích đa thức thành nhân tử.",
+  "checks": {
+    "squares-identities": {
+      "title": "Hạng tử ở giữa đi đâu?",
+      "question": "Khai triển (x − 4)². Kết quả nào đúng với mọi x?",
+      "answer": 1,
+      "options": [
+        [
+          "x² − 16",
+          "Đây là tích (x − 4)(x + 4). Thử x = 0, bình phương phải bằng 16 nhưng đáp án này cho −16."
+        ],
+        [
+          "x² − 8x + 16",
+          "Nhân (x − 4)(x − 4), ta được hai tích chéo cùng bằng −4x. Cộng lại được −8x, còn (−4)² = 16."
+        ],
+        [
+          "x² − 4x + 16",
+          "Bạn mới tính một tích chéo. Cả x nhân với −4 và −4 nhân với x đều cho −4x."
+        ]
+      ],
+      "follow": "Khi nào (a − b)² bằng a² − b²?",
+      "solution": "Lấy vế trái trừ vế phải được 2b(b − a). Hiệu này bằng 0 khi b = 0 hoặc a = b. Vì vậy thử a = b = 3 chưa đủ để khẳng định hai biểu thức luôn bằng nhau.",
+      "to": "factorising-polynomials",
+      "link": "Dùng hiệu hai bình phương để phân tích đa thức",
+      "description": "Phân biệt (a − b)² và a² − b², tìm hạng tử bị thiếu trong (x − 4)² và luyện khai triển, tính nhẩm bằng ba hằng đẳng thức lớp 8."
+    },
+    "cubes-of-sums-differences": {
+      "title": "Dấu nào đứng trước 2x?",
+      "question": "Vì 8 = 2³ nên x³ + 8 có nhân tử x + 2. Nhân tử còn lại là gì?",
+      "answer": 2,
+      "options": [
+        [
+          "x² + 2x + 4",
+          "Khi nhân lại, hai hạng tử 2x² cộng thành 4x². Trong x³ + 8 không có hạng tử x²."
+        ],
+        [
+          "x² − 2x − 4",
+          "Hệ số tự do khi nhân lại sẽ là 2 × (−4) = −8, trái với số +8 ở đề bài."
+        ],
+        [
+          "x² − 2x + 4",
+          "Khi nhân lại, −2x² và 2x² triệt tiêu, 4x và −4x cũng triệt tiêu. Chỉ còn x³ + 8."
+        ]
+      ],
+      "follow": "Đổi thành x³ − 8 thì sao?",
+      "solution": "Ta có x³ − 8 = (x − 2)(x² + 2x + 4). Phân biệt với (x − 2)³ bằng cách thử x = 1. Hai kết quả lần lượt là −7 và −1.",
+      "to": "factorising-polynomials",
+      "link": "Luyện chọn nhân tử chung trước khi dùng công thức",
+      "description": "Phân biệt tổng hai lập phương với lập phương của một tổng. Thử phân tích x³ + 8, kiểm tra dấu bằng phép nhân và luyện bốn hằng đẳng thức bậc ba."
+    },
+    "factorising-polynomials": {
+      "title": "Nên đặt nhân tử nào trước?",
+      "question": "Phân tích 3x³ − 12x thành nhân tử. Cách viết nào đã tách hết các nhân tử bậc nhất?",
+      "answer": 0,
+      "options": [
+        [
+          "3x(x − 2)(x + 2)",
+          "Đặt 3x ra ngoài được 3x(x² − 4). Vì 4 = 2² nên x² − 4 = (x − 2)(x + 2)."
+        ],
+        [
+          "3x(x − 2)²",
+          "Khi khai triển bình phương sẽ có thêm −4x trong ngoặc. Thử x = −2, biểu thức gốc bằng 0 còn đáp án này bằng −96."
+        ],
+        [
+          "3x(x² − 4)",
+          "Bước đầu đúng. Trong ngoặc vẫn còn hiệu hai bình phương, nên bạn có thể tách tiếp."
+        ]
+      ],
+      "follow": "Thử tiếp với 2x³ − 18x",
+      "solution": "Đặt 2x ra ngoài được 2x(x² − 9) = 2x(x − 3)(x + 3). Nhân ngược lại để kiểm tra cả hai hệ số.",
+      "to": "squares-identities",
+      "link": "Ôn hiệu hai bình phương",
+      "description": "Tập đặt nhân tử chung rồi dùng hiệu hai bình phương để phân tích 3x³ − 12x. Kiểm tra bằng cách nhân ngược và thử giá trị cụ thể."
+    },
+    "lowest-common-multiple": {
+      "title": "Hai đèn có nhất thiết gặp nhau sau 12 giây?",
+      "question": "Đèn A nháy ở giây 0 rồi cứ 4 giây nháy một lần. Đèn B bắt đầu ở giây 2 rồi cứ 6 giây nháy một lần. Lần đầu cả hai cùng nháy là giây thứ mấy?",
+      "answer": 1,
+      "options": [
+        [
+          "Giây 6",
+          "Đèn B nháy lần đầu ở giây 2, lần sau ở giây 8. Đèn A cũng không nháy ở giây 6."
+        ],
+        [
+          "Giây 8",
+          "A nháy ở các giây 0, 4, 8, 12, 16, 20. B nháy ở các giây 2, 8, 14, 20. Hai mốc chung đầu tiên là 8 và 20. BCNN(4, 6) = 12 là khoảng cách giữa hai lần cùng nháy."
+        ],
+        [
+          "Giây 12",
+          "Nếu hai đèn cùng nháy lúc 0 thì lần tiếp theo đúng là giây 12. Trong bài này, B nháy ở giây 8 rồi đến giây 14, nên bỏ qua giây 12."
+        ]
+      ],
+      "follow": "Nếu đèn B bắt đầu ở giây 1 thì sao?",
+      "solution": "A chỉ nháy ở giây chẵn. B nháy ở giây 1, 7, 13, 19,… đều là số lẻ. Hai đèn không bao giờ cùng nháy. Khi các mốc đầu khác nhau, hãy tìm một mốc chung trước khi cộng thêm BCNN.",
+      "to": "highest-common-factor",
+      "link": "So sánh với ƯCLN khi chia thành các nhóm đều nhau",
+      "description": "Cách tìm bội chung nhỏ nhất (BCNN) lớp 6 bằng liệt kê và thừa số nguyên tố. Thử bài hai đèn lệch giờ, phân biệt chu kì chung với lần gặp đầu tiên."
+    },
+    "evidence-based-revision": {
+      "title": "Bạn còn nhớ công thức khi gấp sách lại?",
+      "question": "Vừa xem xong cách khai triển (x − 3)². Cách nào giúp bạn kiểm tra ngay xem mình có tự làm được một bài tương tự?",
+      "answer": 2,
+      "options": [
+        [
+          "Đọc lại lời giải và gạch chân",
+          "Bạn có thể nhận ra từng bước khi nhìn sách. Muốn biết mình có tự viết được bước đó hay không, hãy che lời giải."
+        ],
+        [
+          "Chép mẫu thật chính xác",
+          "Chép đúng giúp bạn lưu lại lời giải, nhưng bạn vẫn đang nhìn mẫu. Hãy thử đổi một số và làm từ đầu."
+        ],
+        [
+          "Gấp sách và khai triển (x − 5)²",
+          "Tự làm rồi so với x² − 10x + 25. Nếu thiếu −10x, hãy viết (x − 5)(x − 5) để nhìn thấy hai tích chéo."
+        ]
+      ],
+      "follow": "Ngày mai, thử lại với (2x − 3)²",
+      "solution": "Đáp án là 4x² − 12x + 9. Tự giải thích vì sao hạng tử giữa là −12x rồi mới đánh dấu đã nhớ.",
+      "to": "squares-identities",
+      "link": "Thử thêm một bài về bình phương của một hiệu",
+      "description": "Ôn thi Toán bằng tự kiểm tra, ôn cách quãng và trộn dạng bài. Thử nhớ lại một hằng đẳng thức ngay hôm nay và tự kiểm tra vào hôm sau."
+    },
+    "revision-plan": {
+      "title": "Ba buổi, mỗi buổi 25 phút",
+      "question": "Bạn còn ba buổi vào thứ Hai, Tư và Sáu. Bạn hay sai dấu khi khai triển. Kế hoạch nào giúp kiểm tra xem bạn đã tự sửa được lỗi vào cuối tuần?",
+      "answer": 0,
+      "options": [
+        [
+          "Sửa một lỗi, làm lại sau hai ngày, rồi trộn dạng",
+          "Thứ Hai dành 10 phút tìm dòng sai và 15 phút làm lại. Thứ Tư tự giải hai câu mới. Thứ Sáu trộn câu khai triển với câu phân tích thành nhân tử, rồi kiểm tra dấu."
+        ],
+        [
+          "Dành cả ba buổi để đọc lời giải",
+          "Bạn chưa có bài làm độc lập nào để so với lỗi cũ. Hãy dành ít nhất một buổi để tự giải trước khi xem đáp án."
+        ],
+        [
+          "Chờ đến thứ Sáu mới sửa lỗi",
+          "Bạn sẽ không còn buổi nào trong tuần để kiểm tra xem mình có nhớ cách sửa sau một quãng nghỉ hay không."
+        ]
+      ],
+      "follow": "Nếu mất buổi thứ Tư thì làm gì?",
+      "solution": "Giữ buổi thứ Sáu trong 25 phút. Dùng 10 phút tự làm lại, 10 phút làm một bài mới và 5 phút ghi điều còn vướng. Chuyển phần chưa chắc sang đầu tuần tới.",
+      "to": "error-log",
+      "link": "Ghi lại một lỗi để chọn bài ôn tuần sau",
+      "description": "Lập kế hoạch ôn Toán 12 tuần và thử xếp ba buổi 25 phút. Xem cách chẩn đoán điểm yếu, ôn lại và điều chỉnh khi lỡ một buổi học."
+    },
+    "error-log": {
+      "title": "Ghi thế nào để lần sau tự sửa được?",
+      "question": "Bạn giải −2x > 6 và viết x > −3. Dòng nào trong sổ lỗi sẽ giúp bạn nhận ra đúng bước cần sửa?",
+      "answer": 1,
+      "options": [
+        [
+          "Mình phải cẩn thận hơn",
+          "Câu này không chỉ ra thao tác cần kiểm tra. Hãy khoanh số −2 ở bước chia."
+        ],
+        [
+          "Chia hai vế cho số âm thì đổi chiều",
+          "Kết quả là x < −3. Thử x = −4 được 8 > 6, đúng. Thử x = 0 được 0 > 6, sai."
+        ],
+        [
+          "Cứ gặp số âm thì đổi chiều",
+          "Cộng hoặc trừ cùng một số âm ở hai vế vẫn giữ chiều. Chỉ đổi chiều ở đây vì bạn chia cả hai vế cho số âm."
+        ]
+      ],
+      "follow": "Tự ghi bốn dòng cho −3x ≤ 12",
+      "solution": "Đề bài là −3x ≤ 12. Dòng sai là x ≤ −4. Sửa thành x ≥ −4. Dấu hiệu cần nhớ là phép chia hai vế cho −3. Thử x = 0 để kiểm tra.",
+      "to": "revision-plan",
+      "link": "Đặt lịch làm lại câu vừa sai",
+      "description": "Lập sổ lỗi sai môn Toán theo bốn dòng. Thử sửa lỗi đổi chiều bất đẳng thức khi chia cho số âm và chọn một giá trị để kiểm tra đáp án."
+    },
+    "exam-day-strategy": {
+      "title": "Còn 12 phút, bạn làm câu nào trước?",
+      "question": "Đề luyện cho phép quay lại. Hai câu dễ cần khoảng 3 phút mỗi câu, một câu khó chưa có hướng làm. Bạn muốn dành 2 phút để kiểm tra cuối giờ.",
+      "answer": 1,
+      "options": [
+        [
+          "Dành 8 phút cho câu khó trước",
+          "Còn 4 phút cho hai câu dễ và việc kiểm tra, trong khi dự tính cần 8 phút. Bạn có nguy cơ bỏ lỡ câu làm được."
+        ],
+        [
+          "Làm hai câu dễ, dành 4 phút cho câu khó",
+          "Hai câu dễ dùng khoảng 6 phút. Bạn còn 4 phút để thử câu khó và 2 phút kiểm tra. Ghi lại mốc cần chuyển câu trên nháp nếu được phép."
+        ],
+        [
+          "Dành cả 12 phút cho hai câu dễ",
+          "Bạn đã tính mỗi câu khoảng 3 phút. Sau khi làm xong hãy nhìn lại đồng hồ, dành phần còn lại cho câu khó và khâu kiểm tra."
+        ]
+      ],
+      "follow": "Nếu hệ thống không cho quay lại thì sao?",
+      "solution": "Đọc quy định trước khi chuyển câu. Nếu câu hiện tại sẽ bị khóa, hãy hoàn tất phần có thể làm và kiểm tra câu trả lời trước khi đi tiếp. Không áp dụng máy móc cách làm hai lượt.",
+      "to": "calm-under-pressure",
+      "link": "Tập tìm bước đầu khi đang bí",
+      "description": "Thử phân chia 12 phút cuối của một đề Toán. Học cách chọn câu, kiểm tra đáp án và điều chỉnh chiến thuật khi không được quay lại."
+    },
+    "calculator-skills": {
+      "title": "Một cặp ngoặc làm thay đổi đáp số",
+      "question": "Bạn cần chia tổng 12 + 8 cho hiệu 7 − 2. Cách nhập nào thể hiện đúng cả tử và mẫu?",
+      "answer": 2,
+      "options": [
+        [
+          "12 + 8 ÷ (7 − 2)",
+          "Máy chia 8 cho 5 trước rồi cộng 12, được 13,6. Số 12 cũng thuộc tử số nên phải nằm trong ngoặc."
+        ],
+        [
+          "(12 + 8) ÷ 7 − 2",
+          "Máy chia 20 cho 7 rồi mới trừ 2. Hãy nhóm cả hiệu 7 − 2 thành mẫu số."
+        ],
+        [
+          "(12 + 8) ÷ (7 − 2)",
+          "Tử là 20, mẫu là 5 nên thương bằng 4. Kiểm tra ngược bằng 4 × 5 = 20."
+        ]
+      ],
+      "follow": "Thử với tổng 18 + 6 và hiệu 10 − 2",
+      "solution": "Nhập (18 + 6) ÷ (10 − 2). Trước khi bấm phím bằng, tính nhẩm 24 ÷ 8 = 3 để đối chiếu.",
+      "to": "error-log",
+      "link": "Ghi lỗi nhập thiếu ngoặc vào sổ",
+      "description": "Luyện nhập phân số có ngoặc, ước lượng và kiểm tra ngược. Tìm hiểu các thao tác với máy tính cầm tay và Desmos khi được phép sử dụng."
+    },
+    "calm-under-pressure": {
+      "title": "Bắt đầu lại từ câu hỏi cuối",
+      "question": "Bạn đọc hai lần mà vẫn bị rối. Đề cho hình chữ nhật có chu vi 30 cm, chiều dài 9 cm và hỏi diện tích. Dòng nào giúp bạn tìm đại lượng còn thiếu?",
+      "answer": 0,
+      "options": [
+        [
+          "Dài + rộng = 30 ÷ 2 = 15 cm",
+          "Từ nửa chu vi, tính được chiều rộng 15 − 9 = 6 cm. Diện tích là 9 × 6 = 54 cm². Chỉ cần bắt đầu với một quan hệ bạn biết."
+        ],
+        [
+          "Diện tích = 30 × 9",
+          "30 cm là chu vi. Để tính diện tích, bạn cần chiều dài và chiều rộng. Viết hai ô trống cho hai kích thước rồi điền số đã biết."
+        ],
+        [
+          "Chiều rộng = 30 − 9",
+          "Chu vi gồm hai chiều dài và hai chiều rộng. Chia đôi chu vi rồi mới trừ một chiều dài."
+        ]
+      ],
+      "follow": "Đổi chu vi thành 34 cm, giữ chiều dài 9 cm",
+      "solution": "Trên nháp, ghi điều cần tìm rồi viết một phép tính cho chiều rộng. Ta có 34 ÷ 2 − 9 = 8 cm. Diện tích bằng 72 cm².",
+      "to": "exam-day-strategy",
+      "link": "Tập chọn câu khi thời gian có hạn",
+      "description": "Thử tìm bước đầu khi đọc đề Toán mà chưa biết bắt đầu từ đâu. Luyện xác định đại lượng cần tìm, ghi dữ kiện và kiểm tra đơn vị."
+    }
+  }
+}
