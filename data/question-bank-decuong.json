@@ -3023,6 +3023,54 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "e62bfa9a35394b18f0c490cb22f73d51a682f2b9"
+  },
+  "tj4idz": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kỳ 1 Toán 6 năm 2026 - 2027 trường THCS Chu Văn An - TP HCM",
+   "source": "Trường THCS Chu Văn An - TP HCM",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "d90fe79db6592fd6be9da9598868a28591aa286b"
+  },
+  "bb75zd": {
+   "grade": 8,
+   "title": "Đề kiểm tra giữa học kì 1 môn Toán lớp 8 năm 2024 - 2025 trường THCS Tân Bình - Hải Dương",
+   "source": "Trường THCS Tân Bình - Hải Dương",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "405d8a49b6a67c499f6bf7eac12268e28b7e6216"
+  },
+  "wttrod": {
+   "grade": 9,
+   "title": "Đề kiểm tra cuối học kỳ II môn Toán 9 năm học 2025-2026 trường THCS Trần Quang Diệu",
+   "source": "Trường THCS Trần Quang Diệu",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "a17b7df8f149fe3f260424e6141c8e8b9e1b9c92"
+  },
+  "lbxc2e": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kì 1 Toán 6 - Trường THCS Đỗ Ngọc Du - Hà Nội (2025 - 2026)",
+   "source": "Trường THCS Đỗ Ngọc Du",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "4f55297708c9c87dd5c2b0c9176bbe015911b0d5"
+  },
+  "ftixls": {
+   "grade": 7,
+   "title": "Đề kiểm tra giữa kỳ 1 Toán 7 năm 2025 – 2026 trường THCS Trần Quý Cáp – Đà Nẵng",
+   "source": "Trường THCS Trần Quý Cáp – Lê Thị Mận",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "6002590b0765cdcd2c70ee4bf90c5f5ce7f05e5f"
+  },
+  "hjrda6": {
+   "grade": 8,
+   "title": "Đề giữa học kỳ 2 Toán 8 năm 2024 – 2025 trường THCS Nội Duệ – Bắc Ninh",
+   "source": "Trường THCS Nội Duệ",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "a1bec6031ae58f2629fd5409fd7416537ed430ca"
   }
  },
  "questions": [
@@ -34964,6 +35012,1023 @@
    "lesson": "g8/possible-favourable-outcomes",
    "levels": [
     "VD"
+   ]
+  },
+  {
+   "code": "tj4idz",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Lũy thừa với số mũ tự nhiên",
+   "variant": false,
+   "prompt": "Viết giá trị của $(3^{35}\\,.\\,3^{20}):3^{30}$ dưới dạng một luỹ thừa là:",
+   "options": [
+    "$3^{30}$",
+    "$3^{25}$",
+    "$3^{35}$",
+    "$3^{40}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $(3^{35}\\cdot 3^{20}):3^{30}=3^{35+20-30}=3^{25}$.",
+   "lesson": "g6/powers-natural-exponents",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "tj4idz",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tập hợp",
+   "variant": false,
+   "prompt": "Khi viết tập hợp các chữ cái trong từ \"ĐẠO ĐỨC\" chữ Đ được viết mấy lần?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "A",
+   "solution": "Theo tính chất của tập hợp, các phần tử trong tập hợp không được lặp lại. Do đó chữ Đ chỉ được viết 1 lần.",
+   "lesson": "g6/intro-to-sets",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "tj4idz",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Tập hợp",
+   "variant": false,
+   "prompt": "Cho tập hợp $T=\\{2; 5; a\\}$. Chọn đáp án đúng.",
+   "options": [
+    "$a \\not\\in T$",
+    "$2 \\notin T$",
+    "$a \\in T$",
+    "$5 \\not\\in T$"
+   ],
+   "answer": "C",
+   "solution": "Vì $a$ là một phần tử được liệt kê trong tập hợp $T$ nên $a \\in T$.",
+   "lesson": "g6/intro-to-sets",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "tj4idz",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+   "variant": false,
+   "prompt": "Nếu $x \\vdots 5$ và $y \\vdots 5$ thì tổng $x+y$ sẽ:",
+   "options": [
+    "Chia hết cho 5",
+    "Không chia hết cho 5",
+    "Có thể chia hết cho 5",
+    "Không thể kết luận"
+   ],
+   "answer": "A",
+   "solution": "Áp dụng tính chất chia hết của một tổng: Nếu mỗi số hạng của tổng chia hết cho cùng một số thì tổng chia hết cho số đó. Vì $x \\vdots 5$ và $y \\vdots 5$ nên $(x+y) \\vdots 5$.",
+   "lesson": "g6/divisibility-and-properties",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "tj4idz",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+   "variant": false,
+   "prompt": "Cho biểu thức $B=18-x$ với $x \\in \\mathbb{N}$. Để $B \\vdots 2$ thì điều kiện của $x$ là gì?",
+   "options": [
+    "$x \\vdots 2$",
+    "$18 \\vdots 2$",
+    "$x : 2$",
+    "$18 : 2$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $18$ là số chẵn nên $18 \\vdots 2$. Để hiệu $B = 18 - x$ chia hết cho $2$ thì số trừ $x$ cũng phải chia hết cho $2$. Vậy $x \\vdots 2$.",
+   "lesson": "g6/divisibility-and-properties",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "tj4idz",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "variant": false,
+   "prompt": "Hình gì có hai đường chéo cắt nhau tại trung điểm của mỗi đường?",
+   "options": [
+    "Hình bình hành",
+    "Hình thang cân",
+    "Hình tam giác đều",
+    "Hình lục giác đều"
+   ],
+   "answer": "A",
+   "solution": "Hình bình hành có tính chất hai đường chéo cắt nhau tại trung điểm của mỗi đường.",
+   "lesson": "g6/triangles-squares-hexagons",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Quan hệ giữa góc và cạnh đối diện trong một tam giác. Quan hệ giữa đường vuông góc và đường xiên",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ có $\\widehat{B}=70^\\circ$, $\\widehat{A}=50^\\circ$. Kết luận nào sau đây đúng?",
+   "options": [
+    "$BC < AB < AC$",
+    "$AB < BC < AC$",
+    "$AC < BC < AB$",
+    "$AC < AB < BC$"
+   ],
+   "answer": "A",
+   "solution": "Góc $C$ bằng $180^\\circ-70^\\circ-50^\\circ=60^\\circ$. Vì $\\widehat{A} < \\widehat{C} < \\widehat{B}$ nên $BC < AB < AC$.",
+   "lesson": "g7/angles-and-opposite-sides",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Quan hệ giữa góc và cạnh đối diện trong một tam giác. Quan hệ giữa đường vuông góc và đường xiên",
+   "variant": false,
+   "prompt": "Cho ba điểm $A, B, C$ thẳng hàng và $B$ nằm giữa $A$ và $C$. Trên đường thẳng vuông góc với $AC$ tại $B$ ta lấy điểm $H$. Khi đó",
+   "options": [
+    "$AH > BH$",
+    "$AH < BH$",
+    "$AH < AB$",
+    "$AH = BH$"
+   ],
+   "answer": "A",
+   "solution": "Trong tam giác vuông $ABH$ vuông tại $B$, cạnh huyền $AH$ luôn lớn hơn cạnh góc vuông $BH$, tức là $AH > BH$.",
+   "lesson": "g7/angles-and-opposite-sides",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Cho đa thức sau $f(x) = x^2 + 2x - 3$. Các nghiệm của đa thức đã cho là",
+   "options": [
+    "1",
+    "1 và -3",
+    "-3",
+    "2 và -3"
+   ],
+   "answer": "B",
+   "solution": "Ta có $f(x) = x^2 + 2x - 3 = x^2 - x + 3x - 3 = x(x-1) + 3(x-1) = (x-1)(x+3)$. Cho $f(x) = 0 \\Rightarrow x = 1$ hoặc $x = -3$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Cho đa thức một biến $P(x) = 7x + 3x^2 - 1 + 2x^3$. Cách biểu diễn nào sau đây là sắp xếp theo lũy thừa giảm dần của biến?",
+   "options": [
+    "$P(x) = 7x + 3x^2 + 2x^3 - 1$",
+    "$P(x) = 2x^3 + 3x^2 + 7x + 1$",
+    "$P(x) = 2x^3 + 3x^2 + 7x - 1$",
+    "$P(x) = 1 + 7x + 3x^2 + 2x^3$"
+   ],
+   "answer": "C",
+   "solution": "Sắp xếp các số hạng theo lũy thừa giảm dần của biến $x$: $2x^3 + 3x^2 + 7x - 1$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Giá trị của $x$ thỏa mãn $12,5 : 2,5 = x : \\frac{3}{5}$ là",
+   "options": [
+    "$\\frac{1}{3}$",
+    "$5$",
+    "$3$",
+    "$\\frac{1}{5}$"
+   ],
+   "answer": "C",
+   "solution": "Từ tỉ lệ thức $\\frac{12,5}{2,5} = \\frac{x}{\\frac{3}{5}} \\Rightarrow 5 = \\frac{x}{\\frac{3}{5}} \\Rightarrow x = 5 \\cdot \\frac{3}{5} = 3$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Một chiếc thùng bằng gỗ đựng đồ dạng hình hộp chữ nhật. Có chiều dài $7\\text{m}$, chiều rộng $25\\text{dm}$, chiều cao $2\\text{m}$. Bác Huệ thuê thợ sơn xung quanh bốn mặt ngoài của chiếc thùng với giá $50000\\text{ đồng/m}^2$. Hỏi bác Huệ phải trả chi phí bao nhiêu đồng?",
+   "options": [
+    "6400000",
+    "950000",
+    "1900000",
+    "1750000"
+   ],
+   "answer": "C",
+   "solution": "Đổi $25\\text{dm} = 2,5\\text{m}$. Diện tích xung quanh của thùng là: $S_{xq} = 2 \\cdot (7 + 2,5) \\cdot 2 = 38\\text{ (m}^2\\text{)}$. Chi phí sơn là: $38 \\cdot 50000 = 1900000\\text{ (đồng)}$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ có hai đường phân giác $CD$ và $BE$ cắt nhau tại $I$. Khi đó:",
+   "options": [
+    "$AI$ là phân giác của góc $A$.",
+    "$AI$ là trung tuyến kẻ từ $A$.",
+    "$AI$ là trung trực của cạnh $BC$.",
+    "$AI$ là đường cao kẻ từ $A$."
+   ],
+   "answer": "A",
+   "solution": "Ba đường phân giác của một tam giác đồng quy tại một điểm, điểm này cách đều ba cạnh của tam giác đó. Do $CD$ và $BE$ cắt nhau tại $I$ là giao điểm ba đường phân giác nên $AI$ cũng là đường phân giác của góc $A$.",
+   "lesson": "g7/medians-angle-bisectors",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "skill": "Phép cộng và phép trừ đa thức một biến. Phép nhân đa thức một biến",
+   "variant": false,
+   "prompt": "Tích của hai đa thức $(2x - 1)$ và $(4x^2 + 2x + 1)$ bằng",
+   "options": [
+    "$8x^3 + 4x^2 + 2x - 1$.",
+    "$8x^3 - 1$.",
+    "$8x^3 + 4x^2 + 2x - 4x^2 - 2x + 1$.",
+    "$8x^3 + 4x^2 + 2x + 4x^2 + 2x - 1$."
+   ],
+   "answer": "B",
+   "solution": "Nhân phân phối rồi thu gọn, ta có $(2x-1)(4x^2+2x+1)=8x^3+4x^2+2x-4x^2-2x-1=8x^3-1$.",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-18",
+   "title": "Câu 18",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Biểu thức đại số nào sau đây biểu thị chu vi hình chữ nhật có chiều dài bằng $x\\text{ (cm)}$ và chiều rộng ít hơn chiều dài là $2\\text{cm}$ ($x > 2$).",
+   "options": [
+    "$4x - 4$",
+    "$2x - 2$",
+    "$x(x + 2)$",
+    "$x(x - 2)$"
+   ],
+   "answer": "A",
+   "solution": "Chiều rộng hình chữ nhật là $x - 2$. Chu vi hình chữ nhật là: $2 \\cdot [x + (x - 2)] = 2 \\cdot (2x - 2) = 4x - 4$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-20",
+   "title": "Câu 20",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Cho đa thức $p(x) = -11x^7 + 3x^5 + 8x - 2$. Câu nào sau đây là SAI?",
+   "options": [
+    "Hệ số cao nhất của $p(x)$ là -11.",
+    "Hệ số của các lũy thừa bậc 6, bậc 4, bậc 3, bậc 2 bằng 0.",
+    "Hệ số tự do của $p(x)$ là 2.",
+    "Bậc của $p(x)$ là 7."
+   ],
+   "answer": "C",
+   "solution": "Hệ số tự do của $p(x)$ là $-2$ (đáp án C nói là 2 nên sai).",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-21",
+   "title": "Câu 21",
+   "skill": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+   "variant": false,
+   "prompt": "Tam giác $MNP$ có trung tuyến $MK$, trọng tâm $G$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$\\frac{GK}{MK} = \\frac{1}{3}$",
+    "$\\frac{MG}{MK} = 3$",
+    "$\\frac{GK}{MG} = \\frac{2}{3}$",
+    "$\\frac{MG}{MK} = \\frac{1}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Vì $G$ là trọng tâm tam giác $MNP$ và $MK$ là đường trung tuyến nên $KG = \\frac{1}{3}MK \\Rightarrow \\frac{GK}{MK} = \\frac{1}{3}$.",
+   "lesson": "g7/medians-angle-bisectors",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-22",
+   "title": "Câu 22",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Cho đa thức $P(x) = x^2 - 4$. Các nghiệm của đa thức đã cho là",
+   "options": [
+    "4",
+    "-2 và 2",
+    "2",
+    "-4 và 4"
+   ],
+   "answer": "B",
+   "solution": "Cho $P(x) = 0 \\Rightarrow x^2 - 4 = 0 \\Rightarrow x^2 = 4 \\Rightarrow x = \\pm 2$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-23",
+   "title": "Câu 23",
+   "skill": "Phép chia đa thức một biến",
+   "variant": false,
+   "prompt": "Kết quả của phép chia $6x^4 : (-2x^3)$ bằng",
+   "options": [
+    "$-12x$",
+    "$7x^3$",
+    "$-3x$",
+    "$3x$"
+   ],
+   "answer": "C",
+   "solution": "$6x^4 : (-2x^3) = \\frac{6}{-2} \\cdot \\frac{x^4}{x^3} = -3x$.",
+   "lesson": "g7/dividing-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "mvhoac",
+   "type": "mc",
+   "anchor": "cau-24",
+   "title": "Câu 24",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Một bể nước có dạng hình hộp chữ nhật có các kích thước lần lượt là $4\\text{m}$; $1,5\\text{m}$ và $4\\text{m}$. Thể tích bể nước là",
+   "options": [
+    "$22\\text{ m}^3$",
+    "$44\\text{ m}^3$",
+    "$9,5\\text{ m}^3$",
+    "$24\\text{ m}^3$"
+   ],
+   "answer": "D",
+   "solution": "Thể tích bể nước là: $V = 4 \\cdot 1,5 \\cdot 4 = 24\\text{ (m}^3\\text{)}$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "bb75zd",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Bậc của đơn thức $5x^3y^4$ là:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": "D",
+   "solution": "Đơn thức $5x^3y^4$ có số mũ của biến $x$ là 3, số mũ của biến $y$ là 4. Bậc của đơn thức là tổng số mũ của tất cả các biến: $3 + 4 = 7$.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "bb75zd",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Khai triển biểu thức $(2x - 3)^2$ ta được",
+   "options": [
+    "$4x^2 - 12x + 9$",
+    "$4x^2 - 12x + 6$",
+    "$2x^2 - 6x + 6$",
+    "$4x^2 + 12x + 9$"
+   ],
+   "answer": "A",
+   "solution": "Áp dụng hằng đẳng thức bình phương của một hiệu: $(a-b)^2 = a^2 - 2ab + b^2$.\nTa có: $(2x - 3)^2 = (2x)^2 - 2 \\cdot 2x \\cdot 3 + 3^2 = 4x^2 - 12x + 9$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "bb75zd",
+   "type": "tf",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Cho đa thức $A = 7xy^2 + 4y^2 - 7xy^2 + 3 - 4y - 2$. Trong mỗi ý a), b), c), d), hãy chọn đúng (Đ) hoặc sai (S).",
+   "options": [
+    "Đa thức thu gọn của đa thức $A$ là $4y^2 - 4y + 1$",
+    "Giá trị của đa thức $A$ tại $y = -1$ là $1$",
+    "Bậc của đa thức $A$ là $3$.",
+    "Đa thức $A$ luôn nhận giá trị không âm với mọi giá trị của $x, y$."
+   ],
+   "answer": "TFFT",
+   "solution": "a) Thu gọn đa thức $A$: $A = (7xy^2 - 7xy^2) + 4y^2 - 4y + (3 - 2) = 4y^2 - 4y + 1$ (Đúng).\nb) Tại $y = -1$, giá trị của $A$ là: $4(-1)^2 - 4(-1) + 1 = 4 + 4 + 1 = 9 \\neq 1$ (Sai).\nc) Đa thức thu gọn là $4y^2 - 4y + 1$, bậc của đa thức là $2$, không phải $3$ (Sai).\nd) Ta có $A = 4y^2 - 4y + 1 = (2y - 1)^2 \\ge 0$ với mọi $y$ (Đúng).",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ]
+  },
+  {
+   "code": "bb75zd",
+   "type": "sa",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Nhà bác Hoa có mảnh ruộng hình chữ nhật có các kích thước là $2x - 5$ (m) và $2x + 5$ (m) (với $x > \\frac{5}{2}$). Biểu thức biểu thị diện tích mảnh sân là: ........ $(m^2)$",
+   "options": [],
+   "answer": "$4x^2 - 25$",
+   "solution": "Diện tích mảnh ruộng hình chữ nhật là tích của chiều dài và chiều rộng:\n$S = (2x - 5)(2x + 5) = (2x)^2 - 5^2 = 4x^2 - 25$ ($m^2$).",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wttrod",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Bảng tần số và biểu đồ tần số",
+   "variant": false,
+   "prompt": "Cho bảng tần số về khoảng thời gian sử dụng điện thoại trong một ngày của 40 học sinh lớp 9A như sau:\n\n| Khoảng thời gian (giờ) | 0 | 1 | 3 | Từ 4 giờ trở lên |\n|---|---|---|---|---|\n| Tần số | 2 | 5 | 18 | ? |\n\nDựa vào bảng tần số trên hãy trả lời câu 1. Có bao nhiêu học sinh lớp 9A sử dụng điện thoại khoảng 4 giờ trở lên?",
+   "options": [
+    "25",
+    "15",
+    "5",
+    "10"
+   ],
+   "answer": "B",
+   "solution": "Tổng số học sinh là 40. Số học sinh sử dụng điện thoại dưới 4 giờ là: $2 + 5 + 18 = 25$ học sinh.\nSố học sinh sử dụng điện thoại từ 4 giờ trở lên là: $40 - 25 = 15$ học sinh.",
+   "lesson": "g9/frequency-tables-charts",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "wttrod",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Bảng tần số và biểu đồ tần số",
+   "variant": false,
+   "prompt": "Cho bảng tần số về khoảng thời gian sử dụng điện thoại trong một ngày của 40 học sinh lớp 9A như sau:\n\n| Khoảng thời gian (giờ) | 0 | 1 | 3 | Từ 4 giờ trở lên |\n|---|---|---|---|---|\n| Tần số | 2 | 5 | 18 | ? |\n\nDựa vào bảng tần số trên hãy trả lời câu 2. Khoảng thời gian nào có số học sinh sử dụng điện thoại cao nhất?",
+   "options": [
+    "0 (giờ)",
+    "18 (giờ)",
+    "3 (giờ)",
+    "Từ 4 giờ trở lên."
+   ],
+   "answer": "C",
+   "solution": "Tần số còn thiếu là $40-2-5-18=15$. Tần số lớn nhất là $18$, ứng với thời gian 3 giờ.",
+   "lesson": "g9/frequency-tables-charts",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "wttrod",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phép thử ngẫu nhiên và không gian mẫu",
+   "variant": false,
+   "prompt": "Một đồng xu cân đối và đồng chất có hai mặt sấp (S) và ngửa (N). Tung đồng xu 2 lần liên tiếp. Không gian mẫu $\\Omega$ của phép thử là:",
+   "options": [
+    "$\\Omega = \\{(S,N);(N,S)\\}$",
+    "$\\Omega = \\{(S,N);(S,S);(N,S);(N,N)\\}$",
+    "$\\Omega = \\{S;N\\}$",
+    "$\\Omega = \\{N;S\\}$"
+   ],
+   "answer": "B",
+   "solution": "Khi tung đồng xu 2 lần liên tiếp, các kết quả có thể xảy ra là: (S,S), (S,N), (N,S), (N,N). Do đó không gian mẫu là $\\Omega = \\{(S,N);(S,S);(N,S);(N,N)\\}$.",
+   "lesson": "g9/random-experiments-sample-space",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wttrod",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Xác suất của biến cố liên quan tới phép thử",
+   "variant": false,
+   "prompt": "Xét phép thử: “Gieo một đồng xu hai lần liên tiếp”. Xác suất của biến cố “Hai mặt xuất hiện giống nhau” là:",
+   "options": [
+    "$\\frac{1}{2}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{1}{4}$"
+   ],
+   "answer": "A",
+   "solution": "Không gian mẫu có 4 phần tử: $\\Omega = \\{(S,S);(S,N);(N,S);(N,N)\\}$.\nBiến cố \"Hai mặt xuất hiện giống nhau\" có 2 kết quả thuận lợi là (S,S) và (N,N).\nXác suất của biến cố là $P = \\frac{2}{4} = \\frac{1}{2}$.",
+   "lesson": "g9/event-probability-experiments",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wttrod",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hình trụ và hình nón",
+   "variant": false,
+   "prompt": "Cho hình chữ nhật có chiều dài $4\\text{cm}$, chiều rộng $1,5\\text{cm}$. Quay hình chữ nhật đó một vòng quanh chiều dài của nó ta được một hình trụ có diện tích xung quanh bằng:",
+   "options": [
+    "$6\\pi (\\text{cm}^2)$",
+    "$12\\pi (\\text{cm}^2)$",
+    "$9\\pi (\\text{cm}^2)$",
+    "$48\\pi (\\text{cm}^2)$"
+   ],
+   "answer": "B",
+   "solution": "Khi quay hình chữ nhật quanh chiều dài $h = 4\\text{cm}$, ta được hình trụ có bán kính đáy $r = 1,5\\text{cm}$ và chiều cao $h = 4\\text{cm}$.\nDiện tích xung quanh hình trụ là: $S_{xq} = 2\\pi rh = 2 \\cdot \\pi \\cdot 1,5 \\cdot 4 = 12\\pi (\\text{cm}^2)$.",
+   "lesson": "g9/cylinders-and-cones",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wttrod",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Hình trụ và hình nón",
+   "variant": false,
+   "prompt": "Cho tam giác ABC vuông tại A có $AB = 3\\text{cm}$, $AC = 4\\text{cm}$. Quay tam giác ABC một vòng quanh cạnh AC ta được một hình nón có bán kính đáy bằng:",
+   "options": [
+    "$5\\text{cm}$",
+    "$4\\text{cm}$",
+    "$3\\text{cm}$",
+    "$6\\text{cm}$"
+   ],
+   "answer": "C",
+   "solution": "Khi quay tam giác ABC vuông tại A một vòng quanh cạnh góc vuông AC, ta được hình nón có chiều cao $h = AC = 4\\text{cm}$ và bán kính đáy $r = AB = 3\\text{cm}$.",
+   "lesson": "g9/cylinders-and-cones",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wttrod",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hình cầu",
+   "variant": false,
+   "prompt": "Khi quay nửa hình tròn tâm O đường kính $AB = 5\\text{cm}$ một vòng quanh AB ta được một hình cầu có bán kính bằng:",
+   "options": [
+    "$2,5\\text{cm}$",
+    "$10\\text{cm}$",
+    "$5\\text{cm}$",
+    "$25\\text{cm}$"
+   ],
+   "answer": "A",
+   "solution": "Bán kính của hình cầu được tạo thành bằng bán kính của nửa hình tròn: $R = \\frac{AB}{2} = \\frac{5}{2} = 2,5\\text{cm}$.",
+   "lesson": "g9/spheres",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wttrod",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Hình trụ và hình nón",
+   "variant": false,
+   "prompt": "Diện tích xung quanh của hình nón có bán kính đáy $r$ (cm) và độ dài đường sinh $l$ (cm) là:",
+   "options": [
+    "$S_{xq} = \\pi rh (\\text{cm}^2)$",
+    "$S_{xq} = \\pi rl (\\text{cm}^2)$",
+    "$S_{xq} = 2\\pi rh (\\text{cm}^2)$",
+    "$S_{xq} = \\frac{1}{3}\\pi rl (\\text{cm}^2)$"
+   ],
+   "answer": "B",
+   "solution": "Công thức tính diện tích xung quanh hình nón là $S_{xq} = \\pi rl$.",
+   "lesson": "g9/cylinders-and-cones",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "wttrod",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hình cầu",
+   "variant": false,
+   "prompt": "Thể tích hình cầu có bán kính $R$ (cm) là:",
+   "options": [
+    "$V = \\frac{3}{4}\\pi R^3 (\\text{cm}^3)$",
+    "$V = \\frac{4}{3}\\pi R^2 (\\text{cm}^2)$",
+    "$V = \\frac{4}{3}\\pi R^3 (\\text{cm}^3)$",
+    "$V = 4\\pi R^3 (\\text{cm}^3)$"
+   ],
+   "answer": "C",
+   "solution": "Công thức tính thể tích hình cầu là $V = \\frac{4}{3}\\pi R^3$.",
+   "lesson": "g9/spheres",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "wttrod",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hình trụ và hình nón",
+   "variant": false,
+   "prompt": "Cho một hình trụ và một hình nón có chiều cao và bán kính đáy cùng bằng $a$ (cm). Phát biểu nào là đúng:",
+   "options": [
+    "Thể tích của hình trụ gấp đôi thể tích của hình nón.",
+    "Diện tích xung quanh của hình trụ gấp đôi diện tích xung quanh của hình nón.",
+    "Diện tích toàn phần của hình trụ gấp đôi diện tích toàn phần của hình nón.",
+    "Thể tích của hình trụ gấp ba lần thể tích của hình nón."
+   ],
+   "answer": "D",
+   "solution": "Thể tích hình trụ là $\\pi a^3$, thể tích hình nón là $\\frac{1}{3}\\pi a^3$. Vậy thể tích hình trụ gấp ba lần thể tích hình nón.",
+   "lesson": "g9/cylinders-and-cones",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wttrod",
+   "type": "sa",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Xác suất của biến cố liên quan tới phép thử",
+   "variant": false,
+   "prompt": "Rút ra một lá bài từ bộ bài tây 52 lá. Xác suất để được lá cơ là:",
+   "options": [],
+   "answer": "$1/4$",
+   "solution": "Bộ bài tây có 52 lá, trong đó có 13 lá cơ.\nXác suất để rút được lá cơ là: $P = \\frac{13}{52} = \\frac{1}{4}$.",
+   "lesson": "g9/event-probability-experiments",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lbxc2e",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp",
+   "variant": false,
+   "prompt": "Cho tập hợp $M = \\{n \\in \\mathbb{N} \\mid n \\le 5\\}$. Cách viết tập hợp $M$ nào sau đây là đúng?",
+   "options": [
+    "$M = \\{ 0; 1; 2; 3; 4; 5 \\}$",
+    "$M = \\{ 1; 2; 3; 4; 5 \\}$",
+    "$M = \\{ 0; 1; 2; 3; 4 \\}$",
+    "$M = \\{ 1; 2; 3; 4 \\}$"
+   ],
+   "answer": "A",
+   "solution": "Tập hợp $M$ gồm các số tự nhiên $n$ sao cho $n \\le 5$. Các số tự nhiên nhỏ hơn hoặc bằng 5 là $0, 1, 2, 3, 4, 5$. Do đó $M = \\{ 0; 1; 2; 3; 4; 5 \\}$.",
+   "lesson": "g6/intro-to-sets",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "lbxc2e",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Số nguyên tố",
+   "variant": false,
+   "prompt": "Các số nguyên tố có một chữ số gồm",
+   "options": [
+    "$1; 2; 3; 5; 7$",
+    "$2; 3; 5; 7$",
+    "$2; 3; 5; 7; 9$",
+    "$1; 3; 5; 7; 9$"
+   ],
+   "answer": "B",
+   "solution": "Số nguyên tố là số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó. Các số nguyên tố có một chữ số là $2, 3, 5, 7$. Số 1 không phải là số nguyên tố, số 9 chia hết cho 3 nên không phải là số nguyên tố.",
+   "lesson": "g6/prime-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "lbxc2e",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "variant": false,
+   "prompt": "Trong các khẳng định sau, khẳng định nào đúng?",
+   "options": [
+    "Hình chữ nhật có hai đường chéo vuông góc với nhau.",
+    "Hình thoi có hai đường chéo bằng nhau.",
+    "Tam giác đều có 3 góc vuông.",
+    "Hình vuông có các cạnh đối song song."
+   ],
+   "answer": "D",
+   "solution": "Hình vuông có hai cặp cạnh đối song song. Hai đường chéo của hình chữ nhật không nhất thiết vuông góc, hai đường chéo của hình thoi không nhất thiết bằng nhau. Mỗi góc của tam giác đều bằng $60^\\circ$.",
+   "lesson": "g6/triangles-squares-hexagons",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ftixls",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Trong các số sau, số nào không phải là số hữu tỉ?",
+   "options": [
+    "$-12$",
+    "$\\frac{1}{5}$",
+    "$3,2$",
+    "$\\frac{4}{0}$"
+   ],
+   "answer": "D",
+   "solution": "Các số $-12$, $\\frac{1}{5}$ và $3,2$ đều là số hữu tỉ. Biểu thức $\\frac{4}{0}$ không xác định vì mẫu bằng 0.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ftixls",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Khẳng định nào là đúng trong các khẳng định sau?",
+   "options": [
+    "$-\\frac{4}{3} \\in \\mathbb{Z}$",
+    "$-4 \\in \\mathbb{N}$",
+    "$3,2 \\in \\mathbb{Q}$",
+    "$\\frac{4}{0} \\in \\mathbb{Q}$"
+   ],
+   "answer": "C",
+   "solution": "Số $3,2$ là số thập phân hữu hạn nên nó là số hữu tỉ, tức là $3,2 \\in \\mathbb{Q}$. Các khẳng định còn lại sai vì $-\\frac{4}{3} \\notin \\mathbb{Z}$, $-4 \\notin \\mathbb{N}$, và $\\frac{4}{0}$ không xác định.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ftixls",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Số đối của số hữu tỉ $0,75$ là",
+   "options": [
+    "$-0,75$",
+    "$\\frac{75}{10}$",
+    "$\\frac{10}{75}$",
+    "$-7,5$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của số hữu tỉ $a$ là $-a$. Do đó, số đối của $0,75$ là $-0,75$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ftixls",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Số $x^5$ là kết quả của phép toán",
+   "options": [
+    "$x^{10} : x^2$",
+    "$x^3 \\cdot x^2$",
+    "$x^8 - x^3$",
+    "$x^5 \\cdot x$"
+   ],
+   "answer": "B",
+   "solution": "Áp dụng công thức nhân hai lũy thừa cùng cơ số: $x^m \\cdot x^n = x^{m+n}$, ta có $x^3 \\cdot x^2 = x^{3+2} = x^5$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ftixls",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+   "variant": false,
+   "prompt": "Tổng số đo của hai góc kề bù bằng bao nhiêu?",
+   "options": [
+    "$60^\\circ$",
+    "$90^\\circ$",
+    "$120^\\circ$",
+    "$180^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Hai góc kề bù có tổng số đo bằng $180^\\circ$.",
+   "lesson": "g7/angle-pairs-bisectors",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ftixls",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+   "variant": false,
+   "prompt": "Cho hai tam giác $ABC$ và $A'B'C'$ có $AB = A'B'$, $AC = A'C'$, $BC = B'C'$; $\\widehat{A} = \\widehat{A'}$, $\\widehat{B} = \\widehat{B'}$, $\\widehat{C} = \\widehat{C'}$. Khi đó ta có:",
+   "options": [
+    "$\\Delta ABC = \\Delta A'B'C'$",
+    "$\\Delta ABC = \\Delta B'A'C'$",
+    "$\\Delta ABC = \\Delta C'B'A'$",
+    "$\\Delta ABC = \\Delta C'A'B'$"
+   ],
+   "answer": "A",
+   "solution": "Theo kí hiệu bằng nhau của tam giác, các đỉnh tương ứng phải viết theo đúng thứ tự: $A$ ứng với $A'$, $B$ ứng với $B'$, $C$ ứng với $C'$. Do đó $\\Delta ABC = \\Delta A'B'C'$.",
+   "lesson": "g7/congruent-triangles-sss",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ftixls",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta MNP = \\Delta DEF$. Khẳng định nào dưới đây đúng?",
+   "options": [
+    "$MN = EF$",
+    "$MP = DE$",
+    "$MN = DF$",
+    "$MN = DE$"
+   ],
+   "answer": "D",
+   "solution": "Vì $\\Delta MNP = \\Delta DEF$ nên các cạnh tương ứng bằng nhau: $MN = DE$, $NP = EF$, $MP = DF$. Do đó khẳng định $MN = DE$ là đúng.",
+   "lesson": "g7/congruent-triangles-sss",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ftixls",
+   "type": "tl",
+   "anchor": "bai-1-b",
+   "title": "Bài 1.b",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Tính: $(-4)^3 : (-4)$",
+   "options": [],
+   "answer": "16",
+   "solution": "$(-4)^3 : (-4) = (-4)^{3-1} = (-4)^2 = 16$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "hjrda6",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả của tổng sau: $\\frac{3x}{1+x^2} + \\frac{-3x+1}{1+x^2}$",
+   "options": [
+    "$\\frac{6x}{1+x^2}$",
+    "$\\frac{-6x}{1+x^2}$",
+    "$\\frac{-1}{1+x^2}$",
+    "$\\frac{1}{1+x^2}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $\\frac{3x}{1+x^2} + \\frac{-3x+1}{1+x^2} = \\frac{3x - 3x + 1}{1+x^2} = \\frac{1}{1+x^2}$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "hjrda6",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả của phép tính sau: $\\frac{3+5x}{x-1} - \\frac{2+3x}{x-1}$",
+   "options": [
+    "$\\frac{1-2x}{x-1}$",
+    "$\\frac{1+2x}{x-1}$",
+    "$\\frac{5+8x}{x-1}$",
+    "$\\frac{5-8x}{x-1}$"
+   ],
+   "answer": "B",
+   "solution": "Với $x\\ne 1$, ta có $\\frac{3+5x}{x-1}-\\frac{2+3x}{x-1}=\\frac{3+5x-2-3x}{x-1}=\\frac{1+2x}{x-1}$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "hjrda6",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+   "options": [
+    "$y = 0.x + 3$",
+    "$x^2 - 2 = 0$",
+    "$\\frac{1}{2}x - 3 = 0$",
+    "$\\frac{5}{x} + 1 = 0$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình bậc nhất một ẩn có dạng $ax + b = 0$ (với $a \\neq 0$). Do đó $\\frac{1}{2}x - 3 = 0$ là phương trình bậc nhất một ẩn.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
    ]
   }
  ]
