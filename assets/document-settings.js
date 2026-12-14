@@ -206,23 +206,25 @@
       if (!generic(examName || titleUpper)) add(exam, 'strong', examName || titleUpper);
       if (examName && examName !== titleUpper && !generic(titleUpper)) add(exam, 'strong', title);
       const subject = details('subject') || (kind === 'test' ? (isVi ? 'Toán' : 'Mathematics') : '');
-      const viTest = isVi && kind === 'test';
+      const isTest = kind === 'test';
       let grade = details('grade').trim();
-      if (viTest) {
-        grade = grade.replace(/^lớp\s*:?\s*/i, '');
+      if (isTest) {
+        const gradePrefix = isVi ? /^lớp\s*:?\s*/i : /^grade\s*:?\s*/i;
+        grade = grade.replace(gradePrefix, '');
         const parts = (subtitle || '').split('·').map(part => part.trim());
         for (const [index, part] of parts.entries()) {
-          const match = part.match(/^lớp\s*:?\s*(\d[\w.-]*)$/i);
-          if (!match) continue;
-          grade ||= match[1];
+          if (!gradePrefix.test(part)) continue;
+          const value = part.replace(gradePrefix, '');
+          if (!/^\d[\w.-]*$/.test(value)) continue;
+          grade ||= value;
           parts.splice(index, 1);
           subtitle = parts.filter(Boolean).join(' · ');
           break;
         }
       }
       const subjectLine = subject && `${labels.subject}: ${subject.toLocaleUpperCase(language)}`;
-      const gradeLine = grade && (viTest ? `${labels.grade} ${grade}` : `${labels.grade}: ${grade}`);
-      add(exam, 'strong', [subjectLine, gradeLine].filter(Boolean).join(viTest ? ' - ' : ' – '));
+      const gradeLine = grade && (isTest ? `${labels.grade} ${grade}` : `${labels.grade}: ${grade}`);
+      add(exam, 'strong', [subjectLine, gradeLine].filter(Boolean).join(isTest ? ' - ' : ' – '));
       if (details('year')) add(exam, 'p', `${labels.year}: ${details('year')}`);
       const time = details('duration') || duration || (kind === 'test' ? (isVi ? '…… phút' : '…… minutes') : '');
       if (time) add(exam, 'em', `${labels.duration}: ${time}`);
