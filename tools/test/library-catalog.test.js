@@ -1,0 +1,31 @@
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { libraryArchive, dropboxPages, dropboxDownloadUrl } = require('../library-dropbox');
+const { renderLibrary } = require('../library');
+
+for (const lang of ['vi','en']) {
+  test('All library folder files are indexed once, including their previews: ' + lang, () => {
+    const archive = libraryArchive(lang);
+    const pages = dropboxPages(lang, { library:'resources', exam:'papers' });
+    const links = pages.filter(p => p.section === 'library').flatMap(p => (p.files || []).map(f => dropboxDownloadUrl(f.path)));
+    assert.deepEqual(archive.map(row => row[3]).sort(), links.sort());
+    assert.equal(new Set(links).size, links.length);
+    const html = renderLibrary(lang, '', '', '', '', '');
+    assert.deepEqual(JSON.parse(html.match(/id="library-data">([^<]+)<\/script>/)[1]).archive, archive);
+    assert.ok(html.includes('data-pick="lop"'));
+    for (const p of pages.filter(p => p.movedTo && p.movedTo.includes('resources/'))) {
+      assert.ok(pages.some(item => item.dir === p.movedTo && item.files?.length));
+    }
+  });
+}
+test('Reviewed worksheets and lesson plans are routed to the correct folders', () => {
+  const rows = libraryArchive('vi');
+  assert.ok(rows.some(([g,k,t]) => g === 11 && k === 'giao-an-bai-giang' && /Hàm số mũ/.test(t)));
+  assert.ok(rows.some(([g,k,t]) => g === 10 && /Khái niệm vectơ và ứng dụng/.test(t)));
+  for (const [g,k,t] of rows) {
+    if (g > 0 && g <= 5) assert.doesNotMatch(t,/đạo hàm|tích phân|hình chóp|mặt cầu|vect[oơ]|mặt phẳng|cấp số cộng/i);
+    if (/Giáo án Toán/.test(t)) assert.equal(k,'giao-an-bai-giang');
+  }
+});

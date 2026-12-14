@@ -72,6 +72,7 @@ const collections = [
   { id: 'hoc-sinh-gioi', section: 'exam', vi: 'Đề học sinh giỏi', en: 'Maths competition papers', byGrade: true },
   { id: 'de-luyen', section: 'exam', vi: 'Đề luyện và đề khảo sát', en: 'Practice and assessment papers', byGrade: true },
   { id: 'tuyen-sinh-khac', section: 'exam', vi: 'Đề tuyển sinh khác', en: 'Other entrance papers' },
+  { id: 'de-thi', section: 'library', vi: 'Bộ đề kiểm tra', en: 'Test collections', byGrade: true },
   { id: 'chuyen-de', section: 'library', vi: 'Chuyên đề và đề cương Toán', en: 'Maths topics and revision guides', byGrade: true },
   { id: 'phieu-bai-tap', section: 'library', vi: 'Phiếu bài tập Toán', en: 'Maths worksheets', byGrade: true },
   { id: 'giao-an-bai-giang', section: 'library', vi: 'Giáo án và bài giảng', en: 'Lesson plans and teaching materials', byGrade: true },
@@ -90,6 +91,9 @@ function placementFor(file) {
   const reviewedExam = file.reviewed?.examCollection;
   if (reviewedExam?.startsWith('lop-')) return ['hoc-sinh-gioi', Number(reviewedExam.slice(4))];
   if (reviewedExam) return [reviewedExam, grade];
+  // Editorial corrections must take precedence over the importer’s inferred category.
+  if (file.reviewed?.libraryFolder) return [file.reviewed.libraryFolder, grade];
+  if (/(?:Giáo án|Bài giảng) /.test(file.reviewed?.title || '')) return ['giao-an-bai-giang', grade];
   if (file.reviewed?.category === 'kho-phieu') return ['phieu-bai-tap', grade];
   if (file.reviewed?.category === 'kho-tai-lieu') return ['chuyen-de', grade];
 
@@ -220,7 +224,34 @@ function dropboxPages(lang, roots) {
         parentDir: dir, parentName: info.name }, [...child.files].sort(byTitle));
     }
   }
+  // Retain bookmarked folders and page numbers that became empty after reclassification.
+  for (const [id, grade, page] of [['phieu-bai-tap', 2, 1], ['chuyen-de', 12, 3], ['chuyen-de', 11, 2],
+    ['chuyen-de', 10, 2], ['phieu-bai-tap', 9, 2]]) {
+    const parentDir = roots.library + '/' + id;
+    const dir = groupPage(parentDir + '/' + gradeDir(grade), page);
+    if (pages.some(item => item.dir === dir)) continue;
+    const parentName = collectionById.get(id)[lang];
+    pages.push({ section: 'library', dir, parentName, parentDir, name: parentName + ' · ' + gradeName(lang, grade),
+      movedTo: grade === 2 ? (lang === 'vi' ? 'vi/lop-2' : 'grade-2') : parentDir + '/' + gradeDir(grade) });
+  }
   return pages;
+}
+
+function libraryArchive(lang) {
+  const rows = [];
+  for (const { id, section } of collections) {
+    if (section !== 'library') continue;
+    for (const [grade, files] of folders.get(id)) {
+      for (const file of [...files].sort(byTitle)) {
+        const title = fileTitle(file);
+        const period = file.reviewed?.period || '';
+        rows.push([grade, id, title, dropboxDownloadUrl(file.path), fileKind(file),
+          previewFor(file) || '', fileSize(lang, downloadBytes(file)), period,
+          file.reviewed?.libraryNote || '']);
+      }
+    }
+  }
+  return rows;
 }
 
 function dropboxPageDescription(lang, page) {
@@ -243,6 +274,11 @@ function renderDropboxCollections(lang, root, section) {
 function renderDropboxPage(lang, page) {
   const vi = lang === 'vi';
   const format = new Intl.NumberFormat(vi ? 'vi-VN' : 'en-US');
+  if (page.movedTo) {
+    const notice = vi ? 'Tài liệu ở trang này đã được phân loại lại.' : 'These resources have been reclassified.';
+    const label = page.movedTo.endsWith('-2') ? (vi ? 'Học Toán lớp 2' : 'Grade 2 maths') : (vi ? 'Mở thư mục đã cập nhật' : 'Open updated folder');
+    return '<p>' + notice + '</p><a class="btn" href="' + url(page.movedTo) + '">' + label + '</a>';
+  }
   if (page.children) {
     return '<div class="prose"><ul>' + page.children.map((entry) =>
       '<li><a href="' + url(entry.dir) + '">' + esc(entry.name) + '</a> (' + format.format(entry.files.length) + ')</li>'
@@ -278,4 +314,4 @@ function renderDropboxPage(lang, page) {
     }).join('')}</ul>${navigation}</div>${hasDropboxPreviews(page) ? renderPreviewPanel(lang) : ''}`;
 }
 
-module.exports = { dropboxPages, dropboxPageDescription, dropboxDownloadUrl, dropboxSourceUrl, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage, wordPreviewJobs, wordPreviewKey };
+module.exports = { libraryArchive, dropboxPages, dropboxPageDescription, dropboxDownloadUrl, dropboxSourceUrl, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage, wordPreviewJobs, wordPreviewKey };

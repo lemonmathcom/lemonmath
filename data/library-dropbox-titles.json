@@ -29,5 +29,340 @@
     "description": "Đề chính thức của Sở GD&ĐT Bạc Liêu, thời gian 150 phút, có mục đáp án ở cuối tài liệu.",
     "destination": "kho-de/tuyen-sinh-lop-10/toan-chuyen/de-thi-vao-10-toan-chuyen-bac-lieu-2025-2026-co-dap-an.docx",
     "examCollection": "tuyen-sinh-10"
+  },
+  "THPT/CD21. DUONG THANG VUONG GOC VS MP-PHEP CHIEU VUONG GOC - CH.docx": {
+    "grade": 11,
+    "title": "Đường thẳng vuông góc với mặt phẳng và phép chiếu vuông góc – Chuyên đề Toán 11",
+    "description": "Chuyên đề về đường thẳng vuông góc với mặt phẳng và phép chiếu vuông góc cho lớp 11."
+  },
+  "THPT/CD21. DUONG THANG VUONG GOC VS MP-PHEP CHIEU VUONG GOC.docx": {
+    "grade": 11,
+    "title": "Đường thẳng vuông góc với mặt phẳng và phép chiếu vuông góc – Chuyên đề Toán 11 có lời giải",
+    "description": "Chuyên đề về đường thẳng vuông góc với mặt phẳng và phép chiếu vuông góc cho lớp 11."
+  },
+  "THPT/CD 17. KHAI NIEM VECTO - CH.docx": {
+    "grade": 10,
+    "title": "Khái niệm vectơ và ứng dụng – Chuyên đề Toán 10",
+    "description": "Chuyên đề về khái niệm vectơ và ứng dụng cho lớp 10."
+  },
+  "THPT/CD 17. KHAI NIEM VECTO.docx": {
+    "grade": 10,
+    "title": "Khái niệm vectơ và ứng dụng – Chuyên đề Toán 10 có lời giải",
+    "description": "Chuyên đề về khái niệm vectơ và ứng dụng cho lớp 10."
+  },
+  "THPT/CD6. HAM SO HUU TI - CH.docx": {
+    "grade": 12,
+    "title": "Khảo sát hàm số hữu tỉ – Chuyên đề Toán 12",
+    "description": "Chuyên đề về khảo sát hàm số hữu tỉ cho lớp 12."
+  },
+  "THPT/CD6. HAM SO HUU TI.docx": {
+    "grade": 12,
+    "title": "Khảo sát hàm số hữu tỉ – Chuyên đề Toán 12 có lời giải",
+    "description": "Chuyên đề về khảo sát hàm số hữu tỉ cho lớp 12."
+  },
+  "THPT/CD 6. BAT PHUONG TRINH BAC HAI - CH.docx": {
+    "grade": 10,
+    "title": "Bất phương trình bậc hai – Chuyên đề Toán 10",
+    "description": "Chuyên đề về bất phương trình bậc hai cho lớp 10."
+  },
+  "THPT/CD 6. BAT PHUONG TRINH BAC HAI.docx": {
+    "grade": 10,
+    "title": "Bất phương trình bậc hai – Chuyên đề Toán 10 có lời giải",
+    "description": "Chuyên đề về bất phương trình bậc hai cho lớp 10."
+  },
+  "THPT/CD 23. PHUONG TRINH DUONG TRON - CH.docx": {
+    "grade": 10,
+    "title": "Phương trình đường tròn trong mặt phẳng tọa độ – Chuyên đề Toán 10",
+    "description": "Chuyên đề về phương trình đường tròn trong mặt phẳng tọa độ cho lớp 10."
+  },
+  "THPT/CD 23. PHUONG TRINH DUONG TRON.docx": {
+    "grade": 10,
+    "title": "Phương trình đường tròn trong mặt phẳng tọa độ – Chuyên đề Toán 10 có lời giải",
+    "description": "Chuyên đề về phương trình đường tròn trong mặt phẳng tọa độ cho lớp 10."
+  },
+  "THPT/CD 2. UNG DUNG BAT PHUONG TRINH BAC NHAT - CH.docx": {
+    "grade": 10,
+    "title": "Ứng dụng bất phương trình bậc nhất hai ẩn – Chuyên đề Toán 10",
+    "description": "Chuyên đề về ứng dụng bất phương trình bậc nhất hai ẩn cho lớp 10."
+  },
+  "THPT/CD 2. UNG DUNG BAT PHUONG TRINH BAC NHAT.docx": {
+    "grade": 10,
+    "title": "Ứng dụng bất phương trình bậc nhất hai ẩn – Chuyên đề Toán 10 có lời giải",
+    "description": "Chuyên đề về ứng dụng bất phương trình bậc nhất hai ẩn cho lớp 10."
+  },
+  "THPT/CD 3. UNG DUNG HE BAT PHUONG TRINH BAC NHAT - CH.docx": {
+    "grade": 10,
+    "title": "Ứng dụng hệ bất phương trình bậc nhất hai ẩn – Chuyên đề Toán 10",
+    "description": "Chuyên đề về ứng dụng hệ bất phương trình bậc nhất hai ẩn cho lớp 10."
+  },
+  "THPT/CD 3. UNG DUNG HE BAT PHUONG TRINH BAC NHAT.docx": {
+    "grade": 10,
+    "title": "Ứng dụng hệ bất phương trình bậc nhất hai ẩn – Chuyên đề Toán 10 có lời giải",
+    "description": "Chuyên đề về ứng dụng hệ bất phương trình bậc nhất hai ẩn cho lớp 10."
+  },
+  "Lớp 12/Chuyên đề 31. Phương trình đường thẳng- đáp án-p2 (237e905eec-1).docx": {
+    "grade": 12,
+    "title": "Cực trị hình học trong không gian Oxyz, phần 2 – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về cực trị hình học trong không gian Oxyz, phần 2 cho lớp 12."
+  },
+  "Lớp 12/thuvienhoclieu.com-Cac-dang-bai-tap-ung-dung-Tich-phan-de-giai-toan-thuc-te (1).docx": {
+    "grade": 12,
+    "title": "Ứng dụng tích phân trong thực tế – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về ứng dụng tích phân trong thực tế cho lớp 12."
+  },
+  "Lớp 12/File đáp án p2.docx": {
+    "grade": 12,
+    "title": "Cực trị hình học với mặt cầu – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về cực trị hình học với mặt cầu cho lớp 12."
+  },
+  "Lớp 12/DẠNG-TOÁN-39-TÌM-THAM-SỐ-ĐỂ-HÀM-SỐ-BẬC 1-TRÊN-BẬC 1-ĐƠN-ĐIỆU.docx": {
+    "grade": 12,
+    "title": "Tìm tham số để hàm phân thức bậc nhất trên bậc nhất đơn điệu – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về tìm tham số để hàm phân thức bậc nhất trên bậc nhất đơn điệu cho lớp 12."
+  },
+  "THPT/File câu hỏi (e8c365ba9b-1).docx": {
+    "grade": 11,
+    "title": "Khoảng cách từ điểm đến mặt phẳng – Bài tập Toán 11",
+    "description": "Bài tập về khoảng cách từ điểm đến mặt phẳng cho lớp 11."
+  },
+  "THPT/File đáp án dạng 1 (2edd69a554-1).docx": {
+    "grade": 11,
+    "title": "Khoảng cách từ điểm đến mặt phẳng – Bài tập Toán 11 có lời giải",
+    "description": "Bài tập về khoảng cách từ điểm đến mặt phẳng cho lớp 11."
+  },
+  "Lớp 01/doc/120-bai-toan-chon-loc-lop-1-2-1.docx": {
+    "grade": 1,
+    "title": "120 bài toán chọn lọc – Bài tập Toán 1",
+    "description": "Đếm, so sánh số và luyện tính trong phạm vi lớp 1."
+  },
+  "Lớp 12/Bài 02_Dạng 03. Tích phân của hàm số cho bởi nhiều công thức_HS.docx": {
+    "grade": 12,
+    "title": "Tích phân của hàm số cho bởi nhiều công thức – Bài tập Toán 12",
+    "description": "Bài tập về tích phân của hàm số cho bởi nhiều công thức cho lớp 12."
+  },
+  "Lớp 12/Bài 02_Dạng 03. Tích phân của hàm số cho bởi nhiều công thức_GV.docx": {
+    "grade": 12,
+    "title": "Tích phân của hàm số cho bởi nhiều công thức – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về tích phân của hàm số cho bởi nhiều công thức cho lớp 12."
+  },
+  "Lớp 12/Bài 02_Dạng 04. Ứng dụng tích phân giải bài toán thực tế_HS.docx": {
+    "grade": 12,
+    "title": "Ứng dụng tích phân giải bài toán thực tế – Bài tập Toán 12",
+    "description": "Bài tập về ứng dụng tích phân giải bài toán thực tế cho lớp 12."
+  },
+  "Lớp 12/Bài 02_Dạng 04. Ứng dụng tích phân giải bài toán thực tế_GV.docx": {
+    "grade": 12,
+    "title": "Ứng dụng tích phân giải bài toán thực tế – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về ứng dụng tích phân giải bài toán thực tế cho lớp 12."
+  },
+  "Lớp 12/Bài 03_Dạng 02. Viết phương trình mặt cầu_HS.docx": {
+    "grade": 12,
+    "title": "Viết phương trình mặt cầu – Bài tập Toán 12",
+    "description": "Bài tập về viết phương trình mặt cầu cho lớp 12."
+  },
+  "Lớp 12/Bài 03_Dạng 02. Viết phương trình mặt cầu_GV.docx": {
+    "grade": 12,
+    "title": "Viết phương trình mặt cầu – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về viết phương trình mặt cầu cho lớp 12."
+  },
+  "Lớp 12/DẠNG-TOÁN-2-CẤP-SỐ-CỘNG-CẤP-SỐ-NHÂN.docx": {
+    "grade": 11,
+    "title": "Cấp số cộng và cấp số nhân – Bài tập Toán 11 có lời giải",
+    "description": "Bài tập về cấp số cộng và cấp số nhân cho lớp 11."
+  },
+  "Lớp 12/BAI TOAN 2. CUC TRI -P3 - Cauhoi.docx": {
+    "grade": 12,
+    "title": "Cực trị hình học Oxyz với mặt cầu và khối nón – Bài tập Toán 12",
+    "description": "Bài tập về cực trị hình học Oxyz với mặt cầu và khối nón cho lớp 12."
+  },
+  "Lớp 12/BAI TOAN 2. CUC TRI -P1 - Cauhoi.docx": {
+    "grade": 12,
+    "title": "Cực trị trong hệ tọa độ Oxyz – Bài tập Toán 12",
+    "description": "Bài tập về cực trị trong hệ tọa độ Oxyz cho lớp 12."
+  },
+  "Lớp 12/BAI TOAN 2. CUC TRI -P1.docx": {
+    "grade": 12,
+    "title": "Cực trị trong hệ tọa độ Oxyz – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về cực trị trong hệ tọa độ Oxyz cho lớp 12."
+  },
+  "Lớp 12/DẠNG-TOÁN-3-SỬ-DỤNG-CÁC-CÔNG-THỨC-LIÊN-QUAN-ĐẾN-HÌNH-NÓN.docx": {
+    "grade": 12,
+    "title": "Ứng dụng công thức hình nón và tối ưu thể tích – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về ứng dụng công thức hình nón và tối ưu thể tích cho lớp 12."
+  },
+  "Lớp 12/BAI TOAN 3. UNG DUNG GIAI TOAN HHKG - Cauhoi.docx": {
+    "grade": 12,
+    "title": "Ứng dụng phương pháp tọa độ Oxyz giải toán hình học không gian – Bài tập Toán 12",
+    "description": "Bài tập về ứng dụng phương pháp tọa độ Oxyz giải toán hình học không gian cho lớp 12."
+  },
+  "Lớp 12/BAI TOAN 3. UNG DUNG GIAI TOAN HHKG.docx": {
+    "grade": 12,
+    "title": "Ứng dụng phương pháp tọa độ Oxyz giải toán hình học không gian – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về ứng dụng phương pháp tọa độ Oxyz giải toán hình học không gian cho lớp 12."
+  },
+  "Lớp 03/doc/Toán lớp 3. 102 bài tập từ cơ bản đến nâng cao.docx": {
+    "grade": 3,
+    "title": "102 bài tập từ cơ bản đến nâng cao – Bài tập Toán 3",
+    "description": "Luyện bài toán có lời văn, phép tính và hình học lớp 3."
+  },
+  "Lớp 11/D04 - Tính xác suất bằng công thức cộng xác suất - Muc do 2.doc": {
+    "grade": 11,
+    "title": "Quy tắc cộng xác suất – Bài tập Toán 11 có lời giải",
+    "description": "Bài tập về quy tắc cộng xác suất cho lớp 11."
+  },
+  "Lớp 04/on-tap-he-toan-tieng-viet-lop-4-len-lop-5-1.doc": {
+    "grade": 4,
+    "title": "Ôn hè từ lớp 4 lên lớp 5 – Bài tập Toán 4",
+    "description": "Củng cố kiến thức lớp 4 trước khi học lớp 5."
+  },
+  "Lớp 12/DẠNG-TOÁN-4-XÉT-SỰ-ĐƠN-ĐIỆU-DỰA-VÀO-BBT.docx": {
+    "grade": 12,
+    "title": "Xét tính đơn điệu dựa vào bảng biến thiên – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về xét tính đơn điệu dựa vào bảng biến thiên cho lớp 12."
+  },
+  "Lớp 12/DẠNG-TOÁN-6-GIẢI-PHƯƠNG-TRÌNH-BẤT-PHƯƠNG-TRÌNH-LOGARIT.docx": {
+    "grade": 11,
+    "title": "Phương trình và bất phương trình lôgarit – Bài tập Toán 11 có lời giải",
+    "description": "Bài tập về phương trình và bất phương trình lôgarit cho lớp 11."
+  },
+  "Lớp 12/DẠNG-TOÁN-7-SỬ-DỤNG-TÍNH-CHẤT-CỦA-TÍCH-PHÂN.docx": {
+    "grade": 12,
+    "title": "Tính chất của tích phân – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về tính chất của tích phân cho lớp 12."
+  },
+  "Dùng chung/Bài toán thực tế tính đơn điệu.docx": {
+    "grade": 12,
+    "title": "Bài toán thực tế về tính đơn điệu của hàm số – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về bài toán thực tế về tính đơn điệu của hàm số cho lớp 12."
+  },
+  "Lớp 12/DẠNG-TOÁN-8-CỰC-TRỊ-HÀM-SỐ.docx": {
+    "grade": 12,
+    "title": "Cực trị của hàm số – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về cực trị của hàm số cho lớp 12."
+  },
+  "Lớp 08/GA-Toan-8-KNTT-HK1.docx": {
+    "grade": 8,
+    "title": "Đa thức và đơn thức, học kỳ I – Giáo án Toán 8",
+    "description": "Kế hoạch bài dạy Toán 8 học kỳ I, bộ Kết nối tri thức.",
+    "libraryFolder": "giao-an-bai-giang"
+  },
+  "Dùng chung/CHUYÊN ĐỀ GIẢI BÀI TOÁN BẰNG CÁCH LẬP HỆ PHƯỜNG TRÌNH.1. CƠ BẢN. HS.docx": {
+    "grade": 9,
+    "title": "Giải bài toán bằng cách lập hệ phương trình – Bài tập Toán 9 có lời giải",
+    "description": "Bài tập về giải bài toán bằng cách lập hệ phương trình cho lớp 9."
+  },
+  "Lớp 11/Chương VI. Bài 3 Hàm số mũ. Hàm số lôgarit-CTST-PTDTNT Bảo yên.docx": {
+    "grade": 11,
+    "title": "Hàm số mũ và hàm số lôgarit – Giáo án Toán 11",
+    "description": "Giáo án về hàm số mũ và hàm số lôgarit cho lớp 11.",
+    "libraryFolder": "giao-an-bai-giang"
+  },
+  "Lớp 12/PHAN A. LY THUYET (2a3a43ebb7-1).docx": {
+    "grade": 12,
+    "title": "Khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu ghép nhóm – Chuyên đề Toán 12",
+    "description": "Chuyên đề về khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu ghép nhóm cho lớp 12."
+  },
+  "Lớp 12/DẠNG-TOÁN-10-SỬ-DỤNG-TÍNH-CHẤT-LOGARIT.docx": {
+    "grade": 11,
+    "title": "Sử dụng tính chất của lôgarit – Bài tập Toán 11 có lời giải",
+    "description": "Bài tập về sử dụng tính chất của lôgarit cho lớp 11."
+  },
+  "Lớp 12/Dạng-TOÁN-11-TÍNH-NGUYÊN-HÀM-BẰNG-CÁCH-SỬ-DỤNG-TÍNH-CHẤT-NGUYÊN-HÀM.docx": {
+    "grade": 12,
+    "title": "Tính nguyên hàm bằng cách sử dụng tính chất – Bài tập Toán 12 có lời giải",
+    "description": "Bài tập về tính nguyên hàm bằng cách sử dụng tính chất cho lớp 12."
+  },
+  "Lớp 06/de-cuong-on-tap-toan-6-ky-2-nam-2023_144202323.docx": {
+    "grade": 6,
+    "title": "Ôn tập cuối học kỳ II – Đề cương Toán 6",
+    "description": "Hệ thống bài ôn tập cuối học kỳ II lớp 6.",
+    "libraryFolder": "chuyen-de",
+    "period": "ck2"
+  },
+  "Lớp 07/thuvienhoclieu.com-De-cuong-on-tap-Toan-7-giua-HK1-nam-2022-2023.docx": {
+    "grade": 7,
+    "title": "Ôn tập giữa học kỳ I – Đề cương Toán 7",
+    "description": "Nội dung ôn tập giữa học kỳ I lớp 7.",
+    "libraryFolder": "chuyen-de",
+    "period": "gk1"
+  },
+  "Lớp 11/cac-dang-toan-trac-nghiem-goc-luong-giac-va-cong-thuc-luong-giac.pdf": {
+    "grade": 10,
+    "title": "Đường tròn lượng giác và công thức lượng giác – Bài tập Toán 10 có lời giải",
+    "description": "Tài liệu theo chương trình cũ, ghi Toán 10 trong bản gốc. Có lời giải.",
+    "libraryNote": "Tài liệu theo chương trình cũ, ghi Toán 10 trong bản gốc. Có lời giải."
+  },
+  "Lớp 10/Bài 01_Dạng 03. Mệnh đề kéo theo, mệnh đề đảo, mệnh đề tương đương_HS.pdf": {
+    "grade": 10,
+    "title": "Mệnh đề kéo theo, mệnh đề đảo và mệnh đề tương đương – Bài tập Toán 10",
+    "description": "Theo nội dung chương Mệnh đề và tập hợp lớp 10. Đầu trang bản gốc ghi lớp 11.",
+    "libraryNote": "Theo nội dung chương Mệnh đề và tập hợp lớp 10. Đầu trang bản gốc ghi lớp 11."
+  },
+  "Lớp 10/Bài 01_Dạng 03. Mệnh đề kéo theo, mệnh đề đảo, mệnh đề tương đương_GV.pdf": {
+    "grade": 10,
+    "title": "Mệnh đề kéo theo, mệnh đề đảo và mệnh đề tương đương – Bài tập Toán 10 có lời giải",
+    "description": "Theo nội dung chương Mệnh đề và tập hợp lớp 10. Đầu trang bản gốc ghi lớp 11.",
+    "libraryNote": "Theo nội dung chương Mệnh đề và tập hợp lớp 10. Đầu trang bản gốc ghi lớp 11."
+  },
+  "Lớp 04/250 BÀI TOÁN CHỌN LỌC LỚP 4.pdf": {
+    "grade": 4,
+    "title": "250 bài toán chọn lọc – Chuyên đề Toán 4",
+    "description": "Tuyển tập nhiều chuyên đề lớp 4, mở đầu bằng trung bình cộng."
+  },
+  "Lớp 06/de-cuong-on-tap-cuoi-hoc-ki-2-toan-6.pdf": {
+    "grade": 6,
+    "title": "Ôn tập cuối học kỳ II, số học và hình học – Đề cương Toán 6",
+    "description": "Đề cương ôn tập cuối học kỳ II lớp 6.",
+    "libraryFolder": "chuyen-de",
+    "period": "ck2"
+  },
+  "Lớp 05/24-de-on-tap-mon-toan-cuoi-nam-lop-5_45202515.docx": {
+    "grade": 5,
+    "title": "Bộ đề kiểm tra cuối năm học 2024–2025 – Đề kiểm tra Toán 5",
+    "description": "Ôn tập và kiểm tra bàn giao chất lượng cuối lớp 5.",
+    "libraryFolder": "de-thi",
+    "period": "ck2"
+  },
+  "Lớp 08/8.3 25 bài hình ôn thi giữa HKII Toán 8.pdf": {
+    "grade": 8,
+    "title": "Ôn tập hình học chương III – Bài tập Toán 8",
+    "description": "Bài tập về hình bình hành và các bài chứng minh hình học lớp 8.",
+    "period": "gk2"
+  },
+  "Lớp 10/GA-Toan-10-Tich-hop-nang-luc-so-HK1.docx": {
+    "grade": 10,
+    "title": "Tích hợp năng lực số, học kỳ I – Giáo án Toán 10",
+    "description": "Giáo án về tích hợp năng lực số, học kỳ I cho lớp 10.",
+    "libraryFolder": "giao-an-bai-giang"
+  },
+  "Lớp 10/thuvienhoclieu.com-GA-Toan-10-Tich-hop-nang-luc-so-HK1.docx": {
+    "grade": 10,
+    "title": "Tích hợp năng lực số, học kỳ I, bản bổ sung – Giáo án Toán 10",
+    "description": "Giáo án về tích hợp năng lực số, học kỳ I, bản bổ sung cho lớp 10.",
+    "libraryFolder": "giao-an-bai-giang"
+  },
+  "Lớp 12/Giáo án môn Toán 12 KNTT BAI 13. UNG DUNG HINH HOC CUA  TICH PHAN.docx": {
+    "grade": 12,
+    "title": "Ứng dụng hình học của tích phân – Giáo án Toán 12",
+    "description": "Giáo án về ứng dụng hình học của tích phân cho lớp 12.",
+    "libraryFolder": "giao-an-bai-giang"
+  },
+  "Lớp 10/Giáo án CV 5512 - Toán 10 - Chân Trời Sáng Tạo - HK2 - File word.docx": {
+    "grade": 10,
+    "title": "Chân trời sáng tạo, học kỳ II – Giáo án Toán 10",
+    "description": "Giáo án về chân trời sáng tạo, học kỳ II cho lớp 10.",
+    "libraryFolder": "giao-an-bai-giang"
+  },
+  "Lớp 10/Giáo án cv 5512 -Toán 10 - Chân trời sáng tạo - HK1 - P1.docx": {
+    "grade": 10,
+    "title": "Chân trời sáng tạo, học kỳ I, phần 1 – Giáo án Toán 10",
+    "description": "Giáo án về chân trời sáng tạo, học kỳ I, phần 1 cho lớp 10.",
+    "libraryFolder": "giao-an-bai-giang"
+  },
+  "Lớp 10/Giáo án cv 5512 -Toán 10 - Chân trời sáng tạo - HK1 - P2.docx": {
+    "grade": 10,
+    "title": "Chân trời sáng tạo, học kỳ I, phần 2 – Giáo án Toán 10",
+    "description": "Giáo án về chân trời sáng tạo, học kỳ I, phần 2 cho lớp 10.",
+    "libraryFolder": "giao-an-bai-giang"
   }
 }

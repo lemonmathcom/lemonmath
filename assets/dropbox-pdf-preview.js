@@ -41,10 +41,12 @@
     return href.href;
   }
 
-  const entries = [];
-  for (const row of document.querySelectorAll('[data-dropbox-preview]')) {
+  const bound = new WeakSet();
+  function bind(row) {
+    if (bound.has(row)) return;
+    bound.add(row);
     const hoverLink = row.querySelector('[data-preview-hover]') || row.querySelector('a');
-    if (!hoverLink) continue;
+    if (!hoverLink) return;
     const openLinks = [...row.querySelectorAll('[data-preview-open]')];
     const fileLink = row.querySelector('[data-preview-download]') || openLinks[0] || hoverLink;
     const kind = row.dataset.previewKind || 'PDF';
@@ -57,7 +59,6 @@
       name: decodeURIComponent(href.pathname.split('/').pop() || ''),
       version: fileLink.dataset.previewVersion || href.searchParams.get('v')
     };
-    entries.push(entry);
     for (const target of new Set([hoverLink, fileLink, ...openLinks])) {
       target.addEventListener('pointerenter', (event) => {
         if (hoverBlockedAt && Math.hypot(event.clientX - hoverBlockedAt.x, event.clientY - hoverBlockedAt.y) > 6) hoverBlockedAt = undefined;
@@ -83,6 +84,11 @@
       });
     }
   }
+
+  document.querySelectorAll('[data-dropbox-preview]').forEach(bind);
+  document.addEventListener('library:preview', event => {
+    if (event.target.matches('[data-dropbox-preview]')) bind(event.target);
+  });
 
   // ---------------------------------------------------------------- panel
   function position(anchor) {

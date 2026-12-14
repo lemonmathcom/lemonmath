@@ -4,6 +4,8 @@ const { createHash } = require('node:crypto');
 const { existsSync } = require('node:fs');
 const path = require('node:path');
 const { esc } = require('./render.js');
+const { libraryArchive } = require('./library-dropbox.js');
+const { catalogFilters } = require('./library-catalog.js');
 const { mascot, icon } = require('./art.js');
 const { renderPreviewPanel } = require('./library-pdf-preview.js');
 const onlineWorksheets = require('../data/library-online.json');
@@ -49,7 +51,7 @@ const termPaths = { 'giua-hk1': 'gk1', 'cuoi-hk1': 'ck1', 'giua-hk2': 'gk2', 'cu
 const libraryText = {
   en: {
     nav: 'Library', title: 'Maths resource library',
-    lead: 'Vietnamese maths exam papers, revision guides and practice worksheets.',
+    lead: 'Find Vietnamese maths papers, worksheets, topics, lesson plans and books by grade or exam.',
     filters: 'Filter the library', grade: 'Grade', gradeName: (n) => 'Grade ' + n,
     allGrades: 'All grades', type: 'Resource type', allTypes: 'All types', clear: 'Clear filters',
     period: 'When to revise', allPeriods: 'Any time', purpose: 'Revision goal',
@@ -79,7 +81,7 @@ const libraryText = {
   },
   vi: {
     nav: 'Thư viện', title: 'Thư viện tài liệu Toán',
-    lead: 'Đề thi, đề luyện, đề cương và phiếu bài tập Toán theo từng lớp và giai đoạn ôn tập.',
+    lead: 'Tìm đề, phiếu bài tập, chuyên đề, giáo án và sách theo lớp hoặc kỳ thi.',
     filters: 'Lọc tài liệu', grade: 'Lớp', gradeName: (n) => 'Lớp ' + n,
     allGrades: 'Tất cả', type: 'Loại tài liệu', allTypes: 'Tất cả', clear: 'Xóa bộ lọc',
     period: 'Thời điểm luyện tập', allPeriods: 'Tất cả', purpose: 'Mục đích ôn tập',
@@ -223,11 +225,11 @@ function renderLibraryCard(row, lang, { titleId, title = row.tieu_de, titleLang 
     ? `<span class="library-date">${icon('clock', 16)}<time datetime="${esc(row.ngay_dang)}" aria-label="${lang === 'vi' ? 'Ngày đăng' : 'Published'} ${dateFormat.format(published)}">${dateFormat.format(published)}</time></span>`
     : '';
 
-  return `<article class="library-card" data-library-grade="${esc(row.lop)}" data-library-type="${esc(row.loai)}" data-library-period="${esc(period)}" aria-labelledby="${titleId}"${preview}>
+  return `<article class="library-card" data-library-grade="${esc(row.lop)}" data-library-type="${esc(row.loai)}" data-library-period="${esc(period)}" data-format="${row.wordOnly ? 'Word' : row.tep_pdf || row.storage || (!row.slug && row.pdf_in) ? 'PDF' : 'web'}" aria-labelledby="${titleId}"${preview}>
     ${libraryThumbnail(row, title, lang)}
     <div class="library-card-body">
       <h2 id="${titleId}" lang="${titleLang}"><a href="${esc(href)}"${titlePreview}>${esc(title)}</a></h2>
-      <p class="library-meta">${date}<span>${esc(grade)} · ${esc(T.types[row.loai])}</span></p>
+      <p class="library-meta">${date}<span>${esc(period === 'vao-10' ? pastPapersText[lang].admissionGrade : grade)} · ${esc(T.types[row.loai])}</span></p>
       ${actions ? `<div class="library-actions">${actions}</div>` : ''}
       ${details}
     </div>
@@ -325,7 +327,7 @@ function renderLibraryResults(lang, rows, count, searchLabel, titles) {
   const grades = [...new Set(rows.map((row) => row.lop))].sort((a, b) => a - b);
   const types = [...new Set(rows.map((row) => row.loai))];
   const periods = rows.map(studyPeriod);
-  return `<form class="library-filters" aria-label="${esc(T.filters)}" data-library-filters hidden>
+  const form = `<form class="library-filters" aria-label="${esc(T.filters)}" data-library-filters hidden>
     ${searchLabel ? `<label class="library-search">${esc(searchLabel)} <input name="q" type="search" aria-controls="library-results"></label>` : ''}
     <label>${esc(T.grade)} <select name="lop" aria-controls="library-results">
       ${option('', T.allGrades)}${grades.map((n) => option(n, T.gradeName(n))).join('')}
@@ -337,7 +339,8 @@ function renderLibraryResults(lang, rows, count, searchLabel, titles) {
       ${option('', T.allPeriods)}${Object.entries(T.periods).filter(([key]) => periods.includes(key)).map(([key, label]) => option(key, label)).join('')}
     </select></label>
     <button class="btn btn-ghost" type="button" data-library-clear>${esc(T.clear)}</button>
-  </form>
+  </form>`;
+  return `${searchLabel ? form : catalogFilters(lang, T, libraryArchive(lang))}
   <p class="library-count" role="status" data-library-count="${esc(count('{shown}', rows.length))}">${esc(count(rows.length, rows.length))}</p>
   <p class="library-empty" data-library-empty hidden>${esc(T.empty)}</p>
   <div class="library-grid" id="library-results">
@@ -356,7 +359,7 @@ function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle, folders, ti
     <p class="hero-actions"><a class="btn btn-ghost" href="${esc(bankUrl)}">${esc(bankTitle)}</a>
     <a class="btn btn-ghost" href="${esc(examUrl)}">${esc(examTitle)}</a></p></div>
     ${mascot({ cls: 'grade-mascot', mood: 'happy' })}</header>
-  ${folders}
+  <details class="library-folders"><summary>${lang === 'vi' ? 'Duyệt thư mục gốc' : 'Browse file folders'}</summary>${folders}</details>
   ${renderLibraryResults(lang, documents, T.count, undefined, titles)}`;
 }
 
