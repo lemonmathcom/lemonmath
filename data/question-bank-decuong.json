@@ -3111,6 +3111,46 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "a783de01ad0f32b8778adbc72c09243d8b0264d7"
+  },
+  "smhlsv": {
+   "grade": 9,
+   "title": "Đề giữa học kì 2 Toán 9 năm 2023 – 2024 trường THCS Quỳnh Xuân – Nghệ An",
+   "source": "Trường THCS Quỳnh Xuân",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "9f3a66db932d76fb83665843efde384381b042f9"
+  },
+  "7i43gp": {
+   "grade": 9,
+   "title": "Đề giữa kì 2 Toán 9 năm 2023 – 2024 trường THCS Trần Hưng Đạo – BR VT",
+   "source": "Trường THCS Trần Hưng Đạo",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "8af7e20ffb66b5ba1d8d2b9c3c09bc5531b7d4cb"
+  },
+  "m66rfu": {
+   "grade": 9,
+   "title": "Đề học kỳ 2 Toán 9 năm 2023 – 2024 phòng GD&ĐT Ba Đình – Hà Nội",
+   "source": "Phòng GD&ĐT quận Ba Đình",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "015c53768b2e0b3b4afb1a590282650aa114cdec"
+  },
+  "avfd3x": {
+   "grade": 7,
+   "title": "Đề học kỳ 1 Toán 7 năm 2024 – 2025 phòng GD&ĐT Thạch Thất – Hà Nội",
+   "source": "Phòng GD&ĐT huyện Thạch Thất",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "8a1acf3c54667783a98027a9f35c927cd992873f"
+  },
+  "ydh5yc": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2024 – 2025 sở GD&ĐT Bắc Ninh",
+   "source": "Sở GD&ĐT Bắc Ninh",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "6bbb1e42b11cf5ab0a63ee3afa306112cc51d096"
   }
  },
  "questions": [
@@ -37672,6 +37712,1051 @@
    "lesson": "g7/algebraic-expressions",
    "levels": [
     "NB"
+   ]
+  },
+  {
+   "code": "j56ecv",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\frac{1}{6}x^3 \\cdot (-2x)^2$ là",
+   "options": [
+    "$-\\frac{2}{3}x^5$",
+    "$\\frac{2}{3}x^5$",
+    "$-\\frac{2}{3}x^6$",
+    "$\\frac{2}{3}x^6$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\frac{1}{6}x^3 \\cdot (-2x)^2 = \\frac{1}{6}x^3 \\cdot 4x^2 = \\left(\\frac{1}{6} \\cdot 4\\right) \\cdot (x^3 \\cdot x^2) = \\frac{2}{3}x^5$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "j56ecv",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Cho đa thức $P(x) = x^3 - 3x^2 - 5x - 2$. Giá trị $P(-1)$ bằng",
+   "options": [
+    "$5$",
+    "$-1$",
+    "$-11$",
+    "$1$"
+   ],
+   "answer": "B",
+   "solution": "Thay $x = -1$ vào đa thức $P(x)$, ta được:\n$P(-1) = (-1)^3 - 3(-1)^2 - 5(-1) - 2 = -1 - 3(1) + 5 - 2 = -1 - 3 + 5 - 2 = -1$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "j56ecv",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Bậc của đa thức $11x^{10} + x + 5x^3 - 3x^4 - 11x^{10} - 3x^5 - 6$ là",
+   "options": [
+    "$3$",
+    "$4$",
+    "$9$",
+    "$5$"
+   ],
+   "answer": "D",
+   "solution": "Thu gọn đa thức:\n$(11x^{10} - 11x^{10}) - 3x^5 - 3x^4 + 5x^3 + x - 6 = -3x^5 - 3x^4 + 5x^3 + x - 6$.\nSố mũ cao nhất của biến trong đa thức thu gọn là $5$, nên bậc của đa thức là $5$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "j56ecv",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC$, $I$ là giao điểm ba đường phân giác của $\\Delta ABC$. Khi đó ta có",
+   "options": [
+    "$AI$ vuông góc $BC$.",
+    "$I$ cách đều ba đỉnh của $\\Delta ABC$.",
+    "$\\Delta ABI$ cân tại $I$.",
+    "$I$ cách đều ba cạnh của tam giác $ABC$."
+   ],
+   "answer": "D",
+   "solution": "Giao điểm của ba đường phân giác trong tam giác là điểm cách đều ba cạnh của tam giác đó.",
+   "lesson": "g7/medians-angle-bisectors",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Mặt đáy của hình chóp tứ giác đều $S.MNPQ$ là:",
+   "options": [
+    "$SNP$",
+    "$MNPQ$",
+    "$SMN$",
+    "$SPQ$"
+   ],
+   "answer": "B",
+   "solution": "Hình chóp tứ giác đều $S.MNPQ$ có đỉnh là $S$ và mặt đáy là tứ giác $MNPQ$. Do đó đáp án đúng là MNPQ.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giá trị $x = -3$ là nghiệm của phương trình nào trong các phương trình sau?",
+   "options": [
+    "$3x + 1 = 0$",
+    "$x + 5 = 0$",
+    "$x - 2 = 0$",
+    "$2x + 6 = 0$"
+   ],
+   "answer": "D",
+   "solution": "Thay $x = -3$ vào các phương trình:\n- Phương trình D: $2(-3) + 6 = -6 + 6 = 0$ (thỏa mãn).\nVậy $x = -3$ là nghiệm của phương trình $2x + 6 = 0$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Vế trái của phương trình $3x + 4 = x + 12$ là:",
+   "options": [
+    "$3x + 4$",
+    "$3x$",
+    "$x + 12$",
+    "$x$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình $3x + 4 = x + 12$ có vế trái là biểu thức nằm bên trái dấu bằng, tức là $3x + 4$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ đồng dạng với tam giác $A'B'C'$. Chọn khẳng định đúng trong các khẳng định dưới đây:",
+   "options": [
+    "$\\hat{B} = \\hat{B}'$",
+    "$\\hat{B} = \\hat{C}'$",
+    "$\\hat{A} = \\hat{B}'$",
+    "$\\hat{A} = \\hat{C}'$"
+   ],
+   "answer": "A",
+   "solution": "Vì $\\Delta ABC \\sim \\Delta A'B'C'$ nên các góc tương ứng bằng nhau: $\\hat{A} = \\hat{A}'$, $\\hat{B} = \\hat{B}'$, $\\hat{C} = \\hat{C}'$.\nDo đó khẳng định đúng là $\\hat{B} = \\hat{B}'$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC \\sim \\Delta DEF$ biết $\\hat{A} = 60^\\circ$, $\\hat{B} = 40^\\circ$. Khi đó góc $D$ bằng:",
+   "options": [
+    "$50^\\circ$",
+    "$80^\\circ$",
+    "$60^\\circ$",
+    "$70^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Vì $\\Delta ABC\\sim\\Delta DEF$ nên $\\widehat D=\\widehat A=60^\\circ$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số",
+   "variant": false,
+   "prompt": "Đội văn nghệ khối 8 của trường có 3 bạn nam lớp 8A, 3 bạn nữ lớp 8B, 1 bạn nam lớp 8C và 2 bạn nữ lớp 8C. Chọn ngẫu nhiên một bạn trong đội văn nghệ khối 8 để tham gia tiết mục của trường. Số kết quả có thể là:",
+   "options": [
+    "9",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": "A",
+   "solution": "Tổng số bạn trong đội văn nghệ khối 8 là:\n$3 + 3 + 1 + 2 = 9$ (bạn).\nDo đó số kết quả có thể khi chọn ngẫu nhiên một bạn là 9.",
+   "lesson": "g8/possible-favourable-outcomes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Định lí Pythagore và ứng dụng",
+   "variant": false,
+   "prompt": "Cho tam giác $MNP$ vuông tại $P$ khi đó:",
+   "options": [
+    "$MP^2 = MN^2 + NP^2$",
+    "$NP^2 = MN^2 + MP^2$",
+    "$MN^2 = NP^2 + MP^2$",
+    "$MN^2 = MP^2 - NP^2$"
+   ],
+   "answer": "C",
+   "solution": "Theo định lí Pythagore trong tam giác $MNP$ vuông tại $P$, cạnh huyền là $MN$, ta có:\n$MN^2 = MP^2 + NP^2$.",
+   "lesson": "g8/pythagoras-theorem",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Cho các phương trình dưới đây, phương trình bậc nhất một ẩn là:",
+   "options": [
+    "$3x - y = 0$",
+    "$2x + 5 = 0$",
+    "$x^2 + 3x + 4 = 0$",
+    "$\\frac{4}{x} + \\frac{x}{2} = 0$"
+   ],
+   "answer": "B",
+   "solution": "- Phương trình $3x - y = 0$ có 2 ẩn ($x$ và $y$).\n- Phương trình $2x + 5 = 0$ là phương trình bậc nhất một ẩn ($x$).\n- Phương trình $x^2 + 3x + 4 = 0$ là phương trình bậc hai một ẩn.\n- Phương trình $\\frac{4}{x} + \\frac{x}{2} = 0$ có ẩn ở mẫu.\nVậy phương trình bậc nhất một ẩn là $2x + 5 = 0$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Trong mặt phẳng tọa độ $Oxy$, điểm nào dưới đây thuộc đồ thị hàm số $y = \\frac{1}{3}x - 2$?",
+   "options": [
+    "$P(2; 0)$",
+    "$T(0; -2)$",
+    "$M(0; 1)$",
+    "$N(1; 2)$"
+   ],
+   "answer": "B",
+   "solution": "Thay tọa độ các điểm vào hàm số $y = \\frac{1}{3}x - 2$:\n- Điểm $T(0; -2)$: $y = \\frac{1}{3}(0) - 2 = -2$ (đúng).\nVậy điểm $T(0; -2)$ thuộc đồ thị hàm số.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "tf",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "variant": false,
+   "prompt": "Năm nay tuổi bố gấp 10 lần tuổi Minh. Bố Minh tính rằng sau 24 năm nữa thì tuổi bố chỉ gấp 2 lần tuổi Minh. Gọi tuổi của Minh hiện nay là $x$ ($x \\in \\mathbb{N}$). Hãy xét tính đúng/sai của các phát biểu sau:",
+   "options": [
+    "Sau 24 năm nữa tuổi của Minh là x + 24 (tuổi).",
+    "Sau 24 năm nữa tuổi của bố Minh là 10x + 24 (tuổi).",
+    "Sau 24 năm nữa thì tuổi bố chỉ gấp 2 lần tuổi Minh nên phương trình mô tả bài toán là: 10x + 24 = 2x + 24.",
+    "Tuổi của bố Minh hiện tại là 30 tuổi."
+   ],
+   "answer": "TTFT",
+   "solution": "- Ý a) Đúng: Hiện tại Minh $x$ tuổi, sau 24 năm tuổi Minh là $x + 24$.\n- Ý b) Đúng: Hiện tại tuổi bố gấp 10 lần tuổi Minh nên tuổi bố hiện tại là $10x$. Sau 24 năm tuổi bố là $10x + 24$.\n- Ý c) Sai: Phương trình đúng phải là tuổi bố sau 24 năm gấp 2 lần tuổi Minh sau 24 năm, tức là: $10x + 24 = 2(x + 24)$.\n- Ý d) Đúng: Giải phương trình $10x + 24 = 2x + 48 \\iff 8x = 24 \\iff x = 3$.\nTuổi Minh hiện tại là 3 tuổi, tuổi bố hiện tại là $10 \\times 3 = 30$ tuổi.",
+   "lesson": "g8/g8-equation-word-problems",
+   "levels": [
+    "VD",
+    "VD",
+    "VD",
+    "VD"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "sa",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Hệ số góc của đường thẳng",
+   "variant": false,
+   "prompt": "Hệ số góc của đường thẳng $y = -3x + 1$ là:",
+   "options": [],
+   "answer": "-3",
+   "solution": "Đường thẳng có dạng $y = ax + b$ thì hệ số góc là $a$. Với $y = -3x + 1$, hệ số góc là $-3$.",
+   "lesson": "g8/gradient-of-a-line",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "sa",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Giá trị của $m$ để đồ thị hàm số $y = (m - 1)x - m + 4$ (với $m \\neq 1$) đi qua điểm $E(0; 2)$ là:",
+   "options": [],
+   "answer": "2",
+   "solution": "Vì đồ thị hàm số đi qua điểm $E(0; 2)$ nên thay $x = 0$, $y = 2$ vào hàm số ta được:\n$2 = (m - 1) \\cdot 0 - m + 4$\n$\\iff 2 = 4 - m$\n$\\iff m = 2$ (thỏa mãn điều kiện $m \\neq 1$).",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "sa",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình $\\frac{2x}{3} + \\frac{1}{2} = 0$ có nghiệm là:",
+   "options": [],
+   "answer": "$-3/4$",
+   "solution": "Giải phương trình:\n$\\frac{2x}{3} + \\frac{1}{2} = 0$\n$\\iff \\frac{2x}{3} = -\\frac{1}{2}$\n$\\iff 2x = -\\frac{3}{2}$\n$\\iff x = -\\frac{3}{4}$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "sa",
+   "anchor": "cau-18",
+   "title": "Câu 18",
+   "skill": "Định lí Pythagore và ứng dụng",
+   "variant": false,
+   "prompt": "Tam giác $DEF$ vuông tại $D$, có $DE = 12\\text{ cm}$, $DF = 16\\text{ cm}$. Độ dài cạnh $EF$ là:",
+   "options": [],
+   "answer": "20 cm",
+   "solution": "Áp dụng định lí Pythagore vào tam giác $DEF$ vuông tại $D$:\n$EF^2 = DE^2 + DF^2 = 12^2 + 16^2 = 144 + 256 = 400$\n$\\implies EF = \\sqrt{400} = 20\\text{ cm}$.",
+   "lesson": "g8/pythagoras-theorem",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m5xp4y",
+   "type": "tl",
+   "anchor": "cau-19",
+   "title": "Câu 19",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải các phương trình sau:\na) $4x - 20 = 0$\nb) $5x - 2 + 4x = 7 + 3(x - 1)$\nc) $x^2 - (x + 4)(x - 4) = 4x$",
+   "options": [],
+   "answer": "a) x = 5; b) x = 1; c) x = 4",
+   "solution": "a) $4x - 20 = 0 \\iff 4x = 20 \\iff x = 5$.\nVậy nghiệm của phương trình là $x = 5$.\n\nb) $5x - 2 + 4x = 7 + 3(x - 1)$\n$\\iff 9x - 2 = 7 + 3x - 3$\n$\\iff 9x - 3x = 4 + 2$\n$\\iff 6x = 6 \\iff x = 1$.\nVậy nghiệm của phương trình là $x = 1$.\n\nc) $x^2 - (x + 4)(x - 4) = 4x$\n$\\iff x^2 - (x^2 - 16) = 4x$\n$\\iff x^2 - x^2 + 16 = 4x$\n$\\iff 4x = 16 \\iff x = 4$.\nVậy nghiệm của phương trình là $x = 4$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "smhlsv",
+   "type": "tl",
+   "anchor": "cau-3a",
+   "title": "Câu 3a",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Xác định hệ số $a$, biết rằng đồ thị hàm số $y = ax^2$ đi qua điểm $A(3; 9)$.",
+   "options": [],
+   "answer": "$a = 1$",
+   "solution": "Vì đồ thị hàm số $y = ax^2$ đi qua điểm $A(3; 9)$ nên tọa độ của điểm $A$ thỏa mãn phương trình hàm số:\n$$9 = a \\cdot 3^2 \\Leftrightarrow 9 = 9a \\Leftrightarrow a = 1$$\nVậy $a = 1$.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cp2cpv",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phép cộng và phép trừ đa thức một biến. Phép nhân đa thức một biến",
+   "variant": false,
+   "prompt": "Kết quả thu gọn đa thức $(5x^2 - 4x + 3) - (4x^2 + 4x + 3)$ là:",
+   "options": [
+    "$x^2 - 8x$",
+    "$9x^2 - 8x$",
+    "$x^2$",
+    "$x^2 + 6$"
+   ],
+   "answer": "A",
+   "solution": "$(5x^2 - 4x + 3) - (4x^2 + 4x + 3) = 5x^2 - 4x + 3 - 4x^2 - 4x - 3 = (5x^2 - 4x^2) + (-4x - 4x) + (3 - 3) = x^2 - 8x$.",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cp2cpv",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Cho đa thức $P(x) = ax^5 + 5x^4 - 2x^3 - 2x^5 + 3$. Giá trị của $a$ để đa thức $P(x)$ có bậc 4 là:",
+   "options": [
+    "$a = 0$",
+    "$a = 2$",
+    "$a \\neq 0$",
+    "$a = 1$"
+   ],
+   "answer": "B",
+   "solution": "Thu gọn đa thức: $P(x) = (a - 2)x^5 + 5x^4 - 2x^3 + 3$. Để đa thức $P(x)$ có bậc 4 thì hệ số của $x^5$ phải bằng 0, tức là $a - 2 = 0 \\Rightarrow a = 2$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cp2cpv",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Hình lập phương có cạnh bằng $3\\text{cm}$, thì diện tích xung quanh của hình lập phương là:",
+   "options": [
+    "$12\\text{ cm}^2$",
+    "$36\\text{ cm}^3$",
+    "$321\\text{ cm}^2$",
+    "$36\\text{ cm}^2$"
+   ],
+   "answer": "D",
+   "solution": "Diện tích xung quanh của hình lập phương là: $S_{xq} = 4 \\cdot a^2 = 4 \\cdot 3^2 = 36\\text{ (cm}^2\\text{)}$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "cp2cpv",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác",
+   "variant": false,
+   "prompt": "Cho $\\triangle ABC$ có hai đường cao $BD$ và $CE$ cắt nhau tại $H$. Kết luận nào sau đây là đúng?",
+   "options": [
+    "$HB = HC$",
+    "Điểm $H$ cách đều các cạnh của $\\triangle ABC$.",
+    "$AH \\perp BC$.",
+    "Điểm $H$ cách đều các đỉnh của $\\triangle ABC$."
+   ],
+   "answer": "C",
+   "solution": "Trong một tam giác, ba đường cao đồng quy tại một điểm gọi là trực tâm của tam giác. Do $BD$ và $CE$ là hai đường cao cắt nhau tại $H$ nên $H$ là trực tâm của $\\triangle ABC$, suy ra $AH$ là đường cao thứ ba, tức là $AH \\perp BC$.",
+   "lesson": "g7/perpendicular-bisectors-altitudes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cp2cpv",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Một hộp có 3 chiếc bút mực và 1 chiếc bút chì. Lấy ra ngẫu nhiên cùng một lúc 2 bút từ hộp. Trong các biến cố sau, biến cố nào dưới đây là biến cố không thể?",
+   "options": [
+    "Lấy được 2 chiếc bút mực.",
+    "Có ít nhất 1 chiếc bút mực trong hai bút lấy ra.",
+    "Lấy được 2 chiếc bút chì.",
+    "Có ít nhất 1 chiếc bút chì trong hai bút lấy ra."
+   ],
+   "answer": "C",
+   "solution": "Hộp chỉ có duy nhất 1 chiếc bút chì nên không thể lấy được 2 chiếc bút chì cùng lúc. Do đó \"Lấy được 2 chiếc bút chì\" là biến cố không thể.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cp2cpv",
+   "type": "tl",
+   "anchor": "bai-1",
+   "title": "Bài 1",
+   "skill": "Phép cộng và phép trừ đa thức một biến. Phép nhân đa thức một biến",
+   "variant": false,
+   "prompt": "Thực hiện phép tính: \na) $2x^2.(3x^2 - 2x - 2)$. \nb) $(28x^4 - 20x^3 - 8x^2) : 4x^2$.",
+   "options": [],
+   "answer": "a) $6x^4 - 4x^3 - 4x^2$; b) $7x^2 - 5x - 2$",
+   "solution": "a) $2x^2.(3x^2 - 2x - 2) = 2x^2 \\cdot 3x^2 - 2x^2 \\cdot 2x - 2x^2 \\cdot 2 = 6x^4 - 4x^3 - 4x^2$.\nb) $(28x^4 - 20x^3 - 8x^2) : 4x^2 = 28x^4 : 4x^2 - 20x^3 : 4x^2 - 8x^2 : 4x^2 = 7x^2 - 5x - 2$.",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7i43gp",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào là phương trình bậc hai một ẩn?",
+   "options": [
+    "$0x^2 + 5x + 2 = 0$",
+    "$6x^2 + y + 5 = 0$",
+    "$x^2 - 1 = 0$",
+    "$2x + y = 3$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình bậc hai một ẩn là phương trình có dạng $ax^2 + bx + c = 0$ (với $a \\neq 0$). Trong các phương trình trên, $x^2 - 1 = 0$ là phương trình bậc hai một ẩn $x$ (với $a=1, b=0, c=-1$).",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "7i43gp",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tứ giác nội tiếp",
+   "variant": false,
+   "prompt": "Tứ giác $ABCD$ nội tiếp đường tròn có $\\widehat{A} = 50^\\circ$. Khi đó $\\widehat{C}$ bằng:",
+   "options": [
+    "$40^\\circ$",
+    "$50^\\circ$",
+    "$100^\\circ$",
+    "$130^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Vì tứ giác $ABCD$ nội tiếp đường tròn nên tổng hai góc đối bằng $180^\\circ$.\nTa có: $\\widehat{A} + \\widehat{C} = 180^\\circ \\Rightarrow \\widehat{C} = 180^\\circ - \\widehat{A} = 180^\\circ - 50^\\circ = 130^\\circ$.",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "7i43gp",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Số nghiệm của hệ phương trình $\\begin{cases} y = x + 2 \\\\ y = x - 1 \\end{cases}$ là",
+   "options": [
+    "1 nghiệm",
+    "2 nghiệm",
+    "vô số nghiệm",
+    "vô nghiệm"
+   ],
+   "answer": "D",
+   "solution": "Hệ phương trình tương đương với $\\begin{cases} x - y = -2 \\\\ x - y = 1 \\end{cases}$. Vì $\\frac{1}{1} = \\frac{-1}{-1} \\neq \\frac{-2}{1}$ nên hệ phương trình vô nghiệm.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7i43gp",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Góc nội tiếp",
+   "variant": false,
+   "prompt": "Số đo góc nội tiếp chắn cung $50^\\circ$ là",
+   "options": [
+    "$100^\\circ$",
+    "$130^\\circ$",
+    "$25^\\circ$",
+    "$50^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Số đo góc nội tiếp bằng nửa số đo cung bị chắn. Vậy số đo góc nội tiếp là $\\frac{50^\\circ}{2} = 25^\\circ$.",
+   "lesson": "g9/inscribed-angles",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "m66rfu",
+   "type": "tl",
+   "anchor": "cau-i-1",
+   "title": "Câu I.1",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình: $x^2 - 6x + 5 = 0$",
+   "options": [],
+   "answer": "x = 1 hoặc x = 5",
+   "solution": "Ta có các hệ số $a = 1, b = -6, c = 5$. Nhận thấy $a + b + c = 1 + (-6) + 5 = 0$, nên phương trình có hai nghiệm phân biệt:\n$x_1 = 1$\n$x_2 = \\frac{c}{a} = 5$\nVậy tập nghiệm của phương trình là $S = \\{1; 5\\}$.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "m66rfu",
+   "type": "tl",
+   "anchor": "cau-i-2",
+   "title": "Câu I.2",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Giải hệ phương trình: $\\left\\{\\begin{matrix}x + \\sqrt{y} = 3\\\\ 3x - \\sqrt{y} = 1\\end{matrix}\\right.$",
+   "options": [],
+   "answer": "$x = 1, y = 4$",
+   "solution": "Điều kiện xác định: $y \\ge 0$.\nCộng từng vế của hai phương trình trong hệ ta được:\n$(x + \\sqrt{y}) + (3x - \\sqrt{y}) = 3 + 1$\n$\\Leftrightarrow 4x = 4 \\Leftrightarrow x = 1$ (thỏa mãn).\nThay $x = 1$ vào phương trình thứ nhất ta có:\n$1 + \\sqrt{y} = 3 \\Leftrightarrow \\sqrt{y} = 2 \\Leftrightarrow y = 4$ (thỏa mãn điều kiện).\nVậy hệ phương trình có nghiệm duy nhất $(x; y) = (1; 4)$.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m66rfu",
+   "type": "tl",
+   "anchor": "cau-iii-1",
+   "title": "Câu III.1",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Cho phương trình $x^2 - 2x + m = 0$ (1) ($m$ là tham số). Tìm điều kiện của $m$ để phương trình (1) có hai nghiệm phân biệt.",
+   "options": [],
+   "answer": "$m < 1$",
+   "solution": "Phương trình $x^2 - 2x + m = 0$ có hệ số $a = 1, b = -2, c = m$.\nĐể phương trình có hai nghiệm phân biệt thì biệt thức $\\Delta' > 0$:\n$\\Delta' = (-1)^2 - 1 \\cdot m = 1 - m > 0 \\Leftrightarrow m < 1$.\nVậy điều kiện của $m$ để phương trình có hai nghiệm phân biệt là $m < 1$.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "avfd3x",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Chọn khẳng định đúng trong các khẳng định sau:",
+   "options": [
+    "$\\frac{3}{4} \\in \\mathbb{Q}$",
+    "$\\frac{-9}{8} \\in \\mathbb{Z}$",
+    "$\\frac{4}{5} \\in \\mathbb{N}$",
+    "$-16 \\in \\mathbb{N}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\frac{3}{4}$ là số hữu tỉ nên $\\frac{3}{4} \\in \\mathbb{Q}$. Các khẳng định còn lại sai vì $\\frac{-9}{8}, \\frac{4}{5}$ không phải là số nguyên, và $-16$ không phải là số tự nhiên.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "avfd3x",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Sắp xếp các số hữu tỉ sau theo thứ tự tăng dần: $-2; 0,3; 0; -1$",
+   "options": [
+    "$-2; 0,3; 0; -1$",
+    "$-2; -1; 0; 0,3$",
+    "$0,3; 0; -1; -2$",
+    "$-1; -2; 0; 0,3$"
+   ],
+   "answer": "B",
+   "solution": "So sánh các số ta có: $-2 < -1 < 0 < 0,3$. Vậy sắp xếp theo thứ tự tăng dần là: $-2; -1; 0; 0,3$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "avfd3x",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Số nào là số vô tỉ trong các số sau:",
+   "options": [
+    "$\\frac{1}{5}$",
+    "$2,(017)$",
+    "$\\sqrt{8}$",
+    "$-\\sqrt{4}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\frac{1}{5} = 0,2$ là số hữu tỉ; $2,(017)$ là số thập phân vô hạn tuần hoàn nên là số hữu tỉ; $-\\sqrt{4} = -2$ là số hữu tỉ; $\\sqrt{8}$ là căn bậc hai của một số không phải số chính phương nên là số vô tỉ.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "avfd3x",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Số nào sau đây là số thập phân vô hạn tuần hoàn?",
+   "options": [
+    "$32,15$",
+    "$-32,15$",
+    "$32,156789...$",
+    "$32,(15)$"
+   ],
+   "answer": "D",
+   "solution": "$32,(15)$ có chu kì lặp lại là $(15)$ nên là số thập phân vô hạn tuần hoàn.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "avfd3x",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+   "variant": false,
+   "prompt": "Cho góc $xOy$ và góc $x'Oy'$ là hai góc đối đỉnh. Biết $\\widehat{xOy}=48^\\circ$, số đo góc $x'Oy'$ bằng",
+   "options": [
+    "$48^\\circ$",
+    "$132^\\circ$",
+    "$96^\\circ$",
+    "$24^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Hai góc đối đỉnh thì bằng nhau, nên $\\widehat{x'Oy'} = \\widehat{xOy} = 48^\\circ$.",
+   "lesson": "g7/angle-pairs-bisectors",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "avfd3x",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+   "variant": false,
+   "prompt": "Biết tia $Oz$ là tia phân giác của góc $xOy$ và góc $\\widehat{xOz}=30^\\circ$. Số đo của góc $xOy$ là",
+   "options": [
+    "$30^\\circ$",
+    "$60^\\circ$",
+    "$15^\\circ$",
+    "$90^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Vì $Oz$ là tia phân giác của $\\widehat{xOy}$ nên $\\widehat{xOy} = 2 \\cdot \\widehat{xOz} = 2 \\cdot 30^\\circ = 60^\\circ$.",
+   "lesson": "g7/angle-pairs-bisectors",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "avfd3x",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+   "variant": false,
+   "prompt": "Cho góc $xOy$ và góc $yOz$ là hai góc kề bù. Biết $\\widehat{xOy}=35^\\circ$, số đo góc $yOz$ bằng",
+   "options": [
+    "$145^\\circ$",
+    "$150^\\circ$",
+    "$155^\\circ$",
+    "$35^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Vì $\\widehat{xOy}$ và $\\widehat{yOz}$ là hai góc kề bù nên $\\widehat{xOy} + \\widehat{yOz} = 180^\\circ$. Do đó $\\widehat{yOz} = 180^\\circ - 35^\\circ = 145^\\circ$.",
+   "lesson": "g7/angle-pairs-bisectors",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "avfd3x",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hai đường thẳng song song và dấu hiệu nhận biết. Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+   "variant": false,
+   "prompt": "Cho điểm $A$ nằm ngoài đường thẳng $d$. Số đường thẳng đi qua điểm $A$ và song song với đường thẳng $d$ là",
+   "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "Vô số"
+   ],
+   "answer": "B",
+   "solution": "Theo tiên đề Euclid, qua một điểm nằm ngoài một đường thẳng chỉ có đúng một đường thẳng song song với đường thẳng đó.",
+   "lesson": "g7/identifying-parallel-lines",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "qbfitf",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép nhân $3^2 \\cdot 3^5$ là?",
+   "options": [
+    "$3^3$",
+    "$3^2$",
+    "$3^{10}$",
+    "$3^7$"
+   ],
+   "answer": "D",
+   "solution": "Áp dụng công thức nhân hai lũy thừa cùng cơ số: $3^2 \\cdot 3^5 = 3^{2+5} = 3^7$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "qbfitf",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Số thập phân hữu hạn là số nào dưới đây?",
+   "options": [
+    "$-3,3(42)$",
+    "$2,1$",
+    "$5,3(4)$",
+    "$-4,1212...$"
+   ],
+   "answer": "B",
+   "solution": "Số $2,1$ là số thập phân hữu hạn. Các số còn lại là số thập phân vô hạn tuần hoàn.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "qbfitf",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Chu kỳ của số thập phân vô hạn tuần hoàn $7,15(13)$ là:",
+   "options": [
+    "$7$",
+    "$15$",
+    "$13$",
+    "$1315$"
+   ],
+   "answer": "C",
+   "solution": "Số thập phân vô hạn tuần hoàn $7,15(13)$ có phần trong ngoặc là chu kỳ, vậy chu kỳ là $13$.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "qbfitf",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+   "variant": false,
+   "prompt": "Cho $\\widehat{mOn} = 100^\\circ$ và $Oz$ là tia phân giác của $\\widehat{mOn}$. Số đo $\\widehat{mOz}$ bằng?",
+   "options": [
+    "$200^\\circ$",
+    "$50^\\circ$",
+    "$60^\\circ$",
+    "$40^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Vì $Oz$ là tia phân giác của $\\widehat{mOn}$ nên $\\widehat{mOz} = \\frac{1}{2} \\widehat{mOn} = \\frac{1}{2} \\cdot 100^\\circ = 50^\\circ$.",
+   "lesson": "g7/angle-pairs-bisectors",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "qbfitf",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Tổng các góc trong một tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $MNP$ biết $\\widehat{M} = 50^\\circ$, $\\widehat{N} = 60^\\circ$. Số đo góc $P$ bằng?",
+   "options": [
+    "$40^\\circ$",
+    "$60^\\circ$",
+    "$70^\\circ$",
+    "$80^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Tổng ba góc trong tam giác $MNP$ bằng $180^\\circ$, nên $\\widehat{P} = 180^\\circ - (\\widehat{M} + \\widehat{N}) = 180^\\circ - (50^\\circ + 60^\\circ) = 70^\\circ$.",
+   "lesson": "g7/triangle-angle-sum",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ydh5yc",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+   "options": [
+    "$2x^2 + 3 = 0$",
+    "$x + 3 = x - 3$",
+    "$2x + 3 = 0$",
+    "$0x + 3 = 0$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình bậc nhất một ẩn có dạng $ax + b = 0$ với $a \\neq 0$. Do đó $2x + 3 = 0$ là phương trình bậc nhất một ẩn.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ydh5yc",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Hạng tử tự do của phương trình $3x - 1 = 0$ là",
+   "options": [
+    "$3$",
+    "$1$",
+    "$0$",
+    "$-1$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình $3x - 1 = 0$ có hệ số tự do là $-1$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ydh5yc",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Định lí Pythagore và ứng dụng",
+   "variant": false,
+   "prompt": "Trong các bộ ba số đo dưới đây, đâu là số đo ba cạnh của một tam giác vuông?",
+   "options": [
+    "$6\\text{cm}; 8\\text{cm}; 10\\text{cm}$",
+    "$6\\text{cm}; 8\\text{cm}; 9\\text{cm}$",
+    "$1\\text{cm}; 2\\text{cm}; 3\\text{cm}$",
+    "$2\\text{cm}; 2\\text{cm}; 3\\text{cm}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $6^2 + 8^2 = 36 + 64 = 100 = 10^2$. Theo định lý Pythagore đảo, bộ ba số đo cạnh là $6\\text{cm}; 8\\text{cm}; 10\\text{cm}$ tạo thành tam giác vuông.",
+   "lesson": "g8/pythagoras-theorem",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ydh5yc",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số",
+   "variant": false,
+   "prompt": "Chọn ngẫu nhiên một số có một chữ số. Xác suất để chọn được số nguyên tố là",
+   "options": [
+    "$\\frac{2}{5}$",
+    "$\\frac{1}{10}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{7}{10}$"
+   ],
+   "answer": "A",
+   "solution": "Các số có một chữ số là: $0, 1, 2, 3, 4, 5, 6, 7, 8, 9$ (có 10 số). Các số nguyên tố có một chữ số là: $2, 3, 5, 7$ (có 4 số). Xác suất là $\\frac{4}{10} = \\frac{2}{5}$.",
+   "lesson": "g8/possible-favourable-outcomes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ydh5yc",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC \\sim \\Delta MNP$ có tỉ số đồng dạng $k = \\frac{1}{3}$, biết $AB = 2\\text{cm}$. Khi đó $MN$ bằng",
+   "options": [
+    "$6\\text{cm}$",
+    "$\\frac{2}{3}\\text{cm}$",
+    "$\\frac{3}{2}\\text{cm}$",
+    "$8\\text{cm}$"
+   ],
+   "answer": "A",
+   "solution": "Vì $\\Delta ABC \\sim \\Delta MNP$ với tỉ số $\\frac{AB}{MN} = k = \\frac{1}{3} \\Rightarrow MN = \\frac{AB}{k} = \\frac{2}{\\frac{1}{3}} = 6\\text{cm}$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ydh5yc",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Giá trị của $a$ để đường thẳng $y = x - 1$ và đường thẳng $y = (a - 2)x + 2$ cắt nhau là",
+   "options": [
+    "$a \\neq 1$",
+    "$a \\neq -1$",
+    "$a \\neq 3$",
+    "$a \\neq -3$"
+   ],
+   "answer": "C",
+   "solution": "Hai đường thẳng $y = ax + b$ và $y = a'x + b'$ cắt nhau khi $a \\neq a'$. Ở đây $1 \\neq a - 2 \\Rightarrow a \\neq 3$.",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "TH"
    ]
   }
  ]
