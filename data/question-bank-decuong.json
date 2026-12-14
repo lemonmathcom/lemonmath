@@ -3095,6 +3095,22 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "85c2a2fec2e5c6ff0e74ae9b9474be6ec4562a42"
+  },
+  "bifhiz": {
+   "grade": 6,
+   "title": "Đề giữa học kỳ 1 Toán 6 năm 2026 – 2027 trường THCS Hoàng Diệu – TP HCM",
+   "source": "Trường THCS Hoàng Diệu",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "d9f29095c763f3e8cceb930d16e98a87cb1bbaf7"
+  },
+  "dqhvqk": {
+   "grade": 9,
+   "title": "Đề kiểm tra cuối học kỳ 1 Toán 9 năm 2024 – 2025 sở GD&ĐT Bắc Ninh",
+   "source": "Sở GD&ĐT Bắc Ninh",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "a783de01ad0f32b8778adbc72c09243d8b0264d7"
   }
  },
  "questions": [
@@ -36642,6 +36658,1020 @@
    "lesson": "g8/factorising-polynomials",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn",
+   "variant": false,
+   "prompt": "Dữ liệu nào không hợp lý trong dãy dữ liệu sau: Thủ đô của một số quốc gia Châu Á?",
+   "options": [
+    "Bắc Ninh",
+    "Tokyo",
+    "Bắc Kinh",
+    "Hà Nội"
+   ],
+   "answer": "A",
+   "solution": "Bắc Ninh là tên một tỉnh ở Việt Nam, không phải là thủ đô của một quốc gia Châu Á.",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Nếu $x = a$ là nghiệm của đa thức $f(x)$ thì",
+   "options": [
+    "$f(a) = 0$",
+    "$f(a) > 0$",
+    "$f(a) < 0$",
+    "$f(a) \\neq 0$"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, $x = a$ là nghiệm của đa thức $f(x)$ khi và chỉ khi giá trị của đa thức tại $x = a$ bằng 0, tức là $f(a) = 0$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC = \\Delta MNP$. Tìm các cạnh bằng nhau giữa hai tam giác?",
+   "options": [
+    "$AB = MP; AC = MN; BC = NP$",
+    "$AB = MN; AC = MN; BC = MN$",
+    "$AB = MN; AC = MP; BC = NP$",
+    "$AC = MN; AC = MP; BC = NP$"
+   ],
+   "answer": "C",
+   "solution": "Hai tam giác bằng nhau $\\Delta ABC = \\Delta MNP$ theo thứ tự các đỉnh tương ứng ta có: $AB = MN$, $AC = MP$, $BC = NP$.",
+   "lesson": "g7/congruent-triangles-sss",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn",
+   "variant": false,
+   "prompt": "Trong các dãy dữ liệu sau, dãy dữ liệu nào là dãy số liệu?",
+   "options": [
+    "Các thứ trong tuần: thứ hai, thứ ba, thứ tư, …",
+    "Đồ dùng học tập: bút chì, thước kẻ, compa, …",
+    "Cân nặng của các bạn học sinh tổ 1 lớp 7A (kg): 35; 40; 32; 45; …",
+    "Các tuyến xe bus ở Hà Nội: 05; 36A; 58B; ....."
+   ],
+   "answer": "C",
+   "solution": "Dãy số liệu là dữ liệu biểu diễn bằng số, trong các lựa chọn trên chỉ có cân nặng là dãy số liệu.",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Trong các đa thức sau, đa thức nào không phải đa thức một biến?",
+   "options": [
+    "$3x + 1$",
+    "$y^2 - 2y + 5$",
+    "$\\frac{1}{2}x^3y^5$",
+    "$5x^2 - 3x + 12$"
+   ],
+   "answer": "C",
+   "solution": "Đa thức $\\frac{1}{2}x^3y^5$ là đa thức hai biến $x$ và $y$, không phải đa thức một biến.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Biểu thức đại số nào sau đây biểu thị diện tích hình thang có đáy lớn là $a$, đáy nhỏ là $b$, đường cao là $h$?",
+   "options": [
+    "$(a + b) \\cdot h$",
+    "$(a - b) \\cdot h$",
+    "$\\frac{(a + b) \\cdot h}{2}$",
+    "$\\frac{(a - b) \\cdot h}{2}$"
+   ],
+   "answer": "C",
+   "solution": "Diện tích hình thang bằng tổng độ dài hai đáy nhân với chiều cao rồi chia cho 2: $S = \\frac{(a + b) \\cdot h}{2}$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn",
+   "variant": false,
+   "prompt": "Các môn thể thao ưa thích của tất cả học sinh lớp 7A được ghi lại trong bảng: Cầu lông: 7, Bóng bàn: 6, Bóng đá: 14, Đá cầu: 5, Bóng rổ: 3, Môn khác: 2. Lớp 7A có bao nhiêu học sinh, biết mỗi bạn chỉ thích một môn?",
+   "options": [
+    "45",
+    "39",
+    "37",
+    "14"
+   ],
+   "answer": "C",
+   "solution": "Tổng số học sinh lớp 7A là tổng số học sinh thích từng môn: $7 + 6 + 14 + 5 + 3 + 2 = 37$ học sinh.",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Hệ số cao nhất của đa thức $P(x) = 5x^6 + 6x^5 + x^4 - 3x^2 - 5x^6 - 7$ là?",
+   "options": [
+    "6",
+    "7",
+    "4",
+    "5"
+   ],
+   "answer": "A",
+   "solution": "Thu gọn đa thức: $P(x) = (5x^6 - 5x^6) + 6x^5 + x^4 - 3x^2 - 7 = 6x^5 + x^4 - 3x^2 - 7$. Bậc cao nhất là 5 và hệ số của số hạng bậc cao nhất đó là 6.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn",
+   "variant": false,
+   "prompt": "Bạn An liệt kê năm sinh một số thành viên trong gia đình: 1971, 2007, 1999, 2050. Giá trị không hợp lý trong dãy dữ liệu về năm sinh là?",
+   "options": [
+    "1971",
+    "2007",
+    "1999",
+    "2050"
+   ],
+   "answer": "D",
+   "solution": "Năm 2050 là năm trong tương lai, không thể là năm sinh của thành viên gia đình ở thời điểm hiện tại.",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "skill": "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC = \\Delta MNP$, biết $\\widehat{A} = 40^\\circ, \\widehat{B} = 60^\\circ$. Số đo $\\widehat{P}$ là?",
+   "options": [
+    "$40^\\circ$",
+    "$80^\\circ$",
+    "$60^\\circ$",
+    "$100^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Xét $\\Delta ABC$ có $\\widehat{C} = 180^\\circ - (\\widehat{A} + \\widehat{B}) = 180^\\circ - (40^\\circ + 60^\\circ) = 80^\\circ$. Vì $\\Delta ABC = \\Delta MNP$ nên $\\widehat{P} = \\widehat{C} = 80^\\circ$.",
+   "lesson": "g7/congruent-triangles-sss",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Tổng các góc trong một tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác ABC có $\\widehat{A} = 96^\\circ, \\widehat{C} = 50^\\circ$. Số đo của góc B là?",
+   "options": [
+    "$34^\\circ$",
+    "$35^\\circ$",
+    "$60^\\circ$",
+    "$90^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Tổng ba góc trong tam giác bằng $180^\\circ$, nên $\\widehat{B} = 180^\\circ - (96^\\circ + 50^\\circ) = 180^\\circ - 146^\\circ = 34^\\circ$.",
+   "lesson": "g7/triangle-angle-sum",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "skill": "Trường hợp bằng nhau thứ hai và thứ ba của tam giác",
+   "variant": false,
+   "prompt": "Cho hai tam giác $SPQ$ và $ACB$ có $PS = CA, PQ = CB$. Cần thêm một điều kiện gì để hai tam giác đã cho bằng nhau theo trường hợp cạnh - góc - cạnh?",
+   "options": [
+    "$\\widehat{S} = \\widehat{A}$",
+    "$\\widehat{Q} = \\widehat{B}$",
+    "$\\widehat{Q} = \\widehat{C}$",
+    "$\\widehat{P} = \\widehat{C}$"
+   ],
+   "answer": "D",
+   "solution": "Hai cạnh đã cho là $PS, PQ$ (chung đỉnh $P$) và $CA, CB$ (chung đỉnh $C$). Góc xen giữa hai cạnh này là $\\widehat{P}$ và $\\widehat{C}$. Do đó cần thêm điều kiện $\\widehat{P} = \\widehat{C}$.",
+   "lesson": "g7/congruence-sas-asa",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-18",
+   "title": "Câu 18",
+   "skill": "Các trường hợp bằng nhau của tam giác vuông",
+   "variant": false,
+   "prompt": "Nếu $\\Delta ABC$ và $\\Delta HKI$ có $\\widehat{H} = \\widehat{A} = 90^\\circ$, $AC = IH$, $\\widehat{C} = \\widehat{I}$ thì chúng bằng nhau theo trường hợp",
+   "options": [
+    "cạnh huyền - góc nhọn",
+    "góc - cạnh - góc",
+    "cạnh - góc - cạnh",
+    "hai cạnh góc vuông"
+   ],
+   "answer": "B",
+   "solution": "Xét hai tam giác vuông với một cạnh góc vuông và góc nhọn kề cạnh ấy bằng nhau, đó là trường hợp góc - cạnh - góc (hoặc cạnh góc vuông - góc nhọn kề). Ở đây đáp án chuẩn là góc - cạnh - góc.",
+   "lesson": "g7/right-triangle-congruence",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "mc",
+   "anchor": "cau-19",
+   "title": "Câu 19",
+   "skill": "Tổng các góc trong một tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác ABC vuông tại $A$, có $\\widehat{B} = 2\\widehat{C}$. Số đo của góc B là?",
+   "options": [
+    "$90^\\circ$",
+    "$30^\\circ$",
+    "$45^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Vì $\\Delta ABC$ vuông tại $A$ nên $\\widehat{B} + \\widehat{C} = 90^\\circ$. Mặt khác $\\widehat{B} = 2\\widehat{C}$, suy ra $2\\widehat{C} + \\widehat{C} = 90^\\circ \\Rightarrow 3\\widehat{C} = 90^\\circ \\Rightarrow \\widehat{C} = 30^\\circ$. Do đó $\\widehat{B} = 2 \\cdot 30^\\circ = 60^\\circ$.",
+   "lesson": "g7/triangle-angle-sum",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "tl",
+   "anchor": "bai-1-a",
+   "title": "Bài 1.a",
+   "skill": "Phép cộng và phép trừ đa thức một biến. Phép nhân đa thức một biến",
+   "variant": false,
+   "prompt": "Thu gọn và sắp xếp các hạng tử của đa thức $P(x) = x^5 - 2x^4 + 4x^3 - x^5 - 3x^3 + 2x - 5$ theo lũy thừa giảm dần của biến.",
+   "options": [],
+   "answer": "$-2x^4 + x^3 + 2x - 5$",
+   "solution": "$P(x) = (x^5 - x^5) - 2x^4 + (4x^3 - 3x^3) + 2x - 5 = -2x^4 + x^3 + 2x - 5$.",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ejhgrq",
+   "type": "tl",
+   "anchor": "bai-1-b",
+   "title": "Bài 1.b",
+   "skill": "Phép cộng và phép trừ đa thức một biến. Phép nhân đa thức một biến",
+   "variant": false,
+   "prompt": "Tính tổng của đa thức $A(x) = 5x^3 + 3x^2 - 2x + 1$ và $B(x) = -2x^3 + 5x - 4$.",
+   "options": [],
+   "answer": "$3x^3 + 3x^2 + 3x - 3$",
+   "solution": "$A(x) + B(x) = (5x^3 + 3x^2 - 2x + 1) + (-2x^3 + 5x - 4) = (5x^3 - 2x^3) + 3x^2 + (-2x + 5x) + (1 - 4) = 3x^3 + 3x^2 + 3x - 3$.",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "tjm63y",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Để biểu diễn tỉ lệ của các phần trong tổng thể, ta dùng biểu đồ nào sau đây?",
+   "options": [
+    "Biểu đồ tranh.",
+    "Biểu đồ đoạn thẳng.",
+    "Biểu đồ hình quạt tròn.",
+    "Biểu đồ cột."
+   ],
+   "answer": "C",
+   "solution": "Biểu đồ hình quạt tròn thích hợp để biểu diễn tỉ lệ phần trăm của các phần trong tổng thể.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "tjm63y",
+   "type": "sa",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
+   "variant": false,
+   "prompt": "Giá trị của biểu thức $x^3 + 3x^2 + 3x + 1$ tại $x = -101$ bằng …",
+   "options": [],
+   "answer": "-1000000",
+   "solution": "Thu gọn biểu thức: $x^3 + 3x^2 + 3x + 1 = (x + 1)^3$. Thay $x = -101$ vào, ta được: $(-101 + 1)^3 = (-100)^3 = -1000000$.",
+   "lesson": "g8/cubes-of-sums-differences",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3r3rcz",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên",
+   "variant": false,
+   "prompt": "Trên đường tròn $(O; 3\\text{cm})$ lấy hai điểm $A$ và $B$ sao cho số đo cung $AB$ lớn bằng $300^\\circ$. Khi đó diện tích hình quạt tạo bởi hai bán kính $OA, OB$ và cung nhỏ $AB$ là",
+   "options": [
+    "$\\frac{15\\pi}{2} (\\text{cm}^2)$",
+    "$\\frac{3\\pi}{2} (\\text{cm}^2)$",
+    "$\\frac{5\\pi}{2} (\\text{cm}^2)$",
+    "$\\frac{\\pi}{2} (\\text{cm}^2)$"
+   ],
+   "answer": "B",
+   "solution": "Số đo cung lớn $AB$ là $300^\\circ$ nên số đo cung nhỏ $AB$ là $360^\\circ - 300^\\circ = 60^\\circ$. Diện tích hình quạt tròn tương ứng là: $S = \\frac{\\pi R^2 n}{360} = \\frac{\\pi \\cdot 3^2 \\cdot 60}{360} = \\frac{9\\pi}{6} = \\frac{3\\pi}{2} (\\text{cm}^2)$.",
+   "lesson": "g9/arc-length-sector-area",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3r3rcz",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào dưới đây là phương trình bậc hai một ẩn?",
+   "options": [
+    "$(\\sqrt{27} - 3\\sqrt{3})x^2 - 2x + 4 = 0$",
+    "$(3 - \\sqrt{2})x^2 = 0$",
+    "$5 + y - y^3 = 0$",
+    "$(\\sqrt{12} - 2\\sqrt{3})t + 1 = 0$"
+   ],
+   "answer": "B",
+   "solution": "Phương trình bậc hai một ẩn có dạng $ax^2 + bx + c = 0$ với $a \\neq 0$. Ở đáp án A, hệ số $a = \\sqrt{27} - 3\\sqrt{3} = 3\\sqrt{3} - 3\\sqrt{3} = 0$, không phải phương trình bậc hai. Đáp án B có hệ số $3 - \\sqrt{2} \\neq 0$ và bậc cao nhất là 2.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "3r3rcz",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác",
+   "variant": false,
+   "prompt": "Tam giác $ABC$ đều ngoại tiếp đường tròn có bán kính $1\\text{cm}$. Diện tích tam giác $ABC$ là",
+   "options": [
+    "$3\\sqrt{3} (\\text{cm}^2)$",
+    "$\\frac{3\\sqrt{3}}{4} (\\text{cm}^2)$",
+    "$6\\sqrt{3} (\\text{cm}^2)$",
+    "$\\frac{3\\sqrt{3}}{2} (\\text{cm}^2)$"
+   ],
+   "answer": "A",
+   "solution": "Bán kính đường tròn nội tiếp tam giác đều là $r = \\frac{h}{3} = 1 \\implies h = 3$. Cạnh của tam giác đều $a = \\frac{2h}{\\sqrt{3}} = \\frac{6}{\\sqrt{3}} = 2\\sqrt{3}$. Diện tích tam giác đều là $S = \\frac{a^2\\sqrt{3}}{4} = \\frac{(2\\sqrt{3})^2\\sqrt{3}}{4} = \\frac{12\\sqrt{3}}{4} = 3\\sqrt{3} (\\text{cm}^2)$.",
+   "lesson": "g9/circumcircle-incircle",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "bifhiz",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp",
+   "variant": false,
+   "prompt": "Cho tập hợp $A = \\{x \\in \\mathbb{N} \\mid x < 6\\}$. Chọn câu sai:",
+   "options": [
+    "$1 \\in A$",
+    "$6 \\in A$",
+    "$2 \\in A$",
+    "$0 \\in A$"
+   ],
+   "answer": "B",
+   "solution": "Tập hợp $A$ gồm các số tự nhiên nhỏ hơn 6 nên $A = \\{0; 1; 2; 3; 4; 5\\}$. Do đó $6 \\notin A$. Vậy phát biểu $6 \\in A$ là sai.",
+   "lesson": "g6/intro-to-sets",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "bifhiz",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Lũy thừa với số mũ tự nhiên",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $3^4 \\cdot 3^5$ là:",
+   "options": [
+    "$9^9$",
+    "$3^{20}$",
+    "$3^9$",
+    "$9^{45}$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng công thức nhân hai lũy thừa cùng cơ số: $3^4 \\cdot 3^5 = 3^{4+5} = 3^9$.",
+   "lesson": "g6/powers-natural-exponents",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "bifhiz",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+   "variant": false,
+   "prompt": "Trong các số $135; 768; 640; 294$. Số chia hết cho $5$ mà không chia hết cho $2$ là:",
+   "options": [
+    "$135$",
+    "$768$",
+    "$640$",
+    "$294$"
+   ],
+   "answer": "A",
+   "solution": "Số chia hết cho $5$ có tận cùng là $0$ hoặc $5$. Số không chia hết cho $2$ là số lẻ (tận cùng là $1, 3, 5, 7, 9$). Trong các số đã cho, số $135$ có tận cùng là $5$ nên chia hết cho $5$ và không chia hết cho $2$.",
+   "lesson": "g6/divisibility-and-properties",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "bifhiz",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Số nguyên tố",
+   "variant": false,
+   "prompt": "Tìm các số nguyên tố ?",
+   "options": [
+    "$3; 11; 15$",
+    "$3; 13; 17$",
+    "$5; 13; 27$",
+    "$11; 21; 31$"
+   ],
+   "answer": "B",
+   "solution": "Số nguyên tố là số tự nhiên lớn hơn $1$, chỉ có hai ước là $1$ và chính nó. Tập hợp các số $3; 13; 17$ đều là các số nguyên tố.",
+   "lesson": "g6/prime-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "bifhiz",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+   "variant": false,
+   "prompt": "Cho các số sau: $4590; 3242; 7983; 2605$. Các số chia hết cho $5$ là:",
+   "options": [
+    "$4590; 3242$",
+    "$4590; 3242; 2605$",
+    "$4590; 2605$",
+    "$7983; 2605$"
+   ],
+   "answer": "C",
+   "solution": "Các số có chữ số tận cùng là $0$ hoặc $5$ thì chia hết cho $5$. Các số có tận cùng $0$ hoặc $5$ trong dãy là $4590$ và $2605$.",
+   "lesson": "g6/divisibility-and-properties",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "bifhiz",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "variant": false,
+   "prompt": "Cho tam giác đều $DEF$. Biết $DE = 4\\text{ cm}$. Tính $EF, DF$.",
+   "options": [
+    "$EF = DF = 4\\text{ m}$",
+    "$EF = DF = 4\\text{ dm}$",
+    "$EF = DF = 4\\text{ cm}$",
+    "$EF = DF = 16\\text{ dm}$"
+   ],
+   "answer": "C",
+   "solution": "Tam giác đều $DEF$ có 3 cạnh bằng nhau nên $EF = DF = DE = 4\\text{ cm}$.",
+   "lesson": "g6/triangles-squares-hexagons",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "bifhiz",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Chu vi và diện tích của một số tứ giác đã học",
+   "variant": false,
+   "prompt": "Hình chữ nhật $ABCD$ có cạnh $AB = 6\\text{ cm}$, diện tích $48\\text{ cm}^2$. Độ dài cạnh $BC$ là",
+   "options": [
+    "$9\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$7\\text{ cm}$",
+    "$6\\text{ cm}$"
+   ],
+   "answer": "B",
+   "solution": "Diện tích hình chữ nhật là $S = AB \\cdot BC \\Rightarrow 48 = 6 \\cdot BC \\Rightarrow BC = 48 : 6 = 8\\text{ cm}$.",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "to5syh",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Cho $\\frac{-30}{x} = \\frac{3}{5}$. Giá trị của $x$ là:",
+   "options": [
+    "$x = 18$",
+    "$x = -18$",
+    "$x = 50$",
+    "$x = -50$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\frac{-30}{x} = \\frac{3}{5} \\Rightarrow 3x = (-30) \\cdot 5 \\Rightarrow 3x = -150 \\Rightarrow x = -50$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "to5syh",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Trong các đa thức sau, đa thức nào là đa thức một biến?",
+   "options": [
+    "$3x + y$",
+    "$xy - 7$",
+    "$x^2 - 7x + 10$",
+    "$x^3 - y^3$"
+   ],
+   "answer": "C",
+   "solution": "Đa thức một biến là đa thức chỉ chứa một biến (ở đây là biến $x$). Vậy đa thức $x^2 - 7x + 10$ là đa thức một biến.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "to5syh",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Bậc của đa thức $x^3 - 7x^2 + 3x - 9$ là:",
+   "options": [
+    "$3$",
+    "$2$",
+    "$1$",
+    "$0$"
+   ],
+   "answer": "A",
+   "solution": "Đa thức đã cho đã được thu gọn, số mũ lớn nhất của biến $x$ là $3$. Vậy bậc của đa thức là $3$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "to5syh",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Trong các số sau số nào là nghiệm của đa thức $A(x) = 3x^2 - 7x + 4$?",
+   "options": [
+    "$0$",
+    "$-1$",
+    "$1$",
+    "$2$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x=1$ ta được $A(1)=3-7+4=0$. Vậy $1$ là nghiệm của đa thức.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "to5syh",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Làm quen với xác suất của biến cố",
+   "variant": false,
+   "prompt": "Gieo ngẫu nhiên một con xúc xắc có 6 mặt cân đối. Xác suất gieo được mặt 2 chấm là:",
+   "options": [
+    "$\\frac{1}{6}$",
+    "$\\frac{1}{5}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{1}{2}$"
+   ],
+   "answer": "A",
+   "solution": "Con xúc xắc có 6 mặt, số kết quả có thể xảy ra là 6. Số kết quả thuận lợi cho biến cố gieo được mặt 2 chấm là 1. Vậy xác suất là $\\frac{1}{6}$.",
+   "lesson": "g7/intro-to-probability",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "to5syh",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC$ có ba đường trung trực cắt nhau tại $O$. Khi đó:",
+   "options": [
+    "$O$ cách đều ba cạnh của tam giác",
+    "$O$ là trực tâm của tam giác",
+    "$O$ cách đều ba đỉnh của tam giác",
+    "$O$ là trọng tâm của tam giác"
+   ],
+   "answer": "C",
+   "solution": "Giao điểm của ba đường trung trực của tam giác cách đều ba đỉnh của tam giác đó.",
+   "lesson": "g7/perpendicular-bisectors-altitudes",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "to5syh",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Các mặt bên của hình lăng trụ đứng tam giác là:",
+   "options": [
+    "Hình tam giác",
+    "Hình chữ nhật",
+    "Hình thoi",
+    "Hình thang cân"
+   ],
+   "answer": "B",
+   "solution": "Các mặt bên của hình lăng trụ đứng tam giác là các hình chữ nhật.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "to5syh",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Một bể bơi hình hộp chữ nhật có chiều dài $20\\text{m}$, chiều rộng $15\\text{m}$, chiều cao $1,5\\text{m}$. Thể tích của bể bơi là:",
+   "options": [
+    "$45\\text{ m}^3$",
+    "$450\\text{ m}^3$",
+    "$450\\text{ m}^2$",
+    "$4500\\text{ m}^3$"
+   ],
+   "answer": "B",
+   "solution": "Thể tích bể bơi là $20\\cdot 15\\cdot 1,5=450\\text{ m}^3$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "xobtdh",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Phân thức $\\dfrac{A}{B}$ xác định khi",
+   "options": [
+    "$B \\neq 0$",
+    "$B \\geq 0$",
+    "$B \\leq 0$",
+    "$A = 0$"
+   ],
+   "answer": "A",
+   "solution": "Điều kiện xác định của phân thức $\\dfrac{A}{B}$ là mẫu thức khác 0, tức là $B \\neq 0$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "xobtdh",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Ba trường hợp đồng dạng của hai tam giác",
+   "variant": false,
+   "prompt": "Trường hợp nào sau đây không phải là trường hợp đồng dạng của 2 tam giác?",
+   "options": [
+    "(g.g)",
+    "(c.g.c)",
+    "(c.c.g)",
+    "(c.c.c)"
+   ],
+   "answer": "C",
+   "solution": "Các trường hợp đồng dạng của hai tam giác đã học là: cạnh - cạnh - cạnh (c.c.c), cạnh - góc - cạnh (c.g.c), và góc - góc (g.g). Trường hợp (c.c.g) không phải là trường hợp đồng dạng.",
+   "lesson": "g8/triangle-similarity-conditions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "xobtdh",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Cách viết nào sau đây không cho một phân thức?",
+   "options": [
+    "$\\dfrac{3}{x-3}$",
+    "$2$",
+    "$\\dfrac{3x+y}{x}$",
+    "$\\dfrac{x+y}{0}$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức đại số có dạng $\\dfrac{A}{B}$, trong đó $A, B$ là những đa thức và $B \\neq 0$. Ở phương án D, mẫu thức bằng 0 nên không phải là phân thức.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "xobtdh",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Nếu $\\Delta ABC \\sim \\Delta DFE$ thì:",
+   "options": [
+    "$\\dfrac{AB}{DE} = \\dfrac{AC}{DF} = \\dfrac{BC}{FE}$",
+    "$\\dfrac{AB}{FE} = \\dfrac{AC}{DE} = \\dfrac{BC}{DF}$",
+    "$\\dfrac{AB}{DF} = \\dfrac{AC}{FE} = \\dfrac{BC}{DE}$",
+    "$\\dfrac{AB}{DF} = \\dfrac{AC}{DE} = \\dfrac{BC}{FE}$"
+   ],
+   "answer": "D",
+   "solution": "Hai tam giác đồng dạng theo thứ tự đỉnh $\\Delta ABC \\sim \\Delta DFE$ ta có các tỉ số cạnh tương ứng bằng nhau:\n$\\dfrac{AB}{DF} = \\dfrac{AC}{DE} = \\dfrac{BC}{FE}$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xobtdh",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Chọn đáp án đúng:",
+   "options": [
+    "$\\dfrac{X}{Y} = \\dfrac{-X}{Y}$",
+    "$\\dfrac{X}{Y} = \\dfrac{-X}{-Y}$",
+    "$\\dfrac{X}{Y} = \\dfrac{X}{-Y}$",
+    "$\\dfrac{X}{Y} = \\dfrac{Y}{-X}$"
+   ],
+   "answer": "B",
+   "solution": "Khi nhân cả tử và mẫu của một phân thức với cùng một đa thức khác 0 (ở đây là $-1$), ta được một phân thức bằng phân thức đã cho: $\\dfrac{X}{Y} = \\dfrac{X \\cdot (-1)}{Y \\cdot (-1)} = \\dfrac{-X}{-Y}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xobtdh",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Rút gọn của phân thức $\\dfrac{x}{2xy}$ bằng:",
+   "options": [
+    "$2y$",
+    "$2xy$",
+    "$\\dfrac{1}{2x}$",
+    "$\\dfrac{1}{2y}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $\\dfrac{x}{2xy} = \\dfrac{x}{x \\cdot 2y} = \\dfrac{1}{2y}$ (với $x \\neq 0, y \\neq 0$).",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xobtdh",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phân thức $\\dfrac{3x}{x-2}$ là:",
+   "options": [
+    "$x \\neq 2$",
+    "$x > 2$",
+    "$x \\neq -2$",
+    "$x \\neq 0$"
+   ],
+   "answer": "A",
+   "solution": "Điều kiện xác định là mẫu thức khác 0: $x - 2 \\neq 0 \\iff x \\neq 2$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "xobtdh",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Các trường hợp đồng dạng của hai tam giác vuông",
+   "variant": false,
+   "prompt": "Cho hai tam giác vuông. Điều kiện để hai tam giác vuông đó đồng dạng là:",
+   "options": [
+    "Có hai cạnh huyền bằng nhau",
+    "Có 1 cặp cạnh góc vuông bằng nhau",
+    "Có hai góc nhọn bằng nhau",
+    "Không cần điều kiện gì"
+   ],
+   "answer": "C",
+   "solution": "Hai tam giác vuông đồng dạng với nhau nếu chúng có một cặp góc nhọn bằng nhau (vì đã có một góc vuông bằng nhau).",
+   "lesson": "g8/right-triangle-similarity",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xobtdh",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Hãy chọn đáp án sai:",
+   "options": [
+    "Hai tam giác bằng nhau thì đồng dạng.",
+    "Hai tam giác đều luôn đồng dạng.",
+    "Hai tam giác cân thì đồng dạng.",
+    "Hai tam giác đồng dạng là hai tam giác có tất cả các cặp góc tương ứng bằng nhau và các cặp cạnh tương ứng tỉ lệ."
+   ],
+   "answer": "C",
+   "solution": "Hai tam giác cân chưa chắc đã đồng dạng vì góc ở đỉnh hoặc góc ở đáy của chúng có thể khác nhau. Do đó mệnh đề C là mệnh đề sai.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xobtdh",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Hai phân thức $\\dfrac{5}{x}$ và $\\dfrac{3x}{x-1}$ có mẫu thức chung là:",
+   "options": [
+    "$15x$",
+    "$x(x - 1)$",
+    "$x^2 - 1$",
+    "$x^2 + 1$"
+   ],
+   "answer": "B",
+   "solution": "Mẫu thức của hai phân thức lần lượt là $x$ và $x-1$. Mẫu thức chung đơn giản nhất là tích của hai mẫu thức này: $x(x-1)$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "dqhvqk",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Điều kiện xác định của biểu thức $\\sqrt{x - 3}$ là",
+   "options": [
+    "$x \\le 3$",
+    "$x \\ge 3$",
+    "$x < 3$",
+    "$x > 3$"
+   ],
+   "answer": "B",
+   "solution": "Biểu thức $\\sqrt{x - 3}$ xác định khi và chỉ khi $x - 3 \\ge 0 \\Leftrightarrow x \\ge 3$.",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "dqhvqk",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Mở đầu về đường tròn",
+   "variant": false,
+   "prompt": "Đường tròn là hình",
+   "options": [
+    "không có trục đối xứng.",
+    "có một trục đối xứng.",
+    "có hai trục đối xứng.",
+    "có vô số trục đối xứng."
+   ],
+   "answer": "D",
+   "solution": "Đường tròn có vô số trục đối xứng (chính là các đường thẳng đi qua tâm của đường tròn).",
+   "lesson": "g9/intro-to-circles",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "j56ecv",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Hệ số của đơn thức $-5x^4$ là",
+   "options": [
+    "$-5$",
+    "$5$",
+    "$-x^5$",
+    "$-5x$"
+   ],
+   "answer": "A",
+   "solution": "Đơn thức $-5x^4$ có phần biến là $x^4$ và hệ số là $-5$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
    ]
   }
  ]
