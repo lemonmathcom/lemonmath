@@ -31,6 +31,10 @@ const pastPapersText = {
   }
 };
 
+const footerVersions = require('../data/library-footer-versions.json');
+for (const hash of Object.values(footerVersions)) {
+  if (!/^[0-9a-f]{8}$/.test(hash)) throw new Error('Invalid library PDF version');
+}
 const PDF_ORIGIN = 'https://tai-lieu.lemonmath.com';
 const validPdf = /^(kho-de-thi|tai-lieu)\/[A-Za-z0-9_/-]+\.pdf$/;
 const validWorksheetWord = /^[a-z2-7]{6}\/[a-z0-9-]+\.docx$/;
@@ -267,14 +271,17 @@ function libraryCard(row, lang, period, titles) {
   // the version of a revised PDF travels in data-preview-version (fresh cache key for the quick preview), not in
   // the download address. Revised objects are stored with Cache-Control: no-store, so the download is never stale.
   const pdfQuery = '?download=1';
-  const version = row.phien_ban_pdf ? ` data-preview-version="${esc(row.phien_ban_pdf)}"` : '';
+  const revision = footerVersions[row.tep_pdf] || row.phien_ban_pdf;
+  const version = revision ? ` data-preview-version="${esc(revision)}"` : '';
   const primaryPreview = row.tep_pdf ? ` data-dropbox-preview="library/${esc(row.tep_pdf)}" data-preview-kind="PDF"` : '';
   const primary = !row.slug
     ? `<a href="${esc(PDF_ORIGIN + '/' + row.tep_pdf + pdfQuery)}" download aria-describedby="${titleId}" data-preview-download data-preview-open${version}>${esc(T.pdf)}</a>`
     : row.loai === 'de-luyen'
       ? `<a href="${lookup}" aria-describedby="${titleId}">${esc(T.onlineExam)}</a>`
       : '';
-  const solutionsLink = `<a href="${solutions}" aria-describedby="${titleId}">${esc(related ? T.practiceSolutions : T.solutions)}</a>`;
+  const solutionVersion = footerVersions[row.tep_loi_giai];
+  const solutionAttr = solutionVersion ? ` data-preview-version="${esc(solutionVersion)}"` : '';
+  const solutionsLink = `<a${solutionAttr} href="${solutions}" aria-describedby="${titleId}">${esc(related ? T.practiceSolutions : T.solutions)}</a>`;
   const solutionsAction = row.tep_loi_giai ? `
     <span class="library-pdf-actions" data-dropbox-preview="library/${esc(row.tep_loi_giai)}" data-preview-kind="PDF"
         data-preview-url="${esc(PDF_ORIGIN + '/' + row.tep_loi_giai + pdfQuery)}"
@@ -295,11 +302,15 @@ function webPaperCard(row, lang, index) {
   const P = pastPapersText[lang];
   const titleId = 'web-paper-' + index;
   const grade = row.dot === 'vao-10' ? P.admissionGrade : T.gradeName(row.lop);
-  const preview = row.storage ? 'library/' + row.storage.key : '';
-  const url = preview ? '/api/dropbox-preview/' + preview : row.url;
+  // Keep the hash-addressed source intact. The printable copy has a stable URL for its own QR code.
+  const source = row.storage?.key;
+  const revised = source && footerVersions[source];
+  const key = revised ? source.slice(0, -4) + '-qr7.pdf' : source;
+  const preview = key ? 'library/' + key : '';
+  const url = revised ? PDF_ORIGIN + '/' + key : preview ? '/api/dropbox-preview/' + preview : row.url;
   const previewAttr = preview ? ` data-dropbox-preview="${esc(preview)}" data-preview-kind="PDF"` : '';
   const actions = preview
-    ? `<a href="${esc(url)}?download=1" download="${esc(row.storage.key.split('/').at(-1))}" data-preview-download data-preview-open aria-describedby="${titleId}">${esc(T.pdf)}</a>`
+    ? `<a href="${esc(url)}?download=1" download="${esc(key.split('/').at(-1))}" data-preview-download data-preview-open aria-describedby="${titleId}">${esc(T.pdf)}</a>`
     : `<a href="${esc(url)}" aria-describedby="${titleId}">${lang === 'vi' ? 'Mở tại TOANMATH' : 'Open on TOANMATH'}</a>`;
   return renderLibraryCard(row, lang, {
     titleId, grade, period: row.dot, href: url, preview: previewAttr, actions,
