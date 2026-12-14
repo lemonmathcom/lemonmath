@@ -1,0 +1,111 @@
+'use strict';
+
+const fs = require('node:fs');
+const path = require('node:path');
+const skills = require('../data/core-skills.json');
+const dir = lang => lang === 'vi' ? 'vi/12-ky-nang' : 'core-skills';
+const esc = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const range = n => Array.from({length:n}, (_, i) => i);
+const link = (lang,id,url) => {
+  const skill = skills.find(s => s.lesson === id);
+  if (id && !skill) return '';
+  const label = lang === 'vi' ? 'Thử nghiệm · ' : 'Pilot · ';
+  const text = skill ? skill.title[lang === 'vi' ? 0 : 1] : (lang === 'vi' ? '12 kỹ năng Toán và phiếu in' : '12 maths skills and printable tasks');
+  return '<p class="core-invite"><a href="' + url + (skill ? '#' + skill.id : '') + '">' + label + esc(text) + ' →</a></p>\n';
+};
+
+function diagram(spec,t) {
+  if (!spec) return '';
+  const [kind,...parts] = spec.split(':');
+  const [a,b,n,k] = parts.map(Number);
+  const rect = (x,y,w,h,fill='currentColor') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" stroke="currentColor"/>`;
+  const label = (x,y,v) => `<text x="${x}" y="${y}" text-anchor="middle" fill="currentColor" font-size="14">${v}</text>`;
+  const svg = (h,body) => `<svg aria-hidden="true" viewBox="0 0 320 ${h}">${body}</svg>`;
+  // All coordinates needed to solve the task are repeated in the prompt or table.
+  if (kind === 'bars') {
+    const h = v => (v-a)*88/(n-a);
+    return '<div class="c-chart">' + svg(142,rect(44,14,1,99)+rect(44,113,250,1)+label(23,117,a)+
+      [b,n].map((v,i)=>rect(90+110*i,113-h(v),52,h(v),'#60bdb0')+label(116+110*i,133,'AB'[i])+label(116+110*i,106-h(v),v)).join('')) +
+      `<table><caption>${t('Số liệu','Values')}</caption><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>${b}</td><td>${n}</td></tr></tbody></table></div>`;
+  }
+  if (kind === 'six') return '<figure>'+svg(64,[3,2].map((v,j)=>range(6).map(i=>rect(28+i*44,5+j*30,44,22,i<v?'currentColor':'none')).join('')).join(''))+
+    '<figcaption>'+t('Hai dải bằng nhau, mỗi dải chia 6 ô. Dải trên tô nửa dải, dải dưới tô một phần ba.','Equal strips of six cells. Half the top strip and a third of the bottom strip are shaded.')+'</figcaption></figure>';
+  const bar = kind === 'scale', count = bar ? n : b;
+  const w = 272 / count;
+  return svg(84, (bar ? rect(24,13,k*w,19,'#60bdb0')+`<path fill="none" stroke="currentColor" stroke-width="2" d="M${24+k*w} 4v39m-5 -6l5 6 5 -6"/>` : '')+
+    rect(24,49,272,1)+range(count+1).map(i=>rect(24+i*w,44,1,12)+
+      (bar ? (i===0 || i===count ? label(24+i*w,75,i?b:a) : '') : (i*a%b===0 ? label(24+i*w,75,i*a/b) : ''))).join(''));
+}
+
+function render(lang, lessonUrl) {
+  const vi = lang === 'vi', l = vi ? 0 : 1;
+  const t = (v,e)=> vi ? v : e;
+  const title = t('12 kỹ năng Toán','12 maths skills');
+  const intro = t('Chọn một kỹ năng. Tự làm A, luyện cùng bạn ở B, rồi thử C sau 9–11 ngày.','Pick a skill. Try A alone, practise B together, then try C after 9–11 days.');
+  const names = [t('Đầu vào','First try'), t('Luyện tập','Practice'), t('Vận dụng','Apply later')];
+  const print = t('In phiếu','Print task');
+  const guide = t('Hướng dẫn giáo viên và đáp án','Teacher guide and answers');
+  const reason = {
+    S05:t('Nêu độ dài mỗi khoảng.','State the length of one interval.'),
+    S06:t('Chỉ ra toàn thể và giá trị của một phần.','Identify the whole and one share.'),
+    S10:t('Nêu cả khoản tiết kiệm và số tiền trả.','State both the saving and the final price.'),
+    S16:t('Ghi mốc đầu và giá trị mỗi khoảng.','Give the starting value and step size.'),
+    S20:t('Ghi phép tính ở cả hai vế.','Show the operation on both sides.'),
+    S21:t('Giải bất phương trình rồi kiểm tra hai giá trị liên tiếp.','Solve the inequality and check consecutive values.')
+  };
+  const list = skills.map(s=>`<a href="#${s.id}"><b>${s.id}</b> ${esc(s.title[l])}</a>`).join('');
+  const sheet = (s,i) => {
+    const head = s.id+' · '+esc(s.title[l]);
+    const items = s.items.map((q,j)=>{
+      const id = s.id+'-'+'ABC'[j], stage = 'ABC'[j]+' · '+names[j];
+      const order = [[0,1,2],[1,0,2],[1,2,0]][[1,2,0,0,2,1,2,1,0,1,0,2,2,2,1,0,1,0,1,0,2,0,2,1,2,1,0,1,2,0,0,1,2,2,0,1][3*i+j]];
+      const choices = order.map(m=>`<label><input type="radio" name="${id}" value="${m}" required> <span>${esc(q.choices[m])}</span></label>`).join('');
+      return `<details class="c-task" id="${id}"><summary>${stage}</summary>
+        <div class="c-printable"><h3 class="c-paper">Lemonmath · ${head} · ${stage}</h3>
+        <fieldset><legend>${esc(q.q[l])}</legend>${diagram(q.chart,t)}
+        <div class="c-options">${choices}</div></fieldset>
+        <p>${t('Giải thích bằng lời, phép tính hoặc hình vẽ.','Explain with words, working or a drawing.')} ${reason[s.id]||''}</p>
+        <div class="c-paper c-space"></div>
+        <div class="c-actions"><button type="button" data-check>${t('Kiểm tra lựa chọn','Check choice')}</button>
+        <button type="button" data-print>${print} ${'ABC'[j]}</button>
+        <button type="button" data-reset>${t('Làm lại','Reset')}</button></div>
+        <div role="status" aria-live="polite"></div></div></details>`;
+    }).join('');
+    const keys = s.items.map((q,j)=>`<li><b>${'ABC'[j]} · ${esc(q.choices[0])}</b> — ${esc(q.why[l])}</li>`).join('');
+    return `<section id="${s.id}" tabindex="-1"><h2>${head}</h2>${items}
+      <details class="c-guide"><summary>${guide}</summary><div class="c-printable">
+      <h3 class="c-paper">${head} · ${guide}</h3>
+      <p>${t('Cho làm A độc lập trong 3 phút. Dùng 7 phút cho B. Sau 9–11 ngày, cho làm C trong 3 phút, không gợi ý.','Allow 3 minutes for A alone. Spend 7 minutes on B. After 9–11 days allow 3 minutes for C without hints.')}</p>
+      <p>${s.teach[l]}</p><p><b>${t('Gợi ý khi luyện','Practice hint')}</b> · ${s.hint[l]}</p>
+      <ul>${keys}</ul><p>${t('Chấm riêng A và C. 0 điểm nếu sai, 1 nếu đúng nhưng chưa giải thích đủ, 2 nếu đúng và lập luận đủ như lời giải hoặc cách tương đương. Ghi riêng lượt thiếu, có trợ giúp hoặc đã thấy đáp án.','Score A and C separately. Give 0 for incorrect, 1 for correct with incomplete reasoning, 2 for correct with complete reasoning as above or an equivalent method. Flag missing, assisted or previously exposed attempts separately.')}</p>
+      <p><b>${t('Hỏi ở nhà sau khi luyện','At home after practice')}</b> · ${s.home[l]}</p>
+      <button type="button" data-print>${t('In hướng dẫn','Print guide')}</button></div></details>
+      <div class="c-end">${lessonUrl ? '<a href="'+lessonUrl(s)+'">'+t('Xem bài học','Open lesson')+'</a>':''}<a href="#c-top">↑ ${title}</a></div></section>`;
+  };
+  return {title,description:intro,body:`<article class="core12" id="c-top">
+    <small>LEMONMATH &nbsp; / &nbsp; ${t('THỬ NGHIỆM','PILOT')} &nbsp; 1.0</small>
+    <h1>${title}</h1><p>${intro}</p>
+    <nav aria-label="${title}">${list}</nav>
+    <aside>${t('Máy chỉ kiểm tra lựa chọn. Hãy trình bày cách làm trước khi xem kết quả. Khi đánh giá trên lớp, giáo viên in riêng từng phiếu và giữ lại C.','Only the selected answer is checked. Explain first. For classroom assessment, print separate tasks and hold C back.')}
+    ${lessonUrl ? '<p><a href="offline/" download="Lemonmath-'+lang+'.html">'+t('Tải bản ngoại tuyến','Download offline edition')+'</a></p>':''}
+    <noscript>${t('Bật JavaScript để kiểm tra và in từng phiếu.','Enable JavaScript to check choices and print individual tasks.')}</noscript></aside>
+    ${skills.map(sheet).join('')}</article>`};
+}
+
+function offline(lang) {
+  const {title,body}=render(lang);
+  const asset = ext => fs.readFileSync(path.join(__dirname,'../assets/core-skills.'+ext),'utf8');
+  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} · Lemonmath</title><style>body{margin:0;padding:16px;background:#f8faf8;color:#183531;font:17px/1.55 system-ui}${asset('css')}</style></head><body>${body}<script>${asset('js')}</script></body></html>`;
+}
+function write({lang,lessons,lessonDir,relDir,other,put,shell}) {
+  const d=dir(lang), alt=dir(other(lang));
+  const page=render(lang,s=>{
+    const found=lessons.filter(ls=>ls.id===s.lesson);
+    if(found.length!==1) throw Error('Expected one lesson for '+s.id+' but found '+found.length);
+    return relDir(d,lessonDir(lang,found[0]));
+  });
+  put(lang,d,alt,shell({...page,lang,dir:d,altDir:alt,noindex:true,wide:true,
+    styles:['assets/core-skills.css'],scripts:['assets/core-skills.js']}),null,true);
+  put(lang,d+'/offline',alt+'/offline',offline(lang),null,true);
+}
+module.exports={dir,link,write,offline};

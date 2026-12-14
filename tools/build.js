@@ -37,6 +37,7 @@ const practiceBank = require('./practice-bank.js');
 const { journeyDiagnostic } = require('./journey-diagnostic.js');
 const { examBankPages, examBankTitle, examTopicPools, examGeneratedPools, schoolGeneratedPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
 const skillPractice = require('./skill-practice.js');
+const coreSkills = require('./core-skills.js');
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
 
@@ -1054,6 +1055,7 @@ function lessonPage(lang, ls) {
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + toc + '\n' +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
+    coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + '</div>\n' + offBox(lang, d, g, ch) +
     (isPaper ? '' : '<p class="ai-tip">🤖 ' + esc(T.aiTip) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiTipLink) + ' →</a></p>\n') +
     '</article>\n' + pager;
@@ -1469,6 +1471,7 @@ function teachersPage(lang, page, questionBank) {
     (page.meta.subtitle ? '<p class="teach-sub">' + esc(page.meta.subtitle) + '</p>\n' : '') +   // the line under the title (owner's wording, 01/12/2026: "Trợ lý Giảng dạy Toán")
     '<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     teacherTasks(lang, d, packs) +
+    coreSkills.link(lang, null, relDir(d, coreSkills.dir(lang))) +
     '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang))) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
@@ -2106,6 +2109,7 @@ async function main() {
     console.log(`Writing ${lang} pages and practice data…`);
     const localizedBank = lang === 'en' ? englishQuestionBank : questionBank;
     homePage(lang);
+    coreSkills.write({ lang, lessons, lessonDir, relDir, other, put, shell });
     libraryPage(lang, localizedBank);
     dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));

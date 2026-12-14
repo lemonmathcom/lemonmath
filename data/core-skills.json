@@ -1,0 +1,816 @@
+[
+  {
+    "id": "S03",
+    "lesson": "missing-numbers-add-subtract",
+    "title": [
+      "Hai vế bằng nhau",
+      "Balancing both sides"
+    ],
+    "teach": [
+      "Xếp hai hàng hạt. Che một nhóm rồi cho bạn kiểm tra bằng cách thay số vào ô trống. Nếu em ghi tổng bên trái, hãy đếm lại cả hàng bên phải.",
+      "Make two rows of counters. Hide one group and have a partner substitute the missing number. If a child copies the left total, count the whole right side together."
+    ],
+    "home": [
+      "Con thử đọc dấu bằng là “có cùng số lượng với” nhé. Hai bên đã bằng nhau chưa?",
+      "Try reading the equals sign as “has the same value as”. Do both sides match?"
+    ],
+    "hint": [
+      "Hãy thay số em vừa chọn vào ô rồi tính riêng từng vế.",
+      "Put your choice in the box and evaluate each side separately."
+    ],
+    "items": [
+      {
+        "q": [
+          "9 + 4 = 6 + □. Điền số nào?",
+          "9 + 4 = 6 + □. Which number fits?"
+        ],
+        "choices": [
+          "7",
+          "13",
+          "19"
+        ],
+        "why": [
+          "9 + 4 = 13. Muốn 6 + □ cũng bằng 13, cần thêm 7.",
+          "9 + 4 = 13. To make 13 on the right, add 7 to 6."
+        ]
+      },
+      {
+        "q": [
+          "8 + 5 = □ + 4. Tìm số bị che.",
+          "8 + 5 = □ + 4. Find the hidden number."
+        ],
+        "choices": [
+          "9",
+          "13",
+          "17"
+        ],
+        "why": [
+          "8 + 5 = 13 và 9 + 4 = 13. Thử thay ô trống bằng 9.",
+          "8 + 5 = 13 and 9 + 4 = 13. Substitute 9 to check."
+        ]
+      },
+      {
+        "q": [
+          "□ + 7 = 9 + 3. Số nào làm hai vế bằng nhau?",
+          "□ + 7 = 9 + 3. Which number balances the two sides?"
+        ],
+        "choices": [
+          "5",
+          "12",
+          "19"
+        ],
+        "why": [
+          "Vế phải bằng 12. Vế trái cần 5 vì 5 + 7 = 12.",
+          "The right side is 12. The left needs 5 because 5 + 7 = 12."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S04",
+    "lesson": "unit-fractions",
+    "title": [
+      "Chia thành các phần bằng nhau",
+      "Making equal shares"
+    ],
+    "teach": [
+      "Dùng ba đoạn dây ngắn đặt sát nhau ở một đầu. Cho học sinh nói vì sao đếm đủ ba mảnh vẫn chưa đủ để kết luận mỗi mảnh là một phần ba.",
+      "Line up three pieces of string at one end. Ask why counting three pieces alone cannot show that each is one third."
+    ],
+    "home": [
+      "Con có thể chia cùng một dải giấy thành ba phần bằng nhau bằng cách nào?",
+      "How could you split one strip of paper into three equal parts?"
+    ],
+    "hint": [
+      "Cộng đủ tổng rồi kiểm tra từng phần có bằng nhau không.",
+      "Check the total, then compare the sizes of all three parts."
+    ],
+    "items": [
+      {
+        "q": [
+          "Dải giấy dài 12 cm. Cách cắt nào cho ba mảnh, mỗi mảnh bằng 1/3 dải?",
+          "A strip is 12 cm long. Which cut gives three pieces that are each 1/3 of the strip?"
+        ],
+        "choices": [
+          "4 + 4 + 4",
+          "2 + 4 + 6",
+          "3 + 3 + 6"
+        ],
+        "why": [
+          "Cả ba cách đều dùng hết 12 cm. Chỉ 4 + 4 + 4 cho ba mảnh dài bằng nhau.",
+          "All use 12 cm. Only 4 + 4 + 4 gives three equal lengths."
+        ]
+      },
+      {
+        "q": [
+          "Dây dài 15 m. Chọn độ dài ba đoạn để mỗi đoạn bằng 1/3 sợi dây.",
+          "A 15 m rope is cut into thirds. Which lengths work?"
+        ],
+        "choices": [
+          "5 + 5 + 5",
+          "4 + 5 + 6",
+          "3 + 6 + 6"
+        ],
+        "why": [
+          "15 chia đều cho 3 được 5. Mỗi đoạn dài 5 m.",
+          "15 shared equally among 3 gives 5. Each piece is 5 m long."
+        ]
+      },
+      {
+        "q": [
+          "Ba cốc chứa tổng cộng 18 mL nước. Mỗi cốc cần chứa 1/3 lượng nước. Chọn ba lượng theo mL.",
+          "Three cups hold 18 mL of water in total. Each must contain one third. Choose the amounts in mL."
+        ],
+        "choices": [
+          "6 + 6 + 6",
+          "3 + 6 + 9",
+          "5 + 5 + 8"
+        ],
+        "why": [
+          "Cần cả hai điều kiện, tổng 18 mL và ba lượng bằng nhau. Mỗi cốc có 6 mL.",
+          "The three amounts must be equal and total 18 mL. Each cup holds 6 mL."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S05",
+    "lesson": "what-is-a-fraction",
+    "title": [
+      "Tìm vị trí phân số",
+      "Locating fractions"
+    ],
+    "teach": [
+      "Ghép hai dải giấy bằng nhau, đánh dấu 0, 1, 2. Cho trẻ xác định một đơn vị trước khi đếm khoảng. Dùng dây thắt nút nếu cần sờ các vạch.",
+      "Join two equal strips and mark 0, 1, 2. Identify one unit before counting intervals. Use knotted string to make the marks tactile."
+    ],
+    "home": [
+      "Từ 0 tới 1 có mấy khoảng? Đi đến số 3/4 khác đi hết 3/4 cả đoạn thế nào?",
+      "How many spaces are there from 0 to 1? How is reaching 3/4 different from travelling 3/4 of the whole line?"
+    ],
+    "hint": [
+      "Chỉ đếm khoảng từ 0 đến 1 trước. Em đã tính cả vạch 0 thành một bước chưa?",
+      "Count spaces from 0 to 1 first. Did you count the starting mark as a step?"
+    ],
+    "items": [
+      {
+        "q": [
+          "Từ 0 đến 2 có 8 khoảng bằng nhau. Đi từ 0 mấy khoảng để tới số 3/4?",
+          "There are 8 equal intervals from 0 to 2. How many intervals from 0 reach the number 3/4?"
+        ],
+        "choices": [
+          "3",
+          "6",
+          "4"
+        ],
+        "why": [
+          "Từ 0 đến 1 có 4 khoảng. Đi 3 khoảng được 3/4. Đi 6 khoảng sẽ vượt 1.",
+          "There are 4 intervals per unit. Three reach 3/4. Six would take you past 1."
+        ],
+        "chart": "line:2:8"
+      },
+      {
+        "q": [
+          "Từ 0 đến 3 có 12 khoảng bằng nhau. Số 5/4 cách 0 mấy khoảng?",
+          "There are 12 equal intervals from 0 to 3. How many intervals from 0 reach 5/4?"
+        ],
+        "choices": [
+          "5",
+          "4",
+          "6"
+        ],
+        "why": [
+          "Một khoảng dài 3/12 = 1/4. Đi 4 khoảng đến 1 rồi thêm 1 khoảng nữa.",
+          "Each step is 3/12 = 1/4. Take 4 steps to 1 and then one more."
+        ],
+        "chart": "line:3:12"
+      },
+      {
+        "q": [
+          "Thước dài 2 m chia thành 10 khoảng bằng nhau. Từ 0 tới mốc 7/5 m có mấy khoảng?",
+          "A 2 m ruler has 10 equal intervals. How many intervals are there from 0 to 7/5 m?"
+        ],
+        "choices": [
+          "7",
+          "5",
+          "8"
+        ],
+        "why": [
+          "Mỗi khoảng dài 2/10 m = 1/5 m. Bảy khoảng dài 7/5 m.",
+          "Each interval is 2/10 m or 1/5 m. Seven span 7/5 m."
+        ],
+        "chart": "line:2:10"
+      }
+    ]
+  },
+  {
+    "id": "S06",
+    "lesson": "fraction-of-an-amount",
+    "title": [
+      "Một phần của một lượng",
+      "A fraction of an amount"
+    ],
+    "teach": [
+      "Dùng hạt hoặc dải giấy. Cho một bạn chia đều theo mẫu số, bạn khác lấy đúng số nhóm theo tử số. Yêu cầu nêu đơn vị của một nhóm.",
+      "Use counters or paper strips. One pupil divides into the number of groups given by the denominator, another takes the groups indicated by the numerator. Ask for the size of one group."
+    ],
+    "home": [
+      "Con đang chia cả lượng nào? Một phần có bao nhiêu?",
+      "What is the whole here? How much is one share?"
+    ],
+    "hint": [
+      "Em vừa tìm một phần hay tất cả các phần được hỏi? Vẽ các nhóm bằng nhau.",
+      "Did you find one share or all the shares requested? Sketch equal groups."
+    ],
+    "items": [
+      {
+        "q": [
+          "Cắt lấy 3/4 của sợi dây dài 12 m. Đoạn lấy ra dài bao nhiêu mét?",
+          "Cut off 3/4 of a 12 m rope. How many metres do you cut off?"
+        ],
+        "choices": [
+          "9",
+          "3",
+          "4"
+        ],
+        "why": [
+          "Một phần tư dài 12 ÷ 4 = 3 m. Ba phần dài 3 × 3 = 9 m.",
+          "One quarter is 12 ÷ 4 = 3 m. Three quarters are 3 × 3 = 9 m."
+        ]
+      },
+      {
+        "q": [
+          "Có 15 thẻ, 2/3 số thẻ mang hình tròn. Có mấy thẻ hình tròn?",
+          "Of 15 cards, 2/3 show a circle. How many show a circle?"
+        ],
+        "choices": [
+          "10",
+          "5",
+          "3"
+        ],
+        "why": [
+          "15 ÷ 3 = 5 thẻ mỗi nhóm. Hai nhóm có 10 thẻ.",
+          "15 ÷ 3 = 5 cards per group. Two groups contain 10 cards."
+        ]
+      },
+      {
+        "q": [
+          "Bình có 20 L nước. Đã rót ra 3/5 lượng nước. Đã rót ra bao nhiêu lít? Vì sao không phải 3/5 L?",
+          "A tank holds 20 L of water. You pour out 3/5 of it. How many litres did you pour out? Why is it not 3/5 L?"
+        ],
+        "choices": [
+          "12",
+          "4",
+          "3/5"
+        ],
+        "why": [
+          "Một phần năm là 4 L. Rót ra 3 × 4 = 12 L, còn lại 8 L.",
+          "One fifth is 4 L. You pour out 3 × 4 = 12 L and leave 8 L."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S07",
+    "lesson": "basic-property-of-fractions",
+    "title": [
+      "Phân số bằng nhau",
+      "Equivalent fractions"
+    ],
+    "teach": [
+      "Gấp đôi từng phần của một dải đã chia tư. Hỏi vị trí 3/4 có dịch đi không. Đổi chiều bằng cách gộp các phần nhỏ lại.",
+      "Halve each quarter of a strip. Ask whether the point 3/4 moves. Reverse the process by grouping the smaller parts."
+    ],
+    "home": [
+      "Con đã nhân hoặc chia cả tử và mẫu cho cùng số nào?",
+      "What number did you multiply or divide both numerator and denominator by?"
+    ],
+    "hint": [
+      "Hai phân số phải chỉ cùng một lượng. Hãy tìm hệ số thay đổi của mẫu số trước.",
+      "Both fractions must show the same amount. Find the scale factor between the denominators first."
+    ],
+    "items": [
+      {
+        "q": [
+          "3/4 = □/8. Điền tử số.",
+          "3/4 = □/8. Find the numerator."
+        ],
+        "choices": [
+          "6",
+          "7",
+          "3"
+        ],
+        "why": [
+          "Mẫu gấp 2 lần nên tử cũng gấp 2 lần. Cộng 4 vào cả hai số sẽ cho 7/8, lớn hơn 3/4.",
+          "The denominator doubles, so the numerator doubles too. Adding 4 to both would give 7/8, greater than 3/4."
+        ]
+      },
+      {
+        "q": [
+          "□/3 = 8/12. Tìm tử số bên trái.",
+          "□/3 = 8/12. Find the numerator on the left."
+        ],
+        "choices": [
+          "2",
+          "4",
+          "8"
+        ],
+        "why": [
+          "Từ 12 về 3 là chia 4. Chia 8 cho 4 được 2.",
+          "Divide 12 by 4 to get 3. Divide 8 by 4 to get 2."
+        ]
+      },
+      {
+        "q": [
+          "Tô 12 trong 16 ô bằng nhau. Nếu gộp thành 4 nhóm bằng nhau, phần đã tô bằng mấy phần tư của cả hình?",
+          "12 of 16 equal tiles are shaded. How many quarters of the whole area are shaded?"
+        ],
+        "choices": [
+          "3",
+          "4",
+          "8"
+        ],
+        "why": [
+          "12/16 = 3/4 vì chia cả tử và mẫu cho 4.",
+          "12/16 = 3/4 because both numbers are divided by 4."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S08",
+    "lesson": "g6-add-subtract-fractions",
+    "title": [
+      "Cộng hai phân số khác mẫu",
+      "Adding unlike fractions"
+    ],
+    "teach": [
+      "Chuẩn bị hai dải bằng nhau, mỗi dải có 6 ô. Tô một nửa và một phần ba, rồi đếm theo phần sáu. Khi tổng vượt 1, cho dùng dải thứ hai.",
+      "Prepare two equal strips with six cells each. Shade a half and a third, then count sixths. Use a second strip when the sum exceeds one."
+    ],
+    "home": [
+      "Thêm một lượng dương thì tổng có thể bé hơn số ban đầu không?",
+      "Can adding a positive amount make the total smaller?"
+    ],
+    "hint": [
+      "Đừng cộng hai mẫu. Hãy tìm một loại phần nhỏ có thể ghép thành cả hai lượng rồi đếm lại.",
+      "Find equal-sized parts that can make up both fractions. Count those parts instead of adding denominators."
+    ],
+    "items": [
+      {
+        "q": [
+          "Tính 3/4 + 2/5 và giải thích vì sao kết quả hợp lý.",
+          "Find 3/4 + 2/5. Explain why your result makes sense."
+        ],
+        "choices": [
+          "23/20",
+          "5/9",
+          "5/20"
+        ],
+        "why": [
+          "15/20 + 8/20 = 23/20. Tổng lớn hơn 1 vì 2/5 lớn hơn 1/4.",
+          "15/20 + 8/20 = 23/20. The sum exceeds 1 because 2/5 exceeds 1/4."
+        ]
+      },
+      {
+        "q": [
+          "Tính 1/2 + 1/3. Hãy dùng các phần cùng kích thước.",
+          "Find 1/2 + 1/3. Use parts of the same size."
+        ],
+        "choices": [
+          "5/6",
+          "2/5",
+          "2/6"
+        ],
+        "why": [
+          "1/2 = 3/6 và 1/3 = 2/6 nên tổng là 5/6. Cộng hai mẫu sẽ làm thay đổi kích thước phần.",
+          "1/2 = 3/6 and 1/3 = 2/6, giving 5/6. Adding the denominators changes the size of the parts."
+        ],
+        "chart": "six"
+      },
+      {
+        "q": [
+          "Cần 2/3 L nước cho lần pha đầu và 3/4 L cho lần sau. Tổng cộng cần bao nhiêu lít? Giải thích 1 L có đủ không.",
+          "You need 2/3 L of water for one mixture and 3/4 L for another. How many litres in total? Explain whether 1 L is enough."
+        ],
+        "choices": [
+          "17/12",
+          "5/7",
+          "5/12"
+        ],
+        "why": [
+          "8/12 + 9/12 = 17/12 L. Một lít chỉ bằng 12/12 L nên thiếu 5/12 L.",
+          "8/12 + 9/12 = 17/12 L. One litre is 12/12 L, so you are short by 5/12 L."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S09",
+    "lesson": "introducing-decimals",
+    "title": [
+      "So sánh số thập phân",
+      "Comparing decimals"
+    ],
+    "teach": [
+      "Cho hai lưới 100 ô cùng cỡ. Tô hai lượng cần so sánh. Hỏi thêm 0,50 và 0,5 có bằng nhau không, rồi đổi vị trí hai số.",
+      "Use two identical hundred squares. Shade each quantity. Ask whether 0.50 equals 0.5 and then swap the two numbers."
+    ],
+    "home": [
+      "Con đọc mỗi số theo phần trăm của một đơn vị được không?",
+      "Can you read both numbers in hundredths?"
+    ],
+    "hint": [
+      "Viết hai số với cùng số chữ số sau dấu phẩy. Thêm số 0 tận cùng bên phải phần thập phân không đổi giá trị.",
+      "Give the numbers the same number of decimal places. A trailing zero after the last decimal digit does not change the value."
+    ],
+    "items": [
+      {
+        "q": [
+          "Chọn dấu đúng cho 0,35 □ 0,4.",
+          "Choose the sign for 0.35 □ 0.4."
+        ],
+        "choices": [
+          "<",
+          ">",
+          "="
+        ],
+        "why": [
+          "0,35 là 35 phần trăm của một đơn vị, còn 0,4 là 40 phần trăm. Vậy 0,35 < 0,4.",
+          "0.35 is 35 hundredths and 0.4 is 40 hundredths. So 0.35 < 0.4."
+        ]
+      },
+      {
+        "q": [
+          "Điền dấu để so sánh 0,75 □ 0,7.",
+          "Compare 0.75 □ 0.7."
+        ],
+        "choices": [
+          ">",
+          "<",
+          "="
+        ],
+        "why": [
+          "0,7 = 0,70. So sánh 75 với 70 phần trăm của một đơn vị, được 0,75 > 0,7.",
+          "0.7 = 0.70. Compare 75 hundredths with 70 hundredths. So 0.75 > 0.7."
+        ]
+      },
+      {
+        "q": [
+          "So sánh hai độ dài bằng dấu thích hợp. 0,6 m □ 0,58 m.",
+          "Compare the lengths using the correct sign. 0.6 m □ 0.58 m."
+        ],
+        "choices": [
+          ">",
+          "<",
+          "="
+        ],
+        "why": [
+          "0,6 m = 60 cm và 0,58 m = 58 cm. 60 cm dài hơn 58 cm.",
+          "0.6 m = 60 cm and 0.58 m = 58 cm. 60 cm is longer than 58 cm."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S10",
+    "lesson": "percentage-of-an-amount",
+    "title": [
+      "Giảm giá và số tiền phải trả",
+      "Discounts and final prices"
+    ],
+    "teach": [
+      "Vẽ một thanh cho giá gốc. Gạch phần được giảm rồi khoanh phần trả. Đọc rõ cả hai số tiền trước khi so sánh.",
+      "Draw a bar for the full price. Cross out the discount and circle the part paid. Name both amounts before comparing."
+    ],
+    "home": [
+      "Nếu cộng số tiền được giảm và số tiền phải trả, con được bao nhiêu?",
+      "What should you get if you add the saving and the amount paid?"
+    ],
+    "hint": [
+      "Em vừa tính được tiền bớt hay tiền trả? Thử cộng hai phần để kiểm tra lại giá gốc.",
+      "Did you find the saving or the price paid? Add them to check the original price."
+    ],
+    "items": [
+      {
+        "q": [
+          "Áo giá 80 000 đồng, giảm 25%. Phải trả bao nhiêu đồng? Nêu cả số tiền được giảm.",
+          "A shirt costs 80 000 dong before a 25% discount. How much do you pay in dong? Give the saving too."
+        ],
+        "choices": [
+          "60 000",
+          "20 000",
+          "55 000"
+        ],
+        "why": [
+          "25% là 1/4. Tiết kiệm 20 000 đồng nên trả 80 000 − 20 000 = 60 000 đồng.",
+          "25% is one quarter. Save 20 000 dong and pay 80 000 − 20 000 = 60 000 dong."
+        ]
+      },
+      {
+        "q": [
+          "Đôi giày giá 120 000 đồng, giảm 20%. Phải trả bao nhiêu đồng?",
+          "Shoes cost 120 000 dong before a 20% discount. How much do you pay in dong?"
+        ],
+        "choices": [
+          "96 000",
+          "24 000",
+          "100 000"
+        ],
+        "why": [
+          "20% của 120 000 là 24 000. Lấy 120 000 trừ 24 000 còn 96 000 đồng.",
+          "20% of 120 000 is 24 000. Subtract 24 000 from 120 000 to get 96 000 dong."
+        ]
+      },
+      {
+        "q": [
+          "Cùng cuốn sách giá 200 000 đồng. Cửa hàng A giảm 15%, B giảm 30 000 đồng. Giá sau giảm ở A là bao nhiêu đồng? So với B thì sao?",
+          "The same book costs 200 000 dong. Shop A takes 15% off and B takes 30 000 dong off. How much do you pay at A in dong? Compare with B."
+        ],
+        "choices": [
+          "170 000",
+          "30 000",
+          "185 000"
+        ],
+        "why": [
+          "15% của 200 000 là 30 000. Cả hai nơi đều bán 170 000 đồng, chênh lệch 0 đồng.",
+          "15% of 200 000 is 30 000. Both shops charge 170 000 dong, so the difference is zero."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S16",
+    "lesson": "g4-bar-charts",
+    "title": [
+      "Đọc thang chia trên biểu đồ",
+      "Reading a chart scale"
+    ],
+    "teach": [
+      "Chỉ vào hai mốc đã ghi số. Đếm khoảng trống giữa các vạch rồi tính giá trị mỗi khoảng. Cho học sinh dùng cạnh giấy dóng từ đầu thanh đến trục.",
+      "Point to the labelled marks. Count spaces between the marks and calculate one step. Use the edge of a sheet to line up the end of the bar with the scale."
+    ],
+    "home": [
+      "Mốc đầu là bao nhiêu? Mỗi bước làm giá trị tăng bao nhiêu?",
+      "Where does the scale start? How much does one step add?"
+    ],
+    "hint": [
+      "Vạch đầu đánh dấu chỗ xuất phát. Em cần cộng thêm gì vào số ở đó?",
+      "The first mark is the starting value. How much do you need to add to it?"
+    ],
+    "items": [
+      {
+        "q": [
+          "Thang từ 10 đến 20 chia 5 khoảng đều. Thanh kết thúc sau 3 khoảng tính từ 10. Giá trị là bao nhiêu?",
+          "A scale from 10 to 20 has 5 equal intervals. The bar ends 3 intervals after 10. What value does it show?"
+        ],
+        "choices": [
+          "16",
+          "14",
+          "6"
+        ],
+        "why": [
+          "Mỗi khoảng là (20 − 10) ÷ 5 = 2. Từ 10 đi thêm 3 × 2 được 16.",
+          "One step is (20 − 10) ÷ 5 = 2. Add 3 × 2 to 10 to get 16."
+        ],
+        "chart": "scale:10:20:5:3"
+      },
+      {
+        "q": [
+          "Thang từ 20 đến 50 chia 5 khoảng đều. Thanh kết thúc sau 2 khoảng tính từ 20. Đọc giá trị.",
+          "A scale from 20 to 50 has 5 equal intervals. Read the value 2 intervals after 20 at the end of the bar."
+        ],
+        "choices": [
+          "32",
+          "26",
+          "12"
+        ],
+        "why": [
+          "Một bước là 30 ÷ 5 = 6. Hai bước từ 20 đến 20 + 12 = 32.",
+          "One step is 30 ÷ 5 = 6. Two steps take you from 20 to 20 + 12 = 32."
+        ],
+        "chart": "scale:20:50:5:2"
+      },
+      {
+        "q": [
+          "Thang số sách từ 100 đến 140 chia 4 khoảng đều. Thanh kết thúc sau 3 khoảng tính từ 100. Có bao nhiêu cuốn?",
+          "A scale for books runs from 100 to 140 in 4 equal intervals. The bar ends 3 intervals after 100. How many books are there?"
+        ],
+        "choices": [
+          "130",
+          "120",
+          "30"
+        ],
+        "why": [
+          "Mỗi khoảng ứng với 10 cuốn. Từ 100 đi thêm 30 là 130 cuốn.",
+          "Each interval means 10 books. Add 30 to 100 to get 130 books."
+        ],
+        "chart": "scale:100:140:4:3"
+      }
+    ]
+  },
+  {
+    "id": "S17",
+    "lesson": "analysing-charts",
+    "title": [
+      "Khi biểu đồ cắt trục",
+      "When a chart axis is truncated"
+    ],
+    "teach": [
+      "Đặt bảng số cạnh biểu đồ. Cho hai nhóm tính tỉ số chiều cao nhìn thấy và tỉ số số liệu. Vẽ lại từ 0 để kiểm tra điều gì thay đổi.",
+      "Place the data table beside the chart. Compare the ratio of visible heights with the ratio of actual values. Redraw from zero to see what changes."
+    ],
+    "home": [
+      "Nếu thay mốc bắt đầu, số liệu nào trong bảng sẽ thay đổi?",
+      "If we change the baseline, which values in the table change?"
+    ],
+    "hint": [
+      "Trừ mốc bắt đầu trước khi so chiều cao. Khi so số liệu, hãy dùng chính các số trong bảng.",
+      "Subtract the baseline to compare heights. Use the original table entries to compare values."
+    ],
+    "items": [
+      {
+        "q": [
+          "Trục bắt đầu ở 50. Cột B nhìn cao gấp mấy lần A? Chọn tỉ số chiều cao nhìn thấy rồi tính tỉ số số liệu B/A để đối chiếu.",
+          "The axis starts at 50. How many times as tall does B look as A? Select the visible height ratio, then compare it with the actual B/A."
+        ],
+        "choices": [
+          "3",
+          "14/13",
+          "4"
+        ],
+        "why": [
+          "Chiều cao là 6 và 2 nên B trông cao gấp 3 lần. Số liệu chỉ có tỉ số 56/52 = 14/13.",
+          "Visible heights are 6 and 2, giving a ratio of 3. The values have ratio 56/52 = 14/13."
+        ],
+        "chart": "bars:50:52:56"
+      },
+      {
+        "q": [
+          "Với mốc 90, hãy chọn tỉ số chiều cao nhìn thấy B/A rồi so với tỉ số số liệu.",
+          "With a baseline of 90, select the visible height ratio B/A and compare it with the actual ratio."
+        ],
+        "choices": [
+          "2",
+          "11/10",
+          "10"
+        ],
+        "why": [
+          "Chiều cao tính từ 90 là 20 và 10, tỉ số 2. Số liệu có tỉ số 110/100 = 11/10.",
+          "From 90 the heights are 20 and 10, a ratio of 2. The actual ratio is 110/100 = 11/10."
+        ],
+        "chart": "bars:90:100:110"
+      },
+      {
+        "q": [
+          "Biểu đồ số sách bắt đầu ở 30. Chọn tỉ số chiều cao nhìn thấy B/A. Có thể dùng tỉ số này để so sánh số sách không? Giải thích.",
+          "The books chart starts at 30. Select the visible height ratio B/A. Can we use this ratio to compare the numbers of books? Explain."
+        ],
+        "choices": [
+          "3",
+          "9/7",
+          "10"
+        ],
+        "why": [
+          "Hai chiều cao là 15 và 5 nên tỉ số là 3. Số sách có tỉ số 45/35 = 9/7. Dùng chiều cao sẽ phóng đại sự khác biệt.",
+          "Heights of 15 and 5 give 3. The book counts give 45/35 = 9/7. Using heights overstates the difference."
+        ],
+        "chart": "bars:30:35:45"
+      }
+    ]
+  },
+  {
+    "id": "S20",
+    "lesson": "linear-equations-one-unknown",
+    "title": [
+      "Giữ hai vế tương đương",
+      "Keeping equations equivalent"
+    ],
+    "teach": [
+      "Yêu cầu ghi phép tính ở cả hai vế trên mỗi dòng. Đổi vở để kiểm tra bằng cách thay nghiệm vào phương trình ban đầu.",
+      "Write the operation on each side at every step. Swap papers and substitute the solution into the original equation."
+    ],
+    "home": [
+      "Con đã làm cùng một phép tính gì ở hai vế? Khi thay lại, mỗi vế bằng mấy?",
+      "What did you do to both sides? After substitution, what does each side equal?"
+    ],
+    "hint": [
+      "Viết phép tính đã làm bên cạnh từng vế. Kiểm tra cả dấu của hệ số x.",
+      "Write the operation beside each side. Check the sign of the coefficient of x."
+    ],
+    "items": [
+      {
+        "q": [
+          "3x + 5 = 20. Tìm x rồi thay lại để kiểm tra.",
+          "Solve 3x + 5 = 20 and check by substitution."
+        ],
+        "choices": [
+          "5",
+          "15",
+          "25/3"
+        ],
+        "why": [
+          "Trừ 5 ở cả hai vế được 3x = 15. Chia hai vế cho 3 được x = 5. Thử lại 3 × 5 + 5 = 20.",
+          "Subtract 5 from both sides to get 3x = 15. Divide both by 3 to get x = 5. Check that 3 × 5 + 5 = 20."
+        ]
+      },
+      {
+        "q": [
+          "4x − 3 = 21. Tìm x rồi thay lại.",
+          "Solve 4x − 3 = 21 and substitute back."
+        ],
+        "choices": [
+          "6",
+          "24",
+          "9/2"
+        ],
+        "why": [
+          "Cộng 3 ở hai vế rồi chia cả hai cho 4. Ta có x = 6 và 4 × 6 − 3 = 21.",
+          "Add 3 to both sides and divide both by 4. Then x = 6 and 4 × 6 − 3 = 21."
+        ]
+      },
+      {
+        "q": [
+          "26 − 3x = 5. Tìm x và kiểm tra dấu của nghiệm bằng cách thay lại.",
+          "Solve 26 − 3x = 5. Check the sign of the solution by substitution."
+        ],
+        "choices": [
+          "7",
+          "−7",
+          "21"
+        ],
+        "why": [
+          "Trừ 26 ở hai vế được −3x = −21. Chia cho −3 được x = 7. Thử lại 26 − 21 = 5, còn x = −7 cho 47.",
+          "Subtract 26 from both sides to get −3x = −21. Divide by −3 to get x = 7. Check that 26 − 21 = 5. Using −7 gives 47."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S21",
+    "lesson": "linear-inequalities-one-unknown",
+    "title": [
+      "Tìm ngưỡng nguyên nhỏ nhất",
+      "Finding a whole-number threshold"
+    ],
+    "teach": [
+      "Lập bảng chi phí hai gói ở ba số nguyên liên tiếp quanh điểm bằng giá. Hỏi vì sao bằng giá chưa thỏa đề.",
+      "Tabulate both costs for three consecutive integers around the tie. Ask why equal prices do not qualify."
+    ],
+    "home": [
+      "Con hãy thử số ngay trước đáp án. Vì sao số đó chưa đạt?",
+      "Try the integer just before your answer. Why does it fail?"
+    ],
+    "hint": [
+      "“Rẻ hơn” có cho phép hai giá bằng nhau không? Tính cả hai giá tại hai số liên tiếp.",
+      "Does “cheaper” allow equal prices? Calculate both costs at consecutive integers."
+    ],
+    "items": [
+      {
+        "q": [
+          "Chi phí hai gói là A = 5 + x và B = 2x. Tìm số nguyên không âm x nhỏ nhất để A rẻ hơn B. Kiểm tra số liền trước.",
+          "Plans cost A = 5 + x and B = 2x. Find the least nonnegative integer x for which A is cheaper. Check the preceding integer."
+        ],
+        "choices": [
+          "6",
+          "5",
+          "4"
+        ],
+        "why": [
+          "5 + x < 2x khi x > 5. Tại 5 cùng giá 10. Tại 6, A là 11 và B là 12.",
+          "5 + x < 2x when x > 5. At 5 both cost 10. At 6 the costs are 11 and 12."
+        ]
+      },
+      {
+        "q": [
+          "A = 12 + 2x, B = 5x. Tìm số nguyên không âm nhỏ nhất để A < B. Kiểm tra số liền trước.",
+          "A = 12 + 2x and B = 5x. Find the least nonnegative integer for which A < B. Check the preceding integer."
+        ],
+        "choices": [
+          "5",
+          "4",
+          "3"
+        ],
+        "why": [
+          "12 < 3x nên x > 4. Tại 4 cả hai là 20. Tại 5, 22 < 25.",
+          "12 < 3x gives x > 4. At 4 both are 20. At 5 we have 22 < 25."
+        ]
+      },
+      {
+        "q": [
+          "Gọi x phút tròn. Gói A thu 60 000 đồng cộng 1 000 đồng mỗi phút. B chỉ thu 2 500 đồng mỗi phút. Ít nhất mấy phút để A rẻ hơn B? So sánh cả phút liền trước.",
+          "For x whole minutes plan A charges 60 000 dong plus 1 000 per minute. B charges only 2 500 per minute. When is A first cheaper? Compare the previous minute too."
+        ],
+        "choices": [
+          "41",
+          "40",
+          "39"
+        ],
+        "why": [
+          "60 000 < 1 500x nên x > 40. Ở 40 phút cả hai tốn 100 000 đồng. Ở 41 phút A tốn 101 000, B tốn 102 500 đồng.",
+          "60 000 < 1 500x gives x > 40. At 40 both cost 100 000 dong. At 41 the costs are 101 000 and 102 500 dong."
+        ]
+      }
+    ]
+  }
+]
