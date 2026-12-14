@@ -16,6 +16,13 @@ test('Native playback and seeking on all 24 clips when the origin ignores Range'
       headers: { 'Content-Length': String(size), 'Content-Type':'video/mp4', ETag:'"sample"' }
     })};
     const get = (headers={},method='GET') => worker.fetch(new Request(base+file,{headers,method}),{ASSETS});
+    assert.ok(size < 5000000);
+    const unknownSize = await worker.fetch(new Request(base+file,{headers:{Range:'bytes=0-1'}}), {
+      ASSETS:{fetch:async()=>new Response(data,{headers:{'Content-Type':'video/mp4'}})}
+    });
+    assert.equal(unknownSize.status,206);
+    assert.equal(unknownSize.headers.get('Content-Range'),'bytes 0-1/'+size);
+    assert.ok(Buffer.from(await unknownSize.arrayBuffer()).equals(data.subarray(0,2)));
     const head = await get({},'HEAD');
     assert.equal(head.headers.get('Accept-Ranges'),'bytes');
     assert.equal(head.body,null);
