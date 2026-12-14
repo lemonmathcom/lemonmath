@@ -57,7 +57,7 @@ test('Primary models are restricted to practice and distinguish wrong options', 
     assert.equal(+item.choices[0]*extent/count,[3/4,5/4,3/4][i]);
   });
   assert.deepEqual(amount.items.map(item=>+item.choices[0]),[12*3/4,15*2/3,20*3/5]);
-  for(const skill of skills.slice(0,4)){
+  for(const skill of skills.slice(0,8)){
     const feedback=skill.items[1].feedback;
     assert.equal(feedback.length,2);
     for(const lang of [0,1]){
@@ -67,11 +67,29 @@ test('Primary models are restricted to practice and distinguish wrong options', 
   }
   for (const lang of ['vi','en']) {
     const page=offline(lang);
-    assert.equal((page.match(/class="c-lab"/g)||[]).length,4);
-    assert.equal((page.match(/ data-feedback="/g)||[]).length,8);
+    assert.equal((page.match(/class="c-lab"/g)||[]).length,8);
+    assert.equal((page.match(/ data-feedback="/g)||[]).length,16);
     for (const part of page.split('<details class="c-task"').slice(1)) {
       const one = part.split('</details>')[0];
-      assert.equal(one.includes('class="c-lab"'),/id="S0[3-6]-B"/.test(one));
+      assert.equal(one.includes('class="c-lab"'),/id="(?:S0[3-9]|S10)-B"/.test(one));
     }
   }
+});
+
+test('S07–S10 each have exactly one mathematically valid option',()=>{
+  const [equal,sum,decimal,discount]=skills.slice(4,8);
+  const unique=(item,valid)=>assert.deepEqual(item.choices.filter(valid),[item.choices[0]]);
+  equal.items.forEach((item,i)=>unique(item,x=>+x===[3*8/4,8*3/12,12*4/16][i]));
+  sum.items.forEach((item,i)=>unique(item,x=>{
+    const [a,b,c,d]=[[3,4,2,5],[1,2,1,3],[2,3,3,4]][i];
+    const [p,q]=x.split('/').map(Number);
+    return q>0 && p*b*d===(a*d+c*b)*q;
+  }));
+  decimal.items.forEach((item,i)=>unique(item,x=>{
+    const [a,b]=[[35,40],[75,70],[60,58]][i];
+    return x===(a<b?'<':a>b?'>':'=');
+  }));
+  discount.items.forEach((item,i)=>unique(item,x=>Number(x.replaceAll(' ',''))===
+    [80000,120000,200000][i]*(100-[25,20,15][i])/100));
+  assert.equal(200000-25000-Number(discount.items[2].choices[0].replaceAll(' ','')),5000);
 });

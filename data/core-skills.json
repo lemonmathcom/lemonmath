@@ -318,12 +318,12 @@
       "Equivalent fractions"
     ],
     "teach": [
-      "Gấp đôi từng phần của một dải đã chia tư. Hỏi vị trí 3/4 có dịch đi không. Đổi chiều bằng cách gộp các phần nhỏ lại.",
-      "Halve each quarter of a strip. Ask whether the point 3/4 moves. Reverse the process by grouping the smaller parts."
+      "Xếp 12 ô thành một hàng, đánh dấu nổi ở 8 ô đầu. Chia hàng thành 3 nhóm liền nhau, mỗi nhóm 4 ô. Mời em chỉ một nhóm rồi đếm số nhóm được đánh dấu trọn vẹn.",
+      "Line up 12 tiles and mark the first 8 with raised dots. Make 3 consecutive groups of 4. Ask the learner to point to one group and count the fully marked groups."
     ],
     "home": [
-      "Con đã nhân hoặc chia cả tử và mẫu cho cùng số nào?",
-      "What number did you multiply or divide both numerator and denominator by?"
+      "Nếu chia đôi từng phần của cùng một dải giấy, phần đã tô có dài thêm không? Vì sao?",
+      "If you halve each section of the same strip, does the shaded length increase? Why?"
     ],
     "hint": [
       "Hai phân số phải chỉ cùng một lượng. Hãy tìm hệ số thay đổi của mẫu số trước.",
@@ -353,26 +353,36 @@
         "choices": [
           "2",
           "4",
-          "8"
+          "1"
         ],
         "why": [
-          "Từ 12 về 3 là chia 4. Chia 8 cho 4 được 2.",
-          "Divide 12 by 4 to get 3. Divide 8 by 4 to get 2."
+          "Mỗi phần ba có 12 ÷ 3 = 4 ô. Có 8 ÷ 4 = 2 nhóm đã tô, nên 8/12 = 2/3.",
+          "One third contains 12 ÷ 3 = 4 tiles. The 8 shaded tiles make 8 ÷ 4 = 2 groups, so 8/12 = 2/3."
+        ],
+        "feedback": [
+          [
+            "Một nhóm có mấy ô? Ô trống hỏi số ô trong một nhóm hay số nhóm đã tô?",
+            "How many tiles make one group? Does the blank count tiles in one group or shaded groups?"
+          ],
+          [
+            "Thử tô một phần ba của dải 12 ô. Em đã tô đủ 8 ô chưa?",
+            "Shade one third of a strip of 12 tiles. Have you shaded all 8 tiles yet?"
+          ]
         ]
       },
       {
         "q": [
-          "Tô 12 trong 16 ô bằng nhau. Nếu gộp thành 4 nhóm bằng nhau, phần đã tô bằng mấy phần tư của cả hình?",
-          "12 of 16 equal tiles are shaded. How many quarters of the whole area are shaded?"
+          "Một hình gồm 16 ô vuông bằng nhau, trong đó 12 ô đã tô. Diện tích đã tô bằng mấy phần tư diện tích cả hình?",
+          "A shape consists of 16 equal squares. Of these, 12 are shaded. How many quarters of the whole area are shaded?"
         ],
         "choices": [
           "3",
           "4",
-          "8"
+          "2"
         ],
         "why": [
-          "12/16 = 3/4 vì chia cả tử và mẫu cho 4.",
-          "12/16 = 3/4 because both numbers are divided by 4."
+          "Một phần tư ứng với 16 ÷ 4 = 4 ô. Diện tích 12 ô bằng 3 lần diện tích 4 ô, nên 12/16 = 3/4.",
+          "One quarter is the area of 16 ÷ 4 = 4 squares. The 12 shaded squares cover three times this area, so 12/16 = 3/4."
         ]
       }
     ]
@@ -385,8 +395,8 @@
       "Adding unlike fractions"
     ],
     "teach": [
-      "Chuẩn bị hai dải bằng nhau, mỗi dải có 6 ô. Tô một nửa và một phần ba, rồi đếm theo phần sáu. Khi tổng vượt 1, cho dùng dải thứ hai.",
-      "Prepare two equal strips with six cells each. Shade a half and a third, then count sixths. Use a second strip when the sum exceeds one."
+      "Gấp hai dải giấy dài bằng nhau thành 6 phần đều nhau. So một nửa dải thứ nhất với một phần ba dải thứ hai. Lần theo nếp gấp rồi đặt hai đoạn nối tiếp trên một dải cùng độ dài.",
+      "Fold each of two equal strips into six equal parts. Compare half of the first with a third of the second. Feel the creases and lay the two lengths end to end on a strip of the same size."
     ],
     "home": [
       "Thêm một lượng dương thì tổng có thể bé hơn số ban đầu không?",
@@ -405,7 +415,7 @@
         "choices": [
           "23/20",
           "5/9",
-          "5/20"
+          "25/20"
         ],
         "why": [
           "15/20 + 8/20 = 23/20. Tổng lớn hơn 1 vì 2/5 lớn hơn 1/4.",
@@ -426,16 +436,26 @@
           "1/2 = 3/6 và 1/3 = 2/6 nên tổng là 5/6. Cộng hai mẫu sẽ làm thay đổi kích thước phần.",
           "1/2 = 3/6 and 1/3 = 2/6, giving 5/6. Adding the denominators changes the size of the parts."
         ],
-        "chart": "six"
+        "chart": "six",
+        "feedback": [
+          [
+            "Dùng hai dải bằng nhau. Một nửa và một phần ba có cùng độ dài để đếm chung ngay không?",
+            "Use two equal strips. Are a half and a third equal lengths that you can count together as they are?"
+          ],
+          [
+            "So sánh 2/6 với 1/2. Khi thêm 1/3 vào 1/2, tổng phải nằm ở phía nào của 1/2?",
+            "Compare 2/6 with 1/2. On which side of 1/2 should the sum lie after adding 1/3?"
+          ]
+        ]
       },
       {
         "q": [
-          "Cần 2/3 L nước cho lần pha đầu và 3/4 L cho lần sau. Tổng cộng cần bao nhiêu lít? Giải thích 1 L có đủ không.",
-          "You need 2/3 L of water for one mixture and 3/4 L for another. How many litres in total? Explain whether 1 L is enough."
+          "Lần pha đầu cần 2/3 L nước, lần thứ hai cần 3/4 L nước. Tổng cộng cần bao nhiêu lít? Nếu chỉ có 1 L nước thì có đủ cho cả hai lần không? Giải thích.",
+          "The first batch needs 2/3 L of water and the second needs 3/4 L. How many litres do you need in total? Is 1 L of water enough for both batches? Explain."
         ],
         "choices": [
           "17/12",
-          "5/7",
+          "16/12",
           "5/12"
         ],
         "why": [
@@ -453,8 +473,8 @@
       "Comparing decimals"
     ],
     "teach": [
-      "Cho hai lưới 100 ô cùng cỡ. Tô hai lượng cần so sánh. Hỏi thêm 0,50 và 0,5 có bằng nhau không, rồi đổi vị trí hai số.",
-      "Use two identical hundred squares. Shade each quantity. Ask whether 0.50 equals 0.5 and then swap the two numbers."
+      "Dùng hai bảng 100 ô cùng cỡ. Đặt 7 hàng hạt lên mỗi bảng rồi thêm 5 hạt ở bảng đầu. Cho em chỉ lúc hai lượng bằng nhau. Thử tiếp với 0,5 và 0,50.",
+      "Use two identical grids of 100 cells. Place 7 full rows of counters on each, then add 5 counters to the first. Ask when the quantities were equal. Now compare 0.5 and 0.50."
     ],
     "home": [
       "Con đọc mỗi số theo phần trăm của một đơn vị được không?",
@@ -476,8 +496,8 @@
           "="
         ],
         "why": [
-          "0,35 là 35 phần trăm của một đơn vị, còn 0,4 là 40 phần trăm. Vậy 0,35 < 0,4.",
-          "0.35 is 35 hundredths and 0.4 is 40 hundredths. So 0.35 < 0.4."
+          "0,4 = 0,40. Cùng xét hàng phần mười, 3 nhỏ hơn 4 nên 0,35 < 0,4.",
+          "0.4 = 0.40. The tenths digits are 3 and 4, so 0.35 < 0.4."
         ]
       },
       {
@@ -491,14 +511,24 @@
           "="
         ],
         "why": [
-          "0,7 = 0,70. So sánh 75 với 70 phần trăm của một đơn vị, được 0,75 > 0,7.",
-          "0.7 = 0.70. Compare 75 hundredths with 70 hundredths. So 0.75 > 0.7."
+          "0,7 = 0,70. Cả hai có 7 phần mười, nhưng 0,75 có thêm 5 phần trăm của một đơn vị. Vậy 0,75 > 0,7.",
+          "0.7 = 0.70. Both have 7 tenths, but 0.75 has 5 more hundredths. So 0.75 > 0.7."
+        ],
+        "feedback": [
+          [
+            "Viết 0,7 thành số có hai chữ số sau dấu phẩy mà vẫn giữ nguyên giá trị. So sánh lại từ trái sang phải.",
+            "Write 0.7 with two decimal places without changing its value. Compare again from left to right."
+          ],
+          [
+            "Hai số có cùng chữ số hàng phần mười. Nếu so tiếp hàng phần trăm thì em thấy gì?",
+            "The tenths digits match. What do you notice when you compare the hundredths digits?"
+          ]
         ]
       },
       {
         "q": [
-          "So sánh hai độ dài bằng dấu thích hợp. 0,6 m □ 0,58 m.",
-          "Compare the lengths using the correct sign. 0.6 m □ 0.58 m."
+          "Điền dấu <, > hoặc = để so sánh hai độ dài. 0,6 m □ 0,58 m.",
+          "Choose <, > or = to compare the lengths. 0.6 m □ 0.58 m."
         ],
         "choices": [
           ">",
@@ -520,8 +550,8 @@
       "Discounts and final prices"
     ],
     "teach": [
-      "Vẽ một thanh cho giá gốc. Gạch phần được giảm rồi khoanh phần trả. Đọc rõ cả hai số tiền trước khi so sánh.",
-      "Draw a bar for the full price. Cross out the discount and circle the part paid. Name both amounts before comparing."
+      "Xếp 5 thẻ bằng nhau biểu thị 120 000 đồng. Mỗi thẻ chiếm bao nhiêu phần trăm và đáng giá bao nhiêu đồng? Lật úp số thẻ ứng với mức giảm. Cộng giá trị các thẻ còn ngửa.",
+      "Lay out 5 equal cards representing 120 000 dong. What percentage and amount does each card represent? Turn the discounted share face down. Add the amounts still face up."
     ],
     "home": [
       "Nếu cộng số tiền được giảm và số tiền phải trả, con được bao nhiêu?",
@@ -558,14 +588,24 @@
           "100 000"
         ],
         "why": [
-          "20% của 120 000 là 24 000. Lấy 120 000 trừ 24 000 còn 96 000 đồng.",
-          "20% of 120 000 is 24 000. Subtract 24 000 from 120 000 to get 96 000 dong."
+          "20% là 1/5 giá gốc. Giảm 120 000 ÷ 5 = 24 000 đồng, nên trả 120 000 − 24 000 = 96 000 đồng.",
+          "20% is one fifth of the price. Save 120 000 ÷ 5 = 24 000 dong and pay 120 000 − 24 000 = 96 000 dong."
+        ],
+        "feedback": [
+          [
+            "24 000 đồng là khoản nào trên thanh giá? Thử cộng tiền giảm với tiền phải trả để kiểm tra giá gốc.",
+            "Which part of the price bar is 24 000 dong? Add the saving and the amount paid to check the original price."
+          ],
+          [
+            "Nếu trả 100 000 đồng thì em tiết kiệm bao nhiêu? Khoản ấy có bằng một phần năm giá gốc không?",
+            "If you pay 100 000 dong, how much do you save? Is that one fifth of the original price?"
+          ]
         ]
       },
       {
         "q": [
-          "Cùng cuốn sách giá 200 000 đồng. Cửa hàng A giảm 15%, B giảm 30 000 đồng. Giá sau giảm ở A là bao nhiêu đồng? So với B thì sao?",
-          "The same book costs 200 000 dong. Shop A takes 15% off and B takes 30 000 dong off. How much do you pay at A in dong? Compare with B."
+          "Hai cửa hàng cùng niêm yết một cuốn sách giá 200 000 đồng. A giảm 15%, B giảm 25 000 đồng. Em trả bao nhiêu đồng ở A? Tính giá ở B rồi cho biết nơi nào rẻ hơn và rẻ hơn bao nhiêu.",
+          "Both shops list the same book at 200 000 dong. Shop A offers 15% off. Shop B takes 25 000 dong off. How much do you pay at A in dong? Find the price at B and explain which shop is cheaper and by how much."
         ],
         "choices": [
           "170 000",
@@ -573,8 +613,8 @@
           "185 000"
         ],
         "why": [
-          "15% của 200 000 là 30 000. Cả hai nơi đều bán 170 000 đồng, chênh lệch 0 đồng.",
-          "15% of 200 000 is 30 000. Both shops charge 170 000 dong, so the difference is zero."
+          "15% của 200 000 là 30 000 đồng. Giá ở A là 200 000 − 30 000 = 170 000 đồng. Giá ở B là 200 000 − 25 000 = 175 000 đồng. A rẻ hơn 5 000 đồng.",
+          "15% of 200 000 is 30 000 dong. A charges 200 000 − 30 000 = 170 000 dong. B charges 200 000 − 25 000 = 175 000 dong. A is 5 000 dong cheaper."
         ]
       }
     ]

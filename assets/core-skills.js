@@ -18,6 +18,8 @@
     const out = lab.querySelector('output');
     const tokens = (count,style='')=>('<i class="'+style+'"></i>').repeat(count);
     const row = content=>'<div class="c-row">'+content+'</div>';
+    const strip = (parts,solid,hatched=0) => '<div class="c-strip">'+
+      tokens(solid,'solid')+tokens(hatched,'hatched')+tokens(parts-solid-hatched)+'</div>';
     let html, text;
     switch(lab.dataset.skill) {
       case 'S03':
@@ -43,6 +45,33 @@
         html=Array.from({length:3},(_,i)=>row(tokens(5,i<n?'':'ring'))).join('');
         text=t('Nhóm được chọn','Groups chosen')+' · '+n+'/3. '+t('Số thẻ đã lấy','Cards taken')+' · '+n+' × 5 = '+(5*n)+'.';
         break;
+      case 'S07':
+        html=strip(12,8)+strip(3,n);
+        text=t('Trên · 8/12. Dưới · ','Top · 8/12. Bottom · ')+n+'/3 = '+(4*n)+'/12.';
+        break;
+      case 'S08':
+        html=strip(n?6:2,n?3:1)+strip(n?6:3,0,n?2:1);
+        if (n>=2) html+=strip(6,3,n===3?2:0);
+        text=[
+          t('Một nửa và một phần ba của hai dải dài bằng nhau.','One half and one third of equal strips.'),
+          '1/2 = 3/6. 1/3 = 2/6.',
+          t('Đã đặt 3/6 ở dải cuối. Cần ghép thêm mấy ô?','The last strip starts with 3/6. How many cells should you add?'),
+          '3/6 + 2/6 = 5/6.'
+        ][n];
+        break;
+      case 'S09': {
+        const grid=k=>'<div class="c-grid">'+tokens(k,'solid')+tokens(100-k)+'</div>';
+        const value=t('0,','0.')+(70+n);
+        html='<div class="c-pair">'+grid(70+n)+grid(70)+'</div>';
+        text=t('Trái','Left')+' · '+value+' = '+(70+n)+'/100. '+t('Phải · 0,7 = 0,70','Right · 0.7 = 0.70')+' = 70/100.';
+        break;
+      }
+      case 'S10': {
+        const price=k=>k ? (24*k)+' 000' : '0';
+        html=strip(5,5-n,n);
+        text=t('Gạch chéo · giảm ','Hatched · save ')+(20*n)+'% = '+price(n)+t(' đồng. Phần đặc · trả ',' dong. Solid · pay ')+price(5-n)+t(' đồng.',' dong.');
+        break;
+      }
     }
     view.innerHTML=html;
     out.textContent=text;
