@@ -3479,6 +3479,30 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "cc032a6604d76cccda47fd448e80f7ce8289dee0"
+  },
+  "ysvpbh": {
+   "grade": 7,
+   "title": "Đề cuối học kì 1 Toán 7 năm 2023 – 2024 phòng GD&ĐT Chí Linh – Hải Dương",
+   "source": "Phòng GD&ĐT Chí Linh",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "a7729aee78206593aac068623c4bb5722e2faef9"
+  },
+  "i26yif": {
+   "grade": 8,
+   "title": "Đề cuối học kì 2 Toán 8 năm 2023 – 2024 phòng GD&ĐT Ân Thi – Hưng Yên",
+   "source": "Phòng GD&ĐT huyện Ân Thi",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "4aaadcad6e507284cd11761f979bea6d6b264bbd"
+  },
+  "i3gknr": {
+   "grade": 8,
+   "title": "Đề học kì 1 Toán 8 năm 2024 – 2025 phòng GD&ĐT thành phố Ninh Bình",
+   "source": "Phòng GD&ĐT thành phố Ninh Bình",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "b4065b99f8b4a03db155af78af69747291d85bbc"
   }
  },
  "questions": [
@@ -46865,6 +46889,694 @@
    "answer": "C",
    "solution": "Áp dụng định lí Pythagore cho tam giác vuông, độ dài cạnh huyền $c$ là:\n$c = \\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13\\text{ cm}$.",
    "lesson": "g8/pythagoras-theorem",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ysvpbh",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Phân số nào sau đây biểu diễn số hữu tỉ $0,3$?",
+   "options": [
+    "$1\\frac{1}{3}$",
+    "$\\frac{-9}{3}$",
+    "$\\frac{6}{20}$",
+    "$\\frac{-6}{20}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $0,3 = \\frac{3}{10} = \\frac{6}{20}$. Do đó phân số biểu diễn số hữu tỉ $0,3$ là $\\frac{6}{20}$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ysvpbh",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Các số hữu tỉ $2; \\frac{-1}{3}; \\frac{5}{2}; -0,5$ sắp xếp theo thứ tự tăng dần là:",
+   "options": [
+    "$2; \\frac{-1}{3}; \\frac{5}{2}; -0,5$",
+    "$\\frac{-1}{3}; -0,5; 2; \\frac{5}{2}$",
+    "$-0,5; \\frac{-1}{3}; 2; \\frac{5}{2}$",
+    "$\\frac{-1}{3}; -0,5; \\frac{5}{2}; 2$"
+   ],
+   "answer": "C",
+   "solution": "Ta quy đổi các số về dạng số thập phân hoặc phân số để so sánh:\n$2 = 2$\n$\\frac{-1}{3} \\approx -0,33$\n$\\frac{5}{2} = 2,5$\n$-0,5 = -0,5$\nCác số theo thứ tự tăng dần là: $-0,5; \\frac{-1}{3}; 2; \\frac{5}{2}$ (vì $-0,5 < -0,33 < 2 < 2,5$).",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ysvpbh",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Trong các kết quả sau, kết quả nào đúng?",
+   "options": [
+    "$\\sqrt{0,001} = 0,1$",
+    "$\\sqrt{36} = -6$",
+    "$\\sqrt{-0,49} = 0,7$",
+    "$\\sqrt{0,64} = 0,8$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\sqrt{0,64} = 0,8$ vì $0,8^2 = 0,64$ và $0,8 > 0$. Các đáp án khác sai vì $\\sqrt{0,001} \\neq 0,1$, căn bậc hai số học luôn không âm nên $\\sqrt{36} = 6$, và biểu thức trong căn phải không âm.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ysvpbh",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hai đường thẳng song song và dấu hiệu nhận biết. Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+   "variant": false,
+   "prompt": "Qua điểm $M$ nằm ngoài đường thẳng $a$ .............. đường thẳng song song với đường thẳng $a$ (Chọn cụm từ để điền vào dấu ......)",
+   "options": [
+    "chỉ có một",
+    "có $2$ đường thẳng",
+    "có $3$ đường thẳng",
+    "có vô số đường thẳng"
+   ],
+   "answer": "A",
+   "solution": "Theo Tiên đề Euclid: Qua một điểm ở ngoài một đường thẳng, chỉ có một đường thẳng song song với đường thẳng đó.",
+   "lesson": "g7/identifying-parallel-lines",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ysvpbh",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Định lí và chứng minh định lí",
+   "variant": false,
+   "prompt": "Trong các khẳng định sau, khẳng định nào cho ta một định lý?",
+   "options": [
+    "Hai góc so le trong thì bằng nhau",
+    "Hai góc bằng nhau thì so le trong",
+    "Hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thứ ba thì chúng vuông góc với nhau",
+    "Hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thứ ba thì chúng song song với nhau"
+   ],
+   "answer": "D",
+   "solution": "Theo tính chất từ vuông góc đến song song, hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thứ ba thì chúng song song với nhau.",
+   "lesson": "g7/theorems-and-proofs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ysvpbh",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Tam giác cân. Đường trung trực của đoạn thẳng",
+   "variant": false,
+   "prompt": "Đường thẳng $d$ là trung trực của đoạn thẳng $AB$ khi",
+   "options": [
+    "Đường thẳng $d$ cắt $AB$",
+    "Đường thẳng $d$ vuông góc $AB$",
+    "Đường thẳng $d$ đi qua trung điểm $AB$",
+    "Đường thẳng $d$ vuông góc $AB$ tại trung điểm"
+   ],
+   "answer": "D",
+   "solution": "Đường thẳng vuông góc với một đoạn thẳng tại trung điểm của nó gọi là đường trung trực của đoạn thẳng đó.",
+   "lesson": "g7/isosceles-perpendicular-bisector",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phân thức $\\frac{x-5}{x-3}$ là",
+   "options": [
+    "$x \\neq 3$",
+    "$x \\neq 5$",
+    "$x = 3$",
+    "$x = 5$"
+   ],
+   "answer": "A",
+   "solution": "Phân thức $\\frac{x-5}{x-3}$ xác định khi mẫu thức khác 0, tức là $x - 3 \\neq 0 \\Leftrightarrow x \\neq 3$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Mẫu thức chung của các phân thức $\\frac{1}{x-1}$ và $\\frac{1}{x+1}$ là",
+   "options": [
+    "$2x$",
+    "$x^2 - 1$",
+    "$x^2 + 1$",
+    "$(x - 1)^2$"
+   ],
+   "answer": "B",
+   "solution": "Mẫu thức của hai phân thức là $x-1$ và $x+1$. Mẫu thức chung là tích hai mẫu thức: $(x-1)(x+1) = x^2 - 1$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Hình chóp tam giác đều có",
+   "options": [
+    "4 mặt, 4 cạnh",
+    "6 mặt, 4 cạnh",
+    "4 mặt, 6 cạnh",
+    "6 mặt, 6 cạnh"
+   ],
+   "answer": "C",
+   "solution": "Hình chóp tam giác đều có 1 mặt đáy là tam giác và 3 mặt bên là tam giác (tổng cộng 4 mặt); có 3 cạnh đáy và 3 cạnh bên (tổng cộng 6 cạnh).",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Hình chóp tam giác đều có mặt bên là hình gì?",
+   "options": [
+    "Tam giác vuông cân",
+    "Tam giác đều",
+    "Tam giác cân",
+    "Tam giác vuông"
+   ],
+   "answer": "C",
+   "solution": "Các mặt bên của hình chóp tam giác đều là các tam giác cân bằng nhau.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả rút gọn phân thức $\\frac{x^2 - 4}{x^2 + 2x}$ (với $x \\neq 0; x \\neq -2$) là",
+   "options": [
+    "$-\\frac{2}{x}$",
+    "$\\frac{x+2}{x}$",
+    "$\\frac{x-2}{x+2}$",
+    "$\\frac{x-2}{x}$"
+   ],
+   "answer": "D",
+   "solution": "$\\frac{x^2 - 4}{x^2 + 2x} = \\frac{(x-2)(x+2)}{x(x+2)} = \\frac{x-2}{x}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+   "options": [
+    "$\\frac{1}{2}x^2 - 1 = 0$",
+    "$(x-1)^2 = 9$",
+    "$2x - 1 = 0$",
+    "$0,3x - 4y = 0$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình bậc nhất một ẩn có dạng $ax + b = 0$ với $a \\neq 0$. Do đó $2x - 1 = 0$ là phương trình bậc nhất một ẩn.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Tử thức của phân thức $\\frac{x^2 - 8x + 16}{16 - x^2}$ là",
+   "options": [
+    "$x^2 - 8x$",
+    "$16 - x^2$",
+    "$x^2 - 8x + 16$",
+    "$x^2 + 16$"
+   ],
+   "answer": "C",
+   "solution": "Tử thức của phân thức $\\frac{A}{B}$ là đa thức $A$, tức là $x^2 - 8x + 16$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Công thức tính diện tích xung quanh của hình chóp tứ giác đều có cạnh đáy bằng $a$ và trung đoạn bằng $d$ là",
+   "options": [
+    "$S_{xq} = \\frac{1}{2} \\cdot a \\cdot d$",
+    "$S_{xq} = a \\cdot d$",
+    "$S_{xq} = 4 \\cdot a \\cdot d$",
+    "$S_{xq} = 2 \\cdot a \\cdot d$"
+   ],
+   "answer": "D",
+   "solution": "Diện tích xung quanh của hình chóp tứ giác đều bằng chu vi đáy nhân với trung đoạn rồi chia cho 2, tức là $S_{xq} = 4 \\cdot \\left(\\frac{1}{2} \\cdot a \\cdot d\\right) = 2ad$.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Phép nhân và phép chia phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả phép tính $\\frac{7x}{3y} : \\frac{5x}{3y}$ bằng",
+   "options": [
+    "$\\frac{7}{5}$",
+    "$\\frac{35x^2}{9y^2}$",
+    "$\\frac{5}{7}$",
+    "$\\frac{7x}{3y}$"
+   ],
+   "answer": "A",
+   "solution": "$\\frac{7x}{3y} : \\frac{5x}{3y} = \\frac{7x}{3y} \\cdot \\frac{3y}{5x} = \\frac{7}{5}$.",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Phân thức nào dưới đây bằng với phân thức $\\frac{3-x}{3+x}$ (với $x \\neq -3$)?",
+   "options": [
+    "$\\frac{6-2x}{6+2x}$",
+    "$\\frac{x+3}{x-3}$",
+    "$\\frac{x-3}{3+x}$",
+    "$\\frac{9-x}{9+x}$"
+   ],
+   "answer": "A",
+   "solution": "Nhân cả tử và mẫu của $\\frac{3-x}{3+x}$ với $2$, ta được $\\frac{2(3-x)}{2(3+x)} = \\frac{6-2x}{6+2x}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-18",
+   "title": "Câu 18",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Cho $\\triangle ABC \\sim \\triangle DEF$ biết $\\widehat{A} = 50^\\circ$; $\\widehat{B} = 60^\\circ$. Khi đó số đo góc $D$ bằng",
+   "options": [
+    "$50^\\circ$",
+    "$80^\\circ$",
+    "$70^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Vì $\\triangle ABC \\sim \\triangle DEF$ nên $\\widehat{D} = \\widehat{A} = 50^\\circ$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-19",
+   "title": "Câu 19",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "variant": false,
+   "prompt": "Một người đi xe máy từ A đến B với vận tốc $30\\text{ km/h}$. Nếu gọi $x$ giờ ($x > 0$) là thời gian xe máy đi hết quãng đường $AB$ thì quãng đường $AB$ là",
+   "options": [
+    "$30x \\text{ (km)}$",
+    "$\\frac{x}{30} \\text{ (km)}$",
+    "$\\frac{30}{x} \\text{ (km)}$",
+    "$30 + x \\text{ (km)}$"
+   ],
+   "answer": "A",
+   "solution": "Quãng đường bằng vận tốc nhân thời gian: $S = v \\cdot t = 30x \\text{ (km)}$.",
+   "lesson": "g8/g8-equation-word-problems",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-21",
+   "title": "Câu 21",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Hình chóp tam giác đều có diện tích xung quanh bằng $180\\text{ cm}^2$, cạnh đáy bằng $10\\text{ cm}$. Trung đoạn của hình chóp đó bằng",
+   "options": [
+    "$18\\text{ cm}$",
+    "$6\\text{ cm}$",
+    "$9\\text{ cm}$",
+    "$12\\text{ cm}$"
+   ],
+   "answer": "D",
+   "solution": "Chu vi đáy của hình chóp tam giác đều là: $C = 3 \\cdot 10 = 30\\text{ cm}$. Diện tích xung quanh $S_{xq} = \\frac{1}{2} \\cdot C \\cdot d \\Rightarrow d = \\frac{2S_{xq}}{C} = \\frac{2 \\cdot 180}{30} = 12\\text{ cm}$.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-22",
+   "title": "Câu 22",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Một hình chóp tứ giác đều có thể tích bằng $48\\text{ cm}^3$, chiều cao bằng $4\\text{ cm}$. Cạnh đáy của hình chóp đó là",
+   "options": [
+    "$9\\text{ cm}$",
+    "$12\\text{ cm}$",
+    "$6\\text{ cm}$",
+    "$8\\text{ cm}$"
+   ],
+   "answer": "C",
+   "solution": "Thể tích hình chóp: $V = \\frac{1}{3} S_{đáy} \\cdot h \\Rightarrow S_{đáy} = \\frac{3V}{h} = \\frac{3 \\cdot 48}{4} = 36\\text{ cm}^2$. Vì đáy là hình vuông nên cạnh đáy là $\\sqrt{36} = 6\\text{ cm}$.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-23",
+   "title": "Câu 23",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Trong mặt phẳng toạ độ Oxy lấy hai điểm $A(0; -3)$ và $B(4; 0)$. Diện tích tam giác $OAB$ bằng",
+   "options": [
+    "$7 \\text{ (đvdt)}$",
+    "$6 \\text{ (đvdt)}$",
+    "$12 \\text{ (đvdt)}$",
+    "$1 \\text{ (đvdt)}$"
+   ],
+   "answer": "B",
+   "solution": "Tam giác $OAB$ vuông tại $O$ với các cạnh góc vuông $OA = |-3| = 3$, $OB = |4| = 4$. Diện tích tam giác $OAB$ là: $S = \\frac{1}{2} \\cdot OA \\cdot OB = \\frac{1}{2} \\cdot 3 \\cdot 4 = 6 \\text{ (đvdt)}$.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-24",
+   "title": "Câu 24",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Một hình chóp tứ giác đều có diện tích đáy $4\\text{ cm}^2$, chiều cao bằng $6\\text{ cm}$. Thể tích hình chóp đó là",
+   "options": [
+    "$48\\text{ cm}^3$",
+    "$24\\text{ cm}^3$",
+    "$10\\text{ cm}^3$",
+    "$8\\text{ cm}^3$"
+   ],
+   "answer": "D",
+   "solution": "Thể tích hình chóp là: $V = \\frac{1}{3} \\cdot S_{đáy} \\cdot h = \\frac{1}{3} \\cdot 4 \\cdot 6 = 8\\text{ cm}^3$.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "mc",
+   "anchor": "cau-25",
+   "title": "Câu 25",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Một hình chóp tam giác đều có cạnh đáy bằng $6\\text{ cm}$, trung đoạn bằng $4\\text{ cm}$. Diện tích xung quanh của hình chóp đó là",
+   "options": [
+    "$72\\text{ cm}^2$",
+    "$36\\text{ cm}^2$",
+    "$10\\text{ cm}^2$",
+    "$24\\text{ cm}^2$"
+   ],
+   "answer": "B",
+   "solution": "Chu vi đáy của hình chóp tam giác đều là: $C = 3 \\cdot 6 = 18\\text{ cm}$. Diện tích xung quanh: $S_{xq} = \\frac{1}{2} \\cdot C \\cdot d = \\frac{1}{2} \\cdot 18 \\cdot 4 = 36\\text{ cm}^2$.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i26yif",
+   "type": "tl",
+   "anchor": "bai-1-b",
+   "title": "Bài 1.b",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình sau: $\\frac{x-1}{2} + \\frac{x+2}{3} = -4$",
+   "options": [],
+   "answer": "$x = -5$",
+   "solution": "$\\frac{x-1}{2} + \\frac{x+2}{3} = -4$\n$\\Leftrightarrow \\frac{3(x-1)}{6} + \\frac{2(x+2)}{6} = \\frac{-24}{6}$\n$\\Leftrightarrow 3x - 3 + 2x + 4 = -24$\n$\\Leftrightarrow 5x + 1 = -24$\n$\\Leftrightarrow 5x = -25$\n$\\Leftrightarrow x = -5$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "i3gknr",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Phân thức đối của phân thức $\\frac{3x}{x+y}$ là:",
+   "options": [
+    "$\\frac{x+y}{3x}$",
+    "$-\\frac{3x}{x-y}$",
+    "$\\frac{3x}{x-y}$",
+    "$-\\frac{3x}{x+y}$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức đối của phân thức $\\frac{3x}{x+y}$ là $-\\frac{3x}{x+y}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i3gknr",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phép nhân và phép chia phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả phép tính $\\frac{5x+2}{3xy^2} : \\frac{10x+4}{x^2y}$ là:",
+   "options": [
+    "$\\frac{6y}{x^2}$",
+    "$\\frac{x}{6y}$",
+    "$\\frac{6y}{x}$",
+    "$\\frac{x^2}{6y}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\frac{5x+2}{3xy^2} : \\frac{10x+4}{x^2y} = \\frac{5x+2}{3xy^2} \\cdot \\frac{x^2y}{2(5x+2)} = \\frac{x}{6y}$.",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i3gknr",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Điểm có hoành độ bằng $2$ và tung độ bằng $-3$ là:",
+   "options": [
+    "$(-3; 2)$",
+    "$(3; -2)$",
+    "$(2; -3)$",
+    "$(-2; 3)$"
+   ],
+   "answer": "C",
+   "solution": "Điểm có hoành độ $x = 2$ và tung độ $y = -3$ được kí hiệu là $(2; -3)$.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i3gknr",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hình bình hành",
+   "variant": false,
+   "prompt": "Tứ giác $ABCD$ là hình bình hành thì:",
+   "options": [
+    "$AB = AD$",
+    "$AB = AC$",
+    "$AB = BC$",
+    "$AB = CD$"
+   ],
+   "answer": "D",
+   "solution": "Hình bình hành có các cạnh đối bằng nhau, nên $AB = CD$.",
+   "lesson": "g8/parallelograms",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i3gknr",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Cho hàm số $y = f(x) = 3x - 7$ thì giá trị $f(6)$ là:",
+   "options": [
+    "$2$",
+    "$-4$",
+    "$11$",
+    "$-3$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = 6$ vào hàm số ta có: $f(6) = 3 \\cdot 6 - 7 = 18 - 7 = 11$.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i3gknr",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Giá trị của phân thức $\\frac{x+1}{x-1}$ tại $x = 2$ là:",
+   "options": [
+    "$-\\frac{1}{3}$",
+    "$-3$",
+    "$3$",
+    "$\\frac{1}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = 2$ vào phân thức ta được: $\\frac{2+1}{2-1} = \\frac{3}{1} = 3$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i3gknr",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Hình chữ nhật",
+   "variant": false,
+   "prompt": "Cho hình chữ nhật $MNPQ$ thì đoạn thẳng $MP$ có độ dài bằng:",
+   "options": [
+    "$NP$",
+    "$NQ$",
+    "$MQ$",
+    "$MN$"
+   ],
+   "answer": "B",
+   "solution": "Trong hình chữ nhật, hai đường chéo bằng nhau nên $MP = NQ$.",
+   "lesson": "g8/rectangles",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "i3gknr",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Cho hàm số $y = x - 3$ thì điểm không thuộc đồ thị hàm số là:",
+   "options": [
+    "$(2020; 2017)$",
+    "$(2023; 2026)$",
+    "$(-2020; -2023)$",
+    "$(2025; 2022)$"
+   ],
+   "answer": "B",
+   "solution": "Với điểm $(2023; 2026)$, thay $x = 2023$ ta có $y = 2023 - 3 = 2020 \\neq 2026$, nên điểm này không thuộc đồ thị.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "i3gknr",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phân thức $\\frac{y}{x+1}$ là:",
+   "options": [
+    "$y \\neq 0 \\text{ và } x+1 \\neq 0$",
+    "$y \\neq 0$",
+    "$x+1 \\neq 0$",
+    "$y \\neq 0 \\text{ hoặc } x+1 \\neq 0$"
+   ],
+   "answer": "C",
+   "solution": "Phân thức có mẫu số là $x+1$, do đó điều kiện xác định là mẫu khác $0$, tức là $x+1 \\neq 0$.",
+   "lesson": "g8/intro-algebraic-fractions",
    "levels": [
     "NB"
    ]
