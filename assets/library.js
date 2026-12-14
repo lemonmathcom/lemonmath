@@ -9,6 +9,25 @@ function createLibraryPager(count, refresh) {
   document.getElementById('library-results').after(pager);
   count.tabIndex = -1;
 
+  const jump = document.createElement('form');
+  jump.className = 'library-jump';
+  const input = document.createElement('input');
+  input.type = 'number';
+  input.inputMode = 'numeric';
+  input.min = '1';
+  input.required = true;
+  input.setAttribute('aria-label', vi ? 'Số trang' : 'Page number');
+  input.addEventListener('focus', () => input.select());
+  const total = document.createElement('span');
+  const submit = document.createElement('button');
+  submit.type = 'submit';
+  submit.textContent = vi ? 'Đến trang' : 'Go to page';
+  jump.append(input, total, submit);
+  jump.addEventListener('submit', (event) => {
+    event.preventDefault();
+    navigate(pageUrl(input.valueAsNumber).href);
+  });
+
   function pageUrl(page) {
     const url = new URL(location.href);
     url.searchParams.delete('hien');
@@ -41,6 +60,19 @@ function createLibraryPager(count, refresh) {
       }
     }
     if (page < pages) addLink(page + 1, '›', vi ? 'Trang sau' : 'Next page');
+    input.max = String(pages);
+    input.value = String(page);
+    total.textContent = '/ ' + pages;
+    pager.append(jump);
+  }
+
+  function navigate(href) {
+    if (href !== location.href) {
+      history.pushState(null, '', href);
+      refresh();
+    }
+    count.focus({ preventScroll: true });
+    count.scrollIntoView({ block: 'start', behavior: 'instant' });
   }
 
   pager.addEventListener('click', (event) => {
@@ -48,10 +80,7 @@ function createLibraryPager(count, refresh) {
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     if (link.hasAttribute('aria-current')) return;
-    history.pushState(null, '', link.href);
-    refresh();
-    count.focus({ preventScroll: true });
-    count.scrollIntoView({ block: 'start', behavior: 'instant' });
+    navigate(link.href);
   });
 
   return function pageItems(matches) {
