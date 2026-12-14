@@ -3311,6 +3311,14 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "7930a1f6380fe6107066042e3eb85cd8199502ad"
+  },
+  "umy4pk": {
+   "grade": 9,
+   "title": "Đề giữa kỳ 2 Toán 9 năm 2025 – 2026 trường THCS Lý Tự Trọng – Đà Nẵng",
+   "source": "Trường THCS Lý Tự Trọng",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "d7e0e29cf416bb0ddfc278853f6b5a99bbb96d58"
   }
  },
  "questions": [
@@ -43633,6 +43641,698 @@
    "lesson": "g7/congruent-triangles-sss",
    "levels": [
     "NB"
+   ]
+  },
+  {
+   "code": "umy4pk",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Hệ số $b$ của phương trình $3x^2 - 4x - 20 = 0$ là",
+   "options": [
+    "3.",
+    "4.",
+    "$-4$.",
+    "$-20$."
+   ],
+   "answer": "C",
+   "solution": "Phương trình bậc hai một ẩn có dạng tổng quát là $ax^2 + bx + c = 0$. Đối với phương trình $3x^2 - 4x - 20 = 0$, ta có các hệ số $a = 3$, $b = -4$, $c = -20$. Vậy hệ số $b$ là $-4$.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "umy4pk",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào sau đây là phương trình bậc hai một ẩn?",
+   "options": [
+    "$2x^2 - 2\\sqrt{x} + 3 = 0$.",
+    "$5x^2 + 2024x - 2025 = 0$.",
+    "$5x^2 + \\frac{1}{x} - 4 = 0$.",
+    "$0x^2 - 3x - 1 = 0$."
+   ],
+   "answer": "B",
+   "solution": "Phương trình bậc hai một ẩn là phương trình có dạng $ax^2 + bx + c = 0$, trong đó $x$ là ẩn và $a \\neq 0$. Xét các đáp án:\n- A sai vì chứa căn thức của ẩn $\\sqrt{x}$.\n- B đúng vì có dạng $ax^2 + bx + c = 0$ với $a = 5 \\neq 0$.\n- C sai vì chứa ẩn ở mẫu $\\frac{1}{x}$.\n- D sai vì hệ số của $x^2$ bằng $0$.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "umy4pk",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Đồ thị của hàm số $y = ax^2$ với $a > 0$ khẳng định nào sau đây đúng?",
+   "options": [
+    "$O$ là điểm cao nhất của đồ thị.",
+    "Đồ thị đối xứng qua trục hoành.",
+    "Đồ thị đối xứng qua trục tung.",
+    "Đồ thị đối xứng qua gốc tọa độ."
+   ],
+   "answer": "C",
+   "solution": "Đồ thị hàm số $y = ax^2$ ($a \\neq 0$) là một parabol nhận gốc tọa độ $O$ làm đỉnh. Khi $a > 0$, parabol quay bề lõm lên trên, điểm $O$ là điểm thấp nhất của đồ thị, đồ thị nhận trục tung ($Oy$) làm trục đối xứng.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "umy4pk",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác",
+   "variant": false,
+   "prompt": "Bán kính đường tròn nội tiếp tam giác đều cạnh $a$ cm là",
+   "options": [
+    "$\\frac{a\\sqrt{3}}{6}$ cm.",
+    "$a\\sqrt{3}$ cm.",
+    "$\\frac{a\\sqrt{3}}{3}$ cm.",
+    "$\\frac{a\\sqrt{6}}{6}$ cm."
+   ],
+   "answer": "A",
+   "solution": "Trong tam giác đều cạnh $a$, chiều cao của tam giác là $h = \\frac{a\\sqrt{3}}{2}$. Tâm đường tròn nội tiếp trùng với trọng tâm của tam giác đều, do đó bán kính đường tròn nội tiếp $r$ bằng $\\frac{1}{3}$ đường cao $h$:\n$$r = \\frac{1}{3} \\cdot \\frac{a\\sqrt{3}}{2} = \\frac{a\\sqrt{3}}{6} \\text{ (cm)}$$",
+   "lesson": "g9/circumcircle-incircle",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "umy4pk",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Tứ giác nội tiếp",
+   "variant": false,
+   "prompt": "Tứ giác $MNPQ$ nội tiếp đường tròn $(O)$, ta có:",
+   "options": [
+    "$\\widehat{N} = \\widehat{Q} = 90^\\circ$.",
+    "$\\widehat{M} = \\widehat{P} = 90^\\circ$.",
+    "$\\widehat{N} + \\widehat{P} = 180^\\circ$.",
+    "$\\widehat{M} + \\widehat{P} = 180^\\circ$."
+   ],
+   "answer": "D",
+   "solution": "Theo tính chất của tứ giác nội tiếp, tổng hai góc đối diện bằng $180^\\circ$. Trong tứ giác $MNPQ$, các cặp góc đối là $(\\widehat{M}, \\widehat{P})$ và $(\\widehat{N}, \\widehat{Q})$. Do đó $\\widehat{M} + \\widehat{P} = 180^\\circ$.",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "umy4pk",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Đa giác đều",
+   "variant": false,
+   "prompt": "Cho các hình: Hình thang cân, hình chữ nhật, hình thoi, hình vuông, tam giác cân, tam giác đều, hình bình hành. Có bao nhiêu hình là đa giác đều?",
+   "options": [
+    "1.",
+    "2.",
+    "3.",
+    "4."
+   ],
+   "answer": "B",
+   "solution": "Đa giác đều là đa giác có tất cả các cạnh bằng nhau và tất cả các góc bằng nhau. Trong danh sách đã cho:\n- Tam giác đều là đa giác đều.\n- Hình vuông là đa giác đều (tứ giác đều).\nCác hình còn lại (hình thang cân, hình chữ nhật, hình thoi, tam giác cân, hình bình hành) không thỏa mãn điều kiện là đa giác đều. Vậy có 2 hình là đa giác đều.",
+   "lesson": "g9/regular-polygons",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "umy4pk",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Tứ giác nội tiếp",
+   "variant": false,
+   "prompt": "Tứ giác nào sau đây nội tiếp được đường tròn?",
+   "options": [
+    "Hình chữ nhật.",
+    "Hình bình hành.",
+    "Hình thang vuông.",
+    "Hình thang."
+   ],
+   "answer": "A",
+   "solution": "Hình chữ nhật có bốn góc vuông, tổng hai góc đối bằng $180^\\circ$ nên hình chữ nhật luôn nội tiếp được đường tròn (đường kính là đường chéo của hình chữ nhật).",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "as47d6",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Khẳng định nào dưới đây là sai?",
+   "options": [
+    "Hình hộp chữ nhật có 8 cạnh",
+    "Hình hộp chữ nhật có 4 đường chéo",
+    "Hình hộp chữ nhật có 8 đỉnh",
+    "Hình hộp chữ nhật có 6 mặt"
+   ],
+   "answer": "A",
+   "solution": "Hình hộp chữ nhật có $12$ cạnh, $8$ đỉnh, $6$ mặt và $4$ đường chéo. Do đó khẳng định \"Hình hộp chữ nhật có 8 cạnh\" là sai.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "dufyc2",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Cho hàm số $y = x^2$. Khi $x = 1$ thì",
+   "options": [
+    "$y = 2$",
+    "$y = 1$",
+    "$y = -1$",
+    "$y = -2$"
+   ],
+   "answer": "B",
+   "solution": "Thay $x = 1$ vào hàm số $y = x^2$ ta được $y = 1^2 = 1$.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "dufyc2",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Đồ thị hàm số $y = 3x^2$ đi qua điểm có tọa độ là",
+   "options": [
+    "$(-1; -3)$",
+    "$(3; 1)$",
+    "$(1; 3)$",
+    "$(-3; -1)$"
+   ],
+   "answer": "C",
+   "solution": "Thay tọa độ các điểm vào hàm số $y = 3x^2$, ta thấy điểm $(1; 3)$ thỏa mãn vì $3 = 3 \\cdot 1^2$.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "dufyc2",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Nghiệm của phương trình $2x^2 - 5x + 3 = 0$ là",
+   "options": [
+    "$x_1 = 1; x_2 = \\frac{2}{3}$",
+    "$x_1 = -1; x_2 = \\frac{3}{2}$",
+    "$x_1 = 1; x_2 = \\frac{-3}{2}$",
+    "$x_1 = 1; x_2 = \\frac{3}{2}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $a + b + c = 2 - 5 + 3 = 0$, nên phương trình có hai nghiệm phân biệt là $x_1 = 1$ và $x_2 = \\frac{c}{a} = \\frac{3}{2}$.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "dufyc2",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Tứ giác nội tiếp",
+   "variant": false,
+   "prompt": "Đường tròn ngoại tiếp tứ giác là đường tròn",
+   "options": [
+    "đi qua bốn đỉnh của tứ giác.",
+    "đi qua ba đỉnh của tứ giác.",
+    "tiếp xúc với bốn cạnh của tứ giác.",
+    "không đi qua đỉnh nào của tứ giác."
+   ],
+   "answer": "A",
+   "solution": "Đường tròn ngoại tiếp tứ giác là đường tròn đi qua bốn đỉnh của tứ giác đó.",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "dufyc2",
+   "type": "tf",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Cho phương trình $2x^2 - 3x - 5 = 0$. Xét tính đúng sai của các khẳng định sau:",
+   "options": [
+    "Phương trình có hai nghiệm phân biệt.",
+    "Phương trình có nghiệm kép.",
+    "Phương trình có nghiệm.",
+    "Phương trình vô nghiệm."
+   ],
+   "answer": "TFTF",
+   "solution": "Ta có $a = 2, c = -5 \\implies ac < 0$, suy ra phương trình luôn có hai nghiệm phân biệt, do đó có nghiệm và không thể có nghiệm kép hay vô nghiệm.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ]
+  },
+  {
+   "code": "dufyc2",
+   "type": "sa",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Định lí Viète và ứng dụng",
+   "variant": false,
+   "prompt": "Gọi $x_1, x_2$ là hai nghiệm của phương trình $x^2 - 5x - 11 = 0$. Tính giá trị của biểu thức $A = x_1^2 + x_2^2$.",
+   "options": [],
+   "answer": "47",
+   "solution": "Theo Vi-ét: $\\begin{cases} x_1 + x_2 = 5 \\\\ x_1x_2 = -11 \\end{cases}$. Ta có $A = (x_1 + x_2)^2 - 2x_1x_2 = 5^2 - 2(-11) = 25 + 22 = 47$.",
+   "lesson": "g9/vietes-theorem",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "ztlvzv",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Cho hệ phương trình $\\left\\{ \\begin{aligned} ax + 3y &= 4 \\\\ x + by &= -2 \\end{aligned} \\right.$. Với giá trị nào của $a, b$ để hệ phương trình có nghiệm $(-1; 2)$?",
+   "options": [
+    "$\\left\\{ \\begin{aligned} a &= 2 \\\\ b &= \\frac{1}{2} \\end{aligned} \\right.$",
+    "$\\left\\{ \\begin{aligned} a &= 2 \\\\ b &= 0 \\end{aligned} \\right.$",
+    "$\\left\\{ \\begin{aligned} a &= 2 \\\\ b &= -\\frac{1}{2} \\end{aligned} \\right.$",
+    "$\\left\\{ \\begin{aligned} a &= -2 \\\\ b &= -\\frac{1}{2} \\end{aligned} \\right.$"
+   ],
+   "answer": "C",
+   "solution": "Thay nghiệm $(x; y) = (-1; 2)$ vào hệ phương trình, ta được:\n$\\left\\{ \\begin{aligned} a(-1) + 3(2) &= 4 \\\\ -1 + b(2) &= -2 \\end{aligned} \\right. \\Leftrightarrow \\left\\{ \\begin{aligned} -a + 6 &= 4 \\\\ 2b &= -1 \\end{aligned} \\right. \\Leftrightarrow \\left\\{ \\begin{aligned} a &= 2 \\\\ b &= -\\frac{1}{2} \\end{aligned} \\right.$",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ztlvzv",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Nghiệm tổng quát của phương trình: $2x - 3y = 1$ là:",
+   "options": [
+    "$\\left\\{ \\begin{aligned} x &= \\frac{-3y+1}{2} \\\\ y \\in \\mathbb{R} \\end{aligned} \\right.$",
+    "$\\left\\{ \\begin{aligned} x &\\in \\mathbb{R} \\\\ y &= \\frac{1}{3}(2x-1) \\end{aligned} \\right.$",
+    "$\\left\\{ \\begin{aligned} x &= 2 \\\\ y &= 1 \\end{aligned} \\right.$",
+    "Đáp án khác"
+   ],
+   "answer": "B",
+   "solution": "Từ phương trình $2x - 3y = 1 \\Leftrightarrow 3y = 2x - 1 \\Leftrightarrow y = \\frac{1}{3}(2x - 1)$. Nghiệm tổng quát của phương trình là $\\left\\{ \\begin{aligned} x \\in \\mathbb{R} \\\\ y &= \\frac{1}{3}(2x - 1) \\end{aligned} \\right.$",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ztlvzv",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Vị trí tương đối của đường thẳng và đường tròn",
+   "variant": false,
+   "prompt": "Trong các mệnh đề sau, mệnh đề nào sai?",
+   "options": [
+    "Nếu một đường thẳng vuông góc với bán kính của một đường tròn thì đường thẳng đó là tiếp tuyến của đường tròn.",
+    "Tứ giác có bốn đỉnh nằm trên một đường tròn là tứ giác nội tiếp đường tròn.",
+    "Trong một đường tròn, hai dây bằng nhau thì chắn hai cung bằng nhau",
+    "Trong một đường tròn các góc nội tiếp cùng chắn một cung thì bằng nhau"
+   ],
+   "answer": "A",
+   "solution": "Mệnh đề A sai vì đường thẳng phải vuông góc với bán kính tại mút của bán kính nằm trên đường tròn thì mới là tiếp tuyến.",
+   "lesson": "g9/line-circle-positions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ztlvzv",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Cung và dây của một đường tròn",
+   "variant": false,
+   "prompt": "Cho $(O)$ đường kính $AB$. Trên đường tròn lấy điểm $C$ sao cho $\\widehat{BAC} = 30^\\circ$. Số đo cung nhỏ $BC$ là:",
+   "options": [
+    "$15^\\circ$",
+    "$60^\\circ$",
+    "$30^\\circ$",
+    "$90^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Tam giác $OAC$ cân tại $O$ ($OA = OC = R$) nên $\\widehat{OCA} = \\widehat{OAC} = 30^\\circ$.\nGóc ở tâm $\\widehat{BOC} = \\widehat{OAC} + \\widehat{OCA} = 30^\\circ + 30^\\circ = 60^\\circ$.\nSố đo cung nhỏ $BC$ bằng số đo góc ở tâm $\\widehat{BOC}$ và bằng $60^\\circ$.",
+   "lesson": "g9/arcs-and-chords",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ztlvzv",
+   "type": "tl",
+   "anchor": "bai-2",
+   "title": "Bài 2",
+   "skill": "Giải bài toán bằng cách lập hệ phương trình",
+   "variant": false,
+   "prompt": "Trường THCS Cự Khối triển khai phong trào “Kế hoạch nhỏ” do Hội đồng Đội TNTP Hồ Chí Minh phát động. Trong đó khối 8 và 9 đăng kí quyên góp $900\\text{ kg}$ giấy vụn. Thực tế, khối 8 quyên góp vượt mức $15\\%$, khối 9 quyên góp vượt mức $10\\%$. Vì vậy cả hai khối quyên góp được $1010\\text{ kg}$ giấy vụn. Hỏi mỗi khối đã đăng ký quyên góp bao nhiêu kg giấy vụn?",
+   "options": [],
+   "answer": "Khối 8: 400 kg, Khối 9: 500 kg",
+   "solution": "Gọi số kg giấy vụn khối 8 và khối 9 đăng ký lần lượt là $x$ và $y$ ($0 < x, y < 900$).\nTổng số kg hai khối đăng ký là $900\\text{ kg}$, ta có phương trình: $x + y = 900$ (1).\nThực tế:\n- Khối 8 quyên góp vượt mức $15\\%$, tức là đạt $1,15x$.\n- Khối 9 quyên góp vượt mức $10\\%$, tức là đạt $1,10y$.\nTổng số kg thực tế là $1010\\text{ kg}$, ta có phương trình: $1,15x + 1,10y = 1010$ (2).\nTừ (1) và (2) ta có hệ phương trình:\n$\\left\\{ \\begin{aligned} x + y &= 900 \\\\ 1,15x + 1,10y &= 1010 \\end{aligned} \\right. \\Leftrightarrow \\left\\{ \\begin{aligned} 1,1x + 1,1y &= 990 \\\\ 1,15x + 1,10y &= 1010 \\end{aligned} \\right. \\Leftrightarrow \\left\\{ \\begin{aligned} 0,05x &= 20 \\\\ x + y &= 900 \\end{aligned} \\right. \\Leftrightarrow \\left\\{ \\begin{aligned} x &= 400 \\\\ y &= 500 \\end{aligned} \\right.$ (thỏa mãn)\nVậy khối 8 đăng ký $400\\text{ kg}$, khối 9 đăng ký $500\\text{ kg}$ giấy vụn.",
+   "lesson": "g9/simultaneous-equation-problems",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "3olflp",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Bậc của đa thức $P = -5x^7 + 4x^8 - 4x + 6$ là",
+   "options": [
+    "8",
+    "7",
+    "1",
+    "0"
+   ],
+   "answer": "A",
+   "solution": "Đa thức $P = -5x^7 + 4x^8 - 4x + 6$ có số mũ lớn nhất của biến $x$ là $8$. Do đó bậc của đa thức là 8.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "3olflp",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Cho biết 3 máy cày (các máy cày có cùng năng suất) cày xong một cánh đồng hết 30 giờ. Vậy 5 máy cày như thế cày xong cánh đồng đó hết",
+   "options": [
+    "$25 \\text{giờ}$",
+    "$16 \\text{giờ}$",
+    "$18 \\text{giờ}$",
+    "$20 \\text{giờ}$"
+   ],
+   "answer": "C",
+   "solution": "Số máy cày và thời gian cày xong cánh đồng là hai đại lượng tỉ lệ nghịch.\nGọi số giờ 5 máy cày xong cánh đồng là $x$ (giờ).\nTa có: $5 \\cdot x = 3 \\cdot 30 \\Rightarrow 5x = 90 \\Rightarrow x = 18$ (giờ).",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3olflp",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Quan hệ giữa ba cạnh của một tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC$ có cạnh $AB = 10\\text{ cm}$ và cạnh $BC = 7\\text{ cm}$. Biết độ dài cạnh $AC$ là một số nguyên tố lớn hơn 11. Khi đó $AC$ bằng",
+   "options": [
+    "$17\\text{cm}$",
+    "$15\\text{cm}$",
+    "$19\\text{cm}$",
+    "$13\\text{cm}$"
+   ],
+   "answer": "D",
+   "solution": "Theo bất đẳng thức tam giác:\n$AB - BC < AC < AB + BC$\n$\\Rightarrow 10 - 7 < AC < 10 + 7$\n$\\Rightarrow 3 < AC < 17$.\nMặt khác $AC$ là số nguyên tố lớn hơn 11, các số nguyên tố trong khoảng $(3; 17)$ lớn hơn 11 là: $13$. Do đó $AC = 13\\text{cm}$.",
+   "lesson": "g7/triangle-inequality",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "3olflp",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Làm quen với xác suất của biến cố",
+   "variant": false,
+   "prompt": "Lớp 7A có 20 bạn nam và 20 bạn nữ. Giáo viên gọi ngẫu nhiên 1 bạn lên bảng để kiểm tra bài tập. Xác suất để giáo viên gọi được bạn nữ là:",
+   "options": [
+    "$\\frac{1}{6}$",
+    "$1$",
+    "$\\frac{1}{3}$",
+    "$\\frac{1}{2}$"
+   ],
+   "answer": "D",
+   "solution": "Tổng số học sinh của lớp 7A là: $20 + 20 = 40$ (học sinh).\nSố học sinh nữ là 20.\nXác suất để giáo viên gọi được bạn nữ là: $\\frac{20}{40} = \\frac{1}{2}$.",
+   "lesson": "g7/intro-to-probability",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3olflp",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC$ có $M$ là trung điểm của $BC$. $G$ là trọng tâm của tam giác và $AG = 12\\text{cm}$. Tính độ dài đoạn thẳng $AM$.",
+   "options": [
+    "$18\\text{cm}$",
+    "$16\\text{cm}$",
+    "$14\\text{cm}$",
+    "$13\\text{cm}$"
+   ],
+   "answer": "A",
+   "solution": "Vì $G$ là trọng tâm của $\\Delta ABC$ và $AM$ là đường trung tuyến ứng với cạnh $BC$ nên ta có tính chất:\n$AG = \\frac{2}{3}AM \\Rightarrow AM = AG : \\frac{2}{3} = 12 : \\frac{2}{3} = 18\\text{ (cm)}$.",
+   "lesson": "g7/medians-angle-bisectors",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "efdv6c",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Một số con vật sống trên cạn: Cá voi, chó, mèo, bò. Trong các dữ liệu trên, dữ liệu chưa hợp lí là",
+   "options": [
+    "Cá voi.",
+    "Chó.",
+    "Mèo.",
+    "Bò."
+   ],
+   "answer": "A",
+   "solution": "Cá voi là động vật sống dưới nước, không phải sống trên cạn. Do đó \"Cá voi\" là dữ liệu chưa hợp lí.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "efdv6c",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Thống kê số lượng học sinh từng lớp ở khối 8 của một trường THCS dự thi hết học kì I môn Toán. Số liệu trong bảng bên không hợp lí là:\n\n| Lớp | Sĩ số | Số học sinh dự thi |\n| :---: | :---: | :---: |\n| 8A | 40 | 40 |\n| 8B | 41 | 40 |\n| 8C | 43 | 39 |\n| 8D | 44 | 46 |",
+   "options": [
+    "Số học sinh dự thi lớp 8A",
+    "Số học sinh dự thi lớp 8B",
+    "Số học sinh dự thi lớp 8C",
+    "Số học sinh dự thi lớp 8D"
+   ],
+   "answer": "D",
+   "solution": "Số học sinh dự thi không thể lớn hơn sĩ số của lớp đó. Lớp 8D có sĩ số là 44 mà số học sinh dự thi là 46 (lớn hơn sĩ số) nên số liệu này không hợp lí.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "efdv6c",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số",
+   "variant": false,
+   "prompt": "Một túi đựng các quả cầu giống hệt nhau, chỉ khác màu, trong đó có 26 quả màu đỏ, 62 quả màu tím, 8 quả màu vàng, 9 quả màu trắng. Lấy ngẫu nhiên 1 quả trong túi. Xác suất để lấy được quả cầu màu tím là:",
+   "options": [
+    "$\\frac{62}{105}$",
+    "$\\frac{3}{35}$",
+    "$\\frac{26}{105}$",
+    "$\\frac{8}{105}$"
+   ],
+   "answer": "A",
+   "solution": "Tổng số quả cầu trong túi là: $26 + 62 + 8 + 9 = 105$ (quả).\nSố quả cầu màu tím là $62$ quả.\nXác suất lấy được quả cầu màu tím là: $\\frac{62}{105}$.",
+   "lesson": "g8/possible-favourable-outcomes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jwuwmv",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Hàm số $y = x^2$ nghịch biến khi:",
+   "options": [
+    "$x \\in \\mathbb{R}$",
+    "$x > 0$",
+    "$x = 0$",
+    "$x < 0$"
+   ],
+   "answer": "D",
+   "solution": "Hàm số $y = ax^2$ với $a = 1 > 0$ nghịch biến khi $x < 0$ và đồng biến khi $x > 0$.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "jwuwmv",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Đồ thị hàm số $y = 2x^2$ đi qua điểm $M(-1; m)$ thì giá trị của $m$ bằng:",
+   "options": [
+    "$-2$",
+    "$\\dfrac{1}{2}$",
+    "$-\\dfrac{1}{2}$",
+    "$2$"
+   ],
+   "answer": "D",
+   "solution": "Vì điểm $M(-1; m)$ thuộc đồ thị hàm số $y = 2x^2$ nên tọa độ của $M$ thỏa mãn phương trình hàm số:\n$m = 2 \\cdot (-1)^2 = 2 \\cdot 1 = 2$.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jwuwmv",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Cho hệ phương trình: $\\left\\{\\begin{matrix} 6x - 2y = 8 \\\\ 3x - y = 3 \\end{matrix}\\right.$ thì khẳng định đúng là:",
+   "options": [
+    "Hệ phương trình vô nghiệm.",
+    "Hệ phương trình có nghiệm duy nhất.",
+    "Phương trình có nghiệm duy nhất.",
+    "Hệ phương trình có vô số nghiệm."
+   ],
+   "answer": "A",
+   "solution": "Ta có hệ phương trình $\\left\\{\\begin{matrix} 6x - 2y = 8 \\\\ 3x - y = 3 \\end{matrix}\\right. \\Leftrightarrow \\left\\{\\begin{matrix} 3x - y = 4 \\\\ 3x - y = 3 \\end{matrix}\\right.$\nVì $\\dfrac{3}{3} = \\dfrac{-1}{-1} \\neq \\dfrac{4}{3}$ nên hệ phương trình vô nghiệm.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jwuwmv",
+   "type": "tl",
+   "anchor": "cau-9-1",
+   "title": "Câu 9.1",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình: $x^2 - 6x = 0$",
+   "options": [],
+   "answer": "x = 0 hoặc x = 6",
+   "solution": "$x^2 - 6x = 0 \\Leftrightarrow x(x - 6) = 0 \\Leftrightarrow \\left[\\begin{matrix} x = 0 \\\\ x - 6 = 0 \\end{matrix}\\right. \\Leftrightarrow \\left[\\begin{matrix} x = 0 \\\\ x = 6 \\end{matrix}\\right.$.\nVậy phương trình có tập nghiệm $S = \\{0; 6\\}$.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jwuwmv",
+   "type": "tl",
+   "anchor": "cau-10-1",
+   "title": "Câu 10.1",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Tìm $a$ biết đồ thị hàm số $y = (a - 1)x^2$ đi qua điểm $A(-1; 3)$.",
+   "options": [],
+   "answer": "$a = 4$",
+   "solution": "Vì đồ thị hàm số đi qua điểm $A(-1; 3)$ nên ta thay $x = -1, y = 3$ vào hàm số:\n$3 = (a - 1)(-1)^2 \\Leftrightarrow 3 = a - 1 \\Leftrightarrow a = 4$.\nVậy $a = 4$.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jwuwmv",
+   "type": "tl",
+   "anchor": "cau-10-2",
+   "title": "Câu 10.2",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Một vật rơi ở độ cao so với mặt đất là $80\\text{m}$. Quãng đường chuyển động $S$ (đơn vị tính bằng mét) của vật rơi phụ thuộc vào thời gian $t$ (đơn vị tính bằng giây) được cho bởi công thức $S = 5t^2$.\na) Hỏi sau khoảng thời gian $3$ giây vật này cách mặt đất bao nhiêu mét?\nb) Sau thời gian bao lâu thì vật tiếp đất?",
+   "options": [],
+   "answer": "a) 35m; b) 4 giây",
+   "solution": "a) Sau $3$ giây, quãng đường vật đã rơi là:\n$S = 5 \\cdot 3^2 = 5 \\cdot 9 = 45 \\text{ (m)}$.\nVật cách mặt đất là: $80 - 45 = 35 \\text{ (m)}$.\n\nb) Khi vật tiếp đất thì quãng đường rơi đúng bằng độ cao ban đầu, tức là $S = 80\\text{m}$.\nTa có: $5t^2 = 80 \\Leftrightarrow t^2 = 16 \\Leftrightarrow t = 4$ (vì $t > 0$).\nVậy sau $4$ giây thì vật tiếp đất.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "nbpipl",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Bậc của đa thức $Q(x) = x^6 + 5x^4 + 4x^5 + x^3 - x^6 - 5x^4 + 6$ là:",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "3"
+   ],
+   "answer": "B",
+   "solution": "Thu gọn đa thức $Q(x)$:\n$Q(x) = (x^6 - x^6) + (5x^4 - 5x^4) + 4x^5 + x^3 + 6 = 4x^5 + x^3 + 6$.\nĐa thức thu gọn có số mũ lớn nhất của biến $x$ là $5$.\nVậy bậc của đa thức $Q(x)$ là 5.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
    ]
   }
  ]
