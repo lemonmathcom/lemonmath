@@ -246,22 +246,28 @@
       <label>${T.code}<input name="code" required type="password" aria-describedby="pa-length" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
       <div class="pa-between"><small id="pa-length" role="status">${vi ? '0/20 ký tự · Bỏ qua dấu cách và gạch nối.' : '0/20 characters · Spaces and hyphens are ignored.'}</small>
         <label class="pa-check"><input type="checkbox" name="showCode"> ${vi ? 'Hiện mã' : 'Show code'}</label></div>
+      <button class="tool-link" type="button" data-act="fix-code" hidden>${vi ? 'Chọn ký tự cần sửa' : 'Select invalid character'}</button>
       <label class="pa-check"><input name="remember" type="checkbox" aria-describedby="pa-shared"> ${T.remember}</label>
       <small id="pa-shared">${T.shared}</small>
+      <small role="status" data-connect-status></small>
       <div class="pa-actions"><button class="btn" type="submit">${T.connect}</button>${current ? button('close-add', T.cancelEdit) : ''}</div></form>`;
   }
   app.addEventListener('input', ({ target }) => {
     if (target.name === 'showCode') target.form.elements.code.type = target.checked ? 'text' : 'password';
     if (target.name !== 'code') return;
     const code = codeOf(target.value);
-    const invalid = /[^23456789ABCDEFGHJKMNPQRSTUVWXYZ]/.test(code);
-    const detail = invalid ? (vi ? 'Có ký tự không hợp lệ.' : 'Invalid character.')
+    const index = code.search(/[^23456789ABCDEFGHJKMNPQRSTUVWXYZ]/);
+    const invalid = index >= 0;
+    const fix = target.form.querySelector('[data-act="fix-code"]');
+    fix.hidden = !invalid;
+    const detail = invalid ? (vi ? 'Kiểm tra ký tự thứ ' + (index + 1) + ' sau khi bỏ dấu cách và gạch nối.'
+      : 'Check character ' + (index + 1) + ', ignoring spaces and hyphens.')
       : code.length > 20 ? (vi ? 'Mã quá dài.' : 'Code too long.')
       : code.length === 20 ? (vi ? 'Đủ ký tự.' : 'Complete.')
       : (vi ? 'Bỏ qua dấu cách và gạch nối.' : 'Spaces and hyphens are ignored.');
     target.setAttribute('aria-invalid', String(invalid || code.length > 20));
     app.querySelector('#pa-length').textContent = code.length + (vi ? '/20 ký tự · ' : '/20 characters · ') + detail;
-    app.querySelector('.pa-status').textContent = '';
+    target.form.querySelector('[data-connect-status]').textContent = '';
   });
   function lessonOptions(index) {
     return option('', T.choose) + (catalog[index]?.items || []).map((lesson) => option(lesson.id, lesson.title)).join('');
@@ -554,13 +560,14 @@
       return closed(a) - closed(b) || (closed(a) ? b.due_at - a.due_at : a.due_at - b.due_at);
     });
     const rows = filter === 'all' ? sorted : sorted.filter((item) => item.status === filter);
-    return `<section class="pa-section" id="pa-work"><div class="pa-between"><h3>${T.work}</h3><label class="pa-select">${T.filter}<select name="filter">${option('all', T.all, filter === 'all')}${Object.entries(T.states).map(([id, label]) => option(id, label, filter === id)).join('')}</select></label></div>
+    return `<section class="pa-section" id="pa-work"><div class="pa-between"><h3>${T.work} · ${esc(profileName(current))}</h3><label class="pa-select">${T.filter}<select name="filter">${option('all', T.all + ' (' + sorted.length + ')', filter === 'all')}${Object.entries(T.states).map(([id, label]) => option(id, label + ' (' + sorted.filter((item) => item.status === id).length + ')', filter === id)).join('')}</select></label></div>
       ${rows.length ? `<ul class="pa-work">${rows.map((item) => `<li><div><strong>${workTitle(item)}</strong><p class="pa-meta">${item.title ? T.kinds[item.kind] + ' · ' : ''}${T.due} ${day.format(item.due_at - 1)}${item.completed_at ? ' · ' + time.format(item.completed_at) : ''}</p>${item.note ? `<p>${esc(item.note)}</p>` : ''}</div>
         <div class="pa-actions"><span class="pa-state pa-${item.status}">${T.states[item.status]}${item.score == null ? '' : ' · ' + score(item.score) + '/10'}</span>
         ${item.completed_at && item.title ? button(item.follow_up ? 'paper-compare' : 'paper-review', item.follow_up ? T.compare : T.viewSubmission, false, item.id) : ''}
         ${item.completed_at && !item.title && lessons.get(item.lesson_id)?.count ? button('review-lesson', T.redoLesson, false, item.lesson_id) : ''}
         ${item.title && item.status !== 'cancelled' ? button('print-paper', T.print, false, item.id) : ''}
-        ${['pending', 'overdue'].includes(item.status) ? (item.started_at ? '' : button('edit', T.edit, false, item.id)) + button('cancel', T.cancel, false, item.id) : ''}</div></li>`).join('')}</ul>` : `<p>${T.workEmpty}</p>`}</section>`;
+        ${['pending', 'overdue'].includes(item.status) ? (item.started_at ? '' : button('edit', T.edit, false, item.id)) + button('cancel', T.cancel, false, item.id) : ''}</div></li>`).join('')}</ul>` : sorted.length ? `<p>${T.workEmpty}</p>${button('show-all-work', vi ? 'Xem tất cả bài đã giao' : 'Show all assignments')}`
+          : `<p>${vi ? 'Chưa có bài nào được giao.' : 'No assignments yet.'}</p>`}</section>`;
   }
 
   function missedQuestions(result) {
@@ -653,6 +660,7 @@
     if (focus) (app.querySelector('#pa-comparison-title') || app.querySelector('#pa-submission-title'))?.focus();
   }
   function startReview(plan) {
+    if (!canDiscard()) return;
     preview = undefined;
     activeForm = undefined;
     reviewDraft = plan;
@@ -849,6 +857,22 @@
     drawWeeklyPlan();
     lockControls(busy);
   }
+  // Check the actual draft so browsing topics alone never triggers a warning.
+  function canDiscard() {
+    const form = activeForm?.form;
+    if (!form || !form.isConnected) return true;
+    const f = form.elements;
+    const changed = preview?.form === form || reviewDraft || f.lesson?.value ||
+      paperDrafts.get(form)?.selected.size ||
+      ['title', 'note', 'due', 'duration', 'count'].some((name) => {
+        const field = f.namedItem(name);
+        return field && field.value !== field.defaultValue;
+      });
+    if (!changed) return true;
+    const child = profileName(current);
+    return window.confirm(vi ? 'Bỏ phần đang soạn cho ' + child + '? Các thay đổi chưa lưu sẽ mất.'
+      : 'Discard the draft for ' + child + '? Unsaved changes will be lost.');
+  }
   function selectProfile(p) {
     preview = undefined; current = p; edit = undefined; reviewDraft = undefined; submission = undefined; topicState = undefined;
     week = null; selectedClass = undefined; filter = 'all'; visible = 12;
@@ -869,10 +893,24 @@
     const input = event.target;
     if (busy) return;
     switch (input.name) {
-      case 'profile': selectProfile(profiles[Number(input.value)]); openAdd = false; view(current); break;
+      case 'profile':
+        if (!canDiscard()) { input.value = String(profiles.indexOf(current)); return; }
+        selectProfile(profiles[Number(input.value)]); openAdd = false; view(current); break;
       case 'grade': input.form.elements.lesson.innerHTML = lessonOptions(Number(input.value)); break;
       case 'kind': changeKind(input.form); break;
-      case 'paperGrade': current.grade = input.value; remember(); topics(input.form); break;
+      case 'paperGrade': {
+        const draft = draftFor(input.form), n = draft.selected.size;
+        if (n && !window.confirm(vi ? 'Đổi lớp sẽ bỏ ' + n + ' câu đã chọn. Đổi lớp?'
+          : 'Changing grade will remove ' + n + ' selected questions. Change grade?')) {
+          input.value = draft.grade;
+          return;
+        }
+        input.form.elements.onlyPicked.checked = false;
+        current.grade = input.value;
+        remember();
+        topics(input.form);
+        break;
+      }
       case 'topic': loadPaperTopic(input.form); break;
       case 'progressTopic':
         topicState.key = input.value;
@@ -924,6 +962,18 @@
     const control = event.target.closest('[data-act]');
     if (!control || busy) return;
     switch (control.dataset.act) {
+      case 'fix-code': {
+        const field = control.form.elements.code;
+        const at = field.value.search(/[^23456789ABCDEFGHJKMNPQRSTUVWXYZ\s-]/i);
+        field.focus();
+        if (at >= 0) field.setSelectionRange(at, at + 1);
+        break;
+      }
+      case 'show-all-work':
+        filter = 'all';
+        render();
+        app.querySelector('[name="filter"]').focus();
+        break;
       case 'add': openAdd = true; render(); app.querySelector('[name="code"]').focus(); break;
       case 'close-add': openAdd = false; render(); app.querySelector('[data-act="add"]').focus(); break;
       case 'refresh': openAdd = false; view(current); break;
@@ -935,11 +985,17 @@
         break;
       case 'assign':
       case 'edit':
+        if (activeForm && (reviewDraft || (control.dataset.id || null) !== edit) && !canDiscard()) return;
         if (reviewDraft) { activeForm = undefined; reviewDraft = undefined; }
         edit = control.dataset.id || null; render();
-        app.querySelector(edit ? '[name="due"]' : '[name="lesson"]').focus();
+        const editor = app.querySelector('#pa-assignment');
+        const target = preview?.form === editor ? editor.querySelector('#pa-preview-heading') :
+          editor.querySelector(edit ? '[name="due"]' : '[name="kind"]');
+        target?.focus();
         break;
-      case 'close-edit': edit = undefined; reviewDraft = undefined; render(); app.querySelector('[data-act="assign"], [data-act="refresh"]').focus(); break;
+      case 'close-edit':
+        if (!canDiscard()) return;
+        edit = undefined; reviewDraft = undefined; render(); app.querySelector('[data-act="assign"], [data-act="refresh"]').focus(); break;
       case 'paper-review':
       case 'class-review':
       case 'paper-compare':
@@ -993,7 +1049,7 @@
         }
         break;
       case 'cancel':
-        if (window.confirm(T.cancelConfirm)) await mutate('cancel', { id: control.dataset.id });
+        if (canDiscard() && window.confirm(T.cancelConfirm)) await mutate('cancel', { id: control.dataset.id });
         break;
       case 'print-paper': {
         const paper = await post('paper-preview', { id: control.dataset.id, code: current.code });
@@ -1068,7 +1124,7 @@
       return;
     }
     const code = codeOf(fields.get('code'));
-    const message = app.querySelector('.pa-status');
+    const message = form.querySelector('[data-connect-status]');
     if (!validCode(code)) { message.textContent = T.bad_parent_code; form.elements.code.focus(); return; }
     busy = true;
     lockControls(true);
@@ -1078,6 +1134,11 @@
     if (data.error) {
       lockControls(false);
       message.textContent = T[data.error] || T.network;
+      return;
+    }
+    if (!canDiscard()) {
+      lockControls(false);
+      message.textContent = '';
       return;
     }
     let profile = profiles.find((p) => p.code === code);

@@ -746,7 +746,9 @@ body.menu-open .install-bar { display: none; }
 #tq-steps a { display: inline-flex; align-items: center; min-height: 2.75rem; justify-content: center; text-align: center; text-decoration: none; border: 1px solid var(--line, currentColor); border-radius: .75rem; padding: .4rem .5rem; font-size: .92rem; font-weight: 700; }
 #tq-steps a:hover { text-decoration: underline; }
 #tq-lessons, #tq-opts, #tq-way, #tq-ver, #tq-out, #ws-msg { scroll-margin-top: 6rem; }
-#tq-edit, #sc-fix, #ws-preview { min-height: 2.75rem; }
+#tq-edit, #sc-fix, #ws-preview, #ws-tip button, #tq-reset-filters { min-height: 2.75rem; }
+#tq-reset-filters { white-space: normal; max-width: 100%; }
+#sc-out .tool-actions button { min-height: 2.75rem; padding-inline: .8rem; }
 #nw-summary, #tq-summary { font-weight: 700; overflow-wrap: anywhere; }
 @media print { #tq-edit, #ws-preview, #tq-steps { display: none !important; } }
 .tq-way { margin: 1em 0 .6em; } .tq-way h3 { margin: .2em 0 .45em; }

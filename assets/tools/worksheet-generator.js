@@ -139,7 +139,7 @@ function wsUI(root, B) {
     if (!Array.isArray(o.lv) || !o.lv.length) o.lv = B.LV.slice();
     function opt(v, t, on) { return '<option value="' + esc(v) + '"' + (on ? ' selected' : '') + '>' + esc(t) + '</option>'; }
     app.innerHTML = '<div class="ws-wrap"><form class="tl-panel ws-set" novalidate><h2>' + esc(S.settings) + '</h2>' +
-      '<button type="button" class="tool-link" id="ws-preview" hidden>' + (vi ? 'Xem phiếu và in' : 'Preview and print') + '</button><div class="ws-grid">' +
+      '<p id="ws-tip" class="tool-mini" hidden></p><button type="button" class="tool-link" id="ws-preview" hidden>' + (vi ? 'Xem phiếu và in' : 'Preview and print') + '</button><div class="ws-grid">' +
       (bankUrl ? '<div class="ws-f ws-wide"><span>' + esc(S.src) + '</span><div class="tl-seg ws-src" role="group" aria-label="' + esc(S.src) + '" id="ws-src"><button type="button" data-s="bank">' + esc(S.srcBank) + '</button><button type="button" data-s="gen">' + esc(S.srcGen) + '</button></div></div>' : '') +
       // the question bank: grade → chapter → lesson, how many of each kind, which levels
       '<div class="ws-f ws-wide ws-bank"><label class="ws-f">' + esc(S.bgrade) + '<select id="ws-bg"><option value="">' + esc(S.pickGrade) + '</option></select></label></div>' +
@@ -273,6 +273,9 @@ function wsUI(root, B) {
         return '<details class="tq-ch"' + (ch.lessons.some(function (x) { return on[x.i]; }) ? ' open' : '') + '><summary><label class="tool-check"><input type="checkbox" data-ch="' + ci + '"' + (all && ch.lessons.length ? ' checked' : '') + '> <b>' + esc(ch.t) + '</b></label> <small>(' + n + ')</small></summary><ul>' +
           ch.lessons.map(function (x) { return '<li><label class="tool-check"><input type="checkbox" data-l="' + x.i + '" data-c="' + ci + '"' + (on[x.i] ? ' checked' : '') + '> ' + esc(x.t) + ' <small>(' + (g.cnt[x.i] || 0) + ')</small></label></li>'; }).join('') + '</ul></details>';
       }).join('');
+      tree.querySelectorAll('[data-ch]').forEach(function (input) {
+        input.indeterminate = !input.checked && !!input.closest('details').querySelector('input[data-l]:checked');
+      });
       $('ws-lessons').hidden = false;
     }
     function readTree() { o.ls = Array.prototype.slice.call($('ws-tree').querySelectorAll('input[data-l]')).filter(function (x) { return x.checked; }).map(function (x) { return +x.getAttribute('data-l'); }); }
@@ -432,6 +435,21 @@ function wsUI(root, B) {
         shareStatus(S.missing, true);
         return;
       }
+      var tip = $('ws-tip');
+      tip.hidden = !!shared || !!r.docs.length || o.src !== 'bank' || !o.bg;
+      tip.replaceChildren();
+      if (!tip.hidden) {
+        var link = document.createElement('button');
+        link.type = 'button';
+        link.className = 'tool-link';
+        link.textContent = !o.ls.length ? (vi ? 'Chọn bài để tạo phiếu' : 'Choose lessons for your worksheet')
+          : (vi ? 'Kiểm tra số câu và mức độ' : 'Check counts and difficulty');
+        link.onclick = function () {
+          var field = !o.ls.length ? $('ws-tree').querySelector('input[data-ch]') : $('ws-n-' + B.KINDS[0]);
+          if (field) { field.focus(); field.scrollIntoView({ block: 'center' }); }
+        };
+        tip.appendChild(link);
+      }
       $('ws-msg').textContent = r.note || '';
       shareStatus(invalid ? S.badLink : '', true);
       setSheet(r.docs.length ? r : null);
@@ -445,6 +463,7 @@ function wsUI(root, B) {
       if (!keepLessons) o.ls = [];
       setSheet(null);
       $('ws-lessons').hidden = true;
+      $('ws-tip').hidden = true;
       if (!id) { soon(); return; }
       $('ws-msg').textContent = S.loading;
       loadGrade(id).then(function (g) { if (o.bg !== id || o.src !== 'bank') return; drawTree(g); build(); }).catch(function () {
@@ -500,15 +519,19 @@ function wsUI(root, B) {
       else if (t.id === 'ws-topic') { o.topic = t.value; o.kind = 'mix'; fillTopic(); }
       else if (t.id === 'ws-bg') { openGrade(t.value, false); return; }
       else if (t.hasAttribute('data-ch')) { var ci = t.getAttribute('data-ch'); $('ws-tree').querySelectorAll('input[data-c="' + ci + '"]').forEach(function (x) { x.checked = t.checked; }); readTree(); }
-      else if (t.hasAttribute('data-c')) { var c2 = t.getAttribute('data-c'), all = Array.prototype.slice.call($('ws-tree').querySelectorAll('input[data-c="' + c2 + '"]')); $('ws-tree').querySelector('input[data-ch="' + c2 + '"]').checked = all.every(function (x) { return x.checked; }); readTree(); }
+      else if (t.hasAttribute('data-c')) { var c2 = t.getAttribute('data-c'), all = Array.prototype.slice.call($('ws-tree').querySelectorAll('input[data-c="' + c2 + '"]')); var chapter = $('ws-tree').querySelector('input[data-ch="' + c2 + '"]');
+        chapter.checked = all.every(function (x) { return x.checked; });
+        chapter.indeterminate = !chapter.checked && all.some(function (x) { return x.checked; });
+        readTree();
+      }
       soon();
     });
     form.addEventListener('input', function (e) { if (e.target.matches('input[type=text], input[type=number]')) soon(); });
     form.addEventListener('submit', function (e) { e.preventDefault(); build(); });
     $('ws-level').onclick = function (e) { var b = e.target.closest('button'); if (!b) return; o.level = Number(b.getAttribute('data-l')); fillTopic(); if (E.topic(o.topic).range) { $('ws-max').value = String([20, 100, 1000][o.level - 1]); } soon(); };
     $('ws-again').onclick = function () { $('ws-seed').value = String(1000 + L.randInt(900000)); build(); };
-    $('ws-lall').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = true; }); readTree(); soon(); };
-    $('ws-lnone').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = false; }); readTree(); soon(); };
+    $('ws-lall').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = true; x.indeterminate = false; }); readTree(); soon(); };
+    $('ws-lnone').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = false; x.indeterminate = false; }); readTree(); soon(); };
     if ($('ws-src')) $('ws-src').onclick = function (e) {
       var b = e.target.closest('button'); if (!b) return;
       o.src = b.getAttribute('data-s'); syncSrc();

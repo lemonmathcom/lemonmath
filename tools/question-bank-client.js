@@ -2338,6 +2338,8 @@
     results.scrollIntoView({ block: 'start' });
   });
   clearPicked?.addEventListener('click', () => {
+    if (picked.size && !window.confirm(lang === 'vi' ? 'Bỏ toàn bộ ' + picked.size + ' câu đã chọn khỏi phiếu?'
+      : 'Remove all selected questions (' + picked.size + ') from the worksheet?')) return;
     picked.clear();
     configured = null;
     activeDraft = null;

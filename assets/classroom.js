@@ -1136,11 +1136,13 @@
       tree.addEventListener('change', function (e) {
         var t = e.target, ci;
         if (t.hasAttribute('data-ch')) { ci = t.getAttribute('data-ch'); $$('input[data-c="' + ci + '"]', tree).forEach(function (i) { i.checked = t.checked; }); }
-        else if (t.hasAttribute('data-c')) { ci = t.getAttribute('data-c'); var all = $$('input[data-c="' + ci + '"]', tree); $('input[data-ch="' + ci + '"]', tree).checked = all.every(function (i) { return i.checked; }); }
+        else if (t.hasAttribute('data-c')) { ci = t.getAttribute('data-c'); var all = $$('input[data-c="' + ci + '"]', tree); var chapter = $('input[data-ch="' + ci + '"]', tree);
+          chapter.checked = all.every(function (i) { return i.checked; });
+          chapter.indeterminate = !chapter.checked && all.some(function (i) { return i.checked; }); }
         avail();
       });
-      $('#nw-all').addEventListener('click', function () { $$('input[type=checkbox]', tree).forEach(function (i) { i.checked = true; }); avail(); });
-      $('#nw-none').addEventListener('click', function () { $$('input[type=checkbox]', tree).forEach(function (i) { i.checked = false; }); avail(); });
+      $('#nw-all').addEventListener('click', function () { $$('input[type=checkbox]', tree).forEach(function (i) { i.checked = true; i.indeterminate = false; }); avail(); });
+      $('#nw-none').addEventListener('click', function () { $$('input[type=checkbox]', tree).forEach(function (i) { i.checked = false; i.indeterminate = false; }); avail(); });
       ['nw-mc', 'nw-tf', 'nw-sa', 'nw-open', 'nw-close', 'nw-dur'].forEach(function (id) { $('#' + id).addEventListener('input', est); });
       var loadBank = function () {
         var id = $('#nw-bank').value; bank = null; $('#nw-ls').hidden = true; est();

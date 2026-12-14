@@ -234,15 +234,36 @@
       });
       if (bank.chapters.length === 1) $('details', tree).open = true;
     }
+    var activeGrade = '', previousLessons = [];
+    function confirmLoss(count) {
+      return !count || window.confirm(vi ? 'Thao tác này sẽ bỏ ' + count + ' câu đã chọn khỏi đề. Tiếp tục?'
+        : 'This will remove ' + count + ' selected questions from the test. Continue?');
+    }
+    function syncChapters() {
+      $$('input[data-ch]', tree).forEach(function (chapter) {
+        var children = $$('input[data-l]', chapter.closest('details'));
+        var picked = children.filter(function (box) { return box.checked; }).length;
+        chapter.checked = picked > 0 && picked === children.length;
+        chapter.indeterminate = picked > 0 && !chapter.checked;
+      });
+    }
     function lessonsChanged() {
+      if (!bank) return;
       var on = onMap();
-      bank.items.forEach(function (it) { if (it.$p && !on[it.l]) it.$p = 0; });   // a lesson taken off takes its ticked questions with it
+      var removed = bank.items.filter(function (it) { return it.$p && !on[it.l]; });
+      if (!confirmLoss(removed.length)) {
+        $$('input[data-l]', tree).forEach(function (box) { box.checked = previousLessons.indexOf(+box.dataset.l) >= 0; });
+        syncChapters();
+        return;
+      }
+      removed.forEach(function (it) { it.$p = 0; });
+      previousLessons = chosen();
+      syncChapters();
       avail(); drawChips(); drawList();
     }
     tree.addEventListener('change', function (e) {
       var t = e.target, ci;
       if (t.hasAttribute('data-ch')) { ci = t.getAttribute('data-ch'); $$('input[data-c="' + ci + '"]', tree).forEach(function (i) { i.checked = t.checked; }); }
-      else if (t.hasAttribute('data-c')) { ci = t.getAttribute('data-c'); var all = $$('input[data-c="' + ci + '"]', tree); $('input[data-ch="' + ci + '"]', tree).checked = all.every(function (i) { return i.checked; }); }
       lessonsChanged();
     });
     var setAll = function (on) { $$('input[type=checkbox]', tree).forEach(function (i) { i.checked = on; }); lessonsChanged(); };
@@ -259,6 +280,12 @@
       });
     });
     gradeSel.addEventListener('change', function () {
+      if (gradeSel.value !== activeGrade && !confirmLoss(pickedOf().length)) {
+        gradeSel.value = activeGrade;
+        return;
+      }
+      activeGrade = gradeSel.value;
+      previousLessons = [];
       $('#tq-intro').hidden = !!gradeSel.value;
       $('#tq-steps').hidden = !gradeSel.value;
       $('#tq-summary').textContent = '';
@@ -299,6 +326,7 @@
       if (!v) F[g] = [];
       else { var i = F[g].indexOf(v); if (i === -1) F[g].push(v); else F[g].splice(i, 1); }
       drawChips(); drawList();
+      $('[data-g="' + g + '"][data-v="' + v + '"]', app).focus({ preventScroll: true });
     });
     var qT = 0;
     $('#tq-q').addEventListener('input', function () { clearTimeout(qT); qT = setTimeout(function () { F.q = $('#tq-q').value; drawList(); }, 250); });
@@ -323,8 +351,21 @@
       if (!bank || !hand()) return;
       shown = filtered(); drawn = 0; lastPos = -1; list.innerHTML = '';
       if (!chosen().length) list.appendChild(el('p', 'tq-none', T.noLesson));
-      else if (!shown.length) list.appendChild(el('p', 'tq-none', T.none3));
-      $('#tq-pinfo').textContent = chosen().length ? T.shown(shown.length, inLessons) + ' ' + T.help : '';
+      else if (!shown.length) {
+        list.appendChild(el('p', 'tq-none', T.none3));
+        var reset = el('button', 'btn btn-outline', vi ? 'Xóa bộ lọc, giữ câu đã chọn' : 'Clear filters and keep picks');
+        reset.id = 'tq-reset-filters';
+        reset.type = 'button';
+        reset.onclick = function () {
+          clearTimeout(qT);
+          F.y = []; F.v = []; F.q = ''; F.only = false;
+          $('#tq-q').value = ''; $('#tq-only').checked = false;
+          drawChips(); drawList();
+          $('#tq-q').focus();
+        };
+        list.appendChild(reset);
+      }
+      $('#tq-pinfo').textContent = shown.length ? T.shown(shown.length, inLessons) + ' ' + T.help : '';
       more();
     }
     function optLine(it) {
@@ -407,7 +448,7 @@
       if (F.only) drawList(); else syncRows();
       avail(); pmsg.textContent = T.filled(added) + (notes.length ? ' ' + notes.join(' ') : '');
     });
-    $('#tq-unpick').addEventListener('click', function () { if (!bank) return; bank.items.forEach(function (it) { it.$p = 0; }); if (F.only) drawList(); else syncRows(); avail(); pmsg.textContent = ''; });
+    $('#tq-unpick').addEventListener('click', function () { if (!bank || !confirmLoss(pickedOf().length)) return; bank.items.forEach(function (it) { it.$p = 0; }); if (F.only) drawList(); else syncRows(); avail(); pmsg.textContent = ''; });
     $('#tq-make2').addEventListener('click', build);
 
     /* take n questions of one kind, spread as evenly as possible over the chosen lessons */
@@ -885,12 +926,21 @@
       '<label class="sr" for="sc-in">' + T.scH + '</label><textarea id="sc-in" rows="7" spellcheck="false" placeholder="' + esc(T.scPh) + '"></textarea>' +
       '<div class="tool-row"><label>' + T.max + ' <input type="number" id="sc-max" min="1" max="1000" value="10" inputmode="decimal"></label></div>' +
       '<p class="tool-actions"><button type="button" class="btn" id="sc-run">' + T.run + '</button></p><div id="sc-out" aria-live="polite"></div>';
-    sc.addEventListener('input', function () { $('#sc-out').replaceChildren(); });
+    var correcting = false, scoreTimer;
+    sc.addEventListener('input', function () {
+      clearTimeout(scoreTimer);
+      $('#sc-out').replaceChildren();
+      if (correcting) scoreTimer = setTimeout(function () { analyse(true); }, 400);
+    });
     $('#sc-run').addEventListener('click', function () {
+      clearTimeout(scoreTimer);
+      analyse(false);
+    });
+    function analyse(validateOnly) {
       var max = Number($('#sc-max').value), rows = [], bad = [], res = $('#sc-out'), input = $('#sc-in');
       if (max < 1 || max > 1000 || !isFinite(max)) {
         res.textContent = vi ? 'Nhập thang điểm từ 1 đến 1000.' : 'Enter a maximum score from 1 to 1000.';
-        $('#sc-max').focus();
+        if (!validateOnly) $('#sc-max').focus();
         return;
       }
       var raw = input.value.split('\n');
@@ -907,20 +957,31 @@
         rows.push({ name: name.replace(/^[\d.)\s]+(?=\D)/, '').trim(), raw: v, s: v / max * 10 });
       });
       if (bad.length) {
+        correcting = true;
         res.textContent = (vi ? 'Chưa tính điểm. Kiểm tra dòng ' : 'Scores pending. Check lines ') +
           bad.slice(0, 10).join(', ') + (bad.length > 10 ? '…' : '') +
           (vi ? '. Mỗi dòng một điểm từ 0 đến ' + max + ', ví dụ An ' + (max >= 8.5 ? '8,5' : '0,5') + '.'
             : '. One score from 0 to ' + max + ' per line, e.g. Sam ' + (max >= 8.5 ? '8.5' : '0.5') + '.');
-        var fix = el('button', 'tool-link', (vi ? 'Sửa dòng ' : 'Edit line ') + bad[0]);
-        fix.type = 'button'; fix.id = 'sc-fix';
-        fix.onclick = function () {
-          var start = raw.slice(0, bad[0] - 1).reduce(function (n, row) { return n + row.length + 1; }, 0);
-          input.focus();
-          input.setSelectionRange(start, start + raw[bad[0] - 1].length);
-        };
-        res.append(' ', fix);
+        var links = el('div', 'tool-actions');
+        bad.slice(0, 10).forEach(function (line, index) {
+          var fix = el('button', 'btn btn-outline', (vi ? 'Sửa dòng ' : 'Edit line ') + line);
+          fix.type = 'button';
+          if (!index) fix.id = 'sc-fix';
+          fix.onclick = function () {
+            var start = raw.slice(0, line - 1).reduce(function (n, row) { return n + row.length + 1; }, 0);
+            input.focus();
+            input.setSelectionRange(start, start + raw[line - 1].length);
+          };
+          links.appendChild(fix);
+        });
+        res.appendChild(links);
         return;
       }
+      if (validateOnly) {
+        res.textContent = !rows.length ? '' : vi ? 'Đã sửa các dòng lỗi. Bấm Phân tích để tính điểm.' : 'All rows look valid. Select Analyse to calculate scores.';
+        return;
+      }
+      correcting = false;
       if (!rows.length) { res.innerHTML = '<p class="tool-msg">' + T.none2 + '</p>'; return; }
       var xs = rows.map(function (r) { return r.s; }).sort(function (a, b) { return a - b; }), n = xs.length;
       var mean = xs.reduce(function (a, b) { return a + b; }, 0) / n, med = n % 2 ? xs[(n - 1) / 2] : (xs[n / 2 - 1] + xs[n / 2]) / 2;
@@ -958,7 +1019,7 @@
       var cp = $('#sc-copy');
       if (!navigator.clipboard) cp.hidden = true;
       else cp.addEventListener('click', function () { navigator.clipboard.writeText(lines.join('\n')).then(function () { cp.textContent = '✓ ' + T.copied; }, function () {}); });
-    });
+    }
     /* scores sent here from "My classes" (assets/classroom.js): fill them in and run */
     try {
       var pre = JSON.parse(sessionStorage.getItem('lm-sc-prefill') || 'null');

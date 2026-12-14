@@ -18,7 +18,7 @@
     mc: 'Chọn một đáp án', tf: 'Chọn đúng hoặc sai cho từng ý', sa: 'Nhập đáp số', T: 'Đúng', F: 'Sai',
     verify: 'Kiểm tra', next: 'Câu tiếp theo', done: 'Xem kết quả', incomplete: 'Hãy hoàn thành câu trả lời trước.',
     decimal: 'Hãy nhập một số, ví dụ −2,5.', skip: 'Xem lời giải', skipNote: 'Xem lời giải sẽ kết thúc câu này và ghi là bỏ qua.', keep: 'Làm tiếp', reveal: 'Bỏ qua và xem', passed: 'Đã bỏ qua', reviewOnly: 'Chỉ xem câu sai hoặc bỏ qua', skipped: 'Đã bỏ qua. Bạn có thể thử lại ở lượt sau.', right: 'Đúng rồi!', wrong: 'Mình cùng xem lại nhé.',
-    solution: 'Lời giải', answer: 'Đáp án', yours: 'Bạn trả lời', source: 'Nguồn', hint: 'Gợi ý một bước', hintTitle: 'Gợi ý', ai: 'Gợi ý từ AI',
+    solution: 'Lời giải', answer: 'Đáp án', yours: 'Bạn trả lời', source: 'Nguồn', hint: 'Gợi ý một bước', hintTitle: 'Gợi ý có sẵn', ai: 'Gợi ý từ AI',
     nextHint: 'Thêm một bước', feedback: 'Hiểu chỗ sai', aiFeedback: 'Nhận xét từ AI',
     hintLoading: 'Đang chuẩn bị…', feedbackFallback: 'Đặt bài làm cạnh lời giải. Hai cách bắt đầu khác nhau từ dòng nào? Thử kiểm tra dòng đó với dữ kiện trong đề.',
     sharing: 'Khi bạn dùng trợ giúp AI, OpenAI nhận đề bài, câu trả lời và kết quả gần đây.',
@@ -49,7 +49,7 @@
     mc: 'Choose one answer', tf: 'Mark each statement true or false', sa: 'Enter your answer', T: 'True', F: 'False',
     verify: 'Check answer', next: 'Next question', done: 'See results', incomplete: 'Complete your answer first.',
     decimal: 'Enter a number, for example −2.5.', skip: 'View solution', skipNote: 'Viewing the solution ends this question and marks it as skipped.', keep: 'Keep trying', reveal: 'Skip and view', passed: 'Skipped', reviewOnly: 'Only show incorrect or skipped questions', skipped: 'Skipped. You can try this skill again next round.', right: 'That’s right!', wrong: 'Let’s look at this one together.',
-    solution: 'Solution', answer: 'Answer', yours: 'Your answer', source: 'Source', hint: 'Get a hint', hintTitle: 'Hint', ai: 'AI hint',
+    solution: 'Solution', answer: 'Answer', yours: 'Your answer', source: 'Source', hint: 'Get a hint', hintTitle: 'Practice hint', ai: 'AI hint',
     nextHint: 'One more step', feedback: 'Understand my mistake', aiFeedback: 'AI feedback',
     hintLoading: 'Preparing help…', feedbackFallback: 'Put your work next to the solution. Where do the methods first differ? Check that line against the question.',
     sharing: 'When you ask for AI help, OpenAI receives the question, your answer and recent results.',
@@ -99,9 +99,9 @@
     '<div class="in-work-head"><h2 id="in-position" tabindex="-1"></h2><span id="in-level"></span></div>',
     '<progress id="in-meter" class="in-meter" aria-labelledby="in-position"></progress>',
     '<p class="in-kicker" id="in-skill"></p><div class="in-question" id="in-question"></div>',
-    '<form id="in-response"><fieldset id="in-answers"></fieldset>',
+    '<form id="in-response"><fieldset id="in-answers"></fieldset><p class="in-status" id="in-remaining"></p>',
     '<p class="in-status" id="in-validation" role="status"></p>',
-    '<div class="in-actions"><button class="in-primary" id="in-check">' + copy.verify + '</button>',
+    '<div class="in-actions"><button class="in-primary" id="in-check" aria-describedby="in-remaining">' + copy.verify + '</button>',
     '<button type="button" class="in-quiet" id="in-hint" aria-controls="in-hint-box">' + copy.hint + '</button>',
     '<button type="button" class="in-subtle in-inline" id="in-skip" aria-controls="in-confirm" aria-expanded="false">' + copy.skip + '</button></div>',
     '<div class="in-hint" id="in-confirm" hidden><p id="in-consequence">' + copy.skipNote + '</p>',
@@ -120,7 +120,7 @@
     '<p id="in-recommend" class="in-recommend"></p><div class="in-actions">',
     '<button class="in-primary" type="button" id="in-again">' + copy.again + '</button>',
     '<button class="in-quiet" type="button" id="in-review-topic" hidden>' + copy.reviewTopic + '</button></div>',
-    '<details class="in-history"><summary>' + copy.history + '</summary><label id="in-filter" hidden><input type="checkbox" id="in-missed"> ' + copy.reviewOnly + ' (<span id="in-missed-n"></span>)</label><div id="in-history"></div></details></section>',
+    '<details class="in-history"><summary>' + copy.history + '<span id="in-review-count"></span></summary><label id="in-filter" hidden><input type="checkbox" id="in-missed"> ' + copy.reviewOnly + ' (<span id="in-missed-n"></span>)</label><div id="in-history"></div></details></section>',
     '</div><aside class="in-side"><section class="in-card in-progress" aria-labelledby="in-progress-title">',
     '<h2 id="in-progress-title">' + copy.progress + '</h2><p class="in-grade-active" id="in-grade-active" hidden></p>',
     '<dl><div><dt>' + copy.answered + '</dt><dd id="in-attempts">0</dd></div><div><dt>' + copy.accuracy + '</dt><dd id="in-accuracy">—</dd></div></dl>',
@@ -351,7 +351,23 @@
             copy[value] + '</span></label>').join('') + '</div></div>');
       render(answers, heading + '<div class="in-choices">' + rows.join('') + '</div>');
     }
+    showRemaining();
     view('work', 'position');
+  }
+
+  function showRemaining() {
+    const missing = current.item.y === 'tf' ? [...readAnswer()].flatMap((value, i) =>
+      value === '-' ? letters[i].toLowerCase() : []) : [];
+    $('remaining').textContent = missing.length ? (vi ? 'Chưa chọn ý ' : 'Still unanswered · ') + missing.join(', ') : '';
+  }
+
+  function resumeAnswer() {
+    toggleSkip(false);
+    const gap = current.item.y === 'tf' ? readAnswer().indexOf('-') : -1;
+    const target = gap >= 0 ? answers.querySelector('[name="tf' + gap + '"]')
+      : answers.querySelector('input:checked, input[type="text"]') || answers.querySelector('input');
+    target?.focus({ preventScroll: true });
+    (target?.closest('.in-statement') || target)?.scrollIntoView({ block: 'center' });
   }
 
   function readAnswer() {
@@ -396,8 +412,9 @@
     button.disabled = true;
     box.hidden = false;
     const loading = document.createElement('p');
-    loading.textContent = copy.hintLoading;
+    loading.textContent = feedback ? copy.hintLoading : (vi ? 'Đang lấy gợi ý… Bạn vẫn có thể làm bài.' : 'Getting a hint… You can keep working.');
     box.append(loading);
+    box.scrollIntoView({ block: 'nearest' });
     try {
       if (api) {
         const result = await fetch(api + '/v1/insight/hint', {
@@ -476,6 +493,8 @@
     $('review-topic').hidden = !focus;
     $('review-topic').onclick = focus ? () => suggestTopic(focus) : null;
     $('history').parentNode.open = false;
+    const reviewCount = results.length - right;
+    $('review-count').textContent = reviewCount ? (vi ? ' · ' + reviewCount + ' câu cần ôn' : ' · ' + reviewCount + ' to review') : '';
     const history = $('history');
     $('filter').hidden = !right || right === results.length;
     $('missed-n').textContent = (results.length - right) + '/' + results.length;
@@ -501,7 +520,7 @@
   $('hint').onclick = () => { toggleSkip(false); tutor('hint'); };
   if (api) $('ai-feedback').onclick = () => tutor('feedback');
   window.lmShortAnswer.bind(answers);
-  response.oninput = () => { toggleSkip(false); $('validation').textContent = ''; };
+  response.oninput = () => { toggleSkip(false); showRemaining(); $('validation').textContent = ''; };
   response.onsubmit = (event) => {
     event.preventDefault();
     if (current.graded) return;
@@ -525,7 +544,10 @@
     if (open) $('keep').focus();
   }
   $('skip').onclick = () => toggleSkip($('confirm').hidden);
-  $('keep').onclick = () => { toggleSkip(false); $('skip').focus(); };
+  $('keep').onclick = resumeAnswer;
+  $('confirm').onkeydown = (event) => {
+    if (event.key === 'Escape') { event.preventDefault(); resumeAnswer(); }
+  };
   $('reveal').onclick = () => { if (!$('confirm').hidden) completeAnswer('', false); };
 
   function completeAnswer(answer, correct) {
@@ -568,7 +590,10 @@
       const question = await selectQuestion(round);
       if (session === round) showQuestion(question);
     } catch {
-      if (session === round) $('work-status').textContent = copy.error;
+      if (session === round) {
+        $('work-status').textContent = copy.error;
+        next.textContent = vi ? 'Tải lại câu tiếp theo' : 'Retry next question';
+      }
     } finally { next.disabled = false; }
   };
 
