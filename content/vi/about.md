@@ -17,6 +17,6 @@ Tiến độ học được lưu trên máy bạn đang dùng. Để xem lại t
 
 ## Người xây dựng và liên hệ
 
-Giáo viên Toán **Nguyễn Văn Chanh** xây dựng Lemonmath. Lemonmath tự biên soạn học liệu và hoạt động độc lập với Bộ Giáo dục và Đào tạo cũng như nhà xuất bản.
+Lemonmath do một giáo viên Toán xây dựng. Lemonmath tự biên soạn học liệu và hoạt động độc lập với Bộ Giáo dục và Đào tạo cũng như nhà xuất bản.
 
 Gửi góp ý hoặc báo lỗi đến [support@lemonmath.com](mailto:support@lemonmath.com) hoặc qua [GitHub](https://github.com/lemonmathcom/lemonmath/issues). Xem thêm tại [trang Liên hệ](/vi/lien-he/).

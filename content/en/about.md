@@ -17,6 +17,6 @@ Your device saves your progress. Use a learning code to open it on another devic
 
 ## Who runs Lemonmath
 
-**Nguyễn Văn Chanh**, a maths teacher, built Lemonmath. Lemonmath writes its own materials and operates independently of Vietnam’s Ministry of Education and Training and the textbook publisher.
+Lemonmath is built by a maths teacher. Lemonmath writes its own materials and operates independently of Vietnam’s Ministry of Education and Training and the textbook publisher.
 
 Send feedback or report an error to [support@lemonmath.com](mailto:support@lemonmath.com) or via [GitHub](https://github.com/lemonmathcom/lemonmath/issues). See the [contact page](/contact/) for more ways to get in touch.
