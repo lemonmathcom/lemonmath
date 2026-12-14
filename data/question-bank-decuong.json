@@ -3447,6 +3447,38 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "2453a71f5507088ceb4504be50d0bbeb475db403"
+  },
+  "22ptqi": {
+   "grade": 7,
+   "title": "Đề giữa kỳ 1 Toán 7 năm 2026 – 2027 trường THCS Kim Đồng – Đà Nẵng",
+   "source": "Trường THCS Kim Đồng",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "cddd63e41b587d2ad115115c14d3148f1218ef9d"
+  },
+  "e2y5nl": {
+   "grade": 8,
+   "title": "Đề giữa kỳ 2 Toán 8 năm 2025 – 2026 trường THCS Lý Tự Trọng – Đà Nẵng",
+   "source": "Trường THCS Lý Tự Trọng",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "f530a26085f827ac1ff2ecf86467f5615c6e3258"
+  },
+  "iz5uom": {
+   "grade": 7,
+   "title": "Đề giữa học kì 1 Toán 7 năm 2025 – 2026 trường THCS Lim – Bắc Ninh",
+   "source": "Trường THCS Lim",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "9ead09a7a0c26fcff7431e855f1acd2825c59c0a"
+  },
+  "3tvnsx": {
+   "grade": 8,
+   "title": "Đề giữa học kì 1 Toán 8 năm 2024 – 2025 trường THCS Ngô Gia Tự – Hà Nội",
+   "source": "Trường THCS Ngô Gia Tự",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "cc032a6604d76cccda47fd448e80f7ce8289dee0"
   }
  },
  "questions": [
@@ -46170,6 +46202,671 @@
    "lesson": "g7/identifying-parallel-lines",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "22ptqi",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$1,5 \\in \\mathbb{N}$",
+    "$-\\frac{3}{17} \\in \\mathbb{Q}$",
+    "$2,33 \\in \\mathbb{Z}$",
+    "$-2,7 \\notin \\mathbb{Q}$"
+   ],
+   "answer": "B",
+   "solution": "Ta xét từng đáp án:\n- $1,5$ là số thập phân hữu hạn không phải số tự nhiên nên $1,5 \\notin \\mathbb{N}$ (A sai).\n- $-\\frac{3}{17}$ là phân số với tử và mẫu là các số nguyên nên nó là số hữu tỉ, tức là $-\\frac{3}{17} \\in \\mathbb{Q}$ (B đúng).\n- $2,33$ không phải số nguyên nên $2,33 \\notin \\mathbb{Z}$ (C sai).\n- $-2,7$ là số hữu tỉ nên $-2,7 \\in \\mathbb{Q}$ (D sai).",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "22ptqi",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Số nào sau đây là số thập phân hữu hạn?",
+   "options": [
+    "$0,4(7)$",
+    "$9,2(57)$",
+    "$0,(3)$",
+    "$0,67$"
+   ],
+   "answer": "D",
+   "solution": "Các số $0,4(7)$, $9,2(57)$, $0,(3)$ đều là số thập phân vô hạn tuần hoàn. Số $0,67$ là số thập phân hữu hạn.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "22ptqi",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Số đối của số $-2\\frac{3}{4}$ là:",
+   "options": [
+    "$2\\frac{3}{4}$",
+    "$-2\\frac{4}{3}$",
+    "$2\\frac{4}{3}$",
+    "$4\\frac{2}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của số $-2\\frac{3}{4}$ là $2\\frac{3}{4}$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "22ptqi",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\left(-\\frac{1}{5}\\right)^8 : \\left(-\\frac{1}{5}\\right)^2$ được viết dưới dạng lũy thừa là:",
+   "options": [
+    "$\\left(-\\frac{1}{5}\\right)^4$",
+    "$\\left(-\\frac{1}{5}\\right)^{16}$",
+    "$\\left(-\\frac{1}{5}\\right)^6$",
+    "$\\left(-\\frac{1}{5}\\right)^{10}$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng công thức chia hai lũy thừa cùng cơ số: $x^m : x^n = x^{m-n}$ (với $x \\neq 0$, $m \\ge n$).\nTa có: $\\left(-\\frac{1}{5}\\right)^8 : \\left(-\\frac{1}{5}\\right)^2 = \\left(-\\frac{1}{5}\\right)^{8-2} = \\left(-\\frac{1}{5}\\right)^6$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "22ptqi",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Khẳng định nào sau đây sai?",
+   "options": [
+    "$1,21 < 1,3$",
+    "$-2,5 < \\frac{-4}{3}$",
+    "$-1,4 > -1,8$",
+    "$-0,75 < -0,8$"
+   ],
+   "answer": "D",
+   "solution": "Ta so sánh các số ở đáp án D:\nVì $0,75 < 0,8$ nên $-0,75 > -0,8$. Do đó khẳng định $-0,75 < -0,8$ là sai.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "22ptqi",
+   "type": "tf",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Mỗi khẳng định sau đúng hay sai?",
+   "options": [
+    "Nếu $x = 0,35$ thì $|x| = -0,35$.",
+    "Nếu $|x| = \\sqrt{7}$ thì $x = \\sqrt{7}$ hoặc $x = -\\sqrt{7}$.",
+    "Nếu $x = 81$ thì $\\sqrt{x} = 9$.",
+    "Nếu $\\sqrt{x} = 8$ thì $x = 4$."
+   ],
+   "answer": "FTTF",
+   "solution": "- Ý a: Vì $|0,35| = 0,35$, nên khẳng định $|x| = -0,35$ là **Sai**.\n- Ý b: Theo định nghĩa giá trị tuyệt đối, nếu $|x| = a$ (với $a > 0$) thì $x = a$ hoặc $x = -a$. Do đó $x = \\sqrt{7}$ hoặc $x = -\\sqrt{7}$ là **Đúng**.\n- Ý c: Với $x = 81$, $\\sqrt{81} = 9$ là **Đúng**.\n- Ý d: Nếu $\\sqrt{x} = 8$ thì $x = 8^2 = 64$, do đó khẳng định $x = 4$ là **Sai**.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ]
+  },
+  {
+   "code": "22ptqi",
+   "type": "sa",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Làm tròn số $6,27183$ với độ chính xác $0,05$ ta có kết quả là",
+   "options": [],
+   "answer": "6,3",
+   "solution": "Độ chính xác $0,05$ nghĩa là ta làm tròn số đến hàng phần mười.\nXét chữ số hàng phần trăm của $6,27183$ là $7 \\ge 5$, nên ta tăng chữ số hàng phần mười lên $1$ đơn vị và bỏ phần thập phân sau hàng phần mười.\nTa được kết quả là $6,3$.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "22ptqi",
+   "type": "tl",
+   "anchor": "bai-2-a",
+   "title": "Bài 2.a",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Bài 2 (1,5 điểm). Thực hiện phép tính:\na) $\\frac{7}{3} + 2,5 \\cdot \\left(-\\frac{2}{15}\\right)$.",
+   "options": [],
+   "answer": "2",
+   "solution": "$\\frac{7}{3} + \\frac{5}{2} \\cdot \\left(-\\frac{2}{15}\\right) = \\frac{7}{3} + \\left(-\\frac{5 \\cdot 2}{2 \\cdot 15}\\right) = \\frac{7}{3} - \\frac{1}{3} = \\frac{6}{3} = 2$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "e2y5nl",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phân thức $\\frac{2x+1}{x+3}$ là:",
+   "options": [
+    "$x \\neq 3$",
+    "$x \\neq -3$",
+    "$x = 3$",
+    "$x \\neq 0$"
+   ],
+   "answer": "B",
+   "solution": "Điều kiện xác định của phân thức là mẫu thức khác 0: $x + 3 \\neq 0 \\Leftrightarrow x \\neq -3$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "e2y5nl",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Hai phân thức $\\frac{A}{B}$ và $\\frac{C}{D}$ bằng nhau khi:",
+   "options": [
+    "$A.D = B.C$",
+    "$A + D = B + C$",
+    "$A.C = B.D$",
+    "$A - D = B - C$"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa hai phân thức bằng nhau: $\\frac{A}{B} = \\frac{C}{D}$ khi $A.D = B.C$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "e2y5nl",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phép nhân và phép chia phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\frac{xy}{x+y} : \\frac{1}{x+y}$ là:",
+   "options": [
+    "$x$",
+    "$xy$",
+    "$\\frac{1}{xy}$",
+    "$y$"
+   ],
+   "answer": "B",
+   "solution": "$\\frac{xy}{x+y} : \\frac{1}{x+y} = \\frac{xy}{x+y} \\cdot \\frac{x+y}{1} = xy$.",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "e2y5nl",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Nếu $\\triangle ABC \\sim \\triangle DEF$ theo tỉ số đồng dạng $k$ thì tỉ số $\\frac{AB}{DE}$ bằng:",
+   "options": [
+    "$k^2$",
+    "$\\frac{1}{k}$",
+    "$k$",
+    "$2k$"
+   ],
+   "answer": "C",
+   "solution": "Theo tính chất của hai tam giác đồng dạng, tỉ số đồng dạng chính là tỉ số giữa các cạnh tương ứng: $\\frac{AB}{DE} = k$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "e2y5nl",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Định lí Pythagore và ứng dụng",
+   "variant": false,
+   "prompt": "Cho $\\triangle ABC$ vuông tại $A$, theo định lý Pythagore ta có:",
+   "options": [
+    "$AB^2 = AC^2 + BC^2$",
+    "$AC^2 = AB^2 + BC^2$",
+    "$BC^2 = AB^2 + AC^2$",
+    "$BC = AB + AC$"
+   ],
+   "answer": "C",
+   "solution": "Theo định lý Pythagore trong tam giác vuông $ABC$ vuông tại $A$, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông: $BC^2 = AB^2 + AC^2$.",
+   "lesson": "g8/pythagoras-theorem",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "e2y5nl",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Định lí Pythagore và ứng dụng",
+   "variant": false,
+   "prompt": "Bộ ba độ dài nào sau đây là độ dài ba cạnh của một tam giác vuông?",
+   "options": [
+    "$2\\text{cm}, 3\\text{cm}, 4\\text{cm}$",
+    "$3\\text{cm}, 4\\text{cm}, 5\\text{cm}$",
+    "$4\\text{cm}, 5\\text{cm}, 6\\text{cm}$",
+    "$5\\text{cm}, 6\\text{cm}, 7\\text{cm}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $3^2 + 4^2 = 9 + 16 = 25 = 5^2$. Theo định lý Pythagore đảo, bộ ba độ dài $3\\text{cm}, 4\\text{cm}, 5\\text{cm}$ thỏa mãn nên là độ dài ba cạnh của tam giác vuông.",
+   "lesson": "g8/pythagoras-theorem",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "e2y5nl",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Ba trường hợp đồng dạng của hai tam giác",
+   "variant": false,
+   "prompt": "Hai tam giác đồng dạng với nhau theo trường hợp Cạnh - Cạnh - Cạnh nếu:",
+   "options": [
+    "Ba góc của tam giác này bằng ba góc của tam giác kia.",
+    "Ba cạnh của tam giác này tỉ lệ với ba cạnh của tam giác kia.",
+    "Hai cạnh của tam giác này tỉ lệ với hai cạnh của tam giác kia.",
+    "Có một cạnh bằng nhau và một góc bằng nhau."
+   ],
+   "answer": "B",
+   "solution": "Theo dấu hiệu nhận biết trường hợp đồng dạng thứ nhất (Cạnh - Cạnh - Cạnh): Nếu ba cạnh của tam giác này tỉ lệ với ba cạnh của tam giác kia thì hai tam giác đó đồng dạng.",
+   "lesson": "g8/triangle-similarity-conditions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $5^8 : 5^2$ là",
+   "options": [
+    "$5^4$",
+    "$5^2$",
+    "$5^6$",
+    "$5$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng công thức chia hai lũy thừa cùng cơ số: $a^m : a^n = a^{m-n}$ (với $a \\neq 0, m \\ge n$).\nTa có: $5^8 : 5^2 = 5^{8-2} = 5^6$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Chu kì của số thập phân vô hạn tuần hoàn $0,12(31)$ là",
+   "options": [
+    "12",
+    "31",
+    "23",
+    "13"
+   ],
+   "answer": "B",
+   "solution": "Số thập phân vô hạn tuần hoàn $0,12(31)$ có phần trong ngoặc là $31$, đây chính là chu kì của số đó.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Số đối của số hữu tỉ $\\dfrac{-2}{3}$ là",
+   "options": [
+    "$1$",
+    "$\\dfrac{-3}{2}$",
+    "$\\dfrac{2}{3}$",
+    "$\\dfrac{3}{2}$"
+   ],
+   "answer": "C",
+   "solution": "Số đối của số hữu tỉ $\\dfrac{-2}{3}$ là $-\\left(\\dfrac{-2}{3}\\right) = \\dfrac{2}{3}$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Trong các phân số sau, phân số nào biểu diễn số hữu tỉ $\\dfrac{-1}{5}$?",
+   "options": [
+    "$\\dfrac{1}{5}$",
+    "$\\dfrac{-15}{-75}$",
+    "$\\dfrac{7}{-35}$",
+    "$\\dfrac{7}{35}$"
+   ],
+   "answer": "C",
+   "solution": "Ta rút gọn các phân số:\n- $\\dfrac{-15}{-75} = \\dfrac{15}{75} = \\dfrac{1}{5}$\n- $\\dfrac{7}{-35} = \\dfrac{-7}{35} = \\dfrac{-1}{5}$\n- $\\dfrac{7}{35} = \\dfrac{1}{5}$\nVậy phân số biểu diễn số hữu tỉ $\\dfrac{-1}{5}$ là $\\dfrac{7}{-35}$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+   "variant": false,
+   "prompt": "Cho biết: $x - \\dfrac{1}{2} = \\dfrac{-1}{18}$. Giá trị của $x$ là",
+   "options": [
+    "$\\dfrac{4}{9}$",
+    "$\\dfrac{2}{3}$",
+    "$\\dfrac{-2}{3}$",
+    "$\\pm \\dfrac{2}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có:\n$x - \\dfrac{1}{2} = \\dfrac{-1}{18}$\n$x = \\dfrac{-1}{18} + \\dfrac{1}{2}$\n$x = \\dfrac{-1}{18} + \\dfrac{9}{18}$\n$x = \\dfrac{8}{18} = \\dfrac{4}{9}$.",
+   "lesson": "g7/operations-and-transposition",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+   "variant": false,
+   "prompt": "Bỏ ngoặc phép tính $a - (b + c)$ ta được",
+   "options": [
+    "$a - b - c$",
+    "$a - b + c$",
+    "$a + b + c$",
+    "$a + b - c$"
+   ],
+   "answer": "A",
+   "solution": "Theo quy tắc bỏ dấu ngoặc, khi đằng trước ngoặc có dấu trừ $(-)$, ta phải đổi dấu tất cả các số hạng trong ngoặc:\n$a - (b + c) = a - b - c$.",
+   "lesson": "g7/operations-and-transposition",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Độ dài cạnh của hình vuông có diện tích bằng $4dm^2$ là:",
+   "options": [
+    "$4dm$",
+    "$2dm$",
+    "$1dm$",
+    "$\\dfrac{1}{2}dm$"
+   ],
+   "answer": "B",
+   "solution": "Gọi độ dài cạnh hình vuông là $x$ ($x > 0$).\nDiện tích hình vuông là $x^2 = 4$.\nVì $x > 0$ nên $x = 2$ (dm).",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\left(\\dfrac{2}{7}\\right)^{2021} \\cdot \\left(\\dfrac{7}{2}\\right)^{2021}$ là",
+   "options": [
+    "$0$",
+    "$1$",
+    "$2021$",
+    "$\\dfrac{2}{7}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có:\n$\\left(\\dfrac{2}{7}\\right)^{2021} \\cdot \\left(\\dfrac{7}{2}\\right)^{2021} = \\left(\\dfrac{2}{7} \\cdot \\dfrac{7}{2}\\right)^{2021} = 1^{2021} = 1$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Số cạnh của hình hộp chữ nhật là",
+   "options": [
+    "8",
+    "6",
+    "12",
+    "9"
+   ],
+   "answer": "C",
+   "solution": "Hình hộp chữ nhật có 6 mặt, 8 đỉnh và 12 cạnh.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+   "variant": false,
+   "prompt": "Hai góc đối đỉnh thì:",
+   "options": [
+    "chéo nhau",
+    "song song",
+    "bằng nhau",
+    "vuông góc"
+   ],
+   "answer": "C",
+   "solution": "Tính chất: Hai góc đối đỉnh thì bằng nhau.",
+   "lesson": "g7/angle-pairs-bisectors",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-19",
+   "title": "Câu 19",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Cho hình lăng trụ đứng tam giác với đáy là tam giác đều có độ dài cạnh là $6cm$ và chiều cao của hình lăng trụ đứng tam giác là $5cm$. Diện tích xung quanh của hình lăng trụ đứng đó là",
+   "options": [
+    "$90cm^2$",
+    "$30cm^2$",
+    "$60cm^2$",
+    "$300cm^2$"
+   ],
+   "answer": "A",
+   "solution": "Chu vi đáy của hình lăng trụ là: $C = 6 \\cdot 3 = 18$ (cm).\nDiện tích xung quanh của hình lăng trụ đứng là:\n$S_{xq} = C \\cdot h = 18 \\cdot 5 = 90$ ($cm^2$).",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "iz5uom",
+   "type": "mc",
+   "anchor": "cau-20",
+   "title": "Câu 20",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Số mặt của hình lăng trụ đứng tứ giác là",
+   "options": [
+    "8",
+    "10",
+    "6",
+    "12"
+   ],
+   "answer": "C",
+   "solution": "Hình lăng trụ đứng tứ giác có 2 mặt đáy và 4 mặt bên, tổng cộng có $2 + 4 = 6$ mặt.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "3tvnsx",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Trong các biểu thức sau biểu thức nào là đơn thức",
+   "options": [
+    "$xy+4$",
+    "$91 - xy$",
+    "$9x(x + y)$",
+    "$2xyz$"
+   ],
+   "answer": "D",
+   "solution": "Đơn thức là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc một tích giữa các số và các biến. Biểu thức $2xyz$ là một đơn thức. Các biểu thức còn lại chứa phép cộng hoặc phép trừ nên là đa thức.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "3tvnsx",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Chia đa thức $(24x^8y^7 + 16x^4y^5 - 8x^2y^2)$ cho đơn thức $4x^2y^2$ ta được kết quả là",
+   "options": [
+    "$6x^4y^3 + 4x^2y^3$",
+    "$x^4y^3 + 4x^2y^3 - 4$",
+    "$6x^6y^5 + 4x^2y^3 - 2$",
+    "$6x^4y^3 + 4x^2y^3 - 4$"
+   ],
+   "answer": "C",
+   "solution": "$(24x^8y^7 + 16x^4y^5 - 8x^2y^2) : (4x^2y^2) = (24x^8y^7 : 4x^2y^2) + (16x^4y^5 : 4x^2y^2) - (8x^2y^2 : 4x^2y^2) = 6x^6y^5 + 4x^2y^3 - 2$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3tvnsx",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Tứ giác",
+   "variant": false,
+   "prompt": "Cho tứ giác $ABCD$ có $\\widehat{A} = 60^\\circ, \\widehat{B} = 115^\\circ, \\widehat{C} = 80^\\circ$. Số đo góc tại đỉnh $D$ bằng:",
+   "options": [
+    "$100^\\circ$",
+    "$85^\\circ$",
+    "$115^\\circ$",
+    "$105^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Tổng các góc trong một tứ giác bằng $360^\\circ$.\n$\\widehat{D} = 360^\\circ - (\\widehat{A} + \\widehat{B} + \\widehat{C}) = 360^\\circ - (60^\\circ + 115^\\circ + 80^\\circ) = 360^\\circ - 255^\\circ = 105^\\circ$.",
+   "lesson": "g8/quadrilaterals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3tvnsx",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Một hình chóp tứ giác đều có thể tích bằng $100\\text{ cm}^3$, chiều cao bằng $12\\text{ cm}$. Độ dài cạnh đáy của hình chóp tứ giác đều đó là:",
+   "options": [
+    "5 cm",
+    "6 cm",
+    "7 cm",
+    "8 cm"
+   ],
+   "answer": "A",
+   "solution": "Gọi $a$ là độ dài cạnh đáy (cm). Từ công thức thể tích hình chóp, ta có $100=\\frac{1}{3}a^2\\cdot12$, suy ra $a^2=25$. Vì $a>0$ nên $a=5$ (cm).",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "3tvnsx",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Định lí Pythagore và ứng dụng",
+   "variant": false,
+   "prompt": "Một tam giác vuông có 2 cạnh góc vuông lần lượt là $5\\text{cm}, 12\\text{cm}$ thì độ dài cạnh huyền là",
+   "options": [
+    "10cm",
+    "11cm",
+    "13cm",
+    "12 cm"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng định lí Pythagore cho tam giác vuông, độ dài cạnh huyền $c$ là:\n$c = \\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13\\text{ cm}$.",
+   "lesson": "g8/pythagoras-theorem",
+   "levels": [
+    "NB"
    ]
   }
  ]
