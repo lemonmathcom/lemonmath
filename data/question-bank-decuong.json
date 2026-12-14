@@ -3183,6 +3183,30 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "8472a4ce7fd1d56e49ffc51e005b83863d0840d2"
+  },
+  "dao2nr": {
+   "grade": 8,
+   "title": "Đề học kì 2 Toán 8 năm 2023 – 2024 phòng GD&ĐT Châu Đức – BR VT",
+   "source": "Phòng GD&ĐT Châu Đức",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "94f315a00fefc901ba72d43e964c4b7e4a6ac47f"
+  },
+  "atdups": {
+   "grade": 9,
+   "title": "Đề giữa kì 1 Toán 9 năm 2024 – 2025 trường THCS Thạch Bàn – Hà Nội",
+   "source": "Trường THCS Thạch Bàn",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "380fe9b3df2a0e8acee5fd49dcedcaf279493e6b"
+  },
+  "ezszxz": {
+   "grade": 7,
+   "title": "Đề kiểm tra cuối học kỳ 2 Toán 7 năm 2023 – 2024 sở GD&ĐT Bắc Ninh",
+   "source": "Sở GD&ĐT Bắc Ninh",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "f4cd4c8b0e8132911f27ecb7c7533a310c5aff15"
   }
  },
  "questions": [
@@ -39617,6 +39641,671 @@
    "lesson": "g9/solving-simultaneous-equations",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "dao2nr",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Hàm số nào dưới đây là hàm số bậc nhất?",
+   "options": [
+    "$y = \\frac{1}{x}$",
+    "$y = 5x - 3$",
+    "$y = x^3 - 5x$",
+    "$y = 5x^2 + 3$"
+   ],
+   "answer": "B",
+   "solution": "Hàm số bậc nhất là hàm số có dạng $y = ax + b$ với $a \\neq 0$. Do đó hàm số $y = 5x - 3$ là hàm số bậc nhất.",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "dao2nr",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số",
+   "variant": false,
+   "prompt": "Gieo một con xúc xắc cân đối và đồng chất. Gọi A là biến cố gieo được mặt có số chấm chia hết cho 2. Xác suất của biến cố A là:",
+   "options": [
+    "$P(A) = 1$",
+    "$P(A) = 0$",
+    "$P(A) = \\frac{1}{3}$",
+    "$P(A) = \\frac{1}{2}$"
+   ],
+   "answer": "D",
+   "solution": "Không gian mẫu gồm 6 kết quả: $\\{1; 2; 3; 4; 5; 6\\}$. Các kết quả thuận lợi cho biến cố A (số chấm chia hết cho 2) là $\\{2; 4; 6\\}$ (có 3 kết quả). Vậy xác suất của biến cố A là $P(A) = \\frac{3}{6} = \\frac{1}{2}$.",
+   "lesson": "g8/possible-favourable-outcomes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "dao2nr",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào sau đây nhận $x = 3$ là nghiệm?",
+   "options": [
+    "$x + 3 = 3$",
+    "$2x + 6 = x - 3$",
+    "$-2x + 6 = 0$",
+    "$x + 3 = 0$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = 3$ vào các phương trình:\n- Phương trình C: $-2(3) + 6 = -6 + 6 = 0$ (thoả mãn).",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "dao2nr",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Định lí Thalès trong tam giác",
+   "variant": false,
+   "prompt": "Nếu $\\Delta ABC$ có $MN \\parallel BC$ ($M \\in AB, N \\in AC$) thì:",
+   "options": [
+    "$\\frac{AM}{AB} = \\frac{AN}{AC}$",
+    "$\\frac{AM}{MB} = \\frac{AN}{AC}$",
+    "$\\frac{AM}{MB} = \\frac{MN}{BC}$",
+    "$\\frac{AM}{AB} = \\frac{AN}{NC}$"
+   ],
+   "answer": "A",
+   "solution": "Theo hệ quả của định lí Thalès trong tam giác, nếu một đường thẳng cắt hai cạnh của tam giác và song song với cạnh còn lại thì nó tạo thành một tam giác mới có các cạnh tương ứng tỉ lệ với các cạnh của tam giác đã cho: $\\frac{AM}{AB} = \\frac{AN}{AC}$.",
+   "lesson": "g8/thales-theorem-triangle",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "atdups",
+   "type": "tl",
+   "anchor": "bai-i",
+   "title": "Bài I",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Cho hệ phương trình sau:\n$$\\begin{cases} x + 3y = -2 & (1) \\\\ 5x + 8y = 11 & (2) \\end{cases}$$\na) Kiểm tra xem cặp số $(1; -1)$ có là nghiệm của phương trình (1) không?\nb) Kiểm tra xem cặp số $\\left(0; -\\frac{2}{3}\\right)$ có là nghiệm của hệ phương trình trên không?",
+   "options": [],
+   "answer": "a) Có; b) Không",
+   "solution": "a) Thay $x = 1$ và $y = -1$ vào phương trình (1), ta được:\n$$1 + 3 \\cdot (-1) = 1 - 3 = -2$$\nDo đó, cặp số $(1; -1)$ là nghiệm của phương trình (1).\n\nb) Thay $x = 0$ và $y = -\\frac{2}{3}$ vào phương trình (1), ta được:\n$$0 + 3 \\cdot \\left(-\\frac{2}{3}\\right) = -2 \\quad \\text{(thỏa mãn)}$$\nThay $x = 0$ và $y = -\\frac{2}{3}$ vào phương trình (2), ta được:\n$$5 \\cdot 0 + 8 \\cdot \\left(-\\frac{2}{3}\\right) = -\\frac{16}{3} \\neq 11$$\nDo cặp số $\\left(0; -\\frac{2}{3}\\right)$ không thỏa mãn phương trình (2) nên nó không là nghiệm của hệ phương trình đã cho.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "tssnmo",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình bậc nhất một ẩn là",
+   "options": [
+    "$2x + 3y - 2 = 0$",
+    "$2x + 3y$",
+    "$x^2 - 2 = 4$",
+    "$2x + 8 = 0$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình bậc nhất một ẩn có dạng $ax + b = 0$ (với $a \\neq 0$). Do đó $2x + 8 = 0$ là phương trình bậc nhất một ẩn.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "tssnmo",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Đường trung bình của tam giác",
+   "variant": false,
+   "prompt": "Đường trung bình của tam giác là đoạn thẳng",
+   "options": [
+    "nối trung điểm hai cạnh của tam giác.",
+    "đi qua một đỉnh của tam giác và đi qua trung điểm cạnh đối diện.",
+    "cắt hai cạnh của tam giác và song song với cạnh còn lại.",
+    "đi qua một đỉnh của tam giác và vuông góc với cạnh đối diện."
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, đường trung bình của tam giác là đoạn thẳng nối trung điểm hai cạnh của tam giác đó.",
+   "lesson": "g8/triangle-midline",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "tssnmo",
+   "type": "tf",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Cho hàm số $y = f(x) = -2x - 3$. Xét tính đúng sai của các mệnh đề sau:",
+   "options": [
+    "f(-1) = -5.",
+    "Hệ số góc của hàm số bằng -2.",
+    "Hàm số đã cho là hàm số bậc nhất.",
+    "Đồ thị hàm số đi qua điểm M(1; 2)."
+   ],
+   "answer": "FTTF",
+   "solution": "A sai vì $f(-1) = -2(-1) - 3 = 2 - 3 = -1$.\nB đúng vì hệ số $a = -2$.\nC đúng vì có dạng $y = ax + b$ với $a = -2 \\neq 0$.\nD sai vì thay $x = 1$ vào ta được $y = -5 \\neq 2$.",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ]
+  },
+  {
+   "code": "tssnmo",
+   "type": "sa",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số",
+   "variant": false,
+   "prompt": "Một hộp chứa 10 tấm thẻ cùng loại được đánh số lần lượt từ 1 đến 10. Chọn ra ngẫu nhiên 1 thẻ từ hộp. Có bao nhiêu kết quả thuận lợi cho biến cố A: \"Số ghi trên thẻ lấy ra chia hết cho 3\"?",
+   "options": [],
+   "answer": "3",
+   "solution": "Các số từ 1 đến 10 chia hết cho 3 là: 3; 6; 9. Vậy có 3 kết quả thuận lợi.",
+   "lesson": "g8/possible-favourable-outcomes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ezszxz",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Biểu thức nào sau đây không là đa thức một biến?",
+   "options": [
+    "$x^2 - 3x$",
+    "$-5x + 8$",
+    "$x^3 - 2x^2 + 1$",
+    "$-8x + y$"
+   ],
+   "answer": "D",
+   "solution": "Đa thức một biến là biểu thức bao gồm các số và các biến chỉ với một biến số. Biểu thức $-8x + y$ có chứa hai biến là $x$ và $y$ nên không phải là đa thức một biến.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ezszxz",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Nếu đa thức $x^2 + ax - 3$ có nghiệm là $-1$ thì giá trị của $a$ là:",
+   "options": [
+    "$-2$",
+    "$2$",
+    "$-3$",
+    "$-4$"
+   ],
+   "answer": "A",
+   "solution": "Vì đa thức có nghiệm là $-1$ nên khi thay $x = -1$ vào đa thức ta được giá trị bằng 0:\n$(-1)^2 + a(-1) - 3 = 0$\n$1 - a - 3 = 0$\n$-2 - a = 0 \\Rightarrow a = -2$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ezszxz",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Cho đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $k = -5$. Hệ thức liên hệ của $y$ và $x$ là:",
+   "options": [
+    "$xy = -5$",
+    "$y = -5x$",
+    "$y = \\frac{x}{-5}$",
+    "$y = \\frac{5}{x}$"
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa đại lượng tỉ lệ thuận, $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k$ thì hệ thức liên hệ là $y = kx$. Do đó $y = -5x$.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ezszxz",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Một người đi bộ trong $x$ (giờ) với vận tốc $5 \\text{ (km/h)}$ và sau đó đi bằng xe đạp trong $y$ (giờ) với vận tốc $18 \\text{ (km/h)}$. Biểu thức đại số biểu thị tổng quãng đường đi được của người đó là:",
+   "options": [
+    "$5(x + y)$",
+    "$5y + 18x$",
+    "$5x + 18y$",
+    "$23(x + y)$"
+   ],
+   "answer": "C",
+   "solution": "Quãng đường đi bộ là: $5x \\text{ (km)}$.\nQuãng đường đi xe đạp là: $18y \\text{ (km)}$.\nTổng quãng đường đi được là: $5x + 18y \\text{ (km)}$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ezszxz",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$. Ba đường trung trực của tam giác $ABC$ cùng đi qua một điểm $M$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$M$ là điểm cách đều ba cạnh của $\\triangle ABC$.",
+    "$M$ là điểm cách đều ba đỉnh của $\\triangle ABC$.",
+    "$M$ là trọng tâm của $\\triangle ABC$.",
+    "$M$ là trực tâm của $\\triangle ABC$."
+   ],
+   "answer": "B",
+   "solution": "Giao điểm của ba đường trung trực trong một tam giác là điểm cách đều ba đỉnh của tam giác đó.",
+   "lesson": "g7/perpendicular-bisectors-altitudes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ezszxz",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Số nghiệm của đa thức $F(x) = -2x + \\frac{1}{3}$ là:",
+   "options": [
+    "$\\frac{1}{6}$",
+    "$1$",
+    "$-\\frac{1}{6}$",
+    "$\\frac{1}{3}$"
+   ],
+   "answer": "B",
+   "solution": "Để tìm nghiệm của $F(x)$, ta cho $F(x) = 0$:\n$-2x + \\frac{1}{3} = 0 \\Rightarrow 2x = \\frac{1}{3} \\Rightarrow x = \\frac{1}{6}$.\nVậy đa thức có $1$ nghiệm là $x = \\frac{1}{6}$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ezszxz",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Quan hệ giữa ba cạnh của một tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ có $AB = 1\\text{cm}$, $BC = 7\\text{cm}$. Biết độ dài cạnh $AC$ (đơn vị $\\text{cm}$) là một số nguyên. Độ dài cạnh $AC$ là:",
+   "options": [
+    "$5$",
+    "$6$",
+    "$8$",
+    "$7$"
+   ],
+   "answer": "D",
+   "solution": "Áp dụng bất đẳng thức tam giác cho tam giác $ABC$:\n$BC - AB < AC < BC + AB$\n$7 - 1 < AC < 7 + 1$\n$6 < AC < 8$.\nVì $AC$ là số nguyên nên $AC = 7\\text{cm}$.",
+   "lesson": "g7/triangle-inequality",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ezszxz",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Quan hệ giữa góc và cạnh đối diện trong một tam giác. Quan hệ giữa đường vuông góc và đường xiên",
+   "variant": false,
+   "prompt": "Cho $\\triangle MNP$ có $MN < MP < NP$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$\\widehat{M} < \\widehat{P} < \\widehat{N}$",
+    "$\\widehat{N} < \\widehat{P} < \\widehat{M}$",
+    "$\\widehat{P} < \\widehat{M} < \\widehat{N}$",
+    "$\\widehat{P} < \\widehat{N} < \\widehat{M}$"
+   ],
+   "answer": "D",
+   "solution": "Trong một tam giác, góc đối diện với cạnh lớn hơn là góc lớn hơn.\nTa có $MN < MP < NP$.\n- Cạnh $MN$ đối diện với góc $\\widehat{P}$.\n- Cạnh $MP$ đối diện với góc $\\widehat{N}$.\n- Cạnh $NP$ đối diện với góc $\\widehat{M}$.\nDo đó $\\widehat{P} < \\widehat{N} < \\widehat{M}$.",
+   "lesson": "g7/angles-and-opposite-sides",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ezszxz",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Hai túi I và II chứa các tấm thẻ được ghi số $5;6;7;8;9$. Từ mỗi túi, rút ngẫu nhiên một tấm thẻ. Biến cố “Hiệu hai số ghi trên hai tấm thẻ là số chẵn” là:",
+   "options": [
+    "Biến cố ngẫu nhiên.",
+    "Biến cố chắc chắn.",
+    "Biến cố không thể.",
+    "Biến cố đồng khả năng."
+   ],
+   "answer": "A",
+   "solution": "Hiệu hai số có thể là số chẵn (ví dụ $7 - 5 = 2$) hoặc số lẻ (ví dụ $6 - 5 = 1$). Do đó biến cố này có thể xảy ra hoặc không xảy ra tùy thuộc vào kết quả rút thẻ, nên đây là biến cố ngẫu nhiên.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ezszxz",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Một hình lăng trụ đứng có đáy là hình thoi cạnh $6\\text{cm}$ và diện tích xung quanh của hình lăng trụ là $192\\text{cm}^2$. Khi đó chiều cao của hình lăng trụ bằng:",
+   "options": [
+    "$12\\text{cm}$",
+    "$16\\text{cm}$",
+    "$8\\text{cm}$",
+    "$48\\text{cm}$"
+   ],
+   "answer": "C",
+   "solution": "Chu vi đáy của hình lăng trụ đứng (hình thoi cạnh $6\\text{cm}$) là:\n$C = 4 \\times 6 = 24\\text{ (cm)}$.\nChiều cao của hình lăng trụ là:\n$h = \\frac{S_{xq}}{C} = \\frac{192}{24} = 8\\text{ (cm)}$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ewh73p",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Hình chóp tam giác đều có mặt bên là hình gì?",
+   "options": [
+    "Tam giác cân",
+    "Tam giác đều",
+    "Hình chữ nhật",
+    "Hình vuông"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, hình chóp tam giác đều có các mặt bên là các tam giác cân bằng nhau có chung đỉnh.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "ewh73p",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Tứ giác",
+   "variant": false,
+   "prompt": "Tổng số đo các góc trong tứ giác bằng",
+   "options": [
+    "$90^\\circ$",
+    "$120^\\circ$",
+    "$180^\\circ$",
+    "$360^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Theo định lý tổng các góc trong một tứ giác, tổng số đo các góc bằng $360^\\circ$.",
+   "lesson": "g8/quadrilaterals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "6fkpx7",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Hệ phương trình nào dưới đây là hệ hai phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$\\begin{cases} x - y = 1 \\\\ x - 2y^2 = 0 \\end{cases}$",
+    "$\\begin{cases} -4x + 7y = -10 \\\\ 3x + 8y = -19 \\end{cases}$",
+    "$\\begin{cases} x + y^2 = 3 \\\\ -3x = 18 \\end{cases}$",
+    "$\\begin{cases} x + 3y = 2 \\\\ 31x^2 + 5y^2 = -1 \\end{cases}$"
+   ],
+   "answer": "B",
+   "solution": "Hệ hai phương trình bậc nhất hai ẩn là hệ có dạng $\\begin{cases} ax + by = c \\\\ a'x + b'y = c' \\end{cases}$ với $a^2 + b^2 \\neq 0$ và $a'^2 + b'^2 \\neq 0$. Do đó chỉ có hệ phương trình ở đáp án B là hệ hai phương trình bậc nhất hai ẩn.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "6fkpx7",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giá trị $x = 3$ là nghiệm của phương trình nào?",
+   "options": [
+    "$3x - 3 = 0$",
+    "$x^2 + 9 = 0$",
+    "$2x - 1 = 0$",
+    "$3x - 9 = 0$"
+   ],
+   "answer": "D",
+   "solution": "Thay $x = 3$ vào các phương trình:\n- $3 \\cdot 3 - 3 = 6 \\neq 0$.\n- $3^2 + 9 = 18 \\neq 0$.\n- $2 \\cdot 3 - 1 = 5 \\neq 0$.\n- $3 \\cdot 3 - 9 = 0$ (thỏa mãn).\nVậy $x = 3$ là nghiệm của phương trình $3x - 9 = 0$.",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "6fkpx7",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$, $AC = 4$, $BC = 5$ thì $\\sin B$ bằng",
+   "options": [
+    "$\\dfrac{5}{3}$",
+    "$\\dfrac{3}{4}$",
+    "$\\dfrac{4}{5}$",
+    "$\\dfrac{3}{5}$"
+   ],
+   "answer": "C",
+   "solution": "Trong tam giác $ABC$ vuông tại $A$, ta có: $\\sin B = \\dfrac{AC}{BC} = \\dfrac{4}{5}$.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "6fkpx7",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Giá trị của $\\tan 60^\\circ$ bằng bao nhiêu?",
+   "options": [
+    "$\\sqrt{3}$",
+    "$0$",
+    "$1$",
+    "$0,5$"
+   ],
+   "answer": "A",
+   "solution": "Theo bảng tỉ số lượng giác của các góc đặc biệt, $\\tan 60^\\circ = \\sqrt{3}$.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "6fkpx7",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Biến đổi phương trình $3x^2 - 2x - 5 = 0$ thành phương trình tích ta được:",
+   "options": [
+    "$(2x + 1)(x - 5) = 0$",
+    "$(x - 2)(x - 5) = 0$",
+    "$(x + 1)(3x - 5) = 0$",
+    "$(x - 1)(x + 5) = 0$"
+   ],
+   "answer": "C",
+   "solution": "Ta có:\n$3x^2 - 2x - 5 = 0$\n$\\Leftrightarrow 3x^2 + 3x - 5x - 5 = 0$\n$\\Leftrightarrow 3x(x + 1) - 5(x + 1) = 0$\n$\\Leftrightarrow (x + 1)(3x - 5) = 0$.",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "6fkpx7",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phương trình $\\dfrac{x+3}{x-1} + \\dfrac{x-2}{x} = 2$ là?",
+   "options": [
+    "$x \\neq 0; x \\neq 1$",
+    "$x = 0; x = 1$",
+    "$x \\neq 0$",
+    "$x \\neq 1$"
+   ],
+   "answer": "A",
+   "solution": "Điều kiện xác định của phương trình là các mẫu thức khác 0:\n$\\begin{cases} x - 1 \\neq 0 \\\\ x \\neq 0 \\end{cases} \\Leftrightarrow \\begin{cases} x \\neq 1 \\\\ x \\neq 0 \\end{cases}$.",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "6fkpx7",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Cho hệ phương trình $\\begin{cases} 12x - 3y = -6 \\\\ -5x = 5 \\end{cases}$, cặp số nào sau đây là nghiệm của HPT?",
+   "options": [
+    "$(-1; 2)$",
+    "$(-1; -2)$",
+    "$(1; 2)$",
+    "$(1; -2)$"
+   ],
+   "answer": "B",
+   "solution": "Từ phương trình thứ hai ta có: $-5x = 5 \\Leftrightarrow x = -1$.\nThay $x = -1$ vào phương trình thứ nhất:\n$12(-1) - 3y = -6 \\Leftrightarrow -12 - 3y = -6 \\Leftrightarrow -3y = 6 \\Leftrightarrow y = -2$.\nVậy hệ phương trình có nghiệm là $(-1; -2)$.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "6fkpx7",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Phương trình quy về phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Nghiệm của phương trình $\\dfrac{2}{x+2} = \\dfrac{3}{x-1}$ là:",
+   "options": [
+    "$x = -8$",
+    "$x = 8$",
+    "$x = 5$",
+    "$x = -2; x = 1$"
+   ],
+   "answer": "A",
+   "solution": "ĐKXĐ: $x \\neq -2; x \\neq 1$.\nPhương trình tương đương:\n$2(x - 1) = 3(x + 2)$\n$\\Leftrightarrow 2x - 2 = 3x + 6$\n$\\Leftrightarrow 3x - 2x = -2 - 6$\n$\\Leftrightarrow x = -8$ (thỏa mãn ĐKXĐ).",
+   "lesson": "g9/equations-reducible-to-linear",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "6fkpx7",
+   "type": "mc",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$ có $\\widehat{B} = 55^\\circ$, số đo góc $C$ bằng:",
+   "options": [
+    "$\\widehat{C} = 35^\\circ$",
+    "$\\widehat{C} = 45^\\circ$",
+    "$\\widehat{C} = 40^\\circ$",
+    "$\\widehat{C} = 50^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Trong tam giác $ABC$ vuông tại $A$, hai góc nhọn phụ nhau, do đó:\n$\\widehat{C} = 90^\\circ - \\widehat{B} = 90^\\circ - 55^\\circ = 35^\\circ$.",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "6fkpx7",
+   "type": "mc",
+   "anchor": "cau-19",
+   "title": "Câu 19",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Trong các phương trình sau phương trình nào là phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$2x - 3y = 5$",
+    "$x^2 + 2x - 1 = 0$",
+    "$0x + 0y = 6$",
+    "$2x^3 - 3 = 0$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình $2x - 3y = 5$ có dạng $ax + by = c$ với $a = 2 \\neq 0, b = -3 \\neq 0$ nên là phương trình bậc nhất hai ẩn.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "6fkpx7",
+   "type": "mc",
+   "anchor": "cau-20",
+   "title": "Câu 20",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Giá trị của biểu thức $\\sin^2 25^\\circ + \\cos^2 25^\\circ$ bằng bao nhiêu?",
+   "options": [
+    "$3$",
+    "$2$",
+    "$0$",
+    "$1$"
+   ],
+   "answer": "D",
+   "solution": "Với mọi góc nhọn $\\alpha$, ta luôn có hệ thức $\\sin^2 \\alpha + \\cos^2 \\alpha = 1$. Do đó $\\sin^2 25^\\circ + \\cos^2 25^\\circ = 1$.",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "NB"
    ]
   }
  ]
