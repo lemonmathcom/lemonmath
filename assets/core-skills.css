@@ -24,6 +24,7 @@
 .core12 [role=status]:not(:empty){padding:1rem;border-left:4px solid var(--link,#096256);margin:.7rem 0}
 .core12 svg{width:100%;max-width:22rem;display:block;height:auto}
 .core12 figure{margin:.5rem 0}
+.core12 figure rect{fill-opacity:.48;stroke-width:1.5}
 .core12 table{border-collapse:collapse;width:auto}
 .core12 :is(td,th){padding:.25rem .8rem;border:1px solid currentColor}
 .c-paper{display:none}
