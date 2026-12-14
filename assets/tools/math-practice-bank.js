@@ -21,7 +21,70 @@
     return selected;
   }
 
+  /* Step-by-step hints (14/12/2026): the worked solution already in the bank, cut into steps (paragraphs, list items,
+     line breaks, then sentences) and shown one at a time while practising. The hints stop before the first step that
+     gives the answer away (the key letter or the correct option for multiple choice, the number for a short answer,
+     a verdict for true/false, which is masked inside the step), so the full solution still waits for the review. */
+  const MAX_HINTS = 3;
+  const plain = (html) => String(html).replace(/<span class="tex"[^>]*>([\s\S]*?)<\/span>/g, ' $1 ').replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+  const squash = (s) => plain(s).replace(/[\s{}$\\]|\\,/g, '').replace(/,/g, '.').toLowerCase();
+
+  function splitSentences(inner) {
+    const keep = [];
+    const masked = inner.replace(/<span class="tex"[^>]*>[\s\S]*?<\/span>/g, (m) => '\u0000' + (keep.push(m) - 1) + '\u0001');
+    if (/</.test(masked)) return [inner];   // other markup inside: keep the paragraph whole rather than break it
+    return masked.split(/(?<=[.!?])\s+(?=[A-ZĐÀ-ỸÂÊÔƠƯĂ\u0000(“"]|[a-d]\)\s)/u)
+      .map((s) => s.replace(/\u0000(\d+)\u0001/g, (_, i) => keep[Number(i)]).trim()).filter(Boolean);
+  }
+
+  function solutionSteps(html) {
+    const steps = [];
+    const blocks = String(html || '').match(/<(p|li|h\d)\b[^>]*>[\s\S]*?<\/\1>|<(table|figure|div|svg|ol|ul)\b[\s\S]*?<\/\2>|[^<]+/g) || [];
+    for (const block of blocks) {
+      const m = /^<(p|li|h\d)\b[^>]*>([\s\S]*)<\/\1>$/.exec(block.trim());
+      if (!m) { if (block.trim()) steps.push(block.trim()); continue; }
+      for (const line of m[2].split(/<br\s*\/?>/i)) for (const s of splitSentences(line.trim())) steps.push(s);
+    }
+    return steps;
+  }
+
+  const VERDICT = /^([a-d]\)\s*)?(?:Đúng|Sai|True|False)(?![\p{L}\d])\s*(?:[:.,;–-]\s*)?(?:(?:vì|bởi vì|do|because|since)\s+)?/iu;
+  // a step that names one of the options (the key or a distractor) belongs to the answer, not to a hint
+  const NAMES_OPTION = /(?:câu|phương án|đáp án|chọn|lựa chọn|options?|answers?|choices?|choose)\s*\(?[A-D]\)?(?![\p{L}\d])|(?:^|[,;]\s)[A-D]\s+\p{Ll}/iu;
+  function revealing(item, step) {
+    const text = plain(step);
+    if (item.y === 'mc') {
+      if (NAMES_OPTION.test(text)) return true;
+      if (new RegExp('(?:^|[\\s(])' + item.k + '[.):]?\\s*(?:đúng|là đúng|is correct|is right)', 'u').test(text)) return true;
+      const option = squash(item.o[letters.indexOf(item.k)] || '');
+      return option.length >= 2 && squash(step).includes(option);
+    }
+    if (item.y === 'sa') {
+      const key = String(item.k).trim().replace(/−/g, '-');
+      const forms = [key, key.replace('.', ','), key.replace(',', '.'), key.replace(',', '{,}')];
+      return forms.some((f) => new RegExp('(?:^|[^\\d.,])' + f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\d])').test(text.replace(/\s/g, '')));
+    }
+    return false;
+  }
+
+  function hintSteps(item) {
+    if (!item || !item.e || !['mc', 'tf', 'sa'].includes(item.y)) return [];
+    let hints = [];
+    for (const step of solutionSteps(item.e)) {
+      if (revealing(item, step)) break;
+      hints.push(item.y === 'tf' ? step.replace(VERDICT, '$1') : step);
+    }
+    // the last working step before the answer usually holds the result itself: keep it for the review
+    if (item.y !== 'tf') hints.pop();
+    hints = hints.filter((h) => plain(h).replace(/^[a-d]\)\s*/, '').length >= 8);
+    if (hints.length > MAX_HINTS) hints.splice(MAX_HINTS - 1, hints.length, hints.slice(MAX_HINTS - 1).join(' '));
+    return hints;
+  }
+
   if (typeof module === 'object' && module.exports) {
+    selectQuestions.hintSteps = hintSteps;
+    selectQuestions.solutionSteps = solutionSteps;
     module.exports = selectQuestions;
     return;
   }
@@ -51,7 +114,10 @@
       decimal: 'Ví dụ 12, −3 hoặc 2,5.', T: 'Đúng', F: 'Sai',
       result: 'Kết quả luyện tập', score: 'Điểm', review: 'Lời giải từng câu',
       correct: 'Đúng', wrong: 'Sai', incomplete: 'Chưa hoàn thành', blank: 'Chưa trả lời',
-      yours: 'Bạn trả lời', key: 'Đáp án đúng', solution: 'Lời giải', more: 'Luyện tiếp', source: 'Nguồn'
+      yours: 'Bạn trả lời', key: 'Đáp án đúng', solution: 'Lời giải', more: 'Luyện tiếp', source: 'Nguồn',
+      hints: 'Gợi ý', hintNo: (n) => 'Gợi ý ' + n, hint: (n, total) => (n ? 'Gợi ý tiếp' : '💡 Xem gợi ý') + ' (' + (n + 1) + '/' + total + ')',
+      hintsDone: 'Bạn đã xem hết gợi ý. Thử tự làm tiếp nhé, lời giải đầy đủ có ở phần kết quả.',
+      hintsUsed: (n, total) => '💡 Bạn đã xem ' + n + '/' + total + ' gợi ý ở câu này.'
     } : {
       grade: 'Grade', pickGrade: 'Choose a grade', topic: 'Topic', allTopics: 'All topics',
       level: 'Difficulty', allLevels: 'All levels', levels: ['Recall', 'Understanding', 'Application', 'Advanced application'],
@@ -70,7 +136,10 @@
       decimal: 'For example, 12, −3 or 2.5.', T: 'True', F: 'False',
       result: 'Practice results', score: 'Score', review: 'Worked solutions',
       correct: 'Correct', wrong: 'Incorrect', incomplete: 'Unfinished', blank: 'Unanswered',
-      yours: 'Your answer', key: 'Correct answer', solution: 'Solution', more: 'Practise again', source: 'Source'
+      yours: 'Your answer', key: 'Correct answer', solution: 'Solution', more: 'Practise again', source: 'Source',
+      hints: 'Hints', hintNo: (n) => 'Hint ' + n, hint: (n, total) => (n ? 'Next hint' : '💡 Show a hint') + ' (' + (n + 1) + '/' + total + ')',
+      hintsDone: 'That was the last hint. Have a go now, and the full solution is waiting in your results.',
+      hintsUsed: (n, total) => '💡 You used ' + n + ' of ' + total + ' hints on this question.'
     };
     const bankUrl = new URL(url, root.location.href);
     const bankPage = new URL('../', bankUrl);
@@ -82,7 +151,7 @@
     if (linked.has('level')) settings.level = levels.includes(linked.get('level')) ? linked.get('level') : '';
     const cache = new Map();
     const fmt = new Intl.NumberFormat(ctx.vi ? 'vi' : 'en', { maximumFractionDigits: 2 });
-    let topics = new Map(), index, pool = [], questions = [], answers = [], previous = new Set(), current = 0, topicLoad = 0;
+    let topics = new Map(), index, pool = [], questions = [], answers = [], hints = [], hintsUsed = [], previous = new Set(), current = 0, topicLoad = 0;
 
     panel.innerHTML = `
       <form class="tl-panel" id="mpb-setup" novalidate>
@@ -248,6 +317,8 @@
           return { ...item, source: file !== 'base' && !item.m ? source[item.s] : '' };
         }));
         answers = questions.map((item) => item.y === 'tf' ? ['-', '-', '-', '-'] : '');
+        hints = questions.map(hintSteps);
+        hintsUsed = questions.map(() => 0);
         jump.replaceChildren(...questions.map((_, i) => {
           const button = document.createElement('button');
           button.type = 'button';
@@ -327,11 +398,29 @@
       current = i;
       const item = questions[i];
       $('heading').textContent = text.position(i + 1, questions.length);
-      render(question, '<div class="mpb-content">' + item.q + '</div>' + choices(item, answers[i]));
+      render(question, '<div class="mpb-content">' + item.q + '</div>' + choices(item, answers[i]) + '<div id="mpb-hint-box"></div>');
+      showHints();
       $('back').disabled = i === 0;
       $('next').disabled = i === questions.length - 1;
       syncProgress();
       focusQuestion();
+    }
+
+    // Hints are opened one at a time and stay open for this question; only the hint box redraws, so an answer being typed keeps its focus.
+    function showHints(focusLast) {
+      const box = $('hint-box'), list = hints[current], used = hintsUsed[current];
+      if (!box) return;
+      if (!list.length) { box.replaceChildren(); return; }
+      render(box, '<section class="mpb-hints" aria-label="' + text.hints + '">' +
+        (used ? '<ol class="mpb-hint-list">' + list.slice(0, used).map((html, n) => '<li tabindex="-1"><span class="mpb-hint-no">' + text.hintNo(n + 1) +
+          '</span><div class="mpb-content">' + html + '</div></li>').join('') + '</ol>' : '') +
+        (used < list.length ? '<button type="button" class="btn btn-outline btn-sm" id="mpb-hint">' + text.hint(used, list.length) + '</button>'
+          : '<p class="tl-help mpb-hint-done">' + text.hintsDone + '</p>') + '</section>');
+      if (focusLast) {
+        const last = box.querySelector('.mpb-hint-list li:last-child');
+        last?.focus({ preventScroll: true });
+        last?.scrollIntoView({ block: 'nearest' });
+      }
     }
 
     function focusQuestion() {
@@ -373,6 +462,7 @@
           ' <span class="mpb-mark mpb-' + marks[i] + '">' + text[marks[i]] + '</span></summary><div class="mpb-content">' + item.q + statements +
           '<div class="mpb-answer"><b>' + text.yours + '</b><div>' + reviewAnswer(item, answers[i]) + '</div></div>' +
           '<div class="mpb-answer"><b>' + text.key + '</b><div>' + reviewAnswer(item, item.k) + '</div></div>' +
+          (hintsUsed[i] ? '<p class="tl-help">' + text.hintsUsed(hintsUsed[i], hints[i].length) + '</p>' : '') +
           '<h4>' + text.solution + '</h4>' + item.e + source + '</div></details>';
       }).join(''));
       $('result-heading').focus({ preventScroll: true });
@@ -396,6 +486,11 @@
       else if (target.name?.startsWith('mpb-tf-')) answers[current][Number(target.name.slice(-1))] = target.value;
       else return;
       syncProgress();
+    };
+    question.onclick = ({ target }) => {
+      if (!target.closest('#mpb-hint')) return;
+      hintsUsed[current] = Math.min(hintsUsed[current] + 1, hints[current].length);
+      showHints(true);
     };
     $('back').onclick = () => showQuestion(current - 1);
     $('next').onclick = () => showQuestion(current + 1);

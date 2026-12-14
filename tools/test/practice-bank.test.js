@@ -54,3 +54,19 @@ test('uses generated questions only when the matching authored questions cannot 
   assert.deepEqual(draw(5, [3, 4]).map((id) => [2, 5].includes(id) ? 0 : id), [0, 0, 3, 1, 4]);
   assert.equal(new Set(draw(5)).size, pool.length);
 });
+
+test('cuts a worked solution into hints that stop before the answer', () => {
+  const { hintSteps, solutionSteps } = selectQuestions;
+  const tex = (s) => '<span class="tex">' + s + '</span>';
+  assert.deepEqual(solutionSteps('<p>First ' + tex('x=1.5') + '. Then b. Last.</p>'), ['First ' + tex('x=1.5') + '.', 'Then b.', 'Last.']);
+  const mc = { y: 'mc', k: 'C', o: ['1', '2', tex('16'), '4'], e: '<p>Diện tích đáy là ' + tex('4') + '. Chiều cao gấp đôi đáy. Thể tích là ' + tex('16') + '. Vậy chọn C.</p>' };
+  assert.deepEqual(hintSteps(mc), ['Diện tích đáy là ' + tex('4') + '.']);
+  const named = { ...mc, e: '<p>Look at the units first. Then compare both sides. Option B forgets the square.</p>' };
+  assert.deepEqual(hintSteps(named), ['Look at the units first.']);
+  const sa = { y: 'sa', k: '2,5', o: [], e: '<p>Set up the equation 2x = 5 carefully. Divide both sides by two. So x = 2,5.</p>' };
+  assert.deepEqual(hintSteps(sa), ['Set up the equation 2x = 5 carefully.']);
+  const tf = { y: 'tf', k: 'TF', o: [], e: '<p>a) Đúng: vì tổng hai góc bằng 90 độ. b) Sai vì cạnh huyền dài nhất.</p>' };
+  assert.deepEqual(hintSteps(tf), ['a) tổng hai góc bằng 90 độ.', 'b) cạnh huyền dài nhất.']);
+  assert.deepEqual(hintSteps({ y: 'mc', k: 'A', o: ['x'], e: '<p>Vậy chọn A.</p>' }), []);
+  assert.deepEqual(hintSteps({ y: 'mc', k: 'A', o: ['x'] }), []);
+});
