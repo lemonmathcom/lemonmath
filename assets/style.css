@@ -1973,3 +1973,4 @@ h1, h2, h3 { text-wrap: balance; } p, li { text-wrap: pretty; }
   :is(a.card, .gtile, .lesson-list a, .pager a, .btn, .review-card, .tl-home-tile, .par-list a):is(:hover, :active) { transform: none; }
 }
 @media print { .card, .gtile, .feat, .lesson-list a, .pager a, .box, .tool, .level, .gradehead, .paper-head, .fb, .off-hub, .fsvg, .btn { box-shadow: none !important; transform: none !important; } }
+.cards + .ws-link { margin-top: 18px; }   /* grade pages: print and share under the chapter list (14/12/2026) */
