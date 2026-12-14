@@ -193,7 +193,7 @@ The opening question has an answer: the volume of the gift box can be written as
 
 ## Practice
 
-Each exercise comes with what you need to know and hints for the steps. Try it yourself first, and open the solution only when you are stuck. Work slowly and steadily, and monomials will soon feel familiar.
+**A question to start with.** Which expressions contain terms joined by addition or subtraction?
 
 :::exercise
 Of the expressions $-3$, $x^2y$, $x-2y$, $\dfrac{5}{x}$, $\dfrac{2}{3}ab$, $y^3$, which are monomials?

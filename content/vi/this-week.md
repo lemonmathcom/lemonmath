@@ -3,7 +3,7 @@ title: Bài của tuần
 description: Chủ đề Lemonmath chia sẻ trong tuần này, kèm phiếu tự học in A4 và gợi ý kèm con. Cập nhật mỗi thứ Hai.
 ---
 
-**Tuần 14/12 – 20/12/2026: ôn tập cuối học kì 1.** Mỗi tuần Lemonmath chọn hai bài: một bài để phụ huynh kèm con tiểu học, một bài cho học sinh lớn tự ôn. Các video và bài đăng của Lemonmath trong tuần đều dẫn về hai bài này.
+**Tuần 14/12 – 20/12/2026, ôn cuối học kì 1.** Nếu đang kèm con tiểu học, bố mẹ có thể bắt đầu với bảng nhân 7. Học sinh lớn tự ôn có thể chuyển thẳng đến bài thứ hai. Các video và bài đăng trong tuần đều dẫn về hai bài này.
 
 ## Cho phụ huynh: bảng nhân 7, lớp 3
 

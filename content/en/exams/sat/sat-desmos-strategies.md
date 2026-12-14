@@ -14,6 +14,8 @@ type: guide
 
 On the digital SAT, every Math question allows a calculator, and Bluebook has the Desmos graphing calculator built in. Students who learned math in Vietnam are often very fast at algebra by hand, so they ignore Desmos. That costs them. Desmos does not replace your algebra, but it checks your work in seconds and rescues you when an equation is too messy. What you need to learn is when to open Desmos and when not to.
 
+Choose an equation you have solved by hand. Plot its two sides separately in Desmos. Do the horizontal coordinates of the intersections match your solutions?
+
 ## Five things Desmos does in seconds
 
 | Task | What you type | What you read |

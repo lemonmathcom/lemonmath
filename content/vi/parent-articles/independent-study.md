@@ -1,13 +1,15 @@
 ---
-title: Giúp con tự học Toán ở nhà: thói quen 15 phút mỗi ngày
-seotitle: Cách giúp con tự học Toán ở nhà hiệu quả mỗi ngày | Lemonmath
-description: Bốn bước Học, Luyện, Tự kiểm tra, Nhìn lại; lịch ôn sau 1, 3, 7 ngày; sổ lỗi sai và cách bố mẹ lùi dần để con tự học Toán, dựa trên nghiên cứu về cách học hiệu quả.
+title: Tự học Toán ở nhà khi con chỉ có 15 phút
+seotitle: Tự học Toán ở nhà khi con chỉ có 15 phút | Lemonmath
+description: Dành 5 phút học, 10 phút luyện và thêm 7 phút để kiểm tra, ghi lỗi nếu còn thời gian. Có lịch ôn sau 1, 3 và 7 ngày.
 slug: giup-con-tu-hoc-toan
 order: 7
 date: 2026-12-13
 ---
 
-Mục tiêu cuối cùng của việc kèm con không phải là bố mẹ ngồi cạnh con mãi, mà là đến một ngày con **tự học được**: biết mình cần học gì, tự luyện, tự kiểm tra và tự sửa. Đó là lí do Lemonmath chọn khẩu hiệu “Con tự học, bố mẹ đồng hành, thầy cô dẫn lối”.
+Tối nay con có 15 phút? Chọn một ví dụ, thử tự làm trong 5 phút rồi dành 10 phút luyện thêm. Trước khi gấp vở, đánh dấu câu còn phân vân để lần sau mở ra là thấy.
+
+Nếu còn thời gian, dành thêm 5 phút làm bài kiểm tra ngắn và 2 phút ghi lại một chỗ cần sửa. Một dòng như “Mình đọc sót chữ *không* trong câu hỏi” sẽ nhắc con lần sau phải nhìn lại chữ nào. Nếu đã hết giờ, bắt đầu buổi sau bằng chính câu đã đánh dấu.
 
 ## Cách học nào thật sự hiệu quả?
 
@@ -17,18 +19,18 @@ Dunlosky và cộng sự (2013) xem xét hàng trăm nghiên cứu về 10 cách
 - **Hiệu quả vừa:** học xen kẽ nhiều dạng bài, tự giải thích vì sao từng bước đúng.
 - **Ít hiệu quả:** đọc lại, tô đậm, gạch chân, tóm tắt. Đây lại là những cách học sinh dùng nhiều nhất.
 
-Nói ngắn gọn: **nhớ lại khó hơn đọc lại, nhưng chính cái khó đó làm kiến thức ở lại lâu**.
+Thử che lời giải và viết lại bước đầu tiên. Nếu chưa nhớ, mở đúng dòng cần xem, rồi che lại và thử tiếp.
 
-## Bốn bước cho mỗi buổi tự học
+## Bốn bước trong 22 phút nếu làm liền một lượt
 
 1. **Học (5 phút).** Đọc tình huống mở đầu và ví dụ mẫu của bài. Che lời giải, thử tự làm ví dụ trước khi xem.
-2. **Luyện (10 phút).** Làm bài tập trên phiếu in, không nhìn lời giải ([vì sao nên học trên giấy](/vi/hoc-tren-giay/)).
-3. **Tự kiểm tra (5 phút).** Làm bài kiểm tra mini cuối bài, đọc nhận xét và lời giải từng câu.
+2. **Luyện (10 phút).** Làm bài tập trên phiếu in không nhìn lời giải ([vì sao nên học trên giấy](/vi/hoc-tren-giay/)).
+3. **Tự kiểm tra (5 phút).** Làm bài kiểm tra mini và đọc kỹ lời giải từng câu.
 4. **Nhìn lại (2 phút).** Ghi câu sai vào sổ lỗi, kèm một dòng “mình sai vì…”.
 
 ## Lịch ôn 1 – 3 – 7
 
-Quên là chuyện tự nhiên. Ôn lại đúng lúc sắp quên thì nhớ lâu hơn nhiều so với ôn dồn. Gợi ý đơn giản:
+Bạn có thể thử lịch dưới đây và điều chỉnh theo những câu con còn vướng.
 
 - Học bài hôm nay.
 - **1 ngày sau:** làm lại các câu sai.
@@ -37,13 +39,13 @@ Quên là chuyện tự nhiên. Ôn lại đúng lúc sắp quên thì nhớ lâ
 
 Trang [Hành trình học](/vi/hanh-trinh/) tự nhắc bài nào đến hạn ôn (bài dưới 6,5 điểm ôn lại sau 1, 3 và 7 ngày) và gợi ý tối đa ba việc nên làm hôm nay, nên con không phải tự nhớ lịch.
 
-## Sổ lỗi sai: món quà con tự tặng mình
+## Ghi thế nào để lần sau biết chỗ sửa?
 
-Một cuốn vở mỏng, mỗi trang một lỗi: chép lại câu sai, viết lời giải đúng, và quan trọng nhất là **một câu giải thích vì sao sai**: “quên đổi dấu khi chuyển vế”, “đọc thiếu chữ không”. Trước bài kiểm tra, đọc sổ lỗi có ích hơn đọc lại cả quyển sách.
+Lấy một trang vở ghi phép tính, khoanh đúng chỗ nhầm và viết cách sửa bên cạnh. Nếu hôm nay con quên đổi dấu, lần sau hãy để con kiểm tra dấu trước khi xem đáp số.
 
 ## Bố mẹ lùi dần từng bước
 
-Hill và Tyson (2009) thấy ở tuổi THCS, điều giúp con học tốt nhất không phải là bố mẹ kèm từng bài, mà là bố mẹ trò chuyện về giá trị của việc học và **bàn với con về cách học**. Có thể chia thành ba giai đoạn:
+Hill và Tyson (2009) ghi nhận mối liên hệ giữa kết quả học ở bậc THCS với việc bố mẹ trò chuyện cùng con về giá trị và cách học. Bạn có thể thử nhường dần việc lập kế hoạch cho con theo gợi ý dưới đây.
 
 | Giai đoạn | Bố mẹ làm gì | Con làm gì |
 |---|---|---|
@@ -57,7 +59,7 @@ Mỗi khi con tự làm được một việc, bố mẹ nhường hẳn việc 
 
 - Đặt điện thoại ở phòng khác trong giờ học.
 - Tải bài về máy để học không cần mạng ([Học offline](/vi/hoc-offline/)) nếu con hay “tiện tay” mở mạng xã hội.
-- Dùng đồng hồ hẹn giờ: học 20 phút, nghỉ 5 phút.
+- Dùng đồng hồ hẹn giờ theo nhịp học 20 phút và nghỉ 5 phút.
 
 ## Nguồn tham khảo
 

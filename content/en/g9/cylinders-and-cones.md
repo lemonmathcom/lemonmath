@@ -239,6 +239,8 @@ Back to the opening questions: the tank, the hat and the sand pile can all be wo
 
 Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.
 
+**A question to start with.** When you unroll the cylinder, which dimension equals the base circumference?
+
 :::exercise
 A cylinder has base radius $3$ cm and height $10$ cm. Find its curved surface area and volume (give your answers to 2 decimal places).
 

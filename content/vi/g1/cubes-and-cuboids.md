@@ -105,9 +105,9 @@ Vậy em có $8$ khối.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm hình phẳng với hình khối.** Chỗ này nhiều bạn hay nhầm. Sai: hình vuông vẽ trên giấy là khối lập phương. Vì sao sai: hình vuông là hình phẳng, em không cầm nắm được như một khối. Đúng: hình vuông là hình phẳng; xúc xắc là khối lập phương.
-- **Nhầm khối hộp chữ nhật với khối lập phương.** Sai: hộp phấn là khối lập phương vì có $6$ mặt. Vì sao sai: hai khối đều có $6$ mặt, nhưng mặt của hộp phấn là hình chữ nhật, không phải hình vuông bằng nhau. Đúng: hộp phấn là khối hộp chữ nhật.
-- **Đếm thiếu mặt.** Sai: khối lập phương có $4$ mặt. Vì sao sai: em quên mặt trên và mặt dưới. Đếm có thứ tự sẽ giúp em không bỏ sót. Đúng: có $6$ mặt.
+- **Nhầm hình phẳng với hình khối.** **Dòng sai** hình vuông vẽ trên giấy là khối lập phương. **Vì sao?** Hình vuông là hình phẳng, em không cầm nắm được như một khối. **Sửa lại** Hình vuông là hình phẳng; xúc xắc là khối lập phương.
+- **Nhầm khối hộp chữ nhật với khối lập phương.** **Dòng sai** hộp phấn là khối lập phương vì có $6$ mặt. **Vì sao?** Hai khối đều có $6$ mặt, nhưng mặt của hộp phấn là hình chữ nhật, không phải hình vuông bằng nhau. **Sửa lại** Hộp phấn là khối hộp chữ nhật.
+- **Đếm thiếu mặt.** **Dòng sai** khối lập phương có $4$ mặt. **Vì sao?** Em quên mặt trên và mặt dưới. Đếm có thứ tự sẽ giúp em không bỏ sót. **Sửa lại** Có $6$ mặt.
 :::
 
 ## Thuật ngữ
@@ -131,7 +131,7 @@ Quay lại câu hỏi đầu bài: viên xúc xắc là khối lập phương, h
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và một gợi ý để em bắt đầu. Em thử tự làm trước, chưa ra thì xem gợi ý, rồi mới mở lời giải. Làm chậm một chút cũng không sao.
+**Gợi ý cho bài đầu.** Em có thể đặt con xúc xắc đứng trên những mặt nào?
 
 :::exercise
 Quả xúc xắc có dạng khối gì?

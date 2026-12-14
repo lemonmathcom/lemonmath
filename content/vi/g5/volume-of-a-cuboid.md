@@ -108,9 +108,9 @@ Vậy chiều cao hình hộp là $3$ cm.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cộng thay vì nhân.** Sai: $4+3+2=9$. Vì sao sai: các lớp khối giống hệt nhau chồng lên nhau, nên ta phải nhân chứ không cộng. Đúng: $4\times3\times2=24$.
-- **Không đổi về cùng đơn vị.** Sai: dài $2$ dm, rộng $15$ cm, cao $10$ cm, rồi tính $2\times15\times10=300$. Vì sao sai: $2$ dm và $15$ cm không cùng đơn vị, nên nhân thẳng với nhau thì không có nghĩa. Đúng: $20\times15\times10=3000$ (cm³).
-- **Nhầm cm² với cm³.** Sai: "Thể tích là $24$ cm²". Vì sao sai: thể tích đếm các khối nên dùng đơn vị khối. Đúng: "$24$ cm³".
+- **Cộng thay vì nhân.** **Dòng sai** $4+3+2=9$. **Vì sao?** Các lớp khối giống hệt nhau chồng lên nhau, nên ta phải nhân chứ không cộng. **Sửa lại** $4\times3\times2=24$.
+- **Không đổi về cùng đơn vị.** **Dòng sai** dài $2$ dm, rộng $15$ cm, cao $10$ cm, rồi tính $2\times15\times10=300$. **Vì sao?** $2$ dm và $15$ cm không cùng đơn vị, nên nhân thẳng với nhau thì không có nghĩa. **Sửa lại** $20\times15\times10=3000$ (cm³).
+- **Nhầm cm² với cm³.** **Dòng sai** "Thể tích là $24$ cm²". **Vì sao?** Thể tích đếm các khối nên dùng đơn vị khối. **Sửa lại** "$24$ cm³".
 :::
 
 ## Thuật ngữ
@@ -138,7 +138,7 @@ Quay lại câu hỏi của Mai: chỉ cần nhân ba kích thước của hộp
 
 ## Luyện tập
 
-Mỗi bài có phần nhắc kiến thức và gợi ý để em bắt đầu. Em cứ thử tự làm trước, làm sai cũng không sao, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Diện tích đáy cần nhân với kích thước nào để được thể tích?
 
 :::exercise
 Tính thể tích hình hộp chữ nhật dài $7$ cm, rộng $3$ cm, cao $4$ cm.

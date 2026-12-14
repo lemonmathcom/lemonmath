@@ -174,8 +174,8 @@ So the pumping station is at the point $(4, 0)$.
 :::
 
 :::warning Common mistakes
-- **Mixing up the normal and direction vectors.** Wrong: the line through $M(1, 2)$ with $\vec{u}=(2, 3)$ written as $2(x-1)+3(y-2)=0$. Why it is wrong: the coefficients of $x$ and $y$ in the general form are the coordinates of a **normal** vector. Right: use $\vec{n}=(3, -2)$ to get $3x-2y+1=0$.
-- **The wrong sign of the gradient.** Wrong: $2x+3y-6=0$ has $k=\dfrac23$. Why it is wrong: solving for $y$ gives $y=-\dfrac23x+2$. Right: $k=-\dfrac{A}{B}=-\dfrac23$.
+- **Mixing up the normal and direction vectors.** **Incorrect** the line through $M(1, 2)$ with $\vec{u}=(2, 3)$ written as $2(x-1)+3(y-2)=0$. **Why?** The coefficients of $x$ and $y$ in the general form are the coordinates of a **normal** vector. **Correction** Use $\vec{n}=(3, -2)$ to get $3x-2y+1=0$.
+- **The wrong sign of the gradient.** **Incorrect** $2x+3y-6=0$ has $k=\dfrac23$. **Why?** Solving for $y$ gives $y=-\dfrac23x+2$. **Correction** $k=-\dfrac{A}{B}=-\dfrac23$.
 - **Dividing by $B=0$.** The line $x-4=0$ has $B=0$; it is parallel to the $y$-axis and has no gradient. Do not try to write it as $y=kx+m$.
 :::
 
@@ -204,7 +204,7 @@ If you remember only one thing, remember the robot: a point and a direction are 
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution.
+**A question to start with.** Which coefficients come from the normal vector?
 
 :::exercise
 Write the general equation of the line through $A(2, 1)$ with normal vector $\vec{n}=(1, -3)$.

@@ -117,9 +117,9 @@ Mảnh đất hình tam giác $ABC$ có $AB=12$ m, $AC=18$ m, $BC=20$ m. Lối �
 :::
 
 :::warning Những sai lầm thường gặp
-- **Viết ngược tỉ số.** Sai: $\dfrac{DB}{DC}=\dfrac{AC}{AB}$. Lí do sai: với $AB=6$, $AC=9$ thì $DB$ sẽ lớn hơn $DC$, trong khi $AB<AC$ phải cho $DB<DC$. Đúng: $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
-- **So sánh một đoạn với cả cạnh $BC$.** Sai: $\dfrac{DB}{BC}=\dfrac{AB}{AC}$. Lí do sai: tỉ số này so sánh $DB$ với $BC=DB+DC$, không phải với $DC$. Đúng: $\dfrac{DB}{BC}=\dfrac{AB}{AB+AC}$.
-- **Cho rằng $D$ là trung điểm của $BC$.** Sai: "$AD$ là phân giác nên $DB=DC$". Lí do sai: điều này chỉ đúng khi $AB=AC$. Đúng: $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
+- **Viết ngược tỉ số.** **Dòng sai** $\dfrac{DB}{DC}=\dfrac{AC}{AB}$. **Vì sao?** Với $AB=6$, $AC=9$ thì $DB$ sẽ lớn hơn $DC$, trong khi $AB<AC$ phải cho $DB<DC$. **Sửa lại** $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
+- **So sánh một đoạn với cả cạnh $BC$.** **Dòng sai** $\dfrac{DB}{BC}=\dfrac{AB}{AC}$. **Vì sao?** Tỉ số này so sánh $DB$ với $BC=DB+DC$, không phải với $DC$. **Sửa lại** $\dfrac{DB}{BC}=\dfrac{AB}{AB+AC}$.
+- **Cho rằng $D$ là trung điểm của $BC$.** **Dòng sai** "$AD$ là phân giác nên $DB=DC$". **Vì sao?** Điều này chỉ đúng khi $AB=AC$. **Sửa lại** $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
 :::
 
 **Kết nối.** Bài này dựa trên khái niệm đường phân giác, diện tích tam giác và định lí Thalès mà bạn đã học. Nó chuẩn bị cho bài [hai tam giác đồng dạng](lesson:similar-triangles), nơi các tỉ số độ dài tương ứng trở thành công cụ chính.
@@ -148,7 +148,7 @@ Mảnh đất hình tam giác $ABC$ có $AB=12$ m, $AC=18$ m, $BC=20$ m. Lối �
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai đoạn trên cạnh đối diện tương ứng với hai cạnh nào kề góc được chia?
 
 :::exercise
 Cho tam giác $ABC$ có $AB=4$, $AC=6$. Đường phân giác $AD$ ($D\in BC$) có $DB=2$. Tính $DC$.

@@ -120,6 +120,8 @@ Vậy ngày dài nhất có $15{,}0$ giờ ánh sáng, $6$ tháng sau đầu nă
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Hai gói chênh nhau bao nhiêu tiền và bao nhiêu dữ liệu?
+
 :::exercise
 Một gói cước điện thoại giá $25$ đô la cho $2$ GB dữ liệu và $37$ đô la cho $6$ GB. Giả sử mô hình bậc nhất, viết chi phí $C$ theo dung lượng $g$ (GB), và diễn giải hệ số góc.
 

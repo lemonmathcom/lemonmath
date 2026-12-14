@@ -153,9 +153,9 @@ So the $5$ numbers are $99\,999$; $100\,000$; $100\,001$; $100\,002$; $100\,003$
 **Connection.** The sequence of natural numbers contains all the numbers you have used to count, read, write and compare. Rounding is a way of choosing the nearest round number in this sequence.
 
 :::warning Mistakes to watch out for
-- **Looking at the wrong digit.** Wrong: rounding $2\,467\,891$ to the nearest hundred thousand gives $2\,400\,000$. Why it is wrong: the hundred-thousands digit $4$ was looked at, but the ten-thousands digit $6$ should be looked at. Right: $2\,500\,000$.
-- **Forgetting to change the digits on the right to $0$.** Wrong: rounding $468\,395$ to the nearest ten thousand gives $470\,395$. Why it is wrong: the digits to the right of the rounding place must become $0$. Right: $470\,000$.
-- **Saying there is a largest natural number.** Wrong: the largest natural number is $999\,999\,999$. Why it is wrong: adding $1$ to it gives a larger number. Right: there is no largest natural number.
+- **Looking at the wrong digit.** **Incorrect** rounding $2\,467\,891$ to the nearest hundred thousand gives $2\,400\,000$. **Why?** The hundred-thousands digit $4$ was looked at, but the ten-thousands digit $6$ should be looked at. **Correction** $2\,500\,000$.
+- **Forgetting to change the digits on the right to $0$.** **Incorrect** rounding $468\,395$ to the nearest ten thousand gives $470\,395$. **Why?** The digits to the right of the rounding place must become $0$. **Correction** $470\,000$.
+- **Saying there is a largest natural number.** **Incorrect** the largest natural number is $999\,999\,999$. **Why?** Adding $1$ to it gives a larger number. **Correction** There is no largest natural number.
 :::
 
 ## Key terms
@@ -182,7 +182,7 @@ So the $5$ numbers are $99\,999$; $100\,000$; $100\,001$; $100\,002$; $100\,003$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which digit sits just to the right of the hundred thousands?
 
 :::exercise
 Round $5\,683\,200$ to the nearest hundred thousand.

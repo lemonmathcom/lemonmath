@@ -151,9 +151,9 @@ So the four bars of one cell are $100$ cm long altogether.
 :::
 
 :::warning Mistakes to watch out for
-- **Thinking a parallelogram has four equal sides.** Wrong: "In the parallelogram $ABCD$, $AB=6$ cm, so $AD=6$ cm." Why it is wrong: only opposite sides are equal; adjacent sides can differ. Right: $DC=AB=6$ cm, but $AD$ must be given in the problem.
-- **Forgetting to multiply by $2$.** Wrong: the perimeter of a parallelogram with sides $6$ cm and $5$ cm is $6+5=11$ (cm). Why it is wrong: $6+5$ is only half the perimeter. Right: $(6+5)\times2=22$ (cm).
-- **Thinking a rhombus must stand upright like a diamond.** Wrong: "This shape lies flat, so it is not a rhombus." Why it is wrong: a rhombus is recognised by its four equal sides, however it is placed. Right: measure the four sides; if they are equal, it is a rhombus.
+- **Thinking a parallelogram has four equal sides.** **Incorrect** "In the parallelogram $ABCD$, $AB=6$ cm, so $AD=6$ cm." **Why?** Only opposite sides are equal; adjacent sides can differ. **Correction** $DC=AB=6$ cm, but $AD$ must be given in the problem.
+- **Forgetting to multiply by $2$.** **Incorrect** the perimeter of a parallelogram with sides $6$ cm and $5$ cm is $6+5=11$ (cm). **Why?** $6+5$ is only half the perimeter. **Correction** $(6+5)\times2=22$ (cm).
+- **Thinking a rhombus must stand upright like a diamond.** **Incorrect** "This shape lies flat, so it is not a rhombus." **Why?** a rhombus is recognised by its four equal sides, however it is placed. **Correction** Measure the four sides; if they are equal, it is a rhombus.
 :::
 
 ## Key terms
@@ -178,7 +178,7 @@ So the four bars of one cell are $100$ cm long altogether.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which side is opposite the first side given?
 
 :::exercise
 In the parallelogram $EFGH$, $EF=8$ cm and $FG=3$ cm. Find $GH$ and $HE$.

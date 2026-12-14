@@ -6,7 +6,7 @@ description: Help your child with maths for 15 minutes a day. Pick a lesson for 
 ## Fifteen minutes a day
 
 1. **Pick the lesson.** Open your child's grade at the top of this page and find the lesson that matches what they are doing at school.
-2. **Read it together for 5 minutes.** Each lesson starts with an everyday situation, then explains the idea step by step. Ask your child: "Can you explain it back to me?"
+2. **Read together for 5 minutes.** Read the question, then let your child retell it. If they pause at a number, try asking “What does this number tell us?”
 3. **Print the self-study sheet and let them work alone for 10 minutes.** The **Print a self-study sheet** button sits at the top of every lesson. Your child works without looking at the solutions, then checks the answers at the end of the sheet.
 4. **Redo it after 1, 3 and 7 days.** The sheet has boxes for this. Spaced practice helps children remember far longer than rereading ([why learn on paper](../learn-on-paper/)).
 
@@ -24,7 +24,7 @@ You do not need to mark anything. Sit with your child for five minutes, ask them
 
 The [My learning journey](../my-progress/) page shows what your child should learn next, which lessons are due for review, their scores over time, and which kinds of questions they handle well or still find hard. On the device your child uses, just open the page.
 
-To follow along from your device, save the journey on your child's device with a learning code. Then open **Work from your parents** and create a **parent code**. Enter it on the family learning dashboard. Each child has their own code. They can replace the code or stop sharing from My learning journey.
+To follow from your device, save the journey on your child's device with a learning code. Open **Work from your parents**, create a **parent code**, and enter it on the family learning dashboard. Each child has a unique code. Sharing can be stopped or the code replaced from My learning journey.
 
 In **Assign work**, choose a child and select **Existing lesson**, **Worksheet** or **Timed test**. For a worksheet or test, choose the grade, topic and difficulty. Select questions individually or let Lemonmath choose at random. Select **Preview** to check the recipient, questions and due date. You can print the preview or go back and edit before assigning it. Your child opens **My learning journey** to complete the work and receive a score.
 
@@ -46,7 +46,7 @@ In **Mistakes recurring across weeks**, select individual questions, then choose
 
 If a teacher assigns work through Lemonmath, your child can open **Share class results** in My learning journey. They enter their student code or paste their personal results link, then enter their 4-digit PIN and agree to share. You can see test scores, homework completion and overdue work under **Class results**. Your child can unlink a class at any time.
 
-Detailed class answers follow the teacher’s release time and are available while the class retains the submission.
+Detailed class answers follow the teacher's release schedule while the class retains the submission.
 
 ## Start a family study group
 
@@ -64,6 +64,6 @@ ChatGPT or Gemini can do every homework problem in seconds. A 2025 study of near
 
 ## Questions parents ask
 
-**My child follows a different curriculum. Is it still useful?** Yes. The maths is the same everywhere; use the grade pages to find the topic your child is studying. Grade numbers follow Vietnam's system, where grade 1 starts at age 6.
+**My child follows a different curriculum. Is it still useful?** Yes. The mathematics is universal. Use grade pages to locate your child's current topic. Grade numbers follow Vietnam's system, where Grade 1 begins at age 6.
 
-**Can my child learn in Vietnamese and English?** Yes. Every lesson has both versions and a **Key terms** list linking the English and Vietnamese words.
+**Can my child learn in Vietnamese and English?** Yes. Every lesson offers both versions alongside a **Key terms** list bridging English and Vietnamese vocabulary.

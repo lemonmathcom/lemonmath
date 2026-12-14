@@ -120,9 +120,9 @@ So $a^2+b^2\ge2ab$ for all $a$, $b$; equality holds when $a-b=0$, that is $a=b$.
 :::
 
 :::warning Common mistakes
-- **Forgetting to reverse when multiplying by a negative number.** Wrong: $a<b\Rightarrow -3a<-3b$. Why it is wrong: multiplying by $-3<0$ reverses the sign. Right: $-3a>-3b$.
-- **Squaring both sides.** Wrong: $a<b\Rightarrow a^2<b^2$. Why it is wrong: $-3<1$ but $9>1$. Right: you may only square when both sides are known to be non-negative (see exercise 8).
-- **Subtracting one inequality from another.** Wrong: $5>1$ and $4>0$, so $5-4>1-0$. Why it is wrong: $1>1$ is false. Right: only add (or subtract) **the same number** on both sides.
+- **Forgetting to reverse when multiplying by a negative number.** **Incorrect** $a<b\Rightarrow -3a<-3b$. **Why?** Multiplying by $-3<0$ reverses the sign. **Correction** $-3a>-3b$.
+- **Squaring both sides.** **Incorrect** $a<b\Rightarrow a^2<b^2$. **Why?** $-3<1$ but $9>1$. **Correction** You may only square when both sides are known to be non-negative (see exercise 8).
+- **Subtracting one inequality from another.** **Incorrect** $5>1$ and $4>0$, so $5-4>1-0$. **Why?** $1>1$ is false. **Correction** Only add (or subtract) **the same number** on both sides.
 
 The first one is where most people slip. Each time you multiply or divide both sides by a number, pause for a second and ask: is this number negative or positive?
 :::
@@ -152,7 +152,7 @@ Back to the question at the start: multiplying both sides by a negative number r
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which words allow equality in this situation?
 
 :::exercise
 Write an inequality to describe each of the following situations:

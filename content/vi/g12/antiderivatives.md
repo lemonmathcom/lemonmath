@@ -179,10 +179,10 @@ Vậy xe đi thêm $40$ m, chỉ bằng một nửa con số $80$ m đoán lúc 
 :::
 
 :::warning Những sai lầm thường gặp
-- **Dùng công thức luỹ thừa cho $\dfrac1x$.** Sai: $\displaystyle\int x^{-1}dx=\frac{x^0}{0}+C$. Lí do sai: công thức $\dfrac{x^{\alpha+1}}{\alpha+1}$ chỉ dùng khi $\alpha\neq-1$. Đúng: $\displaystyle\int\frac1x\,dx=\ln\lvert x\rvert+C$.
-- **Sai dấu với $\sin x$.** Sai: $\displaystyle\int\sin x\,dx=\cos x+C$. Lí do sai: $(\cos x)'=-\sin x$. Đúng: $\displaystyle\int\sin x\,dx=-\cos x+C$.
-- **Tách nguyên hàm của một tích.** Sai: $\displaystyle\int x\cdot x\,dx=\frac{x^2}{2}\cdot\frac{x^2}{2}+C$. Lí do sai: không có quy tắc "nguyên hàm của tích bằng tích các nguyên hàm"; lấy đạo hàm vế phải được $x^3\neq x^2$. Đúng: $\displaystyle\int x^2\,dx=\frac{x^3}{3}+C$.
-- **Coi $e^0=0$ khi tìm $C$.** Sai: $F(x)=e^x+2x^2+C$, $F(0)=5$ nên $C=5$. Lí do sai: $e^0=1$. Đúng: $1+C=5$, $C=4$.
+- **Dùng công thức luỹ thừa cho $\dfrac1x$.** **Dòng sai** $\displaystyle\int x^{-1}dx=\frac{x^0}{0}+C$. **Vì sao?** Công thức $\dfrac{x^{\alpha+1}}{\alpha+1}$ chỉ dùng khi $\alpha\neq-1$. **Sửa lại** $\displaystyle\int\frac1x\,dx=\ln\lvert x\rvert+C$.
+- **Sai dấu với $\sin x$.** **Dòng sai** $\displaystyle\int\sin x\,dx=\cos x+C$. **Vì sao?** $(\cos x)'=-\sin x$. **Sửa lại** $\displaystyle\int\sin x\,dx=-\cos x+C$.
+- **Tách nguyên hàm của một tích.** **Dòng sai** $\displaystyle\int x\cdot x\,dx=\frac{x^2}{2}\cdot\frac{x^2}{2}+C$. **Vì sao?** Không có quy tắc "nguyên hàm của tích bằng tích các nguyên hàm"; lấy đạo hàm vế phải được $x^3\neq x^2$. **Sửa lại** $\displaystyle\int x^2\,dx=\frac{x^3}{3}+C$.
+- **Coi $e^0=0$ khi tìm $C$.** **Dòng sai** $F(x)=e^x+2x^2+C$, $F(0)=5$ nên $C=5$. **Vì sao?** $e^0=1$. **Sửa lại** $1+C=5$, $C=4$.
 
 Lỗi thứ hai và lỗi thứ ba rất hay gặp khi làm vội. Cách chống nhầm đơn giản nhất: làm xong, bạn lấy đạo hàm kết quả xem có ra hàm ban đầu không.
 :::
@@ -213,7 +213,7 @@ Quay lại chiếc ô tô: quãng đường xe đi thêm là một nguyên hàm 
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Lấy đạo hàm của kết quả phải thu lại biểu thức nào?
 
 :::exercise
 Tìm $\displaystyle\int(4x^3-6x+7)\,dx$.

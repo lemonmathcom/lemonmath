@@ -138,6 +138,8 @@ When a rate is given by a formula on a calculator part, write the integral with 
 
 ## Similar exercises
 
+**A question to start with.** Which end of each interval sets the rectangle’s height?
+
 :::exercise Free response
 For $f(x)=x^2$ on $[0,3]$, compute the left and right Riemann sums with three equal subintervals, and compare them with the exact value of $\displaystyle\int_0^3x^2\,dx$.
 

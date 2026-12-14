@@ -1,24 +1,36 @@
 ---
-title: Helping with maths homework: what to ask instead of explaining
-seotitle: How to help with maths homework without the stress | Lemonmath
-description: Help with maths homework so your child does the thinking: the parent's role, 10 questions to ask when they're stuck, what to avoid, and what research says about homework help.
+title: When should I give a hint and when should I show a step?
+seotitle: When should I give a hint and when should I show a step? | Lemonmath
+description: Try sharing cakes equally. Choose from ten prompts to suit the point where your child stopped, or show a smaller example together.
 slug: helping-with-maths-homework
 order: 4
 date: 2026-12-13
 ---
 
-Seven in the evening, maths book open, and a call from the next room: "Mum, how do I do this one?" This is where many evenings turn tense. You explain, your child doesn't follow, you explain louder… There is another way: **you ask the questions, your child does the solving**.
+“Mum, how do I do this one?”
+
+Pull up a chair and leave the pencil in your child’s hand. “Can you show me how far you got?”
+
+Suppose the question says, “Share 12 cakes equally between 3 plates. How many cakes go on each plate?”
+
+**If your child has written $12 \div 3$ and stopped**, try asking, “How many cakes would we use if we put three on each plate?” That uses nine cakes. Let your child decide where the last three go.
+
+**If ‘equally’ is the tricky word**, a smaller example might help. Take six bottle tops and three plates. Put one top on each plate and go round once more. Count the tops on each plate together. Now hand over twelve tops and let your child try the original question.
+
+When you hear “four”, ask, “How can we check we used all twelve?” Counting, adding $4+4+4$ and multiplying $4 \times 3$ are all ways to check.
+
+If your child can share the tops but can’t write the calculation yet, jot that down. Tomorrow you can start with the plates.
 
 ## What research says about parents helping with homework
 
-The surprising answer: more help is not always better.
+Two questions are worth separating. How often do you sit down together? What do you do while you’re there?
 
 - Combining 50 studies of more than 50,000 middle-school students, Hill and Tyson (2009) found **homework help had mixed results**: some children found it useful, others felt pressured, less independent, or confused when the parent's method differed from the teacher's. What linked most strongly to achievement at this age was parents **talking about the value of learning**, connecting school to future careers and **discussing how to study**.
 - With 438 first and second graders, Maloney and colleagues (2015) found that children of maths-anxious parents learned less maths over the year and became more anxious themselves, but **only when those parents helped with maths homework often**.
 
-The message is not "don't help" but **help the right way**: calmly, with questions, leaving the thinking to your child.
+Those studies describe groups of children. For your own child, watch what happens after a hint. Can they take the next step on their own?
 
-## Your role: coach, not player
+## Before opening the solution
 
 1. **Set up the place and time.** A clear desk, phones away, a regular time.
 2. **Ask so your child can get unstuck.** Use the questions below.
@@ -46,7 +58,7 @@ The message is not "don't help" but **help the right way**: calmly, with questio
 9. "Put your answer back into the problem to check."
 10. "Teach it to me as if you were the teacher."
 
-Question 10 works wonders: explaining to someone else, your child spots the part they haven't understood yet.
+Pick just one question that fits. If your child pauses halfway through an explanation, try “Shall we look at that line together?”
 
 ## What to avoid
 

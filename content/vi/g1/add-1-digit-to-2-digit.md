@@ -118,7 +118,7 @@ Vậy là em đã trả lời được câu hỏi đầu bài: số bi của Nam
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, chỗ nào chưa chắc thì mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Thêm hai đơn vị thì chữ số hàng nào thay đổi?
 
 :::exercise
 Tính $36+2$.

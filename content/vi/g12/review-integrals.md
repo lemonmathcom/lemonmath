@@ -169,7 +169,7 @@ Vậy ô tô đi thêm $40$ m.
 
 ## Bài tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn thử tự làm trước, rồi hãy bấm xem lời giải. Sai một lần rồi tự tìm ra chỗ sai thường nhớ lâu hơn là đọc lời giải ngay.
+**Gợi ý cho bài đầu.** Viết phân thức dưới dạng lũy thừa thì số mũ bằng bao nhiêu?
 
 :::exercise Trắc nghiệm
 $\displaystyle\int\left(4x^3-\frac{1}{x^2}\right)dx$ bằng

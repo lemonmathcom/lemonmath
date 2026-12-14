@@ -145,10 +145,10 @@ Vậy $AE=9{,}6$ m và $EC=14{,}4$ m.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Lập tỉ số lẫn lộn.** Sai: $\dfrac{AD}{DB}=\dfrac{AE}{AC}$. Lí do sai: vế trái so một phần với một phần, vế phải so một phần với cả cạnh. Đúng: $\dfrac{AD}{DB}=\dfrac{AE}{EC}$ hoặc $\dfrac{AD}{AB}=\dfrac{AE}{AC}$.
-- **Dùng định lí Thalès khi chưa có song song.** Sai: lấy $D\in AB$, $E\in AC$ bất kì rồi viết $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. Lí do sai: đẳng thức này chỉ đúng khi $DE\parallel BC$. Đúng: phải có $DE\parallel BC$ trước khi viết các tỉ số.
-- **Lập tỉ số khi đơn vị khác nhau.** Sai: $\dfrac{6\text{ cm}}{45\text{ mm}}=\dfrac{6}{45}$. Lí do sai: hai độ dài chưa cùng đơn vị nên số $6$ và $45$ không so sánh được. Đúng: đổi $6$ cm $=60$ mm rồi lập $\dfrac{60}{45}=\dfrac43$.
-- **So sánh các đoạn không tương ứng khi dùng Thalès đảo.** Sai: kết luận $DE\parallel BC$ khi $\dfrac{AD}{AB}=\dfrac{EC}{AC}$. Lí do sai: $EC$ là đoạn xa $A$, không tương ứng với $AD$ là đoạn gần $A$. Đúng: so sánh $\dfrac{AD}{AB}$ với $\dfrac{AE}{AC}$, hoặc $\dfrac{AD}{DB}$ với $\dfrac{AE}{EC}$.
+- **Lập tỉ số lẫn lộn.** **Dòng sai** $\dfrac{AD}{DB}=\dfrac{AE}{AC}$. **Vì sao?** Vế trái so một phần với một phần, vế phải so một phần với cả cạnh. **Sửa lại** $\dfrac{AD}{DB}=\dfrac{AE}{EC}$ hoặc $\dfrac{AD}{AB}=\dfrac{AE}{AC}$.
+- **Dùng định lí Thalès khi chưa có song song.** **Dòng sai** lấy $D\in AB$, $E\in AC$ bất kì rồi viết $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. **Vì sao?** Đẳng thức này chỉ đúng khi $DE\parallel BC$. **Sửa lại** Phải có $DE\parallel BC$ trước khi viết các tỉ số.
+- **Lập tỉ số khi đơn vị khác nhau.** **Dòng sai** $\dfrac{6\text{ cm}}{45\text{ mm}}=\dfrac{6}{45}$. **Vì sao?** Hai độ dài chưa cùng đơn vị nên số $6$ và $45$ không so sánh được. **Sửa lại** Đổi $6$ cm $=60$ mm rồi lập $\dfrac{60}{45}=\dfrac43$.
+- **So sánh các đoạn không tương ứng khi dùng Thalès đảo.** **Dòng sai** kết luận $DE\parallel BC$ khi $\dfrac{AD}{AB}=\dfrac{EC}{AC}$. **Vì sao?** $EC$ là đoạn xa $A$, không tương ứng với $AD$ là đoạn gần $A$. **Sửa lại** So sánh $\dfrac{AD}{AB}$ với $\dfrac{AE}{AC}$, hoặc $\dfrac{AD}{DB}$ với $\dfrac{AE}{EC}$.
 :::
 
 **Kết nối.** Định lí Thalès dùng tỉ lệ thức ở lớp 7 và các phép biến đổi phương trình đơn giản. Nó cũng là nền tảng cho bài sau: khi $D$ và $E$ là trung điểm của $AB$ và $AC$ thì $\dfrac{AD}{AB}=\dfrac{AE}{AC}=\dfrac12$, và ta được đường trung bình của tam giác.
@@ -177,7 +177,7 @@ Vậy $AE=9{,}6$ m và $EC=14{,}4$ m.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Em chọn đơn vị nào để so sánh hai độ dài?
 
 :::exercise
 Cho $AB=15$ cm và $CD=1{,}2$ dm. Tính tỉ số $\dfrac{AB}{CD}$.

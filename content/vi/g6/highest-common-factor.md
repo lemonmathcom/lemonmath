@@ -11,7 +11,7 @@ minutes: 25
 - Rút gọn phân số về phân số tối giản và giải bài toán chia đều thành phần lớn nhất.
 :::
 
-Cô Lan có $18$ quyển vở và $24$ cây bút. Cô muốn chia đều vào các phần quà, sao cho phần nào cũng có số vở như nhau và số bút như nhau, không thừa món nào. Cô có thể chia được nhiều nhất bao nhiêu phần quà?
+Cô Lan có $18$ quyển vở và $24$ cây bút. Cô muốn chia đều vào các phần quà sao cho phần nào cũng có số vở và số bút như nhau, không thừa món nào. Hỏi cô có thể chia được nhiều nhất bao nhiêu phần quà?
 
 Số phần quà phải chia hết được $18$ quyển vở, và cũng phải chia hết được $24$ cây bút. Nói cách khác, nó vừa là ước của $18$, vừa là ước của $24$. Bài này giúp bạn tìm những số "chung" như vậy, và đặc biệt là số lớn nhất trong chúng.
 
@@ -164,10 +164,10 @@ Vậy mỗi đoạn dài $42$ m và cắt được tất cả $5$ đoạn.
 :::
 
 :::warning Những chỗ hay nhầm
-- **Lấy cả thừa số không chung.** Sai: $\text{ƯCLN}(48,72,120)=2^3\cdot3\cdot5=120$. Vì sao sai: thừa số $5$ không có trong $48$ và $72$. Đúng: $2^3\cdot3=24$.
-- **Lấy số mũ lớn nhất.** Sai: $\text{ƯCLN}(84,126)=2^2\cdot3^2\cdot7=252$. Vì sao sai: $252$ lớn hơn cả $84$, không thể là ước của $84$. Đúng: lấy số mũ nhỏ nhất, được $42$.
-- **Nghĩ hai hợp số không thể nguyên tố cùng nhau.** Sai: "$8$ và $15$ đều là hợp số nên không nguyên tố cùng nhau." Vì sao sai: $\text{ƯCLN}(8,15)=1$. Đúng: $8$ và $15$ là hai số nguyên tố cùng nhau.
-- **Rút gọn chưa đến tối giản.** Sai: $\dfrac{84}{126}=\dfrac{42}{63}$ rồi dừng. Vì sao sai: $42$ và $63$ còn ước chung $21$. Đúng: chia luôn cho ƯCLN là $42$, được $\dfrac{2}{3}$.
+- **Lấy cả thừa số không chung.** **Dòng sai** $\text{ƯCLN}(48,72,120)=2^3\cdot3\cdot5=120$. **Vì sao?** Thừa số $5$ không có trong $48$ và $72$. **Sửa lại** $2^3\cdot3=24$.
+- **Lấy số mũ lớn nhất.** **Dòng sai** $\text{ƯCLN}(84,126)=2^2\cdot3^2\cdot7=252$. **Vì sao?** $252$ lớn hơn cả $84$, không thể là ước của $84$. **Sửa lại** Lấy số mũ nhỏ nhất, được $42$.
+- **Nghĩ hai hợp số không thể nguyên tố cùng nhau.** **Dòng sai** "$8$ và $15$ đều là hợp số nên không nguyên tố cùng nhau." **Vì sao?** $\text{ƯCLN}(8,15)=1$. **Sửa lại** $8$ và $15$ là hai số nguyên tố cùng nhau.
+- **Rút gọn chưa đến tối giản.** **Dòng sai** $\dfrac{84}{126}=\dfrac{42}{63}$ rồi dừng. **Vì sao?** $42$ và $63$ còn ước chung $21$. **Sửa lại** Chia luôn cho ƯCLN là $42$, được $\dfrac{2}{3}$.
 :::
 
 ## Thuật ngữ
@@ -193,7 +193,7 @@ Trở lại món quà của cô Lan: số phần quà lớn nhất chính là $\
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Những số nào xuất hiện trong cả hai danh sách ước?
 
 :::exercise
 Tìm $\text{ƯC}(12,18)$ bằng cách liệt kê các ước, rồi cho biết $\text{ƯCLN}(12,18)$.

@@ -13,7 +13,7 @@ minutes: 25
 
 Một giá sách có ba tấm ván nằm ngang song song với nhau: ván trên cùng $(P)$, ván giữa $(Q)$ và ván dưới cùng $(R)$. Hai thanh gỗ thẳng được dựng nghiêng, mỗi thanh cắt cả ba tấm ván. Ván giữa chia thanh thứ nhất thành hai đoạn dài $36$ cm (phía trên) và $24$ cm (phía dưới).
 
-Thanh thứ hai được dựng nghiêng theo một hướng khác. Nếu đoạn trên của nó dài $45$ cm thì đoạn dưới dài bao nhiêu? Câu trả lời không phụ thuộc vào cách ta dựng thanh, và nó cho ta một định lí đẹp của hình học không gian.
+Thanh gỗ thứ hai được dựng nghiêng theo một hướng khác. Nếu đoạn phía trên của nó dài $45$ cm thì đoạn phía dưới dài bao nhiêu? Kết quả này không phụ thuộc vào cách bạn dựng thanh gỗ và cung cấp một định lí đẹp trong hình học không gian.
 
 ## Hai mặt phẳng song song
 
@@ -121,10 +121,10 @@ Vậy lăng trụ ngũ giác có $10$ đỉnh, $15$ cạnh, $7$ mặt; hình h�
 **Kết nối.** Bài này kết hợp đường thẳng song song và đường thẳng song song với mặt phẳng để nói về mặt phẳng song song. Định lí Thalès trong không gian là phiên bản ba chiều của định lí Thalès quen thuộc trong mặt phẳng. Bài kế tiếp xét phép chiếu song song, trong đó tỉ số của các đoạn thẳng cùng nằm trên một đường thẳng được bảo toàn, cũng dựa trên các mặt phẳng song song.
 
 :::warning Những sai lầm thường gặp
-- **Chỉ cần hai đường thẳng song song với $(Q)$ là đủ.** Sai: $(P)$ chứa hai đường thẳng $a\parallel b$ cùng song song với $(Q)$ nên $(P)\parallel(Q)$. Vì sao sai: hai mặt phẳng cắt nhau theo đường thẳng $c$ chứa hai đường song song $a$, $b$ cùng song song với $c$. Đúng: hai đường thẳng phải cắt nhau.
-- **Viết ngược tỉ số trong định lí Thalès.** Sai: $\dfrac{AB}{BC}=\dfrac{B'C'}{A'B'}$. Vì sao sai: với $AB=36$, $BC=24$, $A'B'=45$, $B'C'=30$ thì $\dfrac{36}{24}\ne\dfrac{30}{45}$. Đúng: các đoạn tương ứng cùng thứ tự, $\dfrac{AB}{BC}=\dfrac{A'B'}{B'C'}$.
-- **Cho rằng qua một điểm ngoài mặt phẳng có nhiều mặt phẳng song song.** Sai: qua $A\notin(Q)$ có vô số mặt phẳng song song với $(Q)$. Vì sao sai: có đúng một mặt phẳng như vậy (tính chất 1). Đúng: chỉ có một.
-- **Cho rằng giao tuyến của mặt phẳng thứ ba với hai mặt phẳng song song có thể chéo nhau.** Sai: $a=(R)\cap(P)$ và $b=(R)\cap(Q)$ chéo nhau. Vì sao sai: $a$ và $b$ cùng nằm trong $(R)$ nên đồng phẳng. Đúng: $a\parallel b$.
+- **Chỉ cần hai đường thẳng song song với $(Q)$ là đủ.** **Dòng sai** $(P)$ chứa hai đường thẳng $a\parallel b$ cùng song song với $(Q)$ nên $(P)\parallel(Q)$. **Vì sao?** Hai mặt phẳng cắt nhau theo đường thẳng $c$ chứa hai đường song song $a$, $b$ cùng song song với $c$. **Sửa lại** Hai đường thẳng phải cắt nhau.
+- **Viết ngược tỉ số trong định lí Thalès.** **Dòng sai** $\dfrac{AB}{BC}=\dfrac{B'C'}{A'B'}$. **Vì sao?** Với $AB=36$, $BC=24$, $A'B'=45$, $B'C'=30$ thì $\dfrac{36}{24}\ne\dfrac{30}{45}$. **Sửa lại** Các đoạn tương ứng cùng thứ tự, $\dfrac{AB}{BC}=\dfrac{A'B'}{B'C'}$.
+- **Cho rằng qua một điểm ngoài mặt phẳng có nhiều mặt phẳng song song.** **Dòng sai** qua $A\notin(Q)$ có vô số mặt phẳng song song với $(Q)$. **Vì sao?** Có đúng một mặt phẳng như vậy (tính chất 1). **Sửa lại** Chỉ có một.
+- **Cho rằng giao tuyến của mặt phẳng thứ ba với hai mặt phẳng song song có thể chéo nhau.** **Dòng sai** $a=(R)\cap(P)$ và $b=(R)\cap(Q)$ chéo nhau. **Vì sao?** $a$ và $b$ cùng nằm trong $(R)$ nên đồng phẳng. **Sửa lại** $a\parallel b$.
 :::
 
 ## Thuật ngữ
@@ -152,7 +152,7 @@ Vậy lăng trụ ngũ giác có $10$ đỉnh, $15$ cạnh, $7$ mặt; hình h�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Có thể chọn hai đường cắt nhau nào trên mặt thứ nhất?
 
 :::exercise
 Cho hình hộp $ABCD.A'B'C'D'$. Chứng minh $(ABB'A')\parallel(CDD'C')$.

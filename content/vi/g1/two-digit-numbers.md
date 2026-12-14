@@ -85,9 +85,9 @@ Vậy có $34$ que tính.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đảo chữ số.** Sai: $2$ chục $3$ đơn vị viết là $32$. Vì sao sai: $32$ có $3$ chục. Đúng: $23$.
-- **Bỏ quên số $0$.** Sai: $5$ chục viết là $5$. Vì sao sai: $5$ chỉ có $5$ đơn vị. Đúng: $5$ chục viết là $50$.
-- **Nhầm chục với đơn vị.** Sai: chữ số $6$ của số $68$ là hàng đơn vị. Vì sao sai: $6$ đứng bên trái nên là hàng chục. Đúng: $6$ ở hàng chục, $8$ ở hàng đơn vị.
+- **Đảo chữ số.** **Dòng sai** $2$ chục $3$ đơn vị viết là $32$. **Vì sao?** $32$ có $3$ chục. **Sửa lại** $23$.
+- **Bỏ quên số $0$.** **Dòng sai** $5$ chục viết là $5$. **Vì sao?** $5$ chỉ có $5$ đơn vị. **Sửa lại** $5$ chục viết là $50$.
+- **Nhầm chục với đơn vị.** **Dòng sai** chữ số $6$ của số $68$ là hàng đơn vị. **Vì sao?** $6$ đứng bên trái nên là hàng chục. **Sửa lại** $6$ ở hàng chục, $8$ ở hàng đơn vị.
 Chỗ này nhiều bạn hay nhầm, nên em nhớ: chữ số bên trái là hàng chục.
 :::
 
@@ -113,7 +113,7 @@ Câu hỏi của Lan lúc đầu cũng trả lời được theo cách ấy: đ�
 
 ## Luyện tập
 
-Mỗi bài có phần nhắc kiến thức và một gợi ý để em bắt đầu. Em cứ tự làm trước. Làm xong, hoặc khi bí, hãy bấm xem lời giải.
+**Gợi ý cho bài đầu.** Chữ số bên trái cho biết có mấy chục?
 
 :::exercise
 Số $34$ gồm $\square$ chục và $\square$ đơn vị.

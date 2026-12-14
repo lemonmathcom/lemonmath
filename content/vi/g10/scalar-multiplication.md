@@ -245,7 +245,7 @@ Từ câu hỏi nhỏ về ba bạn đạp xe, ta đã đi khá xa: chỉ một 
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước; bài nào bí thì thử chọn hai vectơ gốc rồi viết hết mọi thứ theo chúng, thường lối ra sẽ hiện dần. Sau đó hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Dấu âm của hệ số có làm độ dài vectơ âm đi không?
 
 :::exercise
 Cho $|\vec{a}| = 6$. Tìm $|2\vec{a}|$, $\left|-\dfrac{1}{2}\vec{a}\right|$ và $|0\vec{a}|$. Trong hai vectơ $2\vec{a}$ và $-\dfrac{1}{2}\vec{a}$, vectơ nào cùng hướng với $\vec{a}$?

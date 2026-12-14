@@ -171,6 +171,8 @@ So the car travels a further $40$ m.
 
 Each exercise comes with the facts you need and a few steps to get started. Try it yourself first, then open the solution. A mistake you find and fix on your own is usually remembered longer than a solution you read straight away.
 
+**A question to start with.** What exponent expresses the reciprocal as a power?
+
 :::exercise Multiple choice
 $\displaystyle\int\left(4x^3-\frac{1}{x^2}\right)dx$ equals
 A. $x^4+\dfrac1x+C$.

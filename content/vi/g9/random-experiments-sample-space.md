@@ -160,7 +160,7 @@ Quay lại trò chơi của An và Bình: chỉ cần liệt kê đúng và đ�
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần nhớ và vài gợi ý để bắt đầu. Bạn cứ tự làm trước, vướng ở đâu thì đọc gợi ý, sau cùng mới mở lời giải để đối chiếu. Làm được vài bài là bạn sẽ thấy quen tay.
+**Gợi ý cho bài đầu.** Một kết quả của phép thử đầu tiên được mô tả bằng gì?
 
 :::exercise
 Mô tả không gian mẫu của mỗi phép thử sau:

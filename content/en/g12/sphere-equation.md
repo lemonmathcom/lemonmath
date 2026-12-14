@@ -170,9 +170,9 @@ So the aeroplane flies about $69.3$ km inside the radar zone.
 
 :::warning Common mistakes
 - **The wrong sign for the centre.** This one is easy to slip on. Wrong: $(x+1)^2+(y-2)^2+z^2=9$ has centre $(1, -2, 0)$. Why it is wrong: $x+1=x-(-1)$. Right: the centre is $I(-1, 2, 0)$.
-- **Confusing $R$ with $R^2$.** Wrong: the sphere with centre $I(1, -2, 3)$ and radius $4$ is $(x-1)^2+(y+2)^2+(z-3)^2=4$. Why it is wrong: the right-hand side is the square of the radius, not the radius itself. Right: the right-hand side is $R^2=16$.
+- **Confusing $R$ with $R^2$.** **Incorrect** the sphere with centre $I(1, -2, 3)$ and radius $4$ is $(x-1)^2+(y+2)^2+(z-3)^2=4$. **Why?** The right-hand side is the square of the radius, not the radius itself. **Correction** The right-hand side is $R^2=16$.
 - **Reading off the centre when the coefficient of $x^2$ is not $1$.** For $2x^2+2y^2+2z^2-4x+8y-2=0$, wrong: $a=2$, $b=-4$. Why it is wrong: the formula only works when the coefficients of $x^2$, $y^2$, $z^2$ are $1$. Right: divide by $2$ to get $x^2+y^2+z^2-2x+4y-1=0$, so $a=1$, $b=-2$, $c=0$ and $R=\sqrt{1+4+0+1}=\sqrt6$.
-- **Forgetting to check $a^2+b^2+c^2-d>0$.** Wrong: $x^2+y^2+z^2-2x+4y+6=0$ has $R=\sqrt{-1}$, "undefined but still a sphere". Why it is wrong: a radius must be a positive real number. Right: the condition fails, so the equation describes no sphere at all.
+- **Forgetting to check $a^2+b^2+c^2-d>0$.** **Incorrect** $x^2+y^2+z^2-2x+4y+6=0$ has $R=\sqrt{-1}$, "undefined but still a sphere". **Why?** a radius must be a positive real number. **Correction** The condition fails, so the equation describes no sphere at all.
 :::
 
 ## Key terms
@@ -201,7 +201,7 @@ Back to the router: the phone is inside the coverage sphere and the speaker is o
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution. If you get stuck, go back to the nearest worked example and see how we did it.
+**A question to start with.** What does the sum of squares become at the centre?
 
 :::exercise
 Write the equation of the sphere with centre $I(-1, 2, 0)$ and radius $3$. Is the point $A(1, 3, 2)$ inside, on or outside the sphere?

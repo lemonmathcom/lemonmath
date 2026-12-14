@@ -116,10 +116,10 @@ Giả sử một cửa hàng xếp $38$ hộp bút, mỗi hộp $25$ chiếc. H�
 :::
 
 :::warning Những lỗi bạn hay gặp
-- **Trừ số nhỏ cho số lớn.** Sai: $5-8=3$ vì "lấy số lớn trừ số nhỏ". Vì sao sai: $5-8$ có $5<8$ nên không thực hiện được trong $\mathbb{N}$. Đúng: chỉ viết $8-5=3$.
-- **Quên nhân đủ khi phân phối.** Sai: $6\times(40+5)=6\times40+5$. Vì sao sai: $6$ phải nhân với cả hai số trong ngoặc. Đúng: $6\times40+6\times5=270$.
-- **Số dư lớn hơn hoặc bằng số chia.** Sai: $100=7\times13+9$. Vì sao sai: số dư $9\ge7$, còn lập thêm được một nhóm $7$. Đúng: $100=7\times14+2$.
-- **Chia cho $0$.** Sai: $5:0=0$. Vì sao sai: không có số nào nhân với $0$ cho ra $5$. Đúng: phép chia cho $0$ không có nghĩa; còn $0:5=0$.
+- **Trừ số nhỏ cho số lớn.** **Dòng sai** $5-8=3$ vì "lấy số lớn trừ số nhỏ". **Vì sao?** $5-8$ có $5<8$ nên không thực hiện được trong $\mathbb{N}$. **Sửa lại** Chỉ viết $8-5=3$.
+- **Quên nhân đủ khi phân phối.** **Dòng sai** $6\times(40+5)=6\times40+5$. **Vì sao?** $6$ phải nhân với cả hai số trong ngoặc. **Sửa lại** $6\times40+6\times5=270$.
+- **Số dư lớn hơn hoặc bằng số chia.** **Dòng sai** $100=7\times13+9$. **Vì sao?** Số dư $9\ge7$, còn lập thêm được một nhóm $7$. **Sửa lại** $100=7\times14+2$.
+- **Chia cho $0$.** **Dòng sai** $5:0=0$. **Vì sao?** Không có số nào nhân với $0$ cho ra $5$. **Sửa lại** Phép chia cho $0$ không có nghĩa; còn $0:5=0$.
 :::
 
 ## Thuật ngữ
@@ -148,7 +148,7 @@ Giả sử một cửa hàng xếp $38$ hộp bút, mỗi hộp $25$ chiếc. H�
 
 ## Luyện tập
 
-Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Những cặp số nào cộng lại được số tròn trăm?
 
 :::exercise
 **Bài 1.** Tính nhanh $68+27+32+73$.

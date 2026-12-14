@@ -7,6 +7,8 @@ type: test
 
 A full exam is different from a single lesson: you have to hold your concentration and keep a steady pace for nearly three hours. This practice exam follows the AP Precalculus format from May 2027, so you can practise that rhythm before the real day. All the questions are written by Lemonmath. They are not real AP questions, but they cover Units 1–3 in the official proportions and question styles.
 
+Mark any question where you switch from a table to a rule or graph. Afterwards, use an entry in the table to check the conversion.
+
 ## How to take this exam
 
 | | Section I, Part A | Section I, Part B | Section II, Part A | Section II, Part B |

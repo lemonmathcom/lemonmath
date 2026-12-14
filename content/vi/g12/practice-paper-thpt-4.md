@@ -7,6 +7,8 @@ type: exam
 
 Đề này có $22$ câu, làm trong $90$ phút, chia thành ba phần. Phần I có $12$ câu nhiều phương án lựa chọn, mỗi câu $0{,}25$ điểm. Phần II có $4$ câu đúng sai, mỗi câu tối đa $1$ điểm. Phần III có $6$ câu trả lời ngắn, mỗi câu $0{,}5$ điểm. Đây là đề khó nhất của bộ đề luyện. Ở nhiều ý của Phần II và Phần III, bạn cần kiểm tra thật cẩn thận điều kiện và cách làm tròn, vì chỗ này nhiều bạn hay nhầm. Bạn hãy làm trên phiếu in trước và bấm giờ nghiêm túc, rồi nhập đáp án vào bên dưới để được chấm theo thang điểm $10$.
 
+Khoanh số thứ tự những câu bạn phải đoán. Khi chấm xong, chọn một câu đoán đúng và một câu làm sai nếu có. Che lời giải rồi thử trình bày cả hai từ đầu.
+
 :::quiz exam
 ::mc VD
 Cho hàm số $y=\ln(x^2+1)-x$. Khẳng định nào sau đây đúng?

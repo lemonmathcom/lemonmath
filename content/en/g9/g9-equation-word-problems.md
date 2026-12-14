@@ -162,7 +162,7 @@ Back to the tree-planting team: once we write the link between trees, days and t
 
 ## Practice
 
-Each exercise comes with what you need to remember and some steps to start. Try it yourself first, and open the solution only when you are stuck. After a few exercises it will feel much more familiar.
+**A question to start with.** How far apart are consecutive even numbers?
 
 :::exercise
 Find two consecutive even natural numbers whose product is $224$.

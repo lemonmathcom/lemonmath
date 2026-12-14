@@ -11,7 +11,7 @@ minutes: 25
 - Giải bài toán có lời văn nhiều bước bằng các phép tính với phân số.
 :::
 
-Hà có một cuộn dây dài $\dfrac{3}{4}$ m. Hà cắt đi $\dfrac{1}{3}$ m để buộc quà, rồi cắt đều phần dây còn lại thành $5$ đoạn bằng nhau.
+Hà có cuộn dây dài $\dfrac{3}{4}$ m. Hà cắt đi $\dfrac{1}{3}$ m, sau đó chia phần còn lại thành $5$ đoạn bằng nhau.
 
 Phần dây còn lại sau khi cắt dài bao nhiêu mét? Mỗi đoạn trong $5$ đoạn dài bao nhiêu mét? Để trả lời, em cần dùng cả phép trừ và phép chia phân số. Bài này ôn lại cả bốn phép tính với phân số.
 
@@ -19,7 +19,7 @@ Phần dây còn lại sau khi cắt dài bao nhiêu mét? Mỗi đoạn trong $
 
 Em nhắc lại cách làm từng phép tính. Với hai phân số khác mẫu số, em cộng hoặc trừ bằng cách quy đồng mẫu số trước:
 $$\dfrac{3}{4}-\dfrac{1}{3}=\dfrac{9}{12}-\dfrac{4}{12}=\dfrac{5}{12}.$$
-Phần dây còn lại dài $\dfrac{5}{12}$ m. Rồi em chia đều cho $5$ đoạn, tức là chia phân số cho một số tự nhiên:
+Phần dây còn lại dài $\dfrac{5}{12}$ m. Chia đều cho $5$ đoạn tương ứng với phép chia phân số cho số tự nhiên.
 $$\dfrac{5}{12}:5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{5}{60}=\dfrac{1}{12}.$$
 Mỗi đoạn dài $\dfrac{1}{12}$ m.
 
@@ -120,9 +120,9 @@ Mỗi đoạn dài $\dfrac{5}{12}:5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{1}{12
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cộng cả tử số và mẫu số.** Sai: $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{5}{7}$. Vì sao sai: tổng $\dfrac{5}{7}$ bé hơn $1$, mà $\dfrac{2}{3}+\dfrac{3}{4}$ lớn hơn $1$. Đúng: $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{17}{12}$.
-- **Chia mà không đảo ngược.** Sai: $\dfrac{5}{6}:\dfrac{5}{12}=\dfrac{5}{6}\times\dfrac{5}{12}=\dfrac{25}{72}$. Vì sao sai: chia cho một phân số là nhân với phân số đảo ngược. Đúng: $\dfrac{5}{6}\times\dfrac{12}{5}=2$.
-- **Làm sai thứ tự phép tính.** Sai: $\dfrac{1}{2}+\dfrac{1}{3}\times\dfrac{3}{4}=\dfrac{5}{6}\times\dfrac{3}{4}=\dfrac{5}{8}$. Vì sao sai: nhân phải làm trước cộng khi không có ngoặc. Đúng: $\dfrac{1}{2}+\dfrac{1}{4}=\dfrac{3}{4}$.
+- **Cộng cả tử số và mẫu số.** **Dòng sai** $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{5}{7}$. **Vì sao?** Tổng $\dfrac{5}{7}$ bé hơn $1$, mà $\dfrac{2}{3}+\dfrac{3}{4}$ lớn hơn $1$. **Sửa lại** $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{17}{12}$.
+- **Chia mà không đảo ngược.** **Dòng sai** $\dfrac{5}{6}:\dfrac{5}{12}=\dfrac{5}{6}\times\dfrac{5}{12}=\dfrac{25}{72}$. **Vì sao?** Chia cho một phân số là nhân với phân số đảo ngược. **Sửa lại** $\dfrac{5}{6}\times\dfrac{12}{5}=2$.
+- **Làm sai thứ tự phép tính.** **Dòng sai** $\dfrac{1}{2}+\dfrac{1}{3}\times\dfrac{3}{4}=\dfrac{5}{6}\times\dfrac{3}{4}=\dfrac{5}{8}$. **Vì sao?** Nhân phải làm trước cộng khi không có ngoặc. **Sửa lại** $\dfrac{1}{2}+\dfrac{1}{4}=\dfrac{3}{4}$.
 :::
 
 ## Thuật ngữ
@@ -149,7 +149,7 @@ Mỗi đoạn dài $\dfrac{5}{12}:5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{1}{12
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Số dương nhỏ nhất chia hết cho cả hai mẫu là số nào?
 
 :::exercise
 Tính $\dfrac{3}{10}+\dfrac{4}{15}$.

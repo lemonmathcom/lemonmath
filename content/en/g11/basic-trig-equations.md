@@ -151,10 +151,10 @@ So the solutions are $x=\dfrac{\pi}{3}+k2\pi$ and $x=\dfrac{2\pi}{9}+\dfrac{k2\p
 **Connections.** Trigonometric equations rest on the graphs and periods of the previous lesson: the solutions are the $x$-coordinates of the intersections of a graph with a horizontal line, and the period tells us that the intersections repeat. A family of solutions such as $x=\alpha+k2\pi$ is a list of numbers with a constant difference between consecutive terms, which is exactly the idea of an arithmetic progression in the next lesson.
 
 :::warning Common mistakes
-- **Writing only one family of solutions of $\sin x=m$.** Wrong: $\sin x=\dfrac12\Leftrightarrow x=\dfrac{\pi}{6}+k2\pi$. Why it is wrong: $x=\dfrac{5\pi}{6}$ also has $\sin x=\dfrac12$ but does not belong to this family. Right: add the family $x=\pi-\dfrac{\pi}{6}+k2\pi$.
-- **Forgetting the sign $\pm$ in $\cos x=m$.** Wrong: $\cos x=\dfrac12\Leftrightarrow x=\dfrac{\pi}{3}+k2\pi$. Why it is wrong: $\cos\left(-\dfrac{\pi}{3}\right)=\dfrac12$, so $x=-\dfrac{\pi}{3}$ is also a solution. Right: $x=\pm\dfrac{\pi}{3}+k2\pi$.
-- **Mixing degrees and radians.** Wrong: $x=30^\circ+k2\pi$. Why it is wrong: $2\pi$ radians is $360^\circ$, and we cannot add it to an angle in degrees. Right: $x=30^\circ+k360^\circ$ or $x=\dfrac{\pi}{6}+k2\pi$.
-- **Using the wrong period.** Wrong: $\tan x=1\Leftrightarrow x=\dfrac{\pi}{4}+k2\pi$. Why it is wrong: $\tan\dfrac{5\pi}{4}=1$ but $\dfrac{5\pi}{4}$ is not in this family. Right: $x=\dfrac{\pi}{4}+k\pi$.
+- **Writing only one family of solutions of $\sin x=m$.** **Incorrect** $\sin x=\dfrac12\Leftrightarrow x=\dfrac{\pi}{6}+k2\pi$. **Why?** $x=\dfrac{5\pi}{6}$ also has $\sin x=\dfrac12$ but does not belong to this family. **Correction** Add the family $x=\pi-\dfrac{\pi}{6}+k2\pi$.
+- **Forgetting the sign $\pm$ in $\cos x=m$.** **Incorrect** $\cos x=\dfrac12\Leftrightarrow x=\dfrac{\pi}{3}+k2\pi$. **Why?** $\cos\left(-\dfrac{\pi}{3}\right)=\dfrac12$, so $x=-\dfrac{\pi}{3}$ is also a solution. **Correction** $x=\pm\dfrac{\pi}{3}+k2\pi$.
+- **Mixing degrees and radians.** **Incorrect** $x=30^\circ+k2\pi$. **Why?** $2\pi$ radians is $360^\circ$, and we cannot add it to an angle in degrees. **Correction** $x=30^\circ+k360^\circ$ or $x=\dfrac{\pi}{6}+k2\pi$.
+- **Using the wrong period.** **Incorrect** $\tan x=1\Leftrightarrow x=\dfrac{\pi}{4}+k2\pi$. **Why?** $\tan\dfrac{5\pi}{4}=1$ but $\dfrac{5\pi}{4}$ is not in this family. **Correction** $x=\dfrac{\pi}{4}+k\pi$.
 :::
 
 ## Key terms
@@ -184,7 +184,7 @@ So the solutions are $x=\dfrac{\pi}{3}+k2\pi$ and $x=\dfrac{2\pi}{9}+\dfrac{k2\p
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which half of the unit circle has negative vertical coordinates?
 
 :::exercise
 Solve $\sin x=-\dfrac12$.

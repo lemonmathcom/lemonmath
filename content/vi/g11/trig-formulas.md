@@ -13,7 +13,7 @@ minutes: 25
 
 Một ứng dụng chỉnh ảnh xoay ảnh quanh gốc toạ độ $O$: lần đầu xoay $30^\circ$, lần sau xoay thêm $45^\circ$. Điểm $I(1; 0)$ qua hai lần xoay sẽ đến đúng vị trí của một lần xoay $75^\circ$, tức là điểm $(\cos75^\circ; \sin75^\circ)$.
 
-Bảng giá trị lượng giác đặc biệt chỉ có $30^\circ$, $45^\circ$, $60^\circ$ và vài góc khác, không có $75^\circ$. Làm thế nào để tính chính xác $\cos75^\circ$ và $\sin75^\circ$ từ những giá trị ta đã biết? Muốn vậy, ta cần biết giá trị lượng giác của một tổng hai góc liên hệ ra sao với giá trị lượng giác của từng góc.
+Bảng giá trị lượng giác đặc biệt chỉ cung cấp các góc $30^\circ$, $45^\circ$, $60^\circ$ và một số góc khác, không bao gồm góc $75^\circ$. Làm thế nào để bạn tính toán chính xác giá trị của $\cos75^\circ$ và $\sin75^\circ$ dựa vào các góc đã biết? Bạn cần tìm mối liên hệ giữa giá trị lượng giác của tổng hai góc với giá trị lượng giác của từng góc riêng lẻ.
 
 ## Công thức cộng
 
@@ -163,10 +163,10 @@ Vậy âm nghe to nhỏ lặp lại $4$ lần mỗi giây, bằng hiệu hai t�
 **Kết nối.** Các công thức này xây trên giá trị lượng giác của góc lượng giác và tích vô hướng ở lớp 10. Chúng được dùng ngay ở hai bài sau: khi vẽ đồ thị và tìm chu kì của hàm số lượng giác, và khi giải phương trình lượng giác, nơi ta thường phải đưa một tổng về tích hoặc hạ bậc để giải. Về sau, chúng cũng giúp tính đạo hàm của $\sin$ và $\cos$.
 
 :::warning Những sai lầm thường gặp
-- **Cho rằng $\cos(a+b)=\cos a+\cos b$.** Sai: $\cos(60^\circ+60^\circ)=\cos60^\circ+\cos60^\circ=1$. Vì sao sai: $\cos120^\circ=-\dfrac12$, mà $\cos60^\circ+\cos60^\circ=1$. Đúng: $\cos(a+b)=\cos a\cos b-\sin a\sin b=\dfrac14-\dfrac34=-\dfrac12$.
-- **Nhầm dấu trong công thức của $\cos$.** Sai: $\cos(a+b)=\cos a\cos b+\sin a\sin b$. Vì sao sai: với $a=b=45^\circ$ vế trái bằng $0$, còn vế phải bằng $1$. Đúng: dấu của $\cos$ ngược với dấu trong ngoặc, dấu của $\sin$ cùng với dấu trong ngoặc.
-- **Viết $\sin2a=2\sin a$.** Sai: $\sin60^\circ=2\sin30^\circ=1$. Vì sao sai: $\sin60^\circ=\dfrac{\sqrt3}{2}\ne1$. Đúng: $\sin2a=2\sin a\cos a=2\cdot\dfrac12\cdot\dfrac{\sqrt3}{2}=\dfrac{\sqrt3}{2}$.
-- **Bỏ sót dấu âm khi biến đổi hiệu hai côsin.** Sai: $\cos u-\cos v=2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$. Vì sao sai: với $u=0$, $v=\dfrac{\pi}{2}$ vế trái bằng $1$, còn vế phải bằng $2\cdot\dfrac{\sqrt2}{2}\cdot\left(-\dfrac{\sqrt2}{2}\right)=-1$. Đúng: có dấu trừ phía trước: $-2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$.
+- **Cho rằng $\cos(a+b)=\cos a+\cos b$.** **Dòng sai** $\cos(60^\circ+60^\circ)=\cos60^\circ+\cos60^\circ=1$. **Vì sao?** $\cos120^\circ=-\dfrac12$, mà $\cos60^\circ+\cos60^\circ=1$. **Sửa lại** $\cos(a+b)=\cos a\cos b-\sin a\sin b=\dfrac14-\dfrac34=-\dfrac12$.
+- **Nhầm dấu trong công thức của $\cos$.** **Dòng sai** $\cos(a+b)=\cos a\cos b+\sin a\sin b$. **Vì sao?** Với $a=b=45^\circ$ vế trái bằng $0$, còn vế phải bằng $1$. **Sửa lại** Dấu của $\cos$ ngược với dấu trong ngoặc, dấu của $\sin$ cùng với dấu trong ngoặc.
+- **Viết $\sin2a=2\sin a$.** **Dòng sai** $\sin60^\circ=2\sin30^\circ=1$. **Vì sao?** $\sin60^\circ=\dfrac{\sqrt3}{2}\ne1$. **Sửa lại** $\sin2a=2\sin a\cos a=2\cdot\dfrac12\cdot\dfrac{\sqrt3}{2}=\dfrac{\sqrt3}{2}$.
+- **Bỏ sót dấu âm khi biến đổi hiệu hai côsin.** **Dòng sai** $\cos u-\cos v=2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$. **Vì sao?** Với $u=0$, $v=\dfrac{\pi}{2}$ vế trái bằng $1$, còn vế phải bằng $2\cdot\dfrac{\sqrt2}{2}\cdot\left(-\dfrac{\sqrt2}{2}\right)=-1$. **Sửa lại** Có dấu trừ phía trước: $-2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$.
 :::
 
 ## Thuật ngữ
@@ -195,7 +195,7 @@ Vậy âm nghe to nhỏ lặp lại $4$ lần mỗi giây, bằng hiệu hai t�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Góc cần tính là hiệu của hai góc quen thuộc nào?
 
 :::exercise
 Tính $\cos15^\circ$ và $\tan15^\circ$.

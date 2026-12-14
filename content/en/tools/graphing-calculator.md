@@ -3,6 +3,10 @@ title: Graphing Calculator online, with sliders and a table of values
 description: Graph several functions at once, with sliders for a, b, c, a table of values, roots and intersections, a trace point and PNG or SVG pictures.
 ---
 
+## Try an example
+
+Try solving $x^2-2x-3=0$ on the graph. Read the horizontal coordinate at each point where the curve crosses the horizontal axis. Substitute each value into the left side to check it.
+
 ## How to use it
 
 1. Type a formula in the $f(x) =$ box, for example `x^2 - 2x - 3`. The graph appears as soon as you stop typing.

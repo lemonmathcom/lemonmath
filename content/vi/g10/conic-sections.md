@@ -192,9 +192,9 @@ Vậy bộ thu đặt cách đáy chảo $0{,}5$ m.
 :::warning Những sai lầm thường gặp
 Ba đường conic có công thức na ná nhau nên rất dễ lẫn. Mỗi khi làm bài, bạn tự hỏi lại: đây là elip, hypebol hay parabol, và hệ thức nào đi với nó?
 
-- **Nhầm hệ thức giữa $a$, $b$, $c$.** Sai: hypebol có đỉnh $(\pm3; 0)$, tiêu điểm $(\pm5; 0)$ thì $b^2=9-25$. Lí do sai: với hypebol $c>a$ và $c^2=a^2+b^2$. Đúng: $b^2=c^2-a^2=16$. Với elip thì ngược lại, $c^2=a^2-b^2$.
-- **Đọc $a^2$, $b^2$ khi vế phải chưa bằng $1$.** Sai: $9x^2+16y^2=144$ có $a^2=9$, $b^2=16$. Lí do sai: phải chia hai vế cho $144$ trước. Đúng: $\dfrac{x^2}{16}+\dfrac{y^2}{9}=1$, $a=4$, $b=3$.
-- **Nhầm $p$ với $\dfrac p2$.** Sai: $y^2=8x$ có tiêu điểm $(4; 0)$. Lí do sai: $2p=8$ nên $p=4$, tiêu điểm ở $\dfrac p2$. Đúng: tiêu điểm $(2; 0)$, đường chuẩn $x=-2$.
+- **Nhầm hệ thức giữa $a$, $b$, $c$.** **Dòng sai** hypebol có đỉnh $(\pm3; 0)$, tiêu điểm $(\pm5; 0)$ thì $b^2=9-25$. **Vì sao?** Với hypebol $c>a$ và $c^2=a^2+b^2$. **Sửa lại** $b^2=c^2-a^2=16$. Với elip thì ngược lại, $c^2=a^2-b^2$.
+- **Đọc $a^2$, $b^2$ khi vế phải chưa bằng $1$.** **Dòng sai** $9x^2+16y^2=144$ có $a^2=9$, $b^2=16$. **Vì sao?** Phải chia hai vế cho $144$ trước. **Sửa lại** $\dfrac{x^2}{16}+\dfrac{y^2}{9}=1$, $a=4$, $b=3$.
+- **Nhầm $p$ với $\dfrac p2$.** **Dòng sai** $y^2=8x$ có tiêu điểm $(4; 0)$. **Vì sao?** $2p=8$ nên $p=4$, tiêu điểm ở $\dfrac p2$. **Sửa lại** Tiêu điểm $(2; 0)$, đường chuẩn $x=-2$.
 :::
 
 ## Thuật ngữ
@@ -221,7 +221,7 @@ Nhớ lại sợi dây và hai chiếc cọc ở đầu bài: chỉ một điề
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn cứ tự làm trước, sai cũng không sao, rồi hãy bấm xem lời giải để so cách nghĩ của mình.
+**Gợi ý cho bài đầu.** Hai mẫu số cho biết bình phương của những độ dài nào?
 
 :::exercise
 Với elip $\dfrac{x^2}{49}+\dfrac{y^2}{25}=1$, tìm $a$, $b$, $c$, các tiêu điểm và các đỉnh.

@@ -182,9 +182,9 @@ Vậy giếng cách mỗi làng khoảng $7{,}0$ km.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhầm đường trung trực với đường cao.** Sai: "đường cao kẻ từ $A$ luôn đi qua trung điểm của $BC$". Lí do sai: đường cao chỉ cần vuông góc với $BC$, nó đi qua trung điểm của $BC$ khi tam giác cân tại $A$. Đúng: đường trung trực đi qua trung điểm và vuông góc, đường cao đi qua đỉnh và vuông góc.
-- **Cho rằng trực tâm luôn nằm trong tam giác.** Sai: "trực tâm của mọi tam giác đều nằm bên trong". Lí do sai: trong tam giác vuông trực tâm là đỉnh góc vuông, trong tam giác tù trực tâm nằm bên ngoài. Đúng: chỉ tam giác nhọn mới có trực tâm nằm bên trong.
-- **Nhầm trực tâm với tâm đường tròn ngoại tiếp.** Sai: "trực tâm $H$ cách đều ba đỉnh". Lí do sai: tính chất $OA=OB=OC$ thuộc về giao của ba đường trung trực, không phải ba đường cao. Đúng: hai điểm này chỉ trùng nhau trong tam giác đều.
+- **Nhầm đường trung trực với đường cao.** **Dòng sai** "đường cao kẻ từ $A$ luôn đi qua trung điểm của $BC$". **Vì sao?** Đường cao chỉ cần vuông góc với $BC$, nó đi qua trung điểm của $BC$ khi tam giác cân tại $A$. **Sửa lại** Đường trung trực đi qua trung điểm và vuông góc, đường cao đi qua đỉnh và vuông góc.
+- **Cho rằng trực tâm luôn nằm trong tam giác.** **Dòng sai** "trực tâm của mọi tam giác đều nằm bên trong". **Vì sao?** Trong tam giác vuông trực tâm là đỉnh góc vuông, trong tam giác tù trực tâm nằm bên ngoài. **Sửa lại** Chỉ tam giác nhọn mới có trực tâm nằm bên trong.
+- **Nhầm trực tâm với tâm đường tròn ngoại tiếp.** **Dòng sai** "trực tâm $H$ cách đều ba đỉnh". **Vì sao?** Tính chất $OA=OB=OC$ thuộc về giao của ba đường trung trực, không phải ba đường cao. **Sửa lại** Hai điểm này chỉ trùng nhau trong tam giác đều.
 :::
 
 **Kết nối.** Bài này dùng đường trung trực, tam giác bằng nhau và định lí Pythagore, và nó chuẩn bị cho bài tiếp theo về sự đồng quy của ba đường trung tuyến và ba đường phân giác. Ba loại đường trong tam giác (trung trực, đường cao, trung tuyến) tạo ra bốn điểm đặc biệt, và tam giác cân là nơi chúng nằm trên cùng một đường thẳng.
@@ -214,7 +214,7 @@ Vậy giếng cách mỗi làng khoảng $7{,}0$ km.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Một điểm trên đường trung trực cách đều hai điểm nào?
 
 :::exercise
 Cho đoạn thẳng $AB$.

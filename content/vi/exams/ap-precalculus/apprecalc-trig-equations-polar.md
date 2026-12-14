@@ -210,6 +210,8 @@ Gặp phương trình lượng giác, bạn hãy tự hỏi: mình đã tìm đ�
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Mỗi hàm ngược trả về góc trong khoảng hay đoạn nào?
+
 :::exercise
 Tính giá trị đúng của $\arcsin\left(-\dfrac{\sqrt2}{2}\right)$ và $\arctan\sqrt3$.
 

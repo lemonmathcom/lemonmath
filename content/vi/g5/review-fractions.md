@@ -11,7 +11,7 @@ minutes: 20
 - Giải bài toán có lời văn bằng cách so sánh các phân số.
 :::
 
-Ở nhóm thứ nhất, $3$ chiếc bánh được chia đều cho $4$ bạn. Ở nhóm thứ hai, $5$ chiếc bánh giống như vậy được chia đều cho $6$ bạn.
+Nhóm thứ nhất chia đều $3$ chiếc bánh cho $4$ bạn. Nhóm thứ hai chia đều $5$ chiếc bánh cho $6$ bạn.
 
 Mỗi bạn ở nhóm nào được nhiều bánh hơn? Để trả lời, em cần biết mỗi bạn được bao nhiêu phần chiếc bánh, rồi so sánh hai phân số. Bài này ôn lại những điều em đã học về phân số để làm việc đó.
 
@@ -114,9 +114,9 @@ Vì $9<10$ nên $\dfrac{3}{4}<\dfrac{5}{6}$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Viết ngược thương thành phân số.** Sai: $3:4=\dfrac{4}{3}$. Vì sao sai: số bị chia là tử số, số chia là mẫu số. Đúng: $3:4=\dfrac{3}{4}$.
-- **Rút gọn bằng cách trừ.** Sai: $\dfrac{4}{6}=\dfrac{2}{4}$ (trừ $2$ ở cả tử số và mẫu số). Vì sao sai: chỉ được nhân hoặc chia cả hai số, không được trừ. Đúng: $\dfrac{4}{6}=\dfrac{2}{3}$.
-- **So sánh phân số khác mẫu số bằng tử số.** Sai: $\dfrac{5}{6}<\dfrac{7}{9}$ vì $5<7$. Vì sao sai: tử số chỉ so sánh được khi mẫu số bằng nhau. Đúng: $\dfrac{15}{18}>\dfrac{14}{18}$ nên $\dfrac{5}{6}>\dfrac{7}{9}$.
+- **Viết ngược thương thành phân số.** **Dòng sai** $3:4=\dfrac{4}{3}$. **Vì sao?** Số bị chia là tử số, số chia là mẫu số. **Sửa lại** $3:4=\dfrac{3}{4}$.
+- **Rút gọn bằng cách trừ.** **Dòng sai** $\dfrac{4}{6}=\dfrac{2}{4}$ (trừ $2$ ở cả tử số và mẫu số). **Vì sao?** Chỉ được nhân hoặc chia cả hai số, không được trừ. **Sửa lại** $\dfrac{4}{6}=\dfrac{2}{3}$.
+- **So sánh phân số khác mẫu số bằng tử số.** **Dòng sai** $\dfrac{5}{6}<\dfrac{7}{9}$ vì $5<7$. **Vì sao?** Tử số chỉ so sánh được khi mẫu số bằng nhau. **Sửa lại** $\dfrac{15}{18}>\dfrac{14}{18}$ nên $\dfrac{5}{6}>\dfrac{7}{9}$.
 :::
 
 ## Thuật ngữ
@@ -142,7 +142,7 @@ Vì $9<10$ nên $\dfrac{3}{4}<\dfrac{5}{6}$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Số chia sẽ nằm ở đâu trong phân số?
 
 :::exercise
 Viết thương của mỗi phép chia dưới dạng phân số: $5:8$ và $9:4$.

@@ -67,10 +67,10 @@ So the student scores $6.5$ marks and should give priority to revising word prob
 :::
 
 :::warning Common mistakes in mock papers
-- **Doing the paper without a timer.** Wrong: working while looking things up and taking long breaks. Why it is wrong: you do not learn how many marks you can earn in real time. Right: set a $120$-minute timer and look at the solutions only after time is up.
-- **Marking too generously.** Wrong: giving full marks whenever the answer is right. Why it is wrong: exams are marked step by step. Right: mark with the marking guide and deduct marks for missing conditions, reasons or conclusions.
-- **Doing papers without correcting mistakes.** Wrong: doing five papers in a row without looking back. Why it is wrong: the same mistakes appear in the next paper. Right: after each paper, update the error log and revise the group of mistakes that loses the most marks.
-- **Not checking the roots.** Wrong: handing in as soon as a result is found. Why it is wrong: a sign slip can be found in a few seconds of checking. Right: substitute the solution back into the question.
+- **Doing the paper without a timer.** **Incorrect** working while looking things up and taking long breaks. **Why?** You do not learn how many marks you can earn in real time. **Correction** Set a $120$-minute timer and look at the solutions only after time is up.
+- **Marking too generously.** **Incorrect** giving full marks whenever the answer is right. **Why?** Exams are marked step by step. **Correction** Mark with the marking guide and deduct marks for missing conditions, reasons or conclusions.
+- **Doing papers without correcting mistakes.** **Incorrect** doing five papers in a row without looking back. **Why?** The same mistakes appear in the next paper. **Correction** After each paper, update the error log and revise the group of mistakes that loses the most marks.
+- **Not checking the roots.** **Incorrect** handing in as soon as a result is found. **Why?** a sign slip can be found in a few seconds of checking. **Correction** Substitute the solution back into the question.
 :::
 
 **Connections.** Paper 1 reuses the topics already revised: expressions with roots, word problems with equations, systems of equations, parabolas and lines, circle geometry and relations in right-angled triangles. The marking and the error log above continue the overview lesson on the grade 10 entrance exam.
@@ -100,6 +100,8 @@ So the student scores $6.5$ marks and should give priority to revising word prob
 ## Practice
 
 Below is **paper 1**. Set a $120$-minute timer, do the paper and only then open the solutions. Questions $1$ to $5$ are the exam; the remaining exercises are about marking and planning after the paper.
+
+**A question to start with.** When would a denominator in the expression be zero?
 
 :::exercise
 **Question 1.** ($2.0$ marks) Given the expression

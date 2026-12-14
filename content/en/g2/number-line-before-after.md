@@ -123,9 +123,9 @@ Answer: the sum is 77 books and the difference is 13 books.
 :::
 
 :::warning Mistakes to watch out for
-- **Mixing up the number before and the number after.** Wrong: the number before 40 is 41. Why it is wrong: the number before is 1 less. Right: the number before 40 is 39.
-- **Naming the parts of a subtraction wrongly.** Wrong: in $98-35=63$, the number $63$ is the minuend. Why it is wrong: the minuend is the number at the start that we take away from, which is $98$. Right: $98$ is the minuend, $35$ is the subtrahend and $63$ is the difference.
-- **Jumping the wrong way on the number line.** Wrong: $12-3$, jump 3 marks to the right to get 15. Why it is wrong: subtracting makes the number smaller, so jump to the left. Right: $12-3=9$.
+- **Mixing up the number before and the number after.** **Incorrect** the number before 40 is 41. **Why?** The number before is 1 less. **Correction** The number before 40 is 39.
+- **Naming the parts of a subtraction wrongly.** **Incorrect** in $98-35=63$, the number $63$ is the minuend. **Why?** The minuend is the number at the start that we take away from, which is $98$. **Correction** $98$ is the minuend, $35$ is the subtrahend and $63$ is the difference.
+- **Jumping the wrong way on the number line.** **Incorrect** $12-3$, jump 3 marks to the right to get 15. **Why?** Subtracting makes the number smaller, so jump to the left. **Correction** $12-3=9$.
 :::
 
 ## Key terms
@@ -153,7 +153,7 @@ Answer: the sum is 77 books and the difference is 13 books.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Do the numbers go up or down as you jump right?
 
 :::exercise
 Fill in the missing numbers.

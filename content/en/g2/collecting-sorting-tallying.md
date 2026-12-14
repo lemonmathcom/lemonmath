@@ -165,8 +165,8 @@ $$12-8=4\ \text{(bags)}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Tallying too few or too many.** Wrong: asking $10$ pupils and writing red $3$, blue $5$, yellow $3$. Why it is wrong: $3+5+3=11$, which is more than $10$, so one pupil was counted twice. Right: yellow has $2$ pupils, because $3+5+2=10$.
-- **Forgetting to read the key.** Wrong: a row has $4$ symbols ●, each ● is $2$ books, and the answer given is "$4$ books". Why it is wrong: each symbol stands for $2$ books. Right: $8$ books.
+- **Tallying too few or too many.** **Incorrect** asking $10$ pupils and writing red $3$, blue $5$, yellow $3$. **Why?** $3+5+3=11$, which is more than $10$, so one pupil was counted twice. **Correction** Yellow has $2$ pupils, because $3+5+2=10$.
+- **Forgetting to read the key.** **Incorrect** a row has $4$ symbols ●, each ● is $2$ books, and the answer given is "$4$ books". **Why?** Each symbol stands for $2$ books. **Correction** $8$ books.
 - **No unit in the answer.** Wrong: "Answer: $18$". Right: "Answer: $18$ books".
 :::
 
@@ -195,7 +195,7 @@ $$12-8=4\ \text{(bags)}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Where will you put a tally for each colour?
 
 :::exercise
 Our class asks $12$ pupils for their favourite colour and gets: blue, red, blue, yellow, red, blue, blue, red, yellow, blue, red, blue. Tally the number of pupils who like each colour, then check with addition.

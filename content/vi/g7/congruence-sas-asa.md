@@ -269,9 +269,9 @@ Vậy bề rộng của sông là $35$ m.
 :::
 
 :::warning Những lỗi hay gặp
-- **Góc không xen giữa.** Sai: "$AB=DE$, $AC=DF$ và $\widehat B=\widehat E$ nên hai tam giác bằng nhau (c.g.c)". Vì sao sai: góc $B$ không nằm giữa $AB$ và $AC$. Chẳng hạn, vẽ góc $\widehat{xBy}=30^\circ$, lấy $A$ trên $Bx$ với $BA=5$ cm; đường tròn tâm $A$ bán kính $3$ cm cắt tia $By$ tại hai điểm $C$ khác nhau, cho hai tam giác không bằng nhau nhưng cùng có $AB=5$ cm, $AC=3$ cm, $\widehat B=30^\circ$. Đúng: phải có góc xen giữa hai cạnh.
-- **Viết góc bằng nhau mà không nêu lí do.** Sai: "$\widehat{AOB}=\widehat{A'OB'}$" rồi kết luận ngay. Vì sao sai: người đọc cần biết vì sao hai góc bằng nhau. Đúng: viết thêm "(hai góc đối đỉnh)", "(hai góc so le trong)" hoặc "(gt)".
-- **Dùng g.c.g khi cạnh không kề hai góc.** Sai: $\widehat A=\widehat D$, $\widehat C=\widehat F$ và $AB=DE$ nên g.c.g. Vì sao sai: cạnh nằm giữa $\widehat A$ và $\widehat C$ là $AC$, không phải $AB$. Đúng: tính $\widehat B=\widehat E$ trước, khi đó $AB$ nằm giữa $\widehat A$ và $\widehat B$, rồi mới dùng g.c.g.
+- **Góc không xen giữa.** **Dòng sai** "$AB=DE$, $AC=DF$ và $\widehat B=\widehat E$ nên hai tam giác bằng nhau (c.g.c)". **Vì sao?** Góc $B$ không nằm giữa $AB$ và $AC$. Chẳng hạn, vẽ góc $\widehat{xBy}=30^\circ$, lấy $A$ trên $Bx$ với $BA=5$ cm; đường tròn tâm $A$ bán kính $3$ cm cắt tia $By$ tại hai điểm $C$ khác nhau, cho hai tam giác không bằng nhau nhưng cùng có $AB=5$ cm, $AC=3$ cm, $\widehat B=30^\circ$. **Sửa lại** Phải có góc xen giữa hai cạnh.
+- **Viết góc bằng nhau mà không nêu lí do.** **Dòng sai** "$\widehat{AOB}=\widehat{A'OB'}$" rồi kết luận ngay. **Vì sao?** Người đọc cần biết vì sao hai góc bằng nhau. **Sửa lại** Viết thêm "(hai góc đối đỉnh)", "(hai góc so le trong)" hoặc "(gt)".
+- **Dùng g.c.g khi cạnh không kề hai góc.** **Dòng sai** $\widehat A=\widehat D$, $\widehat C=\widehat F$ và $AB=DE$ nên g.c.g. **Vì sao?** Cạnh nằm giữa $\widehat A$ và $\widehat C$ là $AC$, không phải $AB$. **Sửa lại** Tính $\widehat B=\widehat E$ trước, khi đó $AB$ nằm giữa $\widehat A$ và $\widehat B$, rồi mới dùng g.c.g.
 :::
 
 **Kết nối.** Bài trước cho ta c.c.c; bài này thêm c.g.c và g.c.g. Cả ba đều nói "cần đúng ba yếu tố, và chúng phải sắp xếp đúng cách". Bài kế tiếp xét riêng tam giác vuông, nơi có thêm một góc $90^\circ$ nên chỉ cần ít dữ kiện hơn.
@@ -303,7 +303,7 @@ Người đứng bên bờ ao ở đầu bài có thể kết luận: $AB=A'B'$,
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai cạnh đã biết tương ứng với những cạnh nào ở tam giác kia?
 
 :::exercise
 Cho hai tam giác $ABC$ và $MNP$ có $AB=MN$ và $BC=NP$. Với mỗi điều kiện bổ sung sau, cho biết có kết luận được $\triangle ABC=\triangle MNP$ hay không; nếu được thì theo trường hợp nào.

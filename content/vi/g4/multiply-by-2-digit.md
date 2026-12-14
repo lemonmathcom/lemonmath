@@ -40,7 +40,7 @@ Vậy xưởng làm được $5\,640$ chiếc bánh.
 
 Vì sao viết lùi sang trái một cột? Chữ số hàng chục của $24$ là $2$ chục, nên tích riêng thứ hai thật ra là $235\times20=4\,700$. Ta bỏ chữ số 0 ở cuối và lùi một cột, giống như nhân với $10$ ở bài trước.
 
-**Kết nối.** Cách làm này dùng tính chất phân phối của phép nhân đối với phép cộng và quy tắc nhân với $10$, $100$, $1\,000$. Em sẽ dùng chúng lần nữa ở bài chia cho số có hai chữ số.
+**Kết nối.** Phương pháp này ứng dụng tính chất phân phối của phép nhân đối với phép cộng cùng quy tắc nhân với $10$, $100$, $1\,000$, nền tảng này sẽ được dùng lại khi học chia cho số có hai chữ số.
 
 ## Ví dụ
 
@@ -126,9 +126,9 @@ $$26\times35\,000=910\times1\,000=910\,000\ \text{(đồng)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Không lùi tích riêng thứ hai.** Sai: $235\times24=940+470=1\,410$. Vì sao sai: tích riêng thứ hai là $235\times20=4\,700$, không phải $470$; nếu viết thẳng cột thì đã coi $2$ chục là $2$ đơn vị. Đúng: $235\times24=5\,640$.
-- **Quên số nhớ.** Sai: $56\times23=1\,278$. Vì sao sai: $6\times3=18$ viết $8$ nhớ $1$; quên nhớ thì được $158$ thay vì $168$. Đúng: $56\times23=1\,288$.
-- **Quên nhân với $10$ khi nhân với số tròn chục.** Sai: $214\times30=642$. Vì sao sai: $642$ chỉ là $214\times3$, còn $30$ gấp $10$ lần $3$. Đúng: $214\times30=6\,420$.
+- **Không lùi tích riêng thứ hai.** **Dòng sai** $235\times24=940+470=1\,410$. **Vì sao?** Tích riêng thứ hai là $235\times20=4\,700$, không phải $470$; nếu viết thẳng cột thì đã coi $2$ chục là $2$ đơn vị. **Sửa lại** $235\times24=5\,640$.
+- **Quên số nhớ.** **Dòng sai** $56\times23=1\,278$. **Vì sao?** $6\times3=18$ viết $8$ nhớ $1$; quên nhớ thì được $158$ thay vì $168$. **Sửa lại** $56\times23=1\,288$.
+- **Quên nhân với $10$ khi nhân với số tròn chục.** **Dòng sai** $214\times30=642$. **Vì sao?** $642$ chỉ là $214\times3$, còn $30$ gấp $10$ lần $3$. **Sửa lại** $214\times30=6\,420$.
 :::
 
 ## Thuật ngữ
@@ -154,7 +154,7 @@ $$26\times35\,000=910\times1\,000=910\,000\ \text{(đồng)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Chữ số hai trong thừa số thứ hai có giá trị bao nhiêu?
 
 :::exercise
 Đặt tính rồi tính: $43\times21$.

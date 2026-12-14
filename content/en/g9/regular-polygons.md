@@ -157,7 +157,7 @@ Back to Archimedes: knowing only the number of sides and the circumradius, we ca
 
 ## Practice
 
-Each exercise comes with what you need to remember and some hints to get started. Try it yourself first, look at the hints if you get stuck, and open the solution last to compare.
+**A question to start with.** How many equal angles share the interior angle sum?
 
 :::exercise
 Find each angle of a regular decagon ($10$ sides) and of a regular polygon with $12$ sides.

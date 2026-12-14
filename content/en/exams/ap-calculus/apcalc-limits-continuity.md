@@ -138,6 +138,8 @@ In the calculator part, a table of values is a quick check: let $x$ approach $a$
 
 ## Similar exercises
 
+**A question to start with.** Which factor appears in both numerator and denominator?
+
 :::exercise Multiple choice
 What is $\displaystyle\lim_{x\to4}\frac{x^2-4x}{x^2-16}$?
 A. $0$

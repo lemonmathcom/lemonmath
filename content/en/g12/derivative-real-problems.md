@@ -156,10 +156,10 @@ So $M$ should be $2.25$ km from $H$ (that is, $5.75$ km from $A$); the least cos
 :::
 
 :::warning Common mistakes
-- **Forgetting the constraint on the variable.** Wrong: for a box made from a $60$ cm sheet by cutting squares of side $x$, solving $V'(x)=0$ gives $x=10$ and $x=30$, and both are kept. Why it is wrong: the box exists only if $0<x<30$. Right: keep only $x=10$.
-- **Finding a critical point without checking whether it is a maximum or a minimum.** Wrong: "$S'(4)=0$, so $S(4)$ is the largest". Why it is wrong: $S'$ changes sign from $-$ to $+$ at $4$. Right: $S(4)$ is the smallest.
-- **Ignoring the endpoints on a closed interval.** Wrong: concluding the largest profit without computing $P(0)$ and $P(15)$. Why it is wrong: the maximum can be at an endpoint. Right: compare all three values.
-- **Answering without units or with the wrong quantity.** Wrong: "the answer is $x=10$" when the question asks for the number of products and $x$ counts hundreds. Why it is wrong: $x=10$ means $10$ hundred. Right: $1000$ products, with a profit of $900$ million đồng.
+- **Forgetting the constraint on the variable.** **Incorrect** for a box made from a $60$ cm sheet by cutting squares of side $x$, solving $V'(x)=0$ gives $x=10$ and $x=30$, and both are kept. **Why?** The box exists only if $0<x<30$. **Correction** Keep only $x=10$.
+- **Finding a critical point without checking whether it is a maximum or a minimum.** **Incorrect** "$S'(4)=0$, so $S(4)$ is the largest". **Why?** $S'$ changes sign from $-$ to $+$ at $4$. **Correction** $S(4)$ is the smallest.
+- **Ignoring the endpoints on a closed interval.** **Incorrect** concluding the largest profit without computing $P(0)$ and $P(15)$. **Why?** The maximum can be at an endpoint. **Correction** Compare all three values.
+- **Answering without units or with the wrong quantity.** **Incorrect** "the answer is $x=10$" when the question asks for the number of products and $x$ counts hundreds. **Why?** $x=10$ means $10$ hundred. **Correction** $1000$ products, with a profit of $900$ million đồng.
 :::
 
 ## Key terms
@@ -187,7 +187,7 @@ Back to the opening question: which tank uses the least metal? We no longer gues
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution. If you get stuck, go back to the four steps above.
+**A question to start with.** Which quantity comes from differentiating with respect to time?
 
 :::exercise
 An object moves along a straight line and has travelled $s(t)=t^3-6t^2+9t$ (metres) after $t$ seconds. Find the times when the velocity is $0$, and the acceleration at those times.

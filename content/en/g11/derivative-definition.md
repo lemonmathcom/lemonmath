@@ -132,10 +132,10 @@ As $t\to2$ this tends to $20$. So the instantaneous velocity at $t=2$ is $20$ m/
 :::
 
 :::warning Common mistakes
-- **Substituting $x=x_0$ straight into the quotient.** Wrong: $\dfrac{x^2-9}{x-3}$ at $x=3$ gives $\dfrac00=0$, so $f'(3)=0$. Why it is wrong: $\dfrac00$ is undefined; we must cancel the factor $x-3$ first. Right: the quotient equals $x+3$, so the limit is $6$.
-- **Assuming continuous means differentiable.** Wrong: $y=|x|$ is continuous at $0$, so it is differentiable at $0$. Why it is wrong: the converse of the theorem is false; the one-sided limits are $1$ and $-1$. Right: $|x|$ is continuous but not differentiable at $0$.
-- **Confusing a tangent with a line that meets the graph once.** Wrong: the tangent at $x_0$ is the line that meets the graph exactly once. Why it is wrong: a tangent is defined by the gradient $f'(x_0)$ and may meet the graph again elsewhere. Right: the tangent is the line through $(x_0, f(x_0))$ with gradient $f'(x_0)$.
-- **Forgetting $f(x_0)$ in the tangent equation.** Wrong: $y=f'(x_0)(x-x_0)$. Why it is wrong: at $x=x_0$ this line gives $y=0$, so it misses the point of contact $(x_0, f(x_0))$ when $f(x_0)\neq0$. Right: $y=f'(x_0)(x-x_0)+f(x_0)$.
+- **Substituting $x=x_0$ straight into the quotient.** **Incorrect** $\dfrac{x^2-9}{x-3}$ at $x=3$ gives $\dfrac00=0$, so $f'(3)=0$. **Why?** $\dfrac00$ is undefined; we must cancel the factor $x-3$ first. **Correction** The quotient equals $x+3$, so the limit is $6$.
+- **Assuming continuous means differentiable.** **Incorrect** $y=|x|$ is continuous at $0$, so it is differentiable at $0$. **Why?** The converse of the theorem is false; the one-sided limits are $1$ and $-1$. **Correction** $|x|$ is continuous but not differentiable at $0$.
+- **Confusing a tangent with a line that meets the graph once.** **Incorrect** the tangent at $x_0$ is the line that meets the graph exactly once. **Why?** a tangent is defined by the gradient $f'(x_0)$ and may meet the graph again elsewhere. **Correction** The tangent is the line through $(x_0, f(x_0))$ with gradient $f'(x_0)$.
+- **Forgetting $f(x_0)$ in the tangent equation.** **Incorrect** $y=f'(x_0)(x-x_0)$. **Why?** At $x=x_0$ this line gives $y=0$, so it misses the point of contact $(x_0, f(x_0))$ when $f(x_0)\neq0$. **Correction** $y=f'(x_0)(x-x_0)+f(x_0)$.
 :::
 
 **Connections.** The derivative uses limits and the continuity from the lesson on [continuous functions](lesson:continuity): continuity is a necessary condition for being differentiable. The lesson on [rules of differentiation](lesson:differentiation-rules) will give quick formulas so that we need not set up a limit every time, and the lesson on the [second derivative](lesson:second-derivative) studies the rate of change of the derivative itself, such as acceleration. In practice, the derivative measures how fast any quantity changes with time or with another quantity.
@@ -165,7 +165,7 @@ As $t\to2$ this tends to $20$. So the instantaneous velocity at $t=2$ is $20$ m/
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which two function values form the numerator of the difference quotient?
 
 :::exercise
 Calculate the derivative from the definition:

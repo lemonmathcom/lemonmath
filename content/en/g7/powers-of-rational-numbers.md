@@ -207,10 +207,10 @@ So after $3$ years Mrs Hà has $92.61$ million đồng.
 :::
 
 :::warning Common mistakes
-- **Sign errors.** Wrong: $(-2)^2=-4$, or $-2^2=4$. Why it is wrong: $(-2)^2$ squares the whole number $-2$, while $-2^2$ squares only $2$ and then takes the opposite. Right: $(-2)^2=4$ and $-2^2=-4$.
-- **Raising only the numerator (or only the denominator).** Wrong: $\left(\dfrac23\right)^2=\dfrac{2^2}{3}=\dfrac43$. Why it is wrong: the square of a fraction is the product of two equal fractions, so both the numerator and the denominator are multiplied twice. Right: $\left(\dfrac23\right)^2=\dfrac{2^2}{3^2}=\dfrac49$.
-- **Mixing up adding and multiplying exponents.** Wrong: $2^3\cdot2^4=2^{12}$, or $\left(2^3\right)^4=2^7$. Why it is wrong: multiplying powers with the same base adds the exponents; a power of a power multiplies them. Right: $2^3\cdot2^4=2^7$ and $\left(2^3\right)^4=2^{12}$.
-- **Splitting a power of a sum.** Wrong: $(2+3)^2=2^2+3^2=13$. Why it is wrong: the rule is only for products and quotients. Right: $(2+3)^2=5^2=25$.
+- **Sign errors.** **Incorrect** $(-2)^2=-4$, or $-2^2=4$. **Why?** $(-2)^2$ squares the whole number $-2$, while $-2^2$ squares only $2$ and then takes the opposite. **Correction** $(-2)^2=4$ and $-2^2=-4$.
+- **Raising only the numerator (or only the denominator).** **Incorrect** $\left(\dfrac23\right)^2=\dfrac{2^2}{3}=\dfrac43$. **Why?** The square of a fraction is the product of two equal fractions, so both the numerator and the denominator are multiplied twice. **Correction** $\left(\dfrac23\right)^2=\dfrac{2^2}{3^2}=\dfrac49$.
+- **Mixing up adding and multiplying exponents.** **Incorrect** $2^3\cdot2^4=2^{12}$, or $\left(2^3\right)^4=2^7$. **Why?** Multiplying powers with the same base adds the exponents; a power of a power multiplies them. **Correction** $2^3\cdot2^4=2^7$ and $\left(2^3\right)^4=2^{12}$.
+- **Splitting a power of a sum.** **Incorrect** $(2+3)^2=2^2+3^2=13$. **Why?** The rule is only for products and quotients. **Correction** $(2+3)^2=5^2=25$.
 :::
 
 **Connections.** This lesson builds on powers of natural numbers from Year 6 and on arithmetic with rational numbers. The rules here will come back when we study real numbers and square roots, and in science when we write very large or very small numbers.
@@ -241,7 +241,7 @@ So the tank with edge $\dfrac32$ m holds $3375$ litres, and doubling the edge mu
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which parts of a fraction do you square?
 
 :::exercise
 Calculate:

@@ -122,7 +122,7 @@ Back to Nam's coin: by counting carefully, we find that heads came up six times 
 
 ## Practice
 
-Every exercise has the key idea and a hint to get you started. Have a go on your own first, use the hint if you get stuck, and open the solution last to check.
+**A question to start with.** How could you record each head as you read the results?
 
 :::exercise
 A coin is tossed $8$ times: H, H, T, H, T, T, H, H. How many times does each side come up?

@@ -179,10 +179,10 @@ So after $3$ years Mrs Hoa has about $119.10$ million dong, and after $2.5$ year
 :::
 
 :::warning Common mistakes
-- **Multiplying the exponents when multiplying powers of the same base.** Wrong: $2^3\cdot2^4=2^{12}$. Why it is wrong: when we multiply powers of the same base we add the exponents. Right: $2^3\cdot2^4=2^7$.
-- **Taking a power of a sum as the sum of the powers.** Wrong: $(4+9)^{1/2}=4^{1/2}+9^{1/2}=5$. Why it is wrong: in general $(a+b)^{\alpha}\neq a^{\alpha}+b^{\alpha}$. Right: $(4+9)^{1/2}=\sqrt{13}\approx3.61$.
-- **Forgetting to reverse the inequality when the base is less than $1$.** Wrong: $\left(\dfrac12\right)^3>\left(\dfrac12\right)^2$ because $3>2$. Why it is wrong: for $0<a<1$, a larger exponent gives a smaller value. Right: $\left(\dfrac12\right)^3=\dfrac18<\dfrac14=\left(\dfrac12\right)^2$.
-- **Allowing a negative base with a rational exponent.** Wrong: $(-8)^{1/3}=-2$ and $(-8)^{2/6}=2$ are both valid powers. Why it is wrong: the two results contradict each other although $\dfrac26=\dfrac13$. Right: powers with rational exponents are defined only when $a>0$.
+- **Multiplying the exponents when multiplying powers of the same base.** **Incorrect** $2^3\cdot2^4=2^{12}$. **Why?** When we multiply powers of the same base we add the exponents. **Correction** $2^3\cdot2^4=2^7$.
+- **Taking a power of a sum as the sum of the powers.** **Incorrect** $(4+9)^{1/2}=4^{1/2}+9^{1/2}=5$. **Why?** In general $(a+b)^{\alpha}\neq a^{\alpha}+b^{\alpha}$. **Correction** $(4+9)^{1/2}=\sqrt{13}\approx3.61$.
+- **Forgetting to reverse the inequality when the base is less than $1$.** **Incorrect** $\left(\dfrac12\right)^3>\left(\dfrac12\right)^2$ because $3>2$. **Why?** For $0<a<1$, a larger exponent gives a smaller value. **Correction** $\left(\dfrac12\right)^3=\dfrac18<\dfrac14=\left(\dfrac12\right)^2$.
+- **Allowing a negative base with a rational exponent.** **Incorrect** $(-8)^{1/3}=-2$ and $(-8)^{2/6}=2$ are both valid powers. **Why?** The two results contradict each other although $\dfrac26=\dfrac13$. **Correction** Powers with rational exponents are defined only when $a>0$.
 :::
 
 **Connections.** Powers with real exponents build on the square roots and algebraic identities you already know, and on limits to define irrational exponents. They lead to [logarithms](lesson:logarithms) (a way to "find the exponent" when the power is known) and to [exponential and logarithmic functions](lesson:exp-log-functions) (studying $a^x$ as a function). In real life, every quantity that rises or falls by a fixed ratio each period (compound interest, a bacteria count, the value of an asset losing value) is a power whose exponent is time.
@@ -212,7 +212,7 @@ So after $3$ years Mrs Hoa has about $119.10$ million dong, and after $2.5$ year
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** How must the base change when you reverse the exponent’s sign?
 
 :::exercise
 Work out:

@@ -111,8 +111,8 @@ So you open the compasses to $4$ cm.
 
 :::warning Mistakes to watch out for
 - **Mixing up radius and diameter.** This is an easy mistake to make. Wrong: a circle with radius $5$ cm has diameter $5$ cm too. Why it is wrong: the diameter is made of two radii. Right: the diameter is $5\times2=10$ cm.
-- **Thinking any segment joining two points on the circle is a diameter.** Wrong: the segment $AC$ joins two points on the circle, so it is a diameter. Why it is wrong: a diameter must pass through the centre $O$. Right: only a segment joining two points on the circle and passing through the centre is a diameter.
-- **Forgetting to halve or double.** Wrong: diameter $14$ cm means radius $14$ cm. Why it is wrong: the radius is only half. Ask yourself: the radius should be shorter than the diameter, so does the answer make sense? Right: $14\div2=7$ cm.
+- **Thinking any segment joining two points on the circle is a diameter.** **Incorrect** the segment $AC$ joins two points on the circle, so it is a diameter. **Why?** a diameter must pass through the centre $O$. **Correction** Only a segment joining two points on the circle and passing through the centre is a diameter.
+- **Forgetting to halve or double.** **Incorrect** diameter $14$ cm means radius $14$ cm. **Why?** The radius is only half. Ask yourself: the radius should be shorter than the diameter, so does the answer make sense? **Correction** $14\div2=7$ cm.
 - **Forgetting the unit.** Wrong: "Answer: $10$". A number always needs its unit. Right: "Answer: $10$ cm".
 :::
 
@@ -142,6 +142,8 @@ So Nam's question has an answer: the opening of the compasses is the radius, and
 ## Practice
 
 Each exercise gives you what you need to remember and a hint to get started. Try it yourself first, look at the hint if you are stuck, and open the solution only when you have finished. A wrong answer is not a problem; putting it right is how you learn.
+
+**A question to start with.** Which segment joins the centre to a point on the circle?
 
 :::exercise
 In a circle with centre $O$, the points $A$ and $B$ are on the circle and $O$ is on the line segment $AB$.

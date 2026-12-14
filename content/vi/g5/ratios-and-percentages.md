@@ -50,7 +50,7 @@ Vậy tỉ số là $2:5$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Không đổi cùng đơn vị.** Sai: tỉ số của $50$ cm và $2$ m là $50:2=25:1$. Vì sao sai: hai số đo khác đơn vị nên không so sánh trực tiếp được. Đúng: $50:200=1:4$.
+- **Không đổi cùng đơn vị.** **Dòng sai** tỉ số của $50$ cm và $2$ m là $50:2=25:1$. **Vì sao?** Hai số đo khác đơn vị nên không so sánh trực tiếp được. **Sửa lại** $50:200=1:4$.
 :::
 
 ## Tỉ số phần trăm
@@ -126,8 +126,8 @@ $$250\,000-50\,000=200\,000\ \text{(đồng)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên chia cho $100$.** Sai: $20\%$ của $80$ là $80\times20=1600$. Vì sao sai: $20\%=\dfrac{20}{100}$, phải chia cho $100$. Đúng: $80\times20:100=16$.
-- **Quên nhân với $100$ khi tìm tỉ số phần trăm.** Sai: tỉ số phần trăm của $24$ và $40$ là $24:40=0{,}6\%$. Vì sao sai: $0{,}6$ phải nhân với $100$ rồi mới viết $\%$. Đúng: $60\%$.
+- **Quên chia cho $100$.** **Dòng sai** $20\%$ của $80$ là $80\times20=1600$. **Vì sao?** $20\%=\dfrac{20}{100}$, phải chia cho $100$. **Sửa lại** $80\times20:100=16$.
+- **Quên nhân với $100$ khi tìm tỉ số phần trăm.** **Dòng sai** tỉ số phần trăm của $24$ và $40$ là $24:40=0{,}6\%$. **Vì sao?** $0{,}6$ phải nhân với $100$ rồi mới viết $\%$. **Sửa lại** $60\%$.
 :::
 
 ## Tỉ lệ bản đồ và ứng dụng
@@ -174,7 +174,7 @@ Vậy a) $9$ cm; b) tỉ lệ $1:500\,000$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên đổi đơn vị.** Sai: tỉ lệ $1:1\,000\,000$, đoạn dài $7$ cm trên bản đồ ứng với $7\,000\,000$ km thật. Vì sao sai: $7\,000\,000$ là số xăng-ti-mét, phải đổi ra ki-lô-mét. Đúng: $70$ km.
+- **Quên đổi đơn vị.** **Dòng sai** tỉ lệ $1:1\,000\,000$, đoạn dài $7$ cm trên bản đồ ứng với $7\,000\,000$ km thật. **Vì sao?** $7\,000\,000$ là số xăng-ti-mét, phải đổi ra ki-lô-mét. **Sửa lại** $70$ km.
 :::
 
 ## Thuật ngữ
@@ -200,7 +200,7 @@ Vậy a) $9$ cm; b) tỉ lệ $1:500\,000$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong tỉ số đầu, em viết số nào trước?
 
 :::exercise
 Viết tỉ số của: a) $15$ và $20$; b) $18$ và $12$; c) $30$ cm và $1{,}5$ m.

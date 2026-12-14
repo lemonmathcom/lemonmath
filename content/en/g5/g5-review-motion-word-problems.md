@@ -88,9 +88,9 @@ $$6\text{ h }30\text{ min}+3\text{ h }45\text{ min}=9\text{ h }75\text{ min}=10\
 :::
 
 :::warning Mistakes to watch out for
-- **Average speed as the mean of two speeds.** Wrong: $(40+60)\div2=50$ km/h. Why it is wrong: the two parts take different times. Right: total distance divided by total time gives $48$ km/h.
-- **Using the percentage as the new price.** Wrong: the price after a $20\%$ discount is $250\,000\div100\times20=50\,000$ dong. Why it is wrong: $50\,000$ dong is the discount. Right: $250\,000-50\,000=200\,000$ dong.
-- **Mixing up inverse and direct proportion.** Wrong: $4$ people take $6$ days, so $8$ people take $12$ days. Why it is wrong: more people take fewer days. Right: $3$ days.
+- **Average speed as the mean of two speeds.** **Incorrect** $(40+60)\div2=50$ km/h. **Why?** The two parts take different times. **Correction** Total distance divided by total time gives $48$ km/h.
+- **Using the percentage as the new price.** **Incorrect** the price after a $20\%$ discount is $250\,000\div100\times20=50\,000$ dong. **Why?** $50\,000$ dong is the discount. **Correction** $250\,000-50\,000=200\,000$ dong.
+- **Mixing up inverse and direct proportion.** **Incorrect** $4$ people take $6$ days, so $8$ people take $12$ days. **Why?** More people take fewer days. **Correction** $3$ days.
 :::
 
 ## Key terms
@@ -116,7 +116,7 @@ $$6\text{ h }30\text{ min}+3\text{ h }45\text{ min}=9\text{ h }75\text{ min}=10\
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What do you divide by to find the distance travelled in one hour?
 
 :::exercise
 A car travels $175$ km in $3.5$ hours. Find the speed of the car.

@@ -177,10 +177,10 @@ So there are $6$ ways: $2$, $3$, $6$, $7$, $14$ or $21$ cakes per box.
 :::
 
 :::warning Common mistakes
-- **Thinking $1$ is prime.** Wrong: "The primes below $10$ are $1$, $2$, $3$, $5$, $7$." Why it is wrong: $1$ has only one factor. Right: $2$, $3$, $5$, $7$.
-- **Thinking every odd number is prime.** Wrong: "$9$, $15$, $21$ are prime." Why it is wrong: $9=3\cdot3$, $15=3\cdot5$, $21=3\cdot7$. Right: they are composite.
-- **Stopping while a composite factor is left.** Wrong: $60=4\cdot15$. Why it is wrong: $4$ and $15$ are not prime. Right: $60=2^2\cdot3\cdot5$.
-- **Writing powers wrongly.** Wrong: $2\cdot2\cdot2=2\cdot3$. Why it is wrong: $2\cdot3$ means $2$ times $3$. Right: $2\cdot2\cdot2=2^3$.
+- **Thinking $1$ is prime.** **Incorrect** "The primes below $10$ are $1$, $2$, $3$, $5$, $7$." **Why?** $1$ has only one factor. **Correction** $2$, $3$, $5$, $7$.
+- **Thinking every odd number is prime.** **Incorrect** "$9$, $15$, $21$ are prime." **Why?** $9=3\cdot3$, $15=3\cdot5$, $21=3\cdot7$. **Correction** They are composite.
+- **Stopping while a composite factor is left.** **Incorrect** $60=4\cdot15$. **Why?** $4$ and $15$ are not prime. **Correction** $60=2^2\cdot3\cdot5$.
+- **Writing powers wrongly.** **Incorrect** $2\cdot2\cdot2=2\cdot3$. **Why?** $2\cdot3$ means $2$ times $3$. **Correction** $2\cdot2\cdot2=2^3$.
 :::
 
 ## Key terms
@@ -207,7 +207,7 @@ Back to the $13$ tiles: because $13$ is prime, there is only one way to lay them
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Does each number have any positive divisor besides one and itself?
 
 :::exercise
 Which of the numbers $2$; $15$; $23$; $27$; $31$; $49$ are prime?

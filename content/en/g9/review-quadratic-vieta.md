@@ -143,11 +143,11 @@ Suppose a rectangular plot is $5$ m longer than it is wide and has area $84$ m²
 :::
 
 :::warning Common mistakes
-- **Wrong sign for the sum.** Wrong: for $x^2-5x+3=0$, writing $x_1+x_2=\dfrac{b}{a}=-5$. Why it is wrong: the formula is $x_1+x_2=-\dfrac ba$. Right: $x_1+x_2=5$.
-- **Using Viète when the equation has no roots.** Wrong: for $x^2+2x+5=0$ ($\Delta'=-4<0$) still finding $x_1^2+x_2^2$. Why it is wrong: with no real roots there are no $x_1$, $x_2$. Right: check $\Delta\geq0$ (or $\Delta'\geq0$) first.
-- **Wrong formula for $x_1^2+x_2^2$.** Wrong: $x_1^2+x_2^2=S^2+2P$ or $S^2-P$. Why it is wrong: $(x_1+x_2)^2=x_1^2+2x_1x_2+x_2^2$. Right: $x_1^2+x_2^2=S^2-2P$.
-- **Mixing up $\Delta$ and $\Delta'$.** Wrong: using $x=\dfrac{-b'\pm\sqrt{\Delta'}}{2a}$. Why it is wrong: with $\Delta'$ the denominator is $a$, not $2a$. Right: $x=\dfrac{-b'\pm\sqrt{\Delta'}}a$.
-- **Not rejecting roots in a real-life problem.** Wrong: taking $x=-12$ as the width. Why it is wrong: dimensions must be positive. Right: compare with the conditions of the question before concluding.
+- **Wrong sign for the sum.** **Incorrect** for $x^2-5x+3=0$, writing $x_1+x_2=\dfrac{b}{a}=-5$. **Why?** The formula is $x_1+x_2=-\dfrac ba$. **Correction** $x_1+x_2=5$.
+- **Using Viète when the equation has no roots.** **Incorrect** for $x^2+2x+5=0$ ($\Delta'=-4<0$) still finding $x_1^2+x_2^2$. **Why?** With no real roots there are no $x_1$, $x_2$. **Correction** Check $\Delta\geq0$ (or $\Delta'\geq0$) first.
+- **Wrong formula for $x_1^2+x_2^2$.** **Incorrect** $x_1^2+x_2^2=S^2+2P$ or $S^2-P$. **Why?** $(x_1+x_2)^2=x_1^2+2x_1x_2+x_2^2$. **Correction** $x_1^2+x_2^2=S^2-2P$.
+- **Mixing up $\Delta$ and $\Delta'$.** **Incorrect** using $x=\dfrac{-b'\pm\sqrt{\Delta'}}{2a}$. **Why?** With $\Delta'$ the denominator is $a$, not $2a$. **Correction** $x=\dfrac{-b'\pm\sqrt{\Delta'}}a$.
+- **Not rejecting roots in a real-life problem.** **Incorrect** taking $x=-12$ as the width. **Why?** Dimensions must be positive. **Correction** Compare with the conditions of the question before concluding.
 :::
 
 **Connections.** This lesson uses the standard identities, square roots and factorising. Viète's formulas are a tool for problems about the roots of a quadratic equation, and forming a quadratic equation will be used again in the topic on solving word problems with equations.
@@ -177,7 +177,7 @@ Suppose a rectangular plot is $5$ m longer than it is wide and has area $84$ m²
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which integers multiply to the constant and add to the linear coefficient?
 
 :::exercise
 Solve the equations:

@@ -13,13 +13,13 @@ minutes: 20
 
 Khoảng những năm 1602–1604, ở Padova (Ý), Galileo Galilei cho các viên bi lăn trên máng nghiêng. Rơi tự do quá nhanh để đo, nên ông làm chậm chuyển động lại. Từ đó ông tìm ra một quy luật bất ngờ: quãng đường đi được không tỉ lệ với thời gian, mà tỉ lệ với **bình phương** của thời gian (theo MacTutor, Đại học St Andrews). Ở môn Vật lí lớp 10, quy luật rơi tự do được viết là $s=\dfrac12gt^2$ với $g\approx9{,}8$ m/s²; lấy tròn $g\approx10$ ta được $s\approx5t^2$ (mét).
 
-Hãy tưởng tượng bạn đứng trên sân thượng của một toà nhà cao $45$ m (khoảng $15$ tầng), thả một viên bi và bỏ qua sức cản của không khí. Sau bao lâu thì viên bi chạm đất? Và vì sao giây thứ ba viên bi rơi được nhiều hơn hẳn giây thứ nhất?
+Hãy tưởng tượng em đứng trên sân thượng của một toà nhà cao $45$ m (khoảng $15$ tầng), thả một viên bi và bỏ qua sức cản của không khí. Sau bao lâu thì viên bi chạm đất? Vì sao giây thứ ba viên bi rơi được nhiều hơn hẳn giây thứ nhất?
 
 ## Hàm số $y=ax^2$ ($a\neq0$)
 
 ### Khám phá: quãng đường rơi theo thời gian
 
-Để xem quy luật ấy trông thế nào, ta tính $s=5t^2$ tại vài thời điểm:
+Để xem quy luật ấy trông thế nào, ta tính $s=5t^2$ tại vài thời điểm.
 
 | $t$ (giây) | $0$ | $1$ | $2$ | $3$ |
 |---|---|---|---|---|
@@ -164,8 +164,8 @@ Vậy viên bi chạm đất sau $3$ giây; sau $2$ giây nó còn cách mặt �
 **Kết nối.** Bài này dựa trên hàm số, đồ thị (lớp 8) và căn bậc hai. Giải $ax^2=k$ là trường hợp đơn giản nhất của [phương trình bậc hai một ẩn](lesson:quadratic-equations). Parabol còn xuất hiện ở nhiều nơi khác: đó là quỹ đạo của quả bóng được ném xiên (khi bỏ qua sức cản không khí) và là đồ thị của hàm số bậc hai ở lớp 10.
 
 :::warning Những sai lầm thường gặp
-- **Bình phương cả hệ số.** Sai: với $y=-2x^2$, tại $x=-3$ tính $y=(-2\cdot(-3))^2=36$. Lí do sai: chỉ $x$ được bình phương. Đúng: $y=-2\cdot(-3)^2=-18$. Chỗ này nhiều bạn hay nhầm.
-- **Bỏ sót một giá trị của $x$.** Sai: "$x^2=9$ nên $x=3$". Lí do sai: $(-3)^2=9$ cũng đúng. Đúng: $x=3$ hoặc $x=-3$, rồi đối chiếu điều kiện của bài toán (như $t>0$).
+- **Bình phương cả hệ số.** **Dòng sai** với $y=-2x^2$, tại $x=-3$ tính $y=(-2\cdot(-3))^2=36$. **Vì sao?** Chỉ $x$ được bình phương. **Sửa lại** $y=-2\cdot(-3)^2=-18$. Chỗ này nhiều bạn hay nhầm.
+- **Bỏ sót một giá trị của $x$.** **Dòng sai** "$x^2=9$ nên $x=3$". **Vì sao?** $(-3)^2=9$ cũng đúng. **Sửa lại** $x=3$ hoặc $x=-3$, rồi đối chiếu điều kiện của bài toán (như $t>0$).
 - **Nối các điểm bằng đoạn thẳng.** Đồ thị là một đường cong trơn, ở gần đỉnh $O$ nó "tròn", không có góc nhọn.
 :::
 
@@ -193,7 +193,7 @@ Quay lại viên bi thả từ sân thượng: quãng đường rơi tỉ lệ v
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý các bước đầu tiên. Bạn hãy tự làm trước, vướng chỗ nào rồi hãy bấm xem lời giải. Làm vài bài, bạn sẽ thấy quen tay hơn mình nghĩ.
+**Gợi ý cho bài đầu.** Khi thay một số âm, em cần đặt ngoặc quanh phần nào trước khi bình phương?
 
 :::exercise
 Cho hàm số $y=3x^2$. Tính giá trị của $y$ khi $x=-2$; $x=0$; $x=\dfrac13$; $x=\sqrt3$.

@@ -190,10 +190,10 @@ Vậy các góc của khung là $65^\circ$, $115^\circ$, $65^\circ$, $115^\circ$
 :::
 
 :::warning Những sai lầm thường gặp
-- **Chỉ cần một cặp cạnh đối bằng nhau.** Sai: tứ giác có hai cạnh đối bằng nhau là hình bình hành. Lí do sai: hình thang cân có hai cạnh bên bằng nhau nhưng không phải hình bình hành. Đúng: hai cạnh đối phải vừa song song vừa bằng nhau.
-- **Nhầm góc kề với góc đối.** Sai: hai góc kề nhau của hình bình hành bằng nhau. Lí do sai: hai góc kề ở trong cùng phía của hai đường thẳng song song nên bù nhau. Đúng: $\widehat{A}+\widehat{B}=180^\circ$ và $\widehat{A}=\widehat{C}$.
-- **Cho rằng hai đường chéo bằng nhau.** Sai: trong hình bình hành, hai đường chéo bằng nhau. Lí do sai: hai đường chéo chỉ cắt nhau tại trung điểm; chúng bằng nhau khi hình bình hành là hình chữ nhật. Đúng: $OA=OC$ và $OB=OD$.
-- **Dấu hiệu đường chéo chưa đủ.** Sai: tứ giác có hai đường chéo cắt nhau là hình bình hành. Lí do sai: hai đường chéo của tứ giác lồi nào cũng cắt nhau. Đúng: phải cắt nhau tại trung điểm của mỗi đường.
+- **Chỉ cần một cặp cạnh đối bằng nhau.** **Dòng sai** tứ giác có hai cạnh đối bằng nhau là hình bình hành. **Vì sao?** Hình thang cân có hai cạnh bên bằng nhau nhưng không phải hình bình hành. **Sửa lại** Hai cạnh đối phải vừa song song vừa bằng nhau.
+- **Nhầm góc kề với góc đối.** **Dòng sai** hai góc kề nhau của hình bình hành bằng nhau. **Vì sao?** Hai góc kề ở trong cùng phía của hai đường thẳng song song nên bù nhau. **Sửa lại** $\widehat{A}+\widehat{B}=180^\circ$ và $\widehat{A}=\widehat{C}$.
+- **Cho rằng hai đường chéo bằng nhau.** **Dòng sai** trong hình bình hành, hai đường chéo bằng nhau. **Vì sao?** Hai đường chéo chỉ cắt nhau tại trung điểm; chúng bằng nhau khi hình bình hành là hình chữ nhật. **Sửa lại** $OA=OC$ và $OB=OD$.
+- **Dấu hiệu đường chéo chưa đủ.** **Dòng sai** tứ giác có hai đường chéo cắt nhau là hình bình hành. **Vì sao?** Hai đường chéo của tứ giác lồi nào cũng cắt nhau. **Sửa lại** Phải cắt nhau tại trung điểm của mỗi đường.
 :::
 
 **Kết nối.** Hình bình hành dùng nhiều đến hai đường thẳng song song và tam giác bằng nhau mà bạn đã học ở lớp 7. Nó là nền cho hình chữ nhật, hình thoi và hình vuông ở các bài sau, đều là những hình bình hành đặc biệt. Tính chất đường chéo cắt nhau tại trung điểm cũng được dùng khi học về đường trung bình của tam giác.
@@ -222,7 +222,7 @@ Vậy các góc của khung là $65^\circ$, $115^\circ$, $65^\circ$, $115^\circ$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai cạnh đối của hình bình hành có độ dài liên hệ thế nào?
 
 :::exercise
 Hình bình hành $ABCD$ có $AB=9$ cm và $AD=5$ cm. Tính $CD$, $BC$ và chu vi.

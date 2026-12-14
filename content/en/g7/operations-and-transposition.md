@@ -179,9 +179,9 @@ So the distance AB is $40$ km.
 :::
 
 :::warning Common mistakes
-- **Adding first, multiplying second.** Wrong: $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac56\cdot\dfrac32$. Why it is wrong: without brackets, multiplication comes before addition. Right: $\dfrac12+\dfrac12=1$.
-- **Removing brackets after a minus without changing signs.** Wrong: $\dfrac34-\left(\dfrac12-\dfrac13\right)=\dfrac34-\dfrac12-\dfrac13$. Why it is wrong: subtracting the whole bracket subtracts $\dfrac12$ but adds $\dfrac13$. Right: $\dfrac34-\dfrac12+\dfrac13$.
-- **Moving a term without changing its sign.** Wrong: $x+\dfrac34=\dfrac16\Rightarrow x=\dfrac16+\dfrac34$. Why it is wrong: we must subtract $\dfrac34$ from both sides. Right: $x=\dfrac16-\dfrac34$.
+- **Adding first, multiplying second.** **Incorrect** $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac56\cdot\dfrac32$. **Why?** Without brackets, multiplication comes before addition. **Correction** $\dfrac12+\dfrac12=1$.
+- **Removing brackets after a minus without changing signs.** **Incorrect** $\dfrac34-\left(\dfrac12-\dfrac13\right)=\dfrac34-\dfrac12-\dfrac13$. **Why?** Subtracting the whole bracket subtracts $\dfrac12$ but adds $\dfrac13$. **Correction** $\dfrac34-\dfrac12+\dfrac13$.
+- **Moving a term without changing its sign.** **Incorrect** $x+\dfrac34=\dfrac16\Rightarrow x=\dfrac16+\dfrac34$. **Why?** We must subtract $\dfrac34$ from both sides. **Correction** $x=\dfrac16-\dfrac34$.
 :::
 
 **Connections.** This lesson uses all four operations and the powers from the two previous lessons. Moving terms across the equals sign will become your main tool when you start solving equations in later lessons.
@@ -210,7 +210,7 @@ The opening question has its answer: Hùng is right, and the expression equals $
 
 ## Practice
 
-Each exercise comes with what you need and some hints. Try it yourself first, then open the solution.
+**A question to start with.** In the first part, do you multiply or subtract first?
 
 :::exercise
 Calculate:

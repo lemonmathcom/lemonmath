@@ -209,10 +209,10 @@ Vậy bạn Hà nói chưa đúng: phong trào đi xe đạp của hai lớp là
 :::
 
 :::warning Những chỗ hay nhầm
-- **Coi $\dfrac{a}{0}$ là phân số.** Sai: "$\dfrac{3}{0}$ là phân số có tử $3$, mẫu $0$." Vì sao sai: không có phép chia cho $0$. Đúng: mẫu của phân số phải khác $0$; còn tử thì được phép bằng $0$, ví dụ $\dfrac{0}{3}=0$.
-- **Nhân chéo sai dấu.** Sai: $\dfrac{3}{-4}=\dfrac{-9}{-12}$ "vì $3\cdot12=4\cdot9$". Vì sao sai: đã bỏ mất dấu của các số âm. Đúng: $3\cdot(-12)=-36$, còn $(-4)\cdot(-9)=36$, nên hai phân số không bằng nhau.
-- **Cộng thay vì nhân.** Sai: $\dfrac{2}{3}=\dfrac{2+2}{3+2}=\dfrac{4}{5}$. Vì sao sai: tính chất cơ bản chỉ nói về **nhân** hoặc **chia** cả tử và mẫu với cùng một số; $2\cdot5\ne3\cdot4$. Đúng: $\dfrac{2}{3}=\dfrac{2\cdot2}{3\cdot2}=\dfrac{4}{6}$.
-- **Rút gọn chưa hết.** Sai: "$\dfrac{-18}{24}=\dfrac{-9}{12}$ là phân số tối giản." Vì sao sai: $9$ và $12$ còn ước chung là $3$. Đúng: $\dfrac{-18}{24}=\dfrac{-3}{4}$.
+- **Coi $\dfrac{a}{0}$ là phân số.** **Dòng sai** "$\dfrac{3}{0}$ là phân số có tử $3$, mẫu $0$." **Vì sao?** Không có phép chia cho $0$. **Sửa lại** Mẫu của phân số phải khác $0$; còn tử thì được phép bằng $0$, ví dụ $\dfrac{0}{3}=0$.
+- **Nhân chéo sai dấu.** **Dòng sai** $\dfrac{3}{-4}=\dfrac{-9}{-12}$ "vì $3\cdot12=4\cdot9$". **Vì sao?** Đã bỏ mất dấu của các số âm. **Sửa lại** $3\cdot(-12)=-36$, còn $(-4)\cdot(-9)=36$, nên hai phân số không bằng nhau.
+- **Cộng thay vì nhân.** **Dòng sai** $\dfrac{2}{3}=\dfrac{2+2}{3+2}=\dfrac{4}{5}$. **Vì sao?** Tính chất cơ bản chỉ nói về **nhân** hoặc **chia** cả tử và mẫu với cùng một số; $2\cdot5\ne3\cdot4$. **Sửa lại** $\dfrac{2}{3}=\dfrac{2\cdot2}{3\cdot2}=\dfrac{4}{6}$.
+- **Rút gọn chưa hết.** **Dòng sai** "$\dfrac{-18}{24}=\dfrac{-9}{12}$ là phân số tối giản." **Vì sao?** $9$ và $12$ còn ước chung là $3$. **Sửa lại** $\dfrac{-18}{24}=\dfrac{-3}{4}$.
 :::
 
 ## Thuật ngữ
@@ -242,7 +242,7 @@ Mỗi giờ nhiệt độ thay đổi $\dfrac{-3}{4}$ độ: câu trả lời ch
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Trong phép chia đầu tiên, số nào sẽ trở thành tử số?
 
 :::exercise
 Viết các phép chia sau dưới dạng phân số và chỉ ra tử, mẫu của mỗi phân số:

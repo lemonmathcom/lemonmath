@@ -133,9 +133,9 @@ $$33-6=27\ (^\circ\text{C}).$$
 :::
 
 :::warning Mistakes to watch out for
-- **Thinking $1$ l is $100$ ml.** Wrong: $2\ \text{l}=200\ \text{ml}$. Why it is wrong: $1$ litre is $1000$ millilitres. Right: $2\ \text{l}=2000\ \text{ml}$.
-- **Adding measurements in different units.** Wrong: $1\ \text{l}+300\ \text{ml}=301$. Why it is wrong: one measurement is in litres and the other in millilitres. Right: $1000\ \text{ml}+300\ \text{ml}=1300\ \text{ml}$.
-- **Thinking the smaller number is warmer.** Wrong: $5\ ^\circ\text{C}$ is warmer than $30\ ^\circ\text{C}$. Why it is wrong: the higher the temperature, the warmer it is. Right: $30\ ^\circ\text{C}$ is warmer than $5\ ^\circ\text{C}$.
+- **Thinking $1$ l is $100$ ml.** **Incorrect** $2\ \text{l}=200\ \text{ml}$. **Why?** $1$ litre is $1000$ millilitres. **Correction** $2\ \text{l}=2000\ \text{ml}$.
+- **Adding measurements in different units.** **Incorrect** $1\ \text{l}+300\ \text{ml}=301$. **Why?** One measurement is in litres and the other in millilitres. **Correction** $1000\ \text{ml}+300\ \text{ml}=1300\ \text{ml}$.
+- **Thinking the smaller number is warmer.** **Incorrect** $5\ ^\circ\text{C}$ is warmer than $30\ ^\circ\text{C}$. **Why?** The higher the temperature, the warmer it is. **Correction** $30\ ^\circ\text{C}$ is warmer than $5\ ^\circ\text{C}$.
 :::
 
 **Connection.** The millilitre is like the millimetre and the gram: each is a small unit, one thousandth of a larger one. The degree Celsius is a new unit, but you still compare measurements as you compare other numbers.
@@ -162,7 +162,7 @@ $$33-6=27\ (^\circ\text{C}).$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many millilitres make a litre?
 
 :::exercise
 Convert to millilitres: a) $5\ \text{l}$; b) $3\ \text{l}\ 200\ \text{ml}$.

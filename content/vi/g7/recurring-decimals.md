@@ -230,9 +230,9 @@ Vậy cạnh tấm gỗ dài khoảng $1{,}41$ m.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Xét mẫu khi chưa rút gọn.** Sai: $\dfrac9{15}$ có mẫu chia hết cho $3$ nên là số thập phân vô hạn tuần hoàn. Lí do sai: phải rút gọn trước. Đúng: $\dfrac9{15}=\dfrac35=0{,}6$ là số thập phân hữu hạn.
-- **Viết căn bậc hai số học có hai giá trị.** Sai: $\sqrt9=\pm3$. Lí do sai: căn bậc hai số học là số không âm. Đúng: $\sqrt9=3$.
-- **Tách căn của một tổng.** Sai: $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. Lí do sai: phép lấy căn không "chia" được qua phép cộng. Đúng: $\sqrt{9+16}=\sqrt{25}=5$.
+- **Xét mẫu khi chưa rút gọn.** **Dòng sai** $\dfrac9{15}$ có mẫu chia hết cho $3$ nên là số thập phân vô hạn tuần hoàn. **Vì sao?** Phải rút gọn trước. **Sửa lại** $\dfrac9{15}=\dfrac35=0{,}6$ là số thập phân hữu hạn.
+- **Viết căn bậc hai số học có hai giá trị.** **Dòng sai** $\sqrt9=\pm3$. **Vì sao?** Căn bậc hai số học là số không âm. **Sửa lại** $\sqrt9=3$.
+- **Tách căn của một tổng.** **Dòng sai** $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. **Vì sao?** Phép lấy căn không "chia" được qua phép cộng. **Sửa lại** $\sqrt{9+16}=\sqrt{25}=5$.
 :::
 
 **Kết nối.** Bài này mở rộng thế giới số của bạn: ngoài số hữu tỉ còn có số vô tỉ như $\sqrt2$. Cách xét mẫu số dùng lại phân số tối giản của lớp 6, còn việc tính căn dùng lại luỹ thừa bậc hai ở bài trước. Ở các bài sau, ta sẽ gộp cả hai loại số vào một tập hợp chung.
@@ -261,7 +261,7 @@ Ta đã trả lời hai câu hỏi ở đầu bài: $\dfrac13=0{,}(3)$ kéo dài
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Sau khi rút gọn, mẫu số còn những thừa số nguyên tố nào?
 
 :::exercise
 Không thực hiện phép chia, hãy cho biết phân số nào viết được thành số thập phân hữu hạn: $\dfrac38$; $\dfrac7{15}$; $\dfrac9{12}$; $\dfrac{13}{40}$; $\dfrac5{18}$.

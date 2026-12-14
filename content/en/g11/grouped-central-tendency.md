@@ -136,10 +136,10 @@ So one very large value raises the mean by about $1.7$ minutes but the median by
 **Connections.** The formulas in this lesson are built on the representative values and cumulative frequencies of the previous lesson, and take their ideas from how we found the mean, median, quartiles and mode in grade 10. The mean tells us the "centre" of the data in the sense of a total, the median splits the sample in half, and the mode points to the most crowded region. When we also need to know how widely the data are spread, we use measures of spread, which follow on from these measures of central tendency.
 
 :::warning Common mistakes
-- **Forgetting to multiply by the frequencies when finding the mean.** Wrong: $\bar{x}=\dfrac{5+15+25+35+45}{5}=25$. Why it is wrong: this treats every class as having the same number of students. Right: $\bar{x}=\dfrac{6\cdot5+14\cdot15+12\cdot25+6\cdot35+2\cdot45}{40}=21$.
-- **Thinking the class containing the median is the class with the greatest frequency.** Wrong: for frequencies $15, 3, 3, 3, 16$ ($n=40$), the class containing the median is the fifth class because it is the most crowded. Why it is wrong: the cumulative frequencies $15, 18, 21$ show that $\dfrac n2=20$ lies in the third class. Right: the class containing the median is the first class with cumulative frequency $\ge\dfrac n2$.
-- **Using the frequency of the previous class instead of the cumulative frequency.** Wrong: $Q_3=12+\dfrac{37.5-18}{14}\cdot3\approx16.18$ in the salary example. Why it is wrong: $18$ is only the frequency of the second class, whereas $28$ people come before the class $[12, 15)$. Right: $C_{p-1}=28$ and $Q_3\approx14.04$.
-- **Taking the mode to be the representative value of the most crowded class.** Wrong: the mode of the journey times is $15$. Why it is wrong: the formula shows the mode is pulled towards the more crowded neighbouring class. Right: $M_o=18$.
+- **Forgetting to multiply by the frequencies when finding the mean.** **Incorrect** $\bar{x}=\dfrac{5+15+25+35+45}{5}=25$. **Why?** This treats every class as having the same number of students. **Correction** $\bar{x}=\dfrac{6\cdot5+14\cdot15+12\cdot25+6\cdot35+2\cdot45}{40}=21$.
+- **Thinking the class containing the median is the class with the greatest frequency.** **Incorrect** for frequencies $15, 3, 3, 3, 16$ ($n=40$), the class containing the median is the fifth class because it is the most crowded. **Why?** The cumulative frequencies $15, 18, 21$ show that $\dfrac n2=20$ lies in the third class. **Correction** The class containing the median is the first class with cumulative frequency $\ge\dfrac n2$.
+- **Using the frequency of the previous class instead of the cumulative frequency.** **Incorrect** $Q_3=12+\dfrac{37.5-18}{14}\cdot3\approx16.18$ in the salary example. **Why?** $18$ is only the frequency of the second class, whereas $28$ people come before the class $[12, 15)$. **Correction** $C_{p-1}=28$ and $Q_3\approx14.04$.
+- **Taking the mode to be the representative value of the most crowded class.** **Incorrect** the mode of the journey times is $15$. **Why?** The formula shows the mode is pulled towards the more crowded neighbouring class. **Correction** $M_o=18$.
 :::
 
 ## Key terms
@@ -167,7 +167,7 @@ So one very large value raises the mean by about $1.7$ minutes but the median by
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** What is the midpoint of each height interval?
 
 :::exercise
 The heights of $40$ students are grouped: $[150, 155)$ has $4$, $[155, 160)$ has $10$, $[160, 165)$ has $14$, $[165, 170)$ has $9$, $[170, 175)$ has $3$ students. Estimate the mean height (to 1 decimal place).

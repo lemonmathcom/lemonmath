@@ -123,8 +123,8 @@ Answer: 4 cm.
 :::
 
 :::warning Mistakes to watch out for
-- **Not starting to measure at the 0 mark.** Wrong: one end of the object is at the 1 mark and the other at the 8 mark, and you read 8 cm. Why it is wrong: from the 1 mark to the 8 mark there are only 7 gaps. Right: the object is 7 cm long.
-- **Comparing when the objects do not line up at one end.** Wrong: pencil A sticks out further, so A is longer, even though A's left end was placed further to the right. Why it is wrong: the left ends do not line up. Right: line up the left ends first, then compare.
+- **Not starting to measure at the 0 mark.** **Incorrect** one end of the object is at the 1 mark and the other at the 8 mark, and you read 8 cm. **Why?** From the 1 mark to the 8 mark there are only 7 gaps. **Correction** The object is 7 cm long.
+- **Comparing when the objects do not line up at one end.** **Incorrect** pencil A sticks out further, so A is longer, even though A's left end was placed further to the right. **Why?** The left ends do not line up. **Correction** Line up the left ends first, then compare.
 - **Forgetting the unit.** Wrong: "Answer: 4". Right: "Answer: 4 cm".
 :::
 
@@ -154,7 +154,7 @@ Answer: 4 cm.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which string is longer than the blue one?
 
 :::exercise
 The red string is longer than the blue string, and the blue string is longer than the yellow string. Which string is the longest? Which is the shortest?

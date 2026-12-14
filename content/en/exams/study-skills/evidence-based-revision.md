@@ -13,6 +13,8 @@ type: guide
 
 Two students each revise for 10 hours. An rereads her notes, highlights the important formulas and feels calm because everything looks familiar. Binh closes his notebook, writes the formulas from memory, sits a paper and marks it, and feels tired because he keeps finding things he has forgotten. On exam day, the one who usually does better is Binh. Why? This lesson answers with research on memory and learning, so that each hour you revise is worth more.
 
+Choose an example you think you know. Cover the solution and start from scratch. The first line you need to uncover is a useful place to focus your next session.
+
 ## The feeling of "I get it" is often misleading
 
 In 2013 a team led by Professor John Dunlosky (Kent State University, USA) reviewed the research evidence on ten common study techniques and rated how useful each one is. The results surprised many people:

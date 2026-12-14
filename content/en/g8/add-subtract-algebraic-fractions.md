@@ -135,9 +135,9 @@ So the two taps together fill the tank in $3.6$ hours ($3$ hours $36$ minutes).
 :::
 
 :::warning Mistakes to watch out for
-- **Adding numerators and denominators.** Wrong: $\dfrac1x+\dfrac1y=\dfrac{2}{x+y}$. Why it is wrong: for $x=y=1$ the left side is $2$ and the right side is $1$. Right: $\dfrac1x+\dfrac1y=\dfrac{y+x}{xy}$.
-- **Forgetting to change signs when subtracting.** Wrong: $\dfrac{x+3}{x}-\dfrac{x-1}{x}=\dfrac{x+3-x-1}{x}=\dfrac2x$. Why it is wrong: the minus sign must change the sign of the $-1$ as well. Right: $\dfrac{x+3-(x-1)}{x}=\dfrac4x$.
-- **Multiplying only the denominator.** Wrong: $\dfrac1x+\dfrac{1}{x+3}=\dfrac{1}{x(x+3)}+\dfrac{1}{x(x+3)}$. Why it is wrong: multiplying a denominator without multiplying the numerator changes the value of the fraction. Right: multiply both: $\dfrac{x+3}{x(x+3)}+\dfrac{x}{x(x+3)}$.
+- **Adding numerators and denominators.** **Incorrect** $\dfrac1x+\dfrac1y=\dfrac{2}{x+y}$. **Why?** For $x=y=1$ the left side is $2$ and the right side is $1$. **Correction** $\dfrac1x+\dfrac1y=\dfrac{y+x}{xy}$.
+- **Forgetting to change signs when subtracting.** **Incorrect** $\dfrac{x+3}{x}-\dfrac{x-1}{x}=\dfrac{x+3-x-1}{x}=\dfrac2x$. **Why?** The minus sign must change the sign of the $-1$ as well. **Correction** $\dfrac{x+3-(x-1)}{x}=\dfrac4x$.
+- **Multiplying only the denominator.** **Incorrect** $\dfrac1x+\dfrac{1}{x+3}=\dfrac{1}{x(x+3)}+\dfrac{1}{x(x+3)}$. **Why?** Multiplying a denominator without multiplying the numerator changes the value of the fraction. **Correction** Multiply both: $\dfrac{x+3}{x(x+3)}+\dfrac{x}{x(x+3)}$.
 :::
 
 **Connections.** This lesson relies directly on the basic property and simplification in [algebraic fractions](lesson:intro-algebraic-fractions), and on factorising polynomials. It prepares the lesson on [multiplying and dividing algebraic fractions](lesson:multiply-divide-algebraic-fractions), and later the solving of equations with the unknown in a denominator.
@@ -165,7 +165,7 @@ So the two taps together fill the tank in $3.6$ hours ($3$ hours $36$ minutes).
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Do the first two rational expressions share a denominator?
 
 :::exercise
 Work out:

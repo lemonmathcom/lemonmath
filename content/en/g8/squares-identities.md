@@ -175,10 +175,10 @@ So the area decreases by $25$ m², for every value $x>5$. When $x=40$, the old y
 :::
 
 :::warning Common mistakes
-- **Forgetting the term $2ab$.** Wrong: $(x+3)^2=x^2+9$. Why it is wrong: it loses the two cross products $3x+3x$. Right: $(x+3)^2=x^2+6x+9$.
-- **Wrong sign on the last term.** Wrong: $(x-4)^2=x^2-8x-16$. Why it is wrong: $(-4)^2=+16$. Right: $(x-4)^2=x^2-8x+16$.
-- **Forgetting to square the coefficient.** Wrong: $(2x)^2=2x^2$. Why it is wrong: $(2x)^2=2^2\cdot x^2$. Right: $(2x)^2=4x^2$.
-- **Mixing up the difference of two squares with the square of a difference.** Wrong: $x^2-9=(x-3)^2$. Why it is wrong: $(x-3)^2=x^2-6x+9$. Right: $x^2-9=(x-3)(x+3)$.
+- **Forgetting the term $2ab$.** **Incorrect** $(x+3)^2=x^2+9$. **Why?** It loses the two cross products $3x+3x$. **Correction** $(x+3)^2=x^2+6x+9$.
+- **Wrong sign on the last term.** **Incorrect** $(x-4)^2=x^2-8x-16$. **Why?** $(-4)^2=+16$. **Correction** $(x-4)^2=x^2-8x+16$.
+- **Forgetting to square the coefficient.** **Incorrect** $(2x)^2=2x^2$. **Why?** $(2x)^2=2^2\cdot x^2$. **Correction** $(2x)^2=4x^2$.
+- **Mixing up the difference of two squares with the square of a difference.** **Incorrect** $x^2-9=(x-3)^2$. **Why?** $(x-3)^2=x^2-6x+9$. **Correction** $x^2-9=(x-3)(x+3)$.
 :::
 
 **Connections.** These identities are special results of the multiplication of polynomials from the last lesson. They let us expand very quickly, and when read backwards they are the main tool for factorising polynomials in the lessons that follow.
@@ -206,7 +206,7 @@ So the area decreases by $25$ m², for every value $x>5$. When $x=40$, the old y
 
 ## Practice
 
-Each exercise has the knowledge you need and the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which factors make up the middle term in the square of a sum?
 
 :::exercise
 Expand:

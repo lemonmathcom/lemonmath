@@ -192,6 +192,8 @@ $$\sqrt5\cdot\frac{8}{\sqrt5}=8\ \text{(km)}.$$
 
 Các bài tập xếp từ dễ đến khó, và mỗi bài ghi rõ nó thuộc dạng câu hỏi nào trong đề thi. Bạn cứ làm theo thứ tự. Nếu vướng ở một dạng nào, hãy quay lại phần ôn tương ứng ở trên rồi làm lại.
 
+**Gợi ý cho bài đầu.** Thay tọa độ điểm đã cho giúp loại những phương án nào?
+
 :::exercise Trắc nghiệm
 Mặt phẳng đi qua $M(1; -2; 3)$ và có vectơ pháp tuyến $\vec n=(2; -1; 1)$ có phương trình là
 

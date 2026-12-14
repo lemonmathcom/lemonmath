@@ -4,7 +4,7 @@ description: Lưu bài học, lời giải, trắc nghiệm và đề thi Toán 
 lead: Chọn lớp và bấm Tải về. Đợi tải xong, tắt Wi-Fi và dữ liệu di động rồi mở lại bài trên chính máy này.
 ---
 
-Chỉ cần một chương? Mở chương đó khi đang có mạng và bấm **Tải chương này**.
+Ngày mai bạn cần học ở nơi không có mạng? Khi còn kết nối, mở chương cần dùng và bấm **Tải chương này**. Trước khi đi, thử ngắt mạng rồi mở lại một bài trong chương.
 
 <details class="off-guide">
 <summary>Cách mở bài đã lưu và quản lý tải về</summary>

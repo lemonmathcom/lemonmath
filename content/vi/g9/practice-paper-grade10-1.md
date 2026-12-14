@@ -67,10 +67,10 @@ Vậy bạn đó được $6{,}5$ điểm và nên ưu tiên ôn bài toán lậ
 :::
 
 :::warning Lỗi hay gặp khi làm đề thử
-- **Làm đề không bấm giờ.** Sai: vừa làm vừa tra sách và nghỉ lâu. Vì sao sai: không biết mình làm được bao nhiêu điểm trong thời gian thật. Đúng: đặt đồng hồ $120$ phút và chỉ xem lời giải sau khi hết giờ.
-- **Chấm điểm quá dễ dãi.** Sai: thấy đáp số đúng là cho điểm tối đa. Vì sao sai: bài thi chấm theo từng bước. Đúng: chấm theo barem, trừ điểm khi thiếu điều kiện, thiếu lí do hoặc thiếu kết luận.
-- **Chỉ làm đề mà không sửa lỗi.** Sai: làm liền năm đề không xem lại. Vì sao sai: các lỗi giống nhau xuất hiện ở đề sau. Đúng: sau mỗi đề, ghi sổ lỗi và ôn riêng nhóm lỗi nhiều điểm nhất.
-- **Không thử lại nghiệm.** Sai: nộp bài ngay khi có kết quả. Vì sao sai: sai dấu có thể phát hiện chỉ sau vài giây thử lại. Đúng: thay nghiệm vào đề bài để kiểm tra.
+- **Làm đề không bấm giờ.** **Dòng sai** vừa làm vừa tra sách và nghỉ lâu. **Vì sao?** Không biết mình làm được bao nhiêu điểm trong thời gian thật. **Sửa lại** Đặt đồng hồ $120$ phút và chỉ xem lời giải sau khi hết giờ.
+- **Chấm điểm quá dễ dãi.** **Dòng sai** thấy đáp số đúng là cho điểm tối đa. **Vì sao?** Bài thi chấm theo từng bước. **Sửa lại** Chấm theo barem, trừ điểm khi thiếu điều kiện, thiếu lí do hoặc thiếu kết luận.
+- **Chỉ làm đề mà không sửa lỗi.** **Dòng sai** làm liền năm đề không xem lại. **Vì sao?** Các lỗi giống nhau xuất hiện ở đề sau. **Sửa lại** Sau mỗi đề, ghi sổ lỗi và ôn riêng nhóm lỗi nhiều điểm nhất.
+- **Không thử lại nghiệm.** **Dòng sai** nộp bài ngay khi có kết quả. **Vì sao?** Sai dấu có thể phát hiện chỉ sau vài giây thử lại. **Sửa lại** Thay nghiệm vào đề bài để kiểm tra.
 :::
 
 **Kết nối.** Đề số 1 dùng lại các chuyên đề đã ôn: biểu thức chứa căn, bài toán lập phương trình, hệ phương trình, parabol và đường thẳng, hình học đường tròn và hệ thức lượng. Cách chấm điểm và ghi sổ lỗi ở trên là phần tiếp nối của bài tổng quan về đề thi vào lớp 10.
@@ -100,6 +100,8 @@ Vậy bạn đó được $6{,}5$ điểm và nên ưu tiên ôn bài toán lậ
 ## Luyện tập
 
 Dưới đây là **đề số 1**. Hãy đặt đồng hồ $120$ phút, làm bài rồi mới mở lời giải. Các bài $1$ đến $5$ là đề thi, các bài còn lại là bài tập chấm điểm và lập kế hoạch sau khi làm đề.
+
+**Gợi ý cho bài đầu.** Các mẫu số của biểu thức sẽ bằng không trong trường hợp nào?
 
 :::exercise
 **Bài 1.** ($2{,}0$ điểm) Cho biểu thức

@@ -143,11 +143,11 @@ Giả sử một mảnh đất hình chữ nhật có chiều dài hơn chiều 
 :::
 
 :::warning Lỗi hay gặp
-- **Nhầm dấu của tổng.** Sai: với $x^2-5x+3=0$, viết $x_1+x_2=\dfrac{b}{a}=-5$. Vì sao sai: công thức là $x_1+x_2=-\dfrac ba$. Đúng: $x_1+x_2=5$.
-- **Dùng Viète khi phương trình vô nghiệm.** Sai: với $x^2+2x+5=0$ ($\Delta'=-4<0$) vẫn tính $x_1^2+x_2^2$. Vì sao sai: không có nghiệm thực thì không có $x_1$, $x_2$. Đúng: kiểm tra $\Delta\geq0$ (hoặc $\Delta'\geq0$) trước.
-- **Tính $x_1^2+x_2^2$ sai.** Sai: $x_1^2+x_2^2=S^2+2P$ hoặc $S^2-P$. Vì sao sai: $(x_1+x_2)^2=x_1^2+2x_1x_2+x_2^2$. Đúng: $x_1^2+x_2^2=S^2-2P$.
-- **Nhầm giữa $\Delta$ và $\Delta'$.** Sai: dùng $x=\dfrac{-b'\pm\sqrt{\Delta'}}{2a}$. Vì sao sai: khi dùng $\Delta'$ thì mẫu là $a$, không phải $2a$. Đúng: $x=\dfrac{-b'\pm\sqrt{\Delta'}}a$.
-- **Không loại nghiệm trong bài toán thực tế.** Sai: lấy cả $x=-12$ làm chiều rộng. Vì sao sai: kích thước phải dương. Đúng: đối chiếu với điều kiện của đề rồi mới kết luận.
+- **Nhầm dấu của tổng.** **Dòng sai** với $x^2-5x+3=0$, viết $x_1+x_2=\dfrac{b}{a}=-5$. **Vì sao?** Công thức là $x_1+x_2=-\dfrac ba$. **Sửa lại** $x_1+x_2=5$.
+- **Dùng Viète khi phương trình vô nghiệm.** **Dòng sai** với $x^2+2x+5=0$ ($\Delta'=-4<0$) vẫn tính $x_1^2+x_2^2$. **Vì sao?** Không có nghiệm thực thì không có $x_1$, $x_2$. **Sửa lại** Kiểm tra $\Delta\geq0$ (hoặc $\Delta'\geq0$) trước.
+- **Tính $x_1^2+x_2^2$ sai.** **Dòng sai** $x_1^2+x_2^2=S^2+2P$ hoặc $S^2-P$. **Vì sao?** $(x_1+x_2)^2=x_1^2+2x_1x_2+x_2^2$. **Sửa lại** $x_1^2+x_2^2=S^2-2P$.
+- **Nhầm giữa $\Delta$ và $\Delta'$.** **Dòng sai** dùng $x=\dfrac{-b'\pm\sqrt{\Delta'}}{2a}$. **Vì sao?** Khi dùng $\Delta'$ thì mẫu là $a$, không phải $2a$. **Sửa lại** $x=\dfrac{-b'\pm\sqrt{\Delta'}}a$.
+- **Không loại nghiệm trong bài toán thực tế.** **Dòng sai** lấy cả $x=-12$ làm chiều rộng. **Vì sao?** Kích thước phải dương. **Sửa lại** Đối chiếu với điều kiện của đề rồi mới kết luận.
 :::
 
 **Kết nối.** Bài này dùng hằng đẳng thức đáng nhớ, căn bậc hai và cách phân tích đa thức. Hệ thức Viète là công cụ để làm các bài toán về nghiệm của phương trình bậc hai, và lập phương trình bậc hai sẽ dùng lại ở chuyên đề giải bài toán bằng cách lập phương trình.
@@ -177,7 +177,7 @@ Giả sử một mảnh đất hình chữ nhật có chiều dài hơn chiều 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý bước đầu. Hãy tự làm trước rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Có hai số nguyên nào có tích bằng số hạng tự do và tổng bằng hệ số bậc nhất không?
 
 :::exercise
 Giải các phương trình:

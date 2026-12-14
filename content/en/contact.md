@@ -3,7 +3,7 @@ title: Contact
 description: Lemonmath's email, phone, WhatsApp, Telegram and Zalo, for reporting a mistake in a lesson, asking about My classes, sharing an idea, working together, or asking to see or delete your data.
 ---
 
-Lemonmath always wants to hear from students, parents and teachers. One small suggestion can make a lesson clearer for thousands of other learners.
+Spotted a questionable answer or a step that needs explaining? Send us the lesson link, question number and the line you want us to look at. For a display problem, tell us whether you used a phone or a computer.
 
 ## Contact
 

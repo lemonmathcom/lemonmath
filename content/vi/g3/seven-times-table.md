@@ -105,9 +105,9 @@ Vậy chuyến du lịch dài $7$ tuần.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Lấy thiếu một nhóm.** Sai: $7\times6=36$. Vì sao sai: $36$ là $6\times6$, nên em vẫn thiếu một nhóm, chưa đủ $7$ nhóm. Đúng: $7\times6=35+7=42$.
-- **Cộng thay cho nhân.** Sai: $7\times3=10$. Vì sao sai: $7+3$ là phép cộng, còn $7\times3$ là $3$ nhóm $7$. Đúng: $7\times3=21$.
-- **Chia nhầm.** Sai: $56:7=7$. Vì sao sai: $7\times7=49$, không phải $56$. Đúng: $7\times8=56$ nên $56:7=8$.
+- **Lấy thiếu một nhóm.** **Dòng sai** $7\times6=36$. **Vì sao?** $36$ là $6\times6$, nên em vẫn thiếu một nhóm, chưa đủ $7$ nhóm. **Sửa lại** $7\times6=35+7=42$.
+- **Cộng thay cho nhân.** **Dòng sai** $7\times3=10$. **Vì sao?** $7+3$ là phép cộng, còn $7\times3$ là $3$ nhóm $7$. **Sửa lại** $7\times3=21$.
+- **Chia nhầm.** **Dòng sai** $56:7=7$. **Vì sao?** $7\times7=49$, không phải $56$. **Sửa lại** $7\times8=56$ nên $56:7=8$.
 - **Quên đơn vị.** Sai: "Đáp số: $7$". Đúng: "Đáp số: $7$ tuần".
 Chỗ này nhiều bạn hay nhầm, nên em cứ yên tâm: kiểm tra lại một lượt là bắt được ngay.
 :::
@@ -136,7 +136,7 @@ Quay lại câu hỏi đầu bài: số ngày của năm tuần lễ, em tìm đ
 
 ## Luyện tập
 
-Mỗi bài có kèm phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, chỗ nào vướng thì mới mở lời giải. Làm sai một lần cũng không sao, vì chính chỗ sai giúp em nhớ lâu.
+**Gợi ý cho bài đầu.** Từ hai nhóm bảy thêm một nhóm, em đếm tiếp thế nào?
 
 :::exercise
 Tính:

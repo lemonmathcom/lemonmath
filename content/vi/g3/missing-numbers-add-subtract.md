@@ -114,9 +114,9 @@ Vậy lúc đầu Bình có $18$ viên bi.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cộng thay vì trừ ở phép cộng.** Sai: $\square+6=14$ nên $\square=14+6=20$. Vì sao sai: $20+6=26$, không bằng $14$. Đúng: $\square=14-6=8$.
-- **Trừ thay vì cộng khi tìm số bị trừ.** Sai: $\square-5=12$ nên $\square=12-5=7$. Vì sao sai: $7-5=2$, không bằng $12$. Đúng: $\square=12+5=17$.
-- **Nhầm vị trí số trừ.** Sai: $20-\square=13$ nên $\square=20+13=33$. Vì sao sai: $20-33$ không làm được ở đây. Đúng: $\square=20-13=7$.
+- **Cộng thay vì trừ ở phép cộng.** **Dòng sai** $\square+6=14$ nên $\square=14+6=20$. **Vì sao?** $20+6=26$, không bằng $14$. **Sửa lại** $\square=14-6=8$.
+- **Trừ thay vì cộng khi tìm số bị trừ.** **Dòng sai** $\square-5=12$ nên $\square=12-5=7$. **Vì sao?** $7-5=2$, không bằng $12$. **Sửa lại** $\square=12+5=17$.
+- **Nhầm vị trí số trừ.** **Dòng sai** $20-\square=13$ nên $\square=20+13=33$. **Vì sao?** $20-33$ không làm được ở đây. **Sửa lại** $\square=20-13=7$.
 Chỗ này nhiều bạn hay nhầm. Em thử lại bằng cách đặt kết quả vào ô trống là phát hiện ngay.
 :::
 
@@ -144,7 +144,7 @@ Với chuyện của Lan ở đầu bài, ta lấy tổng trừ đi số hình m
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em thử tự làm trước đã. Nếu bí, em đọc gợi ý, rồi mới mở lời giải để so với bài của mình.
+**Gợi ý cho bài đầu.** Trong phép cộng, ô trống là số hạng hay tổng?
 
 :::exercise
 Tìm $\square$, biết $\square+8=15$.

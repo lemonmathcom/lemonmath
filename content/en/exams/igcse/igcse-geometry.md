@@ -130,6 +130,8 @@ So $PT=12$ cm (tangent $\perp$ radius).
 
 ## Similar exercises
 
+**A question to start with.** How many triangles can you form from one vertex of a convex hexagon?
+
 :::exercise
 Find the sum of the interior angles of a hexagon, and the size of each interior angle of a regular hexagon.
 

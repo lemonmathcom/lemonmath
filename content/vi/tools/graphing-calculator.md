@@ -3,6 +3,10 @@ title: Vẽ đồ thị hàm số trực tuyến, có thanh trượt và bảng 
 description: Vẽ đồ thị nhiều hàm số cùng lúc, thanh trượt tham số a, b, c, bảng giá trị, nghiệm và giao điểm, dò toạ độ, lưu ảnh PNG hay SVG.
 ---
 
+## Thử một ví dụ
+
+Thử tìm trên đồ thị hai nghiệm của phương trình $x^2-2x-3=0$. Khi đường cong hiện ra, hãy đọc hoành độ của hai giao điểm với trục ngang rồi thay từng số vào vế trái để kiểm tra.
+
 ## Cách dùng
 
 1. Gõ công thức vào ô $f(x) =$, ví dụ `x^2 - 2x - 3`. Đồ thị hiện ngay khi bạn gõ xong.

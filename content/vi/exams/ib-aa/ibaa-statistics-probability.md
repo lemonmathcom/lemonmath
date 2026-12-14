@@ -128,6 +128,8 @@ Chiều cao học sinh trong một trường có phân phối chuẩn với trun
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Từ trung bình cộng, làm sao tìm lại tổng của nhóm ban đầu?
+
 :::exercise Một giá trị còn thiếu
 Năm số có trung bình $12$. Thêm số thứ sáu thì trung bình thành $13$. Tìm số thứ sáu. [3 marks]
 

@@ -104,9 +104,9 @@ So $7$ plates are needed.
 :::
 
 :::warning Mistakes to watch out for
-- **Adding instead of multiplying.** Wrong: $3\times 4=7$. Why it is wrong: $7$ is the answer to $3+4$. Right: $3\times 4=3+3+3+3=12$.
-- **Slipping to the next row.** Wrong: $3\times 7=24$. Why it is wrong: $24$ is the answer to $3\times 8$. Right: $3\times 7=21$.
-- **Subtracting instead of dividing.** Wrong: $12\div 3=9$. Why it is wrong: this is $12-3$. Right: $12\div 3=4$, because $3\times 4=12$.
+- **Adding instead of multiplying.** **Incorrect** $3\times 4=7$. **Why?** $7$ is the answer to $3+4$. **Correction** $3\times 4=3+3+3+3=12$.
+- **Slipping to the next row.** **Incorrect** $3\times 7=24$. **Why?** $24$ is the answer to $3\times 8$. **Correction** $3\times 7=21$.
+- **Subtracting instead of dividing.** **Incorrect** $12\div 3=9$. **Why?** This is $12-3$. **Correction** $12\div 3=4$, because $3\times 4=12$.
 Many pupils slip up here, so do not worry. A quick check will catch it.
 :::
 
@@ -135,7 +135,7 @@ Back to Mai's problem: $5$ boxes with $3$ cakes in each make $3\times 5=15$ cake
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to start you off. Try it yourself first, and open the solution only when you are stuck. A slip along the way is fine, because that is how the method sticks.
+**A question to start with.** Starting at zero, where do five jumps of three take you?
 
 :::exercise
 Work out in your head: a) $3\times 5$; b) $3\times 8$.

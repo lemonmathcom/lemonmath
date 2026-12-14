@@ -14,6 +14,8 @@ type: guide
 
 What does the course cover, how is it examined, and how should you revise? This guide takes those three questions in turn. IB Mathematics: Analysis and Approaches (AA) is the IB Diploma course for students who enjoy algebra, abstraction and proof, and it is the usual choice for future engineers, scientists and economists. It comes at two levels, Standard Level (SL) and Higher Level (HL). The sections below describe the current course, whose last exams are in November 2028. A new course will be taught from August 2027 with first exams in May 2029; if you start the Diploma after that, check the official IB pages for the new structure.
 
+Find your level, SL or HL. As you read about each paper, jot down one skill to try on a specimen question.
+
 ## The papers at SL and HL
 
 | | SL | HL |

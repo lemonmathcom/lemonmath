@@ -118,6 +118,8 @@ Trước khi lấy đạo hàm, hãy dừng một nhịp và gọi tên các l�
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Phép toán cuối cùng tác động lên biểu thức dưới căn là gì?
+
 :::exercise Tự luận
 Với $f(x)=\sqrt{x^2+9}$, tính $f'(4)$.
 

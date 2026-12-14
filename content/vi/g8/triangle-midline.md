@@ -134,10 +134,10 @@ Vậy khoảng cách $AB$ là $37$ m.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nối hai điểm bất kì trên hai cạnh.** Sai: $D\in AB$, $E\in AC$ bất kì thì $DE\parallel BC$ và $DE=\dfrac12BC$. Lí do sai: tính chất chỉ đúng khi $D$ và $E$ là trung điểm. Đúng: phải kiểm tra $D$, $E$ là trung điểm của hai cạnh.
-- **Quên một nửa.** Sai: $DE=BC$ hoặc $DE=2BC$. Lí do sai: đường trung bình bằng nửa cạnh thứ ba, ngắn hơn cạnh đó. Đúng: $DE=\dfrac12BC$, hay $BC=2DE$.
-- **Nhầm đường trung bình với đường trung tuyến.** Sai: đoạn nối đỉnh $A$ với trung điểm $M$ của $BC$ là đường trung bình. Lí do sai: đoạn $AM$ nối một đỉnh với trung điểm cạnh đối, đó là đường trung tuyến, và nó không song song với cạnh nào. Đúng: đường trung bình nối hai trung điểm của hai cạnh.
-- **Nhầm cạnh song song.** Sai: $DE$ là đường trung bình ứng với $BC$ nên $DE\parallel AB$. Lí do sai: $DE$ chỉ song song với cạnh mà nó không cắt, tức là $BC$. Đúng: $DE\parallel BC$ và $DE=\dfrac12BC$.
+- **Nối hai điểm bất kì trên hai cạnh.** **Dòng sai** $D\in AB$, $E\in AC$ bất kì thì $DE\parallel BC$ và $DE=\dfrac12BC$. **Vì sao?** Tính chất chỉ đúng khi $D$ và $E$ là trung điểm. **Sửa lại** Phải kiểm tra $D$, $E$ là trung điểm của hai cạnh.
+- **Quên một nửa.** **Dòng sai** $DE=BC$ hoặc $DE=2BC$. **Vì sao?** Đường trung bình bằng nửa cạnh thứ ba, ngắn hơn cạnh đó. **Sửa lại** $DE=\dfrac12BC$, hay $BC=2DE$.
+- **Nhầm đường trung bình với đường trung tuyến.** **Dòng sai** đoạn nối đỉnh $A$ với trung điểm $M$ của $BC$ là đường trung bình. **Vì sao?** Đoạn $AM$ nối một đỉnh với trung điểm cạnh đối, đó là đường trung tuyến, và nó không song song với cạnh nào. **Sửa lại** Đường trung bình nối hai trung điểm của hai cạnh.
+- **Nhầm cạnh song song.** **Dòng sai** $DE$ là đường trung bình ứng với $BC$ nên $DE\parallel AB$. **Vì sao?** $DE$ chỉ song song với cạnh mà nó không cắt, tức là $BC$. **Sửa lại** $DE\parallel BC$ và $DE=\dfrac12BC$.
 :::
 
 **Kết nối.** Đường trung bình là hệ quả trực tiếp của định lí Thalès và định lí Thalès đảo ở bài trước, và khi chứng minh ta còn dùng hình bình hành. Với hình bình hành, hình chữ nhật và hình thoi, đường trung bình giúp ta chứng minh nhiều tính chất của tứ giác nối trung điểm các cạnh.
@@ -166,7 +166,7 @@ Vậy khoảng cách $AB$ là $37$ m.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đoạn nối hai trung điểm song song với cạnh nào?
 
 :::exercise
 Tam giác $ABC$ có $BC=18$ cm. Gọi $D$, $E$ là trung điểm của $AB$, $AC$. Tính $DE$.

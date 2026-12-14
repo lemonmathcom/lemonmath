@@ -21,7 +21,7 @@ Lan tính nhẩm: giảm $25\%$ của $240$ nghìn cũng là giảm $60$ nghìn.
 Thương trong phép chia số $a$ cho số $b$ ($b\ne0$) gọi là **tỉ số** của $a$ và $b$, kí hiệu $a:b$ hoặc $\dfrac{a}{b}$.
 :::
 
-Tỉ số cho biết $a$ gấp bao nhiêu lần $b$, hay $a$ bằng mấy phần $b$. Ví dụ, lớp có $15$ bạn nam và $20$ bạn nữ thì tỉ số giữa số bạn nam và số bạn nữ là $\dfrac{15}{20}=\dfrac34$: cứ $3$ bạn nam thì có $4$ bạn nữ.
+Tỉ số cho biết số $a$ gấp mấy lần số $b$, hoặc $a$ bằng mấy phần $b$. Ví dụ, lớp có $15$ bạn nam và $20$ bạn nữ thì tỉ số giữa số bạn nam và số bạn nữ là $\dfrac{15}{20}=\dfrac34$, nghĩa là cứ $3$ bạn nam thì có $4$ bạn nữ.
 
 Khác với phân số, trong tỉ số $\dfrac{a}{b}$ thì $a$ và $b$ có thể là số nguyên, phân số hay số thập phân. Chẳng hạn $\dfrac{1{,}5}{2}$ là một tỉ số, dù nó không phải là một phân số.
 
@@ -179,10 +179,10 @@ Vậy a) mỗi cửa hàng giảm $60$ nghìn đồng, áo ở cửa hàng thứ
 :::
 
 :::warning Những chỗ hay nhầm
-- **Không đổi về cùng đơn vị.** Sai: tỉ số của $3$ m và $75$ cm là $\dfrac{3}{75}=\dfrac{1}{25}$. Vì sao sai: mét và xăng-ti-mét chưa cùng đơn vị. Đúng: $\dfrac{300}{75}=4$.
-- **Quên nhân với $100\%$.** Sai: tỉ số phần trăm của $3$ và $8$ là $0{,}375\%$. Vì sao sai: $\dfrac38=0{,}375$ là tỉ số, muốn có phần trăm phải nhân với $100\%$. Đúng: $37{,}5\%$.
-- **Nhân khi phải chia.** Sai: "$35\%$ số học sinh là $14$, vậy có $14\cdot\dfrac{35}{100}=4{,}9$ học sinh." Vì sao sai: cái toàn bộ chưa biết, phải chia; số học sinh cũng không thể là $4{,}9$. Đúng: $14:\dfrac{35}{100}=40$.
-- **Cho rằng tăng rồi giảm cùng một phần trăm thì về giá cũ.** Sai: tăng $10\%$ rồi giảm $10\%$ thì về giá ban đầu. Vì sao sai: lần giảm tính trên giá đã tăng, lớn hơn giá ban đầu. Đúng: giá cuối bằng $99\%$ giá ban đầu (xem bài Thử thách).
+- **Không đổi về cùng đơn vị.** **Dòng sai** tỉ số của $3$ m và $75$ cm là $\dfrac{3}{75}=\dfrac{1}{25}$. **Vì sao?** Mét và xăng-ti-mét chưa cùng đơn vị. **Sửa lại** $\dfrac{300}{75}=4$.
+- **Quên nhân với $100\%$.** **Dòng sai** tỉ số phần trăm của $3$ và $8$ là $0{,}375\%$. **Vì sao?** $\dfrac38=0{,}375$ là tỉ số, muốn có phần trăm phải nhân với $100\%$. **Sửa lại** $37{,}5\%$.
+- **Nhân khi phải chia.** **Dòng sai** "$35\%$ số học sinh là $14$, vậy có $14\cdot\dfrac{35}{100}=4{,}9$ học sinh." **Vì sao?** Cái toàn bộ chưa biết, phải chia; số học sinh cũng không thể là $4{,}9$. **Sửa lại** $14:\dfrac{35}{100}=40$.
+- **Cho rằng tăng rồi giảm cùng một phần trăm thì về giá cũ.** **Dòng sai** tăng $10\%$ rồi giảm $10\%$ thì về giá ban đầu. **Vì sao?** Lần giảm tính trên giá đã tăng, lớn hơn giá ban đầu. **Sửa lại** Giá cuối bằng $99\%$ giá ban đầu (xem bài Thử thách).
 :::
 
 ## Thuật ngữ
@@ -210,7 +210,7 @@ Hai tấm biển khuyến mãi ở đầu bài giảm cùng một khoản tiền
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Em cần đổi hai độ dài về cùng đơn vị nào?
 
 :::exercise
 Tìm tỉ số của:

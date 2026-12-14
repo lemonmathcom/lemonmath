@@ -126,9 +126,9 @@ Số hộp xếp được là $1\,820:20=91$ (hộp).
 :::
 
 :::warning Những lỗi em hay gặp
-- **So sánh từ phải sang trái.** Sai: $1\,205\,900>1\,250\,400$ vì $9>4$. Vì sao sai: chữ số hàng cao có giá trị lớn hơn nên phải so sánh từ trái sang phải. Đúng: $1\,250\,400>1\,205\,900$ vì ở hàng chục nghìn $5>0$.
-- **Làm tròn mà chỉ nhìn chữ số của hàng cần làm tròn.** Sai: $1\,250\,400$ làm tròn đến hàng trăm nghìn là $1\,200\,000$. Vì sao sai: phải nhìn chữ số bên phải, ở đây là $5$, nên phải tăng lên. Đúng: $1\,300\,000$.
-- **Cộng trước khi chia.** Sai: $48+36:4=84:4=21$. Vì sao sai: chia phải làm trước cộng. Đúng: $48+36:4=48+9=57$.
+- **So sánh từ phải sang trái.** **Dòng sai** $1\,205\,900>1\,250\,400$ vì $9>4$. **Vì sao?** Chữ số hàng cao có giá trị lớn hơn nên phải so sánh từ trái sang phải. **Sửa lại** $1\,250\,400>1\,205\,900$ vì ở hàng chục nghìn $5>0$.
+- **Làm tròn mà chỉ nhìn chữ số của hàng cần làm tròn.** **Dòng sai** $1\,250\,400$ làm tròn đến hàng trăm nghìn là $1\,200\,000$. **Vì sao?** Phải nhìn chữ số bên phải, ở đây là $5$, nên phải tăng lên. **Sửa lại** $1\,300\,000$.
+- **Cộng trước khi chia.** **Dòng sai** $48+36:4=84:4=21$. **Vì sao?** Chia phải làm trước cộng. **Sửa lại** $48+36:4=48+9=57$.
 :::
 
 ## Thuật ngữ
@@ -156,7 +156,7 @@ Số hộp xếp được là $1\,820:20=91$ (hộp).
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Nhóm nào trong cách đọc cho biết số nghìn?
 
 :::exercise
 Viết số: tám triệu bốn trăm linh năm nghìn hai trăm ba mươi.

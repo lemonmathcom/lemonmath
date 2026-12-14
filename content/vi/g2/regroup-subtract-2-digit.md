@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép trừ có nhớ.
 :::
 
-Trong thư viện lớp có $52$ quyển truyện. Các bạn đã mượn đi $27$ quyển. Hỏi thư viện còn lại bao nhiêu quyển truyện?
+Trong thư viện lớp có $52$ quyển truyện. Các bạn đã mượn đi $27$ quyển. Thư viện còn lại bao nhiêu quyển truyện?
 
 Nếu có nhiều truyện được mượn đi, ta phải trừ cả chục lẫn đơn vị. Ở bài trước, em đã biết mượn $1$ chục khi hàng đơn vị không đủ trừ. Lần này ta dùng đúng cách đó, chỉ thêm một việc: bớt cả số chục của số trừ.
 
@@ -85,8 +85,8 @@ Vậy thư viện còn lại $27$ quyển sách.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Lấy số nhỏ trừ số lớn.** Chỗ này nhiều bạn hay nhầm. Sai: $41-15=34$. Vì sao sai: em lấy $5-1=4$, trong khi phải mượn chục để tính $11-5$. Đúng: $41-15=26$.
-- **Mượn chục mà không bớt ở hàng chục.** Sai: $41-15=36$. Vì sao sai: em tính $11-5=6$ nhưng ở hàng chục chỉ làm $4-1$, quên bớt $1$ chục đã mượn. Hàng chục phải bớt chục đã mượn trước, rồi mới bớt chục của số trừ. Đúng: $41-15=26$.
+- **Lấy số nhỏ trừ số lớn.** **Dòng sai** $41-15=34$. **Vì sao?** Em lấy $5-1=4$, trong khi phải mượn chục để tính $11-5$. **Sửa lại** $41-15=26$.
+- **Mượn chục mà không bớt ở hàng chục.** **Dòng sai** $41-15=36$. **Vì sao?** Em tính $11-5=6$ nhưng ở hàng chục chỉ làm $4-1$, quên bớt $1$ chục đã mượn. Hàng chục phải bớt chục đã mượn trước, rồi mới bớt chục của số trừ. **Sửa lại** $41-15=26$.
 - **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $27$". Con số nào cũng cần đi kèm đơn vị. Đúng: "Đáp số: $27$ quyển sách".
 :::
 
@@ -114,7 +114,7 @@ Vậy thư viện còn lại $25$ quyển truyện. Điều cần nhớ là mư�
 
 ## Luyện tập
 
-Mỗi bài đều có phần cần nhớ và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa chắc thì xem gợi ý, làm xong rồi mới bấm xem lời giải. Sai một chút cũng không sao, vì mỗi lần sửa lại là một lần em hiểu rõ hơn.
+**Gợi ý cho bài đầu.** Đổi một chục ra đơn vị, em còn mấy chục?
 
 :::exercise
 Tính $74-36$.

@@ -98,9 +98,9 @@ Vậy số liền sau của $69\,999$ là $70\,000$, số liền trước của 
 :::
 
 :::warning Những lỗi em hay gặp
-- **Bỏ sót "linh" hoặc "không trăm".** Sai: đọc $30\,502$ là "ba mươi nghìn năm trăm hai mươi". Vì sao sai: đó là số $30\,520$. Đúng: "ba mươi nghìn năm trăm linh hai".
-- **So sánh khi số chữ số khác nhau.** Sai: $9\,999>10\,000$ vì $9>1$. Vì sao sai: $10\,000$ có nhiều chữ số hơn. Đúng: $9\,999<10\,000$.
-- **Nhầm giá trị với chữ số.** Sai: chữ số $6$ trong $46\,280$ có giá trị $6$. Vì sao sai: $6$ ở hàng nghìn. Đúng: giá trị là $6\,000$.
+- **Bỏ sót "linh" hoặc "không trăm".** **Dòng sai** đọc $30\,502$ là "ba mươi nghìn năm trăm hai mươi". **Vì sao?** Đó là số $30\,520$. **Sửa lại** "ba mươi nghìn năm trăm linh hai".
+- **So sánh khi số chữ số khác nhau.** **Dòng sai** $9\,999>10\,000$ vì $9>1$. **Vì sao?** $10\,000$ có nhiều chữ số hơn. **Sửa lại** $9\,999<10\,000$.
+- **Nhầm giá trị với chữ số.** **Dòng sai** chữ số $6$ trong $46\,280$ có giá trị $6$. **Vì sao?** $6$ ở hàng nghìn. **Sửa lại** Giá trị là $6\,000$.
 Đừng lo nếu em từng nhầm ở đây. Mỗi lần đọc số hay so sánh, em cứ tự hỏi: chữ số này đứng ở hàng nào?
 :::
 
@@ -127,7 +127,7 @@ Quay lại câu hỏi đầu bài: nhờ biết mỗi chữ số đứng ở hà
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và một gợi ý để em bắt đầu. Em cứ thử tự làm trước, chưa ra thì mở gợi ý, cuối cùng mới xem lời giải.
+**Gợi ý cho bài đầu.** Tách ba chữ số cuối ra, em còn bao nhiêu nghìn?
 
 :::exercise
 Đọc số $41\,305$.

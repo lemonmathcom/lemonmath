@@ -15,7 +15,7 @@ Giả sử người thợ dựng một cột cao $6$ m trên sân phẳng (số 
 
 ## Khám phá: một đường vuông góc với nhiều đường
 
-Xét hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=4$, $AD=3$, $AA'=5$. Cạnh $AA'$ vuông góc với $AB$ và $AD$. Ta kiểm tra thêm bằng định lí Pythagore đảo xem $AA'$ có vuông góc với các đường khác của mặt đáy đi qua $A$ không.
+Xét hình hộp chữ nhật $ABCD.A'B'C'D'$ có các kích thước $AB=4$, $AD=3$, $AA'=5$. Cạnh $AA'$ vuông góc với hai cạnh $AB$ và $AD$. Bạn dùng định lí Pythagore đảo để kiểm tra xem $AA'$ có vuông góc với các đường thẳng khác thuộc mặt đáy và đi qua $A$ hay không.
 
 | Đường $AX$ trong đáy | $AX^2$ | $A'X^2$ | $AA'^2+AX^2$ | Kết luận |
 |---|---|---|---|---|
@@ -139,10 +139,10 @@ Vậy cột vuông góc với mặt sân.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Chỉ cần vuông góc với một đường thẳng.** Sai: $d\perp a$ và $a\subset(P)$ nên $d\perp(P)$. Lí do sai: một đường vuông góc có vô số vị trí nghiêng quanh nó. Đúng: cần $d$ vuông góc với hai đường thẳng cắt nhau trong $(P)$.
-- **Hai đường thẳng trong $(P)$ song song cũng được.** Sai: $d\perp a$, $d\perp b$ với $a\parallel b$ trong $(P)$ nên $d\perp(P)$. Lí do sai: $a$ và $b$ cùng phương nên chỉ cho một phương duy nhất. Đúng: $a$, $b$ phải cắt nhau.
-- **Nhầm với trong mặt phẳng.** Sai: qua điểm $O$ chỉ có một đường thẳng vuông góc với đường thẳng $d$ cho trước. Lí do sai: điều đó chỉ đúng trong một mặt phẳng; trong không gian có vô số đường như vậy, đều nằm trong mặt phẳng qua $O$ vuông góc với $d$. Đúng: qua $O$ có đúng một mặt phẳng vuông góc với $d$.
-- **Vuông góc nghĩa là cắt nhau.** Sai: $d\perp(P)$ nên $d$ cắt mọi đường thẳng của $(P)$. Lí do sai: $d$ chỉ cắt các đường qua điểm chung; các đường khác vẫn vuông góc nhưng chéo nhau. Đúng: $d$ vuông góc với mọi đường thẳng trong $(P)$, kể cả những đường chéo nhau với $d$.
+- **Chỉ cần vuông góc với một đường thẳng.** **Dòng sai** $d\perp a$ và $a\subset(P)$ nên $d\perp(P)$. **Vì sao?** Một đường vuông góc có vô số vị trí nghiêng quanh nó. **Sửa lại** Cần $d$ vuông góc với hai đường thẳng cắt nhau trong $(P)$.
+- **Hai đường thẳng trong $(P)$ song song cũng được.** **Dòng sai** $d\perp a$, $d\perp b$ với $a\parallel b$ trong $(P)$ nên $d\perp(P)$. **Vì sao?** $a$ và $b$ cùng phương nên chỉ cho một phương duy nhất. **Sửa lại** $a$, $b$ phải cắt nhau.
+- **Nhầm với trong mặt phẳng.** **Dòng sai** qua điểm $O$ chỉ có một đường thẳng vuông góc với đường thẳng $d$ cho trước. **Vì sao?** Điều đó chỉ đúng trong một mặt phẳng; trong không gian có vô số đường như vậy, đều nằm trong mặt phẳng qua $O$ vuông góc với $d$. **Sửa lại** Qua $O$ có đúng một mặt phẳng vuông góc với $d$.
+- **Vuông góc nghĩa là cắt nhau.** **Dòng sai** $d\perp(P)$ nên $d$ cắt mọi đường thẳng của $(P)$. **Vì sao?** $d$ chỉ cắt các đường qua điểm chung; các đường khác vẫn vuông góc nhưng chéo nhau. **Sửa lại** $d$ vuông góc với mọi đường thẳng trong $(P)$, kể cả những đường chéo nhau với $d$.
 :::
 
 **Kết nối.** Bài này dùng [hai đường thẳng vuông góc](lesson:perpendicular-lines-space) và quan hệ song song: để chứng minh $d\perp(P)$ ta chứng minh $d$ vuông góc với hai đường cắt nhau, rồi suy ra $d$ vuông góc với mọi đường trong $(P)$. Bài [phép chiếu vuông góc và góc giữa đường thẳng và mặt phẳng](lesson:orthogonal-projection-angle) dùng mặt phẳng vuông góc để chiếu một điểm xuống mặt phẳng, còn bài [khoảng cách trong không gian](lesson:distances-space) dùng đường vuông góc để đo khoảng cách. Trong thực tế, thợ xây dùng thước vuông và dây dọi để dựng cột thẳng đứng.
@@ -172,7 +172,7 @@ Vậy cột vuông góc với mặt sân.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Cạnh đứng vuông góc với hai đường cắt nhau nào trong đáy?
 
 :::exercise
 Cho hình lập phương $ABCD.A'B'C'D'$. Chứng minh:

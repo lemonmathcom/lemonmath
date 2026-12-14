@@ -151,9 +151,9 @@ Vậy tổng độ dài bốn thanh sắt của một ô là $100$ cm.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cho rằng hình bình hành có bốn cạnh bằng nhau.** Sai: "Hình bình hành $ABCD$ có $AB=6$ cm nên $AD=6$ cm." Vì sao sai: chỉ có hai cạnh đối diện bằng nhau, hai cạnh kề có thể khác nhau. Đúng: $DC=AB=6$ cm, còn $AD$ phải xem đề bài cho.
-- **Quên nhân $2$.** Sai: chu vi hình bình hành có hai cạnh $6$ cm và $5$ cm là $6+5=11$ (cm). Vì sao sai: $6+5$ chỉ là nửa chu vi. Đúng: $(6+5)\times2=22$ (cm).
-- **Nghĩ hình thoi phải đặt "đứng" như viên kim cương.** Sai: "Hình này nằm ngang nên không phải hình thoi." Vì sao sai: hình thoi được nhận biết bằng bốn cạnh bằng nhau, không phụ thuộc cách đặt hình. Đúng: đo bốn cạnh, nếu bằng nhau thì là hình thoi.
+- **Cho rằng hình bình hành có bốn cạnh bằng nhau.** **Dòng sai** "Hình bình hành $ABCD$ có $AB=6$ cm nên $AD=6$ cm." **Vì sao?** Chỉ có hai cạnh đối diện bằng nhau, hai cạnh kề có thể khác nhau. **Sửa lại** $DC=AB=6$ cm, còn $AD$ phải xem đề bài cho.
+- **Quên nhân $2$.** **Dòng sai** chu vi hình bình hành có hai cạnh $6$ cm và $5$ cm là $6+5=11$ (cm). **Vì sao?** $6+5$ chỉ là nửa chu vi. **Sửa lại** $(6+5)\times2=22$ (cm).
+- **Nghĩ hình thoi phải đặt "đứng" như viên kim cương.** **Dòng sai** "Hình này nằm ngang nên không phải hình thoi." **Vì sao?** Hình thoi được nhận biết bằng bốn cạnh bằng nhau, không phụ thuộc cách đặt hình. **Sửa lại** Đo bốn cạnh, nếu bằng nhau thì là hình thoi.
 :::
 
 ## Thuật ngữ
@@ -178,7 +178,7 @@ Vậy tổng độ dài bốn thanh sắt của một ô là $100$ cm.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Cạnh nào đối diện cạnh đầu tiên đề cho?
 
 :::exercise
 Hình bình hành $EFGH$ có $EF=8$ cm, $FG=3$ cm. Tính $GH$ và $HE$.

@@ -128,6 +128,8 @@ Muốn kiểm tra nhanh một đáp số, bạn có thể nhờ Desmos. Gõ `y=2
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Giá trị ban đầu ứng với thời điểm nào?
+
 :::exercise Trắc nghiệm
 Giá trị, tính bằng đô la, của một chiếc máy tính xách tay sau $t$ năm kể từ khi mua là $V(t)=900(0{,}92)^t$. Câu nào đúng?
 A. Giá trị giảm 92% mỗi năm.

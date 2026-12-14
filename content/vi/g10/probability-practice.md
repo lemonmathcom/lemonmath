@@ -145,9 +145,9 @@ Vậy xác suất rút được hai lá át là $\dfrac{1}{221}$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Đếm $n(\Omega)$ và $n(A)$ theo hai cách khác nhau.** Sai: hai bóng đỏ trong ví dụ đầu có $P=\dfrac{C_5^2}{A_8^2}=\dfrac{10}{56}$. Lí do sai: mẫu số kể thứ tự, tử số không kể. Đúng: $\dfrac{C_5^2}{C_8^2}=\dfrac{5}{14}$ (hoặc $\dfrac{A_5^2}{A_8^2}=\dfrac{20}{56}$, cùng kết quả).
-- **Coi các kết quả của hai xúc xắc là không có thứ tự.** Sai: có $21$ cách ra hai mặt, nên $P(\text{tổng }11)=\dfrac{1}{21}$. Lí do sai: $21$ kết quả này không đồng khả năng. Đúng: dùng $36$ cặp có thứ tự, $P=\dfrac{1}{18}$.
-- **Đếm "ít nhất một" bằng một phép nhân.** Sai: số cách chọn $3$ bạn có ít nhất một nữ là $4\cdot C_9^2=144$. Lí do sai: mỗi nhóm có hai, ba nữ bị đếm nhiều lần, và $144>120$. Đúng: $120-C_6^3=100$.
+- **Đếm $n(\Omega)$ và $n(A)$ theo hai cách khác nhau.** **Dòng sai** hai bóng đỏ trong ví dụ đầu có $P=\dfrac{C_5^2}{A_8^2}=\dfrac{10}{56}$. **Vì sao?** Mẫu số kể thứ tự, tử số không kể. **Sửa lại** $\dfrac{C_5^2}{C_8^2}=\dfrac{5}{14}$ (hoặc $\dfrac{A_5^2}{A_8^2}=\dfrac{20}{56}$, cùng kết quả).
+- **Coi các kết quả của hai xúc xắc là không có thứ tự.** **Dòng sai** có $21$ cách ra hai mặt, nên $P(\text{tổng }11)=\dfrac{1}{21}$. **Vì sao?** $21$ kết quả này không đồng khả năng. **Sửa lại** Dùng $36$ cặp có thứ tự, $P=\dfrac{1}{18}$.
+- **Đếm "ít nhất một" bằng một phép nhân.** **Dòng sai** số cách chọn $3$ bạn có ít nhất một nữ là $4\cdot C_9^2=144$. **Vì sao?** Mỗi nhóm có hai, ba nữ bị đếm nhiều lần, và $144>120$. **Sửa lại** $120-C_6^3=100$.
 :::
 
 ## Thuật ngữ
@@ -176,6 +176,8 @@ Quay lại câu lạc bộ toán: khả năng cả ba bạn đều là nữ ch�
 ## Luyện tập
 
 Mỗi bài có phần kiến thức và gợi ý các bước. Bạn cứ tự làm trước, đi lần lượt qua bốn bước, đếm $n(\Omega)$ rồi mới đến $n(A)$. Bí quá hãy mở gợi ý, sau cùng mới xem lời giải để so.
+
+**Gợi ý cho bài đầu.** Lấy cùng lúc hai bóng thì thứ tự có quan trọng không?
 
 :::exercise
 Một hộp có $6$ bóng trắng và $4$ bóng đen. Lấy ngẫu nhiên cùng lúc hai bóng. Tính xác suất để cả hai bóng đều trắng.

@@ -130,8 +130,8 @@ Vậy xếp được 9 rổ táo.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm phép chia với phép trừ.** Sai: $14:2=12$ vì $14-2=12$. Vì sao sai: chia 14 thành các đôi 2 chiếc thì được 7 đôi. Đúng: $14:2=7$.
-- **Dùng sai tích trong bảng nhân.** Sai: $35:5=6$ vì $5\times6=30$. Vì sao sai: $30$ không phải $35$. Đúng: $5\times7=35$ nên $35:5=7$.
+- **Nhầm phép chia với phép trừ.** **Dòng sai** $14:2=12$ vì $14-2=12$. **Vì sao?** Chia 14 thành các đôi 2 chiếc thì được 7 đôi. **Sửa lại** $14:2=7$.
+- **Dùng sai tích trong bảng nhân.** **Dòng sai** $35:5=6$ vì $5\times6=30$. **Vì sao?** $30$ không phải $35$. **Sửa lại** $5\times7=35$ nên $35:5=7$.
 - **Quên đơn vị trong bài toán có lời văn.** Sai: "Đáp số: 8". Đúng: "Đáp số: 8 chiếc bánh".
 :::
 
@@ -156,7 +156,7 @@ Vậy xếp được 9 rổ táo.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Chia sáu đồ vật thành từng đôi thì được mấy đôi?
 
 :::exercise
 Tính nhẩm:

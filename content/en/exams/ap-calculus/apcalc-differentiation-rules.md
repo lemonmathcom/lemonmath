@@ -124,6 +124,8 @@ In the calculator parts, your graphing calculator can compute $f'(a)$ numericall
 
 ## Similar exercises
 
+**A question to start with.** Which derivative definition matches this limit?
+
 :::exercise Multiple choice
 What is $\displaystyle\lim_{h\to0}\frac{\sin\left(\frac{\pi}{2}+h\right)-1}{h}$?
 A. $-1$

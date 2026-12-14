@@ -150,9 +150,9 @@ Cả hai cách đều cho $\dfrac{3}{12}=\dfrac{1}{4}$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cộng cùng một số vào tử số và mẫu số.** Sai: $\dfrac{3}{5}=\dfrac{4}{6}$. Vì sao sai: tính chất cơ bản chỉ cho phép **nhân** hoặc **chia** cả hai số, không cho cộng. Đúng: $\dfrac{3}{5}=\dfrac{6}{10}$ (nhân cả hai với $2$).
-- **Rút gọn chưa đến phân số tối giản.** Sai: $\dfrac{12}{18}=\dfrac{6}{9}$ rồi dừng. Vì sao sai: $6$ và $9$ vẫn cùng chia hết cho $3$. Đúng: $\dfrac{12}{18}=\dfrac{2}{3}$.
-- **Quy đồng mà chỉ nhân mẫu số.** Sai: $\dfrac{2}{3}$ và $\dfrac{3}{5}$ quy đồng thành $\dfrac{2}{15}$ và $\dfrac{3}{15}$. Vì sao sai: phải nhân cả tử số và mẫu số thì giá trị mới không đổi. Đúng: $\dfrac{10}{15}$ và $\dfrac{9}{15}$.
+- **Cộng cùng một số vào tử số và mẫu số.** **Dòng sai** $\dfrac{3}{5}=\dfrac{4}{6}$. **Vì sao?** Tính chất cơ bản chỉ cho phép **nhân** hoặc **chia** cả hai số, không cho cộng. **Sửa lại** $\dfrac{3}{5}=\dfrac{6}{10}$ (nhân cả hai với $2$).
+- **Rút gọn chưa đến phân số tối giản.** **Dòng sai** $\dfrac{12}{18}=\dfrac{6}{9}$ rồi dừng. **Vì sao?** $6$ và $9$ vẫn cùng chia hết cho $3$. **Sửa lại** $\dfrac{12}{18}=\dfrac{2}{3}$.
+- **Quy đồng mà chỉ nhân mẫu số.** **Dòng sai** $\dfrac{2}{3}$ và $\dfrac{3}{5}$ quy đồng thành $\dfrac{2}{15}$ và $\dfrac{3}{15}$. **Vì sao?** Phải nhân cả tử số và mẫu số thì giá trị mới không đổi. **Sửa lại** $\dfrac{10}{15}$ và $\dfrac{9}{15}$.
 :::
 
 ## Thuật ngữ
@@ -179,7 +179,7 @@ Cả hai cách đều cho $\dfrac{3}{12}=\dfrac{1}{4}$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Tử và mẫu cùng chia hết cho số nào lớn hơn một?
 
 :::exercise
 Rút gọn phân số $\dfrac{10}{25}$.

@@ -3,7 +3,7 @@ title: Vì sao nên học toán bằng phiếu in?
 description: Vì sao nên in phiếu tự học Toán, cách giảm xao nhãng khi con xin dùng thiết bị để học và khi nào nên mở Lemonmath để đối chiếu lời giải.
 ---
 
-Mỗi bài học trên Lemonmath có một **phiếu tự học** khổ A4. Khi buổi học chủ yếu là đọc đề, vẽ hình và tự giải, bố mẹ có thể in phiếu trước để con làm trọn bài với giấy và bút. Đến lúc cần đối chiếu lời giải, cả nhà mới mở Lemonmath.
+Nếu hôm nay con cần vẽ hình và tự trình bày lời giải, bố mẹ có thể in **phiếu tự học** khổ A4 ngay trong bài. Để con làm trên giấy, khoanh chỗ muốn hỏi rồi cùng xem lại đúng chỗ đó.
 
 ## Từ “con mở máy học Toán” đến một trang khác
 
@@ -31,7 +31,7 @@ Có ý kiến cho rằng ghi chép bằng tay luôn tốt hơn gõ máy. Bằng 
 
 ## Cách dùng phiếu tự học
 
-1. Đọc phần **Ghi nhớ**, rồi úp phiếu lại và thử tự nói lại ý chính.
+1. Đọc phần **Ghi nhớ**, úp phiếu lại và tự nói lại ý chính.
 2. Tự làm từng bài vào chỗ trống, viết đủ các bước. Chỉ xem phần **Gợi ý** ở cuối phiếu khi thật sự bí.
 3. Quét **mã QR** để đối chiếu lời giải chi tiết trên Lemonmath.com.
 4. Đánh dấu **Tự đánh giá**, hẹn ngày làm lại những bài chưa đúng.
@@ -43,7 +43,7 @@ Có ý kiến cho rằng ghi chép bằng tay luôn tốt hơn gõ máy. Bằng 
 - Nhờ con giảng lại cho bố mẹ một bước làm: giải thích được là đã hiểu.
 - Khen sự cố gắng và cách làm, không chỉ khen điểm số.
 
-Bạn có thể in phiếu để học ở nhà hoặc dùng trên lớp. Vui lòng giữ nguyên tên Lemonmath.com trên phiếu.
+Bạn có thể in phiếu học ở nhà hoặc trên lớp và giữ nguyên tên Lemonmath.com.
 
 ## Nguồn
 

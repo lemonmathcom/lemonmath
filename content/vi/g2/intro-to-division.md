@@ -103,9 +103,9 @@ Vậy hai phép chia là $10:5=2$ và $10:2=5$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Gọi sai tên các số.** Sai: trong $8:2=4$, số $4$ là số bị chia. Vì sao sai: số bị chia là số đứng đầu, là số được chia ra, tức là $8$. Đúng: $8$ là số bị chia, $2$ là số chia, $4$ là thương.
-- **Nhầm phép chia với phép trừ.** Sai: $6:2=4$ vì $6-2=4$. Vì sao sai: chia 6 đều thành 2 phần thì mỗi phần là 3, không phải 4. Đúng: $6:2=3$.
-- **Chia không đều.** Sai: chia 6 quả cam cho 2 người, người thứ nhất được 4 quả, người thứ hai được 2 quả. Vì sao sai: chia đều thì mỗi người phải được số quả bằng nhau. Đúng: mỗi người được 3 quả.
+- **Gọi sai tên các số.** **Dòng sai** trong $8:2=4$, số $4$ là số bị chia. **Vì sao?** Số bị chia là số đứng đầu, là số được chia ra, tức là $8$. **Sửa lại** $8$ là số bị chia, $2$ là số chia, $4$ là thương.
+- **Nhầm phép chia với phép trừ.** **Dòng sai** $6:2=4$ vì $6-2=4$. **Vì sao?** Chia 6 đều thành 2 phần thì mỗi phần là 3, không phải 4. **Sửa lại** $6:2=3$.
+- **Chia không đều.** **Dòng sai** chia 6 quả cam cho 2 người, người thứ nhất được 4 quả, người thứ hai được 2 quả. **Vì sao?** Chia đều thì mỗi người phải được số quả bằng nhau. **Sửa lại** Mỗi người được 3 quả.
 :::
 
 ## Thuật ngữ
@@ -129,7 +129,7 @@ Vậy hai phép chia là $10:5=2$ và $10:2=5$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mỗi lượt chia cho mỗi bạn một cái, em dùng hết mấy cái kẹo?
 
 :::exercise
 Có 8 cái kẹo chia đều cho 2 bạn. Mỗi bạn được mấy cái kẹo?

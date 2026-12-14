@@ -51,9 +51,9 @@ For the number $18.25$, the places are:
 
 So $18.25=10+8+\dfrac{2}{10}+\dfrac{5}{100}$. In English we read it digit by digit after the point: "eighteen point two five".
 
-Why are the places like this? Each place is $10$ times smaller than the place before it. So $0.5=\dfrac{5}{10}=\dfrac{50}{100}=0.50$, which means that **adding or removing the digit $0$ at the end of the decimal part does not change the value**.
+Why do the place values work this way? Each place is $10$ times smaller than the one before it. So $0.5=\dfrac{5}{10}=\dfrac{50}{100}=0.50$, which means that **adding or removing the digit $0$ at the end of the decimal part does not change the value**.
 
-**Connection.** A decimal is another way of writing the decimal fractions and mixed numbers you already know. It lets you record measurements such as heights, running times and masses more precisely.
+**Connection.** A decimal is another way to write decimal fractions and mixed numbers. It helps you record measurements like heights, running times and masses with more precision.
 
 ### Examples
 
@@ -97,8 +97,8 @@ So a) $7.5$; $12.3$; $0.6$; b) $3.200$.
 :::
 
 :::warning Mistakes to watch out for
-- **Removing the digit $0$ in the middle.** Wrong: $12\dfrac{8}{100}=12.8$. Why it is wrong: $\dfrac{8}{100}$ is $8$ hundredths, so the digit $8$ must be in the hundredths place. Right: $12.08$.
-- **Adding the digit $0$ straight after the decimal point.** Wrong: $3.2=3.02$. Why it is wrong: the digit $2$ is pushed into the hundredths place. Right: $3.2=3.20$.
+- **Removing the digit $0$ in the middle.** **Incorrect** $12\dfrac{8}{100}=12.8$. **Why?** $\dfrac{8}{100}$ is $8$ hundredths, so the digit $8$ must be in the hundredths place. **Correction** $12.08$.
+- **Adding the digit $0$ straight after the decimal point.** **Incorrect** $3.2=3.02$. **Why?** The digit $2$ is pushed into the hundredths place. **Correction** $3.2=3.20$.
 :::
 
 ## Comparing decimals
@@ -156,8 +156,8 @@ So the order from least to greatest is $5.99$; $6.09$; $6.1$; $6.9$.
 :::
 
 :::warning Mistakes to watch out for
-- **Thinking that the number with more digits is greater.** Wrong: $0.59>0.6$ because $59>6$. Why it is wrong: $0.6=0.60$ and $60>59$. Right: $0.59<0.6$.
-- **Looking only at the decimal parts.** Wrong: $9.8>10.2$ because $8>2$. Why it is wrong: the whole-number parts decide first, and $9<10$. Right: $9.8<10.2$.
+- **Thinking that the number with more digits is greater.** **Incorrect** $0.59>0.6$ because $59>6$. **Why?** $0.6=0.60$ and $60>59$. **Correction** $0.59<0.6$.
+- **Looking only at the decimal parts.** **Incorrect** $9.8>10.2$ because $8>2$. **Why?** The whole-number parts decide first, and $9<10$. **Correction** $9.8<10.2$.
 :::
 
 ## Key terms
@@ -184,7 +184,7 @@ So the order from least to greatest is $5.99$; $6.09$; $6.1$; $6.9$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many decimal places does the denominator suggest?
 
 :::exercise
 Write as decimals:

@@ -100,8 +100,8 @@ $$1-\dfrac{11}{15}=\dfrac{15}{15}-\dfrac{11}{15}=\dfrac{4}{15}\ \text{(diện t�
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cộng tử với tử, mẫu với mẫu.** Sai: $\dfrac{1}{3}+\dfrac{1}{4}=\dfrac{2}{7}$. Vì sao sai: $\dfrac{2}{7}$ bé hơn $\dfrac{1}{3}$, mà tổng không thể bé hơn một số hạng. Đúng: $\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
-- **Chỉ đổi mẫu số, không đổi tử số.** Sai: $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{1}{6}+\dfrac{1}{6}=\dfrac{2}{6}$. Vì sao sai: đổi mẫu thành $6$ mà giữ nguyên tử thì phân số đã thay đổi giá trị. Đúng: $\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}$.
+- **Cộng tử với tử, mẫu với mẫu.** **Dòng sai** $\dfrac{1}{3}+\dfrac{1}{4}=\dfrac{2}{7}$. **Vì sao?** $\dfrac{2}{7}$ bé hơn $\dfrac{1}{3}$, mà tổng không thể bé hơn một số hạng. **Sửa lại** $\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
+- **Chỉ đổi mẫu số, không đổi tử số.** **Dòng sai** $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{1}{6}+\dfrac{1}{6}=\dfrac{2}{6}$. **Vì sao?** Đổi mẫu thành $6$ mà giữ nguyên tử thì phân số đã thay đổi giá trị. **Sửa lại** $\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}$.
 - **Quên rút gọn.** Sai: $\dfrac{3}{4}-\dfrac{5}{12}=\dfrac{4}{12}$ (chưa tối giản). Đúng: $\dfrac{4}{12}=\dfrac{1}{3}$.
 :::
 
@@ -128,7 +128,7 @@ $$1-\dfrac{11}{15}=\dfrac{15}{15}-\dfrac{11}{15}=\dfrac{4}{15}\ \text{(diện t�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Bội chung nhỏ nhất của hai mẫu số là bao nhiêu?
 
 :::exercise
 Tính: $\dfrac{1}{4}+\dfrac{2}{3}$.

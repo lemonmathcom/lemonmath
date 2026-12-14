@@ -87,9 +87,9 @@ So each piece is $\dfrac{9}{4}$ m long, and the fraction $\dfrac{9}{4}$ is the q
 :::
 
 :::warning Mistakes to watch out for
-- **Writing it the wrong way round.** Wrong: $2\div3=\dfrac{3}{2}$. Why it is wrong: the number being divided is the numerator and the divisor is the denominator. Right: $2\div3=\dfrac{2}{3}$.
-- **Dividing by $0$.** Wrong: $5\div0=\dfrac{5}{0}$. Why it is wrong: we cannot divide by $0$, and the denominator cannot be $0$. Right: the divisor must not be $0$.
-- **Thinking the quotient is always a whole number.** Wrong: $3\div4$ has no quotient. Why it is wrong: the quotient is the fraction $\dfrac{3}{4}$. Right: $3\div4=\dfrac{3}{4}$.
+- **Writing it the wrong way round.** **Incorrect** $2\div3=\dfrac{3}{2}$. **Why?** The number being divided is the numerator and the divisor is the denominator. **Correction** $2\div3=\dfrac{2}{3}$.
+- **Dividing by $0$.** **Incorrect** $5\div0=\dfrac{5}{0}$. **Why?** We cannot divide by $0$, and the denominator cannot be $0$. **Correction** The divisor must not be $0$.
+- **Thinking the quotient is always a whole number.** **Incorrect** $3\div4$ has no quotient. **Why?** The quotient is the fraction $\dfrac{3}{4}$. **Correction** $3\div4=\dfrac{3}{4}$.
 :::
 
 ## Key terms
@@ -115,7 +115,7 @@ Back to the cakes: when a division does not come out exactly, the answer is not 
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to get started. Try it yourself first, and open the solution only when you are stuck. A mistake is not a problem: that is when you learn the most.
+**A question to start with.** Which number in the division becomes the denominator?
 
 :::exercise
 Write the quotient of $3\div5$ as a fraction.

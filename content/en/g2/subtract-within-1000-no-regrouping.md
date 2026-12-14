@@ -138,8 +138,8 @@ Ones: $11-7=4$ and $1$ ten is left. Tens: $11-8=3$ and $3$ hundreds are left. Hu
 :::
 
 :::warning Mistakes to watch out for
-- **Subtracting the smaller digit from the larger in every column.** Wrong: $351-127=236$. Why it is wrong: in the ones column $7-1=6$ was worked out, but the top digit must be the one you subtract from. Right: $351-127=224$.
-- **Forgetting that the left column has $1$ less.** Wrong: $463-281=282$. Why it is wrong: $1$ hundred was exchanged for $10$ tens, but $4-2$ was still worked out in the hundreds. Right: $463-281=182$.
+- **Subtracting the smaller digit from the larger in every column.** **Incorrect** $351-127=236$. **Why?** In the ones column $7-1=6$ was worked out, but the top digit must be the one you subtract from. **Correction** $351-127=224$.
+- **Forgetting that the left column has $1$ less.** **Incorrect** $463-281=282$. **Why?** $1$ hundred was exchanged for $10$ tens, but $4-2$ was still worked out in the hundreds. **Correction** $463-281=182$.
 - **No unit in a word problem.** Wrong: "Answer: $234$". Right: "Answer: $234$ girls".
 :::
 
@@ -170,7 +170,7 @@ Ones: $11-7=4$ and $1$ ten is left. Tens: $11-8=3$ and $3$ hundreds are left. Hu
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Are the two ones digits lined up?
 
 :::exercise
 Set out in columns and work out: $786-354$.

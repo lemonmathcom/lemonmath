@@ -11,7 +11,7 @@ minutes: 25
 - Giải bài toán có lời văn bằng phép nhân, phép chia.
 :::
 
-Thư viện của một trường tiểu học nhận $3$ thùng sách, mỗi thùng có $1\,245$ quyển. Thư viện muốn chia đều số sách đó cho $5$ lớp.
+Thư viện trường tiểu học nhận về $3$ thùng sách, mỗi thùng có $1\,245$ quyển và dự định chia đều số sách đó cho $5$ lớp.
 
 Thư viện nhận tất cả bao nhiêu quyển sách? Mỗi lớp được chia bao nhiêu quyển? Hai phép tính này đều có số lớn nhân hoặc chia với một số có một chữ số, và bài này dạy em làm chúng gọn gàng, không nhầm.
 
@@ -24,7 +24,7 @@ Em tách $1\,245$ thành các hàng rồi nhân từng hàng với $3$:
 - $5\times3=15$ (đơn vị), $40\times3=120$, $200\times3=600$, $1\,000\times3=3\,000$.
 - Cộng lại: $15+120+600+3\,000=3\,735$.
 
-Vậy $1\,245\times3=3\,735$. Cách tách này đúng nhưng dài. Em đặt tính, nhân lần lượt từng hàng từ phải sang trái, và nhớ sang hàng bên cạnh khi tích từ $10$ trở lên:
+Ta tính được $1\,245\times3=3\,735$. Cách tách này khá dài nên ta đặt tính dọc, nhân từ phải sang trái và nhớ sang hàng kế tiếp khi tích đạt từ $10$ trở lên.
 
 $$\begin{array}{r} 1245 \\ \times\ \ \ \ 3 \\ \hline 3735 \end{array}$$
 
@@ -165,9 +165,9 @@ Vậy cần ít nhất $143$ hộp.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên cộng số nhớ.** Sai: $2\,306\times4=9\,204$. Vì sao sai: $6\times4=24$, viết $4$ nhớ $2$, nhưng em quên cộng $2$ vào hàng chục. Đúng: $2\,306\times4=9\,224$.
-- **Bỏ chữ số $0$ ở thương.** Sai: $5\,603:7=8$ (dư $3$). Vì sao sai: sau khi hạ $0$ và $3$ ta còn hai hàng nữa nên thương có ba chữ số; $7\times8+3=59$, không bằng $5\,603$. Đúng: $5\,603:7=800$ (dư $3$).
-- **Số dư không bé hơn số chia.** Sai: $29:4=6$ (dư $5$). Vì sao sai: số dư $5$ lớn hơn số chia $4$, nên còn chia thêm được. Đúng: $29:4=7$ (dư $1$), vì $7\times4=28$.
+- **Quên cộng số nhớ.** **Dòng sai** $2\,306\times4=9\,204$. **Vì sao?** $6\times4=24$, viết $4$ nhớ $2$, nhưng em quên cộng $2$ vào hàng chục. **Sửa lại** $2\,306\times4=9\,224$.
+- **Bỏ chữ số $0$ ở thương.** **Dòng sai** $5\,603:7=8$ (dư $3$). **Vì sao?** Sau khi hạ $0$ và $3$ ta còn hai hàng nữa nên thương có ba chữ số; $7\times8+3=59$, không bằng $5\,603$. **Sửa lại** $5\,603:7=800$ (dư $3$).
+- **Số dư không bé hơn số chia.** **Dòng sai** $29:4=6$ (dư $5$). **Vì sao?** Số dư $5$ lớn hơn số chia $4$, nên còn chia thêm được. **Sửa lại** $29:4=7$ (dư $1$), vì $7\times4=28$.
 :::
 
 ## Thuật ngữ
@@ -196,7 +196,7 @@ Vậy cần ít nhất $143$ hộp.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Lượt nhân ở hàng đơn vị có cần nhớ không?
 
 :::exercise
 Đặt tính rồi tính: $2\,413\times3$.

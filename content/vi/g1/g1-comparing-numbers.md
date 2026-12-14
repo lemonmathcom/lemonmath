@@ -94,9 +94,9 @@ Vậy thứ tự là $2, 7, 9$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Mở miệng dấu sai phía.** Chỗ này nhiều bạn hay nhầm. Sai: $4<2$. Vì sao sai: miệng dấu phải mở về số lớn hơn, mà $4$ lớn hơn $2$. Đúng: $4>2$.
-- **Nghĩ số đứng trước thì lớn hơn.** Sai: $5>8$ vì $5$ đếm trước. Vì sao sai: số đếm sau mới lớn hơn. Đúng: $5<8$.
-- **Quên số $0$ là bé nhất.** Sai: số bé nhất trong $0, 3, 6$ là $3$. Vì sao sai: $0$ đứng đầu hàng, nên $0$ bé hơn mọi số còn lại. Đúng: số bé nhất là $0$.
+- **Mở miệng dấu sai phía.** **Dòng sai** $4<2$. **Vì sao?** Miệng dấu phải mở về số lớn hơn, mà $4$ lớn hơn $2$. **Sửa lại** $4>2$.
+- **Nghĩ số đứng trước thì lớn hơn.** **Dòng sai** $5>8$ vì $5$ đếm trước. **Vì sao?** Số đếm sau mới lớn hơn. **Sửa lại** $5<8$.
+- **Quên số $0$ là bé nhất.** **Dòng sai** số bé nhất trong $0, 3, 6$ là $3$. **Vì sao?** $0$ đứng đầu hàng, nên $0$ bé hơn mọi số còn lại. **Sửa lại** Số bé nhất là $0$.
 :::
 
 ## Thuật ngữ
@@ -123,7 +123,7 @@ Quay lại câu hỏi đầu bài: Nam có nhiều kẹo hơn Lan, vì số đ�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và một gợi ý để em bắt đầu. Em thử tự làm trước, chưa ra thì xem gợi ý, rồi mới mở lời giải. Làm chậm một chút cũng không sao.
+**Gợi ý cho bài đầu.** Khi đếm từ một, em đọc số nào trước?
 
 :::exercise
 Điền dấu $>$, $<$ hoặc $=$: $7 \;\square\; 5$.

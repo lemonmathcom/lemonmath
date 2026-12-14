@@ -96,9 +96,9 @@ $$20+3\times 4-7=20+12-7=32-7=25.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Working from left to right when there is a multiplication.** Wrong: $20+3\times 4=92$. Why it is wrong: $20+3$ was added first and then multiplied by $4$, but the multiplication must come first. Right: $20+3\times 4=32$.
-- **Ignoring the brackets.** Wrong: $(50-18)\times 2=14$. Why it is wrong: the multiplication was done first and the brackets were forgotten. Right: $(50-18)\times 2=64$.
-- **Multiplying before dividing.** Wrong: $48\div6\times 3=48\div18$. Why it is wrong: the expression has only division and multiplication, so you work from left to right. Right: $48\div6\times 3=24$.
+- **Working from left to right when there is a multiplication.** **Incorrect** $20+3\times 4=92$. **Why?** $20+3$ was added first and then multiplied by $4$, but the multiplication must come first. **Correction** $20+3\times 4=32$.
+- **Ignoring the brackets.** **Incorrect** $(50-18)\times 2=14$. **Why?** The multiplication was done first and the brackets were forgotten. **Correction** $(50-18)\times 2=64$.
+- **Multiplying before dividing.** **Incorrect** $48\div6\times 3=48\div18$. **Why?** The expression has only division and multiplication, so you work from left to right. **Correction** $48\div6\times 3=24$.
 :::
 
 **Connection.** The two-step problems you have learned can be written as one expression, and an expression lets you write a whole solution on one line. You will use this order of operations in every year to come.
@@ -123,7 +123,7 @@ $$20+3\times 4-7=20+12-7=32-7=25.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which operation comes first in this expression?
 
 :::exercise
 Find the value of the expression: $90-25+17$.

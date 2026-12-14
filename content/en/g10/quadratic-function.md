@@ -238,6 +238,8 @@ Back to the farmer's chicken run: the answer is not a square but a $10$ m by $20
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first, and do sketch the parabola on paper; once your hand is used to it, your eye will spot the vertex quickly. Then open the solution and compare.
 
+**A question to start with.** Which line can you describe once you know the vertex’s horizontal coordinate?
+
 :::exercise
 Find the vertex, the axis of symmetry and the points where the parabola $y=x^2-6x+5$ meets the $x$-axis.
 

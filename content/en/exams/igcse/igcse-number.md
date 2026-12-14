@@ -136,6 +136,8 @@ So the upper bound of the speed is $8.25$ m/s, to three significant figures.
 
 ## Similar exercises
 
+**A question to start with.** What common denominator could you use for the fractional parts?
+
 :::exercise
 Without a calculator, work out $3\dfrac13-1\dfrac34$.
 

@@ -131,9 +131,9 @@ So the pond is $48$ m wide.
 :::
 
 :::warning Mistakes to watch out for
-- **Using SAS with an angle that is not included.** Wrong: two proportional sides and one equal angle (not between those sides) make the triangles similar. Why it is wrong: an angle that is not between the sides does not fix the shape of the triangle; two different triangles can occur. Right: the angle must lie between the two pairs of proportional sides.
-- **Matching the wrong pairs of sides in SSS.** Wrong: for sides $4$, $6$, $8$ and $6$, $9$, $12$, comparing $\dfrac{12}{4}$ and $\dfrac{9}{6}$. Why it is wrong: match the shortest with the shortest and the longest with the longest. Right: $\dfrac64=\dfrac96=\dfrac{12}{8}=\dfrac32$.
-- **Concluding similarity from only one pair of equal angles.** Wrong: two triangles each with a $40^\circ$ angle are similar. Why it is wrong: AA needs two pairs of angles. Right: check one more pair (or find it from the angle sum $180^\circ$).
+- **Using SAS with an angle that is not included.** **Incorrect** two proportional sides and one equal angle (not between those sides) make the triangles similar. **Why?** An angle that is not between the sides does not fix the shape of the triangle; two different triangles can occur. **Correction** The angle must lie between the two pairs of proportional sides.
+- **Matching the wrong pairs of sides in SSS.** **Incorrect** for sides $4$, $6$, $8$ and $6$, $9$, $12$, comparing $\dfrac{12}{4}$ and $\dfrac{9}{6}$. **Why?** Match the shortest with the shortest and the longest with the longest. **Correction** $\dfrac64=\dfrac96=\dfrac{12}{8}=\dfrac32$.
+- **Concluding similarity from only one pair of equal angles.** **Incorrect** two triangles each with a $40^\circ$ angle are similar. **Why?** AA needs two pairs of angles. **Correction** Check one more pair (or find it from the angle sum $180^\circ$).
 :::
 
 **Connections.** This lesson relies on the definition of similar triangles and the theorem on a parallel line from [similar triangles](lesson:similar-triangles), together with the congruence conditions for triangles. The next lesson, [Pythagoras' theorem and its applications](lesson:pythagoras-theorem), can be proved very neatly using similar triangles, as you will see in the challenge exercise.
@@ -161,7 +161,7 @@ So the pond is $48$ m wide.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How long is the longest side of the triangle?
 
 :::exercise
 Triangle $ABC$ has sides $5$, $12$, $13$ and triangle $DEF$ has sides $10$, $24$, $26$. Are the triangles similar? State the scale factor.

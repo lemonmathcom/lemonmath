@@ -22,13 +22,15 @@ Each test provider sets its own calendar and entry procedure. Before choosing a 
 
 For true/false, consider each statement independently and try a counterexample if it says ‘every’. For matching, calculate before comparing your result with the options. Remove a used option only if the instructions say it cannot be reused. For numerical entry, write down the units and rounding requirement. Use a computer for one practice set to get used to navigating between questions.
 
-Before your first study session, attempt a group of questions from the official sample. Record how many you solved independently, how many you guessed and how much time you spent reading. Choose two things to improve. If you picked the wrong denominator, try two more data questions and underline the group under consideration. If you misread a graph, write down both axes, their units and the relevant interval before calculating.
+### Try this with the first exercise
 
-After the session, take a missed question and write down the first step that led to the error. Test the result a different way: substitute your solution into the original equation, estimate the size of your answer or test a boundary value. Two days later, solve the same question from a blank page. At the end of the week, use a fresh set to measure correct answers and time. Keep your tracking method consistent so you can tell what improved.
+Try three checks for the graph statements. Locate the vertex, substitute the coordinates of the point and sketch both arms of the parabola. What pair of points would disprove a claim that the function increases over the whole real line?
 
-Use one line in your error log for each mistake. Include the topic, what you did, the corrected reasoning and one action to try next time. At the next session, allow a short period to revisit earlier material before attempting a new topic. When you can explain both your method and your check without reopening the solution, move on to a question with different data or conditions.
+For the matching task, rearrange each line so that the vertical coordinate stands alone on the left. If you divide by a coefficient, check that you divided every term on the other side too. Read the gradient only then. Imagine moving to the right along the line. Does the direction of travel agree with the sign you chose?
 
-Set a timer before you practise and note the point at which you first get stuck. After each question, choose one thing to improve: reading the question, selecting a method or carrying out the calculation. For example, if your equation was right but the percentage was wrong, try again with different numbers and estimate the result before using a calculator. Two days later, solve the missed question from a blank page and compare your reasoning with your first attempt.
+Keep a short record of a question you guessed. On the left, copy the last line you could defend. On the right, write the question you needed to ask at that point. If you were unsure what to calculate, underline the words that settled it. If the setup was sound, check the arithmetic that followed.
+
+Two days later, put the old working out of sight and try the question again with a timer. Compare your attempts at the first line where they differ. Can you explain why you changed that step? Try the same check on an unfamiliar question before you move on.
 
 ## Practice with worked solutions
 

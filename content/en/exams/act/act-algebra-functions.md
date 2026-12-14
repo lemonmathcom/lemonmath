@@ -150,6 +150,8 @@ Reading the question once more before you choose an answer catches most of these
 
 ## Similar exercises
 
+**A question to start with.** What sign does the coefficient of the unknown have?
+
 :::exercise
 Solve the inequality $5-2x>11$.
 

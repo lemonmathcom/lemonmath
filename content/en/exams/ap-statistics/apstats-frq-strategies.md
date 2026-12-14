@@ -16,6 +16,8 @@ Imagine two students who reach the same P-value on the same question. One writes
 
 Section II is half of your AP Statistics score: four questions in 90 minutes, each worth 10 points. The good news is that the writing can be learned. The same few habits earn points again and again, and a clear explanation built on a small arithmetic slip often keeps most of its marks.
 
+Circle the group being studied. Read your conclusion again. Does it extend beyond the group the data allow you to describe?
+
 ## How the section works
 
 | Question | Focus | Typical content |

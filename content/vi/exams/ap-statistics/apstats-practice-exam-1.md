@@ -7,6 +7,8 @@ type: test
 
 Làm trọn một đề trong điều kiện như thi thật là cách tập dượt tốt nhất. Bạn sẽ biết thời gian trôi đi đâu, dạng câu nào còn làm mình chậm, và cảm giác phải viết kết luận rõ ràng khi đã mệt là thế nào. Đề luyện này theo cấu trúc AP Statistics từ kì thi tháng 5/2027. Mọi câu hỏi đều do Lemonmath soạn; đây không phải câu hỏi AP thật, nhưng bao quát năm unit theo tỉ lệ gần với tỉ lệ chính thức.
 
+Khi phân vân giữa hai lựa chọn, ghi lại từ khiến bạn do dự. Lúc chữa, xem từ đó nói về mẫu đã quan sát hay toàn bộ tổng thể.
+
 ## Cách làm đề
 
 | | Section I | Section II |

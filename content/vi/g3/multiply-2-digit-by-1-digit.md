@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép nhân.
 :::
 
-Mai có $4$ hộp bút chì, mỗi hộp có $12$ cây. Hỏi Mai có tất cả bao nhiêu cây bút chì?
+Mai có $4$ hộp bút chì, mỗi hộp có $12$ cây. Mai có tất cả bao nhiêu cây bút chì?
 
 Em chưa có bảng nhân $12$, vậy làm sao biết Mai có bao nhiêu cây bút chì? Đừng lo, em không cần học thêm bảng nhân nào cả. Ta chỉ cần tách số ấy ra thành những phần dễ nhân. Cách này dùng được cho nhiều số có hai chữ số khác nữa.
 
@@ -86,8 +86,8 @@ Vậy $5$ hộp có $80$ bút màu.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên số nhớ.** Sai: $24\times3=62$. Vì sao sai: em viết $2$ rồi nhân $2\times3=6$ mà quên cộng $1$ nhớ, nên hàng chục thiếu mất một chục. Đúng: $24\times3=72$.
-- **Cộng số nhớ vào hàng đơn vị.** Sai: viết $15\times5=70+5$ rồi ra $75$ mà không hiểu vì sao, hoặc cộng số nhớ vào $5$. Vì sao sai: số nhớ là chục, phải cộng vào hàng chục. Đúng: $1\times5+2=7$ chục.
+- **Quên số nhớ.** **Dòng sai** $24\times3=62$. **Vì sao?** Em viết $2$ rồi nhân $2\times3=6$ mà quên cộng $1$ nhớ, nên hàng chục thiếu mất một chục. **Sửa lại** $24\times3=72$.
+- **Cộng số nhớ vào hàng đơn vị.** **Dòng sai** viết $15\times5=70+5$ rồi ra $75$ mà không hiểu vì sao, hoặc cộng số nhớ vào $5$. **Vì sao?** Số nhớ là chục, phải cộng vào hàng chục. **Sửa lại** $1\times5+2=7$ chục.
 - **Quên đơn vị.** Sai: "Đáp số: $80$". Đúng: "Đáp số: $80$ bút".
 Chỗ này nhiều bạn hay nhầm. Tính xong, em đọc lại đề để chắc là mình đã trả lời đúng câu hỏi và có ghi đơn vị.
 :::
@@ -114,7 +114,7 @@ Câu hỏi đầu bài là Mai có tất cả bao nhiêu cây bút chì. Giờ e
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, chưa ra thì xem gợi ý, và chỉ bấm xem lời giải sau cùng. Sai vài lần cũng không sao, vì làm sai rồi sửa là lúc em nhớ lâu nhất.
+**Gợi ý cho bài đầu.** Tách hai mươi mốt thành mấy chục và mấy đơn vị?
 
 :::exercise
 Tính $21\times4$.

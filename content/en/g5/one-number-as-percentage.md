@@ -46,7 +46,7 @@ Why does this work? Because $0.75=\dfrac{75}{100}$, and $\dfrac{75}{100}$ is exa
 
 ## Examples
 
-Let us try two small numbers first, to get used to the three steps.
+Let's try two small numbers first to practice the three steps.
 
 :::example Express $9$ as a percentage of $20$
 **Solution.** Divide $9$ by $20$, then multiply the quotient by $100$:
@@ -87,7 +87,7 @@ So $25\%$ of the string has been cut off.
 :::warning Mistakes to watch out for
 - **Forgetting to multiply by $100$.** This step is easy to miss. Wrong: $9\div20=0.45$, answer $0.45\%$. Why it is wrong: $0.45\%$ is less than one per cent. Right: $0.45\times100=45$, answer $45\%$.
 - **Dividing the wrong way round.** Many pupils mix this up. Wrong: $5$ as a percentage of $20$ is $20\div5=4$, so $400\%$. Why it is wrong: $5$ is smaller than $20$, so the result must be less than $100\%$. Right: $5\div20=0.25$, so $25\%$.
-- **Forgetting to convert units.** Wrong: $50$ cm and $2$ m give $50\div2=25$, so $2500\%$. Why it is wrong: the two numbers have different units. Right: $50\div200=0.25$, so $25\%$.
+- **Forgetting to convert units.** **Incorrect** $50$ cm and $2$ m give $50\div2=25$, so $2500\%$. **Why?** The two numbers have different units. **Correction** $50\div200=0.25$, so $25\%$.
 :::
 
 ## Key terms
@@ -115,7 +115,7 @@ Back to the teacher's question: divide, multiply by $100$, write $\%$, and you c
 
 ## Practice
 
-Each exercise has a reminder of what you need and a hint for getting started. Try it yourself first, then open the solution. A little regular practice turns these three steps into a habit.
+**A question to start with.** Which number serves as the base of the percentage?
 
 :::exercise
 Express $3$ as a percentage of $5$.

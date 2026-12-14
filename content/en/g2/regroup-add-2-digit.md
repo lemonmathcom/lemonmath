@@ -86,9 +86,9 @@ So there are $83$ children in the class.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting the carried ten.** Wrong: $46+38=74$. Why it is wrong: many children write $4$ and stop, forgetting to add the carried $1$ ten to the tens. Right: $46+38=84$.
-- **Writing all of $14$ in the ones place.** Wrong: $46+38=714$. Why it is wrong: $14$ ones must be exchanged for $1$ ten and $4$ ones, so the ones place keeps only the leftover ones. Right: $46+38=84$.
-- **No unit in a word problem.** Wrong: "Answer: $83$". Why it is wrong: a number on its own does not say what we are counting. Right: "Answer: $83$ children".
+- **Forgetting the carried ten.** **Incorrect** $46+38=74$. **Why?** Many children write $4$ and stop, forgetting to add the carried $1$ ten to the tens. **Correction** $46+38=84$.
+- **Writing all of $14$ in the ones place.** **Incorrect** $46+38=714$. **Why?** $14$ ones must be exchanged for $1$ ten and $4$ ones, so the ones place keeps only the leftover ones. **Correction** $46+38=84$.
+- **No unit in a word problem.** **Incorrect** "Answer: $83$". **Why?** a number on its own does not say what we are counting. **Correction** "Answer: $83$ children".
 :::
 
 ## Key terms
@@ -114,7 +114,7 @@ Remember the question at the start: when both numbers have tens, where does the 
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to help you start. Try it yourself first, and do not worry if the answer does not come at once. When you have finished, open the solution and compare.
+**A question to start with.** Does the sum of the ones exceed nine?
 
 :::exercise
 Work out $24+18$.

@@ -11,7 +11,7 @@ minutes: 25
 - Solve multi-step word problems using calculations with fractions.
 :::
 
-Ha has a roll of string $\dfrac{3}{4}$ m long. Ha cuts off $\dfrac{1}{3}$ m to tie a present, and then cuts the rest of the string into $5$ equal pieces.
+Ha has a roll of string $\dfrac{3}{4}$ m long, cuts off $\dfrac{1}{3}$ m for a present, and cuts the rest into $5$ equal pieces.
 
 How long is the string left after the first cut? How long is each of the $5$ pieces? To find out, you need both subtraction and division of fractions. This lesson reviews all four operations with fractions.
 
@@ -35,7 +35,7 @@ Each piece is $\dfrac{1}{12}$ m long.
 
 Why is the order of operations the same as for natural numbers? Because fractions are numbers too, so the rules about brackets and doing multiplication and division before addition and subtraction still apply.
 
-**Connection.** This lesson gathers the lessons on adding, subtracting, multiplying and dividing fractions and finding a fraction of an amount. It prepares you for later lessons on decimals and percentages.
+**Connection.** This lesson brings together adding, subtracting, multiplying, and dividing fractions and finding a fraction of an amount to prepare you for decimals and percentages.
 
 ## Examples
 
@@ -120,9 +120,9 @@ Each piece is $\dfrac{5}{12}\div5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{1}{12}$
 :::
 
 :::warning Mistakes to watch out for
-- **Adding the numerators and the denominators.** Wrong: $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{5}{7}$. Why it is wrong: $\dfrac{5}{7}$ is less than $1$, but $\dfrac{2}{3}+\dfrac{3}{4}$ is greater than $1$. Right: $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{17}{12}$.
-- **Dividing without inverting.** Wrong: $\dfrac{5}{6}\div\dfrac{5}{12}=\dfrac{5}{6}\times\dfrac{5}{12}=\dfrac{25}{72}$. Why it is wrong: dividing by a fraction means multiplying by its reciprocal. Right: $\dfrac{5}{6}\times\dfrac{12}{5}=2$.
-- **Using the wrong order of operations.** Wrong: $\dfrac{1}{2}+\dfrac{1}{3}\times\dfrac{3}{4}=\dfrac{5}{6}\times\dfrac{3}{4}=\dfrac{5}{8}$. Why it is wrong: without brackets, multiplication must be done before addition. Right: $\dfrac{1}{2}+\dfrac{1}{4}=\dfrac{3}{4}$.
+- **Adding the numerators and the denominators.** **Incorrect** $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{5}{7}$. **Why?** $\dfrac{5}{7}$ is less than $1$, but $\dfrac{2}{3}+\dfrac{3}{4}$ is greater than $1$. **Correction** $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{17}{12}$.
+- **Dividing without inverting.** **Incorrect** $\dfrac{5}{6}\div\dfrac{5}{12}=\dfrac{5}{6}\times\dfrac{5}{12}=\dfrac{25}{72}$. **Why?** Dividing by a fraction means multiplying by its reciprocal. **Correction** $\dfrac{5}{6}\times\dfrac{12}{5}=2$.
+- **Using the wrong order of operations.** **Incorrect** $\dfrac{1}{2}+\dfrac{1}{3}\times\dfrac{3}{4}=\dfrac{5}{6}\times\dfrac{3}{4}=\dfrac{5}{8}$. **Why?** Without brackets, multiplication must be done before addition. **Correction** $\dfrac{1}{2}+\dfrac{1}{4}=\dfrac{3}{4}$.
 :::
 
 ## Key terms
@@ -149,7 +149,7 @@ Each piece is $\dfrac{5}{12}\div5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{1}{12}$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What is the smallest positive number divisible by both denominators?
 
 :::exercise
 Work out $\dfrac{3}{10}+\dfrac{4}{15}$.

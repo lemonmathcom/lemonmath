@@ -137,9 +137,9 @@ So the fence is $46$ m long.
 :::
 
 :::warning Mistakes to watch out for
-- **Adding only one pair of sides.** Wrong: the perimeter of a rectangle $9$ cm long and $4$ cm wide is $9+4=13$ cm. Why it is wrong: you have only gone halfway round. Right: $(9+4)\times2=26$ cm.
-- **Multiplying a square's side by 2.** Wrong: the perimeter of a square with side $7$ cm is $7\times2=14$ cm. Why it is wrong: a square has $4$ sides, not $2$. Right: $7\times4=28$ cm.
-- **Forgetting the unit.** Wrong: "Answer: $26$". Why it is wrong: a number on its own does not say it is a length. Right: "Answer: $26$ cm".
+- **Adding only one pair of sides.** **Incorrect** the perimeter of a rectangle $9$ cm long and $4$ cm wide is $9+4=13$ cm. **Why?** You have only gone halfway round. **Correction** $(9+4)\times2=26$ cm.
+- **Multiplying a square's side by 2.** **Incorrect** the perimeter of a square with side $7$ cm is $7\times2=14$ cm. **Why?** a square has $4$ sides, not $2$. **Correction** $7\times4=28$ cm.
+- **Forgetting the unit.** **Incorrect** "Answer: $26$". **Why?** a number on its own does not say it is a length. **Correction** "Answer: $26$ cm".
 :::
 
 ## Key terms
@@ -167,7 +167,7 @@ Back to Mai's string: going once all the way round the card is finding the perim
 
 ## Practice
 
-Each exercise comes with what you need and a hint to get started. Try it yourself first. If you get stuck, read the hint, and only then open the solution to compare.
+**A question to start with.** How many sides do you pass on a trip around the triangle?
 
 :::exercise
 Find the perimeter:

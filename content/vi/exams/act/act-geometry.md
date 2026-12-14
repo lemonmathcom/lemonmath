@@ -148,6 +148,8 @@ Một hình phác nhanh và một lần kiểm tra lại đại lượng đề c
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Cạnh cần tìm nằm ở đâu so với góc vuông?
+
 :::exercise
 Một tam giác vuông có hai cạnh góc vuông dài $8$ và $15$. Tính độ dài cạnh huyền.
 

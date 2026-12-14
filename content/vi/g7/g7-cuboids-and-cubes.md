@@ -198,10 +198,10 @@ Vậy bể chứa $375\,000$ lít nước và cần $15$ giờ để bơm đầy
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên đổi đơn vị.** Sai: bể $60\cdot30\cdot40=72000$ nên chứa $72000$ lít. Lí do sai: $72000$ có đơn vị $\text{cm}^3$, mà $1$ lít $=1000\ \text{cm}^3$. Đúng: $72000\ \text{cm}^3=72$ lít.
-- **Nhầm diện tích xung quanh với diện tích toàn phần.** Sai: lấy $S_{xq}$ làm lượng kính cho bể có đáy. Lí do sai: $S_{xq}$ chỉ gồm các mặt bên. Đúng: $S_{tp}=S_{xq}+2S_{\text{đ}}$, và bể không nắp thì chỉ cộng một đáy.
-- **Quên $\dfrac12$ khi đáy là tam giác.** Sai: đáy tam giác vuông cạnh $3$, $4$ cao $10$ có $V=3\cdot4\cdot10=120$. Lí do sai: $3\cdot4$ là diện tích hình chữ nhật, gấp đôi diện tích tam giác. Đúng: $V=\dfrac12\cdot3\cdot4\cdot10=60$.
-- **Nhầm hai "chiều cao".** Sai: dùng chiều cao của tam giác đáy làm chiều cao lăng trụ. Lí do sai: chiều cao lăng trụ là độ dài cạnh bên. Đúng: chiều cao đáy dùng để tính $S_{\text{đ}}$, chiều cao lăng trụ $h$ dùng để nhân với $S_{\text{đ}}$.
+- **Quên đổi đơn vị.** **Dòng sai** bể $60\cdot30\cdot40=72000$ nên chứa $72000$ lít. **Vì sao?** $72000$ có đơn vị $\text{cm}^3$, mà $1$ lít $=1000\ \text{cm}^3$. **Sửa lại** $72000\ \text{cm}^3=72$ lít.
+- **Nhầm diện tích xung quanh với diện tích toàn phần.** **Dòng sai** lấy $S_{xq}$ làm lượng kính cho bể có đáy. **Vì sao?** $S_{xq}$ chỉ gồm các mặt bên. **Sửa lại** $S_{tp}=S_{xq}+2S_{\text{đ}}$, và bể không nắp thì chỉ cộng một đáy.
+- **Quên $\dfrac12$ khi đáy là tam giác.** **Dòng sai** đáy tam giác vuông cạnh $3$, $4$ cao $10$ có $V=3\cdot4\cdot10=120$. **Vì sao?** $3\cdot4$ là diện tích hình chữ nhật, gấp đôi diện tích tam giác. **Sửa lại** $V=\dfrac12\cdot3\cdot4\cdot10=60$.
+- **Nhầm hai "chiều cao".** **Dòng sai** dùng chiều cao của tam giác đáy làm chiều cao lăng trụ. **Vì sao?** Chiều cao lăng trụ là độ dài cạnh bên. **Sửa lại** Chiều cao đáy dùng để tính $S_{\text{đ}}$, chiều cao lăng trụ $h$ dùng để nhân với $S_{\text{đ}}$.
 :::
 
 **Kết nối.** Hai công thức $V=S_{\text{đ}}\cdot h$ và $S_{xq}=C_{\text{đ}}\cdot h$ gộp mọi hình hộp và lăng trụ đứng vào một quy tắc. Chúng dựa trên diện tích hình chữ nhật, hình thang và tam giác mà bạn đã học, và chuẩn bị cho bài sau về hình chóp và hình trụ ở các lớp trên.
@@ -232,7 +232,7 @@ Vậy bể chứa $375\,000$ lít nước và cần $15$ giờ để bơm đầy
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Kích thước nào của hình cho biết chiều cao?
 
 :::exercise
 Tính thể tích và diện tích toàn phần của hình hộp chữ nhật có chiều dài $9$ cm, chiều rộng $6$ cm, chiều cao $4$ cm.

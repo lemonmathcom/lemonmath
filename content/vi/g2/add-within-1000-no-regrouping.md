@@ -145,8 +145,8 @@ Hàng đơn vị: $7+4=11$, viết $1$ nhớ $1$. Hàng chục: $8+6+1=15$, vi�
 :::
 
 :::warning Những lỗi em hay gặp
-- **Không thẳng cột.** Sai: $235+42=655$. Vì sao sai: em viết $42$ lệch sang trái nên chữ số $4$ nằm ở hàng trăm, thành $420$. Đúng: viết $42$ thẳng cột với hai chữ số cuối của $235$, được $235+42=277$.
-- **Quên nhớ.** Sai: $156+237=383$. Vì sao sai: $6+7=13$, em viết $3$ nhưng quên nhớ $1$ chục. Đúng: $156+237=393$.
+- **Không thẳng cột.** **Dòng sai** $235+42=655$. **Vì sao?** Em viết $42$ lệch sang trái nên chữ số $4$ nằm ở hàng trăm, thành $420$. **Sửa lại** Viết $42$ thẳng cột với hai chữ số cuối của $235$, được $235+42=277$.
+- **Quên nhớ.** **Dòng sai** $156+237=383$. **Vì sao?** $6+7=13$, em viết $3$ nhưng quên nhớ $1$ chục. **Sửa lại** $156+237=393$.
 - **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $351$". Đúng: "Đáp số: $351$ học sinh".
 :::
 
@@ -177,7 +177,7 @@ Hàng đơn vị: $7+4=11$, viết $1$ nhớ $1$. Hàng chục: $8+6+1=15$, vi�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Em viết hai chữ số hàng trăm ở đâu cho thẳng cột?
 
 :::exercise
 Đặt tính rồi tính: $214+365$.

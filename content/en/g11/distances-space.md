@@ -147,10 +147,10 @@ So the shortest distance between the pipe and the cable is about $3.3$ m.
 :::
 
 :::warning Common mistakes
-- **Taking the distance to any point of the line.** Wrong: $d(M,\Delta)=MX$ for an arbitrary point $X$ of $\Delta$. Why it is wrong: only the foot of the perpendicular gives the shortest length. Right: $d(M,\Delta)=MH$ with $MH\perp\Delta$.
-- **Forgetting to prove the segment is perpendicular to the plane.** Wrong: draw $AH\perp SB$ and conclude at once that $AH=d(A,(SBC))$. Why it is wrong: $AH$ must be perpendicular to the whole plane $(SBC)$, that is, to two intersecting lines of it. Right: also show $AH\perp BC$.
-- **Measuring the distance between skew lines by a segment joining arbitrary points.** Wrong: take $AB'$, or any segment joining two points, as the distance. Why it is wrong: such a segment is usually longer than the shortest distance. Right: reduce to the distance from a point to the plane containing one line and parallel to the other.
-- **Thinking a line parallel to a plane is at distance $0$.** Wrong: $\Delta\parallel(P)$, so $d(\Delta,(P))=0$. Why it is wrong: a parallel line has no point in common with the plane. Right: the distance equals the distance from any point of $\Delta$ to $(P)$, and is greater than $0$.
+- **Taking the distance to any point of the line.** **Incorrect** $d(M,\Delta)=MX$ for an arbitrary point $X$ of $\Delta$. **Why?** Only the foot of the perpendicular gives the shortest length. **Correction** $d(M,\Delta)=MH$ with $MH\perp\Delta$.
+- **Forgetting to prove the segment is perpendicular to the plane.** **Incorrect** draw $AH\perp SB$ and conclude at once that $AH=d(A,(SBC))$. **Why?** $AH$ must be perpendicular to the whole plane $(SBC)$, that is, to two intersecting lines of it. **Correction** Also show $AH\perp BC$.
+- **Measuring the distance between skew lines by a segment joining arbitrary points.** **Incorrect** take $AB'$, or any segment joining two points, as the distance. **Why?** Such a segment is usually longer than the shortest distance. **Correction** Reduce to the distance from a point to the plane containing one line and parallel to the other.
+- **Thinking a line parallel to a plane is at distance $0$.** **Incorrect** $\Delta\parallel(P)$, so $d(\Delta,(P))=0$. **Why?** a parallel line has no point in common with the plane. **Correction** The distance equals the distance from any point of $\Delta$ to $(P)$, and is greater than $0$.
 :::
 
 **Connections.** This lesson uses [a line perpendicular to a plane](lesson:line-perpendicular-plane) to construct feet of perpendiculars, and [orthogonal projection](lesson:orthogonal-projection-angle) to reduce problems to right triangles. The lesson on [volumes](lesson:volumes) uses the height, which is the distance from the apex to the base. In practice, builders and engineers use the shortest distance between pipes and cables to lay out services so they do not collide.
@@ -180,7 +180,7 @@ So the shortest distance between the pipe and the cable is about $3.3$ m.
 
 ## Practice
 
-Each exercise has the knowledge needed and hints on the steps. Try it yourself first, then open the solution.
+**A question to start with.** Where does the perpendicular from the apex meet the base?
 
 :::exercise
 The pyramid $S.ABC$ has $SA\perp(ABC)$, triangle $ABC$ right-angled at $A$, $AB=15$, $AC=20$ and $SA=16$ (any unit). Find $d(A,BC)$ and $d(A,(SBC))$.

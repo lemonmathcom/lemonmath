@@ -63,9 +63,9 @@ An cycles $10$ km in $50$ minutes. Binh cycles $9$ km in $40$ minutes. Who is fa
 :::
 
 :::warning Mistakes to avoid
-- **Forgetting to change minutes to hours.** Wrong: at $15$ km/h for $40$ minutes, $s=15\times40=600$ km. Why it is wrong: $40$ minutes is $\dfrac23$ hour. Right: $15\times\dfrac23=10$ km.
-- **Subtracting numerators and denominators.** Wrong: $\dfrac56-\dfrac14=\dfrac42$. Why it is wrong: fractions with different denominators need a common denominator first. Right: $\dfrac{10}{12}-\dfrac3{12}=\dfrac7{12}$.
-- **Using the percentage as the answer.** Wrong: $25\%$ of $80$ is $25$. Why it is wrong: $25\%$ means $25$ parts out of $100$. Right: $80\div100\times25=20$.
+- **Forgetting to change minutes to hours.** **Incorrect** at $15$ km/h for $40$ minutes, $s=15\times40=600$ km. **Why?** $40$ minutes is $\dfrac23$ hour. **Correction** $15\times\dfrac23=10$ km.
+- **Subtracting numerators and denominators.** **Incorrect** $\dfrac56-\dfrac14=\dfrac42$. **Why?** Fractions with different denominators need a common denominator first. **Correction** $\dfrac{10}{12}-\dfrac3{12}=\dfrac7{12}$.
+- **Using the percentage as the answer.** **Incorrect** $25\%$ of $80$ is $25$. **Why?** $25\%$ means $25$ parts out of $100$. **Correction** $80\div100\times25=20$.
 :::
 
 ## Key terms
@@ -91,7 +91,7 @@ An cycles $10$ km in $50$ minutes. Binh cycles $9$ km in $40$ minutes. Who is fa
 
 ## Practice
 
-Each question has a reminder and a hint. Try it yourself first, then open the solution. The marks for each question are in brackets.
+**A question to start with.** Which expression does the first problem ask you to evaluate?
 
 :::exercise
 **Question 1. (0.5 marks)** Evaluate $(3.2+1.8)\times4-6\div2$.

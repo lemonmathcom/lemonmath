@@ -11,7 +11,7 @@ minutes: 15
 - Giải bài toán có lời văn về chu vi.
 :::
 
-Mai có một tấm thiệp hình chữ nhật, dài $8$ cm, rộng $5$ cm. Mai muốn dán một sợi dây kim tuyến sát quanh mép tấm thiệp, vừa đủ một vòng. Hỏi sợi dây phải dài bao nhiêu xăng-ti-mét?
+Mai có một tấm thiệp hình chữ nhật dài $8$ cm và rộng $5$ cm, bạn ấy muốn dán một vòng dây kim tuyến sát mép thiệp. Hỏi sợi dây cần dài bao nhiêu xăng-ti-mét?
 
 Nghe thì có vẻ cần một cách tính mới, nhưng thật ra không. Em đã biết đo độ dài bằng xăng-ti-mét và biết cộng các số. Chỉ hai điều ấy là đủ để giải bài toán sợi dây. Điều mới nằm ở một cái tên và một cách cộng gọn.
 
@@ -137,9 +137,9 @@ Vậy hàng rào dài $46$ m.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Chỉ cộng một cặp cạnh.** Sai: chu vi hình chữ nhật dài $9$ cm, rộng $4$ cm là $9+4=13$ cm. Vì sao sai: em mới đi được nửa vòng. Đúng: $(9+4)\times2=26$ cm.
-- **Nhân hình vuông với 2.** Sai: chu vi hình vuông cạnh $7$ cm là $7\times2=14$ cm. Vì sao sai: hình vuông có $4$ cạnh, không phải $2$. Đúng: $7\times4=28$ cm.
-- **Quên đơn vị.** Sai: "Đáp số: $26$". Vì sao sai: con số một mình chưa nói đó là độ dài. Đúng: "Đáp số: $26$ cm".
+- **Chỉ cộng một cặp cạnh.** **Dòng sai** chu vi hình chữ nhật dài $9$ cm, rộng $4$ cm là $9+4=13$ cm. **Vì sao?** Em mới đi được nửa vòng. **Sửa lại** $(9+4)\times2=26$ cm.
+- **Nhân hình vuông với 2.** **Dòng sai** chu vi hình vuông cạnh $7$ cm là $7\times2=14$ cm. **Vì sao?** Hình vuông có $4$ cạnh, không phải $2$. **Sửa lại** $7\times4=28$ cm.
+- **Quên đơn vị.** **Dòng sai** "Đáp số: $26$". **Vì sao?** Con số một mình chưa nói đó là độ dài. **Sửa lại** "Đáp số: $26$ cm".
 :::
 
 ## Thuật ngữ
@@ -167,7 +167,7 @@ Quay lại sợi dây của Mai: đi hết một vòng quanh tấm thiệp chín
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em cứ thử làm trước. Nếu vướng, hãy đọc gợi ý, rồi mới mở lời giải để so lại.
+**Gợi ý cho bài đầu.** Đi một vòng quanh tam giác, em đi qua mấy cạnh?
 
 :::exercise
 Tính chu vi:

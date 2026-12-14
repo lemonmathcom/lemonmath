@@ -209,10 +209,10 @@ So Hà is not right: cycling is equally popular in the two classes.
 :::
 
 :::warning Common mistakes
-- **Treating $\dfrac{a}{0}$ as a fraction.** Wrong: "$\dfrac{3}{0}$ is a fraction with numerator $3$ and denominator $0$." Why it is wrong: there is no division by $0$. Right: the denominator of a fraction must not be $0$; the numerator may be $0$, for example $\dfrac{0}{3}=0$.
-- **Cross-multiplying with the wrong signs.** Wrong: $\dfrac{3}{-4}=\dfrac{-9}{-12}$ "because $3\cdot12=4\cdot9$". Why it is wrong: the signs of the negative numbers have been dropped. Right: $3\cdot(-12)=-36$, while $(-4)\cdot(-9)=36$, so the fractions are not equal.
-- **Adding instead of multiplying.** Wrong: $\dfrac{2}{3}=\dfrac{2+2}{3+2}=\dfrac{4}{5}$. Why it is wrong: the basic property is only about **multiplying** or **dividing** the numerator and the denominator by the same number; $2\cdot5\ne3\cdot4$. Right: $\dfrac{2}{3}=\dfrac{2\cdot2}{3\cdot2}=\dfrac{4}{6}$.
-- **Not simplifying fully.** Wrong: "$\dfrac{-18}{24}=\dfrac{-9}{12}$ is in its simplest form." Why it is wrong: $9$ and $12$ still have the common factor $3$. Right: $\dfrac{-18}{24}=\dfrac{-3}{4}$.
+- **Treating $\dfrac{a}{0}$ as a fraction.** **Incorrect** "$\dfrac{3}{0}$ is a fraction with numerator $3$ and denominator $0$." **Why?** There is no division by $0$. **Correction** The denominator of a fraction must not be $0$; the numerator may be $0$, for example $\dfrac{0}{3}=0$.
+- **Cross-multiplying with the wrong signs.** **Incorrect** $\dfrac{3}{-4}=\dfrac{-9}{-12}$ "because $3\cdot12=4\cdot9$". **Why?** The signs of the negative numbers have been dropped. **Correction** $3\cdot(-12)=-36$, while $(-4)\cdot(-9)=36$, so the fractions are not equal.
+- **Adding instead of multiplying.** **Incorrect** $\dfrac{2}{3}=\dfrac{2+2}{3+2}=\dfrac{4}{5}$. **Why?** The basic property is only about **multiplying** or **dividing** the numerator and the denominator by the same number; $2\cdot5\ne3\cdot4$. **Correction** $\dfrac{2}{3}=\dfrac{2\cdot2}{3\cdot2}=\dfrac{4}{6}$.
+- **Not simplifying fully.** **Incorrect** "$\dfrac{-18}{24}=\dfrac{-9}{12}$ is in its simplest form." **Why?** $9$ and $12$ still have the common factor $3$. **Correction** $\dfrac{-18}{24}=\dfrac{-3}{4}$.
 :::
 
 ## Key terms
@@ -242,7 +242,7 @@ Each hour the temperature changes by $\dfrac{-3}{4}$ of a degree: the answer to 
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which number becomes the numerator in the first division?
 
 :::exercise
 Write each division as a fraction and state the numerator and the denominator of each fraction:

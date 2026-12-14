@@ -179,10 +179,10 @@ Vậy sau $3$ năm bác Hoa có khoảng $119{,}10$ triệu đồng và sau $2{,
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhân số mũ khi nhân hai luỹ thừa cùng cơ số.** Sai: $2^3\cdot2^4=2^{12}$. Lí do sai: khi nhân luỹ thừa cùng cơ số ta cộng số mũ. Đúng: $2^3\cdot2^4=2^7$.
-- **Lấy luỹ thừa của một tổng bằng tổng các luỹ thừa.** Sai: $(4+9)^{1/2}=4^{1/2}+9^{1/2}=5$. Lí do sai: $(a+b)^{\alpha}\neq a^{\alpha}+b^{\alpha}$ nói chung. Đúng: $(4+9)^{1/2}=\sqrt{13}\approx3{,}61$.
-- **Quên đảo chiều bất đẳng thức khi cơ số nhỏ hơn $1$.** Sai: $\left(\dfrac12\right)^3>\left(\dfrac12\right)^2$ vì $3>2$. Lí do sai: với $0<a<1$, số mũ lớn hơn cho giá trị nhỏ hơn. Đúng: $\left(\dfrac12\right)^3=\dfrac18<\dfrac14=\left(\dfrac12\right)^2$.
-- **Cho phép cơ số âm với số mũ hữu tỉ.** Sai: $(-8)^{1/3}=-2$ và $(-8)^{2/6}=2$ đều là luỹ thừa hợp lệ. Lí do sai: hai kết quả mâu thuẫn dù $\dfrac26=\dfrac13$. Đúng: luỹ thừa với số mũ hữu tỉ chỉ xét khi $a>0$.
+- **Nhân số mũ khi nhân hai luỹ thừa cùng cơ số.** **Dòng sai** $2^3\cdot2^4=2^{12}$. **Vì sao?** Khi nhân luỹ thừa cùng cơ số ta cộng số mũ. **Sửa lại** $2^3\cdot2^4=2^7$.
+- **Lấy luỹ thừa của một tổng bằng tổng các luỹ thừa.** **Dòng sai** $(4+9)^{1/2}=4^{1/2}+9^{1/2}=5$. **Vì sao?** $(a+b)^{\alpha}\neq a^{\alpha}+b^{\alpha}$ nói chung. **Sửa lại** $(4+9)^{1/2}=\sqrt{13}\approx3{,}61$.
+- **Quên đảo chiều bất đẳng thức khi cơ số nhỏ hơn $1$.** **Dòng sai** $\left(\dfrac12\right)^3>\left(\dfrac12\right)^2$ vì $3>2$. **Vì sao?** Với $0<a<1$, số mũ lớn hơn cho giá trị nhỏ hơn. **Sửa lại** $\left(\dfrac12\right)^3=\dfrac18<\dfrac14=\left(\dfrac12\right)^2$.
+- **Cho phép cơ số âm với số mũ hữu tỉ.** **Dòng sai** $(-8)^{1/3}=-2$ và $(-8)^{2/6}=2$ đều là luỹ thừa hợp lệ. **Vì sao?** Hai kết quả mâu thuẫn dù $\dfrac26=\dfrac13$. **Sửa lại** Luỹ thừa với số mũ hữu tỉ chỉ xét khi $a>0$.
 :::
 
 **Kết nối.** Luỹ thừa với số mũ thực dựa trên căn bậc hai và các hằng đẳng thức bạn đã học, và dựa trên giới hạn để định nghĩa số mũ vô tỉ. Nó mở đường cho bài [lôgarit](lesson:logarithms) (cách "tìm số mũ" khi biết luỹ thừa) và bài [hàm số mũ và hàm số lôgarit](lesson:exp-log-functions) (xét $a^x$ như một hàm số). Trong thực tế, mọi đại lượng tăng hay giảm theo một tỉ lệ cố định mỗi kì (tiền lãi kép, số vi khuẩn, giá trị tài sản khấu hao) đều là luỹ thừa với số mũ là thời gian.
@@ -212,7 +212,7 @@ Vậy sau $3$ năm bác Hoa có khoảng $119{,}10$ triệu đồng và sau $2{,
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đổi dấu số mũ thì phải làm gì với cơ số?
 
 :::exercise
 Tính:

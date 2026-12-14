@@ -104,8 +104,8 @@ So we can fill $5$ boxes.
 
 :::warning Mistakes to watch out for
 - **Using a nearby number.** Numbers that sit close together are easy to mix up. Wrong: $8\times7=54$. Why it is wrong: $54$ is not in the $8$ times table. Right: $8\times7=48+8=56$.
-- **Adding instead of multiplying.** Wrong: $8\times8=16$. Why it is wrong: $8+8=16$ is an addition, but $8\times8$ means $8$ groups of $8$. Right: $8\times8=64$. Remember that multiplying means taking equal groups.
-- **Dividing wrongly.** Wrong: $64\div8=7$. Why it is wrong: $8\times7=56$, not $64$. Right: $8\times8=64$, so $64\div8=8$. You can always check a division with a multiplication.
+- **Adding instead of multiplying.** **Incorrect** $8\times8=16$. **Why?** $8+8=16$ is an addition, but $8\times8$ means $8$ groups of $8$. **Correction** $8\times8=64$. Remember that multiplying means taking equal groups.
+- **Dividing wrongly.** **Incorrect** $64\div8=7$. **Why?** $8\times7=56$, not $64$. **Correction** $8\times8=64$, so $64\div8=8$. You can always check a division with a multiplication.
 - **Forgetting the unit.** Wrong: "Answer: $5$". Right: "Answer: $5$ boxes".
 :::
 
@@ -134,7 +134,7 @@ Back to the spiders: with the table, you can find the legs of any number of spid
 
 ## Practice
 
-Each exercise has a short reminder of what you need and a hint to get you started. Have a go on your own first, and don't worry if you get stuck. Then open the solution and compare.
+**A question to start with.** How many jumps of eight give three groups of eight?
 
 :::exercise
 Work out:

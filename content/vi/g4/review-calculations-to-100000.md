@@ -122,9 +122,9 @@ Vậy kho còn lại $14\,750$ kg gạo.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đặt tính không thẳng hàng.** Sai: viết $9\,365$ lệch cột so với $25\,480$. Vì sao sai: cộng nhầm các hàng khác nhau. Đúng: viết đơn vị dưới đơn vị, chục dưới chục, …
-- **Quên chữ số $0$ trong thương.** Sai: $36\,054:6=609$. Vì sao sai: khi hạ $0$ và $5$ mà chưa chia được, phải viết $0$ vào thương. Đúng: $36\,054:6=6\,009$.
-- **Quên số nhớ.** Sai: $8+5=13$ rồi viết $13$ vào một hàng. Vì sao sai: mỗi hàng chỉ viết một chữ số. Đúng: viết $3$, nhớ $1$ sang hàng sau.
+- **Đặt tính không thẳng hàng.** **Dòng sai** viết $9\,365$ lệch cột so với $25\,480$. **Vì sao?** Cộng nhầm các hàng khác nhau. **Sửa lại** Viết đơn vị dưới đơn vị, chục dưới chục, …
+- **Quên chữ số $0$ trong thương.** **Dòng sai** $36\,054:6=609$. **Vì sao?** Khi hạ $0$ và $5$ mà chưa chia được, phải viết $0$ vào thương. **Sửa lại** $36\,054:6=6\,009$.
+- **Quên số nhớ.** **Dòng sai** $8+5=13$ rồi viết $13$ vào một hàng. **Vì sao?** Mỗi hàng chỉ viết một chữ số. **Sửa lại** Viết $3$, nhớ $1$ sang hàng sau.
 Chỗ này nhiều bạn hay nhầm, nhất là ở phép chia. Em đặt tính ngay ngắn và đọc lại từng bước, lỗi sẽ ít đi nhiều.
 :::
 
@@ -154,7 +154,7 @@ Vậy muốn biết cả hai tháng cửa hàng bán được bao nhiêu quyển
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và một gợi ý để em bắt đầu. Em cứ thử tự làm trước, chưa ra thì mở gợi ý, cuối cùng mới xem lời giải.
+**Gợi ý cho bài đầu.** Cộng ở hàng đơn vị xong, em cần nhớ gì sang hàng chục?
 
 :::exercise
 Tính $46\,285+27\,639$.

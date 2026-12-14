@@ -174,10 +174,10 @@ So the extra volume is $3x^2+3x+1$ (cm³), which equals $331$ cm³ when $x=10$.
 :::
 
 :::warning Common mistakes
-- **Dropping the two middle terms.** Wrong: $(x+2)^3=x^3+8$. Why it is wrong: $3\cdot x^2\cdot2$ and $3\cdot x\cdot2^2$ are missing. Right: $(x+2)^3=x^3+6x^2+12x+8$.
-- **Not alternating the signs in the cube of a difference.** Wrong: $(x-2)^3=x^3-6x^2-12x-8$. Why it is wrong: the signs must be $+,-,+,-$. Right: $(x-2)^3=x^3-6x^2+12x-8$.
-- **Wrong sign in the second factor.** Wrong: $x^3+8=(x+2)(x^2+2x+4)$. Why it is wrong: for a sum of two cubes, the middle term has a $-$ sign. Right: $x^3+8=(x+2)(x^2-2x+4)$.
-- **Mixing up the difference of two cubes with the cube of a difference.** Wrong: $x^3-8=(x-2)^3$. Why it is wrong: $(x-2)^3$ has four terms. Right: $x^3-8=(x-2)(x^2+2x+4)$.
+- **Dropping the two middle terms.** **Incorrect** $(x+2)^3=x^3+8$. **Why?** $3\cdot x^2\cdot2$ and $3\cdot x\cdot2^2$ are missing. **Correction** $(x+2)^3=x^3+6x^2+12x+8$.
+- **Not alternating the signs in the cube of a difference.** **Incorrect** $(x-2)^3=x^3-6x^2-12x-8$. **Why?** The signs must be $+,-,+,-$. **Correction** $(x-2)^3=x^3-6x^2+12x-8$.
+- **Wrong sign in the second factor.** **Incorrect** $x^3+8=(x+2)(x^2+2x+4)$. **Why?** For a sum of two cubes, the middle term has a $-$ sign. **Correction** $x^3+8=(x+2)(x^2-2x+4)$.
+- **Mixing up the difference of two cubes with the cube of a difference.** **Incorrect** $x^3-8=(x-2)^3$. **Why?** $(x-2)^3$ has four terms. **Correction** $x^3-8=(x-2)(x^2+2x+4)$.
 :::
 
 **Connections.** These identities continue the lesson on squares, and all come from multiplying polynomials. They let us expand very quickly, and when read backwards they help us factorise polynomials in the next lesson.
@@ -205,7 +205,7 @@ So the extra volume is $3x^2+3x+1$ (cm³), which equals $331$ cm³ when $x=10$.
 
 ## Practice
 
-Each exercise has the knowledge you need and the steps. Try it yourself first, then open the solution.
+**A question to start with.** How many terms appear in the binomial expansion of a cube?
 
 :::exercise
 Expand:

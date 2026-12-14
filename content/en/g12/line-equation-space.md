@@ -183,10 +183,10 @@ So $H(2, 1, 2)$, $\overrightarrow{MH}=(2, 1, -2)$ and $MH=\sqrt{4+1+4}=3$. The r
 :::
 
 :::warning Common mistakes
-- **Using one parameter for both lines.** Wrong: solving for $d_1$, $d_2$ with the system $1+t=1+t$, $2t=3-t$, ... Why it is wrong: each line has its own parameter, and a common point may correspond to different values of $t$ and $s$. Right: use $t$ for $d_1$ and $s$ for $d_2$.
-- **Concluding "parallel" just because the lines do not meet.** Wrong: $d_1$ and $d_3$ have no common point, so they are parallel. Why it is wrong: in space they can also be skew. Right: for parallel lines, $\vec{u}_1$, $\vec{u}_2$ must be parallel as well.
-- **Writing Cartesian equations when a coordinate is $0$.** Wrong: $\Delta$ from Example 1 written as $\dfrac{x-1}{2}=\dfrac{y+2}{0}=\dfrac{z-3}{-1}$. Why it is wrong: we cannot divide by $0$. Right: use the parametric equations.
-- **Using the normal vector as the direction of a line parallel to a plane.** Wrong: a line parallel to $(P)$ has direction vector $\vec{n}_P$. Why it is wrong: $\vec{n}_P$ is perpendicular to $(P)$. Right: $\vec{n}_P$ is a direction vector of a line **perpendicular** to $(P)$.
+- **Using one parameter for both lines.** **Incorrect** solving for $d_1$, $d_2$ with the system $1+t=1+t$, $2t=3-t$, ... **Why?** Each line has its own parameter, and a common point may correspond to different values of $t$ and $s$. **Correction** Use $t$ for $d_1$ and $s$ for $d_2$.
+- **Concluding "parallel" just because the lines do not meet.** **Incorrect** $d_1$ and $d_3$ have no common point, so they are parallel. **Why?** In space they can also be skew. **Correction** For parallel lines, $\vec{u}_1$, $\vec{u}_2$ must be parallel as well.
+- **Writing Cartesian equations when a coordinate is $0$.** **Incorrect** $\Delta$ from Example 1 written as $\dfrac{x-1}{2}=\dfrac{y+2}{0}=\dfrac{z-3}{-1}$. **Why?** We cannot divide by $0$. **Correction** Use the parametric equations.
+- **Using the normal vector as the direction of a line parallel to a plane.** **Incorrect** a line parallel to $(P)$ has direction vector $\vec{n}_P$. **Why?** $\vec{n}_P$ is perpendicular to $(P)$. **Correction** $\vec{n}_P$ is a direction vector of a line **perpendicular** to $(P)$.
 Many people slip on these at first, so do not worry if you do too. Substituting your answer back into the problem usually catches the slip.
 :::
 
@@ -216,7 +216,7 @@ Back to the drone: one point and one direction vector were enough to write its w
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself before you open the solution. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which point do you want at parameter zero?
 
 :::exercise
 Write parametric equations of the line through $A(2, -1, 3)$ with direction vector $\vec{u}=(1, 4, -2)$. Find the point for $t=-1$ and check whether $B(4, 7, -1)$ lies on the line.

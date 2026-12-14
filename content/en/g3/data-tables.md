@@ -122,7 +122,7 @@ Check: $12+9+9=30$. So $9$ children chose yellow.
 
 :::warning Mistakes to watch out for
 - **Missing or double counting.** This is an easy one to slip on. Wrong: writing orange $6$ children when there are only $5$ answers "orange". Why it is wrong: you counted one answer twice. Right: draw a stroke as you read each answer, then add up to check the total.
-- **Not comparing with the total.** Wrong: not adding up the numbers in the table. Why it is wrong: then you cannot tell whether the table is correct. Right: add the numbers and compare with the number of children asked.
+- **Not comparing with the total.** **Incorrect** not adding up the numbers in the table. **Why?** Then you cannot tell whether the table is correct. **Correction** Add the numbers and compare with the number of children asked.
 - **No unit in the answer.** Wrong: "Answer: $24$". Right: "Answer: $24$ children". The unit tells the reader what you counted.
 :::
 
@@ -150,7 +150,7 @@ Back to our opening question: with a data table, you can see how many children l
 
 ## Practice
 
-Each exercise has a short reminder of what you need and a hint to get you started. Have a go on your own first, and don't worry if you get stuck. Then open the solution and compare.
+**A question to start with.** Will each row stand for one animal or one kind of animal?
 
 :::exercise
 You wrote down the animals children like: cat, dog, cat, fish, dog, cat, cat, fish. Make a data table (with a column of tally marks).

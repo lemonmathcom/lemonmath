@@ -217,10 +217,10 @@ $$(A'BD): \frac{x}{2}+\frac{y}{2}+\frac{z}{2}=1\iff x+y+z-2=0,\qquad d(A, (A'BD)
 :::
 
 :::warning Common mistakes
-- **A wrong sign when substituting the point.** Wrong: the plane through $M(1, -2, 3)$ with $\vec{n}=(2, -1, 4)$ written as $2(x-1)-(y-2)+4(z-3)=0$. Why it is wrong: $y-y_0=y-(-2)=y+2$. Right: $2(x-1)-(y+2)+4(z-3)=0$.
-- **Forgetting $D$ or the square root in the distance formula.** Wrong: $d(M, (ABC))=\dfrac{|6+6+6|}{3}=6$ or $\dfrac{12}{9}$. Why it is wrong: the numerator is the whole left-hand side $Ax_0+By_0+Cz_0+D$, and the denominator is $\sqrt{A^2+B^2+C^2}$. Right: $\dfrac{12}{3}=4$.
+- **A wrong sign when substituting the point.** **Incorrect** the plane through $M(1, -2, 3)$ with $\vec{n}=(2, -1, 4)$ written as $2(x-1)-(y-2)+4(z-3)=0$. **Why?** $y-y_0=y-(-2)=y+2$. **Correction** $2(x-1)-(y+2)+4(z-3)=0$.
+- **Forgetting $D$ or the square root in the distance formula.** **Incorrect** $d(M, (ABC))=\dfrac{|6+6+6|}{3}=6$ or $\dfrac{12}{9}$. **Why?** The numerator is the whole left-hand side $Ax_0+By_0+Cz_0+D$, and the denominator is $\sqrt{A^2+B^2+C^2}$. **Correction** $\dfrac{12}{3}=4$.
 - **The distance between parallel planes when the coefficients do not match.** Take $(P): 2x-y+2z+1=0$ and $(Q): 4x-2y+4z-10=0$. Wrong: $\dfrac{|1-(-10)|}{3}=\dfrac{11}{3}$. Why it is wrong: the normal vectors $(2, -1, 2)$ and $(4, -2, 4)$ are not equal. Right: take the point $E(0, 0, 2.5)$ of $(Q)$; then $d(E, (P))=\dfrac{|5+1|}{3}=2$.
-- **Confusing a plane containing an axis with a coordinate plane.** Wrong: the plane containing $Ox$ is $x=0$. Why it is wrong: $x=0$ is the plane $(Oyz)$, which is perpendicular to $Ox$. Right: a plane containing $Ox$ has the form $By+Cz=0$.
+- **Confusing a plane containing an axis with a coordinate plane.** **Incorrect** the plane containing $Ox$ is $x=0$. **Why?** $x=0$ is the plane $(Oyz)$, which is perpendicular to $Ox$. **Correction** a plane containing $Ox$ has the form $By+Cz=0$.
 The first one is where most people slip, so do not worry if you do too. When you have written an equation, substitute the given point to check it.
 :::
 
@@ -251,7 +251,7 @@ Back to the sail and the drone: a normal vector and one point gave us the equati
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself before you open the solution. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which vector gives the direction perpendicular to the plane?
 
 :::exercise
 Write the equation of the plane through $M(2, 1, -1)$ with normal vector $\vec{n}=(1, -3, 2)$.

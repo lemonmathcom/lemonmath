@@ -107,9 +107,9 @@ Vậy từ nhà An đến trường dài $4$ km.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nằm giữa chưa chắc là trung điểm.** Sai: $M$ nằm giữa $A$ và $B$ nên $M$ là trung điểm. Vì sao sai: giả sử $AM=3$ cm, $MB=7$ cm. Khi đó $M$ vẫn nằm giữa, nhưng hai đoạn không bằng nhau. Đúng: còn phải có $MA=MB$.
-- **Quên chia đôi.** Sai: $M$ là trung điểm của $AB=12$ cm nên $AM=12$ cm. Vì sao sai: $AM$ chỉ là một nửa của $AB$. Đúng: $AM=12:2=6$ cm.
-- **Quên nhân đôi.** Sai: $MA=7$ cm nên $AB=7$ cm. Vì sao sai: $AB$ gồm hai đoạn $MA$ và $MB$. Đúng: $AB=7\times2=14$ cm.
+- **Nằm giữa chưa chắc là trung điểm.** **Dòng sai** $M$ nằm giữa $A$ và $B$ nên $M$ là trung điểm. **Vì sao?** Giả sử $AM=3$ cm, $MB=7$ cm. Khi đó $M$ vẫn nằm giữa, nhưng hai đoạn không bằng nhau. **Sửa lại** Còn phải có $MA=MB$.
+- **Quên chia đôi.** **Dòng sai** $M$ là trung điểm của $AB=12$ cm nên $AM=12$ cm. **Vì sao?** $AM$ chỉ là một nửa của $AB$. **Sửa lại** $AM=12:2=6$ cm.
+- **Quên nhân đôi.** **Dòng sai** $MA=7$ cm nên $AB=7$ cm. **Vì sao?** $AB$ gồm hai đoạn $MA$ và $MB$. **Sửa lại** $AB=7\times2=14$ cm.
 - **Quên đơn vị.** Sai: "Đáp số: $6$". Đúng: "Đáp số: $6$ cm".
 Chỗ này nhiều bạn hay nhầm, em đừng lo. Làm xong, em thử lại bằng phép tính ngược là sẽ thấy ngay.
 :::
@@ -138,7 +138,7 @@ Còn câu hỏi ở đầu bài? Trường nằm giữa hai nhà và cách đề
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em thử tự làm trước đã. Nếu bí, em đọc gợi ý, rồi mới mở lời giải để so với bài của mình.
+**Gợi ý cho bài đầu.** Đi từ trái sang phải, em gặp các điểm theo thứ tự nào?
 
 :::exercise
 Trên một đường thẳng có bốn điểm $P$, $Q$, $R$, $S$ theo thứ tự từ trái sang phải.

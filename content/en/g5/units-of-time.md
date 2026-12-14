@@ -137,9 +137,9 @@ $$7\text{ h }40\text{ min}+4\text{ h }45\text{ min}=11\text{ h }85\text{ min}=12
 :::
 
 :::warning Mistakes to watch out for
-- **Treating $1$ hour as $100$ minutes.** Wrong: $2$ h $15$ min $=215$ min. Why it is wrong: $1$ hour is $60$ minutes, not $100$. Right: $2\times60+15=135$ min.
-- **Not regrouping $60$ minutes as $1$ hour.** Wrong: $3$ h $40$ min $+$ $2$ h $35$ min $=5$ h $75$ min. Why it is wrong: $75$ minutes is more than $1$ hour. Right: $5$ h $75$ min $=6$ h $15$ min.
-- **Subtracting the minutes the wrong way round.** Wrong: $5$ h $20$ min $-$ $2$ h $45$ min $=3$ h $25$ min (working out $45-20$). Why it is wrong: the first time has to be the larger one, so we must change $1$ hour to $60$ minutes. Right: $2$ h $35$ min.
+- **Treating $1$ hour as $100$ minutes.** **Incorrect** $2$ h $15$ min $=215$ min. **Why?** $1$ hour is $60$ minutes, not $100$. **Correction** $2\times60+15=135$ min.
+- **Not regrouping $60$ minutes as $1$ hour.** **Incorrect** $3$ h $40$ min $+$ $2$ h $35$ min $=5$ h $75$ min. **Why?** $75$ minutes is more than $1$ hour. **Correction** $5$ h $75$ min $=6$ h $15$ min.
+- **Subtracting the minutes the wrong way round.** **Incorrect** $5$ h $20$ min $-$ $2$ h $45$ min $=3$ h $25$ min (working out $45-20$). **Why?** The first time has to be the larger one, so we must change $1$ hour to $60$ minutes. **Correction** $2$ h $35$ min.
 :::
 
 ## Key terms
@@ -167,7 +167,7 @@ $$7\text{ h }40\text{ min}+4\text{ h }45\text{ min}=11\text{ h }85\text{ min}=12
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many minutes make an hour?
 
 :::exercise
 Fill in the missing numbers.

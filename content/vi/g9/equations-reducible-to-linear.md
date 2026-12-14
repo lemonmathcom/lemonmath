@@ -12,13 +12,13 @@ minutes: 20
 
 Bạn An giải phương trình $x^2=3x$ như sau: "Chia hai vế cho $x$, được $x=3$." Bạn Bình nói: "Còn thiếu một nghiệm." Ta thử thay $x=0$ vào: $0^2=3\cdot0$ đúng, nên $0$ cũng là nghiệm. Vậy An đã sai ở đâu? Và làm thế nào để không bỏ sót nghiệm? Bỏ sót nghiệm là lỗi rất dễ mắc, mà chính người giải lại khó nhận ra.
 
-Phương trình $x^2=3x$ không phải là phương trình bậc nhất. Nhưng nếu khéo, ta có thể **quy về** các phương trình bậc nhất mà ta đã biết giải. Bài này có hai dạng như vậy: phương trình tích và phương trình chứa ẩn ở mẫu. Học xong, bạn sẽ trả lời được câu hỏi của An và Bình.
+Phương trình $x^2=3x$ không phải là phương trình bậc nhất. Nhưng nếu khéo, ta có thể **quy về** các phương trình bậc nhất mà ta đã biết giải. Bài này có hai dạng như vậy gồm phương trình tích và phương trình chứa ẩn ở mẫu. Học xong, bạn sẽ trả lời được câu hỏi của An và Bình.
 
 ## Phương trình tích
 
 ### Khám phá: khi nào một tích bằng $0$?
 
-Hãy nhìn vài phép nhân: $5\cdot0=0$, $0\cdot(-7)=0$, còn $2\cdot3=6\neq0$. Hai phép nhân đầu có một thừa số bằng không, phép nhân thứ ba thì không. Một tích bằng $0$ chỉ khi có ít nhất một thừa số bằng $0$. Đó là chìa khoá để giải phương trình mà vế trái là một tích và vế phải bằng $0$. Ta gọi phương trình như vậy là **phương trình tích**.
+Hãy nhìn vài phép nhân $5\cdot0=0$, $0\cdot(-7)=0$, còn $2\cdot3=6\neq0$. Hai phép nhân đầu có một thừa số bằng không, phép nhân thứ ba thì không. Một tích bằng $0$ chỉ khi có ít nhất một thừa số bằng $0$. Đó là chìa khoá để giải phương trình mà vế trái là một tích và vế phải bằng $0$. Ta gọi phương trình như vậy là **phương trình tích**.
 
 :::theorem Cách giải phương trình tích
 $$(ax+b)(cx+d)=0\iff ax+b=0\ \text{ hoặc }\ cx+d=0.$$
@@ -61,7 +61,7 @@ Vậy phương trình có hai nghiệm $x=1$ và $x=3$.
 
 Hai bạn Hoà và Bình đạp xe cùng một lúc. Trong cùng khoảng thời gian, Hoà đi được $12$ km, còn Bình đi được $18$ km. Bình đi nhanh hơn Hoà $4$ km/h. Gọi vận tốc của Hoà là $x$ (km/h). Thời gian bằng quãng đường chia cho vận tốc, và thời gian của hai bạn bằng nhau, nên ta có phương trình
 $$\frac{12}{x}=\frac{18}{x+4}.$$
-Lần này ẩn nằm ở **mẫu**. Chỗ này cần cẩn thận: một phân thức chỉ có nghĩa khi mẫu khác $0$. Vì vậy, trước khi giải, ta phải hỏi ẩn được phép nhận những giá trị nào.
+Lần này ẩn nằm ở **mẫu**. Chỗ này cần cẩn thận vì một phân thức chỉ có nghĩa khi mẫu khác $0$. Vì vậy, trước khi giải, ta phải hỏi ẩn được phép nhận những giá trị nào.
 
 :::definition Điều kiện xác định
 **Điều kiện xác định** của một phương trình chứa ẩn ở mẫu là điều kiện để **tất cả** các mẫu trong phương trình đều khác $0$. Nghiệm của phương trình phải thoả mãn điều kiện này.
@@ -110,9 +110,9 @@ point: (1, 0) "1" above
 :::
 
 :::warning Những sai lầm thường gặp
-- **Chia hai vế cho biểu thức chứa ẩn.** Sai: từ $(x-1)(2x+1)=(x-1)(x+4)$ chia hai vế cho $x-1$ được $x=3$. Lí do sai: ta làm mất nghiệm $x=1$. Đúng: chuyển vế, đặt nhân tử chung.
-- **Quên đối chiếu điều kiện xác định.** Sai: kết luận phương trình ở ví dụ cuối có nghiệm $x=0$. Nhiều bạn hay nhầm chỗ này, vì giải ra nghiệm là thấy xong việc. Lí do sai: tại $x=0$ mẫu bằng $0$. Đúng: loại $x=0$.
-- **Khử mẫu nhưng quên nhân số hạng không có mẫu.** Sai: từ $\dfrac{x+1}{x-3}=2+\dfrac{4}{x-3}$ viết $x+1=2+4$. Lí do sai: khi nhân hai vế với mẫu, số $2$ cũng phải được nhân với $x-3$. Đúng: $x+1=2(x-3)+4$.
+- **Chia hai vế cho biểu thức chứa ẩn.** **Dòng sai** từ $(x-1)(2x+1)=(x-1)(x+4)$ chia hai vế cho $x-1$ được $x=3$. **Vì sao?** Ta làm mất nghiệm $x=1$. **Sửa lại** Chuyển vế, đặt nhân tử chung.
+- **Quên đối chiếu điều kiện xác định.** **Dòng sai** kết luận phương trình ở ví dụ cuối có nghiệm $x=0$. Nhiều bạn hay nhầm chỗ này, vì giải ra nghiệm là thấy xong việc. **Vì sao?** Tại $x=0$ mẫu bằng $0$. **Sửa lại** Loại $x=0$.
+- **Khử mẫu nhưng quên nhân số hạng không có mẫu.** **Dòng sai** từ $\dfrac{x+1}{x-3}=2+\dfrac{4}{x-3}$ viết $x+1=2+4$. **Vì sao?** Khi nhân hai vế với mẫu, số $2$ cũng phải được nhân với $x-3$. **Sửa lại** $x+1=2(x-3)+4$.
 :::
 
 ## Thuật ngữ
@@ -138,7 +138,7 @@ Quay lại câu hỏi đầu bài: An mất nghiệm vì chia hai vế cho chín
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý từng bước. Bạn nên tự làm trước, vướng thì xem gợi ý, cuối cùng mới mở lời giải để đối chiếu. Làm sai một lần cũng không sao, vì chỗ sai thường giúp ta nhớ lâu nhất.
+**Gợi ý cho bài đầu.** Tích bằng không khi ít nhất một thừa số nhận giá trị nào?
 
 :::exercise
 Giải phương trình $(x-5)(3x+6)=0$.

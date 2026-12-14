@@ -101,9 +101,9 @@ $$18-9=9\ \text{(l)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Dùng sai đơn vị.** Sai: "Túi gạo nặng 5 l". Vì sao sai: độ nặng đo bằng kg, còn l dùng để đong chất lỏng. Đúng: "Túi gạo nặng 5 kg".
-- **Quên đơn vị khi tính.** Sai: $5\ \text{kg}+4\ \text{kg}=9$. Vì sao sai: kết quả của số đo cần có đơn vị. Đúng: $5\ \text{kg}+4\ \text{kg}=9\ \text{kg}$.
-- **Nhầm đĩa cân.** Sai: đĩa bên phải cao hơn nên vật ở đó nặng hơn. Vì sao sai: đĩa nặng hơn bị kéo xuống thấp, còn đĩa cao hơn là đĩa nhẹ hơn. Đúng: vật ở đĩa thấp hơn mới nặng hơn.
+- **Dùng sai đơn vị.** **Dòng sai** "Túi gạo nặng 5 l". **Vì sao?** Độ nặng đo bằng kg, còn l dùng để đong chất lỏng. **Sửa lại** "Túi gạo nặng 5 kg".
+- **Quên đơn vị khi tính.** **Dòng sai** $5\ \text{kg}+4\ \text{kg}=9$. **Vì sao?** Kết quả của số đo cần có đơn vị. **Sửa lại** $5\ \text{kg}+4\ \text{kg}=9\ \text{kg}$.
+- **Nhầm đĩa cân.** **Dòng sai** đĩa bên phải cao hơn nên vật ở đó nặng hơn. **Vì sao?** Đĩa nặng hơn bị kéo xuống thấp, còn đĩa cao hơn là đĩa nhẹ hơn. **Sửa lại** Vật ở đĩa thấp hơn mới nặng hơn.
 :::
 
 ## Thuật ngữ
@@ -129,7 +129,7 @@ $$18-9=9\ \text{(l)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Em đọc đơn vị nào sau số kim cân chỉ?
 
 :::exercise
 Một túi cam đặt trên cân, kim cân chỉ đúng vạch ghi số 6. Túi cam nặng bao nhiêu ki-lô-gam?

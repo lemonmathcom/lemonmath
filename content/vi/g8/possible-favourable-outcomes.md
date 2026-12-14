@@ -147,9 +147,9 @@ Vậy xác suất bạn trúng quà là $\dfrac15$, tức $20\%$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Coi các kết quả không đồng khả năng là đồng khả năng.** Sai: tung hai đồng xu có $3$ kết quả "hai ngửa", "hai sấp", "một ngửa một sấp", nên xác suất "một ngửa một sấp" là $\dfrac13$. Lí do sai: "một ngửa một sấp" gồm hai kết quả $SN$ và $NS$ nên khả năng gấp đôi các kết quả còn lại. Đúng: có $4$ kết quả đồng khả năng và xác suất là $\dfrac24=\dfrac12$.
-- **Lấy tỉ số thuận lợi trên không thuận lợi.** Sai: $P(\text{đỏ})=\dfrac37$ khi hộp có $3$ bi đỏ và $7$ bi khác. Lí do sai: mẫu số phải là tổng số kết quả có thể $3+7=10$. Đúng: $P(\text{đỏ})=\dfrac{3}{10}$.
-- **Bỏ sót kết quả thuận lợi.** Sai: $P(\text{có ít nhất một mặt ngửa})=\dfrac24$ khi tung hai đồng xu (chỉ đếm $SN$, $NS$). Lí do sai: kết quả $NN$ cũng có mặt ngửa. Đúng: $\dfrac34$.
+- **Coi các kết quả không đồng khả năng là đồng khả năng.** **Dòng sai** tung hai đồng xu có $3$ kết quả "hai ngửa", "hai sấp", "một ngửa một sấp", nên xác suất "một ngửa một sấp" là $\dfrac13$. **Vì sao?** "một ngửa một sấp" gồm hai kết quả $SN$ và $NS$ nên khả năng gấp đôi các kết quả còn lại. **Sửa lại** Có $4$ kết quả đồng khả năng và xác suất là $\dfrac24=\dfrac12$.
+- **Lấy tỉ số thuận lợi trên không thuận lợi.** **Dòng sai** $P(\text{đỏ})=\dfrac37$ khi hộp có $3$ bi đỏ và $7$ bi khác. **Vì sao?** Mẫu số phải là tổng số kết quả có thể $3+7=10$. **Sửa lại** $P(\text{đỏ})=\dfrac{3}{10}$.
+- **Bỏ sót kết quả thuận lợi.** **Dòng sai** $P(\text{có ít nhất một mặt ngửa})=\dfrac24$ khi tung hai đồng xu (chỉ đếm $SN$, $NS$). **Vì sao?** Kết quả $NN$ cũng có mặt ngửa. **Sửa lại** $\dfrac34$.
 :::
 
 **Kết nối.** Bài này dùng phân số và tỉ số phần trăm ở các lớp dưới, và kĩ năng đếm có hệ thống. Nó chuẩn bị cho bài [mối liên hệ giữa xác suất thực nghiệm với xác suất](lesson:experimental-theoretical-probability), nơi ta so sánh con số $\dfrac kn$ này với kết quả thu được khi thực sự làm thí nghiệm nhiều lần.
@@ -179,7 +179,7 @@ Vậy xác suất bạn trúng quà là $\dfrac15$, tức $20\%$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong sáu mặt, những mặt nào thỏa điều kiện của biến cố?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Nêu các kết quả có thể, các kết quả thuận lợi cho biến cố "mặt xuất hiện có số chấm chia hết cho $3$" và tính xác suất của biến cố đó.

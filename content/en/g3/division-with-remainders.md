@@ -128,9 +128,9 @@ There are $7$ full rows and $5$ pupils have no place. These $5$ pupils need $1$ 
 :::
 
 :::warning Mistakes to watch out for
-- **A remainder equal to or greater than the divisor.** Wrong: $17\div5=2$ (remainder $7$). Why it is wrong: $7>5$, so you can still divide $1$ more time. Right: $17\div5=3$ (remainder $2$).
-- **Forgetting to bring down the ones digit.** Wrong: $84\div4=2$. Why it is wrong: only $8$ tens were divided and the $4$ ones were never brought down. Right: $84\div4=21$.
-- **Ignoring the remainder in a word problem.** Wrong: $47$ pupils, $6$ in a row, "we need $7$ rows". Why it is wrong: $7$ rows seat only $42$ pupils, leaving $5$ without a place. Right: we need $8$ rows.
+- **A remainder equal to or greater than the divisor.** **Incorrect** $17\div5=2$ (remainder $7$). **Why?** $7>5$, so you can still divide $1$ more time. **Correction** $17\div5=3$ (remainder $2$).
+- **Forgetting to bring down the ones digit.** **Incorrect** $84\div4=2$. **Why?** Only $8$ tens were divided and the $4$ ones were never brought down. **Correction** $84\div4=21$.
+- **Ignoring the remainder in a word problem.** **Incorrect** $47$ pupils, $6$ in a row, "we need $7$ rows". **Why?** $7$ rows seat only $42$ pupils, leaving $5$ without a place. **Correction** We need $8$ rows.
 :::
 
 **Connection.** Division is the opposite of multiplication, and you check a division by multiplying and adding the remainder. In the next lesson you will divide three-digit numbers by one-digit numbers in the same way.
@@ -157,7 +157,7 @@ There are $7$ full rows and $5$ pupils have no place. These $5$ pupils need $1$ 
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How can you tell whether a division leaves a remainder?
 
 :::exercise
 Work out and say whether each division is exact or has a remainder: a) $24\div6$; b) $26\div6$.

@@ -221,7 +221,7 @@ Lan và Minh đi cùng $200$ m nhưng không gặp nhau, vì hai vectơ độ d�
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước; bài nào có hình thì nên vẽ mũi tên ra giấy, chiều mũi tên sẽ giúp bạn tránh nhầm thứ tự chữ cái. Sau đó hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Đại lượng nào cần cả độ lớn và hướng?
 
 :::exercise
 Trong các đại lượng sau, đại lượng nào là vectơ, đại lượng nào chỉ là số (vô hướng)? (a) khối lượng một túi gạo, $5$ kg; (b) gió thổi từ phía tây với tốc độ $30$ km/h; (c) nhiệt độ $25$ °C; (d) một lực $20$ N đẩy xuống phía dưới; (e) một độ dời (độ dịch chuyển) $3$ km về hướng đông.

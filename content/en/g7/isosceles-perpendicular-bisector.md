@@ -311,9 +311,9 @@ So the station goes at the point $M$ where $d$ meets the perpendicular bisector 
 :::
 
 :::warning Common mistakes
-- **Misreading the sides opposite equal angles.** Wrong: "Triangle $ABC$ has $\angle B=\angle C$, so $AB=BC$." Why it is wrong: the side opposite $\angle B$ is $AC$ and the side opposite $\angle C$ is $AB$; the two equal sides are $AB$ and $AC$. Right: $AB=AC$, and the triangle is isosceles with apex $A$.
-- **Thinking that any perpendicular line is the perpendicular bisector.** Wrong: "$d\perp AB$, so every point of $d$ is equidistant from $A$ and $B$." Why it is wrong: the perpendicular bisector must be perpendicular to $AB$ *and* pass through its midpoint. Right: check both conditions.
-- **Forgetting the case where $M$ is the point $I$.** Wrong: considering triangles $MIA$ and $MIB$ without saying anything when $M$ coincides with the midpoint $I$. Why it is wrong: when $M=I$ there are no triangles. Right: treat this case separately; then $MA=MB$ because $I$ is the midpoint.
+- **Misreading the sides opposite equal angles.** **Incorrect** "Triangle $ABC$ has $\angle B=\angle C$, so $AB=BC$." **Why?** The side opposite $\angle B$ is $AC$ and the side opposite $\angle C$ is $AB$; the two equal sides are $AB$ and $AC$. **Correction** $AB=AC$, and the triangle is isosceles with apex $A$.
+- **Thinking that any perpendicular line is the perpendicular bisector.** **Incorrect** "$d\perp AB$, so every point of $d$ is equidistant from $A$ and $B$." **Why?** The perpendicular bisector must be perpendicular to $AB$ *and* pass through its midpoint. **Correction** Check both conditions.
+- **Forgetting the case where $M$ is the point $I$.** **Incorrect** considering triangles $MIA$ and $MIB$ without saying anything when $M$ coincides with the midpoint $I$. **Why?** When $M=I$ there are no triangles. **Correction** Treat this case separately; then $MA=MB$ because $I$ is the midpoint.
 :::
 
 **Connections.** The two theorems on isosceles triangles and the two on perpendicular bisectors are all proved with SSS, SAS and ASA. They will return when you study perpendicular bisectors and concurrent lines in a triangle.
@@ -345,7 +345,7 @@ Back to the stakes at the start: every position $M$ equidistant from $A$ and $B$
 
 ## Practice
 
-Each exercise has what you need and hints for the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which vertex lies opposite the base?
 
 :::exercise
 a) Triangle $ABC$ is isosceles with apex $A$ and $\angle A=70^\circ$. Find $\angle B$.

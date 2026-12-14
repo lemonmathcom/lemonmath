@@ -132,6 +132,8 @@ Many students forget this: Desmos works in radians by default. Switch to degrees
 
 ## Similar exercises
 
+**A question to start with.** Which side in your sketch lies opposite the right angle?
+
 :::exercise Multiple choice
 In an isosceles right triangle, each leg has length 7. What is the length of the hypotenuse?
 A. $7$

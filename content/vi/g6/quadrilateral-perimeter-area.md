@@ -38,7 +38,7 @@ Diện tích cho biết hình phủ được bao nhiêu ô vuông đơn vị. M�
 - Hình chữ nhật có chiều dài $a$, chiều rộng $b$: $S=a\cdot b$.
 :::
 
-Hai kích thước phải cùng đơn vị đo. Nếu chiều dài tính bằng mét còn chiều rộng tính bằng xăng-ti-mét, bạn phải đổi về cùng một đơn vị trước khi nhân.
+Hai kích thước của hình chữ nhật bắt buộc phải cùng một đơn vị đo. Nếu chiều dài tính bằng mét còn chiều rộng tính bằng xăng-ti-mét, bạn phải đổi về cùng một đơn vị trước khi nhân.
 
 ## Diện tích hình bình hành
 
@@ -244,10 +244,10 @@ Vậy cần $96$ viên gạch, hết $4320$ nghìn đồng, tức là $4$ triệ
 :::
 
 :::warning Những chỗ hay nhầm
-- **Lẫn chu vi với diện tích.** Sai: "Vườn dài $12$ m, rộng $8$ m thì cần $96$ m lưới rào." Vì sao sai: $96$ là diện tích ($\text{m}^2$), còn lưới rào chạy theo đường bao. Đúng: cần $2\cdot(12+8)=40$ m lưới.
-- **Tính diện tích hình bình hành bằng tích hai cạnh kề.** Sai: hình bình hành cạnh $10$ cm và $6$ cm có $S=10\cdot6=60\ \text{cm}^2$. Vì sao sai: phải nhân cạnh với chiều cao ứng với nó, mà chiều cao ngắn hơn cạnh bên. Đúng: với chiều cao $5$ cm thì $S=10\cdot5=50\ \text{cm}^2$.
-- **Quên chia $2$.** Sai: hình thoi có hai đường chéo $8$ cm và $6$ cm thì $S=48\ \text{cm}^2$. Vì sao sai: $8\cdot6$ là diện tích hình chữ nhật bao quanh, hình thoi chỉ bằng một nửa. Đúng: $S=24\ \text{cm}^2$. Với hình thang cũng vậy.
-- **Nhân hai số đo khác đơn vị.** Sai: phòng dài $6$ m, gạch cạnh $50$ cm, lấy $6:50$. Vì sao sai: mét và xăng-ti-mét chưa cùng đơn vị. Đúng: đổi $6\ \text{m}=600\ \text{cm}$ rồi mới tính.
+- **Lẫn chu vi với diện tích.** **Dòng sai** "Vườn dài $12$ m, rộng $8$ m thì cần $96$ m lưới rào." **Vì sao?** $96$ là diện tích ($\text{m}^2$), còn lưới rào chạy theo đường bao. **Sửa lại** Cần $2\cdot(12+8)=40$ m lưới.
+- **Tính diện tích hình bình hành bằng tích hai cạnh kề.** **Dòng sai** hình bình hành cạnh $10$ cm và $6$ cm có $S=10\cdot6=60\ \text{cm}^2$. **Vì sao?** Phải nhân cạnh với chiều cao ứng với nó, mà chiều cao ngắn hơn cạnh bên. **Sửa lại** Với chiều cao $5$ cm thì $S=10\cdot5=50\ \text{cm}^2$.
+- **Quên chia $2$.** **Dòng sai** hình thoi có hai đường chéo $8$ cm và $6$ cm thì $S=48\ \text{cm}^2$. **Vì sao?** $8\cdot6$ là diện tích hình chữ nhật bao quanh, hình thoi chỉ bằng một nửa. **Sửa lại** $S=24\ \text{cm}^2$. Với hình thang cũng vậy.
+- **Nhân hai số đo khác đơn vị.** **Dòng sai** phòng dài $6$ m, gạch cạnh $50$ cm, lấy $6:50$. **Vì sao?** Mét và xăng-ti-mét chưa cùng đơn vị. **Sửa lại** Đổi $6\ \text{m}=600\ \text{cm}$ rồi mới tính.
 :::
 
 ## Thuật ngữ
@@ -277,7 +277,7 @@ Vậy là bố và mẹ bạn Hoa đều có câu trả lời, miễn là mỗi 
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Khi tính chu vi và diện tích, đơn vị ghi ở hai kết quả khác nhau thế nào?
 
 :::exercise
 Tính chu vi và diện tích của hình vuông có cạnh $9$ cm.

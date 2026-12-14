@@ -4,9 +4,9 @@ seotitle: Learning maths with AI (ChatGPT, Gemini), the smart way | Lemonmath
 description: How to use ChatGPT, Gemini and other AI assistants to learn maths and still think for yourself: ask for hints, not answers, check every result, sample prompts and advice for parents.
 ---
 
-Snap a photo of a maths problem and an AI chat hands you a tidy solution in seconds. Handy! But here is the part people rarely mention: **the real learning happens while you wrestle with the problem**, when you try one idea, see it fail and find another. If AI does that part for you, your homework can be perfect while the maths never sticks.
+You’ve written an equation but can’t see what to do next. Send that line to an AI assistant and ask, “Can you give me one hint for the next step? Leave the rest to me.” Close the reply and try writing the next line yourself.
 
-This page shows how to use AI as a **patient tutor**, not an answer machine, and where Lemonmath fits in.
+Still stuck? Say which part of the hint puzzles you. Once you’ve finished, ask the assistant to flag a step that needs justification. Check its comments against your textbook or ask your teacher.
 
 ## A study worth thinking about
 
@@ -19,7 +19,7 @@ The lesson is clear: AI does not harm learning by itself; **how you use it** dec
 
 ## What AI is good at, and where it slips
 
-**AI is good at** explaining an idea in several ways, finding everyday examples, asking guiding questions, and spotting weak reasoning when you show it your own solution.
+Where do language models excel? **AI is good at** explaining an idea in several ways, finding everyday examples, asking guiding questions, and spotting weak reasoning when you show it your own solution.
 
 **AI slips with:**
 
@@ -38,7 +38,7 @@ So never copy an AI solution word for word. Treat it as **an opinion to check**.
 
 **3. Ask “why?”.** When AI suggests a step, ask why until you can explain it in your own words.
 
-**4. Check every answer.** Substitute it back, estimate whether it is sensible, and compare with the worked solutions in the Lemonmath lesson or your textbook.
+How do you confirm correctness? **4. Check every answer.** Substitute it back, estimate whether it is sensible, and compare with the worked solutions in the Lemonmath lesson or your textbook.
 
 **5. Test yourself without AI.** Do the mini test at the end of each lesson, or a timed real paper in [Exam prep](exam:). Your score without AI is your real score.
 

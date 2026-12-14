@@ -110,9 +110,9 @@ point: (1, 0) "1" above
 :::
 
 :::warning Common mistakes
-- **Dividing both sides by an expression containing the unknown.** Wrong: dividing $(x-1)(2x+1)=(x-1)(x+4)$ by $x-1$ gives $x=3$. Why it is wrong: we lose the solution $x=1$. Right: move everything to one side and take out the common factor.
-- **Forgetting to reject excluded values.** Wrong: saying the equation in the last example has the solution $x=0$. Many students slip here, because the working looks finished. Why it is wrong: at $x=0$ a denominator is $0$. Right: reject $x=0$.
-- **Clearing fractions but not multiplying a term without a denominator.** Wrong: from $\dfrac{x+1}{x-3}=2+\dfrac{4}{x-3}$ writing $x+1=2+4$. Why it is wrong: when we multiply both sides by the denominator, the $2$ must also be multiplied by $x-3$. Right: $x+1=2(x-3)+4$.
+- **Dividing both sides by an expression containing the unknown.** **Incorrect** dividing $(x-1)(2x+1)=(x-1)(x+4)$ by $x-1$ gives $x=3$. **Why?** We lose the solution $x=1$. **Correction** Move everything to one side and take out the common factor.
+- **Forgetting to reject excluded values.** **Incorrect** saying the equation in the last example has the solution $x=0$. Many students slip here, because the working looks finished. **Why?** At $x=0$ a denominator is $0$. **Correction** Reject $x=0$.
+- **Clearing fractions but not multiplying a term without a denominator.** **Incorrect** from $\dfrac{x+1}{x-3}=2+\dfrac{4}{x-3}$ writing $x+1=2+4$. **Why?** When we multiply both sides by the denominator, the $2$ must also be multiplied by $x-3$. **Correction** $x+1=2(x-3)+4$.
 :::
 
 ## Key terms
@@ -139,6 +139,8 @@ Back to An and Bình: An lost a solution by dividing both sides by the unknown i
 ## Practice
 
 Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.
+
+**A question to start with.** What value must at least one factor have for the product to vanish?
 
 :::exercise
 Solve the equation $(x-5)(3x+6)=0$.

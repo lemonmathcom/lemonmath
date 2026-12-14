@@ -11,7 +11,7 @@ minutes: 15
 - Solve multi-step word problems and write them as one expression.
 :::
 
-Class 5A collects old books for the school library. In the first week the class collects $235$ books, and in the second week $179$ books. The librarian shares all the books equally between $9$ boxes. How many books are in each box?
+Class 5A collects $235$ books in the first week and $179$ in the second week for the library. The librarian shares all books equally into $9$ boxes. How many books go in each box?
 
 Reading the question, you can see two jobs: put the books from the two weeks together, then share them equally between the boxes. That needs addition and division, and the order matters. We will review the four operations and then learn to write both steps as one expression.
 
@@ -113,9 +113,9 @@ So the answers are $3\,700$ and $600$.
 :::
 
 :::warning Mistakes to watch out for
-- **Going left to right when there is multiplication.** Wrong: $18+6\times4=24\times4=96$. Why it is wrong: multiplication must be done before addition. Right: $18+6\times4=18+24=42$.
-- **Forgetting to exchange when there is a $0$ digit.** Wrong: $7\,002-3\,458=4\,456$. Why it is wrong: in each column you took the smaller digit from the larger, instead of exchanging from the next column. Right: $7\,002-3\,458=3\,544$.
-- **Forgetting a $0$ in the quotient.** Wrong: $1\,260\div6=21$. Why it is wrong: $6\times21=126$, not $1\,260$. Right: $1\,260\div6=210$.
+- **Going left to right when there is multiplication.** **Incorrect** $18+6\times4=24\times4=96$. **Why?** Multiplication must be done before addition. **Correction** $18+6\times4=18+24=42$.
+- **Forgetting to exchange when there is a $0$ digit.** **Incorrect** $7\,002-3\,458=4\,456$. **Why?** In each column you took the smaller digit from the larger, instead of exchanging from the next column. **Correction** $7\,002-3\,458=3\,544$.
+- **Forgetting a $0$ in the quotient.** **Incorrect** $1\,260\div6=21$. **Why?** $6\times21=126$, not $1\,260$. **Correction** $1\,260\div6=210$.
 :::
 
 ## Key terms
@@ -143,7 +143,7 @@ The opening question asked how many books are in each box: add the books from th
 
 ## Practice
 
-Each exercise gives you what you need and a way to start. Try it yourself first, and only then open the solution. A wrong first try is part of learning.
+**A question to start with.** Which place do you start with in the first calculation?
 
 :::exercise
 Set out in columns and work out: a) $5\,274+3\,968$; b) $6\,005-2\,847$.

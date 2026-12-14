@@ -226,6 +226,8 @@ The opening question looked as if it needed endless trial and error, yet compari
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; whenever there is a region, sketch it on paper, and the picture will show you which vertices to find. Then open the solution and compare.
 
+**A question to start with.** Is satisfying one inequality enough?
+
 :::exercise
 Which of $(2, 1)$, $(0, 0)$, $(5, 1)$ are solutions of the system $\begin{cases} x+y\ge 2\\ x-y\le 3 \end{cases}$?
 

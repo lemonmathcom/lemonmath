@@ -128,6 +128,8 @@ The heights of students in a school are normally distributed with mean $170$ cm 
 
 ## Similar exercises
 
+**A question to start with.** How can you recover the original total from the mean?
+
 :::exercise A missing value
 Five numbers have mean $12$. A sixth number is added and the mean becomes $13$. Find the sixth number. [3 marks]
 

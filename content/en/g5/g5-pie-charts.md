@@ -128,9 +128,9 @@ The face $4$ has the greatest ratio ($24\%$).
 :::
 
 :::warning Mistakes to watch out for
-- **Treating a percentage as an amount.** Wrong: the chart says $25\%$, so $25$ pupils chose badminton. Why it is wrong: $25\%$ means $25$ parts out of $100$ parts of the $40$ pupils. Right: $40\div100\times25=10$ pupils.
-- **Forgetting to write the ratio out of $100$.** Wrong: the percentage of $27$ out of $50$ is $27\%$. Why it is wrong: $27\div50=0.54$. Right: $54\%$.
-- **Writing the ratio the wrong way round.** Wrong: the ratio of heads to the total number of tosses is $50:27$. Why it is wrong: the total must come after the division sign. Right: $27:50$.
+- **Treating a percentage as an amount.** **Incorrect** the chart says $25\%$, so $25$ pupils chose badminton. **Why?** $25\%$ means $25$ parts out of $100$ parts of the $40$ pupils. **Correction** $40\div100\times25=10$ pupils.
+- **Forgetting to write the ratio out of $100$.** **Incorrect** the percentage of $27$ out of $50$ is $27\%$. **Why?** $27\div50=0.54$. **Correction** $54\%$.
+- **Writing the ratio the wrong way round.** **Incorrect** the ratio of heads to the total number of tosses is $50:27$. **Why?** The total must come after the division sign. **Correction** $27:50$.
 :::
 
 ## Key terms
@@ -156,7 +156,7 @@ The face $4$ has the greatest ratio ($24\%$).
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many pupils does the entire circle represent?
 
 :::exercise
 A pie chart shows how $200$ pupils in Year $5$ travel to school: by bicycle $40\%$, on foot $35\%$, by motorbike (taken by parents) $25\%$. Find the number of pupils for each way.

@@ -143,9 +143,9 @@ Chữ số hàng phần nghìn là $0<5$, nên làm tròn đến hàng phần tr
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên nhân $2$ khi tính chu vi từ bán kính.** Sai: bán kính $5$ m có chu vi $5\times3{,}14=15{,}7$ m. Vì sao sai: $5$ m là bán kính, đường kính là $5\times2=10$ m. Đúng: $5\times2\times3{,}14=31{,}4$ m.
-- **Dùng đường kính để tính diện tích.** Sai: đường kính $8$ dm có $S=8\times8\times3{,}14=200{,}96\ \text{dm}^2$. Vì sao sai: công thức diện tích dùng bán kính. Đúng: $4\times4\times3{,}14=50{,}24\ \text{dm}^2$.
-- **Ghi đơn vị diện tích không có mũ hai.** Sai: $S=78{,}5$ cm. Vì sao sai: diện tích đo bằng đơn vị vuông. Đúng: $78{,}5\ \text{cm}^2$.
+- **Quên nhân $2$ khi tính chu vi từ bán kính.** **Dòng sai** bán kính $5$ m có chu vi $5\times3{,}14=15{,}7$ m. **Vì sao?** $5$ m là bán kính, đường kính là $5\times2=10$ m. **Sửa lại** $5\times2\times3{,}14=31{,}4$ m.
+- **Dùng đường kính để tính diện tích.** **Dòng sai** đường kính $8$ dm có $S=8\times8\times3{,}14=200{,}96\ \text{dm}^2$. **Vì sao?** Công thức diện tích dùng bán kính. **Sửa lại** $4\times4\times3{,}14=50{,}24\ \text{dm}^2$.
+- **Ghi đơn vị diện tích không có mũ hai.** **Dòng sai** $S=78{,}5$ cm. **Vì sao?** Diện tích đo bằng đơn vị vuông. **Sửa lại** $78{,}5\ \text{cm}^2$.
 :::
 
 ## Thuật ngữ
@@ -172,7 +172,7 @@ Chữ số hàng phần nghìn là $0<5$, nên làm tròn đến hàng phần tr
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đường kính dài gấp mấy lần bán kính?
 
 :::exercise
 Số?

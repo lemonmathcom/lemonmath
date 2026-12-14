@@ -217,10 +217,10 @@ So the tangent is $y=-2x+7$.
 :::
 
 :::warning Common mistakes
-- **Drawing a rational graph in one stroke.** Wrong: joining the two branches of $y=\dfrac{x+1}{x-1}$ across $x=1$. Why it is wrong: the function is undefined at $x=1$, and the vertical asymptote splits the graph into two branches. Right: draw the dashed asymptotes first, with one branch on each side.
-- **Miscounting when the line passes through a turning point.** Wrong: "$f(x)=4$ has $3$ solutions because $4$ is within the range of the function". Why it is wrong: $y=4$ only touches the graph at the local maximum and does not cross it twice there. Right: $2$ solutions.
-- **Not dividing, so missing the oblique asymptote.** Wrong: "$y=\dfrac{x^2-2x+2}{x-1}$ only has a vertical asymptote". Why it is wrong: $y=x-1+\dfrac{1}{x-1}$. Right: there is also the oblique asymptote $y=x-1$.
-- **Using $y'(x)$ instead of $y'(x_0)$ in a tangent.** Wrong: $y=\dfrac{-2}{(x-1)^2}(x-2)+3$. Why it is wrong: the gradient is a number. Right: $y=-2(x-2)+3$.
+- **Drawing a rational graph in one stroke.** **Incorrect** joining the two branches of $y=\dfrac{x+1}{x-1}$ across $x=1$. **Why?** The function is undefined at $x=1$, and the vertical asymptote splits the graph into two branches. **Correction** Draw the dashed asymptotes first, with one branch on each side.
+- **Miscounting when the line passes through a turning point.** **Incorrect** "$f(x)=4$ has $3$ solutions because $4$ is within the range of the function". **Why?** $y=4$ only touches the graph at the local maximum and does not cross it twice there. **Correction** $2$ solutions.
+- **Not dividing, so missing the oblique asymptote.** **Incorrect** "$y=\dfrac{x^2-2x+2}{x-1}$ only has a vertical asymptote". **Why?** $y=x-1+\dfrac{1}{x-1}$. **Correction** There is also the oblique asymptote $y=x-1$.
+- **Using $y'(x)$ instead of $y'(x_0)$ in a tangent.** **Incorrect** $y=\dfrac{-2}{(x-1)^2}(x-2)+3$. **Why?** The gradient is a number. **Correction** $y=-2(x-2)+3$.
 :::
 
 ## Key terms
@@ -247,7 +247,7 @@ Back to Lan: instead of plotting many more points and guessing, she only needs t
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution. Do not worry if the procedure feels long at first; after a few functions it becomes familiar.
+**A question to start with.** Does the curve pass through the origin?
 
 :::exercise
 Analyse $y=x^3-3x$ and sketch its graph.

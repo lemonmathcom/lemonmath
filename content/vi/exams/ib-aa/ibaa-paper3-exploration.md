@@ -14,6 +14,8 @@ type: guide
 
 Bạn đã quen với câu hỏi thi có đề rõ ràng và một đáp số cần tìm. IB Math AA còn hai phần không giống thế, và nhiều bạn thấy lạ khi gặp lần đầu. **Paper 3**, chỉ dành cho HL, gồm hai bài toán dài, dẫn từng bước tới một kết quả tổng quát. **Bài khám phá toán học (exploration)**, phần đánh giá nội bộ (IA) cho cả SL và HL, là một bài viết độc lập về đề tài bạn tự chọn. Mỗi phần chiếm 20% điểm tổng kết, nên đáng để bạn chuẩn bị có chủ đích. Ta sẽ xem các câu dài của Paper 3 được xây dựng ra sao, rồi xem bài khám phá được chấm như thế nào.
 
+Trong một bài có nhiều ý nối tiếp nhau, thử che ý cuối. Từ hai kết quả đầu, bạn đoán quy luật gì? Mở lại ý cuối để xem mình cần chứng minh thêm điều nào.
+
 ## Paper 3 trông như thế nào
 
 Paper 3 HL gồm hai câu giải quyết vấn đề mở rộng, bắt buộc dùng máy tính vẽ đồ thị, được 55 điểm và chiếm 20% điểm HL. Từ các kì thi năm 2025, bài thi kéo dài 1 giờ 15 phút (tài liệu cũ ghi 1 giờ). Các câu này dài, nhưng đừng vội ngại: chúng được dẫn dắt rất rõ. Các ý đầu dễ và cụ thể, mỗi ý chuẩn bị cho ý sau. Cả câu thường đi theo đúng hành trình của một nghiên cứu toán học:

@@ -171,10 +171,10 @@ point: (3, 15) "3" below-left
 
 :::warning Common mistakes
 All four mistakes below come from remembering a rule but forgetting the reason. When in doubt, sketch the parabola and you will see straight away.
-- **Not flipping the picture when $a<0$.** Wrong: "$-x^2+4x-3\ge 0$, so take outside the roots, $S=(-\infty, 1]\cup[3, +\infty)$". Why it is wrong: "outside the roots" is where the quadratic has **the sign of $a$**, which here is negative. Right: take the middle, $S=[1, 3]$.
-- **Dividing by a negative number without reversing.** Wrong: $-5t^2+20t-15>0\iff t^2-4t+3>0$. Why it is wrong: dividing by $-5$ reverses the inequality. Right: $t^2-4t+3<0$.
-- **Jumping to a conclusion when $\Delta<0$.** Wrong: "$2x^2-3x+5<0$ has no roots, so $S=\mathbb{R}$". Why it is wrong: $\Delta<0$ only says the quadratic always has the sign of $a$, here always positive. Right: $S=\varnothing$.
-- **Including a value that makes the denominator $0$.** Wrong: $\dfrac{x-1}{x+2}\le 0$ has $S=[-2, 1]$. Why it is wrong: the fraction is undefined at $x=-2$. Right: $S=(-2, 1]$.
+- **Not flipping the picture when $a<0$.** **Incorrect** "$-x^2+4x-3\ge 0$, so take outside the roots, $S=(-\infty, 1]\cup[3, +\infty)$". **Why?** "outside the roots" is where the quadratic has **the sign of $a$**, which here is negative. **Correction** Take the middle, $S=[1, 3]$.
+- **Dividing by a negative number without reversing.** **Incorrect** $-5t^2+20t-15>0\iff t^2-4t+3>0$. **Why?** Dividing by $-5$ reverses the inequality. **Correction** $t^2-4t+3<0$.
+- **Jumping to a conclusion when $\Delta<0$.** **Incorrect** "$2x^2-3x+5<0$ has no roots, so $S=\mathbb{R}$". **Why?** $\Delta<0$ only says the quadratic always has the sign of $a$, here always positive. **Correction** $S=\varnothing$.
+- **Including a value that makes the denominator $0$.** **Incorrect** $\dfrac{x-1}{x+2}\le 0$ has $S=[-2, 1]$. **Why?** The fraction is undefined at $x=-2$. **Correction** $S=(-2, 1]$.
 :::
 
 ## Key terms
@@ -203,6 +203,8 @@ Back to the opening question: Minh's ball is higher than $15$ m exactly for $1<t
 ## Practice
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; for each one, sketch a small parabola in the margin to check the signs, a habit that saves you from many slips. Then open the solution and compare.
+
+**A question to start with.** Where does the quadratic equal zero?
 
 :::exercise
 Solve $x^2-4x+3>0$.

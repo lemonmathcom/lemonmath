@@ -215,6 +215,8 @@ So the answers are a) True, b) True, c) False, d) True.
 
 The exercises go from easy to hard, and each one states its exam format. Afterwards, go back to the opening question and remember: Bayes' theorem is the branch you want divided by the sum of the branches.
 
+**A question to start with.** Which value represents each waiting time interval?
+
 :::exercise Multiple choice
 The waiting times (minutes) of $10$ customers are grouped: the class $[0, 4)$ has $3$ people, $[4, 8)$ has $5$ people and $[8, 12)$ has $2$ people. The mean of the data is
 

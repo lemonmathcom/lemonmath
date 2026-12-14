@@ -104,8 +104,8 @@ Vậy tháng trước tổ I làm $300$ sản phẩm, tổ II làm $500$ sản p
 
 :::warning Những sai lầm thường gặp
 - **Không đặt điều kiện cho ẩn.** Số con vật và số người phải là số tự nhiên, vận tốc phải dương. Nếu giải ra $y=-3$, hay $x=12{,}5$ con gà, thì ta nên xem lại cách lập hệ.
-- **Hiểu sai phần trăm.** Sai: "tăng $15\%$" thành $x+15$. Lí do sai: $15\%$ là $15\%$ **của $x$**. Đúng: $x+0{,}15x=1{,}15x$.
-- **Lẫn đơn vị.** Sai: đi $12$ km/h trong $30$ phút được $12\cdot30=360$ km. Lí do sai: vận tốc tính theo giờ. Đúng: $30$ phút $=0{,}5$ giờ, được $6$ km.
+- **Hiểu sai phần trăm.** **Dòng sai** "tăng $15\%$" thành $x+15$. **Vì sao?** $15\%$ là $15\%$ **của $x$**. **Sửa lại** $x+0{,}15x=1{,}15x$.
+- **Lẫn đơn vị.** **Dòng sai** đi $12$ km/h trong $30$ phút được $12\cdot30=360$ km. **Vì sao?** Vận tốc tính theo giờ. **Sửa lại** $30$ phút $=0{,}5$ giờ, được $6$ km.
 :::
 
 ## Thuật ngữ
@@ -131,7 +131,7 @@ Quay lại câu hỏi về trang trại: hai ẩn, hai điều kiện, lập h�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn cứ tự làm trước, vướng ở đâu thì xem gợi ý, rồi mới mở lời giải để đối chiếu. Sai một lần cũng không sao, vì chỗ sai thường chính là chỗ giúp ta nhớ lâu.
+**Gợi ý cho bài đầu.** Nếu thay một con gà bằng một con thỏ, tổng số chân thay đổi thế nào?
 
 :::exercise
 Vừa gà vừa thỏ có $36$ con, đếm được $100$ chân. Hỏi có bao nhiêu con gà, bao nhiêu con thỏ?

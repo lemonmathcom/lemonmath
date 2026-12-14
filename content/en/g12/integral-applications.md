@@ -160,10 +160,10 @@ The rim has radius $\sqrt{16}=4$ cm. Since $1$ cm³ $=1$ ml, the glass holds abo
 :::
 
 :::warning Common mistakes
-- **Forgetting the absolute value.** Wrong: the area bounded by $y=x^2-2x$, the $x$-axis, $x=0$ and $x=3$ is $\displaystyle\int_0^3(x^2-2x)\,dx=0$. Why it is wrong: the part below the axis gives a negative integral. Right: split at $x=2$ to get $\dfrac83$.
-- **Subtracting the wrong way round with no absolute value.** Wrong: the area is $\displaystyle\int_{-1}^2\big(x^2-(x+2)\big)\,dx=-\frac92$. Why it is wrong: an area cannot be negative. Right: take the upper function minus the lower one to get $\dfrac92$.
-- **Forgetting the square or the $\pi$.** Wrong: the volume of the sphere is $\pi\displaystyle\int_{-3}^3\sqrt{9-x^2}\,dx$. Why it is wrong: each cross-section is a disc of area $\pi r^2=\pi f^2(x)$. Right: $\pi\displaystyle\int_{-3}^3(9-x^2)\,dx=36\pi$.
-- **Using the wrong limits.** Wrong: finding the area between $y=x^2$ and $y=x+2$ on $[0, 2]$. Why it is wrong: the region starts at the intersection point $x=-1$. Right: the limits are $-1$ and $2$.
+- **Forgetting the absolute value.** **Incorrect** the area bounded by $y=x^2-2x$, the $x$-axis, $x=0$ and $x=3$ is $\displaystyle\int_0^3(x^2-2x)\,dx=0$. **Why?** The part below the axis gives a negative integral. **Correction** Split at $x=2$ to get $\dfrac83$.
+- **Subtracting the wrong way round with no absolute value.** **Incorrect** the area is $\displaystyle\int_{-1}^2\big(x^2-(x+2)\big)\,dx=-\frac92$. **Why?** An area cannot be negative. **Correction** Take the upper function minus the lower one to get $\dfrac92$.
+- **Forgetting the square or the $\pi$.** **Incorrect** the volume of the sphere is $\pi\displaystyle\int_{-3}^3\sqrt{9-x^2}\,dx$. **Why?** Each cross-section is a disc of area $\pi r^2=\pi f^2(x)$. **Correction** $\pi\displaystyle\int_{-3}^3(9-x^2)\,dx=36\pi$.
+- **Using the wrong limits.** **Incorrect** finding the area between $y=x^2$ and $y=x+2$ on $[0, 2]$. **Why?** The region starts at the intersection point $x=-1$. **Correction** The limits are $-1$ and $2$.
 All four slips can be avoided by sketching the graphs before you calculate.
 :::
 
@@ -191,7 +191,7 @@ Back to the gate at the start: one integral replaces a rough estimate between tw
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution. A wrong first attempt is fine: the mistake shows you what to look at again.
+**A question to start with.** Which side of the horizontal axis contains the curve?
 
 :::exercise
 Find the area of the region bounded by the graph of $y=x^2+1$, the $x$-axis and the lines $x=0$, $x=3$.

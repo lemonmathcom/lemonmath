@@ -159,7 +159,7 @@ Back to the form tutor's question: by counting and building a table, thirty jumb
 
 ## Practice
 
-Each exercise comes with what you need to remember and some hints. Try it yourself first, and open the solution only when you are stuck. After a few exercises it will feel much more familiar.
+**A question to start with.** Where do you tally each occurrence of a value?
 
 :::exercise
 Suppose the numbers of children in the families of 20 students are:

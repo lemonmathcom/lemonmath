@@ -122,8 +122,8 @@ So the warehouse had $800$ kg of rice at first.
 
 :::warning Mistakes to watch out for
 - **Comparing decimals like whole numbers.** Many pupils slip here. Wrong: $2.35>2.4$ because $35>4$. Why it is wrong: the tenths digit of $2.35$ is $3$, which is less than $4$. Right: $2.35<2.4$.
-- **Forgetting to divide by $100$.** Wrong: $15\%$ of $80\,000$ is $80\,000\times15=1\,200\,000$. Why it is wrong: $15\%$ is only $\dfrac{15}{100}$. Right: $80\,000\times15\div100=12\,000$.
-- **Using the wrong whole.** Wrong: the price after a $20\%$ discount is $240\,000$ dong, so the original price is $240\,000+20\%\times240\,000=288\,000$ dong. Why it is wrong: $20\%$ is a percentage of the original price, not of the reduced price. Right: $240\,000$ dong is $80\%$ of the original price, so the original price is $240\,000\div80\times100=300\,000$ dong. Before you calculate, ask yourself: a percentage of which number?
+- **Forgetting to divide by $100$.** **Incorrect** $15\%$ of $80\,000$ is $80\,000\times15=1\,200\,000$. **Why?** $15\%$ is only $\dfrac{15}{100}$. **Correction** $80\,000\times15\div100=12\,000$.
+- **Using the wrong whole.** **Incorrect** the price after a $20\%$ discount is $240\,000$ dong, so the original price is $240\,000+20\%\times240\,000=288\,000$ dong. **Why?** $20\%$ is a percentage of the original price, not of the reduced price. **Correction** $240\,000$ dong is $80\%$ of the original price, so the original price is $240\,000\div80\times100=300\,000$ dong. Before you calculate, ask yourself: a percentage of which number?
 :::
 
 ## Key terms
@@ -152,7 +152,7 @@ Back to the opening question: to see whether Lan has enough money, we find the d
 
 ## Practice
 
-Each exercise has a reminder of what you need and a hint for getting started. Try it yourself first, then open the solution. A little regular practice makes decimals and percentages feel familiar.
+**A question to start with.** Which number do you divide by which to get a decimal?
 
 :::exercise
 Write each fraction as a decimal and as a percentage: a) $\dfrac{3}{4}$; b) $\dfrac{7}{20}$.

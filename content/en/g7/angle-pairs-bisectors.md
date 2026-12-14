@@ -226,9 +226,9 @@ So $\angle mOn=90^\circ$.
 :::
 
 :::warning Common mistakes
-- **Mixing up vertically opposite and adjacent supplementary angles.** Wrong: "$\angle AOC+\angle BOD=180^\circ$ because they are vertically opposite". Why it is wrong: vertically opposite angles are equal; the sum $180^\circ$ belongs to adjacent supplementary angles. Right: $\angle AOC=\angle BOD$ and $\angle AOC+\angle AOD=180^\circ$.
-- **Thinking supplementary angles are always adjacent.** Wrong: "$100^\circ$ and $80^\circ$ are supplementary, so they are adjacent supplementary". Why it is wrong: adjacent supplementary angles need a common vertex and a common arm. Right: "supplementary" is only about the sum.
-- **Dropping the condition "lies between".** Wrong: "$\angle xOz=\angle zOy$, so $Oz$ bisects $\angle xOy$". Why it is wrong: the opposite ray of the bisector also makes equal angles with $Ox$ and $Oy$ (both $140^\circ$ when $\angle xOy=80^\circ$) but does not lie between the arms. Right: we need both conditions.
+- **Mixing up vertically opposite and adjacent supplementary angles.** **Incorrect** "$\angle AOC+\angle BOD=180^\circ$ because they are vertically opposite". **Why?** Vertically opposite angles are equal; the sum $180^\circ$ belongs to adjacent supplementary angles. **Correction** $\angle AOC=\angle BOD$ and $\angle AOC+\angle AOD=180^\circ$.
+- **Thinking supplementary angles are always adjacent.** **Incorrect** "$100^\circ$ and $80^\circ$ are supplementary, so they are adjacent supplementary". **Why?** Adjacent supplementary angles need a common vertex and a common arm. **Correction** "supplementary" is only about the sum.
+- **Dropping the condition "lies between".** **Incorrect** "$\angle xOz=\angle zOy$, so $Oz$ bisects $\angle xOy$". **Why?** The opposite ray of the bisector also makes equal angles with $Ox$ and $Oy$ (both $140^\circ$ when $\angle xOy=80^\circ$) but does not lie between the arms. **Correction** We need both conditions.
 :::
 
 **Connections.** This lesson builds on the angles and opposite rays you met in Year 6, and gives you two tools for finding angles: adjacent supplementary angles add up to $180^\circ$, and vertically opposite angles are equal. In the next lesson, the pairs of angles made when a line crosses two lines will tell us when two lines are parallel. Back to the scissors: the angle between the handles is $40^\circ$ and the other two angles are $140^\circ$.
@@ -258,7 +258,7 @@ So $\angle mOn=90^\circ$.
 
 ## Practice
 
-Each exercise comes with what you need and hints; open the solution after trying.
+**A question to start with.** Which rays point in opposite directions along the same line?
 
 :::exercise
 The lines $xx'$ and $yy'$ meet at $O$. Name:

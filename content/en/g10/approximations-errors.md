@@ -156,7 +156,7 @@ So the rounded forms are $3\,527\,000$ mm and $12.5$ kg.
 :::
 
 :::warning Common mistakes
-Many students have tripped over the points below. Read them once, so you can spot them in your own work.
+
 
 - **Choosing $d$ too small.** Writing $\pi=3.14\pm0.001$. Wrong, because the real error is $0.00159\ldots>0.001$. Right: $d$ must be at least the real error, for example $d=0.002$.
 - **Comparing absolute errors of different quantities.** Concluding that the pen ($d=0.1$ cm) is measured more accurately than the pitch ($d=0.2$ m). Wrong, because the two quantities have very different sizes. Right: compare relative errors.
@@ -188,7 +188,7 @@ Back to the bicycle wheel: neither An nor Binh has the "true" number, and neithe
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, and do not worry about mistakes; then open the solution and compare it with your own thinking.
+**A question to start with.** Which neighbouring digit decides rounding to tens?
 
 :::exercise
 Round $4\,863$ to the nearest ten and the nearest hundred; round $2.71828$ to two and to three decimal places.

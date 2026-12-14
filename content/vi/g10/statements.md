@@ -228,7 +228,7 @@ Trở lại với An: mười một lần thử đúng vẫn không cứu đư�
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước; với câu hỏi đúng hay sai, hãy tập thói quen tìm phản ví dụ trước khi vội tin. Sau đó hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Câu nào có thể xác định được là đúng hay sai?
 
 :::exercise
 Câu nào dưới đây là mệnh đề? Nếu là mệnh đề thì đúng hay sai?

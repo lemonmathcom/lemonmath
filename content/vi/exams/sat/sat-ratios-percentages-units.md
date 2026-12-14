@@ -114,6 +114,8 @@ Có một cách kiểm tra nhanh để biết đáp số có hợp lí không. $
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Cả khoản tiền ứng với bao nhiêu phần bằng nhau?
+
 :::exercise Câu tự điền đáp số
 Một số tiền 150 đô la được chia cho hai người theo tỉ số $3:7$. Người nhận phần lớn hơn được bao nhiêu đô la?
 

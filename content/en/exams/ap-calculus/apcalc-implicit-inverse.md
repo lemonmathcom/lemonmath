@@ -118,6 +118,8 @@ Before differentiating, pause and name the layers, for example: "outside $\ln u$
 
 ## Similar exercises
 
+**A question to start with.** Which operation acts on the inner expression last?
+
 :::exercise Free response
 For $f(x)=\sqrt{x^2+9}$, find $f'(4)$.
 

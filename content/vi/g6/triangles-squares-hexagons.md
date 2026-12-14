@@ -11,7 +11,7 @@ minutes: 35
 - Phân biệt được các hình dựa vào những tính chất chúng có chung và có riêng.
 :::
 
-Hãy nhìn quanh một lúc. Viên gạch lát nền hình vuông. Tấm biển báo nguy hiểm bên đường hình tam giác có ba cạnh bằng nhau. Mỗi ô của tảng sáp ong là một hình sáu cạnh đều tăm tắp. Cánh cửa hình chữ nhật, hoạ tiết hình thoi trên áo len, bậc thang cuốn nghiêng thành hình bình hành, mặt bên chiếc túi xách loe ra thành hình thang cân.
+Bạn hãy nhìn quanh mình một chút. Viên gạch lát nền có hình vuông, tấm biển báo nguy hiểm bên đường hình tam giác có ba cạnh bằng nhau, mỗi ô của tảng sáp ong là hình sáu cạnh đều tăm tắp. Cánh cửa hình chữ nhật, họa tiết hình thoi trên áo len, bậc thang cuốn nghiêng thành hình bình hành, mặt bên chiếc túi xách loe ra thành hình thang cân.
 
 Bạn gọi được tên các hình ấy từ lâu rồi. Nhưng nếu ai đó hỏi "vì sao đây là hình thoi mà không phải hình vuông?" thì trả lời thế nào? Muốn trả lời, ta phải nói được về cạnh, góc và đường chéo của từng hình. Đó là việc của bài này.
 
@@ -95,7 +95,7 @@ Lục giác đều $ABCDEF$ có:
 - ba **đường chéo chính** $AD$, $BE$, $CF$ bằng nhau và cắt nhau tại một điểm $O$.
 :::
 
-Vì sao mỗi góc lại bằng $120^\circ$? Vì ở mỗi đỉnh của lục giác có hai góc của hai tam giác đều ghép lại: $60^\circ+60^\circ=120^\circ$. Cũng từ hình ghép ấy, ta thấy $OA=OB=AB$, nên mỗi đường chéo chính dài gấp đôi cạnh của lục giác.
+Vì sao mỗi góc của lục giác đều bằng $120^\circ$? Vì ở mỗi đỉnh có hai góc của hai tam giác đều ghép lại thành $60^\circ+60^\circ=120^\circ$. Từ hình ghép ấy, bạn cũng thấy $OA=OB=AB$, nên mỗi đường chéo chính dài gấp đôi cạnh của lục giác.
 
 ## Hình chữ nhật và hình thoi
 
@@ -213,7 +213,7 @@ Hình thang cân $ABCD$ (đáy $AB$, $CD$) có:
 
 ## Bức tranh chung
 
-Bảy hình vừa học không rời rạc. Bảng sau cho bạn thấy các tứ giác giống và khác nhau ở đâu.
+Bảy hình bạn vừa học không hề rời rạc. Bảng sau sẽ cho bạn thấy các tứ giác này giống và khác nhau ở điểm nào.
 
 | Tứ giác | Bốn cạnh bằng nhau | Bốn góc vuông | Hai đường chéo bằng nhau | Hai đường chéo vuông góc |
 |---|---|---|---|---|
@@ -354,10 +354,10 @@ Vậy bác thợ cần tất cả $520$ cm nhôm.
 :::
 
 :::warning Những chỗ hay nhầm
-- **Cho rằng hình thoi nào cũng có góc vuông.** Sai: "Hình thoi có bốn cạnh bằng nhau nên có bốn góc vuông." Vì sao sai: bốn cạnh bằng nhau không buộc các góc phải vuông; hình thoi có thể "dẹt". Đúng: chỉ hình vuông mới vừa có bốn cạnh bằng nhau, vừa có bốn góc vuông.
-- **Cho rằng hình bình hành có hai đường chéo bằng nhau.** Sai: "$ABCD$ là hình bình hành nên $AC=BD$." Vì sao sai: khi đẩy nghiêng hình chữ nhật, một đường chéo dài ra, đường kia ngắn lại. Đúng: hai đường chéo của hình bình hành cắt nhau tại trung điểm mỗi đường, nhưng nói chung không bằng nhau.
-- **Nhầm cạnh bên với đáy của hình thang cân.** Sai: "Hình thang cân có hai đáy bằng nhau." Vì sao sai: hai đáy song song nhưng dài ngắn khác nhau; hai cạnh **bên** mới bằng nhau. Đúng: $AD=BC$ (cạnh bên), còn $AB$ song song với $CD$ (hai đáy).
-- **Lấy đường chéo bất kì của lục giác đều làm đường chéo chính.** Sai: "$AC$ là đường chéo chính của lục giác đều $ABCDEF$." Vì sao sai: đường chéo chính nối hai đỉnh đối diện và đi qua tâm $O$. Đúng: ba đường chéo chính là $AD$, $BE$, $CF$.
+- **Cho rằng hình thoi nào cũng có góc vuông.** **Dòng sai** "Hình thoi có bốn cạnh bằng nhau nên có bốn góc vuông." **Vì sao?** Bốn cạnh bằng nhau không buộc các góc phải vuông; hình thoi có thể "dẹt". **Sửa lại** Chỉ hình vuông mới vừa có bốn cạnh bằng nhau, vừa có bốn góc vuông.
+- **Cho rằng hình bình hành có hai đường chéo bằng nhau.** **Dòng sai** "$ABCD$ là hình bình hành nên $AC=BD$." **Vì sao?** Khi đẩy nghiêng hình chữ nhật, một đường chéo dài ra, đường kia ngắn lại. **Sửa lại** Hai đường chéo của hình bình hành cắt nhau tại trung điểm mỗi đường, nhưng nói chung không bằng nhau.
+- **Nhầm cạnh bên với đáy của hình thang cân.** **Dòng sai** "Hình thang cân có hai đáy bằng nhau." **Vì sao?** Hai đáy song song nhưng dài ngắn khác nhau; hai cạnh **bên** mới bằng nhau. **Sửa lại** $AD=BC$ (cạnh bên), còn $AB$ song song với $CD$ (hai đáy).
+- **Lấy đường chéo bất kì của lục giác đều làm đường chéo chính.** **Dòng sai** "$AC$ là đường chéo chính của lục giác đều $ABCDEF$." **Vì sao?** Đường chéo chính nối hai đỉnh đối diện và đi qua tâm $O$. **Sửa lại** Ba đường chéo chính là $AD$, $BE$, $CF$.
 :::
 
 ## Thuật ngữ
@@ -391,7 +391,7 @@ Vậy vì sao một hình là hình thoi mà không phải hình vuông? Giờ b
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Từ độ dài một cạnh, em biết thêm độ dài những cạnh nào?
 
 :::exercise
 Cho tam giác đều $MNP$ có $MN=7$ cm.

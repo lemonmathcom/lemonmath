@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán có lời văn dạng "chiếm bao nhiêu phần trăm".
 :::
 
-Lớp 5A có $40$ bạn, trong đó $30$ bạn biết bơi. Cô giáo hỏi: số bạn biết bơi chiếm bao nhiêu phần trăm số bạn cả lớp?
+Lớp 5A có $40$ học sinh, trong đó $30$ bạn biết bơi. Số bạn biết bơi chiếm bao nhiêu phần trăm số học sinh cả lớp?
 
 Nói "phần trăm" là so sánh với $100$ phần bằng nhau, nên việc đầu tiên là đưa câu hỏi của cô về đúng dạng đó. Việc này làm được bằng ba bước đơn giản, và em sẽ thấy vì sao mỗi bước đều đúng.
 
@@ -86,8 +86,8 @@ Vậy đoạn dây đã cắt chiếm $25\%$ sợi dây.
 
 :::warning Những lỗi em hay gặp
 - **Quên nhân với $100$.** Bước này rất dễ bị bỏ sót. Sai: $9:20=0{,}45$, đáp số $0{,}45\%$. Vì sao sai: $0{,}45\%$ còn chưa đến một phần trăm. Đúng: $0{,}45\times100=45$, đáp số $45\%$.
-- **Chia ngược.** Chỗ này nhiều bạn hay nhầm. Sai: tỉ số phần trăm của $5$ và $20$ là $20:5=4$, tức $400\%$. Vì sao sai: $5$ nhỏ hơn $20$ nên kết quả phải nhỏ hơn $100\%$. Đúng: $5:20=0{,}25$, tức $25\%$.
-- **Quên đổi đơn vị.** Sai: $50$ cm và $2$ m cho $50:2=25$, tức $2500\%$. Vì sao sai: hai số khác đơn vị đo. Đúng: $50:200=0{,}25$, tức $25\%$.
+- **Chia ngược.** **Dòng sai** tỉ số phần trăm của $5$ và $20$ là $20:5=4$, tức $400\%$. **Vì sao?** $5$ nhỏ hơn $20$ nên kết quả phải nhỏ hơn $100\%$. **Sửa lại** $5:20=0{,}25$, tức $25\%$.
+- **Quên đổi đơn vị.** **Dòng sai** $50$ cm và $2$ m cho $50:2=25$, tức $2500\%$. **Vì sao?** Hai số khác đơn vị đo. **Sửa lại** $50:200=0{,}25$, tức $25\%$.
 :::
 
 ## Thuật ngữ
@@ -115,7 +115,7 @@ Quay lại câu hỏi của cô giáo: chỉ cần chia, nhân với $100$, rồ
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý để em bắt đầu. Em hãy tự làm trước, rồi mới bấm xem lời giải. Làm đều tay một chút thì ba bước này sẽ thành thói quen.
+**Gợi ý cho bài đầu.** Trong tỉ số đề hỏi, số nào được lấy làm mốc?
 
 :::exercise
 Tìm tỉ số phần trăm của $3$ và $5$.

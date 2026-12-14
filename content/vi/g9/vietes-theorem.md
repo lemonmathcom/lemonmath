@@ -205,7 +205,7 @@ Quay lại câu hỏi đầu bài: Minh không đoán may. Có một quy luật 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn hãy tự làm trước, mắc chỗ nào thì mới mở lời giải ra xem, rồi thử làm lại bằng cách của mình.
+**Gợi ý cho bài đầu.** Trước khi dùng hệ thức Viète cho nghiệm thực, em cần kiểm tra điều gì?
 
 :::exercise
 Không giải phương trình, tính tổng và tích các nghiệm (nếu có) của mỗi phương trình sau:

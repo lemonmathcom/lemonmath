@@ -147,9 +147,9 @@ Vậy $3482>3428$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên chữ số $0$ khi viết số.** Sai: "năm nghìn không trăm bảy mươi" viết là $5700$. Vì sao sai: "không trăm" nghĩa là hàng trăm là $0$. Đúng: $5070$.
-- **So sánh từ hàng đơn vị.** Sai: $4567>4576$ vì $7>6$. Vì sao sai: em phải so sánh từ hàng cao nhất; hàng chục có $6<7$. Đúng: $4567<4576$.
-- **Nhầm $10\,000$ là số có bốn chữ số.** Sai: $10\,000$ có bốn chữ số. Vì sao sai: $10\,000$ có $5$ chữ số. Đúng: $10\,000$ là số nhỏ nhất có năm chữ số.
+- **Quên chữ số $0$ khi viết số.** **Dòng sai** "năm nghìn không trăm bảy mươi" viết là $5700$. **Vì sao?** "không trăm" nghĩa là hàng trăm là $0$. **Sửa lại** $5070$.
+- **So sánh từ hàng đơn vị.** **Dòng sai** $4567>4576$ vì $7>6$. **Vì sao?** Em phải so sánh từ hàng cao nhất; hàng chục có $6<7$. **Sửa lại** $4567<4576$.
+- **Nhầm $10\,000$ là số có bốn chữ số.** **Dòng sai** $10\,000$ có bốn chữ số. **Vì sao?** $10\,000$ có $5$ chữ số. **Sửa lại** $10\,000$ là số nhỏ nhất có năm chữ số.
 :::
 
 **Kết nối.** Em đã học số có ba chữ số. Các số có bốn chữ số, rồi $10\,000$, cho em thấy cách mở rộng bảng hàng: mười đơn vị thành một chục, mười chục thành một trăm, mười trăm thành một nghìn. Bài sau em sẽ làm tròn các số đó.
@@ -176,7 +176,7 @@ Vậy $3482>3428$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Em nghe thấy mấy nghìn trong cách đọc số đầu tiên?
 
 :::exercise
 a) Viết số: bảy nghìn hai trăm ba mươi tư.

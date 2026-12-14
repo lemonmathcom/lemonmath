@@ -128,6 +128,8 @@ Desmos is a quick way to check an answer. Type `y=24000(0.85)^x` and click the c
 
 ## Similar exercises
 
+**A question to start with.** Which time represents the starting value?
+
 :::exercise Multiple choice
 The value, in dollars, of a laptop $t$ years after it was bought is $V(t)=900(0.92)^t$. Which statement is true?
 A. The value decreases by 92% each year.

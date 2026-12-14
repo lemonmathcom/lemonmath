@@ -14,6 +14,8 @@ type: guide
 
 Have you ever run out of time on a test whose questions you knew how to do? ACT Math makes that very easy to do. The ACT is a college admissions test used mainly by universities in the United States, alongside the SAT. Its Math section is a fast test of school mathematics: many short questions, each with one correct answer, and very little time for each. For students who have studied the Vietnamese curriculum, most of the mathematics is familiar. The challenges are speed, reading word problems in English, and a few topics taught differently. Knowing the format in advance lets you decide what to revise and how to spend your minutes.
 
+Time one ACT Math question from the first word to the answer you mark. Which took longest, reading the English, choosing a method or doing the calculation?
+
 ## The format of the enhanced ACT
 
 The test changed format recently, so let us start with what it looks like now. The "enhanced ACT" applies to online testing from April 2025 and to paper testing from September 2025. The table gathers the facts worth remembering.

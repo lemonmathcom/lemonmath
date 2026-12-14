@@ -110,10 +110,10 @@ Xác suất không có lỗi nào là $1-0{,}17=0{,}83$. Vậy $17\%$ sản ph�
 :::
 
 :::warning Những sai lầm thường gặp
-- **Cộng thẳng hai xác suất.** Sai: $P(A\cup B)=P(A)+P(B)$ với mọi $A$, $B$. Lí do sai: phần chung $A\cap B$ bị tính hai lần. Đúng: $P(A\cup B)=P(A)+P(B)-P(AB)$; chỉ khi xung khắc mới bỏ số hạng cuối.
-- **Quên rằng xác suất không vượt quá $1$.** Sai: $P(A\cup B)=0{,}7+0{,}6=1{,}3$. Lí do sai: xác suất luôn từ $0$ đến $1$; kết quả vượt $1$ báo hiệu đã quên trừ $P(AB)$. Đúng: $P(A\cup B)=0{,}7+0{,}6-P(AB)\le1$.
-- **Tính "ít nhất một" bằng cách cộng.** Sai: $P(\text{ít nhất một lần }6)=\dfrac16+\dfrac16=\dfrac13$. Lí do sai: hai biến cố "lần đầu ra $6$" và "lần hai ra $6$" không xung khắc. Đúng: $1-\left(\dfrac56\right)^2=\dfrac{11}{36}$.
-- **Dùng $P(A)\,P(B)$ khi không độc lập.** Sai: $P(AB)=P(A)\,P(B)$ cho mọi cặp biến cố. Lí do sai: đẳng thức chỉ đúng khi độc lập. Đúng: cần kiểm tra tính độc lập trước, hoặc đếm trực tiếp phần chung.
+- **Cộng thẳng hai xác suất.** **Dòng sai** $P(A\cup B)=P(A)+P(B)$ với mọi $A$, $B$. **Vì sao?** Phần chung $A\cap B$ bị tính hai lần. **Sửa lại** $P(A\cup B)=P(A)+P(B)-P(AB)$; chỉ khi xung khắc mới bỏ số hạng cuối.
+- **Quên rằng xác suất không vượt quá $1$.** **Dòng sai** $P(A\cup B)=0{,}7+0{,}6=1{,}3$. **Vì sao?** Xác suất luôn từ $0$ đến $1$; kết quả vượt $1$ báo hiệu đã quên trừ $P(AB)$. **Sửa lại** $P(A\cup B)=0{,}7+0{,}6-P(AB)\le1$.
+- **Tính "ít nhất một" bằng cách cộng.** **Dòng sai** $P(\text{ít nhất một lần }6)=\dfrac16+\dfrac16=\dfrac13$. **Vì sao?** Hai biến cố "lần đầu ra $6$" và "lần hai ra $6$" không xung khắc. **Sửa lại** $1-\left(\dfrac56\right)^2=\dfrac{11}{36}$.
+- **Dùng $P(A)\,P(B)$ khi không độc lập.** **Dòng sai** $P(AB)=P(A)\,P(B)$ cho mọi cặp biến cố. **Vì sao?** Đẳng thức chỉ đúng khi độc lập. **Sửa lại** Cần kiểm tra tính độc lập trước, hoặc đếm trực tiếp phần chung.
 :::
 
 **Kết nối.** Bài này dùng [biến cố hợp, biến cố giao và biến cố độc lập](lesson:union-intersection-events): công thức cộng chính là cách viết bằng xác suất cho phép đếm $n(A\cup B)=n(A)+n(B)-n(A\cap B)$. Trong thực tế, các nhà kiểm định chất lượng, công ty bảo hiểm và người làm khảo sát dùng công thức này để tính khả năng xảy ra ít nhất một sự cố hoặc một đặc điểm.
@@ -143,7 +143,7 @@ Xác suất không có lỗi nào là $1-0{,}17=0{,}83$. Vậy $17\%$ sản ph�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mặt nào của xúc xắc thỏa cả hai điều kiện?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Tính xác suất số chấm là số chẵn hoặc chia hết cho $3$.

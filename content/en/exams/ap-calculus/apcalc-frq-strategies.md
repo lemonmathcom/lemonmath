@@ -14,6 +14,8 @@ type: guide
 
 Have you ever done the mathematics correctly and still lost points? On the free-response section of AP Calculus, it happens all the time. This section is half of your AP Calculus score: six questions of nine points each. Unlike the multiple-choice section, every point is tied to something you write down. Many students understand the calculus but lose points on presentation, and the remedy is concrete: learn what graders look for, and practise writing it. Everything in this guide comes from the published instructions and scoring guidelines on AP Central. Do read the scoring guidelines for a few recent questions yourself.
 
+Cover your working and leave just the conclusion about a maximum. If a reader asks “How do you know?”, which line would you uncover?
+
 ## How the section works
 
 - **Part A:** 2 questions in 30 minutes, with a graphing calculator required. Keep it in **radian mode**.

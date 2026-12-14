@@ -123,9 +123,9 @@ $$\dfrac{30}{100}+\dfrac{27}{100}=\dfrac{57}{100}\ \text{(m)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cho rằng mẫu số có chữ số 0 là phân số thập phân.** Sai: $\dfrac{7}{20}$ là phân số thập phân vì mẫu số $20$ có chữ số 0. Vì sao sai: mẫu số phải là $10$, $100$, $1\,000$, ... chứ không chỉ có chữ số 0. Đúng: $\dfrac{7}{20}$ chưa phải phân số thập phân; $\dfrac{7}{20}=\dfrac{35}{100}$ mới là phân số thập phân.
-- **Chỉ đổi mẫu số mà không đổi tử số.** Sai: $\dfrac{3}{4}=\dfrac{3}{100}$. Vì sao sai: phải nhân cả tử số và mẫu số với cùng một số. Đúng: $\dfrac{3}{4}=\dfrac{75}{100}$.
-- **Nhầm mẫu số khi đổi số đo.** Sai: $125$ g $=\dfrac{125}{100}$ kg. Vì sao sai: $1$ kg $=1\,000$ g, không phải $100$ g. Đúng: $125$ g $=\dfrac{125}{1\,000}$ kg.
+- **Cho rằng mẫu số có chữ số 0 là phân số thập phân.** **Dòng sai** $\dfrac{7}{20}$ là phân số thập phân vì mẫu số $20$ có chữ số 0. **Vì sao?** Mẫu số phải là $10$, $100$, $1\,000$, ... chứ không chỉ có chữ số 0. **Sửa lại** $\dfrac{7}{20}$ chưa phải phân số thập phân; $\dfrac{7}{20}=\dfrac{35}{100}$ mới là phân số thập phân.
+- **Chỉ đổi mẫu số mà không đổi tử số.** **Dòng sai** $\dfrac{3}{4}=\dfrac{3}{100}$. **Vì sao?** Phải nhân cả tử số và mẫu số với cùng một số. **Sửa lại** $\dfrac{3}{4}=\dfrac{75}{100}$.
+- **Nhầm mẫu số khi đổi số đo.** **Dòng sai** $125$ g $=\dfrac{125}{100}$ kg. **Vì sao?** $1$ kg $=1\,000$ g, không phải $100$ g. **Sửa lại** $125$ g $=\dfrac{125}{1\,000}$ kg.
 :::
 
 ## Thuật ngữ
@@ -151,7 +151,7 @@ $$\dfrac{30}{100}+\dfrac{27}{100}=\dfrac{57}{100}\ \text{(m)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Những mẫu số nào là lũy thừa của mười?
 
 :::exercise
 Trong các phân số $\dfrac{4}{10}$, $\dfrac{9}{25}$, $\dfrac{17}{100}$, $\dfrac{3}{8}$, $\dfrac{120}{1\,000}$, phân số nào là phân số thập phân?

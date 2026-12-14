@@ -134,6 +134,8 @@ Back to the opening question: to turn a repeating pattern into a formula, you ne
 
 ## Similar exercises
 
+**A question to start with.** Which coordinate on the unit circle represents cosine?
+
 :::exercise
 Find the coordinates of the point where an angle of $\dfrac\pi6$ in standard position meets the circle of radius $10$ centred at the origin.
 

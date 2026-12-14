@@ -178,7 +178,7 @@ Câu hỏi đầu bài về $1{,}05^4$ hoá ra không cần máy tính: chỉ c�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn cứ tự làm trước, sai cũng không sao, rồi hãy bấm xem lời giải để so cách nghĩ của mình.
+**Gợi ý cho bài đầu.** Số mũ của biến giảm thế nào qua các số hạng liên tiếp?
 
 :::exercise
 Khai triển $(x+1)^5$.

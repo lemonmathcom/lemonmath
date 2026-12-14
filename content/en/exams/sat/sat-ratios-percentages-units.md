@@ -114,6 +114,8 @@ Here is a quick way to check whether an answer is sensible. $10\%$ of a number i
 
 ## Similar exercises
 
+**A question to start with.** How many equal parts represent the whole sum?
+
 :::exercise Student-produced response
 A sum of 150 dollars is shared between two people in the ratio $3:7$. How many dollars does the person with the larger share receive?
 

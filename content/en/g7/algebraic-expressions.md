@@ -161,9 +161,9 @@ So for exactly $3$ hours the two shops cost the same ($54$ thousand đồng), an
 :::
 
 :::warning Common mistakes
-- **Finding the degree before simplifying.** Wrong: $x^3-x^3+2x$ has degree $3$. Why it is wrong: the two $x^3$ terms cancel. Right: it simplifies to $2x$, of degree $1$.
-- **Wrong sign when squaring a negative number.** Wrong: $3\cdot(-2)^2=-12$. Why it is wrong: $(-2)^2=(-2)(-2)=4$, not $-4$. Right: $3\cdot4=12$.
-- **Taking the wrong leading coefficient before arranging.** Wrong: the polynomial $4-3x^2+x$ has leading coefficient $4$ because it comes first. Why it is wrong: the leading coefficient belongs to the term with the highest exponent. Right: it is $-3$.
+- **Finding the degree before simplifying.** **Incorrect** $x^3-x^3+2x$ has degree $3$. **Why?** The two $x^3$ terms cancel. **Correction** It simplifies to $2x$, of degree $1$.
+- **Wrong sign when squaring a negative number.** **Incorrect** $3\cdot(-2)^2=-12$. **Why?** $(-2)^2=(-2)(-2)=4$, not $-4$. **Correction** $3\cdot4=12$.
+- **Taking the wrong leading coefficient before arranging.** **Incorrect** the polynomial $4-3x^2+x$ has leading coefficient $4$ because it comes first. **Why?** The leading coefficient belongs to the term with the highest exponent. **Correction** It is $-3$.
 :::
 
 **Connections.** Algebraic expressions continue the numbers and operations you know from earlier years, now with a letter to speak about every case at once. Polynomials and their roots prepare the way for the next lessons: adding, subtracting, multiplying and dividing polynomials, then solving equations. As for the two bicycle shops: the choice changes exactly at the root $x=3$ of the polynomial $6x-18$.
@@ -193,7 +193,7 @@ So for exactly $3$ hours the two shops cost the same ($54$ thousand đồng), an
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution.
+**A question to start with.** Which ticket price applies to each group?
 
 :::exercise
 A cinema sells adult tickets at $40$ thousand đồng and child tickets at $25$ thousand đồng. A group has $a$ adults and $b$ children.

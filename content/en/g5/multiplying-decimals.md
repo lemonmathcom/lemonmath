@@ -116,9 +116,9 @@ So the product in part b) is greater than $12$.
 :::
 
 :::warning Mistakes to watch out for
-- **Putting the decimal point in the wrong place.** Wrong: $0.3\times0.07=0.21$. Why it is wrong: the two factors have $1+2=3$ decimal places, so the product must have three decimal places. Right: $0.021$.
-- **Multiplying the whole-number and decimal parts separately.** Wrong: $4.2\times1.3=4.6$ (taking $4\times1$ and $2\times3$). Why it is wrong: you must multiply the whole numbers, $42\times13=546$. Right: $5.46$.
-- **Thinking multiplying always makes a number bigger.** Wrong: $8\times0.5=40$. Why it is wrong: $0.5=\dfrac{1}{2}$, and multiplying by $0.5$ means taking half. Right: $8\times0.5=4$.
+- **Putting the decimal point in the wrong place.** **Incorrect** $0.3\times0.07=0.21$. **Why?** The two factors have $1+2=3$ decimal places, so the product must have three decimal places. **Correction** $0.021$.
+- **Multiplying the whole-number and decimal parts separately.** **Incorrect** $4.2\times1.3=4.6$ (taking $4\times1$ and $2\times3$). **Why?** You must multiply the whole numbers, $42\times13=546$. **Correction** $5.46$.
+- **Thinking multiplying always makes a number bigger.** **Incorrect** $8\times0.5=40$. **Why?** $0.5=\dfrac{1}{2}$, and multiplying by $0.5$ means taking half. **Correction** $8\times0.5=4$.
 :::
 
 ## Key terms
@@ -145,7 +145,7 @@ So the product in part b) is greater than $12$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many decimal places are there across both factors?
 
 :::exercise
 Set out in columns and work out: a) $3.4\times2$; b) $0.45\times6$.

@@ -110,10 +110,10 @@ Dùng ba chữ số $0$, $3$, $5$, mỗi chữ số dùng một lần, lập cá
 :::
 
 :::warning Những lỗi bạn hay gặp
-- **Cho rằng $0$ không là bội.** Sai: $0$ không phải bội của $7$. Vì sao sai: $0=7\times0$. Đúng: $0$ là bội của mọi số khác $0$.
-- **Dùng chữ số tận cùng cho dấu hiệu chia hết cho $3$.** Sai: $1011$ không chia hết cho $3$ vì tận cùng $1$. Vì sao sai: dấu hiệu dùng tổng các chữ số. Đúng: $1+0+1+1=3$ chia hết cho $3$, nên $1011\vdots3$.
-- **Đảo ngược tính chất của tổng.** Sai: $7+5=12$ chia hết cho $6$ nên $7$ và $5$ đều chia hết cho $6$. Vì sao sai: tính chất chỉ đúng theo chiều "hai số hạng chia hết thì tổng chia hết". Đúng: $7\not\vdots6$ và $5\not\vdots6$.
-- **Nghĩ rằng chia hết cho $3$ thì chia hết cho $9$.** Sai: $21\vdots3$ nên $21\vdots9$. Vì sao sai: $2+1=3$ không chia hết cho $9$. Đúng: $21\not\vdots9$ (chiều ngược lại mới đúng: chia hết cho $9$ thì chia hết cho $3$).
+- **Cho rằng $0$ không là bội.** **Dòng sai** $0$ không phải bội của $7$. **Vì sao?** $0=7\times0$. **Sửa lại** $0$ là bội của mọi số khác $0$.
+- **Dùng chữ số tận cùng cho dấu hiệu chia hết cho $3$.** **Dòng sai** $1011$ không chia hết cho $3$ vì tận cùng $1$. **Vì sao?** Dấu hiệu dùng tổng các chữ số. **Sửa lại** $1+0+1+1=3$ chia hết cho $3$, nên $1011\vdots3$.
+- **Đảo ngược tính chất của tổng.** **Dòng sai** $7+5=12$ chia hết cho $6$ nên $7$ và $5$ đều chia hết cho $6$. **Vì sao?** Tính chất chỉ đúng theo chiều "hai số hạng chia hết thì tổng chia hết". **Sửa lại** $7\not\vdots6$ và $5\not\vdots6$.
+- **Nghĩ rằng chia hết cho $3$ thì chia hết cho $9$.** **Dòng sai** $21\vdots3$ nên $21\vdots9$. **Vì sao?** $2+1=3$ không chia hết cho $9$. **Sửa lại** $21\not\vdots9$ (chiều ngược lại mới đúng: chia hết cho $9$ thì chia hết cho $3$).
 :::
 
 ## Thuật ngữ
@@ -142,7 +142,7 @@ Dùng ba chữ số $0$, $3$, $5$, mỗi chữ số dùng một lần, lập cá
 
 ## Luyện tập
 
-Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi tìm một ước, em tìm được luôn ước nào đi cùng nó?
 
 :::exercise
 **Bài 1.** Viết tập hợp $\text{Ư}(20)$ và tập hợp các bội của $5$ nhỏ hơn $30$.

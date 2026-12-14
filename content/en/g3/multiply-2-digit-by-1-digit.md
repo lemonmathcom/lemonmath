@@ -86,8 +86,8 @@ So $5$ boxes have $80$ crayons.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting the carry.** Wrong: $24\times3=62$. Why it is wrong: you wrote $2$, then worked out $2\times3=6$ and forgot to add the carried $1$, so a ten went missing. Right: $24\times3=72$.
-- **Adding the carry to the ones.** Wrong: adding the carried ten to the $5$ in the ones place. Why it is wrong: the carry is tens, so it must be added to the tens. Right: $1\times5+2=7$ tens.
+- **Forgetting the carry.** **Incorrect** $24\times3=62$. **Why?** You wrote $2$, then worked out $2\times3=6$ and forgot to add the carried $1$, so a ten went missing. **Correction** $24\times3=72$.
+- **Adding the carry to the ones.** **Incorrect** adding the carried ten to the $5$ in the ones place. **Why?** The carry is tens, so it must be added to the tens. **Correction** $1\times5+2=7$ tens.
 - **No unit.** Wrong: "Answer: $80$". Right: "Answer: $80$ crayons".
 Many learners slip here, so when you finish, read the question again and check that your answer has its unit.
 :::
@@ -115,6 +115,8 @@ At the start we asked how many pencils Mai has altogether. Now you can answer qu
 ## Practice
 
 Each exercise gives you what you need to remember and a hint to get you started. Have a go on your own first, look at the hint if you are stuck, and open the solution last. Getting something wrong is fine: putting it right is how the method sticks.
+
+**A question to start with.** How many tens and ones make twenty-one?
 
 :::exercise
 Work out $21\times4$.

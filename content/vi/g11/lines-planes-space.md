@@ -13,7 +13,7 @@ minutes: 25
 
 Chiếc ghế đẩu ba chân đặt trên nền nhà phẳng luôn đứng vững, dù nền có hơi gồ ghề. Còn chiếc bàn bốn chân thì đôi khi bị "kênh", phải kê thêm miếng giấy dưới một chân.
 
-Vì sao ba chân thì luôn vững còn bốn chân thì không? Để trả lời, ta cần biết bao nhiêu điểm thì xác định được một mặt phẳng, và khi nào bốn điểm cùng nằm trên một mặt phẳng.
+Vì sao ghế ba chân luôn vững chãi còn bàn bốn chân thì không? Bạn cần biết bao nhiêu điểm thì xác định được một mặt phẳng, và điều kiện để bốn điểm cùng nằm trên một mặt phẳng.
 
 ## Mặt phẳng và các tính chất thừa nhận
 
@@ -194,10 +194,10 @@ Giải thích vì sao ghế ba chân luôn đứng vững trên nền phẳng c�
 **Kết nối.** Ba cách xác định mặt phẳng và kĩ thuật tìm giao tuyến, giao điểm sẽ được dùng ở các bài sau. Bài kế tiếp xét hai đường thẳng trong không gian có thể cắt nhau, song song hoặc chéo nhau. Trong mỗi mặt phẳng, mọi kết quả của hình học phẳng vẫn dùng được (tính chất 6).
 
 :::warning Những sai lầm thường gặp
-- **Cho rằng ba điểm bất kì xác định một mặt phẳng.** Sai: ba điểm thẳng hàng $A$, $B$, $C$ xác định duy nhất một mặt phẳng. Vì sao sai: qua một đường thẳng có vô số mặt phẳng, như các trang sách mở quanh gáy sách. Đúng: ba điểm phải không thẳng hàng.
-- **Cho rằng bốn điểm bất kì cùng thuộc một mặt phẳng.** Sai: bốn đầu chân bàn luôn cùng nằm trên mặt sàn. Vì sao sai: bốn đỉnh của một tứ diện không đồng phẳng. Đúng: chỉ ba điểm không thẳng hàng mới chắc chắn xác định mặt phẳng.
-- **Tìm giao tuyến chỉ bằng một điểm chung.** Sai: giao tuyến của $(SAB)$ và $(SCD)$ là một đường thẳng nào đó đi qua $S$. Vì sao sai: nhiều đường thẳng đi qua $S$; cần hai điểm chung phân biệt. Đúng: tìm thêm $E=AB\cap CD$, giao tuyến là $SE$.
-- **Cho rằng hai mặt phẳng phân biệt có thể chỉ chung một điểm.** Sai: $(P)$ và $(Q)$ chỉ chung đúng điểm $I$. Vì sao sai: theo tính chất 5, có một điểm chung thì có cả một đường thẳng chung. Đúng: hai mặt phẳng phân biệt hoặc không có điểm chung hoặc cắt nhau theo một đường thẳng.
+- **Cho rằng ba điểm bất kì xác định một mặt phẳng.** **Dòng sai** ba điểm thẳng hàng $A$, $B$, $C$ xác định duy nhất một mặt phẳng. **Vì sao?** Qua một đường thẳng có vô số mặt phẳng, như các trang sách mở quanh gáy sách. **Sửa lại** Ba điểm phải không thẳng hàng.
+- **Cho rằng bốn điểm bất kì cùng thuộc một mặt phẳng.** **Dòng sai** bốn đầu chân bàn luôn cùng nằm trên mặt sàn. **Vì sao?** Bốn đỉnh của một tứ diện không đồng phẳng. **Sửa lại** Chỉ ba điểm không thẳng hàng mới chắc chắn xác định mặt phẳng.
+- **Tìm giao tuyến chỉ bằng một điểm chung.** **Dòng sai** giao tuyến của $(SAB)$ và $(SCD)$ là một đường thẳng nào đó đi qua $S$. **Vì sao?** Nhiều đường thẳng đi qua $S$; cần hai điểm chung phân biệt. **Sửa lại** Tìm thêm $E=AB\cap CD$, giao tuyến là $SE$.
+- **Cho rằng hai mặt phẳng phân biệt có thể chỉ chung một điểm.** **Dòng sai** $(P)$ và $(Q)$ chỉ chung đúng điểm $I$. **Vì sao?** Theo tính chất 5, có một điểm chung thì có cả một đường thẳng chung. **Sửa lại** Hai mặt phẳng phân biệt hoặc không có điểm chung hoặc cắt nhau theo một đường thẳng.
 :::
 
 ## Thuật ngữ
@@ -227,7 +227,7 @@ Giải thích vì sao ghế ba chân luôn đứng vững trên nền phẳng c�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mỗi cạnh đáy ứng với mấy mặt bên?
 
 :::exercise
 Hình chóp có đáy là đa giác $7$ cạnh có bao nhiêu mặt, cạnh và đỉnh?

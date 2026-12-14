@@ -133,9 +133,9 @@ $$33-6=27\ (^\circ\text{C}).$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm $1$ l bằng $100$ ml.** Sai: $2\ \text{l}=200\ \text{ml}$. Vì sao sai: $1$ lít bằng $1000$ mi-li-lít. Đúng: $2\ \text{l}=2000\ \text{ml}$.
-- **Cộng các số đo khác đơn vị.** Sai: $1\ \text{l}+300\ \text{ml}=301$. Vì sao sai: một số đo bằng lít, một số đo bằng mi-li-lít. Đúng: $1000\ \text{ml}+300\ \text{ml}=1300\ \text{ml}$.
-- **Nghĩ số nhỏ hơn là nóng hơn.** Sai: $5\ ^\circ\text{C}$ nóng hơn $30\ ^\circ\text{C}$. Vì sao sai: nhiệt độ càng cao thì càng nóng. Đúng: $30\ ^\circ\text{C}$ nóng hơn $5\ ^\circ\text{C}$.
+- **Nhầm $1$ l bằng $100$ ml.** **Dòng sai** $2\ \text{l}=200\ \text{ml}$. **Vì sao?** $1$ lít bằng $1000$ mi-li-lít. **Sửa lại** $2\ \text{l}=2000\ \text{ml}$.
+- **Cộng các số đo khác đơn vị.** **Dòng sai** $1\ \text{l}+300\ \text{ml}=301$. **Vì sao?** Một số đo bằng lít, một số đo bằng mi-li-lít. **Sửa lại** $1000\ \text{ml}+300\ \text{ml}=1300\ \text{ml}$.
+- **Nghĩ số nhỏ hơn là nóng hơn.** **Dòng sai** $5\ ^\circ\text{C}$ nóng hơn $30\ ^\circ\text{C}$. **Vì sao?** Nhiệt độ càng cao thì càng nóng. **Sửa lại** $30\ ^\circ\text{C}$ nóng hơn $5\ ^\circ\text{C}$.
 :::
 
 **Kết nối.** Mi-li-lít giống mi-li-mét và gam ở chỗ đều là đơn vị nhỏ bằng một phần nghìn đơn vị lớn. Độ C là một đơn vị đo mới, nhưng em vẫn so sánh các số đo như so sánh các số khác.
@@ -162,7 +162,7 @@ $$33-6=27\ (^\circ\text{C}).$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Một lít bằng bao nhiêu mi-li-lít?
 
 :::exercise
 Đổi ra mi-li-lít: a) $5\ \text{l}$; b) $3\ \text{l}\ 200\ \text{ml}$.

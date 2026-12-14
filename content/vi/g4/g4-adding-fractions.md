@@ -11,7 +11,7 @@ minutes: 25
 - Rút gọn kết quả và giải bài toán có lời văn bằng phép cộng, phép trừ phân số.
 :::
 
-Giả sử một cuộn ruy-băng dài $1$ m. Lan cắt $\dfrac{1}{2}$ m để làm nơ và cắt $\dfrac{1}{3}$ m để buộc quà.
+Giả sử cuộn ruy-băng dài $1$ m, Lan cắt ra $\dfrac{1}{2}$ m để làm nơ và $\dfrac{1}{3}$ m để buộc quà.
 
 Lan đã dùng tất cả bao nhiêu mét ruy-băng? Cuộn ruy-băng còn lại bao nhiêu mét? Hai phân số $\dfrac{1}{2}$ và $\dfrac{1}{3}$ khác mẫu số nên em chưa cộng ngay được. Bài này dạy em cách cộng và trừ phân số.
 
@@ -19,7 +19,7 @@ Lan đã dùng tất cả bao nhiêu mét ruy-băng? Cuộn ruy-băng còn lại
 
 ### Cùng khám phá
 
-Em chia một băng giấy thành $7$ phần bằng nhau. Tô $2$ phần, rồi tô thêm $3$ phần. Số phần đã tô là $2+3=5$ phần, tức là $\dfrac{5}{7}$ băng giấy. Vậy:
+Em chia một băng giấy thành $7$ phần bằng nhau, tô $2$ phần rồi tô tiếp $3$ phần nữa để có tổng số phần tô là $2+3=5$ phần, tức là $\dfrac{5}{7}$ băng giấy.
 $$\dfrac{2}{7}+\dfrac{3}{7}=\dfrac{2+3}{7}=\dfrac{5}{7}.$$
 
 Hai phân số này cùng mẫu số nên các phần có cùng độ lớn, và ta chỉ cộng số phần: cộng các tử số, giữ nguyên mẫu số.
@@ -146,9 +146,9 @@ Số mét ruy-băng còn lại là $1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\df
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cộng cả tử số và mẫu số.** Sai: $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{2}{5}$. Vì sao sai: kết quả $\dfrac{2}{5}$ còn bé hơn $\dfrac{1}{2}$, mà tổng phải lớn hơn mỗi số hạng. Đúng: $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{5}{6}$.
-- **Quên rút gọn kết quả.** Sai: $\dfrac{3}{8}+\dfrac{1}{8}=\dfrac{4}{8}$ rồi dừng. Vì sao sai: $\dfrac{4}{8}$ chưa phải phân số tối giản. Đúng: $\dfrac{4}{8}=\dfrac{1}{2}$.
-- **Trừ cả tử số lẫn mẫu số.** Sai: $\dfrac{5}{6}-\dfrac{1}{4}=\dfrac{4}{2}$. Vì sao sai: hiệu phải bé hơn số bị trừ $\dfrac{5}{6}$, mà $\dfrac{4}{2}=2$ lớn hơn $1$. Đúng: $\dfrac{5}{6}-\dfrac{1}{4}=\dfrac{7}{12}$.
+- **Cộng cả tử số và mẫu số.** **Dòng sai** $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{2}{5}$. **Vì sao?** Kết quả $\dfrac{2}{5}$ còn bé hơn $\dfrac{1}{2}$, mà tổng phải lớn hơn mỗi số hạng. **Sửa lại** $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{5}{6}$.
+- **Quên rút gọn kết quả.** **Dòng sai** $\dfrac{3}{8}+\dfrac{1}{8}=\dfrac{4}{8}$ rồi dừng. **Vì sao?** $\dfrac{4}{8}$ chưa phải phân số tối giản. **Sửa lại** $\dfrac{4}{8}=\dfrac{1}{2}$.
+- **Trừ cả tử số lẫn mẫu số.** **Dòng sai** $\dfrac{5}{6}-\dfrac{1}{4}=\dfrac{4}{2}$. **Vì sao?** Hiệu phải bé hơn số bị trừ $\dfrac{5}{6}$, mà $\dfrac{4}{2}=2$ lớn hơn $1$. **Sửa lại** $\dfrac{5}{6}-\dfrac{1}{4}=\dfrac{7}{12}$.
 :::
 
 ## Thuật ngữ
@@ -175,7 +175,7 @@ Số mét ruy-băng còn lại là $1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\df
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Cả hai phân số đang đếm những phần có cùng kích thước không?
 
 :::exercise
 Tính $\dfrac{3}{10}+\dfrac{4}{10}$.

@@ -175,10 +175,10 @@ Vậy diện tích phần sân còn lại là $(x-y)(x+y)$ (m²), và bằng $36
 :::
 
 :::warning Những sai lầm thường gặp
-- **Đặt nhân tử chung chưa đầy đủ.** Sai: $6x^2y-9xy^2=3x(2xy-3y^2)$. Lí do sai: các hạng tử trong ngoặc vẫn còn nhân tử chung $y$. Đúng: $6x^2y-9xy^2=3xy(2x-3y)$.
-- **Sai dấu khi đổi chiều một nhân tử.** Sai: $x(x-2)+(2-x)=(x-2)(x+1)$. Lí do sai: $2-x=-(x-2)$. Đúng: $x(x-2)-(x-2)=(x-2)(x-1)$.
-- **Bỏ mất hạng tử khi đặt nhân tử chung.** Sai: $2x^2+2x=2x\cdot x$. Lí do sai: hạng tử $2x$ chia cho $2x$ còn lại $1$. Đúng: $2x^2+2x=2x(x+1)$.
-- **Dừng lại khi chưa phân tích hoàn toàn.** Sai: $x^4-16=(x^2-4)(x^2+4)$ rồi dừng. Lí do sai: nhân tử $x^2-4$ vẫn phân tích được. Đúng: $x^4-16=(x-2)(x+2)(x^2+4)$.
+- **Đặt nhân tử chung chưa đầy đủ.** **Dòng sai** $6x^2y-9xy^2=3x(2xy-3y^2)$. **Vì sao?** Các hạng tử trong ngoặc vẫn còn nhân tử chung $y$. **Sửa lại** $6x^2y-9xy^2=3xy(2x-3y)$.
+- **Sai dấu khi đổi chiều một nhân tử.** **Dòng sai** $x(x-2)+(2-x)=(x-2)(x+1)$. **Vì sao?** $2-x=-(x-2)$. **Sửa lại** $x(x-2)-(x-2)=(x-2)(x-1)$.
+- **Bỏ mất hạng tử khi đặt nhân tử chung.** **Dòng sai** $2x^2+2x=2x\cdot x$. **Vì sao?** Hạng tử $2x$ chia cho $2x$ còn lại $1$. **Sửa lại** $2x^2+2x=2x(x+1)$.
+- **Dừng lại khi chưa phân tích hoàn toàn.** **Dòng sai** $x^4-16=(x^2-4)(x^2+4)$ rồi dừng. **Vì sao?** Nhân tử $x^2-4$ vẫn phân tích được. **Sửa lại** $x^4-16=(x-2)(x+2)(x^2+4)$.
 :::
 
 **Kết nối.** Phân tích đa thức thành nhân tử là phép toán ngược của nhân đa thức, và dùng lại các hằng đẳng thức ở hai bài trước. Về sau, khi rút gọn phân thức đại số và giải phương trình tích, ta sẽ dùng nó thường xuyên.
@@ -206,7 +206,7 @@ Vậy diện tích phần sân còn lại là $(x-y)(x+y)$ (m²), và bằng $36
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Cả hai hạng tử đều chứa thừa số nào?
 
 :::exercise
 Phân tích thành nhân tử:

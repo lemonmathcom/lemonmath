@@ -133,7 +133,7 @@ Back to the two masts: comparing the distance between the centres with the sum a
 
 ## Practice
 
-Each exercise comes with the facts you need and a few steps to start you off. Try it yourself first, then open the solution when you want to check your work.
+**A question to start with.** How does the distance between centres compare with the sum and absolute difference of the radii?
 
 :::exercise
 Consider the circles $(O, 6\text{ cm})$ and $(O', 4\text{ cm})$. Find their relative position in each of the following cases:

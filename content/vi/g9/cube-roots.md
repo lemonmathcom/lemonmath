@@ -10,9 +10,9 @@ minutes: 20
 - Nhận biết căn thức bậc ba, dùng $\sqrt[3]{A^3}=A$ để tính và rút gọn.
 :::
 
-Một khối Rubik lớn được ghép từ $27$ khối lập phương nhỏ giống nhau. Mỗi cạnh của khối lớn có mấy khối nhỏ? Còn đây là câu hỏi thứ hai: một hộp quà hình lập phương có thể tích $2$ lít, tức $2000$ cm³. Cạnh hộp dài bao nhiêu xăng-ti-mét?
+Một khối Rubik lớn được ghép từ $27$ khối lập phương nhỏ giống nhau. Mỗi cạnh của khối lớn có mấy khối nhỏ? Còn đây là câu hỏi thứ hai. Một hộp quà hình lập phương có thể tích $2$ lít, tức $2000$ cm³. Cạnh hộp dài bao nhiêu xăng-ti-mét?
 
-Câu hỏi thứ nhất dễ thôi: $3\cdot3\cdot3=27$, nên mỗi cạnh có $3$ khối. Câu hỏi thứ hai khó hơn: ta cần một số mà khi **lập phương** lên thì bằng $2000$. Số đó có tên là căn bậc ba, và bài học sẽ cho ta cách tìm nó.
+Câu hỏi thứ nhất $3\cdot3\cdot3=27$, nên mỗi cạnh có $3$ khối. Câu hỏi thứ hai khó hơn vì ta cần một số mà khi **lập phương** lên thì bằng $2000$. Số đó có tên là căn bậc ba, và bài học sẽ cho ta cách tìm nó.
 
 :::diagram Hình lập phương cạnh $a$, thể tích $a^3$
 alt: Hình lập phương vẽ theo phép chiếu song song, các cạnh khuất vẽ nét đứt, một cạnh đáy ghi là a
@@ -56,7 +56,7 @@ Mỗi số thực $a$ có **đúng một** căn bậc ba, kí hiệu là $\sqrt[
 Từ định nghĩa: $\left(\sqrt[3]{a}\right)^3=a$ và $\sqrt[3]{a^3}=a$ với mọi số thực $a$.
 :::
 
-Bạn nên nhớ: căn bậc ba của số dương là số dương, của số âm là số âm, của $0$ là $0$. Hơn nữa $\sqrt[3]{-a}=-\sqrt[3]{a}$, nghĩa là muốn tìm căn bậc ba của một số âm, ta tìm căn bậc ba của số đối của nó rồi đổi dấu.
+Bạn nên nhớ căn bậc ba của số dương là số dương, của số âm là số âm, của $0$ là $0$. Hơn nữa $\sqrt[3]{-a}=-\sqrt[3]{a}$, nghĩa là muốn tìm căn bậc ba của một số âm, ta tìm căn bậc ba của số đối của nó rồi đổi dấu.
 
 :::example Tìm căn bậc ba
 Tìm: a) $\sqrt[3]{64}$; b) $\sqrt[3]{-125}$; c) $\sqrt[3]{0{,}008}$; d) $\sqrt[3]{-\dfrac{8}{27}}$.
@@ -138,10 +138,10 @@ Vậy cạnh bể dài $1{,}2$ m.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nghĩ rằng số âm không có căn bậc ba.** Sai: "$\sqrt[3]{-8}$ không xác định". Lí do sai: $(-2)^3=-8$. Đúng: $\sqrt[3]{-8}=-2$.
-- **Viết $\sqrt[3]{a^3}=|a|$.** Sai: $\sqrt[3]{(-5)^3}=5$. Lí do sai: chỉ căn bậc hai mới cần giá trị tuyệt đối. Đúng: $\sqrt[3]{(-5)^3}=-5$.
-- **Nhầm căn bậc ba với chia ba.** Sai: $\sqrt[3]{27}=9$. Lí do sai: $9^3=729$. Đúng: $\sqrt[3]{27}=3$ vì $3^3=27$.
-- **Đặt điều kiện thừa.** Sai: "$\sqrt[3]{x-2}$ xác định khi $x\ge2$". Lí do sai: căn bậc ba xác định với mọi số. Đúng: xác định với mọi $x$.
+- **Nghĩ rằng số âm không có căn bậc ba.** **Dòng sai** "$\sqrt[3]{-8}$ không xác định". **Vì sao?** $(-2)^3=-8$. **Sửa lại** $\sqrt[3]{-8}=-2$.
+- **Viết $\sqrt[3]{a^3}=|a|$.** **Dòng sai** $\sqrt[3]{(-5)^3}=5$. **Vì sao?** Chỉ căn bậc hai mới cần giá trị tuyệt đối. **Sửa lại** $\sqrt[3]{(-5)^3}=-5$.
+- **Nhầm căn bậc ba với chia ba.** **Dòng sai** $\sqrt[3]{27}=9$. **Vì sao?** $9^3=729$. **Sửa lại** $\sqrt[3]{27}=3$ vì $3^3=27$.
+- **Đặt điều kiện thừa.** **Dòng sai** "$\sqrt[3]{x-2}$ xác định khi $x\ge2$". **Vì sao?** Căn bậc ba xác định với mọi số. **Sửa lại** Xác định với mọi $x$.
 :::
 
 ## Thuật ngữ
@@ -167,7 +167,7 @@ Quay lại câu hỏi đầu bài: cạnh của hộp quà chính là căn bậc
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và vài bước gợi ý. Bạn hãy thử tự làm trước, kẹt chỗ nào thì mới xem lời giải. Làm sai một lần cũng không sao, vì chính lúc sửa sai ta nhớ lâu nhất.
+**Gợi ý cho bài đầu.** Số nguyên dương nào khi lập phương cho số đầu tiên?
 
 :::exercise
 Tính:

@@ -11,7 +11,7 @@ minutes: 25
 - Chuyển một giới hạn thực tế (ngân sách, giá vé) thành bất phương trình và đọc đáp số từ miền nghiệm.
 :::
 
-Lớp bạn có $300$ nghìn đồng để mua vé xem phim cho buổi ngoại khoá. Vé người lớn giá $60$ nghìn đồng, vé học sinh giá $30$ nghìn đồng. Mua $3$ vé người lớn và $4$ vé học sinh thì có đủ tiền không? Còn $4$ vé người lớn và $3$ vé học sinh thì sao?
+Lớp bạn có $300$ nghìn đồng để mua vé xem phim ngoại khóa. Vé người lớn giá $60$ nghìn đồng, còn vé học sinh giá $30$ nghìn đồng. Việc mua $3$ vé người lớn và $4$ vé học sinh có đủ tiền không? Còn $4$ vé người lớn và $3$ vé học sinh thì sao?
 
 Hai câu này, bạn cứ nhân rồi cộng là trả lời được. Nhưng nếu cô giáo hỏi "lớp mình có những cách mua nào?" thì sao? Để ý rằng mỗi cách mua là một **cặp** số: số vé người lớn và số vé học sinh. Thay vì thử từng cặp mãi, ta sẽ tìm một cách nhìn thấy cùng lúc tất cả các cặp "mua được", và cách đó hoá ra là một vùng trên mặt phẳng toạ độ.
 
@@ -224,7 +224,7 @@ Quay lại câu hỏi của lớp bạn: tất cả các cách mua vé vừa tú
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước, kể cả khi chưa chắc; sai ở đâu, lời giải sẽ giúp bạn thấy rõ ở đó.
+**Gợi ý cho bài đầu.** Số đứng trước trong mỗi cặp thay cho ẩn nào?
 
 :::exercise
 Trong các cặp $(2; -1)$, $(0; 3)$, $(6; 1)$, cặp nào là nghiệm của bất phương trình $x-2y\ge 4$?

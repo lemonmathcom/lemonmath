@@ -99,9 +99,9 @@ Vậy số cần điền là $8$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đếm sót.** Sai: có $8$ cái ghế nhưng đếm "một, ..., sáu, tám". Vì sao sai: em quên số bảy. Đúng: đếm đủ "..., sáu, bảy, tám", được $8$ cái.
-- **Viết ngược số $10$.** Sai: viết $01$. Vì sao sai: chữ số $1$ phải đứng trước chữ số $0$. Đúng: viết $10$.
-- **Nhầm số liền sau với số liền trước.** Sai: số liền sau của $8$ là $7$. Vì sao sai: $7$ đứng trước $8$. Đúng: số liền sau của $8$ là $9$.
+- **Đếm sót.** **Dòng sai** có $8$ cái ghế nhưng đếm "một, ..., sáu, tám". **Vì sao?** Em quên số bảy. **Sửa lại** Đếm đủ "..., sáu, bảy, tám", được $8$ cái.
+- **Viết ngược số $10$.** **Dòng sai** viết $01$. **Vì sao?** Chữ số $1$ phải đứng trước chữ số $0$. **Sửa lại** Viết $10$.
+- **Nhầm số liền sau với số liền trước.** **Dòng sai** số liền sau của $8$ là $7$. **Vì sao?** $7$ đứng trước $8$. **Sửa lại** Số liền sau của $8$ là $9$.
 Chỗ này nhiều bạn hay nhầm, nhất là khi vội. Em đếm chậm lại và đọc to từng số thì sẽ ít sai hơn.
 :::
 
@@ -128,7 +128,7 @@ Bạn Mai biết mình đếm đúng vì bạn chạm vào từng viên bi một
 
 ## Luyện tập
 
-Mỗi bài tập có phần kiến thức và một gợi ý để em bắt đầu. Em thử tự làm trước, rồi hãy bấm xem lời giải. Nếu chưa ra ngay cũng đừng lo, em cứ đếm từng bước một.
+**Gợi ý cho bài đầu.** Em viết chữ số nào khi đếm đến quả táo cuối cùng?
 
 :::exercise
 Trong đĩa có bảy quả táo. Viết số quả táo.

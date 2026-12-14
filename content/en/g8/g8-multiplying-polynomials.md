@@ -140,10 +140,10 @@ So the increase in area is $7x+30$ (m²), which equals $100$ m² when $x=10$.
 :::
 
 :::warning Common mistakes
-- **Wrong sign when multiplying by a negative.** Wrong: $-2x(x-3)=-2x^2-6x$. Why it is wrong: $(-2x)\cdot(-3)=+6x$. Right: $-2x(x-3)=-2x^2+6x$.
-- **Multiplying by only one term.** Wrong: $3x(x+2)=3x^2+2$. Why it is wrong: $3x$ must multiply both terms. Right: $3x(x+2)=3x^2+6x$.
-- **Missing the cross products.** Wrong: $(x+2)(x+3)=x^2+6$. Why it is wrong: only the first terms and the last terms were multiplied, and $x\cdot3$ and $2\cdot x$ are missing. Right: $(x+2)(x+3)=x^2+3x+2x+6=x^2+5x+6$.
-- **Losing a term when dividing.** Wrong: $(4x^3+2x)\div2x=2x^2$. Why it is wrong: $2x\div2x=1$, not $0$. Right: $(4x^3+2x)\div2x=2x^2+1$.
+- **Wrong sign when multiplying by a negative.** **Incorrect** $-2x(x-3)=-2x^2-6x$. **Why?** $(-2x)\cdot(-3)=+6x$. **Correction** $-2x(x-3)=-2x^2+6x$.
+- **Multiplying by only one term.** **Incorrect** $3x(x+2)=3x^2+2$. **Why?** $3x$ must multiply both terms. **Correction** $3x(x+2)=3x^2+6x$.
+- **Missing the cross products.** **Incorrect** $(x+2)(x+3)=x^2+6$. **Why?** Only the first terms and the last terms were multiplied, and $x\cdot3$ and $2\cdot x$ are missing. **Correction** $(x+2)(x+3)=x^2+3x+2x+6=x^2+5x+6$.
+- **Losing a term when dividing.** **Incorrect** $(4x^3+2x)\div2x=2x^2$. **Why?** $2x\div2x=1$, not $0$. **Correction** $(4x^3+2x)\div2x=2x^2+1$.
 :::
 
 **Connections.** Multiplying polynomials rests on the distributive property you have known since Year 6, and on adding and subtracting polynomials from the previous lesson. When we multiply certain special polynomials, we get very neat results called identities, in the next lessons; and dividing a polynomial by a monomial is a first step towards factorising polynomials.
@@ -171,7 +171,7 @@ So the increase in area is $7x+30$ (m²), which equals $100$ m² when $x=10$.
 
 ## Practice
 
-Each exercise has the knowledge you need and the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which terms must the monomial outside the brackets multiply?
 
 :::exercise
 Find the products:

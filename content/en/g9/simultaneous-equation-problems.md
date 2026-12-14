@@ -104,8 +104,8 @@ So last month team I made $300$ products and team II made $500$.
 
 :::warning Common mistakes
 - **No conditions on the unknowns.** Numbers of animals or people must be whole numbers, and speeds must be positive. If you get $y=-3$, or $x=12.5$ chickens, go back and check how you formed the equations.
-- **Misreading percentages.** Wrong: "an increase of $15\%$" becomes $x+15$. Why it is wrong: it is $15\%$ **of $x$**. Right: $x+0.15x=1.15x$.
-- **Mixing units.** Wrong: at $12$ km/h for $30$ minutes you cover $12\cdot30=360$ km. Why it is wrong: the speed is per hour. Right: $30$ minutes $=0.5$ hours, so you cover $6$ km.
+- **Misreading percentages.** **Incorrect** "an increase of $15\%$" becomes $x+15$. **Why?** It is $15\%$ **of $x$**. **Correction** $x+0.15x=1.15x$.
+- **Mixing units.** **Incorrect** at $12$ km/h for $30$ minutes you cover $12\cdot30=360$ km. **Why?** The speed is per hour. **Correction** $30$ minutes $=0.5$ hours, so you cover $6$ km.
 :::
 
 ## Key terms
@@ -132,6 +132,8 @@ Back to the farm question: two unknowns, two conditions, so we form the equation
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.
+
+**A question to start with.** How does the leg count change if a rabbit replaces a chicken?
 
 :::exercise
 There are $36$ chickens and rabbits, with $100$ legs altogether. How many chickens and how many rabbits are there?

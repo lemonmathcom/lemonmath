@@ -192,9 +192,9 @@ So the receiver is $0.5$ m from the bottom of the dish.
 :::warning Common mistakes
 The three conics have formulas that look alike, so they are easy to mix up. Each time, ask yourself: is this an ellipse, a hyperbola or a parabola, and which relation goes with it?
 
-- **Mixing up the relation between $a$, $b$, $c$.** Wrong: a hyperbola with vertices $(\pm3, 0)$ and foci $(\pm5, 0)$ has $b^2=9-25$. Why it is wrong: for a hyperbola $c>a$ and $c^2=a^2+b^2$. Right: $b^2=c^2-a^2=16$. For an ellipse it is the other way round, $c^2=a^2-b^2$.
-- **Reading $a^2$, $b^2$ before the right side is $1$.** Wrong: $9x^2+16y^2=144$ has $a^2=9$, $b^2=16$. Why it is wrong: both sides must be divided by $144$ first. Right: $\dfrac{x^2}{16}+\dfrac{y^2}{9}=1$, $a=4$, $b=3$.
-- **Confusing $p$ with $\dfrac p2$.** Wrong: $y^2=8x$ has focus $(4, 0)$. Why it is wrong: $2p=8$ gives $p=4$, and the focus is at $\dfrac p2$. Right: focus $(2, 0)$, directrix $x=-2$.
+- **Mixing up the relation between $a$, $b$, $c$.** **Incorrect** a hyperbola with vertices $(\pm3, 0)$ and foci $(\pm5, 0)$ has $b^2=9-25$. **Why?** For a hyperbola $c>a$ and $c^2=a^2+b^2$. **Correction** $b^2=c^2-a^2=16$. For an ellipse it is the other way round, $c^2=a^2-b^2$.
+- **Reading $a^2$, $b^2$ before the right side is $1$.** **Incorrect** $9x^2+16y^2=144$ has $a^2=9$, $b^2=16$. **Why?** Both sides must be divided by $144$ first. **Correction** $\dfrac{x^2}{16}+\dfrac{y^2}{9}=1$, $a=4$, $b=3$.
+- **Confusing $p$ with $\dfrac p2$.** **Incorrect** $y^2=8x$ has focus $(4, 0)$. **Why?** $2p=8$ gives $p=4$, and the focus is at $\dfrac p2$. **Correction** Focus $(2, 0)$, directrix $x=-2$.
 :::
 
 ## Key terms
@@ -221,7 +221,7 @@ Think back to the rope and the two stakes at the start: a single condition about
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, and do not worry about mistakes; then open the solution and compare it with your own thinking.
+**A question to start with.** Which lengths have their squares in the denominators?
 
 :::exercise
 For the ellipse $\dfrac{x^2}{49}+\dfrac{y^2}{25}=1$, find $a$, $b$, $c$, the foci and the vertices.

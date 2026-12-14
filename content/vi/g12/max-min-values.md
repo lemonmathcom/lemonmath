@@ -174,10 +174,10 @@ Vậy nhiệt độ cao nhất là $40$ °C (lúc kết thúc, $t=5$), thấp nh
 :::
 
 :::warning Những sai lầm thường gặp
-- **Lấy cực đại làm giá trị lớn nhất.** Sai: "$T$ đạt cực đại $24$ nên nhiệt độ cao nhất là $24$ °C". Lí do sai: chưa so sánh với đầu mút, mà $T(5)=40$. Đúng: luôn tính cả $f(a)$ và $f(b)$.
-- **Giữ nghiệm nằm ngoài đoạn.** Sai: tìm giá trị nhỏ nhất của $x^3-3x+1$ trên $[0; 2]$ mà vẫn tính cả $f(-1)=3$. Lí do sai: $-1$ không thuộc đoạn đang xét. Đúng: chỉ xét nghiệm thuộc $(a; b)$.
-- **Sai miền của ẩn phụ.** Sai: đặt $t=\sin x$ với $x\in[0; \pi]$ rồi xét $t\in[-1; 1]$, được giá trị nhỏ nhất $g(-1)=-3$. Lí do sai: trên $[0; \pi]$ thì $\sin x\ge 0$. Đúng: $t\in[0; 1]$, giá trị nhỏ nhất là $1$.
-- **Nói có giá trị lớn nhất khi không đạt được.** Sai: "$x+\dfrac9x$ có giá trị lớn nhất là $+\infty$". Lí do sai: $+\infty$ không phải là một số, và không có $x$ nào cho giá trị đó. Đúng: hàm số không có giá trị lớn nhất trên $(0; +\infty)$.
+- **Lấy cực đại làm giá trị lớn nhất.** **Dòng sai** "$T$ đạt cực đại $24$ nên nhiệt độ cao nhất là $24$ °C". **Vì sao?** Chưa so sánh với đầu mút, mà $T(5)=40$. **Sửa lại** Luôn tính cả $f(a)$ và $f(b)$.
+- **Giữ nghiệm nằm ngoài đoạn.** **Dòng sai** tìm giá trị nhỏ nhất của $x^3-3x+1$ trên $[0; 2]$ mà vẫn tính cả $f(-1)=3$. **Vì sao?** $-1$ không thuộc đoạn đang xét. **Sửa lại** Chỉ xét nghiệm thuộc $(a; b)$.
+- **Sai miền của ẩn phụ.** **Dòng sai** đặt $t=\sin x$ với $x\in[0; \pi]$ rồi xét $t\in[-1; 1]$, được giá trị nhỏ nhất $g(-1)=-3$. **Vì sao?** Trên $[0; \pi]$ thì $\sin x\ge 0$. **Sửa lại** $t\in[0; 1]$, giá trị nhỏ nhất là $1$.
+- **Nói có giá trị lớn nhất khi không đạt được.** **Dòng sai** "$x+\dfrac9x$ có giá trị lớn nhất là $+\infty$". **Vì sao?** $+\infty$ không phải là một số, và không có $x$ nào cho giá trị đó. **Sửa lại** Hàm số không có giá trị lớn nhất trên $(0; +\infty)$.
 Mục đầu tiên là chỗ nhiều bạn hay nhầm nhất. Chỉ cần tập thói quen tính cả hai đầu mút trước khi kết luận là tránh được.
 :::
 
@@ -205,7 +205,7 @@ Quay lại câu hỏi nhiệt độ ở đầu bài: đáp số không phải l�
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Hãy tự làm trước, đừng vội mở lời giải. Nếu bị kẹt, bạn xem gợi ý một chút, làm tiếp, rồi mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Ngoài các điểm tới hạn bên trong đoạn, còn phải xét những điểm nào?
 
 :::exercise
 Tìm giá trị lớn nhất và giá trị nhỏ nhất của $y=x^3-3x^2$ trên đoạn $[-1; 3]$.

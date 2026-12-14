@@ -14,6 +14,8 @@ type: guide
 
 A calculator is part of almost every maths exam today, and used well it saves you both time and mistakes. But it only answers the question you type. So the skill is knowing **what** to type, **when** it is faster than thinking, and **how** to use it to check work you have done by hand.
 
+Evaluate an expression with brackets on paper and on your calculator. If the answers differ, match each bracket on the display to your written line.
+
 ## What each exam allows
 
 | Exam | Calculator |

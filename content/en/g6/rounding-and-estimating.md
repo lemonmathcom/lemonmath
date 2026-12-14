@@ -164,10 +164,10 @@ So she has enough money; she has to pay $167\,900$ dong.
 :::
 
 :::warning Common mistakes
-- **Looking at the wrong digit.** Wrong: rounding $3.1416$ to 2 decimal places, looking at the last digit $6$ and getting $3.15$. Why it is wrong: only the digit **just to the right** of the rounding place matters, here $1$. Right: $3.1416\approx3.14$.
-- **Rounding a negative number "up" towards the larger number.** Wrong: $-12.456\approx-12.4$ "because we round up". Why it is wrong: for a negative number, round the opposite and then put the "$-$" sign back; $12.456\approx12.5$. Right: $-12.456\approx-12.5$.
-- **Forgetting to replace the digits on the right with $0$.** Wrong: $2\,685$ rounded to the nearest hundred is $27$. Why it is wrong: a whole hundred must keep its size, with zeros in the tens and units places. Right: $2\,685\approx2\,700$.
-- **Rounding too roughly when estimating.** Wrong: estimating $49.7\cdot2.03\approx0\cdot2=0$. Why it is wrong: rounding $49.7$ to the nearest hundred throws away all the information. Right: $49.7\cdot2.03\approx50\cdot2=100$.
+- **Looking at the wrong digit.** **Incorrect** rounding $3.1416$ to 2 decimal places, looking at the last digit $6$ and getting $3.15$. **Why?** Only the digit **just to the right** of the rounding place matters, here $1$. **Correction** $3.1416\approx3.14$.
+- **Rounding a negative number "up" towards the larger number.** **Incorrect** $-12.456\approx-12.4$ "because we round up". **Why?** For a negative number, round the opposite and then put the "$-$" sign back; $12.456\approx12.5$. **Correction** $-12.456\approx-12.5$.
+- **Forgetting to replace the digits on the right with $0$.** **Incorrect** $2\,685$ rounded to the nearest hundred is $27$. **Why?** a whole hundred must keep its size, with zeros in the tens and units places. **Correction** $2\,685\approx2\,700$.
+- **Rounding too roughly when estimating.** **Incorrect** estimating $49.7\cdot2.03\approx0\cdot2=0$. **Why?** Rounding $49.7$ to the nearest hundred throws away all the information. **Correction** $49.7\cdot2.03\approx50\cdot2=100$.
 :::
 
 ## Key terms
@@ -195,7 +195,7 @@ Minh's mother knew she had enough money without a calculator, because she estima
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which digit comes immediately after the rounding place?
 
 :::exercise
 Round $47.3862$:

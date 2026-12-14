@@ -119,6 +119,8 @@ Một hạt chuyển động với vận tốc $v(t)=6t-3t^2$ m s⁻¹, $0\le t\
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Trong quy tắc thương, hàm nào đóng vai trò mẫu số?
+
 :::exercise Quy tắc thương
 Cho $f(x)=\dfrac{e^x}{x+1}$, $x\ne-1$. Chứng minh $f'(x)=\dfrac{xe^x}{(x+1)^2}$. [3 marks]
 

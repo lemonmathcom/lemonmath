@@ -10,7 +10,7 @@ minutes: 15
 - Choose the correct faces to include in a real-life problem.
 :::
 
-A cuboid gift box is $8$ cm long, $5$ cm wide and $4$ cm high. Minh wants to put paper around its four side faces, then wrap the whole closed box. How many square centimetres of paper does each job need?
+A cuboid gift box is $8$ cm long, $5$ cm wide, and $4$ cm high. Minh wants to cover its four side faces and then wrap the whole closed box. How much paper does each task need?
 
 ## Let's explore
 
@@ -55,11 +55,11 @@ $$\text{lateral surface area}=(\text{length}+\text{width})\times2\times\text{hei
 $$\text{total surface area}=\text{lateral surface area}+2\times\text{length}\times\text{width}.$$
 :::
 
-Why does the rule work? The side strip is as long as the base perimeter and as wide as the height. Total surface area also includes the two equal bases.
+Why does this rule work? The side strip's length equals the base perimeter, and its width equals the height. Total surface area also includes the two equal bases.
 
 ## Examples
 
-We start with the four side faces: you only need the base perimeter and the height.
+To find the area of the four side faces, you only need the base perimeter and the height.
 
 :::example Find the lateral surface area
 Find the lateral surface area of a cuboid $12$ cm long, $7$ cm wide and $5$ cm high.
@@ -131,7 +131,7 @@ The opening question asked how much paper Minh needs for each job: covering the 
 
 ## Practice
 
-Each exercise gives you what you need and a way to start. Try it yourself first, and only then open the solution. A wrong first try is part of learning.
+**A question to start with.** Which perimeter gives the length of the strip of side faces?
 
 :::exercise
 A cuboid is $11$ cm long, $4$ cm wide and $6$ cm high. Find its lateral area.

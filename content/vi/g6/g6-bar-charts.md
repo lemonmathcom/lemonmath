@@ -230,7 +230,7 @@ label 6.6,9.85 "6B"
 label 0.3,8.9 "Số học sinh"
 :::
 
-Trong biểu đồ trên, cột tô màu là lớp 6A, cột để trắng là lớp 6B. Nhìn từng cặp cột, ta thấy ngay ở môn nào lớp nào có nhiều bạn yêu thích hơn.
+Trong biểu đồ trên, cột tô màu là lớp 6A, cột để trắng là lớp 6B. Bạn hãy nhìn từng cặp cột để biết lớp nào có nhiều bạn yêu thích hơn ở mỗi môn.
 
 ## Ví dụ
 
@@ -347,10 +347,10 @@ Vậy lớp 6A yêu thích bóng đá hơn ($37{,}5\%$ so với $30\%$).
 :::
 
 :::warning Những chỗ hay nhầm
-- **Trục đứng không bắt đầu từ $0$.** Sai: vẽ trục đứng bắt đầu từ $100$ để các cột "trông khác nhau hơn". Vì sao sai: chiều cao cột không còn tỉ lệ với số liệu, người xem bị đánh lừa. Đúng: trục đứng của biểu đồ cột phải bắt đầu từ $0$ (xem bài tập 8).
-- **Khoảng chia không đều.** Sai: trên trục đứng ghi $0$; $5$; $10$; $20$; $50$ cách đều nhau. Vì sao sai: mỗi khoảng phải ứng với cùng một lượng. Đúng: $0$; $10$; $20$; $30$; …
-- **Quên chú giải ở biểu đồ cột kép.** Sai: vẽ hai cột cạnh nhau nhưng không ghi cột nào của lớp nào. Vì sao sai: người đọc không biết so sánh thế nào. Đúng: luôn có chú giải cho hai kiểu cột.
-- **Đọc nhầm cột trong cặp.** Sai: đọc cột trắng thành số liệu của lớp 6A. Vì sao sai: phải đối chiếu với chú giải. Đúng: nhìn chú giải trước rồi mới đọc.
+- **Trục đứng không bắt đầu từ $0$.** **Dòng sai** vẽ trục đứng bắt đầu từ $100$ để các cột "trông khác nhau hơn". **Vì sao?** Chiều cao cột không còn tỉ lệ với số liệu, người xem bị đánh lừa. **Sửa lại** Trục đứng của biểu đồ cột phải bắt đầu từ $0$ (xem bài tập 8).
+- **Khoảng chia không đều.** **Dòng sai** trên trục đứng ghi $0$; $5$; $10$; $20$; $50$ cách đều nhau. **Vì sao?** Mỗi khoảng phải ứng với cùng một lượng. **Sửa lại** $0$; $10$; $20$; $30$; …
+- **Quên chú giải ở biểu đồ cột kép.** **Dòng sai** vẽ hai cột cạnh nhau nhưng không ghi cột nào của lớp nào. **Vì sao?** Người đọc không biết so sánh thế nào. **Sửa lại** Luôn có chú giải cho hai kiểu cột.
+- **Đọc nhầm cột trong cặp.** **Dòng sai** đọc cột trắng thành số liệu của lớp 6A. **Vì sao?** Phải đối chiếu với chú giải. **Sửa lại** Nhìn chú giải trước rồi mới đọc.
 :::
 
 ## Thuật ngữ
@@ -377,7 +377,7 @@ Biểu đồ cột kép ở bài này cho thấy ngay điều mà hai biểu đ�
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Mỗi cột cho biết số học sinh của câu lạc bộ nào?
 
 :::exercise
 Theo biểu đồ "Số học sinh tham gia các câu lạc bộ của trường":

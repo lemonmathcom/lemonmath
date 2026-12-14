@@ -122,6 +122,8 @@ D. $2\pi$
 
 ## Similar exercises
 
+**A question to start with.** Which parameter do both coordinates depend on?
+
 :::exercise Multiple choice
 For $x=2t+1$, $y=t^2$, what is $\dfrac{dy}{dx}$ at $t=3$?
 A. $6$

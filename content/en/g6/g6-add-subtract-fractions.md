@@ -11,9 +11,23 @@ minutes: 30
 - Solve real-life problems involving adding and subtracting fractions and mixed numbers.
 :::
 
-In the morning, Mum pours $\dfrac13$ of a litre of orange juice into a jug. At lunchtime she pours in another $\dfrac14$ of a litre. How many litres of orange juice are in the jug now?
+There’s $\dfrac{1}{3}$ of a litre of orange juice in a jug. You pour in another $\dfrac{1}{4}$ of a litre. Could the jug now hold $\dfrac{2}{7}$ of a litre of juice?
 
-Many students would write straight away $\dfrac13+\dfrac14=\dfrac27$. But look again: $\dfrac27$ is even smaller than $\dfrac13$, so pouring in more juice would leave less in the jug. Something is clearly wrong. Adding fractions does not work by "numerator plus numerator, denominator plus denominator". This lesson explains why, and how to do it properly.
+**Pause before adding.** There must be more than $\dfrac{1}{3}$ of a litre. Compare the proposed answer with the starting amount in twenty-firsts.
+
+$\dfrac{2}{7}=\dfrac{6}{21}<\dfrac{7}{21}=\dfrac{1}{3}$. With $\dfrac{2}{7}$ of a litre you would have less juice. You can rule it out already.
+
+**Why can’t we add the tops and the bottoms?** A third of a litre and a quarter of a litre are different sizes. If we call each one a part, how much juice is in two parts? We need a measure that works for both.
+
+Imagine marks on the jug every $\dfrac{1}{12}$ of a litre. The first pour fills 4 intervals because $\dfrac{1}{3}=\dfrac{4}{12}$. The next fills 3 because $\dfrac{1}{4}=\dfrac{3}{12}$. Now each interval measures $\dfrac{1}{12}$ of a litre.
+
+$\dfrac{1}{3}+\dfrac{1}{4}=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$ of a litre.
+
+Pour out the $\dfrac{1}{4}$ of a litre you just added. That leaves $\dfrac{7}{12}-\dfrac{3}{12}=\dfrac{4}{12}$ of a litre, the original $\dfrac{1}{3}$ of a litre.
+
+**Your turn.** Start with $\dfrac{1}{2}$ a litre of water and add $\dfrac{1}{3}$ of a litre. How can you rule out $\dfrac{2}{5}$ of a litre before adding?
+
+**Check your thinking.** Since $\dfrac{2}{5}<\dfrac{1}{2}$, that answer is too small. Measuring in units of $\dfrac{1}{6}$ of a litre gives $\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}$ of a litre.
 
 ## Adding two fractions with the same denominator
 
@@ -28,7 +42,7 @@ This rule also works when a numerator is negative, because then we are adding tw
 
 ## Adding two fractions with different denominators
 
-Back to the jug of orange juice. A third of a litre and a quarter of a litre are two different kinds of "part", so they cannot be added directly. We change both into the same kind of part, that is, we find a common denominator, just as we did when comparing fractions:
+Write the measurements on the jug as fractions. Dividing each litre into twelve equal parts gives us a **common denominator**.
 $$\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}.$$
 
 The jug holds $\dfrac{7}{12}$ of a litre of orange juice, more than either pour. That result makes sense.
@@ -184,10 +198,10 @@ So Hà has $\dfrac{7}{20}$ of her pocket money left.
 :::
 
 :::warning Common mistakes
-- **Adding numerators together and denominators together.** Wrong: $\dfrac13+\dfrac14=\dfrac27$. Why it is wrong: the result is even smaller than $\dfrac13$, which makes no sense; parts of different sizes cannot be combined directly. Right: $\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
-- **Forgetting to change the sign when subtracting a negative number.** Wrong: $\dfrac{-2}{5}-\left(\dfrac{-3}{4}\right)=\dfrac{-2}{5}-\dfrac{3}{4}$. Why it is wrong: subtracting $\dfrac{-3}{4}$ means adding its opposite, that is, adding $\dfrac34$. Right: $\dfrac{-2}{5}+\dfrac34=\dfrac{7}{20}$.
-- **Finding a common denominator but forgetting the numerator.** Wrong: $\dfrac{-3}{4}+\dfrac56=\dfrac{-3}{12}+\dfrac{5}{12}$. Why it is wrong: when the denominator is multiplied by the multiplying factor, the numerator must be multiplied too. Right: $\dfrac{-9}{12}+\dfrac{10}{12}$.
-- **Not simplifying the result.** Wrong: leaving the answer as $\dfrac{-4}{12}$. Why it is wrong: answers should be in their simplest form, so they are easy to read and compare. Right: $\dfrac{-4}{12}=\dfrac{-1}{3}$.
+- **Adding numerators together and denominators together.** **Incorrect** $\dfrac13+\dfrac14=\dfrac27$. **Why?** The result is even smaller than $\dfrac13$, which makes no sense; parts of different sizes cannot be combined directly. **Correction** $\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
+- **Forgetting to change the sign when subtracting a negative number.** **Incorrect** $\dfrac{-2}{5}-\left(\dfrac{-3}{4}\right)=\dfrac{-2}{5}-\dfrac{3}{4}$. **Why?** Subtracting $\dfrac{-3}{4}$ means adding its opposite, that is, adding $\dfrac34$. **Correction** $\dfrac{-2}{5}+\dfrac34=\dfrac{7}{20}$.
+- **Finding a common denominator but forgetting the numerator.** **Incorrect** $\dfrac{-3}{4}+\dfrac56=\dfrac{-3}{12}+\dfrac{5}{12}$. **Why?** When the denominator is multiplied by the multiplying factor, the numerator must be multiplied too. **Correction** $\dfrac{-9}{12}+\dfrac{10}{12}$.
+- **Not simplifying the result.** **Incorrect** leaving the answer as $\dfrac{-4}{12}$. **Why?** Answers should be in their simplest form, so they are easy to read and compare. **Correction** $\dfrac{-4}{12}=\dfrac{-1}{3}$.
 :::
 
 ## Key terms
@@ -216,7 +230,7 @@ The jug from the opening holds $\dfrac{7}{12}$ of a litre, not $\dfrac27$ of a l
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** In which sum would you change both signs to make a denominator positive?
 
 :::exercise
 Calculate:

@@ -127,6 +127,8 @@ So Minh pays $289.99$ dollars a month and about $2399.40$ dollars of interest in
 
 ## Similar exercises
 
+**A question to start with.** What is the place value of the first non-zero digit?
+
 :::exercise
 a) Write $0.000452$ in standard form.
 b) Round $85{,}764$ to three significant figures.

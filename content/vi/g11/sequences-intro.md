@@ -144,10 +144,10 @@ Vậy $(u_n)$ là dãy số tăng và bị chặn.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhầm $u_{n+1}$ với $u_n+1$.** Sai: với $u_n=2n$ thì $u_{n+1}=2n+1$. Vì sao sai: $u_{n+1}$ là số hạng thứ $n+1$, tức thay $n$ bởi $n+1$ trong công thức. Đúng: $u_{n+1}=2(n+1)=2n+2$.
-- **Coi công thức đoán từ vài số hạng là chắc chắn.** Sai: $1, 4, 9, 16$ nên $u_5=25$ với mọi dãy bắt đầu như vậy. Vì sao sai: dãy $n^2+(n-1)(n-2)(n-3)(n-4)$ cũng bắt đầu như vậy nhưng $u_5=49$. Đúng: chỉ kết luận khi đề cho công thức, hệ thức hoặc mô tả.
-- **Cho rằng dãy tăng thì không bị chặn.** Sai: dãy tăng luôn ra vô cùng. Vì sao sai: $u_n=1-\dfrac1n$ tăng nhưng $u_n<1$ với mọi $n$. Đúng: dãy tăng vẫn có thể bị chặn trên.
-- **Cho rằng dãy không tăng thì giảm.** Sai: $u_n=(-1)^n$ không tăng nên giảm. Vì sao sai: $u_1=-1<u_2=1$ nhưng $u_2=1>u_3=-1$, dãy lúc tăng lúc giảm. Đúng: dãy này không tăng cũng không giảm, nhưng bị chặn.
+- **Nhầm $u_{n+1}$ với $u_n+1$.** **Dòng sai** với $u_n=2n$ thì $u_{n+1}=2n+1$. **Vì sao?** $u_{n+1}$ là số hạng thứ $n+1$, tức thay $n$ bởi $n+1$ trong công thức. **Sửa lại** $u_{n+1}=2(n+1)=2n+2$.
+- **Coi công thức đoán từ vài số hạng là chắc chắn.** **Dòng sai** $1, 4, 9, 16$ nên $u_5=25$ với mọi dãy bắt đầu như vậy. **Vì sao?** Dãy $n^2+(n-1)(n-2)(n-3)(n-4)$ cũng bắt đầu như vậy nhưng $u_5=49$. **Sửa lại** Chỉ kết luận khi đề cho công thức, hệ thức hoặc mô tả.
+- **Cho rằng dãy tăng thì không bị chặn.** **Dòng sai** dãy tăng luôn ra vô cùng. **Vì sao?** $u_n=1-\dfrac1n$ tăng nhưng $u_n<1$ với mọi $n$. **Sửa lại** Dãy tăng vẫn có thể bị chặn trên.
+- **Cho rằng dãy không tăng thì giảm.** **Dòng sai** $u_n=(-1)^n$ không tăng nên giảm. **Vì sao?** $u_1=-1<u_2=1$ nhưng $u_2=1>u_3=-1$, dãy lúc tăng lúc giảm. **Sửa lại** Dãy này không tăng cũng không giảm, nhưng bị chặn.
 :::
 
 **Kết nối.** Dãy số là hàm số có biến nguyên dương, nên các khái niệm "tăng", "giảm", "bị chặn" ở đây là phiên bản rời rạc của đơn điệu và giá trị lớn nhất, nhỏ nhất của hàm số. Các bài sau xét hai dãy số đặc biệt: cấp số cộng (mỗi số hạng hơn số hạng trước một số không đổi, như bài ống heo) và cấp số nhân. Về sau, câu hỏi "dãy số tiến tới đâu khi $n$ rất lớn" dẫn đến khái niệm giới hạn của dãy số.
@@ -179,7 +179,7 @@ Vậy $(u_n)$ là dãy số tăng và bị chặn.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Chỉ số của số hạng đầu tiên là bao nhiêu?
 
 :::exercise
 Cho dãy số $(u_n)$ với $u_n=n^2-3n$. Viết năm số hạng đầu. Số $28$ có phải là số hạng của dãy không? Nếu có, nó là số hạng thứ mấy?

@@ -11,9 +11,9 @@ minutes: 15
 - Cộng, trừ hai hỗn số và giải bài toán có lời văn.
 :::
 
-Mẹ có $2$ chiếc bánh nướng nguyên và thêm $\dfrac{3}{4}$ chiếc bánh nữa. Mẹ cắt mỗi chiếc bánh thành $4$ phần bằng nhau để chia cho cả nhà. Hỏi mẹ có tất cả bao nhiêu phần bánh?
+Mẹ có $2$ chiếc bánh nguyên và $\dfrac{3}{4}$ chiếc bánh nữa. Mẹ cắt mỗi chiếc bánh thành $4$ phần bằng nhau. Hỏi mẹ có tổng cộng bao nhiêu phần bánh?
 
-Số bánh của mẹ vừa có phần nguyên, vừa có phần lẻ. Bài này dạy em cách viết và tính với những số như vậy.
+Số bánh vừa có phần nguyên vừa có phần phân số. Bài này dạy cách viết và tính với những số như vậy.
 
 ## Cùng khám phá
 
@@ -66,7 +66,7 @@ $$\dfrac{23}{6}=3\dfrac{5}{6}.$$
 Vậy $\dfrac{23}{6}=3\dfrac{5}{6}$.
 :::
 
-Khi so sánh hai hỗn số, em so sánh phần nguyên trước.
+Khi so sánh hai hỗn số, em xét phần nguyên trước.
 
 :::example So sánh $2\dfrac{3}{4}$ với $2\dfrac{4}{5}$, và $3\dfrac{1}{2}$ với $2\dfrac{9}{10}$
 **Lời giải.** Hai hỗn số $2\dfrac{3}{4}$ và $2\dfrac{4}{5}$ có cùng phần nguyên, nên ta so sánh hai phần phân số. Quy đồng mẫu số: $\dfrac{3}{4}=\dfrac{15}{20}$ và $\dfrac{4}{5}=\dfrac{16}{20}$. Vì $15<16$ nên $2\dfrac{3}{4}<2\dfrac{4}{5}$.
@@ -101,9 +101,9 @@ Vậy $5\dfrac{1}{3}-2\dfrac{3}{4}=2\dfrac{7}{12}$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Viết liền các chữ số.** Sai: $2\dfrac{3}{4}=\dfrac{23}{4}$. Vì sao sai: $\dfrac{23}{4}=5\dfrac{3}{4}$ lớn hơn $2\dfrac{3}{4}$ rất nhiều. Đúng: $\dfrac{2\times4+3}{4}=\dfrac{11}{4}$.
-- **Nhầm thương và số dư.** Sai: $\dfrac{23}{6}=5\dfrac{3}{6}$. Vì sao sai: $23:6=3$ dư $5$, phần nguyên là thương $3$ và tử số là số dư $5$. Đúng: $\dfrac{23}{6}=3\dfrac{5}{6}$.
-- **Để phần phân số lớn hơn $1$.** Sai: $1\dfrac{1}{2}+2\dfrac{3}{4}=3\dfrac{5}{4}$. Vì sao sai: phần phân số của hỗn số phải bé hơn $1$, nên $\dfrac{5}{4}$ phải đổi thành $1\dfrac{1}{4}$. Đúng: $3+1\dfrac{1}{4}=4\dfrac{1}{4}$.
+- **Viết liền các chữ số.** **Dòng sai** $2\dfrac{3}{4}=\dfrac{23}{4}$. **Vì sao?** $\dfrac{23}{4}=5\dfrac{3}{4}$ lớn hơn $2\dfrac{3}{4}$ rất nhiều. **Sửa lại** $\dfrac{2\times4+3}{4}=\dfrac{11}{4}$.
+- **Nhầm thương và số dư.** **Dòng sai** $\dfrac{23}{6}=5\dfrac{3}{6}$. **Vì sao?** $23:6=3$ dư $5$, phần nguyên là thương $3$ và tử số là số dư $5$. **Sửa lại** $\dfrac{23}{6}=3\dfrac{5}{6}$.
+- **Để phần phân số lớn hơn $1$.** **Dòng sai** $1\dfrac{1}{2}+2\dfrac{3}{4}=3\dfrac{5}{4}$. **Vì sao?** Phần phân số của hỗn số phải bé hơn $1$, nên $\dfrac{5}{4}$ phải đổi thành $1\dfrac{1}{4}$. **Sửa lại** $3+1\dfrac{1}{4}=4\dfrac{1}{4}$.
 :::
 
 ## Thuật ngữ
@@ -130,7 +130,7 @@ Vậy $5\dfrac{1}{3}-2\dfrac{3}{4}=2\dfrac{7}{12}$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Một đơn vị gồm bao nhiêu phần bằng phần phân số đang đếm?
 
 :::exercise
 Đổi các hỗn số sau thành phân số: a) $2\dfrac{1}{5}$; b) $6\dfrac{3}{4}$.

@@ -144,10 +144,10 @@ Vậy $AD\perp BC$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Hai đường thẳng cùng vuông góc với đường thứ ba thì song song.** Sai: $AB\perp AA'$ và $AD\perp AA'$ nên $AB\parallel AD$. Lí do sai: điều này chỉ đúng trong một mặt phẳng; trong không gian hai đường đó có thể cắt nhau hoặc chéo nhau. Đúng: $AB$ và $AD$ cắt nhau và vuông góc với nhau.
-- **Hai đường thẳng vuông góc thì phải cắt nhau.** Sai: $AB$ và $B'C'$ vuông góc nên chúng cắt nhau. Lí do sai: vuông góc chỉ nói về góc giữa hai phương; hai đường vẫn có thể chéo nhau. Đúng: $AB\perp B'C'$ và hai đường này chéo nhau.
-- **Lấy góc tù làm góc giữa hai đường thẳng.** Sai: tam giác cho $\widehat{O}=120^\circ$ nên góc giữa hai đường thẳng là $120^\circ$. Lí do sai: góc giữa hai đường thẳng luôn từ $0^\circ$ đến $90^\circ$. Đúng: lấy góc bù, $180^\circ-120^\circ=60^\circ$.
-- **Cho rằng hai đường chéo nhau không có góc.** Sai: $AB'$ và $BC'$ chéo nhau nên không có góc giữa. Lí do sai: góc giữa được định nghĩa qua đường song song nên đường chéo nhau vẫn có góc. Đúng: $\widehat{(AB', BC')}=60^\circ$.
+- **Hai đường thẳng cùng vuông góc với đường thứ ba thì song song.** **Dòng sai** $AB\perp AA'$ và $AD\perp AA'$ nên $AB\parallel AD$. **Vì sao?** Điều này chỉ đúng trong một mặt phẳng; trong không gian hai đường đó có thể cắt nhau hoặc chéo nhau. **Sửa lại** $AB$ và $AD$ cắt nhau và vuông góc với nhau.
+- **Hai đường thẳng vuông góc thì phải cắt nhau.** **Dòng sai** $AB$ và $B'C'$ vuông góc nên chúng cắt nhau. **Vì sao?** Vuông góc chỉ nói về góc giữa hai phương; hai đường vẫn có thể chéo nhau. **Sửa lại** $AB\perp B'C'$ và hai đường này chéo nhau.
+- **Lấy góc tù làm góc giữa hai đường thẳng.** **Dòng sai** tam giác cho $\widehat{O}=120^\circ$ nên góc giữa hai đường thẳng là $120^\circ$. **Vì sao?** Góc giữa hai đường thẳng luôn từ $0^\circ$ đến $90^\circ$. **Sửa lại** Lấy góc bù, $180^\circ-120^\circ=60^\circ$.
+- **Cho rằng hai đường chéo nhau không có góc.** **Dòng sai** $AB'$ và $BC'$ chéo nhau nên không có góc giữa. **Vì sao?** Góc giữa được định nghĩa qua đường song song nên đường chéo nhau vẫn có góc. **Sửa lại** $\widehat{(AB', BC')}=60^\circ$.
 :::
 
 **Kết nối.** Bài này dùng quan hệ song song trong không gian và định lí côsin ở lớp trước để biến một bài toán không gian thành bài toán trong một tam giác. Bài [đường thẳng vuông góc với mặt phẳng](lesson:line-perpendicular-plane) sẽ cho cách chứng minh vuông góc nhanh hơn, và bài [phép chiếu vuông góc, góc giữa đường thẳng và mặt phẳng](lesson:orthogonal-projection-angle) mở rộng ý tưởng đo góc. Trong thực tế, kĩ sư dùng góc giữa các thanh chéo để cắt và hàn khung, giàn giáo.
@@ -177,7 +177,7 @@ Vậy $AD\perp BC$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Dời một đường song song với chính nó, bạn đưa hai đường về chung đỉnh nào?
 
 :::exercise
 Cho hình lập phương $ABCD.A'B'C'D'$. Tính góc giữa:

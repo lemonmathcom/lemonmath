@@ -104,9 +104,9 @@ So we can fill $5$ bags.
 :::
 
 :::warning Mistakes to watch out for
-- **Taking the wrong neighbour.** Wrong: $6\times7=48$. Why it is wrong: $48$ is $6\times8$, so you have jumped to the next row. Right: $6\times7=36+6=42$.
-- **Mixing up multiplying and adding.** Wrong: $6\times6=12$. Why it is wrong: $6+6=12$ is an addition, but $6\times6$ means $6$ groups of $6$. Right: $6\times6=36$.
-- **Dividing wrongly.** Wrong: $48\div6=7$. Why it is wrong: $6\times7=42$, not $48$. Right: $6\times8=48$, so $48\div6=8$.
+- **Taking the wrong neighbour.** **Incorrect** $6\times7=48$. **Why?** $48$ is $6\times8$, so you have jumped to the next row. **Correction** $6\times7=36+6=42$.
+- **Mixing up multiplying and adding.** **Incorrect** $6\times6=12$. **Why?** $6+6=12$ is an addition, but $6\times6$ means $6$ groups of $6$. **Correction** $6\times6=36$.
+- **Dividing wrongly.** **Incorrect** $48\div6=7$. **Why?** $6\times7=42$, not $48$. **Correction** $6\times8=48$, so $48\div6=8$.
 - **Forgetting the unit.** Wrong: "Answer: $5$". Right: "Answer: $5$ bags".
 Many pupils slip up here, so do not worry. A quick check will catch it.
 :::
@@ -135,7 +135,7 @@ Back to the opening question: the eggs in four trays come straight from the $6$ 
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to start you off. Try it yourself first, and open the solution only when you are stuck. A slip along the way is fine, because that is how the method sticks.
+**A question to start with.** What do you add to two sixes to get three?
 
 :::exercise
 Work out:

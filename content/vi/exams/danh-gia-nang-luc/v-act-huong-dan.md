@@ -14,7 +14,7 @@ V-ACT do Đại học Quốc gia TP.HCM tổ chức. Các câu phần Toán dùn
 
 ## Cấu trúc và cách dùng kết quả
 
-Đề năm 2026 có 120 câu trắc nghiệm bốn lựa chọn, làm trên giấy trong 150 phút. Sử dụng ngôn ngữ có 60 câu, chia đều giữa Tiếng Việt và Tiếng Anh. Toán có 30 câu và Tư duy khoa học có 30 câu. Mỗi điểm thành phần tối đa 300, tổng tối đa 1.200. Cách chấm theo lý thuyết ứng đáp câu hỏi, với trọng số giữa các câu có thể khác nhau.
+Đề thi năm 2026 gồm 120 câu hỏi trắc nghiệm bốn lựa chọn, làm trên giấy trong thời gian 150 phút. Phần Sử dụng ngôn ngữ gồm 60 câu chia đều cho Tiếng Việt và Tiếng Anh. Phần Toán có 30 câu và Tư duy khoa học có 30 câu. Mỗi phần thi có điểm tối đa là 300, tổng điểm toàn bài tối đa 1.200. Hệ thống chấm điểm dựa trên lý thuyết ứng đáp câu hỏi với trọng số giữa các câu có thể khác nhau.
 
 Kế hoạch dự kiến năm 2027 giữ cấu trúc và hình thức thi. Đợt 1 dự kiến thi 28/3/2027, đăng ký 22/1–12/2. Đợt 2 dự kiến thi 23/5/2027, đăng ký 12–22/4. Tra cổng chính thức trước khi đặt lịch cá nhân.
 
@@ -22,11 +22,15 @@ Kế hoạch dự kiến năm 2027 giữ cấu trúc và hình thức thi. Đợ
 
 Ôn hàm số, đạo hàm, tổ hợp, xác suất và tọa độ. Với cụm dữ kiện chung, ghi tên nhóm, đơn vị rồi đánh dấu giá trị cần dùng. Với bài logic, thử loại từng phương án bằng một ràng buộc rõ ràng. Toàn bài có trung bình 75 giây một câu. Luyện trên giấy và dành thời gian kiểm tra số thứ tự khi tô phiếu.
 
-Trước buổi đầu, làm một nhóm câu trong đề tham khảo. Ghi số câu tự giải đúng, số câu khoanh đoán và thời gian đọc đề. Chọn hai chỗ cần sửa trước. Chẳng hạn, nếu sai vì chọn nhầm mẫu số, hãy luyện thêm hai bài có bảng số liệu và gạch chân nhóm đang được xét. Nếu sai vì đọc nhầm đồ thị, ghi trục, đơn vị và khoảng cần quan sát trước khi tính.
+### Thử với bài đầu tiên
 
-Sau một buổi luyện, chọn một câu sai và viết ra bước đầu tiên dẫn đến lỗi. Kiểm tra lại kết quả bằng phép thử khác: thay nghiệm vào phương trình, ước lượng độ lớn hoặc tìm một trường hợp biên. Sau hai ngày, giải lại từ trang trắng. Cuối tuần, dùng bộ câu mới để đo tiến bộ theo số câu đúng và số phút. Giữ cùng cách thống kê giữa các buổi để biết mình tiến bộ ở khâu nào.
+Trong bài đi học muộn, kẻ hai cột cho người đi xe buýt và người đi xe đạp. Khoanh những người có thể được chọn theo đúng câu chữ của đề. Nếu đổi thành “chọn một người đi xe buýt”, bạn sẽ phải khoanh lại những ai?
 
-Đặt hẹn giờ trước khi luyện và ghi lại thời điểm bạn bắt đầu bí. Sau mỗi câu, đánh dấu một trong ba việc cần sửa: đọc đề, chọn cách giải hoặc tính toán. Ví dụ, nếu bạn có phương trình đúng nhưng tính nhầm phần trăm, hãy làm lại với số khác và ước lượng kết quả trước khi bấm máy. Sau hai ngày, làm lại câu sai từ trang trắng rồi so sánh với lần đầu.
+Khi xếp lượt phát biểu, viết tên mỗi người lên một mảnh giấy. Đặt hai người phải nói liền nhau thành một cặp theo đúng thứ tự. Di chuyển cả cặp và kiểm tra điều kiện về người nói cuối cùng sau mỗi lần thử.
+
+Với một câu đã khoanh đoán, viết riêng điều bạn biết chắc và điều còn phải thử. Đặt đồng hồ khi làm lại. Nếu dừng ở bước đọc đề, gạch dưới đúng từ quyết định cách giải. Nếu đã lập đúng phép tính, giữ lại dòng đó và dò phép tính tiếp theo.
+
+Sau hai ngày, che bài cũ rồi làm lại. Đặt hai bản nháp cạnh nhau. Ở dòng đầu tiên khác nhau, bạn giải thích được vì sao mình đổi cách làm không?
 
 ## Luyện tập có lời giải
 

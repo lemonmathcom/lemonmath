@@ -50,7 +50,7 @@ So the ratio is $2:5$.
 :::
 
 :::warning Mistakes to watch out for
-- **Not changing to the same unit.** Wrong: the ratio of $50$ cm to $2$ m is $50:2=25:1$. Why it is wrong: the two measurements are in different units, so you cannot compare them directly. Right: $50:200=1:4$.
+- **Not changing to the same unit.** **Incorrect** the ratio of $50$ cm to $2$ m is $50:2=25:1$. **Why?** The two measurements are in different units, so you cannot compare them directly. **Correction** $50:200=1:4$.
 :::
 
 ## Percentages
@@ -126,8 +126,8 @@ So the price is $200\,000$ dong.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to divide by $100$.** Wrong: $20\%$ of $80$ is $80\times20=1600$. Why it is wrong: $20\%=\dfrac{20}{100}$, so you must divide by $100$. Right: $80\times20\div100=16$.
-- **Forgetting to multiply by $100$ when finding a percentage.** Wrong: $24$ as a percentage of $40$ is $24\div40=0.6\%$. Why it is wrong: $0.6$ must be multiplied by $100$ before you write $\%$. Right: $60\%$.
+- **Forgetting to divide by $100$.** **Incorrect** $20\%$ of $80$ is $80\times20=1600$. **Why?** $20\%=\dfrac{20}{100}$, so you must divide by $100$. **Correction** $80\times20\div100=16$.
+- **Forgetting to multiply by $100$ when finding a percentage.** **Incorrect** $24$ as a percentage of $40$ is $24\div40=0.6\%$. **Why?** $0.6$ must be multiplied by $100$ before you write $\%$. **Correction** $60\%$.
 :::
 
 ## Map scales and their uses
@@ -174,7 +174,7 @@ So a) $9$ cm; b) scale $1:500\,000$.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to change units.** Wrong: with scale $1:1\,000\,000$, a length of $7$ cm on the map stands for $7\,000\,000$ km in real life. Why it is wrong: $7\,000\,000$ is a number of centimetres, which must be changed to kilometres. Right: $70$ km.
+- **Forgetting to change units.** **Incorrect** with scale $1:1\,000\,000$, a length of $7$ cm on the map stands for $7\,000\,000$ km in real life. **Why?** $7\,000\,000$ is a number of centimetres, which must be changed to kilometres. **Correction** $70$ km.
 :::
 
 ## Key terms
@@ -200,7 +200,7 @@ So a) $9$ cm; b) scale $1:500\,000$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which number comes first in the first ratio?
 
 :::exercise
 Write the ratio of: a) $15$ to $20$; b) $18$ to $12$; c) $30$ cm to $1.5$ m.

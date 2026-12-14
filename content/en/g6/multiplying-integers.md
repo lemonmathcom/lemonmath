@@ -240,10 +240,10 @@ So after the sale the shop has made a profit of $100$ thousand dong.
 :::
 
 :::warning Common mistakes
-- **Negative times negative is still negative.** Wrong: $(-7)\cdot(-8)=-56$. Why it is wrong: two factors with the same sign give a positive product. Right: $(-7)\cdot(-8)=56$.
-- **Carrying the sign rule of multiplication over to addition.** Wrong: $(-7)+(-8)=15$ "because negative and negative make positive". Why it is wrong: "same signs give positive" is only for multiplication and division. Right: $(-7)+(-8)=-15$.
-- **Forgetting the negative factors.** Wrong: "The factors of $6$ are $1$; $2$; $3$; $6$." Why it is wrong: in the set of integers, the opposite of each factor is also a factor. Right: the factors of $6$ are $\pm1$; $\pm2$; $\pm3$; $\pm6$.
-- **Thinking $0$ is a factor.** Wrong: "$0$ is a factor of $5$." Why it is wrong: there is no division by $0$. Right: $0$ is a multiple of every non-zero integer, but it is not a factor of any number.
+- **Negative times negative is still negative.** **Incorrect** $(-7)\cdot(-8)=-56$. **Why?** Two factors with the same sign give a positive product. **Correction** $(-7)\cdot(-8)=56$.
+- **Carrying the sign rule of multiplication over to addition.** **Incorrect** $(-7)+(-8)=15$ "because negative and negative make positive". **Why?** "same signs give positive" is only for multiplication and division. **Correction** $(-7)+(-8)=-15$.
+- **Forgetting the negative factors.** **Incorrect** "The factors of $6$ are $1$; $2$; $3$; $6$." **Why?** In the set of integers, the opposite of each factor is also a factor. **Correction** The factors of $6$ are $\pm1$; $\pm2$; $\pm3$; $\pm6$.
+- **Thinking $0$ is a factor.** **Incorrect** "$0$ is a factor of $5$." **Why?** There is no division by $0$. **Correction** $0$ is a multiple of every non-zero integer, but it is not a factor of any number.
 :::
 
 ## Key terms
@@ -274,7 +274,7 @@ Now the winter night from the opening holds no mystery: $4$ hours later it is $4
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Do the factors in the first product have matching signs?
 
 :::exercise
 Calculate:

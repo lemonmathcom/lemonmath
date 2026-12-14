@@ -152,9 +152,9 @@ point: (4, 48) "(4; 48)" below-right
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhầm hàm số với quan hệ một–một.** Sai: "bảng $x:1,2$ ứng với $y:5,5$ không phải hàm số vì hai $y$ bằng nhau". Lí do sai: định nghĩa chỉ đòi mỗi $x$ có đúng một $y$. Đúng: đó vẫn là hàm số; hàm số bị loại khi một $x$ cho hai $y$ khác nhau.
-- **Tính giá trị tại điểm không thuộc tập xác định.** Sai: $f(2)=\dfrac{3}{2-2}=\dfrac30=0$ với $f(x)=\dfrac{3}{x-2}$. Lí do sai: không chia được cho $0$, nên $f(2)$ không xác định. Đúng: kiểm tra tập xác định trước khi thay.
-- **Đảo thứ tự hoành độ và tung độ.** Sai: vẽ điểm $(3; 1)$ ở vị trí $(1; 3)$. Lí do sai: toạ độ viết theo thứ tự hoành độ trước, tung độ sau. Đúng: $(3; 1)$ ở cột $3$ trên trục hoành và cao $1$.
+- **Nhầm hàm số với quan hệ một–một.** **Dòng sai** "bảng $x:1,2$ ứng với $y:5,5$ không phải hàm số vì hai $y$ bằng nhau". **Vì sao?** Định nghĩa chỉ đòi mỗi $x$ có đúng một $y$. **Sửa lại** Đó vẫn là hàm số; hàm số bị loại khi một $x$ cho hai $y$ khác nhau.
+- **Tính giá trị tại điểm không thuộc tập xác định.** **Dòng sai** $f(2)=\dfrac{3}{2-2}=\dfrac30=0$ với $f(x)=\dfrac{3}{x-2}$. **Vì sao?** Không chia được cho $0$, nên $f(2)$ không xác định. **Sửa lại** Kiểm tra tập xác định trước khi thay.
+- **Đảo thứ tự hoành độ và tung độ.** **Dòng sai** vẽ điểm $(3; 1)$ ở vị trí $(1; 3)$. **Vì sao?** Toạ độ viết theo thứ tự hoành độ trước, tung độ sau. **Sửa lại** $(3; 1)$ ở cột $3$ trên trục hoành và cao $1$.
 :::
 
 **Kết nối.** Bài này dùng phương trình bậc nhất ở bài [phương trình bậc nhất một ẩn](lesson:linear-equations-one-unknown) để tìm $x$ khi biết $f(x)$, và mặt phẳng toạ độ đã học ở lớp 7. Nó chuẩn bị cho bài [hệ số góc của đường thẳng](lesson:gradient-of-a-line), nơi ta nghiên cứu đồ thị dạng $y=ax+b$ như đường thẳng vừa vẽ.
@@ -183,7 +183,7 @@ point: (4, 48) "(4; 48)" below-right
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Có đầu vào nào trong bảng ứng với hai đầu ra khác nhau không?
 
 :::exercise
 Trong mỗi bảng, $y$ có là hàm số của $x$ không?

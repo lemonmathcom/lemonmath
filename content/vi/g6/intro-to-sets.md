@@ -89,9 +89,9 @@ Viết tập hợp $D$ các chữ số của số $1221$ và cho biết $D$ có 
 :::
 
 :::warning Những lỗi bạn hay gặp
-- **Viết một phần tử nhiều lần.** Sai: $A=\{1;1;2\}$ có $3$ phần tử. Vì sao sai: phần tử lặp lại chỉ tính một lần. Đúng: $A=\{1;2\}$ có $2$ phần tử.
-- **Quên số $0$.** Sai: các số tự nhiên nhỏ hơn $4$ là $\{1;2;3\}$. Vì sao sai: $0$ là số tự nhiên. Đúng: $\{0;1;2;3\}$.
-- **Tính cả số đầu mút.** Sai: các số tự nhiên nhỏ hơn $5$ là $\{0;1;2;3;4;5\}$. Vì sao sai: "nhỏ hơn $5$" không gồm $5$. Đúng: $\{0;1;2;3;4\}$.
+- **Viết một phần tử nhiều lần.** **Dòng sai** $A=\{1;1;2\}$ có $3$ phần tử. **Vì sao?** Phần tử lặp lại chỉ tính một lần. **Sửa lại** $A=\{1;2\}$ có $2$ phần tử.
+- **Quên số $0$.** **Dòng sai** các số tự nhiên nhỏ hơn $4$ là $\{1;2;3\}$. **Vì sao?** $0$ là số tự nhiên. **Sửa lại** $\{0;1;2;3\}$.
+- **Tính cả số đầu mút.** **Dòng sai** các số tự nhiên nhỏ hơn $5$ là $\{0;1;2;3;4;5\}$. **Vì sao?** "nhỏ hơn $5$" không gồm $5$. **Sửa lại** $\{0;1;2;3;4\}$.
 :::
 
 ## Thuật ngữ
@@ -118,7 +118,7 @@ Viết tập hợp $D$ các chữ số của số $1221$ và cho biết $D$ có 
 
 ## Luyện tập
 
-Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Kí hiệu nào cho biết một số thuộc tập hợp đã cho?
 
 :::exercise
 **Bài 1.** Cho $A=\{2;4;6;8\}$. Điền kí hiệu $\in$ hoặc $\notin$: a) $4\ ?\ A$; b) $5\ ?\ A$; c) $8\ ?\ A$; d) $0\ ?\ A$.

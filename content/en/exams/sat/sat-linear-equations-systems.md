@@ -154,6 +154,8 @@ Desmos gives you a way to check by eye. Type both equations of a system exactly 
 
 ## Similar exercises
 
+**A question to start with.** How many terms does the outside factor multiply?
+
 :::exercise Multiple choice
 If $5(x-2)-3x=x+4$, what is the value of $x$?
 A. $6$

@@ -149,6 +149,8 @@ Trước khi chốt đáp án, bạn hãy tự hỏi: mình đang tính phần t
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Thuế được tính trên giá nào?
+
 :::exercise
 Một đôi giày giá $80$ đô la. Giày được giảm giá $30\%$, sau đó cộng thêm $10\%$ thuế bán hàng trên giá đã giảm. Hỏi giá cuối cùng là bao nhiêu?
 

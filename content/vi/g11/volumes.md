@@ -137,10 +137,10 @@ $$V=\frac13\cdot0{,}9\cdot(1{,}44+0{,}96+0{,}64)=0{,}3\cdot3{,}04=0{,}912\text{ 
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên hệ số $\dfrac13$ của khối chóp.** Sai: $V=Bh$ cho khối chóp. Lí do sai: khối chóp chỉ chiếm một phần ba khối lăng trụ cùng đáy và cùng chiều cao. Đúng: $V=\dfrac13Bh$.
-- **Dùng độ dài cạnh bên làm chiều cao.** Sai: lấy cạnh bên $SA$ của chóp đều làm $h$. Lí do sai: chiều cao là khoảng cách vuông góc từ đỉnh đến đáy. Đúng: tính $h=SO$ bằng định lí Pythagore, với $O$ là tâm đáy.
-- **Công thức chóp cụt chỉ lấy trung bình hai đáy.** Sai: $V=\dfrac{B+B'}{2}\cdot h$. Lí do sai: công thức này không đúng cho khối chóp cụt, vì thiết diện song song nhỏ dần theo bình phương độ dài. Đúng: $V=\dfrac13h(B+\sqrt{BB'}+B')$.
-- **Nhầm đơn vị.** Sai: đổi $0{,}912$ m$^3$ thành $91{,}2$ lít. Lí do sai: $1$ m$^3=1000$ lít chứ không phải $100$. Đúng: $0{,}912$ m$^3=912$ lít.
+- **Quên hệ số $\dfrac13$ của khối chóp.** **Dòng sai** $V=Bh$ cho khối chóp. **Vì sao?** Khối chóp chỉ chiếm một phần ba khối lăng trụ cùng đáy và cùng chiều cao. **Sửa lại** $V=\dfrac13Bh$.
+- **Dùng độ dài cạnh bên làm chiều cao.** **Dòng sai** lấy cạnh bên $SA$ của chóp đều làm $h$. **Vì sao?** Chiều cao là khoảng cách vuông góc từ đỉnh đến đáy. **Sửa lại** Tính $h=SO$ bằng định lí Pythagore, với $O$ là tâm đáy.
+- **Công thức chóp cụt chỉ lấy trung bình hai đáy.** **Dòng sai** $V=\dfrac{B+B'}{2}\cdot h$. **Vì sao?** Công thức này không đúng cho khối chóp cụt, vì thiết diện song song nhỏ dần theo bình phương độ dài. **Sửa lại** $V=\dfrac13h(B+\sqrt{BB'}+B')$.
+- **Nhầm đơn vị.** **Dòng sai** đổi $0{,}912$ m$^3$ thành $91{,}2$ lít. **Vì sao?** $1$ m$^3=1000$ lít chứ không phải $100$. **Sửa lại** $0{,}912$ m$^3=912$ lít.
 :::
 
 **Kết nối.** Bài này dùng [khoảng cách trong không gian](lesson:distances-space), vì chiều cao của khối chóp là khoảng cách từ đỉnh đến mặt đáy, và dùng [đường thẳng vuông góc với mặt phẳng](lesson:line-perpendicular-plane) để xác định chân đường cao. Từ các công thức này ta có thể tính thể tích những vật thể trong đời sống như bể chứa, mái nhà và thùng đựng. Trong xây dựng và sản xuất, người ta tính thể tích để biết lượng bê tông cần đổ hay sức chứa của bể.
@@ -170,7 +170,7 @@ $$V=\frac13\cdot0{,}9\cdot(1{,}44+0{,}96+0{,}64)=0{,}3\cdot3{,}04=0{,}912\text{ 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong hình lập phương, ba kích thước có quan hệ gì?
 
 :::exercise
 Một khối lập phương có cạnh $4$. Tính thể tích. Một khối hộp chữ nhật có ba kích thước $3$, $4$, $12$: tính độ dài đường chéo và thể tích.

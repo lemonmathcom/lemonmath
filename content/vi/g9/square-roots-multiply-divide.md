@@ -116,8 +116,8 @@ Vậy a) bằng $4$; b) bằng $3$; c) bằng $3x$.
 
 :::warning Những sai lầm thường gặp
 - **Tách căn khi các thừa số âm.** Chỗ này nhiều bạn hay nhầm vì tích hai số âm lại là số dương. Sai: $\sqrt{(-4)\cdot(-9)}=\sqrt{-4}\cdot\sqrt{-9}$. Lí do sai: quy tắc chỉ dùng cho số không âm, còn $\sqrt{-4}$ thì không xác định. Đúng: $\sqrt{(-4)\cdot(-9)}=\sqrt{36}=6$.
-- **Áp dụng cho phép cộng.** Sai: $\sqrt{16+9}=\sqrt{16}+\sqrt9$. Lí do sai: quy tắc chỉ dành cho phép nhân và phép chia, dấu căn không "đi qua" được phép cộng. Bạn thử tính hai vế sẽ thấy chúng khác nhau. Đúng: $\sqrt{25}=5$.
-- **Quên giá trị tuyệt đối.** Sai: $\sqrt{9a^2}=3a$ với mọi $a$. Lí do sai: với $a=-1$ vế trái bằng $3$, vế phải bằng $-3$. Đúng: $\sqrt{9a^2}=3|a|$. Mỗi khi khai căn một bình phương, hãy tự hỏi dấu của biểu thức bên trong.
+- **Áp dụng cho phép cộng.** **Dòng sai** $\sqrt{16+9}=\sqrt{16}+\sqrt9$. **Vì sao?** Quy tắc chỉ dành cho phép nhân và phép chia, dấu căn không "đi qua" được phép cộng. Bạn thử tính hai vế sẽ thấy chúng khác nhau. **Sửa lại** $\sqrt{25}=5$.
+- **Quên giá trị tuyệt đối.** **Dòng sai** $\sqrt{9a^2}=3a$ với mọi $a$. **Vì sao?** Với $a=-1$ vế trái bằng $3$, vế phải bằng $-3$. **Sửa lại** $\sqrt{9a^2}=3|a|$. Mỗi khi khai căn một bình phương, hãy tự hỏi dấu của biểu thức bên trong.
 :::
 
 ## Ứng dụng trong thực tế
@@ -157,7 +157,7 @@ Quay lại mảnh vườn đầu bài: nhân hai căn thành một căn đã cho
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn hãy tự làm trước, rồi mới bấm xem lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Hai thừa số dưới dấu căn đầu tiên có dấu gì?
 
 :::exercise
 Tính:

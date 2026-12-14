@@ -97,9 +97,9 @@ Diện tích lối đi là $240\times\dfrac38=90\ (\text{m}^2)$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cộng tử với tử, mẫu với mẫu.** Sai: $\dfrac12+\dfrac13=\dfrac25$. Vì sao sai: hai phân số khác mẫu số chưa cộng được. Đúng: $\dfrac36+\dfrac26=\dfrac56$.
-- **Chia phân số mà không đảo.** Sai: $\dfrac56:\dfrac{10}9=\dfrac56\times\dfrac{10}9$. Vì sao sai: phải đảo ngược phân số thứ hai. Đúng: $\dfrac56\times\dfrac9{10}=\dfrac34$.
-- **Cộng trước nhân.** Sai: $6+4\times5=50$. Vì sao sai: nhân phải làm trước cộng. Đúng: $6+20=26$.
+- **Cộng tử với tử, mẫu với mẫu.** **Dòng sai** $\dfrac12+\dfrac13=\dfrac25$. **Vì sao?** Hai phân số khác mẫu số chưa cộng được. **Sửa lại** $\dfrac36+\dfrac26=\dfrac56$.
+- **Chia phân số mà không đảo.** **Dòng sai** $\dfrac56:\dfrac{10}9=\dfrac56\times\dfrac{10}9$. **Vì sao?** Phải đảo ngược phân số thứ hai. **Sửa lại** $\dfrac56\times\dfrac9{10}=\dfrac34$.
+- **Cộng trước nhân.** **Dòng sai** $6+4\times5=50$. **Vì sao?** Nhân phải làm trước cộng. **Sửa lại** $6+20=26$.
 :::
 
 ## Thuật ngữ
@@ -125,7 +125,7 @@ Diện tích lối đi là $240\times\dfrac38=90\ (\text{m}^2)$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hàng nào cần viết số không vì đề không nhắc đến?
 
 :::exercise
 Viết số gồm $5$ triệu, $3$ trăm nghìn và $8$ chục.

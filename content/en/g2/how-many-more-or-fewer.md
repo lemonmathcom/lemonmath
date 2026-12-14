@@ -109,8 +109,8 @@ Answer: 13 books.
 :::
 
 :::warning Mistakes to watch out for
-- **Adding instead of subtracting.** Wrong: Ha has 15 marbles and Nam has 9, so Ha has $15+9=24$ more. Why it is wrong: more and fewer describe the gap between two amounts, so we subtract. Right: $15-9=6$ marbles.
-- **Mixing up who has more and who has fewer.** Wrong: Nam has 6 more marbles than Ha. Why it is wrong: Nam has 9, which is fewer than Ha's 15. Right: Nam has 6 fewer marbles than Ha.
+- **Adding instead of subtracting.** **Incorrect** Ha has 15 marbles and Nam has 9, so Ha has $15+9=24$ more. **Why?** More and fewer describe the gap between two amounts, so we subtract. **Correction** $15-9=6$ marbles.
+- **Mixing up who has more and who has fewer.** **Incorrect** Nam has 6 more marbles than Ha. **Why?** Nam has 9, which is fewer than Ha's 15. **Correction** Nam has 6 fewer marbles than Ha.
 - **Forgetting the unit.** Wrong: "Answer: 6". Right: "Answer: 6 marbles".
 :::
 
@@ -136,7 +136,7 @@ Answer: 13 books.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** If you put each cup on a plate, what is left over?
 
 :::exercise
 There are 9 plates and 6 cups. How many more plates than cups are there? How many fewer cups than plates are there?

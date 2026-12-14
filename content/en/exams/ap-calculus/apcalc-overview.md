@@ -14,6 +14,8 @@ type: guide
 
 You have met limits, derivatives and integrals in grades 11 and 12, so the content of AP Calculus will not feel new. What more does the exam ask of you? The answer is **justification**: AP wants to see your reasoning explained in words and with theorems, not only a number worked out. It is worth the effort. AP Calculus is one of the most popular Advanced Placement exams, and a good score can earn college credit or placement at many universities in the United States and elsewhere. It also shows admissions officers that you can handle university-level mathematics. We will look at how the exam is built, how AB differs from BC, and how to plan your revision.
 
+Pick a derivative you found at school. Add a sentence explaining what its sign tells you about the function. Compare your working with the demands of each section below.
+
 ## AB or BC?
 
 | | Calculus AB | Calculus BC |

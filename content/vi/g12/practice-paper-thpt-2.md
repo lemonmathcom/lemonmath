@@ -7,6 +7,8 @@ type: exam
 
 Đề này cũng có ba phần như đề thi tốt nghiệp THPT: 12 câu trắc nghiệm nhiều phương án, 4 câu đúng sai và 6 câu trả lời ngắn, làm trong 90 phút. Phần I mỗi câu 0,25 điểm. Phần II mỗi câu tối đa 1 điểm, tính theo số ý đúng. Phần III mỗi câu 0,5 điểm. Bạn nên in phiếu và làm trên giấy trước, rồi nhập đáp án vào các ô dưới đây để được chấm trên thang điểm 10. Đề này khó hơn đề số 1 một chút, vì có nhiều câu vận dụng hơn. Những câu đó cần thời gian để nghĩ, nên bạn hãy dành khoảng 40 phút cho Phần III.
 
+Với câu đúng sai, ghi một lí do ngắn bên cạnh từng ý trên giấy nháp. Khi đối chiếu đáp án, xem có ý nào bạn chọn đúng mà chưa giải thích được không.
+
 :::quiz exam
 ::mc TH
 Cho hàm số $y=f(x)$ có đạo hàm $f'(x)=(x+1)(x-2)^2(x-4)$ với mọi $x\in\mathbb{R}$. Hàm số đạt cực tiểu tại

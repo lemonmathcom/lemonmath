@@ -124,9 +124,9 @@ $$38+10=48.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nghĩ đi xuống 1 ô là thêm 1.** Sai: ô ngay dưới 23 là 24. Vì sao sai: mỗi hàng có 10 số, nên đi xuống 1 hàng là thêm 10. Đúng: ô ngay dưới 23 là 33.
-- **Nhầm khi gặp cuối hàng.** Sai: số liền sau của 50 là 41. Vì sao sai: 41 là số đầu của chính hàng ấy, đứng trước 50. Đúng: số liền sau của 50 là 51, ở đầu hàng dưới.
-- **Nhầm số liền trước với số liền sau.** Sai: số liền trước của 45 là 46. Vì sao sai: số liền trước là số bên trái, ít hơn 1 đơn vị. Đúng: số liền trước của 45 là 44.
+- **Nghĩ đi xuống 1 ô là thêm 1.** **Dòng sai** ô ngay dưới 23 là 24. **Vì sao?** Mỗi hàng có 10 số, nên đi xuống 1 hàng là thêm 10. **Sửa lại** ô ngay dưới 23 là 33.
+- **Nhầm khi gặp cuối hàng.** **Dòng sai** số liền sau của 50 là 41. **Vì sao?** 41 là số đầu của chính hàng ấy, đứng trước 50. **Sửa lại** Số liền sau của 50 là 51, ở đầu hàng dưới.
+- **Nhầm số liền trước với số liền sau.** **Dòng sai** số liền trước của 45 là 46. **Vì sao?** Số liền trước là số bên trái, ít hơn 1 đơn vị. **Sửa lại** Số liền trước của 45 là 44.
 :::
 
 ## Thuật ngữ
@@ -154,7 +154,7 @@ $$38+10=48.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mỗi lần đếm tiếp, em thêm mấy đơn vị?
 
 :::exercise
 Số?

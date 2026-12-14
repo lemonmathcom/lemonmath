@@ -121,9 +121,9 @@ Vậy sau $7$ năm nữa thì tuổi mẹ gấp $3$ lần tuổi con.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Không đối chiếu nghiệm với điều kiện.** Sai: trả lời "hai số là $19{,}5$ và $20{,}5$" cho bài hai số tự nhiên liên tiếp có tổng $40$. Lí do sai: số tự nhiên không thể có phần thập phân. Đúng: loại nghiệm và kết luận không có hai số như vậy.
-- **Không thống nhất đơn vị.** Sai: viết $40(x+30)$ khi vận tốc tính theo km/h còn thời gian chênh lệch là $30$ phút. Lí do sai: $x$ tính bằng giờ nên $30$ phút phải đổi thành $0{,}5$ giờ. Đúng: $40(x+0{,}5)$.
-- **Lập sai quan hệ phần trăm.** Sai: giá sau giảm $20\%$ là $360\,000$ đồng nên giá gốc là $360\,000+0{,}2\cdot360\,000=432\,000$ đồng. Lí do sai: $20\%$ là của giá gốc, không phải của giá sau giảm; $432\,000\cdot0{,}8=345\,600\neq360\,000$. Đúng: $0{,}8x=360\,000$ cho $x=450\,000$.
+- **Không đối chiếu nghiệm với điều kiện.** **Dòng sai** trả lời "hai số là $19{,}5$ và $20{,}5$" cho bài hai số tự nhiên liên tiếp có tổng $40$. **Vì sao?** Số tự nhiên không thể có phần thập phân. **Sửa lại** Loại nghiệm và kết luận không có hai số như vậy.
+- **Không thống nhất đơn vị.** **Dòng sai** viết $40(x+30)$ khi vận tốc tính theo km/h còn thời gian chênh lệch là $30$ phút. **Vì sao?** $x$ tính bằng giờ nên $30$ phút phải đổi thành $0{,}5$ giờ. **Sửa lại** $40(x+0{,}5)$.
+- **Lập sai quan hệ phần trăm.** **Dòng sai** giá sau giảm $20\%$ là $360\,000$ đồng nên giá gốc là $360\,000+0{,}2\cdot360\,000=432\,000$ đồng. **Vì sao?** $20\%$ là của giá gốc, không phải của giá sau giảm; $432\,000\cdot0{,}8=345\,600\neq360\,000$. **Sửa lại** $0{,}8x=360\,000$ cho $x=450\,000$.
 :::
 
 **Kết nối.** Bài này dùng trực tiếp cách giải phương trình ở bài [phương trình bậc nhất một ẩn](lesson:linear-equations-one-unknown), cộng với công thức quãng đường, chu vi và phần trăm đã học ở các lớp dưới. Kĩ năng dịch lời văn sang phương trình rất quan trọng, vì nó là cầu nối giữa toán học và các bài toán trong đời sống.
@@ -151,7 +151,7 @@ Vậy sau $7$ năm nữa thì tuổi mẹ gấp $3$ lần tuổi con.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Nếu gọi số thứ nhất là ẩn, em viết số thứ hai theo tổng thế nào?
 
 :::exercise
 Tìm hai số biết tổng của chúng bằng $65$ và hiệu của chúng bằng $11$.

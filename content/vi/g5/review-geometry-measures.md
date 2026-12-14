@@ -117,9 +117,9 @@ $$240\,000:1600=150\ \text{(viên)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm $1\ \text{m}^2=10\ \text{dm}^2$.** Sai: $3\ \text{m}^2=30\ \text{dm}^2$. Vì sao sai: hình vuông cạnh $1$ m là hình vuông cạnh $10$ dm, có diện tích $10\times10$. Đúng: $3\ \text{m}^2=300\ \text{dm}^2$.
-- **Nhân hai số đo khác đơn vị.** Sai: hình chữ nhật dài $2$ m, rộng $50$ cm có diện tích $2\times50=100$. Vì sao sai: $2$ m và $50$ cm không cùng đơn vị. Đúng: $200\times50=10\,000\ \text{cm}^2$.
-- **Nhầm chu vi với diện tích.** Sai: hình chữ nhật dài $8$ cm, rộng $3$ cm có chu vi $8\times3=24$ cm. Vì sao sai: $8\times3$ là diện tích, còn chu vi là độ dài đường viền. Đúng: $(8+3)\times2=22$ cm.
+- **Nhầm $1\ \text{m}^2=10\ \text{dm}^2$.** **Dòng sai** $3\ \text{m}^2=30\ \text{dm}^2$. **Vì sao?** Hình vuông cạnh $1$ m là hình vuông cạnh $10$ dm, có diện tích $10\times10$. **Sửa lại** $3\ \text{m}^2=300\ \text{dm}^2$.
+- **Nhân hai số đo khác đơn vị.** **Dòng sai** hình chữ nhật dài $2$ m, rộng $50$ cm có diện tích $2\times50=100$. **Vì sao?** $2$ m và $50$ cm không cùng đơn vị. **Sửa lại** $200\times50=10\,000\ \text{cm}^2$.
+- **Nhầm chu vi với diện tích.** **Dòng sai** hình chữ nhật dài $8$ cm, rộng $3$ cm có chu vi $8\times3=24$ cm. **Vì sao?** $8\times3$ là diện tích, còn chu vi là độ dài đường viền. **Sửa lại** $(8+3)\times2=22$ cm.
 :::
 
 ## Thuật ngữ
@@ -146,7 +146,7 @@ $$240\,000:1600=150\ \text{(viên)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Một mét bằng bao nhiêu đề-xi-mét?
 
 :::exercise
 Số?

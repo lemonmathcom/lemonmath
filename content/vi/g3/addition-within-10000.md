@@ -11,7 +11,7 @@ minutes: 20
 - Giải bài toán có lời văn bằng phép cộng, phép trừ, có một hoặc hai bước tính.
 :::
 
-Thư viện của một trường tiểu học (số liệu giả định) có $2\,456$ quyển truyện và $1\,378$ quyển sách khoa học. Hỏi thư viện có tất cả bao nhiêu quyển sách?
+Thư viện của một trường tiểu học (số liệu giả định) có $2\,456$ quyển truyện và $1\,378$ quyển sách khoa học. Thư viện có tất cả bao nhiêu quyển sách?
 
 Khi thư viện nhận thêm sách, ta cộng. Khi các lớp mượn sách đi, ta trừ. Hai phép tính này luôn đi cùng nhau. Bài này giúp em làm cả hai với các số đến $10\,000$ mà không bị nhầm.
 
@@ -129,8 +129,8 @@ $$3\,265+2\,480=5\,745\ \text{(quyển)}.$$
 **Kết nối.** Phép cộng và phép trừ là hai phép tính ngược nhau: nếu $a+b=c$ thì $c-b=a$. Em dùng điều này để thử lại phép tính. Sau này em sẽ gặp cặp phép tính ngược như vậy ở phép nhân và phép chia.
 
 :::warning Những lỗi em hay gặp
-- **Quên nhớ khi cộng.** Sai: $4\,758+2\,675=6\,323$. Vì sao sai: ở mỗi hàng em chỉ viết chữ số hàng đơn vị mà quên nhớ $1$. Đúng: $4\,758+2\,675=7\,433$.
-- **Lấy số nhỏ trừ số lớn ở mỗi hàng.** Sai: $6\,243-2\,758=4\,515$. Vì sao sai: ở mỗi hàng em lấy chữ số lớn trừ chữ số bé, dù chữ số bé nằm ở số bị trừ. Đúng: $6\,243-2\,758=3\,485$.
+- **Quên nhớ khi cộng.** **Dòng sai** $4\,758+2\,675=6\,323$. **Vì sao?** ở mỗi hàng em chỉ viết chữ số hàng đơn vị mà quên nhớ $1$. **Sửa lại** $4\,758+2\,675=7\,433$.
+- **Lấy số nhỏ trừ số lớn ở mỗi hàng.** **Dòng sai** $6\,243-2\,758=4\,515$. **Vì sao?** ở mỗi hàng em lấy chữ số lớn trừ chữ số bé, dù chữ số bé nằm ở số bị trừ. **Sửa lại** $6\,243-2\,758=3\,485$.
 - **Quên đơn vị trong bài toán có lời văn.** Sai: "Đáp số: $6\,034$". Đúng: "Đáp số: $6\,034$ hộp bút màu".
 :::
 
@@ -159,7 +159,7 @@ $$3\,265+2\,480=5\,745\ \text{(quyển)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Ở cột ngoài cùng bên phải, em cộng hai chữ số nào?
 
 :::exercise
 Đặt tính rồi tính: $3\,425+2\,163$.

@@ -83,9 +83,9 @@ So the two groups planted $16$ trees.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting what is left.** Wrong: $8+5=10$. Why it is wrong: you only added $2$ of the $5$ and forgot the other $3$. Right: $8+5=10+3=13$.
-- **Splitting wrongly.** Wrong: splitting $5$ into $2$ and $2$. Why it is wrong: $2+2=4$, not $5$. Right: $5=2+3$.
-- **No unit in a word problem.** Wrong: "Answer: $16$". Why it is wrong: a number on its own does not say what it is a number of. Right: "Answer: $16$ trees".
+- **Forgetting what is left.** **Incorrect** $8+5=10$. **Why?** You only added $2$ of the $5$ and forgot the other $3$. **Correction** $8+5=10+3=13$.
+- **Splitting wrongly.** **Incorrect** splitting $5$ into $2$ and $2$. **Why?** $2+2=4$, not $5$. **Correction** $5=2+3$.
+- **No unit in a word problem.** **Incorrect** "Answer: $16$". **Why?** a number on its own does not say what it is a number of. **Correction** "Answer: $16$ trees".
 Many pupils slip up here, so after splitting, add the two parts back together to see whether they match the number you started with.
 :::
 
@@ -111,7 +111,7 @@ Lan's question at the start is solved the same way: fill the box to make a full 
 
 ## Practice
 
-Each exercise comes with a reminder of what you need and a hint to start you off. Try it yourself first. If you get stuck, or when you have finished, open the solution.
+**A question to start with.** How many more does nine need to make ten?
 
 :::exercise
 Work out $9+3$.

@@ -137,10 +137,10 @@ So both limits are $+\infty$.
 **Connections.** The limit of a sequence gives us the language to speak about infinite processes: infinite sums (recurring decimals), approaching a value (the bouncing ball), or growing without bound. In the next lesson this idea is extended from sequences to functions: the limit of $f(x)$ as $x$ tends to a number or to infinity, which is the foundation of the derivative.
 
 :::warning Common mistakes
-- **Thinking that the limit is a term of the sequence.** Wrong: $\lim\dfrac1n=0$, so some term has $\dfrac1n=0$. Why it is wrong: $\dfrac1n>0$ for every $n$. Right: the limit is the value the sequence approaches; the sequence need not reach it.
-- **Treating the difference of two sequences that both tend to infinity as $0$.** Wrong: $\lim(n^2-n)=\lim n^2-\lim n=\infty-\infty=0$. Why it is wrong: $\infty-\infty$ cannot be determined. Right: $n^2-n=n^2\left(1-\dfrac1n\right)\to+\infty$.
-- **Taking the leading coefficient of the numerator and forgetting the degree.** Wrong: $\lim\dfrac{2n+1}{n^2+3}=2$. Why it is wrong: the denominator has a higher degree than the numerator. Right: dividing by $n^2$ gives $\lim\dfrac{\frac2n+\frac1{n^2}}{1+\frac3{n^2}}=0$.
-- **Thinking that $q^n$ has an infinite limit when $q<-1$.** Wrong: $\lim(-2)^n=-\infty$. Why it is wrong: $(-2)^n$ alternates in sign and grows in size, so it tends to neither $+\infty$ nor $-\infty$. Right: this sequence has no limit.
+- **Thinking that the limit is a term of the sequence.** **Incorrect** $\lim\dfrac1n=0$, so some term has $\dfrac1n=0$. **Why?** $\dfrac1n>0$ for every $n$. **Correction** The limit is the value the sequence approaches; the sequence need not reach it.
+- **Treating the difference of two sequences that both tend to infinity as $0$.** **Incorrect** $\lim(n^2-n)=\lim n^2-\lim n=\infty-\infty=0$. **Why?** $\infty-\infty$ cannot be determined. **Correction** $n^2-n=n^2\left(1-\dfrac1n\right)\to+\infty$.
+- **Taking the leading coefficient of the numerator and forgetting the degree.** **Incorrect** $\lim\dfrac{2n+1}{n^2+3}=2$. **Why?** The denominator has a higher degree than the numerator. **Correction** Dividing by $n^2$ gives $\lim\dfrac{\frac2n+\frac1{n^2}}{1+\frac3{n^2}}=0$.
+- **Thinking that $q^n$ has an infinite limit when $q<-1$.** **Incorrect** $\lim(-2)^n=-\infty$. **Why?** $(-2)^n$ alternates in sign and grows in size, so it tends to neither $+\infty$ nor $-\infty$. **Correction** This sequence has no limit.
 :::
 
 ## Key terms
@@ -167,7 +167,7 @@ So both limits are $+\infty$.
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** What fractions do you get by splitting the first numerator?
 
 :::exercise
 Find a) $\lim\dfrac{2n+1}{n}$; b) $\lim\left(1-\dfrac3n\right)$; c) $\lim\dfrac{n+5}{2n-1}$.

@@ -11,7 +11,7 @@ minutes: 25
 - Dùng BCNN làm mẫu chung để cộng, trừ phân số và giải bài toán "gặp lại nhau".
 :::
 
-Ở bến xe gần trường, tuyến xe buýt số $8$ cứ $12$ phút có một chuyến, tuyến số $15$ cứ $18$ phút có một chuyến. Đúng $6$ giờ sáng, hai xe cùng rời bến. Hỏi lúc mấy giờ hai tuyến lại cùng xuất bến lần tiếp theo?
+Ở bến xe gần trường, tuyến xe buýt số $8$ cứ $12$ phút có một chuyến, tuyến số $15$ cứ $18$ phút có một chuyến. Đúng $6$ giờ sáng, hai xe cùng xuất phát. Hỏi lúc mấy giờ hai tuyến lại cùng rời bến một lần nữa?
 
 Thời điểm cần tìm phải là một mốc mà xe số $8$ đi đúng một số chuyến trọn vẹn, xe số $15$ cũng vậy. Nghĩa là số phút đã trôi qua vừa là bội của $12$, vừa là bội của $18$. Ở bài trước ta tìm cái "chung" lớn nhất trong các ước; bài này ta tìm cái "chung" nhỏ nhất trong các bội.
 
@@ -175,10 +175,10 @@ Vậy sau ít nhất $120$ giây (tức $2$ phút), cả ba dây đèn lại cù
 :::
 
 :::warning Những chỗ hay nhầm
-- **Nhầm BCNN với ƯCLN.** Sai: $\text{BCNN}(12,18)=6$. Vì sao sai: $6$ nhỏ hơn cả $12$, không thể là bội của $12$. Đúng: $\text{BCNN}(12,18)=36$.
-- **Chỉ lấy thừa số chung.** Sai: $\text{BCNN}(36,60)=2^2\cdot3^2=36$. Vì sao sai: $36$ không chia hết cho $60$; phải lấy cả thừa số riêng $5$. Đúng: $2^2\cdot3^2\cdot5=180$.
-- **Lấy số mũ nhỏ nhất.** Sai: $\text{BCNN}(8,12,30)=2\cdot3\cdot5=30$. Vì sao sai: $30$ không chia hết cho $8$. Đúng: lấy $2^3$, được $120$.
-- **Luôn nhân hai số với nhau.** Sai: $\text{BCNN}(12,18)=12\cdot18=216$. Vì sao sai: $216$ là một bội chung nhưng không nhỏ nhất. Đúng: chỉ khi hai số nguyên tố cùng nhau thì BCNN mới bằng tích.
+- **Nhầm BCNN với ƯCLN.** **Dòng sai** $\text{BCNN}(12,18)=6$. **Vì sao?** $6$ nhỏ hơn cả $12$, không thể là bội của $12$. **Sửa lại** $\text{BCNN}(12,18)=36$.
+- **Chỉ lấy thừa số chung.** **Dòng sai** $\text{BCNN}(36,60)=2^2\cdot3^2=36$. **Vì sao?** $36$ không chia hết cho $60$; phải lấy cả thừa số riêng $5$. **Sửa lại** $2^2\cdot3^2\cdot5=180$.
+- **Lấy số mũ nhỏ nhất.** **Dòng sai** $\text{BCNN}(8,12,30)=2\cdot3\cdot5=30$. **Vì sao?** $30$ không chia hết cho $8$. **Sửa lại** Lấy $2^3$, được $120$.
+- **Luôn nhân hai số với nhau.** **Dòng sai** $\text{BCNN}(12,18)=12\cdot18=216$. **Vì sao?** $216$ là một bội chung nhưng không nhỏ nhất. **Sửa lại** Chỉ khi hai số nguyên tố cùng nhau thì BCNN mới bằng tích.
 :::
 
 ## Thuật ngữ
@@ -205,7 +205,7 @@ Trở lại bến xe: $\text{BCNN}(12,18)=36$, nên lúc $6$ giờ $36$ phút ha
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Hai danh sách bội gặp nhau lần đầu ở số dương nào?
 
 :::exercise
 Viết các bội chung nhỏ hơn $60$ của $4$ và $6$, rồi cho biết $\text{BCNN}(4,6)$.

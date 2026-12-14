@@ -163,11 +163,11 @@ So the experimental probability is $0.48$, close to the theoretical probability 
 :::
 
 :::warning Common mistakes
-- **Confusing frequency with relative frequency.** Wrong: saying "the mark $8$ makes up $6\%$ of the students" because the frequency is $6$. Why it is wrong: $6$ is a number of students, and a percentage must be divided by the total $20$. Right: $\dfrac6{20}=30\%$.
-- **Missing a group or confusing the ends of a group.** Wrong: putting a height of $160$ cm in the group $[155, 160)$. Why it is wrong: the half-open interval $[155, 160)$ does not contain $160$. Right: $160$ belongs to the group $[160, 165)$.
-- **A probability greater than $1$ or negative.** Wrong: finding $P=\dfrac{6}{4}$. Why it is wrong: the number of favourable outcomes cannot be greater than the number of possible outcomes. Right: $0\leq P\leq1$, so check the counting again.
-- **Counting too few outcomes in the sample space.** Wrong: for two draws with replacement from $4$ cards, thinking there are $4$ or $8$ outcomes. Why it is wrong: each draw has $4$ ways, so there are $4\cdot4=16$ pairs. Right: list the table of pairs before counting.
-- **Forgetting that theoretical probability needs equally likely outcomes.** Wrong: "tomorrow it either rains or it does not, so the probability of rain is $\dfrac12$". Why it is wrong: these two outcomes are not equally likely. Right: use $\dfrac kn$ only when the outcomes are equally likely; otherwise use experimental probability.
+- **Confusing frequency with relative frequency.** **Incorrect** saying "the mark $8$ makes up $6\%$ of the students" because the frequency is $6$. **Why?** $6$ is a number of students, and a percentage must be divided by the total $20$. **Correction** $\dfrac6{20}=30\%$.
+- **Missing a group or confusing the ends of a group.** **Incorrect** putting a height of $160$ cm in the group $[155, 160)$. **Why?** The half-open interval $[155, 160)$ does not contain $160$. **Correction** $160$ belongs to the group $[160, 165)$.
+- **A probability greater than $1$ or negative.** **Incorrect** finding $P=\dfrac{6}{4}$. **Why?** The number of favourable outcomes cannot be greater than the number of possible outcomes. **Correction** $0\leq P\leq1$, so check the counting again.
+- **Counting too few outcomes in the sample space.** **Incorrect** for two draws with replacement from $4$ cards, thinking there are $4$ or $8$ outcomes. **Why?** Each draw has $4$ ways, so there are $4\cdot4=16$ pairs. **Correction** List the table of pairs before counting.
+- **Forgetting that theoretical probability needs equally likely outcomes.** **Incorrect** "tomorrow it either rains or it does not, so the probability of rain is $\dfrac12$". **Why?** These two outcomes are not equally likely. **Correction** Use $\dfrac kn$ only when the outcomes are equally likely; otherwise use experimental probability.
 :::
 
 **Connections.** This lesson uses percentages, fractions and counting. The percentages and angles at the centre of a pie chart link to the circle geometry of an earlier topic. Statistics and probability will be extended in grades 10 and 11 with the mean, the standard deviation and the rules for calculating probabilities.
@@ -198,7 +198,7 @@ So the experimental probability is $0.48$, close to the theoretical probability 
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What should all the frequencies add up to?
 
 :::exercise
 The marks of $20$ students are given by this frequency table:

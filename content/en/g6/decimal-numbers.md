@@ -206,10 +206,10 @@ So in the evening the temperature on the mountain top is $0.3^\circ\text{C}$.
 :::
 
 :::warning Common mistakes
-- **Comparing negative decimals like positive ones.** Wrong: $-3.4>-3.25$ "because $3.4>3.25$". Why it is wrong: for negative numbers, the one with the larger number part is smaller. Right: $-3.4<-3.25$.
-- **Comparing by counting digits.** Wrong: $3.25>3.4$ "because $325>34$". Why it is wrong: compare place by place from left to right, starting with the whole-number part. Right: in the tenths place $2<4$, so $3.25<3.4$.
-- **Forgetting the sign when subtracting.** Wrong: $3.2-5.75=2.55$. Why it is wrong: the number subtracted is larger, so the difference must be negative. Right: $3.2-5.75=-2.55$.
-- **Putting the decimal point in the wrong place when dividing.** Wrong: $3.6:0.12=3$. Why it is wrong: the decimal point must move the same number of places in both numbers: $360:12$. Right: $3.6:0.12=30$.
+- **Comparing negative decimals like positive ones.** **Incorrect** $-3.4>-3.25$ "because $3.4>3.25$". **Why?** For negative numbers, the one with the larger number part is smaller. **Correction** $-3.4<-3.25$.
+- **Comparing by counting digits.** **Incorrect** $3.25>3.4$ "because $325>34$". **Why?** Compare place by place from left to right, starting with the whole-number part. **Correction** In the tenths place $2<4$, so $3.25<3.4$.
+- **Forgetting the sign when subtracting.** **Incorrect** $3.2-5.75=2.55$. **Why?** The number subtracted is larger, so the difference must be negative. **Correction** $3.2-5.75=-2.55$.
+- **Putting the decimal point in the wrong place when dividing.** **Incorrect** $3.6:0.12=3$. **Why?** The decimal point must move the same number of places in both numbers: $360:12$. **Correction** $3.6:0.12=30$.
 :::
 
 ## Key terms
@@ -237,7 +237,7 @@ The swimmer from the opening was $34.75-33.9=0.85$ seconds faster. As for $-2.4^
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What does the first denominator tell you about the decimal places?
 
 :::exercise
 Write these numbers as decimals: $\dfrac{-7}{10}$; $\dfrac{13}{100}$; $\dfrac{-2021}{1000}$; $\dfrac{3}{4}$.

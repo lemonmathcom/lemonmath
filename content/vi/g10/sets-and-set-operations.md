@@ -249,7 +249,7 @@ Trở lại lớp 10A: phép cộng $21+17$ vừa bằng sĩ số mà vẫn có 
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước, và với bài về khoảng, đoạn thì hãy vẽ trục số ra giấy; vẽ rồi mới viết ngoặc sẽ đỡ nhầm hơn nhiều. Sau đó hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Dấu sao ở tập số tự nhiên loại đi số nào?
 
 :::exercise
 Liệt kê các phần tử của mỗi tập hợp.

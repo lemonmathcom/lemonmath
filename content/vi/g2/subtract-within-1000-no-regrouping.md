@@ -138,8 +138,8 @@ Hàng đơn vị: $11-7=4$, hàng chục còn $1$. Hàng chục: $11-8=3$, hàng
 :::
 
 :::warning Những lỗi em hay gặp
-- **Lấy số bé trừ số lớn ở mỗi hàng.** Sai: $351-127=236$. Vì sao sai: ở hàng đơn vị em làm $7-1=6$, nhưng phải lấy số bị trừ trừ đi số trừ. Đúng: $351-127=224$.
-- **Quên bớt $1$ ở hàng bên trái.** Sai: $463-281=282$. Vì sao sai: đã đổi $1$ trăm thành $10$ chục nhưng vẫn lấy $4-2$ ở hàng trăm. Đúng: $463-281=182$.
+- **Lấy số bé trừ số lớn ở mỗi hàng.** **Dòng sai** $351-127=236$. **Vì sao?** ở hàng đơn vị em làm $7-1=6$, nhưng phải lấy số bị trừ trừ đi số trừ. **Sửa lại** $351-127=224$.
+- **Quên bớt $1$ ở hàng bên trái.** **Dòng sai** $463-281=282$. **Vì sao?** Đã đổi $1$ trăm thành $10$ chục nhưng vẫn lấy $4-2$ ở hàng trăm. **Sửa lại** $463-281=182$.
 - **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $234$". Đúng: "Đáp số: $234$ học sinh nữ".
 :::
 
@@ -170,7 +170,7 @@ Hàng đơn vị: $11-7=4$, hàng chục còn $1$. Hàng chục: $11-8=3$, hàng
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai chữ số hàng đơn vị đã thẳng cột chưa?
 
 :::exercise
 Đặt tính rồi tính: $786-354$.

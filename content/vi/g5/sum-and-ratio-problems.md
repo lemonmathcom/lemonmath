@@ -11,7 +11,7 @@ minutes: 25
 - Giải bài toán có lời văn thuộc hai dạng này và kiểm tra lại kết quả.
 :::
 
-An và Bình có tất cả $24$ viên bi. Số bi của An bằng $\dfrac{1}{3}$ số bi của Bình. Hỏi mỗi bạn có bao nhiêu viên bi?
+An và Bình có tổng cộng $24$ viên bi. Số bi của An bằng $\dfrac{1}{3}$ số bi của Bình. Hỏi mỗi bạn có bao nhiêu viên bi?
 
 Đề cho biết tổng và tỉ số của hai số. Bài này dạy em dùng sơ đồ đoạn thẳng để tìm từng số, rồi làm tiếp với bài toán cho biết hiệu và tỉ số.
 
@@ -97,8 +97,8 @@ Giá trị một phần là $36:9=4$ (học sinh). Số học sinh nam là $4\ti
 :::
 
 :::warning Những lỗi em hay gặp
-- **Chia tổng cho số phần của một số.** Sai: tổng $24$, tỉ số $\dfrac{1}{3}$, một phần là $24:3=8$. Vì sao sai: tổng số phần bằng nhau là $1+3=4$, không phải $3$. Đúng: $24:4=6$.
-- **Quên nhân với số phần.** Sai: tổng $80$, tỉ số $\dfrac{3}{5}$, số bé là $10$. Vì sao sai: số bé có $3$ phần, mỗi phần là $10$. Đúng: số bé là $10\times3=30$.
+- **Chia tổng cho số phần của một số.** **Dòng sai** tổng $24$, tỉ số $\dfrac{1}{3}$, một phần là $24:3=8$. **Vì sao?** Tổng số phần bằng nhau là $1+3=4$, không phải $3$. **Sửa lại** $24:4=6$.
+- **Quên nhân với số phần.** **Dòng sai** tổng $80$, tỉ số $\dfrac{3}{5}$, số bé là $10$. **Vì sao?** Số bé có $3$ phần, mỗi phần là $10$. **Sửa lại** Số bé là $10\times3=30$.
 :::
 
 ## Tìm hai số khi biết hiệu và tỉ số
@@ -176,7 +176,7 @@ Giá trị một phần là $28:4=7$. Tuổi con là $7\times1=7$ (tuổi). Tu�
 :::
 
 :::warning Những lỗi em hay gặp
-- **Dùng tổng số phần cho bài toán hiệu.** Sai: hiệu $12$, tỉ số $\dfrac{3}{5}$, một phần là $12:(3+5)=1{,}5$. Vì sao sai: hiệu ứng với hiệu số phần $5-3=2$, không phải tổng số phần. Đúng: $12:2=6$.
+- **Dùng tổng số phần cho bài toán hiệu.** **Dòng sai** hiệu $12$, tỉ số $\dfrac{3}{5}$, một phần là $12:(3+5)=1{,}5$. **Vì sao?** Hiệu ứng với hiệu số phần $5-3=2$, không phải tổng số phần. **Sửa lại** $12:2=6$.
 :::
 
 ## Thuật ngữ
@@ -204,7 +204,7 @@ Giá trị một phần là $28:4=7$. Tuổi con là $7\times1=7$ (tuổi). Tu�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Theo tỉ số, tổng của hai số ứng với bao nhiêu phần bằng nhau?
 
 :::exercise
 Tổng của hai số là $56$. Tỉ số của hai số là $\dfrac{3}{4}$. Tìm hai số đó.

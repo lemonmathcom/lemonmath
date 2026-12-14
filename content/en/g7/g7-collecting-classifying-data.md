@@ -287,10 +287,10 @@ So a) the percentages are $35\%$; $25\%$; $20\%$; $15\%$; $5\%$ and the angles a
 :::
 
 :::warning Common mistakes
-- **Percentages that do not add up to $100\%$.** Wrong: writing $35\%$; $25\%$; $20\%$; $15\%$; $10\%$ on one chart (that is $105\%$). Why it is wrong: the sectors must fit together to make exactly one circle. Right: always add them up to check they make $100\%$ (after rounding the total may be slightly off, for example $99.9\%$).
-- **Using the percentage as the angle.** Wrong: drawing a $25\%$ group with an angle of $25^\circ$. Why it is wrong: the whole circle is $360^\circ$, not $100^\circ$. Right: the angle is $25\cdot3.6^\circ=90^\circ$.
-- **Dividing by the largest group instead of the total.** Wrong: the share of the bicycle group is $12:16=75\%$. Why it is wrong: the whole circle is all $40$ pupils. Right: $12:40=30\%$.
-- **Letting each pupil choose several answers, then dividing by the number of pupils.** Wrong: the shares add up to more than $100\%$ (see exercise 9). Why it is wrong: a pie chart only works when every item is in exactly one group. Right: divide by the total number of choices.
+- **Percentages that do not add up to $100\%$.** **Incorrect** writing $35\%$; $25\%$; $20\%$; $15\%$; $10\%$ on one chart (that is $105\%$). **Why?** The sectors must fit together to make exactly one circle. **Correction** Always add them up to check they make $100\%$ (after rounding the total may be slightly off, for example $99.9\%$).
+- **Using the percentage as the angle.** **Incorrect** drawing a $25\%$ group with an angle of $25^\circ$. **Why?** The whole circle is $360^\circ$, not $100^\circ$. **Correction** The angle is $25\cdot3.6^\circ=90^\circ$.
+- **Dividing by the largest group instead of the total.** **Incorrect** the share of the bicycle group is $12:16=75\%$. **Why?** The whole circle is all $40$ pupils. **Correction** $12:40=30\%$.
+- **Letting each pupil choose several answers, then dividing by the number of pupils.** **Incorrect** the shares add up to more than $100\%$ (see exercise 9). **Why?** a pie chart only works when every item is in exactly one group. **Correction** Divide by the total number of choices.
 - **Forgetting to ask who was surveyed.** However neat the chart, it cannot rescue data that is not representative.
 :::
 
@@ -323,7 +323,7 @@ Back to the form teacher's question: the motorbike sector of Class 7A has an ang
 
 ## Practice
 
-Each exercise gives what you need and hints step by step. Try it yourself first, then open the solution.
+**A question to start with.** Does the entry describe a category or measure a quantity?
 
 :::exercise
 Is each of the following qualitative or quantitative data?

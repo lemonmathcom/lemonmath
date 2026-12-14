@@ -49,7 +49,7 @@ For triangle $ABC$ with $D$ the midpoint of $AB$ and $E$ the midpoint of $AC$, w
 $$DE\parallel BC\qquad\text{and}\qquad DE=\frac12BC.$$
 :::
 
-Why? Since $D$ and $E$ are the midpoints of $AB$ and $AC$, $\dfrac{AD}{AB}=\dfrac{AE}{AC}=\dfrac12$. By the converse of the intercept theorem, $DE\parallel BC$.
+Why? Since $D$ and $E$ are midpoints of $AB$ and $AC$, $\dfrac{AD}{AB}=\dfrac{AE}{AC}=\dfrac12$. The converse of the intercept theorem confirms $DE\parallel BC$.
 
 To find $DE$, draw through $E$ the line parallel to $AB$, meeting $BC$ at $F$. In triangle $ABC$, $EF\parallel AB$, so by the intercept theorem $\dfrac{CF}{CB}=\dfrac{CE}{CA}=\dfrac12$. Hence $F$ is the midpoint of $BC$ and $BF=\dfrac12BC$. Quadrilateral $DEFB$ has $DE\parallel BF$ and $EF\parallel DB$, so it is a parallelogram, and therefore $DE=BF=\dfrac12BC$.
 
@@ -134,10 +134,10 @@ So the distance $AB$ is $37$ m.
 :::
 
 :::warning Common mistakes
-- **Joining any two points on two sides.** Wrong: for any $D\in AB$ and $E\in AC$, $DE\parallel BC$ and $DE=\dfrac12BC$. Why it is wrong: the property holds only when $D$ and $E$ are midpoints. Right: first check that $D$ and $E$ are the midpoints of the two sides.
-- **Forgetting the half.** Wrong: $DE=BC$ or $DE=2BC$. Why it is wrong: a midsegment is half the third side, so it is shorter than that side. Right: $DE=\dfrac12BC$, or $BC=2DE$.
-- **Confusing a midsegment with a median.** Wrong: the segment joining the vertex $A$ to the midpoint $M$ of $BC$ is a midsegment. Why it is wrong: $AM$ joins a vertex to the midpoint of the opposite side, which is a median, and it is parallel to no side. Right: a midsegment joins the midpoints of two sides.
-- **Choosing the wrong parallel side.** Wrong: $DE$ is the midsegment corresponding to $BC$, so $DE\parallel AB$. Why it is wrong: $DE$ is parallel only to the side it does not meet, which is $BC$. Right: $DE\parallel BC$ and $DE=\dfrac12BC$.
+- **Joining any two points on two sides.** **Incorrect** for any $D\in AB$ and $E\in AC$, $DE\parallel BC$ and $DE=\dfrac12BC$. **Why?** The property holds only when $D$ and $E$ are midpoints. **Correction** First check that $D$ and $E$ are the midpoints of the two sides.
+- **Forgetting the half.** **Incorrect** $DE=BC$ or $DE=2BC$. **Why?** a midsegment is half the third side, so it is shorter than that side. **Correction** $DE=\dfrac12BC$, or $BC=2DE$.
+- **Confusing a midsegment with a median.** **Incorrect** the segment joining the vertex $A$ to the midpoint $M$ of $BC$ is a midsegment. **Why?** $AM$ joins a vertex to the midpoint of the opposite side, which is a median, and it is parallel to no side. **Correction** a midsegment joins the midpoints of two sides.
+- **Choosing the wrong parallel side.** **Incorrect** $DE$ is the midsegment corresponding to $BC$, so $DE\parallel AB$. **Why?** $DE$ is parallel only to the side it does not meet, which is $BC$. **Correction** $DE\parallel BC$ and $DE=\dfrac12BC$.
 :::
 
 **Connection.** The midsegment is a direct consequence of the intercept theorem and its converse from the previous lesson, and its proof also uses a parallelogram. With parallelograms, rectangles and rhombuses, midsegments help us prove many properties of the quadrilateral formed by the midpoints of the sides.
@@ -166,7 +166,7 @@ So the distance $AB$ is $37$ m.
 
 ## Practice
 
-Each exercise has the key facts and a hint on the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which side is parallel to the segment joining the two midpoints?
 
 :::exercise
 Triangle $ABC$ has $BC=18$ cm. Let $D$ and $E$ be the midpoints of $AB$ and $AC$. Find $DE$.

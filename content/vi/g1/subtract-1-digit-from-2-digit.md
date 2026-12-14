@@ -82,9 +82,9 @@ Vậy trên xe còn lại $33$ người.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên hàng chục.** Sai: $27-4=3$. Vì sao sai: em mới tính $7-4$ mà quên mất $2$ chục. Đúng: $27-4=23$.
-- **Nhầm phép trừ với phép cộng.** Sai: $27-4=31$. Vì sao sai: em đã làm phép cộng $27+4$. Đúng: "còn lại" nghĩa là bớt đi, nên $27-4=23$.
-- **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $33$". Vì sao sai: con số một mình chưa cho biết ta đang đếm gì. Đúng: "Đáp số: $33$ người".
+- **Quên hàng chục.** **Dòng sai** $27-4=3$. **Vì sao?** Em mới tính $7-4$ mà quên mất $2$ chục. **Sửa lại** $27-4=23$.
+- **Nhầm phép trừ với phép cộng.** **Dòng sai** $27-4=31$. **Vì sao?** Em đã làm phép cộng $27+4$. **Sửa lại** "còn lại" nghĩa là bớt đi, nên $27-4=23$.
+- **Bài toán có lời văn quên đơn vị.** **Dòng sai** "Đáp số: $33$". **Vì sao?** Con số một mình chưa cho biết ta đang đếm gì. **Sửa lại** "Đáp số: $33$ người".
 Chỗ này nhiều bạn hay nhầm, em đừng lo. Làm xong, em thử lại bằng phép cộng là biết ngay.
 :::
 
@@ -110,7 +110,7 @@ Câu hỏi về những viên bi của Nam, giờ em trả lời được mà kh
 
 ## Luyện tập
 
-Mỗi bài đều có phần cần nhớ và một gợi ý để em bắt đầu. Em thử tự làm trước đã. Làm chậm cũng không sao. Khi xong hoặc khi bí, em hãy bấm xem lời giải.
+**Gợi ý cho bài đầu.** Tám đơn vị bớt năm đơn vị còn mấy đơn vị?
 
 :::exercise
 Tính $38-5$.

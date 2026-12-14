@@ -212,7 +212,7 @@ The trolley at the start has its answer: pulling at $60^\circ$, the work is only
 
 ## Practice
 
-Each exercise comes with the ideas you need and a few steps to get going. Have a go on your own first, and do not worry about mistakes; comparing with the solution afterwards shows you how much you have understood.
+**A question to start with.** Besides the two lengths, which angle do you need?
 
 :::exercise
 Find $\vec{a}\cdot\vec{b}$ in two cases: (a) $|\vec{a}|=5$, $|\vec{b}|=2$, $(\vec{a}, \vec{b})=60^\circ$; (b) $|\vec{a}|=4$, $|\vec{b}|=3$, $(\vec{a}, \vec{b})=150^\circ$.

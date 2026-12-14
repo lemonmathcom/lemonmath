@@ -144,6 +144,8 @@ When in doubt, ask: which quantity is the question after, and have I reached it?
 
 ## Similar exercises
 
+**A question to start with.** What would a month with no calls cost?
+
 :::exercise
 A phone plan costs $15$ dollars per month plus $0.10$ dollars per minute of calls. Write a model for the monthly cost $C$ for $m$ minutes, and find the cost for $250$ minutes.
 

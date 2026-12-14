@@ -13,7 +13,7 @@ minutes: 25
 
 Giả sử cô giáo hỏi $40$ bạn lớp 11 mất bao nhiêu phút để đi từ nhà đến trường. Kết quả là $40$ số, mỗi số là một số nguyên phút. Ta muốn nói được những câu như "đa số các bạn đi khoảng $10$ đến $20$ phút" hoặc "có bao nhiêu bạn đi chưa đến $20$ phút".
 
-Nhìn $40$ số rời rạc rất khó rút ra những kết luận như vậy. Làm cách nào để tóm tắt chúng thành một bảng gọn mà vẫn còn giữ được thông tin chính?
+Bạn khó rút ra kết luận khi nhìn $40$ số liệu rời rạc. Làm cách nào để tóm tắt chúng thành một bảng gọn gàng nhưng vẫn giữ nguyên các thông tin trọng tâm?
 
 ## Ghép nhóm số liệu
 
@@ -197,10 +197,10 @@ Vậy tỉ lệ học sinh tự học từ $2$ giờ trở lên ở hai lớp b�
 **Kết nối.** Ở lớp 10 ta tính số trung bình, trung vị, tứ phân vị và mốt từ số liệu gốc. Khi chỉ có bảng ghép nhóm, ta không có số liệu gốc, nên ở bài sau ta dùng giá trị đại diện và tần số tích luỹ để ước lượng các số đó. Chẳng hạn, với các giá trị đại diện $5, 15, 25, 35, 45$ ta ước lượng thời gian đi học trung bình là $\dfrac{5\cdot6+15\cdot14+25\cdot12+35\cdot6+45\cdot2}{40}=21$ phút, gần với $20{,}575$ phút tính từ $40$ số liệu gốc.
 
 :::warning Những sai lầm thường gặp
-- **Chia nhóm chồng lấn hoặc bỏ trống.** Sai: các nhóm $[10; 20]$ và $[20; 30]$. Vì sao sai: số liệu bằng $20$ thuộc cả hai nhóm nên bị đếm hai lần. Đúng: dùng các nửa khoảng $[10; 20)$, $[20; 30)$.
-- **Nhầm tần số với tần số tương đối.** Sai: nhóm có $14$ bạn trong $40$ bạn chiếm $14\%$. Vì sao sai: $14$ là số bạn, không phải phần trăm. Đúng: $\dfrac{14}{40}\cdot100\%=35\%$.
-- **Nhầm tần số tích luỹ với tần số của nhóm.** Sai: tần số tích luỹ của nhóm $[20; 30)$ là $12$. Vì sao sai: $12$ chỉ là tần số của chính nhóm này, chưa cộng các nhóm đứng trước. Đúng: $6+14+12=32$.
-- **Coi mọi số liệu trong nhóm bằng giá trị đại diện.** Sai: $12$ bạn của nhóm $[20; 30)$ đều đi đúng $25$ phút. Vì sao sai: trong nhóm có bạn đi $20$ phút, có bạn đi $29$ phút. Đúng: giá trị đại diện chỉ là một con số tiêu biểu để ước lượng.
+- **Chia nhóm chồng lấn hoặc bỏ trống.** **Dòng sai** các nhóm $[10; 20]$ và $[20; 30]$. **Vì sao?** Số liệu bằng $20$ thuộc cả hai nhóm nên bị đếm hai lần. **Sửa lại** Dùng các nửa khoảng $[10; 20)$, $[20; 30)$.
+- **Nhầm tần số với tần số tương đối.** **Dòng sai** nhóm có $14$ bạn trong $40$ bạn chiếm $14\%$. **Vì sao?** $14$ là số bạn, không phải phần trăm. **Sửa lại** $\dfrac{14}{40}\cdot100\%=35\%$.
+- **Nhầm tần số tích luỹ với tần số của nhóm.** **Dòng sai** tần số tích luỹ của nhóm $[20; 30)$ là $12$. **Vì sao?** $12$ chỉ là tần số của chính nhóm này, chưa cộng các nhóm đứng trước. **Sửa lại** $6+14+12=32$.
+- **Coi mọi số liệu trong nhóm bằng giá trị đại diện.** **Dòng sai** $12$ bạn của nhóm $[20; 30)$ đều đi đúng $25$ phút. **Vì sao?** Trong nhóm có bạn đi $20$ phút, có bạn đi $29$ phút. **Sửa lại** Giá trị đại diện chỉ là một con số tiêu biểu để ước lượng.
 :::
 
 ## Thuật ngữ
@@ -230,7 +230,7 @@ Vậy tỉ lệ học sinh tự học từ $2$ giờ trở lên ở hai lớp b�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Số đo nào nhỏ nhất trong danh sách?
 
 :::exercise
 Chiều cao (cm) của $20$ bạn: $152, 158, 161, 165, 149, 170, 155, 162, 168, 157, 160, 173, 154, 163, 166, 159, 151, 164, 169, 156$. Lập bảng tần số ghép nhóm với các nhóm $[145; 150)$, $[150; 155)$, $[155; 160)$, $[160; 165)$, $[165; 170)$, $[170; 175)$.

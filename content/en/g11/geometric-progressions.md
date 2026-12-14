@@ -145,10 +145,10 @@ So after $6$ rounds $364$ people have shared, and after $7$ rounds the total fir
 **Connections.** A geometric progression is a sequence given by the recurrence relation $u_{n+1}=u_nq$ from the lesson on sequences, and it has both a formula for the general term and a formula for the sum, as arithmetic progressions do. It is the discrete version of an exponential function: $u_n=\dfrac{u_1}{q}\cdot q^n$ is an exponential function of $n$. When $|q|<1$ the terms shrink towards $0$ and the sum $S_n$ approaches a definite value; this idea leads to the limit of a sequence in later lessons.
 
 :::warning Common mistakes
-- **Using the exponent $n$ instead of $n-1$.** Wrong: $u_n=u_1q^n$. Why it is wrong: for $n=1$ the formula gives $u_1q$, not $u_1$. Right: $u_n=u_1q^{n-1}$.
-- **Checking only the first two terms and concluding that it is a geometric progression.** Wrong: $1, 2, 4, 9$ is a geometric progression because $\dfrac21=\dfrac42=2$. Why it is wrong: the next quotient is $\dfrac94\ne2$. Right: check that $\dfrac{u_{k+1}}{u_k}$ is the same for every $k$.
-- **Using the sum formula when $q=1$.** Wrong: $5+5+5+5=\dfrac{5\left(1-1^4\right)}{1-1}$. Why it is wrong: the denominator is $0$, so it cannot be evaluated. Right: for $q=1$, $S_n=nu_1=4\cdot5=20$.
-- **Multiplying by $0.06$ instead of $1.06$ for interest.** Wrong: after one year the amount is $100\cdot0.06=6$ million dong. Why it is wrong: $0.06$ is only the interest, without the capital. Right: the amount after one year is $100\cdot1.06=106$ million dong.
+- **Using the exponent $n$ instead of $n-1$.** **Incorrect** $u_n=u_1q^n$. **Why?** For $n=1$ the formula gives $u_1q$, not $u_1$. **Correction** $u_n=u_1q^{n-1}$.
+- **Checking only the first two terms and concluding that it is a geometric progression.** **Incorrect** $1, 2, 4, 9$ is a geometric progression because $\dfrac21=\dfrac42=2$. **Why?** The next quotient is $\dfrac94\ne2$. **Correction** Check that $\dfrac{u_{k+1}}{u_k}$ is the same for every $k$.
+- **Using the sum formula when $q=1$.** **Incorrect** $5+5+5+5=\dfrac{5\left(1-1^4\right)}{1-1}$. **Why?** The denominator is $0$, so it cannot be evaluated. **Correction** For $q=1$, $S_n=nu_1=4\cdot5=20$.
+- **Multiplying by $0.06$ instead of $1.06$ for interest.** **Incorrect** after one year the amount is $100\cdot0.06=6$ million dong. **Why?** $0.06$ is only the interest, without the capital. **Correction** The amount after one year is $100\cdot1.06=106$ million dong.
 :::
 
 ## Key terms
@@ -176,7 +176,7 @@ So after $6$ rounds $364$ people have shared, and after $7$ rounds the total fir
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which factors cancel in the ratio of consecutive terms?
 
 :::exercise
 Prove that the sequence $(u_n)$ with $u_n=5\cdot(-2)^n$ is a geometric progression. Find $u_1$ and the common ratio.

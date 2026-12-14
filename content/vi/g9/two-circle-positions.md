@@ -133,7 +133,7 @@ Quay lại hai trạm phát sóng: chỉ cần so khoảng cách giữa hai tâm
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn hãy tự làm trước, rồi mới bấm xem lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Khoảng cách hai tâm so với tổng và hiệu tuyệt đối hai bán kính thế nào?
 
 :::exercise
 Cho hai đường tròn $(O; 6\text{ cm})$ và $(O'; 4\text{ cm})$. Xác định vị trí tương đối của hai đường tròn trong mỗi trường hợp sau:

@@ -1,23 +1,23 @@
 ---
-title: Con sợ môn Toán: hiểu đúng và giúp con vượt qua
-seotitle: Con sợ học Toán phải làm sao? Hiểu về lo âu Toán học | Lemonmath
-description: Lo âu Toán học có thể xuất hiện từ lớp 1 và làm cả học sinh giỏi học kém đi. Dấu hiệu nhận biết, nguyên nhân và 7 cách bố mẹ giúp con bớt sợ Toán.
+title: Khi con nói “Con ghét Toán”
+seotitle: Khi con nói “Con ghét Toán” | Lemonmath
+description: Hỏi con về một giờ học cụ thể, nhận biết lúc con lo và thử bảy cách giúp con quay lại bài Toán.
 slug: con-so-mon-toan
 order: 5
 date: 2026-12-13
 ---
 
-“Con ghét Toán.” “Con dốt Toán lắm.” Khi con nói những câu này, rất có thể đằng sau không phải là lười hay kém, mà là **sợ**. Các nhà nghiên cứu gọi đó là *lo âu Toán học* (math anxiety): cảm giác căng thẳng, hồi hộp khi phải làm Toán, đến mức đầu óc như “đóng băng”.
+“Con ghét Toán.” Nghe vậy, bạn có thể hỏi “Hôm nay giờ Toán của con thế nào?” Nếu con kể đến một bài cụ thể, hãy để con kể hết. Có khi điều con muốn nói nằm ở lúc bị gọi lên bảng, có khi ở một dòng con đọc mãi chưa hiểu.
 
-## Lo âu Toán học xuất hiện sớm hơn bố mẹ nghĩ
+## Lo âu về Toán có thể xuất hiện từ lúc nào?
 
-Nghiên cứu của Ramirez và cộng sự (Đại học Chicago, công bố năm 2012 trên *Journal of Cognition and Development*) với 88 học sinh lớp 1 và 66 học sinh lớp 2 cho thấy lo âu Toán học đã có từ những năm đầu tiểu học. Điều bất ngờ: người bị ảnh hưởng nặng nhất lại là **những em học tốt nhất**. Các em giỏi thường dùng trí nhớ làm việc (vùng “nháp trong đầu”) để giải theo cách nhanh; khi lo lắng chiếm chỗ vùng nháp đó, các em bị tụt lại gần nửa năm học so với bạn ít lo âu.
+Trong nghiên cứu với 154 học sinh lớp 1 và lớp 2, Ramirez và cộng sự (2013) ghi nhận ở những em có trí nhớ làm việc cao hơn, mức lo âu về Toán cao hơn đi cùng kết quả Toán thấp hơn. Trí nhớ làm việc là khả năng tạm giữ và dùng thông tin, chẳng hạn giữ trong đầu số nhớ khi cộng nhẩm. Chỉ một câu “Con ghét Toán” chưa cho mình biết chuyện gì đã xảy ra với con.
 
-Vì vậy, một đứa trẻ điểm cao vẫn có thể đang sợ Toán, và nỗi sợ sẽ lớn dần nếu không được nhận ra.
+Khi sự căng thẳng gắn với việc làm Toán, các nhà nghiên cứu gọi đó là lo âu về Toán. Những biểu hiện dưới đây có thể có nhiều nguyên nhân. Hãy để ý xem chúng xuất hiện khi nào.
 
 ## Dấu hiệu nhận biết
 
-- Đau bụng, kêu mệt trước giờ Toán hoặc hôm có bài kiểm tra.
+- Kêu mệt hoặc đau bụng trước giờ học Toán hoặc ngày kiểm tra.
 - Làm bài ở nhà được, vào bài kiểm tra thì “quên sạch”.
 - Né tránh: trì hoãn làm bài tập Toán, làm môn khác trước.
 - Nói những câu như “con không có đầu óc Toán”, “làm gì cũng sai”.
@@ -25,27 +25,27 @@ Vì vậy, một đứa trẻ điểm cao vẫn có thể đang sợ Toán, và 
 
 ## Nỗi sợ đến từ đâu?
 
-Có nhiều nguyên nhân: áp lực điểm số, bị chê trước lớp, học hổng lâu ngày… và cả **từ chính người lớn**. Maloney và cộng sự (2015) theo dõi 438 học sinh lớp 1, lớp 2: con của những bố mẹ hay lo lắng về Toán học được ít hơn trong năm và dễ lo âu Toán hơn, khi bố mẹ thường xuyên kèm bài Toán. Trẻ “bắt” được cảm xúc của bố mẹ qua giọng nói, nét mặt, câu nói “Toán khó lắm”.
+Con có thể ngại bị chê trước lớp hoặc chưa hiểu một bước từ bài hôm qua. Cũng nên để ý xem lúc hai người ngồi học với nhau có điều gì làm con căng thẳng. Maloney và cộng sự (2015) theo dõi 438 học sinh lớp 1 và 2. Ở những gia đình thường xuyên kèm bài Toán, mức lo âu về Toán của bố mẹ cao hơn đi cùng mức tiến bộ ít hơn và mức lo cao hơn ở con.
 
 ## 7 cách giúp con bớt sợ Toán
 
-**1. Gọi tên cảm xúc, không chê bai.** “Mẹ thấy con lo khi làm Toán. Nhiều người cũng thấy vậy, và có cách để đỡ hơn.” Được thừa nhận, nỗi sợ đã nhẹ đi một nửa.
+**1. Để con kể.** Nếu con bảo “Con lo mai lại bị gọi lên bảng”, bạn có thể hỏi “Lúc lên bảng, con thấy khó nhất việc gì?” Rồi chờ con trả lời.
 
-**2. Bỏ câu “Mẹ cũng dốt Toán”.** Thay bằng “Toán có lúc khó, nhưng luyện thì sẽ giỏi lên”. Khả năng Toán không cố định, nó lớn lên nhờ luyện tập.
+**2. Nói về chỗ mình từng vướng.** “Hồi trước mẹ cũng hay quên số nhớ. Mẹ viết nó nhỏ ở phía trên cho dễ nhìn.” Chỉ kể nếu đó là trải nghiệm của bạn.
 
-**3. Coi lỗi sai là thông tin.** Khi con sai, hỏi “Mình học được gì từ lỗi này?”. Lemonmath có mục **Những lỗi hay gặp** trong mỗi bài để con thấy ai cũng từng sai như vậy.
+**3. Tìm dòng đầu tiên cần sửa.** Cùng con so bài làm với ví dụ mẫu. “Đến dòng này mình vẫn giống nhau. Sang dòng sau có gì khác?”
 
-**4. Bắt đầu bằng bài dễ.** Cho con làm vài câu chắc chắn đúng trước, rồi mới đến câu khó hơn. Cảm giác “mình làm được” là liều thuốc tốt nhất. Công cụ [Luyện toán](/vi/tien-ich/luyen-toan/) cho chọn mức Nhận biết để khởi động.
+**4. Chọn câu quen thuộc.** Mở [Luyện toán](/vi/tien-ich/luyen-toan/), chọn mức Nhận biết và để con chọn một câu muốn thử.
 
-**5. Đưa Toán vào chuyện vui.** Berkowitz và cộng sự (2015) cho 587 học sinh lớp 1 cùng bố mẹ đọc những câu chuyện có bài Toán ngắn trên một ứng dụng. Các em dùng thường xuyên tiến bộ nhiều hơn nhóm đối chứng gần **ba tháng học**, và hiệu quả đặc biệt rõ với con của những bố mẹ ngại Toán. Đi chợ, nấu ăn, chơi cờ đều là cơ hội (xem [trò chơi Toán tại nhà](/vi/phu-huynh/tro-choi-toan-tai-nha/)).
+**5. Thử chơi cùng nhau.** Berkowitz và cộng sự (2015) nghiên cứu việc bố mẹ đọc truyện có câu đố Toán với con lớp 1 qua một ứng dụng. Ở nhà, bạn có thể thử một [trò chơi Toán](/vi/phu-huynh/tro-choi-toan-tai-nha/) rồi để con đổi luật hoặc đổi vai.
 
-**6. Giảm áp lực thời gian khi con chưa vững.** Luyện tập không bấm giờ cho đến khi con chắc chắn. Trước bài kiểm tra, dạy con hít thở chậm vài lần và làm câu dễ trước.
+**6. Cất đồng hồ đi một lúc.** Khi con đang học cách làm, thử để con giải một câu mà không bấm giờ. Sau đó nhờ con chỉ lại bước mất nhiều thời gian nhất.
 
-**7. Với con lớn hơn: viết ra nỗi lo.** Ramirez và Beilock (2011) cho học sinh lớp 9 viết về điều mình lo lắng trong 10 phút ngay trước bài thi cuối kì. Những em hay lo âu được viết làm bài tốt ngang các bạn ít lo âu, còn những em hay lo âu không viết thì điểm thấp hơn rõ. Bố mẹ có thể gợi ý con lớn thử: “Con viết ra giấy điều con lo nhất nhé, rồi mình bắt đầu.”
+**7. Cho con lớn thử viết.** Trong nghiên cứu của Ramirez và Beilock (2011), học sinh lớp 9 có 10 phút viết về điều mình lo trước bài thi. Nếu con muốn thử, hãy để con tự quyết định có chia sẻ điều đã viết hay không.
 
 ## Khi nào cần thêm trợ giúp?
 
-Nếu nỗi sợ khiến con mất ngủ, đau bụng thường xuyên, khóc nhiều hoặc không muốn đến trường, hãy trao đổi với giáo viên chủ nhiệm và chuyên viên tư vấn tâm lí học đường. Đó không phải là chuyện “yếu đuối”, và được hỗ trợ sớm giúp con nhẹ nhõm hơn rất nhiều.
+Nếu con thường xuyên đau bụng, mất ngủ, khóc nhiều hoặc ngại đến trường, hãy trao đổi với giáo viên chủ nhiệm và chuyên viên tư vấn tâm lí học đường. Kể lại những gì bạn quan sát được và hỏi thầy cô xem ở lớp con gặp khó khăn vào lúc nào.
 
 ## Nguồn tham khảo
 

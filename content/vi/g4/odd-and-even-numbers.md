@@ -98,9 +98,9 @@ Số thứ $10$ trong dãy là $20$. Vậy nhà thứ $10$ có số $20$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhìn chữ số ở giữa.** Sai: "$1\,250$ là số lẻ vì có chữ số $5$". Vì sao sai: chỉ chữ số tận cùng mới quyết định. Đúng: $1\,250$ tận cùng $0$ nên là số chẵn.
-- **Nhìn chữ số đầu tiên.** Sai: "$8\,371$ là số chẵn vì bắt đầu bằng $8$". Vì sao sai: chỉ xem chữ số hàng đơn vị. Đúng: $8\,371$ tận cùng $1$ nên là số lẻ.
-- **Hai số lẻ liên tiếp hơn kém $1$.** Sai: sau $7$ là $8$. Vì sao sai: $8$ là số chẵn. Đúng: sau $7$ là $9$.
+- **Nhìn chữ số ở giữa.** **Dòng sai** "$1\,250$ là số lẻ vì có chữ số $5$". **Vì sao?** Chỉ chữ số tận cùng mới quyết định. **Sửa lại** $1\,250$ tận cùng $0$ nên là số chẵn.
+- **Nhìn chữ số đầu tiên.** **Dòng sai** "$8\,371$ là số chẵn vì bắt đầu bằng $8$". **Vì sao?** Chỉ xem chữ số hàng đơn vị. **Sửa lại** $8\,371$ tận cùng $1$ nên là số lẻ.
+- **Hai số lẻ liên tiếp hơn kém $1$.** **Dòng sai** sau $7$ là $8$. **Vì sao?** $8$ là số chẵn. **Sửa lại** Sau $7$ là $9$.
 Đừng lo nếu em từng nhầm ở đây. Em cứ nhớ chỉ nhìn hàng đơn vị là tránh được các lỗi này.
 :::
 
@@ -127,7 +127,7 @@ Vậy hai lớp ở đầu bài khác nhau ở số dư: lớp xếp đủ cặp
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và một gợi ý để em bắt đầu. Em cứ thử tự làm trước, chưa ra thì mở gợi ý, cuối cùng mới xem lời giải.
+**Gợi ý cho bài đầu.** Chỉ nhìn một chữ số, em có thể biết số chẵn hay lẻ không?
 
 :::exercise
 Trong các số $7\,482$; $6\,135$; $20\,508$; $9\,999$, những số nào là số chẵn?

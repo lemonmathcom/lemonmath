@@ -3,6 +3,10 @@ title: Mô phỏng xác suất trực tuyến: tung đồng xu, gieo xúc xắc,
 description: Mô phỏng tung đồng xu, gieo xúc xắc, rút bóng hoặc quay vòng quay tới 10 000 lần. Dùng bảng tần số và biểu đồ để so sánh kết quả với xác suất lí thuyết.
 ---
 
+## Thử một ví dụ
+
+Tung đồng xu cân đối mười lần có nhất thiết được năm lần ngửa không? Ghi dự đoán của em rồi thử vài lượt, mỗi lượt mười lần. Hai lượt liên tiếp có cho cùng số lần ngửa không?
+
 ## Cách dùng
 
 1. Chọn thí nghiệm ở hàng nút trên cùng: tung đồng xu, gieo một xúc xắc, gieo hai xúc xắc, rút bóng từ hộp hoặc vòng quay.

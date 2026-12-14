@@ -118,6 +118,8 @@ Vậy cây gồm $AC$, $CD$, $AB$, $DE$ với tổng trọng số $2+3+4+6=15$, 
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Muốn tìm phần tử trên cùng bên trái, bạn ghép hàng nào với cột nào?
+
 :::exercise
 Tính $AB$ với $A=\begin{pmatrix}1&2\\3&0\end{pmatrix}$ và $B=\begin{pmatrix}4&1\\-1&2\end{pmatrix}$.
 

@@ -158,11 +158,11 @@ point: (0, 0) "O" below-right
 :::
 
 :::warning Lỗi hay gặp
-- **Quên điều kiện $a\neq0$ hoặc nhầm hướng mở.** Sai: cho rằng $y=-x^2$ mở lên trên. Vì sao sai: khi $a<0$ thì $y\leq0$ với mọi $x$. Đúng: $a<0$ thì parabol mở xuống dưới.
-- **Lập sai phương trình hoành độ giao điểm.** Sai: với $y=x^2$ và $y=2x+3$ viết $x^2-2x+3=0$. Vì sao sai: chuyển $2x+3$ sang vế trái phải đổi dấu cả hai số hạng. Đúng: $x^2-2x-3=0$.
-- **Chỉ tìm hoành độ mà không tìm tung độ.** Sai: kết luận giao điểm là $x=-1$ và $x=3$. Vì sao sai: giao điểm là một điểm có hai toạ độ. Đúng: thay vào hàm số để được $(-1;1)$ và $(3;9)$.
-- **Nhầm "tiếp xúc" với "không giao".** Sai: $\Delta=0$ nghĩa là $(d)$ và $(P)$ không có điểm chung. Vì sao sai: nghiệm kép cho đúng một điểm chung. Đúng: $\Delta=0$ thì $(d)$ tiếp xúc với $(P)$; $\Delta<0$ mới không có điểm chung.
-- **Tính $y$ sai dấu.** Sai: với $y=-\dfrac12x^2$ và $x=-4$ viết $y=\dfrac12\cdot(-4)^2=8$. Vì sao sai: bỏ mất dấu của hệ số $a$. Đúng: $y=-\dfrac12\cdot16=-8$.
+- **Quên điều kiện $a\neq0$ hoặc nhầm hướng mở.** **Dòng sai** cho rằng $y=-x^2$ mở lên trên. **Vì sao?** Khi $a<0$ thì $y\leq0$ với mọi $x$. **Sửa lại** $a<0$ thì parabol mở xuống dưới.
+- **Lập sai phương trình hoành độ giao điểm.** **Dòng sai** với $y=x^2$ và $y=2x+3$ viết $x^2-2x+3=0$. **Vì sao?** Chuyển $2x+3$ sang vế trái phải đổi dấu cả hai số hạng. **Sửa lại** $x^2-2x-3=0$.
+- **Chỉ tìm hoành độ mà không tìm tung độ.** **Dòng sai** kết luận giao điểm là $x=-1$ và $x=3$. **Vì sao?** Giao điểm là một điểm có hai toạ độ. **Sửa lại** Thay vào hàm số để được $(-1;1)$ và $(3;9)$.
+- **Nhầm "tiếp xúc" với "không giao".** **Dòng sai** $\Delta=0$ nghĩa là $(d)$ và $(P)$ không có điểm chung. **Vì sao?** Nghiệm kép cho đúng một điểm chung. **Sửa lại** $\Delta=0$ thì $(d)$ tiếp xúc với $(P)$; $\Delta<0$ mới không có điểm chung.
+- **Tính $y$ sai dấu.** **Dòng sai** với $y=-\dfrac12x^2$ và $x=-4$ viết $y=\dfrac12\cdot(-4)^2=8$. **Vì sao?** Bỏ mất dấu của hệ số $a$. **Sửa lại** $y=-\dfrac12\cdot16=-8$.
 :::
 
 **Kết nối.** Bài này dùng phương trình bậc hai và định lí Viète để tìm hoành độ giao điểm, hệ phương trình để xác định đường thẳng, và công thức diện tích tam giác. Đồ thị cho ta một cách nhìn bằng hình ảnh của chính các phương trình đó: số nghiệm của phương trình là số giao điểm.
@@ -192,7 +192,7 @@ point: (0, 0) "O" below-right
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý bước đầu. Hãy tự làm trước rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Muốn kiểm tra một điểm thuộc parabol, em thay tọa độ nào vào công thức trước?
 
 :::exercise
 Cho parabol $(P)\colon y=-\dfrac12x^2$. Điểm nào trong các điểm $A(2;-2)$, $B(-4;-8)$, $C(2;2)$, $D(6;-18)$ thuộc $(P)$?

@@ -11,7 +11,7 @@ minutes: 20
 - Sắp xếp các phân số theo thứ tự và giải bài toán có lời văn liên quan.
 :::
 
-Giả sử trong giờ thể dục, Nam chạy được $\dfrac{3}{4}$ ki-lô-mét và Hà chạy được $\dfrac{5}{6}$ ki-lô-mét.
+Trong giờ thể dục, Nam chạy được $\dfrac{3}{4}$ ki-lô-mét còn Hà chạy được $\dfrac{5}{6}$ ki-lô-mét.
 
 Bạn nào chạy được quãng đường dài hơn? Hai phân số có cả tử số và mẫu số khác nhau nên khó nhìn ra ngay. Bài này giúp em so sánh các phân số một cách chắc chắn.
 
@@ -136,9 +136,9 @@ Vì $9<10$ nên $\dfrac{9}{12}<\dfrac{10}{12}$, tức là $\dfrac{3}{4}<\dfrac{5
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cùng tử số mà so sánh mẫu số như so sánh tử số.** Sai: $\dfrac{1}{3}<\dfrac{1}{5}$ vì $3<5$. Vì sao sai: mẫu số lớn hơn nghĩa là chia thành nhiều phần hơn, mỗi phần bé hơn. Đúng: $\dfrac{1}{3}>\dfrac{1}{5}$.
-- **Khác mẫu số mà so sánh ngay các tử số.** Sai: $\dfrac{2}{3}<\dfrac{3}{5}$ vì $2<3$. Vì sao sai: tử số chỉ so sánh được khi mẫu số bằng nhau. Đúng: $\dfrac{10}{15}>\dfrac{9}{15}$ nên $\dfrac{2}{3}>\dfrac{3}{5}$.
-- **Sau khi quy đồng lại so sánh mẫu số.** Sai: $\dfrac{10}{15}$ và $\dfrac{9}{15}$ có cùng mẫu số nên bằng nhau. Vì sao sai: cùng mẫu số thì phải so sánh tử số. Đúng: $10>9$ nên $\dfrac{10}{15}>\dfrac{9}{15}$.
+- **Cùng tử số mà so sánh mẫu số như so sánh tử số.** **Dòng sai** $\dfrac{1}{3}<\dfrac{1}{5}$ vì $3<5$. **Vì sao?** Mẫu số lớn hơn nghĩa là chia thành nhiều phần hơn, mỗi phần bé hơn. **Sửa lại** $\dfrac{1}{3}>\dfrac{1}{5}$.
+- **Khác mẫu số mà so sánh ngay các tử số.** **Dòng sai** $\dfrac{2}{3}<\dfrac{3}{5}$ vì $2<3$. **Vì sao?** Tử số chỉ so sánh được khi mẫu số bằng nhau. **Sửa lại** $\dfrac{10}{15}>\dfrac{9}{15}$ nên $\dfrac{2}{3}>\dfrac{3}{5}$.
+- **Sau khi quy đồng lại so sánh mẫu số.** **Dòng sai** $\dfrac{10}{15}$ và $\dfrac{9}{15}$ có cùng mẫu số nên bằng nhau. **Vì sao?** Cùng mẫu số thì phải so sánh tử số. **Sửa lại** $10>9$ nên $\dfrac{10}{15}>\dfrac{9}{15}$.
 :::
 
 ## Thuật ngữ
@@ -166,7 +166,7 @@ Vì $9<10$ nên $\dfrac{9}{12}<\dfrac{10}{12}$, tức là $\dfrac{3}{4}<\dfrac{5
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai phân số đã có cùng mẫu số chưa?
 
 :::exercise
 Điền dấu $>$, $<$, $=$ vào chỗ chấm:

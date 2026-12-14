@@ -220,10 +220,10 @@ So Chi has read the most and Binh has read the least.
 :::
 
 :::warning Common mistakes
-- **Comparing numerators and denominators separately when the denominators differ.** Wrong: $\dfrac{7}{10}>\dfrac{3}{4}$ "because $7>3$ and $10>4$". Why it is wrong: with different denominators the parts have different sizes, so the numerators cannot be compared directly. Right: with a common denominator, $\dfrac{14}{20}<\dfrac{15}{20}$, so $\dfrac{7}{10}<\dfrac{3}{4}$.
-- **Comparing negative numerators like natural numbers.** Wrong: $\dfrac{-15}{24}>\dfrac{-14}{24}$ "because $15>14$". Why it is wrong: we must compare the integers $-15$ and $-14$, and $-15<-14$. Right: $\dfrac{-15}{24}<\dfrac{-14}{24}$.
-- **Comparing while a denominator is still negative.** Wrong: $\dfrac{5}{-11}>\dfrac{-3}{11}$ "because $5>-3$". Why it is wrong: the rule for comparing numerators only applies when the fractions have the same **positive** denominator. Right: $\dfrac{5}{-11}=\dfrac{-5}{11}<\dfrac{-3}{11}$.
-- **Converting a mixed number wrongly.** Wrong: $2\dfrac{3}{7}=\dfrac{2\cdot3}{7}=\dfrac{6}{7}$. Why it is wrong: $2\dfrac37$ means $2+\dfrac37$, not $2\cdot\dfrac37$. Right: $2\dfrac{3}{7}=\dfrac{2\cdot7+3}{7}=\dfrac{17}{7}$.
+- **Comparing numerators and denominators separately when the denominators differ.** **Incorrect** $\dfrac{7}{10}>\dfrac{3}{4}$ "because $7>3$ and $10>4$". **Why?** With different denominators the parts have different sizes, so the numerators cannot be compared directly. **Correction** With a common denominator, $\dfrac{14}{20}<\dfrac{15}{20}$, so $\dfrac{7}{10}<\dfrac{3}{4}$.
+- **Comparing negative numerators like natural numbers.** **Incorrect** $\dfrac{-15}{24}>\dfrac{-14}{24}$ "because $15>14$". **Why?** We must compare the integers $-15$ and $-14$, and $-15<-14$. **Correction** $\dfrac{-15}{24}<\dfrac{-14}{24}$.
+- **Comparing while a denominator is still negative.** **Incorrect** $\dfrac{5}{-11}>\dfrac{-3}{11}$ "because $5>-3$". **Why?** The rule for comparing numerators only applies when the fractions have the same **positive** denominator. **Correction** $\dfrac{5}{-11}=\dfrac{-5}{11}<\dfrac{-3}{11}$.
+- **Converting a mixed number wrongly.** **Incorrect** $2\dfrac{3}{7}=\dfrac{2\cdot3}{7}=\dfrac{6}{7}$. **Why?** $2\dfrac37$ means $2+\dfrac37$, not $2\cdot\dfrac37$. **Correction** $2\dfrac{3}{7}=\dfrac{2\cdot7+3}{7}=\dfrac{17}{7}$.
 :::
 
 ## Key terms
@@ -253,7 +253,7 @@ Back to An and Binh: $\dfrac{7}{10}=\dfrac{14}{20}$ and $\dfrac{3}{4}=\dfrac{15}
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which numbers must divide the common denominator?
 
 :::exercise
 Write the fractions in each part with a common denominator:

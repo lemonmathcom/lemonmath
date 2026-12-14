@@ -116,8 +116,8 @@ $$48+8=56\ \text{(counters)}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Adding instead of multiplying.** Wrong: $4$ made $3$ times larger is $7$. Why it is wrong: $4+3$ was worked out, but "$3$ times larger" means $3$ groups of $4$. Right: $4\times 3=12$.
-- **Subtracting instead of dividing.** Wrong: $24$ made $4$ times smaller is $20$. Why it is wrong: $24-4$ was worked out, but making $4$ times smaller means sharing into $4$ equal parts. Right: $24\div4=6$.
+- **Adding instead of multiplying.** **Incorrect** $4$ made $3$ times larger is $7$. **Why?** $4+3$ was worked out, but "$3$ times larger" means $3$ groups of $4$. **Correction** $4\times 3=12$.
+- **Subtracting instead of dividing.** **Incorrect** $24$ made $4$ times smaller is $20$. **Why?** $24-4$ was worked out, but making $4$ times smaller means sharing into $4$ equal parts. **Correction** $24\div4=6$.
 - **No unit in a word problem.** Wrong: "Answer: $24$". Right: "Answer: $24$ grapefruit trees".
 :::
 
@@ -147,7 +147,7 @@ $$48+8=56\ \text{(counters)}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many groups of six make three times six?
 
 :::exercise
 Make $6$ become $3$ times larger.

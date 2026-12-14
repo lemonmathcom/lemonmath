@@ -92,6 +92,8 @@ Trước khi nộp bài, hãy thử thay ngược một điểm vào phương tr
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Hai vectơ vuông góc thì tích vô hướng bằng bao nhiêu?
+
 :::exercise Hai véc-tơ vuông góc
 Tìm $k$ để $\begin{pmatrix}k\\2\\-1\end{pmatrix}$ và $\begin{pmatrix}3\\k\\4\end{pmatrix}$ vuông góc. [3 marks]
 

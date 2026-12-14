@@ -230,9 +230,9 @@ So the side of the board is about $1.41$ m.
 :::
 
 :::warning Common mistakes
-- **Looking at the denominator before simplifying.** Wrong: $\dfrac9{15}$ has a denominator divisible by $3$, so it is a recurring decimal. Why it is wrong: we must simplify first. Right: $\dfrac9{15}=\dfrac35=0.6$ is a terminating decimal.
-- **Giving a principal square root two values.** Wrong: $\sqrt9=\pm3$. Why it is wrong: the principal square root is non-negative. Right: $\sqrt9=3$.
-- **Splitting the root of a sum.** Wrong: $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. Why it is wrong: taking a square root does not distribute over addition. Right: $\sqrt{9+16}=\sqrt{25}=5$.
+- **Looking at the denominator before simplifying.** **Incorrect** $\dfrac9{15}$ has a denominator divisible by $3$, so it is a recurring decimal. **Why?** We must simplify first. **Correction** $\dfrac9{15}=\dfrac35=0.6$ is a terminating decimal.
+- **Giving a principal square root two values.** **Incorrect** $\sqrt9=\pm3$. **Why?** The principal square root is non-negative. **Correction** $\sqrt9=3$.
+- **Splitting the root of a sum.** **Incorrect** $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. **Why?** Taking a square root does not distribute over addition. **Correction** $\sqrt{9+16}=\sqrt{25}=5$.
 :::
 
 **Connections.** This lesson widens your world of numbers: besides rational numbers there are irrational ones such as $\sqrt2$. Checking the denominator reuses fractions in their simplest form from Year 6, and taking roots reuses squares from the previous lesson. In later lessons we will put both kinds of number into one set.
@@ -261,7 +261,7 @@ We have answered both opening questions: $\dfrac13=0.\overline{3}$ goes on for e
 
 ## Practice
 
-Each exercise comes with what you need and some hints. Try it yourself first, then open the solution.
+**A question to start with.** Which prime factors remain in the denominator after simplification?
 
 :::exercise
 Without dividing, say which fractions are terminating decimals: $\dfrac38$; $\dfrac7{15}$; $\dfrac9{12}$; $\dfrac{13}{40}$; $\dfrac5{18}$.

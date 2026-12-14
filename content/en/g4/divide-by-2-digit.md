@@ -139,9 +139,9 @@ So at most $28$ pieces can be cut, with $20$ cm of rope left over. The remainder
 :::
 
 :::warning Mistakes to watch out for
-- **A remainder that is not less than the divisor.** Wrong: $156\div24=5$ (remainder $36$). Why it is wrong: the remainder $36$ is greater than the divisor $24$, so we can divide further. Right: $156\div24=6$ (remainder $12$).
-- **Leaving out the digit 0 in the quotient.** Wrong: $4\,205\div35=12$ (remainder $5$). Why it is wrong: after bringing down $0$ and $5$ there are two more places, so the quotient has three digits; $12\times35+5=425$, not $4\,205$. Right: $4\,205\div35=120$ (remainder $5$).
-- **Choosing a quotient digit that is too big without testing.** Wrong: $259\div36=8$. Why it is wrong: $36\times8=288$ is more than $259$, so it cannot be subtracted. Right: decrease to $7$, because $36\times7=252$.
+- **A remainder that is not less than the divisor.** **Incorrect** $156\div24=5$ (remainder $36$). **Why?** The remainder $36$ is greater than the divisor $24$, so we can divide further. **Correction** $156\div24=6$ (remainder $12$).
+- **Leaving out the digit 0 in the quotient.** **Incorrect** $4\,205\div35=12$ (remainder $5$). **Why?** After bringing down $0$ and $5$ there are two more places, so the quotient has three digits; $12\times35+5=425$, not $4\,205$. **Correction** $4\,205\div35=120$ (remainder $5$).
+- **Choosing a quotient digit that is too big without testing.** **Incorrect** $259\div36=8$. **Why?** $36\times8=288$ is more than $259$, so it cannot be subtracted. **Correction** Decrease to $7$, because $36\times7=252$.
 :::
 
 ## Key terms
@@ -167,7 +167,7 @@ So at most $28$ pieces can be cut, with $20$ cm of rope left over. The remainder
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many digits of the dividend do you need to start?
 
 :::exercise
 Set out and work out: $884\div13$.

@@ -163,7 +163,7 @@ So sánh: $T(0)=390$, $T\left(\frac94\right)=172{,}5+187{,}5=360$, $T(8)=50\sqrt
 
 ## Bài tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn thử tự làm trước, rồi hãy bấm xem lời giải. Sai một lần rồi tự tìm ra chỗ sai thường nhớ lâu hơn là đọc lời giải ngay.
+**Gợi ý cho bài đầu.** Biết chu vi, bạn suy ra tổng chiều dài và chiều rộng thế nào?
 
 :::exercise Trắc nghiệm
 Một mảnh vườn hình chữ nhật có chu vi $40$ m. Diện tích lớn nhất của mảnh vườn là

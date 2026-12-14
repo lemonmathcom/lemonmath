@@ -121,6 +121,8 @@ Những chỗ này nhiều bạn hay nhầm, nên đừng ngại dừng lại ki
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Công thức thể tích chứa lũy thừa bậc mấy của bán kính?
+
 :::exercise Hình cầu
 Một hình cầu có thể tích $36\pi$ cm³. Tìm bán kính và diện tích mặt cầu. [4 marks]
 

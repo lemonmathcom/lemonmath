@@ -65,10 +65,10 @@ So the mean is about $7.33$, the increase is about $23.1\%$ and $0.5$ marks are 
 :::
 
 :::warning Common mistakes in the final stretch
-- **Looking only at the total score.** Wrong: being content when the score goes up and not rereading the mistakes. Why it is wrong: old mistakes may still be there. Right: compare this paper's error log with the previous one.
-- **Doing new papers and skipping the old mistakes.** Wrong: doing several papers in a day. Why it is wrong: you get tired and do not fix the mistakes. Right: after each paper, take time to correct it and revise the parts that lost marks.
-- **Using the order of priority as an excuse to skip working.** Wrong: rushing the "easy marks" and leaving out steps. Why it is wrong: missing steps still lose marks. Right: use the order to decide what to do first, but still write every step.
-- **Not checking the answer to a real-life problem.** Wrong: writing the conclusion straight after solving the equation. Why it is wrong: you may pick the wrong root or misread a quantity. Right: substitute the answer into the question.
+- **Looking only at the total score.** **Incorrect** being content when the score goes up and not rereading the mistakes. **Why?** Old mistakes may still be there. **Correction** Compare this paper's error log with the previous one.
+- **Doing new papers and skipping the old mistakes.** **Incorrect** doing several papers in a day. **Why?** You get tired and do not fix the mistakes. **Correction** After each paper, take time to correct it and revise the parts that lost marks.
+- **Using the order of priority as an excuse to skip working.** **Incorrect** rushing the "easy marks" and leaving out steps. **Why?** Missing steps still lose marks. **Correction** Use the order to decide what to do first, but still write every step.
+- **Not checking the answer to a real-life problem.** **Incorrect** writing the conclusion straight after solving the equation. **Why?** You may pick the wrong root or misread a quantity. **Correction** Substitute the answer into the question.
 :::
 
 **Connections.** Paper 3 reuses the topics already revised: square roots, inequalities, probability and statistics, motion problems, parabolas and lines, cyclic quadrilaterals and inequalities. The progress table continues the error logs of the two earlier papers.
@@ -98,6 +98,8 @@ So the mean is about $7.33$, the increase is about $23.1\%$ and $0.5$ marks are 
 ## Practice
 
 Below is **paper 3**. Set a $120$-minute timer, do the paper and only then open the solutions. Questions $1$ to $5$ are the exam; the remaining exercises are about marking and tracking progress.
+
+**A question to start with.** Can you write the first radicand as the square of a difference?
 
 :::exercise
 **Question 1.** ($2.0$ marks) a) Simplify $A=\sqrt{7-4\sqrt3}+\sqrt{12}$. b) Solve the inequality $\dfrac{x-1}2\geq\dfrac{2x+1}3-1$. c) A box contains $12$ balls of the same size: $5$ green, $4$ red and $3$ yellow. One ball is chosen at random. Find the probability that the ball is not red.

@@ -145,8 +145,8 @@ Ones: $7+4=11$, write $1$ and regroup $1$. Tens: $8+6+1=15$, write $5$ and regro
 :::
 
 :::warning Mistakes to watch out for
-- **Digits not lined up.** Wrong: $235+42=655$. Why it is wrong: $42$ was written too far to the left, so the digit $4$ sits in the hundreds column and the number becomes $420$. Right: put $42$ under the last two digits of $235$, which gives $235+42=277$.
-- **Forgetting to regroup.** Wrong: $156+237=383$. Why it is wrong: $6+7=13$, but only $3$ was written and the $1$ ten was forgotten. Right: $156+237=393$.
+- **Digits not lined up.** **Incorrect** $235+42=655$. **Why?** $42$ was written too far to the left, so the digit $4$ sits in the hundreds column and the number becomes $420$. **Correction** Put $42$ under the last two digits of $235$, which gives $235+42=277$.
+- **Forgetting to regroup.** **Incorrect** $156+237=383$. **Why?** $6+7=13$, but only $3$ was written and the $1$ ten was forgotten. **Correction** $156+237=393$.
 - **No unit in a word problem.** Wrong: "Answer: $351$". Right: "Answer: $351$ pupils".
 :::
 
@@ -177,7 +177,7 @@ Ones: $7+4=11$, write $1$ and regroup $1$. Tens: $8+6+1=15$, write $5$ and regro
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How do you line up the hundreds digits?
 
 :::exercise
 Set out in columns and work out: $214+365$.

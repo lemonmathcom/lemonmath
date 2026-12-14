@@ -13,7 +13,7 @@ minutes: 35
 
 Suppose a garden has a shape with four equal sides. Two straight paths join opposite corners of the garden and cross in the middle; they are $24$ m and $18$ m long. The owner wants to fence all the way round the garden.
 
-How many metres of fence are needed? At what angle do the two paths cross? This garden is a **rhombus**, and this lesson gives us the properties to answer both questions. We also meet the **square**, which is both a rhombus and a rectangle.
+What fence length is needed and at what angle do the paths cross? This garden is a **rhombus** and this lesson provides the properties to solve both questions alongside the **square**, which is both a rhombus and rectangle.
 
 ## Rhombuses
 
@@ -100,7 +100,7 @@ angle B A C "45°"
 angle C A D "45°"
 :::
 
-Why does each diagonal make an angle of $45^\circ$ with the sides? The diagonal $AC$ bisects the right angle $\angle A$, so $\angle BAC=\angle CAD=\dfrac{90^\circ}{2}=45^\circ$.
+Why does each diagonal form a $45^\circ$ angle with the sides? Diagonal $AC$ bisects the right angle $\angle A$, so $\angle BAC=\angle CAD=\dfrac{90^\circ}{2}=45^\circ$.
 
 :::theorem Tests for a square
 A quadrilateral is a square if it satisfies one of the following:
@@ -193,10 +193,10 @@ So the fence is $60$ m long and $20$ posts are needed.
 :::
 
 :::warning Common mistakes
-- **Two equal adjacent sides are enough.** Wrong: a quadrilateral with two equal adjacent sides is a rhombus. Why it is wrong: a kite has two pairs of equal adjacent sides, but its four sides are not all equal. Right: we need four equal sides, or a parallelogram with two equal adjacent sides.
-- **The diagonal test works for every quadrilateral.** Wrong: a quadrilateral with perpendicular diagonals is a rhombus. Why it is wrong: a kite has perpendicular diagonals but is not a rhombus. Right: it must be a parallelogram with perpendicular diagonals.
-- **The diagonals of a rhombus are equal.** Wrong: the diagonals of a rhombus are equal. Why it is wrong: they are equal only when the rhombus has a right angle, that is, when it is a square. Right: the diagonals of a rhombus are perpendicular and in general not equal.
-- **Mixing up rhombus and square.** Wrong: a quadrilateral with four equal sides is a square. Why it is wrong: a rhombus has four equal sides, but its angles need not be right angles. Right: a square needs four equal sides and four right angles.
+- **Two equal adjacent sides are enough.** **Incorrect** a quadrilateral with two equal adjacent sides is a rhombus. **Why?** a kite has two pairs of equal adjacent sides, but its four sides are not all equal. **Correction** We need four equal sides, or a parallelogram with two equal adjacent sides.
+- **The diagonal test works for every quadrilateral.** **Incorrect** a quadrilateral with perpendicular diagonals is a rhombus. **Why?** a kite has perpendicular diagonals but is not a rhombus. **Correction** It must be a parallelogram with perpendicular diagonals.
+- **The diagonals of a rhombus are equal.** **Incorrect** the diagonals of a rhombus are equal. **Why?** They are equal only when the rhombus has a right angle, that is, when it is a square. **Correction** The diagonals of a rhombus are perpendicular and in general not equal.
+- **Mixing up rhombus and square.** **Incorrect** a quadrilateral with four equal sides is a square. **Why?** a rhombus has four equal sides, but its angles need not be right angles. **Correction** a square needs four equal sides and four right angles.
 :::
 
 **Connection.** The rhombus uses the parallelogram, the isosceles triangle and Pythagoras' theorem, and the square is both a rectangle and a rhombus. All these shapes have diagonals that meet at their midpoints, a property that connects to the midline of a triangle in the next lessons.
@@ -225,7 +225,7 @@ So the fence is $60$ m long and $20$ posts are needed.
 
 ## Practice
 
-Each exercise has the key facts and a hint on the steps. Try it yourself first, then open the solution.
+**A question to start with.** What do you divide the perimeter of a rhombus by to find one side?
 
 :::exercise
 Rhombus $ABCD$ has perimeter $36$ cm and $\angle A=110^\circ$. Find the side $AB$ and the other angles.

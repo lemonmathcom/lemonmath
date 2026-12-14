@@ -179,10 +179,10 @@ So the car travels $40$ m more, only half of the $80$ m guessed at the start.
 :::
 
 :::warning Common mistakes
-- **Using the power rule for $\dfrac1x$.** Wrong: $\displaystyle\int x^{-1}dx=\frac{x^0}{0}+C$. Why it is wrong: the formula $\dfrac{x^{\alpha+1}}{\alpha+1}$ only works when $\alpha\neq-1$. Right: $\displaystyle\int\frac1x\,dx=\ln\lvert x\rvert+C$.
-- **The wrong sign with $\sin x$.** Wrong: $\displaystyle\int\sin x\,dx=\cos x+C$. Why it is wrong: $(\cos x)'=-\sin x$. Right: $\displaystyle\int\sin x\,dx=-\cos x+C$.
-- **Splitting the antiderivative of a product.** Wrong: $\displaystyle\int x\cdot x\,dx=\frac{x^2}{2}\cdot\frac{x^2}{2}+C$. Why it is wrong: there is no rule "the antiderivative of a product is the product of the antiderivatives"; differentiating the right-hand side gives $x^3\neq x^2$. Right: $\displaystyle\int x^2\,dx=\frac{x^3}{3}+C$.
-- **Taking $e^0=0$ when finding $C$.** Wrong: $F(x)=e^x+2x^2+C$ and $F(0)=5$, so $C=5$. Why it is wrong: $e^0=1$. Right: $1+C=5$, so $C=4$.
+- **Using the power rule for $\dfrac1x$.** **Incorrect** $\displaystyle\int x^{-1}dx=\frac{x^0}{0}+C$. **Why?** The formula $\dfrac{x^{\alpha+1}}{\alpha+1}$ only works when $\alpha\neq-1$. **Correction** $\displaystyle\int\frac1x\,dx=\ln\lvert x\rvert+C$.
+- **The wrong sign with $\sin x$.** **Incorrect** $\displaystyle\int\sin x\,dx=\cos x+C$. **Why?** $(\cos x)'=-\sin x$. **Correction** $\displaystyle\int\sin x\,dx=-\cos x+C$.
+- **Splitting the antiderivative of a product.** **Incorrect** $\displaystyle\int x\cdot x\,dx=\frac{x^2}{2}\cdot\frac{x^2}{2}+C$. **Why?** There is no rule "the antiderivative of a product is the product of the antiderivatives"; differentiating the right-hand side gives $x^3\neq x^2$. **Correction** $\displaystyle\int x^2\,dx=\frac{x^3}{3}+C$.
+- **Taking $e^0=0$ when finding $C$.** **Incorrect** $F(x)=e^x+2x^2+C$ and $F(0)=5$, so $C=5$. **Why?** $e^0=1$. **Correction** $1+C=5$, so $C=4$.
 
 The second and third slips are common when you work in a hurry. The simplest safeguard: when you have finished, differentiate your answer and see whether you get back the original function.
 :::
@@ -213,7 +213,7 @@ Back to the car: the extra distance it travels is an antiderivative of its veloc
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which expression should you recover by differentiation?
 
 :::exercise
 Find $\displaystyle\int(4x^3-6x+7)\,dx$.

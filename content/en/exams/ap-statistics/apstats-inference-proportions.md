@@ -132,6 +132,8 @@ The **power** of a test is the probability of rejecting $H_0$ when a particular 
 
 ## Similar exercises
 
+**A question to start with.** Which pupils belong in the denominator of the proportion?
+
 :::exercise
 In a random sample of $400$ students, $140$ say they read every day. Construct a $90\%$ confidence interval for the proportion of all students who read every day. Assume the conditions are met.
 

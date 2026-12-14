@@ -10,7 +10,7 @@ minutes: 15
 - Tìm được các hình đó trong đồ vật quanh em.
 :::
 
-Em thử nhìn quanh lớp. Có mặt đồng hồ, tờ giấy, chiếc khăn tay, biển báo giao thông. Vật nào cũng có một hình dạng riêng. Làm sao em gọi đúng tên từng hình?
+Em hãy nhìn quanh lớp. Có mặt đồng hồ, tờ giấy, chiếc khăn tay, biển báo giao thông. Vật nào cũng có một hình dạng riêng. Làm sao em gọi đúng tên từng hình?
 
 Ở bài trước em đã tách số. Hôm nay ta nhìn hình. Biết tên hình, em có thể tả một đồ vật chỉ bằng một chữ: tròn, vuông, chữ nhật. Ta sẽ làm quen với bốn hình quen thuộc và xem mỗi hình có mấy cạnh.
 
@@ -104,9 +104,9 @@ Vậy em đã dùng $2$ hình.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm hình chữ nhật với hình vuông.** Sai: hình có hai cạnh dài và hai cạnh ngắn là hình vuông. Vì sao sai: hình vuông phải có cả $4$ cạnh bằng nhau. Đúng: hình đó là hình chữ nhật.
-- **Nói hình tam giác có $4$ cạnh.** Sai: tam giác có $4$ cạnh. Vì sao sai: hình tam giác chỉ có $3$ cạnh. Đúng: hình tam giác có $3$ cạnh.
-- **Nói hình tròn có cạnh.** Sai: hình tròn có $1$ cạnh. Vì sao sai: viền hình tròn cong, không có cạnh thẳng nào. Đúng: hình tròn không có cạnh.
+- **Nhầm hình chữ nhật với hình vuông.** **Dòng sai** hình có hai cạnh dài và hai cạnh ngắn là hình vuông. **Vì sao?** Hình vuông phải có cả $4$ cạnh bằng nhau. **Sửa lại** Hình đó là hình chữ nhật.
+- **Nói hình tam giác có $4$ cạnh.** **Dòng sai** tam giác có $4$ cạnh. **Vì sao?** Hình tam giác chỉ có $3$ cạnh. **Sửa lại** Hình tam giác có $3$ cạnh.
+- **Nói hình tròn có cạnh.** **Dòng sai** hình tròn có $1$ cạnh. **Vì sao?** Viền hình tròn cong, không có cạnh thẳng nào. **Sửa lại** Hình tròn không có cạnh.
 Em đừng lo nếu lúc đầu còn nhầm. Cứ đếm cạnh thật chậm là ra.
 :::
 
@@ -132,7 +132,7 @@ Giờ nhìn lại mặt đồng hồ, tờ giấy, khăn tay hay biển báo, em
 
 ## Luyện tập
 
-Mỗi bài đều có phần cần nhớ và một gợi ý để em bắt đầu. Em thử tự làm trước đã. Làm chậm cũng không sao. Khi xong hoặc khi bí, em hãy bấm xem lời giải.
+**Gợi ý cho bài đầu.** Dùng ngón tay đi theo viền mặt đồng hồ, em có gặp góc nào không?
 
 :::exercise
 Mặt đồng hồ treo tường có dạng hình gì?

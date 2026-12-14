@@ -7,13 +7,15 @@ order: 6
 date: 2026-12-13
 ---
 
-Chơi là cách học mà trẻ không bao giờ thấy chán. Nghiên cứu của Siegler và Ramani (2008) cho thấy chỉ bốn buổi chơi cờ số, mỗi buổi 15 phút, đã giúp trẻ mẫu giáo hiểu con số tốt hơn rõ rệt. Còn Berkowitz và cộng sự (2015) thấy những câu đố Toán ngắn bố mẹ cùng con giải ở nhà giúp học sinh lớp 1 tiến bộ thêm gần ba tháng học.
+Đồng xu của con đang ở ô 7. Con gieo được 4 chấm. Thử hỏi “Con nghĩ mình sẽ dừng ở ô nào?” Rồi để con đi từng ô và đọc to “Tám, chín, mười, mười một”. Nếu con đếm cả ô 7, hãy thử đi lại một bước thôi. Từ ô 7, đi một bước thì tới đâu?
 
-Dưới đây là 12 trò chơi gần như không tốn tiền. Mỗi trò ghi độ tuổi phù hợp và điều con luyện được.
+Dưới đây là 12 trò để bạn chọn theo tuổi và sở thích của con. Nếu con thích đoán số hơn đi quân, cứ thử trò úp đậu trước.
 
 ## Cho bé 5–7 tuổi
 
 **1. Cờ số tự vẽ** *(đếm tiếp, so sánh số)*. Kẻ một đường 30 ô đánh số 1 đến 30. Mỗi người một đồng xu làm quân, gieo xúc xắc rồi đi, vừa đi vừa đọc to số ô: “12, 13, 14”. Ai về đích trước thắng. Bàn cờ có số đi thành hàng giúp trẻ “thấy” số lớn nằm xa hơn số nhỏ.
+
+Siegler và Ramani (2008) nghiên cứu một bàn cờ số theo hàng ở trẻ mẫu giáo thuộc các gia đình có thu nhập thấp. Bàn 30 ô ở đây là một cách chơi tại nhà. Nghiên cứu của Berkowitz và cộng sự (2015) xét một hoạt động khác, đọc truyện có câu đố Toán trên ứng dụng cùng con lớp 1.
 
 **2. Úp đậu** *(tách, gộp số)*. Lấy 5 đến 10 hạt đậu, úp một phần dưới bàn tay. Con nhìn số hạt còn lại để đoán số hạt bị úp. Đây chính là bài [Mấy và mấy](lesson:number-bonds) của lớp 1.
 
@@ -44,9 +46,9 @@ Dưới đây là 12 trò chơi gần như không tốn tiền. Mỗi trò ghi �
 ## Để trò chơi luôn vui
 
 - **Chơi ngắn, dừng khi con còn muốn chơi.** 10–15 phút là đủ.
-- **Để con thắng vừa phải.** Thua mãi thì nản, thắng mãi thì chán.
+- **Đổi vai.** Để con đặt câu hỏi hoặc nghĩ ra luật mới cho ván sau.
 - **Khen cách nghĩ, không chỉ kết quả:** “Con đoán số ở giữa, hay đấy!”
-- **Không biến trò chơi thành bài kiểm tra.** Nếu con sai, cứ để trò chơi tiếp tục; ván sau con sẽ tự sửa.
+- **Khi con đi nhầm ô**, thử để con đi lại nước vừa rồi và đếm cùng nhau.
 
 ## Nguồn tham khảo
 

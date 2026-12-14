@@ -260,9 +260,9 @@ Vậy hai thanh ngang song song.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Đo vài hình rồi coi như đã chứng minh.** Sai: "Em đo năm hình đều thấy $\widehat{xOy}=\widehat{x'Oy'}$ nên xong". Lí do sai: đo chỉ kiểm tra từng hình cụ thể, chưa chắc đúng cho hình khác. Đúng: lập luận từ các căn cứ.
-- **Dùng điều cần chứng minh làm căn cứ.** Sai: khi chứng minh hai góc đối đỉnh bằng nhau lại viết "vì hai góc đối đỉnh bằng nhau". Lí do sai: lập luận quẩn quanh. Đúng: dùng tính chất kề bù đã biết.
-- **Viết bước không ghi căn cứ.** Sai: "$\widehat{xOy}=\widehat{x'Oy'}$" xuất hiện không lí do. Lí do sai: người đọc không biết điều đó từ đâu ra. Đúng: ghi (gt), (kề bù), (đối đỉnh), (so le trong)... ngay sau mỗi bước.
+- **Đo vài hình rồi coi như đã chứng minh.** **Dòng sai** "Em đo năm hình đều thấy $\widehat{xOy}=\widehat{x'Oy'}$ nên xong". **Vì sao?** Đo chỉ kiểm tra từng hình cụ thể, chưa chắc đúng cho hình khác. **Sửa lại** Lập luận từ các căn cứ.
+- **Dùng điều cần chứng minh làm căn cứ.** **Dòng sai** khi chứng minh hai góc đối đỉnh bằng nhau lại viết "vì hai góc đối đỉnh bằng nhau". **Vì sao?** Lập luận quẩn quanh. **Sửa lại** Dùng tính chất kề bù đã biết.
+- **Viết bước không ghi căn cứ.** **Dòng sai** "$\widehat{xOy}=\widehat{x'Oy'}$" xuất hiện không lí do. **Vì sao?** Người đọc không biết điều đó từ đâu ra. **Sửa lại** Ghi (gt), (kề bù), (đối đỉnh), (so le trong)... ngay sau mỗi bước.
 :::
 
 **Kết nối.** Bài này gom những gì bạn đã học ở hai bài trước thành định lí và cho bạn cách viết chúng thành văn: GT, KL, chứng minh từng bước có căn cứ. Bài sau, bạn sẽ dùng đúng cách ấy để chứng minh rằng tổng ba góc của một tam giác bằng $180^\circ$. Trở lại câu hỏi của Hà: nhờ chứng minh, ta chắc chắn hai góc đối đỉnh luôn bằng nhau, kể cả ở lần vẽ thứ sáu.
@@ -292,7 +292,7 @@ Vậy hai thanh ngang song song.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Phần nào của định lí nằm sau chữ “nếu”?
 
 :::exercise
 Viết GT và KL của định lí: "Nếu một đường thẳng cắt hai đường thẳng song song thì hai góc đồng vị bằng nhau." Dùng các kí hiệu $a$, $b$, $c$ và các giao điểm $A$, $B$.

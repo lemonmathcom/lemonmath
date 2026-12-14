@@ -140,6 +140,8 @@ Giờ quay lại chiếc bồn nước. Thể tích của nó là $\pi\times0{,}
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Chia diện tích cho số pi thì thu được đại lượng nào?
+
 :::exercise
 Một hình tròn có diện tích $78{,}5\text{ cm}^2$. Lấy $\pi=3{,}14$, tính bán kính và chu vi.
 

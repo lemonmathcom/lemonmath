@@ -103,9 +103,9 @@ So the two divisions are $10\div5=2$ and $10\div2=5$.
 :::
 
 :::warning Mistakes to watch out for
-- **Naming the numbers wrongly.** Wrong: in $8\div2=4$, the number $4$ is the dividend. Why it is wrong: the dividend is the number at the start, the one being shared out, which is $8$. Right: $8$ is the dividend, $2$ is the divisor and $4$ is the quotient.
-- **Mixing up division and subtraction.** Wrong: $6\div2=4$ because $6-2=4$. Why it is wrong: sharing 6 equally into 2 parts gives 3 in each part, not 4. Right: $6\div2=3$.
-- **Sharing unequally.** Wrong: sharing 6 oranges between 2 people so that the first gets 4 and the second gets 2. Why it is wrong: to share equally, each person must get the same number of oranges. Right: each person gets 3 oranges.
+- **Naming the numbers wrongly.** **Incorrect** in $8\div2=4$, the number $4$ is the dividend. **Why?** The dividend is the number at the start, the one being shared out, which is $8$. **Correction** $8$ is the dividend, $2$ is the divisor and $4$ is the quotient.
+- **Mixing up division and subtraction.** **Incorrect** $6\div2=4$ because $6-2=4$. **Why?** Sharing 6 equally into 2 parts gives 3 in each part, not 4. **Correction** $6\div2=3$.
+- **Sharing unequally.** **Incorrect** sharing 6 oranges between 2 people so that the first gets 4 and the second gets 2. **Why?** To share equally, each person must get the same number of oranges. **Correction** Each person gets 3 oranges.
 :::
 
 ## Key terms
@@ -129,7 +129,7 @@ So the two divisions are $10\div5=2$ and $10\div2=5$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many sweets do you use in one round of sharing?
 
 :::exercise
 8 sweets are shared equally between 2 children. How many sweets does each child get?

@@ -147,9 +147,9 @@ So the probability of winning a prize is $\dfrac15$, that is $20\%$.
 :::
 
 :::warning Mistakes to watch out for
-- **Treating outcomes that are not equally likely as equally likely.** Wrong: tossing two coins has $3$ outcomes, "two heads", "two tails", "one of each", so the probability of "one of each" is $\dfrac13$. Why it is wrong: "one of each" consists of two outcomes, $TH$ and $HT$, so it is twice as likely as the others. Right: there are $4$ equally likely outcomes and the probability is $\dfrac24=\dfrac12$.
-- **Using favourable to unfavourable instead of favourable to all.** Wrong: $P(\text{red})=\dfrac37$ when the box has $3$ red marbles and $7$ others. Why it is wrong: the denominator must be the total number of possible outcomes, $3+7=10$. Right: $P(\text{red})=\dfrac{3}{10}$.
-- **Missing favourable outcomes.** Wrong: $P(\text{at least one head})=\dfrac24$ when tossing two coins (counting only $TH$, $HT$). Why it is wrong: the outcome $HH$ also has a head. Right: $\dfrac34$.
+- **Treating outcomes that are not equally likely as equally likely.** **Incorrect** tossing two coins has $3$ outcomes, "two heads", "two tails", "one of each", so the probability of "one of each" is $\dfrac13$. **Why?** "one of each" consists of two outcomes, $TH$ and $HT$, so it is twice as likely as the others. **Correction** There are $4$ equally likely outcomes and the probability is $\dfrac24=\dfrac12$.
+- **Using favourable to unfavourable instead of favourable to all.** **Incorrect** $P(\text{red})=\dfrac37$ when the box has $3$ red marbles and $7$ others. **Why?** The denominator must be the total number of possible outcomes, $3+7=10$. **Correction** $P(\text{red})=\dfrac{3}{10}$.
+- **Missing favourable outcomes.** **Incorrect** $P(\text{at least one head})=\dfrac24$ when tossing two coins (counting only $TH$, $HT$). **Why?** The outcome $HH$ also has a head. **Correction** $\dfrac34$.
 :::
 
 **Connections.** This lesson uses fractions and percentages from earlier years, and systematic counting. It prepares the lesson on [experimental and theoretical probability](lesson:experimental-theoretical-probability), where we compare the number $\dfrac kn$ with the results obtained by actually repeating an experiment many times.
@@ -179,7 +179,7 @@ So the probability of winning a prize is $\dfrac15$, that is $20\%$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which of the six faces satisfy the event?
 
 :::exercise
 A fair die is rolled. State the possible outcomes and the favourable outcomes for the event "the face shows a number of dots divisible by $3$", and find the probability of the event.

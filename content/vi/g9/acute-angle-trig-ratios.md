@@ -30,7 +30,7 @@ angle T P H "α"
 
 ### Khám phá: tỉ số không phụ thuộc vào kích thước tam giác
 
-Trước hết, ta thử xem tỉ số các cạnh có phụ thuộc vào kích thước tam giác không. Lấy hai tam giác vuông có cùng góc nhọn $\alpha$ ở đỉnh $B$. Tam giác thứ nhất có các cạnh $3$, $4$, $5$. Tam giác thứ hai có các cạnh $6$, $8$, $10$, gấp đôi tam giác thứ nhất. Với mỗi tam giác, ta lập tỉ số giữa cạnh đối diện góc $\alpha$ và cạnh huyền:
+Trước hết, ta thử xem tỉ số các cạnh có phụ thuộc vào kích thước tam giác không. Lấy hai tam giác vuông có cùng góc nhọn $\alpha$ ở đỉnh $B$. Tam giác thứ nhất có các cạnh $3$, $4$, $5$. Tam giác thứ hai có các cạnh $6$, $8$, $10$, gấp đôi tam giác thứ nhất. Với mỗi tam giác, ta lập tỉ số giữa cạnh đối diện góc $\alpha$ và cạnh huyền.
 
 | Tam giác | cạnh đối | cạnh huyền | cạnh đối : cạnh huyền |
 |---|---|---|---|
@@ -167,7 +167,7 @@ Câu hỏi về chiếc thang đã có lời đáp: biết hai cạnh của tam 
 
 ## Luyện tập
 
-Mỗi bài tập có phần kiến thức cần nhớ và gợi ý các bước. Bạn nên tự làm trước, vướng thì mới mở lời giải. Làm chậm mà chắc, các tỉ số sẽ quen dần.
+**Gợi ý cho bài đầu.** So với góc nhọn đang xét, cạnh nào là cạnh đối?
 
 :::exercise
 Cho tam giác $ABC$ vuông tại $A$ có $AB=3$, $AC=4$. Tính các tỉ số lượng giác của góc $B$.

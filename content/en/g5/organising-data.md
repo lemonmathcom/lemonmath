@@ -104,8 +104,8 @@ So the bakery sold $16$ doughnuts.
 :::
 
 :::warning Mistakes to watch out for
-- **Not checking the total.** Wrong: the table adds up to $23$ although $24$ children were asked, and nobody counts again. Why it is wrong: when the two numbers differ, one child was missed. Right: add up the table and compare with the number of children asked.
-- **Mixing up ascending and descending.** Wrong: saying $5, 9, 12$ is descending. Why it is wrong: reading from left to right, the numbers are getting bigger. Right: $5<9<12$ is ascending.
+- **Not checking the total.** **Incorrect** the table adds up to $23$ although $24$ children were asked, and nobody counts again. **Why?** When the two numbers differ, one child was missed. **Correction** Add up the table and compare with the number of children asked.
+- **Mixing up ascending and descending.** **Incorrect** saying $5, 9, 12$ is descending. **Why?** Reading from left to right, the numbers are getting bigger. **Correction** $5<9<12$ is ascending.
 - **Ordering numbers but dropping the names.** Wrong: putting running times in order without saying who ran each one. Right: always keep each name with its number.
 
 Everyone slips on these now and then. Checking each step as you go will help you avoid them.
@@ -138,6 +138,8 @@ Back to our opening question: with a tally table, the messy list gave us a clear
 ## Practice
 
 Each exercise comes with what you need to remember and a hint to get you started. Try it yourself first, look at the hint if you are stuck, and open the solution last. A mistake along the way is fine: the method is what we are practising.
+
+**A question to start with.** Which number belongs first in ascending order?
 
 :::exercise
 Put these numbers in ascending order: $47, 39, 52, 40, 45$.

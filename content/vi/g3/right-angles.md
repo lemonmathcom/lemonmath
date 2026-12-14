@@ -120,10 +120,10 @@ Vậy chữ $L$ có góc vuông, chữ $V$ không có.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cho rằng cạnh dài hơn thì góc lớn hơn.** Sai: góc có cạnh $6$ cm lớn hơn góc có cạnh $3$ cm. Vì sao sai: độ lớn của góc không phụ thuộc độ dài cạnh. Đúng: hai góc vuông luôn "bằng nhau" dù cạnh dài ngắn khác nhau.
-- **Chỉ nhìn bằng mắt.** Sai: "Trông giống góc vuông nên là góc vuông". Vì sao sai: mắt rất dễ nhầm với góc gần vuông. Đúng: dùng ê-ke để kiểm tra.
-- **Đặt ê-ke sai đỉnh.** Sai: đặt góc vuông của ê-ke ở chỗ khác. Vì sao sai: đỉnh ê-ke phải trùng đỉnh của góc cần kiểm tra. Đúng: đặt đỉnh trùng đỉnh rồi cho một cạnh trùng một cạnh.
-- **Nhầm đỉnh.** Sai: góc đỉnh $O$, cạnh $OA$ và $OB$ có đỉnh là $A$. Vì sao sai: đỉnh là điểm chung của hai cạnh. Đúng: đỉnh là $O$.
+- **Cho rằng cạnh dài hơn thì góc lớn hơn.** **Dòng sai** góc có cạnh $6$ cm lớn hơn góc có cạnh $3$ cm. **Vì sao?** Độ lớn của góc không phụ thuộc độ dài cạnh. **Sửa lại** Hai góc vuông luôn "bằng nhau" dù cạnh dài ngắn khác nhau.
+- **Chỉ nhìn bằng mắt.** **Dòng sai** "Trông giống góc vuông nên là góc vuông". **Vì sao?** Mắt rất dễ nhầm với góc gần vuông. **Sửa lại** Dùng ê-ke để kiểm tra.
+- **Đặt ê-ke sai đỉnh.** **Dòng sai** đặt góc vuông của ê-ke ở chỗ khác. **Vì sao?** Đỉnh ê-ke phải trùng đỉnh của góc cần kiểm tra. **Sửa lại** Đặt đỉnh trùng đỉnh rồi cho một cạnh trùng một cạnh.
+- **Nhầm đỉnh.** **Dòng sai** góc đỉnh $O$, cạnh $OA$ và $OB$ có đỉnh là $A$. **Vì sao?** Đỉnh là điểm chung của hai cạnh. **Sửa lại** Đỉnh là $O$.
 :::
 
 ## Thuật ngữ
@@ -150,7 +150,7 @@ Quay lại câu hỏi đầu bài: muốn biết chắc một góc có phải g�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em cứ thử làm trước. Nếu vướng, hãy đọc gợi ý, rồi mới mở lời giải để so lại.
+**Gợi ý cho bài đầu.** Hai cạnh của góc cùng xuất phát từ điểm nào?
 
 :::exercise
 Một góc có đỉnh $K$, hai cạnh là $KA$ và $KB$.

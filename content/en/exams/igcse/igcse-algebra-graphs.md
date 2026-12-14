@@ -135,6 +135,8 @@ point: (3.732, 0) "3.73" above-right
 
 ## Similar exercises
 
+**A question to start with.** Which pair adds to the middle coefficient and multiplies to the product of the outer coefficients?
+
 :::exercise
 Factorise $6x^2+7x-3$.
 

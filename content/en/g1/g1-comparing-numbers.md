@@ -95,8 +95,8 @@ So the order is $2, 7, 9$.
 
 :::warning Mistakes to watch out for
 - **Opening the sign the wrong way.** This slip is a common one. Wrong: $4<2$. Why it is wrong: the mouth must open towards the greater number, and $4$ is greater than $2$. Right: $4>2$.
-- **Thinking the number that comes first is greater.** Wrong: $5>8$ because $5$ comes first. Why it is wrong: the number counted later is greater. Right: $5<8$.
-- **Forgetting that $0$ is the least.** Wrong: the least number in $0, 3, 6$ is $3$. Why it is wrong: $0$ is at the start of the row, so $0$ is less than every other number. Right: the least number is $0$.
+- **Thinking the number that comes first is greater.** **Incorrect** $5>8$ because $5$ comes first. **Why?** The number counted later is greater. **Correction** $5<8$.
+- **Forgetting that $0$ is the least.** **Incorrect** the least number in $0, 3, 6$ is $3$. **Why?** $0$ is at the start of the row, so $0$ is less than every other number. **Correction** The least number is $0$.
 :::
 
 ## Key terms
@@ -123,7 +123,7 @@ Back to the opening question: Nam has more sweets, because the number on the rig
 
 ## Practice
 
-Each exercise has the key idea and a hint to get you started. Try it yourself first, look at the hint if you are stuck, and open the solution last. Going slowly is fine.
+**A question to start with.** Which number do you say first when counting from one?
 
 :::exercise
 Write $>$, $<$ or $=$: $7 \;\square\; 5$.

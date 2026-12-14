@@ -255,10 +255,10 @@ So the stall should prepare about $150$ cups of soya milk.
 :::
 
 :::warning Common mistakes
-- **Mixing up "possible" and "certain".** Wrong: "Toss a coin $10$ times and you will definitely get heads $5$ times." Why it is wrong: each toss is down to chance; $10$ tosses could give $3$, $5$ or $7$ heads. Right: we can only say the number of heads is usually about half.
-- **Using the number of times as the probability.** Wrong: the experimental probability of "tails" is $18$. Why it is wrong: experimental probability is a ratio; divide by the total number of trials. Right: $\dfrac{18}{40}=0.45$.
-- **Dividing by the number of possible outcomes instead of the number of trials.** Wrong: a dice rolled $50$ times shows $6$ ten times, so the experimental probability is $\dfrac{10}{6}$. Why it is wrong: the denominator is the total number of rolls. Right: $\dfrac{10}{50}=\dfrac15$.
-- **Believing "it was tails last time, so it must be heads now".** Wrong: tails came up $4$ times in a row, so next time it must be heads. Why it is wrong: a coin does not "remember" earlier tosses; each toss can still be tails. Right: the next result is still down to chance.
+- **Mixing up "possible" and "certain".** **Incorrect** "Toss a coin $10$ times and you will definitely get heads $5$ times." **Why?** Each toss is down to chance; $10$ tosses could give $3$, $5$ or $7$ heads. **Correction** We can only say the number of heads is usually about half.
+- **Using the number of times as the probability.** **Incorrect** the experimental probability of "tails" is $18$. **Why?** Experimental probability is a ratio; divide by the total number of trials. **Correction** $\dfrac{18}{40}=0.45$.
+- **Dividing by the number of possible outcomes instead of the number of trials.** **Incorrect** a dice rolled $50$ times shows $6$ ten times, so the experimental probability is $\dfrac{10}{6}$. **Why?** The denominator is the total number of rolls. **Correction** $\dfrac{10}{50}=\dfrac15$.
+- **Believing "it was tails last time, so it must be heads now".** **Incorrect** tails came up $4$ times in a row, so next time it must be heads. **Why?** a coin does not "remember" earlier tosses; each toss can still be tails. **Correction** The next result is still down to chance.
 :::
 
 ## Key terms
@@ -287,7 +287,7 @@ The referee in the opening does not know which way the coin will land, but now y
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What does one outcome describe in each game?
 
 :::exercise
 List the possible outcomes in each game:

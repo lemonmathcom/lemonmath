@@ -156,11 +156,11 @@ So the car is about $85.8$ m from the foot of the building.
 :::
 
 :::warning Common mistakes
-- **Confusing the opposite and the adjacent side.** Wrong: writing $\sin B=\dfrac{AB}{BC}$ in a triangle right-angled at $A$. Why it is wrong: the side opposite the angle $B$ is $AC$, not $AB$. Right: $\sin B=\dfrac{AC}{BC}$ and $\cos B=\dfrac{AB}{BC}$.
-- **Leaving the calculator in the wrong mode.** Wrong: finding $\tan35^\circ$ while the calculator is in radian mode. Why it is wrong: the result is then completely wrong. Right: check that the calculator is in degree mode (DEG); test that $\tan45^\circ=1$.
-- **Forgetting the height of the eyes or of the instrument.** Wrong: finding only $12\tan35^\circ\approx8.4$ m and concluding that the tree is $8.4$ m tall. Why it is wrong: the angle of elevation is measured from the eyes, not from the ground. Right: add $1.6$ m to get $10.0$ m.
-- **Using the wrong relation.** Wrong: $AH^2=BH\cdot BC$. Why it is wrong: $BH\cdot BC$ equals $AB^2$. Right: $AH^2=BH\cdot CH$ and $AB^2=BH\cdot BC$.
-- **Rounding too early.** Wrong: rounding $\tan35^\circ$ to $0.7$ before multiplying. Why it is wrong: the error grows when multiplied by large numbers. Right: keep many digits and round only the final result.
+- **Confusing the opposite and the adjacent side.** **Incorrect** writing $\sin B=\dfrac{AB}{BC}$ in a triangle right-angled at $A$. **Why?** The side opposite the angle $B$ is $AC$, not $AB$. **Correction** $\sin B=\dfrac{AC}{BC}$ and $\cos B=\dfrac{AB}{BC}$.
+- **Leaving the calculator in the wrong mode.** **Incorrect** finding $\tan35^\circ$ while the calculator is in radian mode. **Why?** The result is then completely wrong. **Correction** Check that the calculator is in degree mode (DEG); test that $\tan45^\circ=1$.
+- **Forgetting the height of the eyes or of the instrument.** **Incorrect** finding only $12\tan35^\circ\approx8.4$ m and concluding that the tree is $8.4$ m tall. **Why?** The angle of elevation is measured from the eyes, not from the ground. **Correction** Add $1.6$ m to get $10.0$ m.
+- **Using the wrong relation.** **Incorrect** $AH^2=BH\cdot BC$. **Why?** $BH\cdot BC$ equals $AB^2$. **Correction** $AH^2=BH\cdot CH$ and $AB^2=BH\cdot BC$.
+- **Rounding too early.** **Incorrect** rounding $\tan35^\circ$ to $0.7$ before multiplying. **Why?** The error grows when multiplied by large numbers. **Correction** Keep many digits and round only the final result.
 :::
 
 **Connections.** This lesson uses Pythagoras' theorem, similar triangles, the area of a triangle and trigonometric ratios. These relations are also tools for the circle geometry in the previous topic, and trigonometric ratios will be extended to any angle in grades 10 and 11.
@@ -190,7 +190,7 @@ So the car is about $85.8$ m from the foot of the building.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which side lies opposite the right angle?
 
 :::exercise
 Triangle $ABC$ is right-angled at $A$ with $AB=5$ and $AC=12$. Find $\sin B$, $\cos B$, $\tan B$, $\cot B$.

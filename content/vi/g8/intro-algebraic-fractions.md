@@ -172,9 +172,9 @@ Vậy chi phí trung bình mỗi tờ là $7\,000$ đồng khi in $100$ tờ và
 :::
 
 :::warning Những sai lầm thường gặp
-- **Rút gọn các số hạng thay vì nhân tử.** Sai: $\dfrac{x+2}{x}=2$ (gạch $x$ ở tử và mẫu). Lí do sai: $x+2$ là một tổng chứ không phải tích có nhân tử $x$; với $x=1$ ta có $\dfrac{3}{1}=3\neq2$. Đúng: phân thức $\dfrac{x+2}{x}$ không rút gọn được.
-- **Đổi dấu sai.** Sai: $\dfrac{x-3}{3-x}=1$. Lí do sai: $3-x=-(x-3)$. Đúng: $\dfrac{x-3}{3-x}=-1$.
-- **Quên điều kiện xác định.** Sai: nói $\dfrac{x^2-4}{x+2}=x-2$ với mọi $x$. Lí do sai: phân thức bên trái không xác định khi $x=-2$. Đúng: $\dfrac{x^2-4}{x+2}=x-2$ với $x\neq-2$.
+- **Rút gọn các số hạng thay vì nhân tử.** **Dòng sai** $\dfrac{x+2}{x}=2$ (gạch $x$ ở tử và mẫu). **Vì sao?** $x+2$ là một tổng chứ không phải tích có nhân tử $x$; với $x=1$ ta có $\dfrac{3}{1}=3\neq2$. **Sửa lại** Phân thức $\dfrac{x+2}{x}$ không rút gọn được.
+- **Đổi dấu sai.** **Dòng sai** $\dfrac{x-3}{3-x}=1$. **Vì sao?** $3-x=-(x-3)$. **Sửa lại** $\dfrac{x-3}{3-x}=-1$.
+- **Quên điều kiện xác định.** **Dòng sai** nói $\dfrac{x^2-4}{x+2}=x-2$ với mọi $x$. **Vì sao?** Phân thức bên trái không xác định khi $x=-2$. **Sửa lại** $\dfrac{x^2-4}{x+2}=x-2$ với $x\neq-2$.
 :::
 
 Bây giờ đến lượt bạn. Gõ đáp án vào ô, ví dụ `(x - 3)/3`, hoặc bấm **Bàn phím toán** để gõ phân số như viết trên giấy, rồi bấm **Kiểm tra**. Trang chấm theo giá trị nên $\dfrac{x-3}{3}$ hay $\dfrac{x}{3}-1$ đều được tính là đúng; còn nếu biểu thức vẫn rút gọn tiếp được, trang sẽ nhắc bạn.
@@ -236,7 +236,7 @@ Vậy $\dfrac{2-x}{x^2-4}=-\dfrac{1}{x+2}$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Tử và mẫu có đều là đa thức không?
 
 :::exercise
 Biểu thức nào sau đây là phân thức đại số?

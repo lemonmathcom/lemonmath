@@ -110,8 +110,8 @@ Vậy Lan mua $4$ bút và $5$ vở. Bài sau sẽ chỉ cách tìm nghiệm nà
 :::
 
 :::warning Những sai lầm thường gặp
-- **Đảo thứ tự trong cặp số.** Sai: "$(5; 4)$ là cách mua $4$ bút, $5$ vở". Lí do sai: số đứng trước là $x$, tức là số bút. Đúng: cách mua đó là $(4; 5)$.
-- **Chỉ kiểm tra một phương trình của hệ.** Sai: "$(3; -1)$ thoả mãn $2x-y=7$ nên là nghiệm của hệ $x+y=3$, $2x-y=7$". Lí do sai: $3+(-1)=2\neq3$. Đúng: phải thoả mãn **cả hai** phương trình.
+- **Đảo thứ tự trong cặp số.** **Dòng sai** "$(5; 4)$ là cách mua $4$ bút, $5$ vở". **Vì sao?** Số đứng trước là $x$, tức là số bút. **Sửa lại** Cách mua đó là $(4; 5)$.
+- **Chỉ kiểm tra một phương trình của hệ.** **Dòng sai** "$(3; -1)$ thoả mãn $2x-y=7$ nên là nghiệm của hệ $x+y=3$, $2x-y=7$". **Vì sao?** $3+(-1)=2\neq3$. **Sửa lại** Phải thoả mãn **cả hai** phương trình.
 - **Cho rằng $0x+3y=6$ không phải phương trình bậc nhất hai ẩn.** Lí do sai: chỉ cần $a$ hoặc $b$ khác $0$. Đúng: đây vẫn là phương trình bậc nhất hai ẩn, tập nghiệm là đường thẳng $y=2$.
 :::
 
@@ -138,7 +138,7 @@ Quay lại câu hỏi của Lan: mỗi cách mua vừa hết tiền là một ng
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn cứ tự làm trước, vướng ở đâu thì xem gợi ý, rồi mới mở lời giải để đối chiếu. Sai một lần cũng không sao, vì chỗ sai thường chính là chỗ giúp ta nhớ lâu.
+**Gợi ý cho bài đầu.** Mỗi phương trình có mấy ẩn và các ẩn xuất hiện với số mũ nào?
 
 :::exercise
 Trong các phương trình sau, phương trình nào là phương trình bậc nhất hai ẩn?

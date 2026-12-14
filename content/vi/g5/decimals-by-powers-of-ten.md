@@ -135,9 +135,9 @@ Vậy a) $100$; b) $100$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Chuyển dấu phẩy sai hướng.** Sai: $45{,}6:10=456$. Vì sao sai: chia thì số bé đi, dấu phẩy phải chuyển sang trái. Đúng: $4{,}56$.
-- **Quên viết thêm chữ số $0$.** Sai: $6{,}2\times1000=62$. Vì sao sai: dấu phẩy phải chuyển ba chữ số mà $6{,}2$ chỉ có một chữ số thập phân, cần viết thêm hai chữ số $0$. Đúng: $6200$.
-- **Nhầm nhân với $0{,}1$ là nhân với $10$.** Sai: $56\times0{,}1=560$. Vì sao sai: $0{,}1=\dfrac{1}{10}$ nên nhân với $0{,}1$ là chia cho $10$. Đúng: $5{,}6$.
+- **Chuyển dấu phẩy sai hướng.** **Dòng sai** $45{,}6:10=456$. **Vì sao?** Chia thì số bé đi, dấu phẩy phải chuyển sang trái. **Sửa lại** $4{,}56$.
+- **Quên viết thêm chữ số $0$.** **Dòng sai** $6{,}2\times1000=62$. **Vì sao?** Dấu phẩy phải chuyển ba chữ số mà $6{,}2$ chỉ có một chữ số thập phân, cần viết thêm hai chữ số $0$. **Sửa lại** $6200$.
+- **Nhầm nhân với $0{,}1$ là nhân với $10$.** **Dòng sai** $56\times0{,}1=560$. **Vì sao?** $0{,}1=\dfrac{1}{10}$ nên nhân với $0{,}1$ là chia cho $10$. **Sửa lại** $5{,}6$.
 :::
 
 ## Thuật ngữ
@@ -165,7 +165,7 @@ Vậy a) $100$; b) $100$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi nhân với mười, dấu phẩy dịch theo hướng nào?
 
 :::exercise
 Tính nhẩm: a) $4{,}26\times10$; b) $0{,}035\times100$; c) $7{,}8\times1000$; d) $0{,}5\times1000$.

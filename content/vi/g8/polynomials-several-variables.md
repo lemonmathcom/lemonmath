@@ -153,10 +153,10 @@ Vậy hai lớp trả $24\,000x+10\,000y+26\,000$ đồng, và lớp 8B trả nh
 :::
 
 :::warning Những sai lầm thường gặp
-- **Không đổi dấu khi bỏ ngoặc có dấu trừ.** Sai: $(x^2-3x)-(2x^2-x)=x^2-3x-2x^2-x$. Lí do sai: dấu $-$ trước ngoặc tác động lên cả $2x^2$ và $-x$. Đúng: $x^2-3x-2x^2+x=-x^2-2x$.
-- **Cộng các hạng tử không đồng dạng.** Sai: $2x^2y+3xy^2=5x^3y^3$. Lí do sai: $x^2y$ và $xy^2$ có phần biến khác nhau nên không cộng được. Đúng: để nguyên $2x^2y+3xy^2$.
-- **Tìm bậc trước khi thu gọn.** Sai: đa thức $x^3+2x-x^3+1$ có bậc $3$. Lí do sai: hai hạng tử $x^3$ triệt tiêu nhau. Đúng: thu gọn thành $2x+1$, bậc $1$.
-- **Bỏ quên hệ số $1$.** Sai: hệ số của $x$ trong $x+2x$ là $0$ nên tổng là $2x$. Lí do sai: $x=1\cdot x$. Đúng: $x+2x=(1+2)x=3x$.
+- **Không đổi dấu khi bỏ ngoặc có dấu trừ.** **Dòng sai** $(x^2-3x)-(2x^2-x)=x^2-3x-2x^2-x$. **Vì sao?** Dấu $-$ trước ngoặc tác động lên cả $2x^2$ và $-x$. **Sửa lại** $x^2-3x-2x^2+x=-x^2-2x$.
+- **Cộng các hạng tử không đồng dạng.** **Dòng sai** $2x^2y+3xy^2=5x^3y^3$. **Vì sao?** $x^2y$ và $xy^2$ có phần biến khác nhau nên không cộng được. **Sửa lại** Để nguyên $2x^2y+3xy^2$.
+- **Tìm bậc trước khi thu gọn.** **Dòng sai** đa thức $x^3+2x-x^3+1$ có bậc $3$. **Vì sao?** Hai hạng tử $x^3$ triệt tiêu nhau. **Sửa lại** Thu gọn thành $2x+1$, bậc $1$.
+- **Bỏ quên hệ số $1$.** **Dòng sai** hệ số của $x$ trong $x+2x$ là $0$ nên tổng là $2x$. **Vì sao?** $x=1\cdot x$. **Sửa lại** $x+2x=(1+2)x=3x$.
 :::
 
 **Kết nối.** Đa thức dựa trên biểu thức chứa chữ và lũy thừa mà bạn đã học ở lớp 7. Cộng và trừ đa thức là nền cho phép nhân đa thức, hằng đẳng thức và phân tích đa thức thành nhân tử ở các bài sau, và đa thức một biến sẽ trở lại khi học hàm số.
@@ -186,7 +186,7 @@ Vậy hai lớp trả $24\,000x+10\,000y+26\,000$ đồng, và lớp 8B trả nh
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Muốn tìm bậc của đơn thức, em cộng những số mũ nào?
 
 :::exercise
 Tìm hệ số và bậc của các đơn thức sau:

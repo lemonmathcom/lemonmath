@@ -165,7 +165,7 @@ Quay lại câu hỏi đầu bài: biết bán kính, ta tính được vỏ m�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn hãy tự làm trước, bí rồi hãy bấm xem lời giải. Làm sai một lần cũng có ích, vì nhờ đó bạn biết mình vướng ở đâu.
+**Gợi ý cho bài đầu.** Đề cho bán kính hay đường kính của hình cầu?
 
 :::exercise
 Tính diện tích mặt cầu và thể tích của hình cầu có bán kính $5$ cm (làm tròn kết quả đến hàng phần trăm).

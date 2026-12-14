@@ -107,9 +107,9 @@ So it is $4$ km from An's house to the school.
 :::
 
 :::warning Mistakes to watch out for
-- **Between does not always mean midpoint.** Wrong: $M$ is between $A$ and $B$, so $M$ is the midpoint. Why it is wrong: suppose $AM=3$ cm and $MB=7$ cm. Then $M$ is still between $A$ and $B$, but the two parts are not equal. Right: we also need $MA=MB$.
-- **Forgetting to halve.** Wrong: $M$ is the midpoint of $AB=12$ cm so $AM=12$ cm. Why it is wrong: $AM$ is only half of $AB$. Right: $AM=12\div2=6$ cm.
-- **Forgetting to double.** Wrong: $MA=7$ cm so $AB=7$ cm. Why it is wrong: $AB$ is made of two parts, $MA$ and $MB$. Right: $AB=7\times2=14$ cm.
+- **Between does not always mean midpoint.** **Incorrect** $M$ is between $A$ and $B$, so $M$ is the midpoint. **Why?** Suppose $AM=3$ cm and $MB=7$ cm. Then $M$ is still between $A$ and $B$, but the two parts are not equal. **Correction** We also need $MA=MB$.
+- **Forgetting to halve.** **Incorrect** $M$ is the midpoint of $AB=12$ cm so $AM=12$ cm. **Why?** $AM$ is only half of $AB$. **Correction** $AM=12\div2=6$ cm.
+- **Forgetting to double.** **Incorrect** $MA=7$ cm so $AB=7$ cm. **Why?** $AB$ is made of two parts, $MA$ and $MB$. **Correction** $AB=7\times2=14$ cm.
 - **Forgetting the unit.** Wrong: "Answer: $6$". Right: "Answer: $6$ cm".
 Many people slip up in these places, so don't worry if you do. Check your answer by putting the two parts back together and you will see it straight away.
 :::
@@ -138,7 +138,7 @@ So what about the question at the start? The school is between the two houses an
 
 ## Practice
 
-Every exercise gives you the idea you need and a hint for getting started. Have a go on your own first. If you get stuck, read the hint, and only then open the solution to compare.
+**A question to start with.** In what order do the points appear from left to right?
 
 :::exercise
 On a straight line there are four points $P$, $Q$, $R$, $S$ in this order from left to right.

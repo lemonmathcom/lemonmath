@@ -134,6 +134,8 @@ Her mean number of successful shots is $np=7$, with standard deviation $\sqrt{10
 
 ## Similar exercises
 
+**A question to start with.** What is the complement of “at least once”?
+
 :::exercise
 A fair die is rolled $4$ times. Find the probability of getting at least one six.
 

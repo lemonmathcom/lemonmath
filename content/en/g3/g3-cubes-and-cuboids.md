@@ -99,7 +99,7 @@ So Nam uses $12$ cubes.
 :::
 
 :::warning Mistakes to watch out for
-- **Mixing up a flat shape and a solid.** Wrong: "a cube is a square". Why it is wrong: a square is a flat shape, while a cube has $6$ faces that are squares. Right: every face of a cube is a square.
+- **Mixing up a flat shape and a solid.** **Incorrect** "a cube is a square". **Why?** a square is a flat shape, while a cube has $6$ faces that are squares. **Correction** Every face of a cube is a square.
 - **Mixing up vertices and edges.** These two numbers are easy to swap. Wrong: a cube has $12$ vertices. Why it is wrong: $12$ is the number of edges. Right: it has $8$ vertices and $12$ edges. Count the corners and the line segments separately and you will not mix them up.
 - **No unit.** Wrong: "Answer: $12$". Right: "Answer: $12$ cubes". The unit tells the reader what you counted.
 :::
@@ -127,7 +127,7 @@ Back to Nam's question: the dice and the box of chalk have the same number of fa
 
 ## Practice
 
-Each exercise has a short reminder of what you need and a hint to get you started. Have a go on your own first, and don't worry if you get stuck. Then open the solution and compare.
+**A question to start with.** How could you count each face of a die just once?
 
 :::exercise
 Fill in the blanks: a cube has $\ldots$ faces, $\ldots$ vertices and $\ldots$ edges.

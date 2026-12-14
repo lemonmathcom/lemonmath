@@ -153,7 +153,7 @@ The clock question has its answer: the tip turns through as many degrees as the 
 
 ## Practice
 
-Each exercise comes with what you need to know and some steps to start. Try it yourself first, and open the solution when you are stuck. A little patience now will make arcs and chords feel natural.
+**A question to start with.** Where do the arms of the central angle meet the circle?
 
 :::exercise
 An angle at the centre has $\angle AOB=65^\circ$. Find the measures of the minor arc $AB$ and the major arc $AB$.

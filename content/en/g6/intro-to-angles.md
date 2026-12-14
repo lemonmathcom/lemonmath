@@ -196,10 +196,10 @@ So at $2$, $3$ and $4$ o'clock the angle between the hands is $60^\circ$ (acute)
 :::
 
 :::warning Common mistakes
-- **Not putting the vertex in the middle.** Wrong: the angle with vertex $O$ and arms $Ox$, $Oy$ is written $\widehat{Oxy}$. Why it is wrong: in a three-letter name, the middle letter is the vertex. Right: $\widehat{xOy}$.
-- **Reading the wrong scale on the protractor.** Wrong: reading $115^\circ$ for an acute angle. Why it is wrong: you must read the scale whose $0$ is on the first arm. Right: read the same scale, giving $65^\circ$.
-- **Thinking an angle close to $90^\circ$ is a right angle.** Wrong: an angle of $89^\circ$ is a right angle. Why it is wrong: a right angle is exactly $90^\circ$. Right: $89^\circ$ is an acute angle.
-- **Thinking longer arms make a bigger angle.** Wrong: drawing longer arms makes the angle larger. Why it is wrong: the arms are rays that go on for ever; the size depends only on the opening between them. Right: the angle is the same whether its arms are drawn long or short.
+- **Not putting the vertex in the middle.** **Incorrect** the angle with vertex $O$ and arms $Ox$, $Oy$ is written $\widehat{Oxy}$. **Why?** In a three-letter name, the middle letter is the vertex. **Correction** $\widehat{xOy}$.
+- **Reading the wrong scale on the protractor.** **Incorrect** reading $115^\circ$ for an acute angle. **Why?** You must read the scale whose $0$ is on the first arm. **Correction** Read the same scale, giving $65^\circ$.
+- **Thinking an angle close to $90^\circ$ is a right angle.** **Incorrect** an angle of $89^\circ$ is a right angle. **Why?** a right angle is exactly $90^\circ$. **Correction** $89^\circ$ is an acute angle.
+- **Thinking longer arms make a bigger angle.** **Incorrect** drawing longer arms makes the angle larger. **Why?** The arms are rays that go on for ever; the size depends only on the opening between them. **Correction** The angle is the same whether its arms are drawn long or short.
 :::
 
 ## Key terms
@@ -229,7 +229,7 @@ The clock hands from the opening now have sizes: $90^\circ$ at $3$ o'clock, $180
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which letter sits in the middle of the angle name?
 
 :::exercise
 Angle $\widehat{ABC}$ is given. State its vertex and its arms.

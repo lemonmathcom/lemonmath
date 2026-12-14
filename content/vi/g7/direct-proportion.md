@@ -201,9 +201,9 @@ Vậy ba phần là $390$, $260$ và $130$. Phần ứng với số nhỏ nhất
 :::
 
 :::warning Những sai lầm thường gặp
-- **Cho rằng "một đại lượng tăng thì đại lượng kia tăng" là tỉ lệ thuận.** Sai: với $y=x+2$, khi $x$ tăng thì $y$ cũng tăng nên $y$ tỉ lệ thuận với $x$. Lí do sai: $\dfrac{y}{x}$ không đổi mới là tỉ lệ thuận, mà ở đây $\dfrac31$, $\dfrac42$, $\dfrac53$ khác nhau. Đúng: phải kiểm tra thương $\dfrac yx$ có không đổi hay không.
-- **Dùng tỉ lệ thuận cho bài tỉ lệ nghịch.** Sai: $6$ công nhân làm $20$ ngày thì $8$ công nhân làm $\dfrac{20\cdot8}6\approx26{,}7$ ngày. Lí do sai: thêm người thì phải làm nhanh hơn, số ngày không thể tăng. Đúng: $x=\dfrac{6\cdot20}8=15$ ngày.
-- **Viết tỉ số không ngược cho đại lượng tỉ lệ nghịch.** Sai: $\dfrac{x_1}{x_2}=\dfrac{y_1}{y_2}$. Lí do sai: đó là tính chất của tỉ lệ thuận. Đúng: $\dfrac{x_1}{x_2}=\dfrac{y_2}{y_1}$, hoặc dùng tích $x_1y_1=x_2y_2$.
+- **Cho rằng "một đại lượng tăng thì đại lượng kia tăng" là tỉ lệ thuận.** **Dòng sai** với $y=x+2$, khi $x$ tăng thì $y$ cũng tăng nên $y$ tỉ lệ thuận với $x$. **Vì sao?** $\dfrac{y}{x}$ không đổi mới là tỉ lệ thuận, mà ở đây $\dfrac31$, $\dfrac42$, $\dfrac53$ khác nhau. **Sửa lại** Phải kiểm tra thương $\dfrac yx$ có không đổi hay không.
+- **Dùng tỉ lệ thuận cho bài tỉ lệ nghịch.** **Dòng sai** $6$ công nhân làm $20$ ngày thì $8$ công nhân làm $\dfrac{20\cdot8}6\approx26{,}7$ ngày. **Vì sao?** Thêm người thì phải làm nhanh hơn, số ngày không thể tăng. **Sửa lại** $x=\dfrac{6\cdot20}8=15$ ngày.
+- **Viết tỉ số không ngược cho đại lượng tỉ lệ nghịch.** **Dòng sai** $\dfrac{x_1}{x_2}=\dfrac{y_1}{y_2}$. **Vì sao?** Đó là tính chất của tỉ lệ thuận. **Sửa lại** $\dfrac{x_1}{x_2}=\dfrac{y_2}{y_1}$, hoặc dùng tích $x_1y_1=x_2y_2$.
 :::
 
 **Kết nối.** Bài này dùng lại tỉ lệ thức và dãy tỉ số bằng nhau ở bài trước: cả hai tính chất của đại lượng tỉ lệ đều là tỉ lệ thức, còn bài chia theo tỉ lệ chính là dãy tỉ số bằng nhau. Những công thức $y=kx$ và $y=\dfrac ax$ cũng là hai ví dụ đầu tiên về việc một đại lượng phụ thuộc vào đại lượng khác, ý tưởng bạn sẽ gặp lại nhiều lần ở các lớp sau. Còn câu hỏi ở đầu bài thì đã có lời đáp: chia được hay nhân được, quyết định ở chỗ thương hay tích mới không đổi.
@@ -233,7 +233,7 @@ Vậy ba phần là $390$, $260$ và $130$. Phần ứng với số nhỏ nhất
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi một đại lượng tăng gấp đôi, đại lượng kia thay đổi thế nào?
 
 :::exercise
 Trong các trường hợp sau, hai đại lượng nào tỉ lệ thuận, tỉ lệ nghịch, hay không tỉ lệ? Nếu có, tìm hệ số tỉ lệ.

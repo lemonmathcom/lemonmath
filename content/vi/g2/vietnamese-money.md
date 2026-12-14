@@ -96,8 +96,8 @@ Tức là $4\,000$ đồng.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên nghìn khi cộng tiền.** Sai: $2\,000$ đồng $+\ 5\,000$ đồng $=7$ đồng. Vì sao sai: 2 nghìn cộng 5 nghìn được 7 nghìn, không phải 7. Đúng: $7\,000$ đồng.
-- **Cộng nhầm số tờ với số tiền.** Sai: ba tờ $2\,000$ đồng là $5\,000$ đồng vì $3+2=5$. Vì sao sai: mỗi tờ có 2 nghìn đồng, ba tờ có $2+2+2=6$ nghìn đồng. Đúng: $6\,000$ đồng.
+- **Quên nghìn khi cộng tiền.** **Dòng sai** $2\,000$ đồng $+\ 5\,000$ đồng $=7$ đồng. **Vì sao?** 2 nghìn cộng 5 nghìn được 7 nghìn, không phải 7. **Sửa lại** $7\,000$ đồng.
+- **Cộng nhầm số tờ với số tiền.** **Dòng sai** ba tờ $2\,000$ đồng là $5\,000$ đồng vì $3+2=5$. **Vì sao?** Mỗi tờ có 2 nghìn đồng, ba tờ có $2+2+2=6$ nghìn đồng. **Sửa lại** $6\,000$ đồng.
 - **Quên đơn vị trong đáp số.** Sai: "Đáp số: $4\,000$". Đúng: "Đáp số: $4\,000$ đồng".
 :::
 
@@ -122,7 +122,7 @@ Tức là $4\,000$ đồng.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mỗi số tiền có bao nhiêu nghìn đồng?
 
 :::exercise
 Viết cách đọc các số tiền sau: $2\,000$ đồng, $10\,000$ đồng, $50\,000$ đồng.

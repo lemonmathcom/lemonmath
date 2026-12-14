@@ -186,10 +186,10 @@ So the marked price of the shoes is $300$ thousand dong.
 :::
 
 :::warning Common mistakes
-- **Multiplying when you should divide.** Wrong: "$\dfrac23$ of a number is $18$, so the number is $18\cdot\dfrac23=12$." Why it is wrong: $12$ is smaller than $18$, but the whole must be bigger than its part. Right: $18:\dfrac23=27$.
-- **Dividing when you should multiply.** Wrong: "$\dfrac35$ of $40$ is $40:\dfrac35=\dfrac{200}{3}$." Why it is wrong: the whole, $40$, is already known; we only need to take a part of it. Right: $40\cdot\dfrac35=24$.
-- **Taking the fraction of the wrong quantity.** Wrong: the price after a $\dfrac15$ discount is $240$, so the original price is $240+240\cdot\dfrac15=288$. Why it is wrong: the $\dfrac15$ is of the original price, not of $240$. Right: $240:\dfrac45=300$.
-- **Skipping the "remaining part" step.** Wrong: "$\dfrac15$ off, paid $240$ thousand, so the original price is $240:\dfrac15=1200$." Why it is wrong: $240$ thousand matches the part still paid, which is $\dfrac45$, not $\dfrac15$. Right: $240:\dfrac45=300$.
+- **Multiplying when you should divide.** **Incorrect** "$\dfrac23$ of a number is $18$, so the number is $18\cdot\dfrac23=12$." **Why?** $12$ is smaller than $18$, but the whole must be bigger than its part. **Correction** $18:\dfrac23=27$.
+- **Dividing when you should multiply.** **Incorrect** "$\dfrac35$ of $40$ is $40:\dfrac35=\dfrac{200}{3}$." **Why?** The whole, $40$, is already known; we only need to take a part of it. **Correction** $40\cdot\dfrac35=24$.
+- **Taking the fraction of the wrong quantity.** **Incorrect** the price after a $\dfrac15$ discount is $240$, so the original price is $240+240\cdot\dfrac15=288$. **Why?** The $\dfrac15$ is of the original price, not of $240$. **Correction** $240:\dfrac45=300$.
+- **Skipping the "remaining part" step.** **Incorrect** "$\dfrac15$ off, paid $240$ thousand, so the original price is $240:\dfrac15=1200$." **Why?** $240$ thousand matches the part still paid, which is $\dfrac45$, not $\dfrac15$. **Correction** $240:\dfrac45=300$.
 :::
 
 ## Key terms
@@ -215,7 +215,7 @@ Ms Mai saves $60$ thousand dong, and Mr Tuấn's shoes originally cost $300$ tho
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** To find two thirds, how many equal parts would you make?
 
 :::exercise
 Work out:

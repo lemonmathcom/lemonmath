@@ -7,6 +7,8 @@ type: test
 
 Taking a full exam under exam conditions is the best rehearsal there is. You find out where the time goes, which kinds of questions still slow you down, and how it feels to write clear conclusions when you are tired. This practice exam follows the AP Statistics format from May 2027. All questions are written by Lemonmath; they are not real AP questions, but they cover the five units in about the official proportions.
 
+If two options seem plausible, jot down the word that makes you hesitate. Later, check whether it refers to the observed sample or the whole population.
+
 ## How to take this exam
 
 | | Section I | Section II |

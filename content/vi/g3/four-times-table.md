@@ -107,9 +107,9 @@ Vậy xếp được $7$ đĩa.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Lấy sai hàng liền kề.** Chỗ này nhiều bạn hay nhầm. Sai: $4\times7=24$. Vì sao sai: $24$ là $4\times6$, em quên thêm một nhóm $4$. Đúng: $4\times7=24+4=28$.
-- **Cộng thay cho nhân.** Sai: $4\times6=10$. Vì sao sai: $4+6$ là phép cộng, còn $4\times6$ là $6$ nhóm, mỗi nhóm $4$. Đúng: $4\times6=24$.
-- **Chia nhầm với tích gần đúng.** Sai: $36:4=8$. Vì sao sai: $4\times8=32$, không phải $36$. Đúng: $4\times9=36$ nên $36:4=9$. Em thử lại bằng phép nhân là biết ngay mình đúng hay sai.
+- **Lấy sai hàng liền kề.** **Dòng sai** $4\times7=24$. **Vì sao?** $24$ là $4\times6$, em quên thêm một nhóm $4$. **Sửa lại** $4\times7=24+4=28$.
+- **Cộng thay cho nhân.** **Dòng sai** $4\times6=10$. **Vì sao?** $4+6$ là phép cộng, còn $4\times6$ là $6$ nhóm, mỗi nhóm $4$. **Sửa lại** $4\times6=24$.
+- **Chia nhầm với tích gần đúng.** **Dòng sai** $36:4=8$. **Vì sao?** $4\times8=32$, không phải $36$. **Sửa lại** $4\times9=36$ nên $36:4=9$. Em thử lại bằng phép nhân là biết ngay mình đúng hay sai.
 - **Quên đơn vị.** Sai: "Đáp số: $24$". Đúng: "Đáp số: $24$ bạn". Có đơn vị thì người đọc mới biết em đang đếm gì.
 :::
 
@@ -138,7 +138,7 @@ Quay lại câu hỏi đầu bài: nhờ bảng nhân, em tính được số ch
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, sai cũng không sao, rồi hãy bấm xem lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Nếu đã biết hai lần bốn, em thêm mấy để được ba lần bốn?
 
 :::exercise
 Tính:

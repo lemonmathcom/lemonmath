@@ -132,10 +132,10 @@ Write the set $X$ of natural numbers $x$ satisfying $17<x\le22$. How many elemen
 :::
 
 :::warning Mistakes to avoid
-- **Allowing a number to start with $0$.** Wrong: the smallest three-digit number made from $0$, $3$, $7$ is $037$. Why it is wrong: $037=37$ has only two digits. Right: $307$.
-- **Breaking the Roman numeral rules.** Wrong: $4=\text{IIII}$. Why it is wrong: I is not written more than three times in a row. Right: $4=\text{IV}$.
-- **Comparing from the right.** Wrong: $4057>4075$ because $7>5$ at the end. Why it is wrong: we must compare from the highest place. Right: in the tens place $5<7$, so $4057<4075$.
-- **Thinking $0$ has $-1$ before it.** Wrong: the number before $0$ is $-1$. Why it is wrong: $-1$ is not a natural number. Right: in $\mathbb{N}$, the number $0$ has no number before it.
+- **Allowing a number to start with $0$.** **Incorrect** the smallest three-digit number made from $0$, $3$, $7$ is $037$. **Why?** $037=37$ has only two digits. **Correction** $307$.
+- **Breaking the Roman numeral rules.** **Incorrect** $4=\text{IIII}$. **Why?** I is not written more than three times in a row. **Correction** $4=\text{IV}$.
+- **Comparing from the right.** **Incorrect** $4057>4075$ because $7>5$ at the end. **Why?** We must compare from the highest place. **Correction** In the tens place $5<7$, so $4057<4075$.
+- **Thinking $0$ has $-1$ before it.** **Incorrect** the number before $0$ is $-1$. **Why?** $-1$ is not a natural number. **Correction** In $\mathbb{N}$, the number $0$ has no number before it.
 :::
 
 ## Key terms
@@ -166,7 +166,7 @@ Write the set $X$ of natural numbers $x$ satisfying $17<x\le22$. How many elemen
 
 ## Practice
 
-Try each one yourself first, then open the solution.
+**A question to start with.** Which places contain a zero?
 
 :::exercise
 **Question 1.** Break down $90\,506$ by places. Which place is the digit $5$ in, and what is its value?

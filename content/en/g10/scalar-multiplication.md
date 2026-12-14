@@ -247,6 +247,8 @@ From a small question about three friends on bicycles we have come a long way: a
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; if you get stuck, choose two base vectors and write everything in terms of them, and the way forward usually appears. Then open the solution and compare.
 
+**A question to start with.** Can a negative multiplier make a vector’s length negative?
+
 :::exercise
 Suppose $|\vec{a}| = 6$. Find $|2\vec{a}|$, $\left|-\dfrac{1}{2}\vec{a}\right|$ and $|0\vec{a}|$. Which of the two vectors $2\vec{a}$ and $-\dfrac{1}{2}\vec{a}$ has the same direction as $\vec{a}$?
 

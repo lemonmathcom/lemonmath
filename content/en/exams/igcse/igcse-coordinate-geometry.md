@@ -118,6 +118,8 @@ A sketch is still worth the few seconds it takes. It does not need to be accurat
 
 ## Similar exercises
 
+**A question to start with.** From the first point to the second, does the vertical coordinate rise or fall?
+
 :::exercise
 Find the gradient of the line through $(-2,\ 5)$ and $(4,\ -1)$.
 

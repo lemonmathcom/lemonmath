@@ -244,10 +244,10 @@ So $96$ tiles are needed, costing $4320$ thousand dong, that is, $4$ million $32
 :::
 
 :::warning Common mistakes
-- **Mixing up perimeter and area.** Wrong: "A garden $12$ m long and $8$ m wide needs $96$ m of fencing." Why it is wrong: $96$ is the area ($\text{m}^2$), but a fence runs along the boundary. Right: it needs $2\cdot(12+8)=40$ m of fencing.
-- **Finding the area of a parallelogram by multiplying adjacent sides.** Wrong: a parallelogram with sides $10$ cm and $6$ cm has $S=10\cdot6=60\ \text{cm}^2$. Why it is wrong: a side must be multiplied by its corresponding height, which is shorter than the slanted side. Right: with height $5$ cm, $S=10\cdot5=50\ \text{cm}^2$.
-- **Forgetting to divide by $2$.** Wrong: a rhombus with diagonals $8$ cm and $6$ cm has $S=48\ \text{cm}^2$. Why it is wrong: $8\cdot6$ is the area of the surrounding rectangle, and the rhombus is only half of it. Right: $S=24\ \text{cm}^2$. The same goes for a trapezium.
-- **Combining measurements in different units.** Wrong: the room is $6$ m long, the tile has side $50$ cm, so work out $6:50$. Why it is wrong: metres and centimetres are not the same unit. Right: change $6\ \text{m}=600\ \text{cm}$ first, then calculate.
+- **Mixing up perimeter and area.** **Incorrect** "A garden $12$ m long and $8$ m wide needs $96$ m of fencing." **Why?** $96$ is the area ($\text{m}^2$), but a fence runs along the boundary. **Correction** It needs $2\cdot(12+8)=40$ m of fencing.
+- **Finding the area of a parallelogram by multiplying adjacent sides.** **Incorrect** a parallelogram with sides $10$ cm and $6$ cm has $S=10\cdot6=60\ \text{cm}^2$. **Why?** a side must be multiplied by its corresponding height, which is shorter than the slanted side. **Correction** With height $5$ cm, $S=10\cdot5=50\ \text{cm}^2$.
+- **Forgetting to divide by $2$.** **Incorrect** a rhombus with diagonals $8$ cm and $6$ cm has $S=48\ \text{cm}^2$. **Why?** $8\cdot6$ is the area of the surrounding rectangle, and the rhombus is only half of it. **Correction** $S=24\ \text{cm}^2$. The same goes for a trapezium.
+- **Combining measurements in different units.** **Incorrect** the room is $6$ m long, the tile has side $50$ cm, so work out $6:50$. **Why?** Metres and centimetres are not the same unit. **Correction** Change $6\ \text{m}=600\ \text{cm}$ first, then calculate.
 :::
 
 ## Key terms
@@ -277,7 +277,7 @@ So Hoa's father and mother both have their answers, as long as each uses the rig
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How do the units for perimeter and area differ?
 
 :::exercise
 Find the perimeter and the area of a square of side $9$ cm.

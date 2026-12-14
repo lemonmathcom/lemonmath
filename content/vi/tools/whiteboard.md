@@ -3,6 +3,10 @@ title: Bảng viết trực tuyến cho giờ Toán: bút cảm ứng, công th�
 description: Bảng viết cho giáo viên Toán với bút có lực nhấn, hình học động, công thức, đồ thị và nhiều trang. Lưu bảng, xuất PDF hoặc in.
 ---
 
+## Thử một ví dụ
+
+Khi chữa một bài có hai cách giải, thầy cô thử viết đề ở trên và chia phần bảng còn lại làm hai. Để trống một dòng cuối mỗi bên cho học sinh thử lại kết quả.
+
 ## Cách dùng
 
 1. Chọn **bút** rồi viết thẳng lên bảng bằng chuột, bút cảm ứng hay ngón tay. Bút cảm ứng (máy tính bảng, màn hình tương tác) nhấn mạnh thì nét đậm hơn, nhẹ tay thì nét mảnh, viết chữ trông tự nhiên như viết phấn.

@@ -132,6 +132,8 @@ Chỗ này nhiều bạn hay quên: Desmos mặc định dùng radian. Hãy bấ
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Trong hình vẽ, cạnh nào đối diện góc vuông?
+
 :::exercise Trắc nghiệm
 Trong một tam giác vuông cân, mỗi cạnh góc vuông dài 7. Cạnh huyền dài bao nhiêu?
 A. $7$

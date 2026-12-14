@@ -16,6 +16,8 @@ Thử hình dung hai bạn cùng tính ra một giá trị P cho cùng một câ
 
 Section II chiếm một nửa điểm AP Statistics: bốn câu trong 90 phút, mỗi câu 10 điểm. Tin vui là cách viết này học được. Vẫn những thói quen ấy lặp đi lặp lại giúp bạn lấy điểm, và một lời giải thích rõ ràng dù có lỡ một chỗ tính nhầm nhỏ thường vẫn giữ được phần lớn số điểm.
 
+Khoanh tên nhóm người hoặc đồ vật đang được nghiên cứu trong đề. Đọc lại câu kết luận của bạn. Phạm vi kết luận có rộng hơn điều dữ liệu cho phép không?
+
 ## Phần tự luận diễn ra thế nào
 
 | Câu | Trọng tâm | Nội dung thường gặp |

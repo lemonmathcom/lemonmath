@@ -11,7 +11,7 @@ minutes: 20
 - Biết đọc giờ trên mặt đồng hồ có chữ số La Mã.
 :::
 
-Trên mặt một chiếc đồng hồ treo tường, các số được viết bằng những kí hiệu lạ: I, II, III, IV, cho đến XII. Kim ngắn chỉ vào IX, còn kim dài chỉ vào XII. Đồng hồ đang chỉ mấy giờ?
+Trên mặt đồng hồ treo tường, các số được biểu diễn bằng những ký hiệu lạ gồm I, II, III, IV cho đến XII. Kim ngắn chỉ số IX còn kim dài chỉ số XII, đồng hồ đang báo mấy giờ?
 
 ![Mặt đồng hồ La Mã có kim ngắn chỉ IX và kim dài chỉ XII.](/assets/img/lesson-figures/roman-clock.svg)
 
@@ -35,7 +35,7 @@ Từ ba kí hiệu đó em ghép thành các số khác. Đây là bảng các s
 |---|---|---|---|---|---|---|---|---|---|---|
 | Số La Mã | XI | XII | XIII | XIV | XV | XVI | XVII | XVIII | XIX | XX |
 
-Em thấy: II là $1+1=2$, VI là $5+1=6$, XI là $10+1=11$. Còn IV là $5-1=4$ và IX là $10-1=9$.
+Em sẽ thấy II là $1+1=2$, VI là $5+1=6$, XI là $10+1=11$. Riêng IV là $5-1=4$ và IX là $10-1=9$.
 
 :::theorem Cách viết số La Mã
 - Kí hiệu có giá trị bé đứng bên phải kí hiệu có giá trị lớn thì cộng vào: VI $=5+1=6$, XII $=10+2=12$.
@@ -116,9 +116,9 @@ $$10-7=3\ \text{(giờ)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Viết một kí hiệu bốn lần liên tiếp.** Sai: viết $4$ là IIII. Vì sao sai: không được viết một kí hiệu quá ba lần liên tiếp. Đúng: $4$ viết là IV.
-- **Nhầm I đứng bên phải với I đứng bên trái.** Sai: VI $=4$. Vì sao sai: I đứng bên phải V nên cộng, $5+1=6$; chỉ khi I đứng bên trái V mới trừ. Đúng: VI $=6$ và IV $=4$.
-- **Nhầm IX với XI.** Sai: IX $=11$. Vì sao sai: I đứng bên trái X nên trừ, $10-1=9$. Đúng: IX $=9$ và XI $=11$.
+- **Viết một kí hiệu bốn lần liên tiếp.** **Dòng sai** viết $4$ là IIII. **Vì sao?** Không được viết một kí hiệu quá ba lần liên tiếp. **Sửa lại** $4$ viết là IV.
+- **Nhầm I đứng bên phải với I đứng bên trái.** **Dòng sai** VI $=4$. **Vì sao?** I đứng bên phải V nên cộng, $5+1=6$; chỉ khi I đứng bên trái V mới trừ. **Sửa lại** VI $=6$ và IV $=4$.
+- **Nhầm IX với XI.** **Dòng sai** IX $=11$. **Vì sao?** I đứng bên trái X nên trừ, $10-1=9$. **Sửa lại** IX $=9$ và XI $=11$.
 :::
 
 **Kết nối.** Em đã quen với số thường dùng các chữ số $0$ đến $9$. Số La Mã dùng kí hiệu khác, nhưng em vẫn so sánh, cộng, trừ được nhờ đổi sang số thường, và còn gặp chúng trên mặt đồng hồ.
@@ -144,7 +144,7 @@ $$10-7=3\ \text{(giờ)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong số La Mã đầu tiên, có mấy nét đứng sau chữ V?
 
 :::exercise
 Đọc các số La Mã: a) VIII; b) XIII; c) XVII.

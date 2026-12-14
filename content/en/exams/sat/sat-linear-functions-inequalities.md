@@ -161,6 +161,8 @@ Desmos can draw the solution region for you. Type an inequality such as `4x+2y<=
 
 ## Similar exercises
 
+**A question to start with.** How much does the horizontal coordinate change between the points?
+
 :::exercise Student-produced response
 Line $\ell$ passes through the points $(2, 1)$ and $(6, 13)$. What is the $y$-intercept of line $\ell$?
 

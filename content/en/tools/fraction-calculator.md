@@ -3,6 +3,12 @@ title: Fraction Calculator with Step-by-Step Solutions
 description: Add, subtract, multiply, divide, simplify and compare fractions, find common denominators, convert mixed numbers and decimals, with every step explained and a picture.
 ---
 
+## Try an example
+
+Which is larger, two and a third or three quarters? Make a prediction. One number is greater than two, and the other is less than one.
+
+Choose **Compare**. Type `2 1/3` in the first box, leaving a space after the 2. Type `3/4` in the second. If the result surprises you, check the space before reading the steps.
+
 ## How to use it
 
 1. Pick the job in the row of buttons at the top: **Calculate**, **Simplify**, **Common denominator**, **Compare**, **Mixed numbers** or **Decimals**.

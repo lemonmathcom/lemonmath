@@ -11,11 +11,11 @@ minutes: 35
 - Dùng tính đối xứng để tìm độ dài, diện tích và giải thích các hiện tượng trong đời sống.
 :::
 
-Bạn đã từng cắt hình trái tim bằng giấy chưa? Người ta không vẽ cả trái tim rồi cắt. Người ta gấp đôi tờ giấy, chỉ cắt **một nửa** trái tim sát nếp gấp, rồi mở ra. Hai nửa giống nhau như soi gương, và trái tim cân đối hơn hẳn so với khi vẽ tay.
+Bạn đã từng cắt hình trái tim bằng giấy chưa? Người ta không vẽ cả trái tim rồi cắt, mà gấp đôi tờ giấy lại, chỉ cắt **một nửa** trái tim sát nếp gấp rồi mở ra. Hai nửa giống hệt nhau như soi gương và trái tim cân đối hơn hẳn so với vẽ tay.
 
 Còn lá bài tây thì có một điều lạ khác: bạn cầm xuôi hay cầm ngược, hình trên lá bài vẫn y như cũ. Không có nếp gấp nào ở đây cả. Lá bài "cân đối" theo một kiểu khác: xoay nửa vòng thì trùng với chính nó.
 
-Hai kiểu cân đối ấy có tên riêng trong toán học: đối xứng trục và đối xứng tâm. Hiểu chúng, bạn sẽ nhìn ra vì sao nhiều thứ quanh ta, từ con bướm đến chiếc chong chóng, lại đẹp một cách đều đặn như vậy.
+Hai kiểu cân đối ấy có tên riêng trong toán học là đối xứng trục và đối xứng tâm. Hiểu được chúng, bạn sẽ thấy vì sao nhiều thứ quanh ta, từ con bướm đến chiếc chong chóng, lại đẹp một cách đều đặn như vậy.
 
 ## Hình có trục đối xứng
 
@@ -25,7 +25,7 @@ Trở lại trái tim giấy. Nếp gấp là một đường thẳng chia hình
 Đường thẳng $d$ chia một hình thành hai phần mà nếu gấp hình theo đường thẳng $d$ thì hai phần đó chồng khít lên nhau. Khi đó ta nói hình đó là **hình có trục đối xứng** và $d$ là **trục đối xứng** của nó.
 :::
 
-Một hình có thể có một trục đối xứng, nhiều trục đối xứng, hoặc không có trục nào. Cách thử đơn giản nhất: cắt hình bằng giấy rồi tìm xem có bao nhiêu cách gấp đôi cho hai nửa trùng khít.
+Một hình có thể có một trục đối xứng, nhiều trục đối xứng hoặc không có trục nào. Cách thử đơn giản nhất là bạn cắt hình bằng giấy rồi tìm xem có bao nhiêu cách gấp đôi để hai nửa trùng khít nhau.
 
 Hãy thử với hình chữ nhật. Gấp theo đường nối trung điểm hai chiều dài: trùng khít. Gấp theo đường nối trung điểm hai chiều rộng: cũng trùng khít. Vậy hình chữ nhật có hai trục đối xứng.
 
@@ -46,7 +46,7 @@ label 2.8,3.6 "m"
 label 5.8,1.8 "n"
 :::
 
-Còn gấp theo đường chéo thì sao? Bạn thử sẽ thấy hai nửa **không** chồng khít: một góc thò ra ngoài. Đường chéo chia hình chữ nhật thành hai phần bằng nhau, nhưng nó không phải trục đối xứng. Chia đôi thôi chưa đủ, phải gấp lại trùng nhau mới được.
+Còn gấp theo đường chéo thì sao? Bạn thử sẽ thấy hai nửa **không** chồng khít lên nhau vì có một góc thò ra ngoài. Đường chéo chia hình chữ nhật thành hai phần bằng nhau nhưng không phải trục đối xứng. Chia đôi thôi chưa đủ, bạn phải gấp lại mà chúng trùng nhau hoàn toàn thì mới được.
 
 Với tam giác đều, mỗi đường thẳng đi qua một đỉnh và trung điểm của cạnh đối diện là một trục đối xứng. Có ba đỉnh nên có ba trục.
 
@@ -249,10 +249,10 @@ Vậy Mai được một hình thang cân có diện tích $50\ \text{cm}^2$.
 :::
 
 :::warning Những chỗ hay nhầm
-- **Coi đường chéo của hình chữ nhật là trục đối xứng.** Sai: "Đường chéo chia hình chữ nhật thành hai nửa bằng nhau nên là trục đối xứng." Vì sao sai: gấp theo đường chéo, hai nửa không chồng khít. Đúng: hình chữ nhật chỉ có $2$ trục đối xứng, là hai đường nối trung điểm các cặp cạnh đối.
-- **Cho rằng hình bình hành có trục đối xứng.** Sai: "Hình bình hành cân đối nên có trục đối xứng." Vì sao sai: sự cân đối của nó là do xoay nửa vòng, không phải do gấp. Đúng: hình bình hành có tâm đối xứng nhưng không có trục đối xứng.
-- **Cho rằng hình nào có trục đối xứng cũng có tâm đối xứng.** Sai: "Tam giác đều có $3$ trục đối xứng nên có tâm đối xứng." Vì sao sai: xoay tam giác đều nửa vòng thì nó bị lộn ngược. Đúng: tam giác đều không có tâm đối xứng.
-- **Xoay chưa đủ nửa vòng.** Sai: "Xoay hình vuông một phần tư vòng thấy trùng, nên điểm đó là tâm đối xứng." Vì sao sai: tâm đối xứng được định nghĩa bằng phép xoay **nửa vòng**. Đúng: hình vuông có tâm đối xứng vì xoay nửa vòng nó cũng trùng với chính nó.
+- **Coi đường chéo của hình chữ nhật là trục đối xứng.** **Dòng sai** "Đường chéo chia hình chữ nhật thành hai nửa bằng nhau nên là trục đối xứng." **Vì sao?** Gấp theo đường chéo, hai nửa không chồng khít. **Sửa lại** Hình chữ nhật chỉ có $2$ trục đối xứng, là hai đường nối trung điểm các cặp cạnh đối.
+- **Cho rằng hình bình hành có trục đối xứng.** **Dòng sai** "Hình bình hành cân đối nên có trục đối xứng." **Vì sao?** Sự cân đối của nó là do xoay nửa vòng, không phải do gấp. **Sửa lại** Hình bình hành có tâm đối xứng nhưng không có trục đối xứng.
+- **Cho rằng hình nào có trục đối xứng cũng có tâm đối xứng.** **Dòng sai** "Tam giác đều có $3$ trục đối xứng nên có tâm đối xứng." **Vì sao?** Xoay tam giác đều nửa vòng thì nó bị lộn ngược. **Sửa lại** Tam giác đều không có tâm đối xứng.
+- **Xoay chưa đủ nửa vòng.** **Dòng sai** "Xoay hình vuông một phần tư vòng thấy trùng, nên điểm đó là tâm đối xứng." **Vì sao?** Tâm đối xứng được định nghĩa bằng phép xoay **nửa vòng**. **Sửa lại** Hình vuông có tâm đối xứng vì xoay nửa vòng nó cũng trùng với chính nó.
 :::
 
 ## Thuật ngữ
@@ -281,7 +281,7 @@ Trái tim giấy cân đối vì nếp gấp là trục đối xứng của nó.
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Gấp theo đường nào thì hai phần hình chồng khít lên nhau?
 
 :::exercise
 Cho biết số trục đối xứng của mỗi hình sau: tam giác đều, hình thoi, hình bình hành, lục giác đều, hình tròn.

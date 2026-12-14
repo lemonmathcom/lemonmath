@@ -7,6 +7,8 @@ type: test
 
 Hiểu cách bơi là một chuyện, xuống hồ bơi và bơi một mạch hết cự li lại là chuyện khác. Làm SAT Math cũng vậy. Làm từng bài lẻ cho bạn kiến thức, còn một đề trọn vẹn cho bạn biết mình có giữ được sức và sự tập trung đến câu cuối hay không. Đề này làm đúng theo cấu trúc phần Toán của SAT thi trên máy: hai module, mỗi module 22 câu trong 35 phút. Mọi câu hỏi do Lemonmath tự soạn, nên đây không phải câu hỏi SAT thật. Nhưng các câu bám sát những mảng nội dung và kiểu câu hỏi chính thức, nên bạn có thể xem đây là một buổi tập dượt nghiêm túc.
 
+Khi gặp từ tiếng Anh chưa chắc nghĩa, gạch dưới từ ấy rồi làm tiếp. Sau buổi luyện, xem từ nào thực sự làm bạn chọn sai phép tính.
+
 ## Cách làm đề
 
 | | Module 1 | Module 2 |

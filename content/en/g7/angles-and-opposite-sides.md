@@ -258,9 +258,9 @@ So $HB<HC$.
 :::
 
 :::warning Common mistakes
-- **Pairing a side with the wrong angle.** Wrong: $\angle A$ is the largest, so $AB$ is the longest side. Why it is wrong: $AB$ is not opposite the vertex $A$; it just passes through $A$. Right: the side opposite $\angle A$ is $BC$, so $BC$ is the longest.
-- **Using the theorem across two different triangles.** Wrong: $AD$ is the bisector, so $\angle BAD=\angle DAC$, hence $DB=DC$. Why it is wrong: these two equal angles belong to two different triangles ($ABD$ and $ADC$), so we cannot conclude that the opposite sides are equal. Right: compare angles and sides only within one triangle.
-- **Calling any joining segment "the distance".** Wrong: the distance from $A$ to $d$ is $AB$, where $B$ is any point of $d$. Why it is wrong: $AB$ is an oblique line and is usually longer than the perpendicular. Right: the distance from $A$ to $d$ is the length $AH$, where $AH\perp d$.
+- **Pairing a side with the wrong angle.** **Incorrect** $\angle A$ is the largest, so $AB$ is the longest side. **Why?** $AB$ is not opposite the vertex $A$; it just passes through $A$. **Correction** The side opposite $\angle A$ is $BC$, so $BC$ is the longest.
+- **Using the theorem across two different triangles.** **Incorrect** $AD$ is the bisector, so $\angle BAD=\angle DAC$, hence $DB=DC$. **Why?** These two equal angles belong to two different triangles ($ABD$ and $ADC$), so we cannot conclude that the opposite sides are equal. **Correction** Compare angles and sides only within one triangle.
+- **Calling any joining segment "the distance".** **Incorrect** the distance from $A$ to $d$ is $AB$, where $B$ is any point of $d$. **Why?** $AB$ is an oblique line and is usually longer than the perpendicular. **Correction** The distance from $A$ to $d$ is the length $AH$, where $AH\perp d$.
 :::
 
 **Connection.** The isosceles triangle, which you already know, is a special case of this lesson: two equal sides mean two equal opposite angles. Today's results will help us compare the three sides of a triangle in the next lesson.
@@ -300,6 +300,8 @@ polygon A B C
 angle B A C "65°"
 angle A B C "55°"
 :::
+
+**A question to start with.** What total helps you find the remaining angle from the other two?
 
 :::exercise
 Triangle $ABC$ has $\angle A=65^\circ$, $\angle B=55^\circ$ (figure above). Find $\angle C$ and arrange the three sides of the triangle in increasing order.

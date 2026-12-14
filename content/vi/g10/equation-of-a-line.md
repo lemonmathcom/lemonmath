@@ -19,7 +19,7 @@ Bạn có thể vẽ từng vị trí của robot rồi dò xem nó có chạm $
 
 ### Khám phá: vị trí của robot
 
-Mỗi giây robot lại cộng thêm vectơ $\vec{u}$ vào vị trí của mình, nên sau $t$ giây nó ở điểm $M+t\vec{u}$. Ta thử ghi vài vị trí đầu tiên:
+Mỗi giây robot lại cộng thêm vectơ $\vec{u}$ vào vị trí của mình, nên sau $t$ giây nó ở điểm $M+t\vec{u}$. Ta thử ghi vài vị trí đầu tiên.
 
 | $t$ (giây) | $0$ | $1$ | $2$ | $3$ |
 |---|---|---|---|---|
@@ -174,8 +174,8 @@ Vậy trạm bơm đặt tại điểm $(4; 0)$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhầm vectơ pháp tuyến với vectơ chỉ phương.** Sai: đường thẳng qua $M(1; 2)$ có $\vec{u}=(2; 3)$ được viết là $2(x-1)+3(y-2)=0$. Lí do sai: hệ số của $x$, $y$ trong dạng tổng quát là toạ độ của vectơ **pháp tuyến**. Đúng: dùng $\vec{n}=(3; -2)$, được $3x-2y+1=0$.
-- **Sai dấu hệ số góc.** Sai: $2x+3y-6=0$ có $k=\dfrac23$. Lí do sai: giải theo $y$ được $y=-\dfrac23x+2$. Đúng: $k=-\dfrac{A}{B}=-\dfrac23$.
+- **Nhầm vectơ pháp tuyến với vectơ chỉ phương.** **Dòng sai** đường thẳng qua $M(1; 2)$ có $\vec{u}=(2; 3)$ được viết là $2(x-1)+3(y-2)=0$. **Vì sao?** Hệ số của $x$, $y$ trong dạng tổng quát là toạ độ của vectơ **pháp tuyến**. **Sửa lại** Dùng $\vec{n}=(3; -2)$, được $3x-2y+1=0$.
+- **Sai dấu hệ số góc.** **Dòng sai** $2x+3y-6=0$ có $k=\dfrac23$. **Vì sao?** Giải theo $y$ được $y=-\dfrac23x+2$. **Sửa lại** $k=-\dfrac{A}{B}=-\dfrac23$.
 - **Chia cho $B=0$.** Đường thẳng $x-4=0$ có $B=0$, song song với trục tung, nên không có hệ số góc. Đừng cố viết nó dưới dạng $y=kx+m$.
 :::
 
@@ -204,7 +204,7 @@ Nếu chỉ nhớ một điều, hãy nhớ câu hỏi ở đầu bài: một đ
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Tọa độ vectơ pháp tuyến cho biết những hệ số nào?
 
 :::exercise
 Viết phương trình tổng quát của đường thẳng đi qua $A(2; 1)$ với vectơ pháp tuyến $\vec{n}=(1; -3)$.

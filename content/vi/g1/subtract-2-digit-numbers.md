@@ -97,9 +97,9 @@ Vậy lớp có $32$ học sinh nam.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên hàng chục.** Sai: $57-23=4$. Vì sao sai: em mới trừ hàng đơn vị rồi dừng lại. Đúng: còn phải trừ hàng chục, $5-2=3$ chục, nên $57-23=34$.
-- **Đảo chục và đơn vị.** Sai: $57-23=43$. Vì sao sai: em viết hàng đơn vị lên trước hàng chục. Đúng: $3$ chục và $4$ đơn vị là $34$, chục viết trước, đơn vị viết sau.
-- **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $32$". Vì sao sai: con số đứng một mình chưa cho biết đếm cái gì. Đúng: "Đáp số: $32$ học sinh".
+- **Quên hàng chục.** **Dòng sai** $57-23=4$. **Vì sao?** Em mới trừ hàng đơn vị rồi dừng lại. **Sửa lại** Còn phải trừ hàng chục, $5-2=3$ chục, nên $57-23=34$.
+- **Đảo chục và đơn vị.** **Dòng sai** $57-23=43$. **Vì sao?** Em viết hàng đơn vị lên trước hàng chục. **Sửa lại** $3$ chục và $4$ đơn vị là $34$, chục viết trước, đơn vị viết sau.
+- **Bài toán có lời văn quên đơn vị.** **Dòng sai** "Đáp số: $32$". **Vì sao?** Con số đứng một mình chưa cho biết đếm cái gì. **Sửa lại** "Đáp số: $32$ học sinh".
 Chỗ này nhiều bạn hay nhầm, nên em cứ chậm rãi, kiểm tra từng hàng một.
 :::
 
@@ -126,7 +126,7 @@ Câu hỏi của Lan lúc đầu cũng giải được theo cách ấy: chục t
 
 ## Luyện tập
 
-Mỗi bài có phần nhắc kiến thức và một gợi ý để em bắt đầu. Em cứ tự làm trước. Làm xong, hoặc khi bí, hãy bấm xem lời giải.
+**Gợi ý cho bài đầu.** Em trừ chữ số nào ở hàng đơn vị?
 
 :::exercise
 Tính $68-35$.

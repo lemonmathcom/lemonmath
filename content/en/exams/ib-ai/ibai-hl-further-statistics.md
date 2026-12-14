@@ -137,6 +137,8 @@ So the estimate is $y\approx1.362$, answer **C**. Option D stops after two steps
 
 ## Similar exercises
 
+**A question to start with.** Which assumption about the variables helps you find the variance of their sum?
+
 :::exercise
 Independent random variables $X$ and $Y$ have $E(X)=50$, $\operatorname{Var}(X)=16$, $E(Y)=30$ and $\operatorname{Var}(Y)=9$. Find $E(2X-Y)$ and $\operatorname{Var}(2X-Y)$.
 

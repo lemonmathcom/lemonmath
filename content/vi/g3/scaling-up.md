@@ -11,7 +11,7 @@ minutes: 20
 - Giải bài toán có lời văn về gấp lên và giảm đi một số lần.
 :::
 
-Lan có $4$ viên bi. Nam có số bi gấp $3$ lần số bi của Lan. Hỏi Nam có bao nhiêu viên bi? Rồi nếu em biết Nam có $12$ viên bi, em tìm lại số bi của Lan bằng cách nào?
+Lan có $4$ viên bi, số bi của Nam gấp lên $3$ lần số bi của Lan. Hỏi Nam có bao nhiêu viên bi? Ngược lại, nếu biết Nam có $12$ viên bi, làm sao em tìm ra số bi của Lan?
 
 Hai câu hỏi này là hai mặt của cùng một ý: gấp lên rồi giảm đi. Bài này dạy em cả hai cách làm.
 
@@ -116,8 +116,8 @@ $$48+8=56\ \text{(que)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cộng thay vì nhân.** Sai: gấp $4$ lên $3$ lần được $7$. Vì sao sai: em đã làm $4+3$, nhưng "gấp lên $3$ lần" là lấy $3$ nhóm $4$. Đúng: $4\times 3=12$.
-- **Trừ thay vì chia.** Sai: giảm $24$ đi $4$ lần được $20$. Vì sao sai: em đã làm $24-4$, nhưng giảm đi $4$ lần là chia thành $4$ phần bằng nhau. Đúng: $24:4=6$.
+- **Cộng thay vì nhân.** **Dòng sai** gấp $4$ lên $3$ lần được $7$. **Vì sao?** Em đã làm $4+3$, nhưng "gấp lên $3$ lần" là lấy $3$ nhóm $4$. **Sửa lại** $4\times 3=12$.
+- **Trừ thay vì chia.** **Dòng sai** giảm $24$ đi $4$ lần được $20$. **Vì sao?** Em đã làm $24-4$, nhưng giảm đi $4$ lần là chia thành $4$ phần bằng nhau. **Sửa lại** $24:4=6$.
 - **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $24$". Đúng: "Đáp số: $24$ cây bưởi".
 :::
 
@@ -147,7 +147,7 @@ $$48+8=56\ \text{(que)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Gấp sáu lên ba lần nghĩa là lấy mấy nhóm sáu?
 
 :::exercise
 Gấp $6$ lên $3$ lần.

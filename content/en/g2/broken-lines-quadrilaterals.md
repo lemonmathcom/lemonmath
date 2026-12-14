@@ -126,8 +126,8 @@ Answer: 18 cm.
 :::
 
 :::warning Mistakes to watch out for
-- **Taking the length of just one line segment.** Wrong: the broken line ABCD is 5 cm long because CD is the longest. Why it is wrong: the length of a broken line is the sum of all three line segments. Right: $3+4+5=12$ cm.
-- **Counting the line segments wrongly.** Wrong: the broken line ABCD has 4 line segments because there are 4 points. Why it is wrong: 4 points joined in order make only 3 line segments. Right: there are 3 line segments AB, BC and CD.
+- **Taking the length of just one line segment.** **Incorrect** the broken line ABCD is 5 cm long because CD is the longest. **Why?** The length of a broken line is the sum of all three line segments. **Correction** $3+4+5=12$ cm.
+- **Counting the line segments wrongly.** **Incorrect** the broken line ABCD has 4 line segments because there are 4 points. **Why?** 4 points joined in order make only 3 line segments. **Correction** There are 3 line segments AB, BC and CD.
 - **Forgetting the unit in the answer.** Wrong: "Answer: 18". Right: "Answer: 18 cm".
 :::
 
@@ -153,7 +153,7 @@ Answer: 18 cm.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which points do you pass in order along the path?
 
 :::exercise
 Which line segments make up the broken line MNPQ?

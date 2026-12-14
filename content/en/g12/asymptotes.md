@@ -195,10 +195,10 @@ So the more bottles are made, the closer the average cost gets to $5$ thousand Ä
 :::
 
 :::warning Common mistakes
-- **A zero denominator always gives a vertical asymptote.** Wrong: "$y=\dfrac{x+1}{x^2-1}$ has two vertical asymptotes $x=\pm1$". Why it is wrong: at $x=-1$ the limit is $-\dfrac12$, which is finite. Right: only $x=1$.
-- **Writing a vertical asymptote as $y=\dots$.** Wrong: the vertical asymptote is $y=-1$. Why it is wrong: a vertical line has the form $x=x_0$. Right: vertical asymptote $x=-1$, horizontal asymptote $y=2$.
-- **Losing the remainder or a sign in the division.** Wrong: "$y=\dfrac{x^2-3x+4}{x-2}$ has the oblique asymptote $y=x+1$". Why it is wrong: $x^2-3x+4=(x-2)(x-1)+2$. Right: the oblique asymptote is $y=x-1$.
-- **Ignoring the sign of $|x|$.** Wrong: "$\sqrt{x^2+4}\approx x$, so $y=\dfrac{3x}{\sqrt{x^2+4}}$ only has the horizontal asymptote $y=3$". Why it is wrong: when $x<0$, $\sqrt{x^2}=-x$. Right: there is also $y=-3$ as $x\to-\infty$.
+- **A zero denominator always gives a vertical asymptote.** **Incorrect** "$y=\dfrac{x+1}{x^2-1}$ has two vertical asymptotes $x=\pm1$". **Why?** At $x=-1$ the limit is $-\dfrac12$, which is finite. **Correction** Only $x=1$.
+- **Writing a vertical asymptote as $y=\dots$.** **Incorrect** the vertical asymptote is $y=-1$. **Why?** a vertical line has the form $x=x_0$. **Correction** Vertical asymptote $x=-1$, horizontal asymptote $y=2$.
+- **Losing the remainder or a sign in the division.** **Incorrect** "$y=\dfrac{x^2-3x+4}{x-2}$ has the oblique asymptote $y=x+1$". **Why?** $x^2-3x+4=(x-2)(x-1)+2$. **Correction** The oblique asymptote is $y=x-1$.
+- **Ignoring the sign of $|x|$.** **Incorrect** "$\sqrt{x^2+4}\approx x$, so $y=\dfrac{3x}{\sqrt{x^2+4}}$ only has the horizontal asymptote $y=3$". **Why?** When $x<0$, $\sqrt{x^2}=-x$. **Correction** There is also $y=-3$ as $x\to-\infty$.
 
 The first one is where most people slip. When you see a zero denominator, do not jump to a conclusion: compute the limit first.
 :::
@@ -228,7 +228,7 @@ Back to the bottling workshop: the more bottles it makes, the closer the average
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which input makes the denominator zero?
 
 :::exercise
 Find the asymptotes of the graph of $y=\dfrac{3x+2}{x-4}$.

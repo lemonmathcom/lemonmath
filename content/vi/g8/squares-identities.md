@@ -175,10 +175,10 @@ Vậy diện tích sân giảm đi $25$ m², với mọi giá trị $x>5$. Khi $
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên hạng tử $2ab$.** Sai: $(x+3)^2=x^2+9$. Lí do sai: bỏ mất hai tích chéo $3x+3x$. Đúng: $(x+3)^2=x^2+6x+9$.
-- **Sai dấu của hạng tử cuối.** Sai: $(x-4)^2=x^2-8x-16$. Lí do sai: $(-4)^2=+16$. Đúng: $(x-4)^2=x^2-8x+16$.
-- **Quên bình phương hệ số.** Sai: $(2x)^2=2x^2$. Lí do sai: $(2x)^2=2^2\cdot x^2$. Đúng: $(2x)^2=4x^2$.
-- **Nhầm hiệu hai bình phương với bình phương của một hiệu.** Sai: $x^2-9=(x-3)^2$. Lí do sai: $(x-3)^2=x^2-6x+9$. Đúng: $x^2-9=(x-3)(x+3)$.
+- **Quên hạng tử $2ab$.** **Dòng sai** $(x+3)^2=x^2+9$. **Vì sao?** Bỏ mất hai tích chéo $3x+3x$. **Sửa lại** $(x+3)^2=x^2+6x+9$.
+- **Sai dấu của hạng tử cuối.** **Dòng sai** $(x-4)^2=x^2-8x-16$. **Vì sao?** $(-4)^2=+16$. **Sửa lại** $(x-4)^2=x^2-8x+16$.
+- **Quên bình phương hệ số.** **Dòng sai** $(2x)^2=2x^2$. **Vì sao?** $(2x)^2=2^2\cdot x^2$. **Sửa lại** $(2x)^2=4x^2$.
+- **Nhầm hiệu hai bình phương với bình phương của một hiệu.** **Dòng sai** $x^2-9=(x-3)^2$. **Vì sao?** $(x-3)^2=x^2-6x+9$. **Sửa lại** $x^2-9=(x-3)(x+3)$.
 :::
 
 **Kết nối.** Các hằng đẳng thức là kết quả đặc biệt của phép nhân đa thức ở bài trước. Chúng giúp ta khai triển rất nhanh, và khi đọc theo chiều ngược lại, chúng là công cụ chính của phân tích đa thức thành nhân tử ở các bài sau.
@@ -206,7 +206,7 @@ Vậy diện tích sân giảm đi $25$ m², với mọi giá trị $x>5$. Khi $
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong bình phương của một tổng, số hạng giữa là tích của những thừa số nào?
 
 :::exercise
 Khai triển:

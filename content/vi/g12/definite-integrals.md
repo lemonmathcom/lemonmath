@@ -177,10 +177,10 @@ Vậy xe đi được $15$ m, không phải $19{,}5$ m như cách đoán bằng 
 :::
 
 :::warning Những sai lầm thường gặp
-- **Trừ ngược.** Sai: $\displaystyle\int_1^2(3x^2-2x+1)\,dx=F(1)-F(2)=-5$. Lí do sai: định nghĩa là $F(\text{cận trên})-F(\text{cận dưới})$. Đúng: $F(2)-F(1)=5$.
-- **Coi giá trị tại cận dưới bằng $0$.** Sai: $\displaystyle\int_0^{\frac{\pi}{2}}\sin x\,dx=-\cos\frac{\pi}{2}=0$. Lí do sai: $-\cos0=-1\neq0$. Đúng: $\Big[-\cos x\Big]_0^{\frac{\pi}{2}}=0-(-1)=1$.
-- **Đưa dấu giá trị tuyệt đối ra ngoài.** Sai: $\displaystyle\int_0^2\lvert x^2-1\rvert\,dx=\left\lvert\int_0^2(x^2-1)\,dx\right\rvert=\frac23$. Lí do sai: phần âm và phần dương bù trừ nhau trong tích phân bên trong. Đúng: tách tại $x=1$, được $2$.
-- **Quên thừa số $\dfrac1a$.** Sai: $\displaystyle\int_0^1(2x+1)^3dx=\Big[\frac{(2x+1)^4}{4}\Big]_0^1=20$. Lí do sai: đạo hàm của $\dfrac{(2x+1)^4}{4}$ là $2(2x+1)^3$. Đúng: chia thêm cho $2$, được $10$.
+- **Trừ ngược.** **Dòng sai** $\displaystyle\int_1^2(3x^2-2x+1)\,dx=F(1)-F(2)=-5$. **Vì sao?** Định nghĩa là $F(\text{cận trên})-F(\text{cận dưới})$. **Sửa lại** $F(2)-F(1)=5$.
+- **Coi giá trị tại cận dưới bằng $0$.** **Dòng sai** $\displaystyle\int_0^{\frac{\pi}{2}}\sin x\,dx=-\cos\frac{\pi}{2}=0$. **Vì sao?** $-\cos0=-1\neq0$. **Sửa lại** $\Big[-\cos x\Big]_0^{\frac{\pi}{2}}=0-(-1)=1$.
+- **Đưa dấu giá trị tuyệt đối ra ngoài.** **Dòng sai** $\displaystyle\int_0^2\lvert x^2-1\rvert\,dx=\left\lvert\int_0^2(x^2-1)\,dx\right\rvert=\frac23$. **Vì sao?** Phần âm và phần dương bù trừ nhau trong tích phân bên trong. **Sửa lại** Tách tại $x=1$, được $2$.
+- **Quên thừa số $\dfrac1a$.** **Dòng sai** $\displaystyle\int_0^1(2x+1)^3dx=\Big[\frac{(2x+1)^4}{4}\Big]_0^1=20$. **Vì sao?** Đạo hàm của $\dfrac{(2x+1)^4}{4}$ là $2(2x+1)^3$. **Sửa lại** Chia thêm cho $2$, được $10$.
 
 Lỗi thứ ba là chỗ dễ sai nhất trong cả bài. Khi gặp dấu giá trị tuyệt đối, bạn nhớ: tách đoạn trước, tính sau.
 :::
@@ -228,7 +228,7 @@ Quay lại chiếc xe máy: quãng đường xe đi được là diện tích d�
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Tìm nguyên hàm xong, bạn thay cận nào trước khi trừ?
 
 :::exercise
 Tính $\displaystyle\int_0^2(x^3-2x+3)\,dx$.

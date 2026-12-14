@@ -202,10 +202,10 @@ So we get the pictogram above, with the key ● $=5$ trees.
 :::
 
 :::warning Common mistakes
-- **Forgetting the key of a pictogram.** Wrong: the football row has $3$ circles, so $3$ students like football. Why it is wrong: each circle stands for $5$ students. Right: $3\cdot5=15$ students.
-- **Missing something when tallying.** Wrong: finishing the table without adding up. Why it is wrong: it is easy to miss or double-count a value. Right: always check that the numbers in the table add up to the number of raw data values.
-- **Using unreasonable data.** Wrong: working out the mean height of the class when one student is recorded as "$15$ cm". Why it is wrong: one nonsensical value spoils the whole result. Right: find and correct (or remove) unreasonable data first.
-- **Asking a few people and drawing a conclusion about the whole class.** Wrong: asking the $5$ students sitting nearby and deciding what the whole class likes. Why it is wrong: those $5$ students do not necessarily represent the class. Right: ask enough students, ideally the whole class.
+- **Forgetting the key of a pictogram.** **Incorrect** the football row has $3$ circles, so $3$ students like football. **Why?** Each circle stands for $5$ students. **Correction** $3\cdot5=15$ students.
+- **Missing something when tallying.** **Incorrect** finishing the table without adding up. **Why?** It is easy to miss or double-count a value. **Correction** Always check that the numbers in the table add up to the number of raw data values.
+- **Using unreasonable data.** **Incorrect** working out the mean height of the class when one student is recorded as "$15$ cm". **Why?** One nonsensical value spoils the whole result. **Correction** Find and correct (or remove) unreasonable data first.
+- **Asking a few people and drawing a conclusion about the whole class.** **Incorrect** asking the $5$ students sitting nearby and deciding what the whole class likes. **Why?** Those $5$ students do not necessarily represent the class. **Correction** Ask enough students, ideally the whole class.
 :::
 
 ## Key terms
@@ -235,7 +235,7 @@ The teacher of class 6A now has a clear answer: football is the favourite, with 
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which entries describe a feature in words?
 
 :::exercise
 Which of these data are numerical and which are not: students' masses; home towns; test marks; favourite fruit; midday temperature?

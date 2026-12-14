@@ -68,7 +68,7 @@ So the centroid is exactly the point Hoa is looking for. With her fingertip at $
 
 ## Angle bisectors and the point equidistant from the three sides
 
-Now for Mr Nam's question. You know that the bisector of an angle splits it into two equal angles. In triangle $ABC$, if the bisector of angle $A$ meets side $BC$ at $D$, the segment $AD$ is called the **angle bisector** from vertex $A$.
+The bisector of an angle splits it into two equal angles. In triangle $ABC$, if the bisector of angle $A$ meets side $BC$ at $D$, segment $AD$ is called the **angle bisector** from vertex $A$.
 
 Here is a property we will use: a point on the bisector of an angle is equidistant from the two arms of the angle. "Equidistant" means the two distances are equal. The distance from a point to a line is the length of the perpendicular from the point to the line. What does this tell us about all three bisectors of a triangle?
 
@@ -184,9 +184,9 @@ So $\widehat{BIC}=125^\circ$.
 
 :::warning Common mistakes
 - **Mixing up $\dfrac13$ and $\dfrac23$.** Many people slip here. Wrong: $G$ is the centroid and $AM=18$ cm, so $AG=\dfrac13\cdot18=6$ cm. Why it is wrong: $AG$ is the longer part, measured from the vertex to $G$. Right: $AG=\dfrac23\cdot18=12$ cm and $GM=6$ cm.
-- **Confusing the centroid with the point equidistant from the sides.** Wrong: "The centroid is equidistant from the three sides of the triangle". Why it is wrong: the point equidistant from the three sides is where the three angle bisectors meet. Right: the centroid is where the three medians meet.
-- **Halving a side versus halving an angle.** Wrong: a median halves the angle at the vertex. Why it is wrong: a median halves the opposite side. Right: it is the angle bisector that halves the angle.
-- **Forgetting to subtract from $180^\circ$.** Wrong: $\widehat{BIC}=\dfrac{\widehat B}{2}+\dfrac{\widehat C}{2}$. Why it is wrong: that is only the sum of two angles of triangle $IBC$. Right: $\widehat{BIC}=180^\circ-\dfrac{\widehat B}{2}-\dfrac{\widehat C}{2}$.
+- **Confusing the centroid with the point equidistant from the sides.** **Incorrect** "The centroid is equidistant from the three sides of the triangle". **Why?** The point equidistant from the three sides is where the three angle bisectors meet. **Correction** The centroid is where the three medians meet.
+- **Halving a side versus halving an angle.** **Incorrect** a median halves the angle at the vertex. **Why?** a median halves the opposite side. **Correction** It is the angle bisector that halves the angle.
+- **Forgetting to subtract from $180^\circ$.** **Incorrect** $\widehat{BIC}=\dfrac{\widehat B}{2}+\dfrac{\widehat C}{2}$. **Why?** That is only the sum of two angles of triangle $IBC$. **Correction** $\widehat{BIC}=180^\circ-\dfrac{\widehat B}{2}-\dfrac{\widehat C}{2}$.
 :::
 
 ## Key terms
@@ -213,7 +213,7 @@ Back to the two opening questions: Hoa's fingertip goes at the centroid, and Mr 
 
 ## Practice
 
-Each exercise comes with a reminder of what you need and hints for the steps. Try it yourself first, then open the solution.
+**A question to start with.** In what ratio does the centroid divide a median?
 
 :::exercise
 Triangle $ABC$ has centroid $G$ and median $AM=15$ cm.

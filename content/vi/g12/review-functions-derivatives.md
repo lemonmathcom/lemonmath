@@ -191,7 +191,7 @@ Kiểm tra A: $y'=3(x-1)(x-3)$, $y(1)=3$, $y(3)=-1$, khớp với hình. Chọn 
 
 ## Bài tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn thử tự làm trước, rồi hãy bấm xem lời giải. Sai một lần rồi tự tìm ra chỗ sai thường nhớ lâu hơn là đọc lời giải ngay.
+**Gợi ý cho bài đầu.** Bạn cần kiểm tra dấu đạo hàm ở hai phía của những điểm nào?
 
 :::exercise Trắc nghiệm
 Hàm số $y=x^4-2x^2+1$ có bao nhiêu điểm cực trị?

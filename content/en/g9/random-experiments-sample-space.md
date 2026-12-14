@@ -160,7 +160,7 @@ Back to An and Binh's game: once we list the outcomes correctly and completely, 
 
 ## Practice
 
-Each exercise comes with what you need and some hints. Try it yourself first, then open the solution.
+**A question to start with.** What describes one outcome of the first experiment?
 
 :::exercise
 Describe the sample space of each experiment:

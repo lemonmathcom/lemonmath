@@ -143,6 +143,8 @@ So the intensity at $4$ m is $50$ units, answer **C**. Doubling the distance div
 
 ## Similar exercises
 
+**A question to start with.** Which denominator factors survive cancellation?
+
 :::exercise
 Find the hole and any vertical asymptotes of $f(x)=\dfrac{x^2-9}{x-3}$.
 

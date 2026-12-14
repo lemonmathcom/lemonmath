@@ -7,13 +7,15 @@ order: 8
 date: 2026-12-13
 ---
 
-Năm lớp 9 là năm nhiều áp lực nhất với cả con lẫn bố mẹ. Một lộ trình rõ ràng giúp cả nhà bớt lo: biết lúc nào học gì, lúc nào luyện đề, và lúc nào nên nghỉ.
+Bạn và con thử tìm một đề Toán vào lớp 10 đã công bố ở tỉnh, thành phố mình. Xem tên địa phương và năm thi ở đầu đề. Rồi để con chọn một câu đã học và một câu chưa biết bắt đầu từ đâu.
+
+Với câu thứ hai, thử hỏi “Phần này lớp con học đến chưa?” Nếu chưa học, cứ để lại. Nếu đã học, con có thể chọn một ví dụ trong vở để xem lại trước khi thử lần nữa.
 
 ## Kì thi gồm những gì?
 
 Theo Thông tư 30/2024/TT-BGDĐT của Bộ Giáo dục và Đào tạo (áp dụng từ kì tuyển sinh năm 2025), thi tuyển vào lớp 10 gồm **Toán, Ngữ văn và một môn hoặc bài thi thứ ba do Sở Giáo dục và Đào tạo chọn**. Môn thứ ba được công bố sau học kì I, **chậm nhất ngày 31 tháng 3** hằng năm. Nội dung thi nằm trong chương trình THCS, **chủ yếu là lớp 9**.
 
-Đề Toán, thời gian làm bài và cách tính điểm do từng Sở quyết định, nên bố mẹ hãy cùng con tìm đề chính thức của tỉnh, thành phố mình trong vài năm gần nhất (trên trang của Sở hoặc của nhà trường) để biết cấu trúc. Bài [Đề thi vào 10 gồm những gì và cách ôn](lesson:entrance-exam-overview) giúp con đọc thang điểm và chia thời gian làm bài.
+Xem thông báo mới nhất của Sở Giáo dục và Đào tạo địa phương để biết cấu trúc đề, thời gian và cách tính điểm năm nay. Dùng đề những năm trước để luyện. Bài [Đề thi vào 10 gồm những gì và cách ôn](lesson:entrance-exam-overview) hướng dẫn cách đọc thang điểm và chia thời gian.
 
 ## Lộ trình bốn giai đoạn
 
@@ -27,7 +29,7 @@ Nếu con hổng kiến thức lớp 8 (hằng đẳng thức, phân tích đa t
 
 Khi đã học gần hết chương trình, chuyển sang ôn theo các nhóm chuyên đề thường gặp: biểu thức chứa căn, phương trình bậc hai và hệ thức Vi-ét, giải bài toán bằng cách lập phương trình hoặc hệ phương trình, hình học đường tròn, bài toán thực tế. Chương [Ôn thi vào lớp 10](exam:vao-10) gom sẵn các bài ôn theo chuyên đề.
 
-Mỗi chuyên đề: làm từ dễ đến khó, ghi lỗi sai vào sổ, một tuần sau làm lại.
+Làm bài từ dễ đến khó theo chuyên đề, ghi lại lỗi sai vào sổ và làm lại sau một tuần.
 
 ### Giai đoạn 3 (tháng 4 – tháng 5): luyện đề có bấm giờ
 
@@ -50,9 +52,9 @@ Không học thêm dạng mới. Đọc lại sổ lỗi, làm lại những câ
 
 ## Bố mẹ nên tránh gì?
 
-- So sánh với con nhà khác hoặc với anh chị.
+- Tránh so sánh con với bạn bè hoặc anh chị trong nhà.
 - Dồn quá nhiều lớp học thêm đến mức con không còn thời gian tự làm bài và chữa bài.
-- Nhắc chuyện thi cử trong mọi bữa cơm. Nếu con có dấu hiệu lo âu kéo dài, đọc bài [Con sợ môn Toán](/vi/phu-huynh/con-so-mon-toan/).
+- Tránh nhắc chuyện thi cử trong mọi bữa ăn và đọc [Con sợ môn Toán](/vi/phu-huynh/con-so-mon-toan/) khi con lo âu kéo dài.
 
 ## Nguồn tham khảo
 

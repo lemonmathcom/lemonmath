@@ -10,7 +10,7 @@ minutes: 15
 - Tính bán kính từ đường kính (và ngược lại), vẽ hình tròn bằng com-pa.
 :::
 
-Nam dùng com-pa vẽ một hình tròn. Bạn đặt đầu nhọn của com-pa tại điểm $O$ và mở com-pa ra $3$ cm. Hỏi hình tròn Nam vẽ có đường kính bao nhiêu xăng-ti-mét?
+Nam dùng com-pa vẽ một hình tròn. Bạn đặt đầu nhọn của com-pa tại điểm $O$ và mở com-pa ra $3$ cm. Hình tròn Nam vẽ có đường kính bao nhiêu xăng-ti-mét?
 
 Muốn trả lời câu hỏi của Nam, trước hết ta cần gọi tên các phần của hình tròn. Khi biết tên và biết các phần ấy liên quan với nhau thế nào, em sẽ tìm ra đường kính chỉ bằng một phép tính ngắn.
 
@@ -110,9 +110,9 @@ Vậy em cần mở com-pa $4$ cm.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm bán kính với đường kính.** Chỗ này nhiều bạn hay nhầm. Sai: hình tròn có bán kính $5$ cm thì đường kính cũng $5$ cm. Vì sao sai: đường kính gồm hai bán kính. Đúng: đường kính là $5\times2=10$ cm.
-- **Cho rằng đoạn nào nối hai điểm trên đường tròn cũng là đường kính.** Sai: đoạn $AC$ nối hai điểm trên đường tròn nên là đường kính. Vì sao sai: đường kính phải đi qua tâm $O$. Đúng: chỉ đoạn nối hai điểm trên đường tròn và đi qua tâm mới là đường kính.
-- **Quên chia đôi hoặc nhân đôi.** Sai: đường kính $14$ cm thì bán kính $14$ cm. Vì sao sai: bán kính chỉ bằng một nửa. Em tự hỏi: bán kính phải ngắn hơn đường kính, kết quả đã hợp lí chưa? Đúng: $14:2=7$ cm.
+- **Nhầm bán kính với đường kính.** **Dòng sai** hình tròn có bán kính $5$ cm thì đường kính cũng $5$ cm. **Vì sao?** Đường kính gồm hai bán kính. **Sửa lại** Đường kính là $5\times2=10$ cm.
+- **Cho rằng đoạn nào nối hai điểm trên đường tròn cũng là đường kính.** **Dòng sai** đoạn $AC$ nối hai điểm trên đường tròn nên là đường kính. **Vì sao?** Đường kính phải đi qua tâm $O$. **Sửa lại** Chỉ đoạn nối hai điểm trên đường tròn và đi qua tâm mới là đường kính.
+- **Quên chia đôi hoặc nhân đôi.** **Dòng sai** đường kính $14$ cm thì bán kính $14$ cm. **Vì sao?** Bán kính chỉ bằng một nửa. Em tự hỏi: bán kính phải ngắn hơn đường kính, kết quả đã hợp lí chưa? **Sửa lại** $14:2=7$ cm.
 - **Quên đơn vị.** Sai: "Đáp số: $10$". Con số nào cũng cần đi kèm đơn vị. Đúng: "Đáp số: $10$ cm".
 :::
 
@@ -141,7 +141,7 @@ Vậy câu hỏi của Nam đã có lời đáp: com-pa mở bao nhiêu thì đ�
 
 ## Luyện tập
 
-Mỗi bài đều có phần cần nhớ và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa chắc thì xem gợi ý, làm xong rồi mới bấm xem lời giải. Sai một chút cũng không sao, vì mỗi lần sửa lại là một lần em hiểu rõ hơn.
+**Gợi ý cho bài đầu.** Đoạn nào nối tâm với một điểm trên đường tròn?
 
 :::exercise
 Cho hình tròn tâm $O$. Các điểm $A$, $B$ nằm trên đường tròn và $O$ nằm trên đoạn thẳng $AB$.

@@ -145,6 +145,8 @@ Mục tiêu từ đầu đến cuối vẫn là một: từ tốc độ thay đ�
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Muốn tách biến, bạn cần chuyển thừa số nào sang vế kia?
+
 :::exercise Trắc nghiệm
 Nghiệm của $\dfrac{dy}{dx}=2xe^{-y}$ thoả mãn $y(0)=0$ là
 A. $y=x^2$

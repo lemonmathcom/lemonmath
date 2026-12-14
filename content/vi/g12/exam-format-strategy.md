@@ -188,7 +188,7 @@ Máy tính cầm tay là công cụ để **kiểm tra**: tính giá trị hàm 
 
 ## Bài tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải. Làm xong, thử tự chấm điểm bài của mình theo bảng ở đầu bài.
+**Gợi ý cho bài đầu.** Bảng điểm phân biệt các trường hợp theo số ý nào?
 
 :::exercise Trắc nghiệm
 Trong một câu đúng/sai, bạn chọn đúng $3$ ý. Bạn được bao nhiêu điểm ở câu đó?

@@ -223,6 +223,8 @@ Lan and Minh each walked $200$ m and still did not meet, because their displacem
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; when there is a figure, draw the arrows on paper, and their directions will stop you mixing up the order of the letters. Then open the solution and compare.
 
+**A question to start with.** Which quantities need both magnitude and direction?
+
 :::exercise
 Which of these are vectors and which are only numbers (scalars)? (a) the mass of a bag of rice, $5$ kg; (b) a wind of $30$ km/h blowing from the west; (c) the temperature, $25$ °C; (d) a force of $20$ N pushing downwards; (e) a displacement of $3$ km due east.
 

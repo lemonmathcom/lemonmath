@@ -179,7 +179,7 @@ Back to our two problems: the mast goes at the circumcentre, and the largest rou
 
 ## Practice
 
-Each exercise comes with what you need to know and some steps to start. Try it yourself first, and open the solution only when you are stuck. A mistake made once is no problem; correcting it is where we learn most.
+**A question to start with.** How do the distances from the midpoint of the hypotenuse to the three vertices compare?
 
 :::exercise
 The triangle $ABC$ is right-angled at $A$, with $AB=5$ cm and $AC=12$ cm. Find the centre and the radius of its circumcircle.

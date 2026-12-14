@@ -3,6 +3,10 @@ title: Chia nhóm ngẫu nhiên cho lớp học, nhóm cân bằng
 description: Chia lớp thành các nhóm ngẫu nhiên cân bằng theo số nhóm hoặc số em mỗi nhóm, đặt tên nhóm, kéo thả đổi chỗ, chép hoặc xuất CSV.
 ---
 
+## Thử một ví dụ
+
+Lớp có 31 bạn, thầy cô muốn chia thành 6 nhóm. Nếu mỗi nhóm đã có 5 bạn thì còn một bạn. Sau khi chia, thử đếm xem nhóm nào có 6 bạn và cả lớp đã có đủ tên chưa.
+
 ## Cách dùng
 
 1. Dán danh sách lớp (mỗi dòng một tên) hoặc chọn một lớp đã lưu. Danh sách dùng chung với [Gọi tên ngẫu nhiên](../goi-ten-ngau-nhien/).

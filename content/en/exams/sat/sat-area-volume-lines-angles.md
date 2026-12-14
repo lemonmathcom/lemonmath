@@ -110,6 +110,8 @@ Besides the area and volume formulas, the reference sheet also states that a cir
 
 ## Similar exercises
 
+**A question to start with.** What angle do the two adjacent supplementary angles form?
+
 :::exercise Student-produced response
 Two angles form a linear pair. Their measures are $(2x+15)^\circ$ and $(4x-3)^\circ$. What is the value of $x$?
 

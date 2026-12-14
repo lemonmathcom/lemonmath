@@ -217,10 +217,10 @@ $$(A'BD): \frac{x}{2}+\frac{y}{2}+\frac{z}{2}=1\iff x+y+z-2=0,\qquad d(A, (A'BD)
 :::
 
 :::warning Những sai lầm thường gặp
-- **Sai dấu khi thay điểm.** Sai: mặt phẳng qua $M(1; -2; 3)$ với $\vec{n}=(2; -1; 4)$ viết thành $2(x-1)-(y-2)+4(z-3)=0$. Vì sao sai: $y-y_0=y-(-2)=y+2$. Đúng: $2(x-1)-(y+2)+4(z-3)=0$.
-- **Quên $D$ hoặc quên căn trong công thức khoảng cách.** Sai: $d(M, (ABC))=\dfrac{|6+6+6|}{3}=6$ hoặc $\dfrac{12}{9}$. Vì sao sai: tử số là cả vế trái $Ax_0+By_0+Cz_0+D$, mẫu số là $\sqrt{A^2+B^2+C^2}$. Đúng: $\dfrac{12}{3}=4$.
+- **Sai dấu khi thay điểm.** **Dòng sai** mặt phẳng qua $M(1; -2; 3)$ với $\vec{n}=(2; -1; 4)$ viết thành $2(x-1)-(y-2)+4(z-3)=0$. **Vì sao?** $y-y_0=y-(-2)=y+2$. **Sửa lại** $2(x-1)-(y+2)+4(z-3)=0$.
+- **Quên $D$ hoặc quên căn trong công thức khoảng cách.** **Dòng sai** $d(M, (ABC))=\dfrac{|6+6+6|}{3}=6$ hoặc $\dfrac{12}{9}$. **Vì sao?** Tử số là cả vế trái $Ax_0+By_0+Cz_0+D$, mẫu số là $\sqrt{A^2+B^2+C^2}$. **Sửa lại** $\dfrac{12}{3}=4$.
 - **Khoảng cách giữa hai mặt phẳng song song khi hệ số chưa khớp.** Xét $(P): 2x-y+2z+1=0$ và $(Q): 4x-2y+4z-10=0$. Sai: $\dfrac{|1-(-10)|}{3}=\dfrac{11}{3}$. Vì sao sai: hai vectơ pháp tuyến $(2; -1; 2)$ và $(4; -2; 4)$ chưa bằng nhau. Đúng: lấy điểm $E(0; 0; 2{,}5)$ thuộc $(Q)$, rồi $d(E, (P))=\dfrac{|5+1|}{3}=2$.
-- **Nhầm mặt phẳng chứa trục với mặt phẳng toạ độ.** Sai: mặt phẳng chứa $Ox$ là $x=0$. Vì sao sai: $x=0$ là mặt phẳng $(Oyz)$, vuông góc với $Ox$. Đúng: mặt phẳng chứa $Ox$ có dạng $By+Cz=0$.
+- **Nhầm mặt phẳng chứa trục với mặt phẳng toạ độ.** **Dòng sai** mặt phẳng chứa $Ox$ là $x=0$. **Vì sao?** $x=0$ là mặt phẳng $(Oyz)$, vuông góc với $Ox$. **Sửa lại** Mặt phẳng chứa $Ox$ có dạng $By+Cz=0$.
 Mục đầu tiên là chỗ nhiều bạn hay nhầm nhất, nên đừng lo nếu lần đầu bạn cũng vậy. Viết xong một phương trình, bạn thử thay điểm đã cho vào để kiểm tra.
 :::
 
@@ -251,7 +251,7 @@ Quay lại tấm bạt và chiếc drone: một vectơ pháp tuyến cùng một
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Hãy tự làm trước, đừng vội mở lời giải. Nếu bị kẹt, bạn xem gợi ý một chút, làm tiếp, rồi mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Vectơ nào cho biết hướng vuông góc với mặt phẳng?
 
 :::exercise
 Viết phương trình mặt phẳng đi qua $M(2; 1; -1)$ và có vectơ pháp tuyến $\vec{n}=(1; -3; 2)$.

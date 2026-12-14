@@ -14,6 +14,8 @@ type: guide
 
 Hai bài làm cùng ra đáp số đúng vẫn có thể được số điểm khác nhau. Vì sao? Vì giám khảo chấm những gì bạn viết ra, không chấm những gì bạn nghĩ trong đầu. Phần tự luận (free-response) chiếm $37{,}5\%$ điểm AP Precalculus: bốn câu, mỗi câu $6$ điểm. Mỗi điểm gắn với một điều bạn viết ra, nên biết giám khảo tìm gì cũng quan trọng ngang biết toán. Lời khuyên dưới đây dựa trên hướng dẫn chấm (scoring guidelines), bài làm mẫu của thí sinh và báo cáo của trưởng ban chấm đăng trên AP Central. Cách chuẩn bị tốt nhất là tự đọc hai, ba câu hỏi gần đây ở đó.
 
+Đọc lại câu trả lời cuối cùng của bạn. Nếu che đề đi, người khác có biết con số đó đo đại lượng nào và dùng đơn vị gì không?
+
 ## Phần tự luận diễn ra thế nào
 
 Trước hết, phần này diễn ra thế nào? Từ kì thi tháng 5/2027, Section II kéo dài 1 giờ 10 phút và làm bài viết tay. Bảng dưới đây cho biết thời gian và lúc nào được dùng máy tính.

@@ -152,9 +152,9 @@ So the largest number is $97\,530$ and the smallest is $30\,579$.
 **Connection.** You have used places to read, write and compare numbers. The same idea is used to add and subtract larger numbers and to round numbers in later lessons.
 
 :::warning Mistakes to watch out for
-- **Leaving out a $0$ when writing.** Wrong: "forty thousand, three hundred" written as $4\,300$. Why it is wrong: "forty thousand" is $40\,000$, so the number has five digits. Right: $40\,300$.
-- **Comparing only the first digit.** Wrong: $9\,876>10\,000$ because $9>1$. Why it is wrong: $10\,000$ has five digits, more than the four digits of $9\,876$. Right: $9\,876<10\,000$.
-- **Putting $0$ at the front.** Wrong: the smallest number made from $0$, $3$, $5$, $7$, $9$ is $03\,579$. Why it is wrong: a $0$ at the front does not make a five-digit number. Right: $30\,579$.
+- **Leaving out a $0$ when writing.** **Incorrect** "forty thousand, three hundred" written as $4\,300$. **Why?** "forty thousand" is $40\,000$, so the number has five digits. **Correction** $40\,300$.
+- **Comparing only the first digit.** **Incorrect** $9\,876>10\,000$ because $9>1$. **Why?** $10\,000$ has five digits, more than the four digits of $9\,876$. **Correction** $9\,876<10\,000$.
+- **Putting $0$ at the front.** **Incorrect** the smallest number made from $0$, $3$, $5$, $7$, $9$ is $03\,579$. **Why?** a $0$ at the front does not make a five-digit number. **Correction** $30\,579$.
 :::
 
 ## Key terms
@@ -181,7 +181,7 @@ So the largest number is $97\,530$ and the smallest is $30\,579$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which place is silent when you say the number?
 
 :::exercise
 Write the number: sixty thousand, seven hundred and thirty-two.

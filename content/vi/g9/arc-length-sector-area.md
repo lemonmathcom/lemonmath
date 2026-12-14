@@ -47,7 +47,7 @@ Vậy cung có số đo $100^\circ$.
 
 ## Diện tích hình quạt tròn
 
-Hãy nghĩ đến một miếng bánh cắt ra từ chiếc bánh tròn. Hình quạt tròn cũng vậy: đó là phần hình tròn giới hạn bởi một cung và hai bán kính đi qua hai đầu mút của cung. Cách tính cũng giống như với cung. Hình tròn có diện tích $\pi R^2$ ứng với $360^\circ$, nên hình quạt $n^\circ$ có diện tích bằng $\dfrac{n}{360}$ diện tích hình tròn.
+Hãy nghĩ đến một miếng bánh cắt ra từ chiếc bánh tròn. Hình quạt tròn cũng vậy, đó là phần hình tròn giới hạn bởi một cung và hai bán kính đi qua hai đầu mút của cung. Cách tính cũng giống như với cung. Hình tròn có diện tích $\pi R^2$ ứng với $360^\circ$, nên hình quạt $n^\circ$ có diện tích bằng $\dfrac{n}{360}$ diện tích hình tròn.
 
 :::theorem Diện tích hình quạt tròn
 Hình quạt tròn bán kính $R$, cung $n^\circ$ có diện tích
@@ -143,11 +143,11 @@ Vậy mỗi lần gạt lau được khoảng $2513$ cm² kính.
 - Cung $n^\circ$ có độ dài $l=\dfrac{\pi Rn}{180}$.
 - Hình quạt $n^\circ$ có diện tích $S=\dfrac{\pi R^2n}{360}=\dfrac{lR}{2}$.
 - Hình vành khuyên có diện tích $S=\pi\left(R^2-r^2\right)$.
-Câu hỏi về cần gạt nước đã có lời đáp: phần kính được lau là hiệu của hai hình quạt, và ta tính được diện tích của nó. Điều cần nhớ là trước khi chọn công thức, hãy biết mình đang tính độ dài hay diện tích.
+Câu hỏi về cần gạt nước đã có lời đáp. Phần kính được lau là hiệu của hai hình quạt, và ta tính được diện tích của nó. Điều cần nhớ là trước khi chọn công thức, hãy biết mình đang tính độ dài hay diện tích.
 
 ## Luyện tập
 
-Mỗi bài tập có phần kiến thức cần nhớ và gợi ý các bước. Bạn nên tự làm trước, vướng thì mới mở lời giải. Làm chậm mà chắc, các công thức sẽ quen dần.
+**Gợi ý cho bài đầu.** Góc ở tâm đã cho chiếm bao nhiêu phần của một vòng tròn?
 
 :::exercise
 Tính độ dài cung $45^\circ$ của đường tròn bán kính $12$ cm (làm tròn kết quả đến hàng phần trăm).

@@ -116,10 +116,10 @@ Suppose a shop arranges $38$ boxes of pens, with $25$ pens in each box. How many
 :::
 
 :::warning Mistakes to avoid
-- **Subtracting a larger number from a smaller one.** Wrong: $5-8=3$ because "larger minus smaller". Why it is wrong: in $5-8$ we have $5<8$, so it cannot be carried out in $\mathbb{N}$. Right: only write $8-5=3$.
-- **Forgetting to multiply everything when distributing.** Wrong: $6\times(40+5)=6\times40+5$. Why it is wrong: $6$ must multiply both numbers in the brackets. Right: $6\times40+6\times5=270$.
-- **A remainder that is not smaller than the divisor.** Wrong: $100=7\times13+9$. Why it is wrong: the remainder $9\ge7$, so another group of $7$ can still be made. Right: $100=7\times14+2$.
-- **Dividing by $0$.** Wrong: $5\div0=0$. Why it is wrong: no number multiplied by $0$ gives $5$. Right: division by $0$ has no meaning; but $0\div5=0$.
+- **Subtracting a larger number from a smaller one.** **Incorrect** $5-8=3$ because "larger minus smaller". **Why?** In $5-8$ we have $5<8$, so it cannot be carried out in $\mathbb{N}$. **Correction** Only write $8-5=3$.
+- **Forgetting to multiply everything when distributing.** **Incorrect** $6\times(40+5)=6\times40+5$. **Why?** $6$ must multiply both numbers in the brackets. **Correction** $6\times40+6\times5=270$.
+- **A remainder that is not smaller than the divisor.** **Incorrect** $100=7\times13+9$. **Why?** The remainder $9\ge7$, so another group of $7$ can still be made. **Correction** $100=7\times14+2$.
+- **Dividing by $0$.** **Incorrect** $5\div0=0$. **Why?** No number multiplied by $0$ gives $5$. **Correction** Division by $0$ has no meaning; but $0\div5=0$.
 :::
 
 ## Key terms
@@ -148,7 +148,7 @@ Suppose a shop arranges $38$ boxes of pens, with $25$ pens in each box. How many
 
 ## Practice
 
-Try each one yourself first, then open the solution.
+**A question to start with.** Which pairs add to a multiple of a hundred?
 
 :::exercise
 **Question 1.** Calculate quickly $68+27+32+73$.

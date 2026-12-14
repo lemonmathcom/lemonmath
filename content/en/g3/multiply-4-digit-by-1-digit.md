@@ -119,9 +119,9 @@ So the storeroom has $6\,750$ pens.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to add the carried digit.** Wrong: $1\,425\times3=4\,265$. Why it is wrong: in the tens you forgot the $1$ carried from the ones. Right: $2\times3=6$, add $1$ to get $7$, so the answer is $4\,275$.
-- **Dropping the carried digit at a zero.** Wrong: $2\,308\times4=9\,202$. Why it is wrong: $0\times4=0$ is true, but you still add the carried $3$, so the tens digit is $3$. Right: $9\,232$.
-- **Leaving out the unit in a word problem.** Wrong: "Answer: $6\,750$". Why it is wrong: a number on its own does not say what is being counted. Right: "Answer: $6\,750$ pens".
+- **Forgetting to add the carried digit.** **Incorrect** $1\,425\times3=4\,265$. **Why?** In the tens you forgot the $1$ carried from the ones. **Correction** $2\times3=6$, add $1$ to get $7$, so the answer is $4\,275$.
+- **Dropping the carried digit at a zero.** **Incorrect** $2\,308\times4=9\,202$. **Why?** $0\times4=0$ is true, but you still add the carried $3$, so the tens digit is $3$. **Correction** $9\,232$.
+- **Leaving out the unit in a word problem.** **Incorrect** "Answer: $6\,750$". **Why?** a number on its own does not say what is being counted. **Correction** "Answer: $6\,750$ pens".
 :::
 
 ## Key terms
@@ -149,7 +149,7 @@ Back to the opening question: multiply place by place, carry in the right spot, 
 
 ## Practice
 
-Each exercise comes with what you need and a hint to get started. Try it yourself first. If you get stuck, read the hint, and only then open the solution to compare.
+**A question to start with.** Which place does the zero occupy in the first number?
 
 :::exercise
 Work out:

@@ -147,9 +147,9 @@ Số cần tìm là $483\,047$, đọc là bốn trăm tám mươi ba nghìn kh�
 **Kết nối.** Cách chia số thành lớp giúp em đọc số lớn dễ dàng. Ở bài sau, em sẽ gặp thêm lớp triệu và so sánh các số có nhiều chữ số.
 
 :::warning Những lỗi em hay gặp
-- **Viết thiếu chữ số $0$.** Sai: "ba trăm linh năm nghìn" viết là $35\,000$. Vì sao sai: lớp nghìn là $305$, nên số có sáu chữ số. Đúng: $305\,000$.
-- **Nhầm hàng và lớp.** Sai: chữ số $7$ trong $827\,405$ thuộc lớp đơn vị. Vì sao sai: chữ số $7$ ở hàng nghìn, mà hàng nghìn thuộc lớp nghìn. Đúng: chữ số $7$ thuộc lớp nghìn.
-- **Đếm sai số chữ số của $1\,000\,000$.** Sai: $1\,000\,000$ có sáu chữ số. Vì sao sai: em quên một chữ số $0$; số này gồm chữ số $1$ và sáu chữ số $0$. Đúng: $1\,000\,000$ có bảy chữ số.
+- **Viết thiếu chữ số $0$.** **Dòng sai** "ba trăm linh năm nghìn" viết là $35\,000$. **Vì sao?** Lớp nghìn là $305$, nên số có sáu chữ số. **Sửa lại** $305\,000$.
+- **Nhầm hàng và lớp.** **Dòng sai** chữ số $7$ trong $827\,405$ thuộc lớp đơn vị. **Vì sao?** Chữ số $7$ ở hàng nghìn, mà hàng nghìn thuộc lớp nghìn. **Sửa lại** Chữ số $7$ thuộc lớp nghìn.
+- **Đếm sai số chữ số của $1\,000\,000$.** **Dòng sai** $1\,000\,000$ có sáu chữ số. **Vì sao?** Em quên một chữ số $0$; số này gồm chữ số $1$ và sáu chữ số $0$. **Sửa lại** $1\,000\,000$ có bảy chữ số.
 :::
 
 ## Thuật ngữ
@@ -176,7 +176,7 @@ Số cần tìm là $483\,047$, đọc là bốn trăm tám mươi ba nghìn kh�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Nhóm chữ số nào cho biết có bao nhiêu nghìn?
 
 :::exercise
 Viết số: tám trăm hai mươi nghìn bốn trăm.

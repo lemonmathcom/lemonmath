@@ -127,6 +127,8 @@ Vậy Minh trả $289{,}99$ đô la mỗi tháng và tổng cộng khoảng $239
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Chữ số khác không đầu tiên nằm ở hàng nào?
+
 :::exercise
 a) Viết $0{,}000452$ ở dạng chuẩn.
 b) Làm tròn $85.764$ đến ba chữ số có nghĩa.

@@ -124,8 +124,8 @@ Check: $6+4=10$ times. Both colours appeared, which fits "possible to get red, p
 :::
 
 :::warning Mistakes to watch out for
-- **Mixing up "possible" and "certain".** Wrong: a box has $1$ red and $9$ blue marbles, and you say "you are certain to get blue". Why it is wrong: the red marble is still in the box, so you might get red. Right: getting blue is possible.
-- **Mixing up "very few" and "impossible".** Wrong: a box has $1$ red marble, and you say "you cannot get red". Why it is wrong: the red marble is in the box. Right: getting red is possible.
+- **Mixing up "possible" and "certain".** **Incorrect** a box has $1$ red and $9$ blue marbles, and you say "you are certain to get blue". **Why?** The red marble is still in the box, so you might get red. **Correction** Getting blue is possible.
+- **Mixing up "very few" and "impossible".** **Incorrect** a box has $1$ red marble, and you say "you cannot get red". **Why?** The red marble is in the box. **Correction** Getting red is possible.
 - **Not looking in the box.** Wrong: answering without checking what is inside. Right: always check what is in the box before you answer.
 Don't worry if these get mixed up at first. Look in the box before you answer.
 :::
@@ -153,7 +153,7 @@ Back to Mai's box at the start: it holds only red marbles, so a blue marble is i
 
 ## Practice
 
-Every exercise gives you the idea you need and a hint for getting started. Have a go on your own first. If you get stuck, read the hint, and only then open the solution to compare.
+**A question to start with.** Which colours could you draw from the box?
 
 :::exercise
 A box has $5$ blue marbles. Shut your eyes and take out one. Say how likely each event is:

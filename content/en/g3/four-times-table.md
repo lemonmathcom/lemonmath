@@ -108,8 +108,8 @@ So we can fill $7$ plates.
 
 :::warning Mistakes to watch out for
 - **Taking the wrong neighbour.** This is an easy one to slip on. Wrong: $4\times7=24$. Why it is wrong: $24$ is $4\times6$; you forgot to add one more group of $4$. Right: $4\times7=24+4=28$.
-- **Adding instead of multiplying.** Wrong: $4\times6=10$. Why it is wrong: $4+6$ is an addition, but $4\times6$ means $6$ groups of $4$. Right: $4\times6=24$.
-- **Mixing up a nearby product.** Wrong: $36\div4=8$. Why it is wrong: $4\times8=32$, not $36$. Right: $4\times9=36$, so $36\div4=9$. Checking with a multiplication shows you straight away whether you are right.
+- **Adding instead of multiplying.** **Incorrect** $4\times6=10$. **Why?** $4+6$ is an addition, but $4\times6$ means $6$ groups of $4$. **Correction** $4\times6=24$.
+- **Mixing up a nearby product.** **Incorrect** $36\div4=8$. **Why?** $4\times8=32$, not $36$. **Correction** $4\times9=36$, so $36\div4=9$. Checking with a multiplication shows you straight away whether you are right.
 - **Forgetting the unit.** Wrong: "Answer: $24$". Right: "Answer: $24$ children". The unit tells the reader what you counted.
 :::
 
@@ -138,7 +138,7 @@ Back to our opening question: with the table, you can find the legs of the whole
 
 ## Practice
 
-Each exercise has a short reminder of what you need and a hint to get you started. Have a go on your own first, and don't worry if you get stuck. Then open the solution and compare.
+**A question to start with.** What do you add to two fours to get three fours?
 
 :::exercise
 Work out:

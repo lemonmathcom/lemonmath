@@ -148,9 +148,9 @@ So the real distances are $2$ km, $3$ km, $4$ km and the perimeter is $9$ km.
 :::
 
 :::warning Mistakes to watch out for
-- **Writing the vertices in the wrong order.** Wrong: from $\triangle ABC\sim\triangle MNP$ deduce $\dfrac{AB}{NM}=\dfrac{BC}{MP}$. Why it is wrong: the order of vertices says $A\leftrightarrow M$, $B\leftrightarrow N$, $C\leftrightarrow P$, so $AB$ corresponds to $MN$ and $BC$ to $NP$. Right: $\dfrac{AB}{MN}=\dfrac{BC}{NP}=\dfrac{CA}{PM}$.
-- **Inverting the scale factor.** Wrong: $\triangle A'B'C'\sim\triangle ABC$ with $A'B'=8$, $AB=4$ has $k=\dfrac{AB}{A'B'}=\dfrac12$. Why it is wrong: the scale factor of $\triangle A'B'C'$ to $\triangle ABC$ is $\dfrac{A'B'}{AB}$. Right: $k=\dfrac84=2$.
-- **Matching the wrong sides.** Wrong: when $MN\parallel BC$, writing $\dfrac{MN}{AB}=\dfrac{AM}{AC}$. Why it is wrong: $MN$ is opposite the angle $A$, so it corresponds to $BC$, not to $AB$. Right: $\dfrac{MN}{BC}=\dfrac{AM}{AB}$.
+- **Writing the vertices in the wrong order.** **Incorrect** from $\triangle ABC\sim\triangle MNP$ deduce $\dfrac{AB}{NM}=\dfrac{BC}{MP}$. **Why?** The order of vertices says $A\leftrightarrow M$, $B\leftrightarrow N$, $C\leftrightarrow P$, so $AB$ corresponds to $MN$ and $BC$ to $NP$. **Correction** $\dfrac{AB}{MN}=\dfrac{BC}{NP}=\dfrac{CA}{PM}$.
+- **Inverting the scale factor.** **Incorrect** $\triangle A'B'C'\sim\triangle ABC$ with $A'B'=8$, $AB=4$ has $k=\dfrac{AB}{A'B'}=\dfrac12$. **Why?** The scale factor of $\triangle A'B'C'$ to $\triangle ABC$ is $\dfrac{A'B'}{AB}$. **Correction** $k=\dfrac84=2$.
+- **Matching the wrong sides.** **Incorrect** when $MN\parallel BC$, writing $\dfrac{MN}{AB}=\dfrac{AM}{AC}$. **Why?** $MN$ is opposite the angle $A$, so it corresponds to $BC$, not to $AB$. **Correction** $\dfrac{MN}{BC}=\dfrac{AM}{AB}$.
 :::
 
 **Connections.** This lesson relies on the intercept theorem (a line parallel to a side cuts the other two sides proportionally) and on corresponding angles. The next lesson, [the three similarity conditions for triangles](lesson:triangle-similarity-conditions), gives quicker ways to show that two triangles are similar without checking all six conditions of the definition.
@@ -178,7 +178,7 @@ So the real distances are $2$ km, $3$ km, $4$ km and the perimeter is $9$ km.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which vertices correspond in the stated order of the triangles?
 
 :::exercise
 Let $\triangle DEF\sim\triangle ABC$ with scale factor $k=3$ and $AB=2$, $BC=4$, $CA=5$. Find $DE$, $EF$, $FD$.

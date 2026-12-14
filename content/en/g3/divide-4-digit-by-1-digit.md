@@ -128,8 +128,8 @@ Answer: $445$ boxes.
 **Connection.** Division is the inverse operation of multiplication: if $a\div b=c$ then $c\times b=a$. You can use this to check a division and to find an unknown factor.
 
 :::warning Mistakes to watch out for
-- **Missing a $0$ in the quotient.** Wrong: $6\,084\div6=114$. Why it is wrong: after bringing down $0$, $0$ divided by $6$ is $0$, but the $0$ was not written in the quotient. Right: $6\,084\div6=1\,014$.
-- **A remainder that is not smaller than the divisor.** Wrong: $7\,589\div8=947$ (remainder $13$). Why it is wrong: the remainder $13$ can still be divided by $8$, so the quotient must be increased. Right: $7\,589\div8=948$ (remainder $5$).
+- **Missing a $0$ in the quotient.** **Incorrect** $6\,084\div6=114$. **Why?** After bringing down $0$, $0$ divided by $6$ is $0$, but the $0$ was not written in the quotient. **Correction** $6\,084\div6=1\,014$.
+- **A remainder that is not smaller than the divisor.** **Incorrect** $7\,589\div8=947$ (remainder $13$). **Why?** The remainder $13$ can still be divided by $8$, so the quotient must be increased. **Correction** $7\,589\div8=948$ (remainder $5$).
 - **No unit in a word problem.** Wrong: "Answer: $445$". Right: "Answer: $445$ boxes".
 :::
 
@@ -157,7 +157,7 @@ Answer: $445$ boxes.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Is the first digit big enough to divide by four?
 
 :::exercise
 Work out: $3\,628\div4$.

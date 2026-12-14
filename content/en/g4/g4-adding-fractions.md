@@ -146,9 +146,9 @@ The length of ribbon left is $1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\dfrac{1}
 :::
 
 :::warning Mistakes to watch out for
-- **Adding the numerators and the denominators.** Wrong: $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{2}{5}$. Why it is wrong: the result $\dfrac{2}{5}$ is even smaller than $\dfrac{1}{2}$, but a sum must be greater than each addend. Right: $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{5}{6}$.
-- **Forgetting to simplify the answer.** Wrong: $\dfrac{3}{8}+\dfrac{1}{8}=\dfrac{4}{8}$ and stop. Why it is wrong: $\dfrac{4}{8}$ is not in its simplest form. Right: $\dfrac{4}{8}=\dfrac{1}{2}$.
-- **Subtracting both the numerators and the denominators.** Wrong: $\dfrac{5}{6}-\dfrac{1}{4}=\dfrac{4}{2}$. Why it is wrong: a difference must be less than the starting fraction $\dfrac{5}{6}$, but $\dfrac{4}{2}=2$ is greater than $1$. Right: $\dfrac{5}{6}-\dfrac{1}{4}=\dfrac{7}{12}$.
+- **Adding the numerators and the denominators.** **Incorrect** $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{2}{5}$. **Why?** The result $\dfrac{2}{5}$ is even smaller than $\dfrac{1}{2}$, but a sum must be greater than each addend. **Correction** $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{5}{6}$.
+- **Forgetting to simplify the answer.** **Incorrect** $\dfrac{3}{8}+\dfrac{1}{8}=\dfrac{4}{8}$ and stop. **Why?** $\dfrac{4}{8}$ is not in its simplest form. **Correction** $\dfrac{4}{8}=\dfrac{1}{2}$.
+- **Subtracting both the numerators and the denominators.** **Incorrect** $\dfrac{5}{6}-\dfrac{1}{4}=\dfrac{4}{2}$. **Why?** a difference must be less than the starting fraction $\dfrac{5}{6}$, but $\dfrac{4}{2}=2$ is greater than $1$. **Correction** $\dfrac{5}{6}-\dfrac{1}{4}=\dfrac{7}{12}$.
 :::
 
 ## Key terms
@@ -175,7 +175,7 @@ The length of ribbon left is $1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\dfrac{1}
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Are the two fractions counting parts of the same size?
 
 :::exercise
 Work out $\dfrac{3}{10}+\dfrac{4}{10}$.

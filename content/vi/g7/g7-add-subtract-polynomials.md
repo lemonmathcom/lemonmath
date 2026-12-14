@@ -153,10 +153,10 @@ Vậy biểu thức bằng $3x-6$, và bằng $9$ khi $x=5$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên đổi dấu khi trừ đa thức.** Sai: $(2x^2+3x)-(x^2-3x)=2x^2+3x-x^2-3x=x^2$. Lí do sai: dấu trừ trước ngoặc đổi dấu cả hai hạng tử bên trong, nên $-(-3x)=+3x$. Đúng: $2x^2+3x-x^2+3x=x^2+6x$.
-- **Gộp các hạng tử không đồng dạng.** Sai: $3x^2+2x=5x^3$. Lí do sai: $x^2$ và $x$ khác loại, và khi cộng thì không cộng số mũ. Đúng: giữ nguyên $3x^2+2x$.
-- **Cộng số mũ khi cộng, nhân số mũ khi nhân.** Sai: $2x^2\cdot3x^3=6x^6$. Lí do sai: khi nhân ta cộng số mũ, $2+3=5$. Đúng: $6x^5$.
-- **Nhân thiếu hạng tử.** Sai: $4x(x^2-3x+5)=4x^3-12x^2+5$. Lí do sai: hạng tử $5$ cũng phải nhân với $4x$. Đúng: $4x^3-12x^2+20x$.
+- **Quên đổi dấu khi trừ đa thức.** **Dòng sai** $(2x^2+3x)-(x^2-3x)=2x^2+3x-x^2-3x=x^2$. **Vì sao?** Dấu trừ trước ngoặc đổi dấu cả hai hạng tử bên trong, nên $-(-3x)=+3x$. **Sửa lại** $2x^2+3x-x^2+3x=x^2+6x$.
+- **Gộp các hạng tử không đồng dạng.** **Dòng sai** $3x^2+2x=5x^3$. **Vì sao?** $x^2$ và $x$ khác loại, và khi cộng thì không cộng số mũ. **Sửa lại** Giữ nguyên $3x^2+2x$.
+- **Cộng số mũ khi cộng, nhân số mũ khi nhân.** **Dòng sai** $2x^2\cdot3x^3=6x^6$. **Vì sao?** Khi nhân ta cộng số mũ, $2+3=5$. **Sửa lại** $6x^5$.
+- **Nhân thiếu hạng tử.** **Dòng sai** $4x(x^2-3x+5)=4x^3-12x^2+5$. **Vì sao?** Hạng tử $5$ cũng phải nhân với $4x$. **Sửa lại** $4x^3-12x^2+20x$.
 :::
 
 **Kết nối.** Cộng, trừ đa thức là việc gộp hạng tử đồng dạng mà bạn đã làm với số hữu tỉ, còn nhân đa thức là tính chất phân phối mở rộng. Hai phép tính này sẽ được dùng ngay trong bài sau, khi ta làm phép chia đa thức và dùng phép nhân để kiểm tra. Về mảnh vườn của bác Hùng: diện tích tăng thêm $4x+14$, và $54$ m² ứng với $x=10$.
@@ -186,7 +186,7 @@ Vậy biểu thức bằng $3x-6$, và bằng $9$ khi $x=5$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Những hạng tử nào có cùng phần biến?
 
 :::exercise
 Cho $A=4x^2-3x+7$ và $B=x^2+5x-2$. Tính $A+B$ và $A-B$.

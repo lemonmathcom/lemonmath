@@ -90,9 +90,9 @@ Vậy Nam nên dùng $4$ lon sữa.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nghĩ quả bóng có mặt phẳng.** Sai: "Quả bóng có $1$ mặt phẳng". Vì sao sai: em sờ khắp quả bóng, chỗ nào cũng cong, không có chỗ nào phẳng. Đúng: khối cầu có $0$ mặt phẳng.
-- **Quên khối trụ có mặt cong.** Sai: "Lon sữa chỉ có $2$ mặt phẳng". Vì sao sai: sờ quanh thân lon, em thấy chỗ đó cong. Đúng: lon sữa có $2$ mặt phẳng và $1$ mặt cong.
-- **Nhầm hộp sữa hình hộp với khối trụ.** Sai: "Hộp sữa bốn góc vuông là khối trụ". Vì sao sai: hộp có góc, còn khối trụ có hai đáy là hình tròn, không có góc. Đúng: chỉ vật có hai đáy tròn mới là khối trụ.
+- **Nghĩ quả bóng có mặt phẳng.** **Dòng sai** "Quả bóng có $1$ mặt phẳng". **Vì sao?** Em sờ khắp quả bóng, chỗ nào cũng cong, không có chỗ nào phẳng. **Sửa lại** Khối cầu có $0$ mặt phẳng.
+- **Quên khối trụ có mặt cong.** **Dòng sai** "Lon sữa chỉ có $2$ mặt phẳng". **Vì sao?** Sờ quanh thân lon, em thấy chỗ đó cong. **Sửa lại** Lon sữa có $2$ mặt phẳng và $1$ mặt cong.
+- **Nhầm hộp sữa hình hộp với khối trụ.** **Dòng sai** "Hộp sữa bốn góc vuông là khối trụ". **Vì sao?** Hộp có góc, còn khối trụ có hai đáy là hình tròn, không có góc. **Sửa lại** Chỉ vật có hai đáy tròn mới là khối trụ.
 :::
 
 ## Thuật ngữ
@@ -117,7 +117,7 @@ Quay lại câu hỏi đầu bài: vì sao quả bóng và lon sữa khác nhau?
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý cách bắt đầu. Em cứ tự làm trước. Làm chưa đúng cũng không sao, vì như thế em biết chỗ nào cần xem lại. Xong rồi hãy bấm xem lời giải.
+**Gợi ý cho bài đầu.** Vật nào có hai mặt phẳng hình tròn?
 
 :::exercise
 Mỗi đồ vật có dạng khối trụ hay khối cầu?

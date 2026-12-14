@@ -197,10 +197,10 @@ So the proportion of students who study $2$ hours or more is the same in both cl
 **Connections.** In grade 10 we found the mean, median, quartiles and mode from raw data. When we have only a grouped table we do not have the raw data, so in the next lesson we use representative values and cumulative frequencies to estimate these numbers. For example, with the representative values $5, 15, 25, 35, 45$ we estimate the mean journey time as $\dfrac{5\cdot6+15\cdot14+25\cdot12+35\cdot6+45\cdot2}{40}=21$ minutes, close to the $20.575$ minutes found from the $40$ raw values.
 
 :::warning Common mistakes
-- **Overlapping classes or classes with gaps.** Wrong: the classes $[10, 20]$ and $[20, 30]$. Why it is wrong: a value equal to $20$ lies in both classes and is counted twice. Right: use half-open intervals $[10, 20)$, $[20, 30)$.
-- **Confusing frequency with relative frequency.** Wrong: a class with $14$ of $40$ students is $14\%$. Why it is wrong: $14$ is a number of students, not a percentage. Right: $\dfrac{14}{40}\cdot100\%=35\%$.
-- **Confusing cumulative frequency with the frequency of the class.** Wrong: the cumulative frequency of $[20, 30)$ is $12$. Why it is wrong: $12$ is only the frequency of this class, without the classes before it. Right: $6+14+12=32$.
-- **Treating every value in a class as the representative value.** Wrong: all $12$ students in $[20, 30)$ take exactly $25$ minutes. Why it is wrong: some students in the class take $20$ minutes and some take $29$. Right: the representative value is only a typical number used for estimating.
+- **Overlapping classes or classes with gaps.** **Incorrect** the classes $[10, 20]$ and $[20, 30]$. **Why?** a value equal to $20$ lies in both classes and is counted twice. **Correction** Use half-open intervals $[10, 20)$, $[20, 30)$.
+- **Confusing frequency with relative frequency.** **Incorrect** a class with $14$ of $40$ students is $14\%$. **Why?** $14$ is a number of students, not a percentage. **Correction** $\dfrac{14}{40}\cdot100\%=35\%$.
+- **Confusing cumulative frequency with the frequency of the class.** **Incorrect** the cumulative frequency of $[20, 30)$ is $12$. **Why?** $12$ is only the frequency of this class, without the classes before it. **Correction** $6+14+12=32$.
+- **Treating every value in a class as the representative value.** **Incorrect** all $12$ students in $[20, 30)$ take exactly $25$ minutes. **Why?** Some students in the class take $20$ minutes and some take $29$. **Correction** The representative value is only a typical number used for estimating.
 :::
 
 ## Key terms
@@ -230,7 +230,7 @@ So the proportion of students who study $2$ hours or more is the same in both cl
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which measurement is the smallest?
 
 :::exercise
 The heights (in cm) of $20$ students are $152, 158, 161, 165, 149, 170, 155, 162, 168, 157, 160, 173, 154, 163, 166, 159, 151, 164, 169, 156$. Build a grouped frequency table with the classes $[145, 150)$, $[150, 155)$, $[155, 160)$, $[160, 165)$, $[165, 170)$, $[170, 175)$.

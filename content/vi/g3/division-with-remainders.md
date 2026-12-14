@@ -11,7 +11,7 @@ minutes: 25
 - Giải bài toán có lời văn có số dư và hiểu số dư nói lên điều gì.
 :::
 
-Một cửa hàng có $17$ chiếc bánh, xếp vào các hộp, mỗi hộp $5$ chiếc. Hỏi xếp được mấy hộp đầy, và còn thừa mấy chiếc bánh? Phép chia này có chia hết không?
+Một cửa hàng có $17$ chiếc bánh, xếp vào các hộp, mỗi hộp $5$ chiếc. Xếp được mấy hộp đầy, và còn thừa mấy chiếc bánh? Phép chia này có chia hết không?
 
 Có những phép chia chia vừa hết, có những phép chia còn thừa lại một ít. Bài này dạy em phân biệt hai loại đó và chia các số lớn hơn.
 
@@ -128,9 +128,9 @@ Có $7$ hàng đầy và còn $5$ bạn chưa có chỗ. Em phải xếp thêm $
 :::
 
 :::warning Những lỗi em hay gặp
-- **Số dư lớn hơn hoặc bằng số chia.** Sai: $17:5=2$ (dư $7$). Vì sao sai: $7>5$, nên còn chia được thêm $1$ lần nữa. Đúng: $17:5=3$ (dư $2$).
-- **Quên hạ chữ số hàng đơn vị.** Sai: $84:4=2$. Vì sao sai: em mới chia $8$ chục mà quên hạ $4$ đơn vị xuống. Đúng: $84:4=21$.
-- **Bỏ quên số dư trong bài toán.** Sai: $47$ bạn, mỗi hàng $6$ bạn, "cần $7$ hàng". Vì sao sai: $7$ hàng chỉ có $42$ bạn, còn $5$ bạn chưa có chỗ. Đúng: cần $8$ hàng.
+- **Số dư lớn hơn hoặc bằng số chia.** **Dòng sai** $17:5=2$ (dư $7$). **Vì sao?** $7>5$, nên còn chia được thêm $1$ lần nữa. **Sửa lại** $17:5=3$ (dư $2$).
+- **Quên hạ chữ số hàng đơn vị.** **Dòng sai** $84:4=2$. **Vì sao?** Em mới chia $8$ chục mà quên hạ $4$ đơn vị xuống. **Sửa lại** $84:4=21$.
+- **Bỏ quên số dư trong bài toán.** **Dòng sai** $47$ bạn, mỗi hàng $6$ bạn, "cần $7$ hàng". **Vì sao?** $7$ hàng chỉ có $42$ bạn, còn $5$ bạn chưa có chỗ. **Sửa lại** Cần $8$ hàng.
 :::
 
 **Kết nối.** Phép chia là phép ngược của phép nhân, và em thử lại phép chia bằng cách nhân rồi cộng số dư. Bài sau em sẽ chia các số có ba chữ số cho số có một chữ số theo cùng cách.
@@ -157,7 +157,7 @@ Có $7$ hàng đầy và còn $5$ bạn chưa có chỗ. Em phải xếp thêm $
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Làm thế nào biết phép chia có dư?
 
 :::exercise
 Tính và cho biết phép chia hết hay có dư: a) $24:6$; b) $26:6$.

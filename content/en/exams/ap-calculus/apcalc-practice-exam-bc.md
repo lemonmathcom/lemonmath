@@ -7,6 +7,8 @@ type: test
 
 Are you ready for the part that only BC has? This is a full multiple-choice section in the format of the AP Calculus BC exam from May 2027. On the real exam about 60% of the score comes from AB topics. Because the AB topics are already covered in the [AB practice exam](lesson:apcalc-practice-exam-ab), this one leans on the BC-only units: 27 of the 42 questions cover Euler and logistic models, further integration, parametric, vector and polar functions, and series. All questions are written by Lemonmath: they are not real AP questions, but they follow the official units and question styles. The multiple-choice section is half of the AP score. For the other half, practise with released free-response questions and the guide [AP Calculus free-response types and how to write them](lesson:apcalc-frq-strategies).
 
+When reviewing, sort the questions that held you up. Which need BC material? Which could you solve with a method shared with AB?
+
 ## How to take this exam
 
 | | Part A | Part B |

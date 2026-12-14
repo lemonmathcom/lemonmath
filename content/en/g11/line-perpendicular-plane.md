@@ -139,10 +139,10 @@ So the pole is perpendicular to the yard.
 :::
 
 :::warning Common mistakes
-- **Being perpendicular to one line is enough.** Wrong: $d\perp a$ and $a\subset(P)$, so $d\perp(P)$. Why it is wrong: a line perpendicular to $a$ can lean in infinitely many ways around it. Right: we need $d$ perpendicular to two intersecting lines of $(P)$.
-- **Two parallel lines in $(P)$ will do.** Wrong: $d\perp a$, $d\perp b$ with $a\parallel b$ in $(P)$, so $d\perp(P)$. Why it is wrong: $a$ and $b$ have the same direction, so they give only one direction. Right: $a$ and $b$ must intersect.
-- **Confusing the plane with space.** Wrong: through a point $O$ there is only one line perpendicular to a given line $d$. Why it is wrong: that holds only within one plane; in space there are infinitely many such lines, all lying in the plane through $O$ perpendicular to $d$. Right: through $O$ there is exactly one plane perpendicular to $d$.
-- **Perpendicular means meeting.** Wrong: $d\perp(P)$, so $d$ meets every line of $(P)$. Why it is wrong: $d$ meets only the lines through the common point; the other lines are still perpendicular to it but skew. Right: $d$ is perpendicular to every line in $(P)$, including those skew to $d$.
+- **Being perpendicular to one line is enough.** **Incorrect** $d\perp a$ and $a\subset(P)$, so $d\perp(P)$. **Why?** a line perpendicular to $a$ can lean in infinitely many ways around it. **Correction** We need $d$ perpendicular to two intersecting lines of $(P)$.
+- **Two parallel lines in $(P)$ will do.** **Incorrect** $d\perp a$, $d\perp b$ with $a\parallel b$ in $(P)$, so $d\perp(P)$. **Why?** $a$ and $b$ have the same direction, so they give only one direction. **Correction** $a$ and $b$ must intersect.
+- **Confusing the plane with space.** **Incorrect** through a point $O$ there is only one line perpendicular to a given line $d$. **Why?** That holds only within one plane; in space there are infinitely many such lines, all lying in the plane through $O$ perpendicular to $d$. **Correction** Through $O$ there is exactly one plane perpendicular to $d$.
+- **Perpendicular means meeting.** **Incorrect** $d\perp(P)$, so $d$ meets every line of $(P)$. **Why?** $d$ meets only the lines through the common point; the other lines are still perpendicular to it but skew. **Correction** $d$ is perpendicular to every line in $(P)$, including those skew to $d$.
 :::
 
 **Connections.** This lesson uses [perpendicular lines in space](lesson:perpendicular-lines-space) and parallelism: to prove $d\perp(P)$ we prove $d$ is perpendicular to two intersecting lines, and then deduce that $d$ is perpendicular to every line of $(P)$. The lesson on [orthogonal projection and the angle between a line and a plane](lesson:orthogonal-projection-angle) uses perpendicular planes to project a point onto a plane, and the lesson on [distances in space](lesson:distances-space) uses perpendicular lines to measure distances. In practice, builders use a set square and a plumb line to set up upright poles.
@@ -172,7 +172,7 @@ So the pole is perpendicular to the yard.
 
 ## Practice
 
-Each exercise has the knowledge needed and hints on the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which two intersecting lines in the base are perpendicular to the upright edge?
 
 :::exercise
 In the cube $ABCD.A'B'C'D'$, prove that:

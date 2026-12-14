@@ -12,7 +12,7 @@ minutes: 20
 
 Ba bản làng $A$, $B$, $C$ ở vùng núi muốn dùng chung một trạm phát sóng. Bản nào cũng muốn trạm không xa mình hơn bản khác, nghĩa là khoảng cách từ trạm đến ba bản phải **bằng nhau**. Vậy trạm nên đặt ở đâu?
 
-Một bài toán khác: người thợ có một tấm gỗ hình tam giác và muốn cắt ra một mặt bàn tròn **lớn nhất**. Mép bàn phải chạm cả ba cạnh, vì nếu còn hở một cạnh thì ta vẫn nới rộng được mặt bàn. Hai bài toán này dẫn đến hai đường tròn đặc biệt của tam giác, và ta sẽ tìm cả hai.
+Một bài toán khác là người thợ có một tấm gỗ hình tam giác và muốn cắt ra một mặt bàn tròn **lớn nhất**. Mép bàn phải chạm cả ba cạnh, vì nếu còn hở một cạnh thì ta vẫn nới rộng được mặt bàn. Hai bài toán này dẫn đến hai đường tròn đặc biệt của tam giác, và ta sẽ tìm cả hai.
 
 ## Đường tròn ngoại tiếp tam giác
 
@@ -24,7 +24,7 @@ Ta thử tìm điểm cần tìm. Điểm cách đều $A$ và $B$ phải nằm 
 Đường tròn đi qua ba đỉnh của một tam giác gọi là **đường tròn ngoại tiếp** tam giác đó; tam giác gọi là **tam giác nội tiếp** đường tròn. Tâm của nó là giao điểm ba đường trung trực của tam giác.
 :::
 
-Mỗi tam giác có đúng một đường tròn ngoại tiếp. Vị trí của tâm $O$ phụ thuộc vào loại tam giác: tam giác nhọn thì $O$ nằm trong tam giác, tam giác tù thì $O$ nằm ngoài, còn tam giác vuông thì $O$ nằm trên cạnh huyền. Ta xem kĩ trường hợp tam giác vuông, vì ở đó có một kết quả rất gọn.
+Mỗi tam giác có đúng một đường tròn ngoại tiếp. Vị trí của tâm $O$ phụ thuộc vào loại tam giác. Tam giác nhọn thì $O$ nằm trong tam giác, tam giác tù thì $O$ nằm ngoài, còn tam giác vuông thì $O$ nằm trên cạnh huyền. Ta xem kĩ trường hợp tam giác vuông, vì ở đó có một kết quả rất gọn.
 
 :::diagram Đường tròn ngoại tiếp tam giác $ABC$
 alt: Tam giác ABC nội tiếp đường tròn tâm O; từ O kẻ các đoạn vuông góc tới trung điểm ba cạnh
@@ -179,7 +179,7 @@ Quay lại hai bài toán đầu bài: trạm phát sóng đặt ở tâm đư�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và vài bước gợi ý. Bạn hãy thử tự làm trước, kẹt chỗ nào thì mới xem lời giải. Làm sai một lần cũng không sao, vì chính lúc sửa sai ta nhớ lâu nhất.
+**Gợi ý cho bài đầu.** Trung điểm cạnh huyền cách ba đỉnh của tam giác vuông thế nào?
 
 :::exercise
 Cho tam giác $ABC$ vuông tại $A$ có $AB=5$ cm, $AC=12$ cm. Xác định tâm và tính bán kính đường tròn ngoại tiếp tam giác.

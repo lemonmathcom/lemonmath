@@ -197,9 +197,9 @@ Vậy phương trình $x^3-3x+1=0$ có ít nhất ba nghiệm phân biệt. Vì 
 Từ khoảng $(0; 1)$, ta thu hẹp dần để có nghiệm gần đúng: $f(0{,}3)=0{,}127>0$ và $f(0{,}4)=-0{,}136<0$, nên nghiệm nằm trong $(0{,}3; 0{,}4)$. Cứ chia đôi khoảng như vậy ta được nghiệm với độ chính xác tùy ý.
 
 :::warning Những sai lầm thường gặp
-- **Chỉ cần giới hạn tồn tại là liên tục.** Sai: $\lim_{x\to2}\dfrac{x^2-4}{x-2}=4$ nên hàm số liên tục tại $2$ (dù $f(2)=3$). Lí do sai: phải có $\lim_{x\to2}f(x)=f(2)$, tức $4=3$, điều này sai. Đúng: $f$ gián đoạn tại $2$.
-- **Quên xét giới hạn một bên ở chỗ nối hai công thức.** Sai: hàm số có hai công thức đa thức nên luôn liên tục. Lí do sai: tại chỗ nối, hai công thức có thể cho hai giá trị khác nhau. Đúng: so sánh $\lim_{x\to x_0^-}f(x)$, $\lim_{x\to x_0^+}f(x)$ và $f(x_0)$.
-- **Dùng tính chất giá trị trung gian khi $f(a)f(b)>0$.** Sai: $f(1)f(2)>0$ nên phương trình vô nghiệm trong $(1; 2)$. Lí do sai: định lí chỉ cho điều kiện đủ; cùng dấu thì chưa kết luận được. Đúng: không kết luận được, cần thử thêm điểm khác.
+- **Chỉ cần giới hạn tồn tại là liên tục.** **Dòng sai** $\lim_{x\to2}\dfrac{x^2-4}{x-2}=4$ nên hàm số liên tục tại $2$ (dù $f(2)=3$). **Vì sao?** Phải có $\lim_{x\to2}f(x)=f(2)$, tức $4=3$, điều này sai. **Sửa lại** $f$ gián đoạn tại $2$.
+- **Quên xét giới hạn một bên ở chỗ nối hai công thức.** **Dòng sai** hàm số có hai công thức đa thức nên luôn liên tục. **Vì sao?** Tại chỗ nối, hai công thức có thể cho hai giá trị khác nhau. **Sửa lại** So sánh $\lim_{x\to x_0^-}f(x)$, $\lim_{x\to x_0^+}f(x)$ và $f(x_0)$.
+- **Dùng tính chất giá trị trung gian khi $f(a)f(b)>0$.** **Dòng sai** $f(1)f(2)>0$ nên phương trình vô nghiệm trong $(1; 2)$. **Vì sao?** Định lí chỉ cho điều kiện đủ; cùng dấu thì chưa kết luận được. **Sửa lại** Không kết luận được, cần thử thêm điểm khác.
 :::
 
 **Kết nối.** Tính liên tục dựa trên khái niệm giới hạn của hàm số bạn đã học, và nó là điều kiện cần cho những bài sau: hàm số có đạo hàm tại một điểm thì phải liên tục tại điểm đó (xem bài [đạo hàm](lesson:derivative-definition)), và các hàm số mũ, lôgarit trong bài [hàm số mũ và hàm số lôgarit](lesson:exp-log-functions) cũng liên tục trên tập xác định của chúng. Trong thực tế, hàm "liên tục" mô tả những đại lượng thay đổi êm (nhiệt độ, quãng đường), còn hàm "gián đoạn" mô tả những đại lượng thay đổi theo từng nấc (cước phí theo khối lượng).
@@ -229,7 +229,7 @@ Từ khoảng $(0; 1)$, ta thu hẹp dần để có nghiệm gần đúng: $f(0
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Bạn cần so sánh giới hạn với giá trị nào của hàm số?
 
 :::exercise
 Cho hàm số $f(x)=x^2-3x+5$. Chứng minh rằng $f$ liên tục tại $x=2$.

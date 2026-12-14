@@ -121,9 +121,9 @@ Vậy lúc đầu kho có $800$ kg gạo.
 :::
 
 :::warning Những lỗi em hay gặp
-- **So sánh số thập phân như số tự nhiên.** Chỗ này nhiều bạn hay nhầm. Sai: $2{,}35>2{,}4$ vì $35>4$. Vì sao sai: hàng phần mười của $2{,}35$ là $3$, bé hơn $4$. Đúng: $2{,}35<2{,}4$.
-- **Quên chia cho $100$.** Sai: $15\%$ của $80\,000$ là $80\,000\times15=1\,200\,000$. Vì sao sai: $15\%$ chỉ là $\dfrac{15}{100}$. Đúng: $80\,000\times15:100=12\,000$.
-- **Lấy sai "cả" để tính phần trăm.** Sai: giá sau khi giảm $20\%$ là $240\,000$ đồng, nên giá ban đầu là $240\,000+20\%\times240\,000=288\,000$ đồng. Vì sao sai: $20\%$ là phần trăm của giá ban đầu, không phải của giá sau khi giảm. Đúng: $240\,000$ đồng là $80\%$ giá ban đầu, nên giá ban đầu là $240\,000:80\times100=300\,000$ đồng. Trước khi tính, em hãy tự hỏi: phần trăm của số nào?
+- **So sánh số thập phân như số tự nhiên.** **Dòng sai** $2{,}35>2{,}4$ vì $35>4$. **Vì sao?** Hàng phần mười của $2{,}35$ là $3$, bé hơn $4$. **Sửa lại** $2{,}35<2{,}4$.
+- **Quên chia cho $100$.** **Dòng sai** $15\%$ của $80\,000$ là $80\,000\times15=1\,200\,000$. **Vì sao?** $15\%$ chỉ là $\dfrac{15}{100}$. **Sửa lại** $80\,000\times15:100=12\,000$.
+- **Lấy sai "cả" để tính phần trăm.** **Dòng sai** giá sau khi giảm $20\%$ là $240\,000$ đồng, nên giá ban đầu là $240\,000+20\%\times240\,000=288\,000$ đồng. **Vì sao?** $20\%$ là phần trăm của giá ban đầu, không phải của giá sau khi giảm. **Sửa lại** $240\,000$ đồng là $80\%$ giá ban đầu, nên giá ban đầu là $240\,000:80\times100=300\,000$ đồng. Trước khi tính, em hãy tự hỏi: phần trăm của số nào?
 :::
 
 ## Thuật ngữ
@@ -152,7 +152,7 @@ Quay lại câu hỏi đầu bài: để biết Lan có đủ tiền không, ta 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý để em bắt đầu. Em hãy tự làm trước, rồi mới bấm xem lời giải. Làm đều tay một chút thì số thập phân và phần trăm sẽ quen dần.
+**Gợi ý cho bài đầu.** Muốn chuyển phân số thành số thập phân, em chia số nào cho số nào?
 
 :::exercise
 Viết mỗi phân số sau dưới dạng số thập phân và dạng tỉ số phần trăm: a) $\dfrac{3}{4}$; b) $\dfrac{7}{20}$.

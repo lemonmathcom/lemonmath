@@ -202,6 +202,8 @@ The answer is **C**. Option B takes the ratio $\dfrac{1}{-3}$ of the lowest-orde
 
 Now it is your turn. The exercises go from easy to hard, and each one states its exam format so you can get used to how questions are asked. Take them one at a time. If one will not work out, look back at the formula and try again.
 
+**A question to start with.** Which double-angle formula needs only the sine?
+
 :::exercise Multiple choice
 Given $\sin x=\dfrac13$, the value of $\cos2x$ is
 

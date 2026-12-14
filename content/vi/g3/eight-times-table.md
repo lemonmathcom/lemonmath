@@ -104,8 +104,8 @@ Vậy chia được $5$ hộp.
 
 :::warning Những lỗi em hay gặp
 - **Lấy nhầm tích gần đúng.** Chỗ này nhiều bạn hay nhầm vì các số đứng gần nhau. Sai: $8\times7=54$. Vì sao sai: $54$ không có trong bảng nhân $8$. Đúng: $8\times7=48+8=56$.
-- **Cộng thay cho nhân.** Sai: $8\times8=16$. Vì sao sai: $8+8=16$ là phép cộng, còn $8\times8$ là $8$ nhóm $8$. Đúng: $8\times8=64$. Em nhớ nhé: nhân là lấy nhiều nhóm bằng nhau.
-- **Chia nhầm.** Sai: $64:8=7$. Vì sao sai: $8\times7=56$, không phải $64$. Đúng: $8\times8=64$ nên $64:8=8$. Em luôn có thể thử lại phép chia bằng phép nhân.
+- **Cộng thay cho nhân.** **Dòng sai** $8\times8=16$. **Vì sao?** $8+8=16$ là phép cộng, còn $8\times8$ là $8$ nhóm $8$. **Sửa lại** $8\times8=64$. Em nhớ nhé: nhân là lấy nhiều nhóm bằng nhau.
+- **Chia nhầm.** **Dòng sai** $64:8=7$. **Vì sao?** $8\times7=56$, không phải $64$. **Sửa lại** $8\times8=64$ nên $64:8=8$. Em luôn có thể thử lại phép chia bằng phép nhân.
 - **Quên đơn vị.** Sai: "Đáp số: $5$". Đúng: "Đáp số: $5$ hộp".
 :::
 
@@ -134,7 +134,7 @@ Quay lại câu hỏi đầu bài: có bảng nhân, em biết ngay số chân c
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, sai cũng không sao, rồi hãy bấm xem lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Ba nhóm, mỗi nhóm tám đồ vật, em đếm thêm mấy lần tám?
 
 :::exercise
 Tính:

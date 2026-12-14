@@ -11,7 +11,7 @@ minutes: 40
 - Viết số tự nhiên dưới dạng tổng các luỹ thừa của $10$.
 :::
 
-Giả sử bạn nhắn một tin cho $3$ người. Mỗi người nhận được lại nhắn tiếp cho $3$ người khác, và cứ thế lặp lại, không ai nhận trùng. Vòng $1$ có $3$ người nhận, vòng $2$ có $3\times3=9$ người nhận, vòng $3$ có $3\times3\times3=27$ người nhận. Viết như vậy ngày càng dài. Có cách nào viết gọn không, và đến vòng $5$ có bao nhiêu người nhận tin?
+Giả sử bạn nhắn một tin cho $3$ người. Mỗi người nhận được lại nhắn tiếp cho $3$ người khác và cứ thế tiếp tục, không ai nhận trùng lặp. Vòng $1$ có $3$ người nhận, vòng $2$ có $3\times3=9$ người nhận, vòng $3$ có $3\times3\times3=27$ người nhận. Viết như vậy sẽ ngày càng dài, có cách nào viết gọn lại không và đến vòng $5$ thì có bao nhiêu người nhận tin?
 
 ![Một người gửi tin cho 3 người. Ba người ấy mỗi người gửi cho 3 người khác, nên vòng tiếp theo có 9 người.](/assets/img/lesson-figures/powers-message-branching.svg)
 
@@ -89,10 +89,10 @@ Viết $64$ dưới dạng luỹ thừa của $2$, của $4$ và của $8$.
 :::
 
 :::warning Những lỗi bạn hay gặp
-- **Nhầm luỹ thừa với phép nhân.** Sai: $2^3=2\times3=6$. Vì sao sai: $2^3$ có $3$ thừa số bằng $2$. Đúng: $2^3=2\times2\times2=8$.
-- **Nhân cả cơ số.** Sai: $2^3\times2^4=4^7$. Vì sao sai: khi nhân luỹ thừa cùng cơ số, cơ số không đổi. Đúng: $2^3\times2^4=2^7=128$.
-- **Chia số mũ.** Sai: $5^8:5^4=5^2$. Vì sao sai: phải trừ số mũ, không chia. Đúng: $5^8:5^4=5^4=625$.
-- **Cho rằng $a^0=0$.** Sai: $7^0=0$. Vì sao sai: $7^0=7^3:7^3=1$. Đúng: $7^0=1$.
+- **Nhầm luỹ thừa với phép nhân.** **Dòng sai** $2^3=2\times3=6$. **Vì sao?** $2^3$ có $3$ thừa số bằng $2$. **Sửa lại** $2^3=2\times2\times2=8$.
+- **Nhân cả cơ số.** **Dòng sai** $2^3\times2^4=4^7$. **Vì sao?** Khi nhân luỹ thừa cùng cơ số, cơ số không đổi. **Sửa lại** $2^3\times2^4=2^7=128$.
+- **Chia số mũ.** **Dòng sai** $5^8:5^4=5^2$. **Vì sao?** Phải trừ số mũ, không chia. **Sửa lại** $5^8:5^4=5^4=625$.
+- **Cho rằng $a^0=0$.** **Dòng sai** $7^0=0$. **Vì sao?** $7^0=7^3:7^3=1$. **Sửa lại** $7^0=1$.
 :::
 
 ## Thuật ngữ
@@ -117,7 +117,7 @@ Viết $64$ dưới dạng luỹ thừa của $2$, của $4$ và của $8$.
 
 ## Luyện tập
 
-Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Thừa số nào lặp lại và lặp lại mấy lần?
 
 :::exercise
 **Bài 1.** Viết gọn dưới dạng luỹ thừa: a) $7\times7\times7\times7\times7$; b) $10\times10\times10$; c) $4\times4$.

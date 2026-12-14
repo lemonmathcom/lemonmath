@@ -158,11 +158,11 @@ point: (0, 0) "O" below-right
 :::
 
 :::warning Common mistakes
-- **Forgetting $a\neq0$ or getting the direction wrong.** Wrong: saying $y=-x^2$ opens upwards. Why it is wrong: when $a<0$, $y\leq0$ for every $x$. Right: if $a<0$ the parabola opens downwards.
-- **Forming the equation for the $x$-coordinates wrongly.** Wrong: for $y=x^2$ and $y=2x+3$, writing $x^2-2x+3=0$. Why it is wrong: moving $2x+3$ to the left side changes the sign of both terms. Right: $x^2-2x-3=0$.
-- **Finding only the $x$-coordinate and not the $y$-coordinate.** Wrong: concluding that the intersections are $x=-1$ and $x=3$. Why it is wrong: an intersection point has two coordinates. Right: substitute into the function to get $(-1, 1)$ and $(3, 9)$.
-- **Confusing "tangent" with "no intersection".** Wrong: $\Delta=0$ means $(d)$ and $(P)$ have no point in common. Why it is wrong: a repeated root gives exactly one common point. Right: $\Delta=0$ means $(d)$ is tangent to $(P)$; only $\Delta<0$ means no common point.
-- **Getting the sign of $y$ wrong.** Wrong: for $y=-\dfrac12x^2$ and $x=-4$, writing $y=\dfrac12\cdot(-4)^2=8$. Why it is wrong: the sign of the coefficient $a$ was dropped. Right: $y=-\dfrac12\cdot16=-8$.
+- **Forgetting $a\neq0$ or getting the direction wrong.** **Incorrect** saying $y=-x^2$ opens upwards. **Why?** When $a<0$, $y\leq0$ for every $x$. **Correction** If $a<0$ the parabola opens downwards.
+- **Forming the equation for the $x$-coordinates wrongly.** **Incorrect** for $y=x^2$ and $y=2x+3$, writing $x^2-2x+3=0$. **Why?** Moving $2x+3$ to the left side changes the sign of both terms. **Correction** $x^2-2x-3=0$.
+- **Finding only the $x$-coordinate and not the $y$-coordinate.** **Incorrect** concluding that the intersections are $x=-1$ and $x=3$. **Why?** An intersection point has two coordinates. **Correction** Substitute into the function to get $(-1, 1)$ and $(3, 9)$.
+- **Confusing "tangent" with "no intersection".** **Incorrect** $\Delta=0$ means $(d)$ and $(P)$ have no point in common. **Why?** a repeated root gives exactly one common point. **Correction** $\Delta=0$ means $(d)$ is tangent to $(P)$; only $\Delta<0$ means no common point.
+- **Getting the sign of $y$ wrong.** **Incorrect** for $y=-\dfrac12x^2$ and $x=-4$, writing $y=\dfrac12\cdot(-4)^2=8$. **Why?** The sign of the coefficient $a$ was dropped. **Correction** $y=-\dfrac12\cdot16=-8$.
 :::
 
 **Connections.** This lesson uses quadratic equations and Viète's theorem to find the $x$-coordinates of intersection points, systems of equations to find a line, and the formula for the area of a triangle. The graph gives a picture of those very equations: the number of roots of the equation is the number of intersection points.
@@ -192,7 +192,7 @@ point: (0, 0) "O" below-right
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which coordinate can you substitute first to check a point on the parabola?
 
 :::exercise
 Given the parabola $(P)\colon y=-\dfrac12x^2$. Which of the points $A(2, -2)$, $B(-4, -8)$, $C(2, 2)$, $D(6, -18)$ lie on $(P)$?

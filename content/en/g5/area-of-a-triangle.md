@@ -115,8 +115,8 @@ So the height is $8$ cm.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to divide by $2$.** Wrong: a triangle with base $12$ cm and height $5$ cm has $S=12\times5=60\ \text{cm}^2$. Why it is wrong: $12\times5$ is the area of a rectangle, and the triangle is only half of it. Right: $12\times5\div2=30\ \text{cm}^2$.
-- **Using a sloping side as the height.** Wrong: a triangle with base $10$ cm, sloping side $6$ cm and height $5$ cm has $S=10\times6\div2=30\ \text{cm}^2$. Why it is wrong: the sloping side is not perpendicular to the base, and the height must be perpendicular to the base. Right: $10\times5\div2=25\ \text{cm}^2$.
+- **Forgetting to divide by $2$.** **Incorrect** a triangle with base $12$ cm and height $5$ cm has $S=12\times5=60\ \text{cm}^2$. **Why?** $12\times5$ is the area of a rectangle, and the triangle is only half of it. **Correction** $12\times5\div2=30\ \text{cm}^2$.
+- **Using a sloping side as the height.** **Incorrect** a triangle with base $10$ cm, sloping side $6$ cm and height $5$ cm has $S=10\times6\div2=30\ \text{cm}^2$. **Why?** The sloping side is not perpendicular to the base, and the height must be perpendicular to the base. **Correction** $10\times5\div2=25\ \text{cm}^2$.
 :::
 
 ## Trapeziums
@@ -220,7 +220,7 @@ So the height is $6$ m.
 :::
 
 :::warning Mistakes to watch out for
-- **Doing the operations in the wrong order.** Wrong: a trapezium with bases $8$ cm and $12$ cm and height $5$ cm has $S=8+12\times5\div2=38\ \text{cm}^2$. Why it is wrong: you must add the two bases first, then multiply by the height. Right: $(8+12)\times5\div2=50\ \text{cm}^2$.
+- **Doing the operations in the wrong order.** **Incorrect** a trapezium with bases $8$ cm and $12$ cm and height $5$ cm has $S=8+12\times5\div2=38\ \text{cm}^2$. **Why?** You must add the two bases first, then multiply by the height. **Correction** $(8+12)\times5\div2=50\ \text{cm}^2$.
 :::
 
 ## Key terms
@@ -249,7 +249,7 @@ So the height is $6$ m.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How does the largest angle in each triangle compare with a right angle?
 
 :::exercise
 Classify these triangles by their angles: a) $50^\circ$, $60^\circ$, $70^\circ$; b) $90^\circ$, $40^\circ$, $50^\circ$; c) $25^\circ$, $35^\circ$, $120^\circ$.

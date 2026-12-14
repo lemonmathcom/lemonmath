@@ -121,9 +121,9 @@ So the flagpole is about $12.0$ m tall.
 :::
 
 :::warning Common mistakes
-- **Choosing the wrong ratio.** Wrong: $AC=BC\cos B$. Why it is wrong: $AC$ is opposite angle $B$, so it goes with sine. Right: $AC=BC\sin B$ (or $BC\cos C$).
-- **Dividing instead of multiplying.** Wrong: $AC=\dfrac{AB}{\tan B}$. Why it is wrong: $\tan B=\dfrac{AC}{AB}$, so $AC=AB\tan B$. Right: divide only when the side you want is in the denominator, for example $BC=\dfrac{AC}{\sin B}$.
-- **Rounding too early.** Wrong: in the kite problem, taking $\sin38^\circ\approx0.6$ and working out $50\cdot0.6=30$ (m). Why it is wrong: $50\sin38^\circ\approx30.78$, almost $0.8$ m more, and the error grows over several steps. Right: keep the full value on the calculator and round only the final answer.
+- **Choosing the wrong ratio.** **Incorrect** $AC=BC\cos B$. **Why?** $AC$ is opposite angle $B$, so it goes with sine. **Correction** $AC=BC\sin B$ (or $BC\cos C$).
+- **Dividing instead of multiplying.** **Incorrect** $AC=\dfrac{AB}{\tan B}$. **Why?** $\tan B=\dfrac{AC}{AB}$, so $AC=AB\tan B$. **Correction** Divide only when the side you want is in the denominator, for example $BC=\dfrac{AC}{\sin B}$.
+- **Rounding too early.** **Incorrect** in the kite problem, taking $\sin38^\circ\approx0.6$ and working out $50\cdot0.6=30$ (m). **Why?** $50\sin38^\circ\approx30.78$, almost $0.8$ m more, and the error grows over several steps. **Correction** Keep the full value on the calculator and round only the final answer.
 Anyone new to this can slip on these three, so before you calculate, pause and ask whether the side you want is opposite or adjacent to the given angle.
 :::
 
@@ -150,7 +150,7 @@ Back to Minh's flagpole: one side, one acute angle and a right-angled triangle a
 
 ## Practice
 
-Each exercise comes with what you need to remember and some hints to get started. Try it yourself first, look at the hints if you get stuck, and open the solution last to compare.
+**A question to start with.** Is the given length the hypotenuse or a leg?
 
 :::exercise
 Triangle $ABC$ has a right angle at $A$, $BC=8$ cm and $\angle C=30^\circ$. Find $AB$ and $AC$.

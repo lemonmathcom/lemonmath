@@ -177,10 +177,10 @@ Vậy $\widehat{D}=75^\circ$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhầm tổng góc của tứ giác với của tam giác.** Sai: $\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}=180^\circ$. Lí do sai: tứ giác ghép từ hai tam giác nên tổng gấp đôi. Đúng: $\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}=360^\circ$.
-- **Gọi tên tứ giác không theo thứ tự đỉnh.** Sai: gọi tứ giác có các cạnh $AB$, $BC$, $CD$, $DA$ là $ACBD$. Lí do sai: tên phải liệt kê các đỉnh liên tiếp dọc theo cạnh. Đúng: tứ giác $ABCD$ (hoặc $BCDA$, $DCBA$, ...).
-- **Coi cạnh là đường chéo.** Sai: $AB$ là đường chéo của tứ giác $ABCD$. Lí do sai: $A$ và $B$ là hai đỉnh kề nhau. Đúng: đường chéo nối hai đỉnh đối nhau, là $AC$ và $BD$.
-- **Chia $360^\circ$ cho số góc khi các góc tỉ lệ.** Sai: các góc tỉ lệ $1:2:3:4$ nên mỗi phần là $360^\circ:4=90^\circ$. Lí do sai: phải chia cho tổng các phần $1+2+3+4=10$. Đúng: mỗi phần là $360^\circ:10=36^\circ$.
+- **Nhầm tổng góc của tứ giác với của tam giác.** **Dòng sai** $\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}=180^\circ$. **Vì sao?** Tứ giác ghép từ hai tam giác nên tổng gấp đôi. **Sửa lại** $\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}=360^\circ$.
+- **Gọi tên tứ giác không theo thứ tự đỉnh.** **Dòng sai** gọi tứ giác có các cạnh $AB$, $BC$, $CD$, $DA$ là $ACBD$. **Vì sao?** Tên phải liệt kê các đỉnh liên tiếp dọc theo cạnh. **Sửa lại** Tứ giác $ABCD$ (hoặc $BCDA$, $DCBA$, ...).
+- **Coi cạnh là đường chéo.** **Dòng sai** $AB$ là đường chéo của tứ giác $ABCD$. **Vì sao?** $A$ và $B$ là hai đỉnh kề nhau. **Sửa lại** Đường chéo nối hai đỉnh đối nhau, là $AC$ và $BD$.
+- **Chia $360^\circ$ cho số góc khi các góc tỉ lệ.** **Dòng sai** các góc tỉ lệ $1:2:3:4$ nên mỗi phần là $360^\circ:4=90^\circ$. **Vì sao?** Phải chia cho tổng các phần $1+2+3+4=10$. **Sửa lại** Mỗi phần là $360^\circ:10=36^\circ$.
 :::
 
 **Kết nối.** Tứ giác tiếp nối tam giác mà bạn đã học: tổng góc của nó đến từ tổng góc của hai tam giác. Trong các bài sau, ta xét những tứ giác đặc biệt như hình thang cân, hình bình hành, hình chữ nhật, hình thoi và hình vuông, và tổng $360^\circ$ luôn là điểm xuất phát để tìm góc.
@@ -209,7 +209,7 @@ Vậy $\widehat{D}=75^\circ$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Từ một đỉnh, em đi theo cạnh đến được hai đỉnh nào?
 
 :::exercise
 Cho tứ giác $MNPQ$. Hãy chỉ ra:

@@ -94,8 +94,8 @@ So the second bag is heavier.
 :::
 
 :::warning Mistakes to watch out for
-- **Leaving out the digit $0$ at the start of the decimal part.** Wrong: $1$ m $7$ cm $=1.7$ m. Why it is wrong: $7$ cm $=\dfrac{7}{100}$ m $=0.07$ m, not $0.7$ m. Right: $1.07$ m.
-- **Changing back with the wrong place.** Wrong: $2.5\ \text{m}^2=2\ \text{m}^2\ 5\ \text{dm}^2$. Why it is wrong: each step of area units has two digits, so $0.5\ \text{m}^2=0.50\ \text{m}^2=50\ \text{dm}^2$. Right: $2\ \text{m}^2\ 50\ \text{dm}^2$.
+- **Leaving out the digit $0$ at the start of the decimal part.** **Incorrect** $1$ m $7$ cm $=1.7$ m. **Why?** $7$ cm $=\dfrac{7}{100}$ m $=0.07$ m, not $0.7$ m. **Correction** $1.07$ m.
+- **Changing back with the wrong place.** **Incorrect** $2.5\ \text{m}^2=2\ \text{m}^2\ 5\ \text{dm}^2$. **Why?** Each step of area units has two digits, so $0.5\ \text{m}^2=0.50\ \text{m}^2=50\ \text{dm}^2$. **Correction** $2\ \text{m}^2\ 50\ \text{dm}^2$.
 :::
 
 ## Rounding decimals
@@ -168,8 +168,8 @@ So he writes $2.3$ kg, which is $47$ g away from the reading.
 :::
 
 :::warning Mistakes to watch out for
-- **Dropping digits without checking.** Wrong: rounding $2.347$ to two decimal places gives $2.34$. Why it is wrong: the digit immediately to the right of the hundredths place is $7\ge5$, so we must add $1$. Right: $2.35$.
-- **Rounding more than once.** Wrong: rounding $2.347$ to one decimal place by looking at the digit $7$ gives $2.4$. Why it is wrong: we only look at the digit immediately to the right of the rounding place, which is $4<5$. Right: $2.3$.
+- **Dropping digits without checking.** **Incorrect** rounding $2.347$ to two decimal places gives $2.34$. **Why?** The digit immediately to the right of the hundredths place is $7\ge5$, so we must add $1$. **Correction** $2.35$.
+- **Rounding more than once.** **Incorrect** rounding $2.347$ to one decimal place by looking at the digit $7$ gives $2.4$. **Why?** We only look at the digit immediately to the right of the rounding place, which is $4<5$. **Correction** $2.3$.
 :::
 
 ## Key terms
@@ -196,7 +196,7 @@ So he writes $2.3$ kg, which is $47$ g away from the reading.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which part of the measurement needs converting to the requested unit?
 
 :::exercise
 Write these measurements as decimals in metres: a) $4$ m $8$ dm; b) $6$ m $25$ cm; c) $85$ cm; d) $3$ m $4$ cm.

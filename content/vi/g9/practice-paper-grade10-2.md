@@ -64,10 +64,10 @@ Vậy bạn đó được $6{,}0$ điểm và nên ưu tiên ôn hình học (b�
 :::
 
 :::warning Lỗi hay gặp khi làm đề thử lần hai
-- **Bỏ qua phần kiểm tra.** Sai: làm xong bài cuối là nộp ngay. Vì sao sai: các lỗi tính nhầm và sai dấu chưa được phát hiện. Đúng: để lại $15$ phút cuối giờ để thử lại nghiệm.
-- **Chỉ thử một nửa hệ thức Viète.** Sai: thấy tổng hai nghiệm đúng là yên tâm. Vì sao sai: tổng đúng nhưng tích vẫn có thể sai. Đúng: thử cả tổng và tích.
-- **Dành quá nhiều thời gian cho câu khó.** Sai: ngồi mãi ở ý cuối bài $4$ trong khi bài $5$ và các ý chắc điểm chưa kiểm tra. Vì sao sai: mất điểm dễ vì thiếu thời gian. Đúng: bám theo bảng chia thời gian, hết thời gian của bài nào thì chuyển sang bài tiếp.
-- **Quên vẽ hình trước khi chứng minh.** Sai: chứng minh hình học mà không có hình rõ ràng. Vì sao sai: dễ nhầm đỉnh và góc. Đúng: vẽ hình đúng đề bài, ghi sẵn các giá trị đã cho.
+- **Bỏ qua phần kiểm tra.** **Dòng sai** làm xong bài cuối là nộp ngay. **Vì sao?** Các lỗi tính nhầm và sai dấu chưa được phát hiện. **Sửa lại** Để lại $15$ phút cuối giờ để thử lại nghiệm.
+- **Chỉ thử một nửa hệ thức Viète.** **Dòng sai** thấy tổng hai nghiệm đúng là yên tâm. **Vì sao?** Tổng đúng nhưng tích vẫn có thể sai. **Sửa lại** Thử cả tổng và tích.
+- **Dành quá nhiều thời gian cho câu khó.** **Dòng sai** ngồi mãi ở ý cuối bài $4$ trong khi bài $5$ và các ý chắc điểm chưa kiểm tra. **Vì sao?** Mất điểm dễ vì thiếu thời gian. **Sửa lại** Bám theo bảng chia thời gian, hết thời gian của bài nào thì chuyển sang bài tiếp.
+- **Quên vẽ hình trước khi chứng minh.** **Dòng sai** chứng minh hình học mà không có hình rõ ràng. **Vì sao?** Dễ nhầm đỉnh và góc. **Sửa lại** Vẽ hình đúng đề bài, ghi sẵn các giá trị đã cho.
 :::
 
 **Kết nối.** Đề số 2 dùng lại các chuyên đề đã ôn: biểu thức chứa căn, bài toán lập phương trình, hệ phương trình, hệ thức Viète, tiếp tuyến và quan hệ trong tam giác vuông. Cách chia thời gian, chấm điểm và ghi sổ lỗi tiếp nối đề số 1.
@@ -97,6 +97,8 @@ Vậy bạn đó được $6{,}0$ điểm và nên ưu tiên ôn hình học (b�
 ## Luyện tập
 
 Dưới đây là **đề số 2**. Đặt đồng hồ $120$ phút, làm đề rồi mới mở lời giải. Các bài $1$ đến $5$ là đề thi; các bài còn lại nói về chấm điểm và lập kế hoạch sau khi làm đề.
+
+**Gợi ý cho bài đầu.** Dòng đầu của bài làm cần ghi những điều kiện nào của biến?
 
 :::exercise
 **Bài 1.** ($2{,}0$ điểm) Cho biểu thức

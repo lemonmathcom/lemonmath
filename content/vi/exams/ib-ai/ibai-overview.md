@@ -16,6 +16,8 @@ Hãy nghĩ đến những câu hỏi người ta thật sự đặt ra với cá
 
 Điều đó thay đổi cách ôn. Ở AI, máy tính làm phần lớn việc tính toán nặng, nên điểm số dành cho việc chọn đúng mô hình, lập mô hình cẩn thận và giải thích kết quả nghĩa là gì. Nếu bạn quen với chương trình Việt Nam, nơi tốc độ biến đổi đại số bằng tay rất được coi trọng, lúc đầu điều này có thể hơi lạ. Nhưng nó sẽ sớm thành thế mạnh: bạn đã biết toán, giờ là lúc học cách dùng nó.
 
+Lấy một biểu đồ có trong bài học gần đây. Chỉ vào một điểm và giải thích cả hai tọa độ bằng lời, kèm đơn vị. Bạn cần biết thêm gì để dùng biểu đồ đó dự đoán một giá trị mới?
+
 ## Các bài thi
 
 **Máy tính cầm tay đồ thị (GDC)** cần dùng trong **mọi** bài thi AI. Chương trình hiện hành được thi đến tháng 11/2028.

@@ -22,11 +22,15 @@ Nhà trường thông báo sẽ đăng đề tham khảo, đáp án – thang đ
 
 Ôn đạo hàm, xác suất có điều kiện và hình học tọa độ. Với tự luận, viết rõ điều kiện, nêu cách giải và thử lại khi phép biến đổi có thể sinh nghiệm ngoại lai. Khi mô phỏng 90 phút, thử một mốc chuyển phần dựa trên thời gian làm đề mẫu. Giữ quy tắc khóa phần để biết bạn có bỏ sót câu trắc nghiệm hay không.
 
-Trước buổi đầu, làm một nhóm câu trong đề tham khảo. Ghi số câu tự giải đúng, số câu khoanh đoán và thời gian đọc đề. Chọn hai chỗ cần sửa trước. Chẳng hạn, nếu sai vì chọn nhầm mẫu số, hãy luyện thêm hai bài có bảng số liệu và gạch chân nhóm đang được xét. Nếu sai vì đọc nhầm đồ thị, ghi trục, đơn vị và khoảng cần quan sát trước khi tính.
+### Thử với bài đầu tiên
 
-Sau một buổi luyện, chọn một câu sai và viết ra bước đầu tiên dẫn đến lỗi. Kiểm tra lại kết quả bằng phép thử khác: thay nghiệm vào phương trình, ước lượng độ lớn hoặc tìm một trường hợp biên. Sau hai ngày, giải lại từ trang trắng. Cuối tuần, dùng bộ câu mới để đo tiến bộ theo số câu đúng và số phút. Giữ cùng cách thống kê giữa các buổi để biết mình tiến bộ ở khâu nào.
+Khi làm bài phương trình có căn, chừa một dòng ngay trước bước bình phương. Trên dòng đó, ghi điều kiện để hai vế cùng không âm. Sau khi giải, thay từng giá trị tìm được vào phương trình ban đầu. Có giá trị nào chỉ thỏa phương trình sau khi bình phương không?
 
-Đặt hẹn giờ trước khi luyện và ghi lại thời điểm bạn bắt đầu bí. Sau mỗi câu, đánh dấu một trong ba việc cần sửa: đọc đề, chọn cách giải hoặc tính toán. Ví dụ, nếu bạn có phương trình đúng nhưng tính nhầm phần trăm, hãy làm lại với số khác và ước lượng kết quả trước khi bấm máy. Sau hai ngày, làm lại câu sai từ trang trắng rồi so sánh với lần đầu.
+Phác mảnh đất rồi tô đậm những cạnh được tính vào tổng độ dài. Nếu hình vẽ có cả bốn cạnh đều được tô, hãy đọc lại đề. Khi thử một chiều rộng, nhớ kiểm tra cả hai đầu của khoảng cho phép.
+
+Với một câu đã khoanh đoán, viết riêng điều bạn biết chắc và điều còn phải thử. Đặt đồng hồ khi làm lại. Nếu dừng ở bước đọc đề, gạch dưới đúng từ quyết định cách giải. Nếu đã lập đúng phép tính, giữ lại dòng đó và dò phép tính tiếp theo.
+
+Sau hai ngày, che bài cũ rồi làm lại. Đặt hai bản nháp cạnh nhau. Ở dòng đầu tiên khác nhau, bạn giải thích được vì sao mình đổi cách làm không?
 
 ## Luyện tập có lời giải
 

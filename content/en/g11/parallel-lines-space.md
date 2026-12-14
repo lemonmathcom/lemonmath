@@ -146,10 +146,10 @@ So the ridge is parallel to the two eaves.
 **Connections.** Parallel lines give us a tool for finding lines of intersection, complementing the use of intersection points in the previous lesson. The next lesson looks at a line parallel to a plane, based on the properties of this lesson.
 
 :::warning Common mistakes
-- **Thinking that two lines with no common point are parallel.** Wrong: $AB$ and $CC'$ of the cuboid have no common point, so they are parallel. Why it is wrong: they are not coplanar, so they are skew. Right: being parallel also requires being coplanar.
-- **Thinking that two lines perpendicular to a third line are parallel.** Wrong: $AB$ and $AD$ are both perpendicular to $AA'$, so $AB\parallel AD$. Why it is wrong: $AB$ and $AD$ meet at $A$. Right: in space, two lines perpendicular to a third line may meet, be parallel or be skew.
-- **Thinking that skew lines meet if extended.** Wrong: extending $AB$ and $CC'$ gives a point of intersection. Why it is wrong: they are not coplanar, so they never meet however far they are extended. Right: skew means no common point and not coplanar.
-- **Thinking that three lines of intersection are always concurrent.** Wrong: three planes that meet in pairs have three lines of intersection that meet at one point. Why it is wrong: two roof slopes and the ground, with parallel eaves, give three pairwise parallel lines of intersection. Right: the three lines are concurrent or pairwise parallel.
+- **Thinking that two lines with no common point are parallel.** **Incorrect** $AB$ and $CC'$ of the cuboid have no common point, so they are parallel. **Why?** They are not coplanar, so they are skew. **Correction** Being parallel also requires being coplanar.
+- **Thinking that two lines perpendicular to a third line are parallel.** **Incorrect** $AB$ and $AD$ are both perpendicular to $AA'$, so $AB\parallel AD$. **Why?** $AB$ and $AD$ meet at $A$. **Correction** In space, two lines perpendicular to a third line may meet, be parallel or be skew.
+- **Thinking that skew lines meet if extended.** **Incorrect** extending $AB$ and $CC'$ gives a point of intersection. **Why?** They are not coplanar, so they never meet however far they are extended. **Correction** Skew means no common point and not coplanar.
+- **Thinking that three lines of intersection are always concurrent.** **Incorrect** three planes that meet in pairs have three lines of intersection that meet at one point. **Why?** Two roof slopes and the ground, with parallel eaves, give three pairwise parallel lines of intersection. **Correction** The three lines are concurrent or pairwise parallel.
 :::
 
 ## Key terms
@@ -177,7 +177,7 @@ So the ridge is parallel to the two eaves.
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which edges run in the same direction as the given edge?
 
 :::exercise
 In the cube $ABCD.A'B'C'D'$, how many other edges is the line $AA'$ parallel to, how many does it meet, and how many are skew to it?

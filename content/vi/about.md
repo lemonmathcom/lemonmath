@@ -3,7 +3,7 @@ title: Giới thiệu Lemonmath
 description: Bài học Toán lớp 1–12 với bài tập, phiếu in, bài kiểm tra và đề ôn thi.
 ---
 
-Các bài học Toán lớp 1–12 trên Lemonmath theo chương trình phổ thông 2018, bám sát bộ sách *Kết nối tri thức*.
+Con đang học đến bài nào ở trường? Bạn có thể tìm bài cùng tên trên Lemonmath. Các bài Toán từ lớp 1 đến lớp 12 theo chương trình phổ thông 2018, bám sát bộ sách *Kết nối tri thức*.
 
 ## Học và luyện tập
 
@@ -13,10 +13,10 @@ Các bài học Toán lớp 1–12 trên Lemonmath theo chương trình phổ th
 
 ## Lưu tiến độ
 
-Thiết bị tự lưu tiến độ học. Dùng mã học tập để xem tiến độ trên thiết bị khác hoặc chia sẻ với phụ huynh. Xem [chính sách bảo mật](/vi/bao-mat/).
+Tiến độ học được lưu trên máy bạn đang dùng. Để xem lại trên thiết bị khác hoặc chia sẻ với bố mẹ, hãy dùng mã học tập. Xem [chính sách bảo mật](/vi/bao-mat/).
 
 ## Người xây dựng và liên hệ
 
-Lemonmath do **Nguyễn Văn Chanh**, giáo viên Toán, xây dựng. Lemonmath tự viết học liệu và hoạt động độc lập với Bộ Giáo dục và Đào tạo và nhà xuất bản.
+Giáo viên Toán **Nguyễn Văn Chanh** xây dựng Lemonmath. Lemonmath tự biên soạn học liệu và hoạt động độc lập với Bộ Giáo dục và Đào tạo cũng như nhà xuất bản.
 
 Gửi góp ý hoặc báo lỗi đến [support@lemonmath.com](mailto:support@lemonmath.com) hoặc qua [GitHub](https://github.com/lemonmathcom/lemonmath/issues). Xem thêm tại [trang Liên hệ](/vi/lien-he/).

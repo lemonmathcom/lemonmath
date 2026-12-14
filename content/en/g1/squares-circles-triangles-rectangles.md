@@ -104,9 +104,9 @@ So you used $2$ shapes.
 :::
 
 :::warning Mistakes to watch out for
-- **Mixing up a rectangle and a square.** Wrong: a shape with two long sides and two short sides is a square. Why it is wrong: a square has all $4$ sides the same. Right: that shape is a rectangle.
-- **Saying a triangle has $4$ sides.** Wrong: a triangle has $4$ sides. Why it is wrong: a triangle has only $3$ sides. Right: a triangle has $3$ sides.
-- **Saying a circle has a side.** Wrong: a circle has $1$ side. Why it is wrong: its edge is curved, with no straight side at all. Right: a circle has no sides.
+- **Mixing up a rectangle and a square.** **Incorrect** a shape with two long sides and two short sides is a square. **Why?** a square has all $4$ sides the same. **Correction** That shape is a rectangle.
+- **Saying a triangle has $4$ sides.** **Incorrect** a triangle has $4$ sides. **Why?** a triangle has only $3$ sides. **Correction** a triangle has $3$ sides.
+- **Saying a circle has a side.** **Incorrect** a circle has $1$ side. **Why?** Its edge is curved, with no straight side at all. **Correction** a circle has no sides.
 Do not worry if you get these wrong at first. Count the sides slowly and you will get them right.
 :::
 
@@ -132,7 +132,7 @@ Look back at the clock face, the sheet of paper, the handkerchief and the road s
 
 ## Practice
 
-Each exercise has a reminder of what you need and a hint to get started. Try it yourself first, and take your time. When you finish, or if you get stuck, open the solution.
+**A question to start with.** If you trace the clock face with a finger, do you meet any corners?
 
 :::exercise
 What shape is a wall clock face?

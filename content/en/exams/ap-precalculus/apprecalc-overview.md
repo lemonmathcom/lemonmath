@@ -14,6 +14,8 @@ type: guide
 
 Before revising, it helps to know what kind of exam you are preparing for, so your effort goes in the right place. AP Precalculus is a College Board course for students who are preparing for calculus or who want a solid final year of algebra and functions. Its exam is built around one idea: functions as models of how quantities change. If you studied the Vietnamese curriculum, you know most of the algebra already. What is new is the emphasis on **rates of change**, on **modeling with data**, and on explaining answers in words. Do not worry if explaining in words feels unfamiliar at first; a little practice makes it familiar.
 
+Try representing one function with a table, a graph and a formula. Which took longest? Look for that representation in the revision plan.
+
 ## The exam from May 2027
 
 The table below shows each part of the exam. From May 2027 the exam is **hybrid**: you answer the multiple-choice section in the Bluebook app and write the free-response answers by hand. Look at the calculator column: some parts forbid a calculator and some require one.

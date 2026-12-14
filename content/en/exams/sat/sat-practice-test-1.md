@@ -7,6 +7,8 @@ type: test
 
 Knowing how to swim is one thing. Swimming the whole length of the pool without stopping is another. SAT Math works the same way. Single practice questions build your skills, but a full test shows whether you can keep your focus and energy to the last question. This test follows the format of the digital SAT Math section: two modules of 22 questions, 35 minutes each. Lemonmath wrote every question, so these are not real SAT questions. They do follow the official content domains and question styles, so think of this as a proper rehearsal.
 
+Underline unfamiliar words and keep going. Afterwards, check which words actually led you to choose the wrong calculation.
+
 ## How to take this test
 
 | | Module 1 | Module 2 |

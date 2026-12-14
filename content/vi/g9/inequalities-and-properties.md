@@ -120,9 +120,9 @@ Vậy $a^2+b^2\ge2ab$ với mọi $a$, $b$; dấu bằng xảy ra khi $a-b=0$, t
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên đổi chiều khi nhân với số âm.** Sai: $a<b\Rightarrow -3a<-3b$. Lí do sai: nhân với $-3<0$ phải đổi chiều. Đúng: $-3a>-3b$.
-- **Bình phương hai vế.** Sai: $a<b\Rightarrow a^2<b^2$. Lí do sai: $-3<1$ nhưng $9>1$. Đúng: chỉ được bình phương khi biết hai vế không âm (xem bài tập 8).
-- **Trừ từng vế hai bất đẳng thức.** Sai: $5>1$ và $4>0$ nên $5-4>1-0$. Lí do sai: $1>1$ là sai. Đúng: chỉ cộng (hoặc trừ) **cùng một số** vào hai vế.
+- **Quên đổi chiều khi nhân với số âm.** **Dòng sai** $a<b\Rightarrow -3a<-3b$. **Vì sao?** Nhân với $-3<0$ phải đổi chiều. **Sửa lại** $-3a>-3b$.
+- **Bình phương hai vế.** **Dòng sai** $a<b\Rightarrow a^2<b^2$. **Vì sao?** $-3<1$ nhưng $9>1$. **Sửa lại** Chỉ được bình phương khi biết hai vế không âm (xem bài tập 8).
+- **Trừ từng vế hai bất đẳng thức.** **Dòng sai** $5>1$ và $4>0$ nên $5-4>1-0$. **Vì sao?** $1>1$ là sai. **Sửa lại** Chỉ cộng (hoặc trừ) **cùng một số** vào hai vế.
 
 Lỗi đầu tiên là chỗ nhiều bạn hay nhầm nhất. Mỗi lần nhân hay chia hai vế cho một số, bạn dừng lại một giây và tự hỏi: số này âm hay dương?
 :::
@@ -152,7 +152,7 @@ Quay lại câu hỏi đầu bài: nhân hai vế với một số âm thì bấ
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Cách diễn đạt nào trong đề cho phép hai vế bằng nhau?
 
 :::exercise
 Viết bất đẳng thức để mô tả mỗi tình huống sau:

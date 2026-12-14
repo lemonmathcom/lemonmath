@@ -10,7 +10,7 @@ minutes: 20
 - Vẽ và đọc được biểu đồ tần số (tương đối) ghép nhóm dạng cột và dạng đoạn thẳng.
 :::
 
-Giả sử thầy giáo thể dục vừa đo chiều cao (cm) của 20 bạn trong đội tuyển điền kinh và ghi lại như sau:
+Giả sử thầy giáo thể dục vừa đo chiều cao (cm) của 20 bạn trong đội tuyển điền kinh và ghi lại như sau.
 
 $$154,\ 161,\ 164,\ 151,\ 161,\ 155,\ 153,\ 163,\ 159,\ 159,\ 154,\ 149,\ 155,\ 146,\ 158,\ 168,\ 169,\ 159,\ 152,\ 157.$$
 
@@ -160,7 +160,7 @@ Quay lại câu hỏi đầu bài: bảng ghép nhóm cho thầy biết ngay có
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý các bước đầu tiên. Bạn hãy tự làm trước, vướng chỗ nào rồi hãy bấm xem lời giải. Làm vài bài, bạn sẽ thấy quen tay hơn mình nghĩ.
+**Gợi ý cho bài đầu.** Một số đúng bằng đầu mút chung của hai nhóm thuộc nhóm nào?
 
 :::exercise
 Giả sử thời gian tự học (phút) trong một ngày của 20 học sinh là:

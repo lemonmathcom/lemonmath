@@ -179,10 +179,10 @@ So a) each shop takes off $60$ thousand dong, and the first shop's jacket is che
 :::
 
 :::warning Common mistakes
-- **Not using the same unit.** Wrong: the ratio of $3$ m to $75$ cm is $\dfrac{3}{75}=\dfrac{1}{25}$. Why it is wrong: metres and centimetres are not the same unit. Right: $\dfrac{300}{75}=4$.
-- **Forgetting to multiply by $100\%$.** Wrong: $3$ as a percentage of $8$ is $0.375\%$. Why it is wrong: $\dfrac38=0.375$ is the ratio; to get a percentage, multiply by $100\%$. Right: $37.5\%$.
-- **Multiplying when you should divide.** Wrong: "$35\%$ of the students is $14$, so there are $14\cdot\dfrac{35}{100}=4.9$ students." Why it is wrong: the whole is unknown, so we must divide; and $4.9$ students makes no sense. Right: $14:\dfrac{35}{100}=40$.
-- **Thinking that going up and then down by the same percentage gets you back.** Wrong: up $10\%$ then down $10\%$ returns to the original price. Why it is wrong: the decrease is worked out on the higher price, which is more than the original. Right: the final price is $99\%$ of the original (see the Challenge exercise).
+- **Not using the same unit.** **Incorrect** the ratio of $3$ m to $75$ cm is $\dfrac{3}{75}=\dfrac{1}{25}$. **Why?** Metres and centimetres are not the same unit. **Correction** $\dfrac{300}{75}=4$.
+- **Forgetting to multiply by $100\%$.** **Incorrect** $3$ as a percentage of $8$ is $0.375\%$. **Why?** $\dfrac38=0.375$ is the ratio; to get a percentage, multiply by $100\%$. **Correction** $37.5\%$.
+- **Multiplying when you should divide.** **Incorrect** "$35\%$ of the students is $14$, so there are $14\cdot\dfrac{35}{100}=4.9$ students." **Why?** The whole is unknown, so we must divide; and $4.9$ students makes no sense. **Correction** $14:\dfrac{35}{100}=40$.
+- **Thinking that going up and then down by the same percentage gets you back.** **Incorrect** up $10\%$ then down $10\%$ returns to the original price. **Why?** The decrease is worked out on the higher price, which is more than the original. **Correction** The final price is $99\%$ of the original (see the Challenge exercise).
 :::
 
 ## Key terms
@@ -210,7 +210,7 @@ The two sale signs from the opening take off the same amount of money, but one t
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which common unit could you use for the two lengths?
 
 :::exercise
 Find the ratio of:

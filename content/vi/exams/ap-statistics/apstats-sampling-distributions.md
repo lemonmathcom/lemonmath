@@ -120,6 +120,8 @@ Vậy xác suất cần tìm xấp xỉ $0{,}0668$.
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Hai đầu khoảng cách trung bình bao nhiêu độ lệch chuẩn?
+
 :::exercise
 Điểm một bài kiểm tra có phân phối xấp xỉ chuẩn với trung bình $70$ và độ lệch chuẩn $8$. Khoảng $68\%$ điểm ở giữa nằm giữa hai điểm số nào?
 

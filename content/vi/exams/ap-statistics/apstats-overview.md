@@ -14,6 +14,8 @@ type: guide
 
 Điểm trong AP Statistics thật ra đến từ đâu? Để trả lời, ta cần nhìn toàn cảnh môn học trước. AP Statistics là môn học của College Board tương đương một học kì thống kê nhập môn ở đại học. Từ năm học 2026–27, môn học được sửa đổi: chín unit gộp còn năm, một số nội dung bị bỏ, và đề thi được thiết kế lại. Học sinh theo chương trình Việt Nam thường thấy phần tính toán dễ. Thử thách thật sự là **viết**: giải thích phương pháp, kiểm tra điều kiện và nêu kết luận theo tình huống. Các bài trong mục này viết theo chương trình mới, nên sách ôn và đề luyện cũ sẽ không khớp hoàn toàn. Phần dưới đây trải ra toàn cảnh kì thi, để bạn biết mình cần ôn gì và ôn theo thứ tự nào.
 
+Mở một câu thống kê và gạch dưới động từ trong yêu cầu. Đề muốn bạn tính một con số, giải thích ý nghĩa của nó hay đánh giá một nhận định?
+
 ## Đề thi từ tháng 5/2027
 
 Trước hết là chuyện bạn sẽ thi như thế nào. Toàn bộ bài thi làm trên ứng dụng **Bluebook**. Bạn được dùng máy tính đồ thị, Bluebook có sẵn Desmos, và đề có bảng công thức kèm các bảng tra. Bảng dưới đây ghi hai phần của bài thi.

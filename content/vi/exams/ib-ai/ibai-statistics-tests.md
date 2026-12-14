@@ -124,6 +124,8 @@ Vậy kết luận đúng là C, chọn đáp án **C**.
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Giá trị dùng để dự đoán có nằm trong khoảng dữ liệu đã quan sát không?
+
 :::exercise
 Với một bộ dữ liệu có $10\le x\le40$, đường hồi quy của $y$ theo $x$ là $y=2{,}4x+15$ và $r=0{,}92$.
 a) Ước lượng $y$ khi $x=10$.

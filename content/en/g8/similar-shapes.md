@@ -162,9 +162,9 @@ So the shadow of the card is a square of side $60$ cm.
 :::
 
 :::warning Common mistakes
-- **Checking only the angles.** Wrong: the rectangles $3\times5$ and $6\times8$ both have four right angles, so they are similar. Why it is wrong: the sides are not proportional ($\frac63=2$ but $\frac85=1.6$). Right: check both angles and sides.
-- **Checking only the sides.** Wrong: a square of side $4$ and a rhombus of side $8$ have proportional sides, so they are similar. Why it is wrong: the angles of the rhombus are not $90^\circ$. Right: similar shapes must have equal corresponding angles.
-- **Using the ratio upside down.** Wrong: enlarging a $9\times12$ photo to width $21$ and working out the height as $12\cdot\dfrac{9}{21}\approx5.1$. Why it is wrong: the print is bigger than the original, so the ratio must be greater than $1$. Right: $k=\dfrac{21}{9}$ and the height is $12\cdot\dfrac{21}{9}=28$.
+- **Checking only the angles.** **Incorrect** the rectangles $3\times5$ and $6\times8$ both have four right angles, so they are similar. **Why?** The sides are not proportional ($\frac63=2$ but $\frac85=1.6$). **Correction** Check both angles and sides.
+- **Checking only the sides.** **Incorrect** a square of side $4$ and a rhombus of side $8$ have proportional sides, so they are similar. **Why?** The angles of the rhombus are not $90^\circ$. **Correction** Similar shapes must have equal corresponding angles.
+- **Using the ratio upside down.** **Incorrect** enlarging a $9\times12$ photo to width $21$ and working out the height as $12\cdot\dfrac{9}{21}\approx5.1$. **Why?** The print is bigger than the original, so the ratio must be greater than $1$. **Correction** $k=\dfrac{21}{9}$ and the height is $12\cdot\dfrac{21}{9}=28$.
 :::
 
 **Connections.** This lesson pulls earlier ideas together: similar triangles, the intercept theorem and the ratio of perimeters. The property $A'B'\parallel AB$ in perspective similarity is the converse of the intercept theorem. In grade 9, the idea of "multiplying every length by the same number" returns in trigonometric ratios and in real-life geometry problems.
@@ -194,7 +194,7 @@ So the shadow of the card is a square of side $60$ cm.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Do the corresponding lengths have the same ratio?
 
 :::exercise
 Which of these pairs of shapes are similar? If they are, state the similarity ratio.

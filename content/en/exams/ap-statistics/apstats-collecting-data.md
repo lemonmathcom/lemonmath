@@ -146,6 +146,8 @@ So we can conclude that silence caused higher scores for students like these vol
 
 ## Similar exercises
 
+**A question to start with.** After the first selection, does the gap between selections change?
+
 :::exercise
 A shop manager picks a random number between $1$ and $10$, say $4$, and then surveys the $4$th, $14$th, $24$th, … customer of the day. Name the sampling method and say whether it is random.
 

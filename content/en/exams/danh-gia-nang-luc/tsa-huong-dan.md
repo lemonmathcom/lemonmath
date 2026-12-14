@@ -22,13 +22,15 @@ The 2027 plan lists sittings on 16–17 January, 20–21 March and 22–23 May. 
 
 Name variables, units and integer restrictions before building a model. For a sequence of data, test whether successive differences or ratios stay constant. For an optimisation problem, consider each feasible option and show why your list is complete. Maths averages 90 seconds per question. When timing a group of questions with shared data, count reading that data once for the group.
 
-Before your first study session, attempt a group of questions from the official sample. Record how many you solved independently, how many you guessed and how much time you spent reading. Choose two things to improve. If you picked the wrong denominator, try two more data questions and underline the group under consideration. If you misread a graph, write down both axes, their units and the relevant interval before calculating.
+### Try this with the first exercise
 
-After the session, take a missed question and write down the first step that led to the error. Test the result a different way: substitute your solution into the original equation, estimate the size of your answer or test a boundary value. Two days later, solve the same question from a blank page. At the end of the week, use a fresh set to measure correct answers and time. Keep your tracking method consistent so you can tell what improved.
+For the vehicle hire problem, make columns for the number of each type of vehicle, seats and cost. Cross out rows with too few seats before comparing prices. What would you show someone to convince them you checked every possible combination?
 
-Use one line in your error log for each mistake. Include the topic, what you did, the corrected reasoning and one action to try next time. At the next session, allow a short period to revisit earlier material before attempting a new topic. When you can explain both your method and your check without reopening the solution, move on to a question with different data or conditions.
+For the device readings, put the count and hours for each period on the same line. A simple mean of the rates gives both periods equal weight. Were they equally long? Try using your proposed average for the whole session. Multiply it by the total hours and compare with the actual number of readings.
 
-Set a timer before you practise and note the point at which you first get stuck. After each question, choose one thing to improve: reading the question, selecting a method or carrying out the calculation. For example, if your equation was right but the percentage was wrong, try again with different numbers and estimate the result before using a calculator. Two days later, solve the missed question from a blank page and compare your reasoning with your first attempt.
+Keep a short record of a question you guessed. On the left, copy the last line you could defend. On the right, write the question you needed to ask at that point. If you were unsure what to calculate, underline the words that settled it. If the setup was sound, check the arithmetic that followed.
+
+Two days later, put the old working out of sight and try the question again with a timer. Compare your attempts at the first line where they differ. Can you explain why you changed that step? Try the same check on an unfamiliar question before you move on.
 
 ## Practice with worked solutions
 

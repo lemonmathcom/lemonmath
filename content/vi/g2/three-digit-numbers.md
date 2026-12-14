@@ -10,7 +10,7 @@ minutes: 15
 - Viết đúng số có chữ số $0$, ví dụ $3$ trăm $0$ chục $7$ đơn vị là $307$.
 :::
 
-Thư viện có $3$ thùng sách, mỗi thùng $100$ quyển, thêm $4$ bó sách, mỗi bó $10$ quyển, và $5$ quyển sách lẻ. Hỏi thư viện có tất cả bao nhiêu quyển sách?
+Thư viện có $3$ thùng sách, mỗi thùng $100$ quyển, thêm $4$ bó sách, mỗi bó $10$ quyển, và $5$ quyển sách lẻ. Thư viện có tất cả bao nhiêu quyển sách?
 
 Sách có thể đóng thùng, buộc bó hay để lẻ. Em đã biết trăm, chục, đơn vị. Bây giờ ta ghép chúng lại thành một số có ba chữ số, để nói được ngay thư viện có bao nhiêu quyển mà không phải đếm từng quyển.
 
@@ -86,9 +86,9 @@ Vậy cửa hàng có $536$ chiếc bút.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên chữ số 0.** Chỗ này nhiều bạn hay nhầm. Sai: "$3$ trăm $7$ đơn vị là $37$". Vì sao sai: $37$ chỉ có $3$ chục. Đúng: $3$ trăm $0$ chục $7$ đơn vị là $307$.
-- **Viết sai thứ tự chữ số.** Sai: "$4$ trăm $3$ chục $5$ đơn vị là $435$ hay $453$ đều được". Vì sao sai: đổi chỗ chữ số thì được số khác, vì mỗi chữ số có giá trị theo hàng nó đứng. Đúng: chỉ có $435$.
-- **Nhầm hàng của chữ số.** Sai: "chữ số $5$ trong $450$ là $5$ đơn vị". Vì sao sai: $5$ đứng ở hàng chục. Đúng: chữ số $5$ trong $450$ là $5$ chục.
+- **Quên chữ số 0.** **Dòng sai** "$3$ trăm $7$ đơn vị là $37$". **Vì sao?** $37$ chỉ có $3$ chục. **Sửa lại** $3$ trăm $0$ chục $7$ đơn vị là $307$.
+- **Viết sai thứ tự chữ số.** **Dòng sai** "$4$ trăm $3$ chục $5$ đơn vị là $435$ hay $453$ đều được". **Vì sao?** Đổi chỗ chữ số thì được số khác, vì mỗi chữ số có giá trị theo hàng nó đứng. **Sửa lại** Chỉ có $435$.
+- **Nhầm hàng của chữ số.** **Dòng sai** "chữ số $5$ trong $450$ là $5$ đơn vị". **Vì sao?** $5$ đứng ở hàng chục. **Sửa lại** Chữ số $5$ trong $450$ là $5$ chục.
 :::
 
 ## Thuật ngữ
@@ -114,7 +114,7 @@ Vậy thư viện có $345$ quyển sách. Mỗi chữ số cho ta biết có ba
 
 ## Luyện tập
 
-Mỗi bài đều có phần cần nhớ và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa chắc thì xem gợi ý, làm xong rồi mới bấm xem lời giải. Sai một chút cũng không sao, vì mỗi lần sửa lại là một lần em hiểu rõ hơn.
+**Gợi ý cho bài đầu.** Chữ số nào đứng giữa hàng trăm và hàng đơn vị?
 
 :::exercise
 Cho số $482$. Tìm:

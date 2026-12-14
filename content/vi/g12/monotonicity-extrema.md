@@ -227,10 +227,10 @@ Vậy flycam lên cao trong $2$ phút đầu và trong phút cuối (từ phút 
 :::
 
 :::warning Những sai lầm thường gặp
-- **Gộp hai khoảng bằng dấu hợp.** Sai: "$y=\dfrac{x+2}{x-1}$ nghịch biến trên $(-\infty; 1)\cup(1; +\infty)$". Lí do sai: $y(0)=-2<y(2)=4$ dù $0<2$. Đúng: hàm số nghịch biến trên **từng** khoảng $(-\infty; 1)$ và $(1; +\infty)$.
-- **Cho rằng $f'(x_0)=0$ là có cực trị.** Sai: "$y=x^3-3x^2+3x+5$ có $y'(1)=0$ nên đạt cực trị tại $x=1$". Lí do sai: $y'=3(x-1)^2$ không đổi dấu qua $x=1$. Đúng: hàm số không có cực trị.
-- **Nhầm điểm cực trị với giá trị cực trị.** Sai: "điểm cực đại của $y=x^4-2x^2+3$ là $3$". Lí do sai: điểm cực đại là một giá trị của $x$. Đúng: điểm cực đại $x=0$, giá trị cực đại $y_{\text{CĐ}}=3$, điểm cực đại của đồ thị $(0; 3)$.
-- **Quên tập xác định.** Sai: lập bảng biến thiên của $y=\dfrac{x^2+3}{x-1}$ mà không ghi $x=1$. Lí do sai: dấu của $y'$ có thể đổi qua $x=1$ và hàm số không xác định tại đó. Đúng: luôn ghi các điểm không xác định vào bảng.
+- **Gộp hai khoảng bằng dấu hợp.** **Dòng sai** "$y=\dfrac{x+2}{x-1}$ nghịch biến trên $(-\infty; 1)\cup(1; +\infty)$". **Vì sao?** $y(0)=-2<y(2)=4$ dù $0<2$. **Sửa lại** Hàm số nghịch biến trên **từng** khoảng $(-\infty; 1)$ và $(1; +\infty)$.
+- **Cho rằng $f'(x_0)=0$ là có cực trị.** **Dòng sai** "$y=x^3-3x^2+3x+5$ có $y'(1)=0$ nên đạt cực trị tại $x=1$". **Vì sao?** $y'=3(x-1)^2$ không đổi dấu qua $x=1$. **Sửa lại** Hàm số không có cực trị.
+- **Nhầm điểm cực trị với giá trị cực trị.** **Dòng sai** "điểm cực đại của $y=x^4-2x^2+3$ là $3$". **Vì sao?** Điểm cực đại là một giá trị của $x$. **Sửa lại** Điểm cực đại $x=0$, giá trị cực đại $y_{\text{CĐ}}=3$, điểm cực đại của đồ thị $(0; 3)$.
+- **Quên tập xác định.** **Dòng sai** lập bảng biến thiên của $y=\dfrac{x^2+3}{x-1}$ mà không ghi $x=1$. **Vì sao?** Dấu của $y'$ có thể đổi qua $x=1$ và hàm số không xác định tại đó. **Sửa lại** Luôn ghi các điểm không xác định vào bảng.
 Hai mục đầu là chỗ nhiều bạn hay nhầm nhất, nên đừng lo nếu lần đầu bạn cũng vậy. Trước khi kết luận, hãy nhìn lại tập xác định và dấu của đạo hàm.
 :::
 
@@ -260,7 +260,7 @@ Quay lại chiếc flycam: chỉ cần dấu của đạo hàm, ta biết nó l�
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Hãy tự làm trước, đừng vội mở lời giải. Nếu bị kẹt, bạn xem gợi ý một chút, làm tiếp, rồi mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Đạo hàm bằng không tại những giá trị nào?
 
 :::exercise
 Tìm các khoảng đơn điệu của hàm số $y=-x^3+3x^2+1$.

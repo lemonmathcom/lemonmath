@@ -90,7 +90,7 @@ So the shop has $55$ exercise books left.
 
 :::warning Mistakes to watch out for
 - **Taking the smaller digit from the bigger one.** This is an easy slip to make. Wrong: $42-6=44$. Why it is wrong: you worked out $6-2=4$ instead of borrowing a ten to work out $12-6$. Right: $42-6=36$.
-- **Borrowing a ten but not reducing the tens.** Wrong: $42-6=46$. Why it is wrong: you worked out $12-6=6$ but kept $4$ tens and forgot to take away the borrowed ten. If a ten has gone over to the ones, there is one ten fewer in the tens. Right: $42-6=36$.
+- **Borrowing a ten but not reducing the tens.** **Incorrect** $42-6=46$. **Why?** You worked out $12-6=6$ but kept $4$ tens and forgot to take away the borrowed ten. If a ten has gone over to the ones, there is one ten fewer in the tens. **Correction** $42-6=36$.
 - **No unit in a word problem.** Wrong: "Answer: $55$". A number always needs its unit. Right: "Answer: $55$ exercise books".
 :::
 
@@ -119,6 +119,8 @@ So the teacher has $36$ pencils left. When the ones are too few, exchange a ten 
 ## Practice
 
 Each exercise gives you what you need to remember and a hint to get started. Try it yourself first, look at the hint if you are stuck, and open the solution only when you have finished. A wrong answer is not a problem; putting it right is how you learn.
+
+**A question to start with.** Can you take seven ones from three ones without regrouping?
 
 :::exercise
 Work out $53-7$.

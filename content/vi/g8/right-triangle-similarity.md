@@ -189,9 +189,9 @@ Vậy cây cao $6$ m.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Ghép sai cạnh.** Sai: với hai tam giác vuông có cạnh góc vuông $3$, $4$ và $8$, $6$, viết $\dfrac38$ và $\dfrac46$ rồi kết luận không đồng dạng. Lí do sai: đã ghép cạnh ngắn với cạnh dài. Đúng: ghép cạnh ngắn với cạnh ngắn, $\dfrac36=\dfrac48=\dfrac12$, nên hai tam giác đồng dạng.
-- **Chỉ có một cặp cạnh tỉ lệ.** Sai: hai tam giác vuông có một cạnh góc vuông $3$ và $6$ nên đồng dạng. Lí do sai: cạnh góc vuông còn lại có thể là $4$ và $5$, khi đó $\dfrac63=2$ nhưng $\dfrac54\neq2$. Đúng: cần hai cặp cạnh tỉ lệ, hoặc một cặp góc nhọn bằng nhau.
-- **Dùng trường hợp cạnh huyền – cạnh góc vuông khi chưa có góc vuông.** Sai: tam giác $ABC$ có $AB=3$, $BC=5$, $AC=6$ và tam giác $A'B'C'$ có $A'B'=6$, $B'C'=10$, $A'C'=7$; vì $\dfrac{6}{3}=\dfrac{10}{5}$ nên đồng dạng. Lí do sai: hai tam giác này không vuông, và $\dfrac{A'C'}{AC}=\dfrac76\neq2$. Đúng: phải kiểm tra có góc vuông trước khi áp dụng.
+- **Ghép sai cạnh.** **Dòng sai** với hai tam giác vuông có cạnh góc vuông $3$, $4$ và $8$, $6$, viết $\dfrac38$ và $\dfrac46$ rồi kết luận không đồng dạng. **Vì sao?** Đã ghép cạnh ngắn với cạnh dài. **Sửa lại** Ghép cạnh ngắn với cạnh ngắn, $\dfrac36=\dfrac48=\dfrac12$, nên hai tam giác đồng dạng.
+- **Chỉ có một cặp cạnh tỉ lệ.** **Dòng sai** hai tam giác vuông có một cạnh góc vuông $3$ và $6$ nên đồng dạng. **Vì sao?** Cạnh góc vuông còn lại có thể là $4$ và $5$, khi đó $\dfrac63=2$ nhưng $\dfrac54\neq2$. **Sửa lại** Cần hai cặp cạnh tỉ lệ, hoặc một cặp góc nhọn bằng nhau.
+- **Dùng trường hợp cạnh huyền – cạnh góc vuông khi chưa có góc vuông.** **Dòng sai** tam giác $ABC$ có $AB=3$, $BC=5$, $AC=6$ và tam giác $A'B'C'$ có $A'B'=6$, $B'C'=10$, $A'C'=7$; vì $\dfrac{6}{3}=\dfrac{10}{5}$ nên đồng dạng. **Vì sao?** Hai tam giác này không vuông, và $\dfrac{A'C'}{AC}=\dfrac76\neq2$. **Sửa lại** Phải kiểm tra có góc vuông trước khi áp dụng.
 :::
 
 **Kết nối.** Bài này dựa trên ba trường hợp đồng dạng g.g, c.g.c, c.c.c của tam giác bất kì và định lí Pythagore. Nó chuẩn bị cho bài hệ thức lượng trong tam giác vuông ở lớp 9: các tam giác $HBA$, $HAC$ và $ABC$ ở ví dụ về đường cao chính là nguồn gốc của những hệ thức đó.
@@ -220,7 +220,7 @@ Vậy cây cao $6$ m.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai góc nhọn của tam giác vuông có tổng bằng bao nhiêu?
 
 :::exercise
 Cho tam giác $ABC$ vuông tại $A$ có $\widehat{B}=50^\circ$ và tam giác $DEF$ vuông tại $D$ có $\widehat{F}=40^\circ$. Chứng minh $\triangle ABC\backsim\triangle DEF$.

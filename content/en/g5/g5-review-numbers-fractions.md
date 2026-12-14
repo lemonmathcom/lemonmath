@@ -39,7 +39,7 @@ So the value of the expression is $58$.
 
 ## Fractions
 
-To simplify a fraction, divide both the numerator and the denominator by the same number greater than $1$. To compare two fractions with different denominators, write them over a common denominator and compare the numerators.
+How do you simplify a fraction? Divide both the numerator and the denominator by the same number greater than $1$. How do you compare fractions with different denominators? Put them over a common denominator first.
 
 :::example Simplifying and comparing
 a) Simplify $\dfrac{36}{48}$. b) Compare $\dfrac56$ and $\dfrac79$.
@@ -97,9 +97,9 @@ The area of the path is $240\times\dfrac38=90\ (\text{m}^2)$.
 :::
 
 :::warning Mistakes to watch out for
-- **Adding numerators and denominators.** Wrong: $\dfrac12+\dfrac13=\dfrac25$. Why it is wrong: fractions with different denominators cannot be added directly. Right: $\dfrac36+\dfrac26=\dfrac56$.
-- **Dividing by a fraction without turning it over.** Wrong: $\dfrac56\div\dfrac{10}9=\dfrac56\times\dfrac{10}9$. Why it is wrong: the second fraction must be turned upside down. Right: $\dfrac56\times\dfrac9{10}=\dfrac34$.
-- **Adding before multiplying.** Wrong: $6+4\times5=50$. Why it is wrong: multiplication comes before addition. Right: $6+20=26$.
+- **Adding numerators and denominators.** **Incorrect** $\dfrac12+\dfrac13=\dfrac25$. **Why?** Fractions with different denominators cannot be added directly. **Correction** $\dfrac36+\dfrac26=\dfrac56$.
+- **Dividing by a fraction without turning it over.** **Incorrect** $\dfrac56\div\dfrac{10}9=\dfrac56\times\dfrac{10}9$. **Why?** The second fraction must be turned upside down. **Correction** $\dfrac56\times\dfrac9{10}=\dfrac34$.
+- **Adding before multiplying.** **Incorrect** $6+4\times5=50$. **Why?** Multiplication comes before addition. **Correction** $6+20=26$.
 :::
 
 ## Key terms
@@ -125,7 +125,7 @@ The area of the path is $240\times\dfrac38=90\ (\text{m}^2)$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which places need zeros because the question leaves them out?
 
 :::exercise
 Write the number made of $5$ million, $3$ hundred thousand and $8$ tens.

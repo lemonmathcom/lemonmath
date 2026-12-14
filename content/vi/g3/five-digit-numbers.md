@@ -152,9 +152,9 @@ Vậy số lớn nhất là $97\,530$ và số bé nhất là $30\,579$.
 **Kết nối.** Em đã dùng các hàng để đọc, viết và so sánh số. Cách làm này cũng dùng để cộng, trừ các số lớn hơn và để làm tròn số ở các bài sau.
 
 :::warning Những lỗi em hay gặp
-- **Viết thiếu chữ số $0$.** Sai: "bốn mươi nghìn ba trăm" viết là $4\,300$. Vì sao sai: "bốn mươi nghìn" là $40\,000$, nên số có năm chữ số. Đúng: $40\,300$.
-- **So sánh chỉ theo chữ số đầu tiên.** Sai: $9\,876>10\,000$ vì $9>1$. Vì sao sai: $10\,000$ có năm chữ số, nhiều hơn bốn chữ số của $9\,876$. Đúng: $9\,876<10\,000$.
-- **Để chữ số $0$ đứng đầu.** Sai: số bé nhất lập từ $0$, $3$, $5$, $7$, $9$ là $03\,579$. Vì sao sai: chữ số $0$ đứng đầu không tạo thành số có năm chữ số. Đúng: $30\,579$.
+- **Viết thiếu chữ số $0$.** **Dòng sai** "bốn mươi nghìn ba trăm" viết là $4\,300$. **Vì sao?** "bốn mươi nghìn" là $40\,000$, nên số có năm chữ số. **Sửa lại** $40\,300$.
+- **So sánh chỉ theo chữ số đầu tiên.** **Dòng sai** $9\,876>10\,000$ vì $9>1$. **Vì sao?** $10\,000$ có năm chữ số, nhiều hơn bốn chữ số của $9\,876$. **Sửa lại** $9\,876<10\,000$.
+- **Để chữ số $0$ đứng đầu.** **Dòng sai** số bé nhất lập từ $0$, $3$, $5$, $7$, $9$ là $03\,579$. **Vì sao?** Chữ số $0$ đứng đầu không tạo thành số có năm chữ số. **Sửa lại** $30\,579$.
 :::
 
 ## Thuật ngữ
@@ -181,7 +181,7 @@ Vậy số lớn nhất là $97\,530$ và số bé nhất là $30\,579$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hàng nào không được đọc thành tiếng trong số này?
 
 :::exercise
 Viết số: sáu mươi nghìn bảy trăm ba mươi hai.

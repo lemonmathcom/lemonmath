@@ -165,7 +165,7 @@ Back to the opening question: from the radius alone, we can find the material co
 
 ## Practice
 
-Each exercise comes with the facts you need and a few steps to get you started. Try it yourself first, and open the solution only when you are stuck. A wrong attempt is useful too: it shows you exactly where to look.
+**A question to start with.** Does the question give the radius or the diameter of the sphere?
 
 :::exercise
 Find the surface area and the volume of a sphere with radius $5$ cm (give your answers to 2 decimal places).

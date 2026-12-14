@@ -173,7 +173,7 @@ Back to the $6$-member club from the start: the photo can be taken in $720$ ways
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Have a go yourself first, even if you are not sure. For each choice, remember to ask "does order matter?", then open the solution to compare.
+**A question to start with.** Which factorials can you cancel against each other?
 
 :::exercise
 Compute $7!$, $P(8, 3)$ and $\binom{9}{2}$.

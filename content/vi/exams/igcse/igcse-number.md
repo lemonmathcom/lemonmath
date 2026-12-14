@@ -136,6 +136,8 @@ Vậy cận trên của vận tốc là $8{,}25$ m/s, làm tròn đến ba chữ
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Hai phần phân số có thể cùng viết với mẫu số nào?
+
 :::exercise
 Không dùng máy tính, tính $3\dfrac13-1\dfrac34$.
 

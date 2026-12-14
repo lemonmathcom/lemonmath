@@ -61,7 +61,7 @@ $$30-24=6\ \text{(cm}^3\text{)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Viết sai đơn vị của thể tích.** Sai: thể tích hình là $24\ \text{cm}^2$. Vì sao sai: $\text{cm}^2$ là đơn vị diện tích; thể tích đo bằng khối lập phương nên đơn vị là $\text{cm}^3$. Đúng: $24\ \text{cm}^3$.
+- **Viết sai đơn vị của thể tích.** **Dòng sai** thể tích hình là $24\ \text{cm}^2$. **Vì sao?** $\text{cm}^2$ là đơn vị diện tích; thể tích đo bằng khối lập phương nên đơn vị là $\text{cm}^3$. **Sửa lại** $24\ \text{cm}^3$.
 :::
 
 ## Xăng-ti-mét khối, đề-xi-mét khối, mét khối
@@ -136,8 +136,8 @@ Vì $1200\ \text{dm}^3=1\ \text{m}^3\ 200\ \text{dm}^3$ nên tổng là $4\ \tex
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm $1\ \text{dm}^3=10\ \text{cm}^3$.** Sai: $5\ \text{dm}^3=50\ \text{cm}^3$. Vì sao sai: khối cạnh $1$ dm là khối cạnh $10$ cm, xếp được $10\times10\times10$ khối $1\ \text{cm}^3$. Đúng: $5\ \text{dm}^3=5000\ \text{cm}^3$.
-- **So sánh số đo khác đơn vị.** Sai: $2500\ \text{cm}^3>3\ \text{dm}^3$ vì $2500>3$. Vì sao sai: hai số đo khác đơn vị; $3\ \text{dm}^3=3000\ \text{cm}^3$. Đúng: $2500\ \text{cm}^3<3\ \text{dm}^3$.
+- **Nhầm $1\ \text{dm}^3=10\ \text{cm}^3$.** **Dòng sai** $5\ \text{dm}^3=50\ \text{cm}^3$. **Vì sao?** Khối cạnh $1$ dm là khối cạnh $10$ cm, xếp được $10\times10\times10$ khối $1\ \text{cm}^3$. **Sửa lại** $5\ \text{dm}^3=5000\ \text{cm}^3$.
+- **So sánh số đo khác đơn vị.** **Dòng sai** $2500\ \text{cm}^3>3\ \text{dm}^3$ vì $2500>3$. **Vì sao?** Hai số đo khác đơn vị; $3\ \text{dm}^3=3000\ \text{cm}^3$. **Sửa lại** $2500\ \text{cm}^3<3\ \text{dm}^3$.
 :::
 
 ## Thuật ngữ
@@ -164,7 +164,7 @@ Vì $1200\ \text{dm}^3=1\ \text{m}^3\ 200\ \text{dm}^3$ nên tổng là $4\ \tex
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mỗi cạnh của khối lập phương một đề-xi-mét dài bao nhiêu xăng-ti-mét?
 
 :::exercise
 Số?

@@ -126,7 +126,7 @@ Back to the question we began with: the girls' stickers are the sum of two numbe
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to get started. Try it yourself first, and open the solution only if you want to check or you are stuck.
+**A question to start with.** Which digits should line up in the ones column?
 
 :::exercise
 Work out $32+45$.

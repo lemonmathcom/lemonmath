@@ -16,7 +16,7 @@ Em có thể đếm thêm từng cái: $9, 10, 11, 12, 13$. Cách đó đúng, n
 
 ## Cùng khám phá
 
-Em hình dung một hộp đựng kẹo có đúng $10$ ô. Lan bỏ $8$ cái kẹo vào hộp, và hộp còn trống $2$ ô.
+Em hình dung một hộp đựng kẹo có sức chứa đúng $10$ ô. Lan đặt $8$ cái kẹo vào hộp, và trong hộp vẫn còn trống $2$ ô.
 
 - Lan lấy $2$ cái trong $5$ cái mẹ cho để lấp đầy hộp. Hộp đủ $10$ cái.
 - Số kẹo mẹ cho còn lại $3$ cái ở ngoài hộp.
@@ -83,9 +83,9 @@ Vậy cả hai tổ trồng được $16$ cây.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên phần còn lại.** Sai: $8+5=10$. Vì sao sai: em mới cộng $2$ trong số $5$, còn quên $3$. Đúng: $8+5=10+3=13$.
-- **Tách sai.** Sai: tách $5$ thành $2$ và $2$. Vì sao sai: $2+2=4$, không bằng $5$. Đúng: $5=2+3$.
-- **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $16$". Vì sao sai: con số đứng một mình chưa cho biết đó là cái gì. Đúng: "Đáp số: $16$ cây".
+- **Quên phần còn lại.** **Dòng sai** $8+5=10$. **Vì sao?** Em mới cộng $2$ trong số $5$, còn quên $3$. **Sửa lại** $8+5=10+3=13$.
+- **Tách sai.** **Dòng sai** tách $5$ thành $2$ và $2$. **Vì sao?** $2+2=4$, không bằng $5$. **Sửa lại** $5=2+3$.
+- **Bài toán có lời văn quên đơn vị.** **Dòng sai** "Đáp số: $16$". **Vì sao?** Con số đứng một mình chưa cho biết đó là cái gì. **Sửa lại** "Đáp số: $16$ cây".
 Chỗ này nhiều bạn hay nhầm, nên sau khi tách số, em hãy cộng lại hai phần để xem có đủ số cũ không.
 :::
 
@@ -111,7 +111,7 @@ Câu hỏi của Lan lúc đầu cũng giải theo cách ấy: lấp đầy hộ
 
 ## Luyện tập
 
-Mỗi bài có phần nhắc kiến thức và một gợi ý để em bắt đầu. Em cứ tự làm trước. Làm xong, hoặc khi bí, hãy bấm xem lời giải.
+**Gợi ý cho bài đầu.** Chín cần thêm mấy để được mười?
 
 :::exercise
 Tính $9+3$.

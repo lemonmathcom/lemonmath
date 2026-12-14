@@ -150,9 +150,9 @@ Answer: there is $6$ kg more sticky rice than plain rice.
 **Connection.** You reuse the rectangle perimeter formula from the lesson on expressions with letters and the way to solve multi-step problems. In later years you will meet problems that ask you to find two numbers when you know their sum and their ratio.
 
 :::warning Mistakes to watch out for
-- **Forgetting to divide by $2$.** Wrong: if the sum is $96$ and the difference is $18$, the smaller number is $96-18=78$. Why it is wrong: $78$ is two times the smaller number. Right: $(96-18)\div2=39$.
-- **Adding instead of subtracting to find the smaller number.** Wrong: the smaller number is $(96+18)\div2=57$. Why it is wrong: $(96+18)\div2$ gives the larger number, not the smaller number. Right: the smaller number is $(96-18)\div2=39$.
-- **Finding the larger number wrongly.** Wrong: $\text{larger number}=\text{smaller number}-\text{difference}=39-18=21$. Why it is wrong: the larger number is more than the smaller number, so we must add the difference. Right: larger number $=39+18=57$.
+- **Forgetting to divide by $2$.** **Incorrect** if the sum is $96$ and the difference is $18$, the smaller number is $96-18=78$. **Why?** $78$ is two times the smaller number. **Correction** $(96-18)\div2=39$.
+- **Adding instead of subtracting to find the smaller number.** **Incorrect** the smaller number is $(96+18)\div2=57$. **Why?** $(96+18)\div2$ gives the larger number, not the smaller number. **Correction** The smaller number is $(96-18)\div2=39$.
+- **Finding the larger number wrongly.** **Incorrect** $\text{larger number}=\text{smaller number}-\text{difference}=39-18=21$. **Why?** The larger number is more than the smaller number, so we must add the difference. **Correction** Larger number $=39+18=57$.
 :::
 
 ## Key terms
@@ -179,7 +179,7 @@ Answer: there is $6$ kg more sticky rice than plain rice.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** If you remove the difference from the larger number, how do the amounts compare?
 
 :::exercise
 The sum of two numbers is $84$ and the difference of the two numbers is $12$. Find the two numbers.

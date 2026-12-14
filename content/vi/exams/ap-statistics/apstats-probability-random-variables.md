@@ -134,6 +134,8 @@ Số quả ném trúng trung bình là $np=7$, với độ lệch chuẩn $\sqrt
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Biến cố đối của “ít nhất một lần” là gì?
+
 :::exercise
 Gieo một con xúc xắc cân đối $4$ lần. Tính xác suất để có ít nhất một lần ra mặt sáu.
 

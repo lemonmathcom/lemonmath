@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép nhân hoặc một phép chia.
 :::
 
-Đi chợ với mẹ, em hay thấy trứng được xếp sẵn trong từng vỉ, và đếm theo vỉ thì nhanh hơn đếm từng quả. Một vỉ có $6$ quả trứng. Mẹ mua $4$ vỉ như vậy. Hỏi mẹ mua tất cả bao nhiêu quả trứng?
+Đi chợ cùng mẹ, em thấy trứng gà được xếp gọn trong các vỉ, đếm theo vỉ sẽ nhanh hơn đếm rời từng quả. Mỗi vỉ có $6$ quả và mẹ mua $4$ vỉ như thế, tổng cộng mẹ mua bao nhiêu quả trứng?
 
 Em có thể cộng $6+6+6+6$ và sẽ ra đáp số. Chỉ có điều cộng nhiều lần thì chậm, lại dễ nhầm. Bảng nhân $6$ là đường tắt: thuộc rồi, em có đáp số ngay.
 
@@ -104,9 +104,9 @@ Vậy chia được $5$ túi.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Lấy sai hàng liền kề.** Sai: $6\times7=48$. Vì sao sai: $48$ là $6\times8$, em đã nhảy sang hàng bên cạnh. Đúng: $6\times7=36+6=42$.
-- **Nhầm nhân với cộng.** Sai: $6\times6=12$. Vì sao sai: $6+6=12$ là phép cộng, còn $6\times6$ là $6$ nhóm $6$. Đúng: $6\times6=36$.
-- **Chia nhầm.** Sai: $48:6=7$. Vì sao sai: $6\times7=42$, không phải $48$. Đúng: $6\times8=48$ nên $48:6=8$.
+- **Lấy sai hàng liền kề.** **Dòng sai** $6\times7=48$. **Vì sao?** $48$ là $6\times8$, em đã nhảy sang hàng bên cạnh. **Sửa lại** $6\times7=36+6=42$.
+- **Nhầm nhân với cộng.** **Dòng sai** $6\times6=12$. **Vì sao?** $6+6=12$ là phép cộng, còn $6\times6$ là $6$ nhóm $6$. **Sửa lại** $6\times6=36$.
+- **Chia nhầm.** **Dòng sai** $48:6=7$. **Vì sao?** $6\times7=42$, không phải $48$. **Sửa lại** $6\times8=48$ nên $48:6=8$.
 - **Quên đơn vị.** Sai: "Đáp số: $5$". Đúng: "Đáp số: $5$ túi".
 Chỗ này nhiều bạn hay nhầm, nên em cứ yên tâm: kiểm tra lại một lượt là bắt được ngay.
 :::
@@ -135,7 +135,7 @@ Quay lại câu hỏi đầu bài: số trứng của bốn vỉ, em tìm đư�
 
 ## Luyện tập
 
-Mỗi bài có kèm phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, chỗ nào vướng thì mới mở lời giải. Làm sai một lần cũng không sao, vì chính chỗ sai giúp em nhớ lâu.
+**Gợi ý cho bài đầu.** Nếu đã biết hai lần sáu, em thêm bao nhiêu để có ba lần sáu?
 
 :::exercise
 Tính:

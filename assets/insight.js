@@ -20,16 +20,16 @@
     decimal: 'Hãy nhập một số, ví dụ −2,5.', skip: 'Xem cách làm', skipped: 'Bạn có thể thử lại ở lượt sau.', right: 'Đúng rồi!', wrong: 'Mình cùng xem lại nhé.',
     solution: 'Lời giải', answer: 'Đáp án', yours: 'Bạn trả lời', source: 'Nguồn', hint: 'Gợi ý một bước', hintTitle: 'Gợi ý', ai: 'Gợi ý từ AI',
     nextHint: 'Thêm một bước', feedback: 'Hiểu chỗ sai', aiFeedback: 'Nhận xét từ AI',
-    hintLoading: 'Đang chuẩn bị…', feedbackFallback: 'Xem bước đầu trong lời giải và đối chiếu với cách bạn đã làm.',
+    hintLoading: 'Đang chuẩn bị…', feedbackFallback: 'Đặt bài làm cạnh lời giải. Hai cách bắt đầu khác nhau từ dòng nào? Thử kiểm tra dòng đó với dữ kiện trong đề.',
     sharing: 'Khi bạn dùng trợ giúp AI, OpenAI nhận đề bài, câu trả lời và kết quả gần đây.',
     fallback: {
-      mc: 'Đọc lại câu hỏi và gạch dưới điều cần tìm. Dùng dữ kiện để loại một phương án trước.',
-      tf: 'Xét từng ý riêng. Để kiểm tra một kết luận luôn đúng, hãy thử tìm một trường hợp ngược lại.',
-      sa: 'Ghi lại điều cần tìm và các số đã biết. Thử viết một phép tính nối chúng lại.'
+      mc: 'Gạch dưới điều đề hỏi. Có đáp án nào trái với một dữ kiện bạn đã biết không?',
+      tf: 'Đọc riêng từng ý. Nếu một ý khẳng định điều gì luôn đúng, thử tìm một trường hợp khiến nó sai.',
+      sa: 'Viết tên đại lượng cần tìm. Dữ kiện nào trong đề giúp bạn tính đại lượng đó?'
     },
     second: {
-      mc: 'Thử đối chiếu từng phương án còn lại với điều kiện trong đề.',
-      tf: 'Chọn một ý còn phân vân và kiểm tra bằng một ví dụ cụ thể.',
+      mc: 'Chọn hai phương án bạn còn phân vân. Chi tiết nào trong đề giúp bạn phân biệt chúng?',
+      tf: 'Một ví dụ đúng đã đủ chưa? Với khẳng định đúng trong mọi trường hợp, bạn cần giải thích vì sao.',
       sa: 'Làm từng phép tính nhỏ. Kiểm tra dấu và đơn vị trước khi nhập số.'
     },
     finish: 'Xong lượt luyện!', score: (right, total) => right + '/' + total + ' câu đúng',
@@ -51,16 +51,16 @@
     decimal: 'Enter a number, for example −2.5.', skip: 'Show me how', skipped: 'You can try this skill again next round.', right: 'That’s right!', wrong: 'Let’s look at this one together.',
     solution: 'Solution', answer: 'Answer', yours: 'Your answer', source: 'Source', hint: 'Get a hint', hintTitle: 'Hint', ai: 'AI hint',
     nextHint: 'One more step', feedback: 'Understand my mistake', aiFeedback: 'AI feedback',
-    hintLoading: 'Preparing help…', feedbackFallback: 'Compare the first step in the solution with your own approach.',
+    hintLoading: 'Preparing help…', feedbackFallback: 'Put your work next to the solution. Where do the methods first differ? Check that line against the question.',
     sharing: 'When you ask for AI help, OpenAI receives the question, your answer and recent results.',
     fallback: {
-      mc: 'Read the question again and underline what you need to find. Use the given information to rule out one option.',
+      mc: 'Underline what you need to find. Does any option contradict a fact in the question?',
       tf: 'Check each statement on its own. To test whether a claim is always true, look for one case where it fails.',
-      sa: 'Write down what you need to find and the numbers you know. Try a calculation that connects them.'
+      sa: 'Name the quantity you need. Which facts in the question help you calculate it?'
     },
     second: {
-      mc: 'Test each remaining choice against the conditions in the problem.',
-      tf: 'Pick a statement you are unsure of and test it with one example.',
+      mc: 'Pick two options you are considering. Which detail in the question helps you tell them apart?',
+      tf: 'Is one example enough? If a statement claims to hold in every case, explain why it must hold.',
       sa: 'Work one calculation at a time. Check the sign and units before entering your number.'
     },
     finish: 'Round complete!', score: (right, total) => right + ' of ' + total + ' correct',

@@ -147,10 +147,10 @@ Vậy khoảng cách ngắn nhất giữa ống và cáp khoảng $3{,}3$ m.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Lấy khoảng cách tới một điểm bất kì của đường thẳng.** Sai: $d(M,\Delta)=MX$ với $X$ là điểm tuỳ ý của $\Delta$. Lí do sai: chỉ chân đường vuông góc cho độ dài ngắn nhất. Đúng: $d(M,\Delta)=MH$ với $MH\perp\Delta$.
-- **Quên chứng minh đoạn vuông góc với mặt phẳng.** Sai: kẻ $AH\perp SB$ rồi kết luận ngay $AH=d(A,(SBC))$. Lí do sai: $AH$ phải vuông góc với cả mặt phẳng $(SBC)$, tức vuông góc với hai đường cắt nhau của nó. Đúng: chỉ ra thêm $AH\perp BC$.
-- **Tính khoảng cách giữa hai đường chéo nhau bằng đoạn nối hai điểm tuỳ ý.** Sai: lấy $AB'$ hay đoạn nối hai điểm bất kì làm khoảng cách. Lí do sai: đoạn đó thường dài hơn khoảng cách ngắn nhất. Đúng: đưa về khoảng cách từ một điểm đến mặt phẳng chứa đường kia và song song với đường này.
-- **Cho rằng đường thẳng song song với mặt phẳng thì khoảng cách bằng $0$.** Sai: $\Delta\parallel(P)$ nên $d(\Delta,(P))=0$. Lí do sai: đường thẳng song song không có điểm chung với mặt phẳng. Đúng: khoảng cách bằng khoảng cách từ một điểm bất kì của $\Delta$ đến $(P)$ và lớn hơn $0$.
+- **Lấy khoảng cách tới một điểm bất kì của đường thẳng.** **Dòng sai** $d(M,\Delta)=MX$ với $X$ là điểm tuỳ ý của $\Delta$. **Vì sao?** Chỉ chân đường vuông góc cho độ dài ngắn nhất. **Sửa lại** $d(M,\Delta)=MH$ với $MH\perp\Delta$.
+- **Quên chứng minh đoạn vuông góc với mặt phẳng.** **Dòng sai** kẻ $AH\perp SB$ rồi kết luận ngay $AH=d(A,(SBC))$. **Vì sao?** $AH$ phải vuông góc với cả mặt phẳng $(SBC)$, tức vuông góc với hai đường cắt nhau của nó. **Sửa lại** Chỉ ra thêm $AH\perp BC$.
+- **Tính khoảng cách giữa hai đường chéo nhau bằng đoạn nối hai điểm tuỳ ý.** **Dòng sai** lấy $AB'$ hay đoạn nối hai điểm bất kì làm khoảng cách. **Vì sao?** Đoạn đó thường dài hơn khoảng cách ngắn nhất. **Sửa lại** Đưa về khoảng cách từ một điểm đến mặt phẳng chứa đường kia và song song với đường này.
+- **Cho rằng đường thẳng song song với mặt phẳng thì khoảng cách bằng $0$.** **Dòng sai** $\Delta\parallel(P)$ nên $d(\Delta,(P))=0$. **Vì sao?** Đường thẳng song song không có điểm chung với mặt phẳng. **Sửa lại** Khoảng cách bằng khoảng cách từ một điểm bất kì của $\Delta$ đến $(P)$ và lớn hơn $0$.
 :::
 
 **Kết nối.** Bài này dùng [đường thẳng vuông góc với mặt phẳng](lesson:line-perpendicular-plane) để dựng chân đường vuông góc, và dùng [phép chiếu vuông góc](lesson:orthogonal-projection-angle) để chuyển bài toán về tam giác vuông. Bài [thể tích](lesson:volumes) dùng chiều cao chính là khoảng cách từ đỉnh đến mặt đáy. Trong thực tế, thợ xây và kĩ sư dùng khoảng cách ngắn nhất giữa các ống và dây để bố trí đường kĩ thuật không va chạm nhau.
@@ -180,7 +180,7 @@ Vậy khoảng cách ngắn nhất giữa ống và cáp khoảng $3{,}3$ m.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Chân đường vuông góc từ đỉnh xuống đáy là điểm nào?
 
 :::exercise
 Cho hình chóp $S.ABC$ có $SA\perp(ABC)$, tam giác $ABC$ vuông tại $A$, $AB=15$, $AC=20$ và $SA=16$ (đơn vị tuỳ ý). Tính $d(A,BC)$ và $d(A,(SBC))$.

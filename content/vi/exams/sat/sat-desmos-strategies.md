@@ -14,6 +14,8 @@ type: guide
 
 Trong SAT thi trên máy, câu Toán nào cũng được dùng máy tính, và Bluebook có sẵn máy tính đồ thị Desmos. Học sinh học Toán ở Việt Nam thường giải đại số bằng tay rất nhanh, nên hay bỏ qua Desmos. Như thế là tự làm mình thiệt. Desmos không thay được kĩ năng đại số của bạn, nhưng nó kiểm tra lại bài làm chỉ trong vài giây và cứu bạn khi gặp một phương trình quá rối. Điều cần học là biết lúc nào nên mở Desmos, lúc nào thì không.
 
+Chọn một phương trình bạn đã giải được bằng tay. Vẽ riêng hai vế trên Desmos. Hoành độ giao điểm có trùng với nghiệm bạn tìm được không?
+
 ## Năm việc Desmos làm trong vài giây
 
 | Việc cần làm | Bạn gõ gì | Bạn đọc gì |

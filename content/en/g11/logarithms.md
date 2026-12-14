@@ -197,10 +197,10 @@ So a) $\mathrm{pH}\approx4.52$; b) $100$ times greater.
 :::
 
 :::warning Common mistakes
-- **Logarithm of a sum.** Wrong: $\log_2(4+4)=\log_24+\log_24=4$. Why it is wrong: the rule exists only for products; $\log_a(M+N)$ cannot be split. Right: $\log_2(4+4)=\log_28=3$.
-- **Logarithm of a quotient versus quotient of logarithms.** Wrong: $\dfrac{\log_28}{\log_24}=\log_2\dfrac84=1$. Why it is wrong: $\log_a\dfrac MN=\log_aM-\log_aN$, not $\dfrac{\log_aM}{\log_aN}$. Right: $\dfrac{\log_28}{\log_24}=\dfrac32$, whereas $\log_2\dfrac84=1$.
-- **Ignoring the condition on the argument.** Wrong: $\log_2(-4)=-2$ because $2^{-2}=\dfrac14$. Why it is wrong: $2^{-2}=\dfrac14$, not $-4$; $a^{\alpha}$ is always positive, so negative numbers have no logarithm. Right: $\log_2(-4)$ is meaningless.
-- **An invalid base.** Wrong: $\log_1 5=5$. Why it is wrong: $1^{\alpha}=1\neq5$ for every $\alpha$. Right: the base must satisfy $a>0$, $a\neq1$.
+- **Logarithm of a sum.** **Incorrect** $\log_2(4+4)=\log_24+\log_24=4$. **Why?** The rule exists only for products; $\log_a(M+N)$ cannot be split. **Correction** $\log_2(4+4)=\log_28=3$.
+- **Logarithm of a quotient versus quotient of logarithms.** **Incorrect** $\dfrac{\log_28}{\log_24}=\log_2\dfrac84=1$. **Why?** $\log_a\dfrac MN=\log_aM-\log_aN$, not $\dfrac{\log_aM}{\log_aN}$. **Correction** $\dfrac{\log_28}{\log_24}=\dfrac32$, whereas $\log_2\dfrac84=1$.
+- **Ignoring the condition on the argument.** **Incorrect** $\log_2(-4)=-2$ because $2^{-2}=\dfrac14$. **Why?** $2^{-2}=\dfrac14$, not $-4$; $a^{\alpha}$ is always positive, so negative numbers have no logarithm. **Correction** $\log_2(-4)$ is meaningless.
+- **An invalid base.** **Incorrect** $\log_1 5=5$. **Why?** $1^{\alpha}=1\neq5$ for every $\alpha$. **Correction** The base must satisfy $a>0$, $a\neq1$.
 :::
 
 Your turn. Type your answer and press **Check**. Answers are marked by value, so any equal way of writing it counts as correct; press **Maths keyboard** to type fractions and powers as on paper.
@@ -249,7 +249,7 @@ because $6^2=36$.
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** What power of the base gives the number inside the logarithm?
 
 :::exercise
 Evaluate:

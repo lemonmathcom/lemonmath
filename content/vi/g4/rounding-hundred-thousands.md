@@ -153,9 +153,9 @@ Vậy $5$ số cần viết là $99\,999$; $100\,000$; $100\,001$; $100\,002$; $
 **Kết nối.** Dãy số tự nhiên gồm tất cả các số em đã dùng để đếm, đọc, viết và so sánh. Làm tròn số là một cách chọn số tròn gần nhất trong dãy này.
 
 :::warning Những lỗi em hay gặp
-- **Nhìn sai chữ số.** Sai: làm tròn $2\,467\,891$ đến hàng trăm nghìn được $2\,400\,000$. Vì sao sai: em nhìn chữ số hàng trăm nghìn là $4$, trong khi phải nhìn chữ số hàng chục nghìn là $6$. Đúng: $2\,500\,000$.
-- **Quên đổi chữ số bên phải thành $0$.** Sai: làm tròn $468\,395$ đến hàng chục nghìn được $470\,395$. Vì sao sai: các chữ số bên phải hàng làm tròn phải thành $0$. Đúng: $470\,000$.
-- **Nói có số tự nhiên lớn nhất.** Sai: số tự nhiên lớn nhất là $999\,999\,999$. Vì sao sai: thêm $1$ vào số này được số lớn hơn. Đúng: không có số tự nhiên lớn nhất.
+- **Nhìn sai chữ số.** **Dòng sai** làm tròn $2\,467\,891$ đến hàng trăm nghìn được $2\,400\,000$. **Vì sao?** Em nhìn chữ số hàng trăm nghìn là $4$, trong khi phải nhìn chữ số hàng chục nghìn là $6$. **Sửa lại** $2\,500\,000$.
+- **Quên đổi chữ số bên phải thành $0$.** **Dòng sai** làm tròn $468\,395$ đến hàng chục nghìn được $470\,395$. **Vì sao?** Các chữ số bên phải hàng làm tròn phải thành $0$. **Sửa lại** $470\,000$.
+- **Nói có số tự nhiên lớn nhất.** **Dòng sai** số tự nhiên lớn nhất là $999\,999\,999$. **Vì sao?** Thêm $1$ vào số này được số lớn hơn. **Sửa lại** Không có số tự nhiên lớn nhất.
 :::
 
 ## Thuật ngữ
@@ -182,7 +182,7 @@ Vậy $5$ số cần viết là $99\,999$; $100\,000$; $100\,001$; $100\,002$; $
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Chữ số nào đứng ngay bên phải hàng trăm nghìn?
 
 :::exercise
 Làm tròn $5\,683\,200$ đến hàng trăm nghìn.

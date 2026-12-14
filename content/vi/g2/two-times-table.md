@@ -138,8 +138,8 @@ Vậy đã qua 35 phút.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên tăng thêm khi sang tích kế tiếp.** Sai: $2\times6=10$ vì $2\times5=10$. Vì sao sai: $2\times6$ hơn $2\times5$ đúng 2. Đúng: $2\times6=12$.
-- **Nhầm tích kế tiếp của bảng nhân 5.** Sai: $5\times4=25$. Vì sao sai: $5\times4$ là số 5 được lấy 4 lần, còn 25 là $5\times5$. Đúng: $5\times4=20$.
+- **Quên tăng thêm khi sang tích kế tiếp.** **Dòng sai** $2\times6=10$ vì $2\times5=10$. **Vì sao?** $2\times6$ hơn $2\times5$ đúng 2. **Sửa lại** $2\times6=12$.
+- **Nhầm tích kế tiếp của bảng nhân 5.** **Dòng sai** $5\times4=25$. **Vì sao?** $5\times4$ là số 5 được lấy 4 lần, còn 25 là $5\times5$. **Sửa lại** $5\times4=20$.
 - **Quên đơn vị trong bài toán có lời văn.** Sai: "Đáp số: 14". Đúng: "Đáp số: 14 chiếc giày".
 :::
 
@@ -164,7 +164,7 @@ Vậy đã qua 35 phút.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đếm thêm hai, em dừng ở số nào sau ba lần?
 
 :::exercise
 Tính nhẩm:

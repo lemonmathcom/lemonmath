@@ -122,9 +122,9 @@ $$1000-650=350\ \text{(g)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm $1$ cm bằng $100$ mm.** Sai: $3\ \text{cm}=300\ \text{mm}$. Vì sao sai: mỗi xăng-ti-mét chỉ có $10$ mi-li-mét. Đúng: $3\ \text{cm}=30\ \text{mm}$.
-- **Nhầm $1$ kg bằng $100$ g.** Sai: $2\ \text{kg}=200\ \text{g}$. Vì sao sai: $1$ ki-lô-gam bằng $1000$ gam. Đúng: $2\ \text{kg}=2000\ \text{g}$.
-- **Cộng các số đo khác đơn vị.** Sai: $4\ \text{cm}+15\ \text{mm}=19$. Vì sao sai: một số đo bằng xăng-ti-mét, một số đo bằng mi-li-mét. Đúng: $40\ \text{mm}+15\ \text{mm}=55\ \text{mm}$.
+- **Nhầm $1$ cm bằng $100$ mm.** **Dòng sai** $3\ \text{cm}=300\ \text{mm}$. **Vì sao?** Mỗi xăng-ti-mét chỉ có $10$ mi-li-mét. **Sửa lại** $3\ \text{cm}=30\ \text{mm}$.
+- **Nhầm $1$ kg bằng $100$ g.** **Dòng sai** $2\ \text{kg}=200\ \text{g}$. **Vì sao?** $1$ ki-lô-gam bằng $1000$ gam. **Sửa lại** $2\ \text{kg}=2000\ \text{g}$.
+- **Cộng các số đo khác đơn vị.** **Dòng sai** $4\ \text{cm}+15\ \text{mm}=19$. **Vì sao?** Một số đo bằng xăng-ti-mét, một số đo bằng mi-li-mét. **Sửa lại** $40\ \text{mm}+15\ \text{mm}=55\ \text{mm}$.
 :::
 
 **Kết nối.** Em đã biết đổi đơn vị chiều dài và khối lượng bằng cách nhân hoặc chia với $10$, $100$, $1000$. Bài sau em sẽ học thêm mi-li-lít để đo dung tích và độ để đo nhiệt độ.
@@ -151,7 +151,7 @@ $$1000-650=350\ \text{(g)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trên thước, mỗi xăng-ti-mét có mấy khoảng một mi-li-mét?
 
 :::exercise
 Đổi ra mi-li-mét: a) $6\ \text{cm}$; b) $7\ \text{cm}\ 3\ \text{mm}$.

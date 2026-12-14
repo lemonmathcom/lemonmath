@@ -3,15 +3,9 @@ title: Tạo phiếu bài tập toán in được, có đáp án
 description: Tạo phiếu Toán từ ngân hàng đề. Làm trực tuyến, in hoặc tải PDF kèm đáp án và lời giải.
 ---
 
-## Cách dùng
+## Chọn câu cho phiếu
 
-Sau khi chọn câu, bấm **Làm phiếu trực tuyến** để làm bài và tự đối chiếu với đáp án. Bấm **Sao chép liên kết phiếu** để gửi đúng bộ câu cho bạn bè. Bài làm trên màn hình chỉ hiện ở phiên đang mở.
-
-Với phiếu có câu trắc nghiệm, bấm **Nộp bài** để xem điểm trên 10 và kết quả từng câu. Đáp án đúng và lời giải (nếu có) tự mở ngay dưới câu em làm sai. Em vẫn có thể bấm **Xem đáp án** ở các câu khác. Các câu trắc nghiệm có cùng số điểm. Câu đúng sai chỉ được tính đúng khi chọn đúng tất cả các ý. Với câu trả lời ngắn và tự luận, em tự đối chiếu đáp án.
-
-Sau khi xem lời giải, bấm **Làm lại các câu sai** ngay dưới điểm để luyện riêng những câu em trả lời sai. Khi nộp lượt làm lại, em sẽ thấy số câu đã sửa đúng, còn sai và chưa hoàn thành, cùng lời báo nếu đã sửa đúng hết. Bấm **Về kết quả cả phiếu** để xem lại điểm và bài làm ban đầu.
-
-Trong **Ngân hàng đề**, chọn **Theo bài học** hoặc **Theo dạng bài**.
+Trong **Ngân hàng đề**, chọn **Theo bài học** nếu em đã biết lớp và bài cần ôn. Chọn **Theo dạng bài** nếu em muốn luyện riêng một dạng. Chọn số câu rồi xem trước phiếu.
 
 Với **Theo bài học**:
 1. Chọn **lớp** (hoặc lộ trình ôn thi). Cây **chương, bài** hiện ra: tích cả chương hay từng bài, số trong ngoặc là số câu đang có.
@@ -21,8 +15,23 @@ Với **Theo bài học**:
 
 Với **Theo dạng bài**, chọn lớp, chủ đề, dạng bài, mức độ, số câu và số cột. Một số dạng cho phép đặt giới hạn của các số trong bài.
 
-Xem trước từng trang A4, rồi bấm **Tải PDF** hoặc **In**.
+## Gửi phiếu, in ra giấy hoặc làm ngay
+
+**Gửi cho bạn.** Bấm **Sao chép liên kết phiếu** rồi dán vào tin nhắn. Bạn của em mở được cùng bộ câu hỏi. Những gì em đã điền chỉ hiện trong lần mở này và không đi theo liên kết.
+
+**In ra giấy.** Xem trước từng trang A4 rồi bấm **Tải PDF** hoặc **In**.
+
+**Làm ngay.** Bấm **Làm phiếu trực tuyến**. Nếu phiếu có câu trắc nghiệm, làm xong em bấm **Nộp bài** để xem điểm.
+
+## Đọc điểm và sửa bài
+
+- Điểm trên 10 chỉ tính phần trắc nghiệm. Các câu có số điểm như nhau. Với câu đúng sai, em cần trả lời đúng tất cả các ý mới được tính điểm cho câu đó.
+- Dưới mỗi câu sai, em sẽ thấy đáp án đúng và lời giải nếu có. Bấm **Xem đáp án** để kiểm tra các câu khác và tự đối chiếu phần trả lời ngắn, tự luận.
+
+Chọn một câu sai, tìm dòng cần sửa rồi bấm **Làm lại các câu sai** dưới điểm số. Nộp lần nữa để xem em đã sửa đúng bao nhiêu câu, còn sai bao nhiêu và câu nào chưa làm xong.
+
+## Tạo thêm mã đề
 
 Bấm **Bộ câu khác** để đổi đề. Dùng lại cùng mã để mở đúng phiếu đã tạo. Có thể tạo từ 2 đến 4 mã đề.
 
-Cài đặt lần trước được giữ lại trên máy của bạn.
+Cài đặt lần trước được giữ lại trên máy của em.

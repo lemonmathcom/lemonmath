@@ -188,7 +188,7 @@ Your scientific calculator is a tool to **check** with: evaluate a function at g
 
 ## Exercises
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution. When you finish, try marking your own work using the table at the start of the lesson.
+**A question to start with.** What does the marking table count for each question?
 
 :::exercise Multiple choice
 In one true/false question you judge $3$ statements correctly. What mark do you get for that question?

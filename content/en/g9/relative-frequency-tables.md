@@ -182,7 +182,7 @@ Back to the two schools at the start: having more students says nothing by itsel
 
 ## Practice
 
-Each exercise comes with what you need to remember and some hints to get started. Try it yourself first, look at the hints if you get stuck, and open the solution last to compare.
+**A question to start with.** What total converts each frequency to a relative frequency?
 
 :::exercise
 Suppose the numbers of children in 25 families have the frequency table: values $1, 2, 3, 4$ with frequencies $7, 12, 5, 1$. Build the relative frequency table.

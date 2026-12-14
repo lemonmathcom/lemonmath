@@ -182,10 +182,10 @@ So both diagonals must be $150$ cm, and a frame measuring $152$ cm and $146$ cm 
 :::
 
 :::warning Common mistakes
-- **Two right angles are enough.** Wrong: a quadrilateral with two right angles is a rectangle. Why it is wrong: a right trapezium has two right angles but not four. Right: we need three right angles, or a parallelogram with one right angle.
-- **Using the diagonal test for any quadrilateral.** Wrong: a quadrilateral with equal diagonals is a rectangle. Why it is wrong: an isosceles trapezium has equal diagonals but is not a rectangle. Right: it must be a parallelogram with equal diagonals.
-- **Saying that the diagonals are perpendicular.** Wrong: the diagonals of a rectangle are perpendicular. Why it is wrong: in a rectangle with unequal sides the diagonals are equal and bisect each other, but they are not perpendicular. Right: they are perpendicular only when the two adjacent sides of the rectangle are equal.
-- **Mixing up which side the median is half of.** Wrong: in triangle $ABC$ right-angled at $A$, $AM=\dfrac{AB}{2}$ ($M$ the midpoint of $BC$). Why it is wrong: this median equals half of the hypotenuse. Right: $AM=\dfrac{BC}{2}$.
+- **Two right angles are enough.** **Incorrect** a quadrilateral with two right angles is a rectangle. **Why?** a right trapezium has two right angles but not four. **Correction** We need three right angles, or a parallelogram with one right angle.
+- **Using the diagonal test for any quadrilateral.** **Incorrect** a quadrilateral with equal diagonals is a rectangle. **Why?** An isosceles trapezium has equal diagonals but is not a rectangle. **Correction** It must be a parallelogram with equal diagonals.
+- **Saying that the diagonals are perpendicular.** **Incorrect** the diagonals of a rectangle are perpendicular. **Why?** In a rectangle with unequal sides the diagonals are equal and bisect each other, but they are not perpendicular. **Correction** They are perpendicular only when the two adjacent sides of the rectangle are equal.
+- **Mixing up which side the median is half of.** **Incorrect** in triangle $ABC$ right-angled at $A$, $AM=\dfrac{AB}{2}$ ($M$ the midpoint of $BC$). **Why?** This median equals half of the hypotenuse. **Correction** $AM=\dfrac{BC}{2}$.
 :::
 
 **Connections.** Rectangles use the properties of parallelograms, isosceles trapeziums and Pythagoras' theorem. The property of the median of a right triangle links the geometry of quadrilaterals with that of triangles. In the next lesson we study rhombuses and squares, other special parallelograms.
@@ -214,7 +214,7 @@ So both diagonals must be $150$ cm, and a frame measuring $152$ cm and $146$ cm 
 
 ## Practice
 
-Each exercise has the knowledge you need and the steps. Try it yourself first, then open the solution.
+**A question to start with.** What kind of triangles does a diagonal form in a rectangle?
 
 :::exercise
 The rectangle $ABCD$ has $AB=15$ cm and $BC=8$ cm. Find $AC$, $OA$ (where $O$ is the intersection of the diagonals) and the perimeter.

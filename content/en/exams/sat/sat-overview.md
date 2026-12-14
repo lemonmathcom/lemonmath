@@ -14,6 +14,8 @@ type: guide
 
 You are thinking about taking the SAT, and you have heard that the Math section is digital and in English. The first questions are usually: what will I face, and how should I prepare? The SAT is an admission test run by College Board and accepted by universities in the United States and many other countries. Since 2024 it has been fully digital: you take it on a laptop or tablet in an app called Bluebook. The good news for students who learn maths in Vietnam is that the maths itself is rarely harder than grade 10. What is new is the language, the pace and the style of the questions. So let us look at exactly what to expect.
 
+Read one SAT Math problem. Circle the phrase that says what to find and restate it in your own words. If the maths is familiar, focus your practice on the wording.
+
 ## The structure of the Math section
 
 | Feature | Digital SAT Math |
@@ -26,7 +28,7 @@ You are thinking about taking the SAT, and you have heard that the Math section 
 | Reference sheet | Common geometry formulas are available in the app |
 | Score | 200–800 for Math |
 
-Beyond the numbers in the table, two details shape your strategy.
+Two details shape your strategy beyond the numbers in the table.
 
 **The test is adaptive by stage.** Everyone gets a first module with a mix of easy, medium and hard questions. How you do on it decides whether your second module is the harder or the easier version. A high score is only possible through the harder second module. That is why accuracy in module 1 is worth more than speed.
 

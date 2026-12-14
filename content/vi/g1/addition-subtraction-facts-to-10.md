@@ -96,9 +96,9 @@ Vậy có $4$ con thỏ ở ngoài sân.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Lấy số bé trừ số lớn.** Sai: từ ba số $3$, $4$, $7$ viết $3-4=7$. Vì sao sai: không thể bớt $4$ khỏi $3$. Đúng: $7-4=3$.
-- **Viết số lớn nhất sai chỗ.** Sai: $3+7=4$. Vì sao sai: số lớn nhất phải là kết quả của phép cộng. Đúng: $3+4=7$.
-- **Bỏ sót phép tính.** Sai: từ ba số chỉ viết hai phép tính. Vì sao sai: còn thiếu phép đổi chỗ. Đúng: có đủ bốn phép tính.
+- **Lấy số bé trừ số lớn.** **Dòng sai** từ ba số $3$, $4$, $7$ viết $3-4=7$. **Vì sao?** Không thể bớt $4$ khỏi $3$. **Sửa lại** $7-4=3$.
+- **Viết số lớn nhất sai chỗ.** **Dòng sai** $3+7=4$. **Vì sao?** Số lớn nhất phải là kết quả của phép cộng. **Sửa lại** $3+4=7$.
+- **Bỏ sót phép tính.** **Dòng sai** từ ba số chỉ viết hai phép tính. **Vì sao?** Còn thiếu phép đổi chỗ. **Sửa lại** Có đủ bốn phép tính.
 
 Nhiều bạn mới học cũng gặp những lỗi này. Em nhớ một điều: số lớn nhất luôn là kết quả của phép cộng.
 :::
@@ -126,7 +126,7 @@ Quay lại câu hỏi của Lan: ngoài phép cộng đã viết, Lan còn viế
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức và gợi ý để em bắt đầu. Em cứ tự làm trước. Nếu sai cũng không sao, em xem lời giải rồi thử lại.
+**Gợi ý cho bài đầu.** Tách hai vật khỏi nhóm năm vật thì còn nhóm nào?
 
 :::exercise
 Biết $2+3=5$. Tính $5-2$.

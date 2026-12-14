@@ -124,6 +124,8 @@ So the conclusion is C, answer **C**.
 
 ## Similar exercises
 
+**A question to start with.** Is the prediction within the observed range of inputs?
+
 :::exercise
 For a set of data with $10\le x\le40$, the regression line of $y$ on $x$ is $y=2.4x+15$ and $r=0.92$.
 a) Estimate $y$ when $x=10$.

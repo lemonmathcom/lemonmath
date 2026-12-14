@@ -98,9 +98,9 @@ So the number after $69\,999$ is $70\,000$, and the number before $40\,000$ is $
 :::
 
 :::warning Mistakes to watch out for
-- **Dropping a zero when reading.** Wrong: reading $30\,502$ as "thirty thousand, five hundred and twenty". Why it is wrong: that is $30\,520$. Right: "thirty thousand, five hundred and two".
-- **Comparing when the numbers of digits differ.** Wrong: $9\,999>10\,000$ because $9>1$. Why it is wrong: $10\,000$ has more digits. Right: $9\,999<10\,000$.
-- **Mixing up a digit and its value.** Wrong: the digit $6$ in $46\,280$ has value $6$. Why it is wrong: the $6$ is in the thousands place. Right: its value is $6\,000$.
+- **Dropping a zero when reading.** **Incorrect** reading $30\,502$ as "thirty thousand, five hundred and twenty". **Why?** That is $30\,520$. **Correction** "thirty thousand, five hundred and two".
+- **Comparing when the numbers of digits differ.** **Incorrect** $9\,999>10\,000$ because $9>1$. **Why?** $10\,000$ has more digits. **Correction** $9\,999<10\,000$.
+- **Mixing up a digit and its value.** **Incorrect** the digit $6$ in $46\,280$ has value $6$. **Why?** The $6$ is in the thousands place. **Correction** Its value is $6\,000$.
 Don't worry if these slips look familiar. Each time you read or compare a number, ask yourself: which place is this digit in?
 :::
 
@@ -127,7 +127,7 @@ Back to the question at the start: once you know which place each digit is in, y
 
 ## Practice
 
-Each exercise comes with the idea you need and a hint to get started. Try it yourself first, open the hint if you are stuck, and look at the solution last.
+**A question to start with.** How many thousands remain when you set aside the last three digits?
 
 :::exercise
 Read the number $41\,305$.

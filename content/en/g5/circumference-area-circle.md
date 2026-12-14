@@ -143,9 +143,9 @@ So the area is about $1.13\ \text{m}^2$.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to multiply by $2$ when finding the circumference from the radius.** Wrong: a radius of $5$ m gives circumference $5\times3.14=15.7$ m. Why it is wrong: $5$ m is the radius, and the diameter is $5\times2=10$ m. Right: $5\times2\times3.14=31.4$ m.
-- **Using the diameter to find the area.** Wrong: a diameter of $8$ dm gives $S=8\times8\times3.14=200.96\ \text{dm}^2$. Why it is wrong: the area formula uses the radius. Right: $4\times4\times3.14=50.24\ \text{dm}^2$.
-- **Writing the unit of area without the square.** Wrong: $S=78.5$ cm. Why it is wrong: area is measured in square units. Right: $78.5\ \text{cm}^2$.
+- **Forgetting to multiply by $2$ when finding the circumference from the radius.** **Incorrect** a radius of $5$ m gives circumference $5\times3.14=15.7$ m. **Why?** $5$ m is the radius, and the diameter is $5\times2=10$ m. **Correction** $5\times2\times3.14=31.4$ m.
+- **Using the diameter to find the area.** **Incorrect** a diameter of $8$ dm gives $S=8\times8\times3.14=200.96\ \text{dm}^2$. **Why?** The area formula uses the radius. **Correction** $4\times4\times3.14=50.24\ \text{dm}^2$.
+- **Writing the unit of area without the square.** **Incorrect** $S=78.5$ cm. **Why?** Area is measured in square units. **Correction** $78.5\ \text{cm}^2$.
 :::
 
 ## Key terms
@@ -172,7 +172,7 @@ So the area is about $1.13\ \text{m}^2$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many radii make up a diameter?
 
 :::exercise
 Find the missing numbers:

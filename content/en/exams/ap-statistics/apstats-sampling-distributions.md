@@ -118,6 +118,8 @@ So $z=\dfrac{53-50}{2}=1.5$ and $P(\bar x>53)=P(Z>1.5)\approx0.0668$.
 
 ## Similar exercises
 
+**A question to start with.** How many standard deviations from the mean are the endpoints?
+
 :::exercise
 Scores on a test are approximately normal with mean $70$ and standard deviation $8$. Between which two scores do about the middle $68\%$ of the scores lie?
 

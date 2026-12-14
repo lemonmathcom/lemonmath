@@ -14,6 +14,8 @@ If your preferred university accepts several assessment results, start with the 
 
 **Sources checked on 4 December 2026.** The table gives the source year and distinguishes maths timings from whole-test timings. Select an assessment to open its guide, underlying sources and original Lemonmath exercises.
 
+Make a row for each course you are considering. Record the university, admissions route and year. Mark gaps to check against the university’s official notice.
+
 ## Assessment comparison
 
 | Assessment | Organiser | Timing and format | Source year |

@@ -188,9 +188,9 @@ So the $5.6$ m strip is too short and the $5.7$ m strip is enough.
 :::
 
 :::warning Common mistakes
-- **Thinking every square root is irrational.** Wrong: "$\sqrt{16}$ is irrational". Why it is wrong: $\sqrt{16}=4$ is an integer. Right: $\sqrt{16}$ is rational, while $\sqrt{17}$ is irrational.
-- **Forgetting to reverse the inequality when taking opposites.** Wrong: "$\sqrt7>2.6$, so $-\sqrt7>-2.6$". Why it is wrong: taking opposites reverses the order. Right: $-\sqrt7<-2.6$.
-- **Writing $\pi=3.14$.** Wrong: "$\pi=3.14$". Why it is wrong: $\pi$ is irrational, and $3.14$ is only an approximation. Right: $\pi\approx3.14$.
+- **Thinking every square root is irrational.** **Incorrect** "$\sqrt{16}$ is irrational". **Why?** $\sqrt{16}=4$ is an integer. **Correction** $\sqrt{16}$ is rational, while $\sqrt{17}$ is irrational.
+- **Forgetting to reverse the inequality when taking opposites.** **Incorrect** "$\sqrt7>2.6$, so $-\sqrt7>-2.6$". **Why?** Taking opposites reverses the order. **Correction** $-\sqrt7<-2.6$.
+- **Writing $\pi=3.14$.** **Incorrect** "$\pi=3.14$". **Why?** $\pi$ is irrational, and $3.14$ is only an approximation. **Correction** $\pi\approx3.14$.
 :::
 
 **Connections.** This lesson builds on the rational numbers and principal square roots you already know, and gathers them into one set $\mathbb{R}$ big enough that every point on the number line has a number. Back to the board: its side is $\sqrt2$ m, an irrational number, lying between $1.414$ and $1.415$ on the real number line. From here you will use real numbers for rounding, for absolute values and for solving equations.
@@ -220,7 +220,7 @@ So the $5.6$ m strip is too short and the $5.7$ m strip is enough.
 
 ## Practice
 
-Each exercise comes with what you need and hints; open the solution after trying.
+**A question to start with.** Is the object to the left an element or a set?
 
 :::exercise
 Fill in the blank with $\in$, $\notin$ or $\subset$:

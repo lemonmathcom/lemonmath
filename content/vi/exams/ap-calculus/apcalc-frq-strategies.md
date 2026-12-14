@@ -14,6 +14,8 @@ type: guide
 
 Bạn đã bao giờ làm đúng toán mà vẫn bị trừ điểm chưa? Ở phần tự luận AP Calculus, chuyện đó xảy ra thường xuyên. Phần này chiếm một nửa điểm: sáu câu, mỗi câu chín điểm. Khác với trắc nghiệm, mỗi điểm ở đây gắn với một điều bạn viết ra giấy. Nhiều bạn hiểu giải tích nhưng mất điểm vì cách trình bày, và cách khắc phục khá cụ thể: biết người chấm tìm gì, rồi tập viết đúng điều đó. Mọi điều trong bài đều lấy từ hướng dẫn làm bài và hướng dẫn chấm công bố trên AP Central. Bạn nên tự đọc hướng dẫn chấm của vài câu gần đây để thấy tận mắt.
 
+Che lời giải của bạn, chỉ để lộ kết luận về cực đại. Nếu người chấm hỏi “Dựa vào đâu?”, bạn sẽ chỉ vào dòng nào trong bài làm?
+
 ## Phần tự luận diễn ra thế nào
 
 - **Part A:** 2 câu trong 30 phút, bắt buộc có máy tính vẽ đồ thị. Nhớ để máy ở **chế độ radian**.

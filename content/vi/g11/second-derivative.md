@@ -17,7 +17,7 @@ Giả sử một vật chuyển động thẳng, sau $t$ giây ở cách gốc $
 |---|---|---|---|---|---|
 | $v(t)$ (m/s) | $12$ | $0$ | $-1{,}5$ | $0$ | $12$ |
 
-Vận tốc giảm từ $12$ xuống $-1{,}5$ rồi lại tăng lên $12$. Vậy bản thân vận tốc cũng thay đổi, và ta muốn một đại lượng đo **tốc độ thay đổi của vận tốc**, để biết vận tốc nhỏ nhất ở thời điểm nào. Đại lượng đó là đạo hàm của đạo hàm.
+Vận tốc của vật giảm từ $12$ xuống $-1{,}5$ rồi tăng ngược lại lên $12$. Bản thân vận tốc cũng thay đổi, và bạn cần một đại lượng đo **tốc độ thay đổi của vận tốc** để biết thời điểm nào vận tốc đạt giá trị nhỏ nhất. Đại lượng đó chính là đạo hàm của đạo hàm.
 
 ## Khám phá: đạo hàm của đạo hàm
 
@@ -137,10 +137,10 @@ Vậy vận tốc nhỏ nhất bằng $-1{,}5$ m/s tại $t=1{,}5$ giây, lúc g
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhầm đạo hàm cấp hai với bình phương đạo hàm.** Sai: $(e^{2x})''=\left((e^{2x})'\right)^2=4e^{4x}$. Lí do sai: $y''$ là đạo hàm của $y'$, không phải bình phương của $y'$. Đúng: $(e^{2x})''=\left(2e^{2x}\right)'=4e^{2x}$.
-- **Quên quy tắc ở lần đạo hàm thứ hai.** Sai: $(xe^x)'=(x+1)e^x$ nên $(xe^x)''=1\cdot e^x=e^x$. Lí do sai: $(x+1)e^x$ vẫn là tích, phải dùng quy tắc tích lần nữa. Đúng: $(xe^x)''=(x+2)e^x$.
-- **Nhầm gia tốc dương với nhanh dần.** Sai: $a>0$ thì chuyển động nhanh dần. Lí do sai: phải xét dấu của $v$; với $v<0$ và $a>0$ thì tốc độ $|v|$ giảm. Đúng: nhanh dần khi $v$ và $a$ cùng dấu; chậm dần khi trái dấu.
-- **Nhầm $f''(x_0)=0$ với $f'(x_0)=0$.** Sai: $f''(x_0)=0$ thì tiếp tuyến nằm ngang. Lí do sai: tiếp tuyến nằm ngang khi $f'(x_0)=0$. Đúng: $f''(x_0)=0$ chỉ cho biết tốc độ thay đổi của $f'$ bằng $0$ tại điểm đó.
+- **Nhầm đạo hàm cấp hai với bình phương đạo hàm.** **Dòng sai** $(e^{2x})''=\left((e^{2x})'\right)^2=4e^{4x}$. **Vì sao?** $y''$ là đạo hàm của $y'$, không phải bình phương của $y'$. **Sửa lại** $(e^{2x})''=\left(2e^{2x}\right)'=4e^{2x}$.
+- **Quên quy tắc ở lần đạo hàm thứ hai.** **Dòng sai** $(xe^x)'=(x+1)e^x$ nên $(xe^x)''=1\cdot e^x=e^x$. **Vì sao?** $(x+1)e^x$ vẫn là tích, phải dùng quy tắc tích lần nữa. **Sửa lại** $(xe^x)''=(x+2)e^x$.
+- **Nhầm gia tốc dương với nhanh dần.** **Dòng sai** $a>0$ thì chuyển động nhanh dần. **Vì sao?** Phải xét dấu của $v$; với $v<0$ và $a>0$ thì tốc độ $|v|$ giảm. **Sửa lại** Nhanh dần khi $v$ và $a$ cùng dấu; chậm dần khi trái dấu.
+- **Nhầm $f''(x_0)=0$ với $f'(x_0)=0$.** **Dòng sai** $f''(x_0)=0$ thì tiếp tuyến nằm ngang. **Vì sao?** Tiếp tuyến nằm ngang khi $f'(x_0)=0$. **Sửa lại** $f''(x_0)=0$ chỉ cho biết tốc độ thay đổi của $f'$ bằng $0$ tại điểm đó.
 :::
 
 **Kết nối.** Đạo hàm cấp hai dựa trên [định nghĩa đạo hàm](lesson:derivative-definition) và các [quy tắc tính đạo hàm](lesson:differentiation-rules): ta chỉ lấy đạo hàm hai lần liên tiếp. Chúng cho phép ta tính gia tốc từ quãng đường. Trong thực tế, đạo hàm cấp hai đo xem tốc độ thay đổi đang tăng lên hay chậm lại, như doanh thu vẫn tăng nhưng tăng chậm dần.
@@ -170,7 +170,7 @@ Vậy vận tốc nhỏ nhất bằng $-1{,}5$ m/s tại $t=1{,}5$ giây, lúc g
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Sau lần lấy đạo hàm đầu tiên, còn những số hạng nào?
 
 :::exercise
 Tính đạo hàm cấp hai:

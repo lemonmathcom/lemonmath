@@ -188,6 +188,8 @@ So the volume of air in the tent is about $31.7$ m³ (write $31.7$).
 
 The exercises go from easy to hard, and each one states its exam format. Draw the figure before you calculate, and ask yourself where the right-angled triangle is.
 
+**A question to start with.** Which two base edges meet at right angles?
+
 :::exercise Multiple choice
 The right prism $ABC.A'B'C'$ has a base that is a right-angled triangle at $A$, with $AB=3$, $AC=4$ and $AA'=5$. The volume of the prism is
 

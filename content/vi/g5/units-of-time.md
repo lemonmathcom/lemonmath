@@ -11,7 +11,7 @@ minutes: 20
 - Giải bài toán có lời văn về thời gian.
 :::
 
-Em xem một bộ phim dài $1$ giờ $45$ phút. Phim bắt đầu chiếu lúc $19$ giờ $30$ phút. Hỏi phim kết thúc lúc mấy giờ?
+Bộ phim dài $1$ giờ $45$ phút và bắt đầu chiếu lúc $19$ giờ $30$ phút. Phim kết thúc lúc mấy giờ?
 
 Em không thể cộng như số thập phân, vì $60$ phút mới bằng $1$ giờ. Bài này giúp em cộng, trừ thời gian không bị nhầm.
 
@@ -137,9 +137,9 @@ $$7\text{ giờ }40\text{ phút}+4\text{ giờ }45\text{ phút}=11\text{ giờ }
 :::
 
 :::warning Những lỗi em hay gặp
-- **Coi $1$ giờ là $100$ phút.** Sai: $2$ giờ $15$ phút $=215$ phút. Vì sao sai: $1$ giờ là $60$ phút chứ không phải $100$ phút. Đúng: $2\times60+15=135$ phút.
-- **Không đổi $60$ phút thành $1$ giờ.** Sai: $3$ giờ $40$ phút $+$ $2$ giờ $35$ phút $=5$ giờ $75$ phút. Vì sao sai: $75$ phút nhiều hơn $1$ giờ. Đúng: $5$ giờ $75$ phút $=6$ giờ $15$ phút.
-- **Trừ ngược số phút.** Sai: $5$ giờ $20$ phút $-$ $2$ giờ $45$ phút $=3$ giờ $25$ phút (lấy $45-20$). Vì sao sai: số bị trừ phải lớn hơn, nên cần đổi $1$ giờ thành $60$ phút. Đúng: $2$ giờ $35$ phút.
+- **Coi $1$ giờ là $100$ phút.** **Dòng sai** $2$ giờ $15$ phút $=215$ phút. **Vì sao?** $1$ giờ là $60$ phút chứ không phải $100$ phút. **Sửa lại** $2\times60+15=135$ phút.
+- **Không đổi $60$ phút thành $1$ giờ.** **Dòng sai** $3$ giờ $40$ phút $+$ $2$ giờ $35$ phút $=5$ giờ $75$ phút. **Vì sao?** $75$ phút nhiều hơn $1$ giờ. **Sửa lại** $5$ giờ $75$ phút $=6$ giờ $15$ phút.
+- **Trừ ngược số phút.** **Dòng sai** $5$ giờ $20$ phút $-$ $2$ giờ $45$ phút $=3$ giờ $25$ phút (lấy $45-20$). **Vì sao?** Số bị trừ phải lớn hơn, nên cần đổi $1$ giờ thành $60$ phút. **Sửa lại** $2$ giờ $35$ phút.
 :::
 
 ## Thuật ngữ
@@ -167,7 +167,7 @@ $$7\text{ giờ }40\text{ phút}+4\text{ giờ }45\text{ phút}=11\text{ giờ }
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mỗi giờ có bao nhiêu phút?
 
 :::exercise
 Số?

@@ -93,8 +93,8 @@ $$12:4=3\ \text{(lần)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Trừ thay vì chia.** Sai: dây đỏ $24$ m, dây xanh $6$ m, dây đỏ dài gấp $24-6=18$ lần. Vì sao sai: $18$ cho biết dây đỏ dài hơn bao nhiêu mét, không phải gấp mấy lần. Đúng: $24:6=4$ lần.
-- **Lấy số bé chia cho số lớn.** Sai: $12$ gấp mấy lần $3$: $3:12$. Vì sao sai: phải lấy số lớn chia cho số bé. Đúng: $12:3=4$.
+- **Trừ thay vì chia.** **Dòng sai** dây đỏ $24$ m, dây xanh $6$ m, dây đỏ dài gấp $24-6=18$ lần. **Vì sao?** $18$ cho biết dây đỏ dài hơn bao nhiêu mét, không phải gấp mấy lần. **Sửa lại** $24:6=4$ lần.
+- **Lấy số bé chia cho số lớn.** **Dòng sai** $12$ gấp mấy lần $3$: $3:12$. **Vì sao?** Phải lấy số lớn chia cho số bé. **Sửa lại** $12:3=4$.
 - **Quên viết "lần" trong đáp số.** Sai: "Đáp số: $4$". Đúng: "Đáp số: $4$ lần".
 :::
 
@@ -121,7 +121,7 @@ $$12:4=3\ \text{(lần)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Xếp mười tám đồ vật thành từng nhóm sáu, em được mấy nhóm?
 
 :::exercise
 $18$ gấp mấy lần $6$?

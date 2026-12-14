@@ -78,8 +78,8 @@ So Ha has more labels.
 
 :::warning Mistakes to watch out for
 - **Comparing the ones first.** This is an easy slip to make. Wrong: $19>21$ because $9>1$. Why it is wrong: you must compare the tens first, and $1$ ten is less than $2$ tens. Right: $19<21$.
-- **Thinking a big digit makes a big number.** Wrong: $38>41$ because it has the digit $8$. Why it is wrong: $3$ tens are less than $4$ tens, however big the digit $8$ looks. Right: $38<41$.
-- **Opening the sign the wrong way.** Wrong: $42<35$. Why it is wrong: the mouth must open towards the greater number, and $42$ is greater than $35$. Right: $42>35$.
+- **Thinking a big digit makes a big number.** **Incorrect** $38>41$ because it has the digit $8$. **Why?** $3$ tens are less than $4$ tens, however big the digit $8$ looks. **Correction** $38<41$.
+- **Opening the sign the wrong way.** **Incorrect** $42<35$. **Why?** The mouth must open towards the greater number, and $42$ is greater than $35$. **Correction** $42>35$.
 :::
 
 ## Key terms
@@ -106,7 +106,7 @@ Back to the opening question: Nam has more marbles, because Nam has more tens. T
 
 ## Practice
 
-Each exercise has the key idea and a hint to get you started. Try it yourself first, look at the hint if you are stuck, and open the solution last. Going slowly is fine.
+**A question to start with.** Which number has more tens?
 
 :::exercise
 Write $>$, $<$ or $=$: $45 \;\square\; 38$.

@@ -10,7 +10,7 @@ minutes: 15
 - Sắp xếp các số có ba chữ số từ bé đến lớn và từ lớn đến bé.
 :::
 
-Trường A có $428$ học sinh. Trường B có $482$ học sinh. Trường nào đông học sinh hơn?
+Trường A có $428$ học sinh. Trường B có $482$ học sinh. Trường nào có số lượng học sinh đông hơn?
 
 Em đã biết viết số có ba chữ số thành tổng các trăm, chục và đơn vị. Nhờ vậy, so sánh hai số như thế cũng không khó: ta chỉ cần biết nhìn vào đâu trước. Em sẽ thấy vì sao phải bắt đầu từ hàng trăm.
 
@@ -85,9 +85,9 @@ Vậy thứ tự từ bé đến lớn là $235, 253, 325$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **So sánh hàng đơn vị trước.** Sai: "$349>351$ vì $9>1$". Vì sao sai: ta luôn bắt đầu từ hàng trăm. Hàng trăm $3$ và $3$ bằng nhau, nên xét tiếp hàng chục: $4<5$. Đúng: $349<351$.
-- **Quên so sánh hàng tiếp theo khi hàng trước bằng nhau.** Sai: "$352=358$ vì cùng $35$". Vì sao sai: hai hàng đầu giống nhau, nhưng hàng đơn vị thì khác: $2<8$. Đúng: $352<358$.
-- **Quay sai đầu nhọn của dấu.** Sai: $476>534$. Vì sao sai: số đứng trước là số bé hơn, mà đầu nhọn phải quay về số bé hơn. Đúng: $476<534$.
+- **So sánh hàng đơn vị trước.** **Dòng sai** "$349>351$ vì $9>1$". **Vì sao?** Ta luôn bắt đầu từ hàng trăm. Hàng trăm $3$ và $3$ bằng nhau, nên xét tiếp hàng chục: $4<5$. **Sửa lại** $349<351$.
+- **Quên so sánh hàng tiếp theo khi hàng trước bằng nhau.** **Dòng sai** "$352=358$ vì cùng $35$". **Vì sao?** Hai hàng đầu giống nhau, nhưng hàng đơn vị thì khác: $2<8$. **Sửa lại** $352<358$.
+- **Quay sai đầu nhọn của dấu.** **Dòng sai** $476>534$. **Vì sao?** Số đứng trước là số bé hơn, mà đầu nhọn phải quay về số bé hơn. **Sửa lại** $476<534$.
 :::
 
 ## Thuật ngữ
@@ -112,7 +112,7 @@ Quay lại câu hỏi đầu bài: trường nào đông học sinh hơn? Chỉ 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý cách bắt đầu. Em cứ tự làm trước. Làm chưa đúng cũng không sao, vì như thế em biết chỗ nào cần xem lại. Xong rồi hãy bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai số đầu có cùng chữ số hàng trăm không?
 
 :::exercise
 Điền dấu $>$, $<$ hoặc $=$.

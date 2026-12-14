@@ -149,6 +149,8 @@ If an answer looks wrong, check these five places first; most slips hide there.
 
 ## Similar exercises
 
+**A question to start with.** Which operation would you undo first to recover the input?
+
 :::exercise
 Find the inverse of $f(x)=5x-3$ and check it with one value.
 

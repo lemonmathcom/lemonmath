@@ -149,6 +149,8 @@ Before you settle on an answer, ask yourself: a percentage of which quantity, an
 
 ## Similar exercises
 
+**A question to start with.** Which price is used to calculate the tax?
+
 :::exercise
 A pair of shoes costs $80$ dollars. It is on sale for $30\%$ off, and then a $10\%$ sales tax is added to the sale price. What is the final cost?
 

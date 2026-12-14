@@ -126,6 +126,8 @@ Tại $x=5$: $\displaystyle\sum\frac1n$, chuỗi điều hoà, phân kì. Tại 
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Số mũ ở mẫu của từng chuỗi là bao nhiêu?
+
 :::exercise Trắc nghiệm
 Chuỗi nào phân kì?
 A. $\displaystyle\sum_{n=1}^\infty\frac{1}{n^2}$

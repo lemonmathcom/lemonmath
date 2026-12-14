@@ -124,9 +124,9 @@ Answer: book 48.
 :::
 
 :::warning Mistakes to watch out for
-- **Thinking that moving down 1 square adds 1.** Wrong: the square just below 23 is 24. Why it is wrong: each row has 10 numbers, so moving down 1 row adds 10. Right: the square just below 23 is 33.
-- **Getting confused at the end of a row.** Wrong: the number after 50 is 41. Why it is wrong: 41 is the first number of the same row and comes before 50. Right: the number after 50 is 51, at the start of the row below.
-- **Mixing up the number before and the number after.** Wrong: the number before 45 is 46. Why it is wrong: the number before is on the left and is 1 less. Right: the number before 45 is 44.
+- **Thinking that moving down 1 square adds 1.** **Incorrect** the square just below 23 is 24. **Why?** Each row has 10 numbers, so moving down 1 row adds 10. **Correction** The square just below 23 is 33.
+- **Getting confused at the end of a row.** **Incorrect** the number after 50 is 41. **Why?** 41 is the first number of the same row and comes before 50. **Correction** The number after 50 is 51, at the start of the row below.
+- **Mixing up the number before and the number after.** **Incorrect** the number before 45 is 46. **Why?** The number before is on the left and is 1 less. **Correction** The number before 45 is 44.
 :::
 
 ## Key terms
@@ -154,7 +154,7 @@ Answer: book 48.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How much do you add at each step?
 
 :::exercise
 Fill in the missing numbers.

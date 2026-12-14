@@ -130,8 +130,8 @@ Answer: $2\,700\,000$ dong.
 **Connection.** You have used the operations and the perimeter formula from earlier lessons. A three-step problem is just three one-step problems joined together, and the answer to one step is given information for the next.
 
 :::warning Mistakes to watch out for
-- **Missing a step.** Wrong: in Lan's mother's problem, the change is $150\,000-84\,000=66\,000$ dong. Why it is wrong: the cost of the bottle of water, $12\,000$ dong, was forgotten. Right: $150\,000-96\,000=54\,000$ dong.
-- **Misunderstanding "twice as many".** Wrong: sold twice as much in the afternoon as in the morning, so $125+2=127$ kg. Why it is wrong: twice as many means multiply by $2$, not add $2$. Right: $125\times2=250$ kg.
+- **Missing a step.** **Incorrect** in Lan's mother's problem, the change is $150\,000-84\,000=66\,000$ dong. **Why?** The cost of the bottle of water, $12\,000$ dong, was forgotten. **Correction** $150\,000-96\,000=54\,000$ dong.
+- **Misunderstanding "twice as many".** **Incorrect** sold twice as much in the afternoon as in the morning, so $125+2=127$ kg. **Why?** Twice as many means multiply by $2$, not add $2$. **Correction** $125\times2=250$ kg.
 - **Forgetting the unit in the answer.** Wrong: "Answer: $225$". Right: "Answer: $225$ kg of rice".
 :::
 
@@ -158,7 +158,7 @@ Answer: $2\,700\,000$ dong.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which day’s output does the question give directly?
 
 :::exercise
 A workshop (made-up numbers) makes $1\,250$ shirts on the first day, twice as many on the second day as on the first day, and $300$ fewer on the third day than on the second day. How many shirts does the workshop make in the three days altogether?

@@ -117,9 +117,9 @@ The triangular plot $ABC$ has $AB=12$ m, $AC=18$ m and $BC=20$ m. The path $AD$ 
 :::
 
 :::warning Mistakes to watch out for
-- **Writing the ratio upside down.** Wrong: $\dfrac{DB}{DC}=\dfrac{AC}{AB}$. Why it is wrong: with $AB=6$ and $AC=9$ it would give $DB>DC$, but $AB<AC$ must give $DB<DC$. Right: $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
-- **Comparing one segment with the whole side $BC$.** Wrong: $\dfrac{DB}{BC}=\dfrac{AB}{AC}$. Why it is wrong: this compares $DB$ with $BC=DB+DC$, not with $DC$. Right: $\dfrac{DB}{BC}=\dfrac{AB}{AB+AC}$.
-- **Assuming $D$ is the midpoint of $BC$.** Wrong: "$AD$ is a bisector, so $DB=DC$". Why it is wrong: this holds only when $AB=AC$. Right: $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
+- **Writing the ratio upside down.** **Incorrect** $\dfrac{DB}{DC}=\dfrac{AC}{AB}$. **Why?** With $AB=6$ and $AC=9$ it would give $DB>DC$, but $AB<AC$ must give $DB<DC$. **Correction** $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
+- **Comparing one segment with the whole side $BC$.** **Incorrect** $\dfrac{DB}{BC}=\dfrac{AB}{AC}$. **Why?** This compares $DB$ with $BC=DB+DC$, not with $DC$. **Correction** $\dfrac{DB}{BC}=\dfrac{AB}{AB+AC}$.
+- **Assuming $D$ is the midpoint of $BC$.** **Incorrect** "$AD$ is a bisector, so $DB=DC$". **Why?** This holds only when $AB=AC$. **Correction** $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
 :::
 
 **Connections.** This lesson builds on angle bisectors, areas of triangles and the intercept theorem. It prepares the lesson on [similar triangles](lesson:similar-triangles), where ratios of corresponding lengths become the main tool.
@@ -148,7 +148,7 @@ The triangular plot $ABC$ has $AB=12$ m, $AC=18$ m and $BC=20$ m. The path $AD$ 
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which adjacent sides correspond to the two parts of the opposite side?
 
 :::exercise
 In triangle $ABC$, $AB=4$ and $AC=6$. The bisector $AD$ ($D$ on $BC$) has $DB=2$. Find $DC$.

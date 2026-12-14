@@ -160,10 +160,10 @@ Miệng ly có bán kính $\sqrt{16}=4$ cm. Vì $1$ cm³ $=1$ ml nên ly chứa 
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên dấu giá trị tuyệt đối.** Sai: diện tích giới hạn bởi $y=x^2-2x$, $Ox$, $x=0$, $x=3$ là $\displaystyle\int_0^3(x^2-2x)\,dx=0$. Lí do sai: phần dưới trục hoành cho tích phân âm. Đúng: tách tại $x=2$, được $\dfrac83$.
-- **Trừ ngược hai hàm mà không lấy trị tuyệt đối.** Sai: $\displaystyle\int_{-1}^2\big(x^2-(x+2)\big)\,dx=-\frac92$ là diện tích. Lí do sai: diện tích không thể âm. Đúng: lấy hàm nằm trên trừ hàm nằm dưới, được $\dfrac92$.
-- **Quên bình phương hoặc quên $\pi$.** Sai: thể tích khối cầu là $\pi\displaystyle\int_{-3}^3\sqrt{9-x^2}\,dx$. Lí do sai: thiết diện là hình tròn, diện tích $\pi r^2=\pi f^2(x)$. Đúng: $\pi\displaystyle\int_{-3}^3(9-x^2)\,dx=36\pi$.
-- **Lấy sai cận.** Sai: tính diện tích giữa $y=x^2$ và $y=x+2$ trên $[0; 2]$. Lí do sai: hình phẳng kéo dài từ giao điểm $x=-1$. Đúng: cận là $-1$ và $2$.
+- **Quên dấu giá trị tuyệt đối.** **Dòng sai** diện tích giới hạn bởi $y=x^2-2x$, $Ox$, $x=0$, $x=3$ là $\displaystyle\int_0^3(x^2-2x)\,dx=0$. **Vì sao?** Phần dưới trục hoành cho tích phân âm. **Sửa lại** Tách tại $x=2$, được $\dfrac83$.
+- **Trừ ngược hai hàm mà không lấy trị tuyệt đối.** **Dòng sai** $\displaystyle\int_{-1}^2\big(x^2-(x+2)\big)\,dx=-\frac92$ là diện tích. **Vì sao?** Diện tích không thể âm. **Sửa lại** Lấy hàm nằm trên trừ hàm nằm dưới, được $\dfrac92$.
+- **Quên bình phương hoặc quên $\pi$.** **Dòng sai** thể tích khối cầu là $\pi\displaystyle\int_{-3}^3\sqrt{9-x^2}\,dx$. **Vì sao?** Thiết diện là hình tròn, diện tích $\pi r^2=\pi f^2(x)$. **Sửa lại** $\pi\displaystyle\int_{-3}^3(9-x^2)\,dx=36\pi$.
+- **Lấy sai cận.** **Dòng sai** tính diện tích giữa $y=x^2$ và $y=x+2$ trên $[0; 2]$. **Vì sao?** Hình phẳng kéo dài từ giao điểm $x=-1$. **Sửa lại** Cận là $-1$ và $2$.
 Cả bốn lỗi này đều tránh được nếu bạn phác nhanh đồ thị trước khi tính.
 :::
 
@@ -191,7 +191,7 @@ Quay lại chiếc cổng ở đầu bài: một tích phân đủ cho ta diện
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải. Làm sai một lần cũng không sao, vì chính chỗ sai cho ta biết cần xem lại điều gì.
+**Gợi ý cho bài đầu.** Đồ thị nằm phía nào của trục hoành?
 
 :::exercise
 Tính diện tích hình phẳng giới hạn bởi đồ thị $y=x^2+1$, trục hoành và hai đường thẳng $x=0$, $x=3$.

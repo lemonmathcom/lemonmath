@@ -190,10 +190,10 @@ So the angles of the frame are $65^\circ$, $115^\circ$, $65^\circ$, $115^\circ$ 
 :::
 
 :::warning Common mistakes
-- **One pair of equal opposite sides is enough.** Wrong: a quadrilateral with two equal opposite sides is a parallelogram. Why it is wrong: an isosceles trapezium has equal legs but is not a parallelogram. Right: the two opposite sides must be both parallel and equal.
-- **Confusing adjacent angles with opposite angles.** Wrong: two adjacent angles of a parallelogram are equal. Why it is wrong: adjacent angles are co-interior angles of parallel lines, so they add up to $180^\circ$. Right: $\angle A+\angle B=180^\circ$ and $\angle A=\angle C$.
-- **Saying that the diagonals are equal.** Wrong: in a parallelogram the two diagonals are equal. Why it is wrong: the diagonals only bisect each other; they are equal when the parallelogram is a rectangle. Right: $OA=OC$ and $OB=OD$.
-- **The diagonal test is not complete.** Wrong: a quadrilateral whose diagonals meet is a parallelogram. Why it is wrong: the diagonals of every convex quadrilateral meet. Right: they must meet at the midpoint of each.
+- **One pair of equal opposite sides is enough.** **Incorrect** a quadrilateral with two equal opposite sides is a parallelogram. **Why?** An isosceles trapezium has equal legs but is not a parallelogram. **Correction** The two opposite sides must be both parallel and equal.
+- **Confusing adjacent angles with opposite angles.** **Incorrect** two adjacent angles of a parallelogram are equal. **Why?** Adjacent angles are co-interior angles of parallel lines, so they add up to $180^\circ$. **Correction** $\angle A+\angle B=180^\circ$ and $\angle A=\angle C$.
+- **Saying that the diagonals are equal.** **Incorrect** in a parallelogram the two diagonals are equal. **Why?** The diagonals only bisect each other; they are equal when the parallelogram is a rectangle. **Correction** $OA=OC$ and $OB=OD$.
+- **The diagonal test is not complete.** **Incorrect** a quadrilateral whose diagonals meet is a parallelogram. **Why?** The diagonals of every convex quadrilateral meet. **Correction** They must meet at the midpoint of each.
 :::
 
 **Connections.** Parallelograms use parallel lines and congruent triangles from Year 7. They are the basis for rectangles, rhombuses and squares in the next lessons, which are all special parallelograms. The property that the diagonals bisect each other also appears when we study the midline of a triangle.
@@ -222,7 +222,7 @@ So the angles of the frame are $65^\circ$, $115^\circ$, $65^\circ$, $115^\circ$ 
 
 ## Practice
 
-Each exercise has the knowledge you need and the steps. Try it yourself first, then open the solution.
+**A question to start with.** How do opposite side lengths compare in a parallelogram?
 
 :::exercise
 The parallelogram $ABCD$ has $AB=9$ cm and $AD=5$ cm. Find $CD$, $BC$ and the perimeter.

@@ -121,6 +121,8 @@ Chứng tỏ mệnh đề "$n^2+n+41$ là số nguyên tố với mọi số ngu
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Số phức nào liên hợp với mẫu số?
+
 :::exercise Tính toán dạng đại số
 Tính $(2-i)^2$ và $\dfrac{1}{2-i}$ dưới dạng $a+bi$. [4 marks]
 

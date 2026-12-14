@@ -163,10 +163,10 @@ So $S_{\text{lat}}=240$ cm² and $S_{\text{total}}=340$ cm².
 :::
 
 :::warning Common mistakes
-- **Using the height instead of the slant height.** Wrong: for the tent ($a=4$, $h=1.5$), working out $S_{\text{lat}}=8\cdot1.5=12$ m². Why it is wrong: the formula uses the altitude $SM$ of a lateral face, not the height $SO$ of the pyramid. Right: $d=2.5$, so $S_{\text{lat}}=8\cdot2.5=20$ m².
-- **Forgetting the factor $\dfrac13$ in the volume.** Wrong: $V=4^2\cdot1.5=24$ m³. Why it is wrong: that is the volume of a box with the same base and height. Right: $V=\dfrac13\cdot24=8$ m³.
-- **Thinking the lateral faces are equilateral.** Wrong: a regular triangular pyramid has three equilateral lateral faces. Why it is wrong: the lateral faces are only isosceles; in the first example the lateral edge is $\sqrt{13}\approx3.6$ cm, not the base side $6$ cm. Right: the lateral faces are equal isosceles triangles.
-- **Mixing up the distance $OM$.** Wrong: in a regular triangular pyramid with base side $a$, taking $OM=\dfrac a2$. Why it is wrong: $\dfrac a2$ is $BM$; $O$ is the centroid, so $OM=\dfrac13AM=\dfrac{a\sqrt3}6$. Right: only for a square is $OM=\dfrac a2$.
+- **Using the height instead of the slant height.** **Incorrect** for the tent ($a=4$, $h=1.5$), working out $S_{\text{lat}}=8\cdot1.5=12$ m². **Why?** The formula uses the altitude $SM$ of a lateral face, not the height $SO$ of the pyramid. **Correction** $d=2.5$, so $S_{\text{lat}}=8\cdot2.5=20$ m².
+- **Forgetting the factor $\dfrac13$ in the volume.** **Incorrect** $V=4^2\cdot1.5=24$ m³. **Why?** That is the volume of a box with the same base and height. **Correction** $V=\dfrac13\cdot24=8$ m³.
+- **Thinking the lateral faces are equilateral.** **Incorrect** a regular triangular pyramid has three equilateral lateral faces. **Why?** The lateral faces are only isosceles; in the first example the lateral edge is $\sqrt{13}\approx3.6$ cm, not the base side $6$ cm. **Correction** The lateral faces are equal isosceles triangles.
+- **Mixing up the distance $OM$.** **Incorrect** in a regular triangular pyramid with base side $a$, taking $OM=\dfrac a2$. **Why?** $\dfrac a2$ is $BM$; $O$ is the centroid, so $OM=\dfrac13AM=\dfrac{a\sqrt3}6$. **Correction** Only for a square is $OM=\dfrac a2$.
 :::
 
 **Connections.** This lesson uses Pythagoras' theorem (in the right-angled triangles $SOM$ and $SBM$), the centroid of a triangle, and the areas of a triangle and a square. It prepares for solids in grade 9 (cone and sphere), where we meet the same ideas of "lateral area" and "volume is one third of base times height".
@@ -196,7 +196,7 @@ So $S_{\text{lat}}=240$ cm² and $S_{\text{total}}=340$ cm².
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many sides does the pyramid’s base have in the first statement?
 
 :::exercise
 Is each statement true or false?

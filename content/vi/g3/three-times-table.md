@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép nhân hoặc một phép chia.
 :::
 
-Mai xếp bánh vào hộp. Mỗi hộp có $3$ chiếc bánh. Mai xếp được $5$ hộp. Hỏi Mai có tất cả bao nhiêu chiếc bánh?
+Mai xếp bánh vào hộp, mỗi hộp có $3$ chiếc và bạn ấy xếp được tất cả $5$ hộp. Hỏi Mai có bao nhiêu chiếc bánh?
 
 Em có thể cộng $3+3+3+3+3$. Cách đó đúng, nhưng dài và dễ nhầm khi có nhiều hộp. Bảng nhân $3$ cho em đáp số ngay, không phải cộng lại từng lần.
 
@@ -104,9 +104,9 @@ Vậy xếp được $7$ đĩa cam.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm phép nhân với phép cộng.** Sai: $3\times 4=7$. Vì sao sai: $7$ là kết quả của $3+4$. Đúng: $3\times 4=3+3+3+3=12$.
-- **Nhầm sang dòng bên cạnh.** Sai: $3\times 7=24$. Vì sao sai: $24$ là kết quả của $3\times 8$. Đúng: $3\times 7=21$.
-- **Nhầm phép chia với phép trừ.** Sai: $12:3=9$. Vì sao sai: em đã tính $12-3$. Đúng: $12:3=4$, vì $3\times 4=12$.
+- **Nhầm phép nhân với phép cộng.** **Dòng sai** $3\times 4=7$. **Vì sao?** $7$ là kết quả của $3+4$. **Sửa lại** $3\times 4=3+3+3+3=12$.
+- **Nhầm sang dòng bên cạnh.** **Dòng sai** $3\times 7=24$. **Vì sao?** $24$ là kết quả của $3\times 8$. **Sửa lại** $3\times 7=21$.
+- **Nhầm phép chia với phép trừ.** **Dòng sai** $12:3=9$. **Vì sao?** Em đã tính $12-3$. **Sửa lại** $12:3=4$, vì $3\times 4=12$.
 Chỗ này nhiều bạn hay nhầm, nên em cứ yên tâm: kiểm tra lại một lượt là bắt được ngay.
 :::
 
@@ -135,7 +135,7 @@ Quay lại bài toán của Mai: $5$ hộp, mỗi hộp $3$ chiếc bánh, là $
 
 ## Luyện tập
 
-Mỗi bài có kèm phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, chỗ nào vướng thì mới mở lời giải. Làm sai một lần cũng không sao, vì chính chỗ sai giúp em nhớ lâu.
+**Gợi ý cho bài đầu.** Đếm cách ba từ số không, em dừng ở đâu sau năm bước?
 
 :::exercise
 Tính nhẩm: a) $3\times 5$; b) $3\times 8$.

@@ -10,9 +10,9 @@ minutes: 15
 - Dùng cách gói thành nhóm $10$ để đếm một số lượng lớn.
 :::
 
-Mai có $10$ viên bi lẻ. Mai bỏ cả $10$ viên vào một túi. Hỏi $10$ viên bi lẻ đổi được mấy túi bi loại $10$ viên?
+Mai có $10$ viên bi lẻ. Mai bỏ cả $10$ viên vào một túi. $10$ viên bi lẻ đổi được mấy túi bi loại $10$ viên?
 
-Đếm từng viên một thì lâu lắm, nhất là khi có thật nhiều bi. Muốn nhanh hơn, ta gói chúng thành từng nhóm rồi đếm các nhóm. Em xem cách gói đó nhé.
+Đếm từng viên một thì lâu lắm, nhất là khi có thật nhiều bi. Muốn nhanh hơn, ta gói chúng thành từng nhóm rồi đếm các nhóm. Em xem cách gói đó.
 
 ## Cùng khám phá
 
@@ -85,9 +85,9 @@ Vậy cửa hàng có $1$ nghìn quyển vở.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm trăm với chục.** Sai: "$1$ trăm có $10$ đơn vị". Vì sao sai: $10$ đơn vị mới chỉ đủ $1$ chục thôi. Đúng: $1$ trăm có $10$ chục.
-- **Nhầm chục với đơn vị.** Sai: "$1$ chục là $1$ đơn vị". Vì sao sai: $1$ chục là cả một nhóm, trong nhóm có $10$ đơn vị. Đúng: $1$ chục có $10$ đơn vị.
-- **Nhầm nghìn với trăm.** Sai: "$10$ trăm là $1$ trăm". Vì sao sai: $10$ trăm là mười nhóm trăm gộp lại, không phải chỉ một nhóm. Đúng: $10$ trăm là $1$ nghìn.
+- **Nhầm trăm với chục.** **Dòng sai** "$1$ trăm có $10$ đơn vị". **Vì sao?** $10$ đơn vị mới chỉ đủ $1$ chục thôi. **Sửa lại** $1$ trăm có $10$ chục.
+- **Nhầm chục với đơn vị.** **Dòng sai** "$1$ chục là $1$ đơn vị". **Vì sao?** $1$ chục là cả một nhóm, trong nhóm có $10$ đơn vị. **Sửa lại** $1$ chục có $10$ đơn vị.
+- **Nhầm nghìn với trăm.** **Dòng sai** "$10$ trăm là $1$ trăm". **Vì sao?** $10$ trăm là mười nhóm trăm gộp lại, không phải chỉ một nhóm. **Sửa lại** $10$ trăm là $1$ nghìn.
 :::
 
 ## Thuật ngữ
@@ -113,7 +113,7 @@ Quay lại câu hỏi đầu bài: cứ đủ mười viên bi lẻ thì ta gói
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ thử tự làm trước, chưa chắc thì mới mở lời giải ra xem.
+**Gợi ý cho bài đầu.** Mười que tính bó lại được mấy bó một chục?
 
 :::exercise
 Điền số thích hợp.

@@ -22,13 +22,15 @@ The university says it will post samples, solutions and mark schemes, and detail
 
 Review derivatives, conditional probability and coordinate geometry. In written answers, state conditions, name your method and check for extra roots when a transformation can introduce them. In a 90-minute practice session, set a switching time based on a sample you've tried. Follow the section-lock rule to see whether you leave any objective questions unanswered.
 
-Before your first study session, attempt a group of questions from the official sample. Record how many you solved independently, how many you guessed and how much time you spent reading. Choose two things to improve. If you picked the wrong denominator, try two more data questions and underline the group under consideration. If you misread a graph, write down both axes, their units and the relevant interval before calculating.
+### Try this with the first exercise
 
-After the session, take a missed question and write down the first step that led to the error. Test the result a different way: substitute your solution into the original equation, estimate the size of your answer or test a boundary value. Two days later, solve the same question from a blank page. At the end of the week, use a fresh set to measure correct answers and time. Keep your tracking method consistent so you can tell what improved.
+Leave a line before you square both sides of the equation with the square root. Use it to state when both sides are non-negative. Put each candidate back in the original equation. Does any value work only in the squared equation?
 
-Use one line in your error log for each mistake. Include the topic, what you did, the corrected reasoning and one action to try next time. At the next session, allow a short period to revisit earlier material before attempting a new topic. When you can explain both your method and your check without reopening the solution, move on to a question with different data or conditions.
+Sketch the plot and trace the sides included in the stated length. If you traced the entire boundary, read the description again. Pick a width within the permitted interval and calculate the length left for the other side. Does the area formula you wrote give the same result? Remember to check both ends of the interval when comparing possible areas.
 
-Set a timer before you practise and note the point at which you first get stuck. After each question, choose one thing to improve: reading the question, selecting a method or carrying out the calculation. For example, if your equation was right but the percentage was wrong, try again with different numbers and estimate the result before using a calculator. Two days later, solve the missed question from a blank page and compare your reasoning with your first attempt.
+Keep a short record of a question you guessed. On the left, copy the last line you could defend. On the right, write the question you needed to ask at that point. If you were unsure what to calculate, underline the words that settled it. If the setup was sound, check the arithmetic that followed.
+
+Two days later, put the old working out of sight and try the question again with a timer. Compare your attempts at the first line where they differ. Can you explain why you changed that step? Try the same check on an unfamiliar question before you move on.
 
 ## Practice with worked solutions
 

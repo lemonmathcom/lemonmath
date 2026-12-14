@@ -87,9 +87,9 @@ So the second plate has $5$ sweets.
 :::
 
 :::warning Mistakes to watch out for
-- **Parts that do not make the whole.** Wrong: $6$ is made of $4$ and $3$. Why it is wrong: put $4$ and $3$ together and you get seven, not six. Right: $6$ is made of $4$ and $2$.
-- **Forgetting that swapping still works.** Wrong: thinking $7$ is made of $3$ and $4$ but not of $4$ and $3$. Why it is wrong: swapping the parts does not change the whole. Right: both are correct.
-- **Counting the number you already know.** Wrong: $6$ is made of $2$ and $5$ because you count "two, three, four, five, six". Why it is wrong: you counted the $2$ as well. Right: count on after $2$ to get $4$ numbers.
+- **Parts that do not make the whole.** **Incorrect** $6$ is made of $4$ and $3$. **Why?** Put $4$ and $3$ together and you get seven, not six. **Correction** $6$ is made of $4$ and $2$.
+- **Forgetting that swapping still works.** **Incorrect** thinking $7$ is made of $3$ and $4$ but not of $4$ and $3$. **Why?** Swapping the parts does not change the whole. **Correction** Both are correct.
+- **Counting the number you already know.** **Incorrect** $6$ is made of $2$ and $5$ because you count "two, three, four, five, six". **Why?** You counted the $2$ as well. **Correction** Count on after $2$ to get $4$ numbers.
 Many children slip up here, so do not worry if you do too. Go slowly and point to each marble as you count.
 :::
 
@@ -114,7 +114,7 @@ Do you remember Lan's question? One hand holds the part you know, the other hold
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to start you off. Try it yourself first, then open the solution. If the answer does not come at once, do not worry. Take it one step at a time.
+**A question to start with.** Hold up three fingers and fold one down. How many are still up?
 
 :::exercise
 $3$ is made of $1$ and $\square$. Find the missing number.

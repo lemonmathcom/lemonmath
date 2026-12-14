@@ -13,7 +13,7 @@ minutes: 30
 
 Nhìn lên mặt đồng hồ lúc $3$ giờ, hai kim tạo thành một hình quen thuộc như góc của trang vở. Lúc $6$ giờ, hai kim duỗi thẳng thành một đường thẳng. Lúc $1$ giờ, hai kim khép lại hẹp như mũi kéo. Ba hình ấy đều là **góc**, chỉ khác nhau ở độ "mở".
 
-Câu hỏi của bài này: làm sao đo được độ mở ấy bằng một con số, để nói chính xác góc này lớn hơn góc kia bao nhiêu? Câu trả lời là số đo góc, tính bằng độ.
+Câu hỏi đặt ra là làm sao đo được độ mở ấy bằng một con số, để nói chính xác góc này lớn hơn góc kia bao nhiêu? Câu trả lời chính là số đo góc, tính bằng độ.
 
 ## Góc
 
@@ -196,10 +196,10 @@ Vậy lúc $2$ giờ, $3$ giờ, $4$ giờ, góc giữa hai kim lần lượt l�
 :::
 
 :::warning Những chỗ hay nhầm
-- **Viết đỉnh không ở giữa.** Sai: góc có đỉnh $O$, hai cạnh $Ox$, $Oy$ viết là $\widehat{Oxy}$. Vì sao sai: trong tên ba chữ, chữ ở giữa là đỉnh. Đúng: $\widehat{xOy}$.
-- **Đọc nhầm thang trên thước đo góc.** Sai: góc nhọn mà đọc ra $115^\circ$. Vì sao sai: phải đọc trên thang có vạch $0$ nằm ở cạnh thứ nhất. Đúng: đọc trên cùng thang, được $65^\circ$.
-- **Cho rằng góc gần $90^\circ$ là góc vuông.** Sai: góc $89^\circ$ là góc vuông. Vì sao sai: góc vuông có số đo đúng bằng $90^\circ$. Đúng: $89^\circ$ là góc nhọn.
-- **Nghĩ cạnh dài hơn thì góc lớn hơn.** Sai: vẽ hai cạnh dài ra thì góc to lên. Vì sao sai: cạnh của góc là tia, kéo dài mãi; số đo góc chỉ phụ thuộc độ mở giữa hai cạnh. Đúng: góc không đổi dù vẽ cạnh dài hay ngắn.
+- **Viết đỉnh không ở giữa.** **Dòng sai** góc có đỉnh $O$, hai cạnh $Ox$, $Oy$ viết là $\widehat{Oxy}$. **Vì sao?** Trong tên ba chữ, chữ ở giữa là đỉnh. **Sửa lại** $\widehat{xOy}$.
+- **Đọc nhầm thang trên thước đo góc.** **Dòng sai** góc nhọn mà đọc ra $115^\circ$. **Vì sao?** Phải đọc trên thang có vạch $0$ nằm ở cạnh thứ nhất. **Sửa lại** Đọc trên cùng thang, được $65^\circ$.
+- **Cho rằng góc gần $90^\circ$ là góc vuông.** **Dòng sai** góc $89^\circ$ là góc vuông. **Vì sao?** Góc vuông có số đo đúng bằng $90^\circ$. **Sửa lại** $89^\circ$ là góc nhọn.
+- **Nghĩ cạnh dài hơn thì góc lớn hơn.** **Dòng sai** vẽ hai cạnh dài ra thì góc to lên. **Vì sao?** Cạnh của góc là tia, kéo dài mãi; số đo góc chỉ phụ thuộc độ mở giữa hai cạnh. **Sửa lại** Góc không đổi dù vẽ cạnh dài hay ngắn.
 :::
 
 ## Thuật ngữ
@@ -229,7 +229,7 @@ Hai kim đồng hồ ở đầu bài giờ đã có số đo: $90^\circ$ lúc $3
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Chữ cái nào ở giữa tên góc?
 
 :::exercise
 Cho góc $\widehat{ABC}$. Cho biết đỉnh và các cạnh của góc.

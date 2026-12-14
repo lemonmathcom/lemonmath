@@ -122,6 +122,8 @@ So the residual is $1.6$ cm and the model underestimates the height, answer **B*
 
 ## Similar exercises
 
+**A question to start with.** How many multiplications take you from the first term to the target?
+
 :::exercise
 A geometric sequence has $g_1=2$ and common ratio $r=-3$. Find $g_5$.
 

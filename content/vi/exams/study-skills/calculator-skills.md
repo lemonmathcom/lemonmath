@@ -14,6 +14,8 @@ type: guide
 
 Gần như kì thi Toán nào bây giờ cũng cho dùng máy tính, và dùng khéo thì bạn vừa nhanh hơn vừa đỡ sai. Nhưng máy chỉ trả lời đúng câu bạn gõ vào. Vì vậy điều cần học là biết **gõ gì**, biết **khi nào** bấm máy nhanh hơn suy nghĩ, và biết **cách** dùng máy để kiểm tra phần mình đã làm tay.
 
+Tính cùng một biểu thức có ngoặc trên giấy và trên máy. Nếu hai kết quả khác nhau, so từng dấu ngoặc trên màn hình với dòng đã viết.
+
 ## Mỗi kì thi cho phép gì
 
 | Kì thi | Máy tính |

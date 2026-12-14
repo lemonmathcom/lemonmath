@@ -136,10 +136,10 @@ Vậy một giá trị rất lớn làm số trung bình tăng khoảng $1{,}7$ 
 **Kết nối.** Các công thức ở bài này dựa trên giá trị đại diện và tần số tích luỹ của bài trước, và lấy ý tưởng từ cách tìm số trung bình, trung vị, tứ phân vị và mốt ở lớp 10. Số trung bình cho biết "tâm" của dữ liệu theo nghĩa tổng, trung vị chia mẫu làm đôi, mốt chỉ vùng đông nhất. Khi cần biết dữ liệu trải rộng đến đâu, ta dùng thêm các số đo độ phân tán, tiếp nối các số đặc trưng đo xu thế trung tâm này.
 
 :::warning Những sai lầm thường gặp
-- **Quên nhân với tần số khi tính số trung bình.** Sai: $\bar{x}=\dfrac{5+15+25+35+45}{5}=25$. Vì sao sai: cách này coi mỗi nhóm có cùng số bạn. Đúng: $\bar{x}=\dfrac{6\cdot5+14\cdot15+12\cdot25+6\cdot35+2\cdot45}{40}=21$.
-- **Cho rằng nhóm chứa trung vị là nhóm có tần số lớn nhất.** Sai: với tần số $15, 3, 3, 3, 16$ ($n=40$), nhóm chứa trung vị là nhóm thứ năm vì nó đông nhất. Vì sao sai: tần số tích luỹ $15, 18, 21$ cho thấy $\dfrac n2=20$ nằm trong nhóm thứ ba. Đúng: nhóm chứa trung vị là nhóm đầu tiên có tần số tích luỹ $\ge\dfrac n2$.
-- **Dùng tần số của nhóm đứng trước thay cho tần số tích luỹ.** Sai: $Q_3=12+\dfrac{37{,}5-18}{14}\cdot3\approx16{,}18$ ở ví dụ lương. Vì sao sai: $18$ chỉ là tần số của nhóm thứ hai, trong khi trước nhóm $[12; 15)$ có $28$ người. Đúng: $C_{p-1}=28$ và $Q_3\approx14{,}04$.
-- **Coi mốt là giá trị đại diện của nhóm đông nhất.** Sai: mốt của thời gian đi học là $15$. Vì sao sai: công thức cho thấy mốt bị kéo về phía nhóm lân cận đông hơn. Đúng: $M_o=18$.
+- **Quên nhân với tần số khi tính số trung bình.** **Dòng sai** $\bar{x}=\dfrac{5+15+25+35+45}{5}=25$. **Vì sao?** Cách này coi mỗi nhóm có cùng số bạn. **Sửa lại** $\bar{x}=\dfrac{6\cdot5+14\cdot15+12\cdot25+6\cdot35+2\cdot45}{40}=21$.
+- **Cho rằng nhóm chứa trung vị là nhóm có tần số lớn nhất.** **Dòng sai** với tần số $15, 3, 3, 3, 16$ ($n=40$), nhóm chứa trung vị là nhóm thứ năm vì nó đông nhất. **Vì sao?** Tần số tích luỹ $15, 18, 21$ cho thấy $\dfrac n2=20$ nằm trong nhóm thứ ba. **Sửa lại** Nhóm chứa trung vị là nhóm đầu tiên có tần số tích luỹ $\ge\dfrac n2$.
+- **Dùng tần số của nhóm đứng trước thay cho tần số tích luỹ.** **Dòng sai** $Q_3=12+\dfrac{37{,}5-18}{14}\cdot3\approx16{,}18$ ở ví dụ lương. **Vì sao?** $18$ chỉ là tần số của nhóm thứ hai, trong khi trước nhóm $[12; 15)$ có $28$ người. **Sửa lại** $C_{p-1}=28$ và $Q_3\approx14{,}04$.
+- **Coi mốt là giá trị đại diện của nhóm đông nhất.** **Dòng sai** mốt của thời gian đi học là $15$. **Vì sao?** Công thức cho thấy mốt bị kéo về phía nhóm lân cận đông hơn. **Sửa lại** $M_o=18$.
 :::
 
 ## Thuật ngữ
@@ -167,7 +167,7 @@ Vậy một giá trị rất lớn làm số trung bình tăng khoảng $1{,}7$ 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mỗi nhóm chiều cao có trung điểm là bao nhiêu?
 
 :::exercise
 Chiều cao của $40$ bạn được ghép nhóm: $[150; 155)$ có $4$, $[155; 160)$ có $10$, $[160; 165)$ có $14$, $[165; 170)$ có $9$, $[170; 175)$ có $3$ bạn. Ước lượng chiều cao trung bình (làm tròn đến hàng phần mười).

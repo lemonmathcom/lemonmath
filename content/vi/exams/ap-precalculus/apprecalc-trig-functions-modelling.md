@@ -134,6 +134,8 @@ Nhớ lại câu hỏi đầu bài: muốn viết sự lặp lại thành công 
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Trên đường tròn đơn vị, tọa độ nào ứng với cosin?
+
 :::exercise
 Tìm toạ độ giao điểm của góc $\dfrac\pi6$ ở vị trí chuẩn với đường tròn bán kính $10$ tâm gốc toạ độ.
 

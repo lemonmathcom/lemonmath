@@ -91,8 +91,8 @@ So Grandma has $9$ birds.
 :::
 
 :::warning Mistakes to watch out for
-- **Counting the first number again.** Wrong: $3+2=6$ because you count "three, four, five, six". Why it is wrong: you counted on $3$ numbers instead of $2$. Right: count on exactly $2$ numbers: four, five. So $3+2=5$.
-- **Putting the equals sign in the wrong place.** Wrong: writing $5=3+2$ and then mixing up how to read it. Why it is wrong: it is easy to mix up the answer and the sum. Right: write the sum first, the answer after the $=$ sign.
+- **Counting the first number again.** **Incorrect** $3+2=6$ because you count "three, four, five, six". **Why?** You counted on $3$ numbers instead of $2$. **Correction** Count on exactly $2$ numbers: four, five. So $3+2=5$.
+- **Putting the equals sign in the wrong place.** **Incorrect** writing $5=3+2$ and then mixing up how to read it. **Why?** It is easy to mix up the answer and the sum. **Correction** Write the sum first, the answer after the $=$ sign.
 - **No unit in a word problem.** Wrong: "Answer: $9$". Right: "Answer: $9$ birds".
 
 Lots of children make the first slip. Remember: do not count the first number again, just count on as many as the second number.
@@ -122,7 +122,7 @@ Back to the question at the start: three marbles and two more marbles make five 
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first. If you get it wrong, that is fine: read the solution and try again.
+**A question to start with.** Starting at two, how many steps do you count on?
 
 :::exercise
 Work out $2+3$.

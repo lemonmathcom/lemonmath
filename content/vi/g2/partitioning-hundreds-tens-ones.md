@@ -10,7 +10,7 @@ minutes: 15
 - Viết đúng khi số có chữ số $0$, ví dụ $305=300+5$.
 :::
 
-Thư viện có $345$ quyển sách. Cô thủ thư xếp sách thành các thùng $100$ quyển, các bó $10$ quyển và các quyển lẻ. Hỏi cô dùng mấy thùng, mấy bó và mấy quyển lẻ?
+Thư viện có $345$ quyển sách. Cô thủ thư xếp sách thành các thùng $100$ quyển, các bó $10$ quyển và các quyển lẻ. Cô dùng mấy thùng, mấy bó và mấy quyển lẻ?
 
 Em đã biết số $345$ có $3$ trăm, $4$ chục và $5$ đơn vị. Nếu viết điều đó thành một phép cộng, nhìn vào là biết số gồm những phần nào, và tính lại cũng dễ hơn.
 
@@ -81,9 +81,9 @@ Vậy cửa hàng có $519$ chiếc bút, và $519=500+10+9$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cộng các chữ số.** Sai: "$453=4+5+3$". Vì sao sai: $4+5+3=12$ chứ không phải $453$. Đúng: $453=400+50+3$.
-- **Quên giá trị của hàng.** Sai: "$345=300+4+5$". Vì sao sai: chữ số $4$ ở hàng chục có giá trị là $40$. Đúng: $345=300+40+5$.
-- **Viết sai khi có chữ số 0.** Sai: "$305=300+50$". Vì sao sai: $305$ có $0$ chục, nên không có phần chục. Còn $5$ là $5$ đơn vị. Đúng: $305=300+5$.
+- **Cộng các chữ số.** **Dòng sai** "$453=4+5+3$". **Vì sao?** $4+5+3=12$ chứ không phải $453$. **Sửa lại** $453=400+50+3$.
+- **Quên giá trị của hàng.** **Dòng sai** "$345=300+4+5$". **Vì sao?** Chữ số $4$ ở hàng chục có giá trị là $40$. **Sửa lại** $345=300+40+5$.
+- **Viết sai khi có chữ số 0.** **Dòng sai** "$305=300+50$". **Vì sao?** $305$ có $0$ chục, nên không có phần chục. Còn $5$ là $5$ đơn vị. **Sửa lại** $305=300+5$.
 :::
 
 ## Thuật ngữ
@@ -109,7 +109,7 @@ Quay lại câu hỏi đầu bài: số sách của thư viện viết được 
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ thử tự làm trước, chưa chắc thì mới mở lời giải ra xem.
+**Gợi ý cho bài đầu.** Chữ số bên trái của số đầu tiên chỉ mấy trăm?
 
 :::exercise
 Viết thành tổng các trăm, chục, đơn vị.

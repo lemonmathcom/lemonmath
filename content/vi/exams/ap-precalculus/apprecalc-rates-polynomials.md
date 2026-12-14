@@ -148,6 +148,8 @@ Vậy mô hình bậc hai khớp hoàn toàn với dữ liệu, chọn đáp án
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Hai đầu đoạn cách nhau bao xa?
+
 :::exercise
 Tính tốc độ thay đổi trung bình của $g(x)=\sqrt x$ trên $[4,9]$.
 

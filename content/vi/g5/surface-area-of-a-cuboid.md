@@ -10,7 +10,7 @@ minutes: 15
 - Chọn đúng những mặt cần tính trong một tình huống thực tế.
 :::
 
-Một hộp quà hình hộp chữ nhật dài $8$ cm, rộng $5$ cm và cao $4$ cm. Minh muốn dán giấy quanh bốn mặt bên, rồi bọc kín cả hộp. Minh cần bao nhiêu xăng-ti-mét vuông giấy cho mỗi việc?
+Hộp quà hình hộp chữ nhật dài $8$ cm, rộng $5$ cm, cao $4$ cm. Cần bao nhiêu xăng-ti-mét vuông giấy để dán bốn mặt bên và bọc kín cả hộp?
 
 ## Cùng khám phá
 
@@ -131,7 +131,7 @@ Câu hỏi đầu bài hỏi Minh cần bao nhiêu giấy cho mỗi việc: dán
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa vội xem lời giải. Sai một chút cũng không sao, vì sửa được chỗ sai thì em nhớ lâu hơn.
+**Gợi ý cho bài đầu.** Trải các mặt bên thành một dải, chiều dài dải bằng chu vi của hình nào?
 
 :::exercise
 Hình hộp dài $11$ cm, rộng $4$ cm, cao $6$ cm. Tính diện tích xung quanh.

@@ -11,7 +11,7 @@ minutes: 25
 - Solve word problems of these two types and check the answers.
 :::
 
-An and Binh have $24$ marbles altogether. An has $\dfrac{1}{3}$ as many marbles as Binh. How many marbles does each friend have?
+An and Binh have $24$ marbles in total, and An has $\dfrac{1}{3}$ as many marbles as Binh. How many marbles does each friend have?
 
 The question gives the sum and the ratio of two numbers. This lesson teaches you to use a bar model to find each number, then to do the same when you know the difference and the ratio.
 
@@ -97,8 +97,8 @@ So there are $16$ boys and $20$ girls.
 :::
 
 :::warning Mistakes to watch out for
-- **Dividing the sum by the number of parts of one number.** Wrong: the sum is $24$, the ratio is $\dfrac{1}{3}$, and one part is $24\div3=8$. Why it is wrong: the total number of equal parts is $1+3=4$, not $3$. Right: $24\div4=6$.
-- **Forgetting to multiply by the number of parts.** Wrong: the sum is $80$, the ratio is $\dfrac{3}{5}$, and the smaller number is $10$. Why it is wrong: the smaller number has $3$ parts, each of value $10$. Right: the smaller number is $10\times3=30$.
+- **Dividing the sum by the number of parts of one number.** **Incorrect** the sum is $24$, the ratio is $\dfrac{1}{3}$, and one part is $24\div3=8$. **Why?** The total number of equal parts is $1+3=4$, not $3$. **Correction** $24\div4=6$.
+- **Forgetting to multiply by the number of parts.** **Incorrect** the sum is $80$, the ratio is $\dfrac{3}{5}$, and the smaller number is $10$. **Why?** The smaller number has $3$ parts, each of value $10$. **Correction** The smaller number is $10\times3=30$.
 :::
 
 ## Finding two numbers from their difference and ratio
@@ -176,7 +176,7 @@ So the child is $7$ years old and the father is $35$ years old.
 :::
 
 :::warning Mistakes to watch out for
-- **Using the total number of parts in a difference problem.** Wrong: the difference is $12$, the ratio is $\dfrac{3}{5}$, and one part is $12\div(3+5)=1.5$. Why it is wrong: the difference matches the difference in the number of parts, $5-3=2$, not the total number of parts. Right: $12\div2=6$.
+- **Using the total number of parts in a difference problem.** **Incorrect** the difference is $12$, the ratio is $\dfrac{3}{5}$, and one part is $12\div(3+5)=1.5$. **Why?** The difference matches the difference in the number of parts, $5-3=2$, not the total number of parts. **Correction** $12\div2=6$.
 :::
 
 ## Key terms
@@ -204,7 +204,7 @@ So the child is $7$ years old and the father is $35$ years old.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many equal parts in the ratio represent the total?
 
 :::exercise
 The sum of two numbers is $56$. The ratio of the two numbers is $\dfrac{3}{4}$. Find the two numbers.

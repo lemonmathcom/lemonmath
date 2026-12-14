@@ -14,6 +14,8 @@ minutes: 50
 
 Unit 5 is one of the most heavily weighted units of AB, and its ideas return in almost every free-response question that shows a graph or a table of $f'$. The calculations are usually short. What the exam really tests is reasoning: "Because $f'$ changes from negative to positive at $x=2$" earns a point; "because $f'(2)=0$" does not. So we train both the mathematics and the sentences. Much of the mathematics will be familiar from curve sketching at school; what is new is that AP wants the reasons in words.
 
+Sketch a curve with a horizontal tangent. Draw another that keeps rising through the point of contact. How does the sign of the derivative on either side compare in your two sketches?
+
 ## Two existence theorems
 
 :::theorem Mean Value Theorem (MVT)

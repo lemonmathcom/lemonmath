@@ -105,11 +105,11 @@ Vậy giá niêm yết là $200$ nghìn đồng và $700$ nghìn đồng. Kiểm
 :::
 
 :::warning Lỗi hay gặp
-- **Không đặt điều kiện cho ẩn.** Sai: gọi vận tốc là $x$ mà không ghi $x>0$. Vì sao sai: không có điều kiện thì không biết loại nghiệm nào. Đúng: ghi điều kiện ngay sau khi chọn ẩn, ví dụ $x>0$ hoặc $x>y>0$.
-- **Quên đổi đơn vị.** Sai: viết $\dfrac{120}x-\dfrac{120}{x+10}=24$ khi vận tốc tính bằng km/h. Vì sao sai: $24$ là phút, còn thời gian trong phương trình tính bằng giờ. Đúng: đổi $24$ phút $=0{,}4$ giờ.
-- **Không loại nghiệm.** Sai: kết luận "vận tốc là $50$ hoặc $-60$ km/h". Vì sao sai: vận tốc không âm. Đúng: đối chiếu điều kiện và loại $x=-60$.
-- **Nhầm quan hệ phần trăm.** Sai: giảm $20\%$ rồi tăng $20\%$ thì giá trở lại như cũ. Vì sao sai: hai lần phần trăm tính trên hai giá khác nhau, ví dụ $100\to80\to96$. Đúng: nhân các hệ số $0{,}8\cdot1{,}2=0{,}96$.
-- **Trung bình cộng vận tốc.** Sai: nửa đường đầu đi $40$ km/h, nửa đường sau $60$ km/h nên vận tốc trung bình là $50$ km/h. Vì sao sai: thời gian đi hai nửa khác nhau. Đúng: vận tốc trung bình bằng tổng quãng đường chia tổng thời gian.
+- **Không đặt điều kiện cho ẩn.** **Dòng sai** gọi vận tốc là $x$ mà không ghi $x>0$. **Vì sao?** Không có điều kiện thì không biết loại nghiệm nào. **Sửa lại** Ghi điều kiện ngay sau khi chọn ẩn, ví dụ $x>0$ hoặc $x>y>0$.
+- **Quên đổi đơn vị.** **Dòng sai** viết $\dfrac{120}x-\dfrac{120}{x+10}=24$ khi vận tốc tính bằng km/h. **Vì sao?** $24$ là phút, còn thời gian trong phương trình tính bằng giờ. **Sửa lại** Đổi $24$ phút $=0{,}4$ giờ.
+- **Không loại nghiệm.** **Dòng sai** kết luận "vận tốc là $50$ hoặc $-60$ km/h". **Vì sao?** Vận tốc không âm. **Sửa lại** Đối chiếu điều kiện và loại $x=-60$.
+- **Nhầm quan hệ phần trăm.** **Dòng sai** giảm $20\%$ rồi tăng $20\%$ thì giá trở lại như cũ. **Vì sao?** Hai lần phần trăm tính trên hai giá khác nhau, ví dụ $100\to80\to96$. **Sửa lại** Nhân các hệ số $0{,}8\cdot1{,}2=0{,}96$.
+- **Trung bình cộng vận tốc.** **Dòng sai** nửa đường đầu đi $40$ km/h, nửa đường sau $60$ km/h nên vận tốc trung bình là $50$ km/h. **Vì sao?** Thời gian đi hai nửa khác nhau. **Sửa lại** Vận tốc trung bình bằng tổng quãng đường chia tổng thời gian.
 :::
 
 **Kết nối.** Bài này dùng phương trình bậc hai và công thức nghiệm, hệ phương trình bậc nhất hai ẩn, tỉ lệ phần trăm và công thức $s=vt$. Cách lập phương trình ở đây sẽ dùng lại khi giải các bài toán có hàm số và hình học.
@@ -139,7 +139,7 @@ Vậy giá niêm yết là $200$ nghìn đồng và $700$ nghìn đồng. Kiểm
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý bước đầu. Hãy tự làm trước rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Nửa chu vi cho biết tổng của hai kích thước nào?
 
 :::exercise
 Giả sử một sân hình chữ nhật có chu vi $56$ m và chiều dài hơn chiều rộng $4$ m. Tính các kích thước của sân.

@@ -108,9 +108,9 @@ So there are $8$ groups.
 :::
 
 :::warning Mistakes to watch out for
-- **Taking one group too few.** Wrong: $9\times6=45$. Why it is wrong: $45$ is $9\times5$, so you have only $5$ groups. Right: $9\times6=45+9=54$.
-- **Adding instead of multiplying.** Wrong: $9\times3=12$. Why it is wrong: $9+3$ is an addition, but $9\times3$ means $3$ groups of $9$. Right: $9\times3=27$.
-- **Dividing wrongly.** Wrong: $81\div9=8$. Why it is wrong: $9\times8=72$, not $81$. Right: $9\times9=81$, so $81\div9=9$.
+- **Taking one group too few.** **Incorrect** $9\times6=45$. **Why?** $45$ is $9\times5$, so you have only $5$ groups. **Correction** $9\times6=45+9=54$.
+- **Adding instead of multiplying.** **Incorrect** $9\times3=12$. **Why?** $9+3$ is an addition, but $9\times3$ means $3$ groups of $9$. **Correction** $9\times3=27$.
+- **Dividing wrongly.** **Incorrect** $81\div9=8$. **Why?** $9\times8=72$, not $81$. **Correction** $9\times9=81$, so $81\div9=9$.
 - **Forgetting the unit.** Wrong: "Answer: $8$". Right: "Answer: $8$ groups".
 :::
 
@@ -138,7 +138,7 @@ Back to the opening question: instead of adding box by box, take ten times and s
 
 ## Practice
 
-Each exercise comes with what you need and a hint to get started. Try it yourself first. If you get stuck, read the hint, and only then open the solution to compare.
+**A question to start with.** How much do you add to two nines to get three nines?
 
 :::exercise
 Work out:

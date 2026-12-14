@@ -10,11 +10,11 @@ type: guide
 - Luyện phần Toán trắc nghiệm bắt buộc theo chủ đề.
 :::
 
-Bài thi đánh giá của Bộ Công an phục vụ một số phương thức tuyển sinh vào các học viện, trường Công an nhân dân. Cả bốn mã bài năm 2026 có phần Toán bắt buộc. Khi lập kế hoạch ôn, kiểm tra điều kiện sơ tuyển và xem ngành bạn quan tâm nhận mã nào.
+Bài thi đánh giá của Bộ Công an phục vụ tuyển sinh vào các học viện và trường Công an nhân dân. Cả bốn mã bài năm 2026 đều có phần Toán bắt buộc. Bạn hãy kiểm tra điều kiện sơ tuyển và xác định mã ngành trước khi lập kế hoạch ôn tập.
 
 ## Cấu trúc và cách dùng kết quả
 
-Thông báo năm 2026 nêu tổng thời gian 180 phút, hình thức thi viết. Tự luận bắt buộc là Ngữ văn. Phần trắc nghiệm bắt buộc gồm Toán học, Lịch sử và Ngôn ngữ Anh. Mỗi mã có một môn trắc nghiệm tự chọn.
+Thông báo năm 2026 quy định thời gian làm bài 180 phút theo hình thức tự luận kết hợp trắc nghiệm. Ngữ văn là môn tự luận bắt buộc. Phần trắc nghiệm gồm Toán học, Lịch sử, Ngôn ngữ Anh và một môn tự chọn tùy theo mã bài.
 
 | Mã | Môn tự chọn |
 | --- | --- |
@@ -29,11 +29,15 @@ Tra điều kiện sơ tuyển, mã bài và cách kết hợp kết quả qua t
 
 Ôn hàm số, phần trăm, xác suất và hình học tọa độ theo từng nhóm. Trong bài có ngữ cảnh, hãy ghi đại lượng cần tìm kèm đơn vị rồi mới lập phương trình. Thử nhẩm độ lớn trước khi khoanh. Khi đã quen phần Toán, luyện một nhóm câu nhiều môn để tập chuyển cách đọc và giữ tiến độ, rồi ghi lại phần cần thêm thời gian.
 
-Trước buổi đầu, làm một nhóm câu trong đề tham khảo. Ghi số câu tự giải đúng, số câu khoanh đoán và thời gian đọc đề. Chọn hai chỗ cần sửa trước. Chẳng hạn, nếu sai vì chọn nhầm mẫu số, hãy luyện thêm hai bài có bảng số liệu và gạch chân nhóm đang được xét. Nếu sai vì đọc nhầm đồ thị, ghi trục, đơn vị và khoảng cần quan sát trước khi tính.
+### Thử với bài đầu tiên
 
-Sau một buổi luyện, chọn một câu sai và viết ra bước đầu tiên dẫn đến lỗi. Kiểm tra lại kết quả bằng phép thử khác: thay nghiệm vào phương trình, ước lượng độ lớn hoặc tìm một trường hợp biên. Sau hai ngày, giải lại từ trang trắng. Cuối tuần, dùng bộ câu mới để đo tiến bộ theo số câu đúng và số phút. Giữ cùng cách thống kê giữa các buổi để biết mình tiến bộ ở khâu nào.
+Gạch dưới cụm “trên giá mới” trong bài đổi giá. Vẽ hai mũi tên, một đi từ giá ban đầu tới giá sau khi tăng, một đi từ đó tới giá cuối. Ghi số tiền làm mốc dưới từng mũi tên. Nếu hai mốc giống nhau, bạn đã tính lần giảm theo giá nào?
 
-Đặt hẹn giờ trước khi luyện và ghi lại thời điểm bạn bắt đầu bí. Sau mỗi câu, đánh dấu một trong ba việc cần sửa: đọc đề, chọn cách giải hoặc tính toán. Ví dụ, nếu bạn có phương trình đúng nhưng tính nhầm phần trăm, hãy làm lại với số khác và ước lượng kết quả trước khi bấm máy. Sau hai ngày, làm lại câu sai từ trang trắng rồi so sánh với lần đầu.
+Thử giải bài hai khoảng cách bằng nhau bằng hình vẽ trước. Đánh dấu trung điểm của đoạn nối hai điểm cố định. Điểm cần tìm phải nằm trên đường nào? Dùng kết quả đó để kiểm tra phương trình khoảng cách của bạn.
+
+Với một câu đã khoanh đoán, viết riêng điều bạn biết chắc và điều còn phải thử. Đặt đồng hồ khi làm lại. Nếu dừng ở bước đọc đề, gạch dưới đúng từ quyết định cách giải. Nếu đã lập đúng phép tính, giữ lại dòng đó và dò phép tính tiếp theo.
+
+Sau hai ngày, che bài cũ rồi làm lại. Đặt hai bản nháp cạnh nhau. Ở dòng đầu tiên khác nhau, bạn giải thích được vì sao mình đổi cách làm không?
 
 ## Luyện tập có lời giải
 

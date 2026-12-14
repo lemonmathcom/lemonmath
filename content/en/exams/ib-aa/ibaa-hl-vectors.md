@@ -92,6 +92,8 @@ Before you move on, try substituting one point back into your equation. A sign s
 
 ## Similar exercises
 
+**A question to start with.** What is the dot product of perpendicular vectors?
+
 :::exercise Perpendicular vectors
 Find $k$ such that $\begin{pmatrix}k\\2\\-1\end{pmatrix}$ and $\begin{pmatrix}3\\k\\4\end{pmatrix}$ are perpendicular. [3 marks]
 

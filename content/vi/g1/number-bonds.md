@@ -10,7 +10,7 @@ minutes: 15
 - Biết đổi chỗ hai phần mà số lớn không đổi.
 :::
 
-Lan có $5$ viên bi. Lan nắm $2$ viên trong tay trái, còn lại cho vào tay phải. Em thử đoán xem tay phải của Lan có mấy viên bi?
+Lan có $5$ viên bi. Lan nắm $2$ viên trong tay trái, còn lại cho vào tay phải. Em hãy đoán xem tay phải của Lan có mấy viên bi?
 
 Em đã biết đếm và so sánh các số đến $10$. Nhưng nếu một phần số bi bị giấu trong tay, em có tìm ra nó không? Khi biết cách tách một số thành hai phần, em tìm được phần bi mà mình không nhìn thấy.
 
@@ -87,9 +87,9 @@ Vậy đĩa thứ hai có $5$ cái kẹo.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Hai phần không đủ cả nhóm.** Sai: $6$ gồm $4$ và $3$. Vì sao sai: ghép $4$ và $3$ lại, em được bảy chứ không phải sáu. Đúng: $6$ gồm $4$ và $2$.
-- **Quên đổi chỗ vẫn đúng.** Sai: nghĩ rằng $7$ gồm $3$ và $4$ thì đúng, còn $7$ gồm $4$ và $3$ thì sai. Vì sao sai: đổi chỗ hai phần thì số lớn vẫn giữ nguyên. Đúng: cả hai cách nói đều đúng.
-- **Đếm cả số đã biết.** Sai: $6$ gồm $2$ và $5$ vì đếm "hai, ba, bốn, năm, sáu". Vì sao sai: em đã đếm luôn cả số $2$. Đúng: đếm tiếp sau số $2$, được $4$ số.
+- **Hai phần không đủ cả nhóm.** **Dòng sai** $6$ gồm $4$ và $3$. **Vì sao?** Ghép $4$ và $3$ lại, em được bảy chứ không phải sáu. **Sửa lại** $6$ gồm $4$ và $2$.
+- **Quên đổi chỗ vẫn đúng.** **Dòng sai** nghĩ rằng $7$ gồm $3$ và $4$ thì đúng, còn $7$ gồm $4$ và $3$ thì sai. **Vì sao?** Đổi chỗ hai phần thì số lớn vẫn giữ nguyên. **Sửa lại** Cả hai cách nói đều đúng.
+- **Đếm cả số đã biết.** **Dòng sai** $6$ gồm $2$ và $5$ vì đếm "hai, ba, bốn, năm, sáu". **Vì sao?** Em đã đếm luôn cả số $2$. **Sửa lại** Đếm tiếp sau số $2$, được $4$ số.
 Chỗ này nhiều bạn hay nhầm, nên đừng lo nếu em cũng vậy. Em đếm thật chậm và chỉ vào từng viên bi là được.
 :::
 
@@ -114,7 +114,7 @@ Em còn nhớ câu hỏi của Lan không? Tay trái giữ phần đã biết, t
 
 ## Luyện tập
 
-Mỗi bài tập có phần kiến thức và một gợi ý để em bắt đầu. Em thử tự làm trước, rồi hãy bấm xem lời giải. Nếu chưa ra ngay cũng đừng lo, em cứ làm từng bước một.
+**Gợi ý cho bài đầu.** Giơ ba ngón tay rồi gập một ngón, còn mấy ngón đang giơ?
 
 :::exercise
 $3$ gồm $1$ và $\square$. Tìm số còn thiếu.

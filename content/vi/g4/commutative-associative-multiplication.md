@@ -11,7 +11,7 @@ minutes: 25
 - Giải bài toán có lời văn bằng cách chọn cách tính thuận tiện.
 :::
 
-Một cửa hàng văn phòng phẩm xếp bút vào hộp: mỗi hộp có $25$ chiếc bút, mỗi thùng có $4$ hộp. Kho của cửa hàng có $7$ thùng như vậy.
+Cửa hàng văn phòng phẩm đóng bút vào hộp với mỗi hộp $25$ chiếc, mỗi thùng $4$ hộp, và kho hàng có tổng cộng $7$ thùng như thế.
 
 Kho có tất cả bao nhiêu chiếc bút? Phép tính $25\times4\times7$ có ba thừa số. Em làm thế nào để tính trong đầu mà không cần đặt tính? Bài này cho em ba "bí quyết" của phép nhân để tính nhanh và không nhầm.
 
@@ -148,9 +148,9 @@ Số tiền phải trả là $5\times200\,000=1\,000\,000$ (đồng).
 :::
 
 :::warning Những lỗi em hay gặp
-- **Dùng tính chất phân phối cho phép nhân.** Sai: $6\times(4\times5)=6\times4+6\times5$. Vì sao sai: tính chất phân phối chỉ dùng khi trong ngoặc là phép cộng; $6\times(4\times5)=120$, còn $6\times4+6\times5=54$. Đúng: $6\times(4\times5)=(6\times4)\times5=120$.
-- **Chỉ nhân số hạng đầu.** Sai: $5\times(2+3)=5\times2+3=13$. Vì sao sai: số $5$ phải nhân với cả hai số hạng. Đúng: $5\times(2+3)=5\times2+5\times3=25$.
-- **Cho rằng phép tính nào cũng đổi chỗ được.** Sai: "$8:2=2:8$" vì phép nhân đổi chỗ được. Vì sao sai: tính chất giao hoán chỉ dành cho phép nhân (và phép cộng); $8:2=4$ nhưng $2:8$ không bằng $4$. Đúng: $8\times2=2\times8=16$.
+- **Dùng tính chất phân phối cho phép nhân.** **Dòng sai** $6\times(4\times5)=6\times4+6\times5$. **Vì sao?** Tính chất phân phối chỉ dùng khi trong ngoặc là phép cộng; $6\times(4\times5)=120$, còn $6\times4+6\times5=54$. **Sửa lại** $6\times(4\times5)=(6\times4)\times5=120$.
+- **Chỉ nhân số hạng đầu.** **Dòng sai** $5\times(2+3)=5\times2+3=13$. **Vì sao?** Số $5$ phải nhân với cả hai số hạng. **Sửa lại** $5\times(2+3)=5\times2+5\times3=25$.
+- **Cho rằng phép tính nào cũng đổi chỗ được.** **Dòng sai** "$8:2=2:8$" vì phép nhân đổi chỗ được. **Vì sao?** Tính chất giao hoán chỉ dành cho phép nhân (và phép cộng); $8:2=4$ nhưng $2:8$ không bằng $4$. **Sửa lại** $8\times2=2\times8=16$.
 :::
 
 ## Thuật ngữ
@@ -176,7 +176,7 @@ Số tiền phải trả là $5\times200\,000=1\,000\,000$ (đồng).
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đổi chỗ hai thừa số thì tích có thay đổi không?
 
 :::exercise
 Số?

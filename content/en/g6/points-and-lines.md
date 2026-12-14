@@ -225,10 +225,10 @@ So there are $10$ lines in all.
 :::
 
 :::warning Common mistakes
-- **Not writing the endpoint first in the name of a ray.** Wrong: calling the ray from $O$ towards $x$ "ray $xO$". Why it is wrong: a ray's name always begins with its endpoint. Right: ray $Ox$.
-- **Thinking any two rays with the same endpoint are opposite.** Wrong: $B$ lies between $A$ and $C$, so $AB$ and $AC$ are opposite rays. Why it is wrong: $AB$ and $AC$ share an endpoint but go the same way, so they coincide. Right: the opposite rays are $BA$ and $BC$.
-- **Counting lines twice.** Wrong: five points, no three collinear, give $5\cdot4=20$ lines. Why it is wrong: each line is counted twice, once from each end. Right: $20:2=10$ lines.
-- **Thinking two lines that do not meet on the page are parallel.** Wrong: the two drawn pieces do not touch, so the lines are parallel. Why it is wrong: lines go on for ever; they may cross off the edge of the page. Right: lines are parallel only if they have no point in common, however far they are extended.
+- **Not writing the endpoint first in the name of a ray.** **Incorrect** calling the ray from $O$ towards $x$ "ray $xO$". **Why?** a ray's name always begins with its endpoint. **Correction** Ray $Ox$.
+- **Thinking any two rays with the same endpoint are opposite.** **Incorrect** $B$ lies between $A$ and $C$, so $AB$ and $AC$ are opposite rays. **Why?** $AB$ and $AC$ share an endpoint but go the same way, so they coincide. **Correction** The opposite rays are $BA$ and $BC$.
+- **Counting lines twice.** **Incorrect** five points, no three collinear, give $5\cdot4=20$ lines. **Why?** Each line is counted twice, once from each end. **Correction** $20:2=10$ lines.
+- **Thinking two lines that do not meet on the page are parallel.** **Incorrect** the two drawn pieces do not touch, so the lines are parallel. **Why?** Lines go on for ever; they may cross off the edge of the page. **Correction** Lines are parallel only if they have no point in common, however far they are extended.
 :::
 
 ## Key terms
@@ -259,7 +259,7 @@ The caretaker in the opening needs only two stakes, because two points fix one a
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How could a ruler help check whether a point lies on the line?
 
 :::exercise
 Draw a line $a$. Mark two points $M$, $N$ on line $a$ and two points $P$, $Q$ not on line $a$. Write these facts using symbols.

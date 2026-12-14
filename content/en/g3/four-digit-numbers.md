@@ -147,9 +147,9 @@ So $3482>3428$.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting the digit $0$ when writing a number.** Wrong: "five thousand and seventy" written as $5700$. Why it is wrong: there are no hundreds, so the hundreds digit is $0$. Right: $5070$.
-- **Comparing from the ones.** Wrong: $4567>4576$ because $7>6$. Why it is wrong: you must compare from the highest place; in the tens $6<7$. Right: $4567<4576$.
-- **Thinking $10\,000$ has four digits.** Wrong: $10\,000$ has four digits. Why it is wrong: $10\,000$ has $5$ digits. Right: $10\,000$ is the smallest five-digit number.
+- **Forgetting the digit $0$ when writing a number.** **Incorrect** "five thousand and seventy" written as $5700$. **Why?** There are no hundreds, so the hundreds digit is $0$. **Correction** $5070$.
+- **Comparing from the ones.** **Incorrect** $4567>4576$ because $7>6$. **Why?** You must compare from the highest place; in the tens $6<7$. **Correction** $4567<4576$.
+- **Thinking $10\,000$ has four digits.** **Incorrect** $10\,000$ has four digits. **Why?** $10\,000$ has $5$ digits. **Correction** $10\,000$ is the smallest five-digit number.
 :::
 
 **Connection.** You already know three-digit numbers. Four-digit numbers, and then $10\,000$, show how the place-value chart grows: ten ones make a ten, ten tens make a hundred, ten hundreds make a thousand. In the next lessons you will round these numbers.
@@ -176,7 +176,7 @@ So $3482>3428$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many thousands do you hear in the first number?
 
 :::exercise
 a) Write the number: seven thousand two hundred and thirty-four.

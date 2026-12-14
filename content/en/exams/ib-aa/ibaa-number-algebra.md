@@ -132,6 +132,8 @@ Do not worry if you fall into a few of these at first. Spend a few seconds check
 
 ## Similar exercises
 
+**A question to start with.** How much do you add to get from one term to the next?
+
 :::exercise Arithmetic sequence
 An arithmetic sequence has first term $7$ and common difference $4$.
 (a) Find $n$ such that $u_n=95$. [2 marks]

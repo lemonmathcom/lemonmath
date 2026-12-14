@@ -128,6 +128,8 @@ The estimate is $9.0\text{ m}^2$, answer **B**. Option A forgets to double the i
 
 ## Similar exercises
 
+**A question to start with.** Which term disappears when you differentiate?
+
 :::exercise
 For $f(x)=4x^3-2x+7$, find $f'(x)$ and $f'(2)$.
 

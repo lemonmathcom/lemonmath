@@ -151,6 +151,8 @@ Trước khi chọn đáp án, hãy dừng một nhịp và dò lại năm chỗ
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Xếp theo thứ tự rồi, hai số nào đứng giữa?
+
 :::exercise
 Tìm trung vị của dữ liệu $3, 8, 1, 9, 5, 12$.
 

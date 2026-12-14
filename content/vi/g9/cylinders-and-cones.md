@@ -16,7 +16,7 @@ Trên mái nhà nhiều gia đình Việt Nam có một chiếc bồn nước h�
 
 ## Hình trụ
 
-Hãy lấy một hình chữ nhật $OABO'$ và quay nó một vòng quanh cạnh $OO'$ cố định. Hình khối quét ra gọi là **hình trụ**. Hai cạnh $OA$, $O'B$ quét thành hai **mặt đáy**: hai hình tròn bằng nhau, nằm trên hai mặt phẳng song song. Cạnh $AB$ quét thành **mặt xung quanh**, và mỗi vị trí của $AB$ là một **đường sinh**. Độ dài $AB$ là **chiều cao** $h$, độ dài $OA$ là **bán kính đáy** $r$.
+Hãy lấy một hình chữ nhật $OABO'$ và quayມັນ một vòng quanh cạnh $OO'$ cố định. Hình khối quét ra gọi là **hình trụ**. Hai cạnh $OA$, $O'B$ quét thành hai **mặt đáy** là hai hình tròn bằng nhau, nằm trên hai mặt phẳng song song. Cạnh $AB$ quét thành **mặt xung quanh**, và mỗi vị trí của $AB$ là một **đường sinh**. Độ dài $AB$ là **chiều cao** $h$, độ dài $OA$ là **bán kính đáy** $r$.
 
 :::diagram Hình trụ bán kính đáy $r$, chiều cao $h$
 alt: Hình trụ đứng với hai đáy hình tròn tâm O và O', bán kính r, chiều cao h; nửa sau của đáy dưới vẽ nét đứt
@@ -237,7 +237,7 @@ Quay lại các câu hỏi đầu bài: bồn nước, nón lá và đống cát
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý từng bước. Bạn nên tự làm trước, vướng thì xem gợi ý, cuối cùng mới mở lời giải để đối chiếu. Làm sai một lần cũng không sao, vì chỗ sai thường giúp ta nhớ lâu nhất.
+**Gợi ý cho bài đầu.** Nếu trải mặt xung quanh hình trụ, chiều nào của hình chữ nhật bằng chu vi đáy?
 
 :::exercise
 Một hình trụ có bán kính đáy $3$ cm và chiều cao $10$ cm. Tính diện tích xung quanh và thể tích (làm tròn kết quả đến hàng phần trăm).

@@ -10,7 +10,17 @@ type: guide
 - Luyện xử lý số liệu, lập mô hình và điền đáp số.
 :::
 
-HSA là kỳ thi đánh giá năng lực của Đại học Quốc gia Hà Nội. Khi luyện phần Toán, hãy tập viết một dòng cho đại lượng cần tìm, một dòng cho đơn vị và một dòng cho giả thiết. Ba dòng này giúp bạn kiểm tra mình đang tính đúng điều đề hỏi.
+HSA là kỳ thi đánh giá năng lực của Đại học Quốc gia Hà Nội. Thử viết ba dòng trước khi tính một câu xử lý số liệu.
+
+Một món hàng từ 80.000 đồng lên 100.000 đồng. Nếu bạn chỉ ghi “tăng 20” thì người đọc chưa biết bạn đang trả lời câu hỏi nào.
+
+**Đề hỏi gì?** Giá tăng bao nhiêu phần trăm so với giá ban đầu?
+
+**Đáp số dùng đơn vị nào?** Phần trăm.
+
+**Lấy số nào làm mốc?** Giá cũ, 80.000 đồng.
+
+Số tiền tăng là 100.000 − 80.000 = 20.000 đồng. So với giá cũ, phần tăng bằng 20.000 / 80.000 = 1/4, tức 25%. Kiểm tra lại bằng cách lấy 25% của 80.000 đồng rồi cộng vào giá cũ. Bạn sẽ được 100.000 đồng.
 
 ## Cấu trúc và cách dùng kết quả
 
@@ -26,11 +36,15 @@ Bài thi trên máy tính, tổng 195 phút, tối đa 150 điểm. Toán gồm 
 
 Ôn hàm số, phương trình, hình học, xác suất và thống kê. Với bảng, đọc tiêu đề và đơn vị trước khi tính. Sau đó tập giải một câu mà không nhìn phương án để chuẩn bị cho câu điền. Giữ đủ chữ số khi tính và làm tròn ở bước cuối. Khi bấm giờ phần Toán, lấy mốc 15 phút cho 10 câu và tập quay lại câu còn vướng trong thời gian của phần.
 
-Trước buổi đầu, làm một nhóm câu trong đề tham khảo. Ghi số câu tự giải đúng, số câu khoanh đoán và thời gian đọc đề. Chọn hai chỗ cần sửa trước. Chẳng hạn, nếu sai vì chọn nhầm mẫu số, hãy luyện thêm hai bài có bảng số liệu và gạch chân nhóm đang được xét. Nếu sai vì đọc nhầm đồ thị, ghi trục, đơn vị và khoảng cần quan sát trước khi tính.
+### Thử với bài đầu tiên
 
-Sau một buổi luyện, chọn một câu sai và viết ra bước đầu tiên dẫn đến lỗi. Kiểm tra lại kết quả bằng phép thử khác: thay nghiệm vào phương trình, ước lượng độ lớn hoặc tìm một trường hợp biên. Sau hai ngày, giải lại từ trang trắng. Cuối tuần, dùng bộ câu mới để đo tiến bộ theo số câu đúng và số phút. Giữ cùng cách thống kê giữa các buổi để biết mình tiến bộ ở khâu nào.
+Trước khi tính điểm trung bình ở bài đầu tiên, thử đoán kết quả gần điểm của nhóm nào hơn. Nếu bạn lấy ngay trung bình cộng của hai số trên đề thì hai nhóm đang có vai trò như nhau. Hãy nhìn lại sĩ số của từng nhóm.
 
-Đặt hẹn giờ trước khi luyện và ghi lại thời điểm bạn bắt đầu bí. Sau mỗi câu, đánh dấu một trong ba việc cần sửa: đọc đề, chọn cách giải hoặc tính toán. Ví dụ, nếu bạn có phương trình đúng nhưng tính nhầm phần trăm, hãy làm lại với số khác và ước lượng kết quả trước khi bấm máy. Sau hai ngày, làm lại câu sai từ trang trắng rồi so sánh với lần đầu.
+Với hai gói phí, thử tính tiền ở đúng mốc hai gói bằng nhau rồi thêm một lượt. Đề hỏi “rẻ hơn”. Trong hai lượt vừa thử, lượt nào thỏa mãn cụm từ đó?
+
+Với một câu đã khoanh đoán, viết riêng điều bạn biết chắc và điều còn phải thử. Đặt đồng hồ khi làm lại. Nếu dừng ở bước đọc đề, gạch dưới đúng từ quyết định cách giải. Nếu đã lập đúng phép tính, giữ lại dòng đó và dò phép tính tiếp theo.
+
+Sau hai ngày, che bài cũ rồi làm lại. Đặt hai bản nháp cạnh nhau. Ở dòng đầu tiên khác nhau, bạn giải thích được vì sao mình đổi cách làm không?
 
 ## Luyện tập có lời giải
 

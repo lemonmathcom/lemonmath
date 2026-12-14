@@ -142,9 +142,9 @@ So the top of the ladder is $4$ m high, and if the foot is pulled out another $1
 :::
 
 :::warning Mistakes to watch out for
-- **Adding instead of subtracting when finding a leg.** Wrong: with hypotenuse $13$ and one leg $5$, the other leg is $\sqrt{13^2+5^2}$. Why it is wrong: the hypotenuse is the longest side, so $13^2=5^2+x^2$. Right: $x=\sqrt{13^2-5^2}=12$.
-- **Thinking $\sqrt{a^2+b^2}=a+b$.** Wrong: legs $3$ and $4$ give hypotenuse $3+4=7$. Why it is wrong: $\sqrt{3^2+4^2}=\sqrt{25}=5\neq7$. Right: square, add, and only then take the square root.
-- **Comparing with a side that is not the longest when using the converse.** Wrong: for sides $5$, $12$, $13$, checking $5^2+13^2=12^2$ and concluding it is not right-angled. Why it is wrong: the hypotenuse (if there is one) must be the longest side. Right: $5^2+12^2=13^2$, so the triangle is right-angled.
+- **Adding instead of subtracting when finding a leg.** **Incorrect** with hypotenuse $13$ and one leg $5$, the other leg is $\sqrt{13^2+5^2}$. **Why?** The hypotenuse is the longest side, so $13^2=5^2+x^2$. **Correction** $x=\sqrt{13^2-5^2}=12$.
+- **Thinking $\sqrt{a^2+b^2}=a+b$.** **Incorrect** legs $3$ and $4$ give hypotenuse $3+4=7$. **Why?** $\sqrt{3^2+4^2}=\sqrt{25}=5\neq7$. **Correction** Square, add, and only then take the square root.
+- **Comparing with a side that is not the longest when using the converse.** **Incorrect** for sides $5$, $12$, $13$, checking $5^2+13^2=12^2$ and concluding it is not right-angled. **Why?** The hypotenuse (if there is one) must be the longest side. **Correction** $5^2+12^2=13^2$, so the triangle is right-angled.
 :::
 
 **Connections.** This lesson uses the similar triangles of [similar triangles](lesson:similar-triangles) and [the three similarity conditions](lesson:triangle-similarity-conditions) to prove the theorem, together with the square roots from earlier years. Pythagoras' theorem is used everywhere: in building, design and surveying, and in later years it is the foundation of trigonometry and coordinate geometry.
@@ -172,7 +172,7 @@ So the top of the ladder is $4$ m high, and if the foot is pulled out another $1
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** The sum of the squares of the legs gives the square of which side?
 
 :::exercise
 Find the hypotenuse of a right-angled triangle whose legs are:

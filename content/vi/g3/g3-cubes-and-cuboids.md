@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán đơn giản về các mặt và về xếp khối.
 :::
 
-Nam có một con xúc xắc và một hộp phấn. Hai vật này đều có các mặt phẳng, nhưng hình dạng không giống nhau. Hỏi chúng khác nhau ở chỗ nào?
+Nam có một con xúc xắc và một hộp phấn. Hai vật này đều có các mặt phẳng, nhưng hình dạng không giống nhau. Chúng khác nhau ở chỗ nào?
 
 Em thử cầm từng vật lên xem nhé. Đếm xem mỗi vật có bao nhiêu mặt, rồi nhìn xem các mặt ấy có hình gì. Chỉ cần hai việc đó là em thấy được chỗ khác nhau.
 
@@ -99,8 +99,8 @@ Vậy Nam đã dùng $12$ khối.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm hình phẳng với khối.** Sai: "khối lập phương là hình vuông". Vì sao sai: hình vuông là hình phẳng, còn khối lập phương có $6$ mặt là hình vuông. Đúng: mỗi mặt của khối lập phương là hình vuông.
-- **Nhầm số đỉnh và số cạnh.** Chỗ này nhiều bạn hay nhầm. Sai: khối lập phương có $12$ đỉnh. Vì sao sai: $12$ là số cạnh. Đúng: có $8$ đỉnh và $12$ cạnh. Em đếm các góc và các đoạn thẳng riêng ra thì sẽ không lẫn.
+- **Nhầm hình phẳng với khối.** **Dòng sai** "khối lập phương là hình vuông". **Vì sao?** Hình vuông là hình phẳng, còn khối lập phương có $6$ mặt là hình vuông. **Sửa lại** Mỗi mặt của khối lập phương là hình vuông.
+- **Nhầm số đỉnh và số cạnh.** **Dòng sai** khối lập phương có $12$ đỉnh. **Vì sao?** $12$ là số cạnh. **Sửa lại** Có $8$ đỉnh và $12$ cạnh. Em đếm các góc và các đoạn thẳng riêng ra thì sẽ không lẫn.
 - **Quên đơn vị.** Sai: "Đáp số: $12$". Đúng: "Đáp số: $12$ khối". Có đơn vị thì người đọc mới biết em đang đếm gì.
 :::
 
@@ -127,7 +127,7 @@ Quay lại câu hỏi của Nam: xúc xắc và hộp phấn giống nhau ở s�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, sai cũng không sao, rồi hãy bấm xem lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Đếm các mặt của một con xúc xắc, em làm thế nào để khỏi đếm hai lần?
 
 :::exercise
 Điền số vào chỗ trống: khối lập phương có $\ldots$ mặt, $\ldots$ đỉnh và $\ldots$ cạnh.

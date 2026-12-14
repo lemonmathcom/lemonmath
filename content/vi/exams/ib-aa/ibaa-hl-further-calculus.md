@@ -105,6 +105,8 @@ Với $\dfrac{dy}{dx}=x+y$ và $y(0)=1$, dùng phương pháp Euler với $h=0{,
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Lũy thừa nào xuất hiện trong khai triển cosin quanh điểm không?
+
 :::exercise Chuỗi của cosin
 Tìm chuỗi Maclaurin của $\cos2x$ đến số hạng chứa $x^4$. [3 marks]
 

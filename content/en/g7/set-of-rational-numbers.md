@@ -377,9 +377,9 @@ label: (-0.3, 0.62) "3/5"
 :::
 
 :::warning Common mistakes
-- **Comparing negative numbers like positive ones.** Wrong: $-0.75>-0.7$ because $0.75>0.7$. Why it is wrong: the further a negative number is to the left of $O$, the smaller it is. Right: $-0.75<-0.7$.
-- **Thinking an absolute value can be negative.** Wrong: $\left|-\dfrac25\right|=-\dfrac25$. Why it is wrong: $|x|$ is a distance, so it is never negative. Right: $\left|-\dfrac25\right|=\dfrac25$.
-- **Mixing up the opposite of a negative number.** Wrong: the opposite of $-\dfrac35$ is $-\dfrac35$. Why it is wrong: changing the sign of a negative number gives a positive number. Right: the opposite of $-\dfrac35$ is $\dfrac35$.
+- **Comparing negative numbers like positive ones.** **Incorrect** $-0.75>-0.7$ because $0.75>0.7$. **Why?** The further a negative number is to the left of $O$, the smaller it is. **Correction** $-0.75<-0.7$.
+- **Thinking an absolute value can be negative.** **Incorrect** $\left|-\dfrac25\right|=-\dfrac25$. **Why?** $|x|$ is a distance, so it is never negative. **Correction** $\left|-\dfrac25\right|=\dfrac25$.
+- **Mixing up the opposite of a negative number.** **Incorrect** the opposite of $-\dfrac35$ is $-\dfrac35$. **Why?** Changing the sign of a negative number gives a positive number. **Correction** The opposite of $-\dfrac35$ is $\dfrac35$.
 :::
 
 ## Key terms
@@ -406,7 +406,7 @@ label: (-0.3, 0.62) "3/5"
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which numbers belong to the set on the right of each box?
 
 :::exercise
 Fill in $\in$ or $\notin$:

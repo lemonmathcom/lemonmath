@@ -134,9 +134,9 @@ Vậy xe A nhanh gấp $\dfrac{x+2}{x}$ lần xe B, bằng $1{,}5$ lần khi $x=
 :::
 
 :::warning Những sai lầm thường gặp
-- **Chia mà không lật ngược số chia.** Sai: $\dfrac12:\dfrac14=\dfrac12\cdot\dfrac14=\dfrac18$. Lí do sai: $\dfrac12$ chứa $\dfrac14$ được $2$ lần, không phải $\dfrac18$. Đúng: $\dfrac12\cdot\dfrac41=2$.
-- **Không nhân mẫu với mẫu.** Sai: $\dfrac2x\cdot\dfrac3x=\dfrac6x$. Lí do sai: với $x=2$, vế trái bằng $1\cdot1{,}5=1{,}5$, vế phải bằng $3$. Đúng: $\dfrac2x\cdot\dfrac3x=\dfrac{6}{x^2}$.
-- **Quên điều kiện khi chia.** Sai: chỉ yêu cầu các mẫu $B$, $D$ khác $0$ khi tính $\dfrac AB:\dfrac CD$. Lí do sai: ta còn phải có $C\neq0$ vì không chia cho phân thức bằng $0$. Đúng: $\dfrac{x-1}{x+2}:\dfrac{x-3}{x+5}$ cần $x\neq-2$, $x\neq-5$ và $x\neq3$.
+- **Chia mà không lật ngược số chia.** **Dòng sai** $\dfrac12:\dfrac14=\dfrac12\cdot\dfrac14=\dfrac18$. **Vì sao?** $\dfrac12$ chứa $\dfrac14$ được $2$ lần, không phải $\dfrac18$. **Sửa lại** $\dfrac12\cdot\dfrac41=2$.
+- **Không nhân mẫu với mẫu.** **Dòng sai** $\dfrac2x\cdot\dfrac3x=\dfrac6x$. **Vì sao?** Với $x=2$, vế trái bằng $1\cdot1{,}5=1{,}5$, vế phải bằng $3$. **Sửa lại** $\dfrac2x\cdot\dfrac3x=\dfrac{6}{x^2}$.
+- **Quên điều kiện khi chia.** **Dòng sai** chỉ yêu cầu các mẫu $B$, $D$ khác $0$ khi tính $\dfrac AB:\dfrac CD$. **Vì sao?** Ta còn phải có $C\neq0$ vì không chia cho phân thức bằng $0$. **Sửa lại** $\dfrac{x-1}{x+2}:\dfrac{x-3}{x+5}$ cần $x\neq-2$, $x\neq-5$ và $x\neq3$.
 :::
 
 **Kết nối.** Bài này dùng lại quy tắc nhân, chia phân số, phân tích đa thức thành nhân tử và rút gọn phân thức ở bài [phân thức đại số](lesson:intro-algebraic-fractions); phép cộng trong biểu thức hỗn hợp dựa vào bài [phép cộng và phép trừ phân thức đại số](lesson:add-subtract-algebraic-fractions). Kĩ năng này giúp bạn giải phương trình chứa ẩn ở mẫu ở các lớp sau.
@@ -164,7 +164,7 @@ Vậy xe A nhanh gấp $\dfrac{x+2}{x}$ lần xe B, bằng $1{,}5$ lần khi $x=
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Những thừa số nào ở tử và mẫu có thể rút gọn?
 
 :::exercise
 Thực hiện các phép tính:

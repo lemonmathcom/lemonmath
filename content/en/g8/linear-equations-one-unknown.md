@@ -13,7 +13,7 @@ minutes: 22
 
 Suppose a phone plan has a fixed fee of $40\,000$ dong a month, and each extra gigabyte (GB) of data costs $6\,000$ dong. This month Lan has to pay $82\,000$ dong. Let $x$ be the number of extra GB Lan used; then the amount to pay is $40\,000+6\,000x$ dong. So we have the equality
 $$6\,000x+40\,000=82\,000.$$
-How do we find $x$? This is a linear equation in one unknown, and this lesson teaches you to solve it systematically.
+How do we solve for $x$? This is a linear equation in one unknown, and this lesson teaches you to solve it systematically.
 
 ## Let's explore
 
@@ -155,9 +155,9 @@ So Lan used $7$ extra GB.
 :::
 
 :::warning Mistakes to watch out for
-- **Moving a term without changing its sign.** Wrong: $x+3=7\Rightarrow x=7+3=10$. Why it is wrong: moving $+3$ to the right must turn it into $-3$; check $10+3=13\neq7$. Right: $x=7-3=4$.
-- **Not multiplying every term when clearing fractions.** Wrong: $\dfrac{x+1}{2}-\dfrac{2x-1}{3}=1\Rightarrow3(x+1)-2(2x-1)=1$. Why it is wrong: the $1$ on the right must also be multiplied by $6$. Right: $3(x+1)-2(2x-1)=6$.
-- **Expanding a bracket after a minus sign wrongly.** Wrong: $-2(2x-1)=-4x-2$. Why it is wrong: the minus sign multiplies both terms. Right: $-2(2x-1)=-4x+2$.
+- **Moving a term without changing its sign.** **Incorrect** $x+3=7\Rightarrow x=7+3=10$. **Why?** Moving $+3$ to the right must turn it into $-3$; check $10+3=13\neq7$. **Correction** $x=7-3=4$.
+- **Not multiplying every term when clearing fractions.** **Incorrect** $\dfrac{x+1}{2}-\dfrac{2x-1}{3}=1\Rightarrow3(x+1)-2(2x-1)=1$. **Why?** The $1$ on the right must also be multiplied by $6$. **Correction** $3(x+1)-2(2x-1)=6$.
+- **Expanding a bracket after a minus sign wrongly.** **Incorrect** $-2(2x-1)=-4x-2$. **Why?** The minus sign multiplies both terms. **Correction** $-2(2x-1)=-4x+2$.
 :::
 
 **Connections.** This lesson reuses operations with rational numbers, expanding brackets and common denominators from earlier years. The next lesson, [solving word problems by forming equations](lesson:g8-equation-word-problems), uses this very method to solve problems in words like the phone plan above.
@@ -186,7 +186,7 @@ So Lan used $7$ extra GB.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which equations have only a first power of the unknown with a nonzero coefficient?
 
 :::exercise
 Which of these equations are linear equations in one unknown?

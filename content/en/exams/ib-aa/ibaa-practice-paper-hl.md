@@ -15,6 +15,8 @@ Sitting a full paper under timed conditions is the most honest way to find out w
 
 **Instructions.** Answer all questions. Give answers correct to three significant figures unless a question says otherwise, and keep your GDC in radian mode. When you use the GDC, write down the equation you solve or the integral you evaluate before the result, because that is where the method marks are earned. Each question shows a short hint below it: cover it unless you are stuck, and open the solution only after you have finished. Done this way, the paper shows you what you can really do.
 
+Circle results you might reuse in the next part. After the paper, look for places where an earlier line could have saved you a fresh calculation.
+
 ## Section A
 
 :::exercise [6 marks]

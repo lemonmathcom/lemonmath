@@ -177,10 +177,10 @@ So $\angle D=75^\circ$.
 :::
 
 :::warning Common mistakes
-- **Confusing the angle sum of a quadrilateral with that of a triangle.** Wrong: $\angle A+\angle B+\angle C+\angle D=180^\circ$. Why it is wrong: a quadrilateral is made of two triangles, so the sum is doubled. Right: $\angle A+\angle B+\angle C+\angle D=360^\circ$.
-- **Naming a quadrilateral without following the order of the vertices.** Wrong: calling the quadrilateral with sides $AB$, $BC$, $CD$, $DA$ by the name $ACBD$. Why it is wrong: the name must list consecutive vertices along the sides. Right: quadrilateral $ABCD$ (or $BCDA$, $DCBA$, ...).
-- **Treating a side as a diagonal.** Wrong: $AB$ is a diagonal of the quadrilateral $ABCD$. Why it is wrong: $A$ and $B$ are adjacent vertices. Right: a diagonal joins opposite vertices, so the diagonals are $AC$ and $BD$.
-- **Dividing $360^\circ$ by the number of angles when the angles are in a ratio.** Wrong: the angles are in the ratio $1:2:3:4$, so each part is $360^\circ\div4=90^\circ$. Why it is wrong: we must divide by the sum of the parts, $1+2+3+4=10$. Right: each part is $360^\circ\div10=36^\circ$.
+- **Confusing the angle sum of a quadrilateral with that of a triangle.** **Incorrect** $\angle A+\angle B+\angle C+\angle D=180^\circ$. **Why?** a quadrilateral is made of two triangles, so the sum is doubled. **Correction** $\angle A+\angle B+\angle C+\angle D=360^\circ$.
+- **Naming a quadrilateral without following the order of the vertices.** **Incorrect** calling the quadrilateral with sides $AB$, $BC$, $CD$, $DA$ by the name $ACBD$. **Why?** The name must list consecutive vertices along the sides. **Correction** Quadrilateral $ABCD$ (or $BCDA$, $DCBA$, ...).
+- **Treating a side as a diagonal.** **Incorrect** $AB$ is a diagonal of the quadrilateral $ABCD$. **Why?** $A$ and $B$ are adjacent vertices. **Correction** a diagonal joins opposite vertices, so the diagonals are $AC$ and $BD$.
+- **Dividing $360^\circ$ by the number of angles when the angles are in a ratio.** **Incorrect** the angles are in the ratio $1:2:3:4$, so each part is $360^\circ\div4=90^\circ$. **Why?** We must divide by the sum of the parts, $1+2+3+4=10$. **Correction** Each part is $360^\circ\div10=36^\circ$.
 :::
 
 **Connections.** Quadrilaterals continue the triangles you have already studied: their angle sum comes from the angle sum of two triangles. In the next lessons we study special quadrilaterals such as isosceles trapeziums, parallelograms, rectangles, rhombuses and squares, and the sum $360^\circ$ is always the starting point for finding angles.
@@ -209,7 +209,7 @@ So $\angle D=75^\circ$.
 
 ## Practice
 
-Each exercise has the knowledge you need and the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which vertices can you reach from one vertex along a single side?
 
 :::exercise
 Let $MNPQ$ be a quadrilateral. State:

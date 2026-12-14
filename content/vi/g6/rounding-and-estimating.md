@@ -13,7 +13,7 @@ minutes: 25
 
 Mẹ bạn Minh đi siêu thị với $200$ nghìn đồng trong ví. Mẹ chọn $3$ ki-lô-gam gạo giá $18\,900$ đồng một ki-lô-gam, $2$ hộp sữa giá $31\,500$ đồng một hộp và $1$ chai dầu ăn giá $48\,200$ đồng. Trước khi ra quầy thanh toán, mẹ nhẩm vài giây rồi gật đầu: "Đủ tiền."
 
-Mẹ không đặt tính, không bấm máy. Mẹ chỉ làm tròn các con số cho dễ nhẩm rồi cộng lại. Đó là **ước lượng**, một kĩ năng mà người lớn dùng hằng ngày, khi đi chợ, khi xem hoá đơn, khi đoán xem đi đường mất bao lâu. Bài này dạy bạn làm tròn cho đúng quy tắc, và dùng nó một cách thông minh.
+Mẹ không đặt tính cột dọc cũng không bấm máy tính, mà chỉ làm tròn các con số cho dễ nhẩm rồi cộng lại. Đó chính là **ước lượng**, một kỹ năng người lớn dùng hàng ngày khi đi chợ, xem hóa đơn hoặc ước tính thời gian đi đường. Bài này dạy bạn làm tròn đúng quy tắc và sử dụng chúng một cách thông minh.
 
 ## Làm tròn số
 
@@ -164,10 +164,10 @@ Vậy mẹ đủ tiền; số tiền phải trả là $167\,900$ đồng.
 :::
 
 :::warning Những chỗ hay nhầm
-- **Nhìn nhầm chữ số để quyết định.** Sai: làm tròn $3{,}1416$ đến hàng phần trăm, nhìn chữ số $6$ ở cuối nên được $3{,}15$. Vì sao sai: chỉ xét chữ số **ngay bên phải** hàng làm tròn, ở đây là $1$. Đúng: $3{,}1416\approx3{,}14$.
-- **Làm tròn số âm "lên" về phía số lớn hơn.** Sai: $-12{,}456\approx-12{,}4$ "vì làm tròn lên". Vì sao sai: với số âm, ta làm tròn số đối rồi đặt dấu "$-$"; $12{,}456\approx12{,}5$. Đúng: $-12{,}456\approx-12{,}5$.
-- **Quên thay các chữ số bên phải bằng $0$.** Sai: $2\,685$ làm tròn đến hàng trăm được $27$. Vì sao sai: số tròn trăm vẫn phải giữ đúng giá trị, có các chữ số $0$ ở hàng chục, hàng đơn vị. Đúng: $2\,685\approx2\,700$.
-- **Làm tròn quá thô khi ước lượng.** Sai: ước lượng $49{,}7\cdot2{,}03\approx0\cdot2=0$. Vì sao sai: làm tròn $49{,}7$ đến hàng trăm làm mất hết thông tin. Đúng: $49{,}7\cdot2{,}03\approx50\cdot2=100$.
+- **Nhìn nhầm chữ số để quyết định.** **Dòng sai** làm tròn $3{,}1416$ đến hàng phần trăm, nhìn chữ số $6$ ở cuối nên được $3{,}15$. **Vì sao?** Chỉ xét chữ số **ngay bên phải** hàng làm tròn, ở đây là $1$. **Sửa lại** $3{,}1416\approx3{,}14$.
+- **Làm tròn số âm "lên" về phía số lớn hơn.** **Dòng sai** $-12{,}456\approx-12{,}4$ "vì làm tròn lên". **Vì sao?** Với số âm, ta làm tròn số đối rồi đặt dấu "$-$"; $12{,}456\approx12{,}5$. **Sửa lại** $-12{,}456\approx-12{,}5$.
+- **Quên thay các chữ số bên phải bằng $0$.** **Dòng sai** $2\,685$ làm tròn đến hàng trăm được $27$. **Vì sao?** Số tròn trăm vẫn phải giữ đúng giá trị, có các chữ số $0$ ở hàng chục, hàng đơn vị. **Sửa lại** $2\,685\approx2\,700$.
+- **Làm tròn quá thô khi ước lượng.** **Dòng sai** ước lượng $49{,}7\cdot2{,}03\approx0\cdot2=0$. **Vì sao?** Làm tròn $49{,}7$ đến hàng trăm làm mất hết thông tin. **Sửa lại** $49{,}7\cdot2{,}03\approx50\cdot2=100$.
 :::
 
 ## Thuật ngữ
@@ -195,7 +195,7 @@ Mẹ bạn Minh không cần máy tính vẫn biết mình đủ tiền, vì m�
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Chữ số ngay sau hàng cần làm tròn là chữ số nào?
 
 :::exercise
 Làm tròn số $47{,}3862$:

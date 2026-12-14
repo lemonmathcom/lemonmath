@@ -14,6 +14,8 @@ type: guide
 
 Môn này học những gì, thi thế nào, và nên ôn ra sao? Bài này đi lần lượt qua ba câu hỏi đó. IB Mathematics: Analysis and Approaches (AA) là môn toán của chương trình IB Diploma dành cho học sinh thích đại số, tư duy trừu tượng và chứng minh, thường được chọn bởi những bạn định theo kĩ thuật, khoa học tự nhiên hay kinh tế. Môn có hai cấp độ: Standard Level (SL) và Higher Level (HL). Phần dưới mô tả chương trình hiện hành, có kì thi cuối cùng vào tháng 11/2028. Chương trình mới sẽ được dạy từ tháng 8/2027 và thi lần đầu vào tháng 5/2029; nếu bạn bắt đầu học Diploma sau thời điểm đó, hãy xem cấu trúc mới trên trang chính thức của IB.
 
+Tìm dòng ghi cấp độ bạn đang học, SL hoặc HL. Khi đọc đến từng bài thi, ghi bên cạnh tên bài một kỹ năng bạn muốn thử ngay trên đề mẫu.
+
 ## Các bài thi ở SL và HL
 
 | | SL | HL |
@@ -40,7 +42,7 @@ Dù chọn SL hay HL, bạn học cùng năm chủ đề dưới đây. HL đi s
 Khi chấm bài, người chấm không chỉ nhìn đáp số. Thang chấm IB chia mỗi câu thành nhiều điểm nhỏ, và biết các loại điểm sẽ thay đổi cách bạn trình bày:
 
 - **Điểm M** cho **phương pháp** đúng, kể cả khi sau đó tính sai.
-- **Điểm A** cho kết quả hoặc giá trị trung gian **chính xác**, thường đi sau điểm M tương ứng.
+- **Điểm A** được tính cho kết quả hoặc giá trị trung gian **chính xác**, thường đi sau điểm M tương ứng.
 - **Điểm R** cho **lập luận** rõ ràng, chẳng hạn lí do loại một nghiệm.
 - **Điểm kéo theo (follow-through, FT):** nếu một ý trước sai nhưng bạn dùng đúng giá trị sai đó ở ý sau, bạn vẫn có thể được điểm ý sau.
 
@@ -69,7 +71,7 @@ Không có máy tính ở Paper 1, nên đề dùng giá trị đúng: phân s�
 Paper 2 thì ngược lại: GDC là bắt buộc, và nhiều câu được viết để máy làm phần nặng, như giải phương trình bằng đồ thị, tìm giao điểm, tính tích phân xác định, thống kê và phân phối xác suất. Hãy thành thạo các chức năng của máy từ trước kì thi. Nhưng máy không viết toán thay bạn: ghi phương trình bạn đã giải hay tích phân bạn đã tính, rồi mới ghi kết quả.
 
 :::tip Dùng GDC để kiểm tra ở Paper 2
-Trước khi sang câu khác, bạn hãy thử kiểm tra đáp số bằng một cách khác: vẽ đồ thị để xác nhận nghiệm, hoặc thay nghiệm ngược lại vào phương trình. Một phút kiểm tra giữ lại những điểm bạn đã giành được.
+Trước khi chuyển sang câu hỏi khác, bạn nên kiểm tra lại đáp số bằng một phương pháp khác như vẽ đồ thị để xác nhận nghiệm hoặc thay nghiệm ngược lại vào phương trình ban đầu. Một phút kiểm tra lại giúp bạn bảo vệ trọn vẹn số điểm đã đạt được.
 :::
 
 ## Kế hoạch ôn tập

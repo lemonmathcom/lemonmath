@@ -138,10 +138,10 @@ So the ladder leans at about $68.0^\circ$ to the ground.
 :::
 
 :::warning Common mistakes
-- **The angle between a line and a plane is the angle with any line of the plane.** Wrong: take any line in $(P)$ meeting $d$ and measure the angle. Why it is wrong: each line of $(P)$ gives a different angle. Right: use the projection $d'$, because that gives the smallest angle.
-- **Forgetting to drop the perpendicular.** Wrong: take any point $H$ of the plane as the projection of $S$. Why it is wrong: the projection must satisfy $SH\perp(P)$. Right: $H$ is the foot of the perpendicular from $S$ to $(P)$.
-- **Mixing up sine and cosine.** Wrong: $\angle SAH$ has $SH$ as its adjacent side. Why it is wrong: $SH$ is the height perpendicular to the plane, the side opposite $\angle SAH$. Right: $\sin\angle SAH=\dfrac{SH}{SA}$ and $\cos\angle SAH=\dfrac{AH}{SA}$.
-- **Thinking a line parallel to a plane has no angle.** Wrong: $d\parallel(P)$, so there is no angle. Why it is wrong: the projection of $d$ is parallel to $d$, so the angle between them is $0^\circ$. Right: the angle is defined to be $0^\circ$.
+- **The angle between a line and a plane is the angle with any line of the plane.** **Incorrect** take any line in $(P)$ meeting $d$ and measure the angle. **Why?** Each line of $(P)$ gives a different angle. **Correction** Use the projection $d'$, because that gives the smallest angle.
+- **Forgetting to drop the perpendicular.** **Incorrect** take any point $H$ of the plane as the projection of $S$. **Why?** The projection must satisfy $SH\perp(P)$. **Correction** $H$ is the foot of the perpendicular from $S$ to $(P)$.
+- **Mixing up sine and cosine.** **Incorrect** $\angle SAH$ has $SH$ as its adjacent side. **Why?** $SH$ is the height perpendicular to the plane, the side opposite $\angle SAH$. **Correction** $\sin\angle SAH=\dfrac{SH}{SA}$ and $\cos\angle SAH=\dfrac{AH}{SA}$.
+- **Thinking a line parallel to a plane has no angle.** **Incorrect** $d\parallel(P)$, so there is no angle. **Why?** The projection of $d$ is parallel to $d$, so the angle between them is $0^\circ$. **Correction** The angle is defined to be $0^\circ$.
 :::
 
 **Connections.** This lesson uses [a line perpendicular to a plane](lesson:line-perpendicular-plane) to construct projections, and right triangles to calculate angles. The lesson on [distances in space](lesson:distances-space) uses the same perpendiculars to measure lengths, and the lesson on [volumes](lesson:volumes) uses the height dropped perpendicular to the base. In practice, the slope of a roof, a ladder or an anchor cable is measured as the angle between a line and a horizontal plane.
@@ -171,7 +171,7 @@ So the ladder leans at about $68.0^\circ$ to the ground.
 
 ## Practice
 
-Each exercise has the knowledge needed and hints on the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which line through the apex is perpendicular to the base?
 
 :::exercise
 The pyramid $S.ABCD$ has a rectangular base $ABCD$ with $AB=3$, $AD=4$, $SA\perp(ABCD)$ and $SA=5$. Find the angle between $SC$ and $(ABCD)$, to the nearest tenth of a degree.

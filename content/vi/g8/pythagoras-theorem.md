@@ -142,9 +142,9 @@ Vậy đầu thang cao $4$ m, và nếu kéo chân thang thêm $1$ m thì đầu
 :::
 
 :::warning Những sai lầm thường gặp
-- **Cộng thay vì trừ khi tìm cạnh góc vuông.** Sai: cạnh huyền $13$, một cạnh góc vuông $5$ thì cạnh còn lại là $\sqrt{13^2+5^2}$. Lí do sai: cạnh huyền là cạnh lớn nhất nên $13^2=5^2+x^2$. Đúng: $x=\sqrt{13^2-5^2}=12$.
-- **Cho rằng $\sqrt{a^2+b^2}=a+b$.** Sai: hai cạnh góc vuông $3$ và $4$ thì cạnh huyền là $3+4=7$. Lí do sai: $\sqrt{3^2+4^2}=\sqrt{25}=5\neq7$. Đúng: phải bình phương, cộng rồi mới khai căn.
-- **So sánh với cạnh không phải là cạnh lớn nhất khi dùng định lí đảo.** Sai: với các cạnh $5$, $12$, $13$, kiểm tra $5^2+13^2=12^2$ và kết luận không vuông. Lí do sai: cạnh huyền (nếu có) phải là cạnh lớn nhất. Đúng: $5^2+12^2=13^2$ nên tam giác vuông.
+- **Cộng thay vì trừ khi tìm cạnh góc vuông.** **Dòng sai** cạnh huyền $13$, một cạnh góc vuông $5$ thì cạnh còn lại là $\sqrt{13^2+5^2}$. **Vì sao?** Cạnh huyền là cạnh lớn nhất nên $13^2=5^2+x^2$. **Sửa lại** $x=\sqrt{13^2-5^2}=12$.
+- **Cho rằng $\sqrt{a^2+b^2}=a+b$.** **Dòng sai** hai cạnh góc vuông $3$ và $4$ thì cạnh huyền là $3+4=7$. **Vì sao?** $\sqrt{3^2+4^2}=\sqrt{25}=5\neq7$. **Sửa lại** Phải bình phương, cộng rồi mới khai căn.
+- **So sánh với cạnh không phải là cạnh lớn nhất khi dùng định lí đảo.** **Dòng sai** với các cạnh $5$, $12$, $13$, kiểm tra $5^2+13^2=12^2$ và kết luận không vuông. **Vì sao?** Cạnh huyền (nếu có) phải là cạnh lớn nhất. **Sửa lại** $5^2+12^2=13^2$ nên tam giác vuông.
 :::
 
 **Kết nối.** Bài này dùng tam giác đồng dạng ở các bài [hai tam giác đồng dạng](lesson:similar-triangles) và [ba trường hợp đồng dạng](lesson:triangle-similarity-conditions) để chứng minh định lí, cùng căn bậc hai đã học ở lớp 7. Định lí Pythagore được dùng khắp nơi: xây dựng, thiết kế, đo đạc, và ở các lớp sau là nền tảng của lượng giác và hình học toạ độ.
@@ -172,7 +172,7 @@ Vậy đầu thang cao $4$ m, và nếu kéo chân thang thêm $1$ m thì đầu
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Tổng bình phương hai cạnh góc vuông bằng bình phương cạnh nào?
 
 :::exercise
 Tính cạnh huyền của tam giác vuông có hai cạnh góc vuông:

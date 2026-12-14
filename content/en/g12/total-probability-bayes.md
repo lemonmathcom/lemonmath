@@ -165,8 +165,8 @@ After two positive tests, the probability of the disease rises from about $16\%$
 :::warning Common mistakes
 - **Mixing up $P(A\mid B)$ and $P(B\mid A)$.** The two sound alike but answer different questions. Wrong: "the test is $95\%$ accurate, so a positive result means a $95\%$ chance of the disease". Why it is wrong: $95\%$ is $P(\text{positive}\mid\text{disease})$. Right: $P(\text{disease}\mid\text{positive})=\dfrac{19}{118}\approx0.161$.
 - **Missing a branch.** It is easy to look at machine I only. Wrong: in the two-machine example, $P(\text{defective})=0.6\cdot0.02=0.012$. Why it is wrong: a defective item can also come from machine II. Right: add both branches to get $0.032$.
-- **Forgetting to multiply by the starting probability.** Wrong: $P(\text{machine II}\mid\text{defective})=\dfrac{0.05}{0.032}$. Why it is wrong: the numerator must be the probability of the whole path, $P(\overline B)\cdot P(A\mid\overline B)$. Right: $\dfrac{0.4\cdot0.05}{0.032}=0.625$.
-- **Taking $P(A\mid\overline B)=1-P(A\mid B)$.** Wrong: the false positive rate is $1-0.95=0.05$ "because it is the rest". Why it is wrong: $1-P(A\mid B)$ is $P(\overline A\mid B)$, the probability that a **sick** person tests negative. Right: $P(A\mid\overline B)$ is a separate figure that the problem must give.
+- **Forgetting to multiply by the starting probability.** **Incorrect** $P(\text{machine II}\mid\text{defective})=\dfrac{0.05}{0.032}$. **Why?** The numerator must be the probability of the whole path, $P(\overline B)\cdot P(A\mid\overline B)$. **Correction** $\dfrac{0.4\cdot0.05}{0.032}=0.625$.
+- **Taking $P(A\mid\overline B)=1-P(A\mid B)$.** **Incorrect** the false positive rate is $1-0.95=0.05$ "because it is the rest". **Why?** $1-P(A\mid B)$ is $P(\overline A\mid B)$, the probability that a **sick** person tests negative. **Correction** $P(A\mid\overline B)$ is a separate figure that the problem must give.
 :::
 
 ## Key terms
@@ -194,7 +194,7 @@ Back to Lan: the test is right for most people who have the disease, but a posit
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution. If you feel stuck, draw the tree diagram: it often makes the problem clearer.
+**A question to start with.** What probability belongs to the complementary case?
 
 :::exercise
 Given $P(B)=0.3$, $P(A\mid B)=0.6$ and $P(A\mid\overline B)=0.2$, find $P(A)$ and $P(B\mid A)$.

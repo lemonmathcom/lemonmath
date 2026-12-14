@@ -140,6 +140,8 @@ Khi danh sách dài, hãy để Desmos tính giúp. Gõ một danh sách như `L
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Biết trung bình cộng, bạn tìm tổng của cả nhóm bằng cách nào?
+
 :::exercise Câu tự điền đáp số
 Số trung bình của năm số là 12. Bốn trong năm số đó là 10, 14, 9 và 15. Số thứ năm là bao nhiêu?
 

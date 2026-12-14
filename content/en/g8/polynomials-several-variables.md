@@ -153,10 +153,10 @@ So the two classes pay $24\,000x+10\,000y+26\,000$ dong, and class 8B pays $26\,
 :::
 
 :::warning Common mistakes
-- **Not changing signs when removing a bracket with a minus sign.** Wrong: $(x^2-3x)-(2x^2-x)=x^2-3x-2x^2-x$. Why it is wrong: the $-$ sign in front of the bracket acts on both $2x^2$ and $-x$. Right: $x^2-3x-2x^2+x=-x^2-2x$.
-- **Adding terms that are not like terms.** Wrong: $2x^2y+3xy^2=5x^3y^3$. Why it is wrong: $x^2y$ and $xy^2$ have different variable parts, so they cannot be added. Right: leave $2x^2y+3xy^2$ as it is.
-- **Finding the degree before simplifying.** Wrong: the polynomial $x^3+2x-x^3+1$ has degree $3$. Why it is wrong: the two terms $x^3$ cancel. Right: simplify to $2x+1$, which has degree $1$.
-- **Forgetting the coefficient $1$.** Wrong: the coefficient of $x$ in $x+2x$ is $0$, so the sum is $2x$. Why it is wrong: $x=1\cdot x$. Right: $x+2x=(1+2)x=3x$.
+- **Not changing signs when removing a bracket with a minus sign.** **Incorrect** $(x^2-3x)-(2x^2-x)=x^2-3x-2x^2-x$. **Why?** The $-$ sign in front of the bracket acts on both $2x^2$ and $-x$. **Correction** $x^2-3x-2x^2+x=-x^2-2x$.
+- **Adding terms that are not like terms.** **Incorrect** $2x^2y+3xy^2=5x^3y^3$. **Why?** $x^2y$ and $xy^2$ have different variable parts, so they cannot be added. **Correction** Leave $2x^2y+3xy^2$ as it is.
+- **Finding the degree before simplifying.** **Incorrect** the polynomial $x^3+2x-x^3+1$ has degree $3$. **Why?** The two terms $x^3$ cancel. **Correction** Simplify to $2x+1$, which has degree $1$.
+- **Forgetting the coefficient $1$.** **Incorrect** the coefficient of $x$ in $x+2x$ is $0$, so the sum is $2x$. **Why?** $x=1\cdot x$. **Correction** $x+2x=(1+2)x=3x$.
 :::
 
 **Connections.** Polynomials build on the expressions with letters and powers that you met in Year 7. Adding and subtracting polynomials is the basis for multiplying polynomials, identities and factorising in the next lessons, and polynomials in one variable will return when you study functions.
@@ -186,7 +186,7 @@ So the two classes pay $24\,000x+10\,000y+26\,000$ dong, and class 8B pays $26\,
 
 ## Practice
 
-Each exercise has the knowledge you need and the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which exponents do you add to find the degree of a monomial?
 
 :::exercise
 Find the coefficient and the degree of each monomial:

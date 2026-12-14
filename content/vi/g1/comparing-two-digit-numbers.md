@@ -77,9 +77,9 @@ Vậy Hà có nhiều nhãn vở hơn.
 :::
 
 :::warning Những lỗi em hay gặp
-- **So hàng đơn vị trước.** Chỗ này nhiều bạn hay nhầm. Sai: $19>21$ vì $9>1$. Vì sao sai: phải so hàng chục trước, mà $1$ chục bé hơn $2$ chục. Đúng: $19<21$.
-- **Nghĩ chữ số lớn thì số lớn.** Sai: $38>41$ vì có chữ số $8$. Vì sao sai: $3$ chục bé hơn $4$ chục, dù chữ số $8$ trông lớn. Đúng: $38<41$.
-- **Mở miệng dấu sai phía.** Sai: $42<35$. Vì sao sai: miệng dấu phải mở về phía số lớn hơn, mà $42$ lớn hơn $35$. Đúng: $42>35$.
+- **So hàng đơn vị trước.** **Dòng sai** $19>21$ vì $9>1$. **Vì sao?** Phải so hàng chục trước, mà $1$ chục bé hơn $2$ chục. **Sửa lại** $19<21$.
+- **Nghĩ chữ số lớn thì số lớn.** **Dòng sai** $38>41$ vì có chữ số $8$. **Vì sao?** $3$ chục bé hơn $4$ chục, dù chữ số $8$ trông lớn. **Sửa lại** $38<41$.
+- **Mở miệng dấu sai phía.** **Dòng sai** $42<35$. **Vì sao?** Miệng dấu phải mở về phía số lớn hơn, mà $42$ lớn hơn $35$. **Sửa lại** $42>35$.
 :::
 
 ## Thuật ngữ
@@ -106,7 +106,7 @@ Quay lại câu hỏi đầu bài: Nam có nhiều bi hơn Lan vì Nam có nhi�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và một gợi ý để em bắt đầu. Em thử tự làm trước, chưa ra thì xem gợi ý, rồi mới mở lời giải. Làm chậm một chút cũng không sao.
+**Gợi ý cho bài đầu.** Số nào có nhiều chục hơn?
 
 :::exercise
 Điền dấu $>$, $<$ hoặc $=$: $45 \;\square\; 38$.

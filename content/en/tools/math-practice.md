@@ -3,6 +3,10 @@ title: Online Maths Practice with Instant Marking
 description: Maths practice for grades 1 to 12. Choose a topic, difficulty and number of questions from the question bank, then submit for a score and worked solutions.
 ---
 
+## Try an example
+
+If you often lose a sign when subtracting, pick a lesson on subtraction. Work a few questions on paper. Compare your working with the solution. Where do the signs first differ?
+
 ## Practise from the question bank
 
 1. Choose a **Grade**, **Topic**, **Difficulty** and number of **Questions**. You can practise across a whole grade, a chapter or a single lesson.

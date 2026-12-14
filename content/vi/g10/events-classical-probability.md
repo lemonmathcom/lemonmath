@@ -188,7 +188,7 @@ Nhìn lại buổi bốc thăm ở đầu bài: dù lớp có nhiều bạn nữ
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý vài bước đầu. Bạn cứ tự làm trước, sai cũng không sao; đối chiếu với lời giải sau mới thấy mình hiểu đến đâu.
+**Gợi ý cho bài đầu.** Trong các mặt xúc xắc, mặt nào thỏa điều kiện chia hết?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Tính xác suất để số chấm xuất hiện chia hết cho $3$.

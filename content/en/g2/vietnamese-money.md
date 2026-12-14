@@ -96,8 +96,8 @@ Answer: $4\,000$ dong.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting the thousands when adding money.** Wrong: $2\,000$ dong $+\ 5\,000$ dong $=7$ dong. Why it is wrong: 2 thousand plus 5 thousand is 7 thousand, not 7. Right: $7\,000$ dong.
-- **Adding the number of notes instead of the amounts.** Wrong: three $2\,000$ dong notes make $5\,000$ dong because $3+2=5$. Why it is wrong: each note is 2 thousand dong, and three notes make $2+2+2=6$ thousand dong. Right: $6\,000$ dong.
+- **Forgetting the thousands when adding money.** **Incorrect** $2\,000$ dong $+\ 5\,000$ dong $=7$ dong. **Why?** 2 thousand plus 5 thousand is 7 thousand, not 7. **Correction** $7\,000$ dong.
+- **Adding the number of notes instead of the amounts.** **Incorrect** three $2\,000$ dong notes make $5\,000$ dong because $3+2=5$. **Why?** Each note is 2 thousand dong, and three notes make $2+2+2=6$ thousand dong. **Correction** $6\,000$ dong.
 - **Forgetting the unit in the answer.** Wrong: "Answer: $4\,000$". Right: "Answer: $4\,000$ dong".
 :::
 
@@ -122,7 +122,7 @@ Answer: $4\,000$ dong.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many thousands of đồng does each amount represent?
 
 :::exercise
 Write how to say these amounts of money: $2\,000$ dong, $10\,000$ dong, $50\,000$ dong.

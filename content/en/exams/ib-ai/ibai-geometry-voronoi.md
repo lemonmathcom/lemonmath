@@ -122,6 +122,8 @@ So the estimate is the value at $B$, $18$ mm, answer **D**. Option C averages th
 
 ## Similar exercises
 
+**A question to start with.** Which angle lies opposite the known side?
+
 :::exercise
 In triangle $ABC$, $a=10$ cm, $A=40^\circ$ and $B=65^\circ$. Find $b$.
 

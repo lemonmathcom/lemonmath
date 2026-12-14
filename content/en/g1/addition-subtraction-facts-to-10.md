@@ -96,9 +96,9 @@ So there are $4$ rabbits in the yard.
 :::
 
 :::warning Mistakes to watch out for
-- **Taking the bigger number from the smaller.** Wrong: from the numbers $3$, $4$, $7$ writing $3-4=7$. Why it is wrong: you cannot take $4$ away from $3$. Right: $7-4=3$.
-- **Putting the biggest number in the wrong place.** Wrong: $3+7=4$. Why it is wrong: the biggest number must be the answer of the addition. Right: $3+4=7$.
-- **Missing a sum.** Wrong: writing only two sums from three numbers. Why it is wrong: the swapped sum is missing. Right: there are four sums.
+- **Taking the bigger number from the smaller.** **Incorrect** from the numbers $3$, $4$, $7$ writing $3-4=7$. **Why?** You cannot take $4$ away from $3$. **Correction** $7-4=3$.
+- **Putting the biggest number in the wrong place.** **Incorrect** $3+7=4$. **Why?** The biggest number must be the answer of the addition. **Correction** $3+4=7$.
+- **Missing a sum.** **Incorrect** writing only two sums from three numbers. **Why?** The swapped sum is missing. **Correction** There are four sums.
 
 Lots of children make these slips at first. Remember one thing: the biggest number is always the answer of the addition.
 :::
@@ -126,7 +126,7 @@ Back to Lan's question: as well as the addition she wrote, Lan can write one mor
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first. If you get it wrong, that is fine: read the solution and try again.
+**A question to start with.** Which group is left when you take two objects away from five?
 
 :::exercise
 You know $2+3=5$. Work out $5-2$.

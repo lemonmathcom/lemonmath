@@ -72,7 +72,7 @@ Cho tam giác $ABC$ vuông tại $A$. Chứng minh rằng $AC$ là tiếp tuyế
 Vậy $AC$ là tiếp tuyến của $(B; BA)$ tại $A$ (dấu hiệu nhận biết tiếp tuyến).
 :::
 
-Nhờ có góc vuông ở tiếp điểm, độ dài tiếp tuyến tính được bằng định lí Pythagore. Việc của bạn là nhìn ra tam giác vuông.
+Nhờ có góc vuông ở tiếp điểm, độ dài tiếp tuyến tính được bằng định lí Pythagore. Việc của em là nhìn ra tam giác vuông.
 
 :::example Độ dài tiếp tuyến
 Từ điểm $M$ cách tâm $O$ của đường tròn $(O; 6\text{ cm})$ là $10$ cm, kẻ tiếp tuyến $MA$ ($A$ là tiếp điểm). Tính $MA$.
@@ -126,8 +126,8 @@ Vậy $MA=AB=5\sqrt3\approx8{,}66$ cm, $\widehat{AMB}=60^\circ$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Đo $d$ đến một điểm bất kì của đường thẳng.** Sai: "$M\in a$, $OM=7>5$ nên $a$ không giao $(O; 5)$". Lí do sai: $d=OH$ với $OH\perp a$, ngắn hơn $OM$. Đúng: tính $OH$.
-- **Kết luận tiếp tuyến khi chưa đủ điều kiện.** Sai: "$a\perp OA$ nên $a$ là tiếp tuyến". Lí do sai: còn cần $A$ thuộc đường tròn. Đúng: kiểm tra cả hai điều kiện.
+- **Đo $d$ đến một điểm bất kì của đường thẳng.** **Dòng sai** "$M\in a$, $OM=7>5$ nên $a$ không giao $(O; 5)$". **Vì sao?** $d=OH$ với $OH\perp a$, ngắn hơn $OM$. **Sửa lại** Tính $OH$.
+- **Kết luận tiếp tuyến khi chưa đủ điều kiện.** **Dòng sai** "$a\perp OA$ nên $a$ là tiếp tuyến". **Vì sao?** Còn cần $A$ thuộc đường tròn. **Sửa lại** Kiểm tra cả hai điều kiện.
 
 Lỗi đầu tiên hay gặp vì khoảng cách từ một điểm đến đường thẳng phải đo theo đường vuông góc, đoạn ngắn nhất. Bạn nhớ kẻ đường vuông góc từ tâm trước khi tính.
 :::
@@ -154,7 +154,7 @@ Quay lại trạm phát sóng: con đường gần trạm hơn bán kính phủ 
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Khoảng cách từ tâm đến mỗi đường thẳng so với bán kính thế nào?
 
 :::exercise
 Ba đường thẳng cách tâm của đường tròn $(O; 6\text{ cm})$ lần lượt $4$ cm, $6$ cm, $7{,}5$ cm. Xác định vị trí của mỗi đường thẳng đối với đường tròn.

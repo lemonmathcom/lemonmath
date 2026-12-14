@@ -8,9 +8,9 @@ lead: Chọn kì thi để xem lộ trình, ví dụ mẫu và đề luyện có
 
 Nếu chuẩn bị xét tuyển đại học, xem [bảng so sánh các kỳ thi đánh giá năng lực và tư duy](lesson:dgnl-tong-quan) để chọn kỳ thi và tìm đề tham khảo chính thức.
 
-Ôn thi dễ làm người ta hoang mang: quá nhiều thứ phải học mà không biết bắt đầu từ đâu. Vì vậy mỗi kì thi ở trên có một lộ trình riêng, và lộ trình nào cũng đi theo cùng một trình tự, để bạn chỉ việc đi từng bước:
+Mở lộ trình của kì thi bạn định dự. Thử đọc một câu mẫu trước. Nếu chưa nhận ra dạng bài, bắt đầu từ phần giới thiệu. Nếu đã biết mình vướng ở chủ đề nào, bạn có thể chuyển thẳng đến chủ đề đó.
 
-1. **Hiểu đề thi.** Bài mở đầu nói rõ cấu trúc đề, cách chấm điểm, phần nào được dùng máy tính và kế hoạch ôn theo tuần.
+1. **Hiểu đề thi.** Bài mở đầu nêu cấu trúc, thang điểm, cách dùng máy tính và kế hoạch ôn theo tuần.
 2. **Ôn theo chủ đề.** Mỗi chủ đề có phần lí thuyết ngắn gọn, ví dụ mẫu viết đúng kiểu câu hỏi của kì thi đó, bài tập tương tự (làm theo mẫu) và bài tập vận dụng (tình huống mới, bài thực tế).
 3. **Kiểm tra mini.** Cuối mỗi bài có bài kiểm tra chấm điểm ngay để bạn biết mình đã vững hay chưa.
 4. **Đề luyện.** Đề đủ thời lượng, đúng cấu trúc, có đáp án và lời giải từng câu.

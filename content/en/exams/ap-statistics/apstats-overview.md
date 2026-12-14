@@ -14,6 +14,8 @@ type: guide
 
 Where do the marks in AP Statistics actually come from? To answer, it helps to see the whole course first. AP Statistics is a College Board course equivalent to a one-semester introductory college statistics course. For the 2026–27 school year the course was revised: nine units became five, several topics were removed, and the exam was redesigned. Students from the Vietnamese curriculum usually find the calculations easy. The real challenge is **writing**: explaining methods, checking conditions and stating conclusions in context. These lessons are written for the revised course, so older review books and practice tests will not match it exactly. Below you will find the whole exam laid out, so you know what to revise and in what order.
 
+Underline the verb in a statistics question. Are you being asked to calculate a number, explain its meaning or assess a claim?
+
 ## The exam from May 2027
 
 First, how you will sit the exam. The whole exam is taken in the **Bluebook** app. A graphing calculator is allowed, Desmos is built into Bluebook, and a formula sheet with tables is provided. The table below shows the two sections.

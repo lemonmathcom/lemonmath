@@ -145,10 +145,10 @@ So $AE=9.6$ m and $EC=14.4$ m.
 :::
 
 :::warning Common mistakes
-- **Mixing up the ratios.** Wrong: $\dfrac{AD}{DB}=\dfrac{AE}{AC}$. Why it is wrong: the left side compares a part with a part, the right side compares a part with the whole side. Right: $\dfrac{AD}{DB}=\dfrac{AE}{EC}$ or $\dfrac{AD}{AB}=\dfrac{AE}{AC}$.
-- **Using the theorem without parallel lines.** Wrong: take any $D\in AB$ and $E\in AC$ and write $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. Why it is wrong: this equality holds only when $DE\parallel BC$. Right: first make sure that $DE\parallel BC$, then write the ratios.
-- **Forming a ratio with different units.** Wrong: $\dfrac{6\text{ cm}}{45\text{ mm}}=\dfrac{6}{45}$. Why it is wrong: the lengths are not in the same unit, so $6$ and $45$ cannot be compared. Right: convert $6$ cm $=60$ mm and form $\dfrac{60}{45}=\dfrac43$.
-- **Comparing segments that do not correspond in the converse.** Wrong: conclude $DE\parallel BC$ from $\dfrac{AD}{AB}=\dfrac{EC}{AC}$. Why it is wrong: $EC$ is the part far from $A$, but $AD$ is the part near $A$, so they do not correspond. Right: compare $\dfrac{AD}{AB}$ with $\dfrac{AE}{AC}$, or $\dfrac{AD}{DB}$ with $\dfrac{AE}{EC}$.
+- **Mixing up the ratios.** **Incorrect** $\dfrac{AD}{DB}=\dfrac{AE}{AC}$. **Why?** The left side compares a part with a part, the right side compares a part with the whole side. **Correction** $\dfrac{AD}{DB}=\dfrac{AE}{EC}$ or $\dfrac{AD}{AB}=\dfrac{AE}{AC}$.
+- **Using the theorem without parallel lines.** **Incorrect** take any $D\in AB$ and $E\in AC$ and write $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. **Why?** This equality holds only when $DE\parallel BC$. **Correction** First make sure that $DE\parallel BC$, then write the ratios.
+- **Forming a ratio with different units.** **Incorrect** $\dfrac{6\text{ cm}}{45\text{ mm}}=\dfrac{6}{45}$. **Why?** The lengths are not in the same unit, so $6$ and $45$ cannot be compared. **Correction** Convert $6$ cm $=60$ mm and form $\dfrac{60}{45}=\dfrac43$.
+- **Comparing segments that do not correspond in the converse.** **Incorrect** conclude $DE\parallel BC$ from $\dfrac{AD}{AB}=\dfrac{EC}{AC}$. **Why?** $EC$ is the part far from $A$, but $AD$ is the part near $A$, so they do not correspond. **Correction** Compare $\dfrac{AD}{AB}$ with $\dfrac{AE}{AC}$, or $\dfrac{AD}{DB}$ with $\dfrac{AE}{EC}$.
 :::
 
 **Connection.** The intercept theorem uses proportions from Grade 7 and simple equation solving. It is also the foundation of the next lesson: when $D$ and $E$ are the midpoints of $AB$ and $AC$, we have $\dfrac{AD}{AB}=\dfrac{AE}{AC}=\dfrac12$, and we get the midsegment of a triangle.
@@ -177,7 +177,7 @@ So $AE=9.6$ m and $EC=14.4$ m.
 
 ## Practice
 
-Each exercise has the key facts and a hint on the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which unit will you use for both lengths?
 
 :::exercise
 Let $AB=15$ cm and $CD=1.2$ dm. Find the ratio $\dfrac{AB}{CD}$.

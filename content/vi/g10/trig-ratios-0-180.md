@@ -265,7 +265,7 @@ Trở lại thanh chắn ở đầu bài: quay đến $150^\circ$, đầu thanh 
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước; gặp góc tù thì vẽ phác nửa đường tròn để biết dấu trước khi tính. Sau đó hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Góc bù với góc đã cho có số đo bao nhiêu?
 
 :::exercise
 Dùng quy tắc góc bù nhau để tìm $\sin150^\circ$, $\cos150^\circ$, $\tan150^\circ$, $\cot150^\circ$.

@@ -172,9 +172,9 @@ So the average cost per leaflet is $7\,000$ dong for $100$ leaflets and $5\,500$
 :::
 
 :::warning Mistakes to watch out for
-- **Cancelling terms instead of factors.** Wrong: $\dfrac{x+2}{x}=2$ (cancelling $x$ above and below). Why it is wrong: $x+2$ is a sum, not a product with a factor $x$; for $x=1$ we get $\dfrac{3}{1}=3\neq2$. Right: $\dfrac{x+2}{x}$ cannot be simplified.
-- **Changing signs wrongly.** Wrong: $\dfrac{x-3}{3-x}=1$. Why it is wrong: $3-x=-(x-3)$. Right: $\dfrac{x-3}{3-x}=-1$.
-- **Forgetting when the fraction is defined.** Wrong: saying $\dfrac{x^2-4}{x+2}=x-2$ for every $x$. Why it is wrong: the fraction on the left is not defined when $x=-2$. Right: $\dfrac{x^2-4}{x+2}=x-2$ for $x\neq-2$.
+- **Cancelling terms instead of factors.** **Incorrect** $\dfrac{x+2}{x}=2$ (cancelling $x$ above and below). **Why?** $x+2$ is a sum, not a product with a factor $x$; for $x=1$ we get $\dfrac{3}{1}=3\neq2$. **Correction** $\dfrac{x+2}{x}$ cannot be simplified.
+- **Changing signs wrongly.** **Incorrect** $\dfrac{x-3}{3-x}=1$. **Why?** $3-x=-(x-3)$. **Correction** $\dfrac{x-3}{3-x}=-1$.
+- **Forgetting when the fraction is defined.** **Incorrect** saying $\dfrac{x^2-4}{x+2}=x-2$ for every $x$. **Why?** The fraction on the left is not defined when $x=-2$. **Correction** $\dfrac{x^2-4}{x+2}=x-2$ for $x\neq-2$.
 :::
 
 Now it is your turn. Type your answer in the box, for example `(x - 3)/3`, or press **Maths keyboard** to write fractions as you would on paper, then press **Check**. The page checks the value, so $\dfrac{x-3}{3}$ and $\dfrac{x}{3}-1$ both count as correct; if the expression can still be simplified, the page will tell you.
@@ -236,7 +236,7 @@ So $\dfrac{2-x}{x^2-4}=-\dfrac{1}{x+2}$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Are the numerator and denominator both polynomials?
 
 :::exercise
 Which of these expressions are algebraic fractions?

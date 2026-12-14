@@ -147,8 +147,8 @@ So the probability of choosing a number divisible by $10$ is $\dfrac{1}{10}$.
 
 :::warning Common mistakes
 - **Writing the ratio upside down.** Many people slip here. Wrong: $P(\text{red})=\dfrac{12}{5}$. Why it is wrong: a probability cannot be greater than $1$. Right: $\dfrac{5}{12}$, the number of favourable outcomes divided by the number of possible outcomes.
-- **Miscounting the favourable outcomes.** Wrong: the prime scores on a die are $1, 2, 3, 5$, so $P=\dfrac46$. Why it is wrong: $1$ is not a prime number. Right: $2, 3, 5$, so $P=\dfrac36=\dfrac12$.
-- **Treating every colour as equally likely.** Wrong: the box has $3$ colours, so each colour has probability $\dfrac13$. Why it is wrong: the colours have different numbers of marbles, so their chances differ. Right: treat each marble as one outcome and count the marbles of that colour.
+- **Miscounting the favourable outcomes.** **Incorrect** the prime scores on a die are $1, 2, 3, 5$, so $P=\dfrac46$. **Why?** $1$ is not a prime number. **Correction** $2, 3, 5$, so $P=\dfrac36=\dfrac12$.
+- **Treating every colour as equally likely.** **Incorrect** the box has $3$ colours, so each colour has probability $\dfrac13$. **Why?** The colours have different numbers of marbles, so their chances differ. **Correction** Treat each marble as one outcome and count the marbles of that colour.
 :::
 
 ## Key terms
@@ -176,7 +176,7 @@ Back to the opening question: the chance of a red marble is no longer just "like
 
 ## Practice
 
-Each exercise comes with a reminder of what you need and hints for the steps. Try it yourself first. Correcting a mistake is part of learning. Then open the solution.
+**A question to start with.** Which scores are possible on one roll?
 
 :::exercise
 Roll a fair die.

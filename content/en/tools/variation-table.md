@@ -3,6 +3,10 @@ title: Variation Table & Sign Chart Maker – Copy into Word
 description: Build and preview variation tables and sign charts with arrows, infinity, undefined points and LaTeX. Copy into Word or download PNG, SVG or PDF.
 ---
 
+## Try an example
+
+Sketch a table for $y=x^2$ on paper first. Mark $0$ on the $x$ row. Reading from left to right, where should the arrows change direction? Compare your sketch with the preview.
+
 ## How to use it
 
 1. Pick a **template** close to the table you need (cubic, quadratic, quartic, rational function, sign chart of a quadratic, sign chart of a quotient), or edit the table that is already there.

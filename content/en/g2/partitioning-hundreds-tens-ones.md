@@ -81,9 +81,9 @@ So the shop has $519$ pens, and $519=500+10+9$.
 :::
 
 :::warning Mistakes to watch out for
-- **Adding the digits.** Wrong: "$453=4+5+3$". Why it is wrong: $4+5+3=12$, and that is not $453$. Right: $453=400+50+3$.
-- **Forgetting the value of the place.** Wrong: "$345=300+4+5$". Why it is wrong: the digit $4$ in the tens place has the value $40$. Right: $345=300+40+5$.
-- **Going wrong with a $0$.** Wrong: "$305=300+50$". Why it is wrong: $305$ has $0$ tens, so there is no tens part. The $5$ is $5$ ones. Right: $305=300+5$.
+- **Adding the digits.** **Incorrect** "$453=4+5+3$". **Why?** $4+5+3=12$, and that is not $453$. **Correction** $453=400+50+3$.
+- **Forgetting the value of the place.** **Incorrect** "$345=300+4+5$". **Why?** The digit $4$ in the tens place has the value $40$. **Correction** $345=300+40+5$.
+- **Going wrong with a $0$.** **Incorrect** "$305=300+50$". **Why?** $305$ has $0$ tens, so there is no tens part. The $5$ is $5$ ones. **Correction** $305=300+5$.
 :::
 
 ## Key terms
@@ -109,7 +109,7 @@ Back to our opening question: the library's books can be written as hundreds, te
 
 ## Practice
 
-Each exercise has what you need to remember and a hint to start you off. Have a go on your own first, then open the solution to check.
+**A question to start with.** How many hundreds does the first digit show?
 
 :::exercise
 Write as a sum of hundreds, tens and ones.

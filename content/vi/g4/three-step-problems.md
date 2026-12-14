@@ -130,8 +130,8 @@ $$108\times25\,000=2\,700\,000\ \text{(đồng)}.$$
 **Kết nối.** Em đã dùng các phép tính và công thức chu vi ở các bài trước. Bài toán có ba bước tính chỉ là ba bài toán một bước nối với nhau, và câu hỏi của bước trước là dữ kiện của bước sau.
 
 :::warning Những lỗi em hay gặp
-- **Bỏ sót một bước.** Sai: bài của mẹ Lan, số tiền trả lại là $150\,000-84\,000=66\,000$ đồng. Vì sao sai: em quên tiền chai nước $12\,000$ đồng. Đúng: $150\,000-96\,000=54\,000$ đồng.
-- **Hiểu sai "gấp đôi".** Sai: buổi chiều bán gấp đôi buổi sáng, được $125+2=127$ kg. Vì sao sai: gấp đôi là nhân với $2$, không phải cộng thêm $2$. Đúng: $125\times2=250$ kg.
+- **Bỏ sót một bước.** **Dòng sai** bài của mẹ Lan, số tiền trả lại là $150\,000-84\,000=66\,000$ đồng. **Vì sao?** Em quên tiền chai nước $12\,000$ đồng. **Sửa lại** $150\,000-96\,000=54\,000$ đồng.
+- **Hiểu sai "gấp đôi".** **Dòng sai** buổi chiều bán gấp đôi buổi sáng, được $125+2=127$ kg. **Vì sao?** Gấp đôi là nhân với $2$, không phải cộng thêm $2$. **Sửa lại** $125\times2=250$ kg.
 - **Quên đơn vị ở đáp số.** Sai: "Đáp số: $225$". Đúng: "Đáp số: $225$ kg gạo".
 :::
 
@@ -158,7 +158,7 @@ $$108\times25\,000=2\,700\,000\ \text{(đồng)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đề cho biết trực tiếp sản lượng của ngày nào?
 
 :::exercise
 Một xưởng (số liệu giả định) ngày thứ nhất làm được $1\,250$ chiếc áo, ngày thứ hai làm gấp đôi ngày thứ nhất, ngày thứ ba làm ít hơn ngày thứ hai $300$ chiếc. Hỏi cả ba ngày xưởng làm được bao nhiêu chiếc áo?

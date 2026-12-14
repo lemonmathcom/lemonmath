@@ -11,7 +11,7 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép cộng.
 :::
 
-Lan đang có $3$ viên bi. Mai cho Lan thêm $2$ viên bi nữa. Em đoán xem bây giờ Lan có tất cả bao nhiêu viên bi?
+Lan đang có $3$ viên bi. Mai cho Lan thêm $2$ viên bi nữa. Em hãy đoán xem bây giờ Lan có tất cả bao nhiêu viên bi?
 
 Em đã biết $5$ gồm $3$ và $2$. Hôm nay em viết điều đó thành một phép tính, gọi là phép cộng. Có phép tính rồi, em không cần bày bi ra đếm mỗi lần.
 
@@ -91,8 +91,8 @@ Vậy nhà bà có $9$ con.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đếm cả số đầu thêm lần nữa.** Sai: $3+2=6$ vì đếm "ba, bốn, năm, sáu". Vì sao sai: em đếm thêm $3$ số thay vì $2$ số. Đúng: đếm thêm đúng $2$ số: bốn, năm. Vậy $3+2=5$.
-- **Viết dấu bằng sai chỗ.** Sai: $3+2$ viết thành $5=3+2$ rồi quên cách đọc. Vì sao sai: dễ lẫn kết quả với phép tính. Đúng: viết phép tính trước, kết quả sau dấu $=$.
+- **Đếm cả số đầu thêm lần nữa.** **Dòng sai** $3+2=6$ vì đếm "ba, bốn, năm, sáu". **Vì sao?** Em đếm thêm $3$ số thay vì $2$ số. **Sửa lại** Đếm thêm đúng $2$ số: bốn, năm. Vậy $3+2=5$.
+- **Viết dấu bằng sai chỗ.** **Dòng sai** $3+2$ viết thành $5=3+2$ rồi quên cách đọc. **Vì sao?** Dễ lẫn kết quả với phép tính. **Sửa lại** Viết phép tính trước, kết quả sau dấu $=$.
 - **Bài có lời văn quên đơn vị.** Sai: "Đáp số: $9$". Đúng: "Đáp số: $9$ con".
 
 Lỗi đầu tiên rất nhiều bạn hay mắc. Em nhớ: không đếm lại số đầu, chỉ đếm thêm đúng bằng số thứ hai.
@@ -122,7 +122,7 @@ Quay lại câu hỏi đầu bài: ba viên bi thêm hai viên bi là năm viên
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức và gợi ý để em bắt đầu. Em cứ tự làm trước. Nếu sai cũng không sao, em xem lời giải rồi thử lại.
+**Gợi ý cho bài đầu.** Bắt đầu từ hai, em đếm thêm mấy tiếng?
 
 :::exercise
 Tính $2+3$.

@@ -119,9 +119,9 @@ Answer: 4 days.
 :::
 
 :::warning Mistakes to watch out for
-- **Reading the wrong hand.** Wrong: the long hand points to 12 and the short hand points to 3, and you read 12 o'clock. Why it is wrong: the short hand shows the hour. Right: 3 o'clock.
-- **Getting the order of the days wrong.** Wrong: after Friday comes Sunday. Why it is wrong: Saturday is between Friday and Sunday. Right: Friday, Saturday, Sunday.
-- **Mixing up yesterday and tomorrow.** Wrong: today is Wednesday, so yesterday is Thursday. Why it is wrong: yesterday has already gone and comes before today. Right: yesterday is Tuesday.
+- **Reading the wrong hand.** **Incorrect** the long hand points to 12 and the short hand points to 3, and you read 12 o'clock. **Why?** The short hand shows the hour. **Correction** 3 o'clock.
+- **Getting the order of the days wrong.** **Incorrect** after Friday comes Sunday. **Why?** Saturday is between Friday and Sunday. **Correction** Friday, Saturday, Sunday.
+- **Mixing up yesterday and tomorrow.** **Incorrect** today is Wednesday, so yesterday is Thursday. **Why?** Yesterday has already gone and comes before today. **Correction** Yesterday is Tuesday.
 :::
 
 ## Key terms
@@ -149,7 +149,7 @@ Answer: 4 days.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which hand shows the hour?
 
 :::exercise
 On a clock the long hand points to 12 and the short hand points to 8. What time does the clock show?

@@ -148,7 +148,7 @@ Back to the cake: shared equally among four friends, each friend gets one quarte
 
 ## Practice
 
-Every exercise has the key idea and a hint to get you started. Have a go on your own first, use the hint if you get stuck, and open the solution last to check.
+**A question to start with.** How many equal parts does each shape have?
 
 :::exercise
 Each shape is split into equal parts. Write the fraction for one part:

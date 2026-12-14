@@ -7,6 +7,8 @@ type: exam
 
 Đề này làm trong $40$ phút, thang điểm $10$, giống như một buổi thi thật. Em in đề ra giấy hoặc chép vào vở, rồi làm một mạch, đừng xem lời giải giữa chừng. Làm xong, em mở từng lời giải để tự chấm và đánh dấu những câu chưa đúng. Những câu đó cho em biết nên ôn lại phần nào. Đừng lo nếu còn vài câu sai: tìm ra chỗ yếu lúc này vẫn tốt hơn là gặp nó trong phòng thi.
 
+Em đặt một tờ giấy nháp cạnh đề. Nếu chưa làm được một câu, ghi số câu ấy vào góc giấy. Trước khi hết giờ, nhìn lại góc giấy để nhớ câu nào cần làm tiếp.
+
 ## Phần 1. Trắc nghiệm (4 điểm)
 
 :::exercise

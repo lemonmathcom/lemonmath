@@ -19,11 +19,11 @@ Viết thành phương trình, ta cần giải $\sqrt{100-d^2}=d+2$. Ẩn nằm 
 
 ### Khám phá: bình phương thêm nghiệm
 
-Ta thử với một phương trình nhỏ, $\sqrt{x+6}=x$, và cứ làm theo ý tự nhiên là bình phương hai vế:
+Ta thử với một phương trình nhỏ, $\sqrt{x+6}=x$, và cứ làm theo ý tự nhiên là bình phương hai vế.
 
 $$x+6=x^2\iff x^2-x-6=0\iff x=3\ \text{ hoặc }\ x=-2.$$
 
-Có hai giá trị, trông rất ổn. Nhưng cẩn thận một chút, ta thay lại vào phương trình ban đầu:
+Có hai giá trị, trông rất ổn. Nhưng cẩn thận một chút, ta thay lại vào phương trình ban đầu.
 
 | $x$ | vế trái $\sqrt{x+6}$ | vế phải $x$ | kết quả |
 |---|---|---|---|
@@ -139,8 +139,8 @@ Vậy chân thang cách tường $6$ m và đầu thang ở độ cao $h=8$ m.
 
 :::warning Những sai lầm thường gặp
 - **Không thử lại.** Đây là lỗi phổ biến nhất của bài này. Sai: "$\sqrt{x+6}=x\Rightarrow x^2-x-6=0$, nên $S=\{-2; 3\}$". Lí do sai: bình phương có thể thêm nghiệm; $x=-2$ cho $\sqrt4=2\neq-2$. Đúng: $S=\{3\}$.
-- **Bình phương sai một nhị thức.** Sai: $(x-1)^2=x^2-1$. Lí do sai: thiếu số hạng $-2x$. Đúng: $(x-1)^2=x^2-2x+1$.
-- **Quên điều kiện vế phải.** Sai: chỉ kiểm tra biểu thức dưới căn $2x+1\ge 0$ rồi nhận cả $x=0$ cho $\sqrt{2x+1}=x-1$. Lí do sai: vế trái không âm nên vế phải cũng phải không âm, mà $0-1<0$. Đúng: cần $x-1\ge 0$, chỉ nhận $x=4$.
+- **Bình phương sai một nhị thức.** **Dòng sai** $(x-1)^2=x^2-1$. **Vì sao?** Thiếu số hạng $-2x$. **Sửa lại** $(x-1)^2=x^2-2x+1$.
+- **Quên điều kiện vế phải.** **Dòng sai** chỉ kiểm tra biểu thức dưới căn $2x+1\ge 0$ rồi nhận cả $x=0$ cho $\sqrt{2x+1}=x-1$. **Vì sao?** Vế trái không âm nên vế phải cũng phải không âm, mà $0-1<0$. **Sửa lại** Cần $x-1\ge 0$, chỉ nhận $x=4$.
 :::
 
 ## Thuật ngữ
@@ -168,7 +168,7 @@ Vậy chân thang cách tường $6$ m và đầu thang ở độ cao $h=8$ m.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý vài bước đầu. Bạn cứ tự làm trước, sai cũng không sao; đối chiếu với lời giải sau mới thấy mình hiểu đến đâu.
+**Gợi ý cho bài đầu.** Cả hai biểu thức dưới căn phải thỏa điều kiện gì?
 
 :::exercise
 Giải $\sqrt{x+5}=\sqrt{3x-1}$.

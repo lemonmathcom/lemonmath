@@ -90,9 +90,9 @@ So Nam should use the $4$ tins of milk.
 :::
 
 :::warning Mistakes to watch out for
-- **Thinking a ball has a flat face.** Wrong: "A ball has $1$ flat face." Why it is wrong: feel all over a ball and it is curved everywhere, with no flat part at all. Right: a sphere has $0$ flat faces.
-- **Forgetting the curved surface of a cylinder.** Wrong: "A tin has only $2$ flat faces." Why it is wrong: run your hand round the side of the tin and you feel a curved surface. Right: a tin has $2$ flat faces and $1$ curved surface.
-- **Mixing up a box with a cylinder.** Wrong: "A box with square corners is a cylinder." Why it is wrong: a box has corners, but a cylinder has two round bases and no corners. Right: only an object with two round bases is a cylinder.
+- **Thinking a ball has a flat face.** **Incorrect** "A ball has $1$ flat face." **Why?** Feel all over a ball and it is curved everywhere, with no flat part at all. **Correction** a sphere has $0$ flat faces.
+- **Forgetting the curved surface of a cylinder.** **Incorrect** "A tin has only $2$ flat faces." **Why?** Run your hand round the side of the tin and you feel a curved surface. **Correction** a tin has $2$ flat faces and $1$ curved surface.
+- **Mixing up a box with a cylinder.** **Incorrect** "A box with square corners is a cylinder." **Why?** a box has corners, but a cylinder has two round bases and no corners. **Correction** Only an object with two round bases is a cylinder.
 :::
 
 ## Key terms
@@ -117,7 +117,7 @@ Back to the opening question: why are the ball and the tin different? The tin ha
 
 ## Practice
 
-Each exercise comes with what you need to know and a hint for how to start. Try it yourself first. If an answer is not right, that is fine: it shows you what to look at again. Then open the solution.
+**A question to start with.** Which object has two flat circular faces?
 
 :::exercise
 Is each object a cylinder or a sphere?

@@ -104,8 +104,8 @@ Vậy cửa hàng bán được $16$ cái bánh rán.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Không kiểm tra tổng.** Sai: bảng cộng ra $23$ trong khi đã hỏi $24$ bạn, mà em không đếm lại. Vì sao sai: hai số lệch nhau nghĩa là đã bỏ sót một bạn. Đúng: cộng các số trong bảng rồi so với số bạn được hỏi.
-- **Nhầm tăng dần với giảm dần.** Sai: nói dãy $5, 9, 12$ là giảm dần. Vì sao sai: đi từ trái sang phải, các số đang to lên. Đúng: $5<9<12$ là tăng dần.
+- **Không kiểm tra tổng.** **Dòng sai** bảng cộng ra $23$ trong khi đã hỏi $24$ bạn, mà em không đếm lại. **Vì sao?** Hai số lệch nhau nghĩa là đã bỏ sót một bạn. **Sửa lại** Cộng các số trong bảng rồi so với số bạn được hỏi.
+- **Nhầm tăng dần với giảm dần.** **Dòng sai** nói dãy $5, 9, 12$ là giảm dần. **Vì sao?** Đi từ trái sang phải, các số đang to lên. **Sửa lại** $5<9<12$ là tăng dần.
 - **Xếp số mà bỏ tên.** Sai: xếp xong các số thời gian chạy mà không ghi đó là bạn nào. Đúng: luôn để tên đi kèm với từng số.
 
 Làm bảng số liệu ai cũng có lúc nhầm. Em quen tay kiểm tra lại từng bước là sẽ tránh được những lỗi này.
@@ -137,7 +137,7 @@ Quay lại câu hỏi đầu bài: nhờ bảng kiểm đếm, danh sách lộn 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, chưa ra thì xem gợi ý, rồi mới mở lời giải. Sai một lần cũng không sao, vì điều ta đang luyện là cách làm.
+**Gợi ý cho bài đầu.** Số nào cần đứng đầu khi xếp theo thứ tự tăng dần?
 
 :::exercise
 Xếp các số sau theo thứ tự tăng dần: $47, 39, 52, 40, 45$.

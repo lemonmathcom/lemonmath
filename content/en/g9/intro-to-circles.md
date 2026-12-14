@@ -102,8 +102,8 @@ So the point where the creases cross is the centre of the plate.
 :::
 
 :::warning Common mistakes
-- **Mixing up radius and diameter.** Wrong: "A circle with diameter $10$ cm has $R=10$ cm". Why it is wrong: the diameter is $2R$. Right: $R=5$ cm.
-- **Trusting the picture.** Wrong: "In the picture $M$ touches the circle, so $M$ is on the circle". Why it is wrong: a drawing is not exact. Right: compute $OM$ and compare it with $R$.
+- **Mixing up radius and diameter.** **Incorrect** "A circle with diameter $10$ cm has $R=10$ cm". **Why?** The diameter is $2R$. **Correction** $R=5$ cm.
+- **Trusting the picture.** **Incorrect** "In the picture $M$ touches the circle, so $M$ is on the circle". **Why?** a drawing is not exact. **Correction** Compute $OM$ and compare it with $R$.
 
 The second slip is easy to make because our eyes trust the picture. Whenever you need to decide, calculate the distance first and then compare.
 :::
@@ -129,7 +129,7 @@ Back to the schoolyard: An is on the line, Binh is outside the ring and Chi is i
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** What length do you compare the distance from the centre with?
 
 :::exercise
 Consider the circle $(O, 4\text{ cm})$ and three points $A$, $B$, $C$ with $OA=3$ cm, $OB=4$ cm and $OC=4.5$ cm. Does each point lie inside, on or outside the circle?

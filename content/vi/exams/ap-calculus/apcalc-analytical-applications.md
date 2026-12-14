@@ -14,6 +14,8 @@ minutes: 50
 
 Unit 5 là một trong những unit có trọng số lớn nhất của AB, và ý tưởng của nó quay lại trong gần như mọi câu tự luận có đồ thị hay bảng giá trị của $f'$. Phần tính toán thường ngắn. Điều đề thi thực sự kiểm tra là lập luận: viết "Vì $f'$ đổi dấu từ âm sang dương tại $x=2$" thì được điểm, còn "vì $f'(2)=0$" thì không. Vì vậy ta luyện cả phần toán lẫn câu chữ. Phần toán bạn đã quen từ chương khảo sát hàm số ở trường phổ thông; điểm mới là AP đòi bạn lí giải bằng lời.
 
+Phác một đường cong có tiếp tuyến nằm ngang. Thử vẽ thêm một đường cũng có tiếp tuyến nằm ngang nhưng vẫn đi lên qua điểm tiếp xúc. Dấu của đạo hàm ở hai bên khác nhau thế nào?
+
 ## Hai định lí về sự tồn tại
 
 :::theorem Định lí giá trị trung bình (Mean Value Theorem, MVT)

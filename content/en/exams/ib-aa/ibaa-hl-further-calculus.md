@@ -105,6 +105,8 @@ Do not worry if you make a few of these at first. Note each mistake and its fix,
 
 ## Similar exercises
 
+**A question to start with.** Which powers occur in the cosine expansion about zero?
+
 :::exercise A cosine series
 Find the Maclaurin series of $\cos2x$ up to the term in $x^4$. [3 marks]
 

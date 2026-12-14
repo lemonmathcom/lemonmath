@@ -311,9 +311,9 @@ Vậy trạm bơm đặt tại giao điểm $M$ của $d$ với đường trung 
 :::
 
 :::warning Những lỗi hay gặp
-- **Đọc nhầm cạnh đối diện của hai góc bằng nhau.** Sai: "Tam giác $ABC$ có $\widehat B=\widehat C$ nên $AB=BC$." Vì sao sai: cạnh nằm đối diện góc $B$ là $AC$ và đối diện góc $C$ là $AB$; hai cạnh bằng nhau là $AB$ và $AC$. Đúng: $AB=AC$, tam giác cân tại $A$.
-- **Tưởng đường vuông góc là đường trung trực.** Sai: "$d\perp AB$ nên mọi điểm trên $d$ cách đều $A$, $B$." Vì sao sai: đường trung trực phải vuông góc với $AB$ *và* đi qua trung điểm của $AB$. Đúng: kiểm tra cả hai điều kiện.
-- **Quên xét trường hợp $M$ trùng $I$.** Sai: xét tam giác $MIA$ và $MIB$ mà không nói gì khi $M$ trùng trung điểm $I$. Vì sao sai: khi $M\equiv I$ thì không có tam giác. Đúng: xét riêng trường hợp này, khi đó $MA=MB$ vì $I$ là trung điểm.
+- **Đọc nhầm cạnh đối diện của hai góc bằng nhau.** **Dòng sai** "Tam giác $ABC$ có $\widehat B=\widehat C$ nên $AB=BC$." **Vì sao?** Cạnh nằm đối diện góc $B$ là $AC$ và đối diện góc $C$ là $AB$; hai cạnh bằng nhau là $AB$ và $AC$. **Sửa lại** $AB=AC$, tam giác cân tại $A$.
+- **Tưởng đường vuông góc là đường trung trực.** **Dòng sai** "$d\perp AB$ nên mọi điểm trên $d$ cách đều $A$, $B$." **Vì sao?** Đường trung trực phải vuông góc với $AB$ *và* đi qua trung điểm của $AB$. **Sửa lại** Kiểm tra cả hai điều kiện.
+- **Quên xét trường hợp $M$ trùng $I$.** **Dòng sai** xét tam giác $MIA$ và $MIB$ mà không nói gì khi $M$ trùng trung điểm $I$. **Vì sao?** Khi $M\equiv I$ thì không có tam giác. **Sửa lại** Xét riêng trường hợp này, khi đó $MA=MB$ vì $I$ là trung điểm.
 :::
 
 **Kết nối.** Hai định lí về tam giác cân và hai định lí về đường trung trực đều được chứng minh bằng c.c.c, c.g.c, g.c.g. Chúng sẽ trở lại khi bạn học về đường trung trực và các đường đồng quy trong tam giác.
@@ -345,7 +345,7 @@ Với cái cọc ở đầu bài: mọi vị trí $M$ cách đều $A$, $B$ nằ
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đỉnh nào nằm đối diện cạnh đáy?
 
 :::exercise
 a) Tam giác $ABC$ cân tại $A$ có $\widehat A=70^\circ$. Tính $\widehat B$.

@@ -157,7 +157,7 @@ Quay lại câu chuyện của Archimedes: chỉ cần biết số cạnh và b�
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần nhớ và vài gợi ý để bắt đầu. Bạn cứ tự làm trước, vướng ở đâu thì đọc gợi ý, sau cùng mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Tổng số đo các góc trong của đa giác này được chia đều cho mấy góc?
 
 :::exercise
 Tính số đo mỗi góc của thập giác đều ($10$ cạnh) và của đa giác đều $12$ cạnh.

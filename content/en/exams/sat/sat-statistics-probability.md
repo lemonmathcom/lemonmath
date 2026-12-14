@@ -140,6 +140,8 @@ When a list is long, let Desmos do the arithmetic. Type a list such as `L=[3,9,4
 
 ## Similar exercises
 
+**A question to start with.** How can you use the mean to recover the total?
+
 :::exercise Student-produced response
 The mean of five numbers is 12. Four of the numbers are 10, 14, 9 and 15. What is the fifth number?
 

@@ -11,7 +11,7 @@ minutes: 20
 - Thử lại phép chia bằng phép nhân và giải bài toán có lời văn bằng phép chia.
 :::
 
-Một trường tiểu học (số liệu giả định) mua $1\,248$ quyển vở, chia đều cho $4$ lớp. Hỏi mỗi lớp nhận được bao nhiêu quyển vở?
+Một trường tiểu học (số liệu giả định) mua $1\,248$ quyển vở, chia đều cho $4$ lớp. Mỗi lớp nhận được bao nhiêu quyển vở?
 
 Số $1\,248$ có bốn chữ số, nhưng số chia chỉ có một chữ số. Em chia từng hàng, từ hàng lớn nhất sang hàng bé hơn, và phần còn lại của hàng này được đổi thành đơn vị của hàng sau. Bài này dạy em cách làm đó.
 
@@ -128,8 +128,8 @@ $$444+1=445\ \text{(hộp)}.$$
 **Kết nối.** Phép chia là phép tính ngược của phép nhân: nếu $a:b=c$ thì $c\times b=a$. Em dùng điều này để thử lại phép chia và để tìm thừa số chưa biết.
 
 :::warning Những lỗi em hay gặp
-- **Bỏ sót chữ số $0$ ở thương.** Sai: $6\,084:6=114$. Vì sao sai: sau khi hạ $0$, $0$ chia $6$ bằng $0$ nhưng em quên viết $0$ vào thương. Đúng: $6\,084:6=1\,014$.
-- **Số dư lớn hơn hoặc bằng số chia.** Sai: $7\,589:8=947$ (dư $13$). Vì sao sai: số dư $13$ còn chia được cho $8$, nên em phải tăng thương lên. Đúng: $7\,589:8=948$ (dư $5$).
+- **Bỏ sót chữ số $0$ ở thương.** **Dòng sai** $6\,084:6=114$. **Vì sao?** Sau khi hạ $0$, $0$ chia $6$ bằng $0$ nhưng em quên viết $0$ vào thương. **Sửa lại** $6\,084:6=1\,014$.
+- **Số dư lớn hơn hoặc bằng số chia.** **Dòng sai** $7\,589:8=947$ (dư $13$). **Vì sao?** Số dư $13$ còn chia được cho $8$, nên em phải tăng thương lên. **Sửa lại** $7\,589:8=948$ (dư $5$).
 - **Quên đơn vị trong bài toán có lời văn.** Sai: "Đáp số: $445$". Đúng: "Đáp số: $445$ hộp".
 :::
 
@@ -157,7 +157,7 @@ $$444+1=445\ \text{(hộp)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Chữ số đầu tiên có đủ để chia cho bốn không?
 
 :::exercise
 Tính: $3\,628:4$.

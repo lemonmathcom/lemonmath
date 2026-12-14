@@ -348,10 +348,10 @@ So class 6A likes football more ($37.5\%$ against $30\%$).
 :::
 
 :::warning Common mistakes
-- **A vertical axis that does not start at $0$.** Wrong: starting the vertical axis at $100$ to make the bars "look more different". Why it is wrong: the heights of the bars are no longer in proportion to the values, so the reader is misled. Right: the vertical axis of a bar chart must start at $0$ (see exercise 8).
-- **Uneven scale.** Wrong: marking $0$; $5$; $10$; $20$; $50$ at equal spacing on the vertical axis. Why it is wrong: each gap must stand for the same amount. Right: $0$; $10$; $20$; $30$; …
-- **Forgetting the key on a dual bar chart.** Wrong: drawing two bars side by side without saying which class each belongs to. Why it is wrong: the reader cannot tell what to compare. Right: always include a key for the two kinds of bar.
-- **Reading the wrong bar in a pair.** Wrong: reading the white bar as class 6A's value. Why it is wrong: you must check the key. Right: look at the key first, then read.
+- **A vertical axis that does not start at $0$.** **Incorrect** starting the vertical axis at $100$ to make the bars "look more different". **Why?** The heights of the bars are no longer in proportion to the values, so the reader is misled. **Correction** The vertical axis of a bar chart must start at $0$ (see exercise 8).
+- **Uneven scale.** **Incorrect** marking $0$; $5$; $10$; $20$; $50$ at equal spacing on the vertical axis. **Why?** Each gap must stand for the same amount. **Correction** $0$; $10$; $20$; $30$; …
+- **Forgetting the key on a dual bar chart.** **Incorrect** drawing two bars side by side without saying which class each belongs to. **Why?** The reader cannot tell what to compare. **Correction** Always include a key for the two kinds of bar.
+- **Reading the wrong bar in a pair.** **Incorrect** reading the white bar as class 6A's value. **Why?** You must check the key. **Correction** Look at the key first, then read.
 :::
 
 ## Key terms
@@ -378,7 +378,7 @@ The dual bar chart in this lesson shows at once something two pictograms could h
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which club does each bar represent?
 
 :::exercise
 Using the chart "Number of students in the school clubs":

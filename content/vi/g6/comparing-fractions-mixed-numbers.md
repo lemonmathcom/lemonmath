@@ -220,10 +220,10 @@ Vậy Chi đọc được nhiều nhất, Bình đọc được ít nhất.
 :::
 
 :::warning Những chỗ hay nhầm
-- **So sánh riêng tử, riêng mẫu khi khác mẫu.** Sai: $\dfrac{7}{10}>\dfrac{3}{4}$ "vì $7>3$ và $10>4$". Vì sao sai: mẫu khác nhau thì các phần to nhỏ khác nhau, không so tử trực tiếp được. Đúng: quy đồng thành $\dfrac{14}{20}<\dfrac{15}{20}$, nên $\dfrac{7}{10}<\dfrac{3}{4}$.
-- **So sánh tử âm như số tự nhiên.** Sai: $\dfrac{-15}{24}>\dfrac{-14}{24}$ "vì $15>14$". Vì sao sai: phải so sánh hai số nguyên $-15$ và $-14$, mà $-15<-14$. Đúng: $\dfrac{-15}{24}<\dfrac{-14}{24}$.
-- **So sánh khi mẫu còn âm.** Sai: $\dfrac{5}{-11}>\dfrac{-3}{11}$ "vì $5>-3$". Vì sao sai: quy tắc so sánh tử chỉ dùng khi hai phân số có cùng mẫu **dương**. Đúng: $\dfrac{5}{-11}=\dfrac{-5}{11}<\dfrac{-3}{11}$.
-- **Đổi hỗn số sai.** Sai: $2\dfrac{3}{7}=\dfrac{2\cdot3}{7}=\dfrac{6}{7}$. Vì sao sai: $2\dfrac37$ là $2+\dfrac37$, không phải $2\cdot\dfrac37$. Đúng: $2\dfrac{3}{7}=\dfrac{2\cdot7+3}{7}=\dfrac{17}{7}$.
+- **So sánh riêng tử, riêng mẫu khi khác mẫu.** **Dòng sai** $\dfrac{7}{10}>\dfrac{3}{4}$ "vì $7>3$ và $10>4$". **Vì sao?** Mẫu khác nhau thì các phần to nhỏ khác nhau, không so tử trực tiếp được. **Sửa lại** Quy đồng thành $\dfrac{14}{20}<\dfrac{15}{20}$, nên $\dfrac{7}{10}<\dfrac{3}{4}$.
+- **So sánh tử âm như số tự nhiên.** **Dòng sai** $\dfrac{-15}{24}>\dfrac{-14}{24}$ "vì $15>14$". **Vì sao?** Phải so sánh hai số nguyên $-15$ và $-14$, mà $-15<-14$. **Sửa lại** $\dfrac{-15}{24}<\dfrac{-14}{24}$.
+- **So sánh khi mẫu còn âm.** **Dòng sai** $\dfrac{5}{-11}>\dfrac{-3}{11}$ "vì $5>-3$". **Vì sao?** Quy tắc so sánh tử chỉ dùng khi hai phân số có cùng mẫu **dương**. **Sửa lại** $\dfrac{5}{-11}=\dfrac{-5}{11}<\dfrac{-3}{11}$.
+- **Đổi hỗn số sai.** **Dòng sai** $2\dfrac{3}{7}=\dfrac{2\cdot3}{7}=\dfrac{6}{7}$. **Vì sao?** $2\dfrac37$ là $2+\dfrac37$, không phải $2\cdot\dfrac37$. **Sửa lại** $2\dfrac{3}{7}=\dfrac{2\cdot7+3}{7}=\dfrac{17}{7}$.
 :::
 
 ## Thuật ngữ
@@ -253,7 +253,7 @@ Trở lại với An và Bình: $\dfrac{7}{10}=\dfrac{14}{20}$ còn $\dfrac{3}{4
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Mẫu chung cần chia hết cho những số nào?
 
 :::exercise
 Quy đồng mẫu các phân số sau:

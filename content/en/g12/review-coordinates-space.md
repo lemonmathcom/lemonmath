@@ -192,6 +192,8 @@ $$\sqrt5\cdot\frac{8}{\sqrt5}=8\ \text{(km)}.$$
 
 The exercises go from easy to hard, and each one says which exam format it follows. Work through them in order, and if one type gives you trouble, go back to the matching section above and try again.
 
+**A question to start with.** Which options can you eliminate by substituting the given point?
+
 :::exercise Multiple choice
 The plane through $M(1, -2, 3)$ with normal vector $\vec n=(2, -1, 1)$ has equation
 

@@ -116,9 +116,9 @@ $$10-7=3\ \text{(hours)}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Writing the same symbol four times in a row.** Wrong: writing $4$ as IIII. Why it is wrong: you must not write the same symbol more than three times in a row. Right: $4$ is written IV.
-- **Mixing up I on the right with I on the left.** Wrong: VI $=4$. Why it is wrong: I is to the right of V so it is added, $5+1=6$; only when I is to the left of V is it subtracted. Right: VI $=6$ and IV $=4$.
-- **Mixing up IX and XI.** Wrong: IX $=11$. Why it is wrong: I is to the left of X so it is subtracted, $10-1=9$. Right: IX $=9$ and XI $=11$.
+- **Writing the same symbol four times in a row.** **Incorrect** writing $4$ as IIII. **Why?** You must not write the same symbol more than three times in a row. **Correction** $4$ is written IV.
+- **Mixing up I on the right with I on the left.** **Incorrect** VI $=4$. **Why?** I is to the right of V so it is added, $5+1=6$; only when I is to the left of V is it subtracted. **Correction** VI $=6$ and IV $=4$.
+- **Mixing up IX and XI.** **Incorrect** IX $=11$. **Why?** I is to the left of X so it is subtracted, $10-1=9$. **Correction** IX $=9$ and XI $=11$.
 :::
 
 **Connection.** You are used to ordinary numbers, which use the digits $0$ to $9$. Roman numerals use other symbols, but you can still compare, add and subtract them by converting to ordinary numbers, and you will meet them on clock faces.
@@ -144,7 +144,7 @@ $$10-7=3\ \text{(hours)}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many vertical strokes follow the V in the first numeral?
 
 :::exercise
 Read the Roman numerals: a) VIII; b) XIII; c) XVII.

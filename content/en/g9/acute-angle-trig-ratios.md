@@ -167,7 +167,7 @@ The ladder question has its answer: from two sides of a right-angled triangle we
 
 ## Practice
 
-Each exercise comes with what you need to know and some steps to start. Try it yourself first, and open the solution when you are stuck. A little patience now will make the ratios feel natural.
+**A question to start with.** Which side is opposite the acute angle under consideration?
 
 :::exercise
 Triangle $ABC$ has a right angle at $A$, $AB=3$ and $AC=4$. Find the trigonometric ratios of angle $B$.

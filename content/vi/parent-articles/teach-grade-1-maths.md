@@ -7,15 +7,17 @@ order: 1
 date: 2026-12-13
 ---
 
-Lớp 1 là năm con làm quen với số, phép cộng, phép trừ trong phạm vi 10 rồi 100, với hình phẳng, hình khối, độ dài và cách xem giờ. Nghe thì đơn giản, nhưng đây là nền móng cho cả 11 năm học Toán sau này. Tin vui là bố mẹ **không cần là giáo viên** mới kèm con được. Những việc hiệu quả nhất lại rất đời thường.
+Lúc dọn cơm, bạn nhờ con lấy đũa. “Hôm nay nhà mình có bốn người. Con lấy giúp mẹ mấy đôi nhỉ?”
+
+Để con đặt một đôi cạnh mỗi bát. Còn bát nào chưa có đũa không? Có đôi nào thừa ra không? Con có thể quay lại lấy thêm hoặc cất bớt. Xong việc, thử hỏi “Thế bốn đôi là mấy chiếc?”
 
 ## 1. Nói chuyện về số mỗi ngày
 
 Nhóm nghiên cứu của Đại học Chicago (Levine và cộng sự, 2010) ghi hình cảnh sinh hoạt ở nhà của 44 gia đình khi con từ 14 đến 30 tháng tuổi. Có nhà cả buổi gần như không nói đến con số, có nhà nói hơn 250 lần. Lúc gần 4 tuổi, trẻ được nghe bố mẹ nói về số nhiều hơn thì hiểu “ba”, “năm” là bao nhiêu tốt hơn, kể cả khi đã tính đến hoàn cảnh gia đình.
 
-Với con lớp 1, bạn cứ đưa con số vào câu chuyện hằng ngày:
+Với con lớp 1, bạn cứ đưa con số vào câu chuyện hằng ngày.
 
-- “Nhà mình có 4 người, mẹ cần lấy mấy đôi đũa?”
+- “Nếu bà ăn cơm cùng mình thì con lấy thêm mấy đôi đũa?”
 - “Con có 7 viên bi, cho em 2 viên thì còn mấy viên?”
 - “Còn mấy phút nữa thì 8 giờ? Kim dài đang chỉ số mấy?”
 
@@ -51,13 +53,13 @@ Câu cuối dùng cả khi con làm **đúng**. Con giải thích được nghĩ
 
 Mueller và Dweck (1998) cho trẻ làm bài, rồi khen một nhóm “con thông minh quá”, một nhóm “con đã rất cố gắng”. Khi gặp bài khó hơn, nhóm được khen thông minh dễ bỏ cuộc và về sau làm kém đi; nhóm được khen cố gắng thì chịu thử tiếp. Vì thế, hãy khen cụ thể: “Con đếm lại để kiểm tra, rất cẩn thận!”, “Bài này khó mà con không bỏ cuộc.”
 
-## 7. Mỗi ngày 15 phút, đều đặn hơn là nhiều
+## 7. Học và luyện trong 15 phút
 
-Một buổi 15 phút mỗi tối có ích hơn hai tiếng ngày Chủ nhật. Gợi ý nếp học với Lemonmath:
+Nếu tối nay có 15 phút, bạn có thể chia thời gian như sau. Phần tự chấm để thêm vài phút hoặc chuyển sang buổi sau.
 
 1. Mở bài cùng tên với bài con học ở trường trong [Toán lớp 1](grade:1).
 2. Đọc ví dụ cùng con 5 phút.
-3. In phiếu tự học, để con tự làm 10 phút, rồi tự chấm bằng đáp án cuối phiếu.
+3. In phiếu để con tự làm trong 10 phút. Khi kiểm tra, nhờ con so bài với đáp án ở cuối phiếu.
 4. Vài ngày sau cho con làm lại các câu sai ([vì sao nên học trên giấy](/vi/hoc-tren-giay/)).
 
 ## Bố mẹ không nên làm gì?

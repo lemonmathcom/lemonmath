@@ -11,7 +11,7 @@ minutes: 25
 - Dùng hai đường thẳng song song để tìm giao tuyến của hai mặt phẳng và giải thích các hiện tượng thực tế.
 :::
 
-Mái nhà có hai mái dốc phẳng gặp nhau ở đường nóc. Mép dưới của hai mái dốc là hai đường song song với nhau, và đường nóc cũng chạy song song với chúng, nên nhìn từ phía trước ngôi nhà các đường này trông như cùng một hướng.
+Mái nhà gồm hai mặt phẳng dốc phẳng gặp nhau ở đường nóc. Mép dưới của hai mái dốc là hai đường thẳng song song, và đường nóc cũng chạy song song với hai mép này. Do đó, nhìn từ mặt trước ngôi nhà, các đường này trông như song song theo cùng một hướng.
 
 Vì sao đường nóc luôn song song với hai mép mái, mà không "xiên" sang hướng khác? Để trả lời, ta cần biết khi nào hai đường thẳng trong không gian song song với nhau và điều đó cho ta biết gì về giao tuyến của hai mặt phẳng.
 
@@ -146,10 +146,10 @@ Vậy đường nóc song song với hai mép mái.
 **Kết nối.** Hai đường thẳng song song cho ta công cụ tìm giao tuyến, bổ sung cho cách dùng giao điểm ở bài trước. Bài kế tiếp xét đường thẳng và mặt phẳng song song, dựa trên các tính chất của bài này.
 
 :::warning Những sai lầm thường gặp
-- **Cho rằng hai đường thẳng không có điểm chung thì song song.** Sai: $AB$ và $CC'$ của hình hộp không có điểm chung nên song song. Vì sao sai: chúng không đồng phẳng, nên chéo nhau. Đúng: song song cần cả điều kiện đồng phẳng.
-- **Cho rằng hai đường thẳng cùng vuông góc với một đường thẳng thứ ba thì song song.** Sai: $AB$ và $AD$ cùng vuông góc với $AA'$ nên $AB\parallel AD$. Vì sao sai: $AB$ và $AD$ cắt nhau tại $A$. Đúng: trong không gian, hai đường thẳng cùng vuông góc với đường thứ ba có thể cắt nhau, song song hoặc chéo nhau.
-- **Cho rằng hai đường thẳng chéo nhau sẽ cắt nhau nếu kéo dài.** Sai: kéo dài $AB$ và $CC'$ ta được giao điểm. Vì sao sai: chúng không đồng phẳng nên không bao giờ cắt nhau, dù kéo dài đến đâu. Đúng: chéo nhau nghĩa là không có điểm chung và không đồng phẳng.
-- **Cho rằng ba giao tuyến luôn đồng quy.** Sai: ba mặt phẳng đôi một cắt nhau thì ba giao tuyến cắt nhau tại một điểm. Vì sao sai: hai mái nhà và mặt đất, với hai mép mái song song, cho ba giao tuyến đôi một song song. Đúng: ba giao tuyến đồng quy hoặc đôi một song song.
+- **Cho rằng hai đường thẳng không có điểm chung thì song song.** **Dòng sai** $AB$ và $CC'$ của hình hộp không có điểm chung nên song song. **Vì sao?** Chúng không đồng phẳng, nên chéo nhau. **Sửa lại** Song song cần cả điều kiện đồng phẳng.
+- **Cho rằng hai đường thẳng cùng vuông góc với một đường thẳng thứ ba thì song song.** **Dòng sai** $AB$ và $AD$ cùng vuông góc với $AA'$ nên $AB\parallel AD$. **Vì sao?** $AB$ và $AD$ cắt nhau tại $A$. **Sửa lại** Trong không gian, hai đường thẳng cùng vuông góc với đường thứ ba có thể cắt nhau, song song hoặc chéo nhau.
+- **Cho rằng hai đường thẳng chéo nhau sẽ cắt nhau nếu kéo dài.** **Dòng sai** kéo dài $AB$ và $CC'$ ta được giao điểm. **Vì sao?** Chúng không đồng phẳng nên không bao giờ cắt nhau, dù kéo dài đến đâu. **Sửa lại** Chéo nhau nghĩa là không có điểm chung và không đồng phẳng.
+- **Cho rằng ba giao tuyến luôn đồng quy.** **Dòng sai** ba mặt phẳng đôi một cắt nhau thì ba giao tuyến cắt nhau tại một điểm. **Vì sao?** Hai mái nhà và mặt đất, với hai mép mái song song, cho ba giao tuyến đôi một song song. **Sửa lại** Ba giao tuyến đồng quy hoặc đôi một song song.
 :::
 
 ## Thuật ngữ
@@ -177,7 +177,7 @@ Vậy đường nóc song song với hai mép mái.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Những cạnh nào có cùng phương với cạnh đã cho?
 
 :::exercise
 Trong hình lập phương $ABCD.A'B'C'D'$, đường thẳng $AA'$ song song với bao nhiêu cạnh khác, cắt bao nhiêu cạnh và chéo nhau với bao nhiêu cạnh?

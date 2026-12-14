@@ -11,9 +11,9 @@ minutes: 30
 - Chia được phân số cho phân số bằng cách nhân với số nghịch đảo.
 :::
 
-Bố bạn Lan muốn lắp một ô kính nhỏ trên cánh cửa. Ô kính hình chữ nhật dài $\dfrac34$ m, rộng $\dfrac23$ m. Diện tích ô kính là bao nhiêu mét vuông?
+Bố của Lan muốn lắp một ô kính nhỏ trên cánh cửa. Ô kính hình chữ nhật dài $\dfrac34$ m, rộng $\dfrac23$ m. Hỏi diện tích ô kính là bao nhiêu mét vuông?
 
-Ta biết diện tích hình chữ nhật bằng chiều dài nhân chiều rộng, nên câu trả lời là $\dfrac34\cdot\dfrac23$. Nhưng nhân hai phân số thế nào? Lần này, một hình vẽ sẽ tự cho ta quy tắc.
+Bạn biết diện tích hình chữ nhật bằng chiều dài nhân chiều rộng, nên phép tính cần tìm là $\dfrac34\cdot\dfrac23$. Nhưng nhân hai phân số thế nào? Lần này, một hình vẽ sẽ tự hiện ra quy tắc cho bạn.
 
 ## Nhân hai phân số
 
@@ -93,7 +93,7 @@ Muốn chia một phân số cho một phân số khác $0$, ta nhân số bị 
 $$\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}\qquad\left(\dfrac{c}{d}\ne0\right).$$
 :::
 
-Nhờ quy tắc này, phép chia quay về phép nhân. Bạn không cần học thêm điều gì mới, chỉ cần nhớ đảo **số chia**, không đảo số bị chia.
+Nhờ quy tắc này, phép chia phân số được đưa về phép nhân. Bạn không cần học thêm điều gì mới ngoài việc nhớ đảo **số chia**, tuyệt đối không đảo số bị chia.
 
 ## Ví dụ
 
@@ -200,10 +200,10 @@ Vậy ô tô đã đi được $98$ km.
 :::
 
 :::warning Những chỗ hay nhầm
-- **Quy đồng mẫu khi nhân.** Sai: $\dfrac34\cdot\dfrac23=\dfrac{9}{12}\cdot\dfrac{8}{12}=\dfrac{72}{12}$. Vì sao sai: quy đồng chỉ cần cho phép cộng và trừ; khi nhân, ta nhân tử với tử, mẫu với mẫu. Đúng: $\dfrac34\cdot\dfrac23=\dfrac{6}{12}=\dfrac12$.
-- **Đảo nhầm số bị chia.** Sai: $\dfrac23:\dfrac{-4}{9}=\dfrac32\cdot\dfrac{-4}{9}$. Vì sao sai: chỉ đảo số chia, số bị chia giữ nguyên. Đúng: $\dfrac23\cdot\dfrac{9}{-4}=\dfrac{-3}{2}$.
-- **Lẫn số nghịch đảo với số đối.** Sai: "Số nghịch đảo của $\dfrac{-3}{7}$ là $\dfrac37$." Vì sao sai: $\dfrac{-3}{7}\cdot\dfrac37=\dfrac{-9}{49}\ne1$; $\dfrac37$ là số đối. Đúng: số nghịch đảo là $\dfrac{-7}{3}$.
-- **Nhân số nguyên với cả tử và mẫu.** Sai: $\dfrac{-5}{12}\cdot8=\dfrac{-40}{96}$. Vì sao sai: $8=\dfrac81$, nên mẫu chỉ nhân với $1$. Đúng: $\dfrac{-5}{12}\cdot8=\dfrac{-40}{12}=\dfrac{-10}{3}$.
+- **Quy đồng mẫu khi nhân.** **Dòng sai** $\dfrac34\cdot\dfrac23=\dfrac{9}{12}\cdot\dfrac{8}{12}=\dfrac{72}{12}$. **Vì sao?** Quy đồng chỉ cần cho phép cộng và trừ; khi nhân, ta nhân tử với tử, mẫu với mẫu. **Sửa lại** $\dfrac34\cdot\dfrac23=\dfrac{6}{12}=\dfrac12$.
+- **Đảo nhầm số bị chia.** **Dòng sai** $\dfrac23:\dfrac{-4}{9}=\dfrac32\cdot\dfrac{-4}{9}$. **Vì sao?** Chỉ đảo số chia, số bị chia giữ nguyên. **Sửa lại** $\dfrac23\cdot\dfrac{9}{-4}=\dfrac{-3}{2}$.
+- **Lẫn số nghịch đảo với số đối.** **Dòng sai** "Số nghịch đảo của $\dfrac{-3}{7}$ là $\dfrac37$." **Vì sao?** $\dfrac{-3}{7}\cdot\dfrac37=\dfrac{-9}{49}\ne1$; $\dfrac37$ là số đối. **Sửa lại** Số nghịch đảo là $\dfrac{-7}{3}$.
+- **Nhân số nguyên với cả tử và mẫu.** **Dòng sai** $\dfrac{-5}{12}\cdot8=\dfrac{-40}{96}$. **Vì sao?** $8=\dfrac81$, nên mẫu chỉ nhân với $1$. **Sửa lại** $\dfrac{-5}{12}\cdot8=\dfrac{-40}{12}=\dfrac{-10}{3}$.
 :::
 
 ## Thuật ngữ
@@ -230,7 +230,7 @@ Vậy ô tô đã đi được $98$ km.
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Trước khi nhân, em rút gọn chéo được những thừa số nào?
 
 :::exercise
 Tính:

@@ -5,7 +5,7 @@ description: Maths preparation for Vietnam’s university admissions, grade 10 e
 
 ## How is each exam covered?
 
-Choose an exam to see its format and the available revision material. The [Vietnamese university admissions guides](lesson:dgnl-tong-quan) compare eight assessments and link to official samples.
+Open your exam and try a sample question. If the format is unfamiliar, start with the overview. If you know where you got stuck, go straight to that topic. For university entry in Vietnam, the [admissions guides](lesson:dgnl-tong-quan) compare eight assessments and link to official samples.
 
 1. **Know the exam.** The opening lesson explains the format, the scoring, where a calculator is allowed and a week-by-week revision plan.
 2. **Revise by topic.** Each topic has a short theory summary, worked examples written in that exam's question style, similar exercises (follow the model) and application exercises (new situations and real-life problems).

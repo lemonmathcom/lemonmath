@@ -86,9 +86,9 @@ So there are $64$ apples in the basket altogether.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting the carried ten.** Wrong: $38+6=34$. Why it is wrong: many children write $4$ and stop, forgetting to add $1$ ten to the tens. Right: $38+6=44$.
-- **Writing all of $14$ in the ones.** Wrong: $38+6=314$. Why it is wrong: $14$ ones must be exchanged for $1$ ten and $4$ ones, so the ones place keeps only the leftover ones. Right: $38+6=44$.
-- **Leaving out the unit in a word problem.** Wrong: "Answer: $64$". Why it is wrong: a number on its own does not say what we are counting. Right: "Answer: $64$ apples".
+- **Forgetting the carried ten.** **Incorrect** $38+6=34$. **Why?** Many children write $4$ and stop, forgetting to add $1$ ten to the tens. **Correction** $38+6=44$.
+- **Writing all of $14$ in the ones.** **Incorrect** $38+6=314$. **Why?** $14$ ones must be exchanged for $1$ ten and $4$ ones, so the ones place keeps only the leftover ones. **Correction** $38+6=44$.
+- **Leaving out the unit in a word problem.** **Incorrect** "Answer: $64$". **Why?** a number on its own does not say what we are counting. **Correction** "Answer: $64$ apples".
 :::
 
 ## Key terms
@@ -114,7 +114,7 @@ Remember the question at the start: when the ones fill up, where does the extra 
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to help you start. Try it yourself first, and do not worry if the answer does not come at once. When you have finished, open the solution and compare.
+**A question to start with.** How many more ones make ten with five?
 
 :::exercise
 Work out $35+7$.

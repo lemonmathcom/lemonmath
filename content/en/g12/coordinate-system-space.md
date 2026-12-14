@@ -178,7 +178,7 @@ So the lamp is about $7.16$ m from the sensor.
 :::
 
 :::warning Common mistakes
-- **Wrong coordinates in a projection.** Wrong: the projection of $M(2, -3, 5)$ onto $(Oxy)$ is $(0, 0, 5)$. Why it is wrong: that is the projection onto the axis $Oz$. Right: onto $(Oxy)$, keep $x$, $y$ and set $z=0$: $(2, -3, 0)$.
+- **Wrong coordinates in a projection.** **Incorrect** the projection of $M(2, -3, 5)$ onto $(Oxy)$ is $(0, 0, 5)$. **Why?** That is the projection onto the axis $Oz$. **Correction** Onto $(Oxy)$, keep $x$, $y$ and set $z=0$: $(2, -3, 0)$.
 - **Distance to an axis confused with distance to a plane.** Wrong: the distance from $M(2, -3, 5)$ to the axis $Oz$ is $5$. Right: $5$ is the distance to $(Oxy)$; the distance to the axis $Oz$ is $\sqrt{2^2+3^2}=\sqrt{13}$.
 - **Subtracting the wrong way round.** Wrong: $\overrightarrow{AB}=(x_A-x_B,\ \dots)$. Right: end point minus start point.
 - **Forgetting a coordinate in a distance.** Wrong: $AB=\sqrt{2^2+4^2}$ for $\overrightarrow{AB}=(2, 4, -4)$. Right: add all three squares, $AB=6$.
@@ -213,7 +213,7 @@ Back to the classroom: with just three numbers for each position, we found the d
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which coefficient gives the coordinate along each axis?
 
 :::exercise
 a) Find the coordinates of the point $M$ given $\overrightarrow{OM}=2\vec{i}-3\vec{j}+\vec{k}$.

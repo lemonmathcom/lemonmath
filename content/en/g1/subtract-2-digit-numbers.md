@@ -97,9 +97,9 @@ So the class has $32$ boys.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting the tens.** Wrong: $57-23=4$. Why it is wrong: you subtracted the ones and then stopped. Right: the tens still need subtracting, $5-2=3$ tens, so $57-23=34$.
-- **Swapping tens and ones.** Wrong: $57-23=43$. Why it is wrong: you wrote the ones before the tens. Right: $3$ tens and $4$ ones make $34$, with the tens first and the ones second.
-- **Leaving out the unit in a word problem.** Wrong: "Answer: $32$". Why it is wrong: a number on its own does not say what was counted. Right: "Answer: $32$ pupils".
+- **Forgetting the tens.** **Incorrect** $57-23=4$. **Why?** You subtracted the ones and then stopped. **Correction** The tens still need subtracting, $5-2=3$ tens, so $57-23=34$.
+- **Swapping tens and ones.** **Incorrect** $57-23=43$. **Why?** You wrote the ones before the tens. **Correction** $3$ tens and $4$ ones make $34$, with the tens first and the ones second.
+- **Leaving out the unit in a word problem.** **Incorrect** "Answer: $32$". **Why?** a number on its own does not say what was counted. **Correction** "Answer: $32$ pupils".
 Many pupils slip up here, so go slowly and check each place one at a time.
 :::
 
@@ -126,7 +126,7 @@ Lan's question at the start works out the same way: tens from tens, ones from on
 
 ## Practice
 
-Each exercise comes with a reminder of what you need and a hint to start you off. Try it yourself first. If you get stuck, or when you have finished, open the solution.
+**A question to start with.** Which digit do you subtract in the ones column?
 
 :::exercise
 Work out $68-35$.

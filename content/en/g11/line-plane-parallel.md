@@ -123,10 +123,10 @@ By the condition, $d\parallel(ABCD)$.
 **Connections.** A line parallel to a plane joins two ideas from earlier lessons: parallel lines and planes. The condition and property in this lesson are the main tools for proving parallelism and finding lines of intersection in the lesson on parallel planes, where we need two intersecting lines both parallel to a plane.
 
 :::warning Common mistakes
-- **Forgetting the condition $d\not\subset(P)$.** Wrong: $d\parallel a$ and $a\subset(P)$, so $d\parallel(P)$. Why it is wrong: $d$ may lie in $(P)$. Right: we also need $d\not\subset(P)$.
-- **Thinking a line parallel to a plane is parallel to every line in that plane.** Wrong: $d\parallel(P)$, so $d\parallel b$ for every $b\subset(P)$. Why it is wrong: $d$ may be skew to $b$. Right: $d$ is parallel to the lines in $(P)$ that have its direction and skew to the others.
-- **Using property 1 with a plane that does not contain $d$.** Wrong: $d\parallel(P)$, so the line of intersection of $(P)$ with any plane $(Q)$ is parallel to $d$. Why it is wrong: if $(Q)\not\supset d$, the line of intersection need not be parallel to $d$. Right: $(Q)$ must contain $d$.
-- **Thinking two planes parallel to the same line are parallel.** Wrong: $d\parallel(P)$ and $d\parallel(Q)$, so $(P)\parallel(Q)$. Why it is wrong: two roof slopes that meet are both parallel to the eaves of the yard, but are not parallel to each other. Right: their line of intersection is parallel to $d$ (property 2).
+- **Forgetting the condition $d\not\subset(P)$.** **Incorrect** $d\parallel a$ and $a\subset(P)$, so $d\parallel(P)$. **Why?** $d$ may lie in $(P)$. **Correction** We also need $d\not\subset(P)$.
+- **Thinking a line parallel to a plane is parallel to every line in that plane.** **Incorrect** $d\parallel(P)$, so $d\parallel b$ for every $b\subset(P)$. **Why?** $d$ may be skew to $b$. **Correction** $d$ is parallel to the lines in $(P)$ that have its direction and skew to the others.
+- **Using property 1 with a plane that does not contain $d$.** **Incorrect** $d\parallel(P)$, so the line of intersection of $(P)$ with any plane $(Q)$ is parallel to $d$. **Why?** If $(Q)\not\supset d$, the line of intersection need not be parallel to $d$. **Correction** $(Q)$ must contain $d$.
+- **Thinking two planes parallel to the same line are parallel.** **Incorrect** $d\parallel(P)$ and $d\parallel(Q)$, so $(P)\parallel(Q)$. **Why?** Two roof slopes that meet are both parallel to the eaves of the yard, but are not parallel to each other. **Correction** Their line of intersection is parallel to $d$ (property 2).
 :::
 
 ## Key terms
@@ -152,7 +152,7 @@ By the condition, $d\parallel(ABCD)$.
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which edge in the plane is parallel to the given line?
 
 :::exercise
 Take a parallelepiped $ABCD.A'B'C'D'$. Prove that $AB\parallel(CDD'C')$ and $AC\parallel(A'B'C'D')$.

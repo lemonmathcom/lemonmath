@@ -7,13 +7,15 @@ order: 8
 date: 2026-12-13
 ---
 
-Grade 9 is the most stressful year for many Vietnamese families. A clear plan helps everyone worry less: when to learn what, when to practise papers, and when to rest.
+Find a past Grade 10 maths entrance paper from your province or city together. Check the place and the year at the top. Ask your child to pick a familiar question and one they’re unsure how to start.
+
+“Have you covered this in class yet?” If the topic is new, set it aside. Otherwise, look back at a worked example in their notebook and try again.
 
 ## What the exam covers
 
-Under Circular 30/2024/TT-BGDĐT from Vietnam's Ministry of Education and Training (in force from the 2025 admissions), the Grade 10 entrance exam consists of **maths, literature and a third subject or test chosen by each provincial Department of Education**. The third subject is announced after the first semester, **by 31 March** each year. The content comes from the lower-secondary curriculum, **mostly Grade 9**.
+What regulations govern the high school entrance examination? Under Circular 30/2024/TT-BGDĐT from Vietnam's Ministry of Education and Training (in force from the 2025 admissions), the Grade 10 entrance exam consists of **maths, literature and a third subject or test chosen by each provincial Department of Education**. The third subject is announced after the first semester, **by 31 March** each year. The content comes from the lower-secondary curriculum, **mostly Grade 9**.
 
-The maths paper, its length and scoring are set by each province, so look together at the official papers from your province for the last few years (on the Department's or the school's website). The lesson [What the Grade 10 entrance exam covers and how to revise](lesson:entrance-exam-overview) helps your child read the mark scheme and plan exam time.
+Check this year’s format, timing and marking rules with your local education department. Use earlier papers for practice. [The Grade 10 entrance paper](lesson:entrance-exam-overview) explains how to read the mark scheme and plan your time.
 
 ## Four stages
 

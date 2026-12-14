@@ -123,9 +123,9 @@ $$\dfrac{30}{100}+\dfrac{27}{100}=\dfrac{57}{100}\ \text{(m)}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Thinking a denominator containing a zero makes a decimal fraction.** Wrong: $\dfrac{7}{20}$ is a decimal fraction because the denominator $20$ has a zero. Why it is wrong: the denominator must be $10$, $100$, $1\,000$, ..., not just contain a zero. Right: $\dfrac{7}{20}$ is not yet a decimal fraction; $\dfrac{7}{20}=\dfrac{35}{100}$ is.
-- **Changing only the denominator and not the numerator.** Wrong: $\dfrac{3}{4}=\dfrac{3}{100}$. Why it is wrong: both the numerator and the denominator must be multiplied by the same number. Right: $\dfrac{3}{4}=\dfrac{75}{100}$.
-- **Using the wrong denominator when changing measurements.** Wrong: $125$ g $=\dfrac{125}{100}$ kg. Why it is wrong: $1$ kg $=1\,000$ g, not $100$ g. Right: $125$ g $=\dfrac{125}{1\,000}$ kg.
+- **Thinking a denominator containing a zero makes a decimal fraction.** **Incorrect** $\dfrac{7}{20}$ is a decimal fraction because the denominator $20$ has a zero. **Why?** The denominator must be $10$, $100$, $1\,000$, ..., not just contain a zero. **Correction** $\dfrac{7}{20}$ is not yet a decimal fraction; $\dfrac{7}{20}=\dfrac{35}{100}$ is.
+- **Changing only the denominator and not the numerator.** **Incorrect** $\dfrac{3}{4}=\dfrac{3}{100}$. **Why?** Both the numerator and the denominator must be multiplied by the same number. **Correction** $\dfrac{3}{4}=\dfrac{75}{100}$.
+- **Using the wrong denominator when changing measurements.** **Incorrect** $125$ g $=\dfrac{125}{100}$ kg. **Why?** $1$ kg $=1\,000$ g, not $100$ g. **Correction** $125$ g $=\dfrac{125}{1\,000}$ kg.
 :::
 
 ## Key terms
@@ -151,7 +151,7 @@ $$\dfrac{30}{100}+\dfrac{27}{100}=\dfrac{57}{100}\ \text{(m)}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which denominators are powers of ten?
 
 :::exercise
 Which of the fractions $\dfrac{4}{10}$, $\dfrac{9}{25}$, $\dfrac{17}{100}$, $\dfrac{3}{8}$, $\dfrac{120}{1\,000}$ are decimal fractions?

@@ -6,7 +6,7 @@ description: Cùng con học Toán tại nhà 15 phút mỗi ngày. Xem cách h�
 ## Kèm con 15 phút mỗi ngày
 
 1. **Chọn bài.** Mở lớp của con ở đầu trang, tìm bài trùng với bài con đang học ở trường (tên bài theo sách *Kết nối tri thức*).
-2. **Đọc cùng con 5 phút.** Mỗi bài mở đầu bằng một tình huống đời thường, rồi giải thích từng bước. Bạn chỉ cần hỏi con: "Con giải thích lại cho bố/mẹ nghe được không?"
+2. **Đọc cùng con 5 phút.** Đọc đề rồi để con kể lại bằng lời của mình. Nếu con dừng ở một con số, thử hỏi “Số này cho mình biết điều gì?”
 3. **In phiếu tự học, cho con tự làm 10 phút.** Nút **In phiếu tự học** nằm ngay đầu mỗi bài. Con làm không nhìn lời giải; xong mới lật đáp án ở cuối phiếu để tự chấm.
 4. **Làm lại sau 1, 3 và 7 ngày.** Cuối phiếu có ô để con làm lại. Làm lại cách quãng giúp con nhớ lâu hơn đọc lại nhiều lần ([vì sao nên học trên giấy](../hoc-tren-giay/)).
 

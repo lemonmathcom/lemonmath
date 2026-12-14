@@ -115,8 +115,8 @@ Vậy $16-9=7$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Tách số trừ không đúng.** Sai: $14-6=14-4-3=7$. Vì sao sai: $4+3=7$, không phải $6$, nên em trừ thừa 1. Đúng: $6=4+2$ nên $14-6=14-4-2=8$.
-- **Quên trừ phần còn lại.** Sai: $13-5=13-3=10$. Vì sao sai: mới trừ 3, còn phải trừ nốt 2. Đúng: $10-2=8$.
+- **Tách số trừ không đúng.** **Dòng sai** $14-6=14-4-3=7$. **Vì sao?** $4+3=7$, không phải $6$, nên em trừ thừa 1. **Sửa lại** $6=4+2$ nên $14-6=14-4-2=8$.
+- **Quên trừ phần còn lại.** **Dòng sai** $13-5=13-3=10$. **Vì sao?** Mới trừ 3, còn phải trừ nốt 2. **Sửa lại** $10-2=8$.
 - **Quên đơn vị trong đáp số.** Sai: "Đáp số: 7". Đúng: "Đáp số: 7 viên bi".
 :::
 
@@ -142,7 +142,7 @@ Vậy $16-9=7$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Từ mười hai, em bớt mấy để về mười?
 
 :::exercise
 Tính, tách số trừ để được 10:

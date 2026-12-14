@@ -188,6 +188,8 @@ Vậy thể tích không khí trong lều khoảng $31{,}7$ m³ (ghi $31{,}7$).
 
 Các bài xếp từ dễ đến khó, mỗi bài ghi rõ dạng câu hỏi trong đề thi. Bạn cứ vẽ hình trước rồi mới tính. Làm xong, thử hỏi: tam giác vuông cần dùng nằm ở đâu?
 
+**Gợi ý cho bài đầu.** Hai cạnh nào của đáy vuông góc với nhau?
+
 :::exercise Trắc nghiệm
 Khối lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác vuông tại $A$, $AB=3$, $AC=4$ và $AA'=5$. Thể tích của khối lăng trụ là
 

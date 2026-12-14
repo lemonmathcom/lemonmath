@@ -90,9 +90,9 @@ So box B has more pens.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting that the pointed end faces the smaller number.** Wrong: $30>50$. Why it is wrong: $30$ is less than $50$, and the pointed end must face the smaller number. Right: $30<50$.
-- **Comparing the first digits of a multiple of 10 and a multiple of 100.** Wrong: "$90>100$ because $9>1$". Why it is wrong: $100$ is $10$ tens, and $10$ tens is more than $9$ tens. Right: $90<100$.
-- **Thinking $50$ equals $500$ because both have a $5$.** Wrong: $50=500$. Why it is wrong: $50$ is $5$ tens and $500$ is $5$ hundreds. The digit is the same, but it sits in a different place. Right: $50<500$.
+- **Forgetting that the pointed end faces the smaller number.** **Incorrect** $30>50$. **Why?** $30$ is less than $50$, and the pointed end must face the smaller number. **Correction** $30<50$.
+- **Comparing the first digits of a multiple of 10 and a multiple of 100.** **Incorrect** "$90>100$ because $9>1$". **Why?** $100$ is $10$ tens, and $10$ tens is more than $9$ tens. **Correction** $90<100$.
+- **Thinking $50$ equals $500$ because both have a $5$.** **Incorrect** $50=500$. **Why?** $50$ is $5$ tens and $500$ is $5$ hundreds. The digit is the same, but it sits in a different place. **Correction** $50<500$.
 :::
 
 ## Key terms
@@ -117,7 +117,7 @@ Back to the opening question: who has more marbles, Lan or Nam? Comparing the te
 
 ## Practice
 
-Each exercise comes with what you need to know and a hint for how to start. Try it yourself first. If an answer is not right, that is fine: it shows you what to look at again. Then open the solution.
+**A question to start with.** Which number in the first pair has more tens?
 
 :::exercise
 Write $>$, $<$ or $=$ in the box.

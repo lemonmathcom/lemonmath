@@ -149,10 +149,10 @@ So a) the equation has the roots $x=2$ and $x=\dfrac12$; b) the system has the s
 :::
 
 :::warning Common mistakes in exam revision
-- **Revising everything equally and running out of time.** Wrong: spending the same time on every topic, including topics worth few marks. Why it is wrong: time is limited, while the first questions and geometry carry most of the marks. Right: share the hours in proportion to the marks, as in $2:2:2:3$ above.
-- **Getting stuck on the hardest question.** Wrong: spending $30$ minutes on question 5 ($1$ mark) while question 1 has not been checked. Why it is wrong: one mark on a hard question costs far more time than one mark on a basic question. Right: secure the first parts of every question, then come back to the hard one.
-- **Skipping the conditions or the conclusion.** Wrong: solving an equation and writing only the roots, without checking the conditions of the question (for example $x\geq0$, $x\neq1$) and without writing "So …". Why it is wrong: marks can be lost for a missing condition, a root that does not fit, or no conclusion. Right: state the conditions, compare the roots with them and write a conclusion.
-- **Doing a mock paper without studying the mistakes.** Wrong: writing down the score and moving on to a new paper. Why it is wrong: the same mistakes come back in the next paper. Right: record each lost mark by cause (arithmetic slip, missing condition, did not know how, wrong diagram) and revise exactly that.
+- **Revising everything equally and running out of time.** **Incorrect** spending the same time on every topic, including topics worth few marks. **Why?** Time is limited, while the first questions and geometry carry most of the marks. **Correction** Share the hours in proportion to the marks, as in $2:2:2:3$ above.
+- **Getting stuck on the hardest question.** **Incorrect** spending $30$ minutes on question 5 ($1$ mark) while question 1 has not been checked. **Why?** One mark on a hard question costs far more time than one mark on a basic question. **Correction** Secure the first parts of every question, then come back to the hard one.
+- **Skipping the conditions or the conclusion.** **Incorrect** solving an equation and writing only the roots, without checking the conditions of the question (for example $x\geq0$, $x\neq1$) and without writing "So …". **Why?** Marks can be lost for a missing condition, a root that does not fit, or no conclusion. **Correction** State the conditions, compare the roots with them and write a conclusion.
+- **Doing a mock paper without studying the mistakes.** **Incorrect** writing down the score and moving on to a new paper. **Why?** The same mistakes come back in the next paper. **Correction** Record each lost mark by cause (arithmetic slip, missing condition, did not know how, wrong diagram) and revise exactly that.
 :::
 
 **Connections.** This lesson uses ratios, percentages and decimal calculations from earlier grades, together with examples of quadratic equations and systems. The revision lessons that follow go into each topic: expressions with roots, quadratic equations and Viète, word problems, parabolas and lines, circles, trigonometry in right-angled triangles, statistics and probability, and then three mock papers.
@@ -182,7 +182,7 @@ So a) the equation has the roots $x=2$ and $x=\dfrac12$; b) the system has the s
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which words in the question identify the type of problem?
 
 :::exercise
 Which topic (expressions with roots; quadratic equations, Viète; word problems; functions and graphs; geometry; statistics and probability) does each question belong to?

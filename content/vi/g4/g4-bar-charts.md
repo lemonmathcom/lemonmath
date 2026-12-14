@@ -10,7 +10,7 @@ minutes: 15
 - So sánh các cột bằng phép trừ, tính tổng và trung bình cộng từ biểu đồ.
 :::
 
-Thư viện lớp em ghi lại số quyển sách các bạn mượn mỗi ngày trong tuần rồi vẽ thành biểu đồ cột. Chỉ cần liếc qua biểu đồ, em có thể nói ngay ngày nào các bạn mượn nhiều sách nhất, ngày nào ít nhất không?
+Thư viện lớp ghi lại số sách các bạn mượn mỗi ngày trong tuần để dựng biểu đồ cột. Nhìn lướt qua biểu đồ, em có thể nhận ra ngay ngày nào mượn nhiều sách nhất và ngày nào ít nhất không?
 
 Em đã biết đọc một dãy số liệu. Nhưng trong một dãy số dài, khó thấy ngay số nào lớn, số nào bé. Biểu đồ cột biến các số liệu đó thành những cột cao thấp khác nhau, nên chỉ cần nhìn là so sánh được. Ta cùng tập đọc một biểu đồ như thế.
 
@@ -125,9 +125,9 @@ Vậy các ngày mượn nhiều hơn $7$ quyển là Thứ Ba, Thứ Tư và Th
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đọc nhầm cột.** Sai: nhìn cột Thứ Tư rồi đọc số của cột Thứ Ba. Vì sao sai: mỗi cột ứng với đúng một ngày. Đúng: đọc số ngay trên đỉnh cột của ngày cần tìm.
-- **Cộng thay vì trừ khi so sánh.** Sai: Thứ Năm hơn Thứ Hai là $12+6=18$ quyển. Vì sao sai: "hơn bao nhiêu" là hiệu của hai số. Đúng: $12-6=6$.
-- **Bỏ sót một cột khi tính tổng.** Sai: $6+10+8+12=36$. Vì sao sai: quên cột Thứ Sáu. Đúng: $6+10+8+12+4=40$.
+- **Đọc nhầm cột.** **Dòng sai** nhìn cột Thứ Tư rồi đọc số của cột Thứ Ba. **Vì sao?** Mỗi cột ứng với đúng một ngày. **Sửa lại** Đọc số ngay trên đỉnh cột của ngày cần tìm.
+- **Cộng thay vì trừ khi so sánh.** **Dòng sai** Thứ Năm hơn Thứ Hai là $12+6=18$ quyển. **Vì sao?** "hơn bao nhiêu" là hiệu của hai số. **Sửa lại** $12-6=6$.
+- **Bỏ sót một cột khi tính tổng.** **Dòng sai** $6+10+8+12=36$. **Vì sao?** Quên cột Thứ Sáu. **Sửa lại** $6+10+8+12+4=40$.
 Những lỗi này đều do làm vội. Em đọc chậm một nhịp và đếm lại các cột là tránh được.
 :::
 
@@ -155,6 +155,8 @@ Vậy ngày nào cột cao nhất thì mượn nhiều nhất, ngày nào cột 
 ## Luyện tập
 
 Các bài dưới đây dùng biểu đồ trong bài học (số quyển sách mượn: T2 $6$, T3 $10$, T4 $8$, T5 $12$, T6 $4$) hoặc mô tả biểu đồ bằng lời. Em cứ thong thả, tự làm trước, rồi mới bấm xem lời giải để đối chiếu.
+
+**Gợi ý cho bài đầu.** Cột thấp nhất ứng với ngày nào?
 
 :::exercise
 Ngày nào các bạn mượn ít nhất, và mượn bao nhiêu quyển?

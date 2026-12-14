@@ -135,10 +135,10 @@ Vậy a) $2$; b) giới hạn phải là $+\infty$, giới hạn trái là $-\in
 **Kết nối.** Giới hạn hàm số mở rộng giới hạn dãy số ở bài trước: định nghĩa dùng chính giới hạn của dãy $f(x_n)$. Bài toán vận tốc tức thời ở đầu bài, giới hạn của $\dfrac{s(1+h)-s(1)}{h}$ khi $h\to0$, chính là đạo hàm của $s$ tại $t=1$. Giới hạn cũng cho phép nói hàm số liên tục: không bị "đứt" tại một điểm.
 
 :::warning Những sai lầm thường gặp
-- **Cho rằng hàm số không xác định tại $x_0$ thì không có giới hạn tại $x_0$.** Sai: $f(x)=\dfrac{x^2-1}{x-1}$ không xác định tại $1$ nên không có giới hạn tại $1$. Vì sao sai: giới hạn chỉ xét các giá trị $x$ gần $x_0$ và khác $x_0$. Đúng: $\lim\limits_{x\to1}f(x)=2$.
-- **Coi dạng $\dfrac00$ là bằng $0$ hoặc không tồn tại.** Sai: $\lim\limits_{x\to2}\dfrac{x^2-4}{x-2}=\dfrac00=0$. Vì sao sai: $\dfrac00$ là dạng chưa xác định, cần biến đổi. Đúng: rút gọn $\dfrac{(x-2)(x+2)}{x-2}=x+2\to4$.
-- **Bỏ qua giới hạn một phía.** Sai: hàm $\dfrac{|x|}{x}$ có giới hạn bằng $1$ tại $0$. Vì sao sai: giới hạn phải bằng $1$ nhưng giới hạn trái bằng $-1$. Đúng: giới hạn hai phía khác nhau nên không tồn tại giới hạn.
-- **Viết $\lim\limits_{x\to0}\dfrac1x=+\infty$.** Sai: $\dfrac1x\to+\infty$ khi $x\to0$. Vì sao sai: $x\to0^-$ cho $\dfrac1x\to-\infty$. Đúng: chỉ có $\lim\limits_{x\to0^+}\dfrac1x=+\infty$; giới hạn tại $0$ không tồn tại.
+- **Cho rằng hàm số không xác định tại $x_0$ thì không có giới hạn tại $x_0$.** **Dòng sai** $f(x)=\dfrac{x^2-1}{x-1}$ không xác định tại $1$ nên không có giới hạn tại $1$. **Vì sao?** Giới hạn chỉ xét các giá trị $x$ gần $x_0$ và khác $x_0$. **Sửa lại** $\lim\limits_{x\to1}f(x)=2$.
+- **Coi dạng $\dfrac00$ là bằng $0$ hoặc không tồn tại.** **Dòng sai** $\lim\limits_{x\to2}\dfrac{x^2-4}{x-2}=\dfrac00=0$. **Vì sao?** $\dfrac00$ là dạng chưa xác định, cần biến đổi. **Sửa lại** Rút gọn $\dfrac{(x-2)(x+2)}{x-2}=x+2\to4$.
+- **Bỏ qua giới hạn một phía.** **Dòng sai** hàm $\dfrac{|x|}{x}$ có giới hạn bằng $1$ tại $0$. **Vì sao?** Giới hạn phải bằng $1$ nhưng giới hạn trái bằng $-1$. **Sửa lại** Giới hạn hai phía khác nhau nên không tồn tại giới hạn.
+- **Viết $\lim\limits_{x\to0}\dfrac1x=+\infty$.** **Dòng sai** $\dfrac1x\to+\infty$ khi $x\to0$. **Vì sao?** $x\to0^-$ cho $\dfrac1x\to-\infty$. **Sửa lại** Chỉ có $\lim\limits_{x\to0^+}\dfrac1x=+\infty$; giới hạn tại $0$ không tồn tại.
 :::
 
 ## Thuật ngữ
@@ -166,7 +166,7 @@ Vậy a) $2$; b) giới hạn phải là $+\infty$, giới hạn trái là $-\in
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Ở ý đầu, thay trực tiếp giá trị vào đa thức được không?
 
 :::exercise
 Tính a) $\lim\limits_{x\to3}(x^2-2x+1)$; b) $\lim\limits_{x\to-1}\dfrac{2x+3}{x^2+2}$.

@@ -90,8 +90,8 @@ So $45\,000$ dong buys $9$ oranges.
 :::
 
 :::warning Mistakes to watch out for
-- **Multiplying straight away.** Wrong: $24\,000\times7$. Why it is wrong: $24\,000$ is the cost of $4$ books, not $1$. Right: divide by $4$ first.
-- **Dividing by the wrong number.** Wrong: $24\,000\div7$. Why it is wrong: divide by the number of books we know the cost of, which is $4$. Right: $24\,000\div4=6\,000$.
+- **Multiplying straight away.** **Incorrect** $24\,000\times7$. **Why?** $24\,000$ is the cost of $4$ books, not $1$. **Correction** Divide by $4$ first.
+- **Dividing by the wrong number.** **Incorrect** $24\,000\div7$. **Why?** Divide by the number of books we know the cost of, which is $4$. **Correction** $24\,000\div4=6\,000$.
 - **Forgetting the unit.** Wrong: "Answer: $42\,000$". Right: "Answer: $42\,000$ dong".
 
 Many pupils slip here, especially when hurrying. Read the question again and check which number goes with how many books before you calculate.
@@ -121,7 +121,7 @@ Back to Mum's problem: to find the price of several books, find the price of one
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution. Getting one wrong is fine, because a mistake usually shows you exactly what to remember.
+**A question to start with.** What do you divide the total cost by to price one notebook?
 
 :::exercise
 $3$ exercise books cost $18\,000$ dong. How much does one book cost?

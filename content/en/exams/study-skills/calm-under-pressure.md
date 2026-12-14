@@ -14,6 +14,8 @@ type: guide
 
 Almost every student feels nervous before an important maths exam. That is normal, and a little tension is useful: it sharpens attention and gives you energy. Trouble starts only when worry takes up the space your working memory needs for mathematics. So how can you feel nervous and still do well? This lesson collects practical habits that help you stay in control. It is not medical advice. If worry or low mood lasts for weeks, or affects sleep, eating or daily life, talk to a parent, a teacher, a school counsellor or a doctor.
 
+If you finish reading and can’t recall the question, put a finger on the last sentence. Read just that sentence again and write down what you need to find.
+
 ## Why nerves can lower your score
 
 Solving a multi-step problem uses **working memory**: the small mental space where you hold the numbers and the plan. Anxious thoughts such as "I am going to fail" compete for that same space. That is why a student can know a method perfectly at home and forget it in the exam room. It does not mean you are weak at maths. The good news is that the methods below aim at exactly this problem: they move the worry out of working memory, or change how you read the body's alarm signals.

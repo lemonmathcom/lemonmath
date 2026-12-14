@@ -11,9 +11,9 @@ minutes: 25
 - Giải thích các tình huống thực tế bằng quan hệ đường thẳng song song với mặt phẳng.
 :::
 
-Khung thành bóng đá có hai cột dọc thẳng đứng cắm xuống mặt sân phẳng, và một xà ngang nối hai đỉnh cột. Hai cột cao bằng nhau. Dù ta kéo dài xà ngang về hai phía đến đâu, nó cũng không chạm mặt sân.
+Khung thành bóng đá có hai cột dọc thẳng đứng trên mặt sân phẳng và một xà ngang nối liền hai đỉnh cột. Hai cột có chiều cao bằng nhau. Dù bạn kéo dài xà ngang về hai phía đến đâu, nó cũng không bao giờ chạm mặt sân.
 
-Vì sao xà ngang luôn song song với mặt sân? Để trả lời, ta cần biết khi nào một đường thẳng song song với một mặt phẳng, và cách kiểm tra điều đó mà không phải kéo dài đường thẳng ra vô tận.
+Vì sao xà ngang luôn song song với mặt sân? Để trả lời, bạn cần biết điều kiện để một đường thẳng song song với một mặt phẳng, và cách kiểm tra mà không cần kéo dài đường thẳng ra vô tận.
 
 ## Vị trí tương đối của đường thẳng và mặt phẳng
 
@@ -44,7 +44,7 @@ Vì sao đúng? Hai đường thẳng song song $d$ và $a$ xác định một m
 
 Vì sao tính chất 1 đúng? Hai đường thẳng $d$ và $a$ cùng nằm trong $(Q)$. Chúng không có điểm chung, vì $a\subset(P)$ còn $d$ không có điểm chung với $(P)$. Hai đường đồng phẳng không có điểm chung thì song song, nên $a\parallel d$. Tính chất 2 suy ra bằng cách lấy một mặt phẳng phụ chứa $d$ và đi qua một điểm của giao tuyến, rồi áp dụng tính chất 1 hai lần.
 
-Chú ý: hai mệnh đề trên khác nhau. Điều kiện cho phép *kết luận* $d\parallel(P)$ khi biết đường thẳng song song nằm trong $(P)$; tính chất cho phép *suy ra* một đường song song khi đã biết $d\parallel(P)$.
+Phân biệt các tính chất. Hai mệnh đề trên khác nhau. Điều kiện cho phép bạn *kết luận* $d\parallel(P)$ khi biết có đường thẳng song song nằm trong $(P)$. Tính chất cho phép bạn *suy ra* một đường thẳng song song khi đã biết $d\parallel(P)$.
 
 :::example Xà ngang của khung thành
 Hai cột $AA'$ và $BB'$ của khung thành thẳng đứng, cao bằng nhau, chân $A$, $B$ nằm trên mặt sân $(P)$ phẳng. Giải thích vì sao xà ngang $A'B'$ song song với mặt sân.
@@ -123,10 +123,10 @@ Theo điều kiện, $d\parallel(ABCD)$.
 **Kết nối.** Đường thẳng song song với mặt phẳng nối hai khái niệm ở các bài trước: đường thẳng song song và mặt phẳng. Điều kiện và tính chất ở bài này là công cụ chính để chứng minh song song và tìm giao tuyến trong bài hai mặt phẳng song song, nơi ta cần hai đường thẳng cắt nhau cùng song song với một mặt phẳng.
 
 :::warning Những sai lầm thường gặp
-- **Quên điều kiện $d\not\subset(P)$.** Sai: $d\parallel a$ và $a\subset(P)$ nên $d\parallel(P)$. Vì sao sai: $d$ có thể nằm trong $(P)$. Đúng: cần thêm $d\not\subset(P)$.
-- **Cho rằng đường thẳng song song với mặt phẳng thì song song với mọi đường thẳng trong mặt phẳng đó.** Sai: $d\parallel(P)$ nên $d\parallel b$ với mọi $b\subset(P)$. Vì sao sai: $d$ có thể chéo nhau với $b$. Đúng: $d$ song song với những đường thẳng trong $(P)$ cùng phương với nó, và chéo nhau với các đường còn lại.
-- **Dùng tính chất 1 với mặt phẳng không chứa $d$.** Sai: $d\parallel(P)$ nên giao tuyến của $(P)$ với mặt phẳng $(Q)$ bất kì song song $d$. Vì sao sai: nếu $(Q)\not\supset d$ thì giao tuyến không nhất thiết song song $d$. Đúng: $(Q)$ phải chứa $d$.
-- **Cho rằng hai mặt phẳng cùng song song với một đường thẳng thì song song nhau.** Sai: $d\parallel(P)$ và $d\parallel(Q)$ nên $(P)\parallel(Q)$. Vì sao sai: hai mái nhà cắt nhau cùng song song với mép sân, nhưng không song song nhau. Đúng: giao tuyến của chúng song song với $d$ (tính chất 2).
+- **Quên điều kiện $d\not\subset(P)$.** **Dòng sai** $d\parallel a$ và $a\subset(P)$ nên $d\parallel(P)$. **Vì sao?** $d$ có thể nằm trong $(P)$. **Sửa lại** Cần thêm $d\not\subset(P)$.
+- **Cho rằng đường thẳng song song với mặt phẳng thì song song với mọi đường thẳng trong mặt phẳng đó.** **Dòng sai** $d\parallel(P)$ nên $d\parallel b$ với mọi $b\subset(P)$. **Vì sao?** $d$ có thể chéo nhau với $b$. **Sửa lại** $d$ song song với những đường thẳng trong $(P)$ cùng phương với nó, và chéo nhau với các đường còn lại.
+- **Dùng tính chất 1 với mặt phẳng không chứa $d$.** **Dòng sai** $d\parallel(P)$ nên giao tuyến của $(P)$ với mặt phẳng $(Q)$ bất kì song song $d$. **Vì sao?** Nếu $(Q)\not\supset d$ thì giao tuyến không nhất thiết song song $d$. **Sửa lại** $(Q)$ phải chứa $d$.
+- **Cho rằng hai mặt phẳng cùng song song với một đường thẳng thì song song nhau.** **Dòng sai** $d\parallel(P)$ và $d\parallel(Q)$ nên $(P)\parallel(Q)$. **Vì sao?** Hai mái nhà cắt nhau cùng song song với mép sân, nhưng không song song nhau. **Sửa lại** Giao tuyến của chúng song song với $d$ (tính chất 2).
 :::
 
 ## Thuật ngữ
@@ -152,7 +152,7 @@ Theo điều kiện, $d\parallel(ABCD)$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong mặt phẳng đã cho, cạnh nào song song với đường cần xét?
 
 :::exercise
 Cho hình hộp $ABCD.A'B'C'D'$. Chứng minh $AB\parallel(CDD'C')$ và $AC\parallel(A'B'C'D')$.

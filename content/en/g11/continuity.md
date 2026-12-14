@@ -197,9 +197,9 @@ So the equation $x^3-3x+1=0$ has at least three distinct roots. A cubic equation
 From the interval $(0, 1)$ we can narrow down to an approximate root: $f(0.3)=0.127>0$ and $f(0.4)=-0.136<0$, so the root lies in $(0.3, 0.4)$. Halving the interval again and again gives the root to any accuracy we like.
 
 :::warning Common mistakes
-- **"If the limit exists, the function is continuous."** Wrong: $\lim_{x\to2}\dfrac{x^2-4}{x-2}=4$, so the function is continuous at $2$ (even though $f(2)=3$). Why it is wrong: we need $\lim_{x\to2}f(x)=f(2)$, that is $4=3$, which is false. Right: $f$ is discontinuous at $2$.
-- **Forgetting one-sided limits where two formulas meet.** Wrong: the function has two polynomial formulas, so it is always continuous. Why it is wrong: at the join, the two formulas may give different values. Right: compare $\lim_{x\to x_0^-}f(x)$, $\lim_{x\to x_0^+}f(x)$ and $f(x_0)$.
-- **Using the intermediate value theorem when $f(a)f(b)>0$.** Wrong: $f(1)f(2)>0$, so the equation has no root in $(1, 2)$. Why it is wrong: the theorem gives a sufficient condition only; the same sign does not tell us anything. Right: no conclusion, so try other points.
+- **"If the limit exists, the function is continuous."** **Incorrect** $\lim_{x\to2}\dfrac{x^2-4}{x-2}=4$, so the function is continuous at $2$ (even though $f(2)=3$). **Why?** We need $\lim_{x\to2}f(x)=f(2)$, that is $4=3$, which is false. **Correction** $f$ is discontinuous at $2$.
+- **Forgetting one-sided limits where two formulas meet.** **Incorrect** the function has two polynomial formulas, so it is always continuous. **Why?** At the join, the two formulas may give different values. **Correction** Compare $\lim_{x\to x_0^-}f(x)$, $\lim_{x\to x_0^+}f(x)$ and $f(x_0)$.
+- **Using the intermediate value theorem when $f(a)f(b)>0$.** **Incorrect** $f(1)f(2)>0$, so the equation has no root in $(1, 2)$. **Why?** The theorem gives a sufficient condition only; the same sign does not tell us anything. **Correction** No conclusion, so try other points.
 :::
 
 **Connections.** Continuity builds on the limits of functions that you have already met, and it is needed for the lessons that follow: a function that has a derivative at a point must be continuous at that point (see [the derivative](lesson:derivative-definition)), and the exponential and logarithmic functions in [exponential and logarithmic functions](lesson:exp-log-functions) are continuous on their domains. In real life, a "continuous" function describes quantities that change smoothly (temperature, distance), while a "discontinuous" function describes quantities that change in steps (a delivery fee by mass).
@@ -229,7 +229,7 @@ From the interval $(0, 1)$ we can narrow down to an approximate root: $f(0.3)=0.
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which function value should you compare with the limit?
 
 :::exercise
 Let $f(x)=x^2-3x+5$. Show that $f$ is continuous at $x=2$.

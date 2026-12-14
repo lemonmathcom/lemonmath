@@ -121,6 +121,8 @@ When you meet an "interpret" question, you do not need to invent the wording fro
 
 ## Similar exercises
 
+**A question to start with.** What does the sign of velocity tell you about direction?
+
 :::exercise Multiple choice
 A particle moves along a line with velocity $v(t)=t^2-4t+3$ for $t\ge0$. On which interval is the particle moving left?
 A. $0<t<1$

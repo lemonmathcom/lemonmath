@@ -155,9 +155,9 @@ Có $4$ số như vậy.
 **Kết nối.** Cách so sánh từng cặp chữ số từ trái sang phải giống hệt cách em so sánh các số có ít chữ số hơn. Ở bài sau, em sẽ dùng các số lớn này để làm tròn số và làm quen với dãy số tự nhiên.
 
 :::warning Những lỗi em hay gặp
-- **Viết thiếu lớp.** Sai: "ba trăm linh năm triệu không trăm bốn mươi hai" viết là $305\,042$. Vì sao sai: lớp nghìn toàn chữ số $0$ không được đọc, nhưng phải viết ba chữ số $0$. Đúng: $305\,000\,042$.
-- **So sánh theo chữ số lớn.** Sai: $99\,999\,999>100\,000\,000$ vì $9>1$. Vì sao sai: $100\,000\,000$ có chín chữ số, nhiều hơn tám chữ số của $99\,999\,999$. Đúng: $99\,999\,999<100\,000\,000$.
-- **So sánh từ phải sang trái.** Sai: $98\,756\,432>98\,765\,432$ vì ở hàng nghìn $6>5$. Vì sao sai: phải so sánh từ trái sang phải, cặp đầu tiên khác nhau là ở hàng chục nghìn, mà $5<6$. Đúng: $98\,765\,432>98\,756\,432$.
+- **Viết thiếu lớp.** **Dòng sai** "ba trăm linh năm triệu không trăm bốn mươi hai" viết là $305\,042$. **Vì sao?** Lớp nghìn toàn chữ số $0$ không được đọc, nhưng phải viết ba chữ số $0$. **Sửa lại** $305\,000\,042$.
+- **So sánh theo chữ số lớn.** **Dòng sai** $99\,999\,999>100\,000\,000$ vì $9>1$. **Vì sao?** $100\,000\,000$ có chín chữ số, nhiều hơn tám chữ số của $99\,999\,999$. **Sửa lại** $99\,999\,999<100\,000\,000$.
+- **So sánh từ phải sang trái.** **Dòng sai** $98\,756\,432>98\,765\,432$ vì ở hàng nghìn $6>5$. **Vì sao?** Phải so sánh từ trái sang phải, cặp đầu tiên khác nhau là ở hàng chục nghìn, mà $5<6$. **Sửa lại** $98\,765\,432>98\,756\,432$.
 :::
 
 ## Thuật ngữ
@@ -184,7 +184,7 @@ Có $4$ số như vậy.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Nhóm ba chữ số đầu tiên thuộc lớp nào?
 
 :::exercise
 Viết số: bốn trăm hai mươi triệu ba trăm nghìn.

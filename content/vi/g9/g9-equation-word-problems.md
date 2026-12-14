@@ -162,7 +162,7 @@ Quay lại đội trồng cây: chỉ cần viết đúng mối ràng buộc gi�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý các bước đầu tiên. Bạn hãy tự làm trước, vướng chỗ nào rồi hãy bấm xem lời giải. Làm vài bài, bạn sẽ thấy quen tay hơn mình nghĩ.
+**Gợi ý cho bài đầu.** Hai số chẵn liên tiếp hơn kém nhau bao nhiêu?
 
 :::exercise
 Tìm hai số tự nhiên chẵn liên tiếp có tích bằng $224$.

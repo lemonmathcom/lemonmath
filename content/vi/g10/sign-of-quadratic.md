@@ -171,10 +171,10 @@ point: (3, 15) "3" below-left
 
 :::warning Những sai lầm thường gặp
 Bốn lỗi dưới đây đều đến từ việc nhớ quy tắc mà quên lí do. Khi phân vân, bạn cứ vẽ phác parabol ra là thấy ngay.
-- **Quên lật hình khi $a<0$.** Sai: "$-x^2+4x-3\ge 0$ nên lấy ngoài hai nghiệm, $S=(-\infty; 1]\cup[3; +\infty)$". Lí do sai: quy tắc "ngoài hai nghiệm" là nơi tam thức **cùng dấu $a$**, ở đây là âm. Đúng: lấy phần giữa, $S=[1; 3]$.
-- **Chia cho số âm mà không đổi chiều.** Sai: $-5t^2+20t-15>0\iff t^2-4t+3>0$. Lí do sai: chia cho $-5$ thì phải đổi chiều bất phương trình. Đúng: $t^2-4t+3<0$.
-- **Kết luận vội khi $\Delta<0$.** Sai: "$2x^2-3x+5<0$ không có nghiệm nên $S=\mathbb{R}$". Lí do sai: $\Delta<0$ chỉ cho biết tam thức luôn cùng dấu $a$, ở đây luôn dương. Đúng: $S=\varnothing$.
-- **Lấy giá trị làm mẫu bằng $0$.** Sai: $\dfrac{x-1}{x+2}\le 0$ có $S=[-2; 1]$. Lí do sai: tại $x=-2$ phân thức không xác định. Đúng: $S=(-2; 1]$.
+- **Quên lật hình khi $a<0$.** **Dòng sai** "$-x^2+4x-3\ge 0$ nên lấy ngoài hai nghiệm, $S=(-\infty; 1]\cup[3; +\infty)$". **Vì sao?** Quy tắc "ngoài hai nghiệm" là nơi tam thức **cùng dấu $a$**, ở đây là âm. **Sửa lại** Lấy phần giữa, $S=[1; 3]$.
+- **Chia cho số âm mà không đổi chiều.** **Dòng sai** $-5t^2+20t-15>0\iff t^2-4t+3>0$. **Vì sao?** Chia cho $-5$ thì phải đổi chiều bất phương trình. **Sửa lại** $t^2-4t+3<0$.
+- **Kết luận vội khi $\Delta<0$.** **Dòng sai** "$2x^2-3x+5<0$ không có nghiệm nên $S=\mathbb{R}$". **Vì sao?** $\Delta<0$ chỉ cho biết tam thức luôn cùng dấu $a$, ở đây luôn dương. **Sửa lại** $S=\varnothing$.
+- **Lấy giá trị làm mẫu bằng $0$.** **Dòng sai** $\dfrac{x-1}{x+2}\le 0$ có $S=[-2; 1]$. **Vì sao?** Tại $x=-2$ phân thức không xác định. **Sửa lại** $S=(-2; 1]$.
 :::
 
 ## Thuật ngữ
@@ -202,7 +202,7 @@ Quay lại câu hỏi đầu bài: bóng của Minh cao hơn $15$ m đúng trong
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước; mỗi bài nên vẽ phác một parabol nhỏ bên lề để kiểm tra dấu, thói quen ấy cứu bạn khỏi rất nhiều lỗi. Sau đó hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Tại những điểm nào tam thức bằng không?
 
 :::exercise
 Giải $x^2-4x+3>0$.

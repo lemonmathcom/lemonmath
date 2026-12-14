@@ -3,6 +3,10 @@ title: Đồng hồ bấm giờ cho lớp học, đếm ngược chữ số lớ
 description: Đồng hồ đếm ngược và bấm giờ cho lớp học với chữ số lớn dễ nhìn trên màn chiếu, thanh tiến trình, chuông báo và nút điều chỉnh thời gian khi đang chạy.
 ---
 
+## Thử một ví dụ
+
+Cả lớp có ba phút để nháp và một phút để so cách làm. Hãy đặt ba phút trước. Khi hết giờ, chuyển sang một phút để mỗi bạn chỉ cho bạn bên cạnh xem mình bắt đầu từ đâu.
+
 ## Cách dùng
 
 1. Chọn **Đếm ngược** hoặc **Bấm giờ** (đếm lên từ 0).

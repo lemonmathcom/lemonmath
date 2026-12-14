@@ -114,8 +114,8 @@ Answer: 15 pens.
 :::
 
 :::warning Mistakes to watch out for
-- **Splitting a number wrongly.** Wrong: $9+6=9+2+3=14$. Why it is wrong: $2+3=5$, not $6$, so 1 is missing. Right: $6=1+5$, so $9+6=9+1+5=15$.
-- **Forgetting to add the remaining part.** Wrong: $8+5=8+2+3=10$. Why it is wrong: after reaching 10 you still have to add 3. Right: $10+3=13$.
+- **Splitting a number wrongly.** **Incorrect** $9+6=9+2+3=14$. **Why?** $2+3=5$, not $6$, so 1 is missing. **Correction** $6=1+5$, so $9+6=9+1+5=15$.
+- **Forgetting to add the remaining part.** **Incorrect** $8+5=8+2+3=10$. **Why?** After reaching 10 you still have to add 3. **Correction** $10+3=13$.
 - **Forgetting the unit in the answer.** Wrong: "Answer: 15". Right: "Answer: 15 pens".
 :::
 
@@ -141,7 +141,7 @@ Answer: 15 pens.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How could you split four to make ten with nine?
 
 :::exercise
 Work out, splitting a number to make 10:

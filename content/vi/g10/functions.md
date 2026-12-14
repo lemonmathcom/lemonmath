@@ -201,7 +201,7 @@ Quay lại câu hỏi đầu bài: số tiền là hàm số của quãng đư�
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước, kể cả khi chưa chắc; sai một chỗ rồi tự tìm ra vì sao sai là cách học nhớ lâu nhất. Sau đó hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Khi thay một số âm vào công thức, bạn đặt ngoặc ở đâu?
 
 :::exercise
 Cho $f(x)=3x-2$. Tính $f(-1)$ và $f(4)$.

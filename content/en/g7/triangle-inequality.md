@@ -160,9 +160,9 @@ So the fence is at least $42$ m and at most $62$ m long.
 :::
 
 :::warning Mistakes to watch out for
-- **Checking only the two short sides and skipping the longest.** Wrong: for $3$; $4$; $8$, working out $3+8>4$ and $4+8>3$ and concluding that a triangle exists. Why it is wrong: those two inequalities are always true when one number is large; you must compare the longest side. Right: $3+4=7<8$, so no triangle exists.
-- **Allowing equality.** Wrong: $4$; $6$; $10$ are the sides of a triangle because $4+6=10$. Why it is wrong: when $4+6=10$, the three points are collinear and no triangle is formed. Right: we need $4+6>10$.
-- **Not checking in an isosceles problem.** Wrong: an isosceles triangle with sides $3$ and $7$ has perimeter $3+3+7=13$. Why it is wrong: $3+3=6<7$, so no such triangle exists. Right: the third side is $7$ and the perimeter is $17$.
+- **Checking only the two short sides and skipping the longest.** **Incorrect** for $3$; $4$; $8$, working out $3+8>4$ and $4+8>3$ and concluding that a triangle exists. **Why?** Those two inequalities are always true when one number is large; you must compare the longest side. **Correction** $3+4=7<8$, so no triangle exists.
+- **Allowing equality.** **Incorrect** $4$; $6$; $10$ are the sides of a triangle because $4+6=10$. **Why?** When $4+6=10$, the three points are collinear and no triangle is formed. **Correction** We need $4+6>10$.
+- **Not checking in an isosceles problem.** **Incorrect** an isosceles triangle with sides $3$ and $7$ has perimeter $3+3+7=13$. **Why?** $3+3=6<7$, so no such triangle exists. **Correction** The third side is $7$ and the perimeter is $17$.
 :::
 
 **Connections.** The triangle inequality builds on the relationship between angles and opposite sides that you have already met. It is also the reason why a straight segment is the shortest path between two points, and it returns when we compare lengths in isosceles and equilateral triangles and when we study perpendicular and oblique lines.
@@ -192,7 +192,7 @@ So the fence is at least $42$ m and at most $62$ m long.
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Is the longest side shorter than the other two combined?
 
 :::exercise
 Which of the following sets of lengths (in cm) are the sides of a triangle?

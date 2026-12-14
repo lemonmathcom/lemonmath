@@ -3,13 +3,17 @@ title: Gọi tên học sinh ngẫu nhiên, vòng quay công bằng
 description: Dùng vòng quay hoặc gọi nhanh để chọn ngẫu nhiên học sinh mà không trùng tên. Lưu danh sách các lớp và lịch sử gọi ngay trên thiết bị.
 ---
 
+## Thử một ví dụ
+
+Nếu lớp có hai bạn cùng tên Minh, thầy cô có thể ghi “Minh A” và “Minh B”. Trước khi quay, xem lại danh sách để cả hai bạn đều nhận ra tên mình.
+
 ## Cách dùng
 
 1. Dán danh sách lớp vào ô **Danh sách học sinh**, mỗi dòng một tên. Có thể chép nguyên cột họ tên trong Excel, Word hay Zalo; số thứ tự, ngày sinh, giới tính đi kèm sẽ tự được bỏ đi. Muốn dùng file có sẵn, bấm **Nhập từ file CSV**.
-2. Chọn **Vòng quay** (đẹp khi trình chiếu, tối đa 60 tên) hoặc **Gọi nhanh** (gọi một lúc nhiều em, hợp với lớp đông).
-3. Bấm **Gọi tên**, hoặc nhấn **Space** khi đang trình chiếu toàn màn hình.
+2. Chọn **Vòng quay** (hiển thị đẹp mắt khi trình chiếu, tối đa 60 tên) hoặc **Gọi nhanh** (gọi nhiều em cùng lúc, phù hợp với lớp đông học sinh).
+3. Bấm **Gọi tên**, hoặc nhấn phím **Space** khi đang trình chiếu toàn màn hình.
 
-Mỗi lớp lưu riêng danh sách, lịch sử và những em đã được gọi. Bấm **+ Lớp mới** để thêm lớp khác; danh sách này dùng chung với [Chia nhóm ngẫu nhiên](../chia-nhom-ngau-nhien/).
+Mỗi lớp sẽ lưu riêng danh sách học sinh, lịch sử gọi tên và những em đã được gọi. Bấm **+ Lớp mới** để thêm lớp học khác, danh sách này dùng chung với [Chia nhóm ngẫu nhiên](../chia-nhom-ngau-nhien/).
 
 ## Có thật sự công bằng không?
 

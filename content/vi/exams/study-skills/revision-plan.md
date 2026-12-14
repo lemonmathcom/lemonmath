@@ -14,6 +14,8 @@ type: guide
 
 Bạn thử nhìn lại cách mình ôn: có khi nào bạn dành ba tuần cho chủ đề mình vốn thích, không phút nào cho chủ đề mình sợ, rồi dồn mọi đề thi cũ vào cuối tuần cuối cùng không? Nhiều học sinh thi không tốt không phải vì lười học, mà vì công sức bị phân bổ sai như vậy. Một kế hoạch sẽ sửa được điều đó. Mười hai tuần là độ dài hợp lí cho một kì thi lớn như thi vào lớp 10, thi tốt nghiệp THPT, SAT hay AP. Nếu có ít thời gian hơn, bạn rút ngắn từng giai đoạn theo tỉ lệ.
 
+Mở đề gần nhất và chọn hai câu bạn muốn tự giải lại được vào cuối tuần. Trong lịch ôn, dành một buổi học cách làm và một buổi khác để thử lại khi đã cất lời giải.
+
 ## Ba giai đoạn
 
 | Tuần | Giai đoạn | Mục tiêu chính | Tỉ lệ thời gian làm đề trọn vẹn |
@@ -63,7 +65,7 @@ Ngay từ tuần đầu, hãy ghi mọi lỗi sai vào [sổ lỗi sai](lesson:e
 
 - Mỗi tuần làm hai hoặc ba đề trọn vẹn, vào cùng giờ trong ngày với giờ thi thật.
 - Chỉ dùng những công cụ bạn sẽ có trong phòng thi: cùng một máy tính, cùng bảng công thức, không xem tài liệu.
-- Thời gian giữa các đề dùng để làm lại các bài trong sổ lỗi sai, đừng bắt đầu chủ đề mới.
+- Bạn dùng thời gian giữa các đề để làm lại các bài trong sổ lỗi sai thay vì học mới.
 - Hai ngày cuối, dừng làm đề trọn vẹn. Xem lại danh sách công thức và sổ lỗi sai, rồi ngủ như bình thường.
 
 ## Một tuần mẫu ở giai đoạn "học và vá lỗ hổng"

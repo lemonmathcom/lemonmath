@@ -154,9 +154,9 @@ $$10\,178+1=10\,179\ \text{(thùng)}.$$
 **Kết nối.** Phép nhân và phép chia là hai phép tính ngược nhau: nếu $a\times b=c$ thì $c:b=a$. Em dùng điều này để thử lại cả phép nhân lẫn phép chia.
 
 :::warning Những lỗi em hay gặp
-- **Quên cộng số nhớ khi nhân.** Sai: $28\,465\times3=64\,285$. Vì sao sai: ở mỗi hàng em chỉ viết chữ số hàng đơn vị của tích mà quên cộng số nhớ. Đúng: $28\,465\times3=85\,395$.
-- **Bỏ sót chữ số $0$ ở thương.** Sai: $60\,745:6=1\,124$ (dư $1$). Vì sao sai: sau khi hạ $0$, $0:6=0$ nhưng em quên viết $0$ vào thương. Đúng: $60\,745:6=10\,124$ (dư $1$).
-- **Số dư lớn hơn hoặc bằng số chia.** Sai: $71\,250:7=10\,177$ (dư $11$). Vì sao sai: số dư $11$ còn chia được cho $7$, nên em phải tăng thương lên. Đúng: $71\,250:7=10\,178$ (dư $4$).
+- **Quên cộng số nhớ khi nhân.** **Dòng sai** $28\,465\times3=64\,285$. **Vì sao?** ở mỗi hàng em chỉ viết chữ số hàng đơn vị của tích mà quên cộng số nhớ. **Sửa lại** $28\,465\times3=85\,395$.
+- **Bỏ sót chữ số $0$ ở thương.** **Dòng sai** $60\,745:6=1\,124$ (dư $1$). **Vì sao?** Sau khi hạ $0$, $0:6=0$ nhưng em quên viết $0$ vào thương. **Sửa lại** $60\,745:6=10\,124$ (dư $1$).
+- **Số dư lớn hơn hoặc bằng số chia.** **Dòng sai** $71\,250:7=10\,177$ (dư $11$). **Vì sao?** Số dư $11$ còn chia được cho $7$, nên em phải tăng thương lên. **Sửa lại** $71\,250:7=10\,178$ (dư $4$).
 :::
 
 ## Thuật ngữ
@@ -184,7 +184,7 @@ $$10\,178+1=10\,179\ \text{(thùng)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Chữ số tận cùng của tích có thể là số nào?
 
 :::exercise
 Đặt tính rồi tính: $32\,140\times2$.

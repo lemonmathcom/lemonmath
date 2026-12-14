@@ -160,7 +160,7 @@ Back to the opening question: a grouped table tells the teacher at once how many
 
 ## Practice
 
-Each exercise comes with what you need to remember and some hints. Try it yourself first, and open the solution only when you are stuck. After a few exercises it will feel much more familiar.
+**A question to start with.** Which group includes a value on a shared boundary?
 
 :::exercise
 Suppose the daily private study times (in minutes) of 20 students are:

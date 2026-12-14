@@ -110,8 +110,8 @@ So Lan buys $4$ pens and $5$ books. The next lesson shows how to find this solut
 :::
 
 :::warning Common mistakes
-- **Swapping the order in a pair.** Wrong: "$(5, 4)$ means $4$ pens and $5$ books". Why it is wrong: the first number is $x$ (the pens). Right: that purchase is $(4, 5)$.
-- **Checking only one of the equations.** Wrong: "$(3, -1)$ satisfies $2x-y=7$, so it solves the simultaneous equations $x+y=3$, $2x-y=7$". Why it is wrong: $3+(-1)=2\neq3$. Right: it must satisfy **both** equations.
+- **Swapping the order in a pair.** **Incorrect** "$(5, 4)$ means $4$ pens and $5$ books". **Why?** The first number is $x$ (the pens). **Correction** That purchase is $(4, 5)$.
+- **Checking only one of the equations.** **Incorrect** "$(3, -1)$ satisfies $2x-y=7$, so it solves the simultaneous equations $x+y=3$, $2x-y=7$". **Why?** $3+(-1)=2\neq3$. **Correction** It must satisfy **both** equations.
 - **Thinking $0x+3y=6$ is not a linear equation in two unknowns.** Why it is wrong: we only need $a$ or $b$ to be non-zero. Right: it is still a linear equation in two unknowns, and its solution set is the line $y=2$.
 :::
 
@@ -139,6 +139,8 @@ Back to Lan's question: each way of spending all the money is a solution of one 
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.
+
+**A question to start with.** How many unknowns appear in each equation and to what powers?
 
 :::exercise
 Which of the following equations are linear equations in two unknowns?

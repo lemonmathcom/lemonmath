@@ -126,10 +126,10 @@ So $A=2\sqrt x-2$ for $x\ge0$, $x\neq1$.
 :::
 
 :::warning Common mistakes
-- **Adding unlike surds.** Wrong: $\sqrt2+\sqrt3=\sqrt5$. Why it is wrong: the root of a sum is not the sum of the roots. Right: $\sqrt2+\sqrt3$ is already as simple as it gets; we can only add surds that match, as in $a\sqrt3+b\sqrt3=(a+b)\sqrt3$.
-- **Moving a negative number inside the root.** Wrong: $-2\sqrt3=\sqrt{12}$. Why it is wrong: the left side is negative and the right side is positive. Right: $-2\sqrt3=-\sqrt{12}$.
-- **Multiplying only the denominator by the conjugate.** Wrong: $\dfrac{4}{\sqrt5-1}=\dfrac{4}{4}=1$. Why it is wrong: once the denominator is multiplied by $\sqrt5+1$, the numerator must be multiplied by it too. Right: $\dfrac{4\left(\sqrt5+1\right)}{4}=\sqrt5+1$.
-- **Forgetting the conditions when simplifying.** Wrong: simplifying $\dfrac{x-\sqrt x}{\sqrt x-1}$ without writing $x\neq1$. Why it is wrong: at $x=1$ the denominator is $0$. Right: state $x\ge0$, $x\neq1$.
+- **Adding unlike surds.** **Incorrect** $\sqrt2+\sqrt3=\sqrt5$. **Why?** The root of a sum is not the sum of the roots. **Correction** $\sqrt2+\sqrt3$ is already as simple as it gets; we can only add surds that match, as in $a\sqrt3+b\sqrt3=(a+b)\sqrt3$.
+- **Moving a negative number inside the root.** **Incorrect** $-2\sqrt3=\sqrt{12}$. **Why?** The left side is negative and the right side is positive. **Correction** $-2\sqrt3=-\sqrt{12}$.
+- **Multiplying only the denominator by the conjugate.** **Incorrect** $\dfrac{4}{\sqrt5-1}=\dfrac{4}{4}=1$. **Why?** Once the denominator is multiplied by $\sqrt5+1$, the numerator must be multiplied by it too. **Correction** $\dfrac{4\left(\sqrt5+1\right)}{4}=\sqrt5+1$.
+- **Forgetting the conditions when simplifying.** **Incorrect** simplifying $\dfrac{x-\sqrt x}{\sqrt x-1}$ without writing $x\neq1$. **Why?** At $x=1$ the denominator is $0$. **Correction** State $x\ge0$, $x\neq1$.
 :::
 
 ## Key terms
@@ -157,6 +157,8 @@ Back to Mrs Lan's fence: once we took the square factors outside the root sign, 
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.
+
+**A question to start with.** Which square greater than one divides the first radicand?
 
 :::exercise
 Take the factor out from under the square root sign:

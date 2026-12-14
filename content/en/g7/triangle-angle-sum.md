@@ -240,9 +240,9 @@ So $\angle ADC=110^\circ$.
 :::
 
 :::warning Common mistakes
-- **Subtracting only one angle properly.** Wrong: "$\angle C=180^\circ-65^\circ+48^\circ=163^\circ$". Why it is wrong: we must subtract the sum of both known angles. Right: $\angle C=180^\circ-(65^\circ+48^\circ)=67^\circ$.
-- **Confusing an exterior angle with an interior angle.** Wrong: "the exterior angle at $C$ equals $\angle C$". Why it is wrong: the exterior angle is adjacent supplementary to $\angle C$, so it equals $180^\circ-\angle C$. Right: the exterior angle at $C$ equals $\angle A+\angle B$.
-- **Doubting the theorem because you measured $181^\circ$.** Wrong: "I measured $181^\circ$, so the sum is not $180^\circ$". Why it is wrong: a protractor has some error, while the theorem has been proved. Right: the exact sum is $180^\circ$.
+- **Subtracting only one angle properly.** **Incorrect** "$\angle C=180^\circ-65^\circ+48^\circ=163^\circ$". **Why?** We must subtract the sum of both known angles. **Correction** $\angle C=180^\circ-(65^\circ+48^\circ)=67^\circ$.
+- **Confusing an exterior angle with an interior angle.** **Incorrect** "the exterior angle at $C$ equals $\angle C$". **Why?** The exterior angle is adjacent supplementary to $\angle C$, so it equals $180^\circ-\angle C$. **Correction** The exterior angle at $C$ equals $\angle A+\angle B$.
+- **Doubting the theorem because you measured $181^\circ$.** **Incorrect** "I measured $181^\circ$, so the sum is not $180^\circ$". **Why?** a protractor has some error, while the theorem has been proved. **Correction** The exact sum is $180^\circ$.
 :::
 
 **Connections.** This lesson uses everything from the last three lessons: adjacent supplementary angles, the properties of parallel lines, Euclid's axiom and how to write a proof. From the angle sum you can find the missing angle of a triangle without measuring, and you will use it again and again in the lessons on triangles. Back to the farmer: the angle at $C$ is $37^\circ$.
@@ -272,7 +272,7 @@ So $\angle ADC=110^\circ$.
 
 ## Practice
 
-Each exercise comes with what you need and hints; open the solution after trying.
+**A question to start with.** How many degrees do the known angles add up to?
 
 :::exercise
 Find the third angle of triangle $ABC$:

@@ -102,9 +102,9 @@ Vậy số cần điền là $2$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đếm sót.** Sai: có $4$ quả bóng nhưng đếm "một, hai, ba, năm". Vì sao sai: em bỏ quên số bốn. Đúng: đếm "một, hai, ba, bốn", được $4$ quả.
-- **Quên số $0$.** Sai: lọ không có hoa, em viết số $1$. Vì sao sai: $1$ nghĩa là có một bông hoa. Đúng: viết $0$.
-- **Đếm một vật hai lần.** Sai: chạm vào một quả cam hai lần. Vì sao sai: kết quả sẽ nhiều hơn thật. Đúng: mỗi vật chỉ đếm một lần, đếm xong thì đánh dấu.
+- **Đếm sót.** **Dòng sai** có $4$ quả bóng nhưng đếm "một, hai, ba, năm". **Vì sao?** Em bỏ quên số bốn. **Sửa lại** Đếm "một, hai, ba, bốn", được $4$ quả.
+- **Quên số $0$.** **Dòng sai** lọ không có hoa, em viết số $1$. **Vì sao?** $1$ nghĩa là có một bông hoa. **Sửa lại** Viết $0$.
+- **Đếm một vật hai lần.** **Dòng sai** chạm vào một quả cam hai lần. **Vì sao?** Kết quả sẽ nhiều hơn thật. **Sửa lại** Mỗi vật chỉ đếm một lần, đếm xong thì đánh dấu.
 Chỗ này nhiều bạn hay nhầm. Em đánh dấu từng vật đã đếm thì sẽ yên tâm hơn.
 :::
 
@@ -132,7 +132,7 @@ Em còn nhớ đĩa kẹo của Lan chứ? Hết kẹo nghĩa là không còn g�
 
 ## Luyện tập
 
-Mỗi bài tập có phần kiến thức và một gợi ý để em bắt đầu. Em thử tự làm trước, rồi hãy bấm xem lời giải. Nếu chưa ra ngay cũng đừng lo, em cứ đếm từng bước một.
+**Gợi ý cho bài đầu.** Mỗi lần đếm một quả cam, em vẽ một chấm. Em vẽ được mấy chấm?
 
 :::exercise
 Trong rổ có ba quả cam. Viết số quả cam.

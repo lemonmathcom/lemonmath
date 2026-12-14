@@ -251,6 +251,8 @@ Back to class 10A: $21+17$ came to exactly the class size and yet $5$ students w
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first, and for the interval questions draw the number line on paper; drawing before writing brackets saves a lot of slips. Then open the solution and compare.
 
+**A question to start with.** Which number does the star exclude from the natural numbers?
+
 :::exercise
 List the elements of each set.
 

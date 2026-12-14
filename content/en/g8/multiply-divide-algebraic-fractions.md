@@ -134,9 +134,9 @@ So car A is $\dfrac{x+2}{x}$ times as fast as car B, which is $1.5$ times when $
 :::
 
 :::warning Mistakes to watch out for
-- **Dividing without turning the divisor upside down.** Wrong: $\dfrac12\div\dfrac14=\dfrac12\cdot\dfrac14=\dfrac18$. Why it is wrong: $\dfrac12$ contains $\dfrac14$ twice, not $\dfrac18$. Right: $\dfrac12\cdot\dfrac41=2$.
-- **Not multiplying the denominators.** Wrong: $\dfrac2x\cdot\dfrac3x=\dfrac6x$. Why it is wrong: for $x=2$ the left side is $1\cdot1.5=1.5$ and the right side is $3$. Right: $\dfrac2x\cdot\dfrac3x=\dfrac{6}{x^2}$.
-- **Forgetting the conditions when dividing.** Wrong: requiring only that the denominators $B$ and $D$ are non-zero when working out $\dfrac AB\div\dfrac CD$. Why it is wrong: we also need $C\neq0$, because we cannot divide by the zero fraction. Right: $\dfrac{x-1}{x+2}\div\dfrac{x-3}{x+5}$ needs $x\neq-2$, $x\neq-5$ and $x\neq3$.
+- **Dividing without turning the divisor upside down.** **Incorrect** $\dfrac12\div\dfrac14=\dfrac12\cdot\dfrac14=\dfrac18$. **Why?** $\dfrac12$ contains $\dfrac14$ twice, not $\dfrac18$. **Correction** $\dfrac12\cdot\dfrac41=2$.
+- **Not multiplying the denominators.** **Incorrect** $\dfrac2x\cdot\dfrac3x=\dfrac6x$. **Why?** For $x=2$ the left side is $1\cdot1.5=1.5$ and the right side is $3$. **Correction** $\dfrac2x\cdot\dfrac3x=\dfrac{6}{x^2}$.
+- **Forgetting the conditions when dividing.** **Incorrect** requiring only that the denominators $B$ and $D$ are non-zero when working out $\dfrac AB\div\dfrac CD$. **Why?** We also need $C\neq0$, because we cannot divide by the zero fraction. **Correction** $\dfrac{x-1}{x+2}\div\dfrac{x-3}{x+5}$ needs $x\neq-2$, $x\neq-5$ and $x\neq3$.
 :::
 
 **Connections.** This lesson reuses the rules for multiplying and dividing numerical fractions, factorising polynomials and simplifying fractions from [algebraic fractions](lesson:intro-algebraic-fractions); the addition in mixed expressions relies on [adding and subtracting algebraic fractions](lesson:add-subtract-algebraic-fractions). These skills help you solve equations with the unknown in a denominator in later years.
@@ -164,7 +164,7 @@ So car A is $\dfrac{x+2}{x}$ times as fast as car B, which is $1.5$ times when $
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which numerator and denominator factors can you cancel?
 
 :::exercise
 Work out:

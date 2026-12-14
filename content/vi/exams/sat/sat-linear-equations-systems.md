@@ -154,6 +154,8 @@ Desmos cho bạn một cách kiểm tra bằng mắt. Gõ cả hai phương trì
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Khi bỏ ngoặc, bạn nhân hệ số bên ngoài với mấy số hạng?
+
 :::exercise Trắc nghiệm
 Nếu $5(x-2)-3x=x+4$ thì giá trị của $x$ là
 A. $6$

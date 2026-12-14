@@ -110,9 +110,9 @@ Vậy Mai đứng ở giữa.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm trái và phải.** Sai: tay cầm bút là tay trái. Vì sao sai: tay cầm bút của đa số bạn là tay phải. Đúng: nhớ tay cầm bút là tay phải, tay kia là tay trái.
-- **Nhầm trước và sau.** Sai: người đứng cuối hàng đứng trước. Vì sao sai: người gần đầu hàng đứng trước. Đúng: đọc thứ tự từ đầu hàng.
-- **Nhầm ở giữa.** Sai: hình ở bên trái cùng là hình ở giữa. Vì sao sai: hình ở giữa phải có hình ở hai bên. Đúng: tìm hình có một hình bên trái và một hình bên phải.
+- **Nhầm trái và phải.** **Dòng sai** tay cầm bút là tay trái. **Vì sao?** Tay cầm bút của đa số bạn là tay phải. **Sửa lại** Nhớ tay cầm bút là tay phải, tay kia là tay trái.
+- **Nhầm trước và sau.** **Dòng sai** người đứng cuối hàng đứng trước. **Vì sao?** Người gần đầu hàng đứng trước. **Sửa lại** Đọc thứ tự từ đầu hàng.
+- **Nhầm ở giữa.** **Dòng sai** hình ở bên trái cùng là hình ở giữa. **Vì sao?** Hình ở giữa phải có hình ở hai bên. **Sửa lại** Tìm hình có một hình bên trái và một hình bên phải.
 Chỗ này nhiều bạn hay nhầm, nhất là trái và phải. Đừng lo, em cứ từ từ đọc theo thứ tự rồi trả lời.
 :::
 
@@ -139,7 +139,7 @@ Lan đứng trước Mai và Mai đứng trước Nam, nên Mai đứng ở gi�
 
 ## Luyện tập
 
-Mỗi bài tập có phần kiến thức và một gợi ý để em bắt đầu. Em thử tự làm trước, rồi hãy bấm xem lời giải. Nếu chưa ra ngay cũng đừng lo, em cứ nhìn từng hình một.
+**Gợi ý cho bài đầu.** Hình nào nằm giữa hàng?
 
 :::exercise
 Trong hàng ngang (vuông, tròn, tam giác từ trái sang phải), hình nào ở bên phải hình tròn?

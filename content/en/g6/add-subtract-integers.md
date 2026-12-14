@@ -65,7 +65,7 @@ Both calculations work the same way: take the larger number part minus the small
 - To add two integers with different signs that are not opposites, take the **larger** number part **minus** the **smaller** number part, then put in front of the result **the sign of the number with the larger number part**.
 :::
 
-Why do we subtract? Because the two numbers pull in opposite directions, so one partly cancels the other. It is like having $50$ thousand dong while owing $35$ thousand dong: after paying the debt you have $15$ thousand dong left.
+Why do we subtract when signs differ? The numbers pull in opposite directions, so one partly cancels the other. It's like having $50$ thousand dong while owing $35$ thousand dong, leaving you with $15$ thousand dong after paying your debt.
 
 ## Properties of adding integers
 
@@ -259,10 +259,10 @@ So after the two moves the submarine is at a height of $-53$ m, that is, $53$ m 
 :::
 
 :::warning Common mistakes
-- **Adding two negative numbers and getting a positive number.** Wrong: $(-7)+(-5)=12$. Why it is wrong: this mixes up addition with the "negative times negative is positive" rule of multiplication; owing more only means a bigger debt. Right: $(-7)+(-5)=-12$.
-- **Adding two numbers with different signs and choosing the wrong sign.** Wrong: $(-15)+9=6$. Why it is wrong: $-15$ is the "stronger" number because $15>9$, so the sum must be negative. Right: $(-15)+9=-6$.
-- **Subtracting a negative number without turning it into an addition.** Wrong: $6-(-9)=-3$. Why it is wrong: subtracting $-9$ means adding the opposite of $-9$, that is, adding $9$. Right: $6-(-9)=6+9=15$.
-- **Removing brackets after a "$-$" sign and changing only the first sign.** Wrong: $215-(115-80)=215-115-80$. Why it is wrong: every term inside the brackets must change sign. Right: $215-(115-80)=215-115+80$.
+- **Adding two negative numbers and getting a positive number.** **Incorrect** $(-7)+(-5)=12$. **Why?** This mixes up addition with the "negative times negative is positive" rule of multiplication; owing more only means a bigger debt. **Correction** $(-7)+(-5)=-12$.
+- **Adding two numbers with different signs and choosing the wrong sign.** **Incorrect** $(-15)+9=6$. **Why?** $-15$ is the "stronger" number because $15>9$, so the sum must be negative. **Correction** $(-15)+9=-6$.
+- **Subtracting a negative number without turning it into an addition.** **Incorrect** $6-(-9)=-3$. **Why?** Subtracting $-9$ means adding the opposite of $-9$, that is, adding $9$. **Correction** $6-(-9)=6+9=15$.
+- **Removing brackets after a "$-$" sign and changing only the first sign.** **Incorrect** $215-(115-80)=215-115-80$. **Why?** Every term inside the brackets must change sign. **Correction** $215-(115-80)=215-115+80$.
 :::
 
 ## Key terms
@@ -291,7 +291,7 @@ Back to the opening question: the submarine at $-20$ m dives $15$ m and reaches 
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Do the two addends in the first sum have the same sign?
 
 :::exercise
 Calculate:

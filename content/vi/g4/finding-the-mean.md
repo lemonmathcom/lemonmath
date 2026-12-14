@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán có lời văn về số trung bình cộng, kể cả tìm một số còn thiếu.
 :::
 
-Nam có $6$ viên bi, Lan có $8$ viên bi, Hà có $10$ viên bi. Ba bạn muốn chia lại để mỗi bạn có số bi bằng nhau. Em thử đoán xem, mỗi bạn sẽ có bao nhiêu viên bi?
+Nam có $6$ viên bi, Lan có $8$ viên và Hà có $10$ viên. Ba bạn muốn gom lại rồi chia đều để ai cũng có số bi bằng nhau, em đoán xem mỗi bạn sẽ nhận được bao nhiêu viên?
 
 Em đã biết phép chia từ các bài trước. Nhưng ở đây chỉ chia thôi thì chưa đủ, vì ta còn phải gộp bi lại đã. Hôm nay em dùng phép cộng và phép chia cùng nhau, và cách này dùng được cho bất kì nhóm số nào, không riêng gì bi.
 
@@ -88,8 +88,8 @@ Vậy số thứ ba là $8$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên chia.** Sai: số trung bình cộng của $6$, $8$, $10$ là $24$. Vì sao sai: $24$ mới chỉ là tổng, ta còn phải chia đều. Đúng: $24:3=8$.
-- **Chia sai số lần.** Sai: $(4+6+8):2=9$. Vì sao sai: có $3$ số, nên phải chia cho $3$. Đúng: $18:3=6$.
+- **Quên chia.** **Dòng sai** số trung bình cộng của $6$, $8$, $10$ là $24$. **Vì sao?** $24$ mới chỉ là tổng, ta còn phải chia đều. **Sửa lại** $24:3=8$.
+- **Chia sai số lần.** **Dòng sai** $(4+6+8):2=9$. **Vì sao?** Có $3$ số, nên phải chia cho $3$. **Sửa lại** $18:3=6$.
 - **Quên đơn vị trong bài có lời văn.** Sai: "Đáp số: $7$". Đúng: "Đáp số: $7$ cây".
 :::
 
@@ -116,7 +116,7 @@ Quay lại câu hỏi về bi của Nam, Lan và Hà: gộp lại rồi chia đ�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý để bắt đầu. Em cứ tự làm trước, vướng chỗ nào thì mới bấm xem lời giải. Làm sai một lần cũng không sao, vì lúc đó em học được nhiều nhất.
+**Gợi ý cho bài đầu.** Tổng vừa tìm được cần chia đều thành mấy phần?
 
 :::exercise
 Tìm số trung bình cộng của $5$, $7$ và $9$.

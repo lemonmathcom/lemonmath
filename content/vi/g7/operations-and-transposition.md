@@ -179,9 +179,9 @@ Vậy quãng đường AB dài $40$ km.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Cộng trước, nhân sau.** Sai: $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac56\cdot\dfrac32$. Lí do sai: phép nhân phải làm trước phép cộng khi không có ngoặc. Đúng: $\dfrac12+\dfrac12=1$.
-- **Bỏ ngoặc có dấu trừ mà không đổi dấu.** Sai: $\dfrac34-\left(\dfrac12-\dfrac13\right)=\dfrac34-\dfrac12-\dfrac13$. Lí do sai: trừ cả ngoặc là trừ $\dfrac12$ nhưng cộng $\dfrac13$. Đúng: $\dfrac34-\dfrac12+\dfrac13$.
-- **Chuyển vế mà không đổi dấu.** Sai: $x+\dfrac34=\dfrac16\Rightarrow x=\dfrac16+\dfrac34$. Lí do sai: phải trừ $\dfrac34$ ở cả hai vế. Đúng: $x=\dfrac16-\dfrac34$.
+- **Cộng trước, nhân sau.** **Dòng sai** $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac56\cdot\dfrac32$. **Vì sao?** Phép nhân phải làm trước phép cộng khi không có ngoặc. **Sửa lại** $\dfrac12+\dfrac12=1$.
+- **Bỏ ngoặc có dấu trừ mà không đổi dấu.** **Dòng sai** $\dfrac34-\left(\dfrac12-\dfrac13\right)=\dfrac34-\dfrac12-\dfrac13$. **Vì sao?** Trừ cả ngoặc là trừ $\dfrac12$ nhưng cộng $\dfrac13$. **Sửa lại** $\dfrac34-\dfrac12+\dfrac13$.
+- **Chuyển vế mà không đổi dấu.** **Dòng sai** $x+\dfrac34=\dfrac16\Rightarrow x=\dfrac16+\dfrac34$. **Vì sao?** Phải trừ $\dfrac34$ ở cả hai vế. **Sửa lại** $x=\dfrac16-\dfrac34$.
 :::
 
 **Kết nối.** Bài này dùng cả bốn phép tính và luỹ thừa của hai bài trước. Quy tắc chuyển vế sẽ trở thành công cụ chính khi bạn học giải phương trình ở các bài sau.
@@ -210,7 +210,7 @@ Câu hỏi ở đầu bài đã có lời đáp: Hùng đúng, biểu thức có
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong ý đầu, em nhân trước hay trừ trước?
 
 :::exercise
 Tính:

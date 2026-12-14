@@ -178,7 +178,7 @@ Vậy đèn cách cảm biến khoảng $7{,}16$ m.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Hình chiếu sai toạ độ.** Sai: hình chiếu của $M(2; -3; 5)$ lên $(Oxy)$ là $(0; 0; 5)$. Vì sao sai: đó là hình chiếu lên trục $Oz$. Đúng: lên $(Oxy)$ thì giữ $x$, $y$ và cho $z=0$: $(2; -3; 0)$.
+- **Hình chiếu sai toạ độ.** **Dòng sai** hình chiếu của $M(2; -3; 5)$ lên $(Oxy)$ là $(0; 0; 5)$. **Vì sao?** Đó là hình chiếu lên trục $Oz$. **Sửa lại** Lên $(Oxy)$ thì giữ $x$, $y$ và cho $z=0$: $(2; -3; 0)$.
 - **Khoảng cách đến trục nhầm với khoảng cách đến mặt phẳng.** Sai: khoảng cách từ $M(2; -3; 5)$ đến trục $Oz$ bằng $5$. Đúng: $5$ là khoảng cách đến $(Oxy)$; đến trục $Oz$ là $\sqrt{2^2+3^2}=\sqrt{13}$.
 - **Trừ ngược.** Sai: $\overrightarrow{AB}=(x_A-x_B;\ \dots)$. Đúng: điểm cuối trừ điểm đầu.
 - **Quên một toạ độ khi tính khoảng cách.** Sai: $AB=\sqrt{2^2+4^2}$ với $\overrightarrow{AB}=(2; 4; -4)$. Đúng: cộng đủ ba bình phương, $AB=6$.
@@ -213,7 +213,7 @@ Quay lại căn phòng: chỉ với ba con số cho mỗi vị trí, ta tính đ
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Hệ số nào cho biết tọa độ theo từng trục?
 
 :::exercise
 a) Tìm toạ độ điểm $M$ biết $\overrightarrow{OM}=2\vec{i}-3\vec{j}+\vec{k}$.

@@ -162,9 +162,9 @@ So the roof faces slope at about $56.3^\circ$ and the roof edges at about $46.7^
 :::
 
 :::warning Common mistakes
-- **Forgetting the absolute value.** Wrong: the angle between $d_1$, $d_2$ in Example 1 is $120^\circ$. Why it is wrong: the angle between two lines is never more than $90^\circ$. Right: $\cos\varphi=\dfrac{|-1|}{2}$, $\varphi=60^\circ$.
-- **Using cosine for the angle between a line and a plane.** Wrong: $\cos\varphi=\dfrac{|\vec{u}\cdot\vec{n}|}{|\vec{u}||\vec{n}|}$ for $SB$ and $(SAC)$, giving $60^\circ$. Why it is wrong: that expression is the cosine of the angle between $SB$ and the normal to the plane. Right: use $\sin\varphi$, which gives $30^\circ$.
-- **Using a direction vector instead of the normal vector of a plane.** Wrong: taking $\overrightarrow{BC}$ as "the vector of the plane $(SBC)$". Why it is wrong: $\overrightarrow{BC}$ lies in the plane; it is not perpendicular to it. Right: find the equation of the plane and read off its normal vector.
+- **Forgetting the absolute value.** **Incorrect** the angle between $d_1$, $d_2$ in Example 1 is $120^\circ$. **Why?** The angle between two lines is never more than $90^\circ$. **Correction** $\cos\varphi=\dfrac{|-1|}{2}$, $\varphi=60^\circ$.
+- **Using cosine for the angle between a line and a plane.** **Incorrect** $\cos\varphi=\dfrac{|\vec{u}\cdot\vec{n}|}{|\vec{u}||\vec{n}|}$ for $SB$ and $(SAC)$, giving $60^\circ$. **Why?** That expression is the cosine of the angle between $SB$ and the normal to the plane. **Correction** Use $\sin\varphi$, which gives $30^\circ$.
+- **Using a direction vector instead of the normal vector of a plane.** **Incorrect** taking $\overrightarrow{BC}$ as "the vector of the plane $(SBC)$". **Why?** $\overrightarrow{BC}$ lies in the plane; it is not perpendicular to it. **Correction** Find the equation of the plane and read off its normal vector.
 - **Mixing up degrees and radians on the calculator.** Wrong: $\arccos\dfrac49\approx1.11$, written as $1.11^\circ$. Right: switch the calculator to degrees to get $63.6^\circ$.
 
 The second one is where most people slip. When you meet the angle between a line and a plane, remind yourself: use sine, because the normal vector is perpendicular to the plane.
@@ -196,7 +196,7 @@ Back to the radio mast: whether we used a right-angled triangle or vectors, we g
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which direction vector can you read from each equation?
 
 :::exercise
 Find the angle between $d_1: x=1+t$, $y=2t$, $z=-t$ and $d_2: \dfrac{x-1}{2}=\dfrac{y}{-1}=\dfrac{z+3}{1}$ (to one decimal place of a degree).

@@ -13,6 +13,8 @@ type: guide
 
 Hai bạn cùng ôn 10 giờ cho một kì thi. Bạn An đọc lại vở, tô bút dạ quang những công thức quan trọng, và thấy yên tâm vì "nhìn đâu cũng quen". Bạn Bình thì gấp vở lại, tự viết công thức ra, làm đề rồi chấm, và thấy khá mệt vì cứ liên tục phát hiện mình quên. Đến ngày thi, người làm bài tốt hơn thường là Bình. Vì sao lại thế? Bài này trả lời bằng các nghiên cứu về trí nhớ và việc học, để mỗi giờ ôn của bạn đáng giá hơn.
 
+Chọn một ví dụ tưởng như đã thuộc. Che lời giải và viết lại từ đầu. Dòng đầu tiên bạn phải mở ra xem là chỗ đáng dành thời gian ôn tiếp.
+
 ## Cảm giác "đã hiểu" thường đánh lừa ta
 
 Năm 2013, nhóm của giáo sư John Dunlosky (Đại học Kent State, Mỹ) đã rà soát bằng chứng nghiên cứu về mười cách học phổ biến, rồi xếp chúng theo mức độ hữu ích. Kết quả làm nhiều người bất ngờ:
@@ -38,7 +40,7 @@ Bạn xem lời giải và gật gù "à, dễ mà", nhưng che lời giải đi
 Các nhà tâm lí học gọi đây là hiệu ứng kiểm tra: cố nhớ lại một điều làm trí nhớ về điều đó bền hơn là đọc thêm một lần nữa (Roediger và Karpicke, 2006). Với môn Toán, tự kiểm tra rất dễ làm:
 
 - **Giấy trắng 5 phút.** Trước khi mở vở, bạn viết ra mọi công thức và ý chính của chủ đề hôm nay. Sau đó mới mở vở và bổ sung bằng bút khác màu. Phần khác màu chính là phần cần ôn.
-- **Che lời giải.** Với mỗi ví dụ mẫu, đọc đề, che lời giải, tự làm, rồi mới so từng dòng.
+- **Che lời giải.** Bạn đọc đề ví dụ, tự làm rồi mới so sánh từng dòng với lời giải chuẩn.
 - **Kiểm tra mini.** Mỗi bài trên Lemonmath kết thúc bằng một bài kiểm tra chấm điểm ngay. Bạn nên làm nó vào hôm sau, không phải ngay sau khi đọc bài.
 - **Đề luyện bấm giờ.** Làm trọn đề trong đúng thời gian thật, không mở tài liệu.
 

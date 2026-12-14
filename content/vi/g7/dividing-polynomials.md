@@ -165,10 +165,10 @@ Kiểm tra: ở bài trước, ta đã có $(x-2)(x^2+2x+4)=x^3-8$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Chia từng hạng tử cho hạng tử đầu của số chia.** Sai: $(x^2+7x+10):(x+2)=x^2:x+7x:x+10:2=x+7+5$. Lí do sai: quy tắc chia từng hạng tử chỉ dùng khi số chia là đơn thức, còn $x+2$ có hai hạng tử. Đúng: đặt phép chia từng bước, được $x+5$.
-- **Quên đổi dấu khi trừ.** Sai: $(x^3-6x^2)-(x^3-x^2)=-6x^2-x^2=-7x^2$. Lí do sai: dấu trừ trước ngoặc đổi dấu cả hai hạng tử, nên $-(-x^2)=+x^2$. Đúng: $-6x^2+x^2=-5x^2$.
-- **Bỏ qua hạng tử thiếu.** Sai: chia $x^3-8$ cho $x-2$ mà viết nguyên $x^3-8$, rồi hạ $-8$ xuống ngay sau $x^3$. Lí do sai: cột của $x^2$ và $x$ bị mất, các số không thẳng hàng. Đúng: viết $x^3+0x^2+0x-8$.
-- **Dừng quá sớm hoặc quá muộn.** Sai: khi chia cho $2x-1$ (bậc $1$), dừng ở $4x-3$ vì "không còn hạng tử để hạ". Lí do sai: $4x-3$ có bậc $1$, không nhỏ hơn bậc của số chia, nên còn chia tiếp được. Đúng: chia tiếp tới số dư $-1$ (bậc $0$).
+- **Chia từng hạng tử cho hạng tử đầu của số chia.** **Dòng sai** $(x^2+7x+10):(x+2)=x^2:x+7x:x+10:2=x+7+5$. **Vì sao?** Quy tắc chia từng hạng tử chỉ dùng khi số chia là đơn thức, còn $x+2$ có hai hạng tử. **Sửa lại** Đặt phép chia từng bước, được $x+5$.
+- **Quên đổi dấu khi trừ.** **Dòng sai** $(x^3-6x^2)-(x^3-x^2)=-6x^2-x^2=-7x^2$. **Vì sao?** Dấu trừ trước ngoặc đổi dấu cả hai hạng tử, nên $-(-x^2)=+x^2$. **Sửa lại** $-6x^2+x^2=-5x^2$.
+- **Bỏ qua hạng tử thiếu.** **Dòng sai** chia $x^3-8$ cho $x-2$ mà viết nguyên $x^3-8$, rồi hạ $-8$ xuống ngay sau $x^3$. **Vì sao?** Cột của $x^2$ và $x$ bị mất, các số không thẳng hàng. **Sửa lại** Viết $x^3+0x^2+0x-8$.
+- **Dừng quá sớm hoặc quá muộn.** **Dòng sai** khi chia cho $2x-1$ (bậc $1$), dừng ở $4x-3$ vì "không còn hạng tử để hạ". **Vì sao?** $4x-3$ có bậc $1$, không nhỏ hơn bậc của số chia, nên còn chia tiếp được. **Sửa lại** Chia tiếp tới số dư $-1$ (bậc $0$).
 :::
 
 :::tip Kiểm tra bằng phép nhân
@@ -202,7 +202,7 @@ Sau mỗi phép chia, hãy nhân thương với số chia rồi cộng số dư.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi chia hai lũy thừa cùng cơ số, em làm gì với các số mũ?
 
 :::exercise
 Thực hiện các phép chia sau:

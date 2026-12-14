@@ -14,6 +14,8 @@ type: guide
 
 You are used to exam questions that give you a problem and ask for an answer. IB Maths AA has two components that work differently, and they can feel strange the first time. **Paper 3**, for HL students only, gives two long problems that build step by step towards a general result. The **mathematical exploration**, the internal assessment (IA) for both SL and HL, is a piece of independent writing on a topic you choose. Each is worth 20% of the final grade, so both deserve deliberate preparation. We will look at how the long questions of Paper 3 are built, and then at how an exploration is marked.
 
+Cover the last part of a multi-part question. What pattern do the first two results suggest? Uncover the last part and check what remains to be proved.
+
 ## What Paper 3 looks like
 
 HL Paper 3 has two extended problem-solving questions, a graphing calculator is required, and it is worth 55 marks and 20% of the HL grade. From the 2025 exams it lasts 1 hour 15 minutes (older documents say 1 hour). The questions are long, but do not let that worry you: they are strongly guided. The first parts are easy and concrete, and each part prepares the next. Together they often follow the same arc as mathematical research:

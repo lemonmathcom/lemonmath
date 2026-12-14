@@ -117,9 +117,9 @@ $$5\times3=15\ \text{(cái)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Gọi nhầm tên tích.** Sai: trong $2\times6=12$, số $12$ là thừa số. Vì sao sai: $12$ là kết quả của phép nhân. Đúng: $12$ là tích, còn $2$ và $6$ là thừa số.
-- **Viết sai số lần.** Sai: $3+3+3+3=3\times3$. Vì sao sai: số 3 xuất hiện 4 lần, không phải 3 lần. Đúng: $3+3+3+3=3\times4$.
-- **Nhầm phép nhân với phép cộng.** Sai: $4\times2=6$. Vì sao sai: $4\times2$ nghĩa là $4+4$, chứ không phải $4+2$. Đúng: $4\times2=8$.
+- **Gọi nhầm tên tích.** **Dòng sai** trong $2\times6=12$, số $12$ là thừa số. **Vì sao?** $12$ là kết quả của phép nhân. **Sửa lại** $12$ là tích, còn $2$ và $6$ là thừa số.
+- **Viết sai số lần.** **Dòng sai** $3+3+3+3=3\times3$. **Vì sao?** Số 3 xuất hiện 4 lần, không phải 3 lần. **Sửa lại** $3+3+3+3=3\times4$.
+- **Nhầm phép nhân với phép cộng.** **Dòng sai** $4\times2=6$. **Vì sao?** $4\times2$ nghĩa là $4+4$, chứ không phải $4+2$. **Sửa lại** $4\times2=8$.
 :::
 
 ## Thuật ngữ
@@ -143,7 +143,7 @@ $$5\times3=15\ \text{(cái)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Ở tổng đầu tiên, số nào được cộng đi cộng lại?
 
 :::exercise
 Viết mỗi tổng thành phép nhân:

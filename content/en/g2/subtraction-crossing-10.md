@@ -115,8 +115,8 @@ So $16-9=7$.
 :::
 
 :::warning Mistakes to watch out for
-- **Splitting the number you take away wrongly.** Wrong: $14-6=14-4-3=7$. Why it is wrong: $4+3=7$, not $6$, so you took away 1 too many. Right: $6=4+2$, so $14-6=14-4-2=8$.
-- **Forgetting to take away the rest.** Wrong: $13-5=13-3=10$. Why it is wrong: you have only taken away 3, and you still have to take away 2 more. Right: $10-2=8$.
+- **Splitting the number you take away wrongly.** **Incorrect** $14-6=14-4-3=7$. **Why?** $4+3=7$, not $6$, so you took away 1 too many. **Correction** $6=4+2$, so $14-6=14-4-2=8$.
+- **Forgetting to take away the rest.** **Incorrect** $13-5=13-3=10$. **Why?** You have only taken away 3, and you still have to take away 2 more. **Correction** $10-2=8$.
 - **Forgetting the unit in the answer.** Wrong: "Answer: 7". Right: "Answer: 7 marbles".
 :::
 
@@ -142,7 +142,7 @@ So $16-9=7$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How much do you take from twelve to reach ten?
 
 :::exercise
 Work out, splitting the number you take away to reach 10:

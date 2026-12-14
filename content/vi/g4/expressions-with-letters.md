@@ -126,8 +126,8 @@ $$85\,000\times2+110\,000\times3=170\,000+330\,000=500\,000\ \text{(đồng)}.$$
 **Kết nối.** Các công thức chu vi em vừa dùng là biểu thức chứa chữ. Sau này em sẽ gặp nhiều công thức khác như vậy, ví dụ công thức tính diện tích. Mỗi lần dùng, em chỉ cần thay chữ bằng số rồi tính.
 
 :::warning Những lỗi em hay gặp
-- **Sai thứ tự thực hiện phép tính.** Sai: giá trị của $a\times3+b$ khi $a=12$, $b=7$ là $3\times(12+7)=57$. Vì sao sai: em cộng trước nhân sau, trong khi phải nhân trước cộng sau. Đúng: $12\times3+7=43$.
-- **Thay nhầm chữ.** Sai: tính $b-a$ khi $a=5$ và $b=8$ được $5-8$. Vì sao sai: em thay $a$ vào chỗ của $b$ và ngược lại. Đúng: $b-a=8-5=3$.
+- **Sai thứ tự thực hiện phép tính.** **Dòng sai** giá trị của $a\times3+b$ khi $a=12$, $b=7$ là $3\times(12+7)=57$. **Vì sao?** Em cộng trước nhân sau, trong khi phải nhân trước cộng sau. **Sửa lại** $12\times3+7=43$.
+- **Thay nhầm chữ.** **Dòng sai** tính $b-a$ khi $a=5$ và $b=8$ được $5-8$. **Vì sao?** Em thay $a$ vào chỗ của $b$ và ngược lại. **Sửa lại** $b-a=8-5=3$.
 - **Quên đơn vị.** Sai: chu vi hình vuông cạnh $15$ cm là $P=60$. Đúng: $P=60$ cm.
 :::
 
@@ -154,7 +154,7 @@ $$85\,000\times2+110\,000\times3=170\,000+330\,000=500\,000\ \text{(đồng)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Em thay chữ trong biểu thức bằng số nào?
 
 :::exercise
 Tính giá trị của biểu thức $m\times6$ khi $m=9$.

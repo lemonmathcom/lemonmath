@@ -123,8 +123,8 @@ $$14+3=17\ \text{(bạn)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Thấy "nhiều hơn" mà làm phép trừ.** Sai: Hà có 7 viên bi, Nam nhiều hơn Hà 4 viên, Nam có $7-4=3$ viên. Vì sao sai: Nam nhiều hơn Hà nên phải có nhiều bi hơn 7. Đúng: $7+4=11$ viên.
-- **Nhầm thêm với bớt.** Sai: Nam có 17 quyển vở, cho bạn 5 quyển, Nam còn $17+5=22$ quyển. Vì sao sai: cho đi thì số vở giảm. Đúng: $17-5=12$ quyển.
+- **Thấy "nhiều hơn" mà làm phép trừ.** **Dòng sai** Hà có 7 viên bi, Nam nhiều hơn Hà 4 viên, Nam có $7-4=3$ viên. **Vì sao?** Nam nhiều hơn Hà nên phải có nhiều bi hơn 7. **Sửa lại** $7+4=11$ viên.
+- **Nhầm thêm với bớt.** **Dòng sai** Nam có 17 quyển vở, cho bạn 5 quyển, Nam còn $17+5=22$ quyển. **Vì sao?** Cho đi thì số vở giảm. **Sửa lại** $17-5=12$ quyển.
 - **Quên đơn vị trong đáp số.** Sai: "Đáp số: 11". Đúng: "Đáp số: 11 viên bi".
 :::
 
@@ -151,7 +151,7 @@ $$14+3=17\ \text{(bạn)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi mẹ cho thêm táo, số táo trong giỏ tăng hay giảm?
 
 :::exercise
 Trong giỏ có 8 quả táo. Mẹ cho thêm 5 quả táo. Hỏi trong giỏ có tất cả bao nhiêu quả táo?

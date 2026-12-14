@@ -148,7 +148,7 @@ Quay lại câu hỏi của Lan: đếm đỉnh, đếm cạnh, kiểm tra góc 
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa chắc thì xem gợi ý, rồi mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Đi quanh hình tam giác một vòng, em gặp mấy đỉnh?
 
 :::exercise
 Điền số vào chỗ trống: hình tam giác có $\ldots$ đỉnh và $\ldots$ cạnh; hình tứ giác có $\ldots$ đỉnh và $\ldots$ cạnh.

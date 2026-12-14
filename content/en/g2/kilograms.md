@@ -101,9 +101,9 @@ Answer: 9 l of water.
 :::
 
 :::warning Mistakes to watch out for
-- **Using the wrong unit.** Wrong: "The bag of rice has a mass of 5 l". Why it is wrong: how heavy something is is measured in kg, while l is for measuring out liquids. Right: "The bag of rice has a mass of 5 kg".
-- **Forgetting the unit in a calculation.** Wrong: $5\ \text{kg}+4\ \text{kg}=9$. Why it is wrong: the result of a measurement needs its unit. Right: $5\ \text{kg}+4\ \text{kg}=9\ \text{kg}$.
-- **Misreading the balance.** Wrong: the right pan is higher, so the object on it is heavier. Why it is wrong: the heavier pan is pulled down, and the higher pan is the lighter one. Right: the object on the lower pan is the heavier one.
+- **Using the wrong unit.** **Incorrect** "The bag of rice has a mass of 5 l". **Why?** How heavy something is is measured in kg, while l is for measuring out liquids. **Correction** "The bag of rice has a mass of 5 kg".
+- **Forgetting the unit in a calculation.** **Incorrect** $5\ \text{kg}+4\ \text{kg}=9$. **Why?** The result of a measurement needs its unit. **Correction** $5\ \text{kg}+4\ \text{kg}=9\ \text{kg}$.
+- **Misreading the balance.** **Incorrect** the right pan is higher, so the object on it is heavier. **Why?** The heavier pan is pulled down, and the higher pan is the lighter one. **Correction** The object on the lower pan is the heavier one.
 :::
 
 ## Key terms
@@ -129,7 +129,7 @@ Answer: 9 l of water.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which unit goes after the number on the scale?
 
 :::exercise
 A bag of oranges is placed on a set of scales and the pointer is exactly at the mark labelled 6. What is the mass of the bag of oranges in kilograms?

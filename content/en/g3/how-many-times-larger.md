@@ -93,8 +93,8 @@ $$12\div4=3\ \text{(times)}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Subtracting instead of dividing.** Wrong: the red string is $24$ m and the blue string is $6$ m, so the red string is $24-6=18$ times as long. Why it is wrong: $18$ tells you how many metres longer the red string is, not how many times as long. Right: $24\div6=4$ times.
-- **Dividing the smaller number by the larger.** Wrong: $12$ is how many times $3$: $3\div12$. Why it is wrong: you must divide the larger number by the smaller number. Right: $12\div3=4$.
+- **Subtracting instead of dividing.** **Incorrect** the red string is $24$ m and the blue string is $6$ m, so the red string is $24-6=18$ times as long. **Why?** $18$ tells you how many metres longer the red string is, not how many times as long. **Correction** $24\div6=4$ times.
+- **Dividing the smaller number by the larger.** **Incorrect** $12$ is how many times $3$: $3\div12$. **Why?** You must divide the larger number by the smaller number. **Correction** $12\div3=4$.
 - **Forgetting to write "times" in the answer.** Wrong: "Answer: $4$". Right: "Answer: $4$ times".
 :::
 
@@ -121,7 +121,7 @@ $$12\div4=3\ \text{(times)}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many groups of six can you make from eighteen objects?
 
 :::exercise
 $18$ is how many times as large as $6$?

@@ -14,7 +14,7 @@ H-SCA là kỳ thi đánh giá năng lực chuyên biệt của Trường Đại
 
 ## Cấu trúc và cách dùng kết quả
 
-Đề mẫu Toán theo dạng thức áp dụng từ 2025 có 40 câu trong 90 phút, gồm 20 câu chọn một phương án, 5 câu chọn nhiều phương án, 5 câu chọn một phương án theo hai cụm dữ kiện chung và 10 câu điền đáp số. H-SCA có các bài Toán, Ngữ văn, Tiếng Anh, Vật lí, Hóa học và Sinh học. Xem thông báo đúng năm để xác nhận hình thức và lịch của môn bạn chọn.
+Đề minh họa môn Toán áp dụng từ năm 2025 gồm 40 câu hỏi làm trong 90 phút. Cấu trúc gồm 20 câu trắc nghiệm một lựa chọn, 5 câu trắc nghiệm nhiều lựa chọn, 5 câu trắc nghiệm theo hai cụm dữ kiện chung và 10 câu điền đáp số. Kỳ thi H-SCA tổ chức các môn Toán, Ngữ văn, Tiếng Anh, Vật lí, Hóa học và Sinh học. Bạn hãy xem thông báo của năm tương ứng để xác định hình thức và lịch thi chính xác.
 
 Trong phương thức tuyển sinh HCMUE năm 2026, điểm bài thi chuyên biệt của môn chính được kết hợp với điểm học tập THPT ở các môn còn lại trong một số tổ hợp. Từng ngành công bố tổ hợp và điều kiện riêng. Khi đọc phương án, ghi lại tên môn chính, năm điểm thi được chấp nhận và giấy tờ cần nộp.
 
@@ -22,11 +22,15 @@ Trong phương thức tuyển sinh HCMUE năm 2026, điểm bài thi chuyên bi�
 
 Với câu đơn, ôn hàm số, xác suất, thống kê và hình học. Với cụm chung dữ kiện, ghi các giá trị sẽ dùng lại. Khi chuyển câu, phân biệt giả thiết chung với một điều kiện chỉ áp dụng cho câu vừa làm. Với câu điền, viết phép tính và đơn vị trước khi nhập. Mốc trung bình của đề mẫu là 2 phút 15 giây một câu.
 
-Trước buổi đầu, làm một nhóm câu trong đề tham khảo. Ghi số câu tự giải đúng, số câu khoanh đoán và thời gian đọc đề. Chọn hai chỗ cần sửa trước. Chẳng hạn, nếu sai vì chọn nhầm mẫu số, hãy luyện thêm hai bài có bảng số liệu và gạch chân nhóm đang được xét. Nếu sai vì đọc nhầm đồ thị, ghi trục, đơn vị và khoảng cần quan sát trước khi tính.
+### Thử với bài đầu tiên
 
-Sau một buổi luyện, chọn một câu sai và viết ra bước đầu tiên dẫn đến lỗi. Kiểm tra lại kết quả bằng phép thử khác: thay nghiệm vào phương trình, ước lượng độ lớn hoặc tìm một trường hợp biên. Sau hai ngày, giải lại từ trang trắng. Cuối tuần, dùng bộ câu mới để đo tiến bộ theo số câu đúng và số phút. Giữ cùng cách thống kê giữa các buổi để biết mình tiến bộ ở khâu nào.
+Ở bài bể nước, vẽ một đoạn thẳng biểu diễn khoảng thời gian đề cho. Đánh dấu thời điểm ứng với đỉnh của parabol. Nếu điểm vừa đánh dấu nằm ngoài đoạn thì bạn cần so sánh những giá trị nào? Thử thu ngắn thời gian quan sát rồi trả lời lại.
 
-Đặt hẹn giờ trước khi luyện và ghi lại thời điểm bạn bắt đầu bí. Sau mỗi câu, đánh dấu một trong ba việc cần sửa: đọc đề, chọn cách giải hoặc tính toán. Ví dụ, nếu bạn có phương trình đúng nhưng tính nhầm phần trăm, hãy làm lại với số khác và ước lượng kết quả trước khi bấm máy. Sau hai ngày, làm lại câu sai từ trang trắng rồi so sánh với lần đầu.
+Ở bài thời gian đọc, khoanh số nằm giữa dãy đã sắp xếp rồi sửa thời gian lớn nhất theo đề. Số ở giữa có đổi không? So sánh hai tổng để giải thích vì sao trung bình có thể thay đổi dù trung vị giữ nguyên.
+
+Với một câu đã khoanh đoán, viết riêng điều bạn biết chắc và điều còn phải thử. Đặt đồng hồ khi làm lại. Nếu dừng ở bước đọc đề, gạch dưới đúng từ quyết định cách giải. Nếu đã lập đúng phép tính, giữ lại dòng đó và dò phép tính tiếp theo.
+
+Sau hai ngày, che bài cũ rồi làm lại. Đặt hai bản nháp cạnh nhau. Ở dòng đầu tiên khác nhau, bạn giải thích được vì sao mình đổi cách làm không?
 
 ## Luyện tập có lời giải
 

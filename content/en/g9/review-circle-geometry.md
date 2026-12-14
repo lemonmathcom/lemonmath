@@ -165,11 +165,11 @@ So the bicycle travels about $219.9$ m in $100$ turns, and needs about $455$ tur
 :::
 
 :::warning Common mistakes
-- **Confusing the inscribed angle with the angle at the centre.** Wrong: saying $\angle BAC=\angle BOC$ when they stand on the same arc $BC$. Why it is wrong: the angle at the centre is twice the inscribed angle. Right: $\angle BOC=2\angle BAC$.
-- **Forgetting that opposite angles of a cyclic quadrilateral are supplementary.** Wrong: taking $\angle C=\angle A$ in a cyclic quadrilateral. Why it is wrong: adjacent angles are not equal, and it is opposite angles that add up to $180^\circ$. Right: $\angle A+\angle C=180^\circ$.
-- **Proving a quadrilateral is cyclic without giving the reason.** Wrong: writing only "so $ABOC$ is cyclic". Why it is wrong: marks are given for the steps: opposite angles supplementary (or two points seeing a segment under equal angles). Right: write $\angle ABO+\angle ACO=180^\circ$ and then conclude.
-- **Using the wrong formula for arcs and sectors.** Wrong: finding arc length with $\dfrac{\pi R^2n}{360}$. Why it is wrong: that is the area of a sector. Right: $l=\dfrac{\pi Rn}{180}$.
-- **Drawing the diagram inexactly and reasoning from the picture.** Wrong: seeing that $H$ looks like a midpoint and concluding at once. Why it is wrong: the exam needs a reason. Right: state $AB=AC$ and $OB=OC$, so $OA$ is the perpendicular bisector of $BC$.
+- **Confusing the inscribed angle with the angle at the centre.** **Incorrect** saying $\angle BAC=\angle BOC$ when they stand on the same arc $BC$. **Why?** The angle at the centre is twice the inscribed angle. **Correction** $\angle BOC=2\angle BAC$.
+- **Forgetting that opposite angles of a cyclic quadrilateral are supplementary.** **Incorrect** taking $\angle C=\angle A$ in a cyclic quadrilateral. **Why?** Adjacent angles are not equal, and it is opposite angles that add up to $180^\circ$. **Correction** $\angle A+\angle C=180^\circ$.
+- **Proving a quadrilateral is cyclic without giving the reason.** **Incorrect** writing only "so $ABOC$ is cyclic". **Why?** Marks are given for the steps: opposite angles supplementary (or two points seeing a segment under equal angles). **Correction** Write $\angle ABO+\angle ACO=180^\circ$ and then conclude.
+- **Using the wrong formula for arcs and sectors.** **Incorrect** finding arc length with $\dfrac{\pi R^2n}{360}$. **Why?** That is the area of a sector. **Correction** $l=\dfrac{\pi Rn}{180}$.
+- **Drawing the diagram inexactly and reasoning from the picture.** **Incorrect** seeing that $H$ looks like a midpoint and concluding at once. **Why?** The exam needs a reason. **Correction** State $AB=AC$ and $OB=OC$, so $OA$ is the perpendicular bisector of $BC$.
 :::
 
 **Connections.** This lesson uses Pythagoras' theorem, similar triangles and relations in right-angled triangles, isosceles triangles, and the formulas for the circumference and area of a circle. The next topic, on trigonometry and real-life geometry, will add more trigonometric ratios.
@@ -202,7 +202,7 @@ So the bicycle travels about $219.9$ m in $100$ turns, and needs about $455$ tur
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which vertices lie on the circumcircle?
 
 :::exercise
 Triangle $ABC$ is inscribed in a circle $(O;4\text{ cm})$ with $\angle BAC=60^\circ$. Find $\angle BOC$ and the length $BC$ (round to 1 decimal place).

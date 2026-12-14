@@ -144,10 +144,10 @@ So $AD\perp BC$.
 :::
 
 :::warning Common mistakes
-- **Two lines perpendicular to a third line are parallel.** Wrong: $AB\perp AA'$ and $AD\perp AA'$, so $AB\parallel AD$. Why it is wrong: this holds only within one plane; in space the two lines may meet or be skew. Right: $AB$ and $AD$ meet and are perpendicular to each other.
-- **Perpendicular lines must meet.** Wrong: $AB$ and $B'C'$ are perpendicular, so they meet. Why it is wrong: perpendicularity concerns only the angle between directions; the lines may still be skew. Right: $AB\perp B'C'$ and these two lines are skew.
-- **Taking an obtuse angle as the angle between two lines.** Wrong: the triangle gives $\angle O=120^\circ$, so the angle between the lines is $120^\circ$. Why it is wrong: the angle between two lines is always from $0^\circ$ to $90^\circ$. Right: take the supplementary angle, $180^\circ-120^\circ=60^\circ$.
-- **Believing skew lines have no angle.** Wrong: $AB'$ and $BC'$ are skew, so there is no angle between them. Why it is wrong: the angle is defined through parallel lines, so skew lines still have an angle. Right: $\angle(AB', BC')=60^\circ$.
+- **Two lines perpendicular to a third line are parallel.** **Incorrect** $AB\perp AA'$ and $AD\perp AA'$, so $AB\parallel AD$. **Why?** This holds only within one plane; in space the two lines may meet or be skew. **Correction** $AB$ and $AD$ meet and are perpendicular to each other.
+- **Perpendicular lines must meet.** **Incorrect** $AB$ and $B'C'$ are perpendicular, so they meet. **Why?** Perpendicularity concerns only the angle between directions; the lines may still be skew. **Correction** $AB\perp B'C'$ and these two lines are skew.
+- **Taking an obtuse angle as the angle between two lines.** **Incorrect** the triangle gives $\angle O=120^\circ$, so the angle between the lines is $120^\circ$. **Why?** The angle between two lines is always from $0^\circ$ to $90^\circ$. **Correction** Take the supplementary angle, $180^\circ-120^\circ=60^\circ$.
+- **Believing skew lines have no angle.** **Incorrect** $AB'$ and $BC'$ are skew, so there is no angle between them. **Why?** The angle is defined through parallel lines, so skew lines still have an angle. **Correction** $\angle(AB', BC')=60^\circ$.
 :::
 
 **Connections.** This lesson uses parallelism in space and the cosine rule from earlier lessons to turn a problem in space into a problem in one triangle. The lesson on [a line perpendicular to a plane](lesson:line-perpendicular-plane) will give a faster way to prove perpendicularity, and the lesson on [orthogonal projection and the angle between a line and a plane](lesson:orthogonal-projection-angle) extends the idea of measuring angles. In practice, engineers use the angle between diagonal bars to cut and weld frames and scaffolding.
@@ -177,7 +177,7 @@ So $AD\perp BC$.
 
 ## Practice
 
-Each exercise has the knowledge needed and hints on the steps. Try it yourself first, then open the solution.
+**A question to start with.** Where could a parallel copy of one line meet the other?
 
 :::exercise
 Let $ABCD.A'B'C'D'$ be a cube. Find the angle between:

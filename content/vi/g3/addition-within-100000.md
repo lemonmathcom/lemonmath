@@ -11,7 +11,7 @@ minutes: 20
 - Giải bài toán có lời văn bằng phép cộng, phép trừ, có một hoặc hai bước tính.
 :::
 
-Một xưởng may (số liệu giả định) tháng Một may được $24\,365$ chiếc áo, tháng Hai may được $38\,478$ chiếc áo. Hỏi cả hai tháng xưởng may được bao nhiêu chiếc áo?
+Một xưởng may (số liệu giả định) tháng Một may được $24\,365$ chiếc áo, tháng Hai may được $38\,478$ chiếc áo. Cả hai tháng xưởng may được bao nhiêu chiếc áo?
 
 Các số này có năm chữ số, nhưng cách tính không khác gì với số có bốn chữ số em đã học: chỉ có thêm một hàng ở bên trái. Bài này giúp em cộng và trừ các số đến $100\,000$ thật chắc tay.
 
@@ -133,9 +133,9 @@ $$35\,250+18\,400=53\,650\ \text{(kg)}.$$
 **Kết nối.** Cách cộng, trừ ở đây giống hệt cách em đã làm với số có bốn chữ số, chỉ thêm một hàng. Phép cộng và phép trừ vẫn là hai phép tính ngược nhau: nếu $a+b=c$ thì $c-b=a$. Em dùng điều này để thử lại, và sau này để làm tròn, ước lượng kết quả.
 
 :::warning Những lỗi em hay gặp
-- **Quên nhớ khi cộng.** Sai: $47\,586+28\,749=65\,225$. Vì sao sai: ở mỗi hàng em chỉ viết chữ số hàng đơn vị của tổng mà quên nhớ $1$. Đúng: $47\,586+28\,749=76\,335$.
-- **Lấy số nhỏ trừ số lớn ở mỗi hàng.** Sai: $52\,304-18\,765=46\,461$. Vì sao sai: ở mỗi hàng em lấy chữ số lớn trừ chữ số bé, dù chữ số bé nằm ở số bị trừ. Đúng: $52\,304-18\,765=33\,539$.
-- **Đặt tính không thẳng cột.** Sai: $45\,678+934=55\,018$. Vì sao sai: em viết $934$ lệch sang trái một hàng, nên cộng $45\,678$ với $9\,340$. Đúng: $45\,678+934=46\,612$.
+- **Quên nhớ khi cộng.** **Dòng sai** $47\,586+28\,749=65\,225$. **Vì sao?** ở mỗi hàng em chỉ viết chữ số hàng đơn vị của tổng mà quên nhớ $1$. **Sửa lại** $47\,586+28\,749=76\,335$.
+- **Lấy số nhỏ trừ số lớn ở mỗi hàng.** **Dòng sai** $52\,304-18\,765=46\,461$. **Vì sao?** ở mỗi hàng em lấy chữ số lớn trừ chữ số bé, dù chữ số bé nằm ở số bị trừ. **Sửa lại** $52\,304-18\,765=33\,539$.
+- **Đặt tính không thẳng cột.** **Dòng sai** $45\,678+934=55\,018$. **Vì sao?** Em viết $934$ lệch sang trái một hàng, nên cộng $45\,678$ với $9\,340$. **Sửa lại** $45\,678+934=46\,612$.
 :::
 
 ## Thuật ngữ
@@ -164,7 +164,7 @@ $$35\,250+18\,400=53\,650\ \text{(kg)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai chữ số hàng chục nghìn đã thẳng cột chưa?
 
 :::exercise
 Đặt tính rồi tính: $23\,145+61\,432$.

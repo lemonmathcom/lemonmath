@@ -122,6 +122,8 @@ Vậy phần dư là $1{,}6$ cm và mô hình ước lượng thấp hơn thực
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Từ số hạng đầu đến số hạng cần tìm có mấy lần nhân?
+
 :::exercise
 Một cấp số nhân có $g_1=2$ và công bội $r=-3$. Tính $g_5$.
 

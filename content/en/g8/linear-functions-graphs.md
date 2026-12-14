@@ -212,6 +212,8 @@ Back to the bicycle: the hire cost by the hour is a linear function, so its poin
 
 Try each exercise before opening the solution. A mistake made here teaches you more than a solution read too soon.
 
+**A question to start with.** What power of the variable appears in each formula?
+
 :::exercise
 Which of the following formulas give a linear function? For each linear function, state $a$ and $b$.
 

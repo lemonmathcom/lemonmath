@@ -122,6 +122,8 @@ D. $2\pi$
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Hai tọa độ cùng phụ thuộc vào tham số nào?
+
 :::exercise Trắc nghiệm
 Với $x=2t+1$, $y=t^2$, giá trị của $\dfrac{dy}{dx}$ tại $t=3$ bằng
 A. $6$

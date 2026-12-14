@@ -3,15 +3,9 @@ title: Printable Maths Worksheet Generator with Answers
 description: Build a maths worksheet from the question bank. Work online, print or download a PDF with answers and explanations.
 ---
 
-## How to use it
+## Choose your questions
 
-Once the questions are ready, press **Do this worksheet online** to work through them and check the answers. Press **Copy worksheet link** to send the same set to a friend. Answers you enter stay in the current browser session.
-
-For worksheets with multiple-choice or true-or-false questions, press **Submit** to see your score out of 10 and how you did on each question. The correct answer and any worked solution open beneath each question you got wrong. Use **Show answer** to review other questions. Each quiz question is worth the same. To get a true-or-false question right, answer every statement correctly. Check short and written answers against the answer key.
-
-After reviewing the worked solutions, press **Retry incorrect questions** below your score to practise the questions you got wrong. When you submit, you’ll see how many you corrected, how many are still incorrect, and how many are unfinished. You’ll also see a message if you corrected every question. Press **Back to full results** to see your original score and answers.
-
-In the **Question bank**, choose **By lesson** or **By question type**.
+In the **Question bank**, pick **By lesson** if you know the grade and lesson. To practise one kind of question, pick **By question type**. Choose how many questions you want and preview the sheet.
 
 With **By lesson**:
 1. Pick a **grade** (or an exam track). The **chapters and lessons** tree appears: tick a whole chapter or single lessons; the number in brackets is how many questions there are.
@@ -21,7 +15,22 @@ With **By lesson**:
 
 With **By question type**, pick a grade, topic, question type, level, number of questions and columns. Some question types let you set a number range.
 
-Check the A4 preview, then press **Download PDF** or **Print**.
+## Share, print or start now
+
+**Send the sheet to a friend.** Press **Copy worksheet link** and paste it into a message. Your friend gets the same questions. Your entries stay in this session and do not travel with the link.
+
+**Work on paper.** Preview each A4 page and press **Download PDF** or **Print**.
+
+**Work online.** Press **Do this worksheet online**. If the sheet includes multiple-choice or true-or-false questions, press **Submit** when you finish.
+
+## Read your score and try again
+
+- Your score out of 10 covers only multiple-choice and true-or-false questions. Each question carries equal weight. For a true-or-false question, you need every part right to earn the mark.
+- Each incorrect answer opens the correct answer and any worked solution beneath it. Press **Show answer** to check other questions, including short and written answers, yourself.
+
+Find the first step you would change, then press **Retry incorrect questions** below your score. Submit again to see how many you corrected, how many are still wrong and how many are unfinished.
+
+## Make another version
 
 Press **New questions** for a different set. Reuse the same code to open the same worksheet. You can make two to four versions.
 

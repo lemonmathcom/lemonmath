@@ -113,9 +113,9 @@ Vậy kết quả là $3\,700$ và $600$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Làm từ trái sang phải khi có nhân.** Sai: $18+6\times4=24\times4=96$. Vì sao sai: phép nhân phải làm trước phép cộng. Đúng: $18+6\times4=18+24=42$.
-- **Quên mượn khi có chữ số $0$.** Sai: $7\,002-3\,458=4\,456$. Vì sao sai: ở từng hàng em lấy số lớn trừ số bé, thay vì mượn từ hàng bên cạnh. Đúng: $7\,002-3\,458=3\,544$.
-- **Quên chữ số $0$ ở thương.** Sai: $1\,260:6=21$. Vì sao sai: $6\times21=126$, không bằng $1\,260$. Đúng: $1\,260:6=210$.
+- **Làm từ trái sang phải khi có nhân.** **Dòng sai** $18+6\times4=24\times4=96$. **Vì sao?** Phép nhân phải làm trước phép cộng. **Sửa lại** $18+6\times4=18+24=42$.
+- **Quên mượn khi có chữ số $0$.** **Dòng sai** $7\,002-3\,458=4\,456$. **Vì sao?** ở từng hàng em lấy số lớn trừ số bé, thay vì mượn từ hàng bên cạnh. **Sửa lại** $7\,002-3\,458=3\,544$.
+- **Quên chữ số $0$ ở thương.** **Dòng sai** $1\,260:6=21$. **Vì sao?** $6\times21=126$, không bằng $1\,260$. **Sửa lại** $1\,260:6=210$.
 :::
 
 ## Thuật ngữ
@@ -143,7 +143,7 @@ Câu hỏi đầu bài là mỗi thùng có bao nhiêu quyển sách: ta cộng 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa vội xem lời giải. Sai một chút cũng không sao, vì sửa được chỗ sai thì em nhớ lâu hơn.
+**Gợi ý cho bài đầu.** Ở phép tính đầu, em bắt đầu từ hàng nào?
 
 :::exercise
 Đặt tính rồi tính: a) $5\,274+3\,968$; b) $6\,005-2\,847$.

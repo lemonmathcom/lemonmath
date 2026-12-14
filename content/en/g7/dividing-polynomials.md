@@ -165,10 +165,10 @@ Check: in the last lesson we found $(x-2)(x^2+2x+4)=x^3-8$.
 :::
 
 :::warning Common mistakes
-- **Dividing each term by the first term of the divisor.** Wrong: $(x^2+7x+10)\div(x+2)=x^2\div x+7x\div x+10\div2=x+7+5$. Why it is wrong: dividing term by term is only for a monomial divisor, and $x+2$ has two terms. Right: set out the division step by step, which gives $x+5$.
-- **Forgetting to change signs when subtracting.** Wrong: $(x^3-6x^2)-(x^3-x^2)=-6x^2-x^2=-7x^2$. Why it is wrong: the minus sign before the bracket changes the sign of both terms, so $-(-x^2)=+x^2$. Right: $-6x^2+x^2=-5x^2$.
-- **Ignoring missing terms.** Wrong: dividing $x^3-8$ by $x-2$ keeping $x^3-8$ as it is, and bringing down $-8$ straight after $x^3$. Why it is wrong: the columns for $x^2$ and $x$ are lost, so the terms do not line up. Right: write $x^3+0x^2+0x-8$.
-- **Stopping too early or too late.** Wrong: when dividing by $2x-1$ (degree $1$), stopping at $4x-3$ because "there is nothing left to bring down". Why it is wrong: $4x-3$ has degree $1$, not less than the degree of the divisor, so we can still divide. Right: carry on to the remainder $-1$ (degree $0$).
+- **Dividing each term by the first term of the divisor.** **Incorrect** $(x^2+7x+10)\div(x+2)=x^2\div x+7x\div x+10\div2=x+7+5$. **Why?** Dividing term by term is only for a monomial divisor, and $x+2$ has two terms. **Correction** Set out the division step by step, which gives $x+5$.
+- **Forgetting to change signs when subtracting.** **Incorrect** $(x^3-6x^2)-(x^3-x^2)=-6x^2-x^2=-7x^2$. **Why?** The minus sign before the bracket changes the sign of both terms, so $-(-x^2)=+x^2$. **Correction** $-6x^2+x^2=-5x^2$.
+- **Ignoring missing terms.** **Incorrect** dividing $x^3-8$ by $x-2$ keeping $x^3-8$ as it is, and bringing down $-8$ straight after $x^3$. **Why?** The columns for $x^2$ and $x$ are lost, so the terms do not line up. **Correction** Write $x^3+0x^2+0x-8$.
+- **Stopping too early or too late.** **Incorrect** when dividing by $2x-1$ (degree $1$), stopping at $4x-3$ because "there is nothing left to bring down". **Why?** $4x-3$ has degree $1$, not less than the degree of the divisor, so we can still divide. **Correction** Carry on to the remainder $-1$ (degree $0$).
 :::
 
 :::tip Check by multiplication
@@ -202,7 +202,7 @@ After each division, multiply the quotient by the divisor and add the remainder.
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution.
+**A question to start with.** How do you combine the exponents when dividing powers with the same base?
 
 :::exercise
 Work out the following divisions:

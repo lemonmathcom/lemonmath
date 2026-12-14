@@ -93,9 +93,9 @@ Vậy Mai có $60$ viên kẹo.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên chữ số 0.** Sai: "$4$ chục là $4$". Vì sao sai: $4$ chục là bốn nhóm $10$ gộp lại. Đúng: $4$ chục là $40$.
-- **Nhầm số tròn chục với số tròn trăm.** Sai: "$6$ trăm là $60$". Vì sao sai: $60$ chỉ là $6$ chục thôi em nhé. Đúng: $6$ trăm là $600$.
-- **Cho rằng mọi số đều tròn chục.** Sai: "$35$ là số tròn chục". Vì sao sai: chữ số cuối của $35$ là $5$ chứ không phải $0$. Đúng: $35$ không phải số tròn chục.
+- **Quên chữ số 0.** **Dòng sai** "$4$ chục là $4$". **Vì sao?** $4$ chục là bốn nhóm $10$ gộp lại. **Sửa lại** $4$ chục là $40$.
+- **Nhầm số tròn chục với số tròn trăm.** **Dòng sai** "$6$ trăm là $60$". **Vì sao?** $60$ chỉ là $6$ chục thôi em nhé. **Sửa lại** $6$ trăm là $600$.
+- **Cho rằng mọi số đều tròn chục.** **Dòng sai** "$35$ là số tròn chục". **Vì sao?** Chữ số cuối của $35$ là $5$ chứ không phải $0$. **Sửa lại** $35$ không phải số tròn chục.
 :::
 
 ## Thuật ngữ
@@ -121,7 +121,7 @@ Quay lại câu hỏi đầu bài: số kẹo của các túi là một số tr�
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ thử tự làm trước, chưa chắc thì mới mở lời giải ra xem.
+**Gợi ý cho bài đầu.** Viết số tròn chục, em đặt chữ số nào ở hàng đơn vị?
 
 :::exercise
 Viết số.

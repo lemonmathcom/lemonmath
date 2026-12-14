@@ -132,6 +132,8 @@ Vậy kết luận đúng là D, chọn đáp án **D**.
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Mẫu số của tỉ lệ cần tính đếm những học sinh nào?
+
 :::exercise
 Trong một mẫu ngẫu nhiên $400$ học sinh, $140$ em nói mình đọc sách mỗi ngày. Lập khoảng tin cậy $90\%$ cho tỉ lệ học sinh đọc sách mỗi ngày. Giả sử các điều kiện được thoả mãn.
 

@@ -15,6 +15,8 @@ With no calculator in your hand, you have to do every step yourself, and the onl
 
 **Instructions.** Answer all questions. Show your working, because a correct answer without working may not receive full marks. Give exact answers, such as fractions, surds or multiples of $\pi$, unless a question says otherwise. Work on paper with a timer. Each question shows a short hint below it: cover it unless you are stuck, and open the solution only after you have finished.
 
+Keep fractions exact in your handwritten working. If a line grows unwieldy, check for common factors you can cancel before multiplying.
+
 ## Section A
 
 :::exercise [6 marks]

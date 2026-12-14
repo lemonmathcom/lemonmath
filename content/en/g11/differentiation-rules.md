@@ -156,10 +156,10 @@ label: (0.2, 5.5) "s(t)"
 :::
 
 :::warning Common mistakes
-- **The derivative of a product is the product of the derivatives.** Wrong: $(x\cdot x^2)'=1\cdot2x=2x$. Why it is wrong: the product rule has two terms, $u'v+uv'$. Right: $(x^3)'=3x^2$, and $1\cdot x^2+x\cdot2x=3x^2$.
-- **Losing the minus sign or the order in the quotient rule.** Wrong: $\left(\dfrac uv\right)'=\dfrac{uv'-u'v}{v^2}$. Why it is wrong: reversing the order gives the opposite sign. Right: $\dfrac{u'v-uv'}{v^2}$; for example $\left(\dfrac1x\right)'=\dfrac{0\cdot x-1\cdot1}{x^2}=-\dfrac1{x^2}$.
-- **Forgetting to multiply by the derivative of the inner function.** Wrong: $\left(e^{2x}\right)'=e^{2x}$. Why it is wrong: the chain rule requires the extra factor $(2x)'=2$. Right: $\left(e^{2x}\right)'=2e^{2x}$.
-- **Confusing the derivative of an exponential with that of a power.** Wrong: $\left(2^x\right)'=x\cdot2^{x-1}$. Why it is wrong: $2^x$ has a fixed base and a variable exponent; it is not a power of $x$. Right: $\left(2^x\right)'=2^x\ln2$.
+- **The derivative of a product is the product of the derivatives.** **Incorrect** $(x\cdot x^2)'=1\cdot2x=2x$. **Why?** The product rule has two terms, $u'v+uv'$. **Correction** $(x^3)'=3x^2$, and $1\cdot x^2+x\cdot2x=3x^2$.
+- **Losing the minus sign or the order in the quotient rule.** **Incorrect** $\left(\dfrac uv\right)'=\dfrac{uv'-u'v}{v^2}$. **Why?** Reversing the order gives the opposite sign. **Correction** $\dfrac{u'v-uv'}{v^2}$; for example $\left(\dfrac1x\right)'=\dfrac{0\cdot x-1\cdot1}{x^2}=-\dfrac1{x^2}$.
+- **Forgetting to multiply by the derivative of the inner function.** **Incorrect** $\left(e^{2x}\right)'=e^{2x}$. **Why?** The chain rule requires the extra factor $(2x)'=2$. **Correction** $\left(e^{2x}\right)'=2e^{2x}$.
+- **Confusing the derivative of an exponential with that of a power.** **Incorrect** $\left(2^x\right)'=x\cdot2^{x-1}$. **Why?** $2^x$ has a fixed base and a variable exponent; it is not a power of $x$. **Correction** $\left(2^x\right)'=2^x\ln2$.
 :::
 
 Your turn. Type your answer and press **Check**. Answers are marked by value, so any equal way of writing it counts as correct; press **Maths keyboard** to type fractions and powers as on paper.
@@ -217,7 +217,7 @@ $$y'=\frac{1\cdot(x-1)-(x+2)\cdot1}{(x-1)^2}=\frac{x-1-x-2}{(x-1)^2}=\frac{-3}{(
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** How does the exponent change when you differentiate a power?
 
 :::exercise
 Differentiate:

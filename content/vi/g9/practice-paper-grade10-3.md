@@ -11,7 +11,7 @@ minutes: 30
 - Ôn lại các chuyên đề: căn bậc hai, bất phương trình, xác suất và thống kê, bài toán chuyển động, parabol và đường thẳng, tứ giác nội tiếp, bất đẳng thức.
 :::
 
-Đây là đề thử thứ ba. Sau hai đề, bạn đã có sổ lỗi và biết nhóm lỗi nào hay lặp lại. Việc cần làm bây giờ không chỉ là làm thêm đề, mà là **kiểm tra xem điểm có đang tiến bộ không** và cách làm bài đã chắc tay hơn chưa.
+Đây là đề thử thứ ba. Sau hai đề, em đã có sổ lỗi và biết nhóm lỗi nào hay lặp lại. Việc cần làm bây giờ không chỉ là làm thêm đề, mà là **kiểm tra xem điểm có đang tiến bộ không** và cách làm bài đã chắc tay hơn chưa.
 
 Đề do mình tự biên soạn theo cấu trúc phổ biến của đề thi vào lớp 10, không phải đề của một tỉnh cụ thể. Hãy đặt đồng hồ $120$ phút, làm hết đề rồi mới mở lời giải để chấm.
 
@@ -65,10 +65,10 @@ Vậy điểm trung bình là khoảng $7{,}33$, điểm tăng khoảng $23{,}1\
 :::
 
 :::warning Lỗi hay gặp ở giai đoạn nước rút
-- **Chỉ nhìn tổng điểm.** Sai: thấy điểm tăng là yên tâm, không xem lại lỗi. Vì sao sai: các lỗi cũ vẫn có thể còn nguyên. Đúng: so sánh sổ lỗi của đề này với đề trước.
-- **Làm đề mới mà bỏ ôn lỗi cũ.** Sai: làm liên tiếp nhiều đề trong một ngày. Vì sao sai: mệt và không sửa được lỗi. Đúng: sau mỗi đề, dành thời gian sửa và ôn lại phần mất điểm.
-- **Dùng thứ tự ưu tiên như lí do bỏ trình bày.** Sai: làm vội các ý "dễ điểm" và bỏ bước. Vì sao sai: thiếu bước vẫn bị trừ điểm. Đúng: ưu tiên thứ tự làm nhưng vẫn trình bày đủ bước.
-- **Không thử lại đáp số của bài toán thực tế.** Sai: viết kết luận ngay sau khi giải phương trình. Vì sao sai: có thể chọn nhầm nghiệm hoặc đọc nhầm đại lượng. Đúng: thay đáp số vào đề để kiểm tra.
+- **Chỉ nhìn tổng điểm.** **Dòng sai** thấy điểm tăng là yên tâm, không xem lại lỗi. **Vì sao?** Các lỗi cũ vẫn có thể còn nguyên. **Sửa lại** So sánh sổ lỗi của đề này với đề trước.
+- **Làm đề mới mà bỏ ôn lỗi cũ.** **Dòng sai** làm liên tiếp nhiều đề trong một ngày. **Vì sao?** Mệt và không sửa được lỗi. **Sửa lại** Sau mỗi đề, dành thời gian sửa và ôn lại phần mất điểm.
+- **Dùng thứ tự ưu tiên như lí do bỏ trình bày.** **Dòng sai** làm vội các ý "dễ điểm" và bỏ bước. **Vì sao?** Thiếu bước vẫn bị trừ điểm. **Sửa lại** Ưu tiên thứ tự làm nhưng vẫn trình bày đủ bước.
+- **Không thử lại đáp số của bài toán thực tế.** **Dòng sai** viết kết luận ngay sau khi giải phương trình. **Vì sao?** Có thể chọn nhầm nghiệm hoặc đọc nhầm đại lượng. **Sửa lại** Thay đáp số vào đề để kiểm tra.
 :::
 
 **Kết nối.** Đề số 3 dùng lại các chuyên đề đã ôn: căn bậc hai, bất phương trình, xác suất và thống kê, bài toán chuyển động, parabol và đường thẳng, tứ giác nội tiếp và bất đẳng thức. Bảng tiến bộ tiếp nối sổ lỗi của hai đề trước.
@@ -98,6 +98,8 @@ Vậy điểm trung bình là khoảng $7{,}33$, điểm tăng khoảng $23{,}1\
 ## Luyện tập
 
 Dưới đây là **đề số 3**. Đặt đồng hồ $120$ phút, làm đề rồi mới mở lời giải. Các bài $1$ đến $5$ là đề thi; các bài còn lại nói về chấm điểm và theo dõi tiến bộ.
+
+**Gợi ý cho bài đầu.** Biểu thức dưới dấu căn đầu tiên có thể viết thành bình phương của một hiệu nào?
 
 :::exercise
 **Bài 1.** ($2{,}0$ điểm) a) Rút gọn $A=\sqrt{7-4\sqrt3}+\sqrt{12}$. b) Giải bất phương trình $\dfrac{x-1}2\geq\dfrac{2x+1}3-1$. c) Một hộp có $12$ viên bi cùng kích thước gồm $5$ viên xanh, $4$ viên đỏ và $3$ viên vàng. Lấy ngẫu nhiên $1$ viên bi. Tính xác suất để viên bi lấy ra không phải màu đỏ.

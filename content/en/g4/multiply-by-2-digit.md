@@ -126,9 +126,9 @@ $$26\times35\,000=910\times1\,000=910\,000\ \text{(dong)}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Not shifting the second partial product.** Wrong: $235\times24=940+470=1\,410$. Why it is wrong: the second partial product is $235\times20=4\,700$, not $470$; writing it in the same columns treats $2$ tens as $2$ ones. Right: $235\times24=5\,640$.
-- **Forgetting to carry.** Wrong: $56\times23=1\,278$. Why it is wrong: $6\times3=18$, write $8$ and carry $1$; forgetting the carry gives $158$ instead of $168$. Right: $56\times23=1\,288$.
-- **Forgetting to multiply by $10$ for a multiple of ten.** Wrong: $214\times30=642$. Why it is wrong: $642$ is only $214\times3$, and $30$ is $10$ times $3$. Right: $214\times30=6\,420$.
+- **Not shifting the second partial product.** **Incorrect** $235\times24=940+470=1\,410$. **Why?** The second partial product is $235\times20=4\,700$, not $470$; writing it in the same columns treats $2$ tens as $2$ ones. **Correction** $235\times24=5\,640$.
+- **Forgetting to carry.** **Incorrect** $56\times23=1\,278$. **Why?** $6\times3=18$, write $8$ and carry $1$; forgetting the carry gives $158$ instead of $168$. **Correction** $56\times23=1\,288$.
+- **Forgetting to multiply by $10$ for a multiple of ten.** **Incorrect** $214\times30=642$. **Why?** $642$ is only $214\times3$, and $30$ is $10$ times $3$. **Correction** $214\times30=6\,420$.
 :::
 
 ## Key terms
@@ -154,7 +154,7 @@ $$26\times35\,000=910\times1\,000=910\,000\ \text{(dong)}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What value does the two in the second factor have?
 
 :::exercise
 Set out in columns and work out: $43\times21$.

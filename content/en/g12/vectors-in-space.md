@@ -215,8 +215,8 @@ So $(\overrightarrow{AC}, \overrightarrow{A'D})=60^\circ$.
 
 :::warning Common mistakes
 - **Adding lengths instead of vectors.** Many students slip here. Wrong: $|\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}|=5+4+3=12$. Why it is wrong: that is the distance the ant walks, not the displacement. Right: $|\overrightarrow{AC'}|=\sqrt{50}\approx7.07$.
-- **Measuring an angle before the vectors share a starting point.** Wrong: in a square $ABCD$, writing $(\overrightarrow{AB}, \overrightarrow{BD})=\angle ABD=45^\circ$. Why it is wrong: $\angle ABD$ is really the angle between $\overrightarrow{BA}$ and $\overrightarrow{BD}$, and $\overrightarrow{BA}=-\overrightarrow{AB}$ points the opposite way. Right: $(\overrightarrow{AB}, \overrightarrow{BD})=180^\circ-45^\circ=135^\circ$.
-- **One edge in the wrong direction in the parallelepiped rule.** Wrong: $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{A'A}=\overrightarrow{AC'}$. Why it is wrong: $\overrightarrow{A'A}=-\overrightarrow{AA'}$ points down, not up. Right: $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{A'A}=\overrightarrow{AC}-\overrightarrow{AA'}=\overrightarrow{A'C}$.
+- **Measuring an angle before the vectors share a starting point.** **Incorrect** in a square $ABCD$, writing $(\overrightarrow{AB}, \overrightarrow{BD})=\angle ABD=45^\circ$. **Why?** $\angle ABD$ is really the angle between $\overrightarrow{BA}$ and $\overrightarrow{BD}$, and $\overrightarrow{BA}=-\overrightarrow{AB}$ points the opposite way. **Correction** $(\overrightarrow{AB}, \overrightarrow{BD})=180^\circ-45^\circ=135^\circ$.
+- **One edge in the wrong direction in the parallelepiped rule.** **Incorrect** $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{A'A}=\overrightarrow{AC'}$. **Why?** $\overrightarrow{A'A}=-\overrightarrow{AA'}$ points down, not up. **Correction** $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{A'A}=\overrightarrow{AC}-\overrightarrow{AA'}=\overrightarrow{A'C}$.
 - **Treating the scalar product as a vector.** $\vec{a}\cdot\vec{b}$ is a **number**, not a vector, so writing $\overrightarrow{AB}\cdot\overrightarrow{AD}=\overrightarrow{AC}$ is wrong.
 
 Do not worry if you have made some of these slips: nearly everyone does at first. Writing down the starting point of each vector before you calculate prevents most of them.
@@ -250,6 +250,8 @@ Back to the opening question: the string runs along the sum of the three edges f
 ## Practice
 
 Each exercise comes with the facts you need and a few steps to get started. Try it yourself first, even if you are not sure, and only then open the solution. Fixing your own mistake usually teaches more than reading a finished solution straight away.
+
+**A question to start with.** Which vectors on the box can you place head to tail?
 
 :::exercise
 Let $ABCD.A'B'C'D'$ be a parallelepiped. Simplify

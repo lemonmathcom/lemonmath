@@ -175,10 +175,10 @@ So after at least $120$ seconds (that is, $2$ minutes), all three strings flash 
 :::
 
 :::warning Common mistakes
-- **Mixing up the LCM and the HCF.** Wrong: $\text{LCM}(12,18)=6$. Why it is wrong: $6$ is smaller than $12$, so it cannot be a multiple of $12$. Right: $\text{LCM}(12,18)=36$.
-- **Taking only the shared primes.** Wrong: $\text{LCM}(36,60)=2^2\cdot3^2=36$. Why it is wrong: $36$ is not divisible by $60$; the unshared prime $5$ is needed too. Right: $2^2\cdot3^2\cdot5=180$.
-- **Taking the smallest powers.** Wrong: $\text{LCM}(8,12,30)=2\cdot3\cdot5=30$. Why it is wrong: $30$ is not divisible by $8$. Right: take $2^3$, giving $120$.
-- **Always multiplying the two numbers.** Wrong: $\text{LCM}(12,18)=12\cdot18=216$. Why it is wrong: $216$ is a common multiple but not the lowest. Right: the LCM equals the product only when the numbers are coprime.
+- **Mixing up the LCM and the HCF.** **Incorrect** $\text{LCM}(12,18)=6$. **Why?** $6$ is smaller than $12$, so it cannot be a multiple of $12$. **Correction** $\text{LCM}(12,18)=36$.
+- **Taking only the shared primes.** **Incorrect** $\text{LCM}(36,60)=2^2\cdot3^2=36$. **Why?** $36$ is not divisible by $60$; the unshared prime $5$ is needed too. **Correction** $2^2\cdot3^2\cdot5=180$.
+- **Taking the smallest powers.** **Incorrect** $\text{LCM}(8,12,30)=2\cdot3\cdot5=30$. **Why?** $30$ is not divisible by $8$. **Correction** Take $2^3$, giving $120$.
+- **Always multiplying the two numbers.** **Incorrect** $\text{LCM}(12,18)=12\cdot18=216$. **Why?** $216$ is a common multiple but not the lowest. **Correction** The LCM equals the product only when the numbers are coprime.
 :::
 
 ## Key terms
@@ -205,7 +205,7 @@ Back to the bus station: $\text{LCM}(12,18)=36$, so the two routes leave togethe
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What is the first positive number shared by both lists of multiples?
 
 :::exercise
 Write the common multiples of $4$ and $6$ that are less than $60$, then give $\text{LCM}(4,6)$.

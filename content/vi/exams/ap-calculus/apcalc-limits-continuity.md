@@ -138,6 +138,8 @@ Nếu chỉ nhớ một điều từ hộp này, hãy nhớ: trước khi kết 
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Tử và mẫu có nhân tử chung nào?
+
 :::exercise Trắc nghiệm
 $\displaystyle\lim_{x\to4}\frac{x^2-4x}{x^2-16}$ bằng
 A. $0$

@@ -98,9 +98,9 @@ The $10$th number in the list is $20$. So the $10$th house is number $20$.
 :::
 
 :::warning Mistakes to watch out for
-- **Looking at a digit in the middle.** Wrong: "$1\,250$ is odd because it has the digit $5$". Why it is wrong: only the last digit decides. Right: $1\,250$ ends in $0$, so it is even.
-- **Looking at the first digit.** Wrong: "$8\,371$ is even because it starts with $8$". Why it is wrong: look only at the ones digit. Right: $8\,371$ ends in $1$, so it is odd.
-- **Thinking consecutive odd numbers differ by $1$.** Wrong: after $7$ comes $8$. Why it is wrong: $8$ is even. Right: after $7$ comes $9$.
+- **Looking at a digit in the middle.** **Incorrect** "$1\,250$ is odd because it has the digit $5$". **Why?** Only the last digit decides. **Correction** $1\,250$ ends in $0$, so it is even.
+- **Looking at the first digit.** **Incorrect** "$8\,371$ is even because it starts with $8$". **Why?** Look only at the ones digit. **Correction** $8\,371$ ends in $1$, so it is odd.
+- **Thinking consecutive odd numbers differ by $1$.** **Incorrect** after $7$ comes $8$. **Why?** $8$ is even. **Correction** After $7$ comes $9$.
 Don't worry if you have made these slips before. Just remember to look at the ones digit only.
 :::
 
@@ -127,7 +127,7 @@ So the two classes at the start differ in their remainder: the class that fills 
 
 ## Practice
 
-Each exercise comes with the idea you need and a hint to get started. Try it yourself first, open the hint if you are stuck, and look at the solution last.
+**A question to start with.** Which single digit tells you whether a number is even or odd?
 
 :::exercise
 Among the numbers $7\,482$; $6\,135$; $20\,508$; $9\,999$, which are even?

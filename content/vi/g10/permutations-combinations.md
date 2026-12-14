@@ -11,7 +11,7 @@ minutes: 22
 - Giải các bài toán về chọn nhóm, bắt tay, đường chéo và điều kiện như "hai người đứng cạnh nhau".
 :::
 
-Câu lạc bộ Toán của trường có $6$ thành viên. Cuối năm, câu lạc bộ cần làm ba việc: xếp cả $6$ bạn thành một hàng để chụp ảnh; bầu $3$ bạn làm chủ nhiệm, phó chủ nhiệm và thủ quỹ; và cử $3$ bạn đi thi. Ba việc này có cùng số cách thực hiện không?
+Câu lạc bộ Toán của trường có $6$ thành viên. Vào cuối năm, câu lạc bộ cần thực hiện ba việc gồm xếp tất cả $6$ bạn thành một hàng để chụp ảnh, bầu ra $3$ bạn giữ các chức vụ chủ nhiệm, phó chủ nhiệm cùng thủ quỹ, và cử $3$ bạn đi thi đấu. Ba công việc này có chung số cách thực hiện không?
 
 Thoạt nhìn, ba việc khá giống nhau: việc nào cũng là chọn vài bạn rồi xếp vào chỗ. Nhưng thử nghĩ kĩ một chút. Khi chụp ảnh, ai đứng đầu hàng là chuyện khác hẳn. Khi bầu ban chủ nhiệm, ai làm chủ nhiệm, ai làm thủ quỹ cũng khác. Còn khi cử đi thi, ba bạn đi cùng nhau là xong, chẳng ai đứng trước ai. Chỗ khác nhau nằm ở **thứ tự**. Khi đã nhìn ra thứ tự có quan trọng hay không, bạn sẽ chọn đúng công thức và đếm được nhanh mà không phải liệt kê.
 
@@ -173,7 +173,7 @@ Quay lại câu lạc bộ $6$ bạn ở đầu bài: chụp ảnh có $720$ cá
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước, kể cả khi chưa chắc. Với mỗi lần chọn, nhớ hỏi "thứ tự có quan trọng không?", rồi hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Trong mỗi biểu thức, những giai thừa nào có thể rút gọn với nhau?
 
 :::exercise
 Tính $7!$, $A_8^3$ và $C_9^2$.

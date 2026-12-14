@@ -145,6 +145,8 @@ From start to finish the aim is the same: from a rate of change, find the quanti
 
 ## Similar exercises
 
+**A question to start with.** Which factor could you move to separate the variables?
+
 :::exercise Multiple choice
 Which is the solution of $\dfrac{dy}{dx}=2xe^{-y}$ with $y(0)=0$?
 A. $y=x^2$

@@ -16,6 +16,8 @@ Think of the questions people actually ask with numbers. How much will this loan
 
 That changes how you prepare. In AI the calculator does much of the heavy arithmetic, so marks go to choosing the right model, setting it up correctly, and explaining what the result means. If you have come from the Vietnamese curriculum, where speed with algebra by hand is prized, this can feel unusual at first. It soon becomes a strength: you already know the mathematics, and now you learn to use it.
 
+Pick a point on a graph from a recent lesson. Explain both coordinates in words, including units. What else would you need to know to make a prediction?
+
 ## The papers
 
 A **graphing display calculator (GDC)** is needed in **every** AI paper. The current syllabus is examined until November 2028.
@@ -46,7 +48,7 @@ Final grades go from 1 to 7. A formula booklet is provided in every paper. Paper
 
 IB examiners award marks for **method** as well as for the final answer, so always write down what you are doing, even when the GDC does the work. For example, write the equation you solved, or the inputs you gave the TVM solver, before the answer. A correct answer with no working may not receive full marks, and a wrong answer with a correct method often keeps most of them.
 
-Two rounding rules matter in almost every question:
+Two rounding rules apply to almost every question.
 
 - Give approximate answers to **three significant figures** unless the question says otherwise.
 - Money is usually given to **two decimal places**.

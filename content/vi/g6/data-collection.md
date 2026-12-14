@@ -202,10 +202,10 @@ Vậy ta được biểu đồ tranh như trên, với chú thích ● $=5$ cây
 :::
 
 :::warning Những chỗ hay nhầm
-- **Quên chú thích của biểu đồ tranh.** Sai: hàng bóng đá có $3$ hình tròn, nên có $3$ bạn thích bóng đá. Vì sao sai: mỗi hình tròn ứng với $5$ bạn. Đúng: $3\cdot5=15$ bạn.
-- **Kiểm đếm sót.** Sai: lập bảng xong mà không cộng lại. Vì sao sai: rất dễ đếm sót hoặc đếm trùng. Đúng: luôn kiểm tra tổng các số trong bảng bằng tổng số dữ liệu ban đầu.
-- **Dùng dữ liệu không hợp lí.** Sai: tính trung bình chiều cao của lớp khi có bạn ghi "$15$ cm". Vì sao sai: một giá trị vô lí làm sai cả kết quả. Đúng: phát hiện và sửa (hoặc loại) dữ liệu không hợp lí trước.
-- **Chọn ít người để hỏi rồi kết luận cho cả lớp.** Sai: hỏi $5$ bạn ngồi gần mình rồi kết luận cả lớp thích môn gì. Vì sao sai: $5$ bạn đó chưa chắc đại diện cho cả lớp. Đúng: hỏi đủ nhiều bạn, tốt nhất là hỏi cả lớp.
+- **Quên chú thích của biểu đồ tranh.** **Dòng sai** hàng bóng đá có $3$ hình tròn, nên có $3$ bạn thích bóng đá. **Vì sao?** Mỗi hình tròn ứng với $5$ bạn. **Sửa lại** $3\cdot5=15$ bạn.
+- **Kiểm đếm sót.** **Dòng sai** lập bảng xong mà không cộng lại. **Vì sao?** Rất dễ đếm sót hoặc đếm trùng. **Sửa lại** Luôn kiểm tra tổng các số trong bảng bằng tổng số dữ liệu ban đầu.
+- **Dùng dữ liệu không hợp lí.** **Dòng sai** tính trung bình chiều cao của lớp khi có bạn ghi "$15$ cm". **Vì sao?** Một giá trị vô lí làm sai cả kết quả. **Sửa lại** Phát hiện và sửa (hoặc loại) dữ liệu không hợp lí trước.
+- **Chọn ít người để hỏi rồi kết luận cho cả lớp.** **Dòng sai** hỏi $5$ bạn ngồi gần mình rồi kết luận cả lớp thích môn gì. **Vì sao?** $5$ bạn đó chưa chắc đại diện cho cả lớp. **Sửa lại** Hỏi đủ nhiều bạn, tốt nhất là hỏi cả lớp.
 :::
 
 ## Thuật ngữ
@@ -235,7 +235,7 @@ Cô giáo lớp 6A giờ có câu trả lời rõ ràng: bóng đá được yê
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Dữ liệu nào mô tả đặc điểm bằng lời?
 
 :::exercise
 Trong các dữ liệu sau, dữ liệu nào là số liệu, dữ liệu nào không phải là số: cân nặng của học sinh; quê quán; điểm kiểm tra; loại hoa quả yêu thích; nhiệt độ buổi trưa?

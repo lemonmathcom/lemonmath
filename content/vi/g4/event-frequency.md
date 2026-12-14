@@ -12,7 +12,7 @@ minutes: 15
 
 Nam tung một đồng xu $10$ lần và ghi lại kết quả mỗi lần: mặt ngửa (N) hay mặt sấp (S). Kết quả là: N, S, S, N, N, S, N, N, S, N. Nhìn dãy chữ dài như vậy, em có trả lời ngay được không: mặt ngửa xuất hiện bao nhiêu lần, mặt sấp xuất hiện bao nhiêu lần?
 
-Đếm nhẩm một dãy dài rất dễ sót hoặc đếm trùng. Em đã biết đọc dãy số liệu và biểu đồ cột; giờ ta học một cách đếm gọn gàng, chắc chắn cho kết quả của những lần thử như thế.
+Nhẩm một dãy dài rất dễ bỏ sót hoặc đếm lặp. Em đã quen đọc dãy số liệu và biểu đồ cột, giờ là lúc học cách đếm gọn gàng và chắc chắn cho các thí nghiệm kiểu này.
 
 ## Cùng khám phá
 
@@ -122,7 +122,7 @@ Quay lại đồng xu của Nam: đếm kĩ, ta biết mặt ngửa xuất hiệ
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa chắc thì xem gợi ý, rồi mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Em ghi lại mỗi lần xuất hiện mặt ngửa bằng cách nào?
 
 :::exercise
 Tung đồng xu $8$ lần được: N, N, S, N, S, S, N, N. Mỗi mặt xuất hiện mấy lần?

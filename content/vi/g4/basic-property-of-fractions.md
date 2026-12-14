@@ -10,7 +10,7 @@ minutes: 15
 - Tìm số còn thiếu trong hai phân số bằng nhau.
 :::
 
-Lan ăn $\dfrac{1}{2}$ chiếc bánh. Nam ăn $\dfrac{2}{4}$ chiếc bánh cùng loại. Em đoán xem, hai bạn ai ăn nhiều hơn?
+Lan ăn $\dfrac{1}{2}$ cái bánh còn Nam ăn $\dfrac{2}{4}$ cái bánh cùng loại. Theo em bạn nào đã ăn nhiều hơn?
 
 Nhìn qua thì hai phân số khác nhau hẳn: tử số khác, mẫu số cũng khác. Vậy mà phần bánh hai bạn ăn có thể bằng nhau. Biết khi nào hai phân số khác mặt nhưng vẫn bằng nhau, em sẽ nhận ra ngay hai phân số nào thực ra là một.
 
@@ -21,7 +21,7 @@ Ta cùng cắt chiếc bánh, từng bước một, và xem phần bánh của L
 - Chiếc bánh cắt đôi: Lan ăn $1$ phần trong $2$ phần, tức $\dfrac{1}{2}$.
 - Cắt mỗi nửa thành $2$ phần nhỏ bằng nhau. Chiếc bánh có $4$ phần, và phần Lan ăn gồm $2$ phần nhỏ, tức $\dfrac{2}{4}$.
 - Cắt tiếp mỗi phần nhỏ thành $2$: chiếc bánh có $8$ phần, phần Lan ăn gồm $4$ phần, tức $\dfrac{4}{8}$.
-Em để ý: mỗi lần cắt, số phần của cả chiếc bánh và số phần Lan ăn đều tăng lên.
+Em sẽ nhận ra qua mỗi lần cắt, số phần của tổng chiếc bánh và phần Lan ăn đều đồng loạt tăng lên.
 
 Chiếc bánh vẫn là chiếc bánh ấy, phần Lan ăn vẫn là phần ấy; chỉ có cách cắt là khác. Vậy $\dfrac{1}{2}=\dfrac{2}{4}=\dfrac{4}{8}$. Hai bạn ăn bằng nhau.
 
@@ -121,7 +121,7 @@ Quay lại câu hỏi đầu bài: một phần hai và hai phần tư chỉ là
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa chắc thì xem gợi ý, rồi mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Muốn giữ nguyên giá trị phân số, em phải làm gì với cả tử và mẫu?
 
 :::exercise
 Tìm số thích hợp: $\dfrac{1}{3}=\dfrac{?}{6}$.

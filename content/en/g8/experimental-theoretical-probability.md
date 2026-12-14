@@ -112,10 +112,10 @@ So there is no convincing reason to say that Nam's die is unfair.
 :::
 
 :::warning Mistakes to watch out for
-- **Thinking the experimental probability must equal the theoretical probability.** Wrong: tossing a coin $10$ times must give exactly $5$ heads. Why it is wrong: with few trials the results vary; only with many trials is the experimental probability close to the theoretical one. Right: $7$ heads in $10$ tosses is perfectly normal.
-- **Believing earlier results affect the next trial.** Wrong: after $5$ tails in a row, heads is more likely next. Why it is wrong: the tosses are independent, the coin does not "remember" earlier results. Right: the probability of heads is still $\dfrac12$.
-- **Dividing by the number of times it did not occur.** Wrong: $8$ defective products in $400$ give an experimental probability of $\dfrac{8}{392}$. Why it is wrong: the denominator must be the total number of trials. Right: $\dfrac{8}{400}=2\%$.
-- **Treating a prediction as an exact result.** Wrong: "a batch of $15\,000$ products will certainly contain exactly $300$ defective ones". Why it is wrong: the actual number of defects varies around that value. Right: there will be about $300$ defective products.
+- **Thinking the experimental probability must equal the theoretical probability.** **Incorrect** tossing a coin $10$ times must give exactly $5$ heads. **Why?** With few trials the results vary; only with many trials is the experimental probability close to the theoretical one. **Correction** $7$ heads in $10$ tosses is perfectly normal.
+- **Believing earlier results affect the next trial.** **Incorrect** after $5$ tails in a row, heads is more likely next. **Why?** The tosses are independent, the coin does not "remember" earlier results. **Correction** The probability of heads is still $\dfrac12$.
+- **Dividing by the number of times it did not occur.** **Incorrect** $8$ defective products in $400$ give an experimental probability of $\dfrac{8}{392}$. **Why?** The denominator must be the total number of trials. **Correction** $\dfrac{8}{400}=2\%$.
+- **Treating a prediction as an exact result.** **Incorrect** "a batch of $15\,000$ products will certainly contain exactly $300$ defective ones". **Why?** The actual number of defects varies around that value. **Correction** There will be about $300$ defective products.
 :::
 
 **Connections.** This lesson builds on calculating probability as a ratio in [possible outcomes and favourable outcomes](lesson:possible-favourable-outcomes), together with percentages and the tables from the lessons on data. The idea that "the more trials, the more stable the frequency" is the foundation of statistics and is used in quality control, weather forecasting and surveys.
@@ -143,7 +143,7 @@ So there is no convincing reason to say that Nam's die is unfair.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which tosses count towards the denominator of the relative frequency?
 
 :::exercise
 A coin is tossed $50$ times and lands heads $27$ times. Find the experimental probability of heads and of tails, and compare them with $50\%$.

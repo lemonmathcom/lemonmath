@@ -143,6 +143,8 @@ Vậy cường độ ở khoảng cách $4$ m là $50$ đơn vị, chọn đáp 
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Nhân tử nào của mẫu còn lại sau khi rút gọn?
+
 :::exercise
 Tìm điểm khuyết và các tiệm cận đứng (nếu có) của $f(x)=\dfrac{x^2-9}{x-3}$.
 

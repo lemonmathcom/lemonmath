@@ -13,7 +13,7 @@ numbers: loose
 - Tìm số liền trước, số liền sau và liệt kê các số tự nhiên thoả một điều kiện cho trước.
 :::
 
-Giả sử một cửa hàng bán được $4075$ chiếc bút trong tháng $9$ và $4057$ chiếc bút trong tháng $10$. Hai số này dùng cùng các chữ số $4$, $0$, $7$, $5$, chỉ khác nhau ở hai chữ số cuối. Tháng nào bán được nhiều bút hơn? Và làm sao biết nhanh mà không cần đếm từng chiếc?
+Giả sử một cửa hàng bán được $4075$ chiếc bút trong tháng $9$ và $4057$ chiếc bút trong tháng $10$. Hai số này dùng chung các chữ số $4$, $0$, $7$, $5$ và chỉ khác nhau ở hai chữ số cuối. Hỏi tháng nào bán được nhiều bút hơn và làm sao để biết nhanh mà không cần đếm từng chiếc?
 
 ## Cách ghi số tự nhiên
 
@@ -132,10 +132,10 @@ Viết tập hợp $X$ các số tự nhiên $x$ thoả mãn $17<x\le22$. Tập 
 :::
 
 :::warning Những lỗi bạn hay gặp
-- **Cho phép số bắt đầu bằng $0$.** Sai: số nhỏ nhất có ba chữ số lập từ $0$, $3$, $7$ là $037$. Vì sao sai: $037=37$ chỉ có hai chữ số. Đúng: $307$.
-- **Viết số La Mã sai quy tắc.** Sai: $4=\text{IIII}$. Vì sao sai: I không viết liền quá ba lần. Đúng: $4=\text{IV}$.
-- **So sánh từ bên phải.** Sai: $4057>4075$ vì $7>5$ ở cuối. Vì sao sai: phải so sánh từ hàng cao nhất. Đúng: ở hàng chục $5<7$ nên $4057<4075$.
-- **Nghĩ rằng $0$ có số liền trước là $-1$.** Sai: số liền trước của $0$ là $-1$. Vì sao sai: $-1$ không phải số tự nhiên. Đúng: trong $\mathbb{N}$, số $0$ không có số liền trước.
+- **Cho phép số bắt đầu bằng $0$.** **Dòng sai** số nhỏ nhất có ba chữ số lập từ $0$, $3$, $7$ là $037$. **Vì sao?** $037=37$ chỉ có hai chữ số. **Sửa lại** $307$.
+- **Viết số La Mã sai quy tắc.** **Dòng sai** $4=\text{IIII}$. **Vì sao?** I không viết liền quá ba lần. **Sửa lại** $4=\text{IV}$.
+- **So sánh từ bên phải.** **Dòng sai** $4057>4075$ vì $7>5$ ở cuối. **Vì sao?** Phải so sánh từ hàng cao nhất. **Sửa lại** ở hàng chục $5<7$ nên $4057<4075$.
+- **Nghĩ rằng $0$ có số liền trước là $-1$.** **Dòng sai** số liền trước của $0$ là $-1$. **Vì sao?** $-1$ không phải số tự nhiên. **Sửa lại** Trong $\mathbb{N}$, số $0$ không có số liền trước.
 :::
 
 ## Thuật ngữ
@@ -166,7 +166,7 @@ Viết tập hợp $X$ các số tự nhiên $x$ thoả mãn $17<x\le22$. Tập 
 
 ## Luyện tập
 
-Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Ở những hàng nào chữ số bằng không?
 
 :::exercise
 **Bài 1.** Phân tích số $90\,506$ theo các hàng. Chữ số $5$ ở hàng nào và có giá trị bao nhiêu?

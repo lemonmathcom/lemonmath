@@ -171,9 +171,9 @@ So the steepness is $0.075$ ($7.5\%$), and after $100$ m horizontally the road h
 :::
 
 :::warning Mistakes to watch out for
-- **Using the constant term as the gradient.** Wrong: the gradient of $y=3x-2$ is $-2$. Why it is wrong: the gradient is the coefficient of $x$, while $-2$ is the $y$-coordinate where the line meets the $y$-axis. Right: the gradient of $y=3x-2$ is $3$.
-- **Reversing the order when finding the gradient.** Wrong: $a=\dfrac{y_2-y_1}{x_1-x_2}$. Why it is wrong: the differences in numerator and denominator must use the points in the same order, otherwise the sign flips; for $A(1, 2)$, $B(3, 8)$ we would get $-3$ though the line rises. Right: $a=\dfrac{y_2-y_1}{x_2-x_1}$.
-- **Thinking the same gradient means parallel.** Wrong: $y=2x+1$ and $y=2x+1$ are parallel. Why it is wrong: the lines coincide when $b$ is also equal. Right: parallel needs $a=a'$ and $b\neq b'$.
+- **Using the constant term as the gradient.** **Incorrect** the gradient of $y=3x-2$ is $-2$. **Why?** The gradient is the coefficient of $x$, while $-2$ is the $y$-coordinate where the line meets the $y$-axis. **Correction** The gradient of $y=3x-2$ is $3$.
+- **Reversing the order when finding the gradient.** **Incorrect** $a=\dfrac{y_2-y_1}{x_1-x_2}$. **Why?** The differences in numerator and denominator must use the points in the same order, otherwise the sign flips; for $A(1, 2)$, $B(3, 8)$ we would get $-3$ though the line rises. **Correction** $a=\dfrac{y_2-y_1}{x_2-x_1}$.
+- **Thinking the same gradient means parallel.** **Incorrect** $y=2x+1$ and $y=2x+1$ are parallel. **Why?** The lines coincide when $b$ is also equal. **Correction** Parallel needs $a=a'$ and $b\neq b'$.
 :::
 
 **Connections.** This lesson uses functions, graphs and the coordinate plane from [the idea of a function and its graph](lesson:intro-functions-graphs), and linear equations to find intersection points. In real life the gradient is a "rate of change": the steepness of a road, the price per gigabyte of a phone plan, the speed of uniform motion.
@@ -202,7 +202,7 @@ So the steepness is $0.075$ ($7.5\%$), and after $100$ m horizontally the road h
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** After rearranging, which coefficient multiplies the variable?
 
 :::exercise
 Find the gradient $a$ and the constant $b$ of each function:

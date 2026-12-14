@@ -210,6 +210,8 @@ Whenever you solve an equation like these, ask yourself one thing: have I found 
 
 ## Similar exercises
 
+**A question to start with.** What range of angles can each inverse function return?
+
 :::exercise
 Find the exact values of $\arcsin\left(-\dfrac{\sqrt2}{2}\right)$ and $\arctan\sqrt3$.
 

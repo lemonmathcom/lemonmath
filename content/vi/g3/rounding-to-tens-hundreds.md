@@ -110,9 +110,9 @@ $$48+63=111\ \text{(viên)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Làm tròn xuống chữ số $5$.** Sai: $35\approx 30$. Vì sao sai: chữ số $5$ phải làm tròn lên. Đúng: $35\approx 40$.
-- **Nhìn sai chữ số.** Sai: làm tròn $438$ đến hàng trăm, em nhìn chữ số $8$ nên được $500$. Vì sao sai: làm tròn đến hàng trăm thì nhìn chữ số hàng chục, là $3$. Đúng: $438\approx 400$.
-- **Quên đổi các chữ số sau thành $0$.** Sai: $365\approx 37$. Vì sao sai: số làm tròn đến hàng chục phải có chữ số hàng đơn vị là $0$. Đúng: $365\approx 370$.
+- **Làm tròn xuống chữ số $5$.** **Dòng sai** $35\approx 30$. **Vì sao?** Chữ số $5$ phải làm tròn lên. **Sửa lại** $35\approx 40$.
+- **Nhìn sai chữ số.** **Dòng sai** làm tròn $438$ đến hàng trăm, em nhìn chữ số $8$ nên được $500$. **Vì sao?** Làm tròn đến hàng trăm thì nhìn chữ số hàng chục, là $3$. **Sửa lại** $438\approx 400$.
+- **Quên đổi các chữ số sau thành $0$.** **Dòng sai** $365\approx 37$. **Vì sao?** Số làm tròn đến hàng chục phải có chữ số hàng đơn vị là $0$. **Sửa lại** $365\approx 370$.
 :::
 
 **Kết nối.** Em đã học so sánh số và các số có ba chữ số. Làm tròn dùng chính cách em so sánh khoảng cách giữa các số. Ở lớp trên, em sẽ làm tròn các số lớn hơn và dùng làm tròn để ước lượng nhiều phép tính.
@@ -139,7 +139,7 @@ $$48+63=111\ \text{(viên)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai số tròn chục nào nằm ngay hai bên số đầu tiên?
 
 :::exercise
 Làm tròn đến hàng chục: a) $23$; b) $68$; c) $95$.

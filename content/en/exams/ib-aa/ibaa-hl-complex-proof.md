@@ -121,6 +121,8 @@ Do not worry if you have made a few of these slips; many students do. The cure i
 
 ## Similar exercises
 
+**A question to start with.** What is the complex conjugate of the denominator?
+
 :::exercise Cartesian arithmetic
 Find $(2-i)^2$ and $\dfrac{1}{2-i}$ in the form $a+bi$. [4 marks]
 

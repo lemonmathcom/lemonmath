@@ -133,7 +133,7 @@ So width $10$ gives $s\approx11.08$ and width $5$ gives $s\approx10.59$, closer 
 :::
 
 :::warning Common mistakes
-- **Forgetting the frequencies.** Wrong: for machine A, $s^2=\dfrac{64+16+0+16+64}{5}=32$. Why it is wrong: each midpoint stands for $n_i$ bags, not one bag. Right: $s^2=\dfrac{512}{50}=10.24$.
+- **Forgetting the frequencies.** **Incorrect** for machine A, $s^2=\dfrac{64+16+0+16+64}{5}=32$. **Why?** Each midpoint stands for $n_i$ bags, not one bag. **Correction** $s^2=\dfrac{512}{50}=10.24$.
 - **Using a class end instead of the midpoint.** Wrong: taking $x_1=4$ for the class $[4, 5)$. Right: $x_1=\dfrac{4+5}{2}=4.5$.
 - **Subtracting $\bar{x}$ instead of $\bar{x}^2$.** Wrong: $s^2=48.05-6.85=41.2$. Right: $s^2=48.05-6.85^2=1.1275$.
 - **Rounding $\bar{x}$ too early.** Wrong: taking $\bar{x}\approx6.9$ and computing $48.05-6.9^2=0.44$, off by almost a half. Right: keep $\bar{x}=6.85$ exactly and round only the final result.
@@ -164,7 +164,7 @@ Back to the opening question: the machine with the smaller standard deviation fi
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution. A wrong first attempt is fine: the mistake shows you what to look at again.
+**A question to start with.** What unit of time does the table use?
 
 :::exercise
 The daily phone use (hours) of $20$ students is given in the table. Find $s^2$ and $s$ with the definition.

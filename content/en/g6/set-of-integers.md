@@ -180,10 +180,10 @@ So place B is the coldest ($-4^\circ\text{C}$) and place A is the warmest ($3^\c
 :::
 
 :::warning Common mistakes
-- **Comparing negative numbers like natural numbers.** Wrong: $-8>-3$ because $8>3$. Why it is wrong: the point $-8$ is to the left of the point $-3$. Right: $-8<-3$.
-- **Thinking $0$ is positive.** Wrong: "$0$ is the smallest positive integer." Why it is wrong: $0$ is neither positive nor negative. Right: the smallest positive integer is $1$.
-- **Thinking the opposite is always negative.** Wrong: "The opposite of $-6$ is $-6$." Why it is wrong: $-6$ and $-6$ are on the same side of $0$. Right: the opposite of $-6$ is $6$.
-- **Drawing an uneven number line.** Wrong: the gap from $0$ to $1$ is longer than the gap from $-1$ to $0$. Why it is wrong: consecutive integers must be exactly one unit apart. Right: space both sides evenly.
+- **Comparing negative numbers like natural numbers.** **Incorrect** $-8>-3$ because $8>3$. **Why?** The point $-8$ is to the left of the point $-3$. **Correction** $-8<-3$.
+- **Thinking $0$ is positive.** **Incorrect** "$0$ is the smallest positive integer." **Why?** $0$ is neither positive nor negative. **Correction** The smallest positive integer is $1$.
+- **Thinking the opposite is always negative.** **Incorrect** "The opposite of $-6$ is $-6$." **Why?** $-6$ and $-6$ are on the same side of $0$. **Correction** The opposite of $-6$ is $6$.
+- **Drawing an uneven number line.** **Incorrect** the gap from $0$ to $1$ is longer than the gap from $-1$ to $0$. **Why?** Consecutive integers must be exactly one unit apart. **Correction** Space both sides evenly.
 :::
 
 ## Key terms
@@ -211,7 +211,7 @@ Next time you hear "minus $2$ degrees" on the forecast, you will know at once wh
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Is the basement above or below the reference level?
 
 :::exercise
 Use integers to describe:

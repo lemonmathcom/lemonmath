@@ -105,11 +105,11 @@ So the listed prices are $200$ thousand dong and $700$ thousand dong. Check: $0.
 :::
 
 :::warning Common mistakes
-- **Not stating a condition for the unknown.** Wrong: letting the speed be $x$ without writing $x>0$. Why it is wrong: without a condition we do not know which roots to reject. Right: write the condition right after choosing the unknown, for example $x>0$ or $x>y>0$.
-- **Forgetting to convert units.** Wrong: writing $\dfrac{120}x-\dfrac{120}{x+10}=24$ when speeds are in km/h. Why it is wrong: $24$ is in minutes, but the times in the equation are in hours. Right: convert $24$ minutes $=0.4$ hour.
-- **Not rejecting roots.** Wrong: concluding "the speed is $50$ or $-60$ km/h". Why it is wrong: a speed is not negative. Right: check the condition and reject $x=-60$.
-- **Mixing up percentages.** Wrong: a $20\%$ decrease followed by a $20\%$ increase brings the price back to the original. Why it is wrong: the two percentages are taken of different prices, for example $100\to80\to96$. Right: multiply the factors $0.8\cdot1.2=0.96$.
-- **Averaging speeds.** Wrong: the first half of the way at $40$ km/h and the second half at $60$ km/h give an average speed of $50$ km/h. Why it is wrong: the times for the two halves are different. Right: average speed is total distance divided by total time.
+- **Not stating a condition for the unknown.** **Incorrect** letting the speed be $x$ without writing $x>0$. **Why?** Without a condition we do not know which roots to reject. **Correction** Write the condition right after choosing the unknown, for example $x>0$ or $x>y>0$.
+- **Forgetting to convert units.** **Incorrect** writing $\dfrac{120}x-\dfrac{120}{x+10}=24$ when speeds are in km/h. **Why?** $24$ is in minutes, but the times in the equation are in hours. **Correction** Convert $24$ minutes $=0.4$ hour.
+- **Not rejecting roots.** **Incorrect** concluding "the speed is $50$ or $-60$ km/h". **Why?** a speed is not negative. **Correction** Check the condition and reject $x=-60$.
+- **Mixing up percentages.** **Incorrect** a $20\%$ decrease followed by a $20\%$ increase brings the price back to the original. **Why?** The two percentages are taken of different prices, for example $100\to80\to96$. **Correction** Multiply the factors $0.8\cdot1.2=0.96$.
+- **Averaging speeds.** **Incorrect** the first half of the way at $40$ km/h and the second half at $60$ km/h give an average speed of $50$ km/h. **Why?** The times for the two halves are different. **Correction** Average speed is total distance divided by total time.
 :::
 
 **Connections.** This lesson uses quadratic equations and the quadratic formula, systems of two linear equations, percentages and the formula $s=vt$. The method of forming equations will be used again in problems with functions and geometry.
@@ -139,7 +139,7 @@ So the listed prices are $200$ thousand dong and $700$ thousand dong. Check: $0.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which two dimensions add up to half the perimeter?
 
 :::exercise
 Suppose a rectangular yard has perimeter $56$ m and is $4$ m longer than it is wide. Find the dimensions of the yard.

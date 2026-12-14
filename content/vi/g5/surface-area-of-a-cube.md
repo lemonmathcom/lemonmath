@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán thực tế: dán giấy, sơn hộp.
 :::
 
-Nam có một chiếc hộp quà hình lập phương, cạnh dài $10$ cm. Nam muốn bọc kín hộp bằng giấy màu. Hỏi Nam cần bao nhiêu xăng-ti-mét vuông giấy?
+Hộp quà hình lập phương cạnh $10$ cm cần được bọc kín bằng giấy màu. Cần bao nhiêu xăng-ti-mét vuông giấy?
 
 Em không cần đo từng mặt một. Hình lập phương có điều gì đặc biệt mà chỉ vài phép nhân là đủ? Ta cùng tìm câu trả lời.
 
@@ -90,7 +90,7 @@ Vì sao công thức đúng? Vì mọi mặt đều bằng nhau, nên ta lấy d
 
 ## Ví dụ
 
-Ta thử trước với hình lập phương có cạnh là số tự nhiên.
+Ta áp dụng với hình lập phương có cạnh là số tự nhiên.
 
 :::example Tính hai diện tích
 Một hình lập phương có cạnh $5$ cm. Tính diện tích xung quanh và diện tích toàn phần của nó.
@@ -139,8 +139,8 @@ Ta cần tìm số nhân với chính nó bằng $16$. Vì $4\times4=16$ nên c�
 Nếu đề cho diện tích xung quanh, em chia cho $4$ (không phải $6$) để được diện tích một mặt. Chỗ này nhiều bạn hay chia nhầm cho $6$, nên em nhớ đếm mặt trước.
 
 :::warning Những lỗi em hay gặp
-- **Quên nhân hai lần cạnh.** Sai: hình lập phương cạnh $3$ cm có $S_{\text{tp}}=3\times6=18\ \text{cm}^2$. Vì sao sai: $3\times6$ không phải là diện tích; diện tích một mặt là $3\times3=9$. Đúng: $S_{\text{tp}}=3\times3\times6=54\ \text{cm}^2$.
-- **Nhầm số mặt.** Sai: tính diện tích xung quanh bằng $a\times a\times6$. Vì sao sai: diện tích xung quanh chỉ có $4$ mặt bên, không tính hai mặt đáy. Đúng: $a\times a\times4$.
+- **Quên nhân hai lần cạnh.** **Dòng sai** hình lập phương cạnh $3$ cm có $S_{\text{tp}}=3\times6=18\ \text{cm}^2$. **Vì sao?** $3\times6$ không phải là diện tích; diện tích một mặt là $3\times3=9$. **Sửa lại** $S_{\text{tp}}=3\times3\times6=54\ \text{cm}^2$.
+- **Nhầm số mặt.** **Dòng sai** tính diện tích xung quanh bằng $a\times a\times6$. **Vì sao?** Diện tích xung quanh chỉ có $4$ mặt bên, không tính hai mặt đáy. **Sửa lại** $a\times a\times4$.
 - **Viết sai đơn vị.** Sai: "Đáp số: $54\ \text{cm}$". Đúng: "Đáp số: $54\ \text{cm}^2$", vì diện tích đo bằng xăng-ti-mét vuông.
 :::
 
@@ -171,7 +171,7 @@ Câu hỏi đầu bài là Nam cần bao nhiêu giấy để bọc kín hộp: �
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa vội xem lời giải. Sai một chút cũng không sao, vì sửa được chỗ sai thì em nhớ lâu hơn.
+**Gợi ý cho bài đầu.** Diện tích xung quanh gồm những mặt nào?
 
 :::exercise
 Tính diện tích xung quanh của hình lập phương có cạnh $4$ cm.

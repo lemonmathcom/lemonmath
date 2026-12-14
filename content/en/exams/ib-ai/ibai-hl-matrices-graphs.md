@@ -118,6 +118,8 @@ So the tree is $AC$, $CD$, $AB$, $DE$ with total weight $2+3+4+6=15$, answer **A
 
 ## Similar exercises
 
+**A question to start with.** Which row and column give the top left entry?
+
 :::exercise
 Find $AB$ for $A=\begin{pmatrix}1&2\\3&0\end{pmatrix}$ and $B=\begin{pmatrix}4&1\\-1&2\end{pmatrix}$.
 

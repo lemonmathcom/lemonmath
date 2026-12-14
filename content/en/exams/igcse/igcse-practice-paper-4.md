@@ -11,6 +11,8 @@ This paper follows the format of Cambridge IGCSE Mathematics (0580) Extended **P
 
 **Instructions.** Answer all questions. Show your working, including what you enter into the calculator: a correct answer with no working may not receive full marks. Unless a question says otherwise, give answers that are not exact to $3$ significant figures, angles to $1$ decimal place, and money to the nearest cent. Use the $\pi$ button on your calculator. Each question has a short hint: cover it unless you are stuck, and open the solution only when you have finished.
 
+Keep intermediate results in the calculator while you still need them. Before writing your answer, check the rounding instructions and units in the question.
+
 :::exercise [8 marks]
 (a) Lan invests $5000$ dollars at $3.5\%$ per year compound interest. Find the value of the investment after $6$ years. [2 marks]
 (b) Find the number of complete years before the value of Lan's investment first exceeds $8000$ dollars. [3 marks]

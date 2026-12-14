@@ -193,7 +193,7 @@ Câu hỏi đầu bài đã có lời đáp: thể tích hộp quà viết gọn
 
 ## Luyện tập
 
-Mỗi bài tập có phần kiến thức cần nhớ và gợi ý các bước. Bạn nên tự làm trước, vướng thì mới mở lời giải. Làm chậm mà chắc, đơn thức nào rồi cũng quen dần.
+**Gợi ý cho bài đầu.** Biểu thức nào có phép cộng hoặc trừ giữa các hạng tử?
 
 :::exercise
 Trong các biểu thức $-3$, $x^2y$, $x-2y$, $\dfrac{5}{x}$, $\dfrac{2}{3}ab$, $y^3$, biểu thức nào là đơn thức?

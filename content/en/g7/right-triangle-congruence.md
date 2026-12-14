@@ -225,9 +225,9 @@ So $OB=3$ m.
 :::
 
 :::warning Common mistakes
-- **Forgetting to say the triangles are right-angled.** Wrong: "In $\triangle OAM$ and $\triangle OBM$, $OM$ is common and $MA=MB$, so they are congruent." Why it is wrong: two equal sides are not enough on their own; we need the right angle to use HL. Right: write "triangle $OAM$ right-angled at $A$ and triangle $OBM$ right-angled at $B$", and only then list the equal sides.
-- **Matching a hypotenuse with a leg.** Wrong: "$BC=MN$, so the triangles are congruent", where $BC$ is a hypotenuse and $MN$ is a leg. Why it is wrong: the hypotenuse of one triangle must equal the hypotenuse of the other. Right: match hypotenuse with hypotenuse and leg with leg.
-- **Using only the two acute angles.** Wrong: "Both right-angled triangles have acute angles $30^\circ$ and $60^\circ$, so they are congruent." Why it is wrong: a triangle with hypotenuse $4$ cm and one with hypotenuse $6$ cm can both have angles $30^\circ$ and $60^\circ$, yet one is bigger. Right: we also need one pair of equal sides.
+- **Forgetting to say the triangles are right-angled.** **Incorrect** "In $\triangle OAM$ and $\triangle OBM$, $OM$ is common and $MA=MB$, so they are congruent." **Why?** Two equal sides are not enough on their own; we need the right angle to use HL. **Correction** Write "triangle $OAM$ right-angled at $A$ and triangle $OBM$ right-angled at $B$", and only then list the equal sides.
+- **Matching a hypotenuse with a leg.** **Incorrect** "$BC=MN$, so the triangles are congruent", where $BC$ is a hypotenuse and $MN$ is a leg. **Why?** The hypotenuse of one triangle must equal the hypotenuse of the other. **Correction** Match hypotenuse with hypotenuse and leg with leg.
+- **Using only the two acute angles.** **Incorrect** "Both right-angled triangles have acute angles $30^\circ$ and $60^\circ$, so they are congruent." **Why?** a triangle with hypotenuse $4$ cm and one with hypotenuse $6$ cm can both have angles $30^\circ$ and $60^\circ$, yet one is bigger. **Correction** We also need one pair of equal sides.
 :::
 
 **Connections.** There is little in this lesson that is completely new: the first three conditions come straight from SAS and ASA, and only HL is accepted without proof. In the next lesson we use congruent triangles to study isosceles triangles and perpendicular bisectors.
@@ -261,7 +261,7 @@ So the person measuring the aerial can relax: $OB=3$ m, without measuring it.
 
 ## Practice
 
-Each exercise has what you need and hints for the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which side is the hypotenuse in each right triangle?
 
 :::exercise
 Triangle $ABC$ is right-angled at $A$ and triangle $MNP$ is right-angled at $M$, with $AB=MN=6$ cm and $AC=MP=8$ cm.

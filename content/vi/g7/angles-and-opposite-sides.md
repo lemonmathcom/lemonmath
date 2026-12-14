@@ -258,9 +258,9 @@ Vậy $HB<HC$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Ghép nhầm cạnh với góc.** Sai: góc $\widehat{A}$ lớn nhất nên cạnh $AB$ lớn nhất. Lí do sai: $AB$ không đối diện với đỉnh $A$, nó chỉ đi qua $A$. Đúng: cạnh đối diện với $\widehat{A}$ là $BC$, nên $BC$ lớn nhất.
-- **Dùng định lí cho hai tam giác khác nhau.** Sai: $AD$ là tia phân giác nên $\widehat{BAD}=\widehat{DAC}$, suy ra $DB=DC$. Lí do sai: hai góc bằng nhau này nằm ở hai tam giác khác nhau ($ABD$ và $ADC$), nên không suy ra hai cạnh đối diện bằng nhau. Đúng: chỉ so sánh góc và cạnh trong cùng một tam giác.
-- **Gọi mọi đoạn nối là "khoảng cách".** Sai: khoảng cách từ $A$ đến $d$ là $AB$ với $B$ là một điểm bất kì của $d$. Lí do sai: $AB$ là đường xiên, thường dài hơn đường vuông góc. Đúng: khoảng cách từ $A$ đến $d$ là độ dài $AH$ với $AH\perp d$.
+- **Ghép nhầm cạnh với góc.** **Dòng sai** góc $\widehat{A}$ lớn nhất nên cạnh $AB$ lớn nhất. **Vì sao?** $AB$ không đối diện với đỉnh $A$, nó chỉ đi qua $A$. **Sửa lại** Cạnh đối diện với $\widehat{A}$ là $BC$, nên $BC$ lớn nhất.
+- **Dùng định lí cho hai tam giác khác nhau.** **Dòng sai** $AD$ là tia phân giác nên $\widehat{BAD}=\widehat{DAC}$, suy ra $DB=DC$. **Vì sao?** Hai góc bằng nhau này nằm ở hai tam giác khác nhau ($ABD$ và $ADC$), nên không suy ra hai cạnh đối diện bằng nhau. **Sửa lại** Chỉ so sánh góc và cạnh trong cùng một tam giác.
+- **Gọi mọi đoạn nối là "khoảng cách".** **Dòng sai** khoảng cách từ $A$ đến $d$ là $AB$ với $B$ là một điểm bất kì của $d$. **Vì sao?** $AB$ là đường xiên, thường dài hơn đường vuông góc. **Sửa lại** Khoảng cách từ $A$ đến $d$ là độ dài $AH$ với $AH\perp d$.
 :::
 
 **Kết nối.** Tam giác cân, mà bạn đã biết, là trường hợp đặc biệt của bài này: hai cạnh bằng nhau thì hai góc đối diện bằng nhau. Những kết quả hôm nay sẽ giúp ta so sánh ba cạnh của tam giác ở bài kế tiếp.
@@ -300,6 +300,8 @@ polygon A B C
 angle B A C "65°"
 angle A B C "55°"
 :::
+
+**Gợi ý cho bài đầu.** Biết hai góc, em dùng tổng nào để tìm góc còn lại?
 
 :::exercise
 Cho tam giác $ABC$ có $\widehat{A}=65^\circ$, $\widehat{B}=55^\circ$ (hình trên). Tính $\widehat{C}$ và sắp xếp ba cạnh của tam giác theo thứ tự tăng dần.

@@ -203,6 +203,8 @@ Back to the question at the start: the fare is a function of the distance, but t
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first, even if you are not sure; making a mistake and then finding out why is the way that sticks longest. Then open the solution and compare.
 
+**A question to start with.** Where would you put brackets around a negative input?
+
 :::exercise
 Let $f(x)=3x-2$. Compute $f(-1)$ and $f(4)$.
 

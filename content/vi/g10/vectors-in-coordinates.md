@@ -221,7 +221,7 @@ Quay lại câu hỏi đầu bài: chỉ bằng phép cộng từng toạ độ,
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn hãy tự làm trước, mắc chỗ nào thì mới mở lời giải ra xem.
+**Gợi ý cho bài đầu.** Khi nhân vectơ với một số, bạn nhân những tọa độ nào?
 
 :::exercise
 Cho $\vec{a}=(3; -2)$ và $\vec{b}=(-1; 5)$. Tìm toạ độ của $2\vec{a}+\vec{b}$ và $\vec{a}-3\vec{b}$.

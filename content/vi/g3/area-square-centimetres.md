@@ -153,9 +153,9 @@ $$45-9=36\ (\text{cm}^2).$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm diện tích với chu vi.** Sai: hình chữ nhật dài $6$ cm, rộng $4$ cm có diện tích $6+4+6+4=20\ \text{cm}^2$. Vì sao sai: $20$ là chu vi, đo độ dài xung quanh hình. Đúng: $6\times 4=24\ \text{cm}^2$.
-- **Viết sai đơn vị của diện tích.** Sai: "Diện tích: $24$ cm". Vì sao sai: diện tích đo bằng xăng-ti-mét vuông, không phải xăng-ti-mét. Đúng: "Diện tích: $24\ \text{cm}^2$".
-- **Nhân các số đo khác đơn vị.** Sai: chiều dài $1$ dm, chiều rộng $5$ cm: $1\times 5=5\ \text{cm}^2$. Vì sao sai: $1$ dm $=10$ cm, nên phải đổi cùng đơn vị. Đúng: $10\times 5=50\ \text{cm}^2$.
+- **Nhầm diện tích với chu vi.** **Dòng sai** hình chữ nhật dài $6$ cm, rộng $4$ cm có diện tích $6+4+6+4=20\ \text{cm}^2$. **Vì sao?** $20$ là chu vi, đo độ dài xung quanh hình. **Sửa lại** $6\times 4=24\ \text{cm}^2$.
+- **Viết sai đơn vị của diện tích.** **Dòng sai** "Diện tích: $24$ cm". **Vì sao?** Diện tích đo bằng xăng-ti-mét vuông, không phải xăng-ti-mét. **Sửa lại** "Diện tích: $24\ \text{cm}^2$".
+- **Nhân các số đo khác đơn vị.** **Dòng sai** chiều dài $1$ dm, chiều rộng $5$ cm: $1\times 5=5\ \text{cm}^2$. **Vì sao?** $1$ dm $=10$ cm, nên phải đổi cùng đơn vị. **Sửa lại** $10\times 5=50\ \text{cm}^2$.
 :::
 
 **Kết nối.** Em đã học chu vi hình chữ nhật và hình vuông. Chu vi đo độ dài xung quanh hình, còn diện tích đo độ rộng bên trong hình. Phép nhân giúp em tính diện tích nhanh, và đây cũng là phép nhân em đã dùng trong cả năm học.
@@ -182,7 +182,7 @@ $$45-9=36\ (\text{cm}^2).$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mỗi hàng có bao nhiêu ô vuông?
 
 :::exercise
 Một hình gồm hai hàng ô vuông $1\ \text{cm}^2$, mỗi hàng có $5$ ô. Tính diện tích của hình.

@@ -259,10 +259,10 @@ Vậy sau hai lần di chuyển, tàu ở độ cao $-53$ m, tức là $53$ m d�
 :::
 
 :::warning Những chỗ hay nhầm
-- **Cộng hai số âm lại ra số dương.** Sai: $(-7)+(-5)=12$. Vì sao sai: nhầm với quy tắc "âm nhân âm ra dương" của phép nhân; nợ thêm thì chỉ nợ nhiều hơn. Đúng: $(-7)+(-5)=-12$.
-- **Cộng hai số khác dấu mà lấy sai dấu.** Sai: $(-15)+9=6$. Vì sao sai: số $-15$ "mạnh hơn" vì $15>9$, nên tổng phải mang dấu "$-$". Đúng: $(-15)+9=-6$.
-- **Trừ số âm mà quên đổi thành cộng.** Sai: $6-(-9)=-3$. Vì sao sai: trừ $-9$ là cộng với số đối của $-9$, tức là cộng $9$. Đúng: $6-(-9)=6+9=15$.
-- **Bỏ ngoặc có dấu "$-$" đằng trước mà chỉ đổi dấu số đầu tiên.** Sai: $215-(115-80)=215-115-80$. Vì sao sai: phải đổi dấu tất cả các số hạng trong ngoặc. Đúng: $215-(115-80)=215-115+80$.
+- **Cộng hai số âm lại ra số dương.** **Dòng sai** $(-7)+(-5)=12$. **Vì sao?** Nhầm với quy tắc "âm nhân âm ra dương" của phép nhân; nợ thêm thì chỉ nợ nhiều hơn. **Sửa lại** $(-7)+(-5)=-12$.
+- **Cộng hai số khác dấu mà lấy sai dấu.** **Dòng sai** $(-15)+9=6$. **Vì sao?** Số $-15$ "mạnh hơn" vì $15>9$, nên tổng phải mang dấu "$-$". **Sửa lại** $(-15)+9=-6$.
+- **Trừ số âm mà quên đổi thành cộng.** **Dòng sai** $6-(-9)=-3$. **Vì sao?** Trừ $-9$ là cộng với số đối của $-9$, tức là cộng $9$. **Sửa lại** $6-(-9)=6+9=15$.
+- **Bỏ ngoặc có dấu "$-$" đằng trước mà chỉ đổi dấu số đầu tiên.** **Dòng sai** $215-(115-80)=215-115-80$. **Vì sao?** Phải đổi dấu tất cả các số hạng trong ngoặc. **Sửa lại** $215-(115-80)=215-115+80$.
 :::
 
 ## Thuật ngữ
@@ -291,7 +291,7 @@ Trở lại câu hỏi đầu bài: tàu ngầm ở $-20$ m lặn thêm $15$ m t
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Hai số hạng đầu tiên cùng dấu hay khác dấu?
 
 :::exercise
 Tính:

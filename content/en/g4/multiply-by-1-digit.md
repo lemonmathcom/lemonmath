@@ -165,9 +165,9 @@ So at least $143$ boxes are needed.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to add the carried number.** Wrong: $2\,306\times4=9\,204$. Why it is wrong: $6\times4=24$, write $4$ and carry $2$, but the $2$ was not added in the tens place. Right: $2\,306\times4=9\,224$.
-- **Leaving out the digit $0$ in the quotient.** Wrong: $5\,603\div7=8$ (remainder $3$). Why it is wrong: after bringing down $0$ and $3$ there are two more places, so the quotient has three digits; $7\times8+3=59$, not $5\,603$. Right: $5\,603\div7=800$ (remainder $3$).
-- **A remainder that is not less than the divisor.** Wrong: $29\div4=6$ (remainder $5$). Why it is wrong: the remainder $5$ is greater than the divisor $4$, so we can divide further. Right: $29\div4=7$ (remainder $1$), because $7\times4=28$.
+- **Forgetting to add the carried number.** **Incorrect** $2\,306\times4=9\,204$. **Why?** $6\times4=24$, write $4$ and carry $2$, but the $2$ was not added in the tens place. **Correction** $2\,306\times4=9\,224$.
+- **Leaving out the digit $0$ in the quotient.** **Incorrect** $5\,603\div7=8$ (remainder $3$). **Why?** After bringing down $0$ and $3$ there are two more places, so the quotient has three digits; $7\times8+3=59$, not $5\,603$. **Correction** $5\,603\div7=800$ (remainder $3$).
+- **A remainder that is not less than the divisor.** **Incorrect** $29\div4=6$ (remainder $5$). **Why?** The remainder $5$ is greater than the divisor $4$, so we can divide further. **Correction** $29\div4=7$ (remainder $1$), because $7\times4=28$.
 :::
 
 ## Key terms
@@ -196,7 +196,7 @@ So at least $143$ boxes are needed.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Will you need to carry from the ones column?
 
 :::exercise
 Set out in columns and work out: $2\,413\times3$.

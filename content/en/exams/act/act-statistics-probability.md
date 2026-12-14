@@ -149,6 +149,8 @@ Before you choose an answer, pause for a moment and check these five points.
 
 ## Similar exercises
 
+**A question to start with.** Once sorted, which two values are in the middle?
+
 :::exercise
 Find the median of the data $3, 8, 1, 9, 5, 12$.
 

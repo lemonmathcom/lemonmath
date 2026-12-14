@@ -10,7 +10,7 @@ minutes: 15
 - Sắp xếp các số tròn chục, tròn trăm từ bé đến lớn và từ lớn đến bé.
 :::
 
-Lan có $30$ viên bi. Nam có $50$ viên bi. Ai có nhiều bi hơn?
+Lan có $30$ viên bi. Nam có $50$ viên bi. Bạn nào có số lượng bi nhiều hơn?
 
 Em đã biết $30$ là $3$ chục và $50$ là $5$ chục. Vậy muốn biết ai nhiều bi hơn, em chỉ cần nhìn số chục, không phải đếm từng viên. Ta cùng xem vì sao cách này đúng, và cách ghi kết quả cho gọn.
 
@@ -90,9 +90,9 @@ Vậy hộp B có nhiều bút hơn.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên đầu nhọn quay về số bé.** Sai: $30>50$. Vì sao sai: $30$ bé hơn $50$, mà đầu nhọn phải chỉ về số bé. Đúng: $30<50$.
-- **So sánh chữ số đầu của số tròn chục với số tròn trăm.** Sai: "$90>100$ vì $9>1$". Vì sao sai: $100$ là $10$ chục, mà $10$ chục thì nhiều hơn $9$ chục. Đúng: $90<100$.
-- **Nghĩ $50$ bằng $500$ vì cùng chữ số $5$.** Sai: $50=500$. Vì sao sai: $50$ là $5$ chục, còn $500$ là $5$ trăm. Chữ số giống nhau nhưng đứng ở hàng khác nhau. Đúng: $50<500$.
+- **Quên đầu nhọn quay về số bé.** **Dòng sai** $30>50$. **Vì sao?** $30$ bé hơn $50$, mà đầu nhọn phải chỉ về số bé. **Sửa lại** $30<50$.
+- **So sánh chữ số đầu của số tròn chục với số tròn trăm.** **Dòng sai** "$90>100$ vì $9>1$". **Vì sao?** $100$ là $10$ chục, mà $10$ chục thì nhiều hơn $9$ chục. **Sửa lại** $90<100$.
+- **Nghĩ $50$ bằng $500$ vì cùng chữ số $5$.** **Dòng sai** $50=500$. **Vì sao?** $50$ là $5$ chục, còn $500$ là $5$ trăm. Chữ số giống nhau nhưng đứng ở hàng khác nhau. **Sửa lại** $50<500$.
 :::
 
 ## Thuật ngữ
@@ -117,7 +117,7 @@ Quay lại câu hỏi đầu bài: Lan và Nam, ai có nhiều bi hơn? Chỉ c�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý cách bắt đầu. Em cứ tự làm trước. Làm chưa đúng cũng không sao, vì như thế em biết chỗ nào cần xem lại. Xong rồi hãy bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong cặp đầu, số nào có nhiều chục hơn?
 
 :::exercise
 Điền dấu $>$, $<$ hoặc $=$.

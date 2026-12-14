@@ -86,7 +86,7 @@ So there are $27$ books left in the library.
 
 :::warning Mistakes to watch out for
 - **Taking the smaller digit from the bigger one.** This is an easy slip to make. Wrong: $41-15=34$. Why it is wrong: you worked out $5-1=4$ instead of borrowing a ten to work out $11-5$. Right: $41-15=26$.
-- **Borrowing a ten but not reducing the tens.** Wrong: $41-15=36$. Why it is wrong: you worked out $11-5=6$ but in the tens you only did $4-1$ and forgot to take away the borrowed ten. Take away the borrowed ten first, then the tens of the number you are subtracting. Right: $41-15=26$.
+- **Borrowing a ten but not reducing the tens.** **Incorrect** $41-15=36$. **Why?** You worked out $11-5=6$ but in the tens you only did $4-1$ and forgot to take away the borrowed ten. Take away the borrowed ten first, then the tens of the number you are subtracting. **Correction** $41-15=26$.
 - **No unit in a word problem.** Wrong: "Answer: $27$". A number always needs its unit. Right: "Answer: $27$ books".
 :::
 
@@ -115,6 +115,8 @@ So there are $25$ story books left in the library. The thing to remember is this
 ## Practice
 
 Each exercise gives you what you need to remember and a hint to get started. Try it yourself first, look at the hint if you are stuck, and open the solution only when you have finished. A wrong answer is not a problem; putting it right is how you learn.
+
+**A question to start with.** After exchanging one ten for ones, how many tens remain?
 
 :::exercise
 Work out $74-36$.

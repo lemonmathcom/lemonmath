@@ -14,6 +14,8 @@ type: guide
 
 Two answers can both be correct and still earn different scores. Why? Because the graders mark what you write down, not what you thought. The free-response section is $37.5\%$ of your AP Precalculus score: four questions of $6$ points each. Every point is tied to something you write, so knowing what the graders look for is worth as much as knowing the mathematics. The advice here is based on the published scoring guidelines, student samples and chief reader reports on AP Central. The best preparation is to read two or three recent questions there yourself.
 
+Read your final sentence with the problem covered. Could a reader tell what your number measures and which units it uses?
+
 ## How the section works
 
 First, how is the section organised? From the May 2027 exam, Section II lasts 1 hour 10 minutes and is written by hand. The table shows the timing and when you may use a calculator.

@@ -3,7 +3,7 @@ title: About Lemonmath
 description: Maths lessons for grades 1–12 with exercises, printable worksheets, quizzes and exam practice.
 ---
 
-Lemonmath’s maths lessons for grades 1–12 follow Vietnam’s 2018 curriculum and the *Kết nối tri thức* textbook sequence.
+Look up the lesson your child is studying at school. Lemonmath covers Grades 1 to 12 in the 2018 Vietnamese curriculum and follows the *Kết nối tri thức* textbooks.
 
 ## Learn and practise
 

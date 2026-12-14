@@ -122,6 +122,8 @@ Vậy giá trị ước lượng là giá trị tại $B$, $18$ mm, chọn đáp
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Cạnh đã biết đối diện với góc nào?
+
 :::exercise
 Trong tam giác $ABC$, $a=10$ cm, $A=40^\circ$ và $B=65^\circ$. Tính $b$.
 

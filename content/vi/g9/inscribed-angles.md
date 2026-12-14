@@ -100,7 +100,7 @@ angle A M2 B "30°"
 
 ## Các hệ quả của định lí
 
-Từ định lí, ta suy ra ba hệ quả. Bạn sẽ dùng chúng rất thường xuyên khi giải bài về đường tròn.
+Từ định lí, ta suy ra ba hệ quả. Em sẽ dùng chúng rất thường xuyên khi giải bài về đường tròn.
 
 :::theorem Hệ quả
 Trong một đường tròn:
@@ -140,8 +140,8 @@ Vậy $IA\cdot IB=IC\cdot ID$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Lấy góc nội tiếp bằng góc ở tâm.** Sai: "$\widehat{AOB}=110^\circ$ nên $\widehat{ACB}=110^\circ$". Lí do sai: góc nội tiếp chỉ bằng **nửa** cung bị chắn. Đúng: $\widehat{ACB}=55^\circ$.
-- **Chọn nhầm cung bị chắn.** Sai: "$\widehat{AOB}=110^\circ$, $D$ thuộc cung nhỏ $AB$, nên $\widehat{ADB}=55^\circ$". Lí do sai: góc $\widehat{ADB}$ chắn cung **lớn** $AB$ (cung không chứa $D$) có số đo $250^\circ$. Đúng: $\widehat{ADB}=125^\circ$.
+- **Lấy góc nội tiếp bằng góc ở tâm.** **Dòng sai** "$\widehat{AOB}=110^\circ$ nên $\widehat{ACB}=110^\circ$". **Vì sao?** Góc nội tiếp chỉ bằng **nửa** cung bị chắn. **Sửa lại** $\widehat{ACB}=55^\circ$.
+- **Chọn nhầm cung bị chắn.** **Dòng sai** "$\widehat{AOB}=110^\circ$, $D$ thuộc cung nhỏ $AB$, nên $\widehat{ADB}=55^\circ$". **Vì sao?** Góc $\widehat{ADB}$ chắn cung **lớn** $AB$ (cung không chứa $D$) có số đo $250^\circ$. **Sửa lại** $\widehat{ADB}=125^\circ$.
 
 Chỗ thứ hai nhiều bạn hay nhầm. Trước khi tính, bạn tô đậm cung nằm bên trong góc: đó mới là cung bị chắn.
 :::
@@ -172,7 +172,7 @@ Quay lại sân bóng: mọi vị trí nhìn hai cột dọc dưới cùng một
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Góc nội tiếp đang xét chắn cung nào?
 
 :::exercise
 Cho các điểm $A$, $B$, $C$, $D$ thuộc đường tròn $(O)$ với $\widehat{AOB}=130^\circ$, $C$ thuộc cung lớn $AB$ và $D$ thuộc cung nhỏ $AB$.

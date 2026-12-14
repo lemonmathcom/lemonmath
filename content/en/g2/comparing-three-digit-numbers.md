@@ -85,9 +85,9 @@ So the order from smallest to largest is $235, 253, 325$.
 :::
 
 :::warning Mistakes to watch out for
-- **Comparing the ones first.** Wrong: "$349>351$ because $9>1$". Why it is wrong: we always start with the hundreds. The hundreds $3$ and $3$ are equal, so we go on to the tens: $4<5$. Right: $349<351$.
-- **Not comparing the next place when the first are equal.** Wrong: "$352=358$ because both start with $35$". Why it is wrong: the first two places match, but the ones are different: $2<8$. Right: $352<358$.
-- **Turning the sign the wrong way.** Wrong: $476>534$. Why it is wrong: the first number is the smaller one, and the pointed end faces the smaller number. Right: $476<534$.
+- **Comparing the ones first.** **Incorrect** "$349>351$ because $9>1$". **Why?** We always start with the hundreds. The hundreds $3$ and $3$ are equal, so we go on to the tens: $4<5$. **Correction** $349<351$.
+- **Not comparing the next place when the first are equal.** **Incorrect** "$352=358$ because both start with $35$". **Why?** The first two places match, but the ones are different: $2<8$. **Correction** $352<358$.
+- **Turning the sign the wrong way.** **Incorrect** $476>534$. **Why?** The first number is the smaller one, and the pointed end faces the smaller number. **Correction** $476<534$.
 :::
 
 ## Key terms
@@ -112,7 +112,7 @@ Back to the opening question: which school has more pupils? Comparing place by p
 
 ## Practice
 
-Each exercise comes with what you need to know and a hint for how to start. Try it yourself first. If an answer is not right, that is fine: it shows you what to look at again. Then open the solution.
+**A question to start with.** Do the first two numbers have the same hundreds digit?
 
 :::exercise
 Write $>$, $<$ or $=$ in the box.

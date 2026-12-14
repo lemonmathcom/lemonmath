@@ -11,7 +11,7 @@ minutes: 20
 - Giải bài toán thực tế về diện tích có nhiều đơn vị.
 :::
 
-Giả sử một khu rừng hình chữ nhật dài $5$ km và rộng $3$ km. Nếu tính diện tích bằng mét vuông, em sẽ được một số rất lớn.
+Khu rừng hình chữ nhật dài $5$ km và rộng $3$ km. Tính diện tích theo mét vuông sẽ ra một số rất lớn.
 
 Diện tích khu rừng là bao nhiêu mét vuông? Và có đơn vị nào tiện hơn để nói về những mảnh đất lớn như vậy không?
 
@@ -57,7 +57,7 @@ c) $5\ \text{km}^2=5\,000\,000\ \text{m}^2$, nên $5\ \text{km}^2\ 200\,000\ \te
 Vậy a) $3\,000\,000\ \text{m}^2$; b) $7\ \text{km}^2$; c) $5\,200\,000\ \text{m}^2$.
 :::
 
-Tiếp theo, em tính diện tích hình chữ nhật có các cạnh đo bằng ki-lô-mét.
+Tiếp theo, em tính diện tích hình chữ nhật có kích thước tính bằng ki-lô-mét.
 
 :::example Khu bảo tồn
 Giả sử một khu bảo tồn hình chữ nhật dài $6$ km và rộng $4$ km. Tính diện tích khu bảo tồn.
@@ -68,7 +68,7 @@ Vậy diện tích khu bảo tồn là $24\ \text{km}^2$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm $1\ \text{km}^2=1000\ \text{m}^2$.** Sai: $3\ \text{km}^2=3000\ \text{m}^2$. Vì sao sai: $1\ \text{km}^2$ là hình vuông cạnh $1000$ m, có diện tích $1000\times1000$. Đúng: $3\ \text{km}^2=3\,000\,000\ \text{m}^2$.
+- **Nhầm $1\ \text{km}^2=1000\ \text{m}^2$.** **Dòng sai** $3\ \text{km}^2=3000\ \text{m}^2$. **Vì sao?** $1\ \text{km}^2$ là hình vuông cạnh $1000$ m, có diện tích $1000\times1000$. **Sửa lại** $3\ \text{km}^2=3\,000\,000\ \text{m}^2$.
 :::
 
 ## Héc-ta
@@ -114,7 +114,7 @@ Vậy thửa ruộng rộng $3$ ha.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm $1$ ha $=1000\ \text{m}^2$.** Sai: $4$ ha $=4000\ \text{m}^2$. Vì sao sai: $1$ ha là hình vuông cạnh $100$ m, có diện tích $100\times100$. Đúng: $4$ ha $=40\,000\ \text{m}^2$.
+- **Nhầm $1$ ha $=1000\ \text{m}^2$.** **Dòng sai** $4$ ha $=4000\ \text{m}^2$. **Vì sao?** $1$ ha là hình vuông cạnh $100$ m, có diện tích $100\times100$. **Sửa lại** $4$ ha $=40\,000\ \text{m}^2$.
 :::
 
 ## Các đơn vị đo diện tích
@@ -164,7 +164,7 @@ $$35\,000-20\,000=15\,000\ \text{(m}^2\text{)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm $1\ \text{km}^2=10$ ha.** Sai: $1\ \text{km}^2=10$ ha vì $1$ km $=10$ hm. Vì sao sai: đơn vị diện tích hơn kém nhau $10\times10$ lần. Đúng: $1\ \text{km}^2=100$ ha.
+- **Nhầm $1\ \text{km}^2=10$ ha.** **Dòng sai** $1\ \text{km}^2=10$ ha vì $1$ km $=10$ hm. **Vì sao?** Đơn vị diện tích hơn kém nhau $10\times10$ lần. **Sửa lại** $1\ \text{km}^2=100$ ha.
 :::
 
 ## Thuật ngữ
@@ -191,7 +191,7 @@ $$35\,000-20\,000=15\,000\ \text{(m}^2\text{)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Một ki-lô-mét vuông là diện tích hình vuông có cạnh bao nhiêu mét?
 
 :::exercise
 Số?

@@ -150,11 +150,11 @@ Vậy cạnh $6\sqrt2\approx8{,}5$ dm, đường chéo $12$ dm, chu vi $24\sqrt2
 :::
 
 :::warning Lỗi hay gặp
-- **Tách căn của một tổng.** Sai: $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. Vì sao sai: $\sqrt{a+b}\neq\sqrt a+\sqrt b$ (ở đây $\sqrt{25}=5$). Đúng: chỉ được tách căn của một **tích** hoặc một thương.
-- **Quên dấu giá trị tuyệt đối.** Sai: $\sqrt{(\sqrt3-2)^2}=\sqrt3-2$. Vì sao sai: kết quả của căn bậc hai không bao giờ âm, mà $\sqrt3-2<0$. Đúng: $\sqrt{(\sqrt3-2)^2}=|\sqrt3-2|=2-\sqrt3$.
-- **Đưa thừa số ra sai.** Sai: $\sqrt{18}=9\sqrt2$. Vì sao sai: thừa số $9$ phải lấy căn khi ra ngoài. Đúng: $\sqrt{18}=\sqrt{9\cdot2}=3\sqrt2$.
-- **Quên điều kiện xác định hoặc không đối chiếu nghiệm.** Sai: giải $\sqrt{x-1}=-2$ và bình phương hai vế để ra nghiệm. Vì sao sai: căn bậc hai không âm nên phương trình vô nghiệm. Đúng: ghi điều kiện, và đối chiếu nghiệm với điều kiện của đề (ví dụ $x\neq9$).
-- **Nhầm dấu khi dùng liên hợp.** Sai: $\dfrac{4}{\sqrt5-1}=\dfrac{4(\sqrt5-1)}{5-1}$. Vì sao sai: nhân với chính mẫu thì mẫu thành $(\sqrt5-1)^2$, vẫn còn căn. Đúng: nhân với $\sqrt5+1$.
+- **Tách căn của một tổng.** **Dòng sai** $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. **Vì sao?** $\sqrt{a+b}\neq\sqrt a+\sqrt b$ (ở đây $\sqrt{25}=5$). **Sửa lại** Chỉ được tách căn của một **tích** hoặc một thương.
+- **Quên dấu giá trị tuyệt đối.** **Dòng sai** $\sqrt{(\sqrt3-2)^2}=\sqrt3-2$. **Vì sao?** Kết quả của căn bậc hai không bao giờ âm, mà $\sqrt3-2<0$. **Sửa lại** $\sqrt{(\sqrt3-2)^2}=|\sqrt3-2|=2-\sqrt3$.
+- **Đưa thừa số ra sai.** **Dòng sai** $\sqrt{18}=9\sqrt2$. **Vì sao?** Thừa số $9$ phải lấy căn khi ra ngoài. **Sửa lại** $\sqrt{18}=\sqrt{9\cdot2}=3\sqrt2$.
+- **Quên điều kiện xác định hoặc không đối chiếu nghiệm.** **Dòng sai** giải $\sqrt{x-1}=-2$ và bình phương hai vế để ra nghiệm. **Vì sao?** Căn bậc hai không âm nên phương trình vô nghiệm. **Sửa lại** Ghi điều kiện, và đối chiếu nghiệm với điều kiện của đề (ví dụ $x\neq9$).
+- **Nhầm dấu khi dùng liên hợp.** **Dòng sai** $\dfrac{4}{\sqrt5-1}=\dfrac{4(\sqrt5-1)}{5-1}$. **Vì sao?** Nhân với chính mẫu thì mẫu thành $(\sqrt5-1)^2$, vẫn còn căn. **Sửa lại** Nhân với $\sqrt5+1$.
 :::
 
 **Kết nối.** Bài này dùng căn bậc hai và hằng đẳng thức ở lớp 9, quy đồng phân thức ở lớp 8 và giá trị tuyệt đối. Các phép rút gọn ở đây là công cụ cho các chuyên đề sau, đặc biệt là phương trình bậc hai và hệ thức Viète.
@@ -184,7 +184,7 @@ Vậy cạnh $6\sqrt2\approx8{,}5$ dm, đường chéo $12$ dm, chu vi $24\sqrt2
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý bước đầu. Hãy tự làm trước rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Mỗi số dưới căn có thừa số chính phương nào lớn nhất?
 
 :::exercise
 Rút gọn $A=\sqrt{48}-3\sqrt{12}+\sqrt{75}$.

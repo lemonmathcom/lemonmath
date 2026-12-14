@@ -124,6 +124,8 @@ segment: (50, 0) (50, 0.2)
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Đổi chỗ hai số chấm khác nhau có tạo ra một kết quả khác không?
+
 :::exercise
 Gieo hai con xúc xắc cân đối sáu mặt. Tính xác suất tổng số chấm bằng $8$.
 

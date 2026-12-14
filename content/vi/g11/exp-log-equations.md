@@ -13,7 +13,7 @@ minutes: 25
 
 Giả sử bác Lan gửi $200$ triệu đồng với lãi suất $7\%$ một năm, lãi kép (số liệu giả định). Sau $t$ năm số tiền là $200\cdot1{,}07^t$ triệu đồng. Bác muốn có ít nhất $300$ triệu đồng để mua một chiếc xe. Phải gửi tối thiểu bao nhiêu năm nguyên?
 
-Đây là bài toán có ẩn ở số mũ. Với hiểu biết về hàm số mũ và lôgarit, ta giải được nó như một bất phương trình mũ. Bài này tổng hợp các phương pháp để giải những bài toán như vậy.
+Bài toán chứa ẩn ở số mũ. Kiến thức về hàm số mũ và lôgarit giúp bạn giải quyết nó như một bất phương trình mũ. Bài này tổng hợp các phương pháp giải những bài toán như vậy.
 
 ## Khám phá: từ $a^x=b$ đến $x=\log_ab$
 
@@ -164,10 +164,10 @@ Vậy $t\ge5{,}99$ và số năm nguyên nhỏ nhất là $6$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Bỏ điều kiện của lôgarit.** Sai: giải $\log_2(x+1)+\log_2(x-1)=3$ được $x=\pm3$ và nhận cả hai. Lí do sai: với $x=-3$ thì $x+1=-2<0$, lôgarit không có nghĩa. Đúng: loại $x=-3$, nghiệm là $x=3$.
-- **Quên đảo chiều.** Sai: $\left(\dfrac13\right)^{x}>9\Leftrightarrow x>-2$. Lí do sai: cơ số $\dfrac13<1$ nên hàm nghịch biến. Đúng: $\left(\dfrac13\right)^{x}>\left(\dfrac13\right)^{-2}\Leftrightarrow x<-2$.
-- **Đặt ẩn phụ mà quên điều kiện.** Sai: $4^x-3\cdot2^x-4=0$ cho $t^2-3t-4=0$, $t\in\{-1; 4\}$ nên có hai nghiệm $x$. Lí do sai: $t=2^x>0$ nên $t=-1$ không cho nghiệm. Đúng: chỉ nhận $t=4$, suy ra $x=2$.
-- **Tách tổng thành tổng lôgarit.** Sai: $\log_2(x+4)=\log_2x+\log_24$. Lí do sai: quy tắc chỉ biến tổng lôgarit thành lôgarit của tích, không biến tổng đối số thành tổng lôgarit. Đúng: $\log_2x+\log_24=\log_2(4x)$.
+- **Bỏ điều kiện của lôgarit.** **Dòng sai** giải $\log_2(x+1)+\log_2(x-1)=3$ được $x=\pm3$ và nhận cả hai. **Vì sao?** Với $x=-3$ thì $x+1=-2<0$, lôgarit không có nghĩa. **Sửa lại** Loại $x=-3$, nghiệm là $x=3$.
+- **Quên đảo chiều.** **Dòng sai** $\left(\dfrac13\right)^{x}>9\Leftrightarrow x>-2$. **Vì sao?** Cơ số $\dfrac13<1$ nên hàm nghịch biến. **Sửa lại** $\left(\dfrac13\right)^{x}>\left(\dfrac13\right)^{-2}\Leftrightarrow x<-2$.
+- **Đặt ẩn phụ mà quên điều kiện.** **Dòng sai** $4^x-3\cdot2^x-4=0$ cho $t^2-3t-4=0$, $t\in\{-1; 4\}$ nên có hai nghiệm $x$. **Vì sao?** $t=2^x>0$ nên $t=-1$ không cho nghiệm. **Sửa lại** Chỉ nhận $t=4$, suy ra $x=2$.
+- **Tách tổng thành tổng lôgarit.** **Dòng sai** $\log_2(x+4)=\log_2x+\log_24$. **Vì sao?** Quy tắc chỉ biến tổng lôgarit thành lôgarit của tích, không biến tổng đối số thành tổng lôgarit. **Sửa lại** $\log_2x+\log_24=\log_2(4x)$.
 :::
 
 Đến lượt bạn. Gõ đáp án vào ô rồi bấm **Kiểm tra**. Trang chấm theo giá trị, nên mọi cách viết bằng nhau đều được tính là đúng; bấm **Bàn phím toán** nếu muốn gõ phân số, luỹ thừa như viết trên giấy.
@@ -213,7 +213,7 @@ Giải phương trình $\log_3(2x-1)=2$. Gõ giá trị của $x$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Vế phải viết được thành lũy thừa nào của cơ số bên trái?
 
 :::exercise
 Giải các phương trình:

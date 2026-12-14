@@ -240,9 +240,9 @@ Vậy $\widehat{ADC}=110^\circ$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên trừ cả hai góc.** Sai: "$\widehat C=180^\circ-65^\circ+48^\circ=163^\circ$". Lí do sai: phải trừ tổng của hai góc đã biết. Đúng: $\widehat C=180^\circ-(65^\circ+48^\circ)=67^\circ$.
-- **Nhầm góc ngoài với góc trong.** Sai: "góc ngoài tại $C$ bằng $\widehat C$". Lí do sai: góc ngoài kề bù với $\widehat C$ nên bằng $180^\circ-\widehat C$. Đúng: góc ngoài tại $C$ bằng $\widehat A+\widehat B$.
-- **Nghi ngờ định lí vì đo ra $181^\circ$.** Sai: "đo ra $181^\circ$ nên tổng không phải $180^\circ$". Lí do sai: thước đo có sai số, còn định lí đã được chứng minh. Đúng: tổng chính xác là $180^\circ$.
+- **Quên trừ cả hai góc.** **Dòng sai** "$\widehat C=180^\circ-65^\circ+48^\circ=163^\circ$". **Vì sao?** Phải trừ tổng của hai góc đã biết. **Sửa lại** $\widehat C=180^\circ-(65^\circ+48^\circ)=67^\circ$.
+- **Nhầm góc ngoài với góc trong.** **Dòng sai** "góc ngoài tại $C$ bằng $\widehat C$". **Vì sao?** Góc ngoài kề bù với $\widehat C$ nên bằng $180^\circ-\widehat C$. **Sửa lại** Góc ngoài tại $C$ bằng $\widehat A+\widehat B$.
+- **Nghi ngờ định lí vì đo ra $181^\circ$.** **Dòng sai** "đo ra $181^\circ$ nên tổng không phải $180^\circ$". **Vì sao?** Thước đo có sai số, còn định lí đã được chứng minh. **Sửa lại** Tổng chính xác là $180^\circ$.
 :::
 
 **Kết nối.** Bài này dùng tất cả những gì bạn học ở ba bài trước: góc kề bù, tính chất hai đường thẳng song song, tiên đề Euclid và cách viết một chứng minh. Từ định lí tổng ba góc, bạn tính được góc còn thiếu của một tam giác mà không cần đo, và sẽ dùng nó mãi trong các bài về tam giác. Trở lại bác nông dân: góc ở $C$ là $37^\circ$.
@@ -272,7 +272,7 @@ Vậy $\widehat{ADC}=110^\circ$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai góc đã biết cộng lại được bao nhiêu độ?
 
 :::exercise
 Tính góc còn lại của tam giác $ABC$:

@@ -162,9 +162,9 @@ $$30+31+31=92\ \text{(days)}.$$
 **Connection.** When you work with time, you use all four operations: addition and subtraction to find how long it is between two times, multiplication to change to minutes ($n\times5$) and division to change days into weeks. These are operations you have learned in earlier lessons.
 
 :::warning Mistakes to watch out for
-- **Reading the long hand at $3$ as $3$ minutes.** Wrong: the long hand at $3$ is $3$ minutes. Why it is wrong: the numbers are $5$ minutes apart. Right: the long hand at $3$ is $3\times5=15$ minutes.
-- **Saying "minutes to" with the wrong hour.** Wrong: $50$ minutes past $8$ is $10$ minutes to $8$. Why it is wrong: after $50$ minutes past $8$, there are $10$ minutes more before it is $9$ o'clock. Right: $50$ minutes past $8$ is $10$ minutes to $9$.
-- **Subtracting times the wrong way.** Wrong: from $40$ minutes past $7$ to $15$ minutes past $9$ is $2$ hours $25$ minutes. Why it is wrong: $9-7=2$ and $40-15=25$ were worked out, but $15$ minutes cannot have $40$ minutes taken away. Right: $1$ hour $35$ minutes.
+- **Reading the long hand at $3$ as $3$ minutes.** **Incorrect** the long hand at $3$ is $3$ minutes. **Why?** The numbers are $5$ minutes apart. **Correction** The long hand at $3$ is $3\times5=15$ minutes.
+- **Saying "minutes to" with the wrong hour.** **Incorrect** $50$ minutes past $8$ is $10$ minutes to $8$. **Why?** After $50$ minutes past $8$, there are $10$ minutes more before it is $9$ o'clock. **Correction** $50$ minutes past $8$ is $10$ minutes to $9$.
+- **Subtracting times the wrong way.** **Incorrect** from $40$ minutes past $7$ to $15$ minutes past $9$ is $2$ hours $25$ minutes. **Why?** $9-7=2$ and $40-15=25$ were worked out, but $15$ minutes cannot have $40$ minutes taken away. **Correction** $1$ hour $35$ minutes.
 :::
 
 ## Key terms
@@ -191,7 +191,7 @@ $$30+31+31=92\ \text{(days)}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which number has the hour hand just passed?
 
 :::exercise
 The short hand of a clock is between $5$ and $6$, and the long hand points at $6$. What time does the clock show?

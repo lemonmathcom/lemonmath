@@ -19,7 +19,7 @@ Nhìn qua cũng thấy An đều tay hơn: lúc nào cũng quanh quanh $8$ đi�
 
 ### Khám phá: độ rộng của số liệu
 
-Ý đầu tiên ai cũng nghĩ tới là xem trận cao nhất và trận thấp nhất chênh nhau bao nhiêu:
+Thử so hai trận có kết quả cách xa nhau nhất. Trận cao nhất hơn trận thấp nhất bao nhiêu điểm?
 
 $$\text{An: } 9-7=2,\qquad \text{Bảo: } 16-0=16.$$
 
@@ -199,7 +199,7 @@ Quay lại hai cầu thủ ở đầu bài: số trung bình như nhau, nhưng �
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý vài bước đầu. Bạn cứ tự làm trước, sai cũng không sao; đối chiếu với lời giải sau mới thấy mình hiểu đến đâu.
+**Gợi ý cho bài đầu.** Hai giá trị nào quyết định khoảng biến thiên?
 
 :::exercise
 Tìm $R$ và $\Delta_Q$ của mẫu số liệu $3, 5, 7, 9, 11$.

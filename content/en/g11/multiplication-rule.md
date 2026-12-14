@@ -183,7 +183,7 @@ Back to the school fair: the die and the coin do not affect each other, so we mu
 
 ## Practice
 
-Each exercise gives you the fact you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Does the coin toss affect the die score?
 
 :::exercise
 A fair die is rolled and a fair coin is tossed. Find the probability that the die score is a multiple of $3$ and the coin shows tails.

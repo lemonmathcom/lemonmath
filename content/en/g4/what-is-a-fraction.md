@@ -91,9 +91,9 @@ On a number line, the stretch from $0$ to $1$ is cut into $4$ equal parts. Which
 :::
 
 :::warning Mistakes to watch out for
-- **Parts that are not equal.** Wrong: cutting a cake into $4$ pieces of different sizes and calling each piece $\dfrac{1}{4}$. Why it is wrong: a fraction works only when the parts are equal. Right: cut it into $4$ equal pieces.
-- **Writing the numerator and denominator the wrong way round.** Wrong: $3$ parts eaten out of $4$ written as $\dfrac{4}{3}$. Why it is wrong: the denominator is the number of parts in the whole. Right: $\dfrac{3}{4}$.
-- **A denominator of $0$.** Wrong: $\dfrac{5}{0}$. Why it is wrong: we cannot cut a whole into $0$ parts. Right: the denominator is a number that is not $0$.
+- **Parts that are not equal.** **Incorrect** cutting a cake into $4$ pieces of different sizes and calling each piece $\dfrac{1}{4}$. **Why?** a fraction works only when the parts are equal. **Correction** Cut it into $4$ equal pieces.
+- **Writing the numerator and denominator the wrong way round.** **Incorrect** $3$ parts eaten out of $4$ written as $\dfrac{4}{3}$. **Why?** The denominator is the number of parts in the whole. **Correction** $\dfrac{3}{4}$.
+- **A denominator of $0$.** **Incorrect** $\dfrac{5}{0}$. **Why?** We cannot cut a whole into $0$ parts. **Correction** The denominator is a number that is not $0$.
 
 Many pupils turn the numerator and denominator upside down. Ask yourself: which number counts the whole pizza, and which counts the slices taken?
 :::
@@ -122,7 +122,7 @@ Back to the pizza: Lan eats one quarter, Nam eats three quarters, and together t
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution. Getting one wrong is fine, because a mistake usually shows you exactly what to remember.
+**A question to start with.** How many equal parts are in the rectangle?
 
 :::exercise
 A rectangle is cut into $5$ equal parts and $2$ parts are coloured in. Write the fraction for the coloured part.

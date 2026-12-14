@@ -121,10 +121,10 @@ So a pentagonal prism has $10$ vertices, $15$ edges, $7$ faces; a parallelepiped
 **Connections.** This lesson combines parallel lines and a line parallel to a plane to talk about parallel planes. The intercept theorem in space is the three-dimensional version of the familiar intercept theorem in a plane. The next lesson looks at parallel projection, where the ratio of segments on one line is preserved, which also relies on parallel planes.
 
 :::warning Common mistakes
-- **Thinking that two lines parallel to $(Q)$ are enough.** Wrong: $(P)$ contains two lines $a\parallel b$ both parallel to $(Q)$, so $(P)\parallel(Q)$. Why it is wrong: two planes that meet along a line $c$ can contain two parallel lines $a$, $b$ both parallel to $c$. Right: the two lines must intersect.
-- **Writing the ratio the wrong way round in the intercept theorem.** Wrong: $\dfrac{AB}{BC}=\dfrac{B'C'}{A'B'}$. Why it is wrong: for $AB=36$, $BC=24$, $A'B'=45$, $B'C'=30$ we have $\dfrac{36}{24}\ne\dfrac{30}{45}$. Right: corresponding segments in the same order, $\dfrac{AB}{BC}=\dfrac{A'B'}{B'C'}$.
-- **Thinking that many planes through a point outside a plane are parallel to it.** Wrong: through $A\notin(Q)$ there are infinitely many planes parallel to $(Q)$. Why it is wrong: there is exactly one such plane (property 1). Right: only one.
-- **Thinking that the lines of intersection of a third plane with two parallel planes can be skew.** Wrong: $a=(R)\cap(P)$ and $b=(R)\cap(Q)$ are skew. Why it is wrong: $a$ and $b$ both lie in $(R)$, so they are coplanar. Right: $a\parallel b$.
+- **Thinking that two lines parallel to $(Q)$ are enough.** **Incorrect** $(P)$ contains two lines $a\parallel b$ both parallel to $(Q)$, so $(P)\parallel(Q)$. **Why?** Two planes that meet along a line $c$ can contain two parallel lines $a$, $b$ both parallel to $c$. **Correction** The two lines must intersect.
+- **Writing the ratio the wrong way round in the intercept theorem.** **Incorrect** $\dfrac{AB}{BC}=\dfrac{B'C'}{A'B'}$. **Why?** For $AB=36$, $BC=24$, $A'B'=45$, $B'C'=30$ we have $\dfrac{36}{24}\ne\dfrac{30}{45}$. **Correction** Corresponding segments in the same order, $\dfrac{AB}{BC}=\dfrac{A'B'}{B'C'}$.
+- **Thinking that many planes through a point outside a plane are parallel to it.** **Incorrect** through $A\notin(Q)$ there are infinitely many planes parallel to $(Q)$. **Why?** There is exactly one such plane (property 1). **Correction** Only one.
+- **Thinking that the lines of intersection of a third plane with two parallel planes can be skew.** **Incorrect** $a=(R)\cap(P)$ and $b=(R)\cap(Q)$ are skew. **Why?** $a$ and $b$ both lie in $(R)$, so they are coplanar. **Correction** $a\parallel b$.
 :::
 
 ## Key terms
@@ -152,7 +152,7 @@ So a pentagonal prism has $10$ vertices, $15$ edges, $7$ faces; a parallelepiped
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which two intersecting lines could you choose on the first face?
 
 :::exercise
 Take a parallelepiped $ABCD.A'B'C'D'$. Prove that $(ABB'A')\parallel(CDD'C')$.

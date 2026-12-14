@@ -11,13 +11,13 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép nhân.
 :::
 
-Một thùng có $1\,213$ quyển vở. Hỏi $3$ thùng như thế có bao nhiêu quyển vở?
+Một thùng chứa $1\,213$ quyển vở, thế thì $3$ thùng có bao nhiêu quyển?
 
 Em có thể cộng số vở của từng thùng, nhưng cộng nhiều lần thì chậm và dễ nhầm. Em đã biết bảng nhân và cách đặt tính với số có ít chữ số hơn. Giờ ta dùng lại đúng cách ấy cho số có bốn chữ số, và em sẽ tính được chỉ với một phép nhân.
 
 ## Cùng khám phá
 
-Để thấy vì sao cách đặt tính chạy được, ta tách số ra trước. Số $1\,213$ gồm $1$ nghìn, $2$ trăm, $1$ chục và $3$ đơn vị. Ta nhân từng hàng với $3$ rồi ghép lại.
+Trước khi đặt tính, ta tách số $1\,213$ thành $1$ nghìn, $2$ trăm, $1$ chục và $3$ đơn vị. Ta nhân từng hàng với $3$ rồi ghép kết quả lại.
 
 | | Nghìn | Trăm | Chục | Đơn vị |
 |---|---|---|---|---|
@@ -119,9 +119,9 @@ Vậy kho có $6\,750$ cái bút.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên cộng số nhớ.** Sai: $1\,425\times3=4\,265$. Vì sao sai: ở hàng chục, em đã bỏ quên $1$ nhớ từ hàng đơn vị. Đúng: $2\times3=6$, thêm $1$ được $7$, nên kết quả là $4\,275$.
-- **Gặp chữ số 0 là bỏ qua số nhớ.** Sai: $2\,308\times4=9\,202$. Vì sao sai: $0\times4=0$ thật, nhưng hàng chục vẫn phải cộng $3$ nhớ, nên chữ số hàng chục là $3$. Đúng: $9\,232$.
-- **Quên đơn vị trong bài toán có lời văn.** Sai: "Đáp số: $6\,750$". Vì sao sai: con số đứng một mình chưa nói đó là cái gì. Đúng: "Đáp số: $6\,750$ cái bút".
+- **Quên cộng số nhớ.** **Dòng sai** $1\,425\times3=4\,265$. **Vì sao?** ở hàng chục, em đã bỏ quên $1$ nhớ từ hàng đơn vị. **Sửa lại** $2\times3=6$, thêm $1$ được $7$, nên kết quả là $4\,275$.
+- **Gặp chữ số 0 là bỏ qua số nhớ.** **Dòng sai** $2\,308\times4=9\,202$. **Vì sao?** $0\times4=0$ thật, nhưng hàng chục vẫn phải cộng $3$ nhớ, nên chữ số hàng chục là $3$. **Sửa lại** $9\,232$.
+- **Quên đơn vị trong bài toán có lời văn.** **Dòng sai** "Đáp số: $6\,750$". **Vì sao?** Con số đứng một mình chưa nói đó là cái gì. **Sửa lại** "Đáp số: $6\,750$ cái bút".
 :::
 
 ## Thuật ngữ
@@ -149,7 +149,7 @@ Quay lại câu hỏi đầu bài: nhân từng hàng, nhớ đúng chỗ là em
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em cứ thử làm trước. Nếu vướng, hãy đọc gợi ý, rồi mới mở lời giải để so lại.
+**Gợi ý cho bài đầu.** Ở số đầu tiên, chữ số không nằm ở hàng nào?
 
 :::exercise
 Tính:

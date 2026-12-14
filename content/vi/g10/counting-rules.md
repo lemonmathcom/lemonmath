@@ -202,7 +202,7 @@ Nhớ lại thư viện ở đầu bài: không cần viết ra mã nào, chỉ 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý vài bước đầu. Bạn cứ tự làm trước, sai cũng không sao; đối chiếu với lời giải sau mới thấy mình hiểu đến đâu.
+**Gợi ý cho bài đầu.** Chọn xong món chính, bạn còn phải chọn mấy loại món?
 
 :::exercise
 Căng tin có $4$ món chính, $3$ món canh và $2$ món tráng miệng. Một suất ăn gồm một món chính, một món canh và một món tráng miệng. Có bao nhiêu suất ăn khác nhau?

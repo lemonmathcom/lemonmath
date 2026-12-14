@@ -114,9 +114,9 @@ So Binh had $18$ marbles at the start.
 :::
 
 :::warning Mistakes to watch out for
-- **Adding instead of subtracting in an addition.** Wrong: $\square+6=14$ so $\square=14+6=20$. Why it is wrong: $20+6=26$, not $14$. Right: $\square=14-6=8$.
-- **Subtracting instead of adding for a minuend.** Wrong: $\square-5=12$ so $\square=12-5=7$. Why it is wrong: $7-5=2$, not $12$. Right: $\square=12+5=17$.
-- **Mixing up the subtrahend.** Wrong: $20-\square=13$ so $\square=20+13=33$. Why it is wrong: $20-33$ cannot be done here. Right: $\square=20-13=7$.
+- **Adding instead of subtracting in an addition.** **Incorrect** $\square+6=14$ so $\square=14+6=20$. **Why?** $20+6=26$, not $14$. **Correction** $\square=14-6=8$.
+- **Subtracting instead of adding for a minuend.** **Incorrect** $\square-5=12$ so $\square=12-5=7$. **Why?** $7-5=2$, not $12$. **Correction** $\square=12+5=17$.
+- **Mixing up the subtrahend.** **Incorrect** $20-\square=13$ so $\square=20+13=33$. **Why?** $20-33$ cannot be done here. **Correction** $\square=20-13=7$.
 Many people slip up in these places. Put your answer back in the box and you will spot a slip straight away.
 :::
 
@@ -144,7 +144,7 @@ For Lan's stickers at the start, we take the number Mum gave away from the sum, 
 
 ## Practice
 
-Every exercise gives you the idea you need and a hint for getting started. Have a go on your own first. If you get stuck, read the hint, and only then open the solution to compare.
+**A question to start with.** Does the box stand for an addend or the sum?
 
 :::exercise
 Find $\square$ when $\square+8=15$.

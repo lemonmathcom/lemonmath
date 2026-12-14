@@ -195,10 +195,10 @@ Vậy làm càng nhiều chai thì chi phí trung bình càng gần $5$ nghìn �
 :::
 
 :::warning Những sai lầm thường gặp
-- **Thấy mẫu bằng $0$ là kết luận có tiệm cận đứng.** Sai: "$y=\dfrac{x+1}{x^2-1}$ có hai tiệm cận đứng $x=\pm1$". Lí do sai: tại $x=-1$ giới hạn bằng $-\dfrac12$, hữu hạn. Đúng: chỉ có $x=1$.
-- **Viết tiệm cận đứng là $y=\dots$.** Sai: tiệm cận đứng $y=-1$. Lí do sai: đường thẳng đứng có dạng $x=x_0$. Đúng: tiệm cận đứng $x=-1$, tiệm cận ngang $y=2$.
-- **Quên phần dư hoặc sai dấu khi chia.** Sai: "$y=\dfrac{x^2-3x+4}{x-2}$ có tiệm cận xiên $y=x+1$". Lí do sai: $x^2-3x+4=(x-2)(x-1)+2$. Đúng: tiệm cận xiên $y=x-1$.
-- **Bỏ qua dấu của $|x|$.** Sai: "$\sqrt{x^2+4}\approx x$ nên $y=\dfrac{3x}{\sqrt{x^2+4}}$ chỉ có tiệm cận ngang $y=3$". Lí do sai: khi $x<0$ thì $\sqrt{x^2}=-x$. Đúng: còn có $y=-3$ khi $x\to-\infty$.
+- **Thấy mẫu bằng $0$ là kết luận có tiệm cận đứng.** **Dòng sai** "$y=\dfrac{x+1}{x^2-1}$ có hai tiệm cận đứng $x=\pm1$". **Vì sao?** Tại $x=-1$ giới hạn bằng $-\dfrac12$, hữu hạn. **Sửa lại** Chỉ có $x=1$.
+- **Viết tiệm cận đứng là $y=\dots$.** **Dòng sai** tiệm cận đứng $y=-1$. **Vì sao?** Đường thẳng đứng có dạng $x=x_0$. **Sửa lại** Tiệm cận đứng $x=-1$, tiệm cận ngang $y=2$.
+- **Quên phần dư hoặc sai dấu khi chia.** **Dòng sai** "$y=\dfrac{x^2-3x+4}{x-2}$ có tiệm cận xiên $y=x+1$". **Vì sao?** $x^2-3x+4=(x-2)(x-1)+2$. **Sửa lại** Tiệm cận xiên $y=x-1$.
+- **Bỏ qua dấu của $|x|$.** **Dòng sai** "$\sqrt{x^2+4}\approx x$ nên $y=\dfrac{3x}{\sqrt{x^2+4}}$ chỉ có tiệm cận ngang $y=3$". **Vì sao?** Khi $x<0$ thì $\sqrt{x^2}=-x$. **Sửa lại** Còn có $y=-3$ khi $x\to-\infty$.
 
 Lỗi đầu tiên là chỗ nhiều bạn hay nhầm nhất. Thấy mẫu bằng không, bạn đừng vội kết luận: hãy tính giới hạn trước.
 :::
@@ -228,7 +228,7 @@ Quay lại xưởng đóng chai: làm càng nhiều chai, chi phí trung bình c
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Giá trị nào làm mẫu bằng không?
 
 :::exercise
 Tìm các tiệm cận của đồ thị hàm số $y=\dfrac{3x+2}{x-4}$.

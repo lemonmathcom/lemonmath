@@ -155,9 +155,9 @@ Vậy Lan đã dùng thêm $7$ GB.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Chuyển vế không đổi dấu.** Sai: $x+3=7\Rightarrow x=7+3=10$. Lí do sai: chuyển $+3$ sang vế phải phải đổi thành $-3$; thử lại $10+3=13\neq7$. Đúng: $x=7-3=4$.
-- **Quên nhân cho mọi hạng tử khi khử mẫu.** Sai: $\dfrac{x+1}{2}-\dfrac{2x-1}{3}=1\Rightarrow3(x+1)-2(2x-1)=1$. Lí do sai: số $1$ ở vế phải cũng phải nhân với $6$. Đúng: $3(x+1)-2(2x-1)=6$.
-- **Bỏ ngoặc có dấu trừ sai.** Sai: $-2(2x-1)=-4x-2$. Lí do sai: dấu trừ phải nhân cả với $-1$. Đúng: $-2(2x-1)=-4x+2$.
+- **Chuyển vế không đổi dấu.** **Dòng sai** $x+3=7\Rightarrow x=7+3=10$. **Vì sao?** Chuyển $+3$ sang vế phải phải đổi thành $-3$; thử lại $10+3=13\neq7$. **Sửa lại** $x=7-3=4$.
+- **Quên nhân cho mọi hạng tử khi khử mẫu.** **Dòng sai** $\dfrac{x+1}{2}-\dfrac{2x-1}{3}=1\Rightarrow3(x+1)-2(2x-1)=1$. **Vì sao?** Số $1$ ở vế phải cũng phải nhân với $6$. **Sửa lại** $3(x+1)-2(2x-1)=6$.
+- **Bỏ ngoặc có dấu trừ sai.** **Dòng sai** $-2(2x-1)=-4x-2$. **Vì sao?** Dấu trừ phải nhân cả với $-1$. **Sửa lại** $-2(2x-1)=-4x+2$.
 :::
 
 **Kết nối.** Bài này dùng lại các phép tính với số hữu tỉ, bỏ ngoặc và quy đồng mẫu số đã học ở các lớp dưới. Bài tiếp theo, [giải bài toán bằng cách lập phương trình](lesson:g8-equation-word-problems), dùng chính cách giải này để giải những bài toán có lời văn như bài gói cước ở đầu bài.
@@ -186,7 +186,7 @@ Vậy Lan đã dùng thêm $7$ GB.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Sau khi thu gọn, phương trình nào còn ẩn với số mũ bằng một và hệ số khác không?
 
 :::exercise
 Phương trình nào sau đây là phương trình bậc nhất một ẩn?

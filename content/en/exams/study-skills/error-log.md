@@ -14,6 +14,8 @@ type: guide
 
 Every wrong answer contains a lesson, but most students throw it away: they check the answer key, think "oh, I see", and move on. A week later they make the same mistake. So how do you make a mistake happen only once? Keep an error log. It is a notebook, or a page in your phone, where mistakes are kept until they are fixed. It is the simplest revision tool there is, and one of the most effective, because it turns your own mistakes into a personal question bank that tests you exactly where you are weak.
 
+“Sign error” can be hard to interpret a week later. Try “I forgot to reverse the inequality when dividing both sides by a negative number.” Now you know which line to check.
+
 ## Four lines for each mistake
 
 | Line | What to write | Example |

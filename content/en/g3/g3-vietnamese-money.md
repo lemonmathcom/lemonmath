@@ -122,9 +122,9 @@ So Lan does not have enough money; she needs $3\,000$ dong more.
 :::
 
 :::warning Mistakes to watch out for
-- **Missing a note when counting.** Wrong: with two $5\,000$ dong notes and one $2\,000$ dong note, working out $5\,000+2\,000=7\,000$ dong. Why it is wrong: you left out one $5\,000$ dong note. Right: $5\,000+5\,000+2\,000=12\,000$ dong.
-- **Adding instead of subtracting for the change.** Wrong: $20\,000+12\,000=32\,000$ dong. Why it is wrong: change is the extra money, so it can never be more than the money handed over. Right: $20\,000-12\,000=8\,000$ dong.
-- **Forgetting to turn thousands back into dong.** Wrong: "Answer: $12$ dong". Why it is wrong: $12$ thousand dong is $12\,000$ dong. Right: "Answer: $12\,000$ dong".
+- **Missing a note when counting.** **Incorrect** with two $5\,000$ dong notes and one $2\,000$ dong note, working out $5\,000+2\,000=7\,000$ dong. **Why?** You left out one $5\,000$ dong note. **Correction** $5\,000+5\,000+2\,000=12\,000$ dong.
+- **Adding instead of subtracting for the change.** **Incorrect** $20\,000+12\,000=32\,000$ dong. **Why?** Change is the extra money, so it can never be more than the money handed over. **Correction** $20\,000-12\,000=8\,000$ dong.
+- **Forgetting to turn thousands back into dong.** **Incorrect** "Answer: $12$ dong". **Why?** $12$ thousand dong is $12\,000$ dong. **Correction** "Answer: $12\,000$ dong".
 Many people slip up in these places. A quick check with addition will tell you whether your answer is right.
 :::
 
@@ -153,7 +153,7 @@ Now you can answer the question from the start: take the total cost away from th
 
 ## Practice
 
-Every exercise gives you the idea you need and a hint for getting started. Have a go on your own first. If you get stuck, read the hint, and only then open the solution to compare.
+**A question to start with.** Which notes do you see in each group?
 
 :::exercise
 Count the money:

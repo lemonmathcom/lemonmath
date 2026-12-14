@@ -129,8 +129,8 @@ Answer: $5\,745$ exercise books.
 **Connection.** Addition and subtraction are inverse operations: if $a+b=c$ then $c-b=a$. You can use this to check an answer. Later you will meet a pair of inverse operations like this for multiplication and division.
 
 :::warning Mistakes to watch out for
-- **Forgetting to regroup in an addition.** Wrong: $4\,758+2\,675=6\,323$. Why it is wrong: in each column only the ones digit was written and the $1$ was forgotten. Right: $4\,758+2\,675=7\,433$.
-- **Subtracting the smaller digit from the larger in every column.** Wrong: $6\,243-2\,758=4\,515$. Why it is wrong: in each column the larger digit was taken away from the smaller one, even when the smaller digit is on top. Right: $6\,243-2\,758=3\,485$.
+- **Forgetting to regroup in an addition.** **Incorrect** $4\,758+2\,675=6\,323$. **Why?** In each column only the ones digit was written and the $1$ was forgotten. **Correction** $4\,758+2\,675=7\,433$.
+- **Subtracting the smaller digit from the larger in every column.** **Incorrect** $6\,243-2\,758=4\,515$. **Why?** In each column the larger digit was taken away from the smaller one, even when the smaller digit is on top. **Correction** $6\,243-2\,758=3\,485$.
 - **No unit in a word problem.** Wrong: "Answer: $6\,034$". Right: "Answer: $6\,034$ boxes of colouring pencils".
 :::
 
@@ -159,7 +159,7 @@ Answer: $5\,745$ exercise books.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which two digits do you add in the rightmost column?
 
 :::exercise
 Set out in columns and work out: $3\,425+2\,163$.

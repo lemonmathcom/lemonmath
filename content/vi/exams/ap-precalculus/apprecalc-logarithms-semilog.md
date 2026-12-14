@@ -149,6 +149,8 @@ Nếu một bài không ra đáp số, bạn hãy rà lại năm chỗ này trư
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Muốn quay về đầu vào, bạn phải đảo ngược phép tính nào trước?
+
 :::exercise
 Tìm hàm ngược của $f(x)=5x-3$ và kiểm tra bằng một giá trị.
 

@@ -144,7 +144,7 @@ Vậy từ bảng ghép nhóm ta được $R=50$ (thật là $42$) và $\Delta_Q
 :::
 
 :::warning Những sai lầm thường gặp
-- **Sai đầu mút khi tính $R$.** Sai: với lớp 12A, $R=40-0=40$ (lấy đầu mút trái của nhóm cuối). Vì sao sai: giá trị lớn nhất có thể gần $50$. Đúng: $R=u_{k+1}-u_1=50$.
+- **Sai đầu mút khi tính $R$.** **Dòng sai** với lớp 12A, $R=40-0=40$ (lấy đầu mút trái của nhóm cuối). **Vì sao?** Giá trị lớn nhất có thể gần $50$. **Sửa lại** $R=u_{k+1}-u_1=50$.
 - **Lấy $C$ gồm cả nhóm chứa tứ phân vị.** Sai: $Q_1=10+\frac{10-16}{12}\cdot10=5$, nhỏ hơn cả đầu mút $10$ của nhóm. Đúng: $C$ chỉ gồm các nhóm **đứng trước**, $C=4$, nên $Q_1=15$.
 - **Chọn nhóm có tần số lớn nhất.** Sai: với lớp 12A, cho $Q_1$ nằm trong $[10; 20)$ hay $[20; 30)$ vì "chúng có tần số $12$". Đúng: chọn nhóm đầu tiên có tần số tích luỹ $\ge\frac n4$.
 - **Quên nhân với độ rộng nhóm.** Sai: ở vườn ươm, $Q_1=14+\frac{6{,}5}{10}=14{,}65$. Đúng: nhân với độ rộng $4$, $Q_1=16{,}6$.
@@ -176,7 +176,7 @@ Quay lại câu hỏi đầu bài: hai lớp có cùng khoảng biến thiên, n
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải. Chỗ nhiều bạn hay nhầm là chọn nhóm chứa tứ phân vị, nên hãy lập cột tần số tích luỹ trước khi tính.
+**Gợi ý cho bài đầu.** Hai nhóm nào cho biết hai đầu của khoảng biến thiên?
 
 :::exercise
 Khối lượng (g) của $40$ quả táo được cho trong bảng. Tính $R$, $Q_1$, $Q_3$ và $\Delta_Q$.

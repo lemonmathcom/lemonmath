@@ -61,7 +61,7 @@ So the second box is greater, by $6\ \text{cm}^3$.
 :::
 
 :::warning Mistakes to watch out for
-- **Writing the wrong unit for volume.** Wrong: the volume of the shape is $24\ \text{cm}^2$. Why it is wrong: $\text{cm}^2$ is a unit of area; volume is measured with cubes, so the unit is $\text{cm}^3$. Right: $24\ \text{cm}^3$.
+- **Writing the wrong unit for volume.** **Incorrect** the volume of the shape is $24\ \text{cm}^2$. **Why?** $\text{cm}^2$ is a unit of area; volume is measured with cubes, so the unit is $\text{cm}^3$. **Correction** $24\ \text{cm}^3$.
 :::
 
 ## Cubic centimetres, cubic decimetres, cubic metres
@@ -136,8 +136,8 @@ So they hold $4.2\ \text{m}^3$ of water.
 :::
 
 :::warning Mistakes to watch out for
-- **Using $1\ \text{dm}^3=10\ \text{cm}^3$.** Wrong: $5\ \text{dm}^3=50\ \text{cm}^3$. Why it is wrong: a cube with side $1$ dm is a cube with side $10$ cm, which holds $10\times10\times10$ cubes of $1\ \text{cm}^3$. Right: $5\ \text{dm}^3=5000\ \text{cm}^3$.
-- **Comparing measurements in different units.** Wrong: $2500\ \text{cm}^3>3\ \text{dm}^3$ because $2500>3$. Why it is wrong: the two measurements are in different units; $3\ \text{dm}^3=3000\ \text{cm}^3$. Right: $2500\ \text{cm}^3<3\ \text{dm}^3$.
+- **Using $1\ \text{dm}^3=10\ \text{cm}^3$.** **Incorrect** $5\ \text{dm}^3=50\ \text{cm}^3$. **Why?** a cube with side $1$ dm is a cube with side $10$ cm, which holds $10\times10\times10$ cubes of $1\ \text{cm}^3$. **Correction** $5\ \text{dm}^3=5000\ \text{cm}^3$.
+- **Comparing measurements in different units.** **Incorrect** $2500\ \text{cm}^3>3\ \text{dm}^3$ because $2500>3$. **Why?** The two measurements are in different units; $3\ \text{dm}^3=3000\ \text{cm}^3$. **Correction** $2500\ \text{cm}^3<3\ \text{dm}^3$.
 :::
 
 ## Key terms
@@ -164,7 +164,7 @@ So they hold $4.2\ \text{m}^3$ of water.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many centimetres are along each edge of a one-decimetre cube?
 
 :::exercise
 Find the missing numbers:

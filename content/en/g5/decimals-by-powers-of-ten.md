@@ -135,9 +135,9 @@ So a) $100$; b) $100$.
 :::
 
 :::warning Mistakes to watch out for
-- **Moving the decimal point the wrong way.** Wrong: $45.6\div10=456$. Why it is wrong: dividing makes a number smaller, so the decimal point moves to the left. Right: $4.56$.
-- **Forgetting to write extra digits $0$.** Wrong: $6.2\times1000=62$. Why it is wrong: the decimal point must move three places but $6.2$ has only one decimal place, so two digits $0$ are needed. Right: $6200$.
-- **Treating multiplying by $0.1$ as multiplying by $10$.** Wrong: $56\times0.1=560$. Why it is wrong: $0.1=\dfrac{1}{10}$, so multiplying by $0.1$ is dividing by $10$. Right: $5.6$.
+- **Moving the decimal point the wrong way.** **Incorrect** $45.6\div10=456$. **Why?** Dividing makes a number smaller, so the decimal point moves to the left. **Correction** $4.56$.
+- **Forgetting to write extra digits $0$.** **Incorrect** $6.2\times1000=62$. **Why?** The decimal point must move three places but $6.2$ has only one decimal place, so two digits $0$ are needed. **Correction** $6200$.
+- **Treating multiplying by $0.1$ as multiplying by $10$.** **Incorrect** $56\times0.1=560$. **Why?** $0.1=\dfrac{1}{10}$, so multiplying by $0.1$ is dividing by $10$. **Correction** $5.6$.
 :::
 
 ## Key terms
@@ -165,7 +165,7 @@ So a) $100$; b) $100$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which way does the decimal point move when you multiply by ten?
 
 :::exercise
 Work out in your head: a) $4.26\times10$; b) $0.035\times100$; c) $7.8\times1000$; d) $0.5\times1000$.

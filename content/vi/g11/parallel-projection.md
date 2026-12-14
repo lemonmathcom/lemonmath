@@ -11,7 +11,7 @@ minutes: 25
 - Dùng phép chiếu song song để tính chiều cao từ bóng nắng và giải thích các hình vẽ trong hình học không gian.
 :::
 
-Vào một buổi chiều, các tia nắng chiếu xuống gần như song song với nhau. Cột cờ cắm thẳng đứng trên sân bằng phẳng có bóng dài $8$ m. Cùng lúc, một cọc tre cao $1{,}5$ m cắm thẳng đứng gần đó có bóng dài $1{,}2$ m.
+Vào buổi chiều, các tia nắng chiếu xuống mặt đất gần như song song với nhau. Cột cờ thẳng đứng trên sân phẳng có bóng dài $8$ m. Cùng lúc đó, một cọc tre cao $1{,}5$ m cắm thẳng đứng gần đó có bóng dài $1{,}2$ m.
 
 Cột cờ cao bao nhiêu mét? Ta không thể leo lên đo, nhưng bóng nắng cho ta cách tính. Bài này giải thích vì sao tỉ số giữa chiều cao và bóng không đổi, và nó cũng giải thích vì sao các hình không gian vẽ trên giấy như hình hộp, hình chóp lại "đúng".
 
@@ -120,10 +120,10 @@ Vậy hình biểu diễn là hình thang $A'B'C'D'$ có $A'B'\parallel C'D'$ v�
 **Kết nối.** Phép chiếu song song cho ta lời giải thích hình học cho các hình vẽ ở cả chương này: các mặt phẳng, hình chóp, hình hộp ta vẽ đều là hình biểu diễn. Bài trước, định lí Thalès trong không gian dùng các mặt phẳng song song; ở đây ta dùng đúng ba đường thẳng song song để chiếu. Hai bài sau chuyển sang chủ đề mới, giới hạn, nhưng ý tưởng "tỉ số không đổi" vẫn là một công cụ thường gặp.
 
 :::warning Những sai lầm thường gặp
-- **Cho rằng hình chiếu bảo toàn độ dài và góc.** Sai: hình chiếu của tam giác đều là tam giác đều. Vì sao sai: phép chiếu song song chỉ giữ tỉ số trên cùng một đường thẳng, không giữ độ dài hay góc. Đúng: hình chiếu của tam giác đều là một tam giác bất kì.
-- **Cho rằng hình chiếu của hai đường thẳng song song luôn song song.** Sai: hình chiếu của hai đường thẳng song song luôn là hai đường thẳng song song. Vì sao sai: nếu hai đường thẳng nằm trong mặt phẳng song song với phương chiếu, hình chiếu của chúng trùng nhau. Đúng: song song hoặc trùng nhau.
-- **So sánh tỉ số của hai đoạn không cùng phương.** Sai: $AB$ và $CD$ không song song nên $\dfrac{A'B'}{C'D'}=\dfrac{AB}{CD}$. Vì sao sai: tỉ số chỉ được bảo toàn cho các đoạn cùng nằm trên một đường thẳng hoặc trên hai đường thẳng song song. Đúng: chỉ so sánh các đoạn cùng phương.
-- **Dùng bóng nắng khi vật không thẳng đứng hoặc mặt đất dốc.** Sai: cột nghiêng và cọc thẳng đứng có cùng tỉ số chiều cao trên bóng. Vì sao sai: hai vật phải song song với nhau để tỉ số được bảo toàn. Đúng: hai vật cùng thẳng đứng, bóng trên cùng một mặt phẳng, đo cùng lúc.
+- **Cho rằng hình chiếu bảo toàn độ dài và góc.** **Dòng sai** hình chiếu của tam giác đều là tam giác đều. **Vì sao?** Phép chiếu song song chỉ giữ tỉ số trên cùng một đường thẳng, không giữ độ dài hay góc. **Sửa lại** Hình chiếu của tam giác đều là một tam giác bất kì.
+- **Cho rằng hình chiếu của hai đường thẳng song song luôn song song.** **Dòng sai** hình chiếu của hai đường thẳng song song luôn là hai đường thẳng song song. **Vì sao?** Nếu hai đường thẳng nằm trong mặt phẳng song song với phương chiếu, hình chiếu của chúng trùng nhau. **Sửa lại** Song song hoặc trùng nhau.
+- **So sánh tỉ số của hai đoạn không cùng phương.** **Dòng sai** $AB$ và $CD$ không song song nên $\dfrac{A'B'}{C'D'}=\dfrac{AB}{CD}$. **Vì sao?** Tỉ số chỉ được bảo toàn cho các đoạn cùng nằm trên một đường thẳng hoặc trên hai đường thẳng song song. **Sửa lại** Chỉ so sánh các đoạn cùng phương.
+- **Dùng bóng nắng khi vật không thẳng đứng hoặc mặt đất dốc.** **Dòng sai** cột nghiêng và cọc thẳng đứng có cùng tỉ số chiều cao trên bóng. **Vì sao?** Hai vật phải song song với nhau để tỉ số được bảo toàn. **Sửa lại** Hai vật cùng thẳng đứng, bóng trên cùng một mặt phẳng, đo cùng lúc.
 :::
 
 ## Thuật ngữ
@@ -150,7 +150,7 @@ Vậy hình biểu diễn là hình thang $A'B'C'D'$ có $A'B'\parallel C'D'$ v�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Chiều cao của mỗi vật ứng với bóng nào?
 
 :::exercise
 Cùng một thời điểm, một cái cây thẳng đứng có bóng dài $12$ m và một cọc thẳng đứng cao $2$ m có bóng dài $1{,}6$ m. Tính chiều cao của cây.

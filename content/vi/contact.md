@@ -3,13 +3,13 @@ title: Liên hệ
 description: Email, số điện thoại, WhatsApp, Telegram, Zalo của Lemonmath, để báo lỗi bài học, hỏi về Lớp học của tôi, góp ý, hợp tác hoặc yêu cầu xem, xoá dữ liệu.
 ---
 
-Lemonmath luôn muốn nghe học sinh, phụ huynh và thầy cô nói. Một lời góp ý nhỏ cũng có thể giúp bài học dễ hiểu hơn cho hàng nghìn em khác.
+Bạn thấy một đáp án đáng ngờ hay một bước giải khó hiểu? Gửi cho Lemonmath đường dẫn đến bài, số câu và dòng bạn muốn hỏi. Nếu đang báo lỗi hiển thị, cho biết bạn dùng điện thoại hay máy tính.
 
 ## Liên hệ
 
 [[contact]]
 
-Lemonmath thường trả lời trong vài ngày. Yêu cầu về dữ liệu cá nhân được trả lời trong vòng 7 ngày làm việc.
+Lemonmath thường trả lời trong vài ngày và phản hồi yêu cầu dữ liệu cá nhân trong 7 ngày làm việc.
 
 ## Bạn cần gì?
 

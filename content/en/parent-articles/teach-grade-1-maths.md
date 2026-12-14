@@ -7,7 +7,9 @@ order: 1
 date: 2026-12-13
 ---
 
-In Grade 1, children meet numbers, adding and subtracting within 10 and then 100, flat and solid shapes, length and telling the time. It sounds simple, yet it is the foundation for the next eleven years of maths. The good news: you **don't need to be a teacher** to help. The things that work best are very ordinary.
+As you set the table, ask “There are four of us today. How many pairs of chopsticks do we need?”
+
+Let your child put a pair beside each bowl. Any bowls still waiting? Any pairs left over? Once everyone has a pair, try asking “How many individual chopsticks make four pairs?”
 
 ## 1. Talk about numbers every day
 
@@ -15,7 +17,7 @@ A University of Chicago team (Levine and colleagues, 2010) filmed everyday life 
 
 With a six-year-old, simply weave numbers into the day:
 
-- "There are 4 of us. How many pairs of chopsticks do we need?"
+- “If Grandma joins us, how many more pairs should we get?”
 - "You have 7 marbles. If you give your brother 2, how many are left?"
 - "How many minutes until 8 o'clock? Where is the long hand pointing?"
 
@@ -51,13 +53,13 @@ Use the last one when the answer is **right**, too. If your child can explain it
 
 Mueller and Dweck (1998) praised some children for intelligence ("you're so clever") and others for effort ("you worked really hard"). Faced with harder problems, the "clever" group gave up more easily and later did worse; the "effort" group kept trying. So be specific: "You counted again to check. That's careful work!" or "That one was hard and you didn't give up."
 
-## 7. Fifteen minutes a day beats two hours on Sunday
+## 7. A 15-minute lesson and practice session
 
-A short, regular session works better than a long, rare one. A routine with Lemonmath:
+Here’s one way to spend 15 minutes. Leave a few extra minutes to check answers, or start with that next time.
 
 1. Open the lesson that matches what your child is doing at school in [Grade 1 maths](grade:1).
 2. Read the worked example together for 5 minutes.
-3. Print the self-study sheet, let your child work alone for 10 minutes, then mark it with the answers at the end.
+3. Print the sheet and give your child 10 minutes to work independently. When you check, let them compare their work with the answers at the end.
 4. A few days later, redo the questions that went wrong ([why paper helps](/learn-on-paper/)).
 
 ## What to avoid

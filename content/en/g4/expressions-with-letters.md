@@ -126,8 +126,8 @@ Answer: $500\,000$ dong.
 **Connection.** The perimeter formulas you have just used are expressions with letters. Later you will meet many more formulas like this, for example the formula for area. Each time, you just replace the letters with numbers and work it out.
 
 :::warning Mistakes to watch out for
-- **Doing the operations in the wrong order.** Wrong: the value of $a\times3+b$ when $a=12$, $b=7$ is $3\times(12+7)=57$. Why it is wrong: the addition was done before the multiplication, but multiplication comes first. Right: $12\times3+7=43$.
-- **Substituting the wrong letter.** Wrong: working out $b-a$ when $a=5$ and $b=8$ gives $5-8$. Why it is wrong: $a$ was put where $b$ belongs, and the other way round. Right: $b-a=8-5=3$.
+- **Doing the operations in the wrong order.** **Incorrect** the value of $a\times3+b$ when $a=12$, $b=7$ is $3\times(12+7)=57$. **Why?** The addition was done before the multiplication, but multiplication comes first. **Correction** $12\times3+7=43$.
+- **Substituting the wrong letter.** **Incorrect** working out $b-a$ when $a=5$ and $b=8$ gives $5-8$. **Why?** $a$ was put where $b$ belongs, and the other way round. **Correction** $b-a=8-5=3$.
 - **Forgetting the unit.** Wrong: the perimeter of a square with side $15$ cm is $P=60$. Right: $P=60$ cm.
 :::
 
@@ -154,7 +154,7 @@ Answer: $500\,000$ dong.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which number replaces the letter in the expression?
 
 :::exercise
 Find the value of the expression $m\times6$ when $m=9$.

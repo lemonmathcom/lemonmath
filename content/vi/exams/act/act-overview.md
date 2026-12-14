@@ -14,6 +14,8 @@ type: guide
 
 Bạn có bao giờ làm một bài kiểm tra mà biết cách giải hết, nhưng hết giờ khi còn mấy câu chưa kịp đụng tới không? ACT Math rất dễ khiến ta rơi vào tình huống đó. ACT là kì thi chuẩn hoá dùng để xét tuyển đại học, chủ yếu ở Hoa Kì, song song với SAT. Phần Toán (Math) của ACT là bài kiểm tra tốc độ về toán phổ thông: nhiều câu ngắn, mỗi câu có một đáp án đúng, và rất ít thời gian cho mỗi câu. Với học sinh học chương trình Việt Nam, phần lớn kiến thức đều quen thuộc. Thử thách nằm ở tốc độ, ở việc đọc bài toán có lời văn bằng tiếng Anh, và ở vài chủ đề được dạy theo cách khác. Biết trước hình thức bài thi sẽ giúp bạn quyết định nên ôn gì và dùng từng phút ra sao.
 
+Mở một câu ACT Math và bấm giờ từ lúc bắt đầu đọc. Đến lúc khoanh đáp án, phần nào mất nhiều thời gian nhất, đọc câu hỏi tiếng Anh, chọn phép tính hay tính ra kết quả?
+
 ## Cấu trúc của ACT mới
 
 Kì thi đã đổi cấu trúc, nên trước hết ta xem bài thi hiện nay trông thế nào. "ACT mới" (enhanced ACT) áp dụng cho hình thức thi trên máy từ tháng 4/2025 và thi trên giấy từ tháng 9/2025. Bảng dưới đây gom những điều cần nhớ.

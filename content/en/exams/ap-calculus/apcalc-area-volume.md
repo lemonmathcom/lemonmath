@@ -113,6 +113,8 @@ Find the length of $y=\dfrac23x^{3/2}$ for $0\le x\le3$.
 
 ## Similar exercises
 
+**A question to start with.** What length should you divide the integral by to get the mean?
+
 :::exercise Multiple choice
 What is the average value of $\sin x$ on $[0,\pi]$?
 A. $\dfrac{1}{\pi}$

@@ -11,6 +11,8 @@ Paper 4 đòi hỏi một điều khác với Paper 2. Máy tính gánh gần h�
 
 **Hướng dẫn.** Làm tất cả các câu. Trình bày cách làm, kể cả những gì em bấm vào máy tính: đáp số đúng mà không có cách làm có thể không được trọn điểm. Trừ khi đề yêu cầu khác, kết quả không chính xác ghi $3$ chữ số có nghĩa, góc ghi $1$ chữ số thập phân, tiền ghi đến xu. Dùng phím $\pi$ trên máy tính. Mỗi câu có một gợi ý ngắn: hãy che đi trừ khi bị bí, và chỉ mở lời giải khi đã làm xong.
 
+Giữ kết quả trung gian trên máy khi còn phải tính tiếp. Trước khi ghi đáp số, đọc lại yêu cầu làm tròn và đơn vị ngay trong câu hỏi.
+
 :::exercise [8 marks]
 (a) Lan gửi $5000$ đô la với lãi kép $3{,}5\%$ mỗi năm. Tính giá trị khoản tiền sau $6$ năm. [2 marks]
 (b) Tìm số năm tròn ít nhất để giá trị khoản tiền của Lan lần đầu vượt $8000$ đô la. [3 marks]

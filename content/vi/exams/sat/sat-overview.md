@@ -14,6 +14,8 @@ type: guide
 
 Bạn đang cân nhắc thi SAT, và nghe nói phần Toán thi trên máy, bằng tiếng Anh. Câu hỏi đầu tiên thường là: mình sẽ gặp những gì, và nên ôn thế nào? SAT là kì thi xét tuyển do College Board tổ chức, được các trường đại học ở Mỹ và nhiều nước khác chấp nhận. Từ năm 2024, SAT thi hoàn toàn trên máy: bạn làm bài trên laptop hoặc máy tính bảng bằng ứng dụng Bluebook. Tin vui cho học sinh học Toán ở Việt Nam là kiến thức hiếm khi vượt quá lớp 10. Cái mới là ngôn ngữ, tốc độ và cách đặt câu hỏi. Vậy nên trước hết, ta xem chính xác điều gì đang chờ bạn.
 
+Thử đọc một câu SAT Math bằng tiếng Anh. Khoanh cụm từ cho biết đề hỏi gì rồi diễn đạt lại bằng tiếng Việt. Nếu đã biết phép tính, bạn có thể tập trung ôn phần đọc đề.
+
 ## Cấu trúc phần Toán
 
 | Đặc điểm | SAT Math thi trên máy |

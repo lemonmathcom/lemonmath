@@ -88,8 +88,8 @@ So the third number is $8$.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to divide.** Wrong: the mean of $6$, $8$, $10$ is $24$. Why it is wrong: $24$ is only the sum, and we still have to share it equally. Right: $24\div3=8$.
-- **Dividing by the wrong number.** Wrong: $(4+6+8)\div2=9$. Why it is wrong: there are $3$ numbers, so we divide by $3$. Right: $18\div3=6$.
+- **Forgetting to divide.** **Incorrect** the mean of $6$, $8$, $10$ is $24$. **Why?** $24$ is only the sum, and we still have to share it equally. **Correction** $24\div3=8$.
+- **Dividing by the wrong number.** **Incorrect** $(4+6+8)\div2=9$. **Why?** There are $3$ numbers, so we divide by $3$. **Correction** $18\div3=6$.
 - **No unit in a word problem.** Wrong: "Answer: $7$". Right: "Answer: $7$ trees".
 :::
 
@@ -116,7 +116,7 @@ Back to Nam, Lan and Ha: put the marbles together, share them out, and you know 
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to get started. Try it yourself first, and open the solution only when you are stuck. A mistake is not a problem: that is when you learn the most.
+**A question to start with.** How many equal shares should you split the total into?
 
 :::exercise
 Find the mean of $5$, $7$ and $9$.

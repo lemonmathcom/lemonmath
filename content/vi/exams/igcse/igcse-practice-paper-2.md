@@ -11,6 +11,8 @@ Không gì chuẩn bị cho kì thi tốt bằng chính việc ngồi làm một
 
 **Hướng dẫn.** Làm tất cả các câu. Trình bày đầy đủ cách làm: trong bài không máy tính, phần lớn điểm nằm ở các bước. Ghi đáp số ở dạng chính xác khi có thể (phân số, căn thức, $\pi$), trừ khi đề yêu cầu khác. Mỗi câu có một gợi ý ngắn bên dưới: hãy che đi trừ khi bị bí, và chỉ mở lời giải khi đã làm xong.
 
+Cất máy tính và chừa lề giấy cho các phép tính nháp. Khi chữa bài, thử kiểm tra một phép chia bằng phép nhân ngược lại.
+
 :::exercise [3 marks]
 (a) Viết $0{,}000507$ dưới dạng kí hiệu khoa học. [1 mark]
 (b) Tính $(6\times10^5)\times(4\times10^{-2})$, ghi kết quả dưới dạng kí hiệu khoa học. [2 marks]

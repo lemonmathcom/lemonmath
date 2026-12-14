@@ -193,10 +193,10 @@ Vậy hàng rào dài $60$ m và cần $20$ cọc.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Chỉ cần hai cạnh kề bằng nhau.** Sai: tứ giác có hai cạnh kề bằng nhau là hình thoi. Lí do sai: hình cánh diều có hai cặp cạnh kề bằng nhau nhưng bốn cạnh không bằng nhau. Đúng: cần bốn cạnh bằng nhau, hoặc hình bình hành có hai cạnh kề bằng nhau.
-- **Dấu hiệu đường chéo cho mọi tứ giác.** Sai: tứ giác có hai đường chéo vuông góc là hình thoi. Lí do sai: hình cánh diều có hai đường chéo vuông góc nhưng không phải hình thoi. Đúng: phải là hình bình hành có hai đường chéo vuông góc.
-- **Cho rằng hai đường chéo của hình thoi bằng nhau.** Sai: hai đường chéo của hình thoi bằng nhau. Lí do sai: hai đường chéo bằng nhau chỉ khi hình thoi có một góc vuông, tức là hình vuông. Đúng: hai đường chéo của hình thoi vuông góc và nói chung không bằng nhau.
-- **Nhầm hình thoi với hình vuông.** Sai: tứ giác có bốn cạnh bằng nhau là hình vuông. Lí do sai: hình thoi có bốn cạnh bằng nhau nhưng các góc không nhất thiết vuông. Đúng: hình vuông phải có bốn cạnh bằng nhau và bốn góc vuông.
+- **Chỉ cần hai cạnh kề bằng nhau.** **Dòng sai** tứ giác có hai cạnh kề bằng nhau là hình thoi. **Vì sao?** Hình cánh diều có hai cặp cạnh kề bằng nhau nhưng bốn cạnh không bằng nhau. **Sửa lại** Cần bốn cạnh bằng nhau, hoặc hình bình hành có hai cạnh kề bằng nhau.
+- **Dấu hiệu đường chéo cho mọi tứ giác.** **Dòng sai** tứ giác có hai đường chéo vuông góc là hình thoi. **Vì sao?** Hình cánh diều có hai đường chéo vuông góc nhưng không phải hình thoi. **Sửa lại** Phải là hình bình hành có hai đường chéo vuông góc.
+- **Cho rằng hai đường chéo của hình thoi bằng nhau.** **Dòng sai** hai đường chéo của hình thoi bằng nhau. **Vì sao?** Hai đường chéo bằng nhau chỉ khi hình thoi có một góc vuông, tức là hình vuông. **Sửa lại** Hai đường chéo của hình thoi vuông góc và nói chung không bằng nhau.
+- **Nhầm hình thoi với hình vuông.** **Dòng sai** tứ giác có bốn cạnh bằng nhau là hình vuông. **Vì sao?** Hình thoi có bốn cạnh bằng nhau nhưng các góc không nhất thiết vuông. **Sửa lại** Hình vuông phải có bốn cạnh bằng nhau và bốn góc vuông.
 :::
 
 **Kết nối.** Hình thoi dùng hình bình hành, tam giác cân và định lí Pythagore, còn hình vuông là hình vừa là hình chữ nhật vừa là hình thoi. Các hình này đều có hai đường chéo cắt nhau tại trung điểm, tính chất gắn với đường trung bình của tam giác ở bài sau.
@@ -225,7 +225,7 @@ Vậy hàng rào dài $60$ m và cần $20$ cọc.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Biết chu vi hình thoi, em chia cho mấy để tìm độ dài một cạnh?
 
 :::exercise
 Hình thoi $ABCD$ có chu vi $36$ cm và $\widehat{A}=110^\circ$. Tính cạnh $AB$ và các góc còn lại.

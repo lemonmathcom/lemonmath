@@ -183,10 +183,10 @@ Vậy $\widehat{BIC}=125^\circ$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhầm tỉ lệ $\dfrac13$ và $\dfrac23$.** Chỗ này nhiều bạn hay nhầm. Sai: $G$ là trọng tâm, $AM=18$ cm nên $AG=\dfrac13\cdot18=6$ cm. Lí do sai: $AG$ là đoạn dài hơn, tính từ đỉnh đến $G$. Đúng: $AG=\dfrac23\cdot18=12$ cm và $GM=6$ cm.
-- **Nhầm trọng tâm với điểm cách đều ba cạnh.** Sai: "Trọng tâm cách đều ba cạnh của tam giác". Lí do sai: điểm cách đều ba cạnh là giao của ba đường phân giác. Đúng: trọng tâm là giao của ba đường trung tuyến.
-- **Chia đôi cạnh với chia đôi góc.** Sai: đường trung tuyến chia đôi góc ở đỉnh. Lí do sai: trung tuyến chia đôi cạnh đối diện. Đúng: đường phân giác mới chia đôi góc.
-- **Quên bước lấy $180^\circ$.** Sai: $\widehat{BIC}=\dfrac{\widehat B}{2}+\dfrac{\widehat C}{2}$. Lí do sai: đó chỉ là tổng hai góc của tam giác $IBC$. Đúng: $\widehat{BIC}=180^\circ-\dfrac{\widehat B}{2}-\dfrac{\widehat C}{2}$.
+- **Nhầm tỉ lệ $\dfrac13$ và $\dfrac23$.** **Dòng sai** $G$ là trọng tâm, $AM=18$ cm nên $AG=\dfrac13\cdot18=6$ cm. **Vì sao?** $AG$ là đoạn dài hơn, tính từ đỉnh đến $G$. **Sửa lại** $AG=\dfrac23\cdot18=12$ cm và $GM=6$ cm.
+- **Nhầm trọng tâm với điểm cách đều ba cạnh.** **Dòng sai** "Trọng tâm cách đều ba cạnh của tam giác". **Vì sao?** Điểm cách đều ba cạnh là giao của ba đường phân giác. **Sửa lại** Trọng tâm là giao của ba đường trung tuyến.
+- **Chia đôi cạnh với chia đôi góc.** **Dòng sai** đường trung tuyến chia đôi góc ở đỉnh. **Vì sao?** Trung tuyến chia đôi cạnh đối diện. **Sửa lại** Đường phân giác mới chia đôi góc.
+- **Quên bước lấy $180^\circ$.** **Dòng sai** $\widehat{BIC}=\dfrac{\widehat B}{2}+\dfrac{\widehat C}{2}$. **Vì sao?** Đó chỉ là tổng hai góc của tam giác $IBC$. **Sửa lại** $\widehat{BIC}=180^\circ-\dfrac{\widehat B}{2}-\dfrac{\widehat C}{2}$.
 :::
 
 ## Thuật ngữ
@@ -213,7 +213,7 @@ Quay lại hai câu hỏi đầu bài: ngón tay của Hoa đặt ở trọng t�
 
 ## Luyện tập
 
-Mỗi bài có phần nhắc kiến thức và gợi ý các bước. Bạn cứ tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trọng tâm chia trung tuyến thành hai đoạn theo tỉ lệ nào?
 
 :::exercise
 Cho tam giác $ABC$ có trọng tâm $G$, trung tuyến $AM=15$ cm.

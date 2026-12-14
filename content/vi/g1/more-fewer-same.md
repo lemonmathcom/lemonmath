@@ -78,9 +78,9 @@ Vậy còn $1$ con chim chưa có tổ.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm đồ vật to với nhiều.** Chỗ này nhiều bạn hay nhầm. Sai: hộp to nên có nhiều bi hơn. Vì sao sai: hộp to chưa chắc có nhiều bi. Đúng: ghép hoặc đếm số bi.
-- **Ghép một đồ vật hai lần.** Sai: một cái cốc nhận hai cái thìa. Vì sao sai: ghép như vậy thì kết quả bị lệch. Đúng: mỗi cốc chỉ một thìa.
-- **Nhầm "nhiều hơn" với "ít hơn".** Sai: nhóm còn thừa là nhóm ít hơn. Vì sao sai: nhóm còn thừa có nhiều đồ vật hơn. Đúng: nhóm còn thừa là nhóm nhiều hơn.
+- **Nhầm đồ vật to với nhiều.** **Dòng sai** hộp to nên có nhiều bi hơn. **Vì sao?** Hộp to chưa chắc có nhiều bi. **Sửa lại** Ghép hoặc đếm số bi.
+- **Ghép một đồ vật hai lần.** **Dòng sai** một cái cốc nhận hai cái thìa. **Vì sao?** Ghép như vậy thì kết quả bị lệch. **Sửa lại** Mỗi cốc chỉ một thìa.
+- **Nhầm "nhiều hơn" với "ít hơn".** **Dòng sai** nhóm còn thừa là nhóm ít hơn. **Vì sao?** Nhóm còn thừa có nhiều đồ vật hơn. **Sửa lại** Nhóm còn thừa là nhóm nhiều hơn.
 :::
 
 ## Thuật ngữ
@@ -105,7 +105,7 @@ Quay lại câu hỏi đầu bài: còn thừa thìa, nên thìa nhiều hơn c�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và một gợi ý để em bắt đầu. Em thử tự làm trước, chưa ra thì xem gợi ý, rồi mới mở lời giải. Làm chậm một chút cũng không sao.
+**Gợi ý cho bài đầu.** Đặt mỗi cốc một thìa, em còn thừa gì?
 
 :::exercise
 Có $3$ cái cốc và $4$ cái thìa. Nhóm nào nhiều hơn?

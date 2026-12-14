@@ -176,10 +176,10 @@ So each bank is about $3.61$ m long (the two banks are equal) and about $361$ mÂ
 :::
 
 :::warning Common mistakes
-- **Thinking that equal legs make a trapezium isosceles.** Wrong: a trapezium with equal legs is an isosceles trapezium. Why it is wrong: a parallelogram (not a rectangle) has equal legs but its base angles are not equal. Right: use equal base angles at one base, or equal diagonals.
-- **Choosing the wrong pair of equal angles.** Wrong: in the isosceles trapezium $ABCD$ ($AB\parallel CD$), $\angle A=\angle D$. Why it is wrong: $\angle A$ and $\angle D$ are co-interior angles, so they add up to $180^\circ$. Right: $\angle A=\angle B$, $\angle C=\angle D$ and $\angle A+\angle D=180^\circ$.
-- **Taking the leg as the height.** Wrong: the height of an isosceles trapezium equals its leg. Why it is wrong: the height is perpendicular to the bases, while the leg slopes and so is longer. Right: draw the height and use Pythagoras' theorem.
-- **Using the diagonal test on any quadrilateral.** Wrong: a quadrilateral with equal diagonals is an isosceles trapezium. Why it is wrong: we use this test only when the quadrilateral is already a trapezium. Right: first check that two opposite sides are parallel.
+- **Thinking that equal legs make a trapezium isosceles.** **Incorrect** a trapezium with equal legs is an isosceles trapezium. **Why?** a parallelogram (not a rectangle) has equal legs but its base angles are not equal. **Correction** Use equal base angles at one base, or equal diagonals.
+- **Choosing the wrong pair of equal angles.** **Incorrect** in the isosceles trapezium $ABCD$ ($AB\parallel CD$), $\angle A=\angle D$. **Why?** $\angle A$ and $\angle D$ are co-interior angles, so they add up to $180^\circ$. **Correction** $\angle A=\angle B$, $\angle C=\angle D$ and $\angle A+\angle D=180^\circ$.
+- **Taking the leg as the height.** **Incorrect** the height of an isosceles trapezium equals its leg. **Why?** The height is perpendicular to the bases, while the leg slopes and so is longer. **Correction** Draw the height and use Pythagoras' theorem.
+- **Using the diagonal test on any quadrilateral.** **Incorrect** a quadrilateral with equal diagonals is an isosceles trapezium. **Why?** We use this test only when the quadrilateral is already a trapezium. **Correction** First check that two opposite sides are parallel.
 :::
 
 **Connections.** Isosceles trapeziums use isosceles triangles, congruent triangles and Pythagoras' theorem, which you already know. An isosceles trapezium also has an axis of symmetry: the line through the midpoints of the two bases. In the next lessons we study parallelograms, rectangles, rhombuses and squares, all quadrilaterals with pairs of opposite sides parallel.
@@ -208,7 +208,7 @@ So each bank is about $3.61$ m long (the two banks are equal) and about $361$ mÂ
 
 ## Practice
 
-Each exercise has the knowledge you need and the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which angles lie along the same leg between the parallel bases?
 
 :::exercise
 The trapezium $ABCD$ ($AB\parallel CD$) has $\angle A=120^\circ$ and $\angle B=100^\circ$. Find $\angle D$ and $\angle C$.

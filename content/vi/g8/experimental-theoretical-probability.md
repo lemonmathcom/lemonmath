@@ -112,10 +112,10 @@ Vậy không có lí do thuyết phục để cho rằng xúc xắc của Nam kh
 :::
 
 :::warning Những sai lầm thường gặp
-- **Cho rằng xác suất thực nghiệm phải bằng xác suất lí thuyết.** Sai: tung đồng xu $10$ lần thì phải ra đúng $5$ lần ngửa. Lí do sai: với số lần thử nhỏ, kết quả dao động; chỉ khi số lần thử lớn, xác suất thực nghiệm mới gần xác suất lí thuyết. Đúng: $7$ lần ngửa trong $10$ lần là hoàn toàn bình thường.
-- **Tin rằng kết quả trước ảnh hưởng lần sau.** Sai: sau $5$ lần liên tiếp ra mặt sấp thì lần sau nhiều khả năng ra mặt ngửa hơn. Lí do sai: các lần tung độc lập nhau, đồng xu không "nhớ" kết quả trước. Đúng: xác suất ra mặt ngửa vẫn là $\dfrac12$.
-- **Chia cho số lần không xảy ra.** Sai: $8$ sản phẩm lỗi trong $400$ sản phẩm cho xác suất thực nghiệm $\dfrac{8}{392}$. Lí do sai: mẫu số phải là tổng số lần thử. Đúng: $\dfrac{8}{400}=2\%$.
-- **Coi dự đoán là kết quả chính xác.** Sai: "lô $15\,000$ sản phẩm chắc chắn có đúng $300$ sản phẩm lỗi". Lí do sai: số lỗi thực tế dao động quanh giá trị đó. Đúng: có khoảng $300$ sản phẩm lỗi.
+- **Cho rằng xác suất thực nghiệm phải bằng xác suất lí thuyết.** **Dòng sai** tung đồng xu $10$ lần thì phải ra đúng $5$ lần ngửa. **Vì sao?** Với số lần thử nhỏ, kết quả dao động; chỉ khi số lần thử lớn, xác suất thực nghiệm mới gần xác suất lí thuyết. **Sửa lại** $7$ lần ngửa trong $10$ lần là hoàn toàn bình thường.
+- **Tin rằng kết quả trước ảnh hưởng lần sau.** **Dòng sai** sau $5$ lần liên tiếp ra mặt sấp thì lần sau nhiều khả năng ra mặt ngửa hơn. **Vì sao?** Các lần tung độc lập nhau, đồng xu không "nhớ" kết quả trước. **Sửa lại** Xác suất ra mặt ngửa vẫn là $\dfrac12$.
+- **Chia cho số lần không xảy ra.** **Dòng sai** $8$ sản phẩm lỗi trong $400$ sản phẩm cho xác suất thực nghiệm $\dfrac{8}{392}$. **Vì sao?** Mẫu số phải là tổng số lần thử. **Sửa lại** $\dfrac{8}{400}=2\%$.
+- **Coi dự đoán là kết quả chính xác.** **Dòng sai** "lô $15\,000$ sản phẩm chắc chắn có đúng $300$ sản phẩm lỗi". **Vì sao?** Số lỗi thực tế dao động quanh giá trị đó. **Sửa lại** Có khoảng $300$ sản phẩm lỗi.
 :::
 
 **Kết nối.** Bài này dựa trên cách tính xác suất bằng tỉ số ở bài [kết quả có thể và kết quả thuận lợi](lesson:possible-favourable-outcomes), cộng với tỉ số phần trăm và bảng thống kê ở các bài về dữ liệu. Ý tưởng "số lần thử càng nhiều thì tần suất càng ổn định" là nền tảng của thống kê và được dùng trong kiểm tra chất lượng, dự báo thời tiết và khảo sát.
@@ -143,7 +143,7 @@ Vậy không có lí do thuyết phục để cho rằng xúc xắc của Nam kh
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mẫu số của tần suất thực nghiệm đếm những lượt nào?
 
 :::exercise
 Tung một đồng xu $50$ lần, được $27$ lần ngửa. Tính xác suất thực nghiệm của mặt ngửa, của mặt sấp và so sánh với $50\%$.

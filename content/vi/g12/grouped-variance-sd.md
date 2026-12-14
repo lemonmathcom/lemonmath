@@ -133,7 +133,7 @@ Vậy ghép nhóm độ rộng $10$ cho $s\approx11{,}08$, độ rộng $5$ cho 
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên nhân với tần số.** Sai: với máy A, $s^2=\dfrac{64+16+0+16+64}{5}=32$. Vì sao sai: mỗi giá trị đại diện thay cho $n_i$ túi chứ không phải một túi. Đúng: $s^2=\dfrac{512}{50}=10{,}24$.
+- **Quên nhân với tần số.** **Dòng sai** với máy A, $s^2=\dfrac{64+16+0+16+64}{5}=32$. **Vì sao?** Mỗi giá trị đại diện thay cho $n_i$ túi chứ không phải một túi. **Sửa lại** $s^2=\dfrac{512}{50}=10{,}24$.
 - **Dùng đầu mút nhóm thay cho trung điểm.** Sai: lấy $x_1=4$ cho nhóm $[4; 5)$. Đúng: $x_1=\dfrac{4+5}{2}=4{,}5$.
 - **Trừ $\bar{x}$ thay cho $\bar{x}^2$.** Sai: $s^2=48{,}05-6{,}85=41{,}2$. Đúng: $s^2=48{,}05-6{,}85^2=1{,}1275$.
 - **Làm tròn $\bar{x}$ quá sớm.** Sai: lấy $\bar{x}\approx6{,}9$ rồi tính $48{,}05-6{,}9^2=0{,}44$, sai gần một nửa. Đúng: giữ $\bar{x}=6{,}85$ chính xác, chỉ làm tròn ở kết quả cuối.
@@ -164,7 +164,7 @@ Quay lại câu hỏi đầu bài: máy nào có độ lệch chuẩn nhỏ hơn
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải. Làm sai một lần cũng không sao, vì chính chỗ sai cho ta biết cần xem lại điều gì.
+**Gợi ý cho bài đầu.** Bảng ghi thời gian theo đơn vị nào?
 
 :::exercise
 Thời gian dùng điện thoại mỗi ngày (giờ) của $20$ học sinh được cho trong bảng. Tính $s^2$ và $s$ bằng công thức định nghĩa.

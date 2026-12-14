@@ -126,9 +126,9 @@ $$2\,000-1\,328=672\ \text{(kg)}.$$
 **Kết nối.** Hai tính chất này giúp em tính nhanh và kiểm tra kết quả. Ở các bài sau, em sẽ gặp các tính chất tương tự của phép nhân.
 
 :::warning Những lỗi em hay gặp
-- **Dùng tính chất giao hoán cho phép trừ.** Sai: $8-3=3-8$. Vì sao sai: phép trừ không có tính chất giao hoán; $8-3=5$ còn $3-8$ không thực hiện được trong các số tự nhiên. Đúng: chỉ đổi chỗ các số hạng trong phép cộng.
-- **Bỏ sót một số hạng khi nhóm.** Sai: $38+47+62=(38+62)=100$. Vì sao sai: em quên cộng số hạng $47$. Đúng: $38+47+62=(38+62)+47=147$.
-- **Nhầm tổng tròn.** Sai: $38+62=90$. Vì sao sai: em cộng hàng đơn vị $8+2=10$ mà quên nhớ $1$. Đúng: $38+62=100$.
+- **Dùng tính chất giao hoán cho phép trừ.** **Dòng sai** $8-3=3-8$. **Vì sao?** Phép trừ không có tính chất giao hoán; $8-3=5$ còn $3-8$ không thực hiện được trong các số tự nhiên. **Sửa lại** Chỉ đổi chỗ các số hạng trong phép cộng.
+- **Bỏ sót một số hạng khi nhóm.** **Dòng sai** $38+47+62=(38+62)=100$. **Vì sao?** Em quên cộng số hạng $47$. **Sửa lại** $38+47+62=(38+62)+47=147$.
+- **Nhầm tổng tròn.** **Dòng sai** $38+62=90$. **Vì sao?** Em cộng hàng đơn vị $8+2=10$ mà quên nhớ $1$. **Sửa lại** $38+62=100$.
 :::
 
 ## Thuật ngữ
@@ -155,7 +155,7 @@ $$2\,000-1\,328=672\ \text{(kg)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai vế có sẵn những số hạng nào giống nhau?
 
 :::exercise
 Điền số thích hợp vào chỗ chấm: $245+138=138+\ \ldots$

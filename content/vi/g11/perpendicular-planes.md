@@ -233,10 +233,10 @@ Vậy góc giữa $(SBC)$ và $(ABCD)$ xấp xỉ $41{,}4^\circ$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Lấy hai đường thẳng tuỳ ý.** Sai: góc giữa hai mặt phẳng bằng góc giữa hai đường thẳng bất kì, mỗi đường nằm trong một mặt phẳng. Lí do sai: hai đường thẳng đó có thể không vuông góc với giao tuyến. Đúng: lấy hai đường thẳng cùng vuông góc với giao tuyến tại một điểm.
-- **Quên đổi góc tù.** Sai: góc phẳng nhị diện là $120^\circ$ nên góc giữa hai mặt phẳng là $120^\circ$. Lí do sai: góc giữa hai mặt phẳng không vượt quá $90^\circ$. Đúng: $180^\circ-120^\circ=60^\circ$.
-- **Cho rằng mọi đường thẳng trong $(\alpha)$ đều vuông góc với $(\beta)$.** Sai: $(\alpha)\perp(\beta)$ nên mọi đường thẳng của $(\alpha)$ vuông góc với $(\beta)$. Lí do sai: chỉ những đường thẳng vuông góc với giao tuyến mới vuông góc với $(\beta)$. Đúng: $a\subset(\alpha)$ và $a\perp d$.
-- **Thiếu điều kiện vuông góc với giao tuyến.** Sai: $(SAB)\perp(ABCD)$ nên $SA\perp(ABCD)$ với mọi tam giác $SAB$. Lí do sai: phải có $SA\perp AB$ (vuông góc với giao tuyến) mới suy ra được. Đúng: kiểm tra $SA\perp AB$ rồi mới kết luận.
+- **Lấy hai đường thẳng tuỳ ý.** **Dòng sai** góc giữa hai mặt phẳng bằng góc giữa hai đường thẳng bất kì, mỗi đường nằm trong một mặt phẳng. **Vì sao?** Hai đường thẳng đó có thể không vuông góc với giao tuyến. **Sửa lại** Lấy hai đường thẳng cùng vuông góc với giao tuyến tại một điểm.
+- **Quên đổi góc tù.** **Dòng sai** góc phẳng nhị diện là $120^\circ$ nên góc giữa hai mặt phẳng là $120^\circ$. **Vì sao?** Góc giữa hai mặt phẳng không vượt quá $90^\circ$. **Sửa lại** $180^\circ-120^\circ=60^\circ$.
+- **Cho rằng mọi đường thẳng trong $(\alpha)$ đều vuông góc với $(\beta)$.** **Dòng sai** $(\alpha)\perp(\beta)$ nên mọi đường thẳng của $(\alpha)$ vuông góc với $(\beta)$. **Vì sao?** Chỉ những đường thẳng vuông góc với giao tuyến mới vuông góc với $(\beta)$. **Sửa lại** $a\subset(\alpha)$ và $a\perp d$.
+- **Thiếu điều kiện vuông góc với giao tuyến.** **Dòng sai** $(SAB)\perp(ABCD)$ nên $SA\perp(ABCD)$ với mọi tam giác $SAB$. **Vì sao?** Phải có $SA\perp AB$ (vuông góc với giao tuyến) mới suy ra được. **Sửa lại** Kiểm tra $SA\perp AB$ rồi mới kết luận.
 
 Lỗi đầu tiên và lỗi cuối cùng là hai chỗ nhiều bạn hay nhầm nhất. Mỗi lần dùng một đường thẳng, bạn kiểm tra xem nó có vuông góc với giao tuyến không.
 :::
@@ -270,7 +270,7 @@ Quay lại chiếc laptop: hai đoạn thẳng ta đo đều vuông góc với b
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Hai mặt phẳng có chung đường thẳng nào?
 
 :::exercise
 Hai mặt phẳng $(\alpha)$ và $(\beta)$ cắt nhau theo đường thẳng $d$. Một góc nhị diện tạo bởi chúng có góc phẳng $135^\circ$. Tính góc giữa $(\alpha)$ và $(\beta)$.

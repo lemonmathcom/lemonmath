@@ -142,6 +142,8 @@ Type the original expression as a `y=` line and each option as another `y=` line
 
 ## Similar exercises
 
+**A question to start with.** Which factors does the outer power apply to?
+
 :::exercise Multiple choice
 Which expression is equivalent to $\dfrac{(3a^2b)^3}{9ab^2}$, where $a$ and $b$ are nonzero?
 A. $a^5b$

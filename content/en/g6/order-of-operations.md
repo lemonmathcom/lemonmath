@@ -79,10 +79,10 @@ Suppose Lan buys $4$ boxes of biscuits at $25$ thousand dong a box and $3$ boxes
 :::
 
 :::warning Mistakes to avoid
-- **Adding before multiplying.** Wrong: $12+3\times7=15\times7=105$. Why it is wrong: multiplication must be done before addition. Right: $12+21=33$.
-- **Not going from left to right.** Wrong: $48-12+8=48-20=28$. Why it is wrong: addition and subtraction are at the same level, so we go from left to right. Right: $36+8=44$.
-- **Mishandling a power.** Wrong: $2\times3^2=6^2=36$. Why it is wrong: the power applies only to the $3$, and is done first. Right: $2\times9=18$.
-- **Ignoring brackets.** Wrong: $20-(6+4)=20-6+4=18$. Why it is wrong: we must work out the brackets first. Right: $20-10=10$.
+- **Adding before multiplying.** **Incorrect** $12+3\times7=15\times7=105$. **Why?** Multiplication must be done before addition. **Correction** $12+21=33$.
+- **Not going from left to right.** **Incorrect** $48-12+8=48-20=28$. **Why?** Addition and subtraction are at the same level, so we go from left to right. **Correction** $36+8=44$.
+- **Mishandling a power.** **Incorrect** $2\times3^2=6^2=36$. **Why?** The power applies only to the $3$, and is done first. **Correction** $2\times9=18$.
+- **Ignoring brackets.** **Incorrect** $20-(6+4)=20-6+4=18$. **Why?** We must work out the brackets first. **Correction** $20-10=10$.
 :::
 
 ## Key terms
@@ -108,7 +108,7 @@ Suppose Lan buys $4$ boxes of biscuits at $25$ thousand dong a box and $3$ boxes
 
 ## Practice
 
-Try each one yourself first, then open the solution.
+**A question to start with.** With just addition and subtraction, which end do you start from?
 
 :::exercise
 **Question 1.** Calculate: a) $60-25+15$; b) $72\div8\times3$.

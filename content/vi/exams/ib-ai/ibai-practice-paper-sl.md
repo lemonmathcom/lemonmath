@@ -9,6 +9,8 @@ Cách tập dượt tốt nhất cho một kì thi là làm một đề thi. Hã
 
 **Hướng dẫn.** Làm tất cả các câu. Trình bày lời giải, kể cả phương trình bạn giải hoặc các giá trị bạn nhập vào GDC: đáp số đúng mà không có lời giải có thể không được trọn điểm. Ghi kết quả với ba chữ số có nghĩa, tiền ghi đến hai chữ số thập phân, trừ khi đề yêu cầu khác. Mỗi câu có một gợi ý ngắn bên dưới: hãy che đi trừ khi bị bí, và chỉ mở lời giải khi đã làm xong.
 
+Trước khi bấm máy, thử ước lượng kết quả. Khi chữa, tìm một câu mà số trên màn hình khác xa dự đoán rồi kiểm tra lại dữ liệu nhập và đơn vị.
+
 :::exercise [7 marks]
 Tốc độ ánh sáng là $299.792.458$ m/s, và khoảng cách trung bình từ Mặt Trời đến Trái Đất là $1{,}496\times10^{11}$ m.
 

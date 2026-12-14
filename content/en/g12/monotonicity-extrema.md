@@ -227,10 +227,10 @@ So the drone climbs during the first $2$ minutes and during the last minute (fro
 :::
 
 :::warning Common mistakes
-- **Joining two intervals with a union.** Wrong: "$y=\dfrac{x+2}{x-1}$ is decreasing on $(-\infty, 1)\cup(1, +\infty)$". Why it is wrong: $y(0)=-2<y(2)=4$ although $0<2$. Right: the function is decreasing on **each** interval $(-\infty, 1)$ and $(1, +\infty)$.
-- **Thinking $f'(x_0)=0$ means an extremum.** Wrong: "$y=x^3-3x^2+3x+5$ has $y'(1)=0$, so it has an extremum at $x=1$". Why it is wrong: $y'=3(x-1)^2$ does not change sign at $x=1$. Right: the function has no extremum.
-- **Mixing up the point and the value.** Wrong: "the local maximum point of $y=x^4-2x^2+3$ is $3$". Why it is wrong: the local maximum point is a value of $x$. Right: local maximum point $x=0$, local maximum value $y_{\text{max}}=3$, turning point of the graph $(0, 3)$.
-- **Forgetting the domain.** Wrong: drawing the table of variations of $y=\dfrac{x^2+3}{x-1}$ without $x=1$. Why it is wrong: the sign of $y'$ may change at $x=1$, and the function is undefined there. Right: always write the excluded points in the table.
+- **Joining two intervals with a union.** **Incorrect** "$y=\dfrac{x+2}{x-1}$ is decreasing on $(-\infty, 1)\cup(1, +\infty)$". **Why?** $y(0)=-2<y(2)=4$ although $0<2$. **Correction** The function is decreasing on **each** interval $(-\infty, 1)$ and $(1, +\infty)$.
+- **Thinking $f'(x_0)=0$ means an extremum.** **Incorrect** "$y=x^3-3x^2+3x+5$ has $y'(1)=0$, so it has an extremum at $x=1$". **Why?** $y'=3(x-1)^2$ does not change sign at $x=1$. **Correction** The function has no extremum.
+- **Mixing up the point and the value.** **Incorrect** "the local maximum point of $y=x^4-2x^2+3$ is $3$". **Why?** The local maximum point is a value of $x$. **Correction** Local maximum point $x=0$, local maximum value $y_{\text{max}}=3$, turning point of the graph $(0, 3)$.
+- **Forgetting the domain.** **Incorrect** drawing the table of variations of $y=\dfrac{x^2+3}{x-1}$ without $x=1$. **Why?** The sign of $y'$ may change at $x=1$, and the function is undefined there. **Correction** Always write the excluded points in the table.
 The first two are where most people slip, so do not worry if you do too. Before you conclude, check the domain and the sign of the derivative.
 :::
 
@@ -260,7 +260,7 @@ Back to the drone: the sign of the derivative alone told us where it climbs, whe
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself before you open the solution. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Where is the derivative zero?
 
 :::exercise
 Find the intervals on which $y=-x^3+3x^2+1$ is increasing or decreasing.

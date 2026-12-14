@@ -99,9 +99,9 @@ So the missing number is $8$.
 :::
 
 :::warning Mistakes to watch out for
-- **Missing one when counting.** Wrong: there are $8$ chairs but you count "one, ..., six, eight". Why it is wrong: you forgot seven. Right: count "..., six, seven, eight" and get $8$ chairs.
-- **Writing $10$ backwards.** Wrong: writing $01$. Why it is wrong: the digit $1$ must come first. Right: write $10$.
-- **Mixing up the number after and the number before.** Wrong: the number after $8$ is $7$. Why it is wrong: $7$ comes before $8$. Right: the number after $8$ is $9$.
+- **Missing one when counting.** **Incorrect** there are $8$ chairs but you count "one, ..., six, eight". **Why?** You forgot seven. **Correction** Count "..., six, seven, eight" and get $8$ chairs.
+- **Writing $10$ backwards.** **Incorrect** writing $01$. **Why?** The digit $1$ must come first. **Correction** Write $10$.
+- **Mixing up the number after and the number before.** **Incorrect** the number after $8$ is $7$. **Why?** $7$ comes before $8$. **Correction** The number after $8$ is $9$.
 Many children slip up here, especially when they hurry. Count slowly and say each number aloud, and you will make fewer mistakes.
 :::
 
@@ -128,7 +128,7 @@ Mai knows she counted right because she touched each marble once and stopped at 
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to start you off. Try it yourself first, then open the solution. If the answer does not come at once, do not worry. Count it one step at a time.
+**A question to start with.** Which digit do you write for the last apple you count?
 
 :::exercise
 There are seven apples on a plate. Write the number of apples.

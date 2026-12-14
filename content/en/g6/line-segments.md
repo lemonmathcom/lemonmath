@@ -161,10 +161,10 @@ So the health centre is $0.3$ km, that is, $300$ m, from village $B$.
 :::
 
 :::warning Common mistakes
-- **Adding lengths before knowing which point is between.** Wrong: $AB=5$ cm, $BC=3$ cm, so $AC=8$ cm. Why it is wrong: that is only true if $B$ lies between $A$ and $C$; if $C$ lies between $A$ and $B$, then $AC=2$ cm. Right: decide which point is between first, then add or subtract (see the Challenge exercise).
-- **Thinking any point at equal distances from the ends is the midpoint.** Wrong: $MA=MB$, so $M$ is the midpoint of $AB$. Why it is wrong: $M$ must also lie between $A$ and $B$. Right: a midpoint must satisfy both conditions.
-- **Comparing before changing units.** Wrong: $EF=40$ mm is longer than $CD=4.5$ cm because $40>4.5$. Why it is wrong: millimetres and centimetres are different units. Right: $40$ mm $=4$ cm $<4.5$ cm.
-- **Mixing up a segment and a line.** Wrong: "segment $AB$ goes on for ever in both directions". Why it is wrong: that is line $AB$. Right: segment $AB$ is just $A$, $B$ and the points between them.
+- **Adding lengths before knowing which point is between.** **Incorrect** $AB=5$ cm, $BC=3$ cm, so $AC=8$ cm. **Why?** That is only true if $B$ lies between $A$ and $C$; if $C$ lies between $A$ and $B$, then $AC=2$ cm. **Correction** Decide which point is between first, then add or subtract (see the Challenge exercise).
+- **Thinking any point at equal distances from the ends is the midpoint.** **Incorrect** $MA=MB$, so $M$ is the midpoint of $AB$. **Why?** $M$ must also lie between $A$ and $B$. **Correction** a midpoint must satisfy both conditions.
+- **Comparing before changing units.** **Incorrect** $EF=40$ mm is longer than $CD=4.5$ cm because $40>4.5$. **Why?** Millimetres and centimetres are different units. **Correction** $40$ mm $=4$ cm $<4.5$ cm.
+- **Mixing up a segment and a line.** **Incorrect** "segment $AB$ goes on for ever in both directions". **Why?** That is line $AB$. **Correction** Segment $AB$ is just $A$, $B$ and the points between them.
 :::
 
 ## Key terms
@@ -191,7 +191,7 @@ Minh's folded string finds the midpoint because the fold splits the string into 
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which points lie between the two outermost points on the line?
 
 :::exercise
 Four points $A$, $B$, $C$, $D$ are collinear, in that order. How many segments have two of these points as endpoints? Name them.

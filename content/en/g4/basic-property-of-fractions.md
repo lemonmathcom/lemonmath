@@ -121,7 +121,7 @@ Back to the cake: one half and two quarters are two names for the same share, so
 
 ## Practice
 
-Every exercise has the key idea and a hint to get you started. Have a go on your own first, use the hint if you get stuck, and open the solution last to check.
+**A question to start with.** How must you change both parts to keep the fraction equivalent?
 
 :::exercise
 Find the missing number: $\dfrac{1}{3}=\dfrac{?}{6}$.

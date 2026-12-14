@@ -140,8 +140,8 @@ So $IA\cdot IB=IC\cdot ID$.
 :::
 
 :::warning Common mistakes
-- **Taking the inscribed angle equal to the angle at the centre.** Wrong: "$\angle AOB=110^\circ$, so $\angle ACB=110^\circ$". Why it is wrong: an inscribed angle is only **half** the arc it subtends. Right: $\angle ACB=55^\circ$.
-- **Choosing the wrong arc.** Wrong: "$\angle AOB=110^\circ$ and $D$ is on the minor arc $AB$, so $\angle ADB=55^\circ$". Why it is wrong: $\angle ADB$ subtends the **major** arc $AB$ (the arc not containing $D$), which measures $250^\circ$. Right: $\angle ADB=125^\circ$.
+- **Taking the inscribed angle equal to the angle at the centre.** **Incorrect** "$\angle AOB=110^\circ$, so $\angle ACB=110^\circ$". **Why?** An inscribed angle is only **half** the arc it subtends. **Correction** $\angle ACB=55^\circ$.
+- **Choosing the wrong arc.** **Incorrect** "$\angle AOB=110^\circ$ and $D$ is on the minor arc $AB$, so $\angle ADB=55^\circ$". **Why?** $\angle ADB$ subtends the **major** arc $AB$ (the arc not containing $D$), which measures $250^\circ$. **Correction** $\angle ADB=125^\circ$.
 
 The second one is where many people slip. Before you calculate, shade the arc that lies inside the angle: that is the arc it subtends.
 :::
@@ -172,7 +172,7 @@ Back to the football pitch: all the positions that see the two posts at the same
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which arc does the inscribed angle intercept?
 
 :::exercise
 The points $A$, $B$, $C$, $D$ lie on the circle $(O)$ with $\angle AOB=130^\circ$; $C$ is on the major arc $AB$ and $D$ is on the minor arc $AB$.

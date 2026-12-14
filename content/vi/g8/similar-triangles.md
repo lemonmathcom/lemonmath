@@ -148,9 +148,9 @@ Vậy khoảng cách thực là $2$ km, $3$ km, $4$ km và chu vi là $9$ km.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Viết sai thứ tự các đỉnh.** Sai: từ $\triangle ABC\sim\triangle MNP$ suy ra $\dfrac{AB}{NM}=\dfrac{BC}{MP}$. Lí do sai: thứ tự đỉnh cho biết $A\leftrightarrow M$, $B\leftrightarrow N$, $C\leftrightarrow P$, nên $AB$ ứng với $MN$ và $BC$ ứng với $NP$. Đúng: $\dfrac{AB}{MN}=\dfrac{BC}{NP}=\dfrac{CA}{PM}$.
-- **Lấy ngược tỉ số đồng dạng.** Sai: $\triangle A'B'C'\sim\triangle ABC$ với $A'B'=8$, $AB=4$ có $k=\dfrac{AB}{A'B'}=\dfrac12$. Lí do sai: tỉ số đồng dạng của $\triangle A'B'C'$ so với $\triangle ABC$ là $\dfrac{A'B'}{AB}$. Đúng: $k=\dfrac84=2$.
-- **Ghép nhầm cạnh tương ứng.** Sai: khi $MN\parallel BC$, viết $\dfrac{MN}{AB}=\dfrac{AM}{AC}$. Lí do sai: $MN$ nằm đối diện góc $A$ nên ứng với $BC$, không phải $AB$. Đúng: $\dfrac{MN}{BC}=\dfrac{AM}{AB}$.
+- **Viết sai thứ tự các đỉnh.** **Dòng sai** từ $\triangle ABC\sim\triangle MNP$ suy ra $\dfrac{AB}{NM}=\dfrac{BC}{MP}$. **Vì sao?** Thứ tự đỉnh cho biết $A\leftrightarrow M$, $B\leftrightarrow N$, $C\leftrightarrow P$, nên $AB$ ứng với $MN$ và $BC$ ứng với $NP$. **Sửa lại** $\dfrac{AB}{MN}=\dfrac{BC}{NP}=\dfrac{CA}{PM}$.
+- **Lấy ngược tỉ số đồng dạng.** **Dòng sai** $\triangle A'B'C'\sim\triangle ABC$ với $A'B'=8$, $AB=4$ có $k=\dfrac{AB}{A'B'}=\dfrac12$. **Vì sao?** Tỉ số đồng dạng của $\triangle A'B'C'$ so với $\triangle ABC$ là $\dfrac{A'B'}{AB}$. **Sửa lại** $k=\dfrac84=2$.
+- **Ghép nhầm cạnh tương ứng.** **Dòng sai** khi $MN\parallel BC$, viết $\dfrac{MN}{AB}=\dfrac{AM}{AC}$. **Vì sao?** $MN$ nằm đối diện góc $A$ nên ứng với $BC$, không phải $AB$. **Sửa lại** $\dfrac{MN}{BC}=\dfrac{AM}{AB}$.
 :::
 
 **Kết nối.** Bài này dựa vào định lí Thalès (đường thẳng song song cắt hai cạnh của tam giác) và các tính chất của góc đồng vị. Bài tiếp theo, [ba trường hợp đồng dạng của hai tam giác](lesson:triangle-similarity-conditions), cho các cách nhanh hơn để chứng tỏ hai tam giác đồng dạng mà không cần kiểm tra cả sáu điều kiện trong định nghĩa.
@@ -178,7 +178,7 @@ Vậy khoảng cách thực là $2$ km, $3$ km, $4$ km và chu vi là $9$ km.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Thứ tự viết hai tam giác cho biết những đỉnh nào tương ứng?
 
 :::exercise
 Cho $\triangle DEF\sim\triangle ABC$ theo tỉ số $k=3$ với $AB=2$, $BC=4$, $CA=5$. Tính $DE$, $EF$, $FD$.

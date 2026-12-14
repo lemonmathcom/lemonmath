@@ -94,9 +94,9 @@ Here is a list of data: $6, 9, 4, 9, 7$. How many values are there? Which value 
 :::
 
 :::warning Mistakes to watch out for
-- **Leaving out repeats.** Wrong: the list $6, 9, 4, 9, 7$ has $4$ numbers. Why it is wrong: each child or measurement gives one number, and $9$ appears twice so we count it twice. Right: $5$ numbers.
-- **Mixing up the greatest with the most common.** Wrong: in $3, 8, 3, 5$ the most common value is $8$. Why it is wrong: $8$ is only the greatest, and $3$ appears twice. Right: the number $3$.
-- **Losing repeats when putting in order.** Wrong: writing $7, 3, 9, 3$ as $3, 7, 9$. Why it is wrong: the new list is missing one $3$. Right: $3, 3, 7, 9$.
+- **Leaving out repeats.** **Incorrect** the list $6, 9, 4, 9, 7$ has $4$ numbers. **Why?** Each child or measurement gives one number, and $9$ appears twice so we count it twice. **Correction** $5$ numbers.
+- **Mixing up the greatest with the most common.** **Incorrect** in $3, 8, 3, 5$ the most common value is $8$. **Why?** $8$ is only the greatest, and $3$ appears twice. **Correction** The number $3$.
+- **Losing repeats when putting in order.** **Incorrect** writing $7, 3, 9, 3$ as $3, 7, 9$. **Why?** The new list is missing one $3$. **Correction** $3, 3, 7, 9$.
 
 Many children slip on these three. Counting slowly, one number at a time, avoids them.
 :::
@@ -125,7 +125,7 @@ Back to the opening question: six children give six numbers. Ha read the most, a
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution. Getting one wrong is fine, because a mistake usually shows you exactly what to remember.
+**A question to start with.** How many entries are in the list?
 
 :::exercise
 Here is a list of data: $4, 8, 6, 9, 5$. How many numbers are there? Which is the greatest and which is the least?

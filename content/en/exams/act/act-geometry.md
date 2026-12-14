@@ -148,6 +148,8 @@ A quick sketch and a check of the units catch most of these.
 
 ## Similar exercises
 
+**A question to start with.** Where is the missing side in relation to the right angle?
+
 :::exercise
 A right triangle has legs of lengths $8$ and $15$. Find the length of the hypotenuse.
 

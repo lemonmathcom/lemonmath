@@ -118,6 +118,8 @@ Một hình vẽ phác vẫn đáng vài giây bỏ ra. Nó không cần chính 
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Đi từ điểm thứ nhất sang điểm thứ hai, tung độ tăng hay giảm?
+
 :::exercise
 Tìm hệ số góc của đường thẳng đi qua $(-2;\ 5)$ và $(4;\ -1)$.
 

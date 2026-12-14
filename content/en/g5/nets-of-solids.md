@@ -43,7 +43,7 @@ segment d e
 segment i j
 :::
 
-Fold the six squares along the shared edges and you get a cube: the row makes the four side faces, and the squares above and below are the top and bottom.
+What happens when you fold the six squares along their shared edges? You get a cube where the row forms the four side faces and the other squares form the top and bottom.
 
 :::theorem Nets of some solids
 - **Cube:** $6$ equal squares.
@@ -144,9 +144,9 @@ So shape A is a net of a cube and shape B is not.
 :::
 
 :::warning Mistakes to watch out for
-- **Thinking that every arrangement of $6$ squares folds into a cube.** Wrong: six squares in two rows of three squares form a net. Why it is wrong: when folded, two squares lie on top of each other and a face is missing. Right: the cross shape with a row of four squares, one square above and one below.
-- **Using the diameter of the base as the length of the rectangle.** Wrong: with base radius $5$ cm, the length of the rectangle is $10$ cm. Why it is wrong: the long edge runs all the way round the base, so it equals the circumference of the base. Right: $2\times3.14\times5=31.4$ cm.
-- **Adding only three faces of a cuboid.** Wrong: a $5\times3\times2$ cuboid has total area of faces $15+10+6=31\ \text{cm}^2$. Why it is wrong: a cuboid has $6$ faces, with $2$ of each kind. Right: $2\times31=62\ \text{cm}^2$.
+- **Thinking that every arrangement of $6$ squares folds into a cube.** **Incorrect** six squares in two rows of three squares form a net. **Why?** When folded, two squares lie on top of each other and a face is missing. **Correction** The cross shape with a row of four squares, one square above and one below.
+- **Using the diameter of the base as the length of the rectangle.** **Incorrect** with base radius $5$ cm, the length of the rectangle is $10$ cm. **Why?** The long edge runs all the way round the base, so it equals the circumference of the base. **Correction** $2\times3.14\times5=31.4$ cm.
+- **Adding only three faces of a cuboid.** **Incorrect** a $5\times3\times2$ cuboid has total area of faces $15+10+6=31\ \text{cm}^2$. **Why?** a cuboid has $6$ faces, with $2$ of each kind. **Correction** $2\times31=62\ \text{cm}^2$.
 :::
 
 ## Key terms
@@ -174,7 +174,7 @@ So shape A is a net of a cube and shape B is not.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many square faces do you see in the net of a cube?
 
 :::exercise
 A cube has side $4$ cm. How many squares are in its net? What is the area of each square? Find the area of the whole net.

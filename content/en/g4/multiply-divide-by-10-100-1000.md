@@ -121,9 +121,9 @@ The number of sacks filled is $7\,000\div100=70$ (sacks).
 :::
 
 :::warning Mistakes to watch out for
-- **Adding too few zeros.** Wrong: $35\times100=350$. Why it is wrong: multiplying by $100$ adds two zeros, but $350$ has only one zero added. Right: $35\times100=3\,500$.
-- **Removing too many zeros.** Wrong: $4\,000\div100=4$. Why it is wrong: dividing by $100$ removes only two zeros, not all three. Right: $4\,000\div100=40$.
-- **Removing more zeros than the number has.** Wrong: $4\,250\div100=425$. Why it is wrong: $4\,250$ has only one zero at the end, so it divides exactly by $10$ only; two zeros cannot be removed. Right: $4\,250\div10=425$.
+- **Adding too few zeros.** **Incorrect** $35\times100=350$. **Why?** Multiplying by $100$ adds two zeros, but $350$ has only one zero added. **Correction** $35\times100=3\,500$.
+- **Removing too many zeros.** **Incorrect** $4\,000\div100=4$. **Why?** Dividing by $100$ removes only two zeros, not all three. **Correction** $4\,000\div100=40$.
+- **Removing more zeros than the number has.** **Incorrect** $4\,250\div100=425$. **Why?** $4\,250$ has only one zero at the end, so it divides exactly by $10$ only; two zeros cannot be removed. **Correction** $4\,250\div10=425$.
 :::
 
 ## Key terms
@@ -148,7 +148,7 @@ The number of sacks filled is $7\,000\div100=70$ (sacks).
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Where does each digit move when you multiply by ten?
 
 :::exercise
 Work out in your head: $36\times10$; $36\times100$; $36\times1\,000$.

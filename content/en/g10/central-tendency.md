@@ -183,7 +183,7 @@ Think back to the three students at the start: none of them was wrong, because e
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, and do not worry about mistakes; then open the solution and compare it with your own thinking.
+**A question to start with.** Which number divides the total when you find the mean?
 
 :::exercise
 a) Find the mean of $6, 8, 9, 10, 12$.

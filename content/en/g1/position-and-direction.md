@@ -110,9 +110,9 @@ So Mai stands in the middle.
 :::
 
 :::warning Mistakes to watch out for
-- **Mixing up left and right.** Wrong: the hand you write with is the left hand. Why it is wrong: most children write with the right hand. Right: remember the writing hand is the right hand, the other is the left.
-- **Mixing up in front of and behind.** Wrong: the child at the end of the line is in front. Why it is wrong: the child nearer the start is in front. Right: read the order from the start of the line.
-- **Mixing up the middle.** Wrong: the shape furthest to the left is in the middle. Why it is wrong: the middle one needs a shape on each side. Right: find the shape with one on its left and one on its right.
+- **Mixing up left and right.** **Incorrect** the hand you write with is the left hand. **Why?** Most children write with the right hand. **Correction** Remember the writing hand is the right hand, the other is the left.
+- **Mixing up in front of and behind.** **Incorrect** the child at the end of the line is in front. **Why?** The child nearer the start is in front. **Correction** Read the order from the start of the line.
+- **Mixing up the middle.** **Incorrect** the shape furthest to the left is in the middle. **Why?** The middle one needs a shape on each side. **Correction** Find the shape with one on its left and one on its right.
 Many children slip up here, especially with left and right. Do not worry. Read the order slowly and then answer.
 :::
 
@@ -139,7 +139,7 @@ Lan stands in front of Mai and Mai stands in front of Nam, so Mai is in the midd
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to start you off. Try it yourself first, then open the solution. If the answer does not come at once, do not worry. Look at one shape at a time.
+**A question to start with.** Which shape is in the middle of the row?
 
 :::exercise
 In the row (square, circle, triangle from left to right), which shape is on the right of the circle?

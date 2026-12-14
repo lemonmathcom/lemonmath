@@ -265,7 +265,7 @@ Back to the barrier from the start: at $150^\circ$ the tip is still $0.5$ m high
 
 ## Practice
 
-Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; with an obtuse angle, sketch the semicircle to find the sign before you calculate. Then open the solution and compare.
+**A question to start with.** What is the supplement of the given angle?
 
 :::exercise
 Use the supplementary rule to find $\sin150^\circ$, $\cos150^\circ$, $\tan150^\circ$, $\cot150^\circ$.

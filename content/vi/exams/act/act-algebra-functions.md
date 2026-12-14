@@ -150,6 +150,8 @@ Vậy sau $12$ giờ có $8000$ vi khuẩn, chọn đáp án **C**. Phương án
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Hệ số của ẩn có dấu gì?
+
 :::exercise
 Giải bất phương trình $5-2x>11$.
 

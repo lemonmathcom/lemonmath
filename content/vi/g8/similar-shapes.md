@@ -13,7 +13,7 @@ minutes: 20
 
 Một tấm ảnh $9\ \text{cm}\times12\ \text{cm}$ được phóng to thành hai bản: một bản $18\ \text{cm}\times24\ \text{cm}$ và một bản $18\ \text{cm}\times27\ \text{cm}$. Nhìn bằng mắt, bạn thấy bản thứ hai hơi "bị kéo dài".
 
-Làm sao biết chắc bản nào giữ nguyên hình dạng của ảnh gốc? Câu hỏi này xuất hiện ở khắp nơi: phóng ảnh, đọc bản đồ, làm mô hình, chiếu hình lên màn. Ta đã biết thế nào là hai tam giác đồng dạng; bài này mở rộng ý đó cho mọi hình.
+Làm sao biết chắc bản nào giữ nguyên hình dạng của ảnh gốc? Câu hỏi này xuất hiện ở khắp nơi như phóng ảnh, đọc bản đồ, làm mô hình và chiếu hình lên màn. Ta đã biết thế nào là hai tam giác đồng dạng. Bài này mở rộng ý đó cho mọi hình.
 
 ## Khám phá: góc bằng nhau là chưa đủ
 
@@ -162,9 +162,9 @@ Vậy bóng của tấm bìa là hình vuông cạnh $60$ cm.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Chỉ kiểm tra góc.** Sai: hai hình chữ nhật $3\times5$ và $6\times8$ đều có bốn góc vuông nên đồng dạng. Lí do sai: các cạnh không tỉ lệ ($\frac63=2$ còn $\frac85=1{,}6$). Đúng: phải kiểm tra cả góc và cạnh.
-- **Chỉ kiểm tra cạnh.** Sai: hình vuông cạnh $4$ và hình thoi cạnh $8$ có các cạnh tỉ lệ nên đồng dạng. Lí do sai: các góc của hình thoi không bằng $90^\circ$. Đúng: hai hình đồng dạng phải có các góc tương ứng bằng nhau.
-- **Dùng tỉ số ngược.** Sai: phóng ảnh $9\times12$ lên chiều rộng $21$, tính chiều cao $12\cdot\dfrac{9}{21}\approx5{,}1$. Lí do sai: bản phóng lớn hơn ảnh gốc nên tỉ số phải lớn hơn $1$. Đúng: $k=\dfrac{21}{9}$ và chiều cao là $12\cdot\dfrac{21}{9}=28$.
+- **Chỉ kiểm tra góc.** **Dòng sai** hai hình chữ nhật $3\times5$ và $6\times8$ đều có bốn góc vuông nên đồng dạng. **Vì sao?** Các cạnh không tỉ lệ ($\frac63=2$ còn $\frac85=1{,}6$). **Sửa lại** Phải kiểm tra cả góc và cạnh.
+- **Chỉ kiểm tra cạnh.** **Dòng sai** hình vuông cạnh $4$ và hình thoi cạnh $8$ có các cạnh tỉ lệ nên đồng dạng. **Vì sao?** Các góc của hình thoi không bằng $90^\circ$. **Sửa lại** Hai hình đồng dạng phải có các góc tương ứng bằng nhau.
+- **Dùng tỉ số ngược.** **Dòng sai** phóng ảnh $9\times12$ lên chiều rộng $21$, tính chiều cao $12\cdot\dfrac{9}{21}\approx5{,}1$. **Vì sao?** Bản phóng lớn hơn ảnh gốc nên tỉ số phải lớn hơn $1$. **Sửa lại** $k=\dfrac{21}{9}$ và chiều cao là $12\cdot\dfrac{21}{9}=28$.
 :::
 
 **Kết nối.** Bài này gom các ý trước lại: tam giác đồng dạng, định lí Thalès và tỉ số chu vi. Tính chất $A'B'\parallel AB$ ở hình đồng dạng phối cảnh chính là định lí Thalès đảo. Ở lớp 9, ý tưởng "nhân mọi độ dài với cùng một số" sẽ quay lại trong tỉ số lượng giác và trong các bài toán về hình học thực tế.
@@ -194,7 +194,7 @@ Vậy bóng của tấm bìa là hình vuông cạnh $60$ cm.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Các độ dài tương ứng có cùng tỉ số không?
 
 :::exercise
 Cặp hình nào sau đây đồng dạng? Nếu đồng dạng, nêu tỉ số đồng dạng.

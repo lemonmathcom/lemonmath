@@ -116,8 +116,8 @@ So a) equals $4$, b) equals $3$ and c) equals $3x$.
 
 :::warning Common mistakes
 - **Splitting the root when the factors are negative.** Many people slip here because the product of two negative numbers is positive. Wrong: $\sqrt{(-4)\cdot(-9)}=\sqrt{-4}\cdot\sqrt{-9}$. Why it is wrong: the rule is only for non-negative numbers, and $\sqrt{-4}$ is not defined. Right: $\sqrt{(-4)\cdot(-9)}=\sqrt{36}=6$.
-- **Using the rule for addition.** Wrong: $\sqrt{16+9}=\sqrt{16}+\sqrt9$. Why it is wrong: the rules are only for multiplication and division, and a root does not "pass through" addition. Work out both sides and you will see they differ. Right: $\sqrt{25}=5$.
-- **Forgetting the absolute value.** Wrong: $\sqrt{9a^2}=3a$ for every $a$. Why it is wrong: for $a=-1$ the left side is $3$ and the right side is $-3$. Right: $\sqrt{9a^2}=3|a|$. Whenever you take the root of a square, ask yourself what sign the expression inside could have.
+- **Using the rule for addition.** **Incorrect** $\sqrt{16+9}=\sqrt{16}+\sqrt9$. **Why?** The rules are only for multiplication and division, and a root does not "pass through" addition. Work out both sides and you will see they differ. **Correction** $\sqrt{25}=5$.
+- **Forgetting the absolute value.** **Incorrect** $\sqrt{9a^2}=3a$ for every $a$. **Why?** For $a=-1$ the left side is $3$ and the right side is $-3$. **Correction** $\sqrt{9a^2}=3|a|$. Whenever you take the root of a square, ask yourself what sign the expression inside could have.
 :::
 
 ## Real-life applications
@@ -157,7 +157,7 @@ Back to the garden: multiplying the two roots into one gave the exact area with 
 
 ## Practice
 
-Each exercise comes with the facts you need and a few steps to start you off. Try it yourself first, then open the solution when you want to check your work.
+**A question to start with.** What are the signs of the two factors under the first root?
 
 :::exercise
 Calculate:

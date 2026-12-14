@@ -174,10 +174,10 @@ Vậy thể tích tăng thêm là $3x^2+3x+1$ (cm³), và bằng $331$ cm³ khi 
 :::
 
 :::warning Những sai lầm thường gặp
-- **Bỏ hai hạng tử giữa.** Sai: $(x+2)^3=x^3+8$. Lí do sai: thiếu $3\cdot x^2\cdot2$ và $3\cdot x\cdot2^2$. Đúng: $(x+2)^3=x^3+6x^2+12x+8$.
-- **Không xen kẽ dấu trong lập phương của một hiệu.** Sai: $(x-2)^3=x^3-6x^2-12x-8$. Lí do sai: các dấu phải là $+,-,+,-$. Đúng: $(x-2)^3=x^3-6x^2+12x-8$.
-- **Sai dấu ở nhân tử thứ hai.** Sai: $x^3+8=(x+2)(x^2+2x+4)$. Lí do sai: với tổng hai lập phương, hạng tử giữa mang dấu $-$. Đúng: $x^3+8=(x+2)(x^2-2x+4)$.
-- **Nhầm hiệu hai lập phương với lập phương của một hiệu.** Sai: $x^3-8=(x-2)^3$. Lí do sai: $(x-2)^3$ có bốn hạng tử. Đúng: $x^3-8=(x-2)(x^2+2x+4)$.
+- **Bỏ hai hạng tử giữa.** **Dòng sai** $(x+2)^3=x^3+8$. **Vì sao?** Thiếu $3\cdot x^2\cdot2$ và $3\cdot x\cdot2^2$. **Sửa lại** $(x+2)^3=x^3+6x^2+12x+8$.
+- **Không xen kẽ dấu trong lập phương của một hiệu.** **Dòng sai** $(x-2)^3=x^3-6x^2-12x-8$. **Vì sao?** Các dấu phải là $+,-,+,-$. **Sửa lại** $(x-2)^3=x^3-6x^2+12x-8$.
+- **Sai dấu ở nhân tử thứ hai.** **Dòng sai** $x^3+8=(x+2)(x^2+2x+4)$. **Vì sao?** Với tổng hai lập phương, hạng tử giữa mang dấu $-$. **Sửa lại** $x^3+8=(x+2)(x^2-2x+4)$.
+- **Nhầm hiệu hai lập phương với lập phương của một hiệu.** **Dòng sai** $x^3-8=(x-2)^3$. **Vì sao?** $(x-2)^3$ có bốn hạng tử. **Sửa lại** $x^3-8=(x-2)(x^2+2x+4)$.
 :::
 
 **Kết nối.** Các hằng đẳng thức này tiếp nối bài về bình phương và đều xuất phát từ phép nhân đa thức. Chúng giúp khai triển rất nhanh, và khi đọc theo chiều ngược lại, chúng giúp phân tích đa thức thành nhân tử ở bài sau.
@@ -205,7 +205,7 @@ Vậy thể tích tăng thêm là $3x^2+3x+1$ (cm³), và bằng $331$ cm³ khi 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong lập phương của một tổng, có mấy số hạng trước khi thu gọn?
 
 :::exercise
 Khai triển:

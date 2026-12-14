@@ -126,10 +126,10 @@ Vậy $A=2\sqrt x-2$ với $x\ge0$, $x\neq1$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Cộng các căn không đồng dạng.** Sai: $\sqrt2+\sqrt3=\sqrt5$. Lí do sai: căn của một tổng không bằng tổng các căn. Đúng: $\sqrt2+\sqrt3$ đã ở dạng gọn nhất; ta chỉ cộng được khi căn giống nhau, như $a\sqrt3+b\sqrt3=(a+b)\sqrt3$.
-- **Đưa số âm vào trong dấu căn.** Sai: $-2\sqrt3=\sqrt{12}$. Lí do sai: vế trái là số âm, còn vế phải là số dương. Đúng: $-2\sqrt3=-\sqrt{12}$.
-- **Nhân liên hợp chỉ ở mẫu.** Sai: $\dfrac{4}{\sqrt5-1}=\dfrac{4}{4}=1$. Lí do sai: đã nhân mẫu với $\sqrt5+1$ thì tử cũng phải nhân với biểu thức ấy. Đúng: $\dfrac{4\left(\sqrt5+1\right)}{4}=\sqrt5+1$.
-- **Quên điều kiện khi rút gọn.** Sai: rút gọn $\dfrac{x-\sqrt x}{\sqrt x-1}$ mà không ghi $x\neq1$. Lí do sai: tại $x=1$ mẫu bằng $0$. Đúng: ghi rõ $x\ge0$, $x\neq1$.
+- **Cộng các căn không đồng dạng.** **Dòng sai** $\sqrt2+\sqrt3=\sqrt5$. **Vì sao?** Căn của một tổng không bằng tổng các căn. **Sửa lại** $\sqrt2+\sqrt3$ đã ở dạng gọn nhất; ta chỉ cộng được khi căn giống nhau, như $a\sqrt3+b\sqrt3=(a+b)\sqrt3$.
+- **Đưa số âm vào trong dấu căn.** **Dòng sai** $-2\sqrt3=\sqrt{12}$. **Vì sao?** Vế trái là số âm, còn vế phải là số dương. **Sửa lại** $-2\sqrt3=-\sqrt{12}$.
+- **Nhân liên hợp chỉ ở mẫu.** **Dòng sai** $\dfrac{4}{\sqrt5-1}=\dfrac{4}{4}=1$. **Vì sao?** Đã nhân mẫu với $\sqrt5+1$ thì tử cũng phải nhân với biểu thức ấy. **Sửa lại** $\dfrac{4\left(\sqrt5+1\right)}{4}=\sqrt5+1$.
+- **Quên điều kiện khi rút gọn.** **Dòng sai** rút gọn $\dfrac{x-\sqrt x}{\sqrt x-1}$ mà không ghi $x\neq1$. **Vì sao?** Tại $x=1$ mẫu bằng $0$. **Sửa lại** Ghi rõ $x\ge0$, $x\neq1$.
 :::
 
 ## Thuật ngữ
@@ -156,7 +156,7 @@ Quay lại hàng rào của bác Lan: nhờ đưa thừa số ra ngoài dấu c�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn cứ tự làm trước, vướng ở đâu thì xem gợi ý, rồi mới mở lời giải để đối chiếu. Sai một lần cũng không sao, vì chỗ sai thường chính là chỗ giúp ta nhớ lâu.
+**Gợi ý cho bài đầu.** Số dưới căn đầu tiên chia hết cho số chính phương nào lớn hơn một?
 
 :::exercise
 Đưa thừa số ra ngoài dấu căn:

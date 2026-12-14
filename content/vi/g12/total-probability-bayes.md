@@ -165,8 +165,8 @@ Sau hai lần dương tính, xác suất mắc bệnh tăng từ khoảng $16\%$
 :::warning Những sai lầm thường gặp
 - **Nhầm $P(A\mid B)$ với $P(B\mid A)$.** Hai xác suất này nghe giống nhau nhưng trả lời hai câu hỏi khác nhau. Sai: "xét nghiệm đúng $95\%$, nên dương tính thì $95\%$ là mắc bệnh". Lí do sai: $95\%$ là $P(\text{dương}\mid\text{bệnh})$. Đúng: $P(\text{bệnh}\mid\text{dương})=\dfrac{19}{118}\approx0{,}161$.
 - **Thiếu một nhánh.** Dễ chỉ nhìn máy I thôi. Sai: ở ví dụ hai máy, $P(\text{lỗi})=0{,}6\cdot0{,}02=0{,}012$. Lí do sai: sản phẩm lỗi còn có thể đến từ máy II. Đúng: cộng cả hai nhánh, được $0{,}032$.
-- **Quên nhân với xác suất ban đầu.** Sai: $P(\text{máy II}\mid\text{lỗi})=\dfrac{0{,}05}{0{,}032}$. Lí do sai: tử số phải là xác suất của cả đường đi, $P(\overline B)\cdot P(A\mid\overline B)$. Đúng: $\dfrac{0{,}4\cdot0{,}05}{0{,}032}=0{,}625$.
-- **Coi $P(A\mid\overline B)=1-P(A\mid B)$.** Sai: tỉ lệ dương tính nhầm bằng $1-0{,}95=0{,}05$ "vì phần còn lại". Lí do sai: $1-P(A\mid B)$ là $P(\overline A\mid B)$, xác suất người **bệnh** âm tính. Đúng: $P(A\mid\overline B)$ là một số liệu riêng mà đề phải cho.
+- **Quên nhân với xác suất ban đầu.** **Dòng sai** $P(\text{máy II}\mid\text{lỗi})=\dfrac{0{,}05}{0{,}032}$. **Vì sao?** Tử số phải là xác suất của cả đường đi, $P(\overline B)\cdot P(A\mid\overline B)$. **Sửa lại** $\dfrac{0{,}4\cdot0{,}05}{0{,}032}=0{,}625$.
+- **Coi $P(A\mid\overline B)=1-P(A\mid B)$.** **Dòng sai** tỉ lệ dương tính nhầm bằng $1-0{,}95=0{,}05$ "vì phần còn lại". **Vì sao?** $1-P(A\mid B)$ là $P(\overline A\mid B)$, xác suất người **bệnh** âm tính. **Sửa lại** $P(A\mid\overline B)$ là một số liệu riêng mà đề phải cho.
 :::
 
 ## Thuật ngữ
@@ -194,7 +194,7 @@ Quay lại bạn Lan: xét nghiệm đúng với đa số người bệnh, nhưn
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và các bước gợi ý để bạn bắt đầu. Hãy tự làm trước, rồi mới bấm xem lời giải. Nếu thấy lúng túng, bạn thử vẽ sơ đồ cây: nó thường làm bài toán rõ ra.
+**Gợi ý cho bài đầu.** Nếu biến cố đã cho không xảy ra thì xác suất của trường hợp ấy là bao nhiêu?
 
 :::exercise
 Cho $P(B)=0{,}3$, $P(A\mid B)=0{,}6$ và $P(A\mid\overline B)=0{,}2$. Tính $P(A)$ và $P(B\mid A)$.

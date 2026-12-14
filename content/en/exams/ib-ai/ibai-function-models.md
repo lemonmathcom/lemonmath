@@ -120,6 +120,8 @@ So the longest day has $15.0$ hours of daylight, $6$ months after the start of t
 
 ## Similar exercises
 
+**A question to start with.** How much do the plans differ in cost and data?
+
 :::exercise
 A phone plan costs $25$ dollars for $2$ GB of data and $37$ dollars for $6$ GB. Assuming a linear model, write the cost $C$ in terms of the data $g$ (in GB), and interpret the gradient.
 

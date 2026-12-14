@@ -212,6 +212,8 @@ Quay lại chuyện thuê xe đạp: tiền thuê theo giờ là một hàm số
 
 Bạn hãy tự làm từng bài trước, rồi mới xem lời giải. Làm sai một lần cũng không sao, vì chính chỗ sai giúp bạn nhớ lâu hơn.
 
+**Gợi ý cho bài đầu.** Biến xuất hiện với số mũ nào trong mỗi công thức?
+
 :::exercise
 Công thức nào sau đây cho hàm số bậc nhất? Hãy xác định $a$, $b$.
 

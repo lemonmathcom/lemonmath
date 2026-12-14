@@ -135,9 +135,9 @@ Vậy hai vòi cùng chảy thì sau $3{,}6$ giờ (tức $3$ giờ $36$ phút) 
 :::
 
 :::warning Những sai lầm thường gặp
-- **Cộng tử với tử, mẫu với mẫu.** Sai: $\dfrac1x+\dfrac1y=\dfrac{2}{x+y}$. Lí do sai: với $x=y=1$ vế trái bằng $2$ còn vế phải bằng $1$. Đúng: $\dfrac1x+\dfrac1y=\dfrac{y+x}{xy}$.
-- **Quên đổi dấu khi trừ.** Sai: $\dfrac{x+3}{x}-\dfrac{x-1}{x}=\dfrac{x+3-x-1}{x}=\dfrac2x$. Lí do sai: dấu trừ phải đổi dấu cả $-1$ trong tử thứ hai. Đúng: $\dfrac{x+3-(x-1)}{x}=\dfrac4x$.
-- **Chỉ nhân mẫu khi quy đồng.** Sai: $\dfrac1x+\dfrac{1}{x+3}=\dfrac{1}{x(x+3)}+\dfrac{1}{x(x+3)}$. Lí do sai: nhân mẫu với $x+3$ mà không nhân tử làm giá trị phân thức đổi. Đúng: nhân cả tử và mẫu: $\dfrac{x+3}{x(x+3)}+\dfrac{x}{x(x+3)}$.
+- **Cộng tử với tử, mẫu với mẫu.** **Dòng sai** $\dfrac1x+\dfrac1y=\dfrac{2}{x+y}$. **Vì sao?** Với $x=y=1$ vế trái bằng $2$ còn vế phải bằng $1$. **Sửa lại** $\dfrac1x+\dfrac1y=\dfrac{y+x}{xy}$.
+- **Quên đổi dấu khi trừ.** **Dòng sai** $\dfrac{x+3}{x}-\dfrac{x-1}{x}=\dfrac{x+3-x-1}{x}=\dfrac2x$. **Vì sao?** Dấu trừ phải đổi dấu cả $-1$ trong tử thứ hai. **Sửa lại** $\dfrac{x+3-(x-1)}{x}=\dfrac4x$.
+- **Chỉ nhân mẫu khi quy đồng.** **Dòng sai** $\dfrac1x+\dfrac{1}{x+3}=\dfrac{1}{x(x+3)}+\dfrac{1}{x(x+3)}$. **Vì sao?** Nhân mẫu với $x+3$ mà không nhân tử làm giá trị phân thức đổi. **Sửa lại** Nhân cả tử và mẫu: $\dfrac{x+3}{x(x+3)}+\dfrac{x}{x(x+3)}$.
 :::
 
 **Kết nối.** Bài này dựa trực tiếp vào tính chất cơ bản và rút gọn phân thức ở bài [phân thức đại số](lesson:intro-algebraic-fractions), cùng kĩ năng phân tích đa thức thành nhân tử. Nó chuẩn bị cho bài [phép nhân và phép chia phân thức đại số](lesson:multiply-divide-algebraic-fractions), và sau này cho việc giải phương trình chứa ẩn ở mẫu.
@@ -165,7 +165,7 @@ Vậy hai vòi cùng chảy thì sau $3{,}6$ giờ (tức $3$ giờ $36$ phút) 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai phân thức ở ý đầu đã cùng mẫu chưa?
 
 :::exercise
 Thực hiện các phép tính:

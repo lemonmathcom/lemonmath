@@ -214,9 +214,9 @@ Vậy $(\overrightarrow{AC}, \overrightarrow{A'D})=60^\circ$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Cộng độ dài thay cho cộng vectơ.** Chỗ này nhiều bạn hay nhầm. Sai: $|\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}|=5+4+3=12$. Vì sao sai: đó là quãng đường con kiến bò, chứ không phải độ dời. Đúng: $|\overrightarrow{AC'}|=\sqrt{50}\approx7{,}07$.
-- **Đo góc khi hai vectơ chưa chung điểm đầu.** Sai: trong hình vuông $ABCD$, viết $(\overrightarrow{AB}, \overrightarrow{BD})=\widehat{ABD}=45^\circ$. Vì sao sai: $\widehat{ABD}$ thực ra là góc giữa $\overrightarrow{BA}$ và $\overrightarrow{BD}$, mà $\overrightarrow{BA}=-\overrightarrow{AB}$ ngược hướng với vectơ ban đầu. Đúng: $(\overrightarrow{AB}, \overrightarrow{BD})=180^\circ-45^\circ=135^\circ$.
-- **Sai hướng một cạnh trong quy tắc hình hộp.** Sai: $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{A'A}=\overrightarrow{AC'}$. Vì sao sai: $\overrightarrow{A'A}=-\overrightarrow{AA'}$, đi xuống chứ không đi lên. Đúng: $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{A'A}=\overrightarrow{AC}-\overrightarrow{AA'}=\overrightarrow{A'C}$.
+- **Cộng độ dài thay cho cộng vectơ.** **Dòng sai** $|\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}|=5+4+3=12$. **Vì sao?** Đó là quãng đường con kiến bò, chứ không phải độ dời. **Sửa lại** $|\overrightarrow{AC'}|=\sqrt{50}\approx7{,}07$.
+- **Đo góc khi hai vectơ chưa chung điểm đầu.** **Dòng sai** trong hình vuông $ABCD$, viết $(\overrightarrow{AB}, \overrightarrow{BD})=\widehat{ABD}=45^\circ$. **Vì sao?** $\widehat{ABD}$ thực ra là góc giữa $\overrightarrow{BA}$ và $\overrightarrow{BD}$, mà $\overrightarrow{BA}=-\overrightarrow{AB}$ ngược hướng với vectơ ban đầu. **Sửa lại** $(\overrightarrow{AB}, \overrightarrow{BD})=180^\circ-45^\circ=135^\circ$.
+- **Sai hướng một cạnh trong quy tắc hình hộp.** **Dòng sai** $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{A'A}=\overrightarrow{AC'}$. **Vì sao?** $\overrightarrow{A'A}=-\overrightarrow{AA'}$, đi xuống chứ không đi lên. **Sửa lại** $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{A'A}=\overrightarrow{AC}-\overrightarrow{AA'}=\overrightarrow{A'C}$.
 - **Coi tích vô hướng là vectơ.** $\vec{a}\cdot\vec{b}$ là một **số**, không phải vectơ. Vì vậy viết $\overrightarrow{AB}\cdot\overrightarrow{AD}=\overrightarrow{AC}$ là sai.
 
 Đừng lo nếu bạn từng mắc vài lỗi trên, hầu như ai mới học cũng vậy. Viết rõ điểm đầu của từng vectơ trước khi tính sẽ tránh được phần lớn chúng.
@@ -249,7 +249,7 @@ Quay lại câu hỏi đầu bài: sợi dây đi theo hướng của vectơ t�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bắt đầu. Bạn hãy tự làm trước, kể cả khi chưa chắc, rồi mới bấm xem lời giải. Tự làm sai rồi tự sửa thường nhớ lâu hơn là đọc lời giải ngay.
+**Gợi ý cho bài đầu.** Có thể nối đuôi những vectơ nào trên hình hộp?
 
 :::exercise
 Cho hình hộp $ABCD.A'B'C'D'$. Rút gọn

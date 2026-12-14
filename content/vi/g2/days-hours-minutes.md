@@ -129,9 +129,9 @@ $$24-11=13\ \text{(ngày)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm kim dài chỉ số 6 là 6 phút.** Sai: kim dài chỉ số 6 là 6 phút. Vì sao sai: mỗi số cách nhau 5 phút, đếm qua 6 số được 30 phút. Đúng: kim dài chỉ số 6 là 30 phút.
-- **Nhầm số ngày của tháng.** Sai: tháng 4 có 31 ngày. Vì sao sai: tháng 4 thuộc nhóm các tháng có 30 ngày. Đúng: tháng 4 có 30 ngày.
-- **Nhầm số phút của một giờ.** Sai: 1 giờ = 100 phút. Vì sao sai: kim dài quay một vòng đúng 60 phút. Đúng: 1 giờ = 60 phút.
+- **Nhầm kim dài chỉ số 6 là 6 phút.** **Dòng sai** kim dài chỉ số 6 là 6 phút. **Vì sao?** Mỗi số cách nhau 5 phút, đếm qua 6 số được 30 phút. **Sửa lại** Kim dài chỉ số 6 là 30 phút.
+- **Nhầm số ngày của tháng.** **Dòng sai** tháng 4 có 31 ngày. **Vì sao?** Tháng 4 thuộc nhóm các tháng có 30 ngày. **Sửa lại** Tháng 4 có 30 ngày.
+- **Nhầm số phút của một giờ.** **Dòng sai** 1 giờ = 100 phút. **Vì sao?** Kim dài quay một vòng đúng 60 phút. **Sửa lại** 1 giờ = 60 phút.
 :::
 
 ## Thuật ngữ
@@ -156,7 +156,7 @@ $$24-11=13\ \text{(ngày)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Từ nửa đêm đến nửa đêm hôm sau là bao lâu?
 
 :::exercise
 Số?

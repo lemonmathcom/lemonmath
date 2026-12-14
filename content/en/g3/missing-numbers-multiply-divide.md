@@ -102,8 +102,8 @@ So there are $5$ rows.
 
 :::warning Mistakes to watch out for
 - **Multiplying instead of dividing for a factor.** It is easy to see a times sign and multiply straight away. Wrong: $\square\times7=35$ so $\square=35\times7=245$. Why it is wrong: $245\times7$ is far bigger than $35$. Right: $\square=35\div7=5$.
-- **Dividing instead of multiplying for a dividend.** Wrong: $\square\div4=9$ so $\square=9\div4$. Why it is wrong: $9$ does not divide by $4$ exactly, and $9\div4$ is not the number we want. Right: $\square=9\times4=36$.
-- **Multiplying for a divisor.** Wrong: $42\div\square=6$ so $\square=42\times6$. Why it is wrong: $42\div252$ does not equal $6$. Right: $\square=42\div6=7$.
+- **Dividing instead of multiplying for a dividend.** **Incorrect** $\square\div4=9$ so $\square=9\div4$. **Why?** $9$ does not divide by $4$ exactly, and $9\div4$ is not the number we want. **Correction** $\square=9\times4=36$.
+- **Multiplying for a divisor.** **Incorrect** $42\div\square=6$ so $\square=42\times6$. **Why?** $42\div252$ does not equal $6$. **Correction** $\square=42\div6=7$.
 A good habit is to check: put your answer in the gap and see whether the calculation is true.
 :::
 
@@ -132,6 +132,8 @@ The question at the start was how many boxes the teacher has. Now you know how t
 ## Practice
 
 Each exercise gives you what you need to remember and a hint to get you started. Have a go on your own first, look at the hint if you are stuck, and open the solution last. Getting something wrong is fine: putting it right is how the method sticks.
+
+**A question to start with.** What does the box represent in the first multiplication?
 
 :::exercise
 Find $\square$:

@@ -137,6 +137,8 @@ Vậy ước lượng là $y\approx1{,}362$, chọn đáp án **C**. Phương á
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Để tính phương sai của tổng, bạn cần dùng giả thiết nào về hai biến?
+
 :::exercise
 Hai biến ngẫu nhiên độc lập $X$ và $Y$ có $E(X)=50$, $\operatorname{Var}(X)=16$, $E(Y)=30$ và $\operatorname{Var}(Y)=9$. Tính $E(2X-Y)$ và $\operatorname{Var}(2X-Y)$.
 

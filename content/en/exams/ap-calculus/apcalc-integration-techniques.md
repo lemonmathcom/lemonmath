@@ -109,6 +109,8 @@ On the no-calculator part, spend ten seconds differentiating your antiderivative
 
 ## Similar exercises
 
+**A question to start with.** When you differentiate to check, what factor comes from the exponent?
+
 :::exercise Multiple choice
 What is $\displaystyle\int e^{3x}\,dx$?
 A. $3e^{3x}+C$

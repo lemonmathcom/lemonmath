@@ -88,9 +88,9 @@ Vậy mỗi đoạn dài $\dfrac{9}{4}$ m, và phân số $\dfrac{9}{4}$ là th�
 :::
 
 :::warning Những lỗi em hay gặp
-- **Viết ngược.** Sai: $2:3=\dfrac{3}{2}$. Vì sao sai: số bị chia là tử số, số chia là mẫu số. Đúng: $2:3=\dfrac{2}{3}$.
-- **Chia cho $0$.** Sai: $5:0=\dfrac{5}{0}$. Vì sao sai: không có phép chia cho $0$, và mẫu số không được bằng $0$. Đúng: số chia phải khác $0$.
-- **Nghĩ thương luôn là số tự nhiên.** Sai: $3:4$ không có thương. Vì sao sai: thương là phân số $\dfrac{3}{4}$. Đúng: $3:4=\dfrac{3}{4}$.
+- **Viết ngược.** **Dòng sai** $2:3=\dfrac{3}{2}$. **Vì sao?** Số bị chia là tử số, số chia là mẫu số. **Sửa lại** $2:3=\dfrac{2}{3}$.
+- **Chia cho $0$.** **Dòng sai** $5:0=\dfrac{5}{0}$. **Vì sao?** Không có phép chia cho $0$, và mẫu số không được bằng $0$. **Sửa lại** Số chia phải khác $0$.
+- **Nghĩ thương luôn là số tự nhiên.** **Dòng sai** $3:4$ không có thương. **Vì sao?** Thương là phân số $\dfrac{3}{4}$. **Sửa lại** $3:4=\dfrac{3}{4}$.
 :::
 
 ## Thuật ngữ
@@ -116,7 +116,7 @@ Quay lại câu hỏi về những chiếc bánh: khi chia không hết, thươn
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý để bắt đầu. Em cứ tự làm trước, vướng chỗ nào thì mới bấm xem lời giải. Làm sai một lần cũng không sao, vì lúc đó em học được nhiều nhất.
+**Gợi ý cho bài đầu.** Số nào trong phép chia sẽ là mẫu số?
 
 :::exercise
 Viết thương của phép chia $3:5$ dưới dạng phân số.

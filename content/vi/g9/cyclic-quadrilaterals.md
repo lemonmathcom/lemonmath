@@ -150,11 +150,11 @@ Vậy bán kính khung vòm là $50$ cm.
 - Tứ giác nội tiếp $\Leftrightarrow$ tổng hai góc đối bằng $180^\circ$.
 - Hai đỉnh cùng nhìn một đoạn thẳng dưới góc vuông: bốn điểm nằm trên đường tròn có đường kính là đoạn đó.
 - Hình chữ nhật, hình vuông (tâm là giao hai đường chéo) và hình thang cân luôn nội tiếp được.
-Quay lại câu hỏi đầu bài: ô cửa hình thang cân làm được khung vòm tròn vì hình thang cân luôn nội tiếp, còn ô cửa hình bình hành chỉ làm được khi nó là hình chữ nhật. Bạn hãy làm vài bài luyện tập để quen với hai dấu hiệu nhận biết này.
+Quay lại câu hỏi đầu bài. Ô cửa hình thang cân làm được khung vòm tròn vì hình thang cân luôn nội tiếp, còn ô cửa hình bình hành chỉ làm được khi nó là hình chữ nhật. Bạn hãy làm vài bài luyện tập để quen với hai dấu hiệu nhận biết này.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý từng bước. Bạn nên tự làm trước, vướng thì xem gợi ý, cuối cùng mới mở lời giải để đối chiếu. Làm sai một lần cũng không sao, vì chỗ sai thường giúp ta nhớ lâu nhất.
+**Gợi ý cho bài đầu.** Trong tứ giác nội tiếp, góc nào đối diện góc đã biết?
 
 :::exercise
 Tứ giác $ABCD$ nội tiếp đường tròn có $\widehat{A}=80^\circ$, $\widehat{B}=95^\circ$. Tính $\widehat{C}$ và $\widehat{D}$.

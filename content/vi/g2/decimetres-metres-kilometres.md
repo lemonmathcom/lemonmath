@@ -89,9 +89,9 @@ Vậy cả hai buổi Nam đi bộ $5$ km.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm mét với đề-xi-mét.** Sai: "$1$ m $=100$ dm". Vì sao sai: một mét chỉ dài bằng mười thước $1$ dm đặt nối nhau. Đúng: $1$ m $=10$ dm.
-- **Quên đơn vị trong đáp số.** Sai: "Đáp số: $5$". Vì sao sai: chỉ có số mà thiếu đơn vị thì chưa nói được độ dài là bao nhiêu. Đúng: "Đáp số: $5$ km".
-- **Dùng sai đơn vị.** Sai: "Chiếc bút dài $15$ km". Vì sao sai: km chỉ dùng cho đường rất dài, không dùng cho chiếc bút. Đúng: chiếc bút dài $15$ cm.
+- **Nhầm mét với đề-xi-mét.** **Dòng sai** "$1$ m $=100$ dm". **Vì sao?** Một mét chỉ dài bằng mười thước $1$ dm đặt nối nhau. **Sửa lại** $1$ m $=10$ dm.
+- **Quên đơn vị trong đáp số.** **Dòng sai** "Đáp số: $5$". **Vì sao?** Chỉ có số mà thiếu đơn vị thì chưa nói được độ dài là bao nhiêu. **Sửa lại** "Đáp số: $5$ km".
+- **Dùng sai đơn vị.** **Dòng sai** "Chiếc bút dài $15$ km". **Vì sao?** Km chỉ dùng cho đường rất dài, không dùng cho chiếc bút. **Sửa lại** Chiếc bút dài $15$ cm.
 :::
 
 ## Thuật ngữ
@@ -115,7 +115,7 @@ Quay lại câu hỏi đầu bài: vì sao Nam và Mai đo ra hai số khác nha
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý cách bắt đầu. Em cứ tự làm trước. Làm chưa đúng cũng không sao, vì như thế em biết chỗ nào cần xem lại. Xong rồi hãy bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trên thước, một đề-xi-mét gồm mấy khoảng một xăng-ti-mét?
 
 :::exercise
 Điền số thích hợp.

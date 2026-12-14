@@ -3,6 +3,10 @@ title: Printable Graph Paper, Dot Paper and Coordinate Grids
 description: Make square, dot, triangle and exercise-book paper, Oxy coordinate grids, polar grids and unit circles on A4, A5 or Letter. Print straight away or download a PDF, SVG or PNG.
 ---
 
+## Try an example
+
+Plotting negative values? Choose a grid with axes. Count the squares to the left of the origin and below it in the preview. Will your points fit?
+
 ## How to use it
 
 1. Pick the **Paper**. The preview on the right changes as soon as you change anything.

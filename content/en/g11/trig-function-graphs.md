@@ -203,10 +203,10 @@ So the period is $0.02$ seconds and the peak voltage is about $311$ V.
 **Connections.** This lesson builds on trigonometric values of angles and on the formulas of the previous lesson, for example when we write $\sin x+\cos x$ as a single $\sin$ function. It prepares the next lesson: the solutions of a trigonometric equation are the intersections of a graph with a horizontal line, and the period tells us that solutions repeat after $2\pi$ or $\pi$. Later, trigonometric functions will reappear in derivatives and in the description of oscillations.
 
 :::warning Common mistakes
-- **Saying the period of $\tan x$ is $2\pi$.** Wrong: $\tan x$ has period $2\pi$, like $\sin x$. Why it is wrong: $\tan(x+\pi)=\tan x$, for example $\tan\dfrac{\pi}{4}=\tan\dfrac{5\pi}{4}=1$, so $\pi$ is already a period. Right: the period of $\tan x$ and $\cot x$ is $\pi$.
-- **Saying the period of $\sin2x$ is $2\pi$.** Wrong: replacing $x$ by $2x$ does not change the period. Why it is wrong: $\sin2(x+\pi)=\sin2x$. Right: the period is $\dfrac{2\pi}{2}=\pi$.
-- **Forgetting to exclude points where the function is undefined.** Wrong: the domain of $y=\tan x$ is $\mathbb{R}$. Why it is wrong: at $x=\dfrac{\pi}{2}$ we have $\cos x=0$, so $\tan x$ has no meaning. Right: $x\ne\dfrac{\pi}{2}+k\pi$.
-- **Saying $\tan x$ is increasing on its whole domain.** Wrong: $\tan x$ is increasing on $(0, \pi)$. Why it is wrong: $\tan\dfrac{\pi}{4}=1$ but $\tan\dfrac{3\pi}{4}=-1$, although $\dfrac{\pi}{4}<\dfrac{3\pi}{4}$. Right: $\tan x$ is increasing on each interval $\left(-\dfrac{\pi}{2}+k\pi, \dfrac{\pi}{2}+k\pi\right)$.
+- **Saying the period of $\tan x$ is $2\pi$.** **Incorrect** $\tan x$ has period $2\pi$, like $\sin x$. **Why?** $\tan(x+\pi)=\tan x$, for example $\tan\dfrac{\pi}{4}=\tan\dfrac{5\pi}{4}=1$, so $\pi$ is already a period. **Correction** The period of $\tan x$ and $\cot x$ is $\pi$.
+- **Saying the period of $\sin2x$ is $2\pi$.** **Incorrect** replacing $x$ by $2x$ does not change the period. **Why?** $\sin2(x+\pi)=\sin2x$. **Correction** The period is $\dfrac{2\pi}{2}=\pi$.
+- **Forgetting to exclude points where the function is undefined.** **Incorrect** the domain of $y=\tan x$ is $\mathbb{R}$. **Why?** At $x=\dfrac{\pi}{2}$ we have $\cos x=0$, so $\tan x$ has no meaning. **Correction** $x\ne\dfrac{\pi}{2}+k\pi$.
+- **Saying $\tan x$ is increasing on its whole domain.** **Incorrect** $\tan x$ is increasing on $(0, \pi)$. **Why?** $\tan\dfrac{\pi}{4}=1$ but $\tan\dfrac{3\pi}{4}=-1$, although $\dfrac{\pi}{4}<\dfrac{3\pi}{4}$. **Correction** $\tan x$ is increasing on each interval $\left(-\dfrac{\pi}{2}+k\pi, \dfrac{\pi}{2}+k\pi\right)$.
 :::
 
 ## Key terms
@@ -236,7 +236,7 @@ So the period is $0.02$ seconds and the peak voltage is about $311$ V.
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which value of cosine makes the tangent undefined?
 
 :::exercise
 Find the domain of a) $y=\tan\left(x+\dfrac{\pi}{6}\right)$; b) $y=\dfrac{1}{1+\sin x}$.

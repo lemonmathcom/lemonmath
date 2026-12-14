@@ -88,9 +88,9 @@ $$6\text{ giờ }30\text{ phút}+3\text{ giờ }45\text{ phút}=9\text{ giờ }7
 :::
 
 :::warning Những lỗi em hay gặp
-- **Vận tốc trung bình bằng trung bình cộng.** Sai: $(40+60):2=50$ km/giờ. Vì sao sai: hai đoạn có thời gian khác nhau. Đúng: lấy tổng quãng đường chia cho tổng thời gian, được $48$ km/giờ.
-- **Lấy phần trăm làm giá mới.** Sai: giá sau giảm $20\%$ là $250\,000:100\times20=50\,000$ đồng. Vì sao sai: $50\,000$ đồng là số tiền được giảm. Đúng: $250\,000-50\,000=200\,000$ đồng.
-- **Nhầm tỉ lệ nghịch với tỉ lệ thuận.** Sai: $4$ người làm $6$ ngày thì $8$ người làm $12$ ngày. Vì sao sai: nhiều người hơn thì làm ít ngày hơn. Đúng: $3$ ngày.
+- **Vận tốc trung bình bằng trung bình cộng.** **Dòng sai** $(40+60):2=50$ km/giờ. **Vì sao?** Hai đoạn có thời gian khác nhau. **Sửa lại** Lấy tổng quãng đường chia cho tổng thời gian, được $48$ km/giờ.
+- **Lấy phần trăm làm giá mới.** **Dòng sai** giá sau giảm $20\%$ là $250\,000:100\times20=50\,000$ đồng. **Vì sao?** $50\,000$ đồng là số tiền được giảm. **Sửa lại** $250\,000-50\,000=200\,000$ đồng.
+- **Nhầm tỉ lệ nghịch với tỉ lệ thuận.** **Dòng sai** $4$ người làm $6$ ngày thì $8$ người làm $12$ ngày. **Vì sao?** Nhiều người hơn thì làm ít ngày hơn. **Sửa lại** $3$ ngày.
 :::
 
 ## Thuật ngữ
@@ -116,7 +116,7 @@ $$6\text{ giờ }30\text{ phút}+3\text{ giờ }45\text{ phút}=9\text{ giờ }7
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Để tìm quãng đường đi trong một giờ, em chia cho số nào?
 
 :::exercise
 Một ô tô đi $175$ km hết $3{,}5$ giờ. Tính vận tốc của ô tô.

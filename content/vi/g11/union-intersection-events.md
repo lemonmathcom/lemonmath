@@ -119,10 +119,10 @@ Vậy $P(A\cup B)=\dfrac78$ và hai biến cố không độc lập.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Hợp nghĩa là cả hai.** Sai: $A\cup B$ xảy ra khi $A$ và $B$ cùng xảy ra. Lí do sai: đó là biến cố giao. Đúng: $A\cup B$ xảy ra khi ít nhất một trong hai xảy ra.
-- **Cộng thẳng số kết quả khi tính hợp.** Sai: $n(A\cup B)=n(A)+n(B)$ trong ví dụ lá cơ hoặc lá K. Lí do sai: lá K cơ bị đếm hai lần. Đúng: $n(A\cup B)=n(A)+n(B)-n(A\cap B)=13+4-1=16$.
-- **Xung khắc thì độc lập.** Sai: $A$, $B$ xung khắc nên độc lập. Lí do sai: xung khắc cho $P(AB)=0$, còn độc lập đòi $P(AB)=P(A)P(B)$; hai điều này chỉ trùng khi một xác suất bằng $0$. Đúng: hai biến cố có xác suất dương mà xung khắc thì không độc lập.
-- **Độc lập nghĩa là không cùng xảy ra.** Sai: $A$, $B$ độc lập thì $A\cap B=\varnothing$. Lí do sai: hai biến cố độc lập vẫn có thể cùng xảy ra. Đúng: $P(AB)=P(A)\,P(B)>0$ khi cả hai xác suất dương.
+- **Hợp nghĩa là cả hai.** **Dòng sai** $A\cup B$ xảy ra khi $A$ và $B$ cùng xảy ra. **Vì sao?** Đó là biến cố giao. **Sửa lại** $A\cup B$ xảy ra khi ít nhất một trong hai xảy ra.
+- **Cộng thẳng số kết quả khi tính hợp.** **Dòng sai** $n(A\cup B)=n(A)+n(B)$ trong ví dụ lá cơ hoặc lá K. **Vì sao?** Lá K cơ bị đếm hai lần. **Sửa lại** $n(A\cup B)=n(A)+n(B)-n(A\cap B)=13+4-1=16$.
+- **Xung khắc thì độc lập.** **Dòng sai** $A$, $B$ xung khắc nên độc lập. **Vì sao?** Xung khắc cho $P(AB)=0$, còn độc lập đòi $P(AB)=P(A)P(B)$; hai điều này chỉ trùng khi một xác suất bằng $0$. **Sửa lại** Hai biến cố có xác suất dương mà xung khắc thì không độc lập.
+- **Độc lập nghĩa là không cùng xảy ra.** **Dòng sai** $A$, $B$ độc lập thì $A\cap B=\varnothing$. **Vì sao?** Hai biến cố độc lập vẫn có thể cùng xảy ra. **Sửa lại** $P(AB)=P(A)\,P(B)>0$ khi cả hai xác suất dương.
 :::
 
 **Kết nối.** Bài này dùng định nghĩa xác suất cổ điển và phép đếm kết quả đã học. Bài [công thức cộng xác suất](lesson:addition-rule) sẽ biến phép đếm $n(A\cup B)=n(A)+n(B)-n(A\cap B)$ thành công thức $P(A\cup B)=P(A)+P(B)-P(AB)$. Trong thực tế, các khảo sát, kiểm tra chất lượng và dự báo rủi ro đều cần phân biệt hợp, giao và độc lập.
@@ -152,7 +152,7 @@ Vậy $P(A\cup B)=\dfrac78$ và hai biến cố không độc lập.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mặt nào của xúc xắc có số chấm chia hết cho ba?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Gọi $A$: "số chấm chia hết cho $3$" và $B$: "số chấm lẻ". Mô tả $A\cup B$, $A\cap B$ và tính xác suất của chúng.

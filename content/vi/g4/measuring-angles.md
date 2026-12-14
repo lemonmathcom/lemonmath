@@ -177,8 +177,8 @@ Vì $90^\circ<95^\circ<180^\circ$ nên đó là góc tù.
 **Kết nối.** Em dùng lại cách xem đồng hồ ở bài trước: mỗi giờ ứng với $30^\circ$, nên hai kim đồng hồ lúc $3$ giờ, $6$ giờ, $9$ giờ tạo ra góc vuông, góc bẹt, góc vuông. Ở các lớp sau, em sẽ dùng góc để vẽ và nghiên cứu các hình như tam giác, hình thoi.
 
 :::warning Những lỗi em hay gặp
-- **Đọc nhầm hàng số trên thước.** Sai: đọc góc ở hình đầu tiên là $130^\circ$. Vì sao sai: thước có hai hàng số, em đọc hàng số bắt đầu từ $0$ ở cạnh còn lại. Đúng: chọn hàng số có vạch $0$ trùng cạnh $BA$, được $50^\circ$.
-- **Gọi nhầm góc vuông là góc tù.** Sai: $90^\circ$ là góc tù. Vì sao sai: góc tù phải lớn hơn $90^\circ$. Đúng: $90^\circ$ là góc vuông.
+- **Đọc nhầm hàng số trên thước.** **Dòng sai** đọc góc ở hình đầu tiên là $130^\circ$. **Vì sao?** Thước có hai hàng số, em đọc hàng số bắt đầu từ $0$ ở cạnh còn lại. **Sửa lại** Chọn hàng số có vạch $0$ trùng cạnh $BA$, được $50^\circ$.
+- **Gọi nhầm góc vuông là góc tù.** **Dòng sai** $90^\circ$ là góc tù. **Vì sao?** Góc tù phải lớn hơn $90^\circ$. **Sửa lại** $90^\circ$ là góc vuông.
 - **Quên kí hiệu độ.** Sai: $\widehat{ABC}=50$. Đúng: $\widehat{ABC}=50^\circ$.
 :::
 
@@ -205,7 +205,7 @@ Vì $90^\circ<95^\circ<180^\circ$ nên đó là góc tù.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Góc đã cho nhỏ hơn hay lớn hơn góc vuông?
 
 :::exercise
 Một góc có số đo $65^\circ$. Đó là góc gì?

@@ -22,11 +22,15 @@ Kế hoạch 2027 dự kiến thi 16–17/1, 20–21/3 và 22–23/5. Cửa sổ
 
 Tập ghi tên biến, đơn vị và điều kiện số nguyên trước khi lập mô hình. Khi có bảng số liệu, kiểm tra xem hiệu hay tỷ số liên tiếp ổn định. Với bài tối ưu, thử từng phương án khả thi và giải thích vì sao đã xét đủ. Phần Toán có trung bình 90 giây mỗi câu. Khi luyện một cụm chung dữ kiện, tính thời gian đọc cho cả cụm một lần.
 
-Trước buổi đầu, làm một nhóm câu trong đề tham khảo. Ghi số câu tự giải đúng, số câu khoanh đoán và thời gian đọc đề. Chọn hai chỗ cần sửa trước. Chẳng hạn, nếu sai vì chọn nhầm mẫu số, hãy luyện thêm hai bài có bảng số liệu và gạch chân nhóm đang được xét. Nếu sai vì đọc nhầm đồ thị, ghi trục, đơn vị và khoảng cần quan sát trước khi tính.
+### Thử với bài đầu tiên
 
-Sau một buổi luyện, chọn một câu sai và viết ra bước đầu tiên dẫn đến lỗi. Kiểm tra lại kết quả bằng phép thử khác: thay nghiệm vào phương trình, ước lượng độ lớn hoặc tìm một trường hợp biên. Sau hai ngày, giải lại từ trang trắng. Cuối tuần, dùng bộ câu mới để đo tiến bộ theo số câu đúng và số phút. Giữ cùng cách thống kê giữa các buổi để biết mình tiến bộ ở khâu nào.
+Trong bài thuê xe, thử lập bảng gồm số xe mỗi loại, tổng số chỗ và chi phí. Gạch bỏ những dòng không đủ chỗ trước khi so giá. Nếu chỉ giữ lại phương án rẻ nhất, bạn sẽ giải thích thế nào để người khác biết mình đã xét đủ các trường hợp?
 
-Đặt hẹn giờ trước khi luyện và ghi lại thời điểm bạn bắt đầu bí. Sau mỗi câu, đánh dấu một trong ba việc cần sửa: đọc đề, chọn cách giải hoặc tính toán. Ví dụ, nếu bạn có phương trình đúng nhưng tính nhầm phần trăm, hãy làm lại với số khác và ước lượng kết quả trước khi bấm máy. Sau hai ngày, làm lại câu sai từ trang trắng rồi so sánh với lần đầu.
+Ở bài thiết bị ghi lượt, ghi số lượt và số giờ của từng giai đoạn trên cùng một dòng. Nếu lấy trung bình cộng của hai tốc độ, bạn đang coi hai khoảng thời gian dài bằng nhau. So lại với số giờ thực tế.
+
+Với một câu đã khoanh đoán, viết riêng điều bạn biết chắc và điều còn phải thử. Đặt đồng hồ khi làm lại. Nếu dừng ở bước đọc đề, gạch dưới đúng từ quyết định cách giải. Nếu đã lập đúng phép tính, giữ lại dòng đó và dò phép tính tiếp theo.
+
+Sau hai ngày, che bài cũ rồi làm lại. Đặt hai bản nháp cạnh nhau. Ở dòng đầu tiên khác nhau, bạn giải thích được vì sao mình đổi cách làm không?
 
 ## Luyện tập có lời giải
 

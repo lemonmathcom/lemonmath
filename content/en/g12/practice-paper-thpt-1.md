@@ -7,6 +7,8 @@ type: exam
 
 This paper follows the three parts of the Vietnamese upper-secondary graduation exam: 12 multiple-choice questions, 4 true-or-false questions and 6 short-answer questions, all in 90 minutes. Part I gives 0.25 points per question. Part II gives up to 1 point per question, depending on how many statements you judge correctly. Part III gives 0.5 points per question. Print the sheet and work on paper first, as you would in the exam hall, then enter your answers below to get a mark out of 10. If you get a question wrong, don't worry: every solution names the revision lesson to go back to. A wrong answer here is the gentlest way to find out what needs more practice.
 
+Record when you move between sections. Afterwards, identify the section you rushed and allow it more time on the next paper.
+
 :::quiz exam
 ::mc NB
 The function $y=f(x)$ has the following table of variations:

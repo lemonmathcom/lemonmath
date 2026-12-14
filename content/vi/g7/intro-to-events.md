@@ -163,9 +163,9 @@ Vậy trò chơi không công bằng; sửa luật của Bình thành "số ch�
 :::
 
 :::warning Những sai lầm thường gặp
-- **Thấy hai khả năng thì cho xác suất là $\dfrac12$.** Sai: vòng quay có "có giải" hoặc "không giải", nên xác suất trúng giải là $\dfrac12$. Lí do sai: hai trường hợp này không đồng khả năng, một bên chiếm $7$ ô và một bên chiếm $5$ ô. Đúng: đếm các kết quả đồng khả năng ($12$ ô) rồi lấy $\dfrac{7}{12}$.
-- **Nghĩ rằng phép thử "nhớ" lần trước.** Sai: đồng xu vừa ra mặt sấp $5$ lần liên tiếp nên lần sau chắc chắn ra mặt ngửa. Lí do sai: mỗi lần tung là độc lập, đồng xu không nhớ. Đúng: lần nào cũng có $2$ kết quả đồng khả năng, xác suất ra mặt ngửa vẫn là $\dfrac12$.
-- **Đếm thiếu kết quả thuận lợi.** Sai: thẻ chia hết cho $5$ chỉ có thẻ $5$, nên xác suất là $\dfrac{1}{10}$. Lí do sai: bỏ sót thẻ $10$. Đúng: liệt kê hết $5$ và $10$, được $\dfrac{2}{10}=\dfrac15$.
+- **Thấy hai khả năng thì cho xác suất là $\dfrac12$.** **Dòng sai** vòng quay có "có giải" hoặc "không giải", nên xác suất trúng giải là $\dfrac12$. **Vì sao?** Hai trường hợp này không đồng khả năng, một bên chiếm $7$ ô và một bên chiếm $5$ ô. **Sửa lại** Đếm các kết quả đồng khả năng ($12$ ô) rồi lấy $\dfrac{7}{12}$.
+- **Nghĩ rằng phép thử "nhớ" lần trước.** **Dòng sai** đồng xu vừa ra mặt sấp $5$ lần liên tiếp nên lần sau chắc chắn ra mặt ngửa. **Vì sao?** Mỗi lần tung là độc lập, đồng xu không nhớ. **Sửa lại** Lần nào cũng có $2$ kết quả đồng khả năng, xác suất ra mặt ngửa vẫn là $\dfrac12$.
+- **Đếm thiếu kết quả thuận lợi.** **Dòng sai** thẻ chia hết cho $5$ chỉ có thẻ $5$, nên xác suất là $\dfrac{1}{10}$. **Vì sao?** Bỏ sót thẻ $10$. **Sửa lại** Liệt kê hết $5$ và $10$, được $\dfrac{2}{10}=\dfrac15$.
 :::
 
 **Kết nối.** Xác suất cũng viết được dưới dạng phần trăm: $\dfrac12$ là $50\%$, $\dfrac15$ là $20\%$. Bạn có thể ôn lại cách đổi qua lại ở bài [tỉ số phần trăm](lesson:ratio-percentage-problems).
@@ -194,7 +194,7 @@ Vậy trò chơi không công bằng; sửa luật của Bình thành "số ch�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Có kết quả nào khiến biến cố không xảy ra không?
 
 :::exercise
 Mỗi biến cố sau là chắc chắn, không thể hay ngẫu nhiên?

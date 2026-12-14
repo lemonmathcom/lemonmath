@@ -1004,10 +1004,10 @@ function chapterReviewPage(lang, ch) {
 /* Real exam paper (type: paper): where it comes from, how long it takes, and a timer to sit it like the real exam. */
 const PAPER_UI = {
   vi: { src: 'Nguồn đề', via: 'Đề gốc đăng trên', time: 'Thời gian làm bài', min: 'phút', start: 'Bắt đầu làm bài và bấm giờ', left: 'Còn lại', stop: 'Nộp bài', up: 'Hết giờ! Bài trắc nghiệm đã được tự động nộp. Hãy dừng bút và tự chấm phần tự luận theo lời giải.',
-    how: 'Cách làm: bấm nút bắt đầu, làm bài trên giấy (phần trắc nghiệm chọn ngay trên trang). Khi hết giờ hoặc bấm Nộp bài, bạn sẽ thấy điểm trắc nghiệm, đáp án và lời giải; phần tự luận hãy tự chấm theo hướng dẫn rồi nhập điểm vào ô ở mỗi bài.',
+    how: 'Chuẩn bị giấy nháp rồi bấm “Bắt đầu làm bài và bấm giờ”. Viết bài tự luận trên giấy và chọn đáp án trắc nghiệm ngay trên trang. Khi hết giờ hoặc khi bạn bấm “Nộp bài”, trang sẽ hiện điểm trắc nghiệm, đáp án và lời giải. Đối chiếu từng bài tự luận với hướng dẫn chấm rồi nhập điểm vào ô dưới bài đó.',
     rights: 'Đề thi thuộc về đơn vị ra đề; Lemonmath trình bày lại để học sinh luyện tập, kèm lời giải và hướng dẫn chấm. Nếu bạn là tác giả và muốn gỡ đề, hãy liên hệ Lemonmath.', total: 'Tổng điểm tự chấm', of: 'trên' },
   en: { src: 'Source', via: 'Original paper posted on', time: 'Time allowed', min: 'minutes', start: 'Start the paper and the timer', left: 'Time left', stop: 'Hand in', up: 'Time is up! The objective part has been handed in automatically. Put your pen down and mark the written part using the solutions.',
-    how: 'How it works: press start and work on paper (choose the objective answers on this page). When time runs out or you hand in, you see your objective score, the answers and the worked solutions; mark the written problems yourself with the marking guide and type your points into the box under each problem.',
+    how: 'Have paper ready and press “Start the paper and the timer”. Write your solutions on paper and select your answers to the objective questions on this page. When time runs out or you press “Hand in”, you will see your objective score, the answers and worked solutions. Use the marking guide to score each written problem and enter the mark in the box below it.',
     rights: 'The paper belongs to the body that set it; Lemonmath presents it for practice, with worked solutions and a marking guide. If you are the author and want it removed, please contact Lemonmath.', total: 'Your total (self-marked)', of: 'out of' }
 };
 function paperHead(lang, meta) {

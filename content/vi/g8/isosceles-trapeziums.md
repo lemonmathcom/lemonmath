@@ -176,10 +176,10 @@ Vậy mỗi bờ dài khoảng $3{,}61$ m (hai bờ bằng nhau) và cần lát 
 :::
 
 :::warning Những sai lầm thường gặp
-- **Cho rằng hai cạnh bên bằng nhau thì là hình thang cân.** Sai: hình thang có hai cạnh bên bằng nhau là hình thang cân. Lí do sai: hình bình hành (không phải hình chữ nhật) có hai cạnh bên bằng nhau nhưng hai góc ở đáy không bằng nhau. Đúng: dựa vào hai góc kề một đáy bằng nhau, hoặc hai đường chéo bằng nhau.
-- **Lấy sai cặp góc bằng nhau.** Sai: trong hình thang cân $ABCD$ ($AB\parallel CD$), $\widehat{A}=\widehat{D}$. Lí do sai: $\widehat{A}$ và $\widehat{D}$ ở trong cùng phía nên bù nhau. Đúng: $\widehat{A}=\widehat{B}$, $\widehat{C}=\widehat{D}$ và $\widehat{A}+\widehat{D}=180^\circ$.
-- **Lấy cạnh bên làm chiều cao.** Sai: chiều cao của hình thang cân bằng cạnh bên. Lí do sai: chiều cao là đoạn vuông góc với đáy, còn cạnh bên nghiêng nên dài hơn. Đúng: kẻ đường cao rồi dùng định lí Pythagore.
-- **Dùng dấu hiệu đường chéo cho tứ giác bất kì.** Sai: tứ giác có hai đường chéo bằng nhau là hình thang cân. Lí do sai: ta chỉ dùng dấu hiệu này khi tứ giác đã là hình thang. Đúng: trước hết phải có hai cạnh đối song song.
+- **Cho rằng hai cạnh bên bằng nhau thì là hình thang cân.** **Dòng sai** hình thang có hai cạnh bên bằng nhau là hình thang cân. **Vì sao?** Hình bình hành (không phải hình chữ nhật) có hai cạnh bên bằng nhau nhưng hai góc ở đáy không bằng nhau. **Sửa lại** Dựa vào hai góc kề một đáy bằng nhau, hoặc hai đường chéo bằng nhau.
+- **Lấy sai cặp góc bằng nhau.** **Dòng sai** trong hình thang cân $ABCD$ ($AB\parallel CD$), $\widehat{A}=\widehat{D}$. **Vì sao?** $\widehat{A}$ và $\widehat{D}$ ở trong cùng phía nên bù nhau. **Sửa lại** $\widehat{A}=\widehat{B}$, $\widehat{C}=\widehat{D}$ và $\widehat{A}+\widehat{D}=180^\circ$.
+- **Lấy cạnh bên làm chiều cao.** **Dòng sai** chiều cao của hình thang cân bằng cạnh bên. **Vì sao?** Chiều cao là đoạn vuông góc với đáy, còn cạnh bên nghiêng nên dài hơn. **Sửa lại** Kẻ đường cao rồi dùng định lí Pythagore.
+- **Dùng dấu hiệu đường chéo cho tứ giác bất kì.** **Dòng sai** tứ giác có hai đường chéo bằng nhau là hình thang cân. **Vì sao?** Ta chỉ dùng dấu hiệu này khi tứ giác đã là hình thang. **Sửa lại** Trước hết phải có hai cạnh đối song song.
 :::
 
 **Kết nối.** Hình thang cân dùng nhiều đến tam giác cân, tam giác bằng nhau và định lí Pythagore mà bạn đã học. Nó cũng có trục đối xứng là đường thẳng đi qua trung điểm hai đáy. Ở các bài sau, ta xét hình bình hành, hình chữ nhật, hình thoi và hình vuông, đều là những tứ giác có các cặp cạnh đối song song.
@@ -208,7 +208,7 @@ Vậy mỗi bờ dài khoảng $3{,}61$ m (hai bờ bằng nhau) và cần lát 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai góc nào nằm cùng phía của một cạnh bên giữa hai đáy song song?
 
 :::exercise
 Hình thang $ABCD$ ($AB\parallel CD$) có $\widehat{A}=120^\circ$ và $\widehat{B}=100^\circ$. Tính $\widehat{D}$ và $\widehat{C}$.

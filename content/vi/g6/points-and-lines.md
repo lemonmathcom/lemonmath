@@ -65,7 +65,7 @@ Trong ba điểm thẳng hàng $A$, $B$, $C$ ở hình trên, điểm $B$ **nằ
 Trong ba điểm thẳng hàng, có một và chỉ một điểm nằm giữa hai điểm còn lại.
 :::
 
-Để kiểm tra ba điểm có thẳng hàng không, ta đặt mép thước đi qua hai điểm rồi xem điểm thứ ba có nằm trên mép thước không.
+Để kiểm tra ba điểm có thẳng hàng hay không, bạn đặt mép thước đi qua hai điểm rồi xem điểm thứ ba có nằm trên mép thước đó không.
 
 ## Hai đường thẳng cắt nhau, song song
 
@@ -225,10 +225,10 @@ Vậy có tất cả $10$ đường thẳng.
 :::
 
 :::warning Những chỗ hay nhầm
-- **Viết tên tia không bắt đầu bằng gốc.** Sai: gọi tia gốc $O$ đi về phía $x$ là "tia $xO$". Vì sao sai: tên tia luôn đọc, viết gốc trước. Đúng: tia $Ox$.
-- **Cho rằng hai tia chung gốc là hai tia đối nhau.** Sai: $B$ nằm giữa $A$ và $C$, nên $AB$ và $AC$ là hai tia đối nhau. Vì sao sai: $AB$ và $AC$ chung gốc nhưng cùng đi về một phía, chúng trùng nhau. Đúng: hai tia đối nhau là $BA$ và $BC$.
-- **Đếm trùng đường thẳng.** Sai: năm điểm không có ba điểm nào thẳng hàng cho $5\cdot4=20$ đường thẳng. Vì sao sai: mỗi đường thẳng được đếm hai lần, từ mỗi đầu một lần. Đúng: $20:2=10$ đường thẳng.
-- **Nghĩ rằng hai đường thẳng không cắt nhau trên hình là song song.** Sai: hai đoạn vẽ trên giấy chưa chạm nhau nên hai đường thẳng song song. Vì sao sai: đường thẳng kéo dài mãi; hai đường có thể cắt nhau ở ngoài trang giấy. Đúng: chỉ song song khi chúng không có điểm chung nào, dù kéo dài bao xa.
+- **Viết tên tia không bắt đầu bằng gốc.** **Dòng sai** gọi tia gốc $O$ đi về phía $x$ là "tia $xO$". **Vì sao?** Tên tia luôn đọc, viết gốc trước. **Sửa lại** Tia $Ox$.
+- **Cho rằng hai tia chung gốc là hai tia đối nhau.** **Dòng sai** $B$ nằm giữa $A$ và $C$, nên $AB$ và $AC$ là hai tia đối nhau. **Vì sao?** $AB$ và $AC$ chung gốc nhưng cùng đi về một phía, chúng trùng nhau. **Sửa lại** Hai tia đối nhau là $BA$ và $BC$.
+- **Đếm trùng đường thẳng.** **Dòng sai** năm điểm không có ba điểm nào thẳng hàng cho $5\cdot4=20$ đường thẳng. **Vì sao?** Mỗi đường thẳng được đếm hai lần, từ mỗi đầu một lần. **Sửa lại** $20:2=10$ đường thẳng.
+- **Nghĩ rằng hai đường thẳng không cắt nhau trên hình là song song.** **Dòng sai** hai đoạn vẽ trên giấy chưa chạm nhau nên hai đường thẳng song song. **Vì sao?** Đường thẳng kéo dài mãi; hai đường có thể cắt nhau ở ngoài trang giấy. **Sửa lại** Chỉ song song khi chúng không có điểm chung nào, dù kéo dài bao xa.
 :::
 
 ## Thuật ngữ
@@ -259,7 +259,7 @@ Bác bảo vệ ở đầu bài chỉ cần hai cọc, vì hai điểm đã xác
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Đặt thước thế nào để kiểm tra một điểm có nằm trên đường thẳng?
 
 :::exercise
 Vẽ đường thẳng $a$. Lấy hai điểm $M$, $N$ thuộc đường thẳng $a$ và hai điểm $P$, $Q$ không thuộc đường thẳng $a$. Viết các quan hệ đó bằng kí hiệu.

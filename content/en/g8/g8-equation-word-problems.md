@@ -121,9 +121,9 @@ So in $7$ years the mother will be $3$ times as old as the child.
 :::
 
 :::warning Mistakes to watch out for
-- **Not checking the solution against the conditions.** Wrong: answering "the numbers are $19.5$ and $20.5$" for two consecutive natural numbers with sum $40$. Why it is wrong: a natural number has no decimal part. Right: reject the solution and conclude that no such numbers exist.
-- **Mixing units.** Wrong: writing $40(x+30)$ when speeds are in km/h and the extra time is $30$ minutes. Why it is wrong: $x$ is in hours, so $30$ minutes must be $0.5$ hours. Right: $40(x+0.5)$.
-- **Setting up a percentage relation wrongly.** Wrong: the price after a $20\%$ discount is $360\,000$ dong, so the original price is $360\,000+0.2\cdot360\,000=432\,000$ dong. Why it is wrong: $20\%$ is of the original price, not of the reduced price; $432\,000\cdot0.8=345\,600\neq360\,000$. Right: $0.8x=360\,000$ gives $x=450\,000$.
+- **Not checking the solution against the conditions.** **Incorrect** answering "the numbers are $19.5$ and $20.5$" for two consecutive natural numbers with sum $40$. **Why?** a natural number has no decimal part. **Correction** Reject the solution and conclude that no such numbers exist.
+- **Mixing units.** **Incorrect** writing $40(x+30)$ when speeds are in km/h and the extra time is $30$ minutes. **Why?** $x$ is in hours, so $30$ minutes must be $0.5$ hours. **Correction** $40(x+0.5)$.
+- **Setting up a percentage relation wrongly.** **Incorrect** the price after a $20\%$ discount is $360\,000$ dong, so the original price is $360\,000+0.2\cdot360\,000=432\,000$ dong. **Why?** $20\%$ is of the original price, not of the reduced price; $432\,000\cdot0.8=345\,600\neq360\,000$. **Correction** $0.8x=360\,000$ gives $x=450\,000$.
 :::
 
 **Connections.** This lesson uses the method of [linear equations in one unknown](lesson:linear-equations-one-unknown) directly, together with the formulas for distance, perimeter and percentages from earlier years. Translating words into equations is an important skill, because it is the bridge between mathematics and problems from real life.
@@ -151,7 +151,7 @@ So in $7$ years the mother will be $3$ times as old as the child.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How could you use the sum to express the second number in terms of the first?
 
 :::exercise
 Find two numbers whose sum is $65$ and whose difference is $11$.

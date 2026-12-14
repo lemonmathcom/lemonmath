@@ -124,6 +124,8 @@ A **cumulative frequency** graph plots the running total against the upper end o
 
 ## Similar exercises
 
+**A question to start with.** Does swapping two different die scores give a different ordered outcome?
+
 :::exercise
 Two fair six-sided dice are rolled. Find the probability that the total is $8$.
 

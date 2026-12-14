@@ -44,9 +44,9 @@ Thực hiện một trò chơi, thí nghiệm $n$ lần. Nếu sự kiện $A$ x
 $$\dfrac{k}{n}=\dfrac{\text{số lần sự kiện } A \text{ xảy ra}}{\text{tổng số lần thực hiện}}.$$
 :::
 
-Xác suất thực nghiệm là một số từ $0$ đến $1$. Số càng gần $1$ thì sự kiện càng hay xảy ra; càng gần $0$ thì càng hiếm. Nó phụ thuộc vào lần thử nghiệm: làm thêm vài chục lần nữa, con số có thể thay đổi một chút. Nhưng làm càng nhiều lần, con số ấy càng ổn định.
+Xác suất thực nghiệm là một số từ $0$ đến $1$. Số càng gần $1$ thì sự kiện càng hay xảy ra, còn càng gần $0$ thì càng hiếm. Con số này phụ thuộc vào lần thử nghiệm, làm thêm vài chục lần thì nó có thể thay đổi một chút, nhưng làm càng nhiều lần thì càng ổn định.
 
-Bạn Minh gieo một con xúc xắc $50$ lần và ghi lại số lần xuất hiện mỗi mặt. Kết quả được biểu diễn bằng biểu đồ cột sau.
+Minh gieo một con xúc xắc $50$ lần và ghi lại số lần xuất hiện của mỗi mặt. Kết quả được biểu diễn bằng biểu đồ cột dưới đây.
 
 :::diagram Số lần xuất hiện mỗi mặt trong $50$ lần gieo xúc xắc
 alt: Biểu đồ cột sáu cột ứng với các mặt 1 đến 6 của xúc xắc, cao lần lượt 7, 9, 8, 10, 6, 10 lần
@@ -255,10 +255,10 @@ Vậy quầy nên chuẩn bị khoảng $150$ cốc sữa đậu nành.
 :::
 
 :::warning Những chỗ hay nhầm
-- **Nhầm "có thể xảy ra" với "chắc chắn xảy ra".** Sai: "Tung đồng xu $10$ lần chắc chắn có $5$ lần ngửa." Vì sao sai: mỗi lần tung là may rủi; $10$ lần có thể ra $3$, $5$ hay $7$ lần ngửa. Đúng: chỉ có thể nói số lần ngửa thường vào khoảng một nửa.
-- **Lấy số lần xảy ra làm xác suất.** Sai: xác suất thực nghiệm của "mặt sấp" là $18$. Vì sao sai: xác suất thực nghiệm là tỉ số, phải chia cho tổng số lần. Đúng: $\dfrac{18}{40}=0{,}45$.
-- **Chia cho số kết quả có thể thay vì số lần thực hiện.** Sai: gieo xúc xắc $50$ lần, mặt $6$ xuất hiện $10$ lần, nên xác suất thực nghiệm là $\dfrac{10}{6}$. Vì sao sai: mẫu số là tổng số lần gieo. Đúng: $\dfrac{10}{50}=\dfrac15$.
-- **Tin rằng "lần trước ra sấp thì lần này phải ra ngửa".** Sai: đã ra sấp $4$ lần liền nên lần sau chắc chắn ra ngửa. Vì sao sai: đồng xu không "nhớ" những lần trước; mỗi lần tung vẫn có thể ra sấp. Đúng: kết quả lần sau vẫn là may rủi.
+- **Nhầm "có thể xảy ra" với "chắc chắn xảy ra".** **Dòng sai** "Tung đồng xu $10$ lần chắc chắn có $5$ lần ngửa." **Vì sao?** Mỗi lần tung là may rủi; $10$ lần có thể ra $3$, $5$ hay $7$ lần ngửa. **Sửa lại** Chỉ có thể nói số lần ngửa thường vào khoảng một nửa.
+- **Lấy số lần xảy ra làm xác suất.** **Dòng sai** xác suất thực nghiệm của "mặt sấp" là $18$. **Vì sao?** Xác suất thực nghiệm là tỉ số, phải chia cho tổng số lần. **Sửa lại** $\dfrac{18}{40}=0{,}45$.
+- **Chia cho số kết quả có thể thay vì số lần thực hiện.** **Dòng sai** gieo xúc xắc $50$ lần, mặt $6$ xuất hiện $10$ lần, nên xác suất thực nghiệm là $\dfrac{10}{6}$. **Vì sao?** Mẫu số là tổng số lần gieo. **Sửa lại** $\dfrac{10}{50}=\dfrac15$.
+- **Tin rằng "lần trước ra sấp thì lần này phải ra ngửa".** **Dòng sai** đã ra sấp $4$ lần liền nên lần sau chắc chắn ra ngửa. **Vì sao?** Đồng xu không "nhớ" những lần trước; mỗi lần tung vẫn có thể ra sấp. **Sửa lại** Kết quả lần sau vẫn là may rủi.
 :::
 
 ## Thuật ngữ
@@ -287,7 +287,7 @@ Trọng tài ở đầu bài không biết đồng xu sẽ ra mặt nào, nhưng
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Trong mỗi trò chơi, ta cần ghi lại điều gì sau một lượt?
 
 :::exercise
 Liệt kê các kết quả có thể trong mỗi trò chơi sau:

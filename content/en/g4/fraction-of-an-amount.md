@@ -123,9 +123,9 @@ So $\dfrac{1}{2}$ of $\dfrac{3}{4}$ m is $\dfrac{3}{8}$ m.
 :::
 
 :::warning Mistakes to watch out for
-- **Dividing by the numerator and multiplying by the denominator.** Wrong: $\dfrac{2}{5}$ of $30$ is $30\div2\times5=75$. Why it is wrong: we must divide by the **denominator** and multiply by the **numerator**. Right: $30\div5\times2=12$.
-- **Multiplying by the denominator without dividing.** Wrong: $\dfrac{1}{4}$ of $24$ is $24\times4=96$. Why it is wrong: $\dfrac{1}{4}$ is less than $1$, so the result must be less than $24$. Right: $24\div4=6$.
-- **Forgetting the unit.** Wrong: "Answer: $20$". Why it is wrong: the question asks for a number of students, so the answer must state the unit. Right: "Answer: $20$ students".
+- **Dividing by the numerator and multiplying by the denominator.** **Incorrect** $\dfrac{2}{5}$ of $30$ is $30\div2\times5=75$. **Why?** We must divide by the **denominator** and multiply by the **numerator**. **Correction** $30\div5\times2=12$.
+- **Multiplying by the denominator without dividing.** **Incorrect** $\dfrac{1}{4}$ of $24$ is $24\times4=96$. **Why?** $\dfrac{1}{4}$ is less than $1$, so the result must be less than $24$. **Correction** $24\div4=6$.
+- **Forgetting the unit.** **Incorrect** "Answer: $20$". **Why?** The question asks for a number of students, so the answer must state the unit. **Correction** "Answer: $20$ students".
 :::
 
 ## Key terms
@@ -150,7 +150,7 @@ So $\dfrac{1}{2}$ of $\dfrac{3}{4}$ m is $\dfrac{3}{8}$ m.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many equal shares of twenty would give you quarters?
 
 :::exercise
 Find $\dfrac{3}{4}$ of $20$.

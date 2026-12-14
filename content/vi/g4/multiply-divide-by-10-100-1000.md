@@ -121,9 +121,9 @@ Số bao đóng được là $7\,000:100=70$ (bao).
 :::
 
 :::warning Những lỗi em hay gặp
-- **Thêm thiếu chữ số 0.** Sai: $35\times100=350$. Vì sao sai: nhân với $100$ phải thêm hai chữ số 0, còn $350$ chỉ thêm một chữ số 0. Đúng: $35\times100=3\,500$.
-- **Bỏ thừa chữ số 0.** Sai: $4\,000:100=4$. Vì sao sai: chia cho $100$ chỉ bỏ hai chữ số 0, không bỏ cả ba chữ số. Đúng: $4\,000:100=40$.
-- **Bỏ nhiều chữ số 0 hơn số có.** Sai: $4\,250:100=425$. Vì sao sai: số $4\,250$ chỉ có một chữ số 0 ở cuối nên chỉ chia hết cho $10$, không thể bỏ hai chữ số 0. Đúng: $4\,250:10=425$.
+- **Thêm thiếu chữ số 0.** **Dòng sai** $35\times100=350$. **Vì sao?** Nhân với $100$ phải thêm hai chữ số 0, còn $350$ chỉ thêm một chữ số 0. **Sửa lại** $35\times100=3\,500$.
+- **Bỏ thừa chữ số 0.** **Dòng sai** $4\,000:100=4$. **Vì sao?** Chia cho $100$ chỉ bỏ hai chữ số 0, không bỏ cả ba chữ số. **Sửa lại** $4\,000:100=40$.
+- **Bỏ nhiều chữ số 0 hơn số có.** **Dòng sai** $4\,250:100=425$. **Vì sao?** Số $4\,250$ chỉ có một chữ số 0 ở cuối nên chỉ chia hết cho $10$, không thể bỏ hai chữ số 0. **Sửa lại** $4\,250:10=425$.
 :::
 
 ## Thuật ngữ
@@ -148,7 +148,7 @@ Số bao đóng được là $7\,000:100=70$ (bao).
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Nhân với mười thì mỗi chữ số chuyển sang hàng nào?
 
 :::exercise
 Tính nhẩm: $36\times10$; $36\times100$; $36\times1\,000$.

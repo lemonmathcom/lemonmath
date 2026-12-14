@@ -11,7 +11,7 @@ minutes: 20
 - Trình bày bài giải gọn gàng, có đáp số kèm đơn vị và biết thử lại.
 :::
 
-Mẹ mua $3$ túi gạo tẻ, mỗi túi $5$ kg, và mua thêm $8$ kg gạo nếp. Hỏi mẹ mua tất cả bao nhiêu ki-lô-gam gạo?
+Mẹ mua $3$ túi gạo tẻ, mỗi túi nặng $5$ kg, và mua thêm $8$ kg gạo nếp. Hỏi tổng cộng mẹ mua bao nhiêu ki-lô-gam gạo?
 
 Đề bài chỉ cho số túi, số ki-lô-gam mỗi túi và số gạo nếp. Em chưa biết ngay mẹ mua bao nhiêu gạo tẻ, nên chưa cộng được. Bài này dạy em cách làm khi gặp tình huống như vậy.
 
@@ -114,9 +114,9 @@ $$8+24=32\ \text{(con)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Chỉ làm một bước.** Sai: mẹ mua $3$ túi gạo, mỗi túi $5$ kg, thêm $8$ kg gạo nếp: $5+8=13$ kg. Vì sao sai: em quên rằng có $3$ túi. Đúng: $5\times 3+8=23$ kg.
-- **Không dùng kết quả của bước thứ nhất.** Sai: $48:6=8$, rồi $48-3=45$. Vì sao sai: bước thứ hai phải dùng số $8$ vừa tìm được. Đúng: $8-3=5$.
-- **Ghi sai đơn vị ở bước thứ nhất.** Sai: "$12\times 5=60$ (thùng)". Vì sao sai: $60$ là số chai chứ không phải số thùng. Đúng: "$12\times 5=60$ (chai)".
+- **Chỉ làm một bước.** **Dòng sai** mẹ mua $3$ túi gạo, mỗi túi $5$ kg, thêm $8$ kg gạo nếp: $5+8=13$ kg. **Vì sao?** Em quên rằng có $3$ túi. **Sửa lại** $5\times 3+8=23$ kg.
+- **Không dùng kết quả của bước thứ nhất.** **Dòng sai** $48:6=8$, rồi $48-3=45$. **Vì sao?** Bước thứ hai phải dùng số $8$ vừa tìm được. **Sửa lại** $8-3=5$.
+- **Ghi sai đơn vị ở bước thứ nhất.** **Dòng sai** "$12\times 5=60$ (thùng)". **Vì sao?** $60$ là số chai chứ không phải số thùng. **Sửa lại** "$12\times 5=60$ (chai)".
 :::
 
 **Kết nối.** Bài này dùng lại bốn phép tính em đã học, cùng các bài về gấp lên và giảm đi một số lần. Sau này em sẽ gặp những bài toán có nhiều bước hơn, và cách làm vẫn là tìm từng số cần biết trước.
@@ -142,7 +142,7 @@ $$8+24=32\ \text{(con)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Sau lần đầu, lượng dầu trong thùng thay đổi thế nào?
 
 :::exercise
 Một thùng có $36$ lít dầu. Người ta đổ thêm $25$ lít, rồi dùng đi $40$ lít. Hỏi trong thùng còn lại bao nhiêu lít dầu?

@@ -14,6 +14,8 @@ type: guide
 
 Look honestly at how you revise. Have you ever spent three weeks on the topic you already liked, nothing on the one you feared, and saved every past paper for the last weekend? Many students do not fail an exam because they did not work. They fail because the work was spread badly. A plan fixes that. Twelve weeks is a good length for a major exam such as the grade 10 entrance exam, the national graduation exam, the SAT or an AP exam. With less time, shorten each phase in proportion.
 
+Pick two questions from your last paper that you want to solve unaided by the end of the week. Schedule one session to study the method and another to retry with the solution closed.
+
 ## Three phases
 
 | Weeks | Phase | Main aim | Share of time on full papers |

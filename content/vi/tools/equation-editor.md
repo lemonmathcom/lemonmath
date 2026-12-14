@@ -3,6 +3,10 @@ title: Soạn công thức toán trực tuyến, chép LaTeX hoặc lưu ảnh
 description: Gõ công thức toán bằng bàn phím toán, xem trước ngay, chép mã LaTeX hay MathML sang Word, lưu công thức thành ảnh SVG hoặc PNG nền trong suốt.
 ---
 
+## Thử một ví dụ
+
+Bạn cần viết một phân số có cả một tổng ở tử? Thử nhập phân số trước. Điền tổng vào ô trên rồi chuyển xuống ô dưới. Kiểm tra xem dấu cộng có nằm gọn trên gạch phân số chưa.
+
 ## Cách dùng
 
 1. Gõ công thức vào ô trên cùng. Trên điện thoại và máy tính bảng, bàn phím toán tự hiện ra; trên máy tính, bấm **Bàn phím toán** khi cần, hoặc gõ thẳng: `/` tạo phân số, `^` tạo số mũ, `sqrt` tạo căn.

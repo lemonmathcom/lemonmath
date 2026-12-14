@@ -124,8 +124,8 @@ Kiểm tra: $6+4=10$ lần. Cả hai màu đều xuất hiện, đúng với "c�
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm "có thể" với "chắc chắn".** Sai: hộp có $1$ bi đỏ và $9$ bi xanh, nói "chắc chắn lấy được bi xanh". Vì sao sai: bi đỏ vẫn nằm trong hộp, nên vẫn có thể lấy được bi đỏ. Đúng: lấy được bi xanh là có thể.
-- **Nhầm "rất ít" với "không thể".** Sai: hộp có $1$ bi đỏ, nói "không thể lấy được bi đỏ". Vì sao sai: bi đỏ có trong hộp. Đúng: có thể lấy được bi đỏ.
+- **Nhầm "có thể" với "chắc chắn".** **Dòng sai** hộp có $1$ bi đỏ và $9$ bi xanh, nói "chắc chắn lấy được bi xanh". **Vì sao?** Bi đỏ vẫn nằm trong hộp, nên vẫn có thể lấy được bi đỏ. **Sửa lại** Lấy được bi xanh là có thể.
+- **Nhầm "rất ít" với "không thể".** **Dòng sai** hộp có $1$ bi đỏ, nói "không thể lấy được bi đỏ". **Vì sao?** Bi đỏ có trong hộp. **Sửa lại** Có thể lấy được bi đỏ.
 - **Không nhìn vào hộp.** Sai: trả lời mà không xem trong hộp có gì. Đúng: luôn xem trong hộp có những gì trước khi trả lời.
 Đừng lo nếu lúc đầu em còn lẫn. Cứ nhớ nhìn vào hộp trước, rồi mới trả lời.
 :::
@@ -153,7 +153,7 @@ Quay lại chiếc hộp của Mai ở đầu bài: hộp chỉ có bi đỏ, n�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em thử tự làm trước đã. Nếu bí, em đọc gợi ý, rồi mới mở lời giải để so với bài của mình.
+**Gợi ý cho bài đầu.** Có thể lấy được màu bi nào trong hộp?
 
 :::exercise
 Một hộp có $5$ viên bi xanh. Nhắm mắt lấy ra một viên. Hãy nói khả năng của:

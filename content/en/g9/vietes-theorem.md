@@ -205,7 +205,7 @@ Back to Minh's question: it was not luck. There is a real rule, and it lets us f
 
 ## Practice
 
-Each exercise comes with what you need and a few steps to start. Try it yourself first. If you get stuck, open the solution, then try again in your own way.
+**A question to start with.** What must you check before applying Vieta’s formulas to real roots?
 
 :::exercise
 Without solving, find the sum and the product of the roots (if any) of each equation:

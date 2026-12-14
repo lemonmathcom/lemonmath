@@ -152,9 +152,9 @@ point: (4, 48) "(4, 48)" below-right
 :::
 
 :::warning Mistakes to watch out for
-- **Confusing a function with a one-to-one relation.** Wrong: "the table $x:1,2$ with $y:5,5$ is not a function because the two $y$ values are equal". Why it is wrong: the definition requires only that each $x$ has exactly one $y$. Right: it is still a function; a relation fails only when one $x$ gives two different $y$.
-- **Evaluating at a point outside the domain.** Wrong: $f(2)=\dfrac{3}{2-2}=\dfrac30=0$ for $f(x)=\dfrac{3}{x-2}$. Why it is wrong: we cannot divide by $0$, so $f(2)$ is not defined. Right: check the domain before substituting.
-- **Swapping the $x$- and $y$-coordinates.** Wrong: plotting the point $(3, 1)$ at the position $(1, 3)$. Why it is wrong: coordinates are written with the $x$-coordinate first and the $y$-coordinate second. Right: $(3, 1)$ is at $3$ along the $x$-axis and $1$ up.
+- **Confusing a function with a one-to-one relation.** **Incorrect** "the table $x:1,2$ with $y:5,5$ is not a function because the two $y$ values are equal". **Why?** The definition requires only that each $x$ has exactly one $y$. **Correction** It is still a function; a relation fails only when one $x$ gives two different $y$.
+- **Evaluating at a point outside the domain.** **Incorrect** $f(2)=\dfrac{3}{2-2}=\dfrac30=0$ for $f(x)=\dfrac{3}{x-2}$. **Why?** We cannot divide by $0$, so $f(2)$ is not defined. **Correction** Check the domain before substituting.
+- **Swapping the $x$- and $y$-coordinates.** **Incorrect** plotting the point $(3, 1)$ at the position $(1, 3)$. **Why?** Coordinates are written with the $x$-coordinate first and the $y$-coordinate second. **Correction** $(3, 1)$ is at $3$ along the $x$-axis and $1$ up.
 :::
 
 **Connections.** This lesson uses linear equations from [linear equations in one unknown](lesson:linear-equations-one-unknown) to find $x$ when $f(x)$ is known, and the coordinate plane from earlier years. It prepares the lesson on [the gradient of a straight line](lesson:gradient-of-a-line), where we study graphs of the form $y=ax+b$ like the line we have just drawn.
@@ -183,7 +183,7 @@ point: (4, 48) "(4, 48)" below-right
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Does any input in the table have two different outputs?
 
 :::exercise
 In each table, is $y$ a function of $x$?

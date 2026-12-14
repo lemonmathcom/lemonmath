@@ -110,10 +110,10 @@ The probability of no defect is $1-0.17=0.83$. So $17\%$ of products have at lea
 :::
 
 :::warning Common mistakes
-- **Adding the two probabilities directly.** Wrong: $P(A\cup B)=P(A)+P(B)$ for all $A$, $B$. Why it is wrong: the common part $A\cap B$ is counted twice. Right: $P(A\cup B)=P(A)+P(B)-P(AB)$; only for mutually exclusive events does the last term vanish.
-- **Forgetting that a probability cannot exceed $1$.** Wrong: $P(A\cup B)=0.7+0.6=1.3$. Why it is wrong: probabilities always lie between $0$ and $1$; a result above $1$ signals that $P(AB)$ was not subtracted. Right: $P(A\cup B)=0.7+0.6-P(AB)\le1$.
-- **Finding "at least one" by adding.** Wrong: $P(\text{at least one }6)=\dfrac16+\dfrac16=\dfrac13$. Why it is wrong: the events "first roll is $6$" and "second roll is $6$" are not mutually exclusive. Right: $1-\left(\dfrac56\right)^2=\dfrac{11}{36}$.
-- **Using $P(A)\,P(B)$ when the events are not independent.** Wrong: $P(AB)=P(A)\,P(B)$ for every pair of events. Why it is wrong: the equality holds only for independent events. Right: check independence first, or count the common part directly.
+- **Adding the two probabilities directly.** **Incorrect** $P(A\cup B)=P(A)+P(B)$ for all $A$, $B$. **Why?** The common part $A\cap B$ is counted twice. **Correction** $P(A\cup B)=P(A)+P(B)-P(AB)$; only for mutually exclusive events does the last term vanish.
+- **Forgetting that a probability cannot exceed $1$.** **Incorrect** $P(A\cup B)=0.7+0.6=1.3$. **Why?** Probabilities always lie between $0$ and $1$; a result above $1$ signals that $P(AB)$ was not subtracted. **Correction** $P(A\cup B)=0.7+0.6-P(AB)\le1$.
+- **Finding "at least one" by adding.** **Incorrect** $P(\text{at least one }6)=\dfrac16+\dfrac16=\dfrac13$. **Why?** The events "first roll is $6$" and "second roll is $6$" are not mutually exclusive. **Correction** $1-\left(\dfrac56\right)^2=\dfrac{11}{36}$.
+- **Using $P(A)\,P(B)$ when the events are not independent.** **Incorrect** $P(AB)=P(A)\,P(B)$ for every pair of events. **Why?** The equality holds only for independent events. **Correction** Check independence first, or count the common part directly.
 :::
 
 **Connections.** This lesson uses [union, intersection and independent events](lesson:union-intersection-events): the addition rule is the probability version of the count $n(A\cup B)=n(A)+n(B)-n(A\cap B)$. In practice, quality inspectors, insurers and survey designers use this rule to find the chance of at least one fault or at least one characteristic.
@@ -143,7 +143,7 @@ The probability of no defect is $1-0.17=0.83$. So $17\%$ of products have at lea
 
 ## Practice
 
-Each exercise has the knowledge needed and hints on the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which faces of the die satisfy both conditions?
 
 :::exercise
 Roll a fair die. Find the probability that the number is even or divisible by $3$.

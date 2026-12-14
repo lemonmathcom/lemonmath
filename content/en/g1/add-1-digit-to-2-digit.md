@@ -118,7 +118,7 @@ So that answers the question we began with: Nam's marbles are found by adding th
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to start you off. Try it yourself first, and open the solution only when you want to check or when you are stuck.
+**A question to start with.** Which digit changes when you add two ones?
 
 :::exercise
 Work out $36+2$.

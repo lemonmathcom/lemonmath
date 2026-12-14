@@ -168,10 +168,10 @@ $$\cos(\overrightarrow{A'C}, \overrightarrow{AB})=\frac{1}{\sqrt3\cdot1}=\frac{1
 :::
 
 :::warning Common mistakes
-- **Treating the scalar product as a vector.** Wrong: $(1, 2, 2)\cdot(2, -1, 2)=(2, -2, 4)$. Why it is wrong: the scalar product is a number. Right: $2-2+4=4$.
+- **Treating the scalar product as a vector.** **Incorrect** $(1, 2, 2)\cdot(2, -1, 2)=(2, -2, 4)$. **Why?** The scalar product is a number. **Correction** $2-2+4=4$.
 - **Forgetting the square root for a length.** Wrong: $|(1, 2, 2)|=1+4+4=9$. Right: $|(1, 2, 2)|=\sqrt9=3$.
 - **Testing collinearity with ratios when a coordinate is $0$.** For $(0, 2, 4)$ and $(0, 1, 2)$ the ratio $\frac00$ is meaningless. Right: find $k$ from a non-zero coordinate: $(0, 2, 4)=2(0, 1, 2)$, so the vectors are collinear.
-- **Taking the angle between vectors that do not share a starting point.** Wrong: using $\overrightarrow{PT}$ and $\overrightarrow{TQ}$ to find $\angle PTQ$. Why it is wrong: $\overrightarrow{PT}=-\overrightarrow{TP}$ changes the sign of the cosine and gives $180^\circ-69.1^\circ$. Right: use $\overrightarrow{TP}$ and $\overrightarrow{TQ}$.
+- **Taking the angle between vectors that do not share a starting point.** **Incorrect** using $\overrightarrow{PT}$ and $\overrightarrow{TQ}$ to find $\angle PTQ$. **Why?** $\overrightarrow{PT}=-\overrightarrow{TP}$ changes the sign of the cosine and gives $180^\circ-69.1^\circ$. **Correction** Use $\overrightarrow{TP}$ and $\overrightarrow{TQ}$.
 
 The first and the last are where most people slip. Before you find an angle, check that the two vectors start at the same point.
 :::
@@ -202,7 +202,7 @@ Back to the tent: from the coordinates of three points alone, we found the angle
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which components should you pair when adding the vectors?
 
 :::exercise
 Let $\vec{u}=(2, -1, 3)$ and $\vec{v}=(-1, 4, 0)$. Find $\vec{u}+\vec{v}$, $3\vec{u}-2\vec{v}$ and $\vec{u}\cdot\vec{v}$.

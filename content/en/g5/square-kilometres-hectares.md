@@ -68,7 +68,7 @@ So the area of the reserve is $24\ \text{km}^2$.
 :::
 
 :::warning Mistakes to watch out for
-- **Using $1\ \text{km}^2=1000\ \text{m}^2$.** Wrong: $3\ \text{km}^2=3000\ \text{m}^2$. Why it is wrong: $1\ \text{km}^2$ is a square with side $1000$ m, with area $1000\times1000$. Right: $3\ \text{km}^2=3\,000\,000\ \text{m}^2$.
+- **Using $1\ \text{km}^2=1000\ \text{m}^2$.** **Incorrect** $3\ \text{km}^2=3000\ \text{m}^2$. **Why?** $1\ \text{km}^2$ is a square with side $1000$ m, with area $1000\times1000$. **Correction** $3\ \text{km}^2=3\,000\,000\ \text{m}^2$.
 :::
 
 ## Hectares
@@ -83,7 +83,7 @@ $$1\ \text{ha}=100\times100=10\,000\ \text{m}^2.$$
 Since $1\ \text{km}^2=1\,000\,000\ \text{m}^2$, we have $1\ \text{km}^2=100$ ha.
 :::
 
-Why is $1\ \text{km}^2=100$ ha? A square with side $1$ km can be cut into $10\times10=100$ squares with side $100$ m, and each of those squares is $1$ ha.
+Why is $1\ \text{km}^2=100$ ha? A square with $1$ km sides can be split into $10\times10=100$ squares with $100$ m sides, and each of those squares is $1$ ha.
 
 ### Examples
 
@@ -114,7 +114,7 @@ So the field is $3$ ha.
 :::
 
 :::warning Mistakes to watch out for
-- **Using $1$ ha $=1000\ \text{m}^2$.** Wrong: $4$ ha $=4000\ \text{m}^2$. Why it is wrong: $1$ ha is a square with side $100$ m, with area $100\times100$. Right: $4$ ha $=40\,000\ \text{m}^2$.
+- **Using $1$ ha $=1000\ \text{m}^2$.** **Incorrect** $4$ ha $=4000\ \text{m}^2$. **Why?** $1$ ha is a square with side $100$ m, with area $100\times100$. **Correction** $4$ ha $=40\,000\ \text{m}^2$.
 :::
 
 ## Units of area
@@ -164,7 +164,7 @@ So the first plot is larger, by $15\,000\ \text{m}^2$.
 :::
 
 :::warning Mistakes to watch out for
-- **Using $1\ \text{km}^2=10$ ha.** Wrong: $1\ \text{km}^2=10$ ha because $1$ km $=10$ hm. Why it is wrong: units of area are $10\times10$ times apart. Right: $1\ \text{km}^2=100$ ha.
+- **Using $1\ \text{km}^2=10$ ha.** **Incorrect** $1\ \text{km}^2=10$ ha because $1$ km $=10$ hm. **Why?** Units of area are $10\times10$ times apart. **Correction** $1\ \text{km}^2=100$ ha.
 :::
 
 ## Key terms
@@ -191,7 +191,7 @@ So the first plot is larger, by $15\,000\ \text{m}^2$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many metres long is each side of a square kilometre?
 
 :::exercise
 Find the missing numbers:

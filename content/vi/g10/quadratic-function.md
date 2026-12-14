@@ -236,7 +236,7 @@ Quay lại chuồng gà của bác nông dân: hình vuông không phải đáp 
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước, nhất là tự vẽ phác parabol ra giấy; tay quen rồi thì mắt sẽ nhìn ra đỉnh rất nhanh. Sau đó hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Biết hoành độ đỉnh, bạn viết được ngay phương trình đường nào?
 
 :::exercise
 Tìm đỉnh, trục đối xứng và các giao điểm với trục hoành của parabol $y=x^2-6x+5$.

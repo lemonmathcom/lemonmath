@@ -202,7 +202,7 @@ Vậy là không cần lội qua ao, chỉ với hai cạnh và một góc đo t
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước; trước mỗi bài, hãy vẽ phác tam giác và đánh dấu những gì đã biết, nhìn hình là chọn được định lí. Sau đó hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Góc đã biết nằm giữa hai cạnh nào?
 
 :::exercise
 Cho tam giác $ABC$ có $b=6$, $c=8$ và $A=60^\circ$. Tính $a$.

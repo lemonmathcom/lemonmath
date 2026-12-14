@@ -169,10 +169,10 @@ Vậy ngôi nhà nằm trong vùng phủ sóng, và con đường có một đo�
 :::warning Những sai lầm thường gặp
 Phần lớn lỗi ở bài này là lỗi dấu và lỗi quên bình phương. Bạn đọc kĩ để biết mình cần dừng lại kiểm tra ở đâu.
 
-- **Sai dấu toạ độ tâm.** Sai: $(x+2)^2+(y-3)^2=16$ có tâm $(2; -3)$. Lí do sai: $x+2=x-(-2)$. Đúng: tâm $(-2; 3)$, bán kính $4$.
-- **Viết $R$ thay cho $R^2$.** Sai: đường tròn tâm $(3; 4)$ bán kính $2\sqrt2$ là $(x-3)^2+(y-4)^2=2\sqrt2$. Lí do sai: vế phải là bình phương bán kính. Đúng: $(x-3)^2+(y-4)^2=8$.
-- **Không kiểm tra $a^2+b^2-c>0$.** Sai: "$x^2+y^2+2x+2y+5=0$ là đường tròn tâm $(-1; -1)$". Lí do sai: $a^2+b^2-c=-3<0$, không có điểm nào thoả mãn. Đúng: đây không phải đường tròn.
-- **Chọn sai vectơ pháp tuyến của tiếp tuyến.** Sai: tiếp tuyến tại $M$ nhận vectơ vuông góc với $\overrightarrow{IM}$ làm vectơ pháp tuyến. Lí do sai: tiếp tuyến vuông góc với bán kính. Đúng: $\vec{n}=\overrightarrow{IM}$.
+- **Sai dấu toạ độ tâm.** **Dòng sai** $(x+2)^2+(y-3)^2=16$ có tâm $(2; -3)$. **Vì sao?** $x+2=x-(-2)$. **Sửa lại** Tâm $(-2; 3)$, bán kính $4$.
+- **Viết $R$ thay cho $R^2$.** **Dòng sai** đường tròn tâm $(3; 4)$ bán kính $2\sqrt2$ là $(x-3)^2+(y-4)^2=2\sqrt2$. **Vì sao?** Vế phải là bình phương bán kính. **Sửa lại** $(x-3)^2+(y-4)^2=8$.
+- **Không kiểm tra $a^2+b^2-c>0$.** **Dòng sai** "$x^2+y^2+2x+2y+5=0$ là đường tròn tâm $(-1; -1)$". **Vì sao?** $a^2+b^2-c=-3<0$, không có điểm nào thoả mãn. **Sửa lại** Đây không phải đường tròn.
+- **Chọn sai vectơ pháp tuyến của tiếp tuyến.** **Dòng sai** tiếp tuyến tại $M$ nhận vectơ vuông góc với $\overrightarrow{IM}$ làm vectơ pháp tuyến. **Vì sao?** Tiếp tuyến vuông góc với bán kính. **Sửa lại** $\vec{n}=\overrightarrow{IM}$.
 :::
 
 ## Thuật ngữ
@@ -200,7 +200,7 @@ Câu hỏi về ngôi nhà và con đường ở đầu bài hoá ra chỉ là h
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn cứ tự làm trước, sai cũng không sao, rồi hãy bấm xem lời giải để so cách nghĩ của mình.
+**Gợi ý cho bài đầu.** Hoành độ âm của tâm sẽ làm dấu trong ngoặc thay đổi thế nào?
 
 :::exercise
 Viết phương trình đường tròn tâm $(-2; 3)$, bán kính $4$.

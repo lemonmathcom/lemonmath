@@ -140,6 +140,8 @@ Giải $e^x=4-x^2$. [3 marks]
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Biểu thức trong dấu lôgarit phải có dấu gì?
+
 :::exercise Tập xác định và tập giá trị
 Cho $f(x)=\ln(5-x)$. Viết tập xác định và tập giá trị của $f$. [2 marks]
 

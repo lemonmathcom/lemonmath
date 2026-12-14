@@ -19,7 +19,7 @@ Các số này có chín chữ số, nhưng cách tính vẫn như với số c�
 
 ### Cùng khám phá
 
-Em đặt tính cho các chữ số cùng hàng thẳng cột, rồi cộng từ phải sang trái:
+Em xếp các chữ số cùng hàng thẳng cột với nhau rồi tiến hành cộng từ phải qua trái.
 
 $$\begin{array}{r} 348\,650\,000 \\ +\ 275\,480\,000 \\ \hline 624\,130\,000 \end{array}$$
 
@@ -134,9 +134,9 @@ $$800\,000\,000-624\,130\,000=175\,870\,000\ \text{(đồng)}.$$
 **Kết nối.** Phép cộng và phép trừ vẫn là hai phép tính ngược nhau: nếu $a+b=c$ thì $c-b=a$. Em dùng điều này để thử lại. Ước lượng bằng làm tròn giúp em phát hiện kết quả sai nhiều, ví dụ sai một hàng.
 
 :::warning Những lỗi em hay gặp
-- **Quên nhớ khi cộng.** Sai: $468\,957+376\,849=734\,796$. Vì sao sai: ở mỗi hàng em chỉ viết chữ số hàng đơn vị của tổng mà quên nhớ $1$. Đúng: $468\,957+376\,849=845\,806$.
-- **Lấy số nhỏ trừ số lớn ở mỗi hàng.** Sai: $500\,000-237\,469=337\,469$. Vì sao sai: ở mỗi hàng em lấy chữ số lớn trừ chữ số bé, dù chữ số bé nằm ở số bị trừ. Đúng: $500\,000-237\,469=262\,531$.
-- **Đặt tính không thẳng cột.** Sai: $234\,567+45\,678=691\,347$. Vì sao sai: em viết $45\,678$ lệch sang trái một hàng, nên cộng $234\,567$ với $456\,780$. Đúng: $234\,567+45\,678=280\,245$.
+- **Quên nhớ khi cộng.** **Dòng sai** $468\,957+376\,849=734\,796$. **Vì sao?** ở mỗi hàng em chỉ viết chữ số hàng đơn vị của tổng mà quên nhớ $1$. **Sửa lại** $468\,957+376\,849=845\,806$.
+- **Lấy số nhỏ trừ số lớn ở mỗi hàng.** **Dòng sai** $500\,000-237\,469=337\,469$. **Vì sao?** ở mỗi hàng em lấy chữ số lớn trừ chữ số bé, dù chữ số bé nằm ở số bị trừ. **Sửa lại** $500\,000-237\,469=262\,531$.
+- **Đặt tính không thẳng cột.** **Dòng sai** $234\,567+45\,678=691\,347$. **Vì sao?** Em viết $45\,678$ lệch sang trái một hàng, nên cộng $234\,567$ với $456\,780$. **Sửa lại** $234\,567+45\,678=280\,245$.
 :::
 
 ## Thuật ngữ
@@ -165,7 +165,7 @@ $$800\,000\,000-624\,130\,000=175\,870\,000\ \text{(đồng)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Em có thể kiểm tra hai số đã thẳng hàng bằng cách nhìn cột nào?
 
 :::exercise
 Đặt tính rồi tính: $524\,163+365\,214$.

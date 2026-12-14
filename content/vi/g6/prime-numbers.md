@@ -11,13 +11,13 @@ minutes: 25
 - Dùng dạng phân tích để tìm các ước của một số và giải bài toán chia đều.
 :::
 
-Bạn có $12$ viên gạch vuông và muốn lát thành một hình chữ nhật kín, không thừa viên nào. Bạn có thể xếp $1$ hàng $12$ viên, $2$ hàng $6$ viên hoặc $3$ hàng $4$ viên. Nhưng nếu chỉ có $13$ viên thì sao? Thử mãi, bạn cũng chỉ xếp được đúng một kiểu: một hàng dài $13$ viên.
+Bạn có $12$ viên gạch vuông và muốn lát thành một hình chữ nhật kín không thừa viên nào. Bạn có thể xếp $1$ hàng $12$ viên, $2$ hàng $6$ viên hoặc $3$ hàng $4$ viên. Nhưng nếu chỉ có $13$ viên thì sao? Dù thử cách nào đi nữa, bạn cũng chỉ xếp được đúng một kiểu là một hàng dài $13$ viên.
 
 Vì sao $12$ thì "dễ tính" còn $13$ lại "khó chiều" như vậy? Câu trả lời nằm ở các ước của chúng. Những số như $13$ được gọi là số nguyên tố. Chúng giống như những viên gạch gốc: mọi số tự nhiên lớn hơn $1$ đều ghép được từ chúng bằng phép nhân.
 
 ## Số nguyên tố và hợp số
 
-Ta liệt kê các ước của vài số đầu tiên rồi đếm xem mỗi số có bao nhiêu ước.
+Ta hãy liệt kê các ước của vài số đầu tiên rồi đếm xem mỗi số có bao nhiêu ước.
 
 | Số | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ | $10$ | $11$ | $12$ | $13$ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -177,10 +177,10 @@ Vậy có $6$ cách xếp: mỗi hộp $2$, $3$, $6$, $7$, $14$ hoặc $21$ chi�
 :::
 
 :::warning Những chỗ hay nhầm
-- **Cho rằng $1$ là số nguyên tố.** Sai: "Các số nguyên tố nhỏ hơn $10$ là $1$, $2$, $3$, $5$, $7$." Vì sao sai: $1$ chỉ có một ước. Đúng: $2$, $3$, $5$, $7$.
-- **Cho rằng mọi số lẻ đều là số nguyên tố.** Sai: "$9$, $15$, $21$ là số nguyên tố." Vì sao sai: $9=3\cdot3$, $15=3\cdot5$, $21=3\cdot7$. Đúng: đó là hợp số.
-- **Dừng phân tích khi còn hợp số.** Sai: $60=4\cdot15$. Vì sao sai: $4$ và $15$ chưa phải số nguyên tố. Đúng: $60=2^2\cdot3\cdot5$.
-- **Viết sai luỹ thừa.** Sai: $2\cdot2\cdot2=2\cdot3$. Vì sao sai: $2\cdot3$ là $2$ nhân $3$. Đúng: $2\cdot2\cdot2=2^3$.
+- **Cho rằng $1$ là số nguyên tố.** **Dòng sai** "Các số nguyên tố nhỏ hơn $10$ là $1$, $2$, $3$, $5$, $7$." **Vì sao?** $1$ chỉ có một ước. **Sửa lại** $2$, $3$, $5$, $7$.
+- **Cho rằng mọi số lẻ đều là số nguyên tố.** **Dòng sai** "$9$, $15$, $21$ là số nguyên tố." **Vì sao?** $9=3\cdot3$, $15=3\cdot5$, $21=3\cdot7$. **Sửa lại** Đó là hợp số.
+- **Dừng phân tích khi còn hợp số.** **Dòng sai** $60=4\cdot15$. **Vì sao?** $4$ và $15$ chưa phải số nguyên tố. **Sửa lại** $60=2^2\cdot3\cdot5$.
+- **Viết sai luỹ thừa.** **Dòng sai** $2\cdot2\cdot2=2\cdot3$. **Vì sao?** $2\cdot3$ là $2$ nhân $3$. **Sửa lại** $2\cdot2\cdot2=2^3$.
 :::
 
 ## Thuật ngữ
@@ -207,7 +207,7 @@ Quay lại câu chuyện $13$ viên gạch: vì $13$ là số nguyên tố, nó 
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Ngoài một và chính nó, mỗi số còn có ước dương nào khác không?
 
 :::exercise
 Trong các số $2$; $15$; $23$; $27$; $31$; $49$, số nào là số nguyên tố?

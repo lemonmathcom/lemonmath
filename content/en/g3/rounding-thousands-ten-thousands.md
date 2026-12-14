@@ -98,9 +98,9 @@ So about $23$ thousand tickets were sold.
 :::
 
 :::warning Mistakes to watch out for
-- **Looking at the wrong digit.** Wrong: rounding $4\,372$ to the nearest thousand by looking at the $2$ in the ones place. Why it is wrong: the digit to check sits just to the right of the place you are rounding to, which is the hundreds, the digit $3$. Right: $4\,372\approx4\,000$.
-- **Forgetting to change the digits on the right to $0$.** Wrong: $6\,750\approx7\,750$. Why it is wrong: rounding to the nearest thousand must give a whole thousand. Right: $6\,750\approx7\,000$.
-- **Not daring to round a $9$ up.** Wrong: $9\,640\approx9\,000$. Why it is wrong: the hundreds digit is $6$, so you round up, and $9$ thousands plus $1$ thousand is $10$ thousands. Right: $9\,640\approx10\,000$.
+- **Looking at the wrong digit.** **Incorrect** rounding $4\,372$ to the nearest thousand by looking at the $2$ in the ones place. **Why?** The digit to check sits just to the right of the place you are rounding to, which is the hundreds, the digit $3$. **Correction** $4\,372\approx4\,000$.
+- **Forgetting to change the digits on the right to $0$.** **Incorrect** $6\,750\approx7\,750$. **Why?** Rounding to the nearest thousand must give a whole thousand. **Correction** $6\,750\approx7\,000$.
+- **Not daring to round a $9$ up.** **Incorrect** $9\,640\approx9\,000$. **Why?** The hundreds digit is $6$, so you round up, and $9$ thousands plus $1$ thousand is $10$ thousands. **Correction** $9\,640\approx10\,000$.
 Do not worry if you have made one of these slips. Meeting it once is how you learn to avoid it.
 :::
 
@@ -128,7 +128,7 @@ Back to the reporter's question: the first example already answers it, since $4\
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to start you off. Try it yourself first, and open the solution only when you are stuck. A slip along the way is fine, because that is how the method sticks.
+**A question to start with.** Which digit decides how you round to thousands?
 
 :::exercise
 Round each number to the nearest thousand:

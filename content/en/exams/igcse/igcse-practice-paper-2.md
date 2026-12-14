@@ -11,6 +11,8 @@ The paper follows the format of Cambridge IGCSE Mathematics (0580) Extended **Pa
 
 **Instructions.** Answer all questions. Show all your working: on a non-calculator paper, the working is where most of the marks are. Give answers exactly where possible (fractions, surds, $\pi$), unless the question asks for something else. Each question has a short hint below it: cover it unless you are stuck, and open the solution only when you have finished.
 
+Put your calculator away and leave space for rough working. When reviewing, check one division by multiplying back.
+
 :::exercise [3 marks]
 (a) Write $0.000507$ in standard form. [1 mark]
 (b) Work out $(6\times10^5)\times(4\times10^{-2})$, giving your answer in standard form. [2 marks]

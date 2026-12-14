@@ -16,7 +16,7 @@ You already know that $35\%$ means $35$ parts out of $100$ equal parts. But that
 
 ## Let's explore
 
-Let us break it into small pieces. Think of all $200$ books as $100\%$ and split them into $100$ equal parts. How many books does one part hold?
+Let's break it down. Treat all $200$ books as $100\%$ and split them into $100$ equal parts. How many books are in one part?
 
 - Share the books out evenly and each part is $1\%$: $200\div100=2$ (books).
 - $35\%$ is made of $35$ such parts, so we multiply the books in one part by the number of parts: $2\times35=70$ (books).
@@ -46,7 +46,7 @@ Why do both methods work? Because $1\%$ of $B$ is $B\div100$, and $a\%$ is made 
 
 ## Examples
 
-Let us try $250$. Dividing it by $100$ gives a tidy decimal, so dividing first is comfortable here.
+Let's try $250$. Dividing by $100$ gives a clean decimal, so dividing first is easiest here.
 
 :::example Work out $40\%$ of $250$
 **Solution.** Use method 1: divide $250$ by $100$ to find $1\%$, then multiply by $40$:
@@ -85,10 +85,10 @@ So you pay $200\,000$ dong.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to divide by $100$.** Wrong: $20\%$ of $150$ is $150\times20=3\,000$. Why it is wrong: $3\,000$ is far bigger than $150$, yet a part of $150$ cannot be bigger than $150$. Right: $150\times20\div100=30$.
-- **Dividing by the percentage.** Wrong: $20\%$ of $150$ is $150\div20=7.5$. Why it is wrong: the whole amount is $100\%$, so we divide by $100$, not by $20$. Right: $150\div100\times20=30$.
-- **Writing $\%$ in the answer.** Wrong: "$20\%$ of $150$ is $30\%$". Why it is wrong: the result is a number of books, a sum of money and so on, not a percentage. Right: $30$ (with its unit).
-- **Forgetting to subtract in a discount problem.** Wrong: the price to pay is $50\,000$ dong. Why it is wrong: $50\,000$ dong is only the discount. Right: $250\,000-50\,000=200\,000$ dong.
+- **Forgetting to divide by $100$.** **Incorrect** $20\%$ of $150$ is $150\times20=3\,000$. **Why?** $3\,000$ is far bigger than $150$, yet a part of $150$ cannot be bigger than $150$. **Correction** $150\times20\div100=30$.
+- **Dividing by the percentage.** **Incorrect** $20\%$ of $150$ is $150\div20=7.5$. **Why?** The whole amount is $100\%$, so we divide by $100$, not by $20$. **Correction** $150\div100\times20=30$.
+- **Writing $\%$ in the answer.** **Incorrect** "$20\%$ of $150$ is $30\%$". **Why?** The result is a number of books, a sum of money and so on, not a percentage. **Correction** $30$ (with its unit).
+- **Forgetting to subtract in a discount problem.** **Incorrect** the price to pay is $50\,000$ dong. **Why?** $50\,000$ dong is only the discount. **Correction** $250\,000-50\,000=200\,000$ dong.
 
 Many people slip here, so when you finish, ask yourself: does this answer make sense?
 :::
@@ -119,6 +119,8 @@ Back to the question at the start: to find how many comics the library has, we f
 ## Practice
 
 Each exercise comes with what you need to remember and a hint to get you started. Try it yourself first, look at the hint if you are stuck, and open the solution last. A mistake along the way is fine: the method is what we are practising.
+
+**A question to start with.** What is one per cent of the given amount?
 
 :::exercise
 Work out $20\%$ of $350$.

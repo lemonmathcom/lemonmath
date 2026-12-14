@@ -125,6 +125,8 @@ Vậy $t\approx2{,}20$ và giá trị P xấp xỉ $0{,}032$, chọn đáp án *
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Độ lệch chuẩn đã cho là của mẫu hay tổng thể?
+
 :::exercise
 Một mẫu ngẫu nhiên $25$ viên pin có thời gian sử dụng trung bình $12{,}4$ giờ và độ lệch chuẩn $2{,}5$ giờ; dữ liệu không lệch mạnh. Lập khoảng tin cậy $90\%$ cho thời gian sử dụng trung bình của mọi viên pin loại này.
 

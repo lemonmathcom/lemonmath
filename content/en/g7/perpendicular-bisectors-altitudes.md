@@ -182,9 +182,9 @@ So the well is about $7.0$ km from each village.
 :::
 
 :::warning Mistakes to watch out for
-- **Confusing a perpendicular bisector with an altitude.** Wrong: "the altitude from $A$ always passes through the midpoint of $BC$". Why it is wrong: an altitude only has to be perpendicular to $BC$; it passes through the midpoint of $BC$ when the triangle is isosceles at $A$. Right: a perpendicular bisector passes through the midpoint and is perpendicular; an altitude passes through the vertex and is perpendicular.
-- **Thinking the orthocentre is always inside.** Wrong: "the orthocentre of every triangle lies inside it". Why it is wrong: in a right-angled triangle it is the vertex of the right angle, and in an obtuse triangle it lies outside. Right: only an acute triangle has its orthocentre inside.
-- **Confusing the orthocentre with the circumcentre.** Wrong: "the orthocentre $H$ is equidistant from the three vertices". Why it is wrong: the property $OA=OB=OC$ belongs to the meeting point of the perpendicular bisectors, not of the altitudes. Right: the two points coincide only in an equilateral triangle.
+- **Confusing a perpendicular bisector with an altitude.** **Incorrect** "the altitude from $A$ always passes through the midpoint of $BC$". **Why?** An altitude only has to be perpendicular to $BC$; it passes through the midpoint of $BC$ when the triangle is isosceles at $A$. **Correction** a perpendicular bisector passes through the midpoint and is perpendicular; an altitude passes through the vertex and is perpendicular.
+- **Thinking the orthocentre is always inside.** **Incorrect** "the orthocentre of every triangle lies inside it". **Why?** In a right-angled triangle it is the vertex of the right angle, and in an obtuse triangle it lies outside. **Correction** Only an acute triangle has its orthocentre inside.
+- **Confusing the orthocentre with the circumcentre.** **Incorrect** "the orthocentre $H$ is equidistant from the three vertices". **Why?** The property $OA=OB=OC$ belongs to the meeting point of the perpendicular bisectors, not of the altitudes. **Correction** The two points coincide only in an equilateral triangle.
 :::
 
 **Connections.** This lesson uses perpendicular bisectors, congruent triangles and Pythagoras' theorem, and it prepares the next lesson on the concurrency of the medians and the angle bisectors. The three kinds of lines in a triangle (perpendicular bisectors, altitudes, medians) give four special points, and an isosceles triangle is where they lie on one line.
@@ -214,7 +214,7 @@ So the well is about $7.0$ km from each village.
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which two points are equally far from a point on the perpendicular bisector?
 
 :::exercise
 Let $AB$ be a segment.

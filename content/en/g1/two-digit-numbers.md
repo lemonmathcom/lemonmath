@@ -85,9 +85,9 @@ So there are $34$ sticks.
 :::
 
 :::warning Mistakes to watch out for
-- **Swapping the digits.** Wrong: $2$ tens $3$ ones is written $32$. Why it is wrong: $32$ has $3$ tens. Right: $23$.
-- **Forgetting the $0$.** Wrong: $5$ tens is written $5$. Why it is wrong: $5$ is only $5$ ones. Right: $5$ tens is written $50$.
-- **Mixing up tens and ones.** Wrong: the digit $6$ in $68$ is in the ones place. Why it is wrong: $6$ is on the left, so it is in the tens place. Right: $6$ is in the tens place and $8$ in the ones place.
+- **Swapping the digits.** **Incorrect** $2$ tens $3$ ones is written $32$. **Why?** $32$ has $3$ tens. **Correction** $23$.
+- **Forgetting the $0$.** **Incorrect** $5$ tens is written $5$. **Why?** $5$ is only $5$ ones. **Correction** $5$ tens is written $50$.
+- **Mixing up tens and ones.** **Incorrect** the digit $6$ in $68$ is in the ones place. **Why?** $6$ is on the left, so it is in the tens place. **Correction** $6$ is in the tens place and $8$ in the ones place.
 Many pupils mix these up, so remember: the digit on the left is in the tens place.
 :::
 
@@ -113,7 +113,7 @@ Lan's question at the start is answered the same way: counting bundles gives the
 
 ## Practice
 
-Each exercise comes with a reminder of what you need and a hint to start you off. Try it yourself first. If you get stuck, or when you have finished, open the solution.
+**A question to start with.** How many tens does the left digit show?
 
 :::exercise
 The number $34$ is $\square$ tens and $\square$ ones.

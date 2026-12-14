@@ -225,9 +225,9 @@ Vậy $OB=3$ m.
 :::
 
 :::warning Những lỗi hay gặp
-- **Quên nêu tam giác vuông.** Sai: "$\triangle OAM$, $\triangle OBM$ có $OM$ chung và $MA=MB$ nên bằng nhau." Vì sao sai: hai cạnh bằng nhau chưa đủ, ta cần góc vuông để dùng được trường hợp cạnh huyền – cạnh góc vuông. Đúng: viết "tam giác $OAM$ vuông tại $A$ và tam giác $OBM$ vuông tại $B$", rồi mới nêu hai cạnh.
-- **Ghép sai cạnh huyền với cạnh góc vuông.** Sai: "$BC=MN$ nên hai tam giác bằng nhau", trong đó $BC$ là cạnh huyền còn $MN$ là cạnh góc vuông. Vì sao sai: cạnh huyền của tam giác này phải bằng cạnh huyền của tam giác kia. Đúng: ghép cạnh huyền với cạnh huyền, cạnh góc vuông với cạnh góc vuông.
-- **Chỉ có hai góc nhọn bằng nhau.** Sai: "Hai tam giác vuông có góc nhọn $30^\circ$ và $60^\circ$ nên bằng nhau." Vì sao sai: hai tam giác vuông có cạnh huyền $4$ cm và $6$ cm đều có thể có góc nhọn $30^\circ$ và $60^\circ$ nhưng không chồng khít. Đúng: phải có thêm một cặp cạnh bằng nhau.
+- **Quên nêu tam giác vuông.** **Dòng sai** "$\triangle OAM$, $\triangle OBM$ có $OM$ chung và $MA=MB$ nên bằng nhau." **Vì sao?** Hai cạnh bằng nhau chưa đủ, ta cần góc vuông để dùng được trường hợp cạnh huyền – cạnh góc vuông. **Sửa lại** Viết "tam giác $OAM$ vuông tại $A$ và tam giác $OBM$ vuông tại $B$", rồi mới nêu hai cạnh.
+- **Ghép sai cạnh huyền với cạnh góc vuông.** **Dòng sai** "$BC=MN$ nên hai tam giác bằng nhau", trong đó $BC$ là cạnh huyền còn $MN$ là cạnh góc vuông. **Vì sao?** Cạnh huyền của tam giác này phải bằng cạnh huyền của tam giác kia. **Sửa lại** Ghép cạnh huyền với cạnh huyền, cạnh góc vuông với cạnh góc vuông.
+- **Chỉ có hai góc nhọn bằng nhau.** **Dòng sai** "Hai tam giác vuông có góc nhọn $30^\circ$ và $60^\circ$ nên bằng nhau." **Vì sao?** Hai tam giác vuông có cạnh huyền $4$ cm và $6$ cm đều có thể có góc nhọn $30^\circ$ và $60^\circ$ nhưng không chồng khít. **Sửa lại** Phải có thêm một cặp cạnh bằng nhau.
 :::
 
 **Kết nối.** Bài này không có điều gì hoàn toàn mới: ba trường hợp đầu đều quy về c.g.c và g.c.g, chỉ riêng cạnh huyền – cạnh góc vuông được thừa nhận. Bài sau ta dùng các trường hợp bằng nhau để tìm hiểu tam giác cân và đường trung trực.
@@ -259,7 +259,7 @@ Vậy người đo cột ăng-ten có thể yên tâm: $OB=3$ m, dù không cầ
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong mỗi tam giác vuông, cạnh nào là cạnh huyền?
 
 :::exercise
 Cho tam giác $ABC$ vuông tại $A$ và tam giác $MNP$ vuông tại $M$ có $AB=MN=6$ cm, $AC=MP=8$ cm.

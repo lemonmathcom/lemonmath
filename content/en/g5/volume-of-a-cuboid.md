@@ -108,9 +108,9 @@ So the height of the cuboid is $3$ cm.
 :::
 
 :::warning Mistakes to watch out for
-- **Adding instead of multiplying.** Wrong: $4+3+2=9$. Why it is wrong: identical layers are stacked on top of each other, so you must multiply, not add. Right: $4\times3\times2=24$.
-- **Not changing to the same unit.** Wrong: length $2$ dm, width $15$ cm, height $10$ cm, then $2\times15\times10=300$. Why it is wrong: $2$ dm and $15$ cm are not in the same unit, so multiplying them directly means nothing. Right: $20\times15\times10=3000$ (cm³).
-- **Mixing up cm² and cm³.** Wrong: "The volume is $24$ cm²". Why it is wrong: volume counts cubes, so the unit is a cubic unit. Right: "$24$ cm³".
+- **Adding instead of multiplying.** **Incorrect** $4+3+2=9$. **Why?** Identical layers are stacked on top of each other, so you must multiply, not add. **Correction** $4\times3\times2=24$.
+- **Not changing to the same unit.** **Incorrect** length $2$ dm, width $15$ cm, height $10$ cm, then $2\times15\times10=300$. **Why?** $2$ dm and $15$ cm are not in the same unit, so multiplying them directly means nothing. **Correction** $20\times15\times10=3000$ (cm³).
+- **Mixing up cm² and cm³.** **Incorrect** "The volume is $24$ cm²". **Why?** Volume counts cubes, so the unit is a cubic unit. **Correction** "$24$ cm³".
 :::
 
 ## Key terms
@@ -138,7 +138,7 @@ Back to Mai's question: multiply the three measurements of the box and you know 
 
 ## Practice
 
-Each exercise comes with a reminder of what you need and a hint to get started. Try it yourself first, and do not worry if you go wrong. Then open the solution.
+**A question to start with.** Which dimension multiplies the base area to give the volume?
 
 :::exercise
 Find the volume of a cuboid $7$ cm long, $3$ cm wide and $4$ cm high.

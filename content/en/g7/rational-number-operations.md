@@ -218,10 +218,10 @@ So at 9 a.m. the temperature is $-\dfrac14\ ^\circ\text{C}$ (that is, $-0.25\ ^\
 ### Common mistakes
 
 :::warning Common mistakes
-- **Adding numerators and denominators separately.** Wrong: $\dfrac12+\dfrac13=\dfrac25$. Why it is wrong: $\dfrac25$ is smaller than $\dfrac12$, yet we have just added a positive number. Right: $\dfrac36+\dfrac26=\dfrac56$.
-- **Forgetting to change the sign when subtracting a negative.** Wrong: $\dfrac12-\left(-\dfrac14\right)=\dfrac24-\dfrac14=\dfrac14$. Why it is wrong: subtracting a negative number means adding its opposite. Right: $\dfrac24+\dfrac14=\dfrac34$.
-- **Turning the wrong number upside down.** Wrong: $\dfrac34\div\dfrac12=\dfrac43\cdot\dfrac12=\dfrac23$. Why it is wrong: only the divisor $\dfrac12$ is inverted; the first number stays as it is. Right: $\dfrac34\cdot2=\dfrac32$.
-- **Ignoring the sign of the denominator.** Wrong: treating $\dfrac3{-4}$ as $\dfrac34$ and writing $\dfrac3{-4}+\dfrac14=1$. Why it is wrong: $\dfrac3{-4}=-\dfrac34$. Right: $-\dfrac34+\dfrac14=-\dfrac24=-\dfrac12$.
+- **Adding numerators and denominators separately.** **Incorrect** $\dfrac12+\dfrac13=\dfrac25$. **Why?** $\dfrac25$ is smaller than $\dfrac12$, yet we have just added a positive number. **Correction** $\dfrac36+\dfrac26=\dfrac56$.
+- **Forgetting to change the sign when subtracting a negative.** **Incorrect** $\dfrac12-\left(-\dfrac14\right)=\dfrac24-\dfrac14=\dfrac14$. **Why?** Subtracting a negative number means adding its opposite. **Correction** $\dfrac24+\dfrac14=\dfrac34$.
+- **Turning the wrong number upside down.** **Incorrect** $\dfrac34\div\dfrac12=\dfrac43\cdot\dfrac12=\dfrac23$. **Why?** Only the divisor $\dfrac12$ is inverted; the first number stays as it is. **Correction** $\dfrac34\cdot2=\dfrac32$.
+- **Ignoring the sign of the denominator.** **Incorrect** treating $\dfrac3{-4}$ as $\dfrac34$ and writing $\dfrac3{-4}+\dfrac14=1$. **Why?** $\dfrac3{-4}=-\dfrac34$. **Correction** $-\dfrac34+\dfrac14=-\dfrac24=-\dfrac12$.
 :::
 
 **Connections.** These four operations build on what you learnt in Grade 6 about integers and fractions, and they are the foundation for the next lessons in this chapter: powers of rational numbers, the rules for brackets and moving terms across an equation. When you meet a problem with negative numbers and fractions, work in this order: make denominators positive, decide the sign, write over a common denominator or cancel, and only then calculate.
@@ -253,7 +253,7 @@ The opening question now has its answer: at 9 a.m. the temperature is $-\dfrac14
 
 ## Practice
 
-Each exercise comes with what you need and hints; open the solution after trying.
+**A question to start with.** What is the lowest common denominator of the first two fractions?
 
 :::exercise
 Calculate:

@@ -274,9 +274,9 @@ Vì $C$ nằm trong góc $xOy$ nên tia $OC$ nằm giữa hai tia $Ox$, $Oy$. V�
 :::
 
 :::warning Những lỗi hay gặp
-- **Viết sai thứ tự đỉnh.** Sai: có $AB=MN$, $BC=NP$ nhưng lại viết $\triangle ABC=\triangle NMP$. Vì sao sai: viết như vậy là nói $A$ ứng với $N$, trong khi $A$ ứng với $M$. Đúng: $\triangle ABC=\triangle MNP$.
-- **Cho rằng ba góc bằng nhau là đủ.** Sai: "Hai tam giác đều cùng có ba góc $60^\circ$ nên bằng nhau." Vì sao sai: tam giác đều cạnh $3$ cm và tam giác đều cạnh $5$ cm có cùng ba góc nhưng không chồng khít. Đúng: phải có ba cặp *cạnh* bằng nhau (c.c.c).
-- **Quên cạnh chung.** Sai: chỉ ghi $OA=OB$ và $AC=BC$ rồi kết luận c.c.c. Vì sao sai: c.c.c cần đủ ba cặp cạnh, và cạnh chung $OC$ cũng là một cặp. Đúng: ghi thêm "$OC$ là cạnh chung".
+- **Viết sai thứ tự đỉnh.** **Dòng sai** có $AB=MN$, $BC=NP$ nhưng lại viết $\triangle ABC=\triangle NMP$. **Vì sao?** Viết như vậy là nói $A$ ứng với $N$, trong khi $A$ ứng với $M$. **Sửa lại** $\triangle ABC=\triangle MNP$.
+- **Cho rằng ba góc bằng nhau là đủ.** **Dòng sai** "Hai tam giác đều cùng có ba góc $60^\circ$ nên bằng nhau." **Vì sao?** Tam giác đều cạnh $3$ cm và tam giác đều cạnh $5$ cm có cùng ba góc nhưng không chồng khít. **Sửa lại** Phải có ba cặp *cạnh* bằng nhau (c.c.c).
+- **Quên cạnh chung.** **Dòng sai** chỉ ghi $OA=OB$ và $AC=BC$ rồi kết luận c.c.c. **Vì sao?** c.c.c cần đủ ba cặp cạnh, và cạnh chung $OC$ cũng là một cặp. **Sửa lại** Ghi thêm "$OC$ là cạnh chung".
 :::
 
 **Kết nối.** Bài này dùng lại tổng ba góc, hai góc kề bù và hai đường thẳng song song làm công cụ chứng minh; hai bài tiếp theo thêm các trường hợp bằng nhau có dữ kiện về góc.
@@ -308,7 +308,7 @@ Người thợ mộc ở đầu bài có thể yên tâm: ba thanh gỗ cùng đ
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Thứ tự các đỉnh cho biết cặp cạnh nào tương ứng?
 
 :::exercise
 Cho $\triangle ABC=\triangle DEF$ có $AB=4$ cm, $\widehat A=50^\circ$ và $\widehat B=70^\circ$. Tính $DE$ và $\widehat F$.

@@ -128,6 +128,8 @@ Vậy diện tích ước lượng là $9{,}0\text{ m}^2$, chọn đáp án **B*
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Số hạng nào biến mất khi lấy đạo hàm?
+
 :::exercise
 Với $f(x)=4x^3-2x+7$, tìm $f'(x)$ và $f'(2)$.
 

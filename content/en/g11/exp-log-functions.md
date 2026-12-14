@@ -190,10 +190,10 @@ Since the function is decreasing, $C(t)<10$ when $t>8.53$. The smallest whole nu
 :::
 
 :::warning Common mistakes
-- **Mixing up monotonicity.** Wrong: $y=\left(\dfrac12\right)^x$ is increasing because $\dfrac12>0$. Why it is wrong: monotonicity depends on whether the base is greater or less than $1$, not on its sign. Right: the base $\dfrac12<1$, so the function is decreasing.
-- **Forgetting to reverse the inequality.** Wrong: $\log_{1/2}3<\log_{1/2}5$ because $3<5$. Why it is wrong: the function $\log_{1/2}x$ is decreasing. Right: $\log_{1/2}3>\log_{1/2}5$.
-- **Confusing the asymptotes.** Wrong: the graph of $y=\log_2x$ has the horizontal asymptote $y=0$. Why it is wrong: the asymptote $y=0$ belongs to the exponential function; the logarithm keeps growing without bound rather than levelling off at $0$. Right: the graph of $y=\log_2x$ has the vertical asymptote $x=0$.
-- **Domain of a logarithm.** Wrong: $y=\log_2(x-3)$ is defined for $x\ge3$. Why it is wrong: the argument must be positive, and $\log_20$ is meaningless. Right: the domain is $(3, +\infty)$.
+- **Mixing up monotonicity.** **Incorrect** $y=\left(\dfrac12\right)^x$ is increasing because $\dfrac12>0$. **Why?** Monotonicity depends on whether the base is greater or less than $1$, not on its sign. **Correction** The base $\dfrac12<1$, so the function is decreasing.
+- **Forgetting to reverse the inequality.** **Incorrect** $\log_{1/2}3<\log_{1/2}5$ because $3<5$. **Why?** The function $\log_{1/2}x$ is decreasing. **Correction** $\log_{1/2}3>\log_{1/2}5$.
+- **Confusing the asymptotes.** **Incorrect** the graph of $y=\log_2x$ has the horizontal asymptote $y=0$. **Why?** The asymptote $y=0$ belongs to the exponential function; the logarithm keeps growing without bound rather than levelling off at $0$. **Correction** The graph of $y=\log_2x$ has the vertical asymptote $x=0$.
+- **Domain of a logarithm.** **Incorrect** $y=\log_2(x-3)$ is defined for $x\ge3$. **Why?** The argument must be positive, and $\log_20$ is meaningless. **Correction** The domain is $(3, +\infty)$.
 :::
 
 **Connections.** These two functions rest on [powers with real exponents](lesson:real-exponents) and [logarithms](lesson:logarithms): the logarithmic function is the inverse of the exponential function. Continuity from the lesson on [continuous functions](lesson:continuity) lets us use their unbroken graphs to locate solutions. The lesson on [exponential and logarithmic equations and inequalities](lesson:exp-log-equations) will solve equations we have so far met only in the form $0.85^t=\dfrac14$. In practice, the exponential function models steady proportional growth and decay, while the logarithmic function tells us how long it takes to reach a given level.
@@ -223,7 +223,7 @@ Since the function is decreasing, $C(t)<10$ when $t>8.53$. The smallest whole nu
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which expression must be positive for the logarithm to exist?
 
 :::exercise
 Find the domain of each function:

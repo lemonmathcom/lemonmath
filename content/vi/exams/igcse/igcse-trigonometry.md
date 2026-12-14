@@ -135,6 +135,8 @@ Một câu hỏi không gian thực ra là câu hỏi phẳng được ngụy tr
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Cạnh cần tính nằm đối diện hay kề với góc đã biết?
+
 :::exercise
 Một tam giác vuông có cạnh huyền $15$ cm và một góc $35^\circ$. Tính cạnh đối diện góc $35^\circ$.
 

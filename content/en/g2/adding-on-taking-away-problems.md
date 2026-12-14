@@ -123,8 +123,8 @@ Answer: 17 boys.
 :::
 
 :::warning Mistakes to watch out for
-- **Seeing "more than" and subtracting.** Wrong: Ha has 7 marbles and Nam has 4 more than Ha, so Nam has $7-4=3$ marbles. Why it is wrong: Nam has more than Ha, so he must have more than 7 marbles. Right: $7+4=11$ marbles.
-- **Mixing up adding on and taking away.** Wrong: Nam has 17 exercise books and gives 5 away, so he has $17+5=22$ left. Why it is wrong: giving away makes the number go down. Right: $17-5=12$ books.
+- **Seeing "more than" and subtracting.** **Incorrect** Ha has 7 marbles and Nam has 4 more than Ha, so Nam has $7-4=3$ marbles. **Why?** Nam has more than Ha, so he must have more than 7 marbles. **Correction** $7+4=11$ marbles.
+- **Mixing up adding on and taking away.** **Incorrect** Nam has 17 exercise books and gives 5 away, so he has $17+5=22$ left. **Why?** Giving away makes the number go down. **Correction** $17-5=12$ books.
 - **Forgetting the unit in the answer.** Wrong: "Answer: 11". Right: "Answer: 11 marbles".
 :::
 
@@ -151,7 +151,7 @@ Answer: 17 boys.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Does the basket hold more or fewer apples afterwards?
 
 :::exercise
 There are 8 apples in a basket. Mum puts in 5 more apples. How many apples are in the basket altogether?

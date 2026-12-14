@@ -146,6 +146,8 @@ Câu hỏi đầu bài là liệu số giờ ôn có giúp ta đoán được xu
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Tuổi xe tăng một năm thì giá dự đoán thay đổi theo chiều nào?
+
 :::exercise
 Mô hình giá ô tô cũ là $\hat y=24-1{,}8x$, với $x$ là tuổi xe (năm) và $y$ là giá (nghìn đô la). Diễn giải hệ số góc và hệ số chặn theo tình huống.
 

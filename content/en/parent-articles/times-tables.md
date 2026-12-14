@@ -1,21 +1,23 @@
 ---
-title: Learning times tables quickly and for good: a week-by-week plan
-seotitle: How to help your child learn times tables fast and remember them | Lemonmath
-description: Understand first, memorise second: the easiest order, the 9 times table trick, working out hard facts from easy ones, spaced review and 5-minute games that make times tables stick.
+title: Learning times tables with a tray of sweets
+seotitle: Learning times tables with a tray of sweets | Lemonmath
+description: Turn a tray of sweets to see why two multiplication facts have the same answer. Try a five-minute game and a six-week practice plan.
 slug: learning-times-tables
 order: 3
 date: 2026-12-13
 ---
 
-Times tables are a tool your child will use for years: division, fractions, simplifying, factorising. In the Vietnamese curriculum children learn the [2 and 5 times tables](lesson:two-times-table) in Grade 2, then the 3, 4, 6, 7, 8 and 9 tables in Grade 3. Chanting them over and over is what many families do, but there is a gentler way that lasts longer.
+Lay out four rows of sweets with three in each row. If your child counts them one at a time, let them finish. Then ask, “What if we count by rows?”
 
-## Understand first, memorise second
+Each row has three sweets. Counting 3, 6, 9, 12 gives the same total as 3 + 3 + 3 + 3. That’s 3 × 4. Turn the tray a quarter turn. How many rows are there now? How many sweets in each? Do we need to count again?
 
-Before memorising, your child needs to know that **3 × 4 means 3 taken 4 times**: 3 + 3 + 3 + 3. Lay out 4 rows of 3 sweets and count them. Turn the tray a quarter turn and there are 3 rows of 4, still 12 sweets. That is why **3 × 4 = 4 × 3**.
+## One tray, two calculations
 
-This discovery cuts the memory work almost in half. For the numbers 2 to 9, once you ignore the order there are only **36 different facts**, not 64.
+Three rows of four still make twelve. That’s why **3 × 4 = 4 × 3**. In the Vietnamese curriculum, children learn the [2 and 5 times tables](lesson:two-times-table) in Grade 2 and the 3, 4, 6, 7, 8 and 9 tables in Grade 3.
 
-## The easiest order
+This discovery cuts the memory work almost in half. For the numbers 2 to 9, ignoring the order leaves only **36 different facts**, not 64.
+
+## Which tables could you start with?
 
 1. **2, 5 and 10.** The 2s are "doubles". The 5s end in 0 or 5, like the minute hand on a clock. The 10s just add a zero.
 2. **3 and 4.** The 4s are double the 2s: 4 × 7 = double 14 = 28.
@@ -30,15 +32,15 @@ Instead of drilling 7 × 8 by rote, teach your child to **derive** it:
 - 8 × 7 = double 4 × 7 = double 28 = 56.
 - 9 × 6 = 10 × 6 − 6 = 60 − 6 = 54.
 
-It is slow at first, but every derivation deepens understanding. Gradually the answers simply pop up without calculating.
+This is slow at first, but every derivation deepens understanding. Answers eventually pop up without calculation.
 
 ## Short, spaced, self-tested review
 
 Research on study techniques (Dunlosky and colleagues, 2013) shows **self-testing** and **spaced practice** work far better than rereading. For times tables:
 
 - Make cards: "7 × 8" on the front, "56" on the back. Each day draw 10 cards; put aside any your child gets wrong or hesitates on.
-- The set-aside cards come back tomorrow; quick ones come back a few days later.
-- Five minutes a session. Cramming for an hour the night before a test fades fast.
+- Return set-aside cards tomorrow, and quick ones a few days later.
+- Limit sessions to five minutes. Cramming for an hour before a test fades quickly.
 
 ## Five-minute timed games
 
@@ -48,7 +50,7 @@ The US Institute of Education Sciences (IES, 2021) recommends regular **timed ac
 - **Dice multiplication:** roll two dice and multiply. First correct answer keeps the points.
 - **Lemon Arena:** the mental maths sets in the [Lemon Arena](/arena/) have a relaxed mode and a speed mode.
 
-If the clock makes your child anxious, put it away. Speed only helps once facts are secure.
+If the clock causes anxiety, put it away. Speed helps only when facts are secure.
 
 ## A suggested 6-week plan
 

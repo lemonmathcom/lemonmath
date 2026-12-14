@@ -204,9 +204,9 @@ point: (6, 230) "230" below
 :::
 
 :::warning Những sai lầm thường gặp
-- **Coi mọi số là dữ liệu định lượng.** Sai: "số điện thoại là dữ liệu định lượng". Lí do sai: số điện thoại chỉ dùng để gọi tên, tính tổng hay trung bình không có nghĩa. Đúng: đó là dữ liệu định tính.
-- **Tần số tương đối không cộng thành $100\%$.** Sai: $20\%+30\%+15\%+30\%=95\%$ (ghi nhầm một giá trị). Lí do sai: các nhóm đủ và không trùng nhau thì tổng phải bằng $100\%$. Đúng: tính lại, $20\%+30\%+15\%+35\%=100\%$.
-- **Dùng biểu đồ hình quạt tròn cho dữ liệu theo thời gian.** Sai: vẽ nhiệt độ từng giờ bằng biểu đồ quạt tròn. Lí do sai: quạt tròn chỉ cho thấy tỉ lệ các phần của một tổng, không cho thấy xu hướng. Đúng: dùng biểu đồ đoạn thẳng.
+- **Coi mọi số là dữ liệu định lượng.** **Dòng sai** "số điện thoại là dữ liệu định lượng". **Vì sao?** Số điện thoại chỉ dùng để gọi tên, tính tổng hay trung bình không có nghĩa. **Sửa lại** Đó là dữ liệu định tính.
+- **Tần số tương đối không cộng thành $100\%$.** **Dòng sai** $20\%+30\%+15\%+30\%=95\%$ (ghi nhầm một giá trị). **Vì sao?** Các nhóm đủ và không trùng nhau thì tổng phải bằng $100\%$. **Sửa lại** Tính lại, $20\%+30\%+15\%+35\%=100\%$.
+- **Dùng biểu đồ hình quạt tròn cho dữ liệu theo thời gian.** **Dòng sai** vẽ nhiệt độ từng giờ bằng biểu đồ quạt tròn. **Vì sao?** Quạt tròn chỉ cho thấy tỉ lệ các phần của một tổng, không cho thấy xu hướng. **Sửa lại** Dùng biểu đồ đoạn thẳng.
 :::
 
 **Kết nối.** Bài này là điểm xuất phát của cả chương: bạn dùng lại tỉ số phần trăm ở lớp 6 để tính tần số tương đối. Bài sau, [phân tích số liệu thống kê dựa vào biểu đồ](lesson:analysing-charts), dạy bạn đọc biểu đồ để rút ra kết luận và phát hiện biểu đồ gây hiểu lầm.
@@ -237,7 +237,7 @@ point: (6, 230) "230" below
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Dữ liệu nào cho biết số lượng và dữ liệu nào dùng để phân loại?
 
 :::exercise
 Cho biết mỗi dữ liệu sau là định tính hay định lượng:

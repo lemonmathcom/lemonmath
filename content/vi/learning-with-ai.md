@@ -4,9 +4,9 @@ seotitle: Học Toán cùng AI (ChatGPT, Gemini) sao cho đúng | Lemonmath
 description: Cách dùng ChatGPT, Gemini và các trợ lý AI để học Toán mà vẫn tự nghĩ được: xin gợi ý thay vì đáp án, tự kiểm tra lại, câu lệnh mẫu và lời khuyên cho bố mẹ.
 ---
 
-Chỉ cần chụp một bài Toán, vài giây sau AI đã đưa ra lời giải gọn gàng. Thật tiện! Nhưng có một điều ít ai nói: **phần học thật sự diễn ra lúc bạn loay hoay với bài toán**, lúc thử một hướng, thấy sai, rồi nghĩ ra hướng khác. Nếu AI làm thay phần đó, bài tập về nhà có thể đúng hết mà kiến thức thì chưa vào đầu.
+Bạn đã lập được phương trình nhưng chưa biết biến đổi tiếp ra sao. Thử gửi đúng dòng ấy cho AI và hỏi “Cho mình một gợi ý về bước tiếp theo. Đừng giải tiếp.” Đóng câu trả lời lại rồi tự viết thêm một dòng.
 
-Trang này giúp bạn dùng AI như một **người trợ giảng kiên nhẫn**, không phải một chiếc máy chép đáp án. Và giải thích Lemonmath đứng ở đâu trong bức tranh đó.
+Nếu vẫn bí, hãy nói rõ chỗ mình chưa hiểu. Khi đã giải xong, bạn có thể nhờ AI tìm một bước thiếu căn cứ rồi kiểm tra lại bằng sách hoặc hỏi thầy cô.
 
 ## Một nghiên cứu đáng suy nghĩ
 

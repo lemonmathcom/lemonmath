@@ -174,10 +174,10 @@ So the highest temperature is $40$ °C (at the end, $t=5$) and the lowest is $20
 :::
 
 :::warning Common mistakes
-- **Taking a local maximum as the maximum.** Wrong: "$T$ has a local maximum of $24$, so the highest temperature is $24$ °C". Why it is wrong: the endpoints were not compared, and $T(5)=40$. Right: always compute $f(a)$ and $f(b)$ as well.
-- **Keeping a root outside the interval.** Wrong: finding the minimum of $x^3-3x+1$ on $[0, 2]$ and still including $f(-1)=3$. Why it is wrong: $-1$ is not in the interval. Right: only use roots in $(a, b)$.
-- **The wrong range for a substitution.** Wrong: putting $t=\sin x$ for $x\in[0, \pi]$ and then using $t\in[-1, 1]$, giving the minimum $g(-1)=-3$. Why it is wrong: on $[0, \pi]$, $\sin x\ge 0$. Right: $t\in[0, 1]$ and the minimum is $1$.
-- **Claiming a maximum that is never reached.** Wrong: "$x+\dfrac9x$ has maximum value $+\infty$". Why it is wrong: $+\infty$ is not a number, and no $x$ gives it. Right: the function has no maximum value on $(0, +\infty)$.
+- **Taking a local maximum as the maximum.** **Incorrect** "$T$ has a local maximum of $24$, so the highest temperature is $24$ °C". **Why?** The endpoints were not compared, and $T(5)=40$. **Correction** Always compute $f(a)$ and $f(b)$ as well.
+- **Keeping a root outside the interval.** **Incorrect** finding the minimum of $x^3-3x+1$ on $[0, 2]$ and still including $f(-1)=3$. **Why?** $-1$ is not in the interval. **Correction** Only use roots in $(a, b)$.
+- **The wrong range for a substitution.** **Incorrect** putting $t=\sin x$ for $x\in[0, \pi]$ and then using $t\in[-1, 1]$, giving the minimum $g(-1)=-3$. **Why?** On $[0, \pi]$, $\sin x\ge 0$. **Correction** $t\in[0, 1]$ and the minimum is $1$.
+- **Claiming a maximum that is never reached.** **Incorrect** "$x+\dfrac9x$ has maximum value $+\infty$". **Why?** $+\infty$ is not a number, and no $x$ gives it. **Correction** The function has no maximum value on $(0, +\infty)$.
 The first one is where most people slip. Get into the habit of computing both endpoints before you decide.
 :::
 
@@ -205,7 +205,7 @@ Back to the temperature question: the answer is not the local maximum, because t
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself before you open the solution. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which points besides the interior critical points need checking?
 
 :::exercise
 Find the maximum and minimum values of $y=x^3-3x^2$ on $[-1, 3]$.

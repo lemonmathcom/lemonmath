@@ -164,10 +164,10 @@ So $t\ge5.99$ and the smallest whole number of years is $6$.
 :::
 
 :::warning Common mistakes
-- **Ignoring the domain condition of a logarithm.** Wrong: solving $\log_2(x+1)+\log_2(x-1)=3$ gives $x=\pm3$, and both are accepted. Why it is wrong: for $x=-3$ we get $x+1=-2<0$, so the logarithm is meaningless. Right: reject $x=-3$; the solution is $x=3$.
-- **Forgetting to reverse.** Wrong: $\left(\dfrac13\right)^{x}>9\Leftrightarrow x>-2$. Why it is wrong: the base $\dfrac13<1$, so the function is decreasing. Right: $\left(\dfrac13\right)^{x}>\left(\dfrac13\right)^{-2}\Leftrightarrow x<-2$.
-- **Substituting and forgetting the condition.** Wrong: $4^x-3\cdot2^x-4=0$ gives $t^2-3t-4=0$, $t\in\{-1, 4\}$, so there are two solutions for $x$. Why it is wrong: $t=2^x>0$, so $t=-1$ gives no solution. Right: only $t=4$ is accepted, giving $x=2$.
-- **Splitting a sum into a sum of logarithms.** Wrong: $\log_2(x+4)=\log_2x+\log_24$. Why it is wrong: the rule turns a sum of logarithms into the logarithm of a product, not a sum of arguments into a sum of logarithms. Right: $\log_2x+\log_24=\log_2(4x)$.
+- **Ignoring the domain condition of a logarithm.** **Incorrect** solving $\log_2(x+1)+\log_2(x-1)=3$ gives $x=\pm3$, and both are accepted. **Why?** For $x=-3$ we get $x+1=-2<0$, so the logarithm is meaningless. **Correction** Reject $x=-3$; the solution is $x=3$.
+- **Forgetting to reverse.** **Incorrect** $\left(\dfrac13\right)^{x}>9\Leftrightarrow x>-2$. **Why?** The base $\dfrac13<1$, so the function is decreasing. **Correction** $\left(\dfrac13\right)^{x}>\left(\dfrac13\right)^{-2}\Leftrightarrow x<-2$.
+- **Substituting and forgetting the condition.** **Incorrect** $4^x-3\cdot2^x-4=0$ gives $t^2-3t-4=0$, $t\in\{-1, 4\}$, so there are two solutions for $x$. **Why?** $t=2^x>0$, so $t=-1$ gives no solution. **Correction** Only $t=4$ is accepted, giving $x=2$.
+- **Splitting a sum into a sum of logarithms.** **Incorrect** $\log_2(x+4)=\log_2x+\log_24$. **Why?** The rule turns a sum of logarithms into the logarithm of a product, not a sum of arguments into a sum of logarithms. **Correction** $\log_2x+\log_24=\log_2(4x)$.
 :::
 
 Your turn. Type your answer and press **Check**. Answers are marked by value, so any equal way of writing it counts as correct; press **Maths keyboard** to type fractions and powers as on paper.
@@ -213,7 +213,7 @@ Condition: $2x-1>0$, that is $x>\dfrac12$. By the definition of the logarithm, $
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** What power of the base on the left gives the right side?
 
 :::exercise
 Solve:

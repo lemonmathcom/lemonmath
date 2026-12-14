@@ -165,9 +165,9 @@ Xác định thế kỉ của các năm sau: năm $938$ (chiến thắng Bạch 
 **Kết nối.** Em dùng phép nhân, phép chia và phép chia có dư ở các bài trước để đổi đơn vị và xác định thế kỉ. Ở các bài sau, em sẽ gặp các đơn vị khác như đơn vị đo diện tích.
 
 :::warning Những lỗi em hay gặp
-- **Nhầm tạ và tấn.** Sai: $1$ tạ $=1\,000$ kg. Vì sao sai: em nhầm tạ với tấn. Đúng: $1$ tạ $=100$ kg và $1$ tấn $=1\,000$ kg.
-- **Xác định sai thế kỉ của năm tròn trăm.** Sai: năm $2000$ thuộc thế kỉ XXI. Vì sao sai: thế kỉ XX gồm các năm từ $1901$ đến $2000$, nên năm $2000$ là năm cuối cùng của thế kỉ XX. Đúng: năm $2000$ thuộc thế kỉ XX.
-- **Nhầm số giây trong một phút.** Sai: $1$ phút $=100$ giây. Vì sao sai: em dùng quen với $100$ nên nhầm. Đúng: $1$ phút $=60$ giây.
+- **Nhầm tạ và tấn.** **Dòng sai** $1$ tạ $=1\,000$ kg. **Vì sao?** Em nhầm tạ với tấn. **Sửa lại** $1$ tạ $=100$ kg và $1$ tấn $=1\,000$ kg.
+- **Xác định sai thế kỉ của năm tròn trăm.** **Dòng sai** năm $2000$ thuộc thế kỉ XXI. **Vì sao?** Thế kỉ XX gồm các năm từ $1901$ đến $2000$, nên năm $2000$ là năm cuối cùng của thế kỉ XX. **Sửa lại** Năm $2000$ thuộc thế kỉ XX.
+- **Nhầm số giây trong một phút.** **Dòng sai** $1$ phút $=100$ giây. **Vì sao?** Em dùng quen với $100$ nên nhầm. **Sửa lại** $1$ phút $=60$ giây.
 :::
 
 ## Thuật ngữ
@@ -194,7 +194,7 @@ Xác định thế kỉ của các năm sau: năm $938$ (chiến thắng Bạch 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Một tạ bằng bao nhiêu ki-lô-gam?
 
 :::exercise
 Đổi: $7$ tạ $=\ ?$ kg và $6\,000$ kg $=\ ?$ tấn.

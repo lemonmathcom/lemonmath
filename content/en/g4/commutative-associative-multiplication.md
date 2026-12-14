@@ -148,9 +148,9 @@ The cost is $5\times200\,000=1\,000\,000$ (dong).
 :::
 
 :::warning Mistakes to watch out for
-- **Using the distributive property on a multiplication.** Wrong: $6\times(4\times5)=6\times4+6\times5$. Why it is wrong: the distributive property only works when there is an addition in the brackets; $6\times(4\times5)=120$, but $6\times4+6\times5=54$. Right: $6\times(4\times5)=(6\times4)\times5=120$.
-- **Multiplying only the first addend.** Wrong: $5\times(2+3)=5\times2+3=13$. Why it is wrong: the $5$ must multiply both addends. Right: $5\times(2+3)=5\times2+5\times3=25$.
-- **Thinking every operation can be swapped.** Wrong: "$8\div2=2\div8$ because multiplication can be swapped." Why it is wrong: the commutative property is only for multiplication (and addition); $8\div2=4$ but $2\div8$ is not $4$. Right: $8\times2=2\times8=16$.
+- **Using the distributive property on a multiplication.** **Incorrect** $6\times(4\times5)=6\times4+6\times5$. **Why?** The distributive property only works when there is an addition in the brackets; $6\times(4\times5)=120$, but $6\times4+6\times5=54$. **Correction** $6\times(4\times5)=(6\times4)\times5=120$.
+- **Multiplying only the first addend.** **Incorrect** $5\times(2+3)=5\times2+3=13$. **Why?** The $5$ must multiply both addends. **Correction** $5\times(2+3)=5\times2+5\times3=25$.
+- **Thinking every operation can be swapped.** **Incorrect** "$8\div2=2\div8$ because multiplication can be swapped." **Why?** The commutative property is only for multiplication (and addition); $8\div2=4$ but $2\div8$ is not $4$. **Correction** $8\times2=2\times8=16$.
 :::
 
 ## Key terms
@@ -176,7 +176,7 @@ The cost is $5\times200\,000=1\,000\,000$ (dong).
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Does swapping the two factors change the product?
 
 :::exercise
 Fill in the missing numbers.

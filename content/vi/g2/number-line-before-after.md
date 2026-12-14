@@ -123,9 +123,9 @@ $$45-32=13\ \text{(quyển)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm số liền trước với số liền sau.** Sai: số liền trước của 40 là 41. Vì sao sai: số liền trước kém 1 đơn vị. Đúng: số liền trước của 40 là 39.
-- **Gọi sai tên trong phép trừ.** Sai: trong $98-35=63$, số $63$ là số bị trừ. Vì sao sai: số bị trừ là số đứng đầu, bị lấy bớt đi, tức là $98$. Đúng: $98$ là số bị trừ, $35$ là số trừ, $63$ là hiệu.
-- **Nhảy sai chiều trên tia số.** Sai: $12-3$, nhảy sang phải 3 vạch được 15. Vì sao sai: trừ là giảm đi, phải nhảy sang trái. Đúng: $12-3=9$.
+- **Nhầm số liền trước với số liền sau.** **Dòng sai** số liền trước của 40 là 41. **Vì sao?** Số liền trước kém 1 đơn vị. **Sửa lại** Số liền trước của 40 là 39.
+- **Gọi sai tên trong phép trừ.** **Dòng sai** trong $98-35=63$, số $63$ là số bị trừ. **Vì sao?** Số bị trừ là số đứng đầu, bị lấy bớt đi, tức là $98$. **Sửa lại** $98$ là số bị trừ, $35$ là số trừ, $63$ là hiệu.
+- **Nhảy sai chiều trên tia số.** **Dòng sai** $12-3$, nhảy sang phải 3 vạch được 15. **Vì sao?** Trừ là giảm đi, phải nhảy sang trái. **Sửa lại** $12-3=9$.
 :::
 
 ## Thuật ngữ
@@ -153,7 +153,7 @@ $$45-32=13\ \text{(quyển)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Nhảy sang phải thì các số tăng hay giảm?
 
 :::exercise
 Số?

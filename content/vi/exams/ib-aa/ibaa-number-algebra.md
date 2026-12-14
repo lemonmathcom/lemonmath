@@ -132,6 +132,8 @@ Hãy để ý ba phần: gọi tên đối tượng bằng đại số, rút g�
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Từ số hạng đầu đến số hạng kế tiếp, bạn cộng thêm bao nhiêu?
+
 :::exercise Cấp số cộng
 Một cấp số cộng có số hạng đầu $7$ và công sai $4$.
 (a) Tìm $n$ sao cho $u_n=95$. [2 marks]

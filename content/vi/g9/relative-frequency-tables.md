@@ -16,7 +16,7 @@ Giả sử trường A khảo sát 300 học sinh và thấy $84$ bạn dùng m�
 
 ### Khám phá: chia cho cỡ mẫu
 
-Cách đơn giản nhất là chia số bạn dùng mạng xã hội hơn 3 giờ cho số bạn được khảo sát ở mỗi trường:
+Cách đơn giản nhất là chia số bạn dùng mạng xã hội hơn 3 giờ cho số bạn được khảo sát ở mỗi trường.
 
 $$\text{Trường A: } \frac{84}{300}=0{,}28=28\%;\qquad \text{Trường B: } \frac{63}{180}=0{,}35=35\%.$$
 
@@ -182,7 +182,7 @@ Quay lại hai trường ở đầu bài: số bạn nhiều hơn chưa nói lê
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần nhớ và vài gợi ý để bắt đầu. Bạn cứ tự làm trước, vướng ở đâu thì đọc gợi ý, sau cùng mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Muốn đổi tần số thành tần số tương đối, em chia cho tổng nào?
 
 :::exercise
 Giả sử số con trong 25 gia đình có bảng tần số: giá trị $1, 2, 3, 4$ với tần số lần lượt $7, 12, 5, 1$. Lập bảng tần số tương đối.

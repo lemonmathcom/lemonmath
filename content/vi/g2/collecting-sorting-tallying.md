@@ -165,8 +165,8 @@ $$12-8=4\ \text{(túi)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Kiểm đếm thiếu hoặc thừa.** Sai: hỏi $10$ bạn mà ghi đỏ $3$, xanh $5$, vàng $3$. Vì sao sai: $3+5+3=11$, nhiều hơn $10$ nên đã đếm trùng một bạn. Đúng: vàng có $2$ bạn, vì $3+5+2=10$.
-- **Quên đọc chú thích.** Sai: hàng có $4$ hình ●, mỗi ● là $2$ quyển, em trả lời "$4$ quyển". Vì sao sai: em quên mỗi hình ứng với $2$ quyển. Đúng: $8$ quyển.
+- **Kiểm đếm thiếu hoặc thừa.** **Dòng sai** hỏi $10$ bạn mà ghi đỏ $3$, xanh $5$, vàng $3$. **Vì sao?** $3+5+3=11$, nhiều hơn $10$ nên đã đếm trùng một bạn. **Sửa lại** Vàng có $2$ bạn, vì $3+5+2=10$.
+- **Quên đọc chú thích.** **Dòng sai** hàng có $4$ hình ●, mỗi ● là $2$ quyển, em trả lời "$4$ quyển". **Vì sao?** Em quên mỗi hình ứng với $2$ quyển. **Sửa lại** $8$ quyển.
 - **Quên đơn vị trong đáp số.** Sai: "Đáp số: $18$". Đúng: "Đáp số: $18$ quyển".
 :::
 
@@ -195,7 +195,7 @@ $$12-8=4\ \text{(túi)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mỗi lần nghe một màu, em ghi một vạch ở đâu?
 
 :::exercise
 Lớp em hỏi $12$ bạn về màu yêu thích và được: xanh, đỏ, xanh, vàng, đỏ, xanh, xanh, đỏ, vàng, xanh, đỏ, xanh. Hãy kiểm đếm số bạn thích mỗi màu rồi kiểm tra bằng phép cộng.

@@ -147,9 +147,9 @@ Answer: $483\,047$.
 **Connection.** Splitting a number into periods helps you read big numbers easily. In the next lesson you will meet the millions period and compare numbers with many digits.
 
 :::warning Mistakes to watch out for
-- **Leaving out a $0$ when writing.** Wrong: "three hundred and five thousand" written as $35\,000$. Why it is wrong: the thousands period is $305$, so the number has six digits. Right: $305\,000$.
-- **Mixing up places and periods.** Wrong: the digit $7$ in $827\,405$ belongs to the units period. Why it is wrong: the digit $7$ is in the thousands place, and the thousands place belongs to the thousands period. Right: the digit $7$ belongs to the thousands period.
-- **Counting the digits of $1\,000\,000$ wrongly.** Wrong: $1\,000\,000$ has six digits. Why it is wrong: one $0$ was forgotten; the number is made of the digit $1$ and six digits $0$. Right: $1\,000\,000$ has seven digits.
+- **Leaving out a $0$ when writing.** **Incorrect** "three hundred and five thousand" written as $35\,000$. **Why?** The thousands period is $305$, so the number has six digits. **Correction** $305\,000$.
+- **Mixing up places and periods.** **Incorrect** the digit $7$ in $827\,405$ belongs to the units period. **Why?** The digit $7$ is in the thousands place, and the thousands place belongs to the thousands period. **Correction** The digit $7$ belongs to the thousands period.
+- **Counting the digits of $1\,000\,000$ wrongly.** **Incorrect** $1\,000\,000$ has six digits. **Why?** One $0$ was forgotten; the number is made of the digit $1$ and six digits $0$. **Correction** $1\,000\,000$ has seven digits.
 :::
 
 ## Key terms
@@ -176,7 +176,7 @@ Answer: $483\,047$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which group of digits tells you the number of thousands?
 
 :::exercise
 Write the number: eight hundred and twenty thousand, four hundred.

@@ -7,6 +7,8 @@ type: exam
 
 This paper also has the three parts of the Vietnamese upper-secondary graduation exam: 12 multiple-choice questions, 4 true-or-false questions and 6 short-answer questions, all in 90 minutes. Part I gives 0.25 points per question. Part II gives up to 1 point per question, depending on how many statements you judge correctly. Part III gives 0.5 points per question. Print the sheet and work on paper first, then enter your answers below to get a mark out of 10. This paper has more application questions than paper 1, so it is a little harder. Those questions take time to think through, so allow about 40 minutes for Part III.
 
+For each true-or-false statement, jot down a reason. When marking, look for choices you got right but still cannot explain.
+
 :::quiz exam
 ::mc TH
 The function $y=f(x)$ has derivative $f'(x)=(x+1)(x-2)^2(x-4)$ for all $x\in\mathbb{R}$. The function has a local minimum at

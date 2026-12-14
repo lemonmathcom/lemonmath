@@ -135,6 +135,8 @@ A 3D question is a 2D question in disguise. Find a right-angled triangle that co
 
 ## Similar exercises
 
+**A question to start with.** Is the required leg opposite or adjacent to the given angle?
+
 :::exercise
 In a right-angled triangle the hypotenuse is $15$ cm and one angle is $35^\circ$. Find the side opposite the $35^\circ$ angle.
 

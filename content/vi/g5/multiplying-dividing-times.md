@@ -11,7 +11,7 @@ minutes: 15
 - Giải bài toán có lời văn về thời gian bằng phép nhân và phép chia.
 :::
 
-Mỗi buổi tập bóng đá của đội em kéo dài $1$ giờ $25$ phút. Một tuần đội tập $3$ buổi. Hỏi mỗi tuần đội tập tất cả bao lâu?
+Mỗi buổi tập bóng đá kéo dài $1$ giờ $25$ phút. Đội tập $3$ buổi mỗi tuần. Hỏi mỗi tuần đội tập trong bao lâu?
 
 Em có thể cộng ba lần, nhưng nhân sẽ nhanh hơn. Bài này dạy em nhân và chia số đo thời gian mà không bị nhầm.
 
@@ -106,9 +106,9 @@ $$1\text{ giờ }30\text{ phút}\times12=12\text{ giờ }360\text{ phút}=18\tex
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên đổi $60$ phút thành $1$ giờ.** Sai: $1$ giờ $25$ phút $\times3=3$ giờ $75$ phút. Vì sao sai: $75$ phút nhiều hơn $1$ giờ. Đúng: $4$ giờ $15$ phút.
-- **Bỏ quên giờ dư khi chia.** Sai: $7$ giờ $30$ phút $:3=2$ giờ $10$ phút (chia $30:3$ và bỏ $1$ giờ dư). Vì sao sai: $1$ giờ dư vẫn phải được chia. Đúng: $2$ giờ $30$ phút.
-- **Viết số phút sau dấu phẩy của giờ.** Sai: $1$ giờ $25$ phút $\times3=4{,}15$ giờ. Vì sao sai: $15$ phút là $0{,}25$ giờ, không phải $0{,}15$ giờ. Đúng: $4$ giờ $15$ phút, hay $4{,}25$ giờ.
+- **Quên đổi $60$ phút thành $1$ giờ.** **Dòng sai** $1$ giờ $25$ phút $\times3=3$ giờ $75$ phút. **Vì sao?** $75$ phút nhiều hơn $1$ giờ. **Sửa lại** $4$ giờ $15$ phút.
+- **Bỏ quên giờ dư khi chia.** **Dòng sai** $7$ giờ $30$ phút $:3=2$ giờ $10$ phút (chia $30:3$ và bỏ $1$ giờ dư). **Vì sao?** $1$ giờ dư vẫn phải được chia. **Sửa lại** $2$ giờ $30$ phút.
+- **Viết số phút sau dấu phẩy của giờ.** **Dòng sai** $1$ giờ $25$ phút $\times3=4{,}15$ giờ. **Vì sao?** $15$ phút là $0{,}25$ giờ, không phải $0{,}15$ giờ. **Sửa lại** $4$ giờ $15$ phút, hay $4{,}25$ giờ.
 :::
 
 ## Thuật ngữ
@@ -134,7 +134,7 @@ $$1\text{ giờ }30\text{ phút}\times12=12\text{ giờ }360\text{ phút}=18\tex
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Sau khi nhân số phút, có thể đổi được thêm giờ nào không?
 
 :::exercise
 Tính:

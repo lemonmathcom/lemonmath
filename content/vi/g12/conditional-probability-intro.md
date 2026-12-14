@@ -163,10 +163,10 @@ Xét nghiệm phát hiện $90\%$ người bệnh, nhưng trong số người d�
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhầm $P(A\mid B)$ với $P(B\mid A)$.** Sai: "xét nghiệm đúng với $90\%$ người bệnh, nên người dương tính có $90\%$ khả năng mắc bệnh". Lí do sai: đó là $P(\text{dương}\mid\text{bệnh})$, không phải $P(\text{bệnh}\mid\text{dương})$. Đúng: $P(\text{bệnh}\mid\text{dương})=\dfrac{45}{140}\approx0{,}32$.
-- **Chia cho cả không gian mẫu.** Sai: ở ví dụ xúc xắc, $P(A\mid B)=\dfrac{2}{36}$. Lí do sai: khi đã biết $B$ xảy ra thì chỉ còn $5$ kết quả. Đúng: $\dfrac25$.
+- **Nhầm $P(A\mid B)$ với $P(B\mid A)$.** **Dòng sai** "xét nghiệm đúng với $90\%$ người bệnh, nên người dương tính có $90\%$ khả năng mắc bệnh". **Vì sao?** Đó là $P(\text{dương}\mid\text{bệnh})$, không phải $P(\text{bệnh}\mid\text{dương})$. **Sửa lại** $P(\text{bệnh}\mid\text{dương})=\dfrac{45}{140}\approx0{,}32$.
+- **Chia cho cả không gian mẫu.** **Dòng sai** ở ví dụ xúc xắc, $P(A\mid B)=\dfrac{2}{36}$. **Vì sao?** Khi đã biết $B$ xảy ra thì chỉ còn $5$ kết quả. **Sửa lại** $\dfrac25$.
 - **Chia nhầm mẫu số.** Sai: $P(A\mid B)=\dfrac{P(A\cap B)}{P(A)}$. Lí do sai: điều kiện là $B$, nên chia cho $P(B)$.
-- **Nhân như thể độc lập khi không hoàn lại.** Sai: $P(\text{hai viên đỏ})=\dfrac58\cdot\dfrac58=\dfrac{25}{64}$. Lí do sai: lấy viên đầu xong thì hộp đã thay đổi. Đúng: $\dfrac58\cdot\dfrac47=\dfrac5{14}$.
+- **Nhân như thể độc lập khi không hoàn lại.** **Dòng sai** $P(\text{hai viên đỏ})=\dfrac58\cdot\dfrac58=\dfrac{25}{64}$. **Vì sao?** Lấy viên đầu xong thì hộp đã thay đổi. **Sửa lại** $\dfrac58\cdot\dfrac47=\dfrac5{14}$.
 
 Lỗi đầu tiên không chỉ học sinh mắc, người lớn cũng hay nhầm. Mỗi lần đọc một xác suất có điều kiện, bạn tự hỏi: điều gì đã biết, và ta đang hỏi về điều gì?
 :::
@@ -196,7 +196,7 @@ Quay lại cuộc khảo sát: khi đã biết bạn được chọn là nữ, t
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Biết số chấm lẻ, bạn loại được những mặt nào?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Biết xuất hiện mặt lẻ, tính xác suất số chấm không vượt quá $3$.

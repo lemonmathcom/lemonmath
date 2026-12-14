@@ -181,9 +181,9 @@ So the halfway line is $20$ m long, and each half has perimeter $70$ m.
 :::
 
 :::warning Mistakes to watch out for
-- **Judging by eye.** Wrong: "These lines look perpendicular, so they are perpendicular." Why it is wrong: an angle of $88^\circ$ looks almost like a right angle but is not one. Right: check with a set square.
-- **Thinking lines that do not meet in the picture are parallel.** Wrong: "The two segments in the picture do not cross, so they are parallel." Why it is wrong: two lines that lean differently will meet further away when extended. Right: parallel lines still do not meet when extended for ever, for example when both are perpendicular to a third line.
-- **Thinking perpendicular means horizontal and vertical.** Wrong: "Two tilted lines cannot be perpendicular." Why it is wrong: perpendicular describes the angle between the lines, not how the picture is turned. Right: check the angle with a set square, however the picture is placed.
+- **Judging by eye.** **Incorrect** "These lines look perpendicular, so they are perpendicular." **Why?** An angle of $88^\circ$ looks almost like a right angle but is not one. **Correction** Check with a set square.
+- **Thinking lines that do not meet in the picture are parallel.** **Incorrect** "The two segments in the picture do not cross, so they are parallel." **Why?** Two lines that lean differently will meet further away when extended. **Correction** Parallel lines still do not meet when extended for ever, for example when both are perpendicular to a third line.
+- **Thinking perpendicular means horizontal and vertical.** **Incorrect** "Two tilted lines cannot be perpendicular." **Why?** Perpendicular describes the angle between the lines, not how the picture is turned. **Correction** Check the angle with a set square, however the picture is placed.
 :::
 
 ## Key terms
@@ -211,7 +211,7 @@ So the halfway line is $20$ m long, and each half has perimeter $70$ m.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What angle do neighbouring sides of a rectangle make?
 
 :::exercise
 Rectangle $MNPQ$ is given. Name the pairs of perpendicular sides.

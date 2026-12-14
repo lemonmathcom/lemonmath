@@ -169,10 +169,10 @@ Vậy máy bay bay khoảng $69{,}3$ km trong vùng radar.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Sai dấu toạ độ tâm.** Chỗ này nhiều bạn hay nhầm. Sai: $(x+1)^2+(y-2)^2+z^2=9$ có tâm $(1; -2; 0)$. Vì sao sai: $x+1=x-(-1)$. Đúng: tâm $I(-1; 2; 0)$.
-- **Nhầm $R$ với $R^2$.** Sai: mặt cầu tâm $I(1; -2; 3)$, bán kính $4$ là $(x-1)^2+(y+2)^2+(z-3)^2=4$. Vì sao sai: vế phải là bình phương của bán kính, không phải chính bán kính. Đúng: vế phải là $R^2=16$.
+- **Sai dấu toạ độ tâm.** **Dòng sai** $(x+1)^2+(y-2)^2+z^2=9$ có tâm $(1; -2; 0)$. **Vì sao?** $x+1=x-(-1)$. **Sửa lại** Tâm $I(-1; 2; 0)$.
+- **Nhầm $R$ với $R^2$.** **Dòng sai** mặt cầu tâm $I(1; -2; 3)$, bán kính $4$ là $(x-1)^2+(y+2)^2+(z-3)^2=4$. **Vì sao?** Vế phải là bình phương của bán kính, không phải chính bán kính. **Sửa lại** Vế phải là $R^2=16$.
 - **Đọc tâm khi hệ số của $x^2$ khác $1$.** Với $2x^2+2y^2+2z^2-4x+8y-2=0$, sai: $a=2$, $b=-4$. Vì sao sai: công thức chỉ dùng được khi hệ số của $x^2$, $y^2$, $z^2$ bằng $1$. Đúng: chia cho $2$ được $x^2+y^2+z^2-2x+4y-1=0$, nên $a=1$, $b=-2$, $c=0$, $R=\sqrt{1+4+0+1}=\sqrt6$.
-- **Quên kiểm tra $a^2+b^2+c^2-d>0$.** Sai: $x^2+y^2+z^2-2x+4y+6=0$ có $R=\sqrt{-1}$ "không xác định nhưng vẫn là mặt cầu". Vì sao sai: bán kính phải là một số thực dương. Đúng: điều kiện không thoả mãn, nên phương trình không biểu diễn mặt cầu nào.
+- **Quên kiểm tra $a^2+b^2+c^2-d>0$.** **Dòng sai** $x^2+y^2+z^2-2x+4y+6=0$ có $R=\sqrt{-1}$ "không xác định nhưng vẫn là mặt cầu". **Vì sao?** Bán kính phải là một số thực dương. **Sửa lại** Điều kiện không thoả mãn, nên phương trình không biểu diễn mặt cầu nào.
 :::
 
 ## Thuật ngữ
@@ -201,7 +201,7 @@ Quay lại bộ phát Wi-Fi: điện thoại ở trong vùng sóng, chiếc loa 
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Hãy tự thử trước, rồi mới bấm xem lời giải. Nếu bị vướng, bạn quay lại ví dụ gần nhất và xem cách ta đã làm.
+**Gợi ý cho bài đầu.** Thử thay tọa độ tâm, vế chứa các bình phương bằng bao nhiêu?
 
 :::exercise
 Viết phương trình mặt cầu tâm $I(-1; 2; 0)$, bán kính $3$. Điểm $A(1; 3; 2)$ nằm trong, trên hay ngoài mặt cầu?

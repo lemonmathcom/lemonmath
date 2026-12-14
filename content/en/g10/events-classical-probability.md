@@ -188,7 +188,7 @@ Think back to the draw at the start: even though the class has more girls, the c
 
 ## Practice
 
-Each exercise comes with the ideas you need and a few steps to get going. Have a go on your own first, and do not worry about mistakes; comparing with the solution afterwards shows you how much you have understood.
+**A question to start with.** Which faces satisfy the divisibility condition?
 
 :::exercise
 Roll a fair die. Find the probability that the number shown is divisible by $3$.

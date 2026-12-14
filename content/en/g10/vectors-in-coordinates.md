@@ -221,7 +221,7 @@ Back to the opening question: with nothing but addition, one coordinate at a tim
 
 ## Practice
 
-Each exercise comes with what you need and a few steps to start. Try it yourself first. If you get stuck, open the solution.
+**A question to start with.** Which components change when you scale a vector?
 
 :::exercise
 Let $\vec{a}=(3, -2)$ and $\vec{b}=(-1, 5)$. Find the coordinates of $2\vec{a}+\vec{b}$ and $\vec{a}-3\vec{b}$.

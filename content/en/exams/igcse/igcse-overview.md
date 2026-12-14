@@ -16,6 +16,8 @@ Imagine opening an exam paper and finding that, for the next two hours, you are 
 
 The good news for students from the Vietnamese curriculum is that the mathematics is familiar: fractions, equations, triangles, probability. What may be new is the style. Questions are structured in parts, marks are shown for each part, and examiners want to see your method written out clearly. This guide explains how the exam works so that your revision is aimed at the right target.
 
+Put two specimen papers side by side and compare the calculator instructions on their covers. Which calculations will you need to do by hand?
+
 ## The papers
 
 Cambridge IGCSE Mathematics (syllabus 0580) is offered at two tiers. The current syllabus is examined in 2025, 2026 and 2027, in June and November.

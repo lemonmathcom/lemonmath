@@ -94,9 +94,9 @@ Cho dãy số liệu $6, 9, 4, 9, 7$. Có mấy số liệu? Số nào xuất hi
 :::
 
 :::warning Những lỗi em hay gặp
-- **Bỏ số lặp lại.** Sai: dãy $6, 9, 4, 9, 7$ có $4$ số. Vì sao sai: mỗi bạn hay mỗi lần đo cho một số, số $9$ xuất hiện hai lần thì tính hai lần. Đúng: $5$ số.
-- **Nhầm số lớn nhất với số xuất hiện nhiều nhất.** Sai: dãy $3, 8, 3, 5$ có số xuất hiện nhiều nhất là $8$. Vì sao sai: $8$ chỉ là số lớn nhất, còn $3$ xuất hiện hai lần. Đúng: số $3$.
-- **Khi sắp xếp, làm mất số lặp lại.** Sai: sắp $7, 3, 9, 3$ thành $3, 7, 9$. Vì sao sai: dãy mới thiếu một số $3$. Đúng: $3, 3, 7, 9$.
+- **Bỏ số lặp lại.** **Dòng sai** dãy $6, 9, 4, 9, 7$ có $4$ số. **Vì sao?** Mỗi bạn hay mỗi lần đo cho một số, số $9$ xuất hiện hai lần thì tính hai lần. **Sửa lại** $5$ số.
+- **Nhầm số lớn nhất với số xuất hiện nhiều nhất.** **Dòng sai** dãy $3, 8, 3, 5$ có số xuất hiện nhiều nhất là $8$. **Vì sao?** $8$ chỉ là số lớn nhất, còn $3$ xuất hiện hai lần. **Sửa lại** Số $3$.
+- **Khi sắp xếp, làm mất số lặp lại.** **Dòng sai** sắp $7, 3, 9, 3$ thành $3, 7, 9$. **Vì sao?** Dãy mới thiếu một số $3$. **Sửa lại** $3, 3, 7, 9$.
 
 Ba chỗ này nhiều bạn hay nhầm. Em đếm chậm, từng số một, là tránh được.
 :::
@@ -125,7 +125,7 @@ Quay lại câu hỏi đầu bài: sáu bạn cho sáu số, bạn Hà đọc nh
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em hãy tự làm trước, rồi mới bấm xem lời giải. Làm sai một lần cũng không sao, vì chỗ sai thường chỉ đúng chỗ cần nhớ.
+**Gợi ý cho bài đầu.** Dãy có bao nhiêu số liệu?
 
 :::exercise
 Cho dãy số liệu $4, 8, 6, 9, 5$. Dãy có mấy số? Số lớn nhất và số nhỏ nhất là số nào?

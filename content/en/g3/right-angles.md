@@ -120,10 +120,10 @@ So the letter $L$ has a right angle and the letter $V$ does not.
 :::
 
 :::warning Mistakes to watch out for
-- **Thinking longer sides mean a bigger angle.** Wrong: the angle with sides $6$ cm is bigger than the angle with sides $3$ cm. Why it is wrong: the size of an angle does not depend on the length of its sides. Right: two right angles are always the same, however long the sides are.
-- **Judging only by eye.** Wrong: "It looks like a right angle, so it is one". Why it is wrong: the eye is easily fooled by an angle that is nearly right. Right: test it with a set square.
-- **Putting the set square in the wrong place.** Wrong: placing the right-angled corner somewhere else. Why it is wrong: the corner of the set square must sit on the vertex of the angle to test. Right: put the corner on the vertex, then line up one side with one side.
-- **Mixing up the vertex.** Wrong: the angle with vertex $O$ and sides $OA$ and $OB$ has vertex $A$. Why it is wrong: the vertex is the point shared by both sides. Right: the vertex is $O$.
+- **Thinking longer sides mean a bigger angle.** **Incorrect** the angle with sides $6$ cm is bigger than the angle with sides $3$ cm. **Why?** The size of an angle does not depend on the length of its sides. **Correction** Two right angles are always the same, however long the sides are.
+- **Judging only by eye.** **Incorrect** "It looks like a right angle, so it is one". **Why?** The eye is easily fooled by an angle that is nearly right. **Correction** Test it with a set square.
+- **Putting the set square in the wrong place.** **Incorrect** placing the right-angled corner somewhere else. **Why?** The corner of the set square must sit on the vertex of the angle to test. **Correction** Put the corner on the vertex, then line up one side with one side.
+- **Mixing up the vertex.** **Incorrect** the angle with vertex $O$ and sides $OA$ and $OB$ has vertex $A$. **Why?** The vertex is the point shared by both sides. **Correction** The vertex is $O$.
 :::
 
 ## Key terms
@@ -150,7 +150,7 @@ Back to the opening question: to be sure an angle is a right angle, fit a set sq
 
 ## Practice
 
-Each exercise comes with what you need and a hint to get started. Try it yourself first. If you get stuck, read the hint, and only then open the solution to compare.
+**A question to start with.** Where do the two arms of the angle start?
 
 :::exercise
 An angle has vertex $K$ and sides $KA$ and $KB$.

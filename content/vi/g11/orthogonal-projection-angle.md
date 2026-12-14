@@ -15,7 +15,7 @@ Giả sử một chiếc thang dài $4$ m dựa vào tường thẳng đứng, c
 
 ## Khám phá: bóng của đường thẳng
 
-Khi ánh nắng chiếu thẳng đứng xuống sân phẳng, bóng của một cây gậy trên sân là một đoạn thẳng. Bóng đó chính là hình chiếu vuông góc của cây gậy lên sân. Gậy càng dựng gần thẳng đứng thì bóng càng ngắn.
+Khi ánh nắng chiếu thẳng đứng xuống sân phẳng, bóng của cây gậy trên sân là một đoạn thẳng. Bóng đó chính là hình chiếu vuông góc của cây gậy lên sân. Cây gậy càng dựng đứng thì bóng trên sân càng ngắn.
 
 Cho cây gậy $SA$ dài $5$ có chân $A$ trên sân, đầu $S$ cách sân $h$ (đơn vị tuỳ ý). Bóng của gậy là đoạn $AH$ với $H$ là hình chiếu của $S$ lên sân, và $AH=\sqrt{25-h^2}$.
 
@@ -138,10 +138,10 @@ Vậy thang nghiêng khoảng $68{,}0^\circ$ so với mặt đất.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Góc giữa đường thẳng và mặt phẳng là góc với một đường tuỳ ý của mặt phẳng.** Sai: lấy một đường bất kì trong $(P)$ cắt $d$ rồi đo góc. Lí do sai: mỗi đường trong $(P)$ cho một góc khác nhau. Đúng: dùng đường hình chiếu $d'$, vì đó là góc nhỏ nhất.
-- **Quên dựng đường vuông góc.** Sai: lấy $H$ bất kì trên mặt phẳng làm hình chiếu của $S$. Lí do sai: hình chiếu phải thoả $SH\perp(P)$. Đúng: $H$ là chân đường vuông góc hạ từ $S$ xuống $(P)$.
-- **Nhầm góc với sin và cos.** Sai: $\widehat{SAH}$ có cạnh kề là $SH$. Lí do sai: $SH$ là đường cao vuông góc với mặt phẳng, là cạnh đối của góc $\widehat{SAH}$. Đúng: $\sin\widehat{SAH}=\dfrac{SH}{SA}$ và $\cos\widehat{SAH}=\dfrac{AH}{SA}$.
-- **Cho rằng đường song song với mặt phẳng thì không có góc.** Sai: $d\parallel(P)$ nên không có góc. Lí do sai: hình chiếu của $d$ song song với $d$, nên góc giữa chúng bằng $0^\circ$. Đúng: quy ước góc bằng $0^\circ$.
+- **Góc giữa đường thẳng và mặt phẳng là góc với một đường tuỳ ý của mặt phẳng.** **Dòng sai** lấy một đường bất kì trong $(P)$ cắt $d$ rồi đo góc. **Vì sao?** Mỗi đường trong $(P)$ cho một góc khác nhau. **Sửa lại** Dùng đường hình chiếu $d'$, vì đó là góc nhỏ nhất.
+- **Quên dựng đường vuông góc.** **Dòng sai** lấy $H$ bất kì trên mặt phẳng làm hình chiếu của $S$. **Vì sao?** Hình chiếu phải thoả $SH\perp(P)$. **Sửa lại** $H$ là chân đường vuông góc hạ từ $S$ xuống $(P)$.
+- **Nhầm góc với sin và cos.** **Dòng sai** $\widehat{SAH}$ có cạnh kề là $SH$. **Vì sao?** $SH$ là đường cao vuông góc với mặt phẳng, là cạnh đối của góc $\widehat{SAH}$. **Sửa lại** $\sin\widehat{SAH}=\dfrac{SH}{SA}$ và $\cos\widehat{SAH}=\dfrac{AH}{SA}$.
+- **Cho rằng đường song song với mặt phẳng thì không có góc.** **Dòng sai** $d\parallel(P)$ nên không có góc. **Vì sao?** Hình chiếu của $d$ song song với $d$, nên góc giữa chúng bằng $0^\circ$. **Sửa lại** Quy ước góc bằng $0^\circ$.
 :::
 
 **Kết nối.** Bài này dùng [đường thẳng vuông góc với mặt phẳng](lesson:line-perpendicular-plane) để dựng hình chiếu, và dùng tam giác vuông để tính góc. Bài [khoảng cách trong không gian](lesson:distances-space) dùng chính các đường vuông góc ấy để đo độ dài, còn bài [thể tích](lesson:volumes) dùng chiều cao hạ vuông góc xuống đáy. Trong thực tế, độ dốc của mái nhà, của thang hay của dây neo đều được đo bằng góc giữa một đường và mặt phẳng nằm ngang.
@@ -171,7 +171,7 @@ Vậy thang nghiêng khoảng $68{,}0^\circ$ so với mặt đất.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đường nào đi qua đỉnh và vuông góc với đáy?
 
 :::exercise
 Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật với $AB=3$, $AD=4$, $SA\perp(ABCD)$ và $SA=5$. Tính góc giữa $SC$ và $(ABCD)$, làm tròn đến hàng phần mười của độ.

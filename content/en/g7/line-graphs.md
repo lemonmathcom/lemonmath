@@ -83,7 +83,7 @@ c) The segments that go up run from 6 o'clock to 14 o'clock, so the temperature 
 Hence a) $29$ °C; b) $34$ °C at 14 o'clock; c) rising from 6 to 14 o'clock, falling from 14 to 18 o'clock.
 :::
 
-Now that you can read single points, we compare two times and work out the change.
+Now that you can read individual points, compare two times to calculate the change.
 
 :::example Comparing two times
 Use the same graph of temperatures.
@@ -229,10 +229,10 @@ Hence a) highest in month 5, lowest in month 2; b) $300$ thousand đồng; c) th
 :::
 
 :::warning Common mistakes
-- **Uneven scale on an axis.** Wrong: the vertical axis is labelled $20$; $25$; $30$; $40$ with equally spaced marks. Why it is wrong: one gap stands for $5$ and another for $10$, so the steepness of the segments is distorted. Right: use an even scale, $20$; $25$; $30$; $35$; $40$.
-- **Joining the wrong points.** Wrong: joining points out of time order, or joining the first point to the origin $O$. Why it is wrong: such a segment does not stand for any period of time. Right: join only consecutive points, in time order.
-- **Using it for data without a time order.** Wrong: joining favourite sports with line segments. Why it is wrong: there is nothing "between" football and swimming, so the segment means nothing. Right: use a bar chart.
-- **Treating a value between two points as a measurement.** Wrong: "at 11 o'clock the temperature was definitely $31$ °C". Why it is wrong: we only measured at 10 and 12 o'clock. Right: say "about $31$ °C".
+- **Uneven scale on an axis.** **Incorrect** the vertical axis is labelled $20$; $25$; $30$; $40$ with equally spaced marks. **Why?** One gap stands for $5$ and another for $10$, so the steepness of the segments is distorted. **Correction** Use an even scale, $20$; $25$; $30$; $35$; $40$.
+- **Joining the wrong points.** **Incorrect** joining points out of time order, or joining the first point to the origin $O$. **Why?** Such a segment does not stand for any period of time. **Correction** Join only consecutive points, in time order.
+- **Using it for data without a time order.** **Incorrect** joining favourite sports with line segments. **Why?** There is nothing "between" football and swimming, so the segment means nothing. **Correction** Use a bar chart.
+- **Treating a value between two points as a measurement.** **Incorrect** "at 11 o'clock the temperature was definitely $31$ °C". **Why?** We only measured at 10 and 12 o'clock. **Correction** Say "about $31$ °C".
 :::
 
 **Connection.** This lesson builds on the pictograms and bar charts you already know, and adds one important idea: time order. When you read a line graph you practise seeing one quantity depending on another, which is the spirit of the functions and graphs you will meet later.
@@ -265,7 +265,7 @@ The question at the start now has an answer: that day was hottest at 14 o'clock 
 
 ## Practice
 
-Each exercise comes with what you need and hints; open the solution after trying.
+**A question to start with.** Which axis gives the time of each temperature reading?
 
 :::exercise
 Use the graph of the temperature in Hà's yard.

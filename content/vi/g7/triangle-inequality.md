@@ -160,9 +160,9 @@ Vậy hàng rào dài ít nhất $42$ m và nhiều nhất $62$ m.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Chỉ kiểm tra hai cạnh nhỏ, bỏ qua cạnh lớn nhất.** Sai: với $3$; $4$; $8$, tính $3+8>4$ và $4+8>3$ rồi kết luận có tam giác. Lí do sai: hai bất đẳng thức này luôn đúng khi có một số lớn, phải so sánh cạnh lớn nhất. Đúng: $3+4=7<8$ nên không có tam giác.
-- **Cho dấu bằng cũng được.** Sai: $4$; $6$; $10$ là ba cạnh vì $4+6=10$. Lí do sai: khi $4+6=10$, ba điểm thẳng hàng, không tạo thành tam giác. Đúng: phải có $4+6>10$.
-- **Quên kiểm tra trong bài tam giác cân.** Sai: tam giác cân có hai cạnh $3$ và $7$ có chu vi $3+3+7=13$. Lí do sai: $3+3=6<7$ nên không tồn tại tam giác. Đúng: cạnh thứ ba bằng $7$, chu vi $17$.
+- **Chỉ kiểm tra hai cạnh nhỏ, bỏ qua cạnh lớn nhất.** **Dòng sai** với $3$; $4$; $8$, tính $3+8>4$ và $4+8>3$ rồi kết luận có tam giác. **Vì sao?** Hai bất đẳng thức này luôn đúng khi có một số lớn, phải so sánh cạnh lớn nhất. **Sửa lại** $3+4=7<8$ nên không có tam giác.
+- **Cho dấu bằng cũng được.** **Dòng sai** $4$; $6$; $10$ là ba cạnh vì $4+6=10$. **Vì sao?** Khi $4+6=10$, ba điểm thẳng hàng, không tạo thành tam giác. **Sửa lại** Phải có $4+6>10$.
+- **Quên kiểm tra trong bài tam giác cân.** **Dòng sai** tam giác cân có hai cạnh $3$ và $7$ có chu vi $3+3+7=13$. **Vì sao?** $3+3=6<7$ nên không tồn tại tam giác. **Sửa lại** Cạnh thứ ba bằng $7$, chu vi $17$.
 :::
 
 **Kết nối.** Bất đẳng thức tam giác dựa trên quan hệ giữa góc và cạnh đối diện mà bạn đã học. Nó cũng là nền để hiểu vì sao đoạn thẳng là đường ngắn nhất giữa hai điểm, và sẽ quay lại khi ta so sánh độ dài trong tam giác cân, tam giác đều và khi học về đường vuông góc với đường xiên.
@@ -192,7 +192,7 @@ Vậy hàng rào dài ít nhất $42$ m và nhiều nhất $62$ m.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Cạnh dài nhất có ngắn hơn tổng hai cạnh kia không?
 
 :::exercise
 Trong các bộ ba độ dài (cm) sau, bộ nào là ba cạnh của một tam giác?

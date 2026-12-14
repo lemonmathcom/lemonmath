@@ -140,6 +140,8 @@ At the start we said that a function is where every long question begins. Correc
 
 ## Similar exercises
 
+**A question to start with.** What sign must the expression inside the logarithm have?
+
 :::exercise Domain and range
 Let $f(x)=\ln(5-x)$. Write down the domain and the range of $f$. [2 marks]
 

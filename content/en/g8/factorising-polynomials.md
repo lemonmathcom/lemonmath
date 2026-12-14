@@ -175,10 +175,10 @@ So the area of the rest of the yard is $(x-y)(x+y)$ (mÂ²), which equals $364$ mÂ
 :::
 
 :::warning Common mistakes
-- **Not taking out the whole common factor.** Wrong: $6x^2y-9xy^2=3x(2xy-3y^2)$. Why it is wrong: the terms in the bracket still have the common factor $y$. Right: $6x^2y-9xy^2=3xy(2x-3y)$.
-- **Wrong sign when reversing a factor.** Wrong: $x(x-2)+(2-x)=(x-2)(x+1)$. Why it is wrong: $2-x=-(x-2)$. Right: $x(x-2)-(x-2)=(x-2)(x-1)$.
-- **Losing a term when taking out a common factor.** Wrong: $2x^2+2x=2x\cdot x$. Why it is wrong: the term $2x$ divided by $2x$ leaves $1$. Right: $2x^2+2x=2x(x+1)$.
-- **Stopping before the factorisation is complete.** Wrong: $x^4-16=(x^2-4)(x^2+4)$ and stop. Why it is wrong: the factor $x^2-4$ can still be factorised. Right: $x^4-16=(x-2)(x+2)(x^2+4)$.
+- **Not taking out the whole common factor.** **Incorrect** $6x^2y-9xy^2=3x(2xy-3y^2)$. **Why?** The terms in the bracket still have the common factor $y$. **Correction** $6x^2y-9xy^2=3xy(2x-3y)$.
+- **Wrong sign when reversing a factor.** **Incorrect** $x(x-2)+(2-x)=(x-2)(x+1)$. **Why?** $2-x=-(x-2)$. **Correction** $x(x-2)-(x-2)=(x-2)(x-1)$.
+- **Losing a term when taking out a common factor.** **Incorrect** $2x^2+2x=2x\cdot x$. **Why?** The term $2x$ divided by $2x$ leaves $1$. **Correction** $2x^2+2x=2x(x+1)$.
+- **Stopping before the factorisation is complete.** **Incorrect** $x^4-16=(x^2-4)(x^2+4)$ and stop. **Why?** The factor $x^2-4$ can still be factorised. **Correction** $x^4-16=(x-2)(x+2)(x^2+4)$.
 :::
 
 **Connections.** Factorising is the reverse operation of multiplying polynomials, and it uses the identities from the last two lessons. Later, when you simplify algebraic fractions and solve equations written as products, you will use it often.
@@ -206,7 +206,7 @@ So the area of the rest of the yard is $(x-y)(x+y)$ (mÂ²), which equals $364$ mÂ
 
 ## Practice
 
-Each exercise has the knowledge you need and the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which factor appears in both terms?
 
 :::exercise
 Factorise:

@@ -79,8 +79,8 @@ So $1$ bird has no nest.
 
 :::warning Mistakes to watch out for
 - **Thinking big means many.** Many children mix these up. Wrong: the big box has more marbles. Why it is wrong: a big box may not have many marbles. Right: match or count the marbles.
-- **Matching one thing twice.** Wrong: one cup gets two spoons. Why it is wrong: the result is thrown off. Right: one spoon for each cup.
-- **Mixing up "more" and "fewer".** Wrong: the group with things left over has fewer. Why it is wrong: it has more things. Right: the group with things left over has more.
+- **Matching one thing twice.** **Incorrect** one cup gets two spoons. **Why?** The result is thrown off. **Correction** One spoon for each cup.
+- **Mixing up "more" and "fewer".** **Incorrect** the group with things left over has fewer. **Why?** It has more things. **Correction** The group with things left over has more.
 :::
 
 ## Key terms
@@ -105,7 +105,7 @@ Back to the opening question: a spoon is left over, so there are more spoons tha
 
 ## Practice
 
-Each exercise has the key idea and a hint to get you started. Try it yourself first, look at the hint if you are stuck, and open the solution last. Going slowly is fine.
+**A question to start with.** If each cup gets one spoon, what is left over?
 
 :::exercise
 There are $3$ cups and $4$ spoons. Which group has more?

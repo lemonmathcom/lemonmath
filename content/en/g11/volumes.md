@@ -137,10 +137,10 @@ Converting to litres: $0.912\cdot1000=912$ litres. So the container holds $912$ 
 :::
 
 :::warning Common mistakes
-- **Forgetting the factor $\dfrac13$ for a pyramid.** Wrong: $V=Bh$ for a pyramid. Why it is wrong: a pyramid fills only one third of a prism with the same base and height. Right: $V=\dfrac13Bh$.
-- **Using the length of a lateral edge as the height.** Wrong: take the lateral edge $SA$ of a regular pyramid as $h$. Why it is wrong: the height is the perpendicular distance from the apex to the base. Right: find $h=SO$ by Pythagoras' theorem, where $O$ is the centre of the base.
-- **Using only the average of the two bases for a frustum.** Wrong: $V=\dfrac{B+B'}{2}\cdot h$. Why it is wrong: this is not correct for a frustum, since the parallel cross-sections shrink with the square of the length. Right: $V=\dfrac13h(B+\sqrt{BB'}+B')$.
-- **Mixing up units.** Wrong: convert $0.912$ m$^3$ to $91.2$ litres. Why it is wrong: $1$ m$^3=1000$ litres, not $100$. Right: $0.912$ m$^3=912$ litres.
+- **Forgetting the factor $\dfrac13$ for a pyramid.** **Incorrect** $V=Bh$ for a pyramid. **Why?** a pyramid fills only one third of a prism with the same base and height. **Correction** $V=\dfrac13Bh$.
+- **Using the length of a lateral edge as the height.** **Incorrect** take the lateral edge $SA$ of a regular pyramid as $h$. **Why?** The height is the perpendicular distance from the apex to the base. **Correction** Find $h=SO$ by Pythagoras' theorem, where $O$ is the centre of the base.
+- **Using only the average of the two bases for a frustum.** **Incorrect** $V=\dfrac{B+B'}{2}\cdot h$. **Why?** This is not correct for a frustum, since the parallel cross-sections shrink with the square of the length. **Correction** $V=\dfrac13h(B+\sqrt{BB'}+B')$.
+- **Mixing up units.** **Incorrect** convert $0.912$ m$^3$ to $91.2$ litres. **Why?** $1$ m$^3=1000$ litres, not $100$. **Correction** $0.912$ m$^3=912$ litres.
 :::
 
 **Connections.** This lesson uses [distances in space](lesson:distances-space), because the height of a pyramid is the distance from the apex to the base, and [a line perpendicular to a plane](lesson:line-perpendicular-plane) to locate the foot of the height. From these formulas we can find the volumes of everyday objects such as tanks, roofs and containers. In construction and manufacturing, volumes tell us how much concrete to pour or how much a tank holds.
@@ -170,7 +170,7 @@ Converting to litres: $0.912\cdot1000=912$ litres. So the container holds $912$ 
 
 ## Practice
 
-Each exercise has the knowledge needed and hints on the steps. Try it yourself first, then open the solution.
+**A question to start with.** How are the three dimensions of a cube related?
 
 :::exercise
 A cube has edge $4$. Find its volume. A cuboid has dimensions $3$, $4$, $12$: find the length of its space diagonal and its volume.

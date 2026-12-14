@@ -12,13 +12,13 @@ minutes: 20
 
 Thầy thể dục buộc sợi dây dài $5$ m vào gốc cây giữa sân, đầu kia buộc viên phấn, kéo căng dây và đi một vòng để vẽ vạch. Từ gốc cây, An đi $3$ m về phía đông rồi $4$ m về phía bắc; Bình đi $4$ m đông, $4$ m bắc; Chi đi $2$ m tây, $4$ m nam.
 
-Bạn nào đứng đúng trên vạch, bạn nào ở trong vòng, bạn nào ở ngoài vòng? Bạn thử đoán trước, rồi ta cùng tính để kiểm tra.
+Bạn nào đứng đúng trên vạch, bạn nào ở trong vòng, bạn nào ở ngoài vòng? Em thử đoán trước, rồi ta cùng tính để kiểm tra.
 
 ## Đường tròn
 
 ### Khám phá: những điểm cách gốc cây đúng $5$ m
 
-Viên phấn lúc nào cũng cách gốc cây $O$ đúng $5$ m, vì sợi dây luôn được kéo căng. Muốn biết mỗi bạn cách gốc cây bao xa, ta để ý rằng hướng đông và hướng bắc vuông góc với nhau, nên khoảng cách tính được bằng định lí Pythagore:
+Viên phấn lúc nào cũng cách gốc cây $O$ đúng $5$ m, vì sợi dây luôn được kéo căng. Muốn biết mỗi bạn cách gốc cây bao xa, ta để ý rằng hướng đông và hướng bắc vuông góc với nhau, nên khoảng cách tính được bằng định lí Pythagore.
 
 | Bạn | An | Bình | Chi |
 |---|---|---|---|
@@ -102,8 +102,8 @@ Vậy giao điểm của hai nếp gấp là tâm của đĩa.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhầm bán kính với đường kính.** Sai: "Đường tròn đường kính $10$ cm có $R=10$ cm". Lí do sai: đường kính bằng $2R$. Đúng: $R=5$ cm.
-- **Kết luận theo hình vẽ.** Sai: "Trên hình $M$ sát đường tròn nên $M$ thuộc đường tròn". Lí do sai: hình vẽ không chính xác. Đúng: tính $OM$, so sánh với $R$.
+- **Nhầm bán kính với đường kính.** **Dòng sai** "Đường tròn đường kính $10$ cm có $R=10$ cm". **Vì sao?** Đường kính bằng $2R$. **Sửa lại** $R=5$ cm.
+- **Kết luận theo hình vẽ.** **Dòng sai** "Trên hình $M$ sát đường tròn nên $M$ thuộc đường tròn". **Vì sao?** Hình vẽ không chính xác. **Sửa lại** Tính $OM$, so sánh với $R$.
 
 Lỗi thứ hai rất dễ mắc vì mắt ta hay tin vào hình. Khi cần kết luận, bạn luôn tính khoảng cách rồi mới so sánh.
 :::
@@ -129,7 +129,7 @@ Quay lại sân trường: An đứng trên vạch, Bình ở ngoài vòng, Chi 
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Muốn biết vị trí của điểm, em so khoảng cách đến tâm với độ dài nào?
 
 :::exercise
 Cho đường tròn $(O; 4\text{ cm})$ và ba điểm $A$, $B$, $C$ với $OA=3$ cm, $OB=4$ cm, $OC=4{,}5$ cm. Mỗi điểm nằm trong, nằm trên hay nằm ngoài đường tròn?

@@ -155,9 +155,9 @@ Answer: $4$ numbers.
 **Connection.** Comparing pairs of digits from left to right is exactly how you compare numbers with fewer digits. In the next lesson you will use these large numbers to round numbers and to meet the sequence of natural numbers.
 
 :::warning Mistakes to watch out for
-- **Leaving out a period when writing.** Wrong: "three hundred and five million and forty-two" written as $305\,042$. Why it is wrong: the thousands period is all $0$, which is not read but must still be written as three $0$s. Right: $305\,000\,042$.
-- **Comparing by the large digits.** Wrong: $99\,999\,999>100\,000\,000$ because $9>1$. Why it is wrong: $100\,000\,000$ has nine digits, more than the eight digits of $99\,999\,999$. Right: $99\,999\,999<100\,000\,000$.
-- **Comparing from right to left.** Wrong: $98\,756\,432>98\,765\,432$ because in the thousands place $6>5$. Why it is wrong: we must compare from left to right, and the first pair that differs is in the ten-thousands place, where $5<6$. Right: $98\,765\,432>98\,756\,432$.
+- **Leaving out a period when writing.** **Incorrect** "three hundred and five million and forty-two" written as $305\,042$. **Why?** The thousands period is all $0$, which is not read but must still be written as three $0$s. **Correction** $305\,000\,042$.
+- **Comparing by the large digits.** **Incorrect** $99\,999\,999>100\,000\,000$ because $9>1$. **Why?** $100\,000\,000$ has nine digits, more than the eight digits of $99\,999\,999$. **Correction** $99\,999\,999<100\,000\,000$.
+- **Comparing from right to left.** **Incorrect** $98\,756\,432>98\,765\,432$ because in the thousands place $6>5$. **Why?** We must compare from left to right, and the first pair that differs is in the ten-thousands place, where $5<6$. **Correction** $98\,765\,432>98\,756\,432$.
 :::
 
 ## Key terms
@@ -184,7 +184,7 @@ Answer: $4$ numbers.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which period does the first group of three digits belong to?
 
 :::exercise
 Write the number: four hundred and twenty million, three hundred thousand.

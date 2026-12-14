@@ -121,9 +121,9 @@ Vậy cột cờ cao khoảng $12{,}0$ m.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Chọn sai tỉ số.** Sai: $AC=BC\cos B$. Lí do sai: $AC$ đối diện góc $B$, nên đi với sin. Đúng: $AC=BC\sin B$ (hoặc $BC\cos C$).
-- **Chia thay vì nhân.** Sai: $AC=\dfrac{AB}{\tan B}$. Lí do sai: $\tan B=\dfrac{AC}{AB}$ nên $AC=AB\tan B$. Đúng: chỉ chia khi cần tìm cạnh ở mẫu, ví dụ $BC=\dfrac{AC}{\sin B}$.
-- **Làm tròn quá sớm.** Sai: ở bài thả diều, lấy $\sin38^\circ\approx0{,}6$ rồi tính $50\cdot0{,}6=30$ (m). Lí do sai: $50\sin38^\circ\approx30{,}78$, lệch gần $0{,}8$ m, và sai số còn lớn dần qua nhiều bước. Đúng: giữ nguyên trên máy, chỉ làm tròn kết quả cuối.
+- **Chọn sai tỉ số.** **Dòng sai** $AC=BC\cos B$. **Vì sao?** $AC$ đối diện góc $B$, nên đi với sin. **Sửa lại** $AC=BC\sin B$ (hoặc $BC\cos C$).
+- **Chia thay vì nhân.** **Dòng sai** $AC=\dfrac{AB}{\tan B}$. **Vì sao?** $\tan B=\dfrac{AC}{AB}$ nên $AC=AB\tan B$. **Sửa lại** Chỉ chia khi cần tìm cạnh ở mẫu, ví dụ $BC=\dfrac{AC}{\sin B}$.
+- **Làm tròn quá sớm.** **Dòng sai** ở bài thả diều, lấy $\sin38^\circ\approx0{,}6$ rồi tính $50\cdot0{,}6=30$ (m). **Vì sao?** $50\sin38^\circ\approx30{,}78$, lệch gần $0{,}8$ m, và sai số còn lớn dần qua nhiều bước. **Sửa lại** Giữ nguyên trên máy, chỉ làm tròn kết quả cuối.
 Ba lỗi này ai mới học cũng dễ mắc, nên trước khi tính hãy dừng một nhịp xem cạnh cần tìm đối hay kề với góc đã cho.
 :::
 
@@ -150,7 +150,7 @@ Quay lại cột cờ của bạn Minh: một cạnh, một góc nhọn và mộ
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần nhớ và vài gợi ý để bắt đầu. Bạn cứ tự làm trước, vướng ở đâu thì đọc gợi ý, sau cùng mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Độ dài đề đã cho là cạnh huyền hay cạnh góc vuông?
 
 :::exercise
 Cho tam giác $ABC$ vuông tại $A$ có $BC=8$ cm, $\widehat{C}=30^\circ$. Tính $AB$ và $AC$.

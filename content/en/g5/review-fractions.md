@@ -114,9 +114,9 @@ Since $9<10$, $\dfrac{3}{4}<\dfrac{5}{6}$.
 :::
 
 :::warning Mistakes to watch out for
-- **Writing the quotient upside down.** Wrong: $3\div4=\dfrac{4}{3}$. Why it is wrong: the dividend is the numerator and the divisor is the denominator. Right: $3\div4=\dfrac{3}{4}$.
-- **Simplifying by subtracting.** Wrong: $\dfrac{4}{6}=\dfrac{2}{4}$ (subtracting $2$ from both numerator and denominator). Why it is wrong: we may only multiply or divide both numbers, not subtract. Right: $\dfrac{4}{6}=\dfrac{2}{3}$.
-- **Comparing fractions with different denominators by their numerators.** Wrong: $\dfrac{5}{6}<\dfrac{7}{9}$ because $5<7$. Why it is wrong: numerators can only be compared when the denominators are equal. Right: $\dfrac{15}{18}>\dfrac{14}{18}$, so $\dfrac{5}{6}>\dfrac{7}{9}$.
+- **Writing the quotient upside down.** **Incorrect** $3\div4=\dfrac{4}{3}$. **Why?** The dividend is the numerator and the divisor is the denominator. **Correction** $3\div4=\dfrac{3}{4}$.
+- **Simplifying by subtracting.** **Incorrect** $\dfrac{4}{6}=\dfrac{2}{4}$ (subtracting $2$ from both numerator and denominator). **Why?** We may only multiply or divide both numbers, not subtract. **Correction** $\dfrac{4}{6}=\dfrac{2}{3}$.
+- **Comparing fractions with different denominators by their numerators.** **Incorrect** $\dfrac{5}{6}<\dfrac{7}{9}$ because $5<7$. **Why?** Numerators can only be compared when the denominators are equal. **Correction** $\dfrac{15}{18}>\dfrac{14}{18}$, so $\dfrac{5}{6}>\dfrac{7}{9}$.
 :::
 
 ## Key terms
@@ -142,7 +142,7 @@ Since $9<10$, $\dfrac{3}{4}<\dfrac{5}{6}$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Where does the divisor go in the fraction?
 
 :::exercise
 Write the quotient of each division as a fraction: $5\div8$ and $9\div4$.

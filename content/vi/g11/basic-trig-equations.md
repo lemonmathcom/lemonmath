@@ -151,10 +151,10 @@ Vậy phương trình có nghiệm $x=\dfrac{\pi}{3}+k2\pi$ và $x=\dfrac{2\pi}{
 **Kết nối.** Phương trình lượng giác dựa trên đồ thị và chu kì ở bài trước: nghiệm là hoành độ giao điểm của đồ thị với một đường ngang, và chu kì cho ta biết các giao điểm lặp lại. Các họ nghiệm như $x=\alpha+k2\pi$ là những dãy số có hiệu hai số liên tiếp không đổi, chính là ý tưởng của cấp số cộng ở bài sau.
 
 :::warning Những sai lầm thường gặp
-- **Chỉ viết một họ nghiệm của $\sin x=m$.** Sai: $\sin x=\dfrac12\Leftrightarrow x=\dfrac{\pi}{6}+k2\pi$. Vì sao sai: $x=\dfrac{5\pi}{6}$ cũng có $\sin x=\dfrac12$ nhưng không thuộc họ này. Đúng: thêm họ $x=\pi-\dfrac{\pi}{6}+k2\pi$.
-- **Quên dấu $\pm$ của $\cos x=m$.** Sai: $\cos x=\dfrac12\Leftrightarrow x=\dfrac{\pi}{3}+k2\pi$. Vì sao sai: $\cos\left(-\dfrac{\pi}{3}\right)=\dfrac12$ nên $x=-\dfrac{\pi}{3}$ cũng là nghiệm. Đúng: $x=\pm\dfrac{\pi}{3}+k2\pi$.
-- **Trộn độ với radian.** Sai: $x=30^\circ+k2\pi$. Vì sao sai: $2\pi$ rad là $360^\circ$, không thể cộng với số đo độ. Đúng: $x=30^\circ+k360^\circ$ hoặc $x=\dfrac{\pi}{6}+k2\pi$.
-- **Dùng chu kì sai.** Sai: $\tan x=1\Leftrightarrow x=\dfrac{\pi}{4}+k2\pi$. Vì sao sai: $\tan\dfrac{5\pi}{4}=1$ nhưng $\dfrac{5\pi}{4}$ không thuộc họ này. Đúng: $x=\dfrac{\pi}{4}+k\pi$.
+- **Chỉ viết một họ nghiệm của $\sin x=m$.** **Dòng sai** $\sin x=\dfrac12\Leftrightarrow x=\dfrac{\pi}{6}+k2\pi$. **Vì sao?** $x=\dfrac{5\pi}{6}$ cũng có $\sin x=\dfrac12$ nhưng không thuộc họ này. **Sửa lại** Thêm họ $x=\pi-\dfrac{\pi}{6}+k2\pi$.
+- **Quên dấu $\pm$ của $\cos x=m$.** **Dòng sai** $\cos x=\dfrac12\Leftrightarrow x=\dfrac{\pi}{3}+k2\pi$. **Vì sao?** $\cos\left(-\dfrac{\pi}{3}\right)=\dfrac12$ nên $x=-\dfrac{\pi}{3}$ cũng là nghiệm. **Sửa lại** $x=\pm\dfrac{\pi}{3}+k2\pi$.
+- **Trộn độ với radian.** **Dòng sai** $x=30^\circ+k2\pi$. **Vì sao?** $2\pi$ rad là $360^\circ$, không thể cộng với số đo độ. **Sửa lại** $x=30^\circ+k360^\circ$ hoặc $x=\dfrac{\pi}{6}+k2\pi$.
+- **Dùng chu kì sai.** **Dòng sai** $\tan x=1\Leftrightarrow x=\dfrac{\pi}{4}+k2\pi$. **Vì sao?** $\tan\dfrac{5\pi}{4}=1$ nhưng $\dfrac{5\pi}{4}$ không thuộc họ này. **Sửa lại** $x=\dfrac{\pi}{4}+k\pi$.
 :::
 
 ## Thuật ngữ
@@ -184,7 +184,7 @@ Vậy phương trình có nghiệm $x=\dfrac{\pi}{3}+k2\pi$ và $x=\dfrac{2\pi}{
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trên đường tròn lượng giác, nửa nào có tung độ âm?
 
 :::exercise
 Giải phương trình $\sin x=-\dfrac12$.

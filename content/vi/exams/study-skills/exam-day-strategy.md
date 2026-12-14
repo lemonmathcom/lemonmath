@@ -14,6 +14,8 @@ type: guide
 
 Hai bạn học sinh biết cùng một lượng Toán, vậy mà ra khỏi phòng thi với điểm số khác nhau xa. Vì sao? Hiếm khi là do may mắn. Phần lớn là do mỗi người dùng thời gian trong phòng thi một kiểu. Chiến thuật không thay được kiến thức, nhưng nó giúp mọi thứ bạn biết đều biến thành điểm. Những ý dưới đây dùng được cho thi vào 10, thi tốt nghiệp THPT, cũng như SAT, ACT, AP và IB.
 
+Trên một đề luyện, đánh dấu lúc bạn bắt đầu đọc đi đọc lại một câu mà chưa viết thêm được gì. Nếu chuyển câu ngay lúc đó, bạn sẽ còn bao nhiêu phút cho phần sau?
+
 ## Trước khi bắt đầu viết
 
 - **Biết trước cấu trúc đề.** Đến ngày thi, bạn nên nắm rõ số câu, thời gian, các phần và cách chấm từng phần. Hướng dẫn làm bài thì đọc từ trước, đừng đợi vào phòng thi mới đọc lần đầu.
@@ -48,7 +50,7 @@ Trước ngày thi, hãy tính sẵn thời gian cho từng phần. Nhờ vậy,
 **Câu nhiều lựa chọn.** Các phương án được soạn ra để bẫy những lỗi quen thuộc, nên cách làm dưới đây giúp bạn tránh sa bẫy:
 - Che các phương án và tự giải trước, rồi mới đối chiếu.
 - Nếu bế tắc, hãy loại những gì không thể: sai dấu, sai độ lớn, sai đơn vị.
-- Thay các phương án vào đề, hoặc thay một số đơn giản vào các biểu thức.
+- Bạn thử thay trực tiếp các phương án hoặc một số đơn giản vào biểu thức.
 - Khi làm sai không bị trừ điểm thì đừng bao giờ bỏ trống.
 
 **Câu đúng/sai có bốn ý (Phần II đề tốt nghiệp THPT).** Ở dạng này, điểm tăng nhanh theo số ý đúng: đúng 1, 2, 3 hoặc 4 ý thì được 0,1; 0,25; 0,5 hoặc 1 điểm. Vì vậy mỗi ý làm đúng thêm đều đáng giá. Ý a) thường dễ nhất, và các ý sau hay dùng kết quả của ý trước, nên bạn cứ làm lần lượt. Có điều, mỗi ý hãy tự quyết định đúng hay sai cho riêng nó.
@@ -56,8 +58,8 @@ Trước ngày thi, hãy tính sẵn thời gian cho từng phần. Nhờ vậy,
 **Câu trả lời ngắn.** Đáp số của dạng này phải là một số. Vì vậy hãy đọc kĩ hướng dẫn về làm tròn, cách viết số thập phân và số âm. Trước khi ghi vào ô, bạn nhìn lại xem con số có hợp lí không.
 
 **Câu tự luận (thi vào 10, tự luận AP, IB).** Điểm ở dạng này được cho theo các bước làm, không chỉ cho đáp số. Vì vậy:
-- viết mỗi bước trên một dòng, kèm công thức hoặc định lí đã dùng;
-- nếu không làm hết, hãy viết bước tiếp theo bạn định làm: điểm thành phần rất phổ biến;
+- Viết mỗi bước trên một dòng kèm theo công thức hoặc định lý đã sử dụng.
+- Bạn hãy viết cả bước định làm tiếp theo nếu không kịp hoàn thành để lấy điểm thành phần.
 - ghi rõ kết luận, kèm đơn vị, và trả lời đúng điều đề hỏi.
 
 ## Kiểm tra lại cho hiệu quả
@@ -66,7 +68,7 @@ Trước ngày thi, hãy tính sẵn thời gian cho từng phần. Nhờ vậy,
 
 - **Thay ngược lại.** Thay nghiệm vào phương trình ban đầu.
 - **Ước lượng.** Độ lớn có hợp lí không? Xác suất lớn hơn $1$ hay độ dài âm là dấu hiệu sai, không phải một phát hiện.
-- **Giải theo cách khác.** Dùng đồ thị, bảng giá trị, hoặc bấm máy để kiểm tra một phép tính đã làm tay.
+- **Giải theo cách khác.** Bạn dùng đồ thị, bảng giá trị hoặc máy tính để kiểm tra lại.
 - **Chỉ đọc lại câu hỏi.** Đáp số có đúng là đại lượng được hỏi, đúng dạng yêu cầu không?
 
 Hãy giữ lại năm đến mười phút cuối để kiểm tra. Dùng chúng cho những câu bạn ít chắc chắn nhất, đừng dùng cho những câu thấy dễ.

@@ -7,7 +7,9 @@ lead: Thầy cô có thể soạn đề theo bài đang dạy, cho cả lớp l�
 
 ## Cho cả lớp làm bài trực tiếp
 
-Trong công cụ tạo đề ở trên có nút **Cho cả lớp làm trực tiếp**. Thầy cô chọn bài, tích chọn câu (hoặc để máy chọn ngẫu nhiên theo số câu của từng phần: nhiều lựa chọn, đúng sai, trả lời ngắn) rồi bấm nút. Điểm được tính như đề thi tốt nghiệp rồi quy về thang 10. Màn hình chuyển sang chế độ trình chiếu, hiện địa chỉ, mã QR và một mã lớp gồm 6 chữ số.
+Chọn bài trong công cụ tạo đề ở trên. Thầy cô có thể tích từng câu hoặc nhập số câu cho mỗi phần để máy chọn ngẫu nhiên. Ba phần gồm nhiều lựa chọn, đúng sai và trả lời ngắn.
+
+Bấm **Cho cả lớp làm trực tiếp**. Màn hình trình chiếu sẽ hiện địa chỉ, mã QR và mã lớp gồm 6 chữ số. Điểm được tính theo cách chấm của đề thi tốt nghiệp rồi quy về thang 10.
 
 1. Trước khi mở lớp, thầy cô chọn số mã đề và bật hoặc tắt riêng việc đảo câu trong từng phần và đảo các phương án A, B, C, D. Hệ thống tự gán mã đề cho từng em.
 2. Học sinh mở link hoặc quét QR rồi nhập mã lớp và tên. Tên từng em hiện lên màn chiếu ngay khi vào.

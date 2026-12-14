@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép trừ có nhớ.
 :::
 
-Cô giáo có $42$ cái bút chì. Cô phát cho các bạn $6$ cái. Hỏi cô còn lại bao nhiêu cái bút chì?
+Cô giáo có $42$ cái bút chì. Cô phát cho các bạn $6$ cái. Cô còn lại bao nhiêu cái bút chì?
 
 Hàng đơn vị của số bút chì không đủ để cô phát đi. Vậy bớt kiểu gì đây? Em đã biết cộng có nhớ: đơn vị nhiều quá thì gộp thành chục. Trừ có nhớ làm ngược lại: đơn vị thiếu thì đổi một chục ra đơn vị. Học xong, em sẽ trả lời được câu hỏi của cô giáo.
 
@@ -89,8 +89,8 @@ Vậy cửa hàng còn lại $55$ quyển vở.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Lấy số nhỏ trừ số lớn.** Chỗ này nhiều bạn hay nhầm. Sai: $42-6=44$. Vì sao sai: em lấy $6-2=4$, trong khi phải mượn chục để tính $12-6$. Đúng: $42-6=36$.
-- **Mượn chục mà không bớt ở hàng chục.** Sai: $42-6=46$. Vì sao sai: em tính $12-6=6$ nhưng vẫn giữ nguyên $4$ chục, quên bớt $1$ chục đã mượn. Mượn đi một chục thì hàng chục phải ít đi một chục. Đúng: $42-6=36$.
+- **Lấy số nhỏ trừ số lớn.** **Dòng sai** $42-6=44$. **Vì sao?** Em lấy $6-2=4$, trong khi phải mượn chục để tính $12-6$. **Sửa lại** $42-6=36$.
+- **Mượn chục mà không bớt ở hàng chục.** **Dòng sai** $42-6=46$. **Vì sao?** Em tính $12-6=6$ nhưng vẫn giữ nguyên $4$ chục, quên bớt $1$ chục đã mượn. Mượn đi một chục thì hàng chục phải ít đi một chục. **Sửa lại** $42-6=36$.
 - **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $55$". Con số nào cũng cần đi kèm đơn vị. Đúng: "Đáp số: $55$ quyển vở".
 :::
 
@@ -118,7 +118,7 @@ Vậy cô giáo còn lại $36$ cái bút chì. Khi hàng đơn vị thiếu, ta
 
 ## Luyện tập
 
-Mỗi bài đều có phần cần nhớ và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa chắc thì xem gợi ý, làm xong rồi mới bấm xem lời giải. Sai một chút cũng không sao, vì mỗi lần sửa lại là một lần em hiểu rõ hơn.
+**Gợi ý cho bài đầu.** Ba đơn vị có đủ để bớt đi bảy đơn vị không?
 
 :::exercise
 Tính $53-7$.

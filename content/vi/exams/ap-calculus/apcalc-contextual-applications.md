@@ -121,6 +121,8 @@ Gặp câu "giải thích ý nghĩa", bạn không cần nghĩ cách diễn đ�
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Dấu của vận tốc cho biết gì về chiều chuyển động?
+
 :::exercise Trắc nghiệm
 Một hạt chuyển động trên một đường thẳng với vận tốc $v(t)=t^2-4t+3$, $t\ge0$. Hạt đi sang trái trên khoảng nào?
 A. $0<t<1$

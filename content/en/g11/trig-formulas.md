@@ -163,10 +163,10 @@ So the sound gets louder and softer $4$ times per second, which is the differenc
 **Connections.** These formulas build on trigonometric values of angles and on the scalar product from grade 10. We use them straight away in the next two lessons: when sketching graphs and finding periods of trigonometric functions, and when solving trigonometric equations, where we often turn a sum into a product or reduce a power. Later they also help us find the derivatives of $\sin$ and $\cos$.
 
 :::warning Common mistakes
-- **Thinking $\cos(a+b)=\cos a+\cos b$.** Wrong: $\cos(60^\circ+60^\circ)=\cos60^\circ+\cos60^\circ=1$. Why it is wrong: $\cos120^\circ=-\dfrac12$, but $\cos60^\circ+\cos60^\circ=1$. Right: $\cos(a+b)=\cos a\cos b-\sin a\sin b=\dfrac14-\dfrac34=-\dfrac12$.
-- **Wrong sign in the formulas for $\cos$.** Wrong: $\cos(a+b)=\cos a\cos b+\sin a\sin b$. Why it is wrong: for $a=b=45^\circ$ the left side is $0$ and the right side is $1$. Right: the sign in $\cos$ is opposite to the sign in the bracket, and the sign in $\sin$ is the same as the sign in the bracket.
-- **Writing $\sin2a=2\sin a$.** Wrong: $\sin60^\circ=2\sin30^\circ=1$. Why it is wrong: $\sin60^\circ=\dfrac{\sqrt3}{2}\ne1$. Right: $\sin2a=2\sin a\cos a=2\cdot\dfrac12\cdot\dfrac{\sqrt3}{2}=\dfrac{\sqrt3}{2}$.
-- **Dropping the minus sign for a difference of cosines.** Wrong: $\cos u-\cos v=2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$. Why it is wrong: for $u=0$ and $v=\dfrac{\pi}{2}$ the left side is $1$, but the right side is $2\cdot\dfrac{\sqrt2}{2}\cdot\left(-\dfrac{\sqrt2}{2}\right)=-1$. Right: there is a minus sign in front: $-2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$.
+- **Thinking $\cos(a+b)=\cos a+\cos b$.** **Incorrect** $\cos(60^\circ+60^\circ)=\cos60^\circ+\cos60^\circ=1$. **Why?** $\cos120^\circ=-\dfrac12$, but $\cos60^\circ+\cos60^\circ=1$. **Correction** $\cos(a+b)=\cos a\cos b-\sin a\sin b=\dfrac14-\dfrac34=-\dfrac12$.
+- **Wrong sign in the formulas for $\cos$.** **Incorrect** $\cos(a+b)=\cos a\cos b+\sin a\sin b$. **Why?** For $a=b=45^\circ$ the left side is $0$ and the right side is $1$. **Correction** The sign in $\cos$ is opposite to the sign in the bracket, and the sign in $\sin$ is the same as the sign in the bracket.
+- **Writing $\sin2a=2\sin a$.** **Incorrect** $\sin60^\circ=2\sin30^\circ=1$. **Why?** $\sin60^\circ=\dfrac{\sqrt3}{2}\ne1$. **Correction** $\sin2a=2\sin a\cos a=2\cdot\dfrac12\cdot\dfrac{\sqrt3}{2}=\dfrac{\sqrt3}{2}$.
+- **Dropping the minus sign for a difference of cosines.** **Incorrect** $\cos u-\cos v=2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$. **Why?** For $u=0$ and $v=\dfrac{\pi}{2}$ the left side is $1$, but the right side is $2\cdot\dfrac{\sqrt2}{2}\cdot\left(-\dfrac{\sqrt2}{2}\right)=-1$. **Correction** There is a minus sign in front: $-2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$.
 :::
 
 ## Key terms
@@ -195,7 +195,7 @@ So the sound gets louder and softer $4$ times per second, which is the differenc
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which two familiar angles differ by the angle you need?
 
 :::exercise
 Find $\cos15^\circ$ and $\tan15^\circ$.

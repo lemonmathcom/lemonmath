@@ -293,9 +293,9 @@ Trường hợp hai: $72^\circ\ne78^\circ$. Nếu $a\parallel b$ thì hai góc �
 :::
 
 :::warning Những sai lầm thường gặp
-- **Cho rằng hai đường thẳng song song vì trên hình chúng chưa cắt nhau.** Sai: "$a$, $b$ trên hình không gặp nhau nên $a\parallel b$". Lí do sai: hình chỉ vẽ một đoạn ngắn, còn song song nghĩa là không bao giờ gặp nhau. Đúng: kiểm tra bằng một cặp góc so le trong hoặc đồng vị.
-- **Dùng tính chất khi chưa biết song song.** Sai: "$\widehat{A}_1=\widehat{B}_5$ vì hai góc đồng vị". Lí do sai: đồng vị chỉ bằng nhau khi $a\parallel b$. Đúng: phải có $a\parallel b$ trước rồi mới kết luận.
-- **Nhầm góc so le trong với góc trong cùng phía.** Sai: "$a\parallel b$ nên $\widehat{A}_4=\widehat{B}_5$". Lí do sai: đó là cặp góc trong cùng phía, chúng bù nhau. Đúng: $\widehat{A}_4+\widehat{B}_5=180^\circ$ và $\widehat{A}_3=\widehat{B}_5$.
+- **Cho rằng hai đường thẳng song song vì trên hình chúng chưa cắt nhau.** **Dòng sai** "$a$, $b$ trên hình không gặp nhau nên $a\parallel b$". **Vì sao?** Hình chỉ vẽ một đoạn ngắn, còn song song nghĩa là không bao giờ gặp nhau. **Sửa lại** Kiểm tra bằng một cặp góc so le trong hoặc đồng vị.
+- **Dùng tính chất khi chưa biết song song.** **Dòng sai** "$\widehat{A}_1=\widehat{B}_5$ vì hai góc đồng vị". **Vì sao?** Đồng vị chỉ bằng nhau khi $a\parallel b$. **Sửa lại** Phải có $a\parallel b$ trước rồi mới kết luận.
+- **Nhầm góc so le trong với góc trong cùng phía.** **Dòng sai** "$a\parallel b$ nên $\widehat{A}_4=\widehat{B}_5$". **Vì sao?** Đó là cặp góc trong cùng phía, chúng bù nhau. **Sửa lại** $\widehat{A}_4+\widehat{B}_5=180^\circ$ và $\widehat{A}_3=\widehat{B}_5$.
 :::
 
 **Kết nối.** Bài này dùng lại góc kề bù và góc đối đỉnh ở bài trước, và cho bạn ba công cụ mới: dấu hiệu nhận biết, tiên đề Euclid, tính chất của hai đường thẳng song song. Bài sau ta học cách trình bày lập luận như một chứng minh hoàn chỉnh, và ở bài về tổng các góc trong tam giác, bạn sẽ thấy tiên đề Euclid ra tay thế nào. Trở lại người thợ xây: chỉ cần hai góc đồng vị bằng nhau là đủ để biết hai sợi dây song song.
@@ -326,6 +326,8 @@ Trường hợp hai: $72^\circ\ne78^\circ$. Nếu $a\parallel b$ thì hai góc �
 ## Luyện tập
 
 Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải. Các góc $\widehat{A}_1,\dots,\widehat{B}_8$ đánh số theo hình ở phần lí thuyết.
+
+**Gợi ý cho bài đầu.** Hai góc đang xét nằm cùng phía hay khác phía của đường cắt?
 
 :::exercise
 Đường thẳng $c$ cắt $a$ tại $A$, cắt $b$ tại $B$ (cách đánh số như hình lí thuyết). Điền vào chỗ trống:

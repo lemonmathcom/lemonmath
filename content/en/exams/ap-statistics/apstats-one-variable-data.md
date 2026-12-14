@@ -129,6 +129,8 @@ If you remember one thing, remember this: every number needs its units and its c
 
 ## Similar exercises
 
+**A question to start with.** After setting aside the median, which values remain in each half?
+
 :::exercise
 For the data $2,\ 4,\ 4,\ 5,\ 7,\ 8,\ 9,\ 10,\ 22$, find the median, the quartiles and the IQR, and decide whether there are any outliers.
 

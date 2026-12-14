@@ -1,17 +1,19 @@
 ---
-title: My child is struggling with maths: 6 steps to rebuild the foundations
-seotitle: Child struggling with maths? 6 steps for parents | Lemonmath
-description: A child who struggles with maths has usually missed a link from an earlier year. Six steps to find the gap, go back to the foundations, practise briefly every day and keep motivation up.
+title: Where did the marks go? Six ways to review a maths test together
+seotitle: Where did the marks go? Six ways to review a maths test together | Lemonmath
+description: Use a marked question to tell a copying slip from a problem with the method and decide what to practise next.
 slug: struggling-with-maths
 order: 2
 date: 2026-12-13
 ---
 
-Another low maths mark. You're worried, your child is upset, and the first thought is often "Should we get a tutor?". Before you look for one, spend a week on the six steps below. Quite often, that alone gets a child back on their feet.
+Before arranging extra lessons, pick one question that cost your child marks. “Will you show me how you did this one? We can stop wherever you feel unsure.”
 
-## Why maths gaps grow faster than in other subjects
+If the subtraction was right but 52 became 25, compare the numbers with the question. If both numbers are right but your child can’t say what to find, retell the problem together. Try another example before deciding what to practise.
 
-Maths is built like a house with many floors. Without times tables, division is hard. Without division, fractions are hard. Without fractions, the equations of Grades 8 and 9 become a nightmare. So when a Grade 7 child struggles, the root cause may well sit in Grade 4 or 5. Piling on more Grade 7 exercises is like adding another floor while the one below is cracked.
+## Which earlier skill is worth revisiting?
+
+Suppose your child stops while simplifying a fraction. Can they find a number that divides both the numerator and denominator? If they can, check the division itself. If the division is fine but they wonder why both numbers can be divided by the same amount, revisit equivalent fractions.
 
 ## Step 1. Talk to your child, not to the report card
 
@@ -49,7 +51,7 @@ Teachers see your child work every day and usually know where the gaps are. A sh
 
 ## When to look for more help
 
-If, after 4 to 6 weeks of steady work, your child still finds basics like counting, comparing numbers or remembering simple facts very hard, speak to the school. Some children have specific maths learning difficulties and benefit from specialist support. Finding out early always helps.
+When do learning difficulties require professional evaluation? If, after 4 to 6 weeks of steady work, your child still finds basics like counting, comparing numbers or remembering simple facts very hard, speak to the school. Some children have specific maths learning difficulties and benefit from specialist support. Finding out early always helps.
 
 ## Sources
 

@@ -145,10 +145,10 @@ Vậy sau $6$ vòng có $364$ người đã chia sẻ, và sau $7$ vòng tổng 
 **Kết nối.** Cấp số nhân là dãy số cho bằng hệ thức truy hồi $u_{n+1}=u_nq$ ở bài về dãy số, và nó có cả công thức tổng quát lẫn công thức tổng giống cấp số cộng. Nó là phiên bản rời rạc của hàm số mũ: $u_n=\dfrac{u_1}{q}\cdot q^n$ là một hàm số mũ của $n$. Khi $|q|<1$, các số hạng nhỏ dần về $0$ và tổng $S_n$ tiến đến một giá trị xác định; ý tưởng này dẫn đến giới hạn của dãy số ở các bài sau.
 
 :::warning Những sai lầm thường gặp
-- **Nhầm số mũ $n-1$ thành $n$.** Sai: $u_n=u_1q^n$. Vì sao sai: với $n=1$ công thức cho $u_1q$ chứ không phải $u_1$. Đúng: $u_n=u_1q^{n-1}$.
-- **Chỉ kiểm tra hai số hạng đầu rồi kết luận là cấp số nhân.** Sai: $1, 2, 4, 9$ là cấp số nhân vì $\dfrac21=\dfrac42=2$. Vì sao sai: thương tiếp theo là $\dfrac94\ne2$. Đúng: phải kiểm tra $\dfrac{u_{k+1}}{u_k}$ bằng nhau với mọi $k$.
-- **Dùng công thức tổng khi $q=1$.** Sai: $5+5+5+5=\dfrac{5\left(1-1^4\right)}{1-1}$. Vì sao sai: mẫu số bằng $0$ nên không tính được. Đúng: với $q=1$, $S_n=nu_1=4\cdot5=20$.
-- **Nhân với $0{,}06$ thay vì $1{,}06$ khi tính lãi.** Sai: sau một năm, số tiền là $100\cdot0{,}06=6$ triệu đồng. Vì sao sai: $0{,}06$ chỉ là phần lãi, chưa cộng vốn. Đúng: số tiền sau một năm là $100\cdot1{,}06=106$ triệu đồng.
+- **Nhầm số mũ $n-1$ thành $n$.** **Dòng sai** $u_n=u_1q^n$. **Vì sao?** Với $n=1$ công thức cho $u_1q$ chứ không phải $u_1$. **Sửa lại** $u_n=u_1q^{n-1}$.
+- **Chỉ kiểm tra hai số hạng đầu rồi kết luận là cấp số nhân.** **Dòng sai** $1, 2, 4, 9$ là cấp số nhân vì $\dfrac21=\dfrac42=2$. **Vì sao?** Thương tiếp theo là $\dfrac94\ne2$. **Sửa lại** Phải kiểm tra $\dfrac{u_{k+1}}{u_k}$ bằng nhau với mọi $k$.
+- **Dùng công thức tổng khi $q=1$.** **Dòng sai** $5+5+5+5=\dfrac{5\left(1-1^4\right)}{1-1}$. **Vì sao?** Mẫu số bằng $0$ nên không tính được. **Sửa lại** Với $q=1$, $S_n=nu_1=4\cdot5=20$.
+- **Nhân với $0{,}06$ thay vì $1{,}06$ khi tính lãi.** **Dòng sai** sau một năm, số tiền là $100\cdot0{,}06=6$ triệu đồng. **Vì sao?** $0{,}06$ chỉ là phần lãi, chưa cộng vốn. **Sửa lại** Số tiền sau một năm là $100\cdot1{,}06=106$ triệu đồng.
 :::
 
 ## Thuật ngữ
@@ -176,7 +176,7 @@ Vậy sau $6$ vòng có $364$ người đã chia sẻ, và sau $7$ vòng tổng 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi chia hai số hạng liên tiếp, thừa số nào triệt tiêu?
 
 :::exercise
 Chứng minh dãy số $(u_n)$ với $u_n=5\cdot(-2)^n$ là cấp số nhân. Tìm $u_1$ và công bội.

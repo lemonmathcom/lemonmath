@@ -162,9 +162,9 @@ Vậy mặt mái nghiêng khoảng $56{,}3^\circ$ và cạnh mái nghiêng kho�
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên dấu giá trị tuyệt đối.** Sai: góc giữa $d_1$, $d_2$ ở Ví dụ 1 là $120^\circ$. Vì sao sai: góc giữa hai đường thẳng không vượt quá $90^\circ$. Đúng: $\cos\varphi=\dfrac{|-1|}{2}$, $\varphi=60^\circ$.
-- **Dùng côsin cho góc giữa đường thẳng và mặt phẳng.** Sai: $\cos\varphi=\dfrac{|\vec{u}\cdot\vec{n}|}{|\vec{u}||\vec{n}|}$ cho $SB$ và $(SAC)$, ra $60^\circ$. Vì sao sai: biểu thức đó là côsin của góc giữa $SB$ và đường vuông góc với mặt phẳng. Đúng: dùng $\sin\varphi$, được $30^\circ$.
-- **Dùng vectơ chỉ phương thay cho vectơ pháp tuyến của mặt phẳng.** Sai: lấy $\overrightarrow{BC}$ làm "vectơ của mặt phẳng $(SBC)$". Vì sao sai: $\overrightarrow{BC}$ nằm trong mặt phẳng, không vuông góc với nó. Đúng: tìm phương trình mặt phẳng, rồi đọc vectơ pháp tuyến.
+- **Quên dấu giá trị tuyệt đối.** **Dòng sai** góc giữa $d_1$, $d_2$ ở Ví dụ 1 là $120^\circ$. **Vì sao?** Góc giữa hai đường thẳng không vượt quá $90^\circ$. **Sửa lại** $\cos\varphi=\dfrac{|-1|}{2}$, $\varphi=60^\circ$.
+- **Dùng côsin cho góc giữa đường thẳng và mặt phẳng.** **Dòng sai** $\cos\varphi=\dfrac{|\vec{u}\cdot\vec{n}|}{|\vec{u}||\vec{n}|}$ cho $SB$ và $(SAC)$, ra $60^\circ$. **Vì sao?** Biểu thức đó là côsin của góc giữa $SB$ và đường vuông góc với mặt phẳng. **Sửa lại** Dùng $\sin\varphi$, được $30^\circ$.
+- **Dùng vectơ chỉ phương thay cho vectơ pháp tuyến của mặt phẳng.** **Dòng sai** lấy $\overrightarrow{BC}$ làm "vectơ của mặt phẳng $(SBC)$". **Vì sao?** $\overrightarrow{BC}$ nằm trong mặt phẳng, không vuông góc với nó. **Sửa lại** Tìm phương trình mặt phẳng, rồi đọc vectơ pháp tuyến.
 - **Nhầm chế độ độ và radian trên máy tính.** Sai: $\arccos\dfrac49\approx1{,}11$ rồi ghi $1{,}11^\circ$. Đúng: chuyển máy tính sang chế độ độ, được $63{,}6^\circ$.
 
 Lỗi thứ hai là chỗ nhiều bạn hay nhầm nhất. Gặp góc giữa đường thẳng và mặt phẳng, bạn nhắc mình: dùng sin, vì vectơ pháp tuyến vuông góc với mặt phẳng.
@@ -196,7 +196,7 @@ Quay lại cột ăng-ten: tính bằng tam giác vuông hay bằng vectơ, ta �
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Bạn đọc được vectơ chỉ phương nào từ mỗi phương trình?
 
 :::exercise
 Tính góc giữa $d_1: x=1+t$, $y=2t$, $z=-t$ và $d_2: \dfrac{x-1}{2}=\dfrac{y}{-1}=\dfrac{z+3}{1}$ (làm tròn đến hàng phần mười của độ).

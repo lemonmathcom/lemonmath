@@ -100,8 +100,8 @@ So the path is $\dfrac{4}{15}$ of the garden.
 :::
 
 :::warning Mistakes to watch out for
-- **Adding numerators and adding denominators.** Wrong: $\dfrac{1}{3}+\dfrac{1}{4}=\dfrac{2}{7}$. Why it is wrong: $\dfrac{2}{7}$ is smaller than $\dfrac{1}{3}$, but a sum cannot be smaller than one of its addends. Right: $\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
-- **Changing only the denominator.** Wrong: $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{1}{6}+\dfrac{1}{6}=\dfrac{2}{6}$. Why it is wrong: changing the denominator to $6$ and keeping the numerator changes the value of the fraction. Right: $\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}$.
+- **Adding numerators and adding denominators.** **Incorrect** $\dfrac{1}{3}+\dfrac{1}{4}=\dfrac{2}{7}$. **Why?** $\dfrac{2}{7}$ is smaller than $\dfrac{1}{3}$, but a sum cannot be smaller than one of its addends. **Correction** $\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
+- **Changing only the denominator.** **Incorrect** $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{1}{6}+\dfrac{1}{6}=\dfrac{2}{6}$. **Why?** Changing the denominator to $6$ and keeping the numerator changes the value of the fraction. **Correction** $\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}$.
 - **Forgetting to simplify.** Wrong: $\dfrac{3}{4}-\dfrac{5}{12}=\dfrac{4}{12}$ (not in its simplest form). Right: $\dfrac{4}{12}=\dfrac{1}{3}$.
 :::
 
@@ -128,7 +128,7 @@ So the path is $\dfrac{4}{15}$ of the garden.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What is the least common multiple of the denominators?
 
 :::exercise
 Work out: $\dfrac{1}{4}+\dfrac{2}{3}$.

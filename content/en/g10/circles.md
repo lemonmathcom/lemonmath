@@ -169,10 +169,10 @@ So the house is inside the coverage zone, and a $6$ km stretch of the road has s
 :::warning Common mistakes
 Most mistakes in this topic are sign slips and forgotten squares. Read these carefully so you know where to pause and check.
 
-- **Wrong signs for the centre.** Wrong: $(x+2)^2+(y-3)^2=16$ has centre $(2, -3)$. Why it is wrong: $x+2=x-(-2)$. Right: the centre is $(-2, 3)$ and the radius is $4$.
-- **Writing $R$ instead of $R^2$.** Wrong: the circle with centre $(3, 4)$ and radius $2\sqrt2$ is $(x-3)^2+(y-4)^2=2\sqrt2$. Why it is wrong: the right side is the square of the radius. Right: $(x-3)^2+(y-4)^2=8$.
-- **Not checking $a^2+b^2-c>0$.** Wrong: "$x^2+y^2+2x+2y+5=0$ is a circle with centre $(-1, -1)$". Why it is wrong: $a^2+b^2-c=-3<0$, so no point satisfies it. Right: it is not a circle.
-- **The wrong normal vector for a tangent.** Wrong: the tangent at $M$ uses a vector perpendicular to $\overrightarrow{IM}$ as its normal vector. Why it is wrong: the tangent is perpendicular to the radius. Right: $\vec{n}=\overrightarrow{IM}$.
+- **Wrong signs for the centre.** **Incorrect** $(x+2)^2+(y-3)^2=16$ has centre $(2, -3)$. **Why?** $x+2=x-(-2)$. **Correction** The centre is $(-2, 3)$ and the radius is $4$.
+- **Writing $R$ instead of $R^2$.** **Incorrect** the circle with centre $(3, 4)$ and radius $2\sqrt2$ is $(x-3)^2+(y-4)^2=2\sqrt2$. **Why?** The right side is the square of the radius. **Correction** $(x-3)^2+(y-4)^2=8$.
+- **Not checking $a^2+b^2-c>0$.** **Incorrect** "$x^2+y^2+2x+2y+5=0$ is a circle with centre $(-1, -1)$". **Why?** $a^2+b^2-c=-3<0$, so no point satisfies it. **Correction** It is not a circle.
+- **The wrong normal vector for a tangent.** **Incorrect** the tangent at $M$ uses a vector perpendicular to $\overrightarrow{IM}$ as its normal vector. **Why?** The tangent is perpendicular to the radius. **Correction** $\vec{n}=\overrightarrow{IM}$.
 :::
 
 ## Key terms
@@ -200,7 +200,7 @@ The questions about the house and the road at the start turned out to be just tw
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, and do not worry about mistakes; then open the solution and compare it with your own thinking.
+**A question to start with.** How does the negative horizontal coordinate affect the sign inside the bracket?
 
 :::exercise
 Write the equation of the circle with centre $(-2, 3)$ and radius $4$.

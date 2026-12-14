@@ -147,7 +147,7 @@ The wiper question has its answer: the cleaned glass is the difference of two se
 
 ## Practice
 
-Each exercise comes with what you need to know and some steps to start. Try it yourself first, and open the solution when you are stuck. A little patience now will make the formulas feel natural.
+**A question to start with.** What fraction of a full turn is the given central angle?
 
 :::exercise
 Find the length of an arc of $45^\circ$ on a circle of radius $12$ cm (give your answer to 2 decimal places).

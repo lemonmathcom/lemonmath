@@ -185,9 +185,9 @@ So the electricity use fell by about $20.7\%$.
 :::
 
 :::warning Mistakes to watch out for
-- **Comparing counts when the totals differ.** Wrong: "class A has $12$ excellent students and class B has $15$, so class B is better" when class A has $40$ students and class B has $60$. Why it is wrong: $\dfrac{12}{40}=30\%$ but $\dfrac{15}{60}=25\%$. Right: compare using percentages.
-- **Dividing by the new value when finding a percentage increase.** Wrong: from $52$ to $56$ is an increase of $\dfrac{4}{56}\approx7.1\%$. Why it is wrong: percentage change is relative to the starting level. Right: $\dfrac{4}{52}\approx7.7\%$.
-- **Ignoring where the axis starts.** Wrong: concluding "sales tripled" just because one bar is three times as tall. Why it is wrong: the axis starts at $50$, not $0$. Right: read the values written on the bars before comparing.
+- **Comparing counts when the totals differ.** **Incorrect** "class A has $12$ excellent students and class B has $15$, so class B is better" when class A has $40$ students and class B has $60$. **Why?** $\dfrac{12}{40}=30\%$ but $\dfrac{15}{60}=25\%$. **Correction** Compare using percentages.
+- **Dividing by the new value when finding a percentage increase.** **Incorrect** from $52$ to $56$ is an increase of $\dfrac{4}{56}\approx7.1\%$. **Why?** Percentage change is relative to the starting level. **Correction** $\dfrac{4}{52}\approx7.7\%$.
+- **Ignoring where the axis starts.** **Incorrect** concluding "sales tripled" just because one bar is three times as tall. **Why?** The axis starts at $50$, not $0$. **Correction** Read the values written on the bars before comparing.
 :::
 
 **Connections.** This lesson reuses relative frequencies and the chart types from [collecting and classifying data](lesson:g8-collecting-classifying-data), and percentages from earlier years. Chart-reading helps in every subject and whenever you read the news: always ask "what are the real figures?" before trusting the shape of a chart.
@@ -216,7 +216,7 @@ So the electricity use fell by about $20.7\%$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many pupils does the whole circle represent?
 
 :::exercise
 A pie chart shows how $150$ students chose a club: Football $40\%$, Music $30\%$, Art $20\%$, Chess $10\%$. Find the number of students in each club.

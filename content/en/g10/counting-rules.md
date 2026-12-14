@@ -202,7 +202,7 @@ Think back to the library: without writing a single code, one multiplication $5\
 
 ## Practice
 
-Each exercise comes with the ideas you need and a few steps to get going. Have a go on your own first, and do not worry about mistakes; comparing with the solution afterwards shows you how much you have understood.
+**A question to start with.** After picking a main course, how many categories remain?
 
 :::exercise
 The canteen offers $4$ main dishes, $3$ soups and $2$ desserts. A meal is one main dish, one soup and one dessert. How many different meals are there?

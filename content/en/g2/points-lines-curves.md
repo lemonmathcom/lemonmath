@@ -98,9 +98,9 @@ So we get $3$ line segments.
 :::
 
 :::warning Mistakes to watch out for
-- **Drawing without a ruler.** Wrong: drawing line segment $AB$ by hand so that it bends. Why it is wrong: once a line bends, it is not a line segment. Right: place a ruler and draw along its edge.
-- **Mixing up a line segment and a straight line.** Wrong: saying that line segment $AB$ goes on for ever. Why it is wrong: a line segment has only two ends, $A$ and $B$, so it cannot go on for ever. Right: only a straight line goes on for ever in both directions.
-- **Saying three points are in a line when one is off.** Wrong: "$A$, $B$, $D$ are in a line" in the picture above. Why it is wrong: $D$ is not on the straight line $AC$, it sits off to the side. Right: only $A$, $B$, $C$ are in a line.
+- **Drawing without a ruler.** **Incorrect** drawing line segment $AB$ by hand so that it bends. **Why?** Once a line bends, it is not a line segment. **Correction** Place a ruler and draw along its edge.
+- **Mixing up a line segment and a straight line.** **Incorrect** saying that line segment $AB$ goes on for ever. **Why?** a line segment has only two ends, $A$ and $B$, so it cannot go on for ever. **Correction** Only a straight line goes on for ever in both directions.
+- **Saying three points are in a line when one is off.** **Incorrect** "$A$, $B$, $D$ are in a line" in the picture above. **Why?** $D$ is not on the straight line $AC$, it sits off to the side. **Correction** Only $A$, $B$, $C$ are in a line.
 :::
 
 ## Key terms
@@ -126,7 +126,7 @@ Back to our opening question: to walk straight from the gate to the flagpole, Ma
 
 ## Practice
 
-Each exercise has what you need to remember and a hint to start you off. Have a go on your own first, then open the solution to check.
+**A question to start with.** Which points are at the ends of the straight line?
 
 :::exercise
 A shape has two points $P$ and $Q$ and a straight line joining $P$ to $Q$ drawn with a ruler. What is the shape? Write its name.

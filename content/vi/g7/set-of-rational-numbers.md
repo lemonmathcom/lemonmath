@@ -377,9 +377,9 @@ label: (-0.3, 0.62) "3/5"
 :::
 
 :::warning Những sai lầm thường gặp
-- **So sánh số âm như số dương.** Sai: $-0{,}75>-0{,}7$ vì $0{,}75>0{,}7$. Lí do sai: số âm càng xa $O$ về bên trái thì càng nhỏ. Đúng: $-0{,}75<-0{,}7$.
-- **Cho rằng giá trị tuyệt đối có thể âm.** Sai: $\left|-\dfrac25\right|=-\dfrac25$. Lí do sai: $|x|$ là khoảng cách nên không âm. Đúng: $\left|-\dfrac25\right|=\dfrac25$.
-- **Nhầm số đối của số âm.** Sai: số đối của $-\dfrac35$ là $-\dfrac35$. Lí do sai: đổi dấu của số âm thì được số dương. Đúng: số đối của $-\dfrac35$ là $\dfrac35$.
+- **So sánh số âm như số dương.** **Dòng sai** $-0{,}75>-0{,}7$ vì $0{,}75>0{,}7$. **Vì sao?** Số âm càng xa $O$ về bên trái thì càng nhỏ. **Sửa lại** $-0{,}75<-0{,}7$.
+- **Cho rằng giá trị tuyệt đối có thể âm.** **Dòng sai** $\left|-\dfrac25\right|=-\dfrac25$. **Vì sao?** $|x|$ là khoảng cách nên không âm. **Sửa lại** $\left|-\dfrac25\right|=\dfrac25$.
+- **Nhầm số đối của số âm.** **Dòng sai** số đối của $-\dfrac35$ là $-\dfrac35$. **Vì sao?** Đổi dấu của số âm thì được số dương. **Sửa lại** Số đối của $-\dfrac35$ là $\dfrac35$.
 :::
 
 ## Thuật ngữ
@@ -406,7 +406,7 @@ label: (-0.3, 0.62) "3/5"
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Tập hợp bên phải mỗi ô gồm những số nào?
 
 :::exercise
 Điền kí hiệu $\in$ hoặc $\notin$ vào chỗ trống:

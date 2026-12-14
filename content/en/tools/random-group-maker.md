@@ -3,6 +3,10 @@ title: Random Group Maker, balanced groups for your class
 description: Split your class into balanced random groups by number of groups or students per group, name the groups, move students between groups and copy or export the result as CSV.
 ---
 
+## Try an example
+
+Suppose you have 31 pupils and want six groups. Five in each group leaves one pupil to place. Once you have the groups, check which one has six pupils and whether all 31 names are there.
+
 ## How to use it
 
 1. Paste your class list (one name per line) or choose a saved class. The lists are shared with the [Random Name Picker](../random-name-picker/).

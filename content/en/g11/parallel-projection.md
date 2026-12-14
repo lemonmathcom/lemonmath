@@ -120,10 +120,10 @@ So the drawing is a trapezium $A'B'C'D'$ with $A'B'\parallel C'D'$ and $A'B'=2C'
 **Connections.** Parallel projection gives the geometric explanation of the drawings in this whole chapter: the planes, pyramids and parallelepipeds we draw are all drawings of this kind. In the previous lesson, the intercept theorem in space used parallel planes; here we use exactly three parallel lines for projecting. The next two lessons move to a new topic, limits, but the idea of "a constant ratio" remains a common tool.
 
 :::warning Common mistakes
-- **Thinking the projection preserves lengths and angles.** Wrong: the projection of an equilateral triangle is an equilateral triangle. Why it is wrong: parallel projection only preserves ratios on one line, not lengths or angles. Right: the projection of an equilateral triangle is an arbitrary triangle.
-- **Thinking the projections of two parallel lines are always parallel.** Wrong: the projections of two parallel lines are always two parallel lines. Why it is wrong: if the two lines lie in a plane parallel to the direction of projection, their projections coincide. Right: parallel or the same line.
-- **Comparing the ratio of two segments that are not in the same direction.** Wrong: $AB$ and $CD$ are not parallel, so $\dfrac{A'B'}{C'D'}=\dfrac{AB}{CD}$. Why it is wrong: the ratio is preserved only for segments on one line or on two parallel lines. Right: compare only segments in the same direction.
-- **Using shadows when objects are not vertical or the ground is sloping.** Wrong: a leaning pole and a vertical stake have the same ratio of height to shadow. Why it is wrong: the two objects must be parallel for the ratio to be preserved. Right: both objects vertical, shadows on one plane, measured at the same moment.
+- **Thinking the projection preserves lengths and angles.** **Incorrect** the projection of an equilateral triangle is an equilateral triangle. **Why?** Parallel projection only preserves ratios on one line, not lengths or angles. **Correction** The projection of an equilateral triangle is an arbitrary triangle.
+- **Thinking the projections of two parallel lines are always parallel.** **Incorrect** the projections of two parallel lines are always two parallel lines. **Why?** If the two lines lie in a plane parallel to the direction of projection, their projections coincide. **Correction** Parallel or the same line.
+- **Comparing the ratio of two segments that are not in the same direction.** **Incorrect** $AB$ and $CD$ are not parallel, so $\dfrac{A'B'}{C'D'}=\dfrac{AB}{CD}$. **Why?** The ratio is preserved only for segments on one line or on two parallel lines. **Correction** Compare only segments in the same direction.
+- **Using shadows when objects are not vertical or the ground is sloping.** **Incorrect** a leaning pole and a vertical stake have the same ratio of height to shadow. **Why?** The two objects must be parallel for the ratio to be preserved. **Correction** Both objects vertical, shadows on one plane, measured at the same moment.
 :::
 
 ## Key terms
@@ -150,7 +150,7 @@ So the drawing is a trapezium $A'B'C'D'$ with $A'B'\parallel C'D'$ and $A'B'=2C'
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which shadow belongs to each height?
 
 :::exercise
 At the same moment, a vertical tree casts a shadow $12$ m long and a vertical stake $2$ m tall casts a shadow $1.6$ m long. Find the height of the tree.

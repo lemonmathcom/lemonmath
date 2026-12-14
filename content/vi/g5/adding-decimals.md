@@ -101,8 +101,8 @@ Vậy cả hai ngày cửa hàng bán được $84{,}35$ kg gạo.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Không thẳng dấu phẩy.** Chỗ này nhiều bạn hay nhầm. Sai: $2{,}4+1{,}35=1{,}59$. Vì sao sai: em xếp chữ số $4$ (phần mười) thẳng cột với chữ số $5$ (phần trăm), nên đã cộng $24$ với $135$. Đúng: $2{,}40+1{,}35=3{,}75$.
-- **Quên nhớ.** Sai: $4{,}6+2{,}9=6{,}5$. Vì sao sai: $6+9=15$ phần mười, em viết $5$ mà quên nhớ $1$ sang hàng đơn vị. Đúng: $4{,}6+2{,}9=7{,}5$. Cộng xong mỗi hàng, em nhìn lại xem có phải nhớ gì không.
+- **Không thẳng dấu phẩy.** **Dòng sai** $2{,}4+1{,}35=1{,}59$. **Vì sao?** Em xếp chữ số $4$ (phần mười) thẳng cột với chữ số $5$ (phần trăm), nên đã cộng $24$ với $135$. **Sửa lại** $2{,}40+1{,}35=3{,}75$.
+- **Quên nhớ.** **Dòng sai** $4{,}6+2{,}9=6{,}5$. **Vì sao?** $6+9=15$ phần mười, em viết $5$ mà quên nhớ $1$ sang hàng đơn vị. **Sửa lại** $4{,}6+2{,}9=7{,}5$. Cộng xong mỗi hàng, em nhìn lại xem có phải nhớ gì không.
 - **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $84{,}35$". Đúng: "Đáp số: $84{,}35$ kg". Có số đúng rồi mà thiếu đơn vị thì câu trả lời vẫn chưa trọn vẹn.
 :::
 
@@ -133,7 +133,7 @@ Quay lại câu hỏi ở đầu bài: chỉ cần thẳng dấu phẩy và thê
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý để em bắt đầu. Em hãy tự làm trước, rồi mới bấm xem lời giải. Làm đều tay một chút thì việc đặt tính sẽ quen dần.
+**Gợi ý cho bài đầu.** Khi đặt tính, hai dấu phẩy phải nằm ở đâu?
 
 :::exercise
 Đặt tính rồi tính: $5{,}8+3{,}6$.

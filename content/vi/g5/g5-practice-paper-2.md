@@ -63,9 +63,9 @@ An đạp xe được $10$ km hết $50$ phút. Bình đạp xe được $9$ km 
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên đổi phút ra giờ.** Sai: $15$ km/giờ trong $40$ phút thì $s=15\times40=600$ km. Vì sao sai: $40$ phút là $\dfrac23$ giờ. Đúng: $15\times\dfrac23=10$ km.
-- **Trừ cả tử số và mẫu số.** Sai: $\dfrac56-\dfrac14=\dfrac42$. Vì sao sai: hai phân số khác mẫu số phải quy đồng. Đúng: $\dfrac{10}{12}-\dfrac3{12}=\dfrac7{12}$.
-- **Lấy số phần trăm làm kết quả.** Sai: $25\%$ của $80$ là $25$. Vì sao sai: $25\%$ nghĩa là $25$ phần trong $100$ phần. Đúng: $80:100\times25=20$.
+- **Quên đổi phút ra giờ.** **Dòng sai** $15$ km/giờ trong $40$ phút thì $s=15\times40=600$ km. **Vì sao?** $40$ phút là $\dfrac23$ giờ. **Sửa lại** $15\times\dfrac23=10$ km.
+- **Trừ cả tử số và mẫu số.** **Dòng sai** $\dfrac56-\dfrac14=\dfrac42$. **Vì sao?** Hai phân số khác mẫu số phải quy đồng. **Sửa lại** $\dfrac{10}{12}-\dfrac3{12}=\dfrac7{12}$.
+- **Lấy số phần trăm làm kết quả.** **Dòng sai** $25\%$ của $80$ là $25$. **Vì sao?** $25\%$ nghĩa là $25$ phần trong $100$ phần. **Sửa lại** $80:100\times25=20$.
 :::
 
 ## Thuật ngữ
@@ -91,7 +91,7 @@ An đạp xe được $10$ km hết $50$ phút. Bình đạp xe được $9$ km 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải. Điểm của mỗi bài ghi trong ngoặc.
+**Gợi ý cho bài đầu.** Bài đầu yêu cầu tính giá trị của biểu thức nào?
 
 :::exercise
 **Bài 1. (0,5 điểm)** Tính giá trị biểu thức $(3{,}2+1{,}8)\times4-6:2$.

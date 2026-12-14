@@ -10,13 +10,13 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép nhân hoặc một phép chia.
 :::
 
-Mỗi hộp có $9$ cây bút màu. Hỏi $4$ hộp như vậy có tất cả bao nhiêu cây bút màu?
+Mỗi hộp đựng $9$ cây bút màu, hỏi $4$ hộp như thế có tất cả bao nhiêu cây?
 
 Em có thể cộng $9+9+9+9$, và cách ấy đúng. Nhưng nếu có nhiều hộp hơn nữa thì sao? Cộng mãi sẽ rất lâu. Bảng nhân $9$ là đường tắt: thuộc rồi thì có đáp số ngay, và em còn có mẹo để nhớ nó.
 
 ## Cùng khám phá
 
-Ta thử đếm dần, từng hộp một. Mỗi hộp là một nhóm $9$ cây:
+Ta đếm tiến theo từng hộp, mỗi hộp là một nhóm $9$ cây.
 
 - $1$ hộp: $9$ cây.
 - $2$ hộp: $9+9=18$ cây.
@@ -108,9 +108,9 @@ Vậy chia được $8$ nhóm.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Lấy thiếu một nhóm.** Sai: $9\times6=45$. Vì sao sai: $45$ là $9\times5$, nghĩa là em chưa đủ $6$ nhóm. Đúng: $9\times6=45+9=54$.
-- **Cộng thay cho nhân.** Sai: $9\times3=12$. Vì sao sai: $9+3$ là phép cộng, còn $9\times3$ là $3$ nhóm $9$. Đúng: $9\times3=27$.
-- **Chia nhầm.** Sai: $81:9=8$. Vì sao sai: $9\times8=72$, không phải $81$. Đúng: $9\times9=81$ nên $81:9=9$.
+- **Lấy thiếu một nhóm.** **Dòng sai** $9\times6=45$. **Vì sao?** $45$ là $9\times5$, nghĩa là em chưa đủ $6$ nhóm. **Sửa lại** $9\times6=45+9=54$.
+- **Cộng thay cho nhân.** **Dòng sai** $9\times3=12$. **Vì sao?** $9+3$ là phép cộng, còn $9\times3$ là $3$ nhóm $9$. **Sửa lại** $9\times3=27$.
+- **Chia nhầm.** **Dòng sai** $81:9=8$. **Vì sao?** $9\times8=72$, không phải $81$. **Sửa lại** $9\times9=81$ nên $81:9=9$.
 - **Quên đơn vị.** Sai: "Đáp số: $8$". Đúng: "Đáp số: $8$ nhóm".
 :::
 
@@ -138,7 +138,7 @@ Quay lại câu hỏi đầu bài: thay vì cộng từng hộp, em lấy mườ
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em cứ thử làm trước. Nếu vướng, hãy đọc gợi ý, rồi mới mở lời giải để so lại.
+**Gợi ý cho bài đầu.** Từ hai lần chín đến ba lần chín, em thêm bao nhiêu?
 
 :::exercise
 Tính:

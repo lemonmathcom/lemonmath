@@ -163,9 +163,9 @@ So the game is not fair; changing Bình's rule to "the number of dots is greater
 :::
 
 :::warning Common mistakes
-- **Seeing two possibilities and saying the probability is $\dfrac12$.** Wrong: a spinner gives "prize" or "no prize", so the probability of a prize is $\dfrac12$. Why it is wrong: the two cases are not equally likely, as one takes $7$ sections and the other $5$. Right: count the equally likely outcomes ($12$ sections) and use $\dfrac{7}{12}$.
-- **Thinking the experiment "remembers" the last result.** Wrong: the coin has just shown heads $5$ times in a row, so tails is certain next. Why it is wrong: each toss is independent and the coin has no memory. Right: each time there are $2$ equally likely outcomes, so the probability of tails is still $\dfrac12$.
-- **Missing a favourable outcome.** Wrong: the only multiple of $5$ is the card $5$, so the probability is $\dfrac{1}{10}$. Why it is wrong: the card $10$ was left out. Right: list both $5$ and $10$, giving $\dfrac{2}{10}=\dfrac15$.
+- **Seeing two possibilities and saying the probability is $\dfrac12$.** **Incorrect** a spinner gives "prize" or "no prize", so the probability of a prize is $\dfrac12$. **Why?** The two cases are not equally likely, as one takes $7$ sections and the other $5$. **Correction** Count the equally likely outcomes ($12$ sections) and use $\dfrac{7}{12}$.
+- **Thinking the experiment "remembers" the last result.** **Incorrect** the coin has just shown heads $5$ times in a row, so tails is certain next. **Why?** Each toss is independent and the coin has no memory. **Correction** Each time there are $2$ equally likely outcomes, so the probability of tails is still $\dfrac12$.
+- **Missing a favourable outcome.** **Incorrect** the only multiple of $5$ is the card $5$, so the probability is $\dfrac{1}{10}$. **Why?** The card $10$ was left out. **Correction** List both $5$ and $10$, giving $\dfrac{2}{10}=\dfrac15$.
 :::
 
 **Connection.** A probability can also be written as a percentage: $\dfrac12$ is $50\%$ and $\dfrac15$ is $20\%$. You can revise how to convert between them in the lesson on [percentages](lesson:ratio-percentage-problems).
@@ -194,7 +194,7 @@ So the game is not fair; changing Bình's rule to "the number of dots is greater
 
 ## Practice
 
-Each exercise gives what you need and hints for the steps. Try it yourself first, then open the solution.
+**A question to start with.** Is there an outcome in which the event does not happen?
 
 :::exercise
 Is each of the following events certain, impossible or random?

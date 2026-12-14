@@ -136,9 +136,9 @@ Since $9<10$, $\dfrac{9}{12}<\dfrac{10}{12}$, that is, $\dfrac{3}{4}<\dfrac{5}{6
 :::
 
 :::warning Mistakes to watch out for
-- **Comparing denominators like numerators when the numerators are the same.** Wrong: $\dfrac{1}{3}<\dfrac{1}{5}$ because $3<5$. Why it is wrong: a greater denominator means more parts, each part smaller. Right: $\dfrac{1}{3}>\dfrac{1}{5}$.
-- **Comparing the numerators straight away when the denominators differ.** Wrong: $\dfrac{2}{3}<\dfrac{3}{5}$ because $2<3$. Why it is wrong: numerators can only be compared when the denominators are equal. Right: $\dfrac{10}{15}>\dfrac{9}{15}$, so $\dfrac{2}{3}>\dfrac{3}{5}$.
-- **Comparing denominators after using a common denominator.** Wrong: $\dfrac{10}{15}$ and $\dfrac{9}{15}$ have the same denominator, so they are equal. Why it is wrong: with the same denominator, we must compare the numerators. Right: $10>9$, so $\dfrac{10}{15}>\dfrac{9}{15}$.
+- **Comparing denominators like numerators when the numerators are the same.** **Incorrect** $\dfrac{1}{3}<\dfrac{1}{5}$ because $3<5$. **Why?** a greater denominator means more parts, each part smaller. **Correction** $\dfrac{1}{3}>\dfrac{1}{5}$.
+- **Comparing the numerators straight away when the denominators differ.** **Incorrect** $\dfrac{2}{3}<\dfrac{3}{5}$ because $2<3$. **Why?** Numerators can only be compared when the denominators are equal. **Correction** $\dfrac{10}{15}>\dfrac{9}{15}$, so $\dfrac{2}{3}>\dfrac{3}{5}$.
+- **Comparing denominators after using a common denominator.** **Incorrect** $\dfrac{10}{15}$ and $\dfrac{9}{15}$ have the same denominator, so they are equal. **Why?** With the same denominator, we must compare the numerators. **Correction** $10>9$, so $\dfrac{10}{15}>\dfrac{9}{15}$.
 :::
 
 ## Key terms
@@ -166,7 +166,7 @@ Since $9<10$, $\dfrac{9}{12}<\dfrac{10}{12}$, that is, $\dfrac{3}{4}<\dfrac{5}{6
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Do the fractions already have a common denominator?
 
 :::exercise
 Put $>$, $<$ or $=$ in the gap:

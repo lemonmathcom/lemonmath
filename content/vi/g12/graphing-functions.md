@@ -217,10 +217,10 @@ Vậy tiếp tuyến là $y=-2x+7$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Vẽ đồ thị phân thức liền một nét.** Sai: nối hai nhánh của $y=\dfrac{x+1}{x-1}$ qua $x=1$. Lí do sai: hàm số không xác định tại $x=1$, đồ thị bị tiệm cận đứng tách làm hai nhánh. Đúng: vẽ tiệm cận nét đứt trước, mỗi nhánh nằm về một phía.
-- **Đếm nghiệm sai khi đường thẳng đi qua điểm cực trị.** Sai: "$f(x)=4$ có $3$ nghiệm vì $4$ nằm trong khoảng giá trị của hàm số". Lí do sai: $y=4$ chỉ tiếp xúc tại điểm cực đại, không cắt hai lần ở đó. Đúng: $2$ nghiệm.
-- **Quên chia đa thức nên không thấy tiệm cận xiên.** Sai: "$y=\dfrac{x^2-2x+2}{x-1}$ chỉ có tiệm cận đứng". Lí do sai: $y=x-1+\dfrac{1}{x-1}$. Đúng: còn tiệm cận xiên $y=x-1$.
-- **Dùng nhầm $y'(x)$ thay cho $y'(x_0)$ khi viết tiếp tuyến.** Sai: $y=\dfrac{-2}{(x-1)^2}(x-2)+3$. Lí do sai: hệ số góc là một số. Đúng: $y=-2(x-2)+3$.
+- **Vẽ đồ thị phân thức liền một nét.** **Dòng sai** nối hai nhánh của $y=\dfrac{x+1}{x-1}$ qua $x=1$. **Vì sao?** Hàm số không xác định tại $x=1$, đồ thị bị tiệm cận đứng tách làm hai nhánh. **Sửa lại** Vẽ tiệm cận nét đứt trước, mỗi nhánh nằm về một phía.
+- **Đếm nghiệm sai khi đường thẳng đi qua điểm cực trị.** **Dòng sai** "$f(x)=4$ có $3$ nghiệm vì $4$ nằm trong khoảng giá trị của hàm số". **Vì sao?** $y=4$ chỉ tiếp xúc tại điểm cực đại, không cắt hai lần ở đó. **Sửa lại** $2$ nghiệm.
+- **Quên chia đa thức nên không thấy tiệm cận xiên.** **Dòng sai** "$y=\dfrac{x^2-2x+2}{x-1}$ chỉ có tiệm cận đứng". **Vì sao?** $y=x-1+\dfrac{1}{x-1}$. **Sửa lại** Còn tiệm cận xiên $y=x-1$.
+- **Dùng nhầm $y'(x)$ thay cho $y'(x_0)$ khi viết tiếp tuyến.** **Dòng sai** $y=\dfrac{-2}{(x-1)^2}(x-2)+3$. **Vì sao?** Hệ số góc là một số. **Sửa lại** $y=-2(x-2)+3$.
 :::
 
 ## Thuật ngữ
@@ -247,7 +247,7 @@ Quay lại bạn Lan: thay vì chấm thật nhiều điểm rồi đoán, chỉ
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải. Đừng lo nếu lần đầu thấy nhiều bước; làm vài hàm là bạn quen tay.
+**Gợi ý cho bài đầu.** Đồ thị có đi qua gốc tọa độ không?
 
 :::exercise
 Khảo sát và vẽ đồ thị hàm số $y=x^3-3x$.

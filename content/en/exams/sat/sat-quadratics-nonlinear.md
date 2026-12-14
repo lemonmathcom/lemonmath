@@ -136,6 +136,8 @@ Let Desmos do the heavy lifting, and use it to check your answers. Type `y=-16x^
 
 ## Similar exercises
 
+**A question to start with.** When does the squared expression vanish?
+
 :::exercise Student-produced response
 The function $g$ is defined by $g(x)=-(x+2)^2+9$. What is the sum of the $x$-intercepts of the graph of $y=g(x)$?
 

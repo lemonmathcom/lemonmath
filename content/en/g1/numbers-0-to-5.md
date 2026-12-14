@@ -102,9 +102,9 @@ So the missing number is $2$.
 :::
 
 :::warning Mistakes to watch out for
-- **Missing one when counting.** Wrong: there are $4$ balloons but you count "one, two, three, five". Why it is wrong: you forgot four. Right: count "one, two, three, four" and get $4$ balloons.
-- **Forgetting $0$.** Wrong: the vase has no flowers, but you write $1$. Why it is wrong: $1$ means one flower. Right: write $0$.
-- **Counting one thing twice.** Wrong: touching the same orange two times. Why it is wrong: the answer is too big. Right: count each thing once and mark it when counted.
+- **Missing one when counting.** **Incorrect** there are $4$ balloons but you count "one, two, three, five". **Why?** You forgot four. **Correction** Count "one, two, three, four" and get $4$ balloons.
+- **Forgetting $0$.** **Incorrect** the vase has no flowers, but you write $1$. **Why?** $1$ means one flower. **Correction** Write $0$.
+- **Counting one thing twice.** **Incorrect** touching the same orange two times. **Why?** The answer is too big. **Correction** Count each thing once and mark it when counted.
 Many children slip up here. If you mark each thing as you count it, you can be sure of your answer.
 :::
 
@@ -132,7 +132,7 @@ Do you remember Lan's plate of sweets? When the sweets are gone there is nothing
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to start you off. Try it yourself first, then open the solution. If the answer does not come at once, do not worry. Count it one step at a time.
+**A question to start with.** Draw one dot for each orange. How many dots do you have?
 
 :::exercise
 There are three oranges in a basket. Write the number of oranges.

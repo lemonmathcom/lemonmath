@@ -118,10 +118,10 @@ Vậy $10:3\approx3{,}33$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên dấu phẩy ở thương.** Sai: $8{,}4:4=21$. Vì sao sai: sau khi chia phần nguyên $8$, phải viết dấu phẩy rồi mới chia chữ số $4$; thử lại $21\times4=84\ne8{,}4$. Đúng: $2{,}1$.
-- **Bỏ chữ số $0$ ở thương.** Sai: $0{,}36:6=0{,}6$. Vì sao sai: $3<6$ nên chữ số hàng phần mười của thương là $0$; thử lại $0{,}6\times6=3{,}6\ne0{,}36$. Đúng: $0{,}06$.
-- **Chỉ chuyển dấu phẩy ở một số.** Sai: $4{,}5:0{,}9=4{,}5:9=0{,}5$. Vì sao sai: phải chuyển dấu phẩy ở cả số bị chia và số chia, cùng số chữ số. Đúng: $45:9=5$.
-- **Nghĩ chia luôn làm số bé đi.** Sai: $6:0{,}5=3$. Vì sao sai: chia cho số bé hơn $1$ thì thương lớn hơn số bị chia. Đúng: $6:0{,}5=60:5=12$.
+- **Quên dấu phẩy ở thương.** **Dòng sai** $8{,}4:4=21$. **Vì sao?** Sau khi chia phần nguyên $8$, phải viết dấu phẩy rồi mới chia chữ số $4$; thử lại $21\times4=84\ne8{,}4$. **Sửa lại** $2{,}1$.
+- **Bỏ chữ số $0$ ở thương.** **Dòng sai** $0{,}36:6=0{,}6$. **Vì sao?** $3<6$ nên chữ số hàng phần mười của thương là $0$; thử lại $0{,}6\times6=3{,}6\ne0{,}36$. **Sửa lại** $0{,}06$.
+- **Chỉ chuyển dấu phẩy ở một số.** **Dòng sai** $4{,}5:0{,}9=4{,}5:9=0{,}5$. **Vì sao?** Phải chuyển dấu phẩy ở cả số bị chia và số chia, cùng số chữ số. **Sửa lại** $45:9=5$.
+- **Nghĩ chia luôn làm số bé đi.** **Dòng sai** $6:0{,}5=3$. **Vì sao?** Chia cho số bé hơn $1$ thì thương lớn hơn số bị chia. **Sửa lại** $6:0{,}5=60:5=12$.
 :::
 
 ## Thuật ngữ
@@ -148,7 +148,7 @@ Vậy $10:3\approx3{,}33$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi chia đến phần thập phân, em đặt dấu phẩy ở đâu trong thương?
 
 :::exercise
 Đặt tính rồi tính: a) $15{,}6:4$; b) $4{,}05:5$.

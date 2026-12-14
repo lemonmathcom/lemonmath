@@ -153,10 +153,10 @@ So the expression equals $3x-6$, and equals $9$ when $x=5$.
 :::
 
 :::warning Common mistakes
-- **Forgetting to change signs when subtracting.** Wrong: $(2x^2+3x)-(x^2-3x)=2x^2+3x-x^2-3x=x^2$. Why it is wrong: the minus sign before the bracket changes the sign of both terms inside, so $-(-3x)=+3x$. Right: $2x^2+3x-x^2+3x=x^2+6x$.
-- **Combining terms that are not like terms.** Wrong: $3x^2+2x=5x^3$. Why it is wrong: $x^2$ and $x$ are different kinds, and when adding we do not add exponents. Right: leave it as $3x^2+2x$.
-- **Adding exponents in a sum, or multiplying exponents in a product.** Wrong: $2x^2\cdot3x^3=6x^6$. Why it is wrong: when multiplying we add the exponents, $2+3=5$. Right: $6x^5$.
-- **Missing a term when multiplying.** Wrong: $4x(x^2-3x+5)=4x^3-12x^2+5$. Why it is wrong: the term $5$ must also be multiplied by $4x$. Right: $4x^3-12x^2+20x$.
+- **Forgetting to change signs when subtracting.** **Incorrect** $(2x^2+3x)-(x^2-3x)=2x^2+3x-x^2-3x=x^2$. **Why?** The minus sign before the bracket changes the sign of both terms inside, so $-(-3x)=+3x$. **Correction** $2x^2+3x-x^2+3x=x^2+6x$.
+- **Combining terms that are not like terms.** **Incorrect** $3x^2+2x=5x^3$. **Why?** $x^2$ and $x$ are different kinds, and when adding we do not add exponents. **Correction** Leave it as $3x^2+2x$.
+- **Adding exponents in a sum, or multiplying exponents in a product.** **Incorrect** $2x^2\cdot3x^3=6x^6$. **Why?** When multiplying we add the exponents, $2+3=5$. **Correction** $6x^5$.
+- **Missing a term when multiplying.** **Incorrect** $4x(x^2-3x+5)=4x^3-12x^2+5$. **Why?** The term $5$ must also be multiplied by $4x$. **Correction** $4x^3-12x^2+20x$.
 :::
 
 **Connections.** Adding and subtracting polynomials is combining like terms, which you did with rational numbers, and multiplying polynomials is the distributive property extended. These two operations are used straight away in the next lesson, when we divide polynomials and use multiplication to check the result. As for Mr Hùng's garden: the area increases by $4x+14$, and $54$ m² corresponds to $x=10$.
@@ -186,7 +186,7 @@ So the expression equals $3x-6$, and equals $9$ when $x=5$.
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution.
+**A question to start with.** Which terms have the same variable part?
 
 :::exercise
 Let $A=4x^2-3x+7$ and $B=x^2+5x-2$. Find $A+B$ and $A-B$.

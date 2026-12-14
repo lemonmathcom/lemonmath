@@ -126,9 +126,9 @@ The number of boxes filled is $1\,820\div20=91$ (boxes).
 :::
 
 :::warning Mistakes to watch out for
-- **Comparing from right to left.** Wrong: $1\,205\,900>1\,250\,400$ because $9>4$. Why it is wrong: digits in higher places are worth more, so we must compare from left to right. Right: $1\,250\,400>1\,205\,900$ because $5>0$ in the ten thousands place.
-- **Rounding by looking only at the digit being rounded.** Wrong: $1\,250\,400$ rounded to the nearest hundred thousand is $1\,200\,000$. Why it is wrong: we must look at the digit to the right, which is $5$, so we round up. Right: $1\,300\,000$.
-- **Adding before dividing.** Wrong: $48+36\div4=84\div4=21$. Why it is wrong: division must be done before addition. Right: $48+36\div4=48+9=57$.
+- **Comparing from right to left.** **Incorrect** $1\,205\,900>1\,250\,400$ because $9>4$. **Why?** Digits in higher places are worth more, so we must compare from left to right. **Correction** $1\,250\,400>1\,205\,900$ because $5>0$ in the ten thousands place.
+- **Rounding by looking only at the digit being rounded.** **Incorrect** $1\,250\,400$ rounded to the nearest hundred thousand is $1\,200\,000$. **Why?** We must look at the digit to the right, which is $5$, so we round up. **Correction** $1\,300\,000$.
+- **Adding before dividing.** **Incorrect** $48+36\div4=84\div4=21$. **Why?** Division must be done before addition. **Correction** $48+36\div4=48+9=57$.
 :::
 
 ## Key terms
@@ -156,7 +156,7 @@ The number of boxes filled is $1\,820\div20=91$ (boxes).
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which words tell you how many thousands there are?
 
 :::exercise
 Write the number: eight million four hundred and five thousand two hundred and thirty.

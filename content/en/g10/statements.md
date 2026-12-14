@@ -230,6 +230,8 @@ Back to An: eleven successful tries could not save his claim, because the single
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; with true-or-false questions, get into the habit of looking for a counter-example before you believe a claim. Then open the solution and compare.
 
+**A question to start with.** Which sentences can be judged true or false?
+
 :::exercise
 Which of these are statements? For each statement, is it true or false?
 

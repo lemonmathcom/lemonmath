@@ -14,6 +14,8 @@ type: guide
 
 Two students know the same mathematics, yet they leave the exam room with very different marks. Why? It is rarely luck. Usually it is how each of them spent the time. Strategy cannot replace knowledge, but it makes sure that everything you know turns into marks. The ideas below work for the Vietnamese entrance and graduation exams as well as for the SAT, ACT, AP and IB.
 
+On a practice paper, mark the moment you start rereading a question without writing anything new. If you moved on then, how much time would remain?
+
 ## Before you start writing
 
 - **Know the format in advance.** By exam day you should know the number of questions, the time, the parts and how each part is marked. Read the instructions beforehand, not for the first time in the exam room.

@@ -161,6 +161,8 @@ Desmos vẽ giúp bạn miền nghiệm. Gõ một bất phương trình như `4
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Đi từ điểm này đến điểm kia, hoành độ thay đổi bao nhiêu?
+
 :::exercise Câu tự điền đáp số
 Đường thẳng $\ell$ đi qua các điểm $(2, 1)$ và $(6, 13)$. Tung độ gốc của đường thẳng $\ell$ bằng bao nhiêu?
 

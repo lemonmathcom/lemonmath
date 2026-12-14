@@ -215,6 +215,8 @@ Vậy đáp án là a) Đúng, b) Đúng, c) Sai, d) Đúng.
 
 Các bài xếp từ dễ đến khó, có ghi dạng câu hỏi trong đề thi. Làm xong, bạn thử trả lời câu hỏi đầu bài và nhớ: nhánh cần tìm chia cho tổng các nhánh.
 
+**Gợi ý cho bài đầu.** Mỗi nhóm thời gian chờ được đại diện bằng giá trị nào?
+
 :::exercise Trắc nghiệm
 Thời gian chờ (phút) của $10$ khách hàng được ghép nhóm: nhóm $[0; 4)$ có $3$ người, nhóm $[4; 8)$ có $5$ người, nhóm $[8; 12)$ có $2$ người. Số trung bình của mẫu số liệu là
 

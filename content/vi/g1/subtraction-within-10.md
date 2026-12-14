@@ -95,9 +95,9 @@ Vậy Bình còn lại $5$ quả bóng bay.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đếm cả số đầu khi lùi.** Sai: $8-3=6$ vì đếm "tám, bảy, sáu". Vì sao sai: em đã đếm cả số đầu, nên chỉ lùi được $2$ số. Đúng: đếm lùi đủ $3$ số: bảy, sáu, năm. Vậy $8-3=5$.
-- **Đổi chỗ hai số.** Sai: $2-5=3$. Vì sao sai: không thể bớt $5$ cái từ $2$ cái. Đúng: phép trừ không đổi chỗ được.
-- **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $5$". Vì sao sai: con số đứng một mình chưa cho biết đó là cái gì. Đúng: "Đáp số: $5$ quả".
+- **Đếm cả số đầu khi lùi.** **Dòng sai** $8-3=6$ vì đếm "tám, bảy, sáu". **Vì sao?** Em đã đếm cả số đầu, nên chỉ lùi được $2$ số. **Sửa lại** Đếm lùi đủ $3$ số: bảy, sáu, năm. Vậy $8-3=5$.
+- **Đổi chỗ hai số.** **Dòng sai** $2-5=3$. **Vì sao?** Không thể bớt $5$ cái từ $2$ cái. **Sửa lại** Phép trừ không đổi chỗ được.
+- **Bài toán có lời văn quên đơn vị.** **Dòng sai** "Đáp số: $5$". **Vì sao?** Con số đứng một mình chưa cho biết đó là cái gì. **Sửa lại** "Đáp số: $5$ quả".
 Đếm lùi cần chậm rãi, em đừng vội nhé.
 :::
 
@@ -123,7 +123,7 @@ Câu hỏi của Lan lúc đầu cũng trả lời được như vậy: bớt đ
 
 ## Luyện tập
 
-Mỗi bài có phần nhắc kiến thức và một gợi ý để em bắt đầu. Em cứ tự làm trước. Làm xong, hoặc khi bí, hãy bấm xem lời giải.
+**Gợi ý cho bài đầu.** Từ năm, em đếm lùi mấy bước?
 
 :::exercise
 Tính $5-2$.

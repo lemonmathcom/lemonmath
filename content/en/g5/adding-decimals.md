@@ -102,7 +102,7 @@ So the shop sold $84.35$ kg of rice in the two days.
 
 :::warning Mistakes to watch out for
 - **Decimal points not lined up.** Many pupils slip here. Wrong: $2.4+1.35=1.59$. Why it is wrong: the digit $4$ (tenths) was put in the same column as the digit $5$ (hundredths), so $24$ was added to $135$. Right: $2.40+1.35=3.75$.
-- **Forgetting to regroup.** Wrong: $4.6+2.9=6.5$. Why it is wrong: $6+9=15$ tenths, but only $5$ was written and the $1$ was not regrouped into the ones. Right: $4.6+2.9=7.5$. After each column, check whether anything needs regrouping.
+- **Forgetting to regroup.** **Incorrect** $4.6+2.9=6.5$. **Why?** $6+9=15$ tenths, but only $5$ was written and the $1$ was not regrouped into the ones. **Correction** $4.6+2.9=7.5$. After each column, check whether anything needs regrouping.
 - **No unit in a word problem.** Wrong: "Answer: $84.35$". Right: "Answer: $84.35$ kg". A correct number with no unit is only half an answer.
 :::
 
@@ -133,7 +133,7 @@ Back to the opening question: line up the decimal points, add zeros where they a
 
 ## Practice
 
-Each exercise has a reminder of what you need and a hint for getting started. Try it yourself first, then open the solution. A little regular practice makes setting out the columns feel natural.
+**A question to start with.** How should the two decimal points line up?
 
 :::exercise
 Set out in columns and work out: $5.8+3.6$.

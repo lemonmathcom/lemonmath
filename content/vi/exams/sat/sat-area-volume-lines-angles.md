@@ -110,6 +110,8 @@ Ngoài công thức diện tích và thể tích, bảng công thức còn ghi r
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Hai góc kề bù ghép thành góc gì?
+
 :::exercise Câu tự điền đáp số
 Hai góc kề bù có số đo $(2x+15)^\circ$ và $(4x-3)^\circ$. Giá trị của $x$ bằng bao nhiêu?
 

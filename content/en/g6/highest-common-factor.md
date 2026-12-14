@@ -164,10 +164,10 @@ So each piece is $42$ m long, and there are $5$ pieces altogether.
 :::
 
 :::warning Common mistakes
-- **Including primes that are not shared.** Wrong: $\text{HCF}(48,72,120)=2^3\cdot3\cdot5=120$. Why it is wrong: the prime $5$ is not in $48$ or $72$. Right: $2^3\cdot3=24$.
-- **Taking the largest powers.** Wrong: $\text{HCF}(84,126)=2^2\cdot3^2\cdot7=252$. Why it is wrong: $252$ is bigger than $84$, so it cannot be a factor of $84$. Right: take the smallest powers, giving $42$.
-- **Thinking two composite numbers cannot be coprime.** Wrong: "$8$ and $15$ are both composite, so they are not coprime." Why it is wrong: $\text{HCF}(8,15)=1$. Right: $8$ and $15$ are coprime.
-- **Not simplifying all the way.** Wrong: $\dfrac{84}{126}=\dfrac{42}{63}$ and stopping. Why it is wrong: $42$ and $63$ still share the factor $21$. Right: divide by the HCF, $42$, to get $\dfrac{2}{3}$.
+- **Including primes that are not shared.** **Incorrect** $\text{HCF}(48,72,120)=2^3\cdot3\cdot5=120$. **Why?** The prime $5$ is not in $48$ or $72$. **Correction** $2^3\cdot3=24$.
+- **Taking the largest powers.** **Incorrect** $\text{HCF}(84,126)=2^2\cdot3^2\cdot7=252$. **Why?** $252$ is bigger than $84$, so it cannot be a factor of $84$. **Correction** Take the smallest powers, giving $42$.
+- **Thinking two composite numbers cannot be coprime.** **Incorrect** "$8$ and $15$ are both composite, so they are not coprime." **Why?** $\text{HCF}(8,15)=1$. **Correction** $8$ and $15$ are coprime.
+- **Not simplifying all the way.** **Incorrect** $\dfrac{84}{126}=\dfrac{42}{63}$ and stopping. **Why?** $42$ and $63$ still share the factor $21$. **Correction** Divide by the HCF, $42$, to get $\dfrac{2}{3}$.
 :::
 
 ## Key terms
@@ -193,7 +193,7 @@ Back to Ms Lan's gifts: the greatest number of packs is $\text{HCF}(18,24)=6$. W
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which numbers appear in both lists of divisors?
 
 :::exercise
 Find $\text{CF}(12,18)$ by listing factors, then give $\text{HCF}(12,18)$.

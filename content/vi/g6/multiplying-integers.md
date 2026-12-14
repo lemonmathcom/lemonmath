@@ -240,10 +240,10 @@ Vậy sau đợt bán hàng, cửa hàng lãi $100$ nghìn đồng.
 :::
 
 :::warning Những chỗ hay nhầm
-- **Âm nhân âm vẫn ra âm.** Sai: $(-7)\cdot(-8)=-56$. Vì sao sai: hai thừa số cùng dấu thì tích dương. Đúng: $(-7)\cdot(-8)=56$.
-- **Lẫn quy tắc dấu của phép nhân sang phép cộng.** Sai: $(-7)+(-8)=15$ "vì âm với âm ra dương". Vì sao sai: quy tắc "cùng dấu thì dương" chỉ dành cho phép nhân và phép chia. Đúng: $(-7)+(-8)=-15$.
-- **Quên các ước âm.** Sai: "Các ước của $6$ là $1$; $2$; $3$; $6$." Vì sao sai: trong tập hợp số nguyên, số đối của mỗi ước cũng là ước. Đúng: các ước của $6$ là $\pm1$; $\pm2$; $\pm3$; $\pm6$.
-- **Cho rằng $0$ là ước.** Sai: "$0$ là ước của $5$." Vì sao sai: không có phép chia cho $0$. Đúng: $0$ là bội của mọi số nguyên khác $0$, nhưng không là ước của số nào.
+- **Âm nhân âm vẫn ra âm.** **Dòng sai** $(-7)\cdot(-8)=-56$. **Vì sao?** Hai thừa số cùng dấu thì tích dương. **Sửa lại** $(-7)\cdot(-8)=56$.
+- **Lẫn quy tắc dấu của phép nhân sang phép cộng.** **Dòng sai** $(-7)+(-8)=15$ "vì âm với âm ra dương". **Vì sao?** Quy tắc "cùng dấu thì dương" chỉ dành cho phép nhân và phép chia. **Sửa lại** $(-7)+(-8)=-15$.
+- **Quên các ước âm.** **Dòng sai** "Các ước của $6$ là $1$; $2$; $3$; $6$." **Vì sao?** Trong tập hợp số nguyên, số đối của mỗi ước cũng là ước. **Sửa lại** Các ước của $6$ là $\pm1$; $\pm2$; $\pm3$; $\pm6$.
+- **Cho rằng $0$ là ước.** **Dòng sai** "$0$ là ước của $5$." **Vì sao?** Không có phép chia cho $0$. **Sửa lại** $0$ là bội của mọi số nguyên khác $0$, nhưng không là ước của số nào.
 :::
 
 ## Thuật ngữ
@@ -274,7 +274,7 @@ Giờ thì đêm mùa đông ở đầu bài không còn gì bí ẩn: $4$ giờ
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Hai thừa số đầu tiên cùng dấu hay trái dấu?
 
 :::exercise
 Tính:

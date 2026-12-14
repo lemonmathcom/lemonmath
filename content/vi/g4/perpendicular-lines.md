@@ -181,9 +181,9 @@ Vậy vạch giữa sân dài $20$ m, mỗi nửa sân có chu vi $70$ m.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Chỉ nhìn bằng mắt.** Sai: "Hai đường này trông như vuông góc, nên chúng vuông góc." Vì sao sai: góc $88^\circ$ trông gần giống góc vuông nhưng không phải góc vuông. Đúng: dùng ê ke kiểm tra.
-- **Cho rằng không thấy cắt nhau là song song.** Sai: "Hai đoạn thẳng trên hình không cắt nhau nên song song." Vì sao sai: hai đường thẳng nghiêng khác nhau sẽ gặp nhau ở chỗ xa hơn khi kéo dài. Đúng: hai đường thẳng song song khi kéo dài mãi vẫn không gặp nhau, ví dụ cùng vuông góc với một đường thẳng thứ ba.
-- **Nghĩ rằng vuông góc phải nằm ngang và thẳng đứng.** Sai: "Hai đường nghiêng thì không vuông góc." Vì sao sai: vuông góc nói về góc giữa hai đường, không phụ thuộc cách đặt hình. Đúng: kiểm tra góc bằng ê ke, dù hình đặt thế nào.
+- **Chỉ nhìn bằng mắt.** **Dòng sai** "Hai đường này trông như vuông góc, nên chúng vuông góc." **Vì sao?** Góc $88^\circ$ trông gần giống góc vuông nhưng không phải góc vuông. **Sửa lại** Dùng ê ke kiểm tra.
+- **Cho rằng không thấy cắt nhau là song song.** **Dòng sai** "Hai đoạn thẳng trên hình không cắt nhau nên song song." **Vì sao?** Hai đường thẳng nghiêng khác nhau sẽ gặp nhau ở chỗ xa hơn khi kéo dài. **Sửa lại** Hai đường thẳng song song khi kéo dài mãi vẫn không gặp nhau, ví dụ cùng vuông góc với một đường thẳng thứ ba.
+- **Nghĩ rằng vuông góc phải nằm ngang và thẳng đứng.** **Dòng sai** "Hai đường nghiêng thì không vuông góc." **Vì sao?** Vuông góc nói về góc giữa hai đường, không phụ thuộc cách đặt hình. **Sửa lại** Kiểm tra góc bằng ê ke, dù hình đặt thế nào.
 :::
 
 ## Thuật ngữ
@@ -211,7 +211,7 @@ Vậy vạch giữa sân dài $20$ m, mỗi nửa sân có chu vi $70$ m.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Ở mỗi đỉnh hình chữ nhật, hai cạnh gặp nhau tạo góc gì?
 
 :::exercise
 Cho hình chữ nhật $MNPQ$. Kể tên các cặp cạnh vuông góc với nhau.

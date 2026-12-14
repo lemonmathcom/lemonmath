@@ -122,9 +122,9 @@ So $14\,750$ kg of rice are left.
 :::
 
 :::warning Mistakes to watch out for
-- **Columns not lined up.** Wrong: writing $9\,365$ out of line with $25\,480$. Why it is wrong: you add digits from different places. Right: ones under ones, tens under tens, and so on.
-- **Forgetting a zero in the quotient.** Wrong: $36\,054\div6=609$. Why it is wrong: when you bring down $0$ and $5$ and cannot divide yet, you must write $0$ in the quotient. Right: $36\,054\div6=6\,009$.
-- **Forgetting to regroup.** Wrong: $8+5=13$ and writing $13$ in one place. Why it is wrong: each place holds only one digit. Right: write $3$ and regroup $1$ to the next place.
+- **Columns not lined up.** **Incorrect** writing $9\,365$ out of line with $25\,480$. **Why?** You add digits from different places. **Correction** Ones under ones, tens under tens, and so on.
+- **Forgetting a zero in the quotient.** **Incorrect** $36\,054\div6=609$. **Why?** When you bring down $0$ and $5$ and cannot divide yet, you must write $0$ in the quotient. **Correction** $36\,054\div6=6\,009$.
+- **Forgetting to regroup.** **Incorrect** $8+5=13$ and writing $13$ in one place. **Why?** Each place holds only one digit. **Correction** Write $3$ and regroup $1$ to the next place.
 Many pupils slip here, especially in division. Set the work out neatly and read each step back, and these slips will fade.
 :::
 
@@ -154,7 +154,7 @@ So to find how many exercise books the shop sold in the two months, we write the
 
 ## Practice
 
-Each exercise comes with the idea you need and a hint to get started. Try it yourself first, open the hint if you are stuck, and look at the solution last.
+**A question to start with.** What do you carry from the ones into the tens?
 
 :::exercise
 Work out $46\,285+27\,639$.

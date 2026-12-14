@@ -116,9 +116,9 @@ Vậy chu vi là $78{,}5$ cm và diện tích khoảng $490{,}63\ \text{cm}^2$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhập sai số rồi tin kết quả.** Sai: nhập $4{,}75$ thành $475$ rồi được $64\,125\,000$ đồng. Vì sao sai: ước lượng $5\times130\,000=650\,000$ cho thấy kết quả quá lớn. Đúng: $641\,250$ đồng.
-- **Chép nguyên kết quả chưa làm tròn.** Sai: $17:6=2{,}8333333$ khi đề yêu cầu làm tròn đến hàng phần trăm. Vì sao sai: đề yêu cầu số có hai chữ số thập phân. Đúng: $2{,}83$.
-- **Chia ngược thứ tự.** Sai: tỉ số phần trăm của $189$ và $450$ là $450:189\times100\approx238\%$. Vì sao sai: học sinh nữ chỉ là một phần của cả trường, nên tỉ số phải bé hơn $100\%$. Đúng: $189:450\times100=42\%$.
+- **Nhập sai số rồi tin kết quả.** **Dòng sai** nhập $4{,}75$ thành $475$ rồi được $64\,125\,000$ đồng. **Vì sao?** Ước lượng $5\times130\,000=650\,000$ cho thấy kết quả quá lớn. **Sửa lại** $641\,250$ đồng.
+- **Chép nguyên kết quả chưa làm tròn.** **Dòng sai** $17:6=2{,}8333333$ khi đề yêu cầu làm tròn đến hàng phần trăm. **Vì sao?** Đề yêu cầu số có hai chữ số thập phân. **Sửa lại** $2{,}83$.
+- **Chia ngược thứ tự.** **Dòng sai** tỉ số phần trăm của $189$ và $450$ là $450:189\times100\approx238\%$. **Vì sao?** Học sinh nữ chỉ là một phần của cả trường, nên tỉ số phải bé hơn $100\%$. **Sửa lại** $189:450\times100=42\%$.
 :::
 
 ## Thuật ngữ
@@ -145,7 +145,7 @@ Vậy chu vi là $78{,}5$ cm và diện tích khoảng $490{,}63\ \text{cm}^2$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trước khi bấm máy, em ước lượng kết quả khoảng bao nhiêu?
 
 :::exercise
 Dùng máy tính để tính: a) $25{,}6\times4{,}5$; b) $3456{,}78+1234{,}56$; c) $9000-2718{,}45$; d) $78{,}4:1{,}6$.

@@ -7,13 +7,15 @@ order: 6
 date: 2026-12-13
 ---
 
-Play is a way of learning children never tire of. Siegler and Ramani (2008) found that just four 15-minute sessions of a number board game clearly improved preschoolers' understanding of numbers. Berkowitz and colleagues (2015) found that short maths puzzles solved with parents at home gave first graders almost three extra months of maths learning.
+Your child’s coin is on square 7. They roll a 4. “Where do you think you’ll land?” Let them move the coin, saying “Eight, nine, ten, eleven.” If they count square 7 as the first move, try a single step. Where does one step from 7 take you?
 
-Here are 12 games that cost next to nothing. Each shows a suitable age and what your child practises.
+Choose from these 12 games to suit your child’s age and interests. If guessing sounds more fun than moving a counter, start with the hidden beans.
 
 ## Ages 5–7
 
 **1. Home-made number track** *(counting on, comparing numbers)*. Draw a track of 30 squares numbered 1 to 30. Each player uses a coin as a counter, rolls a dice and moves, saying each number out loud: "12, 13, 14". First to the end wins. A track where numbers run in a line helps children "see" that bigger numbers are further along.
+
+Siegler and Ramani (2008) studied a number track with preschool children from low-income families. The 30-square track here is a home variation. Berkowitz and colleagues (2015) studied a different activity, reading maths stories in an app with children in Grade 1.
 
 **2. Hidden beans** *(number bonds)*. Take 5 to 10 beans and hide some under your hand. Your child looks at the beans left over to work out how many are hidden. This is the Grade 1 lesson [Number bonds](lesson:number-bonds).
 
@@ -44,9 +46,9 @@ Here are 12 games that cost next to nothing. Each shows a suitable age and what 
 ## Keeping it fun
 
 - **Keep it short and stop while your child still wants more.** 10 to 15 minutes is plenty.
-- **Let them win sometimes.** Always losing is discouraging; always winning is boring.
+- **Swap roles.** Let your child ask the questions or make up a rule for the next round.
 - **Praise the thinking, not just the result:** "You guessed the middle. Clever!"
-- **Don't turn the game into a test.** If your child makes a mistake, keep playing; they'll fix it next round.
+- **If a move goes wrong**, replay that one turn and count the steps together.
 
 ## Sources
 

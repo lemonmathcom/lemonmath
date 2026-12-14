@@ -197,10 +197,10 @@ Vậy a) $\mathrm{pH}\approx4{,}52$; b) gấp $100$ lần.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Lôgarit của một tổng.** Sai: $\log_2(4+4)=\log_24+\log_24=4$. Lí do sai: quy tắc chỉ có cho tích; $\log_a(M+N)$ không tách được. Đúng: $\log_2(4+4)=\log_28=3$.
-- **Lôgarit của thương và thương của lôgarit.** Sai: $\dfrac{\log_28}{\log_24}=\log_2\dfrac84=1$. Lí do sai: $\log_a\dfrac MN=\log_aM-\log_aN$, không phải $\dfrac{\log_aM}{\log_aN}$. Đúng: $\dfrac{\log_28}{\log_24}=\dfrac32$, còn $\log_2\dfrac84=1$.
-- **Bỏ qua điều kiện của đối số.** Sai: $\log_2(-4)=-2$ vì $2^{-2}=\dfrac14$. Lí do sai: $2^{-2}=\dfrac14$, không phải $-4$; $a^{\alpha}$ luôn dương nên không có lôgarit của số âm. Đúng: $\log_2(-4)$ không có nghĩa.
-- **Cơ số không hợp lệ.** Sai: $\log_1 5=5$. Lí do sai: $1^{\alpha}=1\neq5$ với mọi $\alpha$. Đúng: cơ số phải thoả $a>0$, $a\neq1$.
+- **Lôgarit của một tổng.** **Dòng sai** $\log_2(4+4)=\log_24+\log_24=4$. **Vì sao?** Quy tắc chỉ có cho tích; $\log_a(M+N)$ không tách được. **Sửa lại** $\log_2(4+4)=\log_28=3$.
+- **Lôgarit của thương và thương của lôgarit.** **Dòng sai** $\dfrac{\log_28}{\log_24}=\log_2\dfrac84=1$. **Vì sao?** $\log_a\dfrac MN=\log_aM-\log_aN$, không phải $\dfrac{\log_aM}{\log_aN}$. **Sửa lại** $\dfrac{\log_28}{\log_24}=\dfrac32$, còn $\log_2\dfrac84=1$.
+- **Bỏ qua điều kiện của đối số.** **Dòng sai** $\log_2(-4)=-2$ vì $2^{-2}=\dfrac14$. **Vì sao?** $2^{-2}=\dfrac14$, không phải $-4$; $a^{\alpha}$ luôn dương nên không có lôgarit của số âm. **Sửa lại** $\log_2(-4)$ không có nghĩa.
+- **Cơ số không hợp lệ.** **Dòng sai** $\log_1 5=5$. **Vì sao?** $1^{\alpha}=1\neq5$ với mọi $\alpha$. **Sửa lại** Cơ số phải thoả $a>0$, $a\neq1$.
 :::
 
 Đến lượt bạn. Gõ đáp án vào ô rồi bấm **Kiểm tra**. Trang chấm theo giá trị, nên mọi cách viết bằng nhau đều được tính là đúng; bấm **Bàn phím toán** nếu muốn gõ phân số, luỹ thừa như viết trên giấy.
@@ -249,7 +249,7 @@ vì $6^2=36$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Cơ số phải nâng lên lũy thừa nào để được số trong dấu lôgarit?
 
 :::exercise
 Tính:

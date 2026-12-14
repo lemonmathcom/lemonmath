@@ -114,9 +114,9 @@ Nhiều máy tính cầm tay có chương trình giải hệ hai phương trình
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên nhân vế phải.** Sai: nhân $2x+3y=8$ với $2$ được $4x+6y=8$. Lí do sai: phải nhân cả hai vế, kể cả vế phải. Đúng: $4x+6y=16$.
-- **Trừ sai dấu.** Sai: $(5x-2y)-(3x+2y)=2x$. Lí do sai: $-2y-2y=-4y$, hai số hạng này không triệt tiêu nhau. Đúng: $2x-4y$; khi hệ số đối nhau thì nên **cộng**.
-- **Kết luận sai khi gặp $0x=1$.** Sai: "$0x=1$ nên $x=0$". Lí do sai: $0\cdot0=0\neq1$. Đúng: phương trình $0x=1$ vô nghiệm, nên hệ vô nghiệm.
+- **Quên nhân vế phải.** **Dòng sai** nhân $2x+3y=8$ với $2$ được $4x+6y=8$. **Vì sao?** Phải nhân cả hai vế, kể cả vế phải. **Sửa lại** $4x+6y=16$.
+- **Trừ sai dấu.** **Dòng sai** $(5x-2y)-(3x+2y)=2x$. **Vì sao?** $-2y-2y=-4y$, hai số hạng này không triệt tiêu nhau. **Sửa lại** $2x-4y$; khi hệ số đối nhau thì nên **cộng**.
+- **Kết luận sai khi gặp $0x=1$.** **Dòng sai** "$0x=1$ nên $x=0$". **Vì sao?** $0\cdot0=0\neq1$. **Sửa lại** Phương trình $0x=1$ vô nghiệm, nên hệ vô nghiệm.
 :::
 
 ## Thuật ngữ
@@ -142,7 +142,7 @@ Quay lại căng tin: chỉ cần làm một ẩn biến mất là ta tìm đư�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn cứ tự làm trước, vướng ở đâu thì xem gợi ý, rồi mới mở lời giải để đối chiếu. Sai một lần cũng không sao, vì chỗ sai thường chính là chỗ giúp ta nhớ lâu.
+**Gợi ý cho bài đầu.** Phương trình đầu đã biểu diễn ẩn nào theo ẩn còn lại?
 
 :::exercise
 Giải hệ $\begin{cases} x=2y\\ x+y=9 \end{cases}$ bằng phương pháp thế.

@@ -10,7 +10,7 @@ minutes: 15
 - Thử lại kết quả và giải bài toán có lời văn dạng "tìm số nhóm" hoặc "tìm số ban đầu".
 :::
 
-Mỗi hộp có $6$ cây bút. Cô giáo có một số hộp như vậy, tất cả có $24$ cây bút. Hỏi cô giáo có bao nhiêu hộp bút?
+Mỗi hộp có $6$ cây bút. Cô giáo có một số hộp như vậy, tất cả có $24$ cây bút. Cô giáo có bao nhiêu hộp bút?
 
 Em chưa biết cô giáo có bao nhiêu hộp, nên ta để một ô trống và viết $6\times\square=24$. Làm sao tìm được số trong ô trống mà không phải đoán mò? Khi đã biết cách, em sẽ tìm được nó thật chắc chắn, rồi thử lại để yên tâm.
 
@@ -102,8 +102,8 @@ Vậy xếp được $5$ hàng.
 
 :::warning Những lỗi em hay gặp
 - **Nhân thay vì chia khi tìm thừa số.** Thấy dấu nhân là nhiều bạn nhân luôn. Sai: $\square\times7=35$ nên $\square=35\times7=245$. Vì sao sai: $245\times7$ lớn hơn $35$ rất nhiều. Đúng: $\square=35:7=5$.
-- **Chia thay vì nhân khi tìm số bị chia.** Sai: $\square:4=9$ nên $\square=9:4$. Vì sao sai: $9$ không chia hết cho $4$, và $9:4$ cũng không phải số cần tìm. Đúng: $\square=9\times4=36$.
-- **Nhân khi tìm số chia.** Sai: $42:\square=6$ nên $\square=42\times6$. Vì sao sai: $42:252$ không bằng $6$. Đúng: $\square=42:6=7$.
+- **Chia thay vì nhân khi tìm số bị chia.** **Dòng sai** $\square:4=9$ nên $\square=9:4$. **Vì sao?** $9$ không chia hết cho $4$, và $9:4$ cũng không phải số cần tìm. **Sửa lại** $\square=9\times4=36$.
+- **Nhân khi tìm số chia.** **Dòng sai** $42:\square=6$ nên $\square=42\times6$. **Vì sao?** $42:252$ không bằng $6$. **Sửa lại** $\square=42:6=7$.
 Cách tự cứu mình là thử lại: đặt kết quả vào ô trống rồi xem phép tính có đúng không.
 :::
 
@@ -131,7 +131,7 @@ Câu hỏi đầu bài là cô giáo có bao nhiêu hộp bút. Giờ em đã bi
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, chưa ra thì xem gợi ý, và chỉ bấm xem lời giải sau cùng. Sai vài lần cũng không sao, vì làm sai rồi sửa là lúc em nhớ lâu nhất.
+**Gợi ý cho bài đầu.** Trong phép nhân đầu tiên, ô trống đứng ở vị trí nào?
 
 :::exercise
 Tìm $\square$:

@@ -227,10 +227,10 @@ So the cabin is at height $7$ m when $\theta=\dfrac\pi3$ and at height $22$ m (t
 :::
 
 :::warning Common mistakes
-- **Mixing degrees and radians.** Wrong: finding an arc length with $l=R\alpha$ using $\alpha=72^\circ$ and $R=5$ to get $l=360$. Why it is wrong: the formula holds only when $\alpha$ is in radians. Right: convert $72^\circ=\dfrac{2\pi}5$ and then $l=5\cdot\dfrac{2\pi}5=2\pi$.
-- **Forgetting the quadrant when taking a root.** Wrong: $\sin^2\alpha=\dfrac{16}{25}$, so $\sin\alpha=\dfrac45$ for every $\alpha$. Why it is wrong: there are two values $\pm\dfrac45$. Right: use the quadrant to choose the sign.
-- **Getting $\cos(\pi-\alpha)$ wrong.** Wrong: $\cos(\pi-\alpha)=\cos\alpha$. Why it is wrong: the representing points are symmetric in $Oy$, so the $x$-coordinate changes sign. Right: $\cos(\pi-\alpha)=-\cos\alpha$.
-- **Treating $\tan$ as defined for every angle.** Wrong: $\tan\dfrac\pi2=\dfrac{1}{0}$ or equal to $1$. Why it is wrong: $\cos\dfrac\pi2=0$. Right: $\tan\dfrac\pi2$ is undefined.
+- **Mixing degrees and radians.** **Incorrect** finding an arc length with $l=R\alpha$ using $\alpha=72^\circ$ and $R=5$ to get $l=360$. **Why?** The formula holds only when $\alpha$ is in radians. **Correction** Convert $72^\circ=\dfrac{2\pi}5$ and then $l=5\cdot\dfrac{2\pi}5=2\pi$.
+- **Forgetting the quadrant when taking a root.** **Incorrect** $\sin^2\alpha=\dfrac{16}{25}$, so $\sin\alpha=\dfrac45$ for every $\alpha$. **Why?** There are two values $\pm\dfrac45$. **Correction** Use the quadrant to choose the sign.
+- **Getting $\cos(\pi-\alpha)$ wrong.** **Incorrect** $\cos(\pi-\alpha)=\cos\alpha$. **Why?** The representing points are symmetric in $Oy$, so the $x$-coordinate changes sign. **Correction** $\cos(\pi-\alpha)=-\cos\alpha$.
+- **Treating $\tan$ as defined for every angle.** **Incorrect** $\tan\dfrac\pi2=\dfrac{1}{0}$ or equal to $1$. **Why?** $\cos\dfrac\pi2=0$. **Correction** $\tan\dfrac\pi2$ is undefined.
 :::
 
 **Connections.** This lesson builds on the trigonometric ratios of acute angles from grade 10 and extends them to every angle. It prepares for the trigonometric formulae (addition, double angle), trigonometric functions and trigonometric equations in later lessons, and for problems about periodic motion such as the Ferris wheel or the pendulum.
@@ -262,7 +262,7 @@ So the cabin is at height $7$ m when $\theta=\dfrac\pi3$ and at height $22$ m (t
 
 ## Practice
 
-Each exercise comes with what you need and hints; open the solution after trying.
+**A question to start with.** How many radians make a straight angle?
 
 :::exercise
 Convert the following angles to radians: $150^\circ$, $-60^\circ$. Convert to degrees: $\dfrac{5\pi}4$, $\dfrac{7\pi}{18}$.

@@ -226,9 +226,9 @@ Vậy $\widehat{mOn}=90^\circ$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Lẫn đối đỉnh với kề bù.** Sai: "$\widehat{AOC}+\widehat{BOD}=180^\circ$ vì chúng đối đỉnh". Lí do sai: hai góc đối đỉnh thì bằng nhau, tổng $180^\circ$ là của hai góc kề bù. Đúng: $\widehat{AOC}=\widehat{BOD}$ và $\widehat{AOC}+\widehat{AOD}=180^\circ$.
-- **Cho rằng hai góc bù nhau thì kề bù.** Sai: "$100^\circ$ và $80^\circ$ bù nhau nên kề bù". Lí do sai: kề bù cần hai góc có chung đỉnh và chung một cạnh. Đúng: bù nhau chỉ nói về tổng.
-- **Bỏ điều kiện "nằm giữa".** Sai: "$\widehat{xOz}=\widehat{zOy}$ nên $Oz$ là tia phân giác của $\widehat{xOy}$". Lí do sai: tia đối của tia phân giác cũng tạo với $Ox$, $Oy$ hai góc bằng nhau (cùng bằng $140^\circ$ khi $\widehat{xOy}=80^\circ$) nhưng không nằm giữa hai cạnh. Đúng: cần cả hai điều kiện.
+- **Lẫn đối đỉnh với kề bù.** **Dòng sai** "$\widehat{AOC}+\widehat{BOD}=180^\circ$ vì chúng đối đỉnh". **Vì sao?** Hai góc đối đỉnh thì bằng nhau, tổng $180^\circ$ là của hai góc kề bù. **Sửa lại** $\widehat{AOC}=\widehat{BOD}$ và $\widehat{AOC}+\widehat{AOD}=180^\circ$.
+- **Cho rằng hai góc bù nhau thì kề bù.** **Dòng sai** "$100^\circ$ và $80^\circ$ bù nhau nên kề bù". **Vì sao?** Kề bù cần hai góc có chung đỉnh và chung một cạnh. **Sửa lại** Bù nhau chỉ nói về tổng.
+- **Bỏ điều kiện "nằm giữa".** **Dòng sai** "$\widehat{xOz}=\widehat{zOy}$ nên $Oz$ là tia phân giác của $\widehat{xOy}$". **Vì sao?** Tia đối của tia phân giác cũng tạo với $Ox$, $Oy$ hai góc bằng nhau (cùng bằng $140^\circ$ khi $\widehat{xOy}=80^\circ$) nhưng không nằm giữa hai cạnh. **Sửa lại** Cần cả hai điều kiện.
 :::
 
 **Kết nối.** Bài này dựa vào góc và tia đối mà bạn đã học ở lớp 6, và cho bạn hai công cụ tính góc: kề bù cho tổng $180^\circ$, đối đỉnh cho hai góc bằng nhau. Bài sau, các cặp góc tạo bởi một đường thẳng cắt hai đường thẳng sẽ cho ta nhận biết hai đường thẳng song song. Trở lại chiếc kéo: góc giữa hai tay cầm là $40^\circ$, hai góc còn lại là $140^\circ$.
@@ -258,7 +258,7 @@ Vậy $\widehat{mOn}=90^\circ$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Những tia nào là hai tia đối nhau?
 
 :::exercise
 Hai đường thẳng $xx'$ và $yy'$ cắt nhau tại $O$. Hãy kể tên:

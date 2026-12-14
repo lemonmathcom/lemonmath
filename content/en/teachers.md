@@ -7,11 +7,13 @@ lead: Build a test around what you are teaching, run it in class or set it as ho
 
 ## Run a test live for the whole class
 
-The test builder above has a button, **Run it live for the class**. Choose lessons, tick the questions (or let the computer pick at random by the number of questions for each part: multiple choice, true/false, short answer), then press it. Marks follow the graduation exam and are scaled to 10. The screen switches to a view for the projector showing an address, a QR code and a 6-digit class code.
+Select lessons in the test builder above. Tick individual questions or set a count for each part and let the builder pick at random. The three parts are multiple choice, true or false and short answer.
+
+Press **Run it live for the class**. The projector view shows a web address, a QR code and a 6-digit class code. Marking follows the graduation exam rules, with scores scaled to 10.
 
 1. Before opening the class, choose the number of versions and whether to shuffle questions within each section and options A, B, C, D. Each student gets a version automatically.
 2. Students open the link or scan the QR code and enter the class code and their name. Each name appears on the projector as the student joins.
-3. Set the time and press **Start**. The board keeps the QR code and link visible. Students who leave can use the same browser to resume with their saved version and answers.
+3. Set a time limit and press **Start**. The board maintains the QR code and link. Disconnected students can resume using the same browser and saved version.
 4. When time runs out, or when you press **End**, the projector shows each student’s score, the class mean and the most missed questions. Click a question number to show the question and what the class chose.
 5. On the phone, each student gets a score, feedback from Lemon and an explanation of every question.
 

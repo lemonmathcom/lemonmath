@@ -3,13 +3,13 @@ title: Why learn maths with printed sheets?
 description: Why print a maths worksheet, how it can reduce distractions when your child asks to use a device for homework, and when to open Lemonmath to check solutions.
 ---
 
-Every Lemonmath lesson has an A4 **self-study sheet**. When the session is mainly for reading questions, sketching and working out problems, print the sheet so your child can work through it with pen and paper. Open Lemonmath when it is time to check the worked solutions.
+If today’s task involves a diagram or a written solution, print the A4 **self-study sheet** in the lesson. Let your child work on paper and circle any step they want to discuss. Start there when you sit down together.
 
 ## How a maths lesson can turn into time on another site
 
 Your child may ask for a phone or computer because they genuinely need to open a Lemonmath lesson. Once the device is open, a message, a suggested video or an open game tab can draw them away. Sometimes a child may also use “I need Lemonmath for maths” as a reason to get the device, then switch to content outside what you agreed. The maths page can stay open in a tab the whole time, so seeing it on screen tells you little about how long your child worked on the exercises.
 
-A tricky question can be the easiest moment to drift away. Imagine your child is trying to add a line to a geometry diagram and switches over to check a message. When they come back, they have to remember which facts they used and what they were trying to prove. Even a short interruption can break their train of thought at the step that needs the most patience.
+Why do interruptions hurt focus? A tricky question can be the easiest moment to drift away. Imagine your child is trying to add a line to a geometry diagram and switches over to check a message. When they come back, they have to remember which facts they used and what they were trying to prove. Even a short interruption can break their train of thought at the step that needs the most patience.
 
 ## How working on paper helps
 
@@ -21,9 +21,9 @@ Before study time, agree which exercises your child will do on paper and when th
 
 **1. Recalling beats re-reading.** In a well-known experiment (Roediger and Karpicke, 2006), one group of students re-read a text while another read it once and then wrote down what they remembered. After 5 minutes the re-reading group remembered slightly more (81% against 75%). But after one week the recall group kept 56%, while the re-reading group was down to 42%. The self-study sheet asks you to work **without looking at the solutions**: that is recall.
 
-**2. Spaced practice makes it last.** A synthesis of 317 experiments (Cepeda and colleagues, 2006) found that spreading review over several sessions beats cramming it into one, and the longer you want to remember, the longer the gaps should be. That is why every sheet ends with **redo after 1 day, 3 days, 7 days**.
+Why is spacing out revision effective? **2. Spaced practice makes it last.** A synthesis of 317 experiments (Cepeda and colleagues, 2006) found that spreading review over several sessions beats cramming it into one, and the longer you want to remember, the longer the gaps should be. That is why every sheet ends with **redo after 1 day, 3 days, 7 days**.
 
-**3. Reading on paper has a small edge.** A meta-analysis of 54 studies with more than 171,000 readers (Delgado and colleagues, 2018) found slightly better comprehension on paper than on screens. The difference was clearer for informational texts (like lessons) and when reading time was limited.
+Does screen reading affect comprehension? **3. Reading on paper has a small edge.** A meta-analysis of 54 studies with more than 171,000 readers (Delgado and colleagues, 2018) found slightly better comprehension on paper than on screens. The difference was clearer for informational texts (like lessons) and when reading time was limited.
 
 ## An honest note
 

@@ -156,10 +156,10 @@ Vậy chọn $M$ cách $H$ là $2{,}25$ km (cách $A$ là $5{,}75$ km); chi phí
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên điều kiện của ẩn.** Sai: hộp làm từ tấm bìa $60$ cm, cắt hình vuông cạnh $x$, giải $V'(x)=0$ được $x=10$ và $x=30$ rồi lấy cả hai. Lí do sai: phải có $0<x<30$ để hộp tồn tại. Đúng: chỉ lấy $x=10$.
-- **Tìm được điểm tới hạn nhưng không kiểm tra đó là lớn nhất hay nhỏ nhất.** Sai: "$S'(4)=0$ nên $S(4)$ là lớn nhất". Lí do sai: $S'$ đổi dấu từ $-$ sang $+$ tại $4$. Đúng: $S(4)$ là nhỏ nhất.
-- **Bỏ qua đầu mút trong bài toán trên một đoạn.** Sai: kết luận lợi nhuận lớn nhất mà không tính $P(0)$, $P(15)$. Lí do sai: giá trị lớn nhất có thể ở đầu mút. Đúng: so sánh cả ba giá trị.
-- **Trả lời thiếu đơn vị hoặc sai đại lượng.** Sai: "đáp số là $x=10$" khi đề hỏi số sản phẩm và $x$ tính theo trăm. Lí do sai: $x=10$ là $10$ trăm. Đúng: $1000$ sản phẩm, lợi nhuận $900$ triệu đồng.
+- **Quên điều kiện của ẩn.** **Dòng sai** hộp làm từ tấm bìa $60$ cm, cắt hình vuông cạnh $x$, giải $V'(x)=0$ được $x=10$ và $x=30$ rồi lấy cả hai. **Vì sao?** Phải có $0<x<30$ để hộp tồn tại. **Sửa lại** Chỉ lấy $x=10$.
+- **Tìm được điểm tới hạn nhưng không kiểm tra đó là lớn nhất hay nhỏ nhất.** **Dòng sai** "$S'(4)=0$ nên $S(4)$ là lớn nhất". **Vì sao?** $S'$ đổi dấu từ $-$ sang $+$ tại $4$. **Sửa lại** $S(4)$ là nhỏ nhất.
+- **Bỏ qua đầu mút trong bài toán trên một đoạn.** **Dòng sai** kết luận lợi nhuận lớn nhất mà không tính $P(0)$, $P(15)$. **Vì sao?** Giá trị lớn nhất có thể ở đầu mút. **Sửa lại** So sánh cả ba giá trị.
+- **Trả lời thiếu đơn vị hoặc sai đại lượng.** **Dòng sai** "đáp số là $x=10$" khi đề hỏi số sản phẩm và $x$ tính theo trăm. **Vì sao?** $x=10$ là $10$ trăm. **Sửa lại** $1000$ sản phẩm, lợi nhuận $900$ triệu đồng.
 :::
 
 ## Thuật ngữ
@@ -187,7 +187,7 @@ Quay lại câu hỏi đầu bài: chiếc thùng nào tốn ít tôn nhất? Ta
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải. Vướng ở đâu, cứ quay lại bốn bước ở trên.
+**Gợi ý cho bài đầu.** Đại lượng nào thu được khi lấy đạo hàm theo thời gian?
 
 :::exercise
 Một vật chuyển động trên đường thẳng với quãng đường $s(t)=t^3-6t^2+9t$ (mét) sau $t$ giây. Tìm các thời điểm vận tốc bằng $0$, và tính gia tốc tại các thời điểm đó.

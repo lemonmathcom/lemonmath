@@ -143,10 +143,10 @@ Vậy sau $12$ tháng có $570\,000$ đồng, và sau ít nhất $17$ tháng th�
 **Kết nối.** Cấp số cộng là dãy số cho bằng hệ thức truy hồi $u_{n+1}=u_n+d$ ở bài trước, và nó có cả công thức tổng quát lẫn công thức tổng. Nó là phiên bản rời rạc của hàm số bậc nhất: $u_n=dn+(u_1-d)$ có đồ thị là các điểm nằm trên một đường thẳng, với hệ số góc $d$. Bài sau, ta thay phép cộng một số không đổi bằng phép nhân với một số không đổi để có cấp số nhân.
 
 :::warning Những sai lầm thường gặp
-- **Nhầm $n-1$ thành $n$ trong công thức số hạng tổng quát.** Sai: $u_n=u_1+nd$. Vì sao sai: với $n=1$ công thức cho $u_1+d$ chứ không phải $u_1$. Đúng: $u_n=u_1+(n-1)d$.
-- **Chỉ kiểm tra hai số hạng đầu rồi kết luận là cấp số cộng.** Sai: dãy $1, 3, 5, 8$ là cấp số cộng vì $3-1=5-3=2$. Vì sao sai: hiệu tiếp theo là $8-5=3\ne2$. Đúng: phải kiểm tra $u_{k+1}-u_k$ bằng nhau với mọi $k$.
-- **Quên cộng $1$ khi đếm số số hạng.** Sai: các số $3, 6, \dots, 99$ có $\dfrac{99-3}{3}=32$ số. Vì sao sai: cách tính này bỏ sót một số hạng. Đúng: $\dfrac{99-3}{3}+1=33$ số.
-- **Quên chia $2$ trong công thức tổng.** Sai: $S_n=n(u_1+u_n)$. Vì sao sai: với $1+2+3+4$, công thức cho $4\cdot5=20$ còn tổng thật là $10$. Đúng: $S_n=\dfrac{n(u_1+u_n)}{2}$.
+- **Nhầm $n-1$ thành $n$ trong công thức số hạng tổng quát.** **Dòng sai** $u_n=u_1+nd$. **Vì sao?** Với $n=1$ công thức cho $u_1+d$ chứ không phải $u_1$. **Sửa lại** $u_n=u_1+(n-1)d$.
+- **Chỉ kiểm tra hai số hạng đầu rồi kết luận là cấp số cộng.** **Dòng sai** dãy $1, 3, 5, 8$ là cấp số cộng vì $3-1=5-3=2$. **Vì sao?** Hiệu tiếp theo là $8-5=3\ne2$. **Sửa lại** Phải kiểm tra $u_{k+1}-u_k$ bằng nhau với mọi $k$.
+- **Quên cộng $1$ khi đếm số số hạng.** **Dòng sai** các số $3, 6, \dots, 99$ có $\dfrac{99-3}{3}=32$ số. **Vì sao?** Cách tính này bỏ sót một số hạng. **Sửa lại** $\dfrac{99-3}{3}+1=33$ số.
+- **Quên chia $2$ trong công thức tổng.** **Dòng sai** $S_n=n(u_1+u_n)$. **Vì sao?** Với $1+2+3+4$, công thức cho $4\cdot5=20$ còn tổng thật là $10$. **Sửa lại** $S_n=\dfrac{n(u_1+u_n)}{2}$.
 :::
 
 ## Thuật ngữ
@@ -174,7 +174,7 @@ Vậy sau $12$ tháng có $570\,000$ đồng, và sau ít nhất $17$ tháng th�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hiệu hai số hạng liên tiếp có còn phụ thuộc vào vị trí không?
 
 :::exercise
 Chứng minh dãy số $(u_n)$ với $u_n=3n-5$ là cấp số cộng. Tìm $u_1$ và công sai.

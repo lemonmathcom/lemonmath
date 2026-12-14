@@ -125,6 +125,8 @@ So $t\approx2.20$ and the P-value is about $0.032$, answer **C**. Option B gives
 
 ## Similar exercises
 
+**A question to start with.** Is the given standard deviation for the sample or the population?
+
 :::exercise
 A random sample of $25$ batteries has mean life $12.4$ hours and standard deviation $2.5$ hours; the data show no strong skew. Construct a $90\%$ confidence interval for the mean life of all such batteries.
 

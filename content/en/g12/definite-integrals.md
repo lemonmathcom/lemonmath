@@ -177,10 +177,10 @@ So the motorbike travels $15$ m, not the $19.5$ m from the averaging guess.
 :::
 
 :::warning Common mistakes
-- **Subtracting the wrong way round.** Wrong: $\displaystyle\int_1^2(3x^2-2x+1)\,dx=F(1)-F(2)=-5$. Why it is wrong: the definition is $F(\text{upper limit})-F(\text{lower limit})$. Right: $F(2)-F(1)=5$.
-- **Taking the value at the lower limit as $0$.** Wrong: $\displaystyle\int_0^{\frac{\pi}{2}}\sin x\,dx=-\cos\frac{\pi}{2}=0$. Why it is wrong: $-\cos0=-1\neq0$. Right: $\Big[-\cos x\Big]_0^{\frac{\pi}{2}}=0-(-1)=1$.
-- **Moving the absolute value outside.** Wrong: $\displaystyle\int_0^2\lvert x^2-1\rvert\,dx=\left\lvert\int_0^2(x^2-1)\,dx\right\rvert=\frac23$. Why it is wrong: the negative and positive parts cancel inside the inner integral. Right: split at $x=1$ to get $2$.
-- **Forgetting the factor $\dfrac1a$.** Wrong: $\displaystyle\int_0^1(2x+1)^3dx=\Big[\frac{(2x+1)^4}{4}\Big]_0^1=20$. Why it is wrong: the derivative of $\dfrac{(2x+1)^4}{4}$ is $2(2x+1)^3$. Right: divide by $2$ as well to get $10$.
+- **Subtracting the wrong way round.** **Incorrect** $\displaystyle\int_1^2(3x^2-2x+1)\,dx=F(1)-F(2)=-5$. **Why?** The definition is $F(\text{upper limit})-F(\text{lower limit})$. **Correction** $F(2)-F(1)=5$.
+- **Taking the value at the lower limit as $0$.** **Incorrect** $\displaystyle\int_0^{\frac{\pi}{2}}\sin x\,dx=-\cos\frac{\pi}{2}=0$. **Why?** $-\cos0=-1\neq0$. **Correction** $\Big[-\cos x\Big]_0^{\frac{\pi}{2}}=0-(-1)=1$.
+- **Moving the absolute value outside.** **Incorrect** $\displaystyle\int_0^2\lvert x^2-1\rvert\,dx=\left\lvert\int_0^2(x^2-1)\,dx\right\rvert=\frac23$. **Why?** The negative and positive parts cancel inside the inner integral. **Correction** Split at $x=1$ to get $2$.
+- **Forgetting the factor $\dfrac1a$.** **Incorrect** $\displaystyle\int_0^1(2x+1)^3dx=\Big[\frac{(2x+1)^4}{4}\Big]_0^1=20$. **Why?** The derivative of $\dfrac{(2x+1)^4}{4}$ is $2(2x+1)^3$. **Correction** Divide by $2$ as well to get $10$.
 
 The third one is the easiest to get wrong in the whole lesson. When you meet an absolute value, remember: split first, then calculate.
 :::
@@ -228,7 +228,7 @@ Back to the motorbike: the distance it travels is the area under the velocity gr
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which endpoint goes first in the subtraction?
 
 :::exercise
 Evaluate $\displaystyle\int_0^2(x^3-2x+3)\,dx$.

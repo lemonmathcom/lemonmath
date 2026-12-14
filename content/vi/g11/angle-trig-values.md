@@ -227,10 +227,10 @@ Vậy cabin ở độ cao $7$ m khi $\theta=\dfrac\pi3$ và ở độ cao $22$ m
 :::
 
 :::warning Những sai lầm thường gặp
-- **Dùng độ và radian lẫn lộn.** Sai: tính độ dài cung bằng $l=R\alpha$ với $\alpha=72^\circ$ và $R=5$ được $l=360$. Lí do sai: công thức chỉ đúng khi $\alpha$ tính bằng radian. Đúng: đổi $72^\circ=\dfrac{2\pi}5$ rồi tính $l=5\cdot\dfrac{2\pi}5=2\pi$.
-- **Quên điều kiện góc phần tư khi lấy căn.** Sai: $\sin^2\alpha=\dfrac{16}{25}$ nên $\sin\alpha=\dfrac45$ với mọi $\alpha$. Lí do sai: có hai giá trị $\pm\dfrac45$. Đúng: dựa vào góc phần tư để chọn dấu.
-- **Nhầm giá trị của $\cos(\pi-\alpha)$.** Sai: $\cos(\pi-\alpha)=\cos\alpha$. Lí do sai: điểm biểu diễn đối xứng qua $Oy$ nên hoành độ đổi dấu. Đúng: $\cos(\pi-\alpha)=-\cos\alpha$.
-- **Coi $\tan$ xác định với mọi góc.** Sai: $\tan\dfrac\pi2=\dfrac{1}{0}$ hoặc bằng $1$. Lí do sai: $\cos\dfrac\pi2=0$. Đúng: $\tan\dfrac\pi2$ không xác định.
+- **Dùng độ và radian lẫn lộn.** **Dòng sai** tính độ dài cung bằng $l=R\alpha$ với $\alpha=72^\circ$ và $R=5$ được $l=360$. **Vì sao?** Công thức chỉ đúng khi $\alpha$ tính bằng radian. **Sửa lại** Đổi $72^\circ=\dfrac{2\pi}5$ rồi tính $l=5\cdot\dfrac{2\pi}5=2\pi$.
+- **Quên điều kiện góc phần tư khi lấy căn.** **Dòng sai** $\sin^2\alpha=\dfrac{16}{25}$ nên $\sin\alpha=\dfrac45$ với mọi $\alpha$. **Vì sao?** Có hai giá trị $\pm\dfrac45$. **Sửa lại** Dựa vào góc phần tư để chọn dấu.
+- **Nhầm giá trị của $\cos(\pi-\alpha)$.** **Dòng sai** $\cos(\pi-\alpha)=\cos\alpha$. **Vì sao?** Điểm biểu diễn đối xứng qua $Oy$ nên hoành độ đổi dấu. **Sửa lại** $\cos(\pi-\alpha)=-\cos\alpha$.
+- **Coi $\tan$ xác định với mọi góc.** **Dòng sai** $\tan\dfrac\pi2=\dfrac{1}{0}$ hoặc bằng $1$. **Vì sao?** $\cos\dfrac\pi2=0$. **Sửa lại** $\tan\dfrac\pi2$ không xác định.
 :::
 
 **Kết nối.** Bài này xây dựng trên tỉ số lượng giác của góc nhọn ở lớp 10 và mở rộng chúng cho mọi góc. Nó chuẩn bị cho các công thức lượng giác (cộng, nhân đôi), hàm số lượng giác và phương trình lượng giác ở các bài sau, cũng như cho các bài toán dao động tuần hoàn, như đu quay hay con lắc.
@@ -262,7 +262,7 @@ Vậy cabin ở độ cao $7$ m khi $\theta=\dfrac\pi3$ và ở độ cao $22$ m
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Một góc bẹt ứng với bao nhiêu radian?
 
 :::exercise
 Đổi số đo các góc sau sang radian: $150^\circ$, $-60^\circ$. Đổi sang độ: $\dfrac{5\pi}4$, $\dfrac{7\pi}{18}$.

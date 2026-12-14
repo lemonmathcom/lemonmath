@@ -13,7 +13,7 @@ minutes: 25
 
 Một chiếc lều có dạng hình chóp tứ giác đều, cạnh đáy $4$ m và chiều cao $1{,}5$ m (đây là số liệu giả định). Cần bao nhiêu mét vuông vải để che bốn mặt bên? Bên trong lều chứa được bao nhiêu mét khối không khí?
 
-Hai câu hỏi này, một về mặt ngoài và một về lòng khối, là hai việc ta thường làm với mọi hình khối: tính diện tích xung quanh để biết cần bao nhiêu vật liệu, tính thể tích để biết khối chứa được bao nhiêu. Bài này trả lời chúng cho hai loại hình chóp thường gặp nhất, bắt đầu từ hình chóp tam giác đều.
+Hai câu hỏi này gồm một về mặt ngoài và một về lòng khối. Đó là hai việc ta thường làm với mọi hình khối. Ta tính diện tích xung quanh để biết cần bao nhiêu vật liệu, và tính thể tích để biết khối chứa được bao nhiêu. Bài này trả lời chúng cho hai loại hình chóp thường gặp nhất, bắt đầu từ hình chóp tam giác đều.
 
 ## Hình chóp tam giác đều
 
@@ -163,10 +163,10 @@ Vậy $S_{xq}=240$ cm² và $S_{tp}=340$ cm².
 :::
 
 :::warning Những sai lầm thường gặp
-- **Dùng chiều cao thay cho trung đoạn.** Sai: với chiếc lều ($a=4$, $h=1{,}5$), tính $S_{xq}=8\cdot1{,}5=12$ m². Lí do sai: công thức dùng đường cao của mặt bên $SM$, không phải đường cao $SO$ của hình chóp. Đúng: $d=2{,}5$ nên $S_{xq}=8\cdot2{,}5=20$ m².
-- **Quên hệ số $\dfrac13$ khi tính thể tích.** Sai: $V=4^2\cdot1{,}5=24$ m³. Lí do sai: đó là thể tích hình hộp cùng đáy, cùng chiều cao. Đúng: $V=\dfrac13\cdot24=8$ m³.
-- **Cho rằng mặt bên là tam giác đều.** Sai: hình chóp tam giác đều có ba mặt bên là ba tam giác đều. Lí do sai: mặt bên chỉ là tam giác cân; ở ví dụ đầu, cạnh bên $\sqrt{13}\approx3{,}6$ cm khác cạnh đáy $6$ cm. Đúng: mặt bên là các tam giác cân bằng nhau.
-- **Nhầm khoảng cách $OM$.** Sai: ở hình chóp tam giác đều cạnh đáy $a$, lấy $OM=\dfrac a2$. Lí do sai: $\dfrac a2$ là $BM$; $O$ là trọng tâm nên $OM=\dfrac13AM=\dfrac{a\sqrt3}6$. Đúng: chỉ ở hình vuông mới có $OM=\dfrac a2$.
+- **Dùng chiều cao thay cho trung đoạn.** **Dòng sai** với chiếc lều ($a=4$, $h=1{,}5$), tính $S_{xq}=8\cdot1{,}5=12$ m². **Vì sao?** Công thức dùng đường cao của mặt bên $SM$, không phải đường cao $SO$ của hình chóp. **Sửa lại** $d=2{,}5$ nên $S_{xq}=8\cdot2{,}5=20$ m².
+- **Quên hệ số $\dfrac13$ khi tính thể tích.** **Dòng sai** $V=4^2\cdot1{,}5=24$ m³. **Vì sao?** Đó là thể tích hình hộp cùng đáy, cùng chiều cao. **Sửa lại** $V=\dfrac13\cdot24=8$ m³.
+- **Cho rằng mặt bên là tam giác đều.** **Dòng sai** hình chóp tam giác đều có ba mặt bên là ba tam giác đều. **Vì sao?** Mặt bên chỉ là tam giác cân; ở ví dụ đầu, cạnh bên $\sqrt{13}\approx3{,}6$ cm khác cạnh đáy $6$ cm. **Sửa lại** Mặt bên là các tam giác cân bằng nhau.
+- **Nhầm khoảng cách $OM$.** **Dòng sai** ở hình chóp tam giác đều cạnh đáy $a$, lấy $OM=\dfrac a2$. **Vì sao?** $\dfrac a2$ là $BM$; $O$ là trọng tâm nên $OM=\dfrac13AM=\dfrac{a\sqrt3}6$. **Sửa lại** Chỉ ở hình vuông mới có $OM=\dfrac a2$.
 :::
 
 **Kết nối.** Bài này dùng định lí Pythagore (trong các tam giác vuông $SOM$, $SBM$), tính chất trọng tâm của tam giác và diện tích tam giác, hình vuông. Nó chuẩn bị cho phần hình khối ở lớp 9 (hình nón, hình cầu), nơi ta lại gặp ý "xung quanh" và "thể tích bằng một phần ba tích đáy với chiều cao".
@@ -196,7 +196,7 @@ Vậy $S_{xq}=240$ cm² và $S_{tp}=340$ cm².
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đáy của hình chóp trong nhận định đầu có mấy cạnh?
 
 :::exercise
 Mỗi khẳng định sau đúng hay sai?

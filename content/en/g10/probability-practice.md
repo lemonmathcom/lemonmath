@@ -143,9 +143,9 @@ So the probability of drawing two aces is $\dfrac{1}{221}$.
 :::
 
 :::warning Common mistakes
-- **Counting $n(\Omega)$ and $n(A)$ in two different ways.** Wrong: in the first example, two red balls give $P=\dfrac{\binom{5}{2}}{P(8,2)}=\dfrac{10}{56}$. Why it is wrong: the denominator counts order and the numerator does not. Right: $\dfrac{\binom{5}{2}}{\binom{8}{2}}=\dfrac{5}{14}$ (or $\dfrac{P(5,2)}{P(8,2)}=\dfrac{20}{56}$, the same result).
-- **Treating the outcomes of two dice as unordered.** Wrong: there are $21$ ways for two dice to land, so $P(\text{sum }11)=\dfrac{1}{21}$. Why it is wrong: these $21$ outcomes are not equally likely. Right: use the $36$ ordered pairs, $P=\dfrac{1}{18}$.
-- **Counting "at least one" with a single product.** Wrong: the number of ways to choose $3$ members with at least one girl is $4\cdot\binom{9}{2}=144$. Why it is wrong: groups with two or three girls are counted several times, and $144>120$. Right: $120-\binom{6}{3}=100$.
+- **Counting $n(\Omega)$ and $n(A)$ in two different ways.** **Incorrect** in the first example, two red balls give $P=\dfrac{\binom{5}{2}}{P(8,2)}=\dfrac{10}{56}$. **Why?** The denominator counts order and the numerator does not. **Correction** $\dfrac{\binom{5}{2}}{\binom{8}{2}}=\dfrac{5}{14}$ (or $\dfrac{P(5,2)}{P(8,2)}=\dfrac{20}{56}$, the same result).
+- **Treating the outcomes of two dice as unordered.** **Incorrect** there are $21$ ways for two dice to land, so $P(\text{sum }11)=\dfrac{1}{21}$. **Why?** These $21$ outcomes are not equally likely. **Correction** Use the $36$ ordered pairs, $P=\dfrac{1}{18}$.
+- **Counting "at least one" with a single product.** **Incorrect** the number of ways to choose $3$ members with at least one girl is $4\cdot\binom{9}{2}=144$. **Why?** Groups with two or three girls are counted several times, and $144>120$. **Correction** $120-\binom{6}{3}=100$.
 :::
 
 ## Key terms
@@ -174,6 +174,8 @@ Back to the maths club: the chance that all three are girls is only $\dfrac{1}{3
 ## Practice
 
 Each exercise comes with what you need and some steps to start. Try it yourself first, working through the four steps: $n(\Omega)$ first, then $n(A)$. If you get stuck, open the hint, and only look at the solution at the end to compare.
+
+**A question to start with.** Does order matter when you take both balls together?
 
 :::exercise
 A box holds $6$ white balls and $4$ black balls. Two balls are drawn at random at the same time. Find the probability that both are white.

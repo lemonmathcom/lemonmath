@@ -199,7 +199,7 @@ Back to the two players from the start: the means are equal, but the standard de
 
 ## Practice
 
-Each exercise comes with the ideas you need and a few steps to get going. Have a go on your own first, and do not worry about mistakes; comparing with the solution afterwards shows you how much you have understood.
+**A question to start with.** Which two values determine the range?
 
 :::exercise
 Find $R$ and $\Delta_Q$ for the data set $3, 5, 7, 9, 11$.

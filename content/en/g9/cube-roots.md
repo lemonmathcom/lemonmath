@@ -138,10 +138,10 @@ So the edge of the tank is $1.2$ m.
 :::
 
 :::warning Common mistakes
-- **Thinking a negative number has no cube root.** Wrong: "$\sqrt[3]{-8}$ is not defined". Why it is wrong: $(-2)^3=-8$. Right: $\sqrt[3]{-8}=-2$.
-- **Writing $\sqrt[3]{a^3}=|a|$.** Wrong: $\sqrt[3]{(-5)^3}=5$. Why it is wrong: only square roots need the absolute value. Right: $\sqrt[3]{(-5)^3}=-5$.
-- **Confusing the cube root with dividing by three.** Wrong: $\sqrt[3]{27}=9$. Why it is wrong: $9^3=729$. Right: $\sqrt[3]{27}=3$ because $3^3=27$.
-- **Adding a condition that is not needed.** Wrong: "$\sqrt[3]{x-2}$ is defined when $x\ge2$". Why it is wrong: a cube root is defined for every number. Right: it is defined for every $x$.
+- **Thinking a negative number has no cube root.** **Incorrect** "$\sqrt[3]{-8}$ is not defined". **Why?** $(-2)^3=-8$. **Correction** $\sqrt[3]{-8}=-2$.
+- **Writing $\sqrt[3]{a^3}=|a|$.** **Incorrect** $\sqrt[3]{(-5)^3}=5$. **Why?** Only square roots need the absolute value. **Correction** $\sqrt[3]{(-5)^3}=-5$.
+- **Confusing the cube root with dividing by three.** **Incorrect** $\sqrt[3]{27}=9$. **Why?** $9^3=729$. **Correction** $\sqrt[3]{27}=3$ because $3^3=27$.
+- **Adding a condition that is not needed.** **Incorrect** "$\sqrt[3]{x-2}$ is defined when $x\ge2$". **Why?** a cube root is defined for every number. **Correction** It is defined for every $x$.
 :::
 
 ## Key terms
@@ -167,7 +167,7 @@ Back to the opening question: the edge of the gift box is the cube root of its v
 
 ## Practice
 
-Each exercise comes with what you need to know and some steps to start. Try it yourself first, and open the solution only when you are stuck. A mistake made once is no problem; correcting it is where we learn most.
+**A question to start with.** Which positive integer has the first number as its cube?
 
 :::exercise
 Calculate:

@@ -3,11 +3,15 @@ title: Online Whiteboard for Maths Lessons – Stylus, Formulas, Graphs
 description: A whiteboard for maths teachers with a pressure-sensitive pen, dynamic geometry, formulas, graphs and multiple pages. Save your board, export a PDF or print.
 ---
 
+## Try an example
+
+Showing two ways to solve a problem? Write the question across the top and divide the space below into two columns. Leave a line at the foot of each column for pupils to check their results.
+
 ## How to use it
 
 1. Pick the **pen** and write straight on the board with a mouse, a stylus or a finger. With a stylus (tablet, interactive display), pressing harder gives a thicker line, so handwriting looks natural.
 2. The second row holds the **colours** and **line widths**. The "ink" colour turns white by itself when you switch to the green board or the blackboard, so nothing has to be written again.
-3. **Shapes** draws line segments, arrows, rectangles, circles, isosceles and right triangles. Hold **Shift** while dragging for level, upright or 45° lines, squares, circles and equilateral triangles; hold **Alt** to draw from the centre. Turn on **Dashed line** for construction lines and heights, and **Fill** for a light colour inside the shape.
+3. Draw line segments, arrows, rectangles, circles, isosceles triangles and right triangles with **Shapes**. Hold **Shift** while dragging to create level, upright or 45° lines, squares, circles and equilateral triangles, and hold **Alt** to draw from the centre. Enable **Dashed line** for construction lines and heights, and **Fill** to add a light interior colour.
 4. The **eraser** removes every stroke you swipe over. For a quick fix, press **Undo** (Ctrl+Z).
 5. **Select** moves, resizes and turns a stroke, a shape or a line of text. Picking another colour while something is selected recolours it.
 6. **Text** is typed straight onto the board. **Formula** opens an editor with a maths keyboard (fractions, roots, systems of equations, integrals…). **Coordinate grid** places a grid with axes, and can draw up to 3 functions on it.

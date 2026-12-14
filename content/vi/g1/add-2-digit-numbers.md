@@ -126,7 +126,7 @@ Quay lại câu hỏi đầu bài: số nhãn dán của hai bạn là tổng c�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em khởi động. Em thử tự làm trước đã, chỗ nào chưa chắc thì hãy bấm xem lời giải.
+**Gợi ý cho bài đầu.** Em sẽ đặt chữ số hàng đơn vị dưới chữ số nào?
 
 :::exercise
 Tính $32+45$.

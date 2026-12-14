@@ -136,6 +136,8 @@ Desmos làm giúp bạn phần việc nặng nhất, nên hãy dùng nó để k
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Bình phương trong ngoặc bằng không khi nào?
+
 :::exercise Câu tự điền đáp số
 Hàm số $g$ được cho bởi $g(x)=-(x+2)^2+9$. Tổng hoành độ các giao điểm của đồ thị $y=g(x)$ với trục $x$ bằng bao nhiêu?
 

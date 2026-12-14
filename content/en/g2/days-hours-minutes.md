@@ -152,7 +152,7 @@ So there are 13 more days until Mai's birthday.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How long is it from one midnight to the next?
 
 :::exercise
 Fill in the missing numbers.

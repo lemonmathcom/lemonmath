@@ -154,9 +154,9 @@ Answer: $10\,179$ boxes.
 **Connection.** Multiplication and division are inverse operations: if $a\times b=c$ then $c\div b=a$. You can use this to check both a multiplication and a division.
 
 :::warning Mistakes to watch out for
-- **Forgetting to add the regrouped number when multiplying.** Wrong: $28\,465\times3=64\,285$. Why it is wrong: in each column only the ones digit of the product was written and the regrouped number was not added. Right: $28\,465\times3=85\,395$.
-- **Missing a $0$ in the quotient.** Wrong: $60\,745\div6=1\,124$ (remainder $1$). Why it is wrong: after bringing down $0$, $0\div6=0$ but the $0$ was not written in the quotient. Right: $60\,745\div6=10\,124$ (remainder $1$).
-- **A remainder that is not smaller than the divisor.** Wrong: $71\,250\div7=10\,177$ (remainder $11$). Why it is wrong: the remainder $11$ can still be divided by $7$, so the quotient must be increased. Right: $71\,250\div7=10\,178$ (remainder $4$).
+- **Forgetting to add the regrouped number when multiplying.** **Incorrect** $28\,465\times3=64\,285$. **Why?** In each column only the ones digit of the product was written and the regrouped number was not added. **Correction** $28\,465\times3=85\,395$.
+- **Missing a $0$ in the quotient.** **Incorrect** $60\,745\div6=1\,124$ (remainder $1$). **Why?** After bringing down $0$, $0\div6=0$ but the $0$ was not written in the quotient. **Correction** $60\,745\div6=10\,124$ (remainder $1$).
+- **A remainder that is not smaller than the divisor.** **Incorrect** $71\,250\div7=10\,177$ (remainder $11$). **Why?** The remainder $11$ can still be divided by $7$, so the quotient must be increased. **Correction** $71\,250\div7=10\,178$ (remainder $4$).
 :::
 
 ## Key terms
@@ -184,7 +184,7 @@ Answer: $10\,179$ boxes.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What must the last digit of the product be?
 
 :::exercise
 Set out in columns and work out: $32\,140\times2$.

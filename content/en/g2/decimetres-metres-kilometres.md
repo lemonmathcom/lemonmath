@@ -89,9 +89,9 @@ So Nam walks $5$ km altogether.
 :::
 
 :::warning Mistakes to watch out for
-- **Mixing up metres and decimetres.** Wrong: "$1$ m $=100$ dm". Why it is wrong: one metre is only as long as ten $1$ dm rulers end to end. Right: $1$ m $=10$ dm.
-- **Leaving out the unit in the answer.** Wrong: "Answer: $5$". Why it is wrong: a number on its own does not tell the reader how long something is. Right: "Answer: $5$ km".
-- **Using the wrong unit.** Wrong: "The pen is $15$ km long". Why it is wrong: km is for very long distances, not for a pen. Right: the pen is $15$ cm long.
+- **Mixing up metres and decimetres.** **Incorrect** "$1$ m $=100$ dm". **Why?** One metre is only as long as ten $1$ dm rulers end to end. **Correction** $1$ m $=10$ dm.
+- **Leaving out the unit in the answer.** **Incorrect** "Answer: $5$". **Why?** a number on its own does not tell the reader how long something is. **Correction** "Answer: $5$ km".
+- **Using the wrong unit.** **Incorrect** "The pen is $15$ km long". **Why?** Km is for very long distances, not for a pen. **Correction** The pen is $15$ cm long.
 :::
 
 ## Key terms
@@ -115,7 +115,7 @@ Back to the opening question: why did Nam and Mai get different numbers? Hand sp
 
 ## Practice
 
-Each exercise comes with what you need to know and a hint for how to start. Try it yourself first. If an answer is not right, that is fine: it shows you what to look at again. Then open the solution.
+**A question to start with.** How many centimetre intervals make a decimetre?
 
 :::exercise
 Write the right number in each box.

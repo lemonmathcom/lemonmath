@@ -149,11 +149,11 @@ Vậy $\text{sđ}\,\overset{\frown}{CA}=120^\circ$ và $\text{sđ}\,\overset{\fr
 - Nếu $OH\perp AB$ thì $H$ là trung điểm của $AB$ và $AB=2\sqrt{R^2-OH^2}$.
 - Số đo cung nhỏ bằng góc ở tâm chắn nó; cung lớn bằng $360^\circ$ trừ số đo cung nhỏ; nửa đường tròn là $180^\circ$.
 - Nếu $C$ nằm trên cung $AB$ thì $\text{sđ}\,\overset{\frown}{AB}=\text{sđ}\,\overset{\frown}{AC}+\text{sđ}\,\overset{\frown}{CB}$.
-Câu hỏi về chiếc đồng hồ đã có lời đáp: kim quay bao nhiêu độ thì cung có bấy nhiêu độ, và độ dài dây tính được nhờ định lí Pythagore hoặc tỉ số lượng giác. Điều cần nhớ là khi tính dây, ta tìm nửa dây trước rồi nhân đôi.
+Câu hỏi về chiếc đồng hồ đã có lời đáp. Kim quay bao nhiêu độ thì cung có bấy nhiêu độ, và độ dài dây tính được nhờ định lí Pythagore hoặc tỉ số lượng giác. Điều cần nhớ là khi tính dây, ta tìm nửa dây trước rồi nhân đôi.
 
 ## Luyện tập
 
-Mỗi bài tập có phần kiến thức cần nhớ và gợi ý các bước. Bạn nên tự làm trước, vướng thì mới mở lời giải. Làm chậm mà chắc, cung và dây sẽ quen dần.
+**Gợi ý cho bài đầu.** Hai cạnh của góc ở tâm cắt đường tròn tại những điểm nào?
 
 :::exercise
 Cho góc ở tâm $\widehat{AOB}=65^\circ$. Tính số đo cung nhỏ $AB$ và cung lớn $AB$.

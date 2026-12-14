@@ -200,10 +200,10 @@ So the car travels $98$ km.
 :::
 
 :::warning Common mistakes
-- **Finding a common denominator when multiplying.** Wrong: $\dfrac34\cdot\dfrac23=\dfrac{9}{12}\cdot\dfrac{8}{12}=\dfrac{72}{12}$. Why it is wrong: a common denominator is only needed for adding and subtracting; to multiply, multiply numerator by numerator and denominator by denominator. Right: $\dfrac34\cdot\dfrac23=\dfrac{6}{12}=\dfrac12$.
-- **Turning over the wrong fraction.** Wrong: $\dfrac23:\dfrac{-4}{9}=\dfrac32\cdot\dfrac{-4}{9}$. Why it is wrong: only the divisor is turned over; the number being divided stays as it is. Right: $\dfrac23\cdot\dfrac{9}{-4}=\dfrac{-3}{2}$.
-- **Mixing up the reciprocal and the opposite.** Wrong: "The reciprocal of $\dfrac{-3}{7}$ is $\dfrac37$." Why it is wrong: $\dfrac{-3}{7}\cdot\dfrac37=\dfrac{-9}{49}\ne1$; $\dfrac37$ is the opposite. Right: the reciprocal is $\dfrac{-7}{3}$.
-- **Multiplying both numerator and denominator by the integer.** Wrong: $\dfrac{-5}{12}\cdot8=\dfrac{-40}{96}$. Why it is wrong: $8=\dfrac81$, so the denominator is only multiplied by $1$. Right: $\dfrac{-5}{12}\cdot8=\dfrac{-40}{12}=\dfrac{-10}{3}$.
+- **Finding a common denominator when multiplying.** **Incorrect** $\dfrac34\cdot\dfrac23=\dfrac{9}{12}\cdot\dfrac{8}{12}=\dfrac{72}{12}$. **Why?** a common denominator is only needed for adding and subtracting; to multiply, multiply numerator by numerator and denominator by denominator. **Correction** $\dfrac34\cdot\dfrac23=\dfrac{6}{12}=\dfrac12$.
+- **Turning over the wrong fraction.** **Incorrect** $\dfrac23:\dfrac{-4}{9}=\dfrac32\cdot\dfrac{-4}{9}$. **Why?** Only the divisor is turned over; the number being divided stays as it is. **Correction** $\dfrac23\cdot\dfrac{9}{-4}=\dfrac{-3}{2}$.
+- **Mixing up the reciprocal and the opposite.** **Incorrect** "The reciprocal of $\dfrac{-3}{7}$ is $\dfrac37$." **Why?** $\dfrac{-3}{7}\cdot\dfrac37=\dfrac{-9}{49}\ne1$; $\dfrac37$ is the opposite. **Correction** The reciprocal is $\dfrac{-7}{3}$.
+- **Multiplying both numerator and denominator by the integer.** **Incorrect** $\dfrac{-5}{12}\cdot8=\dfrac{-40}{96}$. **Why?** $8=\dfrac81$, so the denominator is only multiplied by $1$. **Correction** $\dfrac{-5}{12}\cdot8=\dfrac{-40}{12}=\dfrac{-10}{3}$.
 :::
 
 ## Key terms
@@ -230,7 +230,7 @@ The pane from the opening has area $\dfrac34\cdot\dfrac23=\dfrac12\ \text{m}^2$,
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which factors can you cancel before multiplying?
 
 :::exercise
 Calculate:

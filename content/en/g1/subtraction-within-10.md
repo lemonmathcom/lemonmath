@@ -95,9 +95,9 @@ So Binh has $5$ balloons left.
 :::
 
 :::warning Mistakes to watch out for
-- **Counting the first number when going back.** Wrong: $8-3=6$ because you count "eight, seven, six". Why it is wrong: you counted the first number too, so you only went back $2$ numbers. Right: count back all $3$ numbers: seven, six, five. So $8-3=5$.
-- **Swapping the two numbers.** Wrong: $2-5=3$. Why it is wrong: you cannot take $5$ away from $2$. Right: subtraction cannot be swapped.
-- **No unit in a word problem.** Wrong: "Answer: $5$". Why it is wrong: a number on its own does not say what it is a number of. Right: "Answer: $5$ balloons".
+- **Counting the first number when going back.** **Incorrect** $8-3=6$ because you count "eight, seven, six". **Why?** You counted the first number too, so you only went back $2$ numbers. **Correction** Count back all $3$ numbers: seven, six, five. So $8-3=5$.
+- **Swapping the two numbers.** **Incorrect** $2-5=3$. **Why?** You cannot take $5$ away from $2$. **Correction** Subtraction cannot be swapped.
+- **No unit in a word problem.** **Incorrect** "Answer: $5$". **Why?** a number on its own does not say what it is a number of. **Correction** "Answer: $5$ balloons".
 Counting back needs a steady pace, so take your time.
 :::
 
@@ -123,7 +123,7 @@ Lan's question at the start is answered the same way: when things are taken away
 
 ## Practice
 
-Each exercise comes with a reminder of what you need and a hint to start you off. Try it yourself first. If you get stuck, or when you have finished, open the solution.
+**A question to start with.** How many steps do you count back from five?
 
 :::exercise
 Work out $5-2$.

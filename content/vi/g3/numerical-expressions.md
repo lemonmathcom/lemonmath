@@ -11,7 +11,7 @@ minutes: 20
 - Biết tính biểu thức có dấu ngoặc và viết biểu thức cho bài toán có lời văn.
 :::
 
-Lan có $20$ viên bi. Lan mua thêm $3$ túi bi, mỗi túi $4$ viên. Hỏi Lan có tất cả bao nhiêu viên bi?
+Lan có $20$ viên bi và mua thêm $3$ túi bi, mỗi túi có $4$ viên. Hỏi Lan có tổng cộng bao nhiêu viên bi?
 
 Em viết được một biểu thức: $20+3\times 4$. Nhưng nếu em cộng $20+3$ trước rồi nhân với $4$ thì được $92$, còn nếu em nhân $3\times 4$ trước thì được số khác. Số nào đúng? Bài này dạy em thứ tự thực hiện các phép tính.
 
@@ -96,9 +96,9 @@ $$20+3\times 4-7=20+12-7=32-7=25.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Tính từ trái sang phải khi có nhân.** Sai: $20+3\times 4=92$. Vì sao sai: em đã cộng $20+3$ trước rồi nhân với $4$, nhưng phải nhân trước. Đúng: $20+3\times 4=32$.
-- **Bỏ qua dấu ngoặc.** Sai: $(50-18)\times 2=14$. Vì sao sai: em nhân trước và quên tính trong ngoặc. Đúng: $(50-18)\times 2=64$.
-- **Nhân trước khi chia.** Sai: $48:6\times 3=48:18$. Vì sao sai: biểu thức chỉ có chia và nhân nên phải tính từ trái sang phải. Đúng: $48:6\times 3=24$.
+- **Tính từ trái sang phải khi có nhân.** **Dòng sai** $20+3\times 4=92$. **Vì sao?** Em đã cộng $20+3$ trước rồi nhân với $4$, nhưng phải nhân trước. **Sửa lại** $20+3\times 4=32$.
+- **Bỏ qua dấu ngoặc.** **Dòng sai** $(50-18)\times 2=14$. **Vì sao?** Em nhân trước và quên tính trong ngoặc. **Sửa lại** $(50-18)\times 2=64$.
+- **Nhân trước khi chia.** **Dòng sai** $48:6\times 3=48:18$. **Vì sao?** Biểu thức chỉ có chia và nhân nên phải tính từ trái sang phải. **Sửa lại** $48:6\times 3=24$.
 :::
 
 **Kết nối.** Bài toán hai bước em đã học có thể viết thành một biểu thức, và biểu thức giúp em ghi cả bài giải trên một dòng. Sau này em sẽ dùng thứ tự các phép tính này ở mọi lớp.
@@ -123,7 +123,7 @@ $$20+3\times 4-7=20+12-7=32-7=25.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong biểu thức này, em thực hiện phép tính nào trước?
 
 :::exercise
 Tính giá trị của biểu thức: $90-25+17$.

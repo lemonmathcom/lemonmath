@@ -201,9 +201,9 @@ So the three parts are $390$, $260$ and $130$. The part for the smallest number 
 :::
 
 :::warning Common mistakes
-- **Thinking that "when one quantity goes up the other goes up" means direct proportion.** Wrong: for $y=x+2$, when $x$ increases $y$ increases too, so $y$ is in direct proportion to $x$. Why it is wrong: direct proportion needs $\dfrac yx$ to stay the same, and here $\dfrac31$, $\dfrac42$, $\dfrac53$ are different. Right: always check whether the quotient $\dfrac yx$ is constant.
-- **Using direct proportion for an inverse proportion problem.** Wrong: if $6$ workers take $20$ days then $8$ workers take $\dfrac{20\cdot8}6\approx26.7$ days. Why it is wrong: with more workers the job must go faster, so the number of days cannot increase. Right: $x=\dfrac{6\cdot20}8=15$ days.
-- **Forgetting to reverse the ratio for inverse proportion.** Wrong: $\dfrac{x_1}{x_2}=\dfrac{y_1}{y_2}$. Why it is wrong: that is the property of direct proportion. Right: $\dfrac{x_1}{x_2}=\dfrac{y_2}{y_1}$, or use the product $x_1y_1=x_2y_2$.
+- **Thinking that "when one quantity goes up the other goes up" means direct proportion.** **Incorrect** for $y=x+2$, when $x$ increases $y$ increases too, so $y$ is in direct proportion to $x$. **Why?** Direct proportion needs $\dfrac yx$ to stay the same, and here $\dfrac31$, $\dfrac42$, $\dfrac53$ are different. **Correction** Always check whether the quotient $\dfrac yx$ is constant.
+- **Using direct proportion for an inverse proportion problem.** **Incorrect** if $6$ workers take $20$ days then $8$ workers take $\dfrac{20\cdot8}6\approx26.7$ days. **Why?** With more workers the job must go faster, so the number of days cannot increase. **Correction** $x=\dfrac{6\cdot20}8=15$ days.
+- **Forgetting to reverse the ratio for inverse proportion.** **Incorrect** $\dfrac{x_1}{x_2}=\dfrac{y_1}{y_2}$. **Why?** That is the property of direct proportion. **Correction** $\dfrac{x_1}{x_2}=\dfrac{y_2}{y_1}$, or use the product $x_1y_1=x_2y_2$.
 :::
 
 **Connections.** This lesson reuses proportions and chains of equal ratios from the previous lesson: both properties of proportional quantities are proportions, and sharing in a given ratio is a chain of equal ratios. The formulas $y=kx$ and $y=\dfrac ax$ are also the first examples of one quantity depending on another, an idea you will meet many times in later years. As for the question at the start, it has an answer: whether you divide or multiply depends on whether the quotient or the product is the one that stays constant.
@@ -233,7 +233,7 @@ So the three parts are $390$, $260$ and $130$. The part for the smallest number 
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution.
+**A question to start with.** When one quantity doubles, what happens to the other?
 
 :::exercise
 In each case below, are the two quantities in direct proportion, in inverse proportion, or neither? If so, find the constant of proportionality.

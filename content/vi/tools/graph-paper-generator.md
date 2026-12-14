@@ -3,6 +3,10 @@ title: Tạo giấy kẻ ô, giấy ô li và hệ trục Oxy để in
 description: Tạo giấy ô vuông, giấy ô li, giấy chấm, lưới tam giác, hệ trục Oxy, lưới toạ độ cực, đường tròn lượng giác khổ A4, A5. In ngay hoặc tải PDF, SVG, PNG.
 ---
 
+## Thử một ví dụ
+
+Em định vẽ đồ thị có cả giá trị âm? Chọn giấy có trục tọa độ. Nhìn vào bản xem trước, đếm số ô bên trái và bên dưới gốc tọa độ để xem có đủ chỗ cho các điểm cần vẽ không.
+
 ## Cách dùng
 
 1. Chọn **Loại giấy**. Trang xem trước bên phải đổi ngay theo từng lựa chọn của bạn.

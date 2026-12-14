@@ -198,10 +198,10 @@ So the pool holds $375\,000$ litres and takes $15$ hours to fill.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to convert units.** Wrong: the tank has volume $60\cdot30\cdot40=72000$, so it holds $72000$ litres. Why it is wrong: $72000$ is in $\text{cm}^3$, and $1$ litre $=1000\ \text{cm}^3$. Right: $72000\ \text{cm}^3=72$ litres.
-- **Confusing lateral and total surface area.** Wrong: using $S_{lat}$ as the amount of glass for a tank with a base. Why it is wrong: $S_{lat}$ includes only the side faces. Right: $S_{tot}=S_{lat}+2B$, and for a tank with no lid we add only one base.
-- **Forgetting $\dfrac12$ when the base is a triangle.** Wrong: a base with legs $3$, $4$ and a height of $10$ gives $V=3\cdot4\cdot10=120$. Why it is wrong: $3\cdot4$ is the area of a rectangle, twice the area of the triangle. Right: $V=\dfrac12\cdot3\cdot4\cdot10=60$.
-- **Mixing up the two "heights".** Wrong: using the height of the triangular base as the height of the prism. Why it is wrong: the height of the prism is the length of a lateral edge. Right: the height of the base is used for $B$, and the height $h$ of the prism is what we multiply $B$ by.
+- **Forgetting to convert units.** **Incorrect** the tank has volume $60\cdot30\cdot40=72000$, so it holds $72000$ litres. **Why?** $72000$ is in $\text{cm}^3$, and $1$ litre $=1000\ \text{cm}^3$. **Correction** $72000\ \text{cm}^3=72$ litres.
+- **Confusing lateral and total surface area.** **Incorrect** using $S_{lat}$ as the amount of glass for a tank with a base. **Why?** $S_{lat}$ includes only the side faces. **Correction** $S_{tot}=S_{lat}+2B$, and for a tank with no lid we add only one base.
+- **Forgetting $\dfrac12$ when the base is a triangle.** **Incorrect** a base with legs $3$, $4$ and a height of $10$ gives $V=3\cdot4\cdot10=120$. **Why?** $3\cdot4$ is the area of a rectangle, twice the area of the triangle. **Correction** $V=\dfrac12\cdot3\cdot4\cdot10=60$.
+- **Mixing up the two "heights".** **Incorrect** using the height of the triangular base as the height of the prism. **Why?** The height of the prism is the length of a lateral edge. **Correction** The height of the base is used for $B$, and the height $h$ of the prism is what we multiply $B$ by.
 :::
 
 **Connections.** The two formulas $V=B\cdot h$ and $S_{lat}=P\cdot h$ bring every cuboid and right prism under one rule. They rely on the areas of rectangles, trapezia and triangles that you already know, and they prepare for pyramids and cylinders in later years.
@@ -232,7 +232,7 @@ So the pool holds $375\,000$ litres and takes $15$ hours to fill.
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which measurement gives the height of the solid?
 
 :::exercise
 Find the volume and total surface area of a cuboid with length $9$ cm, width $6$ cm and height $4$ cm.

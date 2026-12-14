@@ -207,10 +207,10 @@ Vậy sau $3$ năm bà Hà có $92{,}61$ triệu đồng.
 :::
 
 :::warning Những lỗi hay gặp
-- **Nhầm dấu.** Sai: $(-2)^2=-4$, hoặc $-2^2=4$. Vì sao sai: $(-2)^2$ nâng cả số $-2$ lên bình phương, còn $-2^2$ chỉ nâng số $2$ lên bình phương rồi mới lấy số đối. Đúng: $(-2)^2=4$ và $-2^2=-4$.
-- **Chỉ nâng tử (hoặc mẫu) lên lũy thừa.** Sai: $\left(\dfrac23\right)^2=\dfrac{2^2}{3}=\dfrac43$. Vì sao sai: lũy thừa của cả phân số là tích hai phân số giống nhau, nên cả tử và mẫu đều nhân hai lần. Đúng: $\left(\dfrac23\right)^2=\dfrac{2^2}{3^2}=\dfrac49$.
-- **Lẫn quy tắc cộng và nhân số mũ.** Sai: $2^3\cdot2^4=2^{12}$, hoặc $\left(2^3\right)^4=2^7$. Vì sao sai: nhân hai lũy thừa cùng cơ số thì cộng số mũ; lũy thừa của lũy thừa thì nhân số mũ. Đúng: $2^3\cdot2^4=2^7$ và $\left(2^3\right)^4=2^{12}$.
-- **Tách lũy thừa của một tổng.** Sai: $(2+3)^2=2^2+3^2=13$. Vì sao sai: quy tắc chỉ dành cho tích và thương. Đúng: $(2+3)^2=5^2=25$.
+- **Nhầm dấu.** **Dòng sai** $(-2)^2=-4$, hoặc $-2^2=4$. **Vì sao?** $(-2)^2$ nâng cả số $-2$ lên bình phương, còn $-2^2$ chỉ nâng số $2$ lên bình phương rồi mới lấy số đối. **Sửa lại** $(-2)^2=4$ và $-2^2=-4$.
+- **Chỉ nâng tử (hoặc mẫu) lên lũy thừa.** **Dòng sai** $\left(\dfrac23\right)^2=\dfrac{2^2}{3}=\dfrac43$. **Vì sao?** Lũy thừa của cả phân số là tích hai phân số giống nhau, nên cả tử và mẫu đều nhân hai lần. **Sửa lại** $\left(\dfrac23\right)^2=\dfrac{2^2}{3^2}=\dfrac49$.
+- **Lẫn quy tắc cộng và nhân số mũ.** **Dòng sai** $2^3\cdot2^4=2^{12}$, hoặc $\left(2^3\right)^4=2^7$. **Vì sao?** Nhân hai lũy thừa cùng cơ số thì cộng số mũ; lũy thừa của lũy thừa thì nhân số mũ. **Sửa lại** $2^3\cdot2^4=2^7$ và $\left(2^3\right)^4=2^{12}$.
+- **Tách lũy thừa của một tổng.** **Dòng sai** $(2+3)^2=2^2+3^2=13$. **Vì sao?** Quy tắc chỉ dành cho tích và thương. **Sửa lại** $(2+3)^2=5^2=25$.
 :::
 
 **Kết nối.** Bài này dựa trên lũy thừa của số tự nhiên ở lớp 6 và các phép tính với số hữu tỉ. Các quy tắc ở đây sẽ còn dùng khi ta học số thực và căn bậc hai, và trong các môn khoa học khi viết những số rất lớn, rất nhỏ.
@@ -241,7 +241,7 @@ Vậy bể nước cạnh $\dfrac32$ m chứa $3375$ lít, và cạnh gấp đô
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi bình phương phân số, em bình phương những phần nào?
 
 :::exercise
 Tính:

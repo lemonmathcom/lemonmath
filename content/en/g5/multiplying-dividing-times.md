@@ -106,9 +106,9 @@ $$1\text{ h }30\text{ min}\times12=12\text{ h }360\text{ min}=18\text{ h}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to regroup $60$ minutes as $1$ hour.** Wrong: $1$ h $25$ min $\times3=3$ h $75$ min. Why it is wrong: $75$ minutes is more than $1$ hour. Right: $4$ h $15$ min.
-- **Dropping the spare hour when dividing.** Wrong: $7$ h $30$ min $\div3=2$ h $10$ min (working out $30\div3$ and dropping the spare $1$ hour). Why it is wrong: the spare hour still has to be divided. Right: $2$ h $30$ min.
-- **Writing the minutes after the decimal point of the hours.** Wrong: $1$ h $25$ min $\times3=4.15$ h. Why it is wrong: $15$ minutes is $0.25$ hour, not $0.15$ hour. Right: $4$ h $15$ min, which is $4.25$ h.
+- **Forgetting to regroup $60$ minutes as $1$ hour.** **Incorrect** $1$ h $25$ min $\times3=3$ h $75$ min. **Why?** $75$ minutes is more than $1$ hour. **Correction** $4$ h $15$ min.
+- **Dropping the spare hour when dividing.** **Incorrect** $7$ h $30$ min $\div3=2$ h $10$ min (working out $30\div3$ and dropping the spare $1$ hour). **Why?** The spare hour still has to be divided. **Correction** $2$ h $30$ min.
+- **Writing the minutes after the decimal point of the hours.** **Incorrect** $1$ h $25$ min $\times3=4.15$ h. **Why?** $15$ minutes is $0.25$ hour, not $0.15$ hour. **Correction** $4$ h $15$ min, which is $4.25$ h.
 :::
 
 ## Key terms
@@ -134,7 +134,7 @@ $$1\text{ h }30\text{ min}\times12=12\text{ h }360\text{ min}=18\text{ h}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** After multiplying the minutes, can you exchange any for whole hours?
 
 :::exercise
 Work out:

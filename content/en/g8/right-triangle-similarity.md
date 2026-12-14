@@ -56,7 +56,7 @@ Let $ABC$ (right-angled at $A$) and $A'B'C'$ (right-angled at $A'$) be two right
 
 In condition 3, let $k=\dfrac{B'C'}{BC}=\dfrac{A'B'}{AB}$. By Pythagoras' theorem, we have
 $$A'C'^2=B'C'^2-A'B'^2=k^2BC^2-k^2AB^2=k^2(BC^2-AB^2)=k^2AC^2.$$
-Hence $A'C'=k\cdot AC$, so all three sides are proportional. So condition 3 is really the SSS condition, but we only need two pairs of sides because Pythagoras' theorem supplies the third pair for free.
+Hence $A'C'=k\cdot AC$, meaning all three sides are proportional. Condition 3 is therefore the SSS condition requiring only two pairs of sides because Pythagoras' theorem supplies the third pair automatically.
 
 Notice that one pair of proportional sides is not enough: two right-angled triangles with one leg twice as long as the other can still have very different shapes.
 
@@ -189,9 +189,9 @@ So the tree is $6$ m tall.
 :::
 
 :::warning Common mistakes
-- **Pairing the wrong sides.** Wrong: for two right-angled triangles with legs $3$, $4$ and $8$, $6$, writing $\dfrac38$ and $\dfrac46$ and concluding they are not similar. Why it is wrong: a short leg was paired with a long leg. Right: pair short with short, $\dfrac36=\dfrac48=\dfrac12$, so the triangles are similar.
-- **Only one pair of proportional sides.** Wrong: two right-angled triangles have legs $3$ and $6$, so they are similar. Why it is wrong: the other legs could be $4$ and $5$, and then $\dfrac63=2$ but $\dfrac54\neq2$. Right: we need two pairs of proportional sides, or one pair of equal acute angles.
-- **Using the hypotenuse–leg condition without a right angle.** Wrong: triangle $ABC$ has $AB=3$, $BC=5$, $AC=6$ and triangle $A'B'C'$ has $A'B'=6$, $B'C'=10$, $A'C'=7$; since $\dfrac{6}{3}=\dfrac{10}{5}$, they are similar. Why it is wrong: neither triangle is right-angled, and $\dfrac{A'C'}{AC}=\dfrac76\neq2$. Right: check for a right angle before using the condition.
+- **Pairing the wrong sides.** **Incorrect** for two right-angled triangles with legs $3$, $4$ and $8$, $6$, writing $\dfrac38$ and $\dfrac46$ and concluding they are not similar. **Why?** a short leg was paired with a long leg. **Correction** Pair short with short, $\dfrac36=\dfrac48=\dfrac12$, so the triangles are similar.
+- **Only one pair of proportional sides.** **Incorrect** two right-angled triangles have legs $3$ and $6$, so they are similar. **Why?** The other legs could be $4$ and $5$, and then $\dfrac63=2$ but $\dfrac54\neq2$. **Correction** We need two pairs of proportional sides, or one pair of equal acute angles.
+- **Using the hypotenuse–leg condition without a right angle.** **Incorrect** triangle $ABC$ has $AB=3$, $BC=5$, $AC=6$ and triangle $A'B'C'$ has $A'B'=6$, $B'C'=10$, $A'C'=7$; since $\dfrac{6}{3}=\dfrac{10}{5}$, they are similar. **Why?** Neither triangle is right-angled, and $\dfrac{A'C'}{AC}=\dfrac76\neq2$. **Correction** Check for a right angle before using the condition.
 :::
 
 **Connections.** This lesson builds on the AA, SAS and SSS conditions for general triangles and on Pythagoras' theorem. It prepares for trigonometry in right-angled triangles in grade 9: the triangles $HBA$, $HAC$ and $ABC$ from the altitude example are where those formulas come from.
@@ -220,7 +220,7 @@ So the tree is $6$ m tall.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What is the sum of the acute angles of a right triangle?
 
 :::exercise
 Triangle $ABC$ is right-angled at $A$ with $\angle B=50^\circ$ and triangle $DEF$ is right-angled at $D$ with $\angle F=40^\circ$. Prove that $\triangle ABC\backsim\triangle DEF$.

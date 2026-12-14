@@ -3,6 +3,10 @@ title: Online Probability Simulator – Coins, Dice, Balls and Spinners
 description: Toss a coin, roll dice, draw balls from a box or spin a spinner up to 10,000 times. Compare the results with theoretical probability using frequency tables and charts.
 ---
 
+## Try an example
+
+Does a fair coin have to land heads five times in ten tosses? Write down your prediction. Try several runs of ten tosses. How often do two runs give the same number of heads?
+
 ## How to use it
 
 1. Pick an experiment in the row of buttons: toss a coin, roll a die, roll two dice, draw a ball from a box, or spinner.

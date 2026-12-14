@@ -7,6 +7,8 @@ type: test
 
 Trước khi vào phòng thi thật, bạn nên biết mình đang đứng ở đâu. Đây là trọn phần trắc nghiệm theo cấu trúc đề AP Calculus AB từ tháng 5/2027, để bạn làm thử trong điều kiện gần giống thật. Mọi câu hỏi đều do Lemonmath soạn: đây không phải câu hỏi AP thật, nhưng bám theo các unit và kiểu câu chính thức. Phần trắc nghiệm chiếm một nửa điểm AP. Với nửa còn lại, hãy luyện các câu tự luận đã công bố cùng bài [Các dạng câu tự luận AP Calculus và cách trình bày](lesson:apcalc-frq-strategies).
 
+Đánh dấu những câu bạn hiểu đồ thị nhưng chưa viết được biểu thức. Sau buổi làm đề, chọn một câu và diễn đạt bằng lời điều cần tính trước khi đặt bút viết công thức.
+
 ## Cách làm đề
 
 | | Part A | Part B |

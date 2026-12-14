@@ -162,9 +162,9 @@ $$30+31+31=92\ \text{(ngày)}.$$
 **Kết nối.** Khi tính thời gian, em dùng cả bốn phép tính: cộng và trừ để tìm khoảng thời gian, nhân để đổi số phút ($n\times5$) và chia để đổi ngày ra tuần. Đây là những phép tính em đã học ở các bài trước.
 
 :::warning Những lỗi em hay gặp
-- **Đọc kim dài chỉ số $3$ là $3$ phút.** Sai: kim dài chỉ số $3$ là $3$ phút. Vì sao sai: mỗi số cách nhau $5$ phút. Đúng: kim dài chỉ số $3$ là $3\times5=15$ phút.
-- **Đọc giờ kém sai giờ.** Sai: $8$ giờ $50$ phút là $8$ giờ kém $10$ phút. Vì sao sai: sau $8$ giờ $50$ phút, $10$ phút nữa mới tới $9$ giờ. Đúng: $8$ giờ $50$ phút là $9$ giờ kém $10$ phút.
-- **Trừ thời gian sai.** Sai: từ $7$ giờ $40$ phút đến $9$ giờ $15$ phút là $2$ giờ $25$ phút. Vì sao sai: em lấy $9-7=2$ và $40-15=25$, nhưng $15$ phút không trừ được $40$ phút. Đúng: $1$ giờ $35$ phút.
+- **Đọc kim dài chỉ số $3$ là $3$ phút.** **Dòng sai** kim dài chỉ số $3$ là $3$ phút. **Vì sao?** Mỗi số cách nhau $5$ phút. **Sửa lại** Kim dài chỉ số $3$ là $3\times5=15$ phút.
+- **Đọc giờ kém sai giờ.** **Dòng sai** $8$ giờ $50$ phút là $8$ giờ kém $10$ phút. **Vì sao?** Sau $8$ giờ $50$ phút, $10$ phút nữa mới tới $9$ giờ. **Sửa lại** $8$ giờ $50$ phút là $9$ giờ kém $10$ phút.
+- **Trừ thời gian sai.** **Dòng sai** từ $7$ giờ $40$ phút đến $9$ giờ $15$ phút là $2$ giờ $25$ phút. **Vì sao?** Em lấy $9-7=2$ và $40-15=25$, nhưng $15$ phút không trừ được $40$ phút. **Sửa lại** $1$ giờ $35$ phút.
 :::
 
 ## Thuật ngữ
@@ -191,7 +191,7 @@ $$30+31+31=92\ \text{(ngày)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Kim ngắn vừa đi qua số mấy?
 
 :::exercise
 Kim ngắn của một đồng hồ ở giữa số $5$ và số $6$, kim dài chỉ số $6$. Đồng hồ chỉ mấy giờ?

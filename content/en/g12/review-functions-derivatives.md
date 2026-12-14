@@ -193,6 +193,8 @@ Check A: $y'=3(x-1)(x-3)$, $y(1)=3$, $y(3)=-1$, matching the figure. The answer 
 
 Each exercise comes with the facts you need and a few steps to get started. Try it yourself first, then open the solution. A mistake you find and fix on your own is usually remembered longer than a solution you read straight away.
 
+**A question to start with.** At which points should you compare derivative signs on either side?
+
 :::exercise Multiple choice
 How many turning points does $y=x^4-2x^2+1$ have?
 A. $3$.

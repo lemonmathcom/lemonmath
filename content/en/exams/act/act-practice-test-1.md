@@ -7,6 +7,8 @@ type: test
 
 Reading about a test is one thing; sitting through it against the clock is another. This practice test lets you try exactly that. It follows the enhanced ACT Math format: **45 questions, 50 minutes, 4 answer options, calculator allowed, no penalty for wrong answers**. All questions are written by Lemonmath; they are not real ACT questions, but they cover the official content areas at the level of the test. The questions get gradually harder, as on the real test.
 
+Note the minutes left after each group of questions. Find the stretch that took longest and try a shorter approach to one of those questions.
+
 ## How to take this test
 
 1. Set a timer for **50 minutes** (about 67 seconds per question) and work without looking at the solutions.

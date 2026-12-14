@@ -133,9 +133,9 @@ Answer: $53\,650$ kg of rice.
 **Connection.** The method here is exactly the one you used for four-digit numbers, with one more place. Addition and subtraction are still inverse operations: if $a+b=c$ then $c-b=a$. You can use this to check an answer, and later to round and estimate results.
 
 :::warning Mistakes to watch out for
-- **Forgetting to regroup in an addition.** Wrong: $47\,586+28\,749=65\,225$. Why it is wrong: in each column only the ones digit of the total was written and the $1$ was forgotten. Right: $47\,586+28\,749=76\,335$.
-- **Subtracting the smaller digit from the larger in every column.** Wrong: $52\,304-18\,765=46\,461$. Why it is wrong: in each column the larger digit was taken away from the smaller one, even when the smaller digit is on top. Right: $52\,304-18\,765=33\,539$.
-- **Numbers not lined up in columns.** Wrong: $45\,678+934=55\,018$. Why it is wrong: $934$ was written one place too far to the left, so $45\,678$ was added to $9\,340$. Right: $45\,678+934=46\,612$.
+- **Forgetting to regroup in an addition.** **Incorrect** $47\,586+28\,749=65\,225$. **Why?** In each column only the ones digit of the total was written and the $1$ was forgotten. **Correction** $47\,586+28\,749=76\,335$.
+- **Subtracting the smaller digit from the larger in every column.** **Incorrect** $52\,304-18\,765=46\,461$. **Why?** In each column the larger digit was taken away from the smaller one, even when the smaller digit is on top. **Correction** $52\,304-18\,765=33\,539$.
+- **Numbers not lined up in columns.** **Incorrect** $45\,678+934=55\,018$. **Why?** $934$ was written one place too far to the left, so $45\,678$ was added to $9\,340$. **Correction** $45\,678+934=46\,612$.
 :::
 
 ## Key terms
@@ -164,7 +164,7 @@ Answer: $53\,650$ kg of rice.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Have you lined up the ten thousands?
 
 :::exercise
 Set out in columns and work out: $23\,145+61\,432$.

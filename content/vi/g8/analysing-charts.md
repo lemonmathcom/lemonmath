@@ -185,9 +185,9 @@ Vậy lượng điện giảm khoảng $20{,}7\%$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **So sánh số lượng khi tổng khác nhau.** Sai: "lớp A có $12$ bạn giỏi, lớp B có $15$ bạn giỏi nên lớp B giỏi hơn" khi lớp A có $40$ bạn, lớp B có $60$ bạn. Lí do sai: $\dfrac{12}{40}=30\%$ còn $\dfrac{15}{60}=25\%$. Đúng: so sánh bằng tỉ lệ phần trăm.
-- **Chia cho giá trị mới khi tính phần trăm tăng.** Sai: từ $52$ lên $56$, tăng $\dfrac{4}{56}\approx7{,}1\%$. Lí do sai: phần trăm thay đổi so với mức ban đầu. Đúng: $\dfrac{4}{52}\approx7{,}7\%$.
-- **Không nhìn gốc của trục.** Sai: kết luận "doanh thu tăng gấp ba" chỉ vì cột cao gấp ba. Lí do sai: trục bắt đầu từ $50$ chứ không phải $0$. Đúng: đọc giá trị ghi trên cột rồi mới so sánh.
+- **So sánh số lượng khi tổng khác nhau.** **Dòng sai** "lớp A có $12$ bạn giỏi, lớp B có $15$ bạn giỏi nên lớp B giỏi hơn" khi lớp A có $40$ bạn, lớp B có $60$ bạn. **Vì sao?** $\dfrac{12}{40}=30\%$ còn $\dfrac{15}{60}=25\%$. **Sửa lại** So sánh bằng tỉ lệ phần trăm.
+- **Chia cho giá trị mới khi tính phần trăm tăng.** **Dòng sai** từ $52$ lên $56$, tăng $\dfrac{4}{56}\approx7{,}1\%$. **Vì sao?** Phần trăm thay đổi so với mức ban đầu. **Sửa lại** $\dfrac{4}{52}\approx7{,}7\%$.
+- **Không nhìn gốc của trục.** **Dòng sai** kết luận "doanh thu tăng gấp ba" chỉ vì cột cao gấp ba. **Vì sao?** Trục bắt đầu từ $50$ chứ không phải $0$. **Sửa lại** Đọc giá trị ghi trên cột rồi mới so sánh.
 :::
 
 **Kết nối.** Bài này dùng lại tần số tương đối và các loại biểu đồ của bài [thu thập và phân loại dữ liệu](lesson:g8-collecting-classifying-data), và tỉ số phần trăm của các lớp dưới. Kĩ năng đọc biểu đồ có ích trong mọi môn học và khi bạn đọc tin tức: hãy luôn hỏi "số liệu thật là bao nhiêu?" trước khi tin vào hình dáng của biểu đồ.
@@ -216,7 +216,7 @@ Vậy lượng điện giảm khoảng $20{,}7\%$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Cả hình tròn đại diện cho bao nhiêu học sinh?
 
 :::exercise
 Biểu đồ hình quạt tròn cho biết $150$ học sinh chọn câu lạc bộ: Bóng đá $40\%$, Âm nhạc $30\%$, Mỹ thuật $20\%$, Cờ vua $10\%$. Tính số học sinh của mỗi câu lạc bộ.

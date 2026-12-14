@@ -274,9 +274,9 @@ Since $C$ lies inside the angle $xOy$, the ray $OC$ lies between the rays $Ox$ a
 :::
 
 :::warning Common mistakes
-- **Writing the vertices in the wrong order.** Wrong: we have $AB=MN$ and $BC=NP$, yet we write $\triangle ABC\equiv\triangle NMP$. Why it is wrong: that says $A$ corresponds to $N$, but $A$ corresponds to $M$. Right: $\triangle ABC\equiv\triangle MNP$.
-- **Thinking that equal angles are enough.** Wrong: "Two equilateral triangles both have three angles of $60^\circ$, so they are congruent." Why it is wrong: an equilateral triangle of side $3$ cm and one of side $5$ cm have the same angles but do not fit on each other. Right: we need three pairs of equal *sides* (SSS).
-- **Forgetting the common side.** Wrong: writing only $OA=OB$ and $AC=BC$ and then concluding SSS. Why it is wrong: SSS needs three pairs of sides, and the common side $OC$ is one of them. Right: add "$OC$ is a common side".
+- **Writing the vertices in the wrong order.** **Incorrect** we have $AB=MN$ and $BC=NP$, yet we write $\triangle ABC\equiv\triangle NMP$. **Why?** That says $A$ corresponds to $N$, but $A$ corresponds to $M$. **Correction** $\triangle ABC\equiv\triangle MNP$.
+- **Thinking that equal angles are enough.** **Incorrect** "Two equilateral triangles both have three angles of $60^\circ$, so they are congruent." **Why?** An equilateral triangle of side $3$ cm and one of side $5$ cm have the same angles but do not fit on each other. **Correction** We need three pairs of equal *sides* (SSS).
+- **Forgetting the common side.** **Incorrect** writing only $OA=OB$ and $AC=BC$ and then concluding SSS. **Why?** SSS needs three pairs of sides, and the common side $OC$ is one of them. **Correction** Add "$OC$ is a common side".
 :::
 
 **Connections.** This lesson reuses the angle sum of a triangle, adjacent angles on a straight line and parallel lines as tools for proof; the next two lessons add the congruence conditions that involve angles.
@@ -308,7 +308,7 @@ The carpenter from the opening can relax: three timber pieces of the same length
 
 ## Practice
 
-Each exercise has what you need and hints for the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which sides correspond according to the order of the vertices?
 
 :::exercise
 Given $\triangle ABC\equiv\triangle DEF$ with $AB=4$ cm, $\angle A=50^\circ$ and $\angle B=70^\circ$, find $DE$ and $\angle F$.

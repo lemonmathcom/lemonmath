@@ -224,7 +224,7 @@ Câu hỏi đầu bài tưởng phải thử rất nhiều phương án, hoá ra
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước; bài nào có miền nghiệm thì nên vẽ phác ra giấy, nhìn hình sẽ thấy ngay đỉnh nào cần tìm. Sau đó hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Thỏa một bất phương trình đã đủ để kết luận chưa?
 
 :::exercise
 Cặp nào trong $(2; 1)$, $(0; 0)$, $(5; 1)$ là nghiệm của hệ $\begin{cases} x+y\ge 2\\ x-y\le 3 \end{cases}$?

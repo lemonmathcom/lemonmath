@@ -134,9 +134,9 @@ Answer: $175\,870\,000$ dong.
 **Connection.** Addition and subtraction are still inverse operations: if $a+b=c$ then $c-b=a$. You can use this to check an answer. Estimating by rounding helps you spot answers that are far wrong, for example wrong by a whole place.
 
 :::warning Mistakes to watch out for
-- **Forgetting to regroup in an addition.** Wrong: $468\,957+376\,849=734\,796$. Why it is wrong: in each column only the ones digit of the total was written and the $1$ was forgotten. Right: $468\,957+376\,849=845\,806$.
-- **Subtracting the smaller digit from the larger in every column.** Wrong: $500\,000-237\,469=337\,469$. Why it is wrong: in each column the larger digit was taken away from the smaller one, even when the smaller digit is on top. Right: $500\,000-237\,469=262\,531$.
-- **Numbers not lined up in columns.** Wrong: $234\,567+45\,678=691\,347$. Why it is wrong: $45\,678$ was written one place too far to the left, so $234\,567$ was added to $456\,780$. Right: $234\,567+45\,678=280\,245$.
+- **Forgetting to regroup in an addition.** **Incorrect** $468\,957+376\,849=734\,796$. **Why?** In each column only the ones digit of the total was written and the $1$ was forgotten. **Correction** $468\,957+376\,849=845\,806$.
+- **Subtracting the smaller digit from the larger in every column.** **Incorrect** $500\,000-237\,469=337\,469$. **Why?** In each column the larger digit was taken away from the smaller one, even when the smaller digit is on top. **Correction** $500\,000-237\,469=262\,531$.
+- **Numbers not lined up in columns.** **Incorrect** $234\,567+45\,678=691\,347$. **Why?** $45\,678$ was written one place too far to the left, so $234\,567$ was added to $456\,780$. **Correction** $234\,567+45\,678=280\,245$.
 :::
 
 ## Key terms
@@ -165,7 +165,7 @@ Answer: $175\,870\,000$ dong.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which column helps you check that the numbers line up?
 
 :::exercise
 Set out in columns and work out: $524\,163+365\,214$.

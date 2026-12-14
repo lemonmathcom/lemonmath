@@ -177,8 +177,8 @@ Answer: $95^\circ$, an obtuse angle.
 **Connection.** You reuse what you learned about clocks: each hour is $30^\circ$, so the hands of a clock at $3$ o'clock, $6$ o'clock and $9$ o'clock make a right angle, a straight angle and a right angle. In later years you will use angles to draw and study shapes such as triangles and rhombuses.
 
 :::warning Mistakes to watch out for
-- **Reading the wrong row of numbers on the protractor.** Wrong: reading the angle in the first picture as $130^\circ$. Why it is wrong: a protractor has two rows of numbers, and the row that starts from $0$ at the other arm was read. Right: choose the row whose $0$ mark lines up with the arm $BA$, which gives $50^\circ$.
-- **Calling a right angle an obtuse angle.** Wrong: $90^\circ$ is an obtuse angle. Why it is wrong: an obtuse angle must be more than $90^\circ$. Right: $90^\circ$ is a right angle.
+- **Reading the wrong row of numbers on the protractor.** **Incorrect** reading the angle in the first picture as $130^\circ$. **Why?** a protractor has two rows of numbers, and the row that starts from $0$ at the other arm was read. **Correction** Choose the row whose $0$ mark lines up with the arm $BA$, which gives $50^\circ$.
+- **Calling a right angle an obtuse angle.** **Incorrect** $90^\circ$ is an obtuse angle. **Why?** An obtuse angle must be more than $90^\circ$. **Correction** $90^\circ$ is a right angle.
 - **Forgetting the degree sign.** Wrong: $\angle ABC=50$. Right: $\angle ABC=50^\circ$.
 :::
 
@@ -205,7 +205,7 @@ Answer: $95^\circ$, an obtuse angle.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Is the given angle smaller or larger than a right angle?
 
 :::exercise
 An angle measures $65^\circ$. What kind of angle is it?

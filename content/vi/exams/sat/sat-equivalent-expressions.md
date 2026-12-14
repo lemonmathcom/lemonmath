@@ -142,6 +142,8 @@ Bạn gõ biểu thức ban đầu thành một dòng `y=`, mỗi phương án t
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Số mũ ngoài ngoặc tác động lên những thừa số nào?
+
 :::exercise Trắc nghiệm
 Biểu thức nào tương đương với $\dfrac{(3a^2b)^3}{9ab^2}$, với $a$ và $b$ khác $0$?
 A. $a^5b$

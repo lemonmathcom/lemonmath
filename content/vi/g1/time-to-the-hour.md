@@ -119,9 +119,9 @@ $$\text{thứ hai} \to 1\ (\text{thứ ba}) \to 2 \to 3 \to 4\ (\text{thứ sáu
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đọc nhầm kim.** Sai: kim dài chỉ số 12, kim ngắn chỉ số 3, em đọc là 12 giờ. Vì sao sai: kim ngắn mới chỉ giờ. Đúng: 3 giờ.
-- **Nhầm thứ tự ngày.** Sai: sau thứ sáu là chủ nhật. Vì sao sai: giữa thứ sáu và chủ nhật còn có thứ bảy. Đúng: thứ sáu, thứ bảy, chủ nhật.
-- **Nhầm hôm qua với ngày mai.** Sai: hôm nay là thứ tư thì hôm qua là thứ năm. Vì sao sai: hôm qua là ngày đã qua, đứng trước hôm nay. Đúng: hôm qua là thứ ba.
+- **Đọc nhầm kim.** **Dòng sai** kim dài chỉ số 12, kim ngắn chỉ số 3, em đọc là 12 giờ. **Vì sao?** Kim ngắn mới chỉ giờ. **Sửa lại** 3 giờ.
+- **Nhầm thứ tự ngày.** **Dòng sai** sau thứ sáu là chủ nhật. **Vì sao?** Giữa thứ sáu và chủ nhật còn có thứ bảy. **Sửa lại** Thứ sáu, thứ bảy, chủ nhật.
+- **Nhầm hôm qua với ngày mai.** **Dòng sai** hôm nay là thứ tư thì hôm qua là thứ năm. **Vì sao?** Hôm qua là ngày đã qua, đứng trước hôm nay. **Sửa lại** Hôm qua là thứ ba.
 :::
 
 ## Thuật ngữ
@@ -149,7 +149,7 @@ $$\text{thứ hai} \to 1\ (\text{thứ ba}) \to 2 \to 3 \to 4\ (\text{thứ sáu
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Kim nào chỉ giờ?
 
 :::exercise
 Đồng hồ có kim dài chỉ số 12 và kim ngắn chỉ số 8. Đồng hồ chỉ mấy giờ?

@@ -171,9 +171,9 @@ Vậy độ dốc là $0{,}075$ ($7{,}5\%$) và đi ngang $100$ m thì đường
 :::
 
 :::warning Những sai lầm thường gặp
-- **Lấy hệ số tự do làm hệ số góc.** Sai: hệ số góc của $y=3x-2$ là $-2$. Lí do sai: hệ số góc là hệ số của $x$, còn $-2$ là tung độ của giao điểm với trục tung. Đúng: hệ số góc của $y=3x-2$ là $3$.
-- **Đảo thứ tự khi tính hệ số góc.** Sai: $a=\dfrac{y_2-y_1}{x_1-x_2}$. Lí do sai: hiệu ở tử và ở mẫu phải cùng thứ tự điểm nên $a$ bị đổi dấu; với $A(1; 2)$, $B(3; 8)$ ta được $-3$ trong khi đường đi lên. Đúng: $a=\dfrac{y_2-y_1}{x_2-x_1}$.
-- **Cho rằng cùng hệ số góc là song song.** Sai: $y=2x+1$ và $y=2x+1$ song song. Lí do sai: hai đường trùng nhau khi cả $b$ cũng bằng nhau. Đúng: song song cần $a=a'$ và $b\neq b'$.
+- **Lấy hệ số tự do làm hệ số góc.** **Dòng sai** hệ số góc của $y=3x-2$ là $-2$. **Vì sao?** Hệ số góc là hệ số của $x$, còn $-2$ là tung độ của giao điểm với trục tung. **Sửa lại** Hệ số góc của $y=3x-2$ là $3$.
+- **Đảo thứ tự khi tính hệ số góc.** **Dòng sai** $a=\dfrac{y_2-y_1}{x_1-x_2}$. **Vì sao?** Hiệu ở tử và ở mẫu phải cùng thứ tự điểm nên $a$ bị đổi dấu; với $A(1; 2)$, $B(3; 8)$ ta được $-3$ trong khi đường đi lên. **Sửa lại** $a=\dfrac{y_2-y_1}{x_2-x_1}$.
+- **Cho rằng cùng hệ số góc là song song.** **Dòng sai** $y=2x+1$ và $y=2x+1$ song song. **Vì sao?** Hai đường trùng nhau khi cả $b$ cũng bằng nhau. **Sửa lại** Song song cần $a=a'$ và $b\neq b'$.
 :::
 
 **Kết nối.** Bài này dùng hàm số, đồ thị và mặt phẳng toạ độ ở bài [khái niệm hàm số và đồ thị của hàm số](lesson:intro-functions-graphs), cùng phương trình bậc nhất để tìm giao điểm. Trong thực tế, hệ số góc là "tốc độ thay đổi": độ dốc của đường, giá mỗi gigabyte của gói cước, vận tốc của chuyển động đều.
@@ -202,7 +202,7 @@ Vậy độ dốc là $0{,}075$ ($7{,}5\%$) và đi ngang $100$ m thì đường
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Sau khi sắp xếp lại, hệ số nào đứng ngay trước biến?
 
 :::exercise
 Xác định hệ số góc $a$ và hệ số $b$ của mỗi hàm số:

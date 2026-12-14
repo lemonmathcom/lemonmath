@@ -249,10 +249,10 @@ So Mai gets an isosceles trapezium with an area of $50\ \text{cm}^2$.
 :::
 
 :::warning Common mistakes
-- **Taking a diagonal of a rectangle as a line of symmetry.** Wrong: "A diagonal splits the rectangle into two equal halves, so it is a line of symmetry." Why it is wrong: folded along a diagonal, the two halves do not coincide. Right: a rectangle has only $2$ lines of symmetry, the two lines joining midpoints of opposite sides.
-- **Thinking a parallelogram has a line of symmetry.** Wrong: "A parallelogram looks balanced, so it has a line of symmetry." Why it is wrong: its balance comes from a half-turn, not from folding. Right: a parallelogram has a centre of symmetry but no line of symmetry.
-- **Thinking every shape with a line of symmetry has a centre of symmetry.** Wrong: "An equilateral triangle has $3$ lines of symmetry, so it has a centre of symmetry." Why it is wrong: an equilateral triangle turned half a turn comes out upside down. Right: an equilateral triangle has no centre of symmetry.
-- **Turning less than half a turn.** Wrong: "A square turned a quarter turn lands on itself, so that point is a centre of symmetry." Why it is wrong: a centre of symmetry is defined by a **half** turn. Right: a square has a centre of symmetry because it also lands on itself after half a turn.
+- **Taking a diagonal of a rectangle as a line of symmetry.** **Incorrect** "A diagonal splits the rectangle into two equal halves, so it is a line of symmetry." **Why?** Folded along a diagonal, the two halves do not coincide. **Correction** a rectangle has only $2$ lines of symmetry, the two lines joining midpoints of opposite sides.
+- **Thinking a parallelogram has a line of symmetry.** **Incorrect** "A parallelogram looks balanced, so it has a line of symmetry." **Why?** Its balance comes from a half-turn, not from folding. **Correction** a parallelogram has a centre of symmetry but no line of symmetry.
+- **Thinking every shape with a line of symmetry has a centre of symmetry.** **Incorrect** "An equilateral triangle has $3$ lines of symmetry, so it has a centre of symmetry." **Why?** An equilateral triangle turned half a turn comes out upside down. **Correction** An equilateral triangle has no centre of symmetry.
+- **Turning less than half a turn.** **Incorrect** "A square turned a quarter turn lands on itself, so that point is a centre of symmetry." **Why?** a centre of symmetry is defined by a **half** turn. **Correction** a square has a centre of symmetry because it also lands on itself after half a turn.
 :::
 
 ## Key terms
@@ -281,7 +281,7 @@ The paper heart is even because the fold is its line of symmetry. The playing ca
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which fold would make the two parts match exactly?
 
 :::exercise
 State the number of lines of symmetry of each shape: equilateral triangle, rhombus, parallelogram, regular hexagon, circle.

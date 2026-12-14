@@ -114,9 +114,9 @@ Many scientific calculators have a mode for solving two simultaneous linear equa
 :::
 
 :::warning Common mistakes
-- **Forgetting to multiply the right-hand side.** Wrong: multiplying $2x+3y=8$ by $2$ gives $4x+6y=8$. Why it is wrong: both sides must be multiplied, including the right-hand side. Right: $4x+6y=16$.
-- **Sign errors when subtracting.** Wrong: $(5x-2y)-(3x+2y)=2x$. Why it is wrong: $-2y-2y=-4y$, and those two terms do not cancel. Right: $2x-4y$; when the coefficients are opposite you should **add**.
-- **The wrong conclusion from $0x=1$.** Wrong: "$0x=1$, so $x=0$". Why it is wrong: $0\cdot0=0\neq1$. Right: $0x=1$ has no solution, so the simultaneous equations have no solution.
+- **Forgetting to multiply the right-hand side.** **Incorrect** multiplying $2x+3y=8$ by $2$ gives $4x+6y=8$. **Why?** Both sides must be multiplied, including the right-hand side. **Correction** $4x+6y=16$.
+- **Sign errors when subtracting.** **Incorrect** $(5x-2y)-(3x+2y)=2x$. **Why?** $-2y-2y=-4y$, and those two terms do not cancel. **Correction** $2x-4y$; when the coefficients are opposite you should **add**.
+- **The wrong conclusion from $0x=1$.** **Incorrect** "$0x=1$, so $x=0$". **Why?** $0\cdot0=0\neq1$. **Correction** $0x=1$ has no solution, so the simultaneous equations have no solution.
 :::
 
 ## Key terms
@@ -143,6 +143,8 @@ Back to the canteen: once one unknown disappears, the price of each item follows
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.
+
+**A question to start with.** Which variable is already expressed in terms of the other?
 
 :::exercise
 Solve $\begin{cases} x=2y\\ x+y=9 \end{cases}$ by substitution.

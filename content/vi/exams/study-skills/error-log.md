@@ -14,6 +14,8 @@ type: guide
 
 Mỗi câu sai đều chứa một bài học, nhưng phần lớn học sinh bỏ nó đi: xem đáp án, nghĩ "à, ra vậy", rồi làm tiếp. Một tuần sau, lại sai đúng chỗ đó. Vậy làm sao để một lỗi chỉ xảy ra một lần? Sổ lỗi sai là câu trả lời. Đó là một cuốn vở, hoặc một trang trong điện thoại, giữ lại các lỗi cho đến khi chúng được sửa. Đây là công cụ ôn thi đơn giản nhất, và cũng là một trong những công cụ hiệu quả nhất, vì nó biến chính các lỗi của bạn thành một ngân hàng câu hỏi riêng, kiểm tra bạn đúng ở chỗ bạn còn yếu.
 
+“Sai dấu” có thể khó hiểu khi bạn mở vở sau một tuần. Thử ghi “Mình quên đổi chiều bất đẳng thức khi chia hai vế cho số âm”. Lần tới bạn sẽ biết cần nhìn vào dòng nào.
+
 ## Bốn dòng cho mỗi lỗi
 
 | Dòng | Ghi gì | Ví dụ |
@@ -86,7 +88,7 @@ Cuối mỗi tuần, bạn thử nhìn sổ lỗi sai như một bộ dữ liệ
 
 - **Chủ đề nào xuất hiện nhiều nhất?** Đưa chúng lên đầu kế hoạch tuần sau.
 - **Loại lỗi nào xuất hiện nhiều nhất?** Lỗi khái niệm nghĩa là cần học lại bài; lỗi tính toán và đọc đề nghĩa là cần thói quen chậm lại và cẩn thận hơn; lỗi thời gian nghĩa là cần luyện thêm bộ câu trộn bấm giờ.
-- **Lỗi nào cứ quay lại?** Nhờ thầy cô hoặc bạn bè giải thích theo một cách khác.
+- **Lỗi nào cứ quay lại?** Bạn hãy nhờ thầy cô hoặc bạn bè giải thích theo một cách khác.
 
 :::warning Những cái bẫy thường gặp
 - **Chép đáp án vào dòng 3.** Chép thì bạn chưa hề tự kiểm tra. Hãy đóng đáp án lại và viết lời giải theo hiểu biết của mình.

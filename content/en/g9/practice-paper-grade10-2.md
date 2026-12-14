@@ -64,10 +64,10 @@ So the student scores $6.0$ marks and should give priority to revising geometry 
 :::
 
 :::warning Common mistakes in a second mock paper
-- **Skipping the checking period.** Wrong: handing in as soon as the last question is done. Why it is wrong: arithmetic and sign slips go undetected. Right: keep the last $15$ minutes to check the roots.
-- **Checking only half of Vieta's formulas.** Wrong: being satisfied because the sum of the roots is right. Why it is wrong: the sum can be right while the product is wrong. Right: check both the sum and the product.
-- **Spending too long on a hard part.** Wrong: staying on the last part of question $4$ while question $5$ and secure marks elsewhere are unchecked. Why it is wrong: easy marks are lost for lack of time. Right: follow the time plan and move on when a question's time is up.
-- **Forgetting to draw the figure first.** Wrong: proving a geometry result with no clear figure. Why it is wrong: vertices and angles get confused. Right: draw the figure as described and write the given values on it.
+- **Skipping the checking period.** **Incorrect** handing in as soon as the last question is done. **Why?** Arithmetic and sign slips go undetected. **Correction** Keep the last $15$ minutes to check the roots.
+- **Checking only half of Vieta's formulas.** **Incorrect** being satisfied because the sum of the roots is right. **Why?** The sum can be right while the product is wrong. **Correction** Check both the sum and the product.
+- **Spending too long on a hard part.** **Incorrect** staying on the last part of question $4$ while question $5$ and secure marks elsewhere are unchecked. **Why?** Easy marks are lost for lack of time. **Correction** Follow the time plan and move on when a question's time is up.
+- **Forgetting to draw the figure first.** **Incorrect** proving a geometry result with no clear figure. **Why?** Vertices and angles get confused. **Correction** Draw the figure as described and write the given values on it.
 :::
 
 **Connections.** Paper 2 reuses the topics already revised: expressions with roots, word problems with equations, systems of equations, Vieta's formulas, tangents and relations in a right-angled triangle. Planning the time, marking and keeping an error log continue paper 1.
@@ -97,6 +97,8 @@ So the student scores $6.0$ marks and should give priority to revising geometry 
 ## Practice
 
 Below is **paper 2**. Set a $120$-minute timer, do the paper and only then open the solutions. Questions $1$ to $5$ are the exam; the remaining exercises are about marking and planning after the paper.
+
+**A question to start with.** Which restrictions on the variable belong on your first line?
 
 :::exercise
 **Question 1.** ($2.0$ marks) Given the expression

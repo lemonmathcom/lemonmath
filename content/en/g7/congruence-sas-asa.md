@@ -269,9 +269,9 @@ So the river is $35$ m wide.
 :::
 
 :::warning Common mistakes
-- **The angle is not the included angle.** Wrong: "$AB=DE$, $AC=DF$ and $\angle B=\angle E$, so the triangles are congruent (SAS)". Why it is wrong: the angle $B$ is not between $AB$ and $AC$. For example, draw $\angle xBy=30^\circ$ and take $A$ on $Bx$ with $BA=5$ cm; the circle with centre $A$ and radius $3$ cm meets the ray $By$ at two different points $C$, giving two non-congruent triangles that all have $AB=5$ cm, $AC=3$ cm and $\angle B=30^\circ$. Right: the angle must be between the two sides.
-- **Stating equal angles without a reason.** Wrong: writing "$\angle AOB=\angle A'OB'$" and concluding at once. Why it is wrong: the reader needs to know why the angles are equal. Right: add "(vertically opposite angles)", "(alternate angles)" or "(given)".
-- **Using ASA when the side is not between the two angles.** Wrong: $\angle A=\angle D$, $\angle C=\angle F$ and $AB=DE$, so ASA. Why it is wrong: the side between $\angle A$ and $\angle C$ is $AC$, not $AB$. Right: first find $\angle B=\angle E$; then $AB$ lies between $\angle A$ and $\angle B$, and ASA applies.
+- **The angle is not the included angle.** **Incorrect** "$AB=DE$, $AC=DF$ and $\angle B=\angle E$, so the triangles are congruent (SAS)". **Why?** The angle $B$ is not between $AB$ and $AC$. For example, draw $\angle xBy=30^\circ$ and take $A$ on $Bx$ with $BA=5$ cm; the circle with centre $A$ and radius $3$ cm meets the ray $By$ at two different points $C$, giving two non-congruent triangles that all have $AB=5$ cm, $AC=3$ cm and $\angle B=30^\circ$. **Correction** The angle must be between the two sides.
+- **Stating equal angles without a reason.** **Incorrect** writing "$\angle AOB=\angle A'OB'$" and concluding at once. **Why?** The reader needs to know why the angles are equal. **Correction** Add "(vertically opposite angles)", "(alternate angles)" or "(given)".
+- **Using ASA when the side is not between the two angles.** **Incorrect** $\angle A=\angle D$, $\angle C=\angle F$ and $AB=DE$, so ASA. **Why?** The side between $\angle A$ and $\angle C$ is $AC$, not $AB$. **Correction** First find $\angle B=\angle E$; then $AB$ lies between $\angle A$ and $\angle B$, and ASA applies.
 :::
 
 **Connections.** The last lesson gave us SSS; this one adds SAS and ASA. All three say that exactly three parts are needed and they must be arranged in the right way. The next lesson looks at right-angled triangles, where the extra right angle means fewer data are needed.
@@ -303,7 +303,7 @@ The person standing at the pond at the start can now conclude: $AB=A'B'$, by mea
 
 ## Practice
 
-Each exercise has what you need and hints for the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which sides of the other triangle match the known sides?
 
 :::exercise
 Triangles $ABC$ and $MNP$ have $AB=MN$ and $BC=NP$. For each extra condition below, say whether we can conclude $\triangle ABC\equiv\triangle MNP$, and if so by which condition.

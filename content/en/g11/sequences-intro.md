@@ -144,10 +144,10 @@ So $(u_n)$ is increasing and bounded.
 :::
 
 :::warning Common mistakes
-- **Confusing $u_{n+1}$ with $u_n+1$.** Wrong: for $u_n=2n$, $u_{n+1}=2n+1$. Why it is wrong: $u_{n+1}$ is the $(n+1)$th term, found by replacing $n$ by $n+1$ in the formula. Right: $u_{n+1}=2(n+1)=2n+2$.
-- **Treating a formula guessed from a few terms as certain.** Wrong: $1, 4, 9, 16$ means $u_5=25$ for every sequence that starts like this. Why it is wrong: the sequence $n^2+(n-1)(n-2)(n-3)(n-4)$ also starts like this, but its fifth term is $49$. Right: draw a conclusion only when a formula, a recurrence relation or a description is given.
-- **Thinking an increasing sequence cannot be bounded.** Wrong: an increasing sequence always goes off to infinity. Why it is wrong: $u_n=1-\dfrac1n$ is increasing, but $u_n<1$ for all $n$. Right: an increasing sequence may still be bounded above.
-- **Thinking a sequence that is not increasing must be decreasing.** Wrong: $u_n=(-1)^n$ is not increasing, so it is decreasing. Why it is wrong: $u_1=-1<u_2=1$, but $u_2=1>u_3=-1$, so it goes up and down. Right: this sequence is neither increasing nor decreasing, but it is bounded.
+- **Confusing $u_{n+1}$ with $u_n+1$.** **Incorrect** for $u_n=2n$, $u_{n+1}=2n+1$. **Why?** $u_{n+1}$ is the $(n+1)$th term, found by replacing $n$ by $n+1$ in the formula. **Correction** $u_{n+1}=2(n+1)=2n+2$.
+- **Treating a formula guessed from a few terms as certain.** **Incorrect** $1, 4, 9, 16$ means $u_5=25$ for every sequence that starts like this. **Why?** The sequence $n^2+(n-1)(n-2)(n-3)(n-4)$ also starts like this, but its fifth term is $49$. **Correction** Draw a conclusion only when a formula, a recurrence relation or a description is given.
+- **Thinking an increasing sequence cannot be bounded.** **Incorrect** an increasing sequence always goes off to infinity. **Why?** $u_n=1-\dfrac1n$ is increasing, but $u_n<1$ for all $n$. **Correction** An increasing sequence may still be bounded above.
+- **Thinking a sequence that is not increasing must be decreasing.** **Incorrect** $u_n=(-1)^n$ is not increasing, so it is decreasing. **Why?** $u_1=-1<u_2=1$, but $u_2=1>u_3=-1$, so it goes up and down. **Correction** This sequence is neither increasing nor decreasing, but it is bounded.
 :::
 
 **Connections.** A sequence is a function of a positive integer variable, so "increasing", "decreasing" and "bounded" are the discrete versions of monotonicity and of greatest and least values of a function. The next lessons study two special kinds of sequence: arithmetic progressions (each term is a fixed number more than the previous one, like the piggy bank) and geometric progressions. Later, the question "where does the sequence head when $n$ is very large?" leads to the limit of a sequence.
@@ -179,7 +179,7 @@ So $(u_n)$ is increasing and bounded.
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** What index gives the first term?
 
 :::exercise
 Let $(u_n)$ be the sequence with $u_n=n^2-3n$. Write down the first five terms. Is $28$ a term of the sequence? If so, which term is it?

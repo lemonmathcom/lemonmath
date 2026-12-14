@@ -141,9 +141,9 @@ So $P=2$ for every $x<3$.
 
 :::warning Common mistakes
 - **Writing $\sqrt{16}=\pm4$.** Many people mix up "the square roots of a number" with the root symbol. Why it is wrong: the symbol $\sqrt{16}$ means the principal square root, which is never negative. Right: $\sqrt{16}=4$; the square roots of $16$ are $4$ and $-4$.
-- **Writing $\sqrt{a^2}=a$ for every $a$.** Wrong: $\sqrt{(-3)^2}=-3$. Why it is wrong: the principal square root is never negative. Right: $\sqrt{(-3)^2}=|-3|=3$. When the number inside is negative, the absolute value changes its sign so that the result is non-negative.
-- **Splitting the root of a sum.** Wrong: $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. Why it is wrong: a square root does not split over addition. Work out each side separately and you will see two different answers. Right: $\sqrt{9+16}=\sqrt{25}=5$.
-- **Forgetting to reverse the inequality.** Wrong: $\sqrt{4-2x}$ is defined when $x\ge2$. Why it is wrong: dividing both sides of $-2x\ge-4$ by a negative number reverses the sign. Right: $x\le2$. Whenever you multiply or divide both sides by a negative number, remember to turn the sign round.
+- **Writing $\sqrt{a^2}=a$ for every $a$.** **Incorrect** $\sqrt{(-3)^2}=-3$. **Why?** The principal square root is never negative. **Correction** $\sqrt{(-3)^2}=|-3|=3$. When the number inside is negative, the absolute value changes its sign so that the result is non-negative.
+- **Splitting the root of a sum.** **Incorrect** $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. **Why?** a square root does not split over addition. Work out each side separately and you will see two different answers. **Correction** $\sqrt{9+16}=\sqrt{25}=5$.
+- **Forgetting to reverse the inequality.** **Incorrect** $\sqrt{4-2x}$ is defined when $x\ge2$. **Why?** Dividing both sides of $-2x\ge-4$ by a negative number reverses the sign. **Correction** $x\le2$. Whenever you multiply or divide both sides by a negative number, remember to turn the sign round.
 :::
 
 ## Key terms
@@ -170,7 +170,7 @@ Back to the drying yard: when the area is a familiar perfect square, as in the f
 
 ## Practice
 
-Each exercise comes with the facts you need and a few steps to start you off. Try it yourself first, then open the solution. If you get stuck, reread the hints before looking at the answer.
+**A question to start with.** How do the squares of opposite numbers compare?
 
 :::exercise
 Find the square roots of each of the following numbers:

@@ -19,7 +19,7 @@ Bạn để ý: xúc xắc ra số mấy cũng không làm đồng xu lật khá
 
 ### Khám phá: xúc xắc và đồng xu
 
-Mỗi kết quả của phép thử là một cặp gồm số chấm của xúc xắc và mặt của đồng xu. Có $6\cdot2=12$ kết quả đồng khả năng:
+Mỗi kết quả của phép thử là một cặp gồm số chấm trên xúc xắc và mặt xuất hiện của đồng xu. Có tổng cộng $6\cdot2=12$ kết quả đồng khả năng.
 
 | Mặt đồng xu | Số chấm có thể đi kèm | Số kết quả |
 |---|---|---|
@@ -181,7 +181,7 @@ Quay lại trò chơi ở ngày hội: xúc xắc và đồng xu không ảnh h�
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Kết quả của đồng xu có ảnh hưởng tới số chấm trên xúc xắc không?
 
 :::exercise
 Gieo một con xúc xắc cân đối và tung một đồng xu cân đối. Tính xác suất để số chấm là bội của $3$ và đồng xu xuất hiện mặt sấp.

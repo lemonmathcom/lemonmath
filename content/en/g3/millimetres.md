@@ -122,9 +122,9 @@ $$1000-650=350\ \text{(g)}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Thinking $1$ cm is $100$ mm.** Wrong: $3\ \text{cm}=300\ \text{mm}$. Why it is wrong: each centimetre has only $10$ millimetres. Right: $3\ \text{cm}=30\ \text{mm}$.
-- **Thinking $1$ kg is $100$ g.** Wrong: $2\ \text{kg}=200\ \text{g}$. Why it is wrong: $1$ kilogram is $1000$ grams. Right: $2\ \text{kg}=2000\ \text{g}$.
-- **Adding measurements in different units.** Wrong: $4\ \text{cm}+15\ \text{mm}=19$. Why it is wrong: one length is in centimetres and the other in millimetres. Right: $40\ \text{mm}+15\ \text{mm}=55\ \text{mm}$.
+- **Thinking $1$ cm is $100$ mm.** **Incorrect** $3\ \text{cm}=300\ \text{mm}$. **Why?** Each centimetre has only $10$ millimetres. **Correction** $3\ \text{cm}=30\ \text{mm}$.
+- **Thinking $1$ kg is $100$ g.** **Incorrect** $2\ \text{kg}=200\ \text{g}$. **Why?** $1$ kilogram is $1000$ grams. **Correction** $2\ \text{kg}=2000\ \text{g}$.
+- **Adding measurements in different units.** **Incorrect** $4\ \text{cm}+15\ \text{mm}=19$. **Why?** One length is in centimetres and the other in millimetres. **Correction** $40\ \text{mm}+15\ \text{mm}=55\ \text{mm}$.
 :::
 
 **Connection.** You can now convert units of length and mass by multiplying or dividing by $10$, $100$ and $1000$. In the next lesson you will learn millilitres for capacity and degrees for temperature.
@@ -151,7 +151,7 @@ $$1000-650=350\ \text{(g)}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many millimetre intervals make a centimetre?
 
 :::exercise
 Convert to millimetres: a) $6\ \text{cm}$; b) $7\ \text{cm}\ 3\ \text{mm}$.

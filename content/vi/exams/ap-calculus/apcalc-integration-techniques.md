@@ -109,6 +109,8 @@ $\displaystyle\lim_{b\to\infty}\Big[\ln x\Big]_1^b=\lim_{b\to\infty}\ln b=\infty
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Khi lấy đạo hàm để thử lại, số mũ sinh thêm thừa số nào?
+
 :::exercise Trắc nghiệm
 Nguyên hàm $\displaystyle\int e^{3x}\,dx$ bằng
 A. $3e^{3x}+C$

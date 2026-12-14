@@ -354,10 +354,10 @@ So the builder needs $520$ cm of aluminium altogether.
 :::
 
 :::warning Common mistakes
-- **Thinking every rhombus has right angles.** Wrong: "A rhombus has four equal sides, so it has four right angles." Why it is wrong: four equal sides do not force the angles to be right angles; a rhombus can be "squashed". Right: only a square has both four equal sides and four right angles.
-- **Thinking a parallelogram has equal diagonals.** Wrong: "$ABCD$ is a parallelogram, so $AC=BD$." Why it is wrong: when a rectangle is pushed over, one diagonal gets longer and the other shorter. Right: the diagonals of a parallelogram cut each other at their midpoints, but in general they are not equal.
-- **Mixing up the legs and the bases of an isosceles trapezium.** Wrong: "An isosceles trapezium has two equal bases." Why it is wrong: the bases are parallel but of different lengths; it is the **legs** that are equal. Right: $AD=BC$ (legs), while $AB$ is parallel to $CD$ (bases).
-- **Taking any diagonal of a regular hexagon as a main diagonal.** Wrong: "$AC$ is a main diagonal of the regular hexagon $ABCDEF$." Why it is wrong: a main diagonal joins two opposite vertices and passes through the centre $O$. Right: the three main diagonals are $AD$, $BE$, $CF$.
+- **Thinking every rhombus has right angles.** **Incorrect** "A rhombus has four equal sides, so it has four right angles." **Why?** Four equal sides do not force the angles to be right angles; a rhombus can be "squashed". **Correction** Only a square has both four equal sides and four right angles.
+- **Thinking a parallelogram has equal diagonals.** **Incorrect** "$ABCD$ is a parallelogram, so $AC=BD$." **Why?** When a rectangle is pushed over, one diagonal gets longer and the other shorter. **Correction** The diagonals of a parallelogram cut each other at their midpoints, but in general they are not equal.
+- **Mixing up the legs and the bases of an isosceles trapezium.** **Incorrect** "An isosceles trapezium has two equal bases." **Why?** The bases are parallel but of different lengths; it is the **legs** that are equal. **Correction** $AD=BC$ (legs), while $AB$ is parallel to $CD$ (bases).
+- **Taking any diagonal of a regular hexagon as a main diagonal.** **Incorrect** "$AC$ is a main diagonal of the regular hexagon $ABCDEF$." **Why?** a main diagonal joins two opposite vertices and passes through the centre $O$. **Correction** The three main diagonals are $AD$, $BE$, $CF$.
 :::
 
 ## Key terms
@@ -391,7 +391,7 @@ So why is a shape a rhombus and not a square? Now you can answer: it has four eq
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which other side lengths follow from the one you know?
 
 :::exercise
 An equilateral triangle $MNP$ has $MN=7$ cm.

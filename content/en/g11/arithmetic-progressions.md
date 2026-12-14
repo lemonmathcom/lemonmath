@@ -143,10 +143,10 @@ So after $12$ months you have $570\,000$ dong, and after at least $17$ months th
 **Connections.** An arithmetic progression is a sequence given by the recurrence relation $u_{n+1}=u_n+d$ from the previous lesson, and it has both a formula for the general term and a formula for the sum. It is the discrete version of a linear function: $u_n=dn+(u_1-d)$ has a graph of points lying on a straight line with gradient $d$. In the next lesson we replace adding a fixed number by multiplying by a fixed number to get geometric progressions.
 
 :::warning Common mistakes
-- **Using $n$ instead of $n-1$ in the formula for the general term.** Wrong: $u_n=u_1+nd$. Why it is wrong: for $n=1$ the formula gives $u_1+d$, not $u_1$. Right: $u_n=u_1+(n-1)d$.
-- **Checking only the first two terms and concluding that it is an arithmetic progression.** Wrong: $1, 3, 5, 8$ is an arithmetic progression because $3-1=5-3=2$. Why it is wrong: the next difference is $8-5=3\ne2$. Right: check that $u_{k+1}-u_k$ is the same for every $k$.
-- **Forgetting to add $1$ when counting terms.** Wrong: the numbers $3, 6, \dots, 99$ number $\dfrac{99-3}{3}=32$. Why it is wrong: this count misses one term. Right: $\dfrac{99-3}{3}+1=33$ numbers.
-- **Forgetting to divide by $2$ in the sum formula.** Wrong: $S_n=n(u_1+u_n)$. Why it is wrong: for $1+2+3+4$ the formula gives $4\cdot5=20$ but the sum is $10$. Right: $S_n=\dfrac{n(u_1+u_n)}{2}$.
+- **Using $n$ instead of $n-1$ in the formula for the general term.** **Incorrect** $u_n=u_1+nd$. **Why?** For $n=1$ the formula gives $u_1+d$, not $u_1$. **Correction** $u_n=u_1+(n-1)d$.
+- **Checking only the first two terms and concluding that it is an arithmetic progression.** **Incorrect** $1, 3, 5, 8$ is an arithmetic progression because $3-1=5-3=2$. **Why?** The next difference is $8-5=3\ne2$. **Correction** Check that $u_{k+1}-u_k$ is the same for every $k$.
+- **Forgetting to add $1$ when counting terms.** **Incorrect** the numbers $3, 6, \dots, 99$ number $\dfrac{99-3}{3}=32$. **Why?** This count misses one term. **Correction** $\dfrac{99-3}{3}+1=33$ numbers.
+- **Forgetting to divide by $2$ in the sum formula.** **Incorrect** $S_n=n(u_1+u_n)$. **Why?** For $1+2+3+4$ the formula gives $4\cdot5=20$ but the sum is $10$. **Correction** $S_n=\dfrac{n(u_1+u_n)}{2}$.
 :::
 
 ## Key terms
@@ -174,7 +174,7 @@ So after $12$ months you have $570\,000$ dong, and after at least $17$ months th
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Does the difference between successive terms depend on position?
 
 :::exercise
 Prove that the sequence $(u_n)$ with $u_n=3n-5$ is an arithmetic progression. Find $u_1$ and the common difference.

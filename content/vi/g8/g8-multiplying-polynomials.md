@@ -140,10 +140,10 @@ Vậy diện tích tăng thêm là $7x+30$ (m²), và bằng $100$ m² khi $x=10
 :::
 
 :::warning Những sai lầm thường gặp
-- **Sai dấu khi nhân với số âm.** Sai: $-2x(x-3)=-2x^2-6x$. Lí do sai: $(-2x)\cdot(-3)=+6x$. Đúng: $-2x(x-3)=-2x^2+6x$.
-- **Chỉ nhân với một hạng tử.** Sai: $3x(x+2)=3x^2+2$. Lí do sai: phải nhân $3x$ với cả hai hạng tử. Đúng: $3x(x+2)=3x^2+6x$.
-- **Bỏ sót các tích chéo.** Sai: $(x+2)(x+3)=x^2+6$. Lí do sai: mới nhân hai hạng tử đầu và hai hạng tử cuối, còn thiếu $x\cdot3$ và $2\cdot x$. Đúng: $(x+2)(x+3)=x^2+3x+2x+6=x^2+5x+6$.
-- **Bỏ mất hạng tử khi chia.** Sai: $(4x^3+2x):2x=2x^2$. Lí do sai: $2x:2x=1$, không phải là $0$. Đúng: $(4x^3+2x):2x=2x^2+1$.
+- **Sai dấu khi nhân với số âm.** **Dòng sai** $-2x(x-3)=-2x^2-6x$. **Vì sao?** $(-2x)\cdot(-3)=+6x$. **Sửa lại** $-2x(x-3)=-2x^2+6x$.
+- **Chỉ nhân với một hạng tử.** **Dòng sai** $3x(x+2)=3x^2+2$. **Vì sao?** Phải nhân $3x$ với cả hai hạng tử. **Sửa lại** $3x(x+2)=3x^2+6x$.
+- **Bỏ sót các tích chéo.** **Dòng sai** $(x+2)(x+3)=x^2+6$. **Vì sao?** Mới nhân hai hạng tử đầu và hai hạng tử cuối, còn thiếu $x\cdot3$ và $2\cdot x$. **Sửa lại** $(x+2)(x+3)=x^2+3x+2x+6=x^2+5x+6$.
+- **Bỏ mất hạng tử khi chia.** **Dòng sai** $(4x^3+2x):2x=2x^2$. **Vì sao?** $2x:2x=1$, không phải là $0$. **Sửa lại** $(4x^3+2x):2x=2x^2+1$.
 :::
 
 **Kết nối.** Phép nhân đa thức dựa trên tính chất phân phối mà bạn đã biết từ lớp 6 và trên phép cộng, trừ đa thức ở bài trước. Khi nhân một số đa thức đặc biệt, ta sẽ được những kết quả rất gọn gọi là hằng đẳng thức, ở các bài sau; còn chia đa thức cho đơn thức là bước đầu để phân tích đa thức thành nhân tử.
@@ -171,7 +171,7 @@ Vậy diện tích tăng thêm là $7x+30$ (m²), và bằng $100$ m² khi $x=10
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đơn thức ngoài ngoặc cần nhân với những hạng tử nào?
 
 :::exercise
 Thực hiện phép nhân:

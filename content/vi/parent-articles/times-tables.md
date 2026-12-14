@@ -1,21 +1,23 @@
 ---
-title: Học thuộc bảng cửu chương nhanh, nhớ lâu: lộ trình từng tuần cho con
-seotitle: Cách học thuộc bảng cửu chương nhanh, nhớ lâu cho con | Lemonmath
-description: Hiểu trước, thuộc sau: thứ tự học bảng nhân dễ nhất, mẹo bảng 9, cách suy ra phép khó từ phép dễ, ôn cách quãng và trò chơi 5 phút để con nhớ bảng cửu chương lâu.
+title: Học bảng cửu chương từ một khay kẹo
+seotitle: Học bảng cửu chương từ một khay kẹo | Lemonmath
+description: Xếp bốn hàng kẹo, xoay khay rồi thử tính theo cách khác. Có trò chơi năm phút và lịch ôn gợi ý trong sáu tuần.
 slug: hoc-thuoc-bang-cuu-chuong
 order: 3
 date: 2026-12-13
 ---
 
-Bảng cửu chương là “đồ nghề” con dùng suốt những năm học sau: chia, phân số, rút gọn, phân tích ra thừa số. Theo sách *Kết nối tri thức*, con học [bảng nhân 2 và bảng nhân 5](lesson:two-times-table) ở lớp 2, rồi bảng nhân 3, 4, 6, 7, 8, 9 ở lớp 3. Đọc đi đọc lại cho đến khi thuộc là cách nhiều nhà vẫn làm, nhưng có cách nhẹ nhàng và bền hơn.
+Xếp bốn hàng kẹo, mỗi hàng ba cái. Nếu con đếm từng cái một, cứ chờ con đếm xong. Rồi hỏi “Nếu đếm theo hàng thì sao?”
 
-## Hiểu trước, thuộc sau
+Mỗi hàng có 3 cái, lấy 4 lần. Con có thể đọc 3, 6, 9, 12 hoặc viết 3 + 3 + 3 + 3 = 12. Đó là phép nhân 3 × 4. Xoay khay một phần tư vòng. Giờ con thấy mấy hàng, mỗi hàng mấy cái? Có cần đếm lại từ đầu không?
 
-Trước khi học thuộc, con cần hiểu **3 × 4 nghĩa là 3 được lấy 4 lần**: 3 + 3 + 3 + 3. Cho con xếp 4 hàng kẹo, mỗi hàng 3 cái, rồi đếm. Xoay khay kẹo một góc vuông, con sẽ thấy 3 hàng, mỗi hàng 4 cái, vẫn đủ 12 cái. Đó là lí do **3 × 4 = 4 × 3**.
+## Một khay kẹo, hai phép tính
+
+Ba hàng, mỗi hàng bốn cái, vẫn là 12 cái. Vậy **3 × 4 = 4 × 3**. Theo sách *Kết nối tri thức*, con học [bảng nhân 2 và bảng nhân 5](lesson:two-times-table) ở lớp 2 rồi học các bảng 3, 4, 6, 7, 8 và 9 ở lớp 3.
 
 Phát hiện này giúp con bớt được gần một nửa việc phải nhớ. Với các số từ 2 đến 9, nếu không tính đổi chỗ thì chỉ có **36 phép nhân khác nhau**, không phải 64.
 
-## Thứ tự học dễ nhất
+## Có thể bắt đầu từ bảng nào?
 
 1. **Bảng 2, bảng 5, bảng 10.** Bảng 2 là “gấp đôi”. Bảng 5 có kết quả tận cùng 0 hoặc 5, như kim phút trên đồng hồ. Bảng 10 chỉ cần thêm chữ số 0.
 2. **Bảng 3 và bảng 4.** Bảng 4 là gấp đôi bảng 2: 4 × 7 = gấp đôi của 14 = 28.
@@ -24,7 +26,7 @@ Phát hiện này giúp con bớt được gần một nửa việc phải nhớ
 
 ## Suy ra phép khó từ phép dễ
 
-Thay vì học vẹt 7 × 8, dạy con **suy ra**:
+Thay vì học vẹt 7 × 8, dạy con **suy ra**.
 
 - 6 × 7 = 5 × 7 + 7 = 35 + 7 = 42.
 - 8 × 7 = gấp đôi của 4 × 7 = gấp đôi của 28 = 56.

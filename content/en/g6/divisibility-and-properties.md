@@ -110,10 +110,10 @@ Using the three digits $0$, $3$, $5$, each once, form the three-digit numbers th
 :::
 
 :::warning Mistakes to avoid
-- **Thinking $0$ is not a multiple.** Wrong: $0$ is not a multiple of $7$. Why it is wrong: $0=7\times0$. Right: $0$ is a multiple of every non-zero number.
-- **Using the last digit for the rule for $3$.** Wrong: $1011$ is not divisible by $3$ because it ends in $1$. Why it is wrong: the rule uses the sum of the digits. Right: $1+0+1+1=3$ is divisible by $3$, so $1011\vdots3$.
-- **Reversing the property of a sum.** Wrong: $7+5=12$ is divisible by $6$, so $7$ and $5$ are both divisible by $6$. Why it is wrong: the property only works one way, "if both terms are divisible then the sum is". Right: $7\not\vdots6$ and $5\not\vdots6$.
-- **Thinking divisible by $3$ means divisible by $9$.** Wrong: $21\vdots3$ so $21\vdots9$. Why it is wrong: $2+1=3$ is not divisible by $9$. Right: $21\not\vdots9$ (only the reverse is true: divisible by $9$ implies divisible by $3$).
+- **Thinking $0$ is not a multiple.** **Incorrect** $0$ is not a multiple of $7$. **Why?** $0=7\times0$. **Correction** $0$ is a multiple of every non-zero number.
+- **Using the last digit for the rule for $3$.** **Incorrect** $1011$ is not divisible by $3$ because it ends in $1$. **Why?** The rule uses the sum of the digits. **Correction** $1+0+1+1=3$ is divisible by $3$, so $1011\vdots3$.
+- **Reversing the property of a sum.** **Incorrect** $7+5=12$ is divisible by $6$, so $7$ and $5$ are both divisible by $6$. **Why?** The property only works one way, "if both terms are divisible then the sum is". **Correction** $7\not\vdots6$ and $5\not\vdots6$.
+- **Thinking divisible by $3$ means divisible by $9$.** **Incorrect** $21\vdots3$ so $21\vdots9$. **Why?** $2+1=3$ is not divisible by $9$. **Correction** $21\not\vdots9$ (only the reverse is true: divisible by $9$ implies divisible by $3$).
 :::
 
 ## Key terms
@@ -142,7 +142,7 @@ Using the three digits $0$, $3$, $5$, each once, form the three-digit numbers th
 
 ## Practice
 
-Try each one yourself first, then open the solution.
+**A question to start with.** Once you find a divisor, what other divisor comes with it?
 
 :::exercise
 **Question 1.** Write the set $\text{D}(20)$ and the set of multiples of $5$ that are less than $30$.

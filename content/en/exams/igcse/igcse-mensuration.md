@@ -140,6 +140,8 @@ Now back to the tank. Its volume is $\pi\times0.5^2\times1.2=0.3\pi\approx0.942\
 
 ## Similar exercises
 
+**A question to start with.** What quantity results from dividing the area by pi?
+
 :::exercise
 A circle has area $78.5\text{ cm}^2$. Taking $\pi=3.14$, find its radius and its circumference.
 

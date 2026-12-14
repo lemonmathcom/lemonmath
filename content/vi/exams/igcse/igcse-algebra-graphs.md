@@ -135,6 +135,8 @@ point: (3.732, 0) "3,73" above-right
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Hai số nào có tổng bằng hệ số giữa và tích bằng hệ số đầu nhân hệ số cuối?
+
 :::exercise
 Phân tích $6x^2+7x-3$ thành nhân tử.
 

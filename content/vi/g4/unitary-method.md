@@ -90,8 +90,8 @@ Vậy với $45\,000$ đồng mua được $9$ quả cam.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhân luôn, bỏ qua bước chia.** Sai: $24\,000\times7$. Vì sao sai: $24\,000$ là giá của $4$ quyển, không phải $1$ quyển. Đúng: chia cho $4$ trước.
-- **Chia nhầm số.** Sai: $24\,000:7$. Vì sao sai: phải chia cho số quyển đã biết giá, tức $4$. Đúng: $24\,000:4=6\,000$.
+- **Nhân luôn, bỏ qua bước chia.** **Dòng sai** $24\,000\times7$. **Vì sao?** $24\,000$ là giá của $4$ quyển, không phải $1$ quyển. **Sửa lại** Chia cho $4$ trước.
+- **Chia nhầm số.** **Dòng sai** $24\,000:7$. **Vì sao?** Phải chia cho số quyển đã biết giá, tức $4$. **Sửa lại** $24\,000:4=6\,000$.
 - **Quên đơn vị.** Sai: "Đáp số: $42\,000$". Đúng: "Đáp số: $42\,000$ đồng".
 
 Chỗ này nhiều bạn hay nhầm, nhất là lúc vội. Em đọc lại đề xem số nào ứng với mấy quyển rồi hãy tính.
@@ -121,7 +121,7 @@ Quay lại bài toán của mẹ: muốn biết giá của nhiều quyển, ta t
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em hãy tự làm trước, rồi mới bấm xem lời giải. Làm sai một lần cũng không sao, vì chỗ sai thường chỉ đúng chỗ cần nhớ.
+**Gợi ý cho bài đầu.** Muốn biết giá một quyển vở, em chia tổng số tiền cho mấy?
 
 :::exercise
 Mua $3$ quyển vở hết $18\,000$ đồng. Hỏi một quyển vở giá bao nhiêu tiền?

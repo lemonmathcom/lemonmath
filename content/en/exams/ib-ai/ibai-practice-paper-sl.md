@@ -9,6 +9,8 @@ The best rehearsal for an exam is an exam. Sit this paper in one go, with a time
 
 **Instructions.** Answer all questions. Show your working, including the equations you solve or the values you enter in the GDC: a correct answer without working may not receive full marks. Give answers to three significant figures, and money to two decimal places, unless a question says otherwise. Each question has a short hint below it: cover it unless you are stuck, and open the solution only when you have finished.
 
+Estimate before using the calculator. Afterwards, find a result far from your estimate and check the input and units.
+
 :::exercise [7 marks]
 The speed of light is $299{,}792{,}458$ m/s, and the mean distance from the Sun to the Earth is $1.496\times10^{11}$ m.
 

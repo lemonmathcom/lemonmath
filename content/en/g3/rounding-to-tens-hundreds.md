@@ -110,9 +110,9 @@ $$48+63=111\ \text{(marbles)}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Rounding the digit $5$ down.** Wrong: $35\approx 30$. Why it is wrong: the digit $5$ must be rounded up. Right: $35\approx 40$.
-- **Looking at the wrong digit.** Wrong: to round $438$ to the nearest hundred, looking at the digit $8$ and getting $500$. Why it is wrong: for the nearest hundred you look at the tens digit, which is $3$. Right: $438\approx 400$.
-- **Forgetting to turn the later digits into $0$.** Wrong: $365\approx 37$. Why it is wrong: a number rounded to the nearest ten must have ones digit $0$. Right: $365\approx 370$.
+- **Rounding the digit $5$ down.** **Incorrect** $35\approx 30$. **Why?** The digit $5$ must be rounded up. **Correction** $35\approx 40$.
+- **Looking at the wrong digit.** **Incorrect** to round $438$ to the nearest hundred, looking at the digit $8$ and getting $500$. **Why?** For the nearest hundred you look at the tens digit, which is $3$. **Correction** $438\approx 400$.
+- **Forgetting to turn the later digits into $0$.** **Incorrect** $365\approx 37$. **Why?** a number rounded to the nearest ten must have ones digit $0$. **Correction** $365\approx 370$.
 :::
 
 **Connection.** You have learned to compare numbers and three-digit numbers. Rounding uses the same idea as comparing the distances between numbers. In later years you will round larger numbers and use rounding to estimate many calculations.
@@ -139,7 +139,7 @@ $$48+63=111\ \text{(marbles)}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which multiples of ten are just below and above the first number?
 
 :::exercise
 Round to the nearest ten: a) $23$; b) $68$; c) $95$.

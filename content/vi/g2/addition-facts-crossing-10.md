@@ -114,8 +114,8 @@ $$8+7=8+2+5=15\ \text{(chiếc)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Tách số không đúng.** Sai: $9+6=9+2+3=14$. Vì sao sai: $2+3=5$, không phải $6$, nên thiếu mất 1. Đúng: $6=1+5$ nên $9+6=9+1+5=15$.
-- **Quên cộng phần còn lại.** Sai: $8+5=8+2+3=10$. Vì sao sai: được 10 rồi còn phải cộng thêm 3. Đúng: $10+3=13$.
+- **Tách số không đúng.** **Dòng sai** $9+6=9+2+3=14$. **Vì sao?** $2+3=5$, không phải $6$, nên thiếu mất 1. **Sửa lại** $6=1+5$ nên $9+6=9+1+5=15$.
+- **Quên cộng phần còn lại.** **Dòng sai** $8+5=8+2+3=10$. **Vì sao?** Được 10 rồi còn phải cộng thêm 3. **Sửa lại** $10+3=13$.
 - **Quên đơn vị trong đáp số.** Sai: "Đáp số: 15". Đúng: "Đáp số: 15 chiếc bút".
 :::
 
@@ -141,7 +141,7 @@ $$8+7=8+2+5=15\ \text{(chiếc)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Em tách bốn thành hai phần thế nào để ghép với chín cho tròn chục?
 
 :::exercise
 Tính, tách số để làm tròn 10:

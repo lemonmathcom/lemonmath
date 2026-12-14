@@ -158,9 +158,9 @@ $$\dfrac{3}{4}:\dfrac{1}{8}=\dfrac{3}{4}\times\dfrac{8}{1}=\dfrac{24}{4}=6\ \tex
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quy đồng mẫu số rồi nhân như khi cộng.** Sai: $\dfrac{1}{2}\times\dfrac{1}{3}=\dfrac{3}{6}\times\dfrac{2}{6}=\dfrac{6}{6}=1$. Vì sao sai: nhân hai phân số bé hơn $1$ không thể được $1$. Đúng: $\dfrac{1}{2}\times\dfrac{1}{3}=\dfrac{1\times1}{2\times3}=\dfrac{1}{6}$.
-- **Đảo ngược nhầm phân số.** Sai: $\dfrac{3}{4}:\dfrac{1}{8}=\dfrac{4}{3}\times\dfrac{1}{8}=\dfrac{1}{6}$. Vì sao sai: phải đảo ngược phân số thứ hai (số chia), không phải phân số thứ nhất. Đúng: $\dfrac{3}{4}:\dfrac{1}{8}=\dfrac{3}{4}\times8=6$.
-- **Nhân cả mẫu số với số tự nhiên.** Sai: $\dfrac{3}{8}\times4=\dfrac{3}{32}$. Vì sao sai: kết quả $\dfrac{3}{32}$ bé hơn $\dfrac{3}{8}$, mà nhân với $4$ phải được số lớn hơn. Đúng: $\dfrac{3}{8}\times4=\dfrac{12}{8}=\dfrac{3}{2}$.
+- **Quy đồng mẫu số rồi nhân như khi cộng.** **Dòng sai** $\dfrac{1}{2}\times\dfrac{1}{3}=\dfrac{3}{6}\times\dfrac{2}{6}=\dfrac{6}{6}=1$. **Vì sao?** Nhân hai phân số bé hơn $1$ không thể được $1$. **Sửa lại** $\dfrac{1}{2}\times\dfrac{1}{3}=\dfrac{1\times1}{2\times3}=\dfrac{1}{6}$.
+- **Đảo ngược nhầm phân số.** **Dòng sai** $\dfrac{3}{4}:\dfrac{1}{8}=\dfrac{4}{3}\times\dfrac{1}{8}=\dfrac{1}{6}$. **Vì sao?** Phải đảo ngược phân số thứ hai (số chia), không phải phân số thứ nhất. **Sửa lại** $\dfrac{3}{4}:\dfrac{1}{8}=\dfrac{3}{4}\times8=6$.
+- **Nhân cả mẫu số với số tự nhiên.** **Dòng sai** $\dfrac{3}{8}\times4=\dfrac{3}{32}$. **Vì sao?** Kết quả $\dfrac{3}{32}$ bé hơn $\dfrac{3}{8}$, mà nhân với $4$ phải được số lớn hơn. **Sửa lại** $\dfrac{3}{8}\times4=\dfrac{12}{8}=\dfrac{3}{2}$.
 :::
 
 ## Thuật ngữ
@@ -188,7 +188,7 @@ $$\dfrac{3}{4}:\dfrac{1}{8}=\dfrac{3}{4}\times\dfrac{8}{1}=\dfrac{24}{4}=6\ \tex
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi nhân hai phân số, em nhân tử số thứ nhất với số nào?
 
 :::exercise
 Tính $\dfrac{3}{4}\times\dfrac{2}{5}$.

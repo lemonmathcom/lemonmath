@@ -153,9 +153,9 @@ $$45-9=36\ (\text{cm}^2).$$
 :::
 
 :::warning Mistakes to watch out for
-- **Mixing up area and perimeter.** Wrong: a rectangle $6$ cm long and $4$ cm wide has area $6+4+6+4=20\ \text{cm}^2$. Why it is wrong: $20$ is the perimeter, the length around the shape. Right: $6\times 4=24\ \text{cm}^2$.
-- **Writing the wrong unit for area.** Wrong: "Area: $24$ cm". Why it is wrong: area is measured in square centimetres, not centimetres. Right: "Area: $24\ \text{cm}^2$".
-- **Multiplying measurements in different units.** Wrong: length $1$ dm, width $5$ cm: $1\times 5=5\ \text{cm}^2$. Why it is wrong: $1$ dm $=10$ cm, so you must convert to the same unit. Right: $10\times 5=50\ \text{cm}^2$.
+- **Mixing up area and perimeter.** **Incorrect** a rectangle $6$ cm long and $4$ cm wide has area $6+4+6+4=20\ \text{cm}^2$. **Why?** $20$ is the perimeter, the length around the shape. **Correction** $6\times 4=24\ \text{cm}^2$.
+- **Writing the wrong unit for area.** **Incorrect** "Area: $24$ cm". **Why?** Area is measured in square centimetres, not centimetres. **Correction** "Area: $24\ \text{cm}^2$".
+- **Multiplying measurements in different units.** **Incorrect** length $1$ dm, width $5$ cm: $1\times 5=5\ \text{cm}^2$. **Why?** $1$ dm $=10$ cm, so you must convert to the same unit. **Correction** $10\times 5=50\ \text{cm}^2$.
 :::
 
 **Connection.** You have already learned the perimeter of rectangles and squares. Perimeter measures the length around a shape, while area measures how much surface is inside it. Multiplication lets you find area quickly, and it is the same multiplication you have used all year.
@@ -182,7 +182,7 @@ $$45-9=36\ (\text{cm}^2).$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many squares are in each row?
 
 :::exercise
 A shape is made of two rows of $1\ \text{cm}^2$ squares with $5$ squares in each row. Find the area of the shape.

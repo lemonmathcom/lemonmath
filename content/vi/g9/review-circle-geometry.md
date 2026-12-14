@@ -166,11 +166,11 @@ Vậy xe đi được khoảng $219{,}9$ m sau $100$ vòng, và cần khoảng $
 :::
 
 :::warning Lỗi hay gặp
-- **Nhầm góc nội tiếp với góc ở tâm.** Sai: cho rằng $\widehat{BAC}=\widehat{BOC}$ khi cùng chắn cung $BC$. Vì sao sai: góc ở tâm gấp đôi góc nội tiếp. Đúng: $\widehat{BOC}=2\widehat{BAC}$.
-- **Quên tứ giác nội tiếp có các góc đối bù nhau.** Sai: tính $\widehat C=\widehat A$ trong tứ giác nội tiếp. Vì sao sai: hai góc kề nhau không bằng nhau, hai góc đối mới có tổng $180^\circ$. Đúng: $\widehat A+\widehat C=180^\circ$.
-- **Chứng minh tứ giác nội tiếp mà không nêu cách.** Sai: chỉ viết "vậy $ABOC$ nội tiếp". Vì sao sai: bài thi chấm theo các bước: góc đối bù nhau (hoặc hai điểm nhìn một đoạn dưới góc bằng nhau). Đúng: viết rõ $\widehat{ABO}+\widehat{ACO}=180^\circ$ rồi mới kết luận.
-- **Dùng sai công thức cung và hình quạt.** Sai: tính độ dài cung bằng $\dfrac{\pi R^2n}{360}$. Vì sao sai: đó là diện tích hình quạt. Đúng: $l=\dfrac{\pi Rn}{180}$.
-- **Vẽ hình sai tỉ lệ rồi suy luận từ hình.** Sai: nhìn hình thấy $H$ là trung điểm rồi kết luận ngay. Vì sao sai: bài thi cần lí do. Đúng: nêu $AB=AC$, $OB=OC$ nên $OA$ là đường trung trực của $BC$.
+- **Nhầm góc nội tiếp với góc ở tâm.** **Dòng sai** cho rằng $\widehat{BAC}=\widehat{BOC}$ khi cùng chắn cung $BC$. **Vì sao?** Góc ở tâm gấp đôi góc nội tiếp. **Sửa lại** $\widehat{BOC}=2\widehat{BAC}$.
+- **Quên tứ giác nội tiếp có các góc đối bù nhau.** **Dòng sai** tính $\widehat C=\widehat A$ trong tứ giác nội tiếp. **Vì sao?** Hai góc kề nhau không bằng nhau, hai góc đối mới có tổng $180^\circ$. **Sửa lại** $\widehat A+\widehat C=180^\circ$.
+- **Chứng minh tứ giác nội tiếp mà không nêu cách.** **Dòng sai** chỉ viết "vậy $ABOC$ nội tiếp". **Vì sao?** Bài thi chấm theo các bước: góc đối bù nhau (hoặc hai điểm nhìn một đoạn dưới góc bằng nhau). **Sửa lại** Viết rõ $\widehat{ABO}+\widehat{ACO}=180^\circ$ rồi mới kết luận.
+- **Dùng sai công thức cung và hình quạt.** **Dòng sai** tính độ dài cung bằng $\dfrac{\pi R^2n}{360}$. **Vì sao?** Đó là diện tích hình quạt. **Sửa lại** $l=\dfrac{\pi Rn}{180}$.
+- **Vẽ hình sai tỉ lệ rồi suy luận từ hình.** **Dòng sai** nhìn hình thấy $H$ là trung điểm rồi kết luận ngay. **Vì sao?** Bài thi cần lí do. **Sửa lại** Nêu $AB=AC$, $OB=OC$ nên $OA$ là đường trung trực của $BC$.
 :::
 
 **Kết nối.** Bài này dùng định lí Pythagore, tam giác đồng dạng và hệ thức lượng trong tam giác vuông, tam giác cân, và các công thức về chu vi, diện tích đường tròn. Chuyên đề tiếp theo về hệ thức lượng và hình học thực tế sẽ dùng thêm tỉ số lượng giác.
@@ -203,7 +203,7 @@ Vậy xe đi được khoảng $219{,}9$ m sau $100$ vòng, và cần khoảng $
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý bước đầu. Hãy tự làm trước rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Đường tròn ngoại tiếp đi qua những đỉnh nào?
 
 :::exercise
 Tam giác $ABC$ nội tiếp đường tròn $(O;4\text{ cm})$ có $\widehat{BAC}=60^\circ$. Tính $\widehat{BOC}$ và độ dài $BC$ (làm tròn đến một chữ số thập phân).

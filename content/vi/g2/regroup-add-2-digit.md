@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép cộng có nhớ.
 :::
 
-Lan có $46$ cái nhãn vở. Mai có $38$ cái nhãn vở. Hỏi hai bạn có tất cả bao nhiêu cái nhãn vở?
+Lan có $46$ cái nhãn vở. Mai có $38$ cái nhãn vở. Hai bạn có tất cả bao nhiêu cái nhãn vở?
 
 Lan và Mai có nhiều nhãn vở, đếm từng cái thì lâu. Em đã có sẵn cách: ở bài trước, em cộng số có hai chữ số với số có một chữ số và biết nhớ $1$ chục. Bài này vẫn dùng cách ấy, chỉ khác một chỗ: số hạng thứ hai cũng có chục. Vậy khi cả hai số đều có chục, chục nhớ phải đặt vào đâu?
 
@@ -86,9 +86,9 @@ Vậy lớp có tất cả $83$ bạn.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên chục nhớ.** Sai: $46+38=74$. Vì sao sai: nhiều bạn viết xong $4$ là dừng, quên cộng $1$ chục nhớ vào hàng chục. Đúng: $46+38=84$.
-- **Viết cả $14$ vào hàng đơn vị.** Sai: $46+38=714$. Vì sao sai: $14$ đơn vị phải đổi thành $1$ chục và $4$ đơn vị. Hàng đơn vị chỉ giữ phần lẻ. Đúng: $46+38=84$.
-- **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $83$". Vì sao sai: một con số đứng một mình chưa cho biết ta đang đếm gì. Đúng: "Đáp số: $83$ bạn".
+- **Quên chục nhớ.** **Dòng sai** $46+38=74$. **Vì sao?** Nhiều bạn viết xong $4$ là dừng, quên cộng $1$ chục nhớ vào hàng chục. **Sửa lại** $46+38=84$.
+- **Viết cả $14$ vào hàng đơn vị.** **Dòng sai** $46+38=714$. **Vì sao?** $14$ đơn vị phải đổi thành $1$ chục và $4$ đơn vị. Hàng đơn vị chỉ giữ phần lẻ. **Sửa lại** $46+38=84$.
+- **Bài toán có lời văn quên đơn vị.** **Dòng sai** "Đáp số: $83$". **Vì sao?** Một con số đứng một mình chưa cho biết ta đang đếm gì. **Sửa lại** "Đáp số: $83$ bạn".
 :::
 
 ## Thuật ngữ
@@ -114,7 +114,7 @@ Còn nhớ câu hỏi đầu bài không: chục nhớ đặt vào đâu? Nó đ
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ thử tự làm trước, chưa ra ngay cũng không sao. Làm xong rồi hãy bấm xem lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Cộng hai chữ số hàng đơn vị có được hơn chín không?
 
 :::exercise
 Tính $24+18$.

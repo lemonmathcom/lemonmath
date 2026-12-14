@@ -89,10 +89,10 @@ Write $64$ as a power of $2$, of $4$ and of $8$.
 :::
 
 :::warning Mistakes to avoid
-- **Confusing a power with multiplication.** Wrong: $2^3=2\times3=6$. Why it is wrong: $2^3$ has $3$ factors equal to $2$. Right: $2^3=2\times2\times2=8$.
-- **Multiplying the bases.** Wrong: $2^3\times2^4=4^7$. Why it is wrong: when multiplying powers with the same base, the base does not change. Right: $2^3\times2^4=2^7=128$.
-- **Dividing the exponents.** Wrong: $5^8\div5^4=5^2$. Why it is wrong: we subtract exponents, not divide. Right: $5^8\div5^4=5^4=625$.
-- **Thinking $a^0=0$.** Wrong: $7^0=0$. Why it is wrong: $7^0=7^3\div7^3=1$. Right: $7^0=1$.
+- **Confusing a power with multiplication.** **Incorrect** $2^3=2\times3=6$. **Why?** $2^3$ has $3$ factors equal to $2$. **Correction** $2^3=2\times2\times2=8$.
+- **Multiplying the bases.** **Incorrect** $2^3\times2^4=4^7$. **Why?** When multiplying powers with the same base, the base does not change. **Correction** $2^3\times2^4=2^7=128$.
+- **Dividing the exponents.** **Incorrect** $5^8\div5^4=5^2$. **Why?** We subtract exponents, not divide. **Correction** $5^8\div5^4=5^4=625$.
+- **Thinking $a^0=0$.** **Incorrect** $7^0=0$. **Why?** $7^0=7^3\div7^3=1$. **Correction** $7^0=1$.
 :::
 
 ## Key terms
@@ -117,7 +117,7 @@ Write $64$ as a power of $2$, of $4$ and of $8$.
 
 ## Practice
 
-Try each one yourself first, then open the solution.
+**A question to start with.** Which factor repeats and how many times?
 
 :::exercise
 **Question 1.** Write as a power: a) $7\times7\times7\times7\times7$; b) $10\times10\times10$; c) $4\times4$.

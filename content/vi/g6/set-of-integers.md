@@ -180,10 +180,10 @@ Vậy địa điểm B lạnh nhất ($-4^\circ\text{C}$), địa điểm A ấm
 :::
 
 :::warning Những chỗ hay nhầm
-- **So sánh số âm như số tự nhiên.** Sai: $-8>-3$ vì $8>3$. Vì sao sai: điểm $-8$ nằm bên trái điểm $-3$. Đúng: $-8<-3$.
-- **Cho rằng $0$ là số nguyên dương.** Sai: "$0$ là số nguyên dương nhỏ nhất." Vì sao sai: $0$ không dương cũng không âm. Đúng: số nguyên dương nhỏ nhất là $1$.
-- **Nghĩ rằng số đối luôn là số âm.** Sai: "Số đối của $-6$ là $-6$." Vì sao sai: $-6$ và $-6$ cùng nằm một phía của $0$. Đúng: số đối của $-6$ là $6$.
-- **Vẽ trục số không đều.** Sai: khoảng từ $0$ đến $1$ dài hơn khoảng từ $-1$ đến $0$. Vì sao sai: các điểm nguyên liên tiếp phải cách nhau đúng một đơn vị. Đúng: chia đều cả hai phía.
+- **So sánh số âm như số tự nhiên.** **Dòng sai** $-8>-3$ vì $8>3$. **Vì sao?** Điểm $-8$ nằm bên trái điểm $-3$. **Sửa lại** $-8<-3$.
+- **Cho rằng $0$ là số nguyên dương.** **Dòng sai** "$0$ là số nguyên dương nhỏ nhất." **Vì sao?** $0$ không dương cũng không âm. **Sửa lại** Số nguyên dương nhỏ nhất là $1$.
+- **Nghĩ rằng số đối luôn là số âm.** **Dòng sai** "Số đối của $-6$ là $-6$." **Vì sao?** $-6$ và $-6$ cùng nằm một phía của $0$. **Sửa lại** Số đối của $-6$ là $6$.
+- **Vẽ trục số không đều.** **Dòng sai** khoảng từ $0$ đến $1$ dài hơn khoảng từ $-1$ đến $0$. **Vì sao?** Các điểm nguyên liên tiếp phải cách nhau đúng một đơn vị. **Sửa lại** Chia đều cả hai phía.
 :::
 
 ## Thuật ngữ
@@ -211,7 +211,7 @@ Lần sau nghe bản tin "âm $2$ độ", bạn sẽ biết ngay nó nằm ở �
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Tầng hầm nằm phía nào so với tầng làm mốc?
 
 :::exercise
 Dùng số nguyên để biểu thị:

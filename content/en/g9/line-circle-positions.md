@@ -126,8 +126,8 @@ So $MA=AB=5\sqrt3\approx8.66$ cm and $\angle AMB=60^\circ$.
 :::
 
 :::warning Common mistakes
-- **Measuring $d$ to any point of the line.** Wrong: "$M$ is on $a$ and $OM=7>5$, so $a$ does not meet $(O, 5)$". Why it is wrong: $d=OH$ with $OH\perp a$, which is shorter than $OM$. Right: compute $OH$.
-- **Calling a line a tangent too soon.** Wrong: "$a\perp OA$, so $a$ is a tangent". Why it is wrong: $A$ must also lie on the circle. Right: check both conditions.
+- **Measuring $d$ to any point of the line.** **Incorrect** "$M$ is on $a$ and $OM=7>5$, so $a$ does not meet $(O, 5)$". **Why?** $d=OH$ with $OH\perp a$, which is shorter than $OM$. **Correction** Compute $OH$.
+- **Calling a line a tangent too soon.** **Incorrect** "$a\perp OA$, so $a$ is a tangent". **Why?** $A$ must also lie on the circle. **Correction** Check both conditions.
 
 The first slip is common because the distance from a point to a line must be measured along the perpendicular, the shortest route. Remember to draw the perpendicular from the centre before you calculate.
 :::
@@ -154,7 +154,7 @@ Back to the phone mast: a road closer to the mast than the radius of coverage cu
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** How does each line’s distance from the centre compare with the radius?
 
 :::exercise
 Three lines are at distances $4$ cm, $6$ cm and $7.5$ cm from the centre of the circle $(O, 6\text{ cm})$. Find the position of each line relative to the circle.

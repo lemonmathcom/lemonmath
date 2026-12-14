@@ -1,17 +1,19 @@
 ---
-title: Con học Toán kém phải làm sao? 6 bước giúp con lấy lại gốc
-seotitle: Con học Toán kém, mất gốc phải làm sao? 6 bước cho bố mẹ | Lemonmath
-description: Con học Toán kém thường vì hổng một mắt xích ở lớp dưới. Sáu bước để bố mẹ tìm đúng chỗ hổng, lùi về nền móng, luyện ngắn mỗi ngày và giữ động lực cho con.
+title: Con bị trừ điểm Toán ở đâu? Sáu bước xem lại bài cùng con
+seotitle: Con bị trừ điểm Toán ở đâu? Sáu bước xem lại bài cùng con | Lemonmath
+description: Xem một câu con làm sai, phân biệt lỗi đọc đề, tính toán và chọn cách giải trước khi quyết định có cần học thêm.
 slug: con-hoc-toan-kem
 order: 2
 date: 2026-12-13
 ---
 
-Bài kiểm tra Toán của con lại điểm thấp. Bố mẹ lo, con buồn, và câu hỏi đầu tiên thường là “Có nên cho con đi học thêm không?”. Trước khi tìm lớp, hãy dành một tuần làm sáu việc dưới đây. Nhiều khi chỉ vậy đã đủ để con đứng dậy được.
+Trước khi quyết định có nên cho con học thêm, bạn thử cùng con xem lại một câu bị trừ điểm. “Con làm lại câu này cho mẹ xem nhé. Đến đâu con chưa chắc thì mình dừng ở đó.”
 
-## Vì sao Toán dễ “mất gốc” hơn các môn khác?
+Nếu con chọn đúng phép trừ nhưng chép 52 thành 25, hãy để con so từng số với đề. Nếu con đọc đúng cả hai số mà chưa biết cần tìm gì, cả hai thử kể lại bài toán bằng lời. Xem thêm một câu tương tự rồi hẵng quyết định cần ôn phần nào.
 
-Toán được xây như một ngôi nhà nhiều tầng. Không thuộc bảng nhân thì phép chia khó. Chia chưa vững thì phân số khó. Phân số chưa chắc thì phương trình lớp 8 và lớp 9 thành ác mộng. Vì vậy, khi con kém Toán ở lớp 7, gốc rễ rất có thể nằm ở lớp 4 hay lớp 5. Học thêm thật nhiều bài của lớp 7 lúc này giống như xây tiếp tầng trên khi tầng dưới còn nứt.
+## Cần quay lại bài nào?
+
+Giả sử con dừng ở bước rút gọn phân số. Con có tìm được số mà cả tử và mẫu đều chia hết cho nó không? Nếu con chọn đúng số nhưng chia nhầm, thử ôn phép chia ấy trước. Nếu con chia đúng mà chưa biết vì sao được chia cả tử và mẫu, hãy xem lại hai phân số bằng nhau.
 
 ## Bước 1. Nói chuyện với con, không phải với bảng điểm
 

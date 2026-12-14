@@ -117,7 +117,7 @@ So the probability that a customer wins at least one prize is $\dfrac{7}{10}$.
 :::
 
 :::warning Common mistakes
-- **Using a sample space whose outcomes are not equally likely.** Wrong: when tossing two coins, $P(\text{1 head})=\dfrac13$. Why it is wrong: the "number of heads" results are not equally likely. Right: $\dfrac24=\dfrac12$.
+- **Using a sample space whose outcomes are not equally likely.** **Incorrect** when tossing two coins, $P(\text{1 head})=\dfrac13$. **Why?** The "number of heads" results are not equally likely. **Correction** $\dfrac24=\dfrac12$.
 - **Double counting** (as Nam did at the start). Wrong: $P(\text{at least one six})=\dfrac{12}{36}$. Right: $(6, 6)$ is counted once, giving $\dfrac{11}{36}$.
 :::
 
@@ -146,6 +146,8 @@ Back to the opening question: Nam went wrong by counting one outcome twice. List
 ## Practice
 
 Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.
+
+**A question to start with.** How many equally likely outcomes are there on one roll?
 
 :::exercise
 Roll a fair dice. Find the probabilities of the events:

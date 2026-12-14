@@ -100,7 +100,7 @@ $$S_{\text{lat}}=25\times4=100\ (\text{cm}^2),\qquad S_{\text{total}}=25\times6=
 So the lateral surface area is $100\ \text{cm}^2$ and the total surface area is $150\ \text{cm}^2$.
 :::
 
-What if the edge is a decimal? The method stays the same: you multiply two decimals to find the area of one face.
+What if the edge is a decimal? You still multiply two decimals to find the area of one face.
 
 :::example A decimal edge
 A cube has an edge of $1.5$ m. Find its lateral surface area and its total surface area.
@@ -139,8 +139,8 @@ We need a number that gives $16$ when multiplied by itself. Since $4\times4=16$,
 If you are given the lateral surface area instead, divide by $4$ (not $6$) to get the area of one face. Many people divide by $6$ here out of habit, so count the faces first.
 
 :::warning Mistakes to watch out for
-- **Forgetting to multiply the edge by itself.** Wrong: a cube with edge $3$ cm has $S_{\text{total}}=3\times6=18\ \text{cm}^2$. Why it is wrong: $3\times6$ is not an area; one face has area $3\times3=9$. Right: $S_{\text{total}}=3\times3\times6=54\ \text{cm}^2$.
-- **Using the wrong number of faces.** Wrong: finding the lateral surface area as $a\times a\times6$. Why it is wrong: the lateral surface area includes only the $4$ side faces, not the two bases. Right: $a\times a\times4$.
+- **Forgetting to multiply the edge by itself.** **Incorrect** a cube with edge $3$ cm has $S_{\text{total}}=3\times6=18\ \text{cm}^2$. **Why?** $3\times6$ is not an area; one face has area $3\times3=9$. **Correction** $S_{\text{total}}=3\times3\times6=54\ \text{cm}^2$.
+- **Using the wrong number of faces.** **Incorrect** finding the lateral surface area as $a\times a\times6$. **Why?** The lateral surface area includes only the $4$ side faces, not the two bases. **Correction** $a\times a\times4$.
 - **Wrong unit.** Wrong: "Answer: $54\ \text{cm}$". Right: "Answer: $54\ \text{cm}^2$", because area is measured in square centimetres.
 :::
 
@@ -171,7 +171,7 @@ The opening question asked how much paper Nam needs to cover the box: that is th
 
 ## Practice
 
-Each exercise gives you what you need and a way to start. Try it yourself first, and only then open the solution. A wrong first try is part of learning.
+**A question to start with.** Which faces make up the lateral surface?
 
 :::exercise
 Find the lateral surface area of a cube with edge $4$ cm.

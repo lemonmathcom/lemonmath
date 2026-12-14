@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép cộng có nhớ.
 :::
 
-Nam có $38$ viên bi. Bạn Hùng cho Nam thêm $6$ viên nữa. Hỏi Nam có tất cả bao nhiêu viên bi?
+Nam có $38$ viên bi. Bạn Hùng cho Nam thêm $6$ viên nữa. Nam có tất cả bao nhiêu viên bi?
 
 Nam có nhiều bi, đếm từng viên thì lâu và dễ nhầm. Em đã biết sẵn một cách nhanh hơn: ở các bài trước, em cộng qua $10$ trong phạm vi $20$. Giờ ta dùng đúng cách ấy cho số lớn hơn. Câu hỏi của bài là: khi hàng đơn vị đầy lên, phần đầy đó đi đâu?
 
@@ -86,9 +86,9 @@ Vậy trong giỏ có tất cả $64$ quả táo.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên chục nhớ.** Sai: $38+6=34$. Vì sao sai: nhiều bạn viết xong $4$ là dừng, quên cộng $1$ chục vào hàng chục. Đúng: $38+6=44$.
-- **Viết cả $14$ vào hàng đơn vị.** Sai: $38+6=314$. Vì sao sai: $14$ đơn vị phải đổi thành $1$ chục và $4$ đơn vị. Hàng đơn vị chỉ giữ phần lẻ. Đúng: $38+6=44$.
-- **Bài toán có lời văn quên đơn vị.** Sai: "Đáp số: $64$". Vì sao sai: một con số đứng một mình chưa cho biết ta đang đếm gì. Đúng: "Đáp số: $64$ quả táo".
+- **Quên chục nhớ.** **Dòng sai** $38+6=34$. **Vì sao?** Nhiều bạn viết xong $4$ là dừng, quên cộng $1$ chục vào hàng chục. **Sửa lại** $38+6=44$.
+- **Viết cả $14$ vào hàng đơn vị.** **Dòng sai** $38+6=314$. **Vì sao?** $14$ đơn vị phải đổi thành $1$ chục và $4$ đơn vị. Hàng đơn vị chỉ giữ phần lẻ. **Sửa lại** $38+6=44$.
+- **Bài toán có lời văn quên đơn vị.** **Dòng sai** "Đáp số: $64$". **Vì sao?** Một con số đứng một mình chưa cho biết ta đang đếm gì. **Sửa lại** "Đáp số: $64$ quả táo".
 :::
 
 ## Thuật ngữ
@@ -114,7 +114,7 @@ Còn nhớ câu hỏi đầu bài không: khi hàng đơn vị đầy lên, ph�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ thử tự làm trước, chưa ra ngay cũng không sao. Làm xong rồi hãy bấm xem lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Năm đơn vị cần thêm mấy đơn vị để tròn chục?
 
 :::exercise
 Tính $35+7$.

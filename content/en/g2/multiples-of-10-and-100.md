@@ -93,9 +93,9 @@ So Mai has $60$ sweets.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting the $0$.** Wrong: "$4$ tens is $4$". Why it is wrong: $4$ tens is four groups of $10$ put together. Right: $4$ tens is $40$.
-- **Mixing up tens and hundreds.** Wrong: "$6$ hundreds is $60$". Why it is wrong: $60$ is only $6$ tens. Right: $6$ hundreds is $600$.
-- **Thinking every number is a multiple of 10.** Wrong: "$35$ is a multiple of 10". Why it is wrong: $35$ ends in $5$, not $0$. Right: $35$ is not a multiple of 10.
+- **Forgetting the $0$.** **Incorrect** "$4$ tens is $4$". **Why?** $4$ tens is four groups of $10$ put together. **Correction** $4$ tens is $40$.
+- **Mixing up tens and hundreds.** **Incorrect** "$6$ hundreds is $60$". **Why?** $60$ is only $6$ tens. **Correction** $6$ hundreds is $600$.
+- **Thinking every number is a multiple of 10.** **Incorrect** "$35$ is a multiple of 10". **Why?** $35$ ends in $5$, not $0$. **Correction** $35$ is not a multiple of 10.
 :::
 
 ## Key terms
@@ -121,7 +121,7 @@ Back to our opening question: the sweets in the bags make a number of whole tens
 
 ## Practice
 
-Each exercise has what you need to remember and a hint to start you off. Have a go on your own first, then open the solution to check.
+**A question to start with.** Which digit goes in the ones place for a whole number of tens?
 
 :::exercise
 Write the number.

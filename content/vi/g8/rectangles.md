@@ -46,7 +46,7 @@ Hình chữ nhật có các góc đối bằng nhau (cùng bằng $90^\circ$) n�
 Trong hình chữ nhật, hai đường chéo bằng nhau và cắt nhau tại trung điểm của mỗi đường.
 :::
 
-Vì sao? Hình chữ nhật là hình bình hành nên hai đường chéo cắt nhau tại trung điểm $O$ của mỗi đường. Hình chữ nhật cũng là hình thang cân nên hai đường chéo bằng nhau. Ta cũng có thể chứng minh trực tiếp: hai tam giác vuông $ABC$ và $DCB$ có $AB=DC$, $BC$ chung và $\widehat{ABC}=\widehat{DCB}=90^\circ$, nên $AC=DB$.
+Vì sao? Hình chữ nhật là hình bình hành nên hai đường chéo cắt nhau tại trung điểm $O$ của mỗi đường. Hình chữ nhật cũng là hình thang cân nên hai đường chéo bằng nhau. Ta cũng có thể chứng minh trực tiếp. Hai tam giác vuông $ABC$ và $DCB$ có $AB=DC$, $BC$ chung và $\widehat{ABC}=\widehat{DCB}=90^\circ$, nên $AC=DB$.
 
 :::diagram Hai đường chéo của hình chữ nhật bằng nhau và cắt nhau tại $O$
 alt: Hình chữ nhật ABCD với hai đường chéo AC và BD cắt nhau tại O; bốn đoạn OA, OB, OC, OD có cùng số vạch nên bằng nhau
@@ -182,10 +182,10 @@ Vậy hai đường chéo cần cùng bằng $150$ cm, và khung đo được $1
 :::
 
 :::warning Những sai lầm thường gặp
-- **Chỉ cần hai góc vuông.** Sai: tứ giác có hai góc vuông là hình chữ nhật. Lí do sai: hình thang vuông có hai góc vuông nhưng không có bốn góc vuông. Đúng: cần ba góc vuông, hoặc hình bình hành có một góc vuông.
-- **Dấu hiệu đường chéo cho mọi tứ giác.** Sai: tứ giác có hai đường chéo bằng nhau là hình chữ nhật. Lí do sai: hình thang cân có hai đường chéo bằng nhau nhưng không phải hình chữ nhật. Đúng: phải là hình bình hành có hai đường chéo bằng nhau.
-- **Cho rằng hai đường chéo vuông góc.** Sai: hai đường chéo của hình chữ nhật vuông góc với nhau. Lí do sai: trong hình chữ nhật có hai cạnh khác nhau, hai đường chéo bằng nhau và cắt nhau tại trung điểm, nhưng không vuông góc. Đúng: chúng chỉ vuông góc khi hình chữ nhật có hai cạnh kề bằng nhau.
-- **Nhầm cạnh ứng với trung tuyến.** Sai: trong tam giác $ABC$ vuông tại $A$, $AM=\dfrac{AB}{2}$ ($M$ là trung điểm $BC$). Lí do sai: trung tuyến này bằng nửa cạnh huyền. Đúng: $AM=\dfrac{BC}{2}$.
+- **Chỉ cần hai góc vuông.** **Dòng sai** tứ giác có hai góc vuông là hình chữ nhật. **Vì sao?** Hình thang vuông có hai góc vuông nhưng không có bốn góc vuông. **Sửa lại** Cần ba góc vuông, hoặc hình bình hành có một góc vuông.
+- **Dấu hiệu đường chéo cho mọi tứ giác.** **Dòng sai** tứ giác có hai đường chéo bằng nhau là hình chữ nhật. **Vì sao?** Hình thang cân có hai đường chéo bằng nhau nhưng không phải hình chữ nhật. **Sửa lại** Phải là hình bình hành có hai đường chéo bằng nhau.
+- **Cho rằng hai đường chéo vuông góc.** **Dòng sai** hai đường chéo của hình chữ nhật vuông góc với nhau. **Vì sao?** Trong hình chữ nhật có hai cạnh khác nhau, hai đường chéo bằng nhau và cắt nhau tại trung điểm, nhưng không vuông góc. **Sửa lại** Chúng chỉ vuông góc khi hình chữ nhật có hai cạnh kề bằng nhau.
+- **Nhầm cạnh ứng với trung tuyến.** **Dòng sai** trong tam giác $ABC$ vuông tại $A$, $AM=\dfrac{AB}{2}$ ($M$ là trung điểm $BC$). **Vì sao?** Trung tuyến này bằng nửa cạnh huyền. **Sửa lại** $AM=\dfrac{BC}{2}$.
 :::
 
 **Kết nối.** Hình chữ nhật dùng tính chất của hình bình hành, hình thang cân và định lí Pythagore. Tính chất trung tuyến của tam giác vuông nối hình học tứ giác với tam giác. Ở bài sau, ta xét hình thoi và hình vuông, những hình bình hành đặc biệt khác.
@@ -214,7 +214,7 @@ Vậy hai đường chéo cần cùng bằng $150$ cm, và khung đo được $1
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đường chéo chia hình chữ nhật thành hai tam giác gì?
 
 :::exercise
 Hình chữ nhật $ABCD$ có $AB=15$ cm và $BC=8$ cm. Tính $AC$, $OA$ (với $O$ là giao điểm hai đường chéo) và chu vi.

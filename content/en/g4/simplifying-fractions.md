@@ -150,9 +150,9 @@ Both methods give $\dfrac{3}{12}=\dfrac{1}{4}$.
 :::
 
 :::warning Mistakes to watch out for
-- **Adding the same number to the numerator and denominator.** Wrong: $\dfrac{3}{5}=\dfrac{4}{6}$. Why it is wrong: the basic property only allows **multiplying** or **dividing** both numbers, not adding. Right: $\dfrac{3}{5}=\dfrac{6}{10}$ (multiply both by $2$).
-- **Not simplifying all the way.** Wrong: $\dfrac{12}{18}=\dfrac{6}{9}$ and stop. Why it is wrong: $6$ and $9$ are still both divisible by $3$. Right: $\dfrac{12}{18}=\dfrac{2}{3}$.
-- **Multiplying only the denominator.** Wrong: writing $\dfrac{2}{3}$ and $\dfrac{3}{5}$ as $\dfrac{2}{15}$ and $\dfrac{3}{15}$. Why it is wrong: the numerator and denominator must both be multiplied for the value to stay the same. Right: $\dfrac{10}{15}$ and $\dfrac{9}{15}$.
+- **Adding the same number to the numerator and denominator.** **Incorrect** $\dfrac{3}{5}=\dfrac{4}{6}$. **Why?** The basic property only allows **multiplying** or **dividing** both numbers, not adding. **Correction** $\dfrac{3}{5}=\dfrac{6}{10}$ (multiply both by $2$).
+- **Not simplifying all the way.** **Incorrect** $\dfrac{12}{18}=\dfrac{6}{9}$ and stop. **Why?** $6$ and $9$ are still both divisible by $3$. **Correction** $\dfrac{12}{18}=\dfrac{2}{3}$.
+- **Multiplying only the denominator.** **Incorrect** writing $\dfrac{2}{3}$ and $\dfrac{3}{5}$ as $\dfrac{2}{15}$ and $\dfrac{3}{15}$. **Why?** The numerator and denominator must both be multiplied for the value to stay the same. **Correction** $\dfrac{10}{15}$ and $\dfrac{9}{15}$.
 :::
 
 ## Key terms
@@ -179,7 +179,7 @@ Both methods give $\dfrac{3}{12}=\dfrac{1}{4}$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which number greater than one divides both numerator and denominator?
 
 :::exercise
 Simplify the fraction $\dfrac{10}{25}$.

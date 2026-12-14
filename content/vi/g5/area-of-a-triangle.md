@@ -115,8 +115,8 @@ Vậy chiều cao là $8$ cm.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên chia $2$.** Sai: tam giác đáy $12$ cm, chiều cao $5$ cm có $S=12\times5=60\ \text{cm}^2$. Vì sao sai: $12\times5$ là diện tích hình chữ nhật, tam giác chỉ bằng một nửa. Đúng: $12\times5:2=30\ \text{cm}^2$.
-- **Dùng cạnh bên làm chiều cao.** Sai: tam giác đáy $10$ cm, cạnh bên $6$ cm, chiều cao $5$ cm có $S=10\times6:2=30\ \text{cm}^2$. Vì sao sai: cạnh bên không vuông góc với đáy, chiều cao phải vuông góc với đáy. Đúng: $10\times5:2=25\ \text{cm}^2$.
+- **Quên chia $2$.** **Dòng sai** tam giác đáy $12$ cm, chiều cao $5$ cm có $S=12\times5=60\ \text{cm}^2$. **Vì sao?** $12\times5$ là diện tích hình chữ nhật, tam giác chỉ bằng một nửa. **Sửa lại** $12\times5:2=30\ \text{cm}^2$.
+- **Dùng cạnh bên làm chiều cao.** **Dòng sai** tam giác đáy $10$ cm, cạnh bên $6$ cm, chiều cao $5$ cm có $S=10\times6:2=30\ \text{cm}^2$. **Vì sao?** Cạnh bên không vuông góc với đáy, chiều cao phải vuông góc với đáy. **Sửa lại** $10\times5:2=25\ \text{cm}^2$.
 :::
 
 ## Hình thang
@@ -220,7 +220,7 @@ Vậy chiều cao là $6$ m.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Tính sai thứ tự phép tính.** Sai: hình thang đáy $8$ cm và $12$ cm, chiều cao $5$ cm có $S=8+12\times5:2=38\ \text{cm}^2$. Vì sao sai: phải cộng hai đáy trước, rồi mới nhân với chiều cao. Đúng: $(8+12)\times5:2=50\ \text{cm}^2$.
+- **Tính sai thứ tự phép tính.** **Dòng sai** hình thang đáy $8$ cm và $12$ cm, chiều cao $5$ cm có $S=8+12\times5:2=38\ \text{cm}^2$. **Vì sao?** Phải cộng hai đáy trước, rồi mới nhân với chiều cao. **Sửa lại** $(8+12)\times5:2=50\ \text{cm}^2$.
 :::
 
 ## Thuật ngữ
@@ -249,7 +249,7 @@ Vậy chiều cao là $6$ m.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Góc lớn nhất của mỗi tam giác so với góc vuông thế nào?
 
 :::exercise
 Phân loại tam giác theo các góc: a) $50^\circ$, $60^\circ$, $70^\circ$; b) $90^\circ$, $40^\circ$, $50^\circ$; c) $25^\circ$, $35^\circ$, $120^\circ$.

@@ -168,10 +168,10 @@ $$\cos(\overrightarrow{A'C}, \overrightarrow{AB})=\frac{1}{\sqrt3\cdot1}=\frac{1
 :::
 
 :::warning Những sai lầm thường gặp
-- **Coi tích vô hướng là vectơ.** Sai: $(1; 2; 2)\cdot(2; -1; 2)=(2; -2; 4)$. Vì sao sai: tích vô hướng là một số. Đúng: $2-2+4=4$.
+- **Coi tích vô hướng là vectơ.** **Dòng sai** $(1; 2; 2)\cdot(2; -1; 2)=(2; -2; 4)$. **Vì sao?** Tích vô hướng là một số. **Sửa lại** $2-2+4=4$.
 - **Quên căn khi tính độ dài.** Sai: $|(1; 2; 2)|=1+4+4=9$. Đúng: $|(1; 2; 2)|=\sqrt9=3$.
 - **Xét cùng phương bằng tỉ số khi có toạ độ bằng $0$.** Với $(0; 2; 4)$ và $(0; 1; 2)$, tỉ số $\frac00$ vô nghĩa. Đúng: tìm $k$ từ một toạ độ khác $0$: $(0; 2; 4)=2(0; 1; 2)$, nên hai vectơ cùng phương.
-- **Lấy góc giữa hai vectơ không chung điểm đầu.** Sai: dùng $\overrightarrow{PT}$ và $\overrightarrow{TQ}$ để tính $\widehat{PTQ}$. Vì sao sai: $\overrightarrow{PT}=-\overrightarrow{TP}$ đổi dấu cosin, cho góc $180^\circ-69{,}1^\circ$. Đúng: dùng $\overrightarrow{TP}$ và $\overrightarrow{TQ}$.
+- **Lấy góc giữa hai vectơ không chung điểm đầu.** **Dòng sai** dùng $\overrightarrow{PT}$ và $\overrightarrow{TQ}$ để tính $\widehat{PTQ}$. **Vì sao?** $\overrightarrow{PT}=-\overrightarrow{TP}$ đổi dấu cosin, cho góc $180^\circ-69{,}1^\circ$. **Sửa lại** Dùng $\overrightarrow{TP}$ và $\overrightarrow{TQ}$.
 
 Lỗi đầu tiên và lỗi cuối cùng là hai chỗ nhiều bạn hay nhầm nhất. Trước khi tính góc, bạn nhìn lại xem hai vectơ đã chung điểm đầu chưa.
 :::
@@ -202,7 +202,7 @@ Quay lại chiếc lều: chỉ với toạ độ của ba điểm, ta tính đ�
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý. Bạn hãy tự làm trước. Nếu bị kẹt, xem gợi ý một chút rồi làm tiếp, sau đó mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Khi cộng hai vectơ, bạn ghép những tọa độ nào?
 
 :::exercise
 Cho $\vec{u}=(2; -1; 3)$ và $\vec{v}=(-1; 4; 0)$. Tìm $\vec{u}+\vec{v}$, $3\vec{u}-2\vec{v}$ và $\vec{u}\cdot\vec{v}$.

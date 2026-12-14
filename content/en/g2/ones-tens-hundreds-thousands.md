@@ -85,9 +85,9 @@ So the shop has $1$ thousand books.
 :::
 
 :::warning Mistakes to watch out for
-- **Mixing up hundreds and tens.** Wrong: "$1$ hundred has $10$ ones". Why it is wrong: $10$ ones make only $1$ ten, no more. Right: $1$ hundred has $10$ tens.
-- **Mixing up tens and ones.** Wrong: "$1$ ten is $1$ one". Why it is wrong: $1$ ten is a whole group, and the group holds $10$ ones. Right: $1$ ten has $10$ ones.
-- **Mixing up thousands and hundreds.** Wrong: "$10$ hundreds make $1$ hundred". Why it is wrong: $10$ hundreds are ten big groups put together, not just one group. Right: $10$ hundreds make $1$ thousand.
+- **Mixing up hundreds and tens.** **Incorrect** "$1$ hundred has $10$ ones". **Why?** $10$ ones make only $1$ ten, no more. **Correction** $1$ hundred has $10$ tens.
+- **Mixing up tens and ones.** **Incorrect** "$1$ ten is $1$ one". **Why?** $1$ ten is a whole group, and the group holds $10$ ones. **Correction** $1$ ten has $10$ ones.
+- **Mixing up thousands and hundreds.** **Incorrect** "$10$ hundreds make $1$ hundred". **Why?** $10$ hundreds are ten big groups put together, not just one group. **Correction** $10$ hundreds make $1$ thousand.
 :::
 
 ## Key terms
@@ -113,7 +113,7 @@ Back to our opening question: once we have ten loose marbles, we can put them in
 
 ## Practice
 
-Each exercise has what you need to remember and a hint to start you off. Have a go on your own first, then open the solution to check.
+**A question to start with.** How many bundles of ten can you make with ten sticks?
 
 :::exercise
 Write the right number in each box.

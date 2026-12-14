@@ -203,10 +203,10 @@ Vậy chu kì là $0{,}02$ giây và điện áp cực đại xấp xỉ $311$ V
 **Kết nối.** Bài này dựa trên giá trị lượng giác của góc lượng giác và các công thức ở bài trước, chẳng hạn khi viết $\sin x+\cos x$ dưới dạng một hàm $\sin$. Nó chuẩn bị cho bài sau: nghiệm của phương trình lượng giác chính là giao điểm của đồ thị với một đường ngang, và chu kì cho ta biết các nghiệm lặp lại sau $2\pi$ hay $\pi$. Về sau, hàm số lượng giác còn xuất hiện khi tính đạo hàm và mô tả dao động.
 
 :::warning Những sai lầm thường gặp
-- **Cho chu kì của $\tan x$ là $2\pi$.** Sai: $\tan x$ có chu kì $2\pi$ giống $\sin x$. Vì sao sai: $\tan(x+\pi)=\tan x$, ví dụ $\tan\dfrac{\pi}{4}=\tan\dfrac{5\pi}{4}=1$, nên $\pi$ đã là một chu kì. Đúng: chu kì của $\tan x$ và $\cot x$ là $\pi$.
-- **Cho chu kì của $\sin2x$ là $2\pi$.** Sai: đổi $x$ thành $2x$ không làm đổi chu kì. Vì sao sai: $\sin2(x+\pi)=\sin2x$. Đúng: chu kì là $\dfrac{2\pi}{2}=\pi$.
-- **Quên loại điểm không xác định.** Sai: tập xác định của $y=\tan x$ là $\mathbb{R}$. Vì sao sai: tại $x=\dfrac{\pi}{2}$ ta có $\cos x=0$ nên $\tan x$ không có nghĩa. Đúng: $x\ne\dfrac{\pi}{2}+k\pi$.
-- **Nói $\tan x$ đồng biến trên toàn bộ tập xác định.** Sai: $\tan x$ đồng biến trên $(0; \pi)$. Vì sao sai: $\tan\dfrac{\pi}{4}=1$ nhưng $\tan\dfrac{3\pi}{4}=-1$, còn $\dfrac{\pi}{4}<\dfrac{3\pi}{4}$. Đúng: $\tan x$ đồng biến trên từng khoảng $\left(-\dfrac{\pi}{2}+k\pi; \dfrac{\pi}{2}+k\pi\right)$.
+- **Cho chu kì của $\tan x$ là $2\pi$.** **Dòng sai** $\tan x$ có chu kì $2\pi$ giống $\sin x$. **Vì sao?** $\tan(x+\pi)=\tan x$, ví dụ $\tan\dfrac{\pi}{4}=\tan\dfrac{5\pi}{4}=1$, nên $\pi$ đã là một chu kì. **Sửa lại** Chu kì của $\tan x$ và $\cot x$ là $\pi$.
+- **Cho chu kì của $\sin2x$ là $2\pi$.** **Dòng sai** đổi $x$ thành $2x$ không làm đổi chu kì. **Vì sao?** $\sin2(x+\pi)=\sin2x$. **Sửa lại** Chu kì là $\dfrac{2\pi}{2}=\pi$.
+- **Quên loại điểm không xác định.** **Dòng sai** tập xác định của $y=\tan x$ là $\mathbb{R}$. **Vì sao?** Tại $x=\dfrac{\pi}{2}$ ta có $\cos x=0$ nên $\tan x$ không có nghĩa. **Sửa lại** $x\ne\dfrac{\pi}{2}+k\pi$.
+- **Nói $\tan x$ đồng biến trên toàn bộ tập xác định.** **Dòng sai** $\tan x$ đồng biến trên $(0; \pi)$. **Vì sao?** $\tan\dfrac{\pi}{4}=1$ nhưng $\tan\dfrac{3\pi}{4}=-1$, còn $\dfrac{\pi}{4}<\dfrac{3\pi}{4}$. **Sửa lại** $\tan x$ đồng biến trên từng khoảng $\left(-\dfrac{\pi}{2}+k\pi; \dfrac{\pi}{2}+k\pi\right)$.
 :::
 
 ## Thuật ngữ
@@ -236,7 +236,7 @@ Vậy chu kì là $0{,}02$ giây và điện áp cực đại xấp xỉ $311$ V
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hàm tang không xác định khi cosin nhận giá trị nào?
 
 :::exercise
 Tìm tập xác định của hàm số a) $y=\tan\left(x+\dfrac{\pi}{6}\right)$; b) $y=\dfrac{1}{1+\sin x}$.

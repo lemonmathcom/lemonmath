@@ -202,6 +202,8 @@ Chọn **C**. Phương án B lấy nhầm tỉ số $\dfrac{1}{-3}$ của các h
 
 Bây giờ đến phần của bạn. Các bài xếp từ dễ đến khó, và mỗi bài ghi rõ dạng câu hỏi trong đề thi để bạn quen với cách đề hỏi. Cứ làm từng bài một. Nếu chưa ra, hãy xem lại công thức rồi thử thêm lần nữa.
 
+**Gợi ý cho bài đầu.** Công thức góc đôi nào chỉ cần biết sin?
+
 :::exercise Trắc nghiệm
 Cho $\sin x=\dfrac13$. Giá trị của $\cos2x$ là
 

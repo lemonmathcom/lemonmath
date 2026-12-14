@@ -118,10 +118,10 @@ So $10\div3\approx3.33$.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting the decimal point in the quotient.** Wrong: $8.4\div4=21$. Why it is wrong: after dividing the whole-number part $8$, you must write the decimal point before dividing the digit $4$; checking, $21\times4=84\ne8.4$. Right: $2.1$.
-- **Leaving out a digit $0$ in the quotient.** Wrong: $0.36\div6=0.6$. Why it is wrong: $3<6$, so the tenths digit of the quotient is $0$; checking, $0.6\times6=3.6\ne0.36$. Right: $0.06$.
-- **Moving the decimal point in only one number.** Wrong: $4.5\div0.9=4.5\div9=0.5$. Why it is wrong: the decimal point must be moved in both the dividend and the divisor, by the same number of places. Right: $45\div9=5$.
-- **Thinking division always makes a number smaller.** Wrong: $6\div0.5=3$. Why it is wrong: dividing by a number less than $1$ gives a quotient greater than the dividend. Right: $6\div0.5=60\div5=12$.
+- **Forgetting the decimal point in the quotient.** **Incorrect** $8.4\div4=21$. **Why?** After dividing the whole-number part $8$, you must write the decimal point before dividing the digit $4$; checking, $21\times4=84\ne8.4$. **Correction** $2.1$.
+- **Leaving out a digit $0$ in the quotient.** **Incorrect** $0.36\div6=0.6$. **Why?** $3<6$, so the tenths digit of the quotient is $0$; checking, $0.6\times6=3.6\ne0.36$. **Correction** $0.06$.
+- **Moving the decimal point in only one number.** **Incorrect** $4.5\div0.9=4.5\div9=0.5$. **Why?** The decimal point must be moved in both the dividend and the divisor, by the same number of places. **Correction** $45\div9=5$.
+- **Thinking division always makes a number smaller.** **Incorrect** $6\div0.5=3$. **Why?** Dividing by a number less than $1$ gives a quotient greater than the dividend. **Correction** $6\div0.5=60\div5=12$.
 :::
 
 ## Key terms
@@ -148,7 +148,7 @@ So $10\div3\approx3.33$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Where do you put the decimal point in the quotient?
 
 :::exercise
 Set out in columns and work out: a) $15.6\div4$; b) $4.05\div5$.

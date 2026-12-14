@@ -101,8 +101,8 @@ Muốn lấy được bi xanh là chắc chắn, hộp chỉ được có bi xan
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm "có thể" với "chắc chắn".** Sai: hộp có $3$ bi đỏ và $2$ bi xanh, nên "chắc chắn lấy được bi đỏ". Vì sao sai: em vẫn có thể lấy được bi xanh. Đúng: lấy được bi đỏ là có thể.
-- **Quên xét hết các viên bi trong hộp.** Sai: hộp có $3$ bi đỏ và $2$ bi xanh, em nói "lấy được bi xanh là không thể". Vì sao sai: hộp có bi xanh. Đúng: lấy được bi xanh là có thể.
+- **Nhầm "có thể" với "chắc chắn".** **Dòng sai** hộp có $3$ bi đỏ và $2$ bi xanh, nên "chắc chắn lấy được bi đỏ". **Vì sao?** Em vẫn có thể lấy được bi xanh. **Sửa lại** Lấy được bi đỏ là có thể.
+- **Quên xét hết các viên bi trong hộp.** **Dòng sai** hộp có $3$ bi đỏ và $2$ bi xanh, em nói "lấy được bi xanh là không thể". **Vì sao?** Hộp có bi xanh. **Sửa lại** Lấy được bi xanh là có thể.
 - **Trả lời không dùng ba từ đã học.** Sai: "Lấy bi đỏ: có". Đúng: "Lấy bi đỏ: có thể".
 :::
 
@@ -130,7 +130,7 @@ Muốn lấy được bi xanh là chắc chắn, hộp chỉ được có bi xan
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trong hộp có những màu bi nào?
 
 :::exercise
 Hộp có $6$ viên bi xanh. Em lấy ra $1$ viên bi. Hãy nói mỗi sự kiện là chắc chắn, có thể hay không thể: a) lấy được bi xanh; b) lấy được bi đỏ.

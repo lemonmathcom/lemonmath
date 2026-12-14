@@ -11,7 +11,7 @@ minutes: 15
 - Add and subtract two mixed numbers and solve word problems.
 :::
 
-Mum has $2$ whole cakes and another $\dfrac{3}{4}$ of a cake. She cuts every cake into $4$ equal pieces to share with the family. How many pieces of cake does she have altogether?
+Mum has $2$ whole cakes and $\dfrac{3}{4}$ of another. She cuts every cake into $4$ equal pieces for the family. How many pieces does she have in total?
 
 Mum's cake has a whole part and a part left over. This lesson teaches you how to write and work with numbers like this.
 
@@ -101,9 +101,9 @@ So $5\dfrac{1}{3}-2\dfrac{3}{4}=2\dfrac{7}{12}$.
 :::
 
 :::warning Mistakes to watch out for
-- **Writing the digits side by side.** Wrong: $2\dfrac{3}{4}=\dfrac{23}{4}$. Why it is wrong: $\dfrac{23}{4}=5\dfrac{3}{4}$, which is much bigger than $2\dfrac{3}{4}$. Right: $\dfrac{2\times4+3}{4}=\dfrac{11}{4}$.
-- **Mixing up the quotient and the remainder.** Wrong: $\dfrac{23}{6}=5\dfrac{3}{6}$. Why it is wrong: $23\div6=3$ remainder $5$, so the whole-number part is the quotient $3$ and the numerator is the remainder $5$. Right: $\dfrac{23}{6}=3\dfrac{5}{6}$.
-- **Leaving a fractional part greater than $1$.** Wrong: $1\dfrac{1}{2}+2\dfrac{3}{4}=3\dfrac{5}{4}$. Why it is wrong: the fractional part of a mixed number must be smaller than $1$, so $\dfrac{5}{4}$ must become $1\dfrac{1}{4}$. Right: $3+1\dfrac{1}{4}=4\dfrac{1}{4}$.
+- **Writing the digits side by side.** **Incorrect** $2\dfrac{3}{4}=\dfrac{23}{4}$. **Why?** $\dfrac{23}{4}=5\dfrac{3}{4}$, which is much bigger than $2\dfrac{3}{4}$. **Correction** $\dfrac{2\times4+3}{4}=\dfrac{11}{4}$.
+- **Mixing up the quotient and the remainder.** **Incorrect** $\dfrac{23}{6}=5\dfrac{3}{6}$. **Why?** $23\div6=3$ remainder $5$, so the whole-number part is the quotient $3$ and the numerator is the remainder $5$. **Correction** $\dfrac{23}{6}=3\dfrac{5}{6}$.
+- **Leaving a fractional part greater than $1$.** **Incorrect** $1\dfrac{1}{2}+2\dfrac{3}{4}=3\dfrac{5}{4}$. **Why?** The fractional part of a mixed number must be smaller than $1$, so $\dfrac{5}{4}$ must become $1\dfrac{1}{4}$. **Correction** $3+1\dfrac{1}{4}=4\dfrac{1}{4}$.
 :::
 
 ## Key terms
@@ -130,7 +130,7 @@ So $5\dfrac{1}{3}-2\dfrac{3}{4}=2\dfrac{7}{12}$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many parts of the given size make one whole?
 
 :::exercise
 Change these mixed numbers into fractions: a) $2\dfrac{1}{5}$; b) $6\dfrac{3}{4}$.

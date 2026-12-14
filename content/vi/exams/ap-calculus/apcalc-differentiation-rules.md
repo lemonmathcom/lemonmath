@@ -124,6 +124,8 @@ Nếu bạn từng mắc những lỗi này thì cũng đừng lo: rất nhiều
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Giới hạn này khớp với định nghĩa đạo hàm của hàm số nào?
+
 :::exercise Trắc nghiệm
 $\displaystyle\lim_{h\to0}\frac{\sin\left(\frac{\pi}{2}+h\right)-1}{h}$ bằng
 A. $-1$

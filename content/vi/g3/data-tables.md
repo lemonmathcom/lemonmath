@@ -12,7 +12,7 @@ minutes: 15
 
 Cô giáo hỏi $12$ bạn trong tổ em: "Em thích ăn quả nào nhất: cam, chuối hay táo?" Các bạn trả lời lần lượt: cam, chuối, cam, táo, chuối, chuối, cam, táo, cam, chuối, táo, cam. Có bao nhiêu bạn thích cam?
 
-Em có thể đếm thẳng trong dãy câu trả lời, và với một dãy ngắn thế này thì cũng được. Nhưng nếu hỏi cả lớp, cả trường thì sao? Dãy càng dài, ta càng dễ đếm sót hoặc đếm trùng một bạn. Có một cách ghi chép gọn gàng giúp em đếm một lượt mà vẫn chắc chắn. Ta cùng xem cách đó nhé.
+Em có thể đếm thẳng trong dãy câu trả lời, và với một dãy ngắn thế này thì cũng được. Nhưng nếu hỏi cả lớp, cả trường thì sao? Dãy càng dài, ta càng dễ đếm sót hoặc đếm trùng một bạn. Có một cách ghi chép gọn gàng giúp em đếm một lượt mà vẫn chắc chắn. Ta cùng xem cách đó.
 
 ## Cùng khám phá
 
@@ -121,8 +121,8 @@ Kiểm tra: $12+9+9=30$. Vậy có $9$ bạn chọn màu vàng.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đếm sót hoặc đếm trùng.** Chỗ này nhiều bạn hay nhầm. Sai: ghi cam $6$ bạn trong khi chỉ có $5$ câu trả lời "cam". Vì sao sai: em đã đếm một câu trả lời hai lần. Đúng: kẻ vạch ngay khi đọc từng câu trả lời, rồi cộng lại để kiểm tra tổng.
-- **Quên so sánh với tổng.** Sai: không cộng lại các số trong bảng. Vì sao sai: em sẽ không biết bảng có sai hay không. Đúng: cộng các số và so với số bạn được hỏi.
+- **Đếm sót hoặc đếm trùng.** **Dòng sai** ghi cam $6$ bạn trong khi chỉ có $5$ câu trả lời "cam". **Vì sao?** Em đã đếm một câu trả lời hai lần. **Sửa lại** Kẻ vạch ngay khi đọc từng câu trả lời, rồi cộng lại để kiểm tra tổng.
+- **Quên so sánh với tổng.** **Dòng sai** không cộng lại các số trong bảng. **Vì sao?** Em sẽ không biết bảng có sai hay không. **Sửa lại** Cộng các số và so với số bạn được hỏi.
 - **Quên đơn vị trong đáp số.** Sai: "Đáp số: $24$". Đúng: "Đáp số: $24$ bạn". Có đơn vị thì người đọc mới biết em đang đếm gì.
 :::
 
@@ -150,7 +150,7 @@ Quay lại câu hỏi đầu bài: có bảng số liệu, em biết ngay bao nh
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, sai cũng không sao, rồi hãy bấm xem lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Em sẽ dành một hàng cho mỗi con vật hay mỗi loại con vật?
 
 :::exercise
 Em ghi lại các con vật các bạn thích: mèo, chó, mèo, cá, chó, mèo, mèo, cá. Hãy lập bảng số liệu (có cột vạch kiểm đếm).

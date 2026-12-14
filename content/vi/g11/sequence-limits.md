@@ -137,10 +137,10 @@ Vậy cả hai giới hạn đều bằng $+\infty$.
 **Kết nối.** Giới hạn của dãy số cho ta ngôn ngữ để nói về những quá trình vô hạn: tổng vô hạn (số thập phân tuần hoàn), tiến gần một giá trị (quả bóng nảy), hay lớn không giới hạn. Ở bài sau, ý tưởng này được mở rộng từ dãy số sang hàm số: giới hạn của $f(x)$ khi $x$ tiến tới một số hoặc ra vô cực, và nó là nền tảng của đạo hàm.
 
 :::warning Những sai lầm thường gặp
-- **Cho rằng giới hạn là một số hạng của dãy.** Sai: $\lim\dfrac1n=0$ nên có số hạng $\dfrac1n=0$. Vì sao sai: $\dfrac1n>0$ với mọi $n$. Đúng: giới hạn là giá trị mà dãy tiến tới, dãy không nhất thiết đạt tới.
-- **Coi hiệu của hai dãy cùng tiến ra vô cực là $0$.** Sai: $\lim(n^2-n)=\lim n^2-\lim n=\infty-\infty=0$. Vì sao sai: $\infty-\infty$ không xác định được. Đúng: $n^2-n=n^2\left(1-\dfrac1n\right)\to+\infty$.
-- **Chọn hệ số cao nhất ở tử mà quên bậc.** Sai: $\lim\dfrac{2n+1}{n^2+3}=2$. Vì sao sai: mẫu có bậc cao hơn tử. Đúng: chia cho $n^2$ ta được $\lim\dfrac{\frac2n+\frac1{n^2}}{1+\frac3{n^2}}=0$.
-- **Cho rằng $q^n$ có giới hạn vô cực khi $q<-1$.** Sai: $\lim(-2)^n=-\infty$. Vì sao sai: $(-2)^n$ lúc dương lúc âm và có độ lớn tăng, nên không tiến tới $+\infty$ hay $-\infty$. Đúng: dãy này không có giới hạn.
+- **Cho rằng giới hạn là một số hạng của dãy.** **Dòng sai** $\lim\dfrac1n=0$ nên có số hạng $\dfrac1n=0$. **Vì sao?** $\dfrac1n>0$ với mọi $n$. **Sửa lại** Giới hạn là giá trị mà dãy tiến tới, dãy không nhất thiết đạt tới.
+- **Coi hiệu của hai dãy cùng tiến ra vô cực là $0$.** **Dòng sai** $\lim(n^2-n)=\lim n^2-\lim n=\infty-\infty=0$. **Vì sao?** $\infty-\infty$ không xác định được. **Sửa lại** $n^2-n=n^2\left(1-\dfrac1n\right)\to+\infty$.
+- **Chọn hệ số cao nhất ở tử mà quên bậc.** **Dòng sai** $\lim\dfrac{2n+1}{n^2+3}=2$. **Vì sao?** Mẫu có bậc cao hơn tử. **Sửa lại** Chia cho $n^2$ ta được $\lim\dfrac{\frac2n+\frac1{n^2}}{1+\frac3{n^2}}=0$.
+- **Cho rằng $q^n$ có giới hạn vô cực khi $q<-1$.** **Dòng sai** $\lim(-2)^n=-\infty$. **Vì sao?** $(-2)^n$ lúc dương lúc âm và có độ lớn tăng, nên không tiến tới $+\infty$ hay $-\infty$. **Sửa lại** Dãy này không có giới hạn.
 :::
 
 ## Thuật ngữ
@@ -167,7 +167,7 @@ Vậy cả hai giới hạn đều bằng $+\infty$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Tách tử thành hai phần, bạn được những phân số nào?
 
 :::exercise
 Tính a) $\lim\dfrac{2n+1}{n}$; b) $\lim\left(1-\dfrac3n\right)$; c) $\lim\dfrac{n+5}{2n-1}$.

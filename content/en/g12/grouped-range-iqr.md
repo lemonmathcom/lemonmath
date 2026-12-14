@@ -144,7 +144,7 @@ So the grouped table gives $R=50$ (really $42$) and $\Delta_Q=15$ (really $13.5$
 :::
 
 :::warning Common mistakes
-- **Wrong end point for $R$.** Wrong: for class 12A, $R=40-0=40$ (using the left end of the last class). Why it is wrong: the largest value may be close to $50$. Right: $R=u_{k+1}-u_1=50$.
+- **Wrong end point for $R$.** **Incorrect** for class 12A, $R=40-0=40$ (using the left end of the last class). **Why?** The largest value may be close to $50$. **Correction** $R=u_{k+1}-u_1=50$.
 - **Including the quartile's own class in $C$.** Wrong: $Q_1=10+\frac{10-16}{12}\cdot10=5$, which is even below the left end $10$ of the class. Right: $C$ counts only the classes **before** it, $C=4$, so $Q_1=15$.
 - **Choosing the class with the largest frequency.** Wrong: for class 12A, putting $Q_1$ in $[10, 20)$ or $[20, 30)$ "because they have frequency $12$". Right: choose the first class whose cumulative frequency is $\ge\frac n4$.
 - **Forgetting to multiply by the class width.** Wrong: for the nursery, $Q_1=14+\frac{6.5}{10}=14.65$. Right: multiply by the width $4$, $Q_1=16.6$.
@@ -177,6 +177,8 @@ Back to the opening question: the two classes have the same range, but it is the
 ## Practice
 
 Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution. Many students slip when choosing the class that holds a quartile, so build the cumulative frequency row before you calculate.
+
+**A question to start with.** Which groups give the endpoints for the range?
 
 :::exercise
 The masses (g) of $40$ apples are given in the table. Find $R$, $Q_1$, $Q_3$ and $\Delta_Q$.

@@ -7,6 +7,8 @@ type: test
 
 Đọc về một kì thi là một chuyện, ngồi làm trọn bài trong thời gian quy định lại là chuyện khác. Đề luyện này để bạn thử đúng cảm giác đó. Nó theo cấu trúc ACT Math mới: **45 câu, 50 phút, 4 phương án, được dùng máy tính, trả lời sai không bị trừ điểm**. Mọi câu hỏi đều do Lemonmath soạn; đây không phải câu hỏi ACT thật, nhưng bao quát các mảng nội dung chính thức ở đúng mức độ của kì thi. Các câu khó dần, như trong đề thật.
 
+Cứ sau một nhóm câu, ghi số phút còn lại bên lề. Khi chữa bài, tìm đoạn bạn mất nhiều thời gian nhất và thử làm lại một câu ở đó theo cách ngắn hơn.
+
 ## Cách làm đề
 
 1. Bấm giờ **50 phút** (khoảng 67 giây mỗi câu) và làm mà không xem lời giải.

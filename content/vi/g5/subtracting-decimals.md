@@ -10,7 +10,7 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép trừ số thập phân và thử lại bằng phép cộng.
 :::
 
-Nam có một sợi dây dài $5{,}6$ m. Nam cắt đi $2{,}3$ m để buộc hộp quà. Hỏi sợi dây còn lại dài bao nhiêu mét?
+Nam có sợi dây dài $5{,}6$ m và cắt đi $2{,}3$ m để buộc hộp quà. Sợi dây còn lại dài bao nhiêu mét?
 
 Cả hai số đo đều là số thập phân, nên em chưa thể trừ ngay như với số tự nhiên. Vậy làm sao để trừ cho gọn mà không nhầm? Ta sẽ tìm cách đặt tính cho số thập phân.
 
@@ -66,7 +66,7 @@ Vậy $12{,}4-5{,}78=6{,}62$.
 **Kiểm tra.** $6{,}62+5{,}78=12{,}40$. Đúng.
 :::
 
-Còn khi số bị trừ là số tự nhiên thì sao? Em cũng viết thêm dấu phẩy và các chữ số $0$.
+Khi số bị trừ là số tự nhiên, em cũng viết thêm dấu phẩy và các chữ số $0$.
 
 :::example Tính $9-3{,}45$
 **Lời giải.** Số $9$ viết thành $9{,}00$ để có hai chữ số thập phân như $3{,}45$:
@@ -85,10 +85,10 @@ Vậy mảnh vải còn lại dài $8{,}45$ m.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đặt tính không thẳng dấu phẩy.** Sai: viết $12{,}4-5{,}78$ với chữ số $4$ thẳng chữ số $8$. Vì sao sai: $4$ ở hàng phần mười, còn $8$ ở hàng phần trăm. Đúng: dấu phẩy thẳng dấu phẩy, $12{,}40-5{,}78=6{,}62$.
-- **Quên thêm chữ số 0.** Sai: $9-3{,}45=6{,}45$. Vì sao sai: em mới lấy $9-3=6$ rồi chép lại $45$. Đúng: $9{,}00-3{,}45=5{,}55$.
-- **Quên dấu phẩy ở hiệu.** Sai: $7{,}85-3{,}24=461$. Vì sao sai: hiệu phải nhỏ hơn $7{,}85$. Đúng: $7{,}85-3{,}24=4{,}61$.
-- **Trừ ngược ở hàng cần mượn.** Sai: $5{,}2-1{,}7=4{,}5$ (lấy $7-2$). Vì sao sai: $2$ không trừ được $7$ nên phải mượn. Đúng: $5{,}2-1{,}7=3{,}5$.
+- **Đặt tính không thẳng dấu phẩy.** **Dòng sai** viết $12{,}4-5{,}78$ với chữ số $4$ thẳng chữ số $8$. **Vì sao?** $4$ ở hàng phần mười, còn $8$ ở hàng phần trăm. **Sửa lại** Dấu phẩy thẳng dấu phẩy, $12{,}40-5{,}78=6{,}62$.
+- **Quên thêm chữ số 0.** **Dòng sai** $9-3{,}45=6{,}45$. **Vì sao?** Em mới lấy $9-3=6$ rồi chép lại $45$. **Sửa lại** $9{,}00-3{,}45=5{,}55$.
+- **Quên dấu phẩy ở hiệu.** **Dòng sai** $7{,}85-3{,}24=461$. **Vì sao?** Hiệu phải nhỏ hơn $7{,}85$. **Sửa lại** $7{,}85-3{,}24=4{,}61$.
+- **Trừ ngược ở hàng cần mượn.** **Dòng sai** $5{,}2-1{,}7=4{,}5$ (lấy $7-2$). **Vì sao?** $2$ không trừ được $7$ nên phải mượn. **Sửa lại** $5{,}2-1{,}7=3{,}5$.
 :::
 
 ## Thuật ngữ
@@ -116,7 +116,7 @@ Câu hỏi đầu bài là sợi dây còn lại dài bao nhiêu mét: đó là 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa vội xem lời giải. Sai một chút cũng không sao, vì sửa được chỗ sai thì em nhớ lâu hơn.
+**Gợi ý cho bài đầu.** Hai chữ số hàng phần trăm đã thẳng cột chưa?
 
 :::exercise
 Đặt tính rồi tính $8{,}95-4{,}32$.

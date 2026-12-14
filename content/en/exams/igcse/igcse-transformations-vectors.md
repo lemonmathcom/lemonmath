@@ -128,6 +128,8 @@ So $\overrightarrow{OM}=\tfrac12(\mathbf{a}+\mathbf{b})$ and $\overrightarrow{OP
 
 ## Similar exercises
 
+**A question to start with.** Which component of the vector changes the horizontal coordinate?
+
 :::exercise
 The point $(-1,\ 4)$ is translated by the vector $\begin{pmatrix}3\\-2\end{pmatrix}$. Find its image.
 

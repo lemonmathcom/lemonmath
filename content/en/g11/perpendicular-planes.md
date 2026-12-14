@@ -233,10 +233,10 @@ So the angle between $(SBC)$ and $(ABCD)$ is about $41.4^\circ$.
 :::
 
 :::warning Common mistakes
-- **Taking any two lines.** Wrong: the angle between two planes equals the angle between any two lines, one in each plane. Why it is wrong: those lines may not be perpendicular to the line of intersection. Right: take two lines that are both perpendicular to the line of intersection at one point.
-- **Forgetting to change an obtuse angle.** Wrong: the plane angle is $120^\circ$, so the angle between the planes is $120^\circ$. Why it is wrong: the angle between two planes is never more than $90^\circ$. Right: $180^\circ-120^\circ=60^\circ$.
-- **Thinking every line in $(\alpha)$ is perpendicular to $(\beta)$.** Wrong: $(\alpha)\perp(\beta)$, so every line of $(\alpha)$ is perpendicular to $(\beta)$. Why it is wrong: only lines perpendicular to the line of intersection are. Right: $a\subset(\alpha)$ and $a\perp d$.
-- **Missing the condition of being perpendicular to the line of intersection.** Wrong: $(SAB)\perp(ABCD)$, so $SA\perp(ABCD)$ for any triangle $SAB$. Why it is wrong: we need $SA\perp AB$ (perpendicular to the line of intersection) first. Right: check $SA\perp AB$, then conclude.
+- **Taking any two lines.** **Incorrect** the angle between two planes equals the angle between any two lines, one in each plane. **Why?** Those lines may not be perpendicular to the line of intersection. **Correction** Take two lines that are both perpendicular to the line of intersection at one point.
+- **Forgetting to change an obtuse angle.** **Incorrect** the plane angle is $120^\circ$, so the angle between the planes is $120^\circ$. **Why?** The angle between two planes is never more than $90^\circ$. **Correction** $180^\circ-120^\circ=60^\circ$.
+- **Thinking every line in $(\alpha)$ is perpendicular to $(\beta)$.** **Incorrect** $(\alpha)\perp(\beta)$, so every line of $(\alpha)$ is perpendicular to $(\beta)$. **Why?** Only lines perpendicular to the line of intersection are. **Correction** $a\subset(\alpha)$ and $a\perp d$.
+- **Missing the condition of being perpendicular to the line of intersection.** **Incorrect** $(SAB)\perp(ABCD)$, so $SA\perp(ABCD)$ for any triangle $SAB$. **Why?** We need $SA\perp AB$ (perpendicular to the line of intersection) first. **Correction** Check $SA\perp AB$, then conclude.
 
 The first and the last are where most people slip. Each time you use a line, check that it is perpendicular to the line of intersection.
 :::
@@ -270,7 +270,7 @@ Back to the laptop: the two segments we measured are both perpendicular to the h
 
 ## Practice
 
-Each exercise gives you what you need and a few hints. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which line do the planes share?
 
 :::exercise
 The planes $(\alpha)$ and $(\beta)$ intersect along a line $d$. One of their dihedral angles has plane angle $135^\circ$. Find the angle between $(\alpha)$ and $(\beta)$.

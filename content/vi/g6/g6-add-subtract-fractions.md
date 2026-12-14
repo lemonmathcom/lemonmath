@@ -11,9 +11,23 @@ minutes: 30
 - Giải được bài toán thực tế có cộng, trừ phân số và hỗn số.
 :::
 
-Buổi sáng, mẹ rót $\dfrac13$ lít nước cam vào bình. Buổi trưa, mẹ rót thêm $\dfrac14$ lít nữa. Trong bình bây giờ có bao nhiêu lít nước cam?
+Trong bình có $\dfrac{1}{3}$ lít nước cam. Em rót thêm $\dfrac{1}{4}$ lít. Có thể nào lúc này trong bình có $\dfrac{2}{7}$ lít không?
 
-Nhiều bạn sẽ viết ngay $\dfrac13+\dfrac14=\dfrac27$. Nhưng hãy nhìn lại: $\dfrac27$ còn nhỏ hơn $\dfrac13$, tức là rót thêm nước mà bình lại vơi đi. Rõ ràng có gì đó không ổn. Phép cộng phân số không làm theo kiểu "tử cộng tử, mẫu cộng mẫu". Bài này giải thích vì sao, và cách làm đúng.
+**Khoan tính tổng.** Rót thêm thì lượng nước cam phải lớn hơn $\dfrac{1}{3}$ lít. Thử so sánh hai số bằng cách cùng viết chúng theo phần hai mươi mốt.
+
+$\dfrac{2}{7}=\dfrac{6}{21}<\dfrac{7}{21}=\dfrac{1}{3}$. Vậy $\dfrac{2}{7}$ lít còn ít hơn lượng nước ban đầu. Ta có thể loại đáp số ấy ngay.
+
+**Vì sao cộng hai tử và cộng hai mẫu lại sai?** Một phần ba lít và một phần tư lít là hai lượng khác nhau. Nếu gọi cả hai là “một phần” rồi đếm thành “hai phần”, ta vẫn chưa biết mỗi phần lớn bao nhiêu. Muốn đếm chung, mình cần một đơn vị đo chung.
+
+Hãy tưởng tượng bình có vạch chia mỗi $\dfrac{1}{12}$ lít. Lượng nước lúc đầu chiếm 4 khoảng vì $\dfrac{1}{3}=\dfrac{4}{12}$. Lượng rót thêm chiếm 3 khoảng vì $\dfrac{1}{4}=\dfrac{3}{12}$. Cả hai lần ta đều đếm theo cùng một cỡ, mỗi khoảng là $\dfrac{1}{12}$ lít.
+
+$\dfrac{1}{3}+\dfrac{1}{4}=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$ lít.
+
+Thử rót ra đúng $\dfrac{1}{4}$ lít vừa thêm. Ta còn $\dfrac{7}{12}-\dfrac{3}{12}=\dfrac{4}{12}$ lít, đúng bằng $\dfrac{1}{3}$ lít ban đầu.
+
+**Đến lượt em.** Bình có $\dfrac{1}{2}$ lít nước, em rót thêm $\dfrac{1}{3}$ lít. Chưa tính tổng, em có thể loại ngay đáp số $\dfrac{2}{5}$ lít bằng cách nào?
+
+**Đối chiếu sau khi thử.** $\dfrac{2}{5}<\dfrac{1}{2}$ nên không thể đúng. Tính theo từng $\dfrac{1}{6}$ lít, em được $\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}$ lít.
 
 ## Cộng hai phân số cùng mẫu
 
@@ -28,7 +42,7 @@ Quy tắc này đúng cả khi tử là số âm, vì khi đó ta cộng hai s�
 
 ## Cộng hai phân số khác mẫu
 
-Trở lại bình nước cam. Một phần ba lít và một phần tư lít là hai loại "phần" khác nhau, không cộng thẳng được. Ta đổi cả hai về cùng một loại phần, tức là quy đồng mẫu, như đã làm khi so sánh phân số:
+Viết lại phép đo ở bình nước cam bằng kí hiệu toán học. Chia mỗi lít thành mười hai phần bằng nhau chính là cách **quy đồng mẫu** trong ví dụ này.
 $$\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}.$$
 
 Trong bình có $\dfrac{7}{12}$ lít nước cam, nhiều hơn mỗi lần rót. Kết quả này hợp lí.
@@ -109,7 +123,7 @@ $$\dfrac{-2}{5}+\dfrac{-3}{10}=\dfrac{-4}{10}+\dfrac{-3}{10}=\dfrac{-7}{10}.$$
 Vậy a) $\dfrac{1}{12}$; b) $\dfrac{-7}{10}$.
 :::
 
-Phép trừ được đổi thành phép cộng với số đối. Bạn hãy viết rõ bước này trong những bài đầu tiên.
+Bạn hãy đổi phép trừ thành phép cộng với số đối và viết rõ bước này trong những bài đầu tiên.
 
 :::example Trừ hai phân số
 Tính:
@@ -129,7 +143,7 @@ $$\dfrac{-2}{5}-\left(\dfrac{-3}{4}\right)=\dfrac{-2}{5}+\dfrac{3}{4}=\dfrac{-8}
 Vậy a) $\dfrac{-1}{2}$; b) $\dfrac{7}{20}$.
 :::
 
-Với nhiều phân số, hãy tìm những cặp cùng mẫu hoặc đối nhau trước khi quy đồng tất cả.
+Với nhiều phân số, bạn hãy tìm những cặp cùng mẫu hoặc đối nhau trước khi quy đồng tất cả.
 
 :::example Tính một cách hợp lí
 Tính:
@@ -184,10 +198,10 @@ Vậy Hà còn lại $\dfrac{7}{20}$ số tiền tiêu vặt.
 :::
 
 :::warning Những chỗ hay nhầm
-- **Cộng tử với tử, mẫu với mẫu.** Sai: $\dfrac13+\dfrac14=\dfrac27$. Vì sao sai: kết quả còn nhỏ hơn $\dfrac13$, vô lí; các phần có kích thước khác nhau thì không gộp trực tiếp được. Đúng: $\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
-- **Quên đổi dấu khi trừ số âm.** Sai: $\dfrac{-2}{5}-\left(\dfrac{-3}{4}\right)=\dfrac{-2}{5}-\dfrac{3}{4}$. Vì sao sai: trừ $\dfrac{-3}{4}$ là cộng với số đối của nó, tức là cộng $\dfrac34$. Đúng: $\dfrac{-2}{5}+\dfrac34=\dfrac{7}{20}$.
-- **Quy đồng mà quên nhân tử.** Sai: $\dfrac{-3}{4}+\dfrac56=\dfrac{-3}{12}+\dfrac{5}{12}$. Vì sao sai: khi nhân mẫu với thừa số phụ thì tử cũng phải nhân. Đúng: $\dfrac{-9}{12}+\dfrac{10}{12}$.
-- **Không rút gọn kết quả.** Sai: để đáp số là $\dfrac{-4}{12}$. Vì sao sai: đáp số nên viết ở dạng tối giản để dễ đọc và dễ so sánh. Đúng: $\dfrac{-4}{12}=\dfrac{-1}{3}$.
+- **Cộng tử với tử, mẫu với mẫu.** **Dòng sai** $\dfrac13+\dfrac14=\dfrac27$. **Vì sao?** Kết quả còn nhỏ hơn $\dfrac13$ dù vừa rót thêm nước. Một phần ba lít và một phần tư lít có kích thước khác nhau. **Sửa lại** $\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
+- **Quên đổi dấu khi trừ số âm.** **Dòng sai** $\dfrac{-2}{5}-\left(\dfrac{-3}{4}\right)=\dfrac{-2}{5}-\dfrac{3}{4}$. **Vì sao?** Trừ $\dfrac{-3}{4}$ là cộng với số đối của nó, tức là cộng $\dfrac34$. **Sửa lại** $\dfrac{-2}{5}+\dfrac34=\dfrac{7}{20}$.
+- **Quy đồng mà quên nhân tử.** **Dòng sai** $\dfrac{-3}{4}+\dfrac56=\dfrac{-3}{12}+\dfrac{5}{12}$. **Vì sao?** Khi nhân mẫu với thừa số phụ thì tử cũng phải nhân. **Sửa lại** $\dfrac{-9}{12}+\dfrac{10}{12}$.
+- **Không rút gọn kết quả.** **Dòng sai** để đáp số là $\dfrac{-4}{12}$. **Vì sao?** Đáp số nên viết ở dạng tối giản để dễ đọc và dễ so sánh. **Sửa lại** $\dfrac{-4}{12}=\dfrac{-1}{3}$.
 :::
 
 ## Thuật ngữ
@@ -216,7 +230,7 @@ Bình nước cam ở đầu bài có $\dfrac{7}{12}$ lít, chứ không phải 
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Trong mỗi phép cộng, có mẫu số nào âm cần đổi dấu cả tử và mẫu không?
 
 :::exercise
 Tính:

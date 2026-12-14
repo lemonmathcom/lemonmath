@@ -151,9 +151,9 @@ Vậy Hà nhận $4$ triệu đồng, Hùng nhận $6$ triệu đồng, Lan nh�
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhân chéo nhầm vị trí.** Sai: từ $\dfrac3x=\dfrac{12}{20}$ viết $x=\dfrac{3\cdot12}{20}=1{,}8$. Lí do sai: tích chéo là $3\cdot20$ và $12\cdot x$, không phải $3\cdot12$. Đúng: $12x=3\cdot20=60$, nên $x=5$.
-- **Cộng cùng một số vào tử và mẫu.** Sai: "$\dfrac23=\dfrac45$ vì $2+2=4$ và $3+2=5$". Lí do sai: $2\cdot5=10$ nhưng $3\cdot4=12$. Đúng: muốn giữ nguyên tỉ số thì nhân (hoặc chia) cả tử và mẫu với cùng một số khác $0$, chẳng hạn $\dfrac23=\dfrac46$.
-- **Lấy hiệu không cùng thứ tự.** Sai: từ $\dfrac x3=\dfrac y5$ viết $\dfrac x3=\dfrac y5=\dfrac{x-y}{5-3}$. Lí do sai: tử là $x-y$ thì mẫu phải là $3-5$, tức là hai hiệu phải lấy cùng thứ tự. Đúng: $\dfrac{x-y}{3-5}$ hoặc $\dfrac{y-x}{5-3}$.
+- **Nhân chéo nhầm vị trí.** **Dòng sai** từ $\dfrac3x=\dfrac{12}{20}$ viết $x=\dfrac{3\cdot12}{20}=1{,}8$. **Vì sao?** Tích chéo là $3\cdot20$ và $12\cdot x$, không phải $3\cdot12$. **Sửa lại** $12x=3\cdot20=60$, nên $x=5$.
+- **Cộng cùng một số vào tử và mẫu.** **Dòng sai** "$\dfrac23=\dfrac45$ vì $2+2=4$ và $3+2=5$". **Vì sao?** $2\cdot5=10$ nhưng $3\cdot4=12$. **Sửa lại** Muốn giữ nguyên tỉ số thì nhân (hoặc chia) cả tử và mẫu với cùng một số khác $0$, chẳng hạn $\dfrac23=\dfrac46$.
+- **Lấy hiệu không cùng thứ tự.** **Dòng sai** từ $\dfrac x3=\dfrac y5$ viết $\dfrac x3=\dfrac y5=\dfrac{x-y}{5-3}$. **Vì sao?** Tử là $x-y$ thì mẫu phải là $3-5$, tức là hai hiệu phải lấy cùng thứ tự. **Sửa lại** $\dfrac{x-y}{3-5}$ hoặc $\dfrac{y-x}{5-3}$.
 :::
 
 **Kết nối.** Tỉ lệ thức dựa trên tỉ số và phân số bạn đã học ở lớp 6, và việc tìm số chưa biết quy về phương trình bậc nhất. Ngược lại, tính chất của dãy tỉ số bằng nhau là nền cho bài sau về đại lượng tỉ lệ thuận và tỉ lệ nghịch. Còn bác Hùng thì cần $18$ bao xi măng; chỉ cần nhớ rằng trong tỉ lệ thức, tích chéo luôn bằng nhau.
@@ -181,7 +181,7 @@ Vậy Hà nhận $4$ triệu đồng, Hùng nhận $6$ triệu đồng, Lan nh�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai tích chéo có bằng nhau không?
 
 :::exercise
 Các cặp tỉ số sau có lập được tỉ lệ thức không?

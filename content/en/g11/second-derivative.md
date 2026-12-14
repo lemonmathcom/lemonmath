@@ -137,10 +137,10 @@ So the smallest velocity is $-1.5$ m/s at $t=1.5$ seconds, when the acceleration
 :::
 
 :::warning Common mistakes
-- **Confusing the second derivative with the square of the derivative.** Wrong: $(e^{2x})''=\left((e^{2x})'\right)^2=4e^{4x}$. Why it is wrong: $y''$ is the derivative of $y'$, not the square of $y'$. Right: $(e^{2x})''=\left(2e^{2x}\right)'=4e^{2x}$.
-- **Forgetting the rules in the second differentiation.** Wrong: $(xe^x)'=(x+1)e^x$, so $(xe^x)''=1\cdot e^x=e^x$. Why it is wrong: $(x+1)e^x$ is still a product, so the product rule is needed again. Right: $(xe^x)''=(x+2)e^x$.
-- **Mistaking positive acceleration for speeding up.** Wrong: $a>0$ means the motion is speeding up. Why it is wrong: the sign of $v$ matters; if $v<0$ and $a>0$ the speed $|v|$ decreases. Right: speeding up when $v$ and $a$ have the same sign; slowing down when they have opposite signs.
-- **Confusing $f''(x_0)=0$ with $f'(x_0)=0$.** Wrong: if $f''(x_0)=0$ then the tangent is horizontal. Why it is wrong: the tangent is horizontal when $f'(x_0)=0$. Right: $f''(x_0)=0$ only says the rate of change of $f'$ is $0$ at that point.
+- **Confusing the second derivative with the square of the derivative.** **Incorrect** $(e^{2x})''=\left((e^{2x})'\right)^2=4e^{4x}$. **Why?** $y''$ is the derivative of $y'$, not the square of $y'$. **Correction** $(e^{2x})''=\left(2e^{2x}\right)'=4e^{2x}$.
+- **Forgetting the rules in the second differentiation.** **Incorrect** $(xe^x)'=(x+1)e^x$, so $(xe^x)''=1\cdot e^x=e^x$. **Why?** $(x+1)e^x$ is still a product, so the product rule is needed again. **Correction** $(xe^x)''=(x+2)e^x$.
+- **Mistaking positive acceleration for speeding up.** **Incorrect** $a>0$ means the motion is speeding up. **Why?** The sign of $v$ matters; if $v<0$ and $a>0$ the speed $|v|$ decreases. **Correction** Speeding up when $v$ and $a$ have the same sign; slowing down when they have opposite signs.
+- **Confusing $f''(x_0)=0$ with $f'(x_0)=0$.** **Incorrect** if $f''(x_0)=0$ then the tangent is horizontal. **Why?** The tangent is horizontal when $f'(x_0)=0$. **Correction** $f''(x_0)=0$ only says the rate of change of $f'$ is $0$ at that point.
 :::
 
 **Connections.** The second derivative rests on the [definition of the derivative](lesson:derivative-definition) and the [rules of differentiation](lesson:differentiation-rules): we simply differentiate twice in a row. They let us find acceleration from distance. In practice, the second derivative tells whether a rate of change is speeding up or slowing down, as when revenue is still rising but rising more slowly.
@@ -170,7 +170,7 @@ So the smallest velocity is $-1.5$ m/s at $t=1.5$ seconds, when the acceleration
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** Which terms remain after the first derivative?
 
 :::exercise
 Find the second derivative:

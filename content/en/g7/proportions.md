@@ -151,9 +151,9 @@ So Hà receives $4$ million đồng, Hùng receives $6$ million đồng and Lan 
 :::
 
 :::warning Common mistakes
-- **Cross-multiplying the wrong terms.** Wrong: from $\dfrac3x=\dfrac{12}{20}$ writing $x=\dfrac{3\cdot12}{20}=1.8$. Why it is wrong: the cross-products are $3\cdot20$ and $12\cdot x$, not $3\cdot12$. Right: $12x=3\cdot20=60$, so $x=5$.
-- **Adding the same number to the top and bottom.** Wrong: "$\dfrac23=\dfrac45$ because $2+2=4$ and $3+2=5$". Why it is wrong: $2\cdot5=10$ but $3\cdot4=12$. Right: to keep a ratio unchanged, multiply (or divide) the top and bottom by the same non-zero number, for example $\dfrac23=\dfrac46$.
-- **Subtracting in different orders.** Wrong: from $\dfrac x3=\dfrac y5$ writing $\dfrac x3=\dfrac y5=\dfrac{x-y}{5-3}$. Why it is wrong: if the numerator is $x-y$ then the denominator must be $3-5$, so the two differences must be taken in the same order. Right: $\dfrac{x-y}{3-5}$ or $\dfrac{y-x}{5-3}$.
+- **Cross-multiplying the wrong terms.** **Incorrect** from $\dfrac3x=\dfrac{12}{20}$ writing $x=\dfrac{3\cdot12}{20}=1.8$. **Why?** The cross-products are $3\cdot20$ and $12\cdot x$, not $3\cdot12$. **Correction** $12x=3\cdot20=60$, so $x=5$.
+- **Adding the same number to the top and bottom.** **Incorrect** "$\dfrac23=\dfrac45$ because $2+2=4$ and $3+2=5$". **Why?** $2\cdot5=10$ but $3\cdot4=12$. **Correction** To keep a ratio unchanged, multiply (or divide) the top and bottom by the same non-zero number, for example $\dfrac23=\dfrac46$.
+- **Subtracting in different orders.** **Incorrect** from $\dfrac x3=\dfrac y5$ writing $\dfrac x3=\dfrac y5=\dfrac{x-y}{5-3}$. **Why?** If the numerator is $x-y$ then the denominator must be $3-5$, so the two differences must be taken in the same order. **Correction** $\dfrac{x-y}{3-5}$ or $\dfrac{y-x}{5-3}$.
 :::
 
 **Connections.** Proportions build on the ratios and fractions you learnt in Year 6, and finding a missing number comes down to a linear equation. In turn, the properties of a chain of equal ratios are the foundation for the next lesson on direct and inverse proportion. As for Mr Hùng, he needs $18$ bags of cement; all you need to remember is that in a proportion the cross-products are always equal.
@@ -181,7 +181,7 @@ So Hà receives $4$ million đồng, Hùng receives $6$ million đồng and Lan 
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution.
+**A question to start with.** Are the two cross products equal?
 
 :::exercise
 Can each of the following pairs of ratios form a proportion?

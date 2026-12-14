@@ -175,9 +175,9 @@ Vậy đường cao kẻ từ $A$ dài $\dfrac{8}{\sqrt5}$ và diện tích tam 
 :::
 
 :::warning Những sai lầm thường gặp
-- **Quên giá trị tuyệt đối.** Sai: $\cos\varphi=\dfrac{\vec{n}_1\cdot\vec{n}_2}{|\vec{n}_1||\vec{n}_2|}$ có thể âm, rồi kết luận góc tù. Lí do sai: góc giữa hai đường thẳng không vượt quá $90^\circ$. Đúng: lấy $|\vec{n}_1\cdot\vec{n}_2|$ ở tử.
-- **Không xét hệ số tự do.** Sai: "$2x-4y+6=0$ và $x-2y+3=0$ có vectơ pháp tuyến cùng phương nên song song". Lí do sai: còn trường hợp trùng nhau. Đúng: $\frac{6}{3}=2$ cũng bằng tỉ số kia, nên hai đường trùng nhau.
-- **Dùng $\dfrac{|c_1-c_2|}{\sqrt{a^2+b^2}}$ khi hệ số chưa giống nhau.** Sai: khoảng cách giữa $3x+4y-2=0$ và $6x+8y+16=0$ là $\dfrac{|-2-16|}{5}=3{,}6$. Lí do sai: hai phương trình phải có cùng $a$, $b$. Đúng: chia phương trình thứ hai cho $2$, được khoảng cách $2$.
+- **Quên giá trị tuyệt đối.** **Dòng sai** $\cos\varphi=\dfrac{\vec{n}_1\cdot\vec{n}_2}{|\vec{n}_1||\vec{n}_2|}$ có thể âm, rồi kết luận góc tù. **Vì sao?** Góc giữa hai đường thẳng không vượt quá $90^\circ$. **Sửa lại** Lấy $|\vec{n}_1\cdot\vec{n}_2|$ ở tử.
+- **Không xét hệ số tự do.** **Dòng sai** "$2x-4y+6=0$ và $x-2y+3=0$ có vectơ pháp tuyến cùng phương nên song song". **Vì sao?** Còn trường hợp trùng nhau. **Sửa lại** $\frac{6}{3}=2$ cũng bằng tỉ số kia, nên hai đường trùng nhau.
+- **Dùng $\dfrac{|c_1-c_2|}{\sqrt{a^2+b^2}}$ khi hệ số chưa giống nhau.** **Dòng sai** khoảng cách giữa $3x+4y-2=0$ và $6x+8y+16=0$ là $\dfrac{|-2-16|}{5}=3{,}6$. **Vì sao?** Hai phương trình phải có cùng $a$, $b$. **Sửa lại** Chia phương trình thứ hai cho $2$, được khoảng cách $2$.
 :::
 
 ## Thuật ngữ
@@ -206,7 +206,7 @@ Quay lại tấm bản đồ ở đầu bài: chỉ với hai phương trình, t
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý vài bước đầu. Bạn cứ tự làm trước, kể cả khi chưa chắc; sai ở đâu, xem lời giải sẽ thấy rõ hơn nhiều.
+**Gợi ý cho bài đầu.** Nhân cả phương trình đầu với cùng một số có cho phương trình sau không?
 
 :::exercise
 Xác định vị trí tương đối của hai đường thẳng $x-3y+2=0$ và $-2x+6y-4=0$.

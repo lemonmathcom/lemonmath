@@ -188,9 +188,9 @@ Vậy thanh $5{,}6$ m không đủ, thanh $5{,}7$ m đủ.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Cho rằng căn bậc hai nào cũng là số vô tỉ.** Sai: "$\sqrt{16}$ là số vô tỉ". Lí do sai: $\sqrt{16}=4$ là số nguyên. Đúng: $\sqrt{16}$ là số hữu tỉ, còn $\sqrt{17}$ mới là số vô tỉ.
-- **Quên đổi chiều khi lấy số đối.** Sai: "$\sqrt7>2{,}6$ nên $-\sqrt7>-2{,}6$". Lí do sai: lấy số đối làm đổi thứ tự. Đúng: $-\sqrt7<-2{,}6$.
-- **Viết $\pi=3{,}14$.** Sai: "$\pi=3{,}14$". Lí do sai: $\pi$ là số vô tỉ, còn $3{,}14$ chỉ là giá trị gần đúng. Đúng: $\pi\approx3{,}14$.
+- **Cho rằng căn bậc hai nào cũng là số vô tỉ.** **Dòng sai** "$\sqrt{16}$ là số vô tỉ". **Vì sao?** $\sqrt{16}=4$ là số nguyên. **Sửa lại** $\sqrt{16}$ là số hữu tỉ, còn $\sqrt{17}$ mới là số vô tỉ.
+- **Quên đổi chiều khi lấy số đối.** **Dòng sai** "$\sqrt7>2{,}6$ nên $-\sqrt7>-2{,}6$". **Vì sao?** Lấy số đối làm đổi thứ tự. **Sửa lại** $-\sqrt7<-2{,}6$.
+- **Viết $\pi=3{,}14$.** **Dòng sai** "$\pi=3{,}14$". **Vì sao?** $\pi$ là số vô tỉ, còn $3{,}14$ chỉ là giá trị gần đúng. **Sửa lại** $\pi\approx3{,}14$.
 :::
 
 **Kết nối.** Bài này xây trên số hữu tỉ và căn bậc hai số học mà bạn đã học, và gom chúng lại thành một tập $\mathbb{R}$ đủ rộng để mọi điểm trên trục số có một con số. Trở lại tấm ván: cạnh của nó là $\sqrt2$ m, một số vô tỉ, nằm giữa $1{,}414$ và $1{,}415$ trên trục số thực. Từ đây, bạn sẽ dùng số thực để làm tròn số, tính với giá trị tuyệt đối và giải phương trình.
@@ -220,7 +220,7 @@ Vậy thanh $5{,}6$ m không đủ, thanh $5{,}7$ m đủ.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Bên trái mỗi ô là một phần tử hay một tập hợp?
 
 :::exercise
 Điền kí hiệu $\in$, $\notin$ hoặc $\subset$ thích hợp vào chỗ trống:

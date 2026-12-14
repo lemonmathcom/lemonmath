@@ -138,8 +138,8 @@ So 35 minutes have passed.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to go up when moving to the next product.** Wrong: $2\times6=10$ because $2\times5=10$. Why it is wrong: $2\times6$ is exactly 2 more than $2\times5$. Right: $2\times6=12$.
-- **Mixing up the next product in the 5 times table.** Wrong: $5\times4=25$. Why it is wrong: $5\times4$ is 5 taken 4 times, and 25 is $5\times5$. Right: $5\times4=20$.
+- **Forgetting to go up when moving to the next product.** **Incorrect** $2\times6=10$ because $2\times5=10$. **Why?** $2\times6$ is exactly 2 more than $2\times5$. **Correction** $2\times6=12$.
+- **Mixing up the next product in the 5 times table.** **Incorrect** $5\times4=25$. **Why?** $5\times4$ is 5 taken 4 times, and 25 is $5\times5$. **Correction** $5\times4=20$.
 - **Forgetting the unit in a word problem.** Wrong: "Answer: 14". Right: "Answer: 14 shoes".
 :::
 
@@ -164,7 +164,7 @@ So 35 minutes have passed.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Starting at zero, where do three jumps of two take you?
 
 :::exercise
 Work out in your head:

@@ -105,9 +105,9 @@ $$27:0{,}09=300\ (\text{viên}).$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên chia $2$.** Sai: tam giác có đáy $12$ cm, cao $7$ cm thì $S=12\times7=84\ \text{cm}^2$. Vì sao sai: đó là diện tích hình chữ nhật. Đúng: $12\times7:2=42\ \text{cm}^2$.
-- **Nhầm bán kính với đường kính.** Sai: hình tròn có đường kính $10$ cm thì $S=10\times10\times3{,}14=314\ \text{cm}^2$. Vì sao sai: công thức dùng bán kính. Đúng: $r=5$ cm, $S=5\times5\times3{,}14=78{,}5\ \text{cm}^2$.
-- **Đổi đơn vị diện tích như độ dài.** Sai: $1\ \text{m}^2=100\ \text{cm}^2$. Vì sao sai: $1\ \text{m}=100$ cm nên $1\ \text{m}^2=100\times100\ \text{cm}^2$. Đúng: $1\ \text{m}^2=10\,000\ \text{cm}^2$.
+- **Quên chia $2$.** **Dòng sai** tam giác có đáy $12$ cm, cao $7$ cm thì $S=12\times7=84\ \text{cm}^2$. **Vì sao?** Đó là diện tích hình chữ nhật. **Sửa lại** $12\times7:2=42\ \text{cm}^2$.
+- **Nhầm bán kính với đường kính.** **Dòng sai** hình tròn có đường kính $10$ cm thì $S=10\times10\times3{,}14=314\ \text{cm}^2$. **Vì sao?** Công thức dùng bán kính. **Sửa lại** $r=5$ cm, $S=5\times5\times3{,}14=78{,}5\ \text{cm}^2$.
+- **Đổi đơn vị diện tích như độ dài.** **Dòng sai** $1\ \text{m}^2=100\ \text{cm}^2$. **Vì sao?** $1\ \text{m}=100$ cm nên $1\ \text{m}^2=100\times100\ \text{cm}^2$. **Sửa lại** $1\ \text{m}^2=10\,000\ \text{cm}^2$.
 :::
 
 ## Thuật ngữ
@@ -134,7 +134,7 @@ $$27:0{,}09=300\ (\text{viên}).$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Chiều dài và chiều rộng đã cùng đơn vị chưa?
 
 :::exercise
 Một hình chữ nhật dài $15$ m, rộng $8$ m. Tính chu vi và diện tích.

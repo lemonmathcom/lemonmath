@@ -105,9 +105,9 @@ So the trip lasts $7$ weeks.
 :::
 
 :::warning Mistakes to watch out for
-- **Taking one group too few.** Wrong: $7\times6=36$. Why it is wrong: $36$ is $6\times6$, so you have only $6$ groups, which is one group short of $7$. Right: $7\times6=35+7=42$.
-- **Adding instead of multiplying.** Wrong: $7\times3=10$. Why it is wrong: $7+3$ is an addition, but $7\times3$ means $3$ groups of $7$. Right: $7\times3=21$.
-- **Dividing wrongly.** Wrong: $56\div7=7$. Why it is wrong: $7\times7=49$, not $56$. Right: $7\times8=56$, so $56\div7=8$.
+- **Taking one group too few.** **Incorrect** $7\times6=36$. **Why?** $36$ is $6\times6$, so you have only $6$ groups, which is one group short of $7$. **Correction** $7\times6=35+7=42$.
+- **Adding instead of multiplying.** **Incorrect** $7\times3=10$. **Why?** $7+3$ is an addition, but $7\times3$ means $3$ groups of $7$. **Correction** $7\times3=21$.
+- **Dividing wrongly.** **Incorrect** $56\div7=7$. **Why?** $7\times7=49$, not $56$. **Correction** $7\times8=56$, so $56\div7=8$.
 - **Forgetting the unit.** Wrong: "Answer: $7$". Right: "Answer: $7$ weeks".
 Many pupils slip up here, so do not worry. A quick check will catch it.
 :::
@@ -136,7 +136,7 @@ Back to the opening question: the days in five weeks come straight from the $7$ 
 
 ## Practice
 
-Each exercise comes with what you need to remember and a hint to start you off. Try it yourself first, and open the solution only when you are stuck. A slip along the way is fine, because that is how the method sticks.
+**A question to start with.** How would you count on from two groups of seven to three?
 
 :::exercise
 Work out:

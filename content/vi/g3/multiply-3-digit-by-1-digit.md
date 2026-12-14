@@ -11,7 +11,7 @@ minutes: 25
 - Giải bài toán có lời văn bằng phép nhân hoặc phép chia các số có ba chữ số.
 :::
 
-Mỗi hộp có $124$ viên kẹo. Một cửa hàng có $3$ hộp như vậy. Hỏi cửa hàng có tất cả bao nhiêu viên kẹo? Nếu chia đều số kẹo đó vào $3$ túi thì mỗi túi có bao nhiêu viên?
+Mỗi hộp có $124$ viên kẹo. Một cửa hàng có $3$ hộp như vậy. Cửa hàng có tất cả bao nhiêu viên kẹo? Nếu chia đều số kẹo đó vào $3$ túi thì mỗi túi có bao nhiêu viên?
 
 Hai câu hỏi này đi cùng nhau: câu thứ nhất dùng phép nhân, câu thứ hai dùng phép chia, và phép chia lại cho em quay về số kẹo mỗi hộp. Bài này dạy em cả hai cách tính.
 
@@ -136,9 +136,9 @@ $$856:4=214\ \text{(quyển)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên cộng số nhớ.** Sai: $126\times 4=484$. Vì sao sai: $6\times 4=24$, em viết $4$ nhưng quên nhớ $2$; ở hàng chục chỉ tính $2\times 4=8$. Đúng: $126\times 4=504$.
-- **Quên viết chữ số $0$ trong thương.** Sai: $408:4=12$. Vì sao sai: ở hàng chục $0$ chia $4$ được $0$, em phải viết chữ số $0$ vào thương. Đúng: $408:4=102$.
-- **Số dư lớn hơn hoặc bằng số chia.** Sai: $487:5=96$ (dư $7$). Vì sao sai: $7>5$, nên còn chia được thêm $1$ lần nữa. Đúng: $487:5=97$ (dư $2$).
+- **Quên cộng số nhớ.** **Dòng sai** $126\times 4=484$. **Vì sao?** $6\times 4=24$, em viết $4$ nhưng quên nhớ $2$; ở hàng chục chỉ tính $2\times 4=8$. **Sửa lại** $126\times 4=504$.
+- **Quên viết chữ số $0$ trong thương.** **Dòng sai** $408:4=12$. **Vì sao?** ở hàng chục $0$ chia $4$ được $0$, em phải viết chữ số $0$ vào thương. **Sửa lại** $408:4=102$.
+- **Số dư lớn hơn hoặc bằng số chia.** **Dòng sai** $487:5=96$ (dư $7$). **Vì sao?** $7>5$, nên còn chia được thêm $1$ lần nữa. **Sửa lại** $487:5=97$ (dư $2$).
 :::
 
 **Kết nối.** Phép nhân và phép chia ngược nhau: $124\times 3=372$ thì $372:3=124$. Bài sau em sẽ học cách tính giá trị của biểu thức có cả bốn phép tính.
@@ -167,7 +167,7 @@ $$856:4=214\ \text{(quyển)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Em nhân chữ số nào với ba trước?
 
 :::exercise
 Đặt tính rồi tính: $213\times 3$.

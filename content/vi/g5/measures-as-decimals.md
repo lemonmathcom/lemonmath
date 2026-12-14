@@ -94,8 +94,8 @@ Vậy túi thứ hai nặng hơn.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Bỏ chữ số $0$ ở đầu phần thập phân.** Sai: $1$ m $7$ cm $=1{,}7$ m. Vì sao sai: $7$ cm $=\dfrac{7}{100}$ m $=0{,}07$ m, không phải $0{,}7$ m. Đúng: $1{,}07$ m.
-- **Đổi ngược sai hàng.** Sai: $2{,}5\ \text{m}^2=2\ \text{m}^2\ 5\ \text{dm}^2$. Vì sao sai: mỗi bậc đơn vị diện tích có hai chữ số, nên $0{,}5\ \text{m}^2=0{,}50\ \text{m}^2=50\ \text{dm}^2$. Đúng: $2\ \text{m}^2\ 50\ \text{dm}^2$.
+- **Bỏ chữ số $0$ ở đầu phần thập phân.** **Dòng sai** $1$ m $7$ cm $=1{,}7$ m. **Vì sao?** $7$ cm $=\dfrac{7}{100}$ m $=0{,}07$ m, không phải $0{,}7$ m. **Sửa lại** $1{,}07$ m.
+- **Đổi ngược sai hàng.** **Dòng sai** $2{,}5\ \text{m}^2=2\ \text{m}^2\ 5\ \text{dm}^2$. **Vì sao?** Mỗi bậc đơn vị diện tích có hai chữ số, nên $0{,}5\ \text{m}^2=0{,}50\ \text{m}^2=50\ \text{dm}^2$. **Sửa lại** $2\ \text{m}^2\ 50\ \text{dm}^2$.
 :::
 
 ## Làm tròn số thập phân
@@ -168,8 +168,8 @@ Cân điện tử hiển thị $2{,}347$ kg. Bác Tư ghi khối lượng làm t
 :::
 
 :::warning Những lỗi em hay gặp
-- **Bỏ chữ số mà không xét.** Sai: làm tròn $2{,}347$ đến hàng phần trăm được $2{,}34$. Vì sao sai: chữ số ngay bên phải hàng phần trăm là $7\ge5$ nên phải tăng $1$. Đúng: $2{,}35$.
-- **Làm tròn nhiều lần.** Sai: làm tròn $2{,}347$ đến hàng phần mười, nhìn chữ số $7$ rồi được $2{,}4$. Vì sao sai: chỉ nhìn chữ số ngay bên phải hàng làm tròn, là $4<5$. Đúng: $2{,}3$.
+- **Bỏ chữ số mà không xét.** **Dòng sai** làm tròn $2{,}347$ đến hàng phần trăm được $2{,}34$. **Vì sao?** Chữ số ngay bên phải hàng phần trăm là $7\ge5$ nên phải tăng $1$. **Sửa lại** $2{,}35$.
+- **Làm tròn nhiều lần.** **Dòng sai** làm tròn $2{,}347$ đến hàng phần mười, nhìn chữ số $7$ rồi được $2{,}4$. **Vì sao?** Chỉ nhìn chữ số ngay bên phải hàng làm tròn, là $4<5$. **Sửa lại** $2{,}3$.
 :::
 
 ## Thuật ngữ
@@ -196,7 +196,7 @@ Cân điện tử hiển thị $2{,}347$ kg. Bác Tư ghi khối lượng làm t
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Em cần đổi phần nào của số đo sang đơn vị đề yêu cầu?
 
 :::exercise
 Viết số đo dưới dạng số thập phân có đơn vị là mét: a) $4$ m $8$ dm; b) $6$ m $25$ cm; c) $85$ cm; d) $3$ m $4$ cm.

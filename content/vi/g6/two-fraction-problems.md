@@ -186,10 +186,10 @@ Vậy giá niêm yết của đôi giày là $300$ nghìn đồng.
 :::
 
 :::warning Những chỗ hay nhầm
-- **Nhân khi phải chia.** Sai: "$\dfrac23$ của một số là $18$, số đó là $18\cdot\dfrac23=12$." Vì sao sai: $12$ nhỏ hơn $18$, trong khi cái toàn bộ phải lớn hơn phần của nó. Đúng: $18:\dfrac23=27$.
-- **Chia khi phải nhân.** Sai: "$\dfrac35$ của $40$ là $40:\dfrac35=\dfrac{200}{3}$." Vì sao sai: cái toàn bộ là $40$ đã biết, chỉ cần lấy một phần của nó. Đúng: $40\cdot\dfrac35=24$.
-- **Lấy phân số của sai đại lượng.** Sai: giá sau khi giảm $\dfrac15$ là $240$, nên giá ban đầu là $240+240\cdot\dfrac15=288$. Vì sao sai: $\dfrac15$ là của giá ban đầu, không phải của $240$. Đúng: $240:\dfrac45=300$.
-- **Quên bước "phần còn lại".** Sai: "Giảm $\dfrac15$, trả $240$ nghìn, nên giá ban đầu là $240:\dfrac15=1200$." Vì sao sai: $240$ nghìn ứng với phần còn phải trả, tức $\dfrac45$, không phải $\dfrac15$. Đúng: $240:\dfrac45=300$.
+- **Nhân khi phải chia.** **Dòng sai** "$\dfrac23$ của một số là $18$, số đó là $18\cdot\dfrac23=12$." **Vì sao?** $12$ nhỏ hơn $18$, trong khi cái toàn bộ phải lớn hơn phần của nó. **Sửa lại** $18:\dfrac23=27$.
+- **Chia khi phải nhân.** **Dòng sai** "$\dfrac35$ của $40$ là $40:\dfrac35=\dfrac{200}{3}$." **Vì sao?** Cái toàn bộ là $40$ đã biết, chỉ cần lấy một phần của nó. **Sửa lại** $40\cdot\dfrac35=24$.
+- **Lấy phân số của sai đại lượng.** **Dòng sai** giá sau khi giảm $\dfrac15$ là $240$, nên giá ban đầu là $240+240\cdot\dfrac15=288$. **Vì sao?** $\dfrac15$ là của giá ban đầu, không phải của $240$. **Sửa lại** $240:\dfrac45=300$.
+- **Quên bước "phần còn lại".** **Dòng sai** "Giảm $\dfrac15$, trả $240$ nghìn, nên giá ban đầu là $240:\dfrac15=1200$." **Vì sao?** $240$ nghìn ứng với phần còn phải trả, tức $\dfrac45$, không phải $\dfrac15$. **Sửa lại** $240:\dfrac45=300$.
 :::
 
 ## Thuật ngữ
@@ -215,7 +215,7 @@ Chị Mai được giảm $60$ nghìn đồng, còn đôi giày của anh Tuấn
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Muốn tìm hai phần ba, trước hết em chia đều thành mấy phần?
 
 :::exercise
 Tính:

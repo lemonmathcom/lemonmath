@@ -126,6 +126,8 @@ At $x=5$: $\displaystyle\sum\frac1n$, the harmonic series, diverges. At $x=-1$: 
 
 ## Similar exercises
 
+**A question to start with.** What exponent appears in each denominator?
+
 :::exercise Multiple choice
 Which series diverges?
 A. $\displaystyle\sum_{n=1}^\infty\frac{1}{n^2}$

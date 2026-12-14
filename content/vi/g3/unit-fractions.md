@@ -10,7 +10,7 @@ minutes: 15
 - Tìm một phần $n$ của một số bằng phép chia và giải bài toán có lời văn.
 :::
 
-Mẹ cắt một chiếc bánh thành các phần bằng nhau, để chia cho $4$ bạn, mỗi bạn một phần. Em thử nghĩ xem: mỗi bạn được một phần mấy của chiếc bánh?
+Mẹ cắt một chiếc bánh thành các phần bằng nhau để chia đều cho $4$ bạn. Em hãy đoán xem mỗi bạn nhận được mấy phần chiếc bánh?
 
 Em có thể trả lời bằng lời, nhưng nói đi nói lại thì hơi dài. Toán học có một cách viết rất gọn cho "một phần mấy". Học xong, em sẽ đọc được, viết được, và dùng nó để chia đều một số.
 
@@ -148,7 +148,7 @@ Quay lại chiếc bánh của mẹ: chia đều cho bốn bạn thì mỗi bạ
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức và gợi ý để em bắt đầu. Em cứ tự làm trước, chưa chắc thì xem gợi ý, rồi mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Mỗi hình được chia thành mấy phần bằng nhau?
 
 :::exercise
 Mỗi hình sau được chia thành các phần bằng nhau. Viết phân số chỉ một phần của hình:

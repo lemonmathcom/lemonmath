@@ -224,7 +224,7 @@ Back to your class's question: every way of buying tickets within the budget is 
 
 ## Practice
 
-Each exercise comes with what you need and some steps to start. Have a go yourself first, even if you are not sure; wherever you go wrong, the solution will show you exactly where.
+**A question to start with.** Which variable takes the first number in each pair?
 
 :::exercise
 Which of the pairs $(2, -1)$, $(0, 3)$, $(6, 1)$ are solutions of $x-2y\ge 4$?

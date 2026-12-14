@@ -11,7 +11,7 @@ minutes: 15
 - Giải bài toán có lời văn về tiền, nhớ ghi đơn vị đồng.
 :::
 
-Nam có một tờ tiền $20\,000$ đồng. Nam mua một cuốn sổ giá $12\,000$ đồng và đưa cô bán hàng tờ tiền đó. Tờ tiền lớn hơn giá cuốn sổ, vậy cô bán hàng phải trả lại Nam bao nhiêu tiền?
+Nam có một tờ tiền $20\,000$ đồng. Nam mua một cuốn sổ giá $12\,000$ đồng và đưa cô bán hàng tờ tiền đó. Tờ tiền lớn hơn giá cuốn sổ, cô bán hàng phải trả lại Nam bao nhiêu tiền?
 
 Đi mua đồ ở đâu cũng cần tính tiền. Em đã biết cộng và trừ các số trong phạm vi $100\,000$. Ta sẽ dùng chính hai phép tính ấy để đếm tiền, tính tiền hàng và biết người bán phải trả lại mình bao nhiêu.
 
@@ -122,9 +122,9 @@ Vậy Lan không đủ tiền, còn thiếu $3\,000$ đồng.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đếm thiếu tờ tiền.** Sai: có hai tờ $5\,000$ đồng và một tờ $2\,000$ đồng, tính $5\,000+2\,000=7\,000$ đồng. Vì sao sai: em đã bỏ sót một tờ $5\,000$ đồng. Đúng: $5\,000+5\,000+2\,000=12\,000$ đồng.
-- **Cộng thay vì trừ khi tính tiền trả lại.** Sai: $20\,000+12\,000=32\,000$ đồng. Vì sao sai: tiền trả lại là phần dư ra, nên không thể nhiều hơn tiền đưa. Đúng: $20\,000-12\,000=8\,000$ đồng.
-- **Quên đổi về đồng.** Sai: "Đáp số: $12$ đồng". Vì sao sai: $12$ nghìn đồng là $12\,000$ đồng. Đúng: "Đáp số: $12\,000$ đồng".
+- **Đếm thiếu tờ tiền.** **Dòng sai** có hai tờ $5\,000$ đồng và một tờ $2\,000$ đồng, tính $5\,000+2\,000=7\,000$ đồng. **Vì sao?** Em đã bỏ sót một tờ $5\,000$ đồng. **Sửa lại** $5\,000+5\,000+2\,000=12\,000$ đồng.
+- **Cộng thay vì trừ khi tính tiền trả lại.** **Dòng sai** $20\,000+12\,000=32\,000$ đồng. **Vì sao?** Tiền trả lại là phần dư ra, nên không thể nhiều hơn tiền đưa. **Sửa lại** $20\,000-12\,000=8\,000$ đồng.
+- **Quên đổi về đồng.** **Dòng sai** "Đáp số: $12$ đồng". **Vì sao?** $12$ nghìn đồng là $12\,000$ đồng. **Sửa lại** "Đáp số: $12\,000$ đồng".
 Chỗ này nhiều bạn hay nhầm. Em cứ thử lại bằng phép cộng là biết mình làm đúng hay chưa.
 :::
 
@@ -153,7 +153,7 @@ Giờ em đã trả lời được câu hỏi ở đầu bài: lấy tiền đư
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em thử tự làm trước đã. Nếu bí, em đọc gợi ý, rồi mới mở lời giải để so với bài của mình.
+**Gợi ý cho bài đầu.** Trong mỗi nhóm tiền có những loại tờ nào?
 
 :::exercise
 Em đếm số tiền:

@@ -136,9 +136,9 @@ $$856\div4=214\ \text{(books)}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting the regrouped number.** Wrong: $126\times 4=484$. Why it is wrong: $6\times 4=24$, but $4$ was written and the $2$ was not regrouped; in the tens only $2\times 4=8$ was worked out. Right: $126\times 4=504$.
-- **Forgetting the digit $0$ in the quotient.** Wrong: $408\div4=12$. Why it is wrong: in the tens, $0$ divided by $4$ is $0$, so the digit $0$ must be written in the quotient. Right: $408\div4=102$.
-- **A remainder equal to or greater than the divisor.** Wrong: $487\div5=96$ (remainder $7$). Why it is wrong: $7>5$, so you can still divide $1$ more time. Right: $487\div5=97$ (remainder $2$).
+- **Forgetting the regrouped number.** **Incorrect** $126\times 4=484$. **Why?** $6\times 4=24$, but $4$ was written and the $2$ was not regrouped; in the tens only $2\times 4=8$ was worked out. **Correction** $126\times 4=504$.
+- **Forgetting the digit $0$ in the quotient.** **Incorrect** $408\div4=12$. **Why?** In the tens, $0$ divided by $4$ is $0$, so the digit $0$ must be written in the quotient. **Correction** $408\div4=102$.
+- **A remainder equal to or greater than the divisor.** **Incorrect** $487\div5=96$ (remainder $7$). **Why?** $7>5$, so you can still divide $1$ more time. **Correction** $487\div5=97$ (remainder $2$).
 :::
 
 **Connection.** Multiplication and division undo each other: if $124\times 3=372$ then $372\div3=124$. In the next lesson you will learn to find the value of expressions with all four operations.
@@ -167,7 +167,7 @@ $$856\div4=214\ \text{(books)}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which digit do you multiply by three first?
 
 :::exercise
 Set out in columns and work out: $213\times 3$.

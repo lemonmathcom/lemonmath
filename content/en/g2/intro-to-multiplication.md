@@ -117,9 +117,9 @@ Answer: 15 pens.
 :::
 
 :::warning Mistakes to watch out for
-- **Naming the product wrongly.** Wrong: in $2\times6=12$, the number $12$ is a factor. Why it is wrong: $12$ is the result of the multiplication. Right: $12$ is the product, and $2$ and $6$ are the factors.
-- **Writing the wrong number of times.** Wrong: $3+3+3+3=3\times3$. Why it is wrong: the number 3 appears 4 times, not 3 times. Right: $3+3+3+3=3\times4$.
-- **Mixing up multiplication and addition.** Wrong: $4\times2=6$. Why it is wrong: $4\times2$ means $4+4$, not $4+2$. Right: $4\times2=8$.
+- **Naming the product wrongly.** **Incorrect** in $2\times6=12$, the number $12$ is a factor. **Why?** $12$ is the result of the multiplication. **Correction** $12$ is the product, and $2$ and $6$ are the factors.
+- **Writing the wrong number of times.** **Incorrect** $3+3+3+3=3\times3$. **Why?** The number 3 appears 4 times, not 3 times. **Correction** $3+3+3+3=3\times4$.
+- **Mixing up multiplication and addition.** **Incorrect** $4\times2=6$. **Why?** $4\times2$ means $4+4$, not $4+2$. **Correction** $4\times2=8$.
 :::
 
 ## Key terms
@@ -143,7 +143,7 @@ Answer: 15 pens.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which number repeats in the first sum?
 
 :::exercise
 Write each sum as a multiplication:

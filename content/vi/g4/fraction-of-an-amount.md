@@ -11,13 +11,13 @@ minutes: 20
 - Giải bài toán có lời văn liên quan đến phân số của một số.
 :::
 
-Lớp $4$A có $36$ học sinh. Trong giờ ra chơi, $\dfrac{5}{9}$ số học sinh của lớp chơi ở sân trường.
+Lớp $4$A có $36$ học sinh và trong giờ ra chơi có $\dfrac{5}{9}$ tổng số học sinh của lớp đang vui chơi ở sân trường.
 
 Có bao nhiêu em chơi ở sân trường? Bài này dạy em cách tìm "$\dfrac{5}{9}$ của $36$" và những phân số của một số khác.
 
 ## Cùng khám phá
 
-Em vẽ một băng giấy tượng trưng cho $36$ học sinh và chia thành $9$ phần bằng nhau.
+Em vẽ một băng giấy đại diện cho $36$ học sinh rồi chia thành $9$ phần bằng nhau.
 
 :::diagram Băng giấy $36$ học sinh chia thành $9$ phần bằng nhau; tô $5$ phần
 alt: Hình chữ nhật dài chia thành 9 ô bằng nhau; 5 ô đầu bên trái được nhấn mạnh và ghi 5 phần, 4 ô còn lại ghi 4 phần
@@ -123,9 +123,9 @@ Vậy $\dfrac{1}{2}$ của $\dfrac{3}{4}$ m là $\dfrac{3}{8}$ m.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Chia cho tử số, nhân với mẫu số.** Sai: $\dfrac{2}{5}$ của $30$ là $30:2\times5=75$. Vì sao sai: phải chia cho **mẫu số** và nhân với **tử số**. Đúng: $30:5\times2=12$.
-- **Nhân với mẫu số mà không chia.** Sai: $\dfrac{1}{4}$ của $24$ là $24\times4=96$. Vì sao sai: $\dfrac{1}{4}$ bé hơn $1$ nên kết quả phải bé hơn $24$. Đúng: $24:4=6$.
-- **Quên đơn vị.** Sai: "Đáp số: $20$". Vì sao sai: bài hỏi số em nên đáp số cần nói rõ đơn vị. Đúng: "Đáp số: $20$ em".
+- **Chia cho tử số, nhân với mẫu số.** **Dòng sai** $\dfrac{2}{5}$ của $30$ là $30:2\times5=75$. **Vì sao?** Phải chia cho **mẫu số** và nhân với **tử số**. **Sửa lại** $30:5\times2=12$.
+- **Nhân với mẫu số mà không chia.** **Dòng sai** $\dfrac{1}{4}$ của $24$ là $24\times4=96$. **Vì sao?** $\dfrac{1}{4}$ bé hơn $1$ nên kết quả phải bé hơn $24$. **Sửa lại** $24:4=6$.
+- **Quên đơn vị.** **Dòng sai** "Đáp số: $20$". **Vì sao?** Bài hỏi số em nên đáp số cần nói rõ đơn vị. **Sửa lại** "Đáp số: $20$ em".
 :::
 
 ## Thuật ngữ
@@ -150,7 +150,7 @@ Vậy $\dfrac{1}{2}$ của $\dfrac{3}{4}$ m là $\dfrac{3}{8}$ m.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Muốn tìm một phần tư, em chia hai mươi thành mấy phần bằng nhau?
 
 :::exercise
 Tìm $\dfrac{3}{4}$ của $20$.

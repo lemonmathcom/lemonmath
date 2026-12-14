@@ -13,7 +13,7 @@ minutes: 20
 
 Một cửa hàng đồ uống có $1\,560$ chai nước, xếp vào các thùng, mỗi thùng $24$ chai. Cửa hàng muốn xếp sao cho mỗi thùng đều đủ $24$ chai.
 
-Cần bao nhiêu thùng để xếp hết số chai nước này? Em phải chia $1\,560$ cho $24$. Bài này dạy em cách chia cho số có hai chữ số một cách chắc chắn, bằng cách ước lượng rồi thử.
+Cần dùng bao nhiêu thùng để xếp hết số chai nước này? Em phải thực hiện phép chia $1\,560$ cho $24$ bằng cách ước lượng rồi thử dần một cách chắc chắn.
 
 ## Cùng khám phá
 
@@ -47,7 +47,7 @@ Số dư luôn **bé hơn số chia**. Thử lại: $\text{thương}\times\text{
 
 Vì sao phải kiểm tra số dư? Nếu số dư không bé hơn số chia thì còn chia thêm được một lần nữa, nghĩa là thương ta chọn còn quá bé.
 
-**Kết nối.** Bài này dùng phép nhân với số có hai chữ số để thử và để ước lượng thương, và dùng cách chia cho số có một chữ số em đã học. Em cũng dùng quy tắc chia cho $10$, $100$ để chia nhanh số tròn chục.
+**Kết nối.** Bài này huy động phép nhân số có hai chữ số để ước lượng thương cùng với kỹ năng chia cho số có một chữ số đã học, đồng thời tận dụng quy tắc chia cho $10$, $100$ để xử lý số tròn chục.
 
 ## Ví dụ
 
@@ -139,9 +139,9 @@ Vậy cắt được nhiều nhất $28$ đoạn và còn thừa $20$ cm dây. P
 :::
 
 :::warning Những lỗi em hay gặp
-- **Số dư không bé hơn số chia.** Sai: $156:24=5$ (dư $36$). Vì sao sai: số dư $36$ lớn hơn số chia $24$, nên còn chia thêm được. Đúng: $156:24=6$ (dư $12$).
-- **Bỏ chữ số 0 ở thương.** Sai: $4\,205:35=12$ (dư $5$). Vì sao sai: sau khi hạ $0$ và $5$ còn thêm hai hàng nữa, nên thương có ba chữ số; $12\times35+5=425$, không bằng $4\,205$. Đúng: $4\,205:35=120$ (dư $5$).
-- **Chọn thương quá lớn mà không thử.** Sai: $259:36=8$. Vì sao sai: $36\times8=288$ lớn hơn $259$ nên không trừ được. Đúng: giảm xuống $7$, vì $36\times7=252$.
+- **Số dư không bé hơn số chia.** **Dòng sai** $156:24=5$ (dư $36$). **Vì sao?** Số dư $36$ lớn hơn số chia $24$, nên còn chia thêm được. **Sửa lại** $156:24=6$ (dư $12$).
+- **Bỏ chữ số 0 ở thương.** **Dòng sai** $4\,205:35=12$ (dư $5$). **Vì sao?** Sau khi hạ $0$ và $5$ còn thêm hai hàng nữa, nên thương có ba chữ số; $12\times35+5=425$, không bằng $4\,205$. **Sửa lại** $4\,205:35=120$ (dư $5$).
+- **Chọn thương quá lớn mà không thử.** **Dòng sai** $259:36=8$. **Vì sao?** $36\times8=288$ lớn hơn $259$ nên không trừ được. **Sửa lại** Giảm xuống $7$, vì $36\times7=252$.
 :::
 
 ## Thuật ngữ
@@ -167,7 +167,7 @@ Vậy cắt được nhiều nhất $28$ đoạn và còn thừa $20$ cm dây. P
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Lần chia đầu, em lấy mấy chữ số của số bị chia?
 
 :::exercise
 Đặt tính rồi tính: $884:13$.

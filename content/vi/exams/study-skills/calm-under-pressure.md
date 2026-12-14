@@ -14,6 +14,8 @@ type: guide
 
 Hầu như học sinh nào cũng hồi hộp trước một bài thi Toán quan trọng. Điều đó rất bình thường, và một chút căng thẳng còn có ích: nó làm bạn tập trung hơn và có thêm năng lượng. Vấn đề chỉ bắt đầu khi nỗi lo chiếm chỗ của trí nhớ làm việc mà Toán cần đến. Vậy làm sao để vẫn hồi hộp mà vẫn làm bài tốt? Bài này gom lại những thói quen thiết thực giúp bạn giữ vững bản thân. Đây không phải lời khuyên y khoa. Nếu lo âu hay buồn chán kéo dài nhiều tuần, hoặc ảnh hưởng đến giấc ngủ, ăn uống hay sinh hoạt hằng ngày, bạn hãy nói chuyện với bố mẹ, thầy cô, chuyên viên tư vấn học đường hoặc bác sĩ.
 
+Nếu vừa đọc xong mà chưa nhớ đề hỏi gì, thử đặt ngón tay ở câu cuối. Đọc lại riêng câu đó rồi viết tên đại lượng cần tìm ra nháp.
+
 ## Vì sao hồi hộp có thể làm giảm điểm
 
 Giải một bài toán nhiều bước cần đến **trí nhớ làm việc** (working memory): khoảng không gian nhỏ trong đầu, nơi bạn giữ các con số và kế hoạch giải. Những ý nghĩ lo âu như "mình sắp trượt rồi" cũng tranh chỗ trong đúng khoảng không gian ấy. Vì thế có bạn ở nhà biết rõ cách làm, vào phòng thi lại quên sạch. Chuyện đó không có nghĩa là bạn kém. Tin vui là các cách dưới đây nhắm thẳng vào chỗ này: chúng đưa nỗi lo ra khỏi trí nhớ làm việc, hoặc thay đổi cách ta hiểu những tín hiệu báo động của cơ thể.

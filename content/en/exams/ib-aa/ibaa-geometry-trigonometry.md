@@ -121,6 +121,8 @@ Many students slip on these, so it is worth pausing to check before you hand in 
 
 ## Similar exercises
 
+**A question to start with.** What power of the radius appears in the volume formula?
+
 :::exercise A sphere
 A sphere has volume $36\pi$ cm³. Find its radius and its surface area. [4 marks]
 

@@ -148,7 +148,7 @@ Back to Lan's question: count the vertices, count the sides, check for right ang
 
 ## Practice
 
-Every exercise has the key idea and a hint to get you started. Have a go on your own first, use the hint if you get stuck, and open the solution last to check.
+**A question to start with.** How many vertices do you pass going once round a triangle?
 
 :::exercise
 Fill in the blanks: a triangle has $\ldots$ vertices and $\ldots$ sides; a quadrilateral has $\ldots$ vertices and $\ldots$ sides.

@@ -144,9 +144,9 @@ Vậy hình A là hình khai triển của hình lập phương, hình B thì kh
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cho rằng mọi cách xếp $6$ hình vuông đều gập được thành hình lập phương.** Sai: sáu hình vuông xếp thành hai hàng, mỗi hàng ba hình vuông, là hình khai triển. Vì sao sai: khi gập có hai hình vuông chồng lên nhau và thiếu một mặt. Đúng: hình chữ thập gồm hàng ngang bốn hình vuông, một hình ở trên và một hình ở dưới.
-- **Lấy đường kính đáy làm chiều dài hình chữ nhật.** Sai: với bán kính đáy $5$ cm, chiều dài hình chữ nhật là $10$ cm. Vì sao sai: mép dài chạy vòng quanh đáy nên bằng chu vi đáy. Đúng: $2\times3{,}14\times5=31{,}4$ cm.
-- **Chỉ cộng ba mặt của hình hộp chữ nhật.** Sai: hình hộp $5\times3\times2$ có tổng diện tích các mặt là $15+10+6=31\ \text{cm}^2$. Vì sao sai: hình hộp có $6$ mặt, mỗi loại có $2$ mặt. Đúng: $2\times31=62\ \text{cm}^2$.
+- **Cho rằng mọi cách xếp $6$ hình vuông đều gập được thành hình lập phương.** **Dòng sai** sáu hình vuông xếp thành hai hàng, mỗi hàng ba hình vuông, là hình khai triển. **Vì sao?** Khi gập có hai hình vuông chồng lên nhau và thiếu một mặt. **Sửa lại** Hình chữ thập gồm hàng ngang bốn hình vuông, một hình ở trên và một hình ở dưới.
+- **Lấy đường kính đáy làm chiều dài hình chữ nhật.** **Dòng sai** với bán kính đáy $5$ cm, chiều dài hình chữ nhật là $10$ cm. **Vì sao?** Mép dài chạy vòng quanh đáy nên bằng chu vi đáy. **Sửa lại** $2\times3{,}14\times5=31{,}4$ cm.
+- **Chỉ cộng ba mặt của hình hộp chữ nhật.** **Dòng sai** hình hộp $5\times3\times2$ có tổng diện tích các mặt là $15+10+6=31\ \text{cm}^2$. **Vì sao?** Hình hộp có $6$ mặt, mỗi loại có $2$ mặt. **Sửa lại** $2\times31=62\ \text{cm}^2$.
 :::
 
 ## Thuật ngữ
@@ -174,7 +174,7 @@ Vậy hình A là hình khai triển của hình lập phương, hình B thì kh
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi trải phẳng hình lập phương, em được mấy mặt vuông?
 
 :::exercise
 Hình lập phương có cạnh $4$ cm. Hình khai triển của nó gồm mấy hình vuông? Diện tích mỗi hình vuông là bao nhiêu? Tính diện tích của cả hình khai triển.

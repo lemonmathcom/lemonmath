@@ -55,7 +55,7 @@ b) Ta có $28\times7=196$. Thừa số $0{,}28$ có hai chữ số thập phân,
 Vậy a) $4{,}5\times6=27$; b) $0{,}28\times7=1{,}96$.
 :::
 
-Tiếp theo, em nhân hai số thập phân, chú ý khi tích thiếu chữ số.
+Tiếp theo, em nhân hai số thập phân và xử lý trường hợp tích thiếu chữ số.
 
 :::example Tính
 a) $4{,}2\times1{,}3$; b) $0{,}3\times0{,}07$.
@@ -116,9 +116,9 @@ Vậy tích ở câu b) lớn hơn $12$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Đặt dấu phẩy sai chỗ.** Sai: $0{,}3\times0{,}07=0{,}21$. Vì sao sai: hai thừa số có $1+2=3$ chữ số thập phân, nên tích phải có ba chữ số thập phân. Đúng: $0{,}021$.
-- **Nhân phần nguyên và phần thập phân riêng.** Sai: $4{,}2\times1{,}3=4{,}6$ (lấy $4\times1$ và $2\times3$). Vì sao sai: phải nhân cả hai số, $42\times13=546$. Đúng: $5{,}46$.
-- **Nghĩ nhân luôn làm số lớn lên.** Sai: $8\times0{,}5=40$. Vì sao sai: $0{,}5=\dfrac{1}{2}$, nhân với $0{,}5$ là lấy một nửa. Đúng: $8\times0{,}5=4$.
+- **Đặt dấu phẩy sai chỗ.** **Dòng sai** $0{,}3\times0{,}07=0{,}21$. **Vì sao?** Hai thừa số có $1+2=3$ chữ số thập phân, nên tích phải có ba chữ số thập phân. **Sửa lại** $0{,}021$.
+- **Nhân phần nguyên và phần thập phân riêng.** **Dòng sai** $4{,}2\times1{,}3=4{,}6$ (lấy $4\times1$ và $2\times3$). **Vì sao?** Phải nhân cả hai số, $42\times13=546$. **Sửa lại** $5{,}46$.
+- **Nghĩ nhân luôn làm số lớn lên.** **Dòng sai** $8\times0{,}5=40$. **Vì sao?** $0{,}5=\dfrac{1}{2}$, nhân với $0{,}5$ là lấy một nửa. **Sửa lại** $8\times0{,}5=4$.
 :::
 
 ## Thuật ngữ
@@ -145,7 +145,7 @@ Vậy tích ở câu b) lớn hơn $12$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Hai thừa số có tất cả bao nhiêu chữ số ở phần thập phân?
 
 :::exercise
 Đặt tính rồi tính: a) $3{,}4\times2$; b) $0{,}45\times6$.

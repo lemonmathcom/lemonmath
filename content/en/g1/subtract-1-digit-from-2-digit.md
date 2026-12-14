@@ -82,9 +82,9 @@ So $33$ people are left on the bus.
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting the tens.** Wrong: $27-4=3$. Why it is wrong: you only worked out $7-4$ and forgot the $2$ tens. Right: $27-4=23$.
-- **Mixing up subtraction and addition.** Wrong: $27-4=31$. Why it is wrong: you worked out $27+4$. Right: "left" means taking away, so $27-4=23$.
-- **No unit in a word problem.** Wrong: "Answer: $33$". Why it is wrong: the number on its own does not say what we are counting. Right: "Answer: $33$ people".
+- **Forgetting the tens.** **Incorrect** $27-4=3$. **Why?** You only worked out $7-4$ and forgot the $2$ tens. **Correction** $27-4=23$.
+- **Mixing up subtraction and addition.** **Incorrect** $27-4=31$. **Why?** You worked out $27+4$. **Correction** "left" means taking away, so $27-4=23$.
+- **No unit in a word problem.** **Incorrect** "Answer: $33$". **Why?** The number on its own does not say what we are counting. **Correction** "Answer: $33$ people".
 Many children slip up here, so do not worry. When you finish, check with addition.
 :::
 
@@ -110,7 +110,7 @@ You can now answer the question about Nam's marbles without counting back one at
 
 ## Practice
 
-Each exercise has a reminder of what you need and a hint to get started. Try it yourself first, and take your time. When you finish, or if you get stuck, open the solution.
+**A question to start with.** How many ones are left when you take five from eight?
 
 :::exercise
 Work out $38-5$.

@@ -138,6 +138,8 @@ Khi tốc độ cho bằng công thức trong phần được dùng máy tính, 
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Mỗi hình chữ nhật lấy chiều cao ở đầu nào của khoảng?
+
 :::exercise Tự luận
 Với $f(x)=x^2$ trên $[0,3]$, tính tổng Riemann trái và phải với ba khoảng bằng nhau, rồi so sánh với giá trị đúng của $\displaystyle\int_0^3x^2\,dx$.
 

@@ -10,7 +10,7 @@ minutes: 15
 - Solve a word problem with one subtraction of decimals and check it by addition.
 :::
 
-Nam has a rope $5.6$ m long. He cuts off $2.3$ m to tie a gift box. How many metres of rope are left?
+Nam has a $5.6$ m rope and cuts off $2.3$ m for a gift box. How many metres of rope are left?
 
 Both lengths are decimals, so you cannot simply subtract them as whole numbers. How can we set the subtraction out so that it is neat and we do not slip? We will find a way to set out decimals.
 
@@ -85,10 +85,10 @@ So $8.45$ m of cloth are left.
 :::
 
 :::warning Mistakes to watch out for
-- **Decimal points not in a line.** Wrong: setting out $12.4-5.78$ with the digit $4$ above the digit $8$. Why it is wrong: $4$ is in the tenths place, but $8$ is in the hundredths place. Right: decimal point under decimal point, $12.40-5.78=6.62$.
-- **Forgetting to add zeros.** Wrong: $9-3.45=6.45$. Why it is wrong: you only did $9-3=6$ and then copied $45$. Right: $9.00-3.45=5.55$.
-- **Forgetting the decimal point in the answer.** Wrong: $7.85-3.24=461$. Why it is wrong: the answer must be smaller than $7.85$. Right: $7.85-3.24=4.61$.
-- **Subtracting the wrong way round when you need to regroup.** Wrong: $5.2-1.7=4.5$ (taking $7-2$). Why it is wrong: $2$ cannot take away $7$, so you must regroup. Right: $5.2-1.7=3.5$.
+- **Decimal points not in a line.** **Incorrect** setting out $12.4-5.78$ with the digit $4$ above the digit $8$. **Why?** $4$ is in the tenths place, but $8$ is in the hundredths place. **Correction** Decimal point under decimal point, $12.40-5.78=6.62$.
+- **Forgetting to add zeros.** **Incorrect** $9-3.45=6.45$. **Why?** You only did $9-3=6$ and then copied $45$. **Correction** $9.00-3.45=5.55$.
+- **Forgetting the decimal point in the answer.** **Incorrect** $7.85-3.24=461$. **Why?** The answer must be smaller than $7.85$. **Correction** $7.85-3.24=4.61$.
+- **Subtracting the wrong way round when you need to regroup.** **Incorrect** $5.2-1.7=4.5$ (taking $7-2$). **Why?** $2$ cannot take away $7$, so you must regroup. **Correction** $5.2-1.7=3.5$.
 :::
 
 ## Key terms
@@ -116,7 +116,7 @@ The opening question asked how many metres of rope are left: that is one subtrac
 
 ## Practice
 
-Each exercise gives you what you need and a way to start. Try it yourself first, and only then open the solution. A wrong first try is part of learning.
+**A question to start with.** Are the hundredths digits lined up?
 
 :::exercise
 Set out and work out $8.95-4.32$.

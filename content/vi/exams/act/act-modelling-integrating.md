@@ -144,6 +144,8 @@ Chỗ nào chưa chắc, hãy hỏi lại: đề đang hỏi đại lượng nà
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Nếu tháng này không gọi cuộc nào, bạn vẫn trả bao nhiêu?
+
 :::exercise
 Một gói cước điện thoại giá $15$ đô la mỗi tháng cộng $0{,}10$ đô la cho mỗi phút gọi. Lập mô hình chi phí hằng tháng $C$ cho $m$ phút gọi, và tính chi phí cho $250$ phút.
 

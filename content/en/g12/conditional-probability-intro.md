@@ -163,10 +163,10 @@ The test detects $90\%$ of the people who have the disease, but only about $32\%
 :::
 
 :::warning Common mistakes
-- **Mixing up $P(A\mid B)$ and $P(B\mid A)$.** Wrong: "the test is right for $90\%$ of sick people, so a person who tests positive is $90\%$ likely to be sick". Why it is wrong: that is $P(\text{positive}\mid\text{disease})$, not $P(\text{disease}\mid\text{positive})$. Right: $P(\text{disease}\mid\text{positive})=\dfrac{45}{140}\approx0.32$.
-- **Dividing by the whole sample space.** Wrong: in the dice example, $P(A\mid B)=\dfrac{2}{36}$. Why it is wrong: once $B$ is known, only $5$ outcomes remain. Right: $\dfrac25$.
+- **Mixing up $P(A\mid B)$ and $P(B\mid A)$.** **Incorrect** "the test is right for $90\%$ of sick people, so a person who tests positive is $90\%$ likely to be sick". **Why?** That is $P(\text{positive}\mid\text{disease})$, not $P(\text{disease}\mid\text{positive})$. **Correction** $P(\text{disease}\mid\text{positive})=\dfrac{45}{140}\approx0.32$.
+- **Dividing by the whole sample space.** **Incorrect** in the dice example, $P(A\mid B)=\dfrac{2}{36}$. **Why?** Once $B$ is known, only $5$ outcomes remain. **Correction** $\dfrac25$.
 - **The wrong denominator.** Wrong: $P(A\mid B)=\dfrac{P(A\cap B)}{P(A)}$. Why it is wrong: the condition is $B$, so we divide by $P(B)$.
-- **Multiplying as if independent when drawing without replacement.** Wrong: $P(\text{two red})=\dfrac58\cdot\dfrac58=\dfrac{25}{64}$. Why it is wrong: after the first draw the box has changed. Right: $\dfrac58\cdot\dfrac47=\dfrac5{14}$.
+- **Multiplying as if independent when drawing without replacement.** **Incorrect** $P(\text{two red})=\dfrac58\cdot\dfrac58=\dfrac{25}{64}$. **Why?** After the first draw the box has changed. **Correction** $\dfrac58\cdot\dfrac47=\dfrac5{14}$.
 
 The first slip is not only made by students; adults make it too. Each time you read a conditional probability, ask yourself: what is already known, and what are we asking about?
 :::
@@ -196,7 +196,7 @@ Back to the survey: once we know the student is a girl, we count only among the 
 
 ## Practice
 
-Each exercise gives you what you need and a few steps to start. Try it yourself first. If you get stuck, read a hint, carry on, and only then open the solution to compare.
+**A question to start with.** Which faces can you rule out once you know the score is odd?
 
 :::exercise
 A fair die is rolled. Given that the result is odd, find the probability that it is at most $3$.

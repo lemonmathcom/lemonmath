@@ -130,8 +130,8 @@ So 9 baskets of apples are filled.
 :::
 
 :::warning Mistakes to watch out for
-- **Mixing up division and subtraction.** Wrong: $14\div2=12$ because $14-2=12$. Why it is wrong: putting 14 shoes into pairs of 2 gives 7 pairs. Right: $14\div2=7$.
-- **Using the wrong product from the times table.** Wrong: $35\div5=6$ because $5\times6=30$. Why it is wrong: $30$ is not $35$. Right: $5\times7=35$, so $35\div5=7$.
+- **Mixing up division and subtraction.** **Incorrect** $14\div2=12$ because $14-2=12$. **Why?** Putting 14 shoes into pairs of 2 gives 7 pairs. **Correction** $14\div2=7$.
+- **Using the wrong product from the times table.** **Incorrect** $35\div5=6$ because $5\times6=30$. **Why?** $30$ is not $35$. **Correction** $5\times7=35$, so $35\div5=7$.
 - **Forgetting the unit in a word problem.** Wrong: "Answer: 8". Right: "Answer: 8 cakes".
 :::
 
@@ -156,7 +156,7 @@ So 9 baskets of apples are filled.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many pairs can you make from six objects?
 
 :::exercise
 Work out in your head:

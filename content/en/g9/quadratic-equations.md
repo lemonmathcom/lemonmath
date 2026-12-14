@@ -218,7 +218,7 @@ So the garden from the opening comes down to three jobs: form the equation, work
 
 ## Practice
 
-Each exercise comes with what you need to remember and some steps to start. Try it yourself first, look at the steps if you get stuck, and only then open the solution. A mistake is fine, because mistakes often teach us the most.
+**A question to start with.** Which power is missing from the first quadratic?
 
 :::exercise
 Solve the following equations:

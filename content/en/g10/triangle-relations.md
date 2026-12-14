@@ -204,6 +204,8 @@ So without wading across the pond, two sides and one angle measured on the shore
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; before each one, sketch the triangle and mark what you know, and the picture will tell you which rule to use. Then open the solution and compare.
 
+**A question to start with.** Which two sides enclose the known angle?
+
 :::exercise
 In triangle $ABC$, $b=6$, $c=8$ and $A=60^\circ$. Find $a$.
 

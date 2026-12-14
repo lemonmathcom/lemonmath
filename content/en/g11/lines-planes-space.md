@@ -194,10 +194,10 @@ Explain why a three-legged stool always stands firmly on a flat floor while a fo
 **Connections.** The three ways to determine a plane and the techniques for finding lines of intersection and intersection points will be used in the following lessons. The next lesson looks at two lines in space, which may meet, be parallel or be skew. In each plane, all the results of plane geometry can still be used (property 6).
 
 :::warning Common mistakes
-- **Thinking that any three points determine a plane.** Wrong: three collinear points $A$, $B$, $C$ determine exactly one plane. Why it is wrong: infinitely many planes pass through one line, like the pages of a book opened around its spine. Right: the three points must not be collinear.
-- **Thinking that any four points lie in one plane.** Wrong: the four ends of a table's legs always lie in the floor. Why it is wrong: the four vertices of a tetrahedron are not coplanar. Right: only three non-collinear points are certain to determine a plane.
-- **Finding a line of intersection from only one common point.** Wrong: the line of intersection of $(SAB)$ and $(SCD)$ is some line through $S$. Why it is wrong: many lines pass through $S$; two distinct common points are needed. Right: find a second point $E=AB\cap CD$, and the line of intersection is $SE$.
-- **Thinking that two distinct planes can have exactly one common point.** Wrong: $(P)$ and $(Q)$ have only the point $I$ in common. Why it is wrong: by property 5, one common point means a whole common line. Right: two distinct planes either have no common point or meet along a line.
+- **Thinking that any three points determine a plane.** **Incorrect** three collinear points $A$, $B$, $C$ determine exactly one plane. **Why?** Infinitely many planes pass through one line, like the pages of a book opened around its spine. **Correction** The three points must not be collinear.
+- **Thinking that any four points lie in one plane.** **Incorrect** the four ends of a table's legs always lie in the floor. **Why?** The four vertices of a tetrahedron are not coplanar. **Correction** Only three non-collinear points are certain to determine a plane.
+- **Finding a line of intersection from only one common point.** **Incorrect** the line of intersection of $(SAB)$ and $(SCD)$ is some line through $S$. **Why?** Many lines pass through $S$; two distinct common points are needed. **Correction** Find a second point $E=AB\cap CD$, and the line of intersection is $SE$.
+- **Thinking that two distinct planes can have exactly one common point.** **Incorrect** $(P)$ and $(Q)$ have only the point $I$ in common. **Why?** By property 5, one common point means a whole common line. **Correction** Two distinct planes either have no common point or meet along a line.
 :::
 
 ## Key terms
@@ -227,7 +227,7 @@ Explain why a three-legged stool always stands firmly on a flat floor while a fo
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** How many side faces correspond to each base edge?
 
 :::exercise
 How many faces, edges and vertices does a pyramid whose base has $7$ sides have?

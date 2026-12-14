@@ -150,9 +150,9 @@ $$52-46=6\ \text{(kg)}.$$
 **Kết nối.** Em dùng lại công thức chu vi hình chữ nhật ở bài biểu thức chứa chữ và cách giải bài toán nhiều bước. Ở lớp sau, em sẽ gặp các bài toán "tìm hai số khi biết tổng và tỉ số của chúng".
 
 :::warning Những lỗi em hay gặp
-- **Quên chia cho $2$.** Sai: tổng $96$, hiệu $18$ thì số bé là $96-18=78$. Vì sao sai: $78$ là hai lần số bé. Đúng: $(96-18):2=39$.
-- **Cộng thay vì trừ khi tìm số bé.** Sai: số bé là $(96+18):2=57$. Vì sao sai: $(96+18):2$ cho số lớn, không phải số bé. Đúng: số bé là $(96-18):2=39$.
-- **Tìm số lớn sai.** Sai: $\text{số lớn}=\text{số bé}-\text{hiệu}=39-18=21$. Vì sao sai: số lớn hơn số bé nên phải cộng hiệu. Đúng: số lớn $=39+18=57$.
+- **Quên chia cho $2$.** **Dòng sai** tổng $96$, hiệu $18$ thì số bé là $96-18=78$. **Vì sao?** $78$ là hai lần số bé. **Sửa lại** $(96-18):2=39$.
+- **Cộng thay vì trừ khi tìm số bé.** **Dòng sai** số bé là $(96+18):2=57$. **Vì sao?** $(96+18):2$ cho số lớn, không phải số bé. **Sửa lại** Số bé là $(96-18):2=39$.
+- **Tìm số lớn sai.** **Dòng sai** $\text{số lớn}=\text{số bé}-\text{hiệu}=39-18=21$. **Vì sao?** Số lớn hơn số bé nên phải cộng hiệu. **Sửa lại** Số lớn $=39+18=57$.
 :::
 
 ## Thuật ngữ
@@ -179,7 +179,7 @@ $$52-46=6\ \text{(kg)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Nếu bớt phần chênh lệch ở số lớn, hai số còn lại thế nào?
 
 :::exercise
 Tổng của hai số là $84$, hiệu của hai số là $12$. Tìm hai số đó.

@@ -141,9 +141,9 @@ Vậy $P=2$ với mọi $x<3$.
 
 :::warning Những sai lầm thường gặp
 - **Viết $\sqrt{16}=\pm4$.** Chỗ này nhiều bạn hay lẫn giữa "các căn bậc hai" của một số và kí hiệu căn. Lí do sai: kí hiệu $\sqrt{16}$ chỉ căn bậc hai số học, mà số này luôn không âm. Đúng: $\sqrt{16}=4$; còn các căn bậc hai của $16$ là $4$ và $-4$.
-- **Viết $\sqrt{a^2}=a$ với mọi $a$.** Sai: $\sqrt{(-3)^2}=-3$. Lí do sai: căn bậc hai số học không bao giờ âm. Đúng: $\sqrt{(-3)^2}=|-3|=3$. Khi số bên trong âm, giá trị tuyệt đối đổi dấu nó để kết quả không âm.
-- **Tách căn của một tổng.** Sai: $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. Lí do sai: căn không "tách" được qua phép cộng. Bạn thử tính riêng từng vế sẽ thấy hai kết quả khác nhau. Đúng: $\sqrt{9+16}=\sqrt{25}=5$.
-- **Quên đổi chiều bất phương trình.** Sai: $\sqrt{4-2x}$ xác định khi $x\ge2$. Lí do sai: chia hai vế của $-2x\ge-4$ cho số âm phải đổi chiều. Đúng: $x\le2$. Mỗi khi nhân hoặc chia hai vế cho số âm, hãy nhớ đổi chiều.
+- **Viết $\sqrt{a^2}=a$ với mọi $a$.** **Dòng sai** $\sqrt{(-3)^2}=-3$. **Vì sao?** Căn bậc hai số học không bao giờ âm. **Sửa lại** $\sqrt{(-3)^2}=|-3|=3$. Khi số bên trong âm, giá trị tuyệt đối đổi dấu nó để kết quả không âm.
+- **Tách căn của một tổng.** **Dòng sai** $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. **Vì sao?** Căn không "tách" được qua phép cộng. Bạn thử tính riêng từng vế sẽ thấy hai kết quả khác nhau. **Sửa lại** $\sqrt{9+16}=\sqrt{25}=5$.
+- **Quên đổi chiều bất phương trình.** **Dòng sai** $\sqrt{4-2x}$ xác định khi $x\ge2$. **Vì sao?** Chia hai vế của $-2x\ge-4$ cho số âm phải đổi chiều. **Sửa lại** $x\le2$. Mỗi khi nhân hoặc chia hai vế cho số âm, hãy nhớ đổi chiều.
 :::
 
 ## Thuật ngữ
@@ -170,7 +170,7 @@ Quay lại sân phơi đầu bài: khi diện tích là số chính phương que
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Bạn hãy tự làm trước, rồi mới bấm xem lời giải. Nếu bí, cứ đọc lại phần gợi ý trước khi xem đáp án.
+**Gợi ý cho bài đầu.** Hai số đối nhau có bình phương liên hệ thế nào?
 
 :::exercise
 Tìm các căn bậc hai của mỗi số sau:

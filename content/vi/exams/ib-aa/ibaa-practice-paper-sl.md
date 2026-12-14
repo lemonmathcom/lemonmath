@@ -15,6 +15,8 @@ Khi không có máy tính trong tay, bạn phải tự mình làm từng bước
 
 **Hướng dẫn.** Trả lời tất cả các câu. Trình bày lời giải, vì đáp số đúng mà không có lời giải có thể không được trọn điểm. Ghi đáp số chính xác, như phân số, căn thức hay bội của $\pi$, trừ khi đề yêu cầu khác. Làm ra giấy có bấm giờ. Dưới mỗi câu có một gợi ý ngắn: hãy che lại trừ khi bị tắc, và chỉ mở lời giải sau khi đã làm xong.
 
+Khi tính tay, giữ phân số ở dạng chính xác. Nếu một dòng bỗng dài hẳn ra, thử xem có thừa số chung nào rút gọn được trước khi nhân không.
+
 ## Section A
 
 :::exercise [6 marks]

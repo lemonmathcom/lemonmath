@@ -3,6 +3,10 @@ title: Random Name Picker, a fair wheel for your class
 description: Pick students at random with a spinning wheel or several at once, with no repeats. Save class lists and the pick history on your device.
 ---
 
+## Try an example
+
+If two pupils are called Minh, agree on labels such as “Minh A” and “Minh B”. Before spinning, check the list so each pupil can recognise their own name.
+
 ## How to use it
 
 1. Paste your class list into **Students**, one name per line. You can copy a whole column of names from Excel, Word or a chat; numbers, dates of birth and gender columns that come with it are dropped. To use a file you already have, press **Import a CSV file**.

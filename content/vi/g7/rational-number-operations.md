@@ -218,10 +218,10 @@ Vậy lúc 9 giờ nhiệt độ là $-\dfrac14\ ^\circ\text{C}$ (tức $-0{,}25
 ### Những chỗ hay nhầm
 
 :::warning Những sai lầm thường gặp
-- **Cộng tử với tử, mẫu với mẫu.** Sai: $\dfrac12+\dfrac13=\dfrac25$. Lí do sai: $\dfrac25$ nhỏ hơn $\dfrac12$, trong khi ta vừa cộng thêm một số dương. Đúng: $\dfrac36+\dfrac26=\dfrac56$.
-- **Quên đổi dấu khi trừ một số âm.** Sai: $\dfrac12-\left(-\dfrac14\right)=\dfrac24-\dfrac14=\dfrac14$. Lí do sai: trừ một số âm là cộng với số đối của nó. Đúng: $\dfrac24+\dfrac14=\dfrac34$.
-- **Đảo nhầm số bị chia.** Sai: $\dfrac34:\dfrac12=\dfrac43\cdot\dfrac12=\dfrac23$. Lí do sai: chỉ được đảo số chia $\dfrac12$, còn số bị chia giữ nguyên. Đúng: $\dfrac34\cdot2=\dfrac32$.
-- **Bỏ qua dấu của mẫu số.** Sai: coi $\dfrac3{-4}$ như $\dfrac34$ rồi viết $\dfrac3{-4}+\dfrac14=1$. Lí do sai: $\dfrac3{-4}=-\dfrac34$. Đúng: $-\dfrac34+\dfrac14=-\dfrac24=-\dfrac12$.
+- **Cộng tử với tử, mẫu với mẫu.** **Dòng sai** $\dfrac12+\dfrac13=\dfrac25$. **Vì sao?** $\dfrac25$ nhỏ hơn $\dfrac12$, trong khi ta vừa cộng thêm một số dương. **Sửa lại** $\dfrac36+\dfrac26=\dfrac56$.
+- **Quên đổi dấu khi trừ một số âm.** **Dòng sai** $\dfrac12-\left(-\dfrac14\right)=\dfrac24-\dfrac14=\dfrac14$. **Vì sao?** Trừ một số âm là cộng với số đối của nó. **Sửa lại** $\dfrac24+\dfrac14=\dfrac34$.
+- **Đảo nhầm số bị chia.** **Dòng sai** $\dfrac34:\dfrac12=\dfrac43\cdot\dfrac12=\dfrac23$. **Vì sao?** Chỉ được đảo số chia $\dfrac12$, còn số bị chia giữ nguyên. **Sửa lại** $\dfrac34\cdot2=\dfrac32$.
+- **Bỏ qua dấu của mẫu số.** **Dòng sai** coi $\dfrac3{-4}$ như $\dfrac34$ rồi viết $\dfrac3{-4}+\dfrac14=1$. **Vì sao?** $\dfrac3{-4}=-\dfrac34$. **Sửa lại** $-\dfrac34+\dfrac14=-\dfrac24=-\dfrac12$.
 :::
 
 **Kết nối.** Bốn phép tính này xây trên những gì bạn đã học ở lớp 6 về số nguyên và phân số, và là nền cho các bài sau của chương: luỹ thừa của số hữu tỉ, quy tắc dấu ngoặc và quy tắc chuyển vế. Gặp một bài có số âm và phân số, bạn cứ làm theo thứ tự: đưa mẫu về dương, xác định dấu, quy đồng hoặc rút gọn, rồi mới tính.
@@ -253,7 +253,7 @@ Câu hỏi ở đầu bài đã có lời đáp: lúc 9 giờ nhiệt độ là 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mẫu chung nhỏ nhất của hai phân số đầu là bao nhiêu?
 
 :::exercise
 Tính:

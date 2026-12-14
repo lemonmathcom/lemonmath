@@ -123,8 +123,8 @@ $$9-5=4\ \text{(cm)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Không bắt đầu đo từ vạch số 0.** Sai: đầu vật ở vạch 1, đầu kia ở vạch 8, em đọc 8 cm. Vì sao sai: từ vạch 1 đến vạch 8 chỉ có 7 khoảng. Đúng: vật dài 7 cm.
-- **So sánh khi hai vật không thẳng hàng một đầu.** Sai: bút A thò ra xa hơn nên A dài hơn, dù đầu trái của A đặt lệch về phía phải. Vì sao sai: hai đầu trái không thẳng hàng. Đúng: đặt hai đầu trái thẳng hàng rồi mới so sánh.
+- **Không bắt đầu đo từ vạch số 0.** **Dòng sai** đầu vật ở vạch 1, đầu kia ở vạch 8, em đọc 8 cm. **Vì sao?** Từ vạch 1 đến vạch 8 chỉ có 7 khoảng. **Sửa lại** Vật dài 7 cm.
+- **So sánh khi hai vật không thẳng hàng một đầu.** **Dòng sai** bút A thò ra xa hơn nên A dài hơn, dù đầu trái của A đặt lệch về phía phải. **Vì sao?** Hai đầu trái không thẳng hàng. **Sửa lại** Đặt hai đầu trái thẳng hàng rồi mới so sánh.
 - **Quên đơn vị.** Sai: "Đáp số: 4". Đúng: "Đáp số: 4 cm".
 :::
 
@@ -154,7 +154,7 @@ $$9-5=4\ \text{(cm)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Dây nào dài hơn dây xanh?
 
 :::exercise
 Dây đỏ dài hơn dây xanh, dây xanh dài hơn dây vàng. Dây nào dài nhất? Dây nào ngắn nhất?

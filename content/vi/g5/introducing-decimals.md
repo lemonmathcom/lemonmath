@@ -97,8 +97,8 @@ Vậy a) $7{,}5$; $12{,}3$; $0{,}6$; b) $3{,}200$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Bỏ chữ số $0$ ở giữa.** Sai: $12\dfrac{8}{100}=12{,}8$. Vì sao sai: $\dfrac{8}{100}$ là $8$ phần trăm, chữ số $8$ phải ở hàng phần trăm. Đúng: $12{,}08$.
-- **Thêm chữ số $0$ ngay sau dấu phẩy.** Sai: $3{,}2=3{,}02$. Vì sao sai: chữ số $2$ bị đẩy sang hàng phần trăm. Đúng: $3{,}2=3{,}20$.
+- **Bỏ chữ số $0$ ở giữa.** **Dòng sai** $12\dfrac{8}{100}=12{,}8$. **Vì sao?** $\dfrac{8}{100}$ là $8$ phần trăm, chữ số $8$ phải ở hàng phần trăm. **Sửa lại** $12{,}08$.
+- **Thêm chữ số $0$ ngay sau dấu phẩy.** **Dòng sai** $3{,}2=3{,}02$. **Vì sao?** Chữ số $2$ bị đẩy sang hàng phần trăm. **Sửa lại** $3{,}2=3{,}20$.
 :::
 
 ## So sánh các số thập phân
@@ -156,8 +156,8 @@ Vậy thứ tự từ bé đến lớn là $5{,}99$; $6{,}09$; $6{,}1$; $6{,}9$.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cho rằng số nào có nhiều chữ số hơn thì lớn hơn.** Sai: $0{,}59>0{,}6$ vì $59>6$. Vì sao sai: $0{,}6=0{,}60$ và $60>59$. Đúng: $0{,}59<0{,}6$.
-- **Chỉ nhìn phần thập phân.** Sai: $9{,}8>10{,}2$ vì $8>2$. Vì sao sai: phần nguyên $9<10$ quyết định trước. Đúng: $9{,}8<10{,}2$.
+- **Cho rằng số nào có nhiều chữ số hơn thì lớn hơn.** **Dòng sai** $0{,}59>0{,}6$ vì $59>6$. **Vì sao?** $0{,}6=0{,}60$ và $60>59$. **Sửa lại** $0{,}59<0{,}6$.
+- **Chỉ nhìn phần thập phân.** **Dòng sai** $9{,}8>10{,}2$ vì $8>2$. **Vì sao?** Phần nguyên $9<10$ quyết định trước. **Sửa lại** $9{,}8<10{,}2$.
 :::
 
 ## Thuật ngữ
@@ -184,7 +184,7 @@ Vậy thứ tự từ bé đến lớn là $5{,}99$; $6{,}09$; $6{,}1$; $6{,}9$.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Mẫu số cho biết cần mấy chữ số sau dấu phẩy?
 
 :::exercise
 Viết thành số thập phân:

@@ -117,9 +117,9 @@ $$6\text{ h }15\text{ min}+3\text{ h }30\text{ min}=9\text{ h }45\text{ min}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Dividing the wrong way round.** Wrong: $v=3\div150=0.02$ km/h. Why it is wrong: the distance is the number being divided. Right: $150\div3=50$ km/h.
-- **Not changing the time to hours.** Wrong: $40$ km/h for $30$ minutes gives $s=40\times30=1200$ km. Why it is wrong: $30$ minutes is $0.5$ hour. Right: $40\times0.5=20$ km.
-- **Writing the wrong unit.** Wrong: "The speed of the car is $50$ km". Why it is wrong: km is a unit of distance. Right: $50$ km/h.
+- **Dividing the wrong way round.** **Incorrect** $v=3\div150=0.02$ km/h. **Why?** The distance is the number being divided. **Correction** $150\div3=50$ km/h.
+- **Not changing the time to hours.** **Incorrect** $40$ km/h for $30$ minutes gives $s=40\times30=1200$ km. **Why?** $30$ minutes is $0.5$ hour. **Correction** $40\times0.5=20$ km.
+- **Writing the wrong unit.** **Incorrect** "The speed of the car is $50$ km". **Why?** Km is a unit of distance. **Correction** $50$ km/h.
 :::
 
 ## Key terms
@@ -144,7 +144,7 @@ $$6\text{ h }15\text{ min}+3\text{ h }30\text{ min}=9\text{ h }45\text{ min}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** At a constant speed, how many kilometres does the motorbike cover each hour?
 
 :::exercise
 A motorbike travels $135$ km in $3$ hours. Find its speed.

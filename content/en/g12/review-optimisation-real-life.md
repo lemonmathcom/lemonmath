@@ -165,6 +165,8 @@ Comparing: $T(0)=390$, $T\left(\frac94\right)=172.5+187.5=360$, $T(8)=50\sqrt{73
 
 Each exercise comes with the facts you need and a few steps to get started. Try it yourself first, then open the solution. A mistake you find and fix on your own is usually remembered longer than a solution you read straight away.
 
+**A question to start with.** How does the perimeter give the sum of length and width?
+
 :::exercise Multiple choice
 A rectangular garden has perimeter $40$ m. Its greatest possible area is
 A. $100$ m².

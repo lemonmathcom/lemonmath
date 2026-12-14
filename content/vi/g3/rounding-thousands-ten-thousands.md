@@ -98,9 +98,9 @@ Vậy đã bán được khoảng $23$ nghìn vé.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhìn nhầm chữ số.** Sai: làm tròn $4\,372$ đến hàng nghìn bằng cách nhìn chữ số $2$ ở hàng đơn vị. Vì sao sai: chữ số cần xét nằm ngay bên phải hàng ta làm tròn, tức là hàng trăm, chữ số $3$. Đúng: $4\,372\approx4\,000$.
-- **Quên đổi các chữ số bên phải thành $0$.** Sai: $6\,750\approx7\,750$. Vì sao sai: làm tròn đến hàng nghìn thì kết quả phải là số tròn nghìn. Đúng: $6\,750\approx7\,000$.
-- **Chữ số $9$ không dám tăng.** Sai: $9\,640\approx9\,000$. Vì sao sai: chữ số hàng trăm là $6$ nên phải làm tròn lên, và $9$ nghìn thêm $1$ nghìn là $10$ nghìn. Đúng: $9\,640\approx10\,000$.
+- **Nhìn nhầm chữ số.** **Dòng sai** làm tròn $4\,372$ đến hàng nghìn bằng cách nhìn chữ số $2$ ở hàng đơn vị. **Vì sao?** Chữ số cần xét nằm ngay bên phải hàng ta làm tròn, tức là hàng trăm, chữ số $3$. **Sửa lại** $4\,372\approx4\,000$.
+- **Quên đổi các chữ số bên phải thành $0$.** **Dòng sai** $6\,750\approx7\,750$. **Vì sao?** Làm tròn đến hàng nghìn thì kết quả phải là số tròn nghìn. **Sửa lại** $6\,750\approx7\,000$.
+- **Chữ số $9$ không dám tăng.** **Dòng sai** $9\,640\approx9\,000$. **Vì sao?** Chữ số hàng trăm là $6$ nên phải làm tròn lên, và $9$ nghìn thêm $1$ nghìn là $10$ nghìn. **Sửa lại** $9\,640\approx10\,000$.
 Đừng lo nếu em từng mắc những lỗi này. Gặp một lần là em nhớ lâu hơn.
 :::
 
@@ -128,7 +128,7 @@ Quay lại câu hỏi của cô phóng viên: ví dụ đầu bài đã trả l�
 
 ## Luyện tập
 
-Mỗi bài có kèm phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, chỗ nào vướng thì mới mở lời giải. Làm sai một lần cũng không sao, vì chính chỗ sai giúp em nhớ lâu.
+**Gợi ý cho bài đầu.** Khi làm tròn đến hàng nghìn, em nhìn chữ số hàng nào?
 
 :::exercise
 Làm tròn mỗi số sau đến hàng nghìn:

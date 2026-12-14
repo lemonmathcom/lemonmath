@@ -106,8 +106,8 @@ So you have $8$ solid shapes.
 
 :::warning Mistakes to watch out for
 - **Mixing up a flat shape and a solid shape.** Many children mix these up at first. Wrong: a square drawn on paper is a cube. Why it is wrong: a square is flat, and you cannot hold it like a block. Right: a square is a flat shape; a dice is a cube.
-- **Mixing up a cuboid and a cube.** Wrong: a chalk box is a cube because it has $6$ faces. Why it is wrong: a cube has $6$ faces too, but the faces of a chalk box are rectangles, not equal squares. Right: a chalk box is a cuboid.
-- **Missing some faces.** Wrong: a cube has $4$ faces. Why it is wrong: you forgot the top and the bottom. Counting in order helps you not to miss any. Right: it has $6$ faces.
+- **Mixing up a cuboid and a cube.** **Incorrect** a chalk box is a cube because it has $6$ faces. **Why?** a cube has $6$ faces too, but the faces of a chalk box are rectangles, not equal squares. **Correction** a chalk box is a cuboid.
+- **Missing some faces.** **Incorrect** a cube has $4$ faces. **Why?** You forgot the top and the bottom. Counting in order helps you not to miss any. **Correction** It has $6$ faces.
 :::
 
 ## Key terms
@@ -131,7 +131,7 @@ Back to the opening question: a dice is a cube and a chalk box is a cuboid, and 
 
 ## Practice
 
-Each exercise has the key idea and a hint to get you started. Try it yourself first, look at the hint if you are stuck, and open the solution last. Going slowly is fine.
+**A question to start with.** Which faces can the die rest on?
 
 :::exercise
 What solid shape is a dice?

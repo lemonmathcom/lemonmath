@@ -260,9 +260,9 @@ So the two crossbars are parallel.
 :::
 
 :::warning Common mistakes
-- **Measuring a few figures and calling it a proof.** Wrong: "I measured five figures and $\angle xOy=\angle x'Oy'$ every time, so we are done". Why it is wrong: measuring only checks particular figures and may fail for others. Right: argue from reasons.
-- **Using what you want to prove as a reason.** Wrong: proving that vertically opposite angles are equal and writing "because vertically opposite angles are equal". Why it is wrong: the argument goes in a circle. Right: use the property of adjacent supplementary angles, which is already known.
-- **Writing a step without a reason.** Wrong: "$\angle xOy=\angle x'Oy'$" appears from nowhere. Why it is wrong: the reader cannot tell where it came from. Right: write (given), (adjacent supplementary), (vertically opposite), (alternate)... right after each step.
+- **Measuring a few figures and calling it a proof.** **Incorrect** "I measured five figures and $\angle xOy=\angle x'Oy'$ every time, so we are done". **Why?** Measuring only checks particular figures and may fail for others. **Correction** Argue from reasons.
+- **Using what you want to prove as a reason.** **Incorrect** proving that vertically opposite angles are equal and writing "because vertically opposite angles are equal". **Why?** The argument goes in a circle. **Correction** Use the property of adjacent supplementary angles, which is already known.
+- **Writing a step without a reason.** **Incorrect** "$\angle xOy=\angle x'Oy'$" appears from nowhere. **Why?** The reader cannot tell where it came from. **Correction** Write (given), (adjacent supplementary), (vertically opposite), (alternate)... right after each step.
 :::
 
 **Connections.** This lesson gathers what you learnt in the last two lessons into theorems and shows how to write them out: given facts, aim, and a proof with a reason at every step. In the next lesson you will use exactly this method to prove that the three angles of a triangle add up to $180^\circ$. Back to Hà's question: thanks to proof, we are sure that vertically opposite angles are equal, even in the sixth drawing.
@@ -292,7 +292,7 @@ So the two crossbars are parallel.
 
 ## Practice
 
-Each exercise comes with what you need and hints; open the solution after trying.
+**A question to start with.** Which part of the theorem follows the word “if”?
 
 :::exercise
 Write the given facts and the aim for the theorem: "If a line crosses two parallel lines then corresponding angles are equal." Use the symbols $a$, $b$, $c$ and the crossing points $A$, $B$.

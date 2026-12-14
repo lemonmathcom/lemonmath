@@ -10,7 +10,17 @@ type: guide
 - Practise interpreting data, modelling and numerical entry.
 :::
 
-HSA is the competency assessment run by Vietnam National University, Hanoi. When practising maths, write one line for the quantity you need, one for its units and one for the given conditions. This gives you a quick way to check that you are answering the right question.
+HSA is the competency assessment run by Vietnam National University, Hanoi. Try writing three lines before calculating a percentage change.
+
+A price rises from 80,000 to 100,000 đồng. If you write “up by 20”, what does the 20 measure?
+
+**What are you looking for?** The increase relative to the original price.
+
+**What unit does the answer need?** Per cent.
+
+**What is the starting value?** The original 80,000 đồng.
+
+The difference is 20,000 đồng. Dividing 20,000 by 80,000 gives one quarter, or 25%. To check, add 25% of 80,000 to the original price. You should get 100,000 đồng.
 
 ## Format and use in admissions
 
@@ -26,13 +36,15 @@ The computer-based test lasts 195 minutes and has a maximum score of 150. Maths 
 
 Review functions, equations, geometry, probability and statistics. Read the title and units of a table before using its data. Solve some questions without viewing the options to practise numerical entry. Keep extra digits during calculations and round at the end. Try ten maths questions in 15 minutes and practise returning to unfinished questions before the section timer ends.
 
-Before your first study session, attempt a group of questions from the official sample. Record how many you solved independently, how many you guessed and how much time you spent reading. Choose two things to improve. If you picked the wrong denominator, try two more data questions and underline the group under consideration. If you misread a graph, write down both axes, their units and the relevant interval before calculating.
+### Try this with the first exercise
 
-After the session, take a missed question and write down the first step that led to the error. Test the result a different way: substitute your solution into the original equation, estimate the size of your answer or test a boundary value. Two days later, solve the same question from a blank page. At the end of the week, use a fresh set to measure correct answers and time. Keep your tracking method consistent so you can tell what improved.
+Before calculating the mean in the first exercise, predict which group mean it should be closer to. Taking a simple average of the two means gives each group equal weight. Check how many pupils are in each group.
 
-Use one line in your error log for each mistake. Include the topic, what you did, the corrected reasoning and one action to try next time. At the next session, allow a short period to revisit earlier material before attempting a new topic. When you can explain both your method and your check without reopening the solution, move on to a question with different data or conditions.
+For the two price plans, calculate the cost where the plans tie and then add one more use. The question asks for a cheaper plan. Which of your two checks meets that wording?
 
-Set a timer before you practise and note the point at which you first get stuck. After each question, choose one thing to improve: reading the question, selecting a method or carrying out the calculation. For example, if your equation was right but the percentage was wrong, try again with different numbers and estimate the result before using a calculator. Two days later, solve the missed question from a blank page and compare your reasoning with your first attempt.
+Keep a short record of a question you guessed. On the left, copy the last line you could defend. On the right, write the question you needed to ask at that point. If you were unsure what to calculate, underline the words that settled it. If the setup was sound, check the arithmetic that followed.
+
+Two days later, put the old working out of sight and try the question again with a timer. Compare your attempts at the first line where they differ. Can you explain why you changed that step? Try the same check on an unfamiliar question before you move on.
 
 ## Practice with worked solutions
 

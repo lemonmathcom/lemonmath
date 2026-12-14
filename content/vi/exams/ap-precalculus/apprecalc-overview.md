@@ -14,6 +14,8 @@ type: guide
 
 Trước khi ôn, bạn nên biết mình sẽ gặp một kì thi như thế nào, để công sức đổ vào đúng chỗ. AP Precalculus là một môn học của College Board dành cho học sinh chuẩn bị học giải tích, hoặc muốn có một năm cuối vững vàng về đại số và hàm số. Đề thi xoay quanh một ý tưởng: hàm số là mô hình mô tả cách các đại lượng thay đổi. Nếu bạn học chương trình Việt Nam thì đã biết phần lớn kiến thức đại số. Điều mới là sự nhấn mạnh vào **tốc độ thay đổi (rates of change)**, vào **mô hình hoá từ dữ liệu**, và vào việc giải thích đáp án bằng lời. Đừng lo nếu việc giải thích bằng lời lúc đầu thấy lạ; luyện vài lần là quen.
 
+Thử mô tả cùng một hàm số bằng một bảng giá trị, một đồ thị và một công thức. Cách biểu diễn nào khiến bạn phải dừng lại lâu nhất? Tìm phần tương ứng trong lộ trình ôn.
+
 ## Đề thi từ tháng 5/2027
 
 Bảng dưới đây cho thấy từng phần của đề. Từ tháng 5/2027, đề thi theo hình thức **kết hợp (hybrid)**: bạn làm phần trắc nghiệm trên ứng dụng Bluebook và viết tay phần tự luận. Hãy để ý cột máy tính: có phần cấm hẳn, có phần bắt buộc dùng.

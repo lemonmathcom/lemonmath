@@ -11,7 +11,7 @@ minutes: 30
 - Nhận biết trung điểm của đoạn thẳng và tính được độ dài các đoạn liên quan.
 :::
 
-Bạn Minh có một thanh gỗ và muốn cưa đúng chính giữa để làm hai chân kệ bằng nhau. Trong tay Minh không có thước, chỉ có một sợi dây. Minh đặt sợi dây dọc theo thanh gỗ, cắt cho bằng chiều dài thanh, rồi gập đôi sợi dây lại. Đặt sợi dây đã gập lên thanh gỗ từ một đầu, Minh đánh dấu chỗ nếp gập. Đó chính là điểm giữa của thanh gỗ.
+Minh có một thanh gỗ và muốn cưa đúng chính giữa để làm hai chân kệ bằng nhau. Trong tay Minh không có thước mà chỉ có một sợi dây. Minh đặt sợi dây dọc theo thanh gỗ, cắt cho bằng chiều dài thanh, rồi gập đôi sợi dây lại. Đặt sợi dây đã gập lên thanh gỗ từ một đầu, Minh đánh dấu chỗ nếp gập và đó chính là điểm giữa của thanh gỗ.
 
 Cách làm khéo léo này dựa trên hai ý tưởng của bài học hôm nay: độ dài của đoạn thẳng và trung điểm của đoạn thẳng.
 
@@ -161,10 +161,10 @@ Vậy trạm y tế cách làng $B$ là $0{,}3$ km, tức là $300$ m.
 :::
 
 :::warning Những chỗ hay nhầm
-- **Cộng độ dài khi chưa biết điểm nào nằm giữa.** Sai: $AB=5$ cm, $BC=3$ cm, nên $AC=8$ cm. Vì sao sai: chỉ đúng khi $B$ nằm giữa $A$ và $C$; nếu $C$ nằm giữa $A$ và $B$ thì $AC=2$ cm. Đúng: xác định điểm nằm giữa trước rồi mới cộng hay trừ (xem bài Thử thách).
-- **Cho rằng cứ cách đều hai đầu là trung điểm.** Sai: $MA=MB$ thì $M$ là trung điểm của $AB$. Vì sao sai: $M$ còn phải nằm giữa $A$ và $B$. Đúng: trung điểm phải thoả mãn cả hai điều kiện.
-- **So sánh khi chưa đổi đơn vị.** Sai: $EF=40$ mm dài hơn $CD=4{,}5$ cm vì $40>4{,}5$. Vì sao sai: milimét và xăng-ti-mét khác đơn vị. Đúng: $40$ mm $=4$ cm $<4{,}5$ cm.
-- **Nhầm đoạn thẳng với đường thẳng.** Sai: "đoạn thẳng $AB$ kéo dài mãi về hai phía". Vì sao sai: đó là đường thẳng $AB$. Đúng: đoạn thẳng $AB$ chỉ gồm $A$, $B$ và các điểm nằm giữa chúng.
+- **Cộng độ dài khi chưa biết điểm nào nằm giữa.** **Dòng sai** $AB=5$ cm, $BC=3$ cm, nên $AC=8$ cm. **Vì sao?** Chỉ đúng khi $B$ nằm giữa $A$ và $C$; nếu $C$ nằm giữa $A$ và $B$ thì $AC=2$ cm. **Sửa lại** Xác định điểm nằm giữa trước rồi mới cộng hay trừ (xem bài Thử thách).
+- **Cho rằng cứ cách đều hai đầu là trung điểm.** **Dòng sai** $MA=MB$ thì $M$ là trung điểm của $AB$. **Vì sao?** $M$ còn phải nằm giữa $A$ và $B$. **Sửa lại** Trung điểm phải thoả mãn cả hai điều kiện.
+- **So sánh khi chưa đổi đơn vị.** **Dòng sai** $EF=40$ mm dài hơn $CD=4{,}5$ cm vì $40>4{,}5$. **Vì sao?** Milimét và xăng-ti-mét khác đơn vị. **Sửa lại** $40$ mm $=4$ cm $<4{,}5$ cm.
+- **Nhầm đoạn thẳng với đường thẳng.** **Dòng sai** "đoạn thẳng $AB$ kéo dài mãi về hai phía". **Vì sao?** Đó là đường thẳng $AB$. **Sửa lại** Đoạn thẳng $AB$ chỉ gồm $A$, $B$ và các điểm nằm giữa chúng.
 :::
 
 ## Thuật ngữ
@@ -191,7 +191,7 @@ Sợi dây gập đôi của bạn Minh tìm ra trung điểm vì nếp gập ch
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Trên đường thẳng, những điểm nào nằm giữa hai điểm ngoài cùng?
 
 :::exercise
 Cho bốn điểm $A$, $B$, $C$, $D$ thẳng hàng theo thứ tự đó. Có bao nhiêu đoạn thẳng có hai mút là hai trong bốn điểm đã cho? Kể tên các đoạn thẳng đó.

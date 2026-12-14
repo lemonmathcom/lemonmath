@@ -146,6 +146,8 @@ Vậy ta kết luận được rằng học trong yên lặng làm điểm cao h
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Sau lượt chọn đầu tiên, khoảng cách giữa các lượt chọn có đổi không?
+
 :::exercise
 Quản lí một cửa hàng chọn ngẫu nhiên một số từ $1$ đến $10$, chẳng hạn $4$, rồi khảo sát khách hàng thứ $4$, $14$, $24$, … trong ngày. Gọi tên phương pháp chọn mẫu và cho biết nó có ngẫu nhiên không.
 

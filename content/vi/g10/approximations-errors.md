@@ -156,7 +156,7 @@ Vậy số quy tròn là $3\,527\,000$ mm và $12{,}5$ kg.
 :::
 
 :::warning Những sai lầm thường gặp
-Những chỗ dưới đây nhiều bạn từng vấp. Bạn đọc qua một lượt để lúc làm bài tự nhận ra.
+
 
 - **Chọn $d$ quá nhỏ.** Viết $\pi=3{,}14\pm0{,}001$. Sai vì sai số thật là $0{,}00159\ldots>0{,}001$. Đúng: $d$ phải lớn hơn hoặc bằng sai số thật, chẳng hạn $d=0{,}002$.
 - **So sánh sai số tuyệt đối của hai đại lượng khác nhau.** Kết luận cây bút ($d=0{,}1$ cm) đo chính xác hơn sân bóng ($d=0{,}2$ m). Sai vì hai đại lượng có độ lớn rất khác nhau. Đúng: so sánh sai số tương đối.
@@ -188,7 +188,7 @@ Quay lại chiếc bánh xe đạp ở đầu bài: cả An và Bình đều kh�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn cứ tự làm trước, sai cũng không sao, rồi hãy bấm xem lời giải để so cách nghĩ của mình.
+**Gợi ý cho bài đầu.** Khi làm tròn đến hàng chục, bạn nhìn chữ số nào kế bên?
 
 :::exercise
 Quy tròn $4\,863$ đến hàng chục và hàng trăm; quy tròn $2{,}71828$ đến hàng phần trăm và hàng phần nghìn.

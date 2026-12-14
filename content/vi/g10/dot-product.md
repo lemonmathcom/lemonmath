@@ -212,7 +212,7 @@ Chiếc xe hàng ở đầu bài đã cho ta câu trả lời: kéo chếch $60^
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý vài bước đầu. Bạn cứ tự làm trước, sai cũng không sao; đối chiếu với lời giải sau mới thấy mình hiểu đến đâu.
+**Gợi ý cho bài đầu.** Ngoài độ dài hai vectơ, bạn còn cần biết góc nào?
 
 :::exercise
 Tìm $\vec{a}\cdot\vec{b}$ trong hai trường hợp: (a) $|\vec{a}|=5$, $|\vec{b}|=2$, $(\vec{a}, \vec{b})=60^\circ$; (b) $|\vec{a}|=4$, $|\vec{b}|=3$, $(\vec{a}, \vec{b})=150^\circ$.

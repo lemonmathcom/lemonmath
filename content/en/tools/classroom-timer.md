@@ -3,10 +3,14 @@ title: Classroom Timer, a big countdown for the projector
 description: A classroom countdown and stopwatch with projector-friendly digits, a progress bar, a gentle alarm and buttons to adjust the time while it runs.
 ---
 
+## Try an example
+
+Give the class three minutes to work alone. Then set one minute for partners to show each other how they started.
+
 ## How to use it
 
 1. Choose **Countdown** or **Stopwatch** (counts up from zero).
-2. For a countdown, press a quick time (30 seconds, 1, 3, 5, 10 or 15 minutes) or type your own minutes and seconds and press **Set time**.
+2. For a countdown, select a preset time (30 seconds, 1, 3, 5, 10, 15 minutes) or enter minutes and seconds and press **Set time**.
 3. Press **Start**. While it runs you can press **+1 min**, **−30 s** and so on to adjust it without starting again.
 4. Press **Full screen** when you project it. When time is up the digits turn red, the alarm rings (if it is on) and the clock keeps counting the extra time, so you can see how far over the class has gone.
 

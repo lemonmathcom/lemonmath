@@ -163,11 +163,11 @@ Vậy xác suất thực nghiệm là $0{,}48$, gần với xác suất lí thuy
 :::
 
 :::warning Lỗi hay gặp
-- **Nhầm tần số với tần số tương đối.** Sai: nói "điểm $8$ chiếm $6\%$ số bạn" vì tần số là $6$. Vì sao sai: $6$ là số bạn, còn phần trăm phải chia cho tổng số $20$. Đúng: $\dfrac6{20}=30\%$.
-- **Bỏ sót nhóm hoặc nhầm đầu mút nhóm.** Sai: coi chiều cao $160$ cm thuộc nhóm $[155;160)$. Vì sao sai: nửa khoảng $[155;160)$ không chứa $160$. Đúng: $160$ thuộc nhóm $[160;165)$.
-- **Xác suất lớn hơn $1$ hoặc là số âm.** Sai: tính $P=\dfrac{6}{4}$. Vì sao sai: số kết quả thuận lợi không thể lớn hơn số kết quả có thể. Đúng: $0\leq P\leq1$, hãy kiểm tra lại cách đếm.
-- **Đếm thiếu không gian mẫu.** Sai: với hai lần rút có hoàn lại từ $4$ thẻ, cho rằng có $4$ hoặc $8$ kết quả. Vì sao sai: mỗi lần có $4$ cách nên có $4\cdot4=16$ cặp. Đúng: liệt kê bảng các cặp trước khi đếm.
-- **Quên rằng xác suất lí thuyết cần các kết quả đồng khả năng.** Sai: "ngày mai hoặc mưa hoặc không mưa nên xác suất mưa là $\dfrac12$". Vì sao sai: hai kết quả này không đồng khả năng. Đúng: chỉ dùng $\dfrac kn$ khi các kết quả đồng khả năng; nếu không thì dùng xác suất thực nghiệm.
+- **Nhầm tần số với tần số tương đối.** **Dòng sai** nói "điểm $8$ chiếm $6\%$ số bạn" vì tần số là $6$. **Vì sao?** $6$ là số bạn, còn phần trăm phải chia cho tổng số $20$. **Sửa lại** $\dfrac6{20}=30\%$.
+- **Bỏ sót nhóm hoặc nhầm đầu mút nhóm.** **Dòng sai** coi chiều cao $160$ cm thuộc nhóm $[155;160)$. **Vì sao?** Nửa khoảng $[155;160)$ không chứa $160$. **Sửa lại** $160$ thuộc nhóm $[160;165)$.
+- **Xác suất lớn hơn $1$ hoặc là số âm.** **Dòng sai** tính $P=\dfrac{6}{4}$. **Vì sao?** Số kết quả thuận lợi không thể lớn hơn số kết quả có thể. **Sửa lại** $0\leq P\leq1$, hãy kiểm tra lại cách đếm.
+- **Đếm thiếu không gian mẫu.** **Dòng sai** với hai lần rút có hoàn lại từ $4$ thẻ, cho rằng có $4$ hoặc $8$ kết quả. **Vì sao?** Mỗi lần có $4$ cách nên có $4\cdot4=16$ cặp. **Sửa lại** Liệt kê bảng các cặp trước khi đếm.
+- **Quên rằng xác suất lí thuyết cần các kết quả đồng khả năng.** **Dòng sai** "ngày mai hoặc mưa hoặc không mưa nên xác suất mưa là $\dfrac12$". **Vì sao?** Hai kết quả này không đồng khả năng. **Sửa lại** Chỉ dùng $\dfrac kn$ khi các kết quả đồng khả năng; nếu không thì dùng xác suất thực nghiệm.
 :::
 
 **Kết nối.** Bài này dùng tỉ lệ phần trăm, phân số và cách đếm. Tỉ lệ phần trăm và góc ở tâm của biểu đồ tròn nối với hình học đường tròn ở chuyên đề trước. Thống kê và xác suất sẽ còn được mở rộng ở lớp 10 và lớp 11 với số trung bình, độ lệch chuẩn và các quy tắc tính xác suất.
@@ -198,7 +198,7 @@ Vậy xác suất thực nghiệm là $0{,}48$, gần với xác suất lí thuy
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý bước đầu. Hãy tự làm trước rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Cộng các tần số lại, em cần thu được tổng nào?
 
 :::exercise
 Điểm kiểm tra của $20$ học sinh được cho bởi bảng tần số sau:

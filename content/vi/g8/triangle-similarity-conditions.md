@@ -131,9 +131,9 @@ Vậy ao rộng $48$ m.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Dùng c.g.c với góc không xen giữa.** Sai: hai cạnh tỉ lệ và một góc bằng nhau (không nằm giữa hai cạnh đó) thì đồng dạng. Lí do sai: góc không xen giữa không xác định duy nhất hình dạng tam giác, có thể có hai tam giác khác nhau. Đúng: góc phải nằm giữa hai cặp cạnh tỉ lệ.
-- **Ghép sai các cặp cạnh khi dùng c.c.c.** Sai: với các cạnh $4$, $6$, $8$ và $6$, $9$, $12$, so sánh $\dfrac{12}{4}$ và $\dfrac{9}{6}$. Lí do sai: phải ghép cạnh nhỏ nhất với nhỏ nhất, lớn nhất với lớn nhất. Đúng: $\dfrac64=\dfrac96=\dfrac{12}{8}=\dfrac32$.
-- **Chỉ có một cặp góc bằng nhau mà kết luận đồng dạng.** Sai: hai tam giác cùng có một góc $40^\circ$ nên đồng dạng. Lí do sai: g.g cần hai cặp góc. Đúng: kiểm tra thêm một cặp góc nữa (hoặc tính nhờ tổng ba góc bằng $180^\circ$).
+- **Dùng c.g.c với góc không xen giữa.** **Dòng sai** hai cạnh tỉ lệ và một góc bằng nhau (không nằm giữa hai cạnh đó) thì đồng dạng. **Vì sao?** Góc không xen giữa không xác định duy nhất hình dạng tam giác, có thể có hai tam giác khác nhau. **Sửa lại** Góc phải nằm giữa hai cặp cạnh tỉ lệ.
+- **Ghép sai các cặp cạnh khi dùng c.c.c.** **Dòng sai** với các cạnh $4$, $6$, $8$ và $6$, $9$, $12$, so sánh $\dfrac{12}{4}$ và $\dfrac{9}{6}$. **Vì sao?** Phải ghép cạnh nhỏ nhất với nhỏ nhất, lớn nhất với lớn nhất. **Sửa lại** $\dfrac64=\dfrac96=\dfrac{12}{8}=\dfrac32$.
+- **Chỉ có một cặp góc bằng nhau mà kết luận đồng dạng.** **Dòng sai** hai tam giác cùng có một góc $40^\circ$ nên đồng dạng. **Vì sao?** g.g cần hai cặp góc. **Sửa lại** Kiểm tra thêm một cặp góc nữa (hoặc tính nhờ tổng ba góc bằng $180^\circ$).
 :::
 
 **Kết nối.** Bài này dựa vào định nghĩa tam giác đồng dạng và định lí về đường thẳng song song ở bài [hai tam giác đồng dạng](lesson:similar-triangles), cùng các trường hợp bằng nhau của tam giác. Bài tiếp theo, [định lí Pythagore và ứng dụng](lesson:pythagoras-theorem), có thể được chứng minh rất gọn bằng tam giác đồng dạng, như bạn sẽ thấy ở bài thử thách.
@@ -161,7 +161,7 @@ Vậy ao rộng $48$ m.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Cạnh dài nhất của tam giác có độ dài bao nhiêu?
 
 :::exercise
 Cho $\triangle ABC$ có các cạnh $5$, $12$, $13$ và $\triangle DEF$ có các cạnh $10$, $24$, $26$. Hai tam giác có đồng dạng không? Nêu tỉ số.

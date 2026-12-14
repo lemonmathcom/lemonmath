@@ -105,9 +105,9 @@ $$27\div0.09=300\ (\text{tiles}).$$
 :::
 
 :::warning Mistakes to watch out for
-- **Forgetting to divide by $2$.** Wrong: a triangle with base $12$ cm and height $7$ cm has $S=12\times7=84\ \text{cm}^2$. Why it is wrong: that is the area of a rectangle. Right: $12\times7\div2=42\ \text{cm}^2$.
-- **Mixing up radius and diameter.** Wrong: a circle with diameter $10$ cm has $S=10\times10\times3.14=314\ \text{cm}^2$. Why it is wrong: the formula uses the radius. Right: $r=5$ cm, $S=5\times5\times3.14=78.5\ \text{cm}^2$.
-- **Changing units of area like units of length.** Wrong: $1\ \text{m}^2=100\ \text{cm}^2$. Why it is wrong: $1\ \text{m}=100$ cm, so $1\ \text{m}^2=100\times100\ \text{cm}^2$. Right: $1\ \text{m}^2=10\,000\ \text{cm}^2$.
+- **Forgetting to divide by $2$.** **Incorrect** a triangle with base $12$ cm and height $7$ cm has $S=12\times7=84\ \text{cm}^2$. **Why?** That is the area of a rectangle. **Correction** $12\times7\div2=42\ \text{cm}^2$.
+- **Mixing up radius and diameter.** **Incorrect** a circle with diameter $10$ cm has $S=10\times10\times3.14=314\ \text{cm}^2$. **Why?** The formula uses the radius. **Correction** $r=5$ cm, $S=5\times5\times3.14=78.5\ \text{cm}^2$.
+- **Changing units of area like units of length.** **Incorrect** $1\ \text{m}^2=100\ \text{cm}^2$. **Why?** $1\ \text{m}=100$ cm, so $1\ \text{m}^2=100\times100\ \text{cm}^2$. **Correction** $1\ \text{m}^2=10\,000\ \text{cm}^2$.
 :::
 
 ## Key terms
@@ -134,7 +134,7 @@ $$27\div0.09=300\ (\text{tiles}).$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Are the length and width in the same unit?
 
 :::exercise
 A rectangle is $15$ m long and $8$ m wide. Find its perimeter and area.

@@ -3,6 +3,12 @@ title: Máy tính phân số có lời giải từng bước
 description: Cộng, trừ, nhân, chia, rút gọn, quy đồng mẫu số, so sánh phân số, đổi hỗn số và số thập phân, kèm lời giải từng bước như sách giáo khoa và hình minh hoạ.
 ---
 
+## Thử một ví dụ
+
+Số nào lớn hơn, 2 1/3 hay 3/4? Em thử đoán trước khi nhập. Một số đã lớn hơn 2, số kia còn chưa tới 1.
+
+Chọn **So sánh**. Gõ `2 1/3` vào ô thứ nhất, nhớ để một dấu cách sau số 2. Gõ `3/4` vào ô thứ hai. Kết quả hiện ngay khi em gõ. Nếu thấy khác dự đoán, xem lại dấu cách trước khi đọc lời giải.
+
 ## Cách dùng
 
 1. Chọn việc cần làm ở hàng nút trên cùng: **Tính**, **Rút gọn**, **Quy đồng**, **So sánh**, **Hỗn số** hoặc **Thập phân**.
@@ -13,7 +19,7 @@ Cách gõ: `3/4` là ba phần tư, `-3/4` là phân số âm, `2 1/3` (có dấ
 
 ## Máy tính giải như thế nào?
 
-Lời giải đi đúng các bước thầy cô dạy trên lớp, để bạn đối chiếu với bài làm của mình:
+Lời giải đi đúng các bước thầy cô dạy trên lớp, để bạn đối chiếu với bài làm của mình.
 
 - **Cộng, trừ:** hai phân số cùng mẫu thì cộng (trừ) tử số. Khác mẫu thì quy đồng mẫu số trước, với mẫu số chung nhỏ nhất là BCNN của các mẫu, rồi mới cộng (trừ) tử số. Xem lại bài [cộng, trừ phân số](lesson:g6-add-subtract-fractions).
 - **Nhân, chia:** nhân tử với tử, mẫu với mẫu. Chia cho một phân số là nhân với phân số đảo ngược của nó. Xem bài [nhân, chia phân số](lesson:g6-multiply-divide-fractions).

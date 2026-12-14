@@ -125,7 +125,7 @@ So the radius of the arch is $50$ cm.
 :::
 
 :::warning Common mistakes
-- **Adding two adjacent angles.** Wrong: "$\angle A+\angle B=180^\circ$, so $ABCD$ is cyclic". Many students slip here. Why it is wrong: the theorem is about **opposite** angles. Right: look at $\angle A+\angle C$ or $\angle B+\angle D$.
+- **Adding two adjacent angles.** **Incorrect** "$\angle A+\angle B=180^\circ$, so $ABCD$ is cyclic". Many students slip here. **Why?** The theorem is about **opposite** angles. **Correction** Look at $\angle A+\angle C$ or $\angle B+\angle D$.
 - **Thinking opposite angles are equal.** Wrong: "$ABCD$ is cyclic and $\angle A=70^\circ$, so $\angle C=70^\circ$". Opposite angles are supplementary, not equal. Right: $\angle C=110^\circ$.
 - **Thinking every trapezium is cyclic.** Not so: only an **isosceles** trapezium is.
 :::
@@ -155,6 +155,8 @@ Back to the opening question: the trapezium window can have a round arch because
 ## Practice
 
 Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.
+
+**A question to start with.** Which angle is opposite the known angle in the cyclic quadrilateral?
 
 :::exercise
 The quadrilateral $ABCD$ is cyclic with $\angle A=80^\circ$ and $\angle B=95^\circ$. Find $\angle C$ and $\angle D$.

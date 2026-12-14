@@ -125,9 +125,9 @@ So more than $7$ books were borrowed on Tuesday, Wednesday and Thursday.
 :::
 
 :::warning Mistakes to watch out for
-- **Reading the wrong bar.** Wrong: looking at the Wednesday bar but reading the Tuesday number. Why it is wrong: each bar belongs to exactly one day. Right: read the number on top of the bar for the day you need.
-- **Adding instead of subtracting to compare.** Wrong: Thursday has $12+6=18$ more than Monday. Why it is wrong: "how many more" is the difference of two numbers. Right: $12-6=6$.
-- **Missing a bar when finding a total.** Wrong: $6+10+8+12=36$. Why it is wrong: the Friday bar was left out. Right: $6+10+8+12+4=40$.
+- **Reading the wrong bar.** **Incorrect** looking at the Wednesday bar but reading the Tuesday number. **Why?** Each bar belongs to exactly one day. **Correction** Read the number on top of the bar for the day you need.
+- **Adding instead of subtracting to compare.** **Incorrect** Thursday has $12+6=18$ more than Monday. **Why?** "how many more" is the difference of two numbers. **Correction** $12-6=6$.
+- **Missing a bar when finding a total.** **Incorrect** $6+10+8+12=36$. **Why?** The Friday bar was left out. **Correction** $6+10+8+12+4=40$.
 Most of these slips come from rushing. Read slowly, and count the bars once more.
 :::
 
@@ -155,6 +155,8 @@ So the tallest bar is the day with the most books, and the shortest bar is the d
 ## Practice
 
 The exercises below use the chart in the lesson (books borrowed: Mon $6$, Tue $10$, Wed $8$, Thu $12$, Fri $4$) or describe a chart in words. Take your time: try each one yourself first, then open the solution to check.
+
+**A question to start with.** Which day has the shortest bar?
 
 :::exercise
 On which day were the fewest books borrowed, and how many?

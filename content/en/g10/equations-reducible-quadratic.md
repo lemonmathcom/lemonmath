@@ -139,8 +139,8 @@ So the foot of the ladder is $6$ m from the wall and the top is at height $h=8$ 
 
 :::warning Common mistakes
 - **Not checking.** This is the most common mistake in this lesson. Wrong: "$\sqrt{x+6}=x\Rightarrow x^2-x-6=0$, so $S=\{-2, 3\}$". Why it is wrong: squaring can add solutions; $x=-2$ gives $\sqrt4=2\neq-2$. Right: $S=\{3\}$.
-- **Squaring a binomial wrongly.** Wrong: $(x-1)^2=x^2-1$. Why it is wrong: the term $-2x$ is missing. Right: $(x-1)^2=x^2-2x+1$.
-- **Forgetting the condition on the right-hand side.** Wrong: checking only $2x+1\ge 0$ and accepting $x=0$ for $\sqrt{2x+1}=x-1$. Why it is wrong: the left side is non-negative, so the right side must be too, but $0-1<0$. Right: require $x-1\ge 0$ and keep only $x=4$.
+- **Squaring a binomial wrongly.** **Incorrect** $(x-1)^2=x^2-1$. **Why?** The term $-2x$ is missing. **Correction** $(x-1)^2=x^2-2x+1$.
+- **Forgetting the condition on the right-hand side.** **Incorrect** checking only $2x+1\ge 0$ and accepting $x=0$ for $\sqrt{2x+1}=x-1$. **Why?** The left side is non-negative, so the right side must be too, but $0-1<0$. **Correction** Require $x-1\ge 0$ and keep only $x=4$.
 :::
 
 ## Key terms
@@ -168,7 +168,7 @@ In the ladder problem, squaring gave two values, $6$ and $-8$, but only $d=6$ is
 
 ## Practice
 
-Each exercise comes with the ideas you need and a few steps to get going. Have a go on your own first, and do not worry about mistakes; comparing with the solution afterwards shows you how much you have understood.
+**A question to start with.** What condition must both radicands satisfy?
 
 :::exercise
 Solve $\sqrt{x+5}=\sqrt{3x-1}$.

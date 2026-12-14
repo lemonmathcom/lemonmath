@@ -114,7 +114,7 @@ Một đề thi có hai loại thời gian: thời gian **giải bài** và th�
 
 ## Lập kế hoạch ôn tập
 
-Ôn tập hiệu quả là biết **ôn cái gì, bao nhiêu giờ**. Ta chia quỹ thời gian thành hai phần: ôn từng chuyên đề và làm đề thi thử. Rồi chia giờ ôn chuyên đề theo tỉ lệ điểm của từng nhóm.
+Ôn tập hiệu quả là biết **ôn cái gì, bao nhiêu giờ**. Ta chia quỹ thời gian thành hai phần gồm ôn từng chuyên đề và làm đề thi thử. Rồi chia giờ ôn chuyên đề theo tỉ lệ điểm của từng nhóm.
 
 :::example Kế hoạch ôn tập của Minh
 Minh còn $10$ tuần, mỗi tuần $6$ giờ. Bạn ấy dành $25\%$ tổng số giờ cho làm đề thi thử. Số giờ còn lại ôn bốn nhóm chuyên đề ứng với bài 1, 2, 3, 4 của đề giả định, chia theo tỉ lệ điểm của các bài ($2:2:2:3$). Hỏi mỗi nhóm được bao nhiêu giờ?
@@ -149,10 +149,10 @@ Vậy a) phương trình có nghiệm $x=2$ và $x=\dfrac12$; b) hệ phương t
 :::
 
 :::warning Lỗi hay gặp khi ôn thi
-- **Ôn đều mọi nội dung rồi hết giờ.** Sai: dành ngang nhau cho các chuyên đề, kể cả chuyên đề chỉ chiếm ít điểm. Vì sao sai: thời gian có hạn, trong khi các bài đầu và hình học chiếm phần lớn điểm. Đúng: chia giờ theo tỉ lệ điểm, như $2:2:2:3$ ở trên.
-- **Sa vào câu khó nhất.** Sai: dành $30$ phút cho bài 5 ($1$ điểm) trong khi bài 1 chưa kiểm tra lại. Vì sao sai: một điểm ở câu khó tốn thời gian hơn nhiều so với một điểm ở câu cơ bản. Đúng: làm chắc các ý đầu của từng bài, rồi mới quay lại câu khó.
-- **Bỏ qua điều kiện hoặc bước kết luận.** Sai: giải phương trình xong, chỉ ghi nghiệm mà không kiểm tra điều kiện của đề (ví dụ $x\geq0$, $x\neq1$) và không viết "Vậy …". Vì sao sai: bài thi có thể bị trừ điểm vì thiếu điều kiện, nghiệm không thoả mãn, hoặc không kết luận. Đúng: ghi điều kiện, đối chiếu nghiệm và kết luận.
-- **Làm đề thi thử mà không xem lại lỗi.** Sai: chỉ ghi điểm rồi chuyển sang đề mới. Vì sao sai: lỗi lặp lại ở đề sau. Đúng: ghi lại từng lỗi mất điểm (tính nhầm, thiếu điều kiện, không biết làm, vẽ hình sai) và ôn đúng chỗ đó.
+- **Ôn đều mọi nội dung rồi hết giờ.** **Dòng sai** dành ngang nhau cho các chuyên đề, kể cả chuyên đề chỉ chiếm ít điểm. **Vì sao?** Thời gian có hạn, trong khi các bài đầu và hình học chiếm phần lớn điểm. **Sửa lại** Chia giờ theo tỉ lệ điểm, như $2:2:2:3$ ở trên.
+- **Sa vào câu khó nhất.** **Dòng sai** dành $30$ phút cho bài 5 ($1$ điểm) trong khi bài 1 chưa kiểm tra lại. **Vì sao?** Một điểm ở câu khó tốn thời gian hơn nhiều so với một điểm ở câu cơ bản. **Sửa lại** Làm chắc các ý đầu của từng bài, rồi mới quay lại câu khó.
+- **Bỏ qua điều kiện hoặc bước kết luận.** **Dòng sai** giải phương trình xong, chỉ ghi nghiệm mà không kiểm tra điều kiện của đề (ví dụ $x\geq0$, $x\neq1$) và không viết "Vậy …". **Vì sao?** Bài thi có thể bị trừ điểm vì thiếu điều kiện, nghiệm không thoả mãn, hoặc không kết luận. **Sửa lại** Ghi điều kiện, đối chiếu nghiệm và kết luận.
+- **Làm đề thi thử mà không xem lại lỗi.** **Dòng sai** chỉ ghi điểm rồi chuyển sang đề mới. **Vì sao?** Lỗi lặp lại ở đề sau. **Sửa lại** Ghi lại từng lỗi mất điểm (tính nhầm, thiếu điều kiện, không biết làm, vẽ hình sai) và ôn đúng chỗ đó.
 :::
 
 **Kết nối.** Bài này dùng tỉ lệ, phần trăm và các phép tính số thập phân của các lớp trước, cùng ví dụ về phương trình bậc hai và hệ phương trình. Các bài ôn tiếp theo sẽ đi vào từng chuyên đề: biểu thức chứa căn, phương trình bậc hai và Viète, bài toán thực tế, parabol và đường thẳng, đường tròn, hệ thức lượng trong tam giác vuông, thống kê và xác suất, rồi ba đề thi thử.
@@ -182,7 +182,7 @@ Vậy a) phương trình có nghiệm $x=2$ và $x=\dfrac12$; b) hệ phương t
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý bước đầu. Hãy tự làm trước rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Từ nào trong yêu cầu cho biết dạng toán cần giải?
 
 :::exercise
 Mỗi đề bài sau thuộc nhóm chuyên đề nào (biểu thức chứa căn; phương trình bậc hai, Viète; bài toán thực tế; hàm số và đồ thị; hình học; thống kê và xác suất)?

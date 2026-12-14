@@ -190,10 +190,10 @@ Vì hàm nghịch biến nên $C(t)<10$ khi $t>8{,}53$. Số giờ nguyên nhỏ
 :::
 
 :::warning Những sai lầm thường gặp
-- **Nhầm chiều biến thiên.** Sai: $y=\left(\dfrac12\right)^x$ đồng biến vì $\dfrac12>0$. Lí do sai: chiều biến thiên phụ thuộc cơ số lớn hay nhỏ hơn $1$, không phải dấu của cơ số. Đúng: cơ số $\dfrac12<1$ nên hàm số nghịch biến.
-- **Quên đảo chiều bất đẳng thức.** Sai: $\log_{1/2}3<\log_{1/2}5$ vì $3<5$. Lí do sai: hàm $\log_{1/2}x$ nghịch biến. Đúng: $\log_{1/2}3>\log_{1/2}5$.
-- **Nhầm tiệm cận.** Sai: đồ thị $y=\log_2x$ có tiệm cận ngang $y=0$. Lí do sai: tiệm cận $y=0$ là của hàm mũ; hàm lôgarit tiến ra vô cực chứ không tiến sát $0$ ở vô cực. Đúng: đồ thị $y=\log_2x$ có tiệm cận đứng $x=0$.
-- **Tập xác định của lôgarit.** Sai: $y=\log_2(x-3)$ xác định với $x\ge3$. Lí do sai: đối số phải dương, mà $\log_20$ không có nghĩa. Đúng: tập xác định là $(3; +\infty)$.
+- **Nhầm chiều biến thiên.** **Dòng sai** $y=\left(\dfrac12\right)^x$ đồng biến vì $\dfrac12>0$. **Vì sao?** Chiều biến thiên phụ thuộc cơ số lớn hay nhỏ hơn $1$, không phải dấu của cơ số. **Sửa lại** Cơ số $\dfrac12<1$ nên hàm số nghịch biến.
+- **Quên đảo chiều bất đẳng thức.** **Dòng sai** $\log_{1/2}3<\log_{1/2}5$ vì $3<5$. **Vì sao?** Hàm $\log_{1/2}x$ nghịch biến. **Sửa lại** $\log_{1/2}3>\log_{1/2}5$.
+- **Nhầm tiệm cận.** **Dòng sai** đồ thị $y=\log_2x$ có tiệm cận ngang $y=0$. **Vì sao?** Tiệm cận $y=0$ là của hàm mũ; hàm lôgarit tiến ra vô cực chứ không tiến sát $0$ ở vô cực. **Sửa lại** Đồ thị $y=\log_2x$ có tiệm cận đứng $x=0$.
+- **Tập xác định của lôgarit.** **Dòng sai** $y=\log_2(x-3)$ xác định với $x\ge3$. **Vì sao?** Đối số phải dương, mà $\log_20$ không có nghĩa. **Sửa lại** Tập xác định là $(3; +\infty)$.
 :::
 
 **Kết nối.** Hai hàm số này dựa trên [luỹ thừa với số mũ thực](lesson:real-exponents) và [lôgarit](lesson:logarithms): hàm số lôgarit là hàm ngược của hàm số mũ. Tính liên tục từ bài [hàm số liên tục](lesson:continuity) cho phép dùng đồ thị liền nét của chúng để xác định nghiệm. Bài [phương trình, bất phương trình mũ và lôgarit](lesson:exp-log-equations) sẽ giải những phương trình mà ta mới chỉ gặp ở dạng $0{,}85^t=\dfrac14$. Trong thực tế, hàm mũ mô tả sự tăng trưởng và suy giảm đều theo tỉ lệ, còn hàm lôgarit cho biết cần bao lâu để đạt một mức nào đó.
@@ -223,7 +223,7 @@ Vì hàm nghịch biến nên $C(t)<10$ khi $t>8{,}53$. Số giờ nguyên nhỏ
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Biểu thức nào phải dương để lôgarit có nghĩa?
 
 :::exercise
 Tìm tập xác định của các hàm số:

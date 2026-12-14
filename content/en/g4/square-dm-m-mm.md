@@ -111,8 +111,8 @@ So the tabletop has an area of $72\ \text{dm}^2$, which is $7\,200\ \text{cm}^2$
 
 :::warning Mistakes to watch out for
 - **Thinking $1\ \text{dm}^2=10\ \text{cm}^2$.** Many pupils slip here. Wrong: $3\ \text{dm}^2=30\ \text{cm}^2$. Why it is wrong: $10$ is only the number of centimetres in one side, but the area is $10\times10$ times as big. Right: $3\ \text{dm}^2=300\ \text{cm}^2$.
-- **Forgetting the $0$ in the middle.** Wrong: $4\ \text{dm}^2\ 5\ \text{cm}^2=45\ \text{cm}^2$. Why it is wrong: $4\ \text{dm}^2=400\ \text{cm}^2$, and $400+5=405$, so the $0$ in the middle must stay. Right: $405\ \text{cm}^2$.
-- **Multiplying when you should divide.** Wrong: $500\ \text{dm}^2=50\,000\ \text{m}^2$. Why it is wrong: $\text{m}^2$ is the larger unit, so the number must get smaller. Right: $500\ \text{dm}^2=5\ \text{m}^2$. Before you calculate, ask yourself: is the new unit bigger or smaller?
+- **Forgetting the $0$ in the middle.** **Incorrect** $4\ \text{dm}^2\ 5\ \text{cm}^2=45\ \text{cm}^2$. **Why?** $4\ \text{dm}^2=400\ \text{cm}^2$, and $400+5=405$, so the $0$ in the middle must stay. **Correction** $405\ \text{cm}^2$.
+- **Multiplying when you should divide.** **Incorrect** $500\ \text{dm}^2=50\,000\ \text{m}^2$. **Why?** $\text{m}^2$ is the larger unit, so the number must get smaller. **Correction** $500\ \text{dm}^2=5\ \text{m}^2$. Before you calculate, ask yourself: is the new unit bigger or smaller?
 
 Don't worry if these slip in at first. A few practice questions will settle them.
 :::
@@ -144,7 +144,7 @@ Back to Lan's question: her card is a square with sides of $1\ \text{dm}$, and $
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution. Getting one wrong is fine, because a mistake usually shows you exactly what to remember.
+**A question to start with.** What factor relates the two neighbouring metric area units?
 
 :::exercise
 Write the missing number:

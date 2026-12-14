@@ -165,9 +165,9 @@ Find the century of these years: the year $938$ (the victory at Bạch Đằng),
 **Connection.** You use multiplication, division and division with a remainder from earlier lessons to convert units and to find centuries. In later lessons you will meet other units, such as units of area.
 
 :::warning Mistakes to watch out for
-- **Mixing up tạ and tonnes.** Wrong: $1$ tạ $=1\,000$ kg. Why it is wrong: tạ was mixed up with tonnes. Right: $1$ tạ $=100$ kg and $1$ tonne $=1\,000$ kg.
-- **Finding the wrong century for a round hundred year.** Wrong: the year $2000$ is in the 21st century. Why it is wrong: the 20th century is the years from $1901$ to $2000$, so the year $2000$ is the last year of the 20th century. Right: the year $2000$ is in the 20th century.
-- **Mixing up the number of seconds in a minute.** Wrong: $1$ minute $=100$ seconds. Why it is wrong: $100$ is a familiar number and it was used by mistake. Right: $1$ minute $=60$ seconds.
+- **Mixing up tạ and tonnes.** **Incorrect** $1$ tạ $=1\,000$ kg. **Why?** Tạ was mixed up with tonnes. **Correction** $1$ tạ $=100$ kg and $1$ tonne $=1\,000$ kg.
+- **Finding the wrong century for a round hundred year.** **Incorrect** the year $2000$ is in the 21st century. **Why?** The 20th century is the years from $1901$ to $2000$, so the year $2000$ is the last year of the 20th century. **Correction** The year $2000$ is in the 20th century.
+- **Mixing up the number of seconds in a minute.** **Incorrect** $1$ minute $=100$ seconds. **Why?** $100$ is a familiar number and it was used by mistake. **Correction** $1$ minute $=60$ seconds.
 :::
 
 ## Key terms
@@ -194,7 +194,7 @@ Find the century of these years: the year $938$ (the victory at Bạch Đằng),
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many kilograms make one tạ?
 
 :::exercise
 Change: $7$ tạ $=\ ?$ kg and $6\,000$ kg $=\ ?$ tonnes.

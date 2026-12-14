@@ -101,8 +101,8 @@ To make picking a blue marble certain, the box must hold only blue marbles. So A
 :::
 
 :::warning Mistakes to watch out for
-- **Mixing up "possible" and "certain".** Wrong: a box has $3$ red marbles and $2$ blue marbles, so "you are certain to pick a red one". Why it is wrong: you could still pick a blue one. Right: picking a red marble is possible.
-- **Forgetting to look at all the marbles in the box.** Wrong: a box has $3$ red marbles and $2$ blue marbles, and you say "picking a blue marble is impossible". Why it is wrong: the box holds blue marbles. Right: picking a blue marble is possible.
+- **Mixing up "possible" and "certain".** **Incorrect** a box has $3$ red marbles and $2$ blue marbles, so "you are certain to pick a red one". **Why?** You could still pick a blue one. **Correction** Picking a red marble is possible.
+- **Forgetting to look at all the marbles in the box.** **Incorrect** a box has $3$ red marbles and $2$ blue marbles, and you say "picking a blue marble is impossible". **Why?** The box holds blue marbles. **Correction** Picking a blue marble is possible.
 - **Not using the three words you have learned.** Wrong: "Picking red: yes". Right: "Picking red: possible".
 :::
 
@@ -130,7 +130,7 @@ To make picking a blue marble certain, the box must hold only blue marbles. So A
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What colours of marbles are in the box?
 
 :::exercise
 A box holds $6$ blue marbles. You take out $1$ marble. Say whether each event is certain, possible or impossible: a) you pick a blue marble; b) you pick a red marble.

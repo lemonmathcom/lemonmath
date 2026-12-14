@@ -7,6 +7,8 @@ type: test
 
 Làm một đề trọn vẹn khác hẳn với làm từng bài lẻ: bạn phải giữ sức và giữ nhịp trong gần ba tiếng. Đề này theo cấu trúc AP Precalculus từ kì thi tháng 5/2027, nên bạn có dịp tập đúng nhịp đó trước ngày thi. Mọi câu hỏi đều do Lemonmath soạn. Đây không phải câu hỏi AP thật, nhưng bao quát Unit 1–3 theo đúng tỉ lệ và kiểu câu hỏi chính thức.
 
+Đánh dấu câu bạn phải đổi từ bảng số liệu sang công thức hoặc đồ thị. Khi chữa, chọn một giá trị trong bảng để kiểm tra lại cách chuyển của mình.
+
 ## Cách làm đề
 
 | | Section I, Part A | Section I, Part B | Section II, Part A | Section II, Part B |

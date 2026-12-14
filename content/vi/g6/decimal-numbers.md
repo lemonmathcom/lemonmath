@@ -206,10 +206,10 @@ Vậy lúc tối nhiệt độ trên đỉnh núi là $0{,}3^\circ\text{C}$.
 :::
 
 :::warning Những chỗ hay nhầm
-- **So sánh số thập phân âm như số dương.** Sai: $-3{,}4>-3{,}25$ "vì $3{,}4>3{,}25$". Vì sao sai: với số âm, số nào có phần số lớn hơn thì nhỏ hơn. Đúng: $-3{,}4<-3{,}25$.
-- **So sánh bằng cách đếm chữ số.** Sai: $3{,}25>3{,}4$ "vì $325>34$". Vì sao sai: phải so sánh từng hàng từ trái sang phải, bắt đầu từ phần nguyên. Đúng: ở hàng phần mười $2<4$, nên $3{,}25<3{,}4$.
-- **Quên dấu khi trừ.** Sai: $3{,}2-5{,}75=2{,}55$. Vì sao sai: số trừ lớn hơn số bị trừ nên hiệu phải âm. Đúng: $3{,}2-5{,}75=-2{,}55$.
-- **Đặt sai dấu phẩy khi chia.** Sai: $3{,}6:0{,}12=3$. Vì sao sai: phải dời dấu phẩy ở cả số bị chia và số chia cùng một số chữ số: $360:12$. Đúng: $3{,}6:0{,}12=30$.
+- **So sánh số thập phân âm như số dương.** **Dòng sai** $-3{,}4>-3{,}25$ "vì $3{,}4>3{,}25$". **Vì sao?** Với số âm, số nào có phần số lớn hơn thì nhỏ hơn. **Sửa lại** $-3{,}4<-3{,}25$.
+- **So sánh bằng cách đếm chữ số.** **Dòng sai** $3{,}25>3{,}4$ "vì $325>34$". **Vì sao?** Phải so sánh từng hàng từ trái sang phải, bắt đầu từ phần nguyên. **Sửa lại** ở hàng phần mười $2<4$, nên $3{,}25<3{,}4$.
+- **Quên dấu khi trừ.** **Dòng sai** $3{,}2-5{,}75=2{,}55$. **Vì sao?** Số trừ lớn hơn số bị trừ nên hiệu phải âm. **Sửa lại** $3{,}2-5{,}75=-2{,}55$.
+- **Đặt sai dấu phẩy khi chia.** **Dòng sai** $3{,}6:0{,}12=3$. **Vì sao?** Phải dời dấu phẩy ở cả số bị chia và số chia cùng một số chữ số: $360:12$. **Sửa lại** $3{,}6:0{,}12=30$.
 :::
 
 ## Thuật ngữ
@@ -237,7 +237,7 @@ Bạn học sinh bơi ở đầu bài đã nhanh hơn $34{,}75-33{,}9=0{,}85$ gi
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Mẫu của phân số đầu tiên cho biết điều gì về số chữ số thập phân?
 
 :::exercise
 Viết các số sau dưới dạng số thập phân: $\dfrac{-7}{10}$; $\dfrac{13}{100}$; $\dfrac{-2021}{1000}$; $\dfrac{3}{4}$.

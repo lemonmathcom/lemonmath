@@ -79,10 +79,10 @@ Giả sử cô Lan mua $4$ hộp bánh giá $25$ nghìn đồng một hộp và 
 :::
 
 :::warning Những lỗi bạn hay gặp
-- **Cộng trước nhân.** Sai: $12+3\times7=15\times7=105$. Vì sao sai: phép nhân phải được tính trước phép cộng. Đúng: $12+21=33$.
-- **Không tính từ trái sang phải.** Sai: $48-12+8=48-20=28$. Vì sao sai: cộng và trừ cùng cấp, tính theo thứ tự từ trái sang phải. Đúng: $36+8=44$.
-- **Làm sai với luỹ thừa.** Sai: $2\times3^2=6^2=36$. Vì sao sai: luỹ thừa chỉ áp dụng cho số $3$, tính trước. Đúng: $2\times9=18$.
-- **Bỏ qua dấu ngoặc.** Sai: $20-(6+4)=20-6+4=18$. Vì sao sai: phải tính trong ngoặc trước. Đúng: $20-10=10$.
+- **Cộng trước nhân.** **Dòng sai** $12+3\times7=15\times7=105$. **Vì sao?** Phép nhân phải được tính trước phép cộng. **Sửa lại** $12+21=33$.
+- **Không tính từ trái sang phải.** **Dòng sai** $48-12+8=48-20=28$. **Vì sao?** Cộng và trừ cùng cấp, tính theo thứ tự từ trái sang phải. **Sửa lại** $36+8=44$.
+- **Làm sai với luỹ thừa.** **Dòng sai** $2\times3^2=6^2=36$. **Vì sao?** Luỹ thừa chỉ áp dụng cho số $3$, tính trước. **Sửa lại** $2\times9=18$.
+- **Bỏ qua dấu ngoặc.** **Dòng sai** $20-(6+4)=20-6+4=18$. **Vì sao?** Phải tính trong ngoặc trước. **Sửa lại** $20-10=10$.
 :::
 
 ## Thuật ngữ
@@ -108,7 +108,7 @@ Giả sử cô Lan mua $4$ hộp bánh giá $25$ nghìn đồng một hộp và 
 
 ## Luyện tập
 
-Bạn hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi chỉ có cộng và trừ, em tính từ phía nào?
 
 :::exercise
 **Bài 1.** Tính: a) $60-25+15$; b) $72:8\times3$.

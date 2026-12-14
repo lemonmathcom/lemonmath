@@ -3,7 +3,7 @@ title: This week
 description: The topic Lemonmath is sharing this week, with a printable A4 self-study sheet and tips for helping your child. Updated every Monday.
 ---
 
-**Week of 14–20 December 2026: end-of-term revision.** Each week Lemonmath picks two lessons: one for parents to work through with a primary-school child and one for older students to revise on their own. Every Lemonmath video and post this week links back to these two lessons.
+**14–20 December 2026, end-of-term revision.** Helping a primary pupil? Start with the 7 times table. Older students working on their own can go straight to the second lesson. This week’s posts and videos link to both lessons.
 
 ## For parents: the 7 times table, grade 3
 

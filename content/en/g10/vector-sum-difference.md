@@ -266,6 +266,8 @@ Back to the opening question: you walked $700$ m, yet the library is only $500$ 
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; before adding, check whether the vectors are head to tail or share a starting point, so that you choose the right rule. Then open the solution and compare.
 
+**A question to start with.** Which vector ends where the next one starts?
+
 :::exercise
 Simplify: (a) $\overrightarrow{MN} + \overrightarrow{NP} + \overrightarrow{PQ}$; (b) $\overrightarrow{AB} - \overrightarrow{AC}$; (c) $\overrightarrow{AB} + \overrightarrow{BC} - \overrightarrow{AD}$.
 

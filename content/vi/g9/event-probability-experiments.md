@@ -117,7 +117,7 @@ Vậy xác suất khách trúng ít nhất một phần thưởng là $\dfrac{7}
 :::
 
 :::warning Những sai lầm thường gặp
-- **Dùng không gian mẫu không đồng khả năng.** Sai: khi tung hai đồng xu, $P(\text{1 mặt ngửa})=\dfrac13$. Lí do sai: các kết quả "số mặt ngửa" không đồng khả năng. Đúng: $\dfrac24=\dfrac12$.
+- **Dùng không gian mẫu không đồng khả năng.** **Dòng sai** khi tung hai đồng xu, $P(\text{1 mặt ngửa})=\dfrac13$. **Vì sao?** Các kết quả "số mặt ngửa" không đồng khả năng. **Sửa lại** $\dfrac24=\dfrac12$.
 - **Đếm trùng** (như Nam ở đầu bài). Sai: $P(\text{có ít nhất một mặt 6})=\dfrac{12}{36}$. Đúng: $(6; 6)$ chỉ đếm một lần, được $\dfrac{11}{36}$.
 :::
 
@@ -145,7 +145,7 @@ Quay lại câu hỏi đầu bài: Nam sai vì đã đếm hai lần cùng một
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và gợi ý từng bước. Bạn nên tự làm trước, vướng thì xem gợi ý, cuối cùng mới mở lời giải để đối chiếu. Làm sai một lần cũng không sao, vì chỗ sai thường giúp ta nhớ lâu nhất.
+**Gợi ý cho bài đầu.** Có bao nhiêu kết quả đồng khả năng khi gieo một lần?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Tính xác suất của các biến cố:

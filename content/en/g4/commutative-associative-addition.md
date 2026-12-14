@@ -126,9 +126,9 @@ Answer: $672$ kg of rice.
 **Connection.** These two properties help you calculate quickly and check results. In later lessons you will meet similar properties of multiplication.
 
 :::warning Mistakes to watch out for
-- **Using the commutative property for subtraction.** Wrong: $8-3=3-8$. Why it is wrong: subtraction is not commutative; $8-3=5$, but $3-8$ cannot be worked out with natural numbers. Right: only swap addends in an addition.
-- **Leaving out an addend when grouping.** Wrong: $38+47+62=(38+62)=100$. Why it is wrong: the addend $47$ was forgotten. Right: $38+47+62=(38+62)+47=147$.
-- **Getting a round sum wrong.** Wrong: $38+62=90$. Why it is wrong: $8+2=10$ was worked out in the ones, but the $1$ was not regrouped. Right: $38+62=100$.
+- **Using the commutative property for subtraction.** **Incorrect** $8-3=3-8$. **Why?** Subtraction is not commutative; $8-3=5$, but $3-8$ cannot be worked out with natural numbers. **Correction** Only swap addends in an addition.
+- **Leaving out an addend when grouping.** **Incorrect** $38+47+62=(38+62)=100$. **Why?** The addend $47$ was forgotten. **Correction** $38+47+62=(38+62)+47=147$.
+- **Getting a round sum wrong.** **Incorrect** $38+62=90$. **Why?** $8+2=10$ was worked out in the ones, but the $1$ was not regrouped. **Correction** $38+62=100$.
 :::
 
 ## Key terms
@@ -155,7 +155,7 @@ Answer: $672$ kg of rice.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which addends already appear on both sides?
 
 :::exercise
 Write the right number in the gap: $245+138=138+\ \ldots$

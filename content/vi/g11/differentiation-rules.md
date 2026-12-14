@@ -156,10 +156,10 @@ label: (0.2, 5.5) "s(t)"
 :::
 
 :::warning Những sai lầm thường gặp
-- **Đạo hàm của tích bằng tích các đạo hàm.** Sai: $(x\cdot x^2)'=1\cdot2x=2x$. Lí do sai: quy tắc tích có hai số hạng $u'v+uv'$. Đúng: $(x^3)'=3x^2$, và $1\cdot x^2+x\cdot2x=3x^2$.
-- **Quên dấu trừ và thứ tự của quy tắc thương.** Sai: $\left(\dfrac uv\right)'=\dfrac{uv'-u'v}{v^2}$. Lí do sai: đảo dấu cho ra kết quả ngược. Đúng: $\dfrac{u'v-uv'}{v^2}$; ví dụ $\left(\dfrac1x\right)'=\dfrac{0\cdot x-1\cdot1}{x^2}=-\dfrac1{x^2}$.
-- **Quên nhân với đạo hàm của hàm trong.** Sai: $\left(e^{2x}\right)'=e^{2x}$. Lí do sai: phải nhân thêm $(2x)'=2$ theo quy tắc hàm hợp. Đúng: $\left(e^{2x}\right)'=2e^{2x}$.
-- **Nhầm đạo hàm của hàm mũ với luỹ thừa.** Sai: $\left(2^x\right)'=x\cdot2^{x-1}$. Lí do sai: $2^x$ có cơ số cố định, số mũ thay đổi, không phải luỹ thừa của $x$. Đúng: $\left(2^x\right)'=2^x\ln2$.
+- **Đạo hàm của tích bằng tích các đạo hàm.** **Dòng sai** $(x\cdot x^2)'=1\cdot2x=2x$. **Vì sao?** Quy tắc tích có hai số hạng $u'v+uv'$. **Sửa lại** $(x^3)'=3x^2$, và $1\cdot x^2+x\cdot2x=3x^2$.
+- **Quên dấu trừ và thứ tự của quy tắc thương.** **Dòng sai** $\left(\dfrac uv\right)'=\dfrac{uv'-u'v}{v^2}$. **Vì sao?** Đảo dấu cho ra kết quả ngược. **Sửa lại** $\dfrac{u'v-uv'}{v^2}$; ví dụ $\left(\dfrac1x\right)'=\dfrac{0\cdot x-1\cdot1}{x^2}=-\dfrac1{x^2}$.
+- **Quên nhân với đạo hàm của hàm trong.** **Dòng sai** $\left(e^{2x}\right)'=e^{2x}$. **Vì sao?** Phải nhân thêm $(2x)'=2$ theo quy tắc hàm hợp. **Sửa lại** $\left(e^{2x}\right)'=2e^{2x}$.
+- **Nhầm đạo hàm của hàm mũ với luỹ thừa.** **Dòng sai** $\left(2^x\right)'=x\cdot2^{x-1}$. **Vì sao?** $2^x$ có cơ số cố định, số mũ thay đổi, không phải luỹ thừa của $x$. **Sửa lại** $\left(2^x\right)'=2^x\ln2$.
 :::
 
 Đến lượt bạn. Gõ đáp án vào ô rồi bấm **Kiểm tra**. Trang chấm theo giá trị, nên mọi cách viết bằng nhau đều được tính là đúng; bấm **Bàn phím toán** nếu muốn gõ phân số, luỹ thừa như viết trên giấy.
@@ -217,7 +217,7 @@ $$y'=\frac{1\cdot(x-1)-(x+2)\cdot1}{(x-1)^2}=\frac{x-1-x-2}{(x-1)^2}=\frac{-3}{(
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi lấy đạo hàm một lũy thừa, số mũ thay đổi thế nào?
 
 :::exercise
 Tính đạo hàm:

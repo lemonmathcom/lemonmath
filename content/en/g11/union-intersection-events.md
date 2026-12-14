@@ -119,10 +119,10 @@ So $P(A\cup B)=\dfrac78$ and the events are not independent.
 :::
 
 :::warning Common mistakes
-- **Union means both.** Wrong: $A\cup B$ occurs when $A$ and $B$ both occur. Why it is wrong: that is the intersection. Right: $A\cup B$ occurs when at least one of them occurs.
-- **Adding the numbers of outcomes directly for a union.** Wrong: $n(A\cup B)=n(A)+n(B)$ in the heart-or-king example. Why it is wrong: the king of hearts is counted twice. Right: $n(A\cup B)=n(A)+n(B)-n(A\cap B)=13+4-1=16$.
-- **Mutually exclusive means independent.** Wrong: $A$, $B$ are mutually exclusive, so they are independent. Why it is wrong: mutually exclusive gives $P(AB)=0$, while independence needs $P(AB)=P(A)P(B)$; these agree only when a probability is $0$. Right: two events with positive probability that are mutually exclusive are not independent.
-- **Independent means they cannot occur together.** Wrong: $A$, $B$ are independent, so $A\cap B=\varnothing$. Why it is wrong: independent events can still occur together. Right: $P(AB)=P(A)\,P(B)>0$ when both probabilities are positive.
+- **Union means both.** **Incorrect** $A\cup B$ occurs when $A$ and $B$ both occur. **Why?** That is the intersection. **Correction** $A\cup B$ occurs when at least one of them occurs.
+- **Adding the numbers of outcomes directly for a union.** **Incorrect** $n(A\cup B)=n(A)+n(B)$ in the heart-or-king example. **Why?** The king of hearts is counted twice. **Correction** $n(A\cup B)=n(A)+n(B)-n(A\cap B)=13+4-1=16$.
+- **Mutually exclusive means independent.** **Incorrect** $A$, $B$ are mutually exclusive, so they are independent. **Why?** Mutually exclusive gives $P(AB)=0$, while independence needs $P(AB)=P(A)P(B)$; these agree only when a probability is $0$. **Correction** Two events with positive probability that are mutually exclusive are not independent.
+- **Independent means they cannot occur together.** **Incorrect** $A$, $B$ are independent, so $A\cap B=\varnothing$. **Why?** Independent events can still occur together. **Correction** $P(AB)=P(A)\,P(B)>0$ when both probabilities are positive.
 :::
 
 **Connections.** This lesson uses the classical definition of probability and counting outcomes from earlier lessons. The lesson on [the addition rule](lesson:addition-rule) will turn the count $n(A\cup B)=n(A)+n(B)-n(A\cap B)$ into the formula $P(A\cup B)=P(A)+P(B)-P(AB)$. In practice, surveys, quality control and risk forecasts all need us to tell unions, intersections and independence apart.
@@ -152,7 +152,7 @@ So $P(A\cup B)=\dfrac78$ and the events are not independent.
 
 ## Practice
 
-Each exercise has the knowledge needed and hints on the steps. Try it yourself first, then open the solution.
+**A question to start with.** Which die scores are multiples of three?
 
 :::exercise
 Roll a fair die. Let $A$ be "the number is divisible by $3$" and $B$ be "the number is odd". Describe $A\cup B$ and $A\cap B$ and find their probabilities.

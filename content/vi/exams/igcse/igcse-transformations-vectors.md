@@ -128,6 +128,8 @@ Vậy $\overrightarrow{OM}=\tfrac12(\mathbf{a}+\mathbf{b})$ và $\overrightarrow
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Thành phần nào của vectơ làm thay đổi hoành độ?
+
 :::exercise
 Tịnh tiến điểm $(-1;\ 4)$ theo véc-tơ $\begin{pmatrix}3\\-2\end{pmatrix}$. Tìm ảnh.
 

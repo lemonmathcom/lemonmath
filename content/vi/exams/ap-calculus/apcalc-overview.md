@@ -14,6 +14,8 @@ type: guide
 
 Bạn đã gặp giới hạn, đạo hàm và tích phân trong chương trình lớp 11 và 12, nên nội dung của AP Calculus không xa lạ. Vậy kì thi này còn đòi thêm điều gì? Câu trả lời nằm ở chữ **lập luận** (justification): AP muốn thấy bạn giải thích suy luận bằng lời và bằng định lí, chứ không chỉ tính ra một con số. Đổi lại, một điểm tốt ở kì thi Advanced Placement phổ biến này có thể được nhiều trường đại học ở Mỹ và các nước khác công nhận tín chỉ hoặc xếp lớp, và cho hội đồng tuyển sinh thấy bạn theo được Toán bậc đại học. Ta sẽ xem đề được chia thế nào, AB khác BC ở đâu, rồi lập kế hoạch ôn.
 
+Chọn một bài đạo hàm đã làm ở trường. Bên cạnh kết quả, thêm một câu giải thích dấu của đạo hàm cho biết gì về hàm số. Đối chiếu cách trình bày ấy với yêu cầu của từng phần bên dưới.
+
 ## AB hay BC?
 
 | | Calculus AB | Calculus BC |

@@ -156,11 +156,11 @@ Vậy xe cách chân toà nhà khoảng $85{,}8$ m.
 :::
 
 :::warning Lỗi hay gặp
-- **Nhầm cạnh đối với cạnh kề.** Sai: viết $\sin B=\dfrac{AB}{BC}$ trong tam giác vuông tại $A$. Vì sao sai: cạnh đối của góc $B$ là $AC$, không phải $AB$. Đúng: $\sin B=\dfrac{AC}{BC}$ và $\cos B=\dfrac{AB}{BC}$.
-- **Quên máy tính ở chế độ độ.** Sai: tính $\tan35^\circ$ khi máy đang ở chế độ radian. Vì sao sai: khi đó kết quả sai hoàn toàn. Đúng: kiểm tra máy ở chế độ độ (DEG); thử $\tan45^\circ=1$.
-- **Quên chiều cao của mắt hoặc của dụng cụ đo.** Sai: chỉ tính $12\tan35^\circ\approx8{,}4$ m rồi kết luận cây cao $8{,}4$ m. Vì sao sai: góc nâng đo từ mắt, không phải từ mặt đất. Đúng: cộng thêm $1{,}6$ m, được $10{,}0$ m.
-- **Dùng sai hệ thức lượng.** Sai: $AH^2=BH\cdot BC$. Vì sao sai: $BH\cdot BC$ bằng $AB^2$. Đúng: $AH^2=BH\cdot CH$ và $AB^2=BH\cdot BC$.
-- **Làm tròn sớm.** Sai: làm tròn $\tan35^\circ$ thành $0{,}7$ rồi mới nhân. Vì sao sai: sai số tăng lên khi nhân với các số lớn. Đúng: giữ nhiều chữ số và chỉ làm tròn ở kết quả cuối.
+- **Nhầm cạnh đối với cạnh kề.** **Dòng sai** viết $\sin B=\dfrac{AB}{BC}$ trong tam giác vuông tại $A$. **Vì sao?** Cạnh đối của góc $B$ là $AC$, không phải $AB$. **Sửa lại** $\sin B=\dfrac{AC}{BC}$ và $\cos B=\dfrac{AB}{BC}$.
+- **Quên máy tính ở chế độ độ.** **Dòng sai** tính $\tan35^\circ$ khi máy đang ở chế độ radian. **Vì sao?** Khi đó kết quả sai hoàn toàn. **Sửa lại** Kiểm tra máy ở chế độ độ (DEG); thử $\tan45^\circ=1$.
+- **Quên chiều cao của mắt hoặc của dụng cụ đo.** **Dòng sai** chỉ tính $12\tan35^\circ\approx8{,}4$ m rồi kết luận cây cao $8{,}4$ m. **Vì sao?** Góc nâng đo từ mắt, không phải từ mặt đất. **Sửa lại** Cộng thêm $1{,}6$ m, được $10{,}0$ m.
+- **Dùng sai hệ thức lượng.** **Dòng sai** $AH^2=BH\cdot BC$. **Vì sao?** $BH\cdot BC$ bằng $AB^2$. **Sửa lại** $AH^2=BH\cdot CH$ và $AB^2=BH\cdot BC$.
+- **Làm tròn sớm.** **Dòng sai** làm tròn $\tan35^\circ$ thành $0{,}7$ rồi mới nhân. **Vì sao?** Sai số tăng lên khi nhân với các số lớn. **Sửa lại** Giữ nhiều chữ số và chỉ làm tròn ở kết quả cuối.
 :::
 
 **Kết nối.** Bài này dùng định lí Pythagore, tam giác đồng dạng, diện tích tam giác và tỉ số lượng giác. Các hệ thức lượng cũng là công cụ cho hình học đường tròn ở chuyên đề trước, và tỉ số lượng giác sẽ được mở rộng sang các góc bất kì ở lớp 10 và lớp 11.
@@ -190,7 +190,7 @@ Vậy xe cách chân toà nhà khoảng $85{,}8$ m.
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần dùng và gợi ý bước đầu. Hãy tự làm trước rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Cạnh nào đối diện đỉnh góc vuông?
 
 :::exercise
 Tam giác $ABC$ vuông tại $A$ có $AB=5$ và $AC=12$. Tính $\sin B$, $\cos B$, $\tan B$, $\cot B$.

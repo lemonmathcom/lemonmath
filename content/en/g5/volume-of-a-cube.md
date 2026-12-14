@@ -11,7 +11,7 @@ minutes: 15
 - Solve word problems about the volume of a cube.
 :::
 
-A cube-shaped fish tank has an edge of $4\ \text{dm}$. What is the greatest number of litres of water it can hold?
+A cube-shaped fish tank has a $4\ \text{dm}$ edge. What is the maximum number of litres of water it can hold?
 
 You already know how to find the volume of a cuboid. This lesson gives you a short way to do it just for cubes.
 
@@ -131,9 +131,9 @@ $$216\div8=27\ (\text{cubes}).$$
 :::
 
 :::warning Mistakes to watch out for
-- **Multiplying the edge by $3$.** Wrong: $5\times3=15\ \text{cm}^3$. Why it is wrong: a cube has $3$ dimensions, each equal to $a$, so we multiply the edge by itself three times. Right: $5\times5\times5=125\ \text{cm}^3$.
-- **Writing the wrong unit.** Wrong: "Answer: $125\ \text{cm}^2$". Why it is wrong: $\text{cm}^2$ is a unit of area. Right: $125\ \text{cm}^3$.
-- **Forgetting to change the unit.** Wrong: for an edge of $20\ \text{cm}$, the volume is $20\times20\times20=8000\ \text{dm}^3$. Why it is wrong: $8000$ is a number of $\text{cm}^3$, not $\text{dm}^3$. Right: $20\ \text{cm}=2\ \text{dm}$, so the volume is $8\ \text{dm}^3$.
+- **Multiplying the edge by $3$.** **Incorrect** $5\times3=15\ \text{cm}^3$. **Why?** a cube has $3$ dimensions, each equal to $a$, so we multiply the edge by itself three times. **Correction** $5\times5\times5=125\ \text{cm}^3$.
+- **Writing the wrong unit.** **Incorrect** "Answer: $125\ \text{cm}^2$". **Why?** $\text{cm}^2$ is a unit of area. **Correction** $125\ \text{cm}^3$.
+- **Forgetting to change the unit.** **Incorrect** for an edge of $20\ \text{cm}$, the volume is $20\times20\times20=8000\ \text{dm}^3$. **Why?** $8000$ is a number of $\text{cm}^3$, not $\text{dm}^3$. **Correction** $20\ \text{cm}=2\ \text{dm}$, so the volume is $8\ \text{dm}^3$.
 :::
 
 ## Key terms
@@ -158,7 +158,7 @@ $$216\div8=27\ (\text{cubes}).$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How often does the edge length occur in the product for a cube’s volume?
 
 :::exercise
 Find the volume of a cube with edge $7\ \text{cm}$.

@@ -87,8 +87,8 @@ So the shop has $536$ pens.
 
 :::warning Mistakes to watch out for
 - **Leaving out the $0$.** This is an easy mistake to make. Wrong: "$3$ hundreds $7$ ones is $37$". Why it is wrong: $37$ has only $3$ tens. Right: $3$ hundreds $0$ tens $7$ ones is $307$.
-- **Writing the digits in the wrong order.** Wrong: "$4$ hundreds $3$ tens $5$ ones is $435$ or $453$, either will do". Why it is wrong: swapping digits gives a different number, because each digit counts for the place it stands in. Right: only $435$.
-- **Mixing up the place of a digit.** Wrong: "the digit $5$ in $450$ is $5$ ones". Why it is wrong: the $5$ is in the tens place. Right: the digit $5$ in $450$ is $5$ tens.
+- **Writing the digits in the wrong order.** **Incorrect** "$4$ hundreds $3$ tens $5$ ones is $435$ or $453$, either will do". **Why?** Swapping digits gives a different number, because each digit counts for the place it stands in. **Correction** Only $435$.
+- **Mixing up the place of a digit.** **Incorrect** "the digit $5$ in $450$ is $5$ ones". **Why?** The $5$ is in the tens place. **Correction** The digit $5$ in $450$ is $5$ tens.
 :::
 
 ## Key terms
@@ -115,6 +115,8 @@ So the library has $345$ books. Each digit tells us how many hundreds, tens or o
 ## Practice
 
 Each exercise gives you what you need to remember and a hint to get started. Try it yourself first, look at the hint if you are stuck, and open the solution only when you have finished. A wrong answer is not a problem; putting it right is how you learn.
+
+**A question to start with.** Which digit sits between the hundreds and ones?
 
 :::exercise
 Look at the number $482$. Find:

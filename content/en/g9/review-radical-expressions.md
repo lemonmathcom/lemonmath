@@ -150,11 +150,11 @@ So the side is $6\sqrt2\approx8.5$ dm, the diagonal is $12$ dm and the perimeter
 :::
 
 :::warning Common mistakes
-- **Splitting the root of a sum.** Wrong: $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. Why it is wrong: $\sqrt{a+b}\neq\sqrt a+\sqrt b$ (here $\sqrt{25}=5$). Right: we may only split the root of a **product** or a quotient.
-- **Forgetting the absolute value.** Wrong: $\sqrt{(\sqrt3-2)^2}=\sqrt3-2$. Why it is wrong: a square root is never negative, but $\sqrt3-2<0$. Right: $\sqrt{(\sqrt3-2)^2}=|\sqrt3-2|=2-\sqrt3$.
-- **Taking a factor out wrongly.** Wrong: $\sqrt{18}=9\sqrt2$. Why it is wrong: the factor $9$ must be square-rooted when it comes out. Right: $\sqrt{18}=\sqrt{9\cdot2}=3\sqrt2$.
-- **Forgetting the condition or not checking the roots.** Wrong: solving $\sqrt{x-1}=-2$ by squaring both sides and getting a root. Why it is wrong: a square root is non-negative, so the equation has no solution. Right: state the condition and compare the roots with the conditions of the question (for example $x\neq9$).
-- **Wrong sign with the conjugate.** Wrong: $\dfrac{4}{\sqrt5-1}=\dfrac{4(\sqrt5-1)}{5-1}$. Why it is wrong: multiplying by the denominator itself makes the denominator $(\sqrt5-1)^2$, which still has a root. Right: multiply by $\sqrt5+1$.
+- **Splitting the root of a sum.** **Incorrect** $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. **Why?** $\sqrt{a+b}\neq\sqrt a+\sqrt b$ (here $\sqrt{25}=5$). **Correction** We may only split the root of a **product** or a quotient.
+- **Forgetting the absolute value.** **Incorrect** $\sqrt{(\sqrt3-2)^2}=\sqrt3-2$. **Why?** a square root is never negative, but $\sqrt3-2<0$. **Correction** $\sqrt{(\sqrt3-2)^2}=|\sqrt3-2|=2-\sqrt3$.
+- **Taking a factor out wrongly.** **Incorrect** $\sqrt{18}=9\sqrt2$. **Why?** The factor $9$ must be square-rooted when it comes out. **Correction** $\sqrt{18}=\sqrt{9\cdot2}=3\sqrt2$.
+- **Forgetting the condition or not checking the roots.** **Incorrect** solving $\sqrt{x-1}=-2$ by squaring both sides and getting a root. **Why?** a square root is non-negative, so the equation has no solution. **Correction** State the condition and compare the roots with the conditions of the question (for example $x\neq9$).
+- **Wrong sign with the conjugate.** **Incorrect** $\dfrac{4}{\sqrt5-1}=\dfrac{4(\sqrt5-1)}{5-1}$. **Why?** Multiplying by the denominator itself makes the denominator $(\sqrt5-1)^2$, which still has a root. **Correction** Multiply by $\sqrt5+1$.
 :::
 
 **Connections.** This lesson uses square roots and identities from grade 9, common denominators of fractions from grade 8, and absolute value. The simplifications here are tools for later topics, especially quadratic equations and Viète's theorem.
@@ -184,7 +184,7 @@ So the side is $6\sqrt2\approx8.5$ dm, the diagonal is $12$ dm and the perimeter
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What is the largest square factor of each radicand?
 
 :::exercise
 Simplify $A=\sqrt{48}-3\sqrt{12}+\sqrt{75}$.

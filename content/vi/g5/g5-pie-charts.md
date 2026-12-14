@@ -128,9 +128,9 @@ Mặt $4$ chấm có tỉ số lớn nhất ($24\%$).
 :::
 
 :::warning Những lỗi em hay gặp
-- **Coi tỉ số phần trăm là số lượng.** Sai: biểu đồ ghi $25\%$ nên có $25$ bạn chọn cầu lông. Vì sao sai: $25\%$ là $25$ phần trong $100$ phần của $40$ bạn. Đúng: $40:100\times25=10$ bạn.
-- **Quên quy về $100$.** Sai: tỉ số phần trăm của $27$ so với $50$ là $27\%$. Vì sao sai: $27:50=0{,}54$. Đúng: $54\%$.
-- **Đảo thứ tự của tỉ số.** Sai: tỉ số số lần sấp so với tổng số lần là $50:27$. Vì sao sai: tổng số lần phải đứng sau dấu chia. Đúng: $27:50$.
+- **Coi tỉ số phần trăm là số lượng.** **Dòng sai** biểu đồ ghi $25\%$ nên có $25$ bạn chọn cầu lông. **Vì sao?** $25\%$ là $25$ phần trong $100$ phần của $40$ bạn. **Sửa lại** $40:100\times25=10$ bạn.
+- **Quên quy về $100$.** **Dòng sai** tỉ số phần trăm của $27$ so với $50$ là $27\%$. **Vì sao?** $27:50=0{,}54$. **Sửa lại** $54\%$.
+- **Đảo thứ tự của tỉ số.** **Dòng sai** tỉ số số lần sấp so với tổng số lần là $50:27$. **Vì sao?** Tổng số lần phải đứng sau dấu chia. **Sửa lại** $27:50$.
 :::
 
 ## Thuật ngữ
@@ -156,7 +156,7 @@ Mặt $4$ chấm có tỉ số lớn nhất ($24\%$).
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Cả hình tròn đại diện cho bao nhiêu bạn?
 
 :::exercise
 Biểu đồ hình quạt tròn cho biết cách đến trường của $200$ học sinh khối $5$: đi xe đạp $40\%$, đi bộ $35\%$, được đưa đón bằng xe máy $25\%$. Tính số học sinh mỗi cách.

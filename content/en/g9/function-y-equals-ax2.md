@@ -164,8 +164,8 @@ So the marble reaches the ground after $3$ seconds; after $2$ seconds it is $25$
 **Connections.** This lesson builds on functions, graphs (grade 8) and square roots. Solving $ax^2=k$ is the simplest case of a [quadratic equation in one unknown](lesson:quadratic-equations). Parabolas turn up elsewhere too: a parabola is the path of a ball thrown at an angle (ignoring air resistance) and the graph of the quadratic functions of grade 10.
 
 :::warning Common mistakes
-- **Squaring the coefficient as well.** Wrong: for $y=-2x^2$ at $x=-3$, working out $y=(-2\cdot(-3))^2=36$. Why it is wrong: only $x$ is squared. Right: $y=-2\cdot(-3)^2=-18$. Many people slip here.
-- **Missing one value of $x$.** Wrong: "$x^2=9$, so $x=3$". Why it is wrong: $(-3)^2=9$ as well. Right: $x=3$ or $x=-3$, then check the condition of the problem (such as $t>0$).
+- **Squaring the coefficient as well.** **Incorrect** for $y=-2x^2$ at $x=-3$, working out $y=(-2\cdot(-3))^2=36$. **Why?** Only $x$ is squared. **Correction** $y=-2\cdot(-3)^2=-18$. Many people slip here.
+- **Missing one value of $x$.** **Incorrect** "$x^2=9$, so $x=3$". **Why?** $(-3)^2=9$ as well. **Correction** $x=3$ or $x=-3$, then check the condition of the problem (such as $t>0$).
 - **Joining the points with straight lines.** The graph is a smooth curve; near the vertex $O$ it is "rounded", with no sharp corner.
 :::
 
@@ -193,7 +193,7 @@ Back to the marble dropped from the roof: the distance fallen is proportional to
 
 ## Practice
 
-Each exercise comes with what you need to remember and some steps to start. Try it yourself first, and open the solution only when you are stuck. After a few exercises it will feel much more familiar.
+**A question to start with.** When substituting a negative number, what must go in brackets before squaring?
 
 :::exercise
 Consider the function $y=3x^2$. Find the value of $y$ when $x=-2$, $x=0$, $x=\dfrac13$ and $x=\sqrt3$.

@@ -11,7 +11,7 @@ minutes: 20
 - Giải bài toán có lời văn về chuyển động đều.
 :::
 
-Một ô tô đi quãng đường $150$ km hết $3$ giờ. Trung bình mỗi giờ ô tô đi được bao nhiêu ki-lô-mét? Nếu cứ đi như vậy, sau $5$ giờ ô tô đi được bao xa?
+Ô tô đi $150$ km trong $3$ giờ. Trung bình mỗi giờ ô tô đi được bao nhiêu ki-lô-mét? Sau $5$ giờ xe đi được bao xa?
 
 Trên đường thật, xe lúc nhanh lúc chậm. Trong bài này, em coi xe đi với cùng một vận tốc suốt quãng đường. Ta gọi đó là **chuyển động đều**.
 
@@ -117,9 +117,9 @@ $$6\text{ giờ }15\text{ phút}+3\text{ giờ }30\text{ phút}=9\text{ giờ }4
 :::
 
 :::warning Những lỗi em hay gặp
-- **Chia ngược.** Sai: $v=3:150=0{,}02$ km/giờ. Vì sao sai: quãng đường là số bị chia. Đúng: $150:3=50$ km/giờ.
-- **Không đổi thời gian về giờ.** Sai: $40$ km/giờ, $30$ phút nên $s=40\times30=1200$ km. Vì sao sai: $30$ phút là $0{,}5$ giờ. Đúng: $40\times0{,}5=20$ km.
-- **Ghi sai đơn vị.** Sai: "Vận tốc của ô tô là $50$ km". Vì sao sai: km là đơn vị quãng đường. Đúng: $50$ km/giờ.
+- **Chia ngược.** **Dòng sai** $v=3:150=0{,}02$ km/giờ. **Vì sao?** Quãng đường là số bị chia. **Sửa lại** $150:3=50$ km/giờ.
+- **Không đổi thời gian về giờ.** **Dòng sai** $40$ km/giờ, $30$ phút nên $s=40\times30=1200$ km. **Vì sao?** $30$ phút là $0{,}5$ giờ. **Sửa lại** $40\times0{,}5=20$ km.
+- **Ghi sai đơn vị.** **Dòng sai** "Vận tốc của ô tô là $50$ km". **Vì sao?** Km là đơn vị quãng đường. **Sửa lại** $50$ km/giờ.
 :::
 
 ## Thuật ngữ
@@ -144,7 +144,7 @@ $$6\text{ giờ }15\text{ phút}+3\text{ giờ }30\text{ phút}=9\text{ giờ }4
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Nếu xe đi đều, trong mỗi giờ xe đi được bao nhiêu ki-lô-mét?
 
 :::exercise
 Một xe máy đi $135$ km hết $3$ giờ. Tính vận tốc của xe máy.

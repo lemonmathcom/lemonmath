@@ -146,9 +146,9 @@ Vậy xác suất chọn được số chia hết cho $10$ là $\dfrac{1}{10}$.
 :::
 
 :::warning Những sai lầm thường gặp
-- **Viết ngược tỉ số.** Chỗ này nhiều bạn hay nhầm. Sai: $P(\text{bi đỏ})=\dfrac{12}{5}$. Lí do sai: xác suất không thể lớn hơn $1$. Đúng: $\dfrac{5}{12}$, tức là số kết quả thuận lợi chia cho số kết quả có thể.
-- **Đếm nhầm kết quả thuận lợi.** Sai: số nguyên tố khi gieo xúc xắc là $1, 2, 3, 5$, nên $P=\dfrac46$. Lí do sai: $1$ không phải số nguyên tố. Đúng: $2, 3, 5$, nên $P=\dfrac36=\dfrac12$.
-- **Coi mọi màu có khả năng như nhau.** Sai: hộp có $3$ màu nên xác suất mỗi màu là $\dfrac13$. Lí do sai: các màu có số bi khác nhau, nên khả năng cũng khác nhau. Đúng: coi mỗi viên bi là một kết quả, rồi đếm số bi của màu đó.
+- **Viết ngược tỉ số.** **Dòng sai** $P(\text{bi đỏ})=\dfrac{12}{5}$. **Vì sao?** Xác suất không thể lớn hơn $1$. **Sửa lại** $\dfrac{5}{12}$, tức là số kết quả thuận lợi chia cho số kết quả có thể.
+- **Đếm nhầm kết quả thuận lợi.** **Dòng sai** số nguyên tố khi gieo xúc xắc là $1, 2, 3, 5$, nên $P=\dfrac46$. **Vì sao?** $1$ không phải số nguyên tố. **Sửa lại** $2, 3, 5$, nên $P=\dfrac36=\dfrac12$.
+- **Coi mọi màu có khả năng như nhau.** **Dòng sai** hộp có $3$ màu nên xác suất mỗi màu là $\dfrac13$. **Vì sao?** Các màu có số bi khác nhau, nên khả năng cũng khác nhau. **Sửa lại** Coi mỗi viên bi là một kết quả, rồi đếm số bi của màu đó.
 :::
 
 ## Thuật ngữ
@@ -176,7 +176,7 @@ Quay lại câu hỏi đầu bài: khả năng lấy được bi đỏ không c�
 
 ## Luyện tập
 
-Mỗi bài có phần nhắc kiến thức và gợi ý các bước. Bạn cứ tự làm trước, sai thì sửa cũng là một cách học, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Một lần gieo có thể cho những số chấm nào?
 
 :::exercise
 Gieo một con xúc xắc cân đối.

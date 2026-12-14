@@ -264,7 +264,7 @@ Quay lại câu hỏi đầu bài: đi $700$ m nhưng thư viện chỉ cách nh
 
 ## Luyện tập
 
-Mỗi bài có nhắc lại kiến thức cần dùng và gợi ý các bước. Bạn cứ tự làm trước; trước khi cộng, hãy xem hai vectơ nối đuôi hay chung gốc để chọn đúng quy tắc. Sau đó hãy bấm xem lời giải để so.
+**Gợi ý cho bài đầu.** Điểm cuối của vectơ nào trùng với điểm đầu của vectơ kế tiếp?
 
 :::exercise
 Rút gọn: (a) $\overrightarrow{MN} + \overrightarrow{NP} + \overrightarrow{PQ}$; (b) $\overrightarrow{AB} - \overrightarrow{AC}$; (c) $\overrightarrow{AB} + \overrightarrow{BC} - \overrightarrow{AD}$.

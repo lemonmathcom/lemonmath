@@ -109,8 +109,8 @@ $$38-25=13\ \text{(quyển)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Cộng thay vì trừ.** Sai: Hà có 15 viên bi, Nam có 9 viên bi, Hà nhiều hơn Nam $15+9=24$ viên. Vì sao sai: hơn, kém là phần chênh lệch nên phải trừ. Đúng: $15-9=6$ viên.
-- **Nhầm ai nhiều hơn, ai ít hơn.** Sai: Nam nhiều hơn Hà 6 viên bi. Vì sao sai: Nam có 9 viên, ít hơn 15 viên của Hà. Đúng: Nam ít hơn Hà 6 viên bi.
+- **Cộng thay vì trừ.** **Dòng sai** Hà có 15 viên bi, Nam có 9 viên bi, Hà nhiều hơn Nam $15+9=24$ viên. **Vì sao?** Hơn, kém là phần chênh lệch nên phải trừ. **Sửa lại** $15-9=6$ viên.
+- **Nhầm ai nhiều hơn, ai ít hơn.** **Dòng sai** Nam nhiều hơn Hà 6 viên bi. **Vì sao?** Nam có 9 viên, ít hơn 15 viên của Hà. **Sửa lại** Nam ít hơn Hà 6 viên bi.
 - **Quên đơn vị.** Sai: "Đáp số: 6". Đúng: "Đáp số: 6 viên bi".
 :::
 
@@ -136,7 +136,7 @@ $$38-25=13\ \text{(quyển)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đặt mỗi cốc lên một đĩa, em còn thừa gì?
 
 :::exercise
 Có 9 cái đĩa và 6 cái cốc. Đĩa nhiều hơn cốc bao nhiêu cái? Cốc ít hơn đĩa bao nhiêu cái?

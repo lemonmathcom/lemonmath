@@ -293,9 +293,9 @@ Case two: $72^\circ\ne78^\circ$. If $a\parallel b$ then the corresponding angles
 :::
 
 :::warning Common mistakes
-- **Deciding lines are parallel because they have not met in the drawing.** Wrong: "$a$, $b$ do not meet in the picture, so $a\parallel b$". Why it is wrong: the picture shows only a short piece, and parallel means never meeting. Right: check with one pair of alternate or corresponding angles.
-- **Using the property before knowing the lines are parallel.** Wrong: "$\angle A_1=\angle B_5$ because they are corresponding". Why it is wrong: corresponding angles are equal only when $a\parallel b$. Right: first establish $a\parallel b$, then conclude.
-- **Confusing alternate angles with co-interior angles.** Wrong: "$a\parallel b$, so $\angle A_4=\angle B_5$". Why it is wrong: that pair is co-interior, and they are supplementary. Right: $\angle A_4+\angle B_5=180^\circ$ and $\angle A_3=\angle B_5$.
+- **Deciding lines are parallel because they have not met in the drawing.** **Incorrect** "$a$, $b$ do not meet in the picture, so $a\parallel b$". **Why?** The picture shows only a short piece, and parallel means never meeting. **Correction** Check with one pair of alternate or corresponding angles.
+- **Using the property before knowing the lines are parallel.** **Incorrect** "$\angle A_1=\angle B_5$ because they are corresponding". **Why?** Corresponding angles are equal only when $a\parallel b$. **Correction** First establish $a\parallel b$, then conclude.
+- **Confusing alternate angles with co-interior angles.** **Incorrect** "$a\parallel b$, so $\angle A_4=\angle B_5$". **Why?** That pair is co-interior, and they are supplementary. **Correction** $\angle A_4+\angle B_5=180^\circ$ and $\angle A_3=\angle B_5$.
 :::
 
 **Connections.** This lesson reuses adjacent supplementary and vertically opposite angles from the last one, and gives you three new tools: the test for parallel lines, Euclid's axiom, and the properties of parallel lines. In the next lesson we learn to write an argument as a complete proof, and in the lesson on the angle sum of a triangle you will see Euclid's axiom at work. Back to the bricklayer: equal corresponding angles are enough to know the strings are parallel.
@@ -326,6 +326,8 @@ Case two: $72^\circ\ne78^\circ$. If $a\parallel b$ then the corresponding angles
 ## Practice
 
 Each exercise comes with what you need and hints; open the solution after trying. The angles $\angle A_1,\dots,\angle B_8$ are numbered as in the figure in the lesson.
+
+**A question to start with.** Are the angles on the same side of the transversal or opposite sides?
 
 :::exercise
 The line $c$ crosses $a$ at $A$ and $b$ at $B$ (numbered as in the figure in the lesson). Fill in the blanks:

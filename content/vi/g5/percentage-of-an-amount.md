@@ -10,13 +10,13 @@ minutes: 15
 - Giải bài toán có lời văn, ví dụ bài toán giảm giá.
 :::
 
-Thư viện của trường có $200$ quyển sách. Cô thủ thư nói $35\%$ số sách là truyện tranh. Hỏi thư viện có bao nhiêu quyển truyện tranh?
+Thư viện trường có $200$ quyển sách. $35\%$ số sách là truyện tranh. Thư viện có bao nhiêu quyển truyện tranh?
 
 Em đã biết $35\%$ nghĩa là $35$ phần trong $100$ phần bằng nhau. Nhưng mới biết tỉ lệ thì chưa biết số quyển. Ta cần tìm xem mỗi phần ứng với mấy quyển. Biết cách này, em còn tính được tiền phải trả khi mua hàng giảm giá.
 
 ## Cùng khám phá
 
-Ta thử chia nhỏ ra. Coi cả $200$ quyển là $100\%$, rồi chia thành $100$ phần bằng nhau. Mỗi phần có bao nhiêu quyển?
+Ta coi $200$ quyển là $100\%$ và chia thành $100$ phần bằng nhau. Mỗi phần có bao nhiêu quyển?
 
 - Cả số sách chia đều ra, mỗi phần là $1\%$: $200:100=2$ (quyển).
 - $35\%$ gồm $35$ phần như thế, nên ta lấy số quyển của một phần nhân với số phần: $2\times35=70$ (quyển).
@@ -85,10 +85,10 @@ Vậy em phải trả $200\,000$ đồng.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Quên chia cho $100$.** Sai: $20\%$ của $150$ là $150\times20=3\,000$. Vì sao sai: $3\,000$ lớn hơn $150$ rất nhiều, trong khi một phần của $150$ không thể lớn hơn $150$. Đúng: $150\times20:100=30$.
-- **Chia cho số phần trăm.** Sai: $20\%$ của $150$ là $150:20=7{,}5$. Vì sao sai: cả số ứng với $100\%$, nên ta chia cho $100$ chứ không chia cho $20$. Đúng: $150:100\times20=30$.
-- **Ghi dấu $\%$ trong đáp số.** Sai: "$20\%$ của $150$ là $30\%$". Vì sao sai: kết quả là một số quyển sách, một số tiền,... chứ không phải một tỉ số phần trăm. Đúng: $30$ (kèm đơn vị).
-- **Quên trừ trong bài giảm giá.** Sai: giá phải trả là $50\,000$ đồng. Vì sao sai: $50\,000$ đồng chỉ là số tiền được giảm. Đúng: $250\,000-50\,000=200\,000$ đồng.
+- **Quên chia cho $100$.** **Dòng sai** $20\%$ của $150$ là $150\times20=3\,000$. **Vì sao?** $3\,000$ lớn hơn $150$ rất nhiều, trong khi một phần của $150$ không thể lớn hơn $150$. **Sửa lại** $150\times20:100=30$.
+- **Chia cho số phần trăm.** **Dòng sai** $20\%$ của $150$ là $150:20=7{,}5$. **Vì sao?** Cả số ứng với $100\%$, nên ta chia cho $100$ chứ không chia cho $20$. **Sửa lại** $150:100\times20=30$.
+- **Ghi dấu $\%$ trong đáp số.** **Dòng sai** "$20\%$ của $150$ là $30\%$". **Vì sao?** Kết quả là một số quyển sách, một số tiền,... chứ không phải một tỉ số phần trăm. **Sửa lại** $30$ (kèm đơn vị).
+- **Quên trừ trong bài giảm giá.** **Dòng sai** giá phải trả là $50\,000$ đồng. **Vì sao?** $50\,000$ đồng chỉ là số tiền được giảm. **Sửa lại** $250\,000-50\,000=200\,000$ đồng.
 
 Chỗ này nhiều bạn hay nhầm, nên làm xong em hãy tự hỏi: kết quả này có hợp lí không?
 :::
@@ -118,7 +118,7 @@ Quay lại câu hỏi ở đầu bài: muốn biết thư viện có bao nhiêu 
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ tự làm trước, chưa ra thì xem gợi ý, rồi mới mở lời giải. Sai một lần cũng không sao, vì điều ta đang luyện là cách làm.
+**Gợi ý cho bài đầu.** Một phần trăm của số đã cho là bao nhiêu?
 
 :::exercise
 Tính $20\%$ của $350$.

@@ -116,9 +116,9 @@ So the circumference is $78.5$ cm and the area is about $490.63\ \text{cm}^2$.
 :::
 
 :::warning Mistakes to watch out for
-- **Entering a wrong number and trusting the result.** Wrong: entering $4.75$ as $475$ and getting $64\,125\,000$ dong. Why it is wrong: the estimate $5\times130\,000=650\,000$ shows that the result is far too large. Right: $641\,250$ dong.
-- **Copying the result without rounding.** Wrong: $17\div6=2.8333333$ when the problem asks for two decimal places. Why it is wrong: the problem asks for a number with two decimal places. Right: $2.83$.
-- **Dividing in the wrong order.** Wrong: the percentage of $189$ out of $450$ is $450\div189\times100\approx238\%$. Why it is wrong: the girls are only part of the whole school, so the percentage must be less than $100\%$. Right: $189\div450\times100=42\%$.
+- **Entering a wrong number and trusting the result.** **Incorrect** entering $4.75$ as $475$ and getting $64\,125\,000$ dong. **Why?** The estimate $5\times130\,000=650\,000$ shows that the result is far too large. **Correction** $641\,250$ dong.
+- **Copying the result without rounding.** **Incorrect** $17\div6=2.8333333$ when the problem asks for two decimal places. **Why?** The problem asks for a number with two decimal places. **Correction** $2.83$.
+- **Dividing in the wrong order.** **Incorrect** the percentage of $189$ out of $450$ is $450\div189\times100\approx238\%$. **Why?** The girls are only part of the whole school, so the percentage must be less than $100\%$. **Correction** $189\div450\times100=42\%$.
 :::
 
 ## Key terms
@@ -145,7 +145,7 @@ So the circumference is $78.5$ cm and the area is about $490.63\ \text{cm}^2$.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Roughly what answer do you expect before using the calculator?
 
 :::exercise
 Use a calculator to work out: a) $25.6\times4.5$; b) $3456.78+1234.56$; c) $9000-2718.45$; d) $78.4\div1.6$.

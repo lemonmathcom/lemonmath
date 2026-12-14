@@ -135,10 +135,10 @@ So a) $2$; b) the right-hand limit is $+\infty$ and the left-hand limit is $-\in
 **Connections.** The limit of a function extends the limit of a sequence from the previous lesson: the definition uses exactly the limit of the sequence $f(x_n)$. The instantaneous velocity problem at the start, the limit of $\dfrac{s(1+h)-s(1)}{h}$ as $h\to0$, is exactly the derivative of $s$ at $t=1$. Limits also let us say that a function is continuous: not "broken" at a point.
 
 :::warning Common mistakes
-- **Thinking that a function not defined at $x_0$ has no limit at $x_0$.** Wrong: $f(x)=\dfrac{x^2-1}{x-1}$ is not defined at $1$, so it has no limit at $1$. Why it is wrong: a limit only looks at values of $x$ near $x_0$ and different from $x_0$. Right: $\lim\limits_{x\to1}f(x)=2$.
-- **Treating the form $\dfrac00$ as equal to $0$ or as non-existent.** Wrong: $\lim\limits_{x\to2}\dfrac{x^2-4}{x-2}=\dfrac00=0$. Why it is wrong: $\dfrac00$ is an indeterminate form and needs a transformation. Right: cancel $\dfrac{(x-2)(x+2)}{x-2}=x+2\to4$.
-- **Ignoring one-sided limits.** Wrong: the function $\dfrac{|x|}{x}$ has the limit $1$ at $0$. Why it is wrong: the right-hand limit is $1$ but the left-hand limit is $-1$. Right: the two one-sided limits differ, so the limit does not exist.
-- **Writing $\lim\limits_{x\to0}\dfrac1x=+\infty$.** Wrong: $\dfrac1x\to+\infty$ as $x\to0$. Why it is wrong: $x\to0^-$ gives $\dfrac1x\to-\infty$. Right: only $\lim\limits_{x\to0^+}\dfrac1x=+\infty$; the limit at $0$ does not exist.
+- **Thinking that a function not defined at $x_0$ has no limit at $x_0$.** **Incorrect** $f(x)=\dfrac{x^2-1}{x-1}$ is not defined at $1$, so it has no limit at $1$. **Why?** a limit only looks at values of $x$ near $x_0$ and different from $x_0$. **Correction** $\lim\limits_{x\to1}f(x)=2$.
+- **Treating the form $\dfrac00$ as equal to $0$ or as non-existent.** **Incorrect** $\lim\limits_{x\to2}\dfrac{x^2-4}{x-2}=\dfrac00=0$. **Why?** $\dfrac00$ is an indeterminate form and needs a transformation. **Correction** Cancel $\dfrac{(x-2)(x+2)}{x-2}=x+2\to4$.
+- **Ignoring one-sided limits.** **Incorrect** the function $\dfrac{|x|}{x}$ has the limit $1$ at $0$. **Why?** The right-hand limit is $1$ but the left-hand limit is $-1$. **Correction** The two one-sided limits differ, so the limit does not exist.
+- **Writing $\lim\limits_{x\to0}\dfrac1x=+\infty$.** **Incorrect** $\dfrac1x\to+\infty$ as $x\to0$. **Why?** $x\to0^-$ gives $\dfrac1x\to-\infty$. **Correction** Only $\lim\limits_{x\to0^+}\dfrac1x=+\infty$; the limit at $0$ does not exist.
 :::
 
 ## Key terms
@@ -166,7 +166,7 @@ So a) $2$; b) the right-hand limit is $+\infty$ and the left-hand limit is $-\in
 
 ## Practice
 
-Each exercise comes with what you need and hints. Try it yourself first, then open the solution.
+**A question to start with.** In the first part, can you substitute straight into the polynomial?
 
 :::exercise
 Find a) $\lim\limits_{x\to3}(x^2-2x+1)$; b) $\lim\limits_{x\to-1}\dfrac{2x+3}{x^2+2}$.

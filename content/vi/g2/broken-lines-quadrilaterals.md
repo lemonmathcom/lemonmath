@@ -126,8 +126,8 @@ $$6+5+7=18\ \text{(cm)}.$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Chỉ lấy độ dài một đoạn thẳng.** Sai: đường gấp khúc ABCD dài 5 cm vì đoạn CD dài nhất. Vì sao sai: độ dài đường gấp khúc là tổng của cả ba đoạn thẳng. Đúng: $3+4+5=12$ cm.
-- **Đếm sai số đoạn thẳng.** Sai: đường gấp khúc ABCD có 4 đoạn thẳng vì có 4 điểm. Vì sao sai: 4 điểm được nối lần lượt chỉ tạo ra 3 đoạn thẳng. Đúng: có 3 đoạn thẳng AB, BC, CD.
+- **Chỉ lấy độ dài một đoạn thẳng.** **Dòng sai** đường gấp khúc ABCD dài 5 cm vì đoạn CD dài nhất. **Vì sao?** Độ dài đường gấp khúc là tổng của cả ba đoạn thẳng. **Sửa lại** $3+4+5=12$ cm.
+- **Đếm sai số đoạn thẳng.** **Dòng sai** đường gấp khúc ABCD có 4 đoạn thẳng vì có 4 điểm. **Vì sao?** 4 điểm được nối lần lượt chỉ tạo ra 3 đoạn thẳng. **Sửa lại** Có 3 đoạn thẳng AB, BC, CD.
 - **Quên đơn vị trong đáp số.** Sai: "Đáp số: 18". Đúng: "Đáp số: 18 cm".
 :::
 
@@ -153,7 +153,7 @@ $$6+5+7=18\ \text{(cm)}.$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Đi từ đầu đường gấp khúc, em gặp những điểm nào theo thứ tự?
 
 :::exercise
 Đường gấp khúc MNPQ gồm những đoạn thẳng nào?

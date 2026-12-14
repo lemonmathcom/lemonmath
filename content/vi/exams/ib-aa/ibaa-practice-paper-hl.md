@@ -15,6 +15,8 @@ Ngồi làm trọn một đề, có bấm giờ, là cách thật nhất để b
 
 **Hướng dẫn.** Trả lời tất cả các câu. Ghi đáp số lấy ba chữ số có nghĩa trừ khi đề yêu cầu khác, và để GDC ở chế độ radian. Khi dùng GDC, hãy viết phương trình bạn giải hoặc tích phân bạn tính trước khi ghi kết quả, vì điểm phương pháp nằm ở đó. Dưới mỗi câu có một gợi ý ngắn: hãy che lại trừ khi bị tắc, và chỉ mở lời giải sau khi đã làm xong. Làm đúng như vậy thì đề mới cho bạn thấy mình thật sự làm được đến đâu.
 
+Khi chuyển từ ý này sang ý khác, khoanh kết quả có thể dùng lại. Sau buổi làm đề, xem bạn đã tính lại từ đầu ở đâu dù có thể dùng dòng phía trên.
+
 ## Section A
 
 :::exercise [6 marks]

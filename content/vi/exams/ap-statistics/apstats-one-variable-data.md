@@ -129,6 +129,8 @@ Nếu chỉ nhớ một điều, hãy nhớ điều này: mỗi con số cần c
 
 ## Bài tập tương tự
 
+**Gợi ý cho bài đầu.** Sau khi tìm trung vị, mỗi nửa còn những số nào?
+
 :::exercise
 Với dữ liệu $2,\ 4,\ 4,\ 5,\ 7,\ 8,\ 9,\ 10,\ 22$, tìm trung vị, các tứ phân vị và IQR, rồi cho biết có giá trị ngoại lai không.
 

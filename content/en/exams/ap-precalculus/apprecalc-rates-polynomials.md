@@ -148,6 +148,8 @@ So a quadratic model fits the data exactly, answer **D**.
 
 ## Similar exercises
 
+**A question to start with.** How far apart are the endpoints?
+
 :::exercise
 Find the average rate of change of $g(x)=\sqrt x$ on $[4,9]$.
 

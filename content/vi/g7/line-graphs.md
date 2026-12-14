@@ -229,10 +229,10 @@ Vậy a) cao nhất tháng 5, thấp nhất tháng 2; b) $300$ nghìn đồng; c
 :::
 
 :::warning Những lỗi hay gặp
-- **Chia trục không đều.** Sai: trục đứng ghi $20$; $25$; $30$; $40$ nhưng các vạch cách đều nhau. Vì sao sai: một khoảng thì ứng với $5$, một khoảng lại ứng với $10$, nên độ dốc của các đoạn thẳng bị méo. Đúng: chia đều $20$; $25$; $30$; $35$; $40$.
-- **Nối nhầm điểm.** Sai: nối các điểm không theo thứ tự thời gian, hoặc nối điểm đầu tiên với gốc $O$. Vì sao sai: đoạn nối không ứng với khoảng thời gian nào cả. Đúng: chỉ nối các điểm liên tiếp theo thứ tự thời gian.
-- **Dùng cho dữ liệu không có thứ tự thời gian.** Sai: nối các môn thể thao yêu thích bằng đoạn thẳng. Vì sao sai: giữa "bóng đá" và "bơi" không có "khoảng giữa", nên đoạn thẳng không có nghĩa. Đúng: dùng biểu đồ cột.
-- **Coi giá trị giữa hai điểm là số đo thật.** Sai: "lúc 11 giờ nhiệt độ chắc chắn là $31$ °C". Vì sao sai: ta chỉ đo lúc 10 giờ và 12 giờ. Đúng: nói "khoảng $31$ °C".
+- **Chia trục không đều.** **Dòng sai** trục đứng ghi $20$; $25$; $30$; $40$ nhưng các vạch cách đều nhau. **Vì sao?** Một khoảng thì ứng với $5$, một khoảng lại ứng với $10$, nên độ dốc của các đoạn thẳng bị méo. **Sửa lại** Chia đều $20$; $25$; $30$; $35$; $40$.
+- **Nối nhầm điểm.** **Dòng sai** nối các điểm không theo thứ tự thời gian, hoặc nối điểm đầu tiên với gốc $O$. **Vì sao?** Đoạn nối không ứng với khoảng thời gian nào cả. **Sửa lại** Chỉ nối các điểm liên tiếp theo thứ tự thời gian.
+- **Dùng cho dữ liệu không có thứ tự thời gian.** **Dòng sai** nối các môn thể thao yêu thích bằng đoạn thẳng. **Vì sao?** Giữa "bóng đá" và "bơi" không có "khoảng giữa", nên đoạn thẳng không có nghĩa. **Sửa lại** Dùng biểu đồ cột.
+- **Coi giá trị giữa hai điểm là số đo thật.** **Dòng sai** "lúc 11 giờ nhiệt độ chắc chắn là $31$ °C". **Vì sao?** Ta chỉ đo lúc 10 giờ và 12 giờ. **Sửa lại** Nói "khoảng $31$ °C".
 :::
 
 **Kết nối.** Bài này xây trên biểu đồ tranh và biểu đồ cột mà bạn đã học, nhưng thêm một ý quan trọng: thứ tự thời gian. Khi đọc một biểu đồ đoạn thẳng, bạn đã tập nhìn "một đại lượng phụ thuộc vào một đại lượng khác", đúng là tinh thần của khái niệm hàm số và đồ thị mà bạn sẽ gặp về sau.
@@ -265,7 +265,7 @@ Câu hỏi ở đầu bài giờ đã có lời đáp: ngày hôm đó nóng nh�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Trục nào cho biết thời điểm đo nhiệt độ?
 
 :::exercise
 Theo biểu đồ nhiệt độ ngoài sân của bạn Hà:

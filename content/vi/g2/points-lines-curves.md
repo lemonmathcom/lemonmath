@@ -98,9 +98,9 @@ Vậy có $3$ đoạn thẳng.
 :::
 
 :::warning Những lỗi em hay gặp
-- **Vẽ bằng tay không.** Sai: vẽ đoạn thẳng $AB$ mà không dùng thước, nét bị cong. Vì sao sai: nét đã cong thì không còn là đoạn thẳng. Đúng: đặt thước rồi kẻ theo mép thước.
-- **Nhầm đoạn thẳng với đường thẳng.** Sai: nói đoạn thẳng $AB$ kéo dài mãi. Vì sao sai: đoạn thẳng chỉ có hai đầu $A$ và $B$, nên không kéo dài mãi được. Đúng: đường thẳng mới kéo dài mãi về hai phía.
-- **Gọi ba điểm là thẳng hàng khi một điểm lệch.** Sai: "$A$, $B$, $D$ thẳng hàng" ở hình trên. Vì sao sai: $D$ không nằm trên nét thẳng $AC$, nó lệch ra ngoài. Đúng: chỉ $A$, $B$, $C$ thẳng hàng.
+- **Vẽ bằng tay không.** **Dòng sai** vẽ đoạn thẳng $AB$ mà không dùng thước, nét bị cong. **Vì sao?** Nét đã cong thì không còn là đoạn thẳng. **Sửa lại** Đặt thước rồi kẻ theo mép thước.
+- **Nhầm đoạn thẳng với đường thẳng.** **Dòng sai** nói đoạn thẳng $AB$ kéo dài mãi. **Vì sao?** Đoạn thẳng chỉ có hai đầu $A$ và $B$, nên không kéo dài mãi được. **Sửa lại** Đường thẳng mới kéo dài mãi về hai phía.
+- **Gọi ba điểm là thẳng hàng khi một điểm lệch.** **Dòng sai** "$A$, $B$, $D$ thẳng hàng" ở hình trên. **Vì sao?** $D$ không nằm trên nét thẳng $AC$, nó lệch ra ngoài. **Sửa lại** Chỉ $A$, $B$, $C$ thẳng hàng.
 :::
 
 ## Thuật ngữ
@@ -126,7 +126,7 @@ Quay lại câu hỏi đầu bài: muốn đi thẳng từ cổng đến cột c
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần nhớ và một gợi ý để em bắt đầu. Em cứ thử tự làm trước, chưa chắc thì mới mở lời giải ra xem.
+**Gợi ý cho bài đầu.** Hai điểm nào nằm ở hai đầu nét thẳng?
 
 :::exercise
 Hình gồm hai điểm $P$, $Q$ và nét thẳng nối $P$ với $Q$ vẽ bằng thước. Hình đó là gì? Viết tên hình.

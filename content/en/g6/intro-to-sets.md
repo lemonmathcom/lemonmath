@@ -89,9 +89,9 @@ Write the set $D$ of digits of the number $1221$ and state how many elements $D$
 :::
 
 :::warning Mistakes to avoid
-- **Writing an element more than once.** Wrong: $A=\{1,1,2\}$ has $3$ elements. Why it is wrong: a repeated element is counted once. Right: $A=\{1,2\}$ has $2$ elements.
-- **Forgetting the number $0$.** Wrong: the natural numbers less than $4$ are $\{1,2,3\}$. Why it is wrong: $0$ is a natural number. Right: $\{0,1,2,3\}$.
-- **Including the end number.** Wrong: the natural numbers less than $5$ are $\{0,1,2,3,4,5\}$. Why it is wrong: "less than $5$" does not include $5$. Right: $\{0,1,2,3,4\}$.
+- **Writing an element more than once.** **Incorrect** $A=\{1,1,2\}$ has $3$ elements. **Why?** a repeated element is counted once. **Correction** $A=\{1,2\}$ has $2$ elements.
+- **Forgetting the number $0$.** **Incorrect** the natural numbers less than $4$ are $\{1,2,3\}$. **Why?** $0$ is a natural number. **Correction** $\{0,1,2,3\}$.
+- **Including the end number.** **Incorrect** the natural numbers less than $5$ are $\{0,1,2,3,4,5\}$. **Why?** "less than $5$" does not include $5$. **Correction** $\{0,1,2,3,4\}$.
 :::
 
 ## Key terms
@@ -118,7 +118,7 @@ Write the set $D$ of digits of the number $1221$ and state how many elements $D$
 
 ## Practice
 
-Try each one yourself first, then open the solution.
+**A question to start with.** Which symbol shows that a number belongs to the set?
 
 :::exercise
 **Question 1.** Let $A=\{2,4,6,8\}$. Fill in $\in$ or $\notin$: a) $4\ ?\ A$; b) $5\ ?\ A$; c) $8\ ?\ A$; d) $0\ ?\ A$.

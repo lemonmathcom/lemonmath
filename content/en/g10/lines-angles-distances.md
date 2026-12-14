@@ -175,9 +175,9 @@ So the altitude from $A$ has length $\dfrac{8}{\sqrt5}$ and the area of the tria
 :::
 
 :::warning Common mistakes
-- **Forgetting the absolute value.** Wrong: $\cos\varphi=\dfrac{\vec{n}_1\cdot\vec{n}_2}{|\vec{n}_1||\vec{n}_2|}$ can be negative, and then the angle is said to be obtuse. Why it is wrong: the angle between two lines is never more than $90^\circ$. Right: use $|\vec{n}_1\cdot\vec{n}_2|$ in the numerator.
-- **Ignoring the constant terms.** Wrong: "$2x-4y+6=0$ and $x-2y+3=0$ have parallel normal vectors, so the lines are parallel". Why it is wrong: they might coincide. Right: $\frac{6}{3}=2$ equals the other ratios too, so the lines coincide.
-- **Using $\dfrac{|c_1-c_2|}{\sqrt{a^2+b^2}}$ before the coefficients match.** Wrong: the distance between $3x+4y-2=0$ and $6x+8y+16=0$ is $\dfrac{|-2-16|}{5}=3.6$. Why it is wrong: both equations must have the same $a$, $b$. Right: divide the second equation by $2$; the distance is $2$.
+- **Forgetting the absolute value.** **Incorrect** $\cos\varphi=\dfrac{\vec{n}_1\cdot\vec{n}_2}{|\vec{n}_1||\vec{n}_2|}$ can be negative, and then the angle is said to be obtuse. **Why?** The angle between two lines is never more than $90^\circ$. **Correction** Use $|\vec{n}_1\cdot\vec{n}_2|$ in the numerator.
+- **Ignoring the constant terms.** **Incorrect** "$2x-4y+6=0$ and $x-2y+3=0$ have parallel normal vectors, so the lines are parallel". **Why?** They might coincide. **Correction** $\frac{6}{3}=2$ equals the other ratios too, so the lines coincide.
+- **Using $\dfrac{|c_1-c_2|}{\sqrt{a^2+b^2}}$ before the coefficients match.** **Incorrect** the distance between $3x+4y-2=0$ and $6x+8y+16=0$ is $\dfrac{|-2-16|}{5}=3.6$. **Why?** Both equations must have the same $a$, $b$. **Correction** Divide the second equation by $2$; the distance is $2$.
 :::
 
 ## Key terms
@@ -206,7 +206,7 @@ Back to the map from the start: from two equations alone, we found that the road
 
 ## Practice
 
-Each exercise reminds you of what you need and suggests a few first steps. Have a go on your own first, even if you are not sure; if you go wrong, the solution will make much more sense afterwards.
+**A question to start with.** Can one multiplier turn the entire first equation into the second?
 
 :::exercise
 Determine the relative position of the lines $x-3y+2=0$ and $-2x+6y-4=0$.

@@ -10,9 +10,11 @@ type: guide
 - Chọn tài liệu đúng năm và lập kế hoạch ôn Toán.
 :::
 
-Nếu trường bạn muốn học nhận điểm nhiều kỳ thi, hãy bắt đầu từ ngành và phương thức xét tuyển. Phần Toán HSA, V-ACT và TSA nằm trong một bài thi tổng hợp. SPT, H-SCA, V-SAT và SP2E có bài Toán theo môn. Bài thi đánh giá của Bộ Công an phục vụ tuyển sinh vào các học viện, trường Công an nhân dân.
+Nếu ngành bạn chọn chấp nhận kết quả từ nhiều kỳ thi, hãy căn cứ vào phương thức xét tuyển cụ thể. Phần Toán trong các kỳ thi HSA, V-ACT và TSA nằm chung trong một bài thi tổng hợp. Các kỳ thi SPT, H-SCA, V-SAT và SP2E có bài thi Toán độc lập theo môn. Bài thi đánh giá của Bộ Công an phục vụ tuyển sinh riêng cho các trường Công an nhân dân.
 
 **Đối chiếu nguồn ngày 04/12/2026.** Bảng ghi năm của từng thông báo và phân biệt thời lượng Toán với thời lượng toàn bài. Bấm tên kỳ thi để mở hướng dẫn, nguồn gốc và các câu luyện do Lemonmath biên soạn.
+
+Lập một bảng nhỏ cho từng ngành bạn đang cân nhắc. Ghi tên trường, phương thức xét tuyển và năm áp dụng. Đánh dấu những ô còn thiếu thông tin để tra trong thông báo chính thức.
 
 ## Bảng so sánh
 

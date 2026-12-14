@@ -132,10 +132,10 @@ Khi $t\to2$, giá trị này tiến về $20$. Vậy vận tốc tức thời t�
 :::
 
 :::warning Những sai lầm thường gặp
-- **Thay thẳng $x=x_0$ vào tỉ số.** Sai: $\dfrac{x^2-9}{x-3}$ tại $x=3$ cho $\dfrac00=0$, nên $f'(3)=0$. Lí do sai: $\dfrac00$ chưa xác định, phải rút gọn thừa số $x-3$ trước. Đúng: tỉ số bằng $x+3$ nên giới hạn là $6$.
-- **Cho rằng liên tục thì có đạo hàm.** Sai: $y=|x|$ liên tục tại $0$ nên có đạo hàm tại $0$. Lí do sai: chiều ngược lại của định lí không đúng; hai giới hạn một bên là $1$ và $-1$. Đúng: $|x|$ liên tục nhưng không có đạo hàm tại $0$.
-- **Nhầm tiếp tuyến với đường cắt đồ thị một điểm.** Sai: tiếp tuyến của đồ thị tại $x_0$ là đường thẳng đồ thị cắt đúng một lần. Lí do sai: tiếp tuyến được định nghĩa bằng hệ số góc $f'(x_0)$ và có thể cắt đồ thị ở điểm khác. Đúng: tiếp tuyến là đường thẳng đi qua $(x_0; f(x_0))$ có hệ số góc $f'(x_0)$.
-- **Quên $f(x_0)$ trong phương trình tiếp tuyến.** Sai: $y=f'(x_0)(x-x_0)$. Lí do sai: tại $x=x_0$ đường này cho $y=0$, nên không đi qua điểm tiếp xúc $(x_0; f(x_0))$ khi $f(x_0)\neq0$. Đúng: $y=f'(x_0)(x-x_0)+f(x_0)$.
+- **Thay thẳng $x=x_0$ vào tỉ số.** **Dòng sai** $\dfrac{x^2-9}{x-3}$ tại $x=3$ cho $\dfrac00=0$, nên $f'(3)=0$. **Vì sao?** $\dfrac00$ chưa xác định, phải rút gọn thừa số $x-3$ trước. **Sửa lại** Tỉ số bằng $x+3$ nên giới hạn là $6$.
+- **Cho rằng liên tục thì có đạo hàm.** **Dòng sai** $y=|x|$ liên tục tại $0$ nên có đạo hàm tại $0$. **Vì sao?** Chiều ngược lại của định lí không đúng; hai giới hạn một bên là $1$ và $-1$. **Sửa lại** $|x|$ liên tục nhưng không có đạo hàm tại $0$.
+- **Nhầm tiếp tuyến với đường cắt đồ thị một điểm.** **Dòng sai** tiếp tuyến của đồ thị tại $x_0$ là đường thẳng đồ thị cắt đúng một lần. **Vì sao?** Tiếp tuyến được định nghĩa bằng hệ số góc $f'(x_0)$ và có thể cắt đồ thị ở điểm khác. **Sửa lại** Tiếp tuyến là đường thẳng đi qua $(x_0; f(x_0))$ có hệ số góc $f'(x_0)$.
+- **Quên $f(x_0)$ trong phương trình tiếp tuyến.** **Dòng sai** $y=f'(x_0)(x-x_0)$. **Vì sao?** Tại $x=x_0$ đường này cho $y=0$, nên không đi qua điểm tiếp xúc $(x_0; f(x_0))$ khi $f(x_0)\neq0$. **Sửa lại** $y=f'(x_0)(x-x_0)+f(x_0)$.
 :::
 
 **Kết nối.** Đạo hàm dùng giới hạn và tính liên tục từ bài [hàm số liên tục](lesson:continuity): chính tính liên tục là điều kiện cần của việc có đạo hàm. Bài [các quy tắc tính đạo hàm](lesson:differentiation-rules) sẽ cho ta các công thức tính nhanh, tránh phải lập giới hạn mỗi lần, và bài [đạo hàm cấp hai](lesson:second-derivative) xét tốc độ thay đổi của chính đạo hàm, như gia tốc. Trong thực tế, đạo hàm đo mức độ nhanh chậm của mọi đại lượng thay đổi theo thời gian hay theo một đại lượng khác.
@@ -165,7 +165,7 @@ Khi $t\to2$, giá trị này tiến về $20$. Vậy vận tốc tức thời t�
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Tử của tỉ số trong định nghĩa là hiệu của hai giá trị nào?
 
 :::exercise
 Tính đạo hàm bằng định nghĩa:

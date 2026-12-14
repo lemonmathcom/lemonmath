@@ -16,6 +16,8 @@ Hãy tưởng tượng bạn mở đề thi và thấy rằng trong hai giờ t�
 
 Tin vui với học sinh theo chương trình Việt Nam là phần toán rất quen: phân số, phương trình, tam giác, xác suất. Điều có thể mới là phong cách. Câu hỏi được chia thành từng ý, điểm của mỗi ý được ghi rõ, và giám khảo muốn thấy cách làm được trình bày rõ ràng. Bài hướng dẫn này giải thích kì thi diễn ra thế nào để việc ôn tập của bạn nhắm đúng đích.
 
+Lấy hai đề mẫu bạn định luyện và đặt cạnh nhau. So dòng hướng dẫn về máy tính trên trang đầu. Những phép tính nào bạn cần làm được bằng tay?
+
 ## Các bài thi
 
 Cambridge IGCSE Mathematics (mã 0580) có hai cấp. Chương trình hiện hành được thi trong các năm 2025, 2026 và 2027, vào tháng 6 và tháng 11.

@@ -146,6 +146,8 @@ The opening question asked whether hours of revision can help us guess a score. 
 
 ## Similar exercises
 
+**A question to start with.** As a car ages by a year, which way does its predicted price move?
+
 :::exercise
 A used-car model is $\hat y=24-1.8x$, where $x$ is the age in years and $y$ the price in thousands of dollars. Interpret the slope and the intercept in context.
 

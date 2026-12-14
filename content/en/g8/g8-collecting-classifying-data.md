@@ -204,9 +204,9 @@ point: (6, 230) "230" below
 :::
 
 :::warning Mistakes to watch out for
-- **Treating every number as quantitative data.** Wrong: "a telephone number is quantitative data". Why it is wrong: it is only a label, and a total or mean of telephone numbers is meaningless. Right: it is qualitative data.
-- **Relative frequencies that do not add up to $100\%$.** Wrong: $20\%+30\%+15\%+30\%=95\%$ (one value copied wrongly). Why it is wrong: if the groups cover everything without overlap, the total must be $100\%$. Right: recount, $20\%+30\%+15\%+35\%=100\%$.
-- **Using a pie chart for data over time.** Wrong: showing the temperature every hour with a pie chart. Why it is wrong: a pie chart shows only the proportions of a whole, not a trend. Right: use a line graph.
+- **Treating every number as quantitative data.** **Incorrect** "a telephone number is quantitative data". **Why?** It is only a label, and a total or mean of telephone numbers is meaningless. **Correction** It is qualitative data.
+- **Relative frequencies that do not add up to $100\%$.** **Incorrect** $20\%+30\%+15\%+30\%=95\%$ (one value copied wrongly). **Why?** If the groups cover everything without overlap, the total must be $100\%$. **Correction** Recount, $20\%+30\%+15\%+35\%=100\%$.
+- **Using a pie chart for data over time.** **Incorrect** showing the temperature every hour with a pie chart. **Why?** a pie chart shows only the proportions of a whole, not a trend. **Correction** Use a line graph.
 :::
 
 **Connections.** This lesson is the starting point of the whole chapter: you reuse percentages from earlier years to find relative frequencies. The next lesson, [analysing statistical data from charts](lesson:analysing-charts), teaches you to read charts, draw conclusions and spot misleading charts.
@@ -237,7 +237,7 @@ point: (6, 230) "230" below
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** Which entries measure amounts and which describe categories?
 
 :::exercise
 State whether each kind of data is qualitative or quantitative:

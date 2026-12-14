@@ -131,9 +131,9 @@ $$216:8=27\ (\text{khối}).$$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhân cạnh với $3$.** Sai: $5\times3=15\ \text{cm}^3$. Vì sao sai: hình lập phương có $3$ kích thước, mỗi kích thước bằng $a$, nên phải nhân $3$ lần cạnh với nhau. Đúng: $5\times5\times5=125\ \text{cm}^3$.
-- **Ghi sai đơn vị.** Sai: "Đáp số: $125\ \text{cm}^2$". Vì sao sai: $\text{cm}^2$ là đơn vị diện tích. Đúng: $125\ \text{cm}^3$.
-- **Quên đổi đơn vị.** Sai: cạnh $20\ \text{cm}$ thì thể tích là $20\times20\times20=8000\ \text{dm}^3$. Vì sao sai: $8000$ là số $\text{cm}^3$, không phải $\text{dm}^3$. Đúng: $20\ \text{cm}=2\ \text{dm}$, thể tích $8\ \text{dm}^3$.
+- **Nhân cạnh với $3$.** **Dòng sai** $5\times3=15\ \text{cm}^3$. **Vì sao?** Hình lập phương có $3$ kích thước, mỗi kích thước bằng $a$, nên phải nhân $3$ lần cạnh với nhau. **Sửa lại** $5\times5\times5=125\ \text{cm}^3$.
+- **Ghi sai đơn vị.** **Dòng sai** "Đáp số: $125\ \text{cm}^2$". **Vì sao?** $\text{cm}^2$ là đơn vị diện tích. **Sửa lại** $125\ \text{cm}^3$.
+- **Quên đổi đơn vị.** **Dòng sai** cạnh $20\ \text{cm}$ thì thể tích là $20\times20\times20=8000\ \text{dm}^3$. **Vì sao?** $8000$ là số $\text{cm}^3$, không phải $\text{dm}^3$. **Sửa lại** $20\ \text{cm}=2\ \text{dm}$, thể tích $8\ \text{dm}^3$.
 :::
 
 ## Thuật ngữ
@@ -158,7 +158,7 @@ $$216:8=27\ (\text{khối}).$$
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý. Em hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Khi tính thể tích hình lập phương, độ dài cạnh xuất hiện mấy lần trong tích?
 
 :::exercise
 Tính thể tích hình lập phương có cạnh $7\ \text{cm}$.

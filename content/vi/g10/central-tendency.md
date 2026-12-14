@@ -19,7 +19,7 @@ Nghe thì tưởng phải có người sai, nhưng thật ra cả ba đều đú
 
 ### Khám phá: điểm cân bằng
 
-Con số $7$ của tổ trưởng có gì đặc biệt? Ta thử xem mỗi bạn cao hơn hay thấp hơn $7$ bao nhiêu điểm:
+Con số $7$ của tổ trưởng có gì đặc biệt? Ta thử xem mỗi bạn cao hơn hay thấp hơn $7$ bao nhiêu điểm.
 
 $$-4,\ -2,\ -1,\ -1,\ 0,\ 1,\ 1,\ 1,\ 2,\ 3.$$
 
@@ -183,7 +183,7 @@ Nhớ lại ba bạn trong tổ ở đầu bài: không ai sai cả, vì mỗi s
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Bạn cứ tự làm trước, sai cũng không sao, rồi hãy bấm xem lời giải để so cách nghĩ của mình.
+**Gợi ý cho bài đầu.** Để tính trung bình, bạn chia tổng cho số nào?
 
 :::exercise
 a) Tìm số trung bình cộng của $6, 8, 9, 10, 12$.

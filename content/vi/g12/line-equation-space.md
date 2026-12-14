@@ -183,10 +183,10 @@ Vậy $H(2; 1; 2)$, $\overrightarrow{MH}=(2; 1; -2)$ và $MH=\sqrt{4+1+4}=3$. S�
 :::
 
 :::warning Những sai lầm thường gặp
-- **Dùng chung một tham số cho hai đường thẳng.** Sai: giải $d_1$, $d_2$ bằng hệ $1+t=1+t$, $2t=3-t$, ... Vì sao sai: mỗi đường thẳng có tham số riêng, và một giao điểm có thể ứng với $t$ và $s$ khác nhau. Đúng: dùng $t$ cho $d_1$, $s$ cho $d_2$.
-- **Kết luận "song song" chỉ vì không cắt nhau.** Sai: $d_1$, $d_3$ không có điểm chung nên song song. Vì sao sai: trong không gian còn có trường hợp chéo nhau. Đúng: muốn song song thì $\vec{u}_1$, $\vec{u}_2$ còn phải cùng phương.
-- **Viết phương trình chính tắc khi có toạ độ bằng $0$.** Sai: viết $\Delta$ ở Ví dụ 1 thành $\dfrac{x-1}{2}=\dfrac{y+2}{0}=\dfrac{z-3}{-1}$. Vì sao sai: ta không chia được cho $0$. Đúng: dùng phương trình tham số.
-- **Dùng vectơ pháp tuyến làm vectơ chỉ phương cho đường thẳng song song với mặt phẳng.** Sai: đường thẳng song song với $(P)$ nhận $\vec{n}_P$ làm vectơ chỉ phương. Vì sao sai: $\vec{n}_P$ vuông góc với $(P)$. Đúng: $\vec{n}_P$ là vectơ chỉ phương của đường thẳng **vuông góc** với $(P)$.
+- **Dùng chung một tham số cho hai đường thẳng.** **Dòng sai** giải $d_1$, $d_2$ bằng hệ $1+t=1+t$, $2t=3-t$, ... **Vì sao?** Mỗi đường thẳng có tham số riêng, và một giao điểm có thể ứng với $t$ và $s$ khác nhau. **Sửa lại** Dùng $t$ cho $d_1$, $s$ cho $d_2$.
+- **Kết luận "song song" chỉ vì không cắt nhau.** **Dòng sai** $d_1$, $d_3$ không có điểm chung nên song song. **Vì sao?** Trong không gian còn có trường hợp chéo nhau. **Sửa lại** Muốn song song thì $\vec{u}_1$, $\vec{u}_2$ còn phải cùng phương.
+- **Viết phương trình chính tắc khi có toạ độ bằng $0$.** **Dòng sai** viết $\Delta$ ở Ví dụ 1 thành $\dfrac{x-1}{2}=\dfrac{y+2}{0}=\dfrac{z-3}{-1}$. **Vì sao?** Ta không chia được cho $0$. **Sửa lại** Dùng phương trình tham số.
+- **Dùng vectơ pháp tuyến làm vectơ chỉ phương cho đường thẳng song song với mặt phẳng.** **Dòng sai** đường thẳng song song với $(P)$ nhận $\vec{n}_P$ làm vectơ chỉ phương. **Vì sao?** $\vec{n}_P$ vuông góc với $(P)$. **Sửa lại** $\vec{n}_P$ là vectơ chỉ phương của đường thẳng **vuông góc** với $(P)$.
 Mấy chỗ này nhiều bạn hay nhầm ở lần đầu, nên đừng lo nếu bạn cũng vậy. Làm xong, bạn thử thay kết quả vào đề để kiểm tra.
 :::
 
@@ -216,7 +216,7 @@ Quay lại câu hỏi về chiếc drone: một điểm và một vectơ chỉ p
 
 ## Luyện tập
 
-Mỗi bài đều có phần kiến thức cần dùng và vài bước gợi ý để bạn bắt đầu. Hãy tự làm trước, đừng vội mở lời giải. Nếu bị kẹt, bạn xem gợi ý một chút, làm tiếp, rồi mới mở lời giải để đối chiếu.
+**Gợi ý cho bài đầu.** Khi tham số bằng không, bạn muốn thu lại điểm nào?
 
 :::exercise
 Viết phương trình tham số của đường thẳng đi qua $A(2; -1; 3)$ và có vectơ chỉ phương $\vec{u}=(1; 4; -2)$. Tìm điểm ứng với $t=-1$ và kiểm tra xem $B(4; 7; -1)$ có thuộc đường thẳng không.

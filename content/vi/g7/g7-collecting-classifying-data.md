@@ -287,10 +287,10 @@ Vậy a) các tỉ lệ là $35\%$; $25\%$; $20\%$; $15\%$; $5\%$ và các góc 
 :::
 
 :::warning Những chỗ hay nhầm
-- **Tổng các phần trăm không bằng $100\%$.** Sai: ghi $35\%$; $25\%$; $20\%$; $15\%$; $10\%$ cho một biểu đồ ($105\%$). Vì sao sai: các hình quạt ghép lại phải vừa đủ một hình tròn. Đúng: luôn cộng lại để kiểm tra, đúng bằng $100\%$ (sau khi làm tròn, tổng có thể lệch một chút, ví dụ $99{,}9\%$).
-- **Lấy phần trăm làm số đo góc.** Sai: nhóm $25\%$ vẽ góc $25^\circ$. Vì sao sai: cả hình tròn là $360^\circ$, không phải $100^\circ$. Đúng: góc $=25\cdot3{,}6^\circ=90^\circ$.
-- **Chia cho nhóm lớn nhất thay vì chia cho tổng.** Sai: tỉ lệ nhóm xe đạp là $12:16=75\%$. Vì sao sai: cả hình tròn là cả $40$ bạn. Đúng: $12:40=30\%$.
-- **Mỗi bạn chọn nhiều đáp án rồi vẫn chia cho số bạn.** Sai: tổng các tỉ lệ vượt $100\%$ (xem bài tập 9). Vì sao sai: biểu đồ quạt chỉ dùng được khi mỗi đối tượng nằm đúng một nhóm. Đúng: chia cho tổng số lượt chọn.
+- **Tổng các phần trăm không bằng $100\%$.** **Dòng sai** ghi $35\%$; $25\%$; $20\%$; $15\%$; $10\%$ cho một biểu đồ ($105\%$). **Vì sao?** Các hình quạt ghép lại phải vừa đủ một hình tròn. **Sửa lại** Luôn cộng lại để kiểm tra, đúng bằng $100\%$ (sau khi làm tròn, tổng có thể lệch một chút, ví dụ $99{,}9\%$).
+- **Lấy phần trăm làm số đo góc.** **Dòng sai** nhóm $25\%$ vẽ góc $25^\circ$. **Vì sao?** Cả hình tròn là $360^\circ$, không phải $100^\circ$. **Sửa lại** Góc $=25\cdot3{,}6^\circ=90^\circ$.
+- **Chia cho nhóm lớn nhất thay vì chia cho tổng.** **Dòng sai** tỉ lệ nhóm xe đạp là $12:16=75\%$. **Vì sao?** Cả hình tròn là cả $40$ bạn. **Sửa lại** $12:40=30\%$.
+- **Mỗi bạn chọn nhiều đáp án rồi vẫn chia cho số bạn.** **Dòng sai** tổng các tỉ lệ vượt $100\%$ (xem bài tập 9). **Vì sao?** Biểu đồ quạt chỉ dùng được khi mỗi đối tượng nằm đúng một nhóm. **Sửa lại** Chia cho tổng số lượt chọn.
 - **Quên hỏi đối tượng được khảo sát.** Biểu đồ đẹp đến mấy cũng không cứu được dữ liệu không đại diện.
 :::
 
@@ -323,7 +323,7 @@ Quay lại câu hỏi của cô chủ nhiệm: hình quạt xe máy của lớp 
 
 ## Luyện tập
 
-Mỗi bài có kiến thức cần dùng và gợi ý theo bước. Bạn hãy tự làm trước, rồi mới mở lời giải.
+**Gợi ý cho bài đầu.** Dữ liệu đang mô tả một loại hay đo một đại lượng?
 
 :::exercise
 Dữ liệu sau là dữ liệu định tính hay định lượng?

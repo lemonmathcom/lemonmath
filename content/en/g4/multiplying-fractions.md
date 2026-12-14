@@ -158,9 +158,9 @@ $$\dfrac{3}{4}\div\dfrac{1}{8}=\dfrac{3}{4}\times\dfrac{8}{1}=\dfrac{24}{4}=6\ \
 :::
 
 :::warning Mistakes to watch out for
-- **Using a common denominator and then multiplying, as in addition.** Wrong: $\dfrac{1}{2}\times\dfrac{1}{3}=\dfrac{3}{6}\times\dfrac{2}{6}=\dfrac{6}{6}=1$. Why it is wrong: multiplying two fractions less than $1$ cannot give $1$. Right: $\dfrac{1}{2}\times\dfrac{1}{3}=\dfrac{1\times1}{2\times3}=\dfrac{1}{6}$.
-- **Inverting the wrong fraction.** Wrong: $\dfrac{3}{4}\div\dfrac{1}{8}=\dfrac{4}{3}\times\dfrac{1}{8}=\dfrac{1}{6}$. Why it is wrong: we must invert the second fraction (the divisor), not the first. Right: $\dfrac{3}{4}\div\dfrac{1}{8}=\dfrac{3}{4}\times8=6$.
-- **Multiplying the denominator by the natural number as well.** Wrong: $\dfrac{3}{8}\times4=\dfrac{3}{32}$. Why it is wrong: the result $\dfrac{3}{32}$ is less than $\dfrac{3}{8}$, but multiplying by $4$ must give a greater number. Right: $\dfrac{3}{8}\times4=\dfrac{12}{8}=\dfrac{3}{2}$.
+- **Using a common denominator and then multiplying, as in addition.** **Incorrect** $\dfrac{1}{2}\times\dfrac{1}{3}=\dfrac{3}{6}\times\dfrac{2}{6}=\dfrac{6}{6}=1$. **Why?** Multiplying two fractions less than $1$ cannot give $1$. **Correction** $\dfrac{1}{2}\times\dfrac{1}{3}=\dfrac{1\times1}{2\times3}=\dfrac{1}{6}$.
+- **Inverting the wrong fraction.** **Incorrect** $\dfrac{3}{4}\div\dfrac{1}{8}=\dfrac{4}{3}\times\dfrac{1}{8}=\dfrac{1}{6}$. **Why?** We must invert the second fraction (the divisor), not the first. **Correction** $\dfrac{3}{4}\div\dfrac{1}{8}=\dfrac{3}{4}\times8=6$.
+- **Multiplying the denominator by the natural number as well.** **Incorrect** $\dfrac{3}{8}\times4=\dfrac{3}{32}$. **Why?** The result $\dfrac{3}{32}$ is less than $\dfrac{3}{8}$, but multiplying by $4$ must give a greater number. **Correction** $\dfrac{3}{8}\times4=\dfrac{12}{8}=\dfrac{3}{2}$.
 :::
 
 ## Key terms
@@ -188,7 +188,7 @@ $$\dfrac{3}{4}\div\dfrac{1}{8}=\dfrac{3}{4}\times\dfrac{8}{1}=\dfrac{24}{4}=6\ \
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** What do you multiply the first numerator by?
 
 :::exercise
 Work out $\dfrac{3}{4}\times\dfrac{2}{5}$.

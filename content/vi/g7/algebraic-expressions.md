@@ -161,9 +161,9 @@ Vậy thuê đúng $3$ giờ thì hai cửa hàng bằng nhau ($54$ nghìn đồ
 :::
 
 :::warning Những sai lầm thường gặp
-- **Tìm bậc khi chưa thu gọn.** Sai: $x^3-x^3+2x$ có bậc $3$. Lí do sai: hai hạng tử $x^3$ triệt tiêu nhau. Đúng: thu gọn thành $2x$, bậc $1$.
-- **Sai dấu khi bình phương số âm.** Sai: $3\cdot(-2)^2=-12$. Lí do sai: $(-2)^2=(-2)(-2)=4$, không phải $-4$. Đúng: $3\cdot4=12$.
-- **Nhầm hệ số cao nhất khi chưa sắp xếp.** Sai: đa thức $4-3x^2+x$ có hệ số cao nhất là $4$ vì đứng đầu. Lí do sai: hệ số cao nhất là hệ số của hạng tử có số mũ lớn nhất. Đúng: là $-3$.
+- **Tìm bậc khi chưa thu gọn.** **Dòng sai** $x^3-x^3+2x$ có bậc $3$. **Vì sao?** Hai hạng tử $x^3$ triệt tiêu nhau. **Sửa lại** Thu gọn thành $2x$, bậc $1$.
+- **Sai dấu khi bình phương số âm.** **Dòng sai** $3\cdot(-2)^2=-12$. **Vì sao?** $(-2)^2=(-2)(-2)=4$, không phải $-4$. **Sửa lại** $3\cdot4=12$.
+- **Nhầm hệ số cao nhất khi chưa sắp xếp.** **Dòng sai** đa thức $4-3x^2+x$ có hệ số cao nhất là $4$ vì đứng đầu. **Vì sao?** Hệ số cao nhất là hệ số của hạng tử có số mũ lớn nhất. **Sửa lại** Là $-3$.
 :::
 
 **Kết nối.** Biểu thức đại số nối tiếp phần số và phép tính bạn đã quen ở các lớp trước, nay thêm một chữ để nói về mọi trường hợp cùng lúc. Đa thức và nghiệm của đa thức chuẩn bị cho các bài sau: cộng, trừ, nhân, chia đa thức, rồi giải phương trình. Về hai cửa hàng thuê xe: đổi chiều đúng ở nghiệm $x=3$ của đa thức $6x-18$.
@@ -193,7 +193,7 @@ Vậy thuê đúng $3$ giờ thì hai cửa hàng bằng nhau ($54$ nghìn đồ
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.
+**Gợi ý cho bài đầu.** Giá vé nào ứng với từng nhóm người xem?
 
 :::exercise
 Một rạp chiếu phim bán vé người lớn giá $40$ nghìn đồng và vé trẻ em giá $25$ nghìn đồng. Một nhóm có $a$ người lớn và $b$ trẻ em.

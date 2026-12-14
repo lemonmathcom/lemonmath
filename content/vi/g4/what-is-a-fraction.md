@@ -91,9 +91,9 @@ Trên trục số, đoạn từ $0$ đến $1$ chia thành $4$ phần bằng nha
 :::
 
 :::warning Những lỗi em hay gặp
-- **Các phần không bằng nhau.** Sai: cắt chiếc bánh thành $4$ phần to nhỏ khác nhau rồi nói mỗi phần là $\dfrac{1}{4}$. Vì sao sai: phân số chỉ đúng khi các phần bằng nhau. Đúng: chia thành $4$ phần bằng nhau.
-- **Viết ngược tử số và mẫu số.** Sai: ăn $3$ phần trong $4$ phần viết là $\dfrac{4}{3}$. Vì sao sai: mẫu số là số phần của cả cái nguyên. Đúng: $\dfrac{3}{4}$.
-- **Mẫu số bằng $0$.** Sai: $\dfrac{5}{0}$. Vì sao sai: không có cách chia thành $0$ phần. Đúng: mẫu số là số khác $0$.
+- **Các phần không bằng nhau.** **Dòng sai** cắt chiếc bánh thành $4$ phần to nhỏ khác nhau rồi nói mỗi phần là $\dfrac{1}{4}$. **Vì sao?** Phân số chỉ đúng khi các phần bằng nhau. **Sửa lại** Chia thành $4$ phần bằng nhau.
+- **Viết ngược tử số và mẫu số.** **Dòng sai** ăn $3$ phần trong $4$ phần viết là $\dfrac{4}{3}$. **Vì sao?** Mẫu số là số phần của cả cái nguyên. **Sửa lại** $\dfrac{3}{4}$.
+- **Mẫu số bằng $0$.** **Dòng sai** $\dfrac{5}{0}$. **Vì sao?** Không có cách chia thành $0$ phần. **Sửa lại** Mẫu số là số khác $0$.
 
 Chỗ ngược tử và mẫu nhiều bạn hay nhầm. Em tự hỏi: số nào đếm cả chiếc bánh, số nào đếm phần đã lấy?
 :::
@@ -122,7 +122,7 @@ Quay lại chiếc pizza: Lan ăn một phần tư, Nam ăn ba phần tư, và h
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em hãy tự làm trước, rồi mới bấm xem lời giải. Làm sai một lần cũng không sao, vì chỗ sai thường chỉ đúng chỗ cần nhớ.
+**Gợi ý cho bài đầu.** Hình chữ nhật được chia thành mấy phần bằng nhau?
 
 :::exercise
 Một hình chữ nhật được chia thành $5$ phần bằng nhau, tô màu $2$ phần. Viết phân số chỉ phần đã tô.

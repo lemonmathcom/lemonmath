@@ -114,9 +114,9 @@ $$8+24=32\ \text{(birds)}.$$
 :::
 
 :::warning Mistakes to watch out for
-- **Doing only one step.** Wrong: Mum buys $3$ bags of rice with $5$ kg in each, and $8$ kg of sticky rice: $5+8=13$ kg. Why it is wrong: the $3$ bags were forgotten. Right: $5\times 3+8=23$ kg.
-- **Not using the result of the first step.** Wrong: $48\div6=8$, then $48-3=45$. Why it is wrong: the second step must use the $8$ just found. Right: $8-3=5$.
-- **Wrong unit in the first step.** Wrong: "$12\times 5=60$ (crates)". Why it is wrong: $60$ is the number of bottles, not crates. Right: "$12\times 5=60$ (bottles)".
+- **Doing only one step.** **Incorrect** Mum buys $3$ bags of rice with $5$ kg in each, and $8$ kg of sticky rice: $5+8=13$ kg. **Why?** The $3$ bags were forgotten. **Correction** $5\times 3+8=23$ kg.
+- **Not using the result of the first step.** **Incorrect** $48\div6=8$, then $48-3=45$. **Why?** The second step must use the $8$ just found. **Correction** $8-3=5$.
+- **Wrong unit in the first step.** **Incorrect** "$12\times 5=60$ (crates)". **Why?** $60$ is the number of bottles, not crates. **Correction** "$12\times 5=60$ (bottles)".
 :::
 
 **Connection.** This lesson reuses the four operations and the earlier lessons on making numbers several times larger and smaller. Later you will meet problems with more steps, and the method is still to find each number you need first.
@@ -142,7 +142,7 @@ $$8+24=32\ \text{(birds)}.$$
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How does the amount of oil change after the first step?
 
 :::exercise
 A tank holds $36$ litres of oil. Another $25$ litres are poured in, then $40$ litres are used. How many litres of oil are left in the tank?

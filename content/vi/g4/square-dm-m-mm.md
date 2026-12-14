@@ -110,9 +110,9 @@ Vậy diện tích mặt bàn là $72\ \text{dm}^2$, tức $7\,200\ \text{cm}^2$
 :::
 
 :::warning Những lỗi em hay gặp
-- **Nhầm $1\ \text{dm}^2=10\ \text{cm}^2$.** Sai: $3\ \text{dm}^2=30\ \text{cm}^2$. Vì sao sai: $10$ chỉ là số xăng-ti-mét của một cạnh, còn diện tích thì gấp $10\times10$ lần. Đúng: $3\ \text{dm}^2=300\ \text{cm}^2$.
-- **Quên số $0$ ở giữa.** Sai: $4\ \text{dm}^2\ 5\ \text{cm}^2=45\ \text{cm}^2$. Vì sao sai: $4\ \text{dm}^2=400\ \text{cm}^2$, và $400+5=405$, nên số $0$ ở giữa không được bỏ. Đúng: $405\ \text{cm}^2$.
-- **Nhân khi cần chia.** Sai: $500\ \text{dm}^2=50\,000\ \text{m}^2$. Vì sao sai: $\text{m}^2$ là đơn vị lớn hơn, nên số đo phải nhỏ đi. Đúng: $500\ \text{dm}^2=5\ \text{m}^2$. Trước khi tính, em hỏi mình: đơn vị mới lớn hơn hay bé hơn?
+- **Nhầm $1\ \text{dm}^2=10\ \text{cm}^2$.** **Dòng sai** $3\ \text{dm}^2=30\ \text{cm}^2$. **Vì sao?** $10$ chỉ là số xăng-ti-mét của một cạnh, còn diện tích thì gấp $10\times10$ lần. **Sửa lại** $3\ \text{dm}^2=300\ \text{cm}^2$.
+- **Quên số $0$ ở giữa.** **Dòng sai** $4\ \text{dm}^2\ 5\ \text{cm}^2=45\ \text{cm}^2$. **Vì sao?** $4\ \text{dm}^2=400\ \text{cm}^2$, và $400+5=405$, nên số $0$ ở giữa không được bỏ. **Sửa lại** $405\ \text{cm}^2$.
+- **Nhân khi cần chia.** **Dòng sai** $500\ \text{dm}^2=50\,000\ \text{m}^2$. **Vì sao?** $\text{m}^2$ là đơn vị lớn hơn, nên số đo phải nhỏ đi. **Sửa lại** $500\ \text{dm}^2=5\ \text{m}^2$. Trước khi tính, em hỏi mình: đơn vị mới lớn hơn hay bé hơn?
 
 Đừng lo nếu lúc đầu em còn lẫn. Làm vài bài là quen.
 :::
@@ -144,7 +144,7 @@ Quay lại câu hỏi của Lan: tấm bìa là hình vuông cạnh $1\ \text{dm
 
 ## Luyện tập
 
-Mỗi bài có phần kiến thức và gợi ý để em bắt đầu. Em hãy tự làm trước, rồi mới bấm xem lời giải. Làm sai một lần cũng không sao, vì chỗ sai thường chỉ đúng chỗ cần nhớ.
+**Gợi ý cho bài đầu.** Hai đơn vị diện tích liền nhau gấp kém nhau bao nhiêu lần?
 
 :::exercise
 Điền số thích hợp vào chỗ trống:

@@ -117,9 +117,9 @@ So $150$ tiles are needed.
 :::
 
 :::warning Mistakes to watch out for
-- **Using $1\ \text{m}^2=10\ \text{dm}^2$.** Wrong: $3\ \text{m}^2=30\ \text{dm}^2$. Why it is wrong: a square of side $1$ m is a square of side $10$ dm, with area $10\times10$. Right: $3\ \text{m}^2=300\ \text{dm}^2$.
-- **Multiplying measurements in different units.** Wrong: a rectangle $2$ m long and $50$ cm wide has area $2\times50=100$. Why it is wrong: $2$ m and $50$ cm are not in the same unit. Right: $200\times50=10\,000\ \text{cm}^2$.
-- **Mixing up perimeter and area.** Wrong: a rectangle $8$ cm long and $3$ cm wide has perimeter $8\times3=24$ cm. Why it is wrong: $8\times3$ is the area, while the perimeter is the length of the outline. Right: $(8+3)\times2=22$ cm.
+- **Using $1\ \text{m}^2=10\ \text{dm}^2$.** **Incorrect** $3\ \text{m}^2=30\ \text{dm}^2$. **Why?** a square of side $1$ m is a square of side $10$ dm, with area $10\times10$. **Correction** $3\ \text{m}^2=300\ \text{dm}^2$.
+- **Multiplying measurements in different units.** **Incorrect** a rectangle $2$ m long and $50$ cm wide has area $2\times50=100$. **Why?** $2$ m and $50$ cm are not in the same unit. **Correction** $200\times50=10\,000\ \text{cm}^2$.
+- **Mixing up perimeter and area.** **Incorrect** a rectangle $8$ cm long and $3$ cm wide has perimeter $8\times3=24$ cm. **Why?** $8\times3$ is the area, while the perimeter is the length of the outline. **Correction** $(8+3)\times2=22$ cm.
 :::
 
 ## Key terms
@@ -146,7 +146,7 @@ So $150$ tiles are needed.
 
 ## Practice
 
-Each exercise comes with what you need and how to start. Try it yourself first, then open the solution.
+**A question to start with.** How many decimetres are in a metre?
 
 :::exercise
 Find the missing numbers:
