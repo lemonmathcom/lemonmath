@@ -1,13 +1,31 @@
 WEBVTT
 
-00:00:00.200 --> 00:00:07.867
-Tìm số nguyên không âm nhỏ nhất để gói A rẻ hơn gói B. Mỗi bước, giá gói A tăng hai, còn gói B tăng năm.
+00:00:00.067 --> 00:00:02.400
+Khi nào gói A rẻ hơn gói B?
 
-00:00:08.333 --> 00:00:13.733
-Khi x bằng bốn, cả hai gói đều có giá hai mươi. Bằng giá vẫn chưa phải là rẻ hơn.
+00:00:02.600 --> 00:00:06.267
+Ta cần tìm số nguyên không
+âm nhỏ nhất thỏa mãn.
 
-00:00:14.200 --> 00:00:19.400
-Khi x bằng năm, gói A có giá hai mươi hai, thấp hơn giá hai mươi lăm của gói B.
+00:00:06.467 --> 00:00:09.800
+Khi x bằng bốn, cả hai
+gói đều có giá hai mươi.
 
-00:00:19.867 --> 00:00:26.400
-Mỗi bước, gói B tăng nhiều hơn gói A ba đơn vị. Vì thế, năm là số nguyên nhỏ nhất thỏa mãn.
+00:00:10.000 --> 00:00:12.200
+Bằng giá thì chưa rẻ hơn.
+
+00:00:12.400 --> 00:00:15.533
+Khi x bằng năm, gói A
+có giá hai mươi hai.
+
+00:00:15.733 --> 00:00:19.400
+Gói B có giá hai mươi lăm,
+nên gói A rẻ hơn.
+
+00:00:19.600 --> 00:00:23.733
+Trừ hai lần x ở hai vế,
+ta được mười hai nhỏ hơn ba lần x.
+
+00:00:23.933 --> 00:00:28.267
+Vậy x phải lớn hơn bốn,
+và số nguyên nhỏ nhất là năm.

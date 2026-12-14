@@ -1,13 +1,30 @@
 WEBVTT
 
-00:00:00.200 --> 00:00:08.467
-The bars represent one hundred and one hundred and ten. Starting the axis at zero shows the full values.
+00:00:00.067 --> 00:00:04.467
+The left bar shows one hundred.
+The right shows one hundred and ten.
 
-00:00:08.933 --> 00:00:14.133
-Now move the baseline up to ninety. The original values stay the same.
+00:00:04.667 --> 00:00:08.933
+With a zero baseline,
+their heights look similar.
 
-00:00:14.600 --> 00:00:22.533
-Above ninety, the first bar spans ten units and the second spans twenty. The visible height ratio is two.
+00:00:09.133 --> 00:00:12.200
+Now start the axis at ninety.
 
-00:00:23.000 --> 00:00:31.133
-But one hundred and ten divided by one hundred is only one point one. Check the baseline before comparing bars.
+00:00:12.400 --> 00:00:15.000
+Both values stay the same.
+
+00:00:15.200 --> 00:00:18.200
+The visible heights are
+ten and twenty units.
+
+00:00:18.400 --> 00:00:21.467
+The right bar now looks twice as tall.
+
+00:00:21.667 --> 00:00:25.467
+Yet the actual ratio
+is only one point one.
+
+00:00:25.667 --> 00:00:30.067
+Check the baseline before
+comparing the bars.
