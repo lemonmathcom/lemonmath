@@ -871,13 +871,8 @@ function homePage(lang) {
     '<p class="home-progress">' + esc(T.gradeProgress) + '</p></section></div>\n' +
     quickLinks + strengths + examSection + toolsHome(lang, d) +
     '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p>\n' +
-    '<section class="features together" aria-labelledby="tg-h"><h2 id="tg-h">' + esc(T.togetherH) + '</h2><div class="cards tg-cards">' +
-    '<a class="card" href="' + relDir(d, arenaDir(lang)) + '"><span class="cicon tg-ico" aria-hidden="true">🏟️</span><h3>' + esc(T.arTitle) + '</h3><p>' + esc(T.togetherAr) + '</p></a>' +
-    (API_URL ? '<a class="card" href="' + relDir(d, groupsDir(lang)) + '"><span class="cicon tg-ico" aria-hidden="true">👥</span><h3>' + esc(T.grTitle) + '</h3><p>' + esc(T.togetherGr) + '</p></a>' : '') + '</div></section>\n' +
-    '<section class="features loop" aria-labelledby="loop-h"><h2 id="loop-h">' + esc(T.loopH) + '</h2><ol class="feat-grid loop-grid">' +
-    T.loop.map((f, i) => '<li class="feat"><span class="feat-ico loop-n">' + (i + 1) + '</span><h3>' + esc(f[0]) + '</h3><p>' + esc(f[1]) + '</p></li>').join('') + '</ol>' +
-    '<p class="loop-teach">' + esc(T.loopParent) + ' <a href="' + relDir(d, parentsDir(lang)) + '">' + esc(T.loopParentLink) + ' →</a></p>' +
-    '<p class="loop-teach">' + esc(T.loopTeach) + ' <a href="' + relDir(d, teachersDir(lang)) + '">' + esc(T.teachTitle) + ' →</a></p></section>\n' +
+    // "Học cùng nhau" and "Bốn bước tự học" left the home page (14/12/2026, owner: "có"): the arena and groups stay in the Practice menu,
+    // parents and teachers have their own links at the top of the page.
     aiRole +
     '<p class="off-promo"><a class="off-link" href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offHome[0]) + '</a> ' + esc(T.offHome[1]) + '</p>\n' +
     '<details class="featured home-more"><summary id="g10-h">' + esc(T.featuredG10) + '</summary><div class="cards">' + g10.chapters.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div></details>';
@@ -933,8 +928,8 @@ function gradePage(lang, g) {
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +
     '<nav class="pager" aria-label="' + esc(T.gradeNav) + '">' +
-    (prev ? '<a class="pager-prev" href="' + relDir(d, gradeDir(lang, prev)) + '"><small>← ' + esc(T.prev) + '</small><span>' + esc(gName(lang, prev)) + '</span></a>' : '<span></span>') +
-    (next ? '<a class="pager-next" href="' + relDir(d, gradeDir(lang, next)) + '"><small>' + esc(T.next) + ' →</small><span>' + esc(gName(lang, next)) + '</span></a>' : '<span></span>') + '</nav>';
+    (prev ? '<a class="pager-prev" href="' + relDir(d, gradeDir(lang, prev)) + '"><small>← ' + esc(g.exam ? T.prev : T.prevGrade) + '</small><span>' + esc(gName(lang, prev)) + '</span></a>' : '<span></span>') +
+    (next ? '<a class="pager-next" href="' + relDir(d, gradeDir(lang, next)) + '"><small>' + esc(g.exam ? T.next : T.nextGrade) + ' →</small><span>' + esc(gName(lang, next)) + '</span></a>' : '<span></span>') + '</nav>';
   const gTitle = g.exam ? T.examTitle(g[lang]) : T.gradeTitle(g.n);
   const title = gTitle + ' | ' + site.name;
   const desc = g.exam ? clip(g.facts[lang] + ' ' + g.summary[lang], 160) : full ? T.gradeFullDesc(g.n, total, g.chapters.length) : T.gradeRoadmapDesc(g.n, g.chapters.length);

@@ -1910,3 +1910,66 @@ ul.feat-grid, ol.feat-grid { list-style: none; padding-left: 0; }
 .foot-base .foot-mark { width: 40px; height: 40px; }
 @media (max-width: 760px) { .foot-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 380px) { .foot-cols { grid-template-columns: 1fr; } }
+
+/* ---------- Soft and smooth layer (14/12/2026) ----------
+   Owner asked for a softer, smoother, friendlier look. Sources: NN/g on animation duration (100–300 ms reads as instant but smooth),
+   Material 3 motion (ease-out "emphasized decelerate" for things that enter), Apple HIG (soft, warm depth instead of hard black edges),
+   WCAG 2.3.3 / prefers-reduced-motion (all motion switches off for people who ask for less). Shadows are tinted warm to sit on the lemon paper. */
+:root {
+  --ease: cubic-bezier(.22, .61, .36, 1); --ease-out: cubic-bezier(.16, 1, .3, 1); --dur: .2s;
+  --sh-1: 0 1px 2px rgba(120, 88, 10, .06), 0 4px 14px rgba(120, 88, 10, .07);
+  --sh-2: 0 2px 6px rgba(120, 88, 10, .08), 0 14px 30px rgba(120, 88, 10, .12);
+  --r: 20px;
+}
+:root[data-theme="dark"] { --sh-1: 0 1px 2px rgba(0, 0, 0, .35), 0 6px 18px rgba(0, 0, 0, .28); --sh-2: 0 2px 6px rgba(0, 0, 0, .4), 0 16px 34px rgba(0, 0, 0, .4); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sh-1: 0 1px 2px rgba(0, 0, 0, .35), 0 6px 18px rgba(0, 0, 0, .28); --sh-2: 0 2px 6px rgba(0, 0, 0, .4), 0 16px 34px rgba(0, 0, 0, .4); } }
+html { -webkit-tap-highlight-color: transparent; }
+::selection { background: color-mix(in srgb, var(--lemon) 70%, transparent); color: var(--lemon-ink); }
+h1, h2, h3 { text-wrap: balance; } p, li { text-wrap: pretty; }
+:focus-visible { outline: 3px solid color-mix(in srgb, var(--lvl) 75%, transparent); outline-offset: 3px; border-radius: 10px; }
+
+/* one soft depth for every raised surface */
+.card, .gtile, .feat, .lesson-list a, .pager a, .box, .tool, .level, .gradehead, .paper-head, .fb, .off-hub, .fsvg, .btn, .icon-btn, .lang-btn, .results, .install-bar, .to-top { box-shadow: var(--sh-1); }
+.nav-pop { box-shadow: var(--sh-2); border-radius: 18px; }
+.lesson-list a, .pager a { border-radius: 18px; }
+
+/* gentle, quick movement on everything you can press */
+:is(a.card, .gtile, .lesson-list a, .pager a, .btn, .icon-btn, .lang-btn, .topnav a, .nav-more > summary, .nav-pop a, .side-main a, .nav-ch li a, .nav-ch summary,
+    .home-quick a, .home-grade, .home-audiences a, .home-strengths li > a, .review-card, .lp-level, .tl-home-tile, .tl-chips a, .cr-chip, .jr-step, .par-list a, .ex-sol summary, .results li a) {
+  transition: transform var(--dur) var(--ease-out), box-shadow var(--dur) var(--ease), background-color var(--dur) var(--ease), border-color var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+@media (hover: hover) {
+  :is(a.card, .gtile, .lesson-list a, .pager a, .review-card, .tl-home-tile, .par-list a):hover { transform: translateY(-2px); box-shadow: var(--sh-2); }
+  .btn:hover { transform: translateY(-1px); box-shadow: var(--sh-2); }
+}
+:is(a.card, .gtile, .lesson-list a, .pager a, .btn, .icon-btn, .lang-btn, .home-quick a, .home-grade, .home-audiences a, .home-strengths li > a, .side-main a, .review-card, .tl-home-tile, .par-list a):active { transform: scale(.985); }
+
+/* menus open with a short fade and slide instead of popping */
+@keyframes lm-pop { from { opacity: 0; transform: translateY(-6px) scale(.98); } to { opacity: 1; transform: none; } }
+.nav-more[open] > .nav-pop, .results:not([hidden]) { animation: lm-pop .18s var(--ease-out); transform-origin: top left; }
+.js .sidebar, .js .sidebar.nav-only { transition: transform .32s var(--ease-out), visibility 0s .32s; }
+.js .sidebar.open { transition: transform .32s var(--ease-out), visibility 0s; }
+@keyframes lm-fade { from { opacity: 0; } to { opacity: 1; } }
+.scrim:not([hidden]) { animation: lm-fade .25s var(--ease); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+@media (max-width: 960px) { .js .sidebar, .js .sidebar.nav-only { border-radius: 0 22px 22px 0; box-shadow: var(--sh-2); } }
+
+/* solutions and "see more" open smoothly where the browser can animate to auto height */
+@supports (interpolate-size: allow-keywords) {
+  :root { interpolate-size: allow-keywords; }
+  :is(.ex-sol, .home-more, .nav-ch, .box-solution)::details-content { block-size: 0; overflow: hidden; transition: block-size .28s var(--ease), content-visibility .28s allow-discrete; }
+  :is(.ex-sol, .home-more, .nav-ch, .box-solution)[open]::details-content { block-size: auto; }
+  @media print { :is(.ex-sol, .home-more, .nav-ch, .box-solution)::details-content { block-size: auto !important; overflow: visible; transition: none; } }
+}
+
+/* moving between pages fades softly instead of flashing white; the top bar stays put */
+@view-transition { navigation: auto; }
+.topbar { view-transition-name: lm-topbar; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .22s; animation-timing-function: var(--ease); }
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  :root { interpolate-size: numeric-only; }
+  .nav-more[open] > .nav-pop, .results:not([hidden]), .scrim:not([hidden]) { animation: none; }
+  :is(a.card, .gtile, .lesson-list a, .pager a, .btn, .review-card, .tl-home-tile, .par-list a):is(:hover, :active) { transform: none; }
+}
+@media print { .card, .gtile, .feat, .lesson-list a, .pager a, .box, .tool, .level, .gradehead, .paper-head, .fb, .off-hub, .fsvg, .btn { box-shadow: none !important; transform: none !important; } }
