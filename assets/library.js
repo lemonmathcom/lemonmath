@@ -1,7 +1,8 @@
 'use strict';
 
 function createLibraryPager(count, refresh) {
-  const pageSize = 12;
+  const sizes = [12, 24, 36, 48];
+  let pageSize = sizes[0];
   const vi = document.documentElement.lang.startsWith('vi');
   const grid = document.getElementById('library-results');
   const top = createControls(vi ? 'Phân trang đầu danh sách' : 'Resource pages above results');
@@ -34,21 +35,32 @@ function createLibraryPager(count, refresh) {
       event.preventDefault();
       navigate(pageUrl(input.valueAsNumber).href);
     });
-    return { pager, jump, input, total };
+    const sizeLabel = document.createElement('label');
+    sizeLabel.className = 'library-page-size';
+    const size = document.createElement('select');
+    size.setAttribute('aria-controls', grid.id);
+    for (const value of sizes) size.add(new Option(String(value), String(value)));
+    sizeLabel.append(size, vi ? 'tài liệu mỗi trang' : 'items per page');
+    size.addEventListener('change', () => navigate(pageUrl(1, Number(size.value)).href));
+    return { pager, jump, input, total, sizeLabel, size };
   }
 
-  function pageUrl(page) {
+  function pageUrl(page, limit = pageSize) {
     const url = new URL(location.href);
     url.searchParams.delete('hien');
+    if (limit === sizes[0]) url.searchParams.delete('pageSize');
+    else url.searchParams.set('pageSize', limit);
     if (page > 1) url.searchParams.set('page', page);
     else url.searchParams.delete('page');
     return url;
   }
 
-  function renderPager({ pager, jump, input, total }, page, pages) {
+  function renderPager({ pager, jump, input, total, sizeLabel, size }, page, pages) {
     pager.replaceChildren();
-    pager.hidden = pages < 2;
-    if (pager.hidden) return;
+    pager.hidden = pages === 0;
+    size.value = String(pageSize);
+    pager.append(sizeLabel);
+    if (pages < 2) return;
 
     function addLink(number, text, label) {
       const link = document.createElement('a');
@@ -94,6 +106,8 @@ function createLibraryPager(count, refresh) {
 
   return function pageItems(matches) {
     const params = new URLSearchParams(location.search);
+    const requestedSize = Number(params.get('pageSize'));
+    pageSize = sizes.includes(requestedSize) ? requestedSize : sizes[0];
     const previousLimit = Number(params.get('hien'));
     const requestedPage = Number(params.get('page') || Math.ceil(previousLimit / pageSize) || 1);
     const pages = Math.ceil(matches.length / pageSize);
