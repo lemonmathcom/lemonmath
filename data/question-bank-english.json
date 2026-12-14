@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 50885,
+  "questionCount": 50891,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -56479,6 +56479,19 @@
     "0a5277d20a863aabcbcc3df6": {"source":"[[LM0]]Gọi quãng đường là [[LM1]] (km). Thời gian về nhiều hơn thời gian đi [[LM2]] phút, tức [[LM3]] giờ. Ta có [[LM4]], suy ra [[LM5]] (km).[[LM6]]\n","en":"[[LM0]]Let the distance be [[LM1]] (km). The return trip takes [[LM2]] minutes longer, equivalent to [[LM3]] of an hour. Thus [[LM4]], which gives [[LM5]] (km).[[LM6]]\n"},
     "9c35d7c7d99a9b4934706d65": {"source":"Bài III.[[LMONE0]]","en":"Exercise III.[[LMONE0]]"},
     "2274a60d5f03e4e8613aa555": {"source":"[[LM0]]Cho hai biểu thức [[LM1]] và [[LM2]] với [[LM3]].\nTính giá trị của biểu thức [[LM4]] khi [[LM5]].[[LM6]]\n","en":"[[LM0]]Consider [[LM1]] and [[LM2]], where [[LM3]].\nEvaluate [[LM4]] when [[LM5]].[[LM6]]\n"},
-    "01997aeca4667ee6c0f89c17": {"source":"[[LM0]]Thay [[LM1]] vào biểu thức ta được [[LM2]].[[LM3]]\n","en":"[[LM0]]Substituting [[LM1]] gives [[LM2]].[[LM3]]\n"}
+    "01997aeca4667ee6c0f89c17": {"source":"[[LM0]]Thay [[LM1]] vào biểu thức ta được [[LM2]].[[LM3]]\n","en":"[[LM0]]Substituting [[LM1]] gives [[LM2]].[[LM3]]\n"},
+    "cf6a94b2871b99ac03cf2100": {"source":"Đề học kỳ [[LMONE0]] Toán [[LM1]] năm [[LM2]] – [[LM3]] phòng GD&ĐT Ý Yên – Nam Định","en":"Semester [[LMONE0]] Mathematics Exam, Grade [[LM1]], [[LM2]]–[[LM3]], Ý Yên Department of Education and Training, Nam Định"},
+    "fe6e7adc51861d17a5172b1c": {"source":"[[LM0]]Chỉ [[LM1]] là tích các biến với số mũ nguyên không âm. Hai biểu thức đầu là tổng hoặc hiệu, còn biểu thức cuối có biến ở mẫu.[[LM2]]\n","en":"[[LM0]]Only [[LM1]] is a product of variables with nonnegative integer exponents. The first two expressions are a sum and a difference, and the last has a variable in the denominator.[[LM2]]\n"},
+    "26e8efb8d1e07299215abd43": {"source":"[[LM0]]Trong các đa thức sau đây, đa thức nào là đa thức thu gọn?[[LM1]]\n","en":"[[LM0]]Which of the following polynomials is in simplified form?[[LM1]]\n"},
+    "5eb11b16f694c1cc6d516ec7": {"source":"[[LM0]]Các hạng tử của [[LM1]] đôi một không đồng dạng nên đa thức đã thu gọn.[[LM2]]\n","en":"[[LM0]]No two terms of [[LM1]] are like terms, so the polynomial is in simplified form.[[LM2]]\n"},
+    "019e6e06361206180b0e4057": {"source":"[[LM0]]Nếu hình bình hành [[LM1]] có [[LM2]] thì góc [[LM3]] có số đo bằng[[LM4]]\n","en":"[[LM0]]If parallelogram [[LM1]] satisfies [[LM2]], what is the measure of angle [[LM3]]?[[LM4]]\n"},
+    "08267fb22e2f8abfa4995921": {"source":"[[LM0]]Trong hình bình hành [[LM1]], các góc kề một cạnh bù nhau, nên [[LM2]].\nSuy ra [[LM3]].[[LM4]]\n","en":"[[LM0]]In parallelogram [[LM1]], consecutive angles are supplementary, so [[LM2]].\nTherefore, [[LM3]].[[LM4]]\n"},
+    "3969cbb36001a9a4a2c531d0": {"source":"[[LM0]]Phát biểu nào sau đây là một dấu hiệu nhận biết hình thang cân?[[LM1]]\n","en":"[[LM0]]Which of the following conditions is sufficient for a trapezoid to be isosceles?[[LM1]]\n"},
+    "2a9c624b3a441eb4177be636": {"source":"[[LM0]]Hình thang có hai góc bằng nhau là hình thang cân.[[LM1]]\n","en":"[[LM0]]A trapezoid with two equal angles is isosceles.[[LM1]]\n"},
+    "586519ae498ee3b499d12d40": {"source":"[[LM0]]Hình thang có hai đường chéo bằng nhau là hình thang cân.[[LM1]]\n","en":"[[LM0]]A trapezoid with equal diagonals is isosceles.[[LM1]]\n"},
+    "2b2f792c2bcfffe959922ff5": {"source":"[[LM0]]Hình thang có hai cạnh bằng nhau là hình thang cân.[[LM1]]\n","en":"[[LM0]]A trapezoid with two equal sides is isosceles.[[LM1]]\n"},
+    "d25ac9bdb67ba756f4a1c423": {"source":"[[LM0]]Hình thang có hai cạnh bên vuông góc là hình thang cân.[[LM1]]\n","en":"[[LM0]]A trapezoid whose legs are perpendicular to each other is isosceles.[[LM1]]\n"},
+    "1e27815ca94157f4439112c3": {"source":"[[LM0]]Theo dấu hiệu nhận biết hình thang cân: Hình thang có hai đường chéo bằng nhau là hình thang cân.[[LM1]]\n","en":"[[LM0]]By the equal diagonals criterion, a trapezoid with equal diagonals is isosceles.[[LM1]]\n"},
+    "1899e06daefc829ed4d46526": {"source":"[[LM0]]Phân tích đa thức sau thành nhân tử: [[LM1]][[LM2]]\n","en":"[[LM0]]Factor the following polynomial: [[LM1]][[LM2]]\n"}
   }
 }

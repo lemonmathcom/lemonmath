@@ -3087,6 +3087,14 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "9e486ea6380aac54cad283f3b6a8816c82f11b83"
+  },
+  "p6e55z": {
+   "grade": 8,
+   "title": "Đề học kỳ 1 Toán 8 năm 2023 – 2024 phòng GD&ĐT Ý Yên – Nam Định",
+   "source": "Phòng GD&ĐT huyện Ý Yên",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "85c2a2fec2e5c6ff0e74ae9b9474be6ec4562a42"
   }
  },
  "questions": [
@@ -36513,6 +36521,127 @@
    "lesson": "g6/g6-multiply-divide-fractions",
    "levels": [
     "VD"
+   ]
+  },
+  {
+   "code": "p6e55z",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Biểu thức nào sau đây là đơn thức?",
+   "options": [
+    "$x^2 + y$",
+    "$x^2 - y$",
+    "$x^2 \\cdot y$",
+    "$x^2 : y$"
+   ],
+   "answer": "C",
+   "solution": "Chỉ $x^2\\cdot y$ là tích các biến với số mũ nguyên không âm. Hai biểu thức đầu là tổng hoặc hiệu, còn biểu thức cuối có biến ở mẫu.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "p6e55z",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Trong các đa thức sau đây, đa thức nào là đa thức thu gọn?",
+   "options": [
+    "$x^3y - 4x^3y$",
+    "$x^2 + xy + y^2 + xy$",
+    "$2x^2 - x^2 + y^2$",
+    "$x^2 + 2xy + y^2 + 2$"
+   ],
+   "answer": "D",
+   "solution": "Các hạng tử của $x^2+2xy+y^2+2$ đôi một không đồng dạng nên đa thức đã thu gọn.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "p6e55z",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Khai triển hằng đẳng thức $(2x - y)^2$ được kết quả là",
+   "options": [
+    "$4x^2 - y^2$",
+    "$4x^2 - 2xy + y^2$",
+    "$4x^2 - 4xy + y^2$",
+    "$2x^2 - 4xy + y^2$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng hằng đẳng thức bình phương của một hiệu: $(a - b)^2 = a^2 - 2ab + b^2$.\nTa có: $(2x - y)^2 = (2x)^2 - 2 \\cdot (2x) \\cdot y + y^2 = 4x^2 - 4xy + y^2$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "p6e55z",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Hình bình hành",
+   "variant": false,
+   "prompt": "Nếu hình bình hành $ABCD$ có $\\widehat{B} = 100^\\circ$ thì góc $\\widehat{C}$ có số đo bằng",
+   "options": [
+    "$80^\\circ$",
+    "$90^\\circ$",
+    "$100^\\circ$",
+    "$110^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Trong hình bình hành $ABCD$, các góc kề một cạnh bù nhau, nên $\\widehat{B} + \\widehat{C} = 180^\\circ$.\nSuy ra $\\widehat{C} = 180^\\circ - \\widehat{B} = 180^\\circ - 100^\\circ = 80^\\circ$.",
+   "lesson": "g8/parallelograms",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "p6e55z",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hình thang cân",
+   "variant": false,
+   "prompt": "Phát biểu nào sau đây là một dấu hiệu nhận biết hình thang cân?",
+   "options": [
+    "Hình thang có hai góc bằng nhau là hình thang cân.",
+    "Hình thang có hai đường chéo bằng nhau là hình thang cân.",
+    "Hình thang có hai cạnh bằng nhau là hình thang cân.",
+    "Hình thang có hai cạnh bên vuông góc là hình thang cân."
+   ],
+   "answer": "B",
+   "solution": "Theo dấu hiệu nhận biết hình thang cân: Hình thang có hai đường chéo bằng nhau là hình thang cân.",
+   "lesson": "g8/isosceles-trapeziums",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "p6e55z",
+   "type": "tl",
+   "anchor": "cau-10-2a",
+   "title": "Câu 10.2a",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "variant": false,
+   "prompt": "Phân tích đa thức sau thành nhân tử: $x^4 - 2x^3 + x^2$",
+   "options": [],
+   "answer": "$x^2(x - 1)^2$",
+   "solution": "$x^4 - 2x^3 + x^2 = x^2(x^2 - 2x + 1) = x^2(x - 1)^2$.",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "TH"
    ]
   }
  ]
