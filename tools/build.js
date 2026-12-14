@@ -524,7 +524,7 @@ function shell(o) {
   const here = (() => {
     const owners = [['grades', levelDir(lang, 'primary')], ['grades', levelDir(lang, 'middle')], ['grades', levelDir(lang, 'high')], ['exams', examsDir(lang)], ['tools', toolsDir(lang)],
       ['parents', parentsDir(lang)], ['teach', teachersDir(lang)], ['teach', questionBankDir(lang)], ['practice', insightDir(lang)], ['practice', journeyDir(lang)], ['practice', arenaDir(lang)],
-      ['resources', libraryDir(lang)], ['resources', formulasDir(lang)], ['resources', paperDir(lang)], ['resources', offlineDir(lang)]]
+      ['resources', libraryDir(lang)], ['resources', formulasDir(lang)], ['resources', paperDir(lang)], ['resources', offlineDir(lang)], ['resources', handbooksDir(lang)]]
       .concat(grades.map((g) => ['grades', gradeDir(lang, g)]))
       .concat(API_URL ? [['practice', studentResultsDir(lang)], ['practice', groupsDir(lang)], ['teach', classroomDir(lang)], ['parents', newsDir(lang)]] : [])
       .concat(practiceTool ? [['practice', toolDir(lang, practiceTool)]] : []).concat(worksheetTool ? [['resources', toolDir(lang, worksheetTool)]] : []);
@@ -545,7 +545,7 @@ function shell(o) {
     item(journeyDir(lang), T.jrNav, D.journey), item(arenaDir(lang), T.arNav, D.arena), API_URL ? item(groupsDir(lang), T.grNav, D.groups) : '',
     API_URL ? item(studentResultsDir(lang), T.studentResults, T.studentResultsDesc) : ''].filter(Boolean);
   const examBank = pastPaperTrack ? examTarget(lang, pastPaperTrack) : null;
-  const resourceItems = [item(libraryDir(lang), libraryText[lang].nav, D.library), examBank ? item(examBank, pastPaperTrack[lang], T.navExamBank) : '',
+  const resourceItems = [item(handbooksDir(lang), HB_TEXT[lang].nav, HB_TEXT[lang].navDesc), item(libraryDir(lang), libraryText[lang].nav, D.library), examBank ? item(examBank, pastPaperTrack[lang], T.navExamBank) : '',
     item(questionBankDir(lang), questionBankText[lang].title, D.bank), item(formulasDir(lang), T.fcTitle, D.formulas),
     worksheetTool ? item(toolDir(lang, worksheetTool), worksheetTool.name[lang], D.worksheet) : '', item(paperDir(lang), T.paper, D.paper), item(offlineDir(lang), T.offlineNav, D.offline)].filter(Boolean);
   const group = (key, label, items, right) => '<details class="nav-more' + (here === key ? ' here' : '') + '"><summary>' + esc(label) + '</summary><div class="nav-pop' + (right ? ' nav-pop-r' : '') + '">' + items.join('') + '</div></details>';
@@ -559,14 +559,14 @@ function shell(o) {
   const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') +
     sideHead(T.navPractice) + NL(insightDir(lang), INSIGHT[lang].name) + (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') +
     NL(journeyDir(lang), T.jrNav) + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) + NL(studentResultsDir(lang), T.studentResults) : '') +
-    sideHead(T.navResources) + NL(libraryDir(lang), libraryText[lang].nav) + (examBank ? NL(examBank, pastPaperTrack[lang]) : '') + NL(questionBankDir(lang), questionBankText[lang].title) +
+    sideHead(T.navResources) + NL(handbooksDir(lang), HB_TEXT[lang].nav) + NL(libraryDir(lang), libraryText[lang].nav) + (examBank ? NL(examBank, pastPaperTrack[lang]) : '') + NL(questionBankDir(lang), questionBankText[lang].title) +
     NL(formulasDir(lang), T.fcTitle) + (worksheetTool ? NL(toolDir(lang, worksheetTool), worksheetTool.name[lang]) : '') + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
     sideHead(T.navFor) + NL(parentsDir(lang), T.parents) + teachItems.map((x) => x.k === 'home' ? NL(x.dir, x.name) : '<a class="side-sub" href="' + relDir(d, x.dir) + x.hash + '">' + esc(x.name) + '</a>').join('');
   // Footer in four labelled columns (14/12/2026, grouped links read faster than one long row); the report link and print button stay.
   const fcol = (title, links) => '<div class="foot-col"><p class="foot-h">' + esc(title) + '</p>' + links.filter(Boolean).join('') + '</div>';
   const FL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
   const footCols = '<nav class="foot-cols" aria-label="' + esc(T.aboutNav) + '">' +
-    fcol(T.footCols[0], [FL(homeDir(lang), T.allGrades, '#grades'), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
+    fcol(T.footCols[0], [FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
     fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
     fcol(T.footCols[2], [FL(parentsDir(lang), T.parents), FL(teachersDir(lang), T.teachMenuH), FL(packItem.dir, packItem.name, packItem.hash), API_URL ? FL(newsDir(lang), '📬 ' + T.sub.nav) : '']) +
     fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
@@ -958,6 +958,7 @@ function chapterPage(lang, ch) {
     '<ol class="lesson-list">\n' + items + '\n</ol>\n' +
     (hasReview(ch) ? '<a class="review-card" href="' + relDir(d, reviewDir(lang, ch)) + '"><b>📝 ' + esc(T.review.cardH) + '</b><span>' + esc(T.review.cardText) + '</span></a>\n' : '') +
     levelPractice(lang, d, ch, 'lp-chapter') +
+    chapterHandbookLinks(lang, d, ch) +
     (ch.pack && ch.pack[lang] ? '<p class="pack-link"><a href="' + relDir(d, packDir(lang, ch)) + '">🖨 ' + esc(T.review.packLink) + '</a> <small>' + esc(T.review.packNote) + '</small></p>\n' : '') +
     offBox(lang, d, g, ch);
   const title = seoTitle(g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
@@ -1311,6 +1312,127 @@ function parentArticlePage(lang, a) {
     author: { '@type': 'Organization', name: site.name, url: site.url }, publisher: { '@type': 'Organization', name: site.name, url: site.url } };
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || (meta.title + ' | ' + site.name), description: meta.description, body, ogType: 'article',
     jsonld: [article, crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.parents, url: abs(pd) }, { name: meta.title, url: abs(d) }])] }), a.modified || date);
+}
+
+/*
+ * Topic handbooks (cẩm nang chuyên đề, 14/12/2026, owner: "cẩm nang tứ giác, phương trình, dãy số… gồm kiến thức hệ thống,
+ * các dạng toán, ví dụ minh họa và bài luyện tập có kèm lời giải", grade by grade). One Markdown file per handbook and
+ * language, same file name in both: content/<lang>/handbooks/<id>.md, frontmatter title, slug, grade (1–12), optional
+ * chapter (curriculum chapter id, links the handbook from that chapter page and back), order, description.
+ * Body uses the lesson syntax (:::definition, :::theorem, :::example, :::warning, :::exercise ::hint ::solution).
+ * Pages: /vi/cam-nang/<slug>/ and /handbooks/<slug>/, index /vi/cam-nang/ and /handbooks/ grouped by grade.
+ * The printable PDF, when present, is assets/handbooks/<lang>/<id>.pdf (tools/guide/make_handbooks.py).
+ */
+const HB_DIR = { vi: 'cam-nang', en: 'handbooks' };
+const handbooksDir = (lang) => px.join(LANG[lang].prefix, HB_DIR[lang]);
+const handbookDir = (lang, h) => px.join(handbooksDir(lang), h.meta.slug);
+const HANDBOOKS = { vi: [], en: [] };
+/* The list of handbooks, written or planned (data/handbooks.json: [{ id, grade, chapter, vi, en }]); the index shows planned ones as "being written". */
+const HB_PLAN = (() => { const f = path.join(ROOT, 'data', 'handbooks.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).handbooks || [] : []; })();
+const HB_TEXT = {
+  vi: { nav: 'Cẩm nang chuyên đề', navDesc: 'Kiến thức hệ thống, các dạng toán, bài luyện có lời giải', title: 'Cẩm nang Toán theo chuyên đề',
+    lead: 'Mỗi cẩm nang gói gọn một chuyên đề: kiến thức cần nhớ được hệ thống lại, các dạng toán thường gặp kèm phương pháp và ví dụ giải chi tiết, những lỗi hay mắc, rồi bài luyện tập có lời giải đầy đủ để bạn tự đối chiếu. Đọc trên web hoặc tải bản PDF để in.',
+    how: 'Cách dùng hiệu quả: đọc phần kiến thức, che lời giải và thử tự làm từng ví dụ, làm hết bài luyện tập rồi mới mở lời giải, ghi lỗi sai vào sổ.',
+    gradeH: (n) => 'Toán lớp ' + n, levels: { primary: 'Tiểu học', middle: 'Trung học cơ sở', high: 'Trung học phổ thông' },
+    read: 'Đọc cẩm nang', pdf: 'Tải PDF để in', count: (n, all) => n + '/' + all + ' cẩm nang đã có', soon: 'Đang soạn', all: 'Tất cả cẩm nang', lesson: 'Bài học của chương', review: 'Ôn tập chương',
+    chapterLink: 'Cẩm nang chuyên đề', chapterNote: 'kiến thức hệ thống, dạng toán và bài luyện có lời giải', prev: 'Cẩm nang trước', next: 'Cẩm nang tiếp theo',
+    meta: (n) => 'Cẩm nang · Toán lớp ' + n, exercises: (n) => n + ' bài luyện tập có lời giải', jump: 'Chọn lớp' },
+  en: { nav: 'Topic handbooks', navDesc: 'Key ideas in one place, problem types, practice with solutions', title: 'Maths topic handbooks',
+    lead: 'Each handbook covers one topic: the key ideas gathered in one place, the usual problem types with a method and fully worked examples, common mistakes, then practice questions with complete solutions to check your work. Read it online or download the PDF to print.',
+    how: 'How to get the most out of it: read the key ideas, cover each worked example and try it yourself, do all the practice before opening the solutions, and keep a notebook of your mistakes.',
+    gradeH: (n) => 'Grade ' + n + ' maths', levels: { primary: 'Primary school', middle: 'Lower secondary school', high: 'Upper secondary school' },
+    read: 'Read the handbook', pdf: 'Download the PDF', count: (n, all) => n + ' of ' + all + ' handbooks ready', soon: 'Being written', all: 'All handbooks', lesson: 'Lessons of this chapter', review: 'Chapter review',
+    chapterLink: 'Topic handbook', chapterNote: 'key ideas, problem types and practice with solutions', prev: 'Previous handbook', next: 'Next handbook',
+    meta: (n) => 'Handbook · Grade ' + n + ' maths', exercises: (n) => n + ' practice questions with solutions', jump: 'Choose a grade' }
+};
+function loadHandbooks() {
+  const ids = {};
+  LANGS.forEach((lang) => {
+    const dir = path.join(ROOT, 'content', lang, 'handbooks');
+    if (!fs.existsSync(dir)) return;
+    fs.readdirSync(dir).filter((f) => f.endsWith('.md')).forEach((f) => { (ids[f] = ids[f] || []).push(lang); });
+  });
+  const chapters = new Map([].concat(...grades.map((g) => g.chapters)).map((c) => [c.id, c]));
+  Object.keys(ids).forEach((f) => {
+    if (ids[f].length !== LANGS.length) { fail('content/*/handbooks/' + f + ': cần có đủ bản ở cả hai ngôn ngữ.'); return; }
+    const pages = {};
+    LANGS.forEach((lang) => {
+      const rel = 'content/' + lang + '/handbooks/' + f;
+      const { meta, body } = parseFront(fs.readFileSync(path.join(ROOT, rel), 'utf8'), rel);
+      const grade = grades.find((g) => String(g.n) === String(meta.grade));
+      if (!meta.title || !meta.slug || !/^[a-z0-9-]+$/.test(meta.slug)) { fail(rel + ': cần "title" và "slug" (chữ thường, số, gạch nối).'); return; }
+      if (!grade) { fail(rel + ': "grade" phải là một lớp có trong data/curriculum.json (1–12).'); return; }
+      if (meta.chapter && !chapters.has(meta.chapter)) { fail(rel + ': "chapter" ' + meta.chapter + ' không có trong data/curriculum.json.'); return; }
+      const id = f.replace(/\.md$/, ''), pdf = 'assets/handbooks/' + lang + '/' + id + '.pdf';
+      try {
+        const rendered = render(body, { marked, katex, lang, warn: (m) => warn(rel + ': ' + m) });
+        pages[lang] = { id, meta, rel, grade, chapter: meta.chapter ? chapters.get(meta.chapter) : null, order: Number(meta.order) || 99, rendered,
+          exercises: (body.match(/^:::exercise\b/gm) || []).length, pdf: fs.existsSync(path.join(ROOT, pdf)) ? pdf : '', modified: isoDay(gitDate(rel)) };
+      } catch (e) { fail(rel + ': ' + e.message); }
+    });
+    if (LANGS.every((l) => pages[l])) LANGS.forEach((l) => { pages[l].pair = pages; HANDBOOKS[l].push(pages[l]); });
+  });
+  const planAt = (id) => { const k = HB_PLAN.findIndex((p) => p.id === id); return k < 0 ? 1e6 : k; };
+  LANGS.forEach((l) => HANDBOOKS[l].sort((a, b) => a.grade.n - b.grade.n || planAt(a.id) - planAt(b.id) || a.order - b.order || a.id.localeCompare(b.id)));
+  HB_PLAN.forEach((p) => { if (!grades.some((g) => String(g.n) === String(p.grade)) || (p.chapter && !chapters.has(p.chapter)) || !p.vi || !p.en) fail('data/handbooks.json: mục ' + p.id + ' cần grade, vi, en và chapter có thật.'); });
+}
+const hbGradeId = (lang, n) => (lang === 'vi' ? 'lop-' : 'grade-') + n;
+/* "📘 Topic handbook" links on a chapter page (chapterPage) */
+function chapterHandbookLinks(lang, d, ch) {
+  const H = HB_TEXT[lang], list = HANDBOOKS[lang].filter((h) => h.chapter === ch);
+  return list.map((h) => '<p class="pack-link hb-link"><a href="' + relDir(d, handbookDir(lang, h)) + '">📘 ' + esc(H.chapterLink + ': ' + h.meta.title) + '</a> <small>' + esc(H.chapterNote) + '</small></p>\n').join('');
+}
+function handbookCard(lang, d, h) {
+  const H = HB_TEXT[lang];
+  if (h.planned) return '<li class="hb-card hb-soon"><span class="hb-main"><b>' + esc(h.title) + '</b><small>' + esc(H.soon) + '</small></span></li>';
+  return '<li class="hb-card"><a class="hb-main" href="' + relDir(d, handbookDir(lang, h)) + '"><b>' + esc(h.meta.title) + '</b><span>' + esc(h.meta.description || '') + '</span>' +
+    (h.exercises ? '<small>' + esc(H.exercises(h.exercises)) + '</small>' : '') + '</a>' +
+    (h.pdf ? '<a class="hb-pdf" href="' + esc(relFile(d, h.pdf)) + '" download>⬇ PDF</a>' : '') + '</li>';
+}
+function handbooksHub(lang) {
+  const T = UI[lang], H = HB_TEXT[lang], d = handbooksDir(lang), alt = handbooksDir(other(lang));
+  // every handbook of the plan, in its order, then any written handbook the plan does not list yet
+  const byGrade = grades.filter((g) => !g.exam).map((g) => {
+    const plan = HB_PLAN.filter((p) => String(p.grade) === String(g.n));
+    const written = HANDBOOKS[lang].filter((h) => h.grade === g);
+    const list = plan.map((p) => written.find((h) => h.id === p.id) || { planned: true, title: p[lang] }).concat(written.filter((h) => !plan.some((p) => p.id === h.id)));
+    return { g, list, done: written.length };
+  }).filter((x) => x.list.length);
+  const jump = '<nav class="hb-jump" aria-label="' + esc(H.jump) + '">' + byGrade.map((x) => '<a href="#' + hbGradeId(lang, x.g.n) + '">' + esc(gName(lang, x.g)) + '</a>').join('') + '</nav>\n';
+  let lastLevel = '';
+  const sections = byGrade.map((x) => {
+    const head = x.g.level !== lastLevel ? '<h2 class="hb-level">' + esc(H.levels[x.g.level] || '') + '</h2>\n' : '';
+    lastLevel = x.g.level;
+    return head + '<section class="hb-grade" id="' + hbGradeId(lang, x.g.n) + '"><h3>' + esc(H.gradeH(x.g.n)) + ' <small>' + esc(H.count(x.done, x.list.length)) + '</small></h3><ul class="hb-list">' +
+      x.list.map((h) => handbookCard(lang, d, h)).join('') + '</ul></section>\n';
+  }).join('');
+  const body = '<article class="lesson about hb-hub"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
+    '<h1>📘 ' + esc(H.title) + '</h1>\n<p class="lead">' + esc(H.lead) + '</p>\n<p class="hb-how">' + esc(H.how) + '</p>\n' + jump + sections + '</article>';
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(H.title), description: clip(H.lead, 160), body, styles: ['assets/handbooks.css'],
+    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: H.title, url: abs(d) }])] }), maxDay(HANDBOOKS[lang].map((h) => h.modified).concat(isoDay(gitDate('data/handbooks.json')))));
+}
+function handbookPage(lang, h) {
+  const T = UI[lang], H = HB_TEXT[lang], d = handbookDir(lang, h), alt = handbookDir(other(lang), h.pair[other(lang)]), hub = handbooksDir(lang), g = h.grade, r = h.rendered;
+  const same = HANDBOOKS[lang].filter((x) => x.grade === g), i = same.indexOf(h), prev = same[i - 1], next = same[i + 1];
+  const toc = r.headings.length >= 3 ? '<nav class="toc" aria-label="' + esc(T.onThisPage) + '"><p class="toc-title">' + esc(T.onThisPage) + '</p><ol>' + r.headings.map((x) => '<li><a href="#' + x.id + '">' + x.html + '</a></li>').join('') + '</ol></nav>' : '';
+  const ch = h.chapter;
+  const related = ch ? '<p class="hb-related"><a href="' + relDir(d, chapterDir(lang, ch)) + '">📚 ' + esc(H.lesson) + ': ' + esc(ch[lang]) + '</a>' +
+    (hasReview(ch) ? ' <a href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(H.review) + '</a>' : '') + '</p>\n' : '';
+  const pager = '<nav class="pager" aria-label="' + esc(H.all) + '">\n' +
+    (prev ? '<a class="pager-prev" href="' + relDir(d, handbookDir(lang, prev)) + '"><small>← ' + esc(H.prev) + '</small><span>' + esc(prev.meta.title) + '</span></a>' : '<span></span>') + '\n' +
+    (next ? '<a class="pager-next" href="' + relDir(d, handbookDir(lang, next)) + '"><small>' + esc(H.next) + ' →</small><span>' + esc(next.meta.title) + '</span></a>'
+      : '<a class="pager-next" href="' + relDir(d, hub) + '#' + hbGradeId(lang, g.n) + '"><small>' + esc(T.end) + '</small><span>' + esc(H.all) + '</span></a>') + '\n</nav>';
+  const date = h.modified ? ' · ' + esc(T.updated) + ' <time datetime="' + h.modified + '">' + new Date(h.modified + 'T00:00:00Z').toLocaleDateString(LANG[lang].locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) + '</time>' : '';
+  const body = '<article class="lesson hb-page" data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, hub) + '">' + esc(H.title) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, hub) + '#' + hbGradeId(lang, g.n) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
+    '<h1>' + esc(h.meta.title) + '</h1>\n<p class="meta">' + esc(H.meta(g.n)) + date + '</p>\n' +
+    pageActions(lang, d, { before: h.pdf ? '<a class="btn" href="' + esc(relFile(d, h.pdf)) + '" download>⬇ ' + esc(H.pdf) + '</a> ' : '' }) + related + toc + '\n' +
+    '<div class="prose">\n' + resolveLinks(r.html, d, lang, h.rel) + '\n</div>\n' + (ch ? levelPractice(lang, d, ch) : '') + '</article>\n' + pager;
+  const learning = { '@context': 'https://schema.org', '@type': 'LearningResource', name: h.meta.title, description: h.meta.description, url: abs(d), inLanguage: LANG[lang].htmlLang,
+    learningResourceType: lang === 'vi' ? 'cẩm nang chuyên đề' : 'topic handbook', educationalLevel: gName(lang, g), author: { '@type': 'Organization', name: site.name, url: site.url + '/' } };
+  if (h.modified) learning.dateModified = h.modified;
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(h.meta.seotitle || h.meta.title + ' | ' + (lang === 'vi' ? 'Toán lớp ' + g.n : 'Grade ' + g.n + ' Maths')), description: h.meta.description, ogType: 'article', body,
+    math: r.math > 0, level: g.level, styles: ['assets/handbooks.css'],
+    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: H.title, url: abs(hub) }, { name: h.meta.title, url: abs(d) }]), learning] }), h.modified);
 }
 
 /*
@@ -2149,6 +2271,7 @@ async function main() {
   const paper = {}, parents = {}, week = {}, teach = {}, offline = {};
   LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); aiGuide[l] = loadPage(l, 'learning-with-ai'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
   loadParentArticles();
+  loadHandbooks();
   const examsIntro = {};
   LANGS.forEach((l) => { examsIntro[l] = loadPage(l, 'exams'); });
   LANGS.forEach((l) => { const m = teach[l] && /<h2 id="([^"]+)"[^>]*>[^<]*(trực tiếp|live)/i.exec(teach[l].rendered.html); TEACH_LIVE[l] = m ? m[1] : 'tq-app'; });
@@ -2200,6 +2323,7 @@ async function main() {
     if (paper[lang]) aboutPage(lang, paper[lang], paperDir);
     if (parents[lang]) { aboutPage(lang, parents[lang], parentsDir); PARENT_ARTICLES[lang].forEach((a) => parentArticlePage(lang, a)); }
     if (week[lang]) aboutPage(lang, week[lang], weekDir);
+    if (HB_PLAN.length || HANDBOOKS[lang].length) { handbooksHub(lang); HANDBOOKS[lang].forEach((h) => handbookPage(lang, h)); }
     if (teach[lang]) teachersPage(lang, teach[lang], localizedBank);
     if (teach[lang] && LIVE_DB) joinPage(lang);
     if (API_URL) studentResultsPage(lang);

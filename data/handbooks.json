@@ -1,0 +1,285 @@
+{
+ "_note": "Danh sách cẩm nang chuyên đề (đã có và đang soạn), hiện trên /vi/cam-nang/ và /handbooks/. Thêm mục mới vào đúng vị trí theo lớp; id trùng tên tệp content/<lang>/handbooks/<id>.md.",
+ "handbooks": [
+  {
+   "id": "g6-natural-numbers",
+   "grade": 6,
+   "chapter": "g6-natural-numbers",
+   "vi": "Số tự nhiên, lũy thừa và thứ tự thực hiện phép tính",
+   "en": "Natural numbers, powers and order of operations"
+  },
+  {
+   "id": "g6-divisibility",
+   "grade": 6,
+   "chapter": "g6-divisibility",
+   "vi": "Tính chia hết, số nguyên tố, ƯCLN và BCNN",
+   "en": "Divisibility, primes, HCF and LCM"
+  },
+  {
+   "id": "g6-integers",
+   "grade": 6,
+   "chapter": "g6-integers",
+   "vi": "Số nguyên và các phép tính",
+   "en": "Integers and their operations"
+  },
+  {
+   "id": "g6-everyday-shapes",
+   "grade": 6,
+   "chapter": "g6-everyday-shapes",
+   "vi": "Hình phẳng trong thực tiễn: chu vi và diện tích",
+   "en": "Everyday flat shapes: perimeter and area"
+  },
+  {
+   "id": "g6-symmetry",
+   "grade": 6,
+   "chapter": "g6-symmetry",
+   "vi": "Tính đối xứng của hình phẳng",
+   "en": "Symmetry of flat shapes"
+  },
+  {
+   "id": "g6-fractions",
+   "grade": 6,
+   "chapter": "g6-fractions",
+   "vi": "Phân số",
+   "en": "Fractions"
+  },
+  {
+   "id": "g6-decimals",
+   "grade": 6,
+   "chapter": "g6-decimals",
+   "vi": "Số thập phân và tỉ số phần trăm",
+   "en": "Decimals and percentages"
+  },
+  {
+   "id": "g6-basic-geometry",
+   "grade": 6,
+   "chapter": "g6-basic-geometry",
+   "vi": "Điểm, đường thẳng, tia, đoạn thẳng và góc",
+   "en": "Points, lines, rays, segments and angles"
+  },
+  {
+   "id": "g6-data-probability",
+   "grade": 6,
+   "chapter": "g6-data-probability",
+   "vi": "Thống kê và xác suất thực nghiệm (lớp 6)",
+   "en": "Data and experimental probability (Grade 6)"
+  },
+  {
+   "id": "g7-rational-numbers",
+   "grade": 7,
+   "chapter": "g7-rational-numbers",
+   "vi": "Số hữu tỉ",
+   "en": "Rational numbers"
+  },
+  {
+   "id": "g7-real-numbers",
+   "grade": 7,
+   "chapter": "g7-real-numbers",
+   "vi": "Số thực, căn bậc hai số học và giá trị tuyệt đối",
+   "en": "Real numbers, square roots and absolute value"
+  },
+  {
+   "id": "g7-angles-parallel-lines",
+   "grade": 7,
+   "chapter": "g7-angles-parallel-lines",
+   "vi": "Góc và đường thẳng song song",
+   "en": "Angles and parallel lines"
+  },
+  {
+   "id": "g7-congruent-triangles",
+   "grade": 7,
+   "chapter": "g7-congruent-triangles",
+   "vi": "Tam giác bằng nhau",
+   "en": "Congruent triangles"
+  },
+  {
+   "id": "g7-collecting-data",
+   "grade": 7,
+   "chapter": "g7-collecting-data",
+   "vi": "Thu thập và biểu diễn dữ liệu (lớp 7)",
+   "en": "Collecting and presenting data (Grade 7)"
+  },
+  {
+   "id": "g7-proportion",
+   "grade": 7,
+   "chapter": "g7-proportion",
+   "vi": "Tỉ lệ thức và đại lượng tỉ lệ",
+   "en": "Proportions and proportional quantities"
+  },
+  {
+   "id": "g7-algebraic-expressions",
+   "grade": 7,
+   "chapter": "g7-algebraic-expressions",
+   "vi": "Biểu thức đại số và đa thức một biến",
+   "en": "Algebraic expressions and polynomials in one variable"
+  },
+  {
+   "id": "g7-events-probability",
+   "grade": 7,
+   "chapter": "g7-events-probability",
+   "vi": "Biến cố và xác suất (lớp 7)",
+   "en": "Events and probability (Grade 7)"
+  },
+  {
+   "id": "g7-triangle-relations",
+   "grade": 7,
+   "chapter": "g7-triangle-relations",
+   "vi": "Quan hệ giữa các yếu tố trong tam giác và các đường đồng quy",
+   "en": "Relations in a triangle and concurrent lines"
+  },
+  {
+   "id": "g7-solids",
+   "grade": 7,
+   "chapter": "g7-solids",
+   "vi": "Hình hộp chữ nhật, hình lập phương và lăng trụ đứng",
+   "en": "Cuboids, cubes and right prisms"
+  },
+  {
+   "id": "g8-polynomials",
+   "grade": 8,
+   "chapter": "g8-polynomials",
+   "vi": "Đa thức nhiều biến và các phép tính",
+   "en": "Polynomials in several variables"
+  },
+  {
+   "id": "g8-special-identities",
+   "grade": 8,
+   "chapter": "g8-special-identities",
+   "vi": "Hằng đẳng thức đáng nhớ và phân tích đa thức thành nhân tử",
+   "en": "Special identities and factorising"
+  },
+  {
+   "id": "g8-quadrilaterals",
+   "grade": 8,
+   "chapter": "g8-quadrilaterals",
+   "vi": "Tứ giác",
+   "en": "Quadrilaterals"
+  },
+  {
+   "id": "g8-thales",
+   "grade": 8,
+   "chapter": "g8-thales",
+   "vi": "Định lí Thalès, đường trung bình và đường phân giác",
+   "en": "Thales' theorem, midlines and angle bisectors"
+  },
+  {
+   "id": "g8-data-and-charts",
+   "grade": 8,
+   "chapter": "g8-data-and-charts",
+   "vi": "Dữ liệu và biểu đồ (lớp 8)",
+   "en": "Data and charts (Grade 8)"
+  },
+  {
+   "id": "g8-algebraic-fractions",
+   "grade": 8,
+   "chapter": "g8-algebraic-fractions",
+   "vi": "Phân thức đại số",
+   "en": "Algebraic fractions"
+  },
+  {
+   "id": "g8-linear-equations",
+   "grade": 8,
+   "chapter": "g8-linear-equations-functions",
+   "vi": "Phương trình bậc nhất một ẩn và giải bài toán bằng cách lập phương trình",
+   "en": "Linear equations and word problems"
+  },
+  {
+   "id": "g8-linear-functions",
+   "grade": 8,
+   "chapter": "g8-linear-equations-functions",
+   "vi": "Hàm số bậc nhất và đồ thị",
+   "en": "Linear functions and their graphs"
+  },
+  {
+   "id": "g8-probability",
+   "grade": 8,
+   "chapter": "g8-probability",
+   "vi": "Xác suất của biến cố (lớp 8)",
+   "en": "Probability of events (Grade 8)"
+  },
+  {
+   "id": "g8-similar-triangles",
+   "grade": 8,
+   "chapter": "g8-similar-triangles",
+   "vi": "Tam giác đồng dạng và định lí Pythagore",
+   "en": "Similar triangles and Pythagoras' theorem"
+  },
+  {
+   "id": "g8-pyramids",
+   "grade": 8,
+   "chapter": "g8-pyramids",
+   "vi": "Hình chóp tam giác đều và hình chóp tứ giác đều",
+   "en": "Regular triangular and square pyramids"
+  },
+  {
+   "id": "g9-simultaneous-equations",
+   "grade": 9,
+   "chapter": "g9-simultaneous-equations",
+   "vi": "Hệ hai phương trình bậc nhất hai ẩn",
+   "en": "Simultaneous linear equations"
+  },
+  {
+   "id": "g9-linear-inequalities",
+   "grade": 9,
+   "chapter": "g9-linear-inequalities",
+   "vi": "Phương trình quy về bậc nhất và bất phương trình bậc nhất một ẩn",
+   "en": "Equations reducible to linear and linear inequalities"
+  },
+  {
+   "id": "g9-roots",
+   "grade": 9,
+   "chapter": "g9-roots",
+   "vi": "Căn bậc hai, căn bậc ba và biến đổi biểu thức chứa căn",
+   "en": "Square roots, cube roots and radical expressions"
+  },
+  {
+   "id": "g9-right-triangle-trig",
+   "grade": 9,
+   "chapter": "g9-right-triangle-trig",
+   "vi": "Tỉ số lượng giác và hệ thức lượng trong tam giác vuông",
+   "en": "Trigonometric ratios and right-triangle relations"
+  },
+  {
+   "id": "g9-circles",
+   "grade": 9,
+   "chapter": "g9-circles",
+   "vi": "Đường tròn",
+   "en": "Circles"
+  },
+  {
+   "id": "g9-quadratics",
+   "grade": 9,
+   "chapter": "g9-quadratics",
+   "vi": "Hàm số y = ax², phương trình bậc hai và định lí Viète",
+   "en": "The function y = ax², quadratic equations and Vieta's theorem"
+  },
+  {
+   "id": "g9-frequency",
+   "grade": 9,
+   "chapter": "g9-frequency",
+   "vi": "Tần số và tần số tương đối",
+   "en": "Frequency and relative frequency"
+  },
+  {
+   "id": "g9-probability-models",
+   "grade": 9,
+   "chapter": "g9-probability-models",
+   "vi": "Xác suất của biến cố trong mô hình xác suất đơn giản",
+   "en": "Probability in simple probability models"
+  },
+  {
+   "id": "g9-inscribed-circumscribed",
+   "grade": 9,
+   "chapter": "g9-inscribed-circumscribed",
+   "vi": "Đường tròn ngoại tiếp, nội tiếp và tứ giác nội tiếp",
+   "en": "Circumcircles, incircles and cyclic quadrilaterals"
+  },
+  {
+   "id": "g9-solids",
+   "grade": 9,
+   "chapter": "g9-solids",
+   "vi": "Hình trụ, hình nón và hình cầu",
+   "en": "Cylinders, cones and spheres"
+  }
+ ]
+}

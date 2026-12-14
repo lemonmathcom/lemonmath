@@ -1,0 +1,22 @@
+/* Topic handbooks (14/12/2026): index /vi/cam-nang/ and /handbooks/, one page per handbook (tools/build.js handbooksHub, handbookPage). */
+.hb-how { padding: 12px 16px; border-left: 4px solid var(--lemon); border-radius: 0 12px 12px 0; background: var(--surface2); }
+.hb-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 1em 0 1.4em; }
+.hb-jump a { padding: 6px 14px; border: 2px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); text-decoration: none; font-weight: 600; }
+.hb-jump a:hover { border-color: var(--lemon); }
+.hb-level { margin-top: 1.6em; }
+.hb-grade { scroll-margin-top: calc(var(--topbar) + 12px); }
+.hb-grade h3 small { margin-left: .4em; color: var(--muted); font-weight: 500; font-size: .85rem; }
+.hb-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 12px; margin: .8em 0 1.4em; padding: 0 !important; list-style: none; }
+.hb-list li { margin: 0 !important; }
+.hb-card { display: flex; flex-direction: column; border: 2px solid var(--line); border-radius: 16px; background: var(--surface); overflow: hidden; }
+.hb-card .hb-main { display: grid; gap: 4px; flex: 1; padding: 14px 16px; color: var(--ink); text-decoration: none; }
+.hb-card a.hb-main:hover b { text-decoration: underline; text-decoration-color: var(--lemon); text-decoration-thickness: 3px; }
+.hb-card .hb-main span { color: var(--muted); font-size: .92rem; }
+.hb-card .hb-main small { color: var(--link); font-weight: 600; }
+.hb-card .hb-pdf { padding: 8px 16px; border-top: 2px solid var(--line); background: var(--surface2); color: var(--ink); font-weight: 600; text-decoration: none; }
+.hb-card .hb-pdf:hover { background: var(--lemon); color: var(--lemon-ink); }
+.hb-card.hb-soon { border-style: dashed; background: transparent; }
+.hb-card.hb-soon b { color: var(--muted); }
+.hb-card.hb-soon small { color: var(--muted); font-weight: 500; }
+.hb-related { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+@media print { .hb-jump, .hb-related { display: none; } }
