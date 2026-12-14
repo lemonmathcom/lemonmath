@@ -3319,6 +3319,62 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "d7e0e29cf416bb0ddfc278853f6b5a99bbb96d58"
+  },
+  "bhf2ar": {
+   "grade": 8,
+   "title": "Đề học kỳ 1 Toán 8 năm 2023 – 2024 phòng GD&ĐT Hải Hậu – Nam Định",
+   "source": "Phòng GD&ĐT Hải Hậu",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "657c19475633356e0a5d2334aef59dd293fda177"
+  },
+  "vvpprf": {
+   "grade": 8,
+   "title": "Đề cuối kì 1 Toán 8 năm 2025 – 2026 trường THCS Ngô Gia Tự – Hà Nội",
+   "source": "Trường THCS Ngô Gia Tự",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "70b3947be1916b05da9cd84b410aaa00c47210d9"
+  },
+  "zb56ns": {
+   "grade": 7,
+   "title": "Đề học kì 2 Toán 7 năm 2023 – 2024 phòng GD&ĐT Hưng Hà – Thái Bình",
+   "source": "Phòng GD&ĐT Hưng Hà",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "ecf9db589acd68c658c7d6e14c1073c727d48647"
+  },
+  "zuxywk": {
+   "grade": 8,
+   "title": "Đề giữa học kì 2 Toán 8 năm 2023 – 2024 phòng GD&ĐT Tân Yên – Bắc Giang",
+   "source": "Phòng GD&ĐT huyện Tân Yên",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "7c81511c77da5feb7015fb6b411141646687c737"
+  },
+  "bm4ejm": {
+   "grade": 9,
+   "title": "Đề giữa kì 2 Toán 9 năm 2025 – 2026 trường THPT Lương Thế Vinh – TP HCM",
+   "source": "Trường THPT Lương Thế Vinh",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "b7bf34361b9ec239f3377eb892e6efcb7d135ffa"
+  },
+  "dbcmex": {
+   "grade": 7,
+   "title": "Đề giữa kì 1 Toán 7 năm 2025 – 2026 trường THCS Ngô Gia Tự – Hà Nội",
+   "source": "Trường THCS Ngô Gia Tự",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "75738338938e78a7aaf3422169a584525d521ebb"
+  },
+  "x5rvhz": {
+   "grade": 7,
+   "title": "Đề học kì 1 Toán 7 năm 2024 – 2025 trường THCS Phan Đình Giót – Hà Nội",
+   "source": "Trường THCS Phan Đình Giót",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "5239eab74b9e35292227a19d9664c31134f81b0a"
   }
  },
  "questions": [
@@ -44331,6 +44387,601 @@
    "answer": "B",
    "solution": "Thu gọn đa thức $Q(x)$:\n$Q(x) = (x^6 - x^6) + (5x^4 - 5x^4) + 4x^5 + x^3 + 6 = 4x^5 + x^3 + 6$.\nĐa thức thu gọn có số mũ lớn nhất của biến $x$ là $5$.\nVậy bậc của đa thức $Q(x)$ là 5.",
    "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "bhf2ar",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Giá trị của đa thức $\\frac{3}{2}xy^2(-4y) + 1$ tại $x = 1$, $y = -1$ là",
+   "options": [
+    "-18.",
+    "18.",
+    "7.",
+    "-7."
+   ],
+   "answer": "C",
+   "solution": "Thu gọn đa thức: $\\frac{3}{2}xy^2(-4y) + 1 = -6xy^3 + 1$. Thay $x = 1, y = -1$ vào ta được: $-6(1)(-1)^3 + 1 = -6(-1) + 1 = 6 + 1 = 7$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "bhf2ar",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "variant": false,
+   "prompt": "Tập hợp tất cả các giá trị của $x$ thỏa mãn $5(x + 2) - x^2 - 2x = 0$ là",
+   "options": [
+    "$\\{-2; 5\\}$",
+    "$\\{-5; 2\\}$",
+    "$\\{5\\}$",
+    "$\\{-2\\}$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình tương đương với: $5(x+2) - x(x+2) = 0 \\Leftrightarrow (x+2)(5-x) = 0 \\Leftrightarrow \\left[\\begin{array}{l} x + 2 = 0 \\\\ 5 - x = 0 \\end{array}\\right. \\Leftrightarrow \\left[\\begin{array}{l} x = -2 \\\\ x = 5 \\end{array}\\right.$.",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "bhf2ar",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
+   "variant": false,
+   "prompt": "Trong các đẳng thức dưới đây, đẳng thức nào đúng?",
+   "options": [
+    "$a^3 + 3a^2 + 3a + 1 = (a + 1)^3$",
+    "$8 + 12y + 6y^2 + y^3 = (8 + y)^3$",
+    "$(3a + 1)^3 = 3a^3 + 9a^2 + 3a + 1$",
+    "$(2x - 1)^3 = 2x^3 - 6x^2y + 6xy - y^3$"
+   ],
+   "answer": "A",
+   "solution": "Áp dụng hằng đẳng thức lập phương của một tổng: $(a+1)^3 = a^3 + 3a^2(1) + 3a(1^2) + 1^3 = a^3 + 3a^2 + 3a + 1$. Do đó đáp án A đúng.",
+   "lesson": "g8/cubes-of-sums-differences",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vvpprf",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Với điều kiện nào của $x$ thì phân thức $\\frac{1}{4-x}$ có nghĩa?",
+   "options": [
+    "$x \\neq -4$",
+    "$x \\neq 3$",
+    "$x \\neq 4$",
+    "$x \\neq 2$"
+   ],
+   "answer": "C",
+   "solution": "Phân thức $\\frac{1}{4-x}$ có nghĩa khi mẫu thức khác 0, tức là $4 - x \\neq 0 \\iff x \\neq 4$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "vvpprf",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phép nhân và phép chia phân thức đại số",
+   "variant": false,
+   "prompt": "Phân thức nghịch đảo của phân thức $\\frac{x-3}{x+2}$ là phân thức:",
+   "options": [
+    "$x + 2$",
+    "$x - 3$",
+    "$\\frac{x+2}{x-3}$",
+    "$\\frac{x-3}{x+2}$"
+   ],
+   "answer": "C",
+   "solution": "Phân thức nghịch đảo của phân thức $\\frac{A}{B}$ (với $A, B \\neq 0$) là $\\frac{B}{A}$. Vậy phân thức nghịch đảo của $\\frac{x-3}{x+2}$ là $\\frac{x+2}{x-3}$.",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "vvpprf",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Rút gọn phân thức $\\frac{5x^2y^4}{15x^3y^2}$ được kết quả là:",
+   "options": [
+    "$\\frac{xy^2}{3}$",
+    "$\\frac{y^2}{5x}$",
+    "$\\frac{y^2}{3x}$",
+    "$\\frac{1}{3xy^2}$"
+   ],
+   "answer": "C",
+   "solution": "$\\frac{5x^2y^4}{15x^3y^2} = \\frac{5}{15} \\cdot \\frac{x^2}{x^3} \\cdot \\frac{y^4}{y^2} = \\frac{1}{3} \\cdot \\frac{1}{x} \\cdot y^2 = \\frac{y^2}{3x}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vvpprf",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Mẫu thức chung của hai phân thức $\\frac{1}{5(x-1)}$ và $\\frac{x}{5(x+1)}$ là:",
+   "options": [
+    "$5(x+1)$",
+    "$5(x-1)$",
+    "$(x-1)(x+1)$",
+    "$5(x^2-1)$"
+   ],
+   "answer": "D",
+   "solution": "Mẫu thức của hai phân thức là $5(x-1)$ và $5(x+1)$. Mẫu thức chung là $5(x-1)(x+1) = 5(x^2-1)$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vvpprf",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Hình thoi và hình vuông",
+   "variant": false,
+   "prompt": "Chọn khẳng định sai: Trong hình thoi có:",
+   "options": [
+    "Bốn cạnh bằng nhau.",
+    "Hai đường chéo bằng nhau.",
+    "Hai đường chéo vuông góc với nhau",
+    "Hai đường chéo cắt nhau tại trung điểm mỗi đường."
+   ],
+   "answer": "B",
+   "solution": "Hình thoi có bốn cạnh bằng nhau, hai đường chéo vuông góc với nhau và cắt nhau tại trung điểm của mỗi đường. Hai đường chéo bằng nhau là tính chất của hình chữ nhật (hình thoi nói chung không có hai đường chéo bằng nhau).",
+   "lesson": "g8/rhombuses-and-squares",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "zb56ns",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn",
+   "variant": false,
+   "prompt": "Trong biểu đồ hình quạt tròn, một phần tư hình tròn biểu diễn:",
+   "options": [
+    "$50\\%$",
+    "$25\\%$",
+    "$75\\%$",
+    "$100\\%$"
+   ],
+   "answer": "B",
+   "solution": "Một phần tư hình tròn ứng với tỉ lệ $\\frac{1}{4} = 25\\%$.",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "zb56ns",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Trên giá sách có 3 quyển truyện tranh và 1 quyển sách giáo khoa. Bạn An chọn 2 quyển bất kì trên giá sách. Xét biến cố A: “An chọn được 2 quyển truyện tranh”. Biến cố A là biến cố:",
+   "options": [
+    "Chắc chắn",
+    "Ngẫu nhiên",
+    "Không thể",
+    "Không xác định được"
+   ],
+   "answer": "B",
+   "solution": "Trên giá có tổng cộng 4 quyển sách. Chọn 2 quyển bất kì có thể chọn được 2 quyển truyện tranh, hoặc 1 truyện tranh và 1 sách giáo khoa. Do đó biến cố A có thể xảy ra hoặc không xảy ra, nên đây là biến cố ngẫu nhiên.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "zb56ns",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Hệ số tự do của đa thức $B(x) = x^4 + 4x^3 + 5x - 2 - x^7$ là:",
+   "options": [
+    "$1$",
+    "$4$",
+    "$5$",
+    "$-2$"
+   ],
+   "answer": "D",
+   "solution": "Hệ số tự do của đa thức là hạng tử không chứa biến, đó là số $-2$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "zb56ns",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Bậc của đa thức $H(x) = 2x^6 + 3x^5 - x^4 - 2x^6 - 7 + 2x^5 - 3$ là:",
+   "options": [
+    "$6$",
+    "$5$",
+    "$4$",
+    "$0$"
+   ],
+   "answer": "B",
+   "solution": "Thu gọn đa thức $H(x)$:\n$$H(x) = (2x^6 - 2x^6) + (3x^5 + 2x^5) - x^4 - 7 - 3$$\n$$H(x) = 5x^5 - x^4 - 10$$\nBậc của đa thức thu gọn là số mũ lớn nhất của biến, tức là $5$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "zuxywk",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Biểu thức nào sau đây không phải phân thức?",
+   "options": [
+    "$\\frac{3}{(x+1)^2}$",
+    "$\\frac{2x+1}{-5}$",
+    "$x^2-2x+3$",
+    "$\\frac{x+7}{0}$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức đại số là một biểu thức có dạng $\\frac{A}{B}$, trong đó $A, B$ là những đa thức và $B$ khác đa thức $0$. Biểu thức $\\frac{x+7}{0}$ có mẫu thức bằng $0$ nên không phải là phân thức.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "zuxywk",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Một xưởng may lập kế hoạch may $60000$ bộ quần áo trong $x$ ngày. Hãy viết phân thức theo biến $x$ biểu thị số quần áo mỗi ngày xưởng may được theo kế hoạch?",
+   "options": [
+    "$\\frac{60}{x}$",
+    "$60000x$",
+    "$\\frac{x}{60000}$",
+    "$\\frac{60000}{x}$"
+   ],
+   "answer": "D",
+   "solution": "Số quần áo mỗi ngày xưởng may được theo kế hoạch là tổng số bộ quần áo chia cho số ngày: $\\frac{60000}{x}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "zuxywk",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Đa thức $M$ trong đẳng thức $\\frac{x^2 - 2}{x + 1} = \\frac{M}{2x + 2}$ bằng:",
+   "options": [
+    "$2x^2 - 2$",
+    "$2x^2 - 4$",
+    "$2x^2 + 2$",
+    "$2x^2 + 4$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\frac{x^2 - 2}{x + 1} = \\frac{(x^2 - 2).2}{(x + 1).2} = \\frac{2x^2 - 4}{2x + 2}$.\nDo đó $M = 2x^2 - 4$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "zuxywk",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Với điều kiện nào của $x$ thì phân thức $\\frac{3x+1}{x^2-9}$ xác định?",
+   "options": [
+    "$x \\neq 3$",
+    "$x \\neq -\\frac{1}{3}$",
+    "$x \\neq -3$",
+    "$x \\neq \\pm 3$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức xác định khi mẫu số khác 0:\n$$x^2 - 9 \\neq 0 \\iff x^2 \\neq 9 \\iff x \\neq \\pm 3$$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "zuxywk",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Tất cả các giá trị nguyên của $x$ để phân thức $\\frac{2}{x - 3}$ nhận giá trị nguyên là:",
+   "options": [
+    "$1$",
+    "$1; 2$",
+    "$1; 2; 4$",
+    "$1; 2; 4; 5$"
+   ],
+   "answer": "D",
+   "solution": "Để phân thức $\\frac{2}{x - 3}$ nhận giá trị nguyên (với $x \\in \\mathbb{Z}$), thì $(x - 3)$ phải là ước của $2$.\nƯớc của $2$ là $\\pm 1, \\pm 2$.\n- $x - 3 = 1 \\Rightarrow x = 4$\n- $x - 3 = -1 \\Rightarrow x = 2$\n- $x - 3 = 2 \\Rightarrow x = 5$\n- $x - 3 = -2 \\Rightarrow x = 1$\nVậy các giá trị nguyên của $x$ là $1; 2; 4; 5$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "zuxywk",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Mẫu thức chung của các phân thức $\\frac{-5}{2(x-3)}, \\frac{11}{(x-3)^2}$ là:",
+   "options": [
+    "$(x-3)^2$",
+    "$x-3$",
+    "$(x-3)^3$",
+    "$2(x-3)^2$"
+   ],
+   "answer": "D",
+   "solution": "Mẫu thức của phân thức thứ nhất là $2(x-3)$.\nMẫu thức của phân thức thứ hai là $(x-3)^2$.\nMẫu thức chung là tích của hệ số chung và lũy thừa bậc cao nhất của các nhân tử chung và riêng: $2(x-3)^2$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "zuxywk",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "variant": false,
+   "prompt": "Rút gọn phân thức $\\frac{(a+b)^2 - c^2}{a + b + c}$ ta được phân thức có tử là:",
+   "options": [
+    "$a + b + c$",
+    "$a - b - c$",
+    "$a - b + c$",
+    "$a + b - c$"
+   ],
+   "answer": "D",
+   "solution": "Biến đổi tử thức bằng cách áp dụng hằng đẳng thức hiệu hai bình phương:\n$$(a+b)^2 - c^2 = [(a+b) - c][(a+b) + c] = (a + b - c)(a + b + c)$$\nKhi đó phân thức trở thành:\n$$\\frac{(a + b - c)(a + b + c)}{a + b + c} = a + b - c$$\nTử thức sau khi rút gọn là $a + b - c$.",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "zuxywk",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "skill": "Phép nhân và phép chia phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả phép nhân $\\frac{8x^3y^2}{15z^5} \\cdot \\frac{9z^3}{4xy^3}$ bằng",
+   "options": [
+    "$\\frac{6x^2}{5yz^2}$",
+    "$\\frac{6x}{5yz}$",
+    "$\\frac{x^2}{yz^2}$",
+    "$\\frac{6}{5xyz}$"
+   ],
+   "answer": "A",
+   "solution": "Rút gọn biểu thức nhân:\n$$\\frac{8x^3y^2 \\cdot 9z^3}{15z^5 \\cdot 4xy^3} = \\frac{8 \\cdot 9}{15 \\cdot 4} \\cdot \\frac{x^3}{x} \\cdot \\frac{y^2}{y^3} \\cdot \\frac{z^3}{z^5} = \\frac{72}{60} \\cdot x^2 \\cdot \\frac{1}{y} \\cdot \\frac{1}{z^2} = \\frac{6}{5} \\cdot \\frac{x^2}{yz^2} = \\frac{6x^2}{5yz^2}$$.",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "zuxywk",
+   "type": "mc",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Phân thức $A$ thoả mãn: $\\frac{x-1}{x^2-2x} + A = \\frac{-x-1}{x^2-2x}$ là:",
+   "options": [
+    "$\\frac{2}{x-2}$",
+    "$\\frac{2}{2-x}$",
+    "$\\frac{1}{x}$",
+    "$\\frac{1}{x+2}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có:\n$$A = \\frac{-x-1}{x^2-2x} - \\frac{x-1}{x^2-2x} = \\frac{-x-1-(x-1)}{x^2-2x} = \\frac{-x-1-x+1}{x^2-2x} = \\frac{-2x}{x(x-2)} = \\frac{-2}{x-2} = \\frac{2}{2-x}$$",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "bm4ejm",
+   "type": "tl",
+   "anchor": "cau-1a",
+   "title": "Câu 1a",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình: $x^2 - 3x + 2 = 0$.",
+   "options": [],
+   "answer": "x = 1 hoặc x = 2",
+   "solution": "Phương trình $x^2 - 3x + 2 = 0$ có các hệ số $a = 1, b = -3, c = 2$.\nTa có: $a + b + c = 1 + (-3) + 2 = 0$.\nDo đó, phương trình có 2 nghiệm phân biệt là:\n$x_1 = 1$\n$x_2 = \\frac{c}{a} = 2$\nVậy tập nghiệm của phương trình là $S = \\{1; 2\\}$.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "dbcmex",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$-1,8 \\in \\mathbb{Q}$",
+    "$4,5 \\in \\mathbb{N}$",
+    "$-\\frac{1}{2} \\in \\mathbb{Z}$",
+    "$-1,5 \\notin \\mathbb{Q}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $-1,8$ là số hữu tỉ nên $-1,8 \\in \\mathbb{Q}$, vậy khẳng định A đúng.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "dbcmex",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Số bé nhất trong dãy số: $\\frac{-5}{13}; \\frac{-9}{13}; \\frac{6}{13}; \\frac{7}{13}$ là:",
+   "options": [
+    "$\\frac{-5}{13}$",
+    "$\\frac{-9}{13}$",
+    "$\\frac{6}{13}$",
+    "$\\frac{7}{13}$"
+   ],
+   "answer": "B",
+   "solution": "Các phân số có cùng mẫu số dương $13$. So sánh tử số ta có $-9 < -5 < 6 < 7$, do đó $\\frac{-9}{13} < \\frac{-5}{13} < \\frac{6}{13} < \\frac{7}{13}$. Vậy số bé nhất là $\\frac{-9}{13}$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "dbcmex",
+   "type": "tl",
+   "anchor": "bai-2",
+   "title": "Bài 2",
+   "skill": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+   "variant": false,
+   "prompt": "Tìm số hữu tỉ $x$, biết:\na) $x + \\frac{1}{5} = -1,2$\nb) $\\frac{-3}{2} : x = 2\\frac{1}{3}$\nc) $(3x + 1)^3 = \\frac{1}{8}$",
+   "options": [],
+   "answer": "a) x = -1,4; b) x = -9/14; c) x = -1/6",
+   "solution": "a) $x + \\frac{1}{5} = -\\frac{6}{5} \\Rightarrow x = -\\frac{6}{5} - \\frac{1}{5} = -\\frac{7}{5} = -1,4$.\nb) $-\\frac{3}{2} : x = \\frac{7}{3} \\Rightarrow x = -\\frac{3}{2} : \\frac{7}{3} = -\\frac{9}{14}$.\nc) $(3x + 1)^3 = \\left(\\frac{1}{2}\\right)^3 \\Rightarrow 3x + 1 = \\frac{1}{2} \\Rightarrow 3x = -\\frac{1}{2} \\Rightarrow x = -\\frac{1}{6}$.",
+   "lesson": "g7/operations-and-transposition",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "dbcmex",
+   "type": "tl",
+   "anchor": "bai-3",
+   "title": "Bài 3",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Cô Hoa gửi vào ngân hàng 200 triệu đồng với kì hạn 1 năm, lãi suất 6%/năm.\na) Tính số tiền cả gốc và lãi của cô Hoa rút ra sau khi hết kì hạn 1 năm.\nb) Sau kì hạn 1 năm, cô Hoa lấy ra $\\frac{1}{5}$ số tiền (cả gốc và lãi) để mua một chiếc ti vi 85 Inch QLED Q60D 4K Smart TV. Tính giá của chiếc ti vi 85 Inch QLED Q60D 4K Smart TV mà cô Hoa đã mua.",
+   "options": [],
+   "answer": "a) 212 triệu đồng; b) 42,4 triệu đồng",
+   "solution": "a) Số tiền lãi sau 1 năm là: $200 \\cdot 6\\% = 12$ (triệu đồng).\nSố tiền cả gốc và lãi là: $200 + 12 = 212$ (triệu đồng).\nb) Giá của chiếc ti vi là: $212 \\cdot \\frac{1}{5} = 42,4$ (triệu đồng).",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "x5rvhz",
+   "type": "tl",
+   "anchor": "bai-1-b",
+   "title": "Bài 1.b",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Thực hiện phép tính (tính hợp lý nếu có thể): $\\dfrac{8}{13} \\cdot \\dfrac{1}{4} + \\dfrac{8}{13} \\cdot \\dfrac{3}{4} + \\dfrac{5}{13}$",
+   "options": [],
+   "answer": "1",
+   "solution": "$\\dfrac{8}{13} \\cdot \\dfrac{1}{4} + \\dfrac{8}{13} \\cdot \\dfrac{3}{4} + \\dfrac{5}{13} = \\dfrac{8}{13} \\cdot \\left(\\dfrac{1}{4} + \\dfrac{3}{4}\\right) + \\dfrac{5}{13} = \\dfrac{8}{13} \\cdot 1 + \\dfrac{5}{13} = \\dfrac{8}{13} + \\dfrac{5}{13} = \\dfrac{13}{13} = 1$",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "x5rvhz",
+   "type": "tl",
+   "anchor": "bai-1-c",
+   "title": "Bài 1.c",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Thực hiện phép tính (tính hợp lý nếu có thể): $\\dfrac{6}{5} \\cdot \\sqrt{\\dfrac{25}{4}} - \\sqrt{9}$",
+   "options": [],
+   "answer": "0",
+   "solution": "$\\dfrac{6}{5} \\cdot \\sqrt{\\dfrac{25}{4}} - \\sqrt{9} = \\dfrac{6}{5} \\cdot \\dfrac{5}{2} - 3 = 3 - 3 = 0$",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "x5rvhz",
+   "type": "tl",
+   "anchor": "bai-2-a",
+   "title": "Bài 2.a",
+   "skill": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+   "variant": false,
+   "prompt": "Tìm $x$, biết: $x - \\dfrac{7}{6} = \\dfrac{1}{3}$",
+   "options": [],
+   "answer": "$3/2$",
+   "solution": "$x = \\dfrac{1}{3} + \\dfrac{7}{6} \\implies x = \\dfrac{2}{6} + \\dfrac{7}{6} \\implies x = \\dfrac{9}{6} = \\dfrac{3}{2}$",
+   "lesson": "g7/operations-and-transposition",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "x5rvhz",
+   "type": "tl",
+   "anchor": "bai-2-b",
+   "title": "Bài 2.b",
+   "skill": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+   "variant": false,
+   "prompt": "Tìm $x$, biết: $\\dfrac{1}{5} + \\dfrac{4}{5} \\cdot x = \\dfrac{3}{4}$",
+   "options": [],
+   "answer": "$11/16$",
+   "solution": "$\\dfrac{4}{5}x = \\dfrac{3}{4} - \\dfrac{1}{5} \\implies \\dfrac{4}{5}x = \\dfrac{15 - 4}{20} \\implies \\dfrac{4}{5}x = \\dfrac{11}{20} \\implies x = \\dfrac{11}{20} : \\dfrac{4}{5} = \\dfrac{11}{16}$",
+   "lesson": "g7/operations-and-transposition",
    "levels": [
     "TH"
    ]
