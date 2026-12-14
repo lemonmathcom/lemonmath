@@ -1,17 +1,15 @@
-Lemonmath · Narrated maths examples / Video minh họa Toán
+Lemonmath • 12 kỹ năng Toán / 12 maths skills
+Minh họa và kịch bản / Illustrations and scripts — Lemonmath
+Giọng tổng hợp sẵn có / Synthetic preset voices
 
-Original scripts and visual models / Lời giải và hình minh họa: Lemonmath.
-Synthetic voices generated locally with Piper. The models are not bundled.
-Giọng đọc tổng hợp bằng Piper. Các tệp mô hình giọng nói không nằm trong bộ video.
+Tiếng Việt — Ngọc Linh, VieNeu-TTS-v3-Turbo, pnnbao-ump
+https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo
+English — Heart (af_heart), Kokoro-82M v1.0, hexgrad
+https://huggingface.co/hexgrad/Kokoro-82M
+ONNX runtime wrapper and voice pack
+https://github.com/thewh1teagle/kokoro-onnx
 
-Vietnamese · VAIS1000, vi_VN-vais1000-medium
-https://huggingface.co/rhasspy/piper-voices/blob/main/vi/vi_VN/vais1000/medium/MODEL_CARD
-VAIS-1000 Vietnamese Speech Synthesis Corpus · VAIS
-https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus
-CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
-New narration was synthesized, normalized and synchronized with original illustrations.
-
-English · LJSpeech, en_US-ljspeech-medium
-https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD
-The LJ Speech Dataset · Keith Ito and Linda Johnson, public domain
-https://keithito.com/LJ-Speech-Dataset/
+Giấy phép mô hình / Model licenses — Apache License 2.0
+https://www.apache.org/licenses/LICENSE-2.0
+Các video sử dụng giọng dựng sẵn. Gói bài học không chứa mô hình.
+The videos use stock synthetic voices. No model weights are bundled.

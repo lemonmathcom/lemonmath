@@ -1,337 +1,337 @@
 {
   "S03": {
     "vi": {
-      "duration": 21,
+      "duration": 38,
       "lines": [
-        "Số nào cần điền vào ô trống?",
-        "Hai vế phải có cùng giá trị.",
-        "Hãy đếm các chấm ở hàng trên.",
-        "Tám cộng năm bằng mười ba.",
-        "Hàng dưới đã có bốn chấm.",
-        "Mười ba trừ bốn còn chín.",
-        "Thử điền chín vào ô trống.",
-        "Chín cộng bốn cũng bằng mười ba."
+        "Em thử đoán xem, số nào còn thiếu ở đây nhỉ?",
+        "Dấu bằng cho ta biết, hai bên phải có cùng giá trị.",
+        "Mình cùng đếm các chấm ở hàng trên nhé.",
+        "Tám chấm xanh lá, thêm năm chấm xanh dương, là mười ba.",
+        "Hàng dưới đã có bốn chấm rồi. Còn thiếu mấy chấm nữa?",
+        "Lấy mười ba trừ đi bốn, ta còn chín.",
+        "Thử điền số chín, rồi ghép từng cặp chấm xem sao.",
+        "Em thấy không, chín cộng bốn cũng bằng mười ba."
       ]
     },
     "en": {
-      "duration": 27,
+      "duration": 44,
       "lines": [
-        "Which number goes in the box?",
-        "Both sides must have the same value.",
-        "Count the dots in the top row.",
-        "Eight plus five equals thirteen.",
-        "The bottom row already has four dots.",
-        "Thirteen minus four leaves nine.",
-        "Put nine in the box.",
-        "Nine plus four also equals thirteen."
+        "What number would you put in the box?",
+        "Remember, both sides need to have the same value.",
+        "Let's count the dots along the top.",
+        "Eight green dots and five blue ones make thirteen.",
+        "We already have four dots below. How many more do we need?",
+        "Take four away from thirteen, and we're left with nine.",
+        "Let's try nine and match up the dots, one pair at a time.",
+        "A perfect match. Nine plus four is thirteen, too."
       ]
     }
   },
   "S04": {
     "vi": {
-      "duration": 25,
+      "duration": 39,
       "lines": [
-        "Sợi dây dài mười lăm mét.",
-        "Chia đều thành ba đoạn thì mỗi đoạn dài bao nhiêu?",
-        "Thử bốn mét, năm mét và sáu mét.",
-        "Ta dùng hết dây, nhưng ba đoạn không bằng nhau.",
-        "Nếu mỗi đoạn dài bốn mét thì sao?",
-        "Ta chỉ dùng mười hai mét, còn thừa ba mét.",
-        "Mười lăm chia ba bằng năm.",
-        "Ba đoạn, mỗi đoạn năm mét, vừa hết sợi dây."
+        "Đây là một sợi dây dài mười lăm mét.",
+        "Nếu chia đều thành ba đoạn, mỗi đoạn sẽ dài bao nhiêu mét?",
+        "Thử cắt ba đoạn dài bốn mét, năm mét và sáu mét nhé.",
+        "Vừa hết dây rồi. Nhưng em thấy đấy, ba đoạn dài ngắn khác nhau.",
+        "Thế nếu mỗi đoạn đều dài bốn mét thì sao?",
+        "Cả ba đoạn mới hết mười hai mét. Ta vẫn còn thừa ba mét.",
+        "Mình chia đều cả sợi dây. Mười lăm chia ba bằng năm.",
+        "Ta có ba đoạn bằng nhau, mỗi đoạn năm mét. Vừa hết dây!"
       ]
     },
     "en": {
-      "duration": 31,
+      "duration": 47,
       "lines": [
-        "The rope is fifteen metres long.",
-        "How long is each of three equal pieces?",
-        "Try four, five and six metres.",
-        "That uses all the rope, but the lengths differ.",
-        "What if each piece is four metres long?",
-        "We use twelve metres and have three left.",
-        "Fifteen divided by three is five.",
-        "Three equal pieces of five metres use the whole rope."
+        "Here's a rope that's fifteen metres long.",
+        "If we cut it into three equal pieces, how long will each one be?",
+        "Let's try lengths of four, five and six metres.",
+        "That uses all the rope. But look, the lengths are different.",
+        "What if we make each piece four metres long?",
+        "We've used twelve metres. There are still three metres left.",
+        "Let's share out all fifteen metres. Fifteen divided by three is five.",
+        "Three equal pieces, five metres each. Nothing left over!"
       ]
     }
   },
   "S05": {
     "vi": {
-      "duration": 23,
+      "duration": 37,
       "lines": [
-        "Từ không đến ba có mười hai khoảng bằng nhau.",
-        "Năm phần tư nằm ở đâu?",
-        "Từ không đến một có bốn khoảng.",
-        "Mỗi bước dài một phần tư đơn vị.",
-        "Bắt đầu từ không, ta đếm khoảng giữa hai vạch.",
-        "Bốn bước đưa ta đến một.",
-        "Đi thêm một bước, ta đến năm phần tư.",
-        "Năm phần tư bằng một cộng một phần tư."
+        "Em nhìn trục số nhé. Từ không đến ba có mười hai khoảng bằng nhau.",
+        "Theo em, năm phần tư nằm ở đâu?",
+        "Mình nhìn đoạn từ không đến một nhé. Có bốn khoảng bằng nhau.",
+        "Vậy mỗi bước, ta đi được một phần tư đơn vị.",
+        "Bắt đầu ở số không. Nhớ đếm khoảng giữa hai vạch nhé.",
+        "Đi bốn bước, ta vừa đến số một.",
+        "Thêm một bước nữa, đây chính là năm phần tư.",
+        "Năm phần tư nằm bên phải số một, cách một phần tư đơn vị."
       ]
     },
     "en": {
-      "duration": 29,
+      "duration": 41,
       "lines": [
-        "There are twelve equal intervals from zero to three.",
-        "Where is the point for five quarters?",
-        "Count four intervals from zero to one.",
-        "Each step is one quarter of a unit.",
-        "Start at zero and count the gaps between marks.",
-        "Four steps take us to one.",
-        "One more step takes us to five quarters.",
-        "Five quarters is one and a quarter."
+        "Look at the number line. There are twelve equal gaps from zero to three.",
+        "Where would you put five quarters?",
+        "Let's focus on zero to one. There are four equal gaps.",
+        "So each step takes us a quarter of a unit.",
+        "Start at zero. Count the gaps between the marks.",
+        "Four steps take us exactly to one.",
+        "Take one more step, and there's five quarters.",
+        "That's one whole and one extra quarter."
       ]
     }
   },
   "S06": {
     "vi": {
-      "duration": 25,
+      "duration": 40,
       "lines": [
-        "Hai phần ba trong số mười lăm thẻ có chấm tròn.",
-        "Có bao nhiêu thẻ có chấm tròn?",
-        "Mẫu số ba cho biết cần chia thành ba nhóm bằng nhau.",
-        "Mười lăm chia ba bằng năm.",
-        "Một nhóm có năm thẻ.",
-        "Đó là một phần ba số thẻ.",
-        "Tử số hai cho biết cần lấy hai nhóm.",
-        "Hai nhóm, mỗi nhóm năm thẻ, là mười thẻ có chấm tròn."
+        "Trong mười lăm thẻ này, hai phần ba số thẻ có chấm tròn.",
+        "Theo em, khi lật lên, ta sẽ thấy bao nhiêu thẻ có chấm?",
+        "Nhìn mẫu số ba nhé. Mình chia các thẻ thành ba nhóm bằng nhau.",
+        "Mười lăm chia ba bằng năm. Mỗi nhóm có năm thẻ.",
+        "Mình lật năm thẻ của nhóm đầu tiên lên.",
+        "Một nhóm thế này là một phần ba số thẻ.",
+        "Tử số là hai. Mình cần hai nhóm, nên lật thêm một nhóm nữa.",
+        "Hai nhóm, mỗi nhóm năm thẻ. Vậy có mười thẻ có chấm tròn."
       ]
     },
     "en": {
-      "duration": 30,
+      "duration": 47,
       "lines": [
-        "Two thirds of these fifteen cards have a dot.",
-        "How many cards have a dot?",
-        "The denominator is three, so make three equal groups.",
-        "Fifteen divided by three is five.",
-        "One group has five cards.",
-        "That is one third of all the cards.",
-        "The numerator is two, so take two groups.",
-        "Two groups of five give ten cards with dots."
+        "Two thirds of these fifteen cards have a dot on the other side.",
+        "How many cards will show a dot when we turn them over?",
+        "See the three on the bottom? Let's make three equal groups.",
+        "Fifteen divided by three gives us five cards in each group.",
+        "Let's turn over the first five cards.",
+        "This one group is a third of all the cards.",
+        "The top number is two. We need two groups, so turn over one more group.",
+        "Two groups of five. That gives us ten cards with dots."
       ]
     }
   },
   "S07": {
     "vi": {
-      "duration": 25,
+      "duration": 40,
       "lines": [
-        "Trong mười hai ô bằng nhau, có tám ô được tô màu.",
-        "Phần tô màu bằng mấy phần ba của cả dải?",
-        "Chia cả dải thành ba nhóm bằng nhau.",
-        "Mỗi nhóm có bốn ô, bằng một phần ba dải giấy.",
-        "Tám ô màu vừa đủ hai nhóm.",
-        "Nhóm thứ ba có bốn ô chưa tô.",
-        "Chia cả tử số và mẫu số cho bốn.",
-        "Tám phần mười hai bằng hai phần ba."
+        "Em nhìn dải giấy này nhé. Có tám ô màu trong mười hai ô.",
+        "Phần tô màu chiếm mấy phần ba dải giấy nhỉ?",
+        "Mình giữ nguyên dải giấy, rồi chia thành ba nhóm bằng nhau.",
+        "Mỗi nhóm có bốn ô. Đó là một phần ba dải giấy.",
+        "Em thấy tám ô màu vừa đủ mấy nhóm nhỉ?",
+        "Đúng hai nhóm. Bốn ô còn lại là nhóm chưa tô màu.",
+        "Viết bằng phân số, ta chia cả tử và mẫu cho bốn.",
+        "Vậy tám phần mười hai bằng hai phần ba. Phần tô màu không hề đổi."
       ]
     },
     "en": {
-      "duration": 32,
+      "duration": 48,
       "lines": [
-        "Eight of the twelve equal squares are shaded.",
-        "How many thirds of the strip are shaded?",
-        "Split the whole strip into three equal groups.",
-        "Each group of four squares is one third of the strip.",
-        "Eight shaded squares fill exactly two groups.",
-        "The third group has four unshaded squares.",
-        "Divide both the numerator and the denominator by four.",
-        "Eight twelfths equals two thirds."
+        "Look at this strip. Eight of the twelve squares are shaded.",
+        "How many thirds of the strip does that cover?",
+        "Let's keep the strip the same length and mark off three equal groups.",
+        "Four squares make one group. That's a third of the strip.",
+        "How many groups do the eight shaded squares fill?",
+        "Exactly two. The four blank squares make up the last group.",
+        "In the fraction, we divide both numbers by four.",
+        "Eight twelfths and two thirds cover the very same part of the strip."
       ]
     }
   },
   "S08": {
     "vi": {
-      "duration": 24,
+      "duration": 45,
       "lines": [
-        "Một phần hai cộng một phần ba bằng bao nhiêu?",
-        "Hai dải giấy dài bằng nhau.",
-        "Chia mỗi nửa thành ba phần bằng nhau.",
-        "Chia mỗi phần ba thành hai phần bằng nhau.",
-        "Một phần hai bằng ba phần sáu.",
-        "Một phần ba bằng hai phần sáu.",
-        "Bây giờ các phần đều bằng nhau, ta gộp lại.",
-        "Ba phần sáu cộng hai phần sáu bằng năm phần sáu."
+        "Một phần hai, cộng một phần ba. Theo em, kết quả là bao nhiêu?",
+        "Hai dải giấy dài bằng nhau, nhưng hai phần tô màu lại khác cỡ.",
+        "Mình chia mỗi nửa của dải trên thành ba phần bằng nhau nhé.",
+        "Ở dải dưới, mình chia mỗi phần ba thành hai phần bằng nhau.",
+        "Em đếm thử xem. Một nửa bây giờ là ba phần sáu.",
+        "Còn phần màu vàng thì sao? Một phần ba bằng hai phần sáu.",
+        "Các ô đã cùng kích thước rồi. Mình ghép các ô màu lại nhé.",
+        "Ba ô xanh và hai ô vàng, vừa đủ năm ô. Ta được năm phần sáu."
       ]
     },
     "en": {
-      "duration": 30,
+      "duration": 50,
       "lines": [
-        "What is one half plus one third?",
-        "Both strips are the same length.",
-        "Divide each half into three equal pieces.",
-        "Divide each third into two equal pieces.",
-        "One half equals three sixths.",
-        "One third equals two sixths.",
-        "Now the pieces are the same size, so combine them.",
-        "Three sixths plus two sixths equals five sixths."
+        "What do you get when you add a half and a third?",
+        "The strips are the same length, but the shaded pieces are different sizes.",
+        "Let's split each half of the top strip into three equal pieces.",
+        "On the bottom strip, split each third into two equal pieces.",
+        "Count the green pieces. One half is now three sixths.",
+        "And the yellow part? One third is two sixths.",
+        "Now the pieces match in size. Let's slide them together.",
+        "Three green pieces and two yellow ones. That's five sixths altogether."
       ]
     }
   },
   "S09": {
     "vi": {
-      "duration": 26,
+      "duration": 39,
       "lines": [
-        "So sánh không phẩy bảy mươi lăm và không phẩy bảy.",
-        "Mỗi bảng có một trăm ô bằng nhau.",
-        "Tô bảy hàng trên mỗi bảng.",
-        "Bảy phần mười ứng với bảy mươi ô trong một trăm ô.",
-        "Tô thêm năm ô bên trái.",
-        "Bên trái có bảy mươi lăm ô màu, bên phải có bảy mươi.",
-        "Bên trái nhiều hơn năm ô.",
+        "Không phẩy bảy mươi lăm và không phẩy bảy. Số nào lớn hơn nhỉ?",
+        "Mình dùng hai bảng giống nhau. Mỗi bảng có một trăm ô nhỏ.",
+        "Trước tiên, mình tô bảy hàng trên cả hai bảng.",
+        "Bảy hàng là bảy mươi ô. Đó cũng là bảy phần mười của cả bảng.",
+        "Bây giờ, em tô thêm năm ô ở bảng bên trái nhé.",
+        "Bên trái có bảy mươi lăm ô màu. Bên phải vẫn là bảy mươi ô.",
+        "Năm ô chênh lệch ấy ứng với không phẩy không năm.",
         "Vậy không phẩy bảy mươi lăm lớn hơn không phẩy bảy."
       ]
     },
     "en": {
-      "duration": 34,
+      "duration": 48,
       "lines": [
-        "Compare zero point seven five with zero point seven.",
-        "Each grid has one hundred equal squares.",
-        "Shade seven rows on each grid.",
-        "Seven tenths equals seventy hundredths.",
-        "Shade five more squares on the left.",
-        "The left grid has seventy five shaded squares, the right has seventy.",
-        "That is five more squares on the left.",
+        "Which is greater, zero point seven five or zero point seven?",
+        "Let's use two identical grids, with a hundred squares in each.",
+        "First, shade seven rows on each grid.",
+        "Seven rows give us seventy squares. That's seventy hundredths.",
+        "Now let's shade five more squares on the left.",
+        "We've got seventy-five on the left, and still just seventy on the right.",
+        "Those five extra squares are five hundredths of the whole grid.",
         "So zero point seven five is greater than zero point seven."
       ]
     }
   },
   "S10": {
     "vi": {
-      "duration": 25,
+      "duration": 38,
       "lines": [
-        "Đôi giày giá một trăm hai mươi nghìn đồng.",
-        "Giảm hai mươi phần trăm thì em phải trả bao nhiêu?",
-        "Cả thanh biểu diễn giá gốc.",
-        "Chia thành năm phần bằng nhau, mỗi phần là hai mươi phần trăm.",
-        "Một phần là hai mươi tư nghìn đồng.",
-        "Đó là số tiền được giảm.",
+        "Em thấy một đôi giày giá một trăm hai mươi nghìn đồng.",
+        "Cửa hàng giảm hai mươi phần trăm. Em sẽ trả bao nhiêu tiền?",
+        "Mình dùng cả thanh này để chỉ giá ban đầu của đôi giày.",
+        "Chia đều thành năm phần, mỗi phần là hai mươi phần trăm.",
+        "Lấy giá gốc chia cho năm, ta được hai mươi tư nghìn đồng.",
+        "Khoan đã nhé. Đây mới là số tiền được giảm.",
         "Em chỉ phải trả tiền cho bốn phần còn lại.",
-        "Giá sau khi giảm là chín mươi sáu nghìn đồng."
+        "Trừ đi phần được giảm, đôi giày còn chín mươi sáu nghìn đồng."
       ]
     },
     "en": {
-      "duration": 31,
+      "duration": 47,
       "lines": [
-        "These shoes cost one hundred and twenty thousand dong.",
-        "With a twenty percent discount, how much do you pay?",
-        "The full bar represents the original price.",
-        "Split it into five equal parts of twenty percent each.",
-        "One part is worth twenty four thousand dong.",
-        "That is the amount you save.",
-        "You pay for the four remaining parts.",
-        "The final price is ninety six thousand dong."
+        "Imagine these shoes cost a hundred and twenty thousand dong.",
+        "There's a twenty percent discount. How much will you pay?",
+        "Let's use this whole bar to show the original price.",
+        "Split the bar into five equal parts. Each part is twenty percent.",
+        "Divide the original price by five. That's twenty-four thousand dong.",
+        "Now, just a moment. That's how much you save.",
+        "You only pay for the four parts that are left.",
+        "Take the discount off, and the shoes cost ninety-six thousand dong."
       ]
     }
   },
   "S16": {
     "vi": {
-      "duration": 26,
+      "duration": 41,
       "lines": [
-        "Từ hai mươi đến năm mươi có năm khoảng bằng nhau.",
-        "Đi hai bước từ hai mươi, ta đến số nào?",
-        "Năm mươi trừ hai mươi bằng ba mươi.",
-        "Chia ba mươi cho năm, mỗi bước tăng sáu đơn vị.",
-        "Ta bắt đầu ở hai mươi.",
-        "Thêm sáu, ta đến hai mươi sáu.",
-        "Thêm sáu lần nữa, ta đến ba mươi hai.",
-        "Mười hai là mức tăng, còn ba mươi hai là số cần đọc."
+        "Từ hai mươi đến năm mươi, em đếm được năm khoảng bằng nhau.",
+        "Nếu đi hai bước từ hai mươi, em sẽ đến số nào?",
+        "Mình tính xem cả đoạn tăng bao nhiêu nhé. Năm mươi trừ hai mươi bằng ba mươi.",
+        "Chia đều ba mươi cho năm khoảng. Mỗi bước tăng sáu đơn vị.",
+        "Mình đặt ngón tay ở số hai mươi. Đây là điểm xuất phát.",
+        "Bước thứ nhất, thêm sáu. Ta đến hai mươi sáu.",
+        "Bước thứ hai, thêm sáu nữa. Ta đến ba mươi hai.",
+        "Ta đã đi thêm mười hai đơn vị, nhưng số cần đọc là ba mươi hai."
       ]
     },
     "en": {
-      "duration": 30,
+      "duration": 45,
       "lines": [
-        "The scale has five equal intervals from twenty to fifty.",
-        "Where do two steps from twenty take us?",
-        "Fifty minus twenty equals thirty.",
-        "Divide thirty by five to get six units per step.",
-        "Start at twenty.",
-        "Add six to reach twenty six.",
-        "Add six again to reach thirty two.",
-        "Twelve is the increase. The reading is thirty two."
+        "From twenty to fifty, you can count five equal gaps.",
+        "Starting at twenty, where will two steps take you?",
+        "First, find the total increase. Fifty minus twenty is thirty.",
+        "Spread thirty across five equal gaps. That's six per step.",
+        "Put your finger on twenty. That's our starting point.",
+        "One step adds six, taking us to twenty-six.",
+        "One more step adds another six. Now we're at thirty-two.",
+        "We've gone up by twelve, but the number to read is thirty-two."
       ]
     }
   },
   "S17": {
     "vi": {
-      "duration": 27,
+      "duration": 42,
       "lines": [
-        "Cột bên trái biểu diễn một trăm, cột bên phải là một trăm mười.",
+        "Em nhìn hai cột này nhé. Một cột là một trăm, cột kia là một trăm mười.",
         "Khi trục bắt đầu từ không, hai cột cao gần bằng nhau.",
-        "Bây giờ, cho trục bắt đầu từ chín mươi.",
-        "Hai giá trị ban đầu vẫn giữ nguyên.",
-        "Phần cột nhìn thấy cao mười và hai mươi đơn vị.",
-        "Cột bên phải trông cao gấp đôi.",
-        "Nhưng một trăm mười chỉ gấp một phẩy một lần một trăm.",
-        "Hãy kiểm tra mốc đầu trục trước khi so sánh."
+        "Giờ mình thử đổi mốc ở biểu đồ bên phải thành chín mươi.",
+        "Hai con số vẫn như cũ. Sao hai cột trông khác hẳn nhỉ?",
+        "Tính từ chín mươi, phần nhìn thấy cao mười và hai mươi đơn vị.",
+        "Thảo nào cột thứ hai trông cao gấp đôi cột thứ nhất.",
+        "Nhưng lấy một trăm mười chia cho một trăm, ta chỉ được một phẩy một.",
+        "Trước khi so sánh, em nhớ nhìn xem trục bắt đầu từ đâu nhé."
       ]
     },
     "en": {
-      "duration": 31,
+      "duration": 50,
       "lines": [
-        "The left bar shows one hundred. The right shows one hundred and ten.",
-        "With a zero baseline, their heights look similar.",
-        "Now start the axis at ninety.",
-        "Both values stay the same.",
-        "The visible heights are ten and twenty units.",
-        "The right bar now looks twice as tall.",
-        "Yet the actual ratio is only one point one.",
-        "Check the baseline before comparing the bars."
+        "Look at these bars. One shows a hundred, the other a hundred and ten.",
+        "With the scale starting at zero, the bars look almost the same height.",
+        "Now let's start the scale on the right at ninety.",
+        "The numbers haven't changed. Why do the bars look so different?",
+        "Above ninety, the visible heights are ten and twenty units.",
+        "So the second bar looks twice as tall as the first.",
+        "But divide a hundred and ten by a hundred, and you get just one point one.",
+        "So before you compare the bars, check where the scale starts."
       ]
     }
   },
   "S20": {
     "vi": {
-      "duration": 26,
+      "duration": 37,
       "lines": [
-        "Bốn lần x trừ ba bằng hai mươi mốt.",
-        "Làm sao tìm x mà vẫn giữ hai vế bằng nhau?",
-        "Cộng ba vào cả hai vế.",
-        "Ta được bốn lần x bằng hai mươi tư.",
-        "Chia cả hai vế cho bốn.",
-        "Hai mươi tư chia bốn bằng sáu, nên x bằng sáu.",
-        "Thay sáu vào phương trình ban đầu.",
-        "Bốn nhân sáu trừ ba bằng hai mươi mốt, đúng như đề bài."
+        "Bốn lần x trừ ba bằng hai mươi mốt. Ta cần tìm x.",
+        "Theo em, làm thế nào để bỏ đi phần trừ ba?",
+        "Mình cộng ba vào vế trái. Vế phải cũng phải cộng ba nhé.",
+        "Bây giờ, bốn lần x bằng hai mươi tư.",
+        "Muốn tìm x, ta chia cả hai vế cho bốn.",
+        "Hai mươi tư chia bốn bằng sáu. Vậy x bằng sáu.",
+        "Mình thử lại nhé. Thay x bằng sáu trong phương trình ban đầu.",
+        "Bốn nhân sáu, rồi trừ ba, đúng bằng hai mươi mốt."
       ]
     },
     "en": {
-      "duration": 33,
+      "duration": 45,
       "lines": [
-        "Four times x minus three equals twenty one.",
-        "How can we find x and keep both sides equal?",
-        "Add three to both sides.",
-        "That gives four times x equals twenty four.",
-        "Divide both sides by four.",
-        "Twenty four divided by four is six, so x equals six.",
-        "Substitute six into the original equation.",
-        "Four times six minus three equals twenty one, as required."
+        "Four times x minus three equals twenty-one. Let's find x.",
+        "How could we undo that minus three?",
+        "Let's add three on the left. We'll add three on the right, too.",
+        "Now four times x equals twenty-four.",
+        "To get just one x, divide both sides by four.",
+        "Twenty-four divided by four is six. So x is six.",
+        "Let's check. Put six in place of x in the original equation.",
+        "Four times six, minus three, gives us twenty-one. It works!"
       ]
     }
   },
   "S21": {
     "vi": {
-      "duration": 29,
+      "duration": 44,
       "lines": [
-        "Khi nào gói A rẻ hơn gói B?",
-        "Ta cần tìm số nguyên không âm nhỏ nhất thỏa mãn.",
-        "Khi x bằng bốn, cả hai gói đều có giá hai mươi.",
-        "Bằng giá thì chưa rẻ hơn.",
-        "Khi x bằng năm, gói A có giá hai mươi hai.",
-        "Gói B có giá hai mươi lăm, nên gói A rẻ hơn.",
-        "Trừ hai lần x ở hai vế, ta được mười hai nhỏ hơn ba lần x.",
-        "Vậy x phải lớn hơn bốn, và số nguyên nhỏ nhất là năm."
+        "Em thử so sánh hai gói này nhé. Khi nào gói A rẻ hơn gói B?",
+        "Ta chỉ xét các số nguyên từ không trở lên, và cần tìm số nhỏ nhất.",
+        "Thử x bằng bốn. Cả hai gói đều có giá hai mươi.",
+        "Bằng giá thì chưa rẻ hơn. Vậy bốn chưa được.",
+        "Thế còn năm thì sao? Gói A có giá hai mươi hai.",
+        "Gói B có giá hai mươi lăm. Lần này, gói A rẻ hơn rồi.",
+        "Trừ hai lần x ở cả hai vế, ta được mười hai nhỏ hơn ba lần x.",
+        "Chia hai vế cho ba, ta được x lớn hơn bốn. Số nguyên đầu tiên là năm."
       ]
     },
     "en": {
-      "duration": 36,
+      "duration": 51,
       "lines": [
-        "When is plan A cheaper than plan B?",
-        "Find the smallest whole number that works.",
-        "When x is four, both plans cost twenty.",
-        "A tie is not cheaper.",
-        "When x is five, plan A costs twenty two.",
-        "Plan B costs twenty five, so plan A is cheaper.",
-        "Subtract twice x from both sides. Twelve must be less than three times x.",
-        "So x must be greater than four. The smallest whole number is five."
+        "Let's compare two plans. When does plan A cost less than plan B?",
+        "We're looking for the first whole number that works, starting from zero.",
+        "Try four first. Both plans cost twenty.",
+        "A tie isn't cheaper. So four doesn't work.",
+        "What about five? Plan A costs twenty-two.",
+        "Plan B costs twenty-five. This time, plan A is cheaper.",
+        "Why is five the first? Subtract twice x. Twelve must be less than three times x.",
+        "Divide by three. We need x to be greater than four, so we start at five."
       ]
     }
   }

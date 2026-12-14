@@ -1,30 +1,33 @@
 WEBVTT
 
-00:00:00.067 --> 00:00:04.467
-The left bar shows one hundred.
-The right shows one hundred and ten.
+00:00:00.050 --> 00:00:07.087
+Look at these bars. One shows a hundred,
+the other a hundred and ten.
 
-00:00:04.667 --> 00:00:08.933
-With a zero baseline,
-their heights look similar.
+00:00:07.217 --> 00:00:14.128
+With the scale starting at zero,
+the bars look almost the same height.
 
-00:00:09.133 --> 00:00:12.200
-Now start the axis at ninety.
+00:00:14.258 --> 00:00:18.503
+Now let's start the scale
+on the right at ninety.
 
-00:00:12.400 --> 00:00:15.000
-Both values stay the same.
+00:00:18.633 --> 00:00:25.170
+The numbers haven't changed.
+Why do the bars look so different?
 
-00:00:15.200 --> 00:00:18.200
-The visible heights are
-ten and twenty units.
+00:00:25.300 --> 00:00:30.462
+Above ninety, the visible heights
+are ten and twenty units.
 
-00:00:18.400 --> 00:00:21.467
-The right bar now looks twice as tall.
+00:00:30.592 --> 00:00:35.587
+So the second bar looks
+twice as tall as the first.
 
-00:00:21.667 --> 00:00:25.467
-Yet the actual ratio
-is only one point one.
+00:00:35.717 --> 00:00:42.920
+But divide a hundred and ten by a hundred,
+and you get just one point one.
 
-00:00:25.667 --> 00:00:30.067
-Check the baseline before
-comparing the bars.
+00:00:43.050 --> 00:00:49.837
+So before you compare the bars,
+check where the scale starts.

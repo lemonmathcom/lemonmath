@@ -25,7 +25,7 @@ function renderVideo(lang,skill) {
         <a href="${src}.mp4" download="${skill.id}-${code}.mp4">${isVi?'Tải video':'Download video'}</a></div>
       <details class="sv-notes"><summary>${isVi?'Lời thuyết minh':'Transcript'}</summary>
         <ol>${v.lines.map(line=>'<li>'+esc(line)+'</li>').join('')}</ol>
-        <small>${isVi?'Giọng đọc':'Voice'} · <a href="/assets/skill-video/credits.txt">Piper / ${isVi?'VAIS1000':'LJSpeech'}</a></small>
+        <small>${isVi?'Giọng đọc':'Voice'} · <a href="/assets/skill-video/credits.txt">${isVi?'VieNeu · Ngọc Linh':'Kokoro · Heart'}</a></small>
       </details>
     </div>`;
   }).join('');
