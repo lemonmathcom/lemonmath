@@ -3295,6 +3295,22 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "60a858f87ab94adffb3b490290a41617fdb5d989"
+  },
+  "lbenz7": {
+   "grade": 9,
+   "title": "Đề học kì 1 Toán 9 năm 2023 – 2024 phòng GD&ĐT Nghĩa Hưng – Nam Định",
+   "source": "Phòng GD&ĐT Nghĩa Hưng",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "ebfd1f2c877436fe50c005f699f800f30cb9537c"
+  },
+  "q3w6ps": {
+   "grade": 7,
+   "title": "Đề học kì 2 Toán 7 năm 2023 – 2024 phòng GD&ĐT Châu Đức – BR VT",
+   "source": "Phòng GD&ĐT Châu Đức",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "7930a1f6380fe6107066042e3eb85cd8199502ad"
   }
  },
  "questions": [
@@ -43043,6 +43059,580 @@
    "lesson": "g8/similar-triangles",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "gytalb",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính: $\\left(-\\frac{5}{13}\\right) + \\left(-\\frac{2}{11}\\right) + \\frac{5}{13} + \\left(-\\frac{9}{11}\\right)$ là:",
+   "options": [
+    "$-\\frac{38}{143}$",
+    "$\\frac{7}{11}$",
+    "$-1$",
+    "$-\\frac{7}{11}$"
+   ],
+   "answer": "C",
+   "solution": "$\\left(-\\frac{5}{13}\\right) + \\left(-\\frac{2}{11}\\right) + \\frac{5}{13} + \\left(-\\frac{9}{11}\\right) = \\left[\\left(-\\frac{5}{13}\\right) + \\frac{5}{13}\\right] + \\left[\\left(-\\frac{2}{11}\\right) + \\left(-\\frac{9}{11}\\right)\\right] = 0 + \\left(-\\frac{11}{11}\\right) = -1$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "gytalb",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Cho biết $\\frac{x}{21} = \\frac{1}{3}$. Giá trị của $x$ bằng",
+   "options": [
+    "$7$",
+    "$\\frac{1}{7}$",
+    "$x = 63$",
+    "$x = 0,7$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\frac{x}{21} = \\frac{1}{3} \\Rightarrow x = \\frac{21 \\cdot 1}{3} = 7$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "gytalb",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả phép tính $(0,125)^4 \\cdot 8^4$ bằng",
+   "options": [
+    "1000",
+    "100",
+    "10",
+    "1"
+   ],
+   "answer": "D",
+   "solution": "Ta có $(0,125)^4 \\cdot 8^4 = (0,125 \\cdot 8)^4 = 1^4 = 1$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "gytalb",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Số nào sau đây là số vô tỉ",
+   "options": [
+    "$\\sqrt{5}$",
+    "$\\sqrt{25}$",
+    "$– 2,(45)$",
+    "$-\\frac{2}{3}$"
+   ],
+   "answer": "A",
+   "solution": "$\\sqrt{5}$ là số vô tỉ vì 5 không phải là bình phương của một số nguyên. Các số còn lại đều là số hữu tỉ.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "gytalb",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Thể tích hình hộp chữ nhật có chiều dài, chiều rộng, chiều cao lần lượt là $25\\text{cm}$, $15\\text{cm}$, $8\\text{cm}$ bằng",
+   "options": [
+    "$1500\\text{ cm}^3$",
+    "$3000\\text{ cm}^3$",
+    "$320\\text{ cm}^3$",
+    "$640\\text{ cm}^3$"
+   ],
+   "answer": "B",
+   "solution": "Thể tích hình hộp chữ nhật là: $V = 25 \\cdot 15 \\cdot 8 = 3000\\text{ (cm}^3\\text{)}$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "gytalb",
+   "type": "mc",
+   "anchor": "cau-15",
+   "title": "Câu 15",
+   "skill": "Hai đường thẳng song song và dấu hiệu nhận biết. Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+   "variant": false,
+   "prompt": "Cho đường thẳng $c$ cắt hai đường thẳng $a$ và $b$, trong các góc tạo thành có một cặp góc so le trong bằng nhau thì",
+   "options": [
+    "a // b",
+    "a cắt b",
+    "$a \\perp b$",
+    "a trùng với b"
+   ],
+   "answer": "A",
+   "solution": "Theo dấu hiệu nhận biết hai đường thẳng song song, nếu có một cặp góc so le trong bằng nhau thì hai đường thẳng đó song song với nhau.",
+   "lesson": "g7/identifying-parallel-lines",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "gytalb",
+   "type": "mc",
+   "anchor": "cau-16",
+   "title": "Câu 16",
+   "skill": "Trường hợp bằng nhau thứ hai và thứ ba của tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC$ và $\\Delta DEF$ có $AB = EF$, $\\widehat{B} = \\widehat{F}$, $BC = FD$. Khi đó ta có",
+   "options": [
+    "$\\Delta ABC = \\Delta DEF$",
+    "$\\Delta ABC = \\Delta EFD$",
+    "$\\Delta ABC = \\Delta FDE$",
+    "$\\Delta ABC = \\Delta DFE$"
+   ],
+   "answer": "B",
+   "solution": "Xét $\\Delta ABC$ và $\\Delta EFD$ có:\n$AB = EF$\n$\\widehat{B} = \\widehat{F}$\n$BC = FD$\nDo đó $\\Delta ABC = \\Delta EFD$ (c.g.c).",
+   "lesson": "g7/congruence-sas-asa",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "r4afcr",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình bậc nhất một ẩn là:",
+   "options": [
+    "$3x + 2y - 6 = 0$",
+    "$x^2 = 4$",
+    "$3x + 6 = 0$",
+    "$2y - x + 1 = 0$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình bậc nhất một ẩn có dạng $ax + b = 0$ (với $a \\neq 0$). Do đó phương trình $3x + 6 = 0$ là phương trình bậc nhất một ẩn.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "r4afcr",
+   "type": "tl",
+   "anchor": "cau-9-1",
+   "title": "Câu 9.1",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình: $3x - 4 = 5$",
+   "options": [],
+   "answer": "$x = 3$",
+   "solution": "$3x - 4 = 5 \\Leftrightarrow 3x = 5 + 4 \\Leftrightarrow 3x = 9 \\Leftrightarrow x = 3$. Vậy phương trình có nghiệm $x = 3$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "r4afcr",
+   "type": "tl",
+   "anchor": "cau-9-2",
+   "title": "Câu 9.2",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình: $5x - 8 = 7x + 24$",
+   "options": [],
+   "answer": "$x = -16$",
+   "solution": "$5x - 8 = 7x + 24 \\Leftrightarrow 5x - 7x = 24 + 8 \\Leftrightarrow -2x = 32 \\Leftrightarrow x = -16$. Vậy phương trình có nghiệm $x = -16$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "r4afcr",
+   "type": "tl",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Giải phương trình: $\\frac{x + 24}{1996} + \\frac{x + 25}{1995} + \\frac{x + 26}{1994} + \\frac{x + 27}{1993} + \\frac{x + 2036}{4} = 0$",
+   "options": [],
+   "answer": "$x = -2020$",
+   "solution": "Biến đổi phương trình bằng cách cộng và trừ mỗi phân số với 1:\n$\\left(\\frac{x + 24}{1996} + 1\\right) + \\left(\\frac{x + 25}{1995} + 1\\right) + \\left(\\frac{x + 26}{1994} + 1\\right) + \\left(\\frac{x + 27}{1993} + 1\\right) + \\left(\\frac{x + 2036}{4} - 4\\right) = 0$\n$\\Leftrightarrow \\frac{x + 2020}{1996} + \\frac{x + 2020}{1995} + \\frac{x + 2020}{1994} + \\frac{x + 2020}{1993} + \\frac{x + 2020}{4} = 0$\n$\\Leftrightarrow (x + 2020) \\left(\\frac{1}{1996} + \\frac{1}{1995} + \\frac{1}{1994} + \\frac{1}{1993} + \\frac{1}{4}\\right) = 0$\nVì $\\frac{1}{1996} + \\frac{1}{1995} + \\frac{1}{1994} + \\frac{1}{1993} + \\frac{1}{4} \\neq 0$ nên $x + 2020 = 0 \\Leftrightarrow x = -2020$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "VDC"
+   ]
+  },
+  {
+   "code": "omvj3j",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn",
+   "variant": false,
+   "prompt": "Trong biểu đồ hình quạt tròn, nửa hình tròn biểu diễn:",
+   "options": [
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "answer": "B",
+   "solution": "Nửa hình tròn tương ứng với góc $180^\\circ$, chiếm $50\\%$ toàn bộ biểu đồ hình quạt tròn.",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "omvj3j",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta PQR = \\Delta DEF$. Chọn câu sai",
+   "options": [
+    "$PQ = DE$",
+    "$PR = EF$",
+    "$\\hat{Q} = \\hat{E}$",
+    "$\\hat{P} = \\hat{D}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $\\Delta PQR = \\Delta DEF$, các cặp cạnh tương ứng bằng nhau là: $PQ = DE, QR = EF, PR = DF$. Do đó câu $PR = EF$ là sai (phải là $PR = DF$).",
+   "lesson": "g7/congruent-triangles-sss",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "omvj3j",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Tam giác cân. Đường trung trực của đoạn thẳng",
+   "variant": false,
+   "prompt": "Tam giác cân là tam giác có:",
+   "options": [
+    "Hai cạnh bằng nhau",
+    "Ba cạnh bằng nhau",
+    "Một góc bằng $60^\\circ$",
+    "Một góc bằng $90^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, tam giác cân là tam giác có hai cạnh bằng nhau.",
+   "lesson": "g7/isosceles-perpendicular-bisector",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "omvj3j",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Trường hợp bằng nhau thứ hai và thứ ba của tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta HIK$ và $\\Delta MNP$ biết $\\hat{H} = \\hat{M}; \\hat{I} = \\hat{N}$. Để $\\Delta HIK = \\Delta MNP$ theo trường hợp góc - cạnh - góc thì cần thêm điều kiện nào sau đây?",
+   "options": [
+    "$HK = MP$",
+    "$IK = MN$",
+    "$HI = MN$",
+    "$HI = NP$"
+   ],
+   "answer": "C",
+   "solution": "Để $\\Delta HIK = \\Delta MNP$ theo trường hợp góc - cạnh - góc (g-c-g), cạnh kề với hai góc đó phải bằng nhau. Hai góc là $\\hat{H}$ và $\\hat{I}$ thì cạnh xen giữa là cạnh $HI$. Tương ứng ở tam giác $MNP$ là cạnh $MN$. Vậy cần thêm điều kiện $HI = MN$.",
+   "lesson": "g7/congruence-sas-asa",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "omvj3j",
+   "type": "tl",
+   "anchor": "cau-13b",
+   "title": "Câu 13b",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Thực hiện phép tính (tính toán hợp lí):\nb) $1,25 \\cdot 50 + 50 \\cdot 3,25 - 50 \\cdot 2,5$",
+   "options": [],
+   "answer": "$100$",
+   "solution": "$1,25 \\cdot 50 + 50 \\cdot 3,25 - 50 \\cdot 2,5 = 50 \\cdot (1,25 + 3,25 - 2,5) = 50 \\cdot (4,5 - 2,5) = 50 \\cdot 2 = 100$",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "omvj3j",
+   "type": "tl",
+   "anchor": "cau-14a",
+   "title": "Câu 14a",
+   "skill": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+   "variant": false,
+   "prompt": "Tìm $x$, biết:\na) $x - \\sqrt{36} = 5$",
+   "options": [],
+   "answer": "$11$",
+   "solution": "$x - 6 = 5 \\Rightarrow x = 5 + 6 = 11$.",
+   "lesson": "g7/operations-and-transposition",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "omvj3j",
+   "type": "tl",
+   "anchor": "cau-17",
+   "title": "Câu 17",
+   "skill": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+   "variant": false,
+   "prompt": "Tìm giá trị lớn nhất của biểu thức sau:\n$$B = \\frac{4}{|x + 4| + 2}$$",
+   "options": [],
+   "answer": "2",
+   "solution": "Vì với mọi số thực $x$, ta có $|x + 4| \\ge 0$\n$\\Rightarrow |x + 4| + 2 \\ge 2$\n$\\Rightarrow B = \\frac{4}{|x + 4| + 2} \\le \\frac{4}{2} = 2$\nDấu \"=\" xảy ra khi và chỉ khi $|x + 4| = 0 \\Leftrightarrow x = -4$.\nVậy giá trị lớn nhất của $B$ bằng $2$ khi $x = -4$.",
+   "lesson": "g7/operations-and-transposition",
+   "levels": [
+    "VDC"
+   ]
+  },
+  {
+   "code": "jfgdwg",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phân thức $\\frac{5x^2 - 11}{x + 2}$ là:",
+   "options": [
+    "$x \\neq 5$",
+    "$x \\neq 11$",
+    "$x \\neq -2$",
+    "$x \\neq 2$"
+   ],
+   "answer": "C",
+   "solution": "Điều kiện xác định của phân thức là mẫu số khác $0$.\nTa có: $x + 2 \\neq 0 \\Leftrightarrow x \\neq -2$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "jfgdwg",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Hình thang cân",
+   "variant": false,
+   "prompt": "Trong hình thang cân, tính chất nào sai?",
+   "options": [
+    "Hai góc kề 1 cạnh bên bằng nhau.",
+    "Hai góc kề 1 cạnh đáy bằng nhau.",
+    "Hai đường chéo bằng nhau.",
+    "Hai cạnh bên bằng nhau."
+   ],
+   "answer": "A",
+   "solution": "Trong hình thang cân:\n- Hai góc kề một cạnh đáy bằng nhau (tính chất đúng).\n- Hai đường chéo bằng nhau (tính chất đúng).\n- Hai cạnh bên bằng nhau (tính chất đúng).\n- Hai góc kề một cạnh bên là hai góc bù nhau (tổng bằng $180^\\circ$), nên phát biểu \"Hai góc kề 1 cạnh bên bằng nhau\" là sai.",
+   "lesson": "g8/isosceles-trapeziums",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jfgdwg",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Hình bình hành",
+   "variant": false,
+   "prompt": "Tính chất nào không có của hình bình hành?",
+   "options": [
+    "Các cạnh đối bằng nhau.",
+    "Các góc đối bằng nhau.",
+    "Hai đường chéo vuông góc.",
+    "Hai đường chéo cắt nhau tại trung điểm mỗi đường."
+   ],
+   "answer": "C",
+   "solution": "Hình bình hành có các tính chất: các cạnh đối bằng nhau, các góc đối bằng nhau, hai đường chéo cắt nhau tại trung điểm của mỗi đường. Hai đường chéo vuông góc là tính chất của hình thoi (hoặc hình vuông). Vậy C là tính chất không có của hình bình hành tổng quát.",
+   "lesson": "g8/parallelograms",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "jfgdwg",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
+   "variant": false,
+   "prompt": "Khai triển dạng tích của biểu thức $a^3 - 125$ là:",
+   "options": [
+    "$(a - 5)^3$",
+    "$(a - 5)(a^2 + 5a + 25)$",
+    "$(a - 5)(a^2 + 10a + 25)$",
+    "$(a + 5)(a^2 + 10a + 25)$"
+   ],
+   "answer": "B",
+   "solution": "Áp dụng hằng đẳng thức hiệu hai lập phương: $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$.\nTa có: $a^3 - 125 = a^3 - 5^3 = (a - 5)(a^2 + 5a + 5^2) = (a - 5)(a^2 + 5a + 25)$.",
+   "lesson": "g8/cubes-of-sums-differences",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "jfgdwg",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Thống kê điểm số giữa kỳ môn Toán của lớp 8A được cho bởi bảng sau:\n- Tốt: 22 học sinh\n- Khá: 14 học sinh\n- Đạt: 3 học sinh\n- Chưa đạt: 1 học sinh\nTỉ lệ % học sinh đạt điểm loại Tốt so với cả lớp là:",
+   "options": [
+    "22%",
+    "14%",
+    "44%",
+    "55%"
+   ],
+   "answer": "D",
+   "solution": "Tổng số học sinh của lớp 8A là:\n$22 + 14 + 3 + 1 = 40$ (học sinh).\nTỉ lệ % học sinh đạt điểm loại Tốt so với cả lớp là:\n$\\frac{22}{40} \\cdot 100\\% = 55\\%$.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jfgdwg",
+   "type": "tl",
+   "anchor": "bai-6",
+   "title": "Bài 6",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Cho $x + \\frac{1}{x} = 3$ ($x \\neq 0$), tính giá trị của biểu thức $x^6 + \\frac{1}{x^6}$.",
+   "options": [],
+   "answer": "322",
+   "solution": "Ta có $x + \\frac{1}{x} = 3$.\nBình phương hai vế:\n$\\left(x + \\frac{1}{x}\\right)^2 = 3^2$\n$\\Leftrightarrow x^2 + 2 + \\frac{1}{x^2} = 9$\n$\\Leftrightarrow x^2 + \\frac{1}{x^2} = 7$.\n\nLập phương hai vế của biểu thức $x^2 + \\frac{1}{x^2} = 7$ hoặc tính tiếp bình phương:\nBình phương $x^2 + \\frac{1}{x^2} = 7$:\n$\\left(x^2 + \\frac{1}{x^2}\\right)^2 = 7^2$\n$\\Leftrightarrow x^4 + 2 + \\frac{1}{x^4} = 49$\n$\\Leftrightarrow x^4 + \\frac{1}{x^4} = 47$.\n\nTa có:\n$x^6 + \\frac{1}{x^6} = \\left(x^2\\right)^3 + \\left(\\frac{1}{x^2}\\right)^3 = \\left(x^2 + \\frac{1}{x^2}\\right)\\left(x^4 - 1 + \\frac{1}{x^4}\\right)$\n$= 7 \\cdot (47 - 1) = 7 \\cdot 46 = 322$.\n\nCách khác:\n$x^6 + \\frac{1}{x^6} = \\left(x^3 + \\frac{1}{x^3}\\right)^2 - 2$\nVới $x + \\frac{1}{x} = 3 \\Rightarrow x^3 + \\frac{1}{x^3} = (x + \\frac{1}{x})(x^2 - 1 + \\frac{1}{x^2}) = 3 \\cdot (7 - 1) = 18$.\nDo đó $x^6 + \\frac{1}{x^6} = 18^2 - 2 = 324 - 2 = 322$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "VDC"
+   ]
+  },
+  {
+   "code": "lbenz7",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Điều kiện để biểu thức $3 - \\sqrt{1 - x}$ có nghĩa là:",
+   "options": [
+    "$x \\ge 1$",
+    "$x > 1$",
+    "$x \\le 1$",
+    "$x < 1$"
+   ],
+   "answer": "C",
+   "solution": "Biểu thức $3 - \\sqrt{1 - x}$ có nghĩa khi biểu thức dưới dấu căn không âm:\n$1 - x \\ge 0 \\Leftrightarrow x \\le 1$.",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "q3w6ps",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Đa thức $A(x) = 10x - 5 + 2x^3$ có bậc là:",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "10"
+   ],
+   "answer": "C",
+   "solution": "Thu gọn và sắp xếp đa thức theo lũy thừa giảm dần của biến: $A(x) = 2x^3 + 10x - 5$. Số mũ lớn nhất của biến $x$ là $3$, nên bậc của đa thức là $3$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "q3w6ps",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Biểu thức không phải đa thức một biến là:",
+   "options": [
+    "$3x + 5$",
+    "$x^2 - 2x + 7$",
+    "$-9x$",
+    "$2x + 3xy - 5y + 1$"
+   ],
+   "answer": "D",
+   "solution": "Biểu thức $2x + 3xy - 5y + 1$ chứa hai biến là $x$ và $y$ nên không phải là đa thức một biến.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "q3w6ps",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Đại lượng $y$ liên hệ với $x$ theo công thức $y = 3x$. Đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ là:",
+   "options": [
+    "$k = 3$",
+    "$k = \\frac{1}{3}$",
+    "$k = -\\frac{1}{3}$",
+    "$k = -3$"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa đại lượng tỉ lệ thuận, nếu $y = kx$ ($k \\neq 0$) thì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k$. Do đó hệ số tỉ lệ là $k = 3$.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "q3w6ps",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC = \\Delta DEF$. Khẳng định đúng là:",
+   "options": [
+    "$AC = DE$",
+    "$AC = DF$",
+    "$BC = DE$",
+    "$AB = EF$"
+   ],
+   "answer": "B",
+   "solution": "Vì $\\Delta ABC = \\Delta DEF$, theo thứ tự các đỉnh tương ứng ta có:\n- $AB = DE$\n- $BC = EF$\n- $AC = DF$\nVậy khẳng định đúng là $AC = DF$.",
+   "lesson": "g7/congruent-triangles-sss",
+   "levels": [
+    "NB"
    ]
   }
  ]
