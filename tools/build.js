@@ -809,9 +809,9 @@ function homePage(lang) {
     T.aiCards.map((c) => '<li class="feat"><span class="feat-ico" aria-hidden="true">' + c[0] + '</span><h3>' + esc(c[1]) + '</h3><p>' + esc(c[2]) + '</p></li>').join('') + '</ul>' +
     '<p class="loop-teach">' + esc(T.aiMore) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiMoreLink) + ' →</a></p></section>\n';
   const audienceLink = (dir, [title, task]) => '<a href="' + relDir(d, dir) + '"><strong>' + esc(title) +
-    '</strong><span>' + esc(task) + '</span><b aria-hidden="true">→</b></a>';
+    '</strong><span class="sr"> ' + esc(task) + '</span><b aria-hidden="true">→</b></a>';
   const body = '<div class="hero home-start"><div class="hero-text">' +
-    '<div class="home-title"><span aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) + '</span><h1>' + esc(T.h1) + '</h1></div>' +
+    '<h1 class="sr">' + esc(T.h1) + '</h1><span class="home-title" aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) + '</span>' +
     '<nav class="home-audiences" aria-label="' + esc(T.audiences) + '">' + audienceLink(insightDir(lang), T.studentLink) +
     audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) + '</nav></div>' +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
