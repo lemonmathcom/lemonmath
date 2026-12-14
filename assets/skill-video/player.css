@@ -17,3 +17,7 @@ details.skill-video,.core12 details.skill-video{margin:1rem 0;padding:0;border:1
 .skill-video .sv-notes li{margin:.5rem 0}
 .skill-video :focus-visible{outline:3px solid var(--link,#08776c);outline-offset:2px}
 @media print{.skill-video{display:none!important}}
+
+.skill-video button.sv-cc{cursor:pointer;font-family:inherit;background:transparent;line-height:1.35;box-sizing:border-box}
+.skill-video .sv-caption{font-size:1rem;line-height:1.45;min-height:4.35em;text-align:center;display:grid;place-items:center;box-sizing:content-box;padding:.45rem .7rem;background:#093f3d;color:white;border-radius:.65rem;margin:.4rem 0}
+@media(min-width:640px){.skill-video .sv-caption{min-height:2.9em;font-size:1.1rem}}
