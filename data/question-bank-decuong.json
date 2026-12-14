@@ -3391,6 +3391,62 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "38f6a037b88133a1404940e8ea6eae316d5660aa"
+  },
+  "4h7rxq": {
+   "grade": 8,
+   "title": "Đề cuối kỳ 1 Toán 8 năm 2025 – 2026 trường THCS Trần Quý Cáp – Đà Nẵng",
+   "source": "Trường THCS Trần Quý Cáp",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "d373cae2521b252b8856f11e6d876b86b922d5de"
+  },
+  "lpqqep": {
+   "grade": 7,
+   "title": "Đề học kì 2 Toán 7 năm 2023 – 2024 phòng GD&ĐT Vụ Bản – Nam Định",
+   "source": "Phòng GD&ĐT huyện Vụ Bản",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "5b764ab943128cb034edec5a98de92070e208f13"
+  },
+  "fxgqwm": {
+   "grade": 8,
+   "title": "Đề giữa học kì 1 Toán 8 năm 2025 – 2026 trường THCS Nghĩa Tân – Hà Nội",
+   "source": "Trường THCS Nghĩa Tân",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "72ecda57fea6f9c0581367c64559016081d396da"
+  },
+  "pbonjs": {
+   "grade": 7,
+   "title": "Đề giữa học kì 2 Toán 7 năm 2025 – 2026 trường THCS Nghĩa Tân – Hà Nội",
+   "source": "Trường THCS Nghĩa Tân",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "f747d9e6d757c460a13c5da01a6f7500e0f25e38"
+  },
+  "q6e3nb": {
+   "grade": 8,
+   "title": "Đề giữa học kỳ 1 Toán 8 năm 2026 – 2027 trường THCS Đồng Hỷ – Thái Nguyên",
+   "source": "Trường THCS Đồng Hỷ",
+   "year": "2026-2027",
+   "href": "",
+   "sha1": "304c55df7cd874baf7858707d52e60c530c7bbc5"
+  },
+  "t4xmho": {
+   "grade": 8,
+   "title": "Đề học kì 1 Toán 8 năm 2024 – 2025 phòng GD&ĐT Lập Thạch – Vĩnh Phúc",
+   "source": "Phòng GD&ĐT Lập Thạch",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "b7b0c05104e1838c86285885211081518fa0b4c2"
+  },
+  "iuut6g": {
+   "grade": 7,
+   "title": "Đề cuối kì 1 Toán 7 năm 2023 – 2024 phòng GD&ĐT Tiền Hải – Thái Bình",
+   "source": "Phòng GD&ĐT Tiền Hải",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "2453a71f5507088ceb4504be50d0bbeb475db403"
   }
  },
  "questions": [
@@ -45273,6 +45329,847 @@
    "lesson": "g8/regular-triangular-pyramids",
    "levels": [
     "NB"
+   ]
+  },
+  {
+   "code": "4h7rxq",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Biểu thức nào sau đây là đơn thức?",
+   "options": [
+    "$9x + 2$",
+    "$4 + \\sqrt{3}x$",
+    "$\\frac{7}{8x^2}$",
+    "$3z^3$"
+   ],
+   "answer": "D",
+   "solution": "Đơn thức là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc một tích giữa các số và các biến. Biểu thức $3z^3$ là một đơn thức. Các biểu thức còn lại chứa phép cộng hoặc có biến ở mẫu.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "4h7rxq",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Đẳng thức nào sau đây là hằng đẳng thức?",
+   "options": [
+    "$2xy = 2x + y$",
+    "$x + y = y + x$",
+    "$x^2 + 1 = 2x$",
+    "$x(x + 3) = 3x$"
+   ],
+   "answer": "B",
+   "solution": "Hằng đẳng thức là đẳng thức mà hai vế của nó luôn cùng nhận một giá trị với mọi giá trị của các biến thay vào. Tính chất giao hoán của phép cộng $x + y = y + x$ đúng với mọi số thực $x, y$ nên đây là một hằng đẳng thức.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4h7rxq",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "variant": false,
+   "prompt": "Kết quả phân tích đa thức thành nhân tử của đa thức $x^2 + 7x$ là:",
+   "options": [
+    "$7x(x^2 + 1)$",
+    "$x^2(x + 7)$",
+    "$x(x - 7)$",
+    "$x(x + 7)$"
+   ],
+   "answer": "D",
+   "solution": "Ta đặt nhân tử chung là $x$: $x^2 + 7x = x(x + 7)$.",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4h7rxq",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Đường trung bình của tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $MNP$ có $A, B$ theo thứ tự là trung điểm của $NP, MN$. Biết $AB = 3dm$. Khi đó:",
+   "options": [
+    "$MP = 6dm$",
+    "$MN = 5,5dm$",
+    "$NP = 4dm$",
+    "$MP = 1,5dm$"
+   ],
+   "answer": "A",
+   "solution": "Vì $A, B$ lần lượt là trung điểm của $NP, MN$ nên $AB$ là đường trung bình của tam giác $MNP$ ứng với cạnh $MP$. Do đó $AB = \\frac{1}{2}MP \\Rightarrow MP = 2 \\cdot AB = 2 \\cdot 3 = 6\\text{ (dm)}$.",
+   "lesson": "g8/triangle-midline",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4h7rxq",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Linh đã hỏi 4 bạn trong lớp và ghi lại câu trả lời. Hãy tìm dữ liệu không hợp lí? Câu hỏi: “Tuổi của người già nhất trong gia đình bạn?”. Kết quả: 52; 87; 204; 71",
+   "options": [
+    "52",
+    "87",
+    "204",
+    "71"
+   ],
+   "answer": "C",
+   "solution": "Tuổi của một con người bình thường không thể lên tới 204 tuổi. Do đó giá trị 204 là dữ liệu không hợp lí.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "4h7rxq",
+   "type": "tl",
+   "anchor": "bai-1",
+   "title": "Bài 1",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "a) Khai triển hằng đẳng thức: $(x + 3)^2$.\nb) Phân tích đa thức thành nhân tử: $4x^2 - 25y^2$.\nc) Cho đa thức $A = 3x^2y + 4xy^2 - 3x - 1$. Tính giá trị đa thức $A$ tại $x = 1; y = 0$.",
+   "options": [],
+   "answer": "a) $x^2 + 6x + 9$; b) $(2x - 5y)(2x + 5y)$; c) $-4$",
+   "solution": "a) $(x + 3)^2 = x^2 + 2 \\cdot x \\cdot 3 + 3^2 = x^2 + 6x + 9$.\nb) $4x^2 - 25y^2 = (2x)^2 - (5y)^2 = (2x - 5y)(2x + 5y)$.\nc) Thay $x = 1$ và $y = 0$ vào biểu thức $A$, ta được:\n$A = 3 \\cdot 1^2 \\cdot 0 + 4 \\cdot 1 \\cdot 0^2 - 3 \\cdot 1 - 1 = 0 + 0 - 3 - 1 = -4$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lpqqep",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Từ $\\frac{a}{b} = \\frac{c}{d}$ ta suy ra đẳng thức sau:",
+   "options": [
+    "$a.b = c.d$",
+    "$a.c = b.d$",
+    "$a.d = b.c$",
+    "$a.d = b.d$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng tính chất tỉ lệ thức: Nếu $\\frac{a}{b} = \\frac{c}{d}$ thì $a.d = b.c$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "lpqqep",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn",
+   "variant": false,
+   "prompt": "Trong các dữ liệu sau, dữ liệu nào là dữ liệu định lượng?",
+   "options": [
+    "Các loại xe máy được sản xuất: A, B, C, ...",
+    "Các môn thể thao mà học sinh lớp 7A yêu thích: Bóng đá, cầu lông, bóng bàn, đá cầu, nhảy dây.",
+    "Các loại màu mực của bút viết: xanh, đen, đỏ,...",
+    "Điểm trung bình môn toán của một số học sinh lớp 6A: 5,5; 6,5; 7,8;..."
+   ],
+   "answer": "D",
+   "solution": "Dữ liệu định lượng là dữ liệu biểu diễn bằng số, do đó 'Điểm trung bình môn toán...' là dữ liệu định lượng.",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "lpqqep",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn",
+   "variant": false,
+   "prompt": "Bảng số liệu sau cho biết “Số bạn tham gia các hoạt động trong một giờ ra chơi” của lớp 7:\nCác hoạt động: Chơi cờ (6), Đá cầu (10), Nhảy dây (12), Đọc sách (15).\nSố học sinh tham gia hoạt động Đá cầu và Nhảy dây trong giờ ra chơi đó là bao nhiêu?",
+   "options": [
+    "16.",
+    "27.",
+    "25.",
+    "22."
+   ],
+   "answer": "D",
+   "solution": "Số học sinh tham gia hoạt động Đá cầu là 10, Nhảy dây là 12.\nTổng số học sinh tham gia hai hoạt động đó là: $10 + 12 = 22$ (bạn).",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lpqqep",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Làm quen với xác suất của biến cố",
+   "variant": false,
+   "prompt": "Bạn Nam gieo một con xúc xắc 10 lần liên tiếp thì thấy mặt 4 chấm xuất hiện 3 lần. Xác suất thực nghiệm xuất hiện mặt 4 chấm là",
+   "options": [
+    "$\\frac{4}{10}$",
+    "$\\frac{3}{10}$",
+    "$\\frac{7}{10}$",
+    "$\\frac{3}{14}$"
+   ],
+   "answer": "B",
+   "solution": "Xác suất thực nghiệm xuất hiện mặt 4 chấm bằng số lần mặt 4 chấm xuất hiện chia cho tổng số lần gieo, tức là $\\frac{3}{10}$.",
+   "lesson": "g7/intro-to-probability",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lpqqep",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Minh lấy ngẫu nhiên một viên bi trong một túi đựng 5 viên bi trắng và 5 viên bi đen có cùng kích thước. Trong các biến cố sau, biến cố nào là biến cố không thể?",
+   "options": [
+    "“Minh lấy được viên bi màu trắng”.",
+    "“Minh lấy được viên bi màu đen”.",
+    "“Minh lấy được viên bi màu trắng hoặc màu đen”.",
+    "“Minh lấy được viên bi màu đỏ”."
+   ],
+   "answer": "D",
+   "solution": "Trong túi chỉ có bi trắng và bi đen, không có bi màu đỏ nên biến cố 'Minh lấy được viên bi màu đỏ' là biến cố không thể.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lpqqep",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Giá trị biểu thức $A = 2x^2 - 3x + 5$ khi $x = -2$ là",
+   "options": [
+    "-9.",
+    "19.",
+    "3.",
+    "-3."
+   ],
+   "answer": "B",
+   "solution": "Thay $x = -2$ vào biểu thức $A$, ta có:\n$A = 2(-2)^2 - 3(-2) + 5 = 2(4) + 6 + 5 = 8 + 6 + 5 = 19$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lpqqep",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Bậc của đa thức $x^2 - 2x - x^2 + 2022$ là",
+   "options": [
+    "2.",
+    "3.",
+    "2022.",
+    "1."
+   ],
+   "answer": "D",
+   "solution": "Thu gọn đa thức: $x^2 - 2x - x^2 + 2022 = (x^2 - x^2) - 2x + 2022 = -2x + 2022$.\nĐa thức sau khi thu gọn có bậc là 1.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lpqqep",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Tổng các góc trong một tam giác",
+   "variant": false,
+   "prompt": "Tam giác $ABC$ cân tại $A$ và có $\\widehat{A} = 80^{\\circ}$. Số đo góc đáy của tam giác đó bằng",
+   "options": [
+    "$50^{\\circ}$",
+    "$90^{\\circ}$",
+    "$40^{\\circ}$",
+    "$80^{\\circ}$"
+   ],
+   "answer": "A",
+   "solution": "Tam giác $ABC$ cân tại $A$ nên hai góc đáy $\\widehat{B} = \\widehat{C} = \\frac{180^{\\circ} - \\widehat{A}}{2} = \\frac{180^{\\circ} - 80^{\\circ}}{2} = 50^{\\circ}$.",
+   "lesson": "g7/triangle-angle-sum",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lpqqep",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác",
+   "variant": false,
+   "prompt": "Trong tam giác $ABC$ ($AB < AC$), có ba đường trung trực đồng quy tại $H$. Khi đó ta có khẳng định đúng về điểm $H$ là",
+   "options": [
+    "Điểm H là trọng tâm.",
+    "Điểm H cách đều ba đỉnh của tam giác.",
+    "Điểm H là trực tâm.",
+    "Điểm H cách đều ba cạnh của tam giác."
+   ],
+   "answer": "B",
+   "solution": "Giao điểm của ba đường trung trực trong tam giác là tâm đường tròn ngoại tiếp tam giác đó, nên nó cách đều ba đỉnh của tam giác.",
+   "lesson": "g7/perpendicular-bisectors-altitudes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lpqqep",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+   "variant": false,
+   "prompt": "Nếu $AM$ là đường trung tuyến và $G$ là trọng tâm của tam giác $ABC$ thì",
+   "options": [
+    "$AG = \\frac{1}{2}AM$",
+    "$AG = \\frac{2}{3}AM$",
+    "$AG = \\frac{3}{2}AM$",
+    "$AM = AG$"
+   ],
+   "answer": "B",
+   "solution": "Trọng tâm của tam giác cách đỉnh một khoảng bằng $\\frac{2}{3}$ độ dài đường trung tuyến đi qua đỉnh đó, nên $AG = \\frac{2}{3}AM$.",
+   "lesson": "g7/medians-angle-bisectors",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "lpqqep",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Quan hệ giữa ba cạnh của một tam giác",
+   "variant": false,
+   "prompt": "Cho $\\triangle ABC$ có $AB = 1\\text{ cm}$; $BC = 6\\text{ cm}$ và độ dài của cạnh $CA$ là một số nguyên (cm). Hỏi độ dài cạnh $CA$ bằng bao nhiêu cm?",
+   "options": [
+    "6(cm)",
+    "5(cm)",
+    "1(cm)",
+    "7(cm)"
+   ],
+   "answer": "A",
+   "solution": "Theo bất đẳng thức tam giác, ta có:\n$BC - AB < CA < BC + AB$\n$6 - 1 < CA < 6 + 1$\n$5 < CA < 7$.\nVì độ dài $CA$ là số nguyên nên $CA = 6\\text{ cm}$.",
+   "lesson": "g7/triangle-inequality",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fxgqwm",
+   "type": "tl",
+   "anchor": "bai-1-a",
+   "title": "Bài 1.a",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức và thực hiện các phép tính sau:\n$(x - y)(x + 2y) + 2y^2$",
+   "options": [],
+   "answer": "$x^2 + xy$",
+   "solution": "$(x - y)(x + 2y) + 2y^2 = x^2 + 2xy - xy - 2y^2 + 2y^2 = x^2 + xy$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fxgqwm",
+   "type": "tl",
+   "anchor": "bai-1-b",
+   "title": "Bài 1.b",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức và thực hiện các phép tính sau:\n$(x - 2)(x^2 + 2x + 4) - x^2(x - 3)$",
+   "options": [],
+   "answer": "$3x^2 - 8$",
+   "solution": "$(x - 2)(x^2 + 2x + 4) - x^2(x - 3) = (x^3 - 2^3) - (x^3 - 3x^2) = x^3 - 8 - x^3 + 3x^2 = 3x^2 - 8$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fxgqwm",
+   "type": "tl",
+   "anchor": "bai-1-c",
+   "title": "Bài 1.c",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức và thực hiện các phép tính sau:\n$\\dfrac{x^2 - xy}{x + y} + \\dfrac{xy - y^2}{x + y}$",
+   "options": [],
+   "answer": "$x - y$",
+   "solution": "$\\dfrac{x^2 - xy}{x + y} + \\dfrac{xy - y^2}{x + y} = \\dfrac{x^2 - xy + xy - y^2}{x + y} = \\dfrac{x^2 - y^2}{x + y} = \\dfrac{(x - y)(x + y)}{x + y} = x - y$ (với $x \\neq -y$).",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "pbonjs",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Gieo một con xúc xắc cân đối và đồng chất. Tập hợp các kết quả thuận lợi cho biến cố “số chấm xuất hiện là bội của 3” là",
+   "options": [
+    "$\\{1; 3\\}$",
+    "$\\{3\\}$",
+    "$\\{3; 6\\}$",
+    "$\\{0; 3; 6; \\dots \\}$"
+   ],
+   "answer": "C",
+   "solution": "Các bội của $3$ trong sáu kết quả từ $1$ đến $6$ là $3$ và $6$. Vậy tập hợp các kết quả thuận lợi là $\\{3;6\\}$.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "pbonjs",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Trường hợp bằng nhau thứ hai và thứ ba của tam giác",
+   "variant": false,
+   "prompt": "Cho hai tam giác ABC và A’B’C’ có $\\widehat{A} = \\widehat{A'}; \\widehat{B} = \\widehat{B'}$. Để hai tam giác ABC và A’B’C’ bằng nhau theo trường hợp góc.cạnh.góc cần thêm điều kiện là",
+   "options": [
+    "$AB = A'B'$",
+    "$AB = A'C'$",
+    "$\\widehat{C} = \\widehat{C'}$",
+    "$AC = A'B'$"
+   ],
+   "answer": "A",
+   "solution": "Để hai tam giác bằng nhau theo trường hợp g-c-g (góc - cạnh - góc), cạnh bằng nhau phải là cạnh nằm giữa hai góc đó. Ở đây hai góc là $\\widehat{A}$ và $\\widehat{B}$, nên cạnh xen giữa là cạnh $AB$ và $A'B'$. Vậy cần thêm điều kiện $AB = A'B'$.",
+   "lesson": "g7/congruence-sas-asa",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "pbonjs",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Tổng các góc trong một tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta MNP$ có $\\widehat{N} = 60^{\\circ}$ và $\\widehat{P} = 30^{\\circ}$. Khi đó $\\Delta MNP$ là",
+   "options": [
+    "Tam giác vuông",
+    "Tam giác đều",
+    "Tam giác cân",
+    "Tam giác nhọn"
+   ],
+   "answer": "A",
+   "solution": "Xét $\\Delta MNP$ có tổng ba góc bằng $180^{\\circ}$:\n$\\widehat{M} = 180^{\\circ} - (\\widehat{N} + \\widehat{P}) = 180^{\\circ} - (60^{\\circ} + 30^{\\circ}) = 90^{\\circ}$.\nVì tam giác có một góc vuông ($90^{\\circ}$) nên $\\Delta MNP$ là tam giác vuông.",
+   "lesson": "g7/triangle-angle-sum",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "q6e3nb",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Đơn thức đồng dạng với đơn thức $-\\frac{3}{5}x^2y$ là:",
+   "options": [
+    "$3x^2y^2$",
+    "$3xy$",
+    "$-\\frac{3}{5}xy^2$",
+    "$3x^2y$"
+   ],
+   "answer": "D",
+   "solution": "Hai đơn thức đồng dạng là hai đơn thức có hệ số khác 0 và có cùng phần biến. Đơn thức $-\\frac{3}{5}x^2y$ có phần biến là $x^2y$, đơn thức $3x^2y$ cũng có phần biến là $x^2y$.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "q6e3nb",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Kết quả của đa thức $A = (x + y) - (3x - y)$ là",
+   "options": [
+    "$A = 4x$",
+    "$A = -2x$",
+    "$A = -2x + 2y$",
+    "$A = 4x + 2y$"
+   ],
+   "answer": "C",
+   "solution": "$A = (x + y) - (3x - y) = x + y - 3x + y = -2x + 2y$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "q6e3nb",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $x^2 - 4xy + 4y^2$ bằng",
+   "options": [
+    "$(x - 2y)^2$",
+    "$(x + 2y)^2$",
+    "$x^2 + 2y^2$",
+    "$4x^2y^2$"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $x^2 - 4xy + 4y^2 = x^2 - 2 \\cdot x \\cdot 2y + (2y)^2 = (x - 2y)^2$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "q6e3nb",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Phép nhân đa thức. Phép chia đa thức cho đơn thức",
+   "variant": false,
+   "prompt": "Kết quả sau khi thu gọn đơn thức $-2xy\\left(-\\frac{1}{2}x^2\\right)$ là:",
+   "options": [
+    "$-xy$",
+    "$xy$",
+    "$x^3y$",
+    "$-x^3y$"
+   ],
+   "answer": "C",
+   "solution": "$-2xy\\left(-\\frac{1}{2}x^2\\right) = \\left[(-2) \\cdot \\left(-\\frac{1}{2}\\right)\\right] \\cdot (x \\cdot x^2) \\cdot y = 1 \\cdot x^3 \\cdot y = x^3y$.",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "q6e3nb",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Điền vào chỗ trống: $\\left(\\frac{1}{2}x - y\\right)^2 = \\frac{1}{4}x^2 - ...... + y^2$",
+   "options": [
+    "$2xy$",
+    "$xy$",
+    "$-2xy$",
+    "$\\frac{1}{2}xy$"
+   ],
+   "answer": "B",
+   "solution": "Áp dụng hằng đẳng thức: $(A - B)^2 = A^2 - 2AB + B^2$.\nTa có $\\left(\\frac{1}{2}x - y\\right)^2 = \\left(\\frac{1}{2}x\\right)^2 - 2 \\cdot \\frac{1}{2}x \\cdot y + y^2 = \\frac{1}{4}x^2 - xy + y^2$. Vậy chỗ trống là $xy$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "q6e3nb",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Tứ giác",
+   "variant": false,
+   "prompt": "Tứ giác $ABCD$ có $\\widehat{A} = 50^\\circ, \\widehat{B} = 120^\\circ, \\widehat{C} = 120^\\circ$. Số đo của góc $D$ là:",
+   "options": [
+    "$50^\\circ$",
+    "$60^\\circ$",
+    "$70^\\circ$",
+    "$80^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Tổng các góc của một tứ giác bằng $360^\\circ$.\n$\\widehat{D} = 360^\\circ - (\\widehat{A} + \\widehat{B} + \\widehat{C}) = 360^\\circ - (50^\\circ + 120^\\circ + 120^\\circ) = 360^\\circ - 290^\\circ = 70^\\circ$.",
+   "lesson": "g8/quadrilaterals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "q6e3nb",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Hình bình hành",
+   "variant": false,
+   "prompt": "Tứ giác có … là hình bình hành.",
+   "options": [
+    "hai góc bằng nhau.",
+    "hai góc kề một cạnh bằng nhau.",
+    "hai góc vuông.",
+    "các góc đối bằng nhau."
+   ],
+   "answer": "D",
+   "solution": "Dấu hiệu nhận biết hình bình hành: Tứ giác có các góc đối bằng nhau là hình bình hành.",
+   "lesson": "g8/parallelograms",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "q6e3nb",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hình thang cân",
+   "variant": false,
+   "prompt": "Hình thang có hai góc kề một đáy bằng nhau được gọi là:",
+   "options": [
+    "Hình bình hành.",
+    "Hình thang vuông.",
+    "Hình chữ nhật.",
+    "Hình thang cân."
+   ],
+   "answer": "D",
+   "solution": "Theo định nghĩa, hình thang cân là hình thang có hai góc kề một đáy bằng nhau.",
+   "lesson": "g8/isosceles-trapeziums",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "q6e3nb",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hình thoi và hình vuông",
+   "variant": false,
+   "prompt": "Trong các dấu hiệu nhận biết sau, dấu hiệu nào không đủ để kết luận tứ giác là hình vuông?",
+   "options": [
+    "Hình chữ nhật có hai cạnh kề bằng nhau là hình vuông.",
+    "Hình thoi có một góc vuông là hình vuông.",
+    "Hình bình hành có 2 đường chéo bằng nhau.",
+    "Hình chữ nhật có một đường chéo là đường phân giác của một góc là hình vuông."
+   ],
+   "answer": "C",
+   "solution": "Hình bình hành có 2 đường chéo bằng nhau chỉ mới kết luận đó là hình chữ nhật, chưa đủ điều kiện để kết luận là hình vuông.",
+   "lesson": "g8/rhombuses-and-squares",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "t4xmho",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "variant": false,
+   "prompt": "Giá trị của biểu thức $(x^2 + 4x + 4)$ tại $x = -2$ là:",
+   "options": [
+    "-16",
+    "0",
+    "-14",
+    "2"
+   ],
+   "answer": "B",
+   "solution": "Ta có $x^2 + 4x + 4 = (x + 2)^2$. Thay $x = -2$ vào biểu thức ta được: $(-2 + 2)^2 = 0^2 = 0$.",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "t4xmho",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Khi muốn biểu diễn tuổi thọ trung bình của người Việt Nam qua 30 năm. Ta nên lựa chọn biểu đồ nào:",
+   "options": [
+    "Biểu đồ tranh.",
+    "Biểu đồ cột kép.",
+    "Biểu đồ đoạn thẳng.",
+    "Biểu đồ hình quạt tròn."
+   ],
+   "answer": "C",
+   "solution": "Để biểu diễn sự thay đổi của một đại lượng theo thời gian (qua 30 năm), ta thường dùng biểu đồ đoạn thẳng.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "t4xmho",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "variant": false,
+   "prompt": "Tìm $x$, biết $x(x - 2024) - x + 2024 = 0$. Khi đó tổng tất cả các giá trị của $x$ tìm được là:",
+   "options": [
+    "2025",
+    "2024",
+    "-2025",
+    "2023"
+   ],
+   "answer": "A",
+   "solution": "$x(x - 2024) - (x - 2024) = 0$\n$(x - 2024)(x - 1) = 0$\n$\\Rightarrow \\left[\\begin{array}{l}x - 2024 = 0 \\\\ x - 1 = 0\\end{array}\\right. \\Rightarrow \\left[\\begin{array}{l}x = 2024 \\\\ x = 1\\end{array}\\right.$.\nTổng các giá trị của $x$ là: $2024 + 1 = 2025$.",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "VD"
+   ]
+  },
+  {
+   "code": "t4xmho",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Định lí Pythagore và ứng dụng",
+   "variant": false,
+   "prompt": "Tam giác $ABC$ vuông tại $A$, hai cạnh góc vuông có độ dài là $12\\text{ cm}$ và $9\\text{ cm}$. Độ dài đường trung tuyến $AM$ ($M \\in BC$) của tam giác $ABC$ bằng giá trị nào sau đây?",
+   "options": [
+    "$15\\text{ cm}$",
+    "$225\\text{ cm}$",
+    "$112,5\\text{ cm}$",
+    "$7,5\\text{ cm}$"
+   ],
+   "answer": "D",
+   "solution": "Áp dụng định lí Pythagore tính cạnh huyền $BC$:\n$BC = \\sqrt{AB^2 + AC^2} = \\sqrt{12^2 + 9^2} = \\sqrt{144 + 81} = \\sqrt{225} = 15\\text{ cm}$.\nTrong tam giác vuông, đường trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền nên $AM = \\frac{BC}{2} = \\frac{15}{2} = 7,5\\text{ cm}$.",
+   "lesson": "g8/pythagoras-theorem",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "iuut6g",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\left(-\\frac{2}{3}\\right)^2$ bằng:",
+   "options": [
+    "$\\frac{2}{3}$",
+    "$-\\frac{2}{9}$",
+    "$-\\frac{4}{9}$",
+    "$\\frac{4}{9}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\left(-\\frac{2}{3}\\right)^2 = \\frac{(-2)^2}{3^2} = \\frac{4}{9}$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "iuut6g",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học",
+   "variant": false,
+   "prompt": "Trong các số $0; \\frac{2}{3}; \\sqrt{7}; 3,5$. Số nào là số vô tỉ?",
+   "options": [
+    "$\\frac{2}{3}$",
+    "$\\sqrt{7}$",
+    "$0$",
+    "$3,5$"
+   ],
+   "answer": "B",
+   "solution": "Số $\\sqrt{7}$ là số viết được dưới dạng số thập phân vô hạn không tuần hoàn nên $\\sqrt{7}$ là số vô tỉ.",
+   "lesson": "g7/recurring-decimals",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "iuut6g",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Trong các số $-\\frac{3}{2}; 0; 1; -\\frac{2}{3}$. Số nhỏ nhất là:",
+   "options": [
+    "$-\\frac{3}{2}$",
+    "$1$",
+    "$0$",
+    "$-\\frac{2}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $-\\frac{3}{2} = -1,5$; $-\\frac{2}{3} \\approx -0,67$. Do đó $-1,5 < -0,67 < 0 < 1$, suy ra số nhỏ nhất là $-\\frac{3}{2}$.",
+   "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "iuut6g",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+   "variant": false,
+   "prompt": "Giá trị tìm được của $x$ trong biểu thức $x - \\frac{3}{4} = \\frac{1}{2}$ là",
+   "options": [
+    "$-\\frac{1}{4}$",
+    "$-\\frac{5}{4}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{5}{4}$"
+   ],
+   "answer": "D",
+   "solution": "$x - \\frac{3}{4} = \\frac{1}{2} \\implies x = \\frac{1}{2} + \\frac{3}{4} = \\frac{2}{4} + \\frac{3}{4} = \\frac{5}{4}$.",
+   "lesson": "g7/operations-and-transposition",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "iuut6g",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hai đường thẳng song song và dấu hiệu nhận biết. Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+   "variant": false,
+   "prompt": "Cho $a \\perp b$ và $a \\perp c$ khi đó:",
+   "options": [
+    "$b \\text{ // } c$",
+    "$b \\perp c$",
+    "$a \\text{ // } c$",
+    "$a \\text{ // } b$"
+   ],
+   "answer": "A",
+   "solution": "Theo tính chất từ vuông góc đến song song, hai đường thẳng cùng vuông góc với một đường thẳng thứ ba thì chúng song song với nhau. Do đó $b \\text{ // } c$.",
+   "lesson": "g7/identifying-parallel-lines",
+   "levels": [
+    "TH"
    ]
   }
  ]
