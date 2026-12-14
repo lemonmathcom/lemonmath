@@ -918,6 +918,10 @@ function gradePage(lang, g) {
   const T = UI[lang], d = gradeDir(lang, g), alt = gradeDir(other(lang), g);
   const full = g.status === 'full' && g.chapters.some((c) => c.lessons.length);
   const actions = full ? gradeTools(lang, d, g) : '';
+  // Try a worked example on the English Grade 10 index only.
+  const vectors = full && !g.exam && lang === 'en' && g.n === 10 &&
+    g.chapters.find(c => c.id === 'vectors')?.lessons.find(l => l.id === 'vector-sum-difference');
+  const starter = vectors && require('./grade-10-starter.js')(esc(relDir(d, lessonDir(lang, vectors))));
   const ix = examTracks.indexOf(g);
   const prev = g.exam ? examTracks[ix - 1] : grades.find((x) => x.n === g.n - 1), next = g.exam ? examTracks[ix + 1] : grades.find((x) => x.n === g.n + 1);
   const total = [].concat(...g.chapters.map((c) => c.lessons)).length;
@@ -926,6 +930,7 @@ function gradePage(lang, g) {
     '<header class="gradehead' + (actions ? ' grade-with-tools' : '') + '"><div><p class="eyebrow">' + esc(T.levels[g.level][0]) + '</p><h1>' + esc(gName(lang, g)) + '</h1>' +
     '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: full ? 'happy' : 'wow' }) + '</header>\n' + actions + (full ? offBox(lang, d, g) : '') +
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
+    (starter ? starter.html : '') +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +
     // print and share sit under the chapter list (14/12/2026, owner: "Có, đổi luôn"), so the chapters are the first thing a learner sees
     pageActions(lang, d, actions ? { printLabel: T.printChapters } : null) +
@@ -934,7 +939,7 @@ function gradePage(lang, g) {
     (next ? '<a class="pager-next" href="' + relDir(d, gradeDir(lang, next)) + '"><small>' + esc(g.exam ? T.next : T.nextGrade) + ' →</small><span>' + esc(gName(lang, next)) + '</span></a>' : '<span></span>') + '</nav>';
   const gTitle = g.exam ? T.examTitle(g[lang]) : T.gradeTitle(g.n);
   const title = gTitle + ' | ' + site.name;
-  const desc = g.exam ? clip(g.facts[lang] + ' ' + g.summary[lang], 160) : full ? T.gradeFullDesc(g.n, total, g.chapters.length) : T.gradeRoadmapDesc(g.n, g.chapters.length);
+  const desc = starter ? starter.description : g.exam ? clip(g.facts[lang] + ' ' + g.summary[lang], 160) : full ? T.gradeFullDesc(g.n, total, g.chapters.length) : T.gradeRoadmapDesc(g.n, g.chapters.length);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: desc, body, level: g.level, noindex: !full,
     side: full ? { grade: g } : null,
@@ -942,7 +947,7 @@ function gradePage(lang, g) {
       '@context': 'https://schema.org', '@type': 'Course', name: gTitle, description: desc, url: abs(d), inLanguage: LANG[lang].htmlLang,
       provider: { '@type': 'Organization', name: site.name, url: abs(homeDir(lang)) }
     }] : [])
-  }), maxDay([].concat(...g.chapters.map((c) => c.lessons.map((l) => l.content[lang].modified)))), !full);
+  }), maxDay([starter && isoDay(gitDate('tools/grade-10-starter.js'))].concat(...g.chapters.map((c) => c.lessons.map((l) => l.content[lang].modified)))), !full);
 }
 
 function chapterPage(lang, ch) {
