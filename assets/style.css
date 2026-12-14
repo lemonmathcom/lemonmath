@@ -742,6 +742,13 @@ body.menu-open .install-bar { display: none; }
 /* teachers' test builder: the card is wider than the page text, so the question list shows two columns on a computer */
 #tq-app { --tq-hi: color-mix(in srgb, var(--lvl) 70%, var(--ink)); --tq-sel: color-mix(in srgb, var(--lvl) 14%, var(--surface)); --tqw: min(1120px, calc(100vw - 32px)); width: var(--tqw); max-width: none; margin-left: calc((100% - var(--tqw)) / 2); }
 #tq-app > p { max-width: 62em; }
+#tq-steps:not([hidden]) { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: .45rem; margin-block: .8rem; }
+#tq-steps a { display: inline-flex; align-items: center; min-height: 2.75rem; justify-content: center; text-align: center; text-decoration: none; border: 1px solid var(--line, currentColor); border-radius: .75rem; padding: .4rem .5rem; font-size: .92rem; font-weight: 700; }
+#tq-steps a:hover { text-decoration: underline; }
+#tq-lessons, #tq-opts, #tq-way, #tq-ver, #tq-out, #ws-msg { scroll-margin-top: 6rem; }
+#tq-edit, #sc-fix, #ws-preview { min-height: 2.75rem; }
+#nw-summary, #tq-summary { font-weight: 700; overflow-wrap: anywhere; }
+@media print { #tq-edit, #ws-preview, #tq-steps { display: none !important; } }
 .tq-way { margin: 1em 0 .6em; } .tq-way h3 { margin: .2em 0 .45em; }
 .tq-seg { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg); }
 .tq-seg label { position: relative; cursor: pointer; } .tq-seg input { position: absolute; opacity: 0; pointer-events: none; }

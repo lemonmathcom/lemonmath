@@ -229,3 +229,11 @@
   body:has(> #pa-print) > :not(#pa-print) { display: none !important; }
   #pa-print { display: block; color: #111; background: white; padding: 12mm; }
 }
+
+.pa-jumps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: .45rem; margin-block: .8rem; }
+.pa-jumps a { display: inline-flex; align-items: center; min-height: 2.75rem; justify-content: center; text-align: center; text-decoration: none; border: 1px solid var(--line, currentColor); border-radius: .75rem; padding: .4rem .5rem; font-size: .92rem; font-weight: 700; }
+.pa-jumps a:hover { text-decoration: underline; }
+#pa-week, #pa-topics, #pa-work, #pa-classes { scroll-margin-top: 6rem; }
+#pa-connect .pa-check { min-height: 2.75rem; }
+#pa-connect [aria-invalid="true"] { outline: 2px solid currentColor; }
+#pa-app .pa-actions .btn { overflow-wrap: anywhere; white-space: normal; }

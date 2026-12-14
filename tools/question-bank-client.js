@@ -1071,6 +1071,9 @@
     pickedCount.classList.toggle('sr', trayVisible);
     pickedCount.textContent = T.print.picked.replace('{count}', count).replace('{limit}', printLimit);
     reviewPicked.hidden = clearPicked.hidden = count === 0;
+    clear.textContent = count ? T.clear + (lang === 'vi' ? ' · Giữ ' : ' · Keep ') + count +
+      (lang === 'vi' ? ' câu đã chọn' : ' selected') : T.clear;
+    reviewPicked.textContent = T.print.reviewPicked + ' (' + count + '/' + printLimit + ')';
     reviewPicked.setAttribute('aria-pressed', String(reviewing));
     status.hidden = reviewing;
     if (dragHint) dragHint.hidden = !reviewing || count < 2;

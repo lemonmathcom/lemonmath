@@ -32,7 +32,7 @@
     scH: 'Phân tích điểm của lớp', scLead: 'Dán danh sách điểm vào ô dưới đây, mỗi học sinh một dòng (tên rồi đến điểm, hoặc chỉ điểm). Điểm chỉ được tính ngay trên máy của thầy cô.',
     scPh: 'Nguyễn Văn An 7,5\nTrần Thị Bình 4\nLê Minh Châu 9,25', max: 'Thang điểm', run: 'Phân tích', none2: 'Chưa đọc được điểm nào. Mỗi dòng cần kết thúc bằng một con số.',
     n: 'Sĩ số', mean: 'Điểm trung bình', med: 'Trung vị', hi: 'Cao nhất', lo: 'Thấp nhất', pass: 'Từ 5 trở lên', good: 'Từ 8 trở lên', dist: 'Phân bố theo mức', notes: 'Gợi ý cho thầy cô', each: 'Nhận xét gửi phụ huynh từng học sinh', copy: 'Sao chép tất cả nhận xét', copied: 'Đã sao chép', student: 'Học sinh', pts: 'điểm', outOf: 'quy ra thang 10',
-    bad: function (l) { return 'Bỏ qua ' + l + ' dòng không đọc được điểm hoặc điểm vượt thang.'; },
+
     mxOn: 'Chia số câu theo mức độ (ma trận Nhận biết – Thông hiểu – Vận dụng – Vận dụng cao)', mxAny: 'Mức bất kì', lvN: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao' },
     mxHint: 'Mỗi ô là số câu cần lấy ở mức đó; số nhỏ bên dưới là số câu đang có trong các bài đã chọn. Câu đúng sai xếp theo ý khó nhất trong 4 ý. Tổng của mỗi hàng tự điền vào ô Số câu hỏi ở trên.',
     mxShort: function (k, lv, w, h) { return k + ', ' + lv + ': chỉ có ' + h + ' câu (cần ' + w + ').'; }, mxLine: 'Ma trận', lvOf: 'mức'
@@ -48,7 +48,7 @@
     scH: 'Analyse class scores', scLead: 'Paste the scores below, one student per line (name then score, or just the score). The scores are processed on your device only.',
     scPh: 'Anna Nguyen 7.5\nBinh Tran 4\nChau Le 9.25', max: 'Maximum score', run: 'Analyse', none2: 'No scores could be read. Each line should end with a number.',
     n: 'Students', mean: 'Mean', med: 'Median', hi: 'Highest', lo: 'Lowest', pass: '5 or above', good: '8 or above', dist: 'Distribution by level', notes: 'Suggestions for the teacher', each: 'A note to each student’s parents', copy: 'Copy all comments', copied: 'Copied', student: 'Student', pts: 'points', outOf: 'on the 10-point scale',
-    bad: function (l) { return l + (l === 1 ? ' line was' : ' lines were') + ' skipped: no score found, or the score is above the maximum.'; },
+
     mxOn: 'Split the questions by cognitive level (a Recall – Understanding – Application – Advanced application matrix)', mxAny: 'Any level', lvN: { NB: 'Recall', TH: 'Understanding', VD: 'Application', VDC: 'Advanced application' },
     mxHint: 'Each box is the number of questions to take at that level; the small number under it is how many the chosen lessons hold. A true/false question counts at the level of its hardest statement. Each row’s total fills the Number of questions box above.',
     mxShort: function (k, lv, w, h) { return k + ', ' + lv + ': only ' + h + ' available (you asked for ' + w + ').'; }, mxLine: 'Matrix', lvOf: 'level'
@@ -115,6 +115,11 @@
     app.innerHTML = '<h2>' + T.tqH + '</h2>' +
       '<div class="tool-row"><label class="grow">' + T.grade + ' <select id="tq-grade"><option value="">' + T.pick + '</option></select></label></div>' +
       '<p class="tool-mini" id="tq-intro">' + T.tqLead(+app.getAttribute('data-total') || 0, +app.getAttribute('data-nh') || 0) + '</p>' +
+      '<nav id="tq-steps" hidden aria-label="' + (vi ? 'Các bước tạo đề' : 'Test settings') + '">' +
+      ['lessons', 'opts', 'way', 'ver'].map(function (id, i) {
+        var labels = vi ? ['Bài học', 'Số câu', 'Chọn câu', 'Tạo đề'] : ['Lessons', 'Counts', 'Pick questions', 'Build'];
+        return '<a href="#tq-' + id + '">' + (i + 1) + ' · ' + labels[i] + '</a>';
+      }).join('') + '</nav>' +
       '<fieldset id="tq-lessons" class="tool-set" hidden><legend>' + T.lessons + '</legend><p class="tool-mini"><button type="button" class="tool-link" id="tq-all">' + T.all + '</button> · <button type="button" class="tool-link" id="tq-none">' + T.none + '</button></p><div id="tq-tree"></div></fieldset>' +
       '<fieldset id="tq-opts" class="tool-set" hidden><legend>' + T.count + '</legend><div class="tool-row">' +
       KINDS.map(function (k, i) { return '<label' + (k === 'tl' ? ' class="tq-tl" hidden' : '') + '>' + T[k] + ' <input type="number" id="tq-n-' + k + '" min="0" max="60" value="' + [10, 0, 0, 0][i] + '" inputmode="numeric"> <small id="tq-h-' + k + '"></small></label>'; }).join('') + '</div>' +
@@ -138,7 +143,8 @@
       '<div class="tool-row"><label>' + T.codes + ' <select id="tq-codes"><option>1</option><option>2</option><option>3</option><option>4</option></select></label></div>' +
       '<p><label class="tool-check"><input type="checkbox" id="tq-shuf-q" checked> ' + T.shufQ + '</label><br><label class="tool-check"><input type="checkbox" id="tq-shuf" checked> ' + T.shuf + '</label><br><label class="tool-check"><input type="checkbox" id="tq-expl"> ' + T.expl + '</label></p>' +
       '<div class="tool-row"><label class="grow">' + T.title + ' <input type="text" id="tq-title" maxlength="80" value="' + T.titleV + '"></label><label class="grow">' + T.sub + ' <input type="text" id="tq-sub" maxlength="120"></label></div>' +
-      '<p class="tool-actions"><button type="button" class="btn" id="tq-make">' + T.make + '</button></p>' +
+      '<p id="tq-summary" class="tool-mini" role="status"></p>' +
+      '<p class="tool-actions"><button type="button" class="btn" id="tq-make" aria-describedby="tq-summary">' + T.make + '</button></p>' +
       '<p id="tq-msg" class="tool-msg" aria-live="polite"></p></fieldset>';
     var gradeSel = $('#tq-grade'), tree = $('#tq-tree'), msg = $('#tq-msg'), list = $('#tq-plist'), moreBtn = $('#tq-more'), pmsg = $('#tq-pmsg');
     function getJSON(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }); }
@@ -202,6 +208,13 @@
       var h = hand();
       KINDS.forEach(function (k) { $('#tq-h-' + k).textContent = T.havePick(n[k], h ? p[k] : null); LV.forEach(function (l) { $('[data-mh="' + k + l + '"]', app).textContent = T.have + ' ' + (nl[k + l] || 0); }); $('[data-mh="' + k + '*"]', app).textContent = T.have + ' ' + n[k]; });
       var total = p.mc + p.tf + p.sa + p.tl;
+      var target = kinds().reduce(function (sum, k) {
+        return sum + Math.max(0, Math.min(60, parseInt($('#tq-n-' + k).value, 10) || 0));
+      }, 0);
+      var lessons = Object.keys(on).length;
+      $('#tq-summary').textContent = !bank || !lessons ? T.needLesson :
+        bank.name + ' · ' + lessons + (vi ? ' bài · ' : ' lessons · ') +
+        (h && total ? T.pickedN(total) : (vi ? 'Chọn ngẫu nhiên · Yêu cầu ' + target + ' câu' : 'Auto-pick target of ' + target + ' questions'));
       $('#tq-pc').textContent = T.pickedN(total);
       $('#tq-pp').innerHTML = kinds().map(function (k) { var want = parseInt($('#tq-n-' + k).value, 10) || 0; return '<span class="' + (want && p[k] >= want ? 'ok' : '') + '" title="' + esc(T[k]) + '">' + T.yShort[k] + ' <b>' + p[k] + '</b>' + (want ? '/' + want : '') + '</span>'; }).join('');
       $('#tq-make2').textContent = T.makeN(total);
@@ -247,6 +260,8 @@
     });
     gradeSel.addEventListener('change', function () {
       $('#tq-intro').hidden = !!gradeSel.value;
+      $('#tq-steps').hidden = !gradeSel.value;
+      $('#tq-summary').textContent = '';
       var id = gradeSel.value; bank = null; out.hidden = true; out.innerHTML = ''; msg.textContent = ''; pmsg.textContent = '';
       $('#tq-lessons').hidden = $('#tq-opts').hidden = $('#tq-way').hidden = $('#tq-ver').hidden = !id;
       if (!id) return;
@@ -525,6 +540,10 @@
       out.innerHTML = '';
       if (!window.lmPaper) { msg.textContent = T.loadErr; return; }
       var paper = window.lmPaper.make({ docs: docs, file: window.lmPaper.slug(title) || (vi ? 'de-kiem-tra' : 'test'), title: title });
+      var editTest = el('button', 'tool-link', vi ? 'Sửa thiết lập đề' : 'Edit test settings');
+      editTest.type = 'button'; editTest.id = 'tq-edit';
+      editTest.onclick = function () { gradeSel.focus(); app.scrollIntoView({ block: 'start' }); };
+      out.appendChild(editTest);
       out.appendChild(paper.el);
       out.hidden = false;
       $('#tq-make').textContent = h ? T.again2 : T.again;
@@ -808,7 +827,7 @@
       function copy() { var c = $('#lv-copy', ov); if (navigator.clipboard) navigator.clipboard.writeText(rows().join('\n')).then(function () { c.textContent = '✓ ' + L.copied; }, function () {}); }
       function toScores() {
         var box = $('#sc-in'); if (!box) return;
-        box.value = rows().map(function (r) { return r.replace('\t', ' '); }).join('\n'); $('#sc-max').value = 10; $('#sc-run').click();
+        box.value = rows().join('\n'); $('#sc-max').value = 10; $('#sc-run').click();
         ov.hidden = true; d.documentElement.classList.remove('lv-open'); if (d.fullscreenElement) d.exitFullscreen();
         msg.textContent = L.toScDone; $('#sc-app').scrollIntoView({ block: 'start' });
         var back = el('button', 'btn lv-back'); back.type = 'button'; back.textContent = L.back;   // the class is still open: one tap brings its screen back
@@ -866,15 +885,42 @@
       '<label class="sr" for="sc-in">' + T.scH + '</label><textarea id="sc-in" rows="7" spellcheck="false" placeholder="' + esc(T.scPh) + '"></textarea>' +
       '<div class="tool-row"><label>' + T.max + ' <input type="number" id="sc-max" min="1" max="1000" value="10" inputmode="decimal"></label></div>' +
       '<p class="tool-actions"><button type="button" class="btn" id="sc-run">' + T.run + '</button></p><div id="sc-out" aria-live="polite"></div>';
+    sc.addEventListener('input', function () { $('#sc-out').replaceChildren(); });
     $('#sc-run').addEventListener('click', function () {
-      var max = parseFloat(String($('#sc-max').value).replace(',', '.')) || 10, rows = [], bad = 0, res = $('#sc-out');
-      $('#sc-in').value.split('\n').forEach(function (line) {
+      var max = Number($('#sc-max').value), rows = [], bad = [], res = $('#sc-out'), input = $('#sc-in');
+      if (max < 1 || max > 1000 || !isFinite(max)) {
+        res.textContent = vi ? 'Nhập thang điểm từ 1 đến 1000.' : 'Enter a maximum score from 1 to 1000.';
+        $('#sc-max').focus();
+        return;
+      }
+      var raw = input.value.split('\n');
+      raw.forEach(function (line, i) {
         line = line.trim(); if (!line) return;
-        var m = /^(.*?)[\s,;:\t|-]*(\d+(?:[.,]\d+)?)\s*$/.exec(line);
-        var v = m ? parseFloat(m[2].replace(',', '.')) : NaN;
-        if (isNaN(v) || v > max) { bad++; return; }
-        rows.push({ name: m[1].replace(/^[\d.)\s]+(?=\D)/, '').trim(), raw: v, s: v / max * 10 });
+        var m = /^(?:(.+?)([\s,;:|]+))?(\d+(?:[.,]\d+)?)$/.exec(line);
+        var v = m ? Number(m[3].replace(',', '.')) : NaN;
+        var name = m && m[1] || '';
+        if (!isFinite(v) || v > max || /[-−+.,]$/.test(name) ||
+            (/\d$/.test(name) && !/[\t;|:]/.test(m[2]))) {
+          bad.push(i + 1);
+          return;
+        }
+        rows.push({ name: name.replace(/^[\d.)\s]+(?=\D)/, '').trim(), raw: v, s: v / max * 10 });
       });
+      if (bad.length) {
+        res.textContent = (vi ? 'Chưa tính điểm. Kiểm tra dòng ' : 'Scores pending. Check lines ') +
+          bad.slice(0, 10).join(', ') + (bad.length > 10 ? '…' : '') +
+          (vi ? '. Mỗi dòng một điểm từ 0 đến ' + max + ', ví dụ An ' + (max >= 8.5 ? '8,5' : '0,5') + '.'
+            : '. One score from 0 to ' + max + ' per line, e.g. Sam ' + (max >= 8.5 ? '8.5' : '0.5') + '.');
+        var fix = el('button', 'tool-link', (vi ? 'Sửa dòng ' : 'Edit line ') + bad[0]);
+        fix.type = 'button'; fix.id = 'sc-fix';
+        fix.onclick = function () {
+          var start = raw.slice(0, bad[0] - 1).reduce(function (n, row) { return n + row.length + 1; }, 0);
+          input.focus();
+          input.setSelectionRange(start, start + raw[bad[0] - 1].length);
+        };
+        res.append(' ', fix);
+        return;
+      }
       if (!rows.length) { res.innerHTML = '<p class="tool-msg">' + T.none2 + '</p>'; return; }
       var xs = rows.map(function (r) { return r.s; }).sort(function (a, b) { return a - b; }), n = xs.length;
       var mean = xs.reduce(function (a, b) { return a + b; }, 0) / n, med = n % 2 ? xs[(n - 1) / 2] : (xs[n / 2 - 1] + xs[n / 2]) / 2;
@@ -905,7 +951,7 @@
       });
       var top = Math.max.apply(null, cnt);
       res.innerHTML = '<div class="sc-stats">' + stat(T.n, n) + stat(T.mean, fmt(mean)) + stat(T.med, fmt(med)) + stat(T.hi, fmt(xs[n - 1])) + stat(T.lo, fmt(xs[0])) + stat(T.pass, pct(pass) + '%') + stat(T.good, pct(good) + '%') + '</div>' +
-        (max !== 10 ? '<p class="tool-mini">(' + T.outOf + ')</p>' : '') + (bad ? '<p class="tool-msg">' + T.bad(bad) + '</p>' : '') +
+        (max !== 10 ? '<p class="tool-mini">(' + T.outOf + ')</p>' : '') +
         '<h3>' + T.dist + '</h3><table class="sc-dist"><tbody>' + names.map(function (nm, k) { return '<tr><th scope="row">' + nm + '</th><td><span class="sc-bar' + (k < 2 ? ' low' : '') + '" style="width:' + (top ? Math.max(cnt[k] ? 3 : 0, 100 * cnt[k] / top) : 0) + '%"></span></td><td>' + cnt[k] + '</td><td>' + pct(cnt[k]) + '%</td></tr>'; }).reverse().join('') + '</tbody></table>' +
         '<h3>' + T.notes + '</h3><ul>' + notes.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul>' +
         '<h3>' + T.each + '</h3><p class="tool-actions"><button type="button" class="btn btn-outline" id="sc-copy">' + T.copy + '</button></p><ol class="sc-list">' + lines.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ol>';

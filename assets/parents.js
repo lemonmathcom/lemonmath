@@ -243,11 +243,26 @@
   function addForm() {
     if (!openAdd) return '';
     return `<form id="pa-connect" class="pa-form"><p>${T.setup} <a href="${esc(journal)}#jr-family">${T.journey}</a></p>
-      <label>${T.code}<input name="code" required maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+      <label>${T.code}<input name="code" required type="password" aria-describedby="pa-length" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+      <div class="pa-between"><small id="pa-length" role="status">${vi ? '0/20 ký tự · Bỏ qua dấu cách và gạch nối.' : '0/20 characters · Spaces and hyphens are ignored.'}</small>
+        <label class="pa-check"><input type="checkbox" name="showCode"> ${vi ? 'Hiện mã' : 'Show code'}</label></div>
       <label class="pa-check"><input name="remember" type="checkbox" aria-describedby="pa-shared"> ${T.remember}</label>
       <small id="pa-shared">${T.shared}</small>
       <div class="pa-actions"><button class="btn" type="submit">${T.connect}</button>${current ? button('close-add', T.cancelEdit) : ''}</div></form>`;
   }
+  app.addEventListener('input', ({ target }) => {
+    if (target.name === 'showCode') target.form.elements.code.type = target.checked ? 'text' : 'password';
+    if (target.name !== 'code') return;
+    const code = codeOf(target.value);
+    const invalid = /[^23456789ABCDEFGHJKMNPQRSTUVWXYZ]/.test(code);
+    const detail = invalid ? (vi ? 'Có ký tự không hợp lệ.' : 'Invalid character.')
+      : code.length > 20 ? (vi ? 'Mã quá dài.' : 'Code too long.')
+      : code.length === 20 ? (vi ? 'Đủ ký tự.' : 'Complete.')
+      : (vi ? 'Bỏ qua dấu cách và gạch nối.' : 'Spaces and hyphens are ignored.');
+    target.setAttribute('aria-invalid', String(invalid || code.length > 20));
+    app.querySelector('#pa-length').textContent = code.length + (vi ? '/20 ký tự · ' : '/20 characters · ') + detail;
+    app.querySelector('.pa-status').textContent = '';
+  });
   function lessonOptions(index) {
     return option('', T.choose) + (catalog[index]?.items || []).map((lesson) => option(lesson.id, lesson.title)).join('');
   }
@@ -388,7 +403,7 @@
       fieldset.hidden = !open;
       fieldset.disabled = !open;
     });
-    form.querySelector('[type="submit"]').textContent = kind === 'lesson' ? T.addWork : T.preview;
+    form.querySelector('[type="submit"]').textContent = kind === 'lesson' ? T.assignTo(profileName(current)) : T.preview;
     if (kind !== 'lesson') {
       drawPicker(form);
       topics(form);
@@ -447,7 +462,7 @@
         <fieldset data-kind="family-test" hidden disabled><label>${T.duration}<input type="number" name="duration" min="5" max="120" value="30" required></label></fieldset>`}
       <label>${T.due}<input name="due" type="date" required min="${today}" max="${dateInput(now + 90 * DAY)}" value="${due < today ? today : due}"></label>
       <label>${T.note}<textarea name="note" rows="2" maxlength="200">${esc(item?.note || reviewDraft?.note || '')}</textarea></label>
-      <div class="pa-actions"><button class="btn" type="submit">${reviewDraft ? T.confirmLesson : item ? T.save : T.addWork}</button>${button('close-edit', T.cancelEdit)}</div></div>
+      <div class="pa-actions"><button class="btn" type="submit">${reviewDraft ? T.confirmLesson : item ? T.save : esc(T.assignTo(profileName(current)))}</button>${button('close-edit', T.cancelEdit)}</div></div>
       <section class="pa-preview" data-pa-preview aria-labelledby="pa-preview-heading" hidden></section></form>`;
   }
   function showPreview(form, body, rows) {
@@ -581,7 +596,7 @@
         ${metric(T.scoreChange, (delta > 0 ? '+' : '') + score(delta))}</dl>
       <dl class="pa-metrics pa-compare-counts">${metric(T.fixedCount, fixed)}${metric(T.gainCount, improved)}${metric(T.remainingCount, missed.length)}</dl>
       ${advice}
-      ${missed.length ? `<label class="pa-check pa-review-filter"><input type="checkbox" name="remainingOnly"${state.remainingOnly ? ' checked' : ''}> ${T.remainingOnly}</label>` : ''}
+      ${missed.length ? `<label class="pa-check pa-review-filter"><input type="checkbox" name="remainingOnly"${state.remainingOnly ? ' checked' : ''}> ${T.remainingOnly} (${missed.length})</label>` : ''}
       ${P.comparison(result.review, compare.questions, state.remainingOnly)}</section>`;
   }
   function submissionFollowUps(result) {
@@ -613,7 +628,7 @@
     return intro + (result.comparison?.unavailable ? `<p>${T.comparison_unavailable}</p>` : '') +
       `<dl class="pa-metrics pa-review-metrics">${Object.entries(totals).map(([status, n]) => metric(T.reviewCounts[status], n)).join('')}</dl>` + advice + followUps +
       `
-      ${missed.length ? `<label class="pa-check pa-review-filter"><input type="checkbox" name="missedOnly"${state.missedOnly ? ' checked' : ''}> ${T.onlyMissed}</label>` : ''}
+      ${missed.length ? `<label class="pa-check pa-review-filter"><input type="checkbox" name="missedOnly"${state.missedOnly ? ' checked' : ''}> ${T.onlyMissed} (${missed.length}/${result.review.length})</label>` : ''}
       ${P.review(result.review, state.missedOnly)}`;
   }
   function submissionPanel() {
@@ -810,12 +825,18 @@
     const restore = activeForm && activeForm.owner === current && activeForm.id === edit ? activeForm.form : null;
     app.innerHTML = `<header class="pa-header"><h2>${T.title}</h2><p>${T.lead}</p></header>
       ${current ? `<div class="pa-between pa-toolbar"><label class="pa-select">${T.child}<select name="profile">${profiles.map((p, i) => option(i, profileName(p), p === current)).join('')}</select></label>
-        <div class="pa-actions">${button('add', T.add)}${button('refresh', T.refresh)}${button('remove', T.remove)}${data && catalog.length ? button('assign', T.addWork, true) : ''}</div></div>` : ''}
+        <div class="pa-actions">${data && catalog.length ? button('assign', T.addWork, true) : ''}${button('refresh', T.refresh)}${button('add', T.add)}${button('remove', T.remove)}</div></div>` : ''}
       ${addForm()}<p class="pa-status" role="status">${esc(message || current?.error || '')}</p>
-      ${data ? `<p class="pa-meta">${T.synced} ${time.format(data.at)}${!catalogReady ? ` · ${T.catalogError}` : ''}</p>${assignmentForm(data)}${submissionPanel()}${feedback(data)}
+      ${data ? `<p class="pa-meta">${T.synced} ${time.format(data.at)}${!catalogReady ? ` · ${T.catalogError}` : ''}</p>
+        <nav class="pa-jumps" aria-label="${vi ? 'Xem nhanh' : 'Quick links'}">
+          <a href="#pa-week">${vi ? 'Theo tuần' : 'By week'}</a>
+          <a href="#pa-topics">${vi ? 'Chủ đề' : 'Topics'}</a>
+          <a href="#pa-classes">${vi ? 'Lớp học' : 'Classes'}</a>
+          <a href="#pa-work">${vi ? 'Bài đã giao' : 'Assignments'}</a>
+        </nav>${assignmentForm(data)}${submissionPanel()}${feedback(data)}
         <section class="pa-section pa-week-plan pa-week-recap" id="pa-week-recap"></section>
         <section class="pa-section pa-week-plan" id="pa-week-plan"></section>
-        <div class="pa-section"><label class="pa-select">${T.week}<select name="week">${data.weeks.map((w, i) => option(i, weekName(w), w === selected)).join('')}</select></label></div>
+        <div class="pa-section" id="pa-week"><label class="pa-select">${T.week}<select name="week">${data.weeks.map((w, i) => option(i, weekName(w), w === selected)).join('')}</select></label></div>
         ${stats(data, selected)}<section class="pa-section" id="pa-topics" aria-labelledby="pa-topics-title"><h3 id="pa-topics-title">${T.topicProgress}</h3>
           <p class="pa-meta">${T.topicScope}</p><div id="pa-topics-body"></div></section>
         ${classResults(data.classes || [], selected.start)}${workList(data)}` : ''}`;
@@ -829,7 +850,7 @@
     lockControls(busy);
   }
   function selectProfile(p) {
-    current = p; edit = undefined; reviewDraft = undefined; submission = undefined; topicState = undefined;
+    preview = undefined; current = p; edit = undefined; reviewDraft = undefined; submission = undefined; topicState = undefined;
     week = null; selectedClass = undefined; filter = 'all'; visible = 12;
   }
   async function view(p) {
@@ -907,6 +928,8 @@
       case 'close-add': openAdd = false; render(); app.querySelector('[data-act="add"]').focus(); break;
       case 'refresh': openAdd = false; view(current); break;
       case 'remove':
+        if (!window.confirm(vi ? 'Bỏ ' + profileName(current) + ' khỏi thiết bị này? Dữ liệu học vẫn còn. Bạn cần mã để kết nối lại.'
+          : 'Remove ' + profileName(current) + ' from this device? Learning records are kept. You will need the code to reconnect.')) return;
         profiles = profiles.filter((p) => p !== current); remember(); selectProfile(profiles[0]); openAdd = !current;
         if (current) view(current); else render();
         break;
@@ -1045,8 +1068,8 @@
       return;
     }
     const code = codeOf(fields.get('code'));
-    const message = app.querySelector('[role="status"]');
-    if (!validCode(code)) { message.textContent = T.bad_parent_code; return; }
+    const message = app.querySelector('.pa-status');
+    if (!validCode(code)) { message.textContent = T.bad_parent_code; form.elements.code.focus(); return; }
     busy = true;
     lockControls(true);
     message.textContent = T.load;

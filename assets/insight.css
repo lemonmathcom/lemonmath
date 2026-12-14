@@ -215,3 +215,9 @@
   .in-selects, .in-goal-choice > span { grid-template-columns: minmax(0, 1fr); }
   .in-goal-choice small { text-align: left; }
 }
+
+#in-skip, #in-reveal, #in-keep { min-height: 3rem; }
+#in-confirm .in-actions { margin-top: .5rem; }
+#in-filter:not([hidden]) { display: block; min-height: 2.75rem; padding-block: .6rem; cursor: pointer; }
+#in-filter input { vertical-align: middle; width: 1.15rem; height: 1.15rem; }
+#in-outcome { scroll-margin-top: 5rem; }

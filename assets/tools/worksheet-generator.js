@@ -138,7 +138,8 @@ function wsUI(root, B) {
     if (!Array.isArray(o.ls)) o.ls = [];
     if (!Array.isArray(o.lv) || !o.lv.length) o.lv = B.LV.slice();
     function opt(v, t, on) { return '<option value="' + esc(v) + '"' + (on ? ' selected' : '') + '>' + esc(t) + '</option>'; }
-    app.innerHTML = '<div class="ws-wrap"><form class="tl-panel ws-set" novalidate><h2>' + esc(S.settings) + '</h2><div class="ws-grid">' +
+    app.innerHTML = '<div class="ws-wrap"><form class="tl-panel ws-set" novalidate><h2>' + esc(S.settings) + '</h2>' +
+      '<button type="button" class="tool-link" id="ws-preview" hidden>' + (vi ? 'Xem phiếu và in' : 'Preview and print') + '</button><div class="ws-grid">' +
       (bankUrl ? '<div class="ws-f ws-wide"><span>' + esc(S.src) + '</span><div class="tl-seg ws-src" role="group" aria-label="' + esc(S.src) + '" id="ws-src"><button type="button" data-s="bank">' + esc(S.srcBank) + '</button><button type="button" data-s="gen">' + esc(S.srcGen) + '</button></div></div>' : '') +
       // the question bank: grade → chapter → lesson, how many of each kind, which levels
       '<div class="ws-f ws-wide ws-bank"><label class="ws-f">' + esc(S.bgrade) + '<select id="ws-bg"><option value="">' + esc(S.pickGrade) + '</option></select></label></div>' +
@@ -395,6 +396,7 @@ function wsUI(root, B) {
       mode = next;
       form.hidden = mode !== 'edit';
       wrap.classList.toggle('ws-full', form.hidden);
+      $('ws-preview').hidden = !current || mode !== 'edit';
       $('ws-study-button').hidden = !current || mode === 'study';
       $('ws-print-button').hidden = !current || mode !== 'study';
       $('ws-share').hidden = !current;
@@ -452,6 +454,11 @@ function wsUI(root, B) {
     $('ws-study-button').onclick = function () {
       if (timer) build();
       if (current) showMode('study', true);
+    };
+    $('ws-preview').onclick = function () {
+      if (timer) build();
+      if (current) showMode('print', true);
+      else { $('ws-msg').tabIndex = -1; $('ws-msg').focus(); }
     };
     $('ws-print-button').onclick = function () { showMode('print', true); };
     $('ws-edit').onclick = function () { showMode('edit'); $(o.src === 'bank' ? 'ws-bg' : 'ws-grade').focus(); };

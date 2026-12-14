@@ -1059,7 +1059,7 @@
           (primary ? '' : '<label class="tool-check"><input type="checkbox" id="nw-away"> ' + T.trackAwayL + '</label>') +
           '<label class="cr-field cr-inline">' + T.keyL + '<select id="nw-key"><option value="submit" selected>' + T.keyO.submit + '</option><option value="close">' + T.keyO.close + '</option></select></label>', 'nw-opt') +
         step(3, '<p class="cr-sub">' + T.testFixedH + '</p><ul class="cr-fixed">' + T.testFixed.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>', 'nw-topt', true) +
-        '<p class="tool-actions"><button type="button" class="btn" id="nw-go">' + (primary ? T.give : T.giveHw) + '</button></p>' + msgBox('nw-msg') + '</section>';
+        '<p id="nw-summary" aria-live="polite"></p><p class="tool-actions"><button type="button" class="btn" id="nw-go" aria-describedby="nw-summary">' + (primary ? T.give : T.giveHw) + '</button></p>' + msgBox('nw-msg') + '</section>';
       var bank = null, cache = {}, tree = $('#nw-tree');
       var setWin = function (a, b, el) { $('#nw-open').value = toInput(a); $('#nw-close').value = toInput(b); $$('.cr-pre').forEach(function (x) { x.classList.toggle('on', x === el); }); est(); };
       var late = Date.now() > at(20, 0, 0), sunday = (7 - new Date().getDay()) % 7 || (late ? 7 : 0);
@@ -1111,6 +1111,9 @@
       }
       function est() {
         var box = $('#nw-est'); if (!box) return;
+        var mode = kind(), times = mode === 'test' ? testWin() : { open: fromInput($('#nw-open').value), close: fromInput($('#nw-close').value) };
+        var schedule = times.close > times.open ? fmtDT(times.open, true) + ' → ' + fmtDT(times.close, true) : T.errs.bad_time;
+        $('#nw-summary').textContent = c.name + ' · ' + T.modes[mode] + ' · ' + schedule;
         if (!bank) { box.textContent = ''; return; }
         var ids = chosen(), mins = 0;
         ['mc', 'tf', 'sa'].forEach(function (k) {
@@ -1353,7 +1356,7 @@
         var b = new Blob(['﻿' + csv], { type: 'text/csv;charset=utf-8' }), lk = el('a');
         lk.href = URL.createObjectURL(b); lk.download = 'lemonmath-' + a.code + '.csv'; d.body.appendChild(lk); lk.click(); lk.remove();
       });
-      on('cr-tosc', function () { try { sessionStorage.setItem('lm-sc-prefill', JSON.stringify({ rows: lines(' ') })); } catch (e) {} location.href = SC + '#sc-app'; });
+      on('cr-tosc', function () { try { sessionStorage.setItem('lm-sc-prefill', JSON.stringify({ rows: lines('\t') })); } catch (e) {} location.href = SC + '#sc-app'; });
       $$('[data-reset]').forEach(function (b) {
         b.addEventListener('click', function () {
           var tr = b.closest('tr');

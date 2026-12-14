@@ -17,7 +17,7 @@
     position: (i, n) => 'Câu ' + i + ' / ' + n, change: 'Đổi bài luyện', quit: 'Về chọn bài luyện? Các câu đã chấm vẫn được lưu.',
     mc: 'Chọn một đáp án', tf: 'Chọn đúng hoặc sai cho từng ý', sa: 'Nhập đáp số', T: 'Đúng', F: 'Sai',
     verify: 'Kiểm tra', next: 'Câu tiếp theo', done: 'Xem kết quả', incomplete: 'Hãy hoàn thành câu trả lời trước.',
-    decimal: 'Hãy nhập một số, ví dụ −2,5.', skip: 'Xem cách làm', skipped: 'Bạn có thể thử lại ở lượt sau.', right: 'Đúng rồi!', wrong: 'Mình cùng xem lại nhé.',
+    decimal: 'Hãy nhập một số, ví dụ −2,5.', skip: 'Xem lời giải', skipNote: 'Xem lời giải sẽ kết thúc câu này và ghi là bỏ qua.', keep: 'Làm tiếp', reveal: 'Bỏ qua và xem', passed: 'Đã bỏ qua', reviewOnly: 'Chỉ xem câu sai hoặc bỏ qua', skipped: 'Đã bỏ qua. Bạn có thể thử lại ở lượt sau.', right: 'Đúng rồi!', wrong: 'Mình cùng xem lại nhé.',
     solution: 'Lời giải', answer: 'Đáp án', yours: 'Bạn trả lời', source: 'Nguồn', hint: 'Gợi ý một bước', hintTitle: 'Gợi ý', ai: 'Gợi ý từ AI',
     nextHint: 'Thêm một bước', feedback: 'Hiểu chỗ sai', aiFeedback: 'Nhận xét từ AI',
     hintLoading: 'Đang chuẩn bị…', feedbackFallback: 'Đặt bài làm cạnh lời giải. Hai cách bắt đầu khác nhau từ dòng nào? Thử kiểm tra dòng đó với dữ kiện trong đề.',
@@ -48,7 +48,7 @@
     position: (i, n) => 'Question ' + i + ' / ' + n, change: 'Change practice', quit: 'Return to practice settings? Graded answers will be saved.',
     mc: 'Choose one answer', tf: 'Mark each statement true or false', sa: 'Enter your answer', T: 'True', F: 'False',
     verify: 'Check answer', next: 'Next question', done: 'See results', incomplete: 'Complete your answer first.',
-    decimal: 'Enter a number, for example −2.5.', skip: 'Show me how', skipped: 'You can try this skill again next round.', right: 'That’s right!', wrong: 'Let’s look at this one together.',
+    decimal: 'Enter a number, for example −2.5.', skip: 'View solution', skipNote: 'Viewing the solution ends this question and marks it as skipped.', keep: 'Keep trying', reveal: 'Skip and view', passed: 'Skipped', reviewOnly: 'Only show incorrect or skipped questions', skipped: 'Skipped. You can try this skill again next round.', right: 'That’s right!', wrong: 'Let’s look at this one together.',
     solution: 'Solution', answer: 'Answer', yours: 'Your answer', source: 'Source', hint: 'Get a hint', hintTitle: 'Hint', ai: 'AI hint',
     nextHint: 'One more step', feedback: 'Understand my mistake', aiFeedback: 'AI feedback',
     hintLoading: 'Preparing help…', feedbackFallback: 'Put your work next to the solution. Where do the methods first differ? Check that line against the question.',
@@ -103,7 +103,10 @@
     '<p class="in-status" id="in-validation" role="status"></p>',
     '<div class="in-actions"><button class="in-primary" id="in-check">' + copy.verify + '</button>',
     '<button type="button" class="in-quiet" id="in-hint" aria-controls="in-hint-box">' + copy.hint + '</button>',
-    '<button type="button" class="in-subtle in-inline" id="in-skip">' + copy.skip + '</button></div>',
+    '<button type="button" class="in-subtle in-inline" id="in-skip" aria-controls="in-confirm" aria-expanded="false">' + copy.skip + '</button></div>',
+    '<div class="in-hint" id="in-confirm" hidden><p id="in-consequence">' + copy.skipNote + '</p>',
+    '<div class="in-actions"><button type="button" id="in-keep" class="in-quiet" aria-describedby="in-consequence">' + copy.keep + '</button>',
+    '<button type="button" id="in-reveal" class="in-subtle in-inline">' + copy.reveal + '</button></div></div>',
     '</form><div class="in-hint" id="in-hint-box" role="status" hidden></div>',
     api ? '<p class="in-privacy" id="in-sharing">' + copy.sharing + '</p>' : '',
     '<div id="in-feedback" hidden><p id="in-outcome" class="in-outcome" role="status"></p><div id="in-solution"></div>',
@@ -117,7 +120,7 @@
     '<p id="in-recommend" class="in-recommend"></p><div class="in-actions">',
     '<button class="in-primary" type="button" id="in-again">' + copy.again + '</button>',
     '<button class="in-quiet" type="button" id="in-review-topic" hidden>' + copy.reviewTopic + '</button></div>',
-    '<details class="in-history"><summary>' + copy.history + '</summary><div id="in-history"></div></details></section>',
+    '<details class="in-history"><summary>' + copy.history + '</summary><label id="in-filter" hidden><input type="checkbox" id="in-missed"> ' + copy.reviewOnly + ' (<span id="in-missed-n"></span>)</label><div id="in-history"></div></details></section>',
     '</div><aside class="in-side"><section class="in-card in-progress" aria-labelledby="in-progress-title">',
     '<h2 id="in-progress-title">' + copy.progress + '</h2><p class="in-grade-active" id="in-grade-active" hidden></p>',
     '<dl><div><dt>' + copy.answered + '</dt><dd id="in-attempts">0</dd></div><div><dt>' + copy.accuracy + '</dt><dd id="in-accuracy">—</dd></div></dl>',
@@ -164,6 +167,8 @@
   }
 
   function view(id, heading) {
+    const intro = document.querySelector('.in-intro p');
+    if (intro) intro.hidden = id !== 'setup';
     for (const panel of ['setup', 'work', 'finish']) $(panel).hidden = panel !== id;
     refreshSuggestion();
     if (heading) {
@@ -312,6 +317,7 @@
 
   function showQuestion(question) {
     abortHint?.abort();
+    toggleSkip(false);
     current = question;
     const { item, ref } = current;
     session.used.add(ref.id);
@@ -471,9 +477,15 @@
     $('review-topic').onclick = focus ? () => suggestTopic(focus) : null;
     $('history').parentNode.open = false;
     const history = $('history');
+    $('filter').hidden = !right || right === results.length;
+    $('missed-n').textContent = (results.length - right) + '/' + results.length;
+    $('missed').checked = false;
+    $('missed').onchange = () => results.forEach((result, i) => {
+      history.children[i].hidden = $('missed').checked && result.correct;
+    });
     render(history, results.map((result, i) => {
       const { item, correct, answer } = result;
-      return '<article><h3>' + copy.position(i + 1, results.length) + ' · ' + (correct ? copy.right : answer ? copy.wrong : copy.skip) +
+      return '<article><h3>' + copy.position(i + 1, results.length) + ' · ' + (correct ? copy.right : answer ? copy.wrong : copy.passed) +
         '</h3><div class="in-question">' + item.q + '</div>' +
         (item.y === 'tf' ? '<ol type="a">' + item.o.map((option) => '<li>' + option + '</li>').join('') + '</ol>' : '') +
         (answer ? '<p><strong>' + copy.yours + '</strong> · ' + displayAnswer(item, answer) + '</p>' : '') + explanation(result) + '</article>';
@@ -486,22 +498,35 @@
   grade.onchange = () => loadTopics();
   topic.onchange = refreshSetup;
   length.onchange = () => { if (topicState) refreshSetup(); };
-  $('hint').onclick = () => tutor('hint');
+  $('hint').onclick = () => { toggleSkip(false); tutor('hint'); };
   if (api) $('ai-feedback').onclick = () => tutor('feedback');
   window.lmShortAnswer.bind(answers);
-  response.oninput = () => { $('validation').textContent = ''; };
+  response.oninput = () => { toggleSkip(false); $('validation').textContent = ''; };
   response.onsubmit = (event) => {
     event.preventDefault();
     if (current.graded) return;
     const answer = readAnswer();
     const correct = gradeAnswer(current.item, answer);
     if (correct === null) {
-      $('validation').textContent = current.item.y === 'sa' ? copy.decimal : copy.incomplete;
+      toggleSkip(false);
+      const gap = current.item.y === 'tf' ? answer.indexOf('-') : -1;
+      $('validation').textContent = (current.item.y === 'sa' ? copy.decimal : copy.incomplete) +
+        (gap < 0 ? '' : ' (' + letters[gap].toLowerCase() + ')');
+      const field = answers.querySelector(gap < 0 ? 'input' : '[name="tf' + gap + '"]');
+      field?.focus();
+      field?.closest('.in-statement')?.scrollIntoView({ block: 'center' });
       return;
     }
     completeAnswer(answer, correct);
   };
-  $('skip').onclick = () => completeAnswer('', false);
+  function toggleSkip(open) {
+    $('confirm').hidden = !open;
+    $('skip').setAttribute('aria-expanded', String(open));
+    if (open) $('keep').focus();
+  }
+  $('skip').onclick = () => toggleSkip($('confirm').hidden);
+  $('keep').onclick = () => { toggleSkip(false); $('skip').focus(); };
+  $('reveal').onclick = () => { if (!$('confirm').hidden) completeAnswer('', false); };
 
   function completeAnswer(answer, correct) {
     if (current.graded) return;
@@ -522,7 +547,12 @@
     $('outcome').textContent = correct ? copy.right : answer ? copy.wrong : copy.skipped;
     render($('solution'), explanation(current, !correct));
     addSource($('solution'), current);
-    next.focus();
+    if (correct) next.focus();
+    else {
+      $('outcome').tabIndex = -1;
+      $('outcome').focus({ preventScroll: true });
+      $('outcome').scrollIntoView({ block: 'center' });
+    }
   }
 
   next.onclick = async () => {
