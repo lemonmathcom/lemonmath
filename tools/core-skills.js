@@ -37,6 +37,35 @@ function diagram(spec,t) {
       (bar ? (i===0 || i===count ? label(24+i*w,75,i?b:a) : '') : (i*a%b===0 ? label(24+i*w,75,i*a/b) : ''))).join(''));
 }
 
+// Optional practice only. Paper prompts work without the interactive controls.
+function practiceLab(skill,t) {
+  const specs = {
+    S03: [17,t('Số hạt trong nhóm bị che','Counters in the hidden group'),
+      t('Hàng trên có 8 hạt và 5 hạt. Hàng dưới có một nhóm bị che và 4 hạt. Điều chỉnh nhóm bị che để hai hàng bằng nhau.','The top row has 8 counters and 5 more. The bottom has a hidden group and 4 counters. Adjust the hidden group to match the rows.')],
+    S04: [2,t('Cách cắt dây','Cutting pattern'),
+      t('Chuyển giữa ba cách cắt. So đầu mút của ba đoạn và kiểm tra tổng chiều dài.','Try the three cuts. Compare the ends of the pieces and check their total length.')],
+    S05: [12,t('Số bước từ 0','Steps from zero'),
+      t('Đi từng khoảng bằng nhau. Theo dõi vị trí tại bước ngay trước và ngay sau số 1.','Move one interval at a time. Compare the positions just before and just after 1.')],
+    S06: [3,t('Số nhóm đã chọn','Groups chosen'),
+      t('Có 15 thẻ xếp thành 3 nhóm bằng nhau. Thử lấy từng nhóm. Mỗi lần thêm bao nhiêu thẻ?','There are 15 cards in 3 equal groups. Choose one group at a time. How many cards does each group add?')]
+  };
+  const spec=specs[skill.id];
+  if (!spec) return '';
+  const [max,name,desc]=spec;
+  const id='model-'+skill.id;
+  return `<div class="c-lab" data-skill="${skill.id}" hidden>
+    <button type="button" data-lab aria-controls="${id}" aria-expanded="false">${t('Thử với mô hình','Explore a model')}</button>
+    <div id="${id}" class="c-sim" hidden><p>${desc}</p>
+      <div class="c-view" aria-hidden="true"></div>
+      <div class="c-controls">
+        <button type="button" data-step="-1" aria-label="${t('Lùi một bước','Step back')}">−</button>
+        <label>${name}<input type="range" value="0" min="0" max="${max}" step="1"></label>
+        <button type="button" data-step="1" aria-label="${t('Tiến một bước','Step forward')}">+</button>
+      </div>
+      <output aria-live="polite"></output>
+    </div></div>`;
+}
+
 function render(lang, lessonUrl) {
   const vi = lang === 'vi', l = vi ? 0 : 1;
   const t = (v,e)=> vi ? v : e;
@@ -46,6 +75,8 @@ function render(lang, lessonUrl) {
   const print = t('In phiếu','Print task');
   const guide = t('Hướng dẫn giáo viên và đáp án','Teacher guide and answers');
   const reason = {
+    S03:t('Thay số em chọn và cho biết mỗi vế bằng bao nhiêu.','Substitute your choice and give the value of each side.'),
+    S04:t('Kiểm tra cả tổng và độ lớn của từng phần.','Check both the total and the size of each share.'),
     S05:t('Nêu độ dài mỗi khoảng.','State the length of one interval.'),
     S06:t('Chỉ ra toàn thể và giá trị của một phần.','Identify the whole and one share.'),
     S10:t('Nêu cả khoản tiết kiệm và số tiền trả.','State both the saving and the final price.'),
@@ -59,12 +90,13 @@ function render(lang, lessonUrl) {
     const items = s.items.map((q,j)=>{
       const id = s.id+'-'+'ABC'[j], stage = 'ABC'[j]+' · '+names[j];
       const order = [[0,1,2],[1,0,2],[1,2,0]][[1,2,0,0,2,1,2,1,0,1,0,2,2,2,1,0,1,0,1,0,2,0,2,1,2,1,0,1,2,0,0,1,2,2,0,1][3*i+j]];
-      const choices = order.map(m=>`<label><input type="radio" name="${id}" value="${m}" required> <span>${esc(q.choices[m])}</span></label>`).join('');
+      const choices = order.map(m=>`<label><input type="radio" name="${id}" value="${m}"${q.feedback && m ? ' data-feedback="'+esc(q.feedback[m-1][l])+'"' : ''} required> <span>${esc(q.choices[m])}</span></label>`).join('');
       return `<details class="c-task" id="${id}"><summary>${stage}</summary>
-        <div class="c-printable"><h3 class="c-paper">Lemonmath · ${head} · ${stage}</h3>
-        <fieldset><legend>${esc(q.q[l])}</legend>${diagram(q.chart,t)}
+        <div class="c-printable"><h3 class="c-paper">Lemonmath 1.1 · ${head} · ${stage}</h3>
+        <fieldset><legend${s.id==='S03' ? ' aria-label="'+esc(q.q[l].replace('□',t('ô trống','blank')))+'"' : ''}>${esc(q.q[l])}</legend>${diagram(q.chart,t)}
         <div class="c-options">${choices}</div></fieldset>
         <p>${t('Giải thích bằng lời, phép tính hoặc hình vẽ.','Explain with words, working or a drawing.')} ${reason[s.id]||''}</p>
+        ${j===1 ? practiceLab(s,t) : ''}
         <div class="c-paper c-space"></div>
         <div class="c-actions"><button type="button" data-check>${t('Kiểm tra lựa chọn','Check choice')}</button>
         <button type="button" data-print>${print} ${'ABC'[j]}</button>
@@ -74,7 +106,7 @@ function render(lang, lessonUrl) {
     const keys = s.items.map((q,j)=>`<li><b>${'ABC'[j]} · ${esc(q.choices[0])}</b> — ${esc(q.why[l])}</li>`).join('');
     return `<section id="${s.id}" tabindex="-1"><h2>${head}</h2>${items}
       <details class="c-guide"><summary>${guide}</summary><div class="c-printable">
-      <h3 class="c-paper">${head} · ${guide}</h3>
+      <h3 class="c-paper">1.1 · ${head} · ${guide}</h3>
       <p>${t('Cho làm A độc lập trong 3 phút. Dùng 7 phút cho B. Sau 9–11 ngày, cho làm C trong 3 phút, không gợi ý.','Allow 3 minutes for A alone. Spend 7 minutes on B. After 9–11 days allow 3 minutes for C without hints.')}</p>
       <p>${s.teach[l]}</p><p><b>${t('Gợi ý khi luyện','Practice hint')}</b> · ${s.hint[l]}</p>
       <ul>${keys}</ul><p>${t('Chấm riêng A và C. 0 điểm nếu sai, 1 nếu đúng nhưng chưa giải thích đủ, 2 nếu đúng và lập luận đủ như lời giải hoặc cách tương đương. Ghi riêng lượt thiếu, có trợ giúp hoặc đã thấy đáp án.','Score A and C separately. Give 0 for incorrect, 1 for correct with incomplete reasoning, 2 for correct with complete reasoning as above or an equivalent method. Flag missing, assisted or previously exposed attempts separately.')}</p>
@@ -83,7 +115,7 @@ function render(lang, lessonUrl) {
       <div class="c-end">${lessonUrl ? '<a href="'+lessonUrl(s)+'">'+t('Xem bài học','Open lesson')+'</a>':''}<a href="#c-top">↑ ${title}</a></div></section>`;
   };
   return {title,description:intro,body:`<article class="core12" id="c-top">
-    <small>LEMONMATH &nbsp; / &nbsp; ${t('THỬ NGHIỆM','PILOT')} &nbsp; 1.0</small>
+    <small>LEMONMATH &nbsp; / &nbsp; ${t('THỬ NGHIỆM','PILOT')} &nbsp; 1.1</small>
     <h1>${title}</h1><p>${intro}</p>
     <nav aria-label="${title}">${list}</nav>
     <aside>${t('Máy chỉ kiểm tra lựa chọn. Hãy trình bày cách làm trước khi xem kết quả. Khi đánh giá trên lớp, giáo viên in riêng từng phiếu và giữ lại C.','Only the selected answer is checked. Explain first. For classroom assessment, print separate tasks and hold C back.')}

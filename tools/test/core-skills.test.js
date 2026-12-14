@@ -6,7 +6,7 @@ const { offline, link, dir } = require('../core-skills.js');
 
 const keys = {
   S03: ['7','9','5'], S04: ['4 + 4 + 4','5 + 5 + 5','6 + 6 + 6'],
-  S05: ['3','5','7'], S06: ['9','10','12'], S07: ['6','2','3'],
+  S05: ['3','5','6'], S06: ['9','10','12'], S07: ['6','2','3'],
   S08: ['23/20','5/6','17/12'], S09: ['<','>','>'], S10: ['60 000','96 000','170 000'],
   S16: ['16','32','130'], S17: ['3','2','3'], S20: ['5','6','7'], S21: ['6','5','41']
 };
@@ -41,3 +41,37 @@ for (const lang of ['vi','en']) {
     assert.equal((html.match(/<button type="button" data-print/g)||[]).length,48);
   });
 }
+
+test('Primary models are restricted to practice and distinguish wrong options', () => {
+  const [balance,shares,line,amount] = skills;
+  assert.deepEqual(balance.items.map(item=>+item.choices[0]), [9+4-6,8+5-4,9+3-7]);
+  shares.items.forEach((item,i)=>{
+    const good = item.choices.filter(x=>{
+      const parts = x.split(' + ').map(Number);
+      return new Set(parts).size===1 && parts.reduce((a,b)=>a+b)===[12,15,18][i];
+    });
+    assert.deepEqual(good,[item.choices[0]]);
+  });
+  line.items.forEach((item,i)=>{
+    const [,extent,count]=item.chart.split(':');
+    assert.equal(+item.choices[0]*extent/count,[3/4,5/4,3/4][i]);
+  });
+  assert.deepEqual(amount.items.map(item=>+item.choices[0]),[12*3/4,15*2/3,20*3/5]);
+  for(const skill of skills.slice(0,4)){
+    const feedback=skill.items[1].feedback;
+    assert.equal(feedback.length,2);
+    for(const lang of [0,1]){
+      assert.ok(feedback.every(pair=>pair[lang].length>15));
+      assert.notEqual(feedback[0][lang],feedback[1][lang]);
+    }
+  }
+  for (const lang of ['vi','en']) {
+    const page=offline(lang);
+    assert.equal((page.match(/class="c-lab"/g)||[]).length,4);
+    assert.equal((page.match(/ data-feedback="/g)||[]).length,8);
+    for (const part of page.split('<details class="c-task"').slice(1)) {
+      const one = part.split('</details>')[0];
+      assert.equal(one.includes('class="c-lab"'),/id="S0[3-6]-B"/.test(one));
+    }
+  }
+});

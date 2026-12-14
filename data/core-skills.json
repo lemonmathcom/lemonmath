@@ -7,8 +7,8 @@
       "Balancing both sides"
     ],
     "teach": [
-      "Xếp hai hàng hạt. Che một nhóm rồi cho bạn kiểm tra bằng cách thay số vào ô trống. Nếu em ghi tổng bên trái, hãy đếm lại cả hàng bên phải.",
-      "Make two rows of counters. Hide one group and have a partner substitute the missing number. If a child copies the left total, count the whole right side together."
+      "Đặt 8 và 5 hạt ở hàng trên. Ở hàng dưới, đặt 4 hạt và che nhóm còn lại. Ghép từng cặp giữa hai hàng. Cho em thay số vào ô và đọc to giá trị từng vế.",
+      "Put 8 and 5 counters in the top row. In the bottom row show 4 and cover the rest. Match the rows one to one. Substitute the missing number and read the value of each side aloud."
     ],
     "home": [
       "Con thử đọc dấu bằng là “có cùng số lượng với” nhé. Hai bên đã bằng nhau chưa?",
@@ -42,11 +42,21 @@
         "choices": [
           "9",
           "13",
-          "17"
+          "4"
         ],
         "why": [
-          "8 + 5 = 13 và 9 + 4 = 13. Thử thay ô trống bằng 9.",
-          "8 + 5 = 13 and 9 + 4 = 13. Substitute 9 to check."
+          "Vế trái có 8 + 5 = 13. Vế phải đã có 4, còn thiếu 9. Thay lại được 9 + 4 = 13.",
+          "The left side is 8 + 5 = 13. There are already 4 on the right, so 9 more are needed. Check that 9 + 4 = 13."
+        ],
+        "feedback": [
+          [
+            "13 là tổng bên trái. Nếu thêm 4 vào số em chọn, hai vế còn bằng nhau không?",
+            "13 is the left total. If you add 4 to your choice, will the sides match?"
+          ],
+          [
+            "Vế phải đã có một số 4. Hai nhóm 4 hạt có đủ ghép với 8 hạt và 5 hạt không?",
+            "There is already a 4 on the right. Can two groups of 4 match a group of 8 and a group of 5?"
+          ]
         ]
       },
       {
@@ -57,7 +67,7 @@
         "choices": [
           "5",
           "12",
-          "19"
+          "2"
         ],
         "why": [
           "Vế phải bằng 12. Vế trái cần 5 vì 5 + 7 = 12.",
@@ -74,8 +84,8 @@
       "Making equal shares"
     ],
     "teach": [
-      "Dùng ba đoạn dây ngắn đặt sát nhau ở một đầu. Cho học sinh nói vì sao đếm đủ ba mảnh vẫn chưa đủ để kết luận mỗi mảnh là một phần ba.",
-      "Line up three pieces of string at one end. Ask why counting three pieces alone cannot show that each is one third."
+      "Dùng 15 hạt thay cho 15 m dây. Xếp ba hàng thẳng cùng đầu để so độ dài. Sau mỗi cách chia, hỏi các hàng có bằng nhau không và còn thừa hạt nào không.",
+      "Use 15 counters to represent 15 m of rope. Line up three rows at one end. After each arrangement, ask if the rows match and if any counters are left."
     ],
     "home": [
       "Con có thể chia cùng một dải giấy thành ba phần bằng nhau bằng cách nào?",
@@ -88,8 +98,8 @@
     "items": [
       {
         "q": [
-          "Dải giấy dài 12 cm. Cách cắt nào cho ba mảnh, mỗi mảnh bằng 1/3 dải?",
-          "A strip is 12 cm long. Which cut gives three pieces that are each 1/3 of the strip?"
+          "Cắt hết dải giấy dài 12 cm thành 3 mảnh. Chọn ba độ dài tính bằng cm để mỗi mảnh bằng 1/3 dải giấy.",
+          "Cut a 12 cm strip into 3 pieces with nothing left over. Which lengths in cm make each piece one third of the strip?"
         ],
         "choices": [
           "4 + 4 + 4",
@@ -103,32 +113,42 @@
       },
       {
         "q": [
-          "Dây dài 15 m. Chọn độ dài ba đoạn để mỗi đoạn bằng 1/3 sợi dây.",
-          "A 15 m rope is cut into thirds. Which lengths work?"
+          "Cắt hết sợi dây dài 15 m thành 3 đoạn bằng nhau. Chọn ba độ dài tính bằng mét.",
+          "Cut all 15 m of a rope into 3 equal pieces. Choose the three lengths in metres."
         ],
         "choices": [
           "5 + 5 + 5",
           "4 + 5 + 6",
-          "3 + 6 + 6"
+          "4 + 4 + 4"
         ],
         "why": [
-          "15 chia đều cho 3 được 5. Mỗi đoạn dài 5 m.",
-          "15 shared equally among 3 gives 5. Each piece is 5 m long."
+          "4 + 5 + 6 dùng hết dây nhưng ba đoạn không bằng nhau. 4 + 4 + 4 chỉ dùng 12 m. Ba đoạn 5 m vừa bằng nhau vừa dùng hết 15 m.",
+          "4 + 5 + 6 uses the whole rope but the pieces are unequal. 4 + 4 + 4 uses only 12 m. Three 5 m lengths are equal and use all 15 m."
+        ],
+        "feedback": [
+          [
+            "Đã dùng hết dây. Nếu đặt ba đoạn thẳng hàng từ một đầu, các đầu kia có trùng nhau không?",
+            "All the rope is used. Line the pieces up at one end. Do their other ends meet?"
+          ],
+          [
+            "Ba đoạn dài bằng nhau. Cộng ba độ dài lại xem còn thừa dây không.",
+            "The lengths match. Add them to check if any rope is left over."
+          ]
         ]
       },
       {
         "q": [
-          "Ba cốc chứa tổng cộng 18 mL nước. Mỗi cốc cần chứa 1/3 lượng nước. Chọn ba lượng theo mL.",
-          "Three cups hold 18 mL of water in total. Each must contain one third. Choose the amounts in mL."
+          "Chia đều hết 18 mL nước vào 3 cốc rỗng. Chọn lượng nước trong ba cốc, tính bằng mL.",
+          "Share all 18 mL of water equally among 3 empty cups. Choose the amounts in the three cups in mL."
         ],
         "choices": [
           "6 + 6 + 6",
           "3 + 6 + 9",
-          "5 + 5 + 8"
+          "5 + 5 + 5"
         ],
         "why": [
-          "Cần cả hai điều kiện, tổng 18 mL và ba lượng bằng nhau. Mỗi cốc có 6 mL.",
-          "The three amounts must be equal and total 18 mL. Each cup holds 6 mL."
+          "Mỗi cốc có 6 mL vì 6 + 6 + 6 = 18. Ba cốc 5 mL vẫn còn thừa 3 mL. Cách 3 + 6 + 9 dùng hết nước nhưng chia không đều.",
+          "Each cup holds 6 mL because 6 + 6 + 6 = 18. Three lots of 5 mL leave 3 mL over. Using 3 + 6 + 9 shares all the water unequally."
         ]
       }
     ]
@@ -145,8 +165,8 @@
       "Join two equal strips and mark 0, 1, 2. Identify one unit before counting intervals. Use knotted string to make the marks tactile."
     ],
     "home": [
-      "Từ 0 tới 1 có mấy khoảng? Đi đến số 3/4 khác đi hết 3/4 cả đoạn thế nào?",
-      "How many spaces are there from 0 to 1? How is reaching 3/4 different from travelling 3/4 of the whole line?"
+      "Vẽ hai trục từ 0 đến 2, một trục có 8 khoảng đều và một trục có 16 khoảng đều. Số 1 nằm sau mấy bước trên mỗi trục?",
+      "Draw two lines from 0 to 2, with 8 and 16 equal intervals respectively. How many steps reach 1 on each line?"
     ],
     "hint": [
       "Chỉ đếm khoảng từ 0 đến 1 trước. Em đã tính cả vạch 0 thành một bước chưa?",
@@ -183,23 +203,33 @@
           "Một khoảng dài 3/12 = 1/4. Đi 4 khoảng đến 1 rồi thêm 1 khoảng nữa.",
           "Each step is 3/12 = 1/4. Take 4 steps to 1 and then one more."
         ],
-        "chart": "line:3:12"
+        "chart": "line:3:12",
+        "feedback": [
+          [
+            "Bốn bước đưa em đến 1. Số 5/4 ở bên nào của 1?",
+            "Four steps reach 1. Which side of 1 is 5/4 on?"
+          ],
+          [
+            "Em hãy đếm khoảng trống. Vạch 0 là nơi xuất phát, em đã bước lần nào chưa?",
+            "Count spaces. At the starting mark 0, have you taken a step yet?"
+          ]
+        ]
       },
       {
         "q": [
-          "Thước dài 2 m chia thành 10 khoảng bằng nhau. Từ 0 tới mốc 7/5 m có mấy khoảng?",
-          "A 2 m ruler has 10 equal intervals. How many intervals are there from 0 to 7/5 m?"
+          "Thước từ 0 đến 2 m chia thành 16 khoảng bằng nhau. Từ 0 tới mốc 3/4 m có mấy khoảng?",
+          "A ruler from 0 to 2 m has 16 equal intervals. How many intervals are there from 0 to 3/4 m?"
         ],
         "choices": [
-          "7",
-          "5",
-          "8"
+          "6",
+          "3",
+          "12"
         ],
         "why": [
-          "Mỗi khoảng dài 2/10 m = 1/5 m. Bảy khoảng dài 7/5 m.",
-          "Each interval is 2/10 m or 1/5 m. Seven span 7/5 m."
+          "Mỗi khoảng dài 2/16 m = 1/8 m. Vì 3/4 m = 6/8 m nên cần 6 khoảng. Đi 12 khoảng là đi 3/4 chiều dài cả thước, tức 1,5 m.",
+          "Each interval is 2/16 m = 1/8 m. Since 3/4 m = 6/8 m, it takes 6 intervals. Travelling 12 intervals covers 3/4 of the entire ruler, or 1.5 m."
         ],
-        "chart": "line:2:10"
+        "chart": "line:2:16"
       }
     ]
   },
@@ -211,8 +241,8 @@
       "A fraction of an amount"
     ],
     "teach": [
-      "Dùng hạt hoặc dải giấy. Cho một bạn chia đều theo mẫu số, bạn khác lấy đúng số nhóm theo tử số. Yêu cầu nêu đơn vị của một nhóm.",
-      "Use counters or paper strips. One pupil divides into the number of groups given by the denominator, another takes the groups indicated by the numerator. Ask for the size of one group."
+      "Cho em xếp 15 thẻ thành 3 hàng bằng nhau. Chọn 2 hàng và đếm số thẻ đã chọn. Hỏi 2 chỉ số nhóm hay số thẻ. Có thể thay thẻ bằng nắp chai để sờ và đếm.",
+      "Arrange 15 cards in 3 equal rows. Choose 2 rows and count the selected cards. Does 2 count groups or cards? Use bottle caps for tactile counting."
     ],
     "home": [
       "Con đang chia cả lượng nào? Một phần có bao nhiêu?",
@@ -246,17 +276,27 @@
         "choices": [
           "10",
           "5",
-          "3"
+          "13"
         ],
         "why": [
           "15 ÷ 3 = 5 thẻ mỗi nhóm. Hai nhóm có 10 thẻ.",
           "15 ÷ 3 = 5 cards per group. Two groups contain 10 cards."
+        ],
+        "feedback": [
+          [
+            "Em vừa tìm số thẻ trong một nhóm. Tử số cho biết cần lấy mấy nhóm?",
+            "You found one group. How many groups does the numerator ask for?"
+          ],
+          [
+            "Nếu bớt 2 thẻ, em đang coi 2 là số thẻ. Trong 2/3, số 2 đếm gì?",
+            "Taking away 2 cards treats 2 as a number of cards. What does 2 count in 2/3?"
+          ]
         ]
       },
       {
         "q": [
-          "Bình có 20 L nước. Đã rót ra 3/5 lượng nước. Đã rót ra bao nhiêu lít? Vì sao không phải 3/5 L?",
-          "A tank holds 20 L of water. You pour out 3/5 of it. How many litres did you pour out? Why is it not 3/5 L?"
+          "Bình có 20 L nước. Em rót ra 3/5 lượng nước trong bình. Em đã rót ra bao nhiêu lít?",
+          "A tank contains 20 L of water. You pour out 3/5 of the water. How many litres do you pour out?"
         ],
         "choices": [
           "12",
@@ -264,8 +304,8 @@
           "3/5"
         ],
         "why": [
-          "Một phần năm là 4 L. Rót ra 3 × 4 = 12 L, còn lại 8 L.",
-          "One fifth is 4 L. You pour out 3 × 4 = 12 L and leave 8 L."
+          "3/5 chỉ phần lấy từ cả 20 L. Một phần năm là 20 ÷ 5 = 4 L. Ba phần là 3 × 4 = 12 L. Lấy 3/5 của 1 L mới được 3/5 L.",
+          "The whole is 20 L. One fifth is 20 ÷ 5 = 4 L. Three fifths are 3 × 4 = 12 L. Only 3/5 of one litre would give 3/5 L."
         ]
       }
     ]
