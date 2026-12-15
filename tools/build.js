@@ -1066,7 +1066,7 @@ function chapterReviewPage(lang, ch) {
   if (quiz.length >= 4) md += '## ' + R.testH + '\n\n' + R.testLead(quiz.length) + '\n\n:::quiz ' + R.quizTitle + '\n' + quiz.join('\n\n') + '\n:::\n\n';
   md += '## ' + R.nextH + '\n\n' + R.next + '\n';
   let r;
-  try { r = render(md, { marked, katex, lang, warn: (m) => warn(d + ': ' + m) }); } catch (e) { fail(d + ': ' + e.message); return false; }
+  try { r = render(md, { marked, katex, lang, chapterReview: true, warn: (m) => warn(d + ': ' + m) }); } catch (e) { fail(d + ': ' + e.message); return false; }
   const name = T.chapterN(ch.number) + ': ' + ch[lang];
   const toc = r.headings.length >= 2 ? '<nav class="toc" aria-label="' + esc(T.onThisPage) + '"><p class="toc-title">' + esc(T.onThisPage) + '</p><ol>' + r.headings.map((h) => '<li><a href="#' + h.id + '">' + h.html + '</a></li>').join('') + '</ol></nav>' : '';
   const body = '<article class="lesson chapter-review" data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, chapterDir(lang, ch)) + '">' + esc(name) + '</a></nav>\n' +

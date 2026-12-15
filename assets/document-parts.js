@@ -17,10 +17,10 @@
       'Write the answer in the space provided.', 'Show all steps in your working.']
   };
 
-  function part(language, type, count, instruction) {
+  function part(language, type, count, instruction, position) {
     const labels = language === 'vi' ? vi : en;
     const index = types.indexOf(type);
-    const number = `${labels.word} ${numbers[index]}`;
+    const number = `${labels.word} ${numbers[position ?? index]}`;
     return { number, title: `${number}. ${labels.names[index]}`,
       instructions: `${labels.range(count)} ${instruction || labels.instructions[index]}` };
   }
@@ -30,8 +30,8 @@
       .filter(({ items }) => items.length);
   }
 
-  function heading(language, type, count, instruction) {
-    const section = part(language, type, count, instruction);
+  function heading(language, type, count, instruction, position) {
+    const section = part(language, type, count, instruction, position);
     const instructions = section.instructions.replace(/[&<>]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[char]);
     return `<h3 class="lm-doc-part" data-kwn>${section.title}<span>${instructions}</span></h3>`;
   }

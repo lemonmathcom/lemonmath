@@ -58,9 +58,16 @@ const QZ = {
  * Marking note for a practice quiz (13/12/2026): name only the parts the quiz has, so a grade 3 chapter test made of
  * multiple-choice questions no longer talks about Part II and Part III, and say the score is shown out of 10.
  */
-function quizNote(L, items) {
+function quizNote(L, items, review) {
   const vi = L.q === 'Câu';
   const types = new Set(items.map((i) => i.type));
+  if (review) {
+    const weights = [];
+    if (types.has('mc')) weights.push(vi ? 'mỗi câu nhiều lựa chọn đúng được 0,25 điểm' : '0.25 points per correct multiple-choice answer');
+    if (types.has('tf')) weights.push(vi ? 'mỗi câu đúng sai có 1, 2, 3 hoặc 4 ý đúng lần lượt được 0,1 / 0,25 / 0,5 / 1 điểm' : '1, 2, 3 or 4 correct statements in a true/false question earn 0.1, 0.25, 0.5 or 1 point respectively');
+    if (types.has('sa')) weights.push(vi ? 'mỗi câu trả lời ngắn đúng được 0,5 điểm' : '0.5 points per correct short answer');
+    return (vi ? 'Bài kiểm tra được chấm trên thang 10. Trước khi quy đổi, ' : 'Your score is out of 10. Before scaling, you earn ') + weights.join('; ') + '.';
+  }
   if (types.size <= 1) return vi ? 'Mỗi câu đúng được điểm như nhau, câu sai không bị trừ điểm. Điểm được quy ra thang 10.' : 'Every correct answer counts the same and wrong answers lose nothing. Your score is shown out of 10.';
   return (vi ? 'Chấm như đề thi tốt nghiệp THPT: ' : 'Marked like the Vietnamese graduation exam: ') + paperNote(L, items).replace(/^[^:]*: /, '').replace(/\.$/, '') + (vi ? '. Điểm được quy ra thang 10.' : '. Your score is shown out of 10.');
 }
@@ -239,10 +246,12 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       let n = 0, html = '', keys = '';
       // international practice tests (":::quiz test") keep the questions in the order written, numbered 1, 2, 3 …
       const groups = title === 'test' ? [['all', -1]] : [['mc', 0], ['tf', 1], ['sa', 2]];
+      let position = 0;
       groups.forEach(([g, pi]) => {
         const list = g === 'all' ? items : items.filter((it) => it.type === g);
         if (!list.length) return;
-        html += '<div class="qz-part">' + (pi >= 0 ? documentParts.heading(lang, g, list.length) : '');
+        const partIndex = opts.chapterReview ? position++ : pi;
+        html += '<div class="qz-part">' + (pi >= 0 ? documentParts.heading(lang, g, list.length, undefined, partIndex) : '');
         list.forEach((it, j) => {
           const t = it.type;
           n++;
@@ -256,13 +265,13 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
           if (t === 'tf') html += '<table class="qz-tf"><tbody>' + it.opts.map((o, i) => { const c = 'abcd'[i]; return '<tr><td><b>' + c + ')</b> ' + inl(o) + '</td><td><label><input type="radio" name="' + name + c + '" value="T"> ' + L.T + '</label></td><td><label><input type="radio" name="' + name + c + '" value="F"> ' + L.F + '</label></td></tr>'; }).join('') + '</tbody></table>';
           if (t === 'sa') html += '<p class="qz-sa"><input type="text" inputmode="decimal" autocomplete="off" maxlength="8" placeholder="' + L.saPh + '" aria-label="' + L.answer + '"><span class="qz-boxes" aria-hidden="true"><i></i><i></i><i></i><i></i></span></p>';
           html += '<div class="qz-expl" hidden><b>' + L.answer + ': ' + esc(t === 'tf' ? it.key.split('').map((x, i) => 'abcd'[i] + ') ' + (x === 'T' ? L.T : L.F)).join('; ') : it.key) + '.</b> ' + parse(t === 'tf' ? splitTfParts(it.expl) : it.expl) + '</div></div>';
-          keys += '<li><b>' + (pi >= 0 ? L.parts[pi].split('.')[0] + ', ' + L.q.toLowerCase() : L.q) + ' ' + (j + 1) + ':</b> ' + esc(t === 'tf' ? it.key.split('').map((x, i) => 'abcd'[i] + ') ' + (x === 'T' ? L.T : L.F)).join('; ') : it.key) + '. ' + inl(it.expl) + '</li>';
+          keys += '<li><b>' + (pi >= 0 ? L.parts[partIndex].split('.')[0] + ', ' + L.q.toLowerCase() : L.q) + ' ' + (j + 1) + ':</b> ' + esc(t === 'tf' ? it.key.split('').map((x, i) => 'abcd'[i] + ') ' + (x === 'T' ? L.T : L.F)).join('; ') : it.key) + '. ' + inl(it.expl) + '</li>';
         });
         html += '</div>';
       });
       const heading = opts.extraQuiz ? '' : '<div class="box-title"><span class="box-kind">' + (title === 'exam' || title === 'test' ? L.examKind : L.kind) + '</span>' + (title && title !== 'exam' && title !== 'test' ? ' ' + esc(title) : '') + '</div>';
-      out += '<section class="box box-quiz" data-quiz' + (title === 'test' ? ' data-count' : '') + (PAPER ? ' data-paper' : '') + '>' + heading + '<div class="box-body">' +
-        '<p class="qz-note">' + (title === 'test' ? L.noteTest : PAPER || opts.extraQuiz ? paperNote(L, items) : quizNote(L, items)) + '</p>' + html +
+      out += '<section class="box box-quiz" data-quiz' + (opts.chapterReview ? ' data-chapter-review' : '') + (title === 'test' ? ' data-count' : '') + (PAPER ? ' data-paper' : '') + '>' + heading + '<div class="box-body">' +
+        '<p class="qz-note">' + (title === 'test' ? L.noteTest : PAPER || opts.extraQuiz ? paperNote(L, items) : quizNote(L, items, opts.chapterReview)) + '</p>' + html +
         '<p class="qz-actions"><button type="button" class="btn qz-submit" hidden>' + L.submit + '</button> <button type="button" class="btn btn-outline qz-retry" hidden>' + L.retry + '</button> <span class="qz-score" aria-live="polite"></span></p>' +
         '<details class="qz-keys"><summary>' + L.keys + '</summary><ol>' + keys + '</ol></details></div></section>';
       if (!opts.extraQuiz) apx += '<h3>' + (title === 'exam' || title === 'test' ? L.keys : APPENDIX.quiz[lang]) + '</h3><ol class="pa-keys">' + keys + '</ol>';

@@ -818,6 +818,7 @@
       if (qz.hasAttribute('data-paper')) { qz.setAttribute('data-got', got); qz.setAttribute('data-max', max); }
       out.textContent = plain ? (isVi ? 'Số câu đúng: ' : 'Correct answers: ') + got + ' / ' + max
         : qz.hasAttribute('data-paper') ? (isVi ? 'Điểm phần trắc nghiệm: ' : 'Objective part: ') + fmt(got) + ' / ' + fmt(max) + (isVi ? ' điểm' : ' points')
+        : qz.hasAttribute('data-chapter-review') ? (isVi ? 'Điểm kiểm tra chương: ' : 'Chapter test score: ') + fmt(max ? got / max * 10 : 0) + ' / 10'
         : (isVi ? 'Điểm của bạn: ' : 'Your score: ') + fmt(max ? got / max * 10 : 0) + ' / 10' + (isVi ? ' (được ' : ' (') + fmt(got) + ' / ' + fmt(max) + (isVi ? ' điểm theo cách chấm ở trên)' : ' points as marked above)');
       qz.lmStats = st; qz.lmLv = lv;
       submit.hidden = true; retry.hidden = false;
