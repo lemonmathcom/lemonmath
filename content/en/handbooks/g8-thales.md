@@ -3,14 +3,12 @@ title: "Thales' theorem, midlines and angle bisectors"
 slug: thales-theorem-midlines-and-angle-bisectors-grade-8
 grade: 8
 chapter: g8-thales
-description: "Review Grade 8 maths with 4 worked examples and 10 practice problems with hints and solutions. Does a parallel line preserve an angle bisector's ratio? Combine two theorems."
+description: "Explore thales' theorem, midlines and angle bisectors with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 8."
 ---
 
 ## Getting started
 
-Does a parallel line preserve an angle bisector's ratio? Combine two theorems.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+How do you measure the distance between two points on opposite sides of a marsh? With a third point on dry land, you may only need to measure half that distance.
 
 ## Key ideas
 
@@ -51,16 +49,16 @@ In triangle $ABC$, the bisector of angle $A$ meets side $BC$ at $D$. Then $D$ di
 $$\frac{DB}{DC}=\frac{AB}{AC}.$$
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Thales' theorem in a triangle
+### Example 1. Proving two lines are parallel using ratios
 
 :::example
 Triangle $ABC$ has $AB=15$ cm and $AC=20$ cm. On $AB$ take $D$ with $AD=6$ cm, and on $AC$ take $E$ with $AE=8$ cm. Prove that $DE\parallel BC$.
 
-**What you need:** the converse of the intercept theorem: if $\dfrac{AD}{AB}=\dfrac{AE}{AC}$, then $DE\parallel BC$.
+**Key idea.** The converse of the intercept theorem: if $\dfrac{AD}{AB}=\dfrac{AE}{AC}$, then $DE\parallel BC$.
 
-**Steps:**
+**How to start**
 1. Find $\dfrac{AD}{AB}$ and $\dfrac{AE}{AC}$.
 2. Compare the two ratios and conclude.
 
@@ -80,14 +78,14 @@ So $DE\parallel BC$.
 **Answer.** $DE\parallel BC$.
 :::
 
-### Problem 2. The midline of a triangle
+### Example 2. Drawing a parallel through a midpoint
 
 :::example
 Let $ABC$ be a triangle and $D$ the midpoint of $AB$. The line through $D$ parallel to $BC$ meets $AC$ at $E$. Prove that $E$ is the midpoint of $AC$.
 
-**What you need:** the intercept theorem in triangle $ABC$ with $DE\parallel BC$.
+**Key idea.** The intercept theorem in triangle $ABC$ with $DE\parallel BC$.
 
-**Steps:**
+**How to start**
 1. Write $\dfrac{AE}{AC}=\dfrac{AD}{AB}$.
 2. Use $AD=\dfrac12AB$.
 
@@ -100,14 +98,14 @@ So $E$ is the midpoint of $AC$.
 **Answer.** $E$ is the midpoint of $AC$.
 :::
 
-### Problem 3. The angle bisector theorem
+### Example 3. Dividing a piece of cloth along an angle bisector
 
 :::example
 A triangular piece of cloth $ABC$ has $AB=90$ cm, $AC=120$ cm and $BC=105$ cm. A tailor folds the cloth so that side $AB$ lies along side $AC$; the crease $AD$ meets $BC$ at $D$. Find $DB$ and $DC$.
 
-**What you need:** when $AB$ is folded onto $AC$, the crease $AD$ is the bisector of angle $A$.
+**Key idea.** When $AB$ is folded onto $AC$, the crease $AD$ is the bisector of angle $A$.
 
-**Steps:**
+**How to start**
 1. Recognise that $AD$ is an angle bisector.
 2. Apply $DB=BC\cdot\dfrac{AB}{AB+AC}$.
 
@@ -117,11 +115,9 @@ The crease $AD$ is the bisector of angle $A$, so
 $$DB=105\cdot\frac{90}{90+120}=45\ \text{(cm)},\qquad DC=105-45=60\ \text{(cm)}.$$
 
 So $DB=45$ cm and $DC=60$ cm.
-
-**Answer.** $DB=45$ cm; $DC=60$ cm.
 :::
 
-### Problem 4. Finding the ratio of two segments
+### Example 4. Comparing lengths in different units
 
 :::example
 Let $AB=6$ cm and $CD=45$ mm. Find the ratio $\dfrac{AB}{CD}$.
@@ -137,22 +133,48 @@ So $\dfrac{AB}{CD}=\dfrac43$.
 ## Common mistakes
 
 :::warning
-**Mixing up the ratios.** **Incorrect** $\dfrac{AD}{DB}=\dfrac{AE}{AC}$. **Why?** The left side compares a part with a part, the right side compares a part with the whole side. **Correction** $\dfrac{AD}{DB}=\dfrac{AE}{EC}$ or $\dfrac{AD}{AB}=\dfrac{AE}{AC}$.
+**Mixing up the ratios.**
+
+**Common slip.** $\dfrac{AD}{DB}=\dfrac{AE}{AC}$.
+
+**Why?** The left side compares a part with a part, the right side compares a part with the whole side.
+
+**Try this instead.** $\dfrac{AD}{DB}=\dfrac{AE}{EC}$ or $\dfrac{AD}{AB}=\dfrac{AE}{AC}$.
 :::
 
 :::warning
-**Joining any two points on two sides.** **Incorrect** for any $D\in AB$ and $E\in AC$, $DE\parallel BC$ and $DE=\dfrac12BC$. **Why?** The property holds only when $D$ and $E$ are midpoints. **Correction** First check that $D$ and $E$ are the midpoints of the two sides.
+**Joining any two points on two sides.**
+
+**Common slip.** For any $D\in AB$ and $E\in AC$, $DE\parallel BC$ and $DE=\dfrac12BC$.
+
+**Why?** The property holds only when $D$ and $E$ are midpoints.
+
+**Try this instead.** First check that $D$ and $E$ are the midpoints of the two sides.
 :::
 
 :::warning
-**Writing the ratio upside down.** **Incorrect** $\dfrac{DB}{DC}=\dfrac{AC}{AB}$. **Why?** With $AB=6$ and $AC=9$ it would give $DB>DC$, but $AB<AC$ must give $DB<DC$. **Correction** $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
+**Writing the ratio upside down.**
+
+**Common slip.** $\dfrac{DB}{DC}=\dfrac{AC}{AB}$.
+
+**Why?** With $AB=6$ and $AC=9$ it would give $DB>DC$, but $AB<AC$ must give $DB<DC$.
+
+**Try this instead.** $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
 :::
 
 :::warning
-**Using the theorem without parallel lines.** **Incorrect** take any $D\in AB$ and $E\in AC$ and write $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. **Why?** This equality holds only when $DE\parallel BC$. **Correction** First make sure that $DE\parallel BC$, then write the ratios.
+**Using the theorem without parallel lines.**
+
+**Common slip.** Take any $D\in AB$ and $E\in AC$ and write $\dfrac{AD}{AB}=\dfrac{AE}{AC}$.
+
+**Why?** This equality holds only when $DE\parallel BC$.
+
+**Try this instead.** First make sure that $DE\parallel BC$, then write the ratios.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Trace the sides of the two triangles in the same order. Check that the numerator of each ratio belongs to the same triangle.
 
 ### Recall
 
@@ -160,9 +182,9 @@ So $\dfrac{AB}{CD}=\dfrac43$.
 In triangle $ABC$, $AB=4$ and $AC=6$. The bisector $AD$ ($D$ on $BC$) has $DB=2$. Find $DC$.
 
 ::hint
-**What you need:** $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
+**Key idea.** $\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
 
-**Steps:**
+**How to start**
 1. Write the proportion with the given numbers.
 2. Solve for $DC$.
 
@@ -174,17 +196,15 @@ Substituting $DB=2$, $AB=4$, $AC=6$, we get $\dfrac{2}{DC}=\dfrac46$. Hence
 $$DC=\frac{2\cdot6}{4}=3.$$
 
 So $DC=3$.
-
-**Answer.** $DC=3$.
 :::
 
 :::exercise Recall
 Let $AB=15$ cm and $CD=1.2$ dm. Find the ratio $\dfrac{AB}{CD}$.
 
 ::hint
-**What you need:** a ratio of two segments needs both lengths in the same unit.
+**Key idea.** a ratio of two segments needs both lengths in the same unit.
 
-**Steps:**
+**How to start**
 1. Convert $CD$ to centimetres.
 2. Form the ratio and simplify.
 
@@ -197,8 +217,6 @@ Hence
 $$\frac{AB}{CD}=\frac{15}{12}=\frac54.$$
 
 So $\dfrac{AB}{CD}=\dfrac54$.
-
-**Answer.** $\dfrac54$.
 :::
 
 ### Understanding
@@ -207,30 +225,28 @@ So $\dfrac{AB}{CD}=\dfrac54$.
 Triangle $ABC$ has $BC=18$ cm. Let $D$ and $E$ be the midpoints of $AB$ and $AC$. Find $DE$.
 
 ::hint
-**What you need:** a midsegment is half the third side.
+**Key idea.** a midsegment is half the third side.
 
-**Steps:**
+**How to start**
 1. Recognise that $DE$ is a midsegment.
 2. Take half of $BC$.
 
 ::solution
 Since $D$ and $E$ are the midpoints of $AB$ and $AC$, $DE$ is a midsegment of triangle $ABC$.
 
-A midsegment of a triangle is parallel to the third side and equal to half of it, so
+The line segment joining the midpoints of two sides of a triangle is parallel to the third side and half its length, so
 $$DE=\frac12BC=\frac12\cdot18=9\ \text{(cm)}.$$
 
 So $DE=9$ cm.
-
-**Answer.** $9$ cm.
 :::
 
 :::exercise Understanding
 In triangle $ABC$, $AB=7.5$. The bisector $AD$ ($D$ on $BC$) has $DB=4.5$ and $DC=6$. Find $AC$.
 
 ::hint
-**What you need:** $\dfrac{AB}{AC}=\dfrac{DB}{DC}$.
+**Key idea.** $\dfrac{AB}{AC}=\dfrac{DB}{DC}$.
 
-**Steps:**
+**How to start**
 1. Write the proportion $\dfrac{7.5}{AC}=\dfrac{4.5}{6}$.
 2. Use the properties of proportions to find $AC$.
 
@@ -242,17 +258,15 @@ Substituting $AB=7.5$, $DB=4.5$, $DC=6$, we get $\dfrac{7.5}{AC}=\dfrac{4.5}{6}$
 $$AC=\frac{7.5\cdot6}{4.5}=\frac{45}{4.5}=10.$$
 
 So $AC=10$.
-
-**Answer.** $AC=10$.
 :::
 
 :::exercise Understanding
 Triangle $ABC$ has $\angle B=60^\circ$ and $\angle C=75^\circ$. Let $D$ and $E$ be the midpoints of $AB$ and $AC$. Find $\angle ADE$ and $\angle AED$.
 
 ::hint
-**What you need:** $DE\parallel BC$, so corresponding angles are equal.
+**Key idea.** $DE\parallel BC$, so corresponding angles are equal.
 
-**Steps:**
+**How to start**
 1. Show that $DE\parallel BC$.
 2. Use the pairs of corresponding angles.
 
@@ -265,8 +279,6 @@ $$\angle ADE=\angle B=60^\circ,\qquad\angle AED=\angle C=75^\circ.$$
 Check: in triangle $ABC$ we have $\angle A=180^\circ-60^\circ-75^\circ=45^\circ$, and in triangle $ADE$ we have $45^\circ+60^\circ+75^\circ=180^\circ$.
 
 So $\angle ADE=60^\circ$ and $\angle AED=75^\circ$.
-
-**Answer.** $\angle ADE=60^\circ$; $\angle AED=75^\circ$.
 :::
 
 ### Application
@@ -275,9 +287,9 @@ So $\angle ADE=60^\circ$ and $\angle AED=75^\circ$.
 Suppose two points $A$ and $B$ lie on opposite banks of a marsh. Choose a point $C$ on dry land, let $M$ and $N$ be the midpoints of $CA$ and $CB$, and measure $MN=23$ m. Find the distance $AB$.
 
 ::hint
-**What you need:** $MN$ is a midsegment of triangle $CAB$.
+**Key idea.** $MN$ is a midsegment of triangle $CAB$.
 
-**Steps:**
+**How to start**
 1. Recognise that $MN$ is the midsegment corresponding to $AB$.
 2. Double $MN$.
 
@@ -288,17 +300,15 @@ Hence $MN=\dfrac12AB$, so
 $$AB=2MN=2\cdot23=46\ \text{(m)}.$$
 
 So the distance $AB$ is $46$ m.
-
-**Answer.** $46$ m.
 :::
 
 :::exercise Application
 Suppose a triangular roof frame $ABC$ has base $BC=7.2$ m and a side $AB=5$ m. A crossbar $DE$ joins the midpoint $D$ of $AB$ to the midpoint $E$ of $AC$. Find the length of the crossbar $DE$ and of the segment $AD$. Is $DE$ horizontal (parallel to the base)?
 
 ::hint
-**What you need:** $DE$ is a midsegment of triangle $ABC$.
+**Key idea.** $DE$ is a midsegment of triangle $ABC$.
 
-**Steps:**
+**How to start**
 1. Find $DE=\dfrac12BC$.
 2. Find $AD=\dfrac12AB$ and state the position of $DE$.
 
@@ -314,9 +324,9 @@ So $DE=3.6$ m, $AD=2.5$ m and $DE$ is parallel to the base.
 Triangle $ABC$ has $AB=6$ cm, $AC=10$ cm and area $48$ cm². The bisector $AD$ meets $BC$ at $D$. Find the areas of triangles $ABD$ and $ACD$.
 
 ::hint
-**What you need:** $\dfrac{S_{ABD}}{S_{ACD}}=\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
+**Key idea.** $\dfrac{S_{ABD}}{S_{ACD}}=\dfrac{DB}{DC}=\dfrac{AB}{AC}$.
 
-**Steps:**
+**How to start**
 1. Find the ratio $\dfrac{S_{ABD}}{S_{ACD}}$.
 2. Share $48$ cm² in that ratio.
 
@@ -332,8 +342,6 @@ $$S_{ABD}=\frac38\cdot48=18\ (\text{cm}^2),\qquad S_{ACD}=48-18=30\ (\text{cm}^2
 Check: $\dfrac{18}{30}=\dfrac35$ (correct).
 
 So $S_{ABD}=18$ cm² and $S_{ACD}=30$ cm².
-
-**Answer.** $18$ cm²; $30$ cm².
 :::
 
 ### Challenge
@@ -343,9 +351,9 @@ In triangle $ABC$, $D\in AB$ and $E\in AC$ with $DE\parallel BC$. Through $D$ dr
 $$\frac{AE}{AC}+\frac{BF}{BC}=1.$$
 
 ::hint
-**What you need:** the intercept theorem for $DE\parallel BC$ in triangle $ABC$ and for $DF\parallel AC$ in triangle $BAC$.
+**Key idea.** The intercept theorem for $DE\parallel BC$ in triangle $ABC$ and for $DF\parallel AC$ in triangle $BAC$.
 
-**Steps:**
+**How to start**
 1. Write $\dfrac{AE}{AC}$ in terms of $AD$ and $AB$.
 2. Write $\dfrac{BF}{BC}$ in terms of $BD$ and $BA$.
 3. Add the two ratios, remembering that $AD+DB=AB$.
@@ -364,21 +372,21 @@ So $\dfrac{AE}{AC}+\dfrac{BF}{BC}=1$.
 :::
 
 :::exercise Challenge
-In triangle $ABC$, $AB=6,AC=9,BC=10$, with angle bisector $AD$ ($D\in BC$). A parallel to $BC$ through midpoint $E$ of $AB$ meets $AD,AC$ at $G,F$. Find $EG,GF$.
-::hint
-Find $BD,DC$ first.
-::solution
-The parallel through $E$ bisects both $AD$ and $AC$. Thus $EG$ and $GF$ are midsegments of triangles $ABD$ and $ADC$, respectively.
+Triangle $ABC$ has $AB=6$, $AC=9$ and $BC=10$. The bisector of angle $A$ meets $BC$ at $D$. Through the midpoint $E$ of $AB$, draw a line parallel to $BC$. It meets $AD$ at $G$ and $AC$ at $F$. Find $EG$ and $GF$.
 
-$BD/DC=2/3$, $BD+DC=10$, so $BD=4,DC=6$. By Thales, $EG=BD/2=2,GF=DC/2=3$. Check $EF=5=BC/2$.
+::hint
+Find the lengths on either side of $D$ first. Then look for a pair of segments joining midpoints.
+
+::solution
+The angle bisector theorem gives $BD/DC=6/9=2/3$. Since $BD+DC=10$, we get $BD=4$ and $DC=6$. The parallel through $E$ bisects both $AD$ and $AC$, so $EG=BD/2=2$ and $GF=DC/2=3$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Thales' theorem in a triangle](lesson:thales-theorem-triangle)
 - [The midline of a triangle](lesson:triangle-midline)
 - [The angle bisector theorem](lesson:angle-bisector-theorem)
 
-Take the [chapter review test](review:g8-thales), then choose a practice level below.
+Ready to try the [chapter review test](review:g8-thales)? You can also choose a level below for more practice.

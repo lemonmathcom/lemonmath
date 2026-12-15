@@ -3,12 +3,12 @@ title: "Collecting and presenting data (Grade 7)"
 slug: collecting-and-presenting-data-grade-7
 grade: 7
 chapter: g7-collecting-data
-description: "Review Grade 7 maths with 4 worked examples and 10 practice problems with hints and solutions. Charts can hide missing information. Recover it from known proportions."
+description: "Explore collecting and presenting data (Grade 7) with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 7."
 ---
 
 ## Getting started
 
-Charts can hide missing information. Recover it from known proportions.
+Six pupils report sleeping for 8, 9, 7.5, 30, 8 and 8.5 hours last night. Which entry would you question, and how would you check it before drawing a graph?
 
 ## Key ideas
 
@@ -33,9 +33,9 @@ The percentages of all the groups add up to $100\%$, and the angles at the centr
 A **line graph** shows how a quantity changes over time. Each data value is a **point**: its horizontal coordinate is the time and its vertical coordinate is the value of the quantity. Consecutive points are joined by **straight line segments**.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Collecting and classifying data. Pie charts
+### Example 1. How pupils travel to school
 
 :::example
 A pie chart shows how the $40$ pupils of Class 7A get to school. The four sectors are walking $10\%$, bicycle $30\%$, bus $20\%$ and motorbike $40\%$.
@@ -44,9 +44,9 @@ a) What percentage do the bicycle and bus groups make up together?
 
 b) How many pupils are in those two groups altogether?
 
-**What you need:** add the percentages; number of pupils $=$ percentage $\cdot$ class size.
+**Key idea.** Add the percentages; number of pupils $=$ percentage $\cdot$ class size.
 
-**Steps:**
+**How to start**
 1. Read the bicycle share ($30\%$) and the bus share ($20\%$) and add them.
 2. Multiply the total percentage by $40$.
 
@@ -59,14 +59,12 @@ b) The number of pupils in the two groups is $40\cdot50\%=40\cdot0.5=20$ (pupils
 Check: $12+8=20$, which agrees with the original data.
 
 So a) $50\%$; b) $20$ pupils.
-
-**Answer.** a) $50\%$; b) $20$ pupils.
 :::
 
-### Problem 2. Line graphs
+### Example 2. Tracking six months of water use
 
 :::example
-The water used by a household in the first six months of the year is as follows (made-up data):
+The water used by a household in the first six months of the year is as follows:
 
 | Month | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|
@@ -78,9 +76,9 @@ b) What was the greatest rise in water used from one month to the next, in cubic
 
 c) Find the mean amount of water used per month. Which months used more than the mean?
 
-**What you need:** the mean is the sum of the values divided by how many values there are.
+**Key idea.** The mean is the sum of the values divided by how many values there are.
 
-**Steps:**
+**How to start**
 1. a) Find the largest value.
 2. b) Work out the difference between consecutive values.
 3. c) Add the six values, divide by $6$, then compare each month.
@@ -96,7 +94,7 @@ c) The total amount of water is $12+14+13+18+20+19=96$ (m³). The mean per month
 **Answer.** a) Month 5; b) $5$ m³, from month 3 to month 4; c) $16$ m³; months 4, 5 and 6.
 :::
 
-### Problem 3. Classifying data
+### Example 3. Distinguishing categories from measurements
 
 :::example
 Is each of the following qualitative or quantitative data?
@@ -124,7 +122,7 @@ d) A grade is the name of a level, not a number, so this is qualitative data.
 So a) and d) are qualitative; b) and c) are quantitative.
 :::
 
-### Problem 4. Reading values from a graph
+### Example 4. Plotting temperatures throughout the day
 
 :::example
 Hà recorded the temperatures in her yard. Plot the points, join them in time order with straight lines, then read your graph.
@@ -133,7 +131,7 @@ Hà recorded the temperatures in her yard. Plot the points, join them in time or
 |---|---|---|---|---|---|---|---|
 | Temperature (°C) | 24 | 26 | 29 | 33 | 34 | 31 | 28 |
 
-a) What was the temperature at 10 o'clock?
+a) What was the temperature at 10:00?
 
 b) What was the highest temperature, and when was it recorded?
 
@@ -141,19 +139,25 @@ c) During which periods does the temperature rise, and during which does it fall
 
 **Solution**
 
-a) The point with horizontal coordinate $10$ has vertical coordinate $29$. So at 10 o'clock the temperature was $29$ °C.
+a) The point with horizontal coordinate $10$ has vertical coordinate $29$. So at 10:00 the temperature was $29$ °C.
 
-b) The highest point has horizontal coordinate $14$ and vertical coordinate $34$. So the highest temperature was $34$ °C, recorded at 14 o'clock.
+b) The highest point has horizontal coordinate $14$ and vertical coordinate $34$. So the highest temperature was $34$ °C, recorded at 14:00.
 
-c) The segments that go up run from 6 o'clock to 14 o'clock, so the temperature rises from 6 to 14 o'clock. The segments that go down run from 14 o'clock to 18 o'clock, so the temperature falls from 14 to 18 o'clock.
+c) The segments that go up run from 06:00 to 14:00, so the temperature rises from 06:00 to 14:00. The segments that go down run from 14:00 to 18:00, so the temperature falls from 14:00 to 18:00.
 
-Hence a) $29$ °C; b) $34$ °C at 14 o'clock; c) rising from 6 to 14 o'clock, falling from 14 to 18 o'clock.
+Hence a) $29$ °C; b) $34$ °C at 14:00; c) rising from 06:00 to 14:00, falling from 14:00 to 18:00.
 :::
 
 ## Common mistakes
 
 :::warning
-**Uneven scale on an axis.** **Incorrect** the vertical axis is labelled $20$; $25$; $30$; $40$ with equally spaced marks. **Why?** One gap stands for $5$ and another for $10$, so the steepness of the segments is distorted. **Correction** Use an even scale, $20$; $25$; $30$; $35$; $40$.
+**Uneven scale on an axis.**
+
+**Common slip.** The vertical axis is labelled $20$; $25$; $30$; $40$ with equally spaced marks.
+
+**Why?** One gap stands for $5$ and another for $10$, so the steepness of the segments is distorted.
+
+**Try this instead.** Use an even scale, $20$; $25$; $30$; $35$; $40$.
 :::
 
 :::warning
@@ -161,10 +165,18 @@ Hence a) $29$ °C; b) $34$ °C at 14 o'clock; c) rising from 6 to 14 o'clock, fa
 :::
 
 :::warning
-**Using it for data without a time order.** **Incorrect** joining favourite sports with line segments. **Why?** There is nothing "between" football and swimming, so the segment means nothing. **Correction** Use a bar chart.
+**Using it for data without a time order.**
+
+**Common slip.** Joining favourite sports with line segments.
+
+**Why?** There is nothing "between" football and swimming, so the segment means nothing.
+
+**Try this instead.** Use a bar chart.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Look at the units and the scale before reading off a value. For a pie chart, check that the sector angles add up to $360^\circ$.
 
 ### Recall
 
@@ -180,9 +192,9 @@ c) Each pupil's time (in seconds) for the $50$ m run.
 d) The musical instrument each pupil would like to learn.
 
 ::hint
-**What you need:** counts and measurements are quantitative; names and qualities are qualitative.
+**Key idea.** Counts and measurements are quantitative; names and qualities are qualitative.
 
-**Steps:**
+**How to start**
 1. For each part ask: is each pupil's answer a number or a name?
 2. Part b) counts books, part c) measures time.
 
@@ -203,7 +215,7 @@ So a) and d) are qualitative; b) and c) are quantitative.
 :::
 
 :::exercise Recall
-The numbers of books borrowed from a school library from Monday to Friday of one week are (made-up data):
+The numbers of books borrowed from a school library from Monday to Friday of one week are:
 
 | Day | Monday | Tuesday | Wednesday | Thursday | Friday |
 |---|---|---|---|---|---|
@@ -216,9 +228,9 @@ b) From Tuesday to Wednesday, did the number of books borrowed rise or fall, and
 c) Between which two consecutive days was the rise the greatest?
 
 ::hint
-**What you need:** the change between two consecutive days is the later value minus the earlier value.
+**Key idea.** The change between two consecutive days is the later value minus the earlier value.
 
-**Steps:**
+**How to start**
 1. a) Find the largest number in the table.
 2. b) Work out $30-35$ and look at its sign.
 3. c) Work out the changes for the four intervals and pick the greatest rise.
@@ -226,7 +238,7 @@ c) Between which two consecutive days was the rise the greatest?
 ::solution
 a) The largest number is $50$, on Thursday. So the most books were borrowed on Thursday.
 
-b) We have $30-35=-5$. So from Tuesday to Wednesday the number of books borrowed fell by $5$.
+b) $30-35=-5$. So from Tuesday to Wednesday the number of books borrowed fell by $5$.
 
 c) The changes in the intervals are $35-20=15$; $30-35=-5$; $50-30=20$; $40-50=-10$. The greatest rise is $20$ books, from Wednesday to Thursday.
 
@@ -241,24 +253,22 @@ a) The hours of sleep per night for $6$ pupils are recorded as $8$; $9$; $7.5$; 
 b) Mai wants to know the favourite type of music in the whole of Year 7, so she gives the survey only to members of the music club. Is this reasonable?
 
 ::hint
-**What you need:** reasonable data must be accurate and representative of the people we want to study.
+**Key idea.** Reasonable data must be accurate and representative of the people we want to study.
 
-**Steps:**
+**How to start**
 1. A day has only $24$ hours: can someone sleep $30$ hours?
 2. Do members of the music club have the same taste in music as the whole of Year 7?
 
 ::solution
-a) A day has only $24$ hours, so nobody sleeps $30$ hours a night. The value $30$ is not reasonable; it may be a slip (for example $3$ or $8$). We ask that pupil again rather than correct it ourselves.
+a) A day has only $24$ hours, so nobody sleeps $30$ hours a night. The value $30$ is not reasonable; it may be a slip (for example $3$ or $8$). We should check with that pupil rather than guess and alter the data ourselves.
 
 b) Members of the music club are likely to care about music more than other pupils, so this sample leans towards one group. The data does not represent the whole of Year 7. Mai should give the survey to pupils in many classes with many different interests.
 
 So a) the value $30$ is not reasonable; b) the method is not reasonable.
-
-**Answer.** a) $30$; b) not reasonable.
 :::
 
 :::exercise Understanding
-The weight of a puppy in its first six months is as follows (made-up data):
+The weight of a puppy in its first six months is as follows:
 
 | Month | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|
@@ -271,9 +281,9 @@ b) During which period did the puppy's weight stay the same?
 c) Which segment is the steepest?
 
 ::hint
-**What you need:** the steps for drawing a line graph; a horizontal segment means no change, and the steepest segment is the greatest rise.
+**Key idea.** The steps for drawing a line graph; a horizontal segment means no change, and the steepest segment is the greatest rise.
 
-**Steps:**
+**How to start**
 1. a) The largest value is $8$, so take the vertical axis from $0$ to $8$.
 2. b) Find two consecutive months with the same weight.
 3. c) Work out the change for each interval.
@@ -305,9 +315,9 @@ So the segment from month $2$ to month $3$ is the steepest.
 A survey of $20$ pupils in Class 7B asks for their favourite type of film (each chooses one): animation $9$ pupils, adventure $6$ pupils, science fiction $3$ pupils, comedy $2$ pupils. Find the percentage and the angle at the centre of each type for a pie chart.
 
 ::hint
-**What you need:** percentage $=\dfrac{n}{N}\cdot100\%$, angle at the centre $=\dfrac{n}{N}\cdot360^\circ$, with $N=20$.
+**Key idea.** Percentage $=\dfrac{n}{N}\cdot100\%$, angle at the centre $=\dfrac{n}{N}\cdot360^\circ$, with $N=20$.
 
-**Steps:**
+**How to start**
 1. Write $\dfrac{9}{20}$, $\dfrac{6}{20}$, $\dfrac{3}{20}$, $\dfrac{2}{20}$ as decimals.
 2. Convert to percentages and multiply by $360^\circ$; finally add up to check.
 
@@ -325,14 +335,12 @@ Comedy: $\dfrac{2}{20}=0.1=10\%$; angle at the centre $0.1\cdot360^\circ=36^\cir
 Check: $45+30+15+10=100$ and $162+108+54+36=360$.
 
 So the percentages are $45\%$; $30\%$; $15\%$; $10\%$ and the angles at the centre are $162^\circ$; $108^\circ$; $54^\circ$; $36^\circ$.
-
-**Answer.** $45\%$, $162^\circ$; $30\%$, $108^\circ$; $15\%$, $54^\circ$; $10\%$, $36^\circ$.
 :::
 
 ### Application
 
 :::exercise Application
-The number of motorbikes passing a crossroads in the morning is as follows (made-up data):
+The number of motorbikes passing a crossroads in the morning is as follows:
 
 | Time | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|
@@ -340,28 +348,28 @@ The number of motorbikes passing a crossroads in the morning is as follows (made
 
 a) At what time were there the most motorbikes, and how many?
 
-b) By how many did the number fall from 7 to 9 o'clock? What percentage of the number at 7 o'clock is this fall?
+b) How much did the count fall from 07:00 to 09:00? What percentage of the 07:00 count does that fall represent?
 
 c) In which interval did the number rise the most?
 
 ::hint
-**What you need:** $a$ as a percentage of $b$ is $\dfrac{a}{b}\cdot100\%$.
+**Key idea.** $a$ as a percentage of $b$ is $\dfrac{a}{b}\cdot100\%$.
 
-**Steps:**
+**How to start**
 1. a) Find the largest value.
 2. b) Work out $300-150$, then divide by $300$ and multiply by $100\%$.
 3. c) Work out the change for each interval.
 
 ::solution
-a) The largest number is $300$, at 7 o'clock. So there were the most motorbikes at 7 o'clock: $300$.
+a) The largest number is $300$, at 07:00. So there were the most motorbikes at 07:00: $300$.
 
-b) We have $300-150=150$. The fall is
+b) $300-150=150$. The fall is
 $$\dfrac{150}{300}\cdot100\%=50\%$$
-of the number at 7 o'clock.
+of the number at 07:00.
 
-c) The changes in the intervals are $180$; $-60$; $-90$; $-20$. The number only rises in the interval from 6 to 7 o'clock, by $180$.
+c) The changes in the intervals are $180$; $-60$; $-90$; $-20$. The number only rises in the interval from 06:00 to 07:00, by $180$.
 
-**Answer.** a) 7 o'clock, $300$ motorbikes; b) $150$ motorbikes, $50\%$; c) from 6 to 7 o'clock.
+**Answer.** a) 07:00, $300$ motorbikes; b) $150$ motorbikes, $50\%$; c) from 06:00 to 07:00.
 :::
 
 :::exercise Application
@@ -374,9 +382,9 @@ b) Find the number of pupils with each grade.
 c) Find the angle at the centre of the "Good" sector.
 
 ::hint
-**What you need:** the percentages add up to $100\%$; number of pupils $=$ percentage $\cdot$ $40$; angle at the centre $=$ percentage $\cdot3.6^\circ$.
+**Key idea.** The percentages add up to $100\%$; number of pupils $=$ percentage $\cdot$ $40$; angle at the centre $=$ percentage $\cdot3.6^\circ$.
 
-**Steps:**
+**How to start**
 1. Add $25+45+20$ and subtract the result from $100$.
 2. Multiply each percentage by $40$, then add to check you get $40$.
 
@@ -400,12 +408,10 @@ Check: $10+18+8+4=40$.
 c) The angle at the centre of the "Good" sector is $45\cdot3.6^\circ=162^\circ$.
 
 So a) $x=10$; b) $10$; $18$; $8$; $4$ pupils; c) $162^\circ$.
-
-**Answer.** a) $10$; b) $10$, $18$, $8$, $4$; c) $162^\circ$.
 :::
 
 :::exercise Application
-The number of students arriving late in a class over five consecutive weeks is (made-up data):
+The number of students arriving late in a class over five consecutive weeks is:
 
 | Week | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|
@@ -418,15 +424,15 @@ b) In which interval did the number of late students fall the most?
 c) By what percentage did the number of late students in week 5 fall compared with week 1? (Round to the nearest whole number.)
 
 ::hint
-**What you need:** the percentage fall is the fall divided by the starting value, then multiplied by $100\%$.
+**Key idea.** The percentage fall is the fall divided by the starting value, then multiplied by $100\%$.
 
-**Steps:**
+**How to start**
 1. a) Add the five values.
 2. b) Work out the difference between consecutive values and find the greatest fall.
 3. c) Work out $(6-1)\div6$.
 
 ::solution
-a) We have $6+4+5+2+1=18$. So there were $18$ late arrivals altogether.
+a) $6+4+5+2+1=18$. So there were $18$ late arrivals altogether.
 
 b) The changes in the intervals are $-2$; $+1$; $-3$; $-1$. The greatest fall is $3$ students, from week 3 to week 4.
 
@@ -439,7 +445,7 @@ $$\dfrac{5}{6}\cdot100\%\approx83.3\%\approx83\%.$$
 ### Challenge
 
 :::exercise Challenge
-The temperatures at several times of day in two cities $A$ and $B$ are as follows (made-up data):
+The temperatures at several times of day in two cities $A$ and $B$ are as follows:
 
 | Time | 6 | 9 | 12 | 15 | 18 |
 |---|---|---|---|---|---|
@@ -451,35 +457,37 @@ a) At what time is the difference in temperature between the two cities greatest
 b) For each city, what is the difference between the highest and lowest temperature of the day? Which city has the larger variation during the day, and how many times as large is it?
 
 ::hint
-**What you need:** the difference of two numbers is the larger minus the smaller.
+**Key idea.** The difference of two numbers is the larger minus the smaller.
 
-**Steps:**
+**How to start**
 1. a) Work out the difference between $A$ and $B$ at each time.
 2. b) Find the largest and smallest value for each city.
 
 ::solution
-a) The differences at $6$; $9$; $12$; $15$; $18$ o'clock are $2$; $1$; $3$; $4$; $1$ (°C). The greatest difference is $4$ °C, at 15 o'clock.
+a) The differences at 06:00, 09:00, 12:00, 15:00 and 18:00 are $2$; $1$; $3$; $4$; $1$ (°C). The greatest difference is $4$ °C, at 15:00.
 
 b) City $A$ has a highest temperature of $32$ °C and a lowest of $20$ °C, a difference of $32-20=12$ (°C). City $B$ has a highest of $28$ °C and a lowest of $22$ °C, a difference of $28-22=6$ (°C). We have $12\div6=2$.
 
 So city $A$ has the larger variation during the day, $2$ times that of city $B$.
 
-**Answer.** a) 15 o'clock, $4$ °C; b) $A$: $12$ °C, $B$: $6$ °C; $A$ is $2$ times as large.
+**Answer.** a) 15:00, $4$ °C; b) $A$: $12$ °C, $B$: $6$ °C; $A$ is $2$ times as large.
 :::
 
 :::exercise Challenge
-A pie chart of 40 pupils shows football 35%, badminton 30%, swimming 20%, and the rest basketball. Find the basketball count and sector angle.
+A pie chart shows the favourite sports of 40 pupils. Football accounts for 35%, badminton for 30% and swimming for 20%. The rest chose basketball. How many pupils chose basketball, and what angle does their sector subtend at the centre?
+
 ::hint
-Use the totals 100% and $360^\circ$.
+Find the percentage left over. Use that same fraction of the class and of a full turn.
+
 ::solution
-Basketball is 15%, giving 6 pupils and $54^\circ$. Check: $14+12+8+6=40$.
+The first three sports account for $35+30+20=85$ per cent, leaving 15% for basketball. That gives $0.15\cdot40=6$ pupils and a sector angle of $0.15\cdot360^\circ=54^\circ$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Collecting and classifying data. Pie charts](lesson:g7-collecting-classifying-data)
 - [Line graphs](lesson:line-graphs)
 
-Take the [chapter review test](review:g7-collecting-data), then choose a practice level below.
+Ready to try the [chapter review test](review:g7-collecting-data)? You can also choose a level below for more practice.

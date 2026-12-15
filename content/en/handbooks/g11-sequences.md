@@ -3,14 +3,12 @@ title: "Sequences and progressions"
 slug: sequences-and-progressions-grade-11
 grade: 11
 chapter: sequences
-description: "Review Grade 11 maths with 4 worked examples and 10 practice problems with hints and solutions. How does adding 500 metres to a weekly run compare with increasing the distance by 10%? Write down the first three terms and compare successive differences and ratios."
+description: "Explore sequences and progressions with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 11."
 ---
 
 ## Getting started
 
-How does adding 500 metres to a weekly run compare with increasing the distance by 10%? Write down the first three terms and compare successive differences and ratios.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+A cinema has 20 seats in the front row and two more seats in each successive row. Can you find the number of seats in the back row without counting every row in between?
 
 ## Key ideas
 
@@ -40,22 +38,22 @@ Let $(u_n)$ be a geometric progression with first term $u_1$ and common ratio $q
 $$S_n=\dfrac{u_1\left(1-q^n\right)}{1-q}\quad(q\ne1),\qquad S_n=nu_1\quad(q=1).$$
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Sequences
+### Example 1. Counting seats in a cinema
 
 :::example
 A cinema has $20$ seats in the first row, and each row after that has $2$ more seats than the row before. Let $a_n$ be the number of seats in row $n$. Find a formula for $a_n$. How many seats are in row $15$? Which row has $40$ seats?
 
-**What you need:** $a_1=20$ and $a_{n+1}=a_n+2$; from $a_1$ to $a_n$ we add $2$ exactly $n-1$ times.
+**Key idea.** $a_1=20$ and $a_{n+1}=a_n+2$; from $a_1$ to $a_n$ we add $2$ exactly $n-1$ times.
 
-**Steps:**
+**How to start**
 1. Write $a_n$ in terms of $n$.
 2. Find $a_{15}$ and solve $a_n=40$.
 
 **Solution**
 
-Row $1$ has $a_1=20$ seats and each row after that has $2$ more seats than the row before, that is $a_{n+1}=a_n+2$. So $(a_n)$ is an arithmetic progression with first term $20$ and common difference $2$.
+Row $1$ has $a_1=20$ seats and each subsequent row has $2$ more seats than the one in front of it, so $a_{n+1}=a_n+2$. So $(a_n)$ is an arithmetic progression with first term $20$ and common difference $2$.
 
 The formula for $a_n$:
 $$a_n=a_1+(n-1)\cdot2=20+2(n-1)=18+2n.$$
@@ -68,18 +66,16 @@ $$18+2n=40\iff2n=22\iff n=11.$$
 The value $n=11$ is a positive integer (the condition holds).
 
 So $a_n=18+2n$; row $15$ has $48$ seats; row $11$ has $40$ seats.
-
-**Answer.** $a_n=18+2n$; row $15$ has $48$ seats; row $11$ has $40$ seats.
 :::
 
-### Problem 2. Arithmetic progressions
+### Example 2. Adding an arithmetic sequence
 
 :::example
 Find the sum $2+5+8+\dots+98$.
 
-**What you need:** this is an arithmetic progression with $u_1=2$, $d=3$; find the number of terms before finding the sum.
+**Key idea.** This is an arithmetic progression with $u_1=2$, $d=3$; find the number of terms before finding the sum.
 
-**Steps:**
+**How to start**
 1. Solve $2+3(n-1)=98$ to find $n$.
 2. Use $S_n=\dfrac{n(u_1+u_n)}{2}$.
 
@@ -95,18 +91,16 @@ Using the formula for the sum of the first $n$ terms, $S_n=\dfrac{n(u_1+u_n)}2$,
 $$S_{33}=\frac{33\cdot(2+98)}2=\frac{33\cdot100}2=1650.$$
 
 So $2+5+8+\dots+98=1650$.
-
-**Answer.** $1650$.
 :::
 
-### Problem 3. Geometric progressions
+### Example 3. Summing a geometric progression
 
 :::example
 Find a) $5+10+20+\dots$ ($8$ terms); b) the sum of the first $5$ terms of the geometric progression with $u_1=9$ and $q=\dfrac13$.
 
-**What you need:** $S_n=\dfrac{u_1\left(1-q^n\right)}{1-q}$.
+**Key idea.** $S_n=\dfrac{u_1\left(1-q^n\right)}{1-q}$.
 
-**Steps:**
+**How to start**
 1. Identify $u_1$, $q$ and $n$ in each part.
 2. Substitute into the formula.
 
@@ -125,7 +119,7 @@ So the sum of the first $5$ terms is $\dfrac{121}{9}$.
 **Answer.** a) $1275$; b) $\dfrac{121}{9}$.
 :::
 
-### Problem 4. Finding terms from a formula
+### Example 4. Generating terms from a formula
 
 :::example
 Let $(u_n)$ be the sequence with $u_n=\dfrac{2n-1}{n+1}$. Write down the first five terms.
@@ -140,22 +134,48 @@ So the first five terms are $\dfrac12, 1, \dfrac54, \dfrac75, \dfrac32$.
 ## Common mistakes
 
 :::warning
-**Using $n$ instead of $n-1$ in the formula for the general term.** **Incorrect** $u_n=u_1+nd$. **Why?** For $n=1$ the formula gives $u_1+d$, not $u_1$. **Correction** $u_n=u_1+(n-1)d$.
+**Using $n$ instead of $n-1$ in the formula for the general term.**
+
+**Common slip.** $u_n=u_1+nd$.
+
+**Why?** For $n=1$ the formula gives $u_1+d$, not $u_1$.
+
+**Try this instead.** $u_n=u_1+(n-1)d$.
 :::
 
 :::warning
-**Using the exponent $n$ instead of $n-1$.** **Incorrect** $u_n=u_1q^n$. **Why?** For $n=1$ the formula gives $u_1q$, not $u_1$. **Correction** $u_n=u_1q^{n-1}$.
+**Using the exponent $n$ instead of $n-1$.**
+
+**Common slip.** $u_n=u_1q^n$.
+
+**Why?** For $n=1$ the formula gives $u_1q$, not $u_1$.
+
+**Try this instead.** $u_n=u_1q^{n-1}$.
 :::
 
 :::warning
-**Checking only the first two terms and concluding that it is an arithmetic progression.** **Incorrect** $1, 3, 5, 8$ is an arithmetic progression because $3-1=5-3=2$. **Why?** The next difference is $8-5=3\ne2$. **Correction** Check that $u_{k+1}-u_k$ is the same for every $k$.
+**Checking only the first two terms and concluding that it is an arithmetic progression.**
+
+**Common slip.** $1, 3, 5, 8$ is an arithmetic progression because $3-1=5-3=2$.
+
+**Why?** The next difference is $8-5=3\ne2$.
+
+**Try this instead.** Check that $u_{k+1}-u_k$ is the same for every $k$.
 :::
 
 :::warning
-**Checking only the first two terms and concluding that it is a geometric progression.** **Incorrect** $1, 2, 4, 9$ is a geometric progression because $\dfrac21=\dfrac42=2$. **Why?** The next quotient is $\dfrac94\ne2$. **Correction** Check that $\dfrac{u_{k+1}}{u_k}$ is the same for every $k$.
+**Checking only the first two terms and concluding that it is a geometric progression.**
+
+**Common slip.** $1, 2, 4, 9$ is a geometric progression because $\dfrac21=\dfrac42=2$.
+
+**Why?** The next quotient is $\dfrac94\ne2$.
+
+**Try this instead.** Check that $\dfrac{u_{k+1}}{u_k}$ is the same for every $k$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Write out the first three terms. To get from the first term to the tenth, how many times do you actually add the difference or multiply by the ratio?
 
 ### Recall
 
@@ -163,9 +183,9 @@ So the first five terms are $\dfrac12, 1, \dfrac54, \dfrac75, \dfrac32$.
 Prove that the sequence $(u_n)$ with $u_n=3n-5$ is an arithmetic progression. Find $u_1$ and the common difference.
 
 ::hint
-**What you need:** a sequence is an arithmetic progression if $u_{n+1}-u_n$ is constant.
+**Key idea.** a sequence is an arithmetic progression if $u_{n+1}-u_n$ is constant.
 
-**Steps:**
+**How to start**
 1. Find $u_{n+1}-u_n$.
 2. Find $u_1$.
 
@@ -178,17 +198,15 @@ This difference does not depend on $n$, so $(u_n)$ is an arithmetic progression 
 The first term is $u_1=3\cdot1-5=-2$.
 
 So $(u_n)$ is an arithmetic progression with $u_1=-2$ and common difference $d=3$.
-
-**Answer.** An arithmetic progression with $u_1=-2$, $d=3$.
 :::
 
 :::exercise Recall
 Prove that the sequence $(u_n)$ with $u_n=5\cdot(-2)^n$ is a geometric progression. Find $u_1$ and the common ratio.
 
 ::hint
-**What you need:** a sequence is a geometric progression if $\dfrac{u_{n+1}}{u_n}$ is constant.
+**Key idea.** a sequence is a geometric progression if $\dfrac{u_{n+1}}{u_n}$ is constant.
 
-**Steps:**
+**How to start**
 1. Find $\dfrac{u_{n+1}}{u_n}$.
 2. Find $u_1$.
 
@@ -202,8 +220,6 @@ which does not depend on $n$. Hence $(u_n)$ is a geometric progression with comm
 The first term is $u_1=5\cdot(-2)^1=-10$.
 
 So $(u_n)$ is a geometric progression with $u_1=-10$ and common ratio $q=-2$.
-
-**Answer.** A geometric progression with $u_1=-10$, $q=-2$.
 :::
 
 ### Understanding
@@ -212,9 +228,9 @@ So $(u_n)$ is a geometric progression with $u_1=-10$ and common ratio $q=-2$.
 Let $(u_n)$ be the sequence with $u_n=n^2-3n$. Write down the first five terms. Is $28$ a term of the sequence? If so, which term is it?
 
 ::hint
-**What you need:** substitute $n$ into the formula; $28$ is a term when $u_n=28$ has a positive integer solution.
+**Key idea.** Substitute $n$ into the formula; $28$ is a term when $u_n=28$ has a positive integer solution.
 
-**Steps:**
+**How to start**
 1. Find $u_1, \dots, u_5$.
 2. Solve $n^2-3n=28$ and keep the positive integer solution.
 
@@ -228,17 +244,15 @@ $$\begin{aligned}n^2-3n&=28\\n^2-3n-28&=0\\ (n-7)(n+4)&=0.\end{aligned}$$
 So $n=7$ or $n=-4$. Only $n=7$ is a positive integer (the condition holds); $n=-4$ is rejected. Check: $u_7=49-21=28$.
 
 So the first five terms are $-2, -2, 0, 4, 10$; the number $28$ is a term of the sequence and it is the $7$th term.
-
-**Answer.** $-2, -2, 0, 4, 10$; $28$ is the $7$th term.
 :::
 
 :::exercise Understanding
 A geometric progression has $u_2=-6$ and $u_5=48$. Find $u_1$, the common ratio $q$ and $u_8$.
 
 ::hint
-**What you need:** $u_5=u_2\cdot q^3$.
+**Key idea.** $u_5=u_2\cdot q^3$.
 
-**Steps:**
+**How to start**
 1. Find $q$ from $q^3=\dfrac{u_5}{u_2}$.
 2. Find $u_1=\dfrac{u_2}{q}$, then $u_8$.
 
@@ -256,17 +270,15 @@ Then
 $$u_8=u_1q^7=3\cdot(-2)^7=3\cdot(-128)=-384.$$
 
 So $u_1=3$, the common ratio is $q=-2$ and $u_8=-384$.
-
-**Answer.** $u_1=3$, $q=-2$, $u_8=-384$.
 :::
 
 :::exercise Understanding
 Find $x$ so that the numbers $1$, $x+2$, $3x+4$, in that order, form a geometric progression.
 
 ::hint
-**What you need:** three numbers $a, b, c$ form a geometric progression when $b^2=ac$.
+**Key idea.** Three numbers $a, b, c$ form a geometric progression when $b^2=ac$.
 
-**Steps:**
+**How to start**
 1. Write $(x+2)^2=1\cdot(3x+4)$.
 2. Solve the quadratic equation, then check.
 
@@ -300,9 +312,9 @@ c) The sequence is decreasing.
 d) $u_7=-\dfrac19$.
 
 ::hint
-**What you need:** $q=\dfrac{u_2}{u_1}$; $u_n=u_1q^{n-1}$; a sequence is decreasing when $u_{n+1}<u_n$ for all $n$.
+**Key idea.** $q=\dfrac{u_2}{u_1}$; $u_n=u_1q^{n-1}$; a sequence is decreasing when $u_{n+1}<u_n$ for all $n$.
 
-**Steps:**
+**How to start**
 1. Find $q$ and $u_n$.
 2. c) Compare $u_1$ and $u_2$, then $u_2$ and $u_3$.
 3. d) Find $u_7$.
@@ -337,9 +349,9 @@ c) $u_n\ge2$ for all $n$.
 d) $1\le u_n<2$ for all $n$.
 
 ::hint
-**What you need:** $u_n=2-\dfrac1n$; the sign of $u_{n+1}-u_n$.
+**Key idea.** $u_n=2-\dfrac1n$; the sign of $u_{n+1}-u_n$.
 
-**Steps:**
+**How to start**
 1. a) Substitute $n=4$.
 2. b) Find $u_{n+1}-u_n=\dfrac1n-\dfrac{1}{n+1}$.
 3. c), d) Use $0<\dfrac1n\le1$.
@@ -375,9 +387,9 @@ c) The number $-45$ is a term of the progression.
 d) The sum of the first $10$ terms is $-130$.
 
 ::hint
-**What you need:** $u_n=u_1+(n-1)d$; $S_n=\dfrac{n\left[2u_1+(n-1)d\right]}{2}$.
+**Key idea.** $u_n=u_1+(n-1)d$; $S_n=\dfrac{n\left[2u_1+(n-1)d\right]}{2}$.
 
-**Steps:**
+**How to start**
 1. Find $d$ and $u_n$.
 2. c) Solve $u_n=-45$.
 3. d) Find $S_{10}$.
@@ -405,9 +417,9 @@ So statements a), b), c) are true; statement d) is false.
 Let $(u_n)$ be the sequence with $u_n=\sin\dfrac{n\pi}{2}$. Write down the first six terms. Is the sequence bounded? Find $u_{2027}$.
 
 ::hint
-**What you need:** the function $\sin$ is periodic with period $2\pi$; the angle $\dfrac{n\pi}{2}$ increases by $2\pi$ when $n$ increases by $4$.
+**Key idea.** The function $\sin$ is periodic with period $2\pi$; the angle $\dfrac{n\pi}{2}$ increases by $2\pi$ when $n$ increases by $4$.
 
-**Steps:**
+**How to start**
 1. Find $\sin\dfrac{\pi}{2}$, $\sin\pi$, $\sin\dfrac{3\pi}{2}$, ...
 2. Find the remainder when $2027$ is divided by $4$.
 
@@ -422,24 +434,24 @@ $$u_{n+4}=\sin\left(\frac{n\pi}{2}+2\pi\right)=\sin\frac{n\pi}{2}=u_n,$$
 so the sequence is periodic with period $4$: $u_n=u_{n+4}=u_{n+8}=\cdots$. Since $2027=4\cdot506+3$, we get $u_{2027}=u_3=-1$.
 
 So the first six terms are $1, 0, -1, 0, 1, 0$; the sequence is bounded; $u_{2027}=-1$.
-
-**Answer.** $1, 0, -1, 0, 1, 0$; the sequence is bounded; $u_{2027}=-1$.
 :::
 
 :::exercise Challenge
-You run 2 km in week 1, adding 0.5 km weekly. When do you first reach 5 km? Total for 8 weeks?
+You run 2 km in your first week and increase your weekly distance by 0.5 km each week. When do you first run 5 km in a week? How far do you run altogether in the first eight weeks?
+
 ::hint
-Write $a_n$, solve $a_n\ge5$, then find $S_8$.
+How many increases have there been by week $n$? Use the first and last weekly distances to find the total.
+
 ::solution
-$a_n=2+0.5(n-1)$, so $n\ge7$. $a_8=5.5$; $S_8=4(2+5.5)=30$ km. Check weeks 6 and 7: 4.5 km and 5 km.
+The weekly distance is $a_n=2+0.5(n-1)$ km. Solving $a_n\ge5$ gives $n\ge7$, so you first reach 5 km in week 7. In week 8 you run 5.5 km. The total is $\frac82(2+5.5)=30$ km.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Sequences](lesson:sequences-intro)
 - [Arithmetic progressions](lesson:arithmetic-progressions)
 - [Geometric progressions](lesson:geometric-progressions)
 
-Take the [chapter review test](review:sequences), then choose a practice level below.
+Ready to try the [chapter review test](review:sequences)? You can also choose a level below for more practice.

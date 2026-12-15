@@ -3,14 +3,12 @@ title: "Frequency and relative frequency"
 slug: frequency-and-relative-frequency-grade-9
 grade: 9
 chapter: g9-frequency
-description: "Review Grade 9 maths with 4 worked examples and 10 practice problems with hints and solutions. Can a percentage change reveal sample size? Track counts and totals."
+description: "Explore frequency and relative frequency with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 9."
 ---
 
 ## Getting started
 
-Can a percentage change reveal sample size? Track counts and totals.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+At one school gate, 12 of 160 riders arrive without helmets. At another, the figure is 9 out of 90. Which gate has the higher proportion of riders without helmets?
 
 ## Key ideas
 
@@ -34,9 +32,9 @@ $$f_i=\frac{m_i}{n}\cdot100\%.$$
 - A **grouped frequency table** (**grouped relative frequency table**) lists the classes and their frequencies (relative frequencies).
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Frequency tables and frequency charts
+### Example 1. Counting riders and passengers at the school gate
 
 :::example
 Suppose that of the 60 motorbikes passing the school gate at 6:45 a.m., $21$ carry 1 person, $34$ carry 2 people and $5$ carry 3 people.
@@ -45,9 +43,9 @@ a) Find the total number of people on these 60 motorbikes.
 
 b) If all these people travelled by 40-seat bus instead, at least how many bus journeys would be needed? Comment.
 
-**What you need:** the total of the data is $x_1m_1+\ldots+x_km_k$.
+**Key idea.** The total of the data is $x_1m_1+\ldots+x_km_k$.
 
-**Steps:**
+**How to start**
 1. Work out $1\cdot21+2\cdot34+3\cdot5$.
 2. Divide by $40$ and round up.
 
@@ -73,14 +71,14 @@ So at least $3$ bus journeys are needed. *Comment:* just $3$ bus journeys could 
 **Answer.** a) $104$; b) $3$.
 :::
 
-### Problem 2. Relative frequency tables and charts
+### Example 2. Converting relative frequencies to sector angles
 
 :::example
 A data set has four values with relative frequencies $25\%$, $40\%$, $20\%$, $15\%$. Find the angles at the centre of the corresponding sectors in a pie chart.
 
-**What you need:** angle at the centre $\alpha_i=f_i\cdot360^\circ$.
+**Key idea.** Angle at the centre $\alpha_i=f_i\cdot360^\circ$.
 
-**Steps:**
+**How to start**
 1. Multiply each relative frequency by $360^\circ$.
 2. Check that the total is $360^\circ$.
 
@@ -92,11 +90,9 @@ $$25\%\cdot360^\circ=90^\circ;\quad 40\%\cdot360^\circ=144^\circ;\quad 20\%\cdot
 Check: $90^\circ+144^\circ+72^\circ+54^\circ=360^\circ$.
 
 So the angles at the centre are $90^\circ$, $144^\circ$, $72^\circ$, $54^\circ$ respectively.
-
-**Answer.** $90^\circ$, $144^\circ$, $72^\circ$, $54^\circ$.
 :::
 
-### Problem 3. Grouped frequency and relative frequency tables and charts
+### Example 3. Grouping daily household waste by mass
 
 :::example
 Suppose the daily household waste (in kg) of 50 households has the grouped frequency table: $[0, 2)$: $8$ households, $[2, 4)$: $19$, $[4, 6)$: $15$, $[6, 8)$: $8$.
@@ -105,9 +101,9 @@ a) Build the grouped relative frequency table.
 
 b) What percentage of households throw away 4 kg of waste or more per day?
 
-**What you need:** $f_i=\dfrac{m_i}{n}\cdot100\%$.
+**Key idea.** $f_i=\dfrac{m_i}{n}\cdot100\%$.
 
-**Steps:**
+**How to start**
 1. Divide each frequency by $50$.
 2. Add the relative frequencies of the last two classes.
 
@@ -132,7 +128,7 @@ So $46\%$ of the households throw away 4 kg of waste or more per day.
 **Answer.** a) $16\%, 38\%, 30\%, 16\%$; b) $46\%$.
 :::
 
-### Problem 4. Goals in a football tournament
+### Example 4. Counting goals per match
 
 :::example
 Suppose the numbers of goals in the 20 matches of a school football tournament are:
@@ -180,6 +176,8 @@ So $37$ goals were scored in the whole tournament.
 
 ## Practice at four levels
 
+**Check your thinking.** Add the frequencies and compare the result with the sample size. If the percentages don’t quite add up to 100%, check for rounding.
+
 ### Recall
 
 :::exercise Recall
@@ -192,9 +190,9 @@ a) Build the frequency table of the data set.
 b) How many families have 3 or more children?
 
 ::hint
-**What you need:** the frequency is the number of times a value appears; the frequencies add up to the sample size.
+**Key idea.** The frequency is the number of times a value appears; the frequencies add up to the sample size.
 
-**Steps:**
+**How to start**
 1. Count how many times $1, 2, 3, 4$ appear.
 2. Add the frequencies of $3$ and $4$.
 
@@ -214,9 +212,9 @@ $$54,\ 76,\ 73,\ 68,\ 98,\ 43,\ 73,\ 32,\ 44,\ 51,\ 38,\ 72,\ 55,\ 44,\ 97,\ 33,
 Build the grouped frequency and relative frequency table with classes $[20, 40)$, $[40, 60)$, $[60, 80)$, $[80, 100)$.
 
 ::hint
-**What you need:** $x$ belongs to the class $[a, b)$ when $a\leq x<b$; $f_i=\dfrac{m_i}{n}\cdot100\%$.
+**Key idea.** $x$ belongs to the class $[a, b)$ when $a\leq x<b$; $f_i=\dfrac{m_i}{n}\cdot100\%$.
 
-**Steps:**
+**How to start**
 1. Count the data values in each class and check that the total is $20$.
 2. Divide each frequency by $20$.
 
@@ -234,9 +232,9 @@ So the corresponding relative frequencies are $\dfrac{3}{20}=15\%$, $\dfrac{8}{2
 Suppose the numbers of children in 25 families have the frequency table: values $1, 2, 3, 4$ with frequencies $7, 12, 5, 1$. Build the relative frequency table.
 
 ::hint
-**What you need:** $f_i=\dfrac{m_i}{n}\cdot100\%$.
+**Key idea.** $f_i=\dfrac{m_i}{n}\cdot100\%$.
 
-**Steps:**
+**How to start**
 1. Divide each frequency by $25$.
 2. Check that the total is $100\%$.
 
@@ -253,8 +251,6 @@ The relative frequency table is:
 Check: $28\%+48\%+20\%+4\%=100\%$.
 
 So the values $1, 2, 3, 4$ have relative frequencies $28\%, 48\%, 20\%, 4\%$ respectively.
-
-**Answer.** $28\%$, $48\%$, $20\%$, $4\%$.
 :::
 
 :::exercise Understanding
@@ -265,9 +261,9 @@ a) Find the number of students who chose basketball.
 b) Should a bar chart or a line graph be used for these data? Explain.
 
 ::hint
-**What you need:** the frequencies add up to the sample size; a line graph is only for values that are numbers.
+**Key idea.** The frequencies add up to the sample size; a line graph is only for values that are numbers.
 
-**Steps:**
+**How to start**
 1. Subtract the three known frequencies from $36$.
 2. Are the names of sports numbers?
 
@@ -283,20 +279,18 @@ b) The values are names of sports, not numbers, so a segment joining two sports 
 The frequency line graph of the numbers of spelling mistakes made by a group of students passes through the points $(0, 4)$, $(1, 9)$, $(2, 7)$, $(3, 3)$, $(4, 1)$. Find the number of students and the total number of mistakes in the group.
 
 ::hint
-**What you need:** the point $(x_i, m_i)$ gives the value $x_i$ and its frequency $m_i$.
+**Key idea.** The point $(x_i, m_i)$ gives the value $x_i$ and its frequency $m_i$.
 
-**Steps:**
+**How to start**
 1. Add the $y$-coordinates to get the sample size.
 2. Add the products $x\cdot m$.
 
 ::solution
-We have $n=4+9+7+3+1=24$. The total number of mistakes is
+$n=4+9+7+3+1=24$. The total number of mistakes is
 
 $$0\cdot4+1\cdot9+2\cdot7+3\cdot3+4\cdot1=36.$$
 
 So the group has $24$ students, who made $36$ mistakes.
-
-**Answer.** $24$ students; $36$ mistakes.
 :::
 
 ### Application
@@ -305,27 +299,25 @@ So the group has $24$ students, who made $36$ mistakes.
 Suppose a survey at two school gates finds: at gate 1, $160$ people ride motorbikes and $12$ of them wear no helmet; at gate 2, $90$ people ride motorbikes and $9$ of them wear no helmet. Which gate needs more safety awareness work? Explain.
 
 ::hint
-**What you need:** when two data sets have different sizes, compare relative frequencies.
+**Key idea.** When two data sets have different sizes, compare relative frequencies.
 
-**Steps:**
+**How to start**
 1. Work out the proportion without a helmet at each gate.
 2. Compare them.
 
 ::solution
 We have $\dfrac{12}{160}\cdot100\%=7.5\%$ and $\dfrac{9}{90}\cdot100\%=10\%$.
 
-So gate 2 has the higher proportion without helmets ($10\%>7.5\%$) and needs more awareness work, even though fewer people break the rule there.
-
-**Answer.** Gate 2 ($10\%$ against $7.5\%$).
+So Gate 2 has the higher proportion of riders without helmets ($10\%>7.5\%$) and needs more safety campaigning, even though fewer individuals break the rule there.
 :::
 
 :::exercise Application
 Suppose class 9C (40 students) has $14$ students who sleep 8 hours or more, and class 9D (35 students) also has $14$ such students. Ha says: "The two classes sleep equally well." Do you agree? Explain.
 
 ::hint
-**What you need:** when two data sets have different sizes, compare the counts *relative to* the sample sizes.
+**Key idea.** When two data sets have different sizes, compare the counts *relative to* the sample sizes.
 
-**Steps:**
+**How to start**
 1. Work out the ratio of students who sleep enough to the class size for each class.
 2. Compare the two ratios.
 
@@ -347,9 +339,9 @@ So we do not agree with Ha: the numbers are equal, but class 9D sleeps better.
 A data set consists of 15 numbers, each equal to $1$, $2$ or $3$. The total of the 15 numbers is $34$, and $3$ appears twice as often as $1$. Build the frequency table of the data set.
 
 ::hint
-**What you need:** let the frequencies of $1, 2, 3$ be $a, b, c$; use the sample size and the total.
+**Key idea.** Let the frequencies of $1, 2, 3$ be $a, b, c$; use the sample size and the total.
 
-**Steps:**
+**How to start**
 1. Write $a+b+c=15$, $a+2b+3c=34$, $c=2a$.
 2. Substitute $c=2a$ to get two equations in two unknowns.
 
@@ -359,8 +351,6 @@ Let $a$, $b$, $c$ be the frequencies of $1$, $2$, $3$ ($a, b, c\in\mathbb{N}$). 
 Substituting $c=2a$, we get $3a+b=15$ and $7a+2b=34$. Substituting $b=15-3a$ into the second: $7a+30-6a=34$, so $a=4$, and hence $b=3$, $c=8$.
 
 So the values $1, 2, 3$ have frequencies $4, 3, 8$.
-
-**Answer.** $4$, $3$, $8$.
 :::
 
 ### Challenge
@@ -369,9 +359,9 @@ So the values $1, 2, 3$ have frequencies $4, 3, 8$.
 A pie chart shows the results of a survey of 120 people in three sectors A, B, C. The angle of sector C is $72^\circ$, and the angle of sector A is twice the angle of sector B. Find the number of people in each group.
 
 ::hint
-**What you need:** angle $=f\cdot360^\circ$, so $f=\dfrac{\text{angle}}{360^\circ}$; the three angles add up to $360^\circ$.
+**Key idea.** Angle $=f\cdot360^\circ$, so $f=\dfrac{\text{angle}}{360^\circ}$; the three angles add up to $360^\circ$.
 
-**Steps:**
+**How to start**
 1. Find the angles of A and B from their total $360^\circ-72^\circ$.
 2. Turn each angle into a frequency: $m=\dfrac{\text{angle}}{360^\circ}\cdot120$.
 
@@ -383,24 +373,24 @@ Hence the numbers of people are
 $$\frac{192}{360}\cdot120=64,\qquad \frac{96}{360}\cdot120=32,\qquad \frac{72}{360}\cdot120=24.$$
 
 So group A has $64$ people, group B $32$ and group C $24$.
-
-**Answer.** $64$, $32$, $24$.
 :::
 
 :::exercise Challenge
-A sample has scores 6,7,8 only; 8 makes up 25%, and 7 occurs twice as often as 6. Adding six 8s raises its share to 40%. Find the original counts.
+A set of scores contains only 6s, 7s and 8s. A quarter of the scores are 8s, and 7 occurs twice as often as 6. Adding six more 8s brings the proportion of 8s to 40%. How many times did each score occur originally?
+
 ::hint
-Let $n$ be the initial size.
+Let $n$ be the original sample size. Adding six scores changes the number of 8s and the sample size by the same amount.
+
 ::solution
-$n/4+6=2(n+6)/5$, so $n=24$. Split the 18 non-8s in ratio $1:2$. Counts for 6,7,8: 6,12,6. Check $6/24=25\%$, $12/30=40\%$.
+The new proportion gives $n/4+6=2(n+6)/5$, so $n=24$. Originally six scores were 8s. Divide the remaining 18 in the ratio $1:2$ to get six 6s and twelve 7s. After adding six 8s, the share is $12/30=40\%$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Frequency tables and frequency charts](lesson:frequency-tables-charts)
 - [Relative frequency tables and charts](lesson:relative-frequency-tables)
 - [Grouped frequency and relative frequency tables and charts](lesson:grouped-frequency-tables)
 
-Take the [chapter review test](review:g9-frequency), then choose a practice level below.
+Ready to try the [chapter review test](review:g9-frequency)? You can also choose a level below for more practice.

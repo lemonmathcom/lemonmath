@@ -3,14 +3,12 @@ title: "Rational numbers"
 slug: rational-numbers-grade-7
 grade: 7
 chapter: g7-rational-numbers
-description: "Review Grade 7 maths with 4 worked examples and 10 practice problems with hints and solutions. Fractions can cancel in surprising ways. Look for a pattern instead of adding separately."
+description: "Explore rational numbers with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 7."
 ---
 
 ## Getting started
 
-Fractions can cancel in surprising ways. Look for a pattern instead of adding separately.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+Adding nineteen fractions sounds like a lot of work. What changes when you write $\dfrac{1}{2\cdot3}$ as $\dfrac12-\dfrac13$ and do the same for the next few terms?
 
 ## Key ideas
 
@@ -67,9 +65,9 @@ When a term moves from one side of an equality to the other, it changes sign:
 $$a+b=c\ \Rightarrow\ a=c-b,\qquad a-b=c\ \Rightarrow\ a=c+b.$$
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. The set of rational numbers
+### Example 1. Comparing negative rational numbers
 
 :::example
 Compare each pair of rational numbers:
@@ -80,9 +78,9 @@ b) $-0.4$ and $-\dfrac37$.
 
 c) $-\dfrac7{10}$ and $\dfrac1{1000}$.
 
-**What you need:** write over the same positive denominator and compare numerators; a negative number is less than a positive number.
+**Key idea.** Write over the same positive denominator and compare numerators; a negative number is less than a positive number.
 
-**Steps:**
+**How to start**
 1. Part a): the common denominator of $8$ and $5$ is $40$.
 2. Part b): write $-0.4=-\dfrac25$, then use the common denominator $35$.
 3. Part c): the numbers have different signs, so no common denominator is needed.
@@ -93,25 +91,23 @@ a) Use the common denominator $40$ (since $\text{LCM}(8, 5)=40$):
 $$-\frac58=\frac{-25}{40},\qquad -\frac35=\frac{-24}{40}.$$
 Since $-25<-24$, we get $-\dfrac58<-\dfrac35$.
 
-b) We have $-0.4=-\dfrac25$. Use the common denominator $35$:
+b) $-0.4=-\dfrac25$. Use the common denominator $35$:
 $$-0.4=-\frac25=\frac{-14}{35},\qquad -\frac37=\frac{-15}{35}.$$
 Since $-15<-14$, we get $-\dfrac37<-0.4$.
 
 c) Since $-\dfrac7{10}<0$ and $0<\dfrac1{1000}$, we get $-\dfrac7{10}<\dfrac1{1000}$ (a negative number is less than a positive number).
 
 So $-\dfrac58<-\dfrac35$; $-\dfrac37<-0.4$; $-\dfrac7{10}<\dfrac1{1000}$.
-
-**Answer.** a) $-\dfrac58<-\dfrac35$. b) $-\dfrac37<-0.4$. c) $-\dfrac7{10}<\dfrac1{1000}$.
 :::
 
-### Problem 2. Adding, subtracting, multiplying and dividing rational numbers
+### Example 2. Balancing three days of profit and loss
 
 :::example
-A drinks stall keeps a record over three days in a row (made-up figures): on the first day it makes a profit of $\dfrac34$ million đồng, on the second day a loss of $\dfrac56$ million đồng, and on the third day a profit of $\dfrac13$ million đồng. After the three days, does the stall have a profit or a loss, and how many thousand đồng is it?
+A drinks stall keeps a record over three days in a row: on the first day it makes a profit of $\dfrac34$ million đồng, on the second day a loss of $\dfrac56$ million đồng, and on the third day a profit of $\dfrac13$ million đồng. After the three days, does the stall have a profit or a loss, and how many thousand đồng is it?
 
-**What you need:** a profit is a positive number and a loss is a negative number; the sum of the three numbers is the result after three days; $1$ million đồng $=1000$ thousand đồng.
+**Key idea.** a profit is a positive number and a loss is a negative number; the sum of the three numbers is the result after three days; $1$ million đồng $=1000$ thousand đồng.
 
-**Steps:**
+**How to start**
 1. Write the sum $\dfrac34+\left(-\dfrac56\right)+\dfrac13$.
 2. Write over the common denominator $12$.
 3. Convert the result from million đồng to thousand đồng.
@@ -124,11 +120,9 @@ $$S=\dfrac34+\left(-\dfrac56\right)+\dfrac13=\dfrac9{12}-\dfrac{10}{12}+\dfrac4{
 Since $S>0$, the stall has a profit. In thousand đồng: $\dfrac14\cdot1000=250$.
 
 So after three days the stall has a profit of $250$ thousand đồng.
-
-**Answer.** A profit of $250$ thousand đồng.
 :::
 
-### Problem 3. Natural-number powers of a rational number
+### Example 3. Finding a missing base or exponent
 
 :::example
 Find the rational number $x$ (or the natural number $n$) such that:
@@ -139,25 +133,25 @@ b) $x^3=-\dfrac{27}{64}$;
 
 c) $\left(-\dfrac23\right)^n=\dfrac{16}{81}$.
 
-**What you need:** an even power of two opposite numbers gives the same result; an odd power of a negative number is negative.
+**Key idea.** An even power of two opposite numbers gives the same result; an odd power of a negative number is negative.
 
-**Steps:**
+**How to start**
 1. Part a: $25=5^2$ and $36=6^2$; two numbers work.
 2. Part b: $27=3^3$ and $64=4^3$; the answer is negative.
 3. Part c: write out $\left(-\dfrac23\right)^1$, $\left(-\dfrac23\right)^2$, … until you reach $\dfrac{16}{81}$.
 
 **Solution**
 
-a) We have $\dfrac{25}{36}=\left(\dfrac56\right)^2=\left(-\dfrac56\right)^2$. So $x=\dfrac56$ or $x=-\dfrac56$.
+a) $\dfrac{25}{36}=\left(\dfrac56\right)^2=\left(-\dfrac56\right)^2$. So $x=\dfrac56$ or $x=-\dfrac56$.
 
-b) We have $-\dfrac{27}{64}=\left(-\dfrac34\right)^3$. So $x=-\dfrac34$.
+b) $-\dfrac{27}{64}=\left(-\dfrac34\right)^3$. So $x=-\dfrac34$.
 
 c) We have $\left(-\dfrac23\right)^1=-\dfrac23$, $\left(-\dfrac23\right)^2=\dfrac49$, $\left(-\dfrac23\right)^3=-\dfrac8{27}$ and $\left(-\dfrac23\right)^4=\dfrac{16}{81}$. The later powers have ever smaller absolute value, so $n=4$ is the only solution. So $n=4$.
 
 **Answer.** a) $x=\pm\dfrac56$. b) $x=-\dfrac34$. c) $n=4$.
 :::
 
-### Problem 4. Order of operations. Moving terms across the equals sign
+### Example 4. Solving equations with fractions
 
 :::example
 Find $x$ such that:
@@ -168,9 +162,9 @@ b) $x\div\dfrac23-\dfrac12=\dfrac14$.
 
 c) $\dfrac12-\left(x-\dfrac13\right)=\dfrac16$.
 
-**What you need:** an unknown factor is the product divided by the known factor; an unknown dividend is the quotient times the divisor.
+**Key idea.** An unknown factor is the product divided by the known factor; an unknown dividend is the quotient times the divisor.
 
-**Steps:**
+**How to start**
 1. b) Move $-\dfrac12$ to the right-hand side to get $x\div\dfrac23=\dfrac34$.
 2. c) Remove the brackets, change signs, combine terms, then move terms.
 
@@ -183,29 +177,53 @@ b) Moving terms: $x\div\dfrac23=\dfrac14+\dfrac12=\dfrac34$. Hence $x=\dfrac34\c
 c) Remove the brackets: $\dfrac12-x+\dfrac13=\dfrac16$, that is, $\dfrac56-x=\dfrac16$. Moving terms: $-x=\dfrac16-\dfrac56=-\dfrac46$, so $x=\dfrac23$.
 
 So a) $x=-\dfrac32$; b) $x=\dfrac12$; c) $x=\dfrac23$.
-
-**Answer.** a) $-\dfrac32$; b) $\dfrac12$; c) $\dfrac23$.
 :::
 
 ## Common mistakes
 
 :::warning
-**Comparing negative numbers like positive ones.** **Incorrect** $-0.75>-0.7$ because $0.75>0.7$. **Why?** The further a negative number is to the left of $O$, the smaller it is. **Correction** $-0.75<-0.7$.
+**Comparing negative numbers like positive ones.**
+
+**Common slip.** $-0.75>-0.7$ because $0.75>0.7$.
+
+**Why?** The further a negative number is to the left of $O$, the smaller it is.
+
+**Try this instead.** $-0.75<-0.7$.
 :::
 
 :::warning
-**Adding numerators and denominators separately.** **Incorrect** $\dfrac12+\dfrac13=\dfrac25$. **Why?** $\dfrac25$ is smaller than $\dfrac12$, yet we have just added a positive number. **Correction** $\dfrac36+\dfrac26=\dfrac56$.
+**Adding numerators and denominators separately.**
+
+**Common slip.** $\dfrac12+\dfrac13=\dfrac25$.
+
+**Why?** $\dfrac25$ is smaller than $\dfrac12$, yet we have just added a positive number.
+
+**Try this instead.** $\dfrac36+\dfrac26=\dfrac56$.
 :::
 
 :::warning
-**Sign errors.** **Incorrect** $(-2)^2=-4$, or $-2^2=4$. **Why?** $(-2)^2$ squares the whole number $-2$, while $-2^2$ squares only $2$ and then takes the opposite. **Correction** $(-2)^2=4$ and $-2^2=-4$.
+**Sign errors.**
+
+**Common slip.** $(-2)^2=-4$, or $-2^2=4$.
+
+**Why?** $(-2)^2$ squares the whole number $-2$, while $-2^2$ squares only $2$ and then takes the opposite.
+
+**Try this instead.** $(-2)^2=4$ and $-2^2=-4$.
 :::
 
 :::warning
-**Adding first, multiplying second.** **Incorrect** $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac56\cdot\dfrac32$. **Why?** Without brackets, multiplication comes before addition. **Correction** $\dfrac12+\dfrac12=1$.
+**Adding first, multiplying second.**
+
+**Common slip.** $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac56\cdot\dfrac32$.
+
+**Why?** Without brackets, multiplication comes before addition.
+
+**Try this instead.** $\dfrac12+\dfrac12=1$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Look closely at the brackets before you raise a negative number to a power. Which part of the expression are you actually squaring?
 
 ### Recall
 
@@ -221,14 +239,14 @@ c) $(-0.4)^2$;
 d) $(-1)^{2027}$.
 
 ::hint
-**What you need:** $\left(\dfrac ab\right)^n=\dfrac{a^n}{b^n}$; a negative base gives a positive result for an even exponent and a negative result for an odd exponent.
+**Key idea.** $\left(\dfrac ab\right)^n=\dfrac{a^n}{b^n}$; a negative base gives a positive result for an even exponent and a negative result for an odd exponent.
 
-**Steps:**
+**How to start**
 1. In parts a and b, raise both the numerator and the denominator to the power.
 2. In part d, is the exponent $2027$ even or odd?
 
 ::solution
-a) We have $\left(\dfrac35\right)^2=\dfrac{3^2}{5^2}=\dfrac9{25}$.
+a) $\left(\dfrac35\right)^2=\dfrac{3^2}{5^2}=\dfrac9{25}$.
 
 b) The exponent $5$ is odd, so the result is negative: $\left(-\dfrac12\right)^5=\dfrac{(-1)^5}{2^5}=-\dfrac1{32}$.
 
@@ -237,8 +255,6 @@ c) The exponent $2$ is even, so the result is positive: $(-0.4)^2=0.4\cdot0.4=0.
 d) The exponent $2027$ is odd, so $(-1)^{2027}=-1$.
 
 So the results are $\dfrac9{25}$, $-\dfrac1{32}$, $0.16$ and $-1$.
-
-**Answer.** a) $\dfrac9{25}$. b) $-\dfrac1{32}$. c) $0.16$. d) $-1$.
 :::
 
 :::exercise Recall
@@ -251,9 +267,9 @@ b) $\dfrac58-\dfrac7{12}$.
 c) $-\dfrac7{10}-\dfrac1{15}$.
 
 ::hint
-**What you need:** write over a common denominator, add or subtract the numerators, then simplify.
+**Key idea.** Write over a common denominator, add or subtract the numerators, then simplify.
 
-**Steps:**
+**How to start**
 1. Lowest common denominator: a) $12$; b) $24$; c) $30$.
 2. Add or subtract the numerators, then check whether the result simplifies.
 
@@ -265,8 +281,6 @@ b) The common denominator is $24$. We have $\dfrac58-\dfrac7{12}=\dfrac{15}{24}-
 c) The common denominator is $30$. We have $-\dfrac7{10}-\dfrac1{15}=-\dfrac{21}{30}-\dfrac2{30}=-\dfrac{23}{30}$ (it does not simplify because $23$ is prime).
 
 So a) $-\dfrac5{12}$; b) $\dfrac1{24}$; c) $-\dfrac{23}{30}$.
-
-**Answer.** a) $-\dfrac5{12}$; b) $\dfrac1{24}$; c) $-\dfrac{23}{30}$.
 :::
 
 ### Understanding
@@ -287,9 +301,9 @@ e) $\dfrac{-6}{-3}\ldots\mathbb{Z}$.
 f) $-1.5\ldots\mathbb{Q}$.
 
 ::hint
-**What you need:** $\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}$; a number belongs to $\mathbb{Z}$ when it equals an integer.
+**Key idea.** $\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}$; a number belongs to $\mathbb{Z}$ when it equals an integer.
 
-**Steps:**
+**How to start**
 1. In part e), work out $\dfrac{-6}{-3}$ before deciding.
 2. In part f), write $-1.5$ as the fraction $\dfrac{-3}{2}$.
 
@@ -323,9 +337,9 @@ c) $\left(-\dfrac12\right)^3+\dfrac34\cdot\dfrac13$.
 d) $\dfrac56-\left(\dfrac12\right)^2\div\dfrac32$.
 
 ::hint
-**What you need:** powers first, then multiplication and division, then addition and subtraction.
+**Key idea.** Powers first, then multiplication and division, then addition and subtraction.
 
-**Steps:**
+**How to start**
 1. Underline the operation to do first in each part.
 2. d) Work out $\left(\dfrac12\right)^2=\dfrac14$ and divide by $\dfrac32$ before subtracting.
 
@@ -339,8 +353,6 @@ c) Power: $\left(-\dfrac12\right)^3=-\dfrac18$. Multiply: $\dfrac34\cdot\dfrac13
 d) Power: $\left(\dfrac12\right)^2=\dfrac14$. Divide: $\dfrac14\div\dfrac32=\dfrac14\cdot\dfrac23=\dfrac16$. Subtract: $\dfrac56-\dfrac16=\dfrac46=\dfrac23$.
 
 So the results are $\dfrac5{12}$; $1$; $\dfrac18$; $\dfrac23$.
-
-**Answer.** a) $\dfrac5{12}$; b) $1$; c) $\dfrac18$; d) $\dfrac23$.
 :::
 
 :::exercise Understanding
@@ -351,14 +363,14 @@ a) Which rational number does each of $M$ and $N$ show?
 b) Between which two consecutive integers does $N$ lie?
 
 ::hint
-**What you need:** each part has length $\dfrac16$ of a unit; points to the right of $O$ are positive, points to the left are negative.
+**Key idea.** Each part has length $\dfrac16$ of a unit; points to the right of $O$ are positive, points to the left are negative.
 
-**Steps:**
+**How to start**
 1. $M$ is five parts from $O$, so it shows $\dfrac56$.
 2. $N$ is eight parts to the left of $O$, so it shows $-\dfrac86$; simplify, then compare with $-1$ and $-2$ using the denominator $6$.
 
 ::solution
-a) Each part has length $\dfrac16$. The point $M$ is five parts to the right of $O$, so $M$ shows $\dfrac56$.
+a) Each part has length $\dfrac16$. From $O$, count five equal steps to the right. Each step is one sixth of a unit, so $M$ represents $\dfrac56$.
 
 The point $N$ is eight parts to the left of $O$, so $N$ shows $-\dfrac86=-\dfrac43$.
 
@@ -375,9 +387,9 @@ So $N$ shows $-\dfrac43$ and lies between the integers $-2$ and $-1$.
 Suppose Hà reads a book over three days. On the first day she reads $\dfrac13$ of the pages, on the second day $\dfrac14$ of the pages, and on the third day the last $15$ pages. How many pages does the book have?
 
 ::hint
-**What you need:** the three parts she has read add up to the whole book.
+**Key idea.** The three parts she has read add up to the whole book.
 
-**Steps:**
+**How to start**
 1. Let $x$ be the number of pages and form $x-\dfrac13x-\dfrac14x=15$.
 2. Work out $1-\dfrac13-\dfrac14$, then find $x$.
 
@@ -389,17 +401,15 @@ Since $1-\dfrac13-\dfrac14=\dfrac{12-4-3}{12}=\dfrac5{12}$, we get $\dfrac5{12}x
 Check: $\dfrac13\cdot36=12$ pages, $\dfrac14\cdot36=9$ pages, and $12+9+15=36$.
 
 So the book has $36$ pages.
-
-**Answer.** $36$ pages.
 :::
 
 :::exercise Application
 Suppose the morning temperature is $-\dfrac32\,^\circ\mathrm{C}$ and it rises by $\dfrac34\,^\circ\mathrm{C}$ every hour after that. After how many hours does it reach $3\,^\circ\mathrm{C}$?
 
 ::hint
-**What you need:** the temperature after $t$ hours is the starting temperature plus $t$ times the hourly rise.
+**Key idea.** The temperature after $t$ hours is the starting temperature plus $t$ times the hourly rise.
 
-**Steps:**
+**How to start**
 1. Form the equality $-\dfrac32+\dfrac34\cdot t=3$.
 2. Move $-\dfrac32$ to the right-hand side, then divide by $\dfrac34$.
 
@@ -411,17 +421,15 @@ Moving terms: $\dfrac34\cdot t=3+\dfrac32=\dfrac92$. Hence $t=\dfrac92\div\dfrac
 Check: $-\dfrac32+\dfrac34\cdot6=-\dfrac32+\dfrac92=3$.
 
 So the temperature reaches $3\,^\circ\mathrm{C}$ after $6$ hours.
-
-**Answer.** $6$ hours.
 :::
 
 :::exercise Application
 Find the value of $A=\left(-\dfrac12\right)^3+\left(\dfrac23\right)^2$.
 
 ::hint
-**What you need:** find each power first, then add the two rational numbers by writing them over a common denominator.
+**Key idea.** Find each power first, then add the two rational numbers by writing them over a common denominator.
 
-**Steps:**
+**How to start**
 1. $\left(-\dfrac12\right)^3=-\dfrac18$ and $\left(\dfrac23\right)^2=\dfrac49$.
 2. The common denominator of $8$ and $9$ is $72$.
 
@@ -433,8 +441,6 @@ Writing both fractions over the common denominator $72$:
 $$A=-\dfrac18+\dfrac49=-\dfrac{9}{72}+\dfrac{32}{72}=\dfrac{23}{72}.$$
 
 So $A=\dfrac{23}{72}$.
-
-**Answer.** $A=\dfrac{23}{72}$.
 :::
 
 ### Challenge
@@ -445,9 +451,9 @@ a) Prove that for every positive integer $n$ we have $\dfrac1{n(n+1)}=\dfrac1n-\
 b) Calculate $S=\dfrac1{1\cdot2}+\dfrac1{2\cdot3}+\dfrac1{3\cdot4}+\dfrac1{4\cdot5}+\dfrac1{5\cdot6}$.
 
 ::hint
-**What you need:** write the difference of two fractions over a common denominator; $x+(-x)=0$.
+**Key idea.** Write the difference of two fractions over a common denominator; $x+(-x)=0$.
 
-**Steps:**
+**How to start**
 1. a) Write the right-hand side over the common denominator $n(n+1)$.
 2. b) Write each term of $S$ as a difference of two fractions using part a), then cross out the pairs of opposites.
 
@@ -462,25 +468,25 @@ $$S=\left(1-\dfrac12\right)+\left(\dfrac12-\dfrac13\right)+\left(\dfrac13-\dfrac
 By the associative law and $x+(-x)=0$, the pairs $\dfrac12$, $\dfrac13$, $\dfrac14$, $\dfrac15$ cancel, so $S=1-\dfrac16=\dfrac56$.
 
 So $S=\dfrac56$.
-
-**Answer.** $S=\dfrac56$.
 :::
 
 :::exercise Challenge
-Evaluate $S=\frac1{1\cdot2}+\frac1{2\cdot3}+\cdots+\frac1{19\cdot20}$.
+Can you spot a way to add these fractions without finding a common denominator for all of them? Evaluate $S=\frac1{1\cdot2}+\frac1{2\cdot3}+\cdots+\frac1{19\cdot20}$.
+
 ::hint
-Express each term as a difference.
+Try putting $\frac1k-\frac1{k+1}$ over a common denominator. What happens when you write out three consecutive terms?
+
 ::solution
-Since $\frac1{k(k+1)}=\frac1k-\frac1{k+1}$, intermediate terms cancel. Thus $S=1-\frac1{20}=\frac{19}{20}$. Check the identity using a common denominator.
+Since $\frac1{k(k+1)}=\frac1k-\frac1{k+1}$, the sum begins $(1-\frac12)+(\frac12-\frac13)+\dots$. Every intermediate fraction cancels with the next positive term. Only $S=1-\frac1{20}=\frac{19}{20}$ remains.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [The set of rational numbers](lesson:set-of-rational-numbers)
 - [Adding, subtracting, multiplying and dividing rational numbers](lesson:rational-number-operations)
 - [Natural-number powers of a rational number](lesson:powers-of-rational-numbers)
 - [Order of operations. Moving terms across the equals sign](lesson:operations-and-transposition)
 
-Take the [chapter review test](review:g7-rational-numbers), then choose a practice level below.
+Ready to try the [chapter review test](review:g7-rational-numbers)? You can also choose a level below for more practice.

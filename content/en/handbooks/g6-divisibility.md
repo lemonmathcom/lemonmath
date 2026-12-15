@@ -3,14 +3,12 @@ title: "Divisibility, primes, HCF and LCM"
 slug: divisibility-primes-hcf-and-lcm-grade-6
 grade: 6
 chapter: g6-divisibility
-description: "Review Grade 6 maths with 4 worked examples and 10 practice problems with hints and solutions. Small primes govern how large numbers fit together. Explore the secret of equal sharing."
+description: "Explore divisibility, primes, HCF and LCM with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 6."
 ---
 
 ## Getting started
 
-Small primes govern how large numbers fit together. Explore the secret of equal sharing.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+How many ways can 36 pupils line up in equal rows? You need at least two rows, with at least two pupils in each. Try listing the possibilities in pairs.
 
 ## Key ideas
 
@@ -54,16 +52,16 @@ To find the LCM of two or more numbers greater than $1$:
 3. Multiply the chosen primes, each with its **largest power**. The product is the LCM.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Divisibility and its properties. Divisibility rules
+### Example 1. Testing divisibility by 3 and 9
 
 :::example
-Among $1827$; $5142$; $7305$; $2468$, which are divisible by $3$? which are divisible by $9$?
+Among $1827$; $5142$; $7305$; $2468$, which are divisible by $3$? Which are divisible by $9$?
 
-**What you need:** work out the sum of the digits.
+**Key idea.** Work out the sum of the digits.
 
-**Steps:**
+**How to start**
 1. Find the digit sum of each number.
 2. Check whether it is divisible by $3$ and by $9$.
 
@@ -74,14 +72,14 @@ $1827$: $1+8+2+7=18$, divisible by $3$ and $9$. $5142$: sum $12$, divisible by $
 **Answer.** Divisible by $3$: $1827$, $5142$, $7305$; divisible by $9$: $1827$.
 :::
 
-### Problem 2. Prime numbers
+### Example 2. Finding every factor of 100
 
 :::example
 Given $100=2^2\cdot5^2$, list all the factors of $100$.
 
-**What you need:** each factor is a power of $2$ times a power of $5$.
+**Key idea.** Each factor is a power of $2$ times a power of $5$.
 
-**Steps:**
+**How to start**
 1. The power of $2$ can be $1$, $2$ or $4$; the power of $5$ can be $1$, $5$ or $25$.
 2. Make a $3\times3$ multiplication table.
 
@@ -92,18 +90,16 @@ Each factor of $100$ is (one of $1$, $2$, $4$) times (one of $1$, $5$, $25$).
 Multiplying in turn, we get the factors $1$; $5$; $25$; $2$; $10$; $50$; $4$; $20$; $100$.
 
 So $100$ has $9$ factors: $1$; $2$; $4$; $5$; $10$; $20$; $25$; $50$; $100$.
-
-**Answer.** $1$; $2$; $4$; $5$; $10$; $20$; $25$; $50$; $100$.
 :::
 
-### Problem 3. Common factors. Highest common factor
+### Example 3. Using the HCF to list common factors
 
 :::example
 Find $\text{HCF}(36,60,84)$, then the set of common factors of the three numbers.
 
-**What you need:** the common factors are the factors of the HCF.
+**Key idea.** The common factors are the factors of the HCF.
 
-**Steps:**
+**How to start**
 1. Write the three numbers as products of primes.
 2. Find the HCF, then list its factors.
 
@@ -122,14 +118,14 @@ So $\text{CF}(36,60,84)=\{1;2;3;4;6;12\}$.
 **Answer.** $\text{HCF}=12$; $\text{CF}=\{1;2;3;4;6;12\}$.
 :::
 
-### Problem 4. Common multiples. Lowest common multiple
+### Example 4. Generating common multiples from the LCM
 
 :::example
 Find $\text{LCM}(10,12,15)$, then write the common multiples of the three numbers that are less than $200$.
 
-**What you need:** the common multiples are the multiples of the LCM.
+**Key idea.** The common multiples are the multiples of the LCM.
 
-**Steps:**
+**How to start**
 1. Write the three numbers as products of primes and find the LCM.
 2. Multiply the LCM by $0$, $1$, $2$, … until you pass $200$.
 
@@ -151,22 +147,48 @@ So $\text{LCM}(10,12,15)=60$, and the common multiples less than $200$ are $0$; 
 ## Common mistakes
 
 :::warning
-**Thinking $0$ is not a multiple.** **Incorrect** $0$ is not a multiple of $7$. **Why?** $0=7\times0$. **Correction** $0$ is a multiple of every non-zero number.
+**Thinking $0$ is not a multiple.**
+
+**Common slip.** $0$ is not a multiple of $7$.
+
+**Why?** $0=7\times0$.
+
+**Try this instead.** $0$ is a multiple of every non-zero number.
 :::
 
 :::warning
-**Thinking $1$ is prime.** **Incorrect** "The primes below $10$ are $1$, $2$, $3$, $5$, $7$." **Why?** $1$ has only one factor. **Correction** $2$, $3$, $5$, $7$.
+**Thinking $1$ is prime.**
+
+**Common slip.** "The primes below $10$ are $1$, $2$, $3$, $5$, $7$."
+
+**Why?** $1$ has only one factor.
+
+**Try this instead.** $2$, $3$, $5$, $7$.
 :::
 
 :::warning
-**Including primes that are not shared.** **Incorrect** $\text{HCF}(48,72,120)=2^3\cdot3\cdot5=120$. **Why?** The prime $5$ is not in $48$ or $72$. **Correction** $2^3\cdot3=24$.
+**Including primes that are not shared.**
+
+**Common slip.** $\text{HCF}(48,72,120)=2^3\cdot3\cdot5=120$.
+
+**Why?** The prime $5$ is not in $48$ or $72$.
+
+**Try this instead.** $2^3\cdot3=24$.
 :::
 
 :::warning
-**Mixing up the LCM and the HCF.** **Incorrect** $\text{LCM}(12,18)=6$. **Why?** $6$ is smaller than $12$, so it cannot be a multiple of $12$. **Correction** $\text{LCM}(12,18)=36$.
+**Mixing up the LCM and the HCF.**
+
+**Common slip.** $\text{LCM}(12,18)=6$.
+
+**Why?** $6$ is smaller than $12$, so it cannot be a multiple of $12$.
+
+**Try this instead.** $\text{LCM}(12,18)=36$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Multiply the factors back together to check that you recover the original number. If you’re looking for a prime factorisation, is every factor on your list prime?
 
 ### Recall
 
@@ -174,9 +196,9 @@ So $\text{LCM}(10,12,15)=60$, and the common multiples less than $200$ are $0$; 
 Write the set $\text{D}(20)$ and the set of multiples of $5$ that are less than $30$.
 
 ::hint
-**What you need:** a divisor of $20$ is a number that divides $20$ exactly; a multiple of $5$ is $5\times q$.
+**Key idea.** a divisor of $20$ is a number that divides $20$ exactly; a multiple of $5$ is $5\times q$.
 
-**Steps:**
+**How to start**
 1. Find the pairs of factors with product $20$.
 2. List $0$, $5$, $10$, ... until you reach $30$.
 
@@ -190,9 +212,9 @@ $\text{D}(20)=\{1,2,4,5,10,20\}$. The multiples of $5$ less than $30$ are $\{0,5
 Which of the numbers $2$; $15$; $23$; $27$; $31$; $49$ are prime?
 
 ::hint
-**What you need:** a prime has only two factors, $1$ and itself.
+**Key idea.** a prime has only two factors, $1$ and itself.
 
-**Steps:**
+**How to start**
 1. Use the tests for $3$ and $5$ to rule numbers out quickly.
 2. For the rest, try dividing by $7$.
 
@@ -202,8 +224,6 @@ We have $15=3\cdot5$; $27=3\cdot9$; $49=7\cdot7$. So $15$, $27$ and $49$ are com
 The numbers $2$, $23$ and $31$ have only two factors, $1$ and themselves.
 
 So the primes are $2$; $23$; $31$.
-
-**Answer.** $2$; $23$; $31$.
 :::
 
 ### Understanding
@@ -212,20 +232,18 @@ So the primes are $2$; $23$; $31$.
 Find $\text{CF}(12,18)$ by listing factors, then give $\text{HCF}(12,18)$.
 
 ::hint
-**What you need:** a common factor appears in both sets of factors.
+**Key idea.** a common factor appears in both sets of factors.
 
-**Steps:**
-1. Write $\text{F}(12)$ and $\text{F}(18)$.
+**How to start**
+1. Write $\text{D}(12)$ and $\text{D}(18)$.
 2. Pick the shared numbers, then take the largest.
 
 ::solution
-We have $\text{F}(12)=\{1;2;3;4;6;12\}$ and $\text{F}(18)=\{1;2;3;6;9;18\}$.
+We have $\text{D}(12)=\{1;2;3;4;6;12\}$ and $\text{D}(18)=\{1;2;3;6;9;18\}$.
 
 The numbers in both sets are $1$, $2$, $3$, $6$.
 
 So $\text{CF}(12,18)=\{1;2;3;6\}$ and $\text{HCF}(12,18)=6$.
-
-**Answer.** $\text{CF}(12,18)=\{1;2;3;6\}$; $\text{HCF}(12,18)=6$.
 :::
 
 :::exercise Understanding
@@ -236,9 +254,9 @@ a) $15$ and $20$;
 b) $28$ and $42$.
 
 ::hint
-**What you need:** take all the primes, shared and unshared, each with its largest power.
+**Key idea.** Take all the primes, shared and unshared, each with its largest power.
 
-**Steps:**
+**How to start**
 1. Write each number as a product of primes.
 2. Multiply the chosen primes.
 
@@ -261,13 +279,13 @@ Therefore $\text{LCM}(15,20)=60$ and $\text{LCM}(28,42)=84$.
 :::
 
 :::exercise Understanding
-$36$ students line up in equal rows, with at least $2$ students in each row and at least $2$ rows. In how many ways can they line up?
+$36$ students line up in equal rows, with at least $2$ students in each row and at least $2$ rows. How many different row lengths are possible?
 
 ::hint
-**What you need:** the number of students per row is a divisor of $36$; with at least $2$ rows, each row has at most $18$ students.
+**Key idea.** The number of students per row is a divisor of $36$; with at least $2$ rows, each row has at most $18$ students.
 
-**Steps:**
-1. What is given? What is asked?
+**How to start**
+1. List the facts you know and underline what you need to find.
 2. Find $\text{D}(36)$.
 3. Keep the divisors from $2$ to $18$.
 
@@ -287,9 +305,9 @@ a) $\dfrac{3}{8}+\dfrac{5}{12}$;
 b) $\dfrac{7}{10}-\dfrac{4}{15}$.
 
 ::hint
-**What you need:** use the LCM of the denominators as the common denominator.
+**Key idea.** Use the LCM of the denominators as the common denominator.
 
-**Steps:**
+**How to start**
 1. Find the LCM of the two denominators.
 2. Find the multiplier for each denominator, rewrite the fractions, then add or subtract the numerators.
 
@@ -305,17 +323,15 @@ Since $30\div10=3$ and $30\div15=2$, we get
 $$\dfrac{7}{10}-\dfrac{4}{15}=\dfrac{21}{30}-\dfrac{8}{30}=\dfrac{13}{30}.$$
 
 So the results are $\dfrac{19}{24}$ and $\dfrac{13}{30}$.
-
-**Answer.** a) $\dfrac{19}{24}$; b) $\dfrac{13}{30}$.
 :::
 
 :::exercise Application
 A display team has $48$ boys and $60$ girls. The teacher wants to line them up in columns, each column with the same number of boys and the same number of girls. What is the greatest number of columns? How many boys and girls are then in each column?
 
 ::hint
-**What you need:** the number of columns is a common factor of $48$ and $60$; "the greatest" leads to the HCF.
+**Key idea.** The number of columns is a common factor of $48$ and $60$; "the greatest" leads to the HCF.
 
-**Steps:**
+**How to start**
 1. Call the number of columns $h$ and say what it must satisfy.
 2. Find $\text{HCF}(48,60)$, then the numbers of boys and girls per column.
 
@@ -326,20 +342,18 @@ We have $48=2^4\cdot3$ and $60=2^2\cdot3\cdot5$.
 
 So $\text{HCF}(48,60)=2^2\cdot3=12$, that is $h=12$.
 
-Each column has $48\div12=4$ (boys) and $60\div12=5$ (girls).
+Each column has $48\div12=4$ boys and $60\div12=5$ girls.
 
 So there can be at most $12$ columns, each with $4$ boys and $5$ girls.
-
-**Answer.** $12$ columns; each with $4$ boys and $5$ girls.
 :::
 
 :::exercise Application
 Using the three digits $0$, $4$, $5$, each exactly once, form three-digit numbers. Which of them are divisible by $5$? Are those numbers divisible by $9$?
 
 ::hint
-**What you need:** the hundreds digit is not $0$; a number divisible by $5$ ends in $0$ or $5$.
+**Key idea.** The hundreds digit is not $0$; a number divisible by $5$ ends in $0$ or $5$.
 
-**Steps:**
+**How to start**
 1. List the three-digit numbers.
 2. Choose those ending in $0$ or $5$.
 3. Look at the digit sum.
@@ -356,9 +370,9 @@ The numbers formed are $405$, $450$, $504$, $540$. Divisible by $5$: $405$, $450
 The sum of two prime numbers is $31$. Find the two numbers.
 
 ::hint
-**What you need:** the sum of two odd numbers is even; $2$ is the only even prime.
+**Key idea.** The sum of two odd numbers is even; $2$ is the only even prime.
 
-**Steps:**
+**How to start**
 1. Since $31$ is odd, one of the two numbers must be even.
 2. Which prime is even? Find the other number and check it.
 
@@ -370,27 +384,25 @@ So one of the two numbers is even. The only even prime is $2$.
 Then the other number is $31-2=29$, and $29$ is prime.
 
 So the two numbers are $2$ and $29$.
-
-**Answer.** $2$ and $29$.
 :::
 
 :::exercise Challenge
-Find the smallest integer above 200 leaving remainder 5 when divided by 12, 18 and 30.
-::hint
-Subtract 5 and seek common multiples.
-::solution
-Factor $12=2^2\cdot3$, $18=2\cdot3^2$ and $30=2\cdot3\cdot5$. Take the highest power of each prime.
+A number leaves a remainder of 5 when divided by each of 12, 18 and 30. What is the smallest such integer greater than 200?
 
-LCM is 180. Candidates are $180k+5$. Since 185 is too small, the answer is 365. Check: $365-5=360$ is divisible by all three.
+::hint
+Subtract 5 first. Which three numbers must divide the result exactly?
+
+::solution
+The least common multiple of 12, 18 and 30 is 180. Add 5 to each positive multiple of 180 in turn. The first result, 185, is too small. The next is **365**, and subtracting 5 gives 360, a multiple of all three divisors.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Divisibility and its properties. Divisibility rules](lesson:divisibility-and-properties)
 - [Prime numbers](lesson:prime-numbers)
 - [Common factors. Highest common factor](lesson:highest-common-factor)
 - [Common multiples. Lowest common multiple](lesson:lowest-common-multiple)
 
-Take the [chapter review test](review:g6-divisibility), then choose a practice level below.
+Ready to try the [chapter review test](review:g6-divisibility)? You can also choose a level below for more practice.

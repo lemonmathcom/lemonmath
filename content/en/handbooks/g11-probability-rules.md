@@ -3,14 +3,12 @@ title: "Probability rules"
 slug: probability-rules-grade-11
 grade: 11
 chapter: probability-rules
-description: "Review Grade 11 maths with 4 worked examples and 10 practice problems with hints and solutions. When you draw two marbles, in what orders can you get exactly one red marble? List the orders separately to decide when to add and when to multiply probabilities."
+description: "Explore probability rules with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 11."
 ---
 
 ## Getting started
 
-When you draw two marbles, in what orders can you get exactly one red marble? List the orders separately to decide when to add and when to multiply probabilities.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+One delivery has a 92% chance of arriving on time and another has an 85% chance. If the deliveries are independent, how likely is it that exactly one arrives late?
 
 ## Key ideas
 
@@ -42,10 +40,6 @@ $$P(A\cup B)=P(A)+P(B)-P(AB).$$
 - If $A$ and $B$ are independent then $P(A\cup B)=P(A)+P(B)-P(A)\,P(B)$.
 :::
 
-:::definition Independent events
-Two events $A$ and $B$ are **independent** if whether one event occurs does not change the likelihood that the other event occurs.
-:::
-
 :::theorem Multiplication rule for independent events
 Two events $A$ and $B$ are independent if and only if
 
@@ -54,9 +48,9 @@ $$P(A\cap B)=P(A)P(B).$$
 Therefore, if $A$ and $B$ are known to be independent, the probability that **both** occur is the product of their probabilities. Conversely, when the three probabilities are known, this equation tests independence.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Union, intersection and independent events
+### Example 1. Telling unions and intersections apart
 
 :::example
 Decide whether each statement is true or false.
@@ -69,9 +63,9 @@ c) If $P(AB)=P(A)\,P(B)$ then $A$ and $B$ are independent.
 
 d) The event $A\cup B$ occurs only when both $A$ and $B$ occur.
 
-**Knowledge:** the definitions.
+**Key idea.** The definitions.
 
-**Hints on the steps:**
+**How to start**
 1. Compare each statement with the definition.
 2. Distinguish mutually exclusive from independent.
 
@@ -90,14 +84,14 @@ So statements a), c) are true; statements b), d) are false.
 **Answer.** a) True; b) False; c) True; d) False.
 :::
 
-### Problem 2. The addition rule
+### Example 2. At least one head in three tosses
 
 :::example
 A fair coin is tossed three times. Find the probability of at least one head.
 
-**Knowledge:** use the complement "all three tosses are tails".
+**Key idea.** Use the complement "all three tosses are tails".
 
-**Hints on the steps:**
+**How to start**
 1. Find the probability that all three are tails.
 2. Subtract from $1$.
 
@@ -108,21 +102,19 @@ Let $A$ be the event "at least one head". The complement $\overline A$ is the ev
 The coin is fair, so on each toss the probability of tails is $\dfrac12$, and the tosses are independent. Hence
 $$P(\overline A)=\frac12\cdot\frac12\cdot\frac12=\left(\frac12\right)^3=\frac18.$$
 
-It follows that $P(A)=1-P(\overline A)=1-\dfrac18=\dfrac78$.
+So $P(A)=1-P(\overline A)=1-\dfrac18=\dfrac78$.
 
 So the probability of at least one head is $\dfrac78$.
-
-**Answer.** $\dfrac78$.
 :::
 
-### Problem 3. The multiplication rule for independent events
+### Example 3. Scoring from two independent shots
 
 :::example
 A footballer takes two independent shots. The probabilities of scoring with the first and second shots are $0.75$ and $0.6$, respectively. Find the probability that the player scores exactly one goal.
 
-**What you need:** “exactly one” consists of two mutually exclusive cases: score then miss, or miss then score.
+**Key idea.** “exactly one” consists of two mutually exclusive cases: score then miss, or miss then score.
 
-**Steps:**
+**How to start**
 1. Find the probability of each case using multiplication.
 2. Add the two results.
 
@@ -139,11 +131,9 @@ By the addition rule for mutually exclusive events,
 $$P(\text{exactly one goal})=0.3+0.15=0.45.$$
 
 So the probability that the player scores exactly one goal is $0.45$.
-
-**Answer.** $0.45$.
 :::
 
-### Problem 4. Drawing one card
+### Example 4. Overlapping events in a pack of cards
 
 :::example
 A card is drawn at random from a standard deck of $52$ cards. Let $A$ be "a heart is drawn" and $B$ be "a king is drawn". Find $P(A\cup B)$ and $P(A\cap B)$.
@@ -178,38 +168,38 @@ The first two are where most people slip. Before you multiply, ask yourself: are
 
 ## Practice at four levels
 
+**Check your thinking.** Write down which events can happen together. If you add their probabilities, have you counted an overlap twice?
+
 ### Recall
 
 :::exercise Recall
 Roll a fair die. Find the probability that the number is even or divisible by $3$.
 
 ::hint
-**Knowledge:** $P(A\cup B)=P(A)+P(B)-P(AB)$.
+**Key idea.** $P(A\cup B)=P(A)+P(B)-P(AB)$.
 
-**Hints on the steps:**
+**How to start**
 1. List $A=\{2,4,6\}$ and $B=\{3,6\}$.
 2. Find the intersection, then apply the rule.
 
 ::solution
 Let $A$ be the event "the number is even" and $B$ the event "the number is divisible by $3$". The die is fair, so the $6$ outcomes $1, 2, 3, 4, 5, 6$ are equally likely.
 
-We have $A=\{2, 4, 6\}$, so $P(A)=\dfrac36$; and $B=\{3, 6\}$, so $P(B)=\dfrac26$. The intersection is $A\cap B=\{6\}$, so $P(A\cap B)=\dfrac16$.
+$A=\{2, 4, 6\}$, so $P(A)=\dfrac36$; and $B=\{3, 6\}$, so $P(B)=\dfrac26$. The intersection is $A\cap B=\{6\}$, so $P(A\cap B)=\dfrac16$.
 
 Applying the addition rule $P(A\cup B)=P(A)+P(B)-P(A\cap B)$, we get
 $$P(A\cup B)=\frac36+\frac26-\frac16=\frac46=\frac23.$$
 
 So the probability that the number is even or divisible by $3$ is $\dfrac23$.
-
-**Answer.** $\dfrac23$.
 :::
 
 :::exercise Recall
 Roll a fair die. Let $A$ be "the number is divisible by $3$" and $B$ be "the number is odd". Describe $A\cup B$ and $A\cap B$ and find their probabilities.
 
 ::hint
-**Knowledge:** list the favourable outcomes; union and intersection.
+**Key idea.** List the favourable outcomes; union and intersection.
 
-**Hints on the steps:**
+**How to start**
 1. List $A$ and $B$.
 2. Find the union and the intersection, then divide by $6$.
 
@@ -226,8 +216,6 @@ Hence $n(A\cup B)=4$ and $n(A\cap B)=1$, so
 $$P(A\cup B)=\frac46=\frac23,\qquad P(A\cap B)=\frac16.$$
 
 So $P(A\cup B)=\dfrac23$ and $P(A\cap B)=\dfrac16$.
-
-**Answer.** $\dfrac23$ and $\dfrac16$.
 :::
 
 ### Understanding
@@ -236,9 +224,9 @@ So $P(A\cup B)=\dfrac23$ and $P(A\cap B)=\dfrac16$.
 A fair die is rolled and a fair coin is tossed. Find the probability that the die score is a multiple of $3$ and the coin shows tails.
 
 ::hint
-**What you need:** the die and coin results are independent, so the probability of the intersection is the product of the two probabilities.
+**Key idea.** The die and coin results are independent, so the probability of the intersection is the product of the two probabilities.
 
-**Steps:**
+**How to start**
 1. Find the probability that the score is $3$ or $6$.
 2. Multiply by the probability of tails.
 
@@ -253,17 +241,15 @@ By the multiplication rule,
 $$P(A\cap B)=P(A)\cdot P(B)=\frac13\cdot\frac12=\frac16.$$
 
 So the probability that the die score is a multiple of $3$ and the coin shows tails is $\dfrac16$.
-
-**Answer.** $\dfrac16$.
 :::
 
 :::exercise Understanding
 A fair coin is tossed three times. Let $A$ be "at least two heads" and $B$ be "the first toss is a tail". Find $P(A\cup B)$ and $P(A\cap B)$.
 
 ::hint
-**Knowledge:** there are $8$ equally likely outcomes.
+**Key idea.** There are $8$ equally likely outcomes.
 
-**Hints on the steps:**
+**How to start**
 1. List the outcomes favourable to $A$ and to $B$ (H: head, T: tail).
 2. Find the union and the intersection.
 
@@ -282,17 +268,15 @@ Hence
 $$P(A\cup B)=\frac78,\qquad P(A\cap B)=\frac18.$$
 
 So $P(A\cup B)=\dfrac78$ and $P(A\cap B)=\dfrac18$.
-
-**Answer.** $\dfrac78$ and $\dfrac18$.
 :::
 
 :::exercise Understanding
 Given $P(A)=0.5$, $P(B)=0.4$ and $P(AB)=0.2$, find $P(A\cup B)$ and the probability that neither event occurs.
 
 ::hint
-**Knowledge:** the addition rule; the complement of a union.
+**Key idea.** The addition rule; the complement of a union.
 
-**Hints on the steps:**
+**How to start**
 1. Find $P(A\cup B)$.
 2. Subtract the result from $1$.
 
@@ -304,8 +288,6 @@ The event "neither $A$ nor $B$ occurs" is the complement of $A\cup B$, that is $
 $$P\left(\overline{A\cup B}\right)=1-P(A\cup B)=1-0.7=0.3.$$
 
 So $P(A\cup B)=0.7$ and the probability that neither event occurs is $0.3$.
-
-**Answer.** $0.7$ and $0.3$.
 :::
 
 ### Application
@@ -322,9 +304,9 @@ c) $P(A\cup B)=0.86$.
 d) $A$ and $B$ are mutually exclusive.
 
 ::hint
-**What you need:** use multiplication for the intersection and the addition rule $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.
+**Key idea.** Use multiplication for the intersection and the addition rule $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.
 
-**Steps:**
+**How to start**
 1. Find $P(A\cap B)$ and $P(\overline A\cap B)$.
 2. Use the addition rule for the union.
 3. Compare $P(A\cap B)$ with $0$ to test mutual exclusivity.
@@ -349,15 +331,15 @@ So statements a), b), c) are true; statement d) is false.
 Two independent deliveries have probabilities $0.92$ and $0.85$ of arriving on time. What is the probability, as a percentage, that exactly one delivery is late? Round to one decimal place.
 
 ::hint
-**What you need:** “exactly one delivery is late” consists of: the first is on time and the second is late; or the first is late and the second is on time.
+**Key idea.** “exactly one delivery is late” consists of: the first is on time and the second is late; or the first is late and the second is on time.
 
-**Steps:**
+**How to start**
 1. Find the probability that each delivery is late.
 2. Find and add the probabilities of the two mutually exclusive cases.
 3. Convert to a percentage and round.
 
 ::solution
-Let $A$ be the event "the first delivery is late" and $B$ the event "the second delivery is late". The deliveries are independent, with probabilities $0.92$ and $0.85$ of arriving on time. Hence $P(A)=1-0.92=0.08$ and $P(B)=1-0.85=0.15$.
+Let $A$ be the event that the first delivery is late and $B$ be the event that the second delivery is late. The deliveries are independent, with probabilities $0.92$ and $0.85$ of arriving on time. Hence $P(A)=1-0.92=0.08$ and $P(B)=1-0.85=0.15$.
 
 Exactly one delivery is late in two mutually exclusive cases:
 
@@ -370,17 +352,15 @@ $$P=0.138+0.068=0.206.$$
 As a percentage, $0.206=20.6\%$ (already to one decimal place).
 
 So the probability that exactly one delivery is late is $20.6\%$.
-
-**Answer.** $20.6\%$.
 :::
 
 :::exercise Application
 Revisit fractions. Two cards are drawn one after the other from a standard deck of $52$ cards, each card being returned to the deck after it is drawn. Find the probability that both cards are hearts.
 
 ::hint
-**Knowledge:** with replacement, the two draws are independent.
+**Key idea.** With replacement, the two draws are independent.
 
-**Hints on the steps:**
+**How to start**
 1. Find the probability of a heart on one draw.
 2. Multiply the two probabilities.
 
@@ -394,8 +374,6 @@ Both cards being hearts is the event $A_1A_2$, so
 $$P(A_1A_2)=P(A_1)\,P(A_2)=\frac14\cdot\frac14=\frac1{16}.$$
 
 So the probability that both cards are hearts is $\dfrac1{16}$.
-
-**Answer.** $\dfrac1{16}$.
 :::
 
 ### Challenge
@@ -404,9 +382,9 @@ So the probability that both cards are hearts is $\dfrac1{16}$.
 Prove that if $A$ and $B$ are independent, then $A$ and $\overline B$ are also independent.
 
 ::hint
-**Knowledge:** $A=AB\cup A\overline B$ and these two events are mutually exclusive, so $P(A)=P(AB)+P(A\overline B)$.
+**Key idea.** $A=AB\cup A\overline B$ and these two events are mutually exclusive, so $P(A)=P(AB)+P(A\overline B)$.
 
-**Hints on the steps:**
+**How to start**
 1. Express $P(A\overline B)$ using $P(A)$ and $P(AB)$.
 2. Substitute $P(AB)=P(A)P(B)$.
 
@@ -420,26 +398,24 @@ Substituting $P(AB)=P(A)\,P(B)$, we obtain
 $$\begin{aligned}P(A\overline B)&=P(A)-P(A)\,P(B)\\&=P(A)\,\bigl(1-P(B)\bigr)\\&=P(A)\,P(\overline B).\end{aligned}$$
 
 So if $A$ and $B$ are independent, then $A$ and $\overline B$ are also independent.
-
-**Answer.** Proved.
 :::
 
 :::exercise Challenge
-A bag has 4 red and 5 blue balls. Draw 2 without replacement. Probability of exactly 1 red?
-::hint
-Consider red-blue and blue-red; multiply within each case.
-::solution
-The favourable orders are red then blue and blue then red. After the first draw eight balls remain, with the number of the other colour unchanged.
+A bag contains 4 red balls and 5 blue balls. You draw two at random without replacement. What is the probability that exactly one is red?
 
-$P=\frac49\cdot\frac58+\frac59\cdot\frac48=\frac59$. The cases are disjoint. Check the second denominator is 8.
+::hint
+The red ball could come first or second. How many balls remain in the bag after the first draw?
+
+::solution
+The probability of red then blue is $\frac49\cdot\frac58$. For blue then red it is $\frac59\cdot\frac48$. These outcomes cannot occur together, so we add their probabilities to get $\frac59$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Union, intersection and independent events](lesson:union-intersection-events)
 - [The addition rule](lesson:addition-rule)
 - [The multiplication rule for independent events](lesson:multiplication-rule)
 
-Take the [chapter review test](review:probability-rules), then choose a practice level below.
+Ready to try the [chapter review test](review:probability-rules)? You can also choose a level below for more practice.

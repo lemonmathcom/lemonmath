@@ -3,14 +3,12 @@ title: "Linear functions and their graphs"
 slug: linear-functions-and-their-graphs-grade-8
 grade: 8
 chapter: g8-linear-equations-functions
-description: "Review Grade 8 maths with 4 worked examples and 10 practice problems with hints and solutions. A straight line can describe a cost. Find where two prices agree."
+description: "Explore linear functions and their graphs with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 8."
 ---
 
 ## Getting started
 
-A straight line can describe a cost. Find where two prices agree.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+A car park charges 12,000 đồng on entry and another 4,000 đồng per hour. Where can you see each charge on a graph of cost against time?
 
 ## Key ideas
 
@@ -24,12 +22,6 @@ We write $y=f(x)$. The value of the function $f$ at $x=a$ is written $f(a)$.
 The **graph of a function** $y=f(x)$ is the set of all points $M(x, f(x))$ on the coordinate plane, for $x$ in the domain.
 :::
 
-:::definition Linear function
-A linear function is a function given by
-$$y=ax+b,$$
-where $a$ and $b$ are fixed numbers and $a\ne0$.
-:::
-
 :::theorem The graph of a linear function
 The graph of a linear function $y=ax+b$, where $a\ne0$, is a straight line. It is called the line $y=ax+b$.
 
@@ -37,7 +29,7 @@ To draw the graph, find two distinct points on it, then draw the straight line t
 :::
 
 :::definition Linear function and gradient
-A **linear function** is a function given by a formula $y=ax+b$, where $a$ and $b$ are given numbers and $a\neq0$. Its graph is a **straight line**.
+In this guide, a **linear function** has the form $y=ax+b$, where $a$ and $b$ are given numbers and $a\neq0$. Its graph is a **straight line**.
 
 The number $a$ is called the **gradient** of the line $y=ax+b$.
 :::
@@ -54,16 +46,16 @@ Let $d: y=ax+b$ and $d': y=a'x+b'$ be two lines.
 - $d$ and $d'$ intersect when $a\neq a'$.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. The idea of a function and its graph
+### Example 1. Testing whether a point lies on a line
 
 :::example
 Which of the points $A(1, 2)$, $B(2, 2)$, $C(0, 3)$, $D(-1, 4)$ lie on the graph of $y=-x+3$?
 
-**What you need:** a point $(a, b)$ lies on the graph when $b=f(a)$.
+**Key idea.** a point $(a, b)$ lies on the graph when $b=f(a)$.
 
-**Steps:**
+**How to start**
 1. Work out $-a+3$ for each point.
 2. Compare with the $y$-coordinate.
 
@@ -84,14 +76,14 @@ So $A$, $C$, $D$ lie on the graph of $y=-x+3$.
 **Answer.** $A$, $C$, $D$.
 :::
 
-### Problem 2. Linear functions and their graphs
+### Example 2. Drawing a line through its intercepts
 
 :::example
 Draw the graph of $y=2x+6$ using its two intercepts.
 
-**What you need:** set $x=0$ to find the point on the y-axis; set $y=0$ to find the point on the x-axis.
+**Key idea.** Set $x=0$ to find the point on the y-axis; set $y=0$ to find the point on the x-axis.
 
-**Steps:**
+**How to start**
 1. Find the two points $P$ and $Q$.
 2. Draw the straight line $PQ$.
 
@@ -106,18 +98,16 @@ Intercept with the x-axis: setting $y=0$, we get $2x+6=0$, so $2x=-6$ and $x=-3$
 To draw it: in the coordinate plane $Oxy$, plot the points $P(0, 6)$ and $Q(-3, 0)$, then draw the straight line through them.
 
 So the graph of $y=2x+6$ is the straight line $PQ$ through $P(0, 6)$ and $Q(-3, 0)$.
-
-**Answer.** The straight line through $(0, 6)$ and $(-3, 0)$.
 :::
 
-### Problem 3. The gradient of a straight line
+### Example 3. Plotting a line with a fractional gradient
 
 :::example
 Draw the graph of $y=\dfrac{x}{2}+1$.
 
-**What you need:** drawing a line needs only two points.
+**Key idea.** Drawing a line needs only two points.
 
-**Steps:**
+**How to start**
 1. Choose two easy values of $x$, for example $0$ and $2$.
 2. Work out $y$ and join the two points.
 
@@ -138,11 +128,9 @@ The table of values is:
 Draw the coordinate axes $Oxy$, plot the points $(0, 1)$ and $(2, 2)$ and join them; this gives the required line. Since $a=\dfrac12>0$, the line rises. It also passes through $(-2, 0)$, because when $x=-2$ we get $y=\dfrac{-2}{2}+1=0$.
 
 So the graph of $y=\dfrac{x}{2}+1$ is the line through the points $(0, 1)$ and $(2, 2)$.
-
-**Answer.** The line through $(0, 1)$ and $(2, 2)$.
 :::
 
-### Problem 4. Recognising a function from a table
+### Example 4. When does a table define a function?
 
 :::example
 In each table, is $y$ a function of $x$?
@@ -169,7 +157,13 @@ b) The value $x=2$ has two values $y=4$ and $y=5$. So $y$ is not a function of $
 ## Common mistakes
 
 :::warning
-**Confusing a function with a one-to-one relation.** **Incorrect** "the table $x:1,2$ with $y:5,5$ is not a function because the two $y$ values are equal". **Why?** The definition requires only that each $x$ has exactly one $y$. **Correction** It is still a function; a relation fails only when one $x$ gives two different $y$.
+**Confusing a function with a one-to-one relation.**
+
+**Common slip.** "the table $x:1,2$ with $y:5,5$ is not a function because the two $y$ values are equal".
+
+**Why?** The definition requires only that each $x$ has exactly one $y$.
+
+**Try this instead.** It is still a function; a relation fails only when one $x$ gives two different $y$.
 :::
 
 :::warning
@@ -177,14 +171,28 @@ b) The value $x=2$ has two values $y=4$ and $y=5$. So $y$ is not a function of $
 :::
 
 :::warning
-**Using the constant term as the gradient.** **Incorrect** the gradient of $y=3x-2$ is $-2$. **Why?** The gradient is the coefficient of $x$, while $-2$ is the $y$-coordinate where the line meets the $y$-axis. **Correction** The gradient of $y=3x-2$ is $3$.
+**Using the constant term as the gradient.**
+
+**Common slip.** The gradient of $y=3x-2$ is $-2$.
+
+**Why?** The gradient is the coefficient of $x$, while $-2$ is the $y$-coordinate where the line meets the $y$-axis.
+
+**Try this instead.** The gradient of $y=3x-2$ is $3$.
 :::
 
 :::warning
-**Evaluating at a point outside the domain.** **Incorrect** $f(2)=\dfrac{3}{2-2}=\dfrac30=0$ for $f(x)=\dfrac{3}{x-2}$. **Why?** We cannot divide by $0$, so $f(2)$ is not defined. **Correction** Check the domain before substituting.
+**Evaluating at a point outside the domain.**
+
+**Common slip.** $f(2)=\dfrac{3}{2-2}=\dfrac30=0$ for $f(x)=\dfrac{3}{x-2}$.
+
+**Why?** We cannot divide by $0$, so $f(2)$ is not defined.
+
+**Try this instead.** Check the domain before substituting.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Pick two points on the line and divide the change in height by the change in horizontal position. Repeat with another pair. Does the gradient stay the same?
 
 ### Recall
 
@@ -200,9 +208,9 @@ c) $y=4-2x$.
 d) $y=7x$.
 
 ::hint
-**What you need:** write each one in the form $y=ax+b$.
+**Key idea.** Write each one in the form $y=ax+b$.
 
-**Steps:**
+**How to start**
 1. Put the term containing $x$ first.
 2. Read off $a$ and $b$.
 
@@ -211,15 +219,13 @@ A linear function has the form $y=ax+b$, where $a$ is the gradient and $b$ is th
 
 a) The function $y=-3x+5$ already has the form $y=ax+b$, so $a=-3$, $b=5$.
 
-b) We have $y=\dfrac{x}{4}-1=\dfrac14x-1$, so $a=\dfrac14$, $b=-1$.
+b) $y=\dfrac{x}{4}-1=\dfrac14x-1$, so $a=\dfrac14$, $b=-1$.
 
-c) We have $y=4-2x=-2x+4$, so $a=-2$, $b=4$.
+c) $y=4-2x=-2x+4$, so $a=-2$, $b=4$.
 
-d) We have $y=7x=7x+0$, so $a=7$, $b=0$.
+d) $y=7x=7x+0$, so $a=7$, $b=0$.
 
 So a) $(a, b)=(-3, 5)$; b) $\left(\dfrac14, -1\right)$; c) $(-2, 4)$; d) $(7, 0)$.
-
-**Answer.** a) $(-3, 5)$. b) $\left(\dfrac14, -1\right)$. c) $(-2, 4)$. d) $(7, 0)$.
 :::
 
 :::exercise Recall
@@ -228,11 +234,11 @@ Which of the following formulas give a linear function? For each linear function
 a) $y=4x+1$; b) $y=-3x$; c) $y=6$; d) $y=x^2-4$.
 
 ::hint
-**What you need:** a linear function has the form $y=ax+b$, where $a\ne0$.
+**Key idea.** a linear function has the form $y=ax+b$, where $a\ne0$.
 
-**Steps:**
+**How to start**
 1. Write each formula as $y=ax+b$ if possible.
-2. Exclude the case $a=0$ and the formula containing $x^2$.
+2. Rule out the case where $a=0$ and the formula with an $x^2$ term.
 
 ::solution
 A linear function has the form $y=ax+b$, where $a$ and $b$ are given numbers and $a\neq0$. We examine each formula.
@@ -260,9 +266,9 @@ a) $x:0,1,2,3$ and $y:1,3,5,7$.
 b) $x:1,1,2$ and $y:2,3,4$.
 
 ::hint
-**What you need:** each value of $x$ must have exactly one value of $y$.
+**Key idea.** Each value of $x$ must have exactly one value of $y$.
 
-**Steps:**
+**How to start**
 1. See whether any value of $x$ is repeated.
 2. If so, compare the corresponding values of $y$.
 
@@ -286,9 +292,9 @@ a) $A(-1, -3)$ and $B(2, 3)$.
 b) $A(0, 5)$ and $B(4, 1)$.
 
 ::hint
-**What you need:** $a=\dfrac{y_2-y_1}{x_2-x_1}$, then find $b$.
+**Key idea.** $a=\dfrac{y_2-y_1}{x_2-x_1}$, then find $b$.
 
-**Steps:**
+**How to start**
 1. Work out the gradient $a$.
 2. Substitute the coordinates of one point to find $b$.
 
@@ -310,8 +316,6 @@ The line meets the $y$-axis at $A(0, 5)$, so $b=5$. The equation of the line is 
 Check with $B$: $-4+5=1$, correct.
 
 So a) $y=2x-1$; b) $y=-x+5$.
-
-**Answer.** a) $y=2x-1$. b) $y=-x+5$.
 :::
 
 :::exercise Understanding
@@ -324,9 +328,9 @@ b) $y=\dfrac{x-1}{2x-6}$.
 c) $y=x^2+1$.
 
 ::hint
-**What you need:** the denominator must not be $0$.
+**Key idea.** The denominator must not be $0$.
 
-**Steps:**
+**How to start**
 1. Set the denominator equal to $0$ and solve to find the value to exclude.
 2. In c) there is no denominator.
 
@@ -340,8 +344,6 @@ b) The expression $\dfrac{x-1}{2x-6}$ makes sense when $2x-6\neq0$, that is $2x\
 c) The expression $x^2+1$ is a polynomial, so it makes sense for every value of $x$. Hence the domain is $\mathbb R$.
 
 So the domains of the functions are: a) $x\neq-3$; b) $x\neq3$; c) $\mathbb R$.
-
-**Answer.** a) $x\neq-3$. b) $x\neq3$. c) $\mathbb R$.
 :::
 
 ### Application
@@ -350,9 +352,9 @@ So the domains of the functions are: a) $x\neq-3$; b) $x\neq3$; c) $\mathbb R$.
 Make a table of values of $y=x+1$ for $x=-2,-1,0,1,2$ and describe the shape of the graph.
 
 ::hint
-**What you need:** the graph is the set of points $(x, y)$.
+**Key idea.** The graph is the set of points $(x, y)$.
 
-**Steps:**
+**How to start**
 1. Work out $y$ for each value of $x$.
 2. Mark the points and observe them.
 
@@ -374,9 +376,9 @@ So the graph of $y=x+1$ is a straight line.
 Without drawing, find where the graph of $y=-\dfrac12x+3$ meets each coordinate axis.
 
 ::hint
-**What you need:** on the y-axis, $x=0$; on the x-axis, $y=0$.
+**Key idea.** On the y-axis, $x=0$; on the x-axis, $y=0$.
 
-**Steps:**
+**How to start**
 1. Set $x=0$.
 2. Solve $-\dfrac12x+3=0$.
 
@@ -390,29 +392,27 @@ $$-\frac12x+3=0.$$
 Hence $-\dfrac12x=-3$; multiplying both sides by $-2$, we get $x=6$. The point is $(6, 0)$.
 
 So the graph meets the y-axis at $(0, 3)$ and the x-axis at $(6, 0)$.
-
-**Answer.** $(0, 3)$ and $(6, 0)$.
 :::
 
 :::exercise Application
-A car park charges an entry fee of 12 thousand dong and a further 4 thousand dong for each hour. Let $t$ be the number of hours and $C$ the cost in thousands of dong, where $0\le t\le8$.
+A car park charges an entry fee of 12 thousand đồng and a further 4 thousand đồng for each hour. Let $t$ be the number of hours and $C$ the cost in thousands of đồng, where $0\le t\le8$.
 
 a) Write $C$ in terms of $t$. b) Find the cost for $5$ hours. c) Give the two endpoints of the part of the graph that fits the situation.
 
 ::hint
-**What you need:** total cost equals the initial fee plus the time-based charge.
+**Key idea.** Total cost equals the initial fee plus the time-based charge.
 
-**Steps:**
+**How to start**
 1. Form a rule of the form $C=at+b$.
 2. Substitute $t=5$, then substitute the boundary values $t=0$ and $t=8$.
 
 ::solution
-Let $t$ (hours) be the parking time and $C$ (thousands of dong) the cost, where $0\le t\le8$.
+Let $t$ (hours) be the parking time and $C$ (thousands of đồng) the cost, where $0\le t\le8$.
 
-a) The cost consists of the entry fee of $12$ thousand dong and $4t$ thousand dong for $t$ hours. Hence
+a) The cost consists of the entry fee of $12$ thousand đồng and $4t$ thousand đồng for $t$ hours. Hence
 $$C=4t+12.$$
 
-b) For $t=5$, we have $C=4\cdot5+12=20+12=32$ (thousand dong).
+b) For $t=5$, we have $C=4\cdot5+12=20+12=32$ (thousand đồng).
 
 c) On $0\le t\le8$ the graph of $C=4t+12$ is a line segment. Its two endpoints correspond to $t=0$ and $t=8$.
 
@@ -420,9 +420,7 @@ When $t=0$: $C=4\cdot0+12=12$, giving the point $(0, 12)$.
 
 When $t=8$: $C=4\cdot8+12=44$, giving the point $(8, 44)$.
 
-So a) $C=4t+12$; b) the cost for $5$ hours is $32$ thousand dong; c) the endpoints of the part of the graph are $(0, 12)$ and $(8, 44)$.
-
-**Answer.** a) $C=4t+12$; b) 32 thousand dong; c) $(0, 12)$ and $(8, 44)$.
+So a) $C=4t+12$; b) the cost for $5$ hours is $32$ thousand đồng; c) the endpoints of the part of the graph are $(0, 12)$ and $(8, 44)$.
 :::
 
 ### Challenge
@@ -431,9 +429,9 @@ So a) $C=4t+12$; b) the cost for $5$ hours is $32$ thousand dong; c) the endpoin
 Prove that the three points $A(1, 3)$, $B(2, 5)$, $C(4, 9)$ are collinear (lie on one straight line).
 
 ::hint
-**What you need:** three points are collinear when the gradients of $AB$ and $AC$ are equal.
+**Key idea.** Three points are collinear when the gradients of $AB$ and $AC$ are equal.
 
-**Steps:**
+**How to start**
 1. Find the gradient of line $AB$.
 2. Find the gradient of line $AC$ and compare.
 
@@ -441,26 +439,24 @@ Prove that the three points $A(1, 3)$, $B(2, 5)$, $C(4, 9)$ are collinear (lie o
 The gradient of $AB$ is $\dfrac{5-3}{2-1}=2$. The gradient of $AC$ is $\dfrac{9-3}{4-1}=\dfrac63=2$. The two gradients are equal and the lines $AB$ and $AC$ both pass through $A$, so they coincide.
 
 So $A$, $B$, $C$ are collinear (all lie on the line $y=2x+1$).
-
-**Answer.** Proved.
 :::
 
 :::exercise Challenge
-Hire plans cost $y_A=30+8x$, $y_B=54+5x$ in thousand VND for $x$ km. Find their intersection and the cheaper plan at 12 km.
-::hint
-Equate the outputs.
-::solution
-At the intersection the plans cost the same, so $30+8x=54+5x$. Subtracting $5x+30$ gives $3x=24$.
+Two hire plans charge $y_A=30+8x$ and $y_B=54+5x$ for a journey of $x$ km. Both prices are in thousands of đồng. Where do the two graphs meet? Which plan costs less for a 12 km trip?
 
-Solving gives $(8,94)$. At 12 km, substitution gives 126 and 114. B saves 12 thousand VND.
+::hint
+At the intersection both plans charge the same amount for the same journey.
+
+::solution
+Set $30+8x=54+5x$. Then $3x=24$, so $x=8$ and both plans cost 94,000 đồng. The graphs meet at $(8,94)$. At 12 km the costs are 126,000 and 114,000 đồng respectively, so plan B saves 12,000 đồng.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [The idea of a function and its graph](lesson:intro-functions-graphs)
 - [Linear functions and their graphs](lesson:linear-functions-graphs)
 - [The gradient of a straight line](lesson:gradient-of-a-line)
 
-Take the [chapter review test](review:g8-linear-equations-functions), then choose a practice level below.
+Ready to try the [chapter review test](review:g8-linear-equations-functions)? You can also choose a level below for more practice.

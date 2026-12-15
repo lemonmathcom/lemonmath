@@ -3,14 +3,12 @@ title: "Congruent triangles"
 slug: congruent-triangles-grade-7
 grade: 7
 chapter: g7-congruent-triangles
-description: "Review Grade 7 maths with 4 worked examples and 10 practice problems with hints and solutions. Congruence reveals symmetry. You can prove two properties at once."
+description: "Explore congruent triangles with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 7."
 ---
 
 ## Getting started
 
-Congruence reveals symmetry. You can prove two properties at once.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+A kite has two pairs of equal adjacent sides. Why does the spar along its centre split the angle at the top into two equal angles?
 
 ## Key ideas
 
@@ -60,16 +58,16 @@ If triangle $ABC$ is isosceles with $AB=AC$, then the base angles are equal: $\a
 A point on the perpendicular bisector of a segment is equidistant from the two ends of the segment.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Angle sum of a triangle
+### Example 1. Using the angle sum to find an unknown
 
 :::example
 Triangle $ABC$ has $\angle A=x^\circ$, $\angle B=(2x-10)^\circ$, $\angle C=(3x+10)^\circ$. Find $x$ and the three angles.
 
-**What you need:** the angles of a triangle add up to $180^\circ$.
+**Key idea.** The angles of a triangle add up to $180^\circ$.
 
-**Steps:**
+**How to start**
 1. Add the three expressions and set the sum equal to $180$.
 2. Solve the equation and substitute back.
 
@@ -85,18 +83,16 @@ Substituting $x=30$, we get $\angle A=30^\circ$, $\angle B=2\cdot30^\circ-10^\ci
 Check: $30+50+100=180$ (correct) and all three angles are positive.
 
 So $x=30$ and the three angles are $\angle A=30^\circ$, $\angle B=50^\circ$, $\angle C=100^\circ$.
-
-**Answer.** $x=30$; $30^\circ$, $50^\circ$, $100^\circ$.
 :::
 
-### Problem 2. Congruent triangles. The first congruence condition (SSS)
+### Example 2. Why the spar of a kite bisects an angle
 
 :::example
-The frame of a kite is a convex quadrilateral $ABCD$ with $AB=AD=40$ cm and $CB=CD=65$ cm. Prove that $\angle ABC=\angle ADC$ and that the spar $AC$ is the bisector of the angle $BAD$.
+The frame of a kite is a convex quadrilateral $ABCD$ with $AB=AD=40$ cm and $CB=CD=65$ cm. Prove that $\angle ABC=\angle ADC$ and that the spar $AC$ bisects $\angle BAD$.
 
-**What you need:** SSS; a bisector splits an angle into two equal angles.
+**Key idea.** SSS; a bisector splits an angle into two equal angles.
 
-**Steps:**
+**How to start**
 1. Choose the two triangles that share the side $AC$.
 2. From the congruent triangles, read off the pair of angles at $B$ and $D$ and the pair of angles at $A$.
 
@@ -113,11 +109,9 @@ Hence $\triangle ABC\equiv\triangle ADC$ (SSS). So $\angle ABC=\angle ADC$ and $
 Since the ray $AC$ lies inside the angle $BAD$ and $\angle BAC=\angle DAC$, $AC$ is the bisector of the angle $BAD$.
 
 So $\angle ABC=\angle ADC$ and $AC$ bisects the angle $BAD$.
-
-**Answer.** Proved.
 :::
 
-### Problem 3. The second and third congruence conditions (SAS and ASA)
+### Example 3. Building congruent triangles around a midpoint
 
 :::example
 In triangle $ABC$, $M$ is the midpoint of $BC$. On the extension of $MA$ beyond $M$, take a point $D$ with $MD=MA$.
@@ -126,9 +120,9 @@ a) Prove that $\triangle MAB\equiv\triangle MDC$.
 
 b) Prove that $AB\parallel CD$.
 
-**What you need:** SAS; vertically opposite angles; equal alternate angles give parallel lines.
+**Key idea.** SAS; vertically opposite angles; equal alternate angles give parallel lines.
 
-**Steps:**
+**How to start**
 1. a) Find two pairs of equal sides and the angle between them.
 2. b) From a), choose the pair of alternate angles for $AB$ and $CD$ cut by $AD$.
 
@@ -149,14 +143,14 @@ So $\triangle MAB\equiv\triangle MDC$ and $AB\parallel CD$.
 **Answer.** a) SAS. b) $AB\parallel CD$.
 :::
 
-### Problem 4. Congruence conditions for right-angled triangles
+### Example 4. Comparing perpendicular distances to the arms of an angle
 
 :::example
 The point $M$ lies inside the angle $xOy$. Draw $MA\perp Ox$ at $A$ and $MB\perp Oy$ at $B$ so that $MA=MB$. Prove that $OA=OB$.
 
-**What you need:** HL.
+**Key idea.** HL.
 
-**Steps:**
+**How to start**
 1. Look at the right-angled triangles $OAM$ and $OBM$.
 2. Which side is the common hypotenuse?
 
@@ -170,29 +164,53 @@ Consider triangle $OAM$, right-angled at $A$, and triangle $OBM$, right-angled a
 Hence $\triangle OAM\equiv\triangle OBM$ (HL). So $OA=OB$ (corresponding sides).
 
 So $OA=OB$.
-
-**Answer.** Proved.
 :::
 
 ## Common mistakes
 
 :::warning
-**Subtracting only one angle properly.** **Incorrect** "$\angle C=180^\circ-65^\circ+48^\circ=163^\circ$". **Why?** We must subtract the sum of both known angles. **Correction** $\angle C=180^\circ-(65^\circ+48^\circ)=67^\circ$.
+**Subtracting only one angle properly.**
+
+**Common slip.** "$\angle C=180^\circ-65^\circ+48^\circ=163^\circ$".
+
+**Why?** We must subtract the sum of both known angles.
+
+**Try this instead.** $\angle C=180^\circ-(65^\circ+48^\circ)=67^\circ$.
 :::
 
 :::warning
-**Writing the vertices in the wrong order.** **Incorrect** we have $AB=MN$ and $BC=NP$, yet we write $\triangle ABC\equiv\triangle NMP$. **Why?** That says $A$ corresponds to $N$, but $A$ corresponds to $M$. **Correction** $\triangle ABC\equiv\triangle MNP$.
+**Writing the vertices in the wrong order.**
+
+**Common slip.** We have $AB=MN$ and $BC=NP$, yet we write $\triangle ABC\equiv\triangle NMP$.
+
+**Why?** That says $A$ corresponds to $N$, but $A$ corresponds to $M$.
+
+**Try this instead.** $\triangle ABC\equiv\triangle MNP$.
 :::
 
 :::warning
-**The angle is not the included angle.** **Incorrect** "$AB=DE$, $AC=DF$ and $\angle B=\angle E$, so the triangles are congruent (SAS)". **Why?** The angle $B$ is not between $AB$ and $AC$. For example, draw $\angle xBy=30^\circ$ and take $A$ on $Bx$ with $BA=5$ cm; the circle with centre $A$ and radius $3$ cm meets the ray $By$ at two different points $C$, giving two non-congruent triangles that all have $AB=5$ cm, $AC=3$ cm and $\angle B=30^\circ$. **Correction** The angle must be between the two sides.
+**The angle is not the included angle.**
+
+**Common slip.** "$AB=DE$, $AC=DF$ and $\angle B=\angle E$, so the triangles are congruent (SAS)".
+
+**Why?** The angle $B$ is not between $AB$ and $AC$. For example, draw $\angle xBy=30^\circ$ and take $A$ on $Bx$ with $BA=5$ cm; the circle with centre $A$ and radius $3$ cm meets the ray $By$ at two different points $C$, giving two non-congruent triangles that all have $AB=5$ cm, $AC=3$ cm and $\angle B=30^\circ$.
+
+**Try this instead.** The angle must be between the two sides.
 :::
 
 :::warning
-**Forgetting to say the triangles are right-angled.** **Incorrect** "In $\triangle OAM$ and $\triangle OBM$, $OM$ is common and $MA=MB$, so they are congruent." **Why?** Two equal sides are not enough on their own; we need the right angle to use HL. **Correction** Write "triangle $OAM$ right-angled at $A$ and triangle $OBM$ right-angled at $B$", and only then list the equal sides.
+**Forgetting to say the triangles are right-angled.**
+
+**Common slip.** "In $\triangle OAM$ and $\triangle OBM$, $OM$ is common and $MA=MB$, so they are congruent."
+
+**Why?** Two equal sides are not enough on their own; we need the right angle to use HL.
+
+**Try this instead.** Write "triangle $OAM$ right-angled at $A$ and triangle $OBM$ right-angled at $B$", and only then list the equal sides.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Read the vertices of the two triangles in matching order. If you’re using SAS, check that the angle lies between the two sides you’ve matched.
 
 ### Recall
 
@@ -204,9 +222,9 @@ a) Prove that $\triangle ABC\equiv\triangle MNP$.
 b) Given that $BC=10$ cm, find $NP$.
 
 ::hint
-**What you need:** two equal legs make two right-angled triangles congruent; corresponding hypotenuses are equal.
+**Key idea.** Two equal legs make two right-angled triangles congruent; corresponding hypotenuses are equal.
 
-**Steps:**
+**How to start**
 1. Identify the two legs of each triangle.
 2. Which side of triangle $ABC$ corresponds to $NP$?
 
@@ -222,8 +240,6 @@ Hence $\triangle ABC\equiv\triangle MNP$ (LL).
 b) So $NP=BC=10$ cm (corresponding hypotenuses).
 
 So $\triangle ABC\equiv\triangle MNP$ and $NP=10$ cm.
-
-**Answer.** $NP=10$ cm.
 :::
 
 :::exercise Recall
@@ -232,9 +248,9 @@ a) Triangle $ABC$ is isosceles with apex $A$ and $\angle A=70^\circ$. Find $\ang
 b) Triangle $DEF$ is isosceles with apex $D$ and $\angle E=50^\circ$. Find $\angle D$.
 
 ::hint
-**What you need:** the base angles of an isosceles triangle are equal; the angles of a triangle add up to $180^\circ$.
+**Key idea.** The base angles of an isosceles triangle are equal; the angles of a triangle add up to $180^\circ$.
 
-**Steps:**
+**How to start**
 1. a) The base angles are $\angle B$ and $\angle C$; find their sum.
 2. b) Which angle is equal to the base angle $\angle E$?
 
@@ -244,8 +260,6 @@ a) Since triangle $ABC$ is isosceles with apex $A$, $\angle B=\angle C$. We have
 b) Since triangle $DEF$ is isosceles with apex $D$, $\angle F=\angle E=50^\circ$. So $\angle D=180^\circ-50^\circ-50^\circ=80^\circ$.
 
 So $\angle B=55^\circ$ and $\angle D=80^\circ$.
-
-**Answer.** a) $55^\circ$. b) $80^\circ$.
 :::
 
 ### Understanding
@@ -254,9 +268,9 @@ So $\angle B=55^\circ$ and $\angle D=80^\circ$.
 Given $\triangle ABC\equiv\triangle DEF$ with $AB=4$ cm, $\angle A=50^\circ$ and $\angle B=70^\circ$, find $DE$ and $\angle F$.
 
 ::hint
-**What you need:** the vertices $A$, $B$, $C$ correspond to $D$, $E$, $F$; the angles of a triangle add up to $180^\circ$.
+**Key idea.** The vertices $A$, $B$, $C$ correspond to $D$, $E$, $F$; the angles of a triangle add up to $180^\circ$.
 
-**Steps:**
+**How to start**
 1. The side $DE$ corresponds to the side $AB$.
 2. The angle $F$ corresponds to the angle $C$; find $\angle C$ in triangle $ABC$.
 
@@ -270,8 +284,6 @@ In triangle $ABC$ we have $\angle C=180^\circ-\angle A-\angle B=180^\circ-50^\ci
 Since $\angle F=\angle C$ (corresponding angles), $\angle F=60^\circ$.
 
 So $DE=4$ cm and $\angle F=60^\circ$.
-
-**Answer.** $DE=4$ cm; $\angle F=60^\circ$.
 :::
 
 :::exercise Understanding
@@ -284,9 +296,9 @@ b) $\angle A=\angle M$.
 c) $AC=MP$.
 
 ::hint
-**What you need:** SSS, SAS; the angle between $AB$ and $BC$ is $\angle B$.
+**Key idea.** SSS, SAS; the angle between $AB$ and $BC$ is $\angle B$.
 
-**Steps:**
+**How to start**
 1. Find the angle that lies between $AB$ and $BC$.
 2. For each condition, check whether the three parts of one of the conditions are all there.
 
@@ -312,9 +324,9 @@ b) $\angle A=100^\circ$, $\angle B=35^\circ$. Find $\angle C$.
 c) $\angle A=\angle B=65^\circ$. Find $\angle C$.
 
 ::hint
-**What you need:** the angles of a triangle add up to $180^\circ$.
+**Key idea.** The angles of a triangle add up to $180^\circ$.
 
-**Steps:**
+**How to start**
 1. Add the two given angles.
 2. Subtract that sum from $180^\circ$.
 
@@ -329,8 +341,6 @@ b) Substituting $\angle A=100^\circ$, $\angle B=35^\circ$, we get $\angle C=180^
 c) Substituting $\angle A=\angle B=65^\circ$, we get $\angle C=180^\circ-(65^\circ+65^\circ)=180^\circ-130^\circ=50^\circ$.
 
 So $\angle C=70^\circ$ in a), $\angle C=45^\circ$ in b), $\angle C=50^\circ$ in c).
-
-**Answer.** a) $70^\circ$; b) $45^\circ$; c) $50^\circ$.
 :::
 
 ### Application
@@ -343,9 +353,9 @@ a) Prove that $\triangle ABC\equiv\triangle DEF$.
 b) Find $\angle D$.
 
 ::hint
-**What you need:** ASA; the angles of a triangle add up to $180^\circ$.
+**Key idea.** ASA; the angles of a triangle add up to $180^\circ$.
 
-**Steps:**
+**How to start**
 1. Does the side $BC$ lie between the angles $B$ and $C$?
 2. The angle $D$ corresponds to the angle $A$; find $\angle A$.
 
@@ -361,8 +371,6 @@ Hence $\triangle ABC\equiv\triangle DEF$ (ASA).
 b) In triangle $ABC$ we have $\angle A=180^\circ-60^\circ-80^\circ=40^\circ$ (angle sum). Since $\angle D=\angle A$ (corresponding angles), $\angle D=40^\circ$.
 
 So $\angle D=40^\circ$.
-
-**Answer.** $\angle D=40^\circ$.
 :::
 
 :::exercise Application
@@ -375,9 +383,9 @@ Hà copies an angle $xOy$ with compasses as follows:
 Prove that $\angle A'O'B'=\angle AOB$.
 
 ::hint
-**What you need:** SSS; segments that are radii of the same arc are equal.
+**Key idea.** SSS; segments that are radii of the same arc are equal.
 
-**Steps:**
+**How to start**
 1. Consider triangles $OAB$ and $O'A'B'$.
 2. Find three pairs of equal sides, each pair being the radius of an arc.
 
@@ -391,17 +399,15 @@ Consider triangles $OAB$ and $O'A'B'$. We have:
 Hence $\triangle OAB\equiv\triangle O'A'B'$ (SSS). So $\angle AOB=\angle A'O'B'$ (corresponding angles).
 
 So $\angle A'O'B'=\angle AOB$.
-
-**Answer.** Proved.
 :::
 
 :::exercise Application
 A flagpole $OC$ stands vertically on level ground. Two ropes $CA$ and $CB$ run from the top $C$ to points $A$ and $B$ on the ground with $OA=OB=4$ m. Prove that the two ropes have the same length. Given that $CA=9.8$ m, find $CB$.
 
 ::hint
-**What you need:** SAS; the pole is vertical, so $OC$ is perpendicular to the ground.
+**Key idea.** SAS; the pole is vertical, so $OC$ is perpendicular to the ground.
 
-**Steps:**
+**How to start**
 1. Consider triangles $COA$ and $COB$.
 2. Which angle lies between $OC$ and $OA$, and between $OC$ and $OB$?
 
@@ -415,8 +421,6 @@ Consider triangles $COA$ and $COB$. We have:
 Hence $\triangle COA\equiv\triangle COB$ (SAS). So $CA=CB$, and since $CA=9.8$ m, $CB=9.8$ m.
 
 So the ropes have the same length and $CB=9.8$ m.
-
-**Answer.** $CB=9.8$ m.
 :::
 
 ### Challenge
@@ -425,9 +429,9 @@ So the ropes have the same length and $CB=9.8$ m.
 Triangle $ABC$ has an exterior angle of $130^\circ$ at the vertex $B$ and $\angle A=45^\circ$. Find $\angle C$.
 
 ::hint
-**What you need:** the exterior angle at $B$ equals the sum of the two interior angles not next to it, which are $\angle A$ and $\angle C$.
+**Key idea.** The exterior angle at $B$ equals the sum of the two interior angles not next to it, which are $\angle A$ and $\angle C$.
 
-**Steps:**
+**How to start**
 1. Write the exterior angle as $\angle A+\angle C$.
 2. Solve for $\angle C$.
 
@@ -437,21 +441,21 @@ By the exterior angle property of a triangle, the exterior angle at $B$ equals t
 Substituting the values, $45^\circ+\angle C=130^\circ$, so $\angle C=130^\circ-45^\circ=85^\circ$.
 
 So $\angle C=85^\circ$.
-
-**Answer.** $85^\circ$.
 :::
 
 :::exercise Challenge
-In triangle $ABC$, $AB=AC$ and $D$ is the midpoint of $BC$. Prove $AD$ bisects angle $A$ and is perpendicular to $BC$.
+In triangle $ABC$, $AB=AC$ and $D$ is the midpoint of $BC$. Prove that $AD$ bisects angle $A$ and meets $BC$ at a right angle.
+
 ::hint
-Use SSS.
+Compare triangles $ABD$ and $ACD$. Which side belongs to both?
+
 ::solution
-Triangles $ABD$ and $ACD$ are congruent by SSS. Corresponding angles give the bisector and equal supplementary angles at $D$, each $90^\circ$. Check their sum.
+We know $AB=AC$, $BD=CD$ and $AD$ is common to both triangles. By SSS the triangles are congruent, so $\angle BAD=\angle DAC$ and $\angle ADB=\angle ADC$. The first pair shows that $AD$ bisects angle $A$. The second pair are equal angles on a straight line, so each is $90^\circ$ and $AD\perp BC$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Angle sum of a triangle](lesson:triangle-angle-sum)
 - [Congruent triangles. The first congruence condition (SSS)](lesson:congruent-triangles-sss)
@@ -459,4 +463,4 @@ Choose the lesson that covers the step you want to revisit. This guide adapts an
 - [Congruence conditions for right-angled triangles](lesson:right-triangle-congruence)
 - [Isosceles triangles. The perpendicular bisector of a line segment](lesson:isosceles-perpendicular-bisector)
 
-Take the [chapter review test](review:g7-congruent-triangles), then choose a practice level below.
+Ready to try the [chapter review test](review:g7-congruent-triangles)? You can also choose a level below for more practice.

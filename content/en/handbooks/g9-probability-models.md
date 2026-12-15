@@ -3,14 +3,12 @@ title: "Probability in simple probability models"
 slug: probability-in-simple-probability-models-grade-9
 grade: 9
 chapter: g9-probability-models
-description: "Review Grade 9 maths with 4 worked examples and 10 practice problems with hints and solutions. How do two conditions affect counting? Group outcomes."
+description: "Explore probability in simple probability models with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 9."
 ---
 
 ## Getting started
 
-How do two conditions affect counting? Group outcomes.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+Roll two fair dice and multiply the scores. Can you get a perfect square even when the two dice show different numbers?
 
 ## Key ideas
 
@@ -30,16 +28,16 @@ $$P(A)=\frac{k}{n},$$
 where $n$ is the number of elements of the sample space and $k$ is the number of outcomes favourable to $A$.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Random experiments and sample spaces
+### Example 1. Listing possible lunches
 
 :::example
 Suppose the school canteen offers three main dishes: chicken rice (C), noodles (B) and sticky rice (X), and two drinks: milk (S) and orange juice (O). Minh chooses a main dish and a drink at random. Use a table to describe the sample space.
 
-**What you need:** a table with the main dishes as rows and the drinks as columns.
+**Key idea.** a table with the main dishes as rows and the drinks as columns.
 
-**Steps:**
+**How to start**
 1. Draw a table with $3$ rows and $2$ columns.
 2. Each cell is a pair (main dish, drink).
 
@@ -50,18 +48,16 @@ The table has $3$ rows C, B, X and $2$ columns S, O, and each cell is one outcom
 $$\Omega=\{(C, S),\ (C, O),\ (B, S),\ (B, O),\ (X, S),\ (X, O)\}.$$
 
 So the sample space has $3\cdot2=6$ elements.
-
-**Answer.** $6$ elements.
 :::
 
-### Problem 2. Probability of events in an experiment
+### Example 2. Rolling a total of at least ten
 
 :::example
 Roll two fair dice. Find the probability of the event "The total score is at least $10$".
 
-**What you need:** $n=36$; the total can be $10$, $11$ or $12$.
+**Key idea.** $n=36$; the total can be $10$, $11$ or $12$.
 
-**Steps:**
+**How to start**
 1. List the pairs with totals $10$, $11$, $12$.
 2. Work out $\dfrac{k}{36}$.
 
@@ -79,11 +75,9 @@ There are $6$ outcomes favourable to $A$. Hence
 $$P(A)=\frac{6}{36}=\frac16.$$
 
 So the probability that the total score is not less than $10$ is $\dfrac16$.
-
-**Answer.** $\dfrac16$.
 :::
 
-### Problem 3. Describing the sample space
+### Example 3. Describing and counting possible outcomes
 
 :::example
 Describe the sample space of each experiment and state how many elements it has.
@@ -103,7 +97,7 @@ b) We have $\Omega=\{B, R, Y\}$, with $3$ elements.
 c) We have $\Omega=\{H, T\}$, with $2$ elements.
 :::
 
-### Problem 4. Listing favourable outcomes
+### Example 4. Comparing events in a two-coin experiment
 
 :::example
 Toss two coins. Consider the events $A$: "The two coins land the same way up" and $B$: "At least one coin shows heads". List the outcomes favourable to $A$ and to $B$.
@@ -126,7 +120,13 @@ So $A$ has $2$ and $B$ has $3$ favourable outcomes.
 :::
 
 :::warning
-**Using a sample space whose outcomes are not equally likely.** **Incorrect** when tossing two coins, $P(\text{1 head})=\dfrac13$. **Why?** The "number of heads" results are not equally likely. **Correction** $\dfrac24=\dfrac12$.
+**Using a sample space whose outcomes are not equally likely.**
+
+**Common slip.** When tossing two coins, $P(\text{1 head})=\dfrac13$.
+
+**Why?** The "number of heads" results are not equally likely.
+
+**Try this instead.** $\dfrac24=\dfrac12$.
 :::
 
 :::warning
@@ -139,19 +139,21 @@ So $A$ has $2$ and $B$ has $3$ favourable outcomes.
 
 ## Practice at four levels
 
+**Check your thinking.** Imagine one die is red and the other blue. Would swapping the scores change the result you record? Use your answer to decide how to count.
+
 ### Recall
 
 :::exercise Recall
-Roll a fair dice. Find the probabilities of the events:
+Roll a fair die. Find the probabilities of the following events:
 
 a) $A$: "The score is divisible by $3$".
 
 b) $B$: "The score is a prime number".
 
 ::hint
-**What you need:** $P(A)=\dfrac kn$ with $n=6$.
+**Key idea.** $P(A)=\dfrac kn$ with $n=6$.
 
-**Steps:**
+**How to start**
 1. List the favourable outcomes.
 2. Divide by $6$.
 
@@ -165,8 +167,6 @@ b) The outcomes favourable to the event $B$ are the prime numbers: $2$, $3$ and 
 $$P(B)=\frac36=\frac12.$$
 
 So $P(A)=\dfrac13$ and $P(B)=\dfrac12$.
-
-**Answer.** a) $\dfrac13$; b) $\dfrac12$.
 :::
 
 :::exercise Recall
@@ -177,9 +177,9 @@ a) Take a pen at random from a box containing four pens: red, blue, black and pu
 b) A family has two children; record the sex of the first child and then of the second (B for boy, G for girl).
 
 ::hint
-**What you need:** the sample space is the set of all possible outcomes; with two steps, each outcome is an ordered pair.
+**Key idea.** The sample space is the set of all possible outcomes; with two steps, each outcome is an ordered pair.
 
-**Steps:**
+**How to start**
 1. List the pen colours.
 2. Draw a tree diagram for the two children.
 
@@ -207,9 +207,9 @@ So the two sample spaces are $\{\text{red}, \text{blue}, \text{black}, \text{pur
 Toss two fair coins. Find the probability of the event "At least one coin shows heads".
 
 ::hint
-**What you need:** $\Omega$ has $4$ equally likely outcomes.
+**Key idea.** $\Omega$ has $4$ equally likely outcomes.
 
-**Steps:**
+**How to start**
 1. List the outcomes with a head.
 2. Work out $\dfrac k4$.
 
@@ -223,17 +223,15 @@ Let $A$ be the event "At least one coin shows heads". The outcomes favourable to
 Hence $P(A)=\dfrac34$.
 
 So the probability that at least one coin shows heads is $\dfrac34$.
-
-**Answer.** $\dfrac34$.
 :::
 
 :::exercise Understanding
 Toss a coin and then roll a die. Describe the sample space and state its number of elements.
 
 ::hint
-**What you need:** use a table or a tree diagram; the number of elements is $2\cdot6$.
+**Key idea.** Use a table or a tree diagram; the number of elements is $2\cdot6$.
 
-**Steps:**
+**How to start**
 1. Each outcome has the form (side of the coin, score).
 2. List the outcomes with $T$, then with $H$.
 
@@ -246,17 +244,15 @@ $$\Omega=\{(H, 1), (H, 2), \ldots, (H, 6), (T, 1), (T, 2), \ldots, (T, 6)\}.$$
 The coin has $2$ outcomes, and for each of them the die has $6$ outcomes. By the multiplication rule, the number of elements of $\Omega$ is $2\cdot6=12$.
 
 So the sample space has $12$ elements.
-
-**Answer.** $12$ elements.
 :::
 
 :::exercise Understanding
 From three cards showing the digits $1$, $2$, $3$, two cards are drawn at random one after the other (without replacement) and placed in the order drawn to make a two-digit number. List the sample space.
 
 ::hint
-**What you need:** without replacement, the two digits are different; the order drawn decides the number.
+**Key idea.** Without replacement, the two digits are different; the order drawn decides the number.
 
-**Steps:**
+**How to start**
 1. The first card has $3$ possibilities, the second $2$.
 2. Write down the numbers formed.
 
@@ -273,8 +269,6 @@ $$\Omega=\{12, 13, 21, 23, 31, 32\},$$
 with $3\cdot2=6$ elements.
 
 So the sample space is $\{12, 13, 21, 23, 31, 32\}$.
-
-**Answer.** $\{12, 13, 21, 23, 31, 32\}$.
 :::
 
 ### Application
@@ -283,9 +277,9 @@ So the sample space is $\{12, 13, 21, 23, 31, 32\}$.
 The teacher chooses two of the four students An (A), Binh (B), Chi (C) and Dung (D) at the same time, at random, to tidy the classroom. Describe the sample space.
 
 ::hint
-**What you need:** choosing at the same time means there is no order: $\{A, B\}$ and $\{B, A\}$ are the same.
+**Key idea.** Choosing at the same time means there is no order: $\{A, B\}$ and $\{B, A\}$ are the same.
 
-**Steps:**
+**How to start**
 1. Pair A with each student after A, then B with each student after B, …
 2. Count the pairs.
 
@@ -302,8 +296,6 @@ Hence
 $$\Omega=\{AB, AC, AD, BC, BD, CD\}.$$
 
 So the sample space has $6$ elements.
-
-**Answer.** $6$ elements.
 :::
 
 :::exercise Application
@@ -316,9 +308,9 @@ b) List the outcomes in which the two numbers add up to $5$.
 c) If the cards are drawn with replacement, how many elements does the sample space have?
 
 ::hint
-**What you need:** a tree diagram or a table; without replacement, the two cards are different.
+**Key idea.** a tree diagram or a table; without replacement, the two cards are different.
 
-**Steps:**
+**How to start**
 1. Each first card is followed by $3$ possible second cards.
 2. Find the pairs with total $5$, remembering the order.
 3. With replacement, each step has $4$ possibilities.
@@ -345,9 +337,9 @@ So a) the sample space has $12$ elements; b) there are $4$ outcomes with sum $5$
 Roll two dice. How many outcomes in the sample space have scores that differ by at least $3$?
 
 ::hint
-**What you need:** use the $6\times6$ table; count by each difference.
+**Key idea.** Use the $6\times6$ table; count by each difference.
 
-**Steps:**
+**How to start**
 1. Count the pairs $(i, j)$ with $i-j$ equal to $3$, $4$, $5$.
 2. Double, since $j$ can be greater than $i$.
 
@@ -355,8 +347,6 @@ Roll two dice. How many outcomes in the sample space have scores that differ by 
 The pairs with $i-j=3$ are $(4, 1)$, $(5, 2)$, $(6, 3)$; with $i-j=4$: $(5, 1)$, $(6, 2)$; with $i-j=5$: $(6, 1)$. That gives $3+2+1=6$ pairs with $i>j$, and $6$ symmetric pairs with $j>i$.
 
 So there are $12$ outcomes.
-
-**Answer.** $12$.
 :::
 
 ### Challenge
@@ -365,9 +355,9 @@ So there are $12$ outcomes.
 Roll two fair dice. Find the probability that the product of the two scores is a perfect square.
 
 ::hint
-**What you need:** the possible perfect squares are $1, 4, 9, 16, 25, 36$.
+**Key idea.** The possible perfect squares are $1, 4, 9, 16, 25, 36$.
 
-**Steps:**
+**How to start**
 1. If the two numbers are equal, the product is always a square.
 2. Look for pairs of different numbers whose product is $4$, $9$, $16$, ….
 
@@ -380,18 +370,20 @@ So the required probability is $\dfrac29$.
 :::
 
 :::exercise Challenge
-Choose a pair uniformly from cards numbered 1–6. Find the probability of a sum divisible by 3 and an even product.
+Draw two cards at random without replacement from a pack numbered 1 to 6. What is the probability that their sum is divisible by 3 and their product is even?
+
 ::hint
-Group by remainder modulo 3.
+List the pairs whose sum is divisible by 3. Which ones have at least one even number?
+
 ::solution
-There are $6\cdot5/2=15$ equally likely pairs. Valid sums: $(3,6),(1,2),(1,5),(2,4),(4,5)$. Exclude $(1,5)$ for its odd product; $P=4/15$. Check the other four contain an even number.
+There are $6\cdot5/2=15$ equally likely pairs. The pairs with the required sum are $(3,6),(1,2),(1,5),(2,4),(4,5)$. Only $(1,5)$ has an odd product, so the probability is $4/15$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Random experiments and sample spaces](lesson:random-experiments-sample-space)
 - [Probability of events in an experiment](lesson:event-probability-experiments)
 
-Take the [chapter review test](review:g9-probability-models), then choose a practice level below.
+Ready to try the [chapter review test](review:g9-probability-models)? You can also choose a level below for more practice.

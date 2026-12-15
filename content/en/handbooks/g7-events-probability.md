@@ -3,12 +3,12 @@ title: "Events and probability (Grade 7)"
 slug: events-and-probability-grade-7
 grade: 7
 chapter: g7-events-probability
-description: "Review Grade 7 maths with 4 worked examples and 10 practice problems with hints and solutions. Simple games hide surprising patterns. Can you design a fair game?"
+description: "Explore events and probability (Grade 7) with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 7."
 ---
 
 ## Getting started
 
-Simple games hide surprising patterns. Can you design a fair game?
+Box A has three red marbles and seven blue ones. Box B has two red marbles and three blue ones. If you want to draw a red marble, which box would you choose?
 
 ## Key ideas
 
@@ -30,9 +30,9 @@ $$P(A)=\frac{k}{n}.$$
 Always $0\le P(A)\le1$. A certain event has probability $1$ and an impossible event has probability $0$.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Introducing events
+### Example 1. Which colours could you draw?
 
 :::example
 A bag has $4$ red balls, $3$ blue balls, $2$ yellow balls and $1$ white ball, all the same size. One ball is taken at random.
@@ -43,9 +43,9 @@ b) Find the probability of taking a ball that is not blue.
 
 c) Which colour is the most likely to be taken?
 
-**What you need:** the number of possible outcomes is the total number of balls; "not blue" includes the red, yellow and white balls.
+**Key idea.** The number of possible outcomes is the total number of balls; "not blue" includes the red, yellow and white balls.
 
-**Steps:**
+**How to start**
 1. Work out the total number of balls.
 2. In b), add the red, yellow and white balls, or subtract the blue balls from the total.
 3. In c), compare the number of balls of each colour.
@@ -62,18 +62,16 @@ b) The number of balls that are not blue is $10-3=7$. Hence the probability of t
 c) The numbers of balls of each colour are: red $4$, blue $3$, yellow $2$, white $1$. Red has the most balls, so the probability of taking a red ball is the greatest.
 
 So the probability of a red ball is $\dfrac25$, the probability of a ball that is not blue is $\dfrac{7}{10}$, and red is the most likely colour to be taken.
-
-**Answer.** a) $\dfrac25$; b) $\dfrac{7}{10}$; c) red.
 :::
 
-### Problem 2. Introducing the probability of an event
+### Example 2. Which box gives better odds of drawing red?
 
 :::example
 Box $A$ has $3$ red and $7$ blue marbles. Box $B$ has $2$ red and $3$ blue marbles. One marble is taken at random from each box. From which box are you more likely to get a red marble? Why?
 
-**What you need:** find the probability of a red marble from each box, then compare the two fractions.
+**Key idea.** Find the probability of a red marble from each box, then compare the two fractions.
 
-**Steps:**
+**How to start**
 1. Find the total number of marbles in each box.
 2. Find the two probabilities, then give them a common denominator to compare.
 
@@ -90,14 +88,12 @@ $$P_B=\frac25=\frac{4}{10}.$$
 The two fractions now have the same denominator $10$ and $3<4$, so $\dfrac{3}{10}<\dfrac{4}{10}$, that is $P_A<P_B$.
 
 So you are more likely to get a red marble from box $B$, because $\dfrac25>\dfrac{3}{10}$.
-
-**Answer.** Box $B$, because $\dfrac25>\dfrac{3}{10}$.
 :::
 
-### Problem 3. Classifying events
+### Example 3. What can happen on a single roll?
 
 :::example
-A fair dice with $6$ faces is rolled. Is each event below certain, impossible or random?
+A fair six-sided die is rolled. Is each event below certain, impossible or random?
 
 a) The number of dots is less than $7$.
 
@@ -122,7 +118,7 @@ d) The event happens for $5$ or $6$ and does not happen for $1$, $2$, $3$, $4$: 
 So a) certain; b) impossible; c) and d) random.
 :::
 
-### Problem 4. Marbles in a box
+### Example 4. Counting favourable outcomes in a box of marbles
 
 :::example
 A box holds $12$ marbles of the same size: $5$ red, $4$ blue and $3$ yellow. One marble is taken at random. Find the probability of the event $A$: "A red marble is taken" and of the event $B$: "A blue marble is taken".
@@ -141,7 +137,13 @@ For $B$ we simplify by dividing the numerator and the denominator by $4$. So the
 ## Common mistakes
 
 :::warning
-**Seeing two possibilities and saying the probability is $\dfrac12$.** **Incorrect** a spinner gives "prize" or "no prize", so the probability of a prize is $\dfrac12$. **Why?** The two cases are not equally likely, as one takes $7$ sections and the other $5$. **Correction** Count the equally likely outcomes ($12$ sections) and use $\dfrac{7}{12}$.
+**Seeing two possibilities and saying the probability is $\dfrac12$.**
+
+**Common slip.** a spinner gives "prize" or "no prize", so the probability of a prize is $\dfrac12$.
+
+**Why?** The two cases are not equally likely, as one takes $7$ sections and the other $5$.
+
+**Try this instead.** Count the equally likely outcomes ($12$ sections) and use $\dfrac{7}{12}$.
 :::
 
 :::warning
@@ -149,10 +151,18 @@ For $B$ we simplify by dividing the numerator and the denominator by $4$. So the
 :::
 
 :::warning
-**Thinking the experiment "remembers" the last result.** **Incorrect** the coin has just shown heads $5$ times in a row, so tails is certain next. **Why?** Each toss is independent and the coin has no memory. **Correction** Each time there are $2$ equally likely outcomes, so the probability of tails is still $\dfrac12$.
+**Thinking the experiment "remembers" the last result.**
+
+**Common slip.** The coin has just shown heads $5$ times in a row, so tails is certain next.
+
+**Why?** Each toss is independent and the coin has no memory.
+
+**Try this instead.** Each time there are $2$ equally likely outcomes, so the probability of tails is still $\dfrac12$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** List the possible outcomes without counting any twice. If your list covers every possibility, the probabilities should add up to one.
 
 ### Recall
 
@@ -164,9 +174,9 @@ a) List the possible outcomes.
 b) Let $A$ be the event "The score is odd". List the outcomes favourable to $A$ and find $P(A)$.
 
 ::hint
-**What you need:** $P(A)=\dfrac{k}{n}$, where $n$ is the number of possible outcomes and $k$ is the number of favourable outcomes.
+**Key idea.** $P(A)=\dfrac{k}{n}$, where $n$ is the number of possible outcomes and $k$ is the number of favourable outcomes.
 
-**Steps:**
+**How to start**
 1. Write the scores from $1$ to $6$.
 2. Pick out the odd numbers and form the ratio.
 
@@ -181,8 +191,6 @@ Using the formula $P(A)=\dfrac kn$, we have
 $$P(A)=\frac36=\frac12.$$
 
 So there are $6$ possible outcomes and $P(A)=\dfrac12$.
-
-**Answer.** a) $6$ outcomes; b) $P(A)=\dfrac12$.
 :::
 
 :::exercise Recall
@@ -192,16 +200,16 @@ a) A card is drawn from a box that holds only blue cards: the card is blue.
 
 b) A coin is tossed: it shows heads.
 
-c) A fair dice is rolled: the number of dots is $0$.
+c) A fair die is rolled: the number of dots is $0$.
 
 d) A bag has $5$ red balls and $3$ blue balls, and one ball is taken: it is yellow.
 
 e) From the same bag, one ball is taken: it is red or blue.
 
 ::hint
-**What you need:** certain means it always happens; impossible means it never happens; anything else is random.
+**Key idea.** Certain means it always happens; impossible means it never happens; anything else is random.
 
-**Steps:**
+**How to start**
 1. In a), are there cards of any other colour in the box?
 2. In c), does a die have a face with $0$ dots?
 3. In d) and e), which colours of ball are in the bag?
@@ -211,9 +219,9 @@ We check each event: it is certain if it happens for every outcome, impossible i
 
 a) The box has only blue cards, so every card drawn is blue. The event always happens: certain.
 
-b) The coin may show heads or tails and we cannot know the result in advance. The event may or may not happen: random.
+b) The coin may land on heads or tails, and we cannot predict the outcome in advance. The event may or may not happen: random.
 
-c) A dice has faces with $1$ to $6$ dots only, and no face with $0$ dots. The event never happens: impossible.
+c) A die has faces with $1$ to $6$ dots only, and no face with $0$ dots. The event never happens: impossible.
 
 d) The bag has only red and blue balls and no yellow ball, so a yellow ball cannot be taken: impossible.
 
@@ -227,7 +235,7 @@ So a) certain; b) random; c) impossible; d) impossible; e) certain.
 ### Understanding
 
 :::exercise Understanding
-A fair dice is rolled. List the favourable outcomes and find the probability of each event:
+A fair die is rolled. List the favourable outcomes and find the probability of each event:
 
 a) $A$: "the number of dots is a prime number".
 
@@ -236,15 +244,15 @@ b) $B$: "the number of dots is greater than $2$ and less than $6$".
 c) $C$: "the number of dots is a multiple of $7$".
 
 ::hint
-**What you need:** $P=\dfrac{k}{6}$, where $k$ is the number of favourable outcomes among the six outcomes $1$ to $6$.
+**Key idea.** $P=\dfrac{k}{6}$, where $k$ is the number of favourable outcomes among the six outcomes $1$ to $6$.
 
-**Steps:**
+**How to start**
 1. In a), remember that $1$ is not a prime number.
 2. In b), the numbers greater than $2$ and less than $6$ are $3$, $4$, $5$.
 3. In c), is any number from $1$ to $6$ a multiple of $7$?
 
 ::solution
-Rolling a fair dice gives $6$ equally likely outcomes: $1$, $2$, $3$, $4$, $5$, $6$.
+Rolling a fair die gives $6$ equally likely outcomes: $1$, $2$, $3$, $4$, $5$, $6$.
 
 The probability of an event is the number of favourable outcomes divided by the total number of possible outcomes.
 
@@ -261,17 +269,15 @@ c) No number from $1$ to $6$ is a multiple of $7$, so there is no favourable out
 Hence $P(C)=\dfrac06=0$.
 
 So $P(A)=\dfrac12$; $P(B)=\dfrac12$; $P(C)=0$.
-
-**Answer.** a) $\dfrac12$; b) $\dfrac12$; c) $0$.
 :::
 
 :::exercise Understanding
 A box has $12$ identical cards numbered $1$ to $12$. One card is drawn at random. Find the probabilities of the events: "the card is a multiple of $3$", "the card is a prime number", "the card is greater than $12$". Which is more likely: a multiple of $3$ or a prime?
 
 ::hint
-**What you need:** there are $12$ equally likely outcomes; compare two fractions with denominator $12$.
+**Key idea.** There are $12$ equally likely outcomes; compare two fractions with denominator $12$.
 
-**Steps:**
+**How to start**
 1. List the multiples of $3$: start at $3$ and add $3$ each time.
 2. List the primes from $1$ to $12$ (not including $1$).
 3. Compare the two numbers of favourable outcomes.
@@ -289,8 +295,6 @@ The event "the card is greater than $12$": every card shows a number not exceedi
 Comparing the first two events: $\dfrac{4}{12}<\dfrac{5}{12}$, that is $\dfrac13<\dfrac{5}{12}$.
 
 So the three probabilities are $\dfrac13$, $\dfrac{5}{12}$ and $0$, and the event "a prime number" is more likely than "a multiple of $3$".
-
-**Answer.** $\dfrac13$; $\dfrac{5}{12}$; $0$; "a prime number" is more likely.
 :::
 
 :::exercise Understanding
@@ -303,9 +307,9 @@ b) an even number;
 c) a one-digit number.
 
 ::hint
-**What you need:** $n=20$; count the numbers that meet each condition to find $k$.
+**Key idea.** $n=20$; count the numbers that meet each condition to find $k$.
 
-**Steps:**
+**How to start**
 1. List the numbers that meet each condition.
 2. Form the ratio $\dfrac{k}{20}$ and simplify.
 
@@ -328,8 +332,6 @@ Hence
 $$P=\frac{9}{20}.$$
 
 So the probabilities that the card shows a number less than $6$, an even number, a one-digit number are $\dfrac14$, $\dfrac12$, $\dfrac{9}{20}$ respectively.
-
-**Answer.** a) $\dfrac14$; b) $\dfrac12$; c) $\dfrac{9}{20}$.
 :::
 
 ### Application
@@ -342,9 +344,9 @@ a) Mai: "A box has $5$ red marbles and $1$ blue marble. There are only two colou
 b) Binh: "Roll a die; let $M$ be the event that the score is divisible by $2$. The favourable outcomes are $2, 4, 6$, so $P(M)=\dfrac33=1$."
 
 ::hint
-**What you need:** $P=\dfrac{k}{n}$; $n$ is the total number of possible outcomes, and the outcomes must be equally likely.
+**Key idea.** $P=\dfrac{k}{n}$; $n$ is the total number of possible outcomes, and the outcomes must be equally likely.
 
-**Steps:**
+**How to start**
 1. In each part, check whether $n$ has been counted correctly.
 2. Work it out again.
 
@@ -362,8 +364,6 @@ Correction: $n=6$ and $k=3$ (the outcomes $2$, $4$, $6$). Hence
 $$P(M)=\frac36=\frac12.$$
 
 So the probability of taking a blue marble is $\dfrac16$ and $P(M)=\dfrac12$.
-
-**Answer.** a) $\dfrac16$; b) $\dfrac12$.
 :::
 
 :::exercise Application
@@ -376,9 +376,9 @@ A box holds $30$ marbles, as recorded in the table below:
 One marble is taken at random. Find the probability of each colour, then add the four probabilities.
 
 ::hint
-**What you need:** $n$ is the total number of marbles in the table; $k$ is the number of marbles of the colour in question.
+**Key idea.** $n$ is the total number of marbles in the table; $k$ is the number of marbles of the colour in question.
 
-**Steps:**
+**How to start**
 1. Add the numbers in the table to check that $n=30$.
 2. Work out the four ratios $\dfrac{k}{30}$ and simplify.
 3. Add the four probabilities.
@@ -396,8 +396,6 @@ The sum of the four probabilities is
 $$\frac{6+9+5+10}{30}=\frac{30}{30}=1.$$
 
 So the probabilities of red, blue, yellow and white are $\dfrac15$, $\dfrac{3}{10}$, $\dfrac16$ and $\dfrac13$, and the four probabilities add up to $1$.
-
-**Answer.** $\dfrac15$; $\dfrac{3}{10}$; $\dfrac16$; $\dfrac13$; they add up to $1$.
 :::
 
 :::exercise Application
@@ -408,9 +406,9 @@ a) How many sections of each kind are needed?
 b) What is the probability of winning no prize?
 
 ::hint
-**What you need:** probability $=\dfrac{\text{number of sections}}{10}$, so number of sections $=$ probability $\cdot10$.
+**Key idea.** Probability $=\dfrac{\text{number of sections}}{10}$, so number of sections $=$ probability $\cdot10$.
 
-**Steps:**
+**How to start**
 1. Write $\dfrac15$ over $10$.
 2. Work out the number of sections for First, Second and Third prize.
 3. The number of "No prize" sections is what is left of the $10$.
@@ -433,8 +431,6 @@ $$\frac{4}{10}=\frac25.$$
 Check: $\dfrac{1}{10}+\dfrac{2}{10}+\dfrac{3}{10}+\dfrac{4}{10}=1$.
 
 So $1$ First prize section, $2$ Second prize sections, $3$ Third prize sections and $4$ "No prize" sections are needed; the probability of winning no prize is $\dfrac25$.
-
-**Answer.** a) First prize $1$ section, Second prize $2$, Third prize $3$, No prize $4$. b) $\dfrac25$.
 :::
 
 ### Challenge
@@ -443,9 +439,9 @@ So $1$ First prize section, $2$ Second prize sections, $3$ Third prize sections 
 A box has $3$ red cards and some blue cards, all identical. One card is drawn at random and the probability of drawing a blue card is $\dfrac25$. How many blue cards are in the box?
 
 ::hint
-**What you need:** drawing a blue card or a red card is a certain event, so the two probabilities add up to $1$.
+**Key idea.** Drawing a blue card or a red card is a certain event, so the two probabilities add up to $1$.
 
-**Steps:**
+**How to start**
 1. Find the probability of drawing a red card: $1-\dfrac25$.
 2. The $3$ red cards make up that fraction of all the cards; use it to find the total number of cards.
 3. Subtract the number of red cards from the total.
@@ -458,23 +454,23 @@ So the $3$ red cards make up $\dfrac35$ of all the cards. Each $\dfrac15$ of the
 The number of blue cards is $5-3=2$. Check: $\dfrac25$ is exactly the probability of drawing a blue card.
 
 So the box has $2$ blue cards.
-
-**Answer.** $2$ blue cards.
 :::
 
 :::exercise Challenge
-Draw uniformly from cards numbered 1–24. A wins on multiples of 4 or 6; B otherwise. How many extra cards numbered 24 make it fair?
+A pack contains one card for each number from 1 to 24. A card is drawn at random. A wins if the number is a multiple of 4 or 6. B wins otherwise. How many extra cards marked 24 would make the game fair?
+
 ::hint
-Avoid double counting.
+Which cards are multiples of both 4 and 6? Count each of those cards only once.
+
 ::solution
-A: $6+4-2=8$; B: 16. Add 8 cards. Check: both probabilities are $1/2$.
+There are six multiples of 4 and four multiples of 6. The cards marked 12 and 24 appear in both lists, so A has $6+4-2=8$ winning cards. B has the other 16. Each extra 24 favours A, so adding eight such cards gives both players 16 winning cards.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Introducing events](lesson:intro-to-events)
 - [Introducing the probability of an event](lesson:intro-to-probability)
 
-Take the [chapter review test](review:g7-events-probability), then choose a practice level below.
+Ready to try the [chapter review test](review:g7-events-probability)? You can also choose a level below for more practice.

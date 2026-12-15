@@ -3,14 +3,12 @@ title: "Cuboids, cubes and right prisms"
 slug: cuboids-cubes-and-right-prisms-grade-7
 grade: 7
 chapter: g7-solids
-description: "Review Grade 7 maths with 4 worked examples and 10 practice problems with hints and solutions. Equal volumes may require different amounts of material. Explore efficient packaging."
+description: "Explore cuboids, cubes and right prisms with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 7."
 ---
 
 ## Getting started
 
-Equal volumes may require different amounts of material. Explore efficient packaging.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+You have 36 cubes, each with edges 1 cm long. How would you build a solid cuboid 3 cm high that uses all the cubes but needs as little wrapping paper as possible, with no overlap?
 
 ## Key ideas
 
@@ -38,9 +36,9 @@ A right prism with base perimeter $P$, base area $B$ and height $h$ has
 $$S_{lat}=P\cdot h,\qquad S_{tot}=S_{lat}+2B,\qquad V=B\cdot h.$$
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. A cuboid
+### Example 1. Surface area and volume of a cuboid
 
 :::example
 A cuboid has length $8$ cm, width $5$ cm and height $3$ cm. Find its volume and total surface area.
@@ -53,7 +51,7 @@ $$S_{tot}=2(8\cdot5+5\cdot3+3\cdot8)=2(40+15+24)=158\ (\text{cm}^2).$$
 So the volume is $120\ \text{cm}^3$ and the total surface area is $158\ \text{cm}^2$.
 :::
 
-### Problem 2. A cube
+### Example 2. Finding a cube’s edge from its surface area
 
 :::example
 A cube has total surface area $150\ \text{cm}^2$. Find its edge and its volume.
@@ -67,7 +65,7 @@ The volume is $V=5^3=125\ (\text{cm}^3)$.
 So the edge is $5$ cm long and the volume is $125\ \text{cm}^3$.
 :::
 
-### Problem 3. A right triangular prism
+### Example 3. A prism with a right-angled triangle as its base
 
 :::example
 A right prism has a right-angled triangle as base, with legs $3$ cm and $4$ cm and hypotenuse $5$ cm, and its height is $10$ cm. Find its volume, lateral surface area and total surface area.
@@ -80,7 +78,7 @@ $$S_{tot}=120+2\cdot6=132\ (\text{cm}^2).$$
 So $V=60\ \text{cm}^3$, $S_{lat}=120\ \text{cm}^2$ and $S_{tot}=132\ \text{cm}^2$.
 :::
 
-### Problem 4. A right quadrilateral prism
+### Example 4. A prism with a trapezium as its base
 
 :::example
 A right prism has a right-angled trapezium as base: the two parallel sides are $5$ cm and $8$ cm, the height of the trapezium is $4$ cm and the slanting side is $5$ cm. The prism is $7$ cm high. Find its volume and total surface area.
@@ -96,22 +94,48 @@ So $V=182\ \text{cm}^3$ and $S_{tot}=206\ \text{cm}^2$.
 ## Common mistakes
 
 :::warning
-**Forgetting to convert units.** **Incorrect** the tank has volume $60\cdot30\cdot40=72000$, so it holds $72000$ litres. **Why?** $72000$ is in $\text{cm}^3$, and $1$ litre $=1000\ \text{cm}^3$. **Correction** $72000\ \text{cm}^3=72$ litres.
+**Forgetting to convert units.**
+
+**Common slip.** The tank has volume $60\cdot30\cdot40=72000$, so it holds $72000$ litres.
+
+**Why?** $72000$ is in $\text{cm}^3$, and $1$ litre $=1000\ \text{cm}^3$.
+
+**Try this instead.** $72000\ \text{cm}^3=72$ litres.
 :::
 
 :::warning
-**Confusing lateral and total surface area.** **Incorrect** using $S_{lat}$ as the amount of glass for a tank with a base. **Why?** $S_{lat}$ includes only the side faces. **Correction** $S_{tot}=S_{lat}+2B$, and for a tank with no lid we add only one base.
+**Confusing lateral and total surface area.**
+
+**Common slip.** Using $S_{lat}$ as the amount of glass for a tank with a base.
+
+**Why?** $S_{lat}$ includes only the side faces.
+
+**Try this instead.** $S_{tot}=S_{lat}+2B$, and for a tank with no lid we add only one base.
 :::
 
 :::warning
-**Forgetting $\dfrac12$ when the base is a triangle.** **Incorrect** a base with legs $3$, $4$ and a height of $10$ gives $V=3\cdot4\cdot10=120$. **Why?** $3\cdot4$ is the area of a rectangle, twice the area of the triangle. **Correction** $V=\dfrac12\cdot3\cdot4\cdot10=60$.
+**Forgetting $\dfrac12$ when the base is a triangle.**
+
+**Common slip.** a base with legs $3$, $4$ and a height of $10$ gives $V=3\cdot4\cdot10=120$.
+
+**Why?** $3\cdot4$ is the area of a rectangle, twice the area of the triangle.
+
+**Try this instead.** $V=\dfrac12\cdot3\cdot4\cdot10=60$.
 :::
 
 :::warning
-**Mixing up the two "heights".** **Incorrect** using the height of the triangular base as the height of the prism. **Why?** The height of the prism is the length of a lateral edge. **Correction** The height of the base is used for $B$, and the height $h$ of the prism is what we multiply $B$ by.
+**Mixing up the two "heights".**
+
+**Common slip.** Using the height of the triangular base as the height of the prism.
+
+**Why?** The height of the prism is the length of a lateral edge.
+
+**Try this instead.** The height of the base is used for $B$, and the height $h$ of the prism is what we multiply $B$ by.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Sketch a net and tick off each face as you count it. If the container is open at the top, which rectangle should you leave out?
 
 ### Recall
 
@@ -119,9 +143,9 @@ So $V=182\ \text{cm}^3$ and $S_{tot}=206\ \text{cm}^2$.
 Find the volume and total surface area of a cuboid with length $9$ cm, width $6$ cm and height $4$ cm.
 
 ::hint
-**What you need:** $V=abc$ and $S_{tot}=2(ab+bc+ca)$.
+**Key idea.** $V=abc$ and $S_{tot}=2(ab+bc+ca)$.
 
-**Steps:**
+**How to start**
 1. Multiply the three dimensions.
 2. Work out the three areas $ab$, $bc$, $ca$ and double their sum.
 
@@ -135,17 +159,15 @@ The areas of the three kinds of faces are $ab=9\cdot6=54$, $bc=6\cdot4=24$, $ca=
 $$S_{tot}=2(54+24+36)=2\cdot114=228\ (\text{cm}^2).$$
 
 So $V=216\ \text{cm}^3$ and $S_{tot}=228\ \text{cm}^2$.
-
-**Answer.** $216\ \text{cm}^3$; $228\ \text{cm}^2$.
 :::
 
 :::exercise Recall
 Find the volume and total surface area of a cube of edge $7$ cm.
 
 ::hint
-**What you need:** $V=a^3$ and $S_{tot}=6a^2$.
+**Key idea.** $V=a^3$ and $S_{tot}=6a^2$.
 
-**Steps:**
+**How to start**
 1. Work out $7^3$.
 2. Work out $6\cdot7^2$.
 
@@ -159,8 +181,6 @@ The area of one face is $7^2=49$ (cm²), and a cube has $6$ faces, so
 $$S_{tot}=6\cdot49=294\ (\text{cm}^2).$$
 
 So $V=343\ \text{cm}^3$ and $S_{tot}=294\ \text{cm}^2$.
-
-**Answer.** $343\ \text{cm}^3$; $294\ \text{cm}^2$.
 :::
 
 ### Understanding
@@ -169,33 +189,31 @@ So $V=343\ \text{cm}^3$ and $S_{tot}=294\ \text{cm}^2$.
 A cuboid has volume $210\ \text{cm}^3$ and a rectangular base $7$ cm long and $5$ cm wide. Find the height of the cuboid.
 
 ::hint
-**What you need:** $V=B\cdot h$.
+**Key idea.** $V=B\cdot h$.
 
-**Steps:**
+**How to start**
 1. Find the base area.
 2. Divide the volume by the base area.
 
 ::solution
-The volume of a cuboid equals the base area times the height: $V=S_{base}\cdot h$. Hence $h=\dfrac{V}{S_{base}}$.
+The volume of a cuboid equals the base area times the height: $V=B\cdot h$. Hence $h=\dfrac{V}{B}$.
 
 The base area is
-$$S_{base}=7\cdot5=35\ (\text{cm}^2).$$
+$$B=7\cdot5=35\ (\text{cm}^2).$$
 
 Substituting $V=210\ \text{cm}^3$ into the formula, we get
 $$h=\frac{210}{35}=6\ (\text{cm}).$$
 
 So the height of the cuboid is $6$ cm.
-
-**Answer.** $6$ cm.
 :::
 
 :::exercise Understanding
 A water tank with no lid is a cuboid $80$ cm long, $50$ cm wide and $60$ cm high. How many litres does it hold when full? How many litres are in it when the water is $45$ cm deep?
 
 ::hint
-**What you need:** $V=abc$ and $1$ litre $=1000\ \text{cm}^3$.
+**Key idea.** $V=abc$ and $1$ litre $=1000\ \text{cm}^3$.
 
-**Steps:**
+**How to start**
 1. Find the volume of the whole tank and change it to litres.
 2. Find the volume of the water of depth $45$ cm.
 
@@ -203,17 +221,15 @@ A water tank with no lid is a cuboid $80$ cm long, $50$ cm wide and $60$ cm high
 The volume of the tank is $80\cdot50\cdot60=240\,000\ \text{cm}^3=240$ litres. The volume of water of depth $45$ cm is $80\cdot50\cdot45=180\,000\ \text{cm}^3=180$ litres.
 
 So the tank holds $240$ litres when full and $180$ litres when the water is $45$ cm deep.
-
-**Answer.** $240$ litres; $180$ litres.
 :::
 
 :::exercise Understanding
-A cuboid-shaped room is $6$ m long, $4$ m wide and $3$ m high. The doors and windows take up $6\ \text{m}^2$ of wall in total. The four walls are painted with two coats; suppose one litre of paint covers $9\ \text{m}^2$ for one coat. How many litres of paint are needed (the doors and windows are not painted)?
+A cuboid-shaped room is $6$ m long, $4$ m wide and $3$ m high. The doors and windows take up $6\ \text{m}^2$ of wall in total. The four walls are painted with two coats; suppose one litre of paint covers $9\ \text{m}^2$ for one coat. How many litres of paint are needed if the doors and windows are left unpainted?
 
 ::hint
-**What you need:** the area of the four walls is $S_{lat}=2(a+b)c$.
+**Key idea.** The area of the four walls is $S_{lat}=2(a+b)c$.
 
-**Steps:**
+**How to start**
 1. Work out $S_{lat}$ and subtract the area of the doors and windows.
 2. Multiply by $2$ coats and divide by $9$.
 
@@ -221,8 +237,6 @@ A cuboid-shaped room is $6$ m long, $4$ m wide and $3$ m high. The doors and win
 The area of the four walls is $2(6+4)\cdot3=60\ (\text{m}^2)$. The area to paint is $60-6=54\ (\text{m}^2)$. Two coats cover $54\cdot2=108\ (\text{m}^2)$, so the paint needed is $108\div9=12$ (litres).
 
 So $12$ litres of paint are needed.
-
-**Answer.** $12$ litres.
 :::
 
 ### Application
@@ -231,20 +245,20 @@ So $12$ litres of paint are needed.
 A right prism has a right-angled triangle as base, with legs $6$ cm and $8$ cm and hypotenuse $10$ cm, and its height is $9$ cm. Find its volume and total surface area.
 
 ::hint
-**What you need:** $V=B\cdot h$ and $S_{tot}=P\cdot h+2B$.
+**Key idea.** $V=B\cdot h$ and $S_{tot}=P\cdot h+2B$.
 
-**Steps:**
+**How to start**
 1. Find $B$ and $P$.
 2. Apply the formulas.
 
 ::solution
-The base of the prism is a right-angled triangle with legs $6$ cm, $8$ cm and hypotenuse $10$ cm. We use the formulas $V=S_{base}\cdot h$ and $S_{tot}=S_{lat}+2S_{base}$, where $S_{lat}=C_{base}\cdot h$.
+The base of the prism is a right-angled triangle with legs $6$ cm, $8$ cm and hypotenuse $10$ cm. We use the formulas $V=B\cdot h$ and $S_{tot}=S_{lat}+2B$, where $S_{lat}=P\cdot h$.
 
 The base area is
-$$S_{base}=\frac12\cdot6\cdot8=24\ (\text{cm}^2).$$
+$$B=\frac12\cdot6\cdot8=24\ (\text{cm}^2).$$
 
 The base perimeter is
-$$C_{base}=6+8+10=24\ (\text{cm}).$$
+$$P=6+8+10=24\ (\text{cm}).$$
 
 The volume of the prism is
 $$V=24\cdot9=216\ (\text{cm}^3).$$
@@ -253,28 +267,26 @@ The lateral surface area is $S_{lat}=24\cdot9=216$ (cm²). The total surface are
 $$S_{tot}=24\cdot9+2\cdot24=216+48=264\ (\text{cm}^2).$$
 
 So $V=216\ \text{cm}^3$ and $S_{tot}=264\ \text{cm}^2$.
-
-**Answer.** $216\ \text{cm}^3$; $264\ \text{cm}^2$.
 :::
 
 :::exercise Application
 A right quadrilateral prism has a parallelogram as base, with sides $8$ cm and $6$ cm, and the height of the parallelogram on the $8$ cm side is $5$ cm. The prism is $10$ cm high. Find its volume and lateral surface area.
 
 ::hint
-**What you need:** the area of a parallelogram is a side times the corresponding height.
+**Key idea.** The area of a parallelogram is a side times the corresponding height.
 
-**Steps:**
+**How to start**
 1. Find the base area and the base perimeter.
 2. Apply $V=B\cdot h$ and $S_{lat}=P\cdot h$.
 
 ::solution
-The base of the prism is a parallelogram. We use the formulas $V=S_{base}\cdot h$ and $S_{lat}=C_{base}\cdot h$.
+The base of the prism is a parallelogram. We use the formulas $V=B\cdot h$ and $S_{lat}=P\cdot h$.
 
 The base area equals a side times the height on that side:
-$$S_{base}=8\cdot5=40\ (\text{cm}^2).$$
+$$B=8\cdot5=40\ (\text{cm}^2).$$
 
 The base perimeter is
-$$C_{base}=2(8+6)=28\ (\text{cm}).$$
+$$P=2(8+6)=28\ (\text{cm}).$$
 
 The volume of the prism is
 $$V=40\cdot10=400\ (\text{cm}^3).$$
@@ -283,17 +295,15 @@ The lateral surface area is
 $$S_{lat}=28\cdot10=280\ (\text{cm}^2).$$
 
 So $V=400\ \text{cm}^3$ and $S_{lat}=280\ \text{cm}^2$.
-
-**Answer.** $400\ \text{cm}^3$; $280\ \text{cm}^2$.
 :::
 
 :::exercise Application
-Remember the lesson on the triangle inequality. A right prism has a triangle as base, with two sides $5$ cm and $9$ cm and the third side a whole number of centimetres. The height is $10$ cm. Find the smallest and the largest possible lateral surface area.
+A right prism has a triangle as base, with two sides $5$ cm and $9$ cm and the third side a whole number of centimetres. The height is $10$ cm. Find the smallest and the largest possible lateral surface area.
 
 ::hint
-**What you need:** $S_{lat}=P\cdot h$; the third side $c$ satisfies $|9-5|<c<9+5$.
+**Key idea.** $S_{lat}=P\cdot h$; the third side $c$ satisfies $|9-5|<c<9+5$.
 
-**Steps:**
+**How to start**
 1. Find the range of $c$.
 2. Find the smallest and largest perimeter, then multiply by $10$.
 
@@ -303,8 +313,6 @@ We have $9-5<c<9+5$, that is $4<c<14$. Since $c$ is a whole number, $5\le c\le13
 The base perimeter is $14+c$, with smallest value $19$ (when $c=5$) and largest value $27$ (when $c=13$). Hence the smallest $S_{lat}$ is $19\cdot10=190\ (\text{cm}^2)$ and the largest is $27\cdot10=270\ (\text{cm}^2)$.
 
 So the smallest lateral surface area is $190\ \text{cm}^2$ and the largest is $270\ \text{cm}^2$.
-
-**Answer.** $190\ \text{cm}^2$; $270\ \text{cm}^2$.
 :::
 
 ### Challenge
@@ -313,9 +321,9 @@ So the smallest lateral surface area is $190\ \text{cm}^2$ and the largest is $2
 A cube-shaped water tank is replaced by a tank whose edge is twice as long. By what factor do the volume and the total surface area of the new tank exceed those of the old one?
 
 ::hint
-**What you need:** $V=a^3$ and $S_{tot}=6a^2$.
+**Key idea.** $V=a^3$ and $S_{tot}=6a^2$.
 
-**Steps:**
+**How to start**
 1. Let the old edge be $a$ and the new edge $2a$.
 2. Compare $V$ and $S_{tot}$ of the two tanks.
 
@@ -325,24 +333,22 @@ The old tank has $V=a^3$ and $S_{tot}=6a^2$. The new tank has edge $2a$, so $V'=
 Hence $V'=8V$ and $S_{tot}'=4S_{tot}$.
 
 So the volume is $8$ times as large and the total surface area is $4$ times as large.
-
-**Answer.** $8$ times; $4$ times.
 :::
 
 :::exercise Challenge
-Arrange 36 aligned unit cubes into a solid rectangular prism of height 3 cm. Minimize its surface area.
-::hint
-List the integer base dimensions.
-::solution
-Let the integer base dimensions be $a,b$ in centimetres. Then $3ab=36$ and the surface area is $2ab+6(a+b)$. Test $(1,12)$, $(2,6)$ and $(3,4)$.
+Build a solid cuboid 3 cm high from 36 cubes, each with edges 1 cm long. The cubes must line up face to face. What is the smallest possible surface area of the cuboid?
 
-Base area: 12. Factor pairs give areas 102, 72, 66. Minimum: 66 cm². Check: $3\cdot4\cdot3=36$.
+::hint
+How many cubes fit in each layer? List the possible whole-number lengths and widths of the base.
+
+::solution
+Three layers of 12 cubes give three possible bases, ignoring rotations. Their dimensions in centimetres are $1\times12$, $2\times6$ and $3\times4$. With height 3 cm, the surface area is $2(lw+3l+3w)$ cm². The three areas are 102, 72 and 66 cm² respectively. The $3\times4$ base gives the minimum of 66 cm².
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+Revisit the examples and explanations in the lesson this guide is based on.
 
 - [Cuboids and cubes. Right triangular prisms and right quadrilateral prisms](lesson:g7-cuboids-and-cubes)
 
-Open the lesson above and try its mini test, then choose a practice level below.
+Try the short test at the end of the lesson. For more practice, choose a level below.

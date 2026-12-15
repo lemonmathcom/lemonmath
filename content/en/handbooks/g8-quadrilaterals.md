@@ -3,14 +3,12 @@ title: "Quadrilaterals"
 slug: quadrilaterals-grade-8
 grade: 8
 chapter: g8-quadrilaterals
-description: "Review Grade 8 maths with 4 worked examples and 10 practice problems with hints and solutions. What equal segments do bisectors create in a parallelogram? Find hidden isosceles triangles."
+description: "Explore quadrilaterals with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 8."
 ---
 
 ## Getting started
 
-What equal segments do bisectors create in a parallelogram? Find hidden isosceles triangles.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+In a parallelogram with adjacent sides of lengths 10 and 6, the bisectors of two neighbouring angles meet the opposite side. Where do they land, and how far apart are they?
 
 ## Key ideas
 
@@ -55,16 +53,16 @@ A quadrilateral is a square if it satisfies one of the following:
 4. It is a rhombus whose diagonals are equal.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Quadrilaterals
+### Example 1. Using the angle sum of a quadrilateral
 
 :::example
 The quadrilateral $ABCD$ has $\angle C=60^\circ$, $\angle D=90^\circ$ and $\angle A=\angle B$. Find $\angle A$ and $\angle B$.
 
-**What you need:** $\angle A+\angle B=360^\circ-\angle C-\angle D$.
+**Key idea.** $\angle A+\angle B=360^\circ-\angle C-\angle D$.
 
-**Steps:**
+**How to start**
 1. Find $\angle A+\angle B$.
 2. Halve it, since $\angle A=\angle B$.
 
@@ -78,18 +76,16 @@ Since $\angle A=\angle B$, we have $2\angle A=210^\circ$, so $\angle A=210^\circ
 Check: $105^\circ+105^\circ+60^\circ+90^\circ=360^\circ$.
 
 So $\angle A=\angle B=105^\circ$.
-
-**Answer.** $\angle A=\angle B=105^\circ$.
 :::
 
-### Problem 2. Isosceles trapeziums
+### Example 2. Finding angles in an isosceles trapezium
 
 :::example
 The isosceles trapezium $ABCD$ ($AB\parallel CD$) has $\angle A=3\angle C$. Find the angles of the trapezium.
 
-**What you need:** $\angle C=\angle D$ and $\angle A+\angle D=180^\circ$.
+**Key idea.** $\angle C=\angle D$ and $\angle A+\angle D=180^\circ$.
 
-**Steps:**
+**How to start**
 1. Write $\angle A+\angle C=180^\circ$ and substitute $\angle A=3\angle C$.
 2. Find $\angle C$, then the other angles.
 
@@ -109,18 +105,16 @@ Hence $\angle D=\angle C=45^\circ$ and $\angle A=3\cdot45^\circ=135^\circ$, $\an
 Check: $135^\circ+135^\circ+45^\circ+45^\circ=360^\circ$.
 
 So $\angle C=\angle D=45^\circ$ and $\angle A=\angle B=135^\circ$.
-
-**Answer.** $\angle C=\angle D=45^\circ$; $\angle A=\angle B=135^\circ$.
 :::
 
-### Problem 3. Parallelograms
+### Example 3. Using opposite angles in a parallelogram
 
 :::example
 The parallelogram $ABCD$ has $\angle A=4x-10^\circ$ and $\angle C=2x+30^\circ$. Find $x$, then find $\angle A$ and $\angle B$.
 
-**What you need:** opposite angles are equal; two adjacent angles add up to $180^\circ$.
+**Key idea.** Opposite angles are equal; two adjacent angles add up to $180^\circ$.
 
-**Steps:**
+**How to start**
 1. Write the equation $4x-10^\circ=2x+30^\circ$.
 2. Find $\angle A$, then $\angle B=180^\circ-\angle A$.
 
@@ -136,19 +130,17 @@ Check: $\angle C=2\cdot20^\circ+30^\circ=70^\circ$, which equals $\angle A$ (sat
 Adjacent angles of a parallelogram are supplementary, so $\angle A+\angle B=180^\circ$. Hence $\angle B=180^\circ-70^\circ=110^\circ$.
 
 So $x=20^\circ$, $\angle A=70^\circ$ and $\angle B=110^\circ$.
-
-**Answer.** $x=20^\circ$; $\angle A=70^\circ$; $\angle B=110^\circ$.
 :::
 
-### Problem 4. Rectangles
+### Example 4. When equal diagonals prove a parallelogram is a rectangle
 
 :::example
 The parallelogram $ABCD$ has equal diagonals, $AC=BD$. Prove that $ABCD$ is a rectangle.
 
-**What you need:** $AB\parallel CD$, so $\angle ABC+\angle DCB=180^\circ$ (co-interior angles); congruent triangles have equal corresponding angles.
+**Key idea.** $AB\parallel CD$, so $\angle ABC+\angle DCB=180^\circ$ (co-interior angles); congruent triangles have equal corresponding angles.
 
-**Steps:**
-1. Prove that $\triangle ABC=\triangle DCB$.
+**How to start**
+1. Prove that $\triangle ABC\equiv\triangle DCB$.
 2. Deduce that $\angle ABC=\angle DCB$, then calculate.
 
 **Solution**
@@ -161,7 +153,7 @@ Consider the triangles $ABC$ and $DCB$. We have:
 - $BC$ is common;
 - $AC=DB$ (given).
 
-Hence $\triangle ABC=\triangle DCB$ (side - side - side). So $\angle ABC=\angle DCB$ (corresponding angles).
+Hence $\triangle ABC\equiv\triangle DCB$ (SSS). So $\angle ABC=\angle DCB$ (corresponding angles).
 
 Since $ABCD$ is a parallelogram, $AB\parallel CD$. The angles $\angle ABC$ and $\angle DCB$ are co-interior angles of $AB\parallel CD$ with transversal $BC$, so
 $$\angle ABC+\angle DCB=180^\circ.$$
@@ -178,22 +170,48 @@ So $ABCD$ is a rectangle.
 ## Common mistakes
 
 :::warning
-**Confusing the angle sum of a quadrilateral with that of a triangle.** **Incorrect** $\angle A+\angle B+\angle C+\angle D=180^\circ$. **Why?** a quadrilateral is made of two triangles, so the sum is doubled. **Correction** $\angle A+\angle B+\angle C+\angle D=360^\circ$.
+**Confusing the angle sum of a quadrilateral with that of a triangle.**
+
+**Common slip.** $\angle A+\angle B+\angle C+\angle D=180^\circ$.
+
+**Why?** a quadrilateral is made of two triangles, so the sum is doubled.
+
+**Try this instead.** $\angle A+\angle B+\angle C+\angle D=360^\circ$.
 :::
 
 :::warning
-**Two equal adjacent sides are enough.** **Incorrect** a quadrilateral with two equal adjacent sides is a rhombus. **Why?** a kite has two pairs of equal adjacent sides, but its four sides are not all equal. **Correction** We need four equal sides, or a parallelogram with two equal adjacent sides.
+**Assuming two equal adjacent sides make a rhombus.**
+
+**Common slip.** a quadrilateral with two equal adjacent sides is a rhombus.
+
+**Why?** a kite has two pairs of equal adjacent sides, but its four sides are not all equal.
+
+**Try this instead.** We need four equal sides, or a parallelogram with two equal adjacent sides.
 :::
 
 :::warning
-**Naming a quadrilateral without following the order of the vertices.** **Incorrect** calling the quadrilateral with sides $AB$, $BC$, $CD$, $DA$ by the name $ACBD$. **Why?** The name must list consecutive vertices along the sides. **Correction** Quadrilateral $ABCD$ (or $BCDA$, $DCBA$, ...).
+**Naming a quadrilateral without following the order of the vertices.**
+
+**Common slip.** Calling the quadrilateral with sides $AB$, $BC$, $CD$, $DA$ by the name $ACBD$.
+
+**Why?** The name must list consecutive vertices along the sides.
+
+**Try this instead.** Quadrilateral $ABCD$ (or $BCDA$, $DCBA$, ...).
 :::
 
 :::warning
-**The diagonal test works for every quadrilateral.** **Incorrect** a quadrilateral with perpendicular diagonals is a rhombus. **Why?** a kite has perpendicular diagonals but is not a rhombus. **Correction** It must be a parallelogram with perpendicular diagonals.
+**Applying a diagonal test without checking the shape.**
+
+**Common slip.** a quadrilateral with perpendicular diagonals is a rhombus.
+
+**Why?** a kite has perpendicular diagonals but is not a rhombus.
+
+**Try this instead.** It must be a parallelogram with perpendicular diagonals.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Try to draw a counterexample to a claim. If you can draw a quadrilateral with the stated properties that breaks the rule, which extra condition would make it true?
 
 ### Recall
 
@@ -201,9 +219,9 @@ So $ABCD$ is a rectangle.
 The parallelogram $ABCD$ has $AB=9$ cm and $AD=5$ cm. Find $CD$, $BC$ and the perimeter.
 
 ::hint
-**What you need:** opposite sides of a parallelogram are equal.
+**Key idea.** Opposite sides of a parallelogram are equal.
 
-**Steps:**
+**How to start**
 1. Find $CD$ and $BC$.
 2. Add the four sides.
 
@@ -211,26 +229,22 @@ The parallelogram $ABCD$ has $AB=9$ cm and $AD=5$ cm. Find $CD$, $BC$ and the pe
 Opposite sides are equal, so $CD=AB=9$ cm and $BC=AD=5$ cm. The perimeter is $2(9+5)=28$ (cm).
 
 So $CD=9$ cm, $BC=5$ cm and the perimeter is $28$ cm.
-
-**Answer.** $CD=9$ cm; $BC=5$ cm; perimeter $28$ cm.
 :::
 
 :::exercise Recall
 The rectangle $ABCD$ has $AB=15$ cm and $BC=8$ cm. Find $AC$, $OA$ (where $O$ is the intersection of the diagonals) and the perimeter.
 
 ::hint
-**What you need:** Pythagoras' theorem; the diagonals are equal and bisect each other.
+**Key idea.** Pythagoras' theorem; the diagonals are equal and bisect each other.
 
-**Steps:**
-1. Find $AC$ in the right triangle $ABC$.
+**How to start**
+1. Find $AC$ in the right-angled triangle $ABC$.
 2. Find $OA$ as half of $AC$, then the perimeter.
 
 ::solution
-We have $AC^2=15^2+8^2=225+64=289$, so $AC=17$ cm. Then $OA=\dfrac{17}{2}=8.5$ cm. The perimeter is $2(15+8)=46$ cm.
+$AC^2=15^2+8^2=225+64=289$, so $AC=17$ cm. Then $OA=\dfrac{17}{2}=8.5$ cm. The perimeter is $2(15+8)=46$ cm.
 
 So $AC=17$ cm, $OA=8.5$ cm and the perimeter is $46$ cm.
-
-**Answer.** $AC=17$ cm; $OA=8.5$ cm; perimeter $46$ cm.
 :::
 
 ### Understanding
@@ -239,9 +253,9 @@ So $AC=17$ cm, $OA=8.5$ cm and the perimeter is $46$ cm.
 Rhombus $ABCD$ has perimeter $36$ cm and $\angle A=110^\circ$. Find the side $AB$ and the other angles.
 
 ::hint
-**What you need:** a rhombus has four equal sides; opposite angles are equal and adjacent angles are supplementary.
+**Key idea.** a rhombus has four equal sides; opposite angles are equal and adjacent angles are supplementary.
 
-**Steps:**
+**How to start**
 1. Divide the perimeter by $4$.
 2. Find $\angle C$, $\angle B$ and $\angle D$.
 
@@ -249,8 +263,6 @@ Rhombus $ABCD$ has perimeter $36$ cm and $\angle A=110^\circ$. Find the side $AB
 We have $AB=36:4=9$ cm. Opposite angles are equal, so $\angle C=\angle A=110^\circ$. Adjacent angles are supplementary, so $\angle B=180^\circ-110^\circ=70^\circ$ and $\angle D=\angle B=70^\circ$.
 
 So $AB=9$ cm, $\angle C=110^\circ$ and $\angle B=\angle D=70^\circ$.
-
-**Answer.** $AB=9$ cm; $\angle C=110^\circ$; $\angle B=\angle D=70^\circ$.
 :::
 
 :::exercise Understanding
@@ -265,9 +277,9 @@ c) the sides adjacent to and the side opposite to the side $MN$.
 d) the diagonals.
 
 ::hint
-**What you need:** adjacent vertices lie on the same side; a diagonal joins opposite vertices.
+**Key idea.** Adjacent vertices lie on the same side; a diagonal joins opposite vertices.
 
-**Steps:**
+**How to start**
 1. List the sides $MN$, $NP$, $PQ$, $QM$.
 2. Find the adjacent and opposite vertices, then the sides.
 
@@ -289,9 +301,9 @@ So a) $N$, $Q$; b) $P$; c) adjacent: $NP$, $QM$, opposite: $PQ$; d) $MP$, $NQ$.
 The isosceles trapezium $MNPQ$ ($MN\parallel PQ$) has $\angle Q=65^\circ$. Find the other angles.
 
 ::hint
-**What you need:** the base angles of an isosceles trapezium at one base are equal; co-interior angles add up to $180^\circ$.
+**Key idea.** The base angles of an isosceles trapezium at one base are equal; co-interior angles add up to $180^\circ$.
 
-**Steps:**
+**How to start**
 1. Find $\angle P$.
 2. Find $\angle M$ and $\angle N$.
 
@@ -306,8 +318,6 @@ Similarly, $\angle N$ and $\angle P$ are co-interior angles with the leg $NP$, s
 $$\angle N=180^\circ-\angle P=180^\circ-65^\circ=115^\circ.$$
 
 So $\angle P=65^\circ$ and $\angle M=\angle N=115^\circ$.
-
-**Answer.** $\angle P=65^\circ$; $\angle M=\angle N=115^\circ$.
 :::
 
 ### Application
@@ -316,9 +326,9 @@ So $\angle P=65^\circ$ and $\angle M=\angle N=115^\circ$.
 The four angles of a quadrilateral are in the ratio $2:3:3:4$. Find each angle.
 
 ::hint
-**What you need:** call the angles $2k$, $3k$, $3k$, $4k$; they add up to $360^\circ$.
+**Key idea.** Call the angles $2k$, $3k$, $3k$, $4k$; they add up to $360^\circ$.
 
-**Steps:**
+**How to start**
 1. Write the equation $2k+3k+3k+4k=360^\circ$.
 2. Find $k$, then each angle.
 
@@ -335,17 +345,15 @@ $$2\cdot30^\circ=60^\circ,\quad3\cdot30^\circ=90^\circ,\quad3\cdot30^\circ=90^\c
 Check: $60^\circ+90^\circ+90^\circ+120^\circ=360^\circ$.
 
 So the four angles are $60^\circ$, $90^\circ$, $90^\circ$, $120^\circ$.
-
-**Answer.** $60^\circ$; $90^\circ$; $90^\circ$; $120^\circ$.
 :::
 
 :::exercise Application
 Suppose a plot of land is a rhombus whose diagonals are $30$ m and $40$ m long. Find the perimeter of the plot.
 
 ::hint
-**What you need:** the diagonals of a rhombus are perpendicular and bisect each other; Pythagoras' theorem.
+**Key idea.** The diagonals of a rhombus are perpendicular and bisect each other; Pythagoras' theorem.
 
-**Steps:**
+**How to start**
 1. Find half of each diagonal.
 2. Find the side, then the perimeter.
 
@@ -353,17 +361,15 @@ Suppose a plot of land is a rhombus whose diagonals are $30$ m and $40$ m long. 
 Half of the diagonals are $15$ m and $20$ m. The side of the rhombus is $\sqrt{15^2+20^2}=\sqrt{625}=25$ (m). The perimeter is $4\cdot25=100$ (m).
 
 So the perimeter of the plot is $100$ m.
-
-**Answer.** $100$ m.
 :::
 
 :::exercise Application
 Suppose a kite is a quadrilateral whose two side angles are both $105^\circ$ and whose top angle is $60^\circ$. Find the angle at the bottom.
 
 ::hint
-**What you need:** the four angles of a quadrilateral add up to $360^\circ$.
+**Key idea.** The four angles of a quadrilateral add up to $360^\circ$.
 
-**Steps:**
+**How to start**
 1. Add the three known angles ($105^\circ$, $105^\circ$, $60^\circ$).
 2. Subtract that sum from $360^\circ$.
 
@@ -377,19 +383,17 @@ The angle at the bottom is
 $$360^\circ-270^\circ=90^\circ.$$
 
 So the angle at the bottom of the kite is $90^\circ$.
-
-**Answer.** $90^\circ$.
 :::
 
 ### Challenge
 
 :::exercise Challenge
-Recall the lesson on rectangles. Prove that a rectangle whose diagonals are perpendicular is a square.
+Prove that a rectangle whose diagonals are perpendicular is a square.
 
 ::hint
-**What you need:** a rectangle is a parallelogram; a parallelogram with perpendicular diagonals is a rhombus; a square has four right angles and four equal sides.
+**Key idea.** a rectangle is a parallelogram; a parallelogram with perpendicular diagonals is a rhombus; a square has four right angles and four equal sides.
 
-**Steps:**
+**How to start**
 1. Use the test for a rhombus.
 2. Combine it with the four right angles of the rectangle.
 
@@ -402,16 +406,18 @@ So $ABCD$ is a square.
 :::
 
 :::exercise Challenge
-Parallelogram $ABCD$ has $AB=10,AD=6$. Internal bisectors at $A,B$ meet $CD$ at $E,F$ respectively. Find $EF$.
+In parallelogram $ABCD$, $AB=10$ and $AD=6$. The internal angle bisectors at $A$ and $B$ meet $CD$ at $E$ and $F$ respectively. How far apart are $E$ and $F$?
+
 ::hint
-Use alternate interior angles.
+Use the parallel sides to mark equal alternate angles. Can you find two isosceles triangles?
+
 ::solution
-Since $AB\parallel CD$, $\angle DAE=\angle AED$, $\angle CBF=\angle BFC$. Thus $DE=CF=6$, $DF=4$, so $EF=2$. Check: $4+2+4=10$.
+The bisectors and the parallel sides give $\angle DAE=\angle AED$ and $\angle CBF=\angle BFC$. So $DE=AD=6$ and $CF=BC=6$. Since $CD=10$, we have $DF=4$. Measured from $D$, the two points are 6 and 4 units along the same side, so $EF=2$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Quadrilaterals](lesson:quadrilaterals)
 - [Isosceles trapeziums](lesson:isosceles-trapeziums)
@@ -419,4 +425,4 @@ Choose the lesson that covers the step you want to revisit. This guide adapts an
 - [Rectangles](lesson:rectangles)
 - [Rhombuses and squares](lesson:rhombuses-and-squares)
 
-Take the [chapter review test](review:g8-quadrilaterals), then choose a practice level below.
+Ready to try the [chapter review test](review:g8-quadrilaterals)? You can also choose a level below for more practice.

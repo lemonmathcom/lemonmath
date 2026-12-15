@@ -3,14 +3,12 @@ title: "Conditional probability"
 slug: conditional-probability-grade-12
 grade: 12
 chapter: conditional-probability
-description: "Review Grade 12 maths with 4 worked examples and 10 practice problems with hints and solutions. What fraction of football players also play basketball? If you reverse the question, the number who play both sports stays the same, but the denominator may change."
+description: "Explore conditional probability with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 12."
 ---
 
 ## Getting started
 
-What fraction of football players also play basketball? If you reverse the question, the number who play both sports stays the same, but the denominator may change.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+In a hypothetical population, 2% of people have a condition. A test is positive for 90% of those with the condition and 4% of those without it. Among people who test positive, what proportion have the condition?
 
 ## Key ideas
 
@@ -38,16 +36,16 @@ $$P(B\mid A)=\frac{P(B)\cdot P(A\mid B)}{P(A)}=\frac{P(B)\cdot P(A\mid B)}{P(B)\
 For a partition $B_1, \dots, B_n$: $P(B_i\mid A)=\dfrac{P(B_i)\cdot P(A\mid B_i)}{P(A)}$.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Conditional probability
+### Example 1. How the first draw affects the second
 
 :::example
 A box holds $4$ white balls and $6$ black balls. Two balls are drawn one after the other without replacement. Find the probability that both are black, and the probability that the second is white given that the first is black.
 
-**What you need:** the multiplication rule $P(A\cap B)=P(A)\cdot P(B\mid A)$; after the first draw, $9$ balls remain.
+**Key idea.** The multiplication rule $P(A\cap B)=P(A)\cdot P(B\mid A)$; after the first draw, $9$ balls remain.
 
-**Steps:**
+**How to start**
 1. $P(\text{black first})=\dfrac{6}{10}$ and $P(\text{black second}\mid\text{black first})=\dfrac59$.
 2. If the first is black, $4$ white remain out of $9$.
 
@@ -62,18 +60,16 @@ Probability that the second is white given that the first is black. After a blac
 $$P(W_2\mid A_1)=\frac49.$$
 
 So the probability that both balls are black is $\dfrac13$, and the probability that the second is white given that the first is black is $\dfrac49$.
-
-**Answer.** $\dfrac13$ and $\dfrac49$.
 :::
 
-### Problem 2. The law of total probability and Bayes' theorem
+### Example 2. Which box did the ball come from?
 
 :::example
 Box I holds $4$ red and $6$ blue balls; box II holds $7$ red and $3$ blue balls. A die is rolled: a $1$ or a $2$ chooses box I, anything else chooses box II; then one ball is drawn at random from the chosen box. Find the probability of a red ball and the probability that a red ball came from box I.
 
-**What you need:** $P(\text{box I})=\dfrac26=\dfrac13$.
+**Key idea.** $P(\text{box I})=\dfrac26=\dfrac13$.
 
-**Steps:**
+**How to start**
 1. $P(\text{red})=\dfrac13\cdot\dfrac4{10}+\dfrac23\cdot\dfrac7{10}$.
 2. Use Bayes' theorem.
 
@@ -92,11 +88,9 @@ By Bayes' theorem,
 $$P(B\mid A)=\frac{P(B)P(A\mid B)}{P(A)}=\frac{\frac{4}{30}}{\frac{18}{30}}=\frac{4}{18}=\frac29.$$
 
 So the probability of a red ball is $\dfrac35$, and the probability that this red ball came from box I is $\dfrac29$.
-
-**Answer.** $\dfrac35$ and $\dfrac29$.
 :::
 
-### Problem 3. Drawing without replacement
+### Example 3. Drawing twice without replacement
 
 :::example
 A box holds $5$ red balls and $3$ blue balls. Two balls are drawn one after the other, without replacement. Find the probability that both are red, and the probability that the second is red given that the first is blue.
@@ -110,7 +104,7 @@ $$P(D_1\cap D_2)=P(D_1)\cdot P(D_2\mid D_1)=\frac58\cdot\frac47=\frac{20}{56}=\f
 If the first ball is blue, the box has $5$ red and $2$ blue left, so $P(D_2\mid \overline{D_1})=\dfrac57$.
 :::
 
-### Problem 4. Two machines making the same item
+### Example 4. Tracing faulty products back to two machines
 
 :::example
 A workshop has two machines making the same item. Machine I makes $60\%$ of the items, with a defect rate of $2\%$; machine II makes $40\%$, with a defect rate of $5\%$. One item from the workshop is picked at random. Find the probability that it is defective.
@@ -127,11 +121,23 @@ So the probability that the item is defective is $0.032$, that is $3.2\%$.
 ## Common mistakes
 
 :::warning
-**Mixing up $P(A\mid B)$ and $P(B\mid A)$.** In a hypothetical example, $45$ of $50$ people with the condition test positive, and $140$ people in total test positive. **Incorrect** "the test is right for $90\%$ of sick people, so a person who tests positive is $90\%$ likely to be sick". **Why?** That is $P(\text{positive}\mid\text{disease})$, not $P(\text{disease}\mid\text{positive})$. **Correction** $P(\text{disease}\mid\text{positive})=\dfrac{45}{140}\approx0.32$.
+**Mixing up $P(A\mid B)$ and $P(B\mid A)$.** In a hypothetical example, $45$ of $50$ people with the condition test positive, and $140$ people in total test positive.
+
+**Common slip.** "the test is right for $90\%$ of sick people, so a person who tests positive is $90\%$ likely to be sick".
+
+**Why?** That is $P(\text{positive}\mid\text{disease})$, not $P(\text{disease}\mid\text{positive})$.
+
+**Try this instead.** $P(\text{disease}\mid\text{positive})=\dfrac{45}{140}\approx0.32$.
 :::
 
 :::warning
-**Dividing by the whole sample space.** **Incorrect** when rolling two fair dice, let $B$ mean a sum of $6$ and $A$ mean an even first die. Using all $36$ outcomes gives the incorrect result $P(A\mid B)=\dfrac{2}{36}$. **Why?** Once $B$ is known, only $5$ outcomes remain. **Correction** $\dfrac25$.
+**Dividing by the whole sample space.**
+
+**Common slip.** When rolling two fair dice, let $B$ mean a sum of $6$ and $A$ mean an even first die. Using all $36$ outcomes gives the incorrect result $P(A\mid B)=\dfrac{2}{36}$.
+
+**Why?** Once $B$ is known, only $5$ outcomes remain.
+
+**Try this instead.** $\dfrac25$.
 :::
 
 :::warning
@@ -144,15 +150,17 @@ So the probability that the item is defective is $0.032$, that is $3.2\%$.
 
 ## Practice at four levels
 
+**Check your thinking.** Read the event after the vertical bar first. Once you know that event has happened, which outcomes still belong in your denominator?
+
 ### Recall
 
 :::exercise Recall
 A fair die is rolled. Given that the result is odd, find the probability that it is at most $3$.
 
 ::hint
-**What you need:** $P(A\mid B)=\dfrac{n(A\cap B)}{n(B)}$ when outcomes are equally likely.
+**Key idea.** $P(A\mid B)=\dfrac{n(A\cap B)}{n(B)}$ when outcomes are equally likely.
 
-**Steps:**
+**How to start**
 1. List $B=\{1, 3, 5\}$.
 2. Count the elements of $B$ that are at most $3$.
 
@@ -167,17 +175,15 @@ Using the formula $P(A\mid B)=\dfrac{n(A\cap B)}{n(B)}$, we get
 $$P(A\mid B)=\frac23.$$
 
 So the probability that the result is at most $3$, given that it is odd, is $\dfrac23$.
-
-**Answer.** $\dfrac23$.
 :::
 
 :::exercise Recall
 Given $P(A)=0.5$, $P(B)=0.4$ and $P(A\cap B)=0.2$, find $P(A\mid B)$ and $P(B\mid A)$, and decide whether $A$ and $B$ are independent.
 
 ::hint
-**What you need:** the definition of conditional probability; independence means $P(A\mid B)=P(A)$.
+**Key idea.** The definition of conditional probability; independence means $P(A\mid B)=P(A)$.
 
-**Steps:**
+**How to start**
 1. Divide $P(A\cap B)$ by $P(B)$, then by $P(A)$.
 2. Compare $P(A\mid B)$ with $P(A)$.
 
@@ -188,8 +194,6 @@ $$P(A\mid B)=\frac{0.2}{0.4}=0.5,\qquad P(B\mid A)=\frac{0.2}{0.5}=0.4.$$
 Testing independence. We have $P(A\mid B)=0.5=P(A)$. Also $P(A)\cdot P(B)=0.5\cdot0.4=0.2=P(A\cap B)$.
 
 So $P(A\mid B)=0.5$, $P(B\mid A)=0.4$ and the events $A$ and $B$ are independent.
-
-**Answer.** $0.5$; $0.4$; independent.
 :::
 
 ### Understanding
@@ -198,9 +202,9 @@ So $P(A\mid B)=0.5$, $P(B\mid A)=0.4$ and the events $A$ and $B$ are independent
 A class has $40$ students: $20$ boys, $14$ of whom like maths, and $20$ girls, $10$ of whom like maths. One student is chosen at random. Find the probability that the student likes maths given that she is a girl, and the probability that the student is a boy given that the student likes maths.
 
 ::hint
-**What you need:** make a two-way table; read only the row (or column) of the condition.
+**Key idea.** Make a two-way table; read only the row (or column) of the condition.
 
-**Steps:**
+**How to start**
 1. The number who like maths is $14+10=24$.
 2. Compute $\dfrac{10}{20}$ and $\dfrac{14}{24}$.
 
@@ -217,17 +221,15 @@ The probability that the student is a boy given that the student likes maths:
 $$P(B\mid A)=\frac{P(A\cap B)}{P(A)}=\frac{14/40}{24/40}=\frac{14}{24}=\frac7{12}.$$
 
 So the probability that the student likes maths given that she is a girl is $\dfrac12$, and the probability that the student is a boy given that the student likes maths is $\dfrac7{12}$.
-
-**Answer.** $\dfrac12$ and $\dfrac7{12}$.
 :::
 
 :::exercise Understanding
 A school has two campuses: $70\%$ of its students are at campus 1 and $30\%$ at campus 2. The proportions who cycle to school at the two campuses are $20\%$ and $50\%$. A student of the school is chosen at random. Find the probability that the student cycles. If the student cycles, what is the probability that the student is at campus 2?
 
 ::hint
-**What you need:** the two campuses are two complementary cases.
+**Key idea.** The two campuses are two complementary cases.
 
-**Steps:**
+**How to start**
 1. Add the two paths that lead to "cycles".
 2. Divide the path through campus 2 by the total.
 
@@ -242,22 +244,20 @@ By Bayes' theorem,
 $$P(B\mid A)=\frac{P(B)P(A\mid B)}{P(A)}=\frac{0.15}{0.29}=\frac{15}{29}\approx0.517.$$
 
 So the probability that the student cycles is $0.29$; if the student cycles, the probability of being at campus 2 is $\dfrac{15}{29}\approx0.517$.
-
-**Answer.** $0.29$ and $\dfrac{15}{29}\approx0.517$.
 :::
 
 :::exercise Understanding
 Given $P(B)=0.3$, $P(A\mid B)=0.6$ and $P(A\mid\overline B)=0.2$, find $P(A)$ and $P(B\mid A)$.
 
 ::hint
-**What you need:** the law of total probability and Bayes' theorem.
+**Key idea.** The law of total probability and Bayes' theorem.
 
-**Steps:**
+**How to start**
 1. $P(\overline B)=0.7$.
 2. Find $P(A)$, then divide $0.3\cdot0.6$ by $P(A)$.
 
 ::solution
-We have $P\left(\overline B\right)=1-P(B)=1-0.3=0.7$.
+$P\left(\overline B\right)=1-P(B)=1-0.3=0.7$.
 
 By the law of total probability,
 $$P(A)=P(B)\cdot P(A\mid B)+P\left(\overline B\right)\cdot P\left(A\mid\overline B\right)=0.3\cdot0.6+0.7\cdot0.2=0.18+0.14=0.32.$$
@@ -266,8 +266,6 @@ By Bayes' theorem,
 $$P(B\mid A)=\frac{P(B)\cdot P(A\mid B)}{P(A)}=\frac{0.18}{0.32}=\frac{9}{16}=0.5625.$$
 
 So $P(A)=0.32$ and $P(B\mid A)=0.5625$.
-
-**Answer.** $P(A)=0.32$; $P(B\mid A)=0.5625$.
 :::
 
 ### Application
@@ -284,9 +282,9 @@ c) $P(B\mid A)=\dfrac25$.
 d) $A$ and $B$ are not independent.
 
 ::hint
-**What you need:** $P(A\mid B)=\dfrac{n(A\cap B)}{n(B)}$; independence means $P(A\mid B)=P(A)$.
+**Key idea.** $P(A\mid B)=\dfrac{n(A\cap B)}{n(B)}$; independence means $P(A\mid B)=P(A)$.
 
-**Steps:**
+**How to start**
 1. List $B=\{7, 8, 9, 10\}$ and $A\cap B=\{8, 10\}$.
 2. Compare $P(A\mid B)$ with $P(A)=\dfrac12$.
 
@@ -318,14 +316,14 @@ c) Given that the bus is late, the probability of rain is $0.5$.
 d) Given that the bus is not late, the probability of rain is less than $0.25$.
 
 ::hint
-**What you need:** the law of total probability and Bayes' theorem; $P(\text{not late}\mid\text{rain})=1-0.6$.
+**Key idea.** The law of total probability and Bayes' theorem; $P(\text{not late}\mid\text{rain})=1-0.6$.
 
-**Steps:**
+**How to start**
 1. Find $P(\text{late})$.
 2. Apply Bayes' theorem to "late" and to "not late".
 
 ::solution
-Let $R$ be the event "It rains" and $L$ the event "The bus is late". From the question,
+Let $R$ be the event that it rains and $L$ be the event that the bus is late. From the question,
 $$P(R)=0.25;\quad P\left(\overline R\right)=0.75;\quad P(L\mid R)=0.6;\quad P\left(L\mid\overline R\right)=0.2.$$
 
 a) **True.** By the law of total probability,
@@ -348,9 +346,9 @@ So claims a), c), d) are true; claim b) is false.
 A fair coin is tossed three times. Let $A$ be "the first toss is heads" and $B$ be "at least two tosses are heads". Find $P(A\mid B)$ and $P(B\mid A)$, and decide whether $A$ and $B$ are independent.
 
 ::hint
-**What you need:** list the $8$ equally likely outcomes; independence means $P(A\mid B)=P(A)$.
+**Key idea.** List the $8$ equally likely outcomes; independence means $P(A\mid B)=P(A)$.
 
-**Steps:**
+**How to start**
 1. Write $B$ (H for heads, T for tails): HHT, HTH, THH, HHH.
 2. Count $A\cap B$, then divide by $n(B)$ and by $n(A)=4$.
 
@@ -369,8 +367,6 @@ $$P(A\mid B)=\frac{P(A\cap B)}{P(B)}=\frac{3/8}{4/8}=\frac34,\qquad P(B\mid A)=\
 Testing independence. We have $P(A)=\dfrac12\neq\dfrac34=P(A\mid B)$ (equivalently, $P(A)\cdot P(B)=\dfrac14\neq\dfrac38=P(A\cap B)$), so $A$ and $B$ are not independent: knowing the first toss is heads makes at least two heads more likely.
 
 So $P(A\mid B)=\dfrac34$, $P(B\mid A)=\dfrac34$ and the events $A$ and $B$ are not independent.
-
-**Answer.** $\dfrac34$; $\dfrac34$; not independent.
 :::
 
 ### Challenge
@@ -382,9 +378,9 @@ a) A person tests positive. Find the probability that the person has the disease
 b) The person retakes the test and is positive again (the two tests are independent for each person). Find the probability that the person has the disease now.
 
 ::hint
-**What you need:** Bayes' theorem; with two independent tests, the probability of two positives is $0.9^2$ with the disease and $0.04^2$ without it.
+**Key idea.** Bayes' theorem; with two independent tests, the probability of two positives is $0.9^2$ with the disease and $0.04^2$ without it.
 
-**Steps:**
+**How to start**
 1. a) Numerator $0.02\cdot0.9$; the denominator adds $0.98\cdot0.04$.
 2. b) Replace $0.9$ by $0.81$ and $0.04$ by $0.0016$.
 
@@ -413,18 +409,20 @@ So after two positive tests, the probability that the person has the disease is 
 :::
 
 :::exercise Challenge
-Of 40 students, 24 play soccer, 18 basketball, and 10 both. Pick one student uniformly at random. Let $S$ be soccer and $B$ basketball. Find $P(B|S)$ and $P(S|B)$.
+Of 40 pupils, 24 play football, 18 play basketball and 10 play both. Choose a pupil at random. Let $S$ be the event that the pupil plays football and $B$ the event that they play basketball. Find $P(B\mid S)$ and $P(S\mid B)$.
+
 ::hint
-Use the size of the conditioned group as denominator.
+Start with the sport after the vertical bar. How many pupils are in that group, and how many also play the other sport?
+
 ::solution
-$P(B|S)=10/24=5/12$; $P(S|B)=10/18=5/9$. Check the union is $24+18-10=32\le40$.
+Both questions count the same 10 pupils, but the group we start with changes. Of the 24 football players, 10 play basketball, so $P(B\mid S)=10/24=5/12$. Of the 18 basketball players, 10 play football, so $P(S\mid B)=10/18=5/9$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Conditional probability](lesson:conditional-probability-intro)
 - [The law of total probability and Bayes' theorem](lesson:total-probability-bayes)
 
-Take the [chapter review test](review:conditional-probability), then choose a practice level below.
+Ready to try the [chapter review test](review:conditional-probability)? You can also choose a level below for more practice.

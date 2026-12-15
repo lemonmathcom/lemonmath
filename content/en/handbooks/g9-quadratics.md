@@ -3,14 +3,12 @@ title: "The function y = ax², quadratic equations and Vieta's theorem"
 slug: the-function-y-ax2-quadratic-equations-and-vieta-s-theorem-grade-9
 grade: 9
 chapter: g9-quadratics
-description: "Review Grade 9 maths with 4 worked examples and 10 practice problems with hints and solutions. Can you find a parameter from two intersections? Vieta's formulas save you from finding each root."
+description: "Explore the function y = ax², quadratic equations and Vieta's theorem with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 9."
 ---
 
 ## Getting started
 
-Can you find a parameter from two intersections? Vieta's formulas save you from finding each root.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+A phone drops from 5 million đồng to 4.05 million đồng after two successive discounts at the same percentage rate. What percentage did the shop take off each time?
 
 ## Key ideas
 
@@ -65,17 +63,16 @@ Such numbers exist when $S^2-4P\geq0$.
 **Step 3.** Check which roots of the equation satisfy the condition on the unknown, then conclude.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. The function y = ax² (a ≠ 0)
+### Example 1. Testing points on a parabola
 
 :::example
 Which of the points $A(1, 2)$, $B(-2, 8)$, $C(3, 18)$, $D(-1, -2)$ lie on the graph of $y=2x^2$?
 
-**What you need:** $M(x_0, y_0)$ lies on the graph exactly when $y_0=2x_0^2$.
+**Key idea.** $M(x_0, y_0)$ lies on the graph exactly when $y_0=2x_0^2$.
 
-**Steps:**
-1. Work out $2x_0^2$ for each point and compare it with $y_0$.
+**Try this.** Work out $2x_0^2$ for each point and compare it with $y_0$.
 
 **Solution**
 
@@ -91,7 +88,7 @@ So the points $A$, $B$, $C$ lie on the graph of $y=2x^2$; the point $D$ does not
 **Answer.** $A$, $B$, $C$.
 :::
 
-### Problem 2. Quadratic equations in one unknown
+### Example 2. Rearranging equations into quadratic form
 
 :::example
 Solve the following equations:
@@ -100,9 +97,9 @@ a) $(x+1)(x-3)=2x-7$.
 
 b) $x(x+2)=3(x+4)$.
 
-**What you need:** expand and rearrange into the form $ax^2+bx+c=0$.
+**Key idea.** Expand and rearrange into the form $ax^2+bx+c=0$.
 
-**Steps:**
+**How to start**
 1. Expand both sides and move everything to the left-hand side.
 2. Solve the resulting quadratic equation.
 
@@ -131,7 +128,7 @@ So the equation has two solutions, $x=4$ and $x=-3$.
 **Answer.** a) $x=2$; b) $x=4$, $x=-3$.
 :::
 
-### Problem 3. Viète's theorem and its applications
+### Example 3. Using the sum and product of the roots
 
 :::example
 Let $x_1$, $x_2$ be the roots of the equation $x^2-3x-5=0$. Without solving the equation, find:
@@ -142,9 +139,9 @@ b) $\dfrac1{x_1}+\dfrac1{x_2}$.
 
 c) $x_1^2x_2+x_1x_2^2$.
 
-**What you need:** $S=x_1+x_2$, $P=x_1x_2$; write each expression in terms of $S$ and $P$.
+**Key idea.** $S=x_1+x_2$, $P=x_1x_2$; write each expression in terms of $S$ and $P$.
 
-**Steps:**
+**How to start**
 1. Check that the equation has two roots and find $S$, $P$.
 2. Use $S^2-2P$, $\dfrac SP$ and $x_1x_2(x_1+x_2)=PS$.
 
@@ -163,18 +160,16 @@ c) Taking out the common factor, we have
 $$x_1^2x_2+x_1x_2^2=x_1x_2\left(x_1+x_2\right)=PS=(-5)\cdot3=-15.$$
 
 So a) $x_1^2+x_2^2=19$; b) $\dfrac1{x_1}+\dfrac1{x_2}=-\dfrac35$; c) $x_1^2x_2+x_1x_2^2=-15$.
-
-**Answer.** a) $19$; b) $-\dfrac35$; c) $-15$.
 :::
 
-### Problem 4. Solving word problems by forming equations
+### Example 4. Planning a daily production target
 
 :::example
 According to plan, a production team must make $600$ products, the same number each day. Thanks to a technical improvement, the team makes $10$ more products each day and finishes $2$ days ahead of plan. How many products per day did the plan require?
 
-**What you need:** $\text{number of days}=\dfrac{\text{total number of products}}{\text{rate}}$.
+**Key idea.** $\text{number of days}=\dfrac{\text{total number of products}}{\text{rate}}$.
 
-**Steps:**
+**How to start**
 1. Let the planned rate be $x$ (products per day), $x\in\mathbb{N}^*$.
 2. Form the equation $\dfrac{600}{x}-\dfrac{600}{x+10}=2$.
 
@@ -187,14 +182,18 @@ $$\frac{600}{x}-\frac{600}{x+10}=2\Leftrightarrow6000=2x(x+10)\Leftrightarrow x^
 We have $\Delta'=25+3000=3025$ and $\sqrt{\Delta'}=55$, so $x=-5+55=50$ (satisfies the condition) or $x=-60$ (rejected).
 
 So the plan required $50$ products per day.
-
-**Answer.** $50$ products.
 :::
 
 ## Common mistakes
 
 :::warning
-**Squaring the coefficient as well.** **Incorrect** for $y=-2x^2$ at $x=-3$, working out $y=(-2\cdot(-3))^2=36$. **Why?** Only $x$ is squared. **Correction** $y=-2\cdot(-3)^2=-18$. Many people slip here.
+**Squaring the coefficient as well.**
+
+**Common slip.** For $y=-2x^2$ at $x=-3$, working out $y=(-2\cdot(-3))^2=36$.
+
+**Why?** Only $x$ is squared.
+
+**Try this instead.** $y=-2\cdot(-3)^2=-18$. Many people slip here.
 :::
 
 :::warning
@@ -211,15 +210,17 @@ So the plan required $50$ products per day.
 
 ## Practice at four levels
 
+**Check your thinking.** If you have two roots, check their sum and product against the coefficients. Then ask whether both roots make sense in the original problem.
+
 ### Recall
 
 :::exercise Recall
 Consider the function $y=3x^2$. Find the value of $y$ when $x=-2$, $x=0$, $x=\dfrac13$ and $x=\sqrt3$.
 
 ::hint
-**What you need:** substitute the value of $x$ into the formula, square first, then multiply by $3$.
+**Key idea.** Substitute the value of $x$ into the formula, square first, then multiply by $3$.
 
-**Steps:**
+**How to start**
 1. Work out $x^2$ for each value.
 2. Multiply the result by $3$.
 
@@ -232,8 +233,6 @@ Substituting each value of $x$ in turn into $y=3x^2$, we get:
 - For $x=\sqrt3$: $y=3\cdot\left(\sqrt3\right)^2=3\cdot3=9$.
 
 So the values of $y$ are $12$; $0$; $\dfrac13$; $9$ respectively.
-
-**Answer.** $12$; $0$; $\dfrac13$; $9$.
 :::
 
 :::exercise Recall
@@ -244,14 +243,14 @@ a) $5x^2-20=0$.
 b) $-2x^2+6x=0$.
 
 ::hint
-**What you need:** if $b=0$, rewrite as $x^2=k$; if $c=0$, take out a common factor.
+**Key idea.** If $b=0$, rewrite as $x^2=k$; if $c=0$, take out a common factor.
 
-**Steps:**
+**How to start**
 1. a) Rearrange and divide by $5$.
 2. b) Write $-2x(x-3)=0$.
 
 ::solution
-a) We have $5x^2-20=0$, so $5x^2=20$, that is $x^2=4$.
+a) $5x^2-20=0$, so $5x^2=20$, that is $x^2=4$.
 
 Hence $x=2$ or $x=-2$.
 
@@ -260,7 +259,7 @@ So the equation has two solutions, $x=2$ and $x=-2$.
 b) Taking out the common factor, we have
 $$-2x^2+6x=0\iff -2x(x-3)=0.$$
 
-It follows that $-2x=0$ or $x-3=0$, so $x=0$ or $x=3$.
+So $-2x=0$ or $x-3=0$, so $x=0$ or $x=3$.
 
 So the equation has two solutions, $x=0$ and $x=3$.
 
@@ -279,9 +278,9 @@ b) $3x^2+5x-4=0$.
 c) $x^2+x+1=0$.
 
 ::hint
-**What you need:** Viète's theorem, used only when the equation has roots.
+**Key idea.** Viète's theorem, used only when the equation has roots.
 
-**Steps:**
+**How to start**
 1. Check that $\Delta\geq0$ or that $a$ and $c$ have opposite signs.
 2. Work out $-\dfrac ba$ and $\dfrac ca$.
 
@@ -297,17 +296,15 @@ $$x_1+x_2=-\frac53;\qquad x_1x_2=-\frac43.$$
 c) The equation $x^2+x+1=0$ has $\Delta=1^2-4\cdot1\cdot1=-3<0$, so it has no solutions; there is no sum or product to find.
 
 So a) the sum is $6$ and the product is $2$; b) the sum is $-\dfrac53$ and the product is $-\dfrac43$; c) the equation has no solutions.
-
-**Answer.** a) $6$ and $2$; b) $-\dfrac53$ and $-\dfrac43$; c) the equation has no solutions.
 :::
 
 :::exercise Understanding
 Make a table of values and draw the graph of $y=-\dfrac12x^2$ for $x\in\{-4, -2, 0, 2, 4\}$. Describe the position of the graph.
 
 ::hint
-**What you need:** if $a<0$, the parabola lies below the $x$-axis and $O$ is its highest point.
+**Key idea.** If $a<0$, the parabola lies below the $x$-axis and $O$ is its highest point.
 
-**Steps:**
+**How to start**
 1. Work out $y$ at each value of $x$.
 2. Plot the points and join them with a smooth curve.
 
@@ -327,9 +324,9 @@ So the graph is a parabola with vertex $O$ through these points, lying below the
 Find two consecutive even natural numbers whose product is $224$.
 
 ::hint
-**What you need:** two consecutive even numbers differ by $2$.
+**Key idea.** Two consecutive even numbers differ by $2$.
 
-**Steps:**
+**How to start**
 1. Let the smaller number be $x$ and the larger $x+2$.
 2. Solve $x(x+2)=224$.
 
@@ -337,19 +334,17 @@ Find two consecutive even natural numbers whose product is $224$.
 Let the smaller number be $x$ ($x$ an even natural number). We have the equation $x(x+2)=224\Leftrightarrow x^2+2x-224=0$. We have $\Delta'=1+224=225$, so $x=-1+15=14$ (satisfies the condition) or $x=-1-15=-16$ (rejected).
 
 So the two numbers are $14$ and $16$.
-
-**Answer.** $14$ and $16$.
 :::
 
 ### Application
 
 :::exercise Application
-Suppose the price of a mobile phone falls from $5$ million dong to $4.05$ million dong after two reductions, each by the same percentage of the price just before it. By what percentage is the price reduced each time?
+Suppose the price of a mobile phone falls from $5$ million đồng to $4.05$ million đồng after two reductions, each by the same percentage of the price just before it. By what percentage is the price reduced each time?
 
 ::hint
-**What you need:** each reduction by $r$ multiplies the price by $1-r$.
+**Key idea.** Each reduction by $r$ multiplies the price by $1-r$.
 
-**Steps:**
+**How to start**
 1. Form the equation $5(1-r)^2=4.05$ with $0<r<1$.
 2. Solve it as $X^2=k$.
 
@@ -361,17 +356,15 @@ $$5(1-r)^2=4.05\Leftrightarrow(1-r)^2=0.81\Leftrightarrow1-r=0.9\ \text{(since }
 Hence $r=0.1$.
 
 So the price is reduced by $10\%$ each time.
-
-**Answer.** $10\%$.
 :::
 
 :::exercise Application
-Suppose a rectangular outdoor sports court with spectator area has perimeter $120$ m and area $875$ m². Find the length and the width of the pitch.
+A rectangular sports pitch has a perimeter of $120$ m and an area of $875$ m². Find its length and width.
 
 ::hint
-**What you need:** the two sides have sum $S=60$ and product $P=875$.
+**Key idea.** The two sides have sum $S=60$ and product $P=875$.
 
-**Steps:**
+**How to start**
 1. Form the equation $x^2-60x+875=0$.
 2. Solve it with the reduced discriminant.
 
@@ -379,8 +372,6 @@ Suppose a rectangular outdoor sports court with spectator area has perimeter $12
 The two sides of the pitch are the roots of $x^2-60x+875=0$. We have $\Delta'=900-875=25$, so $x=30\pm5$, that is $x=35$ or $x=25$.
 
 So the pitch is $35$ m long and $25$ m wide.
-
-**Answer.** $35$ m and $25$ m.
 :::
 
 :::exercise Application
@@ -391,9 +382,9 @@ b) Find the coordinates of the points where the parabola $(P): y=x^2$ meets the 
 c) Solve the equation $x^2-2\sqrt2x-6=0$.
 
 ::hint
-**What you need:** the quadratic formula; the $x$-coordinates of the points where $(P)$ meets $(d)$ are the roots of $x^2=x+2$.
+**Key idea.** The quadratic formula; the $x$-coordinates of the points where $(P)$ meets $(d)$ are the roots of $x^2=x+2$.
 
-**Steps:**
+**How to start**
 1. a) Work out $\Delta$.
 2. b) Solve $x^2-x-2=0$, then work out $y=x^2$.
 3. c) Use $b'=-\sqrt2$.
@@ -437,16 +428,16 @@ a) Find the kinetic energy of the ball when $v=10$ m/s.
 b) The ball has kinetic energy $45$ J. What is its speed?
 
 ::hint
-**What you need:** $W=0.2v^2$ is a function of the form $y=ax^2$ with $a=0.2$; the speed $v>0$.
+**Key idea.** $W=0.2v^2$ is a function of the form $y=ax^2$ with $a=0.2$; the speed $v>0$.
 
-**Steps:**
+**How to start**
 1. Substitute $v=10$.
 2. Solve $0.2v^2=45$.
 
 ::solution
 a) We have $W=0.2\cdot10^2=20$ (J).
 
-b) We have $0.2v^2=45\Leftrightarrow v^2=225$. Since $v>0$, $v=15$.
+b) $0.2v^2=45\Leftrightarrow v^2=225$. Since $v>0$, $v=15$.
 
 So the kinetic energy is $20$ J, and the required speed is $15$ m/s.
 
@@ -456,20 +447,22 @@ So the kinetic energy is $20$ J, and the required speed is $15$ m/s.
 :::
 
 :::exercise Challenge
-The parabola $y=x^2$ meets $y=mx+4$ at two points whose y-coordinates sum to 17. Find $m>0$.
+The parabola $y=x^2$ meets the line $y=mx+4$ at two points. Their $y$-coordinates add up to 17. Find the positive value of $m$.
+
 ::hint
-Use the sum and product of the x-coordinates.
+The two horizontal coordinates are roots of one quadratic. How can you express the sum of their squares in terms of their sum and product?
+
 ::solution
-By Vieta, $x_1+x_2=m,x_1x_2=-4$. Thus $17=x_1^2+x_2^2=m^2+8$, so $m=3$. Check: $x=-1,4$ give $y=1,16$ on both graphs.
+The intersections satisfy $x^2-mx-4=0$. By Viète’s formulae, $x_1+x_2=m$ and $x_1x_2=-4$. Thus $17=x_1^2+x_2^2=m^2+8$. Since $m$ is positive, $m=3$. The two points are $(-1,1)$ and $(4,16)$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [The function y = ax² (a ≠ 0)](lesson:function-y-equals-ax2)
 - [Quadratic equations in one unknown](lesson:quadratic-equations)
 - [Viète's theorem and its applications](lesson:vietes-theorem)
 - [Solving word problems by forming equations](lesson:g9-equation-word-problems)
 
-Take the [chapter review test](review:g9-quadratics), then choose a practice level below.
+Ready to try the [chapter review test](review:g9-quadratics)? You can also choose a level below for more practice.

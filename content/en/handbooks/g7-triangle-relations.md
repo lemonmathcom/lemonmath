@@ -3,14 +3,12 @@ title: "Relations in a triangle and concurrent lines"
 slug: relations-in-a-triangle-and-concurrent-lines-grade-7
 grade: 7
 chapter: g7-triangle-relations
-description: "Review Grade 7 maths with 4 worked examples and 10 practice problems with hints and solutions. Three medians meet at a special point. Can you use it to find hidden lengths?"
+description: "Explore relations in a triangle and concurrent lines with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 7."
 ---
 
 ## Getting started
 
-Three medians meet at a special point. Can you use it to find hidden lengths?
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+Minh bends 24 cm of wire into a triangle. Each side must measure a whole number of centimetres. How long can the longest side be?
 
 ## Key ideas
 
@@ -23,7 +21,7 @@ In short: the larger angle faces the longer side, and the smaller angle faces th
 :::
 
 :::theorem The perpendicular is the shortest line
-Among the perpendicular and the oblique lines drawn from a point outside a line to that line, the perpendicular is the shortest.
+Of all the line segments drawn from a point to a line not passing through it, the perpendicular segment is the shortest.
 :::
 
 :::theorem The triangle inequality
@@ -56,16 +54,16 @@ The three perpendicular bisectors of the sides of a triangle pass through one po
 The three altitudes of a triangle pass through one point. This point is called the **orthocentre** of the triangle.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Angles and opposite sides in a triangle. The perpendicular and oblique lines from a point
+### Example 1. Comparing distances between three friends
 
 :::example
 Suppose three friends Lan, Mai and Hà stand at three points $L$, $M$, $H$ on a playground, forming triangle $LMH$. A surveyor finds $\angle L=50^\circ$, $\angle M=75^\circ$, $\angle H=55^\circ$. Which two friends stand furthest apart? Which two stand closest together?
 
-**What you need:** the distance between two friends is the length of the side joining their corners; the side opposite the largest angle is the longest.
+**Key idea.** The distance between two friends is the length of the side joining their corners; the side opposite the largest angle is the longest.
 
-**Steps:**
+**How to start**
 1. Find the largest and the smallest of the three angles.
 2. The side opposite $\angle M$ is $LH$, and the side opposite $\angle L$ is $MH$.
 3. Which friends does each side join?
@@ -81,14 +79,14 @@ So Lan and Hà stand furthest apart, and Mai and Hà stand closest together.
 **Answer.** Furthest apart: Lan and Hà; closest: Mai and Hà.
 :::
 
-### Problem 2. The triangle inequality
+### Example 2. How long can the longest side be?
 
 :::example
 Minh has a piece of wire $24$ cm long and wants to bend it into a triangle whose three sides are whole numbers of centimetres. What is the greatest possible length of the longest side?
 
-**What you need:** the longest side is shorter than the sum of the other two.
+**Key idea.** The longest side is shorter than the sum of the other two.
 
-**Steps:**
+**How to start**
 1. Let the longest side be $c$; the other two sides add up to $24-c$.
 2. Write the triangle inequality for $c$, find the largest $c$, then check it.
 
@@ -99,11 +97,9 @@ Let the longest side be $c$ (cm). The other two sides add up to $24-c$. By the t
 For $c=11$, take the sides $11$; $11$; $2$: the largest is $11$ and $11+2=13>11$, so this works.
 
 So the longest side can be at most $11$ cm. (Remark: the longest side is always less than half the perimeter.)
-
-**Answer.** $11$ cm.
 :::
 
-### Problem 3. Concurrency of the medians and of the angle bisectors
+### Example 3. Finding the angle between two angle bisectors
 
 :::example
 Triangle $ABC$ has $\widehat B=64^\circ$ and $\widehat C=56^\circ$. The bisectors of angles $B$ and $C$ meet at $I$.
@@ -114,9 +110,9 @@ b) Find $\widehat{IBC}$ and $\widehat{ICB}$.
 
 c) Find $\widehat{BIC}$.
 
-**What you need:** the three angles of a triangle add up to $180^\circ$; a bisector halves an angle.
+**Key idea.** The three angles of a triangle add up to $180^\circ$; a bisector halves an angle.
 
-**Steps:**
+**How to start**
 1. Find $\widehat A$ from the angle sum.
 2. Halve $\widehat B$ and $\widehat C$.
 3. Use the angle sum of triangle $IBC$.
@@ -136,18 +132,16 @@ c) In triangle $BIC$ the three angles add up to $180^\circ$, so
 $$\widehat{BIC}=180^\circ-\widehat{IBC}-\widehat{ICB}=180^\circ-32^\circ-28^\circ=120^\circ.$$
 
 So $\widehat A=60^\circ$; $\widehat{IBC}=32^\circ$, $\widehat{ICB}=28^\circ$; $\widehat{BIC}=120^\circ$.
-
-**Answer.** a) $60^\circ$; b) $32^\circ$ and $28^\circ$; c) $120^\circ$.
 :::
 
-### Problem 4. Concurrency of the perpendicular bisectors and of the altitudes
+### Example 4. Locating the orthocentre of an isosceles triangle
 
 :::example
-Triangle $ABC$ is isosceles at $A$ and $M$ is the midpoint of $BC$. Prove that the orthocentre $H$ of triangle $ABC$ lies on the line $AM$.
+Triangle $ABC$ is isosceles with apex $A$ and $M$ is the midpoint of $BC$. Prove that the orthocentre $H$ of triangle $ABC$ lies on the line $AM$.
 
-**What you need:** in a triangle isosceles at $A$, $AM$ is the perpendicular bisector of $BC$ and the altitude from $A$.
+**Key idea.** In a triangle isosceles with apex $A$, $AM$ is the perpendicular bisector of $BC$ and the altitude from $A$.
 
-**Steps:**
+**How to start**
 1. Prove that $AM$ is the altitude from $A$.
 2. Use the fact that the three altitudes meet at $H$.
 
@@ -165,11 +159,23 @@ So the orthocentre $H$ lies on $AM$.
 ## Common mistakes
 
 :::warning
-**Pairing a side with the wrong angle.** **Incorrect** $\angle A$ is the largest, so $AB$ is the longest side. **Why?** $AB$ is not opposite the vertex $A$; it just passes through $A$. **Correction** The side opposite $\angle A$ is $BC$, so $BC$ is the longest.
+**Pairing a side with the wrong angle.**
+
+**Common slip.** $\angle A$ is the largest, so $AB$ is the longest side.
+
+**Why?** $AB$ is not opposite the vertex $A$; it just passes through $A$.
+
+**Try this instead.** The side opposite $\angle A$ is $BC$, so $BC$ is the longest.
 :::
 
 :::warning
-**Checking only the two short sides and skipping the longest.** **Incorrect** for $3$; $4$; $8$, working out $3+8>4$ and $4+8>3$ and concluding that a triangle exists. **Why?** Those two inequalities are always true when one number is large; you must compare the longest side. **Correction** $3+4=7<8$, so no triangle exists.
+**Checking only the two short sides and skipping the longest.**
+
+**Common slip.** For $3$; $4$; $8$, working out $3+8>4$ and $4+8>3$ and concluding that a triangle exists.
+
+**Why?** Those two inequalities are always true when one number is large; you must compare the longest side.
+
+**Try this instead.** $3+4=7<8$, so no triangle exists.
 :::
 
 :::warning
@@ -177,10 +183,18 @@ So the orthocentre $H$ lies on $AM$.
 :::
 
 :::warning
-**Confusing a perpendicular bisector with an altitude.** **Incorrect** "the altitude from $A$ always passes through the midpoint of $BC$". **Why?** An altitude only has to be perpendicular to $BC$; it passes through the midpoint of $BC$ when the triangle is isosceles at $A$. **Correction** a perpendicular bisector passes through the midpoint and is perpendicular; an altitude passes through the vertex and is perpendicular.
+**Confusing a perpendicular bisector with an altitude.**
+
+**Common slip.** "the altitude from $A$ always passes through the midpoint of $BC$".
+
+**Why?** An altitude only has to be perpendicular to $BC$; it passes through the midpoint of $BC$ when the triangle is isosceles with apex $A$.
+
+**Try this instead.** a perpendicular bisector passes through the midpoint and is perpendicular; an altitude passes through the vertex and is perpendicular.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Add the two shorter lengths. If they only just equal the longest, lay the pieces end to end and picture why the triangle won’t close.
 
 ### Recall
 
@@ -194,18 +208,18 @@ b) $4$; $9$; $13$.
 c) $5$; $6$; $12$.
 
 ::hint
-**What you need:** three lengths $a\le b\le c$ are the sides of a triangle when $c<a+b$.
+**Key idea.** Three lengths $a\le b\le c$ are the sides of a triangle when $c<a+b$.
 
-**Steps:**
+**How to start**
 1. Find the largest of the three numbers.
 2. Compare it with the sum of the other two.
 
 ::solution
-a) We have $6+8=14>10$, so a triangle exists.
+a) $6+8=14>10$, so a triangle exists.
 
 b) Since $4+9=13$, the two shorter segments can span the longest one only if they lie on a straight line. Their lengths must add up to more than the longest side to form a triangle. These three segments therefore cannot form a triangle.
 
-c) We have $5+6=11<12$, so no triangle exists.
+c) $5+6=11<12$, so no triangle exists.
 
 So only the set in a) gives the sides of a triangle.
 
@@ -220,9 +234,9 @@ a) The point $M$ lies on the perpendicular bisector of $AB$ and $MA=7$ cm. Find 
 b) The point $N$ has $NA=NB=9$ cm. On which line does $N$ lie?
 
 ::hint
-**What you need:** a point on the perpendicular bisector of a segment is equidistant from the endpoints, and conversely.
+**Key idea.** a point on the perpendicular bisector of a segment is equidistant from the endpoints, and conversely.
 
-**Steps:**
+**How to start**
 1. a) Use the direct property.
 2. b) Use the converse.
 
@@ -232,8 +246,6 @@ a) Since $M$ lies on the perpendicular bisector of $AB$, $MB=MA=7$ cm.
 b) Since $NA=NB$, $N$ lies on the perpendicular bisector of $AB$.
 
 So a) $MB=7$ cm; b) $N$ lies on the perpendicular bisector of $AB$.
-
-**Answer.** a) $7$ cm; b) the perpendicular bisector of $AB$.
 :::
 
 ### Understanding
@@ -246,9 +258,9 @@ a) Write the ratio $\dfrac{AG}{AM}$.
 b) Find $AG$ and $GM$.
 
 ::hint
-**What you need:** $AG=\dfrac23AM$ and $GM=\dfrac13AM$.
+**Key idea.** $AG=\dfrac23AM$ and $GM=\dfrac13AM$.
 
-**Steps:**
+**How to start**
 1. Write the ratio using the property of the three medians.
 2. Multiply $15$ by $\dfrac23$, then by $\dfrac13$.
 
@@ -266,17 +278,15 @@ $$GM=AM-AG=15-10=5\ (\text{cm}),$$
 which also equals $\dfrac13\cdot15=5$ (cm).
 
 So $\dfrac{AG}{AM}=\dfrac23$, $AG=10$ cm and $GM=5$ cm.
-
-**Answer.** a) $\dfrac23$; b) $AG=10$ cm, $GM=5$ cm.
 :::
 
 :::exercise Understanding
 Triangle $ABC$ is right-angled at $C$. Which point is its orthocentre? Explain.
 
 ::hint
-**What you need:** an altitude from a vertex is perpendicular to the opposite side.
+**Key idea.** An altitude from a vertex is perpendicular to the opposite side.
 
-**Steps:**
+**How to start**
 1. Find the altitudes from $A$ and from $B$.
 2. Find where they meet.
 
@@ -292,9 +302,9 @@ So the orthocentre of the triangle is the point $C$.
 Triangle $ABC$ has $\angle B>90^\circ$. Prove that $AC$ is the longest side of the triangle.
 
 ::hint
-**What you need:** the three angles add up to $180^\circ$; the side opposite the larger angle is longer.
+**Key idea.** The three angles add up to $180^\circ$; the side opposite the larger angle is longer.
 
-**Steps:**
+**How to start**
 1. From $\angle B>90^\circ$, deduce that $\angle A+\angle C<90^\circ$.
 2. Then compare $\angle A$ and $\angle C$ with $\angle B$.
 3. The side opposite $\angle B$ is $AC$.
@@ -319,9 +329,9 @@ a) Placing a well on a triangular plot of land so that the well is equidistant f
 b) Finding the point where one fingertip can hold a triangle of card level.
 
 ::hint
-**What you need:** the three bisectors meet at the point equidistant from the three sides; the three medians meet at the centroid.
+**Key idea.** The three bisectors meet at the point equidistant from the three sides; the three medians meet at the centroid.
 
-**Steps:**
+**How to start**
 1. Which task needs "equidistant from the three sides"?
 2. Which task needs the centroid?
 
@@ -343,9 +353,9 @@ So we use the three medians; the fingertip is placed at their meeting point.
 A piece of an ancient broken plate has three points $A$, $B$, $C$ on its rim, lying on the circle of the original plate. Describe how to find the centre of the plate and explain why the method works.
 
 ::hint
-**What you need:** the centre of a circle is equidistant from all points of the circle; the three perpendicular bisectors of triangle $ABC$ are concurrent.
+**Key idea.** The centre of a circle is equidistant from all points of the circle; the three perpendicular bisectors of triangle $ABC$ are concurrent.
 
-**Steps:**
+**How to start**
 1. Draw the perpendicular bisectors of $AB$ and of $BC$.
 2. Explain why their intersection is equidistant from $A$, $B$, $C$.
 
@@ -363,9 +373,9 @@ So the centre of the plate is the intersection of the perpendicular bisectors of
 A point $M$ lies inside triangle $ABC$. Prove that $MB+MC<AB+AC$.
 
 ::hint
-**What you need:** the triangle inequality, used twice.
+**Key idea.** The triangle inequality, used twice.
 
-**Steps:**
+**How to start**
 1. Extend $BM$ to meet $AC$ at $D$.
 2. Use triangle $MDC$ and then triangle $ABD$.
 
@@ -385,8 +395,6 @@ $$BD+DC<BA+AD+DC=BA+AC.\qquad(2)$$
 From $(1)$ and $(2)$ we get $MB+MC<AB+AC$.
 
 So $MB+MC<AB+AC$ (as required).
-
-**Answer.** Proved.
 :::
 
 ### Challenge
@@ -399,9 +407,9 @@ a) A water pipe is to join $A$ to the canal using the shortest possible pipe. Ho
 b) Someone says a straight pipe $14$ m long could join $A$ to some point $B$ on the canal. Is that possible? Why?
 
 ::hint
-**What you need:** the perpendicular is the shortest of all the segments joining $A$ to points of $d$.
+**Key idea.** The perpendicular is the shortest of all the segments joining $A$ to points of $d$.
 
-**Steps:**
+**How to start**
 1. In a), the shortest pipe is the perpendicular itself.
 2. In b), if $B\ne H$ then $AB$ is an oblique line; compare $AB$ with $AH$.
 
@@ -416,20 +424,22 @@ So that is impossible.
 :::
 
 :::exercise Challenge
-Triangle ABC has centroid G and medians AM, BN. Given $GM=3$ cm, $GN=4$ cm and $AM\perp BN$, find the perimeter of ABG.
+The medians $AM$ and $BN$ of triangle $ABC$ meet at the centroid $G$. Given $GM=3$ cm, $GN=4$ cm and $AM\perp BN$, find the perimeter of triangle $ABG$.
+
 ::hint
-Use the centroid ratio and angle AGB.
+The centroid divides each median in the ratio $2:1$. What kind of triangle do the two perpendicular medians form with $AB$?
+
 ::solution
-$AG=6$, $BG=8$. By Pythagoras, $AB=10$. Perimeter: 24 cm. Check: $36+64=100$.
+The longer part of each median runs from the vertex to $G$, so $AG=2\cdot3=6$ cm and $BG=2\cdot4=8$ cm. The angle at $G$ is a right angle. By Pythagoras’ theorem, $AB=\sqrt{6^2+8^2}=10$ cm. The perimeter is $6+8+10=24$ cm.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Angles and opposite sides in a triangle. The perpendicular and oblique lines from a point](lesson:angles-and-opposite-sides)
 - [The triangle inequality](lesson:triangle-inequality)
 - [Concurrency of the medians and of the angle bisectors](lesson:medians-angle-bisectors)
 - [Concurrency of the perpendicular bisectors and of the altitudes](lesson:perpendicular-bisectors-altitudes)
 
-Take the [chapter review test](review:g7-triangle-relations), then choose a practice level below.
+Ready to try the [chapter review test](review:g7-triangle-relations)? You can also choose a level below for more practice.

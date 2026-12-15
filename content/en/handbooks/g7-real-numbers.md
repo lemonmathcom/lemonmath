@@ -3,14 +3,12 @@ title: "Real numbers, square roots and absolute value"
 slug: real-numbers-square-roots-and-absolute-value-grade-7
 grade: 7
 chapter: g7-real-numbers
-description: "Review Grade 7 maths with 4 worked examples and 10 practice problems with hints and solutions. Absolute value measures distance. Combine distance with square roots."
+description: "Explore real numbers, square roots and absolute value with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 7."
 ---
 
 ## Getting started
 
-Absolute value measures distance. Combine distance with square roots.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+One of the fractions $\dfrac9{15}$ and $\dfrac5{12}$ gives a terminating decimal. Can you tell which one without doing any long division?
 
 ## Key ideas
 
@@ -42,9 +40,9 @@ Rational numbers and irrational numbers together are called **real numbers**. Th
 $$\mathbb{R}=\mathbb{Q}\cup\mathbb{I},\qquad \mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R},\qquad \mathbb{I}\subset\mathbb{R}.$$
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Introducing recurring decimals. Irrational numbers. Principal square roots
+### Example 1. Recognising rational and irrational decimals
 
 :::example
 Is each number rational or irrational?
@@ -57,9 +55,9 @@ c) $0.2020020002\ldots$ (after each digit $2$, the number of $0$s goes up by one
 
 d) $2.5$.
 
-**What you need:** a terminating or recurring decimal is rational; a non-terminating, non-recurring decimal is irrational.
+**Key idea.** a terminating or recurring decimal is rational; a non-terminating, non-recurring decimal is irrational.
 
-**Steps:**
+**How to start**
 1. Decide which type of decimal each number is.
 2. c) Look for a block of digits that repeats for ever.
 
@@ -78,7 +76,7 @@ So a), b), d) are rational; c) is irrational.
 **Answer.** a) rational; b) rational; c) irrational; d) rational.
 :::
 
-### Problem 2. The set of real numbers
+### Example 2. Locating square roots between consecutive integers
 
 :::example
 Find two consecutive integers such that each number below lies between them:
@@ -89,9 +87,9 @@ b) $\sqrt{50}$.
 
 c) $-\sqrt{30}$.
 
-**What you need:** if $m^2<a<n^2$ ($m$, $n$ positive) then $m<\sqrt a<n$.
+**Key idea.** If $m^2<a<n^2$ ($m$, $n$ positive) then $m<\sqrt a<n$.
 
-**Steps:**
+**How to start**
 1. a) Find the two consecutive square numbers around $20$ ($16$ and $25$).
 2. c) Find two integers around $\sqrt{30}$, then change signs and reverse the inequalities.
 
@@ -104,11 +102,9 @@ b) Since $49<50<64$, we have $7<\sqrt{50}<8$.
 c) Since $25<30<36$, we have $5<\sqrt{30}<6$. Changing the sign of every part, we get $-6<-\sqrt{30}<-5$.
 
 So a) $4$ and $5$; b) $7$ and $8$; c) $-6$ and $-5$.
-
-**Answer.** a) $4$; $5$. b) $7$; $8$. c) $-6$; $-5$.
 :::
 
-### Problem 3. Recognising the type of decimal
+### Example 3. Will the decimal terminate or recur?
 
 :::example
 Without dividing, say which fractions are terminating decimals and which are recurring decimals:
@@ -138,7 +134,7 @@ So the terminating ones are a), c), d); the recurring one is b).
 **Answer.** a) terminating; b) recurring; c) terminating; d) terminating.
 :::
 
-### Problem 4. Classifying numbers
+### Example 4. Classifying a mixture of real numbers
 
 :::example
 Which of these numbers are rational and which are irrational?
@@ -161,22 +157,48 @@ So the rational numbers are $-5$, $\dfrac23$, $0.25$, $\sqrt{16}$, $0.\dot6$; th
 ## Common mistakes
 
 :::warning
-**Looking at the denominator before simplifying.** **Incorrect** $\dfrac9{15}$ has a denominator divisible by $3$, so it is a recurring decimal. **Why?** We must simplify first. **Correction** $\dfrac9{15}=\dfrac35=0.6$ is a terminating decimal.
+**Looking at the denominator before simplifying.**
+
+**Common slip.** $\dfrac9{15}$ has a denominator divisible by $3$, so it is a recurring decimal.
+
+**Why?** We must simplify first.
+
+**Try this instead.** $\dfrac9{15}=\dfrac35=0.6$ is a terminating decimal.
 :::
 
 :::warning
-**Thinking every square root is irrational.** **Incorrect** "$\sqrt{16}$ is irrational". **Why?** $\sqrt{16}=4$ is an integer. **Correction** $\sqrt{16}$ is rational, while $\sqrt{17}$ is irrational.
+**Thinking every square root is irrational.**
+
+**Common slip.** "$\sqrt{16}$ is irrational".
+
+**Why?** $\sqrt{16}=4$ is an integer.
+
+**Try this instead.** $\sqrt{16}$ is rational, while $\sqrt{17}$ is irrational.
 :::
 
 :::warning
-**Giving a principal square root two values.** **Incorrect** $\sqrt9=\pm3$. **Why?** The principal square root is non-negative. **Correction** $\sqrt9=3$.
+**Giving a principal square root two values.**
+
+**Common slip.** $\sqrt9=\pm3$.
+
+**Why?** The principal square root is non-negative.
+
+**Try this instead.** $\sqrt9=3$.
 :::
 
 :::warning
-**Forgetting to reverse the inequality when taking opposites.** **Incorrect** "$\sqrt7>2.6$, so $-\sqrt7>-2.6$". **Why?** Taking opposites reverses the order. **Correction** $-\sqrt7<-2.6$.
+**Forgetting to reverse the inequality when taking opposites.**
+
+**Common slip.** "$\sqrt7>2.6$, so $-\sqrt7>-2.6$".
+
+**Why?** Taking opposites reverses the order.
+
+**Try this instead.** $-\sqrt7<-2.6$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Cancel common factors first. A prime factor in the original denominator might disappear when you simplify the fraction.
 
 ### Recall
 
@@ -184,9 +206,9 @@ So the rational numbers are $-5$, $\dfrac23$, $0.25$, $\sqrt{16}$, $0.\dot6$; th
 Without dividing, say which fractions are terminating decimals: $\dfrac38$; $\dfrac7{15}$; $\dfrac9{12}$; $\dfrac{13}{40}$; $\dfrac5{18}$.
 
 ::hint
-**What you need:** simplify the fraction, then look at the denominator: only the prime factors $2$ and $5$ means terminating.
+**Key idea.** Simplify the fraction, then look at the denominator: only the prime factors $2$ and $5$ means terminating.
 
-**Steps:**
+**How to start**
 1. Simplify $\dfrac9{12}$ before looking at the denominator.
 2. Factorise the denominators $8,15,4,40,18$ into primes.
 
@@ -202,8 +224,6 @@ $\dfrac{13}{40}$ is in its simplest form, and $40=2^3\cdot5$: terminating.
 $\dfrac5{18}$ is in its simplest form, and $18=2\cdot3^2$ has the factor $3$: recurring.
 
 So the terminating ones are $\dfrac38$, $\dfrac9{12}$, $\dfrac{13}{40}$.
-
-**Answer.** $\dfrac38$; $\dfrac9{12}$; $\dfrac{13}{40}$.
 :::
 
 :::exercise Recall
@@ -220,9 +240,9 @@ d) $\pi\ ...\ \mathbb{I}$.
 e) $\mathbb{Q}\ ...\ \mathbb{R}$.
 
 ::hint
-**What you need:** a rational number can be written as a fraction; $\in$ and $\notin$ link a number to a set, $\subset$ links two sets.
+**Key idea.** a rational number can be written as a fraction; $\in$ and $\notin$ link a number to a set, $\subset$ links two sets.
 
-**Steps:**
+**How to start**
 1. Work out $\sqrt{25}$ before deciding part c).
 2. Part e) is about two sets.
 
@@ -256,16 +276,16 @@ c) $\dfrac5{11}$.
 d) $\dfrac7{12}$.
 
 ::hint
-**What you need:** divide the numerator by the denominator until it stops or a remainder repeats.
+**Key idea.** Divide the numerator by the denominator until the division terminates or a remainder repeats.
 
-**Steps:**
+**How to start**
 1. Use the denominator test to know in advance whether it terminates or recurs.
 2. d) Notice that the digits $5$ and $8$ do not repeat; only the digit $3$ does.
 
 ::solution
 To write a fraction as a decimal, we divide the numerator by the denominator.
 
-a) We have $3\div8=0.375$. The division ends with remainder $0$, so this is a terminating decimal. (The denominator $8=2^3$ has only the prime factor $2$.)
+a) $3\div8=0.375$. The division ends with remainder $0$, so this is a terminating decimal. (The denominator $8=2^3$ has only the prime factor $2$.)
 
 b) We have $4\div9=0.444\ldots$ At every step the remainder is $4$, so the digit $4$ repeats forever. Hence
 $$\frac49=0.\overline{4}.$$
@@ -277,17 +297,15 @@ d) We have $7\div12=0.58333\ldots$ After the digits $58$ the remainder repeats, 
 $$\frac7{12}=0.58\overline{3}.$$
 
 So $\dfrac38=0.375$; $\dfrac49=0.\overline{4}$; $\dfrac5{11}=0.\overline{45}$; $\dfrac7{12}=0.58\overline{3}$.
-
-**Answer.** a) $0.375$; b) $0.\overline{4}$; c) $0.\overline{45}$; d) $0.58\overline{3}$.
 :::
 
 :::exercise Understanding
 Suppose $11$ m of cloth is cut into $7$ equal pieces. How long is each piece in metres? Round to the nearest centimetre.
 
 ::hint
-**What you need:** each piece is $11\div7$ m long; $1$ m $=100$ cm, so rounding to the nearest cm means $2$ decimal places in metres.
+**Key idea.** Each piece is $11\div7$ m long; $1$ m $=100$ cm, so rounding to the nearest cm means $2$ decimal places in metres.
 
-**Steps:**
+**How to start**
 1. Work out $11\div7$ to a few decimal places.
 2. Look at the third decimal digit to round.
 
@@ -305,16 +323,16 @@ So each piece is about $1.57$ m long, that is, $157$ cm.
 Arrange $-1.5$, $\sqrt2$, $-\sqrt3$, $1.4$, $0$ in increasing order.
 
 ::hint
-**What you need:** negative numbers are less than $0$, and $0$ is less than positive numbers; compare $1.5^2$ with $3$ and $1.4^2$ with $2$.
+**Key idea.** Negative numbers are less than $0$, and $0$ is less than positive numbers; compare $1.5^2$ with $3$ and $1.4^2$ with $2$.
 
-**Steps:**
+**How to start**
 1. Split into negatives ($-1.5$, $-\sqrt3$) and positives ($\sqrt2$, $1.4$).
 2. Compare $\sqrt3$ with $1.5$, then reverse the inequality.
 
 ::solution
-We have $1.5^2=2.25<3$, so $1.5<\sqrt3$, hence $-\sqrt3<-1.5$.
+$1.5^2=2.25<3$, so $1.5<\sqrt3$, hence $-\sqrt3<-1.5$.
 
-We have $1.4^2=1.96<2$, so $1.4<\sqrt2$.
+$1.4^2=1.96<2$, so $1.4<\sqrt2$.
 
 So among the negatives $-\sqrt3<-1.5$, and among the positives $1.4<\sqrt2$.
 
@@ -335,9 +353,9 @@ b) $3x^2-12=0$.
 c) $x^2=-9$.
 
 ::hint
-**What you need:** the square of a real number is always greater than or equal to $0$; $x^2=k$ ($k>0$) gives two numbers $x=\pm\sqrt k$.
+**Key idea.** The square of a real number is always greater than or equal to $0$; $x^2=k$ ($k>0$) gives two numbers $x=\pm\sqrt k$.
 
-**Steps:**
+**How to start**
 1. b) Move terms and divide by $3$ to get $x^2=4$.
 2. c) Ask: is there any real number whose square is negative?
 
@@ -363,9 +381,9 @@ b) $\sqrt x+3=7$.
 c) $\sqrt x-\dfrac12=\dfrac32$.
 
 ::hint
-**What you need:** if $\sqrt x=k$ ($k\geq0$) then $x=k^2$; use moving terms across the equals sign to find $\sqrt x$ first.
+**Key idea.** If $\sqrt x=k$ ($k\geq0$) then $x=k^2$; use moving terms across the equals sign to find $\sqrt x$ first.
 
-**Steps:**
+**How to start**
 1. b), c) Move the known term to the right-hand side to get $\sqrt x=\ldots$.
 2. Square the result to find $x$.
 
@@ -377,17 +395,15 @@ b) Moving terms: $\sqrt x=7-3=4$, so $x=4^2=16$.
 c) Moving terms: $\sqrt x=\dfrac32+\dfrac12=2$, so $x=2^2=4$.
 
 So a) $x=144$; b) $x=16$; c) $x=4$.
-
-**Answer.** a) $144$; b) $16$; c) $4$.
 :::
 
 :::exercise Application
 Suppose a bicycle wheel has diameter $0.65$ m. Its circumference is $0.65\pi$ (m). Taking $\pi\approx3.14$, find the distance the bicycle travels when the wheel turns $100$ times (give your answer to the nearest metre).
 
 ::hint
-**What you need:** in one turn the wheel covers its circumference; $\pi$ is irrational, so we use an approximation.
+**Key idea.** In one turn the wheel covers its circumference; $\pi$ is irrational, so we use an approximation.
 
-**Steps:**
+**How to start**
 1. Work out the circumference using $\pi\approx3.14$.
 2. Multiply by $100$ and round.
 
@@ -397,8 +413,6 @@ The circumference is $0.65\cdot\pi\approx0.65\cdot3.14=2.041$ (m).
 The distance after $100$ turns is $2.041\cdot100=204.1$ (m), which is $204$ m to the nearest metre.
 
 So the bicycle travels about $204$ m.
-
-**Answer.** About $204$ m.
 :::
 
 ### Challenge
@@ -409,14 +423,14 @@ a) Show that $1.41<\sqrt2<1.42$.
 b) Give a rational number and an irrational number, other than $\sqrt2$, that both lie between $1.41$ and $1.42$.
 
 ::hint
-**What you need:** compare $1.41^2$ and $1.42^2$ with $2$; an irrational number can be built from an infinite decimal with a pattern that never repeats.
+**Key idea.** Compare $1.41^2$ and $1.42^2$ with $2$; an irrational number can be built from an infinite decimal with a pattern that never repeats.
 
-**Steps:**
+**How to start**
 1. a) Work out $1.41^2$ and $1.42^2$.
 2. b) Rational: choose a terminating decimal such as $1.415$. Irrational: start with $1.41$ and add digits in a pattern that never repeats.
 
 ::solution
-a) We have $1.41^2=1.9881<2$, so $1.41<\sqrt2$. We have $1.42^2=2.0164>2$, so $\sqrt2<1.42$.
+a) $1.41^2=1.9881<2$, so $1.41<\sqrt2$. We have $1.42^2=2.0164>2$, so $\sqrt2<1.42$.
 
 So $1.41<\sqrt2<1.42$.
 
@@ -425,23 +439,23 @@ b) The number $1.415$ is rational and $1.41<1.415<1.42$.
 The number $1.41010010001\ldots$ (the run of $0$s between consecutive $1$s keeps growing) is an infinite non-recurring decimal, so it is irrational, and $1.41<1.41010010001\ldots<1.42$.
 
 So we can choose $1.415$ and $1.41010010001\ldots$.
-
-**Answer.** a) Shown. b) For example $1.415$ and $1.41010010001\ldots$.
 :::
 
 :::exercise Challenge
-Find all real $x$ satisfying $\lvert x-\sqrt{49}\rvert=\sqrt{25}$ and $\lvert x\rvert>5$.
+Which real numbers $x$ satisfy both $\lvert x-\sqrt{49}\rvert=\sqrt{25}$ and $\lvert x\rvert>5$?
+
 ::hint
-Find both points five units from seven, then filter.
+Mark 7 on a number line. Which two points are five units away, and which satisfy the second condition?
+
 ::solution
-$\lvert x-7\rvert=5$ gives $x=12$ or $2$. Only 12 satisfies the inequality. Check: $\lvert12-7\rvert=5$ and $12>5$.
+The equation simplifies to $\lvert x-7\rvert=5$, giving $x=2$ or $x=12$. The distance from 2 to zero is only 2, so it fails the inequality. The only solution is $x=12$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Introducing recurring decimals. Irrational numbers. Principal square roots](lesson:recurring-decimals)
 - [The set of real numbers](lesson:set-of-real-numbers)
 
-Take the [chapter review test](review:g7-real-numbers), then choose a practice level below.
+Ready to try the [chapter review test](review:g7-real-numbers)? You can also choose a level below for more practice.

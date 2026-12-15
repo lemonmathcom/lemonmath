@@ -3,14 +3,12 @@ title: "Circumcircles, incircles and cyclic quadrilaterals"
 slug: circumcircles-incircles-and-cyclic-quadrilaterals-grade-9
 grade: 9
 chapter: g9-inscribed-circumscribed
-description: "Review Grade 9 maths with 4 worked examples and 10 practice problems with hints and solutions. When is a diagonal a diameter? Explore opposite angles in cyclic quadrilaterals."
+description: "Explore circumcircles, incircles and cyclic quadrilaterals with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 9."
 ---
 
 ## Getting started
 
-When is a diagonal a diameter? Explore opposite angles in cyclic quadrilaterals.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+You have a piece of card shaped like a right-angled triangle with shorter sides of 9 cm and 12 cm. Could you cut out a circular disc of radius 3 cm without going over an edge?
 
 ## Key ideas
 
@@ -49,39 +47,36 @@ In a cyclic quadrilateral, opposite angles add up to $180^\circ$.
 $$\alpha=\frac{(n-2)\cdot180^\circ}{n}.$$
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Inscribed angles
+### Example 1. Finding arc measures from angles at the circumference
 
 :::example
 The points $A$, $B$, $C$ lie on the circle $(O)$ with $\angle BAC=40^\circ$ and $\angle ABC=75^\circ$. Find the measures of the minor arcs $BC$, $AC$ and $AB$.
 
-**What you need:** the arc subtended is twice the inscribed angle.
+**Key idea.** The arc subtended is twice the inscribed angle.
 
-**Steps:**
+**How to start**
 1. Find $\angle ACB$.
 2. Double each angle to get the opposite arc.
 
 **Solution**
 
-We have $\angle ACB=180^\circ-40^\circ-75^\circ=65^\circ$. Each angle of the triangle is an inscribed angle subtending the opposite arc, so
+$\angle ACB=180^\circ-40^\circ-75^\circ=65^\circ$. Each angle of the triangle is an inscribed angle subtending the opposite arc, so
 
 $$\overset{\frown}{BC}=2\cdot40^\circ=80^\circ,\quad \overset{\frown}{AC}=2\cdot75^\circ=150^\circ,\quad \overset{\frown}{AB}=2\cdot65^\circ=130^\circ.$$
 
 So the arcs $BC$, $AC$, $AB$ measure $80^\circ$, $150^\circ$ and $130^\circ$ respectively (total $360^\circ$).
-
-**Answer.** $80^\circ$, $150^\circ$, $130^\circ$.
 :::
 
-### Problem 2. The circumcircle and incircle of a triangle
+### Example 2. An equilateral triangle inside a circle
 
 :::example
 An equilateral triangle is inscribed in a circle of radius $4$ cm. Find the side of the triangle.
 
-**What you need:** $R=\dfrac{a\sqrt3}{3}$.
+**Key idea.** $R=\dfrac{a\sqrt3}{3}$.
 
-**Steps:**
-1. Solve $\dfrac{a\sqrt3}{3}=4$ for $a$.
+**Try this.** Solve $\dfrac{a\sqrt3}{3}=4$ for $a$.
 
 **Solution**
 
@@ -94,18 +89,16 @@ It follows that
 $$a=\frac{12}{\sqrt3}=\frac{12\sqrt3}{3}=4\sqrt3\approx6.93\ \text{(cm)}.$$
 
 So the side of the equilateral triangle is $4\sqrt3$ cm.
-
-**Answer.** $4\sqrt3$ cm.
 :::
 
-### Problem 3. Cyclic quadrilaterals
+### Example 3. Proving four points lie on a circle
 
 :::example
 The triangle $ABC$ is right-angled at $A$. Take a point $M$ on the side $AC$ ($M$ different from $A$ and $C$) and draw $MD\perp BC$ at $D$. Prove that the quadrilateral $ABDM$ is cyclic and that $\angle MBD=\angle MAD$.
 
-**What you need:** the opposite-angle test; inscribed angles on the same arc.
+**Key idea.** The opposite-angle test; inscribed angles on the same arc.
 
-**Steps:**
+**How to start**
 1. Compute $\angle BAM+\angle BDM$.
 2. Show that $\angle MBD$ and $\angle MAD$ subtend the same arc $MD$.
 
@@ -120,15 +113,14 @@ So $ABDM$ is cyclic and $\angle MBD=\angle MAD$.
 **Answer.** See the proof.
 :::
 
-### Problem 4. Regular polygons
+### Example 4. Counting sides from an interior angle
 
 :::example
 Each angle of a regular polygon is $140^\circ$. How many sides does it have?
 
-**What you need:** $\dfrac{(n-2)\cdot180^\circ}{n}=140^\circ$.
+**Key idea.** $\dfrac{(n-2)\cdot180^\circ}{n}=140^\circ$.
 
-**Steps:**
-1. Multiply both sides by $n$ and solve the linear equation.
+**Try this.** Multiply both sides by $n$ and solve the linear equation.
 
 **Solution**
 
@@ -137,19 +129,23 @@ Let $n$ be the number of sides of the regular polygon ($n$ is a whole number, $n
 Each angle of a regular $n$-sided polygon is $\dfrac{(n-2)\cdot180^\circ}{n}$. From the question, we have
 $$\frac{(n-2)\cdot180}{n}=140.$$
 
-It follows that $(n-2)\cdot180=140n$, that is $180n-360=140n$, so $40n=360$ and $n=9$.
+So $(n-2)\cdot180=140n$, that is $180n-360=140n$, so $40n=360$ and $n=9$.
 
 The value $n=9$ satisfies the condition.
 
 So the regular polygon has $9$ sides.
-
-**Answer.** $9$ sides.
 :::
 
 ## Common mistakes
 
 :::warning
-**Taking the inscribed angle equal to the angle at the centre.** **Incorrect** "$\angle AOB=110^\circ$, so $\angle ACB=110^\circ$". **Why?** An inscribed angle is only **half** the arc it subtends. **Correction** $\angle ACB=55^\circ$.
+**Taking the inscribed angle equal to the angle at the centre.**
+
+**Common slip.** "$\angle AOB=110^\circ$, so $\angle ACB=110^\circ$".
+
+**Why?** An inscribed angle is only **half** the arc it subtends.
+
+**Try this instead.** $\angle ACB=55^\circ$.
 :::
 
 :::warning
@@ -157,14 +153,22 @@ So the regular polygon has $9$ sides.
 :::
 
 :::warning
-**Adding two adjacent angles.** **Incorrect** "$\angle A+\angle B=180^\circ$, so $ABCD$ is cyclic". Many students slip here. **Why?** The theorem is about **opposite** angles. **Correction** Look at $\angle A+\angle C$ or $\angle B+\angle D$.
+**Adding two adjacent angles.**
+
+**Common slip.** "$\angle A+\angle B=180^\circ$, so $ABCD$ is cyclic". Many students slip here.
+
+**Why?** The theorem is about **opposite** angles.
+
+**Try this instead.** Look at $\angle A+\angle C$ or $\angle B+\angle D$.
 :::
 
 :::warning
-**Checking only one condition.** Wrong: "a rhombus has equal sides, so it is a regular polygon". Right: the angles must be equal too.
+**Checking side lengths but overlooking angles.** Wrong: "a rhombus has equal sides, so it is a regular polygon". Right: the angles must be equal too.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** A point equidistant from the vertices is the circumcentre. If it’s equidistant from the sides and inside the triangle, it’s the incentre. Which one do you need?
 
 ### Recall
 
@@ -172,10 +176,9 @@ So the regular polygon has $9$ sides.
 The triangle $ABC$ is right-angled at $A$, with $AB=5$ cm and $AC=12$ cm. Find the centre and the radius of its circumcircle.
 
 ::hint
-**What you need:** the centre is the midpoint of the hypotenuse, and $R$ is half the hypotenuse.
+**Key idea.** The centre is the midpoint of the hypotenuse, and $R$ is half the hypotenuse.
 
-**Steps:**
-1. Find $BC$ by Pythagoras' theorem, then halve it.
+**Try this.** Find $BC$ by Pythagoras' theorem, then halve it.
 
 ::solution
 Consider triangle $ABC$ with a right angle at $A$. By Pythagoras' theorem, we have
@@ -193,10 +196,9 @@ So the centre of the circumcircle is the midpoint of $BC$ and its radius is $6.5
 Find each angle of a regular decagon ($10$ sides) and of a regular polygon with $12$ sides.
 
 ::hint
-**What you need:** $\alpha=\dfrac{(n-2)\cdot180^\circ}{n}$.
+**Key idea.** $\alpha=\dfrac{(n-2)\cdot180^\circ}{n}$.
 
-**Steps:**
-1. Substitute $n=10$ and $n=12$.
+**Try this.** Substitute $n=10$ and $n=12$.
 
 ::solution
 The angles of an $n$-sided polygon add up to $(n-2)\cdot180^\circ$. A regular polygon has equal angles, so each angle is $\dfrac{(n-2)\cdot180^\circ}{n}$.
@@ -208,8 +210,6 @@ For the regular $12$-sided polygon ($n=12$), each angle is
 $$\frac{(12-2)\cdot180^\circ}{12}=\frac{10\cdot180^\circ}{12}=150^\circ.$$
 
 So each angle of the regular decagon is $144^\circ$ and each angle of the regular $12$-sided polygon is $150^\circ$.
-
-**Answer.** $144^\circ$; $150^\circ$.
 :::
 
 ### Understanding
@@ -218,10 +218,9 @@ So each angle of the regular decagon is $144^\circ$ and each angle of the regula
 The quadrilateral $ABCD$ is cyclic with $\angle A=80^\circ$ and $\angle B=95^\circ$. Find $\angle C$ and $\angle D$.
 
 ::hint
-**What you need:** opposite angles of a cyclic quadrilateral add up to $180^\circ$.
+**Key idea.** Opposite angles of a cyclic quadrilateral add up to $180^\circ$.
 
-**Steps:**
-1. Subtract the opposite angle from $180^\circ$.
+**Try this.** Subtract the opposite angle from $180^\circ$.
 
 ::solution
 In a cyclic quadrilateral, opposite angles add up to $180^\circ$.
@@ -233,8 +232,6 @@ The angles $B$ and $D$ are opposite, so $\angle B+\angle D=180^\circ$. Hence
 $$\angle D=180^\circ-95^\circ=85^\circ.$$
 
 So $\angle C=100^\circ$ and $\angle D=85^\circ$.
-
-**Answer.** $\angle C=100^\circ$; $\angle D=85^\circ$.
 :::
 
 :::exercise Understanding
@@ -247,9 +244,9 @@ b) Find $\angle ACB$.
 c) Find $\angle ADB$.
 
 ::hint
-**What you need:** an inscribed angle is half the arc it subtends (the arc inside the angle).
+**Key idea.** An inscribed angle is half the arc it subtends (the arc inside the angle).
 
-**Steps:**
+**How to start**
 1. The minor arc $AB$ equals the angle at the centre; the major arc is $360^\circ$ minus the minor arc.
 2. Decide which arc each angle subtends, then halve it.
 
@@ -276,9 +273,9 @@ So $\angle ADB=115^\circ$.
 The circle $(O, 6.5\text{ cm})$ has diameter $AB$, and the point $C$ on the circle has $BC=5$ cm. Find $\angle ACB$ and $AC$.
 
 ::hint
-**What you need:** the angle in a semicircle is a right angle; Pythagoras' theorem.
+**Key idea.** The angle in a semicircle is a right angle; Pythagoras' theorem.
 
-**Steps:**
+**How to start**
 1. Show that the triangle $ABC$ is right-angled at $C$.
 2. Compute $AC=\sqrt{AB^2-BC^2}$ with $AB=13$ cm.
 
@@ -286,8 +283,6 @@ The circle $(O, 6.5\text{ cm})$ has diameter $AB$, and the point $C$ on the circ
 We have $\angle ACB=90^\circ$ (angle in a semicircle). In the triangle $ABC$, right-angled at $C$, we have $AC=\sqrt{13^2-5^2}=\sqrt{144}=12$ (cm).
 
 So $\angle ACB=90^\circ$ and $AC=12$ cm.
-
-**Answer.** $\angle ACB=90^\circ$; $AC=12$ cm.
 :::
 
 ### Application
@@ -296,27 +291,25 @@ So $\angle ACB=90^\circ$ and $AC=12$ cm.
 The equilateral triangle $ABC$ has centre $O$ (its vertices go anticlockwise). List the anticlockwise rotations about $O$ that map the triangle onto itself. Does the rotation about $O$ through $90^\circ$ map the triangle onto itself?
 
 ::hint
-**What you need:** the angles $k\cdot\dfrac{360^\circ}{n}$.
+**Key idea.** The angles $k\cdot\dfrac{360^\circ}{n}$.
 
-**Steps:**
+**How to start**
 1. With $n=3$, find the angles of rotation.
 2. Check whether $90^\circ$ is a multiple of $120^\circ$.
 
 ::solution
-We have $\dfrac{360^\circ}{3}=120^\circ$, so the rotations are through $120^\circ$ (mapping $A$ to $B$) and $240^\circ$ (mapping $A$ to $C$). The rotation through $90^\circ$ maps $A$ to a point $A'$ with $\angle AOA'=90^\circ$, but $\angle AOB=\angle AOC=120^\circ$, so $A'$ is not a vertex of the triangle.
+$\dfrac{360^\circ}{3}=120^\circ$, so the rotations are through $120^\circ$ (mapping $A$ to $B$) and $240^\circ$ (mapping $A$ to $C$). The rotation through $90^\circ$ maps $A$ to a point $A'$ with $\angle AOA'=90^\circ$, but $\angle AOB=\angle AOC=120^\circ$, so $A'$ is not a vertex of the triangle.
 
-So there are two rotations, through $120^\circ$ and $240^\circ$; the rotation through $90^\circ$ does not keep the triangle.
-
-**Answer.** $120^\circ$ and $240^\circ$; no.
+So there are two rotations, through $120^\circ$ and $240^\circ$; a rotation of $90^\circ$ does not map the triangle onto itself.
 :::
 
 :::exercise Application
 A piece of card is a right-angled triangle with shorter sides $9$ cm and $12$ cm. Lan wants to cut the largest possible disc from it. Find the radius of the disc and the percentage of the card that is used (give your answer to the nearest whole number).
 
 ::hint
-**What you need:** the largest disc is bounded by the incircle; $r=\dfrac{b+c-a}{2}$.
+**Key idea.** The largest disc is bounded by the incircle; $r=\dfrac{b+c-a}{2}$.
 
-**Steps:**
+**How to start**
 1. Find the hypotenuse and $r$.
 2. Divide the area of the disc by the area of the triangle.
 
@@ -334,9 +327,9 @@ So the disc has radius $3$ cm and uses about $52\%$ of the card.
 Let $I$ and $r$ be the centre and radius of the incircle of the triangle $ABC$. Prove that the area of $ABC$ is $\dfrac12r\,(AB+BC+CA)$. Application: the triangle $ABC$ has $AB=13$ cm, $BC=14$ cm, $CA=15$ cm and altitude $AH=12$ cm; find $r$.
 
 ::hint
-**What you need:** the distance from $I$ to each side is $r$.
+**Key idea.** The distance from $I$ to each side is $r$.
 
-**Steps:**
+**How to start**
 1. Split the triangle $ABC$ into the three triangles $IAB$, $IBC$, $ICA$.
 2. Compute the area $\dfrac12\cdot BC\cdot AH$, then deduce $r$.
 
@@ -348,8 +341,6 @@ $$\text{area of } ABC=\frac12r\cdot AB+\frac12r\cdot BC+\frac12r\cdot CA=\frac12
 Application: the area is $\dfrac12\cdot14\cdot12=84$ (cm²), so $r=\dfrac{2\cdot84}{13+14+15}=\dfrac{168}{42}=4$ (cm).
 
 So $r=4$ cm.
-
-**Answer.** $r=4$ cm.
 :::
 
 ### Challenge
@@ -364,9 +355,9 @@ b) Prove that $\angle ACH=\angle ABC$.
 c) Find $CH$ and $BH$.
 
 ::hint
-**What you need:** the angle in a semicircle; angles complementary to the same angle are equal.
+**Key idea.** The angle in a semicircle; angles complementary to the same angle are equal.
 
-**Steps:**
+**How to start**
 1. b) Show that $\angle ACH$ and $\angle ABC$ are both complementary to $\angle CAB$.
 2. c) Find $BC$, then $CH=\dfrac{AC\cdot BC}{AB}$ and $BH=\sqrt{BC^2-CH^2}$.
 
@@ -383,20 +374,22 @@ So $CH=4.8$ cm and $BH=6.4$ cm.
 :::
 
 :::exercise Challenge
-Cyclic quadrilateral $ABCD$ has $AB=AD=5,BC=CD=12$. Find its circumradius and area.
+In cyclic quadrilateral $ABCD$, $AB=AD=5$ and $BC=CD=12$. Find the radius of its circumcircle and the area of the quadrilateral.
+
 ::hint
-Compare the triangles by SSS.
+Draw diagonal $AC$. Compare the triangles on either side, then use the fact that opposite angles in a cyclic quadrilateral add up to $180^\circ$.
+
 ::solution
-Triangles $ABC,ADC$ are congruent, so $\angle B=\angle D$. These angles are supplementary, hence right angles. $AC=13$ is a diameter; $R=6.5$, $S=5\cdot12=60$. Check $5^2+12^2=13^2$.
+Triangles $ABC$ and $ADC$ are congruent by SSS. Angles $B$ and $D$ are equal and supplementary, so both are right angles. Hence $AC$ is a diameter of length $\sqrt{5^2+12^2}=13$. The radius is 6.5 units. The area is twice the area of one right-angled triangle, or $5\cdot12=60$ square units.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Inscribed angles](lesson:inscribed-angles)
 - [The circumcircle and incircle of a triangle](lesson:circumcircle-incircle)
 - [Cyclic quadrilaterals](lesson:cyclic-quadrilaterals)
 - [Regular polygons](lesson:regular-polygons)
 
-Take the [chapter review test](review:g9-inscribed-circumscribed), then choose a practice level below.
+Ready to try the [chapter review test](review:g9-inscribed-circumscribed)? You can also choose a level below for more practice.

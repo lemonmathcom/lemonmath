@@ -3,14 +3,12 @@ title: "Symmetry of flat shapes"
 slug: symmetry-of-flat-shapes-grade-6
 grade: 6
 chapter: g6-symmetry
-description: "Review Grade 6 maths with 4 worked examples and 10 practice problems with hints and solutions. Symmetry creates balanced patterns. A few extra squares can transform a design."
+description: "Explore symmetry of flat shapes with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 6."
 ---
 
 ## Getting started
 
-Symmetry creates balanced patterns. A few extra squares can transform a design.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+A pattern of 17 dots looks exactly the same after a half-turn about a point $O$. Can you tell whether there’s a dot at $O$ without seeing the pattern?
 
 ## Key ideas
 
@@ -22,9 +20,9 @@ A line $d$ splits a shape into two parts so that, if we fold the shape along $d$
 If there is a point $O$ such that, when the shape is turned half a turn about $O$, the result coincides exactly with the shape in its original position, we say the shape is a **shape with a centre of symmetry**, and $O$ is its **centre of symmetry**.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Symmetry of letters
+### Example 1. Which capital letters have symmetry?
 
 :::example
 Consider the capital letters, written with plain straight strokes: A, H, N, T, Z.
@@ -41,7 +39,7 @@ The letter H has two lines of symmetry: a vertical line and a horizontal line th
 
 The letters N and Z have no line of symmetry: whichever line you fold along, the slanting strokes do not match.
 
-b) Turned half a turn about their middle point, the letters H, N and Z land on themselves, so these three letters have a centre of symmetry.
+b) When rotated through $180^\circ$ about their centre, the letters H, N and Z map onto themselves, so all three have a centre of symmetry.
 
 The letters A and T come out upside down after half a turn, so they have no centre of symmetry.
 
@@ -50,7 +48,7 @@ So a) the letters A, T, H have a line of symmetry; b) the letters H, N, Z have a
 **Remark.** H has both kinds of symmetry; N and Z have only a centre; A and T have only a line.
 :::
 
-### Problem 2. The centre of symmetry of a parallelogram
+### Example 2. A half-turn about the centre of a parallelogram
 
 :::example
 A parallelogram $ABCD$ has centre of symmetry $O$, with $AC=10$ cm and $BD=6$ cm.
@@ -74,7 +72,7 @@ $$OB=BD:2=6:2=3\ (\text{cm}).$$
 So $OA=5$ cm and $OB=3$ cm.
 :::
 
-### Problem 3. Symmetry of a regular hexagon
+### Example 3. Finding every line of symmetry in a regular hexagon
 
 :::example
 A regular hexagon $ABCDEF$ has three main diagonals meeting at $O$.
@@ -98,7 +96,7 @@ The vertex opposite $B$ is $E$ (because $BE$ is a main diagonal), so the point s
 So a regular hexagon has $6$ lines of symmetry and centre of symmetry $O$, and $E$ is symmetric to $B$ about $O$.
 :::
 
-### Problem 4. Folding and cutting paper
+### Example 4. Predicting the shape of an unfolded paper cut-out
 
 :::example
 Mai folds a sheet of paper in half and cuts a right-angled trapezium against the fold: the side on the fold is $5$ cm long and perpendicular to the two bases; the bases are $3$ cm and $7$ cm long. When Mai opens the paper, what shape does she get? Find the area of that shape.
@@ -125,22 +123,48 @@ So Mai gets an isosceles trapezium with an area of $50\ \text{cm}^2$.
 ## Common mistakes
 
 :::warning
-**Taking a diagonal of a rectangle as a line of symmetry.** **Incorrect** "A diagonal splits the rectangle into two equal halves, so it is a line of symmetry." **Why?** Folded along a diagonal, the two halves do not coincide. **Correction** a non-square rectangle has only $2$ lines of symmetry, the two lines joining midpoints of opposite sides.
+**Taking a diagonal of a rectangle as a line of symmetry.**
+
+**Common slip.** "A diagonal splits the rectangle into two equal halves, so it is a line of symmetry."
+
+**Why?** Folded along a diagonal, the two halves do not coincide.
+
+**Try this instead.** a non-square rectangle has only $2$ lines of symmetry, the two lines joining midpoints of opposite sides.
 :::
 
 :::warning
-**Thinking a parallelogram has a line of symmetry.** **Incorrect** "A parallelogram looks balanced, so it has a line of symmetry." **Why?** Its balance comes from a half-turn, not from folding. **Correction** every parallelogram has a centre of symmetry. Unless it is a rectangle or a rhombus, it has no line of symmetry.
+**Thinking a parallelogram has a line of symmetry.**
+
+**Common slip.** "A parallelogram looks balanced, so it has a line of symmetry."
+
+**Why?** Its balance comes from a half-turn, not from folding.
+
+**Try this instead.** Every parallelogram has a centre of symmetry. Unless it is a rectangle or a rhombus, it has no line of symmetry.
 :::
 
 :::warning
-**Thinking every shape with a line of symmetry has a centre of symmetry.** **Incorrect** "An equilateral triangle has $3$ lines of symmetry, so it has a centre of symmetry." **Why?** An equilateral triangle turned half a turn comes out upside down. **Correction** An equilateral triangle has no centre of symmetry.
+**Thinking every shape with a line of symmetry has a centre of symmetry.**
+
+**Common slip.** "An equilateral triangle has $3$ lines of symmetry, so it has a centre of symmetry."
+
+**Why?** An equilateral triangle turned half a turn comes out upside down.
+
+**Try this instead.** An equilateral triangle has no centre of symmetry.
 :::
 
 :::warning
-**Turning less than half a turn.** **Incorrect** "A square turned a quarter turn lands on itself, so that point is a centre of symmetry." **Why?** a centre of symmetry is defined by a **half** turn. **Correction** a square has a centre of symmetry because it also lands on itself after half a turn.
+**Turning less than half a turn.**
+
+**Common slip.** "A square turned a quarter turn lands on itself, so that point is a centre of symmetry."
+
+**Why?** a centre of symmetry is defined by a **half** turn.
+
+**Try this instead.** a square has a centre of symmetry because it also lands on itself after half a turn.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** A fold tests for a line of symmetry. To test for a centre of symmetry, trace the shape and turn the tracing through $180^\circ$ about the proposed centre.
 
 ### Recall
 
@@ -170,9 +194,9 @@ a) Which letters have a line of symmetry?
 b) Which letters have a centre of symmetry?
 
 ::hint
-**What you need:** a line of symmetry goes with folding, a centre of symmetry with a half-turn.
+**Key idea.** a line of symmetry goes with folding, a centre of symmetry with a half-turn.
 
-**Steps:**
+**How to start**
 1. For each letter, try folding vertically and horizontally.
 2. Try turning the letter half a turn (turn the paper upside down).
 
@@ -202,9 +226,9 @@ a) Which point is symmetric to $B$ about $O$?
 b) Find $OA$ and $OB$.
 
 ::hint
-**What you need:** the centre of symmetry of a rectangle is the point where the diagonals meet; the diagonals of a rectangle are equal.
+**Key idea.** The centre of symmetry of a rectangle is the point where the diagonals meet; the diagonals of a rectangle are equal.
 
-**Steps:**
+**How to start**
 1. $O$ is the midpoint of $AC$ and of $BD$.
 2. Use $BD=AC$.
 
@@ -234,9 +258,9 @@ b) Find $OA$ and $OB$.
 c) Find the area of the rhombus.
 
 ::hint
-**What you need:** a rhombus has two lines of symmetry, its diagonals, and its centre of symmetry is where they meet; $S=\dfrac{m\cdot n}{2}$.
+**Key idea.** a rhombus has two lines of symmetry, its diagonals, and its centre of symmetry is where they meet; $S=\dfrac{m\cdot n}{2}$.
 
-**Steps:**
+**How to start**
 1. $O$ is the centre of symmetry, so it is the midpoint of each diagonal.
 2. The area is half the product of the diagonals.
 
@@ -250,8 +274,6 @@ c) The area of the rhombus is
 $$S=\dfrac{12\cdot16}{2}=\dfrac{192}{2}=96\ (\text{cm}^2).$$
 
 So the rhombus has lines of symmetry $AC$, $BD$ and centre of symmetry $O$; $OA=6$ cm, $OB=8$ cm; its area is $96\ \text{cm}^2$.
-
-**Answer.** a) Lines $AC$, $BD$; centre $O$. b) $OA=6$ cm; $OB=8$ cm. c) $96\ \text{cm}^2$.
 :::
 
 ### Application
@@ -264,9 +286,9 @@ a) How many lines of symmetry does the sign have?
 b) Does the sign have a centre of symmetry?
 
 ::hint
-**What you need:** a line is a line of symmetry of the whole sign when it is a line of symmetry of both the circle and the rectangular bar.
+**Key idea.** a line is a line of symmetry of the whole sign when it is a line of symmetry of both the circle and the rectangular bar.
 
-**Steps:**
+**How to start**
 1. The circle has infinitely many lines, but the rectangular bar has only $2$.
 2. Check whether the circle and the bar both land on themselves after half a turn about the centre.
 
@@ -278,17 +300,15 @@ Hence the sign has $2$ lines of symmetry: a horizontal line and a vertical line 
 b) After half a turn about the centre, the circle lands on itself and so does the rectangular bar. Hence the sign has a centre of symmetry, the centre of the circle.
 
 So the sign has $2$ lines of symmetry and a centre of symmetry.
-
-**Answer.** a) $2$ lines. b) Yes, the centre of the circle.
 :::
 
 :::exercise Application
 Lan folds a sheet of paper in half and cuts a right-angled triangle against the fold: the side on the fold is $6$ cm long, and the other side of the right angle is $4$ cm long. When Lan opens the paper, she gets a triangle. Find the length of its base (the side perpendicular to the fold) and its area.
 
 ::hint
-**What you need:** the fold is a line of symmetry; two symmetric halves are equal. The area of a right-angled triangle is half the product of the two sides of the right angle.
+**Key idea.** The fold is a line of symmetry; two symmetric halves are equal. The area of a right-angled triangle is half the product of the two sides of the right angle.
 
-**Steps:**
+**How to start**
 1. The base is made of two $4$ cm pieces, one on each side of the fold.
 2. Find the area of one half, then double it.
 
@@ -305,17 +325,15 @@ The area of the whole triangle is
 $$12\cdot2=24\ (\text{cm}^2).$$
 
 So the triangle has a base of $8$ cm and an area of $24\ \text{cm}^2$.
-
-**Answer.** Base $8$ cm; area $24\ \text{cm}^2$.
 :::
 
 :::exercise Application
 A rectangular piece of card $8$ cm long and $4$ cm wide has centre of symmetry $O$. Nam cuts the card along any straight line through $O$ and gets two pieces. Show that the two pieces have equal areas, and find the area of each piece.
 
 ::hint
-**What you need:** a half-turn about the centre of symmetry lands the shape on itself; a line through $O$ also lands on itself after a half-turn about $O$.
+**Key idea.** a half-turn about the centre of symmetry lands the shape on itself; a line through $O$ also lands on itself after a half-turn about $O$.
 
-**Steps:**
+**How to start**
 1. Think about where the first piece goes when the whole card is turned half a turn about $O$.
 2. Two pieces that coincide exactly have equal areas.
 
@@ -333,8 +351,6 @@ The area of each piece is
 $$32:2=16\ (\text{cm}^2).$$
 
 So the two pieces have equal areas, $16\ \text{cm}^2$ each.
-
-**Answer.** $16\ \text{cm}^2$ each.
 :::
 
 ### Challenge
@@ -348,19 +364,19 @@ Each dot away from the centre has a distinct partner on the opposite side. Since
 :::
 
 :::exercise Challenge
-A $5\times5$ grid has black cells $(1,2),(3,1),(3,3)$ in (row,column) order. Fewest extra black cells for symmetry across row 3 and column 3?
-::hint
-Reflect each cell across both axes.
-::solution
-Reflecting $(r,c)$ in the two axes gives $(6-r,c)$ and $(r,6-c)$. Reflect the new cells as well. The first cell belongs to a group of four, the second to a pair, and the centre stays fixed.
+On a $5\times5$ grid, the cells $(1,2),(3,1),(3,3)$ are black. The first coordinate gives the row and the second the column. What is the fewest extra cells you need to shade to make the pattern symmetrical about both the middle row and the middle column?
 
-Add $(1,4),(5,2),(5,4),(3,5)$: four cells. Check by folding along both axes.
+::hint
+Reflect each shaded cell in both lines. Does either reflection land on a cell that’s already black?
+
+::solution
+The cell $(1,2)$ needs three partners, at $(1,4)$, $(5,2)$ and $(5,4)$. The cell $(3,1)$ needs only $(3,5)$, and the centre cell stays put. These four extra cells are all needed, and together they complete both symmetries.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+Revisit the examples and explanations in the lesson this guide is based on.
 
 - [Shapes with a line of symmetry. Shapes with a centre of symmetry](lesson:line-symmetry)
 
-Open the lesson above and try its mini test, then choose a practice level below.
+Try the short test at the end of the lesson. For more practice, choose a level below.

@@ -3,14 +3,12 @@ title: "Data and charts (Grade 8)"
 slug: data-and-charts-grade-8
 grade: 8
 chapter: g8-data-and-charts
-description: "Review Grade 8 maths with 4 worked examples and 10 practice problems with hints and solutions. Can a pie chart reveal missing counts? Read the central angles."
+description: "Explore data and charts (Grade 8) with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 8."
 ---
 
 ## Getting started
 
-Can a pie chart reveal missing counts? Read the central angles.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+In one class, 15 of the 50 pupils earned top marks. In another, 12 out of 40 did. Would you reach the same conclusion from a chart of the counts as from a chart of the percentages?
 
 ## Key ideas
 
@@ -21,16 +19,16 @@ Use a bar chart to compare groups and a line graph to follow change over time. I
 - **Quantitative data** are numbers that measure or count something (height, test marks, number of siblings, ...).
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Collecting and classifying data. Representing data in tables and charts
+### Example 1. Summarising a survey of reading preferences
 
 :::example
 A survey of $40$ students about their favourite type of book gives: Stories $16$, Science $12$, Poetry $4$, Other $8$. Find the relative frequencies and the matching sector angles of a pie chart.
 
-**What you need:** the sector angle is the relative frequency times $360^\circ$.
+**Key idea.** The sector angle is the relative frequency times $360^\circ$.
 
-**Steps:**
+**How to start**
 1. Divide each frequency by $40$.
 2. Multiply by $360^\circ$.
 
@@ -46,18 +44,16 @@ The relative frequency of each type is the number of students who chose it divid
 Check: $144+108+36+72=360$ and $40\%+30\%+10\%+20\%=100\%$.
 
 So the relative frequencies of the four types are $40\%$, $30\%$, $10\%$, $20\%$, and the matching angles are $144^\circ$, $108^\circ$, $36^\circ$, $72^\circ$.
-
-**Answer.** $40\%$, $30\%$, $10\%$, $20\%$; angles $144^\circ$, $108^\circ$, $36^\circ$, $72^\circ$.
 :::
 
-### Problem 2. Analysing statistical data from charts
+### Example 2. Comparing monthly rainfall
 
 :::example
 Suppose the rainfall (mm) in a region in months $6$, $7$, $8$, $9$ is $100$; $180$; $250$; $200$. Find the percentage increase from month $6$ to month $8$ and the percentage decrease from month $8$ to month $9$.
 
-**What you need:** percentage change $=\dfrac{\text{new}-\text{old}}{\text{old}}\cdot100\%$.
+**Key idea.** Percentage change $=\dfrac{\text{new}-\text{old}}{\text{old}}\cdot100\%$.
 
-**Steps:**
+**How to start**
 1. From month $6$ to month $8$: old is $100$, new is $250$.
 2. From month $8$ to month $9$: old is $250$, new is $200$.
 
@@ -73,11 +69,9 @@ $$\frac{200-250}{250}\cdot100\%=-20\%.$$
 A negative result means the rainfall fell by $20\%$.
 
 So the rainfall rose by $150\%$ from month $6$ to month $8$, then fell by $20\%$ from month $8$ to month $9$.
-
-**Answer.** Increase $150\%$; decrease $20\%$.
 :::
 
-### Problem 3. Choosing a method of collection
+### Example 3. Choosing how to collect data
 
 :::example
 Suggest a suitable way to collect data for each question:
@@ -90,12 +84,12 @@ b) The population of a province last year.
 
 a) We hand out a questionnaire or ask each student (direct collection), because these data do not exist anywhere yet.
 
-b) We look them up in an official source such as the yearbook of a statistics office (indirect collection), because we cannot count the people of a whole province ourselves.
+b) An official source such as a statistical yearbook gives the figures we need. Using existing records is an example of indirect data collection.
 
 So a) direct; b) indirect.
 :::
 
-### Problem 4. Reading a pie chart
+### Example 4. Reading breakfast choices from a pie chart
 
 :::example
 A pie chart shows the breakfast choices of $200$ students at the canteen: bread rolls $45\%$, sticky rice $30\%$, noodle soup $15\%$, other $10\%$. Find the number of students in each group. Which group is twice as large as the noodle soup group?
@@ -112,22 +106,48 @@ So bread rolls $90$ students, sticky rice $60$, noodle soup $30$, other $20$; th
 ## Common mistakes
 
 :::warning
-**Treating every number as quantitative data.** **Incorrect** "a telephone number is quantitative data". **Why?** It is only a label, and a total or mean of telephone numbers is meaningless. **Correction** It is qualitative data.
+**Treating every number as quantitative data.**
+
+**Common slip.** "a telephone number is quantitative data".
+
+**Why?** It is only a label, and a total or mean of telephone numbers is meaningless.
+
+**Try this instead.** It is qualitative data.
 :::
 
 :::warning
-**Comparing counts when the totals differ.** **Incorrect** "class A has $12$ excellent students and class B has $15$, so class B is better" when class A has $40$ students and class B has $60$. **Why?** $\dfrac{12}{40}=30\%$ but $\dfrac{15}{60}=25\%$. **Correction** Compare using percentages.
+**Comparing counts when the totals differ.**
+
+**Common slip.** "class A has $12$ excellent students and class B has $15$, so class B is better" when class A has $40$ students and class B has $60$.
+
+**Why?** $\dfrac{12}{40}=30\%$ but $\dfrac{15}{60}=25\%$.
+
+**Try this instead.** Compare using percentages.
 :::
 
 :::warning
-**Relative frequencies that do not add up to $100\%$.** **Incorrect** $20\%+30\%+15\%+30\%=95\%$ (one value copied wrongly). **Why?** If the groups cover everything without overlap, the total must be $100\%$. **Correction** Recount, $20\%+30\%+15\%+35\%=100\%$.
+**Relative frequencies that do not add up to $100\%$.**
+
+**Common slip.** $20\%+30\%+15\%+30\%=95\%$ (one value copied wrongly).
+
+**Why?** If the groups cover everything without overlap, the total must be $100\%$.
+
+**Try this instead.** Recount, $20\%+30\%+15\%+35\%=100\%$.
 :::
 
 :::warning
-**Dividing by the new value when finding a percentage increase.** **Incorrect** from $52$ to $56$ is an increase of $\dfrac{4}{56}\approx7.1\%$. **Why?** Percentage change is relative to the starting level. **Correction** $\dfrac{4}{52}\approx7.7\%$.
+**Dividing by the new value when finding a percentage increase.**
+
+**Common slip.** From $52$ to $56$ is an increase of $\dfrac{4}{56}\approx7.1\%$.
+
+**Why?** Percentage change is relative to the starting level.
+
+**Try this instead.** $\dfrac{4}{52}\approx7.7\%$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Check where the vertical axis starts and how much each interval represents. Do the values support the impression you got at first glance?
 
 ### Recall
 
@@ -135,9 +155,9 @@ So bread rolls $90$ students, sticky rice $60$, noodle soup $30$, other $20$; th
 A pie chart shows how $150$ students chose a club: Football $40\%$, Music $30\%$, Art $20\%$, Chess $10\%$. Find the number of students in each club.
 
 ::hint
-**What you need:** the number of students is the percentage times the total.
+**Key idea.** The number of students is the percentage times the total.
 
-**Steps:**
+**How to start**
 1. Write each percentage as a decimal.
 2. Multiply by $150$.
 
@@ -155,8 +175,6 @@ Chess is $10\%$: $150\cdot0.1=15$ (students).
 Check: $60+45+30+15=150$ (equal to the total number of students).
 
 So Football has $60$ students, Music $45$, Art $30$ and Chess $15$.
-
-**Answer.** $60$; $45$; $30$; $15$ students.
 :::
 
 :::exercise Recall
@@ -171,9 +189,9 @@ c) Number of students in each class of a school.
 d) Names of favourite songs.
 
 ::hint
-**What you need:** quantitative data are measured or counted numbers.
+**Key idea.** Quantitative data are measured or counted numbers.
 
-**Steps:**
+**How to start**
 1. Ask: are these numbers for which calculations make sense?
 2. Classify each kind of data.
 
@@ -203,9 +221,9 @@ a) The time each student in your class takes to travel from home to school.
 b) The average yearly rainfall of a city over the last $10$ years.
 
 ::hint
-**What you need:** collect directly when you can measure or ask yourself; indirectly when another organisation has already recorded the data.
+**Key idea.** Collect directly when you can measure or ask yourself; indirectly when another organisation has already recorded the data.
 
-**Steps:**
+**How to start**
 1. Ask: can we collect these data ourselves?
 2. If not, where could they come from?
 
@@ -223,9 +241,9 @@ So a) direct; b) indirect.
 The numbers of boys in five classes in grade 8 are recorded as $18$; $20$; $2.5$; $19$; $22$. Which value is not reasonable? Why?
 
 ::hint
-**What you need:** a number of people must be a whole number.
+**Key idea.** a number of people must be a whole number.
 
-**Steps:**
+**How to start**
 1. Ask: can there be half a student?
 2. Point out the unsuitable value.
 
@@ -233,17 +251,15 @@ The numbers of boys in five classes in grade 8 are recorded as $18$; $20$; $2.5$
 The number of boys is a count, so it must be a whole number. We see that $2.5$ is not a whole number, so it is not reasonable; it may be a recording error (perhaps $25$).
 
 So the value $2.5$ is not reasonable.
-
-**Answer.** $2.5$.
 :::
 
 :::exercise Understanding
 Class 8C has $50$ students, of whom $15$ achieved the grade "Very good". Class 8D has $40$ students, of whom $12$ achieved "Very good". Which class has the higher proportion of "Very good" students?
 
 ::hint
-**What you need:** when class sizes differ, compare using percentages.
+**Key idea.** When class sizes differ, compare using percentages.
 
-**Steps:**
+**How to start**
 1. Work out the proportion for each class.
 2. Compare the two proportions.
 
@@ -251,39 +267,35 @@ Class 8C has $50$ students, of whom $15$ achieved the grade "Very good". Class 8
 Class 8C has $\dfrac{15}{50}=30\%$; class 8D has $\dfrac{12}{40}=30\%$. The two proportions are equal.
 
 So the two classes have the same proportion of "Very good" students ($30\%$), even though the numbers differ.
-
-**Answer.** Equal ($30\%$).
 :::
 
 ### Application
 
 :::exercise Application
-Suppose a family spends $15$ million dong a month: food $40\%$, housing $25\%$, education $15\%$, other $20\%$. Find the amount for each item and the angle of the "housing" sector in a pie chart.
+Suppose a family spends $15$ million đồng a month: food $40\%$, housing $25\%$, education $15\%$, other $20\%$. Find the amount for each item and the angle of the "housing" sector in a pie chart.
 
 ::hint
-**What you need:** amount equals percentage times total; angle equals percentage times $360^\circ$.
+**Key idea.** Amount equals percentage times total; angle equals percentage times $360^\circ$.
 
-**Steps:**
+**How to start**
 1. Work out $15\cdot\dfrac{p}{100}$ for each item.
 2. Work out $25\%\cdot360^\circ$.
 
 ::solution
-We have: food $15\cdot0.4=6$ (million dong); housing $15\cdot0.25=3.75$ (million dong); education $15\cdot0.15=2.25$ (million dong); other $15\cdot0.2=3$ (million dong). The housing angle is $25\%\cdot360^\circ=90^\circ$.
+We have: food $15\cdot0.4=6$ (million đồng); housing $15\cdot0.25=3.75$ (million đồng); education $15\cdot0.15=2.25$ (million đồng); other $15\cdot0.2=3$ (million đồng). The housing angle is $25\%\cdot360^\circ=90^\circ$.
 
 Check: $6+3.75+2.25+3=15$.
 
-So the items are $6$; $3.75$; $2.25$; $3$ million dong and the housing sector is $90^\circ$.
-
-**Answer.** $6$; $3.75$; $2.25$; $3$ million dong; $90^\circ$.
+So the items are $6$; $3.75$; $2.25$; $3$ million đồng and the housing sector is $90^\circ$.
 :::
 
 :::exercise Application
 Suppose a student records the number of glasses of water drunk each day for five days: $6$; $8$; $5$; $8$; $7$. Build a frequency table of the values and say which value occurs most often.
 
 ::hint
-**What you need:** frequency is the number of times a value occurs.
+**Key idea.** Frequency is the number of times a value occurs.
 
-**Steps:**
+**How to start**
 1. List the different values.
 2. Count how many times each occurs.
 
@@ -303,9 +315,9 @@ a) How many students chose Maths?
 b) How many students chose other subjects, and what percentage is that?
 
 ::hint
-**What you need:** the number of students is $\dfrac{\text{angle}}{360^\circ}\cdot50$ or percentage times $50$.
+**Key idea.** The number of students is $\dfrac{\text{angle}}{360^\circ}\cdot50$ or percentage times $50$.
 
-**Steps:**
+**How to start**
 1. a) Find the relative frequency of Maths from the angle $108^\circ$.
 2. b) Find the number for English, then subtract the known groups from $50$.
 
@@ -315,45 +327,45 @@ a) The relative frequency of Maths is $\dfrac{108}{360}=30\%$, so $50\cdot0.3=15
 b) English has $50\cdot0.24=12$ students. The number choosing other subjects is $50-15-12-10=13$, which is $\dfrac{13}{50}=26\%$.
 
 So $15$ students chose Maths and $13$ students ($26\%$) chose other subjects.
-
-**Answer.** a) $15$ students. b) $13$ students, $26\%$.
 :::
 
 ### Challenge
 
 :::exercise Challenge
-The sales of shop A rise from $100$ to $120$ million dong, and the sales of shop B rise from $400$ to $440$ million dong. Which shop's sales rose more in money? Which grew faster in percentage? Why do the two answers differ?
+The sales of shop A rise from $100$ to $120$ million đồng, and the sales of shop B rise from $400$ to $440$ million đồng. Which shop's sales rose more in money? Which grew faster in percentage? Why do the two answers differ?
 
 ::hint
-**What you need:** the difference says how much money; the percentage says how much relative to the starting level.
+**Key idea.** The difference says how much money; the percentage says how much relative to the starting level.
 
-**Steps:**
+**How to start**
 1. Work out each shop's rise.
 2. Work out each shop's percentage increase and compare.
 
 ::solution
-Shop A rose by $120-100=20$ (million dong); shop B rose by $440-400=40$ (million dong), so B rose more in money. In percentage, A rose by $\dfrac{20}{100}=20\%$ and B by $\dfrac{40}{400}=10\%$, so A grew faster.
+Shop A rose by $120-100=20$ (million đồng); shop B rose by $440-400=40$ (million đồng), so B rose more in money. In percentage, A rose by $\dfrac{20}{100}=20\%$ and B by $\dfrac{40}{400}=10\%$, so A grew faster.
 
-The answers differ because B starts from a much larger level: the same rise of $1$ million dong is a smaller percentage for B.
+The answers differ because B starts from a much larger level: the same rise of $1$ million đồng is a smaller percentage for B.
 
 So B rose more in money, while A grew faster.
 
-**Answer.** B rose by $40$ million dong; A grew faster ($20\%$ against $10\%$).
+**Answer.** B rose by $40$ million đồng; A grew faster ($20\%$ against $10\%$).
 :::
 
 :::exercise Challenge
-A pie chart of 90 students has groups $A,B,C$. Sector $A$ has twice the angle of $B$; $C$ exceeds $B$ by $40^\circ$. Find the counts.
+A pie chart divides 90 pupils into groups $A$, $B$ and $C$. The angle for $A$ is twice the angle for $B$. The angle for $C$ is $40^\circ$ greater than the angle for $B$. How many pupils are in each group?
+
 ::hint
-Let $b$ be angle $B$ in degrees.
+Use the angle for $B$ as your unknown. What do the three angles add up to?
+
 ::solution
-$2b+b+b+40=360$, so $b=80$. The angles are $160^\circ,80^\circ,120^\circ$. Multiply each by $90/360$ to get 40,20,30. Check the sum is 90.
+If the angle for $B$ is $b$ degrees, then $2b+b+(b+40)=360$, giving $b=80$. The angles for $A$, $B$ and $C$ are $160^\circ$, $80^\circ$ and $120^\circ$. Each pupil accounts for $360^\circ/90=4^\circ$, so the groups have 40, 20 and 30 pupils respectively.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Collecting and classifying data. Representing data in tables and charts](lesson:g8-collecting-classifying-data)
 - [Analysing statistical data from charts](lesson:analysing-charts)
 
-Take the [chapter review test](review:g8-data-and-charts), then choose a practice level below.
+Ready to try the [chapter review test](review:g8-data-and-charts)? You can also choose a level below for more practice.

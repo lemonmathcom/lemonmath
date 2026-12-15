@@ -3,14 +3,12 @@ title: "Coordinate geometry in space"
 slug: coordinate-geometry-in-space-grade-12
 grade: 12
 chapter: coordinates-space
-description: "Review Grade 12 maths with 4 worked examples and 10 practice problems with hints and solutions. Three non-collinear points determine a unique plane. Which vector would you use to write its equation and test whether another point belongs to it?"
+description: "Explore coordinate geometry in space with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 12."
 ---
 
 ## Getting started
 
-Three non-collinear points determine a unique plane. Which vector would you use to write its equation and test whether another point belongs to it?
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+An aircraft climbs 10 m every second while travelling 80 m east and 60 m north. When it reaches 1,500 m above the runway, how far has it travelled horizontally in a straight line?
 
 ## Key ideas
 
@@ -63,16 +61,16 @@ $$(x-a)^2+(y-b)^2+(z-c)^2=R^2.$$
 - The equation $x^2+y^2+z^2-2ax-2by-2cz+d=0$ is the equation of a sphere if and only if $a^2+b^2+c^2-d>0$. The sphere then has centre $I(a, b, c)$ and radius $R=\sqrt{a^2+b^2+c^2-d}$.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. The equation of a plane
+### Example 1. Finding a plane from its intercepts
 
 :::example
 A plane meets the axes $Ox$, $Oy$, $Oz$ at $(2, 0, 0)$, $(0, -3, 0)$, $(0, 0, 6)$ respectively. Write its Cartesian equation.
 
-**What you need:** the intercept form $\dfrac{x}{a}+\dfrac{y}{b}+\dfrac{z}{c}=1$.
+**Key idea.** The intercept form $\dfrac{x}{a}+\dfrac{y}{b}+\dfrac{z}{c}=1$.
 
-**Steps:**
+**How to start**
 1. Substitute $a=2$, $b=-3$, $c=6$.
 2. Multiply both sides by $6$ to clear the fractions.
 
@@ -90,18 +88,16 @@ $$3x-2y+z=6\iff 3x-2y+z-6=0.$$
 Check: substituting $(2, 0, 0)$, $(0, -3, 0)$, $(0, 0, 6)$ into the left-hand side gives $6-6=0$, $6-6=0$, $6-6=0$ (satisfied).
 
 So the Cartesian equation of the plane is $3x-2y+z-6=0$.
-
-**Answer.** $3x-2y+z-6=0$.
 :::
 
-### Problem 2. The equation of a line in space
+### Example 2. Tracking an aircraft’s position above the ground
 
 :::example
 An aeroplane takes off from the point $O(0, 0, 0)$ and flies in a straight line, moving by the vector $\vec{v}=(80, 60, 10)$ every second (unit: metre). When it reaches a height of $1500$ m, how many kilometres from $O$ is the point on the ground directly below it?
 
-**What you need:** the position after $t$ seconds is $(80t, 60t, 10t)$.
+**Key idea.** The position after $t$ seconds is $(80t, 60t, 10t)$.
 
-**Steps:**
+**How to start**
 1. Solve $10t=1500$.
 2. The point on the ground is $(80t, 60t, 0)$; find its distance from $O$.
 
@@ -120,18 +116,16 @@ $$\sqrt{12000^2+9000^2}=\sqrt{144000000+81000000}=\sqrt{225000000}=15000\ (\text
 Converting units: $15000$ m $=15$ km.
 
 So when the aeroplane reaches a height of $1500$ m, the point on the ground directly below it is $15$ kilometres from $O$.
-
-**Answer.** $15$.
 :::
 
-### Problem 3. Angle formulas in space
+### Example 3. Finding the angle between two planes
 
 :::example
 Find the angle between the planes $(P): 2x-y+z-1=0$ and $(Q): x+y+2z+3=0$.
 
-**What you need:** $\cos\varphi=\dfrac{|\vec{n}_1\cdot\vec{n}_2|}{|\vec{n}_1||\vec{n}_2|}$.
+**Key idea.** $\cos\varphi=\dfrac{|\vec{n}_1\cdot\vec{n}_2|}{|\vec{n}_1||\vec{n}_2|}$.
 
-**Steps:**
+**How to start**
 1. $\vec{n}_1=(2, -1, 1)$, $\vec{n}_2=(1, 1, 2)$.
 2. Compute the cosine.
 
@@ -150,18 +144,16 @@ $$\cos\varphi=\frac{|3|}{\sqrt6\cdot\sqrt6}=\frac36=\frac12.$$
 Since $0^\circ\le\varphi\le90^\circ$, we have $\varphi=60^\circ$.
 
 So the angle between the planes $(P)$ and $(Q)$ is $60^\circ$.
-
-**Answer.** $60^\circ$.
 :::
 
-### Problem 4. The equation of a sphere
+### Example 4. Finding a sphere from the endpoints of a diameter
 
 :::example
 Write the equation of the sphere with diameter $AB$, where $A(2, -1, 3)$ and $B(0, 3, -1)$.
 
-**What you need:** the centre is the midpoint of $AB$ and $R=\dfrac{AB}{2}$.
+**Key idea.** The centre is the midpoint of $AB$ and $R=\dfrac{AB}{2}$.
 
-**Steps:**
+**How to start**
 1. Find the midpoint $I$.
 2. Find $AB$, then $R$.
 
@@ -174,17 +166,21 @@ $$I\left(\frac{2+0}{2}, \frac{-1+3}{2}, \frac{3+(-1)}{2}\right)=I(1, 1, 1).$$
 
 We have $\overrightarrow{AB}=(-2, 4, -4)$, so
 $$AB=\sqrt{(-2)^2+4^2+(-4)^2}=\sqrt{4+16+16}=6.$$
-It follows that $R=\dfrac62=3$.
+So $R=\dfrac62=3$.
 
 So the sphere has equation $(x-1)^2+(y-1)^2+(z-1)^2=9$.
-
-**Answer.** $(x-1)^2+(y-1)^2+(z-1)^2=9$.
 :::
 
 ## Common mistakes
 
 :::warning
-**A wrong sign when substituting the point.** **Incorrect** the plane through $M(1, -2, 3)$ with $\vec{n}=(2, -1, 4)$ written as $2(x-1)-(y-2)+4(z-3)=0$. **Why?** $y-y_0=y-(-2)=y+2$. **Correction** $2(x-1)-(y+2)+4(z-3)=0$.
+**A wrong sign when substituting the point.**
+
+**Common slip.** The plane through $M(1, -2, 3)$ with $\vec{n}=(2, -1, 4)$ written as $2(x-1)-(y-2)+4(z-3)=0$.
+
+**Why?** $y-y_0=y-(-2)=y+2$.
+
+**Try this instead.** $2(x-1)-(y+2)+4(z-3)=0$.
 :::
 
 :::warning
@@ -192,14 +188,28 @@ So the sphere has equation $(x-1)^2+(y-1)^2+(z-1)^2=9$.
 :::
 
 :::warning
-**Forgetting $D$ or the square root in the distance formula.** **Incorrect** $d(M, (ABC))=\dfrac{|6+6+6|}{3}=6$ or $\dfrac{12}{9}$. **Why?** The numerator is the whole left-hand side $Ax_0+By_0+Cz_0+D$, and the denominator is $\sqrt{A^2+B^2+C^2}$. **Correction** $\dfrac{12}{3}=4$.
+**Forgetting $D$ or the square root in the distance formula.**
+
+**Common slip.** $d(M, (ABC))=\dfrac{|6+6+6|}{3}=6$ or $\dfrac{12}{9}$.
+
+**Why?** The numerator is the whole left-hand side $Ax_0+By_0+Cz_0+D$, and the denominator is $\sqrt{A^2+B^2+C^2}$.
+
+**Try this instead.** $\dfrac{12}{3}=4$.
 :::
 
 :::warning
-**Confusing $R$ with $R^2$.** **Incorrect** the sphere with centre $I(1, -2, 3)$ and radius $4$ is $(x-1)^2+(y+2)^2+(z-3)^2=4$. **Why?** The right-hand side is the square of the radius, not the radius itself. **Correction** The right-hand side is $R^2=16$.
+**Confusing $R$ with $R^2$.**
+
+**Common slip.** The sphere with centre $I(1, -2, 3)$ and radius $4$ is $(x-1)^2+(y+2)^2+(z-3)^2=4$.
+
+**Why?** The right-hand side is the square of the radius, not the radius itself.
+
+**Try this instead.** The right-hand side is $R^2=16$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Substitute a known point into your equation. Then check that the direction vector of the line or the normal to the plane points the right way.
 
 ### Recall
 
@@ -207,9 +217,9 @@ So the sphere has equation $(x-1)^2+(y-1)^2+(z-1)^2=9$.
 Write the equation of the plane through $M(2, 1, -1)$ with normal vector $\vec{n}=(1, -3, 2)$.
 
 ::hint
-**What you need:** $A(x-x_0)+B(y-y_0)+C(z-z_0)=0$.
+**Key idea.** $A(x-x_0)+B(y-y_0)+C(z-z_0)=0$.
 
-**Steps:**
+**How to start**
 1. Substitute $x_0=2$, $y_0=1$, $z_0=-1$ and $A=1$, $B=-3$, $C=2$.
 2. Expand and simplify.
 
@@ -223,17 +233,15 @@ $$\begin{aligned}1\cdot(x-2)-3(y-1)+2(z+1)&=0\\ x-2-3y+3+2z+2&=0\\ x-3y+2z+3&=0.
 Check: substituting the coordinates of $M$ into the left-hand side gives $2-3\cdot1+2\cdot(-1)+3=2-3-2+3=0$ (satisfied).
 
 So the required plane is $x-3y+2z+3=0$.
-
-**Answer.** $x-3y+2z+3=0$.
 :::
 
 :::exercise Recall
 Write the equation of the sphere with centre $I(-1, 2, 0)$ and radius $3$. Is the point $A(1, 3, 2)$ inside, on or outside the sphere?
 
 ::hint
-**What you need:** $(x-a)^2+(y-b)^2+(z-c)^2=R^2$; compare $IA$ with $R$.
+**Key idea.** $(x-a)^2+(y-b)^2+(z-c)^2=R^2$; compare $IA$ with $R$.
 
-**Steps:**
+**How to start**
 1. Substitute $a=-1$, $b=2$, $c=0$, $R=3$.
 2. Compute $IA^2$.
 
@@ -244,14 +252,12 @@ $$(x-a)^2+(y-b)^2+(z-c)^2=R^2.$$
 With centre $I(-1, 2, 0)$ and $R=3$, we have
 $$(x+1)^2+(y-2)^2+z^2=9.$$
 
-To decide where the point $A(1, 3, 2)$ lies relative to the sphere, we compare $IA$ with $R$. We have $\overrightarrow{IA}=(2, 1, 2)$, so
+To determine whether the point $A(1, 3, 2)$ lies inside, on or outside the sphere, we compare the distance $IA$ with the radius $R$. We have $\overrightarrow{IA}=(2, 1, 2)$, so
 $$IA^2=2^2+1^2+2^2=9=R^2.$$
 
-It follows that $IA=R$ (since $IA>0$ and $R>0$). Hence $A$ lies on the sphere.
+So $IA=R$ (since $IA>0$ and $R>0$). Hence $A$ lies on the sphere.
 
 So the sphere has equation $(x+1)^2+(y-2)^2+z^2=9$ and the point $A$ lies on the sphere.
-
-**Answer.** $(x+1)^2+(y-2)^2+z^2=9$; $A$ lies on the sphere.
 :::
 
 ### Understanding
@@ -260,9 +266,9 @@ So the sphere has equation $(x+1)^2+(y-2)^2+z^2=9$ and the point $A$ lies on the
 Write parametric equations of the line through $A(2, -1, 3)$ with direction vector $\vec{u}=(1, 4, -2)$. Find the point for $t=-1$ and check whether $B(4, 7, -1)$ lies on the line.
 
 ::hint
-**What you need:** $x=x_0+at$, $y=y_0+bt$, $z=z_0+ct$.
+**Key idea.** $x=x_0+at$, $y=y_0+bt$, $z=z_0+ct$.
 
-**Steps:**
+**How to start**
 1. Write the parametric equations.
 2. Substitute $t=-1$.
 3. Find $t$ from the x-coordinate of $B$, then check the other two coordinates.
@@ -279,17 +285,15 @@ $$y=-1+4\cdot2=7,\qquad z=3-2\cdot2=-1.$$
 These agree with the $y$- and $z$-coordinates of $B$.
 
 So the point for $t=-1$ is $(1, -5, 5)$ and $B$ lies on the line (for $t=2$).
-
-**Answer.** $(1, -5, 5)$; $B$ lies on the line (for $t=2$).
 :::
 
 :::exercise Understanding
 Find the angle between $d_1: x=1+t$, $y=2t$, $z=-t$ and $d_2: \dfrac{x-1}{2}=\dfrac{y}{-1}=\dfrac{z+3}{1}$ (to one decimal place of a degree).
 
 ::hint
-**What you need:** $\cos\varphi=\dfrac{|\vec{u}_1\cdot\vec{u}_2|}{|\vec{u}_1||\vec{u}_2|}$.
+**Key idea.** $\cos\varphi=\dfrac{|\vec{u}_1\cdot\vec{u}_2|}{|\vec{u}_1||\vec{u}_2|}$.
 
-**Steps:**
+**How to start**
 1. Read off $\vec{u}_1=(1, 2, -1)$, $\vec{u}_2=(2, -1, 1)$.
 2. Compute the scalar product and the two lengths.
 
@@ -307,17 +311,15 @@ $$\cos\varphi=\frac{|-1|}{\sqrt6\cdot\sqrt6}=\frac16.$$
 Hence $\varphi\approx80.4^\circ$.
 
 So the angle between $d_1$ and $d_2$ is about $80.4^\circ$.
-
-**Answer.** About $80.4^\circ$.
 :::
 
 :::exercise Understanding
 Write the equation of the line $d$ through $M(1, -1, 2)$ perpendicular to $(P): 2x-y+3z+5=0$. Find the point where $d$ meets $(P)$.
 
 ::hint
-**What you need:** if $d\perp(P)$ then $\vec{u}_d=\vec{n}_P$; for the intersection, substitute the parametric equations into $(P)$.
+**Key idea.** If $d\perp(P)$ then $\vec{u}_d=\vec{n}_P$; for the intersection, substitute the parametric equations into $(P)$.
 
-**Steps:**
+**How to start**
 1. Write $d$ with $\vec{u}=(2, -1, 3)$.
 2. Substitute into $(P)$ and solve for $t$.
 
@@ -331,8 +333,6 @@ $$2(1+2t)-(-1-t)+3(2+3t)+5=14+14t=0\iff t=-1.$$
 Substituting $t=-1$ into the equations of $d$: $x=1-2=-1$, $y=-1+1=0$, $z=2-3=-1$.
 
 So the point where $d$ meets $(P)$ is $(-1, 0, -1)$.
-
-**Answer.** $(-1, 0, -1)$.
 :::
 
 ### Application
@@ -341,9 +341,9 @@ So the point where $d$ meets $(P)$ is $(-1, 0, -1)$.
 Find the angle between the line $\Delta: \dfrac{x-1}{2}=\dfrac{y+1}{-2}=\dfrac{z}{1}$ and the plane $(Oxy)$ (to one decimal place of a degree).
 
 ::hint
-**What you need:** $(Oxy)$ has normal vector $\vec{k}=(0, 0, 1)$.
+**Key idea.** $(Oxy)$ has normal vector $\vec{k}=(0, 0, 1)$.
 
-**Steps:**
+**How to start**
 1. $\vec{u}=(2, -2, 1)$, $|\vec{u}|=3$.
 2. Compute $\sin\varphi$.
 
@@ -361,8 +361,6 @@ $$\sin\varphi=\frac{|1|}{3\cdot1}=\frac13.$$
 Hence $\varphi\approx19.5^\circ$.
 
 So the angle between the line $\Delta$ and the plane $(Oxy)$ is about $19.5^\circ$.
-
-**Answer.** About $19.5^\circ$.
 :::
 
 :::exercise Application
@@ -377,9 +375,9 @@ c) The angle $\varphi$ between the planes $(A'BD)$ and $(ABCD)$ satisfies $\cos\
 d) The angle between the lines $AC'$ and $BD$ is $60^\circ$.
 
 ::hint
-**What you need:** the three angle formulas; $(A'BD): x+y+z-1=0$ (intercept form).
+**Key idea.** The three angle formulas; $(A'BD): x+y+z-1=0$ (intercept form).
 
-**Steps:**
+**How to start**
 1. Write the vectors $\overrightarrow{AC}$, $\overrightarrow{B'D'}$, $\overrightarrow{A'C}$, $\overrightarrow{AC'}$, $\overrightarrow{BD}$ in coordinates.
 2. Use the right formula for each kind of angle.
 
@@ -406,9 +404,9 @@ So claims a), c) are true; claims b), d) are false.
 Decide the position of the lines $d_1: x=1+t$, $y=1-t$, $z=2t$ and $d_2: x=1+2s$, $y=-2+s$, $z=5-s$. If they intersect, find the point of intersection.
 
 ::hint
-**What you need:** if the direction vectors are not parallel, solve the system in $t$, $s$.
+**Key idea.** If the direction vectors are not parallel, solve the system in $t$, $s$.
 
-**Steps:**
+**How to start**
 1. Compare $(1, -1, 2)$ and $(2, 1, -1)$.
 2. Solve the first two equations, then test the third.
 
@@ -425,8 +423,6 @@ Substituting $t=2$, $s=1$ into the third equation: $2\cdot2=4$ and $5-1=4$, whic
 Substituting $t=2$ into $d_1$: $x=1+2=3$, $y=1-2=-1$, $z=2\cdot2=4$. (Substituting $s=1$ into $d_2$ also gives $(3, -1, 4)$.)
 
 So $d_1$ and $d_2$ intersect at the point $(3, -1, 4)$.
-
-**Answer.** They intersect at $(3, -1, 4)$.
 :::
 
 ### Challenge
@@ -435,16 +431,16 @@ So $d_1$ and $d_2$ intersect at the point $(3, -1, 4)$.
 The pyramid $S.ABCD$ has a rectangular base with $AB=3$, $AD=4$, $SA$ perpendicular to the base and $SA=5$. Find the angle between $SC$ and the base, and the angle between $SC$ and the plane $(SAB)$ (to one decimal place of a degree).
 
 ::hint
-**What you need:** put $A$ at the origin; $(ABCD)$ is $(Oxy)$ and $(SAB)$ is $(Ozx): y=0$.
+**Key idea.** Put $A$ at the origin; $(ABCD)$ is $(Oxy)$ and $(SAB)$ is $(Ozx): y=0$.
 
-**Steps:**
+**How to start**
 1. $B(3, 0, 0)$, $D(0, 4, 0)$, $S(0, 0, 5)$, $C(3, 4, 0)$.
 2. $\overrightarrow{SC}=(3, 4, -5)$; use $\sin\varphi$ with $(0, 0, 1)$ and $(0, 1, 0)$.
 
 ::solution
 Since $SA$ is perpendicular to the base and the base is a rectangle, we choose coordinates $A(0, 0, 0)$, $B(3, 0, 0)$, $D(0, 4, 0)$, $S(0, 0, 5)$. Then $C(3, 4, 0)$ and $\overrightarrow{SC}=(3, 4, -5)$.
 
-We have $|\overrightarrow{SC}|=\sqrt{9+16+25}=\sqrt{50}=5\sqrt2$.
+$|\overrightarrow{SC}|=\sqrt{9+16+25}=\sqrt{50}=5\sqrt2$.
 
 Angle between $SC$ and the base. The base $(ABCD)$ has equation $z=0$, so it has normal vector $\vec{k}=(0, 0, 1)$. Let $\varphi_1$ be the required angle; then
 $$\sin\varphi_1=\frac{|\overrightarrow{SC}\cdot\vec{k}|}{|\overrightarrow{SC}|\cdot|\vec{k}|}=\frac{5}{5\sqrt2}=\frac{\sqrt2}{2},$$
@@ -455,25 +451,25 @@ $$\sin\varphi_2=\frac{|\overrightarrow{SC}\cdot\vec{j}|}{|\overrightarrow{SC}|\c
 so $\varphi_2\approx34.4^\circ$.
 
 So the angle between $SC$ and the base is $45^\circ$, and the angle between $SC$ and the plane $(SAB)$ is about $34.4^\circ$.
-
-**Answer.** $45^\circ$ and about $34.4^\circ$.
 :::
 
 :::exercise Challenge
-Find the plane through $A(1,0,0),B(0,2,0),C(0,0,3)$ and $d(O,(ABC))$.
+Find an equation of the plane through $A(1,0,0)$, $B(0,2,0)$ and $C(0,0,3)$. How far is the plane from the origin $O$?
+
 ::hint
-Compute $\vec{AB}\times\vec{AC}$, then use the distance formula.
+Form two vectors in the plane. Their cross product gives a normal vector, which you can use in the distance formula.
+
 ::solution
-The normal is $(6,3,2)$, so $6x+3y+2z-6=0$. The distance is $6/7$. Check A, B and C satisfy the equation.
+The vectors $\vec{AB}=(-1,2,0)$ and $\vec{AC}=(-1,0,3)$ have cross product $(6,3,2)$. Using $A$ gives the plane $6x+3y+2z-6=0$. The distance from the origin is $6/\sqrt{6^2+3^2+2^2}=6/7$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [The equation of a plane](lesson:plane-equation)
 - [The equation of a line in space](lesson:line-equation-space)
 - [Angle formulas in space](lesson:angle-formulas-space)
 - [The equation of a sphere](lesson:sphere-equation)
 
-Take the [chapter review test](review:coordinates-space), then choose a practice level below.
+Ready to try the [chapter review test](review:coordinates-space)? You can also choose a level below for more practice.

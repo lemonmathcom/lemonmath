@@ -3,19 +3,17 @@ title: "Polynomials in several variables"
 slug: polynomials-in-several-variables-grade-8
 grade: 8
 chapter: g8-polynomials
-description: "Review Grade 8 maths with 4 worked examples and 10 practice problems with hints and solutions. What information can cancellation of quadratic terms reveal? Simplify before substituting values."
+description: "Explore polynomials in several variables with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 8."
 ---
 
 ## Getting started
 
-What information can cancellation of quadratic terms reveal? Simplify before substituting values.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+Can a long expression full of $x$ and $y$ have the same value for every pair of numbers you choose? In the ninth practice problem, look for terms that cancel as soon as you remove the brackets.
 
 ## Key ideas
 
 :::definition Monomial
-A **monomial** is an expression that is just a number, or just a variable, or a product of numbers and variables (with the variables raised to natural-number powers).
+A **monomial** is a number, a variable or a product of numbers and variables raised to non-negative integer powers. A non-zero constant has degree $0$. The zero polynomial has no degree in this guide.
 :::
 
 :::definition Monomial in simplest form, coefficient, variable part, degree
@@ -36,12 +34,6 @@ To add (subtract) like monomials, add (subtract) the coefficients and keep the v
 :::theorem Multiplying two monomials
 To multiply two monomials, multiply the coefficients together and multiply the variable parts together (for the same variable, add the exponents):
 $$(a\,x^m y^n)\cdot(b\,x^p y^q)=ab\,x^{m+p}y^{n+q}.$$
-:::
-
-:::definition Monomial
-A **monomial** is an expression consisting of a number, or a variable, or a product of numbers and variables (each variable may have a positive whole-number exponent).
-
-In a simplified monomial, the number in front is the **coefficient** and the rest is the **variable part**. The **degree of a monomial** (other than $0$) is the sum of the exponents of all its variables. A non-zero number is a monomial of degree $0$.
 :::
 
 :::definition Polynomial
@@ -65,9 +57,9 @@ Then simplify by adding like terms.
 Let $A$ and $B$ be monomials with $B\neq0$. We say that $A$ is **divisible** by $B$ if every variable of $B$ is also a variable of $A$, with an exponent no larger than its exponent in $A$. The quotient $A\div B$ is then a monomial.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Monomials
+### Example 1. Reading the coefficient and degree of a monomial
 
 :::example
 For the monomial $-4x^3yz^2$, give:
@@ -78,9 +70,9 @@ b) its variable part;
 
 c) its degree.
 
-**What you need:** the coefficient is the number in front; the degree is the sum of the exponents (remember $y=y^1$).
+**Key idea.** The coefficient is the number in front; the degree is the sum of the exponents (remember $y=y^1$).
 
-**Steps:**
+**How to start**
 1. Find the number in front.
 2. Write the variable part that is left.
 3. Add the exponents $3$, $1$, $2$.
@@ -96,18 +88,16 @@ b) The variable part consists of the variables with their exponents, that is $x^
 c) The degree is the sum of the exponents of the variables: $3+1+2=6$ (the variable $y$ has exponent $1$).
 
 So the coefficient is $-4$, the variable part is $x^3yz^2$ and the degree is $6$.
-
-**Answer.** a) $-4$; b) $x^3yz^2$; c) $6$.
 :::
 
-### Problem 2. Polynomials. Adding and subtracting polynomials
+### Example 2. Adding and subtracting polynomials
 
 :::example
 Let $M=x^2+2xy-y^2$ and $N=3x^2-xy+2y^2$. Find $M+N$ and $M-N$.
 
-**What you need:** adding and subtracting polynomials in two variables works just as for one variable.
+**Key idea.** Adding and subtracting polynomials in two variables works just as for one variable.
 
-**Steps:**
+**How to start**
 1. Add the terms with the same variable part $x^2$, $xy$, $y^2$.
 2. For $M-N$, change the signs of the terms of $N$.
 
@@ -116,15 +106,13 @@ Let $M=x^2+2xy-y^2$ and $N=3x^2-xy+2y^2$. Find $M+N$ and $M-N$.
 To add two polynomials, we remove the brackets and group the like terms.
 $$\begin{aligned}M+N&=(x^2+2xy-y^2)+(3x^2-xy+2y^2)\\&=(x^2+3x^2)+(2xy-xy)+(-y^2+2y^2)\\&=4x^2+xy+y^2.\end{aligned}$$
 
-To subtract, brackets preceded by a minus sign are removed by changing the sign of every term inside.
+When a minus sign comes before a pair of brackets, change the sign of every term inside as you remove them.
 $$\begin{aligned}M-N&=(x^2+2xy-y^2)-(3x^2-xy+2y^2)\\&=x^2+2xy-y^2-3x^2+xy-2y^2\\&=(x^2-3x^2)+(2xy+xy)+(-y^2-2y^2)\\&=-2x^2+3xy-3y^2.\end{aligned}$$
 
 So $M+N=4x^2+xy+y^2$ and $M-N=-2x^2+3xy-3y^2$.
-
-**Answer.** $4x^2+xy+y^2$; $-2x^2+3xy-3y^2$.
 :::
 
-### Problem 3. Multiplying polynomials. Dividing a polynomial by a monomial
+### Example 3. Dividing each term by a monomial
 
 :::example
 Carry out the divisions:
@@ -135,9 +123,9 @@ b) $(15x^4y^3-10x^2y^2+5xy)\div(5xy)$.
 
 c) $(8x^3-4x^2+6x)\div(2x)$.
 
-**What you need:** divide the coefficients, divide powers of the same variable ($x^m\div x^n=x^{m-n}$); to divide a polynomial by a monomial, divide each term.
+**Key idea.** Divide the coefficients, divide powers of the same variable ($x^m\div x^n=x^{m-n}$); to divide a polynomial by a monomial, divide each term.
 
-**Steps:**
+**How to start**
 1. Divide the coefficients.
 2. Divide the powers of the same variable, then add the quotients.
 
@@ -155,11 +143,9 @@ c) Divide each term by $2x$:
 $$(8x^3-4x^2+6x)\div(2x)=8x^3\div(2x)-4x^2\div(2x)+6x\div(2x)=4x^2-2x+3.$$
 
 So a) $-3x^2y$; b) $3x^3y^2-2xy+1$; c) $4x^2-2x+3$.
-
-**Answer.** a) $-3x^2y$. b) $3x^3y^2-2xy+1$. c) $4x^2-2x+3$.
 :::
 
-### Problem 4. Recognising monomials
+### Example 4. Which expressions are monomials?
 
 :::example
 Of the expressions $5$, $-x^2y$, $2x+3$, $\dfrac{4}{y}$, $\dfrac{1}{3}xy^2$, which are monomials?
@@ -184,11 +170,23 @@ So there are three monomials: $5$, $-x^2y$ and $\dfrac{1}{3}xy^2$.
 :::
 
 :::warning
-**Not changing signs when removing a bracket with a minus sign.** **Incorrect** $(x^2-3x)-(2x^2-x)=x^2-3x-2x^2-x$. **Why?** The $-$ sign in front of the bracket acts on both $2x^2$ and $-x$. **Correction** $x^2-3x-2x^2+x=-x^2-2x$.
+**Not changing signs when removing a bracket with a minus sign.**
+
+**Common slip.** $(x^2-3x)-(2x^2-x)=x^2-3x-2x^2-x$.
+
+**Why?** The $-$ sign in front of the bracket acts on both $2x^2$ and $-x$.
+
+**Try this instead.** $x^2-3x-2x^2+x=-x^2-2x$.
 :::
 
 :::warning
-**Wrong sign when multiplying by a negative.** **Incorrect** $-2x(x-3)=-2x^2-6x$. **Why?** $(-2x)\cdot(-3)=+6x$. **Correction** $-2x(x-3)=-2x^2+6x$.
+**Wrong sign when multiplying by a negative.**
+
+**Common slip.** $-2x(x-3)=-2x^2-6x$.
+
+**Why?** $(-2x)\cdot(-3)=+6x$.
+
+**Try this instead.** $-2x(x-3)=-2x^2+6x$.
 :::
 
 :::warning
@@ -196,6 +194,8 @@ So there are three monomials: $5$, $-x^2y$ and $\dfrac{1}{3}xy^2$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Try $x=2$ and $y=1$ in both expressions. A mismatch reveals an error. A match is a useful check, but you still need the algebra to prove the identity.
 
 ### Recall
 
@@ -209,9 +209,9 @@ b) $-x^2yz$.
 c) $15$.
 
 ::hint
-**What you need:** the degree of a monomial is the sum of the exponents of its variables; a non-zero number has degree $0$.
+**Key idea.** The degree of a monomial is the sum of the exponents of its variables; a non-zero number has degree $0$.
 
-**Steps:**
+**How to start**
 1. Write the monomial as "number times variable part".
 2. Add the exponents.
 
@@ -223,8 +223,6 @@ b) Coefficient $-1$, degree $2+1+1=4$.
 c) Coefficient $15$, degree $0$.
 
 So a) $6$ and $5$; b) $-1$ and $4$; c) $15$ and $0$.
-
-**Answer.** a) $6$; $5$. b) $-1$; $4$. c) $15$; $0$.
 :::
 
 :::exercise Recall
@@ -237,9 +235,9 @@ b) $-2xy(x^2-3y+1)$.
 c) $\dfrac12x(4x^2-6x+2)$.
 
 ::hint
-**What you need:** multiply the monomial by each term of the polynomial; $x^m\cdot x^n=x^{m+n}$.
+**Key idea.** Multiply the monomial by each term of the polynomial; $x^m\cdot x^n=x^{m+n}$.
 
-**Steps:**
+**How to start**
 1. Multiply the monomial by the first, second and third terms.
 2. Watch the sign of each product.
 
@@ -256,8 +254,6 @@ c) Multiply $\dfrac12x$ by each term in the bracket:
 $$\frac12x(4x^2-6x+2)=\frac12x\cdot4x^2-\frac12x\cdot6x+\frac12x\cdot2=2x^3-3x^2+x.$$
 
 So a) $6x^3-15x^2$; b) $-2x^3y+6xy^2-2xy$; c) $2x^3-3x^2+x$.
-
-**Answer.** a) $6x^3-15x^2$. b) $-2x^3y+6xy^2-2xy$. c) $2x^3-3x^2+x$.
 :::
 
 ### Understanding
@@ -266,9 +262,9 @@ So a) $6x^3-15x^2$; b) $-2x^3y+6xy^2-2xy$; c) $2x^3-3x^2+x$.
 Of the expressions $-3$, $x^2y$, $x-2y$, $\dfrac{5}{x}$, $\dfrac{2}{3}ab$, $y^3$, which are monomials?
 
 ::hint
-**What you need:** a monomial is a number, a variable, or a product of numbers and variables.
+**Key idea.** a monomial is a number, a variable, or a product of numbers and variables.
 
-**Steps:**
+**How to start**
 1. See whether the expression contains an addition or a subtraction.
 2. See whether any variable is in a denominator.
 
@@ -288,8 +284,6 @@ The expression $\dfrac23ab$ is a product of a number and variables, so it is a m
 The expression $y^3$ is a power of a variable, so it is a monomial.
 
 So the monomials are $-3$, $x^2y$, $\dfrac23ab$, $y^3$.
-
-**Answer.** $-3$, $x^2y$, $\dfrac23ab$, $y^3$.
 :::
 
 :::exercise Understanding
@@ -300,9 +294,9 @@ a) $6xy^2+(-2xy^2)+xy^2$.
 b) $9x^3y-4x^3y-x^3y$.
 
 ::hint
-**What you need:** for like monomials, add or subtract the coefficients and keep the variable part.
+**Key idea.** For like monomials, add or subtract the coefficients and keep the variable part.
 
-**Steps:**
+**How to start**
 1. Check that the monomials have the same variable part.
 2. Work out the algebraic sum of the coefficients.
 
@@ -316,17 +310,15 @@ b) We have
 $$9x^3y-4x^3y-x^3y=(9-4-1)x^3y=4x^3y.$$
 
 So a) the result is $5xy^2$; b) the result is $4x^3y$.
-
-**Answer.** a) $5xy^2$; b) $4x^3y$.
 :::
 
 :::exercise Understanding
 Let $A=2x^2-3x+5$ and $B=-x^2+4x-1$. Find $A+B$ and $A-B$.
 
 ::hint
-**What you need:** $A-B=A+(-B)$; when removing a bracket with a $-$ sign, change the signs.
+**Key idea.** $A-B=A+(-B)$; when removing a bracket with a $-$ sign, change the signs.
 
-**Steps:**
+**How to start**
 1. Write $A+B$ and collect like terms.
 2. Write $A-B$, change the signs of the terms of $B$, then collect.
 
@@ -338,30 +330,26 @@ To subtract, when removing brackets preceded by a minus sign we change the sign 
 $$\begin{aligned}A-B&=(2x^2-3x+5)-(-x^2+4x-1)\\&=2x^2-3x+5+x^2-4x+1\\&=(2x^2+x^2)+(-3x-4x)+(5+1)\\&=3x^2-7x+6.\end{aligned}$$
 
 So $A+B=x^2+x+4$ and $A-B=3x^2-7x+6$.
-
-**Answer.** $x^2+x+4$; $3x^2-7x+6$.
 :::
 
 ### Application
 
 :::exercise Application
-Suppose a shop sells $(2x+5)$ kg of rice per day at $(x+3)$ thousand dong per kilogram. Write a polynomial for the daily takings (in thousand dong), then find it when $x=10$.
+Suppose a shop sells $(2x+5)$ kg of rice per day at $(x+3)$ thousand đồng per kilogram. Write a polynomial for the daily takings (in thousand đồng), then find it when $x=10$.
 
 ::hint
-**What you need:** takings $=$ number of kilograms $\times$ price per kilogram.
+**Key idea.** Takings $=$ number of kilograms $\times$ price per kilogram.
 
-**Steps:**
+**How to start**
 1. Multiply the two polynomials.
 2. Substitute $x=10$.
 
 ::solution
-The takings are $(2x+5)(x+3)=2x^2+6x+5x+15=2x^2+11x+15$ (thousand dong).
+The takings are $(2x+5)(x+3)=2x^2+6x+5x+15=2x^2+11x+15$ (thousand đồng).
 
-When $x=10$, the takings are $2\cdot100+11\cdot10+15=325$ (thousand dong). (Check: $25\cdot13=325$.)
+When $x=10$, the takings are $2\cdot100+11\cdot10+15=325$ (thousand đồng). (Check: $25\cdot13=325$.)
 
-So the takings are $2x^2+11x+15$ thousand dong, which equals $325$ thousand dong when $x=10$.
-
-**Answer.** $2x^2+11x+15$; $325$ thousand dong.
+So the takings are $2x^2+11x+15$ thousand đồng, which equals $325$ thousand đồng when $x=10$.
 :::
 
 :::exercise Application
@@ -374,9 +362,9 @@ b) $(-2x)\cdot(3x^2)=-6x^2$.
 c) The degree of the monomial $5x^3y$ is $3$.
 
 ::hint
-**What you need:** adding like monomials keeps the variable part; multiplying monomials adds the exponents; the degree is the sum of the exponents.
+**Key idea.** Adding like monomials keeps the variable part; multiplying monomials adds the exponents; the degree is the sum of the exponents.
 
-**Steps:**
+**How to start**
 1. See which rule each part should use.
 2. Check by replacing $x$ with $2$.
 
@@ -393,17 +381,15 @@ $$(-2x)\cdot(3x^2)=(-2\cdot3)\cdot x^3=-6x^3.$$
 c) The degree of a monomial is the sum of the exponents of its variables. Ha forgot the exponent of $y$ (which is $1$). The correct work is that the degree of $5x^3y$ is $3+1=4$.
 
 So Ha made a mistake in all three parts; the correct results are a) $7x^2$; b) $-6x^3$; c) degree $4$.
-
-**Answer.** a) $7x^2$; b) $-6x^3$; c) degree $4$.
 :::
 
 :::exercise Application
 Find the polynomial $C$ such that $C+(x^2-2xy)=3x^2+xy-y^2$.
 
 ::hint
-**What you need:** if $C+B=A$ then $C=A-B$.
+**Key idea.** If $C+B=A$ then $C=A-B$.
 
-**Steps:**
+**How to start**
 1. Write $C=(3x^2+xy-y^2)-(x^2-2xy)$.
 2. Remove the brackets (changing signs), then simplify.
 
@@ -415,8 +401,6 @@ Removing the brackets preceded by a minus sign (changing the sign of every term 
 $$\begin{aligned}C&=3x^2+xy-y^2-x^2+2xy\\&=(3x^2-x^2)+(xy+2xy)-y^2\\&=2x^2+3xy-y^2.\end{aligned}$$
 
 So $C=2x^2+3xy-y^2$.
-
-**Answer.** $C=2x^2+3xy-y^2$.
 :::
 
 ### Challenge
@@ -427,34 +411,34 @@ $$E=(4x^2-3xy+y^2+7)+(-x^2+2xy-3y^2)-(3x^2-xy-2y^2)$$
 does not depend on $x$ or $y$.
 
 ::hint
-**What you need:** simplify the polynomial; if every term containing a variable cancels, only a number remains.
+**Key idea.** Simplify the polynomial; if every term containing a variable cancels, only a number remains.
 
-**Steps:**
+**How to start**
 1. Remove the brackets, changing signs in the third bracket.
 2. Group the terms with the same variable part $x^2$, $xy$, $y^2$.
 
 ::solution
-We have $E=4x^2-3xy+y^2+7-x^2+2xy-3y^2-3x^2+xy+2y^2$. Grouping like terms:
+$E=4x^2-3xy+y^2+7-x^2+2xy-3y^2-3x^2+xy+2y^2$. Grouping like terms:
 $$\begin{aligned} E&=(4x^2-x^2-3x^2)+(-3xy+2xy+xy)+(y^2-3y^2+2y^2)+7\\ &=0+0+0+7=7. \end{aligned}$$
 So $E=7$ for all $x$, $y$, and the value of $E$ does not depend on $x$ or $y$.
-
-**Answer.** $E=7$.
 :::
 
 :::exercise Challenge
-Given $x+y=7$ and $(2x-y)(x+3y)-(x-y)(2x+5y)=42$, find $x,y$.
+Find $x$ and $y$ if $x+y=7$ and $(2x-y)(x+3y)-(x-y)(2x+5y)=42$.
+
 ::hint
-Expand and collect like terms.
+Expand the products and collect like terms. Can you spot a factor whose value you already know?
+
 ::solution
-The left side is $2xy+2y^2=2y(x+y)=14y$. Thus $y=3,x=4$. Check: $x+y=7$ and $5\cdot13-1\cdot23=42$.
+The squared terms in $x$ cancel, leaving $2xy+2y^2=2y(x+y)$. Since $x+y=7$, the equation becomes $14y=42$. This gives $y=3$ and $x=4$. Substitution gives $5\cdot13-1\cdot23=42$, as required.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Monomials](lesson:monomials)
 - [Polynomials. Adding and subtracting polynomials](lesson:polynomials-several-variables)
 - [Multiplying polynomials. Dividing a polynomial by a monomial](lesson:g8-multiplying-polynomials)
 
-Take the [chapter review test](review:g8-polynomials), then choose a practice level below.
+Ready to try the [chapter review test](review:g8-polynomials)? You can also choose a level below for more practice.

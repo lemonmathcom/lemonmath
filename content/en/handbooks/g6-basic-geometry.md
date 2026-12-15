@@ -3,14 +3,12 @@ title: "Points, lines, rays, segments and angles"
 slug: points-lines-rays-segments-and-angles-grade-6
 grade: 6
 chapter: g6-basic-geometry
-description: "Review Grade 6 maths with 4 worked examples and 10 practice problems with hints and solutions. Points on a line create connected lengths. Can you uncover them from known sums?"
+description: "Explore points, lines, rays, segments and angles with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 6."
 ---
 
 ## Getting started
 
-Points on a line create connected lengths. Can you uncover them from known sums?
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+Three points lie on a straight line. If $AB=5$ cm and $BC=3$ cm, is there only one possible length for $AC$?
 
 ## Key ideas
 
@@ -52,16 +50,16 @@ An **angle** is a figure made of two rays with the same endpoint. The common end
 - An angle of $180^\circ$ is a **straight angle**: its arms are opposite rays.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Points and lines. A point between two points. Rays
+### Example 1. Counting lines through six points
 
 :::example
 Six points are given, no three of which are collinear. Draw the lines through any two of the six points. How many lines are there in all?
 
-**What you need:** with $n$ points, no three collinear, the number of lines is $\dfrac{n(n-1)}{2}$.
+**Key idea.** With $n$ points, no three collinear, the number of lines is $\dfrac{n(n-1)}{2}$.
 
-**Steps:**
+**How to start**
 1. Each point is joined to the $5$ other points.
 2. Each line is counted twice.
 
@@ -73,18 +71,16 @@ Each line is counted twice, so the number of lines is
 $$\dfrac{6\cdot5}{2}=15.$$
 
 So there are $15$ lines in all.
-
-**Answer.** $15$ lines.
 :::
 
-### Problem 2. Line segments. Length of a line segment. Midpoint of a line segment
+### Example 2. Splitting a segment at its midpoint
 
 :::example
 $I$ is the midpoint of segment $PQ$, with $PQ=9$ cm. Find $IP$ and $IQ$.
 
-**What you need:** $IP=IQ=\dfrac{PQ}{2}$.
+**Key idea.** $IP=IQ=\dfrac{PQ}{2}$.
 
-**Steps:**
+**How to start**
 1. Write the formula.
 2. Put in the number.
 
@@ -94,18 +90,16 @@ Since $I$ is the midpoint of $PQ$,
 $$IP=IQ=\dfrac{PQ}{2}=\dfrac{9}{2}=4.5\ (\text{cm}).$$
 
 So $IP=IQ=4.5$ cm.
-
-**Answer.** $IP=IQ=4.5$ cm.
 :::
 
-### Problem 3. Angles. Measuring angles in degrees
+### Example 3. Classifying angles by size
 
 :::example
 What kind of angle has each of these sizes: $60^\circ$; $150^\circ$; $90^\circ$; $179^\circ$; $15^\circ$; $180^\circ$?
 
-**What you need:** compare the size with $90^\circ$ and $180^\circ$.
+**Key idea.** Compare the size with $90^\circ$ and $180^\circ$.
 
-**Steps:**
+**How to start**
 1. Less than $90^\circ$: acute; exactly $90^\circ$: right.
 2. Between $90^\circ$ and $180^\circ$: obtuse; exactly $180^\circ$: straight.
 
@@ -120,11 +114,9 @@ The angles of $150^\circ$ and $179^\circ$ are more than $90^\circ$ and less than
 The angle of $180^\circ$ is a straight angle.
 
 So acute: $60^\circ$, $15^\circ$; right: $90^\circ$; obtuse: $150^\circ$, $179^\circ$; straight: $180^\circ$.
-
-**Answer.** Acute: $60^\circ$, $15^\circ$; right: $90^\circ$; obtuse: $150^\circ$, $179^\circ$; straight: $180^\circ$.
 :::
 
-### Problem 4. Counting lines through four points
+### Example 4. Drawing all the lines through four points
 
 :::example
 Four points $A$, $B$, $C$, $D$ are given, no three of which are collinear. Draw the lines through any two of the four points. How many lines are there? Name them.
@@ -145,22 +137,48 @@ So there are $3+2+1=6$ lines in all: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$.
 ## Common mistakes
 
 :::warning
-**Adding lengths before knowing which point is between.** **Incorrect** $AB=5$ cm, $BC=3$ cm, so $AC=8$ cm. **Why?** That is only true if $B$ lies between $A$ and $C$; if $C$ lies between $A$ and $B$, then $AC=2$ cm. **Correction** Decide which point is between first, then add or subtract.
+**Adding lengths before knowing which point is between.**
+
+**Common slip.** $AB=5$ cm, $BC=3$ cm, so $AC=8$ cm.
+
+**Why?** That is only true if $B$ lies between $A$ and $C$; if $C$ lies between $A$ and $B$, then $AC=2$ cm.
+
+**Try this instead.** Decide which point is between first, then add or subtract.
 :::
 
 :::warning
-**Not putting the vertex in the middle.** **Incorrect** the angle with vertex $O$ and arms $Ox$, $Oy$ is written $\widehat{Oxy}$. **Why?** In a three-letter name, the middle letter is the vertex. **Correction** $\widehat{xOy}$.
+**Not putting the vertex in the middle.**
+
+**Common slip.** The angle with vertex $O$ and arms $Ox$, $Oy$ is written $\widehat{Oxy}$.
+
+**Why?** In a three-letter name, the middle letter is the vertex.
+
+**Try this instead.** $\widehat{xOy}$.
 :::
 
 :::warning
-**Thinking any point at equal distances from the ends is the midpoint.** **Incorrect** $MA=MB$, so $M$ is the midpoint of $AB$. **Why?** $M$ must also lie between $A$ and $B$. **Correction** a midpoint must satisfy both conditions.
+**Thinking any point at equal distances from the ends is the midpoint.**
+
+**Common slip.** $MA=MB$, so $M$ is the midpoint of $AB$.
+
+**Why?** $M$ must also lie between $A$ and $B$.
+
+**Try this instead.** a midpoint must satisfy both conditions.
 :::
 
 :::warning
-**Reading the wrong scale on the protractor.** **Incorrect** reading $115^\circ$ for an acute angle. **Why?** You must read the scale whose $0$ is on the first arm. **Correction** Read the same scale, giving $65^\circ$.
+**Reading the wrong scale on the protractor.**
+
+**Common slip.** Reading $115^\circ$ for an acute angle.
+
+**Why?** You must read the scale whose $0$ is on the first arm.
+
+**Try this instead.** Read the same scale, giving $65^\circ$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Draw a second sketch with the points in a different order. Which lengths still fit the question, and which ones have changed?
 
 ### Recall
 
@@ -168,9 +186,9 @@ So there are $3+2+1=6$ lines in all: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$.
 Angle $\widehat{ABC}$ is given. State its vertex and its arms.
 
 ::hint
-**What you need:** the middle letter is the vertex; the arms are the two rays starting at the vertex.
+**Key idea.** The middle letter is the vertex; the arms are the two rays starting at the vertex.
 
-**Steps:**
+**How to start**
 1. Find the middle letter.
 2. Write the two rays from the vertex through the other two points.
 
@@ -188,9 +206,9 @@ So the angle has vertex $B$ and arms $BA$ and $BC$.
 Four points $A$, $B$, $C$, $D$ are collinear, in that order. How many segments have two of these points as endpoints? Name them.
 
 ::hint
-**What you need:** each pair of points gives one segment.
+**Key idea.** Each pair of points gives one segment.
 
-**Steps:**
+**How to start**
 1. List the segments with endpoint $A$, then $B$, … without repeats.
 2. Count.
 
@@ -204,8 +222,6 @@ With endpoint $B$ (leaving out $AB$): $BC$, $BD$.
 With endpoint $C$ (leaving out those already listed): $CD$.
 
 So there are $3+2+1=6$ segments: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$.
-
-**Answer.** $6$ segments.
 :::
 
 ### Understanding
@@ -214,16 +230,16 @@ So there are $3+2+1=6$ segments: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$.
 Draw a line $a$. Mark two points $M$, $N$ on line $a$ and two points $P$, $Q$ not on line $a$. Write these facts using symbols.
 
 ::hint
-**What you need:** $\in$ means "lies on", $\notin$ means "does not lie on".
+**Key idea.** $\in$ means "lies on", $\notin$ means "does not lie on".
 
-**Steps:**
+**How to start**
 1. Draw the line and mark the points.
 2. Write the four statements in symbols.
 
 ::solution
 Points $M$, $N$ lie on line $a$, so $M\in a$ and $N\in a$.
 
-Points $P$, $Q$ are off line $a$, so $P\notin a$ and $Q\notin a$.
+Points $P$ and $Q$ do not lie on line $a$, so $P\notin a$ and $Q\notin a$.
 
 So $M\in a$; $N\in a$; $P\notin a$; $Q\notin a$.
 
@@ -234,9 +250,9 @@ So $M\in a$; $N\in a$; $P\notin a$; $Q\notin a$.
 Point $C$ lies between points $A$ and $B$, with $AB=10$ cm and $AC=6$ cm. Find the length of segment $CB$. Compare $AC$ and $CB$.
 
 ::hint
-**What you need:** $AC+CB=AB$.
+**Key idea.** $AC+CB=AB$.
 
-**Steps:**
+**How to start**
 1. Work out $CB=AB-AC$.
 2. Compare the two numbers.
 
@@ -255,9 +271,9 @@ So $CB=4$ cm, and segment $AC$ is longer than segment $CB$.
 Find the angle between the hour hand and the minute hand at exactly $1$ o'clock, $5$ o'clock and $6$ o'clock. What kind of angle is each one?
 
 ::hint
-**What you need:** the gap between two neighbouring numbers on a clock face is $30^\circ$.
+**Key idea.** The gap between two neighbouring numbers on a clock face is $30^\circ$.
 
-**Steps:**
+**How to start**
 1. Count the gaps between the hands.
 2. Multiply by $30^\circ$.
 
@@ -269,8 +285,6 @@ At $5$ o'clock there are $5$ gaps, so the angle is $5\cdot30^\circ=150^\circ$, a
 At $6$ o'clock there are $6$ gaps, so the angle is $6\cdot30^\circ=180^\circ$, a straight angle.
 
 So the angles are $30^\circ$ (acute), $150^\circ$ (obtuse) and $180^\circ$ (straight).
-
-**Answer.** $30^\circ$; $150^\circ$; $180^\circ$.
 :::
 
 ### Application
@@ -279,9 +293,9 @@ So the angles are $30^\circ$ (acute), $150^\circ$ (obtuse) and $180^\circ$ (stra
 On line $xy$, mark three points $A$, $B$, $C$ in that order. How many rays have one of the points $A$, $B$, $C$ as their endpoint? Name them.
 
 ::hint
-**What you need:** every point on a line is the endpoint of exactly two opposite rays.
+**Key idea.** Every point on a line is the endpoint of exactly two opposite rays.
 
-**Steps:**
+**How to start**
 1. For each point, name the two rays with that endpoint.
 2. Count the rays.
 
@@ -297,17 +311,15 @@ Endpoint $C$: rays $Cx$ and $Cy$.
 These rays have different endpoints or different directions, so no two of them coincide. There are $3\cdot2=6$ rays in all.
 
 So there are $6$ rays: $Ax$, $Ay$, $Bx$, $By$, $Cx$, $Cy$.
-
-**Answer.** $6$ rays.
 :::
 
 :::exercise Application
 Lan has an aluminium bar $1.6$ m long but no ruler. She has a long enough piece of string and a pair of scissors. Show Lan how to mark the midpoint of the bar, and say how long each half of the bar is.
 
 ::hint
-**What you need:** the midpoint splits a segment into two equal parts.
+**Key idea.** The midpoint splits a segment into two equal parts.
 
-**Steps:**
+**How to start**
 1. Cut the string to exactly the length of the bar.
 2. Fold the string in half; the fold is the midpoint of the string.
 
@@ -324,17 +336,15 @@ Each half of the bar is
 $$\dfrac{1.6}{2}=0.8\ (\text{m}).$$
 
 So she uses the folded string to find the midpoint; each half of the bar is $0.8$ m long.
-
-**Answer.** Fold a string as long as the bar in half; each half is $0.8$ m.
 :::
 
 :::exercise Application
 Triangle $ABC$ has $\widehat{A}=50^\circ$, $\widehat{B}=60^\circ$, $\widehat{C}=70^\circ$. Name the three angles of the triangle (using three letters) and say what kind each one is.
 
 ::hint
-**What you need:** the angle at vertex $A$ of triangle $ABC$ is $\widehat{BAC}$.
+**Key idea.** The angle at vertex $A$ of triangle $ABC$ is $\widehat{BAC}$.
 
-**Steps:**
+**How to start**
 1. Write each angle's name with the vertex in the middle.
 2. Compare each size with $90^\circ$.
 
@@ -354,9 +364,9 @@ So the three angles are $\widehat{BAC}$, $\widehat{ABC}$, $\widehat{ACB}$, and a
 Three points $A$, $B$, $C$ are collinear, with $AB=5$ cm and $BC=3$ cm. Find the length of segment $AC$.
 
 ::hint
-**What you need:** of three collinear points exactly one lies between the other two; we do not know which, so we must check each case.
+**Key idea.** Of three collinear points exactly one lies between the other two; we do not know which, so we must check each case.
 
-**Steps:**
+**How to start**
 1. Check three cases: $B$ between, $C$ between, $A$ between.
 2. Rule out the case that cannot happen.
 
@@ -377,21 +387,21 @@ So $AC=8$ cm or $AC=2$ cm.
 :::
 
 :::exercise Challenge
-Collinear points A, B, C, D occur in that order. Given $AC=14$ cm, $BD=18$ cm and $AD=25$ cm, find AB, BC and CD.
-::hint
-Identify the overlap of AC and BD.
-::solution
-Adding $AC=AB+BC$ and $BD=BC+CD$ counts $BC$ twice. Hence $AC+BD=AD+BC$.
+Points $A$, $B$, $C$ and $D$ lie in that order on a straight line. Given $AC=14$ cm, $BD=18$ cm and $AD=25$ cm, find $AB$, $BC$ and $CD$.
 
-$BC=14+18-25=7$. Thus $AB=7$ and $CD=11$ cm. Check: $7+7+11=25$.
+::hint
+Draw the points in order. Which part of the line do you count twice when you add $AC$ and $BD$?
+
+::solution
+The segments overlap along $BC$, so $AC+BD=AD+BC$. It follows that $BC=14+18-25=7$ cm. Subtract this length from $AC$ and $BD$ to get $AB=7$ cm and $CD=11$ cm. Together they span $7+7+11=25$ cm.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Points and lines. A point between two points. Rays](lesson:points-and-lines)
 - [Line segments. Length of a line segment. Midpoint of a line segment](lesson:line-segments)
 - [Angles. Measuring angles in degrees](lesson:intro-to-angles)
 
-Take the [chapter review test](review:g6-basic-geometry), then choose a practice level below.
+Ready to try the [chapter review test](review:g6-basic-geometry)? You can also choose a level below for more practice.

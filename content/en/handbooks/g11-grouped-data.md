@@ -3,12 +3,12 @@ title: "Grouped data: measures of centre"
 slug: grouped-data-measures-of-centre-grade-11
 grade: 11
 chapter: grouped-central
-description: "Review Grade 11 maths with 4 worked examples and 10 practice problems with hints and solutions. Can you estimate a mean score if you only know how many students scored in each interval? Start with the midpoint of each class."
+description: "Explore grouped data: measures of centre with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 11."
 ---
 
 ## Getting started
 
-Can you estimate a mean score if you only know how many students scored in each interval? Start with the midpoint of each class.
+A shopkeeper has grouped a month’s daily takings into intervals. Can you still estimate a typical day’s takings without knowing the exact amount taken each day?
 
 ## Key ideas
 
@@ -42,9 +42,9 @@ Let $[u_j, u_{j+1})$ be the class with the greatest frequency $m_j$, let $h=u_{j
 $$M_o=u_j+\dfrac{m_j-m_{j-1}}{(m_j-m_{j-1})+(m_j-m_{j+1})}\cdot h.$$
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Grouped data
+### Example 1. Grouping pupils’ heights
 
 :::example
 The heights of $40$ students are grouped: $[150, 155)$ has $4$, $[155, 160)$ has $10$, $[160, 165)$ has $14$, $[165, 170)$ has $9$, $[170, 175)$ has $3$ students.
@@ -53,9 +53,9 @@ a) Write the representative value of each class.
 
 b) Assuming that the heights in each class are spread evenly, estimate the number of students shorter than $162.5$ cm.
 
-**What you need:** the representative value is the midpoint of the class; $162.5$ is the midpoint of the class $[160, 165)$.
+**Key idea.** The representative value is the midpoint of the class; $162.5$ is the midpoint of the class $[160, 165)$.
 
-**Steps:**
+**How to start**
 1. Find the midpoint of each class.
 2. Add the classes that lie entirely below $162.5$ and half of the class $[160, 165)$.
 
@@ -73,14 +73,12 @@ $$\frac{14}{2}=7\ (\text{students}).$$
 Hence the number of students shorter than $162.5$ cm is about $14+7=21$.
 
 So the representative values are $152.5; 157.5; 162.5; 167.5; 172.5$ and about $21$ students are shorter than $162.5$ cm.
-
-**Answer.** a) $152.5; 157.5; 162.5; 167.5; 172.5$; b) about $21$ students.
 :::
 
-### Problem 2. Mean, median, quartiles and mode of grouped data
+### Example 2. What a month of shop takings tells us
 
 :::example
-The daily takings (in millions of dong) of a shop over $30$ days are grouped: $[10, 15)$ has $4$ days, $[15, 20)$ has $9$ days, $[20, 25)$ has $10$ days, $[25, 30)$ has $5$ days, $[30, 35)$ has $2$ days. Decide whether each statement is true or false.
+The daily takings (in millions of đồng) of a shop over $30$ days are grouped: $[10, 15)$ has $4$ days, $[15, 20)$ has $9$ days, $[20, 25)$ has $10$ days, $[25, 30)$ has $5$ days, $[30, 35)$ has $2$ days. Decide whether each statement is true or false.
 
 a) $Q_1$ lies in the class $[15, 20)$.
 
@@ -90,9 +88,9 @@ c) The estimated mean is $\bar{x}\approx21.17$.
 
 d) The mode is $M_o=22.5$.
 
-**What you need:** the cumulative frequencies are $4, 13, 23, 28, 30$; $\dfrac n4=7.5$, $\dfrac n2=15$.
+**Key idea.** The cumulative frequencies are $4, 13, 23, 28, 30$; $\dfrac n4=7.5$, $\dfrac n2=15$.
 
-**Steps:**
+**How to start**
 1. a) Find the first class with $C_p\ge7.5$.
 2. b) Find $M_e$ in the class $[20, 25)$.
 3. c), d) Find $\bar{x}$ and $M_o$.
@@ -118,7 +116,7 @@ So statements a), b), c) are true; statement d) is false.
 **Answer.** a) True; b) True; c) True; d) False.
 :::
 
-### Problem 3. Building a grouped frequency table from raw data
+### Example 3. Building a frequency table from test scores
 
 :::example
 Test marks of $20$ students (out of $10$; nobody scored $10$):
@@ -137,7 +135,7 @@ Count the marks in each class: $[5, 6)$ contains $5; 5.5; 5.5$, which is $3$ val
 So the frequencies are $3, 5, 6, 4, 2$ and the relative frequencies are $15\%, 25\%, 30\%, 20\%, 10\%$.
 :::
 
-### Problem 4. The median and quartiles of the journey times
+### Example 4. Comparing grouped estimates with actual journey times
 
 :::example
 | Time (minutes) | $[0,10)$ | $[10,20)$ | $[20,30)$ | $[30,40)$ | $[40,50)$ |
@@ -168,18 +166,38 @@ So $M_e=20$, $Q_1\approx12.86$, $Q_3\approx28.33$ minutes.
 ## Common mistakes
 
 :::warning
-**Overlapping classes or classes with gaps.** **Incorrect** the classes $[10, 20]$ and $[20, 30]$. **Why?** a value equal to $20$ lies in both classes and is counted twice. **Correction** Use half-open intervals $[10, 20)$, $[20, 30)$.
+**Overlapping classes or classes with gaps.**
+
+**Common slip.** The classes $[10, 20]$ and $[20, 30]$.
+
+**Why?** a value equal to $20$ lies in both classes and is counted twice.
+
+**Try this instead.** Use half-open intervals $[10, 20)$, $[20, 30)$.
 :::
 
 :::warning
-**Forgetting to multiply by the frequencies when finding the mean.** Consider five classes with frequencies $6,14,12,6,2$. **Incorrect** $\bar{x}=\dfrac{5+15+25+35+45}{5}=25$. **Why?** This treats every class as having the same number of students. **Correction** $\bar{x}=\dfrac{6\cdot5+14\cdot15+12\cdot25+6\cdot35+2\cdot45}{40}=21$.
+**Forgetting to multiply by the frequencies when finding the mean.** Consider five classes with frequencies $6,14,12,6,2$.
+
+**Common slip.** $\bar{x}=\dfrac{5+15+25+35+45}{5}=25$.
+
+**Why?** This treats every class as having the same number of students.
+
+**Try this instead.** $\bar{x}=\dfrac{6\cdot5+14\cdot15+12\cdot25+6\cdot35+2\cdot45}{40}=21$.
 :::
 
 :::warning
-**Confusing frequency with relative frequency.** **Incorrect** a class with $14$ of $40$ students is $14\%$. **Why?** $14$ is a number of students, not a percentage. **Correction** $\dfrac{14}{40}\cdot100\%=35\%$.
+**Confusing frequency with relative frequency.**
+
+**Common slip.** a class with $14$ of $40$ students is $14\%$.
+
+**Why?** $14$ is a number of students, not a percentage.
+
+**Try this instead.** $\dfrac{14}{40}\cdot100\%=35\%$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Start with the cumulative frequencies. Your estimate of the median should fall within the boundaries of the class you identified.
 
 ### Recall
 
@@ -187,9 +205,9 @@ So $M_e=20$, $Q_1\approx12.86$, $Q_3\approx28.33$ minutes.
 The heights (in cm) of $20$ students are $152, 158, 161, 165, 149, 170, 155, 162, 168, 157, 160, 173, 154, 163, 166, 159, 151, 164, 169, 156$. Build a grouped frequency table with the classes $[145, 150)$, $[150, 155)$, $[155, 160)$, $[160, 165)$, $[165, 170)$, $[170, 175)$.
 
 ::hint
-**What you need:** every value belongs to exactly one class of the form $[a, b)$; check that the frequencies add up to $20$.
+**Key idea.** Every value belongs to exactly one class of the form $[a, b)$; check that the frequencies add up to $20$.
 
-**Steps:**
+**How to start**
 1. For each number, decide which class contains it (note that $150$ belongs to $[150, 155)$).
 2. Count the frequencies and add them up as a check.
 
@@ -223,9 +241,9 @@ So the grouped frequency table is
 Grouped heights (in cm) of a sample of size $50$: $[140, 150)$ has $5$, $[150, 160)$ has $12$, $[160, 170)$ has $18$, $[170, 180)$ has $10$, $[180, 190)$ has $5$ people. Find the relative frequency and cumulative frequency of each class.
 
 ::hint
-**What you need:** $f_i=\dfrac{m_i}{n}\cdot100\%$; the cumulative frequency is a running total.
+**Key idea.** $f_i=\dfrac{m_i}{n}\cdot100\%$; the cumulative frequency is a running total.
 
-**Steps:**
+**How to start**
 1. Divide each frequency by $50$ and multiply by $100\%$.
 2. Add up the frequencies as a running total.
 
@@ -262,9 +280,9 @@ a) $[40, 45)$, $[45, 50]$, $[50, 55)$, $[55, 60)$.
 b) $[40, 45)$, $[45, 50)$, $[55, 60)$, $[60, 65)$.
 
 ::hint
-**What you need:** the classes must be consecutive, non-overlapping and without gaps.
+**Key idea.** The classes must be consecutive, non-overlapping and without gaps.
 
-**Steps:**
+**How to start**
 1. Check whether the upper boundary of each class equals the lower boundary of the next.
 2. Look for any interval that is not covered.
 
@@ -273,20 +291,18 @@ A correct grouped table has consecutive classes: every class has the form $[a, b
 
 a) The class $[45, 50]$ contains the value $50$. The value $50$ also belongs to $[50, 55)$, so it is counted twice, that is, the two classes overlap at $50$. We correct this class to $[45, 50)$, so that $50$ belongs only to $[50, 55)$.
 
-b) After the class $[45, 50)$ comes the class $[55, 60)$, so values from $50$ up to but not including $55$ belong to no class. We correct this by adding the class $[50, 55)$, which gives the classes $[40, 45)$, $[45, 50)$, $[50, 55)$, $[55, 60)$, $[60, 65)$.
+b) The table goes straight from $[45, 50)$ to $[55, 60)$. Where would a value of $52$ go? The entire interval $[50,55)$ is missing. We correct this by adding the class $[50, 55)$, which gives the classes $[40, 45)$, $[45, 50)$, $[50, 55)$, $[55, 60)$, $[60, 65)$.
 
 So in table a) the error is an overlap at $50$, corrected to $[45, 50)$; in table b) the error is the missing class $[50, 55)$, corrected by adding this class.
-
-**Answer.** a) Overlap at $50$; correct to $[45, 50)$. b) $[50, 55)$ is missing; add this class.
 :::
 
 :::exercise Understanding
 Suppose the monthly household water use (in $\text{m}^3$) of $50$ households is grouped as: $[0, 5)$ has $4$ households, $[5, 10)$ has $16$, $[10, 15)$ has $18$, $[15, 20)$ has $9$, $[20, 25)$ has $3$. What percentage of the households use less than $15\ \text{m}^3$ a month?
 
 ::hint
-**What you need:** the cumulative frequency of the class $[10, 15)$ gives the number of households using less than $15\ \text{m}^3$.
+**Key idea.** The cumulative frequency of the class $[10, 15)$ gives the number of households using less than $15\ \text{m}^3$.
 
-**Steps:**
+**How to start**
 1. Add the frequencies of the first three classes.
 2. Divide by $50$ and multiply by $100\%$.
 
@@ -300,17 +316,15 @@ The sample size is $50$ households, so the required percentage is
 $$\frac{38}{50}\cdot100\%=76\%.$$
 
 So $76\%$ of the households use less than $15\ \text{m}^3$ a month.
-
-**Answer.** $76\%$.
 :::
 
 :::exercise Understanding
 Take grouped data: $[0, 10)$ has $5$, $[10, 20)$ has $x$, $[20, 30)$ has $15$, $[30, 40)$ has $5$. The estimated mean is $20$. Find $x$.
 
 ::hint
-**What you need:** $n=25+x$; the representative values are $5, 15, 25, 35$.
+**Key idea.** $n=25+x$; the representative values are $5, 15, 25, 35$.
 
-**Steps:**
+**How to start**
 1. Write $\bar{x}$ in terms of $x$.
 2. Solve the equation $\bar{x}=20$.
 
@@ -326,8 +340,6 @@ $$\frac{575+15x}{25+x}=20\iff575+15x=500+20x\iff5x=75\iff x=15.$$
 The value $x=15$ is a positive integer, so it is valid.
 
 So $x=15$.
-
-**Answer.** $x=15$.
 :::
 
 ### Application
@@ -344,9 +356,9 @@ c) Exactly $20$ students take less than $20$ minutes.
 d) The cumulative frequency of the class $[30, 40)$ is $38$.
 
 ::hint
-**What you need:** relative frequency is $\dfrac{m_i}{n}\cdot100\%$ with $n=40$; cumulative frequency is a running total.
+**Key idea.** Relative frequency is $\dfrac{m_i}{n}\cdot100\%$ with $n=40$; cumulative frequency is a running total.
 
-**Steps:**
+**How to start**
 1. a) Compare the frequencies.
 2. b) Find $\dfrac{12}{40}$.
 3. c), d) Add up the frequencies as a running total.
@@ -371,9 +383,9 @@ So statements a), c), d) are true; statement b) is false.
 Prove that if the classes of a grouped data set all have the same width $h$, then their representative values form an arithmetic progression with common difference $h$.
 
 ::hint
-**What you need:** class $i$ is $[a_i, a_i+h)$ and the next class starts at $a_{i+1}=a_i+h$; from the lesson on arithmetic progressions, a sequence with constant consecutive differences is an arithmetic progression.
+**Key idea.** Class $i$ is $[a_i, a_i+h)$ and the next class starts at $a_{i+1}=a_i+h$; from the lesson on arithmetic progressions, a sequence with constant consecutive differences is an arithmetic progression.
 
-**Steps:**
+**How to start**
 1. Write the representative values $c_i$ and $c_{i+1}$.
 2. Find $c_{i+1}-c_i$.
 
@@ -398,9 +410,9 @@ So the sequence of representative values $(c_i)$ is an arithmetic progression wi
 Grouped data have $k$ classes of the same width $h$, all with the same frequency. Prove that the estimated mean is the midpoint of the interval $[a_1, a_{k+1}]$, where $a_1$ is the lower boundary of the first class and $a_{k+1}$ the upper boundary of the last class.
 
 ::hint
-**What you need:** the representative values form an arithmetic progression with common difference $h$; the sum of the first $k$ terms of an arithmetic progression is $S_k=\dfrac{k(c_1+c_k)}{2}$.
+**Key idea.** The representative values form an arithmetic progression with common difference $h$; the sum of the first $k$ terms of an arithmetic progression is $S_k=\dfrac{k(c_1+c_k)}{2}$.
 
-**Steps:**
+**How to start**
 1. With equal frequencies $m$, $n=km$ and $\bar{x}=\dfrac{c_1+\dots+c_k}{k}$.
 2. Use $c_1=a_1+\dfrac h2$ and $c_k=a_{k+1}-\dfrac h2$.
 
@@ -428,9 +440,9 @@ So the estimated mean equals the midpoint of the interval $[a_1, a_{k+1}]$.
 A grouped frequency table has five classes $[0, 10)$, $[10, 20)$, $[20, 30)$, $[30, 40)$, $[40, 50)$ and some cells are smudged. We know that the class $[0, 10)$ has frequency $4$, the class $[20, 30)$ has frequency $18$ and relative frequency $36\%$, the class $[40, 50)$ has frequency $3$, and the cumulative frequency of the class $[10, 20)$ is $14$. Find the sample size and the frequencies of the classes $[10, 20)$ and $[30, 40)$.
 
 ::hint
-**What you need:** $f_i=\dfrac{m_i}{n}\cdot100\%$ lets us find $n$; the cumulative frequency, and the fact that the frequencies add up to $n$.
+**Key idea.** $f_i=\dfrac{m_i}{n}\cdot100\%$ lets us find $n$; the cumulative frequency, and the fact that the frequencies add up to $n$.
 
-**Steps:**
+**How to start**
 1. From $\dfrac{18}{n}=36\%$ find $n$.
 2. Find the frequency of $[10, 20)$ from the cumulative frequency $14$.
 3. Find the frequency of $[30, 40)$ from the total $n$.
@@ -453,18 +465,20 @@ So the sample size is $50$, the class $[10, 20)$ has frequency $10$ and the clas
 :::
 
 :::exercise Challenge
-Classes $[0,10),...,[40,50)$ have frequencies $2,5,9,6,4$. Estimate the mean, median and mode to two decimal places.
+The five class intervals $[0,10)$, $[10,20)$, $[20,30)$, $[30,40)$ and $[40,50)$ have frequencies 2, 5, 9, 6 and 4 respectively. Estimate the mean, median and mode to two decimal places.
+
 ::hint
-Use midpoints; both median and modal classes are $[20,30)$.
+Use the class midpoints for the mean and cumulative frequencies for the median. Which class has the highest frequency?
+
 ::solution
-$n=26$, $\sum fx=700$: mean $=700/26\approx26.92$; median $=20+6\cdot10/9\approx26.67$; mode $=20+4\cdot10/7\approx25.71$. Check cumulative counts: 7,16.
+The frequencies total 26. Weighting the midpoints by these frequencies gives a mean of $700/26\approx26.92$. The cumulative count rises from 7 to 16 in $[20,30)$, so the median is about $20+(13-7)\cdot10/9\approx26.67$. This is also the modal class. The neighbouring frequencies are 5 and 6, giving a mode of about $20+4\cdot10/(4+3)\approx25.71$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Grouped data](lesson:grouped-data)
 - [Mean, median, quartiles and mode of grouped data](lesson:grouped-central-tendency)
 
-Take the [chapter review test](review:grouped-central), then choose a practice level below.
+Ready to try the [chapter review test](review:grouped-central)? You can also choose a level below for more practice.

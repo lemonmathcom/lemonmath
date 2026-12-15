@@ -3,14 +3,12 @@ title: "Algebraic fractions"
 slug: algebraic-fractions-grade-8
 grade: 8
 chapter: g8-algebraic-fractions
-description: "Review Grade 8 maths with 4 worked examples and 10 practice problems with hints and solutions. A fraction may hide a simpler expression. Can you simplify it safely?"
+description: "Explore algebraic fractions with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 8."
 ---
 
 ## Getting started
 
-A fraction may hide a simpler expression. Can you simplify it safely?
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+A taxi charges 12,000 đồng to start the journey and another 14,000 đồng per kilometre. Why does the average cost per kilometre fall as you travel further?
 
 ## Key ideas
 
@@ -42,9 +40,9 @@ To divide the fraction $\dfrac AB$ by a non-zero fraction $\dfrac CD$, we multip
 $$\frac AB\div\frac CD=\frac AB\cdot\frac DC\qquad(C\neq0).$$
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Algebraic fractions. The basic property of algebraic fractions
+### Example 1. Finding a missing polynomial in an equivalent fraction
 
 :::example
 Fill in the missing polynomial:
@@ -53,9 +51,9 @@ a) $\dfrac{x-1}{x+2}=\dfrac{\ ?\ }{x^2+2x}$.
 
 b) $\dfrac{4x^2y}{6xy^2}=\dfrac{2x}{\ ?\ }$.
 
-**What you need:** the basic property of algebraic fractions.
+**Key idea.** The basic property of algebraic fractions.
 
-**Steps:**
+**How to start**
 1. a) How many times as large is the new denominator?
 2. b) Divide numerator and denominator by the common factor $2xy$.
 
@@ -66,39 +64,35 @@ a) Since $x^2+2x=x(x+2)$, multiply numerator and denominator by $x$: $\dfrac{x-1
 b) Divide numerator and denominator by $2xy$: $\dfrac{4x^2y}{6xy^2}=\dfrac{2x}{3y}$.
 
 So a) $x^2-x$; b) $3y$.
-
-**Answer.** a) $x^2-x$. b) $3y$.
 :::
 
-### Problem 2. Adding and subtracting algebraic fractions
+### Example 2. Subtracting fractions with opposite denominators
 
 :::example
 Work out $\dfrac{3}{x-2}-\dfrac{5}{2-x}$.
 
-**What you need:** $\dfrac{5}{2-x}=\dfrac{-5}{x-2}$.
+**Key idea.** $\dfrac{5}{2-x}=\dfrac{-5}{x-2}$.
 
-**Steps:**
+**How to start**
 1. Change signs so that the two denominators match.
 2. Combine the numerators, watching the signs.
 
 **Solution**
 
-We have $-\dfrac{5}{2-x}=\dfrac{5}{x-2}$. Hence
+$-\dfrac{5}{2-x}=\dfrac{5}{x-2}$. Hence
 $$\frac{3}{x-2}-\frac{5}{2-x}=\frac{3}{x-2}+\frac{5}{x-2}=\frac{8}{x-2}.$$
 
 So the result is $\dfrac{8}{x-2}$.
-
-**Answer.** $\dfrac{8}{x-2}$.
 :::
 
-### Problem 3. Multiplying and dividing algebraic fractions
+### Example 3. Dividing algebraic fractions and checking restrictions
 
 :::example
 Work out $\dfrac{x^2-1}{x-2}\div\dfrac{1-x}{x^2-4}$.
 
-**What you need:** $1-x=-(x-1)$.
+**Key idea.** $1-x=-(x-1)$.
 
-**Steps:**
+**How to start**
 1. Multiply by the reciprocal.
 2. Change signs, then simplify.
 
@@ -108,11 +102,9 @@ We have
 $$\frac{(x-1)(x+1)}{x-2}\cdot\frac{(x-2)(x+2)}{-(x-1)}=-(x+1)(x+2).$$
 
 So the result is $-(x+1)(x+2)$.
-
-**Answer.** $-(x+1)(x+2)$.
 :::
 
-### Problem 4. Recognising algebraic fractions
+### Example 4. Which expressions are algebraic fractions?
 
 :::example
 Which of these expressions are algebraic fractions?
@@ -143,22 +135,48 @@ So a), b), c) are algebraic fractions.
 ## Common mistakes
 
 :::warning
-**Adding numerators and denominators.** **Incorrect** $\dfrac1x+\dfrac1y=\dfrac{2}{x+y}$. **Why?** For $x=y=1$ the left side is $2$ and the right side is $1$. **Correction** $\dfrac1x+\dfrac1y=\dfrac{y+x}{xy}$.
+**Adding numerators and denominators.**
+
+**Common slip.** $\dfrac1x+\dfrac1y=\dfrac{2}{x+y}$.
+
+**Why?** For $x=y=1$ the left side is $2$ and the right side is $1$.
+
+**Try this instead.** $\dfrac1x+\dfrac1y=\dfrac{y+x}{xy}$.
 :::
 
 :::warning
-**Dividing without turning the divisor upside down.** **Incorrect** $\dfrac12\div\dfrac14=\dfrac12\cdot\dfrac14=\dfrac18$. **Why?** $\dfrac12$ contains $\dfrac14$ twice, not $\dfrac18$. **Correction** $\dfrac12\cdot\dfrac41=2$.
+**Dividing without turning the divisor upside down.**
+
+**Common slip.** $\dfrac12\div\dfrac14=\dfrac12\cdot\dfrac14=\dfrac18$.
+
+**Why?** $\dfrac12$ contains $\dfrac14$ twice, not $\dfrac18$.
+
+**Try this instead.** $\dfrac12\cdot\dfrac41=2$.
 :::
 
 :::warning
-**Forgetting to change signs when subtracting.** **Incorrect** $\dfrac{x+3}{x}-\dfrac{x-1}{x}=\dfrac{x+3-x-1}{x}=\dfrac2x$. **Why?** The minus sign must change the sign of the $-1$ as well. **Correction** $\dfrac{x+3-(x-1)}{x}=\dfrac4x$.
+**Forgetting to change signs when subtracting.**
+
+**Common slip.** $\dfrac{x+3}{x}-\dfrac{x-1}{x}=\dfrac{x+3-x-1}{x}=\dfrac2x$.
+
+**Why?** The minus sign must change the sign of the $-1$ as well.
+
+**Try this instead.** $\dfrac{x+3-(x-1)}{x}=\dfrac4x$.
 :::
 
 :::warning
-**Not multiplying the denominators.** **Incorrect** $\dfrac2x\cdot\dfrac3x=\dfrac6x$. **Why?** For $x=2$ the left side is $1\cdot1.5=1.5$ and the right side is $3$. **Correction** $\dfrac2x\cdot\dfrac3x=\dfrac{6}{x^2}$.
+**Not multiplying the denominators.**
+
+**Common slip.** $\dfrac2x\cdot\dfrac3x=\dfrac6x$.
+
+**Why?** For $x=2$ the left side is $1\cdot1.5=1.5$ and the right side is $3$.
+
+**Try this instead.** $\dfrac2x\cdot\dfrac3x=\dfrac{6}{x^2}$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** List the values that make an original denominator zero. Keep them out of the answer even if the troublesome factor cancels.
 
 ### Recall
 
@@ -174,9 +192,9 @@ c) $\dfrac{2x-1}{7}$.
 d) $4x-5$.
 
 ::hint
-**What you need:** an algebraic fraction is $\dfrac{A}{B}$ with $A$, $B$ polynomials and $B\neq0$.
+**Key idea.** An algebraic fraction is $\dfrac{A}{B}$ with $A$, $B$ polynomials and $B\neq0$.
 
-**Steps:**
+**How to start**
 1. Check that the numerator and denominator are polynomials.
 2. Check that the denominator is not $0$.
 
@@ -204,9 +222,9 @@ a) $\dfrac{2x+1}{x+3}+\dfrac{x+8}{x+3}$.
 b) $\dfrac{4x-5}{x^2+1}-\dfrac{x-2}{x^2+1}$.
 
 ::hint
-**What you need:** with the same denominator, add (subtract) the numerators and keep the denominator.
+**Key idea.** With the same denominator, add (subtract) the numerators and keep the denominator.
 
-**Steps:**
+**How to start**
 1. a) Add the numerators, then simplify.
 2. b) Put the second numerator in brackets when subtracting.
 
@@ -221,8 +239,6 @@ b) Condition: $x^2+1\neq0$, which always holds because $x^2+1\ge1>0$ for every $
 $$\frac{4x-5}{x^2+1}-\frac{x-2}{x^2+1}=\frac{4x-5-(x-2)}{x^2+1}=\frac{4x-5-x+2}{x^2+1}=\frac{3x-3}{x^2+1}.$$
 
 So the results are $3$ (for $x\neq-3$) and $\dfrac{3x-3}{x^2+1}$.
-
-**Answer.** a) $3$. b) $\dfrac{3x-3}{x^2+1}$.
 :::
 
 ### Understanding
@@ -235,9 +251,9 @@ a) $\dfrac{3x^2}{5y}\cdot\dfrac{10y^2}{9x}$.
 b) $\dfrac{x^2-1}{x}\cdot\dfrac{x^2}{x+1}$.
 
 ::hint
-**What you need:** numerator times numerator, denominator times denominator, then simplify.
+**Key idea.** Numerator times numerator, denominator times denominator, then simplify.
 
-**Steps:**
+**How to start**
 1. a) Multiply, then cancel the powers.
 2. b) Factorise $x^2-1=(x-1)(x+1)$.
 
@@ -253,17 +269,15 @@ $$\frac{x^2-1}{x}\cdot\frac{x^2}{x+1}=\frac{(x-1)(x+1)\cdot x^2}{x(x+1)}.$$
 Dividing the numerator and the denominator by the common factor $x(x+1)$, we get $x(x-1)$.
 
 So a) the result is $\dfrac{2xy}{3}$; b) the result is $x(x-1)$.
-
-**Answer.** a) $\dfrac{2xy}{3}$. b) $x(x-1)$.
 :::
 
 :::exercise Understanding
 Work out $\dfrac{x}{x^2-4}+\dfrac{1}{x+2}$.
 
 ::hint
-**What you need:** $x^2-4=(x-2)(x+2)$.
+**Key idea.** $x^2-4=(x-2)(x+2)$.
 
-**Steps:**
+**How to start**
 1. The common denominator is $x^2-4$.
 2. The multiplying factor of $\dfrac{1}{x+2}$ is $x-2$.
 
@@ -272,8 +286,6 @@ We have
 $$\frac{x}{x^2-4}+\frac{1}{x+2}=\frac{x+(x-2)}{(x-2)(x+2)}=\frac{2x-2}{x^2-4}.$$
 
 So the result is $\dfrac{2x-2}{x^2-4}$.
-
-**Answer.** $\dfrac{2x-2}{x^2-4}$.
 :::
 
 :::exercise Understanding
@@ -286,9 +298,9 @@ b) $x^2+1$.
 c) $\dfrac{x-2}{x+3}$.
 
 ::hint
-**What you need:** the reciprocal of $\dfrac AB$ ($A\neq0$) is $\dfrac BA$.
+**Key idea.** The reciprocal of $\dfrac AB$ ($A\neq0$) is $\dfrac BA$.
 
-**Steps:**
+**How to start**
 1. Swap numerator and denominator.
 2. State when the original fraction is non-zero.
 
@@ -302,8 +314,6 @@ b) The polynomial $x^2+1$ can be written as the fraction $\dfrac{x^2+1}{1}$. Its
 c) The fraction $\dfrac{x-2}{x+3}$ is defined when $x\neq-3$. To have a reciprocal, it must be non-zero, that is $x-2\neq0$, so $x\neq2$. Its reciprocal is $\dfrac{x+3}{x-2}$, with the conditions $x\neq2$ and $x\neq-3$.
 
 So the reciprocals are: a) $\dfrac{x-1}{5}$; b) $\dfrac{1}{x^2+1}$; c) $\dfrac{x+3}{x-2}$.
-
-**Answer.** a) $\dfrac{x-1}{5}$. b) $\dfrac{1}{x^2+1}$. c) $\dfrac{x+3}{x-2}$.
 :::
 
 ### Application
@@ -312,9 +322,9 @@ So the reciprocals are: a) $\dfrac{x-1}{5}$; b) $\dfrac{1}{x^2+1}$; c) $\dfrac{x
 Suppose a rectangular piece of cloth has length $\dfrac{x^2-4}{x}$ metres and width $\dfrac{x}{x+2}$ metres ($x>2$). Write an expression for its area and simplify it. Find the area when $x=5$.
 
 ::hint
-**What you need:** area equals length times width.
+**Key idea.** Area equals length times width.
 
-**Steps:**
+**How to start**
 1. Write the product $\dfrac{x^2-4}{x}\cdot\dfrac{x}{x+2}$.
 2. Simplify, then substitute $x=5$.
 
@@ -326,17 +336,15 @@ For $x=5$: the area is $5-2=3$ (m²).
 Check: the length is $\dfrac{21}{5}=4.2$ m, the width is $\dfrac57$ m and $4.2\cdot\dfrac57=3$.
 
 So the area is $(x-2)$ m², which is $3$ m² when $x=5$.
-
-**Answer.** $x-2$ (m²); $3$ m².
 :::
 
 :::exercise Application
 A car travels $120$ km at a speed of $x$ km/h. Write a fraction for the time taken. Find the time when $x=40$ and when $x=60$. If the car's speed is $40$ km/h and is then increased by $20$ km/h, by how many hours is the time reduced?
 
 ::hint
-**What you need:** time equals distance divided by speed.
+**Key idea.** Time equals distance divided by speed.
 
-**Steps:**
+**How to start**
 1. Write time $=\dfrac{120}{x}$ with $x>0$.
 2. Substitute $x=40$ and $x=60$, then subtract.
 
@@ -349,23 +357,21 @@ So the times are $3$ hours and $2$ hours; increasing the speed by $20$ km/h redu
 :::
 
 :::exercise Application
-Suppose a taxi company charges a starting fee of $12\,000$ dong plus $14\,000$ dong per kilometre. For a journey of $x$ km ($x>0$), what is the average price per kilometre? Simplify the expression and evaluate it for $x=10$.
+Suppose a taxi company charges a starting fee of $12\,000$ đồng plus $14\,000$ đồng per kilometre. For a journey of $x$ km ($x>0$), what is the average price per kilometre? Simplify the expression and evaluate it for $x=10$.
 
 ::hint
-**What you need:** the average price per kilometre is the total fare divided by the number of kilometres.
+**Key idea.** The average price per kilometre is the total fare divided by the number of kilometres.
 
-**Steps:**
+**How to start**
 1. Write the total fare as $12\,000+14\,000x$.
 2. Take out the common factor $2\,000$ in the numerator, then substitute $x=10$.
 
 ::solution
-The average price per kilometre is $\dfrac{12\,000+14\,000x}{x}=\dfrac{2\,000(6+7x)}{x}$ (dong). For $x=10$: $\dfrac{2\,000\cdot76}{10}=15\,200$ (dong).
+The average cost per kilometre, in đồng, is $\dfrac{12\,000+14\,000x}{x}=\dfrac{2\,000(6+7x)}{x}$. For $x=10$: $\dfrac{2\,000\cdot76}{10}=15\,200$ (đồng).
 
 Check: the total fare is $12\,000+140\,000=152\,000$ and $152\,000\div10=15\,200$.
 
-So the average price is $\dfrac{2\,000(6+7x)}{x}$ dong per km, and $15\,200$ dong for a $10$ km journey.
-
-**Answer.** $\dfrac{2\,000(6+7x)}{x}$; $15\,200$ dong.
+So the average price is $\dfrac{2\,000(6+7x)}{x}$ đồng per km, and $15\,200$ đồng for a $10$ km journey.
 :::
 
 ### Challenge
@@ -375,9 +381,9 @@ Prove that
 $$\frac{1}{x(x+1)}+\frac{1}{(x+1)(x+2)}+\frac{1}{(x+2)(x+3)}=\frac{3}{x(x+3)}.$$
 
 ::hint
-**What you need:** $\dfrac{1}{n(n+1)}=\dfrac1n-\dfrac{1}{n+1}$.
+**Key idea.** $\dfrac{1}{n(n+1)}=\dfrac1n-\dfrac{1}{n+1}$.
 
-**Steps:**
+**How to start**
 1. Write each fraction as a difference of two fractions.
 2. Add them and notice which terms cancel.
 
@@ -387,26 +393,24 @@ $$\left(\frac1x-\frac1{x+1}\right)+\left(\frac1{x+1}-\frac1{x+2}\right)+\left(\f
 Over a common denominator: $\dfrac1x-\dfrac1{x+3}=\dfrac{(x+3)-x}{x(x+3)}=\dfrac{3}{x(x+3)}$.
 
 So the identity is proved.
-
-**Answer.** Proved.
 :::
 
 :::exercise Challenge
-Find integers $x$ making both $P=\frac{x^2+3x+2}{x+2}$ and $\frac6P$ defined and integral.
-::hint
-Factor and use divisors of 6.
-::solution
-Factor the numerator as $(x+1)(x+2)$. The original denominator and the divisor $P$ must both be nonzero. Test the divisors $\pm1,\pm2,\pm3,\pm6$ of 6.
+For which integers $x$ are both $P=\frac{x^2+3x+2}{x+2}$ and $\frac6P$ defined and equal to integers?
 
-Exclude $-2,-1$. Then $P=x+1$. Using signed divisors gives $x=-7,-4,-3,0,1,2,5$. Check by division.
+::hint
+Keep the original restrictions when you factorise. Which positive and negative integers divide 6 exactly?
+
+::solution
+The original denominator rules out $x=-2$. For all other values, $P=x+1$, so $x=-1$ is also excluded because it would make $P=0$. The possible values of $P$ are $\pm1,\pm2,\pm3,\pm6$. Subtract 1 from each and discard $-2$ to get $x=-7,-4,-3,0,1,2,5$.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Algebraic fractions. The basic property of algebraic fractions](lesson:intro-algebraic-fractions)
 - [Adding and subtracting algebraic fractions](lesson:add-subtract-algebraic-fractions)
 - [Multiplying and dividing algebraic fractions](lesson:multiply-divide-algebraic-fractions)
 
-Take the [chapter review test](review:g8-algebraic-fractions), then choose a practice level below.
+Ready to try the [chapter review test](review:g8-algebraic-fractions)? You can also choose a level below for more practice.

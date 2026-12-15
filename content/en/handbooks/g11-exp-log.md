@@ -3,14 +3,12 @@ title: "Exponentials and logarithms"
 slug: exponentials-and-logarithms-grade-11
 grade: 11
 chapter: exp-log
-description: "Review Grade 11 maths with 4 worked examples and 10 practice problems with hints and solutions. If a quantity grows by the same percentage each year, when will it reach five times its starting value? Exponents describe the growth and logarithms help you find the time."
+description: "Explore exponentials and logarithms with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 11."
 ---
 
 ## Getting started
 
-If a quantity grows by the same percentage each year, when will it reach five times its starting value? Exponents describe the growth and logarithms help you find the time.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+A solution’s pH depends on the logarithm of its hydrogen ion concentration. If the concentration increases tenfold, which way does the pH move, and by how much?
 
 ## Key ideas
 
@@ -61,9 +59,9 @@ For $a>0$, $a\neq1$ (stated for the sign $>$; the other signs are similar):
 - $\log_af(x)>\log_ag(x)\Leftrightarrow f(x)>g(x)>0$ if $a>1$; $\Leftrightarrow0<f(x)<g(x)$ if $0<a<1$.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Powers with real exponents
+### Example 1. Writing roots as fractional powers
 
 :::example
 For $a>0$, write each expression in the form $a^{r}$ with $r$ rational:
@@ -74,9 +72,9 @@ b) $\dfrac{a^2}{\sqrt[3]{a}}$.
 
 c) $\dfrac{1}{a\sqrt{a}}$.
 
-**What you need:** $\sqrt[n]{a}=a^{1/n}$ and the properties of powers.
+**Key idea.** $\sqrt[n]{a}=a^{1/n}$ and the properties of powers.
 
-**Steps:**
+**How to start**
 1. Change every root into a power with a rational exponent.
 2. Add or subtract the exponents.
 
@@ -94,11 +92,9 @@ c) We have $a\sqrt a=a\cdot a^{1/2}=a^{1+\frac12}=a^{3/2}$, so
 $$\frac{1}{a\sqrt a}=\frac{1}{a^{3/2}}=a^{-3/2}.$$
 
 So a) $a^{5/6}$; b) $a^{5/3}$; c) $a^{-3/2}$.
-
-**Answer.** a) $a^{5/6}$; b) $a^{5/3}$; c) $a^{-3/2}$.
 :::
 
-### Problem 2. Logarithms
+### Example 2. Using logarithms to calculate pH
 
 :::example
 The pH of a solution is given by $\mathrm{pH}=-\log[\mathrm{H}^+]$ ($[\mathrm{H}^+]$ in mol/litre).
@@ -107,9 +103,9 @@ a) A solution has $[\mathrm{H}^+]=2\cdot10^{-4}$ (hypothetical figure). Find its
 
 b) A solution has $\mathrm{pH}=6.5$. Find $[\mathrm{H}^+]$, written as $c\cdot10^{-7}$ with $c$ to one decimal place.
 
-**What you need:** $\mathrm{pH}=-\log[\mathrm{H}^+]$ and $[\mathrm{H}^+]=10^{-\mathrm{pH}}$.
+**Key idea.** $\mathrm{pH}=-\log[\mathrm{H}^+]$ and $[\mathrm{H}^+]=10^{-\mathrm{pH}}$.
 
-**Steps:**
+**How to start**
 1. a) Split $\log\left(2\cdot10^{-4}\right)=\log2-4$.
 2. b) Write $10^{-6.5}=10^{0.5}\cdot10^{-7}$.
 
@@ -126,18 +122,16 @@ $$[\mathrm{H}^+]=10^{-6.5}=10^{0.5}\cdot10^{-7}.$$
 Using a calculator, $10^{0.5}=\sqrt{10}\approx3.16\approx3.2$ (to one decimal place), so $[\mathrm{H}^+]\approx3.2\cdot10^{-7}$.
 
 So a) $\mathrm{pH}\approx3.70$; b) $[\mathrm{H}^+]\approx3.2\cdot10^{-7}$ mol/litre.
-
-**Answer.** a) $3.70$; b) $3.2\cdot10^{-7}$ mol/litre.
 :::
 
-### Problem 3. Exponential and logarithmic functions
+### Example 3. How long does it take a deposit to double?
 
 :::example
 Suppose a sum of money in a deposit grows by $5\%$ each year, compounded annually (hypothetical figures). After at least how many whole years is the amount at least double the original?
 
-**What you need:** the amount after $n$ years is $A\cdot1.05^n$; the function $1.05^n$ is increasing.
+**Key idea.** The amount after $n$ years is $A\cdot1.05^n$; the function $1.05^n$ is increasing.
 
-**Steps:**
+**How to start**
 1. Set up the condition $1.05^n\ge2$.
 2. Calculate $n_0=\log_{1.05}2$, then take the smallest whole number that is large enough.
 
@@ -156,11 +150,9 @@ Since $n$ is an integer, $n\ge15$, and the smallest value is $n=15$.
 Check: $1.05^{14}\approx1.98<2$ and $1.05^{15}\approx2.08\ge2$.
 
 So after at least $15$ years the amount is at least double the original.
-
-**Answer.** $15$ years.
 :::
 
-### Problem 4. Exponential and logarithmic equations and inequalities
+### Example 4. Testing claims about exponential and logarithmic equations
 
 :::example
 Decide whether each statement is true or false:
@@ -173,9 +165,9 @@ c) The solution set of the inequality $\log_{1/2}x>1$ is $\left(\dfrac12, +\inft
 
 d) The equation $\log_3(x^2)=4$ has two solutions.
 
-**What you need:** $a^x>0$; monotonicity; $\log_3(x^2)=4\Leftrightarrow x^2=3^4$.
+**Key idea.** $a^x>0$; monotonicity; $\log_3(x^2)=4\Leftrightarrow x^2=3^4$.
 
-**Steps:**
+**How to start**
 1. Substitute the value directly (part b).
 2. Part c: reverse when the base is less than $1$; part d: solve $x^2=81$.
 
@@ -197,22 +189,48 @@ So statements a), d) are true; statements b), c) are false.
 ## Common mistakes
 
 :::warning
-**Multiplying the exponents when multiplying powers of the same base.** **Incorrect** $2^3\cdot2^4=2^{12}$. **Why?** When we multiply powers of the same base we add the exponents. **Correction** $2^3\cdot2^4=2^7$.
+**Multiplying the exponents when multiplying powers of the same base.**
+
+**Common slip.** $2^3\cdot2^4=2^{12}$.
+
+**Why?** When we multiply powers of the same base we add the exponents.
+
+**Try this instead.** $2^3\cdot2^4=2^7$.
 :::
 
 :::warning
-**Logarithm of a sum.** **Incorrect** $\log_2(4+4)=\log_24+\log_24=4$. **Why?** The rule exists only for products; $\log_a(M+N)$ cannot be split. **Correction** $\log_2(4+4)=\log_28=3$.
+**Logarithm of a sum.**
+
+**Common slip.** $\log_2(4+4)=\log_24+\log_24=4$.
+
+**Why?** The rule exists only for products; $\log_a(M+N)$ cannot be split.
+
+**Try this instead.** $\log_2(4+4)=\log_28=3$.
 :::
 
 :::warning
-**Mixing up monotonicity.** **Incorrect** $y=\left(\dfrac12\right)^x$ is increasing because $\dfrac12>0$. **Why?** Monotonicity depends on whether the base is greater or less than $1$, not on its sign. **Correction** The base $\dfrac12<1$, so the function is decreasing.
+**Mixing up monotonicity.**
+
+**Common slip.** $y=\left(\dfrac12\right)^x$ is increasing because $\dfrac12>0$.
+
+**Why?** Monotonicity depends on whether the base is greater or less than $1$, not on its sign.
+
+**Try this instead.** The base $\dfrac12<1$, so the function is decreasing.
 :::
 
 :::warning
-**Ignoring the domain condition of a logarithm.** **Incorrect** solving $\log_2(x+1)+\log_2(x-1)=3$ gives $x=\pm3$, and both are accepted. **Why?** For $x=-3$ we get $x+1=-2<0$, so the logarithm is meaningless. **Correction** Reject $x=-3$; the solution is $x=3$.
+**Ignoring the domain condition of a logarithm.**
+
+**Common slip.** Solving $\log_2(x+1)+\log_2(x-1)=3$ gives $x=\pm3$, and both are accepted.
+
+**Why?** For $x=-3$ we get $x+1=-2<0$, so the logarithm is meaningless.
+
+**Try this instead.** Reject $x=-3$; the solution is $x=3$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Before taking logarithms, check that the arguments are positive. When solving an inequality, ask whether the base is above or below one.
 
 ### Recall
 
@@ -228,9 +246,9 @@ c) $\log_{1/3}9$.
 d) $\ln e^5$.
 
 ::hint
-**What you need:** $\log_ab=\alpha\Leftrightarrow a^{\alpha}=b$.
+**Key idea.** $\log_ab=\alpha\Leftrightarrow a^{\alpha}=b$.
 
-**Steps:**
+**How to start**
 1. Write the number inside the logarithm as a power of the base.
 2. Read off the exponent.
 
@@ -241,11 +259,9 @@ b) Since $2^{-3}=\dfrac18$, $\log_2\dfrac18=-3$.
 
 c) Since $\left(\dfrac13\right)^{-2}=9$, $\log_{1/3}9=-2$.
 
-d) We have $\ln e^5=\log_ee^5=5$.
+d) $\ln e^5=\log_ee^5=5$.
 
 So a) $3$; b) $-3$; c) $-2$; d) $5$.
-
-**Answer.** a) $3$; b) $-3$; c) $-2$; d) $5$.
 :::
 
 :::exercise Recall
@@ -260,9 +276,9 @@ c) $2^x=-3$.
 d) $4^x=9$ (to two decimal places).
 
 ::hint
-**What you need:** $a^{f}=a^{g}\Leftrightarrow f=g$; $a^x=b$ ($b>0$) has the solution $x=\log_ab$; $a^x>0$ for all $x$.
+**Key idea.** $a^{f}=a^{g}\Leftrightarrow f=g$; $a^x=b$ ($b>0$) has the solution $x=\log_ab$; $a^x>0$ for all $x$.
 
-**Steps:**
+**How to start**
 1. Write the right side as a power of the base (parts a and b).
 2. Part c: look at the sign of the right side; part d: use $\log_4$.
 
@@ -276,8 +292,6 @@ c) $2^x>0$ for all $x$, so the equation has no solution.
 d) $x=\log_49=\dfrac{\ln9}{\ln4}\approx1.58$.
 
 So a) $x=2$; b) $x=-4$; c) no solution; d) $x\approx1.58$.
-
-**Answer.** a) $2$; b) $-4$; c) no solution; d) $1.58$.
 :::
 
 ### Understanding
@@ -294,9 +308,9 @@ c) $y=3^{\frac{1}{x-1}}$.
 d) $y=\ln(2-|x|)$.
 
 ::hint
-**What you need:** $\log_au$ needs $u>0$; an exponential function is defined when the exponent is defined.
+**Key idea.** $\log_au$ needs $u>0$; an exponential function with a positive base is defined wherever its exponent is defined.
 
-**Steps:**
+**How to start**
 1. Write the condition on the argument or exponent.
 2. Solve the inequality, or the condition that a denominator is non-zero.
 
@@ -310,8 +324,6 @@ c) We need $x-1\neq0$, that is $x\neq1$.
 d) We need $2-|x|>0$, that is $|x|<2$, or $-2<x<2$.
 
 So a) $(-2, +\infty)$; b) $(-\infty, 2)\cup(3, +\infty)$; c) $\mathbb{R}\setminus\{1\}$; d) $(-2, 2)$.
-
-**Answer.** a) $(-2, +\infty)$; b) $(-\infty, 2)\cup(3, +\infty)$; c) $\mathbb{R}\setminus\{1\}$; d) $(-2, 2)$.
 :::
 
 :::exercise Understanding
@@ -324,9 +336,9 @@ b) $(-3)^{-3}$.
 c) $\left(\dfrac23\right)^{-2}$.
 
 ::hint
-**What you need:** $a^{-n}=\dfrac{1}{a^n}$ for $a\neq0$.
+**Key idea.** $a^{-n}=\dfrac{1}{a^n}$ for $a\neq0$.
 
-**Steps:**
+**How to start**
 1. Write each power in the form $\dfrac{1}{a^n}$.
 2. Watch the sign in part b and the reciprocal of the fraction in part c.
 
@@ -336,15 +348,13 @@ The bases $2$, $-3$, $\dfrac23$ are all non-zero. We use the definition of a pow
 a) We have
 $$2^{-5}=\frac{1}{2^5}=\frac{1}{32}.$$
 
-b) We have $(-3)^{-3}=\dfrac{1}{(-3)^3}$. Since $(-3)^3=-27$,
+b) $(-3)^{-3}=\dfrac{1}{(-3)^3}$. Since $(-3)^3=-27$,
 $$(-3)^{-3}=\frac{1}{-27}=-\frac{1}{27}.$$
 
 c) We have
 $$\left(\frac23\right)^{-2}=\left(\frac32\right)^2=\frac{3^2}{2^2}=\frac94.$$
 
 So a) $\dfrac1{32}$; b) $-\dfrac1{27}$; c) $\dfrac94$.
-
-**Answer.** a) $\dfrac1{32}$; b) $-\dfrac1{27}$; c) $\dfrac94$.
 :::
 
 :::exercise Understanding
@@ -357,9 +367,9 @@ b) $\left(3^{\sqrt2}\right)^{\sqrt2}$.
 c) $4^{\sqrt3}\cdot2^{2-2\sqrt3}$.
 
 ::hint
-**What you need:** $\dfrac{a^{\alpha}}{a^{\beta}}=a^{\alpha-\beta}$, $(a^{\alpha})^{\beta}=a^{\alpha\beta}$; write $4=2^2$.
+**Key idea.** $\dfrac{a^{\alpha}}{a^{\beta}}=a^{\alpha-\beta}$, $(a^{\alpha})^{\beta}=a^{\alpha\beta}$; write $4=2^2$.
 
-**Steps:**
+**How to start**
 1. Write everything with one base.
 2. Add, subtract or multiply the exponents.
 
@@ -376,8 +386,6 @@ c) Since $4=2^2$, we have $4^{\sqrt3}=\left(2^2\right)^{\sqrt3}=2^{2\sqrt3}$. He
 $$4^{\sqrt3}\cdot2^{2-2\sqrt3}=2^{2\sqrt3+\left(2-2\sqrt3\right)}=2^2=4.$$
 
 So a) $49$; b) $9$; c) $4$.
-
-**Answer.** a) $49$; b) $9$; c) $4$.
 :::
 
 ### Application
@@ -390,9 +398,9 @@ a) How many grams remain after $12$ days (to the nearest whole number)?
 b) After how many days will $10$ g remain (to one decimal place)?
 
 ::hint
-**What you need:** $m(t)$ is an exponential function with base $\dfrac12$; $\left(\dfrac12\right)^{u}=c\Leftrightarrow u=\log_{1/2}c$.
+**Key idea.** $m(t)$ is an exponential function with base $\dfrac12$; $\left(\dfrac12\right)^{u}=c\Leftrightarrow u=\log_{1/2}c$.
 
-**Steps:**
+**How to start**
 1. a) Substitute $t=12$ and use a calculator.
 2. b) Solve $\left(\dfrac12\right)^{t/5}=0.1$, finding $\dfrac t5$ with a logarithm.
 
@@ -418,9 +426,9 @@ So after about $16.6$ days, $10$ g remain.
 Work out the value of $\left(3^{\sqrt5-1}\right)^{\sqrt5+1}$.
 
 ::hint
-**What you need:** $(a^{\alpha})^{\beta}=a^{\alpha\beta}$ and $(x-1)(x+1)=x^2-1$.
+**Key idea.** $(a^{\alpha})^{\beta}=a^{\alpha\beta}$ and $(x-1)(x+1)=x^2-1$.
 
-**Steps:**
+**How to start**
 1. Multiply the two exponents.
 2. Work out $3$ to that power.
 
@@ -432,8 +440,6 @@ By the difference of two squares, $(\sqrt5-1)(\sqrt5+1)=(\sqrt5)^2-1^2=5-1=4$. I
 $$3^{(\sqrt5-1)(\sqrt5+1)}=3^4=81.$$
 
 So the value of the expression is $81$.
-
-**Answer.** $81$.
 :::
 
 :::exercise Application
@@ -444,9 +450,9 @@ a) $\log_a\left(a^2\sqrt{a}\right)$.
 b) $\log_a\dfrac{a}{\sqrt[3]{a}}$.
 
 ::hint
-**What you need:** $\sqrt[n]{a}=a^{1/n}$ and $\log_a\left(a^{\alpha}\right)=\alpha$.
+**Key idea.** $\sqrt[n]{a}=a^{1/n}$ and $\log_a\left(a^{\alpha}\right)=\alpha$.
 
-**Steps:**
+**How to start**
 1. Write the expression inside the logarithm in the form $a^{r}$.
 2. Read off the exponent $r$.
 
@@ -462,8 +468,6 @@ $$\frac{a}{\sqrt[3]a}=\frac{a^1}{a^{\frac13}}=a^{1-\frac13}=a^{\frac23}.$$
 Therefore $\log_a\dfrac{a}{\sqrt[3]a}=\log_aa^{\frac23}=\dfrac23$.
 
 So a) $\dfrac52$; b) $\dfrac23$.
-
-**Answer.** a) $\dfrac52$; b) $\dfrac23$.
 :::
 
 ### Challenge
@@ -472,9 +476,9 @@ So a) $\dfrac52$; b) $\dfrac23$.
 Solve $2^x+3^x=5^x$.
 
 ::hint
-**What you need:** divide both sides by $5^x$ to get a sum of two decreasing functions; a monotonic function takes each value exactly once.
+**Key idea.** Divide both sides by $5^x$ to get a sum of two decreasing functions; a monotonic function takes each value exactly once.
 
-**Steps:**
+**How to start**
 1. Guess a solution by trying small whole numbers.
 2. Divide by $5^x$ and prove that solution is unique.
 
@@ -487,22 +491,22 @@ Divide both sides by $5^x>0$: $\left(\dfrac25\right)^x+\left(\dfrac35\right)^x=1
 :::
 
 :::exercise Challenge
-A population of 200 grows 50% yearly: $N(t)=200\cdot1.5^t$. First whole year with at least 1000?
-::hint
-Solve $1.5^t\ge5$ using logs; then check.
-::solution
-Divide $200\cdot1.5^t\ge1000$ by 200. Taking logarithms preserves the inequality since the base exceeds 1.
+A population starts at 200 and grows by 50% a year. Using the model $N(t)=200\cdot1.5^t$, find the first whole number of years $t$ for which the population reaches at least 1,000.
 
-$t\ge\ln5/\ln1.5\approx3.97$, so the first year is 4. Check $N(3)=675<1000<N(4)=1012.5$.
+::hint
+Divide the target by the initial population. After taking logarithms, check which whole year first meets the target.
+
+::solution
+We need $1.5^t\ge5$. Since the base exceeds one, $t\ge\ln5/\ln1.5\approx3.97$. The model gives $N(3)=675$ and $N(4)=1012.5$, so the first whole year that meets the target is year 4.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Powers with real exponents](lesson:real-exponents)
 - [Logarithms](lesson:logarithms)
 - [Exponential and logarithmic functions](lesson:exp-log-functions)
 - [Exponential and logarithmic equations and inequalities](lesson:exp-log-equations)
 
-Take the [chapter review test](review:exp-log), then choose a practice level below.
+Ready to try the [chapter review test](review:exp-log)? You can also choose a level below for more practice.

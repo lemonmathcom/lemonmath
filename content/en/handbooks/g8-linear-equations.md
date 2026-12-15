@@ -3,14 +3,12 @@ title: "Linear equations and word problems"
 slug: linear-equations-and-word-problems-grade-8
 grade: 8
 chapter: g8-linear-equations-functions
-description: "Review Grade 8 maths with 4 worked examples and 10 practice problems with hints and solutions. Small changes can reverse a comparison. You can predict when this happens."
+description: "Explore linear equations and word problems with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 8."
 ---
 
 ## Getting started
 
-Small changes can reverse a comparison. You can predict when this happens.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+One bicycle hire plan costs 30,000 đồng plus 5,000 đồng an hour. Another costs 10,000 đồng plus 7,000 đồng an hour. How long would you need to ride for the bills to match?
 
 ## Key ideas
 
@@ -27,53 +25,49 @@ A value of $x$ that makes both sides equal is called a **solution** of the equat
 - **Multiplication rule:** in an equation we may multiply (or divide) both sides by the same non-zero number.
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Linear equations in one unknown
+### Example 1. Clearing fractions in a linear equation
 
 :::example
 Solve the equation $\dfrac{2x-1}{3}-\dfrac{x+2}{4}=1$.
 
-**What you need:** clear the fractions by multiplying both sides by the common denominator.
+**Key idea.** Clear the fractions by multiplying both sides by the common denominator.
 
-**Steps:**
+**How to start**
 1. The common denominator is $12$; multiply every term by $12$.
 2. Remove brackets, move terms, collect.
 
 **Solution**
 
-Multiply both sides by $12$: $4(2x-1)-3(x+2)=12$. Removing brackets: $8x-4-3x-6=12$, that is $5x-10=12$, so $5x=22$ and $x=\dfrac{22}{5}=4.4$.
+Clear the fractions by multiplying every term on both sides by $12$: $4(2x-1)-3(x+2)=12$. Removing brackets: $8x-4-3x-6=12$, that is $5x-10=12$, so $5x=22$ and $x=\dfrac{22}{5}=4.4$.
 
 Check: $\dfrac{8.8-1}{3}-\dfrac{6.4}{4}=2.6-1.6=1$.
 
 So the equation has the solution $x=\dfrac{22}{5}$.
-
-**Answer.** $x=\dfrac{22}{5}$.
 :::
 
-### Problem 2. Solving word problems by forming equations
+### Example 2. Working backwards from a sale price
 
 :::example
-An item is discounted by $15\%$, and the price after the discount is $255\,000$ dong. Find the original price of the item.
+An item is discounted by $15\%$, and the price after the discount is $255\,000$ đồng. Find the original price of the item.
 
-**What you need:** after a $15\%$ discount the price is $85\%$ of the original.
+**Key idea.** After a $15\%$ discount the price is $85\%$ of the original.
 
-**Steps:**
+**How to start**
 1. Let $x$ be the original price.
 2. Form $0.85x=255\,000$.
 
 **Solution**
 
-Let the original price be $x$ (dong), $x>0$. We have $x-0.15x=255\,000$, that is $0.85x=255\,000$, so $x=300\,000$.
+Let the original price be $x$ (đồng), $x>0$. We have $x-0.15x=255\,000$, that is $0.85x=255\,000$, so $x=300\,000$.
 
 Check: $300\,000\cdot0.85=255\,000$.
 
-So the original price is $300\,000$ dong.
-
-**Answer.** $300\,000$ dong.
+So the original price is $300\,000$ đồng.
 :::
 
-### Problem 3. Recognising linear equations
+### Example 3. Recognising a linear equation in one unknown
 
 :::example
 Which of these equations are linear equations in one unknown?
@@ -105,7 +99,7 @@ e) The unknown is in a denominator: it is not.
 So a) and d) are linear equations in one unknown.
 :::
 
-### Problem 4. Mr Hai's garden
+### Example 4. Finding a garden’s dimensions from its perimeter
 
 :::example
 A rectangular garden has perimeter $60$ m, and its length is $6$ m more than its width. Find the length and the width.
@@ -128,22 +122,48 @@ So the width is $12$ m and the length is $18$ m.
 ## Common mistakes
 
 :::warning
-**Moving a term without changing its sign.** **Incorrect** $x+3=7\Rightarrow x=7+3=10$. **Why?** Moving $+3$ to the right must turn it into $-3$; check $10+3=13\neq7$. **Correction** $x=7-3=4$.
+**Moving a term without changing its sign.**
+
+**Common slip.** $x+3=7\Rightarrow x=7+3=10$.
+
+**Why?** Moving $+3$ to the right must turn it into $-3$; check $10+3=13\neq7$.
+
+**Try this instead.** $x=7-3=4$.
 :::
 
 :::warning
-**Not checking the solution against the conditions.** **Incorrect** answering "the numbers are $19.5$ and $20.5$" for two consecutive natural numbers with sum $40$. **Why?** a natural number has no decimal part. **Correction** Reject the solution and conclude that no such numbers exist.
+**Not checking the solution against the conditions.**
+
+**Common slip.** Answering "the numbers are $19.5$ and $20.5$" for two consecutive natural numbers with sum $40$.
+
+**Why?** a natural number has no decimal part.
+
+**Try this instead.** Reject the solution and conclude that no such numbers exist.
 :::
 
 :::warning
-**Not multiplying every term when clearing fractions.** **Incorrect** $\dfrac{x+1}{2}-\dfrac{2x-1}{3}=1\Rightarrow3(x+1)-2(2x-1)=1$. **Why?** The $1$ on the right must also be multiplied by $6$. **Correction** $3(x+1)-2(2x-1)=6$.
+**Not multiplying every term when clearing fractions.**
+
+**Common slip.** $\dfrac{x+1}{2}-\dfrac{2x-1}{3}=1\Rightarrow3(x+1)-2(2x-1)=1$.
+
+**Why?** The $1$ on the right must also be multiplied by $6$.
+
+**Try this instead.** $3(x+1)-2(2x-1)=6$.
 :::
 
 :::warning
-**Mixing units.** **Incorrect** writing $40(x+30)$ when speeds are in km/h and the extra time is $30$ minutes. **Why?** $x$ is in hours, so $30$ minutes must be $0.5$ hours. **Correction** $40(x+0.5)$.
+**Mixing units.**
+
+**Common slip.** Writing $40(x+30)$ when speeds are in km/h and the extra time is $30$ minutes.
+
+**Why?** $x$ is in hours, so $30$ minutes must be $0.5$ hours.
+
+**Try this instead.** $40(x+0.5)$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Put your answer back into the original problem. Do the two totals agree, and have you used the same units on both sides?
 
 ### Recall
 
@@ -151,9 +171,9 @@ So the width is $12$ m and the length is $18$ m.
 Find two numbers whose sum is $65$ and whose difference is $11$.
 
 ::hint
-**What you need:** if the smaller number is $x$, the larger is $x+11$.
+**Key idea.** If the smaller number is $x$, the larger is $x+11$.
 
-**Steps:**
+**How to start**
 1. Form the equation $x+(x+11)=65$.
 2. Solve it, then find the larger number.
 
@@ -163,8 +183,6 @@ Let the smaller number be $x$ and the larger $x+11$. We have $x+(x+11)=65$, so $
 Check: $27+38=65$ and $38-27=11$.
 
 So the numbers are $27$ and $38$.
-
-**Answer.** $27$ and $38$.
 :::
 
 :::exercise Recall
@@ -179,9 +197,9 @@ c) $x^2+2=0$.
 d) $7-2t=0$.
 
 ::hint
-**What you need:** the form $ax+b=0$ with $a\neq0$.
+**Key idea.** The form $ax+b=0$ with $a\neq0$.
 
-**Steps:**
+**How to start**
 1. Identify the unknown and its exponent.
 2. Check that the coefficient $a$ is not $0$.
 
@@ -207,9 +225,9 @@ So equations a) and d) are linear equations in one unknown.
 Solve the equation $5x-3=2x+9$.
 
 ::hint
-**What you need:** move the terms containing the unknown to one side and the numbers to the other.
+**Key idea.** Move the terms containing the unknown to one side and the numbers to the other.
 
-**Steps:**
+**How to start**
 1. Move $2x$ to the left and $-3$ to the right.
 2. Collect terms, then divide both sides.
 
@@ -222,17 +240,15 @@ Simplifying, we get $3x=12$. Dividing both sides by $3$, we get $x=4$.
 Check: left-hand side $5\cdot4-3=17$; right-hand side $2\cdot4+9=17$. The two sides are equal.
 
 So the equation has the solution $x=4$.
-
-**Answer.** $x=4$.
 :::
 
 :::exercise Understanding
 Solve the equation $4(x-1)-3=2(x+5)$.
 
 ::hint
-**What you need:** remove brackets using the distributive property.
+**Key idea.** Remove brackets using the distributive property.
 
-**Steps:**
+**How to start**
 1. Remove the brackets on both sides.
 2. Move terms and collect.
 
@@ -250,9 +266,9 @@ So the equation has the solution $x=8.5$.
 A tailoring team plans to make $20$ shirts a day. If it makes $4$ more shirts a day, it finishes $2$ days earlier. Find the number of shirts the team has to make.
 
 ::hint
-**What you need:** time equals the total number of shirts divided by the number made per day.
+**Key idea.** Time equals the total number of shirts divided by the number made per day.
 
-**Steps:**
+**How to start**
 1. Let $x$ be the number of shirts; the planned time is $\dfrac x{20}$ days and the actual time $\dfrac{x}{24}$ days.
 2. Form $\dfrac{x}{20}-\dfrac{x}{24}=2$.
 
@@ -262,64 +278,58 @@ Let the number of shirts be $x$, $x>0$. We have $\dfrac{x}{20}-\dfrac{x}{24}=2$.
 Check: $\dfrac{240}{20}=12$ days and $\dfrac{240}{24}=10$ days, a difference of $2$ days.
 
 So the team has to make $240$ shirts.
-
-**Answer.** $240$ shirts.
 :::
 
 ### Application
 
 :::exercise Application
-Suppose a taxi company charges a starting fee of $12\,000$ dong plus $14\,000$ dong per kilometre. A passenger pays $96\,000$ dong. How many kilometres did the passenger travel?
+Suppose a taxi company charges a starting fee of $12\,000$ đồng plus $14\,000$ đồng per kilometre. A passenger pays $96\,000$ đồng. How many kilometres did the passenger travel?
 
 ::hint
-**What you need:** form an equation from the amount paid.
+**Key idea.** Form an equation from the amount paid.
 
-**Steps:**
+**How to start**
 1. Let $x$ be the number of kilometres; write $14\,000x+12\,000=96\,000$.
 2. Solve the equation.
 
 ::solution
 Let $x$ (km) be the distance the passenger travelled ($x>0$).
 
-The fare consists of the starting fee $12\,000$ dong plus $14\,000x$ dong for $x$ km. The passenger pays $96\,000$ dong, so we have the equation
+The fare consists of the starting fee $12\,000$ đồng plus $14\,000x$ đồng for $x$ km. The passenger pays $96\,000$ đồng, giving the equation
 $$14\,000x+12\,000=96\,000.$$
 
 Moving $12\,000$ to the right-hand side, we get $14\,000x=84\,000$. Dividing both sides by $14\,000$, we get $x=6$ (which satisfies $x>0$).
 
-Check: $14\,000\cdot6+12\,000=84\,000+12\,000=96\,000$ (dong).
+Check: $14\,000\cdot6+12\,000=84\,000+12\,000=96\,000$ (đồng).
 
 So the passenger travelled $6$ km.
-
-**Answer.** $6$ km.
 :::
 
 :::exercise Application
-Suppose there are two ways to hire a bicycle. Plan A: $30\,000$ dong plus $5\,000$ dong per hour. Plan B: $10\,000$ dong plus $7\,000$ dong per hour. After how many hours do the two plans cost the same? What is the cost then?
+Suppose there are two ways to hire a bicycle. Plan A: $30\,000$ đồng plus $5\,000$ đồng per hour. Plan B: $10\,000$ đồng plus $7\,000$ đồng per hour. After how many hours do the two plans cost the same? What is the cost then?
 
 ::hint
-**What you need:** set the two cost expressions equal.
+**Key idea.** Set the two cost expressions equal.
 
-**Steps:**
+**How to start**
 1. Let $x$ be the number of hours; write $30\,000+5\,000x=10\,000+7\,000x$.
 2. Solve, then work out the cost.
 
 ::solution
-The equation is $30\,000+5\,000x=10\,000+7\,000x$. Moving terms: $30\,000-10\,000=7\,000x-5\,000x$, that is $20\,000=2\,000x$, so $x=10$. The cost is $30\,000+5\,000\cdot10=80\,000$ (dong).
+The equation is $30\,000+5\,000x=10\,000+7\,000x$. Moving terms: $30\,000-10\,000=7\,000x-5\,000x$, that is $20\,000=2\,000x$, so $x=10$. The cost is $30\,000+5\,000\cdot10=80\,000$ (đồng).
 
 Check plan B: $10\,000+7\,000\cdot10=80\,000$.
 
-So after $10$ hours the plans cost the same, $80\,000$ dong.
-
-**Answer.** $10$ hours; $80\,000$ dong.
+So after $10$ hours the plans cost the same, $80\,000$ đồng.
 :::
 
 :::exercise Application
 Which of the numbers $-2$, $0$, $2$ is a solution of the equation $3x+7=x+3$?
 
 ::hint
-**What you need:** a solution is a value that makes both sides equal.
+**Key idea.** a solution is a value that makes both sides equal.
 
-**Steps:**
+**How to start**
 1. Substitute each number into both sides.
 2. Compare the two sides.
 
@@ -333,8 +343,6 @@ For $x=0$: left-hand side $3\cdot0+7=7$, right-hand side $0+3=3$. Since $7\neq3$
 For $x=2$: left-hand side $3\cdot2+7=13$, right-hand side $2+3=5$. Since $13\neq5$, $2$ is not a solution.
 
 So among the given numbers, only $x=-2$ is a solution of the equation.
-
-**Answer.** $-2$.
 :::
 
 ### Challenge
@@ -343,9 +351,9 @@ So among the given numbers, only $x=-2$ is a solution of the equation.
 A cyclist rides from A to B at $12$ km/h and returns at $10$ km/h, so the total time there and back is $4$ hours $24$ minutes. Find the distance AB.
 
 ::hint
-**What you need:** $4$ hours $24$ minutes $=4.4$ hours.
+**Key idea.** $4$ hours $24$ minutes $=4.4$ hours.
 
-**Steps:**
+**How to start**
 1. Let $x$ be the distance AB; the time there is $\dfrac{x}{12}$ and the time back is $\dfrac{x}{10}$.
 2. Form $\dfrac{x}{12}+\dfrac{x}{10}=4.4$ and clear the fractions.
 
@@ -355,25 +363,23 @@ Convert $4$ hours $24$ minutes $=4.4$ hours. Let the distance AB be $x$ (km), $x
 Check: $\dfrac{24}{12}+\dfrac{24}{10}=2+2.4=4.4$ hours.
 
 So the distance AB is $24$ km.
-
-**Answer.** $24$ km.
 :::
 
 :::exercise Challenge
-Tanks hold 120 and 60 litres. Transfer 4 litres per minute from the first to the second. When does the second hold twice as much?
-::hint
-Express both volumes after $x$ minutes.
-::solution
-After $x$ minutes the first tank holds $120-4x$ litres and the second holds $60+4x$ litres, where $0\le x\le30$.
+One tank holds 120 litres of water and another holds 60 litres. You pump 4 litres per minute from the first tank into the second. How long will it take for the second tank to hold twice as much water as the first?
 
-Solve $60+4x=2(120-4x)$ to get 15 minutes. Check: 60 and 120 litres, totalling 180.
+::hint
+Write down the volume in each tank after $x$ minutes. The same amount leaves one tank and enters the other.
+
+::solution
+After $x$ minutes the tanks hold $120-4x$ and $60+4x$ litres. Setting $60+4x=2(120-4x)$ gives $12x=180$, so the transfer takes 15 minutes. The tanks then hold 60 and 120 litres, still 180 litres altogether.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Linear equations in one unknown](lesson:linear-equations-one-unknown)
 - [Solving word problems by forming equations](lesson:g8-equation-word-problems)
 
-Take the [chapter review test](review:g8-linear-equations-functions), then choose a practice level below.
+Ready to try the [chapter review test](review:g8-linear-equations-functions)? You can also choose a level below for more practice.

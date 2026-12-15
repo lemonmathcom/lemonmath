@@ -3,14 +3,12 @@ title: "Integration"
 slug: integration-grade-12
 grade: 12
 chapter: integrals
-description: "Review Grade 12 maths with 4 worked examples and 10 practice problems with hints and solutions. How can you find the water collected in a tank when the flow rate changes every minute? Integrate the rate to find the total, then differentiate your antiderivative to check it."
+description: "Explore integration with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 12."
 ---
 
 ## Getting started
 
-How can you find the water collected in a tank when the flow rate changes every minute? Integrate the rate to find the total, then differentiate your antiderivative to check it.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+A window has a parabolic arch, so multiplying the width by the height would overestimate the glass needed. How could you use the equation of the arch to work out the exact area?
 
 ## Key ideas
 
@@ -62,9 +60,9 @@ $$V=\int_a^b S(x)\,dx.$$
 $$V=\pi\int_a^b f^2(x)\,dx.$$
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Antiderivatives
+### Example 1. Testing a family of antiderivatives
 
 :::example
 Consider the function $f(x)=3x^2+2\cos x$. Decide whether each statement is true or false.
@@ -77,9 +75,9 @@ c) The antiderivative $G(x)$ of $f(x)$ with $G(0)=1$ is $G(x)=x^3+2\sin x+1$.
 
 d) For $G(x)$ in c), $G\left(\dfrac{\pi}{2}\right)=\dfrac{\pi^3}{8}+2$.
 
-**What you need:** $F$ is an antiderivative of $f$ when $F'=f$; the condition $G(0)=1$ fixes the constant $C$.
+**Key idea.** $F$ is an antiderivative of $f$ when $F'=f$; the condition $G(0)=1$ fixes the constant $C$.
 
-**Steps:**
+**How to start**
 1. Differentiate the functions in a) and b).
 2. Find $C$ in c), then substitute $x=\dfrac{\pi}{2}$ for d).
 
@@ -101,14 +99,14 @@ So claims a), c) are true; claims b), d) are false.
 **Answer.** a) True; b) False; c) True; d) False.
 :::
 
-### Problem 2. Definite integrals
+### Example 2. Combining two definite integrals
 
 :::example
 Given $\displaystyle\int_1^3 f(x)\,dx=5$ and $\displaystyle\int_1^3 g(x)\,dx=-2$, find $\displaystyle\int_1^3\big(3f(x)-2g(x)+x\big)\,dx$.
 
-**What you need:** split the sum and take constants outside the integral.
+**Key idea.** Split the sum and take constants outside the integral.
 
-**Steps:**
+**How to start**
 1. Write it as $3\cdot5-2\cdot(-2)+\displaystyle\int_1^3x\,dx$.
 2. Evaluate $\displaystyle\int_1^3x\,dx$.
 
@@ -124,11 +122,9 @@ Substituting $\displaystyle\int_1^3f(x)\,dx=5$, $\displaystyle\int_1^3g(x)\,dx=-
 $$3\cdot5-2\cdot(-2)+4=15+4+4=23.$$
 
 So the required integral equals $23$.
-
-**Answer.** $23$.
 :::
 
-### Problem 3. Applications of integrals: area and volume
+### Example 3. From a plane region to a solid of revolution
 
 :::example
 Let $H$ be the region bounded by the graph of $y=x^2-4$ and the $x$-axis. Decide whether each statement is true or false.
@@ -141,9 +137,9 @@ c) The area of $H$ is $\dfrac{32}{3}$.
 
 d) Rotating $H$ about the $x$-axis gives a solid of revolution of volume $\dfrac{512\pi}{15}$.
 
-**What you need:** $x^2-4\le0$ on $[-2, 2]$; $V=\pi\displaystyle\int f^2dx$.
+**Key idea.** $x^2-4\le0$ on $[-2, 2]$; $V=\pi\displaystyle\int f^2dx$.
 
-**Steps:**
+**How to start**
 1. Find where the graph meets the $x$-axis.
 2. Find the area using $4-x^2$, then evaluate $\pi\displaystyle\int_{-2}^2(x^2-4)^2dx$.
 
@@ -168,7 +164,7 @@ So statements a), c), d) are true; statement b) is false.
 **Answer.** a) True; b) False; c) True; d) True.
 :::
 
-### Problem 4. The antiderivative of a polynomial
+### Example 4. Integrating a polynomial term by term
 
 :::example
 Find $\displaystyle\int(3x^2-4x+5)\,dx$.
@@ -187,22 +183,48 @@ So $\displaystyle\int(3x^2-4x+5)\,dx=x^3-2x^2+5x+C$.
 ## Common mistakes
 
 :::warning
-**Using the power rule for $\dfrac1x$.** **Incorrect** $\displaystyle\int x^{-1}dx=\frac{x^0}{0}+C$. **Why?** The formula $\dfrac{x^{\alpha+1}}{\alpha+1}$ only works when $\alpha\neq-1$. **Correction** $\displaystyle\int\frac1x\,dx=\ln\lvert x\rvert+C$.
+**Using the power rule for $\dfrac1x$.**
+
+**Common slip.** $\displaystyle\int x^{-1}dx=\frac{x^0}{0}+C$.
+
+**Why?** The formula $\dfrac{x^{\alpha+1}}{\alpha+1}$ only works when $\alpha\neq-1$.
+
+**Try this instead.** $\displaystyle\int\frac1x\,dx=\ln\lvert x\rvert+C$.
 :::
 
 :::warning
-**Subtracting the wrong way round.** **Incorrect** $\displaystyle\int_1^2(3x^2-2x+1)\,dx=F(1)-F(2)=-5$. **Why?** The definition is $F(\text{upper limit})-F(\text{lower limit})$. **Correction** $F(2)-F(1)=5$.
+**Subtracting the wrong way round.**
+
+**Common slip.** $\displaystyle\int_1^2(3x^2-2x+1)\,dx=F(1)-F(2)=-5$.
+
+**Why?** The definition is $F(\text{upper limit})-F(\text{lower limit})$.
+
+**Try this instead.** $F(2)-F(1)=5$.
 :::
 
 :::warning
-**Forgetting the absolute value.** **Incorrect** the area bounded by $y=x^2-2x$, the $x$-axis, $x=0$ and $x=3$ is $\displaystyle\int_0^3(x^2-2x)\,dx=0$. **Why?** The part below the axis gives a negative integral. **Correction** Split at $x=2$ to get $\dfrac83$.
+**Forgetting the absolute value.**
+
+**Common slip.** The area bounded by $y=x^2-2x$, the $x$-axis, $x=0$ and $x=3$ is $\displaystyle\int_0^3(x^2-2x)\,dx=0$.
+
+**Why?** The part below the axis gives a negative integral.
+
+**Try this instead.** Split at $x=2$ to get $\dfrac83$.
 :::
 
 :::warning
-**The wrong sign with $\sin x$.** **Incorrect** $\displaystyle\int\sin x\,dx=\cos x+C$. **Why?** $(\cos x)'=-\sin x$. **Correction** $\displaystyle\int\sin x\,dx=-\cos x+C$.
+**The wrong sign with $\sin x$.**
+
+**Common slip.** $\displaystyle\int\sin x\,dx=\cos x+C$.
+
+**Why?** $(\cos x)'=-\sin x$.
+
+**Try this instead.** $\displaystyle\int\sin x\,dx=-\cos x+C$.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Differentiate an antiderivative to check it. For an area, first mark any points where the curve crosses the horizontal axis.
 
 ### Recall
 
@@ -210,28 +232,26 @@ So $\displaystyle\int(3x^2-4x+5)\,dx=x^3-2x^2+5x+C$.
 Evaluate $\displaystyle\int_0^2(x^3-2x+3)\,dx$.
 
 ::hint
-**What you need:** $\displaystyle\int_a^b f(x)\,dx=F(b)-F(a)$.
+**Key idea.** $\displaystyle\int_a^b f(x)\,dx=F(b)-F(a)$.
 
-**Steps:**
+**How to start**
 1. Find an antiderivative $F(x)=\dfrac{x^4}{4}-x^2+3x$.
 2. Compute $F(2)-F(0)$.
 
 ::solution
-An antiderivative of $f(x)=x^3-2x+3$ is $F(x)=\dfrac{x^4}{4}-x^2+3x$. By the Newton–Leibniz formula $\displaystyle\int_a^b f(x)\,dx=F(b)-F(a)$, we have
+An antiderivative of $f(x)=x^3-2x+3$ is $F(x)=\dfrac{x^4}{4}-x^2+3x$. By the fundamental theorem of calculus, $\displaystyle\int_a^b f(x)\,dx=F(b)-F(a)$, we have
 $$\begin{aligned}\int_0^2(x^3-2x+3)\,dx&=\left[\frac{x^4}{4}-x^2+3x\right]_0^2\\&=\left(\frac{2^4}{4}-2^2+3\cdot2\right)-0\\&=(4-4+6)-0=6.\end{aligned}$$
 
 So the integral equals $6$.
-
-**Answer.** $6$.
 :::
 
 :::exercise Recall
 Find $\displaystyle\int(4x^3-6x+7)\,dx$.
 
 ::hint
-**What you need:** $\displaystyle\int x^\alpha dx=\frac{x^{\alpha+1}}{\alpha+1}+C$ and the rule for sums.
+**Key idea.** $\displaystyle\int x^\alpha dx=\frac{x^{\alpha+1}}{\alpha+1}+C$ and the rule for sums.
 
-**Steps:**
+**How to start**
 1. Find the antiderivative of each term.
 2. Add a constant $C$ and check by differentiating.
 
@@ -242,8 +262,6 @@ We have
 $$\int(4x^3-6x+7)\,dx=4\cdot\frac{x^4}{4}-6\cdot\frac{x^2}{2}+7x+C=x^4-3x^2+7x+C.$$
 
 So the required family is $x^4-3x^2+7x+C$.
-
-**Answer.** $x^4-3x^2+7x+C$.
 :::
 
 ### Understanding
@@ -252,9 +270,9 @@ So the required family is $x^4-3x^2+7x+C$.
 Find the area of the region bounded by the graph of $y=x^3$, the $x$-axis and the lines $x=-1$, $x=2$.
 
 ::hint
-**What you need:** $x^3<0$ when $x<0$, so we must split at $x=0$.
+**Key idea.** $x^3<0$ when $x<0$, so we must split at $x=0$.
 
-**Steps:**
+**How to start**
 1. Evaluate $\displaystyle\int_{-1}^0x^3dx$ and $\displaystyle\int_0^2x^3dx$.
 2. Take the absolute value of each part and add.
 
@@ -271,38 +289,34 @@ Hence
 $$S=\left|-\frac14\right|+|4|=\frac14+4=\frac{17}{4}.$$
 
 So the area of the region is $\dfrac{17}{4}$.
-
-**Answer.** $\dfrac{17}{4}$.
 :::
 
 :::exercise Understanding
 Find $\displaystyle\int\left(5e^x-2\sin x+\frac{1}{\sin^2x}\right)dx$.
 
 ::hint
-**What you need:** the $e^x$, $\sin x$ and $\dfrac{1}{\sin^2x}$ rows of the table.
+**Key idea.** The $e^x$, $\sin x$ and $\dfrac{1}{\sin^2x}$ rows of the table.
 
-**Steps:**
+**How to start**
 1. Write the antiderivative of each term, watching the two minus signs.
 2. Put them together and add $C$.
 
 ::solution
-The integrand is defined on every interval where $\sin x\neq0$, that is, $x\neq k\pi$ $(k\in\mathbb{Z})$.
+The integrand is defined on any interval where $\sin x\neq0$, that is, where $x\neq k\pi$ $(k\in\mathbb{Z})$.
 
 Using the formulas $\displaystyle\int e^x\,dx=e^x+C$, $\displaystyle\int\sin x\,dx=-\cos x+C$ and $\displaystyle\int\frac{1}{\sin^2x}\,dx=-\cot x+C$, we have
 $$\int\left(5e^x-2\sin x+\frac{1}{\sin^2x}\right)dx=5e^x-2(-\cos x)+(-\cot x)+C=5e^x+2\cos x-\cot x+C.$$
 
 So the required family is $5e^x+2\cos x-\cot x+C$.
-
-**Answer.** $5e^x+2\cos x-\cot x+C$.
 :::
 
 :::exercise Understanding
 Find $\displaystyle\int(2x-1)^2\,dx$.
 
 ::hint
-**What you need:** do not find the antiderivative of a square by "squaring the antiderivative"; expand first.
+**Key idea.** Do not find the antiderivative of a square by "squaring the antiderivative"; expand first.
 
-**Steps:**
+**How to start**
 1. Expand $(2x-1)^2=4x^2-4x+1$.
 2. Find the antiderivative of the polynomial.
 
@@ -313,8 +327,6 @@ Hence
 $$\int(2x-1)^2\,dx=\int(4x^2-4x+1)\,dx=4\cdot\frac{x^3}{3}-4\cdot\frac{x^2}{2}+x+C=\frac{4x^3}{3}-2x^2+x+C.$$
 
 So the required family is $\dfrac43x^3-2x^2+x+C$.
-
-**Answer.** $\dfrac43x^3-2x^2+x+C$.
 :::
 
 ### Application
@@ -331,14 +343,14 @@ c) $I=\dfrac52$.
 d) $\displaystyle\int_3^0\lvert x-2\rvert\,dx=\dfrac52$.
 
 ::hint
-**What you need:** split the interval where $x-2$ changes sign; swapping the limits changes the sign.
+**Key idea.** Split the interval where $x-2$ changes sign; swapping the limits changes the sign.
 
-**Steps:**
+**How to start**
 1. Find the sign of $x-2$ on $[0, 2]$ and on $[2, 3]$.
 2. Evaluate the two smaller integrals and add.
 
 ::solution
-We have $x-2=0\iff x=2$, so the sign of $x-2$ changes at $x=2$.
+$x-2=0\iff x=2$, so the sign of $x-2$ changes at $x=2$.
 
 a) **True.** For $x\in[0, 2]$ we have $x\le2$, so $x-2\le0$. Hence $\lvert x-2\rvert=-(x-2)=2-x$.
 
@@ -360,9 +372,9 @@ So statements a), c) are true; statements b), d) are false.
 A tank already holds $200$ litres of water. A pump is switched on, and $t$ minutes later the volume of water is changing at the rate $V'(t)=6t+20$ (litres per minute). How many litres are in the tank after $10$ minutes?
 
 ::hint
-**What you need:** the volume $V(t)$ is an antiderivative of $V'(t)$; at the start, $V(0)=200$.
+**Key idea.** The volume $V(t)$ is an antiderivative of $V'(t)$; at the start, $V(0)=200$.
 
-**Steps:**
+**How to start**
 1. Find $V(t)=3t^2+20t+C$.
 2. Use $V(0)=200$ to find $C$, then compute $V(10)$.
 
@@ -370,17 +382,15 @@ A tank already holds $200$ litres of water. A pump is switched on, and $t$ minut
 Let $V(t)$ (litres) be the volume of water in the tank after $t$ minutes. We have $V(t)=\displaystyle\int(6t+20)\,dt=3t^2+20t+C$. Since $V(0)=C=200$, $V(t)=3t^2+20t+200$.
 
 So after $10$ minutes the tank holds $V(10)=300+200+200=700$ litres.
-
-**Answer.** $700$ litres.
 :::
 
 :::exercise Application
 A window has the shape of the region bounded by the parabola $y=1.5-1.5x^2$ and the $x$-axis (units in metres): it is $2$ m wide and $1.5$ m high. The glass costs $800$ thousand đồng per square metre. Find the cost of the glass for this window.
 
 ::hint
-**What you need:** the area of the window is the integral of a non-negative function between its two crossings of the $x$-axis.
+**Key idea.** The area of the window is the integral of a non-negative function between its two crossings of the $x$-axis.
 
-**Steps:**
+**How to start**
 1. The crossings with the $x$-axis are $x=\pm1$.
 2. Evaluate $S=\displaystyle\int_{-1}^1(1.5-1.5x^2)\,dx$, then multiply by the price.
 
@@ -406,9 +416,9 @@ So the glass for the window costs $1600$ thousand đồng ($1.6$ million đồng
 Find $\displaystyle\int\sin^2\frac{x}{2}\,dx$.
 
 ::hint
-**What you need:** the double-angle formula (grade 11): $\cos x=1-2\sin^2\dfrac x2$, so $\sin^2\dfrac x2=\dfrac{1-\cos x}{2}$.
+**Key idea.** The double-angle formula (grade 11): $\cos x=1-2\sin^2\dfrac x2$, so $\sin^2\dfrac x2=\dfrac{1-\cos x}{2}$.
 
-**Steps:**
+**How to start**
 1. Replace $\sin^2\dfrac x2$ by $\dfrac12-\dfrac12\cos x$.
 2. Find the antiderivative term by term.
 
@@ -422,24 +432,24 @@ $$\int\sin^2\frac x2\,dx=\int\left(\frac12-\frac12\cos x\right)dx=\frac x2-\frac
 Check: $\left(\dfrac x2-\dfrac12\sin x\right)'=\dfrac12-\dfrac12\cos x=\dfrac{1-\cos x}{2}=\sin^2\dfrac x2$ (correct).
 
 So $\displaystyle\int\sin^2\frac x2\,dx=\dfrac x2-\dfrac{\sin x}{2}+C$.
-
-**Answer.** $\dfrac x2-\dfrac{\sin x}{2}+C$.
 :::
 
 :::exercise Challenge
-A tap has $q(t)=3t^2-12t+15$ L/min, with $t$ in minutes and $0\le t\le4$. Find total water and average rate.
+Water flows from a tap at $q(t)=3t^2-12t+15$ litres per minute, where $t$ is measured in minutes and $0\le t\le4$. How much water flows out in those four minutes? What is the average flow rate?
+
 ::hint
-Write $q=3(t-2)^2+3>0$, then integrate.
+The rate stays positive because $q(t)=3(t-2)^2+3$. What does the area under the rate graph represent?
+
 ::solution
-$V=\int_0^4q(t)dt=[t^3-6t^2+15t]_0^4=28$ L. Average rate $=28/4=7$ L/min. Check by differentiating and dividing by 4.
+The volume is $V=\int_0^4q(t)\,dt=[t^3-6t^2+15t]_0^4=28$ litres. Dividing the total volume by the four minutes gives an average flow rate of $28/4=7$ litres per minute.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Antiderivatives](lesson:antiderivatives)
 - [Definite integrals](lesson:definite-integrals)
 - [Applications of integrals: area and volume](lesson:integral-applications)
 
-Take the [chapter review test](review:integrals), then choose a practice level below.
+Ready to try the [chapter review test](review:integrals)? You can also choose a level below for more practice.

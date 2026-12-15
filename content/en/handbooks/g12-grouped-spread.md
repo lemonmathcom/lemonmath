@@ -3,14 +3,12 @@ title: "Grouped data: measures of spread"
 slug: grouped-data-measures-of-spread-grade-12
 grade: 12
 chapter: grouped-spread
-description: "Review Grade 12 maths with 4 worked examples and 10 practice problems with hints and solutions. Can two groups have the same mean but differ in consistency? Compare their interquartile ranges and standard deviations to see how widely their values are spread."
+description: "Explore grouped data: measures of spread with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 12."
 ---
 
 ## Getting started
 
-Can two groups have the same mean but differ in consistency? Compare their interquartile ranges and standard deviations to see how widely their values are spread.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+Two delivery services both take 32.5 minutes on average. If you need to know when to be at home for a parcel, what else would you want to know?
 
 ## Key ideas
 
@@ -37,9 +35,9 @@ The standard deviation is $s=\sqrt{s^2}$. The variance can also be found with th
 $$s^2=\frac{1}{n}\left(n_1x_1^2+n_2x_2^2+\cdots+n_kx_k^2\right)-\bar{x}^2.$$
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Range and interquartile range of grouped data
+### Example 1. Comparing quartiles for weekly exercise time
 
 :::example
 The weekly hours of exercise of $30$ students are given in the table.
@@ -58,9 +56,9 @@ c) $Q_3\approx6.83$.
 
 d) The interquartile range is greater than $4$.
 
-**What you need:** $R=u_{k+1}-u_1$; the class containing $Q_1$ is the first class with cumulative frequency $\ge\frac n4$.
+**Key idea.** $R=u_{k+1}-u_1$; the class containing $Q_1$ is the first class with cumulative frequency $\ge\frac n4$.
 
-**Steps:**
+**How to start**
 1. Cumulative frequencies: $3$, $10$, $20$, $26$, $30$; $\frac n4=7.5$, $\frac{3n}{4}=22.5$.
 2. Find $Q_1$, $Q_3$ and $\Delta_Q$.
 
@@ -85,7 +83,7 @@ So statements a), b), c) are true; statement d) is false.
 **Answer.** a) True; b) True; c) True; d) False.
 :::
 
-### Problem 2. Variance and standard deviation of grouped data
+### Example 2. Which delivery service is more consistent?
 
 :::example
 Two delivery services P and Q recorded the delivery times (minutes) of $40$ orders each.
@@ -97,9 +95,9 @@ Two delivery services P and Q recorded the delivery times (minutes) of $40$ orde
 
 Find the mean time and the standard deviation for each service. Which service delivers more reliably on time?
 
-**What you need:** with equal means, the smaller $s$ means more reliable.
+**Key idea.** With equal means, the smaller $s$ means more reliable.
 
-**Steps:**
+**How to start**
 1. Midpoints $22.5$, $27.5$, …, $42.5$. Both tables are symmetric about $32.5$.
 2. The deviations are $-10$, $-5$, $0$, $5$, $10$.
 
@@ -128,7 +126,7 @@ So each service has a mean delivery time of $32.5$ minutes; the standard deviati
 **Answer.** Mean $32.5$ minutes; $s\approx4.74$ (P) and $s\approx7.07$ (Q). Service P is more reliable.
 :::
 
-### Problem 3. Class 12A
+### Example 3. The spread of journey times
 
 :::example
 | Time (minutes) | $[0,10)$ | $[10,20)$ | $[20,30)$ | $[30,40)$ | $[40,50)$ |
@@ -141,18 +139,18 @@ Find $R$, $Q_1$, $Q_3$ and $\Delta_Q$ for the travel times of class 12A.
 
 The sample size is $n=40$ and the cumulative frequencies are $4$, $16$, $28$, $36$, $40$. First, $R=50-0=50$.
 
-We have $\frac n4=10$. Since $4<10\le16$, the class containing $Q_1$ is $[10, 20)$, with $C=4$, $n_m=12$:
+$\frac n4=10$. Since $4<10\le16$, the class containing $Q_1$ is $[10, 20)$, with $C=4$, $n_m=12$:
 
 $$Q_1=10+\frac{10-4}{12}\cdot10=10+5=15.$$
 
-We have $\frac{3n}{4}=30$. Since $28<30\le36$, the class containing $Q_3$ is $[30, 40)$, with $C=28$, $n_m=8$:
+$\frac{3n}{4}=30$. Since $28<30\le36$, the class containing $Q_3$ is $[30, 40)$, with $C=28$, $n_m=8$:
 
 $$Q_3=30+\frac{30-28}{8}\cdot10=30+2.5=32.5.$$
 
 So $R=50$ minutes, $Q_1=15$, $Q_3=32.5$ and $\Delta_Q=32.5-15=17.5$ minutes. About half the students of class 12A take between $15$ and $32.5$ minutes to get to school.
 :::
 
-### Problem 4. Students' sleep
+### Example 4. How much do sleep times vary?
 
 :::example
 The nightly sleep (hours) of $40$ students is grouped as follows. Find $\bar{x}$, $s^2$ and $s$.
@@ -184,11 +182,23 @@ So on average a student sleeps $6.85$ hours, with a standard deviation of about 
 ## Common mistakes
 
 :::warning
-**Wrong end point for $R$.** **Incorrect** for class 12A, $R=40-0=40$ (using the left end of the last class). **Why?** The largest value may be close to $50$. **Correction** $R=u_{k+1}-u_1=50$.
+**Wrong end point for $R$.**
+
+**Common slip.** For class 12A, $R=40-0=40$ (using the left end of the last class).
+
+**Why?** The largest value may be close to $50$.
+
+**Try this instead.** $R=u_{k+1}-u_1=50$.
 :::
 
 :::warning
-**Forgetting the frequencies.** **Incorrect** for machine A, $s^2=\dfrac{64+16+0+16+64}{5}=32$. **Why?** Each midpoint stands for $n_i$ bags, not one bag. **Correction** $s^2=\dfrac{512}{50}=10.24$.
+**Forgetting the frequencies.**
+
+**Common slip.** For machine A, $s^2=\dfrac{64+16+0+16+64}{5}=32$.
+
+**Why?** Each midpoint stands for $n_i$ bags, not one bag.
+
+**Try this instead.** $s^2=\dfrac{512}{50}=10.24$.
 :::
 
 :::warning
@@ -201,6 +211,8 @@ So on average a student sleeps $6.85$ hours, with a standard deviation of about 
 
 ## Practice at four levels
 
+**Check your thinking.** Look at the distances from the mean. A few observations far from the centre can have a large effect on the standard deviation.
+
 ### Recall
 
 :::exercise Recall
@@ -211,9 +223,9 @@ The daily phone use (hours) of $20$ students is given in the table. Find $s^2$ a
 | Students | $3$ | $7$ | $7$ | $3$ |
 
 ::hint
-**What you need:** $s^2=\dfrac1n\sum n_i(x_i-\bar{x})^2$ with $x_i$ the midpoints.
+**Key idea.** $s^2=\dfrac1n\sum n_i(x_i-\bar{x})^2$ with $x_i$ the midpoints.
 
-**Steps:**
+**How to start**
 1. Midpoints $2$, $6$, $10$, $14$; find $\bar{x}$.
 2. Find the deviations, square them and multiply by the frequencies.
 
@@ -229,8 +241,6 @@ $$s^2=\frac{3\cdot(-6)^2+7\cdot(-2)^2+7\cdot2^2+3\cdot6^2}{20}=\frac{3\cdot36+7\
 The standard deviation is $s=\sqrt{s^2}=\sqrt{13.6}\approx3.69$.
 
 So the variance is $s^2=13.6$ and the standard deviation is $s\approx3.69$ hours.
-
-**Answer.** $s^2=13.6$; $s\approx3.69$ hours.
 :::
 
 :::exercise Recall
@@ -241,9 +251,9 @@ The masses (g) of $40$ apples are given in the table. Find $R$, $Q_1$, $Q_3$ and
 | Apples | $4$ | $10$ | $14$ | $8$ | $4$ |
 
 ::hint
-**What you need:** $R=u_{k+1}-u_1$; the formulas for $Q_1$, $Q_3$ of grouped data.
+**Key idea.** $R=u_{k+1}-u_1$; the formulas for $Q_1$, $Q_3$ of grouped data.
 
-**Steps:**
+**How to start**
 1. Write the cumulative frequencies.
 2. Find the classes containing position $10$ and position $30$.
 3. Substitute into the formula.
@@ -262,8 +272,6 @@ $$Q_3=180+\frac{30-28}{8}\cdot10=182.5.$$
 The interquartile range is $\Delta_Q=Q_3-Q_1=182.5-166=16.5$.
 
 So $R=50$ g, $Q_1=166$, $Q_3=182.5$ and $\Delta_Q=16.5$ g.
-
-**Answer.** $R=50$ g, $Q_1=166$, $Q_3=182.5$, $\Delta_Q=16.5$ g.
 :::
 
 ### Understanding
@@ -276,9 +284,9 @@ The daily reading times (minutes) of $50$ students are given in the table. Find 
 | Students | $5$ | $9$ | $16$ | $12$ | $8$ |
 
 ::hint
-**What you need:** the position of $Q_1$ is $\frac n4=12.5$ and that of $Q_3$ is $\frac{3n}{4}=37.5$; the class width is $20$.
+**Key idea.** The position of $Q_1$ is $\frac n4=12.5$ and that of $Q_3$ is $\frac{3n}{4}=37.5$; the class width is $20$.
 
-**Steps:**
+**How to start**
 1. Cumulative frequencies: $5$, $14$, $30$, $42$, $50$.
 2. Choose the class for each position and substitute into the formula.
 
@@ -294,8 +302,6 @@ $$Q_3=60+\frac{37.5-30}{12}\cdot20=72.5.$$
 The interquartile range is $\Delta_Q=72.5-\dfrac{110}{3}\approx35.83$.
 
 So $Q_1\approx36.67$ minutes, $Q_3=72.5$ minutes and $\Delta_Q\approx35.83$ minutes.
-
-**Answer.** $Q_1\approx36.67$; $Q_3=72.5$; $\Delta_Q\approx35.83$ minutes.
 :::
 
 :::exercise Understanding
@@ -306,9 +312,9 @@ The test marks of $40$ students are grouped as follows. Draw up the table and fi
 | Students | $2$ | $5$ | $9$ | $14$ | $7$ | $3$ |
 
 ::hint
-**What you need:** $s^2=\dfrac1n\sum n_ix_i^2-\bar{x}^2$.
+**Key idea.** $s^2=\dfrac1n\sum n_ix_i^2-\bar{x}^2$.
 
-**Steps:**
+**How to start**
 1. Midpoints $4.5$, $5.5$, …, $9.5$.
 2. Find $\sum n_ix_i$ and $\sum n_ix_i^2$.
 
@@ -336,8 +342,6 @@ $$s^2=\frac{2136}{40}-7.2^2=53.4-51.84=1.56.$$
 The standard deviation is $s=\sqrt{1.56}\approx1.25$.
 
 So $\bar{x}=7.2$; $s^2=1.56$; $s\approx1.25$.
-
-**Answer.** $\bar{x}=7.2$; $s^2=1.56$; $s\approx1.25$.
 :::
 
 :::exercise Understanding
@@ -351,9 +355,9 @@ A shop tests the battery life (hours) of $50$ phones of each of two models X and
 Find the interquartile range of each model. If a customer wants a steady battery life, which model should they choose?
 
 ::hint
-**What you need:** a smaller $\Delta_Q$ means the middle of the data is more concentrated.
+**Key idea.** a smaller $\Delta_Q$ means the middle of the data is more concentrated.
 
-**Steps:**
+**How to start**
 1. Positions $12.5$ and $37.5$; write the cumulative frequencies for each model.
 2. Find $Q_1$, $Q_3$ and $\Delta_Q$ for each model and compare.
 
@@ -366,11 +370,9 @@ $$Q_1=10+\frac{12.5-3}{10}\cdot2=11.9,\qquad Q_3=14+\frac{37.5-37}{10}\cdot2=14.
 Model Y: the cumulative frequencies are $8$, $20$, $30$, $42$, $50$. Since $8<12.5\le20$, $Q_1$ lies in the class $[10, 12)$; since $30<37.5\le42$, $Q_3$ lies in the class $[14, 16)$. Hence
 $$Q_1=10+\frac{12.5-8}{12}\cdot2=10.75,\qquad Q_3=14+\frac{37.5-30}{12}\cdot2=15.25,\qquad \Delta_Q=15.25-10.75=4.5.$$
 
-Both models have the same range $R=18-8=10$ hours, so $R$ cannot tell them apart. The smaller the interquartile range, the more concentrated the middle half of the data, that is, the steadier the battery life. Since $2.2<4.5$, the $\Delta_Q$ of X is much smaller.
+Both models have the same range of $18-8=10$ hours. The range alone can’t tell us which model is more consistent. The smaller the interquartile range, the more concentrated the middle half of the data, that is, the steadier the battery life. Since $2.2<4.5$, the $\Delta_Q$ of X is much smaller.
 
 So $\Delta_Q=2.2$ hours (model X) and $\Delta_Q=4.5$ hours (model Y); a customer who wants a steady battery life should choose model X.
-
-**Answer.** $\Delta_Q=2.2$ hours (X) and $4.5$ hours (Y); choose model X.
 :::
 
 ### Application
@@ -383,9 +385,9 @@ The masses (kg) of $40$ students are given in the table. Find the interquartile 
 | Students | $4$ | $9$ | $15$ | $8$ | $4$ |
 
 ::hint
-**What you need:** the formulas for $Q_1$, $Q_3$; the class width is $5$.
+**Key idea.** The formulas for $Q_1$, $Q_3$; the class width is $5$.
 
-**Steps:**
+**How to start**
 1. Cumulative frequencies: $4$, $13$, $28$, $36$, $40$.
 2. Position $10$ lies in $[45, 50)$, position $30$ in $[55, 60)$.
 
@@ -404,8 +406,6 @@ $$\Delta_Q=Q_3-Q_1=56.25-\frac{145}{3}\approx7.9167.$$
 To 2 decimal places, $\Delta_Q\approx7.92$.
 
 So the interquartile range of the data is about $7.92$ kg.
-
-**Answer.** $7.92$.
 :::
 
 :::exercise Application
@@ -416,9 +416,9 @@ The heights (cm) of $50$ students are given in the table. Find the standard devi
 | Students | $5$ | $12$ | $18$ | $10$ | $5$ |
 
 ::hint
-**What you need:** $s^2=\dfrac1n\sum n_ix_i^2-\bar{x}^2$; do not round $\bar{x}$ along the way.
+**Key idea.** $s^2=\dfrac1n\sum n_ix_i^2-\bar{x}^2$; do not round $\bar{x}$ along the way.
 
-**Steps:**
+**How to start**
 1. Midpoints $152.5$, $157.5$, …, $172.5$.
 2. Find $\bar{x}$, then $s^2$; take the square root and round only at the end.
 
@@ -438,17 +438,15 @@ $$s^2=\frac{1318612.5}{50}-162.3^2=26372.25-26341.29=30.96.$$
 Hence $s=\sqrt{30.96}\approx5.564$, which is $5.56$ to two decimal places.
 
 So the standard deviation of the heights is about $5.56$ cm.
-
-**Answer.** $5.56$.
 :::
 
 :::exercise Application
 For class 12A we have $Q_1=15$ and $Q_3=32.5$ minutes. A new student who joins the class takes $62$ minutes to get to school. By the $1.5\,\Delta_Q$ rule, is this time an outlier?
 
 ::hint
-**What you need:** a value is an outlier if it is greater than $Q_3+1.5\,\Delta_Q$ or less than $Q_1-1.5\,\Delta_Q$.
+**Key idea.** a value is an outlier if it is greater than $Q_3+1.5\,\Delta_Q$ or less than $Q_1-1.5\,\Delta_Q$.
 
-**Steps:**
+**How to start**
 1. Compute $\Delta_Q$ and $1.5\,\Delta_Q$.
 2. Compute the upper limit and compare it with $62$.
 
@@ -463,8 +461,6 @@ $$Q_3+1.5\,\Delta_Q=32.5+26.25=58.75.$$
 Since $62>58.75$, the time of $62$ minutes exceeds the upper limit.
 
 So $62$ minutes is an outlier for this class.
-
-**Answer.** Yes, $62$ minutes is an outlier for this class.
 :::
 
 ### Challenge
@@ -479,9 +475,9 @@ Grouped data have the following frequency table, where $x$ is an unknown positiv
 We know that $Q_1=13.75$ and that $Q_1$ lies in the class $[10, 20)$. Find $x$.
 
 ::hint
-**What you need:** $n=20+x$; $Q_1=u_m+\dfrac{\frac n4-C}{n_m}\cdot h$.
+**Key idea.** $n=20+x$; $Q_1=u_m+\dfrac{\frac n4-C}{n_m}\cdot h$.
 
-**Steps:**
+**How to start**
 1. Write $Q_1$ in terms of $x$ with $u_m=10$, $C=4$, $n_m=x$, $h=10$.
 2. Solve the equation, then check the condition for choosing the class.
 
@@ -495,23 +491,23 @@ $$10+\frac{x+4}{4x}\cdot10=13.75\iff\frac{x+4}{4x}\cdot10=3.75\iff 10x+40=15x\if
 Check: $x=8$ is a positive integer. Then $n=28$, $\dfrac n4=7$ and $4<7\le12$, so $Q_1$ does lie in the class $[10, 20)$; indeed, $Q_1=10+\dfrac{7-4}{8}\cdot10=13.75$.
 
 So $x=8$.
-
-**Answer.** $x=8$.
 :::
 
 :::exercise Challenge
-For classes $[0,10),[10,20),[20,30),[30,40)$, frequencies are A: $1,9,9,1$; B: $5,5,5,5$. Compute the standard deviations using divisor $n$ and compare the groups.
+Two groups use the same class intervals $[0,10)$, $[10,20)$, $[20,30)$ and $[30,40)$. The frequencies are 1, 9, 9, 1 for group A and 5, 5, 5, 5 for group B. Use the class midpoints and divide by $n$ when calculating the variance. Find each standard deviation and compare the spread of the two groups.
+
 ::hint
-Use midpoints $5,15,25,35$.
+Use the same four midpoints for both groups. Which group places more of its observations near the middle?
+
 ::solution
-Both means are 20 by symmetry. For A the variance is $(2\cdot225+18\cdot25)/20=45$. For B it is $(10\cdot225+10\cdot25)/20=125$. Group A is more consistent since $3\sqrt5<5\sqrt5$.
+The midpoints are 5, 15, 25 and 35. Both groups have mean 20 and size 20. For A the variance is $(2\cdot225+18\cdot25)/20=45$. For B it is $(10\cdot225+10\cdot25)/20=125$. Taking square roots gives $3\sqrt5$ for A and $5\sqrt5$ for B. Group A has the smaller spread.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Range and interquartile range of grouped data](lesson:grouped-range-iqr)
 - [Variance and standard deviation of grouped data](lesson:grouped-variance-sd)
 
-Take the [chapter review test](review:grouped-spread), then choose a practice level below.
+Ready to try the [chapter review test](review:grouped-spread)? You can also choose a level below for more practice.

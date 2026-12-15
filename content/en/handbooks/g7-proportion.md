@@ -3,21 +3,19 @@ title: "Proportions and proportional quantities"
 slug: proportions-and-proportional-quantities-grade-7
 grade: 7
 chapter: g7-proportion
-description: "Review Grade 7 maths with 4 worked examples and 10 practice problems with hints and solutions. With constant productivity, workforce and time are linked. Explore a change midway."
+description: "Explore proportions and proportional quantities with four worked examples and ten practice questions. Each question includes a hint and a full solution for Grade 7."
 ---
 
 ## Getting started
 
-With constant productivity, workforce and time are linked. Explore a change midway.
-
-**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+Twelve people expect to finish a job in 30 days. After ten days, half the team moves to another job. If everyone works at the same rate, how much longer will the rest need?
 
 ## Key ideas
 
 :::definition Proportion
 A proportion is an equation stating that two ratios are equal:
 $$\frac ab=\frac cd\qquad(b\neq0,\ d\neq0).$$
-It can also be written $a:b=c:d$. The numbers $a$ and $d$ are the **outer terms** (the two at the ends), and $b$ and $c$ are the **inner terms** (the two in the middle).
+It can also be written $a:b=c:d$. The numbers $a$ and $d$ are the **outer terms** (extremes), and $b$ and $c$ are the **inner terms** (means).
 :::
 
 :::theorem Properties of a proportion
@@ -54,16 +52,16 @@ If $y$ is in inverse proportion to $x$ with constant $a$, and $(x_1, y_1)$, $(x_
 $$x_1y_1=x_2y_2=a\qquad\text{and}\qquad \frac{x_1}{x_2}=\frac{y_2}{y_1}.$$
 :::
 
-## Four worked problems
+## Worked examples
 
-### Problem 1. Proportions. Properties of a chain of equal ratios
+### Example 1. Sharing a bonus according to days worked
 
 :::example
 A team has three workers who work for $6$ days, $8$ days and $10$ days respectively. The client gives the whole team a bonus of $12$ million đồng, shared in proportion to the number of days worked. How much bonus does each worker receive?
 
-**What you need:** each worker's bonus is in proportion to the number of days that worker worked.
+**Key idea.** Each worker's bonus is in proportion to the number of days that worker worked.
 
-**Steps:**
+**How to start**
 1. Let the three bonuses be $x$, $y$, $z$ and write $\dfrac x6=\dfrac y8=\dfrac z{10}$.
 2. Add the denominators: $6+8+10=24$, then use $x+y+z=12$.
 
@@ -76,18 +74,16 @@ $$\frac x6=\frac y8=\frac z{10}=\frac{x+y+z}{6+8+10}=\frac{12}{24}=\frac12.$$
 Hence $x=6\cdot\dfrac12=3$, $y=8\cdot\dfrac12=4$ and $z=10\cdot\dfrac12=5$. We see that $3+4+5=12$ (satisfied).
 
 So the three workers receive $3$ million đồng, $4$ million đồng and $5$ million đồng respectively.
-
-**Answer.** $3$; $4$; $5$ (million đồng).
 :::
 
-### Problem 2. Direct proportion. Inverse proportion
+### Example 2. Finding three angles from their ratio
 
 :::example
 The sizes of the three angles $A$, $B$, $C$ of triangle $ABC$ are in direct proportion to $2$, $3$, $4$. Find the size of each angle.
 
-**What you need:** the angles of a triangle add up to $180^\circ$.
+**Key idea.** The angles of a triangle add up to $180^\circ$.
 
-**Steps:**
+**How to start**
 1. Write $\dfrac{\angle A}2=\dfrac{\angle B}3=\dfrac{\angle C}4$.
 2. Use $\angle A+\angle B+\angle C=180^\circ$ and $2+3+4=9$.
 
@@ -98,11 +94,9 @@ $$\frac{\angle A}2=\frac{\angle B}3=\frac{\angle C}4=\frac{\angle A+\angle B+\an
 Hence $\angle A=2\cdot20^\circ=40^\circ$, $\angle B=3\cdot20^\circ=60^\circ$ and $\angle C=4\cdot20^\circ=80^\circ$. We see that $40^\circ+60^\circ+80^\circ=180^\circ$ (satisfied).
 
 So $\angle A=40^\circ$, $\angle B=60^\circ$, $\angle C=80^\circ$.
-
-**Answer.** $40^\circ$; $60^\circ$; $80^\circ$.
 :::
 
-### Problem 3. Recognising proportions
+### Example 3. Testing whether two ratios are equal
 
 :::example
 Can each of the following pairs of ratios form a proportion?
@@ -126,7 +120,7 @@ c) We have $1.2:1.8=\dfrac{1.2}{1.8}$ and $2:3=\dfrac23$. Since $1.2\cdot3=3.6$ 
 So the pairs in a) and c) form proportions, and the pair in b) does not.
 :::
 
-### Problem 4. Recognising proportion from tables of values
+### Example 4. Spotting direct and inverse proportion in tables
 
 :::example
 In each table below, are $x$ and $y$ in direct proportion, in inverse proportion, or neither? If so, find the constant of proportionality.
@@ -153,9 +147,9 @@ c)
 
 In each table we work out the quotients $\dfrac yx$ and the products $xy$.
 
-a) We have $\dfrac31=\dfrac62=\dfrac93=\dfrac{12}4=3$. The quotient is constant, so $y$ is in direct proportion to $x$ with constant $k=3$.
+a) $\dfrac31=\dfrac62=\dfrac93=\dfrac{12}4=3$. The quotient is constant, so $y$ is in direct proportion to $x$ with constant $k=3$.
 
-b) We have $1\cdot12=2\cdot6=3\cdot4=6\cdot2=12$. The product is constant, so $y$ is in inverse proportion to $x$ with constant $a=12$.
+b) $1\cdot12=2\cdot6=3\cdot4=6\cdot2=12$. The product is constant, so $y$ is in inverse proportion to $x$ with constant $a=12$.
 
 c) The quotients $\dfrac21=2$, $\dfrac32=1.5$, $\dfrac43\approx1.33$ are different, and the products $1\cdot2=2$, $2\cdot3=6$, $3\cdot4=12$ are different too. So $y$ is neither in direct nor in inverse proportion to $x$.
 
@@ -165,22 +159,48 @@ So a) direct proportion, $k=3$; b) inverse proportion, $a=12$; c) neither.
 ## Common mistakes
 
 :::warning
-**Cross-multiplying the wrong terms.** **Incorrect** from $\dfrac3x=\dfrac{12}{20}$ writing $x=\dfrac{3\cdot12}{20}=1.8$. **Why?** The cross-products are $3\cdot20$ and $12\cdot x$, not $3\cdot12$. **Correction** $12x=3\cdot20=60$, so $x=5$.
+**Cross-multiplying the wrong terms.**
+
+**Common slip.** From $\dfrac3x=\dfrac{12}{20}$ writing $x=\dfrac{3\cdot12}{20}=1.8$.
+
+**Why?** The cross-products are $3\cdot20$ and $12\cdot x$, not $3\cdot12$.
+
+**Try this instead.** $12x=3\cdot20=60$, so $x=5$.
 :::
 
 :::warning
-**Thinking that "when one quantity goes up the other goes up" means direct proportion.** **Incorrect** for $y=x+2$, when $x$ increases $y$ increases too, so $y$ is in direct proportion to $x$. **Why?** Direct proportion needs $\dfrac yx$ to stay the same, and here $\dfrac31$, $\dfrac42$, $\dfrac53$ are different. **Correction** Always check whether the quotient $\dfrac yx$ is constant.
+**Thinking that "when one quantity goes up the other goes up" means direct proportion.**
+
+**Common slip.** For $y=x+2$, when $x$ increases $y$ increases too, so $y$ is in direct proportion to $x$.
+
+**Why?** Direct proportion needs $\dfrac yx$ to stay the same, and here $\dfrac31$, $\dfrac42$, $\dfrac53$ are different.
+
+**Try this instead.** Always check whether the quotient $\dfrac yx$ is constant.
 :::
 
 :::warning
-**Adding the same number to the top and bottom.** **Incorrect** "$\dfrac23=\dfrac45$ because $2+2=4$ and $3+2=5$". **Why?** $2\cdot5=10$ but $3\cdot4=12$. **Correction** To keep a ratio unchanged, multiply (or divide) the top and bottom by the same non-zero number, for example $\dfrac23=\dfrac46$.
+**Adding the same number to the top and bottom.**
+
+**Common slip.** "$\dfrac23=\dfrac45$ because $2+2=4$ and $3+2=5$".
+
+**Why?** $2\cdot5=10$ but $3\cdot4=12$.
+
+**Try this instead.** To keep a ratio unchanged, multiply (or divide) the top and bottom by the same non-zero number, for example $\dfrac23=\dfrac46$.
 :::
 
 :::warning
-**Using direct proportion for an inverse proportion problem.** **Incorrect** if $6$ workers take $20$ days then $8$ workers take $\dfrac{20\cdot8}6\approx26.7$ days. **Why?** With more workers the job must go faster, so the number of days cannot increase. **Correction** $x=\dfrac{6\cdot20}8=15$ days.
+**Using direct proportion for an inverse proportion problem.**
+
+**Common slip.** If $6$ workers take $20$ days then $8$ workers take $\dfrac{20\cdot8}6\approx26.7$ days.
+
+**Why?** With more workers the job must go faster, so the number of days cannot increase.
+
+**Try this instead.** $x=\dfrac{6\cdot20}8=15$ days.
 :::
 
 ## Practice at four levels
+
+**Check your thinking.** Imagine doubling one quantity. Would the other double, halve or do neither? Check your prediction against the ratios or products in the data.
 
 ### Recall
 
@@ -194,9 +214,9 @@ b) $\dfrac7{12}$ and $\dfrac{21}{35}$.
 c) $1.5:2.5$ and $3:5$.
 
 ::hint
-**What you need:** two ratios form a proportion when their cross-products are equal.
+**Key idea.** Two ratios form a proportion when their cross-products are equal.
 
-**Steps:**
+**How to start**
 1. a) Work out $15\cdot35$ and $21\cdot25$.
 2. b) Work out $7\cdot35$ and $12\cdot21$.
 3. c) Write $1.5:2.5=\dfrac{1.5}{2.5}$, then work out $1.5\cdot5$ and $2.5\cdot3$.
@@ -223,19 +243,19 @@ b) The width $x$ and the length $y$ of rectangles that all have area $24$ cm².
 c) The area $S$ of a square and the length $a$ of its side.
 
 ::hint
-**What you need:** $y=kx$ is direct proportion, $y=\dfrac ax$ is inverse proportion.
+**Key idea.** $y=kx$ is direct proportion, $y=\dfrac ax$ is inverse proportion.
 
-**Steps:**
+**How to start**
 1. a) Write $C$ in terms of $a$.
 2. b) Write the formula for the area of a rectangle.
 3. c) Write $S$ in terms of $a$, then compare it with the two types of formula.
 
 ::solution
-a) We have $C=4a$, which has the form $y=kx$ with $k=4$. So $C$ is in direct proportion to $a$ with constant $4$.
+a) $C=4a$, which has the form $y=kx$ with $k=4$. So $C$ is in direct proportion to $a$ with constant $4$.
 
-b) We have $xy=24$, so $y=\dfrac{24}x$. So $y$ is in inverse proportion to $x$ with constant $24$.
+b) $xy=24$, so $y=\dfrac{24}x$. So $y$ is in inverse proportion to $x$ with constant $24$.
 
-c) We have $S=a^2$, which has neither the form $y=kx$ nor the form $y=\dfrac ax$. For example, when $a$ doubles from $1$ to $2$, $S$ goes from $1$ to $4$, which is $4$ times as much. So $S$ is neither in direct nor in inverse proportion to $a$.
+c) $S=a^2$, which has neither the form $y=kx$ nor the form $y=\dfrac ax$. For example, when $a$ doubles from $1$ to $2$, $S$ goes from $1$ to $4$, which is $4$ times as much. So $S$ is neither in direct nor in inverse proportion to $a$.
 
 **Answer.** a) direct proportion, $k=4$; b) inverse proportion, $a=24$; c) neither.
 :::
@@ -246,9 +266,9 @@ c) We have $S=a^2$, which has neither the form $y=kx$ nor the form $y=\dfrac ax$
 Find two numbers $x$ and $y$, given that $\dfrac x5=\dfrac y7$ and $x+y=60$.
 
 ::hint
-**What you need:** $\dfrac x5=\dfrac y7=\dfrac{x+y}{5+7}$.
+**Key idea.** $\dfrac x5=\dfrac y7=\dfrac{x+y}{5+7}$.
 
-**Steps:**
+**How to start**
 1. Work out $\dfrac{x+y}{5+7}=\dfrac{60}{12}$.
 2. Use that value to find $x$ and $y$.
 
@@ -258,17 +278,15 @@ $$\frac x5=\frac y7=\frac{x+y}{5+7}=\frac{60}{12}=5.$$
 Hence $x=5\cdot5=25$ and $y=7\cdot5=35$. We see that $25+35=60$ (satisfied).
 
 So $x=25$ and $y=35$.
-
-**Answer.** $x=25$, $y=35$.
 :::
 
 :::exercise Understanding
 Find three numbers $a$, $b$, $c$, given that $\dfrac a3=\dfrac b4=\dfrac c6$ and $a+b+c=65$.
 
 ::hint
-**What you need:** with three equal ratios, $\dfrac a3=\dfrac b4=\dfrac c6=\dfrac{a+b+c}{3+4+6}$.
+**Key idea.** With three equal ratios, $\dfrac a3=\dfrac b4=\dfrac c6=\dfrac{a+b+c}{3+4+6}$.
 
-**Steps:**
+**How to start**
 1. Add the denominators: $3+4+6=13$.
 2. Work out $\dfrac{65}{13}$, then multiply by $3$, $4$ and $6$.
 
@@ -278,17 +296,15 @@ $$\frac a3=\frac b4=\frac c6=\frac{a+b+c}{3+4+6}=\frac{65}{13}=5.$$
 Hence $a=3\cdot5=15$, $b=4\cdot5=20$ and $c=6\cdot5=30$. We see that $15+20+30=65$ (satisfied).
 
 So $a=15$, $b=20$, $c=30$.
-
-**Answer.** $a=15$, $b=20$, $c=30$.
 :::
 
 :::exercise Understanding
 Suppose $9$ ploughing machines (all with the same power) plough a field in $10$ days. If there were $15$ such machines, how many days would it take to plough the field?
 
 ::hint
-**What you need:** more machines means fewer days, so the two quantities are in inverse proportion: $x_1y_1=x_2y_2$.
+**Key idea.** More machines means fewer days, so the two quantities are in inverse proportion: $x_1y_1=x_2y_2$.
 
-**Steps:**
+**How to start**
 1. Let $x$ be the number of days to find.
 2. Write $9\cdot10=15\cdot x$.
 
@@ -296,8 +312,6 @@ Suppose $9$ ploughing machines (all with the same power) plough a field in $10$ 
 The number of machines and the number of days to plough the field are in inverse proportion. Let $x$ be the number of days for $15$ machines to plough the field ($x>0$). By the property of inversely proportional quantities, we have $9\cdot10=15\cdot x$. Hence $x=\dfrac{90}{15}=6$.
 
 So $15$ machines plough the field in $6$ days.
-
-**Answer.** $6$ days.
 :::
 
 ### Application
@@ -306,9 +320,9 @@ So $15$ machines plough the field in $6$ days.
 Suppose a type of concrete is mixed from cement, sand and gravel in the ratio $1:2:4$ by mass. To make $1\,400$ kg of the mixture, how many kilograms of each material are needed?
 
 ::hint
-**What you need:** the ratio $1:2:4$ means $\dfrac x1=\dfrac y2=\dfrac z4$, where $x$, $y$, $z$ are the masses of the three materials.
+**Key idea.** The ratio $1:2:4$ means $\dfrac x1=\dfrac y2=\dfrac z4$, where $x$, $y$, $z$ are the masses of the three materials.
 
-**Steps:**
+**How to start**
 1. Form the chain of ratios and use $x+y+z=1\,400$.
 2. Add the denominators: $1+2+4=7$.
 
@@ -320,17 +334,15 @@ $$\frac x1=\frac y2=\frac z4=\frac{x+y+z}{1+2+4}=\frac{1\,400}{7}=200.$$
 Hence $x=200$, $y=2\cdot200=400$ and $z=4\cdot200=800$. We see that $200+400+800=1\,400$ (satisfied).
 
 So we need $200$ kg of cement, $400$ kg of sand and $800$ kg of gravel.
-
-**Answer.** $200$ kg; $400$ kg; $800$ kg.
 :::
 
 :::exercise Application
 Given $\dfrac ab=\dfrac cd$ ($b\neq0$, $d\neq0$), prove that $\dfrac{a+b}b=\dfrac{c+d}d$.
 
 ::hint
-**What you need:** adding fractions with the same denominator, $\dfrac{a+b}b=\dfrac ab+\dfrac bb=\dfrac ab+1$.
+**Key idea.** Adding fractions with the same denominator, $\dfrac{a+b}b=\dfrac ab+\dfrac bb=\dfrac ab+1$.
 
-**Steps:**
+**How to start**
 1. Split the left-hand side into $\dfrac ab+1$.
 2. Split the right-hand side into $\dfrac cd+1$, then use the given equation.
 
@@ -356,9 +368,9 @@ So $\dfrac{a+b}{b}=\dfrac{c+d}{d}$.
 Given that $y$ is in direct proportion to $x$ with constant $k$, and $x$ is in direct proportion to $z$ with constant $h$ (with $k\neq0$, $h\neq0$), prove that $y$ is in direct proportion to $z$ and find the constant of proportionality.
 
 ::hint
-**What you need:** $y=kx$ and $x=hz$.
+**Key idea.** $y=kx$ and $x=hz$.
 
-**Steps:**
+**How to start**
 1. Substitute $x=hz$ into $y=kx$.
 2. Compare the result with the form $y=\text{constant}\cdot z$.
 
@@ -380,9 +392,9 @@ So $y$ is in direct proportion to $z$, with constant of proportionality $kh$.
 Suppose $12$ workers plan to finish a job in $30$ days, each working at the same rate. After $10$ days, $6$ of the workers are sent elsewhere. How many more days do the remaining $6$ workers need to finish the job?
 
 ::hint
-**What you need:** measure the amount of work in "worker-days" (one person working one day is one worker-day); the total does not change when the number of workers changes.
+**Key idea.** Measure the amount of work in "worker-days" (one person working one day is one worker-day); the total does not change when the number of workers changes.
 
-**Steps:**
+**How to start**
 1. The total number of worker-days for the whole job is $12\cdot30$.
 2. Subtract the worker-days done in the first $10$ days, then divide by the number of workers left.
 
@@ -394,25 +406,23 @@ In the first $10$ days, $12$ workers do $12\cdot10=120$ (worker-days). The work 
 Let $x$ be the number of days the remaining $6$ workers need to finish the job ($x>0$). Since the number of workers and the number of days are in inverse proportion, $6\cdot x=240$. Hence $x=\dfrac{240}6=40$.
 
 So the remaining $6$ workers need $40$ more days to finish the job.
-
-**Answer.** $40$ days.
 :::
 
 :::exercise Challenge
-Six workers need 12 days for a job. Two leave after four days. All work at equal constant rates. Find the total duration.
-::hint
-Measure work in worker-days.
-::solution
-Count work in worker-days. The first four days use $6\cdot4=24$ worker-days, after which only four people remain.
+Six people can finish a job in 12 days. Two leave after four days and the others carry on. Everyone works at the same constant rate. How many days does the job take from start to finish?
 
-Total work is 72 worker-days. After 24, 48 remain. Four workers need 12 more days, so 16 in total. Check: $24+48=72$.
+::hint
+Count the days of work contributed by each person before the team gets smaller.
+
+::solution
+The job takes $6\cdot12=72$ person-days. In four days the team completes $6\cdot4=24$ person-days, leaving 48. The four remaining workers need $48\div4=12$ more days. Including the first four days, the job takes 16 days.
 :::
 
 ## Keep learning
 
-Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+If you get stuck, follow the link for the step you want to revisit. These lessons are the basis for the examples and questions in this guide.
 
 - [Proportions. Properties of a chain of equal ratios](lesson:proportions)
 - [Direct proportion. Inverse proportion](lesson:direct-proportion)
 
-Take the [chapter review test](review:g7-proportion), then choose a practice level below.
+Ready to try the [chapter review test](review:g7-proportion)? You can also choose a level below for more practice.
