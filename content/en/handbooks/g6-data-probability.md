@@ -1,0 +1,421 @@
+---
+title: "Data and experimental probability (Grade 6)"
+slug: data-and-experimental-probability-grade-6
+grade: 6
+chapter: g6-data-probability
+description: "Review Grade 6 maths with 4 worked examples and 10 practice problems with hints and solutions. Each trial adds data. Is averaging rates enough?"
+---
+
+## Getting started
+
+Each trial adds data. Is averaging rates enough?
+
+**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+
+## Key ideas
+
+:::definition Two types of data
+- **Numerical data**: height, mass, marks, temperature, number of brothers and sisters…
+- **Non-numerical data**: name, home town, favourite colour, favourite sport…
+:::
+
+:::definition Possible outcome
+When a game or an experiment is carried out, each result that can happen is called a **possible outcome**. We often write the set of possible outcomes; for example, when a die is rolled: $\{1;2;3;4;5;6\}$.
+:::
+
+:::definition Three kinds of event
+- A **certain** event: it always happens, whatever the outcome. Example: "the number of dots is less than $7$".
+- An **impossible** event: it never happens. Example: "the number of dots is $7$".
+- A **possible** event: it happens for some outcomes and not for others. Example: "the number of dots is even".
+:::
+
+:::definition Experimental probability
+A game or experiment is carried out $n$ times. If the event $A$ happens $k$ times, the **experimental probability** of $A$ is the ratio
+$$\dfrac{k}{n}=\dfrac{\text{number of times } A \text{ happens}}{\text{total number of trials}}.$$
+:::
+
+## Four worked problems
+
+### Problem 1. Data and data collection. Statistical tables and pictograms
+
+:::example
+The shoe sizes of $15$ students in a group were recorded as follows:
+
+$35$; $36$; $35$; $37$; $36$; $36$; $38$; $35$; $36$; $37$; $36$; $35$; $36$; $37$; $36$.
+
+Make a statistical table. Which shoe size is worn by the most students?
+
+**What you need:** tally each value and check the total.
+
+**Steps:**
+1. Count how many times each size $35$; $36$; $37$; $38$ appears.
+2. Check that the total is $15$, then make the table.
+
+**Solution**
+
+Tally each shoe size:
+
+Size $35$ appears in positions $1$; $3$; $8$; $12$: $4$ times.
+
+Size $36$ appears in positions $2$; $5$; $6$; $9$; $11$; $13$; $15$: $7$ times.
+
+Size $37$ appears in positions $4$; $10$; $14$: $3$ times.
+
+Size $38$ appears in position $7$: $1$ time.
+
+Check: $4+7+3+1=15$, correct.
+
+| Shoe size | $35$ | $36$ | $37$ | $38$ |
+|---|---|---|---|---|
+| Number of students | $4$ | $7$ | $3$ | $1$ |
+
+So size $36$ is worn by the most students ($7$ students).
+
+**Answer.** Size $36$ (7 students).
+:::
+
+### Problem 2. Bar charts. Dual bar charts
+
+:::example
+| Sport | Football | Badminton | Swimming | Basketball |
+|---|---|---|---|---|
+| Class 6A | 15 | 10 | 5 | 10 |
+| Class 6B | 12 | 14 | 8 | 6 |
+
+Using the table of favourite sports, work out the total number of students in both classes who like each sport. Which sport is the most popular across both classes?
+
+**What you need:** add the two entries in each sport’s column.
+
+**Steps:**
+1. For each sport, add the values for 6A and 6B.
+2. Compare the totals.
+
+**Solution**
+
+The total number of students in both classes who like each sport is:
+
+Football: $15+12=27$ students.
+
+Badminton: $10+14=24$ students.
+
+Swimming: $5+8=13$ students.
+
+Basketball: $10+6=16$ students.
+
+Since $27$ is the largest, football is the most popular across both classes.
+
+So football $27$, badminton $24$, swimming $13$, basketball $16$; football is the most popular.
+
+**Answer.** Football ($27$ students).
+:::
+
+### Problem 3. Possible outcomes and events in games and experiments. Experimental probability
+
+:::example
+Hùng tosses a coin $50$ times and gets heads $23$ times. Find the experimental probability of the event "heads" and of the event "tails" (as decimals).
+
+**What you need:** experimental probability is the number of times the event happens divided by the total number of trials.
+
+**Steps:**
+1. Work out $\dfrac{23}{50}$.
+2. Find the number of tails, then the ratio.
+
+**Solution**
+
+The experimental probability of the event "heads" is
+$$\dfrac{23}{50}=\dfrac{46}{100}=0.46.$$
+
+The number of tails is $50-23=27$. The experimental probability of the event "tails" is
+$$\dfrac{27}{50}=\dfrac{54}{100}=0.54.$$
+
+So they are $0.46$ and $0.54$.
+
+**Answer.** Heads $0.46$; tails $0.54$.
+:::
+
+### Problem 4. Numerical and non-numerical data
+
+:::example
+For each student's record, the teacher writes down: full name; height (cm); favourite subject; number of brothers and sisters; mass (kg). Which pieces of information are numerical data, and which are not?
+
+**Solution**
+
+Height, number of brothers and sisters, and mass are written as numbers, so they are numerical data.
+
+Full name and favourite subject are written in words, not numbers.
+
+So the numerical data are height, number of brothers and sisters, and mass; the non-numerical data are full name and favourite subject.
+:::
+
+## Common mistakes
+
+:::warning
+**Forgetting the key of a pictogram.** **Incorrect** the football row has $3$ circles, so $3$ students like football. **Why?** Each circle stands for $5$ students. **Correction** $3\cdot5=15$ students.
+:::
+
+:::warning
+**Mixing up "possible" and "certain".** **Incorrect** "Toss a coin $10$ times and you will definitely get heads $5$ times." **Why?** Each toss is down to chance; $10$ tosses could give $3$, $5$ or $7$ heads. **Correction** We can only say the number of heads is usually about half.
+:::
+
+:::warning
+**Missing something when tallying.** **Incorrect** finishing the table without adding up. **Why?** It is easy to miss or double-count a value. **Correction** Always check that the numbers in the table add up to the number of raw data values.
+:::
+
+:::warning
+**Using the number of times as the probability.** **Incorrect** the experimental probability of "tails" is $18$. **Why?** Experimental probability is a ratio; divide by the total number of trials. **Correction** $\dfrac{18}{40}=0.45$.
+:::
+
+## Practice at four levels
+
+### Recall
+
+:::exercise Recall
+| Club | Maths | English | Football | Art | Music |
+|---|---|---|---|---|---|
+| Students | 12 | 18 | 24 | 9 | 15 |
+
+Using the table:
+
+a) How many students are in the English club?
+
+b) Which clubs have more than $12$ students?
+
+::hint
+**What you need:** read the value in each column.
+
+**Steps:**
+1. Find the English column.
+2. Compare each value with $12$.
+
+::solution
+a) The English column shows $18$, so the English club has $18$ students.
+
+b) The values greater than $12$ are: English ($18$), Football ($24$), Music ($15$). The Maths club has exactly $12$ students, not more than $12$.
+
+So a) $18$ students; b) English, Football, Music.
+
+**Answer.** a) $18$; b) English, Football, Music.
+:::
+
+:::exercise Recall
+Which of these data are numerical and which are not: students' masses; home towns; test marks; favourite fruit; midday temperature?
+
+::hint
+**What you need:** numerical data are data written as numbers.
+
+**Steps:**
+1. For each kind of data, decide whether it is written as a number or in words.
+2. Put them into two groups.
+
+::solution
+Mass, test marks and midday temperature are written as numbers, so they are numerical data.
+
+Home town and favourite fruit are written in words, so they are not numerical.
+
+So numerical: mass, test marks, temperature; non-numerical: home town, favourite fruit.
+
+**Answer.** Numerical: mass, test marks, temperature. Non-numerical: home town, favourite fruit.
+:::
+
+### Understanding
+
+:::exercise Understanding
+List the possible outcomes in each game:
+
+a) Rolling a six-sided dice.
+
+b) Taking a pen at random from a box with $2$ red pens, $3$ blue pens and $1$ black pen, and looking at its colour.
+
+::hint
+**What you need:** the possible outcomes are all the results that can happen, each listed once.
+
+**Steps:**
+1. Decide what we are interested in (number of dots, colour…).
+2. List them without repeats.
+
+::solution
+a) The face that comes up can have from $1$ to $6$ dots, so the possible outcomes are $\{1;2;3;4;5;6\}$.
+
+b) We are interested in the colour of the pen. The pen taken can be red, blue or black, so the possible outcomes are $\{\text{red};\ \text{blue};\ \text{black}\}$.
+
+So a) $\{1;2;3;4;5;6\}$; b) $\{\text{red};\ \text{blue};\ \text{black}\}$.
+
+**Answer.** a) $6$ outcomes; b) $3$ outcomes: red, blue, black.
+:::
+
+:::exercise Understanding
+A dice is rolled. List the favourable outcomes for each event:
+
+a) "The number of dots is divisible by $3$".
+
+b) "The number of dots is an odd number greater than $1$".
+
+::hint
+**What you need:** a favourable outcome is one that makes the event happen.
+
+**Steps:**
+1. Check the numbers from $1$ to $6$ one by one.
+2. Keep those that satisfy the condition.
+
+::solution
+a) Of the numbers from $1$ to $6$, the ones divisible by $3$ are $3$ and $6$. So the favourable outcomes are $3$; $6$.
+
+b) The odd numbers from $1$ to $6$ are $1$; $3$; $5$. Of these, the ones greater than $1$ are $3$ and $5$. So the favourable outcomes are $3$; $5$.
+
+**Answer.** a) $3$; $6$. b) $3$; $5$.
+:::
+
+:::exercise Understanding
+| Sport | Football | Badminton | Swimming | Basketball |
+|---|---|---|---|---|
+| Class 6A | 15 | 10 | 5 | 10 |
+| Class 6B | 12 | 14 | 8 | 6 |
+
+Using the table of favourite sports, in which sport is the difference between the two classes largest?
+
+::hint
+**What you need:** the difference is the larger number minus the smaller.
+
+**Steps:**
+1. Work out the difference for each sport.
+2. Find the largest difference (there may be more than one sport).
+
+::solution
+The difference between the two classes for each sport is:
+
+Football: $15-12=3$.
+
+Badminton: $14-10=4$.
+
+Swimming: $8-5=3$.
+
+Basketball: $10-6=4$.
+
+The largest difference is $4$, in badminton and basketball.
+
+So badminton and basketball have the largest difference ($4$ students).
+
+**Answer.** Badminton and basketball ($4$ students).
+:::
+
+### Application
+
+:::exercise Application
+The numbers of hours five students spend on homework in a week are: An $8$ hours, Bình $6$ hours, Chi $10$ hours, Dũng $7$ hours, Hà $9$ hours. Describe how to draw a bar chart of these data (the scale on the vertical axis, the height of each bar).
+
+::hint
+**What you need:** the steps for drawing a bar chart.
+
+**Steps:**
+1. The largest value is $10$: choose a suitable scale.
+2. The height of each bar is the number of hours.
+
+::solution
+Draw a horizontal axis and write the five names, evenly spaced: An, Bình, Chi, Dũng, Hà.
+
+Draw a vertical axis at right angles to it, marked from $0$ to $10$, each mark standing for $1$ hour (or each mark for $2$ hours, to keep it neat); write the unit "Hours".
+
+Draw five bars of equal width with heights $8$; $6$; $10$; $7$; $9$ hours; write each value on top of its bar.
+
+Give the chart a title: "Weekly homework hours of five students".
+
+So the chart has five bars of heights $8$; $6$; $10$; $7$; $9$ hours on a vertical axis marked from $0$ to $10$.
+
+**Answer.** Vertical axis from $0$ to $10$; bars of heights $8$; $6$; $10$; $7$; $9$.
+:::
+
+:::exercise Application
+To find out which fruit the students in her class ($40$ students) like best, Mai asks the $5$ students sitting near her. $3$ of them say they like oranges, so Mai concludes: "The whole class likes oranges best." Is Mai's method and conclusion reasonable? What would you do?
+
+::hint
+**What you need:** the data must be plentiful enough and represent the whole group being studied.
+
+**Steps:**
+1. Compare the number of students asked with the size of the class.
+2. Suggest a better way to collect the data.
+
+::solution
+Mai only asked $5$ of the $40$ students, and they were the ones sitting near her, who may have similar tastes. Too few students were asked, and they do not represent the whole class, so the conclusion "the whole class likes oranges best" is not reasonable.
+
+A better method: give a questionnaire to all $40$ students (each chooses one fruit), tally the answers, make a statistical table, and only then decide which fruit is the favourite.
+
+So Mai's conclusion is not reasonable; she should ask the whole class and make a statistical table.
+
+**Answer.** Not reasonable, because too few students were asked; ask the whole class.
+:::
+
+:::exercise Application
+In a pictogram, each ● stands for $6$ students, and a half symbol ◐ stands for $3$ students. The "Football" row shows ●●●●◐ and the "Badminton" row shows ●●.
+
+a) How many students like each sport?
+
+b) To show $15$ students who like swimming, which symbols should be drawn?
+
+::hint
+**What you need:** ● $=6$ students, ◐ $=3$ students.
+
+**Steps:**
+1. Count the whole and half symbols in each row.
+2. Write $15=6\cdot2+3$.
+
+::solution
+a) The "Football" row has $4$ symbols ● and $1$ half symbol ◐, so the number of students who like football is
+$$4\cdot6+3=27\ (\text{students}).$$
+
+The "Badminton" row has $2$ symbols ●, so the number who like badminton is $2\cdot6=12$ (students).
+
+b) We have $15=2\cdot6+3$. So we draw $2$ symbols ● and $1$ half symbol ◐: ●●◐.
+
+So a) football $27$ students, badminton $12$ students; b) draw ●●◐.
+
+**Answer.** a) $27$ students; $12$ students. b) ●●◐.
+:::
+
+### Challenge
+
+:::exercise Challenge
+| Club | Maths | English | Football | Art | Music |
+|---|---|---|---|---|---|
+| Students | 12 | 18 | 24 | 9 | 15 |
+
+Using the table, what is the mean number of students per club? (Round to the nearest whole number.) Which club's size is closest to that mean?
+
+::hint
+**What you need:** the mean is the total divided by the number of clubs.
+
+**Steps:**
+1. Work out $78:5$ and round.
+2. Compare how far each value is from the mean.
+
+::solution
+The total number of places is $78$, and there are $5$ clubs. The mean number per club is
+$$78:5=15.6\approx16\ (\text{students}).$$
+
+The distances from each value to $15.6$ are: Maths $3.6$; English $2.4$; Football $8.4$; Art $6.6$; Music $0.6$.
+
+The smallest distance is $0.6$, for the Music club ($15$ students).
+
+So the mean is about $16$ students per club, and the Music club is closest to it.
+
+**Answer.** About $16$ students; the Music club.
+:::
+
+:::exercise Challenge
+An gets 18 heads in 40 tosses; Binh gets 36 in 60. Find the fewest possible extra tosses for exactly 60% heads overall.
+::hint
+Assume all extra tosses are heads.
+::solution
+The two sets give 54 heads in 100 tosses. Even if all $n$ extra tosses are heads, reaching the target requires $54+n\ge0.6(100+n)$.
+
+The deficit is 6. Each head closes it by 0.4. Minimum: 15 tosses. Check: $69/115=60\%$.
+:::
+
+## Keep learning
+
+Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+
+- [Data and data collection. Statistical tables and pictograms](lesson:data-collection)
+- [Bar charts. Dual bar charts](lesson:g6-bar-charts)
+- [Possible outcomes and events in games and experiments. Experimental probability](lesson:outcomes-and-events)
+
+Take the [chapter review test](review:g6-data-probability), then choose a practice level below.
