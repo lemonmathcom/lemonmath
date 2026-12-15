@@ -327,6 +327,8 @@ a.card:hover { transform: translateY(-3px); }
 .qz-tf td:nth-child(n+2) { width: 5.5em; white-space: nowrap; }
 .qz-sa input { font: inherit; padding: 8px 10px; width: 12em; max-width: 100%; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
 .qz-expl { margin-top: .5em; padding: 6px 10px; border-radius: 10px; background: var(--surface2); }
+.qz-report { margin: .4em 0 0; font-size: .85em; text-align: right; }
+.qz-report a { color: var(--muted, inherit); }
 .qz-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .qz-score { font-weight: 800; }
 .qz-recommendation { flex-basis: 100%; }

@@ -722,7 +722,8 @@
   function recommendMiniTest(qz, got, max, note) {
     // Compare the unrounded percentage using whole hundredths of a point.
     var passed = Math.round(got * 100) * 4 >= Math.round(max * 100) * 3;
-    var isHarder = harderTest.contains(qz);
+    // A lesson can have only one of the two extra tests (each needs new questions), so every target falls back.
+    var isHarder = !!harderTest && harderTest.contains(qz);
     var msg = isHarder && passed
       ? (isVi ? 'Bạn đã đạt từ 75% ở đề nâng cao.' : 'You scored at least 75% on the harder test.')
       : passed ? (isVi ? 'Bạn đã đạt từ 75%. ' : 'You scored at least 75%. ')
@@ -732,12 +733,14 @@
       target = harderTest;
       if (!passed) label = isVi ? 'Luyện lại đề nâng cao' : 'Practise the harder test again';
     } else if (passed) {
-      target = harderTest;
-      label = isVi ? 'Làm đề nâng cao' : 'Take the harder test';
-    } else if (qz === initialQuiz) {
+      if (harderTest) {
+        target = harderTest;
+        label = isVi ? 'Làm đề nâng cao' : 'Take the harder test';
+      }
+    } else if (qz === initialQuiz && similarTest) {
       target = similarTest;
       label = isVi ? 'Làm đề tương tự' : 'Take a similar test';
-    } else {
+    } else if (qz !== initialQuiz) {
       target = initialQuiz;
       label = isVi ? 'Luyện lại đề ban đầu' : 'Practise the first test again';
     }
@@ -763,7 +766,7 @@
     var submit = $('.qz-submit', qz), retry = $('.qz-retry', qz), out = $('.qz-score', qz), keys = $('.qz-keys', qz);
     if (!submit) return;
     var note;
-    if (initialQuiz && harderTest && similarTest && (qz === initialQuiz || miniTests.contains(qz))) {
+    if (initialQuiz && (harderTest || similarTest) && (qz === initialQuiz || miniTests.contains(qz))) {
       note = d.createElement('span');
       note.className = 'qz-recommendation';
       note.hidden = true;
@@ -956,6 +959,18 @@
       if (navigator.clipboard) navigator.clipboard.writeText(data.url).then(function () { b.textContent = '✓ ' + b.getAttribute('data-copied'); }, function () {});
     });
   });
+  /* Zalo (Vietnamese pages): copy the link first, then let the phone's share sheet offer Zalo, or open Zalo on the web */
+  document.querySelectorAll('.zalo-share').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var url = location.href.split('#')[0];
+      var done = function () { b.textContent = '✓ ' + b.getAttribute('data-copied'); };
+      var coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+      if (coarse && navigator.share) { navigator.share({ title: document.title, url: url }).catch(function () {}); return; }
+      var web = window.open('https://chat.zalo.me/', '_blank', 'noopener');
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () {});
+      return web;
+    });
+  });
   /* the closing "pass it on" block: a plain copy button next to the share sheet */
   document.querySelectorAll('.copy-link').forEach(function (b) {
     if (!navigator.clipboard) return;
@@ -963,6 +978,38 @@
     b.addEventListener('click', function () {
       navigator.clipboard.writeText(location.href.split('#')[0]).then(function () { b.textContent = '✓ ' + b.getAttribute('data-copied'); }, function () {});
     });
+  });
+})();
+
+/* "Report this question" (16/12/2026): under each quiz answer, an email to Lemonmath that already names the page,
+   the quiz and the question, so a pupil or parent who spots a mistake can say which one in a tap. */
+(function () {
+  var foot = document.querySelector('a.report-link'); if (!foot) return;
+  var vi = (document.documentElement.lang || '').slice(0, 2) === 'vi';
+  var href = foot.getAttribute('href'), mail = href.split('?')[0];
+  var subject = (decodeURIComponent((href.match(/subject=([^&]*)/) || [])[1] || '').split(':')[0]) || (vi ? 'Báo lỗi trên Lemonmath' : 'Mistake on Lemonmath');
+  var clip = function (t, n) { t = (t || '').replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n - 1) + '…' : t; };
+  document.querySelectorAll('[data-quiz] .qz-item').forEach(function (it) {
+    var expl = it.querySelector('.qz-expl'); if (!expl) return;
+    var qz = it.closest('[data-quiz]'), det = qz.closest('details');
+    var box = clip((qz.querySelector('.box-title') || (det && det.querySelector('summary')) || {}).textContent, 60);
+    var parts = Array.prototype.slice.call(qz.querySelectorAll('.qz-part')), pi = parts.indexOf(it.closest('.qz-part'));
+    var q = it.querySelector('.qz-q'), num = clip((q.querySelector('b') || {}).textContent, 20).replace(/[.:]$/, '');
+    var where = (parts.length > 1 && pi >= 0 ? ['I', 'II', 'III'][pi] + ', ' : '') + num;
+    var p = document.createElement('p'); p.className = 'qz-report';
+    var a = document.createElement('a');
+    // the question's words are read at the click, after the formulas are drawn; a drawn formula goes in as its TeX
+    var fill = function () {
+      var c = q.cloneNode(true);
+      Array.prototype.forEach.call(c.querySelectorAll('.katex'), function (k) {
+        var tex = k.querySelector('annotation'); k.replaceWith(tex ? tex.textContent : k.textContent);
+      });
+      var body = (vi ? 'Trang: ' : 'Page: ') + location.href.split('#')[0] + '\n' + (box ? box + ' · ' : '') + where + '\n' + clip(c.textContent, 160) + '\n\n' + (vi ? 'Mình thấy chỗ chưa đúng là: ' : 'What looks wrong: ') + '\n';
+      a.href = mail + '?subject=' + encodeURIComponent(subject + ': ' + document.title.split(' | ')[0] + ' · ' + where) + '&body=' + encodeURIComponent(body);
+    };
+    fill(); a.addEventListener('click', fill);
+    a.textContent = vi ? '⚑ Báo lỗi câu này' : '⚑ Report this question';
+    p.appendChild(a); expl.appendChild(p);
   });
 })();
 

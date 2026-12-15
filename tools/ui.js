@@ -225,7 +225,7 @@ const UI = {
     aiTip: 'Có dùng AI khi học bài này? Hãy tự làm từng bài trước, chỉ xin gợi ý, rồi đối chiếu với lời giải ở trên.', aiTipLink: 'Cách học cùng AI',
     teachers: 'Giáo viên',
     spreadH: 'Bạn thấy Lemonmath hữu ích?', spreadP: 'Gửi bài học, đề luyện hoặc công cụ giảng dạy cho người có thể dùng đến.',
-    spreadShare: 'Chia sẻ trang này', spreadCopy: 'Sao chép liên kết', spreadMail: 'Email', spreadSubject: 'Trang tự học Toán từng bước', spreadBody: 'Mình thấy trang này hữu ích để tự học toán từng bước:',
+    spreadShare: 'Chia sẻ trang này', spreadZalo: 'Gửi qua Zalo', spreadZaloDone: 'Đã chép link, dán vào Zalo nhé', spreadCopy: 'Sao chép liên kết', spreadMail: 'Email', spreadSubject: 'Trang tự học Toán từng bước', spreadBody: 'Mình thấy trang này hữu ích để tự học toán từng bước:',
     loopH: 'Bốn bước tự học',
     loopParent: 'Cùng con học 15 phút mỗi ngày.', loopParentLink: 'Hướng dẫn cho phụ huynh',
     loop: [

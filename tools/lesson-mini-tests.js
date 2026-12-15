@@ -13,6 +13,7 @@ const LABELS = {
 };
 const CONTEXT = /câu (hỏi )?(trên|trước|\d)|(bảng|hình|dữ liệu|đề bài) (ở )?(trên|trước)|previous (question|part)|(?:data|table|figure|graph|diagram) (?:shown )?above|question \d|same (data|table|situation)/i;
 const COUNT = 3;
+const MIN_FRESH = 2;
 const EXTRA_EN = {
   'g12/grouped-range-iqr': [{
     type: 'sa', lv: ['VD'], opts: [], key: '20',
@@ -51,22 +52,30 @@ function selectMiniTests(body, lessonKey, lang) {
     ...generateAdvancedLesson(lessonKey, 'VDC', 6)
   ].map((item) => ({ ...item, lv: [item.level], generated: true })).filter(usable) : EXTRA_EN[lessonKey] || [];
   const next = rng(hash(lessonKey + '|' + lang));
-  const pool = [...new Map(original.concat(generated).map((item) => [item.q.replace(/\s+/g, ' '), item])).values()]
+  // The lesson's own quiz questions are already on the page, so the extra tests only use questions the learner has
+  // not met yet (16/12/2026: a "similar test" that repeated the mini test word for word taught nothing new). The
+  // lesson's questions still set the target levels. A test with fewer than MIN_FRESH new questions is left out.
+  const seen = new Set(original.map((item) => item.q.replace(/\s+/g, ' ')));
+  const pool = [...new Map(generated.map((item) => [item.q.replace(/\s+/g, ' '), item])).values()]
+    .filter((item) => !seen.has(item.q.replace(/\s+/g, ' ')))
     .map((item) => ({ ...item, level: level(item), tie: next() }));
 
-  const harder = pool.slice().sort((a, b) => b.level - a.level || Number(!!b.generated) - Number(!!a.generated) || a.tie - b.tie).slice(0, COUNT);
+  const harder = pool.slice().sort((a, b) => b.level - a.level || a.tie - b.tie).slice(0, COUNT);
   const targets = original.map(level).sort((a, b) => a - b);
   const similar = [];
   for (let i = 0; i < COUNT; i++) {
     const target = targets[Math.floor((i + 0.5) * targets.length / COUNT)];
-    const available = pool.filter((item) => !similar.includes(item));
-    const compare = (a, b) => Number(harder.includes(a)) - Number(harder.includes(b))
-      || Math.abs(a.level - target) - Math.abs(b.level - target)
-      || Number(!!b.generated) - Number(!!a.generated) || a.tie - b.tie;
+    const available = pool.filter((item) => !similar.includes(item) && !harder.includes(item));
+    if (!available.length) break;
+    const compare = (a, b) => Math.abs(a.level - target) - Math.abs(b.level - target) || a.tie - b.tie;
     similar.push(available.sort(compare)[0]);
   }
+  const tests = {};
+  if (similar.length >= MIN_FRESH) tests.similar = similar;
+  if (harder.length >= MIN_FRESH) tests.harder = harder;
+  if (!Object.keys(tests).length) return null;
   const reviewed = corrections[lang + '/' + lessonKey];
-  if (!reviewed) return { similar, harder };
+  if (!reviewed) return tests;
   // Identify the question by its original content so edits cannot move to a
   // different question when the mini tests are reordered.
   const applyCorrection = (item) => {
@@ -74,7 +83,7 @@ function selectMiniTests(body, lessonKey, lang) {
     const fingerprint = createHash('sha256').update(original).digest('hex');
     return { ...item, ...reviewed[fingerprint] };
   };
-  return { similar: similar.map(applyCorrection), harder: harder.map(applyCorrection) };
+  return Object.fromEntries(Object.entries(tests).map(([kind, items]) => [kind, items.map(applyCorrection)]));
 }
 
 function quizMarkdown(items) {

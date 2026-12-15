@@ -35,6 +35,8 @@ const KINDS = {
   en: { definition: 'Definition', theorem: 'Theorem', example: 'Example', note: 'Note', tip: 'Tip', warning: 'Watch out', practice: 'Practice', goals: 'Learning goals', terms: 'Key terms' },
   vi: { definition: 'Định nghĩa', theorem: 'Định lí', example: 'Ví dụ', note: 'Ghi chú', tip: 'Mẹo', warning: 'Chú ý', practice: 'Luyện tập', goals: 'Mục tiêu bài học', terms: 'Thuật ngữ' }
 };
+// Grades 1–5 (opts.young): a primary pupil remembers a rule, so the "theorem" box gets an everyday name (16/12/2026).
+const YOUNG_KINDS = { en: { theorem: 'Remember' }, vi: { theorem: 'Em ghi nhớ' } };
 const SOLUTION = { en: 'Show solution', vi: 'Xem lời giải' };
 const APPENDIX = { en: 'Solutions and answers', vi: 'Lời giải và đáp án', note: { en: 'Try each exercise on your own first, then check here.', vi: 'Hãy tự làm từng bài trước, rồi mới đối chiếu ở đây.' }, quiz: { en: 'Mini test: answers', vi: 'Kiểm tra mini: đáp án' } };
 const EXERCISE = { en: 'Exercise', vi: 'Bài' };
@@ -308,7 +310,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
         type = 'note';
       }
       out += '<aside class="box box-' + type + '"><div class="box-title"><span class="box-kind">' +
-        KINDS[lang][type] + (type === 'example' ? ' ' + (++egNo) : '') + '</span>' + (title ? ' ' + esc(title) : '') +
+        ((opts.young && YOUNG_KINDS[lang][type]) || KINDS[lang][type]) + (type === 'example' ? ' ' + (++egNo) : '') + '</span>' + (title ? ' ' + esc(title) : '') +
         '</div><div class="box-body">' + parse(body) + '</div></aside>';
     }
     last = re.lastIndex;

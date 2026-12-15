@@ -301,7 +301,7 @@ function loadLessons() {
           if (/!\[\s*\]\(/.test(body)) warn(rel + ': có hình ảnh chưa có mô tả.');
           let rendered;
           try {
-            rendered = render(body, { marked, katex, lang, paper: meta.type === 'paper', warn: (m) => warn(rel + ': ' + m) });
+            rendered = render(body, { marked, katex, lang, young: g.n >= 1 && g.n <= 5, paper: meta.type === 'paper', warn: (m) => warn(rel + ': ' + m) });
           } catch (e) { fail(rel + ': ' + e.message); return; }
           const modified = maxDay([isoDay(gitDate(rel)), quick && checkDate[lang]]);
           ls.content[lang] = { meta, rendered, rel, body, modified, words: body.length };
@@ -458,6 +458,9 @@ function spreadHtml(lang, url, title) {
   const mail = 'mailto:?subject=' + encodeURIComponent(T.spreadSubject) + '&body=' + encodeURIComponent(T.spreadBody + '\n' + title + '\n' + url);
   return '<section class="spread" aria-labelledby="spread-h">\n  <div class="spread-in">' + mascot({ cls: 'spread-mark', mood: 'wow' }) + '<div><h2 id="spread-h">' + esc(T.spreadH) + '</h2>\n  <p>' + esc(T.spreadP) + '</p>\n' +
     '  <p class="spread-actions"><button type="button" class="btn share-lesson" data-copied="' + esc(T.copied) + '">🔗 ' + esc(T.spreadShare) + '</button> ' +
+    // Zalo (16/12/2026): Vietnamese parents and teachers mostly pass links on through Zalo, which has no simple
+    // share address; the button copies the link, then opens the phone's share sheet or Zalo on the web (site.js).
+    (T.spreadZalo ? '<button type="button" class="btn btn-outline zalo-share" data-copied="' + esc(T.spreadZaloDone) + '">' + esc(T.spreadZalo) + '</button> ' : '') +
     '<a class="btn btn-outline" href="' + esc(fb) + '" target="_blank" rel="noopener nofollow">Facebook</a> ' +
     '<a class="btn btn-outline" href="' + esc(mail) + '">✉ ' + esc(T.spreadMail) + '</a> ' +
     '<button type="button" class="btn btn-outline copy-link" data-copied="' + esc(T.copied) + '" hidden>' + esc(T.spreadCopy) + '</button></p></div></div>\n</section>\n';
@@ -583,7 +586,7 @@ function shell(o) {
     fcol(T.footCols[0], [FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
     fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
     fcol(T.footCols[2], [FL(parentsDir(lang), T.parents), FL(teachersDir(lang), T.teachMenuH), FL(packItem.dir, packItem.name, packItem.hash), API_URL ? FL(newsDir(lang), '📬 ' + T.sub.nav) : '']) +
-    fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
+    fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a class="report-link" href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
   // the drawer (phones, tablets held upright): the main menu first, then the lessons of this grade
   const drawerTop = '<div class="side-top"><span>Menu</span><button id="menu-close" class="icon-btn side-close" type="button" aria-label="' + esc(T.closeMenu) + '" hidden>✕</button></div>\n<nav class="side-main" aria-label="' + esc(T.mainNav) + '">' + mainLinks + '</nav>\n';
   const side = (o.side
@@ -1183,7 +1186,7 @@ function worksheetPage(lang, ls) {
     lang, md: C.body, meta: C.meta, grade: ls.grade.n, gradeLabel: gName(lang, ls.grade), number: ls.number, lessonUrl: abs(d), backHref: '../',
     footerUrl: documentLink(d, lang),
     assets: relFile(px.join(d, WS_DIR[lang]), 'assets') + '/',
-    renderMd: (md) => resolveLinks(render(md, { marked, katex, lang, paper: C.meta.type === 'paper', warn: (m) => warn(C.rel + ' (phiếu in): ' + m) }).html, px.join(d, WS_DIR[lang]), lang, C.rel + ' (phiếu in)')
+    renderMd: (md) => resolveLinks(render(md, { marked, katex, lang, young: ls.grade.n >= 1 && ls.grade.n <= 5, paper: C.meta.type === 'paper', warn: (m) => warn(C.rel + ' (phiếu in): ' + m) }).html, px.join(d, WS_DIR[lang]), lang, C.rel + ' (phiếu in)')
   });
   if (!r) return false;
   const file = path.join(OUT, d, r.dir, 'index.html');
