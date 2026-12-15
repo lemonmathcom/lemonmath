@@ -3,7 +3,7 @@ title: Solving triangles
 slug: solving-triangles-grade-10
 grade: 10
 chapter: triangle-relations
-description: A summary of trig ratios from 0° to 180°, the cosine and sine rules and area formulas, with 8 worked problem types and practice.
+description: "Use the sine and cosine rules to find missing lengths, angles and areas, including distances you cannot measure directly. Includes 13 worked examples and 12 practice questions with hints and solutions."
 minutes: 150
 ---
 
@@ -16,9 +16,9 @@ minutes: 150
 - Turn real problems about distances and heights into solving a triangle.
 :::
 
-People measure the height of a tower without climbing it, and the width of a river without swimming across. The key is a single triangle: measure a few sides and angles where you can stand, and work out the rest. This chapter gives you exactly the tools for working out the rest, and it is also one of the parts of Grade 10 geometry that comes up most often in tests.
+How could you measure the width of a river without crossing it? Mark two points on your bank and sight a tree on the opposite bank. A measured baseline and two angles give you a triangle you can solve from dry land.
 
-Use the handbook in order. Read the key facts first, and if anything feels shaky, reopen the lesson on Lemonmath. Then go through the problem types one by one: read the method, try each example on paper yourself, and only then compare with the solution. In the practice section, give each exercise your best effort before opening the hint, and open the solution only once you have an answer of your own. Getting a few wrong is normal; those mistakes are what make the ideas stick.
+**Try this.** For angles given in degrees, check the calculator display says DEG. Then check that the longest side in your answer lies opposite the largest angle.
 
 ## Key facts
 
@@ -134,24 +134,25 @@ If $A$ is right or obtuse, there is exactly one triangle when $a>b$, and none wh
 
 On a calculator, make sure it is in degree mode, and round only at the very last step.
 
-## Common problem types
+## Worked examples by topic
 
 ### Type 1. Values and expressions using special angles and supplementary angles
 
-**Method.**
+**How to start**
 1. For an obtuse angle $\alpha$, write $\alpha=180^\circ-\beta$ with $\beta$ acute and use the supplementary-angle rule: the sine stays the same; cosine, tangent and cotangent change sign.
 2. Read the value for the acute angle from the table of special values.
 3. For angles that are not special, look for pairs of supplementary angles (sum $180^\circ$) or complementary angles (sum $90^\circ$) that cancel or combine into $\sin^2\alpha+\cos^2\alpha$.
 
-:::example Evaluating expressions
-Evaluate the following expressions.
+:::example Evaluating expressions at familiar angles
+Work out the value of each expression.
 
 a) $P=\sin150^\circ+\cos120^\circ\cdot\tan135^\circ-\cot30^\circ\cdot\cos150^\circ$;
 
 b) $Q=\cos10^\circ+\cos50^\circ+\cos130^\circ+\cos170^\circ$.
 
-**Solution.**
-a) By the supplementary-angle rule and the table of special values,
+**Solution**
+
+a) Using the rule for supplementary angles and the table of exact trigonometric values,
 $$\sin150^\circ=\sin30^\circ=\frac12,\qquad \cos120^\circ=-\cos60^\circ=-\frac12,$$
 $$\tan135^\circ=-\tan45^\circ=-1,\qquad \cos150^\circ=-\cos30^\circ=-\frac{\sqrt3}{2},\qquad \cot30^\circ=\sqrt3.$$
 
@@ -173,16 +174,17 @@ Many students write $\cos120^\circ=\dfrac12$ or $\tan135^\circ=1$. For an obtuse
 
 ### Type 2. Given one ratio, find the others
 
-**Method.**
+**How to start**
 1. Use $\sin^2\alpha+\cos^2\alpha=1$ (or $1+\tan^2\alpha=\dfrac{1}{\cos^2\alpha}$) to find the square of the ratio you want.
 2. Choose the sign: $\sin\alpha\ge0$ always; the cosine is positive if $\alpha$ is acute and negative if $\alpha$ is obtuse. If $\tan\alpha$ is given, its sign tells you whether $\alpha$ is acute or obtuse.
 3. Find the tangent and cotangent as quotients of the sine and cosine.
 4. For an expression with $\sin\alpha$ and $\cos\alpha$ of the same degree on top and bottom, divide top and bottom by $\cos\alpha$ to bring in $\tan\alpha$.
 
-:::example Given the cosine of an angle
+:::example Finding other ratios from the cosine
 Let $\alpha$ be an angle with $0^\circ\le\alpha\le180^\circ$ and $\cos\alpha=-\dfrac{5}{13}$. Find $\sin\alpha$, $\tan\alpha$ and $\cot\alpha$.
 
-**Solution.**
+**Solution**
+
 From $\sin^2\alpha+\cos^2\alpha=1$ we get
 $$\sin^2\alpha=1-\cos^2\alpha=1-\frac{25}{169}=\frac{144}{169}.$$
 
@@ -194,14 +196,15 @@ $$\tan\alpha=\frac{\sin\alpha}{\cos\alpha}=\frac{12/13}{-5/13}=-\frac{12}{5},\qq
 So $\sin\alpha=\dfrac{12}{13}$, $\tan\alpha=-\dfrac{12}{5}$ and $\cot\alpha=-\dfrac{5}{12}$.
 :::
 
-:::example Expressions in terms of the tangent
+:::example Writing expressions in terms of the tangent
 Let $\alpha$ be an angle with $\tan\alpha=3$. Evaluate the following expressions.
 
 a) $E=\dfrac{2\sin\alpha-\cos\alpha}{\sin\alpha+3\cos\alpha}$;
 
 b) $F=\sin\alpha\cos\alpha$.
 
-**Solution.**
+**Solution**
+
 Since $\tan\alpha=3$ is defined, $\cos\alpha\neq0$.
 
 a) Dividing the top and bottom of $E$ by $\cos\alpha$, we get
@@ -219,15 +222,16 @@ From $\cos^2\alpha=\dfrac{16}{25}$ you cannot jump straight to $\cos\alpha=\dfra
 
 ### Type 3. Finding sides and angles with the cosine rule
 
-**Method.**
+**How to start**
 1. Two sides and the included angle: substitute into $a^2=b^2+c^2-2bc\cos A$ (the angle must lie between the two known sides and be opposite the side you want).
 2. Three sides: use the consequence $\cos A=\dfrac{b^2+c^2-a^2}{2bc}$, then find the angle on a calculator.
 3. To decide whether a triangle is acute or obtuse, you only need the cosine of the angle opposite the longest side.
 
-:::example Two sides and an obtuse included angle
-In triangle $ABC$, $AB=7$, $AC=8$ and $A=120^\circ$. Find the length of $BC$, the value of $\cos B$, and the angles $B$ and $C$ (to two decimal places of a degree).
+:::example Finding a side opposite an obtuse angle
+In triangle $ABC$, $AB=7$, $AC=8$ and $A=120^\circ$. Find the length of $BC$, the value of $\cos B$, and the angles $B$ and $C$ (in degrees to two decimal places).
 
-**Solution.**
+**Solution**
+
 Angle $A$ lies between the sides $AB$, $AC$ and is opposite $BC$. By the cosine rule,
 $$\begin{aligned}BC^2&=AB^2+AC^2-2\cdot AB\cdot AC\cdot\cos120^\circ\\&=49+64-2\cdot7\cdot8\cdot\left(-\frac12\right)\\&=113+56=169.\end{aligned}$$
 
@@ -241,11 +245,12 @@ A calculator gives $B\approx32.20^\circ$. Therefore $C=180^\circ-120^\circ-B\app
 So $BC=13$, $\cos B=\dfrac{11}{13}$, $B\approx32.20^\circ$ and $C\approx27.80^\circ$.
 :::
 
-:::example Three sides
-Triangle $ABC$ has $a=4$, $b=5$, $c=6$. Find its angles (to two decimal places of a degree) and say whether the triangle is acute, right-angled or obtuse.
+:::example Finding the angles from the three sides
+Triangle $ABC$ has $a=4$, $b=5$, $c=6$. Find its angles (in degrees to two decimal places) and say whether the triangle is acute, right-angled or obtuse.
 
-**Solution.**
-By the consequence of the cosine rule,
+**Solution**
+
+Using the rearranged form of the cosine rule,
 $$\cos A=\frac{b^2+c^2-a^2}{2bc}=\frac{25+36-16}{60}=\frac34,\qquad \cos C=\frac{a^2+b^2-c^2}{2ab}=\frac{16+25-36}{40}=\frac18.$$
 
 A calculator gives $A\approx41.41^\circ$ and $C\approx82.82^\circ$. Hence
@@ -262,15 +267,16 @@ In $a^2=b^2+c^2-2bc\cos A$, the angle $A$ must lie between the sides $b$ and $c$
 
 ### Type 4. Using the sine rule for sides and the circumradius
 
-**Method.**
+**How to start**
 1. If two angles are known, find the third from the angle sum $180^\circ$.
 2. Find a known pair "side and opposite angle" and compute $2R=\dfrac{a}{\sin A}$.
 3. The other sides are $b=2R\sin B$ and $c=2R\sin C$.
 
-:::example One side and two angles
+:::example Solving a triangle from one side and two angles
 In triangle $ABC$, $B=60^\circ$, $C=75^\circ$ and $a=10$. Find the angle $A$, the circumradius $R$, and the sides $b$ and $c$.
 
-**Solution.**
+**Solution**
+
 The angles of a triangle add up to $180^\circ$, so
 $$A=180^\circ-60^\circ-75^\circ=45^\circ.$$
 
@@ -292,15 +298,16 @@ The ratio $\dfrac{a}{\sin A}$ equals $2R$, the diameter, not the radius. Writing
 
 ### Type 5. Area, heights, $R$ and $r$
 
-**Method.**
+**How to start**
 1. Choose an area formula that fits the data (see the table in the key facts).
 2. From $S$, deduce the rest: $h_a=\dfrac{2S}{a}$, $R=\dfrac{abc}{4S}$, $r=\dfrac{S}{p}$.
 3. If the area and two sides are known, use $\sin A=\dfrac{2S}{bc}$ to find the angle; remember that two supplementary angles share the same sine.
 
-:::example Three sides given
+:::example Using three sides to find an area, a height and two radii
 Triangle $ABC$ has $BC=21$, $CA=17$, $AB=10$. Find its area $S$, the height $h_a$ from $A$, and the radii $R$ and $r$.
 
-**Solution.**
+**Solution**
+
 We have $a=21$, $b=17$, $c=10$, and the semi-perimeter is
 $$p=\frac{21+17+10}{2}=24.$$
 
@@ -316,10 +323,11 @@ $$R=\frac{abc}{4S}=\frac{21\cdot17\cdot10}{4\cdot84}=\frac{3570}{336}=\frac{85}{
 So $S=84$, $h_a=8$, $R=\dfrac{85}{8}=10.625$ and $r=\dfrac72=3.5$.
 :::
 
-:::example Given the area, find the angle
+:::example Finding an angle from the area
 Triangle $ABC$ has $AB=4$, $AC=6$ and area $6\sqrt3$. Find the angle $A$ and the length of $BC$.
 
-**Solution.**
+**Solution**
+
 Using $S=\dfrac12\cdot AB\cdot AC\cdot\sin A$, we have
 $$6\sqrt3=\frac12\cdot4\cdot6\cdot\sin A=12\sin A,$$
 so $\sin A=\dfrac{\sqrt3}{2}$.
@@ -339,20 +347,21 @@ So there are two triangles: $A=60^\circ$ with $BC=2\sqrt7$, or $A=120^\circ$ wit
 
 ### Type 6. Solving a triangle
 
-**Method.**
+**How to start**
 1. Identify the data: two sides and the included angle, three sides, one side and two angles, or two sides and a non-included angle.
 2. Choose the rule using the table in the key facts.
 3. When finding an angle with the sine rule, only do it for the angle opposite the shorter side (that angle is certainly acute); if the data are two sides and a non-included angle, always consider both $B$ and $180^\circ-B$ and reject any value that makes two angles add up to more than $180^\circ$.
 4. Check: the longer side is opposite the larger angle, and the angles add up to $180^\circ$.
 
-:::example Two sides and a non-included angle
-Solve triangle $ABC$ in each case (angles to two decimal places of a degree, sides to two decimal places).
+:::example Can two sides and a non-included angle give two triangles?
+Solve triangle $ABC$ in each case (angles in degrees to two decimal places, sides to two decimal places).
 
 a) $A=40^\circ$, $a=7$, $b=10$;
 
 b) $A=50^\circ$, $a=9$, $b=6$.
 
-**Solution.**
+**Solution**
+
 a) By the sine rule,
 $$\sin B=\frac{b\sin A}{a}=\frac{10\sin40^\circ}{7}\approx0.9183.$$
 
@@ -375,10 +384,11 @@ $$c=\frac{a\sin C}{\sin A}=\frac{9\sin99.29^\circ}{\sin50^\circ}\approx11.59.$$
 So in part a) there are two triangles: $B\approx66.67^\circ$, $C\approx73.33^\circ$, $c\approx10.43$, or $B\approx113.33^\circ$, $C\approx26.67^\circ$, $c\approx4.89$; in part b) there is one triangle: $B\approx30.71^\circ$, $C\approx99.29^\circ$, $c\approx11.59$.
 :::
 
-:::example Two sides and the included angle
-Solve triangle $ABC$ given $b=10$, $c=6$ and $A=40^\circ$ (sides to two decimal places, angles to two decimal places of a degree).
+:::example Using two sides and the angle between them
+Solve triangle $ABC$ given $b=10$, $c=6$ and $A=40^\circ$ (sides to two decimal places, angles in degrees to two decimal places).
 
-**Solution.**
+**Solution**
+
 Angle $A$ lies between the sides $b$ and $c$. By the cosine rule,
 $$a^2=b^2+c^2-2bc\cos A=100+36-120\cos40^\circ\approx44.07,$$
 so $a\approx6.64$.
@@ -398,19 +408,20 @@ In the example above, if you compute $\sin B=\dfrac{10\sin40^\circ}{6.639}\appro
 
 ### Type 7. Proving identities and recognising the shape of a triangle
 
-**Method.**
+**How to start**
 1. Turn every trigonometric value into side lengths: $\sin A=\dfrac{a}{2R}$ (sine rule), $\cos A=\dfrac{b^2+c^2-a^2}{2bc}$ (cosine rule).
 2. Simplify algebraically until you reach a relation between the sides.
 3. Read off the result: $b=c$ means the triangle is isosceles with apex $A$; $a^2=b^2+c^2$ means it is right-angled at $A$; $a^2>b^2+c^2$ means angle $A$ is obtuse.
 
-:::example Recognising an isosceles triangle
+:::example Proving a triangle is isosceles
 Prove that if triangle $ABC$ satisfies $\sin A=2\sin B\cos C$, then triangle $ABC$ is isosceles.
 
-**Solution.**
+**Solution**
+
 Let $R$ be the circumradius of triangle $ABC$. By the sine rule and the consequence of the cosine rule,
 $$\sin A=\frac{a}{2R},\qquad \sin B=\frac{b}{2R},\qquad \cos C=\frac{a^2+b^2-c^2}{2ab}.$$
 
-Substituting into the given equation, we get
+Substituting these values into the given equation gives
 $$\frac{a}{2R}=2\cdot\frac{b}{2R}\cdot\frac{a^2+b^2-c^2}{2ab}=\frac{a^2+b^2-c^2}{2Ra}.$$
 
 Multiplying both sides by $2Ra>0$ gives
@@ -422,16 +433,17 @@ Hence triangle $ABC$ is isosceles with $AB=AC$.
 
 ### Type 8. Real-life problems: distances and heights
 
-**Method.**
+**How to start**
 1. Name the points, and identify the triangle that contains the quantity you want and what has been measured (sides, angles).
 2. The angle of elevation (or depression) is the angle between the line of sight and the horizontal at the observer's eye; find the other angles of the triangle from the angle sum or an exterior angle.
 3. Solve the triangle with the sine or cosine rule; sometimes you need to solve two triangles in turn.
 4. Remember to add the height of the eye or of the instrument if it is given, and round as asked.
 
-:::example Measuring the height of a tower
+:::example How high is the tower?
 To measure the height of a tower $CD$ (foot $D$ on level ground, top $C$), an observer sets up a clinometer in two places. The eyepiece in the two positions is at points $A$ and $B$, both $1.5$ m above the ground and in line with a point $H$ of the tower so that $AH$ is horizontal, with $B$ between $A$ and $H$ and $AB=30$ m. From $A$ the angle of elevation of the top $C$ is $35^\circ$, and from $B$ it is $50^\circ$. Find the height $CD$ of the tower (to one decimal place).
 
-**Solution.**
+**Solution**
+
 From the statement, $\angle CAB=35^\circ$ and $\angle CBH=50^\circ$. In triangle $ABC$:
 $$\angle ABC=180^\circ-50^\circ=130^\circ,\qquad \angle ACB=180^\circ-35^\circ-130^\circ=15^\circ.$$
 
@@ -447,10 +459,11 @@ $$CD=CH+HD\approx50.93+1.5=52.43\ \text{(m)}.$$
 So the tower is about $52.4$ m tall.
 :::
 
-:::example Distance from a lighthouse to the shore
+:::example How far is the lighthouse from the shore?
 Two points $A$ and $B$ lie on a straight shoreline with $AB=500$ m. A lighthouse $C$ stands on an island offshore. The measured angles are $\angle CAB=72^\circ$ and $\angle CBA=65^\circ$. Find the distance from the lighthouse to the shore (that is, to the line $AB$), to the nearest metre.
 
-**Solution.**
+**Solution**
+
 In triangle $ABC$:
 $$\angle ACB=180^\circ-72^\circ-65^\circ=43^\circ.$$
 
@@ -469,7 +482,7 @@ An angle of elevation is measured from the eye (or the instrument), not from the
 
 ## Practice
 
-### Basic
+### Getting started
 
 :::exercise
 Evaluate the following expressions.
@@ -479,9 +492,9 @@ a) $E=2\sin150^\circ+\cos^2135^\circ-3\tan^2120^\circ$;
 b) $F=\cos0^\circ+\cos30^\circ+\cos45^\circ+\cos60^\circ+\cos90^\circ+\cos120^\circ+\cos135^\circ+\cos150^\circ+\cos180^\circ$.
 
 ::hint
-**What you need:** the table of special values; $\cos(180^\circ-\alpha)=-\cos\alpha$.
+Use the table of exact trigonometric values together with the supplementary angle identity $\cos(180^\circ-\alpha)=-\cos\alpha$.
 
-**Steps:**
+**Work it through**
 1. a) Read off or work out $\sin150^\circ$, $\cos135^\circ$, $\tan120^\circ$ and substitute.
 2. b) Pair up supplementary angles: $0^\circ$ with $180^\circ$, $30^\circ$ with $150^\circ$, $45^\circ$ with $135^\circ$, $60^\circ$ with $120^\circ$.
 
@@ -504,9 +517,9 @@ So $E=-\dfrac{15}{2}$ and $F=0$.
 Let $\alpha$ be an angle with $90^\circ<\alpha<180^\circ$ and $\sin\alpha=\dfrac23$. Find $\cos\alpha$, $\tan\alpha$ and $\cot\alpha$.
 
 ::hint
-**What you need:** $\sin^2\alpha+\cos^2\alpha=1$; an obtuse angle has a negative cosine.
+Use $\sin^2\alpha+\cos^2\alpha=1$ to find $\cos\alpha$, remembering that an obtuse angle always gives a negative cosine.
 
-**Steps:**
+**Work it through**
 1. Find $\cos^2\alpha$.
 2. Take the negative value for $\cos\alpha$.
 3. Find $\tan\alpha=\dfrac{\sin\alpha}{\cos\alpha}$ and $\cot\alpha=\dfrac{1}{\tan\alpha}$, rationalising the denominator.
@@ -529,9 +542,9 @@ So $\cos\alpha=-\dfrac{\sqrt5}{3}$, $\tan\alpha=-\dfrac{2\sqrt5}{5}$ and $\cot\a
 Triangle $ABC$ has $AB=8$, $BC=15$ and $B=60^\circ$. Find the length of $AC$ and the area of triangle $ABC$.
 
 ::hint
-**What you need:** the cosine rule $b^2=a^2+c^2-2ac\cos B$; $S=\dfrac12ac\sin B$.
+Apply the cosine rule $b^2=a^2+c^2-2ac\cos B$ for the third side, then find the area with $S=\dfrac12ac\sin B$.
 
-**Steps:**
+**Work it through**
 1. Angle $B$ lies between $BA$ and $BC$ and is opposite $AC$: use the cosine rule.
 2. Use the two sides $BA$, $BC$ and the angle $B$ for the area.
 
@@ -553,9 +566,9 @@ So $AC=13$ and the area of triangle $ABC$ is $30\sqrt3\approx51.96$.
 Triangle $ABC$ has $B=45^\circ$, $C=105^\circ$ and $BC=6$. Find the angle $A$, the circumradius $R$ and the length of $AC$.
 
 ::hint
-**What you need:** the angle sum $180^\circ$; the sine rule $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=2R$.
+Find the missing angle using the $180^\circ$ angle sum, then apply $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=2R$ for the rest.
 
-**Steps:**
+**Work it through**
 1. Find $A$.
 2. The side $BC=a$ is opposite angle $A$: compute $2R=\dfrac{a}{\sin A}$.
 3. The side $AC=b$ is opposite angle $B$: $b=2R\sin B$.
@@ -576,15 +589,15 @@ So $A=30^\circ$, $R=6$ and $AC=6\sqrt2\approx8.49$.
 **Answer.** $A=30^\circ$; $R=6$; $AC=6\sqrt2$.
 :::
 
-### Applying
+### Putting the ideas to work
 
 :::exercise
 Triangle $ABC$ has $BC=20$, $CA=13$, $AB=11$. Find its area $S$, the height $h_a$ from $A$, the inradius $r$ and the circumradius $R$.
 
 ::hint
-**What you need:** Heron's formula; $h_a=\dfrac{2S}{a}$, $r=\dfrac{S}{p}$, $R=\dfrac{abc}{4S}$.
+Use Heron’s formula to find $S$. Then use $h_a=\dfrac{2S}{a}$, $r=\dfrac{S}{p}$ and $R=\dfrac{abc}{4S}$.
 
-**Steps:**
+**Work it through**
 1. Find the semi-perimeter $p$.
 2. Find $S$ with Heron's formula.
 3. Deduce $h_a$, $r$ and $R$ from $S$.
@@ -608,12 +621,12 @@ So $S=66$, $h_a=6.6$, $r=3$ and $R=\dfrac{65}{6}\approx10.83$.
 :::
 
 :::exercise
-Triangle $ABC$ has $A=60^\circ$, $a=5$, $b=4$. Find the angles $B$ and $C$ (to two decimal places of a degree) and the length of side $c$.
+Triangle $ABC$ has $A=60^\circ$, $a=5$, $b=4$. Find the angles $B$ and $C$ (in degrees to two decimal places) and the length of side $c$.
 
 ::hint
-**What you need:** the sine rule gives $\sin B=\dfrac{b\sin A}{a}$; the cosine rule $a^2=b^2+c^2-2bc\cos A$.
+Use $\sin B=\dfrac{b\sin A}{a}$. Could both angles with this sine fit alongside the given angle?
 
-**Steps:**
+**Work it through**
 1. Find $\sin B$, find the two angles with that sine, and reject the one that does not work.
 2. Find $C$.
 3. To get $c$ exactly, write the cosine rule for angle $A$ as a quadratic equation in $c$.
@@ -638,12 +651,12 @@ So $B\approx43.85^\circ$, $C\approx76.15^\circ$ and $c=2+\sqrt{13}\approx5.61$.
 :::
 
 :::exercise
-Solve triangle $ABC$ given $a=9$, $b=6$ and $C=50^\circ$ (sides to two decimal places, angles to two decimal places of a degree).
+Solve triangle $ABC$ given $a=9$, $b=6$ and $C=50^\circ$ (sides to two decimal places, angles in degrees to two decimal places).
 
 ::hint
-**What you need:** the cosine rule; the sine rule used for the angle opposite the shorter side.
+Find the missing side via the cosine rule, then use the sine rule on the angle opposite the shorter side.
 
-**Steps:**
+**Work it through**
 1. Find $c$ with the cosine rule.
 2. Angle $B$ is opposite $b=6<a$, so $B$ is acute: find $B$ with the sine rule.
 3. Find $A$ from the angle sum.
@@ -669,9 +682,9 @@ So $c\approx6.90$, $B\approx41.79^\circ$ and $A\approx88.21^\circ$.
 A walker goes from point $A$ along a straight road to point $B$, with $AB=8$ km, then turns onto another straight road and walks a further $5$ km to point $C$. Given that $\angle ABC=140^\circ$, how far is the walker from the starting point $A$ (to two decimal places of a kilometre)?
 
 ::hint
-**What you need:** the cosine rule.
+Identify the two known sides and the angle between them so you can apply the cosine rule directly.
 
-**Steps:**
+**Work it through**
 1. In triangle $ABC$, angle $B$ lies between the known sides $BA$ and $BC$.
 2. Find $AC^2$, noting that $\cos140^\circ<0$.
 
@@ -692,9 +705,9 @@ So the walker is about $12.26$ km from the starting point.
 From point $A$ on the roof of a building $8$ m high, a person sees the top $C$ of an aerial mast at an angle of elevation of $40^\circ$ and the foot $D$ of the mast at an angle of depression of $15^\circ$. The building and the mast both stand vertically on level ground; take the person's eye to be exactly at $A$. Find the height $CD$ of the mast (to one decimal place).
 
 ::hint
-**What you need:** angles of elevation and depression are measured from the horizontal; the sine rule.
+Draw a horizontal line through the observer’s eye. Mark the angles above and below it before applying the sine rule.
 
-**Steps:**
+**Work it through**
 1. Let $H$ be the point on the mast with $AH$ horizontal; triangle $AHD$ is right-angled at $H$ with $HD=8$ m, so find $AD$.
 2. In triangle $ACD$, find the angles $\angle CAD$, $\angle ADC$ and $\angle ACD$.
 3. Use the sine rule to find $CD$.
@@ -721,9 +734,9 @@ Prove that in every triangle $ABC$:
 $$b^2-c^2=a\left(b\cos C-c\cos B\right).$$
 
 ::hint
-**What you need:** the consequence of the cosine rule $\cos B=\dfrac{c^2+a^2-b^2}{2ca}$, $\cos C=\dfrac{a^2+b^2-c^2}{2ab}$.
+Express the cosines in terms of the side lengths using $\cos B=\dfrac{c^2+a^2-b^2}{2ca}$ and $\cos C=\dfrac{a^2+b^2-c^2}{2ab}$.
 
-**Steps:**
+**Work it through**
 1. Write $b\cos C$ and $c\cos B$ separately in terms of $a$, $b$, $c$.
 2. Subtract, then multiply by $a$.
 
@@ -741,7 +754,7 @@ Hence the identity $b^2-c^2=a\left(b\cos C-c\cos B\right)$ holds in every triang
 **Answer.** The identity is proved.
 :::
 
-### Challenge
+### Challenge questions
 
 :::exercise
 Triangle $ABC$ has $AB=4$, $AC=6$, $BC=8$. Let $M$ be the midpoint of side $BC$.
@@ -753,9 +766,9 @@ b) Find the length of the median $AM$.
 c) Find $\cos\angle AMB$.
 
 ::hint
-**What you need:** the consequence of the cosine rule; the cosine rule in triangle $ABM$.
+Find $\cos B$ from the main triangle's sides first, then apply the cosine rule inside triangle $ABM$.
 
-**Steps:**
+**Work it through**
 1. a) Use the three sides of triangle $ABC$ to find $\cos B$.
 2. b) In triangle $ABM$ you know $BA$, $BM$ and the included angle $B$: use the cosine rule.
 3. c) Triangle $ABM$ now has all three sides known: use the consequence of the cosine rule for the angle at $M$.
@@ -778,14 +791,14 @@ So $\cos B=\dfrac{11}{16}$, $AM=\sqrt{10}\approx3.16$ and $\cos\angle AMB=\dfrac
 :::
 
 :::exercise
-Two trees $C$ and $D$ grow on the far bank of a river and cannot be reached. On the near bank, two points $A$ and $B$ are chosen with $AB=100$ m; the points $C$ and $D$ lie on the same side of the line $AB$. The measured angles are
+Two trees, $C$ and $D$, stand on the far bank of a river. On the near bank, two points $A$ and $B$ are chosen with $AB=100$ m; the points $C$ and $D$ lie on the same side of the line $AB$. The measured angles are
 $$\angle CAB=80^\circ,\quad \angle CBA=50^\circ,\quad \angle DAB=45^\circ,\quad \angle DBA=95^\circ.$$
 Find the distance $CD$ between the two trees (to one decimal place).
 
 ::hint
-**What you need:** the sine rule in the two triangles $ABC$ and $ABD$; the cosine rule in triangle $ACD$.
+Which two distances from $A$ can you find using the sine rule? They form two sides of a triangle with $CD$.
 
-**Steps:**
+**Work it through**
 1. In triangle $ABC$, find $\angle ACB$ and then $AC$.
 2. In triangle $ABD$, find $\angle ADB$ and then $AD$.
 3. Since $C$ and $D$ are on the same side of $AB$, $\angle CAD=\angle CAB-\angle DAB$; use the cosine rule in triangle $ACD$.
@@ -809,6 +822,13 @@ So the two trees are about $92.9$ m apart.
 **Answer.** $CD\approx92.9$ m.
 :::
 
-## A last word
+## Check your understanding
 
-The whole chapter really turns on one question: if you know a few sides and angles, what else can you find? Keep one small habit: before calculating, look at the data and ask whether the known angle lies between two sides or opposite a side. Between two sides points to the cosine rule, opposite a side points to the sine rule, and for the area you pick the formula that matches what you have. If anything still feels uncertain, reopen the lesson [Trigonometric values of angles from 0° to 180°](lesson:trig-ratios-0-180) to review signs and supplementary angles, and the lesson [Trigonometry in triangles](lesson:triangle-relations) to see again where the rules come from. Do a few problems each day, check each answer with "the longer side faces the larger angle", and solving triangles will gradually become second nature.
+Look at the angle you know. If it lies between two known sides, the cosine rule gives you the third. If you have an angle and its opposite side, look for a second pair to use in the sine rule.
+
+The distance from your first marker to the tree may run diagonally across the river. To find the width between parallel banks, which perpendicular distance do you need?
+
+**Related lessons**
+
+- [Trigonometric values of angles from 0° to 180°](lesson:trig-ratios-0-180)
+- [Trigonometry in triangles](lesson:triangle-relations)

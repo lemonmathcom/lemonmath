@@ -3,7 +3,7 @@ title: Summary statistics
 slug: summary-statistics-grade-10
 grade: 10
 chapter: statistics
-description: A summary of approximations, errors and summary statistics for grade 10, eight problem types with worked examples, and practice.
+description: "Estimate rounding errors, interpret averages and compare the spread of two data sets. Includes 9 worked examples and 11 practice questions with hints and solutions."
 minutes: 130
 ---
 
@@ -15,9 +15,9 @@ minutes: 130
 - Work backwards: find a missing value, and recompute the statistics when the data change.
 :::
 
-Every day you meet a lot of numbers: the class average, the weight printed on a packet of biscuits, your $100$ m time in PE. Almost every one of them is an approximation, and almost every table of data is too long to read in full. This chapter gives you two things: a way to say how far a number can be trusted, and a way to sum up a long list of data with a few numbers, one that says "where the centre is" and one that says "how spread out the values are".
+Two classes have the same mean test score. In one class almost everyone scored close to the mean. In the other, the marks are spread out. Which numbers would help you explain the difference?
 
-Read the key facts first, and take your time, because many mistakes in this chapter come from a small convention that slipped your mind (divide by $n$ or by $n-1$, include the median in the lower half or not). Then work through each problem type: read the method, follow the worked example and notice how it is set out. Finally, do the practice on paper yourself, open a hint only when you are really stuck, and open the solution only once you have an answer of your own.
+**Try this.** Write down five scores in order. Increase just the highest score and recalculate the mean and median. Which one stays exactly the same?
 
 ## Key facts
 
@@ -88,28 +88,29 @@ Why square? Because the deviations $x_i-\bar x$ always add up to $0$, so their p
 
 Note: adding the same number $c$ to every value increases $\bar x$ by $c$ but leaves $R$, $\Delta_Q$, $s^2$ and $s$ unchanged (every deviation stays the same).
 
-## Common problem types
+## Worked examples by topic
 
 ### Type 1. Absolute error, error bound, relative error
 
-**Method.**
+**How to start**
 1. If the true value $a$ is known: compute $\Delta_{\bar a}=|a-\bar a|$, then $\delta_{\bar a}=\dfrac{\Delta_{\bar a}}{|\bar a|}$.
 2. If only an error bound $d$ is known: use $\delta_{\bar a}\le\dfrac{d}{|\bar a|}$.
 3. To compare two measurements: the one with the smaller relative error is more accurate.
 
-:::example A fraction and two measurements
+:::example Estimating errors in fractions and measurements
 a) Find the absolute error and the relative error of the approximation $0.78$ to $\dfrac79$.
 
 b) A water bottle is measured to hold $2.35 \pm 0.01$ litres; a storage tank is measured to hold $1\,250 \pm 5$ litres. Which measurement is more accurate?
 
-**Solution.**
+**Solution**
+
 a) We have $\dfrac79=0.777\ldots$ The absolute error is
 $$\Delta=\left|\frac79-0.78\right|=\left|\frac{700-702}{900}\right|=\frac{1}{450}\approx0.00222.$$
 
 The relative error is
 $$\delta=\frac{\Delta}{0.78}=\frac{1}{450\cdot0.78}\approx0.0028=0.28\%.$$
 
-b) The relative errors of the two measurements satisfy
+b) The relative errors for the two measurements satisfy
 $$\delta_1\le\frac{0.01}{2.35}\approx0.43\%,\qquad \delta_2\le\frac{5}{1\,250}=0.4\%.$$
 
 Since $0.4\%<0.43\%$, the measurement of the tank is more accurate.
@@ -123,19 +124,20 @@ Many students see that $0.01<5$ and decide at once that the bottle is measured m
 
 ### Type 2. Rounding and approximations to a given error bound
 
-**Method.**
+**How to start**
 1. To round to a place: look at the digit just to the right of that place.
 2. To approximate a known number with error bound $d$: round to the place of the first non-zero digit of $d$.
 3. To write the rounded form of $\bar a\pm d$: find the lowest place whose unit is greater than $d$, then round $\bar a$ to that place.
 
-:::example Three questions on rounding
+:::example Choosing how far to round
 a) Round $63\,518\,274$ to the nearest thousand and to the nearest million.
 
 b) Given $\sqrt7=2.6457513\ldots$, approximate $\sqrt7$ with error bound $d=0.01$ and find the absolute error.
 
 c) The population of a province is estimated at $2\,847\,365 \pm 2\,000$ people. Write the rounded form of the approximate value $2\,847\,365$.
 
-**Solution.**
+**Solution**
+
 a) The hundreds digit is $2<5$, so rounding to the nearest thousand gives $63\,518\,000$. The hundred-thousands digit is $5\ge5$, so rounding to the nearest million gives $64\,000\,000$.
 
 b) The first non-zero digit of $d=0.01$ is in the hundredths place, so we round $\sqrt7$ to two decimal places. The thousandths digit is $5$, so $\sqrt7\approx2.65$. The absolute error is
@@ -152,18 +154,19 @@ In b) we round to **the same** place as $d$; in c) we round to a place **higher*
 
 ### Type 3. Mean, median, quartiles and mode of a data set
 
-**Method.**
+**How to start**
 1. Sort the data in non-decreasing order and count $n$.
 2. Compute $\bar x$ as the sum divided by $n$.
 3. Find $M$; split into two halves (leaving $M$ out if $n$ is odd), then find $Q_1$ and $Q_3$.
 4. Count frequencies to find the mode.
 
-:::example Exercise time
+:::example Summarising time spent exercising
 The number of minutes Minh exercised each day over $12$ days was
 $$30,\ 45,\ 20,\ 35,\ 40,\ 30,\ 50,\ 29,\ 30,\ 40,\ 35,\ 60.$$
-Find the mean, the median, the quartiles and the mode of the data.
+Work out the mean, median, quartiles and mode of the data.
 
-**Solution.**
+**Solution**
+
 In non-decreasing order:
 $$20,\ 29,\ 30,\ 30,\ 30,\ 35,\ 35,\ 40,\ 40,\ 45,\ 50,\ 60.$$
 
@@ -185,12 +188,12 @@ The median and quartiles only make sense on a sorted list. When $n$ is odd, the 
 
 ### Type 4. Statistics of a data set given as a frequency table
 
-**Method.**
+**How to start**
 1. Compute $n=n_1+\cdots+n_k$ and $\bar x=\dfrac{\sum n_ix_i}{n}$.
 2. Write down the cumulative frequencies to see what the $k$-th value is.
 3. Locate the positions of $M$, $Q_1$, $Q_3$ and read off the values; the mode is the value with the greatest frequency.
 
-:::example Trips to the library
+:::example Comparing visits to the library
 The number of visits to the library in one month made by $40$ students is shown in the table.
 
 | Visits | 0 | 1 | 2 | 3 | 4 | 5 |
@@ -199,7 +202,8 @@ The number of visits to the library in one month made by $40$ students is shown 
 
 Find the mean, the median, the quartiles and the mode.
 
-**Solution.**
+**Solution**
+
 We have $n=4+7+12+9+5+3=40$ and
 $$\bar x=\frac{0\cdot4+1\cdot7+2\cdot12+3\cdot9+4\cdot5+5\cdot3}{40}=\frac{93}{40}=2.325.$$
 
@@ -216,19 +220,20 @@ So $\bar x=2.325$ visits, $M=2$, $Q_1=1$, $Q_3=3$ and the mode is $2$.
 
 ### Type 5. Range, interquartile range and outliers
 
-**Method.**
+**How to start**
 1. Sort the data; $R=x_{\max}-x_{\min}$.
 2. Find $Q_1$ and $Q_3$, then $\Delta_Q=Q_3-Q_1$.
 3. Compute the two limits $Q_1-1.5\,\Delta_Q$ and $Q_3+1.5\,\Delta_Q$; any value outside them is an outlier.
 
-:::example The price of bubble tea
-The price of a cup of bubble tea (thousand đồng) at $11$ shops was recorded:
+:::example What is a typical price for bubble tea?
+Here are the prices of a cup of bubble tea at $11$ shops, in thousands of Vietnamese đồng.
 $$25,\ 28,\ 30,\ 30,\ 32,\ 35,\ 35,\ 38,\ 40,\ 42,\ 75.$$
 a) Find the range and the interquartile range.
 
 b) Does the data set have an outlier? Should we use the mean or the median to describe the "typical" price?
 
-**Solution.**
+**Solution**
+
 a) The data are already sorted, so $R=75-25=50$ (thousand đồng).
 
 Since $n=11$ is odd, $M$ is the $6$th value, $M=35$. Leaving it out, the lower half is $25, 28, 30, 30, 32$, so $Q_1=30$; the upper half is $35, 38, 40, 42, 75$, so $Q_3=40$. Hence $\Delta_Q=40-30=10$ (thousand đồng).
@@ -249,15 +254,16 @@ The limits are $Q_1-1.5\,\Delta_Q$ and $Q_3+1.5\,\Delta_Q$, not $\bar x\pm1.5\,\
 
 ### Type 6. Variance and standard deviation
 
-**Method.**
+**How to start**
 1. Compute $\bar x$.
 2. Use the definition $s^2=\dfrac1n\sum(x_i-\bar x)^2$ when $\bar x$ is neat and the deviations are easy; use $s^2=\dfrac{\sum x_i^2}{n}-\bar x^2$ for large whole numbers or a frequency table (multiply each $x_i^2$ by its frequency).
 3. Take the square root to get $s$, and give the unit.
 
-:::example Watermelons
-The masses (kg) of $6$ watermelons are $2.4,\ 3.1,\ 2.8,\ 3.5,\ 2.6,\ 3.0$. Find the variance and the standard deviation (to two decimal places).
+:::example How much do the masses of the watermelons vary?
+The masses (kg) of $6$ watermelons are $2.4,\ 3.1,\ 2.8,\ 3.5,\ 2.6,\ 3.0$. Calculate the variance and standard deviation, giving your answers to two decimal places.
 
-**Solution.**
+**Solution**
+
 The mean is
 $$\bar x=\frac{2.4+3.1+2.8+3.5+2.6+3.0}{6}=\frac{17.4}{6}=2.9.$$
 
@@ -267,7 +273,7 @@ $$s^2=\frac{0.76}{6}\approx0.13,\qquad s=\sqrt{\frac{0.76}{6}}\approx0.36.$$
 So the variance is about $0.13$ and the standard deviation is about $0.36$ kg.
 :::
 
-:::example Customer ratings
+:::example Interpreting customer ratings
 A restaurant received the following ratings (number of stars, out of $5$) from $20$ customers.
 
 | Stars | 1 | 2 | 3 | 4 | 5 |
@@ -276,7 +282,8 @@ A restaurant received the following ratings (number of stars, out of $5$) from $
 
 Find the variance and the standard deviation of the data.
 
-**Solution.**
+**Solution**
+
 We have $n=20$ and
 $$\bar x=\frac{1\cdot2+2\cdot4+3\cdot8+4\cdot4+5\cdot2}{20}=\frac{60}{20}=3.$$
 
@@ -294,12 +301,12 @@ Dividing by $n-1$ instead of $n$; writing $\dfrac{\sum x_i^2}{n}-\bar x$ (forget
 
 ### Type 7. Comparing two data sets, real-life problems
 
-**Method.**
+**How to start**
 1. Compute the same statistics for both sets: $\bar x$ (or $M$) to compare the centres; $s$ (or $\Delta_Q$, $R$) to compare the spreads.
 2. If the centres are about the same, the set with the smaller $s$ is more even, more consistent.
 3. Answer the real question in a sentence that gives the reason.
 
-:::example Choosing an archer
+:::example Which archer is more consistent?
 Two archers each shoot $8$ arrows. Their scores are:
 
 | | Scores |
@@ -309,7 +316,8 @@ Two archers each shoot $8$ arrows. Their scores are:
 
 The coach wants the more consistent archer. Whom should the coach choose?
 
-**Solution.**
+**Solution**
+
 Each archer's scores add up to $70$, so $\bar x_A=\bar x_B=\dfrac{70}{8}=8.75$.
 
 The sum of the squares is $620$ for An and $630$ for Binh. Hence
@@ -323,17 +331,18 @@ So the coach should choose An, the more consistent archer.
 
 ### Type 8. Finding unknown values, the mean of several groups
 
-**Method.**
+**How to start**
 1. Use: sum of the values $=n\cdot\bar x$.
 2. If the variance is also known: sum of the squares $=n\left(s^2+\bar x^2\right)$.
 3. Overall mean of two groups: divide the total of both groups by the total number of members, **not** the average of the two means.
 
-:::example A missing value and an overall mean
+:::example Finding a missing observation and the overall mean
 a) The data set $4, 7, x, 10, 12$ has mean $8$. Find $x$, then find the median and the standard deviation of the data.
 
 b) Class 10A has $40$ students with a mean maths score of $6.8$; class 10B has $35$ students with a mean of $7.6$. Find the mean maths score of the two classes together (to two decimal places).
 
-**Solution.**
+**Solution**
+
 a) The mean is $8$, so the five values add up to $5\cdot8=40$. Hence $4+7+x+10+12=40$, that is, $x=7$.
 
 The sorted data are $4, 7, 7, 10, 12$; $n=5$ is odd, so $M=7$.
@@ -348,15 +357,15 @@ So a) $x=7$, $M=7$, $s\approx2.76$; b) the mean score of the two classes is abou
 
 ## Practice
 
-### Basic
+### Getting started
 
 :::exercise
 A tree is measured several times and every result lies in the interval $[3.42, 3.50]$ (m). Write the height $h$ of the tree in the form $h=\bar h\pm d$ and estimate the relative error.
 
 ::hint
-**What you need:** take $\bar h$ as the midpoint of the interval and $d$ as half its length; $\delta\le\dfrac{d}{|\bar h|}$.
+Take $\bar h$ as the interval midpoint and $d$ as half its width, then bound relative error with $\delta\le\dfrac{d}{|\bar h|}$.
 
-**Steps:**
+**Work it through**
 1. Find the midpoint and half the length of the interval.
 2. Divide $d$ by $\bar h$ and write it as a percentage.
 
@@ -380,9 +389,9 @@ b) An approximate value is $\bar a=41\,562$ with error bound $d=50$. Write the r
 c) Given $\sqrt{11}=3.3166247\ldots$, approximate $\sqrt{11}$ with error bound $0.001$.
 
 ::hint
-**What you need:** the rounding rule; the two rules in the table in the key facts.
+Identify the last digit you want to keep, then look one place further to the right. Check the error bound too.
 
-**Steps:**
+**Work it through**
 1. a) Look at the thousandths digit.
 2. b) Find the lowest place whose unit is greater than $50$.
 3. c) Round to three decimal places.
@@ -403,9 +412,9 @@ So a) $0.07$ with error $0.0048$; b) $41\,600$; c) $3.317$.
 The number of text messages Ha sent each day over $9$ days was $12, 7, 15, 9, 7, 17, 11, 7, 14$. Find the mean, the median, the quartiles and the mode.
 
 ::hint
-**What you need:** when $n$ is odd, $M$ is the middle value and belongs to neither half.
+Put the values in order. With an odd number of observations, leave out the median before finding the quartiles.
 
-**Steps:**
+**Work it through**
 1. Sort the nine numbers and add them up.
 2. $M$ is the $5$th value; each half has $4$ values.
 
@@ -427,9 +436,9 @@ So $\bar x=11$, $M=11$, $Q_1=7$, $Q_3=14.5$ and the mode is $7$.
 For the data set $3, 5, 6, 8, 8$, find the range, the interquartile range, the variance and the standard deviation.
 
 ::hint
-**What you need:** $R=x_{\max}-x_{\min}$, $\Delta_Q=Q_3-Q_1$, $s^2=\dfrac1n\sum(x_i-\bar x)^2$.
+Find the range $R=x_{\max}-x_{\min}$, interquartile range $\Delta_Q=Q_3-Q_1$, and variance $s^2=\dfrac1n\sum(x_i-\bar x)^2$.
 
-**Steps:**
+**Work it through**
 1. $M=6$; the lower half is $3, 5$ and the upper half is $8, 8$.
 2. $\bar x=6$; square the deviations.
 
@@ -446,7 +455,7 @@ So $R=5$, $\Delta_Q=4$, $s^2=3.6$ and $s\approx1.90$.
 **Answer.** $R=5$; $\Delta_Q=4$; $s^2=3.6$; $s\approx1.90$.
 :::
 
-### Applying
+### Putting the ideas to work
 
 :::exercise
 A shop recorded the sizes of the $50$ pairs of shoes it sold in a month:
@@ -457,12 +466,12 @@ A shop recorded the sizes of the $50$ pairs of shoes it sold in a month:
 
 a) Find the mean, the median, $Q_1$, $Q_3$ and the mode.
 
-b) Which size should the shop stock most of next month? Why?
+b) Which size should the shop order most of for next month? Give a reason for your answer.
 
 ::hint
-**What you need:** $\bar x=\dfrac{\sum n_ix_i}{n}$; cumulative frequencies; the mode is the value with the greatest frequency.
+Use $\bar x=\dfrac{\sum n_ix_i}{n}$ for the mean, cumulative frequencies for the median, and the highest frequency for the mode.
 
-**Steps:**
+**Work it through**
 1. Cumulative frequencies: $4, 13, 28, 40, 47, 50$.
 2. $M$ uses the $25$th and $26$th values; $Q_1$ is the $13$th value; $Q_3$ is the $38$th value.
 
@@ -495,9 +504,9 @@ The number of hours of sleep per night of $30$ students is given in the table.
 Find the variance and the standard deviation (to two decimal places).
 
 ::hint
-**What you need:** $s^2=\dfrac{\sum n_ix_i^2}{n}-\bar x^2$.
+Multiply each squared value by its frequency so you can calculate variance directly with $s^2=\dfrac{\sum n_ix_i^2}{n}-\bar x^2$.
 
-**Steps:**
+**Work it through**
 1. Compute $\bar x$.
 2. Compute the mean of the squares (multiplied by the frequencies), then subtract $\bar x^2$.
 
@@ -523,9 +532,9 @@ a) Find the outliers of the data set.
 b) Find the mean with and without the outliers (to two decimal places).
 
 ::hint
-**What you need:** $x$ is an outlier if $x<Q_1-1.5\,\Delta_Q$ or $x>Q_3+1.5\,\Delta_Q$.
+Calculate the lower and upper fences to flag any value with $x<Q_1-1.5\,\Delta_Q$ or $x>Q_3+1.5\,\Delta_Q$.
 
-**Steps:**
+**Work it through**
 1. Each half has $6$ values; find $Q_1$, $Q_3$, $\Delta_Q$.
 2. Compute both limits and check both ends.
 3. Recompute the sum after removing the outliers.
@@ -556,9 +565,9 @@ Two machines fill bags of sugar, each meant to weigh $500$ g. Six bags from each
 Compare the means and the standard deviations of the two data sets. Which machine works more consistently?
 
 ::hint
-**What you need:** with the same mean, the set with the smaller standard deviation is more consistent.
+Compare the means first. If they match, which machine has the smaller standard deviation?
 
-**Steps:**
+**Work it through**
 1. Write the deviations from $500$.
 2. Compute $\bar x$ and $s^2$ from the definition.
 
@@ -584,9 +593,9 @@ a) Find $x$.
 b) Find the mean, the interquartile range and the standard deviation of the data.
 
 ::hint
-**What you need:** $n=6$ is even, so $M$ is the mean of the $3$rd and $4$th values.
+The six values are already in order. Which two must you average to get the median?
 
-**Steps:**
+**Work it through**
 1. Solve $\dfrac{8+x}{2}=9$ and check the order.
 2. Compute $\bar x$, $Q_1$, $Q_3$, $s^2$.
 
@@ -605,15 +614,15 @@ So $x=10$, $\bar x=9$, $\Delta_Q=8$ and $s\approx4.20$.
 **Answer.** a) $x=10$. b) $\bar x=9$; $\Delta_Q=8$; $s\approx4.20$.
 :::
 
-### Challenge
+### Challenge questions
 
 :::exercise
 A data set of $20$ values has mean $6$ and variance $4$. It is then found that one value was recorded wrongly: it was written as $10$ but should be $14$. Find the correct mean, variance and standard deviation.
 
 ::hint
-**What you need:** sum $=n\bar x$; sum of squares $=n\left(s^2+\bar x^2\right)$.
+Recover the total sum using $n\bar x$ and the sum of squares using $n\left(s^2+\bar x^2\right)$ before combining sets.
 
-**Steps:**
+**Work it through**
 1. Find the sum and the sum of the squares of the recorded data.
 2. Take away the contribution of $10$ and add that of $14$.
 3. Recompute $\bar x$ and $s^2$.
@@ -636,12 +645,12 @@ So the correct mean is $6.2$, the correct variance is $6.36$ and the correct sta
 :::
 
 :::exercise
-The data set $4, 6, 8, x, y$ (with $x<y$) has mean $7$ and variance $4$. Find $x$ and $y$.
+The data set $4, 6, 8, x, y$ (with $x<y$) has mean $7$ and population variance $4$. Find $x$ and $y$.
 
 ::hint
-**What you need:** sum $=n\bar x$; sum of squares $=n\left(s^2+\bar x^2\right)$.
+Use the mean to find $x+y$. How can the mean and population variance together give you the sum of the squares?
 
-**Steps:**
+**Work it through**
 1. Find $x+y$ and $x^2+y^2$.
 2. Deduce $xy$, then solve a quadratic equation.
 
@@ -663,6 +672,14 @@ So $x=7$ and $y=10$.
 **Answer.** $x=7$, $y=10$.
 :::
 
-## A last word
+## Check your understanding
 
-If you keep only one idea from this chapter, keep this one: a number on its own does not tell the whole story. An approximate value needs an error bound beside it; a mean needs a measure of spread beside it, and a question about whether some unusual value is pulling it away. When something feels shaky, go back to the lessons [Approximate values and errors](lesson:approximations-errors), [Measures of central tendency](lesson:central-tendency) and [Measures of spread](lesson:dispersion). Then take a real table of numbers from around you, your group's marks or how many minutes it takes you to get to school each day, and work out its statistics yourself: after a few goes, the conventions will become habits.
+Give an error bound when you report an approximation. If an outlier pulls the mean away from most of the data, try reporting the median and interquartile range.
+
+When you report an average, give a measure of spread alongside it. If one score looks unusual, check how much it affects each measure before drawing a conclusion.
+
+**Related lessons**
+
+- [Approximate values and errors](lesson:approximations-errors)
+- [Measures of central tendency](lesson:central-tendency)
+- [Measures of spread](lesson:dispersion)

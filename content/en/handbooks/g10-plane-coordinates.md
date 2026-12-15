@@ -3,7 +3,7 @@ title: Coordinate geometry in the plane
 slug: plane-coordinate-geometry-grade-10
 grade: 10
 chapter: coordinate-geometry
-description: A summary of lines, circles and the three conics in grade 10, seven problem types with worked examples, and practice with full solutions.
+description: "Use lines, circles and conic sections to solve problems involving distance, angles and tangency. Includes 9 worked examples and 11 practice questions with hints and solutions."
 minutes: 150
 ---
 
@@ -15,9 +15,9 @@ minutes: 150
 - Use coordinates to solve real problems about routes, radar coverage, arches and parabolic mirrors.
 :::
 
-A ship sails in a straight line past a lighthouse. Does it come within range of the radar, and if so, for how long? It sounds like a question for sailors, but once you lay a pair of axes over the sea it turns into one equation of a line, one equation of a circle and a few calculations. That is what this chapter gives you: it turns pictures into numbers, so you can answer with certainty without needing a perfect drawing.
+A ship sails past a lighthouse on a straight course. Will it enter radar range? On a chart, the course is a line and the limit of the radar’s range is a circle. The points where they meet tell you where the ship enters and leaves the area, if it crosses it at all.
 
-This handbook gathers the whole chapter in one place. Read the Key facts first, paying attention to the lines that explain why a formula is true. Then work through the problem types one at a time: read the method and follow each example slowly, especially the way the solution is set out. Finally, try the practice exercises on paper. Open a hint only when you are really stuck, and open the solution only once you have an answer of your own.
+**Try this.** Sketch the axes and mark the centre of the circle before you calculate. A misplaced minus sign can move the centre into a different quadrant.
 
 ## Key facts
 
@@ -96,16 +96,16 @@ for $M(x, y)$ on the parabola, $MF=x+\dfrac p2$ (because $MF$ equals the distanc
 
 To recognise a conic, first rewrite the equation so that the right-hand side is $1$ (for an ellipse or hyperbola), and only then read off $a^2$ and $b^2$.
 
-## Common problem types
+## Worked examples by topic
 
 ### Type 1. Writing the equation of a line
 
-**Method.**
+**How to start**
 1. Find a point the line passes through.
 2. Find a direction vector $\vec{u}$ (for the parametric equation) or a normal vector $\vec{n}$ (for the general equation); switch between them using $\vec{u}=(a, b)\Rightarrow\vec{n}=(-b, a)$.
 3. Parallel: keep the same direction and normal vectors. Perpendicular: a direction vector of one line is a normal vector of the other.
 
-:::example Lines in a triangle
+:::example Finding equations of lines in a triangle
 Triangle $ABC$ has $A(1, 3)$, $B(-1, -1)$, $C(5, 1)$.
 
 a) Write a parametric equation of the line $BC$.
@@ -114,7 +114,9 @@ b) Write the general equation of the altitude $AH$ of the triangle.
 
 c) Write the general equation of the line $d$ through $A$ parallel to $BC$.
 
-**Solution.** We have $\overrightarrow{BC}=(6, 2)=2(3, 1)$, so $\vec{u}=(3, 1)$ is a direction vector of $BC$.
+**Solution**
+
+We have $\overrightarrow{BC}=(6, 2)=2(3, 1)$, so $\vec{u}=(3, 1)$ is a direction vector of $BC$.
 
 a) The line $BC$ passes through $B(-1, -1)$ and has direction vector $\vec{u}=(3, 1)$, so a parametric equation is
 $$\begin{cases}x=-1+3t\\ y=-1+t\end{cases}\quad(t\in\mathbb{R}).$$
@@ -134,19 +136,21 @@ Given $\vec{u}=(3, 1)$, many students immediately write $3(x-x_0)+(y-y_0)=0$ for
 
 ### Type 2. Relative position and the angle between two lines
 
-**Method.**
+**How to start**
 1. Put both lines in general form (or substitute the parametric equation of one line into the equation of the other).
 2. Compare the two normal vectors; solve the system if you need the point of intersection.
 3. Find the angle with the $\cos\varphi$ formula; the lines are perpendicular when the dot product of the normal vectors is $0$.
 
-:::example Intersection, angle and a parameter
+:::example Finding an intersection and testing for parallel or perpendicular lines
 Consider the lines $d_1: x-2y+5=0$ and $d_2: \begin{cases}x=2+t\\ y=1+3t\end{cases}$.
 
 a) Show that $d_1$ and $d_2$ intersect, find their point of intersection and the angle between them.
 
 b) Find $m$ such that the line $d_3: mx+y-1=0$ is perpendicular to $d_1$; parallel to $d_1$.
 
-**Solution.** a) Substituting $x=2+t$, $y=1+3t$ into the equation of $d_1$ gives
+**Solution**
+
+a) Substituting $x=2+t$, $y=1+3t$ into the equation of $d_1$ gives
 $$(2+t)-2(1+3t)+5=0\iff -5t+5=0\iff t=1.$$
 The equation has exactly one solution, so $d_1$ and $d_2$ meet at the point with $t=1$, namely $(3, 4)$.
 
@@ -169,19 +173,21 @@ If you forget the absolute value in the numerator, you may get $\cos\varphi<0$ a
 
 ### Type 3. Distance from a point to a line
 
-**Method.**
+**How to start**
 1. Put the line in general form $ax+by+c=0$.
 2. Substitute the coordinates of the point into the left-hand side, take the absolute value and divide by $\sqrt{a^2+b^2}$.
 3. If the point is unknown, write its coordinates in terms of one unknown and solve the equation with the absolute value.
 
-:::example Finding points at a given distance from a line
+:::example Locating points a fixed distance from a line
 Consider the line $\Delta: 3x-4y+2=0$.
 
 a) Find the distance from the point $A(2, -1)$ to $\Delta$.
 
 b) Find the points $M$ on the axis $Oy$ such that $d(M, \Delta)=2$.
 
-**Solution.** a) By the distance formula,
+**Solution**
+
+a) By the distance formula,
 $$d(A, \Delta)=\frac{|3\cdot2-4\cdot(-1)+2|}{\sqrt{3^2+(-4)^2}}=\frac{12}{5}.$$
 
 b) The point $M$ lies on $Oy$, so $M(0, y)$. We have
@@ -193,19 +199,21 @@ So $d(A, \Delta)=\dfrac{12}{5}$, and there are two such points, $M(0, -2)$ and $
 
 ### Type 4. The equation of a circle
 
-**Method.**
+**How to start**
 1. To recognise it: rewrite as $x^2+y^2-2ax-2by+c=0$ (coefficients of $x^2$ and $y^2$ equal to $1$), check $a^2+b^2-c>0$, then read off the centre $I(a, b)$ and $R=\sqrt{a^2+b^2-c}$.
 2. To write it: find the centre and the radius (the centre is the midpoint of a diameter; the radius is the distance from the centre to a tangent, and so on).
 3. Through three points: substitute into the expanded form to get a system in the three unknowns $a$, $b$, $c$.
 
-:::example An equation with a parameter
+:::example When does the equation represent a circle?
 Consider the equation $x^2+y^2-4x+2y+m=0$ $(1)$.
 
 a) Find $m$ such that $(1)$ is the equation of a circle.
 
 b) For $m=-4$, find the centre and the radius of the circle.
 
-**Solution.** Matching $(1)$ with $x^2+y^2-2ax-2by+c=0$ gives $-2a=-4$, $-2b=2$, $c=m$, that is $a=2$, $b=-1$, $c=m$.
+**Solution**
+
+Matching $(1)$ with $x^2+y^2-2ax-2by+c=0$ gives $-2a=-4$, $-2b=2$, $c=m$, that is $a=2$, $b=-1$, $c=m$.
 
 a) $(1)$ is the equation of a circle if and only if
 $$a^2+b^2-c>0\iff 4+1-m>0\iff m<5.$$
@@ -215,10 +223,12 @@ b) For $m=-4$ (which satisfies $m<5$), the circle has centre $I(2, -1)$ and radi
 So $(1)$ is the equation of a circle when $m<5$; for $m=-4$ the centre is $I(2, -1)$ and $R=3$.
 :::
 
-:::example A circle through three points
+:::example Finding the circle through three points
 Write the equation of the circle $(C)$ through the three points $A(5, 5)$, $B(-2, 4)$, $C(2, -4)$.
 
-**Solution.** Let $(C)$ have equation $x^2+y^2-2ax-2by+c=0$ (with $a^2+b^2-c>0$). Substituting the coordinates of the three points gives the system
+**Solution**
+
+Let $(C)$ have equation $x^2+y^2-2ax-2by+c=0$ (with $a^2+b^2-c>0$). Substituting the coordinates of the three points gives the system
 $$\begin{cases}50-10a-10b+c=0\\ 20+4a-8b+c=0\\ 20-4a+8b+c=0.\end{cases}$$
 
 Adding the last two equations: $40+2c=0$, so $c=-20$. Subtracting them: $8a-16b=0$, so $a=2b$.
@@ -236,12 +246,12 @@ The circle $(x+2)^2+(y-3)^2=16$ has centre $(-2, 3)$, not $(2, -3)$, because $x+
 
 ### Type 5. Tangents, and a line and a circle
 
-**Method.**
+**How to start**
 1. Tangent at a point $M_0$ on the circle: check that $M_0$ lies on the circle, then use $\overrightarrow{IM_0}$ as the normal vector.
 2. Position of $\Delta$ relative to the circle: compute $d=d(I, \Delta)$ and compare it with $R$.
 3. Tangent parallel (perpendicular) to a given line: write the form of the tangent with one unknown coefficient, then solve $d(I, \Delta)=R$.
 
-:::example A tangent and a chord
+:::example Working with a tangent and a chord
 Consider the circle $(C): (x-2)^2+(y+1)^2=10$ and the point $M(3, 2)$.
 
 a) Write the equation of the tangent to $(C)$ at $M$.
@@ -250,7 +260,9 @@ b) Show that the line $\Delta: x-3y+5=0$ touches $(C)$.
 
 c) Find the length of the chord that $(C)$ cuts off on the axis $Ox$.
 
-**Solution.** The circle $(C)$ has centre $I(2, -1)$ and radius $R=\sqrt{10}$.
+**Solution**
+
+The circle $(C)$ has centre $I(2, -1)$ and radius $R=\sqrt{10}$.
 
 a) We have $(3-2)^2+(2+1)^2=1+9=10$, so $M$ lies on $(C)$. The tangent at $M$ has normal vector $\overrightarrow{IM}=(1, 3)$, so its equation is
 $$1\cdot(x-3)+3(y-2)=0\iff x+3y-9=0.$$
@@ -267,13 +279,13 @@ So the tangent at $M$ is $x+3y-9=0$, $\Delta$ touches $(C)$, and $(C)$ cuts off 
 
 ### Type 6. Ellipse, hyperbola, parabola: recognising them and writing the standard equation
 
-**Method.**
+**How to start**
 1. Rewrite the equation in standard form (right-hand side $1$ for an ellipse or hyperbola; the form $y^2=2px$ for a parabola).
 2. Read off $a$, $b$ (or $p$), then find $c$ with the right relation for each curve: ellipse $c^2=a^2-b^2$, hyperbola $c^2=a^2+b^2$.
 3. To write the equation from data: turn each piece of data into an equation in $a^2$, $b^2$ (or $p$), solve, and substitute into the standard form.
 
-:::example Reading the features of a conic
-Which conic does each equation describe? Find its foci and vertices.
+:::example Identifying a conic from its equation
+Identify the conic section represented by each equation, and find its foci and vertices.
 
 a) $16x^2-9y^2=144$.
 
@@ -281,7 +293,9 @@ b) $y^2=6x$.
 
 c) $\dfrac{x^2}{36}+\dfrac{y^2}{20}=1$.
 
-**Solution.** a) Dividing both sides by $144$ gives $\dfrac{x^2}{9}-\dfrac{y^2}{16}=1$. This is a hyperbola with $a=3$, $b=4$, so $c^2=a^2+b^2=25$, $c=5$. The hyperbola has foci $(\pm5, 0)$, vertices $(\pm3, 0)$ and asymptotes $y=\pm\dfrac43x$.
+**Solution**
+
+a) Dividing both sides by $144$ gives $\dfrac{x^2}{9}-\dfrac{y^2}{16}=1$. This is a hyperbola with $a=3$, $b=4$, so $c^2=a^2+b^2=25$, $c=5$. The hyperbola has foci $(\pm5, 0)$, vertices $(\pm3, 0)$ and asymptotes $y=\pm\dfrac43x$.
 
 b) This is a parabola with $2p=6$, that is $p=3$. Its focus is $F\left(\dfrac32, 0\right)$, its vertex is $O(0, 0)$ and its directrix is $x=-\dfrac32$.
 
@@ -290,7 +304,7 @@ c) This is an ellipse with $a=6$, $b=2\sqrt5$, so $c^2=a^2-b^2=36-20=16$, $c=4$.
 So a) is a hyperbola, b) is a parabola and c) is an ellipse, with the foci and vertices found above.
 :::
 
-:::example Writing the standard equation from data
+:::example Building the standard equation from the information given
 Write the standard equation of:
 
 a) the ellipse with focal distance $8$ passing through the point $(0, 3)$;
@@ -299,7 +313,9 @@ b) the hyperbola with a vertex at $(2, 0)$ passing through the point $(4, 3)$;
 
 c) the parabola with directrix $x=-\dfrac52$.
 
-**Solution.** a) Let the ellipse be $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ $(a>b>0)$. The focal distance is $2c=8$, so $c=4$. Substituting $(0, 3)$ gives $\dfrac{9}{b^2}=1$, so $b^2=9$. Hence $a^2=b^2+c^2=9+16=25$.
+**Solution**
+
+a) Let the ellipse be $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ $(a>b>0)$. The focal distance is $2c=8$, so $c=4$. Substituting $(0, 3)$ gives $\dfrac{9}{b^2}=1$, so $b^2=9$. Hence $a^2=b^2+c^2=9+16=25$.
 
 b) Let the hyperbola be $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$. The vertex $(2, 0)$ gives $a=2$. Substituting $(4, 3)$ gives
 $$\frac{16}{4}-\frac{9}{b^2}=1\iff\frac{9}{b^2}=3\iff b^2=3.$$
@@ -315,21 +331,23 @@ Ellipse: $a$ is the largest, $c^2=a^2-b^2$. Hyperbola: $c$ is the largest, $c^2=
 
 ### Type 7. Real-life problems
 
-**Method.**
+**How to start**
 1. Choose convenient axes (usually with the origin at the centre of symmetry or at a vertex), and state the unit.
 2. Translate the data into points, lines, circles or conics, and write their equations.
 3. Calculate, then answer the question in words, with units.
 
-:::example A lorry in a semi-elliptical tunnel
+:::example Will the lorry fit through the tunnel?
 The cross-section of a tunnel is half an ellipse. It is $20$ m wide at the base, and its highest point is $8$ m above the road.
 
-a) Choose axes and write the equation of the ellipse containing the cross-section.
+a) Set up suitable coordinate axes and write down the equation of the ellipse forming the cross-section.
 
 b) Find the height of the tunnel at a point on the road $6$ m from the centre of the base.
 
 c) A lorry's load is $4.8$ m high. At most how far from the centre of the base can the outer side of the lorry be for it to get through?
 
-**Solution.** a) Put the origin $O$ at the centre of the base, the axis $Ox$ along the road and the axis $Oy$ pointing up, with the metre as unit. The ellipse has $2a=20$ and $b=8$, so $a=10$, and its equation is
+**Solution**
+
+a) Put the origin $O$ at the centre of the base, the axis $Ox$ along the road and the axis $Oy$ pointing up, with the metre as unit. The ellipse has $2a=20$ and $b=8$, so $a=10$, and its equation is
 $$\frac{x^2}{100}+\frac{y^2}{64}=1\quad(y\ge0).$$
 
 b) Substituting $x=6$ gives $\dfrac{y^2}{64}=1-\dfrac{36}{100}=\dfrac{16}{25}$, hence $y=8\cdot\dfrac45=6.4$.
@@ -343,7 +361,7 @@ So the ellipse is $\dfrac{x^2}{100}+\dfrac{y^2}{64}=1$; $6$ m from the centre th
 
 ## Practice
 
-### Basic
+### Getting started
 
 :::exercise
 The line $d$ passes through $A(2, -1)$ and has direction vector $\vec{u}=(3, 4)$.
@@ -353,9 +371,9 @@ a) Write a parametric equation and the general equation of $d$.
 b) Does each of the points $B(8, 7)$, $C(5, 2)$ lie on $d$?
 
 ::hint
-**What you need:** if $\vec{u}=(a, b)$ then $\vec{n}=(b, -a)$ is a normal vector; a point lies on a line when its coordinates satisfy the equation.
+A direction vector $(a,b)$ gives you a normal vector $(b,-a)$. Which form of the line equation uses each one?
 
-**Steps:**
+**Work it through**
 1. Write the parametric equation from $A$ and $\vec{u}$.
 2. Switch to $\vec{n}=(4, -3)$ to write the general equation.
 3. Substitute the coordinates of $B$ and $C$ into the general equation.
@@ -383,9 +401,9 @@ a) Find the centre and the radius of $(C)$.
 b) Is the point $A(1, 7)$ inside, on or outside $(C)$?
 
 ::hint
-**What you need:** $x^2+y^2-2ax-2by+c=0$ has centre $(a, b)$ and $R=\sqrt{a^2+b^2-c}$; compare $IA$ with $R$.
+Read off the centre $(a, b)$ and radius $R=\sqrt{a^2+b^2-c}$, then compare the distance $IA$ with $R$.
 
-**Steps:**
+**Work it through**
 1. From $-2a=4$, $-2b=-6$ find $a$, $b$; read off $c$.
 2. Find $R$.
 3. Find $IA^2$ and compare it with $R^2$.
@@ -404,9 +422,9 @@ So $(C)$ has centre $I(-2, 3)$ and radius $5$, and the point $A$ lies on $(C)$.
 Consider the ellipse $(E): 4x^2+25y^2=100$. Find the lengths of the major axis and the minor axis, the focal distance, and the coordinates of the vertices and the foci of $(E)$.
 
 ::hint
-**What you need:** the ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ has major axis $2a$, minor axis $2b$, and $c^2=a^2-b^2$.
+Compare the denominators in the standard form of the ellipse. Use $c^2=a^2-b^2$ to locate the foci.
 
-**Steps:**
+**Work it through**
 1. Divide both sides by $100$.
 2. Read off $a$, $b$ and find $c$.
 
@@ -427,9 +445,9 @@ a) Find the angle between the lines $d_1: x+2y-5=0$ and $d_2: 3x+y+2=0$.
 b) Find the distance from the point $M(1, -2)$ to the line $\Delta: 3x-4y+4=0$.
 
 ::hint
-**What you need:** $\cos\varphi=\dfrac{|a_1a_2+b_1b_2|}{\sqrt{a_1^2+b_1^2}\sqrt{a_2^2+b_2^2}}$; $d(M, \Delta)=\dfrac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}$.
+Use $\cos\varphi=\dfrac{|a_1a_2+b_1b_2|}{\sqrt{a_1^2+b_1^2}\sqrt{a_2^2+b_2^2}}$ for the angle between lines, and $d(M, \Delta)=\dfrac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}$ for the perpendicular distance.
 
-**Steps:**
+**Work it through**
 1. Read off $\vec{n}_1=(1, 2)$, $\vec{n}_2=(3, 1)$ and use the angle formula.
 2. Substitute the coordinates of $M$ into the distance formula.
 
@@ -446,7 +464,7 @@ So the angle between $d_1$ and $d_2$ is $45^\circ$, and $d(M, \Delta)=3$.
 **Answer.** a) $45^\circ$; b) $3$.
 :::
 
-### Applying
+### Putting the ideas to work
 
 :::exercise
 Triangle $ABC$ has $A(1, 2)$, $B(4, -2)$, $C(1, -6)$.
@@ -456,9 +474,9 @@ a) Write the general equation of the line $BC$.
 b) Find the length of the altitude from $A$ and the area of triangle $ABC$.
 
 ::hint
-**What you need:** the altitude from $A$ has length $d(A, BC)$; $S=\dfrac12\cdot BC\cdot d(A, BC)$.
+Find the perpendicular height $d(A, BC)$ from $A$ to line $BC$, then calculate $S=\dfrac12\cdot BC\cdot d(A, BC)$.
 
-**Steps:**
+**Work it through**
 1. Find $\overrightarrow{BC}$ and deduce a normal vector of $BC$.
 2. Find $d(A, BC)$ and $BC$.
 3. Use the area formula.
@@ -482,9 +500,9 @@ So $BC: 4x-3y-22=0$, the altitude from $A$ has length $\dfrac{24}{5}$ and the ar
 Write the equation of the circle $(C)$ with centre $I(2, -1)$ that touches the line $\Delta: 3x+4y+8=0$. Find the coordinates of the point of contact $H$.
 
 ::hint
-**What you need:** $(C)$ touches $\Delta$ when $R=d(I, \Delta)$; the point of contact is the foot of the perpendicular from $I$ to $\Delta$.
+Set $R=d(I, \Delta)$ for tangency, then find the point of contact where the perpendicular from $I$ meets $\Delta$.
 
-**Steps:**
+**Work it through**
 1. Find $R=d(I, \Delta)$.
 2. Write a parametric equation of the line through $I$ perpendicular to $\Delta$.
 3. Find where that line meets $\Delta$.
@@ -509,9 +527,9 @@ So $(C): (x-2)^2+(y+1)^2=4$ and the point of contact is $H\left(\dfrac45, -\dfra
 Consider the circle $(C): x^2+y^2-2x+4y-20=0$ and the line $d: 3x-4y+1=0$. Write the equations of the tangents to $(C)$ that are parallel to $d$.
 
 ::hint
-**What you need:** a line parallel to $d$ has the form $3x-4y+c=0$ $(c\neq1)$; it is a tangent when its distance from the centre equals $R$.
+Write the parallel line as $3x-4y+c=0$ $(c\neq1)$, then set its distance from the centre equal to $R$.
 
-**Steps:**
+**Work it through**
 1. Find the centre and the radius of $(C)$.
 2. Let the tangent be $\Delta: 3x-4y+c=0$ and solve $d(I, \Delta)=R$.
 3. Check the condition $c\neq1$.
@@ -533,9 +551,9 @@ So there are two tangents, $3x-4y+14=0$ and $3x-4y-36=0$.
 Write the standard equation of the ellipse $(E)$ that has a vertex at $A_1(-3, 0)$ and passes through the point $M\left(2, \dfrac53\right)$. Find the foci $F_1$, $F_2$ (with $F_1$ having a negative $x$-coordinate) and find $MF_1$, $MF_2$.
 
 ::hint
-**What you need:** $(E): \dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ has vertices $(\pm a, 0)$; the focal radii are $MF_1=a+\dfrac cax$, $MF_2=a-\dfrac cax$.
+Start with the vertices $(\pm a,0)$. How do the distances from a point on the ellipse to the two foci depend on its horizontal coordinate?
 
-**Steps:**
+**Work it through**
 1. Deduce $a$ from the vertex $A_1$.
 2. Substitute the coordinates of $M$ to find $b^2$, then find $c$.
 3. Use the focal radius formulas with $x=2$.
@@ -563,12 +581,12 @@ The mirror of a headlamp has a parabolic cross-section. The opening of the mirro
 
 a) Choose axes with the origin at the vertex of the parabola and $Ox$ along its axis of symmetry, and write the standard equation of the parabola.
 
-b) How many centimetres from the vertex of the mirror is the bulb?
+b) How far, in centimetres, is the bulb from the vertex of the mirror?
 
 ::hint
-**What you need:** the parabola $y^2=2px$ has focus $F\left(\dfrac p2, 0\right)$.
+Match your parabola to the standard form $y^2=2px$ so you can read off its focus $F\left(\dfrac p2, 0\right)$.
 
-**Steps:**
+**Work it through**
 1. The rim of the mirror is the point $(8, 12)$ on the parabola.
 2. Substitute into $y^2=2px$ to find $p$.
 3. The focus is $\dfrac p2$ from the vertex.
@@ -585,21 +603,21 @@ So the parabola is $y^2=18x$ and the bulb is placed $4.5$ cm from the vertex of 
 **Answer.** a) $y^2=18x$; b) $4.5$ cm.
 :::
 
-### Challenge
+### Challenge questions
 
 :::exercise
 A lighthouse stands at the origin $O(0, 0)$, and its radar tracks everything within $10$ km of it (the unit on both axes is the kilometre). A ship leaves $A(-10, 15)$ and sails in a straight line at a constant speed of $20$ km/h in the direction of the vector $\vec{u}=(4, -3)$.
 
 a) Write a parametric equation giving the position of the ship after $t$ hours, and the general equation of its route.
 
-b) Find the shortest distance from the lighthouse to the ship's route.
+b) Find the shortest distance from the lighthouse to the ship's course.
 
 c) How many minutes after setting off does the ship enter the radar range, and how long does it stay inside it?
 
 ::hint
-**What you need:** each hour the ship moves by a vector in the direction of $\vec{u}$ with length $20$; the distance from a point to a line; the ship is in range when $OM\le10$.
+Scale the direction vector to give a displacement of $20$ km in one hour. The ship is in range when $OM\le10$.
 
-**Steps:**
+**Work it through**
 1. $|\vec{u}|=5$, so the displacement each hour is $4\vec{u}=(16, -12)$.
 2. Convert the parametric equation to general form and find the distance from $O$.
 3. Solve $OM^2=100$ for $t$.
@@ -629,9 +647,9 @@ So the shortest distance is $6$ km; the ship enters the radar range after $27$ m
 Consider the circle $(C): x^2+y^2-2x-4y-4=0$ and the line $\Delta: x-y+m=0$. Find $m$ such that $\Delta$ cuts $(C)$ at two points $A$, $B$ with $AB=2\sqrt7$.
 
 ::hint
-**What you need:** when $d=d(I, \Delta)<R$, the chord has length $2\sqrt{R^2-d^2}$.
+Draw the perpendicular from the centre to the chord. Which right-angled triangle contains half the chord?
 
-**Steps:**
+**Work it through**
 1. Find the centre $I$ and the radius $R$.
 2. Deduce $d(I, \Delta)$ from $AB=2\sqrt7$.
 3. Solve the equation with the absolute value for $m$.
@@ -651,6 +669,15 @@ So $m=3$ or $m=-1$.
 **Answer.** $m\in\{-1, 3\}$.
 :::
 
-## A last word
+## Check your understanding
 
-The whole chapter turns on one idea: every figure is a condition about distance, and distance can be computed from coordinates. A line needs a point and a direction, a circle needs a centre and a radius, and the three conics need $a$, $b$, $c$ or $p$ together with the right relation between them. If something still feels shaky, go back to the lessons [Equation of a line](lesson:equation-of-a-line), [Relative position of two lines, angles and distances](lesson:lines-angles-distances), [Circles in the coordinate plane](lesson:circles) or [The three conic sections](lesson:conic-sections). Then redo the exercises where you needed a hint the first time; solving on your own a problem that once tripped you up is the surest way to remember it.
+A point and a direction determine a line. A centre and a radius determine a circle. For a conic, sketch the axes before reading off the parameters from the equation.
+
+Move the ship’s course away from the lighthouse. Can you predict when two points of intersection will become one, and then none?
+
+**Related lessons**
+
+- [Equation of a line](lesson:equation-of-a-line)
+- [Relative position of two lines, angles and distances](lesson:lines-angles-distances)
+- [Circles in the coordinate plane](lesson:circles)
+- [The three conic sections](lesson:conic-sections)

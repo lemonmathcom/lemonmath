@@ -3,7 +3,7 @@ title: Trigonometry
 slug: trigonometry-grade-11
 grade: 11
 chapter: trig-functions
-description: Trigonometric angles, formulas, functions and basic equations in one summary, with 8 problem types worked in full and 10 practice exercises.
+description: "Connect the unit circle to trigonometric graphs, solve equations and model periodic motion. Includes 11 worked examples and 10 practice questions with hints and solutions."
 minutes: 150
 ---
 
@@ -16,9 +16,9 @@ minutes: 150
 - Solve real-life problems about oscillations, observation wheels and day length.
 :::
 
-A cabin on an observation wheel goes up and comes down, a pendulum swings back and forth, summer days grow long and then shorten towards winter. Repeating motions like these are described by the trigonometric functions. This chapter stretches what you know about sine and cosine of an angle in a triangle into a tool for any angle at all, and then uses it to answer questions such as "for how long is the cabin above $46$ m?". It is also the groundwork for derivatives and integrals in later years.
+A cabin on a Ferris wheel rises above 46 metres, then drops below that height on the way down. How long does it spend above 46 metres in one revolution? A sine or cosine graph turns that question into a search for two crossing points.
 
-Start with the key facts, and whenever something feels hazy, open the matching Lemonmath lesson again. Then work through the types one at a time: read the method, try each example on paper yourself and only then compare with the solution. In the practice section, give each exercise your best effort before opening the hint, and open the solution only once you have an answer of your own. With equations, get into the habit of checking one solution on your calculator.
+**Try this.** Trace a point anticlockwise round the unit circle. Watch its horizontal and vertical coordinates change sign. Which coordinate gives the cosine, and which gives the sine?
 
 ## Key facts
 
@@ -140,23 +140,24 @@ More generally, with $u$ and $v$ expressions in $x$:
 $$\sin u=\sin v\Leftrightarrow\left[\begin{aligned}u&=v+k2\pi\\ u&=\pi-v+k2\pi\end{aligned}\right.,\qquad \cos u=\cos v\Leftrightarrow\left[\begin{aligned}u&=v+k2\pi\\ u&=-v+k2\pi\end{aligned}\right.,$$
 and $\tan u=\tan v\Leftrightarrow u=v+k\pi$ (when $\tan u$ and $\tan v$ are defined). When a problem uses degrees, replace $\pi$ by $180^\circ$ and $2\pi$ by $360^\circ$; never mix degrees and radians in one formula.
 
-## Common problem types
+## Worked examples by topic
 
 ### Type 1. Converting units, arc length, measures of trigonometric angles
 
-**Method.**
+**How to start**
 1. Degrees to radians: multiply by $\dfrac\pi{180}$; radians to degrees: multiply by $\dfrac{180}{\pi}$ (that is, replace $\pi$ by $180^\circ$).
 2. Arc length: $l=R\alpha$ with $\alpha$ in radians.
 3. To find the point representing an angle $\beta$, add or subtract a multiple of $2\pi$ to bring $\beta$ into $[0, 2\pi)$.
 
-:::example Converting units, arc length and quadrants
+:::example Converting angles and finding arc lengths
 a) Convert $108^\circ$ to radians and convert $\dfrac{7\pi}{12}$ to degrees.
 
 b) A wheel of radius $30$ cm turns about its axle through an angle of $150^\circ$. Find the distance travelled by a point on the rim of the wheel.
 
 c) In which quadrant is the point representing the trigonometric angle of measure $-\dfrac{25\pi}6$?
 
-**Solution.**
+**Solution**
+
 a) We have $108^\circ=108\cdot\dfrac\pi{180}=\dfrac{3\pi}5$ and $\dfrac{7\pi}{12}=\dfrac{7\cdot180^\circ}{12}=105^\circ$.
 
 b) In radians, $150^\circ=\dfrac{5\pi}6$. A point on the rim travels along an arc of a circle of radius $R=30$ cm, so the distance is
@@ -169,16 +170,17 @@ So $108^\circ=\dfrac{3\pi}5$ and $\dfrac{7\pi}{12}=105^\circ$; a point on the ri
 
 ### Type 2. Finding trigonometric values and simplifying with related angles
 
-**Method.**
+**How to start**
 1. Remove multiples of $2\pi$ (for sine and cosine) or of $\pi$ (for tangent and cotangent), then use related angles to reach a special angle.
 2. Given one trigonometric value: use a basic identity to find the square of the value you want, then choose the sign from the quadrant.
 
-:::example Large angles and a simplification
+:::example Reducing large angles before simplifying
 a) Find $\cos\dfrac{17\pi}3$ and $\sin\left(-\dfrac{29\pi}6\right)$.
 
 b) Simplify $A=\sin(\pi+x)+\cos\left(\dfrac\pi2-x\right)+\cot(\pi-x)\tan x$ (for $x$ such that the expression is defined).
 
-**Solution.**
+**Solution**
+
 a) We have $\dfrac{17\pi}3=6\pi-\dfrac\pi3$, so $\cos\dfrac{17\pi}3=\cos\left(-\dfrac\pi3\right)=\cos\dfrac\pi3=\dfrac12$.
 
 We have $-\dfrac{29\pi}6=-6\pi+\dfrac{7\pi}6$ and $\dfrac{7\pi}6=\pi+\dfrac\pi6$, so $\sin\left(-\dfrac{29\pi}6\right)=\sin\left(\pi+\dfrac\pi6\right)=-\sin\dfrac\pi6=-\dfrac12$.
@@ -189,14 +191,15 @@ $$A=-\sin x+\sin x-\cot x\tan x=-1.$$
 So $\cos\dfrac{17\pi}3=\dfrac12$, $\sin\left(-\dfrac{29\pi}6\right)=-\dfrac12$ and $A=-1$.
 :::
 
-:::example Given $\tan\alpha$, find the other values
+:::example Finding the other ratios from the tangent
 Let $\tan\alpha=-2$ with $\dfrac\pi2<\alpha<\pi$.
 
 a) Find $\cos\alpha$, $\sin\alpha$ and $\cot\alpha$.
 
 b) Find $P=\dfrac{2\sin\alpha+\cos\alpha}{\sin\alpha-3\cos\alpha}$.
 
-**Solution.**
+**Solution**
+
 a) We have $\cot\alpha=\dfrac1{\tan\alpha}=-\dfrac12$.
 
 From $1+\tan^2\alpha=\dfrac1{\cos^2\alpha}$ we get $\cos^2\alpha=\dfrac1{1+4}=\dfrac15$. Since $\dfrac\pi2<\alpha<\pi$, $\cos\alpha<0$, hence $\cos\alpha=-\dfrac1{\sqrt5}=-\dfrac{\sqrt5}5$.
@@ -215,14 +218,15 @@ The identity $\sin^2\alpha+\cos^2\alpha=1$ only gives you a square. Write one cl
 
 ### Type 3. Using the addition, double-angle and transformation formulas
 
-**Method.**
+**How to start**
 1. Split the angle into a sum or difference of special angles ($\dfrac\pi{12}=\dfrac\pi3-\dfrac\pi4$, ...) and use an addition formula; for a doubled angle or a square, use the double-angle or power-reduction formulas.
 2. Turn a product of sines and cosines into a sum; turn a sum of two sines (two cosines) into a product to simplify.
 
-:::example Values from a given value
+:::example Using a known ratio to find related values
 Let $\sin a=\dfrac35$ with $0<a<\dfrac\pi2$. Find $\sin2a$, $\cos2a$ and $\cos\left(a+\dfrac\pi3\right)$.
 
-**Solution.**
+**Solution**
+
 Since $0<a<\dfrac\pi2$, $\cos a>0$, so $\cos a=\sqrt{1-\dfrac9{25}}=\dfrac45$.
 
 By the double-angle formulas:
@@ -234,16 +238,17 @@ $$\cos\left(a+\dfrac\pi3\right)=\cos a\cos\dfrac\pi3-\sin a\sin\dfrac\pi3=\dfrac
 So $\sin2a=\dfrac{24}{25}$, $\cos2a=\dfrac7{25}$ and $\cos\left(a+\dfrac\pi3\right)=\dfrac{4-3\sqrt3}{10}$.
 :::
 
-:::example Products and sums
+:::example Switching between products and sums
 a) Find $\cos75^\circ\cos15^\circ$.
 
 b) Prove that $\dfrac{\sin3x+\sin x}{\cos3x+\cos x}=\tan2x$ for every $x$ for which both sides are defined.
 
-**Solution.**
+**Solution**
+
 a) By the product-to-sum formula:
 $$\cos75^\circ\cos15^\circ=\dfrac12\left[\cos60^\circ+\cos90^\circ\right]=\dfrac12\left(\dfrac12+0\right)=\dfrac14.$$
 
-b) Turn the numerator and the denominator into products:
+b) Factorise both the numerator and the denominator:
 $$\sin3x+\sin x=2\sin2x\cos x,\qquad \cos3x+\cos x=2\cos2x\cos x.$$
 When both sides are defined, $\cos2x\cos x\neq0$, so
 $$\dfrac{\sin3x+\sin x}{\cos3x+\cos x}=\dfrac{2\sin2x\cos x}{2\cos2x\cos x}=\dfrac{\sin2x}{\cos2x}=\tan2x.$$
@@ -253,19 +258,20 @@ So $\cos75^\circ\cos15^\circ=\dfrac14$, and the identity in part b) is proved.
 
 ### Type 4. Domain, parity and period of trigonometric functions
 
-**Method.**
+**How to start**
 1. Domain: denominators are non-zero; the argument of $\tan$ is not $\dfrac\pi2+k\pi$; the argument of $\cot$ is not $k\pi$.
 2. Parity: check that the domain is symmetric ($x\in D\Rightarrow -x\in D$), then compare $f(-x)$ with $f(x)$.
 3. Period: use $T=\dfrac{2\pi}{|b|}$ (sine, cosine) or $T=\dfrac\pi{|b|}$ (tangent, cotangent).
 
-:::example Domain, parity and period
+:::example Finding the domain, symmetry and period
 a) Find the domain of $y=\tan\left(2x-\dfrac\pi3\right)$.
 
 b) Decide whether each of the functions $f(x)=\sin x\cos2x$ and $g(x)=\sin^2x+\cos x$ is even or odd.
 
 c) Find the period of each of the functions $y=3\sin(2x+1)$ and $y=\tan\dfrac{x}3$.
 
-**Solution.**
+**Solution**
+
 a) The function is defined when $2x-\dfrac\pi3\neq\dfrac\pi2+k\pi$, that is $2x\neq\dfrac{5\pi}6+k\pi$, or $x\neq\dfrac{5\pi}{12}+k\dfrac\pi2$ ($k\in\mathbb Z$).
 
 b) Both functions have domain $\mathbb R$, which is symmetric. For every $x\in\mathbb R$:
@@ -279,15 +285,16 @@ So the domain in part a) is $D=\mathbb R\setminus\left\{\dfrac{5\pi}{12}+k\dfrac
 
 ### Type 5. Range, greatest and least values
 
-**Method.**
+**How to start**
 1. Start from $-1\le\sin u\le1$, $-1\le\cos u\le1$ (or $0\le\sin^2u\le1$) and multiply and add step by step to bound $y$.
 2. For $y=a\sin x+b\cos x$, use an addition formula to write it as a single function $\sqrt{a^2+b^2}\sin(x+\varphi)$.
 3. Always show an $x$ at which equality holds before stating the greatest or least value.
 
-:::example The range of $y=\sin x+\sqrt3\cos x$
+:::example Finding the range of a sum of sine and cosine terms
 Find the range of the function $y=\sin x+\sqrt3\cos x$.
 
-**Solution.**
+**Solution**
+
 We have
 $$y=2\left(\dfrac12\sin x+\dfrac{\sqrt3}2\cos x\right)=2\left(\sin x\cos\dfrac\pi3+\cos x\sin\dfrac\pi3\right)=2\sin\left(x+\dfrac\pi3\right).$$
 Since $\sin\left(x+\dfrac\pi3\right)$ takes every value in $[-1, 1]$, $y$ takes every value in $[-2, 2]$; for instance $y=2$ when $x=\dfrac\pi6$ and $y=-2$ when $x=-\dfrac{5\pi}6$.
@@ -297,12 +304,12 @@ So the range of the function is $[-2, 2]$; its greatest value is $2$ and its lea
 
 ### Type 6. Basic trigonometric equations
 
-**Method.**
+**How to start**
 1. Bring the equation to the form $\sin u=m$, $\cos u=m$, $\tan u=m$ or $\cot u=m$; for sine and cosine check that $|m|\le1$.
 2. Write $m$ as a trigonometric value of some angle $\alpha$ (a special angle, or one from the calculator).
 3. Apply the solution formula to $u$, then solve for $x$: remember to divide the $k2\pi$ (or $k\pi$) term by the coefficient of $x$ as well.
 
-:::example Solving basic trigonometric equations
+:::example Solving the basic trigonometric equations
 Solve the following equations:
 
 a) $2\cos\left(2x-\dfrac\pi4\right)+\sqrt2=0$;
@@ -311,7 +318,8 @@ b) $\cot3x=-1$;
 
 c) $\sin x=\dfrac13$.
 
-**Solution.**
+**Solution**
+
 a) The equation is equivalent to $\cos\left(2x-\dfrac\pi4\right)=-\dfrac{\sqrt2}2=\cos\dfrac{3\pi}4$. Hence
 $$\left[\begin{aligned}2x-\dfrac\pi4&=\dfrac{3\pi}4+k2\pi\\ 2x-\dfrac\pi4&=-\dfrac{3\pi}4+k2\pi\end{aligned}\right.\Leftrightarrow\left[\begin{aligned}2x&=\pi+k2\pi\\ 2x&=-\dfrac\pi2+k2\pi\end{aligned}\right.\Leftrightarrow\left[\begin{aligned}x&=\dfrac\pi2+k\pi\\ x&=-\dfrac\pi4+k\pi\end{aligned}\right.\quad(k\in\mathbb Z).$$
 
@@ -328,19 +336,20 @@ For $\cos x=\cos\alpha$ the two families are $\pm\alpha+k2\pi$, not $\pi-\alpha+
 
 ### Type 7. Equations that reduce to basic ones; solutions in an interval
 
-**Method.**
+**How to start**
 1. Use a formula (double angle, addition, sum-to-product, complementary angles) to reach the form $\sin u=\sin v$, $\cos u=\cos v$ or a product $A\cdot B=0$.
 2. A quadratic in one trigonometric function: put $t=\sin x$ (or $\cos x$), with the condition $-1\le t\le1$.
 3. Solutions in an interval: substitute each family into the condition, solve for $k$ and pick the integer values of $k$.
 
-:::example Reducing to a product and to $\cos u=\cos v$
+:::example When to factorise or equate cosines
 Solve the following equations:
 
 a) $\sin2x=\cos x$;
 
 b) $\cos3x=\cos\left(x+\dfrac\pi4\right)$.
 
-**Solution.**
+**Solution**
+
 a) Using the double-angle formula, the equation becomes $2\sin x\cos x-\cos x=0$, that is
 $$\cos x(2\sin x-1)=0\Leftrightarrow\left[\begin{aligned}&\cos x=0\\ &\sin x=\dfrac12\end{aligned}\right..$$
 From $\cos x=0$ we get $x=\dfrac\pi2+k\pi$. From $\sin x=\dfrac12=\sin\dfrac\pi6$ we get $x=\dfrac\pi6+k2\pi$ or $x=\dfrac{5\pi}6+k2\pi$.
@@ -351,10 +360,11 @@ $$\left[\begin{aligned}3x&=x+\dfrac\pi4+k2\pi\\ 3x&=-x-\dfrac\pi4+k2\pi\end{alig
 So equation a) has solutions $x=\dfrac\pi2+k\pi$, $x=\dfrac\pi6+k2\pi$, $x=\dfrac{5\pi}6+k2\pi$; equation b) has solutions $x=\dfrac\pi8+k\pi$, $x=-\dfrac\pi{16}+k\dfrac\pi2$ ($k\in\mathbb Z$).
 :::
 
-:::example Solutions in a closed interval
+:::example Which solutions lie in the interval?
 Find the solutions in $[0, 2\pi]$ of the equation $\sin\left(2x+\dfrac\pi6\right)=\dfrac12$.
 
-**Solution.**
+**Solution**
+
 Since $\dfrac12=\sin\dfrac\pi6$,
 $$\left[\begin{aligned}2x+\dfrac\pi6&=\dfrac\pi6+k2\pi\\ 2x+\dfrac\pi6&=\dfrac{5\pi}6+k2\pi\end{aligned}\right.\Leftrightarrow\left[\begin{aligned}x&=k\pi\\ x&=\dfrac\pi3+k\pi\end{aligned}\right.\quad(k\in\mathbb Z).$$
 
@@ -371,19 +381,20 @@ The closed interval $[0, 2\pi]$ includes both endpoints; the open interval $(0, 
 
 ### Type 8. Real-life problems: wheels, oscillations, day length
 
-**Method.**
+**How to start**
 1. Read what each quantity means: the amplitude $|a|$, the mean value $d$, the period $\dfrac{2\pi}{|b|}$, the allowed time range.
 2. "Greatest, least" questions use the range of sine and cosine; "when does it equal..." questions lead to a basic equation.
 3. Keep only the solutions that fit the real situation, and answer with units.
 
-:::example An oscillating object
+:::example Modelling an oscillating object
 The displacement (cm) of an oscillating object at time $t$ (seconds) is $x(t)=6\cos\left(\pi t+\dfrac\pi3\right)$, $t\ge0$.
 
 a) Find the period of the oscillation.
 
 b) During $0\le t\le2$, at which times is the displacement $-3$ cm?
 
-**Solution.**
+**Solution**
+
 a) The function has the form $a\cos(bt+c)$ with $b=\pi$, so the period is $T=\dfrac{2\pi}{\pi}=2$ (seconds).
 
 b) We have $x(t)=-3\Leftrightarrow\cos\left(\pi t+\dfrac\pi3\right)=-\dfrac12=\cos\dfrac{2\pi}3$, so
@@ -395,15 +406,15 @@ So the period is $2$ seconds, and the displacement is $-3$ cm at $t=\dfrac13$ s 
 
 ## Practice
 
-### Basic
+### Getting started
 
 :::exercise
 Let $\cos\alpha=\dfrac23$ with $-\dfrac\pi2<\alpha<0$. Find $\sin\alpha$, $\tan\alpha$ and $\cot\alpha$.
 
 ::hint
-**What you need:** $\sin^2\alpha+\cos^2\alpha=1$; the sign of $\sin\alpha$ in quadrant IV.
+Apply $\sin^2\alpha+\cos^2\alpha=1$ to find $\sin\alpha$, and check its sign carefully in quadrant IV.
 
-**Steps:**
+**Work it through**
 1. Find $\sin^2\alpha$, then choose the sign of $\sin\alpha$.
 2. Find $\tan\alpha=\dfrac{\sin\alpha}{\cos\alpha}$ and $\cot\alpha=\dfrac1{\tan\alpha}$.
 
@@ -420,7 +431,7 @@ So $\sin\alpha=-\dfrac{\sqrt5}3$, $\tan\alpha=-\dfrac{\sqrt5}2$, $\cot\alpha=-\d
 :::
 
 :::exercise
-Without a calculator, find the value of each expression:
+Without using a calculator, find the exact value of each expression:
 
 a) $\sin\dfrac\pi{12}$;
 
@@ -429,9 +440,9 @@ b) $\cos^2\dfrac\pi8-\sin^2\dfrac\pi8$;
 c) $\sin75^\circ+\sin15^\circ$.
 
 ::hint
-**What you need:** the addition, double-angle and sum-to-product formulas.
+Look for expressions you can simplify using the addition, double-angle or sum-to-product trigonometric identities.
 
-**Steps:**
+**Work it through**
 1. Write $\dfrac\pi{12}=\dfrac\pi3-\dfrac\pi4$.
 2. Notice that $\cos^2a-\sin^2a=\cos2a$.
 3. Use $\sin u+\sin v=2\sin\dfrac{u+v}2\cos\dfrac{u-v}2$.
@@ -460,9 +471,9 @@ b) $\sin\left(x+\dfrac\pi6\right)=1$;
 c) $\sqrt3\tan2x-1=0$.
 
 ::hint
-**What you need:** the solution formulas for basic trigonometric equations and the special cases.
+Reduce each equation to a basic sine, cosine or tangent form, watching out for special boundary cases.
 
-**Steps:**
+**Work it through**
 1. Write $-\dfrac12=\cos\dfrac{2\pi}3$.
 2. $\sin u=1\Leftrightarrow u=\dfrac\pi2+k2\pi$.
 3. Reach $\tan2x=\dfrac{\sqrt3}3=\tan\dfrac\pi6$, and remember to divide $k\pi$ by $2$ as well.
@@ -479,7 +490,7 @@ So a) $x=\pm\dfrac{2\pi}3+k2\pi$; b) $x=\dfrac\pi3+k2\pi$; c) $x=\dfrac\pi{12}+k
 **Answer.** a) $x=\pm\dfrac{2\pi}3+k2\pi$; b) $x=\dfrac\pi3+k2\pi$; c) $x=\dfrac\pi{12}+k\dfrac\pi2$.
 :::
 
-### Applying
+### Putting the ideas to work
 
 :::exercise
 a) Find the domain of $y=\dfrac{\tan x}{\cos x+1}$.
@@ -487,9 +498,9 @@ a) Find the domain of $y=\dfrac{\tan x}{\cos x+1}$.
 b) Find the period and the range of $y=2\sin\dfrac{x}2+1$.
 
 ::hint
-**What you need:** when $\tan$ and a fraction are defined; the period $T=\dfrac{2\pi}{|b|}$ and the range $[d-|a|, d+|a|]$.
+For the domain, check where the tangent is undefined and where the denominator vanishes. For the sine graph, look at the stretch and shift.
 
-**Steps:**
+**Work it through**
 1. You need both $\cos x\neq0$ and $\cos x\neq-1$.
 2. Identify $a$, $b$ and $d$.
 
@@ -508,9 +519,9 @@ So a) $D=\mathbb R\setminus\left\{\dfrac\pi2+k\pi,\ \pi+k2\pi \mid k\in\mathbb Z
 Find the greatest and least values of the function $y=4\sin^2x-4\sin x+3$.
 
 ::hint
-**What you need:** if $t=\sin x$, then $-1\le t\le1$.
+Set $t=\sin x$. What are the greatest and least values of the resulting quadratic on $-1\le t\le1$?
 
-**Steps:**
+**Work it through**
 1. Write $y=(2t-1)^2+2$ and bound $(2t-1)^2$ for $-1\le t\le1$.
 2. Show an $x$ at which equality holds.
 
@@ -531,9 +542,9 @@ So the greatest value of the function is $11$ and the least value is $2$.
 Find the solutions in the open interval $(-\pi, \pi)$ of the equation $\tan\left(x-\dfrac\pi4\right)=-\sqrt3$, and find their sum.
 
 ::hint
-**What you need:** $\tan u=\tan\alpha\Leftrightarrow u=\alpha+k\pi$; choosing integer $k$ from an inequality.
+Use the period of the tangent function to write down the general solution. Which integers give angles in the interval?
 
-**Steps:**
+**Work it through**
 1. Write $-\sqrt3=\tan\left(-\dfrac\pi3\right)$ and find the family of solutions.
 2. Solve $-\pi<x<\pi$ for $k$.
 
@@ -558,9 +569,9 @@ a) $2\cos^2x+\cos x-1=0$;
 b) $\sin2x=\cos\left(x+\dfrac\pi6\right)$.
 
 ::hint
-**What you need:** a quadratic equation in $\cos x$; $\cos v=\sin\left(\dfrac\pi2-v\right)$.
+In part a), treat the equation as a quadratic in $\cos x$. In part b), rewrite the cosine as a sine.
 
-**Steps:**
+**Work it through**
 1. Put $t=\cos x$ ($-1\le t\le1$) and solve the quadratic.
 2. Rewrite the right-hand side as $\sin\left(\dfrac\pi3-x\right)$, then use the solution formula for $\sin u=\sin v$.
 
@@ -581,14 +592,14 @@ So equation a) has solutions $x=\pm\dfrac\pi3+k2\pi$, $x=\pi+k2\pi$; equation b)
 In a certain city, the number of hours of daylight on a day in the middle of month $t$ of the year ($t\in\{1, 2, \ldots, 12\}$) is modelled by
 $$d(t)=12+1.5\sin\dfrac{\pi(t-3)}6.$$
 
-a) Which month has the longest day and which has the shortest? How many hours long is the day then?
+a) Which months have the most and the least daylight? Give the number of daylight hours in each case.
 
 b) In which months is $d(t)=12.75$ hours?
 
 ::hint
-**What you need:** the range of $\sin$; the equation $\sin u=m$.
+What are the largest and smallest possible values of the sine term? Keep only whole numbers from 1 to 12 for the month.
 
-**Steps:**
+**Work it through**
 1. $d$ is greatest when $\sin\dfrac{\pi(t-3)}6=1$ and least when it equals $-1$; keep the integers $t$ from $1$ to $12$.
 2. Part b) leads to $\sin\dfrac{\pi(t-3)}6=\dfrac12$.
 
@@ -608,7 +619,7 @@ So month 6 has the longest day ($13.5$ hours) and month 12 the shortest ($10.5$ 
 **Answer.** a) Month 6: $13.5$ hours; month 12: $10.5$ hours. b) Months 4 and 8.
 :::
 
-### Challenge
+### Challenge questions
 
 :::exercise
 An observation wheel turns at a steady rate, one revolution every $20$ minutes. The height (metres) of a cabin $t$ minutes after it is at its lowest point is
@@ -616,9 +627,9 @@ $$h(t)=32-28\cos\dfrac{\pi t}{10},\qquad 0\le t\le20.$$
 During this revolution, for how long in total is the cabin higher than $46$ m?
 
 ::hint
-**What you need:** the equation $\cos u=m$; $\cos$ is decreasing on $[0, \pi]$ and increasing on $[\pi, 2\pi]$.
+Solve $\cos u=m$, using the fact that $\cos$ decreases on $[0, \pi]$ and increases on $[\pi, 2\pi]$.
 
-**Steps:**
+**Work it through**
 1. Solve $h(t)=46$ for $0\le t\le20$.
 2. Use how $h$ increases or decreases on $[0, 10]$ and $[10, 20]$ to find when $h(t)>46$.
 
@@ -637,12 +648,12 @@ So during one revolution the cabin is higher than $46$ m for $\dfrac{20}3$ minut
 :::
 
 :::exercise
-Find all the solutions in $[0, \pi]$ of the equation $\sin x+\sin3x=\sin2x$, and find their sum.
+Find all solutions in $[0, \pi]$ to $\sin x+\sin3x=\sin2x$, and find their sum.
 
 ::hint
-**What you need:** $\sin u+\sin v=2\sin\dfrac{u+v}2\cos\dfrac{u-v}2$; product equations.
+Write the sum of the two sines as a product. Factorise before dividing so that you keep any solutions that make a factor zero.
 
-**Steps:**
+**Work it through**
 1. Turn the left-hand side into $2\sin2x\cos x$ and take out the common factor $\sin2x$.
 2. Solve $\sin2x=0$ and $\cos x=\dfrac12$, keep the solutions in $[0, \pi]$ and do not count any twice.
 
@@ -661,6 +672,15 @@ So the equation has $4$ solutions in $[0, \pi]$, namely $0$, $\dfrac\pi3$, $\dfr
 **Answer.** $0$; $\dfrac\pi3$; $\dfrac\pi2$; $\pi$; sum $\dfrac{11\pi}6$.
 :::
 
-## A last word
+## Check your understanding
 
-The whole chapter grows from one point $M$ moving round the unit circle: its $x$-coordinate is the cosine, its $y$-coordinate is the sine, and after one full turn everything repeats. When a formula will not stay in your head or an equation looks strange, go back to that picture and ask yourself where $M$ is. If any part still feels shaky, revisit [Trigonometric values of angles](lesson:angle-trig-values), [Trigonometric formulas](lesson:trig-formulas), [Trigonometric functions](lesson:trig-function-graphs) and [Basic trigonometric equations](lesson:basic-trig-equations). Solve a few equations each day, check a solution on your calculator, and you will find that a question like "for how long is the cabin above $46$ m?" becomes routine.
+On the unit circle, the horizontal coordinate gives the cosine and the vertical coordinate gives the sine. Both return to their starting values after each full turn.
+
+Draw a horizontal line at the height you’re interested in. Mark where the graph crosses it during one revolution, then read the time between the crossings.
+
+**Related lessons**
+
+- [Trigonometric values of angles](lesson:angle-trig-values)
+- [Trigonometric formulas](lesson:trig-formulas)
+- [Trigonometric functions](lesson:trig-function-graphs)
+- [Basic trigonometric equations](lesson:basic-trig-equations)

@@ -3,21 +3,21 @@ title: Counting and combinatorics
 slug: combinatorics-grade-10
 grade: 10
 chapter: combinatorics
-description: Grade 10 counting rules, permutations, arrangements, combinations and the binomial theorem: eight problem types, worked examples and practice.
+description: "Count possible arrangements and selections, build tree diagrams and use the binomial theorem. Includes 13 worked examples and 11 practice questions with hints and solutions."
 minutes: 140
 ---
 
 :::goals
-- Use the addition rule, the multiplication rule and tree diagrams to count the ways of doing a task.
+- Count possibilities using the addition rule, the multiplication rule and tree diagrams.
 - Tell permutations, arrangements and combinations apart, and compute $n!$, $P(n, k)$ and $\binom{n}{k}$ correctly.
 - Count the numbers that can be formed from given digits, including when $0$ is allowed and when the number must be even or divisible by something.
-- Count seatings in a row (standing together, not next to each other) and count group choices with "at least" conditions using the complement.
-- Expand $(a+b)^n$ for $n\le5$, find a coefficient, a term and the sum of the coefficients, and use an expansion to approximate.
+- Arrange people in a row with some together or apart. Use complements to count groups that satisfy an ‘at least’ condition.
+- Expand $(a+b)^n$ for $n\le5$, find a coefficient, a term and the sum of the coefficients, and use an expansion to estimate a value.
 :::
 
-Every morning you choose a shirt, a route to school, a dish in the canteen; your phone is locked with a four-digit code; the organisers of the school football tournament have to know in advance how many matches there will be. All of these come down to one question: how many ways? When there are only a few dozen, we can list them; when there are thousands, we need rules that count without listing. This chapter gives you exactly those rules, and they are also the foundation of the probability chapter that comes next.
+How many lunches can you put together at the school canteen? If you can choose rice or noodles, you add the numbers of dishes. If every main course comes with a choice of drinks, you multiply. How would the count change if you could skip the drink?
 
-Read the Key facts first, slowly, and for each formula ask yourself why it is true. Then go through the problem types one by one: read the method, follow the worked examples and notice how the solutions are laid out. Do the practice exercises on paper first; open the hint only when you are really stuck, and open the solution only once you have an answer of your own. A very good self-check is to try the same question with small numbers and list the cases to see whether they match.
+**Try this.** Draw a grid for two shirts and three pairs of trousers. Put one outfit in each square. Where can you see the multiplication rule in your grid?
 
 ## Key facts
 
@@ -91,34 +91,36 @@ Remember the general pattern, so you do not have to learn each line by heart:
 The coefficients form **Pascal's triangle**; each inner number is the sum of the two numbers just above it:
 $$\begin{array}{c}1\quad1\\1\quad2\quad1\\1\quad3\quad3\quad1\\1\quad4\quad6\quad4\quad1\\1\quad5\quad10\quad10\quad5\quad1\end{array}$$
 
-## Common problem types
+## Worked examples by topic
 
 ### Type 1. The addition rule, the multiplication rule, tree diagrams
 
-**Method.**
-1. Read carefully whether the task is done by one of several **options** (finishing any one option finishes the task) or in several **stages** (all of them must be done in turn).
+**How to start**
+1. Decide whether you’re choosing between **options** or working through a sequence of **stages**.
 2. Count the ways for each option or each stage.
 3. Add for options, multiply for stages. When the number of ways at a later step depends on an earlier step, draw a tree diagram and count the final branches.
 
-:::example Choosing a canteen meal
+:::example Choosing lunch at the canteen
 The school canteen offers $3$ rice dishes, $4$ noodle dishes (all different) and $5$ kinds of drink. Answer the following:
 
-a) In how many ways can Minh choose one main dish (rice or noodles)?
+a) How many choices does Minh have if he orders one main dish, either rice or noodles?
 
 b) In how many ways can Minh choose a lunch made of one main dish and one drink?
 
-**Solution.**
-a) Minh chooses a main dish by one of two options with nothing in common: a rice dish ($3$ ways) or a noodle dish ($4$ ways). By the addition rule there are $3+4=7$ ways.
+**Solution**
+
+a) Minh can choose a rice dish ($3$ choices) or a noodle dish ($4$ choices). Each dish appears in just one group. By the addition rule there are $3+4=7$ ways.
 
 b) Choosing lunch has two stages: choose the main dish ($7$ ways), then the drink ($5$ ways for each main dish). By the multiplication rule there are $7\cdot5=35$ ways.
 
 So Minh has $7$ ways to choose a main dish and $35$ ways to choose a lunch.
 :::
 
-:::example A best-of-three badminton match
+:::example Counting ways a best-of-three match can end
 An and Binh play a best-of-three badminton match: whoever first wins $2$ games wins the match, and the match stops at once. Every game has a winner (no draws). Use a tree diagram to count the possible courses of the match, and the number of courses in which An wins the match.
 
-**Solution.**
+**Solution**
+
 Write $A$ for a game won by An and $B$ for a game won by Binh. The number of games depends on the results of earlier games, so we draw a tree diagram with one level per game:
 
 - Game 1 is $A$:
@@ -139,19 +141,20 @@ Many students argue "a match has at most $3$ games, each with $2$ results, so th
 
 ### Type 2. Recognising permutations, arrangements and combinations
 
-**Method.**
+**How to start**
 1. Ask: are all the objects used? If all of them are put in order, it is a permutation.
 2. If only $k$ objects are taken, ask: does swapping two of the chosen objects give a different result? If yes, use arrangements; if no, use combinations.
 3. Compute with $n!$, $P(n, k)=\dfrac{n!}{(n-k)!}$, $\dbinom{n}{k}=\dfrac{P(n, k)}{k!}$, and check on a calculator (keys $\text{nPr}$, $\text{nCr}$).
 
-:::example Two questions about class 10A
+:::example Choosing pupils for different roles in class 10A
 Class 10A has $35$ students. Find the number of ways to do each of the following:
 
-a) Elect a class monitor, a deputy for studies and a deputy for arts and sports, each student holding at most one post.
+a) Elect a class monitor and two deputies, one for academic matters and one for arts and sport. Each pupil can hold only one post.
 
 b) Send $3$ students to the school's Youth Union congress.
 
-**Solution.**
+**Solution**
+
 a) The three posts are different, so swapping the posts of two students gives a different result: the order matters. Each election is an arrangement of $3$ students from $35$. The number of ways is
 $$P(35, 3)=35\cdot34\cdot33=39\,270.$$
 
@@ -163,20 +166,21 @@ So there are $39\,270$ ways to hold the election in a) and $6\,545$ ways to choo
 
 ### Type 3. Counting numbers formed from given digits
 
-**Method.**
+**How to start**
 1. Write the number as $\overline{abcd}$ and state the conditions: the first digit is not $0$ ($012$ is not a three-digit number), and whether the digits must be different.
 2. Fill the places with conditions first: an even last digit (even numbers), a last digit $0$ or $5$ (divisible by $5$).
 3. When $0$ may go last but not first, split into two cases (last digit $0$ / not $0$) and add.
 4. Fill the remaining places from the unused digits, usually an arrangement.
 
-:::example Even four-digit numbers with different digits
+:::example Building even four-digit numbers without repeating digits
 Using the digits $0, 1, 2, 3, 4, 5$, how many natural numbers can be formed that are:
 
 a) four-digit numbers with all digits different?
 
 b) even four-digit numbers with all digits different?
 
-**Solution.**
+**Solution**
+
 Write the number as $\overline{abcd}$, where $a, b, c, d$ are different digits taken from $\{0, 1, 2, 3, 4, 5\}$ and $a\neq0$.
 
 a) The digit $a$ has $5$ choices (not $0$). The digits $b, c, d$ are chosen and ordered from the $5$ remaining digits in $P(5, 3)=60$ ways. By the multiplication rule there are $5\cdot60=300$ numbers.
@@ -194,19 +198,20 @@ So $300$ four-digit numbers with different digits can be formed, and $156$ of th
 
 ### Type 4. Seating in a row: together, not next to each other
 
-**Method.**
+**How to start**
 1. *A group must stand together:* tie the group into one "block", arrange the block with the other objects, then multiply by the number of orders inside the block.
 2. *No two members of a group may stand next to each other:* arrange the other objects first; the spaces between them and at the two ends form "gaps"; choose a gap for each member of the group (an arrangement).
 3. *Two particular people must not stand next to each other:* take all arrangements and subtract those in which they are next to each other (the complement).
 
-:::example Four boys and three girls
+:::example Arranging four boys and three girls in a row
 $4$ boys and $3$ girls line up in a single file. In how many ways can they line up so that:
 
 a) the three girls stand together;
 
 b) no two girls stand next to each other?
 
-**Solution.**
+**Solution**
+
 a) Treat the three girls as one block. Arranging this block together with the $4$ boys means arranging $5$ "objects", which can be done in $5!=120$ ways. Inside the block, the three girls can be ordered in $3!=6$ ways.
 
 By the multiplication rule, the number of line-ups is $120\cdot6=720$.
@@ -220,10 +225,11 @@ By the multiplication rule, the number of line-ups is $24\cdot60=1\,440$.
 So there are $720$ line-ups in a) and $1\,440$ line-ups in b).
 :::
 
-:::example An and Binh in a row of six
+:::example Seating An and Binh in a row of six
 $6$ people, including An and Binh, sit in a row. In how many ways can they sit so that An and Binh are not next to each other?
 
-**Solution.**
+**Solution**
+
 There are $6!=720$ seatings in total. We count the seatings in which An and Binh are next to each other: treat the two of them as one block; arranging the block with the other $4$ people gives $5!=120$ ways, and the block itself has $2$ orders, so there are $120\cdot2=240$ such seatings.
 
 The number of seatings in which An and Binh are not next to each other is $720-240=480$.
@@ -233,12 +239,12 @@ So there are $480$ seatings in which An and Binh are not next to each other.
 
 ### Type 5. Choosing a group with conditions
 
-**Method.**
+**How to start**
 1. *"Exactly $k$ of this kind":* choose each kind separately using combinations, then multiply.
 2. *"At least one", "both kinds":* use the complement: take all choices and subtract the ones that do **not** satisfy the condition (there are fewer of them).
 3. *Choosing people and giving them posts:* use arrangements for the different posts, combinations for the people with equal roles, then multiply.
 
-:::example Choosing four students from a group
+:::example Choosing a group of four pupils
 A group has $7$ boys and $5$ girls. $4$ students are to be chosen for library duty. In how many ways can they be chosen so that:
 
 a) there are exactly $2$ girls;
@@ -247,7 +253,8 @@ b) there is at least $1$ girl;
 
 c) there are both boys and girls?
 
-**Solution.**
+**Solution**
+
 The four students on duty have the same role, so each choice is a combination. The group has $12$ students, and the number of ways to choose any $4$ of them is $\binom{12}{4}=495$.
 
 a) Choosing $2$ of the $5$ girls can be done in $\binom{5}{2}=10$ ways, and $2$ of the $7$ boys in $\binom{7}{2}=21$ ways. By the multiplication rule there are $10\cdot21=210$ ways.
@@ -259,10 +266,11 @@ c) The choices that do not contain both boys and girls are: all $4$ boys ($\bino
 So there are $210$ ways in a), $460$ ways in b) and $455$ ways in c).
 :::
 
-:::example An organising committee with posts
+:::example Assigning roles on an organising committee
 From the $8$ members of a club, a chair, a vice-chair and $2$ ordinary members are to be chosen (the two ordinary members have the same role; nobody holds more than one place). In how many ways can the committee be chosen?
 
-**Solution.**
+**Solution**
+
 The task has two stages.
 
 Stage 1: choose the chair and the vice-chair. The two posts are different, so there are $P(8, 2)=8\cdot7=56$ ways.
@@ -280,19 +288,20 @@ For part b) of the first example, many students compute $\binom{5}{1}\cdot\binom
 
 ### Type 6. Counting problems in geometry and in real life
 
-**Method.**
+**How to start**
 1. Unordered objects (segments, triangles, handshakes, single round-robin matches) call for combinations; ordered ones (home-and-away matches, codes) call for arrangements or the multiplication rule.
 2. For figures: choose $2$ or $3$ points, then subtract the cases that do not give the figure you want (three collinear points, a segment that is a side rather than a diagonal).
 3. For codes: each character is one stage; if repeats are allowed, every place has all the choices; if not, it is an arrangement.
 
-:::example Diagonals and triangles of a decagon
+:::example Counting diagonals and triangles in a decagon
 Consider a convex polygon with $10$ vertices (a convex decagon).
 
 a) How many diagonals does the polygon have?
 
 b) How many triangles have their three vertices among the vertices of the polygon?
 
-**Solution.**
+**Solution**
+
 a) Each segment joining two vertices corresponds to a choice of $2$ of the $10$ vertices, so there are $\binom{10}{2}=45$ segments. Taking away the $10$ sides, the number of diagonals is $45-10=35$.
 
 b) Since the polygon is convex, no three vertices are collinear. Each choice of $3$ of the $10$ vertices gives exactly one triangle, so the number of triangles is
@@ -301,14 +310,15 @@ $$\binom{10}{3}=\frac{10\cdot9\cdot8}{3!}=120.$$
 So the convex decagon has $35$ diagonals and $120$ such triangles.
 :::
 
-:::example The school football tournament
+:::example How many matches does the tournament need?
 $8$ teams take part in the school football tournament.
 
 a) Before the tournament, each captain shakes hands with every other captain exactly once. How many handshakes are there?
 
 b) In the league stage, any two teams meet twice, once at each team's home ground (home and away). How many matches are there in the league stage?
 
-**Solution.**
+**Solution**
+
 a) Each handshake corresponds to a group of $2$ captains, with no order. The number of handshakes is $\binom{8}{2}=28$.
 
 b) Each match corresponds to an ordered pair (home team, away team); swapping the two teams gives the return match, which is a different match. Each match is an arrangement of $2$ teams from $8$, so there are $P(8, 2)=8\cdot7=56$ matches.
@@ -318,19 +328,20 @@ So there are $28$ handshakes and $56$ matches in the league stage.
 
 ### Type 7. Expanding with the binomial theorem
 
-**Method.**
+**How to start**
 1. Identify $a$, $b$ and $n$; keep the coefficient and the sign with each term, for example $(2x-1)^4=(2x+(-1))^4$.
 2. Take the row of Pascal's triangle for $n$.
 3. Write each term $\binom{n}{k}a^{n-k}b^k$, raising **both the coefficient and the variable** to the power, then simplify.
 
-:::example Two expansions
+:::example Expanding two binomials
 Expand the following:
 
 a) $(2x-1)^4$;
 
 b) $\left(x+\dfrac1x\right)^5$ (for $x\neq0$).
 
-**Solution.**
+**Solution**
+
 a) Use the formula with $a=2x$, $b=-1$, $n=4$ and the coefficients $1$, $4$, $6$, $4$, $1$:
 $$\begin{aligned}(2x-1)^4&=(2x)^4+4(2x)^3(-1)+6(2x)^2(-1)^2+4(2x)(-1)^3+(-1)^4\\&=16x^4-32x^3+24x^2-8x+1.\end{aligned}$$
 
@@ -346,18 +357,19 @@ Writing $(2x)^3=2x^3$ is a very common slip; the correct value is $(2x)^3=8x^3$.
 
 ### Type 8. Finding a coefficient, a term, the sum of coefficients; approximation
 
-**Method.**
+**How to start**
 1. Write the general term $\binom{n}{k}a^{n-k}b^k$ and simplify the variable part to $x^{m}$, where $m$ depends on $k$.
 2. Set $m$ equal to the required power ($m=0$ for the term independent of $x$), find an integer $k$ with $0\le k\le n$, and substitute.
 3. The sum of the coefficients of $f(x)$ is $f(1)$.
 4. To approximate $(1+t)^n$ for small $t$: keep the first few terms of the expansion, because the terms containing $t^2$, $t^3$, ... are very small.
 
-:::example A coefficient and the term independent of $x$
+:::example Finding a coefficient and the constant term
 a) Find the coefficient of $x^3$ in the expansion of $(3x-2)^5$.
 
 b) Find the term independent of $x$ in the expansion of $\left(x-\dfrac2x\right)^4$ (for $x\neq0$).
 
-**Solution.**
+**Solution**
+
 a) The general term of the expansion of $(3x-2)^5$ is
 $$\binom{5}{k}(3x)^{5-k}(-2)^k=\binom{5}{k}3^{5-k}(-2)^k\,x^{5-k}\qquad(k=0, 1, \ldots, 5).$$
 
@@ -372,12 +384,13 @@ The term independent of $x$ comes from $4-2k=0$, that is, $k=2$. This term is $\
 So the coefficient of $x^3$ in a) is $1\,080$ and the term independent of $x$ in b) is $24$.
 :::
 
-:::example The sum of the coefficients and a town's population
+:::example Using a binomial expansion to estimate population growth
 a) Find the sum of the coefficients in the expansion of $(3x-1)^5$.
 
 b) A town has $50\,000$ people now, and its population grows by $2\%$ each year compared with the year before. After $5$ years the population is then $50\,000\cdot(1+0.02)^5$. Using the first three terms of the expansion of $(1+0.02)^5$, estimate the population of the town after $5$ years.
 
-**Solution.**
+**Solution**
+
 a) Let $f(x)=(3x-1)^5$. When it is expanded as $f(x)=c_5x^5+c_4x^4+\cdots+c_1x+c_0$, putting $x=1$ gives the sum of the coefficients:
 $$c_5+c_4+\cdots+c_0=f(1)=(3-1)^5=2^5=32.$$
 
@@ -392,27 +405,27 @@ So the sum of the coefficients in a) is $32$, and after $5$ years the town has a
 
 ## Practice
 
-### Basic
+### Getting started
 
 :::exercise
-A drinks stall sells $6$ kinds of bubble tea and $4$ kinds of juice. Each bubble tea comes in $3$ cup sizes (small, medium, large), while juice comes in one size only. Lan orders exactly one drink (choosing the kind and the size). In how many ways can Lan order a drink?
+A drinks stall sells $6$ kinds of bubble tea and $4$ kinds of juice. Each bubble tea comes in $3$ cup sizes (small, medium, large), while juice comes in one size only. Lan orders one drink. How many choices does she have, counting each flavour and size separately?
 
 ::hint
-**What you need:** the addition rule for options, the multiplication rule for stages.
+Which choices are alternatives, and which ones happen in sequence? That tells you when to add or multiply.
 
-**Steps:**
+**Work it through**
 1. Ordering bubble tea has two stages: choose the kind, choose the size.
 2. Ordering juice only needs the kind.
 3. Add the two options.
 
 ::solution
-Lan orders a drink by one of two options.
+Lan can order either bubble tea or juice.
 
 Option 1: bubble tea. The kind can be chosen in $6$ ways, then the size in $3$ ways. By the multiplication rule there are $6\cdot3=18$ ways.
 
 Option 2: juice. The kind can be chosen in $4$ ways.
 
-The two options have nothing in common, so by the addition rule the number of ways is $18+4=22$.
+No drink appears on both lists, so the addition rule gives $18+4=22$.
 
 So Lan can order a drink in $22$ ways.
 
@@ -423,9 +436,9 @@ So Lan can order a drink in $22$ ways.
 Using the digits $1, 2, 3, 4, 5, 6, 7$, how many odd three-digit numbers with all digits different can be formed?
 
 ::hint
-**What you need:** the multiplication rule; fill the place with a condition first.
+Start by filling the position with the strictest condition, then use the multiplication rule for the rest.
 
-**Steps:**
+**Work it through**
 1. Write the number as $\overline{abc}$; it is odd when $c\in\{1, 3, 5, 7\}$.
 2. Choose $c$ first, then arrange $a$, $b$ from the remaining digits.
 
@@ -436,7 +449,7 @@ The number is odd when $c\in\{1, 3, 5, 7\}$, so $c$ has $4$ choices.
 
 The digits $a, b$ are chosen and ordered from the $6$ remaining digits in $P(6, 2)=6\cdot5=30$ ways.
 
-By the multiplication rule, the number of such numbers is $4\cdot30=120$.
+By the multiplication rule, the count is $4\cdot30=120$.
 
 So $120$ odd three-digit numbers with different digits can be formed.
 
@@ -447,9 +460,9 @@ So $120$ odd three-digit numbers with different digits can be formed.
 Expand $(x+3)^4$.
 
 ::hint
-**What you need:** $(a+b)^4=a^4+4a^3b+6a^2b^2+4ab^3+b^4$.
+Try expanding the expression using the binomial pattern $(a+b)^4=a^4+4a^3b+6a^2b^2+4ab^3+b^4$.
 
-**Steps:**
+**Work it through**
 1. Put $a=x$, $b=3$.
 2. Work out the powers of $3$ and multiply by the coefficients.
 
@@ -467,12 +480,12 @@ Ha's phone is unlocked with a PIN of $4$ digits, each digit from $0$ to $9$ (dig
 
 a) How many such PINs are there?
 
-b) How many PINs have at least two equal digits?
+b) How many PINs contain at least two identical digits?
 
 ::hint
-**What you need:** the multiplication rule; the number of strings of $4$ different digits is $P(10, 4)$; the complement.
+Count the PINs with four different digits using $P(10, 4)$. What’s left when you subtract that count from the total?
 
-**Steps:**
+**Work it through**
 1. Part a): each place has $10$ choices.
 2. Part b): the complement of "at least two equal digits" is "all four digits different".
 
@@ -488,15 +501,15 @@ So there are $10\,000$ PINs, and $4\,960$ of them have at least two equal digits
 **Answer.** a) $10\,000$; b) $4\,960$.
 :::
 
-### Applying
+### Putting the ideas to work
 
 :::exercise
 Using the digits $0, 1, 2, 3, 4, 5, 6, 7$, how many four-digit numbers with all digits different and divisible by $5$ can be formed?
 
 ::hint
-**What you need:** a number is divisible by $5$ when its last digit is $0$ or $5$; the first digit is not $0$.
+Remember a multiple of $5$ must end in $0$ or $5$, and its leading digit cannot be $0$.
 
-**Steps:**
+**Work it through**
 1. Write the number as $\overline{abcd}$ and look at the cases $d=0$ and $d=5$.
 2. In the case $d=5$, remember $a\neq0$.
 3. Add the two cases.
@@ -508,7 +521,7 @@ Case $d=0$: the digits $a, b, c$ are chosen and ordered from the $7$ remaining d
 
 Case $d=5$: $a$ is neither $0$ nor $5$, so it has $6$ choices; $b, c$ are chosen and ordered from the $6$ remaining digits in $P(6, 2)=30$ ways. That gives $6\cdot30=180$ numbers.
 
-By the addition rule, the number of such numbers is $210+180=390$.
+By the addition rule, the count is $210+180=390$.
 
 So $390$ numbers satisfy the conditions.
 
@@ -523,9 +536,9 @@ a) the five boys sit together;
 b) no two girls sit next to each other?
 
 ::hint
-**What you need:** the "block" method and the "gap" method.
+Treat items that must stay together as a block. To keep items apart, use the gaps between the others.
 
-**Steps:**
+**Work it through**
 1. Part a): treat the $5$ boys as one block; arrange the block with the $3$ girls, then arrange inside the block.
 2. Part b): seat the $5$ boys first, count the gaps, then put the $3$ girls into $3$ different gaps.
 
@@ -549,9 +562,9 @@ So there are $2\,880$ seatings in a) and $14\,400$ seatings in b).
 A performing-arts team has $6$ boys and $4$ girls. $5$ of them are to be chosen for a performance. In how many ways can they be chosen so that there are at least $2$ girls?
 
 ::hint
-**What you need:** the complement: (ways that work) $=$ (all ways) $-$ (ways that do not work).
+Try counting the complement instead, taking the unwanted cases away from the total number of possibilities.
 
-**Steps:**
+**Work it through**
 1. Count the ways to choose any $5$ of the $10$ students.
 2. The choices that do not work have no girls or exactly $1$ girl.
 3. Subtract.
@@ -580,9 +593,9 @@ a) How many segments join a point on $d_1$ to a point on $d_2$?
 b) How many triangles have their three vertices among the $10$ marked points?
 
 ::hint
-**What you need:** three points on the same line do not form a triangle.
+Look for sets of three collinear points. Why must you leave them out of the count?
 
-**Steps:**
+**Work it through**
 1. Part a): choose one point on each line and use the multiplication rule.
 2. Part b): a triangle must have $2$ vertices on one line and $1$ on the other; look at the two cases.
 
@@ -608,9 +621,9 @@ a) Find the coefficient of $x^2$ in the expansion of $(2x-3)^5$.
 b) Find the term independent of $x$ in the expansion of $\left(x^2-\dfrac{2}{x^3}\right)^5$ (for $x\neq0$).
 
 ::hint
-**What you need:** the general term of $(a+b)^n$ is $\binom{n}{k}a^{n-k}b^k$.
+Write down the general term $\binom{n}{k}a^{n-k}b^k$ first, then pick $k$ to match the power you need.
 
-**Steps:**
+**Work it through**
 1. Write the general term and simplify the part containing $x$.
 2. Set the power of $x$ equal to $2$ (part a) or to $0$ (part b) and find $k$.
 3. Substitute $k$ and work out the coefficient, taking care with the sign.
@@ -632,15 +645,15 @@ So the coefficient of $x^2$ in a) is $-1\,080$ and the term independent of $x$ i
 **Answer.** a) $-1\,080$; b) $40$.
 :::
 
-### Challenge
+### Challenge questions
 
 :::exercise
 Using the digits $0, 1, 2, 3, 4, 5$, how many five-digit numbers with all digits different and divisible by $3$ can be formed?
 
 ::hint
-**What you need:** a number is divisible by $3$ if and only if the sum of its digits is divisible by $3$.
+Check which sets of digits have a sum divisible by $3$, since only those form multiples of $3$.
 
-**Steps:**
+**Work it through**
 1. A five-digit number with different digits uses $5$ of the $6$ digits, that is, leaves out exactly one digit.
 2. The six digits add up to $15$; find which digit can be left out so that the remaining sum is divisible by $3$.
 3. For each set of five digits, count the orders with a first digit other than $0$.
@@ -662,12 +675,12 @@ So $216$ numbers satisfy the conditions.
 :::
 
 :::exercise
-Consider a convex polygon with $12$ vertices. How many triangles have their three vertices among the vertices of the polygon and none of their sides a side of the polygon?
+Choose three vertices of a convex polygon with $12$ vertices. How many different triangles can you form if no side of the triangle may be a side of the polygon?
 
 ::hint
-**What you need:** the complement; combinations $\binom{n}{3}$.
+Start with every choice of three vertices. How many triangles share exactly one side of the polygon, and how many share two?
 
-**Steps:**
+**Work it through**
 1. Count all the triangles, then subtract those with a side that is a side of the polygon.
 2. Exactly $2$ such sides: three consecutive vertices.
 3. Exactly $1$ such side: choose that side, then a third vertex not next to either end of it.
@@ -689,6 +702,14 @@ So $112$ triangles satisfy the conditions.
 **Answer.** $112$ triangles.
 :::
 
-## A last word
+## Check your understanding
 
-Back to the question we started with: how many ways? Almost every problem in this chapter is solved by three small questions: is the task made of options or of stages; do we take all the objects or only some; does the order matter. Add two habits: fill the places with conditions first, and think of the complement whenever you see "at least". When something still feels shaky, go back to the lessons [Counting rules](lesson:counting-rules), [Permutations, arrangements and combinations](lesson:permutations-combinations) and [The binomial theorem](lesson:binomial-theorem). Then make up a few small problems of your own, such as the number of matches in your class football tournament, and test the formulas with small numbers: after a few tries you will count faster and with much more confidence.
+Before counting, ask whether the order matters and whether you need all the objects or just some of them. For an ‘at least’ question, it may be quicker to count the cases you want to exclude.
+
+Count the same group twice, first as a team and then with a captain. Which extra choice changes the answer?
+
+**Related lessons**
+
+- [Counting rules](lesson:counting-rules)
+- [Permutations, arrangements and combinations](lesson:permutations-combinations)
+- [The binomial theorem](lesson:binomial-theorem)

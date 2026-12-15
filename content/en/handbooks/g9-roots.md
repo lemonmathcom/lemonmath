@@ -3,20 +3,16 @@ title: "Square Roots, Cube Roots and Simplifying Radical Expressions"
 slug: "square-roots-cube-roots-and-simplifying-radical-expressions"
 grade: 9
 chapter: "g9-roots"
-description: "A self-study guide to square roots, cube roots, domains and radical expressions, with worked examples and practice problems ranging from foundational to advanced."
+description: "Work backwards from squares and cubes, simplify surds and check which values make an expression defined. Includes 4 worked examples and 10 practice questions with hints and solutions."
 ---
 
-## 1. Introduction
+## 1. Getting started
 
-If you know the area of a square, how can you find its side length? If you know the volume of a cube, what operation should you use to calculate its edge length?
+A square tile covers 81 square centimetres. How long is one side? A cube holds 125 cubic centimetres. How long is one edge? Square roots and cube roots let you work backwards from an area or a volume to a length.
 
-These two questions introduce square roots and cube roots. They are important topics in Grade 9 mathematics under Vietnam's 2018 General Education Curriculum and provide a foundation for studying equations, geometry and more complicated algebraic expressions.
+**Try this.** Evaluate $\sqrt{x^2}$ first for $x=-4$ and then for $x=4$. Why do you get the same result? This is where the absolute value in $\sqrt{x^2}=|x|$ matters.
 
-In this guide, you will learn how to calculate roots, determine domains, simplify expressions and apply appropriate algebraic transformations to solve problems.
-
-The most important thing is not memorising as many formulas as possible, but understanding when each formula can be used.
-
-## 2. Essential knowledge
+## 2. Key ideas
 
 ### 2.1. Square roots
 
@@ -97,20 +93,18 @@ Make sure that every denominator, as well as any factor used to multiply both th
 
 ### Type 1. Evaluating square roots and cube roots
 
-**How to recognise it:** The problem contains perfect squares, perfect cubes or powers inside radical signs.
+**What to look for.** The problem contains perfect squares, perfect cubes or powers inside radical signs.
 
-**Steps:**
+**Work it through**
 
 1. Identify the type of root.
 2. Express the number inside the radical as a suitable square or cube.
 3. Pay attention to the sign of the result.
 4. Complete the remaining calculations.
 
-:::example Evaluating an expression
+:::example Evaluating a mixture of square and cube roots
 
 Evaluate $A=\sqrt{81}-2\sqrt{\dfrac14}+\sqrt[3]{-125}+\sqrt{(-6)^2}$.
-
-We have:
 
 $\sqrt{81}=9$.
 
@@ -120,7 +114,7 @@ $\sqrt[3]{-125}=-5$.
 
 $\sqrt{(-6)^2}=|-6|=6$.
 
-Substituting these values into the expression gives:
+Substituting these values into the expression, we obtain:
 
 $A=9-2\cdot\dfrac12-5+6=9$.
 
@@ -132,16 +126,16 @@ Check: $9^2=81$, $(\dfrac12)^2=\dfrac14$ and $(-5)^3=-125$. The root values used
 
 ### Type 2. Simplifying sums and differences of radicals
 
-**How to recognise it:** The numbers inside the radicals are different but may contain the same non-square factor.
+**What to look for.** The numbers inside the radicals are different but may contain the same non-square factor.
 
-**Steps:**
+**Work it through**
 
 1. Factor each number inside a radical.
 2. Extract the largest perfect-square factor whenever possible.
 3. Group radicals with the same expression inside the radical sign.
 4. Add or subtract their coefficients.
 
-:::example Extracting factors from radicals
+:::example Taking square factors out of a root
 
 Simplify $B=2\sqrt{45}-\sqrt{80}+\sqrt{20}$.
 
@@ -153,40 +147,34 @@ $80=16\cdot5$.
 
 $20=4\cdot5$.
 
-Therefore:
-
 $B=2\cdot3\sqrt5-4\sqrt5+2\sqrt5$.
 
 $B=(6-4+2)\sqrt5=4\sqrt5$.
 
 Hence, $B=4\sqrt5$.
 
-Rewriting the radicals in the same form reduces the calculation to ordinary addition and subtraction of coefficients.
+Once all the surds have the same square root, you can collect like terms.
 
 :::
 
 ### Type 3. Rationalising denominators
 
-**How to recognise it:** The denominator of a fraction contains a radical or a sum or difference involving radicals.
+**What to look for.** The denominator of a fraction contains a radical or a sum or difference involving radicals.
 
-**Steps:**
+**Work it through**
 
 1. Check that the denominator is non-zero.
 2. Choose an appropriate radical or conjugate.
 3. Multiply both the numerator and denominator by the same non-zero expression.
 4. Apply an algebraic identity and simplify.
 
-:::example Using conjugates
+:::example Using a conjugate to rationalise a denominator
 
 Evaluate $C=\dfrac{3}{\sqrt7-2}-\dfrac{3}{\sqrt7+2}$.
 
 Both denominators are non-zero because $\sqrt7>2$.
 
-We have:
-
 $(\sqrt7-2)(\sqrt7+2)=7-4=3$.
-
-Therefore:
 
 $\dfrac{3}{\sqrt7-2}=\sqrt7+2$.
 
@@ -204,9 +192,9 @@ As a check, combining the original fractions over a common denominator gives a n
 
 ### Type 4. Simplifying radical expressions containing variables
 
-**How to recognise it:** A variable appears inside a radical, often together with fractions or algebraic identities.
+**What to look for.** A variable appears inside a radical, often together with fractions or algebraic identities.
 
-**Steps:**
+**Work it through**
 
 1. Determine the domain of the original expression.
 2. Identify useful algebraic identities.
@@ -214,7 +202,7 @@ As a check, combining the original fractions over a common denominator gives a n
 4. Simplify while retaining the original domain.
 5. Substitute a suitable value to check your result.
 
-:::example Simplifying an expression with domain restrictions
+:::example Keeping track of restrictions as you simplify
 
 Given $P=\dfrac{x-9}{\sqrt{x}-3}-\sqrt{x}$, determine its domain and simplify it.
 
@@ -223,8 +211,6 @@ The domain restrictions are $x\geq0$ and $x\ne9$.
 Under these conditions:
 
 $x-9=(\sqrt{x}-3)(\sqrt{x}+3)$.
-
-Therefore:
 
 $P=\sqrt{x}+3-\sqrt{x}=3$.
 
@@ -276,12 +262,13 @@ To avoid this mistake, write down the domain before performing any transformatio
 
 Try solving each problem independently before reading the hint. Once you have an answer, check it using a definition, substitution or an alternative calculation.
 
-### Level 1. Recognition
+### Level 1. Spot the pattern
 
 :::exercise
 Evaluate $\sqrt{49}$, $\sqrt{(-11)^2}$, $\sqrt[3]{-216}$ and $\sqrt[3]{\dfrac{64}{125}}$.
 ::hint
-Identify familiar squares and cubes.
+Look for familiar square and cube numbers inside each root so you can simplify them without a calculator.
+
 ::solution
 Since $7^2=49$ and $7>0$, we have $\sqrt{49}=7$.
 
@@ -297,7 +284,8 @@ The four answers are $7$, $11$, $-6$ and $\dfrac45$, respectively.
 :::exercise
 Determine the domains of $\sqrt{2x-6}$, $\dfrac1{\sqrt{x+4}}$ and $\sqrt[3]{x-2}$.
 ::hint
-Distinguish between a square root outside a denominator, a square root in a denominator and a cube root.
+What has to be non-negative? What must also be non-zero? Think about whether either condition applies to the cube root.
+
 ::solution
 The first expression is defined when $2x-6\geq0$, which gives $x\geq3$.
 
@@ -308,16 +296,15 @@ The third expression is defined for every $x\in\mathbb R$.
 Check the boundary values: $x=3$ makes the first square root equal to $0$, so it is included; $x=-4$ makes the second denominator equal to $0$, so it is excluded.
 :::
 
-### Level 2. Understanding
+### Level 2. Explain your reasoning
 
 :::exercise
 Simplify $M=\sqrt{75}+2\sqrt{12}-\sqrt{108}$.
 ::hint
-Rewrite each radical as a multiple of $\sqrt3$.
+Pull out square factors so every surd becomes a multiple of $\sqrt3$, then collect the like terms.
+
 ::solution
 We have $\sqrt{75}=5\sqrt3$, $\sqrt{12}=2\sqrt3$ and $\sqrt{108}=6\sqrt3$.
-
-Therefore:
 
 $M=(5+4-6)\sqrt3=3\sqrt3$.
 
@@ -327,7 +314,8 @@ Answer: $3\sqrt3$.
 :::exercise
 Rationalise the denominators of $\dfrac5{\sqrt6+1}$ and $\dfrac{\sqrt3}{\sqrt{15}}$.
 ::hint
-Use the conjugate for the first fraction.
+Multiply the numerator and denominator of the first fraction by the conjugate of its denominator.
+
 ::solution
 For the first fraction:
 
@@ -345,25 +333,25 @@ Both results are correct.
 :::exercise
 Simplify $N=\sqrt{(x-2)^2}+\sqrt{(x+1)^2}$ when $-1\leq x\leq2$.
 ::hint
-Rewrite each radical as an absolute value and examine its sign.
+Use $\sqrt{u^2}=|u|$. Check the sign of the expression inside each absolute value over the given interval.
+
 ::solution
 We have $N=|x-2|+|x+1|$.
 
 Under the given conditions, $x-2\leq0$ and $x+1\geq0$.
-
-Therefore:
 
 $N=2-x+x+1=3$.
 
 Hence, $N=3$ throughout the given interval.
 :::
 
-### Level 3. Application
+### Level 3. Apply the method
 
 :::exercise
 Given $Q=\dfrac1{\sqrt{x}+1}+\dfrac{\sqrt{x}}{x-1}$, determine its domain and find the value of $x$ for which $Q=0$.
 ::hint
-Use $x-1=(\sqrt{x}-1)(\sqrt{x}+1)$.
+Factorise the numerator or denominator using the difference of two squares $x-1=(\sqrt{x}-1)(\sqrt{x}+1)$ before cancelling.
+
 ::solution
 The domain restrictions are $x\geq0,\ x\ne1$.
 
@@ -387,7 +375,8 @@ Therefore, $x=\dfrac14$.
 :::exercise
 Solve the equation $\sqrt{x+6}=x$.
 ::hint
-The left-hand side is non-negative. Consider the sign of the right-hand side before squaring.
+Notice that the left-hand side is never negative, so require the right-hand side to be non-negative before squaring.
+
 ::solution
 For the equation to have a solution, we need $x\geq0$. This also ensures that $x+6\geq0$.
 
@@ -411,7 +400,8 @@ Hence, the equation has the unique solution $x=3$.
 :::exercise
 A square plot of land has an area of $98\,\mathrm{m}^2$. Find its side length, perimeter and diagonal length in exact form.
 ::hint
-Use the area formula for a square and the Pythagorean theorem.
+Find the side length from the square's area first, then apply Pythagoras' theorem to get the diagonal.
+
 ::solution
 Let the side length be $a$ metres, where $a>0$.
 
@@ -434,12 +424,13 @@ Check: $(7\sqrt2)^2=98$ and $14^2=2\cdot98$.
 Therefore, the side length is $7\sqrt2$ metres, the perimeter is $28\sqrt2$ metres, and the diagonal length is $14$ metres.
 :::
 
-### Level 4. Advanced application
+### Level 4. Take on a challenge
 
 :::exercise
 Given $T=\dfrac{x-4}{\sqrt{x}+2}+\dfrac3{\sqrt{x}-2}$, find all values of $x$ for which $T=4$.
 ::hint
-Simplify the first fraction and then let $u=\sqrt{x}-2$.
+Factorise the numerator of the first fraction. Once you’ve simplified it, try the substitution $u=\sqrt{x}-2$.
+
 ::solution
 The domain restrictions are $x\geq0,\ x\ne4$.
 
@@ -477,15 +468,12 @@ Therefore, $x\in\{9,25\}$.
 :::exercise
 Find the minimum value of $H=\sqrt{x}+\dfrac4{\sqrt{x}}$ when $x>0$.
 ::hint
-Let $t=\sqrt{x}>0$, then rewrite $H-4$ as a fraction whose numerator is a square.
+Let $t=\sqrt{x}>0$. Expand $(t-2)^2$ and divide by $t$. How does the result compare with $H$?
+
 ::solution
 Let $t=\sqrt{x}$, where $t>0$.
 
-We have:
-
 $H-4=t+\dfrac4t-4=\dfrac{t^2-4t+4}{t}$.
-
-Therefore:
 
 $H-4=\dfrac{(t-2)^2}{t}\geq0$.
 
@@ -498,15 +486,15 @@ Check: when $x=4$, we obtain $H=2+\dfrac42=4$.
 Thus, the minimum value of $H$ is $4$, attained at $x=4$.
 :::
 
-## 6. Continue learning
+## 6. Keep learning
 
-Once you have mastered radical expressions, continue practising the following topics:
+Before simplifying a square root, check that the expression under it is non-negative. If a root appears in a denominator, what extra restriction do you need?
+
+Try these topics next.
 
 - Simple radical equations.
 - Functions and graphs.
 - Quadratic equations in one variable.
 - Geometry problems involving the Pythagorean theorem.
 
-Develop the habit of determining domains, justifying each transformation and checking your answers. These three steps will help you solve mathematics problems more accurately.
-
-Revisit [Simplifying radical expressions](lesson:simplifying-root-expressions), then take the [chapter review test](review:g9-roots). Choose a practice level below and try any missed questions again.
+Revisit [Simplifying radical expressions](lesson:simplifying-root-expressions), then try the [chapter review test](review:g9-roots). Go back to any questions you missed and try them again without the hints.

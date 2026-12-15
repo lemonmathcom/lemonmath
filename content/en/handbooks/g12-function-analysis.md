@@ -3,16 +3,14 @@ title: "Applications of Derivatives in Function Analysis"
 slug: "derivative-applications-function-analysis"
 grade: 12
 chapter: derivative-applications
-description: "A free self-study guide to Grade 12 mathematics covering monotonicity, extrema, absolute maximum and minimum values, asymptotes, curve sketching, and optimization using derivatives."
+description: "Use derivatives to find turning points, sketch curves, identify asymptotes and solve optimisation problems. Includes 4 worked examples and 10 practice questions with hints and solutions."
 ---
 
-## 1. Introduction
+## 1. Getting started
 
-A derivative is more than a tool for calculating rates of change. It is also one of the most important tools for understanding the behavior and shape of a function.
+Cut a square from each corner of a sheet of card and fold up the sides. Larger cut-outs make the box taller but shrink its base. Which size gives you the most space inside? The derivative tells you where the volume stops increasing and starts to fall.
 
-By studying derivatives, you can determine where a function increases or decreases, locate local maxima and minima, find absolute maximum and minimum values on a given domain, identify asymptotes, and sketch graphs. Derivatives are also useful in real-life situations, such as finding the dimensions of a box that give it the greatest possible volume.
-
-This guide takes you from essential concepts to practical applications. Each problem type includes recognition clues, a step-by-step method, and a fully worked example.
+**Try this.** For a continuous function on a closed interval, check the values at both endpoints as well as at every interior critical point. A sketch can help you spot a candidate you’ve missed.
 
 **Learning objectives**
 
@@ -22,10 +20,10 @@ By the end of this guide, you should be able to:
 - Find critical points and distinguish critical points from extreme values.
 - Calculate absolute maximum and minimum values on closed intervals and handle open intervals.
 - Identify vertical, horizontal, and oblique asymptotes.
-- Follow a systematic procedure to analyze and sketch function graphs.
-- Formulate and solve optimization problems using derivatives.
+- Follow a systematic procedure to analyse and sketch function graphs.
+- Formulate and solve optimisation problems using derivatives.
 
-## 2. Key Mathematical Concepts
+## 2. Key ideas
 
 ### 2.1. Monotonicity of a Function
 
@@ -42,7 +40,7 @@ To investigate monotonicity:
 4. Divide the domain into appropriate intervals.
 5. Construct a sign chart for the derivative and state the conclusions.
 
-Remember: A function cannot be analyzed for monotonicity across a point where it is undefined. Also, if the derivative is zero at a point but does not change sign, the function does not necessarily have an extremum there.
+Remember: A function cannot be analysed for monotonicity across a point where it is undefined. Also, if the derivative is zero at a point but does not change sign, the function does not necessarily have an extremum there.
 
 ### 2.2. Local Extrema
 
@@ -105,30 +103,30 @@ A standard function-analysis procedure consists of:
 6. Find intersections with the coordinate axes when they exist and are easy to determine.
 7. Use the information above to sketch the graph.
 
-A variation table summarizes the essential behavior of a function. Before sketching, check the direction of each arrow, the extreme values, and the limits at domain boundaries.
+A variation table summarises the essential behaviour of a function. Before sketching, check the direction of each arrow, the extreme values, and the limits at domain boundaries.
 
-## 3. Four Essential Problem Types
+## 3. Four worked examples
 
 ### Type 1. Investigating Monotonicity and Finding Local Extrema
 
-**How to recognize this type:** The question asks you to determine increasing or decreasing intervals, local maximum points, local minimum points, or extreme values.
+**What to look for.** The question asks you to determine increasing or decreasing intervals, local maximum points, local minimum points, or extreme values.
 
-**Step-by-step method:**
+**How to start**
 
 1. Determine the domain.
-2. Calculate and factorize $f'(x)$ whenever possible.
+2. Calculate and factorise $f'(x)$ whenever possible.
 3. Solve $f'(x)=0$.
 4. Construct a sign chart on each interval of the domain.
 5. Check whether the derivative changes sign around each critical point.
-6. Substitute the extremum's abscissa into the original function to find its extreme value.
+6. To find the height of each turning point, substitute its horizontal coordinate into the original function.
 
-:::example Monotonicity and extrema of a cubic function
+:::example Where does a cubic change direction?
 
-Consider:
+Consider the function
 
 $f(x)=x^3-3x^2-9x+1$.
 
-Determine its intervals of monotonicity and its local extrema.
+Find the intervals on which the function is increasing or decreasing, and find its local maximum and minimum values.
 
 **Solution**
 
@@ -174,9 +172,9 @@ $f(3)=27-27-27+1=-26$.
 
 ### Type 2. Finding Absolute Maximum and Minimum Values
 
-**How to recognize this type:** The question contains phrases such as greatest value, smallest value, maximum, minimum, or asks you to optimize an expression on an interval.
+**What to look for.** The question contains phrases such as greatest value, smallest value, maximum, minimum, or asks you to optimise an expression on an interval.
 
-**Step-by-step method:**
+**How to start**
 
 1. Identify the exact domain under consideration.
 2. Calculate the derivative.
@@ -184,13 +182,13 @@ $f(3)=27-27-27+1=-26$.
 4. Evaluate the function at all critical points and included endpoints.
 5. Compare the results and verify that the values are actually attained.
 
-:::example Finding absolute extrema on a closed interval
+:::example Checking critical points and endpoints
 
-Consider:
+Consider the function
 
 $f(x)=x+\dfrac{4}{x},\quad x\in[1;4]$.
 
-Find the absolute maximum and minimum values.
+Find the global maximum and minimum values of the function.
 
 **Solution**
 
@@ -224,11 +222,11 @@ The important lesson is that ignoring the endpoints may still give you the corre
 
 :::
 
-### Type 3. Finding Asymptotes and Analyzing Graphs
+### Type 3. Finding Asymptotes and Analysing Graphs
 
-**How to recognize this type:** The question asks you to find asymptotes, construct a variation table, analyze a rational function, or sketch a graph.
+**What to look for.** The question asks you to find asymptotes, construct a variation table, analyse a rational function, or sketch a graph.
 
-**Step-by-step method:**
+**How to start**
 
 1. Determine the domain, paying attention to values that make the denominator zero.
 2. Simplify or perform polynomial division when appropriate.
@@ -237,9 +235,9 @@ The important lesson is that ignoring the endpoints may still give you the corre
 5. Differentiate, construct a sign chart, and find extrema.
 6. Identify useful points for sketching the graph.
 
-:::example Analyzing a rational function
+:::example Sketching a rational function
 
-Consider:
+Consider the function
 
 $f(x)=\dfrac{x^2+1}{x-1}$.
 
@@ -254,8 +252,6 @@ $\mathcal D=\mathbb R\setminus\{1\}$.
 Using polynomial division:
 
 $f(x)=x+1+\dfrac{2}{x-1}$.
-
-Therefore:
 
 $\lim_{x\to1^-}f(x)=-\infty,\qquad \lim_{x\to1^+}f(x)=+\infty$.
 
@@ -284,8 +280,6 @@ The derivative signs are:
 - Negative on $(1;1+\sqrt2)$.
 - Positive on $(1+\sqrt2;+\infty)$.
 
-Therefore:
-
 - Local maximum at $x=1-\sqrt2$, with value $2-2\sqrt2$.
 - Local minimum at $x=1+\sqrt2$, with value $2+2\sqrt2$.
 
@@ -295,22 +289,22 @@ When sketching the graph, draw two separate branches divided by $x=1$, together 
 
 :::
 
-### Type 4. Solving Optimization Problems Using Derivatives
+### Type 4. Solving Optimisation Problems Using Derivatives
 
-**How to recognize this type:** The question asks you to find dimensions, production levels, area, volume, profit, or cost under optimal conditions.
+**What to look for.** The question asks you to find dimensions, production levels, area, volume, profit, or cost under optimal conditions.
 
-**Step-by-step method:**
+**How to start**
 
 1. Choose a variable to represent an unknown quantity.
 2. Establish the constraints and determine the variable's domain.
-3. Express the quantity to be optimized as a function of one variable.
+3. Express the quantity to be optimised as a function of one variable.
 4. Differentiate and find critical points.
 5. Examine the derivative's sign and compare with boundary values when the boundaries belong to the domain.
 6. State the result with appropriate units and interpret it in context.
 
-:::example Finding the maximum volume of a box
+:::example Which cut gives the box the greatest volume?
 
-A square piece of cardboard has side length $12$ cm. Four equal squares are cut from its corners, and the sides are folded upward to make an open-top box. Find the size of each cut-out square that maximizes the volume.
+A square piece of cardboard has side length $12$ cm. Four equal squares are cut from its corners, and the sides are folded upward to make an open-top box. Find the size of each cut-out square that maximises the volume.
 
 **Solution**
 
@@ -334,8 +328,6 @@ Differentiate:
 
 $V'(x)=(12-2x)(12-6x)$.
 
-Therefore:
-
 $V'(x)=12(6-x)(2-x)$.
 
 On the domain $(0;6)$:
@@ -343,7 +335,7 @@ On the domain $(0;6)$:
 - $V'(x)>0$ when $0<x<2$.
 - $V'(x)<0$ when $2<x<6$.
 
-Thus, the volume increases until $x=2$ and decreases afterward.
+Thus, the volume increases until $x=2$ and decreases afterwards.
 
 At $x=2$:
 
@@ -355,7 +347,7 @@ As $x$ approaches $0$ or $6$, the volume approaches $0$.
 
 :::
 
-## 4. Three Common Mistakes and How to Avoid Them
+## 4. Three common mistakes and how to avoid them
 
 :::warning Mistake 1. Assuming that a zero derivative always means an extremum
 
@@ -381,14 +373,14 @@ A zero denominator does not automatically establish a vertical asymptote. For ex
 
 :::
 
-## 5. Practice Exercises
+## 5. Practice questions
 
 Each exercise includes a hint and a detailed solution. Try solving the problem independently before reading the explanation.
 
-### Level 1. Recognition
+### Level 1. Spot the pattern
 
 :::exercise
-**Single-answer multiple choice**
+**Choose one answer**
 
 Consider $f(x)=x^2-4x+1$. On which interval is the function decreasing?
 
@@ -400,13 +392,12 @@ C. $\mathbb R$.
 
 D. $(0;4)$.
 ::hint
-Calculate $f'(x)$ and examine its sign on either side of the solution of $f'(x)=0$.
+Differentiate to find $f'(x)$, solve $f'(x)=0$, and test the sign of $f'(x)$ on each side.
+
 ::solution
-We have:
+Differentiating gives
 
 $f'(x)=2x-4=2(x-2)$.
-
-Therefore:
 
 - $f'(x)<0$ when $x<2$.
 - $f'(x)>0$ when $x>2$.
@@ -421,15 +412,14 @@ The function is decreasing on $(-\infty;2)$ and increasing on $(2;+\infty)$.
 
 Given $f(x)=x^3-3x$, find the abscissas of its two local extrema and their corresponding maximum and minimum values.
 ::hint
-Factorize $f'(x)=3(x^2-1)$ and examine its sign.
+Factorise $f'(x)=3(x^2-1)$. What happens to its sign as you pass each root?
+
 ::solution
-We have:
+Differentiating gives
 
 $f'(x)=3(x-1)(x+1)$.
 
 The derivative is positive on $(-\infty;-1)$, negative on $(-1;1)$, and positive on $(1;+\infty)$.
-
-Therefore:
 
 - At $x=-1$, the function has a local maximum with $f(-1)=2$.
 - At $x=1$, the function has a local minimum with $f(1)=-2$.
@@ -437,7 +427,7 @@ Therefore:
 **Answer:** The local maximum occurs at $x=-1$ with value $2$. The local minimum occurs at $x=1$ with value $-2$.
 :::
 
-### Level 2. Understanding
+### Level 2. Explain your reasoning
 
 :::exercise
 **True/False**
@@ -452,9 +442,10 @@ c) The absolute minimum value is $5$.
 
 d) The absolute maximum value is $5$, attained at both $x=1$ and $x=4$.
 ::hint
-Calculate the derivative and compare the three values $g(1)$, $g(2)$, and $g(4)$.
+Check the derivative first. Compare the function values at the endpoints with the value at any stationary point inside the interval.
+
 ::solution
-We have:
+Differentiating gives
 
 $g'(x)=1-\dfrac4{x^2}=\dfrac{x^2-4}{x^2}$.
 
@@ -463,8 +454,6 @@ Since the denominator is positive on $[1;4]$, the derivative is negative when $1
 Calculate:
 
 $g(1)=5,\quad g(2)=4,\quad g(4)=5$.
-
-Therefore:
 
 - a) True.
 - b) True.
@@ -475,13 +464,13 @@ Therefore:
 :::
 
 :::exercise
-**Single-answer multiple choice**
+**Choose one answer**
 
-Consider:
+Consider the function
 
 $f(x)=\dfrac{2x^2+1}{x-1}$.
 
-Which line is the oblique asymptote of its graph?
+Find the equation of the oblique asymptote to the curve.
 
 A. $y=2x+1$.
 
@@ -491,7 +480,8 @@ C. $y=2$.
 
 D. $y=x+2$.
 ::hint
-Use polynomial division to divide the numerator by the denominator.
+Divide the numerator by the denominator. Which part of the result tends to zero as the magnitude of the input grows?
+
 ::solution
 We obtain:
 
@@ -509,23 +499,22 @@ the oblique asymptote is $y=2x+2$.
 :::exercise
 **Short answer**
 
-Consider:
+Consider the function
 
 $f(x)=\dfrac{x^2-4}{x-1}$.
 
-Find the asymptotes of the graph and the intervals on which the function is increasing.
+Find the equations of the asymptotes to the curve and the intervals where the function is increasing.
 ::hint
-Use polynomial division to identify the oblique asymptote. Differentiate and remember that the domain is separated into two intervals by $x=1$.
+Use polynomial division for the oblique asymptote, then differentiate while keeping the domain split at $x=1$.
+
 ::solution
 The domain is:
 
 $\mathcal D=\mathbb R\setminus\{1\}$.
 
-We have:
+Polynomial division gives
 
 $f(x)=x+1-\dfrac3{x-1}$.
-
-Therefore:
 
 $\lim_{x\to1^-}f(x)=+\infty,\qquad \lim_{x\to1^+}f(x)=-\infty$.
 
@@ -546,10 +535,10 @@ Thus, the function is increasing on each of the intervals $(-\infty;1)$ and $(1;
 **Answer:** The asymptotes are $x=1$ and $y=x+1$. The function is increasing on the two intervals stated above. Do not combine them into one interval crossing $x=1$.
 :::
 
-### Level 3. Application
+### Level 3. Apply the method
 
 :::exercise
-**Single-answer multiple choice**
+**Choose one answer**
 
 Consider the parameter-dependent function:
 
@@ -565,9 +554,10 @@ C. $m>0$.
 
 D. Every real value of $m$.
 ::hint
-Calculate $f'_m(x)$ and determine the number of distinct roots of the derivative equation. Do not confuse a repeated root with two distinct extrema.
+Find $f'_m(x)$ and count its distinct roots, remembering that a repeated root does not give two turning points.
+
 ::solution
-We have:
+Differentiating gives
 
 $f'_m(x)=3(x^2-m)$.
 
@@ -589,7 +579,7 @@ When $m=0$, the derivative is $3x^2$ and does not change sign through $0$. When 
 :::exercise
 **True/False**
 
-Consider:
+Consider the function
 
 $f(x)=\dfrac{x^2}{x-1},\quad x\in[2;4]$.
 
@@ -603,7 +593,8 @@ c) Its absolute minimum is $4$, attained at $x=2$.
 
 d) Its absolute maximum is $4$, attained at $x=4$.
 ::hint
-Calculate the derivative, then evaluate the function at both endpoints of the interval.
+Differentiate to check for any stationary points inside the interval, then evaluate the function at both endpoints.
+
 ::solution
 Differentiate:
 
@@ -617,8 +608,6 @@ $f(2)=\dfrac4{1}=4$.
 
 $f(4)=\dfrac{16}{3}$.
 
-Therefore:
-
 - a) True.
 - b) True.
 - c) True.
@@ -628,21 +617,20 @@ Therefore:
 :::
 
 :::exercise
-**Short answer – Real-life optimization**
+**Short answer – Real-life optimisation**
 
-A person has $20$ meters of fencing to build a rectangular garden alongside a straight wall. The wall forms one side of the garden, so only the remaining three sides need fencing.
+A person has $20$ metres of fencing to build a rectangular garden alongside a straight wall. The wall forms one side of the garden, so only the remaining three sides need fencing.
 
-Find the garden dimensions that maximize its area.
+Find the garden dimensions that maximise its area.
 ::hint
-Let $x$ represent the width perpendicular to the wall. Express the remaining length using the condition that the total fencing is $20$ meters.
+Let $x$ be the width perpendicular to the wall, and express the remaining length using all $20$ metres.
+
 ::solution
-Let $x$ meters be the width and $y$ meters be the length parallel to the wall.
+Let $x$ metres be the width and $y$ metres be the length parallel to the wall.
 
 The constraint is:
 
 $2x+y=20$.
-
-Hence:
 
 $y=20-2x,\quad 0<x<10$.
 
@@ -667,16 +655,17 @@ $A_{\max}=5\cdot10=50$.
 **Answer:** The width is $5$ m, the length is $10$ m, and the maximum area is $50$ m$^2$.
 :::
 
-### Level 4. Advanced Application
+### Level 4. Take on a challenge
 
 :::exercise
-**Short answer – Geometric optimization**
+**Short answer – Geometric optimisation**
 
 A rectangle has its base on the $x$-axis, and its two upper vertices lie on the parabola $y=12-x^2$. The rectangle is symmetric about the $y$-axis and lies above the $x$-axis.
 
 Find the dimensions and the maximum area of the rectangle.
 ::hint
-Let $x$ be the abscissa of the upper-right vertex. The width is then $2x$, and the height is $12-x^2$. Determine the domain $0<x<\sqrt{12}$.
+Use the horizontal coordinate of the top right corner to express both dimensions. What range keeps them positive?
+
 ::solution
 For $x>0$, the width and height are:
 
@@ -716,13 +705,14 @@ At both domain boundaries, the area approaches $0$. Thus, no boundary value is g
 :::exercise
 **Short answer – A parameter and the signs of extreme values**
 
-Consider:
+Consider the function
 
 $f_m(x)=x^3-3x+m$.
 
 Find all values of $m$ for which the local maximum value and the local minimum value have opposite signs.
 ::hint
-First, determine the abscissas of the two extrema. Then express their corresponding values in terms of $m$ and form an inequality requiring their product to be negative.
+Find the two turning points. What sign must the product of their heights have if they lie on opposite sides of the horizontal axis?
+
 ::solution
 Differentiate:
 
@@ -742,11 +732,7 @@ The two values have opposite signs if and only if:
 
 $(m+2)(m-2)<0$.
 
-Therefore:
-
 $m^2<4$.
-
-Hence:
 
 $-2<m<2$.
 
@@ -755,10 +741,8 @@ When $m=-2$ or $m=2$, one of the extreme values is zero, so the two values do no
 **Answer:** $m\in(-2;2)$.
 :::
 
-## 6. Continue Learning
+## 6. Keep learning
 
-You have completed this guide to the applications of derivatives in function analysis.
+Changing the size of the sheet changes the possible cut-outs. Write down the new domain before you differentiate, and check that your answer makes a box with positive dimensions.
 
-Continue practicing by constructing variation tables for new functions, changing the conditions in optimization problems, and attempting the exercises again without looking at the hints.
-
-Revisit [Monotonicity and extrema](lesson:monotonicity-extrema), then take the [chapter review test](review:derivative-applications). Choose a practice level below and try any missed questions again.
+Revisit [Monotonicity and extrema](lesson:monotonicity-extrema), then try the [chapter review test](review:derivative-applications). Go back to any questions you missed and try them again without the hints.

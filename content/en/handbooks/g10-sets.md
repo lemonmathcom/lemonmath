@@ -3,7 +3,7 @@ title: Statements and sets
 slug: statements-and-sets-grade-10
 grade: 10
 chapter: statements-sets
-description: The key facts on statements and sets, 8 problem types with fully worked examples and 12 practice questions with hints and full solutions.
+description: "Test mathematical statements, write negations and use intervals and Venn diagrams to compare sets. Includes 16 worked examples and 12 practice questions with hints and solutions."
 minutes: 150
 ---
 
@@ -16,9 +16,9 @@ minutes: 150
 - Solve real-life counting problems by splitting a Venn diagram into separate regions and recording them in a table.
 :::
 
-When a teacher says "If everyone hands in their homework on time, we'll skip the revision lesson on Friday", the class starts arguing straight away: what if one person is late, has the teacher broken the promise? We say "if ... then ...", "everyone" and "at least one person" every day, but in maths these phrases have to be understood exactly, because every theorem is written with them. Sets are the language for gathering objects together and comparing them: the solution set of an inequality, the domain of a function and the sample space in probability are all sets. This chapter is short, but it is the alphabet for the rest of upper secondary maths.
+‘If everyone hands in their homework on time, we’ll skip Friday’s revision lesson.’ One pupil hands it in late. Has the teacher promised to hold the lesson? The answer depends on what ‘if’ actually means.
 
-Read the key facts first; each one comes with a short reason why it holds. Then work through the problem types one by one: read the method, try each example on scrap paper, and only then compare with the solution. Finally, tackle the practice questions. Try each one on your own, open the hint if you get stuck, and open the solution only when you have an answer of your own to compare.
+**Try this.** To test a claim about all real numbers, try zero, a negative number and a fraction. One counterexample is enough to disprove the claim. A few successes can’t prove it.
 
 ## Key facts
 
@@ -169,17 +169,17 @@ $$n(A\cup B\cup C)=n(A)+n(B)+n(C)-n(A\cap B)-n(B\cap C)-n(C\cap A)+n(A\cap B\cap
 
 Why subtract? In $n(A)+n(B)$, each element of $A\cap B$ is counted twice, so we take it away once. With three sets, the safest method is to split the Venn diagram into separate regions and fill in the numbers from the middle outwards; the formula above is simply what you get when you add those regions up.
 
-## Common problem types
+## Worked examples by topic
 
 ### Type 1. Recognising statements, deciding truth, writing negations
 
-**Method.**
+**How to start**
 1. Rule out questions, exclamations and commands; a sentence that still contains a variable is a statement with a variable.
 2. For a statement, calculate or reason to decide whether it is true or false.
 3. Form $\overline{P}$ by adding or removing "not", or by changing the relation using the table in section 2. $\overline{P}$ always has the opposite truth value to $P$.
 
-:::example Which sentences are statements?
-Which of the following sentences are statements? For each statement, say whether it is true or false.
+:::example Which sentences have a truth value?
+Which of the following sentences are mathematical statements? For each statement, state whether it is true or false.
 
 a) "$187$ is a prime number."
 
@@ -191,7 +191,7 @@ d) "$2x+3>11$."
 
 e) "The three interior angles of a triangle add up to $180^\circ$."
 
-**Solution.**
+**Solution**
 
 a) This sentence makes a claim, so it is a statement. Since $187=11\cdot17$, the number $187$ has the factor $11$, which is neither $1$ nor $187$. So statement a) is false.
 
@@ -206,8 +206,8 @@ e) This is a true statement (the angle sum theorem for triangles).
 So a), b) and e) are statements, with a) and b) false and e) true; d) is a statement with a variable; c) is not a statement.
 :::
 
-:::example Writing negations
-Write the negation of each statement below and say whether the negation is true or false.
+:::example How to negate a statement
+Write the negation of each statement. Is the new statement true or false?
 
 a) $P$: "$\dfrac{5}{7}>0.7$".
 
@@ -215,7 +215,7 @@ b) $Q$: "The equation $x^2-4x+7=0$ has a solution".
 
 c) $R$: "$\sqrt{50}<7$".
 
-**Solution.**
+**Solution**
 
 a) The negation of "$>$" is "$\le$", so $\overline{P}$: "$\dfrac{5}{7}\le 0.7$". We have $0.7=\dfrac{7}{10}$ and $\dfrac{5}{7}=\dfrac{50}{70}>\dfrac{49}{70}=\dfrac{7}{10}$. So $P$ is true, hence $\overline{P}$ is false.
 
@@ -232,20 +232,20 @@ The negation of "$\sqrt{50}<7$" is "$\sqrt{50}\ge 7$", not "$\sqrt{50}>7$". Writ
 
 ### Type 2. Implications and converses; necessary and sufficient conditions
 
-**Method.**
+**How to start**
 1. Identify $P$ (the hypothesis) and $Q$ (the conclusion) of "If $P$ then $Q$".
 2. $P\Rightarrow Q$ is false only when $P$ is true and $Q$ is false. To prove $P\Rightarrow Q$, assume $P$ and deduce $Q$; to disprove it, find a case where $P$ is true and $Q$ is false.
 3. Check the direction $Q\Rightarrow P$ (the converse) separately.
 4. Conclude: if only $P\Rightarrow Q$ holds, $P$ is sufficient and $Q$ is necessary; if both directions hold, the condition is necessary and sufficient.
 
-:::example Deciding whether an implication is true
+:::example Testing an implication
 Decide whether each statement below is true, and whether its converse is true.
 
 a) "If $2^5>30$, then $30$ is a prime number."
 
 b) "If $\sqrt{9}=-3$, then $9$ is a perfect square."
 
-**Solution.**
+**Solution**
 
 a) Let $P$: "$2^5>30$" and $Q$: "$30$ is a prime number". Since $2^5=32>30$, $P$ is true; since $30=2\cdot15$, $Q$ is false. The statement $P\Rightarrow Q$ has $P$ true and $Q$ false, so it is false.
 
@@ -258,7 +258,7 @@ The converse $Q\Rightarrow P$: "If $9$ is a perfect square, then $\sqrt{9}=-3$".
 So in a) the statement is false and its converse is true; in b) the statement is true and its converse is false.
 :::
 
-:::example Necessary and sufficient conditions with divisibility
+:::example Which divisibility conditions are necessary or sufficient?
 Let $n$ be an integer. Consider the statements:
 
 $P$: "$n$ is divisible by $12$"; $Q$: "$n$ is divisible by $2$ and by $6$"; $R$: "$n$ is divisible by $3$ and by $4$".
@@ -267,7 +267,7 @@ a) State $P\Rightarrow Q$ and its converse. Decide whether each is true.
 
 b) Prove that $P\Leftrightarrow R$ is true. State the result using the phrase "necessary and sufficient condition".
 
-**Solution.**
+**Solution**
 
 a) The statement $P\Rightarrow Q$: "If $n$ is divisible by $12$, then $n$ is divisible by $2$ and by $6$". If $n=12k$ ($k\in\mathbb{Z}$), then $n=2\cdot 6k$ and $n=6\cdot 2k$, so $n$ is divisible by $2$ and by $6$. Hence $P\Rightarrow Q$ is true.
 
@@ -288,20 +288,20 @@ From "$n$ is divisible by $2$ and by $6$" we cannot deduce "$n$ is divisible by 
 
 ### Type 3. Statements with a variable; statements with $\forall$, $\exists$
 
-**Method.**
+**How to start**
 1. For a statement with a variable $P(x)$, substitute a particular value of $x$ to get a statement and decide whether it is true.
 2. "$\forall x\in X,\ P(x)$": to prove it you need an argument that works for every $x$; to disprove it, one counter-example is enough.
 3. "$\exists x\in X,\ P(x)$": to prove it, show one $x$; to disprove it, show that no $x$ works.
 4. Negation: swap $\forall$ and $\exists$, keep the set $X$, and negate $P(x)$.
 
-:::example A statement with a variable and the two symbols
+:::example Reading ‘for all’ and ‘there exists’
 Let $P(x)$ be the statement with a variable "$x^2\ge 2x$", where $x\in\mathbb{R}$.
 
 a) Are $P(1)$ and $P(3)$ true or false?
 
 b) Decide whether $A$: "$\forall x\in\mathbb{R},\ x^2\ge 2x$" and $B$: "$\exists x\in\mathbb{R},\ x^2\ge 2x$" are true. Write the negations of $A$ and $B$.
 
-**Solution.**
+**Solution**
 
 a) $P(1)$: "$1^2\ge 2\cdot1$", that is "$1\ge 2$", is false. $P(3)$: "$3^2\ge 2\cdot3$", that is "$9\ge 6$", is true.
 
@@ -314,8 +314,8 @@ The negation of $B$ is $\overline{B}$: "$\forall x\in\mathbb{R},\ x^2<2x$". Sinc
 So $P(1)$ is false and $P(3)$ is true; $A$ is false and $B$ is true; $\overline{A}$ is true and $\overline{B}$ is false.
 :::
 
-:::example Truth and negation
-Decide whether each statement is true and write its negation.
+:::example Testing a statement and its negation
+Determine whether each statement is true or false, and write down its negation.
 
 a) $A$: "$\forall n\in\mathbb{N},\ n^2+n$ is even".
 
@@ -323,7 +323,7 @@ b) $B$: "$\exists x\in\mathbb{Q},\ x^2=5$".
 
 c) $C$: "$\exists x\in\mathbb{Z},\ 2x^2-3x-2=0$".
 
-**Solution.**
+**Solution**
 
 a) We have $n^2+n=n(n+1)$, the product of two consecutive natural numbers. One of two consecutive natural numbers is always even, so $n(n+1)$ is even for every $n\in\mathbb{N}$. Hence $A$ is true.
 
@@ -348,12 +348,12 @@ The negation of "$\forall n\in\mathbb{N},\ n^2+n$ is even" is **not** "$\forall 
 
 ### Type 4. Describing sets; subsets and equal sets
 
-**Method.**
+**How to start**
 1. To list the set $\{x\in X\mid P(x)\}$: solve the condition $P(x)$ first, then keep only the values that belong to $X$.
 2. To check $A\subset B$: go through the elements of $A$ one by one and ask whether each lies in $B$.
 3. To find all sets $X$ with $A\subset X\subset B$: $X$ must contain every element of $A$, and may contain any of the elements of $B\setminus A$.
 
-:::example Listing elements
+:::example Listing the elements of a set
 List the elements of each set below.
 
 a) $A=\{x\in\mathbb{Z}\mid -2\le x<3\}$.
@@ -364,7 +364,7 @@ c) $C=\{x\in\mathbb{N}\mid x \text{ is a factor of } 18 \text{ and } x>2\}$.
 
 d) $D=\{x\in\mathbb{Q}\mid x^2-2=0\}$.
 
-**Solution.**
+**Solution**
 
 a) The integers $x$ with $-2\le x<3$ are $-2$, $-1$, $0$, $1$, $2$ ($3$ is not included). So $A=\{-2, -1, 0, 1, 2\}$.
 
@@ -377,7 +377,7 @@ d) $x^2-2=0$ when $x=\sqrt{2}$ or $x=-\sqrt{2}$. Both are irrational, so neither
 So $A=\{-2, -1, 0, 1, 2\}$, $B=\left\{-3, \dfrac{1}{2}, 3\right\}$, $C=\{3, 6, 9, 18\}$ and $D=\varnothing$.
 :::
 
-:::example Sets between two sets
+:::example Finding all the sets between two given sets
 Let $A$ be the set of natural-number factors of $6$ and $B$ the set of natural-number factors of $12$.
 
 a) Show that $A\subset B$.
@@ -386,7 +386,7 @@ b) Find all sets $X$ such that $A\subset X\subset B$.
 
 c) How many subsets does $A$ have?
 
-**Solution.**
+**Solution**
 
 Listing the elements, we have $A=\{1, 2, 3, 6\}$ and $B=\{1, 2, 3, 4, 6, 12\}$.
 
@@ -402,15 +402,15 @@ So $A\subset B$, there are $4$ such sets $X$, and $A$ has $16$ subsets.
 
 ### Type 5. Intersection, union, difference and complement of finite sets
 
-**Method.**
+**How to start**
 1. List the elements of each set.
 2. Read each operation literally: intersection means "and", union means "or", the difference $A\setminus B$ means "in $A$ but not in $B$", and the complement $C_E A$ means "in $E$ but not in $A$".
 3. Check with $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
 
-:::example Odd numbers and multiples of 3
+:::example Comparing odd numbers and multiples of three
 Let $E=\{x\in\mathbb{N}^*\mid x\le 15\}$, $A=\{x\in E\mid x \text{ odd}\}$ and $B=\{x\in E\mid x \text{ divisible by } 3\}$. Find $A\cap B$, $A\cup B$, $A\setminus B$, $B\setminus A$, $C_E A$ and $C_E(A\cup B)$.
 
-**Solution.**
+**Solution**
 
 Listing the elements, we have $E=\{1, 2, \dots, 15\}$,
 $$A=\{1, 3, 5, 7, 9, 11, 13, 15\},\qquad B=\{3, 6, 9, 12, 15\}.$$
@@ -428,10 +428,10 @@ Check: $n(A)+n(B)-n(A\cap B)=8+5-3=10=n(A\cup B)$.
 So $A\cap B=\{3, 9, 15\}$, $A\cup B=\{1, 3, 5, 6, 7, 9, 11, 12, 13, 15\}$, $A\setminus B=\{1, 5, 7, 11, 13\}$, $B\setminus A=\{6, 12\}$, $C_E A=\{2, 4, 6, 8, 10, 12, 14\}$ and $C_E(A\cup B)=\{2, 4, 8, 10, 14\}$.
 :::
 
-:::example Recovering two sets
+:::example Reconstructing two sets
 Two sets $A$ and $B$ satisfy $A\cup B=\{1, 2, 3, 4, 5, 6, 7, 8\}$, $A\cap B=\{2, 5\}$ and $A\setminus B=\{1, 7\}$. Find $A$, $B$ and $B\setminus A$.
 
-**Solution.**
+**Solution**
 
 Every element of $A$ lies either in $A\cap B$ or in $A\setminus B$. Hence
 $$A=(A\cap B)\cup(A\setminus B)=\{1, 2, 5, 7\}.$$
@@ -448,13 +448,13 @@ So $A=\{1, 2, 5, 7\}$, $B=\{2, 3, 4, 5, 6, 8\}$ and $B\setminus A=\{3, 4, 6, 8\}
 
 ### Type 6. Intervals and operations on them
 
-**Method.**
+**How to start**
 1. If a set is given by an inequality, solve the inequality first, then write the interval.
 2. Draw the sets on one number line (on scrap paper) and mark the endpoints: a filled dot if included, an open dot if not.
 3. Read off the result: the intersection is the common part, the union is the part covered by at least one set, the difference is the part of the first set not covered by the second.
 4. Stop at **each endpoint** and ask: does this point belong to the result?
 
-:::example Writing sets as intervals
+:::example Describing sets with interval notation
 Write each set as an interval or a union of intervals.
 
 a) $A=\{x\in\mathbb{R}\mid 3-x\ge 1\}$.
@@ -463,7 +463,7 @@ b) $B=\{x\in\mathbb{R}\mid -3\le 2x+1<5\}$.
 
 c) $C=\{x\in\mathbb{R}\mid x<-1 \text{ or } x\ge 4\}$.
 
-**Solution.**
+**Solution**
 
 a) We have $3-x\ge 1\Leftrightarrow -x\ge -2\Leftrightarrow x\le 2$. So $A=(-\infty, 2]$.
 
@@ -476,10 +476,10 @@ c) The numbers $x<-1$ form $(-\infty, -1)$ and the numbers $x\ge 4$ form $[4, +\
 So $A=(-\infty, 2]$, $B=[-2, 2)$ and $C=(-\infty, -1)\cup[4, +\infty)$.
 :::
 
-:::example Operations on three sets
+:::example Combining three sets
 Let $A=(-\infty, 1]$, $B=[-2, 5)$ and $C=(3, +\infty)$. Find $A\cap B$, $A\cup B$, $B\setminus A$, $C_{\mathbb{R}}B$ and $(A\cup C)\cap B$.
 
-**Solution.**
+**Solution**
 
 We have $A=\{x\mid x\le 1\}$, $B=\{x\mid -2\le x<5\}$ and $C=\{x\mid x>3\}$.
 
@@ -502,7 +502,7 @@ $B=[-2, 5)$ includes $-2$ but not $5$, so its complement does **not** include $-
 
 ### Type 7. Parameter problems with intervals
 
-**Method.**
+**How to start**
 1. Write the sets in terms of $m$; if needed, add a condition so that each set makes sense.
 2. Turn the requirement into inequalities in $m$ by comparing endpoints:
    - $[a, b]\subset(c, d)\Leftrightarrow c<a$ and $b<d$;
@@ -510,14 +510,14 @@ $B=[-2, 5)$ includes $-2$ but not $5$, so its complement does **not** include $-
 3. Treat the case of equal endpoints separately: substitute the boundary value and check.
 4. For a "non-empty" requirement, you can find the $m$ for which the intersection is empty and take the rest.
 
-:::example A closed interval inside an open one
+:::example Fitting a closed interval inside an open one
 Let $A=[m, m+2]$ and $B=(1, 6)$. Find all values of the parameter $m$ such that:
 
 a) $A\subset B$;
 
 b) $A\cap B=\varnothing$.
 
-**Solution.**
+**Solution**
 
 Since $m<m+2$ for every $m$, $A$ is always a closed interval.
 
@@ -533,14 +533,14 @@ $A$ to the right: $m\ge 6$. When $m=6$, $A=[6, 8]$ and the point $6$ is not in $
 So a) $1<m<4$; b) $m\le -1$ or $m\ge 6$.
 :::
 
-:::example When is the union all of $\mathbb{R}$?
+:::example When does the union cover the real line?
 Let $A=(-\infty, m)$ and $B=[2m-3, +\infty)$. Find all values of $m$ such that:
 
 a) $A\cup B=\mathbb{R}$;
 
 b) $A\cap B\neq\varnothing$.
 
-**Solution.**
+**Solution**
 
 a) $A$ contains the numbers less than $m$, and $B$ the numbers from $2m-3$ upwards. Together they cover the whole number line when $B$ starts no later than $A$ ends, that is $2m-3\le m$, or $m\le 3$.
 
@@ -557,16 +557,16 @@ Parts a) and b) above differ in exactly one value, $m=3$. Whether an inequality 
 
 ### Type 8. Real-life counting problems with Venn diagrams
 
-**Method.**
+**How to start**
 1. Name the sets (for example $A$: the people who speak English) and write the given numbers using $n(\cdot)$.
 2. Split everyone into separate groups, one for each region of the Venn diagram ("only in $A$", "in both $A$ and $B$", ..., "in none of the sets").
 3. Fill in the groups starting from the middle (the group in the most sets) and working outwards; record them in a table.
 4. Check: the groups must add up to the total.
 
-:::example A tour group and languages
+:::example Counting languages spoken by a tour group
 A tour group has $40$ people. Of these, $26$ speak English, $15$ speak Chinese and $6$ speak neither language. How many speak both languages? How many speak only English?
 
-**Solution.**
+**Solution**
 
 Let $A$ be the set of people who speak English and $C$ the set of people who speak Chinese. We have $n(A)=26$ and $n(C)=15$.
 
@@ -591,14 +591,14 @@ Check: $19+7+8+6=40$, the size of the group.
 So $7$ people speak both languages and $19$ speak only English.
 :::
 
-:::example Three sports
+:::example Who plays more than one sport?
 A class has $50$ students. A survey shows that $24$ play football, $19$ play badminton and $15$ swim; $8$ play both football and badminton, $7$ play football and also swim, $5$ play badminton and also swim; $3$ do all three sports.
 
 a) How many students do none of the three sports?
 
 b) How many students do exactly one sport?
 
-**Solution.**
+**Solution**
 
 Let $F$, $B$, $S$ be the sets of students who play football, play badminton and swim respectively. We have $n(F)=24$, $n(B)=19$, $n(S)=15$, $n(F\cap B)=8$, $n(F\cap S)=7$, $n(B\cap S)=5$ and $n(F\cap B\cap S)=3$.
 
@@ -637,7 +637,7 @@ The $8$ students who play both football and badminton already include the $3$ wh
 
 ## Practice
 
-### Basic
+### Getting started
 
 :::exercise
 Decide whether each statement is true and write its negation.
@@ -649,9 +649,9 @@ b) $Q$: "$\sqrt{16}+\sqrt{9}=\sqrt{25}$".
 c) $R$: "$\dfrac{3}{8}<0.4$".
 
 ::hint
-**What you need:** $\overline{P}$ has the opposite truth value to $P$; the negation of "$=$" is "$\neq$" and the negation of "$<$" is "$\ge$".
+Negate each comparison before you decide whether it’s true. For instance, the opposite of ‘less than’ includes equality.
 
-**Steps:**
+**Work it through**
 1. Try dividing $143$ by small primes.
 2. Work out each square root separately in part b).
 3. Write $\dfrac{3}{8}$ as a decimal to compare.
@@ -682,9 +682,9 @@ b) List the elements of $B=\{x\in\mathbb{R}\mid x^3-4x=0\}$.
 c) Describe the set $C=\{1, 3, 5, 7, 9\}$ by a defining property of its elements.
 
 ::hint
-**What you need:** the two ways of describing a set: listing and giving a defining property.
+Write the set either by listing every element inside curly brackets or by stating its defining rule.
 
-**Steps:**
+**Work it through**
 1. In part a), remember that $0\in\mathbb{N}$ and $0$ is divisible by $4$.
 2. In part b), take out the common factor $x$, then use a standard identity.
 3. In part c), find what $1$, $3$, $5$, $7$, $9$ have in common.
@@ -707,9 +707,9 @@ So $A=\{0, 4, 8, 12, 16\}$, $B=\{-2, 0, 2\}$ and $C=\{x\in\mathbb{N}\mid x \text
 Let $A=\{x\in\mathbb{N}\mid x\le 6\}$ and $B=\{x\in\mathbb{Z}\mid x^2\le 9\}$. Find $A\cap B$, $A\cup B$, $A\setminus B$ and $B\setminus A$.
 
 ::hint
-**What you need:** the definitions of intersection, union and difference.
+Check carefully which elements belong to both sets, to either set, or to the first set alone.
 
-**Steps:**
+**Work it through**
 1. List $A$ (remember $0$).
 2. For $B$, find the integers whose square is at most $9$.
 3. Read off each operation.
@@ -736,9 +736,9 @@ So $A\cap B=\{0, 1, 2, 3\}$, $A\cup B=\{-3, -2, \dots, 6\}$, $A\setminus B=\{4, 
 Let $A=[-4, 2)$ and $B=(-1, +\infty)$. Find $A\cap B$, $A\cup B$, $A\setminus B$, $B\setminus A$ and $C_{\mathbb{R}}A$.
 
 ::hint
-**What you need:** how to read intersection, union, difference and complement on the number line; the complement switches the brackets.
+Draw the intervals on a number line. At each endpoint, ask whether the original set or its complement contains it.
 
-**Steps:**
+**Work it through**
 1. Write $A$ and $B$ as inequalities: $-4\le x<2$ and $x>-1$.
 2. For each operation, write the condition on $x$, then turn it into interval notation.
 3. Check the points $-4$, $-1$ and $2$ separately.
@@ -761,10 +761,10 @@ So $A\cap B=(-1, 2)$, $A\cup B=[-4, +\infty)$, $A\setminus B=[-4, -1]$, $B\setmi
 **Answer.** $(-1, 2)$; $[-4, +\infty)$; $[-4, -1]$; $[2, +\infty)$; $(-\infty, -4)\cup[2, +\infty)$.
 :::
 
-### Applying
+### Putting the ideas to work
 
 :::exercise
-Fill each gap with "necessary", "sufficient" or "necessary and sufficient". Explain your answer.
+Complete each statement using "necessary", "sufficient" or "necessary and sufficient", giving a reason for your answer.
 
 a) For $n\in\mathbb{N}$: "The sum of the digits of $n$ is divisible by $9$" is a ... condition for "$n$ is divisible by $9$".
 
@@ -773,9 +773,9 @@ b) For $x\in\mathbb{R}$: "$x^2=x$" is a ... condition for "$x=1$".
 c) For $a, b\in\mathbb{R}$: "$ab>0$" is a ... condition for "$a>0$ and $b>0$".
 
 ::hint
-**What you need:** if $P\Rightarrow Q$ is true, then $P$ is a sufficient condition for $Q$ and $Q$ is a necessary condition for $P$.
+Check whether $P\Rightarrow Q$ holds: if so, $P$ is sufficient for $Q$, while $Q$ is necessary for $P$.
 
-**Steps:**
+**Work it through**
 1. For each part, write the two implications, one in each direction.
 2. Give a reason for each direction that holds and a counter-example for each one that fails.
 3. Compare with the definitions to fill the gap.
@@ -802,9 +802,9 @@ b) $B$: "$\forall n\in\mathbb{N},\ n^2+3n+2$ is divisible by $2$".
 c) $C$: "$\forall x\in\mathbb{R},\ x^2>x$".
 
 ::hint
-**What you need:** the negation of "$\forall x\in X,\ P(x)$" is "$\exists x\in X,\ \overline{P(x)}$" and vice versa; one counter-example is enough to disprove a "for all" statement.
+Swap $\forall$ and $\exists$ and negate the condition that follows. One counterexample disproves a universal claim.
 
-**Steps:**
+**Work it through**
 1. Part a): move everything to one side and spot an identity.
 2. Part b): factorise $n^2+3n+2$ as a product of two consecutive numbers.
 3. Part c): try $x=0$.
@@ -839,9 +839,9 @@ c) The set $A\cap\mathbb{Z}$ has exactly $5$ elements.
 d) $B\setminus A=\varnothing$.
 
 ::hint
-**What you need:** $A\subset B$ when every element of $A$ is in $B$; the interval $(-2, 3]$ does not contain $-2$ but does contain $3$.
+List the integers in $B$ first. Is every one of them in $A$? Pay close attention to the left endpoint.
 
-**Steps:**
+**Work it through**
 1. List $B$.
 2. Check whether each element of $B$ belongs to $A$.
 3. List the integers in $A$.
@@ -866,9 +866,9 @@ So a) is false, b) is true, c) is true and d) is false.
 Let $A=[m, m+5]$ and $B=[-1, 3]$. Find all values of the parameter $m$ such that $B\subset A$.
 
 ::hint
-**What you need:** $[c, d]\subset[a, b]\Leftrightarrow a\le c$ and $d\le b$ (both intervals include their endpoints).
+Since both intervals include their endpoints, $[c, d]\subset[a, b]$ holds precisely when $a\le c$ and $d\le b$.
 
-**Steps:**
+**Work it through**
 1. Write the condition that the left endpoint of $A$ is at most $-1$.
 2. Write the condition that the right endpoint of $A$ is at least $3$.
 3. Solve the pair of inequalities in $m$.
@@ -896,9 +896,9 @@ b) How many customers bought neither item?
 c) How many customers bought only a bánh mì?
 
 ::hint
-**What you need:** $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
+Avoid counting the overlap twice by applying the inclusion-exclusion formula $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
 
-**Steps:**
+**Work it through**
 1. Name the two sets of customers and write down the given numbers.
 2. Use the counting formula for part a).
 3. Subtract the answer to part a) from the total; make a table of the separate groups.
@@ -932,9 +932,9 @@ So $95$ customers bought at least one item, $25$ bought neither, and $40$ bought
 Let $A=[m, m+3]$ and $B=(-1, 4)$. Find all values of the parameter $m$ such that $A\cap B\neq\varnothing$.
 
 ::hint
-**What you need:** $A\cap B\neq\varnothing$ is the negation of $A\cap B=\varnothing$.
+It may be easier to find when the intervals are disjoint. Which parameter values does that rule out?
 
-**Steps:**
+**Work it through**
 1. Find the $m$ for which $A\cap B=\varnothing$: $A$ lies entirely to the left or entirely to the right of $B$.
 2. Note that $B$ does not include its endpoints $-1$ and $4$.
 3. Take the remaining part of the number line.
@@ -954,15 +954,15 @@ So $-4<m<4$.
 **Answer.** $-4<m<4$.
 :::
 
-### Challenge
+### Challenge questions
 
 :::exercise
 Let $A=[m-1, m+1]$ and $B=(-\infty, -2)\cup[3, +\infty)$. Find all values of the parameter $m$ such that $A\cap B=\varnothing$.
 
 ::hint
-**What you need:** $A\cap B=\varnothing\Leftrightarrow A\subset C_{\mathbb{R}}B$; the complement switches the brackets.
+If the sets are disjoint, every element of $A$ lies outside $B$. Check both endpoints carefully.
 
-**Steps:**
+**Work it through**
 1. Find $C_{\mathbb{R}}B$.
 2. Write the condition for the closed interval $A$ to lie inside $C_{\mathbb{R}}B$, paying attention to which endpoints are included.
 3. Solve the inequalities in $m$ and check the boundary values.
@@ -991,9 +991,9 @@ a) How many students like all three subjects?
 b) How many like exactly two subjects? How many like exactly one subject?
 
 ::hint
-**What you need:** $n(A\cup B\cup C)=n(A)+n(B)+n(C)-n(A\cap B)-n(B\cap C)-n(C\cap A)+n(A\cap B\cap C)$.
+First find how many pupils like at least one subject. Use that total to work out the central overlap in a Venn diagram.
 
-**Steps:**
+**Work it through**
 1. Find the number who like at least one subject from the number who like none.
 2. Substitute into the counting formula for three sets to find the number who like all three.
 3. Fill in the separate groups from the middle outwards and make a table.
@@ -1031,6 +1031,13 @@ So $3$ students like all three subjects, $9$ like exactly two and $21$ like exac
 **Answer.** a) $3$; b) $9$ like exactly two subjects, $21$ like exactly one.
 :::
 
-## A last word
+## Check your understanding
 
-If you take only two things away from this chapter, let them be these: a "for all" statement falls to a single counter-example, and when you work with intervals, every endpoint deserves a moment's pause to ask "included or not?". Most mistakes in this chapter come from those two places, not from the arithmetic. If something still feels shaky, go back to the lessons [Statements](lesson:statements) and [Sets and set operations](lesson:sets-and-set-operations) and reread the explanations. Then come back and redo a few of the practice questions above without looking at the solutions. Working slowly and carefully now will make later chapters, such as inequalities and probability, much lighter.
+One counterexample settles a false universal claim. For intervals, mark each endpoint with a filled or open circle before taking a union or intersection.
+
+Rewrite the teacher’s promise with ‘only if’. Which part of the statement now gives a necessary condition? Try drawing the two sets involved.
+
+**Related lessons**
+
+- [Statements](lesson:statements)
+- [Sets and set operations](lesson:sets-and-set-operations)

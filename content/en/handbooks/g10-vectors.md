@@ -3,7 +3,7 @@ title: Vectors
 slug: vectors-grade-10
 grade: 10
 chapter: vectors
-description: All the vector theory of grade 10 in one place, eight problem types with worked solutions, and practice from basic to challenge level.
+description: "Add and scale vectors, work with coordinates and use scalar products to find angles and calculate work. Includes 12 worked examples and 11 practice questions with hints and solutions."
 minutes: 150
 ---
 
@@ -16,9 +16,9 @@ minutes: 150
 - Solve real problems about resultant forces, velocities and the work done by a force.
 :::
 
-If you say "walk $300$ m", the listener still does not know where you are going. You have to add "north" before the message is complete. A vector is the way mathematics records both things at once: how far, and in which direction. With it, questions such as two people pulling one object, a boat being rowed while the river pushes it sideways, or how much work a slanted pull does, all become calculations. Vectors are also a bridge between geometry and algebra: many geometry problems that are awkward to draw or to see become nothing more than adding, subtracting and multiplying once they are written with vectors or coordinates.
+‘Walk 300 metres.’ Would you and a friend end up in the same place? Add ‘due north’ and start from the same point, and the instruction is precise. A vector records both the distance and the direction of that journey.
 
-This handbook gathers the whole grade 10 chapter on vectors in one place. Read the key facts first, and do not skim them: every formula has a reason, and a formula you understand is one you keep. Then work through the problem types one at a time, reading the method and following each worked example slowly, paying attention to how the solution is set out. Finally, do the practice questions on paper yourself. Open the hint only when you are really stuck, and open the solution only once you have an answer of your own.
+**Try this.** Draw two arrows on squared paper, placing the tail of the second at the head of the first. Join the starting point to the finishing point to show their sum.
 
 ## Key facts
 
@@ -158,23 +158,24 @@ The coordinate formula comes from expanding $(x_1\vec{i}+y_1\vec{j})\cdot(x_2\ve
 | Actual velocity of a boat | $\vec{v}=\vec{v}_{\text{boat}}+\vec{v}_{\text{water}}$ |
 | Work done by $\vec{F}$ over a displacement $\vec{d}$ | $W=\vec{F}\cdot\vec{d}=\lvert\vec{F}\rvert\cdot\lvert\vec{d}\rvert\cdot\cos(\vec{F}, \vec{d})$ |
 
-## Common problem types
+## Worked examples by topic
 
 ### Type 1. Identifying vectors; collinear, same-direction and equal vectors
 
-**Method.**
+**How to start**
 1. Use the properties of the figure (parallel sides, midpoints, parallelograms) to find segments that are parallel or lie on the same line.
 2. Equal vectors: check both conditions, same direction and same length; the fact "$ABCD$ is a parallelogram $\Leftrightarrow\overrightarrow{AB}=\overrightarrow{DC}$" is often the quickest route.
 3. Opposite vectors: same length, opposite directions.
 
-:::example Vectors in a parallelogram
+:::example Comparing vectors in a parallelogram
 Let $ABCD$ be a parallelogram with centre $O$. Let $M$ and $N$ be the midpoints of $AB$ and $CD$ respectively. Consider the vectors whose initial and terminal points are two of the seven points $A$, $B$, $C$, $D$, $O$, $M$, $N$.
 
 a) Find the vectors equal to $\overrightarrow{AM}$.
 
 b) Find the vectors opposite to $\overrightarrow{MN}$.
 
-**Solution.**
+**Solution**
+
 a) Since $M$ is the midpoint of $AB$, $\overrightarrow{MB}$ has the same direction as $\overrightarrow{AM}$ and $MB=AM$, so $\overrightarrow{MB}=\overrightarrow{AM}$.
 
 Since $ABCD$ is a parallelogram, $DC\parallel AB$ and $DC=AB$, and the vectors $\overrightarrow{DC}$ and $\overrightarrow{AB}$ have the same direction. As $N$ is the midpoint of $DC$, the vectors $\overrightarrow{DN}$ and $\overrightarrow{NC}$ have the same direction as $\overrightarrow{AM}$, and $DN=NC=\dfrac12DC=\dfrac12AB=AM$. Hence $\overrightarrow{DN}=\overrightarrow{NC}=\overrightarrow{AM}$.
@@ -194,15 +195,17 @@ In a parallelogram $ABCD$, the vectors $\overrightarrow{AB}$ and $\overrightarro
 
 ### Type 2. Proving vector identities and simplifying vector expressions
 
-**Method.**
+**How to start**
 1. Transform one side into the other, or transform the identity into one that is clearly true.
 2. Use the triangle rule to "insert a point": $\overrightarrow{AB}=\overrightarrow{AX}+\overrightarrow{XB}$; use the subtraction rule to combine two vectors with the same initial point.
 3. With midpoints and centroids, use $\overrightarrow{IA}+\overrightarrow{IB}=\vec{0}$, $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}=\vec{0}$, or the identities with an arbitrary point $M$.
 
-:::example Inserting a point
+:::example Splitting a journey at an intermediate point
 Let $A$, $B$, $C$, $D$ be any four points. Prove that $\overrightarrow{AB}+\overrightarrow{CD}=\overrightarrow{AD}+\overrightarrow{CB}$.
 
-**Solution.** The right-hand side contains $\overrightarrow{AD}$, so we insert the point $D$ into $\overrightarrow{AB}$. By the triangle rule, $\overrightarrow{AB}=\overrightarrow{AD}+\overrightarrow{DB}$.
+**Solution**
+
+The right-hand side contains $\overrightarrow{AD}$, so we insert the point $D$ into $\overrightarrow{AB}$. By the triangle rule, $\overrightarrow{AB}=\overrightarrow{AD}+\overrightarrow{DB}$.
 
 Therefore
 $$\begin{aligned}
@@ -221,12 +224,12 @@ $\overrightarrow{OA}-\overrightarrow{OB}=\overrightarrow{BA}$, not $\overrightar
 
 ### Type 3. Lengths of sums and differences
 
-**Method.**
+**How to start**
 1. Use the addition and subtraction rules, the midpoint and centroid identities to turn the expression into **one** vector $\overrightarrow{XY}$.
 2. Find the length $XY$ using triangle facts (Pythagoras' theorem, the height of an equilateral triangle, the cosine rule, and so on).
 3. If you cannot collapse it into one vector, square it and use the scalar product (see Type 6).
 
-:::example In an equilateral triangle
+:::example Working with vectors in an equilateral triangle
 Triangle $ABC$ is equilateral with side $6$ and centroid $G$. Find the length of each of the following vectors:
 
 a) $\overrightarrow{AB}+\overrightarrow{AC}$;
@@ -235,7 +238,9 @@ b) $\overrightarrow{AB}-\overrightarrow{AC}$;
 
 c) $\overrightarrow{GA}+\overrightarrow{GB}-\overrightarrow{GC}$.
 
-**Solution.** Let $M$ be the midpoint of $BC$. Since triangle $ABC$ is equilateral with side $6$, the median $AM$ is also an altitude, and
+**Solution**
+
+Let $M$ be the midpoint of $BC$. Since triangle $ABC$ is equilateral with side $6$, the median $AM$ is also an altitude, and
 $$AM=\frac{6\sqrt3}{2}=3\sqrt3.$$
 
 a) By the midpoint identity, $\overrightarrow{AB}+\overrightarrow{AC}=2\overrightarrow{AM}$. Hence
@@ -256,17 +261,19 @@ $\left|\overrightarrow{AB}+\overrightarrow{AC}\right|$ is not $AB+AC=12$. In the
 
 ### Type 4. Writing a vector in terms of two others; proving that three points are collinear
 
-**Method.**
+**How to start**
 1. Choose two non-collinear vectors as a "base", usually two sides from one vertex, such as $\overrightarrow{AB}$ and $\overrightarrow{AC}$.
 2. Use the triangle rule, the given ratios of lengths and the midpoint and centroid identities to write each vector you need as $h\overrightarrow{AB}+k\overrightarrow{AC}$.
 3. To prove that $X$, $Y$, $Z$ are collinear, find a number $t$ with $\overrightarrow{XZ}=t\overrightarrow{XY}$.
 
-:::example In terms of two sides
+:::example Expressing a vector in terms of two sides
 In triangle $ABC$, the point $M$ lies on side $BC$ with $MB=2MC$. Write $\overrightarrow{AM}$ in terms of $\overrightarrow{AB}$ and $\overrightarrow{AC}$.
 
-**Solution.** Since $M$ lies on side $BC$ and $MB=2MC$, we have $BM=\dfrac23BC$, and $\overrightarrow{BM}$ has the same direction as $\overrightarrow{BC}$. Hence $\overrightarrow{BM}=\dfrac23\overrightarrow{BC}$.
+**Solution**
 
-By the triangle rule and the subtraction rule,
+Since $M$ lies on side $BC$ and $MB=2MC$, we have $BM=\dfrac23BC$, and $\overrightarrow{BM}$ has the same direction as $\overrightarrow{BC}$. Hence $\overrightarrow{BM}=\dfrac23\overrightarrow{BC}$.
+
+Using the triangle law for vector addition and vector subtraction,
 $$\begin{aligned}
 \overrightarrow{AM}&=\overrightarrow{AB}+\overrightarrow{BM}=\overrightarrow{AB}+\frac23\overrightarrow{BC}\\
 &=\overrightarrow{AB}+\frac23\left(\overrightarrow{AC}-\overrightarrow{AB}\right)\\
@@ -278,10 +285,12 @@ So $\overrightarrow{AM}=\dfrac13\overrightarrow{AB}+\dfrac23\overrightarrow{AC}$
 
 There is a pattern worth remembering here: the closer $M$ is to $C$, the larger the coefficient of $\overrightarrow{AC}$, and the two coefficients always add up to $1$.
 
-:::example Three collinear points
+:::example Proving that three points lie on one line
 Triangle $ABC$ has centroid $G$. The point $M$ lies on side $AB$ with $AM=3MB$, and the point $N$ lies on side $AC$ with $2AN=3NC$. Prove that $M$, $G$, $N$ are collinear.
 
-**Solution.** Let $\vec{b}=\overrightarrow{AB}$ and $\vec{c}=\overrightarrow{AC}$; these two vectors are not collinear.
+**Solution**
+
+Let $\vec{b}=\overrightarrow{AB}$ and $\vec{c}=\overrightarrow{AC}$; these two vectors are not collinear.
 
 Since $M$ lies on side $AB$ and $AM=3MB$, we have $AM=\dfrac34AB$, so $\overrightarrow{AM}=\dfrac34\vec{b}$. Since $N$ lies on side $AC$ and $2AN=3NC$, we have $AN=\dfrac35AC$, so $\overrightarrow{AN}=\dfrac35\vec{c}$.
 
@@ -305,13 +314,13 @@ So $M$, $G$, $N$ are collinear (and $G$ lies between $M$ and $N$, because the co
 
 ### Type 5. Coordinates of vectors and points
 
-**Method.**
+**How to start**
 1. Coordinates of a vector: $\overrightarrow{AB}=(x_B-x_A,\ y_B-y_A)$; add, subtract and multiply by a number coordinate by coordinate.
 2. Midpoint, centroid: take the mean of the coordinates.
 3. Fourth vertex $D$ of a parallelogram $ABCD$: solve $\overrightarrow{AB}=\overrightarrow{DC}$.
 4. Collinear points, points dividing a segment: call the unknown point $(x, y)$, write the condition with vectors, then turn it into coordinates.
 
-:::example A triangle and a parallelogram
+:::example Using coordinates in a triangle and a parallelogram
 In the coordinate plane $Oxy$, consider the points $A(-1, 2)$, $B(3, 4)$, $C(4, -3)$.
 
 a) Prove that $A$, $B$, $C$ are the vertices of a triangle.
@@ -320,7 +329,8 @@ b) Find the centroid $G$ of triangle $ABC$ and the length of side $BC$.
 
 c) Find the point $D$ such that $ABCD$ is a parallelogram.
 
-**Solution.**
+**Solution**
+
 a) We have $\overrightarrow{AB}=(4, 2)$ and $\overrightarrow{AC}=(5, -5)$. Consider
 $$4\cdot(-5)-5\cdot2=-30\neq0,$$
 so $\overrightarrow{AB}$ and $\overrightarrow{AC}$ are not collinear. Hence $A$, $B$, $C$ are not on one line, so they are the vertices of a triangle.
@@ -335,14 +345,15 @@ $$\begin{cases}4-x=4\\-3-y=2\end{cases}\Leftrightarrow\begin{cases}x=0\\y=-5.\en
 So a) $A$, $B$, $C$ are the vertices of a triangle; b) $G(2, 1)$ and $BC=5\sqrt2$; c) $D(0, -5)$.
 :::
 
-:::example A collinear point and a dividing point
+:::example Locating a point on a line and dividing a segment
 Consider the points $A(1, -2)$ and $B(4, 4)$.
 
 a) Find the point $M$ on the $x$-axis such that $A$, $B$, $M$ are collinear.
 
 b) Find the point $N$ such that $\overrightarrow{NA}=-2\overrightarrow{NB}$.
 
-**Solution.**
+**Solution**
+
 a) Since $M$ lies on the $x$-axis, let $M(x, 0)$. We have $\overrightarrow{AB}=(3, 6)$ and $\overrightarrow{AM}=(x-1, 2)$. The points $A$, $B$, $M$ are collinear when $\overrightarrow{AB}$ and $\overrightarrow{AM}$ are collinear, that is
 $$3\cdot2-6(x-1)=0\Leftrightarrow12-6x=0\Leftrightarrow x=2.$$
 
@@ -360,19 +371,20 @@ The order of the vertices decides the equation: $ABCD$ is a parallelogram when $
 
 ### Type 6. Scalar products, angles between vectors, lengths
 
-**Method.**
+**How to start**
 1. Lengths and angle known: use the definition $\vec{a}\cdot\vec{b}=|\vec{a}|\cdot|\vec{b}|\cos(\vec{a}, \vec{b})$, remembering to place the two vectors at the same initial point.
 2. Coordinates known: use $x_1x_2+y_1y_2$ and the cosine formula for the angle.
 3. Length of a complicated vector: square it, expand as you would an algebraic identity, then take the square root.
 
-:::example A side and a median
+:::example Calculating a side length and a median
 In triangle $ABC$, $AB=4$, $AC=6$ and $\angle BAC=120^\circ$. Let $M$ be the midpoint of $BC$.
 
 a) Find $\overrightarrow{AB}\cdot\overrightarrow{AC}$.
 
 b) Find the lengths $BC$ and $AM$.
 
-**Solution.**
+**Solution**
+
 a) The vectors $\overrightarrow{AB}$ and $\overrightarrow{AC}$ both start at $A$, so the angle between them is $\angle BAC=120^\circ$. Hence
 $$\overrightarrow{AB}\cdot\overrightarrow{AC}=4\cdot6\cdot\cos120^\circ=24\cdot\left(-\frac12\right)=-12.$$
 
@@ -387,14 +399,15 @@ so $AM=\sqrt7$.
 So $\overrightarrow{AB}\cdot\overrightarrow{AC}=-12$, $BC=2\sqrt{19}$ and $AM=\sqrt7$.
 :::
 
-:::example An angle and an area from coordinates
+:::example Finding an angle and an area from coordinates
 In the coordinate plane $Oxy$, triangle $ABC$ has vertices $A(1, 1)$, $B(4, 2)$, $C(-1, 2)$.
 
 a) Find $\overrightarrow{AB}\cdot\overrightarrow{AC}$ and the size of $\angle BAC$.
 
 b) Find the length $BC$ and the area of triangle $ABC$.
 
-**Solution.**
+**Solution**
+
 a) We have $\overrightarrow{AB}=(3, 1)$ and $\overrightarrow{AC}=(-2, 1)$. Hence
 $$\overrightarrow{AB}\cdot\overrightarrow{AC}=3\cdot(-2)+1\cdot1=-5,\qquad AB=\sqrt{10},\qquad AC=\sqrt5.$$
 Therefore
@@ -415,19 +428,20 @@ In triangle $ABC$, the angle between $\overrightarrow{AB}$ and $\overrightarrow{
 
 ### Type 7. Finding points in the coordinate plane
 
-**Method.**
+**How to start**
 1. Call the unknown point $(x, y)$; if it lies on an axis, one coordinate is already known, for example $M(x, 0)$ or $N(0, y)$.
 2. Translate each geometric condition into vectors: perpendicular means the scalar product is $0$; collinear means two vectors are collinear; equal vectors means equal coordinates.
 3. Solve the system and check it against the conditions of the problem (the point must lie on a side, be different from the vertices, and so on).
 
-:::example Orthocentre and foot of an altitude
+:::example Finding the orthocentre and the foot of an altitude
 In the coordinate plane $Oxy$, triangle $ABC$ has vertices $A(-1, 4)$, $B(-3, -2)$, $C(3, 0)$.
 
 a) Find the orthocentre $H$ of triangle $ABC$.
 
 b) Find the foot $K$ of the altitude from $B$ in triangle $ABC$.
 
-**Solution.**
+**Solution**
+
 a) Let $H(x, y)$. We have
 $$\overrightarrow{AH}=(x+1, y-4),\quad\overrightarrow{BC}=(6, 2),\quad\overrightarrow{BH}=(x+3, y+2),\quad\overrightarrow{AC}=(4, -4).$$
 $H$ is the orthocentre when $AH\perp BC$ and $BH\perp AC$, that is
@@ -444,16 +458,18 @@ So $H(0, 1)$ and $K(1, 2)$.
 
 ### Type 8. Real-life applications: resultant forces and work
 
-**Method.**
+**How to start**
 1. Represent each force, velocity or displacement by a vector; identify the magnitudes and the angles between them.
 2. A resultant force or an actual velocity is a **sum** of vectors; find its magnitude by squaring.
 3. The work done by a force is the **scalar product** of the force vector and the displacement vector.
 4. Give the answer with units, rounded as asked.
 
-:::example The resultant of two forces
+:::example Combining two forces
 Two people pull a boat to the bank with two ropes. Their pulls are $\vec{F_1}$ and $\vec{F_2}$ with $|\vec{F_1}|=30$ N, $|\vec{F_2}|=40$ N, and the angle between the ropes is $60^\circ$. Find the magnitude of the resultant force (to one decimal place, in newtons) and the angle between the resultant and $\vec{F_1}$ (to one decimal place, in degrees).
 
-**Solution.** The resultant is $\vec{F}=\vec{F_1}+\vec{F_2}$. We have
+**Solution**
+
+The resultant is $\vec{F}=\vec{F_1}+\vec{F_2}$. We have
 $$\vec{F_1}\cdot\vec{F_2}=30\cdot40\cdot\cos60^\circ=600.$$
 
 Squaring gives
@@ -468,10 +484,12 @@ so $(\vec{F}, \vec{F_1})\approx34.7^\circ$.
 So the resultant force has magnitude about $60.8$ N and makes an angle of about $34.7^\circ$ with $\vec{F_1}$.
 :::
 
-:::example Work done pulling a suitcase
+:::example How much work does it take to pull a suitcase?
 A passenger pulls a suitcase along a station platform with a force of magnitude $40$ N; the handle makes an angle of $45^\circ$ with the horizontal. The suitcase moves $25$ m in a straight horizontal line. Find the work done by the pull (to the nearest joule).
 
-**Solution.** Let $\vec{F}$ be the pulling force and $\vec{d}$ the displacement of the suitcase. We have $|\vec{F}|=40$ N, $|\vec{d}|=25$ m and $(\vec{F}, \vec{d})=45^\circ$.
+**Solution**
+
+Let $\vec{F}$ be the pulling force and $\vec{d}$ the displacement of the suitcase. We have $|\vec{F}|=40$ N, $|\vec{d}|=25$ m and $(\vec{F}, \vec{d})=45^\circ$.
 
 The work done by the pull is
 $$W=\vec{F}\cdot\vec{d}=40\cdot25\cdot\cos45^\circ=1000\cdot\frac{\sqrt2}{2}=500\sqrt2\approx707\ \text{(J)}.$$
@@ -485,7 +503,7 @@ Only when the force points along the motion is the work equal to $|\vec{F}|\cdot
 
 ## Practice
 
-### Basic
+### Getting started
 
 :::exercise
 Let $ABCD$ be a rhombus with centre $O$. Decide whether each statement is true or false.
@@ -499,9 +517,9 @@ c) $\left|\overrightarrow{AB}\right|=\left|\overrightarrow{BC}\right|$.
 d) The vectors $\overrightarrow{AB}$ and $\overrightarrow{CD}$ have the same direction.
 
 ::hint
-**What you need:** a rhombus is a parallelogram with four equal sides; $ABCD$ is a parallelogram $\Leftrightarrow\overrightarrow{AB}=\overrightarrow{DC}$; the diagonals bisect each other.
+Use equal side lengths, $\overrightarrow{AB}=\overrightarrow{DC}$ for parallel opposite sides, and the fact that a rhombus's diagonals bisect each other.
 
-**Steps:**
+**Work it through**
 1. For a) and d), compare the directions of opposite sides.
 2. For b), think about where $O$ lies on $AC$.
 3. For c), use the four equal sides.
@@ -517,7 +535,7 @@ c) A rhombus has $AB=BC$, so $\left|\overrightarrow{AB}\right|=\left|\overrighta
 
 d) We have $\overrightarrow{CD}=-\overrightarrow{DC}=-\overrightarrow{AB}$, so $\overrightarrow{AB}$ and $\overrightarrow{CD}$ point in opposite directions. The statement is **false**.
 
-So a) is true, b) is false, c) is true, d) is false.
+Hence a) is true, b) is false, c) is true and d) is false.
 
 **Answer.** a) True; b) False; c) True; d) False.
 :::
@@ -530,14 +548,14 @@ a) $\vec{u}=\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}+\overrig
 b) $\vec{v}=\overrightarrow{AC}-\overrightarrow{DC}-\overrightarrow{AB}$.
 
 ::hint
-**What you need:** the triangle rule $\overrightarrow{XY}+\overrightarrow{YZ}=\overrightarrow{XZ}$; $-\overrightarrow{DC}=\overrightarrow{CD}$; the subtraction rule $\overrightarrow{OA}-\overrightarrow{OB}=\overrightarrow{BA}$.
+Reverse the arrow to change the sign of a vector. Which arrows can you now join head to tail?
 
-**Steps:**
+**Work it through**
 1. Part a): apply the triangle rule repeatedly from left to right.
 2. Part b): replace $-\overrightarrow{DC}$ by $\overrightarrow{CD}$, add it to $\overrightarrow{AC}$, then use the subtraction rule.
 
 ::solution
-a) Applying the triangle rule repeatedly,
+a) Applying the triangle law repeatedly,
 $$\vec{u}=\left(\overrightarrow{AB}+\overrightarrow{BC}\right)+\overrightarrow{CD}+\overrightarrow{DE}=\overrightarrow{AC}+\overrightarrow{CD}+\overrightarrow{DE}=\overrightarrow{AD}+\overrightarrow{DE}=\overrightarrow{AE}.$$
 
 b) Since $-\overrightarrow{DC}=\overrightarrow{CD}$,
@@ -559,9 +577,9 @@ b) Find $|\vec{b}|$ and $\vec{a}\cdot\vec{b}$.
 c) Are $\vec{a}$ and $\vec{c}$ collinear? If so, do they have the same direction or opposite directions?
 
 ::hint
-**What you need:** $k\vec{a}=(kx, ky)$; $|\vec{b}|=\sqrt{x^2+y^2}$; $\vec{a}\cdot\vec{b}=x_1x_2+y_1y_2$; if $\vec{c}=k\vec{a}$ with $k>0$, they have the same direction.
+Work with one coordinate at a time. For the direction check, see whether one vector is a positive multiple of the other.
 
-**Steps:**
+**Work it through**
 1. Find $3\vec{a}$ and $2\vec{b}$, then subtract coordinate by coordinate.
 2. Substitute into the formulas for length and scalar product.
 3. Look for a number $k$ with $\vec{c}=k\vec{a}$.
@@ -590,9 +608,9 @@ b) $\overrightarrow{AB}\cdot\overrightarrow{BD}$;
 c) $\overrightarrow{AC}\cdot\overrightarrow{BD}$.
 
 ::hint
-**What you need:** $\vec{a}\cdot\vec{b}=|\vec{a}|\cdot|\vec{b}|\cos(\vec{a}, \vec{b})$; the diagonal of a square with side $3$ has length $3\sqrt2$ and makes $45^\circ$ with a side; the diagonals are perpendicular.
+Sketch the diagonals of the square and mark the angles. Which pairs of vectors meet at right angles?
 
-**Steps:**
+**Work it through**
 1. Find the angle between the two vectors, placing them at the same initial point.
 2. For b), the angle between $\overrightarrow{AB}$ and $\overrightarrow{BD}$ is $180^\circ-\angle ABD$.
 
@@ -612,16 +630,16 @@ So the scalar products are $9$, $-9$ and $0$.
 **Answer.** a) $9$; b) $-9$; c) $0$.
 :::
 
-### Applying
+### Putting the ideas to work
 
 :::exercise
 Let $ABCD$ be a quadrilateral, and let $M$ and $N$ be the midpoints of $AB$ and $CD$ respectively. Prove that
 $$\overrightarrow{AC}+\overrightarrow{BD}=2\overrightarrow{MN}.$$
 
 ::hint
-**What you need:** the triangle rule; $\overrightarrow{MA}+\overrightarrow{MB}=\vec{0}$ and $\overrightarrow{NC}+\overrightarrow{ND}=\vec{0}$ because $M$, $N$ are midpoints.
+Split the vectors at the midpoints. Look for pairs of equal and opposite vectors that cancel.
 
-**Steps:**
+**Work it through**
 1. Insert the points $M$ and $N$: $\overrightarrow{AC}=\overrightarrow{AM}+\overrightarrow{MN}+\overrightarrow{NC}$.
 2. Do the same for $\overrightarrow{BD}$.
 3. Add, and use the midpoint identity.
@@ -650,9 +668,9 @@ a) Write $\overrightarrow{BI}$ and $\overrightarrow{BK}$ in terms of $\overright
 b) Prove that $B$, $I$, $K$ are collinear.
 
 ::hint
-**What you need:** $\overrightarrow{BI}=\dfrac12\left(\overrightarrow{BA}+\overrightarrow{BM}\right)$ because $I$ is the midpoint of $AM$; three points are collinear when $\overrightarrow{BK}=t\overrightarrow{BI}$.
+Write $\overrightarrow{BI}=\dfrac12\left(\overrightarrow{BA}+\overrightarrow{BM}\right)$ for midpoint $I$, then show collinearity by finding $t$ such that $\overrightarrow{BK}=t\overrightarrow{BI}$.
 
-**Steps:**
+**Work it through**
 1. Write $\overrightarrow{BM}=\dfrac12\overrightarrow{BC}$ and find $\overrightarrow{BI}$.
 2. Write $\overrightarrow{BK}=\overrightarrow{BA}+\overrightarrow{AK}$ with $\overrightarrow{AK}=\dfrac13\overrightarrow{AC}=\dfrac13\left(\overrightarrow{BC}-\overrightarrow{BA}\right)$.
 3. Compare coefficients to find $t$.
@@ -681,9 +699,9 @@ a) Find the point $D$ such that $ABCD$ is a parallelogram.
 b) Prove that $ABCD$ is a square and find its area.
 
 ::hint
-**What you need:** $ABCD$ is a parallelogram $\Leftrightarrow\overrightarrow{AB}=\overrightarrow{DC}$; a parallelogram with a right angle and two equal adjacent sides is a square.
+Show $\overrightarrow{AB}=\overrightarrow{DC}$ to prove $ABCD$ is a parallelogram, then check one right angle and equal adjacent sides.
 
-**Steps:**
+**Work it through**
 1. Check that $A$, $B$, $C$ are not collinear, then solve $\overrightarrow{AB}=\overrightarrow{DC}$.
 2. Find $\overrightarrow{AB}\cdot\overrightarrow{AD}$, $AB$ and $AD$.
 
@@ -713,9 +731,9 @@ a) Find $\vec{a}\cdot\vec{b}$ and the angle between $\vec{a}$ and $\vec{b}$.
 b) Find $|2\vec{a}-3\vec{b}|$.
 
 ::hint
-**What you need:** $|\vec{a}+\vec{b}|^2=|\vec{a}|^2+2\,\vec{a}\cdot\vec{b}+|\vec{b}|^2$; $\cos(\vec{a}, \vec{b})=\dfrac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}$.
+Expand $|\vec{a}+\vec{b}|^2=|\vec{a}|^2+2\,\vec{a}\cdot\vec{b}+|\vec{b}|^2$ to find $\vec{a}\cdot\vec{b}$, then substitute into $\cos(\vec{a}, \vec{b})=\dfrac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}$.
 
-**Steps:**
+**Work it through**
 1. Square $|\vec{a}+\vec{b}|$ and substitute to find $\vec{a}\cdot\vec{b}$.
 2. Find the cosine, then the angle.
 3. Expand $(2\vec{a}-3\vec{b})^2$.
@@ -747,9 +765,9 @@ a) Find the work done by $\vec{F}$ over this displacement.
 b) Find the angle between the force $\vec{F}$ and the direction of motion (to one decimal place, in degrees).
 
 ::hint
-**What you need:** work $W=\vec{F}\cdot\overrightarrow{AB}$; $\cos(\vec{F}, \overrightarrow{AB})=\dfrac{\vec{F}\cdot\overrightarrow{AB}}{|\vec{F}|\cdot AB}$.
+Work is the scalar product of the force and displacement. How does that same product give you the angle?
 
-**Steps:**
+**Work it through**
 1. Find the coordinates of the displacement $\overrightarrow{AB}$.
 2. Compute the scalar product to get the work.
 3. Find $|\vec{F}|$ and $AB$, then the cosine of the angle.
@@ -769,15 +787,15 @@ So the work done is $30$ J and the force makes an angle of about $26.6^\circ$ wi
 **Answer.** a) $30$ J; b) about $26.6^\circ$.
 :::
 
-### Challenge
+### Challenge questions
 
 :::exercise
 In the coordinate plane $Oxy$, consider the points $A(1, 4)$, $B(-2, 2)$, $C(4, 3)$. Find the point $M$ on the $x$-axis for which the length of the vector $\overrightarrow{MA}+\overrightarrow{MB}+\overrightarrow{MC}$ is as small as possible, and find this smallest length.
 
 ::hint
-**What you need:** if $G$ is the centroid of triangle $ABC$, then $\overrightarrow{MA}+\overrightarrow{MB}+\overrightarrow{MC}=3\overrightarrow{MG}$ for every point $M$.
+Simplify the three-vector sum immediately using the centroid property $\overrightarrow{MA}+\overrightarrow{MB}+\overrightarrow{MC}=3\overrightarrow{MG}$ for any point $M$.
 
-**Steps:**
+**Work it through**
 1. Check that $A$, $B$, $C$ are not collinear and find the centroid $G$.
 2. Reduce the problem to finding $M$ on the $x$-axis with $MG$ as small as possible.
 3. Let $M(x, 0)$, write $MG^2$ in terms of $x$ and find its minimum.
@@ -806,9 +824,9 @@ a) Find the angle between $\vec{F_1}$ and $\vec{F_2}$.
 b) Find the angle between $\vec{F_1}$ and $\vec{F_3}$, and the angle between $\vec{F_2}$ and $\vec{F_3}$ (to one decimal place, in degrees).
 
 ::hint
-**What you need:** $\vec{F_3}=-(\vec{F_1}+\vec{F_2})$, so $|\vec{F_3}|^2=|\vec{F_1}+\vec{F_2}|^2$; the scalar product and the cosine of an angle.
+Isolate one force and take the scalar product of each side with itself. Which angle can you find from the cross term?
 
-**Steps:**
+**Work it through**
 1. Square $|\vec{F_1}+\vec{F_2}|=50$ to find $\vec{F_1}\cdot\vec{F_2}$.
 2. Compute $\vec{F_1}\cdot\vec{F_3}=-\vec{F_1}\cdot(\vec{F_1}+\vec{F_2})$, and similarly $\vec{F_2}\cdot\vec{F_3}$.
 3. Divide by the product of the magnitudes to get the cosines.
@@ -836,6 +854,14 @@ So the angle between $\vec{F_1}$ and $\vec{F_2}$ is $90^\circ$; the angle betwee
 **Answer.** a) $90^\circ$; b) about $126.9^\circ$ and $143.1^\circ$.
 :::
 
-## A last word
+## Check your understanding
 
-If you take only one thing away from this chapter, let it be this: a vector is an arrow, so every calculation with vectors has to respect direction. The triangle rule needs the arrows nose to tail, the subtraction rule needs a common starting point, and the angle between two vectors needs them to start at the same point; most mistakes in this chapter come from forgetting one of these three. If something still feels shaky, go back to the lessons [Sum and difference of two vectors](lesson:vector-sum-difference), [Multiplying a vector by a number](lesson:scalar-multiplication) or [The scalar product of two vectors](lesson:dot-product). Then come back and redo the practice questions for which you needed the hint the first time. Redoing exactly the problems that tripped you up is the surest way to make the method your own.
+When adding two vectors, place them head to tail. To measure the angle between them, draw them from the same starting point.
+
+Reverse the order of the two journeys. Has your route changed? How about your final position? Use the diagram to explain why vector addition is commutative.
+
+**Related lessons**
+
+- [Sum and difference of two vectors](lesson:vector-sum-difference)
+- [Multiplying a vector by a number](lesson:scalar-multiplication)
+- [The scalar product of two vectors](lesson:dot-product)

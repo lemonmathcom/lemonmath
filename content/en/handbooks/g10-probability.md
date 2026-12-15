@@ -3,7 +3,7 @@ title: Classical probability
 slug: classical-probability-grade-10
 grade: 10
 chapter: probability
-description: Experiments, sample spaces, events and the classical definition of probability for grade 10, with eight problem types, worked examples and practice.
+description: "Build a sample space, count equally likely outcomes and use complements to calculate probabilities. Includes 9 worked examples and 11 practice questions with hints and solutions."
 minutes: 130
 ---
 
@@ -15,9 +15,9 @@ minutes: 130
 - Solve real-life problems: is a game fair, drawing lots for groups, checking products.
 :::
 
-Before a match, the referee tosses a coin to choose ends. In class, the teacher draws a name to come up to the board. In a board game you roll a die and hope for a six. Nobody knows the result in advance, and yet we feel that some things are "likely" and others "unlikely". Probability turns that feeling into a number between $0$ and $1$, so that we can compare, calculate and decide on firmer ground.
+Roll two fair dice. Would you rather bet on a total of seven or a total of twelve? Both are possible, but there are more ways to make one of them. The key to comparing their chances is to count outcomes that are equally likely.
 
-This chapter needs only one formula; the hard part is counting correctly. Read the Key facts first, then work through each problem type: read the method, follow the worked examples and the way they are set out. In the Practice section, work on paper first; open the hint only when you are really stuck, and open the solution only once you have an answer of your own. With small problems, just list everything to check yourself.
+**Try this.** Draw a six-by-six grid. Use the row for the first die and the column for the second. Shade the cells that give seven, then circle those that give twelve.
 
 ## Key facts
 
@@ -87,16 +87,16 @@ If an event has a very small probability, then in practice, when the experiment 
 
 How small is "very small" depends on the field: for guessing the answers in a test, $0.001$ is already very small, while aircraft safety demands far smaller numbers.
 
-## Common problem types
+## Worked examples by topic
 
 ### Type 1. Describing the sample space, events and complements
 
-**Method.**
+**How to start**
 1. Read the experiment carefully: how many steps, does order matter, is there replacement.
 2. Choose how to record one outcome (a number, an ordered sequence, an unordered group), then list $\Omega$.
 3. For each event given in words, pick the outcomes that make the sentence true; the complement is made of the remaining outcomes.
 
-:::example Making numbers from cards
+:::example Forming numbers from cards
 A box holds three cards showing the numbers $2$, $4$, $5$. Two cards are drawn at random one after the other (without replacement) and put together to make a two-digit number, the first card drawn being the tens digit.
 
 a) Write down the sample space.
@@ -105,7 +105,7 @@ b) Write down the events $A$: "The number is divisible by $4$" and $B$: "The num
 
 c) Write down the event $\overline{B}$ and describe it in words.
 
-**Solution.**
+**Solution**
 
 a) The first card drawn becomes the tens digit, so the order matters. The first card can be chosen in $3$ ways and the second in $2$ ways. The sample space is
 $$\Omega=\{24, 25, 42, 45, 52, 54\},$$
@@ -128,19 +128,19 @@ In the example above, $24$ and $42$ are two different outcomes. But if we choose
 
 ### Type 2. Finding probabilities by listing
 
-**Method.**
+**How to start**
 1. Write down $\Omega$, count $n(\Omega)$ and check that the outcomes are equally likely.
 2. List the outcomes favourable to $A$ and count $n(A)$.
 3. Compute $P(A)=\dfrac{n(A)}{n(\Omega)}$ and simplify the fraction.
 
-:::example One card out of thirty
+:::example Choosing one of thirty cards
 A box holds $30$ identical cards numbered from $1$ to $30$. One card is drawn at random. Find the probability of each event:
 
 a) $A$: "The number on the card is divisible by $3$ or by $5$";
 
 b) $B$: "The number on the card is a prime number".
 
-**Solution.**
+**Solution**
 
 The sample space is $\Omega=\{1, 2, \ldots, 30\}$, so $n(\Omega)=30$. The cards are identical, so the outcomes are equally likely.
 
@@ -155,19 +155,19 @@ So $P(A)=\dfrac{7}{15}$ and $P(B)=\dfrac13$.
 
 ### Type 3. Rolling two dice: using a table
 
-**Method.**
+**How to start**
 1. Each outcome is an ordered pair $(i, j)$, where $i$ and $j$ are the scores on the first and second dice; $n(\Omega)=6\cdot6=36$.
 2. Draw a $6\times6$ table: rows for $i$, columns for $j$, and in each cell the quantity you need (total, product...).
 3. Count the cells that satisfy the condition row by row, then divide by $36$.
 
-:::example Product and difference of the scores
-Two fair dice are rolled. Find the probability of each event:
+:::example Comparing the product and difference of two scores
+Two fair dice are rolled. Find the probability of each of the following events:
 
 a) $A$: "The product of the two scores is divisible by $6$";
 
 b) $B$: "The two scores differ by $2$".
 
-**Solution.**
+**Solution**
 
 Each outcome is a pair $(i, j)$ with $i, j\in\{1, 2, 3, 4, 5, 6\}$. By the multiplication rule, $n(\Omega)=36$, and since both dice are fair the outcomes are equally likely.
 
@@ -198,19 +198,19 @@ Even if the two dice look the same, they are two different objects; picture one 
 
 ### Type 4. Experiments in several steps: tree diagrams
 
-**Method.**
+**How to start**
 1. Split the experiment into successive steps; note the number of outcomes of each step (does a later step depend on an earlier one?).
 2. Number identical objects, then draw a tree diagram or use the multiplication rule to get $n(\Omega)$.
 3. Mark the branches favourable to the event, count and divide.
 
-:::example Drawing with and without replacement
+:::example What changes when you replace the first draw?
 A bag holds $2$ red marbles and $2$ blue marbles of the same size. Two marbles are drawn at random one after the other. Find the probability that the two marbles have the same colour in each case:
 
-a) The first marble is not put back before the second is drawn;
+a) The first marble is not replaced before the second is drawn;
 
 b) The first marble is put back before the second is drawn.
 
-**Solution.**
+**Solution**
 
 To make the outcomes equally likely, we number the marbles: $R_1$, $R_2$ (red) and $B_1$, $B_2$ (blue). Each outcome is an ordered pair (first marble, second marble).
 
@@ -229,12 +229,12 @@ So the probability of the same colour is $\dfrac13$ without replacement and $\df
 
 ### Type 5. Choosing objects or people: combinations
 
-**Method.**
+**How to start**
 1. Taking objects "at the same time" or "choosing a group" means no order: $n(\Omega)=\binom{n}{k}$.
 2. Split the requirement into how many objects come from each kind; choose each kind with combinations and multiply.
 3. If there are several separate possibilities (all blue or all red...), add them.
 
-:::example Taking three pens
+:::example Choosing three pens
 A pen pot holds $6$ blue pens, $4$ red pens and $2$ black pens, all of the same design. Three pens are taken out at random at the same time. Find the probability of each event:
 
 a) $A$: "The three pens have the same colour";
@@ -243,7 +243,7 @@ b) $B$: "The three pens have three different colours";
 
 c) $C$: "Exactly two of the pens are blue".
 
-**Solution.**
+**Solution**
 
 Each outcome is a combination of $3$ of the $12$ pens, so $n(\Omega)=\binom{12}{3}=220$.
 
@@ -261,19 +261,19 @@ So $P(A)=\dfrac{6}{55}$, $P(B)=\dfrac{12}{55}$ and $P(C)=\dfrac{9}{22}$.
 
 ### Type 6. Seating and making numbers: permutations and arrangements
 
-**Method.**
+**How to start**
 1. Seat $n$ people in $n$ places: $n(\Omega)=n!$. Make numbers with $k$ different digits taken from $n$ non-zero digits: $n(\Omega)=P(n, k)$.
 2. Fill the objects or places with conditions first (the ends of a row, the last digit, the first digit...).
 3. Objects that must be next to each other: "tie" them into one block, arrange the block with the other objects, then multiply by the number of orders inside the block.
 
-:::example Choosing a four-digit number with different digits
+:::example Picking a four-digit number with no repeated digits
 Let $X$ be the set of natural numbers with four different digits made from the digits $1$, $2$, $3$, $4$, $5$, $6$. A number in $X$ is chosen at random. Find the probability of each event:
 
 a) $A$: "The number chosen is divisible by $5$";
 
 b) $B$: "The number chosen is even and greater than $4000$".
 
-**Solution.**
+**Solution**
 
 Each number in $X$ is an arrangement of $4$ of the $6$ digits, so $n(\Omega)=P(6, 4)=360$.
 
@@ -298,19 +298,19 @@ In part b), if you take $3$ choices for $a$ and $3$ choices for $d$ and multiply
 
 ### Type 7. Using the complement for "at least one"
 
-**Method.**
+**How to start**
 1. When you see "at least one" or "both kinds", write the complement $\overline{A}$ ("none at all", "only one kind").
 2. Compute $P(\overline{A})$.
 3. Conclude with $P(A)=1-P(\overline{A})$.
 
-:::example A presentation group
+:::example Choosing a group for a presentation
 A study group has $5$ boys and $4$ girls. The teacher chooses $3$ of them at random to give a presentation. Find the probability of each event:
 
 a) $A$: "At least one girl is chosen";
 
 b) $B$: "The three people chosen include both boys and girls".
 
-**Solution.**
+**Solution**
 
 Each outcome is a group of $3$ of the $9$ students, so $n(\Omega)=\binom{9}{3}=84$.
 
@@ -329,15 +329,15 @@ Many students count part a) as $4\cdot\binom{8}{2}=112$. That is even bigger tha
 
 ### Type 8. Real-life problems
 
-**Method.**
+**How to start**
 1. Turn the situation into an experiment: what does one outcome look like, are the outcomes equally likely.
 2. Name the events you need and count them with the tools of the earlier types.
 3. Answer the real question in words (is the game fair, who has the advantage...).
 
-:::example Is the game fair?
+:::example Does each player have the same chance of winning?
 An and Binh play a game with two fair dice. If the two scores are equal or differ by $1$, An wins; in all other cases Binh wins. Is this game fair?
 
-**Solution.**
+**Solution**
 
 The sample space consists of the pairs $(i, j)$ with $i, j\in\{1, 2, \ldots, 6\}$, so $n(\Omega)=36$ and the outcomes are equally likely.
 
@@ -349,10 +349,10 @@ The event "Binh wins" is $\overline{A}$, so $P(\overline{A})=1-\dfrac49=\dfrac59
 So the game is not fair: Binh has the advantage, with a probability of winning of $\dfrac59$ against An's $\dfrac49$.
 :::
 
-:::example Drawing lots for groups
+:::example Drawing lots to form groups
 The school football tournament has $8$ teams, including the two strongest, $10A$ and $10B$. The organisers draw $4$ teams at random for group $1$; the other $4$ teams form group $2$. Find the probability that $10A$ and $10B$ are in the same group.
 
-**Solution.**
+**Solution**
 
 Each way of forming the groups is completely determined by the $4$ teams in group $1$. Hence $n(\Omega)=\binom{8}{4}=70$, and since the draw is random the outcomes are equally likely.
 
@@ -372,7 +372,7 @@ A quick check: $10A$ is already in some group; of the $7$ remaining places, $3$ 
 
 ## Practice
 
-### Basic
+### Getting started
 
 :::exercise
 A box holds $20$ identical cards numbered from $1$ to $20$. One card is drawn at random. Find the probability of each event:
@@ -382,9 +382,9 @@ a) $A$: "The number on the card is divisible by $4$";
 b) $B$: "The digits of the number on the card add up to $5$".
 
 ::hint
-**What you need:** $P(A)=\dfrac{n(A)}{n(\Omega)}$.
+Count the favourable outcomes $n(A)$ and total equally likely outcomes $n(\Omega)$, then divide using $P(A)=\dfrac{n(A)}{n(\Omega)}$.
 
-**Steps:**
+**Work it through**
 1. Write down $n(\Omega)$.
 2. List the numbers divisible by $4$ and the numbers whose digits add up to $5$ (remember the two-digit numbers too).
 
@@ -401,7 +401,7 @@ So $P(A)=\dfrac14$ and $P(B)=\dfrac{1}{10}$.
 :::
 
 :::exercise
-A fair coin is tossed and then a fair die is rolled.
+A fair coin is tossed and a fair die is rolled.
 
 a) Write down the sample space.
 
@@ -410,9 +410,9 @@ b) Find the probability of the event $A$: "The coin shows tails and the score on
 c) Find the probability of the event $B$: "The coin shows heads or the die shows a $6$".
 
 ::hint
-**What you need:** The multiplication rule; each outcome is a pair (face of the coin, score).
+Record each outcome as an ordered pair, with the coin toss first and the die roll second.
 
-**Steps:**
+**Work it through**
 1. List the $12$ outcomes.
 2. For $A$, the coin shows $T$ and the score is in $\{2, 3, 5\}$.
 3. For $B$, take every outcome with $H$, and add the outcome $T6$.
@@ -432,7 +432,7 @@ So the sample space has $12$ outcomes, $P(A)=\dfrac14$ and $P(B)=\dfrac{7}{12}$.
 :::
 
 :::exercise
-Two fair dice are rolled. Find the probability of each event:
+Two fair dice are rolled. Calculate the probability of each event:
 
 a) $A$: "The total score is $9$";
 
@@ -441,9 +441,9 @@ b) $B$: "The two dice show the same score";
 c) $\overline{B}$.
 
 ::hint
-**What you need:** $n(\Omega)=36$; $P(\overline{B})=1-P(B)$.
+With $n(\Omega)=36$ equally likely pairs, try finding $P(\overline{B})=1-P(B)$ rather than counting every favourable case.
 
-**Steps:**
+**Work it through**
 1. List the pairs $(i, j)$ with $i+j=9$.
 2. Count the pairs $(i, i)$.
 3. Use the complement rule for part c).
@@ -472,9 +472,9 @@ b) $B$: "Exactly two marbles are white";
 c) $C$: "At least one marble is black".
 
 ::hint
-**What you need:** $n(\Omega)=\binom{10}{3}$; the multiplication rule; the complement.
+Take $n(\Omega)=\binom{10}{3}$ for the total selections, then use the multiplication rule or the complement for each event.
 
-**Steps:**
+**Work it through**
 1. Compute $n(\Omega)$.
 2. Part b): choose $2$ white marbles, then $1$ black marble.
 3. Part c): the complement of $C$ is exactly $A$.
@@ -493,7 +493,7 @@ So $P(A)=\dfrac16$, $P(B)=\dfrac12$ and $P(C)=\dfrac56$.
 **Answer.** a) $\dfrac16$; b) $\dfrac12$; c) $\dfrac56$.
 :::
 
-### Applying
+### Putting the ideas to work
 
 :::exercise
 Six different books, $2$ on Maths, $2$ on Physics and $2$ on Chemistry, are put in a row on a shelf in random order. Find the probability of each event:
@@ -503,9 +503,9 @@ a) $A$: "The two Maths books are next to each other";
 b) $B$: "The two books on each subject are next to each other".
 
 ::hint
-**What you need:** Permutations $n!$; tie the objects that must be together into one block.
+Treat books that must stay together as one block. Remember to count the different orders within each block.
 
-**Steps:**
+**Work it through**
 1. $n(\Omega)=6!$.
 2. Part a): one Maths block and the $4$ other books, times the number of orders inside the block.
 3. Part b): three blocks, each with $2$ orders inside.
@@ -528,9 +528,9 @@ So $P(A)=\dfrac13$ and $P(B)=\dfrac{1}{15}$.
 The class music group has $6$ boys and $8$ girls. Four of them are chosen at random to sing together. Find the probability that more girls than boys are chosen.
 
 ::hint
-**What you need:** Combinations; the addition rule for separate cases.
+Split the selection into separate non-overlapping cases, count each one with combinations, and add the results.
 
-**Steps:**
+**Work it through**
 1. $n(\Omega)=\binom{14}{4}$.
 2. "More girls than boys" with $4$ people: $3$ girls and $1$ boy, or $4$ girls.
 3. Count each case and add.
@@ -560,9 +560,9 @@ a) Find the probability that the student answers at least one question correctly
 b) Find the probability that the student answers all $5$ questions correctly. What does the principle of small probability say about this?
 
 ::hint
-**What you need:** The multiplication rule $n(\Omega)=4^5$; the complement; the principle of small probability.
+There are $4^5$ equally likely answer patterns. Would counting the opposite event save you some work?
 
-**Steps:**
+**Work it through**
 1. Each outcome is a sequence of $5$ choices, each with $4$ possibilities.
 2. The complement of "at least one correct" is "all $5$ wrong".
 3. All $5$ correct is a single outcome.
@@ -591,9 +591,9 @@ a) $A$: "Nobody takes her own hat";
 b) $B$: "Exactly one of them takes her own hat".
 
 ::hint
-**What you need:** Tree diagrams; permutations $3!$.
+Sketch a quick tree diagram or use $3!$ permutations to make sure you capture every possible ordering.
 
-**Steps:**
+**Work it through**
 1. Draw a tree: Lan chooses first ($3$ branches), then Mai ($2$ branches), and Ngoc gets the last hat.
 2. Write each outcome as a triple (Lan's hat, Mai's hat, Ngoc's hat).
 3. Mark the branches that satisfy each event.
@@ -615,9 +615,9 @@ So $P(A)=\dfrac13$ and $P(B)=\dfrac12$.
 A batch of $15$ products contains $2$ faulty ones. An inspector takes $3$ products at random at the same time. If all $3$ are good, the batch is accepted; otherwise it is sent back. Find the probability that the batch is accepted and the probability that it is sent back.
 
 ::hint
-**What you need:** Combinations; the complement.
+Use combinations to count the selections, and switch to the complement whenever counting unwanted cases is faster.
 
-**Steps:**
+**Work it through**
 1. $n(\Omega)=\binom{15}{3}$.
 2. "Accepted": the $3$ products come from the $13$ good ones.
 3. "Sent back" is the complement.
@@ -636,15 +636,15 @@ So the probability that the batch is accepted is $\dfrac{22}{35}$ and the probab
 **Answer.** Accepted: $\dfrac{22}{35}$; sent back: $\dfrac{13}{35}$.
 :::
 
-### Challenge
+### Challenge questions
 
 :::exercise
 Three fair dice are rolled together. Which is more likely, "The total score is $9$" or "The total score is $10$"? Find the probability of each event.
 
 ::hint
-**What you need:** $n(\Omega)=6^3$; the orders of a triple of numbers.
+Group the rolls by their three scores, then count the distinct orders. What changes when two scores coincide?
 
-**Steps:**
+**Work it through**
 1. List the ways of writing $9$ and $10$ as a sum of three numbers from $1$ to $6$, ignoring order.
 2. Three different numbers give $6$ ordered outcomes, exactly two equal numbers give $3$, three equal numbers give $1$.
 3. Add up, divide by $216$ and compare.
@@ -678,9 +678,9 @@ a) $M$: "The three vertices chosen form a right-angled triangle";
 b) $K$: "The three vertices chosen form a triangle none of whose sides is a side of the octagon".
 
 ::hint
-**What you need:** A triangle inscribed in a circle is right-angled exactly when one of its sides is a diameter; combinations; the complement.
+For part a), look for diameters. For part b), count the triangles that share one or two sides with the octagon.
 
-**Steps:**
+**Work it through**
 1. $n(\Omega)=\binom{8}{3}$.
 2. Part a): $4$ diagonals pass through $O$; choose one diameter, then the third vertex.
 3. Part b): count the triangles with exactly $2$ and exactly $1$ side on the octagon, then take the complement.
@@ -705,6 +705,14 @@ So $P(M)=\dfrac37$ and $P(K)=\dfrac27$.
 **Answer.** a) $\dfrac37$; b) $\dfrac27$.
 :::
 
-## A last word
+## Check your understanding
 
-Every classical probability problem follows the same road: state the experiment clearly, count the sample space, check that the outcomes are equally likely, count the favourable outcomes, and divide. Two questions keep you from most mistakes: "does order matter?" and "can I use the complement?". When something still feels shaky, go back to [Events and the classical definition of probability](lesson:events-classical-probability) and [Practising classical probability](lesson:probability-practice), and revise the counting formulas in [Permutations, arrangements and combinations](lesson:permutations-combinations). Next time you play a game with dice or draw lots, try working out who has the advantage: probability will soon feel much closer to everyday life.
+Count the outcomes in the sample space and check that they’re equally likely before dividing. For an ‘at least one’ question, consider counting the cases where the event never happens.
+
+If you roll a three and a four, does swapping the dice change the total? Does it change the ordered pair? Your sample space needs to reflect that distinction.
+
+**Related lessons**
+
+- [Events and the classical definition of probability](lesson:events-classical-probability)
+- [Practising classical probability](lesson:probability-practice)
+- [Permutations, arrangements and combinations](lesson:permutations-combinations)

@@ -3,7 +3,7 @@ title: Linear inequalities in two variables
 slug: linear-inequalities-two-variables-grade-10
 grade: 10
 chapter: linear-inequalities
-description: Theory of linear inequalities and systems in two variables, seven problem types with worked examples, and practice exercises.
+description: "Turn practical constraints into inequalities, shade the feasible region and compare profits or costs at its vertices. Includes 9 worked examples and 10 practice questions with hints and solutions."
 minutes: 140
 ---
 
@@ -16,9 +16,9 @@ minutes: 140
 - Solve real-life problems about production, diets and profit by setting up a system of inequalities.
 :::
 
-A small workshop makes two kinds of product. Each one uses machine time and materials, and both are limited. The owner's question is an everyday one: how many of each should we make per day to earn the most? Every "no more than" limit is a linear inequality in two variables, the whole set of limits is a system, and the answer sits at one of a few "corners" of the solution region.
+A workshop makes two styles of bookshelf. Both need timber and time on the same machine. How many of each can the workshop make in a day? Each limit rules out part of a graph, and the overlap shows which plans are possible.
 
-Read the Key facts first and pause at the "why" lines. Then go through the problem types one by one: read the method, and follow each worked example slowly, paying attention to how it is set out. There are no figures in this handbook, so keep some squared paper handy and sketch each region from its description. For the practice, work on paper first, open the hint only when you are really stuck, and open the solution only once you have an answer of your own.
+**Try this.** Test the origin if it lies off the boundary. If the line passes through the origin, choose another point off the line. Does the shaded side agree with your test?
 
 ## Key facts
 
@@ -103,22 +103,23 @@ Method:
 
 When the region is not a polygon but stretches out without end (an unbounded region), $F$ may have no maximum or no minimum; in that case you cannot conclude from the table of vertex values alone.
 
-## Common problem types
+## Worked examples by topic
 
 ### Type 1. Recognising linear inequalities in two variables
 
-**Method.**
+**How to start**
 1. Simplify the inequality (expand, move terms across, collect).
 2. Check that it has the form $ax+by<c$ (or $>, \le, \ge$): no $x^2$, $y^2$ or $xy$, no variable in a denominator or under a root.
 3. Check that $a$ and $b$ are not both $0$. When a coefficient contains a parameter $m$, find the values of $m$ that make these conditions hold.
 
-:::example Which are linear inequalities in two variables?
-a) Which of the following are linear inequalities in two variables?
+:::example Spotting linear inequalities in two variables
+a) State which of the following are linear inequalities in two variables.
 $$(1)\ 2x-7y>3;\quad (2)\ x^2+y\le 1;\quad (3)\ 3y-1\ge 0;\quad (4)\ \dfrac{2}{x}+y<1;\quad (5)\ x(y+2)-xy\le 5.$$
 
 b) Find $m$ so that $(m-1)x^2+2x-3y\le 4$ is a linear inequality in two variables.
 
-**Solution.**
+**Solution**
+
 a) Inequality $(1)$ has the form $ax+by>c$ with $a=2$, $b=-7$, $c=3$. Inequality $(3)$ can be written as $0x+3y\ge 1$, where $a=0$ and $b=3$ are not both $0$. Both are linear inequalities in two variables.
 
 Inequality $(2)$ contains $x^2$ and inequality $(4)$ has $x$ in a denominator, so neither is linear.
@@ -138,17 +139,18 @@ Many students think $3y-1\ge 0$ "has only one variable" and so is not a linear i
 
 ### Type 2. Checking whether a pair is a solution of an inequality or a system
 
-**Method.**
+**How to start**
 1. Substitute $x=x_0$, $y=y_0$ into **each** inequality.
 2. Work it out and compare, paying attention to strict ($<, >$) or non-strict ($\le, \ge$) signs.
 3. The pair is a solution of the system if and only if it satisfies every inequality; failing one is enough to rule it out.
 
-:::example Which pairs solve the system?
+:::example Testing ordered pairs in a system
 Consider the system
 $$\begin{cases} x+2y\le 7\\ 3x-y>1\\ y\ge 0.\end{cases}$$
 Which of the pairs $(1, 2)$, $(2, 1)$, $(3, 3)$, $(4, -1)$, $(3, 2)$ are solutions of the system?
 
-**Solution.**
+**Solution**
+
 For $(1, 2)$: $1+2\cdot 2=5\le 7$ (true), but $3\cdot 1-2=1>1$ (false). So $(1, 2)$ is not a solution.
 
 For $(2, 1)$: $2+2=4\le 7$ (true), $6-1=5>1$ (true), $1\ge 0$ (true). So $(2, 1)$ is a solution.
@@ -168,15 +170,16 @@ The pair $(1, 2)$ lies on the line $3x-y=1$; with the strict sign $>$, a point o
 
 ### Type 3. Finding the solution region of one inequality
 
-**Method.**
+**How to start**
 1. Write the boundary line $d: ax+by=c$ and find two of its points.
 2. Choose a test point not on $d$ (usually $O$) and substitute it into the inequality.
 3. Conclude: the solution region is the half-plane bounded by $d$ that contains (or does not contain) the test point, boundary included (signs $\le, \ge$) or not included (signs $<, >$).
 
-:::example The origin is not in the region
+:::example What if the origin lies outside the region?
 Find the solution region of the inequality $2x-5y>10$.
 
-**Solution.**
+**Solution**
+
 The boundary of the region is the line $d: 2x-5y=10$.
 
 Putting $y=0$ gives $2x=10$, $x=5$; putting $x=0$ gives $-5y=10$, $y=-2$. So $d$ passes through $A(5, 0)$ and $B(0, -2)$.
@@ -186,10 +189,11 @@ The point $O(0, 0)$ is not on $d$. Substituting it into the inequality gives $2\
 So the solution region is the half-plane bounded by $d: 2x-5y=10$ (the line through $A(5, 0)$ and $B(0, -2)$) that does not contain the origin $O$, boundary $d$ not included (because the sign is $>$).
 :::
 
-:::example The boundary passes through the origin
+:::example Choosing a test point when the line passes through the origin
 Find the solution region of the inequality $4x+y<0$.
 
-**Solution.**
+**Solution**
+
 The boundary of the region is the line $d: 4x+y=0$. It passes through $O(0, 0)$ and $C(1, -4)$, since $4\cdot 1+(-4)=0$.
 
 Since $O$ lies on $d$, we cannot use $O$ as the test point. Choose $M(1, 0)$, which is not on $d$ because $4\cdot 1+0=4\neq 0$.
@@ -207,18 +211,19 @@ If in the example above you still substitute $O(0, 0)$, you get $0<0$, which is 
 
 ### Type 4. Finding the solution region of a system and its vertices
 
-**Method.**
+**How to start**
 1. For each inequality, find its half-plane (bounded by which line, containing which point).
 2. The solution region of the system is the common part of these half-planes.
 3. Find the intersection point of each pair of boundary lines by solving a pair of simultaneous equations; keep only the points that satisfy **every** inequality of the system. These are the vertices.
 4. List the vertices in a table and describe the region in words.
 
-:::example The solution region is a triangle
+:::example Sketching a triangular solution region
 Find the solution region of the system
 $$\begin{cases} 2x-y\le 4\\ x-3y\ge -8\\ x+2y\ge 2\end{cases}$$
 and the coordinates of its vertices.
 
-**Solution.**
+**Solution**
+
 Let $d_1: 2x-y=4$, $d_2: x-3y=-8$, $d_3: x+2y=2$. Substitute $O(0, 0)$ into each inequality:
 
 $0\le 4$ and $0\ge -8$ are true, while $0\ge 2$ is false. So the regions of the first two inequalities are the half-planes bounded by $d_1$ and by $d_2$ that contain $O$; the region of the third is the half-plane bounded by $d_3$ that does not contain $O$; all boundaries are included.
@@ -240,15 +245,16 @@ For instance, if a system contains $x\ge 0$, $y\ge 1$ and $x-y\le 2$, the lines 
 
 ### Type 5. Writing a system for a given region
 
-**Method.**
+**How to start**
 1. Write the equation of the line containing each edge (boundary) in the form $ax+by=c$. For a line through two points, you can find $a, b$ by substituting both points into $ax+by=c$.
 2. Take a point that is certainly inside the region (a vertex not on the edge in question, or $O$) and substitute it into $ax+by$ to see which sign to use.
 3. Use $\le, \ge$ if the boundary is included and $<, >$ if it is not.
 
-:::example A system whose region is a triangle
+:::example Finding the vertices of a triangular region
 The triangle $ABC$ has $A(1, 1)$, $B(5, 1)$, $C(1, 4)$. Write a system of linear inequalities in two variables whose solution region is the triangle $ABC$, edges included.
 
-**Solution.**
+**Solution**
+
 The edge $AB$ lies on the line $y=1$. The point $C(1, 4)$ has $y=4>1$, so the triangle lies in the half-plane $y\ge 1$.
 
 The edge $AC$ lies on the line $x=1$. The point $B(5, 1)$ has $x=5>1$, so the triangle lies in the half-plane $x\ge 1$.
@@ -265,16 +271,17 @@ $$\begin{cases} x\ge 1\\ y\ge 1\\ 3x+4y\le 19.\end{cases}$$
 
 ### Type 6. Maximum and minimum of $F=ax+by$ on a polygonal region
 
-**Method.**
+**How to start**
 1. Find the solution region of the system and the vertices of the polygon (Type 4).
 2. Work out $F$ at each vertex.
 3. Compare: the maximum and minimum of $F$ on the region are the largest and smallest values found; say at which vertex each occurs.
 
-:::example The minimum is reached along a whole edge
+:::example When a whole edge gives the minimum
 Find the maximum and minimum values of $F=x+2y$ on the solution region of the system
 $$\begin{cases} 2x-y\le 4\\ x-3y\ge -8\\ x+2y\ge 2.\end{cases}$$
 
-**Solution.**
+**Solution**
+
 By the example in Type 4, the solution region is the triangle with vertices $A(2, 0)$, $B(4, 4)$, $C(-2, 2)$.
 
 We work out $F$ at the vertices:
@@ -291,13 +298,13 @@ Working out $F$ at $O(0, 0)$ or at a few convenient points and taking the larges
 
 ### Type 7. Real-life problems: production, diets, profit
 
-**Method.**
+**How to start**
 1. Name the unknowns $x, y$ with their units and the conditions $x\ge 0$, $y\ge 0$.
 2. Put the data in a table, turn each limit into an inequality and collect them into a system.
 3. Write the profit or cost $F=ax+by$.
 4. Find the vertices of the region, work out $F$ at each vertex and answer in words.
 
-:::example A production plan with the largest profit
+:::example Choosing the most profitable production plan
 A furniture workshop makes two kinds of bookshelf: type I and type II. Each shelf goes through three stages, taking the following numbers of hours:
 
 | Stage | Type I | Type II | Maximum hours per day |
@@ -308,7 +315,8 @@ A furniture workshop makes two kinds of bookshelf: type I and type II. Each shel
 
 Each type I shelf makes a profit of $60$ thousand đồng and each type II shelf a profit of $80$ thousand đồng. How many shelves of each type should the workshop make per day to maximise its profit? What is that profit?
 
-**Solution.**
+**Solution**
+
 Let $x$ and $y$ be the numbers of type I and type II shelves made in one day ($x\ge 0$, $y\ge 0$).
 
 The cutting time is $x+y$, the assembly time is $x+3y$ and the painting time is $2x+y$. We have the system
@@ -342,7 +350,8 @@ So the workshop should make $3$ type I shelves and $7$ type II shelves per day, 
 :::example Mixing feed at the lowest cost
 A farm mixes chicken feed from two kinds of bran, I and II. Each kilogram of bran I contains $2$ units of protein and $1$ unit of fibre; each kilogram of bran II contains $1$ unit of protein and $2$ units of fibre. Each batch needs at least $8$ units of protein and $7$ units of fibre; the store has only $5$ kg of bran I and $6$ kg of bran II. Bran I costs $20$ thousand đồng per kg and bran II costs $15$ thousand đồng per kg. How many kilograms of each should be used per batch to keep the cost as low as possible?
 
-**Solution.**
+**Solution**
+
 Let $x$ and $y$ (kg) be the amounts of bran I and bran II used in one batch.
 
 From the problem we have the system
@@ -376,7 +385,7 @@ Limits such as "the store has only $5$ kg" or "the number of items cannot be neg
 
 ## Practice
 
-### Basic
+### Getting started
 
 :::exercise
 Consider the system
@@ -384,9 +393,9 @@ $$\begin{cases} 2x+y\le 6\\ x-y>-1.\end{cases}$$
 Which of the pairs $(1, 1)$, $(2, 3)$, $(0, 1)$, $(3, -2)$ are solutions of the system?
 
 ::hint
-**What you need:** a pair is a solution of a system when it satisfies every inequality of the system.
+Substitute the pair into every inequality in the system to check whether all of them hold true.
 
-**Steps:**
+**Work it through**
 1. Substitute each pair into $2x+y$ and compare with $6$.
 2. Substitute into $x-y$ and compare with $-1$, remembering that $>$ is strict.
 
@@ -408,9 +417,9 @@ So the solutions of the system are $(1, 1)$ and $(3, -2)$.
 Find the solution region of the inequality $x-2y\le 4$: give the boundary line, two of its points, the test point and your conclusion.
 
 ::hint
-**What you need:** the steps for finding the solution region of a linear inequality in two variables.
+Draw the boundary line first, then test one point off the line to see which side to keep.
 
-**Steps:**
+**Work it through**
 1. Find where $x-2y=4$ meets the two axes.
 2. Substitute $O(0, 0)$ into the inequality.
 3. The sign $\le$ tells you whether the boundary is included.
@@ -433,9 +442,9 @@ So the solution region is the half-plane bounded by $d: x-2y=4$ that contains th
 Find the solution region of the inequality $3x+2y>0$.
 
 ::hint
-**What you need:** when the boundary passes through the origin, the test point must be a point other than $O$.
+The boundary passes through the origin. Choose a test point that lies strictly to one side of the line.
 
-**Steps:**
+**Work it through**
 1. Find another point of the line $3x+2y=0$ besides $O$.
 2. Use the test point $(1, 0)$.
 3. Conclude, remembering that the sign is strict.
@@ -457,14 +466,14 @@ So the solution region is the half-plane bounded by $d: 3x+2y=0$ that contains $
 :::exercise
 Consider the system
 $$\begin{cases} x\ge 0\\ y\ge 0\\ 2x+3y\le 12\\ x\le 3.\end{cases}$$
-a) Find the coordinates of the vertices of the solution region.
+a) Work out the coordinates of the vertices of the solution region.
 
 b) Find the maximum and minimum values of $F=3x+y$ on the solution region.
 
 ::hint
-**What you need:** a vertex is the intersection of two boundary lines that satisfies the whole system; $F=ax+by$ reaches its maximum and minimum at vertices.
+Find the intersections that satisfy every inequality. Compare the values of $F=ax+by$ at those vertices.
 
-**Steps:**
+**Work it through**
 1. Find where $2x+3y=12$ meets $x=0$ and $x=3$.
 2. Add the vertices $(0, 0)$ and $(3, 0)$.
 3. Work out $F$ at the four vertices and compare.
@@ -484,16 +493,16 @@ So the maximum value of $F$ is $11$, reached at $(3, 2)$; the minimum value of $
 **Answer.** a) $(0, 0)$, $(3, 0)$, $(3, 2)$, $(0, 4)$; b) maximum $11$ at $(3, 2)$, minimum $0$ at $(0, 0)$.
 :::
 
-### Applying
+### Putting the ideas to work
 
 :::exercise
 Find all values of $m$ for which the pair $(1, 2)$ is a solution of the system
 $$\begin{cases} mx+y\le 5\\ x+my>-3.\end{cases}$$
 
 ::hint
-**What you need:** a pair is a solution of a system when it satisfies all the inequalities at once.
+A solution has to satisfy all the inequalities at once. Can you rule out any pairs straight away?
 
-**Steps:**
+**Work it through**
 1. Substitute $x=1$, $y=2$ into both inequalities to get two inequalities in $m$.
 2. Solve each one and take the values common to both.
 
@@ -512,9 +521,9 @@ So the pair $(1, 2)$ is a solution of the system if and only if $-2<m\le 3$.
 In the coordinate plane, the triangle $OBC$ has $O(0, 0)$, $B(6, 0)$, $C(2, 4)$. Write a system of linear inequalities in two variables whose solution region is the triangle $OBC$, edges included.
 
 ::hint
-**What you need:** each edge lies on a boundary line; the sign of each inequality is decided by a vertex not on that edge.
+Find the equation of each boundary edge, then test an opposite vertex to decide the inequality sign.
 
-**Steps:**
+**Work it through**
 1. Write the equations of the lines $OB$, $OC$ and $BC$.
 2. For each line, substitute the remaining vertex to choose between $\le$ and $\ge$.
 
@@ -534,14 +543,14 @@ $$\begin{cases} y\ge 0\\ 2x-y\ge 0\\ x+y\le 6.\end{cases}$$
 :::exercise
 Consider the system
 $$\begin{cases} x+2y\ge 2\\ x-2y\le 2\\ x+y\le 8\\ 4x-3y\ge -3.\end{cases}$$
-a) Find the coordinates of the vertices of the solution region, given that it is a quadrilateral.
+a) Given that the solution region is a quadrilateral, find the coordinates of its vertices.
 
 b) Find the maximum and minimum values of $F=x-y$ on the solution region.
 
 ::hint
-**What you need:** a vertex is the intersection of two neighbouring boundary lines that satisfies the whole system.
+Solve the boundary equations in pairs. Keep only the intersections that satisfy the whole system.
 
-**Steps:**
+**Work it through**
 1. Find the intersection of each pair of neighbouring boundary lines (four pairs).
 2. Substitute each point into all four inequalities to check it.
 3. Work out $F$ at the four vertices.
@@ -573,9 +582,9 @@ So the maximum value of $F$ is $4$, reached at $(6, 2)$; the minimum value of $F
 A farming household has $8$ hectares of land on which to grow maize and soya beans. Each hectare of maize needs $2$ days of labour, each hectare of soya beans needs $3$ days of labour, and the household has at most $18$ days of labour. Each hectare of maize makes a profit of $12$ million đồng and each hectare of soya beans a profit of $15$ million đồng. How many hectares of each crop should the household grow to maximise its profit?
 
 ::hint
-**What you need:** set up a system from the limits; the largest profit occurs at a vertex of the region.
+Turn each daily limit into an inequality, sketch the region, and test the profit at every vertex.
 
-**Steps:**
+**Work it through**
 1. Let $x$, $y$ (ha) be the areas of maize and soya beans; write the limits on land and on labour.
 2. Find the vertices of the region.
 3. Work out the profit $F=12x+15y$ at each vertex.
@@ -602,7 +611,7 @@ So the household should grow $6$ ha of maize and $2$ ha of soya beans, giving th
 **Answer.** $6$ ha of maize and $2$ ha of soya beans; profit $102$ million đồng.
 :::
 
-### Challenge
+### Challenge questions
 
 :::exercise
 Let $D$ be the solution region of the system
@@ -614,9 +623,9 @@ a) Prove that $F$ has no maximum value on $D$.
 b) Find the minimum value of $F$ on $D$.
 
 ::hint
-**What you need:** $D$ is unbounded, so it is not a polygonal region; you have to prove the result directly.
+The region extends indefinitely. Can you find points where the objective keeps growing and use the inequalities to prove a lower bound?
 
-**Steps:**
+**Work it through**
 1. For a), look at the points $(t, 0)$ with $t\ge 6$.
 2. For b), find the corner points of $D$ and the values of $F$ there.
 3. Find two numbers $p, q\ge 0$ with $2x+3y=p(x+y)+q(x+3y)$, then use two inequalities of the system to bound $F$ from below.
@@ -644,9 +653,9 @@ $$\begin{cases} x\ge 0,\ y\ge 0\\ 2x+y\le 8\\ x+3y\le 9.\end{cases}$$
 Find $m$ so that the maximum value of $F=x+my$ on the solution region of the system is $6$.
 
 ::hint
-**What you need:** the maximum of $F$ on a polygonal region is the largest of the values of $F$ at the vertices.
+Which vertices could give a value of $6$? Make sure no other vertex gives a higher value for the same $m$.
 
-**Steps:**
+**Work it through**
 1. Find the four vertices of the region.
 2. Write $F$ at each vertex in terms of $m$.
 3. Try each vertex that could give the maximum $6$, then check that the other vertices do not exceed $6$.
@@ -670,6 +679,14 @@ So $m=\dfrac32$.
 **Answer.** $m=\dfrac32$.
 :::
 
-## A last word
+## Check your understanding
 
-Think back to the small workshop at the start: out of countless possible plans, the best one sits at a vertex of the solution region. Remember the chain of ideas: each inequality is a half-plane, a system is their common part, a vertex is an intersection point that satisfies the whole system, and the maximum and minimum are found at the vertices. Add two habits: the test point must not lie on the boundary, and every intersection point must be substituted back into the whole system. If anything still feels shaky, look again at the lessons [Linear inequalities in two variables](lesson:linear-inequality-two-variables), [Systems of linear inequalities in two variables](lesson:systems-linear-inequalities) and [Equation of a line](lesson:equation-of-a-line). Then take some squared paper, redraw the region of each example yourself, and redo the exercises where you needed the hint; after a few sketches by hand it will start to feel natural.
+Check each candidate vertex against every constraint. On a closed, bounded polygonal region, a linear objective reaches its maximum and minimum at vertices. Several points can tie.
+
+Slide a line of constant profit across the feasible region. What happens if the last line touches a whole edge instead of a single corner?
+
+**Related lessons**
+
+- [Linear inequalities in two variables](lesson:linear-inequality-two-variables)
+- [Systems of linear inequalities in two variables](lesson:systems-linear-inequalities)
+- [Equation of a line](lesson:equation-of-a-line)

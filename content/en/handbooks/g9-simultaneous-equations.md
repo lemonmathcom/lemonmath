@@ -3,20 +3,16 @@ title: "Systems of Two Linear Equations in Two Variables"
 slug: "systems-of-two-linear-equations-in-two-variables"
 grade: 9
 chapter: "g9-simultaneous-equations"
-description: "A self-study guide to systems of two linear equations in two variables, substitution, elimination, classifying solutions and solving real-world problems by forming systems."
+description: "Solve simultaneous linear equations by substitution or elimination and decide how many solutions a system has. Includes 4 worked examples and 10 practice questions with hints and solutions."
 ---
 
-## 1. Introduction
+## 1. Getting started
 
-If you know the total number of products and their combined cost, can you determine how many products of each type were purchased? If you know the perimeter of a rectangle and the difference between its length and width, can you determine its dimensions?
+You’ve bought two types of notebook at different prices. You know the price of each type, how many notebooks you bought altogether and the total bill. Can you work out how many of each type you took home?
 
-These problems have something in common: they involve two unknown quantities and two relationships between them.
+**Try this.** Substitute your values into both original equations. A pair can satisfy one equation perfectly and still fail the other.
 
-A system of two linear equations in two variables is a mathematical tool that allows you to express these relationships and find a solution systematically.
-
-In Grade 9 mathematics under Vietnam's 2018 General Education Curriculum, you need to master substitution, elimination and the application of simultaneous equations to real-world situations.
-
-## 2. Essential knowledge
+## 2. Key ideas
 
 ### 2.1. Linear equations in two variables
 
@@ -100,16 +96,16 @@ A solution that is algebraically correct may still be unsuitable for the problem
 
 ### Type 1. Solving systems by substitution
 
-**How to recognise it:** One equation already has the form $x=ay+b$ or $y=ax+b$, or one variable has a coefficient of $1$ or $-1$.
+**What to look for.** One equation already has the form $x=ay+b$ or $y=ax+b$, or one variable has a coefficient of $1$ or $-1$.
 
-**Steps:**
+**Work it through**
 
 1. Choose the equation in which it is easiest to isolate a variable.
 2. Substitute the expression into the remaining equation.
 3. Solve the resulting equation in one variable.
 4. Find the second variable and check the solution.
 
-:::example Substituting an expression into an equation
+:::example Substituting one expression into another equation
 
 Solve the system:
 
@@ -141,16 +137,16 @@ Hence, the system has the unique solution $(x,y)=(3,2)$.
 
 ### Type 2. Solving systems by elimination
 
-**How to recognise it:** The coefficients of one variable are equal, opposite or easily transformed into equal or opposite coefficients.
+**What to look for.** The coefficients of one variable are equal, opposite or easily transformed into equal or opposite coefficients.
 
-**Steps:**
+**Work it through**
 
 1. Choose the variable to eliminate.
 2. Multiply the equations by suitable numbers if necessary.
 3. Add or subtract the equations to eliminate the chosen variable.
 4. Find both variables and check the solution.
 
-:::example Creating opposite coefficients
+:::example Eliminating a variable with opposite coefficients
 
 Solve the system:
 
@@ -166,7 +162,7 @@ $19x=38$.
 
 Therefore, $x=2$.
 
-Substitute into the first original equation:
+Substitute this value into the first equation:
 
 $3\cdot2+2y=4$.
 
@@ -184,16 +180,16 @@ Hence, the unique solution is $(2,-1)$.
 
 ### Type 3. Determining the number of solutions of systems with parameters
 
-**How to recognise it:** One or more coefficients contain parameters, and the problem asks when the system has a unique solution, no solution or infinitely many solutions.
+**What to look for.** One or more coefficients contain parameters, and the problem asks when the system has a unique solution, no solution or infinitely many solutions.
 
-**Steps:**
+**Work it through**
 
 1. Eliminate one variable using an appropriate transformation.
 2. Identify parameter values that make the remaining coefficient equal to zero.
 3. Consider each case separately.
 4. Find the solution or state the number of solutions.
 
-:::example Classifying a system with two parameters
+:::example How two parameters affect the number of solutions
 
 Consider the system:
 
@@ -201,7 +197,7 @@ $\begin{cases}2x-y=4\\4x+my=k\end{cases}$.
 
 Here, $m,k$ are real parameters.
 
-Subtract twice the first equation from the second equation:
+Subtract twice the first equation from the second:
 
 $(m+2)y=k-8$.
 
@@ -231,18 +227,18 @@ The important point is to consider the case $m=-2$ before dividing by $m+2$.
 
 ### Type 4. Solving real-world problems by forming systems
 
-**How to recognise it:** The problem contains two unknown quantities and provides two relationships that allow you to form a system of equations.
+**What to look for.** The problem contains two unknown quantities and provides two relationships that allow you to form a system of equations.
 
-**Steps:**
+**Work it through**
 
 1. Define two variables and state appropriate restrictions.
 2. Form an equation for each piece of information.
 3. Solve the system.
 4. Check the restrictions and answer using the appropriate real-world units.
 
-:::example Finding the quantities of two types of notebooks
+:::example How many notebooks of each type did the group buy?
 
-A group purchases a total of $15$ notebooks. One type costs $12\,000$ Vietnamese dong each, and the other costs $17\,000$ dong each. The total cost is $210\,000$ dong. Find the number of notebooks of each type.
+A group buys $15$ notebooks. One type costs $12\,000$ Vietnamese dong each, and the other costs $17\,000$ dong each. The total cost is $210\,000$ dong. Find the number of notebooks of each type.
 
 Let $x,y$ represent the numbers of notebooks of the first and second types, respectively.
 
@@ -312,12 +308,13 @@ You must substitute your result into both original equations and check any real-
 
 Choose a method based on the structure of each system rather than automatically using the same method for every problem.
 
-### Level 1. Recognition
+### Level 1. Spot the pattern
 
 :::exercise
 Which of the ordered pairs $(3,1)$, $(2,3)$ and $(4,2)$ is a solution of the system $\begin{cases}2x+y=7\\x-y=2\end{cases}$?
 ::hint
-Substitute each ordered pair into both equations.
+Check each ordered pair in both equations. Does any pair work in just one of them?
+
 ::solution
 For $(3,1)$: $2\cdot3+1=7$ and $3-1=2$. This ordered pair satisfies both equations.
 
@@ -325,17 +322,18 @@ For $(2,3)$: $2\cdot2+3=7$, but $2-3=-1\ne2$.
 
 For $(4,2)$: $4-2=2$, but $2\cdot4+2=10\ne7$.
 
-Therefore, among the three given ordered pairs, only $(3,1)$ is a solution of the system.
+Only $(3,1)$ is a solution of the system.
 :::
 
 :::exercise
-Determine the number of solutions of the following systems:
+How many solutions does each of the following systems have?
 
 a) $\begin{cases}x+2y=5\\2x+4y=10\end{cases}$.
 
 b) $\begin{cases}3x-y=1\\6x-2y=5\end{cases}$.
 ::hint
-Compare the second equation with twice the first equation.
+Double the first equation and compare its coefficients and constant term directly with the second equation.
+
 ::solution
 a) The second equation is twice the first equation. The equations are equivalent, so the system has infinitely many solutions.
 
@@ -346,12 +344,13 @@ b) Subtracting twice the first equation from the second equation gives $0=3$.
 This is a false statement, so the system has no solution.
 :::
 
-### Level 2. Understanding
+### Level 2. Explain your reasoning
 
 :::exercise
 Solve $\begin{cases}y=3x-4\\2x+y=11\end{cases}$ using substitution.
 ::hint
-Substitute $y=3x-4$ into the second equation.
+Replace $y$ with $3x-4$ in the second equation so you have a single equation in $x$ to solve.
+
 ::solution
 We obtain:
 
@@ -369,7 +368,8 @@ Hence, the unique solution is $(3,5)$.
 :::exercise
 Solve $\begin{cases}2x+3y=2\\4x-3y=22\end{cases}$ using elimination.
 ::hint
-The coefficients of $y$ are opposite.
+Notice that the $y$-terms have opposite coefficients, so adding the two equations will eliminate $y$ straight away.
+
 ::solution
 Adding the equations gives:
 
@@ -391,7 +391,8 @@ Hence, the unique solution is $(4,-2)$.
 :::exercise
 Solve the system $\begin{cases}\dfrac x2+\dfrac y3=2\\\dfrac x2-\dfrac y3=1\end{cases}$.
 ::hint
-Try adding the equations to find $x$, then subtracting them to find $y$.
+Add the equations to eliminate one unknown. Which unknown disappears if you subtract them instead?
+
 ::solution
 Add the equations:
 
@@ -412,12 +413,13 @@ $\dfrac32-\dfrac12=1$.
 Hence, the system has the unique solution $(3,\dfrac32)$.
 :::
 
-### Level 3. Application
+### Level 3. Apply the method
 
 :::exercise
 Find $a,b$ so that the line $y=ax+b$ passes through the points $A(2,7)$ and $B(-1,1)$.
 ::hint
-Substitute the coordinates of each point into the equation of the line.
+Substitute each point's $x$ and $y$ coordinates into the line equation to form a pair of simultaneous equations.
+
 ::solution
 Since the line passes through $A(2,7)$, we have $2a+b=7$.
 
@@ -443,7 +445,8 @@ Hence, the required line is $y=2x+3$.
 :::exercise
 A rectangle has a perimeter of $54$ cm. Its length is $5$ cm greater than its width. Find its length, width and area.
 ::hint
-Half the perimeter equals the sum of the length and width.
+Halve the perimeter to get an equation for length plus width, then pair it with your second clue.
+
 ::solution
 Let the length and width be $x,y$ cm, respectively, where $x>y>0$.
 
@@ -467,7 +470,8 @@ Hence, the length is $16$ cm, the width is $11$ cm, and the area is $176\,\mathr
 :::exercise
 A sugar solution with a mass concentration of $10\%$ is mixed with a sugar solution of concentration $25\%$ to produce $600$ g of a $19\%$ solution. Assume there is no loss during mixing. Find the initial mass of each solution.
 ::hint
-Form one equation for the total mass and another for the total mass of sugar.
+Write one equation for the total mixture mass and a second equation for the total mass of sugar.
+
 ::solution
 Let $x,y$ be the masses of the two solutions in grams, respectively, where $x,y>0$.
 
@@ -478,8 +482,6 @@ $x+y=600$.
 The mass of sugar in the resulting solution is:
 
 $600\cdot19\%=114$ g.
-
-Therefore:
 
 $0.1x+0.25y=114$.
 
@@ -502,12 +504,13 @@ The final concentration is $\dfrac{114}{600}\cdot100\%=19\%$.
 Hence, we need $240$ g of the $10\%$ solution and $360$ g of the $25\%$ solution.
 :::
 
-### Level 4. Advanced application
+### Level 4. Take on a challenge
 
 :::exercise
 Consider the system $\begin{cases}mx+2y=6\\3x-y=1\end{cases}$, where $m$ is a real parameter. Determine when the system has a unique solution. Find $m$ so that this solution satisfies $x=y$.
 ::hint
-Use the second equation to express $y$ in terms of $x$, then substitute into the first equation.
+Rearrange the second equation to express $y$ in terms of $x$. After substitution, when does the coefficient of $x$ vanish?
+
 ::solution
 We have $y=3x-1$.
 
@@ -543,7 +546,8 @@ Hence, the system has a unique solution when $m\ne-6$, and the required value fo
 :::exercise
 Find all integers $k$ for which the system $\begin{cases}2x+3y=17\\x-y=k\end{cases}$ has a solution $(x,y)$ consisting of two positive integers.
 ::hint
-Use the first equation to restrict the possible positive integer values of $y$ and consider whether they are odd or even.
+Use the first equation to bound $y$. Which values leave a positive even number for $2x$?
+
 ::solution
 From $2x+3y=17$, we obtain:
 
@@ -576,15 +580,15 @@ Every ordered pair consists of two positive integers. Considering all three poss
 Therefore, $k\in\{-4,1,6\}$.
 :::
 
-## 6. Continue learning
+## 6. Keep learning
 
-Once you have mastered systems of two linear equations in two variables, continue exploring:
+For the notebook problem, check the total number of books and the total cost separately. The answer must also make sense as a count of whole notebooks.
+
+Use the same approach when you study these topics.
 
 - Linear equations and inequalities in one variable.
 - Linear functions and straight-line graphs.
 - Quadratic equations in one variable.
 - Real-world problems involving motion, work rates and proportions.
 
-When you encounter a new problem, identify the unknown quantities, establish the relationships between them and choose an appropriate solution method. This is the foundation of mathematical modelling.
-
-Revisit [Solving simultaneous equations](lesson:solving-simultaneous-equations), then take the [chapter review test](review:g9-simultaneous-equations). Choose a practice level below and try any missed questions again.
+Revisit [Solving simultaneous equations](lesson:solving-simultaneous-equations), then try the [chapter review test](review:g9-simultaneous-equations). Go back to any questions you missed and try them again without the hints.
