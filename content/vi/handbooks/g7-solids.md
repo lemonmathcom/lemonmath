@@ -345,4 +345,4 @@ Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài 
 
 - [Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác](lesson:g7-cuboids-and-cubes)
 
-Làm [bài kiểm tra ôn chương](review:g7-solids), rồi chọn mức luyện phù hợp bên dưới.
+Mở bài học trên và làm bài kiểm tra cuối bài. Chọn mức luyện tập bên dưới để ôn thêm.

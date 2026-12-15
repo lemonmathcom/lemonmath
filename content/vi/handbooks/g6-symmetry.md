@@ -363,4 +363,4 @@ Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài 
 
 - [Hình có trục đối xứng. Hình có tâm đối xứng](lesson:line-symmetry)
 
-Làm [bài kiểm tra ôn chương](review:g6-symmetry), rồi chọn mức luyện phù hợp bên dưới.
+Mở bài học trên và làm bài kiểm tra cuối bài. Chọn mức luyện tập bên dưới để ôn thêm.

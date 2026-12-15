@@ -386,4 +386,4 @@ Choose the lesson that covers the step you want to revisit. This guide adapts an
 
 - [Regular triangular pyramids. Regular square-based pyramids](lesson:regular-triangular-pyramids)
 
-Take the [chapter review test](review:g8-pyramids), then choose a practice level below.
+Open the lesson above and try its mini test, then choose a practice level below.

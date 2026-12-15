@@ -345,4 +345,4 @@ Choose the lesson that covers the step you want to revisit. This guide adapts an
 
 - [Cuboids and cubes. Right triangular prisms and right quadrilateral prisms](lesson:g7-cuboids-and-cubes)
 
-Take the [chapter review test](review:g7-solids), then choose a practice level below.
+Open the lesson above and try its mini test, then choose a practice level below.

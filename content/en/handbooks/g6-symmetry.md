@@ -363,4 +363,4 @@ Choose the lesson that covers the step you want to revisit. This guide adapts an
 
 - [Shapes with a line of symmetry. Shapes with a centre of symmetry](lesson:line-symmetry)
 
-Take the [chapter review test](review:g6-symmetry), then choose a practice level below.
+Open the lesson above and try its mini test, then choose a practice level below.

@@ -386,4 +386,4 @@ Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài 
 
 - [Hình chóp tam giác đều. Hình chóp tứ giác đều](lesson:regular-triangular-pyramids)
 
-Làm [bài kiểm tra ôn chương](review:g8-pyramids), rồi chọn mức luyện phù hợp bên dưới.
+Mở bài học trên và làm bài kiểm tra cuối bài. Chọn mức luyện tập bên dưới để ôn thêm.
