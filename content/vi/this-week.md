@@ -24,3 +24,21 @@ Bài: [Ôn tập chương Vectơ](review:vectors).
 Đọc phần **Ý chính từng bài** và **Sai lầm thường gặp**, rồi làm bài kiểm tra cuối trang trong 20 phút, không nhìn lời giải. Bài được chấm và quy ra thang 10. Câu nào sai thì mở lại đúng bài đó, làm lại phần **Luyện tập**, rồi làm lại bài kiểm tra sau 3 ngày.
 
 Xem thêm: [hướng dẫn kèm con 15 phút mỗi ngày](../phu-huynh/).
+
+## Tuần tới · 21–27/12/2026
+
+### Lớp 3 · Chia bi vào túi
+
+Có 6 hộp, mỗi hộp 8 viên bi. Em lấy ra 8 viên rồi chia đều số còn lại vào 5 túi. Mỗi túi có mấy viên bi? Em thử giải bằng cách vẽ các hộp trước khi tính.
+
+**Cùng kiểm tra.** Lấy ra 8 viên cũng như bớt một hộp. Còn đúng 5 hộp cho 5 túi, mỗi túi 8 viên. Thử lại bằng phép tính $8\times5+8=48=8\times6$.
+
+[Luyện bảng nhân 8 và bảng chia 8](lesson:eight-times-table)
+
+### Lớp 9 · Hai khu vườn hình vuông
+
+Hai khu vườn hình vuông có diện tích $72$ m² và $18$ m². Cạnh vườn lớn dài hơn cạnh vườn nhỏ bao nhiêu mét?
+
+**Cùng kiểm tra.** Hai cạnh dài $\sqrt{72}=6\sqrt2$ m và $\sqrt{18}=3\sqrt2$ m, nên chênh lệch là $3\sqrt2$ m. Bình phương từng độ dài để kiểm tra diện tích. Cần trừ hai độ dài sau khi lấy căn, vì $\sqrt{72}-\sqrt{18}\ne\sqrt{72-18}$.
+
+[Ôn chương căn thức](review:g9-roots)

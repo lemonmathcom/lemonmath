@@ -24,3 +24,21 @@ Page: [Vectors chapter review](review:vectors).
 Read **Key ideas, lesson by lesson** and **Common mistakes**, then take the chapter test at the bottom of the page in 20 minutes without looking at the solutions. It is marked and shown out of 10. For any question you get wrong, open that lesson again, redo its **Practice** section, then retake the test after 3 days.
 
 See also: [helping your child for 15 minutes a day](../parents/).
+
+## Next week · 21–27 December 2026
+
+### Grade 3 · Sharing marbles
+
+Six boxes each contain 8 marbles. Take out 8 marbles and share the rest equally among 5 bags. How many go in each bag? Draw the boxes before you calculate.
+
+**Check your answer.** Removing 8 marbles is like setting aside one box. Five boxes remain for five bags, so each bag gets 8 marbles. Check that $8\times5+8=48=8\times6$.
+
+[Practise the 8 times table and division by 8](lesson:eight-times-table)
+
+### Grade 9 · Two square gardens
+
+Two square gardens have areas of $72$ m² and $18$ m². How much longer is a side of the larger garden?
+
+**Check your answer.** The side lengths are $\sqrt{72}=6\sqrt2$ m and $\sqrt{18}=3\sqrt2$ m. Their difference is $3\sqrt2$ m. Square each length to check its area. Take the roots before subtracting because $\sqrt{72}-\sqrt{18}\ne\sqrt{72-18}$.
+
+[Review the chapter on roots](review:g9-roots)
