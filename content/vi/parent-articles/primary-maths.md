@@ -55,3 +55,5 @@ Bố mẹ có thể cùng con thử ba bước sau trên Lemonmath.
 Trước khi bước vào trung học cơ sở, con nên vững bốn điểm tựa: tính toán thành thạo với số tự nhiên, phân số và số thập phân; biết tự tóm tắt đề toán bằng sơ đồ hoặc bảng ngắn; hiểu ý nghĩa công thức chu vi, diện tích, thể tích thay vì học vẹt; và có thói quen tự kiểm tra lại đáp số bằng phép tính ngược.
 
 Thử ngay với [bảng nhân 8](lesson:eight-times-table). Khi con chuẩn bị lên lớp 6, bố mẹ có thể xem trước [cẩm nang số tự nhiên và lũy thừa](/vi/cam-nang/so-tu-nhien-luy-thua-lop-6/).
+
+Đọc thêm về cách dùng đồ vật để giúp trẻ hiểu phép tính trong [hướng dẫn của Education Endowment Foundation](https://educationendowmentfoundation.org.uk/early-years/maths/use-manipulatives-and-representations-to-develop-understanding).

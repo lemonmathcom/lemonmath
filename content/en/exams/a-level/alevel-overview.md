@@ -155,3 +155,5 @@ Your goal is not simply to finish a collection of exercises. It is to develop ma
 ## Further practice on Lemonmath
 
 Revisit [monotonicity and extrema](lesson:monotonicity-extrema) or [applications of derivatives](lesson:derivative-real-problems).
+
+For Cambridge 9709 in 2026 or 2027, check [the paper combinations on page 12 of the official syllabus](https://www.cambridgeinternational.org/Images/697427-2026-2027-syllabus.pdf#page=12).

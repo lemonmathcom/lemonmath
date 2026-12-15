@@ -147,3 +147,5 @@ Mục tiêu là hiểu toán đủ sâu để vẫn giải được bài khi d�
 ## Học tiếp trên Lemonmath
 
 Ôn [tính đơn điệu và cực trị](lesson:monotonicity-extrema) hoặc [ứng dụng đạo hàm trong thực tế](lesson:derivative-real-problems).
+
+Nếu bạn thi Cambridge 9709 năm 2026 hoặc 2027, hãy xem [các tổ hợp bài thi ở trang 12 của chương trình chính thức](https://www.cambridgeinternational.org/Images/697427-2026-2027-syllabus.pdf#page=12).

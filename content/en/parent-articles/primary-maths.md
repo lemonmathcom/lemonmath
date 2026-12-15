@@ -55,3 +55,5 @@ On Lemonmath, parents can help learners follow a simple three-part routine:
 Before entering lower secondary school, learners benefit from four steady habits: fluent computation with whole numbers, fractions, and decimals; summarizing word problems with simple bar diagrams or tables; understanding what perimeter, area, and volume formulas mean rather than memorizing blindly; and checking final answers through inverse operations.
 
 Start with [the 8 times table](lesson:eight-times-table). As Grade 6 approaches, preview [the guide to natural numbers and powers](/handbooks/natural-numbers-powers-grade-6/).
+
+For more on modelling calculations with everyday objects, see [the Education Endowment Foundation guidance](https://educationendowmentfoundation.org.uk/early-years/maths/use-manipulatives-and-representations-to-develop-understanding).
