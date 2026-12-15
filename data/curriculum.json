@@ -4374,6 +4374,41 @@
       ]
     },
     {
+      "id": "a-level",
+      "group": "intl",
+      "icon": "percent",
+      "vi": "A-level Mathematics",
+      "en": "A-level Mathematics",
+      "facts": {
+        "vi": "Đối chiếu mã chương trình và năm thi trước khi lập kế hoạch.",
+        "en": "Check your syllabus code and exam year before planning your revision."
+      },
+      "summary": {
+        "vi": "Ba ví dụ tự đánh giá về Toán thuần túy, Thống kê và Cơ học cùng kế hoạch học sáu tuần.",
+        "en": "Three diagnostic examples in Pure Mathematics, Statistics and Mechanics, with a six-week study plan."
+      },
+      "chapters": [
+        {
+          "id": "alevel-start",
+          "icon": "star",
+          "vi": "Bắt đầu học A-level Mathematics",
+          "en": "Getting started with A-level Mathematics",
+          "summary": {
+            "vi": "Tự kiểm tra kiến thức và chọn trọng tâm ôn tập.",
+            "en": "Check your starting point and decide what to practise."
+          },
+          "lessons": [
+            {
+              "id": "alevel-overview",
+              "vi": "A-level Mathematics: Hướng dẫn tự học",
+              "en": "A-level Mathematics: A self-study guide",
+              "minutes": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sat",
       "group": "intl",
       "icon": "percent",
